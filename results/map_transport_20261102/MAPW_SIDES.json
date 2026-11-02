@@ -1,0 +1,338 @@
+{
+  "status": "PASS",
+  "steps": {
+    "871": {
+      "side": "plaintext source MAPX census; distinct ciphertext MF/CM gates, never one joint map transport",
+      "evidence": [
+        {
+          "path": "results/grammar_map_20261102/census_run871.py",
+          "sha256": "4d5316cf03f13d9d33c33d3608ebcb640ab432a43813fa4e82e063e95f9b15e0",
+          "committed": true,
+          "lines": [
+            {
+              "line": 28,
+              "code": "     r=CS.measure(s['pt']);r.update(setting=ident,law=spec['law'],index=index,trial=trial,half='selection'if index%4<2 else'confirmation',language=s['language'],book=s['book'],attempts=attempt)"
+            },
+            {
+              "line": 34,
+              "code": "     if index<16 and index%2==0:assert CS.measure(s['pt'],True)==CS.measure(s['pt'])"
+            }
+          ]
+        },
+        {
+          "path": "results/grammar_map_20261102/pipeline871.py",
+          "sha256": "6bcea3e64d498325a473d4d5271606e84b05ed432249c075eb571c8bfb5a2719",
+          "committed": true,
+          "lines": [
+            {
+              "line": 43,
+              "code": " r,H=M.measure(S);augment(S,r,H)"
+            },
+            {
+              "line": 67,
+              "code": " r,H=M.measure(S);augment(S,r,H);r.update({f:k[f]for f in ('trial','index','law','machine','stage','language','book','source_hash','generator_inputs')})"
+            }
+          ]
+        },
+        {
+          "path": "results/grammar_map_20261102/decision871.py",
+          "sha256": "2a5a17f9ba8126e10695954880e58ac64faa7bd8bc20563fb446fbe2f180877c",
+          "committed": true,
+          "lines": [
+            {
+              "line": 41,
+              "code": "  c=census.get(selected[law],{});mp=c.get('map_part',False)"
+            },
+            {
+              "line": 61,
+              "code": "   machine[cell]=dict(ratios=ratios,null_comparisons=pp,machine_part=ok)"
+            }
+          ]
+        }
+      ]
+    },
+    "875": {
+      "side": "plaintext MAPW/CORE source shares; separate ciphertext machine cards",
+      "evidence": [
+        {
+          "path": "results/source_returns_20261102/stage1_875.py",
+          "sha256": "eb09fc69cbf24bd6190ba5fb78164cc672f6d7217976f88f0a6e943e54788b82",
+          "committed": true,
+          "lines": [
+            {
+              "line": 25,
+              "code": "   s=shape(r['windows']);assert all(s[k]==r[k] for k in s),(ident,r['index'],s,r)"
+            },
+            {
+              "line": 54,
+              "code": "    r=decorate(CS.measure(s['pt']),s['pt']);r.update(setting=spec['id'],law=spec['law'],index=index,half='fresh_confirmation',language=s['language'],book=s['book'],trial=trial)"
+            }
+          ]
+        },
+        {
+          "path": "results/source_returns_20261102/pipeline875.py",
+          "sha256": "0c3bcecee2a695f0cbda9b4b64cedbf2750a3371708162d0620d6141c885d902",
+          "committed": true,
+          "lines": [
+            {
+              "line": 43,
+              "code": " r,H=M.measure(S);augment(S,r,H)"
+            },
+            {
+              "line": 67,
+              "code": " r,H=M.measure(S);augment(S,r,H);r.update({f:k[f]for f in ('trial','index','law','machine','stage','language','book','source_hash','generator_inputs')})"
+            }
+          ]
+        },
+        {
+          "path": "results/source_returns_20261102/counter875.py",
+          "sha256": "f874a227e3e34745ed0ac4fdaecf4604b4ec2aff478ba39ce23cd7a0809783f9",
+          "committed": true,
+          "lines": [
+            {
+              "line": 3,
+              "code": "def card(r,conf=True,rj=True,passage_floor=False):"
+            },
+            {
+              "line": 43,
+              "code": " r.update(MAPW=card(r),NO_CONF=card(r,False),NO_RJ=card(r,True,False),CORE=card(r,False,False))"
+            }
+          ]
+        }
+      ]
+    },
+    "892": {
+      "side": "plaintext literal MAPW shares only",
+      "evidence": [
+        {
+          "path": "results/mapw_redteam2_20261102/study892.py",
+          "sha256": "6333e84baa192cae047e603fa4beada7e3bc78ce63296858054d2abf600c2cd2",
+          "committed": true,
+          "lines": [
+            {
+              "line": 28,
+              "code": "   m,w=r.count(s['texts']);m['hist']={str(k):v for k,v in m['hist'].items()}"
+            },
+            {
+              "line": 29,
+              "code": "   row={'cell':cell,'namespace':namespace,'index':i,'language':s['language'],'book':s['book'],'metrics':m,'windows':w,'MAPW':r.passes(m),'minus_conf':r.passes(m,conf=False),'minus_RJ':r.passes(m,rj=False),'minus_both':r.passes(m,conf=False,rj=False),'source':s,**{k:s.get(k,0) for k in ['proposals','source_rejections','framing_retries','packing_rejections']}}"
+            }
+          ]
+        },
+        {
+          "path": "results/mapw_redteam2_20261102/rebuild892.py",
+          "sha256": "d3a5dbbf8d7a9ce1127eed34a52b309cfed9ba16da89341a5b7e93b34660828d",
+          "committed": true,
+          "lines": [
+            {
+              "line": 138,
+              "code": "def windows(texts,minimum=24):"
+            },
+            {
+              "line": 141,
+              "code": "  for i in range(len(s)-minimum+1):grams[s[i:i+minimum]].append((b,i))"
+            },
+            {
+              "line": 170,
+              "code": "def passes(m,conf=True,rj=True,**overrides):"
+            }
+          ]
+        }
+      ]
+    },
+    "893": {
+      "side": "plaintext literal MAPW on genealogy-rendered text",
+      "evidence": [
+        {
+          "path": "results/genealogy_map_20261102/run893.py",
+          "sha256": "32cd42f63cebf53cf88059ac094ccc85bc6b4f7da312c05ff812b55fcc7b4c4f",
+          "committed": true,
+          "lines": [
+            {
+              "line": 86,
+              "code": "   p=g.generate(source,'SUPPLIED',0,i,'r1|supplied-control',books);m,w=r.count(p['texts']);count+=r.passes(m);good &= invariant(p)"
+            },
+            {
+              "line": 93,
+              "code": " g.bind(p['tree'],p['threshold']);m,w=r.count(p['texts']);m['hist']={str(k):v for k,v in m['hist'].items()}"
+            },
+            {
+              "line": 94,
+              "code": " return {'source':p,'namespace':namespace,'cell':source,'metrics':m,'windows':w,'MAPW':r.passes(m),'card':g.card(p['tree']),'frontier_shape':g.shape(p['tree'],p['threshold'])}"
+            }
+          ]
+        }
+      ]
+    },
+    "894": {
+      "side": "plaintext MAPW attached to ciphertext LATE5/CMm5 for joint_map_late/joint_map_cmm5; other M/R/J fields are ciphertext",
+      "evidence": [
+        {
+          "path": "results/record_window_20261102/runtime894.py",
+          "sha256": "4cb5b56542e9f8511b7d17780936daed5d86e1280012f8652e65a60f711803f8",
+          "committed": true,
+          "lines": [
+            {
+              "line": 35,
+              "code": "  MAPCACHE[h]=CT.decorate(CS.measure(s['pt']),s['pt'])"
+            },
+            {
+              "line": 56,
+              "code": " r,H=observe(S);mr=maprow(s)"
+            },
+            {
+              "line": 57,
+              "code": " r.update(index=index,trial=s['trial'],stage=stage,cell=law+'__'+m,law=law,machine=m,language=s['language'],book=s['book'],source_hash=digest(s['pt']),packet_hash=digest(S),MAPW=mr['MAPW'],text_R=mr['R'],text_J=mr['J'],text_M=mr['M'],text_largest=mr['largest'],joint_map_late=bool(mr['MAPW']and r['LATE5']),joint_map_cmm5=bool(mr['MAPW']and r['CMm5']))"
+            }
+          ]
+        }
+      ]
+    },
+    "903": {
+      "side": "plaintext MAPW attached unchanged to ciphertext LATE5 for joint",
+      "evidence": [
+        {
+          "path": "results/record_window_redteam3_20261102/cohort903.py",
+          "sha256": "1fe890c347d57ea5851a2d65d53b9518ff0f959d7f42efbc765161d548f68a31",
+          "committed": true,
+          "lines": [
+            {
+              "line": 20,
+              "code": "   k=key(tags[i],s['A'],machine,b);mp=source(s['pt']);mn=source(q);assert mp['MAPW']==mn['MAPW'];packetid=f'903|{stage}|{book}|{cell}|{i}'"
+            },
+            {
+              "line": 22,
+              "code": "    S,g=encrypt(pt,k);guards[0]+=g[0];guards[1]+=g[1];r=observe(S);r.update(src);r.update(CMm5=cm(S,r),joint=bool(r['LATE5']and src['MAPW']),index=i,language=s['language'],book=s['book'],machine=machine,cell=cell,is_null=nullflag,packet_id=packetid+('|NULL'if nullflag else''),map_packet_id=packetid+('|NULL'if nullflag else''),late_packet_id=packetid+('|NULL'if nullflag else''))"
+            }
+          ]
+        },
+        {
+          "path": "results/record_window_redteam3_20261102/observe901.py",
+          "sha256": "1612f3319062c21026bb04fc22ad88059a9d24c7e63d0b893a5787537e8780a2",
+          "committed": true,
+          "lines": [
+            {
+              "line": 18,
+              "code": " a,n=pack(pt);o=(I*6)();OBS.literal_map(a,n,o);m,r,j,l,u,c=map(int,o);d=(I*5)();OBS.depths899(a,n,d)"
+            }
+          ]
+        }
+      ]
+    },
+    "906": {
+      "side": "plaintext literal MAPW; no cipher in factorial",
+      "evidence": [
+        {
+          "path": "results/opening_depth_map_20261102/study906.py",
+          "sha256": "e30c8bce44718b7b65a459fb24713cd55508019e6eec078ca9dcb98d67821d8a",
+          "committed": true,
+          "lines": [
+            {
+              "line": 100,
+              "code": " g.bind(p['tree']);m,w=r.count(p['texts']);m['hist']={str(k):v for k,v in m['hist'].items()}"
+            },
+            {
+              "line": 101,
+              "code": " return dict(source=p,metrics=m,windows=w,MAPW=r.passes(m),card=g.card(p['tree']),frontier_shape=g.shape(p['tree']))"
+            }
+          ]
+        }
+      ]
+    },
+    "907": {
+      "side": "plaintext MAPW attached to ciphertext late row",
+      "evidence": [
+        {
+          "path": "results/natural_forms_20261102/study907.py",
+          "sha256": "c173f096db459dfa136c3013cf41e58c82f49d0736d8100fb3bd1adff996a2d7",
+          "committed": true,
+          "lines": [
+            {
+              "line": 151,
+              "code": " r=source(pt)"
+            },
+            {
+              "line": 165,
+              "code": " ct,guards=encode(pt,k);r=observe(ct);r.update(src);r.update(meta)"
+            },
+            {
+              "line": 166,
+              "code": " r.update(CMm5=cm(ct,r),joint=bool(r['MAPW']and r['LATE5']),guards=guards)"
+            }
+          ]
+        }
+      ]
+    },
+    "909": {
+      "side": "plaintext literal MAPW in factorial and topology components",
+      "evidence": [
+        {
+          "path": "results/opening_depth_map2_20261102/study906.py",
+          "sha256": "e30c8bce44718b7b65a459fb24713cd55508019e6eec078ca9dcb98d67821d8a",
+          "committed": true,
+          "lines": [
+            {
+              "line": 100,
+              "code": " g.bind(p['tree']);m,w=r.count(p['texts']);m['hist']={str(k):v for k,v in m['hist'].items()}"
+            },
+            {
+              "line": 101,
+              "code": " return dict(source=p,metrics=m,windows=w,MAPW=r.passes(m),card=g.card(p['tree']),frontier_shape=g.shape(p['tree']))"
+            }
+          ]
+        },
+        {
+          "path": "results/opening_depth_map2_20261102/study909.py",
+          "sha256": "26f465f76fc474ea5dc96b6c6384606bcceb336e432c0aa87bb2b52c6c90e46c",
+          "committed": true,
+          "lines": [
+            {
+              "line": 289,
+              "code": "            row=s.metric_row(p);rows.append(row);f.write(json.dumps(row,separators=(',',':'))+'\\n')"
+            }
+          ]
+        }
+      ]
+    },
+    "911": {
+      "side": "plaintext source screen and attached joint; separate ciphertext MAPW control exposes discordance",
+      "evidence": [
+        {
+          "path": "results/formulaic_forms_20261102/study911.py",
+          "sha256": "6c23da63c5f39aad267fe585d2edaad356efc7eff87b1bf488785f973526eaec",
+          "committed": true,
+          "lines": [
+            {
+              "line": 42,
+              "code": " return dict(set_id=set_id,genre=s['genre'],language=s['language'],book=s['book'],start=s['start'],source_sha256=hashlib.sha256(canonical(s).encode()).hexdigest(),**source_fields(s['pt']),**repeats(s['pt']),natural_openings=opening(s['pt']))"
+            },
+            {
+              "line": 61,
+              "code": "def encrypted_map(ct):"
+            },
+            {
+              "line": 63,
+              "code": " a,_=pack(ct);hits=(Hit*2000)();nh=NAT.discover(a,hits,2000);assert nh>=0"
+            },
+            {
+              "line": 84,
+              "code": " return dict(MAPW=merged>=12 and largest<=5 and unused>=2 and conf and 327<=R<=399 and 100<=J<=122,M=merged,R=R,J=J,largest=largest,unused=unused,confined=conf,hits=nh)"
+            }
+          ]
+        },
+        {
+          "path": "results/formulaic_forms_20261102/finish_control911.py",
+          "sha256": "d97ff3f9469bd95bab5c9425877cf91362523207cdf54d906c5f2baadaf6f973",
+          "committed": true,
+          "lines": [
+            {
+              "line": 5,
+              "code": " rs=[p['row']for p in packets if not p['row']['is_null']];ns=[p['row']for p in packets if p['row']['is_null']];fixture=packets[0];trans=[dict(set_id=p['row']['set_id'],plaintext_MAPW=p['row']['MAPW'],encrypted_MAPW=p['encrypted_map']['MAPW'],encrypted_map=p['encrypted_map'])for p in packets if not p['row']['is_null']]"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "distinction": "Source MAPW does not invalidate separately measured historical ciphertext CM/MF numbers; no historical result overwritten."
+}

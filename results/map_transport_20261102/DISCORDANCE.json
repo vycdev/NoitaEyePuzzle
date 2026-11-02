@@ -1,0 +1,7644 @@
+{
+  "status": "PASS",
+  "packets": 1024,
+  "plaintext_only": 104,
+  "ciphertext_only": 15,
+  "classified": 119,
+  "unexplained": 0,
+  "gate_pass": true,
+  "primary_cause_counts": {
+    "plaintext_only|MEMORY_TRIM_ERODES_MAP": 104,
+    "ciphertext_only|MEMORY_TRIM_REPAIRS_SOURCE_OVERCOVERAGE": 3,
+    "ciphertext_only|DISCOVERY_EXTENSIONS_OR_CHANCE_RESCUE_MAP": 12
+  },
+  "nonexclusive_discovery_tag_packets": {
+    "COMPATIBLE_TRANSIENT_OR_LEFT_EXTENSION": 117,
+    "FORCED_CORE_ENDPOINTS": 79,
+    "ISOMORPH_SPANS_PLAINTEXT_MISMATCH": 119,
+    "NO_LENGTH24_FORCED_CORE_CHANCE_OR_SHORT_COPY": 87,
+    "RIGHT_EXTENSION_AFTER_COPY": 118
+  },
+  "rule": "Primary cause is the first sufficient counterfactual transition; tags describe all observed endpoint changes. Causes are not mutually independent. No causal attribution to a unique key parameter is claimed.",
+  "records": [
+    {
+      "set_id": 6,
+      "side": "plaintext_only",
+      "cause": "MEMORY_TRIM_ERODES_MAP",
+      "plaintext": {
+        "MAPW": true,
+        "M": 18,
+        "R": 370,
+        "J": 107,
+        "largest": 4,
+        "unused": 2,
+        "confined": true,
+        "failures": []
+      },
+      "memory_trim_counterfactual": {
+        "MAPW": false,
+        "M": 4,
+        "R": 135,
+        "J": 53,
+        "largest": 3,
+        "unused": 4,
+        "confined": true,
+        "failures": [
+          "M",
+          "R",
+          "J"
+        ]
+      },
+      "trim_plus_global_cut_forecast": {
+        "MAPW": false,
+        "M": 4,
+        "R": 135,
+        "J": 53,
+        "largest": 3,
+        "unused": 4,
+        "confined": true,
+        "failures": [
+          "M",
+          "R",
+          "J"
+        ]
+      },
+      "ciphertext": {
+        "MAPW": false,
+        "M": 9,
+        "R": 217,
+        "J": 68,
+        "largest": 4,
+        "unused": 2,
+        "confined": true,
+        "failures": [
+          "M",
+          "R",
+          "J"
+        ]
+      },
+      "discovery_tags": [
+        "COMPATIBLE_TRANSIENT_OR_LEFT_EXTENSION",
+        "FORCED_CORE_ENDPOINTS",
+        "ISOMORPH_SPANS_PLAINTEXT_MISMATCH",
+        "NO_LENGTH24_FORCED_CORE_CHANCE_OR_SHORT_COPY",
+        "RIGHT_EXTENSION_AFTER_COPY"
+      ],
+      "core_filters": {}
+    },
+    {
+      "set_id": 22,
+      "side": "plaintext_only",
+      "cause": "MEMORY_TRIM_ERODES_MAP",
+      "plaintext": {
+        "MAPW": true,
+        "M": 17,
+        "R": 384,
+        "J": 110,
+        "largest": 4,
+        "unused": 2,
+        "confined": true,
+        "failures": []
+      },
+      "memory_trim_counterfactual": {
+        "MAPW": false,
+        "M": 9,
+        "R": 235,
+        "J": 78,
+        "largest": 4,
+        "unused": 2,
+        "confined": true,
+        "failures": [
+          "M",
+          "R",
+          "J"
+        ]
+      },
+      "trim_plus_global_cut_forecast": {
+        "MAPW": false,
+        "M": 9,
+        "R": 235,
+        "J": 78,
+        "largest": 4,
+        "unused": 2,
+        "confined": true,
+        "failures": [
+          "M",
+          "R",
+          "J"
+        ]
+      },
+      "ciphertext": {
+        "MAPW": false,
+        "M": 11,
+        "R": 334,
+        "J": 113,
+        "largest": 4,
+        "unused": 2,
+        "confined": true,
+        "failures": [
+          "M"
+        ]
+      },
+      "discovery_tags": [
+        "COMPATIBLE_TRANSIENT_OR_LEFT_EXTENSION",
+        "ISOMORPH_SPANS_PLAINTEXT_MISMATCH",
+        "NO_LENGTH24_FORCED_CORE_CHANCE_OR_SHORT_COPY",
+        "RIGHT_EXTENSION_AFTER_COPY"
+      ],
+      "core_filters": {}
+    },
+    {
+      "set_id": 26,
+      "side": "plaintext_only",
+      "cause": "MEMORY_TRIM_ERODES_MAP",
+      "plaintext": {
+        "MAPW": true,
+        "M": 15,
+        "R": 338,
+        "J": 102,
+        "largest": 5,
+        "unused": 2,
+        "confined": true,
+        "failures": []
+      },
+      "memory_trim_counterfactual": {
+        "MAPW": false,
+        "M": 6,
+        "R": 155,
+        "J": 51,
+        "largest": 4,
+        "unused": 5,
+        "confined": true,
+        "failures": [
+          "M",
+          "R",
+          "J"
+        ]
+      },
+      "trim_plus_global_cut_forecast": {
+        "MAPW": false,
+        "M": 6,
+        "R": 155,
+        "J": 51,
+        "largest": 4,
+        "unused": 5,
+        "confined": true,
+        "failures": [
+          "M",
+          "R",
+          "J"
+        ]
+      },
+      "ciphertext": {
+        "MAPW": false,
+        "M": 12,
+        "R": 290,
+        "J": 84,
+        "largest": 7,
+        "unused": 3,
+        "confined": true,
+        "failures": [
+          "largest",
+          "R",
+          "J"
+        ]
+      },
+      "discovery_tags": [
+        "COMPATIBLE_TRANSIENT_OR_LEFT_EXTENSION",
+        "FORCED_CORE_ENDPOINTS",
+        "ISOMORPH_SPANS_PLAINTEXT_MISMATCH",
+        "NO_LENGTH24_FORCED_CORE_CHANCE_OR_SHORT_COPY",
+        "RIGHT_EXTENSION_AFTER_COPY"
+      ],
+      "core_filters": {}
+    },
+    {
+      "set_id": 28,
+      "side": "plaintext_only",
+      "cause": "MEMORY_TRIM_ERODES_MAP",
+      "plaintext": {
+        "MAPW": true,
+        "M": 16,
+        "R": 359,
+        "J": 109,
+        "largest": 4,
+        "unused": 2,
+        "confined": true,
+        "failures": []
+      },
+      "memory_trim_counterfactual": {
+        "MAPW": false,
+        "M": 8,
+        "R": 212,
+        "J": 78,
+        "largest": 4,
+        "unused": 5,
+        "confined": true,
+        "failures": [
+          "M",
+          "R",
+          "J"
+        ]
+      },
+      "trim_plus_global_cut_forecast": {
+        "MAPW": false,
+        "M": 8,
+        "R": 212,
+        "J": 78,
+        "largest": 4,
+        "unused": 5,
+        "confined": true,
+        "failures": [
+          "M",
+          "R",
+          "J"
+        ]
+      },
+      "ciphertext": {
+        "MAPW": false,
+        "M": 13,
+        "R": 330,
+        "J": 106,
+        "largest": 11,
+        "unused": 2,
+        "confined": true,
+        "failures": [
+          "largest"
+        ]
+      },
+      "discovery_tags": [
+        "COMPATIBLE_TRANSIENT_OR_LEFT_EXTENSION",
+        "ISOMORPH_SPANS_PLAINTEXT_MISMATCH",
+        "NO_LENGTH24_FORCED_CORE_CHANCE_OR_SHORT_COPY",
+        "RIGHT_EXTENSION_AFTER_COPY"
+      ],
+      "core_filters": {
+        "richness_lt3": 1
+      }
+    },
+    {
+      "set_id": 32,
+      "side": "plaintext_only",
+      "cause": "MEMORY_TRIM_ERODES_MAP",
+      "plaintext": {
+        "MAPW": true,
+        "M": 13,
+        "R": 343,
+        "J": 107,
+        "largest": 4,
+        "unused": 2,
+        "confined": true,
+        "failures": []
+      },
+      "memory_trim_counterfactual": {
+        "MAPW": false,
+        "M": 7,
+        "R": 241,
+        "J": 96,
+        "largest": 3,
+        "unused": 4,
+        "confined": true,
+        "failures": [
+          "M",
+          "R",
+          "J"
+        ]
+      },
+      "trim_plus_global_cut_forecast": {
+        "MAPW": false,
+        "M": 7,
+        "R": 241,
+        "J": 96,
+        "largest": 3,
+        "unused": 4,
+        "confined": true,
+        "failures": [
+          "M",
+          "R",
+          "J"
+        ]
+      },
+      "ciphertext": {
+        "MAPW": false,
+        "M": 7,
+        "R": 263,
+        "J": 105,
+        "largest": 4,
+        "unused": 4,
+        "confined": true,
+        "failures": [
+          "M",
+          "R"
+        ]
+      },
+      "discovery_tags": [
+        "COMPATIBLE_TRANSIENT_OR_LEFT_EXTENSION",
+        "FORCED_CORE_ENDPOINTS",
+        "ISOMORPH_SPANS_PLAINTEXT_MISMATCH",
+        "RIGHT_EXTENSION_AFTER_COPY"
+      ],
+      "core_filters": {}
+    },
+    {
+      "set_id": 33,
+      "side": "plaintext_only",
+      "cause": "MEMORY_TRIM_ERODES_MAP",
+      "plaintext": {
+        "MAPW": true,
+        "M": 18,
+        "R": 366,
+        "J": 104,
+        "largest": 5,
+        "unused": 2,
+        "confined": true,
+        "failures": []
+      },
+      "memory_trim_counterfactual": {
+        "MAPW": false,
+        "M": 9,
+        "R": 172,
+        "J": 49,
+        "largest": 4,
+        "unused": 2,
+        "confined": true,
+        "failures": [
+          "M",
+          "R",
+          "J"
+        ]
+      },
+      "trim_plus_global_cut_forecast": {
+        "MAPW": false,
+        "M": 9,
+        "R": 172,
+        "J": 49,
+        "largest": 4,
+        "unused": 2,
+        "confined": true,
+        "failures": [
+          "M",
+          "R",
+          "J"
+        ]
+      },
+      "ciphertext": {
+        "MAPW": false,
+        "M": 9,
+        "R": 210,
+        "J": 63,
+        "largest": 4,
+        "unused": 2,
+        "confined": true,
+        "failures": [
+          "M",
+          "R",
+          "J"
+        ]
+      },
+      "discovery_tags": [
+        "COMPATIBLE_TRANSIENT_OR_LEFT_EXTENSION",
+        "ISOMORPH_SPANS_PLAINTEXT_MISMATCH",
+        "RIGHT_EXTENSION_AFTER_COPY"
+      ],
+      "core_filters": {}
+    },
+    {
+      "set_id": 43,
+      "side": "plaintext_only",
+      "cause": "MEMORY_TRIM_ERODES_MAP",
+      "plaintext": {
+        "MAPW": true,
+        "M": 18,
+        "R": 388,
+        "J": 113,
+        "largest": 4,
+        "unused": 2,
+        "confined": true,
+        "failures": []
+      },
+      "memory_trim_counterfactual": {
+        "MAPW": false,
+        "M": 3,
+        "R": 96,
+        "J": 32,
+        "largest": 3,
+        "unused": 6,
+        "confined": true,
+        "failures": [
+          "M",
+          "R",
+          "J"
+        ]
+      },
+      "trim_plus_global_cut_forecast": {
+        "MAPW": false,
+        "M": 3,
+        "R": 96,
+        "J": 32,
+        "largest": 3,
+        "unused": 6,
+        "confined": true,
+        "failures": [
+          "M",
+          "R",
+          "J"
+        ]
+      },
+      "ciphertext": {
+        "MAPW": false,
+        "M": 10,
+        "R": 250,
+        "J": 78,
+        "largest": 11,
+        "unused": 2,
+        "confined": true,
+        "failures": [
+          "M",
+          "largest",
+          "R",
+          "J"
+        ]
+      },
+      "discovery_tags": [
+        "COMPATIBLE_TRANSIENT_OR_LEFT_EXTENSION",
+        "ISOMORPH_SPANS_PLAINTEXT_MISMATCH",
+        "NO_LENGTH24_FORCED_CORE_CHANCE_OR_SHORT_COPY",
+        "RIGHT_EXTENSION_AFTER_COPY"
+      ],
+      "core_filters": {}
+    },
+    {
+      "set_id": 47,
+      "side": "plaintext_only",
+      "cause": "MEMORY_TRIM_ERODES_MAP",
+      "plaintext": {
+        "MAPW": true,
+        "M": 16,
+        "R": 361,
+        "J": 110,
+        "largest": 5,
+        "unused": 2,
+        "confined": true,
+        "failures": []
+      },
+      "memory_trim_counterfactual": {
+        "MAPW": false,
+        "M": 15,
+        "R": 281,
+        "J": 78,
+        "largest": 4,
+        "unused": 2,
+        "confined": true,
+        "failures": [
+          "R",
+          "J"
+        ]
+      },
+      "trim_plus_global_cut_forecast": {
+        "MAPW": false,
+        "M": 15,
+        "R": 281,
+        "J": 78,
+        "largest": 4,
+        "unused": 2,
+        "confined": true,
+        "failures": [
+          "R",
+          "J"
+        ]
+      },
+      "ciphertext": {
+        "MAPW": false,
+        "M": 15,
+        "R": 331,
+        "J": 91,
+        "largest": 7,
+        "unused": 2,
+        "confined": true,
+        "failures": [
+          "largest",
+          "J"
+        ]
+      },
+      "discovery_tags": [
+        "COMPATIBLE_TRANSIENT_OR_LEFT_EXTENSION",
+        "FORCED_CORE_ENDPOINTS",
+        "ISOMORPH_SPANS_PLAINTEXT_MISMATCH",
+        "NO_LENGTH24_FORCED_CORE_CHANCE_OR_SHORT_COPY",
+        "RIGHT_EXTENSION_AFTER_COPY"
+      ],
+      "core_filters": {}
+    },
+    {
+      "set_id": 54,
+      "side": "plaintext_only",
+      "cause": "MEMORY_TRIM_ERODES_MAP",
+      "plaintext": {
+        "MAPW": true,
+        "M": 15,
+        "R": 363,
+        "J": 115,
+        "largest": 4,
+        "unused": 2,
+        "confined": true,
+        "failures": []
+      },
+      "memory_trim_counterfactual": {
+        "MAPW": false,
+        "M": 4,
+        "R": 147,
+        "J": 58,
+        "largest": 3,
+        "unused": 4,
+        "confined": true,
+        "failures": [
+          "M",
+          "R",
+          "J"
+        ]
+      },
+      "trim_plus_global_cut_forecast": {
+        "MAPW": false,
+        "M": 4,
+        "R": 147,
+        "J": 58,
+        "largest": 3,
+        "unused": 4,
+        "confined": true,
+        "failures": [
+          "M",
+          "R",
+          "J"
+        ]
+      },
+      "ciphertext": {
+        "MAPW": false,
+        "M": 4,
+        "R": 159,
+        "J": 62,
+        "largest": 3,
+        "unused": 4,
+        "confined": true,
+        "failures": [
+          "M",
+          "R",
+          "J"
+        ]
+      },
+      "discovery_tags": [
+        "COMPATIBLE_TRANSIENT_OR_LEFT_EXTENSION",
+        "ISOMORPH_SPANS_PLAINTEXT_MISMATCH",
+        "RIGHT_EXTENSION_AFTER_COPY"
+      ],
+      "core_filters": {}
+    },
+    {
+      "set_id": 58,
+      "side": "plaintext_only",
+      "cause": "MEMORY_TRIM_ERODES_MAP",
+      "plaintext": {
+        "MAPW": true,
+        "M": 15,
+        "R": 359,
+        "J": 110,
+        "largest": 5,
+        "unused": 2,
+        "confined": true,
+        "failures": []
+      },
+      "memory_trim_counterfactual": {
+        "MAPW": false,
+        "M": 9,
+        "R": 238,
+        "J": 79,
+        "largest": 4,
+        "unused": 2,
+        "confined": true,
+        "failures": [
+          "M",
+          "R",
+          "J"
+        ]
+      },
+      "trim_plus_global_cut_forecast": {
+        "MAPW": false,
+        "M": 9,
+        "R": 238,
+        "J": 79,
+        "largest": 4,
+        "unused": 2,
+        "confined": true,
+        "failures": [
+          "M",
+          "R",
+          "J"
+        ]
+      },
+      "ciphertext": {
+        "MAPW": false,
+        "M": 7,
+        "R": 227,
+        "J": 85,
+        "largest": 4,
+        "unused": 3,
+        "confined": true,
+        "failures": [
+          "M",
+          "R",
+          "J"
+        ]
+      },
+      "discovery_tags": [
+        "COMPATIBLE_TRANSIENT_OR_LEFT_EXTENSION",
+        "FORCED_CORE_ENDPOINTS",
+        "ISOMORPH_SPANS_PLAINTEXT_MISMATCH",
+        "RIGHT_EXTENSION_AFTER_COPY"
+      ],
+      "core_filters": {
+        "richness_lt3": 2
+      }
+    },
+    {
+      "set_id": 61,
+      "side": "ciphertext_only",
+      "cause": "MEMORY_TRIM_REPAIRS_SOURCE_OVERCOVERAGE",
+      "plaintext": {
+        "MAPW": false,
+        "M": 18,
+        "R": 425,
+        "J": 124,
+        "largest": 5,
+        "unused": 2,
+        "confined": true,
+        "failures": [
+          "R",
+          "J"
+        ]
+      },
+      "memory_trim_counterfactual": {
+        "MAPW": true,
+        "M": 13,
+        "R": 338,
+        "J": 113,
+        "largest": 4,
+        "unused": 2,
+        "confined": true,
+        "failures": []
+      },
+      "trim_plus_global_cut_forecast": {
+        "MAPW": true,
+        "M": 13,
+        "R": 338,
+        "J": 113,
+        "largest": 4,
+        "unused": 2,
+        "confined": true,
+        "failures": []
+      },
+      "ciphertext": {
+        "MAPW": true,
+        "M": 12,
+        "R": 335,
+        "J": 107,
+        "largest": 4,
+        "unused": 2,
+        "confined": true,
+        "failures": []
+      },
+      "discovery_tags": [
+        "COMPATIBLE_TRANSIENT_OR_LEFT_EXTENSION",
+        "FORCED_CORE_ENDPOINTS",
+        "ISOMORPH_SPANS_PLAINTEXT_MISMATCH",
+        "NO_LENGTH24_FORCED_CORE_CHANCE_OR_SHORT_COPY",
+        "RIGHT_EXTENSION_AFTER_COPY"
+      ],
+      "core_filters": {
+        "richness_lt3": 1
+      }
+    },
+    {
+      "set_id": 62,
+      "side": "ciphertext_only",
+      "cause": "DISCOVERY_EXTENSIONS_OR_CHANCE_RESCUE_MAP",
+      "plaintext": {
+        "MAPW": false,
+        "M": 19,
+        "R": 391,
+        "J": 103,
+        "largest": 6,
+        "unused": 2,
+        "confined": true,
+        "failures": [
+          "largest"
+        ]
+      },
+      "memory_trim_counterfactual": {
+        "MAPW": false,
+        "M": 8,
+        "R": 270,
+        "J": 99,
+        "largest": 4,
+        "unused": 3,
+        "confined": true,
+        "failures": [
+          "M",
+          "R",
+          "J"
+        ]
+      },
+      "trim_plus_global_cut_forecast": {
+        "MAPW": false,
+        "M": 8,
+        "R": 270,
+        "J": 99,
+        "largest": 4,
+        "unused": 3,
+        "confined": true,
+        "failures": [
+          "M",
+          "R",
+          "J"
+        ]
+      },
+      "ciphertext": {
+        "MAPW": true,
+        "M": 12,
+        "R": 345,
+        "J": 109,
+        "largest": 4,
+        "unused": 2,
+        "confined": true,
+        "failures": []
+      },
+      "discovery_tags": [
+        "COMPATIBLE_TRANSIENT_OR_LEFT_EXTENSION",
+        "FORCED_CORE_ENDPOINTS",
+        "ISOMORPH_SPANS_PLAINTEXT_MISMATCH",
+        "NO_LENGTH24_FORCED_CORE_CHANCE_OR_SHORT_COPY",
+        "RIGHT_EXTENSION_AFTER_COPY"
+      ],
+      "core_filters": {
+        "richness_lt3": 3
+      }
+    },
+    {
+      "set_id": 68,
+      "side": "plaintext_only",
+      "cause": "MEMORY_TRIM_ERODES_MAP",
+      "plaintext": {
+        "MAPW": true,
+        "M": 16,
+        "R": 375,
+        "J": 116,
+        "largest": 4,
+        "unused": 2,
+        "confined": true,
+        "failures": []
+      },
+      "memory_trim_counterfactual": {
+        "MAPW": false,
+        "M": 9,
+        "R": 207,
+        "J": 61,
+        "largest": 4,
+        "unused": 2,
+        "confined": true,
+        "failures": [
+          "M",
+          "R",
+          "J"
+        ]
+      },
+      "trim_plus_global_cut_forecast": {
+        "MAPW": false,
+        "M": 9,
+        "R": 207,
+        "J": 61,
+        "largest": 4,
+        "unused": 2,
+        "confined": true,
+        "failures": [
+          "M",
+          "R",
+          "J"
+        ]
+      },
+      "ciphertext": {
+        "MAPW": false,
+        "M": 9,
+        "R": 220,
+        "J": 67,
+        "largest": 4,
+        "unused": 2,
+        "confined": true,
+        "failures": [
+          "M",
+          "R",
+          "J"
+        ]
+      },
+      "discovery_tags": [
+        "COMPATIBLE_TRANSIENT_OR_LEFT_EXTENSION",
+        "FORCED_CORE_ENDPOINTS",
+        "ISOMORPH_SPANS_PLAINTEXT_MISMATCH",
+        "RIGHT_EXTENSION_AFTER_COPY"
+      ],
+      "core_filters": {}
+    },
+    {
+      "set_id": 73,
+      "side": "plaintext_only",
+      "cause": "MEMORY_TRIM_ERODES_MAP",
+      "plaintext": {
+        "MAPW": true,
+        "M": 18,
+        "R": 377,
+        "J": 109,
+        "largest": 4,
+        "unused": 2,
+        "confined": true,
+        "failures": []
+      },
+      "memory_trim_counterfactual": {
+        "MAPW": false,
+        "M": 10,
+        "R": 226,
+        "J": 76,
+        "largest": 4,
+        "unused": 2,
+        "confined": true,
+        "failures": [
+          "M",
+          "R",
+          "J"
+        ]
+      },
+      "trim_plus_global_cut_forecast": {
+        "MAPW": false,
+        "M": 10,
+        "R": 226,
+        "J": 76,
+        "largest": 4,
+        "unused": 2,
+        "confined": true,
+        "failures": [
+          "M",
+          "R",
+          "J"
+        ]
+      },
+      "ciphertext": {
+        "MAPW": false,
+        "M": 5,
+        "R": 192,
+        "J": 80,
+        "largest": 6,
+        "unused": 4,
+        "confined": true,
+        "failures": [
+          "M",
+          "largest",
+          "R",
+          "J"
+        ]
+      },
+      "discovery_tags": [
+        "COMPATIBLE_TRANSIENT_OR_LEFT_EXTENSION",
+        "ISOMORPH_SPANS_PLAINTEXT_MISMATCH",
+        "NO_LENGTH24_FORCED_CORE_CHANCE_OR_SHORT_COPY",
+        "RIGHT_EXTENSION_AFTER_COPY"
+      ],
+      "core_filters": {
+        "richness_lt3": 7
+      }
+    },
+    {
+      "set_id": 97,
+      "side": "plaintext_only",
+      "cause": "MEMORY_TRIM_ERODES_MAP",
+      "plaintext": {
+        "MAPW": true,
+        "M": 18,
+        "R": 387,
+        "J": 111,
+        "largest": 4,
+        "unused": 2,
+        "confined": true,
+        "failures": []
+      },
+      "memory_trim_counterfactual": {
+        "MAPW": false,
+        "M": 15,
+        "R": 282,
+        "J": 78,
+        "largest": 4,
+        "unused": 2,
+        "confined": true,
+        "failures": [
+          "R",
+          "J"
+        ]
+      },
+      "trim_plus_global_cut_forecast": {
+        "MAPW": false,
+        "M": 15,
+        "R": 282,
+        "J": 78,
+        "largest": 4,
+        "unused": 2,
+        "confined": true,
+        "failures": [
+          "R",
+          "J"
+        ]
+      },
+      "ciphertext": {
+        "MAPW": false,
+        "M": 15,
+        "R": 333,
+        "J": 95,
+        "largest": 6,
+        "unused": 2,
+        "confined": true,
+        "failures": [
+          "largest",
+          "J"
+        ]
+      },
+      "discovery_tags": [
+        "COMPATIBLE_TRANSIENT_OR_LEFT_EXTENSION",
+        "FORCED_CORE_ENDPOINTS",
+        "ISOMORPH_SPANS_PLAINTEXT_MISMATCH",
+        "RIGHT_EXTENSION_AFTER_COPY"
+      ],
+      "core_filters": {}
+    },
+    {
+      "set_id": 106,
+      "side": "ciphertext_only",
+      "cause": "DISCOVERY_EXTENSIONS_OR_CHANCE_RESCUE_MAP",
+      "plaintext": {
+        "MAPW": false,
+        "M": 15,
+        "R": 339,
+        "J": 92,
+        "largest": 4,
+        "unused": 2,
+        "confined": true,
+        "failures": [
+          "J"
+        ]
+      },
+      "memory_trim_counterfactual": {
+        "MAPW": false,
+        "M": 15,
+        "R": 306,
+        "J": 83,
+        "largest": 4,
+        "unused": 2,
+        "confined": true,
+        "failures": [
+          "R",
+          "J"
+        ]
+      },
+      "trim_plus_global_cut_forecast": {
+        "MAPW": false,
+        "M": 15,
+        "R": 306,
+        "J": 83,
+        "largest": 4,
+        "unused": 2,
+        "confined": true,
+        "failures": [
+          "R",
+          "J"
+        ]
+      },
+      "ciphertext": {
+        "MAPW": true,
+        "M": 15,
+        "R": 356,
+        "J": 102,
+        "largest": 5,
+        "unused": 2,
+        "confined": true,
+        "failures": []
+      },
+      "discovery_tags": [
+        "COMPATIBLE_TRANSIENT_OR_LEFT_EXTENSION",
+        "FORCED_CORE_ENDPOINTS",
+        "ISOMORPH_SPANS_PLAINTEXT_MISMATCH",
+        "NO_LENGTH24_FORCED_CORE_CHANCE_OR_SHORT_COPY",
+        "RIGHT_EXTENSION_AFTER_COPY"
+      ],
+      "core_filters": {
+        "richness_lt3": 3
+      }
+    },
+    {
+      "set_id": 110,
+      "side": "plaintext_only",
+      "cause": "MEMORY_TRIM_ERODES_MAP",
+      "plaintext": {
+        "MAPW": true,
+        "M": 13,
+        "R": 327,
+        "J": 110,
+        "largest": 4,
+        "unused": 2,
+        "confined": true,
+        "failures": []
+      },
+      "memory_trim_counterfactual": {
+        "MAPW": false,
+        "M": 3,
+        "R": 96,
+        "J": 32,
+        "largest": 3,
+        "unused": 6,
+        "confined": true,
+        "failures": [
+          "M",
+          "R",
+          "J"
+        ]
+      },
+      "trim_plus_global_cut_forecast": {
+        "MAPW": false,
+        "M": 3,
+        "R": 96,
+        "J": 32,
+        "largest": 3,
+        "unused": 6,
+        "confined": true,
+        "failures": [
+          "M",
+          "R",
+          "J"
+        ]
+      },
+      "ciphertext": {
+        "MAPW": false,
+        "M": 3,
+        "R": 114,
+        "J": 41,
+        "largest": 3,
+        "unused": 6,
+        "confined": true,
+        "failures": [
+          "M",
+          "R",
+          "J"
+        ]
+      },
+      "discovery_tags": [
+        "COMPATIBLE_TRANSIENT_OR_LEFT_EXTENSION",
+        "FORCED_CORE_ENDPOINTS",
+        "ISOMORPH_SPANS_PLAINTEXT_MISMATCH",
+        "NO_LENGTH24_FORCED_CORE_CHANCE_OR_SHORT_COPY"
+      ],
+      "core_filters": {}
+    },
+    {
+      "set_id": 111,
+      "side": "plaintext_only",
+      "cause": "MEMORY_TRIM_ERODES_MAP",
+      "plaintext": {
+        "MAPW": true,
+        "M": 18,
+        "R": 355,
+        "J": 103,
+        "largest": 4,
+        "unused": 2,
+        "confined": true,
+        "failures": []
+      },
+      "memory_trim_counterfactual": {
+        "MAPW": false,
+        "M": 0,
+        "R": 0,
+        "J": 0,
+        "largest": 0,
+        "unused": 9,
+        "confined": true,
+        "failures": [
+          "M",
+          "R",
+          "J"
+        ]
+      },
+      "trim_plus_global_cut_forecast": {
+        "MAPW": false,
+        "M": 0,
+        "R": 0,
+        "J": 0,
+        "largest": 0,
+        "unused": 9,
+        "confined": true,
+        "failures": [
+          "M",
+          "R",
+          "J"
+        ]
+      },
+      "ciphertext": {
+        "MAPW": false,
+        "M": 10,
+        "R": 309,
+        "J": 97,
+        "largest": 13,
+        "unused": 2,
+        "confined": true,
+        "failures": [
+          "M",
+          "largest",
+          "R",
+          "J"
+        ]
+      },
+      "discovery_tags": [
+        "COMPATIBLE_TRANSIENT_OR_LEFT_EXTENSION",
+        "ISOMORPH_SPANS_PLAINTEXT_MISMATCH",
+        "NO_LENGTH24_FORCED_CORE_CHANCE_OR_SHORT_COPY",
+        "RIGHT_EXTENSION_AFTER_COPY"
+      ],
+      "core_filters": {}
+    },
+    {
+      "set_id": 115,
+      "side": "plaintext_only",
+      "cause": "MEMORY_TRIM_ERODES_MAP",
+      "plaintext": {
+        "MAPW": true,
+        "M": 18,
+        "R": 366,
+        "J": 105,
+        "largest": 5,
+        "unused": 2,
+        "confined": true,
+        "failures": []
+      },
+      "memory_trim_counterfactual": {
+        "MAPW": false,
+        "M": 7,
+        "R": 150,
+        "J": 50,
+        "largest": 4,
+        "unused": 3,
+        "confined": true,
+        "failures": [
+          "M",
+          "R",
+          "J"
+        ]
+      },
+      "trim_plus_global_cut_forecast": {
+        "MAPW": false,
+        "M": 7,
+        "R": 150,
+        "J": 50,
+        "largest": 4,
+        "unused": 3,
+        "confined": true,
+        "failures": [
+          "M",
+          "R",
+          "J"
+        ]
+      },
+      "ciphertext": {
+        "MAPW": false,
+        "M": 13,
+        "R": 297,
+        "J": 87,
+        "largest": 5,
+        "unused": 1,
+        "confined": false,
+        "failures": [
+          "unused",
+          "confinement",
+          "R",
+          "J"
+        ]
+      },
+      "discovery_tags": [
+        "COMPATIBLE_TRANSIENT_OR_LEFT_EXTENSION",
+        "ISOMORPH_SPANS_PLAINTEXT_MISMATCH",
+        "NO_LENGTH24_FORCED_CORE_CHANCE_OR_SHORT_COPY",
+        "RIGHT_EXTENSION_AFTER_COPY"
+      ],
+      "core_filters": {
+        "richness_lt3": 1
+      }
+    },
+    {
+      "set_id": 124,
+      "side": "ciphertext_only",
+      "cause": "DISCOVERY_EXTENSIONS_OR_CHANCE_RESCUE_MAP",
+      "plaintext": {
+        "MAPW": false,
+        "M": 14,
+        "R": 328,
+        "J": 90,
+        "largest": 4,
+        "unused": 2,
+        "confined": true,
+        "failures": [
+          "J"
+        ]
+      },
+      "memory_trim_counterfactual": {
+        "MAPW": false,
+        "M": 13,
+        "R": 301,
+        "J": 84,
+        "largest": 4,
+        "unused": 2,
+        "confined": true,
+        "failures": [
+          "R",
+          "J"
+        ]
+      },
+      "trim_plus_global_cut_forecast": {
+        "MAPW": false,
+        "M": 13,
+        "R": 301,
+        "J": 84,
+        "largest": 4,
+        "unused": 2,
+        "confined": true,
+        "failures": [
+          "R",
+          "J"
+        ]
+      },
+      "ciphertext": {
+        "MAPW": true,
+        "M": 15,
+        "R": 384,
+        "J": 117,
+        "largest": 5,
+        "unused": 2,
+        "confined": true,
+        "failures": []
+      },
+      "discovery_tags": [
+        "COMPATIBLE_TRANSIENT_OR_LEFT_EXTENSION",
+        "FORCED_CORE_ENDPOINTS",
+        "ISOMORPH_SPANS_PLAINTEXT_MISMATCH",
+        "NO_LENGTH24_FORCED_CORE_CHANCE_OR_SHORT_COPY",
+        "RIGHT_EXTENSION_AFTER_COPY"
+      ],
+      "core_filters": {}
+    },
+    {
+      "set_id": 141,
+      "side": "plaintext_only",
+      "cause": "MEMORY_TRIM_ERODES_MAP",
+      "plaintext": {
+        "MAPW": true,
+        "M": 13,
+        "R": 356,
+        "J": 116,
+        "largest": 4,
+        "unused": 2,
+        "confined": true,
+        "failures": []
+      },
+      "memory_trim_counterfactual": {
+        "MAPW": false,
+        "M": 9,
+        "R": 216,
+        "J": 63,
+        "largest": 4,
+        "unused": 2,
+        "confined": true,
+        "failures": [
+          "M",
+          "R",
+          "J"
+        ]
+      },
+      "trim_plus_global_cut_forecast": {
+        "MAPW": false,
+        "M": 9,
+        "R": 216,
+        "J": 63,
+        "largest": 4,
+        "unused": 2,
+        "confined": true,
+        "failures": [
+          "M",
+          "R",
+          "J"
+        ]
+      },
+      "ciphertext": {
+        "MAPW": false,
+        "M": 9,
+        "R": 226,
+        "J": 67,
+        "largest": 4,
+        "unused": 2,
+        "confined": true,
+        "failures": [
+          "M",
+          "R",
+          "J"
+        ]
+      },
+      "discovery_tags": [
+        "COMPATIBLE_TRANSIENT_OR_LEFT_EXTENSION",
+        "FORCED_CORE_ENDPOINTS",
+        "ISOMORPH_SPANS_PLAINTEXT_MISMATCH",
+        "RIGHT_EXTENSION_AFTER_COPY"
+      ],
+      "core_filters": {}
+    },
+    {
+      "set_id": 149,
+      "side": "plaintext_only",
+      "cause": "MEMORY_TRIM_ERODES_MAP",
+      "plaintext": {
+        "MAPW": true,
+        "M": 18,
+        "R": 373,
+        "J": 107,
+        "largest": 4,
+        "unused": 2,
+        "confined": true,
+        "failures": []
+      },
+      "memory_trim_counterfactual": {
+        "MAPW": false,
+        "M": 9,
+        "R": 181,
+        "J": 52,
+        "largest": 4,
+        "unused": 2,
+        "confined": true,
+        "failures": [
+          "M",
+          "R",
+          "J"
+        ]
+      },
+      "trim_plus_global_cut_forecast": {
+        "MAPW": false,
+        "M": 9,
+        "R": 181,
+        "J": 52,
+        "largest": 4,
+        "unused": 2,
+        "confined": true,
+        "failures": [
+          "M",
+          "R",
+          "J"
+        ]
+      },
+      "ciphertext": {
+        "MAPW": false,
+        "M": 3,
+        "R": 99,
+        "J": 35,
+        "largest": 3,
+        "unused": 6,
+        "confined": true,
+        "failures": [
+          "M",
+          "R",
+          "J"
+        ]
+      },
+      "discovery_tags": [
+        "COMPATIBLE_TRANSIENT_OR_LEFT_EXTENSION",
+        "ISOMORPH_SPANS_PLAINTEXT_MISMATCH",
+        "NO_LENGTH24_FORCED_CORE_CHANCE_OR_SHORT_COPY",
+        "RIGHT_EXTENSION_AFTER_COPY"
+      ],
+      "core_filters": {
+        "richness_lt3": 9
+      }
+    },
+    {
+      "set_id": 154,
+      "side": "plaintext_only",
+      "cause": "MEMORY_TRIM_ERODES_MAP",
+      "plaintext": {
+        "MAPW": true,
+        "M": 18,
+        "R": 383,
+        "J": 110,
+        "largest": 5,
+        "unused": 2,
+        "confined": true,
+        "failures": []
+      },
+      "memory_trim_counterfactual": {
+        "MAPW": false,
+        "M": 10,
+        "R": 231,
+        "J": 77,
+        "largest": 4,
+        "unused": 2,
+        "confined": true,
+        "failures": [
+          "M",
+          "R",
+          "J"
+        ]
+      },
+      "trim_plus_global_cut_forecast": {
+        "MAPW": false,
+        "M": 10,
+        "R": 231,
+        "J": 77,
+        "largest": 4,
+        "unused": 2,
+        "confined": true,
+        "failures": [
+          "M",
+          "R",
+          "J"
+        ]
+      },
+      "ciphertext": {
+        "MAPW": false,
+        "M": 16,
+        "R": 392,
+        "J": 106,
+        "largest": 22,
+        "unused": 2,
+        "confined": true,
+        "failures": [
+          "largest"
+        ]
+      },
+      "discovery_tags": [
+        "COMPATIBLE_TRANSIENT_OR_LEFT_EXTENSION",
+        "FORCED_CORE_ENDPOINTS",
+        "ISOMORPH_SPANS_PLAINTEXT_MISMATCH",
+        "NO_LENGTH24_FORCED_CORE_CHANCE_OR_SHORT_COPY",
+        "RIGHT_EXTENSION_AFTER_COPY"
+      ],
+      "core_filters": {}
+    },
+    {
+      "set_id": 155,
+      "side": "ciphertext_only",
+      "cause": "DISCOVERY_EXTENSIONS_OR_CHANCE_RESCUE_MAP",
+      "plaintext": {
+        "MAPW": false,
+        "M": 20,
+        "R": 439,
+        "J": 119,
+        "largest": 4,
+        "unused": 1,
+        "confined": false,
+        "failures": [
+          "unused",
+          "confinement",
+          "R"
+        ]
+      },
+      "memory_trim_counterfactual": {
+        "MAPW": false,
+        "M": 15,
+        "R": 358,
+        "J": 110,
+        "largest": 4,
+        "unused": 1,
+        "confined": false,
+        "failures": [
+          "unused",
+          "confinement"
+        ]
+      },
+      "trim_plus_global_cut_forecast": {
+        "MAPW": false,
+        "M": 15,
+        "R": 358,
+        "J": 110,
+        "largest": 4,
+        "unused": 1,
+        "confined": false,
+        "failures": [
+          "unused",
+          "confinement"
+        ]
+      },
+      "ciphertext": {
+        "MAPW": true,
+        "M": 12,
+        "R": 361,
+        "J": 121,
+        "largest": 5,
+        "unused": 2,
+        "confined": true,
+        "failures": []
+      },
+      "discovery_tags": [
+        "COMPATIBLE_TRANSIENT_OR_LEFT_EXTENSION",
+        "FORCED_CORE_ENDPOINTS",
+        "ISOMORPH_SPANS_PLAINTEXT_MISMATCH",
+        "RIGHT_EXTENSION_AFTER_COPY"
+      ],
+      "core_filters": {
+        "richness_lt3": 3
+      }
+    },
+    {
+      "set_id": 160,
+      "side": "plaintext_only",
+      "cause": "MEMORY_TRIM_ERODES_MAP",
+      "plaintext": {
+        "MAPW": true,
+        "M": 14,
+        "R": 352,
+        "J": 101,
+        "largest": 4,
+        "unused": 2,
+        "confined": true,
+        "failures": []
+      },
+      "memory_trim_counterfactual": {
+        "MAPW": false,
+        "M": 9,
+        "R": 281,
+        "J": 95,
+        "largest": 4,
+        "unused": 2,
+        "confined": true,
+        "failures": [
+          "M",
+          "R",
+          "J"
+        ]
+      },
+      "trim_plus_global_cut_forecast": {
+        "MAPW": false,
+        "M": 9,
+        "R": 281,
+        "J": 95,
+        "largest": 4,
+        "unused": 2,
+        "confined": true,
+        "failures": [
+          "M",
+          "R",
+          "J"
+        ]
+      },
+      "ciphertext": {
+        "MAPW": false,
+        "M": 11,
+        "R": 361,
+        "J": 119,
+        "largest": 5,
+        "unused": 2,
+        "confined": true,
+        "failures": [
+          "M"
+        ]
+      },
+      "discovery_tags": [
+        "COMPATIBLE_TRANSIENT_OR_LEFT_EXTENSION",
+        "FORCED_CORE_ENDPOINTS",
+        "ISOMORPH_SPANS_PLAINTEXT_MISMATCH",
+        "NO_LENGTH24_FORCED_CORE_CHANCE_OR_SHORT_COPY",
+        "RIGHT_EXTENSION_AFTER_COPY"
+      ],
+      "core_filters": {}
+    },
+    {
+      "set_id": 168,
+      "side": "plaintext_only",
+      "cause": "MEMORY_TRIM_ERODES_MAP",
+      "plaintext": {
+        "MAPW": true,
+        "M": 18,
+        "R": 376,
+        "J": 109,
+        "largest": 5,
+        "unused": 2,
+        "confined": true,
+        "failures": []
+      },
+      "memory_trim_counterfactual": {
+        "MAPW": false,
+        "M": 10,
+        "R": 224,
+        "J": 76,
+        "largest": 4,
+        "unused": 2,
+        "confined": true,
+        "failures": [
+          "M",
+          "R",
+          "J"
+        ]
+      },
+      "trim_plus_global_cut_forecast": {
+        "MAPW": false,
+        "M": 10,
+        "R": 224,
+        "J": 76,
+        "largest": 4,
+        "unused": 2,
+        "confined": true,
+        "failures": [
+          "M",
+          "R",
+          "J"
+        ]
+      },
+      "ciphertext": {
+        "MAPW": false,
+        "M": 6,
+        "R": 154,
+        "J": 52,
+        "largest": 3,
+        "unused": 6,
+        "confined": true,
+        "failures": [
+          "M",
+          "R",
+          "J"
+        ]
+      },
+      "discovery_tags": [
+        "COMPATIBLE_TRANSIENT_OR_LEFT_EXTENSION",
+        "FORCED_CORE_ENDPOINTS",
+        "ISOMORPH_SPANS_PLAINTEXT_MISMATCH",
+        "NO_LENGTH24_FORCED_CORE_CHANCE_OR_SHORT_COPY",
+        "RIGHT_EXTENSION_AFTER_COPY"
+      ],
+      "core_filters": {
+        "richness_lt3": 6
+      }
+    },
+    {
+      "set_id": 170,
+      "side": "plaintext_only",
+      "cause": "MEMORY_TRIM_ERODES_MAP",
+      "plaintext": {
+        "MAPW": true,
+        "M": 16,
+        "R": 397,
+        "J": 120,
+        "largest": 4,
+        "unused": 2,
+        "confined": true,
+        "failures": []
+      },
+      "memory_trim_counterfactual": {
+        "MAPW": false,
+        "M": 15,
+        "R": 317,
+        "J": 88,
+        "largest": 4,
+        "unused": 2,
+        "confined": true,
+        "failures": [
+          "R",
+          "J"
+        ]
+      },
+      "trim_plus_global_cut_forecast": {
+        "MAPW": false,
+        "M": 15,
+        "R": 317,
+        "J": 88,
+        "largest": 4,
+        "unused": 2,
+        "confined": true,
+        "failures": [
+          "R",
+          "J"
+        ]
+      },
+      "ciphertext": {
+        "MAPW": false,
+        "M": 14,
+        "R": 368,
+        "J": 123,
+        "largest": 4,
+        "unused": 2,
+        "confined": true,
+        "failures": [
+          "J"
+        ]
+      },
+      "discovery_tags": [
+        "COMPATIBLE_TRANSIENT_OR_LEFT_EXTENSION",
+        "FORCED_CORE_ENDPOINTS",
+        "ISOMORPH_SPANS_PLAINTEXT_MISMATCH",
+        "NO_LENGTH24_FORCED_CORE_CHANCE_OR_SHORT_COPY",
+        "RIGHT_EXTENSION_AFTER_COPY"
+      ],
+      "core_filters": {
+        "richness_lt3": 2
+      }
+    },
+    {
+      "set_id": 172,
+      "side": "plaintext_only",
+      "cause": "MEMORY_TRIM_ERODES_MAP",
+      "plaintext": {
+        "MAPW": true,
+        "M": 17,
+        "R": 356,
+        "J": 101,
+        "largest": 5,
+        "unused": 2,
+        "confined": true,
+        "failures": []
+      },
+      "memory_trim_counterfactual": {
+        "MAPW": false,
+        "M": 6,
+        "R": 151,
+        "J": 50,
+        "largest": 4,
+        "unused": 5,
+        "confined": true,
+        "failures": [
+          "M",
+          "R",
+          "J"
+        ]
+      },
+      "trim_plus_global_cut_forecast": {
+        "MAPW": false,
+        "M": 6,
+        "R": 151,
+        "J": 50,
+        "largest": 4,
+        "unused": 5,
+        "confined": true,
+        "failures": [
+          "M",
+          "R",
+          "J"
+        ]
+      },
+      "ciphertext": {
+        "MAPW": false,
+        "M": 14,
+        "R": 307,
+        "J": 82,
+        "largest": 23,
+        "unused": 2,
+        "confined": true,
+        "failures": [
+          "largest",
+          "R",
+          "J"
+        ]
+      },
+      "discovery_tags": [
+        "COMPATIBLE_TRANSIENT_OR_LEFT_EXTENSION",
+        "FORCED_CORE_ENDPOINTS",
+        "ISOMORPH_SPANS_PLAINTEXT_MISMATCH",
+        "NO_LENGTH24_FORCED_CORE_CHANCE_OR_SHORT_COPY",
+        "RIGHT_EXTENSION_AFTER_COPY"
+      ],
+      "core_filters": {}
+    },
+    {
+      "set_id": 178,
+      "side": "plaintext_only",
+      "cause": "MEMORY_TRIM_ERODES_MAP",
+      "plaintext": {
+        "MAPW": true,
+        "M": 18,
+        "R": 388,
+        "J": 113,
+        "largest": 4,
+        "unused": 2,
+        "confined": true,
+        "failures": []
+      },
+      "memory_trim_counterfactual": {
+        "MAPW": false,
+        "M": 4,
+        "R": 142,
+        "J": 56,
+        "largest": 3,
+        "unused": 4,
+        "confined": true,
+        "failures": [
+          "M",
+          "R",
+          "J"
+        ]
+      },
+      "trim_plus_global_cut_forecast": {
+        "MAPW": false,
+        "M": 4,
+        "R": 142,
+        "J": 56,
+        "largest": 3,
+        "unused": 4,
+        "confined": true,
+        "failures": [
+          "M",
+          "R",
+          "J"
+        ]
+      },
+      "ciphertext": {
+        "MAPW": false,
+        "M": 9,
+        "R": 208,
+        "J": 62,
+        "largest": 4,
+        "unused": 2,
+        "confined": true,
+        "failures": [
+          "M",
+          "R",
+          "J"
+        ]
+      },
+      "discovery_tags": [
+        "COMPATIBLE_TRANSIENT_OR_LEFT_EXTENSION",
+        "FORCED_CORE_ENDPOINTS",
+        "ISOMORPH_SPANS_PLAINTEXT_MISMATCH",
+        "NO_LENGTH24_FORCED_CORE_CHANCE_OR_SHORT_COPY",
+        "RIGHT_EXTENSION_AFTER_COPY"
+      ],
+      "core_filters": {}
+    },
+    {
+      "set_id": 184,
+      "side": "plaintext_only",
+      "cause": "MEMORY_TRIM_ERODES_MAP",
+      "plaintext": {
+        "MAPW": true,
+        "M": 18,
+        "R": 374,
+        "J": 107,
+        "largest": 5,
+        "unused": 2,
+        "confined": true,
+        "failures": []
+      },
+      "memory_trim_counterfactual": {
+        "MAPW": false,
+        "M": 15,
+        "R": 270,
+        "J": 75,
+        "largest": 4,
+        "unused": 2,
+        "confined": true,
+        "failures": [
+          "R",
+          "J"
+        ]
+      },
+      "trim_plus_global_cut_forecast": {
+        "MAPW": false,
+        "M": 15,
+        "R": 270,
+        "J": 75,
+        "largest": 4,
+        "unused": 2,
+        "confined": true,
+        "failures": [
+          "R",
+          "J"
+        ]
+      },
+      "ciphertext": {
+        "MAPW": false,
+        "M": 12,
+        "R": 269,
+        "J": 82,
+        "largest": 5,
+        "unused": 2,
+        "confined": true,
+        "failures": [
+          "R",
+          "J"
+        ]
+      },
+      "discovery_tags": [
+        "COMPATIBLE_TRANSIENT_OR_LEFT_EXTENSION",
+        "FORCED_CORE_ENDPOINTS",
+        "ISOMORPH_SPANS_PLAINTEXT_MISMATCH",
+        "NO_LENGTH24_FORCED_CORE_CHANCE_OR_SHORT_COPY",
+        "RIGHT_EXTENSION_AFTER_COPY"
+      ],
+      "core_filters": {
+        "richness_lt3": 6
+      }
+    },
+    {
+      "set_id": 185,
+      "side": "plaintext_only",
+      "cause": "MEMORY_TRIM_ERODES_MAP",
+      "plaintext": {
+        "MAPW": true,
+        "M": 17,
+        "R": 390,
+        "J": 113,
+        "largest": 5,
+        "unused": 2,
+        "confined": true,
+        "failures": []
+      },
+      "memory_trim_counterfactual": {
+        "MAPW": false,
+        "M": 12,
+        "R": 308,
+        "J": 104,
+        "largest": 4,
+        "unused": 2,
+        "confined": true,
+        "failures": [
+          "R"
+        ]
+      },
+      "trim_plus_global_cut_forecast": {
+        "MAPW": false,
+        "M": 12,
+        "R": 308,
+        "J": 104,
+        "largest": 4,
+        "unused": 2,
+        "confined": true,
+        "failures": [
+          "R"
+        ]
+      },
+      "ciphertext": {
+        "MAPW": false,
+        "M": 14,
+        "R": 316,
+        "J": 89,
+        "largest": 5,
+        "unused": 2,
+        "confined": true,
+        "failures": [
+          "R",
+          "J"
+        ]
+      },
+      "discovery_tags": [
+        "COMPATIBLE_TRANSIENT_OR_LEFT_EXTENSION",
+        "FORCED_CORE_ENDPOINTS",
+        "ISOMORPH_SPANS_PLAINTEXT_MISMATCH",
+        "NO_LENGTH24_FORCED_CORE_CHANCE_OR_SHORT_COPY",
+        "RIGHT_EXTENSION_AFTER_COPY"
+      ],
+      "core_filters": {
+        "richness_lt3": 3
+      }
+    },
+    {
+      "set_id": 194,
+      "side": "plaintext_only",
+      "cause": "MEMORY_TRIM_ERODES_MAP",
+      "plaintext": {
+        "MAPW": true,
+        "M": 14,
+        "R": 329,
+        "J": 102,
+        "largest": 5,
+        "unused": 2,
+        "confined": true,
+        "failures": []
+      },
+      "memory_trim_counterfactual": {
+        "MAPW": false,
+        "M": 3,
+        "R": 78,
+        "J": 26,
+        "largest": 3,
+        "unused": 6,
+        "confined": true,
+        "failures": [
+          "M",
+          "R",
+          "J"
+        ]
+      },
+      "trim_plus_global_cut_forecast": {
+        "MAPW": false,
+        "M": 3,
+        "R": 78,
+        "J": 26,
+        "largest": 3,
+        "unused": 6,
+        "confined": true,
+        "failures": [
+          "M",
+          "R",
+          "J"
+        ]
+      },
+      "ciphertext": {
+        "MAPW": false,
+        "M": 12,
+        "R": 298,
+        "J": 65,
+        "largest": 8,
+        "unused": 2,
+        "confined": true,
+        "failures": [
+          "largest",
+          "R",
+          "J"
+        ]
+      },
+      "discovery_tags": [
+        "COMPATIBLE_TRANSIENT_OR_LEFT_EXTENSION",
+        "FORCED_CORE_ENDPOINTS",
+        "ISOMORPH_SPANS_PLAINTEXT_MISMATCH",
+        "NO_LENGTH24_FORCED_CORE_CHANCE_OR_SHORT_COPY",
+        "RIGHT_EXTENSION_AFTER_COPY"
+      ],
+      "core_filters": {}
+    },
+    {
+      "set_id": 205,
+      "side": "ciphertext_only",
+      "cause": "DISCOVERY_EXTENSIONS_OR_CHANCE_RESCUE_MAP",
+      "plaintext": {
+        "MAPW": false,
+        "M": 18,
+        "R": 425,
+        "J": 120,
+        "largest": 4,
+        "unused": 2,
+        "confined": true,
+        "failures": [
+          "R"
+        ]
+      },
+      "memory_trim_counterfactual": {
+        "MAPW": false,
+        "M": 12,
+        "R": 248,
+        "J": 63,
+        "largest": 4,
+        "unused": 5,
+        "confined": true,
+        "failures": [
+          "R",
+          "J"
+        ]
+      },
+      "trim_plus_global_cut_forecast": {
+        "MAPW": false,
+        "M": 12,
+        "R": 248,
+        "J": 63,
+        "largest": 4,
+        "unused": 5,
+        "confined": true,
+        "failures": [
+          "R",
+          "J"
+        ]
+      },
+      "ciphertext": {
+        "MAPW": true,
+        "M": 14,
+        "R": 371,
+        "J": 115,
+        "largest": 4,
+        "unused": 2,
+        "confined": true,
+        "failures": []
+      },
+      "discovery_tags": [
+        "COMPATIBLE_TRANSIENT_OR_LEFT_EXTENSION",
+        "FORCED_CORE_ENDPOINTS",
+        "ISOMORPH_SPANS_PLAINTEXT_MISMATCH",
+        "NO_LENGTH24_FORCED_CORE_CHANCE_OR_SHORT_COPY",
+        "RIGHT_EXTENSION_AFTER_COPY"
+      ],
+      "core_filters": {}
+    },
+    {
+      "set_id": 225,
+      "side": "plaintext_only",
+      "cause": "MEMORY_TRIM_ERODES_MAP",
+      "plaintext": {
+        "MAPW": true,
+        "M": 18,
+        "R": 378,
+        "J": 114,
+        "largest": 4,
+        "unused": 2,
+        "confined": true,
+        "failures": []
+      },
+      "memory_trim_counterfactual": {
+        "MAPW": false,
+        "M": 4,
+        "R": 138,
+        "J": 56,
+        "largest": 3,
+        "unused": 4,
+        "confined": true,
+        "failures": [
+          "M",
+          "R",
+          "J"
+        ]
+      },
+      "trim_plus_global_cut_forecast": {
+        "MAPW": false,
+        "M": 4,
+        "R": 138,
+        "J": 56,
+        "largest": 3,
+        "unused": 4,
+        "confined": true,
+        "failures": [
+          "M",
+          "R",
+          "J"
+        ]
+      },
+      "ciphertext": {
+        "MAPW": false,
+        "M": 10,
+        "R": 308,
+        "J": 116,
+        "largest": 4,
+        "unused": 3,
+        "confined": true,
+        "failures": [
+          "M",
+          "R"
+        ]
+      },
+      "discovery_tags": [
+        "COMPATIBLE_TRANSIENT_OR_LEFT_EXTENSION",
+        "FORCED_CORE_ENDPOINTS",
+        "ISOMORPH_SPANS_PLAINTEXT_MISMATCH",
+        "NO_LENGTH24_FORCED_CORE_CHANCE_OR_SHORT_COPY",
+        "RIGHT_EXTENSION_AFTER_COPY"
+      ],
+      "core_filters": {}
+    },
+    {
+      "set_id": 238,
+      "side": "plaintext_only",
+      "cause": "MEMORY_TRIM_ERODES_MAP",
+      "plaintext": {
+        "MAPW": true,
+        "M": 15,
+        "R": 352,
+        "J": 106,
+        "largest": 4,
+        "unused": 2,
+        "confined": true,
+        "failures": []
+      },
+      "memory_trim_counterfactual": {
+        "MAPW": false,
+        "M": 7,
+        "R": 210,
+        "J": 74,
+        "largest": 4,
+        "unused": 3,
+        "confined": true,
+        "failures": [
+          "M",
+          "R",
+          "J"
+        ]
+      },
+      "trim_plus_global_cut_forecast": {
+        "MAPW": false,
+        "M": 7,
+        "R": 210,
+        "J": 74,
+        "largest": 4,
+        "unused": 3,
+        "confined": true,
+        "failures": [
+          "M",
+          "R",
+          "J"
+        ]
+      },
+      "ciphertext": {
+        "MAPW": false,
+        "M": 1,
+        "R": 88,
+        "J": 44,
+        "largest": 2,
+        "unused": 7,
+        "confined": true,
+        "failures": [
+          "M",
+          "R",
+          "J"
+        ]
+      },
+      "discovery_tags": [
+        "ISOMORPH_SPANS_PLAINTEXT_MISMATCH",
+        "RIGHT_EXTENSION_AFTER_COPY"
+      ],
+      "core_filters": {
+        "richness_lt3": 6
+      }
+    },
+    {
+      "set_id": 264,
+      "side": "ciphertext_only",
+      "cause": "DISCOVERY_EXTENSIONS_OR_CHANCE_RESCUE_MAP",
+      "plaintext": {
+        "MAPW": false,
+        "M": 18,
+        "R": 410,
+        "J": 117,
+        "largest": 6,
+        "unused": 2,
+        "confined": true,
+        "failures": [
+          "largest",
+          "R"
+        ]
+      },
+      "memory_trim_counterfactual": {
+        "MAPW": false,
+        "M": 12,
+        "R": 279,
+        "J": 84,
+        "largest": 4,
+        "unused": 2,
+        "confined": true,
+        "failures": [
+          "R",
+          "J"
+        ]
+      },
+      "trim_plus_global_cut_forecast": {
+        "MAPW": false,
+        "M": 12,
+        "R": 279,
+        "J": 84,
+        "largest": 4,
+        "unused": 2,
+        "confined": true,
+        "failures": [
+          "R",
+          "J"
+        ]
+      },
+      "ciphertext": {
+        "MAPW": true,
+        "M": 15,
+        "R": 388,
+        "J": 122,
+        "largest": 4,
+        "unused": 2,
+        "confined": true,
+        "failures": []
+      },
+      "discovery_tags": [
+        "COMPATIBLE_TRANSIENT_OR_LEFT_EXTENSION",
+        "FORCED_CORE_ENDPOINTS",
+        "ISOMORPH_SPANS_PLAINTEXT_MISMATCH",
+        "NO_LENGTH24_FORCED_CORE_CHANCE_OR_SHORT_COPY",
+        "RIGHT_EXTENSION_AFTER_COPY"
+      ],
+      "core_filters": {}
+    },
+    {
+      "set_id": 296,
+      "side": "ciphertext_only",
+      "cause": "DISCOVERY_EXTENSIONS_OR_CHANCE_RESCUE_MAP",
+      "plaintext": {
+        "MAPW": false,
+        "M": 17,
+        "R": 413,
+        "J": 117,
+        "largest": 4,
+        "unused": 1,
+        "confined": false,
+        "failures": [
+          "unused",
+          "confinement",
+          "R"
+        ]
+      },
+      "memory_trim_counterfactual": {
+        "MAPW": false,
+        "M": 12,
+        "R": 238,
+        "J": 60,
+        "largest": 4,
+        "unused": 5,
+        "confined": true,
+        "failures": [
+          "R",
+          "J"
+        ]
+      },
+      "trim_plus_global_cut_forecast": {
+        "MAPW": false,
+        "M": 12,
+        "R": 238,
+        "J": 60,
+        "largest": 4,
+        "unused": 5,
+        "confined": true,
+        "failures": [
+          "R",
+          "J"
+        ]
+      },
+      "ciphertext": {
+        "MAPW": true,
+        "M": 15,
+        "R": 351,
+        "J": 100,
+        "largest": 5,
+        "unused": 2,
+        "confined": true,
+        "failures": []
+      },
+      "discovery_tags": [
+        "COMPATIBLE_TRANSIENT_OR_LEFT_EXTENSION",
+        "FORCED_CORE_ENDPOINTS",
+        "ISOMORPH_SPANS_PLAINTEXT_MISMATCH",
+        "NO_LENGTH24_FORCED_CORE_CHANCE_OR_SHORT_COPY",
+        "RIGHT_EXTENSION_AFTER_COPY"
+      ],
+      "core_filters": {}
+    },
+    {
+      "set_id": 305,
+      "side": "ciphertext_only",
+      "cause": "DISCOVERY_EXTENSIONS_OR_CHANCE_RESCUE_MAP",
+      "plaintext": {
+        "MAPW": false,
+        "M": 18,
+        "R": 420,
+        "J": 120,
+        "largest": 4,
+        "unused": 2,
+        "confined": true,
+        "failures": [
+          "R"
+        ]
+      },
+      "memory_trim_counterfactual": {
+        "MAPW": false,
+        "M": 15,
+        "R": 313,
+        "J": 86,
+        "largest": 4,
+        "unused": 2,
+        "confined": true,
+        "failures": [
+          "R",
+          "J"
+        ]
+      },
+      "trim_plus_global_cut_forecast": {
+        "MAPW": false,
+        "M": 15,
+        "R": 313,
+        "J": 86,
+        "largest": 4,
+        "unused": 2,
+        "confined": true,
+        "failures": [
+          "R",
+          "J"
+        ]
+      },
+      "ciphertext": {
+        "MAPW": true,
+        "M": 15,
+        "R": 358,
+        "J": 101,
+        "largest": 5,
+        "unused": 2,
+        "confined": true,
+        "failures": []
+      },
+      "discovery_tags": [
+        "COMPATIBLE_TRANSIENT_OR_LEFT_EXTENSION",
+        "FORCED_CORE_ENDPOINTS",
+        "ISOMORPH_SPANS_PLAINTEXT_MISMATCH",
+        "RIGHT_EXTENSION_AFTER_COPY"
+      ],
+      "core_filters": {}
+    },
+    {
+      "set_id": 319,
+      "side": "ciphertext_only",
+      "cause": "MEMORY_TRIM_REPAIRS_SOURCE_OVERCOVERAGE",
+      "plaintext": {
+        "MAPW": false,
+        "M": 18,
+        "R": 424,
+        "J": 120,
+        "largest": 5,
+        "unused": 2,
+        "confined": true,
+        "failures": [
+          "R"
+        ]
+      },
+      "memory_trim_counterfactual": {
+        "MAPW": true,
+        "M": 14,
+        "R": 362,
+        "J": 111,
+        "largest": 4,
+        "unused": 2,
+        "confined": true,
+        "failures": []
+      },
+      "trim_plus_global_cut_forecast": {
+        "MAPW": true,
+        "M": 14,
+        "R": 362,
+        "J": 111,
+        "largest": 4,
+        "unused": 2,
+        "confined": true,
+        "failures": []
+      },
+      "ciphertext": {
+        "MAPW": true,
+        "M": 16,
+        "R": 392,
+        "J": 122,
+        "largest": 4,
+        "unused": 2,
+        "confined": true,
+        "failures": []
+      },
+      "discovery_tags": [
+        "COMPATIBLE_TRANSIENT_OR_LEFT_EXTENSION",
+        "FORCED_CORE_ENDPOINTS",
+        "ISOMORPH_SPANS_PLAINTEXT_MISMATCH",
+        "NO_LENGTH24_FORCED_CORE_CHANCE_OR_SHORT_COPY",
+        "RIGHT_EXTENSION_AFTER_COPY"
+      ],
+      "core_filters": {
+        "richness_lt3": 2
+      }
+    },
+    {
+      "set_id": 322,
+      "side": "plaintext_only",
+      "cause": "MEMORY_TRIM_ERODES_MAP",
+      "plaintext": {
+        "MAPW": true,
+        "M": 18,
+        "R": 376,
+        "J": 109,
+        "largest": 4,
+        "unused": 2,
+        "confined": true,
+        "failures": []
+      },
+      "memory_trim_counterfactual": {
+        "MAPW": false,
+        "M": 10,
+        "R": 220,
+        "J": 73,
+        "largest": 4,
+        "unused": 2,
+        "confined": true,
+        "failures": [
+          "M",
+          "R",
+          "J"
+        ]
+      },
+      "trim_plus_global_cut_forecast": {
+        "MAPW": false,
+        "M": 10,
+        "R": 220,
+        "J": 73,
+        "largest": 4,
+        "unused": 2,
+        "confined": true,
+        "failures": [
+          "M",
+          "R",
+          "J"
+        ]
+      },
+      "ciphertext": {
+        "MAPW": false,
+        "M": 15,
+        "R": 360,
+        "J": 110,
+        "largest": 7,
+        "unused": 2,
+        "confined": true,
+        "failures": [
+          "largest"
+        ]
+      },
+      "discovery_tags": [
+        "COMPATIBLE_TRANSIENT_OR_LEFT_EXTENSION",
+        "ISOMORPH_SPANS_PLAINTEXT_MISMATCH",
+        "NO_LENGTH24_FORCED_CORE_CHANCE_OR_SHORT_COPY",
+        "RIGHT_EXTENSION_AFTER_COPY"
+      ],
+      "core_filters": {}
+    },
+    {
+      "set_id": 340,
+      "side": "plaintext_only",
+      "cause": "MEMORY_TRIM_ERODES_MAP",
+      "plaintext": {
+        "MAPW": true,
+        "M": 18,
+        "R": 379,
+        "J": 110,
+        "largest": 5,
+        "unused": 2,
+        "confined": true,
+        "failures": []
+      },
+      "memory_trim_counterfactual": {
+        "MAPW": false,
+        "M": 6,
+        "R": 162,
+        "J": 54,
+        "largest": 3,
+        "unused": 6,
+        "confined": true,
+        "failures": [
+          "M",
+          "R",
+          "J"
+        ]
+      },
+      "trim_plus_global_cut_forecast": {
+        "MAPW": false,
+        "M": 6,
+        "R": 162,
+        "J": 54,
+        "largest": 3,
+        "unused": 6,
+        "confined": true,
+        "failures": [
+          "M",
+          "R",
+          "J"
+        ]
+      },
+      "ciphertext": {
+        "MAPW": false,
+        "M": 6,
+        "R": 177,
+        "J": 56,
+        "largest": 14,
+        "unused": 6,
+        "confined": true,
+        "failures": [
+          "M",
+          "largest",
+          "R",
+          "J"
+        ]
+      },
+      "discovery_tags": [
+        "COMPATIBLE_TRANSIENT_OR_LEFT_EXTENSION",
+        "FORCED_CORE_ENDPOINTS",
+        "ISOMORPH_SPANS_PLAINTEXT_MISMATCH",
+        "RIGHT_EXTENSION_AFTER_COPY"
+      ],
+      "core_filters": {}
+    },
+    {
+      "set_id": 353,
+      "side": "plaintext_only",
+      "cause": "MEMORY_TRIM_ERODES_MAP",
+      "plaintext": {
+        "MAPW": true,
+        "M": 18,
+        "R": 352,
+        "J": 101,
+        "largest": 5,
+        "unused": 2,
+        "confined": true,
+        "failures": []
+      },
+      "memory_trim_counterfactual": {
+        "MAPW": false,
+        "M": 0,
+        "R": 0,
+        "J": 0,
+        "largest": 0,
+        "unused": 9,
+        "confined": true,
+        "failures": [
+          "M",
+          "R",
+          "J"
+        ]
+      },
+      "trim_plus_global_cut_forecast": {
+        "MAPW": false,
+        "M": 0,
+        "R": 0,
+        "J": 0,
+        "largest": 0,
+        "unused": 9,
+        "confined": true,
+        "failures": [
+          "M",
+          "R",
+          "J"
+        ]
+      },
+      "ciphertext": {
+        "MAPW": false,
+        "M": 3,
+        "R": 78,
+        "J": 27,
+        "largest": 3,
+        "unused": 6,
+        "confined": true,
+        "failures": [
+          "M",
+          "R",
+          "J"
+        ]
+      },
+      "discovery_tags": [
+        "COMPATIBLE_TRANSIENT_OR_LEFT_EXTENSION",
+        "ISOMORPH_SPANS_PLAINTEXT_MISMATCH",
+        "NO_LENGTH24_FORCED_CORE_CHANCE_OR_SHORT_COPY",
+        "RIGHT_EXTENSION_AFTER_COPY"
+      ],
+      "core_filters": {}
+    },
+    {
+      "set_id": 364,
+      "side": "plaintext_only",
+      "cause": "MEMORY_TRIM_ERODES_MAP",
+      "plaintext": {
+        "MAPW": true,
+        "M": 17,
+        "R": 375,
+        "J": 109,
+        "largest": 5,
+        "unused": 2,
+        "confined": true,
+        "failures": []
+      },
+      "memory_trim_counterfactual": {
+        "MAPW": false,
+        "M": 4,
+        "R": 181,
+        "J": 76,
+        "largest": 3,
+        "unused": 4,
+        "confined": true,
+        "failures": [
+          "M",
+          "R",
+          "J"
+        ]
+      },
+      "trim_plus_global_cut_forecast": {
+        "MAPW": false,
+        "M": 4,
+        "R": 181,
+        "J": 76,
+        "largest": 3,
+        "unused": 4,
+        "confined": true,
+        "failures": [
+          "M",
+          "R",
+          "J"
+        ]
+      },
+      "ciphertext": {
+        "MAPW": false,
+        "M": 7,
+        "R": 264,
+        "J": 105,
+        "largest": 4,
+        "unused": 4,
+        "confined": true,
+        "failures": [
+          "M",
+          "R"
+        ]
+      },
+      "discovery_tags": [
+        "COMPATIBLE_TRANSIENT_OR_LEFT_EXTENSION",
+        "FORCED_CORE_ENDPOINTS",
+        "ISOMORPH_SPANS_PLAINTEXT_MISMATCH",
+        "NO_LENGTH24_FORCED_CORE_CHANCE_OR_SHORT_COPY",
+        "RIGHT_EXTENSION_AFTER_COPY"
+      ],
+      "core_filters": {}
+    },
+    {
+      "set_id": 388,
+      "side": "plaintext_only",
+      "cause": "MEMORY_TRIM_ERODES_MAP",
+      "plaintext": {
+        "MAPW": true,
+        "M": 15,
+        "R": 375,
+        "J": 106,
+        "largest": 4,
+        "unused": 2,
+        "confined": true,
+        "failures": []
+      },
+      "memory_trim_counterfactual": {
+        "MAPW": false,
+        "M": 9,
+        "R": 215,
+        "J": 55,
+        "largest": 4,
+        "unused": 5,
+        "confined": true,
+        "failures": [
+          "M",
+          "R",
+          "J"
+        ]
+      },
+      "trim_plus_global_cut_forecast": {
+        "MAPW": false,
+        "M": 9,
+        "R": 215,
+        "J": 55,
+        "largest": 4,
+        "unused": 5,
+        "confined": true,
+        "failures": [
+          "M",
+          "R",
+          "J"
+        ]
+      },
+      "ciphertext": {
+        "MAPW": false,
+        "M": 7,
+        "R": 256,
+        "J": 87,
+        "largest": 4,
+        "unused": 3,
+        "confined": true,
+        "failures": [
+          "M",
+          "R",
+          "J"
+        ]
+      },
+      "discovery_tags": [
+        "COMPATIBLE_TRANSIENT_OR_LEFT_EXTENSION",
+        "FORCED_CORE_ENDPOINTS",
+        "ISOMORPH_SPANS_PLAINTEXT_MISMATCH",
+        "NO_LENGTH24_FORCED_CORE_CHANCE_OR_SHORT_COPY",
+        "RIGHT_EXTENSION_AFTER_COPY"
+      ],
+      "core_filters": {
+        "richness_lt3": 3
+      }
+    },
+    {
+      "set_id": 394,
+      "side": "plaintext_only",
+      "cause": "MEMORY_TRIM_ERODES_MAP",
+      "plaintext": {
+        "MAPW": true,
+        "M": 16,
+        "R": 375,
+        "J": 113,
+        "largest": 4,
+        "unused": 2,
+        "confined": true,
+        "failures": []
+      },
+      "memory_trim_counterfactual": {
+        "MAPW": false,
+        "M": 9,
+        "R": 209,
+        "J": 59,
+        "largest": 4,
+        "unused": 2,
+        "confined": true,
+        "failures": [
+          "M",
+          "R",
+          "J"
+        ]
+      },
+      "trim_plus_global_cut_forecast": {
+        "MAPW": false,
+        "M": 9,
+        "R": 209,
+        "J": 59,
+        "largest": 4,
+        "unused": 2,
+        "confined": true,
+        "failures": [
+          "M",
+          "R",
+          "J"
+        ]
+      },
+      "ciphertext": {
+        "MAPW": false,
+        "M": 9,
+        "R": 224,
+        "J": 64,
+        "largest": 4,
+        "unused": 2,
+        "confined": true,
+        "failures": [
+          "M",
+          "R",
+          "J"
+        ]
+      },
+      "discovery_tags": [
+        "COMPATIBLE_TRANSIENT_OR_LEFT_EXTENSION",
+        "FORCED_CORE_ENDPOINTS",
+        "ISOMORPH_SPANS_PLAINTEXT_MISMATCH",
+        "RIGHT_EXTENSION_AFTER_COPY"
+      ],
+      "core_filters": {}
+    },
+    {
+      "set_id": 398,
+      "side": "plaintext_only",
+      "cause": "MEMORY_TRIM_ERODES_MAP",
+      "plaintext": {
+        "MAPW": true,
+        "M": 17,
+        "R": 371,
+        "J": 108,
+        "largest": 4,
+        "unused": 2,
+        "confined": true,
+        "failures": []
+      },
+      "memory_trim_counterfactual": {
+        "MAPW": false,
+        "M": 4,
+        "R": 177,
+        "J": 75,
+        "largest": 3,
+        "unused": 4,
+        "confined": true,
+        "failures": [
+          "M",
+          "R",
+          "J"
+        ]
+      },
+      "trim_plus_global_cut_forecast": {
+        "MAPW": false,
+        "M": 4,
+        "R": 177,
+        "J": 75,
+        "largest": 3,
+        "unused": 4,
+        "confined": true,
+        "failures": [
+          "M",
+          "R",
+          "J"
+        ]
+      },
+      "ciphertext": {
+        "MAPW": false,
+        "M": 5,
+        "R": 229,
+        "J": 88,
+        "largest": 3,
+        "unused": 3,
+        "confined": true,
+        "failures": [
+          "M",
+          "R",
+          "J"
+        ]
+      },
+      "discovery_tags": [
+        "COMPATIBLE_TRANSIENT_OR_LEFT_EXTENSION",
+        "ISOMORPH_SPANS_PLAINTEXT_MISMATCH",
+        "NO_LENGTH24_FORCED_CORE_CHANCE_OR_SHORT_COPY",
+        "RIGHT_EXTENSION_AFTER_COPY"
+      ],
+      "core_filters": {}
+    },
+    {
+      "set_id": 406,
+      "side": "plaintext_only",
+      "cause": "MEMORY_TRIM_ERODES_MAP",
+      "plaintext": {
+        "MAPW": true,
+        "M": 18,
+        "R": 396,
+        "J": 113,
+        "largest": 4,
+        "unused": 2,
+        "confined": true,
+        "failures": []
+      },
+      "memory_trim_counterfactual": {
+        "MAPW": false,
+        "M": 9,
+        "R": 204,
+        "J": 58,
+        "largest": 4,
+        "unused": 2,
+        "confined": true,
+        "failures": [
+          "M",
+          "R",
+          "J"
+        ]
+      },
+      "trim_plus_global_cut_forecast": {
+        "MAPW": false,
+        "M": 9,
+        "R": 204,
+        "J": 58,
+        "largest": 4,
+        "unused": 2,
+        "confined": true,
+        "failures": [
+          "M",
+          "R",
+          "J"
+        ]
+      },
+      "ciphertext": {
+        "MAPW": false,
+        "M": 15,
+        "R": 346,
+        "J": 95,
+        "largest": 7,
+        "unused": 2,
+        "confined": true,
+        "failures": [
+          "largest",
+          "J"
+        ]
+      },
+      "discovery_tags": [
+        "COMPATIBLE_TRANSIENT_OR_LEFT_EXTENSION",
+        "FORCED_CORE_ENDPOINTS",
+        "ISOMORPH_SPANS_PLAINTEXT_MISMATCH",
+        "NO_LENGTH24_FORCED_CORE_CHANCE_OR_SHORT_COPY",
+        "RIGHT_EXTENSION_AFTER_COPY"
+      ],
+      "core_filters": {}
+    },
+    {
+      "set_id": 417,
+      "side": "plaintext_only",
+      "cause": "MEMORY_TRIM_ERODES_MAP",
+      "plaintext": {
+        "MAPW": true,
+        "M": 18,
+        "R": 393,
+        "J": 115,
+        "largest": 4,
+        "unused": 2,
+        "confined": true,
+        "failures": []
+      },
+      "memory_trim_counterfactual": {
+        "MAPW": false,
+        "M": 6,
+        "R": 171,
+        "J": 58,
+        "largest": 3,
+        "unused": 6,
+        "confined": true,
+        "failures": [
+          "M",
+          "R",
+          "J"
+        ]
+      },
+      "trim_plus_global_cut_forecast": {
+        "MAPW": false,
+        "M": 6,
+        "R": 171,
+        "J": 58,
+        "largest": 3,
+        "unused": 6,
+        "confined": true,
+        "failures": [
+          "M",
+          "R",
+          "J"
+        ]
+      },
+      "ciphertext": {
+        "MAPW": false,
+        "M": 5,
+        "R": 206,
+        "J": 90,
+        "largest": 3,
+        "unused": 4,
+        "confined": true,
+        "failures": [
+          "M",
+          "R",
+          "J"
+        ]
+      },
+      "discovery_tags": [
+        "COMPATIBLE_TRANSIENT_OR_LEFT_EXTENSION",
+        "FORCED_CORE_ENDPOINTS",
+        "ISOMORPH_SPANS_PLAINTEXT_MISMATCH",
+        "NO_LENGTH24_FORCED_CORE_CHANCE_OR_SHORT_COPY",
+        "RIGHT_EXTENSION_AFTER_COPY"
+      ],
+      "core_filters": {
+        "richness_lt3": 2
+      }
+    },
+    {
+      "set_id": 423,
+      "side": "plaintext_only",
+      "cause": "MEMORY_TRIM_ERODES_MAP",
+      "plaintext": {
+        "MAPW": true,
+        "M": 18,
+        "R": 384,
+        "J": 112,
+        "largest": 4,
+        "unused": 2,
+        "confined": true,
+        "failures": []
+      },
+      "memory_trim_counterfactual": {
+        "MAPW": false,
+        "M": 6,
+        "R": 169,
+        "J": 57,
+        "largest": 3,
+        "unused": 6,
+        "confined": true,
+        "failures": [
+          "M",
+          "R",
+          "J"
+        ]
+      },
+      "trim_plus_global_cut_forecast": {
+        "MAPW": false,
+        "M": 6,
+        "R": 169,
+        "J": 57,
+        "largest": 3,
+        "unused": 6,
+        "confined": true,
+        "failures": [
+          "M",
+          "R",
+          "J"
+        ]
+      },
+      "ciphertext": {
+        "MAPW": false,
+        "M": 7,
+        "R": 231,
+        "J": 88,
+        "largest": 3,
+        "unused": 4,
+        "confined": true,
+        "failures": [
+          "M",
+          "R",
+          "J"
+        ]
+      },
+      "discovery_tags": [
+        "COMPATIBLE_TRANSIENT_OR_LEFT_EXTENSION",
+        "FORCED_CORE_ENDPOINTS",
+        "ISOMORPH_SPANS_PLAINTEXT_MISMATCH",
+        "NO_LENGTH24_FORCED_CORE_CHANCE_OR_SHORT_COPY",
+        "RIGHT_EXTENSION_AFTER_COPY"
+      ],
+      "core_filters": {}
+    },
+    {
+      "set_id": 447,
+      "side": "ciphertext_only",
+      "cause": "DISCOVERY_EXTENSIONS_OR_CHANCE_RESCUE_MAP",
+      "plaintext": {
+        "MAPW": false,
+        "M": 18,
+        "R": 430,
+        "J": 124,
+        "largest": 4,
+        "unused": 2,
+        "confined": true,
+        "failures": [
+          "R",
+          "J"
+        ]
+      },
+      "memory_trim_counterfactual": {
+        "MAPW": false,
+        "M": 12,
+        "R": 298,
+        "J": 89,
+        "largest": 4,
+        "unused": 2,
+        "confined": true,
+        "failures": [
+          "R",
+          "J"
+        ]
+      },
+      "trim_plus_global_cut_forecast": {
+        "MAPW": false,
+        "M": 12,
+        "R": 298,
+        "J": 89,
+        "largest": 4,
+        "unused": 2,
+        "confined": true,
+        "failures": [
+          "R",
+          "J"
+        ]
+      },
+      "ciphertext": {
+        "MAPW": true,
+        "M": 15,
+        "R": 360,
+        "J": 104,
+        "largest": 5,
+        "unused": 2,
+        "confined": true,
+        "failures": []
+      },
+      "discovery_tags": [
+        "COMPATIBLE_TRANSIENT_OR_LEFT_EXTENSION",
+        "FORCED_CORE_ENDPOINTS",
+        "ISOMORPH_SPANS_PLAINTEXT_MISMATCH",
+        "NO_LENGTH24_FORCED_CORE_CHANCE_OR_SHORT_COPY",
+        "RIGHT_EXTENSION_AFTER_COPY"
+      ],
+      "core_filters": {
+        "richness_lt3": 3
+      }
+    },
+    {
+      "set_id": 453,
+      "side": "plaintext_only",
+      "cause": "MEMORY_TRIM_ERODES_MAP",
+      "plaintext": {
+        "MAPW": true,
+        "M": 16,
+        "R": 352,
+        "J": 107,
+        "largest": 5,
+        "unused": 2,
+        "confined": true,
+        "failures": []
+      },
+      "memory_trim_counterfactual": {
+        "MAPW": false,
+        "M": 9,
+        "R": 185,
+        "J": 54,
+        "largest": 4,
+        "unused": 2,
+        "confined": true,
+        "failures": [
+          "M",
+          "R",
+          "J"
+        ]
+      },
+      "trim_plus_global_cut_forecast": {
+        "MAPW": false,
+        "M": 9,
+        "R": 185,
+        "J": 54,
+        "largest": 4,
+        "unused": 2,
+        "confined": true,
+        "failures": [
+          "M",
+          "R",
+          "J"
+        ]
+      },
+      "ciphertext": {
+        "MAPW": false,
+        "M": 9,
+        "R": 202,
+        "J": 60,
+        "largest": 4,
+        "unused": 2,
+        "confined": true,
+        "failures": [
+          "M",
+          "R",
+          "J"
+        ]
+      },
+      "discovery_tags": [
+        "COMPATIBLE_TRANSIENT_OR_LEFT_EXTENSION",
+        "FORCED_CORE_ENDPOINTS",
+        "ISOMORPH_SPANS_PLAINTEXT_MISMATCH",
+        "RIGHT_EXTENSION_AFTER_COPY"
+      ],
+      "core_filters": {}
+    },
+    {
+      "set_id": 457,
+      "side": "ciphertext_only",
+      "cause": "DISCOVERY_EXTENSIONS_OR_CHANCE_RESCUE_MAP",
+      "plaintext": {
+        "MAPW": false,
+        "M": 18,
+        "R": 435,
+        "J": 126,
+        "largest": 4,
+        "unused": 2,
+        "confined": true,
+        "failures": [
+          "R",
+          "J"
+        ]
+      },
+      "memory_trim_counterfactual": {
+        "MAPW": false,
+        "M": 15,
+        "R": 325,
+        "J": 91,
+        "largest": 4,
+        "unused": 2,
+        "confined": true,
+        "failures": [
+          "R",
+          "J"
+        ]
+      },
+      "trim_plus_global_cut_forecast": {
+        "MAPW": false,
+        "M": 15,
+        "R": 325,
+        "J": 91,
+        "largest": 4,
+        "unused": 2,
+        "confined": true,
+        "failures": [
+          "R",
+          "J"
+        ]
+      },
+      "ciphertext": {
+        "MAPW": true,
+        "M": 15,
+        "R": 351,
+        "J": 102,
+        "largest": 4,
+        "unused": 2,
+        "confined": true,
+        "failures": []
+      },
+      "discovery_tags": [
+        "COMPATIBLE_TRANSIENT_OR_LEFT_EXTENSION",
+        "FORCED_CORE_ENDPOINTS",
+        "ISOMORPH_SPANS_PLAINTEXT_MISMATCH",
+        "NO_LENGTH24_FORCED_CORE_CHANCE_OR_SHORT_COPY",
+        "RIGHT_EXTENSION_AFTER_COPY"
+      ],
+      "core_filters": {}
+    },
+    {
+      "set_id": 466,
+      "side": "plaintext_only",
+      "cause": "MEMORY_TRIM_ERODES_MAP",
+      "plaintext": {
+        "MAPW": true,
+        "M": 18,
+        "R": 372,
+        "J": 106,
+        "largest": 4,
+        "unused": 2,
+        "confined": true,
+        "failures": []
+      },
+      "memory_trim_counterfactual": {
+        "MAPW": false,
+        "M": 7,
+        "R": 154,
+        "J": 51,
+        "largest": 4,
+        "unused": 5,
+        "confined": true,
+        "failures": [
+          "M",
+          "R",
+          "J"
+        ]
+      },
+      "trim_plus_global_cut_forecast": {
+        "MAPW": false,
+        "M": 7,
+        "R": 154,
+        "J": 51,
+        "largest": 4,
+        "unused": 5,
+        "confined": true,
+        "failures": [
+          "M",
+          "R",
+          "J"
+        ]
+      },
+      "ciphertext": {
+        "MAPW": false,
+        "M": 3,
+        "R": 129,
+        "J": 53,
+        "largest": 3,
+        "unused": 4,
+        "confined": true,
+        "failures": [
+          "M",
+          "R",
+          "J"
+        ]
+      },
+      "discovery_tags": [
+        "COMPATIBLE_TRANSIENT_OR_LEFT_EXTENSION",
+        "ISOMORPH_SPANS_PLAINTEXT_MISMATCH",
+        "NO_LENGTH24_FORCED_CORE_CHANCE_OR_SHORT_COPY",
+        "RIGHT_EXTENSION_AFTER_COPY"
+      ],
+      "core_filters": {
+        "richness_lt3": 6
+      }
+    },
+    {
+      "set_id": 467,
+      "side": "plaintext_only",
+      "cause": "MEMORY_TRIM_ERODES_MAP",
+      "plaintext": {
+        "MAPW": true,
+        "M": 18,
+        "R": 384,
+        "J": 112,
+        "largest": 5,
+        "unused": 2,
+        "confined": true,
+        "failures": []
+      },
+      "memory_trim_counterfactual": {
+        "MAPW": false,
+        "M": 6,
+        "R": 169,
+        "J": 57,
+        "largest": 3,
+        "unused": 6,
+        "confined": true,
+        "failures": [
+          "M",
+          "R",
+          "J"
+        ]
+      },
+      "trim_plus_global_cut_forecast": {
+        "MAPW": false,
+        "M": 6,
+        "R": 169,
+        "J": 57,
+        "largest": 3,
+        "unused": 6,
+        "confined": true,
+        "failures": [
+          "M",
+          "R",
+          "J"
+        ]
+      },
+      "ciphertext": {
+        "MAPW": false,
+        "M": 6,
+        "R": 187,
+        "J": 65,
+        "largest": 3,
+        "unused": 6,
+        "confined": true,
+        "failures": [
+          "M",
+          "R",
+          "J"
+        ]
+      },
+      "discovery_tags": [
+        "COMPATIBLE_TRANSIENT_OR_LEFT_EXTENSION",
+        "FORCED_CORE_ENDPOINTS",
+        "ISOMORPH_SPANS_PLAINTEXT_MISMATCH",
+        "RIGHT_EXTENSION_AFTER_COPY"
+      ],
+      "core_filters": {}
+    },
+    {
+      "set_id": 472,
+      "side": "plaintext_only",
+      "cause": "MEMORY_TRIM_ERODES_MAP",
+      "plaintext": {
+        "MAPW": true,
+        "M": 15,
+        "R": 327,
+        "J": 100,
+        "largest": 4,
+        "unused": 2,
+        "confined": true,
+        "failures": []
+      },
+      "memory_trim_counterfactual": {
+        "MAPW": false,
+        "M": 3,
+        "R": 116,
+        "J": 46,
+        "largest": 3,
+        "unused": 6,
+        "confined": true,
+        "failures": [
+          "M",
+          "R",
+          "J"
+        ]
+      },
+      "trim_plus_global_cut_forecast": {
+        "MAPW": false,
+        "M": 3,
+        "R": 116,
+        "J": 46,
+        "largest": 3,
+        "unused": 6,
+        "confined": true,
+        "failures": [
+          "M",
+          "R",
+          "J"
+        ]
+      },
+      "ciphertext": {
+        "MAPW": false,
+        "M": 6,
+        "R": 231,
+        "J": 87,
+        "largest": 3,
+        "unused": 3,
+        "confined": true,
+        "failures": [
+          "M",
+          "R",
+          "J"
+        ]
+      },
+      "discovery_tags": [
+        "COMPATIBLE_TRANSIENT_OR_LEFT_EXTENSION",
+        "ISOMORPH_SPANS_PLAINTEXT_MISMATCH",
+        "NO_LENGTH24_FORCED_CORE_CHANCE_OR_SHORT_COPY",
+        "RIGHT_EXTENSION_AFTER_COPY"
+      ],
+      "core_filters": {}
+    },
+    {
+      "set_id": 485,
+      "side": "plaintext_only",
+      "cause": "MEMORY_TRIM_ERODES_MAP",
+      "plaintext": {
+        "MAPW": true,
+        "M": 13,
+        "R": 345,
+        "J": 106,
+        "largest": 5,
+        "unused": 2,
+        "confined": true,
+        "failures": []
+      },
+      "memory_trim_counterfactual": {
+        "MAPW": false,
+        "M": 4,
+        "R": 179,
+        "J": 76,
+        "largest": 3,
+        "unused": 4,
+        "confined": true,
+        "failures": [
+          "M",
+          "R",
+          "J"
+        ]
+      },
+      "trim_plus_global_cut_forecast": {
+        "MAPW": false,
+        "M": 4,
+        "R": 179,
+        "J": 76,
+        "largest": 3,
+        "unused": 4,
+        "confined": true,
+        "failures": [
+          "M",
+          "R",
+          "J"
+        ]
+      },
+      "ciphertext": {
+        "MAPW": false,
+        "M": 12,
+        "R": 367,
+        "J": 129,
+        "largest": 5,
+        "unused": 1,
+        "confined": false,
+        "failures": [
+          "unused",
+          "confinement",
+          "J"
+        ]
+      },
+      "discovery_tags": [
+        "COMPATIBLE_TRANSIENT_OR_LEFT_EXTENSION",
+        "ISOMORPH_SPANS_PLAINTEXT_MISMATCH",
+        "NO_LENGTH24_FORCED_CORE_CHANCE_OR_SHORT_COPY",
+        "RIGHT_EXTENSION_AFTER_COPY"
+      ],
+      "core_filters": {}
+    },
+    {
+      "set_id": 492,
+      "side": "plaintext_only",
+      "cause": "MEMORY_TRIM_ERODES_MAP",
+      "plaintext": {
+        "MAPW": true,
+        "M": 18,
+        "R": 377,
+        "J": 108,
+        "largest": 4,
+        "unused": 2,
+        "confined": true,
+        "failures": []
+      },
+      "memory_trim_counterfactual": {
+        "MAPW": false,
+        "M": 9,
+        "R": 186,
+        "J": 53,
+        "largest": 4,
+        "unused": 2,
+        "confined": true,
+        "failures": [
+          "M",
+          "R",
+          "J"
+        ]
+      },
+      "trim_plus_global_cut_forecast": {
+        "MAPW": false,
+        "M": 9,
+        "R": 186,
+        "J": 53,
+        "largest": 4,
+        "unused": 2,
+        "confined": true,
+        "failures": [
+          "M",
+          "R",
+          "J"
+        ]
+      },
+      "ciphertext": {
+        "MAPW": false,
+        "M": 3,
+        "R": 90,
+        "J": 31,
+        "largest": 3,
+        "unused": 6,
+        "confined": true,
+        "failures": [
+          "M",
+          "R",
+          "J"
+        ]
+      },
+      "discovery_tags": [
+        "COMPATIBLE_TRANSIENT_OR_LEFT_EXTENSION",
+        "ISOMORPH_SPANS_PLAINTEXT_MISMATCH",
+        "RIGHT_EXTENSION_AFTER_COPY"
+      ],
+      "core_filters": {
+        "richness_lt3": 6
+      }
+    },
+    {
+      "set_id": 495,
+      "side": "plaintext_only",
+      "cause": "MEMORY_TRIM_ERODES_MAP",
+      "plaintext": {
+        "MAPW": true,
+        "M": 18,
+        "R": 393,
+        "J": 115,
+        "largest": 4,
+        "unused": 2,
+        "confined": true,
+        "failures": []
+      },
+      "memory_trim_counterfactual": {
+        "MAPW": false,
+        "M": 7,
+        "R": 213,
+        "J": 79,
+        "largest": 3,
+        "unused": 4,
+        "confined": true,
+        "failures": [
+          "M",
+          "R",
+          "J"
+        ]
+      },
+      "trim_plus_global_cut_forecast": {
+        "MAPW": false,
+        "M": 7,
+        "R": 213,
+        "J": 79,
+        "largest": 3,
+        "unused": 4,
+        "confined": true,
+        "failures": [
+          "M",
+          "R",
+          "J"
+        ]
+      },
+      "ciphertext": {
+        "MAPW": false,
+        "M": 3,
+        "R": 103,
+        "J": 35,
+        "largest": 3,
+        "unused": 6,
+        "confined": true,
+        "failures": [
+          "M",
+          "R",
+          "J"
+        ]
+      },
+      "discovery_tags": [
+        "COMPATIBLE_TRANSIENT_OR_LEFT_EXTENSION",
+        "ISOMORPH_SPANS_PLAINTEXT_MISMATCH",
+        "RIGHT_EXTENSION_AFTER_COPY"
+      ],
+      "core_filters": {
+        "richness_lt3": 4
+      }
+    },
+    {
+      "set_id": 496,
+      "side": "plaintext_only",
+      "cause": "MEMORY_TRIM_ERODES_MAP",
+      "plaintext": {
+        "MAPW": true,
+        "M": 16,
+        "R": 375,
+        "J": 110,
+        "largest": 4,
+        "unused": 2,
+        "confined": true,
+        "failures": []
+      },
+      "memory_trim_counterfactual": {
+        "MAPW": false,
+        "M": 9,
+        "R": 178,
+        "J": 52,
+        "largest": 4,
+        "unused": 2,
+        "confined": true,
+        "failures": [
+          "M",
+          "R",
+          "J"
+        ]
+      },
+      "trim_plus_global_cut_forecast": {
+        "MAPW": false,
+        "M": 9,
+        "R": 178,
+        "J": 52,
+        "largest": 4,
+        "unused": 2,
+        "confined": true,
+        "failures": [
+          "M",
+          "R",
+          "J"
+        ]
+      },
+      "ciphertext": {
+        "MAPW": false,
+        "M": 11,
+        "R": 298,
+        "J": 109,
+        "largest": 4,
+        "unused": 2,
+        "confined": true,
+        "failures": [
+          "M",
+          "R"
+        ]
+      },
+      "discovery_tags": [
+        "COMPATIBLE_TRANSIENT_OR_LEFT_EXTENSION",
+        "FORCED_CORE_ENDPOINTS",
+        "ISOMORPH_SPANS_PLAINTEXT_MISMATCH",
+        "NO_LENGTH24_FORCED_CORE_CHANCE_OR_SHORT_COPY",
+        "RIGHT_EXTENSION_AFTER_COPY"
+      ],
+      "core_filters": {}
+    },
+    {
+      "set_id": 517,
+      "side": "plaintext_only",
+      "cause": "MEMORY_TRIM_ERODES_MAP",
+      "plaintext": {
+        "MAPW": true,
+        "M": 13,
+        "R": 362,
+        "J": 121,
+        "largest": 4,
+        "unused": 2,
+        "confined": true,
+        "failures": []
+      },
+      "memory_trim_counterfactual": {
+        "MAPW": false,
+        "M": 13,
+        "R": 326,
+        "J": 109,
+        "largest": 4,
+        "unused": 2,
+        "confined": true,
+        "failures": [
+          "R"
+        ]
+      },
+      "trim_plus_global_cut_forecast": {
+        "MAPW": false,
+        "M": 13,
+        "R": 326,
+        "J": 109,
+        "largest": 4,
+        "unused": 2,
+        "confined": true,
+        "failures": [
+          "R"
+        ]
+      },
+      "ciphertext": {
+        "MAPW": false,
+        "M": 11,
+        "R": 347,
+        "J": 121,
+        "largest": 4,
+        "unused": 2,
+        "confined": true,
+        "failures": [
+          "M"
+        ]
+      },
+      "discovery_tags": [
+        "COMPATIBLE_TRANSIENT_OR_LEFT_EXTENSION",
+        "FORCED_CORE_ENDPOINTS",
+        "ISOMORPH_SPANS_PLAINTEXT_MISMATCH",
+        "NO_LENGTH24_FORCED_CORE_CHANCE_OR_SHORT_COPY",
+        "RIGHT_EXTENSION_AFTER_COPY"
+      ],
+      "core_filters": {
+        "richness_lt3": 2
+      }
+    },
+    {
+      "set_id": 522,
+      "side": "plaintext_only",
+      "cause": "MEMORY_TRIM_ERODES_MAP",
+      "plaintext": {
+        "MAPW": true,
+        "M": 18,
+        "R": 389,
+        "J": 112,
+        "largest": 4,
+        "unused": 2,
+        "confined": true,
+        "failures": []
+      },
+      "memory_trim_counterfactual": {
+        "MAPW": false,
+        "M": 10,
+        "R": 233,
+        "J": 78,
+        "largest": 4,
+        "unused": 2,
+        "confined": true,
+        "failures": [
+          "M",
+          "R",
+          "J"
+        ]
+      },
+      "trim_plus_global_cut_forecast": {
+        "MAPW": false,
+        "M": 10,
+        "R": 233,
+        "J": 78,
+        "largest": 4,
+        "unused": 2,
+        "confined": true,
+        "failures": [
+          "M",
+          "R",
+          "J"
+        ]
+      },
+      "ciphertext": {
+        "MAPW": false,
+        "M": 10,
+        "R": 274,
+        "J": 85,
+        "largest": 4,
+        "unused": 3,
+        "confined": true,
+        "failures": [
+          "M",
+          "R",
+          "J"
+        ]
+      },
+      "discovery_tags": [
+        "COMPATIBLE_TRANSIENT_OR_LEFT_EXTENSION",
+        "ISOMORPH_SPANS_PLAINTEXT_MISMATCH",
+        "NO_LENGTH24_FORCED_CORE_CHANCE_OR_SHORT_COPY",
+        "RIGHT_EXTENSION_AFTER_COPY"
+      ],
+      "core_filters": {
+        "richness_lt3": 3
+      }
+    },
+    {
+      "set_id": 535,
+      "side": "plaintext_only",
+      "cause": "MEMORY_TRIM_ERODES_MAP",
+      "plaintext": {
+        "MAPW": true,
+        "M": 12,
+        "R": 345,
+        "J": 103,
+        "largest": 4,
+        "unused": 2,
+        "confined": true,
+        "failures": []
+      },
+      "memory_trim_counterfactual": {
+        "MAPW": false,
+        "M": 12,
+        "R": 317,
+        "J": 96,
+        "largest": 4,
+        "unused": 2,
+        "confined": true,
+        "failures": [
+          "R",
+          "J"
+        ]
+      },
+      "trim_plus_global_cut_forecast": {
+        "MAPW": false,
+        "M": 12,
+        "R": 317,
+        "J": 96,
+        "largest": 4,
+        "unused": 2,
+        "confined": true,
+        "failures": [
+          "R",
+          "J"
+        ]
+      },
+      "ciphertext": {
+        "MAPW": false,
+        "M": 9,
+        "R": 259,
+        "J": 79,
+        "largest": 4,
+        "unused": 2,
+        "confined": true,
+        "failures": [
+          "M",
+          "R",
+          "J"
+        ]
+      },
+      "discovery_tags": [
+        "COMPATIBLE_TRANSIENT_OR_LEFT_EXTENSION",
+        "FORCED_CORE_ENDPOINTS",
+        "ISOMORPH_SPANS_PLAINTEXT_MISMATCH",
+        "RIGHT_EXTENSION_AFTER_COPY"
+      ],
+      "core_filters": {
+        "richness_lt3": 3
+      }
+    },
+    {
+      "set_id": 537,
+      "side": "plaintext_only",
+      "cause": "MEMORY_TRIM_ERODES_MAP",
+      "plaintext": {
+        "MAPW": true,
+        "M": 18,
+        "R": 392,
+        "J": 114,
+        "largest": 4,
+        "unused": 2,
+        "confined": true,
+        "failures": []
+      },
+      "memory_trim_counterfactual": {
+        "MAPW": false,
+        "M": 9,
+        "R": 192,
+        "J": 56,
+        "largest": 4,
+        "unused": 2,
+        "confined": true,
+        "failures": [
+          "M",
+          "R",
+          "J"
+        ]
+      },
+      "trim_plus_global_cut_forecast": {
+        "MAPW": false,
+        "M": 9,
+        "R": 192,
+        "J": 56,
+        "largest": 4,
+        "unused": 2,
+        "confined": true,
+        "failures": [
+          "M",
+          "R",
+          "J"
+        ]
+      },
+      "ciphertext": {
+        "MAPW": false,
+        "M": 3,
+        "R": 105,
+        "J": 36,
+        "largest": 3,
+        "unused": 6,
+        "confined": true,
+        "failures": [
+          "M",
+          "R",
+          "J"
+        ]
+      },
+      "discovery_tags": [
+        "COMPATIBLE_TRANSIENT_OR_LEFT_EXTENSION",
+        "ISOMORPH_SPANS_PLAINTEXT_MISMATCH",
+        "RIGHT_EXTENSION_AFTER_COPY"
+      ],
+      "core_filters": {
+        "richness_lt3": 6
+      }
+    },
+    {
+      "set_id": 543,
+      "side": "plaintext_only",
+      "cause": "MEMORY_TRIM_ERODES_MAP",
+      "plaintext": {
+        "MAPW": true,
+        "M": 18,
+        "R": 376,
+        "J": 109,
+        "largest": 4,
+        "unused": 2,
+        "confined": true,
+        "failures": []
+      },
+      "memory_trim_counterfactual": {
+        "MAPW": false,
+        "M": 9,
+        "R": 183,
+        "J": 54,
+        "largest": 4,
+        "unused": 2,
+        "confined": true,
+        "failures": [
+          "M",
+          "R",
+          "J"
+        ]
+      },
+      "trim_plus_global_cut_forecast": {
+        "MAPW": false,
+        "M": 9,
+        "R": 183,
+        "J": 54,
+        "largest": 4,
+        "unused": 2,
+        "confined": true,
+        "failures": [
+          "M",
+          "R",
+          "J"
+        ]
+      },
+      "ciphertext": {
+        "MAPW": false,
+        "M": 12,
+        "R": 286,
+        "J": 86,
+        "largest": 8,
+        "unused": 2,
+        "confined": true,
+        "failures": [
+          "largest",
+          "R",
+          "J"
+        ]
+      },
+      "discovery_tags": [
+        "COMPATIBLE_TRANSIENT_OR_LEFT_EXTENSION",
+        "FORCED_CORE_ENDPOINTS",
+        "ISOMORPH_SPANS_PLAINTEXT_MISMATCH",
+        "NO_LENGTH24_FORCED_CORE_CHANCE_OR_SHORT_COPY",
+        "RIGHT_EXTENSION_AFTER_COPY"
+      ],
+      "core_filters": {}
+    },
+    {
+      "set_id": 545,
+      "side": "plaintext_only",
+      "cause": "MEMORY_TRIM_ERODES_MAP",
+      "plaintext": {
+        "MAPW": true,
+        "M": 18,
+        "R": 351,
+        "J": 100,
+        "largest": 4,
+        "unused": 2,
+        "confined": true,
+        "failures": []
+      },
+      "memory_trim_counterfactual": {
+        "MAPW": false,
+        "M": 0,
+        "R": 0,
+        "J": 0,
+        "largest": 0,
+        "unused": 9,
+        "confined": true,
+        "failures": [
+          "M",
+          "R",
+          "J"
+        ]
+      },
+      "trim_plus_global_cut_forecast": {
+        "MAPW": false,
+        "M": 0,
+        "R": 0,
+        "J": 0,
+        "largest": 0,
+        "unused": 9,
+        "confined": true,
+        "failures": [
+          "M",
+          "R",
+          "J"
+        ]
+      },
+      "ciphertext": {
+        "MAPW": false,
+        "M": 3,
+        "R": 129,
+        "J": 53,
+        "largest": 3,
+        "unused": 4,
+        "confined": true,
+        "failures": [
+          "M",
+          "R",
+          "J"
+        ]
+      },
+      "discovery_tags": [
+        "COMPATIBLE_TRANSIENT_OR_LEFT_EXTENSION",
+        "ISOMORPH_SPANS_PLAINTEXT_MISMATCH",
+        "NO_LENGTH24_FORCED_CORE_CHANCE_OR_SHORT_COPY",
+        "RIGHT_EXTENSION_AFTER_COPY"
+      ],
+      "core_filters": {}
+    },
+    {
+      "set_id": 546,
+      "side": "plaintext_only",
+      "cause": "MEMORY_TRIM_ERODES_MAP",
+      "plaintext": {
+        "MAPW": true,
+        "M": 15,
+        "R": 387,
+        "J": 104,
+        "largest": 5,
+        "unused": 2,
+        "confined": true,
+        "failures": []
+      },
+      "memory_trim_counterfactual": {
+        "MAPW": false,
+        "M": 12,
+        "R": 292,
+        "J": 75,
+        "largest": 4,
+        "unused": 5,
+        "confined": true,
+        "failures": [
+          "R",
+          "J"
+        ]
+      },
+      "trim_plus_global_cut_forecast": {
+        "MAPW": false,
+        "M": 12,
+        "R": 292,
+        "J": 75,
+        "largest": 4,
+        "unused": 5,
+        "confined": true,
+        "failures": [
+          "R",
+          "J"
+        ]
+      },
+      "ciphertext": {
+        "MAPW": false,
+        "M": 12,
+        "R": 325,
+        "J": 83,
+        "largest": 5,
+        "unused": 5,
+        "confined": true,
+        "failures": [
+          "R",
+          "J"
+        ]
+      },
+      "discovery_tags": [
+        "COMPATIBLE_TRANSIENT_OR_LEFT_EXTENSION",
+        "FORCED_CORE_ENDPOINTS",
+        "ISOMORPH_SPANS_PLAINTEXT_MISMATCH",
+        "RIGHT_EXTENSION_AFTER_COPY"
+      ],
+      "core_filters": {}
+    },
+    {
+      "set_id": 549,
+      "side": "plaintext_only",
+      "cause": "MEMORY_TRIM_ERODES_MAP",
+      "plaintext": {
+        "MAPW": true,
+        "M": 16,
+        "R": 330,
+        "J": 102,
+        "largest": 4,
+        "unused": 2,
+        "confined": true,
+        "failures": []
+      },
+      "memory_trim_counterfactual": {
+        "MAPW": false,
+        "M": 1,
+        "R": 48,
+        "J": 24,
+        "largest": 2,
+        "unused": 7,
+        "confined": true,
+        "failures": [
+          "M",
+          "R",
+          "J"
+        ]
+      },
+      "trim_plus_global_cut_forecast": {
+        "MAPW": false,
+        "M": 1,
+        "R": 48,
+        "J": 24,
+        "largest": 2,
+        "unused": 7,
+        "confined": true,
+        "failures": [
+          "M",
+          "R",
+          "J"
+        ]
+      },
+      "ciphertext": {
+        "MAPW": false,
+        "M": 8,
+        "R": 183,
+        "J": 55,
+        "largest": 4,
+        "unused": 2,
+        "confined": true,
+        "failures": [
+          "M",
+          "R",
+          "J"
+        ]
+      },
+      "discovery_tags": [
+        "COMPATIBLE_TRANSIENT_OR_LEFT_EXTENSION",
+        "FORCED_CORE_ENDPOINTS",
+        "ISOMORPH_SPANS_PLAINTEXT_MISMATCH",
+        "NO_LENGTH24_FORCED_CORE_CHANCE_OR_SHORT_COPY",
+        "RIGHT_EXTENSION_AFTER_COPY"
+      ],
+      "core_filters": {}
+    },
+    {
+      "set_id": 562,
+      "side": "plaintext_only",
+      "cause": "MEMORY_TRIM_ERODES_MAP",
+      "plaintext": {
+        "MAPW": true,
+        "M": 15,
+        "R": 385,
+        "J": 110,
+        "largest": 5,
+        "unused": 2,
+        "confined": true,
+        "failures": []
+      },
+      "memory_trim_counterfactual": {
+        "MAPW": false,
+        "M": 9,
+        "R": 244,
+        "J": 80,
+        "largest": 4,
+        "unused": 2,
+        "confined": true,
+        "failures": [
+          "M",
+          "R",
+          "J"
+        ]
+      },
+      "trim_plus_global_cut_forecast": {
+        "MAPW": false,
+        "M": 9,
+        "R": 244,
+        "J": 80,
+        "largest": 4,
+        "unused": 2,
+        "confined": true,
+        "failures": [
+          "M",
+          "R",
+          "J"
+        ]
+      },
+      "ciphertext": {
+        "MAPW": false,
+        "M": 4,
+        "R": 190,
+        "J": 82,
+        "largest": 3,
+        "unused": 4,
+        "confined": true,
+        "failures": [
+          "M",
+          "R",
+          "J"
+        ]
+      },
+      "discovery_tags": [
+        "FORCED_CORE_ENDPOINTS",
+        "ISOMORPH_SPANS_PLAINTEXT_MISMATCH",
+        "RIGHT_EXTENSION_AFTER_COPY"
+      ],
+      "core_filters": {
+        "richness_lt3": 5
+      }
+    },
+    {
+      "set_id": 568,
+      "side": "ciphertext_only",
+      "cause": "DISCOVERY_EXTENSIONS_OR_CHANCE_RESCUE_MAP",
+      "plaintext": {
+        "MAPW": false,
+        "M": 12,
+        "R": 329,
+        "J": 98,
+        "largest": 4,
+        "unused": 2,
+        "confined": true,
+        "failures": [
+          "J"
+        ]
+      },
+      "memory_trim_counterfactual": {
+        "MAPW": false,
+        "M": 12,
+        "R": 299,
+        "J": 89,
+        "largest": 4,
+        "unused": 2,
+        "confined": true,
+        "failures": [
+          "R",
+          "J"
+        ]
+      },
+      "trim_plus_global_cut_forecast": {
+        "MAPW": false,
+        "M": 12,
+        "R": 299,
+        "J": 89,
+        "largest": 4,
+        "unused": 2,
+        "confined": true,
+        "failures": [
+          "R",
+          "J"
+        ]
+      },
+      "ciphertext": {
+        "MAPW": true,
+        "M": 12,
+        "R": 330,
+        "J": 101,
+        "largest": 4,
+        "unused": 2,
+        "confined": true,
+        "failures": []
+      },
+      "discovery_tags": [
+        "COMPATIBLE_TRANSIENT_OR_LEFT_EXTENSION",
+        "FORCED_CORE_ENDPOINTS",
+        "ISOMORPH_SPANS_PLAINTEXT_MISMATCH",
+        "RIGHT_EXTENSION_AFTER_COPY"
+      ],
+      "core_filters": {}
+    },
+    {
+      "set_id": 571,
+      "side": "plaintext_only",
+      "cause": "MEMORY_TRIM_ERODES_MAP",
+      "plaintext": {
+        "MAPW": true,
+        "M": 14,
+        "R": 335,
+        "J": 102,
+        "largest": 5,
+        "unused": 2,
+        "confined": true,
+        "failures": []
+      },
+      "memory_trim_counterfactual": {
+        "MAPW": false,
+        "M": 6,
+        "R": 100,
+        "J": 25,
+        "largest": 4,
+        "unused": 5,
+        "confined": true,
+        "failures": [
+          "M",
+          "R",
+          "J"
+        ]
+      },
+      "trim_plus_global_cut_forecast": {
+        "MAPW": false,
+        "M": 6,
+        "R": 100,
+        "J": 25,
+        "largest": 4,
+        "unused": 5,
+        "confined": true,
+        "failures": [
+          "M",
+          "R",
+          "J"
+        ]
+      },
+      "ciphertext": {
+        "MAPW": false,
+        "M": 6,
+        "R": 120,
+        "J": 32,
+        "largest": 4,
+        "unused": 5,
+        "confined": true,
+        "failures": [
+          "M",
+          "R",
+          "J"
+        ]
+      },
+      "discovery_tags": [
+        "COMPATIBLE_TRANSIENT_OR_LEFT_EXTENSION",
+        "ISOMORPH_SPANS_PLAINTEXT_MISMATCH",
+        "NO_LENGTH24_FORCED_CORE_CHANCE_OR_SHORT_COPY",
+        "RIGHT_EXTENSION_AFTER_COPY"
+      ],
+      "core_filters": {}
+    },
+    {
+      "set_id": 591,
+      "side": "plaintext_only",
+      "cause": "MEMORY_TRIM_ERODES_MAP",
+      "plaintext": {
+        "MAPW": true,
+        "M": 13,
+        "R": 331,
+        "J": 109,
+        "largest": 5,
+        "unused": 2,
+        "confined": true,
+        "failures": []
+      },
+      "memory_trim_counterfactual": {
+        "MAPW": false,
+        "M": 4,
+        "R": 143,
+        "J": 56,
+        "largest": 3,
+        "unused": 4,
+        "confined": true,
+        "failures": [
+          "M",
+          "R",
+          "J"
+        ]
+      },
+      "trim_plus_global_cut_forecast": {
+        "MAPW": false,
+        "M": 4,
+        "R": 143,
+        "J": 56,
+        "largest": 3,
+        "unused": 4,
+        "confined": true,
+        "failures": [
+          "M",
+          "R",
+          "J"
+        ]
+      },
+      "ciphertext": {
+        "MAPW": false,
+        "M": 14,
+        "R": 299,
+        "J": 88,
+        "largest": 6,
+        "unused": 1,
+        "confined": false,
+        "failures": [
+          "largest",
+          "unused",
+          "confinement",
+          "R",
+          "J"
+        ]
+      },
+      "discovery_tags": [
+        "COMPATIBLE_TRANSIENT_OR_LEFT_EXTENSION",
+        "FORCED_CORE_ENDPOINTS",
+        "ISOMORPH_SPANS_PLAINTEXT_MISMATCH",
+        "NO_LENGTH24_FORCED_CORE_CHANCE_OR_SHORT_COPY",
+        "RIGHT_EXTENSION_AFTER_COPY"
+      ],
+      "core_filters": {}
+    },
+    {
+      "set_id": 602,
+      "side": "plaintext_only",
+      "cause": "MEMORY_TRIM_ERODES_MAP",
+      "plaintext": {
+        "MAPW": true,
+        "M": 15,
+        "R": 392,
+        "J": 115,
+        "largest": 5,
+        "unused": 2,
+        "confined": true,
+        "failures": []
+      },
+      "memory_trim_counterfactual": {
+        "MAPW": false,
+        "M": 10,
+        "R": 336,
+        "J": 106,
+        "largest": 4,
+        "unused": 2,
+        "confined": true,
+        "failures": [
+          "M"
+        ]
+      },
+      "trim_plus_global_cut_forecast": {
+        "MAPW": false,
+        "M": 10,
+        "R": 336,
+        "J": 106,
+        "largest": 4,
+        "unused": 2,
+        "confined": true,
+        "failures": [
+          "M"
+        ]
+      },
+      "ciphertext": {
+        "MAPW": false,
+        "M": 10,
+        "R": 337,
+        "J": 117,
+        "largest": 4,
+        "unused": 2,
+        "confined": true,
+        "failures": [
+          "M"
+        ]
+      },
+      "discovery_tags": [
+        "COMPATIBLE_TRANSIENT_OR_LEFT_EXTENSION",
+        "FORCED_CORE_ENDPOINTS",
+        "ISOMORPH_SPANS_PLAINTEXT_MISMATCH",
+        "NO_LENGTH24_FORCED_CORE_CHANCE_OR_SHORT_COPY",
+        "RIGHT_EXTENSION_AFTER_COPY"
+      ],
+      "core_filters": {
+        "richness_lt3": 2
+      }
+    },
+    {
+      "set_id": 609,
+      "side": "plaintext_only",
+      "cause": "MEMORY_TRIM_ERODES_MAP",
+      "plaintext": {
+        "MAPW": true,
+        "M": 18,
+        "R": 390,
+        "J": 113,
+        "largest": 4,
+        "unused": 2,
+        "confined": true,
+        "failures": []
+      },
+      "memory_trim_counterfactual": {
+        "MAPW": false,
+        "M": 12,
+        "R": 262,
+        "J": 80,
+        "largest": 4,
+        "unused": 2,
+        "confined": true,
+        "failures": [
+          "R",
+          "J"
+        ]
+      },
+      "trim_plus_global_cut_forecast": {
+        "MAPW": false,
+        "M": 12,
+        "R": 262,
+        "J": 80,
+        "largest": 4,
+        "unused": 2,
+        "confined": true,
+        "failures": [
+          "R",
+          "J"
+        ]
+      },
+      "ciphertext": {
+        "MAPW": false,
+        "M": 3,
+        "R": 96,
+        "J": 33,
+        "largest": 3,
+        "unused": 6,
+        "confined": true,
+        "failures": [
+          "M",
+          "R",
+          "J"
+        ]
+      },
+      "discovery_tags": [
+        "COMPATIBLE_TRANSIENT_OR_LEFT_EXTENSION",
+        "ISOMORPH_SPANS_PLAINTEXT_MISMATCH",
+        "RIGHT_EXTENSION_AFTER_COPY"
+      ],
+      "core_filters": {
+        "richness_lt3": 9
+      }
+    },
+    {
+      "set_id": 621,
+      "side": "plaintext_only",
+      "cause": "MEMORY_TRIM_ERODES_MAP",
+      "plaintext": {
+        "MAPW": true,
+        "M": 17,
+        "R": 371,
+        "J": 108,
+        "largest": 4,
+        "unused": 2,
+        "confined": true,
+        "failures": []
+      },
+      "memory_trim_counterfactual": {
+        "MAPW": false,
+        "M": 4,
+        "R": 177,
+        "J": 75,
+        "largest": 3,
+        "unused": 4,
+        "confined": true,
+        "failures": [
+          "M",
+          "R",
+          "J"
+        ]
+      },
+      "trim_plus_global_cut_forecast": {
+        "MAPW": false,
+        "M": 4,
+        "R": 177,
+        "J": 75,
+        "largest": 3,
+        "unused": 4,
+        "confined": true,
+        "failures": [
+          "M",
+          "R",
+          "J"
+        ]
+      },
+      "ciphertext": {
+        "MAPW": false,
+        "M": 4,
+        "R": 243,
+        "J": 108,
+        "largest": 3,
+        "unused": 4,
+        "confined": true,
+        "failures": [
+          "M",
+          "R"
+        ]
+      },
+      "discovery_tags": [
+        "COMPATIBLE_TRANSIENT_OR_LEFT_EXTENSION",
+        "ISOMORPH_SPANS_PLAINTEXT_MISMATCH",
+        "NO_LENGTH24_FORCED_CORE_CHANCE_OR_SHORT_COPY",
+        "RIGHT_EXTENSION_AFTER_COPY"
+      ],
+      "core_filters": {
+        "richness_lt3": 2
+      }
+    },
+    {
+      "set_id": 625,
+      "side": "plaintext_only",
+      "cause": "MEMORY_TRIM_ERODES_MAP",
+      "plaintext": {
+        "MAPW": true,
+        "M": 18,
+        "R": 371,
+        "J": 105,
+        "largest": 5,
+        "unused": 2,
+        "confined": true,
+        "failures": []
+      },
+      "memory_trim_counterfactual": {
+        "MAPW": false,
+        "M": 6,
+        "R": 116,
+        "J": 29,
+        "largest": 4,
+        "unused": 5,
+        "confined": true,
+        "failures": [
+          "M",
+          "R",
+          "J"
+        ]
+      },
+      "trim_plus_global_cut_forecast": {
+        "MAPW": false,
+        "M": 6,
+        "R": 116,
+        "J": 29,
+        "largest": 4,
+        "unused": 5,
+        "confined": true,
+        "failures": [
+          "M",
+          "R",
+          "J"
+        ]
+      },
+      "ciphertext": {
+        "MAPW": false,
+        "M": 7,
+        "R": 207,
+        "J": 73,
+        "largest": 4,
+        "unused": 3,
+        "confined": true,
+        "failures": [
+          "M",
+          "R",
+          "J"
+        ]
+      },
+      "discovery_tags": [
+        "COMPATIBLE_TRANSIENT_OR_LEFT_EXTENSION",
+        "FORCED_CORE_ENDPOINTS",
+        "ISOMORPH_SPANS_PLAINTEXT_MISMATCH",
+        "NO_LENGTH24_FORCED_CORE_CHANCE_OR_SHORT_COPY",
+        "RIGHT_EXTENSION_AFTER_COPY"
+      ],
+      "core_filters": {}
+    },
+    {
+      "set_id": 628,
+      "side": "plaintext_only",
+      "cause": "MEMORY_TRIM_ERODES_MAP",
+      "plaintext": {
+        "MAPW": true,
+        "M": 18,
+        "R": 380,
+        "J": 110,
+        "largest": 4,
+        "unused": 2,
+        "confined": true,
+        "failures": []
+      },
+      "memory_trim_counterfactual": {
+        "MAPW": false,
+        "M": 10,
+        "R": 231,
+        "J": 77,
+        "largest": 4,
+        "unused": 2,
+        "confined": true,
+        "failures": [
+          "M",
+          "R",
+          "J"
+        ]
+      },
+      "trim_plus_global_cut_forecast": {
+        "MAPW": false,
+        "M": 10,
+        "R": 231,
+        "J": 77,
+        "largest": 4,
+        "unused": 2,
+        "confined": true,
+        "failures": [
+          "M",
+          "R",
+          "J"
+        ]
+      },
+      "ciphertext": {
+        "MAPW": false,
+        "M": 10,
+        "R": 265,
+        "J": 89,
+        "largest": 5,
+        "unused": 2,
+        "confined": true,
+        "failures": [
+          "M",
+          "R",
+          "J"
+        ]
+      },
+      "discovery_tags": [
+        "COMPATIBLE_TRANSIENT_OR_LEFT_EXTENSION",
+        "FORCED_CORE_ENDPOINTS",
+        "ISOMORPH_SPANS_PLAINTEXT_MISMATCH",
+        "RIGHT_EXTENSION_AFTER_COPY"
+      ],
+      "core_filters": {}
+    },
+    {
+      "set_id": 631,
+      "side": "plaintext_only",
+      "cause": "MEMORY_TRIM_ERODES_MAP",
+      "plaintext": {
+        "MAPW": true,
+        "M": 18,
+        "R": 382,
+        "J": 110,
+        "largest": 4,
+        "unused": 2,
+        "confined": true,
+        "failures": []
+      },
+      "memory_trim_counterfactual": {
+        "MAPW": false,
+        "M": 9,
+        "R": 184,
+        "J": 53,
+        "largest": 4,
+        "unused": 2,
+        "confined": true,
+        "failures": [
+          "M",
+          "R",
+          "J"
+        ]
+      },
+      "trim_plus_global_cut_forecast": {
+        "MAPW": false,
+        "M": 9,
+        "R": 184,
+        "J": 53,
+        "largest": 4,
+        "unused": 2,
+        "confined": true,
+        "failures": [
+          "M",
+          "R",
+          "J"
+        ]
+      },
+      "ciphertext": {
+        "MAPW": false,
+        "M": 9,
+        "R": 202,
+        "J": 59,
+        "largest": 4,
+        "unused": 2,
+        "confined": true,
+        "failures": [
+          "M",
+          "R",
+          "J"
+        ]
+      },
+      "discovery_tags": [
+        "COMPATIBLE_TRANSIENT_OR_LEFT_EXTENSION",
+        "FORCED_CORE_ENDPOINTS",
+        "ISOMORPH_SPANS_PLAINTEXT_MISMATCH",
+        "RIGHT_EXTENSION_AFTER_COPY"
+      ],
+      "core_filters": {}
+    },
+    {
+      "set_id": 651,
+      "side": "plaintext_only",
+      "cause": "MEMORY_TRIM_ERODES_MAP",
+      "plaintext": {
+        "MAPW": true,
+        "M": 18,
+        "R": 380,
+        "J": 110,
+        "largest": 4,
+        "unused": 2,
+        "confined": true,
+        "failures": []
+      },
+      "memory_trim_counterfactual": {
+        "MAPW": false,
+        "M": 9,
+        "R": 185,
+        "J": 54,
+        "largest": 4,
+        "unused": 2,
+        "confined": true,
+        "failures": [
+          "M",
+          "R",
+          "J"
+        ]
+      },
+      "trim_plus_global_cut_forecast": {
+        "MAPW": false,
+        "M": 9,
+        "R": 185,
+        "J": 54,
+        "largest": 4,
+        "unused": 2,
+        "confined": true,
+        "failures": [
+          "M",
+          "R",
+          "J"
+        ]
+      },
+      "ciphertext": {
+        "MAPW": false,
+        "M": 10,
+        "R": 272,
+        "J": 92,
+        "largest": 5,
+        "unused": 1,
+        "confined": false,
+        "failures": [
+          "M",
+          "unused",
+          "confinement",
+          "R",
+          "J"
+        ]
+      },
+      "discovery_tags": [
+        "COMPATIBLE_TRANSIENT_OR_LEFT_EXTENSION",
+        "FORCED_CORE_ENDPOINTS",
+        "ISOMORPH_SPANS_PLAINTEXT_MISMATCH",
+        "NO_LENGTH24_FORCED_CORE_CHANCE_OR_SHORT_COPY",
+        "RIGHT_EXTENSION_AFTER_COPY"
+      ],
+      "core_filters": {}
+    },
+    {
+      "set_id": 665,
+      "side": "plaintext_only",
+      "cause": "MEMORY_TRIM_ERODES_MAP",
+      "plaintext": {
+        "MAPW": true,
+        "M": 15,
+        "R": 355,
+        "J": 102,
+        "largest": 4,
+        "unused": 2,
+        "confined": true,
+        "failures": []
+      },
+      "memory_trim_counterfactual": {
+        "MAPW": false,
+        "M": 6,
+        "R": 213,
+        "J": 71,
+        "largest": 3,
+        "unused": 3,
+        "confined": true,
+        "failures": [
+          "M",
+          "R",
+          "J"
+        ]
+      },
+      "trim_plus_global_cut_forecast": {
+        "MAPW": false,
+        "M": 6,
+        "R": 213,
+        "J": 71,
+        "largest": 3,
+        "unused": 3,
+        "confined": true,
+        "failures": [
+          "M",
+          "R",
+          "J"
+        ]
+      },
+      "ciphertext": {
+        "MAPW": false,
+        "M": 10,
+        "R": 321,
+        "J": 103,
+        "largest": 7,
+        "unused": 2,
+        "confined": true,
+        "failures": [
+          "M",
+          "largest",
+          "R"
+        ]
+      },
+      "discovery_tags": [
+        "COMPATIBLE_TRANSIENT_OR_LEFT_EXTENSION",
+        "ISOMORPH_SPANS_PLAINTEXT_MISMATCH",
+        "NO_LENGTH24_FORCED_CORE_CHANCE_OR_SHORT_COPY",
+        "RIGHT_EXTENSION_AFTER_COPY"
+      ],
+      "core_filters": {}
+    },
+    {
+      "set_id": 668,
+      "side": "plaintext_only",
+      "cause": "MEMORY_TRIM_ERODES_MAP",
+      "plaintext": {
+        "MAPW": true,
+        "M": 15,
+        "R": 329,
+        "J": 100,
+        "largest": 4,
+        "unused": 2,
+        "confined": true,
+        "failures": []
+      },
+      "memory_trim_counterfactual": {
+        "MAPW": false,
+        "M": 7,
+        "R": 188,
+        "J": 69,
+        "largest": 4,
+        "unused": 3,
+        "confined": true,
+        "failures": [
+          "M",
+          "R",
+          "J"
+        ]
+      },
+      "trim_plus_global_cut_forecast": {
+        "MAPW": false,
+        "M": 7,
+        "R": 188,
+        "J": 69,
+        "largest": 4,
+        "unused": 3,
+        "confined": true,
+        "failures": [
+          "M",
+          "R",
+          "J"
+        ]
+      },
+      "ciphertext": {
+        "MAPW": false,
+        "M": 3,
+        "R": 116,
+        "J": 46,
+        "largest": 3,
+        "unused": 6,
+        "confined": true,
+        "failures": [
+          "M",
+          "R",
+          "J"
+        ]
+      },
+      "discovery_tags": [
+        "COMPATIBLE_TRANSIENT_OR_LEFT_EXTENSION",
+        "ISOMORPH_SPANS_PLAINTEXT_MISMATCH",
+        "NO_LENGTH24_FORCED_CORE_CHANCE_OR_SHORT_COPY",
+        "RIGHT_EXTENSION_AFTER_COPY"
+      ],
+      "core_filters": {
+        "richness_lt3": 6
+      }
+    },
+    {
+      "set_id": 670,
+      "side": "plaintext_only",
+      "cause": "MEMORY_TRIM_ERODES_MAP",
+      "plaintext": {
+        "MAPW": true,
+        "M": 16,
+        "R": 367,
+        "J": 110,
+        "largest": 5,
+        "unused": 2,
+        "confined": true,
+        "failures": []
+      },
+      "memory_trim_counterfactual": {
+        "MAPW": false,
+        "M": 12,
+        "R": 218,
+        "J": 56,
+        "largest": 4,
+        "unused": 5,
+        "confined": true,
+        "failures": [
+          "R",
+          "J"
+        ]
+      },
+      "trim_plus_global_cut_forecast": {
+        "MAPW": false,
+        "M": 12,
+        "R": 218,
+        "J": 56,
+        "largest": 4,
+        "unused": 5,
+        "confined": true,
+        "failures": [
+          "R",
+          "J"
+        ]
+      },
+      "ciphertext": {
+        "MAPW": false,
+        "M": 7,
+        "R": 179,
+        "J": 58,
+        "largest": 4,
+        "unused": 3,
+        "confined": true,
+        "failures": [
+          "M",
+          "R",
+          "J"
+        ]
+      },
+      "discovery_tags": [
+        "COMPATIBLE_TRANSIENT_OR_LEFT_EXTENSION",
+        "ISOMORPH_SPANS_PLAINTEXT_MISMATCH",
+        "NO_LENGTH24_FORCED_CORE_CHANCE_OR_SHORT_COPY",
+        "RIGHT_EXTENSION_AFTER_COPY"
+      ],
+      "core_filters": {
+        "richness_lt3": 6
+      }
+    },
+    {
+      "set_id": 677,
+      "side": "plaintext_only",
+      "cause": "MEMORY_TRIM_ERODES_MAP",
+      "plaintext": {
+        "MAPW": true,
+        "M": 18,
+        "R": 377,
+        "J": 110,
+        "largest": 4,
+        "unused": 2,
+        "confined": true,
+        "failures": []
+      },
+      "memory_trim_counterfactual": {
+        "MAPW": false,
+        "M": 3,
+        "R": 93,
+        "J": 31,
+        "largest": 3,
+        "unused": 6,
+        "confined": true,
+        "failures": [
+          "M",
+          "R",
+          "J"
+        ]
+      },
+      "trim_plus_global_cut_forecast": {
+        "MAPW": false,
+        "M": 3,
+        "R": 93,
+        "J": 31,
+        "largest": 3,
+        "unused": 6,
+        "confined": true,
+        "failures": [
+          "M",
+          "R",
+          "J"
+        ]
+      },
+      "ciphertext": {
+        "MAPW": false,
+        "M": 6,
+        "R": 229,
+        "J": 75,
+        "largest": 32,
+        "unused": 4,
+        "confined": true,
+        "failures": [
+          "M",
+          "largest",
+          "R",
+          "J"
+        ]
+      },
+      "discovery_tags": [
+        "COMPATIBLE_TRANSIENT_OR_LEFT_EXTENSION",
+        "ISOMORPH_SPANS_PLAINTEXT_MISMATCH",
+        "NO_LENGTH24_FORCED_CORE_CHANCE_OR_SHORT_COPY",
+        "RIGHT_EXTENSION_AFTER_COPY"
+      ],
+      "core_filters": {}
+    },
+    {
+      "set_id": 692,
+      "side": "plaintext_only",
+      "cause": "MEMORY_TRIM_ERODES_MAP",
+      "plaintext": {
+        "MAPW": true,
+        "M": 18,
+        "R": 397,
+        "J": 114,
+        "largest": 4,
+        "unused": 2,
+        "confined": true,
+        "failures": []
+      },
+      "memory_trim_counterfactual": {
+        "MAPW": false,
+        "M": 9,
+        "R": 203,
+        "J": 58,
+        "largest": 4,
+        "unused": 2,
+        "confined": true,
+        "failures": [
+          "M",
+          "R",
+          "J"
+        ]
+      },
+      "trim_plus_global_cut_forecast": {
+        "MAPW": false,
+        "M": 9,
+        "R": 203,
+        "J": 58,
+        "largest": 4,
+        "unused": 2,
+        "confined": true,
+        "failures": [
+          "M",
+          "R",
+          "J"
+        ]
+      },
+      "ciphertext": {
+        "MAPW": false,
+        "M": 11,
+        "R": 317,
+        "J": 98,
+        "largest": 4,
+        "unused": 2,
+        "confined": true,
+        "failures": [
+          "M",
+          "R",
+          "J"
+        ]
+      },
+      "discovery_tags": [
+        "COMPATIBLE_TRANSIENT_OR_LEFT_EXTENSION",
+        "FORCED_CORE_ENDPOINTS",
+        "ISOMORPH_SPANS_PLAINTEXT_MISMATCH",
+        "NO_LENGTH24_FORCED_CORE_CHANCE_OR_SHORT_COPY",
+        "RIGHT_EXTENSION_AFTER_COPY"
+      ],
+      "core_filters": {}
+    },
+    {
+      "set_id": 698,
+      "side": "plaintext_only",
+      "cause": "MEMORY_TRIM_ERODES_MAP",
+      "plaintext": {
+        "MAPW": true,
+        "M": 18,
+        "R": 371,
+        "J": 106,
+        "largest": 4,
+        "unused": 2,
+        "confined": true,
+        "failures": []
+      },
+      "memory_trim_counterfactual": {
+        "MAPW": false,
+        "M": 6,
+        "R": 108,
+        "J": 27,
+        "largest": 4,
+        "unused": 5,
+        "confined": true,
+        "failures": [
+          "M",
+          "R",
+          "J"
+        ]
+      },
+      "trim_plus_global_cut_forecast": {
+        "MAPW": false,
+        "M": 6,
+        "R": 108,
+        "J": 27,
+        "largest": 4,
+        "unused": 5,
+        "confined": true,
+        "failures": [
+          "M",
+          "R",
+          "J"
+        ]
+      },
+      "ciphertext": {
+        "MAPW": false,
+        "M": 7,
+        "R": 259,
+        "J": 84,
+        "largest": 4,
+        "unused": 2,
+        "confined": true,
+        "failures": [
+          "M",
+          "R",
+          "J"
+        ]
+      },
+      "discovery_tags": [
+        "COMPATIBLE_TRANSIENT_OR_LEFT_EXTENSION",
+        "ISOMORPH_SPANS_PLAINTEXT_MISMATCH",
+        "NO_LENGTH24_FORCED_CORE_CHANCE_OR_SHORT_COPY",
+        "RIGHT_EXTENSION_AFTER_COPY"
+      ],
+      "core_filters": {
+        "richness_lt3": 6
+      }
+    },
+    {
+      "set_id": 715,
+      "side": "plaintext_only",
+      "cause": "MEMORY_TRIM_ERODES_MAP",
+      "plaintext": {
+        "MAPW": true,
+        "M": 16,
+        "R": 356,
+        "J": 111,
+        "largest": 4,
+        "unused": 2,
+        "confined": true,
+        "failures": []
+      },
+      "memory_trim_counterfactual": {
+        "MAPW": false,
+        "M": 4,
+        "R": 142,
+        "J": 56,
+        "largest": 3,
+        "unused": 4,
+        "confined": true,
+        "failures": [
+          "M",
+          "R",
+          "J"
+        ]
+      },
+      "trim_plus_global_cut_forecast": {
+        "MAPW": false,
+        "M": 4,
+        "R": 142,
+        "J": 56,
+        "largest": 3,
+        "unused": 4,
+        "confined": true,
+        "failures": [
+          "M",
+          "R",
+          "J"
+        ]
+      },
+      "ciphertext": {
+        "MAPW": false,
+        "M": 9,
+        "R": 217,
+        "J": 67,
+        "largest": 4,
+        "unused": 2,
+        "confined": true,
+        "failures": [
+          "M",
+          "R",
+          "J"
+        ]
+      },
+      "discovery_tags": [
+        "COMPATIBLE_TRANSIENT_OR_LEFT_EXTENSION",
+        "FORCED_CORE_ENDPOINTS",
+        "ISOMORPH_SPANS_PLAINTEXT_MISMATCH",
+        "NO_LENGTH24_FORCED_CORE_CHANCE_OR_SHORT_COPY",
+        "RIGHT_EXTENSION_AFTER_COPY"
+      ],
+      "core_filters": {}
+    },
+    {
+      "set_id": 747,
+      "side": "plaintext_only",
+      "cause": "MEMORY_TRIM_ERODES_MAP",
+      "plaintext": {
+        "MAPW": true,
+        "M": 18,
+        "R": 395,
+        "J": 114,
+        "largest": 4,
+        "unused": 2,
+        "confined": true,
+        "failures": []
+      },
+      "memory_trim_counterfactual": {
+        "MAPW": false,
+        "M": 15,
+        "R": 290,
+        "J": 81,
+        "largest": 4,
+        "unused": 2,
+        "confined": true,
+        "failures": [
+          "R",
+          "J"
+        ]
+      },
+      "trim_plus_global_cut_forecast": {
+        "MAPW": false,
+        "M": 15,
+        "R": 290,
+        "J": 81,
+        "largest": 4,
+        "unused": 2,
+        "confined": true,
+        "failures": [
+          "R",
+          "J"
+        ]
+      },
+      "ciphertext": {
+        "MAPW": false,
+        "M": 15,
+        "R": 320,
+        "J": 91,
+        "largest": 12,
+        "unused": 2,
+        "confined": true,
+        "failures": [
+          "largest",
+          "R",
+          "J"
+        ]
+      },
+      "discovery_tags": [
+        "COMPATIBLE_TRANSIENT_OR_LEFT_EXTENSION",
+        "FORCED_CORE_ENDPOINTS",
+        "ISOMORPH_SPANS_PLAINTEXT_MISMATCH",
+        "RIGHT_EXTENSION_AFTER_COPY"
+      ],
+      "core_filters": {}
+    },
+    {
+      "set_id": 763,
+      "side": "plaintext_only",
+      "cause": "MEMORY_TRIM_ERODES_MAP",
+      "plaintext": {
+        "MAPW": true,
+        "M": 17,
+        "R": 372,
+        "J": 108,
+        "largest": 5,
+        "unused": 2,
+        "confined": true,
+        "failures": []
+      },
+      "memory_trim_counterfactual": {
+        "MAPW": false,
+        "M": 8,
+        "R": 272,
+        "J": 99,
+        "largest": 3,
+        "unused": 3,
+        "confined": true,
+        "failures": [
+          "M",
+          "R",
+          "J"
+        ]
+      },
+      "trim_plus_global_cut_forecast": {
+        "MAPW": false,
+        "M": 8,
+        "R": 272,
+        "J": 99,
+        "largest": 3,
+        "unused": 3,
+        "confined": true,
+        "failures": [
+          "M",
+          "R",
+          "J"
+        ]
+      },
+      "ciphertext": {
+        "MAPW": false,
+        "M": 8,
+        "R": 297,
+        "J": 109,
+        "largest": 4,
+        "unused": 3,
+        "confined": true,
+        "failures": [
+          "M",
+          "R"
+        ]
+      },
+      "discovery_tags": [
+        "COMPATIBLE_TRANSIENT_OR_LEFT_EXTENSION",
+        "FORCED_CORE_ENDPOINTS",
+        "ISOMORPH_SPANS_PLAINTEXT_MISMATCH",
+        "NO_LENGTH24_FORCED_CORE_CHANCE_OR_SHORT_COPY",
+        "RIGHT_EXTENSION_AFTER_COPY"
+      ],
+      "core_filters": {
+        "richness_lt3": 1
+      }
+    },
+    {
+      "set_id": 784,
+      "side": "plaintext_only",
+      "cause": "MEMORY_TRIM_ERODES_MAP",
+      "plaintext": {
+        "MAPW": true,
+        "M": 18,
+        "R": 392,
+        "J": 111,
+        "largest": 4,
+        "unused": 2,
+        "confined": true,
+        "failures": []
+      },
+      "memory_trim_counterfactual": {
+        "MAPW": false,
+        "M": 15,
+        "R": 287,
+        "J": 78,
+        "largest": 4,
+        "unused": 2,
+        "confined": true,
+        "failures": [
+          "R",
+          "J"
+        ]
+      },
+      "trim_plus_global_cut_forecast": {
+        "MAPW": false,
+        "M": 15,
+        "R": 287,
+        "J": 78,
+        "largest": 4,
+        "unused": 2,
+        "confined": true,
+        "failures": [
+          "R",
+          "J"
+        ]
+      },
+      "ciphertext": {
+        "MAPW": false,
+        "M": 3,
+        "R": 94,
+        "J": 32,
+        "largest": 3,
+        "unused": 6,
+        "confined": true,
+        "failures": [
+          "M",
+          "R",
+          "J"
+        ]
+      },
+      "discovery_tags": [
+        "COMPATIBLE_TRANSIENT_OR_LEFT_EXTENSION",
+        "ISOMORPH_SPANS_PLAINTEXT_MISMATCH",
+        "RIGHT_EXTENSION_AFTER_COPY"
+      ],
+      "core_filters": {
+        "richness_lt3": 12
+      }
+    },
+    {
+      "set_id": 791,
+      "side": "plaintext_only",
+      "cause": "MEMORY_TRIM_ERODES_MAP",
+      "plaintext": {
+        "MAPW": true,
+        "M": 12,
+        "R": 341,
+        "J": 103,
+        "largest": 4,
+        "unused": 2,
+        "confined": true,
+        "failures": []
+      },
+      "memory_trim_counterfactual": {
+        "MAPW": false,
+        "M": 12,
+        "R": 311,
+        "J": 94,
+        "largest": 4,
+        "unused": 2,
+        "confined": true,
+        "failures": [
+          "R",
+          "J"
+        ]
+      },
+      "trim_plus_global_cut_forecast": {
+        "MAPW": false,
+        "M": 12,
+        "R": 311,
+        "J": 94,
+        "largest": 4,
+        "unused": 2,
+        "confined": true,
+        "failures": [
+          "R",
+          "J"
+        ]
+      },
+      "ciphertext": {
+        "MAPW": false,
+        "M": 11,
+        "R": 343,
+        "J": 106,
+        "largest": 4,
+        "unused": 2,
+        "confined": true,
+        "failures": [
+          "M"
+        ]
+      },
+      "discovery_tags": [
+        "COMPATIBLE_TRANSIENT_OR_LEFT_EXTENSION",
+        "FORCED_CORE_ENDPOINTS",
+        "ISOMORPH_SPANS_PLAINTEXT_MISMATCH",
+        "NO_LENGTH24_FORCED_CORE_CHANCE_OR_SHORT_COPY",
+        "RIGHT_EXTENSION_AFTER_COPY"
+      ],
+      "core_filters": {}
+    },
+    {
+      "set_id": 794,
+      "side": "plaintext_only",
+      "cause": "MEMORY_TRIM_ERODES_MAP",
+      "plaintext": {
+        "MAPW": true,
+        "M": 18,
+        "R": 364,
+        "J": 105,
+        "largest": 5,
+        "unused": 2,
+        "confined": true,
+        "failures": []
+      },
+      "memory_trim_counterfactual": {
+        "MAPW": false,
+        "M": 5,
+        "R": 148,
+        "J": 50,
+        "largest": 3,
+        "unused": 3,
+        "confined": true,
+        "failures": [
+          "M",
+          "R",
+          "J"
+        ]
+      },
+      "trim_plus_global_cut_forecast": {
+        "MAPW": false,
+        "M": 5,
+        "R": 148,
+        "J": 50,
+        "largest": 3,
+        "unused": 3,
+        "confined": true,
+        "failures": [
+          "M",
+          "R",
+          "J"
+        ]
+      },
+      "ciphertext": {
+        "MAPW": false,
+        "M": 15,
+        "R": 339,
+        "J": 106,
+        "largest": 7,
+        "unused": 2,
+        "confined": true,
+        "failures": [
+          "largest"
+        ]
+      },
+      "discovery_tags": [
+        "COMPATIBLE_TRANSIENT_OR_LEFT_EXTENSION",
+        "FORCED_CORE_ENDPOINTS",
+        "ISOMORPH_SPANS_PLAINTEXT_MISMATCH",
+        "NO_LENGTH24_FORCED_CORE_CHANCE_OR_SHORT_COPY",
+        "RIGHT_EXTENSION_AFTER_COPY"
+      ],
+      "core_filters": {}
+    },
+    {
+      "set_id": 796,
+      "side": "plaintext_only",
+      "cause": "MEMORY_TRIM_ERODES_MAP",
+      "plaintext": {
+        "MAPW": true,
+        "M": 15,
+        "R": 343,
+        "J": 105,
+        "largest": 4,
+        "unused": 2,
+        "confined": true,
+        "failures": []
+      },
+      "memory_trim_counterfactual": {
+        "MAPW": false,
+        "M": 4,
+        "R": 134,
+        "J": 54,
+        "largest": 3,
+        "unused": 4,
+        "confined": true,
+        "failures": [
+          "M",
+          "R",
+          "J"
+        ]
+      },
+      "trim_plus_global_cut_forecast": {
+        "MAPW": false,
+        "M": 4,
+        "R": 134,
+        "J": 54,
+        "largest": 3,
+        "unused": 4,
+        "confined": true,
+        "failures": [
+          "M",
+          "R",
+          "J"
+        ]
+      },
+      "ciphertext": {
+        "MAPW": false,
+        "M": 8,
+        "R": 289,
+        "J": 105,
+        "largest": 4,
+        "unused": 3,
+        "confined": true,
+        "failures": [
+          "M",
+          "R"
+        ]
+      },
+      "discovery_tags": [
+        "COMPATIBLE_TRANSIENT_OR_LEFT_EXTENSION",
+        "FORCED_CORE_ENDPOINTS",
+        "ISOMORPH_SPANS_PLAINTEXT_MISMATCH",
+        "NO_LENGTH24_FORCED_CORE_CHANCE_OR_SHORT_COPY",
+        "RIGHT_EXTENSION_AFTER_COPY"
+      ],
+      "core_filters": {}
+    },
+    {
+      "set_id": 809,
+      "side": "plaintext_only",
+      "cause": "MEMORY_TRIM_ERODES_MAP",
+      "plaintext": {
+        "MAPW": true,
+        "M": 15,
+        "R": 362,
+        "J": 100,
+        "largest": 5,
+        "unused": 2,
+        "confined": true,
+        "failures": []
+      },
+      "memory_trim_counterfactual": {
+        "MAPW": false,
+        "M": 15,
+        "R": 331,
+        "J": 93,
+        "largest": 4,
+        "unused": 2,
+        "confined": true,
+        "failures": [
+          "J"
+        ]
+      },
+      "trim_plus_global_cut_forecast": {
+        "MAPW": false,
+        "M": 15,
+        "R": 331,
+        "J": 93,
+        "largest": 4,
+        "unused": 2,
+        "confined": true,
+        "failures": [
+          "J"
+        ]
+      },
+      "ciphertext": {
+        "MAPW": false,
+        "M": 13,
+        "R": 347,
+        "J": 107,
+        "largest": 8,
+        "unused": 3,
+        "confined": true,
+        "failures": [
+          "largest"
+        ]
+      },
+      "discovery_tags": [
+        "COMPATIBLE_TRANSIENT_OR_LEFT_EXTENSION",
+        "FORCED_CORE_ENDPOINTS",
+        "ISOMORPH_SPANS_PLAINTEXT_MISMATCH",
+        "NO_LENGTH24_FORCED_CORE_CHANCE_OR_SHORT_COPY",
+        "RIGHT_EXTENSION_AFTER_COPY"
+      ],
+      "core_filters": {
+        "richness_lt3": 2
+      }
+    },
+    {
+      "set_id": 836,
+      "side": "plaintext_only",
+      "cause": "MEMORY_TRIM_ERODES_MAP",
+      "plaintext": {
+        "MAPW": true,
+        "M": 13,
+        "R": 333,
+        "J": 108,
+        "largest": 4,
+        "unused": 2,
+        "confined": true,
+        "failures": []
+      },
+      "memory_trim_counterfactual": {
+        "MAPW": false,
+        "M": 9,
+        "R": 193,
+        "J": 55,
+        "largest": 4,
+        "unused": 2,
+        "confined": true,
+        "failures": [
+          "M",
+          "R",
+          "J"
+        ]
+      },
+      "trim_plus_global_cut_forecast": {
+        "MAPW": false,
+        "M": 9,
+        "R": 193,
+        "J": 55,
+        "largest": 4,
+        "unused": 2,
+        "confined": true,
+        "failures": [
+          "M",
+          "R",
+          "J"
+        ]
+      },
+      "ciphertext": {
+        "MAPW": false,
+        "M": 8,
+        "R": 279,
+        "J": 95,
+        "largest": 4,
+        "unused": 3,
+        "confined": true,
+        "failures": [
+          "M",
+          "R",
+          "J"
+        ]
+      },
+      "discovery_tags": [
+        "COMPATIBLE_TRANSIENT_OR_LEFT_EXTENSION",
+        "ISOMORPH_SPANS_PLAINTEXT_MISMATCH",
+        "NO_LENGTH24_FORCED_CORE_CHANCE_OR_SHORT_COPY",
+        "RIGHT_EXTENSION_AFTER_COPY"
+      ],
+      "core_filters": {
+        "richness_lt3": 3
+      }
+    },
+    {
+      "set_id": 857,
+      "side": "plaintext_only",
+      "cause": "MEMORY_TRIM_ERODES_MAP",
+      "plaintext": {
+        "MAPW": true,
+        "M": 13,
+        "R": 366,
+        "J": 117,
+        "largest": 4,
+        "unused": 2,
+        "confined": true,
+        "failures": []
+      },
+      "memory_trim_counterfactual": {
+        "MAPW": false,
+        "M": 6,
+        "R": 162,
+        "J": 42,
+        "largest": 4,
+        "unused": 5,
+        "confined": true,
+        "failures": [
+          "M",
+          "R",
+          "J"
+        ]
+      },
+      "trim_plus_global_cut_forecast": {
+        "MAPW": false,
+        "M": 6,
+        "R": 162,
+        "J": 42,
+        "largest": 4,
+        "unused": 5,
+        "confined": true,
+        "failures": [
+          "M",
+          "R",
+          "J"
+        ]
+      },
+      "ciphertext": {
+        "MAPW": false,
+        "M": 9,
+        "R": 246,
+        "J": 70,
+        "largest": 4,
+        "unused": 2,
+        "confined": true,
+        "failures": [
+          "M",
+          "R",
+          "J"
+        ]
+      },
+      "discovery_tags": [
+        "COMPATIBLE_TRANSIENT_OR_LEFT_EXTENSION",
+        "FORCED_CORE_ENDPOINTS",
+        "ISOMORPH_SPANS_PLAINTEXT_MISMATCH",
+        "NO_LENGTH24_FORCED_CORE_CHANCE_OR_SHORT_COPY",
+        "RIGHT_EXTENSION_AFTER_COPY"
+      ],
+      "core_filters": {}
+    },
+    {
+      "set_id": 862,
+      "side": "plaintext_only",
+      "cause": "MEMORY_TRIM_ERODES_MAP",
+      "plaintext": {
+        "MAPW": true,
+        "M": 13,
+        "R": 386,
+        "J": 121,
+        "largest": 4,
+        "unused": 2,
+        "confined": true,
+        "failures": []
+      },
+      "memory_trim_counterfactual": {
+        "MAPW": false,
+        "M": 5,
+        "R": 199,
+        "J": 67,
+        "largest": 3,
+        "unused": 6,
+        "confined": true,
+        "failures": [
+          "M",
+          "R",
+          "J"
+        ]
+      },
+      "trim_plus_global_cut_forecast": {
+        "MAPW": false,
+        "M": 5,
+        "R": 199,
+        "J": 67,
+        "largest": 3,
+        "unused": 6,
+        "confined": true,
+        "failures": [
+          "M",
+          "R",
+          "J"
+        ]
+      },
+      "ciphertext": {
+        "MAPW": false,
+        "M": 21,
+        "R": 343,
+        "J": 76,
+        "largest": 8,
+        "unused": 2,
+        "confined": false,
+        "failures": [
+          "largest",
+          "confinement",
+          "J"
+        ]
+      },
+      "discovery_tags": [
+        "COMPATIBLE_TRANSIENT_OR_LEFT_EXTENSION",
+        "FORCED_CORE_ENDPOINTS",
+        "ISOMORPH_SPANS_PLAINTEXT_MISMATCH",
+        "NO_LENGTH24_FORCED_CORE_CHANCE_OR_SHORT_COPY",
+        "RIGHT_EXTENSION_AFTER_COPY"
+      ],
+      "core_filters": {}
+    },
+    {
+      "set_id": 872,
+      "side": "plaintext_only",
+      "cause": "MEMORY_TRIM_ERODES_MAP",
+      "plaintext": {
+        "MAPW": true,
+        "M": 18,
+        "R": 392,
+        "J": 112,
+        "largest": 5,
+        "unused": 2,
+        "confined": true,
+        "failures": []
+      },
+      "memory_trim_counterfactual": {
+        "MAPW": false,
+        "M": 12,
+        "R": 261,
+        "J": 78,
+        "largest": 4,
+        "unused": 2,
+        "confined": true,
+        "failures": [
+          "R",
+          "J"
+        ]
+      },
+      "trim_plus_global_cut_forecast": {
+        "MAPW": false,
+        "M": 12,
+        "R": 261,
+        "J": 78,
+        "largest": 4,
+        "unused": 2,
+        "confined": true,
+        "failures": [
+          "R",
+          "J"
+        ]
+      },
+      "ciphertext": {
+        "MAPW": false,
+        "M": 9,
+        "R": 209,
+        "J": 62,
+        "largest": 4,
+        "unused": 2,
+        "confined": true,
+        "failures": [
+          "M",
+          "R",
+          "J"
+        ]
+      },
+      "discovery_tags": [
+        "COMPATIBLE_TRANSIENT_OR_LEFT_EXTENSION",
+        "ISOMORPH_SPANS_PLAINTEXT_MISMATCH",
+        "RIGHT_EXTENSION_AFTER_COPY"
+      ],
+      "core_filters": {
+        "richness_lt3": 3
+      }
+    },
+    {
+      "set_id": 879,
+      "side": "plaintext_only",
+      "cause": "MEMORY_TRIM_ERODES_MAP",
+      "plaintext": {
+        "MAPW": true,
+        "M": 17,
+        "R": 379,
+        "J": 109,
+        "largest": 4,
+        "unused": 2,
+        "confined": true,
+        "failures": []
+      },
+      "memory_trim_counterfactual": {
+        "MAPW": false,
+        "M": 9,
+        "R": 233,
+        "J": 78,
+        "largest": 4,
+        "unused": 2,
+        "confined": true,
+        "failures": [
+          "M",
+          "R",
+          "J"
+        ]
+      },
+      "trim_plus_global_cut_forecast": {
+        "MAPW": false,
+        "M": 9,
+        "R": 233,
+        "J": 78,
+        "largest": 4,
+        "unused": 2,
+        "confined": true,
+        "failures": [
+          "M",
+          "R",
+          "J"
+        ]
+      },
+      "ciphertext": {
+        "MAPW": false,
+        "M": 2,
+        "R": 150,
+        "J": 75,
+        "largest": 2,
+        "unused": 5,
+        "confined": true,
+        "failures": [
+          "M",
+          "R",
+          "J"
+        ]
+      },
+      "discovery_tags": [
+        "COMPATIBLE_TRANSIENT_OR_LEFT_EXTENSION",
+        "ISOMORPH_SPANS_PLAINTEXT_MISMATCH",
+        "NO_LENGTH24_FORCED_CORE_CHANCE_OR_SHORT_COPY",
+        "RIGHT_EXTENSION_AFTER_COPY"
+      ],
+      "core_filters": {
+        "richness_lt3": 8
+      }
+    },
+    {
+      "set_id": 885,
+      "side": "plaintext_only",
+      "cause": "MEMORY_TRIM_ERODES_MAP",
+      "plaintext": {
+        "MAPW": true,
+        "M": 18,
+        "R": 393,
+        "J": 112,
+        "largest": 5,
+        "unused": 2,
+        "confined": true,
+        "failures": []
+      },
+      "memory_trim_counterfactual": {
+        "MAPW": false,
+        "M": 9,
+        "R": 197,
+        "J": 56,
+        "largest": 4,
+        "unused": 2,
+        "confined": true,
+        "failures": [
+          "M",
+          "R",
+          "J"
+        ]
+      },
+      "trim_plus_global_cut_forecast": {
+        "MAPW": false,
+        "M": 9,
+        "R": 197,
+        "J": 56,
+        "largest": 4,
+        "unused": 2,
+        "confined": true,
+        "failures": [
+          "M",
+          "R",
+          "J"
+        ]
+      },
+      "ciphertext": {
+        "MAPW": false,
+        "M": 13,
+        "R": 329,
+        "J": 91,
+        "largest": 15,
+        "unused": 2,
+        "confined": true,
+        "failures": [
+          "largest",
+          "J"
+        ]
+      },
+      "discovery_tags": [
+        "COMPATIBLE_TRANSIENT_OR_LEFT_EXTENSION",
+        "FORCED_CORE_ENDPOINTS",
+        "ISOMORPH_SPANS_PLAINTEXT_MISMATCH",
+        "NO_LENGTH24_FORCED_CORE_CHANCE_OR_SHORT_COPY",
+        "RIGHT_EXTENSION_AFTER_COPY"
+      ],
+      "core_filters": {}
+    },
+    {
+      "set_id": 889,
+      "side": "ciphertext_only",
+      "cause": "DISCOVERY_EXTENSIONS_OR_CHANCE_RESCUE_MAP",
+      "plaintext": {
+        "MAPW": false,
+        "M": 14,
+        "R": 335,
+        "J": 93,
+        "largest": 5,
+        "unused": 2,
+        "confined": true,
+        "failures": [
+          "J"
+        ]
+      },
+      "memory_trim_counterfactual": {
+        "MAPW": false,
+        "M": 14,
+        "R": 308,
+        "J": 87,
+        "largest": 4,
+        "unused": 2,
+        "confined": true,
+        "failures": [
+          "R",
+          "J"
+        ]
+      },
+      "trim_plus_global_cut_forecast": {
+        "MAPW": false,
+        "M": 14,
+        "R": 308,
+        "J": 87,
+        "largest": 4,
+        "unused": 2,
+        "confined": true,
+        "failures": [
+          "R",
+          "J"
+        ]
+      },
+      "ciphertext": {
+        "MAPW": true,
+        "M": 14,
+        "R": 347,
+        "J": 101,
+        "largest": 5,
+        "unused": 2,
+        "confined": true,
+        "failures": []
+      },
+      "discovery_tags": [
+        "COMPATIBLE_TRANSIENT_OR_LEFT_EXTENSION",
+        "FORCED_CORE_ENDPOINTS",
+        "ISOMORPH_SPANS_PLAINTEXT_MISMATCH",
+        "NO_LENGTH24_FORCED_CORE_CHANCE_OR_SHORT_COPY",
+        "RIGHT_EXTENSION_AFTER_COPY"
+      ],
+      "core_filters": {}
+    },
+    {
+      "set_id": 896,
+      "side": "plaintext_only",
+      "cause": "MEMORY_TRIM_ERODES_MAP",
+      "plaintext": {
+        "MAPW": true,
+        "M": 18,
+        "R": 370,
+        "J": 107,
+        "largest": 5,
+        "unused": 2,
+        "confined": true,
+        "failures": []
+      },
+      "memory_trim_counterfactual": {
+        "MAPW": false,
+        "M": 4,
+        "R": 129,
+        "J": 51,
+        "largest": 3,
+        "unused": 4,
+        "confined": true,
+        "failures": [
+          "M",
+          "R",
+          "J"
+        ]
+      },
+      "trim_plus_global_cut_forecast": {
+        "MAPW": false,
+        "M": 4,
+        "R": 129,
+        "J": 51,
+        "largest": 3,
+        "unused": 4,
+        "confined": true,
+        "failures": [
+          "M",
+          "R",
+          "J"
+        ]
+      },
+      "ciphertext": {
+        "MAPW": false,
+        "M": 10,
+        "R": 247,
+        "J": 84,
+        "largest": 4,
+        "unused": 0,
+        "confined": false,
+        "failures": [
+          "M",
+          "unused",
+          "confinement",
+          "R",
+          "J"
+        ]
+      },
+      "discovery_tags": [
+        "COMPATIBLE_TRANSIENT_OR_LEFT_EXTENSION",
+        "FORCED_CORE_ENDPOINTS",
+        "ISOMORPH_SPANS_PLAINTEXT_MISMATCH",
+        "NO_LENGTH24_FORCED_CORE_CHANCE_OR_SHORT_COPY",
+        "RIGHT_EXTENSION_AFTER_COPY"
+      ],
+      "core_filters": {}
+    },
+    {
+      "set_id": 905,
+      "side": "plaintext_only",
+      "cause": "MEMORY_TRIM_ERODES_MAP",
+      "plaintext": {
+        "MAPW": true,
+        "M": 17,
+        "R": 371,
+        "J": 105,
+        "largest": 5,
+        "unused": 2,
+        "confined": true,
+        "failures": []
+      },
+      "memory_trim_counterfactual": {
+        "MAPW": false,
+        "M": 8,
+        "R": 187,
+        "J": 54,
+        "largest": 4,
+        "unused": 5,
+        "confined": true,
+        "failures": [
+          "M",
+          "R",
+          "J"
+        ]
+      },
+      "trim_plus_global_cut_forecast": {
+        "MAPW": false,
+        "M": 8,
+        "R": 187,
+        "J": 54,
+        "largest": 4,
+        "unused": 5,
+        "confined": true,
+        "failures": [
+          "M",
+          "R",
+          "J"
+        ]
+      },
+      "ciphertext": {
+        "MAPW": false,
+        "M": 9,
+        "R": 282,
+        "J": 93,
+        "largest": 5,
+        "unused": 1,
+        "confined": false,
+        "failures": [
+          "M",
+          "unused",
+          "confinement",
+          "R",
+          "J"
+        ]
+      },
+      "discovery_tags": [
+        "COMPATIBLE_TRANSIENT_OR_LEFT_EXTENSION",
+        "ISOMORPH_SPANS_PLAINTEXT_MISMATCH",
+        "NO_LENGTH24_FORCED_CORE_CHANCE_OR_SHORT_COPY",
+        "RIGHT_EXTENSION_AFTER_COPY"
+      ],
+      "core_filters": {
+        "richness_lt3": 5
+      }
+    },
+    {
+      "set_id": 912,
+      "side": "plaintext_only",
+      "cause": "MEMORY_TRIM_ERODES_MAP",
+      "plaintext": {
+        "MAPW": true,
+        "M": 13,
+        "R": 348,
+        "J": 114,
+        "largest": 4,
+        "unused": 2,
+        "confined": true,
+        "failures": []
+      },
+      "memory_trim_counterfactual": {
+        "MAPW": false,
+        "M": 9,
+        "R": 207,
+        "J": 60,
+        "largest": 4,
+        "unused": 2,
+        "confined": true,
+        "failures": [
+          "M",
+          "R",
+          "J"
+        ]
+      },
+      "trim_plus_global_cut_forecast": {
+        "MAPW": false,
+        "M": 9,
+        "R": 207,
+        "J": 60,
+        "largest": 4,
+        "unused": 2,
+        "confined": true,
+        "failures": [
+          "M",
+          "R",
+          "J"
+        ]
+      },
+      "ciphertext": {
+        "MAPW": false,
+        "M": 12,
+        "R": 292,
+        "J": 89,
+        "largest": 4,
+        "unused": 2,
+        "confined": true,
+        "failures": [
+          "R",
+          "J"
+        ]
+      },
+      "discovery_tags": [
+        "COMPATIBLE_TRANSIENT_OR_LEFT_EXTENSION",
+        "FORCED_CORE_ENDPOINTS",
+        "ISOMORPH_SPANS_PLAINTEXT_MISMATCH",
+        "NO_LENGTH24_FORCED_CORE_CHANCE_OR_SHORT_COPY",
+        "RIGHT_EXTENSION_AFTER_COPY"
+      ],
+      "core_filters": {}
+    },
+    {
+      "set_id": 925,
+      "side": "plaintext_only",
+      "cause": "MEMORY_TRIM_ERODES_MAP",
+      "plaintext": {
+        "MAPW": true,
+        "M": 13,
+        "R": 388,
+        "J": 119,
+        "largest": 5,
+        "unused": 2,
+        "confined": true,
+        "failures": []
+      },
+      "memory_trim_counterfactual": {
+        "MAPW": false,
+        "M": 12,
+        "R": 315,
+        "J": 89,
+        "largest": 4,
+        "unused": 2,
+        "confined": true,
+        "failures": [
+          "R",
+          "J"
+        ]
+      },
+      "trim_plus_global_cut_forecast": {
+        "MAPW": false,
+        "M": 12,
+        "R": 315,
+        "J": 89,
+        "largest": 4,
+        "unused": 2,
+        "confined": true,
+        "failures": [
+          "R",
+          "J"
+        ]
+      },
+      "ciphertext": {
+        "MAPW": false,
+        "M": 12,
+        "R": 344,
+        "J": 98,
+        "largest": 5,
+        "unused": 2,
+        "confined": true,
+        "failures": [
+          "J"
+        ]
+      },
+      "discovery_tags": [
+        "COMPATIBLE_TRANSIENT_OR_LEFT_EXTENSION",
+        "FORCED_CORE_ENDPOINTS",
+        "ISOMORPH_SPANS_PLAINTEXT_MISMATCH",
+        "RIGHT_EXTENSION_AFTER_COPY"
+      ],
+      "core_filters": {}
+    },
+    {
+      "set_id": 936,
+      "side": "plaintext_only",
+      "cause": "MEMORY_TRIM_ERODES_MAP",
+      "plaintext": {
+        "MAPW": true,
+        "M": 18,
+        "R": 366,
+        "J": 105,
+        "largest": 5,
+        "unused": 2,
+        "confined": true,
+        "failures": []
+      },
+      "memory_trim_counterfactual": {
+        "MAPW": false,
+        "M": 6,
+        "R": 106,
+        "J": 27,
+        "largest": 4,
+        "unused": 5,
+        "confined": true,
+        "failures": [
+          "M",
+          "R",
+          "J"
+        ]
+      },
+      "trim_plus_global_cut_forecast": {
+        "MAPW": false,
+        "M": 6,
+        "R": 106,
+        "J": 27,
+        "largest": 4,
+        "unused": 5,
+        "confined": true,
+        "failures": [
+          "M",
+          "R",
+          "J"
+        ]
+      },
+      "ciphertext": {
+        "MAPW": false,
+        "M": 4,
+        "R": 130,
+        "J": 34,
+        "largest": 43,
+        "unused": 6,
+        "confined": true,
+        "failures": [
+          "M",
+          "largest",
+          "R",
+          "J"
+        ]
+      },
+      "discovery_tags": [
+        "COMPATIBLE_TRANSIENT_OR_LEFT_EXTENSION",
+        "ISOMORPH_SPANS_PLAINTEXT_MISMATCH",
+        "NO_LENGTH24_FORCED_CORE_CHANCE_OR_SHORT_COPY",
+        "RIGHT_EXTENSION_AFTER_COPY"
+      ],
+      "core_filters": {
+        "richness_lt3": 6
+      }
+    },
+    {
+      "set_id": 946,
+      "side": "plaintext_only",
+      "cause": "MEMORY_TRIM_ERODES_MAP",
+      "plaintext": {
+        "MAPW": true,
+        "M": 18,
+        "R": 368,
+        "J": 107,
+        "largest": 4,
+        "unused": 2,
+        "confined": true,
+        "failures": []
+      },
+      "memory_trim_counterfactual": {
+        "MAPW": false,
+        "M": 4,
+        "R": 126,
+        "J": 50,
+        "largest": 3,
+        "unused": 4,
+        "confined": true,
+        "failures": [
+          "M",
+          "R",
+          "J"
+        ]
+      },
+      "trim_plus_global_cut_forecast": {
+        "MAPW": false,
+        "M": 4,
+        "R": 126,
+        "J": 50,
+        "largest": 3,
+        "unused": 4,
+        "confined": true,
+        "failures": [
+          "M",
+          "R",
+          "J"
+        ]
+      },
+      "ciphertext": {
+        "MAPW": false,
+        "M": 10,
+        "R": 276,
+        "J": 95,
+        "largest": 4,
+        "unused": 2,
+        "confined": true,
+        "failures": [
+          "M",
+          "R",
+          "J"
+        ]
+      },
+      "discovery_tags": [
+        "COMPATIBLE_TRANSIENT_OR_LEFT_EXTENSION",
+        "FORCED_CORE_ENDPOINTS",
+        "ISOMORPH_SPANS_PLAINTEXT_MISMATCH",
+        "NO_LENGTH24_FORCED_CORE_CHANCE_OR_SHORT_COPY",
+        "RIGHT_EXTENSION_AFTER_COPY"
+      ],
+      "core_filters": {}
+    },
+    {
+      "set_id": 950,
+      "side": "plaintext_only",
+      "cause": "MEMORY_TRIM_ERODES_MAP",
+      "plaintext": {
+        "MAPW": true,
+        "M": 15,
+        "R": 341,
+        "J": 105,
+        "largest": 4,
+        "unused": 2,
+        "confined": true,
+        "failures": []
+      },
+      "memory_trim_counterfactual": {
+        "MAPW": false,
+        "M": 7,
+        "R": 198,
+        "J": 74,
+        "largest": 4,
+        "unused": 3,
+        "confined": true,
+        "failures": [
+          "M",
+          "R",
+          "J"
+        ]
+      },
+      "trim_plus_global_cut_forecast": {
+        "MAPW": false,
+        "M": 7,
+        "R": 198,
+        "J": 74,
+        "largest": 4,
+        "unused": 3,
+        "confined": true,
+        "failures": [
+          "M",
+          "R",
+          "J"
+        ]
+      },
+      "ciphertext": {
+        "MAPW": false,
+        "M": 6,
+        "R": 264,
+        "J": 108,
+        "largest": 3,
+        "unused": 3,
+        "confined": true,
+        "failures": [
+          "M",
+          "R"
+        ]
+      },
+      "discovery_tags": [
+        "COMPATIBLE_TRANSIENT_OR_LEFT_EXTENSION",
+        "ISOMORPH_SPANS_PLAINTEXT_MISMATCH",
+        "NO_LENGTH24_FORCED_CORE_CHANCE_OR_SHORT_COPY",
+        "RIGHT_EXTENSION_AFTER_COPY"
+      ],
+      "core_filters": {
+        "richness_lt3": 5
+      }
+    },
+    {
+      "set_id": 953,
+      "side": "plaintext_only",
+      "cause": "MEMORY_TRIM_ERODES_MAP",
+      "plaintext": {
+        "MAPW": true,
+        "M": 15,
+        "R": 349,
+        "J": 107,
+        "largest": 5,
+        "unused": 2,
+        "confined": true,
+        "failures": []
+      },
+      "memory_trim_counterfactual": {
+        "MAPW": false,
+        "M": 4,
+        "R": 183,
+        "J": 77,
+        "largest": 3,
+        "unused": 4,
+        "confined": true,
+        "failures": [
+          "M",
+          "R",
+          "J"
+        ]
+      },
+      "trim_plus_global_cut_forecast": {
+        "MAPW": false,
+        "M": 4,
+        "R": 183,
+        "J": 77,
+        "largest": 3,
+        "unused": 4,
+        "confined": true,
+        "failures": [
+          "M",
+          "R",
+          "J"
+        ]
+      },
+      "ciphertext": {
+        "MAPW": false,
+        "M": 6,
+        "R": 261,
+        "J": 92,
+        "largest": 4,
+        "unused": 2,
+        "confined": true,
+        "failures": [
+          "M",
+          "R",
+          "J"
+        ]
+      },
+      "discovery_tags": [
+        "COMPATIBLE_TRANSIENT_OR_LEFT_EXTENSION",
+        "FORCED_CORE_ENDPOINTS",
+        "ISOMORPH_SPANS_PLAINTEXT_MISMATCH",
+        "NO_LENGTH24_FORCED_CORE_CHANCE_OR_SHORT_COPY",
+        "RIGHT_EXTENSION_AFTER_COPY"
+      ],
+      "core_filters": {}
+    },
+    {
+      "set_id": 954,
+      "side": "plaintext_only",
+      "cause": "MEMORY_TRIM_ERODES_MAP",
+      "plaintext": {
+        "MAPW": true,
+        "M": 18,
+        "R": 387,
+        "J": 108,
+        "largest": 5,
+        "unused": 2,
+        "confined": true,
+        "failures": []
+      },
+      "memory_trim_counterfactual": {
+        "MAPW": false,
+        "M": 6,
+        "R": 132,
+        "J": 34,
+        "largest": 4,
+        "unused": 5,
+        "confined": true,
+        "failures": [
+          "M",
+          "R",
+          "J"
+        ]
+      },
+      "trim_plus_global_cut_forecast": {
+        "MAPW": false,
+        "M": 6,
+        "R": 132,
+        "J": 34,
+        "largest": 4,
+        "unused": 5,
+        "confined": true,
+        "failures": [
+          "M",
+          "R",
+          "J"
+        ]
+      },
+      "ciphertext": {
+        "MAPW": false,
+        "M": 10,
+        "R": 248,
+        "J": 60,
+        "largest": 11,
+        "unused": 5,
+        "confined": true,
+        "failures": [
+          "M",
+          "largest",
+          "R",
+          "J"
+        ]
+      },
+      "discovery_tags": [
+        "COMPATIBLE_TRANSIENT_OR_LEFT_EXTENSION",
+        "FORCED_CORE_ENDPOINTS",
+        "ISOMORPH_SPANS_PLAINTEXT_MISMATCH",
+        "NO_LENGTH24_FORCED_CORE_CHANCE_OR_SHORT_COPY",
+        "RIGHT_EXTENSION_AFTER_COPY"
+      ],
+      "core_filters": {}
+    },
+    {
+      "set_id": 955,
+      "side": "plaintext_only",
+      "cause": "MEMORY_TRIM_ERODES_MAP",
+      "plaintext": {
+        "MAPW": true,
+        "M": 18,
+        "R": 376,
+        "J": 107,
+        "largest": 5,
+        "unused": 2,
+        "confined": true,
+        "failures": []
+      },
+      "memory_trim_counterfactual": {
+        "MAPW": false,
+        "M": 9,
+        "R": 181,
+        "J": 52,
+        "largest": 4,
+        "unused": 2,
+        "confined": true,
+        "failures": [
+          "M",
+          "R",
+          "J"
+        ]
+      },
+      "trim_plus_global_cut_forecast": {
+        "MAPW": false,
+        "M": 9,
+        "R": 181,
+        "J": 52,
+        "largest": 4,
+        "unused": 2,
+        "confined": true,
+        "failures": [
+          "M",
+          "R",
+          "J"
+        ]
+      },
+      "ciphertext": {
+        "MAPW": false,
+        "M": 6,
+        "R": 176,
+        "J": 63,
+        "largest": 3,
+        "unused": 3,
+        "confined": true,
+        "failures": [
+          "M",
+          "R",
+          "J"
+        ]
+      },
+      "discovery_tags": [
+        "COMPATIBLE_TRANSIENT_OR_LEFT_EXTENSION",
+        "FORCED_CORE_ENDPOINTS",
+        "ISOMORPH_SPANS_PLAINTEXT_MISMATCH",
+        "NO_LENGTH24_FORCED_CORE_CHANCE_OR_SHORT_COPY",
+        "RIGHT_EXTENSION_AFTER_COPY"
+      ],
+      "core_filters": {
+        "richness_lt3": 6
+      }
+    },
+    {
+      "set_id": 957,
+      "side": "plaintext_only",
+      "cause": "MEMORY_TRIM_ERODES_MAP",
+      "plaintext": {
+        "MAPW": true,
+        "M": 16,
+        "R": 363,
+        "J": 102,
+        "largest": 5,
+        "unused": 2,
+        "confined": true,
+        "failures": []
+      },
+      "memory_trim_counterfactual": {
+        "MAPW": false,
+        "M": 7,
+        "R": 194,
+        "J": 71,
+        "largest": 4,
+        "unused": 3,
+        "confined": true,
+        "failures": [
+          "M",
+          "R",
+          "J"
+        ]
+      },
+      "trim_plus_global_cut_forecast": {
+        "MAPW": false,
+        "M": 7,
+        "R": 194,
+        "J": 71,
+        "largest": 4,
+        "unused": 3,
+        "confined": true,
+        "failures": [
+          "M",
+          "R",
+          "J"
+        ]
+      },
+      "ciphertext": {
+        "MAPW": false,
+        "M": 9,
+        "R": 260,
+        "J": 89,
+        "largest": 4,
+        "unused": 2,
+        "confined": true,
+        "failures": [
+          "M",
+          "R",
+          "J"
+        ]
+      },
+      "discovery_tags": [
+        "COMPATIBLE_TRANSIENT_OR_LEFT_EXTENSION",
+        "ISOMORPH_SPANS_PLAINTEXT_MISMATCH",
+        "NO_LENGTH24_FORCED_CORE_CHANCE_OR_SHORT_COPY",
+        "RIGHT_EXTENSION_AFTER_COPY"
+      ],
+      "core_filters": {}
+    },
+    {
+      "set_id": 962,
+      "side": "plaintext_only",
+      "cause": "MEMORY_TRIM_ERODES_MAP",
+      "plaintext": {
+        "MAPW": true,
+        "M": 13,
+        "R": 333,
+        "J": 111,
+        "largest": 4,
+        "unused": 2,
+        "confined": true,
+        "failures": []
+      },
+      "memory_trim_counterfactual": {
+        "MAPW": false,
+        "M": 7,
+        "R": 210,
+        "J": 78,
+        "largest": 3,
+        "unused": 4,
+        "confined": true,
+        "failures": [
+          "M",
+          "R",
+          "J"
+        ]
+      },
+      "trim_plus_global_cut_forecast": {
+        "MAPW": false,
+        "M": 7,
+        "R": 210,
+        "J": 78,
+        "largest": 3,
+        "unused": 4,
+        "confined": true,
+        "failures": [
+          "M",
+          "R",
+          "J"
+        ]
+      },
+      "ciphertext": {
+        "MAPW": false,
+        "M": 4,
+        "R": 135,
+        "J": 54,
+        "largest": 3,
+        "unused": 4,
+        "confined": true,
+        "failures": [
+          "M",
+          "R",
+          "J"
+        ]
+      },
+      "discovery_tags": [
+        "COMPATIBLE_TRANSIENT_OR_LEFT_EXTENSION",
+        "FORCED_CORE_ENDPOINTS",
+        "ISOMORPH_SPANS_PLAINTEXT_MISMATCH",
+        "NO_LENGTH24_FORCED_CORE_CHANCE_OR_SHORT_COPY",
+        "RIGHT_EXTENSION_AFTER_COPY"
+      ],
+      "core_filters": {
+        "richness_lt3": 4
+      }
+    },
+    {
+      "set_id": 970,
+      "side": "plaintext_only",
+      "cause": "MEMORY_TRIM_ERODES_MAP",
+      "plaintext": {
+        "MAPW": true,
+        "M": 16,
+        "R": 373,
+        "J": 115,
+        "largest": 4,
+        "unused": 2,
+        "confined": true,
+        "failures": []
+      },
+      "memory_trim_counterfactual": {
+        "MAPW": false,
+        "M": 9,
+        "R": 202,
+        "J": 59,
+        "largest": 4,
+        "unused": 2,
+        "confined": true,
+        "failures": [
+          "M",
+          "R",
+          "J"
+        ]
+      },
+      "trim_plus_global_cut_forecast": {
+        "MAPW": false,
+        "M": 9,
+        "R": 202,
+        "J": 59,
+        "largest": 4,
+        "unused": 2,
+        "confined": true,
+        "failures": [
+          "M",
+          "R",
+          "J"
+        ]
+      },
+      "ciphertext": {
+        "MAPW": false,
+        "M": 9,
+        "R": 217,
+        "J": 65,
+        "largest": 4,
+        "unused": 2,
+        "confined": true,
+        "failures": [
+          "M",
+          "R",
+          "J"
+        ]
+      },
+      "discovery_tags": [
+        "COMPATIBLE_TRANSIENT_OR_LEFT_EXTENSION",
+        "FORCED_CORE_ENDPOINTS",
+        "ISOMORPH_SPANS_PLAINTEXT_MISMATCH",
+        "RIGHT_EXTENSION_AFTER_COPY"
+      ],
+      "core_filters": {}
+    },
+    {
+      "set_id": 980,
+      "side": "plaintext_only",
+      "cause": "MEMORY_TRIM_ERODES_MAP",
+      "plaintext": {
+        "MAPW": true,
+        "M": 16,
+        "R": 386,
+        "J": 116,
+        "largest": 4,
+        "unused": 2,
+        "confined": true,
+        "failures": []
+      },
+      "memory_trim_counterfactual": {
+        "MAPW": false,
+        "M": 15,
+        "R": 306,
+        "J": 84,
+        "largest": 4,
+        "unused": 2,
+        "confined": true,
+        "failures": [
+          "R",
+          "J"
+        ]
+      },
+      "trim_plus_global_cut_forecast": {
+        "MAPW": false,
+        "M": 15,
+        "R": 306,
+        "J": 84,
+        "largest": 4,
+        "unused": 2,
+        "confined": true,
+        "failures": [
+          "R",
+          "J"
+        ]
+      },
+      "ciphertext": {
+        "MAPW": false,
+        "M": 16,
+        "R": 399,
+        "J": 123,
+        "largest": 4,
+        "unused": 2,
+        "confined": true,
+        "failures": [
+          "J"
+        ]
+      },
+      "discovery_tags": [
+        "COMPATIBLE_TRANSIENT_OR_LEFT_EXTENSION",
+        "ISOMORPH_SPANS_PLAINTEXT_MISMATCH",
+        "NO_LENGTH24_FORCED_CORE_CHANCE_OR_SHORT_COPY",
+        "RIGHT_EXTENSION_AFTER_COPY"
+      ],
+      "core_filters": {}
+    },
+    {
+      "set_id": 985,
+      "side": "plaintext_only",
+      "cause": "MEMORY_TRIM_ERODES_MAP",
+      "plaintext": {
+        "MAPW": true,
+        "M": 18,
+        "R": 380,
+        "J": 110,
+        "largest": 5,
+        "unused": 2,
+        "confined": true,
+        "failures": []
+      },
+      "memory_trim_counterfactual": {
+        "MAPW": false,
+        "M": 5,
+        "R": 163,
+        "J": 55,
+        "largest": 3,
+        "unused": 3,
+        "confined": true,
+        "failures": [
+          "M",
+          "R",
+          "J"
+        ]
+      },
+      "trim_plus_global_cut_forecast": {
+        "MAPW": false,
+        "M": 5,
+        "R": 163,
+        "J": 55,
+        "largest": 3,
+        "unused": 3,
+        "confined": true,
+        "failures": [
+          "M",
+          "R",
+          "J"
+        ]
+      },
+      "ciphertext": {
+        "MAPW": false,
+        "M": 7,
+        "R": 271,
+        "J": 103,
+        "largest": 5,
+        "unused": 2,
+        "confined": true,
+        "failures": [
+          "M",
+          "R"
+        ]
+      },
+      "discovery_tags": [
+        "COMPATIBLE_TRANSIENT_OR_LEFT_EXTENSION",
+        "ISOMORPH_SPANS_PLAINTEXT_MISMATCH",
+        "NO_LENGTH24_FORCED_CORE_CHANCE_OR_SHORT_COPY",
+        "RIGHT_EXTENSION_AFTER_COPY"
+      ],
+      "core_filters": {
+        "richness_lt3": 3
+      }
+    },
+    {
+      "set_id": 987,
+      "side": "plaintext_only",
+      "cause": "MEMORY_TRIM_ERODES_MAP",
+      "plaintext": {
+        "MAPW": true,
+        "M": 18,
+        "R": 377,
+        "J": 107,
+        "largest": 5,
+        "unused": 2,
+        "confined": true,
+        "failures": []
+      },
+      "memory_trim_counterfactual": {
+        "MAPW": false,
+        "M": 9,
+        "R": 178,
+        "J": 51,
+        "largest": 4,
+        "unused": 2,
+        "confined": true,
+        "failures": [
+          "M",
+          "R",
+          "J"
+        ]
+      },
+      "trim_plus_global_cut_forecast": {
+        "MAPW": false,
+        "M": 9,
+        "R": 178,
+        "J": 51,
+        "largest": 4,
+        "unused": 2,
+        "confined": true,
+        "failures": [
+          "M",
+          "R",
+          "J"
+        ]
+      },
+      "ciphertext": {
+        "MAPW": false,
+        "M": 9,
+        "R": 201,
+        "J": 61,
+        "largest": 4,
+        "unused": 2,
+        "confined": true,
+        "failures": [
+          "M",
+          "R",
+          "J"
+        ]
+      },
+      "discovery_tags": [
+        "COMPATIBLE_TRANSIENT_OR_LEFT_EXTENSION",
+        "FORCED_CORE_ENDPOINTS",
+        "ISOMORPH_SPANS_PLAINTEXT_MISMATCH",
+        "NO_LENGTH24_FORCED_CORE_CHANCE_OR_SHORT_COPY",
+        "RIGHT_EXTENSION_AFTER_COPY"
+      ],
+      "core_filters": {
+        "richness_lt3": 3
+      }
+    },
+    {
+      "set_id": 994,
+      "side": "plaintext_only",
+      "cause": "MEMORY_TRIM_ERODES_MAP",
+      "plaintext": {
+        "MAPW": true,
+        "M": 18,
+        "R": 392,
+        "J": 113,
+        "largest": 4,
+        "unused": 2,
+        "confined": true,
+        "failures": []
+      },
+      "memory_trim_counterfactual": {
+        "MAPW": false,
+        "M": 12,
+        "R": 263,
+        "J": 80,
+        "largest": 4,
+        "unused": 2,
+        "confined": true,
+        "failures": [
+          "R",
+          "J"
+        ]
+      },
+      "trim_plus_global_cut_forecast": {
+        "MAPW": false,
+        "M": 12,
+        "R": 263,
+        "J": 80,
+        "largest": 4,
+        "unused": 2,
+        "confined": true,
+        "failures": [
+          "R",
+          "J"
+        ]
+      },
+      "ciphertext": {
+        "MAPW": false,
+        "M": 7,
+        "R": 199,
+        "J": 68,
+        "largest": 4,
+        "unused": 3,
+        "confined": true,
+        "failures": [
+          "M",
+          "R",
+          "J"
+        ]
+      },
+      "discovery_tags": [
+        "COMPATIBLE_TRANSIENT_OR_LEFT_EXTENSION",
+        "ISOMORPH_SPANS_PLAINTEXT_MISMATCH",
+        "RIGHT_EXTENSION_AFTER_COPY"
+      ],
+      "core_filters": {
+        "richness_lt3": 5
+      }
+    },
+    {
+      "set_id": 998,
+      "side": "ciphertext_only",
+      "cause": "MEMORY_TRIM_REPAIRS_SOURCE_OVERCOVERAGE",
+      "plaintext": {
+        "MAPW": false,
+        "M": 14,
+        "R": 400,
+        "J": 114,
+        "largest": 4,
+        "unused": 2,
+        "confined": true,
+        "failures": [
+          "R"
+        ]
+      },
+      "memory_trim_counterfactual": {
+        "MAPW": true,
+        "M": 12,
+        "R": 351,
+        "J": 108,
+        "largest": 4,
+        "unused": 2,
+        "confined": true,
+        "failures": []
+      },
+      "trim_plus_global_cut_forecast": {
+        "MAPW": true,
+        "M": 12,
+        "R": 351,
+        "J": 108,
+        "largest": 4,
+        "unused": 2,
+        "confined": true,
+        "failures": []
+      },
+      "ciphertext": {
+        "MAPW": true,
+        "M": 12,
+        "R": 377,
+        "J": 114,
+        "largest": 4,
+        "unused": 2,
+        "confined": true,
+        "failures": []
+      },
+      "discovery_tags": [
+        "COMPATIBLE_TRANSIENT_OR_LEFT_EXTENSION",
+        "FORCED_CORE_ENDPOINTS",
+        "ISOMORPH_SPANS_PLAINTEXT_MISMATCH",
+        "NO_LENGTH24_FORCED_CORE_CHANCE_OR_SHORT_COPY",
+        "RIGHT_EXTENSION_AFTER_COPY"
+      ],
+      "core_filters": {}
+    },
+    {
+      "set_id": 1006,
+      "side": "plaintext_only",
+      "cause": "MEMORY_TRIM_ERODES_MAP",
+      "plaintext": {
+        "MAPW": true,
+        "M": 17,
+        "R": 373,
+        "J": 109,
+        "largest": 4,
+        "unused": 2,
+        "confined": true,
+        "failures": []
+      },
+      "memory_trim_counterfactual": {
+        "MAPW": false,
+        "M": 7,
+        "R": 252,
+        "J": 100,
+        "largest": 3,
+        "unused": 4,
+        "confined": true,
+        "failures": [
+          "M",
+          "R"
+        ]
+      },
+      "trim_plus_global_cut_forecast": {
+        "MAPW": false,
+        "M": 7,
+        "R": 252,
+        "J": 100,
+        "largest": 3,
+        "unused": 4,
+        "confined": true,
+        "failures": [
+          "M",
+          "R"
+        ]
+      },
+      "ciphertext": {
+        "MAPW": false,
+        "M": 7,
+        "R": 282,
+        "J": 108,
+        "largest": 4,
+        "unused": 4,
+        "confined": true,
+        "failures": [
+          "M",
+          "R"
+        ]
+      },
+      "discovery_tags": [
+        "COMPATIBLE_TRANSIENT_OR_LEFT_EXTENSION",
+        "FORCED_CORE_ENDPOINTS",
+        "ISOMORPH_SPANS_PLAINTEXT_MISMATCH",
+        "RIGHT_EXTENSION_AFTER_COPY"
+      ],
+      "core_filters": {}
+    },
+    {
+      "set_id": 1013,
+      "side": "plaintext_only",
+      "cause": "MEMORY_TRIM_ERODES_MAP",
+      "plaintext": {
+        "MAPW": true,
+        "M": 13,
+        "R": 358,
+        "J": 116,
+        "largest": 4,
+        "unused": 2,
+        "confined": true,
+        "failures": []
+      },
+      "memory_trim_counterfactual": {
+        "MAPW": false,
+        "M": 12,
+        "R": 280,
+        "J": 83,
+        "largest": 4,
+        "unused": 2,
+        "confined": true,
+        "failures": [
+          "R",
+          "J"
+        ]
+      },
+      "trim_plus_global_cut_forecast": {
+        "MAPW": false,
+        "M": 12,
+        "R": 280,
+        "J": 83,
+        "largest": 4,
+        "unused": 2,
+        "confined": true,
+        "failures": [
+          "R",
+          "J"
+        ]
+      },
+      "ciphertext": {
+        "MAPW": false,
+        "M": 12,
+        "R": 301,
+        "J": 91,
+        "largest": 4,
+        "unused": 2,
+        "confined": true,
+        "failures": [
+          "R",
+          "J"
+        ]
+      },
+      "discovery_tags": [
+        "COMPATIBLE_TRANSIENT_OR_LEFT_EXTENSION",
+        "FORCED_CORE_ENDPOINTS",
+        "ISOMORPH_SPANS_PLAINTEXT_MISMATCH",
+        "RIGHT_EXTENSION_AFTER_COPY"
+      ],
+      "core_filters": {}
+    }
+  ],
+  "forced_core_partition_checks": 8160,
+  "forecast_packet_agreement": {
+    "k": 984,
+    "n": 1024,
+    "rate": 0.9609375,
+    "exact95": [
+      0.9471855257510599,
+      0.9719491834866174
+    ]
+  },
+  "evidence": {
+    "path": "generated/discordance_full.json",
+    "sha256": "6cc9462ef87df03d705f0457325a58a6d05dc207f7d27b7b10479b3e954dbbe4"
+  },
+  "seconds": 43.96227812487632
+}

@@ -1,0 +1,56 @@
+{
+  "status": "PASS",
+  "hand_search_attempts": 22,
+  "loss3": {
+    "literal": [
+      0,
+      1,
+      35,
+      65,
+      12
+    ],
+    "ciphertext": [
+      [
+        0,
+        1,
+        38,
+        65,
+        12
+      ]
+    ],
+    "loss": 3
+  },
+  "vanish": {
+    "literal": [
+      0,
+      1,
+      35,
+      59,
+      12
+    ],
+    "ciphertext": []
+  },
+  "toy_checks": 36864,
+  "nontrivial_toy_checks": 36864,
+  "faults": {
+    "window_off_by_one": {
+      "errors": [
+        "HAND_TRANSPORT_WINDOW"
+      ],
+      "final_label": "FAILED_CONTROL"
+    },
+    "merge_disabled": {
+      "errors": [
+        "MERGE_COUNT"
+      ],
+      "final_label": "FAILED_CONTROL"
+    },
+    "wrong_offset_sign": {
+      "errors": [
+        "OFFSET_COORDINATES"
+      ],
+      "final_label": "FAILED_CONTROL"
+    }
+  },
+  "scope": "Algebraic proof is universal; exhaustive toy checks are finite supplementary evidence. No no-double assumption needed for transport proof."
+}
