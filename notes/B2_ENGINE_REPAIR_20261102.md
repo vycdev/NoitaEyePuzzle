@@ -101,13 +101,16 @@ failure, H3_UNSOUND; do not claim300H3 successes. H3_A27_DO_NOT_SUBMIT.md and
 the marked held draft copy block926 without changing it; repair both prunes in
 a new H3 copy, validate, re-price and freeze a fresh gate before submission.
 
-Stage G snapshot: **7/9graded**, 4/4 finished
-plants exact and 3/3 finished nulls rejected;
-07_WORD_SALAD at425/729, staterunning, RESULT exists
-False. The final928 collector is not called while unfinished;
-any eventual formal pass is HISTORICAL/GATE_FORMAL_PASS_HELD under937. No
-b2_eye_a27 request is written. The slot remains occupied, so no new job is
-requested. Case08 waiting eligibility is not met; finish without waiting.
+Delivery Stage G at 2026-11-02T21:56:47.521054+00:00: **8/9 graded**,
+4/4 finished plants exact and
+4/4 finished nulls rejected. Current
+08_I_ARC at 14/729; state running;
+RESULT exists False. The final 928 collector is not called
+while unfinished; any eventual formal pass is HISTORICAL/GATE_FORMAL_PASS_HELD
+under 937. No b2_eye_a27 or other live request is written. The slot is occupied.
+The exact remaining final-case completion count, priced at the frozen 904 rate,
+forecasts 128.514 minutes at two workers. This exceeds the 60-minute waiting
+limit, so finish without waiting; the next lane-3 task collects and submits.
 939's pushed QUEUE recommends L1 first, ahead of H3: follow that explicit owner
 override. Verify936 H3 and 939 L1 package pins plus integer accept/prune paths
 (both pass) before the next single request. QUEUE_LANE3.md lists all pending

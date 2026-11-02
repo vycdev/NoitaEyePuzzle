@@ -1,8 +1,6 @@
 # Lane3 queue after step941
 
-Keep the active small_key_gate running. Current snapshot: 7/9
-graded; current07_WORD_SALAD at425/729 chunks;
-remaining time UNKNOWN. Historical full-job forecast 7.560h is not remaining time.
+Keep the active small_key_gate running. Delivery snapshot: 8/9 graded; current 08_I_ARC at 14/729 chunks. Final-case remaining forecast 128.514 minutes at the frozen rate; this exceeds the60-minute waiting limit. Historical full-job forecast 7.560h is not remaining time.
 Collect with unchanged928 only after RESULT exists and state is no longer running.
 Any old formal pass is GATE_FORMAL_PASS_HELD by937; never submit b2_eye_a27.
 
