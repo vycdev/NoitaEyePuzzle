@@ -1,11 +1,11 @@
 <!-- step929 finnish-readability-v4 -->
 ## Daily summary — November 2, 2026 (UTC), step929
 
-We tested whether Finnish word order could distinguish natural prose from shuffled words without rejecting older writing.
-The new test combined patterns across three words with character dependence calibrated across ten books.
-None of the 1,134 frozen settings met every limit, and every setting that retained enough prose accepted all 512 word salads.
-Independent checks reproduced all calibration decisions, while the four reserved books and the planned recovery tests remained unscored.
-No readable unknown text appeared, and the next task is to test case agreement and clause order before using the reserved books.
+We tested a new Finnish reading test and folded two reports that arrived from the other lanes.
+Patterns across three words and a character test calibrated on ten books could not reject shuffled words while retaining enough natural prose.
+Independent checks reproduced every decision, and all four reserved books remain unscored.
+The other reports describe successful small synthetic decoding pilots and a prepared search package, with the complete recovery test still unfinished.
+No readable Eye text appeared, and the next task is to test Finnish case agreement and clause order before using the reserved books.
 
 ## Step929 — Finnish readability v4 and A30 gate boundary
 
@@ -21090,3 +21090,36 @@ Only known synthetic public-book controls yielded readable text; no Eye input wa
 Report: [B2_EYE_CRIB_MENU_20261102](B2_EYE_CRIB_MENU_20261102.md). Receipts: results/b2_eye_crib_20261102/. The904 kernel preserves synthetic-parent histograms/isomorphs; it is not a certificate of literal Eye-matched controls. No Eye run or second menu was attempted.
 
 NEXT: Export an authenticated framing-only Eye null-conditioning artifact, then certify literal904 null construction before the unchanged frozen menu is used.
+
+
+## Folded late lane handoff — step927_IDEAS_ROWS
+
+# Step927 pending Tier1 rows — lane2
+
+Four new reasoning personas produced12 complete proposals,6 scoped new, and both distinct small-key crib pilots recovered readable synthetic public-book text exactly in2/2 fresh plants each. Four matched histogram/opening-preserving nulls all exhausted with zero legal or readable candidates; this is not the owner four-plant recovery gate, supplies no Eye authorization, and retains the administrative-process/discovery qualifications in the report.
+
+|Tier1 idea|Scope and evidence|Disposition|
+|---|---|---|
+|927/new1253/M59-catalogue|Knitting author, cash-register designer, instrument builder, archival indexer;12 complete mechanisms,6 scoped NEW/6 extensions; cyclic tabs and splay collisions disclosed;10 tests unstarted.|CATALOGUE_COMPLETE; scoped ledger novelty, no card-selection or worldwide novelty claim.|
+|927-C1 multiplication carry register|Whole unknown89,308,332-key domain (26.412291442 nominal bits), affine naming eliminated from8-character crib;36 implied supplied positions. Fresh2/2 exact1,027chars,991/991 unsupplied each;21/7 legal keys all exact text;2/2 exhaustive empty matched nulls,0caps.|PILOT_RECOVERS; selected original key1/2; no owner-gate or Eye credit.|
+|927-K1 nine-peg ternary shear loom|Whole unknown133,962,498-key domain (26.997253942 bits), explicit nine trit dials/all label fields; same8-character/36-implied crib. Fresh2/2 exact1,027chars/991unsupplied each, one legal key each;2/2 exhaustive empty matched nulls,0caps.|PILOT_RECOVERS; explicit source-driven lattice, not PRNG expansion.|
+|927-controls/recheck|140 toy keys,8 exact reduced-set comparisons,32 full-size known-key controls,2 physical action faults,2 unknown-key throwaways; independent exact census of131,220 internal settings and physical replay of30 recovered keys.|PASS scientific checks; max A27v3 feature difference1.60e-12; initial3 admin shells and broad filename discovery qualified, no whole-run process-cap compliance claim.|
+|927-cadence/next|New-persona proposal work and real frozen decode pilots both ran; six ranked concrete decode tests and a23-minute four-fresh-plant C1 gate design saved.|Scientific cadence complete; no gate run, Eye input, shared-ledger/map/AGENTS or longjob write.|
+
+Report: [MARATHON59_DECODE_20261102.md](MARATHON59_DECODE_20261102.md). Compact receipts: results/marathon59_decode_20261102/. Bulk stays ignored in lane2 with a SHA/byte manifest. Lane1 owns ledger folding and map rebuild.
+
+NEXT: Run the frozen-design four-fresh-plant C1 carry-register crib recovery gate with four new invariant-certified nulls, without Eye access.
+
+
+
+## Folded late lane handoff — step928_IDEAS_ROWS
+
+Built a frozen single B2 A27 full-key Eye-job package and an independent gate collector using synthetic inputs only. The final pilot recovered all1027characters and rejected4/4matched synthetic-parent nulls; the collector agrees on all4finished gate cases, so the incomplete gate leaves a draft request only.
+
+|Tier1 row|Hypothesis / expected observation|Test and numerical result|Outcome / scope|
+|---|---|---|---|
+|928-B2-package /1|The unchanged918 full-key engine can serve one frozen A27 Eye run with job-built904 conditional nulls|Final PG35 stand-in1027/1027/exact key/9bodies reencrypted;4/4nulls certified and rejected; SIGTERM/resume2finished chunks unchanged|PACKAGE_READY; no Eye access, unknown-key gate credit or cipher SIGNAL. Input-only workers; actual nulls built after formal gate authorization.|
+|928-B2-collector /1|Independent physical/readability/count/seal grading agrees with the running gate before authorizing input access|00/01/02 exact field agreement; close also03salad rejected;2plants exact/2nulls rejected,4/9finished|INCOMPLETE formal gate; no Eye authorization.5case forecast4.993878hours/2workers,10hour draft cap.|
+
+Report: notes/B2_EYE_JOB_20261102.md. Receipts: results/b2_eye_job_20261102/. NEXT: collect the completed small_key_gate independently and submit the frozen b2_eye_a27 request only on formal pass and idle runner.
+
