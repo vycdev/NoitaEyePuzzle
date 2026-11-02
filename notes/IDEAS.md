@@ -1,3 +1,24 @@
+<!-- step916 crib-rung -->
+## Daily summary — November 2, 2026 (UTC), step916
+
+We built a solver that treats guessed letters as firm requirements for one shared deck key.
+When all text and the card labels and readers were supplied, both nine-message test sets admitted complete keys that reproduced all 1,027 encrypted characters.
+When every key component was hidden, even supplying every letter left the solver without a key after its ten-minute limit.
+The fresh template trial used its forty-minute computing allowance and left the larger comparison incomplete, so no successful amount of guessed text was established.
+Readable text came only from synthetic planted cases, and no Eye message was decoded.
+
+## Step916 — I_ARC template crib rung
+
+|Date / Tier / ID|Hypothesis and test|Result and numbers|Scope|
+|---|---|---|---|
+|2026-11-02 / Tier1 /916-form|Header/map/half/all hard plaintext rungs on the leading I_ARC machine.|151/514/word-aligned≈765/1027 characters;42/405/word-dependent/918 observations. Frozen before plants; context generation repair before fresh pilot.|Only committed framing and public books enter generation. [Report](CRIB_RUNG_20261102.md).|
+|2026-11-02 / Tier1 /916-controls|R0 and all-text action recovery with supplied labels/readers; deliberate crib faults.|R0 2/2 exact; KP_LABELS CR_ALL 2/2 legal keys,0/2 original keys; all 3 faults UNSAT;4×1575 tiny catalogues exact.|Alternative keys physically re-encrypt every message; supplied-text accuracy is tautological; no gate credit.|
+|2026-11-02 / Tier1 /916-wall|Unknown labels, bank, origin and actions with all 1027 plaintext characters supplied.|KP_WALL: repaired-source KP_FULL CR_ALL UNKNOWN at600-second cap;0 complete witnesses. Fresh pilot12/96 calls,2399.715s; L* absent.|INCOMPLETE fresh matrix at its40-minute compute limit. Caps UNKNOWN; wrong/null non-witnesses never imputed UNSAT.|
+|2026-11-02 / Tier1 /916-audit|Independent deck replay, crib-mask recount, exact18-isomorph generation/null checks.|1024/1024 repaired construction keys pass all 18; all8 fresh packets pass independent framing; every recovered key replayed.|No Eye decode or SIGNAL. Historical reference-note opening-label exposure and temporary-path exception disclosed in ENGINEERING.md.|
+|916-U1 / unstarted|Test CR_ALL with the reader bank supplied and labels and actions hidden, to locate the remaining I_ARC key wall.|UNSTARTED.|Single next agent-only task; no follow-on begun.|
+
+<!-- /step916 crib-rung -->
+
 ## Daily summary — November 2, 2026 (UTC), step912
 
 We compared five ways a writer could organize nine drafts under three order conventions.
@@ -20889,3 +20910,73 @@ rival/key-size rows. The task's requested proposal menu and later stages are
 NOT_RUN_MANDATORY_STOP, not BUILD_BLOCKED or a negative screen of any family.
 
 NEXT: Calibrate a ciphertext-map joint baseline on fresh RW_HEADER/I_ARC plants, with frozen passage-transport rules and paired nulls, before screening rival machines.
+
+
+# Step 915 Tier1 rows
+
+The ciphertext-only baseline fails both its required historical interval and its null-control limit, so no rival machine was proposed or tested. No readable unknown text appeared, and a parent/null card audit is the next useful task.
+
+|Tier / ID|Hypothesis / expected observation|Test / numerical result|Outcome|
+|---|---|---|---|
+|1 /915-CONTROL|Frozen 913 RW_HEADER/I_ARC source should reproduce 911 ciphertext CMAP and reject paired nulls.|Fresh 1,024 Newton: CMAP11, LATE5 185, C0; paired-null15/0/0; reference CMAP15–34 required, null <=2; CMAP McNemar 1 win / 5 losses, one-sided p=.984375.|FAILED_CONTROL; mandatory stop, no cipher SIGNAL.|
+|1 /915-TE|Exact-offset qualifying ciphertext transport diagnoses the baseline without entering the card.|Parent 1642/15326=10.713820%; null 1627/15326=10.615947%; no-double 1024/1024 each; recount139/143 packets, zero errors.|Report-only; no transport-proof failure or family exclusion.|
+
+Zero proposals/new/admissions; no unadmitted proposal exists and no UNSTARTED proposal row is applicable. Power, switch, pilot, main and key prices not reached under the stage 0 stop. [Report](MARATHON57_20261102.md); compact receipts results/marathon57_20261102/. No shared-ledger/map edits or planner weights.
+
+
+# Step914 — map transport
+
+I_ARC guarantees a copied passage only after three symbols of naming/action synchronisation, and the old source MAPW field is not interchangeable with ciphertext discovery. Fresh ciphertext regrading and an independent recount separate the record-window joint claim from the surviving source/map-only and topology questions.
+
+| Tier | Hypothesis | Expected observation and test | Result | Numerical receipt |
+|---|---|---|---|---|
+|1| Literal repeated passages transport unchanged into the ciphertext isomorph map | Prove transport and compare a frozen plaintext-only forecast with measured discovery on fresh study/C1 packets | UNCLEAR / TRANSPORT_PARTIAL | 911 reproduces112/23/8;104 trim losses,3 trim repairs,12 extension/chance rescues;0 unexplained; fresh packet agreement876/1024 and420/512, exact-passage2057/22875 and765/9239 |
+|1| Heavy record-window joint credit survives ciphertext-side MAPW | Fresh same-key paired-null Morris and original894 English regrade at fixed2% and2.239% floors | NOTHING / CIPHER_FALLS | a ciphertext joint 9/2048 = 0.439% [0.201, 0.833]; b English 10/2048 = 0.488% [0.234, 0.896]; nulls 0/2048 and 0/2048 |
+|1| C1/G3L source map shares and909 topology lift persist on ciphertext | Measured core751 maps on fresh factories and EYE-topology/generated-depth versus GEN/GEN | UNCLEAR / REPORT_ONLY | c_C1: P=157/1024 = 15.332% [13.179, 17.687]; C=92/1024 = 8.984% [7.304, 10.905], c_G3L: P=157/1024 = 15.332% [13.179, 17.687]; C=95/1024 = 9.277% [7.571, 11.222], d_topology: P=103/512 = 20.117% [16.728, 23.856]; C=59/512 = 11.523% [8.889, 14.612], d_generic: P=19/512 = 3.711% [2.249, 5.735]; C=10/512 = 1.953% [0.940, 3.562] |
+
+Report: notes/MAP_TRANSPORT_20261102.md. Receipts: results/map_transport_20261102/. Labels: CIPHER_FALLS, TRANSPORT_PARTIAL. No readable unknown plaintext; no Eye read/hash/fit or recovery-gate credit.
+
+NEXT: Develop a key-averaged ciphertext-boundary and filter forecast on fresh non-Newton C1/G3L plants, calibrated against measured discovery rather than literal source MAPW.
+
+
+# Step917 Tier1 handoff — lane3
+
+The pinned B2 pilot replay recovered its known synthetic book text exactly, but the frozen word-order readability rule failed the required held-out/validation checks. No long-job program or request was built, no Eye data was accessed, no gate credit is earned, and no weights move.
+
+|Step|Tier|Idea/model|Outcome|Compact evidence|Scope/next|
+|---|---|---|---|---|---|
+|917|1|B2 readability v3: fixed904 lexical rule plus T-only word-bigram likelihood ratio, repetition and dictionary-order terms|READABILITY_FAILS|A27 natural rejected 0/512, salad 0/512; A30 natural rejected 8/512, salad 20/512; validation 63/64;[report](SMALL_KEY_LONGJOB_20261102.md)|Synthetic OPENINGS_ONLY; frozen before H/P; no full-key gate, job request, Eye access, new cipher SIGNAL or weight change. Next: Finnish sequence readability with numeric-list controls, then a fresh disjoint-book freeze.|
+
+
+|Step|Tier|Direction|Result|Evidence|
+|---|---|---|---|---|
+|918|1|A27 B2 recovery gate under unchanged917 v3|JOB_REQUESTED; four full-width plants plus five exhaustive nulls, fixed interleaving; forecast7.559682h at two workers, cap48h; pilot2/2 exact and2/2 nulls rejected; resume48 old chunks unchanged+8 new; no full-width gate result or Eye credit|notes/SMALL_KEY_LONGJOB2_20261102.md; results/small_key_longjob2_20261102/{GATE.md,GATE_FREEZE.json,CONTROL.json,PILOT_GRADES.json,RESUME_TEST.json,REQUEST_RECEIPT.json}|
+|918|1|Separate Finnish readability v3.1: numeral cap and T-only hybrid ending order|A30_RULE_FAILS: natural17/512 rejected; salad1/512 accepted; Gibbs/dictionary/refrain/numbers0/512 each; Markov512/512 report-only; validation62/64=31/32 original+31/32 declared extension; no threshold retuning or A30 job; A27 untouched|results/small_key_longjob2_20261102/{DESIGN_V31.md,READABILITY_V31_A30.md,HELDOUT_V31_A30.json,CAUSES_V31_A30.json,RECHECK_V31_A30.json}|
+
+The A27 B2 gate program passed exact controls, a two-plant/two-null pilot and an interruption/resume test, was pushed, and was requested for two workers with a7.56hour forecast and48hour cap; no unknown Eye input was read or fitted. Finnish v3.1 meets every declared adversary limit but fails natural retention and64-A30 validation, with inherited word-cost and new order-floor failures documented and no change to the independently requested A27 job.
+
+
+# Step919 Tier1 handoff — lane2
+
+B2 opening cribs of six correctly guessed characters recovered every synthetic pilot and gate key and all 1,027 characters in both English and Finnish, with zero admitted wrong/menu-null entries. The separate unknown-offset route capped and remains unresolved; no Eye input was accessed.
+
+|ID|Hypothesis|Expected observation|Test|Result|Numerical receipt|
+|---|---|---|---|---|---|
+|919a|A short exact B2 opening crib identifies the small key without language scoring|True crib unique; wrong crib absent|Frozen exhaustive full-six-symbol B2,H pilot then P gate,A27/A30|SIGNAL for synthetic crib capability; no Eye signal/weights|L*=6 both; pilot 4/4 and gate 4/4 per alphabet exact1027; each gate 252 wrong / 256 null entries zero|
+|919b|A crib at an unknown start0..15 remains cheap|Exhaustive16-offset union within 120 s|Same B2 exact solver,seven nested lengths|UNCLEAR; INCOMPLETE|8/8 offset unions capped 120 s; no zero/exclusion credit|
+
+Report: [B2_CRIB_RUNG_20261102.md](B2_CRIB_RUNG_20261102.md). Compact receipts: results/b2_crib_rung_20261102/. No shared ledger/map edit.
+
+
+# Step921 pending Tier1 rows — lane2
+
+Only known synthetic public-book controls yielded readable text; no Eye input was opened or searched. Marathon58 froze4096 openings per alphabet, but literal Eye-matched null admission was not certified, so the single authorized Eye run remains unused.
+
+|ID / Tier|Hypothesis / menu|Result|Label / scope|
+|---|---|---|---|
+|921-B2 /1|Frozen OPEN_6 / OPEN_SHARED_6 menu4096 per alphabet,12bits each|Synthetic controls/A:2/2 exact1027-character plants,0/510 wrong,0/1024 null,2/2 faults rejected,0caps. Eye attempted/resolved/admitted0/0/0 in each shape/A.|FAILED_CONTROL at literal Eye-null matching; INCOMPLETE,0% Eye entries resolved. No B2 exclusion, readable unknown text or weight/gate credit.|
+|921-forms /1|Four new perspectives;16 forms,12 kept,8 narrowly new,4 drops|Customs/health/exemplar/bequest forms pass36 exact tree/fork relations each/A; independent dates, universal6-title, universal24-invocation and pair-only headers dropped.|Frozen literal form hypotheses only; source-format novelty, no new cipher mechanism.|
+
+Report: [B2_EYE_CRIB_MENU_20261102](B2_EYE_CRIB_MENU_20261102.md). Receipts: results/b2_eye_crib_20261102/. The904 kernel preserves synthetic-parent histograms/isomorphs; it is not a certificate of literal Eye-matched controls. No Eye run or second menu was attempted.
+
+NEXT: Export an authenticated framing-only Eye null-conditioning artifact, then certify literal904 null construction before the unchanged frozen menu is used.

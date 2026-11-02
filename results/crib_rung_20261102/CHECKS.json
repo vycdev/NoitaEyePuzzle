@@ -1,0 +1,30 @@
+{
+  "research_map": {
+    "exit_code": 0,
+    "output": "{\"status\": \"PASS\", \"output\": \"research-map.html\", \"nodes\": 232, \"routes\": 7, \"scoped_exclusions\": 67}\n"
+  },
+  "map_tests": {
+    "exit_code": 0,
+    "output": "\u2714 ledger is one rooted tree with every node reachable and no orphan or cycle (9.672583ms)\n\u2714 search returns a matching leaf and its ancestors, without unrelated leaves (21.97825ms)\n\u2714 scoped-exclusion filtering keeps open ancestors visible (3.152584ms)\n\u2714 focus and pinned filters select only their own matches while retaining paths (3.239958ms)\n\u2714 calibration and capped Eye evidence stay separate and the root remains unsolved (0.384375ms)\n\u2714 every branch has a concrete entry condition and stopped searches have a revisit gate (493.482959ms)\n\u2714 rule paths preserve scope and route coverage accounts for every descendant once (11.750291ms)\n\u2714 guided steps retain ancestors and immediate choices without pulling in other branches (1.664833ms)\n\u2714 child groups preserve direct parent choices and subtree counts keep statuses separate (10.147125ms)\n\u2714 page script references only IDs present in the HTML template (1.550708ms)\n\u2714 actual page script renders, selects details, filters, and pins through DOM events (656.743ms)\n\u2139 tests 11\n\u2139 suites 0\n\u2139 pass 11\n\u2139 fail 0\n\u2139 cancelled 0\n\u2139 skipped 0\n\u2139 todo 0\n\u2139 duration_ms 1253.064666\n"
+  },
+  "independent_recheck": "PASS: 16 sources, 27 selected keys plus 2 ambiguity witnesses; all mask counts; 12 pilot calls",
+  "scope": "No new scientific solver runs after budget close.",
+  "artifact_budget": {
+    "status": "PASS",
+    "staged_results_files": 94,
+    "new_bytes": 477511,
+    "largest_blob_bytes": 52513,
+    "scope": "Before final seal additions; final staged budget is rechecked before commit."
+  },
+  "git_diff_check": {
+    "status": "WARN",
+    "reason": "One extra final blank line in frozen independent916.py is retained to preserve its preplant SHA256; ENGINEERING.md trailing blank line was removed."
+  },
+  "after_rebase": {
+    "utc": "2026-11-02T17:16:29.558982+00:00",
+    "pending_handoffs_folded": 5,
+    "map_build": "PASS",
+    "map_tests": "11/11 PASS",
+    "historical_and_active_source_pins": "PASS"
+  }
+}
