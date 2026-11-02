@@ -1,0 +1,11 @@
+{
+  "numerical_workers_maximum": 2,
+  "numerical_library_threads": 1,
+  "global_two_Python_processes_certified": false,
+  "deviation": "A report-only Python reader/rebuilder was launched while the two closeout recount workers were still active. No third encoder/sampler or numerical cohort was started, but three Python processes overlapped.",
+  "overlap_start_utc": "2026-11-02T02:38:46.093750+00:00",
+  "overlap_end_utc": "2026-11-02T02:38:56.833855+00:00",
+  "overlap_seconds": 10.740105,
+  "response": "All three own tasks completed; remaining delivery is serial. No unrelated process was inspected or touched.",
+  "value_effect": "None: report reads serialized rows and reproduces the same FAILED_CONTROL verdict; no scientific input, draw, statistic or rule changed."
+}

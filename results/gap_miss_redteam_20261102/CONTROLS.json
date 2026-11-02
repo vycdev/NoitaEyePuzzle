@@ -1,0 +1,59 @@
+{
+  "all_reached_real_label": true,
+  "baseline": {
+    "issues": [],
+    "label": "MISS_WEAK"
+  },
+  "controls": [
+    {
+      "control": "gap off by one",
+      "issues": [
+        "packet observer:gaps"
+      ],
+      "label": "FAILED_CONTROL"
+    },
+    {
+      "control": "capped closure counter",
+      "issues": [
+        "packet observer:hist"
+      ],
+      "label": "FAILED_CONTROL"
+    },
+    {
+      "control": "Eye gaps edited after freeze",
+      "issues": [
+        "Eye gaps edited after freeze"
+      ],
+      "label": "FAILED_CONTROL"
+    },
+    {
+      "control": "overlapping halves",
+      "issues": [
+        "overlapping calibration/test IDs"
+      ],
+      "label": "FAILED_CONTROL"
+    },
+    {
+      "control": "wrong machine reference",
+      "issues": [
+        "wrong machine reference"
+      ],
+      "label": "FAILED_CONTROL"
+    },
+    {
+      "control": "planted encoder law violation",
+      "issues": [
+        "packet observer:planted unlawful encoder key"
+      ],
+      "label": "FAILED_CONTROL"
+    },
+    {
+      "control": "non-lawful bank in bound checker",
+      "issues": [
+        "non-lawful bound bank"
+      ],
+      "label": "FAILED_CONTROL"
+    }
+  ],
+  "passed": true
+}

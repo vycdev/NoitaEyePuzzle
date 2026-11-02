@@ -1,0 +1,126 @@
+{
+  "T_maha": "sqrt(count+3/8), calibration mean and unbiased covariance, inverse via eigh with eigenvalue floor1e-8*trace(cov)/11. Quadratic distance. Test half supplies upper rank as for T_max.",
+  "T_max": "Per-gap randomized rank within integer ties against calibration half: q=(count< + u*(count= +1))/(n_cal+1), with u from SHA256(873,rank,queryID,gap)/2^64. Two-sided tail 2min(q,1-q); T_max is minus minimum tail. Larger is more extreme. Placement (1+number test T>=query T)/(n_test+1). Each reference row uses its own frozen ID and the same calibration. Deterministic tie randomness is not selected from Eye results.",
+  "alphabet_reports": [
+    "pooled equal mixture",
+    "A27",
+    "A30"
+  ],
+  "calibration": {
+    "n_heldout": 1024,
+    "test": "KS uniform on production inclusive placements, pooled; alpha .002 separately for the two statistics; conditional/split report only"
+  },
+  "code_pins": {
+    "bound873.cpp": "11c252b2fabfe4b0c1740ceb8292751df80893e5ab69aa4a0d607747222c3149",
+    "bound873.py": "910c81680dc2d77ec790bf8cbe95290d02298f43494b3c0f20e5c1c10e3f768a",
+    "controls873.py": "50e65b1ad5eed667b8c46344610f68e419f3dc643f04333e7e6c5a1b27f4f3b1",
+    "core873.py": "7176e6acca657ebfe77dd7149ea66324b19182b1166f9fc6778a3c91638264a8",
+    "first873.py": "d4be647bbc24584bd3a8680e833d7628872051abe0fd01ddba8efc8ec39c2362",
+    "independent873.py": "06690e5c7b60418d38ec762a9598d8c9e3bf9552355d2ff219e099100897758b",
+    "inspect873.py": "4527594de04fdbb370e97b4aaf45389d28f9d2009c1f45bdb3f75c9e4f9b06a2",
+    "native873.cpp": "bfe2b6be37ab36d3287fd14f63200fb326606e6591839ee82c7396a405d8c6e5",
+    "replay873.py": "883137591f92a6902ba8d280307ea453741ca475fdb6149b48e5fa077f9d0a3b",
+    "resolve873.py": "d7fd473c8fcff27b69ba3ab2f7e9a5318ec442fe0fa39e2e8d33562d9d532dd7",
+    "stats873.py": "1730f828e8e6f0e0bb93dc44c7c90d8b9cdd64672fa85771d3b102de8a0bbdf9",
+    "study873.py": "bfbb321ec4dc3c05e9a5edc37586fe3867e9ac5c5389624e69acc8ec05e482a7"
+  },
+  "conditions": [
+    "unconditional",
+    "LATE5",
+    "CMm5 report-only"
+  ],
+  "controls": [
+    "gap counter off by one",
+    "closure counter capped",
+    "Eye gaps changed after freeze",
+    "overlapping cal/test IDs",
+    "wrong machine reference",
+    "encoder bank-preservation violation",
+    "bound checker non-lawful bank"
+  ],
+  "created_utc": "2026-11-02T02:32:51.032679+00:00",
+  "eye_inputs": [
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane3/results/coded_reader_cover_20261030/EYE_GAPS.json",
+      "sha256": "78534ce6f4dbce9a1e7be2bfd7fadbbf678363f7c9905674d1d3a5d9f37606ac"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane3/results/repeat_map_20261029/EYE_REPEAT_MAP.json",
+      "sha256": "ffb3a1a26cea680d8edf09145a59e86a5edf9ec02b01f125d97fbeaebb2ccc7b"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane3/results/coded_input_deck_20261030/PASSAGE_POSITIONS.json",
+      "sha256": "8765591db791083c2d25d17d6839912c6f4430efd030ddff357e686ea6be67f0"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane3/results/eye_return_ties_20261030/SITES.json",
+      "sha256": "86da1d2d7c1fd05477305494231102569ca3342d95d38a0e8976a0f2773cd963"
+    }
+  ],
+  "eye_placements_computed": false,
+  "eye_pooled_hash": "a263d0756d41711ca2efc60c1a2b94dae7174e4445d9e9dcfe505cb44b285026",
+  "gap_coordinates": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+  ],
+  "label_rule": "MISS_REAL iff all four pooled placements(Tmax/Tmaha unconditional/LATE5)<.01; MISS_WEAK iff all four>.05; else MISS_MIXED. Missing required eligible reference => INCOMPLETE. CMm5 and split placements are report only.",
+  "labels_first_match": [
+    "FAILED_CONTROL",
+    "INCOMPLETE",
+    "UNPOWERED",
+    "BOUND_BROKEN",
+    "REBUILD_DISAGREES",
+    "MISS_REAL",
+    "MISS_WEAK",
+    "MISS_MIXED"
+  ],
+  "main_cap_seconds": 3600,
+  "n_main": 4096,
+  "pilot_n": 1024,
+  "pooling_detail": "Within each condition, retain the same number per language: take each language first min(n_en,n_fi) by SHA256(873,balance,rowID). Then alternate sorted trials within language into calibration/test. No outcome-based retention; thus the pooled prior remains half A27/half A30 even within each condition. Missing language is reported explicitly.",
+  "posthoc": [
+    "Task and statistics devised with Eye gaps exposed",
+    "choice of gaps2-12 and selection of short-gap objection",
+    "historical source and map/site assumptions",
+    "W and gap box",
+    "LATE5/CMm5 gates"
+  ],
+  "power": {
+    "effect_seed": "873,power,rowID",
+    "gap2": "Binomial(original_gap2,5/18.8)",
+    "gap4": "floor(original_gap4*(26/13.4)+U), independent deterministic frozen U",
+    "gate": "at least one of T_max,T_maha has empirical power>=.80 at placement<.05; otherwise UNPOWERED and no main or Eye placement",
+    "n": 1024,
+    "one_observation": true,
+    "other_effects": [
+      "868 QUARANTINE",
+      "866 K0P F1L/FSL"
+    ]
+  },
+  "report_only": {
+    "W": "2gap2+gap3, inclusive lower add-one placement",
+    "gap_box": "2<=g2<=8,3<=g3<=15,18<=g4<=34",
+    "log_likelihood": "Gaussian on same sqrt transform/calibration fit; Eye log density and heldout lower placement; no family verdict",
+    "per_gap": "two-sided calibrated rank tails"
+  },
+  "seeds": {
+    "bound_keys": 873200000,
+    "bound_sources": 873210000,
+    "main": 873500000,
+    "pilot": 873300000,
+    "rebuild": 873100000
+  },
+  "shrink_n": 2048,
+  "source": "SB3L source868, books rotated759; independent I_ARC encoder873, FIFO3",
+  "split": "Within each alphabet, sorted trial order alternating calibration/test by within-alphabet index; disjoint IDs, half each. Pooled estimates mix A27/A30 equally.",
+  "step": 873
+}
