@@ -20647,3 +20647,16 @@ The inherited map counter matches the earlier saved results exactly, but the reb
 |901-RW-REBUILD|Independent RW_HEADER prose rebuild should agree before fresh-book replication.|Two 2048-parent cohorts, each paired null; pooled p values 0.013859091, 5.4356257e-11, 0.15230375, 0.012352115, 0.0031206602, 0.29673341 in HDR_I MAPW/LATE5/joint then HDR_K order; label REBUILD_DISAGREES. Untouched n=0, heavy 0 / unknown 0.|UNCLEAR: source-contract disagreement; no cipher SIGNAL.|
 
 Details: [RECORD_WINDOW_REDTEAM2_20261102](RECORD_WINDOW_REDTEAM2_20261102.md). Finnish scope: untouched Finnish untested; study language split report-only.
+
+
+<!-- step900 pending 9531fc4558e586697d712f239e2872d35dd8b9e9b5761baffd46e6886a0334c5 -->
+## Ready handoff folded by step900: step902_IDEAS_ROWS.md
+
+Original SHA256 `9531fc4558e586697d712f239e2872d35dd8b9e9b5761baffd46e6886a0334c5`; integrated administratively without rerunning or promoting its research.
+
+|Tier|Step|Proposal/test|Result|Status|Receipt|
+|---|---:|---|---|---|---|
+|1|902|B2 repaired readability, A27; T/C/H/P book-disjoint, unchanged881 REAL Gibbs plans|REAL rejection 3/512; NONE acceptance 512/512; required<=5 and<=1|READABILITY_FAILS; no pilot/gate/Eye run|notes/SMALL_KEY_GATE_20261102.md; results/small_key_gate_20261102/HELDOUT.json|
+|1|902|B2 repaired readability, A30; T/C/H/P book-disjoint, unchanged881 REAL Gibbs plans|REAL rejection 1/512; NONE acceptance 512/512; required<=5 and<=1|READABILITY_FAILS; no pilot/gate/Eye run|notes/SMALL_KEY_GATE_20261102.md; results/small_key_gate_20261102/HELDOUT.json|
+
+898 calibrated on disjoint intervals of its plant books, rather than its training books, so separate-book calibration was missing. The repaired lexical rule fails the required NONE test under the inherited Gibbs REAL source; both alphabets stop before solver pricing or gate, with no unknown readable text and no weight movement.

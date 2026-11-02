@@ -51,7 +51,7 @@ def run():
  brief=['# Noita Eye Messages','', '**Unsolved; no readable Eye text or key recovered.** Marathon54 tested16 relabel-invariant observables,10 new exact recipes, on fresh synthetic packets.','',
   f'Controls passed: CL1/I_ARC benchmark AUC {ct["positive_best"]["SB3L"]["AUC"]:.4f}/{ct["positive_best"]["FSL"]["AUC"]:.4f}; all34 same-machine null checks passed;4/4 injected faults caught. Pilot best held-out AUCs: natural K/W {ranges["KW"]:.4f}, A22 replica {ranges["KW_DOOR"]:.4f}, B2/I_ARC {ranges["SMALL"]:.4f}.','',
   f'Final labels: **KW {f["labels"]["KW"]}; SMALL {f["labels"]["SMALL"]}**. Eye reads: {f["raw_eye_reads"]}. [Full report and limits](notes/MARATHON54_20261102.md). Historical qualifications remain in the [ledger](notes/IDEAS.md) and [research map](research-map.html).','']
- if folded:brief += [f'Lane1 also folded {len(folded)} ready handoffs: the B2 recovery gate failed; the first record-window review was blocked; its follow-up source rebuild disagreed. Their original qualifications remain in the ledger; integration adds no replay or credit.','']
+ if folded:brief += [f'Lane1 also folded {len(folded)} ready handoffs covering small-key recovery and record-window reviews. Their recorded stops remain intact, including failed recovery/readability checks and blocked or disagreeing rebuilds; integration adds no replay or credit.','']
  brief += ['NEXT: '+NEXT];brieftext='\n'.join(brief)+'\n'
  for a,b in [('tested16','tested 16'),('observables,10','observables, 10'),('all34','all 34'),(';4/4','; 4/4')]:brieftext=brieftext.replace(a,b)
  (ROOT/'README.md').write_text(brieftext)
