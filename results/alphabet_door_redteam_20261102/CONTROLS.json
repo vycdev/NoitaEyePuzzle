@@ -1,0 +1,153 @@
+{
+  "characters": 2629120,
+  "faults": [
+    {
+      "label": "FAILED_CONTROL",
+      "name": "fold after encryption",
+      "reason": "fold after encryption"
+    },
+    {
+      "label": "FAILED_CONTROL",
+      "name": "packet-chosen fold",
+      "reason": "packet-chosen fold"
+    },
+    {
+      "label": "FAILED_CONTROL",
+      "name": "omitted bank gap",
+      "reason": ""
+    },
+    {
+      "label": "FAILED_CONTROL",
+      "name": "W checked using K rule",
+      "reason": "legality"
+    },
+    {
+      "label": "FAILED_CONTROL",
+      "name": "guard counted not applied",
+      "reason": "double"
+    },
+    {
+      "label": "FAILED_CONTROL",
+      "name": "sampler reads text",
+      "reason": "sampler read text"
+    },
+    {
+      "label": "FAILED_CONTROL",
+      "name": "price omits grid",
+      "reason": "price missing grid"
+    },
+    {
+      "label": "FAILED_CONTROL",
+      "name": "capped closure",
+      "reason": "capped closure counter"
+    },
+    {
+      "label": "FAILED_CONTROL",
+      "name": "JOINT51 S2 dropped",
+      "reason": "JOINT51 S2"
+    },
+    {
+      "label": "FAILED_CONTROL",
+      "name": "one-sample shared reference",
+      "reason": "shared REF is sampled"
+    },
+    {
+      "label": "FAILED_CONTROL",
+      "name": "NOT_BUILT read as zero",
+      "reason": "NOT_BUILT is not zero"
+    }
+  ],
+  "label_fixtures": [
+    {
+      "name": "positive",
+      "result": {
+        "A": "REBUILD_AGREES",
+        "B": "K_ENTERS"
+      }
+    },
+    {
+      "name": "failed",
+      "result": {
+        "A": "FAILED_CONTROL",
+        "B": "FAILED_CONTROL"
+      }
+    },
+    {
+      "name": "incomplete",
+      "result": {
+        "A": "INCOMPLETE",
+        "B": "INCOMPLETE"
+      }
+    },
+    {
+      "name": "unpowered",
+      "result": {
+        "A": "REBUILD_AGREES",
+        "B": "UNPOWERED"
+      }
+    },
+    {
+      "name": "not-built",
+      "result": {
+        "A": "REBUILD_AGREES",
+        "B": "NOT_BUILT"
+      }
+    },
+    {
+      "name": "differs",
+      "result": {
+        "A": "REBUILD_DIFFERS",
+        "B": "K_ENTERS"
+      }
+    },
+    {
+      "name": "rebuild-mixed",
+      "result": {
+        "A": "REBUILD_MIXED",
+        "B": "K_ENTERS"
+      }
+    },
+    {
+      "name": "W-only",
+      "result": {
+        "A": "REBUILD_AGREES",
+        "B": "W_ONLY"
+      }
+    },
+    {
+      "name": "K-mixed-price",
+      "result": {
+        "A": "REBUILD_AGREES",
+        "B": "K_MIXED"
+      }
+    }
+  ],
+  "nine_body_ring_cycles": 1,
+  "null_path": true,
+  "passed": true,
+  "prose_native_agree": true,
+  "roundtrip_keys_by_cell_text_language": {
+    "('AK03', 'FSL', 'en')": 128,
+    "('AK03', 'FSL', 'fi')": 128,
+    "('AK03', 'SB3L', 'en')": 128,
+    "('AK03', 'SB3L', 'fi')": 128,
+    "('AK33', 'FSL', 'en')": 128,
+    "('AK33', 'FSL', 'fi')": 128,
+    "('AK33', 'SB3L', 'en')": 128,
+    "('AK33', 'SB3L', 'fi')": 128,
+    "('AW03', 'FSL', 'en')": 128,
+    "('AW03', 'FSL', 'fi')": 128,
+    "('AW03', 'SB3L', 'en')": 128,
+    "('AW03', 'SB3L', 'fi')": 128,
+    "('AW33', 'FSL', 'en')": 128,
+    "('AW33', 'FSL', 'fi')": 128,
+    "('AW33', 'SB3L', 'en')": 128,
+    "('AW33', 'SB3L', 'fi')": 128,
+    "('REF', 'FSL', 'en')": 128,
+    "('REF', 'FSL', 'fi')": 128,
+    "('REF', 'SB3L', 'en')": 128,
+    "('REF', 'SB3L', 'fi')": 128
+  },
+  "seconds": 172.56670862506144,
+  "zero_doubles": true
+}

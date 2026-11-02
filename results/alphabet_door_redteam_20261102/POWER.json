@@ -1,0 +1,35 @@
+{
+  "joint_labels": {
+    "('REBUILD_AGREES', 'K_ENTERS')": 1682,
+    "('REBUILD_MIXED', 'K_ENTERS')": 318
+  },
+  "marginal_labels": {
+    "A": {
+      "REBUILD_AGREES": 1682,
+      "REBUILD_MIXED": 318
+    },
+    "B": {
+      "K_ENTERS": 2000
+    }
+  },
+  "measured_pilot_labels": {
+    "A": "REBUILD_DIFFERS",
+    "B": "K_MIXED"
+  },
+  "modal_labels": {
+    "A": "REBUILD_AGREES",
+    "B": "K_ENTERS"
+  },
+  "n": 1024,
+  "null_n": 512,
+  "power": {
+    "A": 0.841,
+    "B": 1.0
+  },
+  "powered": {
+    "A": true,
+    "B": true
+  },
+  "replicates": 2000,
+  "scope": "Language-stratified paired whole-row plug-in bootstrap; common sampled REF, both texts and all arms resampled together; independent own-null index channel. Negative labels contradicted by measured pilot are not stop rules. This is power under the measured donor law, not a near-boundary guarantee."
+}

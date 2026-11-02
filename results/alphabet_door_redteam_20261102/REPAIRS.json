@@ -1,0 +1,45 @@
+{
+  "crashes": 0,
+  "fresh_replacement_draws_required": false,
+  "repairs": [
+    {
+      "defect_in_882": false,
+      "issue": "Initial prose assumed space-first symbol serialization and Finnish \u00c5\u00c4\u00d6 order.",
+      "phase": "before saved-key/fold comparison and stage2",
+      "resolution": "The source explicitly uses EN A-Z then space, FI A-Z then \u00c4\u00d6\u00c5 then space. Updated rebuild serialization and documented the resolution. All folds and ciphertext bytes subsequently matched.",
+      "value_changing_saved_or_fresh_result": false
+    },
+    {
+      "issue": "Initial protocol draft unnecessarily proposed a special half-risk boundary test for W_ONLY.",
+      "phase": "before pilot/main",
+      "resolution": "Resolved to the owner's observed-below-half condition plus ordinary one-sided two-sample Fisher test, before any pilot draw. Power and both verdict implementations use this same rule.",
+      "value_changing_saved_or_fresh_result": false
+    },
+    {
+      "defect_in_882": false,
+      "issue": "881 helper restricts simple-body cycles to eight bodies; 882's final path activates all nine.",
+      "phase": "before pilot/main",
+      "resolution": "Replaced only the closure helper with a separately written all-nine implementation and a nine-body-ring final-path fault control. Saved observer comparison matched all 1536 packets. The detector and other 881 counters remain read-only.",
+      "value_changing_saved_or_fresh_result": false
+    },
+    {
+      "issue": "The omitted-gap fault initially duplicated a bank site; that catches invalid construction but does not explicitly represent a shortened declared circumference.",
+      "phase": "after initial controls, before pilot/main",
+      "resolution": "Added redundant bank-gap metadata and a supplementary real-path fault with the final gap omitted (sum<83). It reaches FAILED_CONTROL. No key, ciphertext, count or price was changed.",
+      "value_changing_saved_or_fresh_result": false
+    },
+    {
+      "issue": "882's saved screening rows contain only gaps1-4, not gap9.",
+      "phase": "report-only spectrum",
+      "resolution": "Replayed the exact saved16-key seeds/specs through the read-only original kernel to gap12; all first4 means, proposal counts and construction counts matched. No new law, seed selection or main draw.",
+      "value_changing_saved_or_fresh_result": false
+    },
+    {
+      "issue": "Supplementary observer receipt said18 checked fields; the actual field list has17.",
+      "phase": "closeout",
+      "resolution": "Corrected the count metadata to17. All1536 packet comparisons passed; no statistic or verdict changed.",
+      "value_changing_saved_or_fresh_result": false
+    }
+  ],
+  "startup_stalls": false
+}
