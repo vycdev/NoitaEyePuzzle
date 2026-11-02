@@ -1,0 +1,441 @@
+{
+  "bootstrap": 2000,
+  "classifier": {
+    "penalty": 10,
+    "scale": "training only"
+  },
+  "constant_rule": "pilot pooled max==min",
+  "eye_values_loaded": false,
+  "features": {
+    "B0": {
+      "code": "battery887.py:measure",
+      "definition": "Raw post-first-divergence pairwise return count at offsets1..4.",
+      "eye": [
+        "results/marathon51_20261102/EYE_COMPARATOR.json",
+        "values.bins",
+        0
+      ]
+    },
+    "B1": {
+      "code": "battery887.py:measure",
+      "definition": "Raw post-first-divergence pairwise return count at offsets5..8.",
+      "eye": [
+        "results/marathon51_20261102/EYE_COMPARATOR.json",
+        "values.bins",
+        1
+      ]
+    },
+    "B2": {
+      "code": "battery887.py:measure",
+      "definition": "Raw post-first-divergence pairwise return count at offsets9..16.",
+      "eye": [
+        "results/marathon51_20261102/EYE_COMPARATOR.json",
+        "values.bins",
+        2
+      ]
+    },
+    "B3": {
+      "code": "battery887.py:measure",
+      "definition": "Raw post-first-divergence pairwise return count at offsets17..32.",
+      "eye": [
+        "results/marathon51_20261102/EYE_COMPARATOR.json",
+        "values.bins",
+        3
+      ]
+    },
+    "B4": {
+      "code": "battery887.py:measure",
+      "definition": "Raw post-first-divergence pairwise return count at offsets33..64.",
+      "eye": [
+        "results/marathon51_20261102/EYE_COMPARATOR.json",
+        "values.bins",
+        4
+      ]
+    },
+    "C6": {
+      "code": "battery887.py:measure",
+      "definition": "83/N times sum over body pairs and faces 2*(n_ia-N_i/83)*(n_ja-N_j/83), suffixes after OPEN.",
+      "eye": null
+    },
+    "CMm5": {
+      "code": "battery887.py:measure",
+      "definition": "Frozen observer881 CMm5: map, closure, algebra and return gates plus largest<=5.",
+      "eye": [
+        "results/marathon51_20261102/EYE_COMPARATOR.json",
+        "values.CMm5"
+      ]
+    },
+    "E8": {
+      "code": "battery887.py:measure",
+      "definition": "(b0+b1)/S2,0 if S2=0.",
+      "eye": [
+        "results/marathon51_20261102/EYE_COMPARATOR.json",
+        "values.E8"
+      ]
+    },
+    "EW_b": {
+      "code": "battery887.py:measure",
+      "definition": "Spearman midrank correlation of all83 pooled even-indexed versus odd-indexed body suffix counts after OPEN.",
+      "eye": [
+        "results/discriminator_ceiling_v3_20261029/EYE_READ.json",
+        "full.C.EW_b"
+      ]
+    },
+    "EW_bc": {
+      "code": "battery887.py:measure",
+      "definition": "Same EW_b Spearman definition with both OPEN and canonical span endpoints removed.",
+      "eye": null
+    },
+    "FREQ_ENTROPY": {
+      "code": "battery887.py:measure",
+      "definition": "Natural-log entropy of pooled all83 output-label distribution,0log0=0.",
+      "eye": null
+    },
+    "FREQ_Q0": {
+      "code": "battery887.py:measure",
+      "definition": "Linear-interpolated percentile0 of sorted all83 pooled label counts, including zeros.",
+      "eye": null
+    },
+    "FREQ_Q100": {
+      "code": "battery887.py:measure",
+      "definition": "Linear-interpolated percentile100 of sorted all83 pooled label counts, including zeros.",
+      "eye": null
+    },
+    "FREQ_Q25": {
+      "code": "battery887.py:measure",
+      "definition": "Linear-interpolated percentile25 of sorted all83 pooled label counts, including zeros.",
+      "eye": null
+    },
+    "FREQ_Q50": {
+      "code": "battery887.py:measure",
+      "definition": "Linear-interpolated percentile50 of sorted all83 pooled label counts, including zeros.",
+      "eye": null
+    },
+    "FREQ_Q75": {
+      "code": "battery887.py:measure",
+      "definition": "Linear-interpolated percentile75 of sorted all83 pooled label counts, including zeros.",
+      "eye": null
+    },
+    "FREQ_Q90": {
+      "code": "battery887.py:measure",
+      "definition": "Linear-interpolated percentile90 of sorted all83 pooled label counts, including zeros.",
+      "eye": null
+    },
+    "G10": {
+      "code": "battery887.py:measure",
+      "definition": "Sum over all nine bodies and t with t+10<n of [c[t]=c[t+10]].",
+      "eye": [
+        "results/marathon51_20261102/EYE_COMPARATOR.json",
+        "values.gaps",
+        8
+      ]
+    },
+    "G11": {
+      "code": "battery887.py:measure",
+      "definition": "Sum over all nine bodies and t with t+11<n of [c[t]=c[t+11]].",
+      "eye": [
+        "results/marathon51_20261102/EYE_COMPARATOR.json",
+        "values.gaps",
+        9
+      ]
+    },
+    "G12": {
+      "code": "battery887.py:measure",
+      "definition": "Sum over all nine bodies and t with t+12<n of [c[t]=c[t+12]].",
+      "eye": [
+        "results/marathon51_20261102/EYE_COMPARATOR.json",
+        "values.gaps",
+        10
+      ]
+    },
+    "G13_16": {
+      "code": "battery887.py:measure",
+      "definition": "Sum of within-body equality counts at every lag 13 through 16, inclusive.",
+      "eye": null
+    },
+    "G17_24": {
+      "code": "battery887.py:measure",
+      "definition": "Sum of within-body equality counts at every lag 17 through 24, inclusive.",
+      "eye": null
+    },
+    "G2": {
+      "code": "battery887.py:measure",
+      "definition": "Sum over all nine bodies and t with t+2<n of [c[t]=c[t+2]].",
+      "eye": [
+        "results/marathon51_20261102/EYE_COMPARATOR.json",
+        "values.gaps",
+        0
+      ]
+    },
+    "G25_32": {
+      "code": "battery887.py:measure",
+      "definition": "Sum of within-body equality counts at every lag 25 through 32, inclusive.",
+      "eye": null
+    },
+    "G3": {
+      "code": "battery887.py:measure",
+      "definition": "Sum over all nine bodies and t with t+3<n of [c[t]=c[t+3]].",
+      "eye": [
+        "results/marathon51_20261102/EYE_COMPARATOR.json",
+        "values.gaps",
+        1
+      ]
+    },
+    "G33_48": {
+      "code": "battery887.py:measure",
+      "definition": "Sum of within-body equality counts at every lag 33 through 48, inclusive.",
+      "eye": null
+    },
+    "G4": {
+      "code": "battery887.py:measure",
+      "definition": "Sum over all nine bodies and t with t+4<n of [c[t]=c[t+4]].",
+      "eye": [
+        "results/marathon51_20261102/EYE_COMPARATOR.json",
+        "values.gaps",
+        2
+      ]
+    },
+    "G49_64": {
+      "code": "battery887.py:measure",
+      "definition": "Sum of within-body equality counts at every lag 49 through 64, inclusive.",
+      "eye": null
+    },
+    "G5": {
+      "code": "battery887.py:measure",
+      "definition": "Sum over all nine bodies and t with t+5<n of [c[t]=c[t+5]].",
+      "eye": [
+        "results/marathon51_20261102/EYE_COMPARATOR.json",
+        "values.gaps",
+        3
+      ]
+    },
+    "G6": {
+      "code": "battery887.py:measure",
+      "definition": "Sum over all nine bodies and t with t+6<n of [c[t]=c[t+6]].",
+      "eye": [
+        "results/marathon51_20261102/EYE_COMPARATOR.json",
+        "values.gaps",
+        4
+      ]
+    },
+    "G7": {
+      "code": "battery887.py:measure",
+      "definition": "Sum over all nine bodies and t with t+7<n of [c[t]=c[t+7]].",
+      "eye": [
+        "results/marathon51_20261102/EYE_COMPARATOR.json",
+        "values.gaps",
+        5
+      ]
+    },
+    "G8": {
+      "code": "battery887.py:measure",
+      "definition": "Sum over all nine bodies and t with t+8<n of [c[t]=c[t+8]].",
+      "eye": [
+        "results/marathon51_20261102/EYE_COMPARATOR.json",
+        "values.gaps",
+        6
+      ]
+    },
+    "G9": {
+      "code": "battery887.py:measure",
+      "definition": "Sum over all nine bodies and t with t+9<n of [c[t]=c[t+9]].",
+      "eye": [
+        "results/marathon51_20261102/EYE_COMPARATOR.json",
+        "values.gaps",
+        7
+      ]
+    },
+    "GUARD_ABABAB": {
+      "code": "battery887.py:measure",
+      "definition": "Count6-character windows of period2 (ABA BAB), all bodies.",
+      "eye": null
+    },
+    "GUARD_G2_BODY": {
+      "code": "battery887.py:measure",
+      "definition": "G2 count with both endpoints after fixed OPEN.",
+      "eye": null
+    },
+    "GUARD_G2_DISPERSION": {
+      "code": "battery887.py:measure",
+      "definition": "Population variance over9 per-body G2 counts.",
+      "eye": null
+    },
+    "GUARD_G2_MAXFACE": {
+      "code": "battery887.py:measure",
+      "definition": "Maximum over83 labels of their contribution to total G2.",
+      "eye": null
+    },
+    "GUARD_G2_START8": {
+      "code": "battery887.py:measure",
+      "definition": "G2 count whose first endpoint is in t0..7.",
+      "eye": null
+    },
+    "GUARD_MAXFREQ_BODY": {
+      "code": "battery887.py:measure",
+      "definition": "Mean over9 bodies of maximum label suffix frequency after OPEN.",
+      "eye": null
+    },
+    "J": {
+      "code": "battery887.py:measure",
+      "definition": "Number of nontrivial components.",
+      "eye": [
+        "results/marathon51_20261102/EYE_COMPARATOR.json",
+        "values.J"
+      ]
+    },
+    "JOINT51": {
+      "code": "battery887.py:measure",
+      "definition": "LATE5 and G2 in[2,8],G3 in[3,15],G4 in[18,34].",
+      "eye": [
+        "results/marathon51_20261102/EYE_COMPARATOR.json",
+        "values.JOINT51"
+      ]
+    },
+    "LATE5": {
+      "code": "battery887.py:measure",
+      "definition": "45<=S2<=95,b0<=6,b1>=8,b2<=24,b3>=28,b4<=24.",
+      "eye": [
+        "results/marathon51_20261102/EYE_COMPARATOR.json",
+        "values.LATE5"
+      ]
+    },
+    "M": {
+      "code": "battery887.py:measure",
+      "definition": "Number of same-body-pair/same-offset strictly-overlapping merged canonical spans.",
+      "eye": [
+        "results/marathon51_20261102/EYE_COMPARATOR.json",
+        "values.M"
+      ]
+    },
+    "OPEN_LCP_SUM": {
+      "code": "battery887.py:measure",
+      "definition": "Sum of all36 pairwise initial common-prefix lengths.",
+      "eye": null
+    },
+    "OPEN_MASK_COUNT": {
+      "code": "battery887.py:measure",
+      "definition": "Number of prefix-mask positions removed; fixed OPEN sums to151.",
+      "eye": null
+    },
+    "Omega": {
+      "code": "battery887.py:measure",
+      "definition": "(G3+G5+G7+G9+G11)/sum(G2..G12),0 if denominator0.",
+      "eye": [
+        "results/marathon51_20261102/EYE_COMPARATOR.json",
+        "values.Omega"
+      ]
+    },
+    "R": {
+      "code": "battery887.py:measure",
+      "definition": "Total positions in nontrivial canonical-isomorph union-find components.",
+      "eye": [
+        "results/marathon51_20261102/EYE_COMPARATOR.json",
+        "values.R"
+      ]
+    },
+    "S2": {
+      "code": "battery887.py:measure",
+      "definition": "Sum lag1..32 after first pairwise divergence, excluding divergence; all36 pairs.",
+      "eye": [
+        "results/marathon51_20261102/EYE_COMPARATOR.json",
+        "values.S2"
+      ]
+    },
+    "T_b": {
+      "code": "battery887.py:measure",
+      "definition": "Chi-square6806 on directed adjacent unequal pairs whose two endpoints survive OPEN mask.",
+      "eye": [
+        "results/discriminator_ceiling_v3_20261029/EYE_READ.json",
+        "full.C.T_b"
+      ]
+    },
+    "T_bc": {
+      "code": "battery887.py:measure",
+      "definition": "Same pair chi-square with OPEN and canonical-isomorph endpoints removed.",
+      "eye": [
+        "results/discriminator_ceiling_v3_20261029/EYE_READ.json",
+        "full.C.T_bc"
+      ]
+    },
+    "b": {
+      "code": "battery887.py:measure",
+      "definition": "Chi-square83 after removing fixed OPEN prefix positions.",
+      "eye": [
+        "results/discriminator_ceiling_v3_20261029/EYE_READ.json",
+        "full.C.b"
+      ]
+    },
+    "bc": {
+      "code": "battery887.py:measure",
+      "definition": "Chi-square83 after OPEN plus both endpoints of every canonical isomorph.",
+      "eye": [
+        "results/discriminator_ceiling_v3_20261029/EYE_READ.json",
+        "full.C.bc"
+      ]
+    },
+    "closures": {
+      "code": "battery887.py:measure",
+      "definition": "Exact uncapped oriented simple-body zero-offset cycles with nonempty shared interval, canonical root/reversal, all9 bodies.",
+      "eye": [
+        "results/marathon51_20261102/EYE_COMPARATOR.json",
+        "values.closures"
+      ]
+    },
+    "closures_m": {
+      "code": "battery887.py:measure",
+      "definition": "Same exact cycle count on merged spans.",
+      "eye": [
+        "results/marathon51_20261102/EYE_COMPARATOR.json",
+        "values.closures_m"
+      ]
+    },
+    "flatness": {
+      "code": "battery887.py:measure",
+      "definition": "Chi-square83 on all1027 labels:83*sum(count\u00b2)/N-N.",
+      "eye": [
+        "results/discriminator_ceiling_v3_20261029/EYE_READ.json",
+        "full.C.flatness"
+      ]
+    },
+    "largest": {
+      "code": "battery887.py:measure",
+      "definition": "Largest nontrivial component size, zero if none.",
+      "eye": [
+        "results/marathon51_20261102/EYE_COMPARATOR.json",
+        "values.largest"
+      ]
+    },
+    "noncommuting": {
+      "code": "battery887.py:measure",
+      "definition": "Count defined noncommuting partial-map compositions over all span pairs, excluding both in the frozen5-known-span set.",
+      "eye": [
+        "results/marathon51_20261102/EYE_COMPARATOR.json",
+        "values.noncommuting"
+      ]
+    },
+    "passages": {
+      "code": "battery887.py:measure",
+      "definition": "Number canonical maximal isomorph spans: >=24 long, >=3 repeats, <=1/4 identities, after per-body maximum prior LCP.",
+      "eye": [
+        "results/marathon51_20261102/EYE_COMPARATOR.json",
+        "values.passages"
+      ]
+    },
+    "triangle": {
+      "code": "battery887.py:measure",
+      "definition": "Largest distinct-face identity agreement on any valid zero-offset triangle with no failures.",
+      "eye": [
+        "results/marathon51_20261102/EYE_COMPARATOR.json",
+        "values.triangle"
+      ]
+    },
+    "triangle_fail": {
+      "code": "battery887.py:measure",
+      "definition": "Total failed face agreements over directed valid triangles.",
+      "eye": [
+        "results/marathon51_20261102/EYE_COMPARATOR.json",
+        "values.triangle_fail"
+      ]
+    }
+  }
+}
