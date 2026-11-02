@@ -1,0 +1,75 @@
+{
+  "scope_line": "Finnish not graded; credit English-scoped.",
+  "reference": {
+    "HDR_I": {
+      "MAPW": 78,
+      "LATE5": 202
+    },
+    "HDR_K": {
+      "MAPW": 87,
+      "LATE5": 207
+    }
+  },
+  "plan": [
+    [
+      "own894",
+      [],
+      true
+    ],
+    [
+      "baseline901",
+      [],
+      false
+    ],
+    [
+      "reading2_char_fields",
+      [
+        "reading2"
+      ],
+      false
+    ],
+    [
+      "reading3_capacity",
+      [
+        "reading3"
+      ],
+      false
+    ],
+    [
+      "reading4_distinct_markers",
+      [
+        "reading4"
+      ],
+      false
+    ],
+    [
+      "alphabet_order894",
+      [
+        "alphabet894"
+      ],
+      false
+    ],
+    [
+      "normalization894",
+      [],
+      false
+    ],
+    [
+      "fold_ASCII",
+      [
+        "fold_ASCII"
+      ],
+      false
+    ],
+    [
+      "framing894",
+      [
+        "frame894"
+      ],
+      false
+    ]
+  ],
+  "conditional_combinations": "If no single swap restores both MAPW/LATE5 on both machines: reading2+reading3, then reading2+reading3+reading4+alphabet894+frame894,1024 each per cell, within900s. No English regrading.",
+  "normalization": "Pinned raw text is already identical to901 normalization for all9 books. This arm changes no scientific source behavior; fresh seeds test ordinary replicate variability.",
+  "actual894_preserves_Finnish_letters": true
+}
