@@ -1,0 +1,3573 @@
+{
+  "construction_round": 0,
+  "cross_fork_exhaustive": {
+    "A": 2,
+    "N": 5,
+    "all_independent_banks": true,
+    "all_ordered_distinct_first_fork_0_1_2_word_pairs": true,
+    "all_origins": true,
+    "all_region_preserving_rows": true,
+    "failures": 0,
+    "length": 7,
+    "pairs": 10321920,
+    "relabel_covariance": "Equalities are invariant under all5! face renamings; canonical deck suffices."
+  },
+  "faults": {
+    "C1": [
+      {
+        "caught": true,
+        "expected": 28560,
+        "fault": "omitted_negative",
+        "final": "FAILED_CONTROL",
+        "mutant": 40320
+      },
+      {
+        "caught": true,
+        "expected": 28560,
+        "fault": "negative_becomes_positive",
+        "final": "FAILED_CONTROL",
+        "mutant": 11760
+      }
+    ],
+    "C2": [
+      {
+        "caught": true,
+        "expected": 8832,
+        "fault": "dropped_late_membership",
+        "final": "FAILED_CONTROL",
+        "mutant": 13440
+      },
+      {
+        "caught": true,
+        "expected": 8832,
+        "fault": "invalid_lower_bound_equals_base",
+        "final": "FAILED_CONTROL",
+        "mutant": 13440
+      }
+    ],
+    "C3": [
+      {
+        "caught": true,
+        "expected": 8064,
+        "fault": "dropped_late_membership",
+        "final": "FAILED_CONTROL",
+        "mutant": 13440
+      },
+      {
+        "caught": true,
+        "expected": 8064,
+        "fault": "invalid_lower_bound_equals_base",
+        "final": "FAILED_CONTROL",
+        "mutant": 13440
+      }
+    ],
+    "C4": [
+      {
+        "caught": true,
+        "fault": "dropped_fork_slab",
+        "final": "FAILED_CONTROL"
+      },
+      {
+        "caught": true,
+        "fault": "cross_clock_changed_to_same_clock",
+        "final": "FAILED_CONTROL"
+      }
+    ]
+  },
+  "full_size": {
+    "I_ARC__27": {
+      "n": 64,
+      "retained": {
+        "ALL": 64,
+        "C1": 64,
+        "C2": 64,
+        "C3": 64,
+        "C4": 64
+      },
+      "roundtrip_characters": 65728
+    },
+    "I_ARC__30": {
+      "n": 64,
+      "retained": {
+        "ALL": 64,
+        "C1": 64,
+        "C2": 64,
+        "C3": 64,
+        "C4": 64
+      },
+      "roundtrip_characters": 65728
+    },
+    "K_N1__27": {
+      "n": 64,
+      "retained": {
+        "ALL": 64,
+        "C1": 64,
+        "C2": 64,
+        "C3": 64,
+        "C4": 64
+      },
+      "roundtrip_characters": 65728
+    },
+    "K_N1__30": {
+      "n": 64,
+      "retained": {
+        "ALL": 64,
+        "C1": 64,
+        "C2": 64,
+        "C3": 64,
+        "C4": 64
+      },
+      "roundtrip_characters": 65728
+    }
+  },
+  "passed": true,
+  "positive_control": {
+    "I_ARC": {
+      "absolute_difference": 1.0445166509498449e-08,
+      "median": 12.927812010445166,
+      "n": 32,
+      "passed": true,
+      "target": 12.927812,
+      "unchanged_counter": true
+    },
+    "K_N1": {
+      "absolute_difference": 7.720710826220056e-08,
+      "median": 9.694844077207108,
+      "n": 32,
+      "passed": true,
+      "target": 9.694844,
+      "unchanged_counter": true
+    }
+  },
+  "repairs": [],
+  "toys": [
+    {
+      "A": 2,
+      "N": 7,
+      "count": "141120",
+      "kind": "signed",
+      "req": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "A": 2,
+      "N": 7,
+      "count": "40320",
+      "kind": "signed",
+      "req": [
+        [
+          16,
+          0
+        ]
+      ]
+    },
+    {
+      "A": 2,
+      "N": 7,
+      "count": "100800",
+      "kind": "signed",
+      "req": [
+        [
+          0,
+          16
+        ]
+      ]
+    },
+    {
+      "A": 2,
+      "N": 7,
+      "count": "40320",
+      "kind": "signed",
+      "req": [
+        [
+          8,
+          0
+        ]
+      ]
+    },
+    {
+      "A": 2,
+      "N": 7,
+      "count": "0",
+      "kind": "signed",
+      "req": [
+        [
+          24,
+          0
+        ]
+      ]
+    },
+    {
+      "A": 2,
+      "N": 7,
+      "count": "40320",
+      "kind": "signed",
+      "req": [
+        [
+          8,
+          16
+        ]
+      ]
+    },
+    {
+      "A": 2,
+      "N": 7,
+      "count": "100800",
+      "kind": "signed",
+      "req": [
+        [
+          0,
+          8
+        ]
+      ]
+    },
+    {
+      "A": 2,
+      "N": 7,
+      "count": "40320",
+      "kind": "signed",
+      "req": [
+        [
+          16,
+          8
+        ]
+      ]
+    },
+    {
+      "A": 2,
+      "N": 7,
+      "count": "60480",
+      "kind": "signed",
+      "req": [
+        [
+          0,
+          24
+        ]
+      ]
+    },
+    {
+      "A": 2,
+      "N": 7,
+      "count": "40320",
+      "kind": "signed",
+      "req": [
+        [
+          4,
+          0
+        ]
+      ]
+    },
+    {
+      "A": 2,
+      "N": 7,
+      "count": "10080",
+      "kind": "signed",
+      "req": [
+        [
+          20,
+          0
+        ]
+      ]
+    },
+    {
+      "A": 2,
+      "N": 7,
+      "count": "30240",
+      "kind": "signed",
+      "req": [
+        [
+          4,
+          16
+        ]
+      ]
+    },
+    {
+      "A": 2,
+      "N": 7,
+      "count": "0",
+      "kind": "signed",
+      "req": [
+        [
+          12,
+          0
+        ]
+      ]
+    },
+    {
+      "A": 2,
+      "N": 7,
+      "count": "0",
+      "kind": "signed",
+      "req": [
+        [
+          28,
+          0
+        ]
+      ]
+    },
+    {
+      "A": 2,
+      "N": 7,
+      "count": "0",
+      "kind": "signed",
+      "req": [
+        [
+          12,
+          16
+        ]
+      ]
+    },
+    {
+      "A": 2,
+      "N": 7,
+      "count": "40320",
+      "kind": "signed",
+      "req": [
+        [
+          4,
+          8
+        ]
+      ]
+    },
+    {
+      "A": 2,
+      "N": 7,
+      "count": "10080",
+      "kind": "signed",
+      "req": [
+        [
+          20,
+          8
+        ]
+      ]
+    },
+    {
+      "A": 2,
+      "N": 7,
+      "count": "30240",
+      "kind": "signed",
+      "req": [
+        [
+          4,
+          24
+        ]
+      ]
+    },
+    {
+      "A": 2,
+      "N": 7,
+      "count": "100800",
+      "kind": "signed",
+      "req": [
+        [
+          0,
+          4
+        ]
+      ]
+    },
+    {
+      "A": 2,
+      "N": 7,
+      "count": "30240",
+      "kind": "signed",
+      "req": [
+        [
+          16,
+          4
+        ]
+      ]
+    },
+    {
+      "A": 2,
+      "N": 7,
+      "count": "70560",
+      "kind": "signed",
+      "req": [
+        [
+          0,
+          20
+        ]
+      ]
+    },
+    {
+      "A": 2,
+      "N": 7,
+      "count": "40320",
+      "kind": "signed",
+      "req": [
+        [
+          8,
+          4
+        ]
+      ]
+    },
+    {
+      "A": 2,
+      "N": 7,
+      "count": "0",
+      "kind": "signed",
+      "req": [
+        [
+          24,
+          4
+        ]
+      ]
+    },
+    {
+      "A": 2,
+      "N": 7,
+      "count": "40320",
+      "kind": "signed",
+      "req": [
+        [
+          8,
+          20
+        ]
+      ]
+    },
+    {
+      "A": 2,
+      "N": 7,
+      "count": "60480",
+      "kind": "signed",
+      "req": [
+        [
+          0,
+          12
+        ]
+      ]
+    },
+    {
+      "A": 2,
+      "N": 7,
+      "count": "30240",
+      "kind": "signed",
+      "req": [
+        [
+          16,
+          12
+        ]
+      ]
+    },
+    {
+      "A": 2,
+      "N": 7,
+      "count": "30240",
+      "kind": "signed",
+      "req": [
+        [
+          0,
+          28
+        ]
+      ]
+    },
+    {
+      "A": 2,
+      "N": 7,
+      "count": "40320",
+      "kind": "signed",
+      "req": [
+        [
+          2,
+          0
+        ]
+      ]
+    },
+    {
+      "A": 2,
+      "N": 7,
+      "count": "10080",
+      "kind": "signed",
+      "req": [
+        [
+          18,
+          0
+        ]
+      ]
+    },
+    {
+      "A": 2,
+      "N": 7,
+      "count": "30240",
+      "kind": "signed",
+      "req": [
+        [
+          2,
+          16
+        ]
+      ]
+    },
+    {
+      "A": 2,
+      "N": 7,
+      "count": "10080",
+      "kind": "signed",
+      "req": [
+        [
+          10,
+          0
+        ]
+      ]
+    },
+    {
+      "A": 2,
+      "N": 7,
+      "count": "0",
+      "kind": "signed",
+      "req": [
+        [
+          26,
+          0
+        ]
+      ]
+    },
+    {
+      "A": 2,
+      "N": 7,
+      "count": "10080",
+      "kind": "signed",
+      "req": [
+        [
+          10,
+          16
+        ]
+      ]
+    },
+    {
+      "A": 2,
+      "N": 7,
+      "count": "30240",
+      "kind": "signed",
+      "req": [
+        [
+          2,
+          8
+        ]
+      ]
+    },
+    {
+      "A": 2,
+      "N": 7,
+      "count": "10080",
+      "kind": "signed",
+      "req": [
+        [
+          18,
+          8
+        ]
+      ]
+    },
+    {
+      "A": 2,
+      "N": 7,
+      "count": "20160",
+      "kind": "signed",
+      "req": [
+        [
+          2,
+          24
+        ]
+      ]
+    },
+    {
+      "A": 2,
+      "N": 7,
+      "count": "0",
+      "kind": "signed",
+      "req": [
+        [
+          6,
+          0
+        ]
+      ]
+    },
+    {
+      "A": 2,
+      "N": 7,
+      "count": "0",
+      "kind": "signed",
+      "req": [
+        [
+          22,
+          0
+        ]
+      ]
+    },
+    {
+      "A": 2,
+      "N": 7,
+      "count": "0",
+      "kind": "signed",
+      "req": [
+        [
+          6,
+          16
+        ]
+      ]
+    },
+    {
+      "A": 2,
+      "N": 7,
+      "count": "0",
+      "kind": "signed",
+      "req": [
+        [
+          14,
+          0
+        ]
+      ]
+    },
+    {
+      "A": 2,
+      "N": 7,
+      "count": "0",
+      "kind": "signed",
+      "req": [
+        [
+          30,
+          0
+        ]
+      ]
+    },
+    {
+      "A": 2,
+      "N": 7,
+      "count": "0",
+      "kind": "signed",
+      "req": [
+        [
+          14,
+          16
+        ]
+      ]
+    },
+    {
+      "A": 2,
+      "N": 7,
+      "count": "0",
+      "kind": "signed",
+      "req": [
+        [
+          6,
+          8
+        ]
+      ]
+    },
+    {
+      "A": 2,
+      "N": 7,
+      "count": "0",
+      "kind": "signed",
+      "req": [
+        [
+          22,
+          8
+        ]
+      ]
+    },
+    {
+      "A": 2,
+      "N": 7,
+      "count": "0",
+      "kind": "signed",
+      "req": [
+        [
+          6,
+          24
+        ]
+      ]
+    },
+    {
+      "A": 2,
+      "N": 7,
+      "count": "40320",
+      "kind": "signed",
+      "req": [
+        [
+          2,
+          4
+        ]
+      ]
+    },
+    {
+      "A": 2,
+      "N": 7,
+      "count": "10080",
+      "kind": "signed",
+      "req": [
+        [
+          18,
+          4
+        ]
+      ]
+    },
+    {
+      "A": 2,
+      "N": 7,
+      "count": "30240",
+      "kind": "signed",
+      "req": [
+        [
+          2,
+          20
+        ]
+      ]
+    },
+    {
+      "A": 2,
+      "N": 7,
+      "count": "10080",
+      "kind": "signed",
+      "req": [
+        [
+          10,
+          4
+        ]
+      ]
+    },
+    {
+      "A": 2,
+      "N": 7,
+      "count": "0",
+      "kind": "signed",
+      "req": [
+        [
+          26,
+          4
+        ]
+      ]
+    },
+    {
+      "A": 2,
+      "N": 7,
+      "count": "10080",
+      "kind": "signed",
+      "req": [
+        [
+          10,
+          20
+        ]
+      ]
+    },
+    {
+      "A": 2,
+      "N": 7,
+      "count": "30240",
+      "kind": "signed",
+      "req": [
+        [
+          2,
+          12
+        ]
+      ]
+    },
+    {
+      "A": 2,
+      "N": 7,
+      "count": "10080",
+      "kind": "signed",
+      "req": [
+        [
+          18,
+          12
+        ]
+      ]
+    },
+    {
+      "A": 2,
+      "N": 7,
+      "count": "20160",
+      "kind": "signed",
+      "req": [
+        [
+          2,
+          28
+        ]
+      ]
+    },
+    {
+      "A": 2,
+      "N": 7,
+      "count": "100800",
+      "kind": "signed",
+      "req": [
+        [
+          0,
+          2
+        ]
+      ]
+    },
+    {
+      "A": 2,
+      "N": 7,
+      "count": "30240",
+      "kind": "signed",
+      "req": [
+        [
+          16,
+          2
+        ]
+      ]
+    },
+    {
+      "A": 2,
+      "N": 7,
+      "count": "70560",
+      "kind": "signed",
+      "req": [
+        [
+          0,
+          18
+        ]
+      ]
+    },
+    {
+      "A": 2,
+      "N": 7,
+      "count": "30240",
+      "kind": "signed",
+      "req": [
+        [
+          8,
+          2
+        ]
+      ]
+    },
+    {
+      "A": 2,
+      "N": 7,
+      "count": "0",
+      "kind": "signed",
+      "req": [
+        [
+          24,
+          2
+        ]
+      ]
+    },
+    {
+      "A": 2,
+      "N": 7,
+      "count": "30240",
+      "kind": "signed",
+      "req": [
+        [
+          8,
+          18
+        ]
+      ]
+    },
+    {
+      "A": 2,
+      "N": 7,
+      "count": "70560",
+      "kind": "signed",
+      "req": [
+        [
+          0,
+          10
+        ]
+      ]
+    },
+    {
+      "A": 2,
+      "N": 7,
+      "count": "30240",
+      "kind": "signed",
+      "req": [
+        [
+          16,
+          10
+        ]
+      ]
+    },
+    {
+      "A": 2,
+      "N": 7,
+      "count": "40320",
+      "kind": "signed",
+      "req": [
+        [
+          0,
+          26
+        ]
+      ]
+    },
+    {
+      "A": 2,
+      "N": 7,
+      "count": "40320",
+      "kind": "signed",
+      "req": [
+        [
+          4,
+          2
+        ]
+      ]
+    },
+    {
+      "A": 2,
+      "N": 7,
+      "count": "10080",
+      "kind": "signed",
+      "req": [
+        [
+          20,
+          2
+        ]
+      ]
+    },
+    {
+      "A": 2,
+      "N": 7,
+      "count": "30240",
+      "kind": "signed",
+      "req": [
+        [
+          4,
+          18
+        ]
+      ]
+    },
+    {
+      "A": 2,
+      "N": 7,
+      "count": "0",
+      "kind": "signed",
+      "req": [
+        [
+          12,
+          2
+        ]
+      ]
+    },
+    {
+      "A": 2,
+      "N": 7,
+      "count": "0",
+      "kind": "signed",
+      "req": [
+        [
+          28,
+          2
+        ]
+      ]
+    },
+    {
+      "A": 2,
+      "N": 7,
+      "count": "0",
+      "kind": "signed",
+      "req": [
+        [
+          12,
+          18
+        ]
+      ]
+    },
+    {
+      "A": 2,
+      "N": 7,
+      "count": "40320",
+      "kind": "signed",
+      "req": [
+        [
+          4,
+          10
+        ]
+      ]
+    },
+    {
+      "A": 2,
+      "N": 7,
+      "count": "10080",
+      "kind": "signed",
+      "req": [
+        [
+          20,
+          10
+        ]
+      ]
+    },
+    {
+      "A": 2,
+      "N": 7,
+      "count": "30240",
+      "kind": "signed",
+      "req": [
+        [
+          4,
+          26
+        ]
+      ]
+    },
+    {
+      "A": 2,
+      "N": 7,
+      "count": "60480",
+      "kind": "signed",
+      "req": [
+        [
+          0,
+          6
+        ]
+      ]
+    },
+    {
+      "A": 2,
+      "N": 7,
+      "count": "20160",
+      "kind": "signed",
+      "req": [
+        [
+          16,
+          6
+        ]
+      ]
+    },
+    {
+      "A": 2,
+      "N": 7,
+      "count": "40320",
+      "kind": "signed",
+      "req": [
+        [
+          0,
+          22
+        ]
+      ]
+    },
+    {
+      "A": 2,
+      "N": 7,
+      "count": "30240",
+      "kind": "signed",
+      "req": [
+        [
+          8,
+          6
+        ]
+      ]
+    },
+    {
+      "A": 2,
+      "N": 7,
+      "count": "0",
+      "kind": "signed",
+      "req": [
+        [
+          24,
+          6
+        ]
+      ]
+    },
+    {
+      "A": 2,
+      "N": 7,
+      "count": "30240",
+      "kind": "signed",
+      "req": [
+        [
+          8,
+          22
+        ]
+      ]
+    },
+    {
+      "A": 2,
+      "N": 7,
+      "count": "30240",
+      "kind": "signed",
+      "req": [
+        [
+          0,
+          14
+        ]
+      ]
+    },
+    {
+      "A": 2,
+      "N": 7,
+      "count": "20160",
+      "kind": "signed",
+      "req": [
+        [
+          16,
+          14
+        ]
+      ]
+    },
+    {
+      "A": 2,
+      "N": 7,
+      "count": "10080",
+      "kind": "signed",
+      "req": [
+        [
+          0,
+          30
+        ]
+      ]
+    },
+    {
+      "A": 2,
+      "N": 7,
+      "count": "40320",
+      "kind": "signed",
+      "req": [
+        [
+          1,
+          0
+        ]
+      ]
+    },
+    {
+      "A": 2,
+      "N": 7,
+      "count": "10080",
+      "kind": "signed",
+      "req": [
+        [
+          17,
+          0
+        ]
+      ]
+    },
+    {
+      "A": 2,
+      "N": 7,
+      "count": "30240",
+      "kind": "signed",
+      "req": [
+        [
+          1,
+          16
+        ]
+      ]
+    },
+    {
+      "A": 2,
+      "N": 7,
+      "count": "10080",
+      "kind": "signed",
+      "req": [
+        [
+          9,
+          0
+        ]
+      ]
+    },
+    {
+      "A": 2,
+      "N": 7,
+      "count": "0",
+      "kind": "signed",
+      "req": [
+        [
+          25,
+          0
+        ]
+      ]
+    },
+    {
+      "A": 2,
+      "N": 7,
+      "count": "10080",
+      "kind": "signed",
+      "req": [
+        [
+          9,
+          16
+        ]
+      ]
+    },
+    {
+      "A": 2,
+      "N": 7,
+      "count": "30240",
+      "kind": "signed",
+      "req": [
+        [
+          1,
+          8
+        ]
+      ]
+    },
+    {
+      "A": 2,
+      "N": 7,
+      "count": "10080",
+      "kind": "signed",
+      "req": [
+        [
+          17,
+          8
+        ]
+      ]
+    },
+    {
+      "A": 2,
+      "N": 7,
+      "count": "20160",
+      "kind": "signed",
+      "req": [
+        [
+          1,
+          24
+        ]
+      ]
+    },
+    {
+      "A": 2,
+      "N": 7,
+      "count": "10080",
+      "kind": "signed",
+      "req": [
+        [
+          5,
+          0
+        ]
+      ]
+    },
+    {
+      "A": 2,
+      "N": 7,
+      "count": "0",
+      "kind": "signed",
+      "req": [
+        [
+          21,
+          0
+        ]
+      ]
+    },
+    {
+      "A": 2,
+      "N": 7,
+      "count": "10080",
+      "kind": "signed",
+      "req": [
+        [
+          5,
+          16
+        ]
+      ]
+    },
+    {
+      "A": 2,
+      "N": 7,
+      "count": "0",
+      "kind": "signed",
+      "req": [
+        [
+          13,
+          0
+        ]
+      ]
+    },
+    {
+      "A": 2,
+      "N": 7,
+      "count": "0",
+      "kind": "signed",
+      "req": [
+        [
+          29,
+          0
+        ]
+      ]
+    },
+    {
+      "A": 2,
+      "N": 7,
+      "count": "0",
+      "kind": "signed",
+      "req": [
+        [
+          13,
+          16
+        ]
+      ]
+    },
+    {
+      "A": 2,
+      "N": 7,
+      "count": "10080",
+      "kind": "signed",
+      "req": [
+        [
+          5,
+          8
+        ]
+      ]
+    },
+    {
+      "A": 2,
+      "N": 7,
+      "count": "0",
+      "kind": "signed",
+      "req": [
+        [
+          21,
+          8
+        ]
+      ]
+    },
+    {
+      "A": 2,
+      "N": 7,
+      "count": "10080",
+      "kind": "signed",
+      "req": [
+        [
+          5,
+          24
+        ]
+      ]
+    },
+    {
+      "A": 2,
+      "N": 7,
+      "count": "30240",
+      "kind": "signed",
+      "req": [
+        [
+          1,
+          4
+        ]
+      ]
+    },
+    {
+      "A": 2,
+      "N": 7,
+      "count": "10080",
+      "kind": "signed",
+      "req": [
+        [
+          17,
+          4
+        ]
+      ]
+    },
+    {
+      "A": 2,
+      "N": 7,
+      "count": "20160",
+      "kind": "signed",
+      "req": [
+        [
+          1,
+          20
+        ]
+      ]
+    },
+    {
+      "A": 2,
+      "N": 7,
+      "count": "10080",
+      "kind": "signed",
+      "req": [
+        [
+          9,
+          4
+        ]
+      ]
+    },
+    {
+      "A": 2,
+      "N": 7,
+      "count": "0",
+      "kind": "signed",
+      "req": [
+        [
+          25,
+          4
+        ]
+      ]
+    },
+    {
+      "A": 2,
+      "N": 7,
+      "count": "10080",
+      "kind": "signed",
+      "req": [
+        [
+          9,
+          20
+        ]
+      ]
+    },
+    {
+      "A": 2,
+      "N": 7,
+      "count": "20160",
+      "kind": "signed",
+      "req": [
+        [
+          1,
+          12
+        ]
+      ]
+    },
+    {
+      "A": 2,
+      "N": 7,
+      "count": "10080",
+      "kind": "signed",
+      "req": [
+        [
+          17,
+          12
+        ]
+      ]
+    },
+    {
+      "A": 2,
+      "N": 7,
+      "count": "10080",
+      "kind": "signed",
+      "req": [
+        [
+          1,
+          28
+        ]
+      ]
+    },
+    {
+      "A": 2,
+      "N": 7,
+      "count": "0",
+      "kind": "signed",
+      "req": [
+        [
+          3,
+          0
+        ]
+      ]
+    },
+    {
+      "A": 2,
+      "N": 7,
+      "count": "0",
+      "kind": "signed",
+      "req": [
+        [
+          19,
+          0
+        ]
+      ]
+    },
+    {
+      "A": 2,
+      "N": 7,
+      "count": "0",
+      "kind": "signed",
+      "req": [
+        [
+          3,
+          16
+        ]
+      ]
+    },
+    {
+      "A": 2,
+      "N": 7,
+      "count": "0",
+      "kind": "signed",
+      "req": [
+        [
+          11,
+          0
+        ]
+      ]
+    },
+    {
+      "A": 2,
+      "N": 7,
+      "count": "0",
+      "kind": "signed",
+      "req": [
+        [
+          27,
+          0
+        ]
+      ]
+    },
+    {
+      "A": 2,
+      "N": 7,
+      "count": "0",
+      "kind": "signed",
+      "req": [
+        [
+          11,
+          16
+        ]
+      ]
+    },
+    {
+      "A": 2,
+      "N": 7,
+      "count": "0",
+      "kind": "signed",
+      "req": [
+        [
+          3,
+          8
+        ]
+      ]
+    },
+    {
+      "A": 2,
+      "N": 7,
+      "count": "0",
+      "kind": "signed",
+      "req": [
+        [
+          19,
+          8
+        ]
+      ]
+    },
+    {
+      "A": 2,
+      "N": 7,
+      "count": "0",
+      "kind": "signed",
+      "req": [
+        [
+          3,
+          24
+        ]
+      ]
+    },
+    {
+      "A": 2,
+      "N": 7,
+      "count": "0",
+      "kind": "signed",
+      "req": [
+        [
+          7,
+          0
+        ]
+      ]
+    },
+    {
+      "A": 2,
+      "N": 7,
+      "count": "0",
+      "kind": "signed",
+      "req": [
+        [
+          23,
+          0
+        ]
+      ]
+    },
+    {
+      "A": 2,
+      "N": 7,
+      "count": "0",
+      "kind": "signed",
+      "req": [
+        [
+          7,
+          16
+        ]
+      ]
+    },
+    {
+      "A": 2,
+      "N": 7,
+      "count": "0",
+      "kind": "signed",
+      "req": [
+        [
+          15,
+          0
+        ]
+      ]
+    },
+    {
+      "A": 2,
+      "N": 7,
+      "count": "0",
+      "kind": "signed",
+      "req": [
+        [
+          31,
+          0
+        ]
+      ]
+    },
+    {
+      "A": 2,
+      "N": 7,
+      "count": "0",
+      "kind": "signed",
+      "req": [
+        [
+          15,
+          16
+        ]
+      ]
+    },
+    {
+      "A": 2,
+      "N": 7,
+      "count": "0",
+      "kind": "signed",
+      "req": [
+        [
+          7,
+          8
+        ]
+      ]
+    },
+    {
+      "A": 2,
+      "N": 7,
+      "count": "0",
+      "kind": "signed",
+      "req": [
+        [
+          23,
+          8
+        ]
+      ]
+    },
+    {
+      "A": 2,
+      "N": 7,
+      "count": "0",
+      "kind": "signed",
+      "req": [
+        [
+          7,
+          24
+        ]
+      ]
+    },
+    {
+      "A": 2,
+      "N": 7,
+      "count": "0",
+      "kind": "signed",
+      "req": [
+        [
+          3,
+          4
+        ]
+      ]
+    },
+    {
+      "A": 2,
+      "N": 7,
+      "count": "0",
+      "kind": "signed",
+      "req": [
+        [
+          19,
+          4
+        ]
+      ]
+    },
+    {
+      "A": 2,
+      "N": 7,
+      "count": "0",
+      "kind": "signed",
+      "req": [
+        [
+          3,
+          20
+        ]
+      ]
+    },
+    {
+      "A": 2,
+      "N": 7,
+      "count": "0",
+      "kind": "signed",
+      "req": [
+        [
+          11,
+          4
+        ]
+      ]
+    },
+    {
+      "A": 2,
+      "N": 7,
+      "count": "0",
+      "kind": "signed",
+      "req": [
+        [
+          27,
+          4
+        ]
+      ]
+    },
+    {
+      "A": 2,
+      "N": 7,
+      "count": "0",
+      "kind": "signed",
+      "req": [
+        [
+          11,
+          20
+        ]
+      ]
+    },
+    {
+      "A": 2,
+      "N": 7,
+      "count": "0",
+      "kind": "signed",
+      "req": [
+        [
+          3,
+          12
+        ]
+      ]
+    },
+    {
+      "A": 2,
+      "N": 7,
+      "count": "0",
+      "kind": "signed",
+      "req": [
+        [
+          19,
+          12
+        ]
+      ]
+    },
+    {
+      "A": 2,
+      "N": 7,
+      "count": "0",
+      "kind": "signed",
+      "req": [
+        [
+          3,
+          28
+        ]
+      ]
+    },
+    {
+      "A": 2,
+      "N": 7,
+      "count": "40320",
+      "kind": "signed",
+      "req": [
+        [
+          1,
+          2
+        ]
+      ]
+    },
+    {
+      "A": 2,
+      "N": 7,
+      "count": "10080",
+      "kind": "signed",
+      "req": [
+        [
+          17,
+          2
+        ]
+      ]
+    },
+    {
+      "A": 2,
+      "N": 7,
+      "count": "30240",
+      "kind": "signed",
+      "req": [
+        [
+          1,
+          18
+        ]
+      ]
+    },
+    {
+      "A": 2,
+      "N": 7,
+      "count": "10080",
+      "kind": "signed",
+      "req": [
+        [
+          9,
+          2
+        ]
+      ]
+    },
+    {
+      "A": 2,
+      "N": 7,
+      "count": "0",
+      "kind": "signed",
+      "req": [
+        [
+          25,
+          2
+        ]
+      ]
+    },
+    {
+      "A": 2,
+      "N": 7,
+      "count": "10080",
+      "kind": "signed",
+      "req": [
+        [
+          9,
+          18
+        ]
+      ]
+    },
+    {
+      "A": 2,
+      "N": 7,
+      "count": "30240",
+      "kind": "signed",
+      "req": [
+        [
+          1,
+          10
+        ]
+      ]
+    },
+    {
+      "A": 2,
+      "N": 7,
+      "count": "10080",
+      "kind": "signed",
+      "req": [
+        [
+          17,
+          10
+        ]
+      ]
+    },
+    {
+      "A": 2,
+      "N": 7,
+      "count": "20160",
+      "kind": "signed",
+      "req": [
+        [
+          1,
+          26
+        ]
+      ]
+    },
+    {
+      "A": 2,
+      "N": 7,
+      "count": "10080",
+      "kind": "signed",
+      "req": [
+        [
+          5,
+          2
+        ]
+      ]
+    },
+    {
+      "A": 2,
+      "N": 7,
+      "count": "0",
+      "kind": "signed",
+      "req": [
+        [
+          21,
+          2
+        ]
+      ]
+    },
+    {
+      "A": 2,
+      "N": 7,
+      "count": "10080",
+      "kind": "signed",
+      "req": [
+        [
+          5,
+          18
+        ]
+      ]
+    },
+    {
+      "A": 2,
+      "N": 7,
+      "count": "0",
+      "kind": "signed",
+      "req": [
+        [
+          13,
+          2
+        ]
+      ]
+    },
+    {
+      "A": 2,
+      "N": 7,
+      "count": "0",
+      "kind": "signed",
+      "req": [
+        [
+          29,
+          2
+        ]
+      ]
+    },
+    {
+      "A": 2,
+      "N": 7,
+      "count": "0",
+      "kind": "signed",
+      "req": [
+        [
+          13,
+          18
+        ]
+      ]
+    },
+    {
+      "A": 2,
+      "N": 7,
+      "count": "10080",
+      "kind": "signed",
+      "req": [
+        [
+          5,
+          10
+        ]
+      ]
+    },
+    {
+      "A": 2,
+      "N": 7,
+      "count": "0",
+      "kind": "signed",
+      "req": [
+        [
+          21,
+          10
+        ]
+      ]
+    },
+    {
+      "A": 2,
+      "N": 7,
+      "count": "10080",
+      "kind": "signed",
+      "req": [
+        [
+          5,
+          26
+        ]
+      ]
+    },
+    {
+      "A": 2,
+      "N": 7,
+      "count": "30240",
+      "kind": "signed",
+      "req": [
+        [
+          1,
+          6
+        ]
+      ]
+    },
+    {
+      "A": 2,
+      "N": 7,
+      "count": "10080",
+      "kind": "signed",
+      "req": [
+        [
+          17,
+          6
+        ]
+      ]
+    },
+    {
+      "A": 2,
+      "N": 7,
+      "count": "20160",
+      "kind": "signed",
+      "req": [
+        [
+          1,
+          22
+        ]
+      ]
+    },
+    {
+      "A": 2,
+      "N": 7,
+      "count": "10080",
+      "kind": "signed",
+      "req": [
+        [
+          9,
+          6
+        ]
+      ]
+    },
+    {
+      "A": 2,
+      "N": 7,
+      "count": "0",
+      "kind": "signed",
+      "req": [
+        [
+          25,
+          6
+        ]
+      ]
+    },
+    {
+      "A": 2,
+      "N": 7,
+      "count": "10080",
+      "kind": "signed",
+      "req": [
+        [
+          9,
+          22
+        ]
+      ]
+    },
+    {
+      "A": 2,
+      "N": 7,
+      "count": "20160",
+      "kind": "signed",
+      "req": [
+        [
+          1,
+          14
+        ]
+      ]
+    },
+    {
+      "A": 2,
+      "N": 7,
+      "count": "10080",
+      "kind": "signed",
+      "req": [
+        [
+          17,
+          14
+        ]
+      ]
+    },
+    {
+      "A": 2,
+      "N": 7,
+      "count": "10080",
+      "kind": "signed",
+      "req": [
+        [
+          1,
+          30
+        ]
+      ]
+    },
+    {
+      "A": 2,
+      "N": 7,
+      "count": "100800",
+      "kind": "signed",
+      "req": [
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "A": 2,
+      "N": 7,
+      "count": "30240",
+      "kind": "signed",
+      "req": [
+        [
+          16,
+          1
+        ]
+      ]
+    },
+    {
+      "A": 2,
+      "N": 7,
+      "count": "70560",
+      "kind": "signed",
+      "req": [
+        [
+          0,
+          17
+        ]
+      ]
+    },
+    {
+      "A": 2,
+      "N": 7,
+      "count": "30240",
+      "kind": "signed",
+      "req": [
+        [
+          8,
+          1
+        ]
+      ]
+    },
+    {
+      "A": 2,
+      "N": 7,
+      "count": "0",
+      "kind": "signed",
+      "req": [
+        [
+          24,
+          1
+        ]
+      ]
+    },
+    {
+      "A": 2,
+      "N": 7,
+      "count": "30240",
+      "kind": "signed",
+      "req": [
+        [
+          8,
+          17
+        ]
+      ]
+    },
+    {
+      "A": 2,
+      "N": 7,
+      "count": "70560",
+      "kind": "signed",
+      "req": [
+        [
+          0,
+          9
+        ]
+      ]
+    },
+    {
+      "A": 2,
+      "N": 7,
+      "count": "30240",
+      "kind": "signed",
+      "req": [
+        [
+          16,
+          9
+        ]
+      ]
+    },
+    {
+      "A": 2,
+      "N": 7,
+      "count": "40320",
+      "kind": "signed",
+      "req": [
+        [
+          0,
+          25
+        ]
+      ]
+    },
+    {
+      "A": 2,
+      "N": 7,
+      "count": "30240",
+      "kind": "signed",
+      "req": [
+        [
+          4,
+          1
+        ]
+      ]
+    },
+    {
+      "A": 2,
+      "N": 7,
+      "count": "10080",
+      "kind": "signed",
+      "req": [
+        [
+          20,
+          1
+        ]
+      ]
+    },
+    {
+      "A": 2,
+      "N": 7,
+      "count": "20160",
+      "kind": "signed",
+      "req": [
+        [
+          4,
+          17
+        ]
+      ]
+    },
+    {
+      "A": 2,
+      "N": 7,
+      "count": "0",
+      "kind": "signed",
+      "req": [
+        [
+          12,
+          1
+        ]
+      ]
+    },
+    {
+      "A": 2,
+      "N": 7,
+      "count": "0",
+      "kind": "signed",
+      "req": [
+        [
+          28,
+          1
+        ]
+      ]
+    },
+    {
+      "A": 2,
+      "N": 7,
+      "count": "0",
+      "kind": "signed",
+      "req": [
+        [
+          12,
+          17
+        ]
+      ]
+    },
+    {
+      "A": 2,
+      "N": 7,
+      "count": "30240",
+      "kind": "signed",
+      "req": [
+        [
+          4,
+          9
+        ]
+      ]
+    },
+    {
+      "A": 2,
+      "N": 7,
+      "count": "10080",
+      "kind": "signed",
+      "req": [
+        [
+          20,
+          9
+        ]
+      ]
+    },
+    {
+      "A": 2,
+      "N": 7,
+      "count": "20160",
+      "kind": "signed",
+      "req": [
+        [
+          4,
+          25
+        ]
+      ]
+    },
+    {
+      "A": 2,
+      "N": 7,
+      "count": "70560",
+      "kind": "signed",
+      "req": [
+        [
+          0,
+          5
+        ]
+      ]
+    },
+    {
+      "A": 2,
+      "N": 7,
+      "count": "20160",
+      "kind": "signed",
+      "req": [
+        [
+          16,
+          5
+        ]
+      ]
+    },
+    {
+      "A": 2,
+      "N": 7,
+      "count": "50400",
+      "kind": "signed",
+      "req": [
+        [
+          0,
+          21
+        ]
+      ]
+    },
+    {
+      "A": 2,
+      "N": 7,
+      "count": "30240",
+      "kind": "signed",
+      "req": [
+        [
+          8,
+          5
+        ]
+      ]
+    },
+    {
+      "A": 2,
+      "N": 7,
+      "count": "0",
+      "kind": "signed",
+      "req": [
+        [
+          24,
+          5
+        ]
+      ]
+    },
+    {
+      "A": 2,
+      "N": 7,
+      "count": "30240",
+      "kind": "signed",
+      "req": [
+        [
+          8,
+          21
+        ]
+      ]
+    },
+    {
+      "A": 2,
+      "N": 7,
+      "count": "40320",
+      "kind": "signed",
+      "req": [
+        [
+          0,
+          13
+        ]
+      ]
+    },
+    {
+      "A": 2,
+      "N": 7,
+      "count": "20160",
+      "kind": "signed",
+      "req": [
+        [
+          16,
+          13
+        ]
+      ]
+    },
+    {
+      "A": 2,
+      "N": 7,
+      "count": "20160",
+      "kind": "signed",
+      "req": [
+        [
+          0,
+          29
+        ]
+      ]
+    },
+    {
+      "A": 2,
+      "N": 7,
+      "count": "40320",
+      "kind": "signed",
+      "req": [
+        [
+          2,
+          1
+        ]
+      ]
+    },
+    {
+      "A": 2,
+      "N": 7,
+      "count": "10080",
+      "kind": "signed",
+      "req": [
+        [
+          18,
+          1
+        ]
+      ]
+    },
+    {
+      "A": 2,
+      "N": 7,
+      "count": "30240",
+      "kind": "signed",
+      "req": [
+        [
+          2,
+          17
+        ]
+      ]
+    },
+    {
+      "A": 2,
+      "N": 7,
+      "count": "10080",
+      "kind": "signed",
+      "req": [
+        [
+          10,
+          1
+        ]
+      ]
+    },
+    {
+      "A": 2,
+      "N": 7,
+      "count": "0",
+      "kind": "signed",
+      "req": [
+        [
+          26,
+          1
+        ]
+      ]
+    },
+    {
+      "A": 2,
+      "N": 7,
+      "count": "10080",
+      "kind": "signed",
+      "req": [
+        [
+          10,
+          17
+        ]
+      ]
+    },
+    {
+      "A": 2,
+      "N": 7,
+      "count": "30240",
+      "kind": "signed",
+      "req": [
+        [
+          2,
+          9
+        ]
+      ]
+    },
+    {
+      "A": 2,
+      "N": 7,
+      "count": "10080",
+      "kind": "signed",
+      "req": [
+        [
+          18,
+          9
+        ]
+      ]
+    },
+    {
+      "A": 2,
+      "N": 7,
+      "count": "20160",
+      "kind": "signed",
+      "req": [
+        [
+          2,
+          25
+        ]
+      ]
+    },
+    {
+      "A": 2,
+      "N": 7,
+      "count": "0",
+      "kind": "signed",
+      "req": [
+        [
+          6,
+          1
+        ]
+      ]
+    },
+    {
+      "A": 2,
+      "N": 7,
+      "count": "0",
+      "kind": "signed",
+      "req": [
+        [
+          22,
+          1
+        ]
+      ]
+    },
+    {
+      "A": 2,
+      "N": 7,
+      "count": "0",
+      "kind": "signed",
+      "req": [
+        [
+          6,
+          17
+        ]
+      ]
+    },
+    {
+      "A": 2,
+      "N": 7,
+      "count": "0",
+      "kind": "signed",
+      "req": [
+        [
+          14,
+          1
+        ]
+      ]
+    },
+    {
+      "A": 2,
+      "N": 7,
+      "count": "0",
+      "kind": "signed",
+      "req": [
+        [
+          30,
+          1
+        ]
+      ]
+    },
+    {
+      "A": 2,
+      "N": 7,
+      "count": "0",
+      "kind": "signed",
+      "req": [
+        [
+          14,
+          17
+        ]
+      ]
+    },
+    {
+      "A": 2,
+      "N": 7,
+      "count": "0",
+      "kind": "signed",
+      "req": [
+        [
+          6,
+          9
+        ]
+      ]
+    },
+    {
+      "A": 2,
+      "N": 7,
+      "count": "0",
+      "kind": "signed",
+      "req": [
+        [
+          22,
+          9
+        ]
+      ]
+    },
+    {
+      "A": 2,
+      "N": 7,
+      "count": "0",
+      "kind": "signed",
+      "req": [
+        [
+          6,
+          25
+        ]
+      ]
+    },
+    {
+      "A": 2,
+      "N": 7,
+      "count": "40320",
+      "kind": "signed",
+      "req": [
+        [
+          2,
+          5
+        ]
+      ]
+    },
+    {
+      "A": 2,
+      "N": 7,
+      "count": "10080",
+      "kind": "signed",
+      "req": [
+        [
+          18,
+          5
+        ]
+      ]
+    },
+    {
+      "A": 2,
+      "N": 7,
+      "count": "30240",
+      "kind": "signed",
+      "req": [
+        [
+          2,
+          21
+        ]
+      ]
+    },
+    {
+      "A": 2,
+      "N": 7,
+      "count": "10080",
+      "kind": "signed",
+      "req": [
+        [
+          10,
+          5
+        ]
+      ]
+    },
+    {
+      "A": 2,
+      "N": 7,
+      "count": "0",
+      "kind": "signed",
+      "req": [
+        [
+          26,
+          5
+        ]
+      ]
+    },
+    {
+      "A": 2,
+      "N": 7,
+      "count": "10080",
+      "kind": "signed",
+      "req": [
+        [
+          10,
+          21
+        ]
+      ]
+    },
+    {
+      "A": 2,
+      "N": 7,
+      "count": "30240",
+      "kind": "signed",
+      "req": [
+        [
+          2,
+          13
+        ]
+      ]
+    },
+    {
+      "A": 2,
+      "N": 7,
+      "count": "10080",
+      "kind": "signed",
+      "req": [
+        [
+          18,
+          13
+        ]
+      ]
+    },
+    {
+      "A": 2,
+      "N": 7,
+      "count": "20160",
+      "kind": "signed",
+      "req": [
+        [
+          2,
+          29
+        ]
+      ]
+    },
+    {
+      "A": 2,
+      "N": 7,
+      "count": "60480",
+      "kind": "signed",
+      "req": [
+        [
+          0,
+          3
+        ]
+      ]
+    },
+    {
+      "A": 2,
+      "N": 7,
+      "count": "20160",
+      "kind": "signed",
+      "req": [
+        [
+          16,
+          3
+        ]
+      ]
+    },
+    {
+      "A": 2,
+      "N": 7,
+      "count": "40320",
+      "kind": "signed",
+      "req": [
+        [
+          0,
+          19
+        ]
+      ]
+    },
+    {
+      "A": 2,
+      "N": 7,
+      "count": "20160",
+      "kind": "signed",
+      "req": [
+        [
+          8,
+          3
+        ]
+      ]
+    },
+    {
+      "A": 2,
+      "N": 7,
+      "count": "0",
+      "kind": "signed",
+      "req": [
+        [
+          24,
+          3
+        ]
+      ]
+    },
+    {
+      "A": 2,
+      "N": 7,
+      "count": "20160",
+      "kind": "signed",
+      "req": [
+        [
+          8,
+          19
+        ]
+      ]
+    },
+    {
+      "A": 2,
+      "N": 7,
+      "count": "40320",
+      "kind": "signed",
+      "req": [
+        [
+          0,
+          11
+        ]
+      ]
+    },
+    {
+      "A": 2,
+      "N": 7,
+      "count": "20160",
+      "kind": "signed",
+      "req": [
+        [
+          16,
+          11
+        ]
+      ]
+    },
+    {
+      "A": 2,
+      "N": 7,
+      "count": "20160",
+      "kind": "signed",
+      "req": [
+        [
+          0,
+          27
+        ]
+      ]
+    },
+    {
+      "A": 2,
+      "N": 7,
+      "count": "30240",
+      "kind": "signed",
+      "req": [
+        [
+          4,
+          3
+        ]
+      ]
+    },
+    {
+      "A": 2,
+      "N": 7,
+      "count": "10080",
+      "kind": "signed",
+      "req": [
+        [
+          20,
+          3
+        ]
+      ]
+    },
+    {
+      "A": 2,
+      "N": 7,
+      "count": "20160",
+      "kind": "signed",
+      "req": [
+        [
+          4,
+          19
+        ]
+      ]
+    },
+    {
+      "A": 2,
+      "N": 7,
+      "count": "0",
+      "kind": "signed",
+      "req": [
+        [
+          12,
+          3
+        ]
+      ]
+    },
+    {
+      "A": 2,
+      "N": 7,
+      "count": "0",
+      "kind": "signed",
+      "req": [
+        [
+          28,
+          3
+        ]
+      ]
+    },
+    {
+      "A": 2,
+      "N": 7,
+      "count": "0",
+      "kind": "signed",
+      "req": [
+        [
+          12,
+          19
+        ]
+      ]
+    },
+    {
+      "A": 2,
+      "N": 7,
+      "count": "30240",
+      "kind": "signed",
+      "req": [
+        [
+          4,
+          11
+        ]
+      ]
+    },
+    {
+      "A": 2,
+      "N": 7,
+      "count": "10080",
+      "kind": "signed",
+      "req": [
+        [
+          20,
+          11
+        ]
+      ]
+    },
+    {
+      "A": 2,
+      "N": 7,
+      "count": "20160",
+      "kind": "signed",
+      "req": [
+        [
+          4,
+          27
+        ]
+      ]
+    },
+    {
+      "A": 2,
+      "N": 7,
+      "count": "30240",
+      "kind": "signed",
+      "req": [
+        [
+          0,
+          7
+        ]
+      ]
+    },
+    {
+      "A": 2,
+      "N": 7,
+      "count": "10080",
+      "kind": "signed",
+      "req": [
+        [
+          16,
+          7
+        ]
+      ]
+    },
+    {
+      "A": 2,
+      "N": 7,
+      "count": "20160",
+      "kind": "signed",
+      "req": [
+        [
+          0,
+          23
+        ]
+      ]
+    },
+    {
+      "A": 2,
+      "N": 7,
+      "count": "20160",
+      "kind": "signed",
+      "req": [
+        [
+          8,
+          7
+        ]
+      ]
+    },
+    {
+      "A": 2,
+      "N": 7,
+      "count": "0",
+      "kind": "signed",
+      "req": [
+        [
+          24,
+          7
+        ]
+      ]
+    },
+    {
+      "A": 2,
+      "N": 7,
+      "count": "20160",
+      "kind": "signed",
+      "req": [
+        [
+          8,
+          23
+        ]
+      ]
+    },
+    {
+      "A": 2,
+      "N": 7,
+      "count": "10080",
+      "kind": "signed",
+      "req": [
+        [
+          0,
+          15
+        ]
+      ]
+    },
+    {
+      "A": 2,
+      "N": 7,
+      "count": "10080",
+      "kind": "signed",
+      "req": [
+        [
+          16,
+          15
+        ]
+      ]
+    },
+    {
+      "A": 2,
+      "N": 7,
+      "count": "0",
+      "kind": "signed",
+      "req": [
+        [
+          0,
+          31
+        ]
+      ]
+    },
+    {
+      "A": 2,
+      "N": 7,
+      "count": "3360",
+      "kind": "signed-multiface",
+      "req": [
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          4,
+          0
+        ],
+        [
+          0,
+          16
+        ]
+      ]
+    },
+    {
+      "A": 2,
+      "N": 7,
+      "count": "9408",
+      "kind": "signed-multiface",
+      "req": [
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          0,
+          16
+        ]
+      ]
+    },
+    {
+      "A": 2,
+      "N": 7,
+      "count": "10080",
+      "kind": "signed-multiface",
+      "req": [
+        [
+          1,
+          16
+        ],
+        [
+          2,
+          0
+        ]
+      ]
+    },
+    {
+      "A": 2,
+      "N": 7,
+      "count": "0",
+      "kind": "signed-multiface",
+      "req": [
+        [
+          16,
+          16
+        ]
+      ]
+    },
+    {
+      "A": 2,
+      "N": 7,
+      "count": "3360",
+      "kind": "signed-multiface",
+      "req": [
+        [
+          1,
+          0
+        ],
+        [
+          4,
+          0
+        ],
+        [
+          16,
+          0
+        ]
+      ]
+    },
+    {
+      "A": 2,
+      "N": 7,
+      "count": "2016",
+      "kind": "signed-multiface",
+      "req": [
+        [
+          5,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          0,
+          16
+        ]
+      ]
+    },
+    {
+      "A": 2,
+      "H": 5,
+      "N": 7,
+      "base": "13440",
+      "constraint": "C2",
+      "count": "11904",
+      "kind": "late-bounds",
+      "lower": "10752",
+      "t": 1,
+      "upper": "13440"
+    },
+    {
+      "A": 2,
+      "H": 5,
+      "N": 7,
+      "base": "13440",
+      "constraint": "C3",
+      "count": "11904",
+      "kind": "late-bounds",
+      "lower": "10752",
+      "t": 1,
+      "upper": "13440"
+    },
+    {
+      "A": 2,
+      "H": 5,
+      "N": 7,
+      "base": "13440",
+      "constraint": "C2+C3",
+      "count": "10368",
+      "kind": "late-bounds",
+      "lower": "8064",
+      "t": 1,
+      "upper": "13440"
+    },
+    {
+      "A": 2,
+      "H": 5,
+      "N": 7,
+      "base": "13440",
+      "constraint": "C2",
+      "count": "13440",
+      "kind": "late-bounds",
+      "lower": "13440",
+      "t": 2,
+      "upper": "13440"
+    },
+    {
+      "A": 2,
+      "H": 5,
+      "N": 7,
+      "base": "13440",
+      "constraint": "C3",
+      "count": "13440",
+      "kind": "late-bounds",
+      "lower": "13440",
+      "t": 2,
+      "upper": "13440"
+    },
+    {
+      "A": 2,
+      "H": 5,
+      "N": 7,
+      "base": "13440",
+      "constraint": "C2+C3",
+      "count": "13440",
+      "kind": "late-bounds",
+      "lower": "13440",
+      "t": 2,
+      "upper": "13440"
+    },
+    {
+      "A": 2,
+      "H": 6,
+      "N": 7,
+      "base": "13440",
+      "constraint": "C2",
+      "count": "13440",
+      "kind": "late-bounds",
+      "lower": "13440",
+      "t": 1,
+      "upper": "13440"
+    },
+    {
+      "A": 2,
+      "H": 6,
+      "N": 7,
+      "base": "13440",
+      "constraint": "C3",
+      "count": "13440",
+      "kind": "late-bounds",
+      "lower": "13440",
+      "t": 1,
+      "upper": "13440"
+    },
+    {
+      "A": 2,
+      "H": 6,
+      "N": 7,
+      "base": "13440",
+      "constraint": "C2+C3",
+      "count": "13440",
+      "kind": "late-bounds",
+      "lower": "13440",
+      "t": 1,
+      "upper": "13440"
+    },
+    {
+      "A": 2,
+      "H": 6,
+      "N": 7,
+      "base": "13440",
+      "constraint": "C2",
+      "count": "13440",
+      "kind": "late-bounds",
+      "lower": "13440",
+      "t": 2,
+      "upper": "13440"
+    },
+    {
+      "A": 2,
+      "H": 6,
+      "N": 7,
+      "base": "13440",
+      "constraint": "C3",
+      "count": "13440",
+      "kind": "late-bounds",
+      "lower": "13440",
+      "t": 2,
+      "upper": "13440"
+    },
+    {
+      "A": 2,
+      "H": 6,
+      "N": 7,
+      "base": "13440",
+      "constraint": "C2+C3",
+      "count": "13440",
+      "kind": "late-bounds",
+      "lower": "13440",
+      "t": 2,
+      "upper": "13440"
+    },
+    {
+      "A": 3,
+      "N": 9,
+      "count": "1023840",
+      "kind": "signed-multiface",
+      "req": [
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          4,
+          0
+        ],
+        [
+          0,
+          16
+        ]
+      ]
+    },
+    {
+      "A": 3,
+      "N": 9,
+      "count": "2682720",
+      "kind": "signed-multiface",
+      "req": [
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          0,
+          16
+        ]
+      ]
+    },
+    {
+      "A": 3,
+      "N": 9,
+      "count": "2857680",
+      "kind": "signed-multiface",
+      "req": [
+        [
+          1,
+          16
+        ],
+        [
+          2,
+          0
+        ]
+      ]
+    },
+    {
+      "A": 3,
+      "N": 9,
+      "count": "0",
+      "kind": "signed-multiface",
+      "req": [
+        [
+          16,
+          16
+        ]
+      ]
+    },
+    {
+      "A": 3,
+      "N": 9,
+      "count": "1146960",
+      "kind": "signed-multiface",
+      "req": [
+        [
+          1,
+          0
+        ],
+        [
+          4,
+          0
+        ],
+        [
+          16,
+          0
+        ]
+      ]
+    },
+    {
+      "A": 3,
+      "N": 9,
+      "count": "1030320",
+      "kind": "signed-multiface",
+      "req": [
+        [
+          5,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          0,
+          16
+        ]
+      ]
+    },
+    {
+      "A": 3,
+      "H": 7,
+      "N": 9,
+      "base": "4082400",
+      "constraint": "C2",
+      "count": "3758400",
+      "kind": "late-bounds",
+      "lower": "3499200",
+      "t": 1,
+      "upper": "4082400"
+    },
+    {
+      "A": 3,
+      "H": 7,
+      "N": 9,
+      "base": "4082400",
+      "constraint": "C3",
+      "count": "3758400",
+      "kind": "late-bounds",
+      "lower": "3499200",
+      "t": 1,
+      "upper": "4082400"
+    },
+    {
+      "A": 3,
+      "H": 7,
+      "N": 9,
+      "base": "4082400",
+      "constraint": "C2+C3",
+      "count": "3434400",
+      "kind": "late-bounds",
+      "lower": "2916000",
+      "t": 1,
+      "upper": "4082400"
+    },
+    {
+      "A": 3,
+      "H": 7,
+      "N": 9,
+      "base": "4082400",
+      "constraint": "C2",
+      "count": "4082400",
+      "kind": "late-bounds",
+      "lower": "4082400",
+      "t": 2,
+      "upper": "4082400"
+    },
+    {
+      "A": 3,
+      "H": 7,
+      "N": 9,
+      "base": "4082400",
+      "constraint": "C3",
+      "count": "4082400",
+      "kind": "late-bounds",
+      "lower": "4082400",
+      "t": 2,
+      "upper": "4082400"
+    },
+    {
+      "A": 3,
+      "H": 7,
+      "N": 9,
+      "base": "4082400",
+      "constraint": "C2+C3",
+      "count": "4082400",
+      "kind": "late-bounds",
+      "lower": "4082400",
+      "t": 2,
+      "upper": "4082400"
+    },
+    {
+      "A": 3,
+      "H": 8,
+      "N": 9,
+      "base": "4082400",
+      "constraint": "C2",
+      "count": "4082400",
+      "kind": "late-bounds",
+      "lower": "4082400",
+      "t": 1,
+      "upper": "4082400"
+    },
+    {
+      "A": 3,
+      "H": 8,
+      "N": 9,
+      "base": "4082400",
+      "constraint": "C3",
+      "count": "4082400",
+      "kind": "late-bounds",
+      "lower": "4082400",
+      "t": 1,
+      "upper": "4082400"
+    },
+    {
+      "A": 3,
+      "H": 8,
+      "N": 9,
+      "base": "4082400",
+      "constraint": "C2+C3",
+      "count": "4082400",
+      "kind": "late-bounds",
+      "lower": "4082400",
+      "t": 1,
+      "upper": "4082400"
+    },
+    {
+      "A": 3,
+      "H": 8,
+      "N": 9,
+      "base": "4082400",
+      "constraint": "C2",
+      "count": "4082400",
+      "kind": "late-bounds",
+      "lower": "4082400",
+      "t": 2,
+      "upper": "4082400"
+    },
+    {
+      "A": 3,
+      "H": 8,
+      "N": 9,
+      "base": "4082400",
+      "constraint": "C3",
+      "count": "4082400",
+      "kind": "late-bounds",
+      "lower": "4082400",
+      "t": 2,
+      "upper": "4082400"
+    },
+    {
+      "A": 3,
+      "H": 8,
+      "N": 9,
+      "base": "4082400",
+      "constraint": "C2+C3",
+      "count": "4082400",
+      "kind": "late-bounds",
+      "lower": "4082400",
+      "t": 2,
+      "upper": "4082400"
+    }
+  ]
+}
