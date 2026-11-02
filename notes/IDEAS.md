@@ -17,6 +17,17 @@ No Eye message was read or fitted, and readable text appeared only in planted sy
 |2026-11-02 / Tier1 /888-fresh|Fresh paired-source curve, nestedL48/64/83,600s/case; stop each source below3/4.|UNCLEAR for cipher evidence; GIBBS L48=2/4; PLAIN L48=4/4; PLAIN L64=0/4. [Curve](../results/label_wall_20261102/CURVE.csv).|Complete legal labels,>=98% and exact physical re-encryption; partials never pass; no recovery-gate credit.|
 |888-U1 / unstarted|Dependency-local learned label clauses, exact catalogue retention, then repeat the same four-failure pilot.|UNBUILT; not started.|Single best next agent-only task.|
 
+## Step885 — Threaded ancestry (folded lane handoff)
+
+Threaded ancestry used public word strips in unchanged frame filler, with a supplied opening tree and no Eye sites; the depth4 output-tie jump replicated on both machines. The frozen study returned FAILED_CONTROL; four laws passed selection, but an exact null-preservation obstruction blocked the graded joint comparison; independent diagnostic measurements were completed.
+
+|Hypothesis|Expected observation|Test|Result|Numbers|
+|---|---|---|---|---|
+|Inherited filler strips can jointly preserve a repeat map and late ties without Eye sites|MAPW and LATE5 coexist on same plants|16 TA settings, selection/confirmation census, frozen depth forecast and gated machines|UNCLEAR (FAILED_CONTROL)|32768 accepted law blocks; selected=4; strict-null failure, no machine inference; see report|
+|A run depth floor explains881 dose yield|Output-tie rate jumps at depth4|128 REAL and128 SUM_F fresh packets per machine|UNCLEAR, conditional mechanism replicated|I_ARC depth4/5+=39.62/45.02%; K-N1=50.41/51.94%; low depths<=2.01%|
+
+Report: [THREADED_ANCESTRY_20261102](THREADED_ANCESTRY_20261102.md). No cipher SIGNAL, recovery credit or weight change.
+
 ## Daily summary — November 2, 2026 (UTC), step 884
 
 We tested eight ways to generate the shuffle rules, including recipes that reuse only one short key.

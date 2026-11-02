@@ -71,4 +71,6 @@ Post hoc choices: the ladder and caps were stipulated after 884; the 98% and 3-o
 
 The independent recount also physically verifies all 744 tiny witnesses and independently rejects all six stored fault cases. All 11 research-map tests pass. Reproduction commands and the exact bulk manifest are in [REPRODUCE.md](../results/label_wall_20261102/REPRODUCE.md) and [GENERATED_MANIFEST.json](../results/label_wall_20261102/GENERATED_MANIFEST.json). Research and checks completed within the four-hour cap; all solver children were joined.
 
+Delivery rebased onto concurrent step885 commit c4ab5928. Its pending IDEAS handoff was folded with its relative report link corrected; the original source and hash are retained in the generated manifest and PENDING_FOLD_AFTER_REBASE.json. No scientific row or solver setting changed.
+
 NEXT: Test dependency-local learned label clauses on the same four synthetic pilot failures, with exact tiny-catalogue retention before a fresh curve.
