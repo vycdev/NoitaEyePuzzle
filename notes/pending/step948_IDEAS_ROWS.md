@@ -1,6 +1,6 @@
 # Step948 side-lane Tier1 rows
 
-D1/D2/D4 passed fresh4/4exact gates but each one-shot Eye run and all12Eye-parent nulls returned zero legal keys. LPROP passed20independent domain audits and6fault controls; joint statusANCHOR_RUNNING, forecastpending;StageGSLOT_BUSY.
+D1, D2 and D4 each passed all four fresh exact-recovery controls, but their single Eye runs and all twelve Eye-parent nulls returned zero legal keys. Label propagation passed 20 independent domain audits and six fault controls; joint status is ANCHOR_RUNNING, forecast is pending, and Stage G is SLOT_BUSY.
 
 |Idea|Outcome|Evidence and scope|
 |---|---|---|

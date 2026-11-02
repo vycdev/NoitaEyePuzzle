@@ -2,7 +2,7 @@
 
 No readable Eye text appeared in D1/D2/D4: all three **EYE_EMPTY**, zero legal/admitted keys, and all twelve Eye-parent nulls zero keys. Joint status: **ANCHOR_RUNNING**.
 
-Start 2026-11-02T22:51:34+00:00; checkpoint 2026-11-02T23:08:56.795508+00:00; 17.380 awake minutes of210. Conservative numerical charge 15.371/130 machine minutes; Stage1 3.429/15, Stages3–4 10.002/110. One serial numerical search worker; compilation/audits briefly use a second slot. No subagents. The independent daemon queue runs under its own frozen cap.
+Start 2026-11-02T22:51:34+00:00; checkpoint 2026-11-02T23:19:22.540591+00:00; 27.809 awake minutes of210. Conservative numerical charge 25.375/130 machine minutes; Stage1 3.429/15, Stages3–4 20.006/110. One serial numerical search worker; compilation/audits briefly use a second slot. No subagents. The independent daemon queue runs under its own frozen cap.
 
 Stage G: **SLOT_BUSY**, current job `small_key_gate`. See compact STAGE_G receipts for exact state, queue transitions, package verification and any mandatory-condition failure. The historical928 result, if collected, is held under937 PRUNE_UNSOUND; it never authorizes an old B2/H3 A27 Eye run. L1 R2 package SHA925622914b42176fd311d15763fd669396597c61cedc666a26395e8d1faf2dbd and51file pins pass. The unchanged request is the only initial queue submission.
 
@@ -19,6 +19,8 @@ The945 proposals, model, native census and904/759null code are pinned. Fresh pub
 All12matched synthetic nulls admit zero keys/texts. Every selected planted text is exact; alternative legal candidates and re-encryption certificates are retained. The three Eye freezes were committed and pushed as757aba608f117827c2654f273d3e6cfcfabf5573 before first target access2026-11-02T22:56:21.018680Z. The933ignored cache was absent; the frozen945fallback restored its exact framing from one authenticated local raw read into owned paths, without running/writing933. Both raw and framed SHA checks passed; framed SHA92163ee334b3dc0d2becc9c2cf2c6b6261235b475ce31744ffa7c3132d64d94f. New one-shot m62d948_eye.py guards enforce one parent search/model; original m62_eye.py was never run. Null seeds948900000+4j+i use unchanged938/943detector-only law, all certified before search. Every Eye call was independently recounted. No admitted text exists to quote.
 
 ## Label-domain propagation and controls
+
+The named decode consumer is the owner-queued joint repeated-passage long job on the Eyes. These synthetic calls test its readiness; they do not fit any Eye input.
 
 jlp948_native.cpp is an owned copy of byte-identical920/P874. Each reset-card forward/backward support now intersects the initial-label domain with v[0]. Unknown actions are unions over legal current action images, so these are necessary supports, not a guessed path. Label domains are intersected across every body. Assigned labels reserve their sites. All-different obtains a balanced perfect matching, builds its alternating directed graph, and keeps precisely matched edges or edges on alternating cycles using Tarjan SCCs. Both path and Hall cuts are trailed on backtracking; completion uses a domain-respecting matching rather than arbitrary unused-label filling. The propagation fixpoint includes label-domain changes.
 
