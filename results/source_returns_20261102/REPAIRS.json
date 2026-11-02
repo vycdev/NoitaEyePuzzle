@@ -1,0 +1,10 @@
+{
+  "scientific_value_repairs": [],
+  "housekeeping_exception": {
+    "identified_utc": "2026-11-02T03:41:21+00:00",
+    "action": "Initial three clang++ commands did not explicitly override TMPDIR in their parent shell.",
+    "scope": "Compiler outputs were repository-local; intermediate compiler/linker objects may have used macOS system temporary storage and been automatically removed. Exact intermediate paths were not observed or audited.",
+    "correction": "REPRODUCE.md now explicitly exports repository-local TMPDIR and XDG_CACHE_HOME before compilation. All Python/Node runtime temp/cache settings already use task-local generated storage.",
+    "science": "No source, seed, generated text, key, counter, label, budget or study value changed. No running library was overwritten, no other process was touched and no system-temp scan was made. No fresh draws are required for this non-value housekeeping exception."
+  }
+}

@@ -1,0 +1,229 @@
+{
+  "MAPW": "M>=12, largest<=5, confinement==1, at least two unused bodies, R327..399,J100..122; no passages floor",
+  "SB3L": "Unchanged settled3/unfenced source868/871, same source in both machines as requested; unlike historical866 K0P_FSL anchor. Map/back3 lead-ins/openings retained for NONE; only return anchors removed.",
+  "ablations": [
+    "drop confinement",
+    "drop R and J",
+    "drop confinement and R and J"
+  ],
+  "anatomy": {
+    "BIN": 512,
+    "HALF": 512,
+    "NONE": 512,
+    "REAL": 1024,
+    "SHIFT": 512
+  },
+  "anatomy_rule": "I_ARC LATE5 only: POSITION if BIN and SHIFT rates each<.5REAL and each p<.002; NOT_NEEDED if NONE>=.5REAL; DOSE if BIN and SHIFT>=.5REAL and NONE<.5REAL at p<.002; else MIXED. Paired exact McNemar compares the variant against a prospective seeded Bernoulli(.5) thinning of REAL. Rates use all available REAL trials; paired p uses the first matched512. Thinning is randomized by a fixed seed namespace and independent of outcomes.",
+  "census_per_setting": 2048,
+  "eligibility_rejection_max": 0.5,
+  "join": "Eligible revision confirmation MAPW>=.1 and above prose and structural null paired p<.002; machine CMm5 and LATE5 each>=.5 corresponding REAL anchor rate, LATE5 above own759 null paired p<.002.",
+  "labels": [
+    "FAILED_CONTROL",
+    "INCOMPLETE",
+    "UNPOWERED",
+    "REVISION_JOINS",
+    "MAP_ONLY",
+    "NO_MAP",
+    "REVISION_MIXED"
+  ],
+  "law_main": 1024,
+  "map_only": "Eligible fresh frame or revision meets MAPW part; no revision joins.",
+  "no_map": "No eligible frame or revision reaches fresh-confirmation MAPW .05.",
+  "null_main": 512,
+  "pilot": 128,
+  "posthoc": [
+    "MAPW",
+    "50% rejection eligibility",
+    "RW and RD laws/settings",
+    "tie-bin target",
+    "whole framing chosen with Eye facts and871 rows exposed"
+  ],
+  "reasons": {
+    "RD": "Moderate/high restatement probabilities .2/.4; short tails2/3/4 words, on both selected frames.",
+    "RW": "Moderate/high recall probabilities .2/.4; short/medium/long within-object word histories4/8/16, on both selected frames."
+  },
+  "relocation": "752 BIN keeps pair and inclusive lag bin1-4/5-8/9-16/17-32/33-64/65+; SHIFT is cyclic translation of anchor clocks in each pair post-fork domain. HALF uniform seeded floor(n/2) subset of anchor identities. Each variant then requests t-3..t and uses SB3L feasibility filter, with losses reported, no repair.",
+  "revision_semantics": "Each terminal is an object with its own causal history. RW emits n words, either recalling from last w already emitted words or advancing the public run. RD after a terminal re-emits its last k words, replacing one with a different already emitted word. Each shared leaf/room is revised once, before literal copies.",
+  "seed_namespace": 875,
+  "selection": "Stage1: maximum selection-half MAPW, tie lexical id. Revisions: maximum selection MAPW, tie smallest chi-square between mean literal tie bins and exposed forced bins18/35/46/127/2, tie lexical id. Never confirmation.",
+  "settings": [
+    {
+      "frame": "C1",
+      "id": "RW_C1_20_4",
+      "law": "RW",
+      "p": 0.2,
+      "w": 4
+    },
+    {
+      "frame": "C1",
+      "id": "RW_C1_20_8",
+      "law": "RW",
+      "p": 0.2,
+      "w": 8
+    },
+    {
+      "frame": "C1",
+      "id": "RW_C1_20_16",
+      "law": "RW",
+      "p": 0.2,
+      "w": 16
+    },
+    {
+      "frame": "C1",
+      "id": "RW_C1_40_4",
+      "law": "RW",
+      "p": 0.4,
+      "w": 4
+    },
+    {
+      "frame": "C1",
+      "id": "RW_C1_40_8",
+      "law": "RW",
+      "p": 0.4,
+      "w": 8
+    },
+    {
+      "frame": "C1",
+      "id": "RW_C1_40_16",
+      "law": "RW",
+      "p": 0.4,
+      "w": 16
+    },
+    {
+      "frame": "G3L",
+      "id": "RW_G3L_20_4",
+      "law": "RW",
+      "p": 0.2,
+      "w": 4
+    },
+    {
+      "frame": "G3L",
+      "id": "RW_G3L_20_8",
+      "law": "RW",
+      "p": 0.2,
+      "w": 8
+    },
+    {
+      "frame": "G3L",
+      "id": "RW_G3L_20_16",
+      "law": "RW",
+      "p": 0.2,
+      "w": 16
+    },
+    {
+      "frame": "G3L",
+      "id": "RW_G3L_40_4",
+      "law": "RW",
+      "p": 0.4,
+      "w": 4
+    },
+    {
+      "frame": "G3L",
+      "id": "RW_G3L_40_8",
+      "law": "RW",
+      "p": 0.4,
+      "w": 8
+    },
+    {
+      "frame": "G3L",
+      "id": "RW_G3L_40_16",
+      "law": "RW",
+      "p": 0.4,
+      "w": 16
+    },
+    {
+      "frame": "C1",
+      "id": "RD_C1_20_2",
+      "k": 2,
+      "law": "RD",
+      "p": 0.2
+    },
+    {
+      "frame": "C1",
+      "id": "RD_C1_20_3",
+      "k": 3,
+      "law": "RD",
+      "p": 0.2
+    },
+    {
+      "frame": "C1",
+      "id": "RD_C1_20_4",
+      "k": 4,
+      "law": "RD",
+      "p": 0.2
+    },
+    {
+      "frame": "C1",
+      "id": "RD_C1_40_2",
+      "k": 2,
+      "law": "RD",
+      "p": 0.4
+    },
+    {
+      "frame": "C1",
+      "id": "RD_C1_40_3",
+      "k": 3,
+      "law": "RD",
+      "p": 0.4
+    },
+    {
+      "frame": "C1",
+      "id": "RD_C1_40_4",
+      "k": 4,
+      "law": "RD",
+      "p": 0.4
+    },
+    {
+      "frame": "G3L",
+      "id": "RD_G3L_20_2",
+      "k": 2,
+      "law": "RD",
+      "p": 0.2
+    },
+    {
+      "frame": "G3L",
+      "id": "RD_G3L_20_3",
+      "k": 3,
+      "law": "RD",
+      "p": 0.2
+    },
+    {
+      "frame": "G3L",
+      "id": "RD_G3L_20_4",
+      "k": 4,
+      "law": "RD",
+      "p": 0.2
+    },
+    {
+      "frame": "G3L",
+      "id": "RD_G3L_40_2",
+      "k": 2,
+      "law": "RD",
+      "p": 0.4
+    },
+    {
+      "frame": "G3L",
+      "id": "RD_G3L_40_3",
+      "k": 3,
+      "law": "RD",
+      "p": 0.4
+    },
+    {
+      "frame": "G3L",
+      "id": "RD_G3L_40_4",
+      "k": 4,
+      "law": "RD",
+      "p": 0.4
+    }
+  ],
+  "splits": "index%4<2 selection, else confirmation; languages alternate; books rotate within language as759; Finnish halves partly hold out books as871",
+  "stage1_fresh": 2048,
+  "start": "2026-11-02T02:47:00+00:00",
+  "tie_census_per_source": 256,
+  "unbuilt": [
+    "Learn phrase scheduling without supplied opening frontier, retaining word-level causal history.",
+    "Test the selected laws on untouched books with within-book stratified selection.",
+    "Separate backward passage lead-ins from return anchors in a fresh SB3L factorial.",
+    "Build a causal source with memory shared only along an explicit document ancestry, without site clocks."
+  ]
+}
