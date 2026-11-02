@@ -1,3 +1,29 @@
+<!-- step932 short-rule-map -->
+## Daily summary — November 2, 2026 (UTC), step932
+
+We tested six short rules on copied passages from public English and Finnish books.
+All six could make the long repeated patterns, so this screen does not predict empty B2 or H3 Eye searches.
+The four new synthetic B2 and H3 texts were recovered exactly, while none of the four matching shuffled controls yielded a key.
+Requiring equal decoded passages removed no extra keys and did not solve the Finnish reading-test problem.
+The independent recount agreed, no Eye ciphertext was read in this run, and 3 lane reports were folded with their original limits.
+
+## Step932 — Six short-rule map screen and language-free EQ
+
+|Date / Tier / ID|Hypothesis and test|Result and numbers|Scope|
+|---|---|---|---|
+|2026-11-02 / Tier1 /932-B2|Repeated book passages under full random B2 keys yield affordable nonzero-offset isomorphs; compare32keys/A with matched fresh prose.|MAP_COMPATIBLE; padded1010/1152, control0/1152; full MAPW6/64.|Conditional synthetic source/frame; exact Eye endpoints untested, no exclusion or Eye fit. [Report](SHORT_RULE_MAP_SCREEN_20261102.md).|
+|2026-11-02 / Tier1 /932-H3|Repeated book passages under full random H3 keys yield affordable nonzero-offset isomorphs; compare32keys/A with matched fresh prose.|MAP_COMPATIBLE; padded1024/1152, control0/1152; full MAPW8/64.|Conditional synthetic source/frame; exact Eye endpoints untested, no exclusion or Eye fit. [Report](SHORT_RULE_MAP_SCREEN_20261102.md).|
+|2026-11-02 / Tier1 /932-T1|Repeated book passages under full random T1 keys yield affordable nonzero-offset isomorphs; compare32keys/A with matched fresh prose.|MAP_COMPATIBLE; padded1020/1152, control0/1152; full MAPW4/64.|Conditional synthetic source/frame; exact Eye endpoints untested, no exclusion or Eye fit. [Report](SHORT_RULE_MAP_SCREEN_20261102.md).|
+|2026-11-02 / Tier1 /932-H2|Repeated book passages under full random H2 keys yield affordable nonzero-offset isomorphs; compare32keys/A with matched fresh prose.|MAP_COMPATIBLE; padded1013/1152, control0/1152; full MAPW4/64.|Conditional synthetic source/frame; exact Eye endpoints untested, no exclusion or Eye fit. [Report](SHORT_RULE_MAP_SCREEN_20261102.md).|
+|2026-11-02 / Tier1 /932-B3|Repeated book passages under full random B3 keys yield affordable nonzero-offset isomorphs; compare32keys/A with matched fresh prose.|MAP_COMPATIBLE; padded1010/1152, control0/1152; full MAPW2/64.|Conditional synthetic source/frame; exact Eye endpoints untested, no exclusion or Eye fit. [Report](SHORT_RULE_MAP_SCREEN_20261102.md).|
+|2026-11-02 / Tier1 /932-L1|Repeated book passages under full random L1 keys yield affordable nonzero-offset isomorphs; compare32keys/A with matched fresh prose.|MAP_COMPATIBLE; padded1017/1152, control0/1152; full MAPW4/64.|Conditional synthetic source/frame; exact Eye endpoints untested, no exclusion or Eye fit. [Report](SHORT_RULE_MAP_SCREEN_20261102.md).|
+|2026-11-02 / Tier1 /932-EQ|Exact passage equalities prune B2/H3 full-key candidates without a language score; freeze2fresh A30 plants+2structural nulls/rule, two keyword symbols supplied.|EQ_WEAK both:2/2exact each,0/2null keys each,0additional legal-key bits and0early EQ clashes. Baseline alone identical. H3 plant aliases62/15 all exact texts. Eight-case full-width A30 extrapolations56.76h/52.25h, EQ_TOO_BIG size guard.|No Finnish readability replacement, gate design, owner-gate credit, gate cases or request; random equal-class plaintext also passes. [EQ](../results/short_rule_map_screen_20261102/EQ.md).|
+|2026-11-02 / Tier1 /932-boundaries|Repeat-caused maximal isomorphs may include unequal plaintext through accidental extensions; recount the frozen Single30 outputs.|Descriptive census:4052/7074 matching maximal hits have unequal whole plaintext spans;3916/6937 among lengths25–34.|Post-screen diagnostic, no selected threshold or Eye claim. Blanket EQ is conditional on true boundaries, not automatically safe even when a repeat generated the core. [Census](../results/short_rule_map_screen_20261102/BOUNDARIES.json).|
+|2026-11-02 / Tier1 /932-check|Independent previous-occurrence isomorph counter, graph reducer, physical encoders and exhaustive key catalogues.|PASS:9936packets/21760hits;1536finite key tuples;432physical key replays;3888zero-position-offset partition controls; all survivor sets exact.|Construction prechecks repaired before graded experiments; all historical sources preserved. Three final handoffs folded with original limits. [Recount](../results/short_rule_map_screen_20261102/RECOUNT.json).|
+|932-U1 / unstarted|Validate a boundary-aware repeated-passage filter on fresh B2/H3 plants, allowing accidental maximal-window extensions.|UNSTARTED; single next agent-only task.|Requires new owner/orchestrator direction; do not start here.|
+
+<!-- /step932 short-rule-map -->
+
 <!-- step929 finnish-readability-v4 -->
 ## Daily summary — November 2, 2026 (UTC), step929
 
@@ -21122,4 +21148,50 @@ Built a frozen single B2 A27 full-key Eye-job package and an independent gate co
 |928-B2-collector /1|Independent physical/readability/count/seal grading agrees with the running gate before authorizing input access|00/01/02 exact field agreement; close also03salad rejected;2plants exact/2nulls rejected,4/9finished|INCOMPLETE formal gate; no Eye authorization.5case forecast4.993878hours/2workers,10hour draft cap.|
 
 Report: notes/B2_EYE_JOB_20261102.md. Receipts: results/b2_eye_job_20261102/. NEXT: collect the completed small_key_gate independently and submit the frozen b2_eye_a27 request only on formal pass and idle runner.
+
+
+
+## Folded lane handoff — step930_IDEAS_ROWS
+
+Both ciphertext-only synthetic gates passed the owner's98%-plus-proven-equivalence rule: each model recovered1018/1027characters in all four fresh plants, with zero readable nulls and zero caps. C1 preserved shifted repeat patterns strongly while K1 had a severe repeat-rich deficit; a frozen later Eye-run package is tested and ready, and no Eye data was read or fitted.
+
+| Tier | Idea | Test and outcome | Interpretation / next |
+|---|---|---|---|
+|1|C1 multiplication carry register: no-crib whole-key recovery|89,308,332literal keys;16-key independent brute-force controls;16-shard full domain13.8178s; pilot2/2qualifying,1/2exact,0/2readable nulls; frozen PG60/62/209/421 gate4/4at1018/1027,0/4exact,0/4original keys,0/4readable nulls,0caps. All nine residuals are body-first characters, certified by exact full-packet re-encryption. Independent census/decision/ranking agreement. Synthetic screen0doubles,288/288shifted pattern pairs,286/288rich. **GATE_PASSES**.|No Eye fit or cipher SIGNAL. Reserved prediction: a common affine slope confines all consecutive differences to27nonzero residues. Frozen Eye package/904null stand-in passed1027/1027and0/4readable nulls. [Report](C1K1_KEYGATE_20261102.md). NEXT: frozen C1 Eye run with four904parent nulls.|
+|1|K1 nine-peg ternary shear loom: no-crib whole-key recovery|133,962,498literal keys;16-key independent brute-force controls;16-shard full domain1.9930s; pilot2/2qualifying,1/2exact,0/2readable nulls; same frozen gate4/4at1018/1027,0/4exact,0/4original keys,0/4readable nulls,0caps. Independent re-encryption and full census agree. Screen0doubles,1/288weak shifted pattern pair,0/288rich. **GATE_PASSES**, with severe source-conditional Eye-fact warning.|A finite zero rich-match rate is not a universal impossibility proof; the bare equality-pattern test has one witness. Exact inverse tag/skip constraints are reserved predictions. Frozen later package passes synthetic stand-in1027/1027and0/4readable nulls. Prefer C1 for the single next actual-input task. No Eye read/hash/fit.|
+
+
+
+## Folded lane handoff — step931_IDEAS_ROWS
+
+The correctly framed joint ladder returns JOINT_WALL: only one of four plant calls solved, so no whole-key or gate runtime forecast is justified. The small-key gate remains running with 5 of 9 cases complete; no B2 request was submitted.
+
+|Tier1 ID|Hypothesis / expected observation|Test|Result and numerical evidence|
+|---|---|---|---|
+|931-JOINT2|Removing key information gives a measurable joint-solver growth curve.|Two fresh context-framed public-prose plants; nestedf=.9,.75 power check, no plaintext crib.|UNCLEAR / JOINT_WALL; solved counts{'plant0': 1, 'plant1': 0}; no finite forecast; all5packets18/18+36/36.|
+|931-COMPONENT|Restoring one key family identifies a useful prior target.|Six frozenf=.75 family completion probes.|UNCLEAR; Fastest single-family completion at fixed .75 baseline: ['actions']|
+|931-GATE|A finished small_key_gate may authorize frozenB2 submission.|Read-only start/close status; collector only on finishedRESULT and inactive state.|UNCLEAR / GATE_STILL_RUNNING; 5/9complete, no request.|
+
+Report: notes/JOINT_PASSAGES_V2_20261102.md; receipts: results/joint_passages_v2_20261102/. No cipher SIGNAL, model exclusion or owner recovery-gate credit.
+
+NEXT: Measure an action-only supplied-information curve on fresh context-framed prose with labels and readers supplied, to locate a usable action-prior target.
+
+
+
+## Folded lane handoff — step933_IDEAS_ROWS
+
+# Step933 pending Tier1 rows — lane2
+
+The frozen C1 and K1 Eye searches exhausted every literal key on the parent and four certified904/759 Eye-parent nulls, with no legal or readable outputs and no caps. Fresh synthetic M1/A3 controls pass, but both give0/288repeat-rich shifted matches and are MAP_POOR under the prewritten screen, so neither receives a pilot.
+
+|Step|Tier|Idea / exact scope|Controls and key numbers|Outcome|Evidence|
+|---|---|---|---|---|---|
+|933|1|Frozen930 C1 ciphertext-only Eye run, A27/reset82,89,308,332literal keys/call, no crib, unchanged affine naming/ranking/cap.|40pins pass; stand-in1027/1027,0/4nulls; four904/759Eye-parent nulls independently certify,0redraws; parent.026663s,nulls.003202–.010514s;0legal/0readable/0caps in all5calls; independent necessary-condition recount agrees. All82difference residues; best slope40has627/1018forbidden differences,zero valid slopes.|EYE_EMPTY; exact frozen affine C1 framing contradicted. No broader carry-model exclusion; one earned Eye run consumed.|[note](C1K1_EYE_RUN_20261102.md), [receipts](../results/c1k1_eye_run_20261102/EYE_RESULT.json)|
+|933|1|Frozen930 K1 ciphertext-only Eye run, A27/reset82,133,962,498literal keys/call, no crib, unchanged nine-trit shear machine.|Stand-in1027/1027,0/4nulls; same four certified literal Eye-parent nulls; parent2.204231s,nulls2.150181–2.525139s;0legal/0readable/0caps. Independent inverse:2,407,554first code81,129,940,938first wrong-tag,1,614,006first reset/equal-label failures; total133,962,498keys,0legal. Nonempty independent stand-in census6legal keys.|EYE_EMPTY; exact frozen K1 framing exhausted. No other loom-model exclusion; one earned Eye run consumed.|[note](C1K1_EYE_RUN_20261102.md), [recount](../results/c1k1_eye_run_20261102/EYE_RECOUNT.json)|
+|933|1|927M1 two-reed matrix organ; synthetic-only fresh933seed screen, unchanged93016-key/288pair source geometry and quality criteria.|6full-size known-key controls and3reduced16-key complete-set comparisons pass;0/16,288doubles;7/288any equality pairs but0/288rich pairs; pooled IoC median1.156972,entropy6.211462. Independent provenance reconstruction/physical replay and all pair decisions agree.|MAP_POOR under prewritten task rule; no cost/pilot/gate/Eye call. Finite source/key-prior result, no universal impossibility.|[screen](../results/c1k1_eye_run_20261102/STAGE4_SCREEN.json), [independent audit](../results/c1k1_eye_run_20261102/FINAL_RECOUNT.json)|
+|933|1|927A3 continued-fraction shelf; synthetic-only identical screen with fresh933seeds.|6full-size known-key controls and3reduced16-key complete-set comparisons pass;0/16,288doubles;2/288any equality pairs but0/288rich pairs; pooled IoC median1.045355,entropy6.291049. Independent reconstruction/physical replay and all pair decisions agree.|MAP_POOR under prewritten task rule; no cost/pilot/gate/Eye call. Finite source/key-prior result, no universal impossibility.|[screen](../results/c1k1_eye_run_20261102/STAGE4_SCREEN.json), [independent audit](../results/c1k1_eye_run_20261102/FINAL_RECOUNT.json)|
+
+No new independent cipher SIGNAL/Tier2 promotion, no readable Eye text, no owner-gate change. All83labels/0doubles/18rich spans; descriptive IoC/entropy are report-only. Exact frozen930/927pins preserved; shared ledgers/maps untouched; no raw/cached Eye read by Stage4/5. Science/recount used186.164inclusive numerical seconds including120administrative reserve; final BUDGET.json records closeout.
+
+NEXT: Implement C3's synthetic encoder/inverse controls and apply the same16-key shifted repeat-rich screen before considering a recovery pilot.
 

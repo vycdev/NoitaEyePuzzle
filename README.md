@@ -1,11 +1,11 @@
 # Noita Eye Messages
 
-**Unsolved; no readable Eye text or key recovered.** Step929's Finnish readability v4 is **READABILITY_FAILS**, so no Finnish full-key gate package was built.
+**Unsolved; no readable Eye text or key recovered.** Step932 finds all six short rules **MAP_COMPATIBLE** for repeat transport. B2 and H3's language-free test is **EQ_WEAK**.
 
-Across 1,134 frozen settings, 54 retained enough natural prose, but each accepted all 512 word salads and 14 Gibbs packets. Independent checks reproduced all 5,120 calibration rows and grid counts. The four reserved Finnish books remain unscored; no validation, pilot, resume test or request draft was earned.
+B2 produced1010/1152 qualifying padded-map opportunities and H31024/1152, with0/1152 matched-control successes each. All six rules produced full MAPW summary witnesses, so this screen predicts no empty B2/H3 Eye run. With two keyword symbols supplied, four fresh A30 synthetic plants recovered exactly and four structural nulls yielded no key, but full legality alone gave identical results: EQ pruned0additional bits. Conservative eight-case A30 gate forecasts are56.76h/52.25h on two workers; neither earns an EQ gate design or repairs Finnish readability.
 
-[Finnish report](notes/FINNISH_READABILITY_V4_20261102.md), [ledger](notes/IDEAS.md), [research map](research-map.html). Step926's separate English H3 **GATE_PACKAGE_READY** result is unchanged: reduced pilot 2/2 exact plants, 0/2 accepted nulls, two-worker estimate 2.34–36.83 hours, draft only; [report](notes/H3_FULLKEY_20261102.md). Step923's five opening menus remain empty; step916's reader-bank localization remains queued as new1245.
+The independent recount matched9936packets and21760hits. [Step932 report](notes/SHORT_RULE_MAP_SCREEN_20261102.md), [ledger](notes/IDEAS.md), [research map](research-map.html). No Eye ciphertext was read or fitted by step932.
 
-Late handoffs: step927 earned PILOT_RECOVERS for two distinct small-key rules (2/2 exact synthetic plants each, 0/2 accepted matched nulls each), without a four-plant gate. Step928 earned PACKAGE_READY with a draft Eye-job request; its formal recovery gate remains INCOMPLETE at 4/9 cases, so no Eye run is authorized. Original limits remain in the ledger.
+Final ledger handoffs preserve930's C1/K1 synthetic gate passes,931's JOINT_WALL and then-running5/9 B2 gate, and933's finite C1/K1 EYE_EMPTY and M1/A3 MAP_POOR. The separate English H3 package and B2 job retain their own frozen gates; no new request or actual-input authorization comes from this screen. Finnish readability remains unresolved.
 
-NEXT: Build a Finnish case-agreement and clause-order scorer on the calibration pool before using the four reserved books.
+NEXT: Validate a boundary-aware repeated-passage filter on fresh B2/H3 plants, allowing accidental maximal-window extensions.

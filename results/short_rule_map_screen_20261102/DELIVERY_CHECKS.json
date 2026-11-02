@@ -1,0 +1,28 @@
+{
+  "AGENTS_blob_unchanged": "2a6daf8197dc565886f245e218a27187dffe7860",
+  "all_user_forbidden_target_inputs_unread": true,
+  "artifact_budget": {
+    "command": "/Users/vycdev/eyeloop/venv/bin/python -B scripts/check_artifact_budget.py",
+    "exit_code": 0,
+    "status": "PASS"
+  },
+  "diff_check": {
+    "command": "git diff --check",
+    "exit_code": 0
+  },
+  "frozen_and_historical_pins": "PASS",
+  "research_map": {
+    "command": "/Users/vycdev/eyeloop/venv/bin/python -B scripts/build_research_map.py",
+    "exit_code": 0,
+    "nodes": 239,
+    "routes": 7,
+    "scoped_exclusions": 69
+  },
+  "tests": {
+    "command": "node tests/test_research_map.cjs",
+    "exit_code": 0,
+    "failed": 0,
+    "passed": 11,
+    "tests": 11
+  }
+}
