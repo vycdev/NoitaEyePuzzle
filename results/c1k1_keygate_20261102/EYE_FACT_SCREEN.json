@@ -1,0 +1,151 @@
+{
+  "detail_sha256": "247b2c402ccea4c7ccf89d35e0f94d41ac9fdc3697de4dd299a0745918ba7edd",
+  "models": [
+    {
+      "adjacent_double_impossible": true,
+      "adjacent_double_rate": 0.0,
+      "adjacent_doubles": 0,
+      "adjacent_pairs": 16288,
+      "characters": 16432,
+      "equality_pair_hits": 288,
+      "flatness": {
+        "body_normalized_ioc": {
+          "max": 1.2353374594753905,
+          "median": 0.9450542178773415,
+          "min": 0.6951643489254109,
+          "q025": 0.7633032904700107,
+          "q975": 1.1504950495049504
+        },
+        "entropy": {
+          "max": 6.313943013739621,
+          "median": 6.299819513955131,
+          "min": 6.268575643485817,
+          "q025": 6.27589434648527,
+          "q975": 6.312581579445732
+        },
+        "labels": {
+          "max": 83,
+          "median": 83.0,
+          "min": 83,
+          "q025": 83.0,
+          "q975": 83.0
+        },
+        "max_frequency": {
+          "max": 0.03018500486854917,
+          "median": 0.024342745861733205,
+          "min": 0.02044790652385589,
+          "q025": 0.020813047711781888,
+          "q975": 0.029454722492697174
+        },
+        "pooled_normalized_ioc": {
+          "max": 1.0707980055081987,
+          "median": 1.0244025350620953,
+          "min": 1.0040011312496322,
+          "q025": 1.0067777701854983,
+          "q975": 1.06045945627891
+        }
+      },
+      "gate_eligible": true,
+      "inference": "The hard no-double fact is proved. Frequency and repeated-passage rates are conditional on the frozen natural-source construction; no universal exclusion from16 keys.",
+      "label": "SCREEN_SURVIVES",
+      "model": "C1",
+      "pairs_with_some_window_by_length": {
+        "25": 288,
+        "26": 288,
+        "27": 288,
+        "28": 288,
+        "29": 288,
+        "30": 288,
+        "31": 288,
+        "32": 288,
+        "33": 283,
+        "34": 264
+      },
+      "proof": "C1 increments are1..27 mod83; W models skip the previous internal label; affine naming is bijective.",
+      "random_keys": 16,
+      "repeated_passage_pair_trials": 288,
+      "strong_pair_hits": 286,
+      "strong_pairs_by_length": {
+        "25": 209,
+        "26": 217,
+        "27": 250,
+        "28": 265,
+        "29": 265,
+        "30": 265,
+        "31": 268,
+        "32": 286,
+        "33": 281,
+        "34": 262
+      }
+    },
+    {
+      "adjacent_double_impossible": true,
+      "adjacent_double_rate": 0.0,
+      "adjacent_doubles": 0,
+      "adjacent_pairs": 16288,
+      "characters": 16432,
+      "equality_pair_hits": 1,
+      "flatness": {
+        "body_normalized_ioc": {
+          "max": 1.3805940594059405,
+          "median": 0.9684033877204365,
+          "min": 0.7565873807149979,
+          "q025": 0.7966767956245044,
+          "q975": 1.1877088736528518
+        },
+        "entropy": {
+          "max": 6.308668886600959,
+          "median": 6.291951677010417,
+          "min": 6.258080506878798,
+          "q025": 6.2618320082418295,
+          "q975": 6.308245344845785
+        },
+        "labels": {
+          "max": 83,
+          "median": 83.0,
+          "min": 83,
+          "q025": 83.0,
+          "q975": 83.0
+        },
+        "max_frequency": {
+          "max": 0.0311587147030185,
+          "median": 0.024342745861733205,
+          "min": 0.02044790652385589,
+          "q025": 0.02044790652385589,
+          "q975": 0.0307935735150925
+        },
+        "pooled_normalized_ioc": {
+          "max": 1.0926960373995684,
+          "median": 1.0350364714122209,
+          "min": 1.0101451833630382,
+          "q025": 1.010735957604712,
+          "q975": 1.0847796625611417
+        }
+      },
+      "gate_eligible": true,
+      "inference": "The hard no-double fact is proved. Frequency and repeated-passage rates are conditional on the frozen natural-source construction; no universal exclusion from16 keys.",
+      "label": "SCREEN_SURVIVES",
+      "model": "K1",
+      "pairs_with_some_window_by_length": {
+        "25": 1
+      },
+      "proof": "C1 increments are1..27 mod83; W models skip the previous internal label; affine naming is bijective.",
+      "random_keys": 16,
+      "repeated_passage_pair_trials": 288,
+      "strong_pair_hits": 0,
+      "strong_pairs_by_length": {}
+    }
+  ],
+  "predictions": {
+    "C1": [
+      "One common affine slope makes every within-body consecutive difference belong to m*{1,...,27} mod83; at most27 of82 nonzero differences.",
+      "Reset bodies share exactly the declared opening tree. Common repeated plaintext synchronizes carry, then outputs differ by a fixed translation."
+    ],
+    "K1": [
+      "Zero adjacent doubles; all inverse unskipped/unrotated codes are0..80 with tag=x3+2*x4+x5 mod3.",
+      "Board differences evolve by a common invertible linear action under a common suffix; arbitrary distinct boards need not give a fixed label isomorph."
+    ]
+  },
+  "protocol_sha256": "66394404e2526607bff00996fe1ad7c505a10a6b391d5fc4f9c9eaaf9f3ba805",
+  "seconds": 4.386914958944544
+}
