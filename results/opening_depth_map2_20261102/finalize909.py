@@ -1,5 +1,5 @@
 """Compact saved-row reporting and lane1 housekeeping; no scientific draws."""
-import collections,hashlib,json,math,pathlib
+import collections,hashlib,json,math,pathlib,re
 import study909 as s
 P=s.P;G=s.G;ROOT=pathlib.Path.cwd()
 def load(name):return json.loads((P/name).read_text())
@@ -13,7 +13,8 @@ def folds():
     ledger=ROOT/'notes/IDEAS.md';text=ledger.read_text();fold=load('LEDGER_FOLDS.json')
     for q in sorted((ROOT/'notes/pending').glob('*_IDEAS_ROWS.md')):
         raw=q.read_bytes();sha=hashlib.sha256(raw).hexdigest()
-        text+='\n\n<!-- step909 pending '+sha+' -->\n## Ready handoff folded by step909: '+q.name+'\n\nOriginal SHA256 `'+sha+'`; labels preserved administratively without rerunning or promoting the work.\n\n'+raw.decode()+'\n'
+        body=re.sub(r'\]\(\.\./([A-Z][A-Z0-9_]+\.md)\)',r'](\1)',raw.decode())
+        text+='\n\n<!-- step909 pending '+sha+' -->\n## Ready handoff folded by step909: '+q.name+'\n\nOriginal SHA256 `'+sha+'`; labels preserved administratively without rerunning or promoting the work. Report links are adjusted for the ledger destination.\n\n'+body+'\n'
         fold.append(dict(path=str(q.relative_to(ROOT)),sha256=sha));q.unlink()
     s.write('LEDGER_FOLDS.json',fold);ledger.write_text(text)
 def first_failures():
