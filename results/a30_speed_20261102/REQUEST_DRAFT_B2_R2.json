@@ -1,0 +1,40 @@
+{
+  "command": [
+    "/Users/vycdev/eyeloop/venv/bin/python",
+    "-B",
+    "scripts/a30_speed942_longjob.py",
+    "--rule",
+    "B2",
+    "--mode",
+    "all",
+    "--resume"
+  ],
+  "commands": [
+    "/Users/vycdev/eyeloop/venv/bin/python -B scripts/a30_speed942_longjob.py --rule B2 --mode prepare",
+    "/Users/vycdev/eyeloop/venv/bin/python -B scripts/a30_speed942_longjob.py --rule B2 --mode run",
+    "/Users/vycdev/eyeloop/venv/bin/python -B scripts/a30_speed942_longjob.py --rule B2 --mode collect"
+  ],
+  "draft_only": true,
+  "eye_run_requested": false,
+  "forecast_hours": 2.992335938952053,
+  "job": "a30_speed942_b2",
+  "max_hours": 44,
+  "name": "a30_speed942_b2",
+  "package": "results/a30_speed_20261102/PACKAGE_FREEZE_B2_R2.json",
+  "package_sha256": "d940ca65ecf11c370fc0e8c426dfddbbb4da32f9eaade79af665945f667d4857",
+  "purpose": "Frozen B2 A30 four-plant/four-null legality-only gate; no Eye input",
+  "queue_after": [
+    "small_key_gate",
+    "a30_speed942_h3",
+    "a30_speed942_l1",
+    "a30_speed942_h2",
+    "a30_speed942_b3",
+    "a30_speed942_t1"
+  ],
+  "rule": "B2",
+  "status": "DRAFT_NOT_SUBMITTED",
+  "step": 942,
+  "submitted": false,
+  "wall_hours": 44,
+  "workers": 2
+}

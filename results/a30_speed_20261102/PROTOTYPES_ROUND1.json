@@ -1,0 +1,391 @@
+{
+  "aggregate_paired_speedups": {
+    "mode1": 2.424293150263233,
+    "mode2": 2.2906551955624943,
+    "mode3": 1.8325523996609243,
+    "mode4": 0.8793011002039224
+  },
+  "chosen": "mode1",
+  "passes_1_5": true,
+  "plan_sha256": "c1a71795002ef8d32520dac090308576a455bd892f7b2d2de61bdcb9f8ee7776",
+  "rows": [
+    {
+      "engine": "baseline939",
+      "initialization_seconds": 0.3171169999986887,
+      "plan": {
+        "case": "B3_0_PLANT",
+        "full_words": 12563511039,
+        "hi": 131072,
+        "input": "timing/inputs/B3_0_PLANT.json",
+        "input_sha256": "40b10fa5b3889d638dbf3bceb8d10d9a540e9adbcb40787cbd1af6b7b3781581",
+        "kind": "PLANT",
+        "lo": 0,
+        "rule": "B3"
+      },
+      "rate": 2259894.5661901976,
+      "result": {
+        "depths": {
+          "10": 23884,
+          "6": 19783,
+          "9": 87405
+        },
+        "expected_words": 12563511039,
+        "hi": 131072,
+        "hits": [],
+        "lo": 0,
+        "seconds": 0.057999165961518884,
+        "stats": {
+          "bank_reject": 131072,
+          "capped": 0,
+          "complete_legal": 0,
+          "decoded_letters": 1144183,
+          "decoder_calls": 0,
+          "dfs_nodes": 0,
+          "pruned_nodes": 0,
+          "tested": 131072,
+          "unused4": 0,
+          "unused9": 0
+        }
+      }
+    },
+    {
+      "engine": "baseline939",
+      "initialization_seconds": 0.3171169999986887,
+      "plan": {
+        "case": "B3_0_PLANT",
+        "full_words": 12563511039,
+        "hi": 6281886591,
+        "input": "timing/inputs/B3_0_PLANT.json",
+        "input_sha256": "40b10fa5b3889d638dbf3bceb8d10d9a540e9adbcb40787cbd1af6b7b3781581",
+        "kind": "PLANT",
+        "lo": 6281755519,
+        "rule": "B3"
+      },
+      "rate": 3280531.6014128425,
+      "result": {
+        "depths": {
+          "5": 131072
+        },
+        "expected_words": 12563511039,
+        "hi": 6281886591,
+        "hits": [],
+        "lo": 6281755519,
+        "seconds": 0.03995450004003942,
+        "stats": {
+          "bank_reject": 131072,
+          "capped": 0,
+          "complete_legal": 0,
+          "decoded_letters": 655360,
+          "decoder_calls": 0,
+          "dfs_nodes": 0,
+          "pruned_nodes": 0,
+          "tested": 131072,
+          "unused4": 0,
+          "unused9": 0
+        }
+      }
+    },
+    {
+      "engine": "mode1",
+      "initialization_seconds": 0.18692241702228785,
+      "plan": {
+        "case": "B3_0_PLANT",
+        "full_words": 12563511039,
+        "hi": 131072,
+        "input": "timing/inputs/B3_0_PLANT.json",
+        "input_sha256": "40b10fa5b3889d638dbf3bceb8d10d9a540e9adbcb40787cbd1af6b7b3781581",
+        "kind": "PLANT",
+        "lo": 0,
+        "rule": "B3"
+      },
+      "rate": 8710043.508311931,
+      "result": {
+        "depths": {
+          "10": 23884,
+          "6": 19783,
+          "9": 87405
+        },
+        "expected_words": 12563511039,
+        "hi": 131072,
+        "hits": [],
+        "lo": 0,
+        "seconds": 0.015048374887555838,
+        "stats": {
+          "bank_reject": 131072,
+          "capped": 0,
+          "complete_legal": 0,
+          "decoded_letters": 1144183,
+          "decoder_calls": 1637,
+          "dfs_nodes": 1637,
+          "pruned_nodes": 1533,
+          "tested": 131072,
+          "unused4": 0,
+          "unused9": 0
+        }
+      }
+    },
+    {
+      "engine": "mode1",
+      "initialization_seconds": 0.18692241702228785,
+      "plan": {
+        "case": "B3_0_PLANT",
+        "full_words": 12563511039,
+        "hi": 6281886591,
+        "input": "timing/inputs/B3_0_PLANT.json",
+        "input_sha256": "40b10fa5b3889d638dbf3bceb8d10d9a540e9adbcb40787cbd1af6b7b3781581",
+        "kind": "PLANT",
+        "lo": 6281755519,
+        "rule": "B3"
+      },
+      "rate": 5169133.648457948,
+      "result": {
+        "depths": {
+          "5": 131072
+        },
+        "expected_words": 12563511039,
+        "hi": 6281886591,
+        "hits": [],
+        "lo": 6281755519,
+        "seconds": 0.025356666883453727,
+        "stats": {
+          "bank_reject": 131072,
+          "capped": 0,
+          "complete_legal": 0,
+          "decoded_letters": 655360,
+          "decoder_calls": 16531,
+          "dfs_nodes": 16531,
+          "pruned_nodes": 13518,
+          "tested": 131072,
+          "unused4": 0,
+          "unused9": 0
+        }
+      }
+    },
+    {
+      "engine": "mode2",
+      "initialization_seconds": 0.18214166699908674,
+      "plan": {
+        "case": "B3_0_PLANT",
+        "full_words": 12563511039,
+        "hi": 131072,
+        "input": "timing/inputs/B3_0_PLANT.json",
+        "input_sha256": "40b10fa5b3889d638dbf3bceb8d10d9a540e9adbcb40787cbd1af6b7b3781581",
+        "kind": "PLANT",
+        "lo": 0,
+        "rule": "B3"
+      },
+      "rate": 8048201.337597191,
+      "result": {
+        "depths": {
+          "27": 131072
+        },
+        "expected_words": 12563511039,
+        "hi": 131072,
+        "hits": [],
+        "lo": 0,
+        "seconds": 0.016285874880850315,
+        "stats": {
+          "bank_reject": 131072,
+          "capped": 0,
+          "complete_legal": 0,
+          "decoded_letters": 3538944,
+          "decoder_calls": 1,
+          "dfs_nodes": 1,
+          "pruned_nodes": 1,
+          "tested": 131072,
+          "unused4": 0,
+          "unused9": 0
+        }
+      }
+    },
+    {
+      "engine": "mode2",
+      "initialization_seconds": 0.18214166699908674,
+      "plan": {
+        "case": "B3_0_PLANT",
+        "full_words": 12563511039,
+        "hi": 6281886591,
+        "input": "timing/inputs/B3_0_PLANT.json",
+        "input_sha256": "40b10fa5b3889d638dbf3bceb8d10d9a540e9adbcb40787cbd1af6b7b3781581",
+        "kind": "PLANT",
+        "lo": 6281755519,
+        "rule": "B3"
+      },
+      "rate": 4950518.80132195,
+      "result": {
+        "depths": {
+          "9": 131072
+        },
+        "expected_words": 12563511039,
+        "hi": 6281886591,
+        "hits": [],
+        "lo": 6281755519,
+        "seconds": 0.026476416969671845,
+        "stats": {
+          "bank_reject": 131072,
+          "capped": 0,
+          "complete_legal": 0,
+          "decoded_letters": 1179648,
+          "decoder_calls": 1,
+          "dfs_nodes": 1,
+          "pruned_nodes": 1,
+          "tested": 131072,
+          "unused4": 0,
+          "unused9": 0
+        }
+      }
+    },
+    {
+      "engine": "mode3",
+      "initialization_seconds": 0.1895600410643965,
+      "plan": {
+        "case": "B3_0_PLANT",
+        "full_words": 12563511039,
+        "hi": 131072,
+        "input": "timing/inputs/B3_0_PLANT.json",
+        "input_sha256": "40b10fa5b3889d638dbf3bceb8d10d9a540e9adbcb40787cbd1af6b7b3781581",
+        "kind": "PLANT",
+        "lo": 0,
+        "rule": "B3"
+      },
+      "rate": 5790699.641052835,
+      "result": {
+        "depths": {
+          "10": 264,
+          "6": 11,
+          "9": 1039
+        },
+        "expected_words": 12563511039,
+        "hi": 131072,
+        "hits": [],
+        "lo": 0,
+        "seconds": 0.02263491600751877,
+        "stats": {
+          "bank_reject": 131072,
+          "capped": 0,
+          "complete_legal": 0,
+          "decoded_letters": 12057,
+          "decoder_calls": 1314,
+          "dfs_nodes": 148927,
+          "pruned_nodes": 129758,
+          "tested": 131072,
+          "unused4": 0,
+          "unused9": 0
+        }
+      }
+    },
+    {
+      "engine": "mode3",
+      "initialization_seconds": 0.1895600410643965,
+      "plan": {
+        "case": "B3_0_PLANT",
+        "full_words": 12563511039,
+        "hi": 6281886591,
+        "input": "timing/inputs/B3_0_PLANT.json",
+        "input_sha256": "40b10fa5b3889d638dbf3bceb8d10d9a540e9adbcb40787cbd1af6b7b3781581",
+        "kind": "PLANT",
+        "lo": 6281755519,
+        "rule": "B3"
+      },
+      "rate": 4253219.598889755,
+      "result": {
+        "depths": {
+          "5": 70
+        },
+        "expected_words": 12563511039,
+        "hi": 6281886591,
+        "hits": [],
+        "lo": 6281755519,
+        "seconds": 0.030817124992609024,
+        "stats": {
+          "bank_reject": 131072,
+          "capped": 0,
+          "complete_legal": 0,
+          "decoded_letters": 350,
+          "decoder_calls": 70,
+          "dfs_nodes": 156119,
+          "pruned_nodes": 131002,
+          "tested": 131072,
+          "unused4": 0,
+          "unused9": 0
+        }
+      }
+    },
+    {
+      "engine": "mode4",
+      "initialization_seconds": 0.214286208152771,
+      "plan": {
+        "case": "B3_0_PLANT",
+        "full_words": 12563511039,
+        "hi": 131072,
+        "input": "timing/inputs/B3_0_PLANT.json",
+        "input_sha256": "40b10fa5b3889d638dbf3bceb8d10d9a540e9adbcb40787cbd1af6b7b3781581",
+        "kind": "PLANT",
+        "lo": 0,
+        "rule": "B3"
+      },
+      "rate": 1993594.0991979358,
+      "result": {
+        "depths": {
+          "10": 23884,
+          "6": 19783,
+          "9": 87405
+        },
+        "expected_words": 12563511039,
+        "hi": 131072,
+        "hits": [],
+        "lo": 0,
+        "seconds": 0.06574658304452896,
+        "stats": {
+          "bank_reject": 131072,
+          "capped": 0,
+          "complete_legal": 0,
+          "decoded_letters": 1144183,
+          "decoder_calls": 131072,
+          "dfs_nodes": 148927,
+          "pruned_nodes": 0,
+          "tested": 131072,
+          "unused4": 0,
+          "unused9": 0
+        }
+      }
+    },
+    {
+      "engine": "mode4",
+      "initialization_seconds": 0.214286208152771,
+      "plan": {
+        "case": "B3_0_PLANT",
+        "full_words": 12563511039,
+        "hi": 6281886591,
+        "input": "timing/inputs/B3_0_PLANT.json",
+        "input_sha256": "40b10fa5b3889d638dbf3bceb8d10d9a540e9adbcb40787cbd1af6b7b3781581",
+        "kind": "PLANT",
+        "lo": 6281755519,
+        "rule": "B3"
+      },
+      "rate": 2871056.8625178384,
+      "result": {
+        "depths": {
+          "5": 131072
+        },
+        "expected_words": 12563511039,
+        "hi": 6281886591,
+        "hits": [],
+        "lo": 6281755519,
+        "seconds": 0.045652874978259206,
+        "stats": {
+          "bank_reject": 131072,
+          "capped": 0,
+          "complete_legal": 0,
+          "decoded_letters": 655360,
+          "decoder_calls": 131072,
+          "dfs_nodes": 156119,
+          "pruned_nodes": 0,
+          "tested": 131072,
+          "unused4": 0,
+          "unused9": 0
+        }
+      }
+    }
+  ]
+}

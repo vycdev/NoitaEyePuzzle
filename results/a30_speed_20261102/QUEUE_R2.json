@@ -1,0 +1,172 @@
+{
+  "A30_gate_forecast_factor": 9.980341011987369,
+  "conditional_eye_proxies": true,
+  "h3_already_requested": false,
+  "held_a27_jobs_not_regraded": true,
+  "items": [
+    {
+      "basis": "Historical918 full-job forecast, not remaining-time estimate; whole forecast charged as planning allowance",
+      "cap_hours": 48,
+      "condition": "already requested",
+      "engine": "UNCHANGED",
+      "forecast_hours": 7.559682,
+      "name": "small_key_gate (finishing; remaining UNKNOWN)",
+      "old_forecast_hours": 7.559682
+    },
+    {
+      "basis": "927completed-case worker seconds; no Eye-input counts inspected",
+      "cap_hours": 10,
+      "condition": "HELD:937 PRUNE_UNSOUND; needs separate prune repair/revalidation AND a passing completed gate",
+      "engine": "UNCHANGED",
+      "forecast_hours": 4.99387805704561,
+      "name": "b2_eye_a27",
+      "old_forecast_hours": 4.99387805704561
+    },
+    {
+      "basis": "Upper empirical nine-case forecast; range2.339691..36.832616h, not bound",
+      "cap_hours": 48,
+      "condition": "earned926 draft",
+      "engine": "UNCHANGED",
+      "forecast_hours": 36.832615953857356,
+      "name": "h3_key_gate (A27)",
+      "old_forecast_hours": 36.832615953857356
+    },
+    {
+      "basis": "936frozen eight-case formula, extrapolation",
+      "cap_hours": 44,
+      "condition": "earned936 draft",
+      "engine": "R2_READY",
+      "forecast_hours": 0.8424661466750536,
+      "name": "A30 H3 legality gate (936)",
+      "old_forecast_hours": 13.27239618003916,
+      "rule": "H3"
+    },
+    {
+      "basis": "936frozen eight-case formula, extrapolation",
+      "cap_hours": 44,
+      "condition": "earned936 draft",
+      "engine": "R2_READY",
+      "forecast_hours": 2.992335938952053,
+      "name": "A30 B2 legality gate (936)",
+      "old_forecast_hours": 21.872082405140613,
+      "rule": "B2"
+    },
+    {
+      "basis": "939frozen eight-case formula, extrapolation",
+      "cap_hours": 44,
+      "condition": "earned939 draft",
+      "engine": "R2_READY",
+      "forecast_hours": 0.8861886120920646,
+      "name": "A30 L1 legality gate (939)",
+      "old_forecast_hours": 12.469632830619043,
+      "rule": "L1"
+    },
+    {
+      "basis": "939frozen eight-case formula, extrapolation",
+      "cap_hours": 44,
+      "condition": "earned939 draft",
+      "engine": "R2_READY",
+      "forecast_hours": 1.1336455968945103,
+      "name": "A30 H2 legality gate (939)",
+      "old_forecast_hours": 14.485553058839765,
+      "rule": "H2"
+    },
+    {
+      "basis": "939frozen eight-case formula, extrapolation",
+      "cap_hours": 44,
+      "condition": "earned939 draft",
+      "engine": "R2_READY",
+      "forecast_hours": 2.272361539856541,
+      "name": "A30 T1 legality gate (939)",
+      "old_forecast_hours": 14.689945242857307,
+      "rule": "T1"
+    },
+    {
+      "basis": "939frozen eight-case formula, extrapolation",
+      "cap_hours": 44,
+      "condition": "earned939 draft",
+      "engine": "R2_READY",
+      "forecast_hours": 2.083737731913305,
+      "name": "A30 B3 legality gate (939)",
+      "old_forecast_hours": 25.117013218239695,
+      "rule": "B3"
+    },
+    {
+      "basis": "Planning proxy(P+4N)/conservative_rate/7200+0.5; synthetic workload maxima only, no Eye read or count",
+      "cap_hours": 44,
+      "condition": "only after this exact rule passes its own full gate",
+      "engine": "R2_READY",
+      "forecast_hours": 0.7140413416719085,
+      "name": "A30 H3 null-first Eye run",
+      "old_forecast_hours": 8.482747612524474,
+      "rule": "H3"
+    },
+    {
+      "basis": "Planning proxy(P+4N)/conservative_rate/7200+0.5; synthetic workload maxima only, no Eye read or count",
+      "cap_hours": 44,
+      "condition": "only after this exact rule passes its own full gate",
+      "engine": "R2_READY",
+      "forecast_hours": 2.057709961845033,
+      "name": "A30 B2 null-first Eye run",
+      "old_forecast_hours": 13.857551503212882,
+      "rule": "B2"
+    },
+    {
+      "basis": "Planning proxy(P+4N)/conservative_rate/7200+0.5; synthetic workload maxima only, no Eye read or count",
+      "cap_hours": 44,
+      "condition": "only after this exact rule passes its own full gate",
+      "engine": "R2_READY",
+      "forecast_hours": 0.7413678825575404,
+      "name": "A30 L1 null-first Eye run",
+      "old_forecast_hours": 7.9810205191369015,
+      "rule": "L1"
+    },
+    {
+      "basis": "Planning proxy(P+4N)/conservative_rate/7200+0.5; synthetic workload maxima only, no Eye read or count",
+      "cap_hours": 44,
+      "condition": "only after this exact rule passes its own full gate",
+      "engine": "R2_READY",
+      "forecast_hours": 0.8960284980590689,
+      "name": "A30 H2 null-first Eye run",
+      "old_forecast_hours": 9.240970661774853,
+      "rule": "H2"
+    },
+    {
+      "basis": "Planning proxy(P+4N)/conservative_rate/7200+0.5; synthetic workload maxima only, no Eye read or count",
+      "cap_hours": 44,
+      "condition": "only after this exact rule passes its own full gate",
+      "engine": "R2_READY",
+      "forecast_hours": 1.8386187309365924,
+      "name": "A30 T1 null-first Eye run",
+      "old_forecast_hours": 11.217297834498755,
+      "rule": "T1"
+    },
+    {
+      "basis": "Planning proxy(P+4N)/conservative_rate/7200+0.5; synthetic workload maxima only, no Eye read or count",
+      "cap_hours": 44,
+      "condition": "only after this exact rule passes its own full gate",
+      "engine": "R2_READY",
+      "forecast_hours": 1.4898360824458154,
+      "name": "A30 B3 null-first Eye run",
+      "old_forecast_hours": 15.88563326139981,
+      "rule": "B3"
+    }
+  ],
+  "label": "SPEEDUP_READY",
+  "new_A30_gate_hours": 10.210735566383526,
+  "new_total_days": 2.805604753116769,
+  "new_total_hours": 67.33451407480246,
+  "old_A30_gate_hours": 101.90662293573558,
+  "old_total_days": 9.081584180799426,
+  "old_total_hours": 217.95802033918622,
+  "prior_queue_state_retained": true,
+  "recommended_A30_gate_order": [
+    "H3",
+    "L1",
+    "H2",
+    "B3",
+    "T1",
+    "B2"
+  ],
+  "remaining_active_job_time": "UNKNOWN; unchanged whole historical allowance retained"
+}

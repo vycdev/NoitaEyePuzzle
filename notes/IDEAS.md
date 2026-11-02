@@ -1,3 +1,59 @@
+<!-- step942 a30-speed -->
+## Daily summary — November 2, 2026 (UTC), step942
+
+We built a faster Finnish decoder that keeps exactly the same legal keys and texts as the earlier programs.
+All six rules passed the physical checks and repeated all 26 already graded practice cases without a changed answer.
+The six planned recovery tests now total 10.21 hours instead of 101.91 hours, and the full conditional queue falls from 217.96 to 67.33 hours.
+All six replacement packages are frozen drafts, and no recovery test or Eye search was started.
+No Eye text was read or recovered, and the other lane's pending report was folded with its original limits.
+
+## Step942 — faster exact A30 legality engine
+
+|Date / Tier / ID|Hypothesis and test|Result|Scope|
+|---|---|---|---|
+|2026-11-02 / Tier1 /942-engine|Reader-driven binding inside original exact rank subtrees; H3 action-signature memo; no language or EQ pruning.|PASS:2304finite tuples,96full-width expansions,96independent-rank windows,18caught faults;26old pilot replays/201identical key records.|[Report](A30_SPEED_20261102.md); no new gate cases or owner-gate credit.|
+|2026-11-02 / Tier1 /942-T1|Same16full-width shards, packets and rank ranges as936/939, one worker.|R2_READY;8.006×slowest-rate speedup;gate14.689945→2.272362h.|Every old accepted key/text retained;44hfuture cap/acceptance/books/seeds/nulls unchanged; draft only.|
+|2026-11-02 / Tier1 /942-H2|Same16full-width shards, packets and rank ranges as936/939, one worker.|R2_READY;22.072×slowest-rate speedup;gate14.485553→1.133646h.|Every old accepted key/text retained;44hfuture cap/acceptance/books/seeds/nulls unchanged; draft only.|
+|2026-11-02 / Tier1 /942-B3|Same16full-width shards, packets and rank ranges as936/939, one worker.|R2_READY;15.544×slowest-rate speedup;gate25.117013→2.083738h.|Every old accepted key/text retained;44hfuture cap/acceptance/books/seeds/nulls unchanged; draft only.|
+|2026-11-02 / Tier1 /942-L1|Same16full-width shards, packets and rank ranges as936/939, one worker.|R2_READY;30.994×slowest-rate speedup;gate12.469633→0.886189h.|Every old accepted key/text retained;44hfuture cap/acceptance/books/seeds/nulls unchanged; draft only.|
+|2026-11-02 / Tier1 /942-B2|Same16full-width shards, packets and rank ranges as936/939, one worker.|R2_READY;8.575×slowest-rate speedup;gate21.872082→2.992336h.|Every old accepted key/text retained;44hfuture cap/acceptance/books/seeds/nulls unchanged; draft only.|
+|2026-11-02 / Tier1 /942-H3|Same16full-width shards, packets and rank ranges as936/939, one worker.|R2_READY;37.295×slowest-rate speedup;gate13.272396→0.842466h.|Every old accepted key/text retained;44hfuture cap/acceptance/books/seeds/nulls unchanged; draft only.|
+|2026-11-02 / Tier1 /942-queue|Recount unchanged forecast formula and939Eye proxy; all six eligible rules replaced.|SPEEDUP_READY:9.980×lower A30 gate sum;full queue217.958020→67.334514h (9.082→2.806days).|Extrapolation, not bound or live ETA; other A27jobs/holds unchanged.|
+|2026-11-02 / Tier1 /942-checks|Own-child kill/resume, port identity and failed-gate read barriers; original pins.|6/6resume tests;157old pins exact; all configs byte-identical; no Eye input read/hash/fit.|11.498machine minutes including60sallowance; original936H3request not shown by allowed status/log.|
+|942-U1 / unstarted|Lane3runs frozen A30 H3 R2 gate after active job, then cheapest-first A30gates.|UNSTARTED; no request submitted.|Single next agent-only task; independent passing gate still required before any Eye run.|
+
+<!-- /step942 a30-speed -->
+
+# Step940 / Marathon61 / lane2 Tier1 handoff
+
+Marathon61 found that all four requested map floors can occur together in the old additive machines, so those floors do not explain their empty Eye key searches. Ten new proposals were frozen, but the mandatory positive-versus-null screen had zero joint hits on either side and stopped the work before any recovery pilot, owner gate or Eye run.
+
+|ID / Tier1|Hypothesis and test|Result and numerical line|Evidence / scope|
+|---|---|---|---|
+|940-pin|Pin934/938 and replay one938 synthetic gate plant exactly.|PASS; E5 2,133 legal,79 admitted,1,027/1,027 recovered; exact candidate/decision replay.|../results/marathon61_20261102/REPLAY.json; no Eye access.|
+|940-diag-E1|Unchanged C5 on16 fresh public-book map plants.|UNCLEAR; requested four-floor joint 5/16; noncommuting 5/16; triangle16/16; offsets0/16.|../results/marathon61_20261102/DIAGNOSIS.json; one-offset inherited source frame, not additive impossibility.|
+|940-diag-E5|Unchanged C5 on16 fresh public-book map plants.|UNCLEAR; requested four-floor joint 6/16; noncommuting 6/16; triangle16/16; offsets0/16.|../results/marathon61_20261102/DIAGNOSIS.json; one-offset inherited source frame, not additive impossibility.|
+|940-diag-E2|Unchanged C5 on16 fresh public-book map plants.|UNCLEAR; requested four-floor joint 3/16; noncommuting 3/16; triangle16/16; offsets0/16.|../results/marathon61_20261102/DIAGNOSIS.json; one-offset inherited source frame, not additive impossibility.|
+|940-diag-N3|Unchanged C5 on16 fresh public-book map plants.|UNCLEAR; requested four-floor joint 6/16; noncommuting 6/16; triangle16/16; offsets0/16.|../results/marathon61_20261102/DIAGNOSIS.json; one-offset inherited source frame, not additive impossibility.|
+|940-A1|Glide-mirror passage chart; disclosed extension; 2,756,430 literal keys.|UNCLEAR / NOT_RUN_SCREEN_TOO_WEAK;0 main trials,0 recovery/gate credit; encoder/inverse controls pass.|../results/marathon61_20261102/PROPOSALS.md; no negative coverage.|
+|940-A2|Multiplicative-affine passage transport; disclosed extension; 843,835,104 literal keys.|UNCLEAR / NOT_RUN_SCREEN_TOO_WEAK;0 main trials,0 recovery/gate credit; encoder/inverse controls pass.|../results/marathon61_20261102/PROPOSALS.md; no negative coverage.|
+|940-A3|Reciprocal chart with one ejected reader; disclosed extension; 15,252,246 literal keys.|UNCLEAR / NOT_RUN_SCREEN_TOO_WEAK;0 main trials,0 recovery/gate credit; encoder/inverse controls pass.|../results/marathon61_20261102/PROPOSALS.md; no negative coverage.|
+|940-A4|Two-bank dense rotation transport; disclosed extension; 4,961,574 literal keys.|UNCLEAR / NOT_RUN_SCREEN_TOO_WEAK;0 main trials,0 recovery/gate credit; encoder/inverse controls pass.|../results/marathon61_20261102/PROPOSALS.md; no negative coverage.|
+|940-N1|Hurwitz bead conjugation relay; NEW complete state mechanism; 39,692,592 literal keys.|UNCLEAR / NOT_RUN_SCREEN_TOO_WEAK;0 main trials,0 recovery/gate credit; encoder/inverse controls pass.|../results/marathon61_20261102/PROPOSALS.md; no negative coverage.|
+|940-N2|Hexagon diagonal-flip memory; NEW complete state mechanism; 2,572,668 literal keys.|UNCLEAR / NOT_RUN_SCREEN_TOO_WEAK;0 main trials,0 recovery/gate credit; encoder/inverse controls pass.|../results/marathon61_20261102/PROPOSALS.md; no negative coverage.|
+|940-N3|Second-order nonlinear Boolean relay; NEW complete state mechanism; 11,760,768 literal keys.|UNCLEAR / NOT_RUN_SCREEN_TOO_WEAK;0 main trials,0 recovery/gate credit; encoder/inverse controls pass.|../results/marathon61_20261102/PROPOSALS.md; no negative coverage.|
+|940-N4|Signed XOR loop transport governor; NEW complete state mechanism; 2,940,192 literal keys.|UNCLEAR / NOT_RUN_SCREEN_TOO_WEAK;0 main trials,0 recovery/gate credit; encoder/inverse controls pass.|../results/marathon61_20261102/PROPOSALS.md; no negative coverage.|
+|940-N5|Graphic-basis edge-exchange governor; NEW complete state mechanism; 2,940,192 literal keys.|UNCLEAR / NOT_RUN_SCREEN_TOO_WEAK;0 main trials,0 recovery/gate credit; encoder/inverse controls pass.|../results/marathon61_20261102/PROPOSALS.md; no negative coverage.|
+|940-N6|Birational residue exchange governor; NEW complete state mechanism; 6,615,432 literal keys.|UNCLEAR / NOT_RUN_SCREEN_TOO_WEAK;0 main trials,0 recovery/gate credit; encoder/inverse controls pass.|../results/marathon61_20261102/PROPOSALS.md; no negative coverage.|
+|940-power|Require full C5 positive>null sensitivity at frozen n16 before main.|UNCLEAR / SCREEN_TOO_WEAK; positive0/16,null0/16 joint; paired p1; all16 nulls certified,261 C5 spans preserved.|../results/marathon61_20261102/SCREEN_PILOT.json; intended positive itself misses joint. Owner Stage3 stop.|
+|940-controls|Exact action/inverse controls plus independent receipt recount and source rebuild.|PASS;60 known-key controls,137,133 action cells,96 independent counter rows,4 fresh serialization controls;16 nulls reproduce exactly.|../results/marathon61_20261102/CONTROLS.json; REPAIRS.json; SOURCE_REBUILD.json.|
+|940-stop|Proceed only after qualified sensitivity pilot, then cost/pilot/owner gates.|NOT_REACHED_OWNER_STOP;0 cost shards,0 recovery pilots,0 gates,0 EYE_RUN packages; no Eye arrays read/hashed/fitted.|../results/marathon61_20261102/STAGE4_NOT_RUN.json;98%+proven-equivalence owner gate unchanged.|
+
+Report: [Marathon61](MARATHON61_20261102.md). No shared-ledger or map edits; lane1 folds these rows.
+
+NEXT: Build a reliably C5-positive synthetic control and validate a frozen chronology-sensitive screen against904/759 nulls before resuming M61.
+
+
 <!-- step939 a30-legal-rules4 -->
 ## Daily summary — November 2, 2026 (UTC), step939
 

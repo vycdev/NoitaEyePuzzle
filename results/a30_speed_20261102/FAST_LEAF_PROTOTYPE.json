@@ -1,0 +1,36 @@
+{
+  "comment": "Initial mode4 in PROTOTYPES omitted the planned first-four cache; this completes that candidate explicitly, never replacing the passing chosen combination.",
+  "paired_aggregate_speedup": 4.104135037871931,
+  "rows": [
+    {
+      "baseline_seconds": 0.04035116685554385,
+      "fastleaf_seconds": 0.014863834017887712,
+      "plan": {
+        "case": "B3_0_PLANT",
+        "full_words": 12563511039,
+        "hi": 131072,
+        "input": "timing/inputs/B3_0_PLANT.json",
+        "input_sha256": "40b10fa5b3889d638dbf3bceb8d10d9a540e9adbcb40787cbd1af6b7b3781581",
+        "kind": "PLANT",
+        "lo": 0,
+        "rule": "B3"
+      },
+      "same_hits": true
+    },
+    {
+      "baseline_seconds": 0.0341301669832319,
+      "fastleaf_seconds": 0.003284042002633214,
+      "plan": {
+        "case": "B3_0_PLANT",
+        "full_words": 12563511039,
+        "hi": 6281886591,
+        "input": "timing/inputs/B3_0_PLANT.json",
+        "input_sha256": "40b10fa5b3889d638dbf3bceb8d10d9a540e9adbcb40787cbd1af6b7b3781581",
+        "kind": "PLANT",
+        "lo": 6281755519,
+        "rule": "B3"
+      },
+      "same_hits": true
+    }
+  ]
+}
