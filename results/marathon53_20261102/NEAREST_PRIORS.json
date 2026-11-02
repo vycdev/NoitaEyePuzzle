@@ -1,0 +1,207 @@
+{
+  "proposals": {
+    "B1": {
+      "nearest": "IM24-DB8 and CG10 shared action classes",
+      "new": false
+    },
+    "B2": {
+      "nearest": "IM24-RF10 even-axis reflections",
+      "new": false
+    },
+    "B3": {
+      "nearest": "IM24 matchings; new round-robin tournament pairing with dummy removal",
+      "new": true
+    },
+    "H1": {
+      "nearest": "IM24-SA10 translated aperture and old keyword columnar decks",
+      "new": false
+    },
+    "H2": {
+      "nearest": "fixed riffles and IM24 apertures; new keyword-selected iterated regional riffle matching",
+      "new": true
+    },
+    "H3": {
+      "nearest": "Solitaire83 literal procedures; new per-letter three-round two-marker regional matching with delayed reader naming",
+      "new": true
+    },
+    "L1": {
+      "nearest": "IM15-BC bit-reversed crossing",
+      "new": false
+    },
+    "L2": {
+      "nearest": "IDEAS63/88 plaintext-selected Josephus count-out",
+      "new": false
+    },
+    "L3": {
+      "nearest": "IM24-SA10/CG10 affine aperture orders",
+      "new": false
+    },
+    "M1": {
+      "nearest": "IM24-PC9 low-degree exponent; new quadratic rank-sort matching rather than power of one cycle",
+      "new": true
+    },
+    "M2": {
+      "nearest": "IM24 arithmetic apertures; new factoradic unranking shared rule counter",
+      "new": true
+    },
+    "M3": {
+      "nearest": "IM24-CG10 and WT10 reused per-letter small code",
+      "new": false
+    },
+    "T1": {
+      "nearest": "M1 rank matching; IM24 powers/apertures; new divisibility/Pascal action construction",
+      "new": true
+    },
+    "T2": {
+      "nearest": "M1 rank matching; IM24 powers/apertures; new divisibility/Pascal action construction",
+      "new": true
+    }
+  },
+  "receipts": {
+    "data/research-map.json": {
+      "queries": {
+        "IM24-": {
+          "excerpt": [],
+          "total_matching_lines": 0
+        },
+        "Josephus": {
+          "excerpt": [],
+          "total_matching_lines": 0
+        },
+        "Solitaire": {
+          "excerpt": [
+            "2464:      \"observed\": \"Existing deck and affine restrictions leave hidden-state models open. A new synthetic fixed-base swap theorem shows that one differing action creates a discrepancy moving exactly three labels; common subsequent actions preserve it. A27-selector full-S83 construction produces128 matching outputs after a difference while full states stay distinct and adjacent repeats remain absent. Independent position-map replay agrees. Thus large state-space size alone cannot justify a universal83^-L matching probability or exclude the b",
+            "2541:          \"path\": \"notes/SOLITAIRE83_AND_AFFINE_AUDIT_20261023.md\","
+          ],
+          "total_matching_lines": 2
+        },
+        "bit.revers": {
+          "excerpt": [],
+          "total_matching_lines": 0
+        },
+        "factoradic": {
+          "excerpt": [],
+          "total_matching_lines": 0
+        },
+        "keyword": {
+          "excerpt": [],
+          "total_matching_lines": 0
+        },
+        "quadratic.*rank": {
+          "excerpt": [],
+          "total_matching_lines": 0
+        },
+        "riffle": {
+          "excerpt": [],
+          "total_matching_lines": 0
+        },
+        "round.robin": {
+          "excerpt": [
+            "4945:        \"round robin\",",
+            "5037:        \"round robin\""
+          ],
+          "total_matching_lines": 2
+        },
+        "triple.cut": {
+          "excerpt": [],
+          "total_matching_lines": 0
+        }
+      },
+      "sha256": "c154293f68a176bf28233e2c65ff9999c404478c55b5c984fc034c6d1659c8fe"
+    },
+    "notes/IDEAS.md": {
+      "queries": {
+        "IM24-": {
+          "excerpt": [
+            "16091:|2026-10-30 / Tier1 / IM24-AP10|A shared ten-site aperture at even anchor2w; letters0/1/2 use shifts0/2/4, other letters choose0/2/4. A repeated zero input follows the83-cycle; a fork moves only the early aperture. Natural switching can break that corridor.|N7\u20139/A3,100000 draws/size; 4EN4FI plus one own block null/original.|FAILED_CONTROL / descriptive pilot: E8=0.228595942; S2=452.5; triangle median=26.5, hits7/8; joint7/8.|extension; EN/FI key bits55.981/60.736; conditional finite priors; no gate credit; [report](MARATHON24_STRUCTURED_K",
+            "16092:|2026-10-30 / Tier1 / IM24-SA10|Letter a uses aperture at2*((w+5a) mod37); letters0/1/2 fixed0/2/4, others choose2/4. Overlapping translated apertures spread relative damage while Q supplies a long orbit; dense natural switching may revisit it early.|N7\u20139/A3,100000 draws/size; 4EN4FI plus one own block null/original.|FAILED_CONTROL / descriptive pilot: E8=0.356428571; S2=173.5; triangle median=27.5, hits7/8; joint6/8.|new; EN/FI key bits41.942/44.942; conditional finite priors; no gate credit; [report](MARATHON24_STRUCTURED_KEY_LATE_RETUR",
+            "16093:|2026-10-30 / Tier1 / IM24-PC9|One9-cycle on consecutive even sites at2w; exponent c0+c1*a+c2*a\u00b2 mod9, c2 a unit. Eight-swap cyclic generators almost commute; low-degree letter coupling limits disturbance while the83-cycle transports reads.|N7\u20139/A3,100000 draws/size; 4EN4FI plus one own block null/original.|FAILED_CONTROL / descriptive pilot: E8=0.2271743; S2=454.5; triangle median=28.0, hits6/8; joint6/8.|new; EN/FI key bits26.702/26.702; conditional finite priors; no gate credit; [report](MARATHON24_STRUCTURED_KEY_LATE_RETURNS_20261030.",
+            "16094:|2026-10-30 / Tier1 / IM24-IR9|PC9 plus readers r_a=2*((u*a+v) mod41), u nonzero. Read interlacing spreads demand around the even coset while preserving raw legality; long-lag return control remains measured.|N7\u20139/A3,100000 draws/size; 4EN4FI plus one own block null/original.|FAILED_CONTROL / descriptive pilot: E8=0.201883925; S2=473.0; triangle median=27.0, hits7/8; joint6/8.|new; EN/FI key bits37.381/37.381; conditional finite priors; no gate credit; [report](MARATHON24_STRUCTURED_KEY_LATE_RETURNS_20261030.md).|",
+            "16095:|2026-10-30 / Tier1 / IM24-OR10|One ten-site aperture; its five even sites rotate by e and odd sites by -e, e in0/1/2 with first three fixed. Opposed phases delay fixed-face encounters as Q crosses parity rails; all nontrivial tapes still have exactly8 swaps.|N7\u20139/A3,100000 draws/size; 4EN4FI plus one own block null/original.|FAILED_CONTROL / descriptive pilot: E8=0.183773283; S2=454.5; triangle median=28.5, hits7/8; joint7/8.|new; EN/FI key bits55.981/60.736; conditional finite priors; no gate credit; [report](MARATHON24_STRUCTURED_KEY_L",
+            "16096:|2026-10-30 / Tier1 / IM24-ER82|PC9 on an82-cycle Q with one fixed spare site; readers remain even0..2(A-1). The82-site orbit exceeds25; parity alternation has no83-wrap discontinuity. Missing one face may spoil the marginals.|N7\u20139/A3,100000 draws/size; 4EN4FI plus one own block null/original.|FAILED_CONTROL / descriptive pilot: E8=0.233616409; S2=436.0; triangle median=28.0, hits7/8; joint6/8.|new; EN/FI key bits26.702/26.702; conditional finite priors; no gate credit; [report](MARATHON24_STRUCTURED_KEY_LATE_RETURNS_20261030.md).|",
+            "16097:|2026-10-30 / Tier1 / IM24-DB8|Eight shared disjoint even-site transpositions, all selected or all absent per letter; first two fixed absent/present. Common involutions preserve a long Q orbit but may concentrate damage near the shared matching.|N7\u20139/A3,100000 draws/size; not selected for full size.|NOT RUN: catalogue-only proposal; no new full-size coverage.|extension; EN/FI key bits37.733/40.733; conditional finite priors; no gate credit; [report](MARATHON24_STRUCTURED_KEY_LATE_RETURNS_20261030.md).|",
+            "16098:|2026-10-30 / Tier1 / IM24-RF10|Even-axis reflections of one ten-site aperture, axis0 or2; first two letters use distinct axes. Two reflections couple nearby origins without shortening the long Q orbit; their many fixed faces may permit early matches.|N7\u20139/A3,100000 draws/size; not selected for full size.|NOT RUN: catalogue-only proposal; no new full-size coverage.|extension; EN/FI key bits42.942/45.942; conditional finite priors; no gate credit; [report](MARATHON24_STRUCTURED_KEY_LATE_RETURNS_20261030.md).|",
+            "16099:|2026-10-30 / Tier1 / IM24-CG10|AP10 exponents are ((u*a+v) mod A) mod3 instead of independent trits; u in1..A-1, v in0..A-1. A tiny global code reduces key bits, but aliased alphabet classes may cause early coalescence.|N7\u20139/A3,100000 draws/size; not selected for full size.|NOT RUN: catalogue-only proposal; no new full-size coverage.|extension; EN/FI key bits20.947/20.947; conditional finite priors; no gate credit; [report](MARATHON24_STRUCTURED_KEY_LATE_RETURNS_20261030.md).|",
+            "16100:|2026-10-30 / Tier1 / IM24-WT10|A public ten-site aperture rotates by2 iff parity(a & mask)=1, mask in1..31. A sparse character-defined action class can preserve long motion; parity collisions may enlarge fixed-face sets.|N7\u20139/A3,100000 draws/size; not selected for full size.|NOT RUN: catalogue-only proposal; no new full-size coverage.|new; EN/FI key bits17.687/17.687; conditional finite priors; no gate credit; [report](MARATHON24_STRUCTURED_KEY_LATE_RETURNS_20261030.md).|"
+          ],
+          "total_matching_lines": 14
+        },
+        "Josephus": {
+          "excerpt": [
+            "8252:| M01 | I'd count a letter's number around the pack, Josephus-style, and rebuild the whole order. | Drop the exact Josephus count-out menu. | DROPPED duplicate;0 new coverage. [IDEAS63/88](IDEAS.md):6380 complete Josephus keys already fail byc10. |",
+            "9431:|63: A plaintext-selected Josephus count-out rebuild supplies the83-card action bank. | Ordered rotated starting deck, j=p+v and the one forward successor-count convention; first crib symbol derives the remaining rotation, giving complete keys without action fitting. | **NOTHING in the complete6380-key family**: all fail E1 byc10,0 full E1/allnine keys/tablet comparisons. All988 diagnostic strings/2746chars read, longest9, no substantive text. Four public controls recover unique exact keys/all1184chars, including191/197/199/205 novel chars",
+            "9456:|88: A tablet opening derives a complete Josephus count-out key from its first letter. | Check the ledger before implementation; same successor-count rule, ordered rotated deck, j=p+v, inventories and frame as63. | **NOTHING new; CANCELLED prelaunch**:63 already tested all6380 valid-first-character complete keys, all fail E1 byc10. The24 tablet cribs are a subset.0 new controls/runs/source access/text; no new exclusion. [Existing completed scope](JOSEPHUS_DECK_PREFLIGHT_20261016.md). |"
+          ],
+          "total_matching_lines": 3
+        },
+        "Solitaire": {
+          "excerpt": [
+            "8248:| C05 | I'd see whether the passage maps preserve a hidden circular order under affine coordinates. | Drop closed affine-coordinate recovery/exclusion work; no hidden coordinate fit. | DROPPED duplicate;0 new coverage. [IDEAS October23 affine audit](IDEAS.md); [conditional F83 affine contradiction](SOLITAIRE83_AND_AFFINE_AUDIT_20261023.md). No new coordinate tuple or fitter. |",
+            "8301:| The source and implementations support the negative counts. | Supplied-key/source controls before each release; pixel provenance and selected physical re-encryptions. | **PASS for implementation only:** 57 ranking groups rank the plant first; 10,624 procedure scalar cases /34 positives per release; source image and grid-route checks pass. A pre-target numeric-Solitaire port mismatch is corrected with the existing digit-preserving port. |",
+            "8502:Human review read 513 complete ordinary diagnostic strings,162 paired diagnostic strings,156 distinct procedure prefix tuples (including mixed alphabets) and108 full H6 strings. The larger automatic menus have exact prefix re-encryption checks; they are not all claimed as manually read. Invalid positions remain visible. A post-target audit discarded2,144 physical-Solitaire executions outside the original source's uppercase key domain; affected source-supported rankings were recomputed and final totals exclude them. Mixed-case Spritz is an ",
+            "8927:| Faro in/out powers and red/black or altar classes jointly explain the structure. | Pretrial40 fixed-seed2000-letter controls, exact pair-repeat criteria and position-orbit support; early-mask witnesses, then a disclosed full98-position synthetic supplement. | **COMPATIBLE existence only**:8 of10 literal FI-spread rules construct the full E1/W1 mask with83 labels and no doubles on deliberately selected synthetic text. Pure out-faro/direct Solitaire support only82; class faros have4..18 repeat-producing pairs, so no all-text guarantee. All",
+            "9018:The results are recorded for review, and the best next task is to specify and check the community's three-joker Solitaire idea on public examples.",
+            "9126:## Three-joker Solitaire and conditional affine audit - October 23",
+            "9128:Owner-authorized Tier 1 run, 10:19:59 UTC start and 13:19:59 UTC cap. [Detailed report](SOLITAIRE83_AND_AFFINE_AUDIT_20261023.md), [scope](../results/solitaire83_and_affine_audit_20261023/SCOPE.json), [32 pair receipts](../results/solitaire83_and_affine_audit_20261023/SUMMARY.json), and [inspection](../results/solitaire83_and_affine_audit_20261023/INSPECTION.json). No unknown per-letter key, reset deck or plaintext recovery, no gate credit/change, and no external posting or login. New core has 80 ordinary cards and 3 jokers, unlike the ear",
+            "9221:| solitaire83 / alphabet_key | 36 declared settings, nine original messages each; read ranked full outputs and require sustained text plus exact re-encryption. | **NOTHING**: 0/324 complete valid messages, 0 complete nine-message settings; longest valid fragment 12 slots; 4 ranked strings read. |",
+            "9222:| solitaire83 / passphrase | 36 declared settings, nine original messages each; read ranked full outputs and require sustained text plus exact re-encryption. | **NOTHING**: 0/324 complete valid messages, 0 complete nine-message settings; longest valid fragment 10 slots; 4 ranked strings read. |",
+            "9223:| solitaire83 / plaintext_order | 36 declared settings, nine original messages each; read ranked full outputs and require sustained text plus exact re-encryption. | **NOTHING**: 0/324 complete valid messages, 0 complete nine-message settings; longest valid fragment 10 slots; 4 ranked strings read. |"
+          ],
+          "total_matching_lines": 24
+        },
+        "bit.revers": {
+          "excerpt": [
+            "5361:| 2026-10-29 / Tier1 / IM15-BC | Bit-reversed crossing: A common bit-reversal and keyed local switches route eighty-three punctured sites. Fixed actions preserve passage maps; fast dispersion should lower S2 and E8, leave b dependent on class leakage, and probably shorten runs. Butterfly O1 and punctured shear O2 already capture this direction; no test is justified by another wiring order. | NOT RUN | UNCLEAR / UNTESTED;0packets,0negativecoverage | Extension/near repeat of O1/O2; untested, no new negative coverage. |"
+          ],
+          "total_matching_lines": 1
+        },
+        "factoradic": {
+          "excerpt": [],
+          "total_matching_lines": 0
+        },
+        "keyword": {
+          "excerpt": [
+            "7753:We tried simple card-ring rules using ordered decks, earlier lore keywords, letter-number read positions, fixed destinations, and a single extension using perfectly shuffled starting decks. Sixteen fresh English and Finnish control texts were recovered exactly in first place, but none of the Eye messages decoded completely or produced sustained readable text, with a longest valid prefix of eighteen characters.",
+            "8494:| Known phrases and variants key an existing dictionary/card family. | All51 dictionary implementation groups, main keyword/deck settings, keyed alphabets and source-native literal constructors; component words and exact prior skips retained. | **NOTHING:** core 4,970 /flagged 2,919 supported ordinary family/key pairs; 242,218 supported ordinary settings; 0 all-nine valid opening sets. Add H6 separately below. |",
+            "8511:We checked 13,774,680 fixed procedure settings and 2,927,808 keyword settings across nine declared alphabets.",
+            "8524:| Frequent literal keyword decks reveal non-prose messages. | 3,000 ordered keys, 64 existing variants, nine alphabets/two frames; exact aliases/constructors retained. | **NOTHING:** 2,927,808 executions /3,456,000 declarations; 0 complete, eligible or above-threshold messages; nine mechanisms only. |",
+            "8526:Numerical line: **16,702,488 alphabet/configurations /150,322,392 message trials; nine alphabets; 13/13 longest forced procedure/keyword prefixes; 0 complete/above-threshold messages; 7/2,592 wrong-key alarms; 0/2,304 full-length null alarms; 852/1,824 planted detections;0 fits/gate credit**.",
+            "8528:Procedure counts per alphabet are 1,637,424 except binary 1,511,928 and English 800,784; 836,640 exact historical English settings are skipped by their short-prefix receipt. Each keyword alphabet receives 325,312 settings after 40,280 aliases/18,408 unsupported declarations. All 810 displays are read without structured plaintext. Finite menu only; digit/separator power is zero and conditional survivor alarms are 7/18. Constant/periodic wrong-key outputs can dominate a shared threshold.",
+            "8586:Numerical line: **17,748,720 configurations / 159,738,480 message trials; 5,092,272 structural passes; 0 complete messages; 0 caps; longest 15 letters**. The 15-letter prefix is unique, passes both predicates, and is unreadable. All 950 selected displays / 114 distinct canonical strings were read without sustained Finnish or English; all 950 independent physical replays and all scalar coverage checks pass. The global top fifty include 27 passing and 23 failing settings; the earlier all-failing commentary and imprecise eligible-receipt rati",
+            "8740:| The independent permutation-state proposal supplies a new untested named deck mechanism. | Read IDEAS, REPORT, map and SOURCES; compare exact hold, insertion, rotations, faro/riffle, affine, cubic, class/XGAK and chaining scopes. | **NOTHING new for those old tests**: representation, fixed-hold suffix rejection, affine/projective constraints, cubic host, source/keyword menus and solver limitations already recorded; all skipped. Fresh commutation witnesses checked only as provenance, not a new significance test. |",
+            "8853:| One of the twenty unfinished literal keyword-XGAK settings yields readable messages. | Reuse the exact primary list, variants, alphabets, key uses, frames and opening-first score; first rank the existing planted key over the full list separately for each setting. | **NOTHING in the completed menu**: 20/20 settings, 1,255,247 distinct primary spellings, 25,104,940 nominal/supported key/settings, 0 all-valid opening sets. All 20 controls uniquely rank 1; 200 source-score comparisons, 900 synthetic full round trips and 140 full prefix check",
+            "8865:The executed methods passed their planted dictionary controls, while one syllable method failed and stayed out of the Eye sweep, and twenty planned keyword settings remained unvisited after the deadline guard stopped the late-running batch."
+          ],
+          "total_matching_lines": 187
+        },
+        "quadratic.*rank": {
+          "excerpt": [],
+          "total_matching_lines": 0
+        },
+        "riffle": {
+          "excerpt": [
+            "6493:| 2026-10-29 / Tier1 / IM12-W3 | Stable two-pile riffle: fixed/slow preference and rapid-fork dispersion could coexist with letter actions. | 64paired EN/FI arm-A,cardv2/S2/C6/E8/structure; exact decoder | UNCLEAR / synthetic screen;corner/triple/onset=47/24/2 of64; E8median=0.41886 | Declared extension; Variable-riffle, M05 k-run literal riffles and TC exist. New stochastic classwise riffle law but conservative extension credit. |",
+            "8256:| M05 | I'd riffle in little runs of k cards from each hand, not one card at a time. | Whole-deck k-run interleave, both odd splits; ordinal1/ASCII maps and full literal-bank controls. | **NOTHING**: 8 new literal banks/5312 E1 settings;complete=0,caps=0;longest4. |",
+            "8740:| The independent permutation-state proposal supplies a new untested named deck mechanism. | Read IDEAS, REPORT, map and SOURCES; compare exact hold, insertion, rotations, faro/riffle, affine, cubic, class/XGAK and chaining scopes. | **NOTHING new for those old tests**: representation, fixed-hold suffix rejection, affine/projective constraints, cubic host, source/keyword menus and solver limitations already recorded; all skipped. Fresh commutation witnesses checked only as provenance, not a new significance test. |",
+            "9462:|94: Each plaintext rank selects a two-pile tail cut/riffle, giving a new complete83-card action bank. | Emit/swap0,r, split82 tail afterr, first-pile-first interleave, append leftovers; ordinary r=p+v, N<=34 and any common initial book. Check physical reachability before keyword trials. | **NOTHING for this exact whole model**: v>1 leaves an unread fixed card (<=82 outputs); v=1 confines all emissions to0..2N (<=55/61/63/69).82 permutations/6806 entries/210 palettes verify; one later fact read confirms all83 actual c1-labels.0 cipher batc"
+          ],
+          "total_matching_lines": 4
+        },
+        "round.robin": {
+          "excerpt": [
+            "6208:| 2026-10-29 / Tier1 / IM13-IL | Four independent decks emit in round-robin order. Prediction: Lag4 comb, not a generic flat5-32 rate. | NOT RUN;0packets | UNCLEAR / UNTESTED;0negative coverage | extension/repeat: IM10 TI and IM12 T5 interleaves: extension, not selected. |",
+            "9487:|119: Separate letter queues exchange cards through one shared held output, supplying a small-alphabet83-card cipher. | Deal82 tail cards round-robin into N letter queues; emit queue front, append previous held card at back. First crib character could determine a word-deck rotation, but check the exact reuse-delay law first. | **NOTHING for this whole balanced-queue mechanism, ANY initial deck and N<=41**: every queue has>=2 cards, so emitted A cannot recur at gap2; the retained W2c21..23=12,21,12 contradicts it.122 action/orbit checks,374",
+            "9877:MRV branching, Hall matching and round-robin offset DFS each reached250000"
+          ],
+          "total_matching_lines": 3
+        },
+        "triple.cut": {
+          "excerpt": [],
+          "total_matching_lines": 0
+        }
+      },
+      "sha256": "09c204a9f4bb2efb73739fdaa843349a9e8c49d357b9b1800077fe2340f33174"
+    }
+  },
+  "scope": "ledger and map, plus M50/51/52 PROPOSALS and M24 pending rows read; scoped mechanism novelty only"
+}

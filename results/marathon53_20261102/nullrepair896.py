@@ -1,0 +1,5 @@
+from runtime896 import *
+clock('null_build_repair_before');tic=time.monotonic();s=source('REAL',896100000,0);n=source('NONE',896200000,0,s);p=packet(s,expand(sample('B2',896110000,s['A'])),'B2',0,'failed_null_build','REAL',True)
+write(G/'failed_null_build_parent.json',p)
+write(D/'NULL_BUILD_REPAIR.json',dict(round=1,stage='pre-freeze null construction',comparison_released=False,forecast_preserved=True,encoder_changed=False,failures=[dict(assertion='NONE_SOURCE_REPEAT_GEOMETRY',cause='accidental one-character extensions of maximal copied source runs differ',repair='condition NONE on source run interiors and border inequalities, preserving actual openings'),dict(assertion='759_GEOMETRY_ACCEPTANCE_CAP',cause='free border shuffles remove repeated-symbol conflicts which define maximal cipher windows',repair='freeze each known window immediate borders and fix those face names under native global chart, then geometry-only admission')],failed_parent_hash=p['row']['packet_hash'],fresh_control_namespace=906000000,max_rounds=2,conservative_failed_machine_charge_seconds=60,seconds=60))
+checkpoint('null_build_repair_complete',seconds=time.monotonic()-tic)

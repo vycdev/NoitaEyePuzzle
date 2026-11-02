@@ -1,0 +1,384 @@
+{
+  "addendum_roundtrips": {
+    "T1": 64,
+    "T2": 64
+  },
+  "comparison_numbers_released_after_roundtrips": true,
+  "control_total_seconds": 653.145370250335,
+  "decoder_precheck": {
+    "build_round": 1,
+    "errors_before_comparison": [
+      {
+        "error": "python command absent from shell PATH",
+        "repair": "absolute venv executable; no inputs generated"
+      },
+      {
+        "error": "forecast script parse error else10000",
+        "repair": "insert lexical space; no code executed or inputs generated"
+      }
+    ],
+    "passed": true,
+    "proposals": {
+      "B1": {
+        "characters": 65728,
+        "exact_roundtrips": 64,
+        "no_doubles": true,
+        "packets": 64
+      },
+      "B2": {
+        "characters": 65728,
+        "exact_roundtrips": 64,
+        "no_doubles": true,
+        "packets": 64
+      },
+      "B3": {
+        "characters": 65728,
+        "exact_roundtrips": 64,
+        "no_doubles": true,
+        "packets": 64
+      },
+      "H1": {
+        "characters": 65728,
+        "exact_roundtrips": 64,
+        "no_doubles": true,
+        "packets": 64
+      },
+      "H2": {
+        "characters": 65728,
+        "exact_roundtrips": 64,
+        "no_doubles": true,
+        "packets": 64
+      },
+      "H3": {
+        "characters": 65728,
+        "exact_roundtrips": 64,
+        "no_doubles": true,
+        "packets": 64
+      },
+      "L1": {
+        "characters": 65728,
+        "exact_roundtrips": 64,
+        "no_doubles": true,
+        "packets": 64
+      },
+      "L2": {
+        "characters": 65728,
+        "exact_roundtrips": 64,
+        "no_doubles": true,
+        "packets": 64
+      },
+      "L3": {
+        "characters": 65728,
+        "exact_roundtrips": 64,
+        "no_doubles": true,
+        "packets": 64
+      },
+      "M1": {
+        "characters": 65728,
+        "exact_roundtrips": 64,
+        "no_doubles": true,
+        "packets": 64
+      },
+      "M2": {
+        "characters": 65728,
+        "exact_roundtrips": 64,
+        "no_doubles": true,
+        "packets": 64
+      },
+      "M3": {
+        "characters": 65728,
+        "exact_roundtrips": 64,
+        "no_doubles": true,
+        "packets": 64
+      }
+    },
+    "seconds": 34.34945487510413
+  },
+  "faults": {
+    "cipher_symbol": {
+      "error": "('RECOUNT', 'gap_counts', [5, 30, 5, 1, 29, 0, 3, 17, 7, 5, 24], [5, 30, 5, 1, 29, 0, 3, 17, 7, 5, 25])",
+      "label": "FAILED_CONTROL"
+    },
+    "key_read": {
+      "error": "0 is not in list",
+      "label": "FAILED_CONTROL"
+    },
+    "map_join": {
+      "error": "MAPW",
+      "label": "FAILED_CONTROL"
+    },
+    "packet_hash": {
+      "error": "PACKET_HASH",
+      "label": "FAILED_CONTROL"
+    },
+    "row_late": {
+      "error": "('RECOUNT', 'LATE5', True, False)",
+      "label": "FAILED_CONTROL"
+    },
+    "source_hash": {
+      "error": "SOURCE_HASH",
+      "label": "FAILED_CONTROL"
+    }
+  },
+  "full_screen_size_positive": true,
+  "groups": {
+    "I_ARC__NONE": {
+      "S2_band": 44,
+      "all_map_zero": 0,
+      "bins": [
+        3.0,
+        3.0,
+        5.0,
+        11.0,
+        16.0
+      ],
+      "events": {
+        "CMm5": 0,
+        "JOINT51": 0,
+        "LATE5": 0,
+        "MAPW": 64
+      },
+      "first_fail": {
+        "S2<45": 468,
+        "bin0>6": 34,
+        "bin1<8": 5,
+        "bin2>24": 1,
+        "bin3<28": 4
+      },
+      "gap_means": [
+        18.404296875,
+        9.017578125,
+        13.90234375,
+        10.830078125,
+        12.298828125,
+        11.564453125,
+        11.583984375,
+        11.232421875,
+        11.45703125,
+        11.259765625,
+        11.111328125
+      ],
+      "gap_medians": [
+        18.0,
+        8.0,
+        13.0,
+        10.0,
+        12.0,
+        11.0,
+        11.0,
+        11.0,
+        11.0,
+        11.0,
+        11.0
+      ],
+      "median": {
+        "J": 114.0,
+        "M": 11.0,
+        "R": 376.0,
+        "S2": 26.0,
+        "largest": 5.0
+      },
+      "n": 512
+    },
+    "I_ARC__REAL": {
+      "S2_band": 921,
+      "all_map_zero": 0,
+      "bins": [
+        4.0,
+        13.0,
+        21.0,
+        32.0,
+        16.0
+      ],
+      "events": {
+        "CMm5": 58,
+        "JOINT51": 5,
+        "LATE5": 301,
+        "MAPW": 143
+      },
+      "first_fail": {
+        "PASS": 301,
+        "S2<45": 5,
+        "S2>95": 98,
+        "bin0>6": 249,
+        "bin1<8": 49,
+        "bin2>24": 191,
+        "bin3<28": 109,
+        "bin4>24": 22
+      },
+      "gap_means": [
+        18.6279296875,
+        9.1279296875,
+        13.65234375,
+        11.0048828125,
+        12.1884765625,
+        11.5556640625,
+        11.8388671875,
+        11.0986328125,
+        11.20703125,
+        11.0654296875,
+        10.986328125
+      ],
+      "gap_medians": [
+        18.0,
+        8.0,
+        13.0,
+        10.0,
+        12.0,
+        11.0,
+        11.0,
+        10.0,
+        11.0,
+        10.0,
+        10.0
+      ],
+      "median": {
+        "J": 114.0,
+        "M": 11.0,
+        "R": 373.0,
+        "S2": 75.0,
+        "largest": 5.0
+      },
+      "n": 1024
+    },
+    "K_N1__NONE": {
+      "S2_band": 52,
+      "all_map_zero": 0,
+      "bins": [
+        3.0,
+        3.0,
+        6.0,
+        13.0,
+        18.0
+      ],
+      "events": {
+        "CMm5": 0,
+        "JOINT51": 0,
+        "LATE5": 0,
+        "MAPW": 73
+      },
+      "first_fail": {
+        "S2<45": 460,
+        "bin0>6": 37,
+        "bin1<8": 11,
+        "bin3<28": 4
+      },
+      "gap_means": [
+        17.986328125,
+        9.1875,
+        13.484375,
+        11.314453125,
+        11.861328125,
+        11.607421875,
+        11.361328125,
+        11.37890625,
+        11.283203125,
+        10.80078125,
+        11.18359375
+      ],
+      "gap_medians": [
+        17.0,
+        9.0,
+        13.0,
+        11.0,
+        11.0,
+        11.0,
+        11.0,
+        11.0,
+        11.0,
+        10.0,
+        11.0
+      ],
+      "median": {
+        "J": 114.0,
+        "M": 11.0,
+        "R": 376.0,
+        "S2": 28.0,
+        "largest": 5.0
+      },
+      "n": 512
+    },
+    "K_N1__REAL": {
+      "S2_band": 798,
+      "all_map_zero": 0,
+      "bins": [
+        5.0,
+        13.0,
+        23.0,
+        38.0,
+        19.0
+      ],
+      "events": {
+        "CMm5": 37,
+        "JOINT51": 3,
+        "LATE5": 277,
+        "MAPW": 138
+      },
+      "first_fail": {
+        "PASS": 277,
+        "S2<45": 1,
+        "S2>95": 225,
+        "bin0>6": 182,
+        "bin1<8": 51,
+        "bin2>24": 199,
+        "bin3<28": 34,
+        "bin4>24": 55
+      },
+      "gap_means": [
+        17.962890625,
+        9.17578125,
+        13.056640625,
+        11.060546875,
+        12.30859375,
+        11.4814453125,
+        11.6611328125,
+        11.365234375,
+        11.373046875,
+        10.994140625,
+        11.13671875
+      ],
+      "gap_medians": [
+        17.0,
+        8.0,
+        12.0,
+        10.0,
+        12.0,
+        11.0,
+        11.0,
+        11.0,
+        11.0,
+        11.0,
+        10.0
+      ],
+      "median": {
+        "J": 114.0,
+        "M": 11.0,
+        "R": 377.5,
+        "S2": 82.0,
+        "largest": 5.0
+      },
+      "n": 1024
+    }
+  },
+  "negative_faults_through_final_label": 6,
+  "passed": true,
+  "positive": {
+    "I_ARC": {
+      "null": 0,
+      "null_n": 512,
+      "p": 2.138758294651671e-61,
+      "real": 301,
+      "real_n": 1024
+    },
+    "K_N1": {
+      "null": 0,
+      "null_n": 512,
+      "p": 6.877838177098941e-56,
+      "real": 277,
+      "real_n": 1024
+    }
+  },
+  "positive_full_seconds": 406.5836731251329,
+  "preflight_controls_sha": "9a2286407ad321ac6223d4ea2e12a3ad4bfd369f33582bf4a35de26d291d795b",
+  "seconds": 467.93814529129304
+}

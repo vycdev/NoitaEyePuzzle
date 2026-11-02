@@ -1,0 +1,7 @@
+{
+  "scope": "owned task directory only",
+  "issue": "setting PYTHONDONTWRITEBYTECODE inside a running interpreter does not set sys.dont_write_bytecode",
+  "repair": "set sys.dont_write_bytecode=True in boot and common before imports; move existing owned cache to ignored generated/cache/early_pycache before freeze",
+  "other_clone_writes": false,
+  "scientific_setting_changed": false
+}
