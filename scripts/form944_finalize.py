@@ -1,0 +1,21 @@
+"""Final proof addendum, preservation audit and stable bulk manifest."""
+from form944_common import *
+def main():
+ clock('stage5_final_audit_before');t=time.monotonic();proof=read(R/'MASK_WITNESSES.json');pos=read(R/'GATE_POSITIVE_RECOUNT.json');assert pos['passed'];doc=ROOT/'notes/FORM_TEMPLATES_20261102.md';text=doc.read_text();tag='## Constructive full-mask proof supplement'
+ rows=proof['rows'];complete=proof['all_ternary_cells_exact'];counts=sum(r['successful_known_keys'] for r in rows);saved=sum(r['independent_physical_witnesses'] for r in rows);cells=sum(r['free_cells'] for r in rows);unresolved=sum(r['unresolved_free_cells'] for r in rows)
+ add=f'''\n\n{tag}
+
+Before the Eye freeze, a language-free known-key construction realizes every one of the36 same-clock first64 masks under all six rules and both alphabets. It uses only equality classes, never actual Eye faces or cross-clock repeats. There are{counts:,} successful supplied random keys and{saved:,} saved witness packets, each independently physically re-encrypted. For each FREE cell, the target is one legal witness with equal plaintext and one with different plaintext. Across12 rule/A cells there are{cells:,} such pair-position cells, with{unresolved} lacking both witnesses. Exact complete ternary projection: {complete}. Where complete, the earlier sound induction/modular MUST labels plus two concrete counterexamples for every FREE cell prove the entire ternary table exact for the stated equality-mask information. The full exact state recurrence still carries relational constraints between letters, which a ternary table alone cannot express. This establishes mask compatibility; it does not establish compatibility with every actual Eye face label, cross-position recurrence, source language or a successful key fit. See SKELETON_WITNESSES.md and MASK_WITNESSES.json.
+
+The supplement was added after the original random/brute controls and during the sealed gate work, without changing the menu, gate settings, solver or selected plant outputs. No gate answers were opened for this construction. Additionally, an answer-free post-seal independent physical counter exactly re-exhausts one positive full nominal-key catalogue per rule/A: {len(pos['rows'])} calls, {sum(r['tested_words'] for r in pos['rows']):,} keyword completions, {sum(r['keys'] for r in pos['rows']):,} keys, no caps. These counts include H3 aliases explicitly and agree with production.
+'''
+ if tag not in text:doc.write_text(text+add)
+ pending=ROOT/'notes/pending/step944_IDEAS_ROWS.md';p=pending.read_text()
+ if 'Full-mask certificate:' not in p:p+=f'\nFull-mask certificate: {counts:,} supplied random keys realize all36 first64 masks; {saved:,} independently re-encrypted saved witnesses; complete ternary projections in all12 cells={complete}, unresolved free cells={unresolved}. This uses equality masks only and supplies no Eye-key fit or gate credit.\n'
+ pending.write_text(p)
+ pins=read(R/'PINS.json')['files'];assert all(sha(ROOT/rel)==q['sha256'] for rel,q in pins.items())
+ protected=['README.md','AGENTS.md','notes/IDEAS.md','data/research-map.json','research-map.html'];status=subprocess.check_output(['git','diff','--name-only','HEAD','--']+protected,text=True);assert not status.strip(),'SHARED_FILES_CHANGED'
+ write(R/'FINAL_PRESERVATION.json',dict(historical_pins_unchanged=len(pins),protected_shared_paths=protected,protected_worktree_diff_empty=True,mask_projection_complete=complete,positive_full_catalogue_recounts=len(pos['rows'])))
+ generated=[dict(path=str(q.relative_to(ROOT)),bytes=q.stat().st_size,sha256=sha(q)) for q in sorted(G.rglob('*')) if q.is_file()];write(R/'GENERATED_MANIFEST.json',dict(files=generated,total_bytes=sum(r['bytes'] for r in generated),regeneration='See report scripts/commands, exact pinned public sources, menu seeds944*, and frozen protocols. GATE and Eye markers deliberately prohibit accidental reuse.'))
+ charge('stage5_final_proof_preservation_manifest',time.monotonic()-t);stamp=clock('stage5_final_audit_complete',machine_seconds=used());close=read(R/'CLOSE.json');close.update(final_utc=stamp['utc'],final_awake_seconds=stamp['awake_seconds'],machine_seconds=used(),machine_minutes=used()/60,full_mask_projection_complete=complete,mask_known_keys=counts);write(R/'CLOSE.json',close)
+if __name__=='__main__':main()
