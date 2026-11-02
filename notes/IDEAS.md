@@ -5,7 +5,7 @@ We built a faster Finnish decoder that keeps exactly the same legal keys and tex
 All six rules passed the physical checks and repeated all 26 already graded practice cases without a changed answer.
 The six planned recovery tests now total 10.21 hours instead of 101.91 hours, and the full conditional queue falls from 217.96 to 67.33 hours.
 All six replacement packages are frozen drafts, and no recovery test or Eye search was started.
-No Eye text was read or recovered, and the other lane's pending report was folded with its original limits.
+No Eye text was read or recovered, and the pending reports from steps 940, 941 and 943 were folded with their original limits.
 
 ## Step942 — faster exact A30 legality engine
 
@@ -23,6 +23,34 @@ No Eye text was read or recovered, and the other lane's pending report was folde
 |942-U1 / unstarted|Lane3runs frozen A30 H3 R2 gate after active job, then cheapest-first A30gates.|UNSTARTED; no request submitted.|Single next agent-only task; independent passing gate still required before any Eye run.|
 
 <!-- /step942 a30-speed -->
+
+# Step943 Tier1 rows for lane1 folding
+
+All ten frozen M61 machines passed their owner gates, but their authorized single Eye runs and all40 certified null runs admitted zero legal keys or readable text. A new frozen legality-depth profile compared all ten M60 and ten M61 machines with their matched938/943 nulls without selecting or changing anything.
+
+|Tier|Machine|Cost seconds|Pilot|Gate|Eye|Evidence|
+|---|---|---:|---|---|---|---|
+|1|M61 A1|0.320561|2/2 >=98%+equivalent|4/4 GATE_PASSES|EYE_EMPTY,0 legal,0 v3;4 nulls0|notes/M61_GATE_EYE_20261102.md; results/m61_gate_eye_20261102/EYE_A1_RESULT.json|
+|1|M61 A2|2.492829|2/2 >=98%+equivalent|4/4 GATE_PASSES|EYE_EMPTY,0 legal,0 v3;4 nulls0|notes/M61_GATE_EYE_20261102.md; results/m61_gate_eye_20261102/EYE_A2_RESULT.json|
+|1|M61 A3|0.066279|2/2 >=98%+equivalent|4/4 GATE_PASSES|EYE_EMPTY,0 legal,0 v3;4 nulls0|notes/M61_GATE_EYE_20261102.md; results/m61_gate_eye_20261102/EYE_A3_RESULT.json|
+|1|M61 A4|0.032561|2/2 >=98%+equivalent|4/4 GATE_PASSES|EYE_EMPTY,0 legal,0 v3;4 nulls0|notes/M61_GATE_EYE_20261102.md; results/m61_gate_eye_20261102/EYE_A4_RESULT.json|
+|1|M61 N1|0.152232|2/2 >=98%+equivalent|4/4 GATE_PASSES|EYE_EMPTY,0 legal,0 v3;4 nulls0|notes/M61_GATE_EYE_20261102.md; results/m61_gate_eye_20261102/EYE_N1_RESULT.json|
+|1|M61 N2|0.022759|2/2 >=98%+equivalent|4/4 GATE_PASSES|EYE_EMPTY,0 legal,0 v3;4 nulls0|notes/M61_GATE_EYE_20261102.md; results/m61_gate_eye_20261102/EYE_N2_RESULT.json|
+|1|M61 N3|0.046246|2/2 >=98%+equivalent|3/4 GATE_PASSES|EYE_EMPTY,0 legal,0 v3;4 nulls0|notes/M61_GATE_EYE_20261102.md; results/m61_gate_eye_20261102/EYE_N3_RESULT.json|
+|1|M61 N4|0.023910|2/2 >=98%+equivalent|4/4 GATE_PASSES|EYE_EMPTY,0 legal,0 v3;4 nulls0|notes/M61_GATE_EYE_20261102.md; results/m61_gate_eye_20261102/EYE_N4_RESULT.json|
+|1|M61 N5|0.021543|2/2 >=98%+equivalent|4/4 GATE_PASSES|EYE_EMPTY,0 legal,0 v3;4 nulls0|notes/M61_GATE_EYE_20261102.md; results/m61_gate_eye_20261102/EYE_N5_RESULT.json|
+|1|M61 N6|0.035383|2/2 >=98%+equivalent|4/4 GATE_PASSES|EYE_EMPTY,0 legal,0 v3;4 nulls0|notes/M61_GATE_EYE_20261102.md; results/m61_gate_eye_20261102/EYE_N6_RESULT.json|
+|1|M60/M61 frozen per-body legality-depth diagnostic|100 exhaustive calls|20 positive+20 no-double controls pass|Diagnostic only|{'MIXED': 10, 'LIKE_NULLS': 10}; no keys/text emitted|results/m61_gate_eye_20261102/PROFILE_TABLE.md|
+
+
+The repaired B2 search passed exact boundary and independent key-set checks, and a fresh synthetic gate package is ready with a 29.37-hour forecast. Readable text appeared only in public-book controls; the old job is still running, and the H3 English draft is held because it has the same numerical fault.
+
+|Idea|Tier|Step/lane|Work and result|Evidence and limits|Next|
+|---|---|---|---|---|---|
+|new1273|1|941/lane3|REPAIR_READY R_OFF; both floating language prunes removed, unchanged complete-v3 zero tolerance; R_MARGIN proved/tested but0.934642speedup<1.5.23packet exact sets/153805legal keys,300keys/2400boundary checks/0failures; full-width16shards per repair; fresh B2 A27 R2 gate29.368928h, Eye5proxy21.416196h;2/2pilot exact,2/2nulls empty, kill/resume bytes+mtime and within-case reuse pass. H3_UNSOUND: exact-floor legal witness lost in10401275completions/0callbacks. GATE_STILL_RUNNING 8/9(4exactplants/4rejectednulls), no request;939L1first12.469633h override.|notes/B2_ENGINE_REPAIR_20261102.md; results/b2_engine_repair_20261102/{REPAIR,ERROR_BOUND,GATE_B2_A27_R2,EYE_RUN_B2_A27_R2,QUEUE_LANE3}.md and compact JSON receipts. R2gate not generated/run; pilot supplied2symbols and no full-key credit; numerical stress isolates thresholds; cached complete integer census is exact, no supplied affine. H3 first failure conclusive, not300pass. Synthetic only/no Eye read/fit, no cipher SIGNAL/Tier2; historical pins and ownergate unchanged;24.951machine minutes.|Collect final old gate with928, hold any old formal pass, submit frozen A30L1 per939 after slot free/pin+integer audit.|
+
+
+
 
 # Step940 / Marathon61 / lane2 Tier1 handoff
 

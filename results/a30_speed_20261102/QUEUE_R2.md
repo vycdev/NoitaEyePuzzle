@@ -24,3 +24,7 @@ Full original queue, including all six conditional Eye proxies and unchanged oth
 Lane3 recommendation: finish the active job, then run eligible A30 gates cheapest first: H3, L1, H2, B3, T1, B2. Existing held A27 prerequisites remain held; each conditional Eye run requires that exact rule’s completed independent passing gate. No request is submitted here.
 
 All hours are extrapolations using the unchanged workload maxima and frozen formula, ideal two-worker scaling, not bounds. Actual remaining time of the active job is unknown. The full serial total preserves939’s whole-job allowance and held A27 Eye proxy for an apples-to-apples comparison; it is not a live ETA.
+
+## Final sync overlay (no benchmark arithmetic change)
+
+Folded941now holds the separate H3 A27draft as UNSOUND and prepares a new B2 A27R2gate (29.368928h, ungenerated/unrequested). These are not new A30timings and are not added to the original939apples-to-apples total above. Consequently67.334514h is a historical planning comparison, not a live runnable ETA. The earlier941recommendation to run old939L1first is superseded by this new cheaper H3 A30R2handoff after lane3 adoption. The active old gate remains uncollected; its reported8/9state is not a pass.
