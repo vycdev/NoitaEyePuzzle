@@ -1,3 +1,22 @@
+## Daily summary — November 2, 2026 (UTC), step912
+
+We compared five ways a writer could organize nine drafts under three order conventions.
+Pairing East and West versions made the known opening arrangement cheaper, with the best declared recipe costing12.66 bits including its menu.
+When that arrangement was supplied, the two public-text recipes passed in78 and81 of1024 groups, compared with16 of512 in each fresh comparison.
+Independent checks found no counting errors, all4096 matching random controls failed the repeat-pattern rule, while two mandatory sampler checks failed and no unknown readable text appeared.
+The result is FAILED_CONTROL because two recency-copy sampler checks miss the required threshold, and the next task is to audit those preserved controls without changing their results.
+
+<!-- step912 order-opening-priors -->
+## Step912 — Order-aware opening priors
+
+|Date / Tier / ID|Hypothesis and test|Result and numbers|Scope|
+|---|---|---|---|
+|2026-11-02 / Tier1 /912-priors|Five complete order-aware tree/depth laws, three named orders; recency alpha grid4; freeze before pricing.|FAILED_CONTROL: minimum EW_PREFIX1/432, raw8.754888+menu3.906891=12.661778bits. Recency minimum30.672795; adjacent/EW batches16.813781; plain intervals unsupported.|Known Eye framing only; no ciphertext/private input. [Report](ORDER_OPENING_PRIORS_20261102.md).|
+|2026-11-02 / Tier1 /912-price-controls|Exact probabilities, all5040 same-shape relabellings, complete12,818,912 copy-topology top50 enumeration and fresh2^22 sampler checks/settings.|FAILED_CONTROL:22/24 exact-top50 checks pass; WEST alpha1 p=.001324444, alpha2 p=.005601095; normalization<=1e-9, GL_COPY29.3596503486663bits;3 faults caught. EW_PREFIX less/equal/greater5036/4/0;8 supported labels.|Retrospective laws/order menu paid; full price and percentile grids in report; no independent cipher evidence.|
+|2026-11-02 / Tier1 /912-MAPW|Cheapest law: A conditional full topology, B unconditional; C1/G3L EN/FI balanced; fresh GEN/GEN512/source; A pilot256; main1024+nulls/source/arm.|A C178/1024 (EN43/FI35), G3L81 (47/34); B12 (7/5),24 (12/12); baseline16/512 each; Fisher p=.000221206/.000105511;4096 nulls0.|FAILED_CONTROL overrides diagnostic ORDER_PRICED; all shares uncredited. B report-only; no selection, planner weights, late-card or recovery credit.|
+|2026-11-02 / Tier1 /912-validation|Separate metric recount, complete provenance/seed replay, second-method price checks and saved-table label rebuild.|9728 integrity rows;348 C++ recounts, every159 A pass row;2304 tree seed replays;0 mismatches.|Public generated prose is readable by construction; no unknown readable text or cipher SIGNAL.|
+|912-U1 / unstarted|Audit WEST-order recency sampling with shared latent parent/depth tapes and independent recounts of the preserved failed controls.|UNSTARTED.|Single next agent-only task; no follow-on begun.|
+
 ## Daily summary — November 2, 2026 (UTC), step909
 
 The earlier low control was sampling variation, because the two modern paths make identical messages when given the same random draws.
@@ -20803,3 +20822,70 @@ Main: I_ARC__27 2.221719 CONSTRAINT_WEAK; I_ARC__30 2.549476 CONSTRAINT_WEAK; K_
 Report: [MARATHON55_20261102](MARATHON55_20261102.md). Receipts: results/marathon55_20261102/.
 
 NEXT: Build an exact marked-gap/support-shadow counter for all clean-tail emissions, with shared label collisions retained, on fresh synthetic Eye-framed I_ARC/K_N1 plants.
+
+
+<!-- step912 pending eed3b3fe9c2a9820a9ec7208e7719d077b23ce46eb9a083a2f85df496f4af21f -->
+## Ready handoff folded by step912: step910_IDEAS_ROWS.md
+
+Original SHA256 `eed3b3fe9c2a9820a9ec7208e7719d077b23ce46eb9a083a2f85df496f4af21f`; labels preserved exactly; relative report links adjusted for the ledger destination.
+
+# Step910 — lane3 handoff
+
+The synthetic local-chart and map support-cut counters add exactly0 bits except a certified median[0,0.214137] bits for I_ARC A30, so all stop at MAP_NOTHING;64/64 controls and32/32 pilot true keys survive per cell. This does not close the full map route: only loose467.180493/463.693581-bit whole-map ceilings were proved, no Eye count ran, and an early partial derived-arrow metadata exposure is explicitly recorded in the report/access audit.
+
+|Tier|ID|Hypothesis / expected observation|Test / numerical result|Result|
+|---|---|---|---|---|
+|1|step910-U6_LOCAL|Equal passage tails require a common face chart, allowing K guard branches; a reset-linked version could constrain labels.|12 merged windows, I_ARC start+3 and K start+2 through ends; exact empty-projection count adds0 bits in all128 pilot plants;64/64 controls and32/32 pilot/cell.|NOTHING for local projection; full action/reset-linked U6 unresolved.|
+|1|step910-U3_CUT|Map support-cut paths may shrink label-bank tuples beyond905+C1.|363 map positions; only I_ARC A30 body1 t28..31 eligible; certified median[0,0.214137] bits, others0; universal cut ceiling0.225881408.|NOTHING for marginal cut; full U3 unresolved.|
+|1|step910-U2|Common-state union capacity could extend through map copies.|No proved common state at map clocks>=28; delay3/common opening proves only through27. Common right updates cannot merge distinct states; applicable test ceiling0.|NOTHING for supplied-premise U2.|
+
+Renamed and literal null zeros both I_ARC3/64 and K_N1 2/64, both alphabets; no added map zero beyond905+C1. Whole-map nominal valid-input ceilings467.180493(A27)/463.693581(A30) are not achieved losses or a low-ceiling proof. Main/Eye stages stopped by rule; no readable unknown text, SIGNAL, family exclusion, decoder or recovery-gate credit.
+
+Report: [MAP_KEY_CONSTRAINTS_20261102.md](MAP_KEY_CONSTRAINTS_20261102.md). Receipts: results/map_key_constraints_20261102/. Access exception: first100 lines of historical derived MAPS.json displayed part of one arrow list; no values used in computations, raw Eye reads/hashes0. Full details in ACCESS_AUDIT.json; do not omit this qualification on integration.
+
+NEXT: Build a reset-linked two-face passage counter with existential legal-row completion, first validated at N7/A2.
+
+
+
+<!-- step912 pending 41898e0e3f8553b58e6339f3a40a640e9f9931bca6f7701afd8fc4d025564702 -->
+## Ready handoff folded by step912: step911_IDEAS_ROWS.md
+
+Original SHA256 `41898e0e3f8553b58e6339f3a40a640e9f9931bca6f7701afd8fc4d025564702`; labels preserved exactly; relative report links adjusted for the ledger destination.
+
+The formula-rich public writing tested here never met the plaintext repeat-map card in 2,885 non-overlapping sets, and no readable Eye plaintext was sought or recovered. A fresh control showed that the inherited plaintext map and the measured ciphertext map are different, so the step is marked FAILED_CONTROL and the next task is to validate their relationship before using this screen again.
+
+|Tier1 task/cell|Hypothesis|Test|Result|Numerical line|
+|---|---|---|---|---|
+|911 cumulative_tales/en|Natural formulas carry the repeat map.|Consecutive public records; non-overlapping text sets; frozen907 plaintext MAPW.|UNCLEAR — FAILED_CONTROL|MAPW 0/4; median M 6.5; longest median 53 (33–101); M/R 0/4|
+|911 diaries/en|Natural formulas carry the repeat map.|Consecutive public records; non-overlapping text sets; frozen907 plaintext MAPW.|UNCLEAR — FAILED_CONTROL|MAPW 0/480; median M 0; longest median 22 (9–119); M/R 0/480|
+|911 expedition/en|Natural formulas carry the repeat map.|Consecutive public records; non-overlapping text sets; frozen907 plaintext MAPW.|UNCLEAR — FAILED_CONTROL|MAPW 0/263; median M 1; longest median 47 (9–119); M/R 0/263|
+|911 litanies/en|Natural formulas carry the repeat map.|Consecutive public records; non-overlapping text sets; frozen907 plaintext MAPW.|UNCLEAR — FAILED_CONTROL|MAPW 0/5; median M 24; longest median 105 (94–109); M/R 0/5|
+|911 refrain_ballads/en|Natural formulas carry the repeat map.|Consecutive public records; non-overlapping text sets; frozen907 plaintext MAPW.|UNCLEAR — FAILED_CONTROL|MAPW 0/224; median M 17; longest median 106 (92–117); M/R 0/224|
+|911 runic_epic/en|Natural formulas carry the repeat map.|Consecutive public records; non-overlapping text sets; frozen907 plaintext MAPW.|UNCLEAR — FAILED_CONTROL|MAPW 0/600; median M 17; longest median 104 (96–114); M/R 0/600|
+|911 runic_epic/fi|Natural formulas carry the repeat map.|Consecutive public records; non-overlapping text sets; frozen907 plaintext MAPW.|UNCLEAR — FAILED_CONTROL|MAPW 0/600; median M 23; longest median 113 (106–121); M/R 0/600|
+|911 runic_songs/fi|Natural formulas carry the repeat map.|Consecutive public records; non-overlapping text sets; frozen907 plaintext MAPW.|UNCLEAR — FAILED_CONTROL|MAPW 0/600; median M 23; longest median 113 (104–121); M/R 0/600|
+|911 ship_logs/en|Natural formulas carry the repeat map.|Consecutive public records; non-overlapping text sets; frozen907 plaintext MAPW.|UNCLEAR — FAILED_CONTROL|MAPW 0/109; median M 2; longest median 33 (18–90); M/R 0/109|
+
+Report: [FORMULAIC_FORMS_20261102](FORMULAIC_FORMS_20261102.md). All nine cells MAPW 0; no encryption eligibility. Newton joint 23/1024, null 0; plaintext/ciphertext map 112/23 of 1024, paired p 1.45e-17. Independent recount 121 source sets, 472 control packets, 267 ciphertext maps; no recount errors. Only three distinct genres are screen-powered; conditional label without the control failure is UNPOWERED. No planner weights or recovery credit.
+
+
+
+<!-- step912 pending 2a58fb717be900e206477365f9fc63aee826ceae4d7f1cb33b9fce95b9db4370 -->
+## Ready handoff folded by step912: step913_IDEAS_ROWS.md
+
+Original SHA256 `2a58fb717be900e206477365f9fc63aee826ceae4d7f1cb33b9fce95b9db4370`; labels preserved exactly; relative report links adjusted for the ledger destination.
+
+# Step 913 pending Tier 1 rows
+
+The fresh I_ARC control reproduced the historical plaintext-MAPW joint at 26/1024 with zero nulls, but adding the required ciphertext CMm5 reduced the joint to 0/1024 with zero nulls. The explicit FAILED_CONTROL stop prevented all rival proposals, admissions, power, pilot and main stages; independent recount passed on 261 packets and rebuilt every table and the label from all 2048 saved rows.
+
+|ID|Tier|Idea / bounded experiment|Outcome|Evidence and limit|
+|---|---|---|---|---|
+|M56-913-CONTROL|1|Fresh 1024-packet Newton RW_HEADER_W9_H32 / I_ARC control with exact 903/907 source/null/harness and mandatory ciphertext CMm5 plus exact-offset source-passage transport|FAILED_CONTROL|Historical joint 26/1024 vs null 0; CMm5 6/1024; augmented joint and weaker MAPW&LATE5&CMm5 each 0/1024 vs null 0; exact upper95 0.359594%, outside required 903 interval 2.2549–2.9551%. 0/1024 packets transport every source passage; 1700/15419 individual passages qualify. Empirical control failure, no family exclusion or transport impossibility proof. [Report](MARATHON56_20261102.md); [receipt](../../results/marathon56_20261102/CONTROLS.json).|
+
+No proposal was made or admitted because stage 0 mandates stopping. There are
+therefore no unadmitted proposals to list as UNSTARTED, no novelty claims and no
+rival/key-size rows. The task's requested proposal menu and later stages are
+NOT_RUN_MANDATORY_STOP, not BUILD_BLOCKED or a negative screen of any family.
+
+NEXT: Calibrate a ciphertext-map joint baseline on fresh RW_HEADER/I_ARC plants, with frozen passage-transport rules and paired nulls, before screening rival machines.

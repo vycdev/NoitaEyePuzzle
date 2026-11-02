@@ -1,0 +1,764 @@
+{
+  "status": "COMPLETE",
+  "cheapest": {
+    "id": "EW_PREFIX__PUB",
+    "law": "EW_PREFIX",
+    "alpha": null,
+    "order": "PUB",
+    "probability": 0.0023148148148148147,
+    "probability_second_method": "1/432",
+    "component_bits": 8.754887502163468,
+    "menu_bits": 3.9068905956085187,
+    "parameter_bits": 0,
+    "total_bits": 12.661778097771986,
+    "zero_support": false
+  },
+  "baseline": {
+    "C1": {
+      "n": 512,
+      "MAPW": 16,
+      "share": 0.03125,
+      "seconds": 2.6972392920870334,
+      "languages": {
+        "en": {
+          "n": 256,
+          "MAPW": 12,
+          "share": 0.046875,
+          "books": {
+            "1400": 86,
+            "1342": 85,
+            "5186": 85
+          }
+        },
+        "fi": {
+          "n": 256,
+          "MAPW": 4,
+          "share": 0.015625,
+          "books": {
+            "11940": 43,
+            "13691": 43,
+            "13920": 43,
+            "36190": 43,
+            "7000": 42,
+            "45046": 42
+          }
+        }
+      },
+      "first_failure": {
+        "M": 334,
+        "R": 142,
+        "J": 12,
+        "PASS": 16,
+        "unused": 8
+      },
+      "marginal_failures": {
+        "M": 334,
+        "R": 432,
+        "J": 429,
+        "unused": 123,
+        "confinement": 6,
+        "largest": 1
+      },
+      "class_histogram": {
+        "2": 26377,
+        "3": 17071,
+        "4": 12913,
+        "5": 3,
+        "7": 34
+      },
+      "source_proposals": 689,
+      "source_rejections": 177,
+      "source_price_bits": 0.42836017270429133,
+      "framing_retries": 515,
+      "depth_repairs": 0,
+      "frontier_shapes": {
+        "1,1,3,4": 65,
+        "1,4,4": 38,
+        "1,2,2,4": 45,
+        "1,1,2,2,3": 31,
+        "2,2,2,3": 5,
+        "1,1,1,2,4": 104,
+        "1,2,3,3": 39,
+        "1,1,1,1,1,4": 64,
+        "3,3,3": 5,
+        "2,3,4": 34,
+        "1,1,1,1,2,3": 48,
+        "1,1,1,3,3": 16,
+        "1,1,1,1,1,1,3": 6,
+        "1,1,1,2,2,2": 4,
+        "1,1,1,1,1,2,2": 7,
+        "1,2,2,2,2": 1
+      },
+      "tree_supplied": false,
+      "topology_supplied": false,
+      "depths_supplied": false,
+      "frontier_rule_supplied": true
+    },
+    "G3L": {
+      "n": 512,
+      "MAPW": 16,
+      "share": 0.03125,
+      "seconds": 2.631656707962975,
+      "languages": {
+        "en": {
+          "n": 256,
+          "MAPW": 13,
+          "share": 0.05078125,
+          "books": {
+            "1400": 86,
+            "1342": 85,
+            "5186": 85
+          }
+        },
+        "fi": {
+          "n": 256,
+          "MAPW": 3,
+          "share": 0.01171875,
+          "books": {
+            "11940": 43,
+            "13691": 43,
+            "13920": 43,
+            "36190": 43,
+            "7000": 42,
+            "45046": 42
+          }
+        }
+      },
+      "first_failure": {
+        "M": 335,
+        "R": 147,
+        "PASS": 16,
+        "J": 10,
+        "unused": 4
+      },
+      "marginal_failures": {
+        "M": 335,
+        "R": 444,
+        "J": 431,
+        "unused": 130,
+        "largest": 1,
+        "confinement": 6
+      },
+      "class_histogram": {
+        "2": 26700,
+        "3": 17194,
+        "4": 13102,
+        "6": 33,
+        "5": 1
+      },
+      "source_proposals": 684,
+      "source_rejections": 172,
+      "source_price_bits": 0.4178525148858979,
+      "framing_retries": 530,
+      "depth_repairs": 0,
+      "frontier_shapes": {
+        "1,1,3,4": 65,
+        "1,4,4": 38,
+        "1,2,2,4": 45,
+        "1,1,2,2,3": 31,
+        "2,2,2,3": 5,
+        "1,1,1,2,4": 104,
+        "1,2,3,3": 39,
+        "1,1,1,1,1,4": 64,
+        "3,3,3": 5,
+        "2,3,4": 34,
+        "1,1,1,1,2,3": 48,
+        "1,1,1,3,3": 16,
+        "1,1,1,1,1,1,3": 6,
+        "1,1,1,2,2,2": 4,
+        "1,1,1,1,1,2,2": 7,
+        "1,2,2,2,2": 1
+      },
+      "tree_supplied": false,
+      "topology_supplied": false,
+      "depths_supplied": false,
+      "frontier_rule_supplied": true
+    }
+  },
+  "tables": {
+    "A:C1": {
+      "n": 1024,
+      "MAPW": 78,
+      "share": 0.076171875,
+      "seconds": 5.07445462490432,
+      "languages": {
+        "en": {
+          "n": 512,
+          "MAPW": 43,
+          "share": 0.083984375,
+          "books": {
+            "1400": 171,
+            "1342": 171,
+            "5186": 170
+          }
+        },
+        "fi": {
+          "n": 512,
+          "MAPW": 35,
+          "share": 0.068359375,
+          "books": {
+            "11940": 86,
+            "13691": 86,
+            "13920": 85,
+            "36190": 85,
+            "7000": 85,
+            "45046": 85
+          }
+        }
+      },
+      "first_failure": {
+        "M": 696,
+        "PASS": 78,
+        "R": 218,
+        "J": 32
+      },
+      "marginal_failures": {
+        "M": 696,
+        "R": 816,
+        "J": 805,
+        "largest": 2,
+        "confinement": 3
+      },
+      "class_histogram": {
+        "2": 28896,
+        "3": 41519,
+        "4": 21598,
+        "7": 28,
+        "6": 38,
+        "5": 2
+      },
+      "source_proposals": 1562,
+      "source_rejections": 538,
+      "source_price_bits": 0.6091787381419794,
+      "framing_retries": 1517,
+      "depth_repairs": 0,
+      "frontier_shapes": {
+        "1,1,3,4": 1024
+      },
+      "tree_supplied": false,
+      "topology_supplied": true,
+      "depths_supplied": false,
+      "frontier_rule_supplied": true
+    },
+    "A:C1_NULL": {
+      "n": 1024,
+      "MAPW": 0,
+      "share": 0.0,
+      "seconds": 6.0633130830246955,
+      "languages": {
+        "en": {
+          "n": 512,
+          "MAPW": 0,
+          "share": 0.0,
+          "books": {
+            "1400": 171,
+            "1342": 171,
+            "5186": 170
+          }
+        },
+        "fi": {
+          "n": 512,
+          "MAPW": 0,
+          "share": 0.0,
+          "books": {
+            "11940": 86,
+            "13691": 86,
+            "13920": 85,
+            "36190": 85,
+            "7000": 85,
+            "45046": 85
+          }
+        }
+      },
+      "first_failure": {
+        "M": 773,
+        "R": 166,
+        "unused": 50,
+        "J": 21,
+        "confinement": 13,
+        "largest": 1
+      },
+      "marginal_failures": {
+        "M": 773,
+        "R": 822,
+        "J": 799,
+        "confinement": 971,
+        "unused": 297,
+        "largest": 18
+      },
+      "class_histogram": {
+        "2": 27502,
+        "3": 42508,
+        "4": 21953,
+        "5": 93,
+        "7": 34,
+        "6": 49,
+        "8": 3,
+        "9": 1
+      },
+      "source_proposals": 0,
+      "source_rejections": 0,
+      "source_price_bits": null,
+      "framing_retries": 1362,
+      "depth_repairs": 0,
+      "frontier_shapes": {
+        "1,1,3,4": 1024
+      },
+      "tree_supplied": false,
+      "topology_supplied": true,
+      "depths_supplied": false,
+      "frontier_rule_supplied": true
+    },
+    "A:G3L": {
+      "n": 1024,
+      "MAPW": 81,
+      "share": 0.0791015625,
+      "seconds": 5.510995791992173,
+      "languages": {
+        "en": {
+          "n": 512,
+          "MAPW": 47,
+          "share": 0.091796875,
+          "books": {
+            "1400": 171,
+            "1342": 171,
+            "5186": 170
+          }
+        },
+        "fi": {
+          "n": 512,
+          "MAPW": 34,
+          "share": 0.06640625,
+          "books": {
+            "11940": 86,
+            "13691": 86,
+            "13920": 85,
+            "36190": 85,
+            "7000": 85,
+            "45046": 85
+          }
+        }
+      },
+      "first_failure": {
+        "M": 722,
+        "R": 202,
+        "PASS": 81,
+        "J": 19
+      },
+      "marginal_failures": {
+        "M": 722,
+        "R": 829,
+        "J": 818,
+        "unused": 4,
+        "confinement": 5
+      },
+      "class_histogram": {
+        "2": 28782,
+        "3": 42786,
+        "4": 20340,
+        "5": 47
+      },
+      "source_proposals": 1588,
+      "source_rejections": 564,
+      "source_price_bits": 0.6329951971429578,
+      "framing_retries": 1622,
+      "depth_repairs": 0,
+      "frontier_shapes": {
+        "1,1,3,4": 1024
+      },
+      "tree_supplied": false,
+      "topology_supplied": true,
+      "depths_supplied": false,
+      "frontier_rule_supplied": true
+    },
+    "A:G3L_NULL": {
+      "n": 1024,
+      "MAPW": 0,
+      "share": 0.0,
+      "seconds": 4.554740499937907,
+      "languages": {
+        "en": {
+          "n": 512,
+          "MAPW": 0,
+          "share": 0.0,
+          "books": {
+            "1400": 171,
+            "1342": 171,
+            "5186": 170
+          }
+        },
+        "fi": {
+          "n": 512,
+          "MAPW": 0,
+          "share": 0.0,
+          "books": {
+            "11940": 86,
+            "13691": 86,
+            "13920": 85,
+            "36190": 85,
+            "7000": 85,
+            "45046": 85
+          }
+        }
+      },
+      "first_failure": {
+        "M": 768,
+        "R": 161,
+        "unused": 60,
+        "J": 17,
+        "largest": 4,
+        "confinement": 14
+      },
+      "marginal_failures": {
+        "M": 768,
+        "R": 822,
+        "J": 798,
+        "confinement": 961,
+        "unused": 327,
+        "largest": 20
+      },
+      "class_histogram": {
+        "2": 28041,
+        "3": 43838,
+        "4": 20733,
+        "5": 49,
+        "6": 15,
+        "7": 7,
+        "8": 4,
+        "9": 2,
+        "11": 1
+      },
+      "source_proposals": 0,
+      "source_rejections": 0,
+      "source_price_bits": null,
+      "framing_retries": 1396,
+      "depth_repairs": 0,
+      "frontier_shapes": {
+        "1,1,3,4": 1024
+      },
+      "tree_supplied": false,
+      "topology_supplied": true,
+      "depths_supplied": false,
+      "frontier_rule_supplied": true
+    },
+    "B:C1": {
+      "n": 1024,
+      "MAPW": 12,
+      "share": 0.01171875,
+      "seconds": 3.00521650002338,
+      "languages": {
+        "en": {
+          "n": 512,
+          "MAPW": 7,
+          "share": 0.013671875,
+          "books": {
+            "1400": 171,
+            "1342": 171,
+            "5186": 170
+          }
+        },
+        "fi": {
+          "n": 512,
+          "MAPW": 5,
+          "share": 0.009765625,
+          "books": {
+            "11940": 86,
+            "13691": 86,
+            "13920": 85,
+            "36190": 85,
+            "7000": 85,
+            "45046": 85
+          }
+        }
+      },
+      "first_failure": {
+        "M": 904,
+        "R": 97,
+        "J": 8,
+        "unused": 3,
+        "PASS": 12
+      },
+      "marginal_failures": {
+        "M": 904,
+        "R": 956,
+        "J": 900,
+        "unused": 83,
+        "confinement": 7
+      },
+      "class_histogram": {
+        "2": 35646,
+        "3": 27280,
+        "4": 7549,
+        "5": 1
+      },
+      "source_proposals": 1376,
+      "source_rejections": 352,
+      "source_price_bits": 0.42626475470209796,
+      "framing_retries": 1343,
+      "depth_repairs": 0,
+      "frontier_shapes": {
+        "1,2,3,3": 52,
+        "1,1,1,3,3": 105,
+        "1,1,1,1,1,4": 170,
+        "3,3,3": 38,
+        "1,2,2,4": 40,
+        "1,1,1,2,4": 142,
+        "1,1,1,1,1,1,3": 85,
+        "2,3,4": 57,
+        "1,1,1,1,2,3": 114,
+        "1,1,3,4": 114,
+        "1,1,1,1,1,1,1,2": 27,
+        "1,1,1,1,1,2,2": 20,
+        "1,1,1,2,2,2": 6,
+        "1,1,2,2,3": 42,
+        "2,2,2,3": 12
+      },
+      "tree_supplied": false,
+      "topology_supplied": false,
+      "depths_supplied": false,
+      "frontier_rule_supplied": true
+    },
+    "B:C1_NULL": {
+      "n": 1024,
+      "MAPW": 0,
+      "share": 0.0,
+      "seconds": 4.591729040956125,
+      "languages": {
+        "en": {
+          "n": 512,
+          "MAPW": 0,
+          "share": 0.0,
+          "books": {
+            "1400": 171,
+            "1342": 171,
+            "5186": 170
+          }
+        },
+        "fi": {
+          "n": 512,
+          "MAPW": 0,
+          "share": 0.0,
+          "books": {
+            "11940": 86,
+            "13691": 86,
+            "13920": 85,
+            "36190": 85,
+            "7000": 85,
+            "45046": 85
+          }
+        }
+      },
+      "first_failure": {
+        "M": 945,
+        "R": 65,
+        "J": 4,
+        "unused": 9,
+        "confinement": 1
+      },
+      "marginal_failures": {
+        "M": 945,
+        "R": 956,
+        "J": 910,
+        "confinement": 872,
+        "unused": 126,
+        "largest": 2
+      },
+      "class_histogram": {
+        "2": 34194,
+        "3": 28225,
+        "4": 7939,
+        "5": 24,
+        "8": 1,
+        "9": 1
+      },
+      "source_proposals": 0,
+      "source_rejections": 0,
+      "source_price_bits": null,
+      "framing_retries": 1319,
+      "depth_repairs": 0,
+      "frontier_shapes": {
+        "1,2,3,3": 52,
+        "1,1,1,3,3": 105,
+        "1,1,1,1,1,4": 170,
+        "3,3,3": 38,
+        "1,2,2,4": 40,
+        "1,1,1,2,4": 142,
+        "1,1,1,1,1,1,3": 85,
+        "2,3,4": 57,
+        "1,1,1,1,2,3": 114,
+        "1,1,3,4": 114,
+        "1,1,1,1,1,1,1,2": 27,
+        "1,1,1,1,1,2,2": 20,
+        "1,1,1,2,2,2": 6,
+        "1,1,2,2,3": 42,
+        "2,2,2,3": 12
+      },
+      "tree_supplied": false,
+      "topology_supplied": false,
+      "depths_supplied": false,
+      "frontier_rule_supplied": true
+    },
+    "B:G3L": {
+      "n": 1024,
+      "MAPW": 24,
+      "share": 0.0234375,
+      "seconds": 5.154203874990344,
+      "languages": {
+        "en": {
+          "n": 512,
+          "MAPW": 12,
+          "share": 0.0234375,
+          "books": {
+            "1400": 171,
+            "1342": 171,
+            "5186": 170
+          }
+        },
+        "fi": {
+          "n": 512,
+          "MAPW": 12,
+          "share": 0.0234375,
+          "books": {
+            "11940": 86,
+            "13691": 86,
+            "13920": 85,
+            "36190": 85,
+            "7000": 85,
+            "45046": 85
+          }
+        }
+      },
+      "first_failure": {
+        "M": 902,
+        "R": 87,
+        "J": 8,
+        "PASS": 24,
+        "unused": 3
+      },
+      "marginal_failures": {
+        "M": 902,
+        "R": 931,
+        "J": 893,
+        "unused": 91,
+        "confinement": 5
+      },
+      "class_histogram": {
+        "2": 36104,
+        "3": 27475,
+        "4": 7738,
+        "5": 1
+      },
+      "source_proposals": 1391,
+      "source_rejections": 367,
+      "source_price_bits": 0.44190670454223907,
+      "framing_retries": 1350,
+      "depth_repairs": 0,
+      "frontier_shapes": {
+        "1,2,3,3": 52,
+        "1,1,1,3,3": 105,
+        "1,1,1,1,1,4": 170,
+        "3,3,3": 38,
+        "1,2,2,4": 40,
+        "1,1,1,2,4": 142,
+        "1,1,1,1,1,1,3": 85,
+        "2,3,4": 57,
+        "1,1,1,1,2,3": 114,
+        "1,1,3,4": 114,
+        "1,1,1,1,1,1,1,2": 27,
+        "1,1,1,1,1,2,2": 20,
+        "1,1,1,2,2,2": 6,
+        "1,1,2,2,3": 42,
+        "2,2,2,3": 12
+      },
+      "tree_supplied": false,
+      "topology_supplied": false,
+      "depths_supplied": false,
+      "frontier_rule_supplied": true
+    },
+    "B:G3L_NULL": {
+      "n": 1024,
+      "MAPW": 0,
+      "share": 0.0,
+      "seconds": 6.298921667039394,
+      "languages": {
+        "en": {
+          "n": 512,
+          "MAPW": 0,
+          "share": 0.0,
+          "books": {
+            "1400": 171,
+            "1342": 171,
+            "5186": 170
+          }
+        },
+        "fi": {
+          "n": 512,
+          "MAPW": 0,
+          "share": 0.0,
+          "books": {
+            "11940": 86,
+            "13691": 86,
+            "13920": 85,
+            "36190": 85,
+            "7000": 85,
+            "45046": 85
+          }
+        }
+      },
+      "first_failure": {
+        "M": 936,
+        "R": 55,
+        "J": 10,
+        "largest": 2,
+        "confinement": 4,
+        "unused": 17
+      },
+      "marginal_failures": {
+        "M": 936,
+        "R": 930,
+        "J": 912,
+        "confinement": 867,
+        "unused": 148,
+        "largest": 8
+      },
+      "class_histogram": {
+        "2": 34550,
+        "3": 28111,
+        "4": 7859,
+        "5": 27,
+        "6": 11,
+        "7": 1,
+        "10": 1
+      },
+      "source_proposals": 0,
+      "source_rejections": 0,
+      "source_price_bits": null,
+      "framing_retries": 1474,
+      "depth_repairs": 0,
+      "frontier_shapes": {
+        "1,2,3,3": 52,
+        "1,1,1,3,3": 105,
+        "1,1,1,1,1,4": 170,
+        "3,3,3": 38,
+        "1,2,2,4": 40,
+        "1,1,1,2,4": 142,
+        "1,1,1,1,1,1,3": 85,
+        "2,3,4": 57,
+        "1,1,1,1,2,3": 114,
+        "1,1,3,4": 114,
+        "1,1,1,1,1,1,1,2": 27,
+        "1,1,1,1,1,2,2": 20,
+        "1,1,1,2,2,2": 6,
+        "1,1,2,2,3": 42,
+        "2,2,2,3": 12
+      },
+      "tree_supplied": false,
+      "topology_supplied": false,
+      "depths_supplied": false,
+      "frontier_rule_supplied": true
+    }
+  },
+  "null_controls_pass": true,
+  "arm_B_report_only": true,
+  "late_card_tested": false
+}
