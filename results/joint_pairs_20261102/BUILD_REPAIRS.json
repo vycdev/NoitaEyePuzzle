@@ -1,0 +1,34 @@
+{
+  "before_scientific_comparison": true,
+  "bounded_round_limit": 3,
+  "environment_only_correction": {
+    "fault": "Read-only common867 import set TMPDIR to its absent historical generated/tmp; fault-injection compilation could not create a temporary file.",
+    "repair": "Restore task-local TMPDIR immediately after the import. No compiler or library is allowed to create historical task paths. All final control counts were repeated unchanged; this did not alter any scientific parameter."
+  },
+  "rounds": [
+    {
+      "fault": "A counters-only equality-hash insertion also touched an intermediate progress writer outside its hash scope; compiler rejected it.",
+      "repair": "Restrict that insertion to the final output writer; no model or solver rule changed.",
+      "round": 1
+    },
+    {
+      "fault": "First throwaway hit the external timeout during an internal propagation loop and returned no native node counters.",
+      "repair": "Check the same monotonic cap within propagation/path passes, preserving UNKNOWN. Discard engineering throwaways 920010101/102; rerun 920010201/202 before comparisons.",
+      "round": 2
+    },
+    {
+      "fault": "First J3 tiny enumeration control returned 2 keys versus literal 6: the cube wrapper stopped at the first satisfiable bank, which is correct for search but not for exhaustive catalogue mode.",
+      "first_comparison": {
+        "A": 2,
+        "N": 6,
+        "literal_count": 6,
+        "native_count": 2,
+        "not_credited": true,
+        "rung": "J3"
+      },
+      "repair": "In enumeration mode, continue every bank and retain UNKNOWN if any bank caps. Native propagation, scientific first-witness search and decision rules are unchanged. Discard old control seeds and rerun every comparison with fresh 9200212xx /9200214xx seeds.",
+      "round": 3
+    }
+  ],
+  "uncredited_discarded_outputs": "generated/native/throwaway_0_bank0 (interrupted) and generated/throwaway/"
+}
