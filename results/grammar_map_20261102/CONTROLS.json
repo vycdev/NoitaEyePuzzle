@@ -1,0 +1,54 @@
+{
+  "baseline_label": "GRAMMAR_CANNOT",
+  "canary": "Synthetic forbidden-input canary only; no actual Eye coordinate enters a generator",
+  "checks": {
+    "759_null_path": 8,
+    "explicit_known_map_source_to_final_report": 1,
+    "known_grammar_literal_map": 16,
+    "separate_grammar_expander": 8,
+    "source_key_codec_decoder_detector_recount": 32,
+    "structural_null_full_phrase_multiset": 16,
+    "structural_null_source_to_final_report": 8
+  },
+  "faults": [
+    {
+      "label": "FAILED_CONTROL",
+      "name": "Eye_position_dependency_canary",
+      "report_sha256": "3ec88b266303d6fd84dc6d8932743c71254af21de81fa630a0fae10251175fc6"
+    },
+    {
+      "label": "FAILED_CONTROL",
+      "name": "confinement_miscount",
+      "report_sha256": "fdde8256970bec57d05602500f002ce1a791e17c4a0556992a8983c11ec04e7b"
+    },
+    {
+      "label": "FAILED_CONTROL",
+      "name": "null_matched_wrong_law",
+      "report_sha256": "fdde8256970bec57d05602500f002ce1a791e17c4a0556992a8983c11ec04e7b"
+    },
+    {
+      "label": "FAILED_CONTROL",
+      "name": "confirmation_selection",
+      "report_sha256": "fdde8256970bec57d05602500f002ce1a791e17c4a0556992a8983c11ec04e7b"
+    },
+    {
+      "label": "FAILED_CONTROL",
+      "mutated": 69,
+      "name": "capped_raw_closure",
+      "report_sha256": "9a2db0956fcd82704589fdf092da58db6369d93a4612a883d58e3fd13a168c5d",
+      "true": 69
+    }
+  ],
+  "known_map_raw_closures": 69,
+  "labels": [
+    "FAILED_CONTROL",
+    "INCOMPLETE",
+    "UNPOWERED",
+    "GRAMMAR_JOINS",
+    "MAP_ONLY",
+    "GRAMMAR_CANNOT",
+    "GRAMMAR_MIXED"
+  ],
+  "packets": 65,
+  "status": "PASS"
+}
