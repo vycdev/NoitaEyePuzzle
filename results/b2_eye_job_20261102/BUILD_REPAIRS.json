@@ -1,0 +1,72 @@
+{
+  "first_pilot": {
+    "exact_characters": 1027,
+    "finished_chunks_reused": 2,
+    "nulls_certified": 4,
+    "nulls_rejected": 4,
+    "seed": 928100000
+  },
+  "fourth_pilot": {
+    "exact_characters": 1027,
+    "nulls_certified": 4,
+    "nulls_rejected": 4,
+    "reused": 2,
+    "seed": 928400000
+  },
+  "fresh_final_pilot_seed": 928500000,
+  "repairs": [
+    {
+      "issue": "Bare python was not on shell PATH",
+      "repair": "Use explicit /Users/vycdev/eyeloop/venv/bin/python; no plant existed",
+      "stage": "before pins"
+    },
+    {
+      "issue": "Strengthened crash-window recovery for unsealed chunks/outputs and prevented a second raw Eye read after cache-loss",
+      "repair": "Ignore only unsealed chunks as unfinished; rebuild unsealed output from finished chunks; durable raw-read intent fails closed",
+      "stage": "after successful pilot1"
+    },
+    {
+      "issue": "Initial clang invocation inherited the shell temporary-directory setting rather than explicitly pinning it inside the repository",
+      "limit": "Initial compiler intermediates may have used the system temporary directory; no persistent system setting was changed",
+      "repair": "All later build/test processes pin TMPDIR and caches under owned generated storage; rebuilt native libraries there",
+      "stage": "initial native build"
+    },
+    {
+      "issue": "Ensure a resumed job error cannot leave a stale successful RESULT",
+      "repair": "Write INCOMPLETE for any runtime error; preserve NULL_BUILD_BLOCKED and candidate alert",
+      "scientific_values_changed": false,
+      "stage": "after successful pilot2"
+    },
+    {
+      "issue": "Make null-source v3 diagnostics and single-acceptance hashes explicit, and name missing finished-case artifacts",
+      "repair": "No grader/search/acceptance rule changed; re-run collector and a fresh pilot against final code",
+      "stage": "collector hardening"
+    },
+    {
+      "issue": "Remove unnecessary wide-package hash reads from numerical workers",
+      "repair": "Coordinator alone authenticates/provisions dependencies; worker imports only frozen engine/T models and receives only ciphertext/chunk fixes",
+      "scientific_values_changed": false,
+      "stage": "worker separation audit"
+    }
+  ],
+  "scheduling_deviation": {
+    "description": "The second native build and synthetic source preparation briefly overlapped the independent collector; one search worker was never exceeded, but this did not strictly serialize all numerical preparation. Both intervals are fully charged. All subsequent numerical stages are serial.",
+    "seconds_upper_bound": 7.145
+  },
+  "scientific_control_failures": [],
+  "second_pilot": {
+    "exact_characters": 1027,
+    "nulls_certified": 4,
+    "nulls_rejected": 4,
+    "reused": 2,
+    "seed": 928200000
+  },
+  "third_pilot": {
+    "exact_characters": 1027,
+    "nulls_certified": 4,
+    "nulls_rejected": 4,
+    "reused": 2,
+    "seed": 928300000
+  },
+  "utc": "2026-11-02T18:57:30.848218+00:00"
+}

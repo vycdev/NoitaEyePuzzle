@@ -1,0 +1,98 @@
+{
+  "agreement": true,
+  "collector_sha256": "b15bae7dcef0a3b7fa6afd07ee22c9c628041e07cb0e9eb3bd71df0ff06ed9ad",
+  "completed_cases": [
+    "00_PLANT",
+    "01_NONE",
+    "02_PLANT"
+  ],
+  "gate_sha256": "73055a07ae39aa3f487bb73a426d106de742800a6c66f2880fb023815fc50bbd",
+  "grades": [
+    {
+      "accepted_count": 1,
+      "case": "00_PLANT",
+      "characters": 1027,
+      "complete": true,
+      "correct": 1027,
+      "differences": [],
+      "equivalence_certified": true,
+      "exact_plaintext": true,
+      "kind": "PLANT",
+      "output_sha256": "a0012b8e34d991d7cdaeebb6bcdbd1ec1ca0030f44ed4468be1e489da492ecc7",
+      "pass_record": true,
+      "reencrypt": true,
+      "seal_sha256": "317dfc68c6ed3c13dd1a9db884b4222b3a771092d388c0130c1d657e05c37182",
+      "seconds": 7191.184402145678,
+      "tested_words": 4189225194
+    },
+    {
+      "accepted_count": 0,
+      "case": "01_NONE",
+      "characters": 1027,
+      "complete": true,
+      "correct": 0,
+      "differences": [],
+      "equivalence_certified": false,
+      "exact_plaintext": false,
+      "kind": "NONE",
+      "output_sha256": "71d0722f48f67a332aad3c50cc1d101655bcbee197d0ac2679c1228680572435",
+      "pass_record": true,
+      "reencrypt": false,
+      "seal_sha256": "fec3c8032578e7bb735143c9d1c47fe5c7eaf132d7d7e1156cca8c4183a7b28f",
+      "seconds": 2871.434230960207,
+      "tested_words": 2069830035
+    },
+    {
+      "accepted_count": 1,
+      "case": "02_PLANT",
+      "characters": 1027,
+      "complete": true,
+      "correct": 1027,
+      "differences": [],
+      "equivalence_certified": true,
+      "exact_plaintext": true,
+      "kind": "PLANT",
+      "output_sha256": "9deb02211f92b8bb2e99df798ec791849b73abeb04a8e9c67f5eaaa987ec358a",
+      "pass_record": true,
+      "reencrypt": true,
+      "seal_sha256": "086bb3c707c7f27ae556e60d4847fccd5aa402b8952d3ae108d4a276ffeb7d17",
+      "seconds": 5254.041003067978,
+      "tested_words": 3628110096
+    }
+  ],
+  "job_root": "/Users/vycdev/code/NoitaEyePuzzle-longjob-small_key_gate",
+  "label": "INCOMPLETE",
+  "manifest_sha256": "dfa2d4c0ecfd6565dc453fd78f1ecdc6377bc82c28046ebfcb1edfe7af6efb23",
+  "null_readability": {
+    "01_NONE": {
+      "candidate_chunk_bests_recomputed": 0,
+      "note": "Source readability is diagnostic only, especially for the out-of-family I_ARC null; null rejection requires full B2 enumeration with no accepted candidates.",
+      "source_accepted": false,
+      "source_features": {
+        "ascending_pair_fraction": 0.48823529411764705,
+        "llr": {
+          "1.0": -2.1541788842394265,
+          "10.0": -1.3408594964083786,
+          "100.0": -0.6474552903212993
+        },
+        "oov_chars": 453,
+        "pair_count": 170,
+        "repeat_trigram_fraction": 0.0,
+        "score": -1534.8301300813007,
+        "unigram_cost": 1599.8862563271996
+      }
+    }
+  },
+  "nulls": 1,
+  "only": [
+    "00_PLANT",
+    "01_NONE",
+    "02_PLANT"
+  ],
+  "pending_cases": [],
+  "plant_passes": 2,
+  "plants": 2,
+  "result_sha256": null,
+  "scope": "Independent physical/v3/grade recount and exact chunk coverage; absence of discarded candidates relies on the pinned exhaustive engine, not a second full search.",
+  "utc": "2026-11-02T19:06:11.868575+00:00"
+}
