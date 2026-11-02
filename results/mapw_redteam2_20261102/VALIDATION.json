@@ -1,0 +1,192 @@
+{
+  "status": "PASS",
+  "stage1_pins_unchanged": {
+    "rebuild892.py": true,
+    "controls892.py": true,
+    "PROSE_READINGS_ADDENDUM.md": true,
+    "REPAIRS.md": true,
+    "CONTROLS.json": true
+  },
+  "rows_only_tables": {
+    "main:C1": {
+      "n": 2048,
+      "counts": {
+        "MAPW": 337,
+        "minus_conf": 337,
+        "minus_RJ": 1370,
+        "minus_both": 1370
+      },
+      "language_balance": {
+        "en": 1024,
+        "fi": 1024
+      },
+      "histogram_rebuilt": true,
+      "exact_forks_all_rows": true
+    },
+    "main:G3L": {
+      "n": 2048,
+      "counts": {
+        "MAPW": 354,
+        "minus_conf": 354,
+        "minus_RJ": 1409,
+        "minus_both": 1409
+      },
+      "language_balance": {
+        "en": 1024,
+        "fi": 1024
+      },
+      "histogram_rebuilt": true,
+      "exact_forks_all_rows": true
+    },
+    "main:C1_NULL": {
+      "n": 2048,
+      "counts": {
+        "MAPW": 0,
+        "minus_conf": 139,
+        "minus_RJ": 0,
+        "minus_both": 396
+      },
+      "language_balance": {
+        "en": 1024,
+        "fi": 1024
+      },
+      "histogram_rebuilt": true,
+      "exact_forks_all_rows": true
+    },
+    "main:G3L_NULL": {
+      "n": 2048,
+      "counts": {
+        "MAPW": 0,
+        "minus_conf": 106,
+        "minus_RJ": 0,
+        "minus_both": 357
+      },
+      "language_balance": {
+        "en": 1024,
+        "fi": 1024
+      },
+      "histogram_rebuilt": true,
+      "exact_forks_all_rows": true
+    },
+    "main:PROSE": {
+      "n": 2048,
+      "counts": {
+        "MAPW": 0,
+        "minus_conf": 0,
+        "minus_RJ": 0,
+        "minus_both": 0
+      },
+      "language_balance": {
+        "en": 1024,
+        "fi": 1024
+      },
+      "histogram_rebuilt": true,
+      "exact_forks_all_rows": true
+    },
+    "main:UNTOUCHED": {
+      "n": 2048,
+      "counts": {
+        "MAPW": 0,
+        "minus_conf": 0,
+        "minus_RJ": 0,
+        "minus_both": 7
+      },
+      "language_balance": {
+        "en": 1024,
+        "fi": 1024
+      },
+      "histogram_rebuilt": true,
+      "exact_forks_all_rows": true
+    },
+    "reference_main:C1": {
+      "n": 2048,
+      "counts": {
+        "MAPW": 367,
+        "minus_conf": 367,
+        "minus_RJ": 852,
+        "minus_both": 852
+      },
+      "language_balance": {
+        "en": 1024,
+        "fi": 1024
+      },
+      "histogram_rebuilt": true,
+      "exact_forks_all_rows": true
+    },
+    "reference_main:G3L": {
+      "n": 2048,
+      "counts": {
+        "MAPW": 377,
+        "minus_conf": 377,
+        "minus_RJ": 824,
+        "minus_both": 824
+      },
+      "language_balance": {
+        "en": 1024,
+        "fi": 1024
+      },
+      "histogram_rebuilt": true,
+      "exact_forks_all_rows": true
+    }
+  },
+  "recounted_passing_rows": 1435,
+  "syntax_files": [
+    "finalize892.py",
+    "ref_law892.py",
+    "study892.py",
+    "ref_common892.py",
+    "rebuild892.py",
+    "reference892.py",
+    "clock892.py",
+    "ref_counter892.py",
+    "controls892.py",
+    "reconcile892.py",
+    "extra892.py"
+  ],
+  "same_model_family_not_blind": true,
+  "workers_max": 2,
+  "numerical_threads_per_worker": 1,
+  "note": "Two single-thread Python jobs overlapped briefly during receipt verification; no helpers remain after their completed sessions. Main/control programs run serially.",
+  "saved_seed_summary": {
+    "PROSE": {
+      "n": 128,
+      "saved_source_byte_matches": 128,
+      "null_repeat_byte_matches": 0,
+      "saved_windows_replayed": 128,
+      "counter_MAPW_disagreements": 0,
+      "counter_geometry_disagreements": 0
+    },
+    "C1_2_5_0": {
+      "n": 128,
+      "saved_source_byte_matches": 128,
+      "null_repeat_byte_matches": 0,
+      "saved_windows_replayed": 128,
+      "counter_MAPW_disagreements": 0,
+      "counter_geometry_disagreements": 0
+    },
+    "C1_2_5_0_NULL": {
+      "n": 128,
+      "saved_source_byte_matches": 0,
+      "null_repeat_byte_matches": 128,
+      "saved_windows_replayed": 128,
+      "counter_MAPW_disagreements": 0,
+      "counter_geometry_disagreements": 11
+    },
+    "G3L_2_5_1": {
+      "n": 128,
+      "saved_source_byte_matches": 128,
+      "null_repeat_byte_matches": 0,
+      "saved_windows_replayed": 128,
+      "counter_MAPW_disagreements": 0,
+      "counter_geometry_disagreements": 0
+    },
+    "G3L_2_5_1_NULL": {
+      "n": 128,
+      "saved_source_byte_matches": 0,
+      "null_repeat_byte_matches": 128,
+      "saved_windows_replayed": 128,
+      "counter_MAPW_disagreements": 0,
+      "counter_geometry_disagreements": 25
+    }
+  }
+}

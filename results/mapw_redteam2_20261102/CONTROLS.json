@@ -1,0 +1,1210 @@
+{
+  "baseline_controls": [
+    {
+      "name": "M12_base",
+      "expected": {
+        "M": 12,
+        "R": 336,
+        "J": 112,
+        "largest": 3,
+        "unused": 6,
+        "confined": true
+      },
+      "expected_MAPW": true,
+      "actual": {
+        "M": 12,
+        "R": 336,
+        "J": 112,
+        "largest": 3,
+        "hist": {
+          "3": 112
+        },
+        "confined": true,
+        "unused": 6
+      },
+      "MAPW": true,
+      "pass": true,
+      "final_label": "CONTROL_PASS"
+    },
+    {
+      "name": "R327",
+      "expected": {
+        "M": 12,
+        "R": 327,
+        "J": 109
+      },
+      "expected_MAPW": true,
+      "actual": {
+        "M": 12,
+        "R": 327,
+        "J": 109,
+        "largest": 3,
+        "hist": {
+          "3": 109
+        },
+        "confined": true,
+        "unused": 6
+      },
+      "MAPW": true,
+      "pass": true,
+      "final_label": "CONTROL_PASS"
+    },
+    {
+      "name": "R399",
+      "expected": {
+        "M": 18,
+        "R": 399,
+        "J": 113,
+        "unused": 2
+      },
+      "expected_MAPW": true,
+      "actual": {
+        "M": 18,
+        "R": 399,
+        "J": 113,
+        "largest": 4,
+        "hist": {
+          "3": 53,
+          "4": 60
+        },
+        "confined": true,
+        "unused": 2
+      },
+      "MAPW": true,
+      "pass": true,
+      "final_label": "CONTROL_PASS"
+    },
+    {
+      "name": "J100",
+      "expected": {
+        "M": 18,
+        "R": 350,
+        "J": 100,
+        "unused": 2
+      },
+      "expected_MAPW": true,
+      "actual": {
+        "M": 18,
+        "R": 350,
+        "J": 100,
+        "largest": 4,
+        "hist": {
+          "3": 50,
+          "4": 50
+        },
+        "confined": true,
+        "unused": 2
+      },
+      "MAPW": true,
+      "pass": true,
+      "final_label": "CONTROL_PASS"
+    },
+    {
+      "name": "J122",
+      "expected": {
+        "M": 12,
+        "R": 366,
+        "J": 122
+      },
+      "expected_MAPW": true,
+      "actual": {
+        "M": 12,
+        "R": 366,
+        "J": 122,
+        "largest": 3,
+        "hist": {
+          "3": 122
+        },
+        "confined": true,
+        "unused": 6
+      },
+      "MAPW": true,
+      "pass": true,
+      "final_label": "CONTROL_PASS"
+    },
+    {
+      "name": "largest5",
+      "expected": {
+        "M": 17,
+        "R": 354,
+        "J": 102,
+        "largest": 5
+      },
+      "expected_MAPW": true,
+      "actual": {
+        "M": 17,
+        "R": 354,
+        "J": 102,
+        "largest": 5,
+        "hist": {
+          "3": 78,
+          "5": 24
+        },
+        "confined": true,
+        "unused": 6
+      },
+      "MAPW": true,
+      "pass": true,
+      "final_label": "CONTROL_PASS"
+    },
+    {
+      "name": "below_M",
+      "expected": {
+        "M": 9,
+        "R": 252,
+        "J": 84
+      },
+      "expected_MAPW": false,
+      "actual": {
+        "M": 9,
+        "R": 252,
+        "J": 84,
+        "largest": 3,
+        "hist": {
+          "3": 84
+        },
+        "confined": true,
+        "unused": 6
+      },
+      "MAPW": false,
+      "pass": true,
+      "final_label": "CONTROL_PASS"
+    },
+    {
+      "name": "above_R",
+      "expected": {
+        "R": 402,
+        "J": 114
+      },
+      "expected_MAPW": false,
+      "actual": {
+        "M": 18,
+        "R": 402,
+        "J": 114,
+        "largest": 4,
+        "hist": {
+          "3": 54,
+          "4": 60
+        },
+        "confined": true,
+        "unused": 2
+      },
+      "MAPW": false,
+      "pass": true,
+      "final_label": "CONTROL_PASS"
+    },
+    {
+      "name": "below_J",
+      "expected": {
+        "R": 344,
+        "J": 98
+      },
+      "expected_MAPW": false,
+      "actual": {
+        "M": 18,
+        "R": 344,
+        "J": 98,
+        "largest": 4,
+        "hist": {
+          "3": 48,
+          "4": 50
+        },
+        "confined": true,
+        "unused": 2
+      },
+      "MAPW": false,
+      "pass": true,
+      "final_label": "CONTROL_PASS"
+    },
+    {
+      "name": "above_J",
+      "expected": {
+        "R": 372,
+        "J": 124
+      },
+      "expected_MAPW": false,
+      "actual": {
+        "M": 12,
+        "R": 372,
+        "J": 124,
+        "largest": 3,
+        "hist": {
+          "3": 124
+        },
+        "confined": true,
+        "unused": 6
+      },
+      "MAPW": false,
+      "pass": true,
+      "final_label": "CONTROL_PASS"
+    },
+    {
+      "name": "cross_frontier",
+      "expected": {
+        "M": 12,
+        "R": 336,
+        "J": 112,
+        "confined": false
+      },
+      "expected_MAPW": false,
+      "actual": {
+        "M": 12,
+        "R": 336,
+        "J": 112,
+        "largest": 3,
+        "hist": {
+          "3": 112
+        },
+        "confined": false,
+        "unused": 6
+      },
+      "MAPW": false,
+      "pass": true,
+      "final_label": "CONTROL_PASS"
+    },
+    {
+      "name": "threshold24",
+      "expected": {
+        "M": 1,
+        "R": 48,
+        "J": 24
+      },
+      "expected_MAPW": false,
+      "actual": {
+        "M": 1,
+        "R": 48,
+        "J": 24,
+        "largest": 2,
+        "hist": {
+          "2": 24
+        },
+        "confined": true,
+        "unused": 7
+      },
+      "MAPW": false,
+      "pass": true,
+      "final_label": "CONTROL_PASS"
+    },
+    {
+      "name": "threshold23",
+      "expected": {
+        "M": 0,
+        "R": 0,
+        "J": 0
+      },
+      "expected_MAPW": false,
+      "actual": {
+        "M": 0,
+        "R": 0,
+        "J": 0,
+        "largest": 0,
+        "hist": {},
+        "confined": true,
+        "unused": 9
+      },
+      "MAPW": false,
+      "pass": true,
+      "final_label": "CONTROL_PASS"
+    },
+    {
+      "name": "largest6",
+      "expected": {
+        "largest": 6
+      },
+      "expected_MAPW": false,
+      "actual": {
+        "M": 21,
+        "R": 378,
+        "J": 102,
+        "largest": 6,
+        "hist": {
+          "3": 78,
+          "6": 24
+        },
+        "confined": true,
+        "unused": 6
+      },
+      "MAPW": false,
+      "pass": true,
+      "final_label": "CONTROL_PASS"
+    }
+  ],
+  "fork_controls": [
+    {
+      "law": "C1",
+      "index": 0,
+      "all36_forks": true,
+      "null_all36_forks": true,
+      "pass": true,
+      "final_label": "CONTROL_PASS"
+    },
+    {
+      "law": "C1",
+      "index": 1,
+      "all36_forks": true,
+      "null_all36_forks": true,
+      "pass": true,
+      "final_label": "CONTROL_PASS"
+    },
+    {
+      "law": "C1",
+      "index": 2,
+      "all36_forks": true,
+      "null_all36_forks": true,
+      "pass": true,
+      "final_label": "CONTROL_PASS"
+    },
+    {
+      "law": "C1",
+      "index": 3,
+      "all36_forks": true,
+      "null_all36_forks": true,
+      "pass": true,
+      "final_label": "CONTROL_PASS"
+    },
+    {
+      "law": "C1",
+      "index": 4,
+      "all36_forks": true,
+      "null_all36_forks": true,
+      "pass": true,
+      "final_label": "CONTROL_PASS"
+    },
+    {
+      "law": "C1",
+      "index": 5,
+      "all36_forks": true,
+      "null_all36_forks": true,
+      "pass": true,
+      "final_label": "CONTROL_PASS"
+    },
+    {
+      "law": "C1",
+      "index": 6,
+      "all36_forks": true,
+      "null_all36_forks": true,
+      "pass": true,
+      "final_label": "CONTROL_PASS"
+    },
+    {
+      "law": "C1",
+      "index": 7,
+      "all36_forks": true,
+      "null_all36_forks": true,
+      "pass": true,
+      "final_label": "CONTROL_PASS"
+    },
+    {
+      "law": "C1",
+      "index": 8,
+      "all36_forks": true,
+      "null_all36_forks": true,
+      "pass": true,
+      "final_label": "CONTROL_PASS"
+    },
+    {
+      "law": "C1",
+      "index": 9,
+      "all36_forks": true,
+      "null_all36_forks": true,
+      "pass": true,
+      "final_label": "CONTROL_PASS"
+    },
+    {
+      "law": "C1",
+      "index": 10,
+      "all36_forks": true,
+      "null_all36_forks": true,
+      "pass": true,
+      "final_label": "CONTROL_PASS"
+    },
+    {
+      "law": "C1",
+      "index": 11,
+      "all36_forks": true,
+      "null_all36_forks": true,
+      "pass": true,
+      "final_label": "CONTROL_PASS"
+    },
+    {
+      "law": "C1",
+      "index": 12,
+      "all36_forks": true,
+      "null_all36_forks": true,
+      "pass": true,
+      "final_label": "CONTROL_PASS"
+    },
+    {
+      "law": "C1",
+      "index": 13,
+      "all36_forks": true,
+      "null_all36_forks": true,
+      "pass": true,
+      "final_label": "CONTROL_PASS"
+    },
+    {
+      "law": "C1",
+      "index": 14,
+      "all36_forks": true,
+      "null_all36_forks": true,
+      "pass": true,
+      "final_label": "CONTROL_PASS"
+    },
+    {
+      "law": "C1",
+      "index": 15,
+      "all36_forks": true,
+      "null_all36_forks": true,
+      "pass": true,
+      "final_label": "CONTROL_PASS"
+    },
+    {
+      "law": "C1",
+      "index": 16,
+      "all36_forks": true,
+      "null_all36_forks": true,
+      "pass": true,
+      "final_label": "CONTROL_PASS"
+    },
+    {
+      "law": "C1",
+      "index": 17,
+      "all36_forks": true,
+      "null_all36_forks": true,
+      "pass": true,
+      "final_label": "CONTROL_PASS"
+    },
+    {
+      "law": "C1",
+      "index": 18,
+      "all36_forks": true,
+      "null_all36_forks": true,
+      "pass": true,
+      "final_label": "CONTROL_PASS"
+    },
+    {
+      "law": "C1",
+      "index": 19,
+      "all36_forks": true,
+      "null_all36_forks": true,
+      "pass": true,
+      "final_label": "CONTROL_PASS"
+    },
+    {
+      "law": "C1",
+      "index": 20,
+      "all36_forks": true,
+      "null_all36_forks": true,
+      "pass": true,
+      "final_label": "CONTROL_PASS"
+    },
+    {
+      "law": "C1",
+      "index": 21,
+      "all36_forks": true,
+      "null_all36_forks": true,
+      "pass": true,
+      "final_label": "CONTROL_PASS"
+    },
+    {
+      "law": "C1",
+      "index": 22,
+      "all36_forks": true,
+      "null_all36_forks": true,
+      "pass": true,
+      "final_label": "CONTROL_PASS"
+    },
+    {
+      "law": "C1",
+      "index": 23,
+      "all36_forks": true,
+      "null_all36_forks": true,
+      "pass": true,
+      "final_label": "CONTROL_PASS"
+    },
+    {
+      "law": "C1",
+      "index": 24,
+      "all36_forks": true,
+      "null_all36_forks": true,
+      "pass": true,
+      "final_label": "CONTROL_PASS"
+    },
+    {
+      "law": "C1",
+      "index": 25,
+      "all36_forks": true,
+      "null_all36_forks": true,
+      "pass": true,
+      "final_label": "CONTROL_PASS"
+    },
+    {
+      "law": "C1",
+      "index": 26,
+      "all36_forks": true,
+      "null_all36_forks": true,
+      "pass": true,
+      "final_label": "CONTROL_PASS"
+    },
+    {
+      "law": "C1",
+      "index": 27,
+      "all36_forks": true,
+      "null_all36_forks": true,
+      "pass": true,
+      "final_label": "CONTROL_PASS"
+    },
+    {
+      "law": "C1",
+      "index": 28,
+      "all36_forks": true,
+      "null_all36_forks": true,
+      "pass": true,
+      "final_label": "CONTROL_PASS"
+    },
+    {
+      "law": "C1",
+      "index": 29,
+      "all36_forks": true,
+      "null_all36_forks": true,
+      "pass": true,
+      "final_label": "CONTROL_PASS"
+    },
+    {
+      "law": "C1",
+      "index": 30,
+      "all36_forks": true,
+      "null_all36_forks": true,
+      "pass": true,
+      "final_label": "CONTROL_PASS"
+    },
+    {
+      "law": "C1",
+      "index": 31,
+      "all36_forks": true,
+      "null_all36_forks": true,
+      "pass": true,
+      "final_label": "CONTROL_PASS"
+    },
+    {
+      "law": "G3L",
+      "index": 0,
+      "all36_forks": true,
+      "null_all36_forks": true,
+      "pass": true,
+      "final_label": "CONTROL_PASS"
+    },
+    {
+      "law": "G3L",
+      "index": 1,
+      "all36_forks": true,
+      "null_all36_forks": true,
+      "pass": true,
+      "final_label": "CONTROL_PASS"
+    },
+    {
+      "law": "G3L",
+      "index": 2,
+      "all36_forks": true,
+      "null_all36_forks": true,
+      "pass": true,
+      "final_label": "CONTROL_PASS"
+    },
+    {
+      "law": "G3L",
+      "index": 3,
+      "all36_forks": true,
+      "null_all36_forks": true,
+      "pass": true,
+      "final_label": "CONTROL_PASS"
+    },
+    {
+      "law": "G3L",
+      "index": 4,
+      "all36_forks": true,
+      "null_all36_forks": true,
+      "pass": true,
+      "final_label": "CONTROL_PASS"
+    },
+    {
+      "law": "G3L",
+      "index": 5,
+      "all36_forks": true,
+      "null_all36_forks": true,
+      "pass": true,
+      "final_label": "CONTROL_PASS"
+    },
+    {
+      "law": "G3L",
+      "index": 6,
+      "all36_forks": true,
+      "null_all36_forks": true,
+      "pass": true,
+      "final_label": "CONTROL_PASS"
+    },
+    {
+      "law": "G3L",
+      "index": 7,
+      "all36_forks": true,
+      "null_all36_forks": true,
+      "pass": true,
+      "final_label": "CONTROL_PASS"
+    },
+    {
+      "law": "G3L",
+      "index": 8,
+      "all36_forks": true,
+      "null_all36_forks": true,
+      "pass": true,
+      "final_label": "CONTROL_PASS"
+    },
+    {
+      "law": "G3L",
+      "index": 9,
+      "all36_forks": true,
+      "null_all36_forks": true,
+      "pass": true,
+      "final_label": "CONTROL_PASS"
+    },
+    {
+      "law": "G3L",
+      "index": 10,
+      "all36_forks": true,
+      "null_all36_forks": true,
+      "pass": true,
+      "final_label": "CONTROL_PASS"
+    },
+    {
+      "law": "G3L",
+      "index": 11,
+      "all36_forks": true,
+      "null_all36_forks": true,
+      "pass": true,
+      "final_label": "CONTROL_PASS"
+    },
+    {
+      "law": "G3L",
+      "index": 12,
+      "all36_forks": true,
+      "null_all36_forks": true,
+      "pass": true,
+      "final_label": "CONTROL_PASS"
+    },
+    {
+      "law": "G3L",
+      "index": 13,
+      "all36_forks": true,
+      "null_all36_forks": true,
+      "pass": true,
+      "final_label": "CONTROL_PASS"
+    },
+    {
+      "law": "G3L",
+      "index": 14,
+      "all36_forks": true,
+      "null_all36_forks": true,
+      "pass": true,
+      "final_label": "CONTROL_PASS"
+    },
+    {
+      "law": "G3L",
+      "index": 15,
+      "all36_forks": true,
+      "null_all36_forks": true,
+      "pass": true,
+      "final_label": "CONTROL_PASS"
+    },
+    {
+      "law": "G3L",
+      "index": 16,
+      "all36_forks": true,
+      "null_all36_forks": true,
+      "pass": true,
+      "final_label": "CONTROL_PASS"
+    },
+    {
+      "law": "G3L",
+      "index": 17,
+      "all36_forks": true,
+      "null_all36_forks": true,
+      "pass": true,
+      "final_label": "CONTROL_PASS"
+    },
+    {
+      "law": "G3L",
+      "index": 18,
+      "all36_forks": true,
+      "null_all36_forks": true,
+      "pass": true,
+      "final_label": "CONTROL_PASS"
+    },
+    {
+      "law": "G3L",
+      "index": 19,
+      "all36_forks": true,
+      "null_all36_forks": true,
+      "pass": true,
+      "final_label": "CONTROL_PASS"
+    },
+    {
+      "law": "G3L",
+      "index": 20,
+      "all36_forks": true,
+      "null_all36_forks": true,
+      "pass": true,
+      "final_label": "CONTROL_PASS"
+    },
+    {
+      "law": "G3L",
+      "index": 21,
+      "all36_forks": true,
+      "null_all36_forks": true,
+      "pass": true,
+      "final_label": "CONTROL_PASS"
+    },
+    {
+      "law": "G3L",
+      "index": 22,
+      "all36_forks": true,
+      "null_all36_forks": true,
+      "pass": true,
+      "final_label": "CONTROL_PASS"
+    },
+    {
+      "law": "G3L",
+      "index": 23,
+      "all36_forks": true,
+      "null_all36_forks": true,
+      "pass": true,
+      "final_label": "CONTROL_PASS"
+    },
+    {
+      "law": "G3L",
+      "index": 24,
+      "all36_forks": true,
+      "null_all36_forks": true,
+      "pass": true,
+      "final_label": "CONTROL_PASS"
+    },
+    {
+      "law": "G3L",
+      "index": 25,
+      "all36_forks": true,
+      "null_all36_forks": true,
+      "pass": true,
+      "final_label": "CONTROL_PASS"
+    },
+    {
+      "law": "G3L",
+      "index": 26,
+      "all36_forks": true,
+      "null_all36_forks": true,
+      "pass": true,
+      "final_label": "CONTROL_PASS"
+    },
+    {
+      "law": "G3L",
+      "index": 27,
+      "all36_forks": true,
+      "null_all36_forks": true,
+      "pass": true,
+      "final_label": "CONTROL_PASS"
+    },
+    {
+      "law": "G3L",
+      "index": 28,
+      "all36_forks": true,
+      "null_all36_forks": true,
+      "pass": true,
+      "final_label": "CONTROL_PASS"
+    },
+    {
+      "law": "G3L",
+      "index": 29,
+      "all36_forks": true,
+      "null_all36_forks": true,
+      "pass": true,
+      "final_label": "CONTROL_PASS"
+    },
+    {
+      "law": "G3L",
+      "index": 30,
+      "all36_forks": true,
+      "null_all36_forks": true,
+      "pass": true,
+      "final_label": "CONTROL_PASS"
+    },
+    {
+      "law": "G3L",
+      "index": 31,
+      "all36_forks": true,
+      "null_all36_forks": true,
+      "pass": true,
+      "final_label": "CONTROL_PASS"
+    },
+    {
+      "law": "PROSE",
+      "index": 0,
+      "all36_forks": true,
+      "null_all36_forks": true,
+      "pass": true,
+      "final_label": "CONTROL_PASS"
+    },
+    {
+      "law": "PROSE",
+      "index": 1,
+      "all36_forks": true,
+      "null_all36_forks": true,
+      "pass": true,
+      "final_label": "CONTROL_PASS"
+    },
+    {
+      "law": "PROSE",
+      "index": 2,
+      "all36_forks": true,
+      "null_all36_forks": true,
+      "pass": true,
+      "final_label": "CONTROL_PASS"
+    },
+    {
+      "law": "PROSE",
+      "index": 3,
+      "all36_forks": true,
+      "null_all36_forks": true,
+      "pass": true,
+      "final_label": "CONTROL_PASS"
+    },
+    {
+      "law": "PROSE",
+      "index": 4,
+      "all36_forks": true,
+      "null_all36_forks": true,
+      "pass": true,
+      "final_label": "CONTROL_PASS"
+    },
+    {
+      "law": "PROSE",
+      "index": 5,
+      "all36_forks": true,
+      "null_all36_forks": true,
+      "pass": true,
+      "final_label": "CONTROL_PASS"
+    },
+    {
+      "law": "PROSE",
+      "index": 6,
+      "all36_forks": true,
+      "null_all36_forks": true,
+      "pass": true,
+      "final_label": "CONTROL_PASS"
+    },
+    {
+      "law": "PROSE",
+      "index": 7,
+      "all36_forks": true,
+      "null_all36_forks": true,
+      "pass": true,
+      "final_label": "CONTROL_PASS"
+    },
+    {
+      "law": "PROSE",
+      "index": 8,
+      "all36_forks": true,
+      "null_all36_forks": true,
+      "pass": true,
+      "final_label": "CONTROL_PASS"
+    },
+    {
+      "law": "PROSE",
+      "index": 9,
+      "all36_forks": true,
+      "null_all36_forks": true,
+      "pass": true,
+      "final_label": "CONTROL_PASS"
+    },
+    {
+      "law": "PROSE",
+      "index": 10,
+      "all36_forks": true,
+      "null_all36_forks": true,
+      "pass": true,
+      "final_label": "CONTROL_PASS"
+    },
+    {
+      "law": "PROSE",
+      "index": 11,
+      "all36_forks": true,
+      "null_all36_forks": true,
+      "pass": true,
+      "final_label": "CONTROL_PASS"
+    },
+    {
+      "law": "PROSE",
+      "index": 12,
+      "all36_forks": true,
+      "null_all36_forks": true,
+      "pass": true,
+      "final_label": "CONTROL_PASS"
+    },
+    {
+      "law": "PROSE",
+      "index": 13,
+      "all36_forks": true,
+      "null_all36_forks": true,
+      "pass": true,
+      "final_label": "CONTROL_PASS"
+    },
+    {
+      "law": "PROSE",
+      "index": 14,
+      "all36_forks": true,
+      "null_all36_forks": true,
+      "pass": true,
+      "final_label": "CONTROL_PASS"
+    },
+    {
+      "law": "PROSE",
+      "index": 15,
+      "all36_forks": true,
+      "null_all36_forks": true,
+      "pass": true,
+      "final_label": "CONTROL_PASS"
+    },
+    {
+      "law": "PROSE",
+      "index": 16,
+      "all36_forks": true,
+      "null_all36_forks": true,
+      "pass": true,
+      "final_label": "CONTROL_PASS"
+    },
+    {
+      "law": "PROSE",
+      "index": 17,
+      "all36_forks": true,
+      "null_all36_forks": true,
+      "pass": true,
+      "final_label": "CONTROL_PASS"
+    },
+    {
+      "law": "PROSE",
+      "index": 18,
+      "all36_forks": true,
+      "null_all36_forks": true,
+      "pass": true,
+      "final_label": "CONTROL_PASS"
+    },
+    {
+      "law": "PROSE",
+      "index": 19,
+      "all36_forks": true,
+      "null_all36_forks": true,
+      "pass": true,
+      "final_label": "CONTROL_PASS"
+    },
+    {
+      "law": "PROSE",
+      "index": 20,
+      "all36_forks": true,
+      "null_all36_forks": true,
+      "pass": true,
+      "final_label": "CONTROL_PASS"
+    },
+    {
+      "law": "PROSE",
+      "index": 21,
+      "all36_forks": true,
+      "null_all36_forks": true,
+      "pass": true,
+      "final_label": "CONTROL_PASS"
+    },
+    {
+      "law": "PROSE",
+      "index": 22,
+      "all36_forks": true,
+      "null_all36_forks": true,
+      "pass": true,
+      "final_label": "CONTROL_PASS"
+    },
+    {
+      "law": "PROSE",
+      "index": 23,
+      "all36_forks": true,
+      "null_all36_forks": true,
+      "pass": true,
+      "final_label": "CONTROL_PASS"
+    },
+    {
+      "law": "PROSE",
+      "index": 24,
+      "all36_forks": true,
+      "null_all36_forks": true,
+      "pass": true,
+      "final_label": "CONTROL_PASS"
+    },
+    {
+      "law": "PROSE",
+      "index": 25,
+      "all36_forks": true,
+      "null_all36_forks": true,
+      "pass": true,
+      "final_label": "CONTROL_PASS"
+    },
+    {
+      "law": "PROSE",
+      "index": 26,
+      "all36_forks": true,
+      "null_all36_forks": true,
+      "pass": true,
+      "final_label": "CONTROL_PASS"
+    },
+    {
+      "law": "PROSE",
+      "index": 27,
+      "all36_forks": true,
+      "null_all36_forks": true,
+      "pass": true,
+      "final_label": "CONTROL_PASS"
+    },
+    {
+      "law": "PROSE",
+      "index": 28,
+      "all36_forks": true,
+      "null_all36_forks": true,
+      "pass": true,
+      "final_label": "CONTROL_PASS"
+    },
+    {
+      "law": "PROSE",
+      "index": 29,
+      "all36_forks": true,
+      "null_all36_forks": true,
+      "pass": true,
+      "final_label": "CONTROL_PASS"
+    },
+    {
+      "law": "PROSE",
+      "index": 30,
+      "all36_forks": true,
+      "null_all36_forks": true,
+      "pass": true,
+      "final_label": "CONTROL_PASS"
+    },
+    {
+      "law": "PROSE",
+      "index": 31,
+      "all36_forks": true,
+      "null_all36_forks": true,
+      "pass": true,
+      "final_label": "CONTROL_PASS"
+    }
+  ],
+  "per_source": {
+    "C1": {
+      "accepted": 32,
+      "source_proposals": 54,
+      "source_rejections": 22,
+      "framing_retries": 43,
+      "null_framing_retries": 51,
+      "null_packing_rejections": 0
+    },
+    "G3L": {
+      "accepted": 32,
+      "source_proposals": 46,
+      "source_rejections": 14,
+      "framing_retries": 37,
+      "null_framing_retries": 30,
+      "null_packing_rejections": 0
+    },
+    "PROSE": {
+      "accepted": 32,
+      "source_proposals": 32,
+      "source_rejections": 0,
+      "framing_retries": 31,
+      "null_framing_retries": 0,
+      "null_packing_rejections": 0
+    }
+  },
+  "fork_nodes": [
+    [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    [
+      0,
+      1,
+      2
+    ],
+    [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    [
+      4,
+      6,
+      7,
+      8
+    ],
+    [
+      6,
+      7,
+      8
+    ]
+  ],
+  "rounds_used": 1,
+  "faults": [
+    {
+      "name": "off_by_one_window",
+      "invariant_survived_fault": false,
+      "final_label": "FAILED_CONTROL"
+    },
+    {
+      "name": "unmerged_windows",
+      "invariant_survived_fault": false,
+      "final_label": "FAILED_CONTROL"
+    },
+    {
+      "name": "confinement_ignored",
+      "invariant_survived_fault": false,
+      "final_label": "FAILED_CONTROL"
+    },
+    {
+      "name": "wrong_R_band",
+      "invariant_survived_fault": false,
+      "final_label": "FAILED_CONTROL"
+    },
+    {
+      "name": "null_keeps_alignment",
+      "invariant_survived_fault": false,
+      "final_label": "FAILED_CONTROL"
+    }
+  ],
+  "pass": true,
+  "final_label": "CONTROL_PASS",
+  "public_generator_path": {
+    "prefix_exact": true,
+    "lengths": [
+      98,
+      102,
+      117,
+      101,
+      136,
+      123,
+      118,
+      119,
+      113
+    ],
+    "null_atoms_preserved": true
+  }
+}
