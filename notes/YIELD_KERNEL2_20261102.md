@@ -100,4 +100,6 @@ REPAIRS.md records the absent-shell-alias launch fix and one syntax preflight re
 
 The remaining limitations are conditional-history support and higher-order shared-body/shared-key state dependence, including literal repeated-letter/word histories absent from uniform-letter probes. Adding history counts improved one aspect of fresh T7 but did not establish a calibrated forecast. All results are synthetic, descriptive capability evidence.
 
+Remote closeout: the first push found concurrent lane commits. A clean rebase brought in step894 and step896 pending ledger summaries; both were folded into IDEAS and their pending files deleted. This happened after all scientific stages stopped; neither incoming lane’s result directory nor its plans were read.
+
 NEXT: Test a joint nine-body kernel with scattered short-match histories and explicit mismatch-gap aging.
