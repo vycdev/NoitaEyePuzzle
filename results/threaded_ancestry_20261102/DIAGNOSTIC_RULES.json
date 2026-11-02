@@ -1,0 +1,34 @@
+{
+  "frozen_before_draw": true,
+  "label": "FAILED_CONTROL",
+  "law_settings_unchanged": true,
+  "pilot": {
+    "REAL": 128,
+    "UNALIGN_v2_report_only": 128,
+    "laws": [
+      "TA_C1_SCATTER_W32_q5",
+      "TA_C1_TEMPLATE_W32_q5",
+      "TA_G3L_SCATTER_W32_q5",
+      "TA_G3L_TEMPLATE_W32_q5"
+    ],
+    "machines": [
+      "I_ARC",
+      "K_N1"
+    ],
+    "n": 128,
+    "own_null": 128,
+    "seed_base": 886200000
+  },
+  "power_not_applicable": "No valid efficacy label is open while the mandatory map-preserving null is undefined; do not claim tautological power from a fixed failed-control flag.",
+  "reason": "Exact full-map UNALIGN is undefined on an accepted plant. Run remaining independent requested measurements without efficacy or joint-label credit.",
+  "reference": {
+    "K0P_per_law": 512,
+    "REAL": 1024,
+    "machines": [
+      "I_ARC",
+      "K_N1"
+    ],
+    "seed_base": 886300000
+  },
+  "selection_unchanged": true
+}

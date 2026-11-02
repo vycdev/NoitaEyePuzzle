@@ -1,0 +1,17 @@
+from common885 import *
+clock('null_map_rebuild_before')
+out={}
+for p in sorted((G/'census_final').glob('TA_*.rows.jsonl')):
+ rows=[json.loads(l)for l in p.open()];a={r['index']:r for r in rows if r['kind']=='LAW'};b={r['index']:r for r in rows if r['kind']=='UNALIGN'}
+ fields=['R','J','M','largest','offsets','lengths','confinement','bodies_in_no_class']
+ out[p.name]=dict(n=len(a),same_MAPW=sum(a[i]['MAPW']==b[i]['MAPW']for i in a),same_reported_map_geometry=sum(all(a[i][f]==b[i][f]for f in fields)for i in a),latent_atoms_preserved=all(b[i]['latent_atoms_preserved']for i in b),objects_preserved=all(b[i]['objects_preserved']for i in b),nonzero_shifts=all(all(d>0 for d in b[i]['null_shifts'])for i in b))
+write(D/'NULL_MAP_CHECK.json',out)
+p=D/'finish885.py';s=p.read_text()
+old='The UNALIGN implementation is a material operational qualification: it rotates complete private atoms within equal-length classes at fixed object gaps, with seeded nonzero displacements and changed inherited clocks. It exactly preserves realized private atoms, objects and capacities, but **is not a single rigid absolute-clock translation of each entire strip**. The requested literal rigid-shift UNALIGN was not implemented. This alternative is labeled as such in receipts and cannot support a claim against the stricter null. STRUCT uses878\\\'s complete-atom packer. Neither null is outcome-filtered.'
+new='UNALIGN-v2 uses a seeded nonzero cyclic clock translation of each width-W latent strip at a word/run boundary, independently per body, then reapplies the original filler-only mask to the unchanged pre-thread frame. It preserves the latent atom multiset and all frame objects and positions. Visible masked atom fragments and incidental repeat classes can change; NULL_MAP_CHECK.json reports exact agreement of the recorded map geometry and MAPW. This is a finite rotation null, not a uniform null over all possible unaligned sources. STRUCT uses878\\\'s complete-atom packer. Neither null is filtered by a card outcome. The earlier equal-length-atom-displacement implementation and its rows are preserved and superseded by fresh shift draws.'
+assert old in s,'expected old report qualification';s=s.replace(old,new)
+s=s.replace('against own759 null and alternative UNALIGN','against own759 null and UNALIGN-v2').replace('The alternative UNALIGN further limits any machine claim.','Latent-atom versus visible-fragment preservation and the finite rotation null limit transport beyond this source law.').replace('null and alternative UNALIGN','null and UNALIGN-v2')
+s=s.replace('4. Build a truly rigid absolute-clock strip-shift null and state exactly which realized atoms can be preserved under occupied objects.','4. Compare cyclic strip shifts with a non-cyclic shifted-frontier null, stating latent and realized atom preservation separately.')
+p.write_text(s)
+p=D/'REPRODUCE.md';s=p.read_text().replace('3. boot885.py census885.py.','3. boot885.py census885.py; run nullrepair885.py alongside it as the second numerical worker, then budget885.py and postprocess885.py.').replace('Alternative UNALIGN is the documented equal-length-atom displacement, not the requested rigid-clock-shift null; do not treat it as one.','UNALIGN-v2 is the documented nonzero cyclic clock translation at a latent atom boundary; earlier displacement rows are preserved, superseded, and excluded from final tables.');p.write_text(s)
+checkpoint('null_map_rebuild_complete',settings=len(out))

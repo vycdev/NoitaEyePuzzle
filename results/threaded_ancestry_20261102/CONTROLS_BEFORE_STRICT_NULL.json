@@ -1,0 +1,244 @@
+{
+  "branches": [
+    {
+      "parts": {},
+      "result": {
+        "error": null,
+        "label": "FAILED_CONTROL"
+      },
+      "state": {
+        "complete": true,
+        "fault": "fixture",
+        "powered": true,
+        "reachable": true,
+        "selected": [
+          "CONTROL"
+        ]
+      },
+      "want": "FAILED_CONTROL"
+    },
+    {
+      "parts": {},
+      "result": {
+        "error": null,
+        "label": "INCOMPLETE"
+      },
+      "state": {
+        "complete": false,
+        "powered": true,
+        "reachable": true,
+        "selected": [
+          "CONTROL"
+        ]
+      },
+      "want": "INCOMPLETE"
+    },
+    {
+      "parts": {},
+      "result": {
+        "error": null,
+        "label": "UNPOWERED"
+      },
+      "state": {
+        "complete": true,
+        "powered": false,
+        "reachable": true,
+        "selected": [
+          "CONTROL"
+        ]
+      },
+      "want": "UNPOWERED"
+    },
+    {
+      "parts": {},
+      "result": {
+        "error": null,
+        "label": "CANNOT_FIT"
+      },
+      "state": {
+        "complete": true,
+        "powered": true,
+        "reachable": true,
+        "selected": []
+      },
+      "want": "CANNOT_FIT"
+    },
+    {
+      "parts": {},
+      "result": {
+        "error": null,
+        "label": "CANNOT_REACH"
+      },
+      "state": {
+        "complete": true,
+        "powered": true,
+        "reachable": false,
+        "selected": [
+          "CONTROL"
+        ]
+      },
+      "want": "CANNOT_REACH"
+    },
+    {
+      "parts": {
+        "CONTROL__I_ARC": {
+          "joint": true,
+          "machine": true,
+          "map": true
+        }
+      },
+      "result": {
+        "error": null,
+        "label": "THREAD_JOINS"
+      },
+      "state": {
+        "complete": true,
+        "powered": true,
+        "reachable": true,
+        "selected": [
+          "CONTROL"
+        ]
+      },
+      "want": "THREAD_JOINS"
+    },
+    {
+      "parts": {
+        "CONTROL__I_ARC": {
+          "joint": false,
+          "machine": true,
+          "map": false
+        }
+      },
+      "result": {
+        "error": null,
+        "label": "TIES_WITHOUT_MAP"
+      },
+      "state": {
+        "complete": true,
+        "powered": true,
+        "reachable": true,
+        "selected": [
+          "CONTROL"
+        ]
+      },
+      "want": "TIES_WITHOUT_MAP"
+    },
+    {
+      "parts": {
+        "CONTROL__I_ARC": {
+          "joint": false,
+          "machine": false,
+          "map": true
+        },
+        "CONTROL__K_N1": {
+          "joint": false,
+          "machine": false,
+          "map": true
+        }
+      },
+      "result": {
+        "error": null,
+        "label": "MAP_WITHOUT_LATE"
+      },
+      "state": {
+        "complete": true,
+        "powered": true,
+        "reachable": true,
+        "selected": [
+          "CONTROL"
+        ]
+      },
+      "want": "MAP_WITHOUT_LATE"
+    },
+    {
+      "parts": {
+        "CONTROL__I_ARC": {
+          "joint": false,
+          "machine": false,
+          "map": false
+        }
+      },
+      "result": {
+        "error": null,
+        "label": "THREAD_MIXED"
+      },
+      "state": {
+        "complete": true,
+        "powered": true,
+        "reachable": true,
+        "selected": [
+          "CONTROL"
+        ]
+      },
+      "want": "THREAD_MIXED"
+    }
+  ],
+  "checks": [
+    {
+      "machine": "I_ARC",
+      "recounts": 16,
+      "roundtrips": 128,
+      "zero_doubles": 128
+    },
+    {
+      "machine": "K_N1",
+      "recounts": 16,
+      "roundtrips": 128,
+      "zero_doubles": 128
+    },
+    {
+      "machine": "K0P",
+      "recounts": 16,
+      "roundtrips": 128,
+      "zero_doubles": 128
+    }
+  ],
+  "faults": {
+    "Eye input": {
+      "error": "EYE_INPUT_LEAK",
+      "label": "FAILED_CONTROL"
+    },
+    "capped closures": {
+      "error": "('closures', 1, 337)",
+      "label": "FAILED_CONTROL"
+    },
+    "graded after CANNOT_FIT": {
+      "error": "GRADED_AFTER_CANNOT_FIT",
+      "label": "FAILED_CONTROL"
+    },
+    "half shared reference": {
+      "error": "HALF_SHARED_REFERENCE",
+      "label": "FAILED_CONTROL"
+    },
+    "joint different packets": {
+      "error": "JOINT_DIFFERENT_PACKETS",
+      "label": "FAILED_CONTROL"
+    },
+    "null retains alignment": {
+      "error": "NULL_KEEPS_ALIGNMENT",
+      "label": "FAILED_CONTROL"
+    },
+    "opening tree": {
+      "error": "OPENING_TREE",
+      "label": "FAILED_CONTROL"
+    },
+    "same slot TEMPLATE": {
+      "error": "THREAD_OBJECT",
+      "label": "FAILED_CONTROL"
+    },
+    "strip before frontier": {
+      "error": "FRONTIER_SHIFT",
+      "label": "FAILED_CONTROL"
+    },
+    "thread object": {
+      "error": "THREAD_OBJECT",
+      "label": "FAILED_CONTROL"
+    },
+    "unequal replacement": {
+      "error": "CLOCK_SHIFT",
+      "label": "FAILED_CONTROL"
+    }
+  },
+  "passed": true,
+  "seconds": 25.796970542054623
+}
