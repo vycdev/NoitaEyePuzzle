@@ -1,0 +1,125 @@
+{
+  "status": "COMPLETE",
+  "label": "TRANSPORT_PARTIAL",
+  "sets": {
+    "validation_RW": {
+      "n": 1024,
+      "packet_agreement": {
+        "k": 876,
+        "n": 1024,
+        "rate": 0.85546875,
+        "exact95": [
+          0.832423489729152,
+          0.8764478314659591
+        ]
+      },
+      "passage_agreement": {
+        "TP": 2057,
+        "FP": 10784,
+        "FN": 10034,
+        "n": 22875,
+        "rate": 0.08992349726775957,
+        "exact95": [
+          0.08624673436363986,
+          0.09370483455092403
+        ],
+        "metric": "exact merged-window Jaccard"
+      },
+      "measured_passages_with_forecast_overlap": {
+        "k": 10954,
+        "n": 12091,
+        "rate": 0.9059631130593003
+      },
+      "passes": false
+    },
+    "validation_C1": {
+      "n": 512,
+      "packet_agreement": {
+        "k": 420,
+        "n": 512,
+        "rate": 0.8203125,
+        "exact95": [
+          0.7842606798427751,
+          0.8526149038257612
+        ]
+      },
+      "passage_agreement": {
+        "TP": 765,
+        "FP": 4308,
+        "FN": 4166,
+        "n": 9239,
+        "rate": 0.0828011689576794,
+        "exact95": [
+          0.07725989263033292,
+          0.08860711928003544
+        ],
+        "metric": "exact merged-window Jaccard"
+      },
+      "measured_passages_with_forecast_overlap": {
+        "k": 4403,
+        "n": 4931,
+        "rate": 0.8929223281281687
+      },
+      "passes": false
+    }
+  },
+  "forecast_frozen_commit": "03ba3ab3023cfec29daae06b5f3926b98d851c36",
+  "controls": {
+    "status": "PASS",
+    "hand_search_attempts": 22,
+    "loss3": {
+      "literal": [
+        0,
+        1,
+        35,
+        65,
+        12
+      ],
+      "ciphertext": [
+        [
+          0,
+          1,
+          38,
+          65,
+          12
+        ]
+      ],
+      "loss": 3
+    },
+    "vanish": {
+      "literal": [
+        0,
+        1,
+        35,
+        59,
+        12
+      ],
+      "ciphertext": []
+    },
+    "toy_checks": 36864,
+    "nontrivial_toy_checks": 36864,
+    "faults": {
+      "window_off_by_one": {
+        "errors": [
+          "HAND_TRANSPORT_WINDOW"
+        ],
+        "final_label": "FAILED_CONTROL"
+      },
+      "merge_disabled": {
+        "errors": [
+          "MERGE_COUNT"
+        ],
+        "final_label": "FAILED_CONTROL"
+      },
+      "wrong_offset_sign": {
+        "errors": [
+          "OFFSET_COORDINATES"
+        ],
+        "final_label": "FAILED_CONTROL"
+      }
+    },
+    "scope": "Algebraic proof is universal; exhaustive toy checks are finite supplementary evidence. No no-double assumption needed for transport proof."
+  },
+  "clustering_note": "Packet binomial intervals conditional on this source/key mixture. Passage CP intervals are descriptive because passages cluster within packets.",
+  "seconds": 42.72040700004436
+}
