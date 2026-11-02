@@ -8,3 +8,5 @@ Stage1's diagnostic enumeration of one-character literal runs exceeded a fixed
 is conservatively charged60 numerical seconds and has no validation credit.
 An explicit py_compile cache was moved into this task's ignored generated/.
 No saved input, historical script, seed namespace or historical receipt changed.
+
+Final cache audit: CPython cached the first imported local modules before the runtime module could disable bytecode. The two caches are preserved under generated/import_startup_cache/. Entry scripts now disable bytecode before importing local modules; every scientific function/class AST is unchanged, and the frozen engine/transport hashes remain unchanged. No scientific result was rerun or regraded.

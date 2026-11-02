@@ -1,4 +1,6 @@
 """Independent partition-signature/BFS recount; no production map functions imported."""
+import sys
+sys.dont_write_bytecode = True
 from common901 import *
 from scipy.stats import beta,binom,fisher_exact
 import itertools,random

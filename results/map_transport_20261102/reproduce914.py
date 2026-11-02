@@ -1,4 +1,6 @@
 """Replay into a new task-named sibling directory; never overwrite a receipt."""
+import sys
+sys.dont_write_bytecode = True
 from pathlib import Path
 import argparse,datetime,hashlib,json,shutil,subprocess,sys,os
 P=Path(__file__).resolve().parent;ROOT=P.parents[1]

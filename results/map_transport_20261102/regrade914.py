@@ -1,3 +1,5 @@
+import sys
+sys.dont_write_bytecode = True
 from engine914 import *
 from scipy.stats import binom, fisher_exact
 CELLS=['a','b','c_C1','c_G3L','d_topology','d_generic']

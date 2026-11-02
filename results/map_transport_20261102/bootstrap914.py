@@ -1,4 +1,6 @@
 """Exact-path, read-only pin/copy bootstrap; no target input loader."""
+import sys
+sys.dont_write_bytecode = True
 from pathlib import Path
 import json,hashlib,datetime,subprocess
 P=Path(__file__).resolve().parent;ROOT=P.parents[1]

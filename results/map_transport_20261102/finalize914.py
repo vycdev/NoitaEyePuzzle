@@ -1,3 +1,5 @@
+import sys
+sys.dont_write_bytecode = True
 from common901 import *
 from scipy.stats import fisher_exact
 

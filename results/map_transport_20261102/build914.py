@@ -1,3 +1,5 @@
+import sys
+sys.dont_write_bytecode = True
 from common901 import *
 import subprocess
 clock('STAGE0_BUILD_BEFORE');t=time.monotonic()

@@ -1,3 +1,5 @@
+import sys
+sys.dont_write_bytecode = True
 from engine914 import *
 
 def partition(a):
