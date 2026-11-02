@@ -1,0 +1,11 @@
+# Frozen ciphertext card, before any packet
+
+CMAP is step911 encrypted_map: core751 discovery (minimum length 24, >=3 repeated symbols, <=1/4 literal matches, computed opening cuts), merged overlapping spans per body pair/displacement. Union every paired position. Require M>=12, largest class<=5, >=2 unused bodies, every class confined to {0,1,2} or {4,6,7,8}, 327<=R<=399, 100<=J<=122. No source map fields enter CMAP.
+
+C = CMAP AND ciphertext LATE5 AND zero adjacent doubles. LATE5 is unchanged observe901. TE is the ratio of counted maximal nonzero-offset plaintext literal passages covered over their full intervals by a qualifying core751 ciphertext passage at exactly the same offsets (913 transport). TE is report-only; packets, not passages, are the statistical units.
+
+Control: 1024 fresh Newton HDR_I sources, tags 915|control|source|i, same-key nulls 915|control|null|i, keys 915|control|key|i. Require CMAP within the exact two-sided Clopper-Pearson 95% interval for 911's 23/1024 and null CMAP<=2/1024. Otherwise FAILED_CONTROL and stop proposals/pilot/main. C has no historical control interval. All source packets retained without card selection.
+
+Second book, fixed before encryption: first eligible English row in lane3 small_key_gate BOOKS.json, Gutenberg11 Alice's Adventures in Wonderland. Raw SHA256 01b38ea4c710a84bc18d0bd41271a5a1a92b94e97b2812f4dece97d4a694725e; 135508 normalized characters, ample for the replacement-sampling RW_HEADER law. Prior RW_HEADER study IDs (894/903) are 1400,1342,5186,11940,13691,13920,36190,7000,45046; Newton and Morris are the held-out books. 907/911/913 RW_HEADER controls use Newton; 914's directed books are Morris and the old study/factories. Alice was used for small-key research, not by those RW_HEADER steps. This is a scoped documented-use check, not a claim of global book novelty.
+
+Stage3: if control C<1%, freeze grading to CMAP, with LATE5/C report-only; otherwise C remains graded. Plan n=1024 per book, exact paired McNemar one-sided alpha .01 for a doubled rate, with independent outcomes conditional on source as the planning model; report sharp dependence sensitivity too. Require modeled power>=.8 or stop UNPOWERED. Also report whether zero's exact95 upper bound is below half the reference rate. No inference from a favorable dependence assumption.

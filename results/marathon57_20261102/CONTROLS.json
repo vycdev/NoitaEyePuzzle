@@ -1,0 +1,178 @@
+{
+  "status": "FAILED_CONTROL",
+  "parent": {
+    "n": 1024,
+    "events": {
+      "CMAP": 11,
+      "LATE5": 185,
+      "C": 0,
+      "no_double": 1024
+    },
+    "rates": {
+      "CMAP": 0.0107421875,
+      "LATE5": 0.1806640625,
+      "C": 0.0,
+      "no_double": 1.0
+    },
+    "interval95": {
+      "CMAP": [
+        0.005374317891927333,
+        0.019139286479651726
+      ],
+      "LATE5": [
+        0.157555670454104,
+        0.205624069851534
+      ],
+      "C": [
+        0.0,
+        0.003595940406834479
+      ],
+      "no_double": [
+        0.9964040595931655,
+        1.0
+      ]
+    },
+    "source_passages": 15326,
+    "transported": 1642,
+    "TE": 0.10713819652877463,
+    "flatness": {
+      "labels": {
+        "mean": 82.9990234375,
+        "median": 83.0
+      },
+      "entropy": {
+        "mean": 6.286998691009767,
+        "median": 6.287495672724926
+      },
+      "chi2": {
+        "mean": 126.2852399281889,
+        "median": 126.02921129503409
+      },
+      "IC": {
+        "mean": 0.012568228938305137,
+        "median": 0.012565222425315697
+      },
+      "maximum": {
+        "mean": 25.4931640625,
+        "median": 25.0
+      },
+      "minimum": {
+        "mean": 3.81640625,
+        "median": 4.0
+      }
+    }
+  },
+  "null": {
+    "n": 1024,
+    "events": {
+      "CMAP": 15,
+      "LATE5": 0,
+      "C": 0,
+      "no_double": 1024
+    },
+    "rates": {
+      "CMAP": 0.0146484375,
+      "LATE5": 0.0,
+      "C": 0.0,
+      "no_double": 1.0
+    },
+    "interval95": {
+      "CMAP": [
+        0.008221183564578875,
+        0.02404543506205098
+      ],
+      "LATE5": [
+        0.0,
+        0.003595940406834479
+      ],
+      "C": [
+        0.0,
+        0.003595940406834479
+      ],
+      "no_double": [
+        0.9964040595931655,
+        1.0
+      ]
+    },
+    "source_passages": 15326,
+    "transported": 1627,
+    "TE": 0.10615946757144722,
+    "flatness": {
+      "labels": {
+        "mean": 82.998046875,
+        "median": 83.0
+      },
+      "entropy": {
+        "mean": 6.292798111218011,
+        "median": 6.293203725500457
+      },
+      "chi2": {
+        "mean": 118.12278823332522,
+        "median": 117.13924050632912
+      },
+      "IC": {
+        "mean": 0.012472378264324258,
+        "median": 0.012460828583413526
+      },
+      "maximum": {
+        "mean": 25.201171875,
+        "median": 25.0
+      },
+      "minimum": {
+        "mean": 4.0546875,
+        "median": 4.0
+      }
+    }
+  },
+  "reference911": {
+    "CMAP": 23,
+    "n": 1024,
+    "exact95": [
+      0.014290325145374823,
+      0.03351270323582347
+    ]
+  },
+  "paired": {
+    "CMAP": {
+      "wins": 1,
+      "losses": 5,
+      "p": 0.984375
+    },
+    "LATE5": {
+      "wins": 185,
+      "losses": 0,
+      "p": 2.039157646249539e-56
+    },
+    "C": {
+      "wins": 0,
+      "losses": 0,
+      "p": 1.0
+    },
+    "no_double": {
+      "wins": 0,
+      "losses": 0,
+      "p": 1.0
+    }
+  },
+  "faults": {
+    "cross_packet": {
+      "errors": [
+        "CROSS_PACKET"
+      ],
+      "final_label": "FAILED_CONTROL"
+    },
+    "wrong_C": {
+      "errors": [
+        "WRONG_C"
+      ],
+      "final_label": "FAILED_CONTROL"
+    }
+  },
+  "rejections": {
+    "run24_or_fork": 315,
+    "appendix_not_fit": 26
+  },
+  "null_attempts": 1087,
+  "inverse_bodies": 18432,
+  "seconds": 81.72433958295733
+}

@@ -1,0 +1,7 @@
+# Step915 input and execution pins
+
+Conservative start 2026-11-02 15:17:50 UTC. Hard awake deadline 18:47:50 UTC; stage0 deadline15:42:50 UTC. Every elapsed UTC second charged awake. Numerical machine cap3600 seconds, serial stage wall-time charge including compilation/controls/recount. One science process, one-thread numerical libraries. No helper agents.
+
+Source901 HDR_I RW_HEADER_W9_H32, null, I_ARC encoder/key sampler and inverse are byte-identical copies of913. The namespace adapter changes seeds to915 only. PINS.json records each source/copy hash. cmap915 is the exact encrypted_map function from911, extracted without experiment imports. Frozen core751, fixed lengths and opening tree are unchanged. The control reference is CMAP23/1024, not historical plaintext joint23/1024 (coincident counts).
+
+Read allowlist: AGENTS, named913/911 code/pins/notes, exact894/903/907 protocols/book notes, small_key_gate BOOKS and pg11 public text, grammar_map PROTOCOL, Newton public reference, IDEAS and research-map for novelty, artifact checker. New files only results/marathon57_20261102/, notes/MARATHON57_20261102.md and notes/pending/step915_IDEAS_ROWS.md. All temporary/bulk/cache output in own generated/. No map_transport/order_opening_priors directory access; no Morris encryption. No Eye data or messages.json, scratch/private/historical unknown answer, game/login/post/contact/settings/other-process access. Synthetic known-key plants only; no recovery-gate credit.
