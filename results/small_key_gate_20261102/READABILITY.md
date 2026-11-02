@@ -1,0 +1,18 @@
+# Frozen readability rule — step902
+
+Frozen after calibration C and before generating or measuring H. No threshold may move after H. Both conditions are required on each entire nine-body packet: the sum of conditional natural-log four-gram terms (body positions3 onward; exactly1,000 terms) is at least the floor; and the count of decoded characters inside out-of-lexicon complete tokens is at most the ceiling. Training T supplies both the backoff4gram table and lexicon of all its distinct full whitespace-delimited words, including hapaxes. There is no stemming, corpus-name whitelist, Finnish folding, learned separator, per-window selection, or per-record tuning.
+
+A complete token must be bounded by two observed spaces in the same body. The leading and trailing fragments of every body are ignored. Each nonempty complete token absent from the T lexicon adds its length to the OOV count. This integer never decreases as a body prefix extends; count only after its closing space arrives. Thus OOV>ceiling is a sound prune. The language prefix prune is sound because every remaining log probability is<=0. Selection requires a legal full decode and both thresholds. OOV acceptance measures lexical coverage only, not semantics.
+
+Each floor is the minimum four-gram score and each ceiling the maximum OOV count among384 pre-test REAL-framed C records (128 per each of3 books). The complete packets, not windows, are the calibration unit. This envelope minimizes false rejection on C without tuning to a NONE sample. No H, P or old898 answer selects a threshold. T,C,H,P have disjoint Gutenberg IDs; none is a759 source book. Books and all normalization/model hashes are in BOOKS.json/CALIBRATION.json. Backoff is unchanged898: unigram add0.1, higher-order context mass10, through order4.
+
+The REAL plan builders are byte-identical committed881 SB3L/I_ARC forA27 and FSL/K0P forA30 (via unchanged871 code). Filling preserves881's unchanged75932-sweep Gibbs source, with the LM trained solely on the currently selected C/H/P book. These are book-conditioned generated passages, not verbatim quotations. All pair/fork prefix equalities and inequalities, selected REAL sites, passage edges and no24 clauses are checked. Incidental post-fork24 copies trigger the original deterministic retry scheme. The null uses unchanged759 Gibbs under the T LM and copied898 NONE_0 plan: the same lengths/opening tree/passages, with no late REAL anchors. NONE is a valid B2 plaintext source, and its direct lexical test does not require a key search.
+
+Mandatory H test:512 REAL draws per alphabet, alternating its two H books;512 NONE draws per alphabet on the matched opening framing. Pass iff joint whole-message false rejection<=1% (<=5/512) and NONE acceptance<=1/512. Verbatim H-book windows are an explicitly separate descriptive diagnostic, not substituted for mandatory REAL draws. No threshold change or new candidate follows this test. If neither alphabet passes, stop READABILITY_FAILS before any solver pilot/gate.
+
+Choices with Eye facts exposed: B2 public83-card bank and regional action law, A27/A30 alphabets, six-symbol key, delayed3 interface; nine reset lengths98/102/117/101/136/123/118/119/113; shared opening tree(all nine2, six5, four9, E4/W4/E5 20, E1/W1/E2 24); inherited REAL passage/site/lead-in equality masks and fork/no24 rules; book split, calibration envelope, lexical statistic/boundary convention and planned test sizes. No raw Eye data was opened, read, hashed or fitted.
+
+A27: 4gram floor=-2210.955000016308; OOV character ceiling=654; calibration n=384.
+
+A30: 4gram floor=-2370.555366933899; OOV character ceiling=756; calibration n=384.
+

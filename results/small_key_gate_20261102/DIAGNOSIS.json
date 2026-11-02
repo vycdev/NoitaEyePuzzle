@@ -1,0 +1,71 @@
+{
+  "a_NONE": "Confirmed: unchanged759 32-sweep Gibbs on NONE_0 plan, encoded with a legal B2 key, scored by its generating 4gram LM.",
+  "b_diagnosis": "Refuted literally: prepare898.prepare assigns seq from pg1661/pg10481 before samples closes over seq. Calibration and held-out intervals are from each plant book, not T. Defect is book overlap of C,H,P, not calibration on T.",
+  "b_training_book_calibration": false,
+  "c_shared_openings": "Confirmed: drawplant splits a contiguous public passage into nine bodies without imposing TREE. All four initial warmup positions can collapse under Eye framing.",
+  "d_capped_nulls": "Confirmed: all four replacement NONE searches capped at110s, unresolved rather than rejections.",
+  "new_floor_rescore": [
+    {
+      "both_pass": true,
+      "case": "pilot_4_PLANT",
+      "new_floor": -2370.5553669338988,
+      "new_model_margin": 544.3795921992166,
+      "new_model_score": -1826.1757747346821,
+      "new_oov_ceiling": 756,
+      "new_oov_chars": 190,
+      "old_floor": -1848.1612034247642,
+      "old_score": -1893.4847205240826,
+      "stage": "pilot"
+    },
+    {
+      "both_pass": true,
+      "case": "gate_2_PLANT",
+      "new_floor": -2370.5553669338988,
+      "new_model_margin": 447.1307997911722,
+      "new_model_score": -1923.4245671427266,
+      "new_oov_ceiling": 756,
+      "new_oov_chars": 222,
+      "old_floor": -1848.1612034247642,
+      "old_score": -1870.7891811667762,
+      "stage": "gate"
+    }
+  ],
+  "old_failed_truths": [
+    {
+      "A": 30,
+      "case": "pilot_4_PLANT",
+      "margin": -45.324,
+      "stage": "pilot"
+    },
+    {
+      "A": 30,
+      "case": "gate_2_PLANT",
+      "margin": -22.6277989377607,
+      "stage": "gate"
+    }
+  ],
+  "same_898_model_new_C_floor": [
+    {
+      "calibration_n": 384,
+      "case": "pilot_4_PLANT",
+      "margin": 521.5192194388585,
+      "old_898_model_score": -1893.4847205240824,
+      "old_floor": -1848.1612034247642,
+      "old_model_out_of_sample_C_floor": -2415.003939962941,
+      "passes": true,
+      "report_only": true
+    },
+    {
+      "calibration_n": 384,
+      "case": "gate_2_PLANT",
+      "margin": 544.2147587961647,
+      "old_898_model_score": -1870.7891811667762,
+      "old_floor": -1848.1612034247642,
+      "old_model_out_of_sample_C_floor": -2415.003939962941,
+      "passes": true,
+      "report_only": true
+    }
+  ],
+  "source_issue": "881 SB3L and FSL fill equality-class plans using unchanged759 4gram Gibbs; they do not paste verbatim book passages. Step902 will preserve this source implementation and report its readability separately from verbatim natural-book diagnostics.",
+  "source_qualification": "REAL and NONE are both759 Gibbs sources with different equality geometry and book-specific models. A lexical test must distinguish these actual inherited sources; a natural-text FRR claim would be invalid."
+}
