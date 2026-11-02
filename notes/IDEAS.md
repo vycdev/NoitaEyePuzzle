@@ -1,3 +1,25 @@
+## Daily summary — November 2, 2026 (UTC), step897
+
+We tested whether earlier matching text helps forecast repeated output symbols from six existing card machines.
+The study measured 783,360 controlled probes and found that short gaps between shared fields carry most of the earlier late-bin prediction error.
+All five deliberately broken controls were caught, but the frozen study finished with the label UNPOWERED.
+The fresh T7 control matched the total repeat count closely but still missed the number of packets meeting the late-repeat rule and their early-bin variation.
+No readable unknown text appeared, and the mandatory stopping rule leaves all machine-specific text requirements unmeasured.
+
+<!-- step897 yield-kernel2 -->
+## Step897 — Exact-run/history yield kernel and joint packet forecast
+
+|Date / Tier / ID|Hypothesis and test|Result and numbers|Scope|
+|---|---|---|---|
+|2026-11-02 / Tier1 /897-diagnosis|895 T7 miss is localized by exact lag/run and preceding alignment.|UNCLEAR for cipher evidence; DESCRIPTIVE: short-gap+8.602 excess ties/packet; run11+6.687; early variance24.827/29.399 comes from cross-pair covariance. [Report](YIELD_KERNEL2_20261102.md).|Post hoc overlapping strata, not additive causes; no Eye fit.|
+|2026-11-02 / Tier1 /897-kernel|Controlled-history K2 plus key/run packet mixture predicts fresh texts.|UNCLEAR for cipher evidence;783,360 probes/9,456,768 slots/384 keys; all 10 pooled fits reach frozen160-iteration cap. [Kernel](../results/yield_kernel2_20261102/KERNEL2.md).|Six committed priors; sparse logistic approximation; no tuning on validation.|
+|2026-11-02 / Tier1 /897-controls|Four inherited faults and history-blind T7 reach final FAILED_CONTROL.|UNCLEAR for cipher evidence;5/5 caught;864 nine-body message round trips; freshT7 S2 forecast95/observed94, LATE5 observed11 vs99%[0,3], bin1 variance51.15 vs[4.63,9.17]. [Controls](../results/yield_kernel2_20261102/CONTROLS.json).|Correct baseline bindings pass; right kernel still misses calibration.|
+|2026-11-02 / Tier1 /897-885|REAL-history reweighting improves885 table reproduction.|UNCLEAR: I_ARC17/27, K_N1 20/27 atp>.01 versus89522/27,21/27.|Report-only diagnostic, expected-count uncertainty omitted; not a fit input.|
+|2026-11-02 / Tier1 /897-power|Fresh five-plan forecasts choose s before any pilot encryption; whole-packet means/variances tested.|UNPOWERED; chosen s=None; encrypted pilot packets=0. [Power](../results/yield_kernel2_20261102/POWER.json).|REAL/T1/T7/RUN_F/TA; K_N1 descriptive, K0P/scaled controls; no weight change.|
+|2026-11-02 / Tier1 /897-transfer-requirement|Own-machine main and physical inversion only after pilot passage.|NOT_RUN/NOT_EVALUATED for all six under binding earlier gate. [Requirements](../results/yield_kernel2_20261102/REQUIREMENT.json).|No machine-free/split, REACHES/NEEDS_MORE or inversion-failure claim.|
+|2026-11-02 / Tier1 /897-recheck|Independent literal counter/history census and entire I_ARC K2 rebuild.|UNCLEAR for cipher evidence; passed;16 balanced packets,32 history censuses,130,560 raw probes independently rebuilt. [Recheck](../results/yield_kernel2_20261102/RECHECK.json).|Same author and shared serialization/framing; no recovery-gate credit.|
+|897-U1 / unstarted|Test a joint nine-body kernel with scattered short-match histories and explicit mismatch-gap aging.|UNSTARTED.|Single best next agent-only task; no new run started here.|
+
 ## Daily summary — November 2, 2026 (UTC), step895
 
 We tested whether counts of matching letters can predict late output matches across six existing card machines.

@@ -1,0 +1,855 @@
+{
+  "baseline": {
+    "label": "CONTROLS_OK"
+  },
+  "faults": {
+    "cross_packet_ties": {
+      "label": "FAILED_CONTROL",
+      "reason": "CROSS_PACKET_TIES"
+    },
+    "depth_cap3": {
+      "label": "FAILED_CONTROL",
+      "reason": "DEPTH_OR_HISTORY_CENSUS"
+    },
+    "forecast_reads_measured_packet": {
+      "label": "FAILED_CONTROL",
+      "reason": "FORECAST_READS_MEASURED"
+    },
+    "history_blind": {
+      "label": "FAILED_CONTROL",
+      "reason": "FORECAST_CRITERION:S2,LATE5,bin1_variance,bin5_variance"
+    },
+    "lag_bin_off_by_one": {
+      "label": "FAILED_CONTROL",
+      "reason": "LAG_BIN_OR_TIE_COUNT"
+    }
+  },
+  "fresh_T7": {
+    "history_blind": {
+      "LATE5_99": [
+        15.0,
+        38.0
+      ],
+      "S2_median99": [
+        78.0,
+        83.0
+      ],
+      "bin_variance99": [
+        [
+          4.630604553222656,
+          9.386668395996095
+        ],
+        [
+          7.556138610839843,
+          14.586564636230474
+        ],
+        [
+          10.47724609375,
+          20.113880920410157
+        ],
+        [
+          35.52472076416016,
+          63.47994537353516
+        ],
+        [
+          23.724432373046874,
+          44.86688232421875
+        ]
+      ],
+      "bin_variance_mean": [
+        6.644782081246376,
+        10.59092801809311,
+        14.97061288356781,
+        48.254883885383606,
+        33.1510943621397
+      ],
+      "bins_mean": [
+        6.504852294921875,
+        18.214385986328125,
+        21.703704833984375,
+        33.89509582519531,
+        22.08843994140625
+      ],
+      "draws_per_text": 512,
+      "failures": [
+        "S2",
+        "LATE5",
+        "bin1_variance",
+        "bin5_variance"
+      ],
+      "forecast_LATE5_mean": 26.279296875,
+      "forecast_LATE5_median": 26.0,
+      "forecast_median_S2": 80.0,
+      "measured_LATE5": 11,
+      "measured_bin_variance": [
+        51.1474609375,
+        24.23577880859375,
+        48.45208740234375,
+        124.255615234375,
+        114.69232177734375
+      ],
+      "measured_bins_mean": [
+        6.40625,
+        16.1484375,
+        26.3203125,
+        47.296875,
+        31.9453125
+      ],
+      "measured_median_S2": 94.0,
+      "n": 128,
+      "nboot": 4096,
+      "passes": false
+    },
+    "right": {
+      "LATE5_99": [
+        0.0,
+        3.0
+      ],
+      "S2_median99": [
+        93.0,
+        98.0
+      ],
+      "bin_variance99": [
+        [
+          4.628938293457031,
+          9.171679687500003
+        ],
+        [
+          7.236851501464844,
+          14.1463134765625
+        ],
+        [
+          10.435902404785157,
+          19.537413024902346
+        ],
+        [
+          55.65224609375,
+          93.92161102294922
+        ],
+        [
+          72.76414794921875,
+          131.8785888671875
+        ]
+      ],
+      "bin_variance_mean": [
+        6.623158037662506,
+        10.37517623603344,
+        14.72718121111393,
+        74.2062146961689,
+        99.9436457902193
+      ],
+      "bins_mean": [
+        6.4466552734375,
+        18.067916870117188,
+        23.308303833007812,
+        47.46368408203125,
+        43.71479797363281
+      ],
+      "draws_per_text": 512,
+      "failures": [
+        "LATE5",
+        "bin1_variance"
+      ],
+      "forecast_LATE5_mean": 0.44580078125,
+      "forecast_LATE5_median": 0.0,
+      "forecast_median_S2": 95.0,
+      "measured_LATE5": 11,
+      "measured_bin_variance": [
+        51.1474609375,
+        24.23577880859375,
+        48.45208740234375,
+        124.255615234375,
+        114.69232177734375
+      ],
+      "measured_bins_mean": [
+        6.40625,
+        16.1484375,
+        26.3203125,
+        47.296875,
+        31.9453125
+      ],
+      "measured_median_S2": 94.0,
+      "n": 128,
+      "nboot": 4096,
+      "passes": false
+    }
+  },
+  "historical_reproduction": {
+    "forecast_uncertainty_not_in_z_test": true,
+    "machines": {
+      "I_ARC": {
+        "agree": 17,
+        "cells": 27,
+        "previous895": 22,
+        "rows": [
+          {
+            "agrees": true,
+            "bin": 1,
+            "census_slots": 14773,
+            "depth": 0,
+            "forecast_expected": 498.1292148342737,
+            "old": [
+              433,
+              14591
+            ],
+            "p": 0.04805536187402691
+          },
+          {
+            "agrees": true,
+            "bin": 1,
+            "census_slots": 2062,
+            "depth": 1,
+            "forecast_expected": 39.00835808206623,
+            "old": [
+              46,
+              2147
+            ],
+            "p": 0.5631959773624828
+          },
+          {
+            "agrees": true,
+            "bin": 1,
+            "census_slots": 713,
+            "depth": 2,
+            "forecast_expected": 12.253968616738907,
+            "old": [
+              4,
+              770
+            ],
+            "p": 0.0266865941078985
+          },
+          {
+            "agrees": true,
+            "bin": 1,
+            "census_slots": 551,
+            "depth": 3,
+            "forecast_expected": 2.7422990313078217,
+            "old": [
+              0,
+              559
+            ],
+            "p": 0.09491314558293328
+          },
+          {
+            "agrees": true,
+            "bin": 1,
+            "census_slots": 333,
+            "depth": 4,
+            "forecast_expected": 220.77719298132465,
+            "old": [
+              242,
+              365
+            ],
+            "p": 0.9995739950798302
+          },
+          {
+            "agrees": false,
+            "bin": 2,
+            "census_slots": 12307,
+            "depth": 0,
+            "forecast_expected": 455.5025048368461,
+            "old": [
+              342,
+              12507
+            ],
+            "p": 1.582447906535294e-05
+          },
+          {
+            "agrees": true,
+            "bin": 2,
+            "census_slots": 1886,
+            "depth": 1,
+            "forecast_expected": 59.29205701743739,
+            "old": [
+              52,
+              1798
+            ],
+            "p": 0.6554948787954855
+          },
+          {
+            "agrees": true,
+            "bin": 2,
+            "census_slots": 1346,
+            "depth": 2,
+            "forecast_expected": 41.54289740595001,
+            "old": [
+              39,
+              1230
+            ],
+            "p": 0.9022274713443725
+          },
+          {
+            "agrees": true,
+            "bin": 2,
+            "census_slots": 926,
+            "depth": 3,
+            "forecast_expected": 8.094496679343916,
+            "old": [
+              14,
+              887
+            ],
+            "p": 0.17189511681042968
+          },
+          {
+            "agrees": true,
+            "bin": 2,
+            "census_slots": 749,
+            "depth": 4,
+            "forecast_expected": 418.31682888228136,
+            "old": [
+              406,
+              730
+            ],
+            "p": 0.9279464466819434
+          },
+          {
+            "agrees": true,
+            "bin": 2,
+            "census_slots": 1218,
+            "depth": 5,
+            "forecast_expected": 894.033032896682,
+            "old": [
+              968,
+              1280
+            ],
+            "p": 0.20231286154999129
+          },
+          {
+            "agrees": false,
+            "bin": 3,
+            "census_slots": 28339,
+            "depth": 0,
+            "forecast_expected": 534.8968373345045,
+            "old": [
+              651,
+              28498
+            ],
+            "p": 0.0009333974364350916
+          },
+          {
+            "agrees": true,
+            "bin": 3,
+            "census_slots": 3239,
+            "depth": 1,
+            "forecast_expected": 82.07384535389582,
+            "old": [
+              64,
+              3140
+            ],
+            "p": 0.1857530813592866
+          },
+          {
+            "agrees": true,
+            "bin": 3,
+            "census_slots": 890,
+            "depth": 2,
+            "forecast_expected": 20.477586708615128,
+            "old": [
+              12,
+              865
+            ],
+            "p": 0.15568345196734285
+          },
+          {
+            "agrees": true,
+            "bin": 3,
+            "census_slots": 976,
+            "depth": 3,
+            "forecast_expected": 10.092253958470497,
+            "old": [
+              4,
+              933
+            ],
+            "p": 0.12248446006298791
+          },
+          {
+            "agrees": true,
+            "bin": 3,
+            "census_slots": 1000,
+            "depth": 4,
+            "forecast_expected": 504.6915321086037,
+            "old": [
+              522,
+              992
+            ],
+            "p": 0.3366312694297965
+          },
+          {
+            "agrees": true,
+            "bin": 3,
+            "census_slots": 2420,
+            "depth": 5,
+            "forecast_expected": 1573.5331587736855,
+            "old": [
+              1587,
+              2436
+            ],
+            "p": 0.9267674247074882
+          },
+          {
+            "agrees": false,
+            "bin": 4,
+            "census_slots": 51644,
+            "depth": 0,
+            "forecast_expected": 764.1291425183139,
+            "old": [
+              1054,
+              51641
+            ],
+            "p": 6.883251768952605e-12
+          },
+          {
+            "agrees": false,
+            "bin": 4,
+            "census_slots": 7447,
+            "depth": 1,
+            "forecast_expected": 197.80745463163223,
+            "old": [
+              120,
+              7463
+            ],
+            "p": 9.372774950963134e-06
+          },
+          {
+            "agrees": true,
+            "bin": 4,
+            "census_slots": 4218,
+            "depth": 2,
+            "forecast_expected": 107.01490866154886,
+            "old": [
+              79,
+              4226
+            ],
+            "p": 0.03660492939789206
+          },
+          {
+            "agrees": false,
+            "bin": 4,
+            "census_slots": 3445,
+            "depth": 3,
+            "forecast_expected": 57.39726404241579,
+            "old": [
+              21,
+              3487
+            ],
+            "p": 2.811792750315204e-05
+          },
+          {
+            "agrees": false,
+            "bin": 4,
+            "census_slots": 2456,
+            "depth": 4,
+            "forecast_expected": 957.3918059578173,
+            "old": [
+              797,
+              2459
+            ],
+            "p": 1.5311741268674435e-06
+          },
+          {
+            "agrees": false,
+            "bin": 4,
+            "census_slots": 4518,
+            "depth": 5,
+            "forecast_expected": 2367.7384454621138,
+            "old": [
+              2168,
+              4452
+            ],
+            "p": 0.0004423031272589989
+          },
+          {
+            "agrees": false,
+            "bin": 5,
+            "census_slots": 136576,
+            "depth": 0,
+            "forecast_expected": 3079.7097735643742,
+            "old": [
+              1976,
+              136306
+            ],
+            "p": 7.582602662086832e-55
+          },
+          {
+            "agrees": false,
+            "bin": 5,
+            "census_slots": 9180,
+            "depth": 1,
+            "forecast_expected": 247.46837590449312,
+            "old": [
+              138,
+              9432
+            ],
+            "p": 3.5597537627637982e-09
+          },
+          {
+            "agrees": false,
+            "bin": 5,
+            "census_slots": 1154,
+            "depth": 2,
+            "forecast_expected": 30.185486247344322,
+            "old": [
+              10,
+              1203
+            ],
+            "p": 0.0008217121563220997
+          },
+          {
+            "agrees": true,
+            "bin": 5,
+            "census_slots": 322,
+            "depth": 3,
+            "forecast_expected": 8.178032627439485,
+            "old": [
+              2,
+              306
+            ],
+            "p": 0.06133838518374023
+          }
+        ]
+      },
+      "K_N1": {
+        "agree": 20,
+        "cells": 27,
+        "previous895": 21,
+        "rows": [
+          {
+            "agrees": false,
+            "bin": 1,
+            "census_slots": 14773,
+            "depth": 0,
+            "forecast_expected": 714.5094138602643,
+            "old": [
+              400,
+              14591
+            ],
+            "p": 5.768303394127371e-21
+          },
+          {
+            "agrees": true,
+            "bin": 1,
+            "census_slots": 2062,
+            "depth": 1,
+            "forecast_expected": 34.22619820984203,
+            "old": [
+              51,
+              2147
+            ],
+            "p": 0.09943015495900884
+          },
+          {
+            "agrees": true,
+            "bin": 1,
+            "census_slots": 713,
+            "depth": 2,
+            "forecast_expected": 12.033598073657489,
+            "old": [
+              3,
+              770
+            ],
+            "p": 0.012653064704824739
+          },
+          {
+            "agrees": true,
+            "bin": 1,
+            "census_slots": 551,
+            "depth": 3,
+            "forecast_expected": 2.157730678818229,
+            "old": [
+              0,
+              559
+            ],
+            "p": 0.1386100376469823
+          },
+          {
+            "agrees": true,
+            "bin": 1,
+            "census_slots": 333,
+            "depth": 4,
+            "forecast_expected": 255.61425760260363,
+            "old": [
+              299,
+              365
+            ],
+            "p": 0.09211916179371427
+          },
+          {
+            "agrees": true,
+            "bin": 2,
+            "census_slots": 12307,
+            "depth": 0,
+            "forecast_expected": 332.1261687443451,
+            "old": [
+              312,
+              12507
+            ],
+            "p": 0.31211146087346553
+          },
+          {
+            "agrees": true,
+            "bin": 2,
+            "census_slots": 1886,
+            "depth": 1,
+            "forecast_expected": 49.64953529241186,
+            "old": [
+              52,
+              1798
+            ],
+            "p": 0.6306736157031598
+          },
+          {
+            "agrees": true,
+            "bin": 2,
+            "census_slots": 1346,
+            "depth": 2,
+            "forecast_expected": 38.725328750489005,
+            "old": [
+              27,
+              1230
+            ],
+            "p": 0.2729018965288589
+          },
+          {
+            "agrees": true,
+            "bin": 2,
+            "census_slots": 926,
+            "depth": 3,
+            "forecast_expected": 4.8627229707015625,
+            "old": [
+              9,
+              887
+            ],
+            "p": 0.23163997151000237
+          },
+          {
+            "agrees": true,
+            "bin": 2,
+            "census_slots": 749,
+            "depth": 4,
+            "forecast_expected": 491.57757416505007,
+            "old": [
+              470,
+              730
+            ],
+            "p": 0.6149747917542212
+          },
+          {
+            "agrees": true,
+            "bin": 2,
+            "census_slots": 1218,
+            "depth": 5,
+            "forecast_expected": 898.9456251592819,
+            "old": [
+              989,
+              1280
+            ],
+            "p": 0.04418823750776276
+          },
+          {
+            "agrees": false,
+            "bin": 3,
+            "census_slots": 28339,
+            "depth": 0,
+            "forecast_expected": 460.21373939352407,
+            "old": [
+              785,
+              28498
+            ],
+            "p": 3.362694251220949e-20
+          },
+          {
+            "agrees": true,
+            "bin": 3,
+            "census_slots": 3239,
+            "depth": 1,
+            "forecast_expected": 86.02485333882153,
+            "old": [
+              56,
+              3140
+            ],
+            "p": 0.018217426146396456
+          },
+          {
+            "agrees": true,
+            "bin": 3,
+            "census_slots": 890,
+            "depth": 2,
+            "forecast_expected": 18.716490937699245,
+            "old": [
+              12,
+              865
+            ],
+            "p": 0.25300342248379704
+          },
+          {
+            "agrees": true,
+            "bin": 3,
+            "census_slots": 976,
+            "depth": 3,
+            "forecast_expected": 6.278904909288266,
+            "old": [
+              0,
+              933
+            ],
+            "p": 0.01412798557723955
+          },
+          {
+            "agrees": true,
+            "bin": 3,
+            "census_slots": 1000,
+            "depth": 4,
+            "forecast_expected": 608.3118896977785,
+            "old": [
+              573,
+              992
+            ],
+            "p": 0.16328031322271175
+          },
+          {
+            "agrees": true,
+            "bin": 3,
+            "census_slots": 2420,
+            "depth": 5,
+            "forecast_expected": 1643.6736372521825,
+            "old": [
+              1630,
+              2436
+            ],
+            "p": 0.4539077825226916
+          },
+          {
+            "agrees": false,
+            "bin": 4,
+            "census_slots": 51644,
+            "depth": 0,
+            "forecast_expected": 821.4089427863923,
+            "old": [
+              1109,
+              51641
+            ],
+            "p": 3.870622042490643e-11
+          },
+          {
+            "agrees": false,
+            "bin": 4,
+            "census_slots": 7447,
+            "depth": 1,
+            "forecast_expected": 222.18199293275242,
+            "old": [
+              155,
+              7463
+            ],
+            "p": 0.0004235981059661779
+          },
+          {
+            "agrees": true,
+            "bin": 4,
+            "census_slots": 4218,
+            "depth": 2,
+            "forecast_expected": 100.22810918185569,
+            "old": [
+              106,
+              4226
+            ],
+            "p": 0.6942090763505611
+          },
+          {
+            "agrees": true,
+            "bin": 4,
+            "census_slots": 3445,
+            "depth": 3,
+            "forecast_expected": 38.44104095943882,
+            "old": [
+              23,
+              3487
+            ],
+            "p": 0.04271933960166929
+          },
+          {
+            "agrees": false,
+            "bin": 4,
+            "census_slots": 2456,
+            "depth": 4,
+            "forecast_expected": 1209.7588613818236,
+            "old": [
+              1119,
+              2459
+            ],
+            "p": 0.008455545141236913
+          },
+          {
+            "agrees": true,
+            "bin": 4,
+            "census_slots": 4518,
+            "depth": 5,
+            "forecast_expected": 2590.844435913838,
+            "old": [
+              2547,
+              4452
+            ],
+            "p": 0.8974028248298911
+          },
+          {
+            "agrees": false,
+            "bin": 5,
+            "census_slots": 136576,
+            "depth": 0,
+            "forecast_expected": 2895.4795232783076,
+            "old": [
+              2201,
+              136306
+            ],
+            "p": 1.8656612239129348e-22
+          },
+          {
+            "agrees": false,
+            "bin": 5,
+            "census_slots": 9180,
+            "depth": 1,
+            "forecast_expected": 258.59782313820597,
+            "old": [
+              130,
+              9432
+            ],
+            "p": 6.738461502662438e-12
+          },
+          {
+            "agrees": true,
+            "bin": 5,
+            "census_slots": 1154,
+            "depth": 2,
+            "forecast_expected": 25.21721364889948,
+            "old": [
+              20,
+              1203
+            ],
+            "p": 0.35508485093657083
+          },
+          {
+            "agrees": true,
+            "bin": 5,
+            "census_slots": 322,
+            "depth": 3,
+            "forecast_expected": 5.69974435063815,
+            "old": [
+              2,
+              306
+            ],
+            "p": 0.2037835726846282
+          }
+        ]
+      }
+    },
+    "method": "text-census expected counts versus885 table, pooled two-proportion z",
+    "report_only": true
+  },
+  "passed": true,
+  "roundtrip_messages": {
+    "AK03_A22": 144,
+    "AW03_A22": 144,
+    "I_ARC": 144,
+    "K0P": 144,
+    "K_N1": 144,
+    "W_N1": 144
+  }
+}
