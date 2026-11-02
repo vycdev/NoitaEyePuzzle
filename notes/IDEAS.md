@@ -20246,3 +20246,25 @@ Step877 isolates bank, frame and pending-letter naming on fresh paired synthetic
 |Tier|Hypothesis / expected observation|Test|Result|Numerical receipt|
 |---|---|---|---|---|
 |1|Naming alone or a conditioned bank may reproduce rotating-reader late returns on K0's frame.|Eight BFN cells, two texts, actual759 nulls and whole-rule controls.|UNCLEAR — READER_MIXED|LATE5/CMm5 FSL,SB3L: 000:3/11,0/0; 001:9/9,32/84; 010:24/3,0/0; 011:31/9,113/34; 100:1/1,0/0; 101:75/6,116/21; 110:1/0,0/0; 111:166/10,269/32; see [report](READER_SPLIT_20261102.md).|
+
+
+# Step878 Tier1 handoff
+
+The planner's875 tally agrees exactly, but no intervention matched closure dose (ANATOMY_NOT_MATCHED). AS diagnostics reach the S2 band, but no setting qualifies at5% selection MAPW, so the law main is barred (CANNOT_REACH at the selection prerequisite); no readable unknown text, Eye fit, family exclusion or recovery-gate credit.
+
+|Tier|Idea|Result|Evidence|
+|---|---|---|---|
+|1|Return-site anatomy at matched closure dose|ANATOMY_NOT_MATCHED; unmatched cells ungraded|[Report](ALIGNED_ANCESTRY_20261102.md), [plans](../results/aligned_ancestry_20261102/PLANS.json)|
+|1|Site-free aligned document ancestry on C1/G3L|CANNOT_REACH; law-main selection blocked, diagnostic pilot only|[Census](../results/aligned_ancestry_20261102/CENSUS.json), [final](../results/aligned_ancestry_20261102/FINAL.json)|
+
+No shared weights or ledger changed. Strip law/W/q/tie target/matching/framing are post hoc.
+
+NEXT: Construct a feasibility-aware run proposal that matches per-bin closure dose before repeating site anatomy.
+
+
+No readable unknown text appeared. The comparison of fixed and rotating letter names stopped because it needed more data for its decision rule, while fresh synthetic trials showed that a three-letter naming window worked without any delay in the actions and still missed the Eye gap conditions.
+
+|Tier|Hypothesis / test|Observation|Result|
+|---|---|---|---|
+|1|Rotating letter naming on identical K/W action tapes, B1, two frames and two source texts;128 pilot/cell/text;main forbidden by power gate|UNPOWERED;full results in [report](NAMING_WINDOW_20261102.md)|UNCLEAR:conditional synthetic generator label;no Eye fit or gate credit|
+|1|Separate action delay d0–4 from earlier-letter naming window w0/1/2/3/5;512 grid/cell plus fresh1024 confirmation|ESCAPES;selected G0W3,G1W3,G2W3;own nulls512/cell|UNCLEAR:post-hoc exposed menus/thresholds and Eye-site source prior;planner review owns weight changes|
