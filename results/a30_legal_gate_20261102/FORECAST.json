@@ -1,0 +1,42 @@
+{
+  "forecasts": {
+    "B2": {
+      "conservative_rate": 1005878.954102097,
+      "extrapolation_not_bound": true,
+      "gate8_two_worker_hours": 21.872082405140613,
+      "historical_workload_max_included": true,
+      "ideal_future_workers": 2,
+      "label": "FAST_ENOUGH",
+      "null_full_words": 19347955107,
+      "old932_hours": 56.76160273438226,
+      "plant_full_words": 19347955107,
+      "rate_max": 2672293.755364315,
+      "rate_min": 1508818.4311531454,
+      "shards": 16,
+      "speedup_needed_for44": 1,
+      "speedup_over932_minrate": 4.527212636848966,
+      "stage2_gate8_two_worker_hours": 20.623124871379282,
+      "workload_source": "Maximum over pinned932, stage2timing and stage3pilot packets; no full-width recovery claimed"
+    },
+    "H3": {
+      "conservative_rate": 1420941.5449760554,
+      "extrapolation_not_bound": true,
+      "gate8_two_worker_hours": 13.27239618003916,
+      "historical_workload_max_included": true,
+      "ideal_future_workers": 2,
+      "label": "FAST_ENOUGH",
+      "null_full_words": 16333945525,
+      "old932_hours": 52.25131703637094,
+      "plant_full_words": 16333945525,
+      "rate_max": 4241126.040424975,
+      "rate_min": 2131412.317464083,
+      "shards": 16,
+      "speedup_needed_for44": 1,
+      "speedup_over932_minrate": 5.749394410224496,
+      "stage2_gate8_two_worker_hours": 9.62782538042541,
+      "workload_source": "Maximum over pinned932, stage2timing and stage3pilot packets; no full-width recovery claimed"
+    }
+  },
+  "formula": "(4 max plant+4 max null)/(slowest rate/1.5)/7200+0.5h",
+  "total_shards": 32
+}

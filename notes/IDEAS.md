@@ -1,3 +1,24 @@
+<!-- step936 a30-legal-gate -->
+## Daily summary — November 2, 2026 (UTC), step936
+
+We tested whether the Finnish versions of two card rules can be decoded by accepting only complete legal keys.
+All four fresh practice messages were recovered exactly, while all four controls yielded no key.
+Removing repeated setup work made the slowest timing samples 4.53 times faster for B2 and 5.75 times faster for H3 than the earlier engine.
+Both full recovery tests now have frozen drafts, and each must still pass before that rule can be tried on the Eye messages.
+No Eye text was read, and reports from the other two lanes were folded with their original limits.
+
+## Step936 — Finnish B2/H3 legality-only gates
+
+|Date / Tier / ID|Hypothesis and test|Result|Scope|
+|---|---|---|---|
+|2026-11-02 / Tier1 /936-engine|All legal A30 completions can be enumerated faster without a language score or EQ bookkeeping; exhaustive384-key catalogues/rule, stored932 replays and three injected faults.|PASS:32distinct random expansions,768finite tuples per control pass, three control passes across speed revisions; exact rank partitions; stored B2 one-key and H3 62-key sets identical.|Exact full domain retained; illegal readers alone reject. [Report](A30_LEGAL_GATE_20261102.md).|
+|2026-11-02 / Tier1 /936-B2|One supplied keyword symbol;2fresh MAP-FRAMED Finnish plants plus structural and L1 wrong-rule nulls; seal all8before grading.|LEGAL_GATE_READY engineering:plants1/1keys,one exact text each; nulls0/0keys. Full8case forecast21.872082h;4.527xslowest-rate speedup over932.|Not a full-width owner gate; draft only, no submission or Eye read.|
+|2026-11-02 / Tier1 /936-H3|Same frozen pilot, T1 wrong-rule null; accept every complete legal key and group entire texts.|LEGAL_GATE_READY engineering:plants129/60keys,one exact text each; nulls0/0keys. Full8case forecast13.272396h;5.749xslowest-rate speedup over932.|Paired two-symbol restrictions86/12 grow1.5x/5xtoone supplied symbol, without extra text. Full-width behavior unproved.|
+|2026-11-02 / Tier1 /936-checks|Independent physical decoder, exact re-encryption, finite-domain own-child SIGTERM/resume and904/759 stand-ins.|All254accepted stage0/3keys re-encrypt260858characters; resume preserves completed chunks and matches uninterrupted sets;8null certificates, failed gate blocks parent read.|No second full-domain absence enumeration; that claim relies on controlled pinned engine. No owner-gate credit, weights or Tier2 promotion.|
+|936-U1 / unstarted|Lane3 runs the frozen H3 A30 legality gate after the existing long-job queue.|UNSTARTED; earned draft only.|Single next agent-only task; do not start here.|
+
+<!-- /step936 a30-legal-gate -->
+
 <!-- step932 short-rule-map -->
 ## Daily summary — November 2, 2026 (UTC), step932
 
@@ -21195,3 +21216,47 @@ No new independent cipher SIGNAL/Tier2 promotion, no readable Eye text, no owner
 
 NEXT: Implement C3's synthetic encoder/inverse controls and apply the same16-key shifted repeat-rich screen before considering a recovery pilot.
 
+
+
+## Folded lane handoff — step934_IDEAS_ROWS
+
+# Step934 Tier1 rows — Marathon60, lane2
+
+Readable synthetic prose was recovered exactly in all6 pilot plants and all4 E1 gate plants, with0/10 readable matched904/759 nulls and0caps. No Eye array was read or fitted; the earned frozen E1 Eye-run package is ready for one later task.
+
+|Tier1 idea|Hypothesis / test|Result / scope|Receipt|
+|---|---|---|---|
+|934-catalogue|Twelve small-key map-first machines, six unused personas,6 scoped NEW/6 extensions; C3 disclosed carry-over|All12 encoders/inverses built; shared known DIFF carrier credited; no worldwide/new-family novelty claim|results/marathon60_20261102/PROPOSALS.md; NOVELTY_REVIEW.json|
+|934-N1|16-key unchanged930 shifted-repeat screen plus82-difference support|SCREEN_SURVIVES;47/288 rich,82/82 permitted differences,0doubles; finite conditional screen, no Eye inference|results/marathon60_20261102/SCREEN.json; SCREEN_RECOUNT.json|
+|934-N2|16-key unchanged930 shifted-repeat screen plus82-difference support|SCREEN_SURVIVES;93/288 rich,82/82 permitted differences,0doubles; finite conditional screen, no Eye inference|results/marathon60_20261102/SCREEN.json; SCREEN_RECOUNT.json|
+|934-N3|16-key unchanged930 shifted-repeat screen plus82-difference support|SCREEN_SURVIVES;246/288 rich,82/82 permitted differences,0doubles; finite conditional screen, no Eye inference|results/marathon60_20261102/SCREEN.json; SCREEN_RECOUNT.json|
+|934-N4|16-key unchanged930 shifted-repeat screen plus82-difference support|SCREEN_SURVIVES;2/288 rich,82/82 permitted differences,0doubles; finite conditional screen, no Eye inference|results/marathon60_20261102/SCREEN.json; SCREEN_RECOUNT.json|
+|934-N5|16-key unchanged930 shifted-repeat screen plus82-difference support|SCREEN_SURVIVES;2/288 rich,82/82 permitted differences,0doubles; finite conditional screen, no Eye inference|results/marathon60_20261102/SCREEN.json; SCREEN_RECOUNT.json|
+|934-N6|16-key unchanged930 shifted-repeat screen plus82-difference support|SCREEN_SURVIVES;93/288 rich,82/82 permitted differences,0doubles; finite conditional screen, no Eye inference|results/marathon60_20261102/SCREEN.json; SCREEN_RECOUNT.json|
+|934-N7|16-key unchanged930 shifted-repeat screen plus82-difference support|SCREEN_SURVIVES;240/288 rich,82/82 permitted differences,0doubles; finite conditional screen, no Eye inference|results/marathon60_20261102/SCREEN.json; SCREEN_RECOUNT.json|
+|934-E1|16-key unchanged930 shifted-repeat screen plus82-difference support|SCREEN_SURVIVES;287/288 rich,82/82 permitted differences,0doubles; finite conditional screen, no Eye inference|results/marathon60_20261102/SCREEN.json; SCREEN_RECOUNT.json|
+|934-E2|16-key unchanged930 shifted-repeat screen plus82-difference support|SCREEN_SURVIVES;247/288 rich,82/82 permitted differences,0doubles; finite conditional screen, no Eye inference|results/marathon60_20261102/SCREEN.json; SCREEN_RECOUNT.json|
+|934-E3|16-key unchanged930 shifted-repeat screen plus82-difference support|SCREEN_SURVIVES;284/288 rich,82/82 permitted differences,0doubles; finite conditional screen, no Eye inference|results/marathon60_20261102/SCREEN.json; SCREEN_RECOUNT.json|
+|934-E4|16-key unchanged930 shifted-repeat screen plus82-difference support|SCREEN_SURVIVES;281/288 rich,82/82 permitted differences,0doubles; finite conditional screen, no Eye inference|results/marathon60_20261102/SCREEN.json; SCREEN_RECOUNT.json|
+|934-E5|16-key unchanged930 shifted-repeat screen plus82-difference support|SCREEN_SURVIVES;286/288 rich,82/82 permitted differences,0doubles; finite conditional screen, no Eye inference|results/marathon60_20261102/SCREEN.json; SCREEN_RECOUNT.json|
+|934-C3|16-key unchanged930 shifted-repeat screen plus82-difference support|MAP_POOR;0/288 rich,82/82 permitted differences,0doubles; finite conditional screen, no Eye inference|results/marathon60_20261102/SCREEN.json; SCREEN_RECOUNT.json|
+|934-pilot|Whole-domain ciphertext-only E1/E5/E3, map-framed maximum-five classes,120s caps, unchanged917 A27v3/904 T-only|All3 PILOT_RECOVERS:2/2 exact1027 each; six nulls0legal/readable;0caps. Costs .054633/.110860/.050920s via16 disjoint shards; all costs independently recounted|results/marathon60_20261102/COST.json; PILOT_RESULT.json; PILOT_RECOUNT.json|
+|934-gate|Best-ranked E1 frozen four-plant owner gate, fresh books/seeds and904/759 map-preserving nulls|GATE_PASSES4/4exact1027; nulls0/4readable,0caps; all7992 pilot/gate legal plant decodes recounted; exact ngram/admitted sets and independent physical replay|results/marathon60_20261102/GATE_RESULT.json; GATE_RECOUNT.json|
+|934-map-report|Report only: true-key uniqueness among full legal decodes agreeing at repeated plaintext passages|FALSE every plant; E1 retains729 keys/plant; E5 2133/27; E3 729/729. No pruning or new generic equal-text test|results/marathon60_20261102/PILOT_RESULT.json; GATE_RESULT.json|
+|934-repair/package|Early null verifier included weak windows; fresh controls/seeds, then later-run package stand-ins|0lost strong windows; six fresh known-key/null/fault controls pass. Two package revisions each exact1027 and0/4 readable nulls; raw/actual Eye access0|results/marathon60_20261102/REPAIRS.json; EYE_RUN_M60.md; PACKAGE_STANDIN.json|
+
+Report: notes/MARATHON60_20261102.md. No family weights, generic equal-plaintext credit, shared ledger/map/AGENTS edit or actual Eye SIGNAL. Bulk is ignored with SHA/size manifest; machine minutes in BUDGET.json.
+
+NEXT: Run the frozen E1 Eye package once on the existing authenticated framed933 array with four certified904/759 nulls and the reserved naming statistic.
+
+
+## Folded lane handoff — step935_IDEAS_ROWS
+
+The joint solver recovered neither fresh prose plant when every action map was known and the labels and reader bank were hidden. The matched null produced no complete candidate; the tied-action pilot stopped at its required prerequisite and the separate B2 gate remained running.
+
+|Tier|Hypothesis and expected observation|Test|Result|Numerical line|
+|---|---|---|---|---|
+|1|Known per-letter actions suffice for a no-crib whole key, enabling a tied-action prior.|Two fresh924-framed prose plants, all actions supplied; labels/readers/origin hidden; matched kernel null.|UNCLEAR — ACTIONS_NOT_ENOUGH; capped search is not exclusion.|Plants0/2 SAT at300.029/299.996s; nullUNKNOWN at109.693s;18/18+36/36 on all3packets.|
+|1|Reader supply isolates the residual initial-label search wall.|Same two plants with true reader bank/origin also supplied, labels hidden.|UNCLEAR; exact rows and independent audit in task report.|UNKNOWN 240.219s/37186nodes; UNKNOWN 240.288s/40544nodes|
+
+Report: notes/ARC_TIED_ACTIONS_20261102.md. Receipts: results/arc_tied_actions_20261102/. No recovery gate, Eye access or request submission.
