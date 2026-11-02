@@ -1,0 +1,92 @@
+{
+  "author": "Same author for new sampler/decoder/orchestration; existing784 detector independently authored.",
+  "faults": [
+    {
+      "label": "FAILED_CONTROL",
+      "name": "P outside W",
+      "reason": "P outside W"
+    },
+    {
+      "label": "FAILED_CONTROL",
+      "name": "support chosen by outcome",
+      "reason": "outcome support"
+    },
+    {
+      "label": "FAILED_CONTROL",
+      "name": "null matched to wrong machine",
+      "reason": "wrong null machine"
+    },
+    {
+      "label": "FAILED_CONTROL",
+      "name": "wrong text",
+      "reason": "wrong text"
+    },
+    {
+      "label": "FAILED_CONTROL",
+      "name": "delay off by one",
+      "reason": "delay off by one"
+    },
+    {
+      "label": "FAILED_CONTROL",
+      "name": "capped closure counter flagged",
+      "reason": "capped closure counter"
+    },
+    {
+      "label": "FAILED_CONTROL",
+      "name": "silent closure cap reported exact",
+      "reason": "silent capped closure counter"
+    }
+  ],
+  "full_path_label": "BRIDGE_MIXED",
+  "independent_decoder": true,
+  "independent_detector": true,
+  "labels": [
+    {
+      "actual": "FAILED_CONTROL",
+      "expected": "FAILED_CONTROL"
+    },
+    {
+      "actual": "INCOMPLETE",
+      "expected": "INCOMPLETE"
+    },
+    {
+      "actual": "UNPOWERED",
+      "expected": "UNPOWERED"
+    },
+    {
+      "actual": "NOT_BUILT",
+      "expected": "NOT_BUILT"
+    },
+    {
+      "actual": "K0_JOINS",
+      "expected": "K0_JOINS"
+    },
+    {
+      "actual": "K0_CANNOT",
+      "expected": "K0_CANNOT"
+    },
+    {
+      "actual": "TEXT_ONLY",
+      "expected": "TEXT_ONLY"
+    },
+    {
+      "actual": "BRIDGE_MIXED",
+      "expected": "BRIDGE_MIXED"
+    }
+  ],
+  "packets": 400,
+  "passed": true,
+  "per_cell": 8,
+  "real_report_roundtrip": true,
+  "semantic_delay_supplement": {
+    "actual_reencode": true,
+    "cipher_changed": true,
+    "label": "FAILED_CONTROL",
+    "own_null": true,
+    "passed": true,
+    "reason": "delay off by one",
+    "rendered_report": "Verdict: FAILED_CONTROL\n\n|Cell|n|CMm5|LATE5|Omega placement|\n|---|---:|---:|---:|---:|\n",
+    "wrong_packet_hash": "d886d057895ea63d1c929b3e0fc2b03e8e7885201067da125bfe94b8e1164077"
+  },
+  "source_checks": 24
+}

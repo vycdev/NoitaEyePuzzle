@@ -1,10 +1,51 @@
-## Daily summary — November 2, 2026 (UTC), step866
+## Daily summary — November 2, 2026 (UTC), step870
 
-We gave the leading letter-dependent machine a lawful small swap support that includes every site its frame requires.
-All 128 initial keys built successfully and decoded 131,456 artificial characters without neighbouring duplicate symbols.
-The trial checks showed that the study could distinguish the planned outcomes, so we completed the full comparison and its random controls.
-The smaller support increased late matches without improving the overall structural match.
-No readable Eye text appeared, and the pending handoffs were folded with their original qualifications intact.
+We tested whether keeping swaps in one small continuous area helps a candidate cipher reproduce the late matches.
+All 128 initial keys built and decoded their artificial messages correctly.
+The full comparison covered twenty-four combinations and an existing reference, using balanced English and Finnish texts.
+The small swap area improved late matches, while the delayed reader combination produced the largest gains, so the study did not change any family weights.
+No readable unknown text appeared, and inherited input and counting issues were documented and corrected before fresh credited trials.
+
+<!-- step870 k0-arc-bridge -->
+## Step870 — K0 short-arc and reader-delay bridge
+
+|Date / Tier / ID|Question / method|Result / evidence|Scope|
+|---|---|---|---|
+|2026-11-02 / Tier1 /870-dose|Historical866 realized support size, span and cycles; exact binomial intervals.|Full descriptive dose table and posthoc display buckets retained.|No gate or selection use.|
+|2026-11-02 / Tier1 /870-law|K0Q root0 cycle prefix,14F/13N, mandatory P inside; integer constructive conditional frame law.|128/128 built,0caps,131456 independently decoded characters,0doubles; price30.506EN/49.621FI bits under uniform-shuffle prior.|Not finite PRNG seed-image entropy or recovered key bits.|
+|2026-11-02 / Tier1 /870-main|24 bridge cells plus I_ARC;1024 paired trials each; selected own nulls512 each.|BRIDGE_MIXED; [Report](K0_ARC_BRIDGE_20261102.md).|Conditional map/sites; no Eye fit or automatic weight/recovery credit.|
+|2026-11-02 / Tier1 /870-controls|8 balanced packets/cell/null through final label/report; independent decoder/detector; whole-rule pilot128.|400 fresh rehearsal packets; all required faults rejected; power1.0000/0.9995 at stated alternatives.|Initial nonallowlisted committed topology lookup and closure cap logged; fresh credited draws after fixes.|
+|2026-11-02 / Tier1 /870-I_ARC|1024 synthetic blocks; separate EN/FI and gaps retained.|CMm5 52; LATE5 306; S2 median 74.0.|Fresh cohort; no missing-as-zero.|
+|2026-11-02 / Tier1 /870-I_ARC_NULL|512 synthetic blocks; separate EN/FI and gaps retained.|CMm5 0; LATE5 0; S2 median 21.0.|Fresh cohort; no missing-as-zero.|
+|2026-11-02 / Tier1 /870-K0P_D0_FIXED_F1L|1024 synthetic blocks; separate EN/FI and gaps retained.|CMm5 6; LATE5 9; S2 median 45.0.|Fresh cohort; no missing-as-zero.|
+|2026-11-02 / Tier1 /870-K0P_D0_FIXED_FSL|1024 synthetic blocks; separate EN/FI and gaps retained.|CMm5 12; LATE5 26; S2 median 51.0.|Fresh cohort; no missing-as-zero.|
+|2026-11-02 / Tier1 /870-K0P_D0_FIXED_SB3L|1024 synthetic blocks; separate EN/FI and gaps retained.|CMm5 0; LATE5 1; S2 median 70.0.|Fresh cohort; no missing-as-zero.|
+|2026-11-02 / Tier1 /870-K0P_D0_IRREG_F1L|1024 synthetic blocks; separate EN/FI and gaps retained.|CMm5 0; LATE5 38; S2 median 125.0.|Fresh cohort; no missing-as-zero.|
+|2026-11-02 / Tier1 /870-K0P_D0_IRREG_FSL|1024 synthetic blocks; separate EN/FI and gaps retained.|CMm5 0; LATE5 7; S2 median 146.0.|Fresh cohort; no missing-as-zero.|
+|2026-11-02 / Tier1 /870-K0P_D0_IRREG_SB3L|1024 synthetic blocks; separate EN/FI and gaps retained.|CMm5 0; LATE5 0; S2 median 173.0.|Fresh cohort; no missing-as-zero.|
+|2026-11-02 / Tier1 /870-K0P_D3_FIXED_F1L|1024 synthetic blocks; separate EN/FI and gaps retained.|CMm5 12; LATE5 4; S2 median 54.0.|Fresh cohort; no missing-as-zero.|
+|2026-11-02 / Tier1 /870-K0P_D3_FIXED_FSL|1024 synthetic blocks; separate EN/FI and gaps retained.|CMm5 12; LATE5 13; S2 median 61.0.|Fresh cohort; no missing-as-zero.|
+|2026-11-02 / Tier1 /870-K0P_D3_FIXED_SB3L|1024 synthetic blocks; separate EN/FI and gaps retained.|CMm5 0; LATE5 0; S2 median 84.0.|Fresh cohort; no missing-as-zero.|
+|2026-11-02 / Tier1 /870-K0P_D3_IRREG_F1L|1024 synthetic blocks; separate EN/FI and gaps retained.|CMm5 10; LATE5 124; S2 median 57.0.|Fresh cohort; no missing-as-zero.|
+|2026-11-02 / Tier1 /870-K0P_D3_IRREG_FSL|1024 synthetic blocks; separate EN/FI and gaps retained.|CMm5 10; LATE5 182; S2 median 73.5.|Fresh cohort; no missing-as-zero.|
+|2026-11-02 / Tier1 /870-K0P_D3_IRREG_SB3L|1024 synthetic blocks; separate EN/FI and gaps retained.|CMm5 45; LATE5 276; S2 median 83.0.|Fresh cohort; no missing-as-zero.|
+|2026-11-02 / Tier1 /870-K0Q_D0_FIXED_F1L|1024 synthetic blocks; separate EN/FI and gaps retained.|CMm5 18; LATE5 47; S2 median 92.0.|Fresh cohort; no missing-as-zero.|
+|2026-11-02 / Tier1 /870-K0Q_D0_FIXED_F1L_NULL|512 synthetic blocks; separate EN/FI and gaps retained.|CMm5 0; LATE5 3; S2 median 29.0.|Fresh cohort; no missing-as-zero.|
+|2026-11-02 / Tier1 /870-K0Q_D0_FIXED_FSL|1024 synthetic blocks; separate EN/FI and gaps retained.|CMm5 9; LATE5 58; S2 median 109.0.|Fresh cohort; no missing-as-zero.|
+|2026-11-02 / Tier1 /870-K0Q_D0_FIXED_SB3L|1024 synthetic blocks; separate EN/FI and gaps retained.|CMm5 0; LATE5 7; S2 median 129.0.|Fresh cohort; no missing-as-zero.|
+|2026-11-02 / Tier1 /870-K0Q_D0_IRREG_F1L|1024 synthetic blocks; separate EN/FI and gaps retained.|CMm5 0; LATE5 38; S2 median 125.0.|Fresh cohort; no missing-as-zero.|
+|2026-11-02 / Tier1 /870-K0Q_D0_IRREG_FSL|1024 synthetic blocks; separate EN/FI and gaps retained.|CMm5 0; LATE5 7; S2 median 146.0.|Fresh cohort; no missing-as-zero.|
+|2026-11-02 / Tier1 /870-K0Q_D0_IRREG_SB3L|1024 synthetic blocks; separate EN/FI and gaps retained.|CMm5 0; LATE5 0; S2 median 173.0.|Fresh cohort; no missing-as-zero.|
+|2026-11-02 / Tier1 /870-K0Q_D3_FIXED_F1L|1024 synthetic blocks; separate EN/FI and gaps retained.|CMm5 8; LATE5 13; S2 median 101.0.|Fresh cohort; no missing-as-zero.|
+|2026-11-02 / Tier1 /870-K0Q_D3_FIXED_FSL|1024 synthetic blocks; separate EN/FI and gaps retained.|CMm5 6; LATE5 17; S2 median 117.0.|Fresh cohort; no missing-as-zero.|
+|2026-11-02 / Tier1 /870-K0Q_D3_FIXED_SB3L|1024 synthetic blocks; separate EN/FI and gaps retained.|CMm5 0; LATE5 0; S2 median 143.0.|Fresh cohort; no missing-as-zero.|
+|2026-11-02 / Tier1 /870-K0Q_D3_IRREG_F1L|1024 synthetic blocks; separate EN/FI and gaps retained.|CMm5 10; LATE5 124; S2 median 57.0.|Fresh cohort; no missing-as-zero.|
+|2026-11-02 / Tier1 /870-K0Q_D3_IRREG_FSL|1024 synthetic blocks; separate EN/FI and gaps retained.|CMm5 10; LATE5 182; S2 median 73.5.|Fresh cohort; no missing-as-zero.|
+|2026-11-02 / Tier1 /870-K0Q_D3_IRREG_SB3L|1024 synthetic blocks; separate EN/FI and gaps retained.|CMm5 45; LATE5 276; S2 median 83.0.|Fresh cohort; no missing-as-zero.|
+|870-U1 / unstarted|Isolate the independent bank, +1 frame and rotating naming on fresh synthetic plants under the frozen bridge detector.|UNBUILT; not started.|No current work or credit.|
+|870-U2 / unstarted|Derive source-conditioned returns including active original guards.|UNBUILT; not started.|No current work or credit.|
+|870-U3 / unstarted|Replicate on untouched public books and roots.|UNBUILT; not started.|No current work or credit.|
+|870-U4 / unstarted|Quantify finite TC109 seed-image conditioning separately from the shuffle prior.|UNBUILT; not started.|No current work or credit.|
 
 <!-- step866 lawful-k0-support-parity -->
 ## Step866 — lawful K0 short-support parity
@@ -20050,3 +20091,58 @@ Report: [DIFFERENTIAL_SUBSTRING_CANDIDATES_REBUILD_20261101.md](../DIFFERENTIAL_
 The preceding unchanged handoff says "One serial worker". The committed [administrative concurrency qualification](../results/marathon49_20261101/DELIVERY_QUALIFICATION.md), commit `44e2490e8f2968b647fb7b1b3fe9e741283e69ab`, records initial read-only batches of THREE concurrent administrative calls, above the requested two. No whole-run two-process compliance is claimed; scientific screens were unselected/unrun. Its 2/2 supervised probe/audit collection and 700.304276 conservative CPU seconds are retained. This is distinct from step860's SIX-call initial batch and grants neither run completion/cadence.
 
 Qualification source SHA256 `856e3e99796d7b89413d111d3a418a8c0960737884afafa8ecbdd2220362d4d2`, blob `35f13493a0a07d0433203fa3627ef61788f7a39f`. For the unchanged step859 relative handoff link, the integrated [report](DIFFERENTIAL_SUBSTRING_CANDIDATES_REBUILD_20261101.md) remains authoritative.
+
+
+## Administrative step870 fold of step867_IDEAS_ROWS
+
+Source `notes/pending/step867_IDEAS_ROWS.md`; SHA256 `da1176e033d2a7f4f31275d8267dc2f40c0a61e323ade943b6a9cccc327275fd`; source commit `1aa6cd97d7389ea099d8edf517a5ac986bb324b3`. Retained as supplied, with relative links adjusted; no independent review or new scientific credit.
+
+# Step867 Tier1 handoff — lane2
+
+The full-key I_ARC control recovered every character in six synthetic English/Finnish cases, but the first unknown-action rung did not complete at full size. This measures the solver’s wall, changes no family weights, and gives no Eye-run or recovery-gate credit.
+
+|Step|Tier|Idea / scope|Result|Evidence|
+|---|---|---|---|---|
+|867|1|I_ARC N83/A27 full-key R0, two pilots plus four fresh plants|6/6 exact texts, exact independent re-encryption; two full-key nulls rejected|[Report](ARC_SOLVER_LADDER_20261102.md)|
+|867|1|I_ARC supplied labels/bank/origin, unknown actions, no LM|WALL_AT_R1; 0/2 witnesses at 600s/case; no family-weight change|[Receipts](../results/arc_solver_ladder_20261102/FINAL.json)|
+|867|1|Same R1 at adapted N23/A11 and N41/A20; supplied-action sufficiency probes|See explicit censored timings and bits; no recovery-gate credit|[Report](ARC_SOLVER_LADDER_20261102.md)|
+
+The smallest tested supplied-action set that unlocks exact plaintext on both original pilots is 25 of 27 actions, 752.770095 nominal bits, leaving 2 unknown actions. This is a tested sufficiency bound, not an information-theoretic minimum.
+
+NEXT: Build bidirectional card-path domain propagation for fresh I_ARC plants with labels, bank and origin supplied, validated first against tiny exhaustive catalogues.
+
+
+## Administrative step870 fold of step869_IDEAS_ROWS
+
+Source `notes/pending/step869_IDEAS_ROWS.md`; SHA256 `56fb8ee20c0eb626037290c46436802d55b91951aecde183a4b7c36e7c2d65a8`; source commit `9dc9ffa0954b4811b48b5a55fe9647b2438e8ee2`. Retained as supplied, with relative links adjusted; no independent review or new scientific credit.
+
+# Step869 pending Tier1 rows — lane3
+
+No readable unknown text appeared. The exact iid kernel and a four-clock bound rule out the requested expected short-gap region for all FIFO depths of at least three, while finite lower-depth bank searches find no eligible sampler and trigger the mandated NO_BANK_FOUND exit with no score change.
+
+|Step|Hypothesis / expected observation / test|Result|Numerical receipt|
+|---|---|---|---|
+|869a|Exact reader-residue DP predicts fixed-key iid gaps2–12; independently exhaustive local-word composition must agree.|NOTHING for a kernel discrepancy; exact kernel validated.|441 fresh stationary plus1224 startup prime-size controls;32 full-size native checks per kernel;64 fresh SB3L source packets. notes/ARC_GAP_KERNEL_20261102.md|
+|869b|A lawful independent bank/support under stationary iid FIFO>=3 can put gaps2/3/4 in2..8/3..15/18..34.|NOTHING for this iid subfamily; exact partial exclusion only.|Finite bound2 E[G2]+E[G3]>=34.294/41.111 forA27/A30, versus target maximum31; startup included.0/1000000 exact prior hits each; iid prior mass is provably0, not inferred from zero trials.|
+|869c|A simple or optimised bank at lower FIFO depth reaches the region and can proceed to a late-match cohort.|UNCLEAR globally; NO_BANK_FOUND in this finite search.|2176 settings×8 keys;48 finite confirmations×64 fresh keys;0 region means. Best finite gap234=9.537/15.416/17.774 atA27 and12.332/16.667/15.416 atA30. Stages3/4 skipped as directed; no I_BANK, cohort p values or score movement.|
+
+Gap2, gap4 and gap9 and the bank optimisation are post hoc. Everything is conditional on the map/sites being plaintext equalities; no raw Eye read/hash, unknown-key Eye run, readable solution, recovered key bits, Tier2 promotion or recovery-gate credit.
+
+Unbuilt, not started: source-conditioned four-clock bound; exact low-depth action-prior kernels; exact-kernel support optimisation with fixed description cost. NEXT: source-conditioned four-clock coverage bound on fresh public SB3L text without Eye fitting.
+
+
+## Administrative step870 fold of step872_IDEAS_ROWS
+
+Source `notes/pending/step872_IDEAS_ROWS.md`; SHA256 `fe1585315da7b082893e1ea9f1bf5b017c54871aea61ff0f8106c9119e4c1bb0`; source commit `6295fb3665cddcf2bda56676c9ddf0f479e4238b`. Retained as supplied, with relative links adjusted; no independent review or new scientific credit.
+
+# Step872 lane3 pending ledger rows
+
+No readable unknown text appeared; varying six language-source parsers left I_ARC above the short-gap weighted limit on both alphabets. A message-free walk matched the isolated weighted statistic approximately but missed the full gap and late-return pattern, so neither result identifies the Eye cipher.
+
+|Date / Tier / ID|Hypothesis and test|Result|
+|---|---|---|
+|2026-11-02 / Tier1 /872-source-conditioning|Uniform card-location marginals survive real text; measure the failed joint-reader/transport factorization on 256 fresh SB3L packets with eight fixed keys and a separate physical count.|NOTHING for the needed negative correction: C=+0.271/+1.622, versus at most−3.294/−10.111 at A27/A30. [Report](SOURCE_GAP_SHAPE_20261102.md).|
+|2026-11-02 / Tier1 /872-C2|Add within-word anti-lag 2/four-back factors to SB3L while holding I_ARC/K0P fixed; 128 pilot trials per six strengths, then 1,024 paired fresh selected trials and 512 own nulls.|NOTHING / SOURCE_CANNOT, conditional FIFO3 menu only. Selected rho .9 / factor 2; cost +0.00811 bits/character; I_ARC gaps 19.079/9.025/13.940, W 47.184; CMm5 56/1024, LATE5 306/1024. Planner-only eligibility Context −1 / Unknown +1; no executor score edit.|
+|2026-11-02 / Tier1 /872-S2|Non-backtracking square walk on 83 regular nonbipartite vertices, supplied copy quotient, independent charts, rare restarts; six dials, 128 pilot and 1,024 selected/reference pairs,512 own nulls.|NOTHING / WALK_MISSES. Degree 4 / 80 switches gaps2.115/15.626/10.863, W 19.856, S2 median13.0, closures118.426, CMm5/LATE5=0/0 of 1,024. Reference conditioned on quotient compatibility; two interrupted pilots excluded. No plaintext or cipher claim.|
+
+Unbuilt: independent-chart S2 ceiling; triangle-suppressed square graph with declared compatibility restart; verbatim public-phrase source-conditioned transport. All targets/gates and W are post hoc; FIFO 0..2 and other source laws remain open.

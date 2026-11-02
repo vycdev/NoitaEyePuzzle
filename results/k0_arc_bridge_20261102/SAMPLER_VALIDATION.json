@@ -1,0 +1,72 @@
+{
+  "finite": [
+    {
+      "A": 2,
+      "H": 2,
+      "N": 5,
+      "all_permutations": true,
+      "exact_counts_agree": true
+    },
+    {
+      "A": 3,
+      "H": 3,
+      "N": 7,
+      "all_permutations": true,
+      "exact_counts_agree": true
+    }
+  ],
+  "passed": true,
+  "rejection_comparison": [
+    {
+      "A": 7,
+      "H": 4,
+      "N": 23,
+      "all_pass": true,
+      "constructive": 4096,
+      "interval95": [
+        0.0045036065227562795,
+        0.004910095355266012
+      ],
+      "marginal_p": {
+        "F_to_N": 0.6813898363816071,
+        "N_visited": 0.13514009021778972,
+        "R_visited": 0.13389676837208217,
+        "crossings": 0.7443218279884845,
+        "root_type": 0.03982470131245915
+      },
+      "probability_exact": 0.004587015655464434,
+      "rate_p": 0.25270804270137387,
+      "rejection": {
+        "accepted": 2048,
+        "draws": 435415,
+        "seconds": 1.27811
+      }
+    },
+    {
+      "A": 13,
+      "H": 7,
+      "N": 41,
+      "all_pass": true,
+      "constructive": 4096,
+      "interval95": [
+        4.271439530636189e-05,
+        4.7478848820244515e-05
+      ],
+      "marginal_p": {
+        "F_to_N": 0.3032654088885851,
+        "N_visited": 0.12369640036806034,
+        "R_visited": 0.27151695205136306,
+        "crossings": 0.5354285179527596,
+        "root_type": 0.8025008413952842
+      },
+      "probability_exact": 4.672782013576021e-05,
+      "rate_p": 0.17671264738049683,
+      "rejection": {
+        "accepted": 1374,
+        "draws": 30500000,
+        "seconds": 150.314
+      }
+    }
+  ],
+  "scope": "Scaled H at smaller N; same uniform-shuffle and TC109 crossing law; integer-weight constructive choices; no deterministic seed-image equivalence claim."
+}

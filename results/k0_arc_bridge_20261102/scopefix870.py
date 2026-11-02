@@ -1,0 +1,3 @@
+from common870 import *
+z=read(D/'REPAIRS.json');z['input_scope_repairs']=[dict(utc=utc(),issue='Inherited759 topology import opened committed eye_map_source/INPUT.json for fork_pairs before the four-receipt input adapter was installed. It is not raw Eye data, but is outside this task four-receipt target-input list. Initial rehearsal/pilot retained as uncredited. Subsequent imports supply the exact frozen prefix law from an allowed866 historical synthetic source without opening INPUT.json. Fresh rehearsal870030000 and pilot870110000; law-only sampler/128 keys do not import these sources and remain valid.',fresh_rehearsal=870030000,fresh_pilot=870110000,raw_Eye_reads=0)];write(D/'REPAIRS.json',z)
+checkpoint('input_scope_repair_complete')

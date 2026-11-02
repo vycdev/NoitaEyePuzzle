@@ -1,0 +1,2 @@
+from common870 import *
+z=read(D/'REPAIRS.json');z['value_repairs'].append(dict(utc=utc(),issue='Inherited raw closure counter returns AT_LEAST69 on a rehearsal null. New uncapped native cycle enumeration, checked against separate784 detector and uncapped Python DFS. Rehearsal870010000 discarded; fresh870020000 draws. Historical sources/receipts unchanged.',fresh_base=870020000,before_pilot=True,before_main=True));write(D/'REPAIRS.json',z)
