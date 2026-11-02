@@ -1,0 +1,3348 @@
+{
+  "status": "PASS",
+  "method": "independent C++ maximal start-pair scan and graph BFS; independent clade/LCP and latent-tree bottleneck BFS",
+  "integrity_rows": 34304,
+  "recounted_rows": 1072,
+  "every_stage3_main_pass_row_recounted": 408,
+  "conditional_tree_pools": [
+    {
+      "stage": "component_pilot",
+      "arm": "ROOT_SIZES",
+      "n": 256,
+      "all_latent_BFS_match": true,
+      "all_component_memberships_match": true
+    },
+    {
+      "stage": "component_pilot",
+      "arm": "ROOT_PARTITION",
+      "n": 256,
+      "all_latent_BFS_match": true,
+      "all_component_memberships_match": true
+    },
+    {
+      "stage": "component_pilot",
+      "arm": "FULL_TOPOLOGY",
+      "n": 256,
+      "all_latent_BFS_match": true,
+      "all_component_memberships_match": true
+    },
+    {
+      "stage": "component_main",
+      "arm": "ROOT_SIZES",
+      "n": 1024,
+      "all_latent_BFS_match": true,
+      "all_component_memberships_match": true
+    },
+    {
+      "stage": "component_main",
+      "arm": "ROOT_PARTITION",
+      "n": 1024,
+      "all_latent_BFS_match": true,
+      "all_component_memberships_match": true
+    },
+    {
+      "stage": "component_main",
+      "arm": "FULL_TOPOLOGY",
+      "n": 1024,
+      "all_latent_BFS_match": true,
+      "all_component_memberships_match": true
+    }
+  ],
+  "cells": {
+    "909|factorial_pilot:TGEN_DGEN:C1": {
+      "tree_supplied": false,
+      "topology_supplied": false,
+      "depths_supplied": false,
+      "topology_component_supplied": null,
+      "integrity_n": 512,
+      "independent_recount_n": 16,
+      "selected_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "null_exact_seed_replays": 0,
+      "first_failure": {
+        "M": 305,
+        "R": 162,
+        "PASS": 22,
+        "unused": 4,
+        "J": 19
+      },
+      "languages": {
+        "en": {
+          "n": 256,
+          "MAPW": 12,
+          "share": 0.046875,
+          "books": {
+            "1400": 86,
+            "1342": 85,
+            "5186": 85
+          }
+        },
+        "fi": {
+          "n": 256,
+          "MAPW": 10,
+          "share": 0.0390625,
+          "books": {
+            "11940": 43,
+            "13691": 43,
+            "13920": 43,
+            "36190": 43,
+            "7000": 42,
+            "45046": 42
+          }
+        }
+      }
+    },
+    "909|factorial_pilot:TGEN_DGEN:G3L": {
+      "tree_supplied": false,
+      "topology_supplied": false,
+      "depths_supplied": false,
+      "topology_component_supplied": null,
+      "integrity_n": 512,
+      "independent_recount_n": 16,
+      "selected_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "null_exact_seed_replays": 0,
+      "first_failure": {
+        "M": 316,
+        "R": 148,
+        "PASS": 20,
+        "unused": 7,
+        "J": 21
+      },
+      "languages": {
+        "en": {
+          "n": 256,
+          "MAPW": 12,
+          "share": 0.046875,
+          "books": {
+            "1400": 86,
+            "1342": 85,
+            "5186": 85
+          }
+        },
+        "fi": {
+          "n": 256,
+          "MAPW": 8,
+          "share": 0.03125,
+          "books": {
+            "11940": 43,
+            "13691": 43,
+            "13920": 43,
+            "36190": 43,
+            "7000": 42,
+            "45046": 42
+          }
+        }
+      }
+    },
+    "909|factorial_pilot:TGEN_DEYE:C1": {
+      "tree_supplied": false,
+      "topology_supplied": false,
+      "depths_supplied": true,
+      "topology_component_supplied": null,
+      "integrity_n": 512,
+      "independent_recount_n": 16,
+      "selected_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "null_exact_seed_replays": 0,
+      "first_failure": {
+        "M": 300,
+        "R": 166,
+        "J": 17,
+        "PASS": 20,
+        "unused": 9
+      },
+      "languages": {
+        "en": {
+          "n": 256,
+          "MAPW": 12,
+          "share": 0.046875,
+          "books": {
+            "1400": 86,
+            "1342": 85,
+            "5186": 85
+          }
+        },
+        "fi": {
+          "n": 256,
+          "MAPW": 8,
+          "share": 0.03125,
+          "books": {
+            "11940": 43,
+            "13691": 43,
+            "13920": 43,
+            "36190": 43,
+            "7000": 42,
+            "45046": 42
+          }
+        }
+      }
+    },
+    "909|factorial_pilot:TGEN_DEYE:G3L": {
+      "tree_supplied": false,
+      "topology_supplied": false,
+      "depths_supplied": true,
+      "topology_component_supplied": null,
+      "integrity_n": 512,
+      "independent_recount_n": 16,
+      "selected_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "null_exact_seed_replays": 0,
+      "first_failure": {
+        "M": 288,
+        "R": 184,
+        "J": 16,
+        "unused": 4,
+        "PASS": 20
+      },
+      "languages": {
+        "en": {
+          "n": 256,
+          "MAPW": 13,
+          "share": 0.05078125,
+          "books": {
+            "1400": 86,
+            "1342": 85,
+            "5186": 85
+          }
+        },
+        "fi": {
+          "n": 256,
+          "MAPW": 7,
+          "share": 0.02734375,
+          "books": {
+            "11940": 43,
+            "13691": 43,
+            "13920": 43,
+            "36190": 43,
+            "7000": 42,
+            "45046": 42
+          }
+        }
+      }
+    },
+    "909|factorial_pilot:TEYE_DGEN:C1": {
+      "tree_supplied": false,
+      "topology_supplied": true,
+      "depths_supplied": false,
+      "topology_component_supplied": null,
+      "integrity_n": 512,
+      "independent_recount_n": 16,
+      "selected_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "null_exact_seed_replays": 0,
+      "first_failure": {
+        "R": 223,
+        "M": 169,
+        "PASS": 96,
+        "J": 24
+      },
+      "languages": {
+        "en": {
+          "n": 256,
+          "MAPW": 32,
+          "share": 0.125,
+          "books": {
+            "1400": 86,
+            "1342": 85,
+            "5186": 85
+          }
+        },
+        "fi": {
+          "n": 256,
+          "MAPW": 64,
+          "share": 0.25,
+          "books": {
+            "11940": 43,
+            "13691": 43,
+            "13920": 43,
+            "36190": 43,
+            "7000": 42,
+            "45046": 42
+          }
+        }
+      }
+    },
+    "909|factorial_pilot:TEYE_DGEN:G3L": {
+      "tree_supplied": false,
+      "topology_supplied": true,
+      "depths_supplied": false,
+      "topology_component_supplied": null,
+      "integrity_n": 512,
+      "independent_recount_n": 16,
+      "selected_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "null_exact_seed_replays": 0,
+      "first_failure": {
+        "M": 204,
+        "R": 194,
+        "PASS": 86,
+        "J": 27,
+        "confinement": 1
+      },
+      "languages": {
+        "en": {
+          "n": 256,
+          "MAPW": 28,
+          "share": 0.109375,
+          "books": {
+            "1400": 86,
+            "1342": 85,
+            "5186": 85
+          }
+        },
+        "fi": {
+          "n": 256,
+          "MAPW": 58,
+          "share": 0.2265625,
+          "books": {
+            "11940": 43,
+            "13691": 43,
+            "13920": 43,
+            "36190": 43,
+            "7000": 42,
+            "45046": 42
+          }
+        }
+      }
+    },
+    "909|factorial_pilot:TEYE_DEYE:C1": {
+      "tree_supplied": true,
+      "topology_supplied": true,
+      "depths_supplied": true,
+      "topology_component_supplied": null,
+      "integrity_n": 512,
+      "independent_recount_n": 16,
+      "selected_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "null_exact_seed_replays": 0,
+      "first_failure": {
+        "M": 156,
+        "R": 236,
+        "PASS": 89,
+        "J": 30,
+        "unused": 1
+      },
+      "languages": {
+        "en": {
+          "n": 256,
+          "MAPW": 35,
+          "share": 0.13671875,
+          "books": {
+            "1400": 86,
+            "1342": 85,
+            "5186": 85
+          }
+        },
+        "fi": {
+          "n": 256,
+          "MAPW": 54,
+          "share": 0.2109375,
+          "books": {
+            "11940": 43,
+            "13691": 43,
+            "13920": 43,
+            "36190": 43,
+            "7000": 42,
+            "45046": 42
+          }
+        }
+      }
+    },
+    "909|factorial_pilot:TEYE_DEYE:G3L": {
+      "tree_supplied": true,
+      "topology_supplied": true,
+      "depths_supplied": true,
+      "topology_component_supplied": null,
+      "integrity_n": 512,
+      "independent_recount_n": 16,
+      "selected_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "null_exact_seed_replays": 0,
+      "first_failure": {
+        "J": 31,
+        "R": 221,
+        "PASS": 94,
+        "M": 165,
+        "largest": 1
+      },
+      "languages": {
+        "en": {
+          "n": 256,
+          "MAPW": 40,
+          "share": 0.15625,
+          "books": {
+            "1400": 86,
+            "1342": 85,
+            "5186": 85
+          }
+        },
+        "fi": {
+          "n": 256,
+          "MAPW": 54,
+          "share": 0.2109375,
+          "books": {
+            "11940": 43,
+            "13691": 43,
+            "13920": 43,
+            "36190": 43,
+            "7000": 42,
+            "45046": 42
+          }
+        }
+      }
+    },
+    "909|factorial_main:TGEN_DGEN:C1": {
+      "tree_supplied": false,
+      "topology_supplied": false,
+      "depths_supplied": false,
+      "topology_component_supplied": null,
+      "integrity_n": 1024,
+      "independent_recount_n": 16,
+      "selected_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "null_exact_seed_replays": 0,
+      "first_failure": {
+        "R": 279,
+        "M": 664,
+        "J": 36,
+        "PASS": 39,
+        "unused": 6
+      },
+      "languages": {
+        "en": {
+          "n": 512,
+          "MAPW": 23,
+          "share": 0.044921875,
+          "books": {
+            "1400": 171,
+            "1342": 171,
+            "5186": 170
+          }
+        },
+        "fi": {
+          "n": 512,
+          "MAPW": 16,
+          "share": 0.03125,
+          "books": {
+            "11940": 86,
+            "13691": 86,
+            "13920": 85,
+            "36190": 85,
+            "7000": 85,
+            "45046": 85
+          }
+        }
+      }
+    },
+    "909|factorial_main:TGEN_DGEN:G3L": {
+      "tree_supplied": false,
+      "topology_supplied": false,
+      "depths_supplied": false,
+      "topology_component_supplied": null,
+      "integrity_n": 1024,
+      "independent_recount_n": 16,
+      "selected_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "null_exact_seed_replays": 0,
+      "first_failure": {
+        "R": 281,
+        "M": 671,
+        "PASS": 34,
+        "J": 27,
+        "unused": 11
+      },
+      "languages": {
+        "en": {
+          "n": 512,
+          "MAPW": 19,
+          "share": 0.037109375,
+          "books": {
+            "1400": 171,
+            "1342": 171,
+            "5186": 170
+          }
+        },
+        "fi": {
+          "n": 512,
+          "MAPW": 15,
+          "share": 0.029296875,
+          "books": {
+            "11940": 86,
+            "13691": 86,
+            "13920": 85,
+            "36190": 85,
+            "7000": 85,
+            "45046": 85
+          }
+        }
+      }
+    },
+    "909|factorial_main:TGEN_DEYE:C1": {
+      "tree_supplied": false,
+      "topology_supplied": false,
+      "depths_supplied": true,
+      "topology_component_supplied": null,
+      "integrity_n": 1024,
+      "independent_recount_n": 16,
+      "selected_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "null_exact_seed_replays": 0,
+      "first_failure": {
+        "M": 620,
+        "R": 315,
+        "PASS": 44,
+        "J": 38,
+        "unused": 7
+      },
+      "languages": {
+        "en": {
+          "n": 512,
+          "MAPW": 23,
+          "share": 0.044921875,
+          "books": {
+            "1400": 171,
+            "1342": 171,
+            "5186": 170
+          }
+        },
+        "fi": {
+          "n": 512,
+          "MAPW": 21,
+          "share": 0.041015625,
+          "books": {
+            "11940": 86,
+            "13691": 86,
+            "13920": 85,
+            "36190": 85,
+            "7000": 85,
+            "45046": 85
+          }
+        }
+      }
+    },
+    "909|factorial_main:TGEN_DEYE:G3L": {
+      "tree_supplied": false,
+      "topology_supplied": false,
+      "depths_supplied": true,
+      "topology_component_supplied": null,
+      "integrity_n": 1024,
+      "independent_recount_n": 16,
+      "selected_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "null_exact_seed_replays": 0,
+      "first_failure": {
+        "R": 330,
+        "M": 616,
+        "unused": 7,
+        "PASS": 32,
+        "J": 38,
+        "confinement": 1
+      },
+      "languages": {
+        "en": {
+          "n": 512,
+          "MAPW": 15,
+          "share": 0.029296875,
+          "books": {
+            "1400": 171,
+            "1342": 171,
+            "5186": 170
+          }
+        },
+        "fi": {
+          "n": 512,
+          "MAPW": 17,
+          "share": 0.033203125,
+          "books": {
+            "11940": 86,
+            "13691": 86,
+            "13920": 85,
+            "36190": 85,
+            "7000": 85,
+            "45046": 85
+          }
+        }
+      }
+    },
+    "909|factorial_main:TEYE_DGEN:C1": {
+      "tree_supplied": false,
+      "topology_supplied": true,
+      "depths_supplied": false,
+      "topology_component_supplied": null,
+      "integrity_n": 1024,
+      "independent_recount_n": 16,
+      "selected_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "null_exact_seed_replays": 0,
+      "first_failure": {
+        "M": 390,
+        "R": 407,
+        "J": 53,
+        "PASS": 174
+      },
+      "languages": {
+        "en": {
+          "n": 512,
+          "MAPW": 61,
+          "share": 0.119140625,
+          "books": {
+            "1400": 171,
+            "1342": 171,
+            "5186": 170
+          }
+        },
+        "fi": {
+          "n": 512,
+          "MAPW": 113,
+          "share": 0.220703125,
+          "books": {
+            "11940": 86,
+            "13691": 86,
+            "13920": 85,
+            "36190": 85,
+            "7000": 85,
+            "45046": 85
+          }
+        }
+      }
+    },
+    "909|factorial_main:TEYE_DGEN:G3L": {
+      "tree_supplied": false,
+      "topology_supplied": true,
+      "depths_supplied": false,
+      "topology_component_supplied": null,
+      "integrity_n": 1024,
+      "independent_recount_n": 16,
+      "selected_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "null_exact_seed_replays": 0,
+      "first_failure": {
+        "M": 375,
+        "R": 403,
+        "PASS": 184,
+        "J": 60,
+        "confinement": 2
+      },
+      "languages": {
+        "en": {
+          "n": 512,
+          "MAPW": 60,
+          "share": 0.1171875,
+          "books": {
+            "1400": 171,
+            "1342": 171,
+            "5186": 170
+          }
+        },
+        "fi": {
+          "n": 512,
+          "MAPW": 124,
+          "share": 0.2421875,
+          "books": {
+            "11940": 86,
+            "13691": 86,
+            "13920": 85,
+            "36190": 85,
+            "7000": 85,
+            "45046": 85
+          }
+        }
+      }
+    },
+    "909|factorial_main:TEYE_DEYE:C1": {
+      "tree_supplied": true,
+      "topology_supplied": true,
+      "depths_supplied": true,
+      "topology_component_supplied": null,
+      "integrity_n": 1024,
+      "independent_recount_n": 16,
+      "selected_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "null_exact_seed_replays": 0,
+      "first_failure": {
+        "M": 311,
+        "J": 55,
+        "PASS": 167,
+        "R": 490,
+        "unused": 1
+      },
+      "languages": {
+        "en": {
+          "n": 512,
+          "MAPW": 69,
+          "share": 0.134765625,
+          "books": {
+            "1400": 171,
+            "1342": 171,
+            "5186": 170
+          }
+        },
+        "fi": {
+          "n": 512,
+          "MAPW": 98,
+          "share": 0.19140625,
+          "books": {
+            "11940": 86,
+            "13691": 86,
+            "13920": 85,
+            "36190": 85,
+            "7000": 85,
+            "45046": 85
+          }
+        }
+      }
+    },
+    "909|factorial_main:TEYE_DEYE:G3L": {
+      "tree_supplied": true,
+      "topology_supplied": true,
+      "depths_supplied": true,
+      "topology_component_supplied": null,
+      "integrity_n": 1024,
+      "independent_recount_n": 16,
+      "selected_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "null_exact_seed_replays": 0,
+      "first_failure": {
+        "M": 303,
+        "R": 482,
+        "PASS": 171,
+        "J": 68
+      },
+      "languages": {
+        "en": {
+          "n": 512,
+          "MAPW": 67,
+          "share": 0.130859375,
+          "books": {
+            "1400": 171,
+            "1342": 171,
+            "5186": 170
+          }
+        },
+        "fi": {
+          "n": 512,
+          "MAPW": 104,
+          "share": 0.203125,
+          "books": {
+            "11940": 86,
+            "13691": 86,
+            "13920": 85,
+            "36190": 85,
+            "7000": 85,
+            "45046": 85
+          }
+        }
+      }
+    },
+    "909|factorial_main_null:TGEN_DGEN:C1_NULL": {
+      "tree_supplied": false,
+      "topology_supplied": false,
+      "depths_supplied": false,
+      "topology_component_supplied": null,
+      "integrity_n": 1024,
+      "independent_recount_n": 16,
+      "selected_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "null_exact_seed_replays": 16,
+      "first_failure": {
+        "J": 33,
+        "M": 730,
+        "R": 222,
+        "unused": 26,
+        "confinement": 13
+      },
+      "languages": {
+        "en": {
+          "n": 512,
+          "MAPW": 0,
+          "share": 0.0,
+          "books": {
+            "1400": 171,
+            "1342": 171,
+            "5186": 170
+          }
+        },
+        "fi": {
+          "n": 512,
+          "MAPW": 0,
+          "share": 0.0,
+          "books": {
+            "11940": 86,
+            "13691": 86,
+            "13920": 85,
+            "36190": 85,
+            "7000": 85,
+            "45046": 85
+          }
+        }
+      }
+    },
+    "909|factorial_main_null:TGEN_DGEN:G3L_NULL": {
+      "tree_supplied": false,
+      "topology_supplied": false,
+      "depths_supplied": false,
+      "topology_component_supplied": null,
+      "integrity_n": 1024,
+      "independent_recount_n": 16,
+      "selected_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "null_exact_seed_replays": 16,
+      "first_failure": {
+        "R": 226,
+        "M": 730,
+        "unused": 27,
+        "confinement": 15,
+        "J": 24,
+        "largest": 2
+      },
+      "languages": {
+        "en": {
+          "n": 512,
+          "MAPW": 0,
+          "share": 0.0,
+          "books": {
+            "1400": 171,
+            "1342": 171,
+            "5186": 170
+          }
+        },
+        "fi": {
+          "n": 512,
+          "MAPW": 0,
+          "share": 0.0,
+          "books": {
+            "11940": 86,
+            "13691": 86,
+            "13920": 85,
+            "36190": 85,
+            "7000": 85,
+            "45046": 85
+          }
+        }
+      }
+    },
+    "909|factorial_main_null:TGEN_DEYE:C1_NULL": {
+      "tree_supplied": false,
+      "topology_supplied": false,
+      "depths_supplied": true,
+      "topology_component_supplied": null,
+      "integrity_n": 1024,
+      "independent_recount_n": 16,
+      "selected_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "null_exact_seed_replays": 16,
+      "first_failure": {
+        "M": 672,
+        "R": 263,
+        "confinement": 16,
+        "unused": 32,
+        "J": 37,
+        "largest": 4
+      },
+      "languages": {
+        "en": {
+          "n": 512,
+          "MAPW": 0,
+          "share": 0.0,
+          "books": {
+            "1400": 171,
+            "1342": 171,
+            "5186": 170
+          }
+        },
+        "fi": {
+          "n": 512,
+          "MAPW": 0,
+          "share": 0.0,
+          "books": {
+            "11940": 86,
+            "13691": 86,
+            "13920": 85,
+            "36190": 85,
+            "7000": 85,
+            "45046": 85
+          }
+        }
+      }
+    },
+    "909|factorial_main_null:TGEN_DEYE:G3L_NULL": {
+      "tree_supplied": false,
+      "topology_supplied": false,
+      "depths_supplied": true,
+      "topology_component_supplied": null,
+      "integrity_n": 1024,
+      "independent_recount_n": 16,
+      "selected_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "null_exact_seed_replays": 16,
+      "first_failure": {
+        "R": 251,
+        "M": 693,
+        "confinement": 15,
+        "unused": 30,
+        "J": 33,
+        "largest": 2
+      },
+      "languages": {
+        "en": {
+          "n": 512,
+          "MAPW": 0,
+          "share": 0.0,
+          "books": {
+            "1400": 171,
+            "1342": 171,
+            "5186": 170
+          }
+        },
+        "fi": {
+          "n": 512,
+          "MAPW": 0,
+          "share": 0.0,
+          "books": {
+            "11940": 86,
+            "13691": 86,
+            "13920": 85,
+            "36190": 85,
+            "7000": 85,
+            "45046": 85
+          }
+        }
+      }
+    },
+    "909|factorial_main_null:TEYE_DGEN:C1_NULL": {
+      "tree_supplied": false,
+      "topology_supplied": true,
+      "depths_supplied": false,
+      "topology_component_supplied": null,
+      "integrity_n": 1024,
+      "independent_recount_n": 16,
+      "selected_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "null_exact_seed_replays": 16,
+      "first_failure": {
+        "M": 475,
+        "R": 332,
+        "unused": 97,
+        "confinement": 70,
+        "J": 47,
+        "largest": 3
+      },
+      "languages": {
+        "en": {
+          "n": 512,
+          "MAPW": 0,
+          "share": 0.0,
+          "books": {
+            "1400": 171,
+            "1342": 171,
+            "5186": 170
+          }
+        },
+        "fi": {
+          "n": 512,
+          "MAPW": 0,
+          "share": 0.0,
+          "books": {
+            "11940": 86,
+            "13691": 86,
+            "13920": 85,
+            "36190": 85,
+            "7000": 85,
+            "45046": 85
+          }
+        }
+      }
+    },
+    "909|factorial_main_null:TEYE_DGEN:G3L_NULL": {
+      "tree_supplied": false,
+      "topology_supplied": true,
+      "depths_supplied": false,
+      "topology_component_supplied": null,
+      "integrity_n": 1024,
+      "independent_recount_n": 16,
+      "selected_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "null_exact_seed_replays": 16,
+      "first_failure": {
+        "M": 463,
+        "R": 325,
+        "confinement": 74,
+        "unused": 95,
+        "J": 60,
+        "largest": 7
+      },
+      "languages": {
+        "en": {
+          "n": 512,
+          "MAPW": 0,
+          "share": 0.0,
+          "books": {
+            "1400": 171,
+            "1342": 171,
+            "5186": 170
+          }
+        },
+        "fi": {
+          "n": 512,
+          "MAPW": 0,
+          "share": 0.0,
+          "books": {
+            "11940": 86,
+            "13691": 86,
+            "13920": 85,
+            "36190": 85,
+            "7000": 85,
+            "45046": 85
+          }
+        }
+      }
+    },
+    "909|factorial_main_null:TEYE_DEYE:C1_NULL": {
+      "tree_supplied": true,
+      "topology_supplied": true,
+      "depths_supplied": true,
+      "topology_component_supplied": null,
+      "integrity_n": 1024,
+      "independent_recount_n": 16,
+      "selected_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "null_exact_seed_replays": 16,
+      "first_failure": {
+        "M": 381,
+        "J": 59,
+        "R": 406,
+        "confinement": 62,
+        "unused": 111,
+        "largest": 5
+      },
+      "languages": {
+        "en": {
+          "n": 512,
+          "MAPW": 0,
+          "share": 0.0,
+          "books": {
+            "1400": 171,
+            "1342": 171,
+            "5186": 170
+          }
+        },
+        "fi": {
+          "n": 512,
+          "MAPW": 0,
+          "share": 0.0,
+          "books": {
+            "11940": 86,
+            "13691": 86,
+            "13920": 85,
+            "36190": 85,
+            "7000": 85,
+            "45046": 85
+          }
+        }
+      }
+    },
+    "909|factorial_main_null:TEYE_DEYE:G3L_NULL": {
+      "tree_supplied": true,
+      "topology_supplied": true,
+      "depths_supplied": true,
+      "topology_component_supplied": null,
+      "integrity_n": 1024,
+      "independent_recount_n": 16,
+      "selected_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "null_exact_seed_replays": 16,
+      "first_failure": {
+        "M": 382,
+        "R": 411,
+        "confinement": 64,
+        "unused": 96,
+        "J": 65,
+        "largest": 6
+      },
+      "languages": {
+        "en": {
+          "n": 512,
+          "MAPW": 0,
+          "share": 0.0,
+          "books": {
+            "1400": 171,
+            "1342": 171,
+            "5186": 170
+          }
+        },
+        "fi": {
+          "n": 512,
+          "MAPW": 0,
+          "share": 0.0,
+          "books": {
+            "11940": 86,
+            "13691": 86,
+            "13920": 85,
+            "36190": 85,
+            "7000": 85,
+            "45046": 85
+          }
+        }
+      }
+    },
+    "component_pilot:ROOT_SIZES:C1": {
+      "tree_supplied": false,
+      "topology_supplied": false,
+      "depths_supplied": false,
+      "topology_component_supplied": "ROOT_SIZES",
+      "integrity_n": 256,
+      "independent_recount_n": 16,
+      "selected_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "null_exact_seed_replays": 0,
+      "first_failure": {
+        "R": 101,
+        "M": 126,
+        "J": 13,
+        "PASS": 16
+      },
+      "languages": {
+        "en": {
+          "n": 128,
+          "MAPW": 10,
+          "share": 0.078125,
+          "books": {
+            "1400": 43,
+            "1342": 43,
+            "5186": 42
+          }
+        },
+        "fi": {
+          "n": 128,
+          "MAPW": 6,
+          "share": 0.046875,
+          "books": {
+            "11940": 22,
+            "13691": 22,
+            "13920": 21,
+            "36190": 21,
+            "7000": 21,
+            "45046": 21
+          }
+        }
+      }
+    },
+    "component_pilot:ROOT_SIZES:G3L": {
+      "tree_supplied": false,
+      "topology_supplied": false,
+      "depths_supplied": false,
+      "topology_component_supplied": "ROOT_SIZES",
+      "integrity_n": 256,
+      "independent_recount_n": 16,
+      "selected_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "null_exact_seed_replays": 0,
+      "first_failure": {
+        "R": 108,
+        "M": 128,
+        "J": 6,
+        "PASS": 11,
+        "unused": 3
+      },
+      "languages": {
+        "en": {
+          "n": 128,
+          "MAPW": 4,
+          "share": 0.03125,
+          "books": {
+            "1400": 43,
+            "1342": 43,
+            "5186": 42
+          }
+        },
+        "fi": {
+          "n": 128,
+          "MAPW": 7,
+          "share": 0.0546875,
+          "books": {
+            "11940": 22,
+            "13691": 22,
+            "13920": 21,
+            "36190": 21,
+            "7000": 21,
+            "45046": 21
+          }
+        }
+      }
+    },
+    "component_pilot:ROOT_PARTITION:C1": {
+      "tree_supplied": false,
+      "topology_supplied": false,
+      "depths_supplied": false,
+      "topology_component_supplied": "ROOT_PARTITION",
+      "integrity_n": 256,
+      "independent_recount_n": 16,
+      "selected_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "null_exact_seed_replays": 0,
+      "first_failure": {
+        "J": 10,
+        "R": 106,
+        "M": 120,
+        "PASS": 16,
+        "unused": 4
+      },
+      "languages": {
+        "en": {
+          "n": 128,
+          "MAPW": 10,
+          "share": 0.078125,
+          "books": {
+            "1400": 43,
+            "1342": 43,
+            "5186": 42
+          }
+        },
+        "fi": {
+          "n": 128,
+          "MAPW": 6,
+          "share": 0.046875,
+          "books": {
+            "11940": 22,
+            "13691": 22,
+            "13920": 21,
+            "36190": 21,
+            "7000": 21,
+            "45046": 21
+          }
+        }
+      }
+    },
+    "component_pilot:ROOT_PARTITION:G3L": {
+      "tree_supplied": false,
+      "topology_supplied": false,
+      "depths_supplied": false,
+      "topology_component_supplied": "ROOT_PARTITION",
+      "integrity_n": 256,
+      "independent_recount_n": 16,
+      "selected_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "null_exact_seed_replays": 0,
+      "first_failure": {
+        "M": 137,
+        "R": 82,
+        "J": 11,
+        "PASS": 20,
+        "unused": 6
+      },
+      "languages": {
+        "en": {
+          "n": 128,
+          "MAPW": 14,
+          "share": 0.109375,
+          "books": {
+            "1400": 43,
+            "1342": 43,
+            "5186": 42
+          }
+        },
+        "fi": {
+          "n": 128,
+          "MAPW": 6,
+          "share": 0.046875,
+          "books": {
+            "11940": 22,
+            "13691": 22,
+            "13920": 21,
+            "36190": 21,
+            "7000": 21,
+            "45046": 21
+          }
+        }
+      }
+    },
+    "component_pilot:FULL_TOPOLOGY:C1": {
+      "tree_supplied": false,
+      "topology_supplied": true,
+      "depths_supplied": false,
+      "topology_component_supplied": "FULL_TOPOLOGY",
+      "integrity_n": 256,
+      "independent_recount_n": 16,
+      "selected_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "null_exact_seed_replays": 0,
+      "first_failure": {
+        "R": 151,
+        "PASS": 26,
+        "M": 67,
+        "J": 12
+      },
+      "languages": {
+        "en": {
+          "n": 128,
+          "MAPW": 19,
+          "share": 0.1484375,
+          "books": {
+            "1400": 43,
+            "1342": 43,
+            "5186": 42
+          }
+        },
+        "fi": {
+          "n": 128,
+          "MAPW": 7,
+          "share": 0.0546875,
+          "books": {
+            "11940": 22,
+            "13691": 22,
+            "13920": 21,
+            "36190": 21,
+            "7000": 21,
+            "45046": 21
+          }
+        }
+      }
+    },
+    "component_pilot:FULL_TOPOLOGY:G3L": {
+      "tree_supplied": false,
+      "topology_supplied": true,
+      "depths_supplied": false,
+      "topology_component_supplied": "FULL_TOPOLOGY",
+      "integrity_n": 256,
+      "independent_recount_n": 16,
+      "selected_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "null_exact_seed_replays": 0,
+      "first_failure": {
+        "M": 64,
+        "J": 11,
+        "R": 154,
+        "PASS": 27
+      },
+      "languages": {
+        "en": {
+          "n": 128,
+          "MAPW": 22,
+          "share": 0.171875,
+          "books": {
+            "1400": 43,
+            "1342": 43,
+            "5186": 42
+          }
+        },
+        "fi": {
+          "n": 128,
+          "MAPW": 5,
+          "share": 0.0390625,
+          "books": {
+            "11940": 22,
+            "13691": 22,
+            "13920": 21,
+            "36190": 21,
+            "7000": 21,
+            "45046": 21
+          }
+        }
+      }
+    },
+    "component_main:ROOT_SIZES:C1": {
+      "tree_supplied": false,
+      "topology_supplied": false,
+      "depths_supplied": false,
+      "topology_component_supplied": "ROOT_SIZES",
+      "integrity_n": 1024,
+      "independent_recount_n": 64,
+      "selected_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        22,
+        63,
+        110,
+        121,
+        162,
+        176,
+        205,
+        213,
+        232,
+        237,
+        244,
+        303,
+        344,
+        352,
+        382,
+        422,
+        439,
+        452,
+        464,
+        478,
+        486,
+        490,
+        502,
+        522,
+        533,
+        542,
+        566,
+        586,
+        602,
+        616,
+        650,
+        688,
+        706,
+        754,
+        779,
+        794,
+        798,
+        845,
+        856,
+        866,
+        872,
+        896,
+        903,
+        910,
+        934,
+        960,
+        988,
+        994
+      ],
+      "null_exact_seed_replays": 0,
+      "first_failure": {
+        "R": 401,
+        "M": 534,
+        "J": 29,
+        "PASS": 48,
+        "unused": 12
+      },
+      "languages": {
+        "en": {
+          "n": 512,
+          "MAPW": 37,
+          "share": 0.072265625,
+          "books": {
+            "1400": 171,
+            "1342": 171,
+            "5186": 170
+          }
+        },
+        "fi": {
+          "n": 512,
+          "MAPW": 11,
+          "share": 0.021484375,
+          "books": {
+            "11940": 86,
+            "13691": 86,
+            "13920": 85,
+            "36190": 85,
+            "7000": 85,
+            "45046": 85
+          }
+        }
+      }
+    },
+    "component_main:ROOT_SIZES:G3L": {
+      "tree_supplied": false,
+      "topology_supplied": false,
+      "depths_supplied": false,
+      "topology_component_supplied": "ROOT_SIZES",
+      "integrity_n": 1024,
+      "independent_recount_n": 56,
+      "selected_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        48,
+        122,
+        178,
+        188,
+        200,
+        213,
+        214,
+        220,
+        244,
+        396,
+        406,
+        419,
+        423,
+        481,
+        488,
+        490,
+        526,
+        533,
+        537,
+        578,
+        590,
+        610,
+        619,
+        622,
+        642,
+        682,
+        706,
+        717,
+        724,
+        729,
+        798,
+        851,
+        852,
+        858,
+        902,
+        934,
+        940,
+        946,
+        982,
+        1000
+      ],
+      "null_exact_seed_replays": 0,
+      "first_failure": {
+        "M": 503,
+        "J": 40,
+        "R": 423,
+        "unused": 18,
+        "PASS": 40
+      },
+      "languages": {
+        "en": {
+          "n": 512,
+          "MAPW": 30,
+          "share": 0.05859375,
+          "books": {
+            "1400": 171,
+            "1342": 171,
+            "5186": 170
+          }
+        },
+        "fi": {
+          "n": 512,
+          "MAPW": 10,
+          "share": 0.01953125,
+          "books": {
+            "11940": 86,
+            "13691": 86,
+            "13920": 85,
+            "36190": 85,
+            "7000": 85,
+            "45046": 85
+          }
+        }
+      }
+    },
+    "component_main:ROOT_PARTITION:C1": {
+      "tree_supplied": false,
+      "topology_supplied": false,
+      "depths_supplied": false,
+      "topology_component_supplied": "ROOT_PARTITION",
+      "integrity_n": 1024,
+      "independent_recount_n": 76,
+      "selected_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        30,
+        46,
+        106,
+        132,
+        137,
+        139,
+        172,
+        185,
+        214,
+        223,
+        236,
+        244,
+        251,
+        272,
+        295,
+        331,
+        334,
+        392,
+        412,
+        418,
+        428,
+        436,
+        437,
+        440,
+        481,
+        521,
+        537,
+        543,
+        562,
+        566,
+        581,
+        592,
+        605,
+        628,
+        652,
+        664,
+        692,
+        699,
+        704,
+        707,
+        736,
+        738,
+        780,
+        788,
+        789,
+        816,
+        820,
+        836,
+        857,
+        876,
+        880,
+        906,
+        918,
+        919,
+        947,
+        952,
+        955,
+        997,
+        1005,
+        1010
+      ],
+      "null_exact_seed_replays": 0,
+      "first_failure": {
+        "M": 536,
+        "R": 373,
+        "PASS": 63,
+        "J": 40,
+        "unused": 12
+      },
+      "languages": {
+        "en": {
+          "n": 512,
+          "MAPW": 38,
+          "share": 0.07421875,
+          "books": {
+            "1400": 171,
+            "1342": 171,
+            "5186": 170
+          }
+        },
+        "fi": {
+          "n": 512,
+          "MAPW": 25,
+          "share": 0.048828125,
+          "books": {
+            "11940": 86,
+            "13691": 86,
+            "13920": 85,
+            "36190": 85,
+            "7000": 85,
+            "45046": 85
+          }
+        }
+      }
+    },
+    "component_main:ROOT_PARTITION:G3L": {
+      "tree_supplied": false,
+      "topology_supplied": false,
+      "depths_supplied": false,
+      "topology_component_supplied": "ROOT_PARTITION",
+      "integrity_n": 1024,
+      "independent_recount_n": 62,
+      "selected_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        22,
+        33,
+        68,
+        82,
+        85,
+        142,
+        214,
+        237,
+        251,
+        253,
+        256,
+        268,
+        278,
+        307,
+        319,
+        358,
+        415,
+        439,
+        442,
+        460,
+        472,
+        508,
+        552,
+        561,
+        600,
+        610,
+        621,
+        657,
+        665,
+        677,
+        688,
+        690,
+        706,
+        732,
+        764,
+        784,
+        814,
+        819,
+        820,
+        886,
+        910,
+        940,
+        961,
+        980,
+        1009,
+        1010
+      ],
+      "null_exact_seed_replays": 0,
+      "first_failure": {
+        "M": 514,
+        "R": 415,
+        "PASS": 48,
+        "J": 39,
+        "unused": 8
+      },
+      "languages": {
+        "en": {
+          "n": 512,
+          "MAPW": 30,
+          "share": 0.05859375,
+          "books": {
+            "1400": 171,
+            "1342": 171,
+            "5186": 170
+          }
+        },
+        "fi": {
+          "n": 512,
+          "MAPW": 18,
+          "share": 0.03515625,
+          "books": {
+            "11940": 86,
+            "13691": 86,
+            "13920": 85,
+            "36190": 85,
+            "7000": 85,
+            "45046": 85
+          }
+        }
+      }
+    },
+    "component_main:FULL_TOPOLOGY:C1": {
+      "tree_supplied": false,
+      "topology_supplied": true,
+      "depths_supplied": false,
+      "topology_component_supplied": "FULL_TOPOLOGY",
+      "integrity_n": 1024,
+      "independent_recount_n": 120,
+      "selected_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        17,
+        38,
+        43,
+        69,
+        104,
+        130,
+        134,
+        135,
+        148,
+        152,
+        154,
+        158,
+        160,
+        194,
+        196,
+        209,
+        214,
+        219,
+        220,
+        222,
+        224,
+        232,
+        238,
+        250,
+        258,
+        261,
+        267,
+        279,
+        286,
+        310,
+        327,
+        352,
+        368,
+        370,
+        372,
+        386,
+        392,
+        404,
+        407,
+        411,
+        412,
+        427,
+        430,
+        431,
+        436,
+        446,
+        459,
+        480,
+        482,
+        501,
+        511,
+        536,
+        554,
+        556,
+        569,
+        593,
+        595,
+        598,
+        607,
+        614,
+        638,
+        646,
+        656,
+        673,
+        693,
+        706,
+        711,
+        712,
+        718,
+        730,
+        751,
+        758,
+        760,
+        768,
+        770,
+        771,
+        796,
+        801,
+        813,
+        816,
+        818,
+        820,
+        826,
+        855,
+        856,
+        862,
+        863,
+        867,
+        879,
+        898,
+        899,
+        904,
+        933,
+        934,
+        952,
+        963,
+        964,
+        974,
+        979,
+        982,
+        990,
+        991,
+        1016,
+        1018
+      ],
+      "null_exact_seed_replays": 0,
+      "first_failure": {
+        "M": 284,
+        "R": 597,
+        "PASS": 107,
+        "J": 35,
+        "unused": 1
+      },
+      "languages": {
+        "en": {
+          "n": 512,
+          "MAPW": 69,
+          "share": 0.134765625,
+          "books": {
+            "1400": 171,
+            "1342": 171,
+            "5186": 170
+          }
+        },
+        "fi": {
+          "n": 512,
+          "MAPW": 38,
+          "share": 0.07421875,
+          "books": {
+            "11940": 86,
+            "13691": 86,
+            "13920": 85,
+            "36190": 85,
+            "7000": 85,
+            "45046": 85
+          }
+        }
+      }
+    },
+    "component_main:FULL_TOPOLOGY:G3L": {
+      "tree_supplied": false,
+      "topology_supplied": true,
+      "depths_supplied": false,
+      "topology_component_supplied": "FULL_TOPOLOGY",
+      "integrity_n": 1024,
+      "independent_recount_n": 118,
+      "selected_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        24,
+        52,
+        53,
+        62,
+        63,
+        74,
+        109,
+        112,
+        122,
+        129,
+        134,
+        140,
+        141,
+        147,
+        152,
+        166,
+        172,
+        184,
+        196,
+        216,
+        219,
+        223,
+        224,
+        232,
+        255,
+        264,
+        267,
+        272,
+        276,
+        278,
+        279,
+        280,
+        286,
+        295,
+        296,
+        311,
+        312,
+        328,
+        335,
+        379,
+        382,
+        394,
+        406,
+        412,
+        419,
+        432,
+        436,
+        441,
+        442,
+        471,
+        508,
+        511,
+        514,
+        520,
+        522,
+        524,
+        526,
+        531,
+        532,
+        535,
+        544,
+        547,
+        556,
+        560,
+        576,
+        579,
+        586,
+        590,
+        606,
+        620,
+        633,
+        650,
+        678,
+        694,
+        700,
+        705,
+        724,
+        730,
+        734,
+        737,
+        754,
+        770,
+        772,
+        773,
+        776,
+        788,
+        789,
+        816,
+        828,
+        844,
+        854,
+        865,
+        923,
+        928,
+        934,
+        939,
+        968,
+        992,
+        998,
+        1004,
+        1012,
+        1021
+      ],
+      "null_exact_seed_replays": 0,
+      "first_failure": {
+        "M": 287,
+        "R": 606,
+        "J": 29,
+        "PASS": 102
+      },
+      "languages": {
+        "en": {
+          "n": 512,
+          "MAPW": 70,
+          "share": 0.13671875,
+          "books": {
+            "1400": 171,
+            "1342": 171,
+            "5186": 170
+          }
+        },
+        "fi": {
+          "n": 512,
+          "MAPW": 32,
+          "share": 0.0625,
+          "books": {
+            "11940": 86,
+            "13691": 86,
+            "13920": 85,
+            "36190": 85,
+            "7000": 85,
+            "45046": 85
+          }
+        }
+      }
+    },
+    "component_main_null:ROOT_SIZES:C1_NULL": {
+      "tree_supplied": false,
+      "topology_supplied": false,
+      "depths_supplied": false,
+      "topology_component_supplied": "ROOT_SIZES",
+      "integrity_n": 1024,
+      "independent_recount_n": 16,
+      "selected_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "null_exact_seed_replays": 16,
+      "first_failure": {
+        "R": 323,
+        "M": 613,
+        "J": 29,
+        "unused": 42,
+        "largest": 1,
+        "confinement": 16
+      },
+      "languages": {
+        "en": {
+          "n": 512,
+          "MAPW": 0,
+          "share": 0.0,
+          "books": {
+            "1400": 171,
+            "1342": 171,
+            "5186": 170
+          }
+        },
+        "fi": {
+          "n": 512,
+          "MAPW": 0,
+          "share": 0.0,
+          "books": {
+            "11940": 86,
+            "13691": 86,
+            "13920": 85,
+            "36190": 85,
+            "7000": 85,
+            "45046": 85
+          }
+        }
+      }
+    },
+    "component_main_null:ROOT_SIZES:G3L_NULL": {
+      "tree_supplied": false,
+      "topology_supplied": false,
+      "depths_supplied": false,
+      "topology_component_supplied": "ROOT_SIZES",
+      "integrity_n": 1024,
+      "independent_recount_n": 16,
+      "selected_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "null_exact_seed_replays": 16,
+      "first_failure": {
+        "M": 591,
+        "J": 34,
+        "R": 345,
+        "confinement": 14,
+        "unused": 40
+      },
+      "languages": {
+        "en": {
+          "n": 512,
+          "MAPW": 0,
+          "share": 0.0,
+          "books": {
+            "1400": 171,
+            "1342": 171,
+            "5186": 170
+          }
+        },
+        "fi": {
+          "n": 512,
+          "MAPW": 0,
+          "share": 0.0,
+          "books": {
+            "11940": 86,
+            "13691": 86,
+            "13920": 85,
+            "36190": 85,
+            "7000": 85,
+            "45046": 85
+          }
+        }
+      }
+    },
+    "component_main_null:ROOT_PARTITION:C1_NULL": {
+      "tree_supplied": false,
+      "topology_supplied": false,
+      "depths_supplied": false,
+      "topology_component_supplied": "ROOT_PARTITION",
+      "integrity_n": 1024,
+      "independent_recount_n": 16,
+      "selected_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "null_exact_seed_replays": 16,
+      "first_failure": {
+        "M": 609,
+        "R": 314,
+        "unused": 44,
+        "J": 33,
+        "confinement": 22,
+        "largest": 2
+      },
+      "languages": {
+        "en": {
+          "n": 512,
+          "MAPW": 0,
+          "share": 0.0,
+          "books": {
+            "1400": 171,
+            "1342": 171,
+            "5186": 170
+          }
+        },
+        "fi": {
+          "n": 512,
+          "MAPW": 0,
+          "share": 0.0,
+          "books": {
+            "11940": 86,
+            "13691": 86,
+            "13920": 85,
+            "36190": 85,
+            "7000": 85,
+            "45046": 85
+          }
+        }
+      }
+    },
+    "component_main_null:ROOT_PARTITION:G3L_NULL": {
+      "tree_supplied": false,
+      "topology_supplied": false,
+      "depths_supplied": false,
+      "topology_component_supplied": "ROOT_PARTITION",
+      "integrity_n": 1024,
+      "independent_recount_n": 16,
+      "selected_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "null_exact_seed_replays": 16,
+      "first_failure": {
+        "M": 580,
+        "R": 363,
+        "J": 30,
+        "unused": 36,
+        "confinement": 15
+      },
+      "languages": {
+        "en": {
+          "n": 512,
+          "MAPW": 0,
+          "share": 0.0,
+          "books": {
+            "1400": 171,
+            "1342": 171,
+            "5186": 170
+          }
+        },
+        "fi": {
+          "n": 512,
+          "MAPW": 0,
+          "share": 0.0,
+          "books": {
+            "11940": 86,
+            "13691": 86,
+            "13920": 85,
+            "36190": 85,
+            "7000": 85,
+            "45046": 85
+          }
+        }
+      }
+    },
+    "component_main_null:FULL_TOPOLOGY:C1_NULL": {
+      "tree_supplied": false,
+      "topology_supplied": true,
+      "depths_supplied": false,
+      "topology_component_supplied": "FULL_TOPOLOGY",
+      "integrity_n": 1024,
+      "independent_recount_n": 16,
+      "selected_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "null_exact_seed_replays": 16,
+      "first_failure": {
+        "M": 327,
+        "R": 550,
+        "unused": 75,
+        "largest": 4,
+        "J": 35,
+        "confinement": 33
+      },
+      "languages": {
+        "en": {
+          "n": 512,
+          "MAPW": 0,
+          "share": 0.0,
+          "books": {
+            "1400": 171,
+            "1342": 171,
+            "5186": 170
+          }
+        },
+        "fi": {
+          "n": 512,
+          "MAPW": 0,
+          "share": 0.0,
+          "books": {
+            "11940": 86,
+            "13691": 86,
+            "13920": 85,
+            "36190": 85,
+            "7000": 85,
+            "45046": 85
+          }
+        }
+      }
+    },
+    "component_main_null:FULL_TOPOLOGY:G3L_NULL": {
+      "tree_supplied": false,
+      "topology_supplied": true,
+      "depths_supplied": false,
+      "topology_component_supplied": "FULL_TOPOLOGY",
+      "integrity_n": 1024,
+      "independent_recount_n": 16,
+      "selected_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "null_exact_seed_replays": 16,
+      "first_failure": {
+        "M": 336,
+        "R": 541,
+        "unused": 70,
+        "J": 38,
+        "confinement": 34,
+        "largest": 5
+      },
+      "languages": {
+        "en": {
+          "n": 512,
+          "MAPW": 0,
+          "share": 0.0,
+          "books": {
+            "1400": 171,
+            "1342": 171,
+            "5186": 170
+          }
+        },
+        "fi": {
+          "n": 512,
+          "MAPW": 0,
+          "share": 0.0,
+          "books": {
+            "11940": 86,
+            "13691": 86,
+            "13920": 85,
+            "36190": 85,
+            "7000": 85,
+            "45046": 85
+          }
+        }
+      }
+    }
+  },
+  "saved_tables_equal": true,
+  "pilot_controls_rebuilt": true,
+  "factorial_labels_rebuilt": {
+    "C1": {
+      "label": "TOPOLOGY_CARRIES",
+      "gap": 0.125,
+      "depth_gap_fraction": 0.0390625,
+      "topology_gap_fraction": 1.0546875
+    },
+    "G3L": {
+      "label": "TOPOLOGY_CARRIES",
+      "gap": 0.1337890625,
+      "depth_gap_fraction": -0.014598540145985401,
+      "topology_gap_fraction": 1.094890510948905
+    }
+  },
+  "step_label_rebuilt": "MAP_PRICED",
+  "hand_controls": [
+    {
+      "name": "M12_base",
+      "expected": {
+        "M": 12,
+        "R": 336,
+        "J": 112,
+        "largest": 3,
+        "unused": 6,
+        "confined": true
+      },
+      "expected_MAPW": true,
+      "actual": {
+        "M": 12,
+        "R": 336,
+        "J": 112,
+        "largest": 3,
+        "hist": {
+          "3": 112
+        },
+        "confined": true,
+        "unused": 6
+      },
+      "MAPW": true,
+      "pass": true,
+      "final_label": "CONTROL_PASS"
+    },
+    {
+      "name": "R327",
+      "expected": {
+        "M": 12,
+        "R": 327,
+        "J": 109
+      },
+      "expected_MAPW": true,
+      "actual": {
+        "M": 12,
+        "R": 327,
+        "J": 109,
+        "largest": 3,
+        "hist": {
+          "3": 109
+        },
+        "confined": true,
+        "unused": 6
+      },
+      "MAPW": true,
+      "pass": true,
+      "final_label": "CONTROL_PASS"
+    },
+    {
+      "name": "R399",
+      "expected": {
+        "M": 18,
+        "R": 399,
+        "J": 113,
+        "unused": 2
+      },
+      "expected_MAPW": true,
+      "actual": {
+        "M": 18,
+        "R": 399,
+        "J": 113,
+        "largest": 4,
+        "hist": {
+          "3": 53,
+          "4": 60
+        },
+        "confined": true,
+        "unused": 2
+      },
+      "MAPW": true,
+      "pass": true,
+      "final_label": "CONTROL_PASS"
+    },
+    {
+      "name": "J100",
+      "expected": {
+        "M": 18,
+        "R": 350,
+        "J": 100,
+        "unused": 2
+      },
+      "expected_MAPW": true,
+      "actual": {
+        "M": 18,
+        "R": 350,
+        "J": 100,
+        "largest": 4,
+        "hist": {
+          "3": 50,
+          "4": 50
+        },
+        "confined": true,
+        "unused": 2
+      },
+      "MAPW": true,
+      "pass": true,
+      "final_label": "CONTROL_PASS"
+    },
+    {
+      "name": "J122",
+      "expected": {
+        "M": 12,
+        "R": 366,
+        "J": 122
+      },
+      "expected_MAPW": true,
+      "actual": {
+        "M": 12,
+        "R": 366,
+        "J": 122,
+        "largest": 3,
+        "hist": {
+          "3": 122
+        },
+        "confined": true,
+        "unused": 6
+      },
+      "MAPW": true,
+      "pass": true,
+      "final_label": "CONTROL_PASS"
+    },
+    {
+      "name": "largest5",
+      "expected": {
+        "M": 17,
+        "R": 354,
+        "J": 102,
+        "largest": 5
+      },
+      "expected_MAPW": true,
+      "actual": {
+        "M": 17,
+        "R": 354,
+        "J": 102,
+        "largest": 5,
+        "hist": {
+          "3": 78,
+          "5": 24
+        },
+        "confined": true,
+        "unused": 6
+      },
+      "MAPW": true,
+      "pass": true,
+      "final_label": "CONTROL_PASS"
+    },
+    {
+      "name": "below_M",
+      "expected": {
+        "M": 9,
+        "R": 252,
+        "J": 84
+      },
+      "expected_MAPW": false,
+      "actual": {
+        "M": 9,
+        "R": 252,
+        "J": 84,
+        "largest": 3,
+        "hist": {
+          "3": 84
+        },
+        "confined": true,
+        "unused": 6
+      },
+      "MAPW": false,
+      "pass": true,
+      "final_label": "CONTROL_PASS"
+    },
+    {
+      "name": "above_R",
+      "expected": {
+        "R": 402,
+        "J": 114
+      },
+      "expected_MAPW": false,
+      "actual": {
+        "M": 18,
+        "R": 402,
+        "J": 114,
+        "largest": 4,
+        "hist": {
+          "3": 54,
+          "4": 60
+        },
+        "confined": true,
+        "unused": 2
+      },
+      "MAPW": false,
+      "pass": true,
+      "final_label": "CONTROL_PASS"
+    },
+    {
+      "name": "below_J",
+      "expected": {
+        "R": 344,
+        "J": 98
+      },
+      "expected_MAPW": false,
+      "actual": {
+        "M": 18,
+        "R": 344,
+        "J": 98,
+        "largest": 4,
+        "hist": {
+          "3": 48,
+          "4": 50
+        },
+        "confined": true,
+        "unused": 2
+      },
+      "MAPW": false,
+      "pass": true,
+      "final_label": "CONTROL_PASS"
+    },
+    {
+      "name": "above_J",
+      "expected": {
+        "R": 372,
+        "J": 124
+      },
+      "expected_MAPW": false,
+      "actual": {
+        "M": 12,
+        "R": 372,
+        "J": 124,
+        "largest": 3,
+        "hist": {
+          "3": 124
+        },
+        "confined": true,
+        "unused": 6
+      },
+      "MAPW": false,
+      "pass": true,
+      "final_label": "CONTROL_PASS"
+    },
+    {
+      "name": "cross_frontier",
+      "expected": {
+        "M": 12,
+        "R": 336,
+        "J": 112,
+        "confined": false
+      },
+      "expected_MAPW": false,
+      "actual": {
+        "M": 12,
+        "R": 336,
+        "J": 112,
+        "largest": 3,
+        "hist": {
+          "3": 112
+        },
+        "confined": false,
+        "unused": 6
+      },
+      "MAPW": false,
+      "pass": true,
+      "final_label": "CONTROL_PASS"
+    },
+    {
+      "name": "threshold24",
+      "expected": {
+        "M": 1,
+        "R": 48,
+        "J": 24
+      },
+      "expected_MAPW": false,
+      "actual": {
+        "M": 1,
+        "R": 48,
+        "J": 24,
+        "largest": 2,
+        "hist": {
+          "2": 24
+        },
+        "confined": true,
+        "unused": 7
+      },
+      "MAPW": false,
+      "pass": true,
+      "final_label": "CONTROL_PASS"
+    },
+    {
+      "name": "threshold23",
+      "expected": {
+        "M": 0,
+        "R": 0,
+        "J": 0
+      },
+      "expected_MAPW": false,
+      "actual": {
+        "M": 0,
+        "R": 0,
+        "J": 0,
+        "largest": 0,
+        "hist": {},
+        "confined": true,
+        "unused": 9
+      },
+      "MAPW": false,
+      "pass": true,
+      "final_label": "CONTROL_PASS"
+    },
+    {
+      "name": "largest6",
+      "expected": {
+        "largest": 6
+      },
+      "expected_MAPW": false,
+      "actual": {
+        "M": 21,
+        "R": 378,
+        "J": 102,
+        "largest": 6,
+        "hist": {
+          "3": 78,
+          "6": 24
+        },
+        "confined": true,
+        "unused": 6
+      },
+      "MAPW": false,
+      "pass": true,
+      "final_label": "CONTROL_PASS"
+    }
+  ],
+  "faults": [
+    {
+      "name": "wrong_tree",
+      "checks": {
+        "all36_exact_forks": false,
+        "lengths": true,
+        "frontier": false,
+        "language": true,
+        "book_schedule": true,
+        "threshold": true,
+        "tree_origin": false,
+        "supply_metadata": true
+      },
+      "final_label": "FAILED_CONTROL"
+    },
+    {
+      "name": "dropped_fork_inequality",
+      "checks": {
+        "all36_exact_forks": false,
+        "lengths": true,
+        "frontier": true,
+        "language": true,
+        "book_schedule": true,
+        "threshold": true,
+        "tree_origin": true,
+        "supply_metadata": true
+      },
+      "final_label": "FAILED_CONTROL",
+      "weakened_builder_accepts": true
+    },
+    {
+      "name": "mislabelled_language",
+      "checks": {
+        "all36_exact_forks": true,
+        "lengths": true,
+        "frontier": true,
+        "language": false,
+        "book_schedule": true,
+        "threshold": true,
+        "tree_origin": true,
+        "supply_metadata": true
+      },
+      "final_label": "FAILED_CONTROL"
+    },
+    {
+      "name": "null_leakage",
+      "checks": {
+        "all36_exact_forks": true,
+        "lengths": true,
+        "frontier": true,
+        "language": true,
+        "book_schedule": true,
+        "threshold": true,
+        "tree_origin": true,
+        "supply_metadata": true,
+        "null_tree": true,
+        "null_moves": false,
+        "null_prefixes": true,
+        "null_character_conservation": true,
+        "null_atoms_asserted": true
+      },
+      "final_label": "FAILED_CONTROL"
+    }
+  ],
+  "bad": []
+}

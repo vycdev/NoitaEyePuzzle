@@ -1,3 +1,22 @@
+## Daily summary — November 2, 2026 (UTC), step909
+
+The earlier low control was sampling variation, because the two modern paths make identical messages when given the same random draws.
+Fresh tests show that supplying the opening tree shape carries the repeat-pattern share for both public-text recipes.
+Supplying only the root group sizes costs about five bits and restores little of that share, while the full labelled shape costs about thirty-one bits.
+An independent recount found no errors, all deliberately broken controls were caught, and no readable unknown text appeared.
+The result is MAP_PRICED, and the next task is to explain why the true conditional depths lose more Finnish share than the earlier transported depths.
+
+<!-- step909 topology-price -->
+## Step909 — Opening topology price
+
+|Date / Tier / ID|Hypothesis and test|Result and numbers|Scope|
+|---|---|---|---|
+|2026-11-02 / Tier1 /909-diagnosis|Replay supplied-tree893/906/892 paths and exchange recorded RNG streams.|SEED_CHANCE: committed47/48 exactly;893/906 G3L48 on893 seeds and27 on906 seeds;512/512 paired blocks and null packings equal; fresh shared C1186/G3L166 per1024; min agreement p=.232726.|Whole tree supplied; public EN/FI strata in [report](OPENING_TOPOLOGY_PRICE_20261102.md); no Eye access.|
+|2026-11-02 / Tier1 /909-factorial|Frozen crossing, fresh pilot512/cell/source and main1024 plus nulls.|Both TOPOLOGY_CARRIES. GEN/GEN,GEN/EYE,EYE/GEN,EYE/EYE: C139/44/174/167;G3L34/32/184/171 per1024. All8192 nulls0.|Only EYE/EYE supplies whole tree; crossed supply and EN/FI explicit in report; no weight change.|
+|2026-11-02 / Tier1 /909-price|Three nested components under GL_COPY_mu12, all depths generated conditionally.|MAP_PRICED: menu-inclusive5.065925/11.450937/30.944613bits; C148/63/107 andG3L40/48/102 per1024;6144 nulls0. Full price enumerated9! orders, original67m census retained.|ROOT_SIZES/ROOT_PARTITION/FULL_TOPOLOGY supplied, no whole tree or depths supplied; late card untested.|
+|2026-11-02 / Tier1 /909-validation|Separate metric/latent recount, saved-row label rebuild and four faults.|34304 integrity rows;1072 C++ recounts including408/408 passing stage3 rows;3840 latent tree replays;14 hands and4 faults pass;8192 kernel checks plus43200 Decimal DP entries.|No unknown readable text, cipher SIGNAL, family exclusion or recovery-gate credit.|
+|909-U1 / unstarted|Decompose the Finnish share loss between true GL_COPY-conditional depths and906’s transported depths, with the full topology supplied.|UNSTARTED.|Single next agent-only task; no follow-on begun.|
+
 ## Daily summary — November 2, 2026 (UTC), step906
 
 The opening-tree study stopped because a required comparison failed.

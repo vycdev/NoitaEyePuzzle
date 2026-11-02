@@ -1,0 +1,137 @@
+{
+  "status": "COMPLETE",
+  "method": "fixed unconditional GL_COPY_mu12 Monte Carlo census; exact simultaneous Clopper-Pearson intervals",
+  "census": {
+    "mode": "census",
+    "seed": 13790801359490519976,
+    "arm": 0,
+    "draws": 67108864,
+    "accepted": 0,
+    "matches": [
+      6010431,
+      71916,
+      0
+    ],
+    "seconds": 67.5974
+  },
+  "components": {
+    "ROOT_SIZES": {
+      "n": 67108864,
+      "matches": 6010431,
+      "probability": 0.08956240117549896,
+      "probability_interval_95pct_family": [
+        0.08947897064204671,
+        0.08964588252804379
+      ],
+      "component_bits": 3.4809629822904786,
+      "menu_bits": 1.584962500721156,
+      "total_bits": 5.065925483011634,
+      "total_bits_interval_95pct_family": [
+        5.064581369452307,
+        5.067270030636136
+      ],
+      "tree_supplied": false,
+      "depths_supplied": false,
+      "topology_component_supplied": "ROOT_SIZES"
+    },
+    "ROOT_PARTITION": {
+      "n": 67108864,
+      "matches": 71916,
+      "probability": 0.001071631908416748,
+      "probability_interval_95pct_family": [
+        0.001062093967940916,
+        0.0010812316833701307
+      ],
+      "component_bits": 9.865974840708414,
+      "menu_bits": 1.584962500721156,
+      "total_bits": 11.45093734142957,
+      "total_bits_interval_95pct_family": [
+        11.438071092434951,
+        11.4638353722684
+      ],
+      "tree_supplied": false,
+      "depths_supplied": false,
+      "topology_component_supplied": "ROOT_PARTITION"
+    },
+    "FULL_TOPOLOGY": {
+      "n": 67108864,
+      "matches": 0,
+      "probability": 1.45165890594124e-09,
+      "probability_interval_95pct_family": [
+        0.0,
+        7.133918362877028e-08
+      ],
+      "component_bits": 29.359650348666296,
+      "menu_bits": 1.584962500721156,
+      "total_bits": 30.944612849387454,
+      "total_bits_interval_95pct_family": [
+        30.94461124767153,
+        30.944614451101593
+      ],
+      "tree_supplied": false,
+      "depths_supplied": false,
+      "topology_component_supplied": "FULL_TOPOLOGY",
+      "census_result_preserved": {
+        "n": 67108864,
+        "matches": 0,
+        "probability": 0.0,
+        "probability_interval_95pct_family": [
+          0.0,
+          7.133918362877028e-08
+        ],
+        "component_bits": null,
+        "menu_bits": 1.584962500721156,
+        "total_bits": null,
+        "total_bits_interval_95pct_family": [
+          25.325692553427494,
+          null
+        ],
+        "tree_supplied": false,
+        "depths_supplied": false,
+        "topology_component_supplied": "FULL_TOPOLOGY"
+      },
+      "method": "enumerated9! arrival orders; parent sums and increasing-depth DP; certified positive-arithmetic circuit interval",
+      "probability_certified_interval": [
+        1.4516572942760989e-09,
+        1.4516605176099598e-09
+      ],
+      "interval_note": "deterministic arithmetic enclosure, stronger than a95% census interval",
+      "enumeration_receipts": [
+        {
+          "mode": "full_exact",
+          "seed": 17969803773054163194,
+          "arm": 2,
+          "draws": 0,
+          "accepted": 256,
+          "orders_enumerated": 362880,
+          "probability": 1.45165890594124e-09,
+          "probability_certified_interval": [
+            1.4516572942760989e-09,
+            1.4516605176099598e-09
+          ],
+          "positive_circuit_operation_bound": 10000000000,
+          "unit_roundoff": 1.1102230246251565e-16,
+          "relative_gamma_bound": 1.1102242572216895e-06,
+          "seconds": 3.732418458
+        },
+        {
+          "mode": "full_exact",
+          "seed": 1576267250562304483,
+          "arm": 2,
+          "draws": 0,
+          "accepted": 1024,
+          "orders_enumerated": 362880,
+          "probability": 1.45165890594124e-09,
+          "probability_certified_interval": [
+            1.4516572942760989e-09,
+            1.4516605176099598e-09
+          ],
+          "positive_circuit_operation_bound": 10000000000,
+          "unit_roundoff": 1.1102230246251565e-16,
+          "relative_gamma_bound": 1.1102242572216895e-06,
+          "seconds": 3.613165458
+        }
+      ]
+    }
+  }
+}
