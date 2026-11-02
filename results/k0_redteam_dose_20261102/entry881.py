@@ -1,0 +1,3 @@
+import sys,runpy
+from pathlib import Path
+D=Path(__file__).resolve().parent;sys.path.insert(0,str(D));sys.argv=sys.argv[1:];runpy.run_path(str(D/sys.argv[0]),run_name='__main__')

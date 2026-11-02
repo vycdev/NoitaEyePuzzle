@@ -1,0 +1,56 @@
+{
+  "differences": [
+    "sampler"
+  ],
+  "groups": {
+    "K0P_D0_FIXED_FSL": {
+      "CMm5": 8,
+      "JOINT51": 0,
+      "LATE5": 9,
+      "S2": 58.0,
+      "S2_band": 734,
+      "bins": [
+        11.0,
+        11.0,
+        13.0,
+        17.0,
+        17.0
+      ],
+      "first_fail": {
+        "PASS": 9,
+        "S2<45": 230,
+        "S2>95": 60,
+        "bin0>6": 652,
+        "bin1<8": 9,
+        "bin2>24": 16,
+        "bin3<28": 45,
+        "bin4>24": 3
+      },
+      "gap2": 22.115234375,
+      "gap4": 20.99609375,
+      "mean_bins": [
+        14.7578125,
+        12.1416015625,
+        14.6904296875,
+        18.4755859375,
+        18.1171875
+      ],
+      "n": 1024,
+      "p": {
+        "CMm5": 0.5013199578678575,
+        "LATE5": 0.00557847199698887
+      }
+    }
+  },
+  "guard_reference": [
+    0,
+    128
+  ],
+  "guard_two_sample_p": 8.020124935216376e-174,
+  "keys": 1024,
+  "label": "REBUILD_DISAGREES",
+  "positive_guard_keys": 1024,
+  "seconds": 86.47512954194099,
+  "source_reuse": "Two public FSL texts, one per language, shared across1024 fresh keys; texts are not under test. Each key traverses source/key/encoder/separate decoder/detector/row/final label. Guard is zero for every legal fixed/d0 K0 text, independently of source.",
+  "total_guards": 673210
+}

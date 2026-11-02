@@ -1,0 +1,70 @@
+{
+  "clean_packets": 48,
+  "mutants": [
+    {
+      "fault": "plan_off_dose",
+      "graded": {
+        "RUN_F": false,
+        "SUM_F": false
+      },
+      "label": "ANATOMY_NOT_MATCHED",
+      "pass_": true
+    },
+    {
+      "errors": [],
+      "fault": "search_reads_text",
+      "label": "DOSE_SUFFICES",
+      "pass_": false
+    },
+    {
+      "errors": [
+        "PRETEXT_FILE_READ"
+      ],
+      "fault": "search_reads_ciphertext",
+      "label": "FAILED_CONTROL",
+      "pass_": true
+    },
+    {
+      "errors": [
+        "SPLIT_RUN"
+      ],
+      "fault": "split_run_move",
+      "label": "FAILED_CONTROL",
+      "pass_": true
+    },
+    {
+      "errors": [
+        "SUM_INPUT_LEAK"
+      ],
+      "fault": "Eye_pair_into_SUM",
+      "label": "FAILED_CONTROL",
+      "pass_": true
+    },
+    {
+      "errors": [
+        "GRADED_NOT_MATCHED"
+      ],
+      "fault": "grading_NOT_MATCHED",
+      "label": "FAILED_CONTROL",
+      "pass_": true
+    },
+    {
+      "errors": [
+        "COUNTER_closures"
+      ],
+      "fault": "capped_closure_counter",
+      "label": "FAILED_CONTROL",
+      "pass_": true
+    },
+    {
+      "errors": [
+        "SELF_REFERENCE"
+      ],
+      "fault": "REAL_rate_compared_with_itself",
+      "label": "FAILED_CONTROL",
+      "pass_": true
+    }
+  ],
+  "passed": false,
+  "seconds": 15.54398095794022
+}

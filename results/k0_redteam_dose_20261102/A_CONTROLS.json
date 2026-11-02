@@ -1,0 +1,109 @@
+{
+  "clean_label": "REBUILD_AGREES",
+  "clean_packets": 16,
+  "mutants": [
+    {
+      "events": {
+        "K0P_D0_FIXED_FSL": {
+          "CMm5": 8,
+          "JOINT51": 0,
+          "LATE5": 9,
+          "S2": 58.0,
+          "S2_band": 734,
+          "bins": [
+            11.0,
+            11.0,
+            13.0,
+            17.0,
+            17.0
+          ],
+          "first_fail": {
+            "PASS": 9,
+            "S2<45": 230,
+            "S2>95": 60,
+            "bin0>6": 652,
+            "bin1<8": 9,
+            "bin2>24": 16,
+            "bin3<28": 45,
+            "bin4>24": 3
+          },
+          "gap2": 22.115234375,
+          "gap4": 20.99609375,
+          "mean_bins": [
+            14.7578125,
+            12.1416015625,
+            14.6904296875,
+            18.4755859375,
+            18.1171875
+          ],
+          "n": 1024,
+          "p": {
+            "CMm5": 0.5013199578678575,
+            "LATE5": 0.00557847199698887
+          }
+        }
+      },
+      "fault": "legality_composed_on_wrong_side",
+      "label": "REBUILD_DISAGREES",
+      "pass_": true
+    },
+    {
+      "errors": [
+        "SUPPORT_P"
+      ],
+      "fault": "padding_omits_mandatory_support",
+      "label": "FAILED_CONTROL",
+      "pass_": true
+    },
+    {
+      "errors": [
+        "PHYSICAL_EXPECTATION"
+      ],
+      "fault": "delay_off_by_one",
+      "label": "FAILED_CONTROL",
+      "pass_": true
+    },
+    {
+      "errors": [
+        "PHYSICAL_EXPECTATION"
+      ],
+      "fault": "IRREG_d3_not_rotating",
+      "label": "FAILED_CONTROL",
+      "pass_": true
+    },
+    {
+      "errors": [
+        "P_Q_SWAP"
+      ],
+      "fault": "K0P_K0Q_swapped",
+      "label": "FAILED_CONTROL",
+      "pass_": true
+    },
+    {
+      "errors": [
+        "COUNTER_closures"
+      ],
+      "fault": "capped_closure_counter",
+      "label": "FAILED_CONTROL",
+      "pass_": true
+    },
+    {
+      "errors": [
+        "SEPARATE_DECODE"
+      ],
+      "fault": "decoder_reads_encoder_plaintext_state",
+      "label": "FAILED_CONTROL",
+      "pass_": true
+    },
+    {
+      "errors": [
+        "ONE_SAMPLE_RATE"
+      ],
+      "fault": "shared_reference_one_sample_rate",
+      "label": "FAILED_CONTROL",
+      "pass_": true
+    }
+  ],
+  "passed": true,
+  "seconds": 10.817557124886662
+}

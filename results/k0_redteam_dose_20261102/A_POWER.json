@@ -1,0 +1,49 @@
+{
+  "fault_cells": {
+    "K0P_D0_FIXED_FSL": {
+      "CMm5": 8,
+      "JOINT51": 0,
+      "LATE5": 9,
+      "S2": 58.0,
+      "S2_band": 734,
+      "bins": [
+        11.0,
+        11.0,
+        13.0,
+        17.0,
+        17.0
+      ],
+      "first_fail": {
+        "PASS": 9,
+        "S2<45": 230,
+        "S2>95": 60,
+        "bin0>6": 652,
+        "bin1<8": 9,
+        "bin2>24": 16,
+        "bin3<28": 45,
+        "bin4>24": 3
+      },
+      "gap2": 22.115234375,
+      "gap4": 20.99609375,
+      "mean_bins": [
+        14.7578125,
+        12.1416015625,
+        14.6904296875,
+        18.4755859375,
+        18.1171875
+      ],
+      "n": 1024,
+      "p": {
+        "CMm5": 0.5013199578678575,
+        "LATE5": 0.00557847199698887
+      }
+    }
+  },
+  "fault_label": "REBUILD_DISAGREES",
+  "forecast_seconds": 1255.2698336634785,
+  "interpretation": "Required actual1024-per-cell wrong-side legality mutant must reach REBUILD_DISAGREES; this is the stipulated instrument check, not universal statistical power for arbitrary small defects. Earlier weak/capped mutants retained separately.",
+  "pass": true,
+  "pass_": true,
+  "pilot_seconds": 156.9087292079348,
+  "planned_n": 1024
+}

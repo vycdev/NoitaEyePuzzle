@@ -1,0 +1,63 @@
+{
+  "step": 881,
+  "start_utc": "2026-11-02T05:27:08+00:00",
+  "hard_awake_seconds": 12600,
+  "workers": 2,
+  "main_combined_seconds_max": 3600,
+  "A_main_n_per_cell": 1024,
+  "A_pilot_n_per_cell": 128,
+  "A_threshold": "every two-sided fresh/historical Fisher p>.002; keys128 byte exact, counters256 packet exact, sampler every listed p>.002",
+  "A_cells_selected_after_exposed_870": true,
+  "B_plans": 128,
+  "B_matching": "first4 bin means within10%; at least90% plans each first4 bin within max(20%,3 letters)",
+  "B_proposal": "Pre-text add/remove/replace whole units, forced-closure objective only;128 pilot plans and512 fresh independent main plans per intervention. REAL/NONE fixed.",
+  "B_pilot_n": 128,
+  "B_main_n": {
+    "REAL": 1024,
+    "BIN_F": 512,
+    "RUN_F": 512,
+    "PAIR_F": 512,
+    "SUM_F": 512,
+    "NONE": 512
+  },
+  "B_power": "1000 joint paired plug-in bootstrap replicates at planned allocation, actual whole first-match rule, measured point-label probability >=.80 (report lower95); paired index resampling retained",
+  "B_labels": [
+    "FAILED_CONTROL",
+    "INCOMPLETE",
+    "UNPOWERED",
+    "ANATOMY_NOT_MATCHED",
+    "DOSE_SUFFICES",
+    "PAIRS_MATTER",
+    "RUNS_MATTER",
+    "POSITION_HOLDS",
+    "ANATOMY_MIXED"
+  ],
+  "A_labels": [
+    "FAILED_CONTROL",
+    "INCOMPLETE",
+    "UNPOWERED",
+    "K0_DEFECT",
+    "REBUILD_AGREES (own repairs logged)",
+    "REBUILD_DISAGREES"
+  ],
+  "B_half_test": "875 reproducible thinning of REAL at probability1/2, paired exact binomial greater; ratio conditions use raw rates; p<.002",
+  "LATE5_first_fail": [
+    "S2<45",
+    "S2>95",
+    "bin0>6",
+    "bin1<8",
+    "bin2>24",
+    "bin3<28",
+    "bin4>24",
+    "PASS"
+  ],
+  "posthoc": "Matching tolerances and half-rate thresholds were written with875/878 rows exposed; PartA cell list selected because it carries current reading of870. Sources, map, opening tree and late-card targets are exposed-target-informed. No cipher identification or recovery credit.",
+  "raw_Eye_reads": 0,
+  "Eye_value_receipts": [
+    "results/repeat_map_20261029/EYE_REPEAT_MAP.json",
+    "results/coded_input_deck_20261030/PASSAGE_POSITIONS.json",
+    "results/eye_return_ties_20261030/SITES.json",
+    "results/coded_reader_cover_20261030/EYE_GAPS.json"
+  ],
+  "B_search": "18000-step annealing chunks resumed from best complete-unit plan; continue on off-tolerance plans up to5 seconds per build within40-minute combined stage. Refinement before any Part B text used closure only; initial receipts preserved."
+}
