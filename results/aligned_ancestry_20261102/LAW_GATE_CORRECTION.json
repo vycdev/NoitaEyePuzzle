@@ -1,0 +1,24 @@
+{
+  "cause": "The running driver function retained its earlier explanation string after the on-disk text was corrected; qualification consumer and all computed values already used the correct selection guard.",
+  "correct_reason": "CANNOT_REACH at selection prerequisite: no setting has selection-half MAPW>=5%; fallback pilots are unqualified diagnostics. Both diagnostics pass the numerical S2 reach threshold.",
+  "diagnostic_S2_rates": {
+    "C1__I_ARC": {
+      "k": 89,
+      "n": 128,
+      "rate": 0.6953125
+    },
+    "G3L__I_ARC": {
+      "k": 81,
+      "n": 128,
+      "rate": 0.6328125
+    }
+  },
+  "fresh_draws_required": false,
+  "original_checkpoint": {
+    "awake_s": 2973.375278,
+    "reason": "CANNOT_REACH: neither selected I_ARC pilot law reaches S2>=45 in10%",
+    "stage": "law_main_not_run",
+    "utc": "2026-11-02T05:15:04.375278+00:00"
+  },
+  "scientific_values_changed": false
+}
