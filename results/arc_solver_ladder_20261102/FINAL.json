@@ -1,0 +1,133 @@
+{
+  "Eye_run": false,
+  "R0_passes": 6,
+  "R1": {
+    "full_witnesses": 0,
+    "nodes": 392155138,
+    "passing": 0,
+    "seconds": 1200.005
+  },
+  "all_actions_unknown_complete_output": false,
+  "environment": {
+    "machine": "arm64",
+    "platform": "macOS-27.0.1-arm64-arm-64bit",
+    "python": "3.12.15 (main, Sep 30 2026, 22:04:19) [Clang 21.1.8 ]"
+  },
+  "family_weight_change": 0,
+  "gate": "NOT_RUN",
+  "information": {
+    "A": 27,
+    "N": 83,
+    "R0": 0,
+    "R1": 812.9917022833907,
+    "R2": 812.9917022833907,
+    "R3": 1226.8910029537997,
+    "R4": 1226.8910029537997,
+    "R5": 1284.9270831057195,
+    "action_per_letter": 30.11080378827373,
+    "actions": 812.9917022833907,
+    "bank": 53.28119264975637,
+    "bank_membership_heuristic": 1663.8960312714094,
+    "generation_only_text_classes": 537,
+    "labels": 413.8993006704089,
+    "no_double_output_upper": 6529.363295583332,
+    "origin": 4.754887502163468,
+    "plaintext_raw": 4883.269464721882,
+    "prefix_adjusted_raw_upper": 5852.286197976477,
+    "prefix_distinct_observations": 918,
+    "raw_output_upper": 6547.165495993291,
+    "scaling": [
+      {
+        "A": 11,
+        "N": 23,
+        "R0": 0,
+        "R1": 291.69007201454065,
+        "R2": 291.69007201454065,
+        "R3": 366.1427669329199,
+        "R4": 366.1427669329199,
+        "R5": 374.12576050761425,
+        "action_per_letter": 26.51727927404915,
+        "actions": 291.69007201454065,
+        "bank": 4.523561956057013,
+        "labels": 74.4526949183793,
+        "origin": 3.4594316186372973,
+        "plaintext_raw": 3552.8362723405044,
+        "raw_output_upper": 4645.698128870552
+      },
+      {
+        "A": 20,
+        "N": 41,
+        "R0": 0,
+        "R1": 602.2160757654747,
+        "R2": 602.2160757654747,
+        "R3": 766.7326675942713,
+        "R4": 766.7326675942713,
+        "R5": 776.4121476937768,
+        "action_per_letter": 30.11080378827373,
+        "actions": 602.2160757654747,
+        "bank": 5.357552004618084,
+        "labels": 164.5165918287966,
+        "origin": 4.321928094887363,
+        "plaintext_raw": 4438.620153449321,
+        "raw_output_upper": 5502.205908742772
+      }
+    ]
+  },
+  "label": "WALL_AT_R1",
+  "later_rungs": {
+    "R2": "NOT_RUN: first failing rung R1",
+    "R3": "NOT_RUN: first failing rung R1",
+    "R4": "NOT_RUN: first failing rung R1",
+    "R5": "NOT_RUN: first failing rung R1"
+  },
+  "null_keys": 0,
+  "null_unknown": 0,
+  "regeneration_digest": "67d6c12dd6dc37d269ab789e79f4379ef9db2063caaed1e75bdcf9954b6589e9",
+  "row_digest": "1d7313d46b121b39bc2ad4f334336ad1018f5d11dc3cfdcd04f70da35b5d1020",
+  "scaling": [
+    {
+      "A": 11,
+      "N": 23,
+      "complete": 0,
+      "constant_alphabet": false,
+      "nodes": 210180098,
+      "prefix": [
+        136,
+        117
+      ],
+      "search_seconds": 600.0060000000001,
+      "seconds_per_case_cap": 300,
+      "unknown_action_bits": 291.69007201454065
+    },
+    {
+      "A": 20,
+      "N": 41,
+      "complete": 0,
+      "constant_alphabet": false,
+      "nodes": 243207170,
+      "prefix": [
+        114,
+        90
+      ],
+      "search_seconds": 600.005,
+      "seconds_per_case_cap": 300,
+      "unknown_action_bits": 602.2160757654747
+    },
+    {
+      "A": 27,
+      "N": 83,
+      "complete": 0,
+      "constant_alphabet": false,
+      "nodes": 392155138,
+      "prefix": [
+        120,
+        158
+      ],
+      "search_seconds": 1200.005,
+      "seconds_per_case_cap": 600,
+      "unknown_action_bits": 812.9917022833907
+    }
+  ],
+  "unlock": "The smallest tested supplied-action set that unlocks exact plaintext on both original pilots is 25 of 27 actions, 752.770095 nominal bits, leaving 2 unknown actions. This is a tested sufficiency bound, not an information-theoretic minimum.",
+  "validation_digest": "5031b271a2f6e5b1bf7211c54869f81bad2c0f281d06f49fb457b58b231aa923"
+}
