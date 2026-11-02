@@ -1,0 +1,26 @@
+{
+  "fresh_replacement_draws": 0,
+  "repairs": [
+    {
+      "effect": "Startup only, before plants; no scientific values existed.",
+      "fix": "Use a real script path and explicit local import directory.",
+      "issue": "Initial boot754 invocation supplied -c as a filename and initial build lacked its task-directory sys.path."
+    },
+    {
+      "effect": "Ancillary memory replay exited after producing its first trace; no pilot row changed.",
+      "fix": "Use os.wait4 on the own serial child for ru_maxrss and compare all32 replay traces exactly.",
+      "issue": "macOS /usr/bin/time -l cannot read kern.clockrate inside the sandbox."
+    },
+    {
+      "effect": "No content read and no numerical change.",
+      "fix": "Use the exact documented data/research-map.json path.",
+      "issue": "One optional filename glob had no matching notes/map names."
+    },
+    {
+      "issue": "A commentary lag range was corrected from5–22to1–27, and staged whitespace found an extra report EOF blank.",
+      "effect": "No scientific row or gate changed.",
+      "fix": "Use the full saved-row range in the report and final answer; remove the extra EOF blank."
+    }
+  ],
+  "value_errors": 0
+}

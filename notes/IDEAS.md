@@ -1,3 +1,25 @@
+## Daily summary — November 2, 2026 (UTC), step883
+
+We tested a language filter on eight artificial messages, using both generated text and literal public-book passages in English and Finnish.
+Across 6,400 sampled wrong decisions, the wrong paths usually failed quickly, but short-window language thresholds also discarded too many correct full messages.
+At eight unknown rules, only one, three and four of eight plants passed all conditions for windows of 32, 64 and 128 characters, below the required six.
+The complete-prefix drift curves changed sign, while the full-message floor gate kept the beam search, comparison arm, wrong-language tests and null rung from starting.
+No Eye message was read or fitted, no unknown readable text appeared, and the solver line now rests until a new constraint reduces the key.
+
+<!-- step883 language-beam -->
+## Step883 — Hard language filter drift pilot
+
+|Date / Tier / ID|Question and test|Result and evidence|Scope|
+|---|---|---|---|
+|2026-11-02 / Tier1 /883-drift|Can excluded-book order-three language outpace PI branch bits at k8/12/16/27 on GIBBS and PLAIN?|UNCLEAR for cipher evidence; candidate BLIND;0/8sustained-positive curves at each k;6,400single-wrong-query probes. [Report](LANGUAGE_BEAM_20261102.md).|Synthetic only; true-path decision/one-fault oracle;471.94nominal supplied-frame bits outside test.|
+|2026-11-02 / Tier1 /883-lag|Wrong-path delay and1%per-window floors on other same-language plants.|k8median lag1–27characters, at least96.5%die by200; full gate32/64/128=1/3/4of8<6.|True-text floor survival is the blocker; no threshold relaxed.|
+|2026-11-02 / Tier1 /883-verification|Separate decoder, physical re-encryption, serialized numerical/label recount.|8,216true characters plus32wrong-prefix replays;32rows/6,400samples recounted; all32memory traces deterministic.|No BM/PILsearch, unlock, true-beam departure, wrong-language or null stage; those are not rejections.|
+|883-U1 / unstarted|Finite public-source key schedule coupling per-letter actions.|UNBUILT; not started.|Single best next agent-only task; key shrink required before another solver arm.|
+|883-U2 / unstarted|Mechanical relations among action rows from an explicit encoder.|UNBUILT; not started.|No language beam.|
+|883-U3 / unstarted|Joint action-equivalence classes for absent/rare letters.|UNBUILT; not started.|Descriptive identifiability only.|
+
+The ladder,98%/3-of4and gate thresholds are post hoc to exposed874/880; the absent-letter tally is post hoc880. [Compact receipts](../results/language_beam_20261102/REPRODUCE.md). No family weight, Eye fit or owner-gate credit.
+
 ## Daily summary — November 2, 2026 (UTC), step880
 
 We made the artificial-message solver reuse earlier card paths and tested whether learning from mistakes helps it search.
