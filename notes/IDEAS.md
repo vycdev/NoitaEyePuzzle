@@ -2,7 +2,7 @@
 
 We tested whether following cards in both directions, detecting repeated passages, and ranking likely language helps recover artificial messages.
 The new propagation preserved every legal key in six complete small catalogues, while detected passage equalities proved imperfect and were kept as preferences.
-The same four fresh messages were used to measure how many unknown letter actions each solver could recover within its fixed time limit.
+Four fresh messages measured solver recovery, while other lanes tested message generators and return locations.
 The almost unchanged negative controls passed the fixed language test, while shuffled letters decoded but failed that test.
 No Eye message was read or fitted, and the next task is to reduce the repeated work in the new propagation before another fresh comparison.
 
@@ -20174,3 +20174,53 @@ No readable Eye text appeared;24 map-free literal grammar/room settings were cen
 [Report](GRAMMAR_MAP_20261102.md); [receipts](../results/grammar_map_20261102/REPRODUCE.md). The label is finite-menu and conditional on supplied opening framing; it is not a family-wide exclusion. Planner review applies any Heavy/Unknown update; no shared ledger was edited.
 
 NEXT: Test a causal revision grammar that generates late returns without supplied tie sites.
+
+
+# Step873 pending Tier1 rows
+
+The independently rebuilt I_ARC agrees after uncapping 866’s raw closure counts; its iid expectation bound survives, and the 64-key source correction is too small to bridge it. The frozen single-packet test ends FAILED_CONTROL; the Mahalanobis KS calibration fails and neither statistic reaches .80 power, so no main or Eye placements run.
+
+|ID / tier|Test|Result|Scope|
+|---|---|---|---|
+|873-rebuild / Tier1|Independent I_ARC encoder/decoder/observer;1,024 fresh vs8664,096 and8721,024.|38 Holm tests pass after exact closure recount;634/4,096 historical rows capped69.|Synthetic, conditional source/key prior; four development rows retired.|
+|873-bound / Tier1|FIFO3/4 exact startup bound red-team.|1,504 exhaustive cases +12,000 intermediate keys +64 full-size keys,0violations; A27 correction+1.239±1.160; A30+0.022±1.355.|Mean bound survives; key-cluster SE, not a one-draw bound.|
+|873-power / Tier1|One-observation gap-tail/Mahalanobis test,11-gap selection paid.|T_max power0.396484; T_maha0.493164; FAILED_CONTROL.|No readable text, Eye fit, recovery credit or executor weight change.|
+
+Report: [GAP_MISS_REDTEAM_20261102](GAP_MISS_REDTEAM_20261102.md). Compact receipts: results/gap_miss_redteam_20261102/.
+
+Unbuilt: synthetic selection-aware joint-gap test; detectable-effect/power curve across priors; historical exact closure-export audit. None started.
+
+
+# Step 875 Tier 1 handoff
+
+Correcting the literal-map card recovers fresh MAPW 324/2048 and 359/2048, at rejection prices 0.307/0.325 bits. The frozen source/site study yields MAP_ONLY with SITES_POSITION; no readable unknown text appeared.
+
+|Tier|Idea|Result|Evidence|
+|---|---|---|---|
+|1|Corrected MAPW and causal RW/RD source returns|MAP_ONLY; eligible source-map correction, finite settings only|[Report](SOURCE_RETURNS_20261102.md), [receipts](../results/source_returns_20261102/FINAL.json)|
+|1|Supplied return-site anatomy through I_ARC/K0P|SITES_POSITION (main); no family exclusion or gate credit|[Protocol](../results/source_returns_20261102/PROTOCOL.json), [power](../results/source_returns_20261102/POWER.json)|
+
+Planner applies any weight move after review. MAPW, rejection limit, laws, tie target and framing are post hoc. Shared ledger and weights were not edited.
+
+NEXT: Test a causal source whose word memory is inherited along an explicit document ancestry, without supplied return clocks.
+
+
+Marathon 51 completed both pilots and two fresh SITE_FREE screens, but neither produced a JOINT51 hit or readable unknown text. Thirteen proposals include seven scoped new mechanisms; the planner rule changes no weights.
+
+|Date / Tier / step / rank / ID|Hypothesis and prior|Single-packet prediction|Test and result|Status|
+|---|---|---|---|---|
+|2026-11-02 / Tier1 /876 /1 / P2 / human-random-generation psychologist|A symbol-placement sheet has a usage ledger. Usually take the least-used of four sampled legal faces; rare working-memory slips copy two-back, and a four-place motor chunk sometimes repeats four-back. Random choice breaks ties. No message. Nearest M50 S1 Potts lag interaction and old urn/deck occupancy models; the new discriminator is negatively reinforced occupancy coupled to causal memory slips, without a supplied copy quotient.|At least 70% have gap2<=8; at least 20% gap4>=26; fewer than 5% LATE5 because no shared return sites are supplied.|128-packet pilot PASS;1024 main+512 null; JOINT51=0/1024, ownnull0/512, I_ARC1/1024; NOTHING; weights0|COMPLETE / SITE_FREE|
+|2026-11-02 / Tier1 /876 /2 / T1 / tracker-module composer|Four phase-specific injective charts encode 32-note public-text patterns. Nine independent order lists reuse an eight-pattern library, with independently chosen per-pattern/per-channel transpositions. Exclude the previous output from the active chart before reading; the inverse restores the source note. Nearest IM7-T01/T02 and T_v2 tracker; this is an order-list source plus phase-chart encoder, not a new tracker family.|At least 70% have S2<=40, against supplied-site I_ARC; at least 30% gap4>=26; fewer than 5% LATE5. No exact opening-tree prediction.|128-packet pilot PASS;1024 main+512 null; JOINT51=0/1024, ownnull0/512, I_ARC1/1024; all parent decodes pass; NOTHING; weights0|COMPLETE / SITE_FREE|
+|2026-11-02 / Tier1 /876 /3 / P1 / psychologist|Clipboard bursts: a randomly selected accepted motor chunk is pasted 2, 3 or 4 times before fresh placement resumes. The clipboard stores sequences, not cipher states. Nearest phrase caches and M50 C2 source anti-match admission.|At least 50% contain a detected length>=24 isomorph, but fewer than 10% keep every class within either exposed opening subtree.|UNSTARTED; no new scientific draw or result|UNSTARTED|
+|2026-11-02 / Tier1 /876 /4 / T2 / composer|A groove table advances the channel address on accepted musical events rather than physical ticks; holds consume time without advancing the pattern row, and a retrigger advances the row twice. Chart exclusion preserves no-doubles. Nearest IM7-T02 fixed phase table and tracker voice stealing; the event-clock/row-clock distinction is the new generator.|At least 50% have gap2<=8 and at least 20% gap4>=26 under one fixed hold/retrigger law; copied patterns need not have identical physical lengths.|UNSTARTED; no new scientific draw or result|UNSTARTED|
+|2026-11-02 / Tier1 /876 /5 / C2 / textual critic|Homoeoteleuton: generate two public-word lines, then a copyist skips from one occurrence of a repeated line-ending word to its next occurrence in the source, without consulting any target site. Nearest character/word indel laws; the skip destination is selected by identical source endings, rather than an independent edit clock.|At least 25% have an off-zero-offset repeat of length>=24 and at least 50% have largest class<=5; fewer than 5% LATE5 under independent charts.|UNSTARTED; no new scientific draw or result|UNSTARTED|
+|2026-11-02 / Tier1 /876 /6 / F1 / Finnish-oral-poetry scholar|An explicitly artificial four-foot, eight-token line uses disjoint strong/weak token classes; random foot substitutions preserve that division, and a random parallel line repeats selected whole feet. This is a metrical source law, not a Kalevala crib or a claim to model authentic Finnish meter. Nearest rails, grammar-map C1/G3L and phrase sources; token-class-conditioned metrical generation is the proposed addition.|At least 80% have no adjacent doubles after charting and at least 30% gap4>=26; fewer than 10% reproduce S2>=66.|UNSTARTED; no new scientific draw or result|UNSTARTED|
+|2026-11-02 / Tier1 /876 /7 / C1 / textual critic|Contaminated copying: two independent parents contribute alternating maximal word runs to each witness, with a persistent parent choice whose switch rate is drawn once per manuscript. Nearest M27-STB binary stemma and related-text genealogy; this is reticulation with manuscript-level switch heterogeneity, not another tree.|At least 25% have largest class<=5; fewer than 50% confine every repeated class to the two exposed opening subtrees, a predicted cost of contamination.|UNSTARTED; no new scientific draw or result|UNSTARTED|
+|2026-11-02 / Tier1 /876 /8 / T3 / composer|Cross-channel choke groups: a note reserves its face until another channel's release event; later channels select from the unreserved chart. Releases are generated by the pattern, not by output lags. Nearest voice stealing and refractory reader guards; new coupling is a source-driven release ledger shared across channels.|At least 70% gap2<=8 and at least 20% gap4>=26, while every packet remains no-double; late-return frequency is forecast below 5%.|UNSTARTED; no new scientific draw or result|UNSTARTED|
+|2026-11-02 / Tier1 /876 /9 / C3 / textual critic|Catchword concatenation: a generated page's final whole word is copied as the first word of its successor; page lengths are drawn independently before serializing bodies. Nearest fixed-word templates and phrase caches; the copy destination is a source-document boundary, not a supplied Eye offset.|At least 50% have a repeated boundary word but fewer than 5% have M>=12; thus isolated catchwords should fail the long-repeat card.|UNSTARTED; no new scientific draw or result|UNSTARTED|
+|2026-11-02 / Tier1 /876 /10 / F2 / oral-poetry scholar|Alliterative partner lines: choose initial-letter families for paired word slots from a public word inventory, preserving token lengths, with independent interior letters. Nearest natural-source alliteration/phrase grammar and M50 related-template repairs.|At least 50% have largest<=5, but fewer than 5% have LATE5 because alliteration does not impose identical late letters.|UNSTARTED; no new scientific draw or result|UNSTARTED|
+|2026-11-02 / Tier1 /876 /11 / F3 / oral-poetry scholar|Parallel-line synonym slots: one of four complete feet is replaced by an equal-token-count foot and the remaining feet are copied; serialize complete lines before encoding. Nearest minimally edited templates, M50 P2 and C1 grammar. This substantially overlaps queued revision laws and is not eligible here.|At least 50% have a long copy, fewer than 5% spontaneously produce the exact E1/W1 mask 24=,4!=,4=,4!=,13=.|UNSTARTED; no new scientific draw or result|UNSTARTED / OUT_OF_SCOPE|
+|2026-11-02 / Tier1 /876 /12 / P3 / psychologist|Perceived-randomness repair: a writer erases conspicuous alternating runs and replaces the whole run using a fresh balanced chunk, retaining an edit log. Nearest source anti-match admission, output quarantine and retrospective copy edits.|At least 70% gap2<=8, but fewer than 10% gap4>=26; predict a tradeoff rather than joint success.|UNSTARTED; no new scientific draw or result|UNSTARTED|
+|2026-11-02 / Tier1 /876 /13 / R1 / change ringer|Plain-hunt adjacent-match swaps with a remembered last bell. Nearest M8B-B02 and M29-HUNT41 explicitly already cover it; the persona says COVERED and moves on. No rerun.|Prior-shaped forecast only: at least 80% no-doubles; no new forecast or experiment is credited.|UNSTARTED; no new scientific draw or result|UNSTARTED / COVERED|
+
+[Full report](MARATHON51_20261102.md); [ranked catalogue](../results/marathon51_20261102/PROPOSALS.md). No shared ledger/map/README/AGENTS edits.
