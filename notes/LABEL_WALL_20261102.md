@@ -1,6 +1,6 @@
 # The initial-label wall — step888, lane1
 
-The result is **LU2_SAME**. No Eye input was read or fitted. Readable text appeared only in synthetic planted cases that completed; no unknown readable text was recovered. No family weights or recovery-gate status changed.
+The result is **LU2_SAME**. No raw Eye input was read, hashed or fitted; all solver inputs were synthetic. Readable text appeared only in synthetic planted cases that completed; no unknown readable text was recovered. No family weights or recovery-gate status changed.
 
 Start **2026-11-02T08:05:11Z**, hard end **12:05:11Z**; UTC elapsed charged in full as measured awake time. At most two single-thread solver children; no sub-agents. Stage checkpoints are in [CLOCK.jsonl](../results/label_wall_20261102/CLOCK.jsonl). Owned writes: this note, results/label_wall_20261102/, notes/IDEAS.md, pending-row folding and the generated research map. The exact synthetic input scope is in [PROTOCOL.md](../results/label_wall_20261102/PROTOCOL.md). Historical step884 files were read-only.
 
@@ -72,5 +72,7 @@ Post hoc choices: the ladder and caps were stipulated after 884; the 98% and 3-o
 The independent recount also physically verifies all 744 tiny witnesses and independently rejects all six stored fault cases. All 11 research-map tests pass. Reproduction commands and the exact bulk manifest are in [REPRODUCE.md](../results/label_wall_20261102/REPRODUCE.md) and [GENERATED_MANIFEST.json](../results/label_wall_20261102/GENERATED_MANIFEST.json). Research and checks completed within the four-hour cap; all solver children were joined.
 
 Delivery rebased onto concurrent step885 commit c4ab5928. Its pending IDEAS handoff was folded with its relative report link corrected; the original source and hash are retained in the generated manifest and PENDING_FOLD_AFTER_REBASE.json. No scientific row or solver setting changed.
+
+A second concurrent delivery, step887 at e8439c08, was also folded with its original access-audit qualifications and corrected relative links. Its ledger-only metadata never enters LU2 or grading; PENDING_FOLD_AFTER_REBASE_2.json and the bulk manifest preserve the original handoff.
 
 NEXT: Test dependency-local learned label clauses on the same four synthetic pilot failures, with exact tiny-catalogue retention before a fresh curve.

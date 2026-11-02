@@ -20,3 +20,5 @@ All bulk inputs, answers, sealed outputs, diagnostic samples, binaries and logs 
 This is a synthetic supplied-actions/bank/origin capability study, not an actual-input recovery gate or a family exclusion. Censored search failures remain UNKNOWN. Nothing grants permission for an Eye run.
 
 Delivery rebased onto concurrent commit c4ab5928 and folded its step885 pending ledger handoff. The original handoff can be recovered exactly with `git show c4ab5928:notes/pending/step885_IDEAS_ROWS.md`; generated/folded_handoffs/step885_source.json preserves that text, its original path/size/SHA256 and the upstream commit. PENDING_FOLD_AFTER_REBASE.json records the destination and relative-link correction. This housekeeping artifact is separate from all synthetic science inputs and outcomes. The map builder and all11 tests passed again after folding.
+
+A second delivery fold used `git show e8439c08:notes/pending/step887_IDEAS_ROWS.md`, archived in generated/folded_handoffs/step887_source.json. PENDING_FOLD_AFTER_REBASE_2.json preserves its hashes, link rewrites and ledger-only scope. All original audit qualifications remain in IDEAS.
