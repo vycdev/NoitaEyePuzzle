@@ -1,3 +1,25 @@
+## Daily summary — November 2, 2026 (UTC), step895
+
+We tested whether counts of matching letters can predict late output matches across six existing card machines.
+The experiment measured 356,352 controlled probes under 3,072 random keys and checked 384 fresh artificial message sets made from public books.
+The correct prediction passed two of three pilot plans, while a prediction from the wrong machine also passed two, so the required power check failed.
+All four deliberately broken final calculations were caught, and a separate counter reproduced the saved packet and kernel counts exactly.
+No readable unknown text appeared, and the full comparison and required plaintext budgets remain ungraded until a new prediction passes its controls.
+
+<!-- step895 yield-kernel -->
+## Step895 — Key-only aligned-depth yield kernel
+
+|Date / Tier / ID|Hypothesis and test|Result and numbers|Scope|
+|---|---|---|---|
+|2026-11-02 / Tier1 /895-kernel|A random-text planted-depth yield table transfers under six committed key priors.|UNCLEAR for cipher evidence; 6×59,392=356,352 probes, 512 keys/machine, depths0..5+ and five lag bins. [Report](YIELD_KERNEL_20261102.md).|I_ARC, K_N1, W_N1, corrected881 K0P, A22 AK03/AW03; no new cipher or Eye fit.|
+|2026-11-02 / Tier1 /895-controls|Wrong depth, lag, packet binding or forecast inputs are caught through the result path.|UNCLEAR for cipher evidence; 4/4 end-to-end mutants return FAILED_CONTROL; three key/depth faults detected; 864 initial full-body round trips pass. [Controls](../results/yield_kernel_20261102/CONTROLS.json).|Reader/window/depth provenance detection is distinct from rate sensitivity; only window+1 exceeds five Wilson half-widths.|
+|2026-11-02 / Tier1 /895-history|Probe kernels reproduce885 REAL rates in>=90% of n>=200 cells.|UNCLEAR; agreement I_ARC22/27=81.48%, K_N1 21/27=77.78%, below90%.|Report-only old table; no rate tuning or historical regrading.|
+|2026-11-02 / Tier1 /895-power|Right kernel passes REAL/T1/T7, wrong K_N1 and K0P each fail>=2/3 at128 packets/cell.|UNCLEAR; UNPOWERED: right2/3, wrongK_N1 fails1/3, wrongK0P fails3/3. T7 LATE5=6 versus forecast99%[12,34]. [Power](../results/yield_kernel_20261102/POWER.json).|384 I_ARC packets; wrong-kernel results are not own-machine transfer results.|
+|2026-11-02 / Tier1 /895-diagnosis|Localize the failed pilot using saved rows only.|DESCRIPTIVE: T7 lag33–64/depth5+ yield1824/5553=.32847 versus .16518, +7.084 ties/packet; late-bin variance107.422 versus41.761.|Post hoc; repeated fields, depth mix, within-bin lag mix and state history confounded; no replacement kernel or main.|
+|2026-11-02 / Tier1 /895-main-requirement|Fresh512/1024 transfer cells then minimum Eye-card deep-slot budgets.|NOT_RUN under binding power rule; all six own-machine main shares and budget/REACHES/NEEDS_MORE labels NOT_EVALUATED. [Receipt](../results/yield_kernel_20261102/REQUIREMENT.json).|Machine-free requirement unknown; CMm5 graph clauses not identifiable from depth census alone; no weights or recovery credit.|
+|2026-11-02 / Tier1 /895-recheck|Separate tie counter and entire saved I_ARC kernel rebuild.|UNCLEAR for cipher evidence; 48 balanced packets/1,728 scalars and59,392 probe rows exactly match. [Recheck](../results/yield_kernel_20261102/RECHECK.json).|Same author, shared framing/serialization; no production census/tie-counter imports.|
+|895-U1 / unstarted|Freeze an exact-lag/run-length and pre-run-history kernel with a joint packet forecast; prove right-versus-K_N1 power on fresh synthetic controls.|UNSTARTED.|Single best next agent-only task; no new run authorized here.|
+
 ## Daily summary — November 2, 2026 (UTC), step890
 
 We tested two programs that learn from failed card-label choices while every shuffle rule is supplied.
@@ -20466,3 +20488,17 @@ Two pooled MAPW shares reproduce under the fixed rule after one framing repair: 
 |892|A prose rebuild reproduces875's selected heavy-repetition MAPW shares|Both laws pass the pooled two-proportion comparison; null/prose remain sparse|Repaired889 construction;14 hand controls,96 source/64 null fork controls,5 deliberate faults;640 saved rows;256 pilot and2048 main per6cells; extra original references; independent recount; clause sensitivity|UNCLEAR: REBUILD_AGREES/BROAD for pooled card, strong language divergence; no new cipher SIGNAL|C1 337/2048,p.580844;G3L 354/2048,p.836759;all4controls0;unused3 leaves 74/76;prices.649/.674bits;875 EN/FI directions reverse. Report notes/MAPW_REDTEAM2_20261102.md; results/mapw_redteam2_20261102/|
 
 NEXT: Factorially isolate whitespace and private lead-in length as causes of reversed English/Finnish MAPW rates on fresh public-book blocks with supplied framing.
+
+
+<!-- folded step893_IDEAS_ROWS.md -->
+# Step 893 — lane 3 handoff
+
+Generating the opening tree from two stated exchangeable laws reduces the supplied-tree heavy-repetition MAPW share; joint confirmation label is MAP_PARTIAL. All matched structural nulls and study prose remain controlled, and no unknown readable plaintext or cipher evidence was sought or obtained.
+
+|Tier|Hypothesis / expected observation|Test|Result|Numerical receipt|
+|---|---|---|---|---|
+|1|C1/G3L MAPW survives an independently generated copy/diverge or Yule opening genealogy at ≥8.2% per source|4096 trees/setting, 256 pilot, 1024 selection, 2048 fresh confirmation per selected law/source plus matched nulls|MAP_PARTIAL; no cipher SIGNAL|GL_COPY:C1 GL_COPY_mu12 87/2048 EN/FI 52/35; GL_COPY:G3L GL_COPY_mu06 59/2048 EN/FI 36/23; GL_SPLIT:C1 GL_SPLIT_mu04 31/2048 EN/FI 22/9; GL_SPLIT:G3L GL_SPLIT_mu04 45/2048 EN/FI 28/17; nulls 0,0,0,0/2048 each; prose 0/2048|
+
+Frontier rule, MAPW clauses and nine body lengths remain Eye-exposed. Tree-only reachability is reported as constructive lower bounds and capacity upper bounds, not exact arbitrary-text feasibility; both laws safely pass the 10% gate. Exact TREE_CARD counts are 0/4096 per setting; COPY price >10.4176 bits (pointwise 95% lower bound), SPLIT outside support. Report: [GENEALOGY_MAP_20261102.md](GENEALOGY_MAP_20261102.md).
+
+NEXT: Separate frontier-shape loss from opening-depth loss using a frozen factorial study on fresh synthetic genealogies, without Eye fitting.

@@ -1,11 +1,9 @@
 # Noita Eye Messages
 
-**Unsolved; no readable Eye text or key recovered.** The [independent legal-action review](notes/LEGAL_ACTION_SWAP_CONNECTIVITY_REDTEAM_20261101.md) proves that every nonempty unrestricted legal fixed-reader action graph is connected, with a constructive path of at most N−1 swaps. This gives no mixing bound, ciphertext-conditioned connectivity or decoder.
+**Unsolved; no readable Eye text or key recovered.** Step895 tested a text-only aligned-depth census combined with a key-only yield kernel for six committed machines. It measured 356,352 controlled probes under 3,072 keys, then encrypted 384 fresh public-book synthetic packets.
 
-**Step863 stopped on a required component failure.** All 36 controls and the first full parser/C reconstruction passed on 1,740 vertices and 7,980 synthetic messages, but its 35,023,988 stream bytes exceeded the frozen 30 MB serialization component. Cold B, both full mutants, mains and detailed 862 comparison remain unrun, with no repair or retry. All three owned children were collected; the conservative inclusive CPU charge is 300 seconds.
+The result is **UNPOWERED**: the correct I_ARC kernel passed two of three pilot plans, while the wrong K-N1 kernel also passed two. Four deliberate final-label faults were caught; 48 independently recounted packets and all 59,392 I_ARC kernel rows matched. The binding power rule leaves the main transfer study, required plaintext budgets and machine-free requirement ungraded. [Report and limits](notes/YIELD_KERNEL_20261102.md).
 
-Planner remains **COMPLETED852 / NEXT_DUE857**, overdue. Only committed 861/862 handoffs were newly folded verbatim with provenance. Preserve 861's omitted empty/cap0 consumers and invalid numerical main authorization, 860's separate six-call/scope failure and every earlier qualification. This partial review earns no cadence credit.
+No Eye input was fitted, no family weights changed, and the 98% plus proven-equivalence recovery gate remains unchanged and unused. Historical control and planner qualifications remain in the [research ledger](notes/IDEAS.md) and [research map](research-map.html).
 
-No Eye data, family weights, recovered bits, source prior, Eye likelihood, Tier2 or recovery credit. The 98% plus proven-equivalence gate is unchanged and unused; AGENTS is unchanged. All follow-ups remain unstarted.
-
-NEXT: Design a new independently audited full-output accounting contract before a fresh complete legal-action review.
+NEXT: Test a frozen exact-lag/run-length and pre-run-history kernel with a joint packet forecast and a right-versus-K-N1 power check on fresh synthetic controls.
