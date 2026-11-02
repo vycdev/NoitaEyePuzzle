@@ -1,0 +1,285 @@
+{
+  "finalized_before_stage3": true,
+  "historical": [
+    {
+      "answer": "results/arc_tied_actions_20261102/generated/cohorts/r0_replay/answers/r0_replay_N83_0.json",
+      "case": "R0",
+      "input": "results/arc_tied_actions_20261102/generated/cohorts/r0_replay/inputs/r0_replay_N83_0.json",
+      "total_domain_size": 83,
+      "truth_survives": true
+    },
+    {
+      "answer": "results/joint_passages_v2_20261102/generated/answers/plant0.json",
+      "case": "931_plant0",
+      "input": "results/joint_passages_v2_20261102/generated/inputs/plant0.json",
+      "total_domain_size": 83,
+      "truth_survives": true
+    },
+    {
+      "answer": "results/joint_passages_v2_20261102/generated/answers/plant1.json",
+      "case": "931_plant1",
+      "input": "results/joint_passages_v2_20261102/generated/inputs/plant1.json",
+      "total_domain_size": 83,
+      "truth_survives": true
+    },
+    {
+      "answer": "results/arc_tied_actions_20261102/generated/answers/anchor_plant0.json",
+      "case": "935_anchor_plant0",
+      "input": "results/arc_tied_actions_20261102/generated/inputs/anchor_plant0.json",
+      "total_domain_size": 83,
+      "truth_survives": true
+    },
+    {
+      "answer": "results/arc_tied_actions_20261102/generated/answers/anchor_plant1.json",
+      "case": "935_anchor_plant1",
+      "input": "results/arc_tied_actions_20261102/generated/inputs/anchor_plant1.json",
+      "total_domain_size": 83,
+      "truth_survives": true
+    }
+  ],
+  "label": "LPROP_SOUND",
+  "planted_faults": [
+    {
+      "caught": true,
+      "fault": 0,
+      "production_finalizer": true,
+      "reason": "FAILED_CONTROL: true initial-label removed"
+    },
+    {
+      "caught": true,
+      "fault": 1,
+      "production_finalizer": true,
+      "reason": "FAILED_CONTROL: true initial-label removed"
+    },
+    {
+      "caught": true,
+      "fault": 2,
+      "production_finalizer": true,
+      "reason": "FAILED_CONTROL: true initial-label removed"
+    },
+    {
+      "caught": true,
+      "fault": 3,
+      "production_finalizer": true,
+      "reason": "FAILED_CONTROL: broken matching"
+    },
+    {
+      "caught": true,
+      "fault": 4,
+      "production_finalizer": true,
+      "reason": "FAILED_CONTROL: broken matching"
+    },
+    {
+      "caught": true,
+      "fault": 5,
+      "production_finalizer": true,
+      "reason": "FAILED_CONTROL: broken matching"
+    }
+  ],
+  "production_finalizer": {
+    "bytes": 744,
+    "path": "/Users/vycdev/code/NoitaEyePuzzle-lane3/scripts/jlp948_finalize.py",
+    "sha256": "5606b32cae4af04a70bfb9a9a802b546f8246c11e01db2d76e7277264894c9e1"
+  },
+  "production_fullkey_controls": [
+    {
+      "case": "R0",
+      "characters": 1027,
+      "exact": true,
+      "independent_physical_reencryption": true,
+      "status": "SAT"
+    },
+    {
+      "case": "931_plant0",
+      "characters": 1027,
+      "exact": true,
+      "independent_physical_reencryption": true,
+      "status": "SAT"
+    },
+    {
+      "case": "931_plant1",
+      "characters": 1027,
+      "exact": true,
+      "independent_physical_reencryption": true,
+      "status": "SAT"
+    },
+    {
+      "case": "935_anchor_plant0",
+      "characters": 1027,
+      "exact": true,
+      "independent_physical_reencryption": true,
+      "status": "SAT"
+    },
+    {
+      "case": "935_anchor_plant1",
+      "characters": 1027,
+      "exact": true,
+      "independent_physical_reencryption": true,
+      "status": "SAT"
+    }
+  ],
+  "random_states": [
+    {
+      "after": 2175,
+      "before": 6553,
+      "hall_cuts": 452,
+      "independent_exact_domains": true,
+      "path_cuts": 3926,
+      "seed": 948210000
+    },
+    {
+      "after": 979,
+      "before": 6553,
+      "hall_cuts": 584,
+      "independent_exact_domains": true,
+      "path_cuts": 4990,
+      "seed": 948210001
+    },
+    {
+      "after": 83,
+      "before": 6553,
+      "hall_cuts": 0,
+      "independent_exact_domains": true,
+      "path_cuts": 6470,
+      "seed": 948210002
+    },
+    {
+      "after": 83,
+      "before": 6553,
+      "hall_cuts": 0,
+      "independent_exact_domains": true,
+      "path_cuts": 6470,
+      "seed": 948210003
+    },
+    {
+      "after": 1689,
+      "before": 6553,
+      "hall_cuts": 314,
+      "independent_exact_domains": true,
+      "path_cuts": 4550,
+      "seed": 948210004
+    },
+    {
+      "after": 83,
+      "before": 6553,
+      "hall_cuts": 56,
+      "independent_exact_domains": true,
+      "path_cuts": 6414,
+      "seed": 948210005
+    },
+    {
+      "after": 180,
+      "before": 6553,
+      "hall_cuts": 373,
+      "independent_exact_domains": true,
+      "path_cuts": 6000,
+      "seed": 948210006
+    },
+    {
+      "after": 83,
+      "before": 6553,
+      "hall_cuts": 0,
+      "independent_exact_domains": true,
+      "path_cuts": 6470,
+      "seed": 948210007
+    },
+    {
+      "after": 83,
+      "before": 6553,
+      "hall_cuts": 53,
+      "independent_exact_domains": true,
+      "path_cuts": 6417,
+      "seed": 948210008
+    },
+    {
+      "after": 1583,
+      "before": 6553,
+      "hall_cuts": 797,
+      "independent_exact_domains": true,
+      "path_cuts": 4173,
+      "seed": 948210009
+    },
+    {
+      "after": 146,
+      "before": 6553,
+      "hall_cuts": 428,
+      "independent_exact_domains": true,
+      "path_cuts": 5979,
+      "seed": 948210010
+    },
+    {
+      "after": 83,
+      "before": 6553,
+      "hall_cuts": 0,
+      "independent_exact_domains": true,
+      "path_cuts": 6470,
+      "seed": 948210011
+    },
+    {
+      "after": 2141,
+      "before": 6553,
+      "hall_cuts": 478,
+      "independent_exact_domains": true,
+      "path_cuts": 3934,
+      "seed": 948210012
+    },
+    {
+      "after": 753,
+      "before": 6553,
+      "hall_cuts": 672,
+      "independent_exact_domains": true,
+      "path_cuts": 5128,
+      "seed": 948210013
+    },
+    {
+      "after": 83,
+      "before": 6553,
+      "hall_cuts": 0,
+      "independent_exact_domains": true,
+      "path_cuts": 6470,
+      "seed": 948210014
+    },
+    {
+      "after": 83,
+      "before": 6553,
+      "hall_cuts": 0,
+      "independent_exact_domains": true,
+      "path_cuts": 6470,
+      "seed": 948210015
+    },
+    {
+      "after": 1372,
+      "before": 6553,
+      "hall_cuts": 530,
+      "independent_exact_domains": true,
+      "path_cuts": 4651,
+      "seed": 948210016
+    },
+    {
+      "after": 83,
+      "before": 6553,
+      "hall_cuts": 22,
+      "independent_exact_domains": true,
+      "path_cuts": 6448,
+      "seed": 948210017
+    },
+    {
+      "after": 245,
+      "before": 6553,
+      "hall_cuts": 468,
+      "independent_exact_domains": true,
+      "path_cuts": 5840,
+      "seed": 948210018
+    },
+    {
+      "after": 83,
+      "before": 6553,
+      "hall_cuts": 0,
+      "independent_exact_domains": true,
+      "path_cuts": 6470,
+      "seed": 948210019
+    }
+  ],
+  "seconds": 82.43114112480544,
+  "soundness_argument": "Each v0 is a necessary reset-card path support with unions over unknown actions; intersect across bodies. All-different keeps exactly perfect-matching edges through alternating cycles. Every pruning change is trailed. Finite checks supplement this argument."
+}

@@ -11,7 +11,7 @@ def package(path,expected=None):
  z=read(p)
  for f,h in z['files'].items():assert sha(ROOT/f)==h,('PACKAGE_PIN',f)
  return dict(path=path,sha256=sha(p),files=len(z['files']))
-def run(stage):
+def _run(stage):
  b=Path('/Users/vycdev/eyeloop/longjob');state=(b/'state').read_text().strip();current=read(b/'current.json')
  status=subprocess.check_output(['/Users/vycdev/eyeloop/longjob_runner.sh','status'],text=True).strip()
  row=dict(stage=stage,utc=datetime.datetime.now(datetime.timezone.utc).isoformat(),state=state,status=status,current=current['name'],tail=(b/'job.log').read_text().splitlines()[-8:],label='SLOT_BUSY')
@@ -21,11 +21,27 @@ def run(stage):
   if not target.exists():subprocess.run([sys.executable,'-B','scripts/b2_gate_collect928.py','--job-root',str(small),'--output',str(target)],check=True)
   c=read(target);row['collection_label']='GATE_FORMAL_PASS_HELD' if c['label']=='A27_GATE_PASS' else 'GATE_FAILS';row['historical_old_engine_937_PRUNE_UNSOUND']=True
  if state=='finished' and current['name']=='a30_speed942_l1':
-  job=Path('/Users/vycdev/code/NoitaEyePuzzle-longjob-a30_speed942_l1');base=job/'results/a30_speed_20261102/generated/gate_L1'
-  # Locate only the finished job's declared result; its base is recorded by runtime.
-  result=job/'results/a30_speed942_l1/generated/RESULT.json'
-  if result.exists():row['finished_result']=read(result)
-  row['label']='L1_FINISHED_COLLECTION_DUE'
+  job=Path(current['clone']);base=job/'results/a30_speed_20261102/generated/gate_L1'
+  if (base/'RESULT.json').exists():
+   from jlp948_gdispatch import dispatch
+   row.update(dispatch(job))
+  else:row.update(label='STILL_RUNNING',gap='Finished runner has no durable L1 RESULT.json')
+ if current['name']=='l1_eye948':
+  if state=='finished':
+   result=Path(current['clone'])/'results/joint_labelprop_20261102/generated/L1_RUNTIME/RESULT.json'
+   if result.exists():
+    start=datetime.datetime.fromisoformat(read(ROOT/'results/joint_labelprop_20261102/START.json')['start_utc'])
+    if (datetime.datetime.now(datetime.timezone.utc)-start).total_seconds()<=12000:
+     z=read(result);write(R/'L1_EYE_RESULT.json',z);row.update(label='EYE_CANDIDATE'if z['label']=='EYE_CANDIDATE_TIER2'else z['label'],eye_result=z)
+     if z.get('accepted_keys',0):
+      from a30_speed942_collect import physical
+      base=result.parent/'eye_L1';parent=read(base/'PARENT.json')['ciphertext'];out=read(base/'parent_search/outputs/PARENT.json');abc='abcdefghijklmnopqrstuvwxyzäöå ';lines=['# L1 A30 admitted Eye texts\n']
+      for hit in out['hits']:
+       assert physical(parent,hit['key'],'L1',True)==hit['plaintext']and physical(hit['plaintext'],hit['key'],'L1')==parent
+       lines+=['Key '+json.dumps(hit['key'])+'; independent exact decode/re-encryption passed.\n','```text\n'+'\n'.join(''.join(abc[a]for a in body)for body in hit['plaintext'])+'\n```\n']
+      (R/'L1_EYE_CANDIDATES.md').write_text('\n'.join(lines));write(ROOT/'results/joint_labelprop_20261102/generated/L1_EYE_ACCEPTED.json',out)
+    else:row.update(label='STILL_RUNNING',gap='Eye collection cutoff3h20 elapsed; defer collection')
+  else:row['label']='STILL_RUNNING'
  if state not in ['running','starting'] and current['name']=='small_key_gate':
   pref='results/a30_speed_20261102/';draft=ROOT/(pref+'REQUEST_DRAFT_L1_R2.json');d=read(draft)
   row['package']=package(d['package'],'925622914b42176fd311d15763fd669396597c61cedc666a26395e8d1faf2dbd')
@@ -34,4 +50,9 @@ def run(stage):
   else:
    target.parent.mkdir(parents=True,exist_ok=True);target.write_bytes(draft.read_bytes());row['label']='L1_R2_REQUESTED';row['unchanged_request_sha256']=sha(target)
  write(R/(stage+'.json'),row);print(json.dumps({k:row.get(k)for k in ['stage','state','current','label','collection_label']}),flush=True);return row
+def run(stage):
+ try:return _run(stage)
+ except Exception as exc:
+  row=dict(stage=stage,label='STAGE_G_BLOCKED',gap=repr(exc),utc=datetime.datetime.now(datetime.timezone.utc).isoformat(),other_stages_continue=True)
+  write(R/(stage+'.json'),row);print(json.dumps(row),flush=True);return row
 if __name__=='__main__':run(sys.argv[1])

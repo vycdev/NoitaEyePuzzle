@@ -1,0 +1,38 @@
+# Joint label-domain propagation and Marathon62 D gates — step948, lane3
+
+No readable Eye text appeared in D1/D2/D4: all three **EYE_EMPTY**, zero legal/admitted keys, and all twelve Eye-parent nulls zero keys. Joint status: **ANCHOR_RUNNING**.
+
+Start 2026-11-02T22:51:34+00:00; checkpoint 2026-11-02T23:08:56.795508+00:00; 17.380 awake minutes of210. Conservative numerical charge 15.371/130 machine minutes; Stage1 3.429/15, Stages3–4 10.002/110. One serial numerical search worker; compilation/audits briefly use a second slot. No subagents. The independent daemon queue runs under its own frozen cap.
+
+Stage G: **SLOT_BUSY**, current job `small_key_gate`. See compact STAGE_G receipts for exact state, queue transitions, package verification and any mandatory-condition failure. The historical928 result, if collected, is held under937 PRUNE_UNSOUND; it never authorizes an old B2/H3 A27 Eye run. L1 R2 package SHA925622914b42176fd311d15763fd669396597c61cedc666a26395e8d1faf2dbd and51file pins pass. The unchanged request is the only initial queue submission.
+
+## Marathon62 D1/D2/D4
+
+The945 proposals, model, native census and904/759null code are pinned. Fresh public PG1023/1024/1025/1026 sources, recorded raw/normalized hashes, seeds9481xxxxx, unchanged60507-key domains, map framing, final945synthetic masks, A27v3 plus legality,120-second caps and independent full-domain recounts. All24production outputs were sealed globally before any answer grading. Same-executor input/answer separation is procedural, not OS-enforced blindness.
+
+|Model|Gate|Correct /1027 in four plants|Plant legal keys|Eye|Eye legal/admitted|
+|---|---|---|---|---|---|
+|D1|GATE_PASSES 4/4|1027,1027,1027,1027|1,1,1,1|EYE_EMPTY|0/0|
+|D2|GATE_PASSES 4/4|1027,1027,1027,1027|1,1,1,1|EYE_EMPTY|0/0|
+|D4|GATE_PASSES 4/4|1027,1027,1027,1027|1,1,1,2|EYE_EMPTY|0/0|
+
+All12matched synthetic nulls admit zero keys/texts. Every selected planted text is exact; alternative legal candidates and re-encryption certificates are retained. The three Eye freezes were committed and pushed as757aba608f117827c2654f273d3e6cfcfabf5573 before first target access2026-11-02T22:56:21.018680Z. The933ignored cache was absent; the frozen945fallback restored its exact framing from one authenticated local raw read into owned paths, without running/writing933. Both raw and framed SHA checks passed; framed SHA92163ee334b3dc0d2becc9c2cf2c6b6261235b475ce31744ffa7c3132d64d94f. New one-shot m62d948_eye.py guards enforce one parent search/model; original m62_eye.py was never run. Null seeds948900000+4j+i use unchanged938/943detector-only law, all certified before search. Every Eye call was independently recounted. No admitted text exists to quote.
+
+## Label-domain propagation and controls
+
+jlp948_native.cpp is an owned copy of byte-identical920/P874. Each reset-card forward/backward support now intersects the initial-label domain with v[0]. Unknown actions are unions over legal current action images, so these are necessary supports, not a guessed path. Label domains are intersected across every body. Assigned labels reserve their sites. All-different obtains a balanced perfect matching, builds its alternating directed graph, and keeps precisely matched edges or edges on alternating cycles using Tarjan SCCs. Both path and Hall cuts are trailed on backtracking; completion uses a domain-respecting matching rather than arbitrary unused-label filling. The propagation fixpoint includes label-domain changes.
+
+**LPROP_SOUND**: true values survive on867R0 and931/935historical plants with the true key supplied;5/5production full-key calls recover1027/1027 and independently re-encrypt. R0 canonical input SHA3a74b91a4f5404532c95739624897e151d335804276963f60d6439523381ac48 replays.20random partially constrained states independently recompute all cut domains using set paths, transition-preimage enumeration, a separate C matching implementation and bitset transitive closure; every domain agrees. The production finalizer catches6/6faults:3removedtruevalues and3brokenmatchings. These finite checks supplement the necessary-support/alternating-cycle argument.
+
+Fresh synthetic public PG2161/2162 plants andPG2163kernel-null use924three-letter-context framing; source/key/null seeds all948xxxxxx. Independent seed replay, every public-book window, context projection,18/18passage relations,36/36opening forks and exact physical roundtrip pass before search. Book exclusions combine completed916–943/945receipts; unfinished944outputs and947handoffs were not accessed. Segmented prose has copied fields and possible broken seams, not continuous document prose.
+
+## Anchor, diagnostic and forecast
+
+
+## Preservation and reproduction
+
+Historical code, source commitments and receipts are unchanged; REUSE_PINS_SUPPLEMENT and INDEPENDENT_CHECK give separate checks. All new code/data/tmp/cache/bulk are in this clone under owned paths. No private fixture/scratch search, historical Eye answer, game/save/Steam/login, global package, external research post/contact, other-process action, system/power setting or event/power log was accessed. No other clone or long-job working copy was changed. Shared IDEAS/README/AGENTS/maps and other pending files are untouched. Stage2–4 never read/hash/fit Eye arrays. Closeout manifests do not reread/hash target-input bulk; authorized-stage receipts retain those commitments.
+
+Reproduce synthetic work only in NEW owned output paths: m62d948_gate.py prepare/execute (never replay m62d948_eye.py);jlp948_build.py,clang++ -O3 -std=c++17jlp948_native.cpp andjlp948_audit.cpp;jlp948_check.py;jlp948_sound_finalize.py;jlp948_run.py prepare/anchor;jlp948_independent.py. Python3.12,numpy,scipy,z3,clang++ suffice. Use repository-local TMPDIR/cache and one numerical worker; frozen inputs/outputs are one-shot. Detailed JSON receipts and ignored-bulk manifest are under results/joint_labelprop_20261102/. No research-map build runs in this side lane.
+
+NEXT: Finish the frozen anchor and the conditional queue collection within the step cap.
