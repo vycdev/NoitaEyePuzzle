@@ -1,0 +1,74 @@
+{
+  "allocation": {
+    "A_main_n": 1024,
+    "A_powered": false,
+    "B_powered": true,
+    "confirmation_n": 1024,
+    "cuts": [],
+    "forecast_components": {
+      "A": 1108.1506114919484,
+      "confirmation": 985.0227657706208,
+      "grid": 805.5040000000001
+    },
+    "forecast_seconds": 1790.5267657706208,
+    "grid_n": 512,
+    "null_n": 512,
+    "reachable": true
+  },
+  "alternatives": {
+    "A:K_SUFFICES": {
+      "labels": {
+        "K_SUFFICES": 2000
+      },
+      "passed": true,
+      "power": 1.0,
+      "replicates": 2000
+    },
+    "A:W_NEEDED": {
+      "labels": {
+        "TAPE_MIXED": 720,
+        "W_NEEDED": 1280
+      },
+      "passed": false,
+      "power": 0.64,
+      "replicates": 2000
+    },
+    "B:DELAY_NEEDED": {
+      "labels": {
+        "DELAY_NEEDED": 2000
+      },
+      "passed": true,
+      "power": 1.0,
+      "replicates": 2000
+    },
+    "B:ESCAPES": {
+      "labels": {
+        "ESCAPES": 2000
+      },
+      "passed": true,
+      "power": 1.0,
+      "replicates": 2000
+    }
+  },
+  "interpretation": "Conditional plug-in alternatives;measured full event tuples transferred from high G33/W1 and low G00/K0/W0, language stratified;full first-match rule including null and paired exact tests. Not boundary-power guarantee.",
+  "pilot_selected": [
+    "G0W3",
+    "G1W3",
+    "G2W3"
+  ],
+  "reachability": {
+    "G0W1": 0.015625,
+    "G0W2": 0.234375,
+    "G0W3": 0.5625,
+    "G0W5": 0.6875,
+    "G1W1": 0.0,
+    "G1W2": 0.125,
+    "G1W3": 0.609375,
+    "G1W5": 0.71875,
+    "G2W1": 0.0,
+    "G2W2": 0.203125,
+    "G2W3": 0.625,
+    "G2W5": 0.703125
+  },
+  "reachable": true
+}

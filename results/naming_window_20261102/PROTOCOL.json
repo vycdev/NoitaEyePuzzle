@@ -1,0 +1,23 @@
+{
+ "start_utc":"2026-11-02T04:31:59Z","awake_limit_s":12600,"workers":2,
+ "stages_limits_s":{"law":2100,"controls":1500,"pilot":1800,"main_combined":2700},
+ "part_A":{"frames":[0,1],"tapes":["K","W"],"naming":[0,1],"delay":3,"window_N1":3,"texts":["SB3L","FSL"],"pilot_n":128,"main_n":1024},
+ "part_B":{"delay":[0,1,2,3,4],"window":[0,1,2,3,5],"grid_n":512,"pilot_n":64,"confirmation_n":1024,"texts":["SB3L","FSL"],"forms":["WSUM","TABLE","OLD"]},
+ "label_A":["FAILED_CONTROL","INCOMPLETE","UNPOWERED","TAPE_ONLY","K_SUFFICES","W_NEEDED","TAPE_MIXED"],
+ "label_B":["FAILED_CONTROL","INCOMPLETE","UNPOWERED","DELAY_CANNOT_REACH","ESCAPES_JOINT","ESCAPES","DELAY_NEEDED","DELAY_MIXED"],
+ "TAPE_ONLY":"any frame/text WN0 LATE5 >= half WN1",
+ "K_SUFFICES":"any frame/text KN1 LATE5 and CMm5 >= half WN1; paired LATE5 above KN0 and own null p<.002",
+ "W_NEEDED":"all frame/text KN1 below quarter WN1 using two one-sided .001 Clopper-Pearson endpoints per comparison",
+ "reachability":"any d<=2,w>=1 pilot cell S2 45..95 and bin0<=6 in >=10% packets",
+ "ESCAPES":"any selected d<=2 cell on either confirmation text LATE5 and CMm5 >=half G33; own-null paired exact p<.002",
+ "ESCAPES_JOINT":"ESCAPES and JOINT51 >=4*G33 with one-sided paired exact p<.002",
+ "DELAY_NEEDED":"all selected cells on both confirmation texts below quarter G33 with conservative .002 CP per comparison",
+ "selection":"grid only; each d=0,1,2 choose w>=1 with greatest LATE5, then CMm5, then smaller w",
+ "power":"2000 stratified paired whole-event-tuple plug-in replicates; measured high/low donors; full first-match label rules; require >=.80 for each alternative in a part",
+ "cuts":["forms","I_ARC","d=4","w=5"],"null_n":512,"null_channel":"759 actual null759; own cell and parent ancestry checked",
+ "seeds":{"law":879010000,"controls":879030000,"pilotA":879100000,"pilotB":879110000,"mainA":879200000,"grid":879300000,"confirmation":879400000},
+ "forms":"WSUM most recent three weighted1,3,9; TABLE lazy seeded splitmix64 table on ordered previous triple with missing=0 and letter=a+1; OLD only t-3 a+1",
+ "prior_price":"per-key sum_a log2(proposed_a/accepted_a), accepted_a=1; paired route K reference; not recovered bits",
+ "posthoc":"half/quarter thresholds, menus and labels planned with877 and Eye targets exposed;101 narrowly missed half111; no threshold retest;texts carry Eye-derived sites",
+ "input_scope":"synthetic only;Eye values only committed876/877 metadata;raw Eye/private fixture/historical answer forbidden;historical dependencies read-only"
+}

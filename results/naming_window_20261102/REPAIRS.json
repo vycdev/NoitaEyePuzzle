@@ -1,0 +1,25 @@
+{
+  "repairs": [
+    {
+      "stage": "before pilot",
+      "issue": "Indentation error while adding byte-identical tape assertions",
+      "impact": "controls_grid879 import failed before generating data",
+      "fix": "split inline if into an indented block;rerun clean grid controls",
+      "scientific_values_changed": false
+    },
+    {
+      "stage": "before main",
+      "issue": "Forecast included Part A after its fixed power rule stopped that part",
+      "impact": "Initial forecast unnecessarily cut report-only B forms and I_ARC",
+      "fix": "Forecast only authorized powered mains;rerun identical seeded power simulation;retain all B cells if forecast fits",
+      "scientific_values_changed": false
+    },
+    {
+      "stage": "before main",
+      "issue": "Decoder was called twice per packet to obtain the same guard census",
+      "impact": "Extra runtime only",
+      "fix": "Accumulate guard census during the existing independent decode;all control/grid fixtures will be replayed through the final path",
+      "scientific_values_changed": false
+    }
+  ]
+}
