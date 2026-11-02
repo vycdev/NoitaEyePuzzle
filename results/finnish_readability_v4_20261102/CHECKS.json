@@ -1,0 +1,32 @@
+{
+  "commands": [
+    "/Users/vycdev/eyeloop/venv/bin/python scripts/build_research_map.py",
+    "node tests/test_research_map.cjs",
+    "/Users/vycdev/eyeloop/venv/bin/python scripts/check_artifact_budget.py"
+  ],
+  "independent_recount": "5120/5120 C rows and1134/1134 grid counts; zero mismatches",
+  "preservation": "103 preexisting and pre-score pins unchanged",
+  "replay": "64/64, exact features",
+  "research_map_build": {
+    "nodes": 234,
+    "routes": 7,
+    "scoped_exclusions": 68,
+    "status": "PASS"
+  },
+  "research_map_tests": {
+    "failed": 0,
+    "passed": 11
+  },
+  "source_and_manifest_audit": "PASS: all required receipts, freeze/source/generated pins,16-book provenance, unrun-stage guards",
+  "staged_artifact_budget": {
+    "largest_blob_bytes": 14870,
+    "new_results_bytes_before_this_receipt": 84824,
+    "status": "PASS"
+  },
+  "status": "PASS",
+  "whitespace": {
+    "detail": "One original blank line at EOF is preserved under its pre-score SHA256. All other paths use default diff --check; only this file permits blank-at-eof for the command, without changing persistent configuration.",
+    "frozen_helper": "scripts/finnish_v4_929_legacy_filler.py",
+    "status": "PASS with pinned inherited EOF retained"
+  }
+}

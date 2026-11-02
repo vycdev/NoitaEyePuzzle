@@ -1,3 +1,23 @@
+<!-- step929 finnish-readability-v4 -->
+## Daily summary — November 2, 2026 (UTC), step929
+
+We tested whether Finnish word order could distinguish natural prose from shuffled words without rejecting older writing.
+The new test combined patterns across three words with character dependence calibrated across ten books.
+None of the 1,134 frozen settings met every limit, and every setting that retained enough prose accepted all 512 word salads.
+Independent checks reproduced all calibration decisions, while the four reserved books and the planned recovery tests remained unscored.
+No readable unknown text appeared, and the next task is to test case agreement and clause order before using the reserved books.
+
+## Step929 — Finnish readability v4 and A30 gate boundary
+
+| Date / Tier / ID | Hypothesis, expected observation and test | Result and numbers | Scope |
+|---|---|---|---|
+| 2026-11-02 / Tier1 /929-order | Three-word function/suffix tag likelihood increments plus a register-calibrated character dependence floor separate prose from salads; expect <=2/256 natural rejects per pool book and <=1/512 salad accepts. Freeze 1,134 points before scoring 925's ten-book C inputs. | READABILITY_FAILS / NOTHING for the frozen classifier: 54/1,134 natural-eligible, 0 reachable; every eligible point accepts salad512/512 and Gibbs14/512, dictionary/refrain/numbers0/512 each. Strongest salad rejection ignoring natural accepts65/512 and rejects65/256 PG11940. | Reused C only, T unchanged PG13662/13691; a finite proxy failure, no Finnish/B2/H3 exclusion or gate credit. [Report](FINNISH_READABILITY_V4_20261102.md). |
+| 2026-11-02 / Tier1 /929-controls | Pin/replay prior decisions, independently reconstruct all new features and grid counts, and preserve historical source hashes. | PASS:64/64 historical decisions, all12 fixed four-gram failures included, zero replay feature difference;5,120 C rows and1,134 grid counts independently match, max feature difference5.0023e-12. | No production-feature imports in recount; no Eye/raw/private input, unrelated process or active-job access. Pending ledger handoffs at start:0. |
+| 2026-11-02 / Tier1 /929-stop | Apply the frozen C power stop before H, validation or A30 full-key packaging. | READABILITY_FAILS; H natural/Gibbs/salad/dictionary/refrain/numbers/Markov all NOT RUN; all4 H books unscored; retention unmeasured/64. No pilot, resume, forecast, job script or REQUEST_DRAFT.json. | Books10927/13850/13919 unchanged; new11296 named before download. Diagnostic rule ready:false; owner98% plus proven-equivalence gate unchanged. [Receipts](../results/finnish_readability_v4_20261102/STAGE_STATUS.json). |
+| 929-U1 / unstarted | Build a Finnish case-agreement and clause-order scorer on the existing calibration pool while preserving all four H books. | UNSTARTED; single next agent-only task. | Requires new owner/orchestrator direction; do not start here. |
+
+<!-- /step929 finnish-readability-v4 -->
+
 <!-- step926 h3-fullkey -->
 ## Daily summary — November 2, 2026 (UTC), step926
 
