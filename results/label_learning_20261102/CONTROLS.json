@@ -1,0 +1,165 @@
+{
+  "arms": {
+    "CDCL": {
+      "faults": [
+        {
+          "error": "face outside bank",
+          "fault": "wrong_action_row",
+          "label": "FAILED_CONTROL"
+        },
+        {
+          "error": "face outside bank",
+          "fault": "shifted_origin",
+          "label": "FAILED_CONTROL"
+        },
+        {
+          "error": "",
+          "fault": "bank_site_off_by_one",
+          "label": "FAILED_CONTROL"
+        },
+        {
+          "error": "supplied label changed",
+          "fault": "label_pinned_wrong",
+          "label": "FAILED_CONTROL"
+        },
+        {
+          "error": "independent decode mismatch",
+          "fault": "witness_fails_reencryption",
+          "label": "FAILED_CONTROL"
+        },
+        {
+          "error": "capped run counted as SAT",
+          "fault": "cap_counted_as_success",
+          "label": "FAILED_CONTROL"
+        }
+      ],
+      "historical_passes": 32,
+      "passed": true,
+      "tiny": [
+        {
+          "id": "tiny0",
+          "seconds": 0.006521375151351094,
+          "witnesses": 1
+        },
+        {
+          "id": "tiny1",
+          "seconds": 0.0072025409899652,
+          "witnesses": 0
+        },
+        {
+          "id": "tiny2",
+          "seconds": 0.011824292130768299,
+          "witnesses": 1
+        },
+        {
+          "id": "tiny3",
+          "seconds": 0.007882208097726107,
+          "witnesses": 0
+        },
+        {
+          "id": "tiny4",
+          "seconds": 0.17579695908352733,
+          "witnesses": 372
+        },
+        {
+          "id": "tiny5",
+          "seconds": 0.1724270828999579,
+          "witnesses": 322
+        },
+        {
+          "id": "tiny6",
+          "seconds": 0.036485500168055296,
+          "witnesses": 42
+        },
+        {
+          "id": "tiny7",
+          "seconds": 0.012092667166143656,
+          "witnesses": 6
+        }
+      ]
+    },
+    "LU3": {
+      "faults": [
+        {
+          "error": "face outside bank",
+          "fault": "wrong_action_row",
+          "label": "FAILED_CONTROL"
+        },
+        {
+          "error": "face outside bank",
+          "fault": "shifted_origin",
+          "label": "FAILED_CONTROL"
+        },
+        {
+          "error": "",
+          "fault": "bank_site_off_by_one",
+          "label": "FAILED_CONTROL"
+        },
+        {
+          "error": "supplied label changed",
+          "fault": "label_pinned_wrong",
+          "label": "FAILED_CONTROL"
+        },
+        {
+          "error": "independent decode mismatch",
+          "fault": "witness_fails_reencryption",
+          "label": "FAILED_CONTROL"
+        },
+        {
+          "error": "capped run counted as SAT",
+          "fault": "cap_counted_as_success",
+          "label": "FAILED_CONTROL"
+        }
+      ],
+      "historical_passes": 32,
+      "passed": true,
+      "tiny": [
+        {
+          "id": "tiny0",
+          "seconds": 0.000544167,
+          "witnesses": 1
+        },
+        {
+          "id": "tiny1",
+          "seconds": 0.00084025,
+          "witnesses": 0
+        },
+        {
+          "id": "tiny2",
+          "seconds": 0.00868842,
+          "witnesses": 1
+        },
+        {
+          "id": "tiny3",
+          "seconds": 0.00129813,
+          "witnesses": 0
+        },
+        {
+          "id": "tiny4",
+          "seconds": 0.311875,
+          "witnesses": 372
+        },
+        {
+          "id": "tiny5",
+          "seconds": 0.218147,
+          "witnesses": 322
+        },
+        {
+          "id": "tiny6",
+          "seconds": 0.0551359,
+          "witnesses": 42
+        },
+        {
+          "id": "tiny7",
+          "seconds": 0.00716221,
+          "witnesses": 6
+        }
+      ]
+    }
+  },
+  "passed": true,
+  "surviving": [
+    "LU3",
+    "CDCL"
+  ]
+}

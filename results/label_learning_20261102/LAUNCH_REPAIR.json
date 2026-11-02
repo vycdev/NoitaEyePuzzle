@@ -1,0 +1,5 @@
+{
+  "issue": "macOS setrlimit RLIMIT_AS/DATA/RSS rejected even soft-only; no solver launched",
+  "before_controls": true,
+  "repair": "remove rejected setrlimit; native getrusage resident-memory guard at 2.5GiB per worker, at most2 workers"
+}

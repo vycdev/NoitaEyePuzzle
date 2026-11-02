@@ -1,3 +1,23 @@
+## Daily summary — November 2, 2026 (UTC), step890
+
+We tested two programs that learn from failed card-label choices while every shuffle rule is supplied.
+Both preserved all eight small catalogues and completed all 32 earlier easy cases per program.
+The programs completed 0 of 16 difficult cases with four minutes allowed for each case.
+A separately written decoder checked every complete result and rebuilt the decision from saved files.
+No Eye message was read or fitted, and readable text appeared only in synthetic planted messages.
+
+<!-- step890 label-learning -->
+## Step890 — Clause learning on the supplied-action label rung
+
+|Date / Tier / ID|Hypothesis and test|Result and numbers|Scope|
+|---|---|---|---|
+|2026-11-02 / Tier1 /890-LU3|LU2 plus root-certified reduced decision nogoods, nonchronological backjumps, phase saving and geometric restarts.|UNCLEAR for cipher evidence; exact tiny counts1/0/1/0/372/322/42/6,32/32 anchors,6/6 faults. [Report](LABEL_LEARNING_20261102.md).|All 27 actions, bank and origin supplied; no language or source equality input; replay overhead charged.|
+|2026-11-02 / Tier1 /890-CDCL|CaDiCaL195 label permutation CNF with native LU2 root explanations and independent physical final checker.|UNCLEAR for cipher evidence; same exact tiny catalogues,32/32 anchors,6/6 faults. [Controls](../results/label_learning_20261102/CONTROLS.json).|Reports unique external reasons, not internal resolution-clause counts; negative SAT literals ignored by the propagator.|
+|2026-11-02 / Tier1 /890-pilot|Both arms on eight step888 failures, 240 s each; 3/4 GIBBS48 or 2/4 PLAIN64 opens the curve.|UNCLEAR for cipher evidence; LC_SAME; LU3 and CDCL each 0/8. [Pilot](../results/label_learning_20261102/PILOT.json).|No arm selected; partial depth earns no credit.|
+|2026-11-02 / Tier1 /890-curve|Fresh nested L48/64/83 curve and reachable WALK refutation, conditional on pilot passage.|NOT RUN: the fixed pilot power rule failed for both arms. [Curve receipt](../results/label_learning_20261102/CURVE.json).|Unrun rungs are not measured failures or exclusions.|
+|2026-11-02 / Tier1 /890-recount|Separate location decoder rebuilds every success, pilot count, arm choice and label from serialized rows.|UNCLEAR for cipher evidence; passed=True; 80 rows and 64 complete keys physically checked. [Recount](../results/label_learning_20261102/RECOUNT.json).|No owner recovery gate, Eye fit, family-weight change or new cipher SIGNAL; ladder/caps/designs post hoc to888.|
+|890-U1 / unstarted|Implement persistent dependency reasons for LU2 domain cuts to remove root-replay cost, then verify the exact tiny label catalogues.|UNBUILT; not started.|Single best next agent-only task.|
+
 ## Daily summary — November 2, 2026 (UTC), step888
 
 We tested whether a program can recover card labels when every shuffle rule is supplied.
