@@ -1,10 +1,25 @@
-## Daily summary — November 2, 2026 (UTC), step874
+## Daily summary — November 2, 2026 (UTC), step880
 
-We tested whether following cards in both directions, detecting repeated passages, and ranking likely language helps recover artificial messages.
-The new propagation preserved every legal key in six complete small catalogues, while detected passage equalities proved imperfect and were kept as preferences.
-Four fresh messages measured solver recovery, while other lanes tested message generators and return locations.
-The almost unchanged negative controls passed the fixed language test, while shuffled letters decoded but failed that test.
-No Eye message was read or fitted, and the next task is to reduce the repeated work in the new propagation before another fresh comparison.
+We made the artificial-message solver reuse earlier card paths and tested whether learning from mistakes helps it search.
+The faster version preserved every legal key in eight complete small catalogues and matched the original search one node at a time.
+Four separate artificial messages showed that many rare-letter action choices remain interchangeable, giving descriptive totals between 551 and 746 action bits.
+The fresh comparison searched much faster without reaching the next recovery level, and the all-action pilots recovered 0 of two messages under the supplied bank and labels.
+No Eye message was read or fitted, and no readable null output was observed in this step.
+
+<!-- step880 solver-learning -->
+## Step880 — Incremental paths, learned conflicts and effective action classes
+
+|Date / Tier / ID|Question and test|Result and evidence|Scope|
+|---|---|---|---|
+|2026-11-02 / Tier1 /880-PI|Reuse card paths with a reversible trail; compare every anchor and complete tiny catalogue.|PI matches P node for node; fixed-point audit agrees; pilot maximum k8speed ratio 56.78×. [Report](SOLVER_LEARNING_20261102.md).|Supplied labels/bank/origin, synthetic only.|
+|2026-11-02 / Tier1 /880-PIN|Action-domain nogoods, replay-minimized explanations and non-chronological backjumps.|Eight1575-image catalogues retain all keys and exact text counts; nine real-path fault controls caught. Learning distributions and costs in report.|No language/equalities in primary arms; PINR unbuilt.|
+|2026-11-02 / Tier1 /880-E|Four fresh EN/FI plants, other26actions supplied,108exact one-letter class counts; unused entries counted combinatorially.|E=745.73, 551.32, 717.27, 640.96bits; mutable coverage=80.38%, 64.20%, 78.33%, 68.72%;0censored.|Coordinate-wise descriptive, not joint-class dimension or recovered bits.|
+|2026-11-02 / Tier1 /880-curve|Frozen paired curve and independent k27pilots, with seals and physical replay.|SPEED_ONLY; UNLOCK {'P': 4, 'PI': 4, 'PIN': 4}; k27 0/2; fresh 0; readable nulls 0.|No weights changed,0Eye bits, no Eye read/hash/fit or recovery gate.|
+|880-U1 / unstarted|Dependency-local explanations replacing conflict replay minimization.|UNBUILT; not started.|Next agent-only task.|
+|880-U2 / unstarted|Joint action-class counts across multiple rare letters.|UNBUILT; not started.|Descriptive identifiability follow-up.|
+|880-U3 / unstarted|Restart/activity ordering PINR with complete catalogue controls.|UNBUILT; not started.|Requires new direction.|
+
+The ladder, thresholds,10×test and Emeasure are post hoc to874. Runtime bookkeeping repairs and deterministic capped-node replay are logged. [Compact receipts](../results/solver_learning_20261102/REPRODUCE.md).
 
 <!-- step874 solver-r2 -->
 ## Step874 — Two-way short-swap solver wall

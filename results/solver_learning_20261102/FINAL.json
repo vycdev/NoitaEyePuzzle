@@ -1,0 +1,216 @@
+{
+  "Eye_bits": 0,
+  "complete": true,
+  "coverage": [
+    {
+      "E": 745.7257005874849,
+      "E_lower": 745.7257005874849,
+      "E_upper": 745.7257005874849,
+      "all": 0.8009817045961625,
+      "censored": 0,
+      "id": "effective0",
+      "language": "en",
+      "mutable": 0.803840877914952
+    },
+    {
+      "E": 551.3217591238504,
+      "E_lower": 551.3217591238504,
+      "E_upper": 551.3217591238504,
+      "all": 0.6456938866577421,
+      "censored": 0,
+      "id": "effective1",
+      "language": "fi",
+      "mutable": 0.6419753086419753
+    },
+    {
+      "E": 717.2669734957908,
+      "E_lower": 717.2669734957908,
+      "E_upper": 717.2669734957908,
+      "all": 0.787594823739402,
+      "censored": 0,
+      "id": "effective2",
+      "language": "en",
+      "mutable": 0.7832647462277091
+    },
+    {
+      "E": 640.9573230667693,
+      "E_lower": 640.9573230667693,
+      "E_upper": 640.9573230667693,
+      "all": 0.6938866577420795,
+      "censored": 0,
+      "id": "effective3",
+      "language": "fi",
+      "mutable": 0.6872427983539094
+    }
+  ],
+  "errors": [],
+  "label": "SPEED_ONLY",
+  "learning": {
+    "backjump_lengths": {
+      "1": 297,
+      "2": 94,
+      "3": 23,
+      "4": 14,
+      "5": 5,
+      "6": 2,
+      "10": 1
+    },
+    "cut_reason_lengths": {
+      "0": 942,
+      "1": 214,
+      "2": 271,
+      "3": 192,
+      "4": 622,
+      "5": 686,
+      "6": 1644,
+      "7": 2678,
+      "8": 3793,
+      "9": 3283,
+      "10": 2929,
+      "11": 2702,
+      "12": 2397,
+      "13": 1933,
+      "14": 1043,
+      "15": 910,
+      "16": 1000,
+      "17": 1747,
+      "18": 1438,
+      "19": 928,
+      "20": 828,
+      "21": 657,
+      "22": 656,
+      "23": 640,
+      "24": 415,
+      "25": 359,
+      "26": 587,
+      "27": 430,
+      "28": 571,
+      "29": 487,
+      "30": 192,
+      "31": 45,
+      "32": 84,
+      "33": 377,
+      "34": 111,
+      "35": 39,
+      "36": 6,
+      "37": 10,
+      "38": 14,
+      "39": 11,
+      "40": 26,
+      "41": 14,
+      "42": 127,
+      "43": 234,
+      "44": 534,
+      "45": 448,
+      "46": 129,
+      "47": 148,
+      "48": 33
+    },
+    "nogood_lengths": {
+      "1": 24,
+      "2": 48,
+      "3": 98,
+      "4": 147,
+      "5": 104,
+      "6": 107,
+      "7": 129,
+      "8": 130,
+      "9": 99,
+      "10": 53,
+      "11": 39,
+      "12": 34,
+      "13": 40,
+      "14": 28,
+      "15": 19,
+      "16": 19,
+      "17": 12,
+      "18": 6,
+      "19": 5,
+      "20": 8,
+      "21": 1,
+      "23": 1,
+      "24": 15,
+      "25": 3,
+      "26": 1,
+      "27": 7,
+      "28": 10,
+      "29": 9,
+      "30": 4,
+      "31": 1,
+      "32": 2,
+      "33": 2
+    }
+  },
+  "learning_summary": {
+    "backjump_lengths": {
+      "count": 436,
+      "maximum": 10,
+      "minimum": 1
+    },
+    "cut_reason_lengths": {
+      "count": 39564,
+      "maximum": 48,
+      "minimum": 0
+    },
+    "nogood_lengths": {
+      "count": 1205,
+      "maximum": 33,
+      "minimum": 1
+    }
+  },
+  "nogood_cuts": 1986,
+  "nogood_hits": 8,
+  "null_cases": 0,
+  "pilot": {
+    "checks": [
+      {
+        "PIN_k8_advantage": false,
+        "PIN_node_advantage": false,
+        "PI_P_nps_ratio": 13.943116518113383,
+        "id": "unlock0",
+        "k": 4,
+        "speed_pass": false
+      },
+      {
+        "PIN_k8_advantage": false,
+        "PIN_node_advantage": false,
+        "PI_P_nps_ratio": 48.5249973021288,
+        "id": "unlock0",
+        "k": 8,
+        "speed_pass": true
+      },
+      {
+        "PIN_k8_advantage": false,
+        "PIN_node_advantage": false,
+        "PI_P_nps_ratio": 33.21374504848311,
+        "id": "unlock1",
+        "k": 4,
+        "speed_pass": false
+      },
+      {
+        "PIN_k8_advantage": false,
+        "PIN_node_advantage": false,
+        "PI_P_nps_ratio": 56.783787122920536,
+        "id": "unlock1",
+        "k": 8,
+        "speed_pass": true
+      }
+    ],
+    "label_if_stop": "WALL_STANDS",
+    "max_k8_speed_ratio": 56.783787122920536,
+    "passed": true
+  },
+  "readable_nulls": [],
+  "replay_checks": 19452,
+  "rung": {
+    "arm": "PI",
+    "fresh": 0,
+    "fresh_started": false,
+    "pilots": 0
+  },
+  "unlocks": {
+    "P": 4,
+    "PI": 4,
+    "PIN": 4
+  }
+}

@@ -1,0 +1,255 @@
+{
+  "cases": [
+    {
+      "case": "incremental_missing_letter_positions",
+      "caught": [
+        {
+          "catalogue": 0,
+          "errors": [
+            "incremental fixed-point/tree mismatch: nodes",
+            "incremental fixed-point/tree mismatch: domain_cuts",
+            "incremental fixed-point/tree mismatch: conflicts",
+            "incremental fixed-point/tree mismatch: branches"
+          ],
+          "output": {
+            "bytes": 906,
+            "path": "/Users/vycdev/code/NoitaEyePuzzle/results/solver_learning_20261102/generated/outputs/tiny0_PI_MISS_k1.json",
+            "sha256": "ba2411a691ad7a2294f88740d7518f7f104ef92ad979e35d67bb5cb0b01f8798"
+          }
+        },
+        {
+          "catalogue": 1,
+          "errors": [
+            "incremental fixed-point/tree mismatch: domain_cuts",
+            "incremental fixed-point/tree mismatch: path_passes"
+          ],
+          "output": {
+            "bytes": 450,
+            "path": "/Users/vycdev/code/NoitaEyePuzzle/results/solver_learning_20261102/generated/outputs/tiny1_PI_MISS_k1.json",
+            "sha256": "0e6555241c2cb01edf596534b8e27e1daa584468b2abb7ae29d40718d56f1484"
+          }
+        },
+        {
+          "catalogue": 2,
+          "errors": [
+            "incremental fixed-point/tree mismatch: nodes",
+            "incremental fixed-point/tree mismatch: domain_cuts",
+            "incremental fixed-point/tree mismatch: path_passes",
+            "incremental fixed-point/tree mismatch: conflicts",
+            "incremental fixed-point/tree mismatch: branches"
+          ],
+          "output": {
+            "bytes": 913,
+            "path": "/Users/vycdev/code/NoitaEyePuzzle/results/solver_learning_20261102/generated/outputs/tiny2_PI_MISS_k1.json",
+            "sha256": "1e86d75f6e4784063054118ee6eafe2017074adf243ded95e54974a59d2e040b"
+          }
+        },
+        {
+          "catalogue": 3,
+          "errors": [
+            "incremental fixed-point/tree mismatch: domain_cuts",
+            "incremental fixed-point/tree mismatch: path_passes"
+          ],
+          "output": {
+            "bytes": 911,
+            "path": "/Users/vycdev/code/NoitaEyePuzzle/results/solver_learning_20261102/generated/outputs/tiny3_PI_MISS_k1.json",
+            "sha256": "4b3ca175f824109493634b5b16c137a96dc90b5bf30f13571d31b5a2735438df"
+          }
+        },
+        {
+          "catalogue": 4,
+          "errors": [
+            "incremental fixed-point/tree mismatch: domain_cuts",
+            "incremental fixed-point/tree mismatch: path_passes"
+          ],
+          "output": {
+            "bytes": 25972,
+            "path": "/Users/vycdev/code/NoitaEyePuzzle/results/solver_learning_20261102/generated/outputs/tiny4_PI_MISS_k1.json",
+            "sha256": "e428a982cf9f9a9daebb029adfb88c38907e2927f8024e4d0983e3f24962366a"
+          }
+        },
+        {
+          "catalogue": 5,
+          "errors": [
+            "incremental fixed-point/tree mismatch: domain_cuts"
+          ],
+          "output": {
+            "bytes": 159025,
+            "path": "/Users/vycdev/code/NoitaEyePuzzle/results/solver_learning_20261102/generated/outputs/tiny5_PI_MISS_k1.json",
+            "sha256": "6b506ad425748a0af7b0c9a2f96926934eb0828e8d4c6c22feffa2f72ba15ff2"
+          }
+        },
+        {
+          "catalogue": 6,
+          "errors": [
+            "incremental fixed-point/tree mismatch: domain_cuts",
+            "incremental fixed-point/tree mismatch: path_passes"
+          ],
+          "output": {
+            "bytes": 166951,
+            "path": "/Users/vycdev/code/NoitaEyePuzzle/results/solver_learning_20261102/generated/outputs/tiny6_PI_MISS_k1.json",
+            "sha256": "4ee21e32345cc6f12ca749a00bf1fbed2c02f5b632673e0f23c3242c275b4b27"
+          }
+        }
+      ],
+      "errors": [
+        "7 catalogues differ"
+      ],
+      "label": "FAILED_CONTROL"
+    },
+    {
+      "case": "nogood_deletes_legal_key",
+      "errors": [
+        "solver rejected fault: imported nogood not certified; can delete legal key"
+      ],
+      "label": "FAILED_CONTROL"
+    },
+    {
+      "case": "nogood_carried_between_plants",
+      "errors": [
+        "solver rejected fault: nogood packet namespace mismatch"
+      ],
+      "label": "FAILED_CONTROL"
+    },
+    {
+      "case": "backjump_past_conflict_level",
+      "errors": [
+        "solver rejected fault: backjump target below explanation level"
+      ],
+      "label": "FAILED_CONTROL"
+    },
+    {
+      "case": "FIFO_delay_off_by_one",
+      "errors": [
+        "source packet disagrees with separate FIFO3 encoder"
+      ],
+      "label": "FAILED_CONTROL",
+      "row": {
+        "actions": null,
+        "backward_updates": 0,
+        "branches": 0,
+        "cap_s": 10,
+        "complete": false,
+        "config": "PIN",
+        "conflicts": 1,
+        "correct": 0,
+        "distinct_plaintexts": 0,
+        "domain_cuts": 0,
+        "eq_conflicts": 0,
+        "first_witness_seconds": -1,
+        "forward_updates": 0,
+        "id": "control_delay2",
+        "k": 0,
+        "language": "en",
+        "launch_s": 0.021242500049993396,
+        "max_assigned": 0,
+        "max_depth": 0,
+        "max_prefix": 0,
+        "nodes": 1,
+        "null": false,
+        "output_pin": {
+          "bytes": 390,
+          "path": "/Users/vycdev/code/NoitaEyePuzzle/results/solver_learning_20261102/generated/outputs/control_delay2_PIN_k0.json",
+          "sha256": "4ec649a80c74139295be7a7be9b66854955c8d1a8931999219691f6b82144d62"
+        },
+        "pass": false,
+        "path_passes": 0,
+        "path_steps": 70,
+        "queries": 40,
+        "readable": false,
+        "reencrypt": false,
+        "second_plaintext_seconds": -1,
+        "seconds": 0.00050425,
+        "skipped_updates": 0,
+        "solutions": 0,
+        "status": "UNSAT",
+        "tag": "control_delay2_PIN_k0",
+        "total": 1027,
+        "traced": 0,
+        "traced_correct": 0,
+        "unknown_actions": null,
+        "within_budget": false
+      }
+    },
+    {
+      "case": "K0_outside_IARC_domain",
+      "errors": [
+        "source action maps outside I_ARC domain: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26]"
+      ],
+      "label": "FAILED_CONTROL",
+      "row": {
+        "actions": null,
+        "backward_updates": 288068,
+        "branches": 1691,
+        "cap_s": 10,
+        "complete": false,
+        "config": "PIN",
+        "conflicts": 1,
+        "correct": 0,
+        "distinct_plaintexts": 0,
+        "domain_cuts": 4781,
+        "eq_conflicts": 0,
+        "first_witness_seconds": -1,
+        "forward_updates": 282306,
+        "id": "control_K0",
+        "k": 27,
+        "language": "en",
+        "launch_s": 10.48001275002025,
+        "max_assigned": 294,
+        "max_depth": 214,
+        "max_prefix": 182,
+        "nodes": 215,
+        "null": false,
+        "output_pin": {
+          "bytes": 916,
+          "path": "/Users/vycdev/code/NoitaEyePuzzle/results/solver_learning_20261102/generated/outputs/control_K0_PIN_k27.json",
+          "sha256": "e1da0c70c5704c30b632e3367ba99ee59feb0b8c08e2004cd708b1c2166007b4"
+        },
+        "pass": false,
+        "path_passes": 440,
+        "path_steps": 55851,
+        "queries": 4662,
+        "readable": false,
+        "reencrypt": false,
+        "second_plaintext_seconds": -1,
+        "seconds": 10.4073,
+        "skipped_updates": 56225713,
+        "solutions": 0,
+        "status": "UNKNOWN",
+        "tag": "control_K0_PIN_k27",
+        "total": 1027,
+        "traced": 182,
+        "traced_correct": 79,
+        "unknown_actions": null,
+        "within_budget": false
+      }
+    },
+    {
+      "case": "grade_before_seal",
+      "errors": [
+        "grading before seal rejected: AssertionError"
+      ],
+      "label": "FAILED_CONTROL"
+    },
+    {
+      "case": "capped_partial_trace_success",
+      "errors": [
+        "partial trace rejected: IndexError"
+      ],
+      "label": "FAILED_CONTROL"
+    },
+    {
+      "case": "class_count_illegal_image",
+      "count": 12600,
+      "errors": [
+        "class count includes illegal or omits legal image"
+      ],
+      "label": "FAILED_CONTROL",
+      "true_count": 1575
+    }
+  ],
+  "clean_label": "SPEED_ONLY",
+  "label_path": "verdict880.verdict shared with final",
+  "namespace": "FNV1a of entire exact serialized solver input; imported clauses independently replayed before trust",
+  "passed": true
+}
