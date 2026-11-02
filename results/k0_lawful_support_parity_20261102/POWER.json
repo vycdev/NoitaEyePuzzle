@@ -1,0 +1,80 @@
+{
+  "alternatives": {
+    "JOINS": {
+      "exact95": [
+        0.9482629202815105,
+        0.966363320886906
+      ],
+      "labels": {
+        "K0P_JOINS": 1916,
+        "K0P_LATE_ONLY": 82,
+        "K0P_MIXED": 2
+      },
+      "passes": true,
+      "power": 0.958,
+      "replicates": 2000,
+      "selected": {
+        "K0P_F1L": 1022,
+        "K0P_FSL": 978
+      }
+    },
+    "MISSES": {
+      "exact95": [
+        0.998157260206594,
+        1.0
+      ],
+      "labels": {
+        "K0P_MISSES": 2000
+      },
+      "passes": true,
+      "power": 1.0,
+      "replicates": 2000,
+      "selected": {
+        "K0P_FSL": 2000
+      }
+    }
+  },
+  "conditional": "Explicit JOIN equal-I_ARC and MISS equal-parent alternatives, language balanced. Not a uniform guarantee for arbitrarily small effects; pilot plug-in and null marginals uncertain.",
+  "pass": true,
+  "pass_": true,
+  "pilot_counts": {
+    "I_ARC": {
+      "CMm5": 9,
+      "LATE5": 70
+    },
+    "K0P_F1L": {
+      "CMm5": 1,
+      "LATE5": 6
+    },
+    "K0P_F1L_NULL": {
+      "CMm5": 0,
+      "LATE5": 0
+    },
+    "K0P_FSL": {
+      "CMm5": 4,
+      "LATE5": 4
+    },
+    "K0P_FSL_NULL": {
+      "CMm5": 0,
+      "LATE5": 0
+    },
+    "K0_F1L": {
+      "CMm5": 1,
+      "LATE5": 0
+    },
+    "K0_FSL": {
+      "CMm5": 6,
+      "LATE5": 0
+    }
+  },
+  "planned": {
+    "cuts": [],
+    "forecast_s": 3189.6018934971653,
+    "main_stage_limit_s": 6600,
+    "n": 4096,
+    "nulln": 1024,
+    "report_n": 1024
+  },
+  "primitives_arrays_equal_row_path": true,
+  "rehearsal_real_report_passed": true
+}

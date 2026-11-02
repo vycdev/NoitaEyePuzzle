@@ -1,0 +1,50 @@
+{
+  "allocation": {
+    "cuts": [],
+    "forecast_s": 3189.6018934971653,
+    "main_stage_limit_s": 6600,
+    "n": 4096,
+    "nulln": 1024,
+    "report_n": 1024
+  },
+  "elapsed_awake_s": 486.10442900657654,
+  "own_cpu_s": 36.306363,
+  "power": {
+    "JOINS": {
+      "exact95": [
+        0.9482629202815105,
+        0.966363320886906
+      ],
+      "labels": {
+        "K0P_JOINS": 1916,
+        "K0P_LATE_ONLY": 82,
+        "K0P_MIXED": 2
+      },
+      "passes": true,
+      "power": 0.958,
+      "replicates": 2000,
+      "selected": {
+        "K0P_F1L": 1022,
+        "K0P_FSL": 978
+      }
+    },
+    "MISSES": {
+      "exact95": [
+        0.998157260206594,
+        1.0
+      ],
+      "labels": {
+        "K0P_MISSES": 2000
+      },
+      "passes": true,
+      "power": 1.0,
+      "replicates": 2000,
+      "selected": {
+        "K0P_FSL": 2000
+      }
+    }
+  },
+  "powered": true,
+  "stage": "power_complete",
+  "utc": "2026-11-02T00:13:57.104410+00:00"
+}

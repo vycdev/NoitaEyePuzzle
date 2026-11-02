@@ -1,10 +1,73 @@
-## Daily summary — November 1, 2026 (UTC), step863
+## Daily summary — November 2, 2026 (UTC), step866
 
-We independently proved when a fixed reading position gives an action that prevents repeated neighbouring symbols and how every legal action can be reached by legal swaps.
-The full first catalogue passed its independent checker on all 7,980 artificial messages, and all 36 controls behaved as expected.
-Writing that catalogue exceeded its frozen storage component, so we stopped before the second catalogue, full faults or main runs and did not complete the independent review.
-We preserved the earlier omitted controls and invalid main approval, folded only the two authorized committed handoffs with their provenance, and left the research schedule unchanged.
-No Eye data was accessed or readable Eye text found; the next proposed task is to design a new independently audited accounting contract before another complete review.
+We gave the leading letter-dependent machine a lawful small swap support that includes every site its frame requires.
+All 128 initial keys built successfully and decoded 131,456 artificial characters without neighbouring duplicate symbols.
+The trial checks showed that the study could distinguish the planned outcomes, so we completed the full comparison and its random controls.
+The smaller support increased late matches without improving the overall structural match.
+No readable Eye text appeared, and the two pending handoffs were folded with their original qualifications intact.
+
+<!-- step866 lawful-k0-support-parity -->
+## Step866 — lawful K0 short-support parity
+
+|Date / Tier / ID|Question / method|Result / evidence|Scope|
+|---|---|---|---|
+|2026-11-02 / Tier1 /866-law|K0P mandatory preimages plus earliest cycle-order padding, WN13; unchanged8 swaps/cap/rejection.|128/128 keys,0caps,131456 independent-decoder characters,0doubles.|794 criterion proves tape legality; seeded acceptance measured, not inferred from iid797.|
+|2026-11-02 / Tier1 /866-main|4096 paired trials per primary,1024 per own null; pilot256/64 and two-look p<.002.|K0P_LATE_ONLY; selected K0P_F1L. [Report](K0_LAWFUL_SUPPORT_PARITY_20261102.md); exact tables/EN/FI/corners/gaps/p-values retained.|Conditional map/sites, no Eye fit/readable text,0key bits/recovery/automatic weights.|
+|2026-11-02 / Tier1 /866-controls|8 packets/cell through real source/key/encoder/detector/reducer/row/finalizer/report; separate decoder/detector.|All requested faulty cases reach FAILED_CONTROL;16 balanced blocks/primary plus every fresh K0P corner independently recounted; tables rebuilt.|No main-outcome tuning; entry/method/join fixes logged before main.|
+|2026-11-02 / Tier1 /866-K0P_F1L|4096 fresh trials through the actual machine/text/null path.|CMm5 26/4096; LATE5 54/4096; median S2 45.|Both language splits and paired exact tests in the report; no standalone family promotion.|
+|2026-11-02 / Tier1 /866-K0P_FSL|4096 fresh trials through the actual machine/text/null path.|CMm5 25/4096; LATE5 95/4096; median S2 51.|Both language splits and paired exact tests in the report; no standalone family promotion.|
+|2026-11-02 / Tier1 /866-K0_F1L|4096 fresh trials through the actual machine/text/null path.|CMm5 28/4096; LATE5 3/4096; median S2 37.|Both language splits and paired exact tests in the report; no standalone family promotion.|
+|2026-11-02 / Tier1 /866-K0_FSL|4096 fresh trials through the actual machine/text/null path.|CMm5 43/4096; LATE5 10/4096; median S2 40.|Both language splits and paired exact tests in the report; no standalone family promotion.|
+|2026-11-02 / Tier1 /866-I_ARC|4096 fresh trials through the actual machine/text/null path.|CMm5 195/4096; LATE5 1192/4096; median S2 75.|Both language splits and paired exact tests in the report; no standalone family promotion.|
+|2026-11-02 / Tier1 /866-K0P_F1L_NULL|1024 fresh trials through the actual machine/text/null path.|CMm5 0/1024; LATE5 0/1024; median S2 22.|Both language splits and paired exact tests in the report; no standalone family promotion.|
+|2026-11-02 / Tier1 /866-K0P_FSL_NULL|1024 fresh trials through the actual machine/text/null path.|CMm5 0/1024; LATE5 0/1024; median S2 23.|Both language splits and paired exact tests in the report; no standalone family promotion.|
+|2026-11-02 / Tier1 /866-K0PC|1024 per782 text, shortest canonical F-order arc; shared WN13.|Report-only tables and geometry retained;0label weight.|Explicit multicycle-order convention fixed before draws.|
+|866-U1 / unstarted|Source-conditioned tied-return prediction for accepted K0P/I_ARC actions.|UNBUILT; none started.|Best next agent-only task.|
+|866-U2 / unstarted|Untouched-book replication with frozen lawful law and labels.|UNBUILT.|No current work.|
+|866-U3 / unstarted|Literal per-S-cycle confined support with all impossible frames retained.|UNBUILT.|No frame-prior conditioning.|
+|866-U4 / unstarted|Seeded RNG phase bounds for capped acceptance.|UNBUILT.|No iid-to-seeded inference.|
+
+
+## Administrative fold of step864_IDEAS_ROWS
+
+Source `notes/pending/step864_IDEAS_ROWS.md`; SHA256 `bf2d54aa594d09289f913a51f93693e2e1a2f88b5de593acc90b4a88f0197c60`; last source commit `1731b1aaaf9cde7c1f6ca611b93995ddc2a593a8`. Handoff retained as supplied, with relative note links adjusted for this ledger. This is administrative provenance, not independent acceptance.
+
+# Step864 lane2 Tier1 handoff
+
+Two positive words, u=1 and v=00010, separate the exact861 point/plane common-site marks with counts0/1 despite equal characters for every single word. Six numerical catalogues,23 report controls and both physical mutants completed, but a late scope-binding/byte-component static audit failed, so the results remain useful partial with no compliant-main, Eye, recovery or cadence credit.
+
+|Tier1 / idea|Test and exact result|Qualification / receipt|
+|---|---|---|
+|864 common-site two-word mark|J invariant under ONE simultaneous naming; all512 matrices,168 BFS elements,28224 ordered pairs/menu,112896 atlas records/catalogue. First pair IDs2/32, words1/00010, masks0/4, counts0/1,clock0; individual characters1/1 for each.|ONE word impossible by universal rank proof; TWO minimum number, no shortest-length claim. Supplied aligned site/action/deck/reset access; passive Eye ciphertext does not supply it. [Report](FANO_COMMON_SITE_TWO_WORD_MARK_20261101.md).|
+|864 physical/controls|Six full numerical catalogues,88 paths/856 events/8epsilon each. Cold/main ten-stream whole-byte+semantic matches13497922bytes/side.23 controls:3accept,17semantic rejects,3syntax-only; empty/cap0 traverse actual parser/C/witness.56448 pair and856 physical conjugacy companion checks.|M1 plane->point:counts0/0,68bad events,36bad paths,52unchanged. M2 clock+2:counts0/1,640bad events,80bad paths,8unchanged. Both full original-law inverse/replay/C; names are exact companions, not passive nulls.|
+|864 required static failure|USEFUL_PARTIAL_REQUIRED_STATIC_AUDIT_FAILURE_AFTER_NUMERICAL_MAINS. Frozen checker falsely accepts undefined local c fault because whole-file union contains another c; per-component byte-bound field3 derivation absent.|Original running consumer bindings are correct; finite proof/output retained. Static/premain receipts insufficient; NO compliant-main/whole-task credit. Frozen no-repair rule enforced; no correction/retry/reseal/reserve use after discovery.|
+|864 budget/runtime/preservation|Freeze415bc9972a70a274895ddcc17f30297012d3cb2b before enumeration/physics. Initial14eq1740CPU, stronger16eq1860CPU; final six+fixed charged1260CPU,2.4Mocc/179.4Mcoord/272Mscalar/2.16GB. Eight reserves unused.|Exact own-child CPU/collection and bulk hashes in receipts. Wrong-year M2 launcher failed before scientific entry, documented; M2 itself ran once. No shared ledger/map/AGENTS/README edit/build,863/865dependency,Eye/private/historical-answer access or recovery/Tier2/weights/bits/cadence credit.98%+equivalence unchanged/unused.|
+
+Ranked ALL UNSTARTED:1 standalone scope-aware/static-byte validator;2 independent exact-paper review;3 concrete character-atlas consumer audit with supplied action tables;4 formal active common-site interface audit;5 clock-length bookkeeping only for an identified consumer;6 Fano/higher-moment/larger-group extensions REST absent a separate consumer. Start none here.
+
+
+## Administrative fold of step865_IDEAS_ROWS
+
+Source `notes/pending/step865_IDEAS_ROWS.md`; SHA256 `cf8ecd29a0cd72d41ad148466afec378f4d0f0070d8657b08d612efb1ed709ae`; last source commit `88a350019b26b5f7cf93e740262001e9febd224a`. Handoff retained as supplied, with relative note links adjusted for this ledger. This is administrative provenance, not independent acceptance.
+
+Step865 proves an exact all-key output-period criterion for an infinite supplied periodic source and physically checks all 2906 cases across six complete serial catalogues; a late processed-byte accounting-proof failure leaves the dependent main uncredited. Primitive source period 2 can produce output period 3, and an unobserved cycle can make full deck order 6 exceed observable return 2; no Eye input or readable Eye text occurred.
+
+|Tier1 ID|Question|Result and scope|
+|---|---|---|
+|865-THEOREM|All positive output periods under arbitrary supplied fixed-reader right actions and a primitive periodic source.|Exact phase/carry criterion, minimal prime-failure certificate, epsilon/nonprimitive/reset/name scope; no finite-lag inference.|
+|865-DOMAIN|All N4/A2 menus and primitive blocks length1..3, native illustrations and unobserved cycle.|1162 tagged menus;144 legal/name;2880+24+2 physical cases;47960 primary events/catalogue;927152 actual repeated forward emissions across six;208 nonaligned cases.|
+|865-ALIAS|Can an output period fail to be a multiple of primitive source k?|Yes: legal w01 ->302 repeating, k2/p3/E6; N5 unobserved cycle gives observed2/full6.|
+|865-CONTROLS|Complete physical mutants and entire parser/C boundary.|34 lawful/fault/source routes;11 static mutants; six actual full catalogues; THREE parses/C calls/report;12 main streams/10889903 bytes identical.|
+|865-BUDGET|Inclusive six actual plus eight unused and pre-main double remaining.|Initial1880CPU/4984000records/310000000coordinates/488000000scalar/3780000000bytes funded; nominal actual+fixed1080CPU; FINAL STOP_ACCOUNTING_PROOF_INCOMPLETE: literal byte call graph exceeds14report-equivalent assumption; no repair/refund; dependent main uncredited;12/12children collected.|
+|865-AUDIT|Does the prospective byte envelope include all passes?|FAIL: lower bound4B+4Q=57280140bytes=16.6991report equivalents already exceeds14B; raw PASS receipts preserved and superseded by ACCOUNTING_AUDIT.json. No further science or follow-up after stop.|
+|865-SCOPE|Consumer is interpretation of historical lag cycle claims.|Exact conditional certificate only; old Eye lag/p-values untouched; no Eye/text/key fit, weight/bit/source-prior/likelihood/Tier2/recovery/marathon/cadence credit;98%+equivalence unchanged.|
+|865-U1 rank1 UNSTARTED|Build an independent literal call-graph cost certificate for the frozen periodic-source pipeline, including every serialization, hash, parse and comparison, before requesting any rerun.|Rested; not launched.|
+|865-U2 rank2 UNSTARTED|Prove ciphertext-only cyclic-additive membership or an exact indistinguishable counterexample without chosen-source or reset access.|Rested; not launched.|
+|865-U3 rank3 UNSTARTED|Find the shortest fixed reset-acknowledgment diagnostic source word for supplied finite encoders, retaining identical-first-output counterexamples.|Rested; not launched.|
+|865-U4 rank4 UNSTARTED|Prove the minimum active reset-query cost when the reset label is unsupplied, with indistinguishable transcript certificates.|Rested; not launched.|
+|865-U5 rank5 UNSTARTED|Build an exact A-state DIFF substring decoder under a supplied regular source constraint, keeping source-state identification separate from source likelihood.|Rested; not launched.|
+|865-U6 rank6 UNSTARTED|Specify infinite-run fairness acceptance and tiny lasso counterexamples to inferring liveness from all finite-prefix tests.|Rested; not launched.|
+
 
 <!-- step863 legal-action-connectivity-redteam -->
 ## Step863 — legal action connectivity proved; required component failure stops first pilot

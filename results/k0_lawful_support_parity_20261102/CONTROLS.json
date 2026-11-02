@@ -1,0 +1,539 @@
+{
+  "before_main": true,
+  "before_pilot": true,
+  "counts": {
+    "I_ARC": 8,
+    "K0PC_F1L": 8,
+    "K0PC_FSL": 8,
+    "K0P_F1L": 8,
+    "K0P_F1L_NULL": 8,
+    "K0P_FSL": 8,
+    "K0P_FSL_NULL": 8,
+    "K0_F1L": 8,
+    "K0_FSL": 8
+  },
+  "decoder": "decoder866.py inverse face locations",
+  "detector": "separately written independent784.py/cpp and independent_floors784.py reused",
+  "faults": [
+    {
+      "final_label": "FAILED_CONTROL",
+      "name": "WF missing mandatory P",
+      "reason": "wrong null machine"
+    },
+    {
+      "final_label": "FAILED_CONTROL",
+      "name": "support chosen by outcome",
+      "reason": "wrong null machine"
+    },
+    {
+      "final_label": "FAILED_CONTROL",
+      "name": "null matched to wrong machine",
+      "reason": "wrong null machine"
+    },
+    {
+      "final_label": "FAILED_CONTROL",
+      "name": "K0P given wrong 782 text",
+      "reason": "wrong source plan"
+    },
+    {
+      "final_label": "FAILED_CONTROL",
+      "name": "off by one in Omega",
+      "reason": "Omega off by one"
+    },
+    {
+      "final_label": "FAILED_CONTROL",
+      "name": "dropped paired row",
+      "reason": "counts first"
+    },
+    {
+      "final_label": "FAILED_CONTROL",
+      "name": "graph rank substituted for merged M",
+      "reason": ""
+    },
+    {
+      "final_label": "FAILED_CONTROL",
+      "name": "pilot pooled into main",
+      "reason": ""
+    }
+  ],
+  "full_path_label": "K0P_MISSES",
+  "label_fixtures": [
+    {
+      "actual": "FAILED_CONTROL",
+      "expected": "FAILED_CONTROL",
+      "sha256": "6ed6e9229537d1d320e473a804f17af95ffd3f5c0cb52a38d0b27e3ad8329212"
+    },
+    {
+      "actual": "INCOMPLETE",
+      "expected": "INCOMPLETE",
+      "sha256": "d3df0aacb78ea6f3059c1134b75e879be38f15f63f46fe2d967a5653fe8a6c8c"
+    },
+    {
+      "actual": "UNPOWERED",
+      "expected": "UNPOWERED",
+      "sha256": "a798eeb61b580defe111485ac1943354ded8915d7905dc693a410d565d64bcbd"
+    },
+    {
+      "actual": "NOT_BUILT",
+      "expected": "NOT_BUILT",
+      "sha256": "fae6be845605ea04fd6a21d3b2407ad5e81c236574c30c0a81a1a29c74da1189"
+    },
+    {
+      "actual": "K0P_JOINS",
+      "expected": "K0P_JOINS",
+      "sha256": "a0557e566bfa6ebc405595df47a3e2546922dd6abb886993125dedcd8643b1aa"
+    },
+    {
+      "actual": "K0P_MISSES",
+      "expected": "K0P_MISSES",
+      "sha256": "25b8f48c0bab8c6a83c2020098eec36f02c4578aeeab3db15a9ff5ebfc98b5c8"
+    },
+    {
+      "actual": "K0P_LATE_ONLY",
+      "expected": "K0P_LATE_ONLY",
+      "sha256": "05631c1e7ea60770539147d0c46aeecdab1057a67fde71c28de9f4970891151b"
+    },
+    {
+      "actual": "K0P_MIXED",
+      "expected": "K0P_MIXED",
+      "sha256": "177df273ff0d87a28ba005788c6d351c1bdaf2a00bdd6339b711ae7f08486724"
+    }
+  ],
+  "passed": true,
+  "physical_checks": [
+    {
+      "id": "K0P_F1L",
+      "independent_decode": true,
+      "independent_detector": true,
+      "trial": 866010000
+    },
+    {
+      "id": "K0P_F1L_NULL",
+      "independent_decode": false,
+      "independent_detector": true,
+      "trial": 866010000
+    },
+    {
+      "id": "K0P_FSL",
+      "independent_decode": true,
+      "independent_detector": true,
+      "trial": 866010000
+    },
+    {
+      "id": "K0P_FSL_NULL",
+      "independent_decode": false,
+      "independent_detector": true,
+      "trial": 866010000
+    },
+    {
+      "id": "K0_F1L",
+      "independent_decode": true,
+      "independent_detector": true,
+      "trial": 866010000
+    },
+    {
+      "id": "K0_FSL",
+      "independent_decode": true,
+      "independent_detector": true,
+      "trial": 866010000
+    },
+    {
+      "id": "I_ARC",
+      "independent_decode": true,
+      "independent_detector": true,
+      "trial": 866010000
+    },
+    {
+      "id": "K0PC_F1L",
+      "independent_decode": true,
+      "independent_detector": true,
+      "trial": 866010000
+    },
+    {
+      "id": "K0PC_FSL",
+      "independent_decode": true,
+      "independent_detector": true,
+      "trial": 866010000
+    },
+    {
+      "id": "K0P_F1L",
+      "independent_decode": true,
+      "independent_detector": true,
+      "trial": 866010002
+    },
+    {
+      "id": "K0P_F1L_NULL",
+      "independent_decode": false,
+      "independent_detector": true,
+      "trial": 866010002
+    },
+    {
+      "id": "K0P_FSL",
+      "independent_decode": true,
+      "independent_detector": true,
+      "trial": 866010002
+    },
+    {
+      "id": "K0P_FSL_NULL",
+      "independent_decode": false,
+      "independent_detector": true,
+      "trial": 866010002
+    },
+    {
+      "id": "K0_F1L",
+      "independent_decode": true,
+      "independent_detector": true,
+      "trial": 866010002
+    },
+    {
+      "id": "K0_FSL",
+      "independent_decode": true,
+      "independent_detector": true,
+      "trial": 866010002
+    },
+    {
+      "id": "I_ARC",
+      "independent_decode": true,
+      "independent_detector": true,
+      "trial": 866010002
+    },
+    {
+      "id": "K0PC_F1L",
+      "independent_decode": true,
+      "independent_detector": true,
+      "trial": 866010002
+    },
+    {
+      "id": "K0PC_FSL",
+      "independent_decode": true,
+      "independent_detector": true,
+      "trial": 866010002
+    },
+    {
+      "id": "K0P_F1L",
+      "independent_decode": true,
+      "independent_detector": true,
+      "trial": 866010004
+    },
+    {
+      "id": "K0P_F1L_NULL",
+      "independent_decode": false,
+      "independent_detector": true,
+      "trial": 866010004
+    },
+    {
+      "id": "K0P_FSL",
+      "independent_decode": true,
+      "independent_detector": true,
+      "trial": 866010004
+    },
+    {
+      "id": "K0P_FSL_NULL",
+      "independent_decode": false,
+      "independent_detector": true,
+      "trial": 866010004
+    },
+    {
+      "id": "K0_F1L",
+      "independent_decode": true,
+      "independent_detector": true,
+      "trial": 866010004
+    },
+    {
+      "id": "K0_FSL",
+      "independent_decode": true,
+      "independent_detector": true,
+      "trial": 866010004
+    },
+    {
+      "id": "I_ARC",
+      "independent_decode": true,
+      "independent_detector": true,
+      "trial": 866010004
+    },
+    {
+      "id": "K0PC_F1L",
+      "independent_decode": true,
+      "independent_detector": true,
+      "trial": 866010004
+    },
+    {
+      "id": "K0PC_FSL",
+      "independent_decode": true,
+      "independent_detector": true,
+      "trial": 866010004
+    },
+    {
+      "id": "K0P_F1L",
+      "independent_decode": true,
+      "independent_detector": true,
+      "trial": 866010006
+    },
+    {
+      "id": "K0P_F1L_NULL",
+      "independent_decode": false,
+      "independent_detector": true,
+      "trial": 866010006
+    },
+    {
+      "id": "K0P_FSL",
+      "independent_decode": true,
+      "independent_detector": true,
+      "trial": 866010006
+    },
+    {
+      "id": "K0P_FSL_NULL",
+      "independent_decode": false,
+      "independent_detector": true,
+      "trial": 866010006
+    },
+    {
+      "id": "K0_F1L",
+      "independent_decode": true,
+      "independent_detector": true,
+      "trial": 866010006
+    },
+    {
+      "id": "K0_FSL",
+      "independent_decode": true,
+      "independent_detector": true,
+      "trial": 866010006
+    },
+    {
+      "id": "I_ARC",
+      "independent_decode": true,
+      "independent_detector": true,
+      "trial": 866010006
+    },
+    {
+      "id": "K0PC_F1L",
+      "independent_decode": true,
+      "independent_detector": true,
+      "trial": 866010006
+    },
+    {
+      "id": "K0PC_FSL",
+      "independent_decode": true,
+      "independent_detector": true,
+      "trial": 866010006
+    },
+    {
+      "id": "K0P_F1L",
+      "independent_decode": true,
+      "independent_detector": true,
+      "trial": 866010001
+    },
+    {
+      "id": "K0P_F1L_NULL",
+      "independent_decode": false,
+      "independent_detector": true,
+      "trial": 866010001
+    },
+    {
+      "id": "K0P_FSL",
+      "independent_decode": true,
+      "independent_detector": true,
+      "trial": 866010001
+    },
+    {
+      "id": "K0P_FSL_NULL",
+      "independent_decode": false,
+      "independent_detector": true,
+      "trial": 866010001
+    },
+    {
+      "id": "K0_F1L",
+      "independent_decode": true,
+      "independent_detector": true,
+      "trial": 866010001
+    },
+    {
+      "id": "K0_FSL",
+      "independent_decode": true,
+      "independent_detector": true,
+      "trial": 866010001
+    },
+    {
+      "id": "I_ARC",
+      "independent_decode": true,
+      "independent_detector": true,
+      "trial": 866010001
+    },
+    {
+      "id": "K0PC_F1L",
+      "independent_decode": true,
+      "independent_detector": true,
+      "trial": 866010001
+    },
+    {
+      "id": "K0PC_FSL",
+      "independent_decode": true,
+      "independent_detector": true,
+      "trial": 866010001
+    },
+    {
+      "id": "K0P_F1L",
+      "independent_decode": true,
+      "independent_detector": true,
+      "trial": 866010003
+    },
+    {
+      "id": "K0P_F1L_NULL",
+      "independent_decode": false,
+      "independent_detector": true,
+      "trial": 866010003
+    },
+    {
+      "id": "K0P_FSL",
+      "independent_decode": true,
+      "independent_detector": true,
+      "trial": 866010003
+    },
+    {
+      "id": "K0P_FSL_NULL",
+      "independent_decode": false,
+      "independent_detector": true,
+      "trial": 866010003
+    },
+    {
+      "id": "K0_F1L",
+      "independent_decode": true,
+      "independent_detector": true,
+      "trial": 866010003
+    },
+    {
+      "id": "K0_FSL",
+      "independent_decode": true,
+      "independent_detector": true,
+      "trial": 866010003
+    },
+    {
+      "id": "I_ARC",
+      "independent_decode": true,
+      "independent_detector": true,
+      "trial": 866010003
+    },
+    {
+      "id": "K0PC_F1L",
+      "independent_decode": true,
+      "independent_detector": true,
+      "trial": 866010003
+    },
+    {
+      "id": "K0PC_FSL",
+      "independent_decode": true,
+      "independent_detector": true,
+      "trial": 866010003
+    },
+    {
+      "id": "K0P_F1L",
+      "independent_decode": true,
+      "independent_detector": true,
+      "trial": 866010005
+    },
+    {
+      "id": "K0P_F1L_NULL",
+      "independent_decode": false,
+      "independent_detector": true,
+      "trial": 866010005
+    },
+    {
+      "id": "K0P_FSL",
+      "independent_decode": true,
+      "independent_detector": true,
+      "trial": 866010005
+    },
+    {
+      "id": "K0P_FSL_NULL",
+      "independent_decode": false,
+      "independent_detector": true,
+      "trial": 866010005
+    },
+    {
+      "id": "K0_F1L",
+      "independent_decode": true,
+      "independent_detector": true,
+      "trial": 866010005
+    },
+    {
+      "id": "K0_FSL",
+      "independent_decode": true,
+      "independent_detector": true,
+      "trial": 866010005
+    },
+    {
+      "id": "I_ARC",
+      "independent_decode": true,
+      "independent_detector": true,
+      "trial": 866010005
+    },
+    {
+      "id": "K0PC_F1L",
+      "independent_decode": true,
+      "independent_detector": true,
+      "trial": 866010005
+    },
+    {
+      "id": "K0PC_FSL",
+      "independent_decode": true,
+      "independent_detector": true,
+      "trial": 866010005
+    },
+    {
+      "id": "K0P_F1L",
+      "independent_decode": true,
+      "independent_detector": true,
+      "trial": 866010007
+    },
+    {
+      "id": "K0P_F1L_NULL",
+      "independent_decode": false,
+      "independent_detector": true,
+      "trial": 866010007
+    },
+    {
+      "id": "K0P_FSL",
+      "independent_decode": true,
+      "independent_detector": true,
+      "trial": 866010007
+    },
+    {
+      "id": "K0P_FSL_NULL",
+      "independent_decode": false,
+      "independent_detector": true,
+      "trial": 866010007
+    },
+    {
+      "id": "K0_F1L",
+      "independent_decode": true,
+      "independent_detector": true,
+      "trial": 866010007
+    },
+    {
+      "id": "K0_FSL",
+      "independent_decode": true,
+      "independent_detector": true,
+      "trial": 866010007
+    },
+    {
+      "id": "I_ARC",
+      "independent_decode": true,
+      "independent_detector": true,
+      "trial": 866010007
+    },
+    {
+      "id": "K0PC_F1L",
+      "independent_decode": true,
+      "independent_detector": true,
+      "trial": 866010007
+    },
+    {
+      "id": "K0PC_FSL",
+      "independent_decode": true,
+      "independent_detector": true,
+      "trial": 866010007
+    }
+  ],
+  "report_only_excluded": true,
+  "shared_author": "866 decoder/audits and orchestration have same author; no blind-author claim"
+}
