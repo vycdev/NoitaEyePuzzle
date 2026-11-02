@@ -1,0 +1,81 @@
+{
+  "passed": true,
+  "errors": [],
+  "packets_recounted": 261,
+  "minimum_per_control_cell": 128,
+  "source_windows_recounted": 4082,
+  "independent_ciphertext_passages": 3149,
+  "CMm5_frozen_replays_with_independently_reconstructed_passages": 261,
+  "independent_inverse_bodies": 2349,
+  "all_saved_rows_rebuilt": 2048,
+  "rebuilt": {
+    "parent": {
+      "n": 1024,
+      "events": {
+        "MAPW": 123,
+        "LATE5": 208,
+        "CMm5": 6,
+        "JOINT51": 1,
+        "legacy_joint": 26,
+        "cm_joint": 0,
+        "all_source_isomorphic": 0,
+        "all_source_passages_transported": 0,
+        "joint": 0
+      },
+      "joint_rate": 0.0,
+      "joint95": [
+        0.0,
+        0.003595940406834479
+      ],
+      "cm_joint95": [
+        0.0,
+        0.003595940406834479
+      ],
+      "legacy_joint95": [
+        0.016651523959228497,
+        0.03698295491271742
+      ],
+      "floor": 0.02,
+      "no_double_packets": 1024,
+      "source_passages": 15419,
+      "raw_isomorphic": 2597,
+      "qualifying_transported": 1700
+    },
+    "null": {
+      "n": 1024,
+      "events": {
+        "MAPW": 123,
+        "LATE5": 0,
+        "CMm5": 0,
+        "JOINT51": 0,
+        "legacy_joint": 0,
+        "cm_joint": 0,
+        "all_source_isomorphic": 0,
+        "all_source_passages_transported": 0,
+        "joint": 0
+      },
+      "joint_rate": 0.0,
+      "joint95": [
+        0.0,
+        0.003595940406834479
+      ],
+      "cm_joint95": [
+        0.0,
+        0.003595940406834479
+      ],
+      "legacy_joint95": [
+        0.0,
+        0.003595940406834479
+      ],
+      "floor": 0.02,
+      "no_double_packets": 1024,
+      "source_passages": 15419,
+      "raw_isomorphic": 2585,
+      "qualifying_transported": 1673
+    },
+    "status": "FAILED_CONTROL"
+  },
+  "final_label": "FAILED_CONTROL",
+  "limitation": "CMm5 algebra/closures/predicate replay uses frozen code; source maps, lag cards, ciphertext isomorph discovery and passage transport use separate Python algorithms.",
+  "seconds": 106.31003729184158
+}

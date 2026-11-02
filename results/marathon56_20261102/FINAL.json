@@ -1,0 +1,141 @@
+{
+  "label": "FAILED_CONTROL",
+  "reason": "Stage 0 mandatory stop: ciphertext-augmented I_ARC control joint 0/1024 is outside 903 reference95 [0.02254914907981826, 0.0295514366520679]. Even MAPW & LATE5 & CMm5 without the passagewise condition is 0/1024. No rival stage is authorized.",
+  "proposals": 0,
+  "new_proposals": 0,
+  "admitted": [],
+  "transport_proof_failures": {},
+  "control": {
+    "status": "FAILED_CONTROL",
+    "parent": {
+      "n": 1024,
+      "events": {
+        "MAPW": 123,
+        "LATE5": 208,
+        "CMm5": 6,
+        "JOINT51": 1,
+        "legacy_joint": 26,
+        "cm_joint": 0,
+        "all_source_isomorphic": 0,
+        "all_source_passages_transported": 0,
+        "joint": 0
+      },
+      "joint_rate": 0.0,
+      "joint95": [
+        0.0,
+        0.003595940406834479
+      ],
+      "cm_joint95": [
+        0.0,
+        0.003595940406834479
+      ],
+      "legacy_joint95": [
+        0.016651523959228497,
+        0.03698295491271742
+      ],
+      "floor": 0.02,
+      "no_double_packets": 1024,
+      "source_passages": 15419,
+      "raw_isomorphic": 2597,
+      "qualifying_transported": 1700
+    },
+    "null": {
+      "n": 1024,
+      "events": {
+        "MAPW": 123,
+        "LATE5": 0,
+        "CMm5": 0,
+        "JOINT51": 0,
+        "legacy_joint": 0,
+        "cm_joint": 0,
+        "all_source_isomorphic": 0,
+        "all_source_passages_transported": 0,
+        "joint": 0
+      },
+      "joint_rate": 0.0,
+      "joint95": [
+        0.0,
+        0.003595940406834479
+      ],
+      "cm_joint95": [
+        0.0,
+        0.003595940406834479
+      ],
+      "legacy_joint95": [
+        0.0,
+        0.003595940406834479
+      ],
+      "floor": 0.02,
+      "no_double_packets": 1024,
+      "source_passages": 15419,
+      "raw_isomorphic": 2585,
+      "qualifying_transported": 1673
+    },
+    "reference903": {
+      "n": 8192,
+      "joint": 212,
+      "joint95": [
+        0.02254914907981826,
+        0.0295514366520679
+      ],
+      "required_count": [
+        24,
+        30
+      ]
+    },
+    "paired": {
+      "joint": {
+        "wins": 0,
+        "losses": 0,
+        "p": 1.0
+      },
+      "cm_joint": {
+        "wins": 0,
+        "losses": 0,
+        "p": 1.0
+      },
+      "legacy_joint": {
+        "wins": 26,
+        "losses": 0,
+        "p": 1.4901161193847656e-08
+      },
+      "CMm5": {
+        "wins": 6,
+        "losses": 0,
+        "p": 0.015625
+      }
+    },
+    "faults": {
+      "cross_packet_conjunction": {
+        "errors": [
+          "CROSS_PACKET_JOINT"
+        ],
+        "final_label": "FAILED_CONTROL"
+      },
+      "wrong_joint_flag": {
+        "errors": [
+          "JOINT_FLAG"
+        ],
+        "final_label": "FAILED_CONTROL"
+      }
+    },
+    "rejections": {
+      "run24_or_fork": 329,
+      "appendix_not_fit": 24
+    },
+    "null_attempts": 1094,
+    "independent_inverse_bodies": 18432,
+    "rows_path": "results/marathon56_20261102/generated/control/rows.jsonl",
+    "packets_path": "results/marathon56_20261102/generated/control/packets.jsonl",
+    "seconds": 65.0905799169559
+  },
+  "recount_passed": true,
+  "stages_1_to_4": "NOT_RUN_MANDATORY_STOP",
+  "power": "NOT_RUN",
+  "readable_unknown_plaintext": false,
+  "numerical_stage_seconds": 180.31533995899372,
+  "conservative_numerical_seconds_upper_bound": 595.660954,
+  "numerical_upper_bound_rule": "All elapsed awake time, including nonnumerical work and interpreter startup; one numerical worker at a time.",
+  "elapsed_awake_seconds": 595.660954,
+  "close_utc": "2026-11-02T15:11:52.660954+00:00"
+}
