@@ -1,3 +1,71 @@
+<!-- step926 h3-fullkey -->
+## Daily summary — November 2, 2026 (UTC), step926
+
+We built a search that tries every legal H3 key without guessing how a message starts.
+Both new public-book test sets were recovered exactly in a pilot that supplied two of the six keyword symbols, and neither nonsense control produced readable text.
+Separate checks matched the encoders, counted the entire key domain, and preserved completed work and recovered candidates across a restart.
+The planned nine-case test is estimated to take2.34to36.83hours on two workers, so a draft request is ready for the later long-job slot.
+No full recovery gate or Eye search ran, and the folded B2, Finnish and I_ARC reports retain their original limits.
+
+## Step926 — H3 full-key English search and resumable gate package
+
+|Date / Tier / ID|Hypothesis, expected observation and test|Result and numbers|Scope|
+|---|---|---|---|
+|2026-11-02 / Tier1 /926-H3|H3 without an opening guess can retain its complete six-symbol/affine domain; expect exact fresh synthetic recovery and no readable nulls. Port918 enumeration to923's exact H3 action law, preserving the six-column deck and delayed3 interface.|UNCLEAR for full unknown-key recovery; GATE_PACKAGE_READY engineering. All2,636,783,848,134nominal keys /41.261916bits retained;32fresh full-size encoder controls pass;384reduced keys agree three ways; all729partitions reconcile.|No row-major923-U1 variant, guessed opening, dictionary restriction, domain shrink, Finnish scoring, Eye fit or gate credit. [Report](H3_FULLKEY_20261102.md).|
+|2026-11-02 / Tier1 /926-pilot|Freeze two new public-book plants plus Gibbs/salad, OPENINGS_ONLY framing, then reduced pilot with only two keyword symbols supplied; full-width truth-containing shards leave all six unknown.|PILOT_PASS:2/2exact plants,2054/2054characters;0/2readable completed nulls;17,804,146reduced completions. Four full-width shards complete1,801,800words; true plant keys retained.28extended shards complete14,275,395words.|Pilot/shard reachability only; not the complete18-passage framing, not a blind full-width gate. Every base survivor gets unchanged A27v3.|
+|2026-11-02 / Tier1 /926-package|Freeze four future plants/five interleaved nulls and test deterministic expensive/unpromising shards plus own-process stop/resume.|GATE_PACKAGE_READY; two-worker forecast2.34–36.83h, an extrapolation. Strong resume preserves4chunks and adds3, including14accepted synthetic candidates; zero completed chunks repeated, uninterrupted sets equal. Draft h3_key_gate exists; not submitted.|No future gate answers generated, full gate run, live request or Eye access. Source/model/book snapshot is local. [Protocol](../results/h3_fullkey_20261102/GATE_H3_A27.md).|
+|926-U1 / unstarted|After the active small_key_gate job ends, lane3 verifies the frozen H3 snapshot and submits the earned h3_key_gate draft.|UNSTARTED; request draft only.|Single next agent-only task. Existing new1245 and923-U1 labels remain historical/queued, not taken.|
+
+<!-- /step926 h3-fullkey -->
+
+## Folded lane handoff — step920_IDEAS_ROWS
+
+Step 920 built and exercised a checkpointed joint I_ARC solver, but its source-framing control failed: the four plants reproduce only 8, 9, 7 and 8 of 18 full ciphertext map relations because preceding three-letter contexts were omitted. The 40 capped engineering arms produced no witness or readable text, but earn no solver-wall, forecast, recovery-gate or Eye-run credit; no long job was requested.
+
+| Tier | Idea / scope | Result | Evidence |
+|---|---|---|---|
+| 1 | Joint repeated-passage I_ARC equality solver; P874 with partial labels and bank cubes | FAILED_CONTROL after late full ciphertext geometry audit; source had literal passage equalities but incomplete FIFO/read context. Uncredited 50s arms: J1/J2/J3 and R1 each 0/4 plants; all plant cubes 0/8. Requested 600s matrix also exceeds the 35-machine-minute pilot cap. | notes/JOINT_PAIRS_20261102.md; results/joint_pairs_20261102/VALIDITY.json, CONTROLS.json, CIPHERTEXT_FRAMING_AUDIT.json |
+
+NEXT: Validate readable A27 joint-passage plants with the preceding three context letters and all 18 ciphertext map relations before repeating the ladder.
+
+
+## Folded lane handoff — step922_IDEAS_ROWS
+
+# Step922 Tier1 handoff — lane2
+
+No readable Eye text appeared when every frozen opening guess was tested in both alphabets. All matched nulls and independent checks passed, and the empty result closes this finite menu of B2 openings while leaving B2 itself open.
+
+|ID / Tier|Hypothesis / test|Numbers|Outcome and limit|
+|---|---|---|---|
+|922-B2 /1|One frozen921 menu,4096 openings/A, OPEN_6 and derived OPEN_SHARED_6|Eye4096/4096 resolved per A/shape,0 keys/0caps; literal Eye nulls1024/A,0keys/0caps; check91964 Eye zeros/A|EYE_MENU_EMPTY. No readable text, B2-wide exclusion or new recovery-gate credit. B2_UNFIT unavailable; exact rejection comparisons in report.|
+|922-templates /1|All twelve kept921 templates, unchanged|C1, C2, C3, Q1, Q2, Q3, R1, R2, R3, P1, P2, P3 as enumerated in TEMPLATE_OUTCOMES.json; all resolved,0keys in both alphabets/shapes|Finite literal openings only; full twelve-row title/crib/result table in report.|
+|922-access /1|Verify freeze, then conditioning-only Eye read, certify/test literal nulls, then release cached Eye input|SHAb91075cf058a619c1278b83fce58ecc104e37f1cc1649cf203ef0e2f767c7a08;8/8 certified,18 isomorph blocks,36 opening relations each,0redraws|Corrects921's access-order contradiction under explicit922 owner direction; no menu/search change.|
+
+Report: [B2_EYE_CRIB_RUN_20261102](B2_EYE_CRIB_RUN_20261102.md). Receipts: results/b2_eye_crib_run_20261102/. Labels with empty cases: EYE_CANDIDATE, B2_UNFIT, FAILED_CONTROL, BUILD_BLOCKED, INCOMPLETE. Machine charge28.547/45minutes, one worker/thread.
+
+NEXT: Derive a menu-independent B2 crib-compatibility bound from fixed first-four-emission constraints, validating specificity on fresh synthetic B2 plants first.
+
+
+## Folded lane handoff — step924_IDEAS_ROWS
+
+Step 924 built an exact joint I_ARC label/reader/action front end and verified repaired framing on all synthetic packets; the 28 calls return 0 SAT, 3 UNSAT and 25 UNKNOWN. The six-letter arm refutes no wrong or null crib, while the longer header refutes 2/4 wrong and 1/4 null cases; the result is FRONTEND_PRUNES and no gate or Eye job is authorized.
+
+| Tier | Idea / scope | Result | Evidence |
+|---|---|---|---|
+| 1 | I_ARC OPEN_SHARED_6 label/reader front end; joint exact SMT, 18 passage classes, unknown actions/labels/bank/origin | FRONTEND_PRUNES; O6 true kept 4/4, wrong/null UNSAT 0/4 each; H wrong UNSAT 2/4, null 1/4; true-header nuisance shrink >=30 bits. E-only no proven unique bank/origin; no readable unknown text, gate or Eye fit. | notes/ARC_FRONTEND_20261102.md; results/arc_frontend_20261102/PILOT.json, CONTROLS.json, FORECAST.json, AUDIT.json |
+
+NEXT: Extract contradiction cores from the refuted H+E cases, then validate a compact bank/label filter on fresh framed plants with true-witness retention.
+
+
+## Folded lane handoff — step925_IDEAS_ROWS
+
+| Step | Tier | Idea | Result | Evidence | Next |
+|---|---|---|---|---|---|
+|925|1|Finnish A30 B2 readability v3.2:multi-book LOBO cost/order thresholds|READABILITY_FAILS;0/32eligible points;fixed four-gram rejects3/256 PG13580 and4/256 each PG11940/11967;all5120C rows independently recounted|notes/FINNISH_GATE_A30_20261102.md;results/finnish_gate_a30_20261102/CALIBRATION.json;RECOUNT.json|Calibrate the Finnish four-gram floor across books before any A30 gate job.|
+
+The broader Finnish calibration cannot pass by changing only word cost and order, because the frozen four-gram floor alone rejects too much natural prose in three books. The prescribed stop rule prevented H, validation and gate tests; no readable recovery appeared and no longjob request was written.
+
+
 <!-- step923 short-rule-crib -->
 ## Daily summary — November 2, 2026 (UTC), step923
 

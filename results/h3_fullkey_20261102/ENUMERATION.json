@@ -1,0 +1,73 @@
+{
+  "catalogues": [
+    {
+      "counts_sha256": "f7d06edb3c85a7b890e11490c1d2bb410f85e02d1fa29499bf23aa3190cba1f6",
+      "domain": 2,
+      "words": 64
+    },
+    {
+      "counts_sha256": "930f794d60c4308f9499f5f1e4c2041c566f2660b17130a258f0e4aa17d5d4a6",
+      "domain": 3,
+      "words": 729
+    },
+    {
+      "counts_sha256": "53bce6568fb9f9575555cb42234aacecf187368e292dd0b00b362d89ba854d47",
+      "domain": 4,
+      "words": 4096
+    },
+    {
+      "counts_sha256": "170db3cd03961268e68dc4c60ccf1f992b1376cab0c56ee0afdc44f8cb8b6502",
+      "domain": 27,
+      "words": 387420489
+    }
+  ],
+  "faults": [
+    {
+      "all_other_decisions_match": true,
+      "complete": true,
+      "finalizer_detected_inconsistency": true,
+      "name": "altered_ciphertext",
+      "other_keys": 0
+    },
+    {
+      "all_other_decisions_match": true,
+      "complete": true,
+      "finalizer_detected_inconsistency": true,
+      "name": "off_by_one_reader",
+      "other_keys": 0
+    },
+    {
+      "all_other_decisions_match": true,
+      "complete": true,
+      "finalizer_detected_inconsistency": true,
+      "name": "wrong_H3_expansion",
+      "other_keys": 0
+    }
+  ],
+  "independent_tested": 384,
+  "key_candidate_decisions": [
+    {
+      "decision": false,
+      "key": {
+        "A": 27,
+        "mul": 2,
+        "off": 1,
+        "w": [
+          0,
+          1,
+          0,
+          1,
+          1,
+          0
+        ]
+      },
+      "plaintext_sha256": "8088a8b7ea0dd85d4729d43b7199a3e535688d6aa36d109013a2377c6f304868"
+    }
+  ],
+  "passed": true,
+  "production_tested": 384,
+  "python_cartesian_tested": 384,
+  "reduced_nominal_keys": 384,
+  "small_shard_sets_equal": true,
+  "small_shard_words": 1
+}
