@@ -1,0 +1,524 @@
+{
+  "comparisons": {
+    "I_ARC:I_ARC_NULL": {
+      "CMm5": {
+        "losses": 0,
+        "p": 0.00390625,
+        "ties": 56,
+        "wins": 8
+      },
+      "LATE5": {
+        "losses": 0,
+        "p": 3.814697265625e-06,
+        "ties": 46,
+        "wins": 18
+      },
+      "gap2_lower": {
+        "losses": 50,
+        "p": 0.999999984574822,
+        "ties": 4,
+        "wins": 10
+      },
+      "gap4_higher": {
+        "losses": 18,
+        "p": 0.007226916766913864,
+        "ties": 9,
+        "wins": 37
+      },
+      "primary_joint": {
+        "losses": 0,
+        "p": 1.0,
+        "ties": 64,
+        "wins": 0
+      }
+    },
+    "QUARANTINE:I_ARC": {
+      "CMm5": {
+        "losses": 8,
+        "p": 1.0,
+        "ties": 56,
+        "wins": 0
+      },
+      "LATE5": {
+        "losses": 7,
+        "p": 0.98046875,
+        "ties": 55,
+        "wins": 2
+      },
+      "gap2_lower": {
+        "losses": 0,
+        "p": 5.421010862427522e-20,
+        "ties": 0,
+        "wins": 64
+      },
+      "gap4_higher": {
+        "losses": 57,
+        "p": 0.9999999999991688,
+        "ties": 1,
+        "wins": 6
+      },
+      "primary_joint": {
+        "losses": 0,
+        "p": 0.5,
+        "ties": 63,
+        "wins": 1
+      }
+    },
+    "QUARANTINE:QUARANTINE_NULL": {
+      "CMm5": {
+        "losses": 0,
+        "p": 1.0,
+        "ties": 64,
+        "wins": 0
+      },
+      "LATE5": {
+        "losses": 0,
+        "p": 0.0001220703125,
+        "ties": 51,
+        "wins": 13
+      },
+      "gap2_lower": {
+        "losses": 2,
+        "p": 1.5881393422567669e-15,
+        "ties": 4,
+        "wins": 58
+      },
+      "gap4_higher": {
+        "losses": 49,
+        "p": 0.9999999921486912,
+        "ties": 6,
+        "wins": 9
+      },
+      "primary_joint": {
+        "losses": 1,
+        "p": 0.75,
+        "ties": 62,
+        "wins": 1
+      }
+    }
+  },
+  "descriptive_match": false,
+  "groups": {
+    "I_ARC": {
+      "doubles": 0,
+      "events": {
+        "CMm5": {
+          "exact95": [
+            0.05554279117960204,
+            0.23152630596600407
+          ],
+          "k": 8,
+          "n": 64,
+          "rate": 0.125
+        },
+        "LATE5": {
+          "exact95": [
+            0.17596632311607097,
+            0.4076002963220325
+          ],
+          "k": 18,
+          "n": 64,
+          "rate": 0.28125
+        },
+        "primary_joint": {
+          "exact95": [
+            0.0,
+            0.05600908938663656
+          ],
+          "k": 0,
+          "n": 64,
+          "rate": 0.0
+        }
+      },
+      "inexact_closures": 0,
+      "mean": {
+        "J": 113.953125,
+        "M": 10.765625,
+        "Omega": 0.35976420271593224,
+        "R": 359.0625,
+        "S2": 78.59375,
+        "closures": 47.296875,
+        "closures_m": 6.734375,
+        "largest": 7.078125,
+        "noncommuting": 143.09375,
+        "passages": 15.59375,
+        "triangle_agreements": 28.0625,
+        "triangle_failures": 0.0
+      },
+      "mean_bins": [
+        5.640625,
+        15.640625,
+        22.3125,
+        35.0,
+        17.4375
+      ],
+      "mean_gaps": [
+        20.1875,
+        8.140625,
+        15.109375,
+        8.703125,
+        13.078125,
+        9.578125,
+        12.734375,
+        10.6875,
+        11.484375,
+        9.703125,
+        10.890625
+      ],
+      "median": {
+        "J": 113.5,
+        "M": 11.0,
+        "Omega": 0.3645901282887584,
+        "R": 375.5,
+        "S2": 77.5,
+        "closures": 22.5,
+        "closures_m": 7.0,
+        "largest": 5.0,
+        "noncommuting": 127.0,
+        "passages": 15.0,
+        "triangle_agreements": 29.0,
+        "triangle_failures": 0.0
+      },
+      "median_bins": [
+        4.0,
+        14.5,
+        22.0,
+        33.5,
+        17.0
+      ],
+      "median_gaps": [
+        18.0,
+        7.0,
+        14.0,
+        9.0,
+        12.0,
+        9.0,
+        13.0,
+        10.0,
+        11.0,
+        8.5,
+        10.5
+      ],
+      "n": 64
+    },
+    "I_ARC_NULL": {
+      "doubles": 0,
+      "events": {
+        "CMm5": {
+          "exact95": [
+            0.0,
+            0.05600908938663656
+          ],
+          "k": 0,
+          "n": 64,
+          "rate": 0.0
+        },
+        "LATE5": {
+          "exact95": [
+            0.0,
+            0.05600908938663656
+          ],
+          "k": 0,
+          "n": 64,
+          "rate": 0.0
+        },
+        "primary_joint": {
+          "exact95": [
+            0.0,
+            0.05600908938663656
+          ],
+          "k": 0,
+          "n": 64,
+          "rate": 0.0
+        }
+      },
+      "inexact_closures": 0,
+      "mean": {
+        "J": 117.75,
+        "M": 10.9375,
+        "Omega": 0.4104341154456533,
+        "R": 374.1875,
+        "S2": 22.1875,
+        "closures": 80.015625,
+        "closures_m": 6.96875,
+        "largest": 8.421875,
+        "noncommuting": 203.1875,
+        "passages": 18.34375,
+        "triangle_agreements": 28.890625,
+        "triangle_failures": 0.0
+      },
+      "mean_bins": [
+        2.71875,
+        3.28125,
+        5.453125,
+        10.734375,
+        15.0
+      ],
+      "mean_gaps": [
+        16.390625,
+        10.125,
+        13.453125,
+        9.265625,
+        12.265625,
+        10.640625,
+        11.421875,
+        11.796875,
+        11.296875,
+        10.5,
+        10.25
+      ],
+      "median": {
+        "J": 117.0,
+        "M": 11.0,
+        "Omega": 0.4159207920792079,
+        "R": 392.5,
+        "S2": 20.5,
+        "closures": 48.0,
+        "closures_m": 7.0,
+        "largest": 6.0,
+        "noncommuting": 181.5,
+        "passages": 18.0,
+        "triangle_agreements": 29.0,
+        "triangle_failures": 0.0
+      },
+      "median_bins": [
+        1.0,
+        2.0,
+        4.5,
+        9.5,
+        15.0
+      ],
+      "median_gaps": [
+        16.0,
+        9.5,
+        13.0,
+        9.0,
+        12.0,
+        10.0,
+        11.0,
+        11.5,
+        10.5,
+        10.0,
+        10.0
+      ],
+      "n": 64,
+      "null_changed_mean": 493.3125,
+      "null_free_mean": 508.0625
+    },
+    "QUARANTINE": {
+      "doubles": 0,
+      "events": {
+        "CMm5": {
+          "exact95": [
+            0.0,
+            0.05600908938663656
+          ],
+          "k": 0,
+          "n": 64,
+          "rate": 0.0
+        },
+        "LATE5": {
+          "exact95": [
+            0.11282885947084005,
+            0.32226430670804
+          ],
+          "k": 13,
+          "n": 64,
+          "rate": 0.203125
+        },
+        "primary_joint": {
+          "exact95": [
+            0.00039551251405066395,
+            0.08401032643435369
+          ],
+          "k": 1,
+          "n": 64,
+          "rate": 0.015625
+        }
+      },
+      "inexact_closures": 0,
+      "mean": {
+        "J": 111.453125,
+        "M": 10.75,
+        "Omega": 0.5555166606059685,
+        "R": 359.59375,
+        "S2": 69.96875,
+        "closures": 52.59375,
+        "closures_m": 6.875,
+        "largest": 8.890625,
+        "noncommuting": 173.703125,
+        "passages": 15.984375,
+        "triangle_agreements": 29.359375,
+        "triangle_failures": 0.0
+      },
+      "mean_bins": [
+        5.671875,
+        14.703125,
+        19.859375,
+        29.734375,
+        15.484375
+      ],
+      "mean_gaps": [
+        3.265625,
+        18.75,
+        7.390625,
+        13.578125,
+        9.984375,
+        10.421875,
+        11.390625,
+        11.5,
+        9.71875,
+        11.921875,
+        9.65625
+      ],
+      "median": {
+        "J": 115.0,
+        "M": 12.0,
+        "Omega": 0.5676820888685296,
+        "R": 378.5,
+        "S2": 68.0,
+        "closures": 30.0,
+        "closures_m": 7.0,
+        "largest": 5.0,
+        "noncommuting": 150.0,
+        "passages": 16.0,
+        "triangle_agreements": 29.0,
+        "triangle_failures": 0.0
+      },
+      "median_bins": [
+        4.0,
+        13.0,
+        19.5,
+        30.0,
+        16.0
+      ],
+      "median_gaps": [
+        2.0,
+        18.0,
+        6.0,
+        13.0,
+        9.0,
+        9.0,
+        10.0,
+        9.5,
+        7.0,
+        9.0,
+        8.0
+      ],
+      "n": 64
+    },
+    "QUARANTINE_NULL": {
+      "doubles": 0,
+      "events": {
+        "CMm5": {
+          "exact95": [
+            0.0,
+            0.05600908938663656
+          ],
+          "k": 0,
+          "n": 64,
+          "rate": 0.0
+        },
+        "LATE5": {
+          "exact95": [
+            0.0,
+            0.05600908938663656
+          ],
+          "k": 0,
+          "n": 64,
+          "rate": 0.0
+        },
+        "primary_joint": {
+          "exact95": [
+            0.00039551251405066395,
+            0.08401032643435369
+          ],
+          "k": 1,
+          "n": 64,
+          "rate": 0.015625
+        }
+      },
+      "inexact_closures": 0,
+      "mean": {
+        "J": 115.03125,
+        "M": 10.84375,
+        "Omega": 0.5127519951223567,
+        "R": 373.265625,
+        "S2": 20.484375,
+        "closures": 84.71875,
+        "closures_m": 7.0,
+        "largest": 10.421875,
+        "noncommuting": 239.203125,
+        "passages": 18.109375,
+        "triangle_agreements": 29.984375,
+        "triangle_failures": 0.0
+      },
+      "mean_bins": [
+        2.328125,
+        3.453125,
+        4.46875,
+        10.234375,
+        14.671875
+      ],
+      "mean_gaps": [
+        7.671875,
+        16.015625,
+        9.9375,
+        11.78125,
+        10.53125,
+        11.203125,
+        10.34375,
+        11.59375,
+        10.265625,
+        11.03125,
+        9.09375
+      ],
+      "median": {
+        "J": 118.0,
+        "M": 12.0,
+        "Omega": 0.513371054198928,
+        "R": 388.0,
+        "S2": 19.0,
+        "closures": 45.5,
+        "closures_m": 7.0,
+        "largest": 8.0,
+        "noncommuting": 211.0,
+        "passages": 18.0,
+        "triangle_agreements": 30.0,
+        "triangle_failures": 0.0
+      },
+      "median_bins": [
+        1.0,
+        2.0,
+        4.0,
+        10.0,
+        15.0
+      ],
+      "median_gaps": [
+        7.0,
+        14.5,
+        9.5,
+        11.0,
+        10.0,
+        11.5,
+        10.0,
+        11.0,
+        10.0,
+        10.0,
+        9.0
+      ],
+      "n": 64,
+      "null_changed_mean": 494.09375,
+      "null_free_mean": 507.703125
+    }
+  },
+  "label": "NOTHING_FOR_JOINT_TARGET",
+  "pilot_pass": true,
+  "screen": "A",
+  "stage": "pilot",
+  "weights_change": {
+    "Context": 0,
+    "Letter-dependent": 0,
+    "Unknown": 0
+  }
+}
