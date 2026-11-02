@@ -1,3 +1,22 @@
+## Daily summary — November 2, 2026 (UTC), step906
+
+The opening-tree study stopped because a required comparison failed.
+We tested 2,048 groups of artificial messages made from public English and Finnish books.
+One fully supplied-tree recipe passed the repeat-pattern test in only 27 of 256 groups, below the earlier comparison.
+A separate implementation reproduced every saved count, and all four deliberately broken examples were caught.
+No readable unknown text appeared, and the larger study and new family tests remain unrun under the stated stopping rule.
+
+<!-- step906 opening-depth -->
+## Step906 — Opening depth versus tree shape
+
+|Date / Tier / ID|Hypothesis and test|Result and numbers|Scope|
+|---|---|---|---|
+|2026-11-02 / Tier1 /906-pins|Copy 892 factories/counter and 893 genealogy/card unchanged.|Byte/AST pins pass; 250.94 seconds. One pre-number root-renderer correction uses byte-exact 893 renderer.|Synthetic/public books only; [report](OPENING_DEPTH_MAP_20261102.md).|
+|2026-11-02 / Tier1 /906-factorial|Cross generated/supplied topology and depths, pilot256/cell/source.|C1 counts GEN/GEN14, GEN/EYE13, EYE/GEN36, EYE/EYE46; G3L10/11/51/27. G3L agreement p=.0062182564, gap p=.0037127262.|FAILED_CONTROL; no main or attribution label; EN/FI beside pooled in report.|
+|2026-11-02 / Tier1 /906-validation|Independent recount and four final-path faults.|2048 pilot+128 null controls exact;14 hand controls;4/4 faults caught; saved tables and FAILED_CONTROL rebuilt.|Validation PASS does not override failed scientific controls.|
+|2026-11-02 / Tier1 /906-laws|Test new deep-trunk laws only after factorial control pass.|0 new-law trees;0 selection/confirmation blocks; prices/shares/forecasts unmeasured.|NOT_RUN: mandatory FAILED_CONTROL stop; no weight, SIGNAL or recovery credit.|
+|906-U1 / unstarted|Audit the supplied-tree G3L control against 892 by language and book under a frozen fresh-control protocol before reopening the factorial.|UNSTARTED.|Single next agent-only task.|
+
 ## Daily summary — November 2, 2026 (UTC), step905
 
 We counted how many initial card labelings and reader banks pass a rule that uses no guessed words.
@@ -20680,3 +20699,38 @@ Original SHA256 `9531fc4558e586697d712f239e2872d35dd8b9e9b5761baffd46e6886a0334c
 |1|902|B2 repaired readability, A30; T/C/H/P book-disjoint, unchanged881 REAL Gibbs plans|REAL rejection 1/512; NONE acceptance 512/512; required<=5 and<=1|READABILITY_FAILS; no pilot/gate/Eye run|notes/SMALL_KEY_GATE_20261102.md; results/small_key_gate_20261102/HELDOUT.json|
 
 898 calibrated on disjoint intervals of its plant books, rather than its training books, so separate-book calibration was missing. The repaired lexical rule fails the required NONE test under the inherited Gibbs REAL source; both alphabets stop before solver pricing or gate, with no unknown readable text and no weight movement.
+
+
+<!-- step906 pending 046b3472904a543c0e9592d5b3fc49f5b71ace640cebda7e04d8f5b9460938ad -->
+## Ready handoff folded by step906: step903_IDEAS_ROWS.md
+
+Original SHA256 `046b3472904a543c0e9592d5b3fc49f5b71ace640cebda7e04d8f5b9460938ad`; labels preserved administratively, without rerunning the work.
+
+The frozen English rebuild passes agreement and its I_ARC header holds on both Newton and Morris, while the drift control fails and K_N1 remains unresolved on Newton. No readable unknown text appeared; the Finnish disagreement is traced, report-only, to silently omitted appendix objects in the inherited constructor.
+
+|ID|Hypothesis / expected observation|Test / numerical result|Tier1 result|
+|---|---|---|---|
+|903-RW-EN|Frozen 901 English source agrees with 894 and transfers across two books.|Agreement p 0.378254, 0.166963, 0.440159, 0.240967, 0.347646, 0.201619; REAL/four faults pass; 8/8 CMm5 cells exact; main RED_TEAM_HOLDS.|Conditional synthetic red-team result; no cipher SIGNAL.|
+|903-RW-MAIN|English header transfer uses own MAPW-derived floors.|I: U1 212/8192 against 2.0167% floor; U2 107/4096 against 2.2390%; both HOLDS. K: U1 32/2048 UNRESOLVED, U2 49/2048 HOLDS. Drift 54/4096 FAILS.|RED_TEAM_HOLDS; Finnish not graded; credit English-scoped.|
+|903-RW-FI|One specified reading explains the Finnish study disagreement.|FI_CAUSE_NAMED: Reading 3: the inherited forward-capacity admission silently omits a phrase object when the preceding 1..3-word gap and object exceed a body’s remaining capacity. 894 then packs only the admitted placements backwards. 901 instead requires both complete five-word objects in every frontier body. The capacity-only swap restores both Finnish MAPW and LATE5 on both machines under the fixed .01 rule.; report-only.|Finnish not graded; credit English-scoped.|
+
+[Detailed report](RECORD_WINDOW_REDTEAM3_20261102.md).
+
+
+
+<!-- step906 pending e6a9395f16ecaec60ea2b14b03c325948139b36c57f057468f70875b103a65e4 -->
+## Ready handoff folded by step906: step904_IDEAS_ROWS.md
+
+Original SHA256 `e6a9395f16ecaec60ea2b14b03c325948139b36c57f057468f70875b103a65e4`; labels preserved administratively, without rerunning the work.
+
+# Step904 Tier1 rows — lane3
+
+|ID|Tier|Idea / scope|Result|Evidence|
+|---|---|---|---|---|
+|904A|1|Natural public-book filler on inherited REAL plans, then authorized openings-only fallback|Full constructors fail; openings-only128/128 validations,100% verbatim-window coverage,91.72% in20+ windows; exact retained openings/forks and word seams. Full REAL passages/sites are dropped.|notes/SMALL_KEY_GATE2_20261102.md; results/small_key_gate2_20261102/FILLER.json|
+|904B|1|T-only four-gram floor plus word-unigram+2*OOV cost; C-only calibration, disjoint H books|C0/384 natural rejection and0/384 NONE acceptance each. H EN0/512,FI5/512 natural rejected; NONE0/512 each; word salad512/512 each. Conditional source discrimination passes, semantic readability not established.|results/small_key_gate2_20261102/READABILITY.md; HELDOUT.json|
+|904C|1|898 B2 search on Eye framing; four unknown symbols pilot, then full-six NONE audit|Pilot8/8 exact/rank1,16/16 nulls complete/rejected. Prune equivalence64/64; unconditional truth retained63/64. Full-six NONE caps after472,977,408/2,358,674,334 checks; **NULL_UNRESOLVED**. No gate/actual-input run, exclusion, SIGNAL or weight change.|results/small_key_gate2_20261102/COST.json; PILOT.json; FULL_NULL.json; RECHECK.json|
+
+Natural-book windows can be separated from the matched Gibbs source by the frozen lexical rule, but every frequency-drawn word salad also passes. The reduced pilot recovers all eight plants, while a full-key NONE search remains unresolved at ten minutes, so no owner gate or Eye run occurs.
+
+NEXT: Factor B2 keyword enumeration by early action signatures, then repeat the full-six-symbol NONE completion check under the ten-minute cap.

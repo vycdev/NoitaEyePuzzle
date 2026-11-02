@@ -1,0 +1,7 @@
+# Construction log
+
+The shell did not expose `python` on PATH despite the environment description. Before imports or draws, execution switched to /Users/vycdev/eyeloop/venv/bin/python; no install or settings change. At most two implementation repair rounds are allowed before BUILD_BLOCKED; failed numerical controls stop as FAILED_CONTROL without tuning.
+
+Repair round 1, before any complete pilot row or numerical comparisons: 892 opening_frame hardcodes root length 2. The task permits changing root origin, as 893 already did. Runtime now byte-copies 893 copied893.py as renderer893.py, whose only AST change versus 892 is opening_frame root argument 2 -> DEPTH[root]. All required suffix, schedule, rejection, null and counter bodies are unchanged. Both original byte copies remain. The initial failed row/index0 produced no saved completed row. Replacement namespace factorial_pilot_r1 / factorial_main_r1 is fresh.
+
+Validation-only fixture correction: the first dropped-fork mutation also broke a deeper shared prefix, so its weakened prefix-only builder rejected it. The fixture now changes a leaf whose deepest fork is the selected cut: every prefix equality remains true, while the fork-character inequality fails. Require the weakened builder to accept it before checking FAILED_CONTROL. First receipt preserved as RECOUNT_PRE_FAULT_FIX.json. No generator, seed, pilot row, count, threshold or numerical verdict changed. Book scheduling data are cached once in validator; this is an execution-only optimization.
