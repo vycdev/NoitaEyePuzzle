@@ -1,0 +1,34 @@
+{
+  "checks": {
+    "generalized_decoder": 32,
+    "own_null_to_final_label": 8,
+    "source_key_codec_decoder_detector_merge_row_final_label": 8
+  },
+  "control_packets": 16,
+  "faults": [
+    {
+      "fault": "bank_from_wrong_sampler",
+      "label": "FAILED_CONTROL",
+      "lawful_roundtripping_wrong_sampler": true
+    },
+    {
+      "fault": "key_not_roundtripping",
+      "label": "FAILED_CONTROL"
+    },
+    {
+      "actual_other_machine_null": true,
+      "fault": "null_wrong_machine",
+      "label": "FAILED_CONTROL"
+    },
+    {
+      "fault": "gap_counter_off_by_one",
+      "label": "FAILED_CONTROL"
+    },
+    {
+      "fault": "closure_counter_caps_at_one",
+      "label": "FAILED_CONTROL"
+    }
+  ],
+  "scope": "Eight I_ARC and eight own-null packets through the real early-exit label path. No candidate I_BANK was frozen; stage3 rehearsal/pilot is skipped if no eligible bank exists.",
+  "status": "PASS"
+}

@@ -1,0 +1,17 @@
+{
+  "step": 869,
+  "start_utc": "2026-11-02T00:31:08Z",
+  "awake_limit_seconds": 10800,
+  "workers_max": 2,
+  "raw_Eye_access": false,
+  "target_expected_gaps": {"2": [2, 8], "3": [3, 15], "4": [18, 34]},
+  "gap9": "report only; exposed target18",
+  "post_hoc": "Gap2, gap4 and gap9 were selected after exposure. Bank/support optimisation and all natural-bank menus use those exposed targets. No selection is a fresh Eye test.",
+  "labels_first_match": ["FAILED_CONTROL", "INCOMPLETE", "UNPOWERED", "KERNEL_WRONG", "NO_LAWFUL_BANK", "NO_BANK_FOUND", "BANK_JOINS", "BANK_COSTS_LATE", "BANK_PARTIAL"],
+  "early_exit": "A failed unrepaired exact kernel gives KERNEL_WRONG. A globally applicable independently checked impossibility proof gives NO_LAWFUL_BANK. If finite search supplies no eligible bank sampler, NO_BANK_FOUND and stages3/4 are skipped as directed. Pilot power is then not applicable, not a failed power test.",
+  "main_rule": "BANK_JOINS: I_BANK mean gaps2,3,4 in target; paired in-region trial fraction above I_ARC and matched own null at one-sided exact p<.01; CMm5 and LATE5 not below paired I_ARC at p<.01; Eye Omega two-sided midrank placement>.02. BANK_COSTS_LATE: mean gaps in target, but CMm5 or LATE5 below I_ARC at p<.01. BANK_PARTIAL otherwise.",
+  "planned_stage3": {"rehearsal_per_cell": 8, "pilot_primary": 256, "pilot_null": 64, "power_min": 0.8},
+  "planned_stage4": {"I_BANK": 2048, "I_ARC": 2048, "I_BANK_NULL": 512},
+  "scope": "Stationary iid expectations are distinct from source-correlated SB3L expected counts and finite-packet in-region rates. No fitted unknown-key method, plaintext recovery or owner recovery-gate credit.",
+  "sampler": "Not selected unless feasibility supplies one lawful shared setting for both alphabet sizes. An optimiser hit is validated on fresh key draws; keys themselves are never selected by spectrum."
+}

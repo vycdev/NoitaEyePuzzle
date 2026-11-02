@@ -1,0 +1,22 @@
+{
+  "finite_iid_fifo_at_least3": {
+    "negative_log2_probability": "infinite",
+    "probability": 0,
+    "reason": "The finite four-window bound requires2 E[G2]+E[G3]>=34.294/41.111, versus target maximum31."
+  },
+  "monte_carlo": {
+    "27": {
+      "bits_lower95": 18.048388585140152,
+      "hits": 0,
+      "n": 1000000,
+      "two_sided95_upper": 3.688872650206488e-06
+    },
+    "30": {
+      "bits_lower95": 18.048388585140152,
+      "hits": 0,
+      "n": 1000000,
+      "two_sided95_upper": 3.688872650206488e-06
+    }
+  },
+  "scope": "Exact zero includes empty-FIFO finite reset messages, uniform iid letters and FIFO>=3. Not a conclusion about SB3L or FIFO0..2."
+}

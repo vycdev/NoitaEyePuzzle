@@ -1,0 +1,942 @@
+{
+  "binary_truth_table": [
+    {
+      "union": 0,
+      "value": 0,
+      "x": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "union": 1,
+      "value": 1,
+      "x": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "union": 1,
+      "value": 1,
+      "x": [
+        0,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "union": 1,
+      "value": 1,
+      "x": [
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "union": 1,
+      "value": 1,
+      "x": [
+        0,
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "union": 1,
+      "value": 1,
+      "x": [
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "union": 1,
+      "value": 1,
+      "x": [
+        1,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "union": 1,
+      "value": 1,
+      "x": [
+        1,
+        0,
+        1,
+        0
+      ]
+    }
+  ],
+  "cp": [
+    {
+      "A": 27,
+      "all_support_fifo_at_least3_gap3_lower_when_gap2_at_most8": 18.436268372031687,
+      "all_support_fifo_at_least4_gap4_upper_when_gap2_at_most8": 18.433361747020303,
+      "integer_lhs_max": 20,
+      "integer_no_swap_status": "INFEASIBLE",
+      "required_lhs": 25
+    },
+    {
+      "A": 30,
+      "all_support_fifo_at_least3_gap3_lower_when_gap2_at_most8": 25.253826671071465,
+      "all_support_fifo_at_least4_gap4_upper_when_gap2_at_most8": 8.006791102301507,
+      "integer_lhs_max": 27,
+      "integer_no_swap_status": "INFEASIBLE",
+      "required_lhs": 37
+    }
+  ],
+  "exhaustive_cyclic_checks": [
+    {
+      "N": 11,
+      "independent_subsets": 199,
+      "min_gap23_slack": 0,
+      "min_gap24_slack": 0
+    },
+    {
+      "N": 19,
+      "independent_subsets": 9349,
+      "min_gap23_slack": 0,
+      "min_gap24_slack": 0
+    },
+    {
+      "N": 23,
+      "independent_subsets": 64079,
+      "min_gap23_slack": 0,
+      "min_gap24_slack": 0
+    }
+  ],
+  "markov_checks": [
+    {
+      "A": 27,
+      "gap23_slack": 9.293552812071297,
+      "gap24_slack": 19.68028247726464
+    },
+    {
+      "A": 30,
+      "gap23_slack": 4.409999999999997,
+      "gap24_slack": 14.681925925925928
+    },
+    {
+      "A": 27,
+      "gap23_slack": 4.382716049382687,
+      "gap24_slack": 13.738911751257428
+    },
+    {
+      "A": 30,
+      "gap23_slack": 3.319999999999993,
+      "gap24_slack": 11.51522222222222
+    },
+    {
+      "A": 27,
+      "gap23_slack": 7.244170096021911,
+      "gap24_slack": 16.85393486765228
+    },
+    {
+      "A": 30,
+      "gap23_slack": 4.114444444444445,
+      "gap24_slack": 13.982481481481486
+    },
+    {
+      "A": 27,
+      "gap23_slack": 9.46639231824414,
+      "gap24_slack": 20.090636589950716
+    },
+    {
+      "A": 30,
+      "gap23_slack": 2.923333333333325,
+      "gap24_slack": 13.151481481481483
+    },
+    {
+      "A": 27,
+      "gap23_slack": 5.788751714677613,
+      "gap24_slack": 15.784636488340192
+    },
+    {
+      "A": 30,
+      "gap23_slack": 4.49777777777777,
+      "gap24_slack": 14.294185185185183
+    },
+    {
+      "A": 27,
+      "gap23_slack": 10.614540466392285,
+      "gap24_slack": 20.817913935883745
+    },
+    {
+      "A": 30,
+      "gap23_slack": 3.0311111111111018,
+      "gap24_slack": 12.122925925925921
+    },
+    {
+      "A": 27,
+      "gap23_slack": 13.816186556927263,
+      "gap24_slack": 22.166946095615508
+    },
+    {
+      "A": 30,
+      "gap23_slack": 7.439999999999991,
+      "gap24_slack": 16.173333333333332
+    },
+    {
+      "A": 27,
+      "gap23_slack": 4.2853223593964,
+      "gap24_slack": 14.172788700909411
+    },
+    {
+      "A": 30,
+      "gap23_slack": 1.5833333333333286,
+      "gap24_slack": 8.749962962962972
+    },
+    {
+      "A": 27,
+      "gap23_slack": 5.584362139917658,
+      "gap24_slack": 14.89488390997307
+    },
+    {
+      "A": 30,
+      "gap23_slack": 4.141111111111108,
+      "gap24_slack": 12.792962962962969
+    },
+    {
+      "A": 27,
+      "gap23_slack": 6.868312757201618,
+      "gap24_slack": 16.05573337397755
+    },
+    {
+      "A": 30,
+      "gap23_slack": 3.611111111111086,
+      "gap24_slack": 11.869296296296284
+    },
+    {
+      "A": 27,
+      "gap23_slack": 7.360768175582962,
+      "gap24_slack": 20.25387390133617
+    },
+    {
+      "A": 30,
+      "gap23_slack": 3.0288888888888863,
+      "gap24_slack": 12.791407407407407
+    },
+    {
+      "A": 27,
+      "gap23_slack": 8.982167352537687,
+      "gap24_slack": 18.62566681908245
+    },
+    {
+      "A": 30,
+      "gap23_slack": 6.6499999999999915,
+      "gap24_slack": 15.797000000000004
+    },
+    {
+      "A": 27,
+      "gap23_slack": 9.989026063100113,
+      "gap24_slack": 19.38637402834934
+    },
+    {
+      "A": 30,
+      "gap23_slack": 5.696666666666658,
+      "gap24_slack": 14.425740740740743
+    },
+    {
+      "A": 27,
+      "gap23_slack": 5.799725651577475,
+      "gap24_slack": 16.097647716303406
+    },
+    {
+      "A": 30,
+      "gap23_slack": 3.6966666666666654,
+      "gap24_slack": 13.205407407407408
+    },
+    {
+      "A": 27,
+      "gap23_slack": 9.134430727023286,
+      "gap24_slack": 19.91708581008992
+    },
+    {
+      "A": 30,
+      "gap23_slack": 5.0533333333333275,
+      "gap24_slack": 12.081518518518521
+    },
+    {
+      "A": 27,
+      "gap23_slack": 4.743484224965677,
+      "gap24_slack": 13.419295839048925
+    },
+    {
+      "A": 30,
+      "gap23_slack": 4.8611111111111,
+      "gap24_slack": 14.518888888888885
+    },
+    {
+      "A": 27,
+      "gap23_slack": 12.410150891632341,
+      "gap24_slack": 23.136564548087172
+    },
+    {
+      "A": 30,
+      "gap23_slack": 2.2666666666666657,
+      "gap24_slack": 9.997666666666671
+    },
+    {
+      "A": 27,
+      "gap23_slack": 7.57201646090531,
+      "gap24_slack": 19.673881014073043
+    },
+    {
+      "A": 30,
+      "gap23_slack": 7.218888888888884,
+      "gap24_slack": 17.18437037037037
+    },
+    {
+      "A": 27,
+      "gap23_slack": 7.593964334705035,
+      "gap24_slack": 17.65162830869277
+    },
+    {
+      "A": 30,
+      "gap23_slack": 4.671111111111102,
+      "gap24_slack": 13.361481481481476
+    },
+    {
+      "A": 27,
+      "gap23_slack": 10.305898491083646,
+      "gap24_slack": 20.03972971599857
+    },
+    {
+      "A": 30,
+      "gap23_slack": 3.0833333333333357,
+      "gap24_slack": 12.779296296296303
+    },
+    {
+      "A": 27,
+      "gap23_slack": 3.903978052126174,
+      "gap24_slack": 15.420870802215113
+    },
+    {
+      "A": 30,
+      "gap23_slack": 3.8577777777777698,
+      "gap24_slack": 14.687222222222227
+    },
+    {
+      "A": 27,
+      "gap23_slack": 7.412894375857306,
+      "gap24_slack": 17.00685871056241
+    },
+    {
+      "A": 30,
+      "gap23_slack": 2.545555555555552,
+      "gap24_slack": 11.616333333333337
+    },
+    {
+      "A": 27,
+      "gap23_slack": 7.18792866941012,
+      "gap24_slack": 16.50972920794594
+    },
+    {
+      "A": 30,
+      "gap23_slack": 3.332222222222221,
+      "gap24_slack": 13.049703703703706
+    },
+    {
+      "A": 27,
+      "gap23_slack": 7.31412894375854,
+      "gap24_slack": 17.779911598841636
+    },
+    {
+      "A": 30,
+      "gap23_slack": 2.9099999999999966,
+      "gap24_slack": 11.466481481481484
+    },
+    {
+      "A": 27,
+      "gap23_slack": 10.053497942386798,
+      "gap24_slack": 20.47939846568104
+    },
+    {
+      "A": 30,
+      "gap23_slack": 4.627777777777766,
+      "gap24_slack": 14.78603703703703
+    },
+    {
+      "A": 27,
+      "gap23_slack": 6.058984910836735,
+      "gap24_slack": 15.587207234669512
+    },
+    {
+      "A": 30,
+      "gap23_slack": 4.224444444444437,
+      "gap24_slack": 13.913740740740739
+    },
+    {
+      "A": 27,
+      "gap23_slack": 6.803840877914922,
+      "gap24_slack": 16.816084946400444
+    },
+    {
+      "A": 30,
+      "gap23_slack": 4.633333333333326,
+      "gap24_slack": 15.224037037037034
+    },
+    {
+      "A": 27,
+      "gap23_slack": 6.175582990397775,
+      "gap24_slack": 16.904994157394704
+    },
+    {
+      "A": 30,
+      "gap23_slack": 3.008888888888883,
+      "gap24_slack": 14.193518518518514
+    },
+    {
+      "A": 27,
+      "gap23_slack": 6.941015089163205,
+      "gap24_slack": 17.036884621246756
+    },
+    {
+      "A": 30,
+      "gap23_slack": 5.169999999999995,
+      "gap24_slack": 14.820148148148153
+    },
+    {
+      "A": 27,
+      "gap23_slack": 6.910836762688586,
+      "gap24_slack": 16.58471777676168
+    },
+    {
+      "A": 30,
+      "gap23_slack": 3.0977777777777717,
+      "gap24_slack": 12.628222222222222
+    },
+    {
+      "A": 27,
+      "gap23_slack": 6.03566529492452,
+      "gap24_slack": 15.555555555555552
+    },
+    {
+      "A": 30,
+      "gap23_slack": 4.628888888888881,
+      "gap24_slack": 16.462333333333326
+    },
+    {
+      "A": 27,
+      "gap23_slack": 9.427983539094619,
+      "gap24_slack": 21.33241883859167
+    },
+    {
+      "A": 30,
+      "gap23_slack": 3.6188888888888826,
+      "gap24_slack": 16.090962962962966
+    }
+  ],
+  "proof23": "Under the uniform stationary position law, the binary process 1{position in X} has marginal A/N and no adjacent ones. In a four-clock window there are at most two ones, so inclusion-exclusion is exact: Pr(any X)=4A/N-2h2/N-h3/N<=1. Thus 2h2+h3>=4A-N. FIFO depth>=3 makes the iid cipher return probabilities exactly hg/A^2 for g=2,3, regardless of reader rotation multiplier or lawful within-side swap support.",
+  "proof24": "For any stationary no-adjacent binary process, let w_j be the rate of successive visits separated by j clocks. Then h2/N=w2; h4/N=w4+w22; w22<=w2; and sum(j*w_j)<=1, so w4<=1-3A/N+w2. Hence h4<=N-3A+2h2. FIFO depth>=4 supplies the iid return interpretation. Cyclic subsets and independent random Markov kernels separately recheck it.",
+  "scope": "Proves no stationary iid region setting at A27 or A30 for every independent bank, every within-side swap support, every nonzero cycle step and every FIFO depth>=3. It does not prove impossibility at depths0,1,2 or under SB3L language correlations. Therefore it does not authorize the global NO_LAWFUL_BANK label.",
+  "status": "PASS",
+  "tradeoff_lower_bounds": [
+    {
+      "A": 27,
+      "gap4_level": 0,
+      "iid_fifo_at_least4_gap2_lower": 0.0,
+      "qualification": "Universal lower bound, not a proved attainable frontier."
+    },
+    {
+      "A": 27,
+      "gap4_level": 1,
+      "iid_fifo_at_least4_gap2_lower": 0.0,
+      "qualification": "Universal lower bound, not a proved attainable frontier."
+    },
+    {
+      "A": 27,
+      "gap4_level": 2,
+      "iid_fifo_at_least4_gap2_lower": 0.0,
+      "qualification": "Universal lower bound, not a proved attainable frontier."
+    },
+    {
+      "A": 27,
+      "gap4_level": 3,
+      "iid_fifo_at_least4_gap2_lower": 0.14315741536655682,
+      "qualification": "Universal lower bound, not a proved attainable frontier."
+    },
+    {
+      "A": 27,
+      "gap4_level": 4,
+      "iid_fifo_at_least4_gap2_lower": 0.6522391509871422,
+      "qualification": "Universal lower bound, not a proved attainable frontier."
+    },
+    {
+      "A": 27,
+      "gap4_level": 5,
+      "iid_fifo_at_least4_gap2_lower": 1.1613208866077274,
+      "qualification": "Universal lower bound, not a proved attainable frontier."
+    },
+    {
+      "A": 27,
+      "gap4_level": 6,
+      "iid_fifo_at_least4_gap2_lower": 1.6704026222283126,
+      "qualification": "Universal lower bound, not a proved attainable frontier."
+    },
+    {
+      "A": 27,
+      "gap4_level": 7,
+      "iid_fifo_at_least4_gap2_lower": 2.179484357848898,
+      "qualification": "Universal lower bound, not a proved attainable frontier."
+    },
+    {
+      "A": 27,
+      "gap4_level": 8,
+      "iid_fifo_at_least4_gap2_lower": 2.6885660934694835,
+      "qualification": "Universal lower bound, not a proved attainable frontier."
+    },
+    {
+      "A": 27,
+      "gap4_level": 9,
+      "iid_fifo_at_least4_gap2_lower": 3.197647829090068,
+      "qualification": "Universal lower bound, not a proved attainable frontier."
+    },
+    {
+      "A": 27,
+      "gap4_level": 10,
+      "iid_fifo_at_least4_gap2_lower": 3.706729564710654,
+      "qualification": "Universal lower bound, not a proved attainable frontier."
+    },
+    {
+      "A": 27,
+      "gap4_level": 11,
+      "iid_fifo_at_least4_gap2_lower": 4.2158113003312385,
+      "qualification": "Universal lower bound, not a proved attainable frontier."
+    },
+    {
+      "A": 27,
+      "gap4_level": 12,
+      "iid_fifo_at_least4_gap2_lower": 4.724893035951824,
+      "qualification": "Universal lower bound, not a proved attainable frontier."
+    },
+    {
+      "A": 27,
+      "gap4_level": 13,
+      "iid_fifo_at_least4_gap2_lower": 5.233974771572409,
+      "qualification": "Universal lower bound, not a proved attainable frontier."
+    },
+    {
+      "A": 27,
+      "gap4_level": 14,
+      "iid_fifo_at_least4_gap2_lower": 5.743056507192994,
+      "qualification": "Universal lower bound, not a proved attainable frontier."
+    },
+    {
+      "A": 27,
+      "gap4_level": 15,
+      "iid_fifo_at_least4_gap2_lower": 6.25213824281358,
+      "qualification": "Universal lower bound, not a proved attainable frontier."
+    },
+    {
+      "A": 27,
+      "gap4_level": 16,
+      "iid_fifo_at_least4_gap2_lower": 6.761219978434166,
+      "qualification": "Universal lower bound, not a proved attainable frontier."
+    },
+    {
+      "A": 27,
+      "gap4_level": 17,
+      "iid_fifo_at_least4_gap2_lower": 7.2703017140547495,
+      "qualification": "Universal lower bound, not a proved attainable frontier."
+    },
+    {
+      "A": 27,
+      "gap4_level": 18,
+      "iid_fifo_at_least4_gap2_lower": 7.7793834496753345,
+      "qualification": "Universal lower bound, not a proved attainable frontier."
+    },
+    {
+      "A": 27,
+      "gap4_level": 19,
+      "iid_fifo_at_least4_gap2_lower": 8.288465185295921,
+      "qualification": "Universal lower bound, not a proved attainable frontier."
+    },
+    {
+      "A": 27,
+      "gap4_level": 20,
+      "iid_fifo_at_least4_gap2_lower": 8.797546920916506,
+      "qualification": "Universal lower bound, not a proved attainable frontier."
+    },
+    {
+      "A": 27,
+      "gap4_level": 21,
+      "iid_fifo_at_least4_gap2_lower": 9.306628656537091,
+      "qualification": "Universal lower bound, not a proved attainable frontier."
+    },
+    {
+      "A": 27,
+      "gap4_level": 22,
+      "iid_fifo_at_least4_gap2_lower": 9.815710392157676,
+      "qualification": "Universal lower bound, not a proved attainable frontier."
+    },
+    {
+      "A": 27,
+      "gap4_level": 23,
+      "iid_fifo_at_least4_gap2_lower": 10.324792127778263,
+      "qualification": "Universal lower bound, not a proved attainable frontier."
+    },
+    {
+      "A": 27,
+      "gap4_level": 24,
+      "iid_fifo_at_least4_gap2_lower": 10.833873863398846,
+      "qualification": "Universal lower bound, not a proved attainable frontier."
+    },
+    {
+      "A": 27,
+      "gap4_level": 25,
+      "iid_fifo_at_least4_gap2_lower": 11.342955599019435,
+      "qualification": "Universal lower bound, not a proved attainable frontier."
+    },
+    {
+      "A": 27,
+      "gap4_level": 26,
+      "iid_fifo_at_least4_gap2_lower": 11.852037334640018,
+      "qualification": "Universal lower bound, not a proved attainable frontier."
+    },
+    {
+      "A": 27,
+      "gap4_level": 27,
+      "iid_fifo_at_least4_gap2_lower": 12.361119070260603,
+      "qualification": "Universal lower bound, not a proved attainable frontier."
+    },
+    {
+      "A": 27,
+      "gap4_level": 28,
+      "iid_fifo_at_least4_gap2_lower": 12.870200805881188,
+      "qualification": "Universal lower bound, not a proved attainable frontier."
+    },
+    {
+      "A": 27,
+      "gap4_level": 29,
+      "iid_fifo_at_least4_gap2_lower": 13.379282541501773,
+      "qualification": "Universal lower bound, not a proved attainable frontier."
+    },
+    {
+      "A": 27,
+      "gap4_level": 30,
+      "iid_fifo_at_least4_gap2_lower": 13.88836427712236,
+      "qualification": "Universal lower bound, not a proved attainable frontier."
+    },
+    {
+      "A": 27,
+      "gap4_level": 31,
+      "iid_fifo_at_least4_gap2_lower": 14.397446012742943,
+      "qualification": "Universal lower bound, not a proved attainable frontier."
+    },
+    {
+      "A": 27,
+      "gap4_level": 32,
+      "iid_fifo_at_least4_gap2_lower": 14.90652774836353,
+      "qualification": "Universal lower bound, not a proved attainable frontier."
+    },
+    {
+      "A": 27,
+      "gap4_level": 33,
+      "iid_fifo_at_least4_gap2_lower": 15.415609483984115,
+      "qualification": "Universal lower bound, not a proved attainable frontier."
+    },
+    {
+      "A": 27,
+      "gap4_level": 34,
+      "iid_fifo_at_least4_gap2_lower": 15.924691219604698,
+      "qualification": "Universal lower bound, not a proved attainable frontier."
+    },
+    {
+      "A": 27,
+      "gap4_level": 35,
+      "iid_fifo_at_least4_gap2_lower": 16.433772955225287,
+      "qualification": "Universal lower bound, not a proved attainable frontier."
+    },
+    {
+      "A": 27,
+      "gap4_level": 36,
+      "iid_fifo_at_least4_gap2_lower": 16.94285469084587,
+      "qualification": "Universal lower bound, not a proved attainable frontier."
+    },
+    {
+      "A": 27,
+      "gap4_level": 37,
+      "iid_fifo_at_least4_gap2_lower": 17.451936426466457,
+      "qualification": "Universal lower bound, not a proved attainable frontier."
+    },
+    {
+      "A": 27,
+      "gap4_level": 38,
+      "iid_fifo_at_least4_gap2_lower": 17.96101816208704,
+      "qualification": "Universal lower bound, not a proved attainable frontier."
+    },
+    {
+      "A": 27,
+      "gap4_level": 39,
+      "iid_fifo_at_least4_gap2_lower": 18.470099897707627,
+      "qualification": "Universal lower bound, not a proved attainable frontier."
+    },
+    {
+      "A": 27,
+      "gap4_level": 40,
+      "iid_fifo_at_least4_gap2_lower": 18.979181633328214,
+      "qualification": "Universal lower bound, not a proved attainable frontier."
+    },
+    {
+      "A": 30,
+      "gap4_level": 0,
+      "iid_fifo_at_least4_gap2_lower": 3.923888888888889,
+      "qualification": "Universal lower bound, not a proved attainable frontier."
+    },
+    {
+      "A": 30,
+      "gap4_level": 1,
+      "iid_fifo_at_least4_gap2_lower": 4.432970624509474,
+      "qualification": "Universal lower bound, not a proved attainable frontier."
+    },
+    {
+      "A": 30,
+      "gap4_level": 2,
+      "iid_fifo_at_least4_gap2_lower": 4.942052360130059,
+      "qualification": "Universal lower bound, not a proved attainable frontier."
+    },
+    {
+      "A": 30,
+      "gap4_level": 3,
+      "iid_fifo_at_least4_gap2_lower": 5.451134095750645,
+      "qualification": "Universal lower bound, not a proved attainable frontier."
+    },
+    {
+      "A": 30,
+      "gap4_level": 4,
+      "iid_fifo_at_least4_gap2_lower": 5.9602158313712295,
+      "qualification": "Universal lower bound, not a proved attainable frontier."
+    },
+    {
+      "A": 30,
+      "gap4_level": 5,
+      "iid_fifo_at_least4_gap2_lower": 6.4692975669918145,
+      "qualification": "Universal lower bound, not a proved attainable frontier."
+    },
+    {
+      "A": 30,
+      "gap4_level": 6,
+      "iid_fifo_at_least4_gap2_lower": 6.978379302612401,
+      "qualification": "Universal lower bound, not a proved attainable frontier."
+    },
+    {
+      "A": 30,
+      "gap4_level": 7,
+      "iid_fifo_at_least4_gap2_lower": 7.487461038232985,
+      "qualification": "Universal lower bound, not a proved attainable frontier."
+    },
+    {
+      "A": 30,
+      "gap4_level": 8,
+      "iid_fifo_at_least4_gap2_lower": 7.996542773853571,
+      "qualification": "Universal lower bound, not a proved attainable frontier."
+    },
+    {
+      "A": 30,
+      "gap4_level": 9,
+      "iid_fifo_at_least4_gap2_lower": 8.505624509474156,
+      "qualification": "Universal lower bound, not a proved attainable frontier."
+    },
+    {
+      "A": 30,
+      "gap4_level": 10,
+      "iid_fifo_at_least4_gap2_lower": 9.014706245094741,
+      "qualification": "Universal lower bound, not a proved attainable frontier."
+    },
+    {
+      "A": 30,
+      "gap4_level": 11,
+      "iid_fifo_at_least4_gap2_lower": 9.523787980715325,
+      "qualification": "Universal lower bound, not a proved attainable frontier."
+    },
+    {
+      "A": 30,
+      "gap4_level": 12,
+      "iid_fifo_at_least4_gap2_lower": 10.032869716335913,
+      "qualification": "Universal lower bound, not a proved attainable frontier."
+    },
+    {
+      "A": 30,
+      "gap4_level": 13,
+      "iid_fifo_at_least4_gap2_lower": 10.541951451956498,
+      "qualification": "Universal lower bound, not a proved attainable frontier."
+    },
+    {
+      "A": 30,
+      "gap4_level": 14,
+      "iid_fifo_at_least4_gap2_lower": 11.051033187577081,
+      "qualification": "Universal lower bound, not a proved attainable frontier."
+    },
+    {
+      "A": 30,
+      "gap4_level": 15,
+      "iid_fifo_at_least4_gap2_lower": 11.560114923197668,
+      "qualification": "Universal lower bound, not a proved attainable frontier."
+    },
+    {
+      "A": 30,
+      "gap4_level": 16,
+      "iid_fifo_at_least4_gap2_lower": 12.069196658818253,
+      "qualification": "Universal lower bound, not a proved attainable frontier."
+    },
+    {
+      "A": 30,
+      "gap4_level": 17,
+      "iid_fifo_at_least4_gap2_lower": 12.578278394438838,
+      "qualification": "Universal lower bound, not a proved attainable frontier."
+    },
+    {
+      "A": 30,
+      "gap4_level": 18,
+      "iid_fifo_at_least4_gap2_lower": 13.087360130059423,
+      "qualification": "Universal lower bound, not a proved attainable frontier."
+    },
+    {
+      "A": 30,
+      "gap4_level": 19,
+      "iid_fifo_at_least4_gap2_lower": 13.596441865680008,
+      "qualification": "Universal lower bound, not a proved attainable frontier."
+    },
+    {
+      "A": 30,
+      "gap4_level": 20,
+      "iid_fifo_at_least4_gap2_lower": 14.105523601300595,
+      "qualification": "Universal lower bound, not a proved attainable frontier."
+    },
+    {
+      "A": 30,
+      "gap4_level": 21,
+      "iid_fifo_at_least4_gap2_lower": 14.614605336921182,
+      "qualification": "Universal lower bound, not a proved attainable frontier."
+    },
+    {
+      "A": 30,
+      "gap4_level": 22,
+      "iid_fifo_at_least4_gap2_lower": 15.123687072541765,
+      "qualification": "Universal lower bound, not a proved attainable frontier."
+    },
+    {
+      "A": 30,
+      "gap4_level": 23,
+      "iid_fifo_at_least4_gap2_lower": 15.63276880816235,
+      "qualification": "Universal lower bound, not a proved attainable frontier."
+    },
+    {
+      "A": 30,
+      "gap4_level": 24,
+      "iid_fifo_at_least4_gap2_lower": 16.141850543782937,
+      "qualification": "Universal lower bound, not a proved attainable frontier."
+    },
+    {
+      "A": 30,
+      "gap4_level": 25,
+      "iid_fifo_at_least4_gap2_lower": 16.65093227940352,
+      "qualification": "Universal lower bound, not a proved attainable frontier."
+    },
+    {
+      "A": 30,
+      "gap4_level": 26,
+      "iid_fifo_at_least4_gap2_lower": 17.160014015024103,
+      "qualification": "Universal lower bound, not a proved attainable frontier."
+    },
+    {
+      "A": 30,
+      "gap4_level": 27,
+      "iid_fifo_at_least4_gap2_lower": 17.66909575064469,
+      "qualification": "Universal lower bound, not a proved attainable frontier."
+    },
+    {
+      "A": 30,
+      "gap4_level": 28,
+      "iid_fifo_at_least4_gap2_lower": 18.178177486265277,
+      "qualification": "Universal lower bound, not a proved attainable frontier."
+    },
+    {
+      "A": 30,
+      "gap4_level": 29,
+      "iid_fifo_at_least4_gap2_lower": 18.687259221885864,
+      "qualification": "Universal lower bound, not a proved attainable frontier."
+    },
+    {
+      "A": 30,
+      "gap4_level": 30,
+      "iid_fifo_at_least4_gap2_lower": 19.196340957506447,
+      "qualification": "Universal lower bound, not a proved attainable frontier."
+    },
+    {
+      "A": 30,
+      "gap4_level": 31,
+      "iid_fifo_at_least4_gap2_lower": 19.70542269312703,
+      "qualification": "Universal lower bound, not a proved attainable frontier."
+    },
+    {
+      "A": 30,
+      "gap4_level": 32,
+      "iid_fifo_at_least4_gap2_lower": 20.214504428747617,
+      "qualification": "Universal lower bound, not a proved attainable frontier."
+    },
+    {
+      "A": 30,
+      "gap4_level": 33,
+      "iid_fifo_at_least4_gap2_lower": 20.723586164368204,
+      "qualification": "Universal lower bound, not a proved attainable frontier."
+    },
+    {
+      "A": 30,
+      "gap4_level": 34,
+      "iid_fifo_at_least4_gap2_lower": 21.232667899988787,
+      "qualification": "Universal lower bound, not a proved attainable frontier."
+    },
+    {
+      "A": 30,
+      "gap4_level": 35,
+      "iid_fifo_at_least4_gap2_lower": 21.741749635609374,
+      "qualification": "Universal lower bound, not a proved attainable frontier."
+    },
+    {
+      "A": 30,
+      "gap4_level": 36,
+      "iid_fifo_at_least4_gap2_lower": 22.250831371229957,
+      "qualification": "Universal lower bound, not a proved attainable frontier."
+    },
+    {
+      "A": 30,
+      "gap4_level": 37,
+      "iid_fifo_at_least4_gap2_lower": 22.75991310685054,
+      "qualification": "Universal lower bound, not a proved attainable frontier."
+    },
+    {
+      "A": 30,
+      "gap4_level": 38,
+      "iid_fifo_at_least4_gap2_lower": 23.268994842471127,
+      "qualification": "Universal lower bound, not a proved attainable frontier."
+    },
+    {
+      "A": 30,
+      "gap4_level": 39,
+      "iid_fifo_at_least4_gap2_lower": 23.778076578091717,
+      "qualification": "Universal lower bound, not a proved attainable frontier."
+    },
+    {
+      "A": 30,
+      "gap4_level": 40,
+      "iid_fifo_at_least4_gap2_lower": 24.2871583137123,
+      "qualification": "Universal lower bound, not a proved attainable frontier."
+    }
+  ]
+}
