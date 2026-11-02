@@ -1,0 +1,161 @@
+{
+  "pass_checks": true,
+  "examples": [
+    {
+      "expected": "MAP_NEEDS_FRAME",
+      "actual": "MAP_NEEDS_FRAME",
+      "counts": {
+        "A:C1": {
+          "n": 2048,
+          "MAPW": 83
+        },
+        "A:G3L": {
+          "n": 2048,
+          "MAPW": 83
+        },
+        "B:C1": {
+          "n": 2048,
+          "MAPW": 0
+        },
+        "B:G3L": {
+          "n": 2048,
+          "MAPW": 0
+        },
+        "A:C1_NULL": {
+          "n": 2048,
+          "MAPW": 0
+        }
+      }
+    },
+    {
+      "expected": "MAP_PARTIAL",
+      "actual": "MAP_PARTIAL",
+      "counts": {
+        "A:C1": {
+          "n": 2048,
+          "MAPW": 84
+        },
+        "A:G3L": {
+          "n": 2048,
+          "MAPW": 83
+        },
+        "B:C1": {
+          "n": 2048,
+          "MAPW": 0
+        },
+        "B:G3L": {
+          "n": 2048,
+          "MAPW": 0
+        },
+        "A:C1_NULL": {
+          "n": 2048,
+          "MAPW": 0
+        }
+      }
+    },
+    {
+      "expected": "MAP_SURVIVES",
+      "actual": "MAP_SURVIVES",
+      "counts": {
+        "A:C1": {
+          "n": 2048,
+          "MAPW": 168
+        },
+        "A:G3L": {
+          "n": 2048,
+          "MAPW": 168
+        },
+        "B:C1": {
+          "n": 2048,
+          "MAPW": 0
+        },
+        "B:G3L": {
+          "n": 2048,
+          "MAPW": 0
+        },
+        "A:C1_NULL": {
+          "n": 2048,
+          "MAPW": 0
+        }
+      }
+    },
+    {
+      "expected": "MAP_SPLIT",
+      "actual": "MAP_SPLIT",
+      "counts": {
+        "A:C1": {
+          "n": 2048,
+          "MAPW": 168
+        },
+        "A:G3L": {
+          "n": 2048,
+          "MAPW": 83
+        },
+        "B:C1": {
+          "n": 2048,
+          "MAPW": 0
+        },
+        "B:G3L": {
+          "n": 2048,
+          "MAPW": 0
+        },
+        "A:C1_NULL": {
+          "n": 2048,
+          "MAPW": 0
+        }
+      }
+    },
+    {
+      "expected": "NULLS_RISE",
+      "actual": "NULLS_RISE",
+      "counts": {
+        "A:C1": {
+          "n": 2048,
+          "MAPW": 168
+        },
+        "A:G3L": {
+          "n": 2048,
+          "MAPW": 168
+        },
+        "B:C1": {
+          "n": 2048,
+          "MAPW": 0
+        },
+        "B:G3L": {
+          "n": 2048,
+          "MAPW": 0
+        },
+        "A:C1_NULL": {
+          "n": 2048,
+          "MAPW": 5
+        }
+      }
+    },
+    {
+      "expected": "MAP_SURVIVES",
+      "actual": "MAP_SURVIVES",
+      "counts": {
+        "A:C1": {
+          "n": 2048,
+          "MAPW": 168
+        },
+        "A:G3L": {
+          "n": 2048,
+          "MAPW": 168
+        },
+        "B:C1": {
+          "n": 2048,
+          "MAPW": 0
+        },
+        "B:G3L": {
+          "n": 2048,
+          "MAPW": 0
+        },
+        "A:C1_NULL": {
+          "n": 2048,
+          "MAPW": 4
+        }
+      }
+    }
+  ]
+}
