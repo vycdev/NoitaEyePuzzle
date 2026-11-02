@@ -1,0 +1,98 @@
+[
+  {
+    "binary_sha256": "2e8635cc9617dc00b5922a60a834d4376f76e4f1c3b4aa584605dfc3f4632764",
+    "fault": "UNKNOWN mistaken for illegal reader",
+    "name": "lazy_unknown_prunes",
+    "replacement_occurrences": 1,
+    "source": "scripts/engrt949_mutants/lazy_unknown_prunes.cpp",
+    "source_sha256": "57f5280e2244f6037d64c36fdc10cd0b1ee340082289f8b399dd023a5fa48d8c"
+  },
+  {
+    "binary_sha256": "fd1165c1bc7e18192ebe8a8ebeb3b797613188076ba23f58e2c80ec0e1f3aee8",
+    "fault": "half-open interval loses first key",
+    "name": "rank_lo_plus_one",
+    "replacement_occurrences": 1,
+    "source": "scripts/engrt949_mutants/rank_lo_plus_one.cpp",
+    "source_sha256": "fbccdb1d886b32f72f1d935e66cd4a6e526fd6057de1ca9deece80c91594c885"
+  },
+  {
+    "binary_sha256": "bda636250b81131eb383fb2e1da3e5af2b4ce64381e2c7b321778290c122cad8",
+    "fault": "half-open interval loses last key",
+    "name": "rank_hi_minus_one",
+    "replacement_occurrences": 1,
+    "source": "scripts/engrt949_mutants/rank_hi_minus_one.cpp",
+    "source_sha256": "4a060c1588a37b74a672951bafc38da050e88d789f561d47a1662755ba5f1df6"
+  },
+  {
+    "binary_sha256": "2fa0a56b9394788ceb0bf1e1e867fcbad47771ef3eadbc2831d6064c14b71da7",
+    "fault": "signature prefix truncated to 864 slots",
+    "name": "h3_signature_collision",
+    "replacement_occurrences": 1,
+    "source": "scripts/engrt949_mutants/h3_signature_collision.cpp",
+    "source_sha256": "7bbca08b55a867b7d383a1d9a572d06bb34f434338a2e381207f670910bdc0ae"
+  },
+  {
+    "binary_sha256": "b8f25ec15208cad65dd8dc6f75d55f010a3247b3ae24658a88adb85ec9c80f07",
+    "fault": "complete one body mistaken for conjunction",
+    "name": "crossbody_accept_first",
+    "replacement_occurrences": 1,
+    "source": "scripts/engrt949_mutants/crossbody_accept_first.cpp",
+    "source_sha256": "f271b402b4250326797920ed1f08aa57e68dc09184ec7669c879f81b92c0591a"
+  },
+  {
+    "binary_sha256": "5449380fbaa845dcd01393220ebc665335cac9158c1e8a78034127d0d94edfe8",
+    "fault": "only canonical first-coordinate aliases emitted",
+    "name": "drop_h3_alias",
+    "replacement_occurrences": 1,
+    "source": "scripts/engrt949_mutants/drop_h3_alias.cpp",
+    "source_sha256": "c9e314a54377931b6e2dae0b45aef51b14fac3272ac6b0990a58631c1a562550"
+  },
+  {
+    "binary_sha256": "690218cc3876a348892d4c491f9c0596191eab1348ea1166e6f90e9bd4254c77",
+    "fault": "ninth body omitted",
+    "name": "skip_last_body",
+    "replacement_occurrences": 1,
+    "source": "scripts/engrt949_mutants/skip_last_body.cpp",
+    "source_sha256": "9b06577ebdec14c1229df32e6ce234e7c6c54439478131af2d7570ddb0eae484"
+  },
+  {
+    "binary_sha256": "d39cc8896634a8138c64ec508d6520461a8b3b4670081bf245d1a044f2b93848",
+    "fault": "ties rejected at ascending column transitions",
+    "name": "strict_keyword_ties",
+    "replacement_occurrences": 3,
+    "source": "scripts/engrt949_mutants/strict_keyword_ties.cpp",
+    "source_sha256": "98aa79be14ad09d1fc621d96e987a4a4b566016d79a80cf0b2e036a31add6c6e"
+  },
+  {
+    "binary_sha256": "4699c932d3447229ed472d72f6125980b92ea5130c8416e35c7d0d626d802074",
+    "fault": "last lazy-binding value omitted",
+    "name": "drop_upper_completion",
+    "replacement_occurrences": 1,
+    "source": "scripts/engrt949_mutants/drop_upper_completion.cpp",
+    "source_sha256": "cdea4db9bf5c2a150cbe5478815bbbeb1d2d2201dd3559d57f92cc930cf3b290"
+  },
+  {
+    "binary_sha256": "7e632dfa7d9dc175f186a489544928a8e06eeee826606f37aa2c871edb266357",
+    "fault": "domino action uses wrong alias period",
+    "name": "b3_alias_period",
+    "replacement_occurrences": 2,
+    "source": "scripts/engrt949_mutants/b3_alias_period.cpp",
+    "source_sha256": "06c107b60f5d8111b89f2e4dd7edddaca5c541bbc92634b7ea34d0ce51f0ef45"
+  },
+  {
+    "binary_sha256": "2fb1c452ea2e4030e573074021e72ada2f361c620bc6e90792a61902d4f44903",
+    "fault": "reflection start keyword coordinate not required",
+    "name": "missing_b2_dependency",
+    "replacement_occurrences": 1,
+    "source": "scripts/engrt949_mutants/missing_b2_dependency.cpp",
+    "source_sha256": "0c6fbc6167370d0b452970e6fc780d8db3b3d8cb7ecdbb049d7ef021ed038835"
+  },
+  {
+    "binary_sha256": "85505412a50b9b25a63430a439d250f43013ef9903374e34ecb562f016721383",
+    "fault": "fixed-key changes fail to invalidate count cache",
+    "name": "stale_fixed_count_cache",
+    "replacement_occurrences": 1,
+    "source": "scripts/engrt949_mutants/stale_fixed_count_cache.cpp",
+    "source_sha256": "9dc7bd100600372f347e897862c4094aa15f428c3905a8737bdfb04e940efcea"
+  }
+]

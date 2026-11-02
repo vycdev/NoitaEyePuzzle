@@ -1,0 +1,24 @@
+{
+  "commands": [
+    [
+      "clang++",
+      "-O3",
+      "-std=c++17",
+      "-DENGRT949_LIBRARY",
+      "-dynamiclib",
+      "/Users/vycdev/code/NoitaEyePuzzle-lane2/scripts/engrt949_replay.cpp",
+      "-o",
+      "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/engine_redteam_20261102/generated/replay.dylib"
+    ],
+    [
+      "clang++",
+      "-O3",
+      "-std=c++17",
+      "/Users/vycdev/code/NoitaEyePuzzle-lane2/scripts/engrt949_replay.cpp",
+      "-o",
+      "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/engine_redteam_20261102/generated/replay"
+    ]
+  ],
+  "sealed_model_sha256": "025b1f2c83dedb8a61efe2c63bbb4576eb5dee23621ecaeb577c877db7bcc785",
+  "source_sha256": "e5edcf047f54ab0767719bbb8a772c738757a10df3bed23a192fa84079e3a2ee"
+}

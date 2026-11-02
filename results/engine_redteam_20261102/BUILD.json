@@ -1,0 +1,36 @@
+{
+  "binaries": {
+    "engine27": "a389fdd553f4fc8e3f4d953aab8d4f7331399398d6a5d0a66c8db2c35bd1fd89",
+    "engine30": "d0340ed18ff1fe7a033d24d8e6d7261d35bb90213895c84a01d2cb50772c7a22",
+    "enum": "d84b8e75f57350cb189670ab58f5426174d558858fcbf8836738efdc7003559b"
+  },
+  "commands": [
+    [
+      "clang++",
+      "-O3",
+      "-std=c++17",
+      "-dynamiclib",
+      "/Users/vycdev/code/NoitaEyePuzzle-lane2/scripts/engrt949_enum.cpp",
+      "-o",
+      "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/engine_redteam_20261102/generated/enum.dylib"
+    ],
+    [
+      "clang++",
+      "-O3",
+      "-std=c++17",
+      "-dynamiclib",
+      "/Users/vycdev/code/NoitaEyePuzzle-lane2/scripts/a30_speed942_engine.cpp",
+      "-o",
+      "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/engine_redteam_20261102/generated/engine30.dylib"
+    ],
+    [
+      "clang++",
+      "-O3",
+      "-std=c++17",
+      "-dynamiclib",
+      "/Users/vycdev/code/NoitaEyePuzzle-lane2/scripts/a27_speed946_engine.cpp",
+      "-o",
+      "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/engine_redteam_20261102/generated/engine27.dylib"
+    ]
+  ]
+}
