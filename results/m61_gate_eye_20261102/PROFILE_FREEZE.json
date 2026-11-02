@@ -1,0 +1,42 @@
+{
+  "any_future_model_requires_fresh_gate": true,
+  "before_eye_access": true,
+  "cap_seconds": 120,
+  "clauses": [
+    "opening fork",
+    "body reset",
+    "ordinary transition",
+    "no-double"
+  ],
+  "index": "Depth is number of legal framed symbols; first failing zero-based framed position equals depth. Full body has no failure.",
+  "models60": [
+    "E1",
+    "E5",
+    "E3",
+    "E4",
+    "E2",
+    "N3",
+    "N7",
+    "N2",
+    "N6",
+    "N1"
+  ],
+  "models61": [
+    "A1",
+    "A2",
+    "A3",
+    "A4",
+    "N1",
+    "N2",
+    "N3",
+    "N4",
+    "N5",
+    "N6"
+  ],
+  "no_double": "Check before each transition; t0 inverse failure is body reset, later inverse failure ordinary transition.",
+  "no_selection_pruning_changes": true,
+  "nulls": "Each M60 machine: its four938 certified Eye-parent nulls; each M61 machine: its four943 certified nulls. Reconstruct938 nulls with original seeds and require exact certificate digest match; do not run old Eye runner.",
+  "opening_fork": "For deterministic injective emitters with same body reset, exact ciphertext prefix/fork equality implies identical decoded prefix/distinct fork whenever both legal. Validate ciphertext tree first. It cannot independently fail on an admitted prefix.",
+  "rule": "For each body d=Eye maximum legal-prefix length minus maximum of its four matched-null lengths. EYES_DEEPER iff at least6 positive d and no negative d; LIKE_NULLS iff all abs(d)<=2; otherwise MIXED. Any cap INCOMPLETE.",
+  "scope": "Every body independently resets; maxima may be achieved by different keys/namings in different bodies. Not a joint-key depth or a ranking."
+}
