@@ -1,0 +1,41 @@
+{
+  "independent": {
+    "accepted": 1,
+    "case": "PLANT_3",
+    "legal_key_text_digest": "bf4cdede4c1060489edddb7186e7708dacdc959b8947c2acf07838f82c7d2550",
+    "legal_keys": 1,
+    "physical_reencryptions": 1,
+    "post_signal_replay": true,
+    "seconds": 26.302198166027665
+  },
+  "label": "PASS",
+  "reason": "Development Ctrl-C was ignored at entry to a ctypes callback during PLANT_3 stress replay; all64 final boundary replays already reran uninterrupted. Re-run its independent census and both actual complete searches too.",
+  "rows": [
+    {
+      "accepted": 1,
+      "callbacks": 1,
+      "capped": false,
+      "case": "PLANT_3",
+      "exact_set_equal": true,
+      "legal_survivors": 1,
+      "oracle_accepted": 1,
+      "post_signal_full_replay": true,
+      "repair": "R_OFF",
+      "seconds": 10.163519625086337,
+      "tested_words": 7631961
+    },
+    {
+      "accepted": 1,
+      "callbacks": 1,
+      "capped": false,
+      "case": "PLANT_3",
+      "exact_set_equal": true,
+      "legal_survivors": 1,
+      "oracle_accepted": 1,
+      "post_signal_full_replay": true,
+      "repair": "R_MARGIN",
+      "seconds": 10.833100166870281,
+      "tested_words": 7631961
+    }
+  ]
+}

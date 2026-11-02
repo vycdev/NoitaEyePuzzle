@@ -1,0 +1,130 @@
+{
+  "agreement": true,
+  "collector_sha256": "83d6294928c2ed3b845931c618c8e2cc0acf7025bf7e414cb85c0b696e0ac0fb",
+  "completed_cases": [
+    "00_PLANT",
+    "01_NONE",
+    "02_PLANT",
+    "03_WORD_SALAD"
+  ],
+  "gate_sha256": "c62c52d2111a48aa41ce5a7983c2415aa5099aaccd0db94008b3f36bd2808a6a",
+  "grades": [
+    {
+      "accepted_count": 1,
+      "case": "00_PLANT",
+      "characters": 1027,
+      "complete": true,
+      "correct": 1027,
+      "differences": [],
+      "equivalence_certified": true,
+      "exact_plaintext": true,
+      "kind": "PLANT",
+      "output_sha256": "52dd9455f0621663edd226544763b8be7365bb44d61b1e8ccedaf0d99c1a77aa",
+      "pass_record": true,
+      "reencrypt": true,
+      "seal_sha256": "6995dea1d937d9efe8d303c739344421ae8eaaf6e476b2f8c21163032b913c70",
+      "seconds": 9.639810167020187,
+      "tested_words": 7400865
+    },
+    {
+      "accepted_count": 0,
+      "case": "01_NONE",
+      "characters": 1027,
+      "complete": true,
+      "correct": 0,
+      "differences": [],
+      "equivalence_certified": false,
+      "exact_plaintext": false,
+      "kind": "NONE",
+      "output_sha256": "0b91d787231d40eacb437195df3aacf0d3922e25d46aafcf79187c9c36a15bf4",
+      "pass_record": true,
+      "reencrypt": false,
+      "seal_sha256": "f9f103ef686b94eaef8e8f0b1eedc1a7f0f38f2803a8883a063234ce1e91ba2a",
+      "seconds": 7.2420416658278555,
+      "tested_words": 5648450
+    },
+    {
+      "accepted_count": 1,
+      "case": "02_PLANT",
+      "characters": 1027,
+      "complete": true,
+      "correct": 1027,
+      "differences": [],
+      "equivalence_certified": true,
+      "exact_plaintext": true,
+      "kind": "PLANT",
+      "output_sha256": "0330eb21ad94accb2dfe07c593830b61e96c43848eb58f212b3af6e08c602848",
+      "pass_record": true,
+      "reencrypt": true,
+      "seal_sha256": "021afdaaff19514d809ec810ed42c6fed411387e056fdcce7d2b75dba51cd1f0",
+      "seconds": 5.993395750178024,
+      "tested_words": 4601237
+    },
+    {
+      "accepted_count": 0,
+      "case": "03_WORD_SALAD",
+      "characters": 1027,
+      "complete": true,
+      "correct": 0,
+      "differences": [],
+      "equivalence_certified": false,
+      "exact_plaintext": false,
+      "kind": "WORD_SALAD",
+      "output_sha256": "411510c014df302fb2f4a528c1618eeef4951bc7466ead6f786a2fc5f8fb5947",
+      "pass_record": true,
+      "reencrypt": false,
+      "seal_sha256": "504a92309fe0c9c68534026fb06ee7d7c919355f8a410ab3beb49c6d59bb9d0e",
+      "seconds": 8.15029204194434,
+      "tested_words": 6228820
+    }
+  ],
+  "job_root": "/Users/vycdev/code/NoitaEyePuzzle-lane3",
+  "label": "PILOT_PASS",
+  "manifest_sha256": "08739272ea6417be69c88113183e4d7ab258ad47d6b545db14e2ad1a1056af29",
+  "null_readability": {
+    "01_NONE": {
+      "candidate_chunk_bests_recomputed": 0,
+      "note": "Source readability is diagnostic only, especially for the out-of-family I_ARC null; null rejection requires full B2 enumeration with no accepted candidates.",
+      "source_accepted": false,
+      "source_features": {
+        "ascending_pair_fraction": 0.506578947368421,
+        "llr": {
+          "1.0": -2.752758106741618,
+          "10.0": -1.8303412802000276,
+          "100.0": -0.9842813503244227
+        },
+        "oov_chars": 541,
+        "pair_count": 152,
+        "repeat_trigram_fraction": 0.0,
+        "score": -1582.2269606160403,
+        "unigram_cost": 1459.150074272731
+      }
+    },
+    "03_WORD_SALAD": {
+      "candidate_chunk_bests_recomputed": 0,
+      "note": "Source readability is diagnostic only, especially for the out-of-family I_ARC null; null rejection requires full B2 enumeration with no accepted candidates.",
+      "source_accepted": false,
+      "source_features": {
+        "ascending_pair_fraction": 0.4393063583815029,
+        "llr": {
+          "1.0": -3.439969647309289,
+          "10.0": -1.9535167168292746,
+          "100.0": -0.9000367202192464
+        },
+        "oov_chars": 0,
+        "pair_count": 173,
+        "repeat_trigram_fraction": 0.0,
+        "score": -1552.3436587939566,
+        "unigram_cost": 1227.6099830398439
+      }
+    }
+  },
+  "nulls": 2,
+  "only": null,
+  "pending_cases": [],
+  "plant_passes": 2,
+  "plants": 2,
+  "result_sha256": "06714c90c682ef2e97e42369a0766c92a197f9a56f2daeae924824137f0f3706",
+  "scope": "Independent physical/v3/grade recount and exact chunk coverage; absence of discarded candidates relies on the pinned exhaustive engine, not a second full search.",
+  "utc": "2026-11-02T21:36:04.819388+00:00"
+}

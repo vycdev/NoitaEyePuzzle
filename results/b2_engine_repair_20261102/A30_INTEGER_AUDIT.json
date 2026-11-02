@@ -1,0 +1,36 @@
+{
+  "eye_read": false,
+  "rules": {
+    "H3": {
+      "acceptance_and_prunes_integer_only": true,
+      "engine_path": "scripts/a30_legal_gate936_engine.cpp",
+      "engine_sha256": "a0783a4bca9fadb1477b4b29d40eed76f7e74fb7d192172ad16e660f520daaec",
+      "findings": [
+        "Native decode uses integer sites/bank/shift/actions only; native emission is every legal key",
+        "Stable-order enumeration and intervals/counts use integers; no language scorer exists",
+        "Python emits every native legal candidate; collector correctness>=1007 is integer",
+        "Floating cap/elapsed comparisons are watchdogs only"
+      ],
+      "native_path": "scripts/a30_legal_gate936_native.py",
+      "native_sha256": "085f94bcd5fadbca534a0df52c21c7f4eb6b1de419a97262f4d4736a5718800b",
+      "package_files_verified": 28,
+      "package_sha256": "462086e43db6a2069dc1cb0b3a4d37ecf61501db74848e913bd83f09ca4f8eb0"
+    },
+    "L1": {
+      "acceptance_and_prunes_integer_only": true,
+      "engine_path": "scripts/a30_legal4_939_engine.cpp",
+      "engine_sha256": "ddd0b892b34924651847d6167531c991568fc4bb5ea4559966b9ef01aedcf3bc",
+      "findings": [
+        "Native decode uses integer sites/bank/shift/actions only; native emission is every legal key",
+        "Stable-order enumeration and intervals/counts use integers; no language scorer exists",
+        "Python emits every native legal candidate; collector correctness>=1007 is integer",
+        "Floating cap/elapsed comparisons are watchdogs only"
+      ],
+      "native_path": "scripts/a30_legal4_939_native.py",
+      "native_sha256": "5704545060035080f45d1827ad8821ecd7899c6741316e2dd7a84ec0a4d233b6",
+      "package_files_verified": 36,
+      "package_sha256": "b0772b453b01b0d6ed60d77c4d06c7d4772d7510e7f4b2543c835d8214d16a8c"
+    }
+  },
+  "utc": "2026-11-02T21:25:31.345906+00:00"
+}
