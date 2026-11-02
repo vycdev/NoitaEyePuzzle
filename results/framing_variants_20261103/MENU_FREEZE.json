@@ -1,0 +1,225 @@
+{
+  "books": [
+    1260,
+    1270,
+    1280,
+    1290
+  ],
+  "frozen_before_timing": true,
+  "gate": "Four fresh books, four matched synthetic-parent nulls; no keyword supplied; all outputs sealed before grading; deterministic lexicographic key selection; >=3/4 accuracy>=.98 and residual legal equivalence, all exact reencryption, zero null keys. B2 additionally preserves frozen v3 acceptance; no null legality keys permitted even if v3 rejects.",
+  "pilot": {
+    "capped_cost": "Measure coverage and conservatively extrapolate unfinished full search; never call cap an empty result.",
+    "full_remaining_width": true,
+    "parents_per_cell": 1,
+    "per_search_cap_seconds": 30,
+    "plants_per_cell": 1,
+    "supplied_symbols": 1,
+    "too_big_seconds": 900
+  },
+  "ranking": "variant prior rank first, then rule order T1,H2,H3,B3,L1,B2; no result-based promotion",
+  "rule_rank": [
+    "T1",
+    "H2",
+    "H3",
+    "B3",
+    "L1",
+    "B2"
+  ],
+  "truncation": "After pilots, keep cells in frozen rank while estimated gates plus 5 Eye/null searches fit remaining numerical budget minus 2400 seconds reserved for stages4-6. Capped forecasts over900s are TOO_BIG. Reserve is a minimum; actual gate/eye caps also obey remaining aggregate budget. Gate case cap is min(900,conservative pilot forecast times27 times1.5 plus2s); uncompleted cases INCOMPLETE, never rejection.",
+  "variants": [
+    {
+      "bits": 0,
+      "groups": [
+        [
+          0
+        ],
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ],
+        [
+          4
+        ],
+        [
+          5
+        ],
+        [
+          6
+        ],
+        [
+          7
+        ],
+        [
+          8
+        ]
+      ],
+      "id": "K0",
+      "keep0": true,
+      "offsets": "zero",
+      "rank": 1,
+      "why": "The original first face may be ciphertext rather than metadata."
+    },
+    {
+      "bits": 0,
+      "groups": [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          8
+        ]
+      ],
+      "id": "PR",
+      "keep0": false,
+      "offsets": "zero",
+      "rank": 2,
+      "why": "Each east/west pair may share one state and restart at the next pair."
+    },
+    {
+      "bits": 0,
+      "groups": [
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ]
+      ],
+      "id": "CP",
+      "keep0": false,
+      "offsets": "zero",
+      "rank": 3,
+      "why": "A single continuous sender state may span pair-interleaved bodies."
+    },
+    {
+      "bits": 0,
+      "groups": [
+        [
+          0,
+          2,
+          4,
+          6,
+          8,
+          1,
+          3,
+          5,
+          7
+        ]
+      ],
+      "id": "CE",
+      "keep0": false,
+      "offsets": "zero",
+      "rank": 4,
+      "why": "A continuous sender may write all east bodies before all west bodies."
+    },
+    {
+      "bits": 1,
+      "groups": [
+        [
+          0
+        ],
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ],
+        [
+          4
+        ],
+        [
+          5
+        ],
+        [
+          6
+        ],
+        [
+          7
+        ],
+        [
+          8
+        ]
+      ],
+      "id": "O1",
+      "keep0": false,
+      "offsets": "common",
+      "rank": 5,
+      "why": "The shared initial state may be advanced by one unseen rotation (0 or 1)."
+    },
+    {
+      "bits": 9,
+      "groups": [
+        [
+          0
+        ],
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ],
+        [
+          4
+        ],
+        [
+          5
+        ],
+        [
+          6
+        ],
+        [
+          7
+        ],
+        [
+          8
+        ]
+      ],
+      "id": "O9",
+      "keep0": false,
+      "offsets": "independent",
+      "rank": 6,
+      "why": "Each body may start after 0 or 1 unseen pure rotations independently."
+    },
+    {
+      "id": "EW",
+      "rank": 7,
+      "same": true,
+      "why": "Reordering independent reset bodies only permutes a conjunction and its output coordinates."
+    },
+    {
+      "id": "NR",
+      "rank": 8,
+      "same": true,
+      "why": "Removing a leading-82 assertion changes no engine constraint: the 946 engine never asserts a ciphertext value of 82."
+    }
+  ]
+}
