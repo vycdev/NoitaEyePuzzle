@@ -1,0 +1,38 @@
+{
+  "baseline_checks": [
+    "baseline_actual_report",
+    "A_roundtrip_null_recount_report",
+    "A_roundtrip_null_recount_report",
+    "B_roundtrip_null_recount_report",
+    "B_roundtrip_null_recount_report"
+  ],
+  "decoder_scope": "Every TRACKER parent carries a supplied-key message; QUOTA and residual nulls carry none. No false plaintext claim.",
+  "faults": [
+    {
+      "fault": "gap_plus_one",
+      "label": "FAILED_CONTROL",
+      "reason": "gap counter mismatch"
+    },
+    {
+      "fault": "closure_capped",
+      "label": "FAILED_CONTROL",
+      "reason": "('closures', 78, 69)"
+    },
+    {
+      "fault": "site_free_leak",
+      "label": "FAILED_CONTROL",
+      "reason": "Eye site leaked into SITE_FREE generator"
+    },
+    {
+      "fault": "null_structure_break",
+      "label": "FAILED_CONTROL",
+      "reason": "null histogram mismatch"
+    },
+    {
+      "fault": "decoder_failure",
+      "label": "FAILED_CONTROL",
+      "reason": "separate decoder mismatch"
+    }
+  ],
+  "status": "PASS"
+}
