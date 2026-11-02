@@ -85,4 +85,6 @@ The **ladder, caps and both arm designs are post hoc** to 888’s diagnosis case
 
 All task/temp/cache writes remain repository-local. No private fixture read/search/hash, game/save/login, download/install, contact, external research post, other-process intervention, system/power/event-log access or persistent setting change occurred. Historical 884/888 files and frozen solver hashes are checked at closeout. Bulk is ignored with SHA256/size manifest; [REPRODUCE.md](../results/label_learning_20261102/REPRODUCE.md) gives dependencies and commands. Lane1 folds pending IDEAS handoffs, updates its five-sentence summary, rebuilds/tests the map, checks staged artifact budget, commits and pushes. AGENTS.md does not grow.
 
+After rebase, lane1 folded the step889, step891 and step892 pending ledger handoffs verbatim. This was administrative integration, with no experiment rerun or interpretation of those studies.
+
 NEXT: Implement persistent dependency reasons for LU2 domain cuts to remove root-replay cost, then verify the exact tiny label catalogues.
