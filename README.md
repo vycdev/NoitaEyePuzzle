@@ -1,11 +1,11 @@
 # Noita Eye Messages
 
-**Unsolved; no readable Eye text or key recovered.** Step936 earns **LEGAL_GATE_READY** engineering packages for Finnish A30 B2 and H3 using complete key legality alone.
+**Unsolved; no readable Eye text or key recovered.** Step939 gives 4 more Finnish A30 rules legality-only engineering packages: T1, H2, B3, L1.
 
-With one keyword symbol supplied, all four fresh synthetic Finnish texts recover exactly. B2 has1/1keys and H3 has129/60aliases, with one text per plant; structural and wrong-rule nulls each have zero keys. Slowest shard rates improve4.53x/5.75x over932. Updated eight-case two-worker forecasts are21.87h/13.27h, extrapolations below44h.
+All eight fresh public-book plants recover exactly; eight main controls yield zero legal keys. T1/B3/L1 supply one keyword symbol; H2 supplies two, with separate one-symbol plant supersets. Both923opening shapes share one encoder and are covered by the full no-crib domain. Every accepted key independently re-encrypts all1027characters. No full gate or Eye run occurred; drafts are unsubmitted.
 
-Both frozen full-key gate drafts and the conditional Eye-run package are ready, with independent re-encryption and interruption/resume checks. No full gate or Eye run occurred; drafts are not submitted. [Step936 report](notes/A30_LEGAL_GATE_20261102.md), [ledger](notes/IDEAS.md), [research map](research-map.html).
+Full eight-case forecasts: T1 14.69h, H2 14.49h, B3 25.12h, L1 12.47h. With the existing jobs and conditional Eye runs, the serial planning allowance is218.0h; active remaining time is unknown. These are extrapolations, not bounds. [Report](notes/A30_LEGAL_RULES4_20261102.md), [queue](results/a30_legal_rules4_20261102/QUEUE.md), [ledger](notes/IDEAS.md), [research map](research-map.html).
 
-Folded934 separately reports an E1 synthetic gate pass and a later Eye package;935 retains ACTIONS_NOT_ENOUGH with capped probes. Their original limits are preserved.
+Folded937 holds the B2 A27Eye request under PRUNE_UNSOUND even if its gate passes. Folded938 separately reports ten finite A27Eye searches and40nulls all empty after their gates; this administrative handoff was not replayed here and excludes only those exact finite models.
 
-NEXT: Lane3 runs the frozen H3 A30 legality gate after the existing long-job queue.
+NEXT: Repair and independently validate B2 A27floating-point pruning before its Eye request.

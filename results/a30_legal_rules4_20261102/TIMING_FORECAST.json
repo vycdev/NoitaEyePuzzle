@@ -1,0 +1,62 @@
+{
+  "forecasts": {
+    "B3": {
+      "conservative_rate": 1615426.8783636547,
+      "extrapolation_not_bound": true,
+      "gate8_two_worker_hours": 9.141342357841799,
+      "historical_workload_max_included": false,
+      "ideal_future_workers": 2,
+      "label": "FAST_ENOUGH",
+      "null_full_words": 12563511039,
+      "plant_full_words": 12563511039,
+      "rate_max": 6085945.9029506305,
+      "rate_min": 2423140.317545482,
+      "shards": 16,
+      "speedup_needed_for44": 1
+    },
+    "H2": {
+      "conservative_rate": 1235466.202840008,
+      "extrapolation_not_bound": true,
+      "gate8_two_worker_hours": 14.485553058839765,
+      "historical_workload_max_included": false,
+      "ideal_future_workers": 2,
+      "label": "FAST_ENOUGH",
+      "null_full_words": 15550810319,
+      "plant_full_words": 15550810319,
+      "rate_max": 7032655.703426307,
+      "rate_min": 1853199.304260012,
+      "shards": 16,
+      "speedup_needed_for44": 1
+    },
+    "L1": {
+      "conservative_rate": 1598945.9896601029,
+      "extrapolation_not_bound": true,
+      "gate8_two_worker_hours": 8.349625767396418,
+      "historical_workload_max_included": false,
+      "ideal_future_workers": 2,
+      "label": "FAST_ENOUGH",
+      "null_full_words": 11296014877,
+      "plant_full_words": 11296014877,
+      "rate_max": 5731270.15689064,
+      "rate_min": 2398418.9844901543,
+      "shards": 16,
+      "speedup_needed_for44": 1
+    },
+    "T1": {
+      "conservative_rate": 1498657.2538932103,
+      "extrapolation_not_bound": true,
+      "gate8_two_worker_hours": 8.112887767311026,
+      "historical_workload_max_included": false,
+      "ideal_future_workers": 2,
+      "label": "FAST_ENOUGH",
+      "null_full_words": 12462711502,
+      "plant_full_words": 8073685554,
+      "rate_max": 6936463.644053604,
+      "rate_min": 2247985.8808398154,
+      "shards": 16,
+      "speedup_needed_for44": 1
+    }
+  },
+  "formula": "(4 max plant+4 max null)/(slowest rate/1.5)/7200+0.5h",
+  "total_shards": 64
+}

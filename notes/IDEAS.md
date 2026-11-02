@@ -1,3 +1,26 @@
+<!-- step939 a30-legal-rules4 -->
+## Daily summary — November 2, 2026 (UTC), step939
+
+We built Finnish decoders for four more card rules using complete legal keys as the only acceptance test.
+All 8 fresh practice texts were recovered exactly, and the eight main controls produced 0 legal keys.
+The source check caught reused books before grading, so we replaced them and preserved the discarded setup work.
+The earned full recovery tests have frozen drafts, and the complete conditional job queue is estimated at 218.0 hours.
+No Eye message was read in this run, and other-lane reports were folded with their original limits.
+
+## Step939 — Finnish legality gates for four short rules
+
+|Date / Tier / ID|Hypothesis and test|Result|Scope|
+|---|---|---|---|
+|2026-11-02 / Tier1 /939-engine|Generalize936 exact legality search to T1/H2/B3/L1;384-key catalogues, physical counter, partitions, three faults, B2/H3 baseline.|PASS:4608finite tuples across two control passes,192sampled expansions; all four stored923A30roundtrips exact.|No language/EQ pruning or keyword shrink; [report](A30_LEGAL_RULES4_20261102.md).|
+|2026-11-02 / Tier1 /939-T1|2fresh map-framed plants+structural/H2wrong-rule nulls;1primary symbols supplied; all outputs sealed before grade.|LEGAL_GATE_READY; plants1,1keys/1,1texts; nulls0,0keys; eight-case forecast14.689945h.|Both923crib shapes covered by no-crib superset; draftready, no full gate/Eye run or owner-gate credit.|
+|2026-11-02 / Tier1 /939-H2|2fresh map-framed plants+structural/B3wrong-rule nulls;2primary symbols supplied; all outputs sealed before grade.|LEGAL_GATE_READY; plants1,1keys/1,1texts; nulls0,0keys; eight-case forecast14.485553h.|Both923crib shapes covered by no-crib superset; draftready, no full gate/Eye run or owner-gate credit.|
+|2026-11-02 / Tier1 /939-B3|2fresh map-framed plants+structural/L1wrong-rule nulls;1primary symbols supplied; all outputs sealed before grade.|LEGAL_GATE_READY; plants1,1keys/1,1texts; nulls0,0keys; eight-case forecast25.117013h.|Both923crib shapes covered by no-crib superset; draftready, no full gate/Eye run or owner-gate credit.|
+|2026-11-02 / Tier1 /939-L1|2fresh map-framed plants+structural/B2wrong-rule nulls;1primary symbols supplied; all outputs sealed before grade.|LEGAL_GATE_READY; plants1,1keys/1,1texts; nulls0,0keys; eight-case forecast12.469633h.|Both923crib shapes covered by no-crib superset; draftready, no full gate/Eye run or owner-gate credit.|
+|2026-11-02 / Tier1 /939-checks|Independent physical recount, paired subset counts, own-child resume, synthetic904/759certificates and failed-gate read barrier.|PASS:14checked key records/14378characters; all ready-rule resume sets match.|No second full-domain absence search; queue217.958h is extrapolation including conditional Eye proxies.|
+|939-U1 / unstarted|Repair/independently validate the B2 A27floating-point prune boundary before its Eye request.|UNSTARTED; new direction required.|Single next agent-only task; do not start here.|
+
+<!-- /step939 a30-legal-rules4 -->
+
 <!-- step936 a30-legal-gate -->
 ## Daily summary — November 2, 2026 (UTC), step936
 
@@ -21260,3 +21283,40 @@ The joint solver recovered neither fresh prose plant when every action map was k
 |1|Reader supply isolates the residual initial-label search wall.|Same two plants with true reader bank/origin also supplied, labels hidden.|UNCLEAR; exact rows and independent audit in task report.|UNKNOWN 240.219s/37186nodes; UNKNOWN 240.288s/40544nodes|
 
 Report: notes/ARC_TIED_ACTIONS_20261102.md. Receipts: results/arc_tied_actions_20261102/. No recovery gate, Eye access or request submission.
+
+
+## Folded lane handoff — step938_IDEAS_ROWS
+
+All ten Marathon60 Eye runs were empty: each parent and all forty certified nulls had zero legal keys and zero v3-admitted texts, with no readable text or caps. All nine newly gated models passed four of four at98% plus proven ciphertext equivalence, and independent recount agreed on all72 gate calls.
+
+|Date|Step|Tier|Model|Result|Evidence|Scope|
+|---|---:|---|---|---|---|---|
+|2026-11-02|938|1|E1|NOTHING; GATE_PASSES4/4; EYE_EMPTY|Gate correct1027,1027,1027,1027 (934)/1027,0/4 readable nulls; Eye0legal/0v3,4nulls each0legal/0v3;0caps|Exact finite A27/affine/reset/framing machine only; report notes/M60_EYE_RUN_20261102.md|
+|2026-11-02|938|1|E5|NOTHING; GATE_PASSES4/4; EYE_EMPTY|Gate correct1027,1027,1027,1027/1027,0/4 readable nulls; Eye0legal/0v3,4nulls each0legal/0v3;0caps|Exact finite A27/affine/reset/framing machine only; report notes/M60_EYE_RUN_20261102.md|
+|2026-11-02|938|1|E3|NOTHING; GATE_PASSES4/4; EYE_EMPTY|Gate correct1027,1027,1027,1027/1027,0/4 readable nulls; Eye0legal/0v3,4nulls each0legal/0v3;0caps|Exact finite A27/affine/reset/framing machine only; report notes/M60_EYE_RUN_20261102.md|
+|2026-11-02|938|1|E4|NOTHING; GATE_PASSES4/4; EYE_EMPTY|Gate correct1018,1018,1018,1018/1027,0/4 readable nulls; Eye0legal/0v3,4nulls each0legal/0v3;0caps|Exact finite A27/affine/reset/framing machine only; report notes/M60_EYE_RUN_20261102.md|
+|2026-11-02|938|1|E2|NOTHING; GATE_PASSES4/4; EYE_EMPTY|Gate correct1027,1027,1027,1027/1027,0/4 readable nulls; Eye0legal/0v3,4nulls each0legal/0v3;0caps|Exact finite A27/affine/reset/framing machine only; report notes/M60_EYE_RUN_20261102.md|
+|2026-11-02|938|1|N3|NOTHING; GATE_PASSES4/4; EYE_EMPTY|Gate correct1018,1027,1027,1027/1027,0/4 readable nulls; Eye0legal/0v3,4nulls each0legal/0v3;0caps|Exact finite A27/affine/reset/framing machine only; report notes/M60_EYE_RUN_20261102.md|
+|2026-11-02|938|1|N7|NOTHING; GATE_PASSES4/4; EYE_EMPTY|Gate correct1018,1018,1018,1018/1027,0/4 readable nulls; Eye0legal/0v3,4nulls each0legal/0v3;0caps|Exact finite A27/affine/reset/framing machine only; report notes/M60_EYE_RUN_20261102.md|
+|2026-11-02|938|1|N2|NOTHING; GATE_PASSES4/4; EYE_EMPTY|Gate correct1018,1018,1018,1018/1027,0/4 readable nulls; Eye0legal/0v3,4nulls each0legal/0v3;0caps|Exact finite A27/affine/reset/framing machine only; report notes/M60_EYE_RUN_20261102.md|
+|2026-11-02|938|1|N6|NOTHING; GATE_PASSES4/4; EYE_EMPTY|Gate correct1018,1018,1018,1018/1027,0/4 readable nulls; Eye0legal/0v3,4nulls each0legal/0v3;0caps|Exact finite A27/affine/reset/framing machine only; report notes/M60_EYE_RUN_20261102.md|
+|2026-11-02|938|1|N1|NOTHING; GATE_PASSES4/4; EYE_EMPTY|Gate correct1018,1018,1018,1018/1027,0/4 readable nulls; Eye0legal/0v3,4nulls each0legal/0v3;0caps|Exact finite A27/affine/reset/framing machine only; report notes/M60_EYE_RUN_20261102.md|
+
+All45 pairwise ciphertext equivalences were refuted by complete-domain synthetic witnesses; no duplicate coverage or cipher SIGNAL claimed. Source books35/36/43/55 and fresh938seed namespaces; all synthetic outputs globally sealed,21nonexact cases have explicit two-key residual certificates, and Stage3 freeze committed before framed933 access.
+
+Conservative numerical charge3.0775/45machine minutes; measured awake checkpoint809.9/10800seconds. Shared ledger/map/AGENTS untouched; lane1 may fold only this pending file.
+
+NEXT: Construct and synthetically validate a bounded-key map-first transducer with multiplicative-affine passage transport, before proposing any further Eye run.
+
+
+## Folded lane handoff — step937_IDEAS_ROWS
+
+Readable public-book text appeared only in synthetic controls; the independent red-team found a legal final-rule-accepted B2 candidate that production incorrectly prunes because two floating-point sums differ by 4.55e-13. All 23 main legal-key sets and the 729-chunk partition agree, but PRUNE_UNSOUND blocks the frozen Eye request even if the still-running gate later passes.
+
+|Tier|Hypothesis / expected observation|Test|Result|Numbers / scope|
+|---|---|---|---|---|
+|1|B2 stable-order engine covers every legal key in reduced slices; independent sets should match.|Independent physical brute enumeration,23 synthetic/graded packets, two symbols supplied.|NOTHING: no legality/partition fault.|6 prose, 4 null, 153790 adversarial, 5 graded legal keys; exact 23/23 set agreement;729 chunks and 10000 samples partition correctly.|
+|1|Monotone language prunes preserve every candidate passing exact frozen A27 v3.|Full-text oracle versus pruned search, plus separately frozen historical floor regression.|UNCLEAR for Eye; PRUNE_UNSOUND engineering counterexample.|1 accepted legal witness lost; oracle/floor -2007.5453470565105 vs native -2007.545347056511; no Eye access/request.|
+|1|Formal gate plus agreeing red-team may authorize the frozen request.|Read-only StageG boundary/close checks.|GATE_STILL_RUNNING; request held by PRUNE_UNSOUND.|6/9 graded, 3 exact plants, 3 rejected nulls; 06_PLANT 196/729; 24.263 machine min.|
+
+Report: [B2_ENGINE_REDTEAM_20261102.md](B2_ENGINE_REDTEAM_20261102.md). Receipts: [results](../results/b2_engine_redteam_20261102/). No cipher SIGNAL, family exclusion or recovery-gate credit.
