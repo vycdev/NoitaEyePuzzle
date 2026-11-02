@@ -1,6 +1,6 @@
 """Rebuild compact delivery from serialized receipts; never reads Eye input."""
 from run905 import D,ROOT,G,read,write,sha,clock,pending,MACHINES
-import json,statistics
+import json,statistics,subprocess
 
 NEXT='Derive and count a text-free constraint coupling the first delayed action to its earlier reader site on fresh synthetic I_ARC/K_N1 plants, without Eye access.'
 def interval(v,d=4):
@@ -82,8 +82,8 @@ def finish():
  if marker not in old:
   summary_text='\n'.join(['## Daily summary — November 2, 2026 (UTC), step905','',
    'We counted how many initial card labelings and reader banks pass a rule that uses no guessed words.',
-   'Shared openings reduced the typical information to about13 and12 bits for I_ARC, and10 and9 bits for K_N1, for the English and Finnish alphabets respectively.',
-   'All384 full-size planted controls passed after two documented construction repairs, and all four deliberately broken cases were caught.',
+   'Shared openings reduced the typical information to about 13 and 12 bits for I_ARC, and 10 and 9 bits for K_N1, for the English and Finnish alphabets respectively.',
+   'All 384 full-size planted controls passed after two documented construction repairs, and all four deliberately broken cases were caught.',
    'The frozen count left many possibilities on the eyes, while the pilot rejected too few matching random messages to permit an exclusion claim.',
    'No readable unknown text appeared, and the next task is to connect the first delayed shuffle to the reader position that selected it.','',marker,
    '## Step905 — Exact text-free reader key filter','',
@@ -95,14 +95,14 @@ def finish():
    '|2026-11-02 / Tier1 /905-eye|One committed frozen count per machine/alphabet, no decoding or ranking.|EYE_REPORT_ONLY; all six prefix-filter counts positive;0 readable unknown text or key scoring.|Necessary relaxation only; no family-weight/Tier2/recovery-gate change. [Eye count](../results/key_filter_20261102/EYE_COUNT.json).|',
    '|905-U1 / unstarted|'+NEXT+'|UNSTARTED.|Single best next agent-only task; no follow-on started here.|',''])
   ledger.write_text(summary_text+'\n'+old)
- mp=ROOT/'data/research-map.json';data=read(mp);node=dict(id='reader-prefix-text-free-key-filter',parent='stateful',title='Text-free early reader membership removes few key bits under Eye framing',kind='test',status='compatible',entryCondition='Committed I_ARC or K_N1/W_N1 independent bank on the83-cycle, +1 frame, delay/window3 and common c1 reset.',rule='Count bijective initial labels, independent banks and cyclic origins satisfying exact early read-site membership and supplied openings; zero only permits scoped exclusion after>=5% pilot null zeros.',observed='Step905:192 exhaustive tiny counts,18 bank histograms,384/384 soundness and4/4 faults. Eye-framed medians I_ARC12.9278/11.7046 bits; K_N1 9.6948/8.7752 bits atA27/A30. Pilot Eye null zeros3/64 and0/64, below5%; frozen Eye filter counts all positive, EYE_REPORT_ONLY.',limits='Exact necessary prefix relaxation, not a full action-key existence count. Free-framing count intervals can be wide. Origin bits removed0. No readable unknown text, scoring, cipher exclusion, family weight change or recovery-gate credit.',next=NEXT,description='Counts shifted initial face-site membership through five I_ARC or four K_N1/W_N1 emissions by exact cyclic-gap statistics and partition-lattice inclusion/exclusion; larger free-framing cases retain certified integer bounds.',evidence=[dict(path='notes/KEY_FILTER_20261102.md',label='Step905 report'),dict(path='results/key_filter_20261102/EYE_COUNT.json',label='Frozen numeric counts')])
+ mp=ROOT/'data/research-map.json';data=json.loads(subprocess.check_output(['git','show','HEAD:data/research-map.json'],cwd=ROOT));node=dict(id='reader-prefix-text-free-key-filter',parent='stateful',title='Text-free early reader membership removes few key bits under Eye framing',kind='test',status='compatible',entryCondition='Committed I_ARC or K_N1/W_N1 independent bank on the83-cycle, +1 frame, delay/window3 and common c1 reset.',rule='Count bijective initial labels, independent banks and cyclic origins satisfying exact early read-site membership and supplied openings; zero only permits scoped exclusion after>=5% pilot null zeros.',observed='Step905:192 exhaustive tiny counts,18 bank histograms,384/384 soundness and4/4 faults. Eye-framed medians I_ARC12.9278/11.7046 bits; K_N1 9.6948/8.7752 bits atA27/A30. Pilot Eye null zeros3/64 and0/64, below5%; frozen Eye filter counts all positive, EYE_REPORT_ONLY.',limits='Exact necessary prefix relaxation, not a full action-key existence count. Free-framing count intervals can be wide. Origin bits removed0. No readable unknown text, scoring, cipher exclusion, family weight change or recovery-gate credit.',next=NEXT,description='Counts shifted initial face-site membership through five I_ARC or four K_N1/W_N1 emissions by exact cyclic-gap statistics and partition-lattice inclusion/exclusion; larger free-framing cases retain certified integer bounds.',evidence=[dict(path='notes/KEY_FILTER_20261102.md',label='Step905 report'),dict(path='results/key_filter_20261102/EYE_COUNT.json',label='Frozen numeric counts')])
  existing=next((n for n in data['nodes']if n['id']==node['id']),None)
  if existing:existing.update(node)
  else:data['nodes'].append(node)
- data['updated']='2026-11-02';write(mp,data)
+ data['updated']='2026-11-02';mp.write_text(json.dumps(data,ensure_ascii=False,indent=2)+'\n')
  manifest=[]
  for p in sorted(G.rglob('*')):
-  if p.is_file():manifest.append(dict(path=str(p.relative_to(ROOT)),bytes=p.stat().st_size,sha256=sha(p)))
- write(D/'GENERATED_MANIFEST.json',dict(files=manifest,total_bytes=sum(x['bytes']for x in manifest),regeneration='REPRODUCE.md and literal run905.py seeds',bulk_ignored=True))
+  if p.is_file() and p!=G/'checkpoint.json':manifest.append(dict(path=str(p.relative_to(ROOT)),bytes=p.stat().st_size,sha256=sha(p)))
+ write(D/'GENERATED_MANIFEST.json',dict(files=manifest,total_bytes=sum(x['bytes']for x in manifest),regeneration='REPRODUCE.md and literal run905.py seeds',bulk_ignored=True,excluded_mutable='generated/checkpoint.json; its successive stage records are committed in CLOCK.jsonl'))
  clock('delivery_files_complete',generated_files=len(manifest),readable_unknown_text=False)
 if __name__=='__main__':finish()

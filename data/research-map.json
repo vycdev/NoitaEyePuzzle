@@ -10276,6 +10276,29 @@
           "label": "Step897 independent recount"
         }
       ]
+    },
+    {
+      "id": "reader-prefix-text-free-key-filter",
+      "parent": "stateful",
+      "title": "Text-free early reader membership removes few key bits under Eye framing",
+      "kind": "test",
+      "status": "compatible",
+      "entryCondition": "Committed I_ARC or K_N1/W_N1 independent bank on the83-cycle, +1 frame, delay/window3 and common c1 reset.",
+      "rule": "Count bijective initial labels, independent banks and cyclic origins satisfying exact early read-site membership and supplied openings; zero only permits scoped exclusion after>=5% pilot null zeros.",
+      "observed": "Step905:192 exhaustive tiny counts,18 bank histograms,384/384 soundness and4/4 faults. Eye-framed medians I_ARC12.9278/11.7046 bits; K_N1 9.6948/8.7752 bits atA27/A30. Pilot Eye null zeros3/64 and0/64, below5%; frozen Eye filter counts all positive, EYE_REPORT_ONLY.",
+      "limits": "Exact necessary prefix relaxation, not a full action-key existence count. Free-framing count intervals can be wide. Origin bits removed0. No readable unknown text, scoring, cipher exclusion, family weight change or recovery-gate credit.",
+      "next": "Derive and count a text-free constraint coupling the first delayed action to its earlier reader site on fresh synthetic I_ARC/K_N1 plants, without Eye access.",
+      "description": "Counts shifted initial face-site membership through five I_ARC or four K_N1/W_N1 emissions by exact cyclic-gap statistics and partition-lattice inclusion/exclusion; larger free-framing cases retain certified integer bounds.",
+      "evidence": [
+        {
+          "path": "notes/KEY_FILTER_20261102.md",
+          "label": "Step905 report"
+        },
+        {
+          "path": "results/key_filter_20261102/EYE_COUNT.json",
+          "label": "Frozen numeric counts"
+        }
+      ]
     }
   ],
   "historicalSolveCompletionGates": [

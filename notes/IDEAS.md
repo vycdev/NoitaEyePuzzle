@@ -1,3 +1,23 @@
+## Daily summary — November 2, 2026 (UTC), step905
+
+We counted how many initial card labelings and reader banks pass a rule that uses no guessed words.
+Shared openings reduced the typical information to about 13 and 12 bits for I_ARC, and 10 and 9 bits for K_N1, for the English and Finnish alphabets respectively.
+All 384 full-size planted controls passed after two documented construction repairs, and all four deliberately broken cases were caught.
+The frozen count left many possibilities on the eyes, while the pilot rejected too few matching random messages to permit an exclusion claim.
+No readable unknown text appeared, and the next task is to connect the first delayed shuffle to the reader position that selected it.
+
+<!-- step905 key-filter -->
+## Step905 — Exact text-free reader key filter
+
+|Date / Tier / ID|Hypothesis and test|Result and numbers|Scope|
+|---|---|---|---|
+|2026-11-02 / Tier1 /905-controls|Early shifted reader membership gives a sound label/bank/origin filter.|192 exhaustive toy counts;18 exact bank histograms;384/384 full-size true keys;4/4 faults caught. Two discarded construction cohorts, fresh final seeds.|No plaintext search; [report](KEY_FILTER_20261102.md), [controls](../results/key_filter_20261102/CONTROLS.json).|
+|2026-11-02 / Tier1 /905-I_ARC|Count five early emissions over unknown independent bank and83! labels.|FILTER_WEAK: Eye-framed A27/A30 medians 12.9278/11.7046 bits; origin0;256 plants per alphabet.|Exact Eye-framed counts; free pilot has certified bounds. [Main](../results/key_filter_20261102/MAIN.json).|
+|2026-11-02 / Tier1 /905-K_N1|Count four early emissions with guard proved inactive.|FILTER_WEAK: Eye-framed A27/A30 medians 9.6948/8.7752 bits; W_N1 report-only same filter; origin0.|Each soundness cell64/64; no action bits or full-key witness.|
+|2026-11-02 / Tier1 /905-null-power|At least5% of64 Eye-framed nulls must have zero survivors.|I_ARC3/64=4.6875%; K_N1/W_N1 0/64. Exclusion unreachable; stage5 report-only.|No retrospective rescue from256 main nulls. [Pilot](../results/key_filter_20261102/PILOT.json).|
+|2026-11-02 / Tier1 /905-eye|One committed frozen count per machine/alphabet, no decoding or ranking.|EYE_REPORT_ONLY; all six prefix-filter counts positive;0 readable unknown text or key scoring.|Necessary relaxation only; no family-weight/Tier2/recovery-gate change. [Eye count](../results/key_filter_20261102/EYE_COUNT.json).|
+|905-U1 / unstarted|Derive and count a text-free constraint coupling the first delayed action to its earlier reader site on fresh synthetic I_ARC/K_N1 plants, without Eye access.|UNSTARTED.|Single best next agent-only task; no follow-on started here.|
+
 ## Daily summary — November 2, 2026 (UTC), step900
 
 We tested sixteen measurements of repeated symbols that stay the same when every symbol is renamed.
