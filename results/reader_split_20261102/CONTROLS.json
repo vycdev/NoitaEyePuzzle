@@ -1,0 +1,54 @@
+{
+  "clean_label": "UNPOWERED",
+  "faults": {
+    "bank_swapped": {
+      "label": "FAILED_CONTROL",
+      "reason": "wrong bank"
+    },
+    "closure_capped": {
+      "label": "FAILED_CONTROL",
+      "reason": "capped closure counter"
+    },
+    "frame_swapped": {
+      "label": "FAILED_CONTROL",
+      "reason": "wrong frame"
+    },
+    "legality_dropped": {
+      "label": "FAILED_CONTROL",
+      "reason": "doubles"
+    },
+    "not_built_zero": {
+      "label": "FAILED_CONTROL",
+      "reason": "NOT_BUILT counted as zero"
+    },
+    "null_wrong_cell": {
+      "label": "FAILED_CONTROL",
+      "reason": "wrong null cell"
+    },
+    "rotation_at_delay0": {
+      "label": "FAILED_CONTROL",
+      "reason": "rotation requested at delay0"
+    },
+    "text_chosen_on_outcome": {
+      "label": "FAILED_CONTROL",
+      "reason": "text chosen on outcome"
+    },
+    "wrong_shift_decoder": {
+      "label": "FAILED_CONTROL",
+      "reason": "23 is not in list"
+    }
+  },
+  "label_branches": {
+    "FAILED_CONTROL": "FAILED_CONTROL",
+    "FRAME_NEEDED": "FRAME_NEEDED",
+    "INCOMPLETE": "INCOMPLETE",
+    "K0_FRAME_KEEPS": "K0_FRAME_KEEPS",
+    "NAMING_SUFFICES": "NAMING_SUFFICES",
+    "NOT_BUILT": "NOT_BUILT",
+    "READER_MIXED": "READER_MIXED",
+    "UNPOWERED": "UNPOWERED"
+  },
+  "passed": true,
+  "real_packets": 320,
+  "seconds": 9.796646124916151
+}
