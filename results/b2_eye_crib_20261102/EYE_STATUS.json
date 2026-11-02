@@ -1,0 +1,98 @@
+{
+  "additional_label": "INCOMPLETE",
+  "alphabets": {
+    "27": {
+      "M": 4096,
+      "OPEN_6": {
+        "admitted": 0,
+        "attempted": 0,
+        "capped": 0,
+        "resolved": 0,
+        "resolved_fraction": 0,
+        "unrun": 4096
+      },
+      "OPEN_SHARED_6": {
+        "admitted": 0,
+        "attempted": 0,
+        "capped": 0,
+        "resolved": 0,
+        "resolved_fraction": 0,
+        "unrun": 4096
+      },
+      "rejection_depths": "NOT_MEASURED: Eye input not opened"
+    },
+    "30": {
+      "M": 4096,
+      "OPEN_6": {
+        "admitted": 0,
+        "attempted": 0,
+        "capped": 0,
+        "resolved": 0,
+        "resolved_fraction": 0,
+        "unrun": 4096
+      },
+      "OPEN_SHARED_6": {
+        "admitted": 0,
+        "attempted": 0,
+        "capped": 0,
+        "resolved": 0,
+        "resolved_fraction": 0,
+        "unrun": 4096
+      },
+      "rejection_depths": "NOT_MEASURED: Eye input not opened"
+    }
+  },
+  "blocker_type": "Rule forbids obtaining missing target-conditioning values from raw Eye before the control gate",
+  "label": "FAILED_CONTROL",
+  "labels": {
+    "B2_UNFIT": [],
+    "BUILD_BLOCKED": [],
+    "EYE_CANDIDATE": [],
+    "EYE_MENU_EMPTY": [],
+    "FAILED_CONTROL": [
+      "literal Eye null matching/admission"
+    ],
+    "INCOMPLETE": [
+      "stage3 all Eye entries unrun",
+      "stage4 Eye zero-entry audit unrun"
+    ]
+  },
+  "raw_eye_file_reads": 0,
+  "raw_eye_hashes": 0,
+  "reason": "Mandatory literal Eye-matched null construction not certified. The available919/904 operation produces nulls conditional on synthetic parent histograms/openings/isomorphs. Substituting them would weaken the requested control. Generating literal target-conditioned nulls from the ordered committed Eye input would violate the instruction to open that input only after controls pass. No authenticated separate target-histogram/fixed-opening conditioning artifact is an input to the frozen run.",
+  "single_authorized_eye_run_consumed": false,
+  "synthetic_control_outcome": {
+    "27": {
+      "caps": 0,
+      "correct_characters": 2054,
+      "exact_plants": 2,
+      "failed_rows": 0,
+      "faults": 2,
+      "faults_passed": 2,
+      "full_reencryptions": 2,
+      "hits": 2,
+      "null_entries": 1024,
+      "null_entries_with_keys": 0,
+      "searches": 1538,
+      "synthetic_controls_pass": 1,
+      "wrong_entries": 510,
+      "wrong_entries_with_keys": 0
+    },
+    "30": {
+      "caps": 0,
+      "correct_characters": 2054,
+      "exact_plants": 2,
+      "failed_rows": 0,
+      "faults": 2,
+      "faults_passed": 2,
+      "full_reencryptions": 2,
+      "hits": 2,
+      "null_entries": 1024,
+      "null_entries_with_keys": 0,
+      "searches": 1538,
+      "synthetic_controls_pass": 1,
+      "wrong_entries": 510,
+      "wrong_entries_with_keys": 0
+    }
+  }
+}
