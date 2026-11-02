@@ -1,0 +1,59 @@
+{
+  "scientific_wrong_values_repaired": [],
+  "entries": [
+    {
+      "stage": "source setup",
+      "issue": "Historical relocated source imports overwrite modules' START globals. The source-setup completion receipt says awake_s=7169.809389 using historical04:31:59, while its UTC is06:31:28.809373 and task start is06:26:06.",
+      "fix": "Freeze the clock's start as an elapsed() default argument. Correct charged time for that checkpoint is322.809373seconds. Preserve the original receipt and its UTC. All later task clocks use the true start.",
+      "values_affected": "Only elapsed bookkeeping, no synthetic value or selection. START.json itself uses the original local binding and is correct."
+    },
+    {
+      "stage": "filename discovery",
+      "issue": "One rg --files results call was broader than the exact-directory rule while locating source759.py and closures870.cpp. The pipe emitted only the matching source759.py path.",
+      "fix": "Return to exact named files/directories. No scratch search, forbidden fixture content/hash,881/882content or raw Eye read occurred.",
+      "values_affected": "None; filename-only discovery is disclosed as a scope slip."
+    },
+    {
+      "stage": "pre-execution build",
+      "issue": "Missing whitespace in several newly written Python conditional expressions.",
+      "fix": "Correct before those scripts executed draws. No resulting numerical outputs existed.",
+      "values_affected": "None."
+    },
+    {
+      "stage": "B import",
+      "issue": "source880 wildcard import expected pathlib in the relocated common module.",
+      "fix": "Export pathlib and rerun; first launch failed before any tiny plant.",
+      "values_affected": "None."
+    },
+    {
+      "stage": "closure verification",
+      "issue": "As documented by879, inherited870 closure traversal stops at8edges. A9-body ring fixture distinguishes it from the complete simple-cycle count.",
+      "fix": "Build task-local nine-edge traversal and independent nine-edge recount; audit every fresh pilot packet before finalizing. Any changed scientific value requires logged replacement draws; A_RECOUNT.json records the result.",
+      "values_affected": "See A_RECOUNT.json; no historical file is edited."
+    },
+    {
+      "stage": "recount serialization",
+      "issue": "The first full independent recount passed every numerical comparison, then its final aggregate assertion compared integer dictionary keys with JSON string keys.",
+      "fix": "Normalize the freshly rebuilt summary through JSON before comparison and rerun. All519selected block recounts and2944row rebuilds passed; full9-cycle audit changed0values.",
+      "values_affected": "None; serialized representation only."
+    },
+    {
+      "stage": "source compatibility replay",
+      "issue": "The initial historical-cell selector classified all F4 rows as FSL and encountered the old F1L width1row first.",
+      "fix": "Select the required width0SB3Lscope and balance4EN/4FIper text. All16intended source draws replay exactly, including source seeds and hashes.",
+      "values_affected": "None in current controls/pilot. The replay assertion caught a historical-cell selection mistake, not a changed source value."
+    },
+    {
+      "stage": "B grading budget bookkeeping",
+      "issue": "The explicit frozen success rule includes the300second cap; the first grader relied on native UNKNOWN status to enforce it.",
+      "fix": "Also read each solver input's actual cap in the grader and recheck every serialized curve row independently against seconds<=300. Complete witnesses all precede the cap; caps remain failures.",
+      "values_affected": "No selected key, character count, success flag or unlock changes. The independent B_RECOUNT.json records agreement."
+    },
+    {
+      "stage": "transient build storage",
+      "issue": "Explicit py_compile syntax checks created an ignored task-root __pycache__ despite -B. Initial standalone clang shell calls did not explicitly export repository-local TMPDIR; their transient placement was not audited.",
+      "fix": "Move the owned syntax cache into generated/cache and use repository-local TMPDIR for subsequent commands and reproduction. Retained bulk and caches are under generated. No other clone or historical file is modified.",
+      "values_affected": "No scientific value. This storage exception is disclosed rather than claiming that every initial compiler transient was proven local."
+    }
+  ]
+}

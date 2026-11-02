@@ -1,0 +1,5085 @@
+{
+  "censored": 64,
+  "complete": true,
+  "loop_estimates": {
+    "16384": {
+      "about_week_or_less": true,
+      "censoring": "capped cost only; total refutation cost is at least this if any cap survives",
+      "sequential_days": 5.68973274074074,
+      "sequential_seconds": 491592.9088,
+      "two_workers_days": 2.84486637037037
+    },
+    "4294967296": {
+      "about_week_or_less": false,
+      "censoring": "capped cost only; total refutation cost is at least this if any cap survives",
+      "sequential_days": 1491529.2995887406,
+      "sequential_seconds": 128868131484.4672,
+      "two_workers_days": 745764.6497943703
+    }
+  },
+  "median_nodes": 3661.5,
+  "median_seconds": 30.00445,
+  "n": 64,
+  "p90_nodes": 6024.6,
+  "p90_seconds": 30.019180000000002,
+  "refuted": 0,
+  "rows": [
+    {
+      "L": 83,
+      "arm": "CONJ",
+      "book": 1400,
+      "branches": 3386,
+      "cap_seconds": 30.0,
+      "companion_hash": "600e87b9a8687b9cf2fb8725ac7003c0c6f26223dbbebd12525b0df9c1cb23a7",
+      "companion_parameter": [
+        [
+          22,
+          9
+        ],
+        [
+          0,
+          13
+        ],
+        [
+          3,
+          17
+        ],
+        [
+          18,
+          16
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          8,
+          14
+        ]
+      ],
+      "complete": false,
+      "conflicts": 2785,
+      "correct": 14,
+      "cuts": 140273,
+      "decision_depth": 52,
+      "deepest": 172,
+      "id": "wrong0_0",
+      "input_pin": {
+        "bytes": 19004,
+        "path": "results/key_schedule_labels_20261102/generated/b_inputs/wrong0_0.json",
+        "sha256": "a10af07d027d410198b2e6944dadae78a6a774f2987d9571f9e339854eba63b0"
+      },
+      "kind": "GIBBS",
+      "language": "en",
+      "nodes": 3387,
+      "output_pin": {
+        "bytes": 668,
+        "path": "results/key_schedule_labels_20261102/generated/b_outputs/wrong0_0.json",
+        "sha256": "b56522586fa742176c43f3fb0e98339e18fa3b4a316df6bcb2bc48ba5159e477"
+      },
+      "pass_case": false,
+      "path_passes": 3952,
+      "plant_id": "wrong0",
+      "prefix_lengths": [
+        20,
+        20,
+        20,
+        24,
+        10,
+        48,
+        10,
+        10,
+        10
+      ],
+      "reencrypt": false,
+      "sampler_seed": 884610000,
+      "seconds": 30.0016,
+      "status": "UNKNOWN",
+      "total": 1027,
+      "true_table_hash": "bf3493d0d43702a5df7a4660dcb0e353044b7d56eb081dde53dca29375cd9606",
+      "truth_sampler": "REF; candidate companions are not planted keys",
+      "within_budget": false,
+      "witnesses": 0,
+      "wrong_parameter": [
+        [
+          0,
+          9
+        ],
+        [
+          22,
+          13
+        ],
+        [
+          3,
+          17
+        ],
+        [
+          18,
+          16
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          8,
+          14
+        ]
+      ],
+      "wrong_table_hash": "066f54fe0ff93e44af2dc20576c134f7ed9f60dd2e6c9c3eff7939af37c39b3e"
+    },
+    {
+      "L": 83,
+      "arm": "CONJ",
+      "book": 1400,
+      "branches": 6646,
+      "cap_seconds": 30.0,
+      "companion_hash": "0e7e5acf7df64be2c583663ee4c2a4e433fa6cdac405689a068da5bc94678dc3",
+      "companion_parameter": [
+        [
+          3,
+          29
+        ],
+        [
+          33,
+          43
+        ],
+        [
+          26,
+          41
+        ],
+        [
+          4,
+          18
+        ],
+        [
+          8,
+          15
+        ],
+        [
+          11,
+          10
+        ]
+      ],
+      "complete": false,
+      "conflicts": 5789,
+      "correct": 1,
+      "cuts": 226330,
+      "decision_depth": 48,
+      "deepest": 176,
+      "id": "wrong0_1",
+      "input_pin": {
+        "bytes": 19003,
+        "path": "results/key_schedule_labels_20261102/generated/b_inputs/wrong0_1.json",
+        "sha256": "8a0a8830ea5cc6a06caa3badcbd27916af4640eda82f921e95804f9bc93a12c9"
+      },
+      "kind": "GIBBS",
+      "language": "en",
+      "nodes": 6647,
+      "output_pin": {
+        "bytes": 691,
+        "path": "results/key_schedule_labels_20261102/generated/b_outputs/wrong0_1.json",
+        "sha256": "31b69d6cedba2bf2ea859a2381b3a21c8e9c8f9c9aa75b1b29e4413021041030"
+      },
+      "pass_case": false,
+      "path_passes": 7518,
+      "plant_id": "wrong0",
+      "prefix_lengths": [
+        63,
+        33,
+        32,
+        6,
+        10,
+        5,
+        9,
+        9,
+        9
+      ],
+      "reencrypt": false,
+      "sampler_seed": 884610001,
+      "seconds": 30.0021,
+      "status": "UNKNOWN",
+      "total": 1027,
+      "true_table_hash": "bf3493d0d43702a5df7a4660dcb0e353044b7d56eb081dde53dca29375cd9606",
+      "truth_sampler": "REF; candidate companions are not planted keys",
+      "within_budget": false,
+      "witnesses": 0,
+      "wrong_parameter": [
+        [
+          33,
+          29
+        ],
+        [
+          3,
+          43
+        ],
+        [
+          26,
+          41
+        ],
+        [
+          4,
+          18
+        ],
+        [
+          8,
+          15
+        ],
+        [
+          11,
+          10
+        ]
+      ],
+      "wrong_table_hash": "50b53dec4dde27af7354da5f07155c1463afe1214783f2ed7b9090515ec9cfbe"
+    },
+    {
+      "L": 83,
+      "arm": "CONJ",
+      "book": 1400,
+      "branches": 3648,
+      "cap_seconds": 30.0,
+      "companion_hash": "e6dff2e6158cef93a52b82509ae770990c0b90a6f4ffeb80328be83c457d70c5",
+      "companion_parameter": [
+        [
+          41,
+          31
+        ],
+        [
+          45,
+          9
+        ],
+        [
+          17,
+          7
+        ],
+        [
+          1,
+          14
+        ],
+        [
+          12,
+          11
+        ],
+        [
+          6,
+          4
+        ]
+      ],
+      "complete": false,
+      "conflicts": 3015,
+      "correct": 4,
+      "cuts": 127374,
+      "decision_depth": 51,
+      "deepest": 164,
+      "id": "wrong0_2",
+      "input_pin": {
+        "bytes": 19003,
+        "path": "results/key_schedule_labels_20261102/generated/b_inputs/wrong0_2.json",
+        "sha256": "a8b9808bacb5de75d8f21b54fdcd2ee57d38465d86edd4b4fdcaede39b0f3896"
+      },
+      "kind": "GIBBS",
+      "language": "en",
+      "nodes": 3649,
+      "output_pin": {
+        "bytes": 640,
+        "path": "results/key_schedule_labels_20261102/generated/b_outputs/wrong0_2.json",
+        "sha256": "a0bf132b36b85f9926021abc6b74680bca36878fee0e62afe37b98d8a48854f5"
+      },
+      "pass_case": false,
+      "path_passes": 4107,
+      "plant_id": "wrong0",
+      "prefix_lengths": [
+        19,
+        19,
+        19,
+        28,
+        8,
+        47,
+        8,
+        8,
+        8
+      ],
+      "reencrypt": false,
+      "sampler_seed": 884610002,
+      "seconds": 30.0268,
+      "status": "UNKNOWN",
+      "total": 1027,
+      "true_table_hash": "bf3493d0d43702a5df7a4660dcb0e353044b7d56eb081dde53dca29375cd9606",
+      "truth_sampler": "REF; candidate companions are not planted keys",
+      "within_budget": false,
+      "witnesses": 0,
+      "wrong_parameter": [
+        [
+          45,
+          31
+        ],
+        [
+          41,
+          9
+        ],
+        [
+          17,
+          7
+        ],
+        [
+          1,
+          14
+        ],
+        [
+          12,
+          11
+        ],
+        [
+          6,
+          4
+        ]
+      ],
+      "wrong_table_hash": "0ede6fdf5a584920410030f50d149f29f907c67853293085144ace63bc4b39ed"
+    },
+    {
+      "L": 83,
+      "arm": "CONJ",
+      "book": 1400,
+      "branches": 3831,
+      "cap_seconds": 30.0,
+      "companion_hash": "f8e8fad62588d1bbe4ce09ae9f6fd192652f207a82c9bf1010593933d50847fc",
+      "companion_parameter": [
+        [
+          22,
+          41
+        ],
+        [
+          43,
+          9
+        ],
+        [
+          33,
+          31
+        ],
+        [
+          8,
+          6
+        ],
+        [
+          10,
+          12
+        ],
+        [
+          18,
+          4
+        ]
+      ],
+      "complete": false,
+      "conflicts": 3483,
+      "correct": 10,
+      "cuts": 264554,
+      "decision_depth": 24,
+      "deepest": 108,
+      "id": "wrong0_3",
+      "input_pin": {
+        "bytes": 19002,
+        "path": "results/key_schedule_labels_20261102/generated/b_inputs/wrong0_3.json",
+        "sha256": "231615aba2958f8067372718e259eeaaeed2ee96cf15f717b1e39ab10436f0f1"
+      },
+      "kind": "GIBBS",
+      "language": "en",
+      "nodes": 3832,
+      "output_pin": {
+        "bytes": 498,
+        "path": "results/key_schedule_labels_20261102/generated/b_outputs/wrong0_3.json",
+        "sha256": "3747b586ce37dc35a06ed74ad06dfc70876289497e52365fd0cb9ecab0e2b433"
+      },
+      "pass_case": false,
+      "path_passes": 4179,
+      "plant_id": "wrong0",
+      "prefix_lengths": [
+        20,
+        20,
+        20,
+        11,
+        8,
+        5,
+        8,
+        8,
+        8
+      ],
+      "reencrypt": false,
+      "sampler_seed": 884610003,
+      "seconds": 30.0012,
+      "status": "UNKNOWN",
+      "total": 1027,
+      "true_table_hash": "bf3493d0d43702a5df7a4660dcb0e353044b7d56eb081dde53dca29375cd9606",
+      "truth_sampler": "REF; candidate companions are not planted keys",
+      "within_budget": false,
+      "witnesses": 0,
+      "wrong_parameter": [
+        [
+          43,
+          41
+        ],
+        [
+          22,
+          9
+        ],
+        [
+          33,
+          31
+        ],
+        [
+          8,
+          6
+        ],
+        [
+          10,
+          12
+        ],
+        [
+          18,
+          4
+        ]
+      ],
+      "wrong_table_hash": "3af227dd3bbd002b9202d9f74d61b39e7294b25f43c92627235919375baa52e9"
+    },
+    {
+      "L": 83,
+      "arm": "CONJ",
+      "book": 1400,
+      "branches": 3427,
+      "cap_seconds": 30.0,
+      "companion_hash": "96a1d486663be67dba17388e9287f7ac4fcc466a6e8b9f3039213c964dda9cac",
+      "companion_parameter": [
+        [
+          7,
+          3
+        ],
+        [
+          31,
+          29
+        ],
+        [
+          26,
+          13
+        ],
+        [
+          4,
+          10
+        ],
+        [
+          15,
+          6
+        ],
+        [
+          5,
+          12
+        ]
+      ],
+      "complete": false,
+      "conflicts": 2874,
+      "correct": 7,
+      "cuts": 95560,
+      "decision_depth": 51,
+      "deepest": 168,
+      "id": "wrong0_4",
+      "input_pin": {
+        "bytes": 19004,
+        "path": "results/key_schedule_labels_20261102/generated/b_inputs/wrong0_4.json",
+        "sha256": "c439bd18462e45be36afcc5d56f4678f1ed025e77060f93435cba8e0066a3fb3"
+      },
+      "kind": "GIBBS",
+      "language": "en",
+      "nodes": 3428,
+      "output_pin": {
+        "bytes": 663,
+        "path": "results/key_schedule_labels_20261102/generated/b_outputs/wrong0_4.json",
+        "sha256": "9e2f550947fccacdf6ca229041354b449529c4d4fff689b0f845a2772980abe4"
+      },
+      "pass_case": false,
+      "path_passes": 3955,
+      "plant_id": "wrong0",
+      "prefix_lengths": [
+        18,
+        18,
+        18,
+        14,
+        10,
+        63,
+        9,
+        9,
+        9
+      ],
+      "reencrypt": false,
+      "sampler_seed": 884610004,
+      "seconds": 30.0006,
+      "status": "UNKNOWN",
+      "total": 1027,
+      "true_table_hash": "bf3493d0d43702a5df7a4660dcb0e353044b7d56eb081dde53dca29375cd9606",
+      "truth_sampler": "REF; candidate companions are not planted keys",
+      "within_budget": false,
+      "witnesses": 0,
+      "wrong_parameter": [
+        [
+          31,
+          3
+        ],
+        [
+          7,
+          29
+        ],
+        [
+          26,
+          13
+        ],
+        [
+          4,
+          10
+        ],
+        [
+          15,
+          6
+        ],
+        [
+          5,
+          12
+        ]
+      ],
+      "wrong_table_hash": "17a54b5fb50fe7ef01b94338746202c9c5086a579ff1ed054d9396bcf1cc4304"
+    },
+    {
+      "L": 83,
+      "arm": "CONJ",
+      "book": 1400,
+      "branches": 4316,
+      "cap_seconds": 30.0,
+      "companion_hash": "3eea6cbd06767ade39aa071ac0d4644af73cd5810c2bcf3748183693ae33c150",
+      "companion_parameter": [
+        [
+          3,
+          0
+        ],
+        [
+          26,
+          17
+        ],
+        [
+          31,
+          33
+        ],
+        [
+          12,
+          1
+        ],
+        [
+          4,
+          10
+        ],
+        [
+          6,
+          2
+        ]
+      ],
+      "complete": false,
+      "conflicts": 3710,
+      "correct": 3,
+      "cuts": 182066,
+      "decision_depth": 38,
+      "deepest": 134,
+      "id": "wrong0_5",
+      "input_pin": {
+        "bytes": 19001,
+        "path": "results/key_schedule_labels_20261102/generated/b_inputs/wrong0_5.json",
+        "sha256": "4d6c1636583406773aaa52ee38dea1515395c295f279c0b06af8d57efa951aa6"
+      },
+      "kind": "GIBBS",
+      "language": "en",
+      "nodes": 4317,
+      "output_pin": {
+        "bytes": 572,
+        "path": "results/key_schedule_labels_20261102/generated/b_outputs/wrong0_5.json",
+        "sha256": "d9cacc07e8056589360a498bcb1173e69b146ce584a962adccc0d893ca2e34ba"
+      },
+      "pass_case": false,
+      "path_passes": 4913,
+      "plant_id": "wrong0",
+      "prefix_lengths": [
+        20,
+        20,
+        20,
+        37,
+        8,
+        5,
+        8,
+        8,
+        8
+      ],
+      "reencrypt": false,
+      "sampler_seed": 884610005,
+      "seconds": 30.0042,
+      "status": "UNKNOWN",
+      "total": 1027,
+      "true_table_hash": "bf3493d0d43702a5df7a4660dcb0e353044b7d56eb081dde53dca29375cd9606",
+      "truth_sampler": "REF; candidate companions are not planted keys",
+      "within_budget": false,
+      "witnesses": 0,
+      "wrong_parameter": [
+        [
+          26,
+          0
+        ],
+        [
+          3,
+          17
+        ],
+        [
+          31,
+          33
+        ],
+        [
+          12,
+          1
+        ],
+        [
+          4,
+          10
+        ],
+        [
+          6,
+          2
+        ]
+      ],
+      "wrong_table_hash": "f20e9010428474c282f6fb59fe8f6a3b37ca09d4974c0baa86833550918a46eb"
+    },
+    {
+      "L": 83,
+      "arm": "CONJ",
+      "book": 1400,
+      "branches": 4350,
+      "cap_seconds": 30.0,
+      "companion_hash": "6823c3bcb5c47f5159cff5025a6958f8c4d48501fb91ee17c8c6eaf9c6e3a6bc",
+      "companion_parameter": [
+        [
+          29,
+          41
+        ],
+        [
+          9,
+          13
+        ],
+        [
+          3,
+          17
+        ],
+        [
+          11,
+          2
+        ],
+        [
+          5,
+          10
+        ],
+        [
+          6,
+          8
+        ]
+      ],
+      "complete": false,
+      "conflicts": 3802,
+      "correct": 3,
+      "cuts": 173200,
+      "decision_depth": 39,
+      "deepest": 137,
+      "id": "wrong0_6",
+      "input_pin": {
+        "bytes": 19003,
+        "path": "results/key_schedule_labels_20261102/generated/b_inputs/wrong0_6.json",
+        "sha256": "cd36b6c86104c246b4aba5b8916d924676d998edd60bb9c251dccc312afb96ae"
+      },
+      "kind": "GIBBS",
+      "language": "en",
+      "nodes": 4351,
+      "output_pin": {
+        "bytes": 569,
+        "path": "results/key_schedule_labels_20261102/generated/b_outputs/wrong0_6.json",
+        "sha256": "cb4d8eaa00d40b2661b739929de11958c0df8bdc9d98ee1bfdab287fb88ec282"
+      },
+      "pass_case": false,
+      "path_passes": 4897,
+      "plant_id": "wrong0",
+      "prefix_lengths": [
+        21,
+        21,
+        21,
+        37,
+        8,
+        5,
+        8,
+        8,
+        8
+      ],
+      "reencrypt": false,
+      "sampler_seed": 884610006,
+      "seconds": 30.0003,
+      "status": "UNKNOWN",
+      "total": 1027,
+      "true_table_hash": "bf3493d0d43702a5df7a4660dcb0e353044b7d56eb081dde53dca29375cd9606",
+      "truth_sampler": "REF; candidate companions are not planted keys",
+      "within_budget": false,
+      "witnesses": 0,
+      "wrong_parameter": [
+        [
+          9,
+          41
+        ],
+        [
+          29,
+          13
+        ],
+        [
+          3,
+          17
+        ],
+        [
+          11,
+          2
+        ],
+        [
+          5,
+          10
+        ],
+        [
+          6,
+          8
+        ]
+      ],
+      "wrong_table_hash": "e9de410a395cacf05aed6e5962a389c7fb915d65892c2c8fa47c552e2e72a2ab"
+    },
+    {
+      "L": 83,
+      "arm": "CONJ",
+      "book": 1400,
+      "branches": 2703,
+      "cap_seconds": 30.0,
+      "companion_hash": "80002bee8936533baffcdc9de18db5920dbeb87bb540ec58975251a32f525087",
+      "companion_parameter": [
+        [
+          45,
+          26
+        ],
+        [
+          9,
+          0
+        ],
+        [
+          17,
+          3
+        ],
+        [
+          4,
+          14
+        ],
+        [
+          10,
+          6
+        ],
+        [
+          2,
+          15
+        ]
+      ],
+      "complete": false,
+      "conflicts": 2129,
+      "correct": 20,
+      "cuts": 75414,
+      "decision_depth": 57,
+      "deepest": 188,
+      "id": "wrong0_7",
+      "input_pin": {
+        "bytes": 19003,
+        "path": "results/key_schedule_labels_20261102/generated/b_inputs/wrong0_7.json",
+        "sha256": "7374a9ec441bcfa032f2646b4b473556fa9196ce35cd3e7b0624c43af7e3f08e"
+      },
+      "kind": "GIBBS",
+      "language": "en",
+      "nodes": 2704,
+      "output_pin": {
+        "bytes": 702,
+        "path": "results/key_schedule_labels_20261102/generated/b_outputs/wrong0_7.json",
+        "sha256": "f38838e22d97985a0cb708b39c8f699552216e64e58a0c3bbd24f905b9db4ce6"
+      },
+      "pass_case": false,
+      "path_passes": 3299,
+      "plant_id": "wrong0",
+      "prefix_lengths": [
+        19,
+        19,
+        19,
+        14,
+        10,
+        77,
+        10,
+        10,
+        10
+      ],
+      "reencrypt": false,
+      "sampler_seed": 884610007,
+      "seconds": 30.0063,
+      "status": "UNKNOWN",
+      "total": 1027,
+      "true_table_hash": "bf3493d0d43702a5df7a4660dcb0e353044b7d56eb081dde53dca29375cd9606",
+      "truth_sampler": "REF; candidate companions are not planted keys",
+      "within_budget": false,
+      "witnesses": 0,
+      "wrong_parameter": [
+        [
+          9,
+          26
+        ],
+        [
+          45,
+          0
+        ],
+        [
+          17,
+          3
+        ],
+        [
+          4,
+          14
+        ],
+        [
+          10,
+          6
+        ],
+        [
+          2,
+          15
+        ]
+      ],
+      "wrong_table_hash": "c8c2b505ad530f41d05c8a42e5a69da75a468a4c877785a78f460b6d81734a9d"
+    },
+    {
+      "L": 83,
+      "arm": "SEED",
+      "book": 1400,
+      "branches": 3651,
+      "cap_seconds": 30.0,
+      "companion_hash": "94c5261f6ad88715dd73e6349e9196d0295d3db8c1d3e85eb902b11ce5774e9e",
+      "companion_parameter": 252694899,
+      "complete": false,
+      "conflicts": 2991,
+      "correct": 3,
+      "cuts": 109964,
+      "decision_depth": 53,
+      "deepest": 178,
+      "id": "wrong0_8",
+      "input_pin": {
+        "bytes": 19001,
+        "path": "results/key_schedule_labels_20261102/generated/b_inputs/wrong0_8.json",
+        "sha256": "3bc89aab245f3b9246ddb47e803ee3e5ea417cad7ad2e4bdc6dba81ffd2b0721"
+      },
+      "kind": "GIBBS",
+      "language": "en",
+      "nodes": 3652,
+      "output_pin": {
+        "bytes": 694,
+        "path": "results/key_schedule_labels_20261102/generated/b_outputs/wrong0_8.json",
+        "sha256": "322adb99a39ad5b7b258559f1dbb1c32eeed97fec256c79d26210f1c4ea9bd31"
+      },
+      "pass_case": false,
+      "path_passes": 4330,
+      "plant_id": "wrong0",
+      "prefix_lengths": [
+        20,
+        20,
+        20,
+        81,
+        8,
+        5,
+        8,
+        8,
+        8
+      ],
+      "reencrypt": false,
+      "sampler_seed": 884610008,
+      "seconds": 30.0193,
+      "status": "UNKNOWN",
+      "total": 1027,
+      "true_table_hash": "bf3493d0d43702a5df7a4660dcb0e353044b7d56eb081dde53dca29375cd9606",
+      "truth_sampler": "REF; candidate companions are not planted keys",
+      "within_budget": false,
+      "witnesses": 0,
+      "wrong_parameter": 252694898,
+      "wrong_table_hash": "37719d900e097b6c9800be531ab3a92fc7f20b60e81cc36d7374d2d04e56cb8c"
+    },
+    {
+      "L": 83,
+      "arm": "SEED",
+      "book": 1400,
+      "branches": 4000,
+      "cap_seconds": 30.0,
+      "companion_hash": "834ed554e0a7441fd4391603c8f304e11f46ce45cbd881392f89104339206840",
+      "companion_parameter": 3511054212,
+      "complete": false,
+      "conflicts": 3395,
+      "correct": 5,
+      "cuts": 129149,
+      "decision_depth": 42,
+      "deepest": 141,
+      "id": "wrong0_9",
+      "input_pin": {
+        "bytes": 19003,
+        "path": "results/key_schedule_labels_20261102/generated/b_inputs/wrong0_9.json",
+        "sha256": "89f17e25e5bc63247bb4a3478472a3373eddfa8dcb047ee949d6b97cec35a933"
+      },
+      "kind": "GIBBS",
+      "language": "en",
+      "nodes": 4001,
+      "output_pin": {
+        "bytes": 583,
+        "path": "results/key_schedule_labels_20261102/generated/b_outputs/wrong0_9.json",
+        "sha256": "e3a4dd8e6451e30a3c73ddcc48a2c6e1a5b17902b2852192789d01221cf4dcb1"
+      },
+      "pass_case": false,
+      "path_passes": 4622,
+      "plant_id": "wrong0",
+      "prefix_lengths": [
+        20,
+        20,
+        20,
+        28,
+        8,
+        21,
+        8,
+        8,
+        8
+      ],
+      "reencrypt": false,
+      "sampler_seed": 884610009,
+      "seconds": 30.0189,
+      "status": "UNKNOWN",
+      "total": 1027,
+      "true_table_hash": "bf3493d0d43702a5df7a4660dcb0e353044b7d56eb081dde53dca29375cd9606",
+      "truth_sampler": "REF; candidate companions are not planted keys",
+      "within_budget": false,
+      "witnesses": 0,
+      "wrong_parameter": 3511054213,
+      "wrong_table_hash": "23d4eea665067003d06b73d93c7b7684df739acccdfbcdae1d93b56ca6b35f8a"
+    },
+    {
+      "L": 83,
+      "arm": "SEED",
+      "book": 1400,
+      "branches": 5569,
+      "cap_seconds": 30.0,
+      "companion_hash": "30fa047c55dcccac5a28d041b9d85802c0588b8e5b0a109af1f5b558f2485e87",
+      "companion_parameter": 3078091328,
+      "complete": false,
+      "conflicts": 4704,
+      "correct": 6,
+      "cuts": 191999,
+      "decision_depth": 48,
+      "deepest": 149,
+      "id": "wrong0_10",
+      "input_pin": {
+        "bytes": 19005,
+        "path": "results/key_schedule_labels_20261102/generated/b_inputs/wrong0_10.json",
+        "sha256": "8b056c9635710ab996c9d271bb53ab2669d58e1744a562adf6498baa5c35df95"
+      },
+      "kind": "GIBBS",
+      "language": "en",
+      "nodes": 5570,
+      "output_pin": {
+        "bytes": 614,
+        "path": "results/key_schedule_labels_20261102/generated/b_outputs/wrong0_10.json",
+        "sha256": "0e066808e38a40032ba54f3ef0b042c7fd4453aee1f0a652af5fb377a42bcfa9"
+      },
+      "pass_case": false,
+      "path_passes": 6398,
+      "plant_id": "wrong0",
+      "prefix_lengths": [
+        20,
+        20,
+        20,
+        52,
+        8,
+        5,
+        8,
+        8,
+        8
+      ],
+      "reencrypt": false,
+      "sampler_seed": 884610010,
+      "seconds": 30.0003,
+      "status": "UNKNOWN",
+      "total": 1027,
+      "true_table_hash": "bf3493d0d43702a5df7a4660dcb0e353044b7d56eb081dde53dca29375cd9606",
+      "truth_sampler": "REF; candidate companions are not planted keys",
+      "within_budget": false,
+      "witnesses": 0,
+      "wrong_parameter": 3078091329,
+      "wrong_table_hash": "6222a0bda1ff994113b005a30eaab7b6853f654a629ca74680a9d7b851b7abb6"
+    },
+    {
+      "L": 83,
+      "arm": "SEED",
+      "book": 1400,
+      "branches": 3386,
+      "cap_seconds": 30.0,
+      "companion_hash": "2175c53e57d7f594fb8de0bb0b376d5b3d1983a3f353c924fc5fcbfa566a7544",
+      "companion_parameter": 27224995,
+      "complete": false,
+      "conflicts": 2796,
+      "correct": 2,
+      "cuts": 90651,
+      "decision_depth": 51,
+      "deepest": 172,
+      "id": "wrong0_11",
+      "input_pin": {
+        "bytes": 18999,
+        "path": "results/key_schedule_labels_20261102/generated/b_inputs/wrong0_11.json",
+        "sha256": "d44507131a2509683e23b19a38e77792cd8f76462640a14d72949f65b0b0fff4"
+      },
+      "kind": "GIBBS",
+      "language": "en",
+      "nodes": 3387,
+      "output_pin": {
+        "bytes": 672,
+        "path": "results/key_schedule_labels_20261102/generated/b_outputs/wrong0_11.json",
+        "sha256": "c68ce1f30bd53fbc3a9e3d05a65c50214c7fd1e469bf60999591061de6178a60"
+      },
+      "pass_case": false,
+      "path_passes": 3255,
+      "plant_id": "wrong0",
+      "prefix_lengths": [
+        20,
+        20,
+        20,
+        28,
+        8,
+        52,
+        8,
+        8,
+        8
+      ],
+      "reencrypt": false,
+      "sampler_seed": 884610011,
+      "seconds": 30.0236,
+      "status": "UNKNOWN",
+      "total": 1027,
+      "true_table_hash": "bf3493d0d43702a5df7a4660dcb0e353044b7d56eb081dde53dca29375cd9606",
+      "truth_sampler": "REF; candidate companions are not planted keys",
+      "within_budget": false,
+      "witnesses": 0,
+      "wrong_parameter": 27224994,
+      "wrong_table_hash": "b1094573394fd6bd600321fe1bacf1961112111b23ec58b184b7f539481153a9"
+    },
+    {
+      "L": 83,
+      "arm": "SEED",
+      "book": 1400,
+      "branches": 5135,
+      "cap_seconds": 30.0,
+      "companion_hash": "108f2276b443dc0c5159cfd2615fe137cbebb5536bc1d88833f7c1fc12f22cd2",
+      "companion_parameter": 3098777832,
+      "complete": false,
+      "conflicts": 4471,
+      "correct": 3,
+      "cuts": 146014,
+      "decision_depth": 52,
+      "deepest": 168,
+      "id": "wrong0_12",
+      "input_pin": {
+        "bytes": 19004,
+        "path": "results/key_schedule_labels_20261102/generated/b_inputs/wrong0_12.json",
+        "sha256": "91a4a27f9b3bf616e047a04d7e57eabeae002f53ad7ee897dea5e47bff1c58d5"
+      },
+      "kind": "GIBBS",
+      "language": "en",
+      "nodes": 5136,
+      "output_pin": {
+        "bytes": 654,
+        "path": "results/key_schedule_labels_20261102/generated/b_outputs/wrong0_12.json",
+        "sha256": "27a4337ac2f58ad23642ec0c1ab10d6475289f66d8a5f25bf592b670e7d58f32"
+      },
+      "pass_case": false,
+      "path_passes": 5800,
+      "plant_id": "wrong0",
+      "prefix_lengths": [
+        20,
+        20,
+        20,
+        63,
+        10,
+        5,
+        10,
+        10,
+        10
+      ],
+      "reencrypt": false,
+      "sampler_seed": 884610012,
+      "seconds": 30.0026,
+      "status": "UNKNOWN",
+      "total": 1027,
+      "true_table_hash": "bf3493d0d43702a5df7a4660dcb0e353044b7d56eb081dde53dca29375cd9606",
+      "truth_sampler": "REF; candidate companions are not planted keys",
+      "within_budget": false,
+      "witnesses": 0,
+      "wrong_parameter": 3098777833,
+      "wrong_table_hash": "92e1258fbec8ab94fa6c38bbc3ceefa963239421d564697a52c990202ea10f20"
+    },
+    {
+      "L": 83,
+      "arm": "SEED",
+      "book": 1400,
+      "branches": 3678,
+      "cap_seconds": 30.0,
+      "companion_hash": "e4a98de83efee8f1dbf3dab8a6b0849b6690e7fde60c20f2493e7ffce20eaf88",
+      "companion_parameter": 751862937,
+      "complete": false,
+      "conflicts": 3078,
+      "correct": 17,
+      "cuts": 168671,
+      "decision_depth": 51,
+      "deepest": 165,
+      "id": "wrong0_13",
+      "input_pin": {
+        "bytes": 18995,
+        "path": "results/key_schedule_labels_20261102/generated/b_inputs/wrong0_13.json",
+        "sha256": "33f0398f2a37c9cf61c5c4ab143e7c0088591b94435c7b0bbf68f8b9a3e7b7a8"
+      },
+      "kind": "GIBBS",
+      "language": "en",
+      "nodes": 3679,
+      "output_pin": {
+        "bytes": 663,
+        "path": "results/key_schedule_labels_20261102/generated/b_outputs/wrong0_13.json",
+        "sha256": "3d0430383409377ae22c504113b497e7bfa004b79e2acd923c9b46fa04a81296"
+      },
+      "pass_case": false,
+      "path_passes": 4189,
+      "plant_id": "wrong0",
+      "prefix_lengths": [
+        19,
+        19,
+        19,
+        14,
+        10,
+        57,
+        9,
+        9,
+        9
+      ],
+      "reencrypt": false,
+      "sampler_seed": 884610013,
+      "seconds": 30.002,
+      "status": "UNKNOWN",
+      "total": 1027,
+      "true_table_hash": "bf3493d0d43702a5df7a4660dcb0e353044b7d56eb081dde53dca29375cd9606",
+      "truth_sampler": "REF; candidate companions are not planted keys",
+      "within_budget": false,
+      "witnesses": 0,
+      "wrong_parameter": 751862936,
+      "wrong_table_hash": "8baa728e2ab2395c61253d3d2c05b9469330db60d7bf051924d4519acbd2fdaa"
+    },
+    {
+      "L": 83,
+      "arm": "SEED",
+      "book": 1400,
+      "branches": 3518,
+      "cap_seconds": 30.0,
+      "companion_hash": "f5d3e9f671a3d1900f7fbd6a757554b82ebb04b038e1f05772b500a2b15cb70c",
+      "companion_parameter": 2901178360,
+      "complete": false,
+      "conflicts": 2952,
+      "correct": 5,
+      "cuts": 124849,
+      "decision_depth": 50,
+      "deepest": 166,
+      "id": "wrong0_14",
+      "input_pin": {
+        "bytes": 19004,
+        "path": "results/key_schedule_labels_20261102/generated/b_inputs/wrong0_14.json",
+        "sha256": "126230de2fa30e7f84feb8cfbb6b9c8ce5916913321b5f5f3602776e81a22873"
+      },
+      "kind": "GIBBS",
+      "language": "en",
+      "nodes": 3519,
+      "output_pin": {
+        "bytes": 676,
+        "path": "results/key_schedule_labels_20261102/generated/b_outputs/wrong0_14.json",
+        "sha256": "d7e1d9a8b712fcf5630f177e67940d04c74b056a78b12588c3b70a8e0f6d6ba3"
+      },
+      "pass_case": false,
+      "path_passes": 3275,
+      "plant_id": "wrong0",
+      "prefix_lengths": [
+        19,
+        19,
+        19,
+        20,
+        8,
+        57,
+        8,
+        8,
+        8
+      ],
+      "reencrypt": false,
+      "sampler_seed": 884610014,
+      "seconds": 30.0028,
+      "status": "UNKNOWN",
+      "total": 1027,
+      "true_table_hash": "bf3493d0d43702a5df7a4660dcb0e353044b7d56eb081dde53dca29375cd9606",
+      "truth_sampler": "REF; candidate companions are not planted keys",
+      "within_budget": false,
+      "witnesses": 0,
+      "wrong_parameter": 2901178361,
+      "wrong_table_hash": "9742f3892b9d51154153d3917e7c31eca9d0f047b15432cc9c0c8c052e8dd5cd"
+    },
+    {
+      "L": 83,
+      "arm": "SEED",
+      "book": 1400,
+      "branches": 3938,
+      "cap_seconds": 30.0,
+      "companion_hash": "b3b5804e9909c8de474d56727050f9650e2c13071dcdadbb110a9c1446c5ae9e",
+      "companion_parameter": 3139499254,
+      "complete": false,
+      "conflicts": 3116,
+      "correct": 3,
+      "cuts": 141163,
+      "decision_depth": 49,
+      "deepest": 152,
+      "id": "wrong0_15",
+      "input_pin": {
+        "bytes": 19008,
+        "path": "results/key_schedule_labels_20261102/generated/b_inputs/wrong0_15.json",
+        "sha256": "0cd9d723b2b49a796687296c74560883a6182a372f46e943dfb43985c09bcee8"
+      },
+      "kind": "GIBBS",
+      "language": "en",
+      "nodes": 3939,
+      "output_pin": {
+        "bytes": 632,
+        "path": "results/key_schedule_labels_20261102/generated/b_outputs/wrong0_15.json",
+        "sha256": "50bb977f75ecb55908d70d960364d7bb1d2cbd1e0cb7a22402c0dea9e60342f1"
+      },
+      "pass_case": false,
+      "path_passes": 4568,
+      "plant_id": "wrong0",
+      "prefix_lengths": [
+        20,
+        20,
+        20,
+        55,
+        8,
+        5,
+        8,
+        8,
+        8
+      ],
+      "reencrypt": false,
+      "sampler_seed": 884610015,
+      "seconds": 30.0326,
+      "status": "UNKNOWN",
+      "total": 1027,
+      "true_table_hash": "bf3493d0d43702a5df7a4660dcb0e353044b7d56eb081dde53dca29375cd9606",
+      "truth_sampler": "REF; candidate companions are not planted keys",
+      "within_budget": false,
+      "witnesses": 0,
+      "wrong_parameter": 3139499255,
+      "wrong_table_hash": "dad6c84819ec6f322de7cb8fe789794b42fb522ec247c95a4ccb8918ec819a00"
+    },
+    {
+      "L": 83,
+      "arm": "CONJ",
+      "book": 11940,
+      "branches": 4266,
+      "cap_seconds": 30.0,
+      "companion_hash": "9f890ab0832273451f1fb88d9b7e1b5df7e7ed68808792cef5cae67ce214ffd1",
+      "companion_parameter": [
+        [
+          35,
+          12
+        ],
+        [
+          33,
+          37
+        ],
+        [
+          30,
+          22
+        ],
+        [
+          5,
+          10
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          13,
+          14
+        ]
+      ],
+      "complete": false,
+      "conflicts": 3656,
+      "correct": 14,
+      "cuts": 118025,
+      "decision_depth": 51,
+      "deepest": 138,
+      "id": "wrong1_0",
+      "input_pin": {
+        "bytes": 18992,
+        "path": "results/key_schedule_labels_20261102/generated/b_inputs/wrong1_0.json",
+        "sha256": "66c0cd1378e5eb5703cf4434100b016cc7f7b0a1df421949e388159fc9ef6e3d"
+      },
+      "kind": "GIBBS",
+      "language": "fi",
+      "nodes": 4267,
+      "output_pin": {
+        "bytes": 581,
+        "path": "results/key_schedule_labels_20261102/generated/b_outputs/wrong1_0.json",
+        "sha256": "acfce86a1f4927cfd34331ac4627a6061997455ee69393bfadd35db5b2e19d77"
+      },
+      "pass_case": false,
+      "path_passes": 4795,
+      "plant_id": "wrong1",
+      "prefix_lengths": [
+        7,
+        7,
+        7,
+        13,
+        9,
+        68,
+        9,
+        9,
+        9
+      ],
+      "reencrypt": false,
+      "sampler_seed": 884610100,
+      "seconds": 30.0121,
+      "status": "UNKNOWN",
+      "total": 1027,
+      "true_table_hash": "af3b10981b9363db3cf02bbfc1ba6c4ebed92d32226cce199724c4b8be1aea90",
+      "truth_sampler": "REF; candidate companions are not planted keys",
+      "within_budget": false,
+      "witnesses": 0,
+      "wrong_parameter": [
+        [
+          33,
+          12
+        ],
+        [
+          35,
+          37
+        ],
+        [
+          30,
+          22
+        ],
+        [
+          5,
+          10
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          13,
+          14
+        ]
+      ],
+      "wrong_table_hash": "16e92f17ca82c15c98b0e20d053005d2623fef8e93c19a7fd01930cfbeeb7c07"
+    },
+    {
+      "L": 83,
+      "arm": "CONJ",
+      "book": 11940,
+      "branches": 3624,
+      "cap_seconds": 30.0,
+      "companion_hash": "2bf9e11e589b4b46e87b2b3f2006e465ae6a06f0268959899312ae5cefa595a0",
+      "companion_parameter": [
+        [
+          43,
+          40
+        ],
+        [
+          28,
+          12
+        ],
+        [
+          37,
+          20
+        ],
+        [
+          17,
+          5
+        ],
+        [
+          8,
+          10
+        ],
+        [
+          11,
+          15
+        ]
+      ],
+      "complete": false,
+      "conflicts": 3128,
+      "correct": 14,
+      "cuts": 118360,
+      "decision_depth": 48,
+      "deepest": 138,
+      "id": "wrong1_1",
+      "input_pin": {
+        "bytes": 18993,
+        "path": "results/key_schedule_labels_20261102/generated/b_inputs/wrong1_1.json",
+        "sha256": "176295de3daf52e5d5656d5250bce8c7500389e04ab80a4857a10f52e0267bb1"
+      },
+      "kind": "GIBBS",
+      "language": "fi",
+      "nodes": 3625,
+      "output_pin": {
+        "bytes": 586,
+        "path": "results/key_schedule_labels_20261102/generated/b_outputs/wrong1_1.json",
+        "sha256": "798fbd3e14b1c902c2eca4578c4fbba2afd658b7e61c1a954267e8378c2d0df7"
+      },
+      "pass_case": false,
+      "path_passes": 4114,
+      "plant_id": "wrong1",
+      "prefix_lengths": [
+        11,
+        11,
+        11,
+        13,
+        9,
+        56,
+        9,
+        9,
+        9
+      ],
+      "reencrypt": false,
+      "sampler_seed": 884610101,
+      "seconds": 30.0023,
+      "status": "UNKNOWN",
+      "total": 1027,
+      "true_table_hash": "af3b10981b9363db3cf02bbfc1ba6c4ebed92d32226cce199724c4b8be1aea90",
+      "truth_sampler": "REF; candidate companions are not planted keys",
+      "within_budget": false,
+      "witnesses": 0,
+      "wrong_parameter": [
+        [
+          28,
+          40
+        ],
+        [
+          43,
+          12
+        ],
+        [
+          37,
+          20
+        ],
+        [
+          17,
+          5
+        ],
+        [
+          8,
+          10
+        ],
+        [
+          11,
+          15
+        ]
+      ],
+      "wrong_table_hash": "199caaa49fb855c17e497a1cd25d8ef873145c78a7616510e5f4fcdae4852308"
+    },
+    {
+      "L": 83,
+      "arm": "CONJ",
+      "book": 11940,
+      "branches": 6587,
+      "cap_seconds": 30.0,
+      "companion_hash": "f8501ca6303c12f334af8e50daddaf1879a9944b40e5d1351e130a796bd288b4",
+      "companion_parameter": [
+        [
+          43,
+          33
+        ],
+        [
+          16,
+          35
+        ],
+        [
+          20,
+          22
+        ],
+        [
+          10,
+          5
+        ],
+        [
+          8,
+          4
+        ],
+        [
+          0,
+          17
+        ]
+      ],
+      "complete": false,
+      "conflicts": 5521,
+      "correct": 16,
+      "cuts": 172151,
+      "decision_depth": 48,
+      "deepest": 131,
+      "id": "wrong1_2",
+      "input_pin": {
+        "bytes": 18990,
+        "path": "results/key_schedule_labels_20261102/generated/b_inputs/wrong1_2.json",
+        "sha256": "f10d6176a89a0067698093ba4da8e339fa99af2d2b898a77c2313340ebb261a4"
+      },
+      "kind": "GIBBS",
+      "language": "fi",
+      "nodes": 6588,
+      "output_pin": {
+        "bytes": 562,
+        "path": "results/key_schedule_labels_20261102/generated/b_outputs/wrong1_2.json",
+        "sha256": "582652496f08f17042fbae1ae68a4f7c5f5b68f5ef6a13441fcebf11e1c29cef"
+      },
+      "pass_case": false,
+      "path_passes": 7502,
+      "plant_id": "wrong1",
+      "prefix_lengths": [
+        32,
+        63,
+        24,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "reencrypt": false,
+      "sampler_seed": 884610102,
+      "seconds": 30.0128,
+      "status": "UNKNOWN",
+      "total": 1027,
+      "true_table_hash": "af3b10981b9363db3cf02bbfc1ba6c4ebed92d32226cce199724c4b8be1aea90",
+      "truth_sampler": "REF; candidate companions are not planted keys",
+      "within_budget": false,
+      "witnesses": 0,
+      "wrong_parameter": [
+        [
+          16,
+          33
+        ],
+        [
+          43,
+          35
+        ],
+        [
+          20,
+          22
+        ],
+        [
+          10,
+          5
+        ],
+        [
+          8,
+          4
+        ],
+        [
+          0,
+          17
+        ]
+      ],
+      "wrong_table_hash": "e85439563cb6ca4901c583ada513876d878fad804553b24d9accbd85f8ace9c0"
+    },
+    {
+      "L": 83,
+      "arm": "CONJ",
+      "book": 11940,
+      "branches": 4859,
+      "cap_seconds": 30.0,
+      "companion_hash": "c1bf7a3a1460be682ca80fde6e10646591f3325ede4aa94b66fc00780ba0ae29",
+      "companion_parameter": [
+        [
+          22,
+          20
+        ],
+        [
+          33,
+          16
+        ],
+        [
+          37,
+          3
+        ],
+        [
+          14,
+          10
+        ],
+        [
+          15,
+          2
+        ],
+        [
+          13,
+          5
+        ]
+      ],
+      "complete": false,
+      "conflicts": 3777,
+      "correct": 11,
+      "cuts": 124811,
+      "decision_depth": 59,
+      "deepest": 174,
+      "id": "wrong1_3",
+      "input_pin": {
+        "bytes": 18992,
+        "path": "results/key_schedule_labels_20261102/generated/b_inputs/wrong1_3.json",
+        "sha256": "89ca353062d4d2b6aed882fd5a25ea027ab807b2e1c0945a5f25515fd31ff32f"
+      },
+      "kind": "GIBBS",
+      "language": "fi",
+      "nodes": 4860,
+      "output_pin": {
+        "bytes": 671,
+        "path": "results/key_schedule_labels_20261102/generated/b_outputs/wrong1_3.json",
+        "sha256": "f4cc854c6d3997201459fb2aa6a2265dae7c532438dd5622da319c291870b970"
+      },
+      "pass_case": false,
+      "path_passes": 5523,
+      "plant_id": "wrong1",
+      "prefix_lengths": [
+        71,
+        33,
+        33,
+        6,
+        6,
+        7,
+        6,
+        6,
+        6
+      ],
+      "reencrypt": false,
+      "sampler_seed": 884610103,
+      "seconds": 30.0058,
+      "status": "UNKNOWN",
+      "total": 1027,
+      "true_table_hash": "af3b10981b9363db3cf02bbfc1ba6c4ebed92d32226cce199724c4b8be1aea90",
+      "truth_sampler": "REF; candidate companions are not planted keys",
+      "within_budget": false,
+      "witnesses": 0,
+      "wrong_parameter": [
+        [
+          33,
+          20
+        ],
+        [
+          22,
+          16
+        ],
+        [
+          37,
+          3
+        ],
+        [
+          14,
+          10
+        ],
+        [
+          15,
+          2
+        ],
+        [
+          13,
+          5
+        ]
+      ],
+      "wrong_table_hash": "94f1d26f621aac1468aebe3adb9e939a73f44acf63624658ecb975cb573c6558"
+    },
+    {
+      "L": 83,
+      "arm": "CONJ",
+      "book": 11940,
+      "branches": 5451,
+      "cap_seconds": 30.0,
+      "companion_hash": "d6bc08e9122a3a3d25ebbf823a189537604f45d317f9a4c5bf3f89de4a0b44bf",
+      "companion_parameter": [
+        [
+          28,
+          30
+        ],
+        [
+          9,
+          12
+        ],
+        [
+          20,
+          7
+        ],
+        [
+          13,
+          1
+        ],
+        [
+          6,
+          0
+        ],
+        [
+          17,
+          4
+        ]
+      ],
+      "complete": false,
+      "conflicts": 4355,
+      "correct": 17,
+      "cuts": 151255,
+      "decision_depth": 44,
+      "deepest": 126,
+      "id": "wrong1_4",
+      "input_pin": {
+        "bytes": 18993,
+        "path": "results/key_schedule_labels_20261102/generated/b_inputs/wrong1_4.json",
+        "sha256": "c25cda19cbc7bc2be551b01bc8db34fd8a002ed79d3f2960be0b56925bd3b9c9"
+      },
+      "kind": "GIBBS",
+      "language": "fi",
+      "nodes": 5452,
+      "output_pin": {
+        "bytes": 549,
+        "path": "results/key_schedule_labels_20261102/generated/b_outputs/wrong1_4.json",
+        "sha256": "2efa420671b917f164facd8a516ee691abfe12bd15638825033527571b110cf7"
+      },
+      "pass_case": false,
+      "path_passes": 6579,
+      "plant_id": "wrong1",
+      "prefix_lengths": [
+        45,
+        45,
+        24,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "reencrypt": false,
+      "sampler_seed": 884610104,
+      "seconds": 30.0047,
+      "status": "UNKNOWN",
+      "total": 1027,
+      "true_table_hash": "af3b10981b9363db3cf02bbfc1ba6c4ebed92d32226cce199724c4b8be1aea90",
+      "truth_sampler": "REF; candidate companions are not planted keys",
+      "within_budget": false,
+      "witnesses": 0,
+      "wrong_parameter": [
+        [
+          9,
+          30
+        ],
+        [
+          28,
+          12
+        ],
+        [
+          20,
+          7
+        ],
+        [
+          13,
+          1
+        ],
+        [
+          6,
+          0
+        ],
+        [
+          17,
+          4
+        ]
+      ],
+      "wrong_table_hash": "29b38f8a3355845a314d0d306bc219f9b0a5d3d5cd8dc9d748660c01378fd43b"
+    },
+    {
+      "L": 83,
+      "arm": "CONJ",
+      "book": 11940,
+      "branches": 6820,
+      "cap_seconds": 30.0,
+      "companion_hash": "7b4357bd22d536b6b7bffea2adcb12a89ceec818896cdc00f820f8577001f50c",
+      "companion_parameter": [
+        [
+          28,
+          30
+        ],
+        [
+          37,
+          22
+        ],
+        [
+          16,
+          7
+        ],
+        [
+          15,
+          13
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          17,
+          11
+        ]
+      ],
+      "complete": false,
+      "conflicts": 5736,
+      "correct": 12,
+      "cuts": 209176,
+      "decision_depth": 49,
+      "deepest": 131,
+      "id": "wrong1_5",
+      "input_pin": {
+        "bytes": 18993,
+        "path": "results/key_schedule_labels_20261102/generated/b_inputs/wrong1_5.json",
+        "sha256": "424dd1b38110414369c21e3d4700613e9f31f70d2bbae675eb94d5d0d6e7012b"
+      },
+      "kind": "GIBBS",
+      "language": "fi",
+      "nodes": 6821,
+      "output_pin": {
+        "bytes": 568,
+        "path": "results/key_schedule_labels_20261102/generated/b_outputs/wrong1_5.json",
+        "sha256": "cfb16cb8daf4bb9d9dc930073c743b42cccab1a1b6ea71095be74583be6f2883"
+      },
+      "pass_case": false,
+      "path_passes": 7951,
+      "plant_id": "wrong1",
+      "prefix_lengths": [
+        47,
+        48,
+        24,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "reencrypt": false,
+      "sampler_seed": 884610105,
+      "seconds": 30.0002,
+      "status": "UNKNOWN",
+      "total": 1027,
+      "true_table_hash": "af3b10981b9363db3cf02bbfc1ba6c4ebed92d32226cce199724c4b8be1aea90",
+      "truth_sampler": "REF; candidate companions are not planted keys",
+      "within_budget": false,
+      "witnesses": 0,
+      "wrong_parameter": [
+        [
+          37,
+          30
+        ],
+        [
+          28,
+          22
+        ],
+        [
+          16,
+          7
+        ],
+        [
+          15,
+          13
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          17,
+          11
+        ]
+      ],
+      "wrong_table_hash": "b926957a9434a0f185f33e836f6167c1a67490b20fde41916c8688e9e7ec1351"
+    },
+    {
+      "L": 83,
+      "arm": "CONJ",
+      "book": 11940,
+      "branches": 3099,
+      "cap_seconds": 30.0,
+      "companion_hash": "917bbef5bbf4f15ae88001a88e7d02f371149a51ceb933619cc208e6318ec69f",
+      "companion_parameter": [
+        [
+          43,
+          16
+        ],
+        [
+          37,
+          12
+        ],
+        [
+          9,
+          30
+        ],
+        [
+          13,
+          15
+        ],
+        [
+          10,
+          17
+        ],
+        [
+          5,
+          4
+        ]
+      ],
+      "complete": false,
+      "conflicts": 2357,
+      "correct": 10,
+      "cuts": 96829,
+      "decision_depth": 41,
+      "deepest": 118,
+      "id": "wrong1_6",
+      "input_pin": {
+        "bytes": 18994,
+        "path": "results/key_schedule_labels_20261102/generated/b_inputs/wrong1_6.json",
+        "sha256": "a34a886502e7340d49b802b469e1d2c309906137336ac8be4cad25a520fd79be"
+      },
+      "kind": "GIBBS",
+      "language": "fi",
+      "nodes": 3100,
+      "output_pin": {
+        "bytes": 536,
+        "path": "results/key_schedule_labels_20261102/generated/b_outputs/wrong1_6.json",
+        "sha256": "7e22e7c2729d6086f10c9eaae674f35ad8ea792337738fb2833e9c134af64ebd"
+      },
+      "pass_case": false,
+      "path_passes": 3842,
+      "plant_id": "wrong1",
+      "prefix_lengths": [
+        11,
+        11,
+        11,
+        6,
+        9,
+        43,
+        9,
+        9,
+        9
+      ],
+      "reencrypt": false,
+      "sampler_seed": 884610106,
+      "seconds": 30.0022,
+      "status": "UNKNOWN",
+      "total": 1027,
+      "true_table_hash": "af3b10981b9363db3cf02bbfc1ba6c4ebed92d32226cce199724c4b8be1aea90",
+      "truth_sampler": "REF; candidate companions are not planted keys",
+      "within_budget": false,
+      "witnesses": 0,
+      "wrong_parameter": [
+        [
+          37,
+          16
+        ],
+        [
+          43,
+          12
+        ],
+        [
+          9,
+          30
+        ],
+        [
+          13,
+          15
+        ],
+        [
+          10,
+          17
+        ],
+        [
+          5,
+          4
+        ]
+      ],
+      "wrong_table_hash": "1a1d5aa2b29438a9d0ea8480684c81df0dcddf2b5f6d27a555377688becfb829"
+    },
+    {
+      "L": 83,
+      "arm": "CONJ",
+      "book": 11940,
+      "branches": 3080,
+      "cap_seconds": 30.0,
+      "companion_hash": "0987d3af4e2a916636501a47d955e6eb0ac85fde8a42654533b32b87deee1448",
+      "companion_parameter": [
+        [
+          12,
+          20
+        ],
+        [
+          28,
+          3
+        ],
+        [
+          22,
+          35
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          6,
+          4
+        ],
+        [
+          8,
+          17
+        ]
+      ],
+      "complete": false,
+      "conflicts": 2599,
+      "correct": 12,
+      "cuts": 197702,
+      "decision_depth": 30,
+      "deepest": 90,
+      "id": "wrong1_7",
+      "input_pin": {
+        "bytes": 18990,
+        "path": "results/key_schedule_labels_20261102/generated/b_inputs/wrong1_7.json",
+        "sha256": "4f9a1efa09c3b062400678a2ed8806c83a35c37198dab182db4dabf17fb4609c"
+      },
+      "kind": "GIBBS",
+      "language": "fi",
+      "nodes": 3081,
+      "output_pin": {
+        "bytes": 447,
+        "path": "results/key_schedule_labels_20261102/generated/b_outputs/wrong1_7.json",
+        "sha256": "7a05eaeed6b540b3659c67cd81e68635a9870804b70afacfc156896207f3342b"
+      },
+      "pass_case": false,
+      "path_passes": 3597,
+      "plant_id": "wrong1",
+      "prefix_lengths": [
+        10,
+        10,
+        10,
+        22,
+        5,
+        18,
+        5,
+        5,
+        5
+      ],
+      "reencrypt": false,
+      "sampler_seed": 884610107,
+      "seconds": 30.0013,
+      "status": "UNKNOWN",
+      "total": 1027,
+      "true_table_hash": "af3b10981b9363db3cf02bbfc1ba6c4ebed92d32226cce199724c4b8be1aea90",
+      "truth_sampler": "REF; candidate companions are not planted keys",
+      "within_budget": false,
+      "witnesses": 0,
+      "wrong_parameter": [
+        [
+          28,
+          20
+        ],
+        [
+          12,
+          3
+        ],
+        [
+          22,
+          35
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          6,
+          4
+        ],
+        [
+          8,
+          17
+        ]
+      ],
+      "wrong_table_hash": "a30f598db290084958f4606cbd027bfcd78789d65ed9abc3a3357470e07c94da"
+    },
+    {
+      "L": 83,
+      "arm": "SEED",
+      "book": 11940,
+      "branches": 5463,
+      "cap_seconds": 30.0,
+      "companion_hash": "bd11ba6c497968be6a3d9d54fedb20f18f01fc137bf5a7dd860381e44c9ceb73",
+      "companion_parameter": 2549318358,
+      "complete": false,
+      "conflicts": 4522,
+      "correct": 12,
+      "cuts": 196230,
+      "decision_depth": 48,
+      "deepest": 139,
+      "id": "wrong1_8",
+      "input_pin": {
+        "bytes": 18980,
+        "path": "results/key_schedule_labels_20261102/generated/b_inputs/wrong1_8.json",
+        "sha256": "c0d21ec8f4eb813cd440b3e5c2a18d1a4cd426c17e6eb8e072d3fafbfce6cea3"
+      },
+      "kind": "GIBBS",
+      "language": "fi",
+      "nodes": 5464,
+      "output_pin": {
+        "bytes": 586,
+        "path": "results/key_schedule_labels_20261102/generated/b_outputs/wrong1_8.json",
+        "sha256": "7d17dac39e141988c982d16db8ba8a9d92e1f04e2f36d5711ec17c096f0e2b16"
+      },
+      "pass_case": false,
+      "path_passes": 6400,
+      "plant_id": "wrong1",
+      "prefix_lengths": [
+        55,
+        48,
+        24,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "reencrypt": false,
+      "sampler_seed": 884610108,
+      "seconds": 30.0008,
+      "status": "UNKNOWN",
+      "total": 1027,
+      "true_table_hash": "af3b10981b9363db3cf02bbfc1ba6c4ebed92d32226cce199724c4b8be1aea90",
+      "truth_sampler": "REF; candidate companions are not planted keys",
+      "within_budget": false,
+      "witnesses": 0,
+      "wrong_parameter": 2549318359,
+      "wrong_table_hash": "78704d4ae5fbd90bbb5f93cb3f16b5dd4d14782748070c3d3c88a26d89da3832"
+    },
+    {
+      "L": 83,
+      "arm": "SEED",
+      "book": 11940,
+      "branches": 6047,
+      "cap_seconds": 30.0,
+      "companion_hash": "4632cf447ee0156b761f63179960f5710fa8bfe83933e061b8bb6f8a483ee729",
+      "companion_parameter": 3975226347,
+      "complete": false,
+      "conflicts": 4963,
+      "correct": 14,
+      "cuts": 158439,
+      "decision_depth": 53,
+      "deepest": 141,
+      "id": "wrong1_9",
+      "input_pin": {
+        "bytes": 19004,
+        "path": "results/key_schedule_labels_20261102/generated/b_inputs/wrong1_9.json",
+        "sha256": "919792593b6b7f7a0b079a9579357fdb0a65b3f6e82fa0667973e49740e78d23"
+      },
+      "kind": "GIBBS",
+      "language": "fi",
+      "nodes": 6048,
+      "output_pin": {
+        "bytes": 601,
+        "path": "results/key_schedule_labels_20261102/generated/b_outputs/wrong1_9.json",
+        "sha256": "81e5c8820bc81b2a00685e623cdb75b270ecb437a2f5c3b975d9eadf612fca03"
+      },
+      "pass_case": false,
+      "path_passes": 6849,
+      "plant_id": "wrong1",
+      "prefix_lengths": [
+        32,
+        73,
+        24,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "reencrypt": false,
+      "sampler_seed": 884610109,
+      "seconds": 30.0077,
+      "status": "UNKNOWN",
+      "total": 1027,
+      "true_table_hash": "af3b10981b9363db3cf02bbfc1ba6c4ebed92d32226cce199724c4b8be1aea90",
+      "truth_sampler": "REF; candidate companions are not planted keys",
+      "within_budget": false,
+      "witnesses": 0,
+      "wrong_parameter": 3975226346,
+      "wrong_table_hash": "93356cba83bd3c738e4c656a4ff30ed73c2cb86c5f442459c71b4e047c8f6247"
+    },
+    {
+      "L": 83,
+      "arm": "SEED",
+      "book": 11940,
+      "branches": 3364,
+      "cap_seconds": 30.0,
+      "companion_hash": "ca1d71e20a0a68c5b332318f548ef8f2d0c3c8de4dbb36406d40b422e8f7ff04",
+      "companion_parameter": 2688052833,
+      "complete": false,
+      "conflicts": 2799,
+      "correct": 14,
+      "cuts": 96234,
+      "decision_depth": 50,
+      "deepest": 140,
+      "id": "wrong1_10",
+      "input_pin": {
+        "bytes": 18990,
+        "path": "results/key_schedule_labels_20261102/generated/b_inputs/wrong1_10.json",
+        "sha256": "31e68146a42ed489a90fd7672b72b6f788b072e8255115474b07f17cad706960"
+      },
+      "kind": "GIBBS",
+      "language": "fi",
+      "nodes": 3365,
+      "output_pin": {
+        "bytes": 588,
+        "path": "results/key_schedule_labels_20261102/generated/b_outputs/wrong1_10.json",
+        "sha256": "3bcb62f905a29edbab7173a41116053e86ba631c60be78babc311bae6412b069"
+      },
+      "pass_case": false,
+      "path_passes": 3938,
+      "plant_id": "wrong1",
+      "prefix_lengths": [
+        10,
+        10,
+        10,
+        18,
+        9,
+        56,
+        9,
+        9,
+        9
+      ],
+      "reencrypt": false,
+      "sampler_seed": 884610110,
+      "seconds": 30.0048,
+      "status": "UNKNOWN",
+      "total": 1027,
+      "true_table_hash": "af3b10981b9363db3cf02bbfc1ba6c4ebed92d32226cce199724c4b8be1aea90",
+      "truth_sampler": "REF; candidate companions are not planted keys",
+      "within_budget": false,
+      "witnesses": 0,
+      "wrong_parameter": 2688052832,
+      "wrong_table_hash": "b427a387d3575b4801454462a8e9b7d0f0b482cad399e133a8fc85208ec04697"
+    },
+    {
+      "L": 83,
+      "arm": "SEED",
+      "book": 11940,
+      "branches": 8531,
+      "cap_seconds": 30.0,
+      "companion_hash": "7d45de642e1cd15809f5e89be771ec163ebda406d6c16a94085d27cc006b2fec",
+      "companion_parameter": 1027380019,
+      "complete": false,
+      "conflicts": 7487,
+      "correct": 15,
+      "cuts": 258191,
+      "decision_depth": 45,
+      "deepest": 130,
+      "id": "wrong1_11",
+      "input_pin": {
+        "bytes": 18981,
+        "path": "results/key_schedule_labels_20261102/generated/b_inputs/wrong1_11.json",
+        "sha256": "326fd9975ef42003451e3592dff3196c6a9e320dd20bb2d6149affa610494eca"
+      },
+      "kind": "GIBBS",
+      "language": "fi",
+      "nodes": 8532,
+      "output_pin": {
+        "bytes": 564,
+        "path": "results/key_schedule_labels_20261102/generated/b_outputs/wrong1_11.json",
+        "sha256": "075ee3a1fc718219154cce2c1758676a33bdadc4c96e71a88d3ffe7a78d77769"
+      },
+      "pass_case": false,
+      "path_passes": 9592,
+      "plant_id": "wrong1",
+      "prefix_lengths": [
+        26,
+        45,
+        24,
+        9,
+        5,
+        6,
+        5,
+        5,
+        5
+      ],
+      "reencrypt": false,
+      "sampler_seed": 884610111,
+      "seconds": 30.0011,
+      "status": "UNKNOWN",
+      "total": 1027,
+      "true_table_hash": "af3b10981b9363db3cf02bbfc1ba6c4ebed92d32226cce199724c4b8be1aea90",
+      "truth_sampler": "REF; candidate companions are not planted keys",
+      "within_budget": false,
+      "witnesses": 0,
+      "wrong_parameter": 1027380018,
+      "wrong_table_hash": "7343ac65182ef55bd8b02368037b8833901878e4f5feda139a6edda298772b73"
+    },
+    {
+      "L": 83,
+      "arm": "SEED",
+      "book": 11940,
+      "branches": 3355,
+      "cap_seconds": 30.0,
+      "companion_hash": "d2763e77e14a33902d811aca40622ec9e854f57a930d6eee68850b3816f56e00",
+      "companion_parameter": 2253082326,
+      "complete": false,
+      "conflicts": 3049,
+      "correct": 9,
+      "cuts": 177495,
+      "decision_depth": 21,
+      "deepest": 69,
+      "id": "wrong1_12",
+      "input_pin": {
+        "bytes": 18992,
+        "path": "results/key_schedule_labels_20261102/generated/b_inputs/wrong1_12.json",
+        "sha256": "b28a793e685f4193bffe85763c65e30ebf765361374014af2062ce709d2850c1"
+      },
+      "kind": "GIBBS",
+      "language": "fi",
+      "nodes": 3356,
+      "output_pin": {
+        "bytes": 411,
+        "path": "results/key_schedule_labels_20261102/generated/b_outputs/wrong1_12.json",
+        "sha256": "6a8341732cf0e22c3dfbe631ee88dd42dade3c7f76322e3cf20747803a744908"
+      },
+      "pass_case": false,
+      "path_passes": 3661,
+      "plant_id": "wrong1",
+      "prefix_lengths": [
+        10,
+        10,
+        10,
+        13,
+        5,
+        6,
+        5,
+        5,
+        5
+      ],
+      "reencrypt": false,
+      "sampler_seed": 884610112,
+      "seconds": 30.0009,
+      "status": "UNKNOWN",
+      "total": 1027,
+      "true_table_hash": "af3b10981b9363db3cf02bbfc1ba6c4ebed92d32226cce199724c4b8be1aea90",
+      "truth_sampler": "REF; candidate companions are not planted keys",
+      "within_budget": false,
+      "witnesses": 0,
+      "wrong_parameter": 2253082327,
+      "wrong_table_hash": "ae5e9c453ff585a39519b885e16ce31ecb48fbda48e97c6114338e92c4566562"
+    },
+    {
+      "L": 83,
+      "arm": "SEED",
+      "book": 11940,
+      "branches": 6018,
+      "cap_seconds": 30.0,
+      "companion_hash": "b6099ae9a7e6f9f23cec9a30cf9c52ab6227514209b897395788fba70ad000bb",
+      "companion_parameter": 1841893701,
+      "complete": false,
+      "conflicts": 4955,
+      "correct": 9,
+      "cuts": 161031,
+      "decision_depth": 47,
+      "deepest": 131,
+      "id": "wrong1_13",
+      "input_pin": {
+        "bytes": 18994,
+        "path": "results/key_schedule_labels_20261102/generated/b_inputs/wrong1_13.json",
+        "sha256": "9f251272743af14ad423540a32b87c13999bee60e1abc4af59295ac0cba66fce"
+      },
+      "kind": "GIBBS",
+      "language": "fi",
+      "nodes": 6019,
+      "output_pin": {
+        "bytes": 570,
+        "path": "results/key_schedule_labels_20261102/generated/b_outputs/wrong1_13.json",
+        "sha256": "50463e3542f4298f677df81365fe065f378ae408044a1e43a12b037b42fec4ba"
+      },
+      "pass_case": false,
+      "path_passes": 6732,
+      "plant_id": "wrong1",
+      "prefix_lengths": [
+        32,
+        63,
+        24,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "reencrypt": false,
+      "sampler_seed": 884610113,
+      "seconds": 30.0232,
+      "status": "UNKNOWN",
+      "total": 1027,
+      "true_table_hash": "af3b10981b9363db3cf02bbfc1ba6c4ebed92d32226cce199724c4b8be1aea90",
+      "truth_sampler": "REF; candidate companions are not planted keys",
+      "within_budget": false,
+      "witnesses": 0,
+      "wrong_parameter": 1841893700,
+      "wrong_table_hash": "20676a7b54ddb3e2f4218821ba220ea62158e344faacc3331e7d193572ea4222"
+    },
+    {
+      "L": 83,
+      "arm": "SEED",
+      "book": 11940,
+      "branches": 6026,
+      "cap_seconds": 30.0,
+      "companion_hash": "0af1d77c4dd7593216f2ee1bae9751c19a75b9736b311a87bb7923a62e88b36b",
+      "companion_parameter": 2688827082,
+      "complete": false,
+      "conflicts": 5080,
+      "correct": 12,
+      "cuts": 234420,
+      "decision_depth": 33,
+      "deepest": 111,
+      "id": "wrong1_14",
+      "input_pin": {
+        "bytes": 18984,
+        "path": "results/key_schedule_labels_20261102/generated/b_inputs/wrong1_14.json",
+        "sha256": "84c2be121abc24e914d29d91290ff4a00f135a6f4ffed5030551bd3ceb3ba7c5"
+      },
+      "kind": "GIBBS",
+      "language": "fi",
+      "nodes": 6027,
+      "output_pin": {
+        "bytes": 512,
+        "path": "results/key_schedule_labels_20261102/generated/b_outputs/wrong1_14.json",
+        "sha256": "cf1ecfaa1374651dcdb99b375861942c53f0964532eb18732f0e3f561284d0a6"
+      },
+      "pass_case": false,
+      "path_passes": 3012,
+      "plant_id": "wrong1",
+      "prefix_lengths": [
+        10,
+        10,
+        10,
+        13,
+        16,
+        7,
+        15,
+        15,
+        15
+      ],
+      "reencrypt": false,
+      "sampler_seed": 884610114,
+      "seconds": 30.0039,
+      "status": "UNKNOWN",
+      "total": 1027,
+      "true_table_hash": "af3b10981b9363db3cf02bbfc1ba6c4ebed92d32226cce199724c4b8be1aea90",
+      "truth_sampler": "REF; candidate companions are not planted keys",
+      "within_budget": false,
+      "witnesses": 0,
+      "wrong_parameter": 2688827083,
+      "wrong_table_hash": "bd40cb9bdd6f259e9f02b332999fa5a0f5f48cd9987f4e89b35a403012ea2478"
+    },
+    {
+      "L": 83,
+      "arm": "SEED",
+      "book": 11940,
+      "branches": 6969,
+      "cap_seconds": 30.0,
+      "companion_hash": "daebef8e96698e21052728abcba9f63612fb49ddf8923f2b8af4ecbaaaec7ae2",
+      "companion_parameter": 2032666734,
+      "complete": false,
+      "conflicts": 5862,
+      "correct": 14,
+      "cuts": 194346,
+      "decision_depth": 49,
+      "deepest": 129,
+      "id": "wrong1_15",
+      "input_pin": {
+        "bytes": 18987,
+        "path": "results/key_schedule_labels_20261102/generated/b_inputs/wrong1_15.json",
+        "sha256": "2bcfa2dbc47c0ae47dbb6563dece85401e1aa45467d727e48b43c38c08b01384"
+      },
+      "kind": "GIBBS",
+      "language": "fi",
+      "nodes": 6970,
+      "output_pin": {
+        "bytes": 555,
+        "path": "results/key_schedule_labels_20261102/generated/b_outputs/wrong1_15.json",
+        "sha256": "a0671f24bab168044d03488f4e09cce9bdc01b0df9254429024a1171fdac925a"
+      },
+      "pass_case": false,
+      "path_passes": 8127,
+      "plant_id": "wrong1",
+      "prefix_lengths": [
+        31,
+        52,
+        34,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "reencrypt": false,
+      "sampler_seed": 884610115,
+      "seconds": 30.0038,
+      "status": "UNKNOWN",
+      "total": 1027,
+      "true_table_hash": "af3b10981b9363db3cf02bbfc1ba6c4ebed92d32226cce199724c4b8be1aea90",
+      "truth_sampler": "REF; candidate companions are not planted keys",
+      "within_budget": false,
+      "witnesses": 0,
+      "wrong_parameter": 2032666735,
+      "wrong_table_hash": "3eacf792ecb03fd82370cefdf3230a002587878f1e55a773deced3d34a067218"
+    },
+    {
+      "L": 83,
+      "arm": "CONJ",
+      "book": 1342,
+      "branches": 2929,
+      "cap_seconds": 30.0,
+      "companion_hash": "dc432bd8e5275211c973bd585639f45f43ad0ce92e8d4bc2ee2271d0522560c1",
+      "companion_parameter": [
+        [
+          19,
+          28
+        ],
+        [
+          23,
+          36
+        ],
+        [
+          4,
+          7
+        ],
+        [
+          2,
+          12
+        ],
+        [
+          5,
+          10
+        ],
+        [
+          18,
+          9
+        ]
+      ],
+      "complete": false,
+      "conflicts": 2391,
+      "correct": 0,
+      "cuts": 120257,
+      "decision_depth": 27,
+      "deepest": 41,
+      "id": "wrong2_0",
+      "input_pin": {
+        "bytes": 19001,
+        "path": "results/key_schedule_labels_20261102/generated/b_inputs/wrong2_0.json",
+        "sha256": "44dbddfe733a8734ec06b79cec1b6f0b148dd37679c9205d516bff62ea7f8ff0"
+      },
+      "kind": "PLAIN",
+      "language": "en",
+      "nodes": 2930,
+      "output_pin": {
+        "bytes": 323,
+        "path": "results/key_schedule_labels_20261102/generated/b_outputs/wrong2_0.json",
+        "sha256": "ec8b6a79848e9963da35f1954eb0c60115d0a1f5551155cdbf3e503b9655f0a2"
+      },
+      "pass_case": false,
+      "path_passes": 3501,
+      "plant_id": "wrong2",
+      "prefix_lengths": [
+        1,
+        12,
+        1,
+        9,
+        4,
+        11,
+        1,
+        1,
+        1
+      ],
+      "reencrypt": false,
+      "sampler_seed": 884610200,
+      "seconds": 30.017,
+      "status": "UNKNOWN",
+      "total": 1027,
+      "true_table_hash": "ca9bda46129c7b6a6375708ed6534130ed7263d2d6fd26c2bc4aa4812923fd79",
+      "truth_sampler": "REF; candidate companions are not planted keys",
+      "within_budget": false,
+      "witnesses": 0,
+      "wrong_parameter": [
+        [
+          23,
+          28
+        ],
+        [
+          19,
+          36
+        ],
+        [
+          4,
+          7
+        ],
+        [
+          2,
+          12
+        ],
+        [
+          5,
+          10
+        ],
+        [
+          18,
+          9
+        ]
+      ],
+      "wrong_table_hash": "6a8d34e1d61f8b0f7252bfef2cc0e28a3170946aa33ef012ee2f202d643c3ca4"
+    },
+    {
+      "L": 83,
+      "arm": "CONJ",
+      "book": 1342,
+      "branches": 3670,
+      "cap_seconds": 30.0,
+      "companion_hash": "b0cfa340f050dbc103f4f59de81839275b9c2f2b3a120be58394cec99b108e00",
+      "companion_parameter": [
+        [
+          39,
+          19
+        ],
+        [
+          41,
+          7
+        ],
+        [
+          11,
+          25
+        ],
+        [
+          1,
+          9
+        ],
+        [
+          5,
+          12
+        ],
+        [
+          16,
+          2
+        ]
+      ],
+      "complete": false,
+      "conflicts": 3109,
+      "correct": 2,
+      "cuts": 170939,
+      "decision_depth": 28,
+      "deepest": 50,
+      "id": "wrong2_1",
+      "input_pin": {
+        "bytes": 19001,
+        "path": "results/key_schedule_labels_20261102/generated/b_inputs/wrong2_1.json",
+        "sha256": "20259422c92a3915a371efb12793c71f49c8198a2a03250be65abb9e2b1864bd"
+      },
+      "kind": "PLAIN",
+      "language": "en",
+      "nodes": 3671,
+      "output_pin": {
+        "bytes": 343,
+        "path": "results/key_schedule_labels_20261102/generated/b_outputs/wrong2_1.json",
+        "sha256": "8ca2edb75865a450af6c7edab17d16e7218206110084fe369a86b02be3c61de4"
+      },
+      "pass_case": false,
+      "path_passes": 4297,
+      "plant_id": "wrong2",
+      "prefix_lengths": [
+        1,
+        8,
+        1,
+        18,
+        8,
+        11,
+        1,
+        1,
+        1
+      ],
+      "reencrypt": false,
+      "sampler_seed": 884610201,
+      "seconds": 30.0083,
+      "status": "UNKNOWN",
+      "total": 1027,
+      "true_table_hash": "ca9bda46129c7b6a6375708ed6534130ed7263d2d6fd26c2bc4aa4812923fd79",
+      "truth_sampler": "REF; candidate companions are not planted keys",
+      "within_budget": false,
+      "witnesses": 0,
+      "wrong_parameter": [
+        [
+          41,
+          19
+        ],
+        [
+          39,
+          7
+        ],
+        [
+          11,
+          25
+        ],
+        [
+          1,
+          9
+        ],
+        [
+          5,
+          12
+        ],
+        [
+          16,
+          2
+        ]
+      ],
+      "wrong_table_hash": "a1281e160d2a3a69e8a49cf95f960ebad2a09eddce35ca864be67e8022a32ae1"
+    },
+    {
+      "L": 83,
+      "arm": "CONJ",
+      "book": 1342,
+      "branches": 3781,
+      "cap_seconds": 30.0,
+      "companion_hash": "74641f40340b686fbf7c087a75daf2025415ab11fa114e966ba2fa56c7b27fba",
+      "companion_parameter": [
+        [
+          25,
+          17
+        ],
+        [
+          41,
+          13
+        ],
+        [
+          23,
+          4
+        ],
+        [
+          10,
+          9
+        ],
+        [
+          18,
+          1
+        ],
+        [
+          16,
+          5
+        ]
+      ],
+      "complete": false,
+      "conflicts": 3009,
+      "correct": 1,
+      "cuts": 148411,
+      "decision_depth": 35,
+      "deepest": 70,
+      "id": "wrong2_2",
+      "input_pin": {
+        "bytes": 19000,
+        "path": "results/key_schedule_labels_20261102/generated/b_inputs/wrong2_2.json",
+        "sha256": "33c038f588ba99a0e3671829eb539ed7b4f0ed145abf85feec7ea2372bd28323"
+      },
+      "kind": "PLAIN",
+      "language": "en",
+      "nodes": 3782,
+      "output_pin": {
+        "bytes": 399,
+        "path": "results/key_schedule_labels_20261102/generated/b_outputs/wrong2_2.json",
+        "sha256": "5b8bde85e3c5803d14358bed29cce953cbc3d18d35cf069dd5f67c5e4fc2eeeb"
+      },
+      "pass_case": false,
+      "path_passes": 3965,
+      "plant_id": "wrong2",
+      "prefix_lengths": [
+        1,
+        37,
+        1,
+        8,
+        4,
+        11,
+        1,
+        6,
+        1
+      ],
+      "reencrypt": false,
+      "sampler_seed": 884610202,
+      "seconds": 30.0039,
+      "status": "UNKNOWN",
+      "total": 1027,
+      "true_table_hash": "ca9bda46129c7b6a6375708ed6534130ed7263d2d6fd26c2bc4aa4812923fd79",
+      "truth_sampler": "REF; candidate companions are not planted keys",
+      "within_budget": false,
+      "witnesses": 0,
+      "wrong_parameter": [
+        [
+          41,
+          17
+        ],
+        [
+          25,
+          13
+        ],
+        [
+          23,
+          4
+        ],
+        [
+          10,
+          9
+        ],
+        [
+          18,
+          1
+        ],
+        [
+          16,
+          5
+        ]
+      ],
+      "wrong_table_hash": "e322c7d7229424303e0f667c30b2e9a158ecc8467fe9954b4d40b1df0de22133"
+    },
+    {
+      "L": 83,
+      "arm": "CONJ",
+      "book": 1342,
+      "branches": 3115,
+      "cap_seconds": 30.0,
+      "companion_hash": "d40c003047c35c5d8b0f34eb5cdf6ffb8b81e8ca4d8f637972754c7fa102a245",
+      "companion_parameter": [
+        [
+          19,
+          28
+        ],
+        [
+          39,
+          41
+        ],
+        [
+          7,
+          15
+        ],
+        [
+          5,
+          0
+        ],
+        [
+          16,
+          3
+        ],
+        [
+          8,
+          6
+        ]
+      ],
+      "complete": false,
+      "conflicts": 2411,
+      "correct": 3,
+      "cuts": 121430,
+      "decision_depth": 32,
+      "deepest": 52,
+      "id": "wrong2_3",
+      "input_pin": {
+        "bytes": 18999,
+        "path": "results/key_schedule_labels_20261102/generated/b_inputs/wrong2_3.json",
+        "sha256": "5fc07037a17e2cacb0546126d8667efd8a15eac6a43c43f7071b9cacce72c630"
+      },
+      "kind": "PLAIN",
+      "language": "en",
+      "nodes": 3116,
+      "output_pin": {
+        "bytes": 354,
+        "path": "results/key_schedule_labels_20261102/generated/b_outputs/wrong2_3.json",
+        "sha256": "e863a84691f40a586864617aab5945eecf44c469ffff63ab18745ed28b42f5a4"
+      },
+      "pass_case": false,
+      "path_passes": 3758,
+      "plant_id": "wrong2",
+      "prefix_lengths": [
+        1,
+        23,
+        1,
+        9,
+        4,
+        11,
+        1,
+        1,
+        1
+      ],
+      "reencrypt": false,
+      "sampler_seed": 884610203,
+      "seconds": 30.0005,
+      "status": "UNKNOWN",
+      "total": 1027,
+      "true_table_hash": "ca9bda46129c7b6a6375708ed6534130ed7263d2d6fd26c2bc4aa4812923fd79",
+      "truth_sampler": "REF; candidate companions are not planted keys",
+      "within_budget": false,
+      "witnesses": 0,
+      "wrong_parameter": [
+        [
+          39,
+          28
+        ],
+        [
+          19,
+          41
+        ],
+        [
+          7,
+          15
+        ],
+        [
+          5,
+          0
+        ],
+        [
+          16,
+          3
+        ],
+        [
+          8,
+          6
+        ]
+      ],
+      "wrong_table_hash": "870310b9d6e544bf6e7bff094ae16a2d7793eb08052eb6c4ad0a7307ba118762"
+    },
+    {
+      "L": 83,
+      "arm": "CONJ",
+      "book": 1342,
+      "branches": 3678,
+      "cap_seconds": 30.0,
+      "companion_hash": "580c2512a6c5d4ed16a1931883f85f1f2406d9329045c45a9f9fea498377ca99",
+      "companion_parameter": [
+        [
+          7,
+          19
+        ],
+        [
+          28,
+          23
+        ],
+        [
+          34,
+          25
+        ],
+        [
+          18,
+          8
+        ],
+        [
+          12,
+          6
+        ],
+        [
+          1,
+          10
+        ]
+      ],
+      "complete": false,
+      "conflicts": 2908,
+      "correct": 5,
+      "cuts": 135033,
+      "decision_depth": 36,
+      "deepest": 68,
+      "id": "wrong2_4",
+      "input_pin": {
+        "bytes": 19001,
+        "path": "results/key_schedule_labels_20261102/generated/b_inputs/wrong2_4.json",
+        "sha256": "3beb8632d04b8487716bf417f9e85f4e51ff15a834bda6bcfab1c797bc62bef9"
+      },
+      "kind": "PLAIN",
+      "language": "en",
+      "nodes": 3679,
+      "output_pin": {
+        "bytes": 388,
+        "path": "results/key_schedule_labels_20261102/generated/b_outputs/wrong2_4.json",
+        "sha256": "9ff3b2c10fa8a55b78fabce3ae2893131533b84cb8362aa015ff317e6bd7e45c"
+      },
+      "pass_case": false,
+      "path_passes": 4004,
+      "plant_id": "wrong2",
+      "prefix_lengths": [
+        1,
+        26,
+        1,
+        18,
+        8,
+        11,
+        1,
+        1,
+        1
+      ],
+      "reencrypt": false,
+      "sampler_seed": 884610204,
+      "seconds": 30.0081,
+      "status": "UNKNOWN",
+      "total": 1027,
+      "true_table_hash": "ca9bda46129c7b6a6375708ed6534130ed7263d2d6fd26c2bc4aa4812923fd79",
+      "truth_sampler": "REF; candidate companions are not planted keys",
+      "within_budget": false,
+      "witnesses": 0,
+      "wrong_parameter": [
+        [
+          28,
+          19
+        ],
+        [
+          7,
+          23
+        ],
+        [
+          34,
+          25
+        ],
+        [
+          18,
+          8
+        ],
+        [
+          12,
+          6
+        ],
+        [
+          1,
+          10
+        ]
+      ],
+      "wrong_table_hash": "0f012922109acccb40dd60c843ab94fb54dac52c5051f423e8b83af7942e14c8"
+    },
+    {
+      "L": 83,
+      "arm": "CONJ",
+      "book": 1342,
+      "branches": 2929,
+      "cap_seconds": 30.0,
+      "companion_hash": "65b4773514b63fa0a2c4306471901c43ad88cb3b69c6628dceac0be0f443e4cc",
+      "companion_parameter": [
+        [
+          23,
+          11
+        ],
+        [
+          28,
+          19
+        ],
+        [
+          4,
+          36
+        ],
+        [
+          12,
+          16
+        ],
+        [
+          2,
+          8
+        ],
+        [
+          9,
+          10
+        ]
+      ],
+      "complete": false,
+      "conflicts": 2391,
+      "correct": 1,
+      "cuts": 126460,
+      "decision_depth": 32,
+      "deepest": 54,
+      "id": "wrong2_5",
+      "input_pin": {
+        "bytes": 19001,
+        "path": "results/key_schedule_labels_20261102/generated/b_inputs/wrong2_5.json",
+        "sha256": "84c9797279ee2e4e7f34331eb18b9bae48f6ac28d43efc9be63ba1621f16add8"
+      },
+      "kind": "PLAIN",
+      "language": "en",
+      "nodes": 2930,
+      "output_pin": {
+        "bytes": 359,
+        "path": "results/key_schedule_labels_20261102/generated/b_outputs/wrong2_5.json",
+        "sha256": "51be1ad90b5184134596eb40a6c42e854bdd63dd85ca076c00feefc11572fd78"
+      },
+      "pass_case": false,
+      "path_passes": 3540,
+      "plant_id": "wrong2",
+      "prefix_lengths": [
+        1,
+        23,
+        1,
+        9,
+        4,
+        8,
+        1,
+        6,
+        1
+      ],
+      "reencrypt": false,
+      "sampler_seed": 884610205,
+      "seconds": 30.0383,
+      "status": "UNKNOWN",
+      "total": 1027,
+      "true_table_hash": "ca9bda46129c7b6a6375708ed6534130ed7263d2d6fd26c2bc4aa4812923fd79",
+      "truth_sampler": "REF; candidate companions are not planted keys",
+      "within_budget": false,
+      "witnesses": 0,
+      "wrong_parameter": [
+        [
+          28,
+          11
+        ],
+        [
+          23,
+          19
+        ],
+        [
+          4,
+          36
+        ],
+        [
+          12,
+          16
+        ],
+        [
+          2,
+          8
+        ],
+        [
+          9,
+          10
+        ]
+      ],
+      "wrong_table_hash": "5d87619619492d4f325e128c21f076c04f6c506ecadf15560ea0fc31056dffd3"
+    },
+    {
+      "L": 83,
+      "arm": "CONJ",
+      "book": 1342,
+      "branches": 3216,
+      "cap_seconds": 30.0,
+      "companion_hash": "55189fd075e13f0e98f013330d1e348367ed4d3239d8534b09a1374b0d970336",
+      "companion_parameter": [
+        [
+          41,
+          15
+        ],
+        [
+          23,
+          19
+        ],
+        [
+          7,
+          34
+        ],
+        [
+          12,
+          1
+        ],
+        [
+          14,
+          6
+        ],
+        [
+          9,
+          2
+        ]
+      ],
+      "complete": false,
+      "conflicts": 2471,
+      "correct": 2,
+      "cuts": 125352,
+      "decision_depth": 30,
+      "deepest": 59,
+      "id": "wrong2_6",
+      "input_pin": {
+        "bytes": 19000,
+        "path": "results/key_schedule_labels_20261102/generated/b_inputs/wrong2_6.json",
+        "sha256": "8b29f9c36cca2dbae6902c5cec80767c6f5df30d4e9c4c0f2b54e88dd15415e6"
+      },
+      "kind": "PLAIN",
+      "language": "en",
+      "nodes": 3217,
+      "output_pin": {
+        "bytes": 376,
+        "path": "results/key_schedule_labels_20261102/generated/b_outputs/wrong2_6.json",
+        "sha256": "c3d11f98b791ab9af66bfef896db23430734ec6c40b5973f8953a99925129424"
+      },
+      "pass_case": false,
+      "path_passes": 4007,
+      "plant_id": "wrong2",
+      "prefix_lengths": [
+        1,
+        23,
+        1,
+        24,
+        4,
+        3,
+        1,
+        1,
+        1
+      ],
+      "reencrypt": false,
+      "sampler_seed": 884610206,
+      "seconds": 30.0012,
+      "status": "UNKNOWN",
+      "total": 1027,
+      "true_table_hash": "ca9bda46129c7b6a6375708ed6534130ed7263d2d6fd26c2bc4aa4812923fd79",
+      "truth_sampler": "REF; candidate companions are not planted keys",
+      "within_budget": false,
+      "witnesses": 0,
+      "wrong_parameter": [
+        [
+          23,
+          15
+        ],
+        [
+          41,
+          19
+        ],
+        [
+          7,
+          34
+        ],
+        [
+          12,
+          1
+        ],
+        [
+          14,
+          6
+        ],
+        [
+          9,
+          2
+        ]
+      ],
+      "wrong_table_hash": "fcd322a61ded89b2c66b917ba80eebb78991b3e21b6f65015d664f7a465ae6f5"
+    },
+    {
+      "L": 83,
+      "arm": "CONJ",
+      "book": 1342,
+      "branches": 3441,
+      "cap_seconds": 30.0,
+      "companion_hash": "0cc7b4e1c8df4458bb73e446a1fed9c9bb2838476115c9fb7ed24504cf0fb31d",
+      "companion_parameter": [
+        [
+          41,
+          17
+        ],
+        [
+          23,
+          13
+        ],
+        [
+          4,
+          15
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          10,
+          14
+        ],
+        [
+          18,
+          12
+        ]
+      ],
+      "complete": false,
+      "conflicts": 2881,
+      "correct": 0,
+      "cuts": 153140,
+      "decision_depth": 24,
+      "deepest": 40,
+      "id": "wrong2_7",
+      "input_pin": {
+        "bytes": 19001,
+        "path": "results/key_schedule_labels_20261102/generated/b_inputs/wrong2_7.json",
+        "sha256": "598906501e3fe3d670a11ee3c1eeb3e770c122c59bd970f9a2ac4db92385fc5c"
+      },
+      "kind": "PLAIN",
+      "language": "en",
+      "nodes": 3442,
+      "output_pin": {
+        "bytes": 317,
+        "path": "results/key_schedule_labels_20261102/generated/b_outputs/wrong2_7.json",
+        "sha256": "bfb83372fe906ab371b1d436b6933955d2d930cd7d33d423775ec110166ff27e"
+      },
+      "pass_case": false,
+      "path_passes": 4042,
+      "plant_id": "wrong2",
+      "prefix_lengths": [
+        1,
+        14,
+        1,
+        6,
+        4,
+        11,
+        1,
+        1,
+        1
+      ],
+      "reencrypt": false,
+      "sampler_seed": 884610207,
+      "seconds": 30.0132,
+      "status": "UNKNOWN",
+      "total": 1027,
+      "true_table_hash": "ca9bda46129c7b6a6375708ed6534130ed7263d2d6fd26c2bc4aa4812923fd79",
+      "truth_sampler": "REF; candidate companions are not planted keys",
+      "within_budget": false,
+      "witnesses": 0,
+      "wrong_parameter": [
+        [
+          23,
+          17
+        ],
+        [
+          41,
+          13
+        ],
+        [
+          4,
+          15
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          10,
+          14
+        ],
+        [
+          18,
+          12
+        ]
+      ],
+      "wrong_table_hash": "5c8af24d2435adbf643cdb6561b44cbeb164520d467ca6a11b33e2feebfb4297"
+    },
+    {
+      "L": 83,
+      "arm": "SEED",
+      "book": 1342,
+      "branches": 2965,
+      "cap_seconds": 30.0,
+      "companion_hash": "4d9c45c764c4132e62821735a508c5349e30ecbb4c50b452839e768ec703eca0",
+      "companion_parameter": 4084287530,
+      "complete": false,
+      "conflicts": 2274,
+      "correct": 1,
+      "cuts": 108641,
+      "decision_depth": 33,
+      "deepest": 61,
+      "id": "wrong2_8",
+      "input_pin": {
+        "bytes": 18999,
+        "path": "results/key_schedule_labels_20261102/generated/b_inputs/wrong2_8.json",
+        "sha256": "50068f666b5c3abdab91fcd72ad280ecfa06479a48f9d8f6bdc93de2fcec9492"
+      },
+      "kind": "PLAIN",
+      "language": "en",
+      "nodes": 2966,
+      "output_pin": {
+        "bytes": 369,
+        "path": "results/key_schedule_labels_20261102/generated/b_outputs/wrong2_8.json",
+        "sha256": "8879083902c2385cfc1566d877444a9899da7f87a0a77b53ac257c0fac364a01"
+      },
+      "pass_case": false,
+      "path_passes": 3569,
+      "plant_id": "wrong2",
+      "prefix_lengths": [
+        1,
+        23,
+        1,
+        18,
+        4,
+        11,
+        1,
+        1,
+        1
+      ],
+      "reencrypt": false,
+      "sampler_seed": 884610208,
+      "seconds": 30.0018,
+      "status": "UNKNOWN",
+      "total": 1027,
+      "true_table_hash": "ca9bda46129c7b6a6375708ed6534130ed7263d2d6fd26c2bc4aa4812923fd79",
+      "truth_sampler": "REF; candidate companions are not planted keys",
+      "within_budget": false,
+      "witnesses": 0,
+      "wrong_parameter": 4084287531,
+      "wrong_table_hash": "32e63c18b0cbf026fe1e7ad57f37ce6e2180164c2bd6dc74efba02445642591c"
+    },
+    {
+      "L": 83,
+      "arm": "SEED",
+      "book": 1342,
+      "branches": 4284,
+      "cap_seconds": 30.0,
+      "companion_hash": "fa3447406ee8daffa48251f9a71188eae65be9c1b73beba7d4abc1217866c3de",
+      "companion_parameter": 783642020,
+      "complete": false,
+      "conflicts": 3629,
+      "correct": 3,
+      "cuts": 199848,
+      "decision_depth": 28,
+      "deepest": 50,
+      "id": "wrong2_9",
+      "input_pin": {
+        "bytes": 18988,
+        "path": "results/key_schedule_labels_20261102/generated/b_inputs/wrong2_9.json",
+        "sha256": "5d97c6b5cfcefdc299ee66f1df0b7ab37cc64259358fe741edba3b2b36aefa20"
+      },
+      "kind": "PLAIN",
+      "language": "en",
+      "nodes": 4285,
+      "output_pin": {
+        "bytes": 348,
+        "path": "results/key_schedule_labels_20261102/generated/b_outputs/wrong2_9.json",
+        "sha256": "e208c36ef604ada214e2fce95f499a38ab491b177bb57d38eb9eb7f62945717f"
+      },
+      "pass_case": false,
+      "path_passes": 4938,
+      "plant_id": "wrong2",
+      "prefix_lengths": [
+        1,
+        8,
+        1,
+        18,
+        8,
+        11,
+        1,
+        1,
+        1
+      ],
+      "reencrypt": false,
+      "sampler_seed": 884610209,
+      "seconds": 30.0065,
+      "status": "UNKNOWN",
+      "total": 1027,
+      "true_table_hash": "ca9bda46129c7b6a6375708ed6534130ed7263d2d6fd26c2bc4aa4812923fd79",
+      "truth_sampler": "REF; candidate companions are not planted keys",
+      "within_budget": false,
+      "witnesses": 0,
+      "wrong_parameter": 783642021,
+      "wrong_table_hash": "18860d49124ccc1944c40cd2b4c8903db89bd5f8cfa6166977f73b2b6eaa97b6"
+    },
+    {
+      "L": 83,
+      "arm": "SEED",
+      "book": 1342,
+      "branches": 3059,
+      "cap_seconds": 30.0,
+      "companion_hash": "54328d2b9bae2960426c4d7d125701abf4c0b70cd2de49a376404cd15e4c443f",
+      "companion_parameter": 3054290292,
+      "complete": false,
+      "conflicts": 2566,
+      "correct": 0,
+      "cuts": 167878,
+      "decision_depth": 14,
+      "deepest": 23,
+      "id": "wrong2_10",
+      "input_pin": {
+        "bytes": 19004,
+        "path": "results/key_schedule_labels_20261102/generated/b_inputs/wrong2_10.json",
+        "sha256": "6a1516f7d829bf717575a9837097b6d478a1c9b10da00ab938c87404c0e77137"
+      },
+      "kind": "PLAIN",
+      "language": "en",
+      "nodes": 3060,
+      "output_pin": {
+        "bytes": 275,
+        "path": "results/key_schedule_labels_20261102/generated/b_outputs/wrong2_10.json",
+        "sha256": "3793ded121db0e7959fb258524cbf44de7560b535c8a63d5c1fa6fbe6c854667"
+      },
+      "pass_case": false,
+      "path_passes": 3566,
+      "plant_id": "wrong2",
+      "prefix_lengths": [
+        1,
+        8,
+        1,
+        5,
+        3,
+        2,
+        1,
+        1,
+        1
+      ],
+      "reencrypt": false,
+      "sampler_seed": 884610210,
+      "seconds": 30.0152,
+      "status": "UNKNOWN",
+      "total": 1027,
+      "true_table_hash": "ca9bda46129c7b6a6375708ed6534130ed7263d2d6fd26c2bc4aa4812923fd79",
+      "truth_sampler": "REF; candidate companions are not planted keys",
+      "within_budget": false,
+      "witnesses": 0,
+      "wrong_parameter": 3054290293,
+      "wrong_table_hash": "beeba5e7fdd433bec140552b62749359d19cd4b521d139b1e41be1503e73f75a"
+    },
+    {
+      "L": 83,
+      "arm": "SEED",
+      "book": 1342,
+      "branches": 2865,
+      "cap_seconds": 30.0,
+      "companion_hash": "77c07fbcdfff9325e787eff21dcc783b8c9dbf13be1799341213c80a888ebc33",
+      "companion_parameter": 82849017,
+      "complete": false,
+      "conflicts": 2210,
+      "correct": 1,
+      "cuts": 128842,
+      "decision_depth": 24,
+      "deepest": 41,
+      "id": "wrong2_11",
+      "input_pin": {
+        "bytes": 19007,
+        "path": "results/key_schedule_labels_20261102/generated/b_inputs/wrong2_11.json",
+        "sha256": "0aef6fb2987af2a3e34e233cfa69a12c03997664a630a20a2efa2b0c7eb435ba"
+      },
+      "kind": "PLAIN",
+      "language": "en",
+      "nodes": 2866,
+      "output_pin": {
+        "bytes": 322,
+        "path": "results/key_schedule_labels_20261102/generated/b_outputs/wrong2_11.json",
+        "sha256": "7f35eb9efb33b5b6d409527512401ef5324ea8e4bdadb8b29ad827cadaa2d473"
+      },
+      "pass_case": false,
+      "path_passes": 3619,
+      "plant_id": "wrong2",
+      "prefix_lengths": [
+        1,
+        23,
+        1,
+        6,
+        4,
+        3,
+        1,
+        1,
+        1
+      ],
+      "reencrypt": false,
+      "sampler_seed": 884610211,
+      "seconds": 30.0053,
+      "status": "UNKNOWN",
+      "total": 1027,
+      "true_table_hash": "ca9bda46129c7b6a6375708ed6534130ed7263d2d6fd26c2bc4aa4812923fd79",
+      "truth_sampler": "REF; candidate companions are not planted keys",
+      "within_budget": false,
+      "witnesses": 0,
+      "wrong_parameter": 82849016,
+      "wrong_table_hash": "0f9528f7e532bf880b36cfa37df9fcca56132815e8fdfee29eacae831597331c"
+    },
+    {
+      "L": 83,
+      "arm": "SEED",
+      "book": 1342,
+      "branches": 2828,
+      "cap_seconds": 30.0,
+      "companion_hash": "6e7446e160a77f5136ecf7b298a370223b06307a464978253f37e49dafc606d5",
+      "companion_parameter": 4100804641,
+      "complete": false,
+      "conflicts": 2196,
+      "correct": 2,
+      "cuts": 89242,
+      "decision_depth": 31,
+      "deepest": 61,
+      "id": "wrong2_12",
+      "input_pin": {
+        "bytes": 18989,
+        "path": "results/key_schedule_labels_20261102/generated/b_inputs/wrong2_12.json",
+        "sha256": "bedd761c278f904b39d2f2cf26a48fbd65a97c0f3bce7d459a8eed2dea36b227"
+      },
+      "kind": "PLAIN",
+      "language": "en",
+      "nodes": 2829,
+      "output_pin": {
+        "bytes": 366,
+        "path": "results/key_schedule_labels_20261102/generated/b_outputs/wrong2_12.json",
+        "sha256": "8b6bd5caf8587270a4281c60956e57ae409476a559056aa18e7294679815c697"
+      },
+      "pass_case": false,
+      "path_passes": 3160,
+      "plant_id": "wrong2",
+      "prefix_lengths": [
+        1,
+        23,
+        1,
+        18,
+        4,
+        11,
+        1,
+        1,
+        1
+      ],
+      "reencrypt": false,
+      "sampler_seed": 884610212,
+      "seconds": 30.0065,
+      "status": "UNKNOWN",
+      "total": 1027,
+      "true_table_hash": "ca9bda46129c7b6a6375708ed6534130ed7263d2d6fd26c2bc4aa4812923fd79",
+      "truth_sampler": "REF; candidate companions are not planted keys",
+      "within_budget": false,
+      "witnesses": 0,
+      "wrong_parameter": 4100804640,
+      "wrong_table_hash": "68d456f67c669e8bfe9e7b50cb18d4323becbd88ffea26fd5a1f2fb26b0b380d"
+    },
+    {
+      "L": 83,
+      "arm": "SEED",
+      "book": 1342,
+      "branches": 3321,
+      "cap_seconds": 30.0,
+      "companion_hash": "ba4a5a9a9114696c42daebba97971c05475d833e607a62a713817982a426b292",
+      "companion_parameter": 383489804,
+      "complete": false,
+      "conflicts": 2609,
+      "correct": 3,
+      "cuts": 123764,
+      "decision_depth": 36,
+      "deepest": 65,
+      "id": "wrong2_13",
+      "input_pin": {
+        "bytes": 19010,
+        "path": "results/key_schedule_labels_20261102/generated/b_inputs/wrong2_13.json",
+        "sha256": "c2d6aabc60b33aa71080516fe602b5db552bbace9592bbed14eb9020effe7155"
+      },
+      "kind": "PLAIN",
+      "language": "en",
+      "nodes": 3322,
+      "output_pin": {
+        "bytes": 380,
+        "path": "results/key_schedule_labels_20261102/generated/b_outputs/wrong2_13.json",
+        "sha256": "c8259ede662dd33a5a617d04550fe8f6c620f934b23eedfacc0c05cb0600a96a"
+      },
+      "pass_case": false,
+      "path_passes": 3363,
+      "plant_id": "wrong2",
+      "prefix_lengths": [
+        1,
+        23,
+        1,
+        18,
+        8,
+        11,
+        1,
+        1,
+        1
+      ],
+      "reencrypt": false,
+      "sampler_seed": 884610213,
+      "seconds": 30.0008,
+      "status": "UNKNOWN",
+      "total": 1027,
+      "true_table_hash": "ca9bda46129c7b6a6375708ed6534130ed7263d2d6fd26c2bc4aa4812923fd79",
+      "truth_sampler": "REF; candidate companions are not planted keys",
+      "within_budget": false,
+      "witnesses": 0,
+      "wrong_parameter": 383489805,
+      "wrong_table_hash": "9b20ac652cb6f6504067280452006352872e74799e231355c237cf78dbe29677"
+    },
+    {
+      "L": 83,
+      "arm": "SEED",
+      "book": 1342,
+      "branches": 4069,
+      "cap_seconds": 30.0,
+      "companion_hash": "3368968a556ed9b1f0cafe641c04f8ca700985fedfa18e7d3f12055e1d71fe3e",
+      "companion_parameter": 3805292029,
+      "complete": false,
+      "conflicts": 3444,
+      "correct": 0,
+      "cuts": 175747,
+      "decision_depth": 33,
+      "deepest": 55,
+      "id": "wrong2_14",
+      "input_pin": {
+        "bytes": 19004,
+        "path": "results/key_schedule_labels_20261102/generated/b_inputs/wrong2_14.json",
+        "sha256": "e4fd170f1d525a0f00a1b381e41b6448104043fa997864841913ffdceb6c793b"
+      },
+      "kind": "PLAIN",
+      "language": "en",
+      "nodes": 4070,
+      "output_pin": {
+        "bytes": 358,
+        "path": "results/key_schedule_labels_20261102/generated/b_outputs/wrong2_14.json",
+        "sha256": "f8ca7207d370520ecd6449f5170a39061aa34da6cc9085d4fefeab236132a916"
+      },
+      "pass_case": false,
+      "path_passes": 4688,
+      "plant_id": "wrong2",
+      "prefix_lengths": [
+        1,
+        8,
+        1,
+        18,
+        8,
+        11,
+        1,
+        6,
+        1
+      ],
+      "reencrypt": false,
+      "sampler_seed": 884610214,
+      "seconds": 30.0035,
+      "status": "UNKNOWN",
+      "total": 1027,
+      "true_table_hash": "ca9bda46129c7b6a6375708ed6534130ed7263d2d6fd26c2bc4aa4812923fd79",
+      "truth_sampler": "REF; candidate companions are not planted keys",
+      "within_budget": false,
+      "witnesses": 0,
+      "wrong_parameter": 3805292028,
+      "wrong_table_hash": "0fbfe2de9a62cf1c373035dfb8336a7bc847273afea2d6abe1ef4b5e7d8adcf1"
+    },
+    {
+      "L": 83,
+      "arm": "SEED",
+      "book": 1342,
+      "branches": 3113,
+      "cap_seconds": 30.0,
+      "companion_hash": "fc778f3e1dad85f7fa30e122d036167cfcb64620ce2de2a7ac27ad30ef1d92a5",
+      "companion_parameter": 2695383905,
+      "complete": false,
+      "conflicts": 2471,
+      "correct": 4,
+      "cuts": 138263,
+      "decision_depth": 32,
+      "deepest": 58,
+      "id": "wrong2_15",
+      "input_pin": {
+        "bytes": 19001,
+        "path": "results/key_schedule_labels_20261102/generated/b_inputs/wrong2_15.json",
+        "sha256": "a6a1f209da32f5ce66fa18ca9cff05710824fd46f786c6a92d236b9ecab22a9a"
+      },
+      "kind": "PLAIN",
+      "language": "en",
+      "nodes": 3114,
+      "output_pin": {
+        "bytes": 367,
+        "path": "results/key_schedule_labels_20261102/generated/b_outputs/wrong2_15.json",
+        "sha256": "a54756659ccf565352bfaa02af28c2b9253b941ecf60551ca2c98e4283649276"
+      },
+      "pass_case": false,
+      "path_passes": 3691,
+      "plant_id": "wrong2",
+      "prefix_lengths": [
+        1,
+        20,
+        1,
+        18,
+        4,
+        11,
+        1,
+        1,
+        1
+      ],
+      "reencrypt": false,
+      "sampler_seed": 884610215,
+      "seconds": 30.0056,
+      "status": "UNKNOWN",
+      "total": 1027,
+      "true_table_hash": "ca9bda46129c7b6a6375708ed6534130ed7263d2d6fd26c2bc4aa4812923fd79",
+      "truth_sampler": "REF; candidate companions are not planted keys",
+      "within_budget": false,
+      "witnesses": 0,
+      "wrong_parameter": 2695383904,
+      "wrong_table_hash": "ff16c242f1708f35b66c06a84539020d054ec28a0c2b0a91c4ca4e4fc334fc2c"
+    },
+    {
+      "L": 83,
+      "arm": "CONJ",
+      "book": 13691,
+      "branches": 4367,
+      "cap_seconds": 30.0,
+      "companion_hash": "b0446153e08276f7f62d577d83d40fc73c6ce8222303145c0c76f6fd86052c3d",
+      "companion_parameter": [
+        [
+          16,
+          35
+        ],
+        [
+          10,
+          24
+        ],
+        [
+          3,
+          37
+        ],
+        [
+          9,
+          0
+        ],
+        [
+          2,
+          18
+        ],
+        [
+          14,
+          5
+        ]
+      ],
+      "complete": false,
+      "conflicts": 3888,
+      "correct": 8,
+      "cuts": 133937,
+      "decision_depth": 28,
+      "deepest": 44,
+      "id": "wrong3_0",
+      "input_pin": {
+        "bytes": 19021,
+        "path": "results/key_schedule_labels_20261102/generated/b_inputs/wrong3_0.json",
+        "sha256": "cd63ca438fe44aff1d6ac1132012930d8b7b2f7ac9b235cb7f12e696f82d7c20"
+      },
+      "kind": "PLAIN",
+      "language": "fi",
+      "nodes": 4368,
+      "output_pin": {
+        "bytes": 335,
+        "path": "results/key_schedule_labels_20261102/generated/b_outputs/wrong3_0.json",
+        "sha256": "24e620023514ae1a884ca8178287be572b9b9bad541453c2ac7cee8d57144ef8"
+      },
+      "pass_case": false,
+      "path_passes": 4849,
+      "plant_id": "wrong3",
+      "prefix_lengths": [
+        1,
+        8,
+        5,
+        1,
+        4,
+        11,
+        1,
+        5,
+        8
+      ],
+      "reencrypt": false,
+      "sampler_seed": 884610300,
+      "seconds": 30.0061,
+      "status": "UNKNOWN",
+      "total": 1027,
+      "true_table_hash": "f331dcd32d508cab07911cbb985dc1c4ebff35b64b3b41e9e169eb9314bda9e7",
+      "truth_sampler": "REF; candidate companions are not planted keys",
+      "within_budget": false,
+      "witnesses": 0,
+      "wrong_parameter": [
+        [
+          10,
+          35
+        ],
+        [
+          16,
+          24
+        ],
+        [
+          3,
+          37
+        ],
+        [
+          9,
+          0
+        ],
+        [
+          2,
+          18
+        ],
+        [
+          14,
+          5
+        ]
+      ],
+      "wrong_table_hash": "efb9bc762671d13224b31288affb6f86311335ba9de7623fae09447032951ff2"
+    },
+    {
+      "L": 83,
+      "arm": "CONJ",
+      "book": 13691,
+      "branches": 3268,
+      "cap_seconds": 30.0,
+      "companion_hash": "c6fe5242b42b1fdf187505907382340fb8743435384cafc71501d75d69f34e2c",
+      "companion_parameter": [
+        [
+          21,
+          10
+        ],
+        [
+          24,
+          29
+        ],
+        [
+          1,
+          35
+        ],
+        [
+          11,
+          8
+        ],
+        [
+          14,
+          6
+        ],
+        [
+          2,
+          18
+        ]
+      ],
+      "complete": false,
+      "conflicts": 2758,
+      "correct": 6,
+      "cuts": 103027,
+      "decision_depth": 41,
+      "deepest": 70,
+      "id": "wrong3_1",
+      "input_pin": {
+        "bytes": 19021,
+        "path": "results/key_schedule_labels_20261102/generated/b_inputs/wrong3_1.json",
+        "sha256": "091fb82ab56125cf353a5e9354b15f67e7cdd273a5da6a0a0c189cb722455808"
+      },
+      "kind": "PLAIN",
+      "language": "fi",
+      "nodes": 3269,
+      "output_pin": {
+        "bytes": 405,
+        "path": "results/key_schedule_labels_20261102/generated/b_outputs/wrong3_1.json",
+        "sha256": "64ed89b66ef16c23d43141f3eb361667e44e67394b111d0ae486809d9b891f8a"
+      },
+      "pass_case": false,
+      "path_passes": 3798,
+      "plant_id": "wrong3",
+      "prefix_lengths": [
+        4,
+        13,
+        5,
+        10,
+        4,
+        11,
+        10,
+        5,
+        8
+      ],
+      "reencrypt": false,
+      "sampler_seed": 884610301,
+      "seconds": 30.0004,
+      "status": "UNKNOWN",
+      "total": 1027,
+      "true_table_hash": "f331dcd32d508cab07911cbb985dc1c4ebff35b64b3b41e9e169eb9314bda9e7",
+      "truth_sampler": "REF; candidate companions are not planted keys",
+      "within_budget": false,
+      "witnesses": 0,
+      "wrong_parameter": [
+        [
+          24,
+          10
+        ],
+        [
+          21,
+          29
+        ],
+        [
+          1,
+          35
+        ],
+        [
+          11,
+          8
+        ],
+        [
+          14,
+          6
+        ],
+        [
+          2,
+          18
+        ]
+      ],
+      "wrong_table_hash": "690bfa5016b961c99db9c05f2bf8ab70da4bab6868d928d3e0638fdabaa2a338"
+    },
+    {
+      "L": 83,
+      "arm": "CONJ",
+      "book": 13691,
+      "branches": 3301,
+      "cap_seconds": 30.0,
+      "companion_hash": "6e44285fd19698abf1733f5674ef12942adfa37969f750a261d74bc9077a9d37",
+      "companion_parameter": [
+        [
+          29,
+          24
+        ],
+        [
+          35,
+          10
+        ],
+        [
+          21,
+          37
+        ],
+        [
+          11,
+          0
+        ],
+        [
+          6,
+          15
+        ],
+        [
+          8,
+          5
+        ]
+      ],
+      "complete": false,
+      "conflicts": 2744,
+      "correct": 4,
+      "cuts": 84833,
+      "decision_depth": 37,
+      "deepest": 59,
+      "id": "wrong3_2",
+      "input_pin": {
+        "bytes": 19020,
+        "path": "results/key_schedule_labels_20261102/generated/b_inputs/wrong3_2.json",
+        "sha256": "f5d9579b6769f62d9b14dbc5ae1537ed1b97840555d1c815bbacdbc592ec51b1"
+      },
+      "kind": "PLAIN",
+      "language": "fi",
+      "nodes": 3302,
+      "output_pin": {
+        "bytes": 373,
+        "path": "results/key_schedule_labels_20261102/generated/b_outputs/wrong3_2.json",
+        "sha256": "847034f6fa9252351f2e6c40a165e15965426ce5382e8f309d55a363e5d350ec"
+      },
+      "pass_case": false,
+      "path_passes": 3861,
+      "plant_id": "wrong3",
+      "prefix_lengths": [
+        1,
+        13,
+        5,
+        2,
+        4,
+        11,
+        10,
+        5,
+        8
+      ],
+      "reencrypt": false,
+      "sampler_seed": 884610302,
+      "seconds": 30.0278,
+      "status": "UNKNOWN",
+      "total": 1027,
+      "true_table_hash": "f331dcd32d508cab07911cbb985dc1c4ebff35b64b3b41e9e169eb9314bda9e7",
+      "truth_sampler": "REF; candidate companions are not planted keys",
+      "within_budget": false,
+      "witnesses": 0,
+      "wrong_parameter": [
+        [
+          35,
+          24
+        ],
+        [
+          29,
+          10
+        ],
+        [
+          21,
+          37
+        ],
+        [
+          11,
+          0
+        ],
+        [
+          6,
+          15
+        ],
+        [
+          8,
+          5
+        ]
+      ],
+      "wrong_table_hash": "2833be4e15ad003ac285ed9186251c63ccbf602572c874871c2ddff63cf87cd8"
+    },
+    {
+      "L": 83,
+      "arm": "CONJ",
+      "book": 13691,
+      "branches": 3399,
+      "cap_seconds": 30.0,
+      "companion_hash": "1f014ee7bcb5ee4c7ebb439057f040fddea5683004d728228d0e7bc9378a8369",
+      "companion_parameter": [
+        [
+          40,
+          10
+        ],
+        [
+          21,
+          3
+        ],
+        [
+          12,
+          33
+        ],
+        [
+          17,
+          8
+        ],
+        [
+          13,
+          0
+        ],
+        [
+          5,
+          14
+        ]
+      ],
+      "complete": false,
+      "conflicts": 3084,
+      "correct": 5,
+      "cuts": 223710,
+      "decision_depth": 18,
+      "deepest": 29,
+      "id": "wrong3_3",
+      "input_pin": {
+        "bytes": 19022,
+        "path": "results/key_schedule_labels_20261102/generated/b_inputs/wrong3_3.json",
+        "sha256": "75cb84d79ff4fdb765c6deacd1c73547a735ae94fa5097c717efcbf8dac2fb76"
+      },
+      "kind": "PLAIN",
+      "language": "fi",
+      "nodes": 3400,
+      "output_pin": {
+        "bytes": 295,
+        "path": "results/key_schedule_labels_20261102/generated/b_outputs/wrong3_3.json",
+        "sha256": "f8095d0a98c712cb08855feb0eac5af064a688e991dccbb7a2ad4566bcf8f79f"
+      },
+      "pass_case": false,
+      "path_passes": 3747,
+      "plant_id": "wrong3",
+      "prefix_lengths": [
+        4,
+        2,
+        4,
+        1,
+        4,
+        3,
+        1,
+        2,
+        8
+      ],
+      "reencrypt": false,
+      "sampler_seed": 884610303,
+      "seconds": 30.0014,
+      "status": "UNKNOWN",
+      "total": 1027,
+      "true_table_hash": "f331dcd32d508cab07911cbb985dc1c4ebff35b64b3b41e9e169eb9314bda9e7",
+      "truth_sampler": "REF; candidate companions are not planted keys",
+      "within_budget": false,
+      "witnesses": 0,
+      "wrong_parameter": [
+        [
+          21,
+          10
+        ],
+        [
+          40,
+          3
+        ],
+        [
+          12,
+          33
+        ],
+        [
+          17,
+          8
+        ],
+        [
+          13,
+          0
+        ],
+        [
+          5,
+          14
+        ]
+      ],
+      "wrong_table_hash": "29fb789d85daa67a1dba0d425687412b82d1d29984e6d1d059938d5028868b0d"
+    },
+    {
+      "L": 83,
+      "arm": "CONJ",
+      "book": 13691,
+      "branches": 5530,
+      "cap_seconds": 30.0,
+      "companion_hash": "65bc0068ece82480aa61310a2cb5aa21f88f8466e83aa1c7cde23e38d7b83b1c",
+      "companion_parameter": [
+        [
+          12,
+          10
+        ],
+        [
+          24,
+          1
+        ],
+        [
+          37,
+          7
+        ],
+        [
+          6,
+          9
+        ],
+        [
+          15,
+          14
+        ],
+        [
+          2,
+          5
+        ]
+      ],
+      "complete": false,
+      "conflicts": 4851,
+      "correct": 10,
+      "cuts": 160903,
+      "decision_depth": 36,
+      "deepest": 61,
+      "id": "wrong3_4",
+      "input_pin": {
+        "bytes": 19021,
+        "path": "results/key_schedule_labels_20261102/generated/b_inputs/wrong3_4.json",
+        "sha256": "5bf3d51d6a596df9e16f0af84aa1b0cc6165d01ca7f22f015fb8e1b4b441cc46"
+      },
+      "kind": "PLAIN",
+      "language": "fi",
+      "nodes": 5531,
+      "output_pin": {
+        "bytes": 374,
+        "path": "results/key_schedule_labels_20261102/generated/b_outputs/wrong3_4.json",
+        "sha256": "0f12b1d1b66daa22d8d4dbfdcdaeda9dab7d7aef0d5ae0dcd430ef53cb0b1274"
+      },
+      "pass_case": false,
+      "path_passes": 6288,
+      "plant_id": "wrong3",
+      "prefix_lengths": [
+        4,
+        13,
+        14,
+        1,
+        4,
+        11,
+        1,
+        5,
+        8
+      ],
+      "reencrypt": false,
+      "sampler_seed": 884610304,
+      "seconds": 30.0028,
+      "status": "UNKNOWN",
+      "total": 1027,
+      "true_table_hash": "f331dcd32d508cab07911cbb985dc1c4ebff35b64b3b41e9e169eb9314bda9e7",
+      "truth_sampler": "REF; candidate companions are not planted keys",
+      "within_budget": false,
+      "witnesses": 0,
+      "wrong_parameter": [
+        [
+          24,
+          10
+        ],
+        [
+          12,
+          1
+        ],
+        [
+          37,
+          7
+        ],
+        [
+          6,
+          9
+        ],
+        [
+          15,
+          14
+        ],
+        [
+          2,
+          5
+        ]
+      ],
+      "wrong_table_hash": "82f586b4387046763b22b48c2b3a005559599da325f9126915a4372807d4d860"
+    },
+    {
+      "L": 83,
+      "arm": "CONJ",
+      "book": 13691,
+      "branches": 2739,
+      "cap_seconds": 30.0,
+      "companion_hash": "4f12b47e7ae750c6b7ede00b33c50bfb7645766d99d64d280ee84ab08b966199",
+      "companion_parameter": [
+        [
+          1,
+          29
+        ],
+        [
+          24,
+          21
+        ],
+        [
+          7,
+          33
+        ],
+        [
+          2,
+          14
+        ],
+        [
+          8,
+          0
+        ],
+        [
+          13,
+          18
+        ]
+      ],
+      "complete": false,
+      "conflicts": 2327,
+      "correct": 5,
+      "cuts": 75419,
+      "decision_depth": 41,
+      "deepest": 68,
+      "id": "wrong3_5",
+      "input_pin": {
+        "bytes": 19021,
+        "path": "results/key_schedule_labels_20261102/generated/b_inputs/wrong3_5.json",
+        "sha256": "0ad2dd1ccebb3410a3c56958afb2ccff9c95c258cb853e7096290acb3f601085"
+      },
+      "kind": "PLAIN",
+      "language": "fi",
+      "nodes": 2740,
+      "output_pin": {
+        "bytes": 393,
+        "path": "results/key_schedule_labels_20261102/generated/b_outputs/wrong3_5.json",
+        "sha256": "e42e6b085985380312484c23aec2b50aae2b23e4b7a342e36491b5e7ad9eab83"
+      },
+      "pass_case": false,
+      "path_passes": 3184,
+      "plant_id": "wrong3",
+      "prefix_lengths": [
+        4,
+        18,
+        14,
+        2,
+        4,
+        11,
+        2,
+        5,
+        8
+      ],
+      "reencrypt": false,
+      "sampler_seed": 884610305,
+      "seconds": 30.0136,
+      "status": "UNKNOWN",
+      "total": 1027,
+      "true_table_hash": "f331dcd32d508cab07911cbb985dc1c4ebff35b64b3b41e9e169eb9314bda9e7",
+      "truth_sampler": "REF; candidate companions are not planted keys",
+      "within_budget": false,
+      "witnesses": 0,
+      "wrong_parameter": [
+        [
+          24,
+          29
+        ],
+        [
+          1,
+          21
+        ],
+        [
+          7,
+          33
+        ],
+        [
+          2,
+          14
+        ],
+        [
+          8,
+          0
+        ],
+        [
+          13,
+          18
+        ]
+      ],
+      "wrong_table_hash": "a3a02dee2da67e29d3e478f5caac1cd7292154b71fca3eab4748bdd9d6d712b3"
+    },
+    {
+      "L": 83,
+      "arm": "CONJ",
+      "book": 13691,
+      "branches": 2845,
+      "cap_seconds": 30.0,
+      "companion_hash": "e5ac79038ec268b34cb07e4d4f96e3adafe61ef85c4b6b21cf88e27fd52ee435",
+      "companion_parameter": [
+        [
+          35,
+          7
+        ],
+        [
+          40,
+          12
+        ],
+        [
+          16,
+          37
+        ],
+        [
+          15,
+          5
+        ],
+        [
+          4,
+          18
+        ],
+        [
+          2,
+          8
+        ]
+      ],
+      "complete": false,
+      "conflicts": 2455,
+      "correct": 3,
+      "cuts": 136540,
+      "decision_depth": 14,
+      "deepest": 18,
+      "id": "wrong3_6",
+      "input_pin": {
+        "bytes": 19020,
+        "path": "results/key_schedule_labels_20261102/generated/b_inputs/wrong3_6.json",
+        "sha256": "4d10448c4c274a25c3fcd00148844ef7b565119458b9bb3ec74874c87fd20360"
+      },
+      "kind": "PLAIN",
+      "language": "fi",
+      "nodes": 2846,
+      "output_pin": {
+        "bytes": 267,
+        "path": "results/key_schedule_labels_20261102/generated/b_outputs/wrong3_6.json",
+        "sha256": "ab607943617620d1be763d9fe0b420132a915d710c4eec8d620b44181fa660f3"
+      },
+      "pass_case": false,
+      "path_passes": 3236,
+      "plant_id": "wrong3",
+      "prefix_lengths": [
+        0,
+        2,
+        1,
+        1,
+        0,
+        4,
+        1,
+        4,
+        5
+      ],
+      "reencrypt": false,
+      "sampler_seed": 884610306,
+      "seconds": 30.004,
+      "status": "UNKNOWN",
+      "total": 1027,
+      "true_table_hash": "f331dcd32d508cab07911cbb985dc1c4ebff35b64b3b41e9e169eb9314bda9e7",
+      "truth_sampler": "REF; candidate companions are not planted keys",
+      "within_budget": false,
+      "witnesses": 0,
+      "wrong_parameter": [
+        [
+          40,
+          7
+        ],
+        [
+          35,
+          12
+        ],
+        [
+          16,
+          37
+        ],
+        [
+          15,
+          5
+        ],
+        [
+          4,
+          18
+        ],
+        [
+          2,
+          8
+        ]
+      ],
+      "wrong_table_hash": "ee234511b76814b1f9b8164a0c7df0c58af7f5676cd4b076d4284200eed01955"
+    },
+    {
+      "L": 83,
+      "arm": "CONJ",
+      "book": 13691,
+      "branches": 3779,
+      "cap_seconds": 30.0,
+      "companion_hash": "3bf8052f1455fd86843ef4f09480385c7a03c706e5987310e44c617fd76d7776",
+      "companion_parameter": [
+        [
+          10,
+          12
+        ],
+        [
+          24,
+          16
+        ],
+        [
+          3,
+          33
+        ],
+        [
+          8,
+          11
+        ],
+        [
+          9,
+          18
+        ],
+        [
+          6,
+          0
+        ]
+      ],
+      "complete": false,
+      "conflicts": 3104,
+      "correct": 7,
+      "cuts": 186203,
+      "decision_depth": 26,
+      "deepest": 43,
+      "id": "wrong3_7",
+      "input_pin": {
+        "bytes": 19021,
+        "path": "results/key_schedule_labels_20261102/generated/b_inputs/wrong3_7.json",
+        "sha256": "53349229a9bdf3e1e7ddf8892601666d5a3038422f6e4c1cbc67565f83b9c5f3"
+      },
+      "kind": "PLAIN",
+      "language": "fi",
+      "nodes": 3780,
+      "output_pin": {
+        "bytes": 328,
+        "path": "results/key_schedule_labels_20261102/generated/b_outputs/wrong3_7.json",
+        "sha256": "41b310802e9380446a0ecc2be2e352c452c30f0764a9be2c1fa912ff891866d3"
+      },
+      "pass_case": false,
+      "path_passes": 4461,
+      "plant_id": "wrong3",
+      "prefix_lengths": [
+        1,
+        7,
+        5,
+        1,
+        4,
+        11,
+        1,
+        5,
+        8
+      ],
+      "reencrypt": false,
+      "sampler_seed": 884610307,
+      "seconds": 30.01,
+      "status": "UNKNOWN",
+      "total": 1027,
+      "true_table_hash": "f331dcd32d508cab07911cbb985dc1c4ebff35b64b3b41e9e169eb9314bda9e7",
+      "truth_sampler": "REF; candidate companions are not planted keys",
+      "within_budget": false,
+      "witnesses": 0,
+      "wrong_parameter": [
+        [
+          24,
+          12
+        ],
+        [
+          10,
+          16
+        ],
+        [
+          3,
+          33
+        ],
+        [
+          8,
+          11
+        ],
+        [
+          9,
+          18
+        ],
+        [
+          6,
+          0
+        ]
+      ],
+      "wrong_table_hash": "09dff33a8e34508f4a20d5a475b634cdca45eb0dd6b082c712bfde1e66f1d4b5"
+    },
+    {
+      "L": 83,
+      "arm": "SEED",
+      "book": 13691,
+      "branches": 3838,
+      "cap_seconds": 30.0,
+      "companion_hash": "21eaa0cee91b91db26d92d946158f3724387fa3aabb3886dfdfd1309b4d3a9d3",
+      "companion_parameter": 850701168,
+      "complete": false,
+      "conflicts": 3299,
+      "correct": 7,
+      "cuts": 109761,
+      "decision_depth": 41,
+      "deepest": 64,
+      "id": "wrong3_8",
+      "input_pin": {
+        "bytes": 19022,
+        "path": "results/key_schedule_labels_20261102/generated/b_inputs/wrong3_8.json",
+        "sha256": "35d1db49d9077a01b63b0b26b45d37d60c7b6ef5669289be864c63c12cd2633c"
+      },
+      "kind": "PLAIN",
+      "language": "fi",
+      "nodes": 3839,
+      "output_pin": {
+        "bytes": 380,
+        "path": "results/key_schedule_labels_20261102/generated/b_outputs/wrong3_8.json",
+        "sha256": "f9c5f5d05b8c901a8cdd0e019cb724bfe3988bb122bbec3b295809973cb99ac4"
+      },
+      "pass_case": false,
+      "path_passes": 4419,
+      "plant_id": "wrong3",
+      "prefix_lengths": [
+        1,
+        28,
+        5,
+        1,
+        4,
+        11,
+        1,
+        5,
+        8
+      ],
+      "reencrypt": false,
+      "sampler_seed": 884610308,
+      "seconds": 30.0033,
+      "status": "UNKNOWN",
+      "total": 1027,
+      "true_table_hash": "f331dcd32d508cab07911cbb985dc1c4ebff35b64b3b41e9e169eb9314bda9e7",
+      "truth_sampler": "REF; candidate companions are not planted keys",
+      "within_budget": false,
+      "witnesses": 0,
+      "wrong_parameter": 850701169,
+      "wrong_table_hash": "fb49ecb01d1d5f99dfb096d4fe6470fd80139aea8751fc3f0318d4eb43d541b1"
+    },
+    {
+      "L": 83,
+      "arm": "SEED",
+      "book": 13691,
+      "branches": 5604,
+      "cap_seconds": 30.0,
+      "companion_hash": "badf3411c17f97a667236adce59702b680aabe6f9ba3815894413211ac99412e",
+      "companion_parameter": 3158370041,
+      "complete": false,
+      "conflicts": 4918,
+      "correct": 2,
+      "cuts": 166974,
+      "decision_depth": 31,
+      "deepest": 51,
+      "id": "wrong3_9",
+      "input_pin": {
+        "bytes": 19025,
+        "path": "results/key_schedule_labels_20261102/generated/b_inputs/wrong3_9.json",
+        "sha256": "70c1a37aebfbad6a734692a06b2a51a238b0b114155324b53e05d5e97b1c6e3e"
+      },
+      "kind": "PLAIN",
+      "language": "fi",
+      "nodes": 5605,
+      "output_pin": {
+        "bytes": 345,
+        "path": "results/key_schedule_labels_20261102/generated/b_outputs/wrong3_9.json",
+        "sha256": "1996ad64273da65808da3e9011b80be7b11a822f7cc88482f579b39d43e01254"
+      },
+      "pass_case": false,
+      "path_passes": 6328,
+      "plant_id": "wrong3",
+      "prefix_lengths": [
+        1,
+        13,
+        5,
+        2,
+        4,
+        11,
+        2,
+        5,
+        8
+      ],
+      "reencrypt": false,
+      "sampler_seed": 884610309,
+      "seconds": 30.0005,
+      "status": "UNKNOWN",
+      "total": 1027,
+      "true_table_hash": "f331dcd32d508cab07911cbb985dc1c4ebff35b64b3b41e9e169eb9314bda9e7",
+      "truth_sampler": "REF; candidate companions are not planted keys",
+      "within_budget": false,
+      "witnesses": 0,
+      "wrong_parameter": 3158370040,
+      "wrong_table_hash": "dbab3ffc1117dbfbb1bf380d854d846342334fda955e09e54eeb13a415f85619"
+    },
+    {
+      "L": 83,
+      "arm": "SEED",
+      "book": 13691,
+      "branches": 4869,
+      "cap_seconds": 30.0,
+      "companion_hash": "0b44a323c183ee63d985ab876e58cec843341d648e95ff78a9525fe9a10283a9",
+      "companion_parameter": 3790997322,
+      "complete": false,
+      "conflicts": 4275,
+      "correct": 6,
+      "cuts": 142131,
+      "decision_depth": 36,
+      "deepest": 56,
+      "id": "wrong3_10",
+      "input_pin": {
+        "bytes": 19016,
+        "path": "results/key_schedule_labels_20261102/generated/b_inputs/wrong3_10.json",
+        "sha256": "fd1c37f72e04f5dbffbdfda4186366814559bd531d8ea4b0b1d2bf610bf7f8d7"
+      },
+      "kind": "PLAIN",
+      "language": "fi",
+      "nodes": 4870,
+      "output_pin": {
+        "bytes": 365,
+        "path": "results/key_schedule_labels_20261102/generated/b_outputs/wrong3_10.json",
+        "sha256": "a2d3578981265a899c75f0d2977dbf370968a82fc049ce9923bd2a75c424f703"
+      },
+      "pass_case": false,
+      "path_passes": 5577,
+      "plant_id": "wrong3",
+      "prefix_lengths": [
+        1,
+        18,
+        5,
+        2,
+        4,
+        11,
+        2,
+        5,
+        8
+      ],
+      "reencrypt": false,
+      "sampler_seed": 884610310,
+      "seconds": 30.0006,
+      "status": "UNKNOWN",
+      "total": 1027,
+      "true_table_hash": "f331dcd32d508cab07911cbb985dc1c4ebff35b64b3b41e9e169eb9314bda9e7",
+      "truth_sampler": "REF; candidate companions are not planted keys",
+      "within_budget": false,
+      "witnesses": 0,
+      "wrong_parameter": 3790997323,
+      "wrong_table_hash": "3369b9abc430bcbeac372fda94fd13873b45d35dd1276843be5f792a90d11301"
+    },
+    {
+      "L": 83,
+      "arm": "SEED",
+      "book": 13691,
+      "branches": 2716,
+      "cap_seconds": 30.0,
+      "companion_hash": "605b917b8521ae8574da6fd24f8775966adfd4976026b323e6c1615e915c3911",
+      "companion_parameter": 248431539,
+      "complete": false,
+      "conflicts": 2281,
+      "correct": 3,
+      "cuts": 156665,
+      "decision_depth": 15,
+      "deepest": 22,
+      "id": "wrong3_11",
+      "input_pin": {
+        "bytes": 19020,
+        "path": "results/key_schedule_labels_20261102/generated/b_inputs/wrong3_11.json",
+        "sha256": "cd375176c643088100abfa6b83607a72ed6e28d66fa7f59da12756a5ebca4a59"
+      },
+      "kind": "PLAIN",
+      "language": "fi",
+      "nodes": 2717,
+      "output_pin": {
+        "bytes": 275,
+        "path": "results/key_schedule_labels_20261102/generated/b_outputs/wrong3_11.json",
+        "sha256": "a078e709432aeca971683132e729372ce5e5002e3b29ed1c56ea1873a5bbfda0"
+      },
+      "pass_case": false,
+      "path_passes": 3151,
+      "plant_id": "wrong3",
+      "prefix_lengths": [
+        0,
+        4,
+        4,
+        1,
+        0,
+        3,
+        1,
+        2,
+        7
+      ],
+      "reencrypt": false,
+      "sampler_seed": 884610311,
+      "seconds": 30.0083,
+      "status": "UNKNOWN",
+      "total": 1027,
+      "true_table_hash": "f331dcd32d508cab07911cbb985dc1c4ebff35b64b3b41e9e169eb9314bda9e7",
+      "truth_sampler": "REF; candidate companions are not planted keys",
+      "within_budget": false,
+      "witnesses": 0,
+      "wrong_parameter": 248431538,
+      "wrong_table_hash": "2108ce046f5dcbb331b4fc3b25b6708e87053f7bd7edba244beb85018cd40218"
+    },
+    {
+      "L": 83,
+      "arm": "SEED",
+      "book": 13691,
+      "branches": 2707,
+      "cap_seconds": 30.0,
+      "companion_hash": "60d28339cd361c3a37543479a76e773444f813d9523a2e8eb861131501d21133",
+      "companion_parameter": 1081754458,
+      "complete": false,
+      "conflicts": 2281,
+      "correct": 2,
+      "cuts": 153339,
+      "decision_depth": 15,
+      "deepest": 22,
+      "id": "wrong3_12",
+      "input_pin": {
+        "bytes": 19022,
+        "path": "results/key_schedule_labels_20261102/generated/b_inputs/wrong3_12.json",
+        "sha256": "3d48d881cec82cf4523bb15eb88788b77b9ce2e94df52dbef797b047e66172d6"
+      },
+      "kind": "PLAIN",
+      "language": "fi",
+      "nodes": 2708,
+      "output_pin": {
+        "bytes": 276,
+        "path": "results/key_schedule_labels_20261102/generated/b_outputs/wrong3_12.json",
+        "sha256": "a35d099ec1bd4e04afacddf5ff47bafd222a0b8219c1414a9ace0d74251e0f71"
+      },
+      "pass_case": false,
+      "path_passes": 3142,
+      "plant_id": "wrong3",
+      "prefix_lengths": [
+        0,
+        4,
+        4,
+        1,
+        0,
+        3,
+        1,
+        2,
+        7
+      ],
+      "reencrypt": false,
+      "sampler_seed": 884610312,
+      "seconds": 30.0066,
+      "status": "UNKNOWN",
+      "total": 1027,
+      "true_table_hash": "f331dcd32d508cab07911cbb985dc1c4ebff35b64b3b41e9e169eb9314bda9e7",
+      "truth_sampler": "REF; candidate companions are not planted keys",
+      "within_budget": false,
+      "witnesses": 0,
+      "wrong_parameter": 1081754459,
+      "wrong_table_hash": "0d3d6da2d382b6fd33c322f9412f537b0b84bd23866d376dd19c10044fbb9ecb"
+    },
+    {
+      "L": 83,
+      "arm": "SEED",
+      "book": 13691,
+      "branches": 2410,
+      "cap_seconds": 30.0,
+      "companion_hash": "759bf49503b64741d37905f00b99a4fc14bab8eaacd581cc6b4d69163ff01c13",
+      "companion_parameter": 2054612143,
+      "complete": false,
+      "conflicts": 1937,
+      "correct": 8,
+      "cuts": 80492,
+      "decision_depth": 47,
+      "deepest": 84,
+      "id": "wrong3_13",
+      "input_pin": {
+        "bytes": 19018,
+        "path": "results/key_schedule_labels_20261102/generated/b_inputs/wrong3_13.json",
+        "sha256": "b4bac224cd79743c826f428685dde2790d22107afe50a5a065c761ec33ec70c9"
+      },
+      "kind": "PLAIN",
+      "language": "fi",
+      "nodes": 2411,
+      "output_pin": {
+        "bytes": 437,
+        "path": "results/key_schedule_labels_20261102/generated/b_outputs/wrong3_13.json",
+        "sha256": "3029b62ce8c062438c591bbf560525ff00c835873a11b6883e82c1c0cbc41360"
+      },
+      "pass_case": false,
+      "path_passes": 2871,
+      "plant_id": "wrong3",
+      "prefix_lengths": [
+        5,
+        18,
+        5,
+        2,
+        18,
+        21,
+        2,
+        5,
+        8
+      ],
+      "reencrypt": false,
+      "sampler_seed": 884610313,
+      "seconds": 30.0053,
+      "status": "UNKNOWN",
+      "total": 1027,
+      "true_table_hash": "f331dcd32d508cab07911cbb985dc1c4ebff35b64b3b41e9e169eb9314bda9e7",
+      "truth_sampler": "REF; candidate companions are not planted keys",
+      "within_budget": false,
+      "witnesses": 0,
+      "wrong_parameter": 2054612142,
+      "wrong_table_hash": "7fe829a9571cf164f96779be0f266c0097f06da24271f3b6106a91d2ed2d706b"
+    },
+    {
+      "L": 83,
+      "arm": "SEED",
+      "book": 13691,
+      "branches": 5186,
+      "cap_seconds": 30.0,
+      "companion_hash": "a4858f7d7688b8ce85eae390e95119fc90cbf3708e921bb478964a5b0be96b34",
+      "companion_parameter": 411682638,
+      "complete": false,
+      "conflicts": 4654,
+      "correct": 3,
+      "cuts": 242376,
+      "decision_depth": 22,
+      "deepest": 34,
+      "id": "wrong3_14",
+      "input_pin": {
+        "bytes": 19017,
+        "path": "results/key_schedule_labels_20261102/generated/b_inputs/wrong3_14.json",
+        "sha256": "7257bb265838aa6ded5bf233748e860b6aa2b7f9c7a0500a7ac4e4d2b9a8ee53"
+      },
+      "kind": "PLAIN",
+      "language": "fi",
+      "nodes": 5187,
+      "output_pin": {
+        "bytes": 309,
+        "path": "results/key_schedule_labels_20261102/generated/b_outputs/wrong3_14.json",
+        "sha256": "d8c58d4f8fccefeb99714dc615b5e2119f18ceb242e747085bf5687dc2c1aa6f"
+      },
+      "pass_case": false,
+      "path_passes": 5832,
+      "plant_id": "wrong3",
+      "prefix_lengths": [
+        5,
+        2,
+        5,
+        1,
+        9,
+        1,
+        1,
+        2,
+        8
+      ],
+      "reencrypt": false,
+      "sampler_seed": 884610314,
+      "seconds": 30.0107,
+      "status": "UNKNOWN",
+      "total": 1027,
+      "true_table_hash": "f331dcd32d508cab07911cbb985dc1c4ebff35b64b3b41e9e169eb9314bda9e7",
+      "truth_sampler": "REF; candidate companions are not planted keys",
+      "within_budget": false,
+      "witnesses": 0,
+      "wrong_parameter": 411682639,
+      "wrong_table_hash": "43b55781b96fd8b52289ff334218c7bcd489146d80aad6af1e0410c30f1d9cf4"
+    },
+    {
+      "L": 83,
+      "arm": "SEED",
+      "book": 13691,
+      "branches": 3055,
+      "cap_seconds": 30.0,
+      "companion_hash": "e902d0210ba55394043c609dc9409d5f55caaa0033354e8c4c9af3dcea03a313",
+      "companion_parameter": 3126761162,
+      "complete": false,
+      "conflicts": 2713,
+      "correct": 5,
+      "cuts": 98570,
+      "decision_depth": 27,
+      "deepest": 44,
+      "id": "wrong3_15",
+      "input_pin": {
+        "bytes": 19021,
+        "path": "results/key_schedule_labels_20261102/generated/b_inputs/wrong3_15.json",
+        "sha256": "339a3cfc78161747f47f5b178cc3b8ea5ab56fcbb0ba3d53c8a34533dca4f143"
+      },
+      "kind": "PLAIN",
+      "language": "fi",
+      "nodes": 3056,
+      "output_pin": {
+        "bytes": 331,
+        "path": "results/key_schedule_labels_20261102/generated/b_outputs/wrong3_15.json",
+        "sha256": "e2b372a1272cbb612e09d8abeb1f8df70220de301a90653e837f487d064fb7e0"
+      },
+      "pass_case": false,
+      "path_passes": 3399,
+      "plant_id": "wrong3",
+      "prefix_lengths": [
+        1,
+        8,
+        5,
+        1,
+        4,
+        11,
+        1,
+        5,
+        8
+      ],
+      "reencrypt": false,
+      "sampler_seed": 884610315,
+      "seconds": 30.0124,
+      "status": "UNKNOWN",
+      "total": 1027,
+      "true_table_hash": "f331dcd32d508cab07911cbb985dc1c4ebff35b64b3b41e9e169eb9314bda9e7",
+      "truth_sampler": "REF; candidate companions are not planted keys",
+      "within_budget": false,
+      "witnesses": 0,
+      "wrong_parameter": 3126761163,
+      "wrong_table_hash": "7da343a30109c1e11aaddad7dda1ca906db48644472034738347883b41c8a5fc"
+    }
+  ],
+  "sat": 0
+}

@@ -1,3 +1,36 @@
+## Daily summary — November 2, 2026 (UTC), step 884
+
+We tested eight ways to generate the shuffle rules, including recipes that reuse only one short key.
+The trial used 128 artificial message sets per option and text type, but the required statistical power check failed, so the main comparison did not run.
+When all shuffle rules were supplied, all four test cases of each source type recovered the text with up to 32 unknown deck labels.
+At 48 unknown labels each source succeeded in only two of four cases, and the separate wrong-table check refuted 0 of 64 candidates within its limits.
+No Eye message was read or fitted, and no readable text appeared outside planted messages.
+
+<!-- step884 key-schedule-labels -->
+## Step 884 — Short shuffle recipes and deck-label recovery
+
+|Date / Tier / ID|Question / method|Result / evidence|Scope|
+|---|---|---|---|
+|2026-11-02 / Tier1 /884-REF|Frozen REF lawful action-row schedule on rotating-naming I_ARC, paired SB3L/FSL, 128 plants/text; own nulls64 when nonREF.|UNPOWERED, pilot descriptive: SB3L LATE5/CMm5=40/10; medianS2/R=72/376; FSL LATE5/CMm5=18/1; medianS2/R=62/335. [Report](KEY_SCHEDULE_LABELS_20261102.md).|No primary1024 main, Eye fit, weight change or recovered bits; SEED never enters recipe labels.|
+|2026-11-02 / Tier1 /884-CL9|Frozen CL9 lawful action-row schedule on rotating-naming I_ARC, paired SB3L/FSL, 128 plants/text; own nulls64 when nonREF.|UNPOWERED, pilot descriptive: SB3L LATE5/CMm5=39/7; medianS2/R=75/381.5; FSL LATE5/CMm5=19/0; medianS2/R=65/321.5. [Report](KEY_SCHEDULE_LABELS_20261102.md).|No primary1024 main, Eye fit, weight change or recovered bits; SEED never enters recipe labels.|
+|2026-11-02 / Tier1 /884-CL3|Frozen CL3 lawful action-row schedule on rotating-naming I_ARC, paired SB3L/FSL, 128 plants/text; own nulls64 when nonREF.|UNPOWERED, pilot descriptive: SB3L LATE5/CMm5=32/4; medianS2/R=77/374.5; FSL LATE5/CMm5=15/0; medianS2/R=66/330. [Report](KEY_SCHEDULE_LABELS_20261102.md).|No primary1024 main, Eye fit, weight change or recovered bits; SEED never enters recipe labels.|
+|2026-11-02 / Tier1 /884-CL1|Frozen CL1 lawful action-row schedule on rotating-naming I_ARC, paired SB3L/FSL, 128 plants/text; own nulls64 when nonREF.|UNPOWERED, pilot descriptive: SB3L LATE5/CMm5=0/0; medianS2/R=129.5/378; FSL LATE5/CMm5=0/0; medianS2/R=119.5/331.5. [Report](KEY_SCHEDULE_LABELS_20261102.md).|No primary1024 main, Eye fit, weight change or recovered bits; SEED never enters recipe labels.|
+|2026-11-02 / Tier1 /884-CONJ|Frozen CONJ lawful action-row schedule on rotating-naming I_ARC, paired SB3L/FSL, 128 plants/text; own nulls64 when nonREF.|UNPOWERED, pilot descriptive: SB3L LATE5/CMm5=36/7; medianS2/R=70.5/385; FSL LATE5/CMm5=18/1; medianS2/R=64/331.5. [Report](KEY_SCHEDULE_LABELS_20261102.md).|No primary1024 main, Eye fit, weight change or recovered bits; SEED never enters recipe labels.|
+|2026-11-02 / Tier1 /884-WALK|Frozen WALK lawful action-row schedule on rotating-naming I_ARC, paired SB3L/FSL, 128 plants/text; own nulls64 when nonREF.|UNPOWERED, pilot descriptive: SB3L LATE5/CMm5=45/5; medianS2/R=76/384; FSL LATE5/CMm5=17/0; medianS2/R=67/325. [Report](KEY_SCHEDULE_LABELS_20261102.md).|No primary1024 main, Eye fit, weight change or recovered bits; SEED never enters recipe labels.|
+|2026-11-02 / Tier1 /884-KEYW|Frozen KEYW lawful action-row schedule on rotating-naming I_ARC, paired SB3L/FSL, 128 plants/text; own nulls64 when nonREF.|UNPOWERED, pilot descriptive: SB3L LATE5/CMm5=34/4; medianS2/R=73/383.5; FSL LATE5/CMm5=19/1; medianS2/R=61/324. [Report](KEY_SCHEDULE_LABELS_20261102.md).|No primary1024 main, Eye fit, weight change or recovered bits; SEED never enters recipe labels.|
+|2026-11-02 / Tier1 /884-SEED|Frozen SEED lawful action-row schedule on rotating-naming I_ARC, paired SB3L/FSL, 128 plants/text; own nulls64 when nonREF.|UNPOWERED, pilot descriptive: SB3L LATE5/CMm5=33/8; medianS2/R=71/374; FSL LATE5/CMm5=18/1; medianS2/R=63/314. [Report](KEY_SCHEDULE_LABELS_20261102.md).|No primary1024 main, Eye fit, weight change or recovered bits; SEED never enters recipe labels.|
+|2026-11-02 / Tier1 /884-controls|Exact independent decoding and physical re-encryption; real-final-label faults; independent observer and serialized recount.|1024 full-size keys/1051648 characters,0 doubles;11A+6Bfaults caught;519 independent blocks and2944 all-nine-cycle audits agree;16 balanced historical sources replay.|Synthetic capability only; harmless launch/JSON/clock/cache fixes and filename-only discovery disclosed. [Receipts](../results/key_schedule_labels_20261102/REPAIRS.json).|
+|2026-11-02 / Tier1 /884-power|2000 whole-rule plug-in replicates, literal halfREF alternative, shared randomREF and two-sample CP ratio test.|Power ONE_ROW/RECIPE/CLASSES/ROWS=.5515/.982/0/0, below.80 required. Main gate remains closed.|Boundary/precedence limitation; no favorable posthoc alternative or relaxed threshold. [Power](../results/key_schedule_labels_20261102/A_POWER.json).|
+|2026-11-02 / Tier1 /884-LU-tiny|Known actions, bank and origin; unknown initial label permutation, exact matching and backward paths.|Independent complete catalogues retain exactly1/0/1/0/372/322/42/6 witnesses;4/4 full-size L4 pilot exact.|No language, source equalities or action search. [Tiny receipts](../results/key_schedule_labels_20261102/B_TINY.json).|
+|2026-11-02 / Tier1 /884-labels|Four EN/FI plants each of GIBBS and literal PLAIN; nestedL,300 s/case,98%plus exact re-encryption.|LABELS_PARTIAL; UNLOCK GIBBS=32, PLAIN=32; first failureL48 each2/4. [Curve](../results/key_schedule_labels_20261102/B_CURVE.csv).|Cap is UNKNOWN; known actions/bank/origin supplied; no Eye recovery-gate credit.|
+|2026-11-02 / Tier1 /884-wrong|Four further plants,64 wrong legal CONJ/SEEDcandidate tables; all83 labels unknown,30 s/case.|Refuted0/64; caps64; SAT0; median30.0044 s. [Rows](../results/key_schedule_labels_20261102/B_WRONG_TABLES.csv).|Loop extrapolations are capped costs, not exhaustive feasibility claims; no seed/WALKloop run.|
+|884-U1 / unstarted|Freeze off-boundary power alternatives and reachable-label definitions before a fresh recipe pilot/main.|UNBUILT; not started.|Single best next agent-only task.|
+|884-U2 / unstarted|Incremental initial-label occurrence paths in LU with complete catalogue retention.|UNBUILT; not started.|No language or independent-action search.|
+|884-U3 / unstarted|Finite recipe-parameter inference with supplied labels/bank after a powered recipe study.|UNBUILT; not started.|Does not reopen independent per-letter actions.|
+|884-U4 / unstarted|Source replication without Eye-derived site constraints.|UNBUILT; not started.|No Eye key fitting or881/882 dependency in this step.|
+
+Posthoc:half-rate rule exposed875/877;recipes used known pool sizes;Lladder after883. The nearest structured-key prior is406, followed by419, both K0/fixed naming; the map’s common-action fixed-hold exclusion does not transfer. No family weights or owner gate changed.
+
 ## Daily summary — November 2, 2026 (UTC), step883
 
 We tested a language filter on eight artificial messages, using both generated text and literal public-book passages in English and Finnish.

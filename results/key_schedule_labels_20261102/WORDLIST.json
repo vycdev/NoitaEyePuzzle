@@ -1,0 +1,22 @@
+{
+  "bits": 14.813681000582537,
+  "inputs": [
+    {
+      "bytes": 658382,
+      "path": "data/reference_texts/kalevala_finnish_pg7000.txt",
+      "sha256": "23e57fdc123b738f49e31a68ceef2b74b77a83baa0359ffd820f682905283631"
+    },
+    {
+      "bytes": 870311,
+      "path": "data/reference_texts/kalevala_english_pg5186.txt",
+      "sha256": "e98322160b0161120f0d0ceda251ca7f12a38915d33db6d9517734f4489d6017"
+    }
+  ],
+  "list_pin": {
+    "bytes": 405078,
+    "path": "results/key_schedule_labels_20261102/generated/words.json",
+    "sha256": "e885c4292e75c26c74c1394aae5eb9597ab34535f062cc77a74759fd714b39f6"
+  },
+  "n": 28798,
+  "rule": "sorted unique lowercase maximal [a-zA-ZäöåÄÖÅ]+ tokens; all available tokens, no outcome filtering"
+}

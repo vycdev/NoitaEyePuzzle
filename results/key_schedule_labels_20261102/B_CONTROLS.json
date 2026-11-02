@@ -1,0 +1,83 @@
+{
+  "baseline": [
+    {
+      "L": 0,
+      "book": 1400,
+      "branches": 0,
+      "complete": true,
+      "conflicts": 0,
+      "correct": 1027,
+      "cuts": 0,
+      "decision_depth": 0,
+      "deepest": 1027,
+      "id": "bcontrol_L0",
+      "input_pin": {
+        "bytes": 18333,
+        "path": "results/key_schedule_labels_20261102/generated/b_inputs/bcontrol_L0.json",
+        "sha256": "44558c2ffb6a7a9d7f4dafd449468a2ac0135bbd19522f218b6c89804e99fe0e"
+      },
+      "kind": "PLAIN",
+      "language": "en",
+      "nodes": 1,
+      "output_pin": {
+        "bytes": 3117,
+        "path": "results/key_schedule_labels_20261102/generated/b_outputs/bcontrol_L0.json",
+        "sha256": "abdb8873922825e646b45251b14ad7e7ce539ebdd666d3db3e2b040819e78f66"
+      },
+      "pass_case": true,
+      "path_passes": 2,
+      "plant_id": "bcontrol",
+      "prefix_lengths": [
+        98,
+        102,
+        117,
+        101,
+        136,
+        123,
+        118,
+        119,
+        113
+      ],
+      "reencrypt": true,
+      "seconds": 0.00242158,
+      "status": "SAT",
+      "total": 1027,
+      "witnesses": 1
+    }
+  ],
+  "faults": [
+    {
+      "error": "face outside bank",
+      "fault": "wrong_action_false_witness",
+      "label": "FAILED_CONTROL"
+    },
+    {
+      "error": "supplied label leaked into unknown set",
+      "fault": "supplied_label_leak",
+      "label": "FAILED_CONTROL"
+    },
+    {
+      "error": "decoder reading encoder state",
+      "fault": "decoder_state_leak",
+      "label": "FAILED_CONTROL"
+    },
+    {
+      "error": "truncated body",
+      "fault": "truncated_body",
+      "label": "FAILED_CONTROL"
+    },
+    {
+      "error": "swapped origin",
+      "fault": "swapped_origin",
+      "label": "FAILED_CONTROL"
+    },
+    {
+      "error": "witness graded without reencryption",
+      "fault": "no_reencryption",
+      "label": "FAILED_CONTROL"
+    }
+  ],
+  "fixture_count": 5,
+  "passed": true,
+  "seconds": 0.25618941616266966
+}
