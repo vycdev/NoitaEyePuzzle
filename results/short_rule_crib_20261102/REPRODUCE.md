@@ -18,7 +18,7 @@ Exact ordered commands, using the Python executable above:
 8. Stage compact protocols/scripts/receipts only, run the artifact budget check, and **commit EYE_FREEZE923.json before step9**. Keep generated files ignored; their byte hashes are frozen.
 9. `python scripts/short_rule_crib_eye.py run`
 10. `python scripts/short_rule_crib_eye.py check`
-11. `python scripts/short_rule_crib_close.py`
+11. `python scripts/short_rule_crib_close.py`, then `python scripts/short_rule_crib_delivery.py`
 12. `python scripts/build_research_map.py`, `node tests/test_research_map.cjs`, stage only owned/ledger paths, `python scripts/check_artifact_budget.py`, commit/push.
 
 The frozen run is non-resumable at the original Eye loader and refuses a second original read or overwritten output. Reproduction is a fresh experiment and needs its own owner authorization for target access. For archival validation without any Eye fit, use the saved gate output seals, per-key independent physical encoder, exact zero-entry checker and committed numeric receipts.

@@ -1,5 +1,6 @@
 {
   "adapter": "Retain NumPy buffers across ctypes calls; an initial discarded T1 control attempt and a diagnostic exited SIGBUS before any control file was saved. No scientific result or gate output existed. Syntax spacing fixed before controls.",
+  "direct_compiler_tmpdir": "Two direct clang++ calls (initial production build and new independent counter) did not explicitly override the host TMPDIR; their transient paths were not audited. Subsequent reproduction compiles within prepare.py with owned TMPDIR. Persistent binaries/source outputs are owned and hash-pinned.",
   "discarded_machine_allowance_seconds": 140,
   "filler_adapter": "904 filler expects a NumPy sequence; injected adapter fixed before first framed forecast or gate generation.",
   "pre_gate": true,

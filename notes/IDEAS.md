@@ -1,18 +1,23 @@
 <!-- step923 short-rule-crib -->
-## Daily summary — November 2, 2026 (UTC), step923 in progress
+## Daily summary — November 2, 2026 (UTC), step923
 
-We are extending the exact opening-guess search to five previously screened short deck rules.
-Each rule must reproduce its original encoder and pass fresh artificial-message controls before any Eye trial.
-The fixed menu contains4,096 six-character guesses in each of two alphabets.
-Eye ciphertext remains unopened while the synthetic stages run.
-The I_ARC solver wall from step916 remains recorded, and its reader-bank localization is queued separately as new1245.
+We built exact opening searches for five short deck rules and checked each against its original encoder.
+All forty fresh test messages made from public books were recovered exactly, while every wrong guess and matching random comparison was rejected.
+We then froze the five searches and tested all 4,096 guesses in both alphabets and both opening arrangements on the Eye messages.
+Every entry was resolved and no key or readable Eye text appeared, while all random comparisons that kept the Eye counts and openings were also rejected.
+These results settle only the five rules with this fixed deck and opening menu, and the separate reader-bank investigation remains queued as new1245.
 
 ## Step923 — Other short-rule opening cribs
 
 |Date / Tier / ID|Hypothesis and test|Result and numbers|Scope|
 |---|---|---|---|
-|2026-11-02 / Tier1 /923|Exact crib-consistent search for T1,H2,H3,B3,L1 using921’s frozen menu.|Builds5/5; gates40/40 exact plants; all wrong/null entries zero,0 caps. Target unopened.|[Report](SHORT_RULE_CRIB_20261102.md); no B2 run or922-output access.|
-
+|2026-11-02 / Tier1 /923-T1|Exact919 opening-crib port; own fresh gate, Eye-conditioned decoys, frozen921 menu.|RULE_MENU_EMPTY:128 encoder keys; A27/A30 gate4/4 exact each; wrong0/252 and null0/256 each. Decoy0/1024 each; Eye4096/4096 resolved,0 keys per alphabet and shape;0 caps.|Only this rule/deck interface/4,096 openings; [report](SHORT_RULE_CRIB_20261102.md).|
+|2026-11-02 / Tier1 /923-H2|Exact919 opening-crib port; own fresh gate, Eye-conditioned decoys, frozen921 menu.|RULE_MENU_EMPTY:128 encoder keys; A27/A30 gate4/4 exact each; wrong0/252 and null0/256 each. Decoy0/1024 each; Eye4096/4096 resolved,0 keys per alphabet and shape;0 caps.|Only this rule/deck interface/4,096 openings; [report](SHORT_RULE_CRIB_20261102.md).|
+|2026-11-02 / Tier1 /923-H3|Exact919 opening-crib port; own fresh gate, Eye-conditioned decoys, frozen921 menu.|RULE_MENU_EMPTY:128 encoder keys; A27/A30 gate4/4 exact each; wrong0/252 and null0/256 each. Decoy0/1024 each; Eye4096/4096 resolved,0 keys per alphabet and shape;0 caps.|Only this rule/deck interface/4,096 openings; [report](SHORT_RULE_CRIB_20261102.md).|
+|2026-11-02 / Tier1 /923-B3|Exact919 opening-crib port; own fresh gate, Eye-conditioned decoys, frozen921 menu.|RULE_MENU_EMPTY:128 encoder keys; A27/A30 gate4/4 exact each; wrong0/252 and null0/256 each. Decoy0/1024 each; Eye4096/4096 resolved,0 keys per alphabet and shape;0 caps.|Only this rule/deck interface/4,096 openings; [report](SHORT_RULE_CRIB_20261102.md).|
+|2026-11-02 / Tier1 /923-L1|Exact919 opening-crib port; own fresh gate, Eye-conditioned decoys, frozen921 menu.|RULE_MENU_EMPTY:128 encoder keys; A27/A30 gate4/4 exact each; wrong0/252 and null0/256 each. Decoy0/1024 each; Eye4096/4096 resolved,0 keys per alphabet and shape;0 caps.|Only this rule/deck interface/4,096 openings; [report](SHORT_RULE_CRIB_20261102.md).|
+|2026-11-02 / Tier1 /923-audit|Separate physical encoder, exhaustive reduced catalogues,64 independent Eye zero recounts/A/rule.|3,840 paired reduced key checks;640 independent Eye zero entries; all counts exact. Machine20.694min at checkpoint.|No readable unknown text, weight change, family exclusion or gate amendment.|
+|923-U1 / unstarted|Build and gate H3 with a row-major affine initial deck on fresh synthetic full-known-plaintext plants, keeping the delayed3 reader interface fixed.|UNSTARTED.|Single next agent-only task; new1245 remains separately queued and untaken.|
 <!-- /step923 short-rule-crib -->
 
 <!-- step916 crib-rung -->
