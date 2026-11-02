@@ -1,10 +1,23 @@
-## Daily summary — November 2, 2026 (UTC), step870
+## Daily summary — November 2, 2026 (UTC), step874
 
-We tested whether keeping swaps in one small continuous area helps a candidate cipher reproduce the late matches.
-All 128 initial keys built and decoded their artificial messages correctly.
-The full comparison covered twenty-four combinations and an existing reference, using balanced English and Finnish texts.
-The small swap area improved late matches, while the delayed reader combination produced the largest gains, so the study did not change any family weights.
-No readable unknown text appeared, and inherited input and counting issues were documented and corrected before fresh credited trials.
+We tested whether following cards in both directions, detecting repeated passages, and ranking likely language helps recover artificial messages.
+The new propagation preserved every legal key in six complete small catalogues, while detected passage equalities proved imperfect and were kept as preferences.
+The same four fresh messages were used to measure how many unknown letter actions each solver could recover within its fixed time limit.
+The almost unchanged negative controls passed the fixed language test, while shuffled letters decoded but failed that test.
+No Eye message was read or fitted, and the next task is to reduce the repeated work in the new propagation before another fresh comparison.
+
+<!-- step874 solver-r2 -->
+## Step874 — Two-way short-swap solver wall
+
+|Date / Tier / ID|Question / method|Result / evidence|Scope|
+|---|---|---|---|
+|2026-11-02 / Tier1 /874-P|Forward/backward card-site domains across every occurrence, reciprocal action filtering, tiny complete catalogue retention.|UNCLEAR for cipher evidence; 6×1,575 fresh catalogues agree; node/time results in [report](SOLVER_R2_20261102.md).|Synthetic capability only; no nogood or sparse edge solver built.|
+|2026-11-02 / Tier1 /874-info|Own-ciphertext pinned repeats; 16 balanced plants; excluded-source-book order-three language.|UNCLEAR; precision 94.438844%, recall 27.906311%; detected equalities soft; language ranks only.|Gibbs source flatters model; true 537-class PO is an oracle.|
+|2026-11-02 / Tier1 /874-curve|Four fresh shared plants; nested seeded unknown action sets; 90 s/case; first k below 3/4 stops arm.|UNCLEAR for exclusion; WALL_STANDS; UNLOCK {'BASE': 2, 'P': 4, 'PE': 4, 'PEL': 4, 'PO': 4}; PEL/PO k = 27: 0/2 and 0/2.|No family weight change, 0 Eye key bits, no owner gate.|
+|2026-11-02 / Tier1 /874-controls|Six deliberate faults through real final-label path; same-machine equality-break/histogram nulls.|UNCLEAR for cipher evidence; faults caught; both null types survive 1,027 at full key/k = 2; minimal-change null passes language score, shuffled null does not.|Synthetic null result retained; no Eye involved.|
+|874-U1 / unstarted|Incremental card-path updates before another paired solver comparison.|UNBUILT; not started.|Best next agent-only task.|
+|874-U2 / unstarted|Reusable outside-bank conflict nogoods.|UNBUILT; not started.|Requires new direction.|
+|874-U3 / unstarted|Sparse matching-edge constraints with complete catalogue audit.|UNBUILT; not started.|Requires new direction.|
 
 <!-- step870 k0-arc-bridge -->
 ## Step870 — K0 short-arc and reader-delay bridge
@@ -20146,3 +20159,18 @@ No readable unknown text appeared; varying six language-source parsers left I_AR
 |2026-11-02 / Tier1 /872-S2|Non-backtracking square walk on 83 regular nonbipartite vertices, supplied copy quotient, independent charts, rare restarts; six dials, 128 pilot and 1,024 selected/reference pairs,512 own nulls.|NOTHING / WALK_MISSES. Degree 4 / 80 switches gaps2.115/15.626/10.863, W 19.856, S2 median13.0, closures118.426, CMm5/LATE5=0/0 of 1,024. Reference conditioned on quotient compatibility; two interrupted pilots excluded. No plaintext or cipher claim.|
 
 Unbuilt: independent-chart S2 ceiling; triangle-suppressed square graph with declared compatibility restart; verbatim public-phrase source-conditioned transport. All targets/gates and W are post hoc; FIFO 0..2 and other source laws remain open.
+
+
+# Step871 — grammar-generated repeat maps, lane2
+
+No readable Eye text appeared;24 map-free literal grammar/room settings were censused on2048 balanced synthetic blocks each, selecting C1_2_5_0 and G3L_2_5_1 by the selection half only. The final bounded label is GRAMMAR_CANNOT; raw Eye input was never read, all numerical null repairs and supplied-framing/post-hoc choices are recorded, and the planner retains responsibility for weight changes.
+
+|Tier|Hypothesis|Prediction/test|Result|
+|---|---|---|---|
+|1|871-C1: generate a literal repeat map from public-word nonterminals or interned rooms|2048 blocks/setting, held-out MAPX then paired I_ARC/K0P and real own nulls|GRAMMAR_CANNOT; selected C1_2_5_0; MAPX36/1024; NO_TEXT=True; no readable unknown text|
+|1|871-G3L: generate a literal repeat map from public-word nonterminals or interned rooms|2048 blocks/setting, held-out MAPX then paired I_ARC/K0P and real own nulls|GRAMMAR_CANNOT; selected G3L_2_5_1; MAPX35/1024; NO_TEXT=True; no readable unknown text|
+|1|871-G3A: abstract per-placement room charts|Report-only original868 proposal, no message or machine|UNBUILT; no numerical or family credit|
+
+[Report](GRAMMAR_MAP_20261102.md); [receipts](../results/grammar_map_20261102/REPRODUCE.md). The label is finite-menu and conditional on supplied opening framing; it is not a family-wide exclusion. Planner review applies any Heavy/Unknown update; no shared ledger was edited.
+
+NEXT: Test a causal revision grammar that generates late returns without supplied tie sites.

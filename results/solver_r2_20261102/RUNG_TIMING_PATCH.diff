@@ -1,0 +1,37 @@
+--- curve/solver874.cpp
++++ rung/solver874.cpp
+@@ -28,6 +28,7 @@
+  vector<int> offsets,classes;vector<vector<int>> inferred;
+  vector<double> lm;vector<tuple<int,int,int,int>> eq;
+  bool hard=false,enumerate=false,second=false,haslm=false;uint64_t pathpasses=0,domaincuts=0,eqconflicts=0;
++ double firstwitness=-1,secondwitness=-1;
+  vector<vector<int>> allT;vector<vector<vector<int>>> allplain;
+  uint64_t nodes=0,queries=0,pathsteps=0,conflicts=0,branches=0,solutions=0;
+  int maxprefix=0,maxassigned=0,maxdepth=0;bool timedout=false;
+@@ -171,7 +172,7 @@
+    return false;
+   }
+   solutionT=T;
+-  if(enumerate){solutions++;allT.push_back(T);allplain.push_back(plain);if(solutions==1)bestplain=plain;return false;}
++  if(enumerate){if(firstwitness<0)firstwitness=elapsed();solutions++;allT.push_back(T);allplain.push_back(plain);if(solutions==1)bestplain=plain;return false;}
+   return true;
+  }
+  bool dfs(int depth=0){
+@@ -186,7 +187,7 @@
+   maxassigned=max(maxassigned,assigned());
+   if(state==1){size_t mark=trail.size();if(!complete())return false;
+    bool distinct=allplain.empty()||find(allplain.begin(),allplain.end(),plain)==allplain.end();
+-   if(enumerate||distinct){solutions++;allT.push_back(solutionT);allplain.push_back(plain);if(allplain.size()==1)bestplain=plain;}
++   if(enumerate||distinct){if(firstwitness<0)firstwitness=elapsed();else if(secondwitness<0)secondwitness=elapsed();solutions++;allT.push_back(solutionT);allplain.push_back(plain);if(allplain.size()==1)bestplain=plain;}
+    while(trail.size()>mark){auto x=trail.back();trail.pop_back();T[x.first]=x.second;}
+    if(enumerate)return false;
+    if(!second||allplain.size()>=2){bestplain=allplain[0];solutionT=allT[0];return true;}return false;
+@@ -244,7 +245,7 @@
+   set<vector<vector<int>>> uniqueplain(allplain.begin(),allplain.end());
+   ofstream o(path);o<<"{\"status\":\""<<(sat?"SAT":timedout?"UNKNOWN":"UNSAT")<<"\",\"seconds\":"<<elapsed()
+    <<",\"nodes\":"<<nodes<<",\"queries\":"<<queries<<",\"path_steps\":"<<pathsteps
+-   <<",\"path_passes\":"<<pathpasses<<",\"domain_cuts\":"<<domaincuts<<",\"eq_conflicts\":"<<eqconflicts<<",\"solutions\":"<<solutions<<",\"distinct_plaintexts\":"<<uniqueplain.size()<<",\"conflicts\":"<<conflicts<<",\"branches\":"<<branches<<",\"max_prefix\":"<<maxprefix
++   <<",\"first_witness_seconds\":"<<firstwitness<<",\"second_plaintext_seconds\":"<<secondwitness<<",\"path_passes\":"<<pathpasses<<",\"domain_cuts\":"<<domaincuts<<",\"eq_conflicts\":"<<eqconflicts<<",\"solutions\":"<<solutions<<",\"distinct_plaintexts\":"<<uniqueplain.size()<<",\"conflicts\":"<<conflicts<<",\"branches\":"<<branches<<",\"max_prefix\":"<<maxprefix
+    <<",\"max_assigned\":"<<maxassigned<<",\"max_depth\":"<<maxdepth<<",\"plaintext\":[";
+   for(size_t b=0;b<bestplain.size();b++){if(b)o<<",";o<<"[";for(size_t j=0;j<bestplain[b].size();j++){if(j)o<<",";o<<bestplain[b][j];}o<<"]";}
+   if(!allT.empty()){solutionT=allT[0];bestplain=allplain[0];}
