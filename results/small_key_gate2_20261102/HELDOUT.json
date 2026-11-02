@@ -1,0 +1,139 @@
+{
+  "label": "READABILITY_PASSED",
+  "passing_alphabets": [
+    27,
+    30
+  ],
+  "rows": 3072,
+  "rows_file": "generated/heldout_packets.jsonl",
+  "rows_sha256": "316c14cf47aab85fc36a5d1c0dfeb9b058c003bd34a0f9fca7468387cabdae13",
+  "rule_sha256": "2b49ca537213af7e45a3518ce910ed53add4017b47a7549310c6f893691ce533",
+  "seconds": 87.00543400016613,
+  "summaries": {
+    "27": {
+      "NONE_accepted": 0,
+      "false_rejection_rate": 0.0,
+      "feature_ranges": {
+        "NATURAL": {
+          "oov_chars": [
+            21,
+            218
+          ],
+          "score": [
+            -1932.0389917617536,
+            -1488.7335542475878
+          ],
+          "word_metric": [
+            1353.5651483062384,
+            1886.8915341221011
+          ]
+        },
+        "NONE": {
+          "oov_chars": [
+            344,
+            594
+          ],
+          "score": [
+            -1631.9273118383837,
+            -1453.8809744242699
+          ],
+          "word_metric": [
+            2087.2117301972603,
+            2838.0209811727022
+          ]
+        },
+        "WORD_SALAD": {
+          "oov_chars": [
+            0,
+            0
+          ],
+          "score": [
+            -1658.5595924310726,
+            -1439.2469509045486
+          ],
+          "word_metric": [
+            1094.5098231519748,
+            1304.6791633560767
+          ]
+        }
+      },
+      "n": 512,
+      "natural_rejected": 0,
+      "pass_heldout": true,
+      "per_book": {
+        "174": {
+          "n": 256,
+          "rejected": 0
+        },
+        "768": {
+          "n": 256,
+          "rejected": 0
+        }
+      },
+      "word_salad_accepted": 512
+    },
+    "30": {
+      "NONE_accepted": 0,
+      "false_rejection_rate": 0.009765625,
+      "feature_ranges": {
+        "NATURAL": {
+          "oov_chars": [
+            78,
+            319
+          ],
+          "score": [
+            -1976.5418796507663,
+            -1514.0352454191686
+          ],
+          "word_metric": [
+            1274.1297065933043,
+            1966.3398186860227
+          ]
+        },
+        "NONE": {
+          "oov_chars": [
+            486,
+            691
+          ],
+          "score": [
+            -1735.7091815089439,
+            -1534.1710193382178
+          ],
+          "word_metric": [
+            2212.3109236360096,
+            2895.649171322507
+          ]
+        },
+        "WORD_SALAD": {
+          "oov_chars": [
+            0,
+            0
+          ],
+          "score": [
+            -1731.0449959748898,
+            -1477.9460769747518
+          ],
+          "word_metric": [
+            986.8967748235885,
+            1210.4657206920754
+          ]
+        }
+      },
+      "n": 512,
+      "natural_rejected": 5,
+      "pass_heldout": true,
+      "per_book": {
+        "11295": {
+          "n": 256,
+          "rejected": 2
+        },
+        "13140": {
+          "n": 256,
+          "rejected": 3
+        }
+      },
+      "word_salad_accepted": 512
+    }
+  },
+  "word_salad": "T unigram frequency word draws conditioned on exact segment lengths, same shared tree; report-only; no threshold change"
+}

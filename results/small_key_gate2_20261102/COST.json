@@ -1,0 +1,482 @@
+{
+  "conservative_rate": 893986.1745516355,
+  "final_label": "NULL_UNRESOLVED",
+  "forecasts": "Exact number of surviving stable-order word completions / slowest observed measured rate. Conditional on benchmark packets; no worst-case guarantee.",
+  "full_key_completion_unproven_by_pilot": true,
+  "full_key_pilot_scope_warning": "Two keyword symbols supplied in every pilot record; these complete pilots do not certify full-six-symbol null rejection or owner gate.",
+  "full_peak_one_worker_seconds": 11287.59362211528,
+  "full_peak_two_worker_hours": 1.5677213364049,
+  "full_six_symbol_null": {
+    "A": 27,
+    "best_key": null,
+    "capped": true,
+    "case": "full_null_NONE",
+    "completed_token_checks": 270381195,
+    "completion_fraction": 0.20052679642207868,
+    "failed_words": 472977408,
+    "found": 0,
+    "full_word_checks": 2358674334,
+    "input_sha256": "3c7cc17615cdcdaad026dc2ce98a2c13b7c12b1cf5540030664d2da65d885b21",
+    "kind": "NONE",
+    "label": "NULL_UNRESOLVED",
+    "label_filter": {
+      "bank_probes": 7258647,
+      "label_candidates": 4476,
+      "route_affine_checks": 4900320,
+      "seconds": 0.15638983412645757,
+      "unique_warmup_tests": 6
+    },
+    "legal_above_both": 0,
+    "one_worker": true,
+    "reencrypt": null,
+    "score": null,
+    "seconds": 599.0030865841545,
+    "seconds_total": 599.9460711670108,
+    "tested_words": 472977408,
+    "word_prunes": 1
+  },
+  "gate_all_six_symbols_unknown": true,
+  "initial_forecast_scope": "three-second benchmark probes only; post_pilot_full_forecasts supersedes planning maxima after completed pilot",
+  "label": "COST_SIZED",
+  "null_per_record_one_worker_limit_seconds": 600,
+  "pilot_budget_seconds": 600,
+  "pilot_machine_seconds": 272.7488669999875,
+  "pilot_measured": {
+    "27": {
+      "759": {
+        "full_word_checks_max": 2731067343,
+        "full_word_checks_min": 1911119472,
+        "records": 2,
+        "seconds_max": 4.1386115837376565,
+        "seconds_min": 3.1237855409272015,
+        "word_checks_max": 3557820,
+        "word_checks_min": 2547124
+      },
+      "NONE": {
+        "full_word_checks_max": 10024166430,
+        "full_word_checks_min": 3323911338,
+        "records": 4,
+        "seconds_max": 15.861109499819577,
+        "seconds_min": 5.097924542147666,
+        "word_checks_max": 13633625,
+        "word_checks_min": 4496667
+      },
+      "PLANT": {
+        "full_word_checks_max": 7262079921,
+        "full_word_checks_min": 1911119472,
+        "records": 4,
+        "seconds_max": 11.162543709157035,
+        "seconds_min": 3.32275400031358,
+        "word_checks_max": 9636073,
+        "word_checks_min": 2547124
+      },
+      "UNIFORM": {
+        "full_word_checks_max": 0,
+        "full_word_checks_min": 0,
+        "records": 2,
+        "seconds_max": 0.14815470785833895,
+        "seconds_min": 0.1424161670729518,
+        "word_checks_max": 0,
+        "word_checks_min": 0
+      }
+    },
+    "30": {
+      "759": {
+        "full_word_checks_max": 17055659659,
+        "full_word_checks_min": 12338392853,
+        "records": 2,
+        "seconds_max": 20.450957166962326,
+        "seconds_min": 15.747642791830003,
+        "word_checks_max": 19039723,
+        "word_checks_min": 13545237
+      },
+      "NONE": {
+        "full_word_checks_max": 29701165174,
+        "full_word_checks_min": 11562691969,
+        "records": 4,
+        "seconds_max": 40.58859591698274,
+        "seconds_min": 15.331899292068556,
+        "word_checks_max": 33247209,
+        "word_checks_min": 12303558
+      },
+      "PLANT": {
+        "full_word_checks_max": 17055659659,
+        "full_word_checks_min": 10638671063,
+        "records": 4,
+        "seconds_max": 20.336159207858145,
+        "seconds_min": 14.376582541968673,
+        "word_checks_max": 19039723,
+        "word_checks_min": 11473868
+      },
+      "UNIFORM": {
+        "full_word_checks_max": 0,
+        "full_word_checks_min": 0,
+        "records": 2,
+        "seconds_max": 0.16987024969421327,
+        "seconds_min": 0.15409200126305223,
+        "word_checks_max": 0,
+        "word_checks_min": 0
+      }
+    }
+  },
+  "pilot_nulls": "8 NONE plus4 759 plus4 uniform for8 plants",
+  "pilot_rank_diagnostic_seconds": 93.6782961669378,
+  "pilot_supplied_positions": [
+    0,
+    1
+  ],
+  "pilot_total_word_checks": 229981266,
+  "pilot_unknown_symbols": 4,
+  "post_pilot_full_forecasts": {
+    "27": {
+      "kind_forecasts": {
+        "759": {
+          "max_total_checks": 2731067343,
+          "one_worker_forecast_seconds": 3562.710311346849,
+          "two_worker_forecast_hours": 0.4948208765759512
+        },
+        "NONE": {
+          "max_total_checks": 10024166430,
+          "one_worker_forecast_seconds": 13076.646093826448,
+          "two_worker_forecast_hours": 1.8162008463647845
+        },
+        "PLANT": {
+          "max_total_checks": 7262079921,
+          "one_worker_forecast_seconds": 9473.470906049206,
+          "two_worker_forecast_hours": 1.3157598480623898
+        },
+        "UNIFORM": {
+          "max_total_checks": 0,
+          "one_worker_forecast_seconds": 0.0,
+          "two_worker_forecast_hours": 0.0
+        }
+      },
+      "rate_including_label_overhead": 766570.1402389761
+    },
+    "30": {
+      "kind_forecasts": {
+        "759": {
+          "max_total_checks": 17055659659,
+          "one_worker_forecast_seconds": 22777.68595367228,
+          "two_worker_forecast_hours": 3.1635674935655946
+        },
+        "NONE": {
+          "max_total_checks": 29701165174,
+          "one_worker_forecast_seconds": 39665.64919314213,
+          "two_worker_forecast_hours": 5.509117943491963
+        },
+        "PLANT": {
+          "max_total_checks": 17055659659,
+          "one_worker_forecast_seconds": 22777.68595367228,
+          "two_worker_forecast_hours": 3.1635674935655946
+        },
+        "UNIFORM": {
+          "max_total_checks": 0,
+          "one_worker_forecast_seconds": 0.0,
+          "two_worker_forecast_hours": 0.0
+        }
+      },
+      "rate_including_label_overhead": 748788.0767910157
+    }
+  },
+  "post_pilot_largest_plant_two_worker_hours": 3.1635674935655946,
+  "rows": [
+    {
+      "A": 27,
+      "full_forecast_one_worker_seconds": 3809.259531386284,
+      "full_word_checks": 4004034210,
+      "kind": "PLANT",
+      "label_filter": {
+        "bank_probes": 7271968,
+        "label_candidates": 7446,
+        "route_affine_checks": 4900320,
+        "seconds": 0.14922779193148017,
+        "unique_warmup_tests": 6
+      },
+      "probe": {
+        "best_key": null,
+        "capped": true,
+        "completed_token_checks": 0,
+        "failed_words": 3153920,
+        "found": 0,
+        "label_filter": {},
+        "legal_above_both": 0,
+        "plaintext": null,
+        "score": null,
+        "seconds": 3.0003812501672655,
+        "tested_words": 3153920,
+        "word_prunes": 0
+      },
+      "seed": 904310027,
+      "width_counts": {
+        "1": 279,
+        "2": 7350,
+        "3": 206820,
+        "4": 5548364,
+        "5": 149234547,
+        "6": 4004034210
+      },
+      "words_per_second": 1051173.080029138
+    },
+    {
+      "A": 27,
+      "full_forecast_one_worker_seconds": 3948.4990174758836,
+      "full_word_checks": 3743273259,
+      "kind": "NONE",
+      "label_filter": {
+        "bank_probes": 7259953,
+        "label_candidates": 6871,
+        "route_affine_checks": 4900320,
+        "seconds": 0.14803074998781085,
+        "unique_warmup_tests": 6
+      },
+      "probe": {
+        "best_key": null,
+        "capped": true,
+        "completed_token_checks": 0,
+        "failed_words": 2846720,
+        "found": 0,
+        "label_filter": {},
+        "legal_above_both": 0,
+        "plaintext": null,
+        "score": null,
+        "seconds": 3.002679458120838,
+        "tested_words": 2846720,
+        "word_prunes": 0
+      },
+      "seed": 904320027,
+      "width_counts": {
+        "1": 271,
+        "2": 6804,
+        "3": 183276,
+        "4": 5026736,
+        "5": 132562961,
+        "6": 3743273259
+      },
+      "words_per_second": 948059.9043967079
+    },
+    {
+      "A": 27,
+      "full_forecast_one_worker_seconds": 3902.251974100733,
+      "full_word_checks": 4004034210,
+      "kind": "759",
+      "label_filter": {
+        "bank_probes": 7271968,
+        "label_candidates": 7446,
+        "route_affine_checks": 4900320,
+        "seconds": 0.15113058290444314,
+        "unique_warmup_tests": 6
+      },
+      "probe": {
+        "best_key": null,
+        "capped": true,
+        "completed_token_checks": 0,
+        "failed_words": 3080192,
+        "found": 0,
+        "label_filter": {},
+        "legal_above_both": 0,
+        "plaintext": null,
+        "score": null,
+        "seconds": 3.001777500147,
+        "tested_words": 3080192,
+        "word_prunes": 0
+      },
+      "seed": 904330027,
+      "width_counts": {
+        "1": 279,
+        "2": 7350,
+        "3": 206820,
+        "4": 5548364,
+        "5": 149234547,
+        "6": 4004034210
+      },
+      "words_per_second": 1026122.6889231997
+    },
+    {
+      "A": 27,
+      "full_forecast_one_worker_seconds": 0.10927958297543228,
+      "full_word_checks": 0,
+      "kind": "UNIFORM",
+      "label_filter": {
+        "bank_probes": 7207002,
+        "label_candidates": 0,
+        "route_affine_checks": 4900320,
+        "seconds": 0.10927958297543228,
+        "unique_warmup_tests": 35
+      },
+      "probe": {
+        "best_key": null,
+        "capped": false,
+        "completed_token_checks": 0,
+        "failed_words": 0,
+        "found": 0,
+        "label_filter": {},
+        "legal_above_both": 0,
+        "plaintext": null,
+        "score": null,
+        "seconds": 9.88328829407692e-05,
+        "tested_words": 0,
+        "word_prunes": 0
+      },
+      "seed": 904340027,
+      "width_counts": {
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0,
+        "6": 0
+      },
+      "words_per_second": 0.0
+    },
+    {
+      "A": 30,
+      "full_forecast_one_worker_seconds": 11287.59362211528,
+      "full_word_checks": 10090779950,
+      "kind": "PLANT",
+      "label_filter": {
+        "bank_probes": 7690035,
+        "label_candidates": 10012,
+        "route_affine_checks": 4900320,
+        "seconds": 0.19317091605626047,
+        "unique_warmup_tests": 6
+      },
+      "probe": {
+        "best_key": null,
+        "capped": true,
+        "completed_token_checks": 0,
+        "failed_words": 2682880,
+        "found": 0,
+        "label_filter": {},
+        "legal_above_both": 0,
+        "plaintext": null,
+        "score": null,
+        "seconds": 3.00103075010702,
+        "tested_words": 2682880,
+        "word_prunes": 0
+      },
+      "seed": 904310030,
+      "width_counts": {
+        "1": 425,
+        "2": 12588,
+        "3": 363534,
+        "4": 11801094,
+        "5": 342896147,
+        "6": 10090779950
+      },
+      "words_per_second": 893986.1745516355
+    },
+    {
+      "A": 30,
+      "full_forecast_one_worker_seconds": 8137.723694518397,
+      "full_word_checks": 8462591708,
+      "kind": "NONE",
+      "label_filter": {
+        "bank_probes": 7669101,
+        "label_candidates": 8437,
+        "route_affine_checks": 4900320,
+        "seconds": 0.15738641587086022,
+        "unique_warmup_tests": 6
+      },
+      "probe": {
+        "best_key": null,
+        "capped": true,
+        "completed_token_checks": 0,
+        "failed_words": 3125248,
+        "found": 0,
+        "label_filter": {},
+        "legal_above_both": 0,
+        "plaintext": null,
+        "score": null,
+        "seconds": 3.005215625045821,
+        "tested_words": 3125248,
+        "word_prunes": 0
+      },
+      "seed": 904320030,
+      "width_counts": {
+        "1": 381,
+        "2": 9310,
+        "3": 286760,
+        "4": 8993312,
+        "5": 284944502,
+        "6": 8462591708
+      },
+      "words_per_second": 1039941.3519462014
+    },
+    {
+      "A": 30,
+      "full_forecast_one_worker_seconds": 11199.855278759624,
+      "full_word_checks": 10090779950,
+      "kind": "759",
+      "label_filter": {
+        "bank_probes": 7690035,
+        "label_candidates": 10012,
+        "route_affine_checks": 4900320,
+        "seconds": 0.13447895902208984,
+        "unique_warmup_tests": 6
+      },
+      "probe": {
+        "best_key": null,
+        "capped": true,
+        "completed_token_checks": 0,
+        "failed_words": 2707456,
+        "found": 0,
+        "label_filter": {},
+        "legal_above_both": 0,
+        "plaintext": null,
+        "score": null,
+        "seconds": 3.004995791008696,
+        "tested_words": 2707456,
+        "word_prunes": 0
+      },
+      "seed": 904330030,
+      "width_counts": {
+        "1": 425,
+        "2": 12588,
+        "3": 363534,
+        "4": 11801094,
+        "5": 342896147,
+        "6": 10090779950
+      },
+      "words_per_second": 900984.9558195821
+    },
+    {
+      "A": 30,
+      "full_forecast_one_worker_seconds": 0.14140745787881315,
+      "full_word_checks": 0,
+      "kind": "UNIFORM",
+      "label_filter": {
+        "bank_probes": 7610597,
+        "label_candidates": 0,
+        "route_affine_checks": 4900320,
+        "seconds": 0.14140745787881315,
+        "unique_warmup_tests": 33
+      },
+      "probe": {
+        "best_key": null,
+        "capped": false,
+        "completed_token_checks": 0,
+        "failed_words": 0,
+        "found": 0,
+        "label_filter": {},
+        "legal_above_both": 0,
+        "plaintext": null,
+        "score": null,
+        "seconds": 0.00011375010944902897,
+        "tested_words": 0,
+        "word_prunes": 0
+      },
+      "seed": 904340030,
+      "width_counts": {
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0,
+        "6": 0
+      },
+      "words_per_second": 0.0
+    }
+  ],
+  "seconds": 23.9783044999931
+}

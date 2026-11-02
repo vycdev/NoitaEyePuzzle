@@ -1,0 +1,16 @@
+# Frozen natural-window readability rule — step904
+
+Frozen after calibration C and before any H packet is generated or scored. Whole packet requires legal full decoding, T-trained conditional four-gram sum (1,000 terms, body resets) >= floor, and the selected T-only word metric <= ceiling. Only tokens between two observed spaces in a body count; leading/trailing fragments are ignored. Word unigram uses add0.1 and the complete T lexicon plus one unknown bucket. Word bigram interpolates with context mass10. Unknown token cost includes gamma times its character length. A per-character metric divides by closed token characters (minimum denominator1). Negative long-known-character metric, if selected, counts only T-lexicon tokens of length>=4.
+
+Finite candidate family and order are in readability904.py before C sampling: unigram+2*OOV, bigram+2*OOV, then each base with gamma0,.5,1,4 and optional per-character normalization, then OOV and negative long-known coverage. Each ceiling is maximum or second maximum of384 natural C packets; choose lowest NONE acceptance, then lowest natural rejection, then candidate order. Ngram floor is minimum natural C score. C has384 natural and384 matched Gibbs NONE per alphabet. Thresholds never move after H. H pass per alphabet: natural rejection<=5/512 and NONE acceptance<=1/512. Word-salad is report-only.
+
+A completed-word cost is nonnegative and never decreases. Cost>ceiling is a sound prune for unnormalized costs. For ratios, cost>ceiling*1027 is a sound (looser) prefix prune. For negative long-known coverage, count+remaining character capacity bounds the maximum attainable coverage. Ngram prune is sound since every future log probability<=0. Incomplete word tokens incur no cost until a closing space. Bodies reset word context. Every decoder candidate has the same framing and thresholds.
+
+Natural fill uses one book per packet and word-aligned exact windows. Shared opening tree only after two logged full-REAL constructions failed; no late passage/site constraints are imposed. Every character is inside a verbatim normalized-book window; short header windows can be lexical fragments, so this does not assert continuous prose or semantic coherence. Matched NONE uses unchanged759 32-sweep Gibbs with T four-gram LM on exactly the same openings-only equality and fork plan. Salad uses frequency draws of T words on that plan.
+
+Choices with Eye facts exposed: B2 law,83-card bank,6-symbol keyword, delayed3 interface,A27/A30 alphabets,nine lengths98/102/117/101/136/123/118/119/113, opening tree(all nine2,six5,four9,E4/W4/E5 20,E1/W1/E2 24), inherited REAL plans attempted before fallback, natural filler window rules, finite metric family, book split, sample sizes, calibration/heldout gates. No raw Eye data read/hash/fit. No family weight moves.
+
+A27: {"NONE_accepted":0,"allowed_rejections":0,"candidate":{"base":"unigram_cost","gamma":2.0,"name":"unigram_plus2_oov","ratio":false},"natural_rejections":0,"ngram_floor":-2007.5453470565105,"order":0,"word_ceiling":2076.646370214399}
+
+A30: {"NONE_accepted":0,"allowed_rejections":0,"candidate":{"base":"unigram_cost","gamma":2.0,"name":"unigram_plus2_oov","ratio":false},"natural_rejections":0,"ngram_floor":-1987.1203090223626,"order":0,"word_ceiling":1860.125972130717}
+

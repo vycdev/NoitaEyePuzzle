@@ -1,0 +1,14 @@
+{
+  "rounds": [
+    {
+      "round": 1,
+      "stage": "before any calibration comparison",
+      "fault": "Validation incorrectly used inherited NONE plan, which contains passage equalities in addition to shared openings.",
+      "caught_by": "all-class equality assertion on first validation packet",
+      "fix": "Construct task-owned OPENINGS plan with only the declared shared tree; use it for fallback plants and matched Gibbs and salad nulls.",
+      "discarded_seed_base": 904010000,
+      "replacement_seed_base": 904020000
+    }
+  ],
+  "comparison_exposure": false
+}
