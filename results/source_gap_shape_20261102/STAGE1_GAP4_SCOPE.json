@@ -1,0 +1,8 @@
+{
+  "kind": "scope clarification; no numerical value changed",
+  "valid_uniform_iid_reader_factorization_gaps_at_FIFO3": [2,3],
+  "weighted_target_statistic": "W=2G2+G3, unchanged",
+  "clarification": "STAGE1_IID_SUPPLEMENT reports correct numeric source, iid-kernel and path-uniform-reader benchmark vectors for gaps2/3/4. Its field name transport_distribution_effect has the stated pure transport-law interpretation only at gaps2/3. At gap4>d, even iid reader indices can depend on transport; that vector entry also includes intrinsic iid reader/transport dependence. The source-minus-iid gap4 comparison itself is valid. The W decomposition and every selected setting, label, power calculation and main value use gaps2/3 and are unaffected.",
+  "fresh_draws_required": false,
+  "reason": "This corrects an explanatory interpretation of an extra benchmark column, not a wrong measured or target value. Original receipt and frozen code are preserved."
+}

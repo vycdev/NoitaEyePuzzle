@@ -1,0 +1,53 @@
+{
+  "checks": [
+    {
+      "n": 304,
+      "name": "every_rehearsal_packet_independent"
+    },
+    {
+      "baseline": 0.02194787379972565,
+      "known": 0.1956104252400549,
+      "measured": 0.19765661838777435,
+      "n": 16384,
+      "name": "physical_planted_source_correlation",
+      "se": 0.0032233231843851384
+    }
+  ],
+  "faults": [
+    {
+      "label": "FAILED_CONTROL",
+      "name": "parser_wrong_lag",
+      "report_rendered": true
+    },
+    {
+      "label": "FAILED_CONTROL",
+      "name": "FIFO_depth_off_by_one",
+      "report_rendered": true
+    },
+    {
+      "label": "FAILED_CONTROL",
+      "name": "gap_counter_off_by_one",
+      "report_rendered": true
+    },
+    {
+      "label": "FAILED_CONTROL",
+      "name": "wrong_machine_null",
+      "report_rendered": true
+    },
+    {
+      "label": "FAILED_CONTROL",
+      "name": "capped_closure_counter",
+      "report_rendered": true
+    },
+    {
+      "label": "FAILED_CONTROL",
+      "name": "region_changed_after_pilot_simulation",
+      "report_rendered": true
+    }
+  ],
+  "known_correlation_pass": true,
+  "protocol_sha256": "984bfd5d3128fae1d6487e67fb4d0bb9cdf5376b2439c750155990fc654ab239",
+  "rehearsal_rows": 304,
+  "seconds": 31.196335250046104,
+  "status": "PASS"
+}
