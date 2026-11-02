@@ -1,0 +1,53 @@
+{
+  "cohort_recounts": [
+    {
+      "capped": 0,
+      "credited": true,
+      "label": "LANGUAGE_FAILS",
+      "null_positives": 8,
+      "plant_successes": 7,
+      "stage": "pilot"
+    },
+    {
+      "capped": 4,
+      "credited": true,
+      "label": "GATE_FAILED",
+      "null_positives": 0,
+      "plant_successes": 3,
+      "stage": "gate"
+    },
+    {
+      "capped": 4,
+      "credited": false,
+      "label": "GATE_FAILED",
+      "null_positives": 0,
+      "plant_successes": 4,
+      "stage": "exposed_gate"
+    }
+  ],
+  "counts": {
+    "759_preservation_checks": 512,
+    "R0_reencryptions": 16,
+    "calibration_reencryptions": 512,
+    "calibration_rows": 1536,
+    "exposed_gate_reencryptions": 4,
+    "exposed_gate_rows": 16,
+    "gate_reencryptions": 3,
+    "gate_rows": 16,
+    "pilot_reencryptions": 15,
+    "pilot_rows": 32,
+    "post_seal_rank_diagnostic_reencryptions": 8,
+    "score_passages": 1536
+  },
+  "independent": "Separate physical card-position checker, no import of independent898/runtime898/native solver. All selected keys re-encrypted and every calibration/pilot/gate row recounted.",
+  "null_positive_counts": {
+    "27_759": 0,
+    "27_NONE": 256,
+    "27_UNIFORM": 0,
+    "30_759": 0,
+    "30_NONE": 256,
+    "30_UNIFORM": 0
+  },
+  "passed": true,
+  "seconds": 49.8504650418181
+}
