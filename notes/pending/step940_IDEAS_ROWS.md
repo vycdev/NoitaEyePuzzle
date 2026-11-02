@@ -1,0 +1,28 @@
+# Step940 / Marathon61 / lane2 Tier1 handoff
+
+Marathon61 found that all four requested map floors can occur together in the old additive machines, so those floors do not explain their empty Eye key searches. Ten new proposals were frozen, but the mandatory positive-versus-null screen had zero joint hits on either side and stopped the work before any recovery pilot, owner gate or Eye run.
+
+|ID / Tier1|Hypothesis and test|Result and numerical line|Evidence / scope|
+|---|---|---|---|
+|940-pin|Pin934/938 and replay one938 synthetic gate plant exactly.|PASS; E5 2,133 legal,79 admitted,1,027/1,027 recovered; exact candidate/decision replay.|../../results/marathon61_20261102/REPLAY.json; no Eye access.|
+|940-diag-E1|Unchanged C5 on16 fresh public-book map plants.|UNCLEAR; requested four-floor joint 5/16; noncommuting 5/16; triangle16/16; offsets0/16.|../../results/marathon61_20261102/DIAGNOSIS.json; one-offset inherited source frame, not additive impossibility.|
+|940-diag-E5|Unchanged C5 on16 fresh public-book map plants.|UNCLEAR; requested four-floor joint 6/16; noncommuting 6/16; triangle16/16; offsets0/16.|../../results/marathon61_20261102/DIAGNOSIS.json; one-offset inherited source frame, not additive impossibility.|
+|940-diag-E2|Unchanged C5 on16 fresh public-book map plants.|UNCLEAR; requested four-floor joint 3/16; noncommuting 3/16; triangle16/16; offsets0/16.|../../results/marathon61_20261102/DIAGNOSIS.json; one-offset inherited source frame, not additive impossibility.|
+|940-diag-N3|Unchanged C5 on16 fresh public-book map plants.|UNCLEAR; requested four-floor joint 6/16; noncommuting 6/16; triangle16/16; offsets0/16.|../../results/marathon61_20261102/DIAGNOSIS.json; one-offset inherited source frame, not additive impossibility.|
+|940-A1|Glide-mirror passage chart; disclosed extension; 2,756,430 literal keys.|UNCLEAR / NOT_RUN_SCREEN_TOO_WEAK;0 main trials,0 recovery/gate credit; encoder/inverse controls pass.|../../results/marathon61_20261102/PROPOSALS.md; no negative coverage.|
+|940-A2|Multiplicative-affine passage transport; disclosed extension; 843,835,104 literal keys.|UNCLEAR / NOT_RUN_SCREEN_TOO_WEAK;0 main trials,0 recovery/gate credit; encoder/inverse controls pass.|../../results/marathon61_20261102/PROPOSALS.md; no negative coverage.|
+|940-A3|Reciprocal chart with one ejected reader; disclosed extension; 15,252,246 literal keys.|UNCLEAR / NOT_RUN_SCREEN_TOO_WEAK;0 main trials,0 recovery/gate credit; encoder/inverse controls pass.|../../results/marathon61_20261102/PROPOSALS.md; no negative coverage.|
+|940-A4|Two-bank dense rotation transport; disclosed extension; 4,961,574 literal keys.|UNCLEAR / NOT_RUN_SCREEN_TOO_WEAK;0 main trials,0 recovery/gate credit; encoder/inverse controls pass.|../../results/marathon61_20261102/PROPOSALS.md; no negative coverage.|
+|940-N1|Hurwitz bead conjugation relay; NEW complete state mechanism; 39,692,592 literal keys.|UNCLEAR / NOT_RUN_SCREEN_TOO_WEAK;0 main trials,0 recovery/gate credit; encoder/inverse controls pass.|../../results/marathon61_20261102/PROPOSALS.md; no negative coverage.|
+|940-N2|Hexagon diagonal-flip memory; NEW complete state mechanism; 2,572,668 literal keys.|UNCLEAR / NOT_RUN_SCREEN_TOO_WEAK;0 main trials,0 recovery/gate credit; encoder/inverse controls pass.|../../results/marathon61_20261102/PROPOSALS.md; no negative coverage.|
+|940-N3|Second-order nonlinear Boolean relay; NEW complete state mechanism; 11,760,768 literal keys.|UNCLEAR / NOT_RUN_SCREEN_TOO_WEAK;0 main trials,0 recovery/gate credit; encoder/inverse controls pass.|../../results/marathon61_20261102/PROPOSALS.md; no negative coverage.|
+|940-N4|Signed XOR loop transport governor; NEW complete state mechanism; 2,940,192 literal keys.|UNCLEAR / NOT_RUN_SCREEN_TOO_WEAK;0 main trials,0 recovery/gate credit; encoder/inverse controls pass.|../../results/marathon61_20261102/PROPOSALS.md; no negative coverage.|
+|940-N5|Graphic-basis edge-exchange governor; NEW complete state mechanism; 2,940,192 literal keys.|UNCLEAR / NOT_RUN_SCREEN_TOO_WEAK;0 main trials,0 recovery/gate credit; encoder/inverse controls pass.|../../results/marathon61_20261102/PROPOSALS.md; no negative coverage.|
+|940-N6|Birational residue exchange governor; NEW complete state mechanism; 6,615,432 literal keys.|UNCLEAR / NOT_RUN_SCREEN_TOO_WEAK;0 main trials,0 recovery/gate credit; encoder/inverse controls pass.|../../results/marathon61_20261102/PROPOSALS.md; no negative coverage.|
+|940-power|Require full C5 positive>null sensitivity at frozen n16 before main.|UNCLEAR / SCREEN_TOO_WEAK; positive0/16,null0/16 joint; paired p1; all16 nulls certified,261 C5 spans preserved.|../../results/marathon61_20261102/SCREEN_PILOT.json; intended positive itself misses joint. Owner Stage3 stop.|
+|940-controls|Exact action/inverse controls plus independent receipt recount and source rebuild.|PASS;60 known-key controls,137,133 action cells,96 independent counter rows,4 fresh serialization controls;16 nulls reproduce exactly.|../../results/marathon61_20261102/CONTROLS.json; REPAIRS.json; SOURCE_REBUILD.json.|
+|940-stop|Proceed only after qualified sensitivity pilot, then cost/pilot/owner gates.|NOT_REACHED_OWNER_STOP;0 cost shards,0 recovery pilots,0 gates,0 EYE_RUN packages; no Eye arrays read/hashed/fitted.|../../results/marathon61_20261102/STAGE4_NOT_RUN.json;98%+proven-equivalence owner gate unchanged.|
+
+Report: [Marathon61](../MARATHON61_20261102.md). No shared-ledger or map edits; lane1 folds these rows.
+
+NEXT: Build a reliably C5-positive synthetic control and validate a frozen chronology-sensitive screen against904/759 nulls before resuming M61.

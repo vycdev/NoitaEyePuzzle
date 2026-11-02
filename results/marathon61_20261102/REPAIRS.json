@@ -1,0 +1,52 @@
+[
+  {
+    "effect": "No files written or numerical result generated",
+    "fault": "python command absent in shell PATH despite environment description",
+    "fresh_control": "stage0 full synthetic replay",
+    "repair": "Use explicit /Users/vycdev/eyeloop/venv/bin/python for every command",
+    "stage": "initial_setup"
+  },
+  {
+    "fault": "Audit compared native arrow tuples with their JSON list representation using Python object equality; assertion fired before any scientific counter comparison.",
+    "fresh_controls": [
+      {
+        "exact_canonical_roundtrip": true,
+        "independent_counter_values_unchanged": true,
+        "index": 0,
+        "plaintext_recovered": 1027,
+        "source_seed": 940193000
+      },
+      {
+        "exact_canonical_roundtrip": true,
+        "independent_counter_values_unchanged": true,
+        "index": 1,
+        "plaintext_recovered": 1027,
+        "source_seed": 940193001
+      },
+      {
+        "exact_canonical_roundtrip": true,
+        "independent_counter_values_unchanged": true,
+        "index": 2,
+        "plaintext_recovered": 1027,
+        "source_seed": 940193002
+      },
+      {
+        "exact_canonical_roundtrip": true,
+        "independent_counter_values_unchanged": true,
+        "index": 3,
+        "plaintext_recovered": 1027,
+        "source_seed": 940193003
+      }
+    ],
+    "repair": "Compare canonical JSON digests, preserving every ordered value.",
+    "scope": "Verification adapter only. Frozen packets, production counters, hypotheses, nulls and screen decision unchanged.",
+    "stage": "stage5_first_audit",
+    "subsequent_fixed_cohort_audit": "m61_verify.py rerun required; no reseeding of frozen pilot."
+  },
+  {
+    "correction": "All subsequent builds ran under m61_common, with repository-local TMPDIR. Full source rebuild and self-contained scientific regeneration pass.",
+    "retained_task_artifacts": "Repository-local; no other clone written.",
+    "scope_exception": "First direct clang++ invocation inherited macOS shell TMPDIR rather than the repository-local generated/tmp directory. Compiler ephemeral files may have used system temporary storage; no external temporary-directory audit was performed.",
+    "stage": "initial_standalone_core_compile"
+  }
+]
