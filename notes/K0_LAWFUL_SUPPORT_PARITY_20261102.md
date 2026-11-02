@@ -113,3 +113,5 @@ Unbuilt follow-ups (none started):
 4. Analyze actual seeded acceptance by RNG phase; keep797’s iid reference separate from capped deterministic acceptance.
 
 Reproduction, compact receipts and generated manifests: [results/k0_lawful_support_parity_20261102](../results/k0_lawful_support_parity_20261102/REPRODUCE.md).
+
+Delivery rebase also brought step868’s pending handoff. It was folded administratively with its reported zero weight changes; no868 science was rerun or independently accepted here. The K0P rows, tables and verdict are unchanged.
