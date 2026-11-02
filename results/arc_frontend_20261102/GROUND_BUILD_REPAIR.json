@@ -1,0 +1,28 @@
+{
+  "before_any_ground_membership_comparison": true,
+  "error": "Ground verifier received a Python integer read-array index; z3.simplify accepts only expressions.",
+  "fix": "Convert Python integer indices to IntVal; retain the same check for every symbolic index.",
+  "fresh_seeds": [
+    924024000,
+    924024001,
+    924024002,
+    924024003
+  ],
+  "model_unchanged": true,
+  "new_code": {
+    "bytes": 6711,
+    "path": "/Users/vycdev/code/NoitaEyePuzzle-lane3/scripts/arc_frontend_witness.py",
+    "sha256": "5cb15857febb423ab8ed4397ba4791219ba60fbbd56f547177637c8adc113402"
+  },
+  "old_seeds": [
+    924023000,
+    924023001,
+    924023002,
+    924023003
+  ],
+  "prior_code": {
+    "bytes": 6669,
+    "path": "/Users/vycdev/code/NoitaEyePuzzle-lane3/results/arc_frontend_20261102/generated/witness_before_index_type_repair.py",
+    "sha256": "bf2ef60867f25ed31ca41893701f3e37815d57c7cb6ac0041665048bfa83c040"
+  }
+}
