@@ -1,0 +1,48 @@
+{
+  "scientific_failures": 0,
+  "repairs": [
+    {
+      "utc": "2026-11-02T16:36:05.147426+00:00",
+      "issue": "Explicit py_compile wrote task bytecode in ignored scripts/__pycache__, outside required generated cache area.",
+      "correction": "Removed only these newly created task bytecode files; repeated syntax validation with compile() without writing bytecode. No historical files, source pins or model settings changed.",
+      "files": [
+        {
+          "path": "scripts/__pycache__/b2_crib_rung_check.cpython-312.pyc",
+          "bytes": 26145
+        },
+        {
+          "path": "scripts/__pycache__/b2_crib_rung_pins.cpython-312.pyc",
+          "bytes": 9158
+        },
+        {
+          "path": "scripts/__pycache__/b2_crib_rung_generate.cpython-312.pyc",
+          "bytes": 8498
+        },
+        {
+          "path": "scripts/__pycache__/b2_crib_rung_close.cpython-312.pyc",
+          "bytes": 15779
+        },
+        {
+          "path": "scripts/__pycache__/b2_crib_rung_grade.cpython-312.pyc",
+          "bytes": 18311
+        },
+        {
+          "path": "scripts/__pycache__/b2_crib_rung_controls.cpython-312.pyc",
+          "bytes": 3418
+        },
+        {
+          "path": "scripts/__pycache__/b2_crib_rung_search.cpython-312.pyc",
+          "bytes": 9485
+        },
+        {
+          "path": "scripts/__pycache__/b2_crib_rung_freeze.cpython-312.pyc",
+          "bytes": 9994
+        },
+        {
+          "path": "scripts/__pycache__/b2_crib_rung_common.cpython-312.pyc",
+          "bytes": 8542
+        }
+      ]
+    }
+  ]
+}
