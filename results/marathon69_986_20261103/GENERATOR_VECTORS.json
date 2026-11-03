@@ -1,0 +1,99 @@
+{
+  "code_sha256": "c5c3237cc878fe980f6668fe8cc391159bd0c194d7df8f8928e20fb929478a9f",
+  "label": "PASS",
+  "python": "3.12.15 (main, Sep 30 2026, 22:04:19) [Clang 21.1.8 ]",
+  "rows": [
+    {
+      "actual": 1043618065,
+      "expected": 1043618065,
+      "generator": 0,
+      "source": "https://eel.is/c++draft/rand.predef",
+      "vector": "C++ standard 10000th output"
+    },
+    {
+      "actual": 399268537,
+      "expected": 399268537,
+      "generator": 1,
+      "source": "https://eel.is/c++draft/rand.predef",
+      "vector": "C++ standard 10000th output"
+    },
+    {
+      "actual": 4123659995,
+      "expected": 4123659995,
+      "generator": 2,
+      "source": "https://eel.is/c++draft/rand.predef",
+      "vector": "C++ standard 10000th output"
+    },
+    {
+      "actual": [
+        1553932502,
+        -2090749135,
+        -287790814,
+        -355989640,
+        -716867186
+      ],
+      "expected": [
+        1553932502,
+        -2090749135,
+        -287790814,
+        -355989640,
+        -716867186
+      ],
+      "generator": 4,
+      "seed": 12345,
+      "source": "https://blogs.oracle.com/javamagazine/java-pseudo-random-number-generator-enhancements/"
+    },
+    {
+      "actual": [
+        41,
+        18467,
+        6334,
+        26500,
+        19169
+      ],
+      "expected": [
+        41,
+        18467,
+        6334,
+        26500,
+        19169
+      ],
+      "generator": 5,
+      "seed": 1,
+      "source": "https://learn.microsoft.com/en-us/cpp/standard-library/algorithm-functions?view=msvc-170"
+    },
+    {
+      "all_match_local_python": true,
+      "generator": 3,
+      "outputs": 1000,
+      "seed": 0,
+      "sha256": "15171a561ea378d1065a5259583fa89098797c3386739eafc004dff33b5b535e",
+      "shuffle83_matches": true
+    },
+    {
+      "all_match_local_python": true,
+      "generator": 3,
+      "outputs": 1000,
+      "seed": 1,
+      "sha256": "ab6e72cf81eb129bcab6b8d837cd71cee321889e26942f68beb8d43383b67a3c",
+      "shuffle83_matches": true
+    },
+    {
+      "all_match_local_python": true,
+      "generator": 3,
+      "outputs": 1000,
+      "seed": 986000001,
+      "sha256": "e9e807708bd5ca28937a994abc7928cf1486f98f9c061a824f088b622cabc71b",
+      "shuffle83_matches": true
+    },
+    {
+      "all_match_local_python": true,
+      "generator": 3,
+      "outputs": 1000,
+      "seed": 4294967295,
+      "sha256": "fb710bc25107ca786e1a8ce5e2bf6edebd47b875e8b53d856707b46b2ee4824c",
+      "shuffle83_matches": true
+    }
+  ],
+  "source": "https://github.com/python/cpython/blob/v3.12.0/Modules/_randommodule.c"
+}
