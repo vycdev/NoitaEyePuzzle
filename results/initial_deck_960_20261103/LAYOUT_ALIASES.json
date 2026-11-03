@@ -1,0 +1,222 @@
+{
+  "base_affine_route_count": 6,
+  "base_cyclic_six_column_routes": [
+    {
+      "columns": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "multiplier": 6,
+      "offset": 0
+    },
+    {
+      "columns": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        0
+      ],
+      "multiplier": 6,
+      "offset": 1
+    },
+    {
+      "columns": [
+        2,
+        3,
+        4,
+        5,
+        0,
+        1
+      ],
+      "multiplier": 6,
+      "offset": 2
+    },
+    {
+      "columns": [
+        3,
+        4,
+        5,
+        0,
+        1,
+        2
+      ],
+      "multiplier": 6,
+      "offset": 3
+    },
+    {
+      "columns": [
+        4,
+        5,
+        0,
+        1,
+        2,
+        3
+      ],
+      "multiplier": 6,
+      "offset": 4
+    },
+    {
+      "columns": [
+        5,
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "multiplier": 6,
+      "offset": 5
+    }
+  ],
+  "base_overlap_scope": "Row-major can already be represented at the same word when its sorted6-column order is cyclic; this does not cover arbitrary row-major words.",
+  "base_route_count": 720,
+  "literal_parameter_aliases": {
+    "BOUST6": {
+      "distinct_routes_at_identity_word": 1,
+      "nominal_parameters": 1,
+      "parameter_alias_class_sizes": [
+        1
+      ]
+    },
+    "COL5_WORD": {
+      "distinct_routes_at_identity_word": 1,
+      "nominal_parameters": 1,
+      "parameter_alias_class_sizes": [
+        1
+      ]
+    },
+    "COL7_ASC": {
+      "distinct_routes_at_identity_word": 1,
+      "nominal_parameters": 1,
+      "parameter_alias_class_sizes": [
+        1
+      ]
+    },
+    "KEYCOL6": {
+      "distinct_routes_at_identity_word": 3,
+      "nominal_parameters": 36,
+      "parameter_alias_class_sizes": [
+        6,
+        15,
+        15
+      ]
+    },
+    "KEYWORD_FIRST": {
+      "distinct_routes_at_identity_word": 72,
+      "nominal_parameters": 72,
+      "parameter_alias_class_sizes": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    "PILE_DEAL": {
+      "distinct_routes_at_identity_word": 4,
+      "nominal_parameters": 4,
+      "parameter_alias_class_sizes": [
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    "REVERSE6": {
+      "distinct_routes_at_identity_word": 1,
+      "nominal_parameters": 1,
+      "parameter_alias_class_sizes": [
+        1
+      ]
+    },
+    "ROW_MAJOR": {
+      "distinct_routes_at_identity_word": 1,
+      "nominal_parameters": 1,
+      "parameter_alias_class_sizes": [
+        1
+      ]
+    }
+  },
+  "nominal_prices_preserved": true,
+  "row_and_col7": {
+    "all83_positions_checked": true,
+    "equivalence": "exact same full affine key family, same rule word and actions",
+    "forward_key_map": "m_row=7*m_col7 mod83; o_row=o_col7; w unchanged",
+    "inverse_multiplier": 12,
+    "proof": "83=7*12-1; column7 readout is7*p mod83"
+  },
+  "unrestricted_renaming_class": "all8 layouts; unrestricted here describes the theorem only, never an83! fitted search"
+}

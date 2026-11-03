@@ -1,0 +1,663 @@
+{
+  "alphabets": [
+    27,
+    30
+  ],
+  "base": "six-column stable sort by(word[j],j), affine face labels",
+  "cell_count": 48,
+  "checks": {
+    "affine_tests": "identity plus two fresh nonidentity affine keys per complete cell/parameter at a separate full-word key",
+    "all_pair_layout_bijections": true,
+    "faults": [
+      "wrong bijection direction",
+      "wrong initial deck order",
+      "shifted read bank in one model"
+    ],
+    "full_size": "one fresh uniformly sampled1027-character nine-body packet per word/layout/rule/alphabet; all64 reduced words; seeds960100000+10000*alphabet_index+100*rule_index+word_index",
+    "prior951": "exact finite KM,CT,G5 membership audit at identical rule word; distinguish raw output-map overlap from coverage of an entire correlated affine family",
+    "seedbase": 960100000,
+    "small_packets": "all128 binary plaintext bodies of length7, at83cards, each layout parameter, each rule and both A27/A30",
+    "small_words": "all64 words over{0,1}"
+  },
+  "classification": "DECK_SAME_AS_NAMING iff initial deck change conjugates through a single output-face bijection at fixed complete key; key-dependent naming is explicitly correlated, not an independent951 menu",
+  "created_utc": "2026-11-03T03:57:19.886974+00:00",
+  "frozen_before_any_new_packet": true,
+  "layouts": [
+    {
+      "affine": "retain every multiplier1..82 and offset0..82",
+      "bits_including_eight_way_menu": 3.0,
+      "extra_bits": 0.0,
+      "id": "ROW_MAJOR",
+      "layout_function": "scripts/deck960_layouts.py:route",
+      "parameter_domain": [
+        []
+      ],
+      "prediction": "DECK_SAME_AS_NAMING: actions inspect positions and plaintext history only; induced naming may depend on the existing six-symbol rule word.",
+      "rationale": "923-U1: keep the affine face sequence in ordinary row-major order, omitting the keyword column readout.",
+      "raw_extra_parameters": 1
+    },
+    {
+      "affine": "retain every multiplier1..82 and offset0..82",
+      "bits_including_eight_way_menu": 3.0,
+      "extra_bits": 0.0,
+      "id": "COL5_WORD",
+      "layout_function": "scripts/deck960_layouts.py:route",
+      "parameter_domain": [
+        []
+      ],
+      "prediction": "DECK_SAME_AS_NAMING: actions inspect positions and plaintext history only; induced naming may depend on the existing six-symbol rule word.",
+      "rationale": "A designer may choose five rather than six columns, ordered by the first five existing word symbols.",
+      "raw_extra_parameters": 1
+    },
+    {
+      "affine": "retain every multiplier1..82 and offset0..82",
+      "bits_including_eight_way_menu": 3.0,
+      "extra_bits": 0.0,
+      "id": "COL7_ASC",
+      "layout_function": "scripts/deck960_layouts.py:route",
+      "parameter_domain": [
+        []
+      ],
+      "prediction": "DECK_SAME_AS_NAMING: actions inspect positions and plaintext history only; induced naming may depend on the existing six-symbol rule word.",
+      "rationale": "Seven plain columns give a familiar alternate rectangular deal without another secret keyword.",
+      "raw_extra_parameters": 1
+    },
+    {
+      "affine": "retain every multiplier1..82 and offset0..82",
+      "bits_including_eight_way_menu": 8.169925001442312,
+      "extra_bits": 5.169925001442312,
+      "id": "KEYCOL6",
+      "layout_function": "scripts/deck960_layouts.py:route",
+      "parameter_domain": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          5,
+          0
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          5,
+          4
+        ],
+        [
+          5,
+          5
+        ]
+      ],
+      "prediction": "DECK_SAME_AS_NAMING: actions inspect positions and plaintext history only; induced naming may depend on the existing six-symbol rule word.",
+      "rationale": "Order six columns by a cyclic two-symbol keyword over the six column marks, stable on ties.",
+      "raw_extra_parameters": 36
+    },
+    {
+      "affine": "retain every multiplier1..82 and offset0..82",
+      "bits_including_eight_way_menu": 3.0,
+      "extra_bits": 0.0,
+      "id": "REVERSE6",
+      "layout_function": "scripts/deck960_layouts.py:route",
+      "parameter_domain": [
+        []
+      ],
+      "prediction": "DECK_SAME_AS_NAMING: actions inspect positions and plaintext history only; induced naming may depend on the existing six-symbol rule word.",
+      "rationale": "Read the usual keyword column deck from the other end.",
+      "raw_extra_parameters": 1
+    },
+    {
+      "affine": "retain every multiplier1..82 and offset0..82",
+      "bits_including_eight_way_menu": 3.0,
+      "extra_bits": 0.0,
+      "id": "BOUST6",
+      "layout_function": "scripts/deck960_layouts.py:route",
+      "parameter_domain": [
+        []
+      ],
+      "prediction": "DECK_SAME_AS_NAMING: actions inspect positions and plaintext history only; induced naming may depend on the existing six-symbol rule word.",
+      "rationale": "Fill successive six-column rows in alternating directions, then use the usual keyword column order.",
+      "raw_extra_parameters": 1
+    },
+    {
+      "affine": "retain every multiplier1..82 and offset0..82",
+      "bits_including_eight_way_menu": 5.0,
+      "extra_bits": 2.0,
+      "id": "PILE_DEAL",
+      "layout_function": "scripts/deck960_layouts.py:route",
+      "parameter_domain": [
+        [
+          3
+        ],
+        [
+          4
+        ],
+        [
+          5
+        ],
+        [
+          7
+        ]
+      ],
+      "prediction": "DECK_SAME_AS_NAMING: actions inspect positions and plaintext history only; induced naming may depend on the existing six-symbol rule word.",
+      "rationale": "Deal cyclically into 3,4,5 or7 piles, push to each pile top, and stack piles from left to right.",
+      "raw_extra_parameters": 4
+    },
+    {
+      "affine": "retain every multiplier1..82 and offset0..82",
+      "bits_including_eight_way_menu": 9.169925001442312,
+      "extra_bits": 6.169925001442312,
+      "id": "KEYWORD_FIRST",
+      "layout_function": "scripts/deck960_layouts.py:route",
+      "parameter_domain": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          2,
+          0
+        ],
+        [
+          0,
+          2,
+          1
+        ],
+        [
+          0,
+          3,
+          0
+        ],
+        [
+          0,
+          3,
+          1
+        ],
+        [
+          0,
+          4,
+          0
+        ],
+        [
+          0,
+          4,
+          1
+        ],
+        [
+          0,
+          5,
+          0
+        ],
+        [
+          0,
+          5,
+          1
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          2,
+          0
+        ],
+        [
+          1,
+          2,
+          1
+        ],
+        [
+          1,
+          3,
+          0
+        ],
+        [
+          1,
+          3,
+          1
+        ],
+        [
+          1,
+          4,
+          0
+        ],
+        [
+          1,
+          4,
+          1
+        ],
+        [
+          1,
+          5,
+          0
+        ],
+        [
+          1,
+          5,
+          1
+        ],
+        [
+          2,
+          0,
+          0
+        ],
+        [
+          2,
+          0,
+          1
+        ],
+        [
+          2,
+          1,
+          0
+        ],
+        [
+          2,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          0
+        ],
+        [
+          2,
+          2,
+          1
+        ],
+        [
+          2,
+          3,
+          0
+        ],
+        [
+          2,
+          3,
+          1
+        ],
+        [
+          2,
+          4,
+          0
+        ],
+        [
+          2,
+          4,
+          1
+        ],
+        [
+          2,
+          5,
+          0
+        ],
+        [
+          2,
+          5,
+          1
+        ],
+        [
+          3,
+          0,
+          0
+        ],
+        [
+          3,
+          0,
+          1
+        ],
+        [
+          3,
+          1,
+          0
+        ],
+        [
+          3,
+          1,
+          1
+        ],
+        [
+          3,
+          2,
+          0
+        ],
+        [
+          3,
+          2,
+          1
+        ],
+        [
+          3,
+          3,
+          0
+        ],
+        [
+          3,
+          3,
+          1
+        ],
+        [
+          3,
+          4,
+          0
+        ],
+        [
+          3,
+          4,
+          1
+        ],
+        [
+          3,
+          5,
+          0
+        ],
+        [
+          3,
+          5,
+          1
+        ],
+        [
+          4,
+          0,
+          0
+        ],
+        [
+          4,
+          0,
+          1
+        ],
+        [
+          4,
+          1,
+          0
+        ],
+        [
+          4,
+          1,
+          1
+        ],
+        [
+          4,
+          2,
+          0
+        ],
+        [
+          4,
+          2,
+          1
+        ],
+        [
+          4,
+          3,
+          0
+        ],
+        [
+          4,
+          3,
+          1
+        ],
+        [
+          4,
+          4,
+          0
+        ],
+        [
+          4,
+          4,
+          1
+        ],
+        [
+          4,
+          5,
+          0
+        ],
+        [
+          4,
+          5,
+          1
+        ],
+        [
+          5,
+          0,
+          0
+        ],
+        [
+          5,
+          0,
+          1
+        ],
+        [
+          5,
+          1,
+          0
+        ],
+        [
+          5,
+          1,
+          1
+        ],
+        [
+          5,
+          2,
+          0
+        ],
+        [
+          5,
+          2,
+          1
+        ],
+        [
+          5,
+          3,
+          0
+        ],
+        [
+          5,
+          3,
+          1
+        ],
+        [
+          5,
+          4,
+          0
+        ],
+        [
+          5,
+          4,
+          1
+        ],
+        [
+          5,
+          5,
+          0
+        ],
+        [
+          5,
+          5,
+          1
+        ]
+      ],
+      "prediction": "DECK_SAME_AS_NAMING: actions inspect positions and plaintext history only; induced naming may depend on the existing six-symbol rule word.",
+      "rationale": "Two six-column marks identify face progressions to put first; append unused faces forward or backward.",
+      "raw_extra_parameters": 72
+    }
+  ],
+  "max_extra_bits_including_menu": 9.169925001442312,
+  "proof_assumptions": [
+    "83 distinct face values",
+    "fixed positional read bank floor(83*a/A)",
+    "three-symbol history sum reader",
+    "emit then advance; delayed plaintext-indexed positional actions",
+    "layout changes initial deck entries only; does not move read sites, move action supports, or choose actions from face values"
+  ],
+  "rules": [
+    "T1",
+    "H2",
+    "H3",
+    "B3",
+    "L1",
+    "B2"
+  ],
+  "scripts_sha256": "d76ab4043c60c2e45b493fdc7e989fe9096e9795b4368cb9c744c044a8ef8f9a",
+  "stage": 1,
+  "stop_rule": "If every cell is DECK_SAME_AS_NAMING, label ALL_SAME_AS_NAMING and stop before Stages2-4; no second-tier numerical menu is authorized on this branch."
+}
