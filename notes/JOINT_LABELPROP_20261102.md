@@ -2,9 +2,9 @@
 
 No readable Eye text appeared in D1/D2/D4: all three **EYE_EMPTY**, zero legal/admitted keys, and all twelve Eye-parent nulls zero keys. Joint status: **LABELS_STILL_WALL**.
 
-Start 2026-11-02T22:51:34+00:00; checkpoint 2026-11-02T23:49:21.811606+00:00; 57.797 awake minutes of210. Conservative numerical charge 57.118/130 machine minutes; Stage1 3.429/15, Stages3–4 50.249/110. One serial numerical search worker; compilation/audits briefly use a second slot. No subagents. The independent daemon queue runs under its own frozen cap.
+Start 2026-11-02T22:51:34+00:00; checkpoint 2026-11-03T00:21:02.307357+00:00; 89.472 awake minutes of210. Conservative numerical charge 59.174/130 machine minutes; Stage1 3.429/15, Stages3–4 50.249/110. One serial numerical search worker; compilation/audits briefly use a second slot. No subagents. The independent daemon queue runs under its own frozen cap.
 
-Stage G: **SLOT_BUSY**, current job `small_key_gate`. See compact STAGE_G receipts for exact state, queue transitions, package verification and any mandatory-condition failure. The historical928 result, if collected, is held under937 PRUNE_UNSOUND; it never authorizes an old B2/H3 A27 Eye run. L1 R2 package SHA925622914b42176fd311d15763fd669396597c61cedc666a26395e8d1faf2dbd and51file pins pass. The unchanged request is the only initial queue submission.
+Stage G: **L1_R2_REQUESTED**, current job `small_key_gate`. See compact STAGE_G receipts for exact state, queue transitions, package verification and any mandatory-condition failure. The historical928 result, if collected, is held under937 PRUNE_UNSOUND; it never authorizes an old B2/H3 A27 Eye run. L1 R2 package SHA925622914b42176fd311d15763fd669396597c61cedc666a26395e8d1faf2dbd and51file pins pass. The unchanged request is the only initial queue submission.
 
 ## Marathon62 D1/D2/D4
 
@@ -46,6 +46,8 @@ The explicit anchor stop skips the ladder. The single bounded diagnostic uses f=
 - diagnostic_plant1_f075: SAT, 7.293s, root domains 6553→366.
 
 Forecast: **NO_SLOPE**; Anchor did not solve both plants; ladder prohibited. Fewer than three solved points per plant; UNKNOWN caps are not solve-time samples. No finite48-hour or10-hour readiness claim, GATE_JOINT948, joint long-job program or request draft is earned.
+
+Collected historical small_key_gate: **GATE_FORMAL_PASS_HELD** (A27_GATE_PASS), 4/4 plants, 5 nulls; agreement=True. It remains old-engine evidence only.
 
 Root-only attribution (no DFS/backtracking; cuts count unique removed values within that propagation):
 
