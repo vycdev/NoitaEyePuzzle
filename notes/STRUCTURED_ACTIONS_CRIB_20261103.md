@@ -1,10 +1,10 @@
 # Structured I_ARC actions and opening cribs — step970, lane2
 
-No unknown readable text appeared. **SOME_FAMILY_SOLVES**. No Eye packet has been read or fitted. The whole-plaintext pilot and the supplied-component controls do not count as unknown-plaintext recovery.
+No unknown readable text appeared. **CRIB_TOO_SHORT** for the opening route; **SOME_FAMILY_SOLVES** in the whole-text pilot. No Eye packet has been read or fitted. The whole-plaintext pilot and the supplied-component controls do not count as unknown-plaintext recovery.
 
 Step 965 was completed and pushed first as **e8e4ef5bd**: four whole-plaintext calls are UNKNOWN_CAP at 990 seconds, 0/4 keys and 0 complete leaves. The two supplied-action pilots solve in 0.862/1.033 seconds; supplying 75% of labels does not. All 39 old seals recount, and all 12 historical null calls return no key. The resumed fourth call preserves the frozen executable and input. Its exact final source is missing; two surviving older source snapshots are preserved byte-for-byte and the new evaluator is identified separately. See [the completed 965 record](KNOWN_PLAINTEXT_REDTEAM_20261103.md).
 
-Start **2026-11-03T10:14:47Z**. UTC elapsed is charged as awake on the nonsleeping Mac. Current checkpoint **2026-11-03T11:42:22.769195+00:00**, **87.596/240 awake minutes; 64.089/170 summed machine minutes**. All numerical calls are serial and library thread counts are one. The running joint_long_964 slot was checked at each stage boundary; its files and process were untouched. CLOCK and MACHINE retain exact charges, including failed development work and a 180-second conservative administration reserve.
+Start **2026-11-03T10:14:47Z**. UTC elapsed is charged as awake on the nonsleeping Mac. Current checkpoint **2026-11-03T11:53:23.993912+00:00**, **98.617/240 awake minutes; 64.179/170 summed machine minutes**. All numerical calls are serial and library thread counts are one. The running joint_long_964 slot was checked at each stage boundary; its files and process were untouched. CLOCK and MACHINE retain exact charges, including failed development work and a 180-second conservative administration reserve.
 
 The alphabet is lowercase A–Z plus SPACE. Reset the 83-card deck for every body, emit at the reader indexed by the current letter plus the previous up to three letters each incremented by 1, modulo 27; rotate left 1; from clock 3 onward apply the action of the letter three clocks earlier. All 83 face labels, the circular independent 27-reader bank and cyclic origin remain unknown. X is the first 14 sorted readers and Y the first 13 sorted nonreaders. Every action has exactly three disjoint swaps in each side. No true bank, label, origin or family parameter is supplied to the power pilot.
 
@@ -25,6 +25,8 @@ Fresh public prose comes from [PG158](https://www.gutenberg.org/ebooks/158), [PG
 The native solver preserves the 965 diagnostic snapshot as its base and adds exact finite family-key domains, per-rank Y domains in the cyclic bank dynamic program, tied action variables and lazy support projection into physical maps. It completes family actions at a leaf and independently re-encrypts every body. The latent-letter frontend is a task-owned 948-derived formulation with the same short-key constraints and owned imports. It does not invoke or duplicate any 964 runner or K/KL/L arm.
 
 Controls pass: **40 reduced-domain cases / 640 exhaustive key tuples**, **5/5 native complete-key witnesses**, **5/5 latent-letter complete-key controls**, each recovering its single withheld letter and all 1,027 characters. Three injected faults are caught: one changed glyph, a legal action outside the family, and a changed fork. The latent complete-key controls use exact constant specialization, including the plaintext uniquely implied by the supplied key; they do not measure unknown-key search.
+
+The final native rejection audit also catches **3/3 injected faults**, all UNSAT: a glyph inconsistent with the supplied key, a physically legal I_ARC packet with an action outside TIED_ONE, and an adjacent reader pair. These extra closing controls do not change any pilot or ladder grade.
 
 Development correction, preserved in ENGINEERING_V0: the original draft GRAY_FOLD and DIGIT_GRID were rotation subfamilies and did not provide the two requested new kinds of action. They were replaced before any formal pilot input or call. Five old supplied-key native controls and a 121.045-second capped SMT control are retained without regrading or pilot credit; the old executable and sources are archived by SHA256. The constant specialization corrects the avoidable supplied-key build/search cost. The corrected family protocol and executable freeze precede all formal plants.
 
@@ -81,7 +83,7 @@ Ladder call statuses: UNKNOWN=31, UNKNOWN_CAP=3, UNSAT=14. Enclosing build/searc
 
 TIED_ONE has clock-only deck evolution because every letter uses the same action. A native card-path and label-matching frontend can therefore avoid branching on unknown suffix letters during physical propagation. This is the single proposed next task, not a measured speedup or a claim of recovery.
 
-Independent recount: **86 sealed outputs, 49 generating packets, 882 passage checks and 1764 fork checks**. It verifies input/output commitments, archived or current executable bytes, every complete key, exact card-position replay, independent family-key membership, source windows and every pilot label. RECOUNT_PASS.
+Independent recount: **89 sealed outputs, 49 generating packets, 882 passage checks and 1764 fork checks**. It verifies input/output commitments, archived or current executable bytes, every complete key, exact card-position replay, independent family-key membership, source windows and every pilot label. RECOUNT_PASS.
 
 Provenance correction: while locating old 965 summaries, a narrow log excerpt also displayed a short tail of a synthetic-source patch. It contained no planted answer values or Eye data. No broad log extraction was used to reconstruct the missing frozen source.
 

@@ -1,0 +1,16 @@
+{
+  "all_owned_source_hashes_unchanged": true,
+  "audit_backup": {
+    "bytes": 723,
+    "path": "results/struct_actions_970_20261103/generated/closeout_rebase_backup/DELTA.json",
+    "sha256": "5d41113641cc0118a4233081a089f0619d7bf5a70ada20f55950ad6982eb54af"
+  },
+  "reason": "Lane1 folded and deleted the interim pending970 rows while Stage3 was running. Kept the final owned pending row file and rebased without editing the shared ledger.",
+  "restored_audit_expense_seconds": 5.109150041003886,
+  "source_hashes": {
+    "bytes": 1599,
+    "path": "results/struct_actions_970_20261103/generated/closeout_rebase_backup/SOURCE_HASHES.json",
+    "sha256": "607f1c0ac929a64596ec105b3a9f8a1fb1928cdace4bdd82e740bd4cd56be913"
+  },
+  "stage3_commit": "c4cd62930"
+}

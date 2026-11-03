@@ -1,0 +1,55 @@
+{
+  "faults": 3,
+  "label": "FAULTS_CAUGHT",
+  "role": "Additional closing audit; the frozen model, solver, pilot inputs, budgets and grades are unchanged.",
+  "rows": [
+    {
+      "output": {
+        "bytes": 250,
+        "path": "results/struct_actions_970_20261103/generated/outputs/F_GLYPH.json",
+        "sha256": "700b0f3a980c1f35e61bbd55a4434f27e79a4b7fd4985011f3d285d4774f5cf5"
+      },
+      "reason": "One glyph disagrees with the supplied complete key.",
+      "seal": {
+        "bytes": 694,
+        "path": "results/struct_actions_970_20261103/generated/outputs/F_GLYPH.SEAL.json",
+        "sha256": "bba75eee83091f13652b49c273cc7f6787af7ad4e90ca50572ab06f835f30d9f"
+      },
+      "seconds": 0.0797065,
+      "status": "UNSAT",
+      "tag": "F_GLYPH"
+    },
+    {
+      "output": {
+        "bytes": 242,
+        "path": "results/struct_actions_970_20261103/generated/outputs/F_FAMILY.json",
+        "sha256": "74e2a1dbabfc64abc95645ef944d02207048de2ea756e92879feee3f08623aa1"
+      },
+      "reason": "Legal I_ARC text/key pair, but one letter action violates TIED_ONE.",
+      "seal": {
+        "bytes": 697,
+        "path": "results/struct_actions_970_20261103/generated/outputs/F_FAMILY.SEAL.json",
+        "sha256": "1b9dec976f0a00812f50bef7fc10f578d6b48e0f2d15c25ae38d395dc8f91419"
+      },
+      "seconds": 0.033051,
+      "status": "UNSAT",
+      "tag": "F_FAMILY"
+    },
+    {
+      "output": {
+        "bytes": 244,
+        "path": "results/struct_actions_970_20261103/generated/outputs/F_BANK.json",
+        "sha256": "1633fd5badc527212c0ef01b39573dea2459a758775adbe4836fc43640118bd4"
+      },
+      "reason": "The supplied read bank has an adjacent pair.",
+      "seal": {
+        "bytes": 691,
+        "path": "results/struct_actions_970_20261103/generated/outputs/F_BANK.SEAL.json",
+        "sha256": "0ff5987b85b63f2d8936ed211ee7b0c30a6866b299284589a6b91f6acaf6c9ee"
+      },
+      "seconds": 0.0309031,
+      "status": "UNSAT",
+      "tag": "F_BANK"
+    }
+  ]
+}
