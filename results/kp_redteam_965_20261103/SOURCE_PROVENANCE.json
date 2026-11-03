@@ -1,0 +1,41 @@
+{
+  "frozen_binary": {
+    "bytes": 78304,
+    "path": "results/kp_redteam_965_20261103/generated/solver_final",
+    "sha256": "e3aa27d45a98d94fabb2efd5b4d2e3bd4d4c14d6bd1db1ef103cd2cf203e409e"
+  },
+  "limitation": "Only two older generated C++ snapshots survived. The frozen final binary is unchanged and used for K_fresh1. Exact final source bytes cannot be reconstructed under the summary-only log-access rule; the new evaluator is separately identified.",
+  "missing": [
+    "final solver source",
+    "common helper",
+    "encoder helper",
+    "source helper",
+    "run helper"
+  ],
+  "unchanged_copies": [
+    {
+      "generated": {
+        "bytes": 14574,
+        "path": "results/kp_redteam_965_20261103/generated/pilot_v1.cpp",
+        "sha256": "3159103afb1e992e360d9bca993549737d29525915491e5ce4dc060fb04478d2"
+      },
+      "preserved": {
+        "bytes": 14574,
+        "path": "scripts/kprt965_pilot_v1.cpp",
+        "sha256": "3159103afb1e992e360d9bca993549737d29525915491e5ce4dc060fb04478d2"
+      }
+    },
+    {
+      "generated": {
+        "bytes": 15276,
+        "path": "results/kp_redteam_965_20261103/generated/diagnostic_v2.cpp",
+        "sha256": "0bacd4ee0e20e5d5b43d76bcb9f204a1577d3f60b88caa597ba89e329b0fa435"
+      },
+      "preserved": {
+        "bytes": 15276,
+        "path": "scripts/kprt965_diagnostic_v2.cpp",
+        "sha256": "0bacd4ee0e20e5d5b43d76bcb9f204a1577d3f60b88caa597ba89e329b0fa435"
+      }
+    }
+  ]
+}
