@@ -1,0 +1,26 @@
+{
+  "before_pilot_plants": true,
+  "code_hashes": {
+    "scripts/m69c_989_common.py": "839d1cb4f6932b2929fa963ccd149ff559a8122c3a49b9eb19fbab3fa4570553",
+    "scripts/m69c_989_engine.py": "11d0a026b7430a3af8ac3054bb7b379a9315bed1767f12329ca01646c3cdad1e",
+    "scripts/m69c_989_menu.cpp": "4132c20c84124f53b0eb80528063fa7c740214b7b5484976dd1e4590c0a9c2bd",
+    "scripts/m69c_989_native.py": "ff24b7c16e0b6c84834d360b0bc613c747dc9fa319b86890ff5ac91dbeb7d55a",
+    "scripts/m69c_989_nullcert.py": "c9ae143d46489a11c72adb088fdb3c0f59834fa0957f8a373f1ca1c8cc8f8154",
+    "scripts/m69c_989_nullcheck.py": "be70d211f9bbc162ddf612f82fa5f009175d2cc43d5800bf7b62ecfdab50b325",
+    "scripts/m69c_989_nulls.py": "660329bc1b81af27286bda0c0b08523f6c1b2655ad73b0cfbb10d954608ea1a4",
+    "scripts/m69c_989_prepare.py": "403ada3de08530748ac17429fb7f106eb3dfe6ad453e00fc6ebdcc75663e5080",
+    "scripts/m69c_989_reference.py": "bb36273eb6d3632497d8bfdb939c5941d21043e78b10ee2f37f89c3382e15e0d",
+    "scripts/m69c_989_rng.cpp": "18fbc9498ee3ae5e1afd9ecf0c26a6c4508f9e75bea308b4b60527e3452cd486",
+    "scripts/m69c_989_rngverify.py": "f26e214fef5a8fbc59d20c33b37aafdba242510c427fdfcda0b7957b2496e562",
+    "scripts/m69c_989_source.py": "e4ad0a0ec4c1f84590ce2fc5d69eb0d242bfe2fc58167bccc1ca7a59a96b1dba",
+    "scripts/m69c_989_stage1.py": "1dcdeb3dd6df0ce6a8ce089029081e7a31edc2016c8b0b8bac512f0699ad207e"
+  },
+  "label_rule": "PILOT_PASS iff both unique exact seeds/plaintexts recovered and one structural null empty; PILOT_FAILS iff missing true seed or incomplete; LOOSE iff extra seed or null survivor.",
+  "seeds": {
+    "key": "989110000+100*j+i",
+    "null": "989130000+j",
+    "offset": "989120000+100*j+i",
+    "source": "989100000+100*j+i"
+  },
+  "window": 1048576
+}

@@ -1,0 +1,33 @@
+{
+  "binary_sha256": "090c6b90ba689fd3cd132ea1fdb166d70ee429e0fb1c8a6f7e0524550d4c27cb",
+  "label": "PASS",
+  "menu_sha256": "1a2776954ef06b13357c5666ad1387a5d426d7a0bc6701340399baea19620801",
+  "rows": [
+    {
+      "label": "PASS",
+      "outputs_each": 1000,
+      "path": "CPython3.12 random.seed(str),version2",
+      "shuffle83_each": true,
+      "strings": 1000
+    },
+    {
+      "hand_hash_values": {
+        "": 0,
+        "Aa": 2112,
+        "BB": 2112,
+        "Noita": 75446037,
+        "a": 97,
+        "abc": 96354,
+        "hello": 99162322,
+        "noita": 104998709,
+        "polygenelubricants": -2147483648
+      },
+      "label": "PASS",
+      "outputs_each": 1000,
+      "path": "Java new Random(sign_extended String.hashCode)",
+      "shuffle83_each": true,
+      "strings": 1000,
+      "verification": "Independent Python implementation of specified48bit Java recurrence; hand UTF16 hashes. No Java executable required."
+    }
+  ]
+}
