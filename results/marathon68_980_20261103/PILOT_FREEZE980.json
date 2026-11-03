@@ -1,0 +1,79 @@
+{
+  "blinding": "Development plants, not an owner gate; answer use only for crib construction and post-seal grading.",
+  "budget_rule": "Do not start a call whose full cap plus5s exceeds remaining3000s. Record unstarted calls as TIME_LIMIT, never EMPTY.",
+  "choice": "S37 extends every body through position36 inclusive, covering the E1/W1 fork24..27, return28..31, second fork32..35 and start of return36..48; equal ciphertext after a fork is not imposed as equal plaintext.",
+  "known_counts": {
+    "S15": 228,
+    "S2": 302,
+    "S37": 333,
+    "SE": 223,
+    "SEW": 283
+  },
+  "no_eye_access": true,
+  "order": "shape S2,S15,SE,SEW,S37; cells H3,H2,B3,L1,T1,B2 x A27,A30; plant0,1; truth then4wrong",
+  "pilot_machine_seconds": 3000,
+  "ready": "fewest-known usable shape, then frozen shape order; median wrong call<1s and capped fraction<=.05",
+  "seed_base": 980000000,
+  "shapes": {
+    "S15": [
+      36,
+      36,
+      36,
+      8,
+      14,
+      8,
+      30,
+      30,
+      30
+    ],
+    "S2": [
+      48,
+      48,
+      48,
+      10,
+      18,
+      10,
+      40,
+      40,
+      40
+    ],
+    "S37": [
+      37,
+      37,
+      37,
+      37,
+      37,
+      37,
+      37,
+      37,
+      37
+    ],
+    "SE": [
+      48,
+      48,
+      48,
+      5,
+      9,
+      5,
+      20,
+      20,
+      20
+    ],
+    "SEW": [
+      48,
+      48,
+      48,
+      5,
+      9,
+      5,
+      40,
+      40,
+      40
+    ]
+  },
+  "start_utc": "2026-11-03T17:51:23+00:00",
+  "truth_cap": 60,
+  "usable": "both truths exhaustive; every admitted text >=1007/1027 correct and all keys/ciphertexts certified; all8 wrong calls exhaustive empty",
+  "wrong": "two other-book windows; two single-word substitutions; only letters after the true opening may change",
+  "wrong_cap": 10
+}
