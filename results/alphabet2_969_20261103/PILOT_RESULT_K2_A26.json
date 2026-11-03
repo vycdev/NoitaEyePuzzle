@@ -1,0 +1,259 @@
+{
+  "alphabet": "A26",
+  "cell": "K2_A26",
+  "independent_audits": [
+    {
+      "depths": [
+        98,
+        102,
+        117,
+        101,
+        136,
+        123,
+        118,
+        119,
+        113
+      ],
+      "independent_key_reconstruction": true,
+      "label": "PASS",
+      "legal": 26,
+      "name": "PILOT_K2_A26_0",
+      "seconds": 0.009223874996678205
+    },
+    {
+      "depths": [
+        98,
+        102,
+        106,
+        7,
+        10,
+        7,
+        21,
+        22,
+        22
+      ],
+      "independent_key_reconstruction": true,
+      "label": "PASS",
+      "legal": 0,
+      "name": "PILOT_K2_A26_0_NULL",
+      "seconds": 0.007288624998182058
+    },
+    {
+      "depths": [
+        98,
+        102,
+        117,
+        101,
+        136,
+        123,
+        118,
+        119,
+        113
+      ],
+      "independent_key_reconstruction": true,
+      "label": "PASS",
+      "legal": 26,
+      "name": "PILOT_K2_A26_1",
+      "seconds": 0.007347583999944618
+    },
+    {
+      "depths": [
+        98,
+        102,
+        25,
+        9,
+        11,
+        6,
+        21,
+        21,
+        21
+      ],
+      "independent_key_reconstruction": true,
+      "label": "PASS",
+      "legal": 0,
+      "name": "PILOT_K2_A26_1_NULL",
+      "seconds": 0.006449665997934062
+    }
+  ],
+  "label": "PILOT_RECOVERS",
+  "model": "K2",
+  "rows": [
+    {
+      "book": 4980,
+      "case": 0,
+      "certified": true,
+      "characters": 1027,
+      "context_copies_pass": 18,
+      "copies_pass": 18,
+      "correct": 1018,
+      "exact": false,
+      "fraction": 0.991236611489776,
+      "legal": 26,
+      "null_exhaustive": true,
+      "null_legal": 0,
+      "planted_key": [
+        22,
+        1,
+        39
+      ],
+      "qualifies": true,
+      "residuals": [
+        [
+          0,
+          0,
+          15,
+          1
+        ],
+        [
+          1,
+          0,
+          15,
+          1
+        ],
+        [
+          2,
+          0,
+          15,
+          1
+        ],
+        [
+          3,
+          0,
+          15,
+          1
+        ],
+        [
+          4,
+          0,
+          15,
+          1
+        ],
+        [
+          5,
+          0,
+          15,
+          1
+        ],
+        [
+          6,
+          0,
+          15,
+          1
+        ],
+        [
+          7,
+          0,
+          15,
+          1
+        ],
+        [
+          8,
+          0,
+          15,
+          1
+        ]
+      ],
+      "selected_key": [
+        22,
+        1,
+        1
+      ],
+      "tightness": {
+        "all_same_lengths": true,
+        "classes": 26,
+        "guard": "Every complete legal plaintext must be within2% of the first numeric key; if one plaintext class, exact recovery is required.",
+        "label": "TIGHT",
+        "max_selected_distance": 9
+      }
+    },
+    {
+      "book": 2917,
+      "case": 1,
+      "certified": true,
+      "characters": 1027,
+      "context_copies_pass": 18,
+      "copies_pass": 18,
+      "correct": 1018,
+      "exact": false,
+      "fraction": 0.991236611489776,
+      "legal": 26,
+      "null_exhaustive": true,
+      "null_legal": 0,
+      "planted_key": [
+        13,
+        16,
+        17
+      ],
+      "qualifies": true,
+      "residuals": [
+        [
+          0,
+          0,
+          22,
+          13
+        ],
+        [
+          1,
+          0,
+          22,
+          13
+        ],
+        [
+          2,
+          0,
+          22,
+          13
+        ],
+        [
+          3,
+          0,
+          22,
+          13
+        ],
+        [
+          4,
+          0,
+          22,
+          13
+        ],
+        [
+          5,
+          0,
+          22,
+          13
+        ],
+        [
+          6,
+          0,
+          22,
+          13
+        ],
+        [
+          7,
+          0,
+          22,
+          13
+        ],
+        [
+          8,
+          0,
+          22,
+          13
+        ]
+      ],
+      "selected_key": [
+        13,
+        16,
+        0
+      ],
+      "tightness": {
+        "all_same_lengths": true,
+        "classes": 26,
+        "guard": "Every complete legal plaintext must be within2% of the first numeric key; if one plaintext class, exact recovery is required.",
+        "label": "TIGHT",
+        "max_selected_distance": 9
+      }
+    }
+  ],
+  "seal_sha256": "764b99e0f0345f2f340152808120a83d54d56476a036ac68085a1572ea29a508"
+}
