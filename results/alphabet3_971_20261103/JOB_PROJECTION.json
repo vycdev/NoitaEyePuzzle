@@ -1,12 +1,232 @@
 {
-  "status": "INTERPRETATION_PRE_REGISTERED_PENDING_STAGE5_SNAPSHOT",
-  "utc": "2026-11-03T10:37:58.210601+00:00",
-  "collector_rule": "An arm stopped at the44-hour cap with any unfinished depth-0 origin cube is a partial search, not an exhaustive wall. Count terminal proved UNSAT cubes separately from UNKNOWN calls, pending origin cubes, and descendant work. No global family exclusion from incomplete coverage.",
-  "projection_rule": "Use the read-only log/PROGRESS snapshot and observed approximately20-minute per-call rate. Project per-arm origin-cube completions using elapsed per-arm service time or documented serial round-robin sharing; report allocation assumptions and UNKNOWN/capped calls separately. A forecast is not a completion receipt.",
-  "allowed_reads": [
-    "/Users/vycdev/eyeloop/longjob/job.log",
-    "job PROGRESS.json only"
-  ],
   "collection_performed": false,
-  "job_touched": false
+  "collector_rule": "An arm stopped at the44-hour cap with any unfinished depth-0 origin cube is a partial search, not an exhaustive wall. Count terminal proved UNSAT cubes separately from UNKNOWN calls, pending origin cubes, and descendant work. No global family exclusion from incomplete coverage.",
+  "cubes_done": 23,
+  "cubes_open": 679,
+  "interpretation_pre_registered_utc": "2026-11-03T10:37:58.210601+00:00",
+  "job_started_utc": "2026-11-03T08:16:19.525829+00:00",
+  "job_touched": false,
+  "log_sha256": "d17b98ae1e0b5f1878132720901f3fd06996f8f29d1c70a5476e65af0a15e112",
+  "machine_seconds": 24074.20948675101,
+  "owner_approx_deadline_utc": "2026-11-05T04:15:00+00:00",
+  "progress_sha256": "29ad960feb98923894e53f98d5c21383e405651a01e464533d5512a6e37b1c97",
+  "progress_utc": "2026-11-03T11:30:04.419521+00:00",
+  "projection": {
+    "assumption": "Continue observed balanced per-arm dispatch with2workers; mean per-arm call times held fixed, including fastNULL_K. Current completed counts include two cached pre-job20min K0/KL0 calls. Existing running calls/round phase add approximately1-2calls uncertainty. No descendant calls are allowed to replace origin calls in the forecast unless origins are already drained.",
+    "formula": "future calls per arm =2 * remaining wall seconds / sum(eight arm mean call seconds); add current cubes_done. At this projected range each arm is still below83root visits, so breadth-first origins remain unfinished.",
+    "future_balanced_calls_per_arm": 34.8235432714588,
+    "status_mix": "All observed slow-arm origin calls are UNKNOWN and split; NULL_K origins are UNSAT. Processed UNKNOWN origins are not proved closed.",
+    "total_seconds_per_eight_arm_round": 8424.823448923837
+  },
+  "reads_only": [
+    "/Users/vycdev/eyeloop/longjob/job.log",
+    "/Users/vycdev/code/NoitaEyePuzzle-longjob-joint_long_964_20261103/results/joint_long_964_20261103/generated/PROGRESS.json"
+  ],
+  "remaining_seconds": 146691.101964,
+  "rows": [
+    {
+      "arm": "KL_plant0",
+      "current": {
+        "cubes_done": 3,
+        "cubes_open": 86,
+        "machine_seconds": 3601.2615951260013,
+        "running": 0,
+        "split_depth": 1,
+        "status": "OPEN",
+        "terminal_unknown": 0
+      },
+      "current_log_UNKNOWN_origin_calls": 2,
+      "current_log_UNSAT_origin_cubes": 0,
+      "current_log_origin_calls": 2,
+      "meaning": "cubes_done includes UNKNOWN nodes that are split, so it is not a count of fully proved origins. Both unvisited roots and unfinished children prevent exhaustion.",
+      "observed_mean_seconds_per_call": 1200.5219276459993,
+      "origin_cubes_approx": 83,
+      "projected_origin_calls_processed_at_cap": 37.8235432714588,
+      "projected_processed_range": [
+        36,
+        39
+      ],
+      "projected_proved_closed_origins_at_same_status_mix": 0.0,
+      "projected_unvisited_origins_at_cap": 45.1764567285412
+    },
+    {
+      "arm": "KL_plant1",
+      "current": {
+        "cubes_done": 3,
+        "cubes_open": 86,
+        "machine_seconds": 3601.697727916002,
+        "running": 0,
+        "split_depth": 1,
+        "status": "OPEN",
+        "terminal_unknown": 0
+      },
+      "current_log_UNKNOWN_origin_calls": 3,
+      "current_log_UNSAT_origin_cubes": 0,
+      "current_log_origin_calls": 3,
+      "meaning": "cubes_done includes UNKNOWN nodes that are split, so it is not a count of fully proved origins. Both unvisited roots and unfinished children prevent exhaustion.",
+      "observed_mean_seconds_per_call": 1200.565909305334,
+      "origin_cubes_approx": 83,
+      "projected_origin_calls_processed_at_cap": 37.8235432714588,
+      "projected_processed_range": [
+        36,
+        39
+      ],
+      "projected_proved_closed_origins_at_same_status_mix": 0.0,
+      "projected_unvisited_origins_at_cap": 45.1764567285412
+    },
+    {
+      "arm": "K_plant0",
+      "current": {
+        "cubes_done": 3,
+        "cubes_open": 85,
+        "machine_seconds": 3600.9699522500014,
+        "running": 1,
+        "split_depth": 1,
+        "status": "OPEN",
+        "terminal_unknown": 0
+      },
+      "current_log_UNKNOWN_origin_calls": 2,
+      "current_log_UNSAT_origin_cubes": 0,
+      "current_log_origin_calls": 2,
+      "meaning": "cubes_done includes UNKNOWN nodes that are split, so it is not a count of fully proved origins. Both unvisited roots and unfinished children prevent exhaustion.",
+      "observed_mean_seconds_per_call": 1200.2302725000009,
+      "origin_cubes_approx": 83,
+      "projected_origin_calls_processed_at_cap": 37.8235432714588,
+      "projected_processed_range": [
+        36,
+        39
+      ],
+      "projected_proved_closed_origins_at_same_status_mix": 0.0,
+      "projected_unvisited_origins_at_cap": 45.1764567285412
+    },
+    {
+      "arm": "K_plant1",
+      "current": {
+        "cubes_done": 3,
+        "cubes_open": 86,
+        "machine_seconds": 3600.918579292,
+        "running": 0,
+        "split_depth": 1,
+        "status": "OPEN",
+        "terminal_unknown": 0
+      },
+      "current_log_UNKNOWN_origin_calls": 3,
+      "current_log_UNSAT_origin_cubes": 0,
+      "current_log_origin_calls": 3,
+      "meaning": "cubes_done includes UNKNOWN nodes that are split, so it is not a count of fully proved origins. Both unvisited roots and unfinished children prevent exhaustion.",
+      "observed_mean_seconds_per_call": 1200.3061930973333,
+      "origin_cubes_approx": 83,
+      "projected_origin_calls_processed_at_cap": 37.8235432714588,
+      "projected_processed_range": [
+        36,
+        39
+      ],
+      "projected_proved_closed_origins_at_same_status_mix": 0.0,
+      "projected_unvisited_origins_at_cap": 45.1764567285412
+    },
+    {
+      "arm": "L_plant0",
+      "current": {
+        "cubes_done": 3,
+        "cubes_open": 86,
+        "machine_seconds": 3601.3245626669996,
+        "running": 0,
+        "split_depth": 1,
+        "status": "OPEN",
+        "terminal_unknown": 0
+      },
+      "current_log_UNKNOWN_origin_calls": 3,
+      "current_log_UNSAT_origin_cubes": 0,
+      "current_log_origin_calls": 3,
+      "meaning": "cubes_done includes UNKNOWN nodes that are split, so it is not a count of fully proved origins. Both unvisited roots and unfinished children prevent exhaustion.",
+      "observed_mean_seconds_per_call": 1200.4415208889998,
+      "origin_cubes_approx": 83,
+      "projected_origin_calls_processed_at_cap": 37.8235432714588,
+      "projected_processed_range": [
+        36,
+        39
+      ],
+      "projected_proved_closed_origins_at_same_status_mix": 0.0,
+      "projected_unvisited_origins_at_cap": 45.1764567285412
+    },
+    {
+      "arm": "L_plant1",
+      "current": {
+        "cubes_done": 3,
+        "cubes_open": 86,
+        "machine_seconds": 3601.2324440830016,
+        "running": 0,
+        "split_depth": 1,
+        "status": "OPEN",
+        "terminal_unknown": 0
+      },
+      "current_log_UNKNOWN_origin_calls": 3,
+      "current_log_UNSAT_origin_cubes": 0,
+      "current_log_origin_calls": 3,
+      "meaning": "cubes_done includes UNKNOWN nodes that are split, so it is not a count of fully proved origins. Both unvisited roots and unfinished children prevent exhaustion.",
+      "observed_mean_seconds_per_call": 1200.4108146943338,
+      "origin_cubes_approx": 83,
+      "projected_origin_calls_processed_at_cap": 37.8235432714588,
+      "projected_processed_range": [
+        36,
+        39
+      ],
+      "projected_proved_closed_origins_at_same_status_mix": 0.0,
+      "projected_unvisited_origins_at_cap": 45.1764567285412
+    },
+    {
+      "arm": "NULL_K",
+      "current": {
+        "cubes_done": 3,
+        "cubes_open": 80,
+        "machine_seconds": 66.33301150000261,
+        "running": 0,
+        "split_depth": 0,
+        "status": "OPEN",
+        "terminal_unknown": 0
+      },
+      "current_log_UNKNOWN_origin_calls": 0,
+      "current_log_UNSAT_origin_cubes": 3,
+      "current_log_origin_calls": 3,
+      "meaning": "cubes_done includes UNKNOWN nodes that are split, so it is not a count of fully proved origins. Both unvisited roots and unfinished children prevent exhaustion.",
+      "observed_mean_seconds_per_call": 22.111003833334205,
+      "origin_cubes_approx": 83,
+      "projected_origin_calls_processed_at_cap": 37.8235432714588,
+      "projected_processed_range": [
+        36,
+        39
+      ],
+      "projected_proved_closed_origins_at_same_status_mix": 37.8235432714588,
+      "projected_unvisited_origins_at_cap": 45.1764567285412
+    },
+    {
+      "arm": "NULL_L",
+      "current": {
+        "cubes_done": 2,
+        "cubes_open": 84,
+        "machine_seconds": 2400.4716139170014,
+        "running": 1,
+        "split_depth": 1,
+        "status": "OPEN",
+        "terminal_unknown": 0
+      },
+      "current_log_UNKNOWN_origin_calls": 2,
+      "current_log_UNSAT_origin_cubes": 0,
+      "current_log_origin_calls": 2,
+      "meaning": "cubes_done includes UNKNOWN nodes that are split, so it is not a count of fully proved origins. Both unvisited roots and unfinished children prevent exhaustion.",
+      "observed_mean_seconds_per_call": 1200.2358069585007,
+      "origin_cubes_approx": 83,
+      "projected_origin_calls_processed_at_cap": 36.8235432714588,
+      "projected_processed_range": [
+        35,
+        38
+      ],
+      "projected_proved_closed_origins_at_same_status_mix": 0.0,
+      "projected_unvisited_origins_at_cap": 46.1764567285412
+    }
+  ],
+  "snapshot_utc": "2026-11-03T11:30:08.898036+00:00",
+  "split_depth": 1,
+  "status": "RUNNING_READ_ONLY_PROJECTION",
+  "workers": 2
 }
