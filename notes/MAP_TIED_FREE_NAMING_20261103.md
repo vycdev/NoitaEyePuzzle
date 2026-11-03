@@ -193,3 +193,5 @@ updated before commit/push. AGENTS.md gains no section.
 
 NEXT: Develop a ciphertext-only passage-tie rule that retains every planted truth
 on fresh synthetic keys before repeating the1x free-naming power test.
+
+Git-delivery checkpoint: **2026-11-03T15:44:49.679817+00:00**, **248.295elapsed awake minutes**, **75.379charged machine minutes**. Artifact budget passed; rebase integrated other-lane commits and folded1new published handoff(s) without replay. Final map/tests/artifact check follows. The closeout time-limit overrun remains explicitly recorded.
