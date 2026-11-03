@@ -1,0 +1,1763 @@
+{
+  "budget_rule": "Do not start a cell unless its full cap plus2 seconds fits70 machine minutes and the three-hour new-cell cutoff. Stop the remainder at first unaffordable cell. Stage6 still runs.",
+  "budget_seconds": 4200,
+  "caps": [
+    60,
+    300
+  ],
+  "cohorts": [
+    "historical",
+    "fresh_1x",
+    "fresh_half"
+  ],
+  "model": {
+    "bytes": 59603152,
+    "path": "results/lm_tied_one_978_20261103/generated/ordering.bin",
+    "sha256": "847f9be13db58b409b7a247df8c22812b5c6bf21d6c435e281b1aecde4e0d26e"
+  },
+  "no_gate_credit": true,
+  "plan": [
+    {
+      "cap": 60,
+      "cohort": "historical",
+      "kind": "plant",
+      "name": "H0",
+      "plant": 0,
+      "rung": 1
+    },
+    {
+      "cap": 60,
+      "cohort": "historical",
+      "kind": "wrong",
+      "name": "H0",
+      "plant": 0,
+      "rung": 1
+    },
+    {
+      "cap": 60,
+      "cohort": "historical",
+      "kind": "kernel",
+      "name": "H0",
+      "plant": 0,
+      "rung": 1
+    },
+    {
+      "cap": 60,
+      "cohort": "historical",
+      "kind": "plant",
+      "name": "H1",
+      "plant": 1,
+      "rung": 1
+    },
+    {
+      "cap": 60,
+      "cohort": "historical",
+      "kind": "wrong",
+      "name": "H1",
+      "plant": 1,
+      "rung": 1
+    },
+    {
+      "cap": 60,
+      "cohort": "historical",
+      "kind": "kernel",
+      "name": "H1",
+      "plant": 1,
+      "rung": 1
+    },
+    {
+      "cap": 60,
+      "cohort": "historical",
+      "kind": "plant",
+      "name": "H2",
+      "plant": 2,
+      "rung": 1
+    },
+    {
+      "cap": 60,
+      "cohort": "historical",
+      "kind": "wrong",
+      "name": "H2",
+      "plant": 2,
+      "rung": 1
+    },
+    {
+      "cap": 60,
+      "cohort": "historical",
+      "kind": "kernel",
+      "name": "H2",
+      "plant": 2,
+      "rung": 1
+    },
+    {
+      "cap": 60,
+      "cohort": "historical",
+      "kind": "plant",
+      "name": "H3",
+      "plant": 3,
+      "rung": 1
+    },
+    {
+      "cap": 60,
+      "cohort": "historical",
+      "kind": "wrong",
+      "name": "H3",
+      "plant": 3,
+      "rung": 1
+    },
+    {
+      "cap": 60,
+      "cohort": "historical",
+      "kind": "kernel",
+      "name": "H3",
+      "plant": 3,
+      "rung": 1
+    },
+    {
+      "cap": 60,
+      "cohort": "historical",
+      "kind": "plant",
+      "name": "H0",
+      "plant": 0,
+      "rung": 0.5
+    },
+    {
+      "cap": 60,
+      "cohort": "historical",
+      "kind": "wrong",
+      "name": "H0",
+      "plant": 0,
+      "rung": 0.5
+    },
+    {
+      "cap": 60,
+      "cohort": "historical",
+      "kind": "kernel",
+      "name": "H0",
+      "plant": 0,
+      "rung": 0.5
+    },
+    {
+      "cap": 60,
+      "cohort": "historical",
+      "kind": "plant",
+      "name": "H1",
+      "plant": 1,
+      "rung": 0.5
+    },
+    {
+      "cap": 60,
+      "cohort": "historical",
+      "kind": "wrong",
+      "name": "H1",
+      "plant": 1,
+      "rung": 0.5
+    },
+    {
+      "cap": 60,
+      "cohort": "historical",
+      "kind": "kernel",
+      "name": "H1",
+      "plant": 1,
+      "rung": 0.5
+    },
+    {
+      "cap": 60,
+      "cohort": "historical",
+      "kind": "plant",
+      "name": "H2",
+      "plant": 2,
+      "rung": 0.5
+    },
+    {
+      "cap": 60,
+      "cohort": "historical",
+      "kind": "wrong",
+      "name": "H2",
+      "plant": 2,
+      "rung": 0.5
+    },
+    {
+      "cap": 60,
+      "cohort": "historical",
+      "kind": "kernel",
+      "name": "H2",
+      "plant": 2,
+      "rung": 0.5
+    },
+    {
+      "cap": 60,
+      "cohort": "historical",
+      "kind": "plant",
+      "name": "H3",
+      "plant": 3,
+      "rung": 0.5
+    },
+    {
+      "cap": 60,
+      "cohort": "historical",
+      "kind": "wrong",
+      "name": "H3",
+      "plant": 3,
+      "rung": 0.5
+    },
+    {
+      "cap": 60,
+      "cohort": "historical",
+      "kind": "kernel",
+      "name": "H3",
+      "plant": 3,
+      "rung": 0.5
+    },
+    {
+      "cap": 60,
+      "cohort": "historical",
+      "kind": "plant",
+      "name": "H0",
+      "plant": 0,
+      "rung": 0
+    },
+    {
+      "cap": 60,
+      "cohort": "historical",
+      "kind": "wrong",
+      "name": "H0",
+      "plant": 0,
+      "rung": 0
+    },
+    {
+      "cap": 60,
+      "cohort": "historical",
+      "kind": "kernel",
+      "name": "H0",
+      "plant": 0,
+      "rung": 0
+    },
+    {
+      "cap": 60,
+      "cohort": "historical",
+      "kind": "plant",
+      "name": "H1",
+      "plant": 1,
+      "rung": 0
+    },
+    {
+      "cap": 60,
+      "cohort": "historical",
+      "kind": "wrong",
+      "name": "H1",
+      "plant": 1,
+      "rung": 0
+    },
+    {
+      "cap": 60,
+      "cohort": "historical",
+      "kind": "kernel",
+      "name": "H1",
+      "plant": 1,
+      "rung": 0
+    },
+    {
+      "cap": 60,
+      "cohort": "historical",
+      "kind": "plant",
+      "name": "H2",
+      "plant": 2,
+      "rung": 0
+    },
+    {
+      "cap": 60,
+      "cohort": "historical",
+      "kind": "wrong",
+      "name": "H2",
+      "plant": 2,
+      "rung": 0
+    },
+    {
+      "cap": 60,
+      "cohort": "historical",
+      "kind": "kernel",
+      "name": "H2",
+      "plant": 2,
+      "rung": 0
+    },
+    {
+      "cap": 60,
+      "cohort": "historical",
+      "kind": "plant",
+      "name": "H3",
+      "plant": 3,
+      "rung": 0
+    },
+    {
+      "cap": 60,
+      "cohort": "historical",
+      "kind": "wrong",
+      "name": "H3",
+      "plant": 3,
+      "rung": 0
+    },
+    {
+      "cap": 60,
+      "cohort": "historical",
+      "kind": "kernel",
+      "name": "H3",
+      "plant": 3,
+      "rung": 0
+    },
+    {
+      "cap": 300,
+      "cohort": "historical",
+      "kind": "plant",
+      "name": "H0",
+      "plant": 0,
+      "rung": 1
+    },
+    {
+      "cap": 300,
+      "cohort": "historical",
+      "kind": "wrong",
+      "name": "H0",
+      "plant": 0,
+      "rung": 1
+    },
+    {
+      "cap": 300,
+      "cohort": "historical",
+      "kind": "kernel",
+      "name": "H0",
+      "plant": 0,
+      "rung": 1
+    },
+    {
+      "cap": 300,
+      "cohort": "historical",
+      "kind": "plant",
+      "name": "H1",
+      "plant": 1,
+      "rung": 1
+    },
+    {
+      "cap": 300,
+      "cohort": "historical",
+      "kind": "wrong",
+      "name": "H1",
+      "plant": 1,
+      "rung": 1
+    },
+    {
+      "cap": 300,
+      "cohort": "historical",
+      "kind": "kernel",
+      "name": "H1",
+      "plant": 1,
+      "rung": 1
+    },
+    {
+      "cap": 300,
+      "cohort": "historical",
+      "kind": "plant",
+      "name": "H2",
+      "plant": 2,
+      "rung": 1
+    },
+    {
+      "cap": 300,
+      "cohort": "historical",
+      "kind": "wrong",
+      "name": "H2",
+      "plant": 2,
+      "rung": 1
+    },
+    {
+      "cap": 300,
+      "cohort": "historical",
+      "kind": "kernel",
+      "name": "H2",
+      "plant": 2,
+      "rung": 1
+    },
+    {
+      "cap": 300,
+      "cohort": "historical",
+      "kind": "plant",
+      "name": "H3",
+      "plant": 3,
+      "rung": 1
+    },
+    {
+      "cap": 300,
+      "cohort": "historical",
+      "kind": "wrong",
+      "name": "H3",
+      "plant": 3,
+      "rung": 1
+    },
+    {
+      "cap": 300,
+      "cohort": "historical",
+      "kind": "kernel",
+      "name": "H3",
+      "plant": 3,
+      "rung": 1
+    },
+    {
+      "cap": 60,
+      "cohort": "fresh_1x",
+      "kind": "plant",
+      "name": "B2_0",
+      "plant": 0,
+      "rung": 1
+    },
+    {
+      "cap": 60,
+      "cohort": "fresh_1x",
+      "kind": "wrong",
+      "name": "B2_0",
+      "plant": 0,
+      "rung": 1
+    },
+    {
+      "cap": 60,
+      "cohort": "fresh_1x",
+      "kind": "kernel",
+      "name": "B2_0",
+      "plant": 0,
+      "rung": 1
+    },
+    {
+      "cap": 60,
+      "cohort": "fresh_1x",
+      "kind": "plant",
+      "name": "B2_1",
+      "plant": 1,
+      "rung": 1
+    },
+    {
+      "cap": 60,
+      "cohort": "fresh_1x",
+      "kind": "wrong",
+      "name": "B2_1",
+      "plant": 1,
+      "rung": 1
+    },
+    {
+      "cap": 60,
+      "cohort": "fresh_1x",
+      "kind": "kernel",
+      "name": "B2_1",
+      "plant": 1,
+      "rung": 1
+    },
+    {
+      "cap": 60,
+      "cohort": "fresh_1x",
+      "kind": "plant",
+      "name": "B2_2",
+      "plant": 2,
+      "rung": 1
+    },
+    {
+      "cap": 60,
+      "cohort": "fresh_1x",
+      "kind": "wrong",
+      "name": "B2_2",
+      "plant": 2,
+      "rung": 1
+    },
+    {
+      "cap": 60,
+      "cohort": "fresh_1x",
+      "kind": "kernel",
+      "name": "B2_2",
+      "plant": 2,
+      "rung": 1
+    },
+    {
+      "cap": 60,
+      "cohort": "fresh_1x",
+      "kind": "plant",
+      "name": "B2_3",
+      "plant": 3,
+      "rung": 1
+    },
+    {
+      "cap": 60,
+      "cohort": "fresh_1x",
+      "kind": "wrong",
+      "name": "B2_3",
+      "plant": 3,
+      "rung": 1
+    },
+    {
+      "cap": 60,
+      "cohort": "fresh_1x",
+      "kind": "kernel",
+      "name": "B2_3",
+      "plant": 3,
+      "rung": 1
+    },
+    {
+      "cap": 60,
+      "cohort": "fresh_half",
+      "kind": "plant",
+      "name": "B3_0",
+      "plant": 0,
+      "rung": 1
+    },
+    {
+      "cap": 60,
+      "cohort": "fresh_half",
+      "kind": "wrong",
+      "name": "B3_0",
+      "plant": 0,
+      "rung": 1
+    },
+    {
+      "cap": 60,
+      "cohort": "fresh_half",
+      "kind": "kernel",
+      "name": "B3_0",
+      "plant": 0,
+      "rung": 1
+    },
+    {
+      "cap": 60,
+      "cohort": "fresh_half",
+      "kind": "plant",
+      "name": "B3_1",
+      "plant": 1,
+      "rung": 1
+    },
+    {
+      "cap": 60,
+      "cohort": "fresh_half",
+      "kind": "wrong",
+      "name": "B3_1",
+      "plant": 1,
+      "rung": 1
+    },
+    {
+      "cap": 60,
+      "cohort": "fresh_half",
+      "kind": "kernel",
+      "name": "B3_1",
+      "plant": 1,
+      "rung": 1
+    },
+    {
+      "cap": 60,
+      "cohort": "fresh_half",
+      "kind": "plant",
+      "name": "B3_2",
+      "plant": 2,
+      "rung": 1
+    },
+    {
+      "cap": 60,
+      "cohort": "fresh_half",
+      "kind": "wrong",
+      "name": "B3_2",
+      "plant": 2,
+      "rung": 1
+    },
+    {
+      "cap": 60,
+      "cohort": "fresh_half",
+      "kind": "kernel",
+      "name": "B3_2",
+      "plant": 2,
+      "rung": 1
+    },
+    {
+      "cap": 60,
+      "cohort": "fresh_half",
+      "kind": "plant",
+      "name": "B3_3",
+      "plant": 3,
+      "rung": 1
+    },
+    {
+      "cap": 60,
+      "cohort": "fresh_half",
+      "kind": "wrong",
+      "name": "B3_3",
+      "plant": 3,
+      "rung": 1
+    },
+    {
+      "cap": 60,
+      "cohort": "fresh_half",
+      "kind": "kernel",
+      "name": "B3_3",
+      "plant": 3,
+      "rung": 1
+    },
+    {
+      "cap": 60,
+      "cohort": "fresh_1x",
+      "kind": "plant",
+      "name": "B2_0",
+      "plant": 0,
+      "rung": 0.5
+    },
+    {
+      "cap": 60,
+      "cohort": "fresh_1x",
+      "kind": "wrong",
+      "name": "B2_0",
+      "plant": 0,
+      "rung": 0.5
+    },
+    {
+      "cap": 60,
+      "cohort": "fresh_1x",
+      "kind": "kernel",
+      "name": "B2_0",
+      "plant": 0,
+      "rung": 0.5
+    },
+    {
+      "cap": 60,
+      "cohort": "fresh_1x",
+      "kind": "plant",
+      "name": "B2_1",
+      "plant": 1,
+      "rung": 0.5
+    },
+    {
+      "cap": 60,
+      "cohort": "fresh_1x",
+      "kind": "wrong",
+      "name": "B2_1",
+      "plant": 1,
+      "rung": 0.5
+    },
+    {
+      "cap": 60,
+      "cohort": "fresh_1x",
+      "kind": "kernel",
+      "name": "B2_1",
+      "plant": 1,
+      "rung": 0.5
+    },
+    {
+      "cap": 60,
+      "cohort": "fresh_1x",
+      "kind": "plant",
+      "name": "B2_2",
+      "plant": 2,
+      "rung": 0.5
+    },
+    {
+      "cap": 60,
+      "cohort": "fresh_1x",
+      "kind": "wrong",
+      "name": "B2_2",
+      "plant": 2,
+      "rung": 0.5
+    },
+    {
+      "cap": 60,
+      "cohort": "fresh_1x",
+      "kind": "kernel",
+      "name": "B2_2",
+      "plant": 2,
+      "rung": 0.5
+    },
+    {
+      "cap": 60,
+      "cohort": "fresh_1x",
+      "kind": "plant",
+      "name": "B2_3",
+      "plant": 3,
+      "rung": 0.5
+    },
+    {
+      "cap": 60,
+      "cohort": "fresh_1x",
+      "kind": "wrong",
+      "name": "B2_3",
+      "plant": 3,
+      "rung": 0.5
+    },
+    {
+      "cap": 60,
+      "cohort": "fresh_1x",
+      "kind": "kernel",
+      "name": "B2_3",
+      "plant": 3,
+      "rung": 0.5
+    },
+    {
+      "cap": 60,
+      "cohort": "fresh_half",
+      "kind": "plant",
+      "name": "B3_0",
+      "plant": 0,
+      "rung": 0.5
+    },
+    {
+      "cap": 60,
+      "cohort": "fresh_half",
+      "kind": "wrong",
+      "name": "B3_0",
+      "plant": 0,
+      "rung": 0.5
+    },
+    {
+      "cap": 60,
+      "cohort": "fresh_half",
+      "kind": "kernel",
+      "name": "B3_0",
+      "plant": 0,
+      "rung": 0.5
+    },
+    {
+      "cap": 60,
+      "cohort": "fresh_half",
+      "kind": "plant",
+      "name": "B3_1",
+      "plant": 1,
+      "rung": 0.5
+    },
+    {
+      "cap": 60,
+      "cohort": "fresh_half",
+      "kind": "wrong",
+      "name": "B3_1",
+      "plant": 1,
+      "rung": 0.5
+    },
+    {
+      "cap": 60,
+      "cohort": "fresh_half",
+      "kind": "kernel",
+      "name": "B3_1",
+      "plant": 1,
+      "rung": 0.5
+    },
+    {
+      "cap": 60,
+      "cohort": "fresh_half",
+      "kind": "plant",
+      "name": "B3_2",
+      "plant": 2,
+      "rung": 0.5
+    },
+    {
+      "cap": 60,
+      "cohort": "fresh_half",
+      "kind": "wrong",
+      "name": "B3_2",
+      "plant": 2,
+      "rung": 0.5
+    },
+    {
+      "cap": 60,
+      "cohort": "fresh_half",
+      "kind": "kernel",
+      "name": "B3_2",
+      "plant": 2,
+      "rung": 0.5
+    },
+    {
+      "cap": 60,
+      "cohort": "fresh_half",
+      "kind": "plant",
+      "name": "B3_3",
+      "plant": 3,
+      "rung": 0.5
+    },
+    {
+      "cap": 60,
+      "cohort": "fresh_half",
+      "kind": "wrong",
+      "name": "B3_3",
+      "plant": 3,
+      "rung": 0.5
+    },
+    {
+      "cap": 60,
+      "cohort": "fresh_half",
+      "kind": "kernel",
+      "name": "B3_3",
+      "plant": 3,
+      "rung": 0.5
+    },
+    {
+      "cap": 60,
+      "cohort": "fresh_1x",
+      "kind": "plant",
+      "name": "B2_0",
+      "plant": 0,
+      "rung": 0
+    },
+    {
+      "cap": 60,
+      "cohort": "fresh_1x",
+      "kind": "wrong",
+      "name": "B2_0",
+      "plant": 0,
+      "rung": 0
+    },
+    {
+      "cap": 60,
+      "cohort": "fresh_1x",
+      "kind": "kernel",
+      "name": "B2_0",
+      "plant": 0,
+      "rung": 0
+    },
+    {
+      "cap": 60,
+      "cohort": "fresh_1x",
+      "kind": "plant",
+      "name": "B2_1",
+      "plant": 1,
+      "rung": 0
+    },
+    {
+      "cap": 60,
+      "cohort": "fresh_1x",
+      "kind": "wrong",
+      "name": "B2_1",
+      "plant": 1,
+      "rung": 0
+    },
+    {
+      "cap": 60,
+      "cohort": "fresh_1x",
+      "kind": "kernel",
+      "name": "B2_1",
+      "plant": 1,
+      "rung": 0
+    },
+    {
+      "cap": 60,
+      "cohort": "fresh_1x",
+      "kind": "plant",
+      "name": "B2_2",
+      "plant": 2,
+      "rung": 0
+    },
+    {
+      "cap": 60,
+      "cohort": "fresh_1x",
+      "kind": "wrong",
+      "name": "B2_2",
+      "plant": 2,
+      "rung": 0
+    },
+    {
+      "cap": 60,
+      "cohort": "fresh_1x",
+      "kind": "kernel",
+      "name": "B2_2",
+      "plant": 2,
+      "rung": 0
+    },
+    {
+      "cap": 60,
+      "cohort": "fresh_1x",
+      "kind": "plant",
+      "name": "B2_3",
+      "plant": 3,
+      "rung": 0
+    },
+    {
+      "cap": 60,
+      "cohort": "fresh_1x",
+      "kind": "wrong",
+      "name": "B2_3",
+      "plant": 3,
+      "rung": 0
+    },
+    {
+      "cap": 60,
+      "cohort": "fresh_1x",
+      "kind": "kernel",
+      "name": "B2_3",
+      "plant": 3,
+      "rung": 0
+    },
+    {
+      "cap": 60,
+      "cohort": "fresh_half",
+      "kind": "plant",
+      "name": "B3_0",
+      "plant": 0,
+      "rung": 0
+    },
+    {
+      "cap": 60,
+      "cohort": "fresh_half",
+      "kind": "wrong",
+      "name": "B3_0",
+      "plant": 0,
+      "rung": 0
+    },
+    {
+      "cap": 60,
+      "cohort": "fresh_half",
+      "kind": "kernel",
+      "name": "B3_0",
+      "plant": 0,
+      "rung": 0
+    },
+    {
+      "cap": 60,
+      "cohort": "fresh_half",
+      "kind": "plant",
+      "name": "B3_1",
+      "plant": 1,
+      "rung": 0
+    },
+    {
+      "cap": 60,
+      "cohort": "fresh_half",
+      "kind": "wrong",
+      "name": "B3_1",
+      "plant": 1,
+      "rung": 0
+    },
+    {
+      "cap": 60,
+      "cohort": "fresh_half",
+      "kind": "kernel",
+      "name": "B3_1",
+      "plant": 1,
+      "rung": 0
+    },
+    {
+      "cap": 60,
+      "cohort": "fresh_half",
+      "kind": "plant",
+      "name": "B3_2",
+      "plant": 2,
+      "rung": 0
+    },
+    {
+      "cap": 60,
+      "cohort": "fresh_half",
+      "kind": "wrong",
+      "name": "B3_2",
+      "plant": 2,
+      "rung": 0
+    },
+    {
+      "cap": 60,
+      "cohort": "fresh_half",
+      "kind": "kernel",
+      "name": "B3_2",
+      "plant": 2,
+      "rung": 0
+    },
+    {
+      "cap": 60,
+      "cohort": "fresh_half",
+      "kind": "plant",
+      "name": "B3_3",
+      "plant": 3,
+      "rung": 0
+    },
+    {
+      "cap": 60,
+      "cohort": "fresh_half",
+      "kind": "wrong",
+      "name": "B3_3",
+      "plant": 3,
+      "rung": 0
+    },
+    {
+      "cap": 60,
+      "cohort": "fresh_half",
+      "kind": "kernel",
+      "name": "B3_3",
+      "plant": 3,
+      "rung": 0
+    },
+    {
+      "cap": 300,
+      "cohort": "historical",
+      "kind": "plant",
+      "name": "H0",
+      "plant": 0,
+      "rung": 0.5
+    },
+    {
+      "cap": 300,
+      "cohort": "historical",
+      "kind": "wrong",
+      "name": "H0",
+      "plant": 0,
+      "rung": 0.5
+    },
+    {
+      "cap": 300,
+      "cohort": "historical",
+      "kind": "kernel",
+      "name": "H0",
+      "plant": 0,
+      "rung": 0.5
+    },
+    {
+      "cap": 300,
+      "cohort": "historical",
+      "kind": "plant",
+      "name": "H1",
+      "plant": 1,
+      "rung": 0.5
+    },
+    {
+      "cap": 300,
+      "cohort": "historical",
+      "kind": "wrong",
+      "name": "H1",
+      "plant": 1,
+      "rung": 0.5
+    },
+    {
+      "cap": 300,
+      "cohort": "historical",
+      "kind": "kernel",
+      "name": "H1",
+      "plant": 1,
+      "rung": 0.5
+    },
+    {
+      "cap": 300,
+      "cohort": "historical",
+      "kind": "plant",
+      "name": "H2",
+      "plant": 2,
+      "rung": 0.5
+    },
+    {
+      "cap": 300,
+      "cohort": "historical",
+      "kind": "wrong",
+      "name": "H2",
+      "plant": 2,
+      "rung": 0.5
+    },
+    {
+      "cap": 300,
+      "cohort": "historical",
+      "kind": "kernel",
+      "name": "H2",
+      "plant": 2,
+      "rung": 0.5
+    },
+    {
+      "cap": 300,
+      "cohort": "historical",
+      "kind": "plant",
+      "name": "H3",
+      "plant": 3,
+      "rung": 0.5
+    },
+    {
+      "cap": 300,
+      "cohort": "historical",
+      "kind": "wrong",
+      "name": "H3",
+      "plant": 3,
+      "rung": 0.5
+    },
+    {
+      "cap": 300,
+      "cohort": "historical",
+      "kind": "kernel",
+      "name": "H3",
+      "plant": 3,
+      "rung": 0.5
+    },
+    {
+      "cap": 300,
+      "cohort": "historical",
+      "kind": "plant",
+      "name": "H0",
+      "plant": 0,
+      "rung": 0
+    },
+    {
+      "cap": 300,
+      "cohort": "historical",
+      "kind": "wrong",
+      "name": "H0",
+      "plant": 0,
+      "rung": 0
+    },
+    {
+      "cap": 300,
+      "cohort": "historical",
+      "kind": "kernel",
+      "name": "H0",
+      "plant": 0,
+      "rung": 0
+    },
+    {
+      "cap": 300,
+      "cohort": "historical",
+      "kind": "plant",
+      "name": "H1",
+      "plant": 1,
+      "rung": 0
+    },
+    {
+      "cap": 300,
+      "cohort": "historical",
+      "kind": "wrong",
+      "name": "H1",
+      "plant": 1,
+      "rung": 0
+    },
+    {
+      "cap": 300,
+      "cohort": "historical",
+      "kind": "kernel",
+      "name": "H1",
+      "plant": 1,
+      "rung": 0
+    },
+    {
+      "cap": 300,
+      "cohort": "historical",
+      "kind": "plant",
+      "name": "H2",
+      "plant": 2,
+      "rung": 0
+    },
+    {
+      "cap": 300,
+      "cohort": "historical",
+      "kind": "wrong",
+      "name": "H2",
+      "plant": 2,
+      "rung": 0
+    },
+    {
+      "cap": 300,
+      "cohort": "historical",
+      "kind": "kernel",
+      "name": "H2",
+      "plant": 2,
+      "rung": 0
+    },
+    {
+      "cap": 300,
+      "cohort": "historical",
+      "kind": "plant",
+      "name": "H3",
+      "plant": 3,
+      "rung": 0
+    },
+    {
+      "cap": 300,
+      "cohort": "historical",
+      "kind": "wrong",
+      "name": "H3",
+      "plant": 3,
+      "rung": 0
+    },
+    {
+      "cap": 300,
+      "cohort": "historical",
+      "kind": "kernel",
+      "name": "H3",
+      "plant": 3,
+      "rung": 0
+    },
+    {
+      "cap": 300,
+      "cohort": "fresh_1x",
+      "kind": "plant",
+      "name": "B2_0",
+      "plant": 0,
+      "rung": 1
+    },
+    {
+      "cap": 300,
+      "cohort": "fresh_1x",
+      "kind": "wrong",
+      "name": "B2_0",
+      "plant": 0,
+      "rung": 1
+    },
+    {
+      "cap": 300,
+      "cohort": "fresh_1x",
+      "kind": "kernel",
+      "name": "B2_0",
+      "plant": 0,
+      "rung": 1
+    },
+    {
+      "cap": 300,
+      "cohort": "fresh_1x",
+      "kind": "plant",
+      "name": "B2_1",
+      "plant": 1,
+      "rung": 1
+    },
+    {
+      "cap": 300,
+      "cohort": "fresh_1x",
+      "kind": "wrong",
+      "name": "B2_1",
+      "plant": 1,
+      "rung": 1
+    },
+    {
+      "cap": 300,
+      "cohort": "fresh_1x",
+      "kind": "kernel",
+      "name": "B2_1",
+      "plant": 1,
+      "rung": 1
+    },
+    {
+      "cap": 300,
+      "cohort": "fresh_1x",
+      "kind": "plant",
+      "name": "B2_2",
+      "plant": 2,
+      "rung": 1
+    },
+    {
+      "cap": 300,
+      "cohort": "fresh_1x",
+      "kind": "wrong",
+      "name": "B2_2",
+      "plant": 2,
+      "rung": 1
+    },
+    {
+      "cap": 300,
+      "cohort": "fresh_1x",
+      "kind": "kernel",
+      "name": "B2_2",
+      "plant": 2,
+      "rung": 1
+    },
+    {
+      "cap": 300,
+      "cohort": "fresh_1x",
+      "kind": "plant",
+      "name": "B2_3",
+      "plant": 3,
+      "rung": 1
+    },
+    {
+      "cap": 300,
+      "cohort": "fresh_1x",
+      "kind": "wrong",
+      "name": "B2_3",
+      "plant": 3,
+      "rung": 1
+    },
+    {
+      "cap": 300,
+      "cohort": "fresh_1x",
+      "kind": "kernel",
+      "name": "B2_3",
+      "plant": 3,
+      "rung": 1
+    },
+    {
+      "cap": 300,
+      "cohort": "fresh_half",
+      "kind": "plant",
+      "name": "B3_0",
+      "plant": 0,
+      "rung": 1
+    },
+    {
+      "cap": 300,
+      "cohort": "fresh_half",
+      "kind": "wrong",
+      "name": "B3_0",
+      "plant": 0,
+      "rung": 1
+    },
+    {
+      "cap": 300,
+      "cohort": "fresh_half",
+      "kind": "kernel",
+      "name": "B3_0",
+      "plant": 0,
+      "rung": 1
+    },
+    {
+      "cap": 300,
+      "cohort": "fresh_half",
+      "kind": "plant",
+      "name": "B3_1",
+      "plant": 1,
+      "rung": 1
+    },
+    {
+      "cap": 300,
+      "cohort": "fresh_half",
+      "kind": "wrong",
+      "name": "B3_1",
+      "plant": 1,
+      "rung": 1
+    },
+    {
+      "cap": 300,
+      "cohort": "fresh_half",
+      "kind": "kernel",
+      "name": "B3_1",
+      "plant": 1,
+      "rung": 1
+    },
+    {
+      "cap": 300,
+      "cohort": "fresh_half",
+      "kind": "plant",
+      "name": "B3_2",
+      "plant": 2,
+      "rung": 1
+    },
+    {
+      "cap": 300,
+      "cohort": "fresh_half",
+      "kind": "wrong",
+      "name": "B3_2",
+      "plant": 2,
+      "rung": 1
+    },
+    {
+      "cap": 300,
+      "cohort": "fresh_half",
+      "kind": "kernel",
+      "name": "B3_2",
+      "plant": 2,
+      "rung": 1
+    },
+    {
+      "cap": 300,
+      "cohort": "fresh_half",
+      "kind": "plant",
+      "name": "B3_3",
+      "plant": 3,
+      "rung": 1
+    },
+    {
+      "cap": 300,
+      "cohort": "fresh_half",
+      "kind": "wrong",
+      "name": "B3_3",
+      "plant": 3,
+      "rung": 1
+    },
+    {
+      "cap": 300,
+      "cohort": "fresh_half",
+      "kind": "kernel",
+      "name": "B3_3",
+      "plant": 3,
+      "rung": 1
+    },
+    {
+      "cap": 300,
+      "cohort": "fresh_1x",
+      "kind": "plant",
+      "name": "B2_0",
+      "plant": 0,
+      "rung": 0.5
+    },
+    {
+      "cap": 300,
+      "cohort": "fresh_1x",
+      "kind": "wrong",
+      "name": "B2_0",
+      "plant": 0,
+      "rung": 0.5
+    },
+    {
+      "cap": 300,
+      "cohort": "fresh_1x",
+      "kind": "kernel",
+      "name": "B2_0",
+      "plant": 0,
+      "rung": 0.5
+    },
+    {
+      "cap": 300,
+      "cohort": "fresh_1x",
+      "kind": "plant",
+      "name": "B2_1",
+      "plant": 1,
+      "rung": 0.5
+    },
+    {
+      "cap": 300,
+      "cohort": "fresh_1x",
+      "kind": "wrong",
+      "name": "B2_1",
+      "plant": 1,
+      "rung": 0.5
+    },
+    {
+      "cap": 300,
+      "cohort": "fresh_1x",
+      "kind": "kernel",
+      "name": "B2_1",
+      "plant": 1,
+      "rung": 0.5
+    },
+    {
+      "cap": 300,
+      "cohort": "fresh_1x",
+      "kind": "plant",
+      "name": "B2_2",
+      "plant": 2,
+      "rung": 0.5
+    },
+    {
+      "cap": 300,
+      "cohort": "fresh_1x",
+      "kind": "wrong",
+      "name": "B2_2",
+      "plant": 2,
+      "rung": 0.5
+    },
+    {
+      "cap": 300,
+      "cohort": "fresh_1x",
+      "kind": "kernel",
+      "name": "B2_2",
+      "plant": 2,
+      "rung": 0.5
+    },
+    {
+      "cap": 300,
+      "cohort": "fresh_1x",
+      "kind": "plant",
+      "name": "B2_3",
+      "plant": 3,
+      "rung": 0.5
+    },
+    {
+      "cap": 300,
+      "cohort": "fresh_1x",
+      "kind": "wrong",
+      "name": "B2_3",
+      "plant": 3,
+      "rung": 0.5
+    },
+    {
+      "cap": 300,
+      "cohort": "fresh_1x",
+      "kind": "kernel",
+      "name": "B2_3",
+      "plant": 3,
+      "rung": 0.5
+    },
+    {
+      "cap": 300,
+      "cohort": "fresh_half",
+      "kind": "plant",
+      "name": "B3_0",
+      "plant": 0,
+      "rung": 0.5
+    },
+    {
+      "cap": 300,
+      "cohort": "fresh_half",
+      "kind": "wrong",
+      "name": "B3_0",
+      "plant": 0,
+      "rung": 0.5
+    },
+    {
+      "cap": 300,
+      "cohort": "fresh_half",
+      "kind": "kernel",
+      "name": "B3_0",
+      "plant": 0,
+      "rung": 0.5
+    },
+    {
+      "cap": 300,
+      "cohort": "fresh_half",
+      "kind": "plant",
+      "name": "B3_1",
+      "plant": 1,
+      "rung": 0.5
+    },
+    {
+      "cap": 300,
+      "cohort": "fresh_half",
+      "kind": "wrong",
+      "name": "B3_1",
+      "plant": 1,
+      "rung": 0.5
+    },
+    {
+      "cap": 300,
+      "cohort": "fresh_half",
+      "kind": "kernel",
+      "name": "B3_1",
+      "plant": 1,
+      "rung": 0.5
+    },
+    {
+      "cap": 300,
+      "cohort": "fresh_half",
+      "kind": "plant",
+      "name": "B3_2",
+      "plant": 2,
+      "rung": 0.5
+    },
+    {
+      "cap": 300,
+      "cohort": "fresh_half",
+      "kind": "wrong",
+      "name": "B3_2",
+      "plant": 2,
+      "rung": 0.5
+    },
+    {
+      "cap": 300,
+      "cohort": "fresh_half",
+      "kind": "kernel",
+      "name": "B3_2",
+      "plant": 2,
+      "rung": 0.5
+    },
+    {
+      "cap": 300,
+      "cohort": "fresh_half",
+      "kind": "plant",
+      "name": "B3_3",
+      "plant": 3,
+      "rung": 0.5
+    },
+    {
+      "cap": 300,
+      "cohort": "fresh_half",
+      "kind": "wrong",
+      "name": "B3_3",
+      "plant": 3,
+      "rung": 0.5
+    },
+    {
+      "cap": 300,
+      "cohort": "fresh_half",
+      "kind": "kernel",
+      "name": "B3_3",
+      "plant": 3,
+      "rung": 0.5
+    },
+    {
+      "cap": 300,
+      "cohort": "fresh_1x",
+      "kind": "plant",
+      "name": "B2_0",
+      "plant": 0,
+      "rung": 0
+    },
+    {
+      "cap": 300,
+      "cohort": "fresh_1x",
+      "kind": "wrong",
+      "name": "B2_0",
+      "plant": 0,
+      "rung": 0
+    },
+    {
+      "cap": 300,
+      "cohort": "fresh_1x",
+      "kind": "kernel",
+      "name": "B2_0",
+      "plant": 0,
+      "rung": 0
+    },
+    {
+      "cap": 300,
+      "cohort": "fresh_1x",
+      "kind": "plant",
+      "name": "B2_1",
+      "plant": 1,
+      "rung": 0
+    },
+    {
+      "cap": 300,
+      "cohort": "fresh_1x",
+      "kind": "wrong",
+      "name": "B2_1",
+      "plant": 1,
+      "rung": 0
+    },
+    {
+      "cap": 300,
+      "cohort": "fresh_1x",
+      "kind": "kernel",
+      "name": "B2_1",
+      "plant": 1,
+      "rung": 0
+    },
+    {
+      "cap": 300,
+      "cohort": "fresh_1x",
+      "kind": "plant",
+      "name": "B2_2",
+      "plant": 2,
+      "rung": 0
+    },
+    {
+      "cap": 300,
+      "cohort": "fresh_1x",
+      "kind": "wrong",
+      "name": "B2_2",
+      "plant": 2,
+      "rung": 0
+    },
+    {
+      "cap": 300,
+      "cohort": "fresh_1x",
+      "kind": "kernel",
+      "name": "B2_2",
+      "plant": 2,
+      "rung": 0
+    },
+    {
+      "cap": 300,
+      "cohort": "fresh_1x",
+      "kind": "plant",
+      "name": "B2_3",
+      "plant": 3,
+      "rung": 0
+    },
+    {
+      "cap": 300,
+      "cohort": "fresh_1x",
+      "kind": "wrong",
+      "name": "B2_3",
+      "plant": 3,
+      "rung": 0
+    },
+    {
+      "cap": 300,
+      "cohort": "fresh_1x",
+      "kind": "kernel",
+      "name": "B2_3",
+      "plant": 3,
+      "rung": 0
+    },
+    {
+      "cap": 300,
+      "cohort": "fresh_half",
+      "kind": "plant",
+      "name": "B3_0",
+      "plant": 0,
+      "rung": 0
+    },
+    {
+      "cap": 300,
+      "cohort": "fresh_half",
+      "kind": "wrong",
+      "name": "B3_0",
+      "plant": 0,
+      "rung": 0
+    },
+    {
+      "cap": 300,
+      "cohort": "fresh_half",
+      "kind": "kernel",
+      "name": "B3_0",
+      "plant": 0,
+      "rung": 0
+    },
+    {
+      "cap": 300,
+      "cohort": "fresh_half",
+      "kind": "plant",
+      "name": "B3_1",
+      "plant": 1,
+      "rung": 0
+    },
+    {
+      "cap": 300,
+      "cohort": "fresh_half",
+      "kind": "wrong",
+      "name": "B3_1",
+      "plant": 1,
+      "rung": 0
+    },
+    {
+      "cap": 300,
+      "cohort": "fresh_half",
+      "kind": "kernel",
+      "name": "B3_1",
+      "plant": 1,
+      "rung": 0
+    },
+    {
+      "cap": 300,
+      "cohort": "fresh_half",
+      "kind": "plant",
+      "name": "B3_2",
+      "plant": 2,
+      "rung": 0
+    },
+    {
+      "cap": 300,
+      "cohort": "fresh_half",
+      "kind": "wrong",
+      "name": "B3_2",
+      "plant": 2,
+      "rung": 0
+    },
+    {
+      "cap": 300,
+      "cohort": "fresh_half",
+      "kind": "kernel",
+      "name": "B3_2",
+      "plant": 2,
+      "rung": 0
+    },
+    {
+      "cap": 300,
+      "cohort": "fresh_half",
+      "kind": "plant",
+      "name": "B3_3",
+      "plant": 3,
+      "rung": 0
+    },
+    {
+      "cap": 300,
+      "cohort": "fresh_half",
+      "kind": "wrong",
+      "name": "B3_3",
+      "plant": 3,
+      "rung": 0
+    },
+    {
+      "cap": 300,
+      "cohort": "fresh_half",
+      "kind": "kernel",
+      "name": "B3_3",
+      "plant": 3,
+      "rung": 0
+    }
+  ],
+  "rungs": [
+    1,
+    0.5,
+    0
+  ],
+  "seed_recipe": "978320000+1000*cap_index+100*rung_index+plant_index (same for paired wrong/kernel)",
+  "solver": {
+    "bytes": 118008,
+    "path": "results/lm_tied_one_978_20261103/generated/solver",
+    "sha256": "ca51aee0d3a1326e0e59b7487e87b3a0aa62c5da83a7ada218e0a7cfeb398d0a"
+  },
+  "utc": "2026-11-03T16:37:10.422233+00:00",
+  "worst_case_full_grid_seconds": 38880,
+  "zero_crib_wrong": "With no crib the wrong-crib constraint packet is identical to the plant; native inputs and seeds match, so reuse the sealed deterministic output, explicitly nonindependent."
+}

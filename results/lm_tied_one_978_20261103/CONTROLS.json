@@ -1,0 +1,272 @@
+{
+  "completeness": "Every ordered candidate is multiset checked; increasing discrepancy bounds eventually admit every finite branch. No language threshold changes domains or leaf replay. Failed witness restores input crib. Reduced controls compare full key/text sets.",
+  "faults": [
+    {
+      "caught": true,
+      "exit_code": 8,
+      "kind": "dropped_order_candidate"
+    },
+    {
+      "caught": true,
+      "kind": "training_on_plant_book"
+    },
+    {
+      "caught": true,
+      "kind": "broken_passage",
+      "solver_status": "UNSAT"
+    }
+  ],
+  "historical": [
+    {
+      "answer": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/struct_actions_970_20261103/generated/answers/O_TIED_ONE_1x_0.json",
+      "grade": {
+        "correct": 1027,
+        "equivalence": true,
+        "nodes": 507,
+        "recovered": true,
+        "seconds": 4.24896,
+        "status": "SOLVED",
+        "total": 1027,
+        "valid": true
+      },
+      "mode": "V3",
+      "plant": 0,
+      "tag": "F2_C_V3_0"
+    },
+    {
+      "answer": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/struct_actions_970_20261103/generated/answers/O_TIED_ONE_1x_0.json",
+      "grade": {
+        "correct": 1027,
+        "equivalence": true,
+        "nodes": 409,
+        "recovered": true,
+        "seconds": 4.69123,
+        "status": "SOLVED",
+        "total": 1027,
+        "valid": true
+      },
+      "mode": "LM",
+      "plant": 0,
+      "tag": "F2_C_LM_0"
+    },
+    {
+      "answer": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/struct_actions_970_20261103/generated/answers/O_TIED_ONE_1x_1.json",
+      "grade": {
+        "correct": 1027,
+        "equivalence": true,
+        "nodes": 24,
+        "recovered": true,
+        "seconds": 0.55186,
+        "status": "SOLVED",
+        "total": 1027,
+        "valid": true
+      },
+      "mode": "V3",
+      "plant": 1,
+      "tag": "F2_C_V3_1"
+    },
+    {
+      "answer": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/struct_actions_970_20261103/generated/answers/O_TIED_ONE_1x_1.json",
+      "grade": {
+        "correct": 1027,
+        "equivalence": true,
+        "nodes": 169,
+        "recovered": true,
+        "seconds": 3.2117,
+        "status": "SOLVED",
+        "total": 1027,
+        "valid": true
+      },
+      "mode": "LM",
+      "plant": 1,
+      "tag": "F2_C_LM_1"
+    },
+    {
+      "answer": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/struct_actions_970_20261103/generated/answers/O_TIED_ONE_2x_0.json",
+      "grade": {
+        "correct": 1027,
+        "equivalence": true,
+        "nodes": 288,
+        "recovered": true,
+        "seconds": 3.02483,
+        "status": "SOLVED",
+        "total": 1027,
+        "valid": true
+      },
+      "mode": "V3",
+      "plant": 2,
+      "tag": "F2_C_V3_2"
+    },
+    {
+      "answer": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/struct_actions_970_20261103/generated/answers/O_TIED_ONE_2x_0.json",
+      "grade": {
+        "correct": 1027,
+        "equivalence": true,
+        "nodes": 294,
+        "recovered": true,
+        "seconds": 2.88104,
+        "status": "SOLVED",
+        "total": 1027,
+        "valid": true
+      },
+      "mode": "LM",
+      "plant": 2,
+      "tag": "F2_C_LM_2"
+    },
+    {
+      "answer": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/struct_actions_970_20261103/generated/answers/O_TIED_ONE_2x_1.json",
+      "grade": {
+        "correct": 1027,
+        "equivalence": true,
+        "nodes": 12,
+        "recovered": true,
+        "seconds": 0.366915,
+        "status": "SOLVED",
+        "total": 1027,
+        "valid": true
+      },
+      "mode": "V3",
+      "plant": 3,
+      "tag": "F2_C_V3_3"
+    },
+    {
+      "answer": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/struct_actions_970_20261103/generated/answers/O_TIED_ONE_2x_1.json",
+      "grade": {
+        "correct": 1027,
+        "equivalence": true,
+        "nodes": 12,
+        "recovered": true,
+        "seconds": 0.414512,
+        "status": "SOLVED",
+        "total": 1027,
+        "valid": true
+      },
+      "mode": "LM",
+      "plant": 3,
+      "tag": "F2_C_LM_3"
+    }
+  ],
+  "key_comparisons": [
+    {
+      "byte_identical_selected_key": false,
+      "plant": 0,
+      "reciprocal_key_membership": [
+        {
+          "exact_key_accepted": true,
+          "output": {
+            "bytes": 4614,
+            "path": "results/lm_tied_one_978_20261103/generated/outputs/F2_X_LM_V3_0.json",
+            "sha256": "439d601dee1840c7717eaba7480790c4e5cffdfeae8917ac1fbfc4eb025e6c7f"
+          },
+          "tag": "F2_X_LM_V3_0"
+        },
+        {
+          "exact_key_accepted": true,
+          "output": {
+            "bytes": 4525,
+            "path": "results/lm_tied_one_978_20261103/generated/outputs/F2_X_V3_LM_0.json",
+            "sha256": "4a10e9fcbff8c2b67300c06537bc978482f56e52604f68cb07bacb285762aa34"
+          },
+          "tag": "F2_X_V3_LM_0"
+        }
+      ],
+      "same_exact_plaintext": true
+    },
+    {
+      "byte_identical_selected_key": false,
+      "plant": 1,
+      "reciprocal_key_membership": [
+        {
+          "exact_key_accepted": true,
+          "output": {
+            "bytes": 4679,
+            "path": "results/lm_tied_one_978_20261103/generated/outputs/F2_X_LM_V3_1.json",
+            "sha256": "23d172236d4cd8b97418705cb9b2dccf80c91b0e3dda182afb48e7072bed49c0"
+          },
+          "tag": "F2_X_LM_V3_1"
+        },
+        {
+          "exact_key_accepted": true,
+          "output": {
+            "bytes": 4590,
+            "path": "results/lm_tied_one_978_20261103/generated/outputs/F2_X_V3_LM_1.json",
+            "sha256": "84b8eb5aa6bd3915e35cb7bb6d9369c67708401a797e96f7d7be1b83eee336e8"
+          },
+          "tag": "F2_X_V3_LM_1"
+        }
+      ],
+      "same_exact_plaintext": true
+    },
+    {
+      "byte_identical_selected_key": true,
+      "plant": 2,
+      "reciprocal_key_membership": [
+        {
+          "exact_key_accepted": true,
+          "output": {
+            "bytes": 4530,
+            "path": "results/lm_tied_one_978_20261103/generated/outputs/F2_X_LM_V3_2.json",
+            "sha256": "56073510caf82113d25ecef3ed2934331c8a2c212e8e1c6df8c499da0f172659"
+          },
+          "tag": "F2_X_LM_V3_2"
+        },
+        {
+          "exact_key_accepted": true,
+          "output": {
+            "bytes": 4440,
+            "path": "results/lm_tied_one_978_20261103/generated/outputs/F2_X_V3_LM_2.json",
+            "sha256": "31dc1df89690bae66a343f7168189be6f72167abf39c9f94123d114b4c4d0e74"
+          },
+          "tag": "F2_X_V3_LM_2"
+        }
+      ],
+      "same_exact_plaintext": true
+    },
+    {
+      "byte_identical_selected_key": true,
+      "plant": 3,
+      "reciprocal_key_membership": [
+        {
+          "exact_key_accepted": true,
+          "output": {
+            "bytes": 4548,
+            "path": "results/lm_tied_one_978_20261103/generated/outputs/F2_X_LM_V3_3.json",
+            "sha256": "bc58ce1b47860296a99c253ef7bec79c34759a9aa302ca1840067d1ae1842c91"
+          },
+          "tag": "F2_X_LM_V3_3"
+        },
+        {
+          "exact_key_accepted": true,
+          "output": {
+            "bytes": 4458,
+            "path": "results/lm_tied_one_978_20261103/generated/outputs/F2_X_V3_LM_3.json",
+            "sha256": "926f87450a57ad6fef000649a5d2b813bfc92ce147b3b692dd4015b340768730"
+          },
+          "tag": "F2_X_V3_LM_3"
+        }
+      ],
+      "same_exact_plaintext": true
+    }
+  ],
+  "key_control_scope": "All four exact V3 keys accepted unchanged by LM, and all four exact LM keys accepted unchanged by V3, at2x with those keys supplied. Unknown runs separately recover identical exact plaintext4/4, with byte-identical first selected keys2/4. This is a reciprocal feasible-key check, not equality of arbitrary first representatives or full-size exhaustive enumeration.",
+  "leak_check": {
+    "audited_text_reads": [
+      "results/lm_tied_one_978_20261103/generated/books/pg11.txt",
+      "results/lm_tied_one_978_20261103/generated/books/pg1342.txt",
+      "results/lm_tied_one_978_20261103/generated/books/pg1661.txt",
+      "results/lm_tied_one_978_20261103/generated/books/pg84.txt",
+      "results/lm_tied_one_978_20261103/generated/books/text11.txt",
+      "results/lm_tied_one_978_20261103/generated/books/text1342.txt",
+      "results/lm_tied_one_978_20261103/generated/books/text1661.txt",
+      "results/lm_tied_one_978_20261103/generated/books/text84.txt"
+    ],
+    "no_plant_text_reads": true,
+    "status": "PASS"
+  },
+  "status": "PASS",
+  "tiny": {
+    "bytes": 3905,
+    "path": "results/lm_tied_one_978_20261103/TINY.json",
+    "sha256": "ef0e3334941baf0eee95d1a79781e4e2c30758f3a52ddd0ab7f2c1c8f5a6e93e"
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "cap_seconds": 60,
+  "kernel_per_plant": 1,
+  "lengths": {
+    "0.5": [
+      12,
+      12,
+      12,
+      2,
+      4,
+      2,
+      10,
+      10,
+      10
+    ],
+    "1": [
+      24,
+      24,
+      24,
+      5,
+      9,
+      5,
+      20,
+      20,
+      20
+    ],
+    "1.5": [
+      36,
+      36,
+      36,
+      7,
+      13,
+      7,
+      30,
+      30,
+      30
+    ],
+    "2": [
+      48,
+      48,
+      48,
+      10,
+      18,
+      10,
+      40,
+      40,
+      40
+    ]
+  },
+  "maximum_machine_seconds": 3000,
+  "plants_per_rung": 4,
+  "rungs": [
+    2,
+    1.5,
+    1,
+    0.5
+  ],
+  "seal_before_grade": true,
+  "seed_recipe": "978100000+1000*rung_index+100*i; key=source+10000; kernel=source+50; wrong=source+75",
+  "solver": {
+    "bytes": 114440,
+    "path": "results/tied_one_975_20261103/generated/solver",
+    "sha256": "48e0535dba3acdeb90e731cc70337c1532692c4733ec06b13d94c1bade8018ea"
+  },
+  "source_books": {
+    "bytes": 2250,
+    "path": "results/lm_tied_one_978_20261103/BASELINE_BOOKS.json",
+    "sha256": "7f19a7d89ec0f1462ca2db3a29f9c8e7befc0e9a787de06480cc35fdebd9a05a"
+  },
+  "success": ">=3/4 >=98% plaintext and exact legal re-encryption; zero wrong/kernel keys",
+  "wrong_per_plant": 1
+}
