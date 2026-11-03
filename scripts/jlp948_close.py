@@ -26,6 +26,8 @@ def close(final=False):
  if (R/'STAGE_G/COLLECTOR928.json').exists():
   c=read(R/'STAGE_G/COLLECTOR928.json');held='GATE_FORMAL_PASS_HELD'if c['label']=='A27_GATE_PASS'else'GATE_FAILS'
   lines+=['',f'Collected historical small_key_gate: **{held}** ({c["label"]}), {c.get("plant_passes")}/{c.get("plants")} plants, {c.get("nulls")} nulls; agreement={c.get("agreement")}. It remains old-engine evidence only.']
+ if (R/'STAGE_G/INITIAL_L1_RUNTIME_FAILURE.json').exists():
+  lines+=['','The initial byte-identical L1 R2 request was accepted but failed before any MANIFEST/case generation because the long-job sandbox could not resolve the public-book download host. The executor then provisioned the exact three pinned raw/normalized public books and compiled the unchanged frozen libraries under owned generated/L1_RUNTIME. L1_OFFLINE_PROTOCOL/FREEZE preserve all51scientific package pins,source/framing/seeds/domain/order/pruning/acceptance,sealing and44-hourbudget;only the generated path and offline delivery change. The new host calls original942prepare/run/collect directly, carries the failed30seconds into the gate budget, resumes original chunks and reads LONGJOB_WORKERS. Its freeze was committed/pushed before the repair request. The initial pre-cohort failure supplies no gate grade and does not justify an Eye run.']
  if (R/'STAGE_G/L1_COLLECTOR.json').exists():
   c=read(R/'STAGE_G/L1_COLLECTOR.json');lines+=['',f'L1 R2 gate collection: **{c["label"]}**, plant passes {c.get("plant_passes")}/4, null passes {c.get("null_passes")}/4.']
  if (R/'STAGE_G/L1_EYE_RESULT.json').exists():
@@ -42,7 +44,7 @@ def close(final=False):
  pending+=f'|Backward card paths plus Hall matching remove the P874 initial-label wall|Both fresh no-crib anchors solve at 600 seconds|20 independent domain checks, 6 production faults; paired baseline/LPROP anchors and one f=.75 diagnostic|UNCLEAR — {step}|LPROP_SOUND; forecast {forecast.get("label","pending")}; full domain vectors and cut attribution in report|\n'
  pending+=f'|L1 R2 legality gate is ready for its single earned Eye run|At least 3/4 plants and all four zero-key nulls, then empty parent nulls|Collect historical old-engine result and hold it; verify 51 L1 R2 pins; submit unchanged queue request|UNCLEAR — {last.get("label","pending")}|See STAGE_G receipts; no old B2/H3 A27 Eye authorization|\n'
  pending+='\nEvidence: [step948 report](../JOINT_LABELPROP_20261102.md). Frozen models and finite domains only; no new cipher SIGNAL or broader family exclusion.\n'
- (ROOT/'notes/pending/step948_IDEAS_ROWS.md').write_text(pending)
+ pending_path=ROOT/'notes/pending/step948_IDEAS_ROWS.md';pending_path.parent.mkdir(parents=True,exist_ok=True);pending_path.write_text(pending)
  # Generated manifest is restricted to owned synthetic/control artifacts. Avoid
  # reading target arrays outside the explicitly authorized Eye stages.
  manifest=[]
