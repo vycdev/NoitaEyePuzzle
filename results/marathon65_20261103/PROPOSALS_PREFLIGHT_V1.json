@@ -1,0 +1,279 @@
+{
+  "before_any_synthetic_generation": true,
+  "budget": {
+    "legal_key_capacity": 10000,
+    "recount_cap_seconds": 900,
+    "search_cap_seconds": 900,
+    "whole_step_awake_seconds": 14400,
+    "whole_step_machine_seconds": 14400
+  },
+  "common": "A27 lower-case plus space. Key(u,v,d,q),u/v0..26,d0..2,q0..82:181521 keys=17.469777bits. A=deduplicate(u,v,ordinary alphabet). Sort labels by(A-rank[label%27],label//27), then cube each face mod83; cube is bijective since gcd(3,82)=1. Initial deck rotates leftq; initial voice=d mod voice count. Emit D[B[rank(a)]], then D=D o P(d,h,rank(a)), then update voice from actual decoded letter; reset each body. All wiring, reader banks, group generators, coset representatives and labels are fixed explicit formulas in m65_models.py; no seed-expanded keyed table, unpaid labels, crib or source lookup.",
+  "gate": "Fresh4 plants >=3/4 >=98% correct; every residual reencrypts under complete legal alternative; exact recovered-key reencryption; unique plaintext exact; all matched nulls empty. All phase outputs sealed before grading.",
+  "model_sha256": "6adeddd9eda23ea7a70c0324a638723f61704dd2ddc7a150419af33aae1b77cf",
+  "novelty": "Nine scoped NEW complete formulas and three disclosed FIRST_GATE restrictions of old Tier1 sparse-backbone proposals. Core primitives, keyword naming, reader-independent sets and right composition are inherited. NEW is relative to reviewed M59-M64 and named ledger rows, not worldwide novelty. These are four reasoning personas of a single executor, no delegated agents.",
+  "pilot": "Two plants plus two matched904/759 block nulls;2/2 qualifying and nulls0legal keys, with at least one shortened prefix component per null. No one-symbol supply is required by these length-preserving A27 inverses.",
+  "rank": [
+    "MV2",
+    "MV3",
+    "MVA",
+    "CP9",
+    "CS8",
+    "CT3",
+    "G41",
+    "G28",
+    "G17",
+    "SG6",
+    "SG24",
+    "SG12"
+  ],
+  "rows": [
+    {
+      "bits": 17.469776936395018,
+      "device": "Two-voice word-reset interlock",
+      "difference": "Two voices alternate within words and synchronize at spaces; voice controls a bank-preserving cyclic action.",
+      "domain": 181521,
+      "family": "multi-voice",
+      "id": "MV2",
+      "legality_extension_argument": "Earlier fixed letter generators have no word-phase explanation for the shifted passages. A second voice permits different in-word actions while a space synchronizes copied-word starts, preserving a common transport for complete copied phrases. This could keep a legal path through places where a single fixed generator dies; it may instead fail if the true blocks begin inside unsynchronized words.",
+      "nearest_IDEAS_row": "IM27-WRH; IM61-N1",
+      "persona": "Railway interlocking engineer",
+      "predictions": {
+        "flatness": "Cycle/group motion spreads each source reader across its orbit. Natural source frequencies and small orbit sizes can spoil near-flatness; record occupancy, entropy and chi-square without fitting a threshold.",
+        "labels": "All83 physically named faces are paid; source may not visit all83 in every packet. Full occupancy and flatness are reported, not assumed.",
+        "no_doubles": "Every generator maps the27 reader sites off the reader bank; invertible decks preserve inequality.",
+        "openings": "Same reset and injective reader enforce all36 equal-prefix/divergent-letter forks.",
+        "shifted_blocks": "After a preceding space, both voice controllers synchronize; copied34-character phrases share the same generator product. Arbitrary inside-word blocks are conditional."
+      },
+      "tag": "NEW"
+    },
+    {
+      "bits": 17.469776936395018,
+      "device": "Three-voice pitch accumulation",
+      "difference": "Three source-dependent voices select signed cyclic actions and reset on space.",
+      "domain": 181521,
+      "family": "multi-voice",
+      "id": "MV3",
+      "legality_extension_argument": "The voice records a small aggregate of source pitch rather than elapsed position. It can retain word-boundary transport and no doubles while allowing distinct transitions after the same letter in different histories. That specifically relaxes the fixed-generator failure without paying for arbitrary action tables; whether it extends legal Eye prefixes is an untested prediction.",
+      "nearest_IDEAS_row": "IM27-WRH; IM61-N3",
+      "persona": "Counterpoint rehearsal director",
+      "predictions": {
+        "flatness": "Cycle/group motion spreads each source reader across its orbit. Natural source frequencies and small orbit sizes can spoil near-flatness; record occupancy, entropy and chi-square without fitting a threshold.",
+        "labels": "All83 physically named faces are paid; source may not visit all83 in every packet. Full occupancy and flatness are reported, not assumed.",
+        "no_doubles": "Every generator maps the27 reader sites off the reader bank; invertible decks preserve inequality.",
+        "openings": "Same reset and injective reader enforce all36 equal-prefix/divergent-letter forks.",
+        "shifted_blocks": "After a preceding space, both voice controllers synchronize; copied34-character phrases share the same generator product. Arbitrary inside-word blocks are conditional."
+      },
+      "tag": "NEW"
+    },
+    {
+      "bits": 17.469776936395018,
+      "device": "Articulation voice relay",
+      "difference": "The preceding actual letter selects one of three voices; space resets it. A voice/rank-selected transposition follows each emission.",
+      "domain": 181521,
+      "family": "multi-voice",
+      "id": "MVA",
+      "legality_extension_argument": "A synchronizing last-letter controller gives the same letter more than one local disturbance while copied phrases after spaces have identical controller paths. Earlier right-action tests did not allow this named voice. Local rather than dense disturbances should preserve longer return structure, but small paid naming may still be the limiting assumption.",
+      "nearest_IDEAS_row": "IM27-WRH; IM60-E1",
+      "persona": "Counterpoint rehearsal director",
+      "predictions": {
+        "flatness": "Cycle/group motion spreads each source reader across its orbit. Natural source frequencies and small orbit sizes can spoil near-flatness; record occupancy, entropy and chi-square without fitting a threshold.",
+        "labels": "All83 physically named faces are paid; source may not visit all83 in every packet. Full occupancy and flatness are reported, not assumed.",
+        "no_doubles": "Every generator maps the27 reader sites off the reader bank; invertible decks preserve inequality.",
+        "openings": "Same reset and injective reader enforce all36 equal-prefix/divergent-letter forks.",
+        "shifted_blocks": "After a preceding space, both voice controllers synchronize; copied34-character phrases share the same generator product. Arbitrary inside-word blocks are conditional."
+      },
+      "tag": "NEW"
+    },
+    {
+      "bits": 17.469776936395018,
+      "device": "Quadratic nine-site cycle tape",
+      "difference": "A common83-cycle plus a9-cycle on the first9 ranks of each reader/nonreader bank, with exponent1+(r+1)(r+1+d).",
+      "domain": 181521,
+      "family": "single-83-cycle",
+      "id": "CP9",
+      "legality_extension_argument": "The earlier Tier1 nine-site cycle hypothesis placed disturbance inside a short almost-commuting tape. Here it receives its first fully named finite domain and owner gate. A common83-cycle keeps old faces available across long intervals while only nine local ranks are perturbed; this is a concrete reason to expect longer return-compatible legality than dense unrelated letter actions, without assuming it will work.",
+      "nearest_IDEAS_row": "IM24-PC9",
+      "persona": "Change-ringing composer",
+      "predictions": {
+        "flatness": "Cycle/group motion spreads each source reader across its orbit. Natural source frequencies and small orbit sizes can spoil near-flatness; record occupancy, entropy and chi-square without fitting a threshold.",
+        "labels": "All83 physically named faces are paid; source may not visit all83 in every packet. Full occupancy and flatness are reported, not assumed.",
+        "no_doubles": "Every generator maps the27 reader sites off the reader bank; invertible decks preserve inequality.",
+        "openings": "Same reset and injective reader enforce all36 equal-prefix/divergent-letter forks.",
+        "shifted_blocks": "Common relative deck action transports copied words exactly."
+      },
+      "tag": "FIRST_GATE"
+    },
+    {
+      "bits": 17.469776936395018,
+      "device": "Eight sparse swap tape",
+      "difference": "Common83-cycle plus eight disjoint swaps controlled by rank/dial bits.",
+      "domain": 181521,
+      "family": "single-83-cycle",
+      "id": "CS8",
+      "legality_extension_argument": "The known397d witness shows that a common83-cycle with sparse swaps can evade mandatory late-return prices. This restricted paid-key realization exposes that mechanism to recovery and the actual packet for the first time. Its bounded support can preserve previously emitted cards longer than dense generators, though the seed-free literal tape is a strong prior.",
+      "nearest_IDEAS_row": "397d",
+      "persona": "Change-ringing composer",
+      "predictions": {
+        "flatness": "Cycle/group motion spreads each source reader across its orbit. Natural source frequencies and small orbit sizes can spoil near-flatness; record occupancy, entropy and chi-square without fitting a threshold.",
+        "labels": "All83 physically named faces are paid; source may not visit all83 in every packet. Full occupancy and flatness are reported, not assumed.",
+        "no_doubles": "Every generator maps the27 reader sites off the reader bank; invertible decks preserve inequality.",
+        "openings": "Same reset and injective reader enforce all36 equal-prefix/divergent-letter forks.",
+        "shifted_blocks": "Common relative deck action transports copied words exactly."
+      },
+      "tag": "FIRST_GATE"
+    },
+    {
+      "bits": 17.469776936395018,
+      "device": "Moving three-bell tape",
+      "difference": "Common83-cycle plus one rank-selected adjacent3-cycle in each bank.",
+      "domain": 181521,
+      "family": "single-83-cycle",
+      "id": "CT3",
+      "legality_extension_argument": "A single short cycle disturbs fewer sites than eight swaps or a dense bank reflection. Repeated passages therefore carry most labels around the same83-step backbone, a mechanism that could extend legality through early returns. The complete rank-coupled three-site tape is a restricted first-gate extension of the old sparse-cycle Tier1 row, not a claim that the entire old family was searched.",
+      "nearest_IDEAS_row": "IM24-PC9; 397d",
+      "persona": "Change-ringing composer",
+      "predictions": {
+        "flatness": "Cycle/group motion spreads each source reader across its orbit. Natural source frequencies and small orbit sizes can spoil near-flatness; record occupancy, entropy and chi-square without fitting a threshold.",
+        "labels": "All83 physically named faces are paid; source may not visit all83 in every packet. Full occupancy and flatness are reported, not assumed.",
+        "no_doubles": "Every generator maps the27 reader sites off the reader bank; invertible decks preserve inequality.",
+        "openings": "Same reset and injective reader enforce all36 equal-prefix/divergent-letter forks.",
+        "shifted_blocks": "Common relative deck action transports copied words exactly."
+      },
+      "tag": "FIRST_GATE"
+    },
+    {
+      "bits": 17.469776936395018,
+      "device": "Forty-one/forty-two shuttle",
+      "difference": "Base shuffle cycles41+42; rank-selected prefix turns inside the independent reader bank and complement.",
+      "domain": 181521,
+      "family": "generic shuffle",
+      "id": "G41",
+      "legality_extension_argument": "Previous experiments overwhelmingly shared a one-step83-cycle or a freely chosen letter generator. A41/42 split creates two return clocks, while letter-selected local turns exchange their routes without making adjacent repeats possible. This supplies an explicit alternative source of long shifted isomorphs; the expected improvement is structural rather than a promise from extra key bits.",
+      "nearest_IDEAS_row": "IM27-CGE; IM62-D1",
+      "persona": "Railway interlocking engineer",
+      "predictions": {
+        "flatness": "Cycle/group motion spreads each source reader across its orbit. Natural source frequencies and small orbit sizes can spoil near-flatness; record occupancy, entropy and chi-square without fitting a threshold.",
+        "labels": "All83 physically named faces are paid; source may not visit all83 in every packet. Full occupancy and flatness are reported, not assumed.",
+        "no_doubles": "Every generator maps the27 reader sites off the reader bank; invertible decks preserve inequality.",
+        "openings": "Same reset and injective reader enforce all36 equal-prefix/divergent-letter forks.",
+        "shifted_blocks": "Common relative deck action transports copied words exactly."
+      },
+      "tag": "NEW"
+    },
+    {
+      "bits": 17.469776936395018,
+      "device": "Three-yard routing shuffle",
+      "difference": "Base shuffle cycles27+28+28; rank-selected swaps preserve a reader independent set.",
+      "domain": 181521,
+      "family": "generic shuffle",
+      "id": "G28",
+      "legality_extension_argument": "The two28-cycles and27-cycle support different return phases within one fixed shared shuffle. Bank-safe letter switches let a source phrase preserve its equality kernel while moving between those clocks. That directly changes the short-prefix constraint tested by the earlier83-step machines, and can be rejected by a complete finite-domain search.",
+      "nearest_IDEAS_row": "IM27-CGE; IM27-WRH",
+      "persona": "Railway interlocking engineer",
+      "predictions": {
+        "flatness": "Cycle/group motion spreads each source reader across its orbit. Natural source frequencies and small orbit sizes can spoil near-flatness; record occupancy, entropy and chi-square without fitting a threshold.",
+        "labels": "All83 physically named faces are paid; source may not visit all83 in every packet. Full occupancy and flatness are reported, not assumed.",
+        "no_doubles": "Every generator maps the27 reader sites off the reader bank; invertible decks preserve inequality.",
+        "openings": "Same reset and injective reader enforce all36 equal-prefix/divergent-letter forks.",
+        "shifted_blocks": "Common relative deck action transports copied words exactly."
+      },
+      "tag": "NEW"
+    },
+    {
+      "bits": 17.469776936395018,
+      "device": "Four-orbit reversing loom",
+      "difference": "Base shuffle cycles13+17+23+30; each letter reflects reader/complement rank about3r+d.",
+      "domain": 181521,
+      "family": "generic shuffle",
+      "id": "G17",
+      "legality_extension_argument": "Four unequal component clocks permit local returns at several intervals without requiring unrelated output labels. The source-controlled bank reflections transport every copied phrase by an exact relative deck permutation, and the reader independent set prevents doubles. These clocks differ from earlier tested cycle-walk output naming: they are actual deck motion, so a whole-domain inequivalence witness is required.",
+      "nearest_IDEAS_row": "IM27-CGE; IM61-A4",
+      "persona": "Crystal space-group cataloguer",
+      "predictions": {
+        "flatness": "Cycle/group motion spreads each source reader across its orbit. Natural source frequencies and small orbit sizes can spoil near-flatness; record occupancy, entropy and chi-square without fitting a threshold.",
+        "labels": "All83 physically named faces are paid; source may not visit all83 in every packet. Full occupancy and flatness are reported, not assumed.",
+        "no_doubles": "Every generator maps the27 reader sites off the reader bank; invertible decks preserve inequality.",
+        "openings": "Same reset and injective reader enforce all36 equal-prefix/divergent-letter forks.",
+        "shifted_blocks": "Common relative deck action transports copied words exactly."
+      },
+      "tag": "NEW"
+    },
+    {
+      "bits": 17.469776936395018,
+      "device": "Six-element symmetry cosets",
+      "difference": "S3 acts regularly on thirteen6-orbits, naturally on3 sites and by sign on2; two transpositions selected by source rank.",
+      "domain": 181521,
+      "family": "small group",
+      "id": "SG6",
+      "legality_extension_argument": "The live motion has only six possible group elements even though all83 faces are observable. Coherent small-group transport can retain relations that dense deck updates destroy; thirteen regular cosets carry the same group word. This changes the update algebra from the earlier dihedral83 or arbitrary permutations, and makes a definite finite legality prediction rather than fitting a free group table.",
+      "nearest_IDEAS_row": "IM61-A1; hidden-group/coset prior",
+      "persona": "Crystal space-group cataloguer",
+      "predictions": {
+        "flatness": "Cycle/group motion spreads each source reader across its orbit. Natural source frequencies and small orbit sizes can spoil near-flatness; record occupancy, entropy and chi-square without fitting a threshold.",
+        "labels": "All83 physically named faces are paid; source may not visit all83 in every packet. Full occupancy and flatness are reported, not assumed.",
+        "no_doubles": "Every generator maps the27 reader sites off the reader bank; invertible decks preserve inequality.",
+        "openings": "Same reset and injective reader enforce all36 equal-prefix/divergent-letter forks.",
+        "shifted_blocks": "Common relative deck action transports copied words exactly."
+      },
+      "tag": "NEW"
+    },
+    {
+      "bits": 17.469776936395018,
+      "device": "Twenty-four-element flag symmetry",
+      "difference": "S4 acts on ten8-point coset orbits and the three perfect matchings; moving transpositions are the source generators.",
+      "domain": 181521,
+      "family": "small group",
+      "id": "SG24",
+      "legality_extension_argument": "A shared24-element action on several cosets couples repeated passages more tightly than unrelated bank permutations. Its8-site and3-site observables can hide a small group behind83 distinct labels, with parity-separated readers ensuring no doubles. The coupled action could allow a longer consistent prefix if the real mechanism uses cosets; it could also fail immediately and earns no group-family exclusion.",
+      "nearest_IDEAS_row": "IM27-WRH; IM61-A1",
+      "persona": "Crystal space-group cataloguer",
+      "predictions": {
+        "flatness": "Cycle/group motion spreads each source reader across its orbit. Natural source frequencies and small orbit sizes can spoil near-flatness; record occupancy, entropy and chi-square without fitting a threshold.",
+        "labels": "All83 physically named faces are paid; source may not visit all83 in every packet. Full occupancy and flatness are reported, not assumed.",
+        "no_doubles": "Every generator maps the27 reader sites off the reader bank; invertible decks preserve inequality.",
+        "openings": "Same reset and injective reader enforce all36 equal-prefix/divergent-letter forks.",
+        "shifted_blocks": "Common relative deck action transports copied words exactly."
+      },
+      "tag": "NEW"
+    },
+    {
+      "bits": 17.469776936395018,
+      "device": "Twelve-element tetrahedral register",
+      "difference": "A4 acts on six regular12-orbits, two natural4-orbits and one quotient3-orbit; two3-cycles generate it.",
+      "domain": 181521,
+      "family": "small group",
+      "id": "SG12",
+      "legality_extension_argument": "A twelve-element group permits repeated text to act through the same group word on all nine orbits, while a Klein-four reader section avoids adjacent equal faces. This retains noncommuting passage maps without a huge hidden deck state. Earlier nonassociative-loop and dihedral models do not supply this action, so a full finite cross-census must establish its distinctness before a gate.",
+      "nearest_IDEAS_row": "IM61-N4; IM27-WRH",
+      "persona": "Crystal space-group cataloguer",
+      "predictions": {
+        "flatness": "Cycle/group motion spreads each source reader across its orbit. Natural source frequencies and small orbit sizes can spoil near-flatness; record occupancy, entropy and chi-square without fitting a threshold.",
+        "labels": "All83 physically named faces are paid; source may not visit all83 in every packet. Full occupancy and flatness are reported, not assumed.",
+        "no_doubles": "Every generator maps the27 reader sites off the reader bank; invertible decks preserve inequality.",
+        "openings": "Same reset and injective reader enforce all36 equal-prefix/divergent-letter forks.",
+        "shifted_blocks": "Common relative deck action transports copied words exactly."
+      },
+      "tag": "NEW"
+    }
+  ],
+  "screen": "Unchanged953/958 hard facts: exact nine lengths, no doubles, range0..82,36 opening forks,18 shifted34-character copied pairs; near-flatness/83-observed occupancy diagnostic only.",
+  "sources": {
+    "gate": [
+      135,
+      730,
+      766,
+      1400
+    ],
+    "hard": [
+      106,
+      107,
+      122,
+      126
+    ],
+    "pilot": [
+      1000,
+      1200
+    ]
+  },
+  "utc": "2026-11-03T06:02:56.819956+00:00"
+}
