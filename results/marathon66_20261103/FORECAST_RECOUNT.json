@@ -1,0 +1,85 @@
+{
+  "rows": [
+    {
+      "conservative_additional_setup_forecast_seconds": 1.2499731249016435,
+      "eligibility_unchanged": true,
+      "extra_setup_upper_bound_seconds": 0.30043587500040303,
+      "machine": "CL",
+      "max_total_case_seconds": 0.30043587500040303,
+      "recorded_forecast_seconds": 0.9495372499012406,
+      "setup_included_in_elapsed_rate": true,
+      "still_under_600": true
+    },
+    {
+      "conservative_additional_setup_forecast_seconds": 4.992526648025475,
+      "eligibility_unchanged": true,
+      "extra_setup_upper_bound_seconds": 1.6413999169999443,
+      "machine": "PR",
+      "max_total_case_seconds": 1.6413999169999443,
+      "recorded_forecast_seconds": 3.3511267310255306,
+      "setup_included_in_elapsed_rate": true,
+      "still_under_600": true
+    },
+    {
+      "conservative_additional_setup_forecast_seconds": 4.87038412500624,
+      "eligibility_unchanged": true,
+      "extra_setup_upper_bound_seconds": 1.6234613750020799,
+      "machine": "GC",
+      "max_total_case_seconds": 1.6234613750020799,
+      "recorded_forecast_seconds": 3.2469227500041598,
+      "setup_included_in_elapsed_rate": true,
+      "still_under_600": true
+    },
+    {
+      "conservative_additional_setup_forecast_seconds": 3.6666944032615554,
+      "eligibility_unchanged": true,
+      "extra_setup_upper_bound_seconds": 1.2221157090025372,
+      "machine": "JO",
+      "max_total_case_seconds": 1.2221157090025372,
+      "recorded_forecast_seconds": 2.444578694259018,
+      "setup_included_in_elapsed_rate": true,
+      "still_under_600": true
+    },
+    {
+      "conservative_additional_setup_forecast_seconds": 7.141767522007368,
+      "eligibility_unchanged": true,
+      "extra_setup_upper_bound_seconds": 1.1758024589980778,
+      "machine": "ST",
+      "max_total_case_seconds": 1.1758024589980778,
+      "recorded_forecast_seconds": 5.96596506300929,
+      "setup_included_in_elapsed_rate": true,
+      "still_under_600": true
+    },
+    {
+      "conservative_additional_setup_forecast_seconds": 2.8447015957847013,
+      "eligibility_unchanged": true,
+      "extra_setup_upper_bound_seconds": 0.9300523340025393,
+      "machine": "HR",
+      "max_total_case_seconds": 0.9300523340025393,
+      "recorded_forecast_seconds": 1.914649261782162,
+      "setup_included_in_elapsed_rate": true,
+      "still_under_600": true
+    },
+    {
+      "conservative_additional_setup_forecast_seconds": 5.458027248676061,
+      "eligibility_unchanged": true,
+      "extra_setup_upper_bound_seconds": 1.4960559999999532,
+      "machine": "BS",
+      "max_total_case_seconds": 1.4960559999999532,
+      "recorded_forecast_seconds": 3.961971248676107,
+      "setup_included_in_elapsed_rate": true,
+      "still_under_600": true
+    },
+    {
+      "conservative_additional_setup_forecast_seconds": 5.532095374449709,
+      "eligibility_unchanged": true,
+      "extra_setup_upper_bound_seconds": 1.626656666998315,
+      "machine": "RI",
+      "max_total_case_seconds": 1.626656666998315,
+      "recorded_forecast_seconds": 3.9054387074513937,
+      "setup_included_in_elapsed_rate": true,
+      "still_under_600": true
+    }
+  ],
+  "scope": "Cold table preparation is already inside measured census elapsed and the slowest rate. The printed pilot freeze also mentions a separate setup term, which was not separately timed. Adding the entire slowest observed call bounds that term conservatively; every machine still passes. No model, budget, key ranking, output, seed or gate grade changes. Original estimates and the original cheapest-first run order remain preserved."
+}
