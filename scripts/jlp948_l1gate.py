@@ -29,6 +29,7 @@ def path_check():
 def execute():
  freeze=common.read(R/'STAGE_G/L1_OFFLINE_FREEZE.json')
  for path,h in freeze['files'].items():assert common.sha(ROOT/path)==h,('OFFLINE_HOST_PIN',path)
+ for path,h in freeze['runtime_files'].items():assert common.sha(ROOT/path)==h,('OFFLINE_RUNTIME_PIN',path)
  original.verify('L1');base=G/'gate_L1'
  # A completed or interrupted manifest resumes in place. No completed chunk is
  # repeated; all original942seal/grade/cap logic is unchanged.
