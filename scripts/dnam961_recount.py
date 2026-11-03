@@ -48,6 +48,11 @@ def audit(path,expected_sha,A=None,fixed=None,backend='main'):
   assert A and fixed is not None
   assert x['total']==sum(independent_count(A,e['labels'],fixed)for e in x['census'])
   assert x['fulltotal']==sum(independent_count(A,e['labels'],[-1]*6)for e in x['census'])
+ if backend in ['frame','name']:
+  assert fixed is not None
+  def labels(e):return e['labels']if backend=='frame'else[[r,1,0]for r in e['routes']]
+  assert x['total']==sum(independent_count(27,labels(e),fixed)for e in x['census'])
+  assert x['fulltotal']==sum(independent_count(27,labels(e),[-1]*6)for e in x['census'])
  if 'production_calls'in x:assert x['production_calls']==calls
  return dict(path=str(Path(path).relative_to(R)),production_calls=calls,warmup_calls=len(x.get('census',[]))if backend=='main'else(x['namings']if backend=='name'else 1),seconds=x.get('seconds'),covered=covered,total=x['total'],capped=x['capped'])
 
@@ -72,11 +77,11 @@ def main():
    r=audit(R/sr['output'],sr['output_sha256'],c['A'],[-1]*6);r['stage']='eye_null'if sr['kind']=='NULL'else'eye_parent';rows.append(r)
  for p in list(R.glob('T2_PILOT_SEAL_*.json'))+list(R.glob('T2_GATE_SEAL_*.json'))+list(R.glob('T2_EYE_NULL_SEAL_*.json')):
   for sr in read(p)['outputs']:
-   backend='name'if sr['cell']=='T1_CT'else'frame';r=audit(R/sr['output'],sr['output_sha256'],backend=backend);r['stage']='t2_pilot'if p.name.startswith('T2_PILOT')else't2_gate'if p.name.startswith('T2_GATE')else't2_eye_null';rows.append(r)
+   backend='name'if sr['cell']=='T1_CT'else'frame';r=audit(R/sr['output'],sr['output_sha256'],A=27,fixed=read(R/sr['input']).get('fixed',[-1]*6),backend=backend);r['stage']='t2_pilot'if p.name.startswith('T2_PILOT')else't2_gate'if p.name.startswith('T2_GATE')else't2_eye_null';rows.append(r)
  for c in read(R/'T2_EYE_RESULTS.json').get('results',[])if(R/'T2_EYE_RESULTS.json').exists()else[]:
   for sr in c.get('outputs',[]):
    if sr['kind']!='EYE':continue
-   r=audit(R/sr['output'],sr['output_sha256'],backend='name'if c['cell']=='T1_CT'else'frame');r['stage']='t2_eye_parent';rows.append(r)
+   r=audit(R/sr['output'],sr['output_sha256'],A=27,fixed=[-1]*6,backend='name'if c['cell']=='T1_CT'else'frame');r['stage']='t2_eye_parent';rows.append(r)
  # Derive development-call counts independently from the frozen test loops.
  replay=read(R/'REPLAY.json');controls=read(R/'ENGINE_EQUIVALENCE.json');compression=read(R/'GROUP_COMPRESSION.json')
  dev=[dict(stage='stage0_replay',production_calls=replay['production_calls']),dict(stage='base_and_layout_controls',production_calls=sum(2+sum(len(y['checks'])for y in x['layout_tests'])for x in controls['rows'])),dict(stage='group_compression_controls',production_calls=2*len(compression['rows']))]

@@ -38,7 +38,7 @@ def search(c,ct,fixed=None,cap=30):
   for group,n in zip(v['groups'],seg):
    preceding=0
    for b in group:bd[b]=max(0,min(L[b],n-preceding));preceding+=L[b]
-  return dict(seconds=out['seconds']+ls['seconds'],total=out['total'],fulltotal=words(27,labels,[-1]*6),covered=out['stats']['tested'],capped=bool(out['stats']['capped']),hits=out['hits'],entries=[dict(stats=out['stats'],lo=out['lo'],hi=out['hi'],total=out['total'])],production_calls=1,labels=labels,label_stats=ls,body_depths=bd,segment_depths=seg,depth_histogram=out['depth_histogram'])
+  return dict(seconds=out['seconds']+ls['seconds'],total=out['total'],fulltotal=words(27,labels,[-1]*6),covered=out['stats']['tested'],capped=bool(out['stats']['capped']),hits=out['hits'],entries=[dict(stats=out['stats'],lo=out['lo'],hi=out['hi'],total=out['total'])],production_calls=1,census=[dict(labels=labels,total=out['total'],fulltotal=words(27,labels,[-1]*6))],labels=labels,label_stats=ls,body_depths=bd,segment_depths=seg,depth_histogram=out['depth_histogram'])
  else:
   from dnam961_t2_name_native import Engine
   out=Engine().search(ct,c['rule'],'CT',fixed=fixed,cap=cap);return out
