@@ -16,15 +16,22 @@ def metadata(path):
      m=re.search(rb'"'+field.encode()+rb'": ([0-9.eE+-]+)',data[tail:]);obj[field]=float(m[1])if field=='seconds'else int(m[1])
    return obj
 
+COUNTS={}
 def independent_count(A,labels,fixed):
  # Straight dynamic programming, authored here without native count helper.
+ if not labels:return 0
+ ck=(A,tuple(fixed))
+ if ck in COUNTS:return sum(COUNTS[ck][r]for r,m,o in labels)
+ if all(x<0 for x in fixed):
+  COUNTS[ck]=[math.comb(A+5-sum(a>b for a,b in zip(c,c[1:])),6)for c in ROUTES];return sum(COUNTS[ck][r]for r,m,o in labels)
  memo={}
  def count(r,d,low):
   if d==6:return 1
   k=(r,d,low)
   if k in memo:return memo[k]
   c=ROUTES[r];j=c[d];lower=low+int(d>0 and c[d-1]>j);values=range(lower,A)if fixed[j]<0 else[fixed[j]];ans=sum(count(r,d+1,x)for x in values if lower<=x<A);memo[k]=ans;return ans
- return sum(count(r,0,0)for r,m,o in labels)
+ COUNTS[ck]=[count(r,0,0)for r in range(720)]
+ return sum(COUNTS[ck][r]for r,m,o in labels)
 
 def audit(path,expected_sha,A=None,fixed=None,backend='main'):
  assert sha(path)==expected_sha,('OUTPUT_SEAL',str(path));x=metadata(path);entries=x.get('entries',[]);calls=len(entries);covered=0
