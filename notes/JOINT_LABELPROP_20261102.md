@@ -1,10 +1,10 @@
 # Joint label-domain propagation and Marathon62 D gates — step948, lane3
 
-No readable Eye text appeared in D1/D2/D4: all three **EYE_EMPTY**, zero legal/admitted keys, and all twelve Eye-parent nulls zero keys. Joint status: **LABELS_STILL_WALL**.
+No readable Eye text appeared. **D1, D2, D4 and L1 each EYE_EMPTY, zero legal/admitted keys; all16Eye-parent nulls also zero keys.** Joint status: **LABELS_STILL_WALL**.
 
-Start 2026-11-02T22:51:34+00:00; checkpoint 2026-11-03T00:39:01.655712+00:00; 107.461 awake minutes of210. Conservative numerical charge 63.174/130 machine minutes; Stage1 3.429/15, Stages3–4 50.249/110. One serial numerical search worker; compilation/audits briefly use a second slot. No subagents. The independent daemon queue runs under its own frozen cap.
+Start 2026-11-02T22:51:34+00:00; checkpoint 2026-11-03T01:24:16.364595+00:00; 152.706 awake minutes of210. Conservative numerical charge 63.174/130 machine minutes; Stage1 3.429/15, Stages3–4 50.249/110. One serial numerical search worker; compilation/audits briefly use a second slot. No subagents. The independent daemon queue runs under its own frozen cap.
 
-Stage G: **L1_R2_REQUESTED**, current job `a30_speed942_l1`. See compact STAGE_G receipts for exact state, queue transitions, package verification and any mandatory-condition failure. The historical928 result, if collected, is held under937 PRUNE_UNSOUND; it never authorizes an old B2/H3 A27 Eye run. L1 R2 package SHA925622914b42176fd311d15763fd669396597c61cedc666a26395e8d1faf2dbd and51file pins pass. The unchanged request is the only initial queue submission.
+Stage G: **GATE_FORMAL_PASS_HELD → L1_GATE_PASS → L1_EYE_REQUESTED → EYE_EMPTY**. Historical small_key_gate4/4plants and5zero-candidate nulls is held under937PRUNE_UNSOUND. Independent L1 R2 collection certifies4/4exact plants and4zero-key nulls. Its committed/pushed single Eye run returns0legal keys;four parent nulls exhaust at0first. Read-only replay verifies all5output seals,chunk coverage and13,267,173,368post-warmup naming/keyword settings perpacket(66,335,866,840total). Jobl1_eye948isfinished;the slot is free and no request is pending. No H3fallback was requested because the L1gatepassed. No old B2/H3 A27 Eye was requested.
 
 ## Marathon62 D1/D2/D4
 
@@ -51,6 +51,10 @@ Collected historical small_key_gate: **GATE_FORMAL_PASS_HELD** (A27_GATE_PASS), 
 
 The initial byte-identical L1 R2 request was accepted but failed before any MANIFEST/case generation because the long-job sandbox could not resolve the public-book download host. The executor then provisioned the exact three pinned raw/normalized public books and compiled the unchanged frozen libraries under owned generated/L1_RUNTIME. L1_OFFLINE_PROTOCOL/FREEZE preserve all51scientific package pins,source/framing/seeds/domain/order/pruning/acceptance,sealing and44-hourbudget;only the generated path and offline delivery change. The new host calls original942prepare/run/collect directly, carries the failed30seconds into the gate budget, resumes original chunks and reads LONGJOB_WORKERS. Its freeze was committed/pushed before the repair request. The initial pre-cohort failure supplies no gate grade and does not justify an Eye run.
 
+L1 R2 gate collection: **A30_LEGAL_GATE_PASS**, plant passes 4/4, null passes 4/4.
+
+L1 Eye result: **EYE_EMPTY**, admitted keys 0, null counts [0, 0, 0, 0]; every retained key is independently decoded and re-encrypted. All admitted texts, if any, are quoted inSTAGE_G/L1_EYE_CANDIDATES.md.
+
 Root-only attribution (no DFS/backtracking; cuts count unique removed values within that propagation):
 
 - 0, f=0: 6553→3616; backward-path cuts 2819, matching cuts 118.
@@ -58,10 +62,12 @@ Root-only attribution (no DFS/backtracking; cuts count unique removed values wit
 - 1, f=0: 6553→4726; backward-path cuts 1827, matching cuts 0.
 - 1, f=0.75: 6553→366; backward-path cuts 5311, matching cuts 876.
 
+The new gate and Eye daemon sessions charge 13.769machine minutes at the conservative2×wall upper bound. Including that upper bound, total charge is 76.944/130machine minutes. The historical small_key_gate began before this task and remains separately accounted.
+
 ## Preservation and reproduction
 
 Historical code, source commitments and receipts are unchanged; REUSE_PINS_SUPPLEMENT and INDEPENDENT_CHECK give separate checks. All new code/data/tmp/cache/bulk are in this clone under owned paths. An initial unchanged942utility import created four empty setup directories outside task-owned paths;PATH_SETUP_CORRECTION records their empty-only removal and the generated-path-only loader repair. No file/source/result was written there. No private fixture/scratch search, historical Eye answer, game/save/Steam/login, global package, external research post/contact, other-process action, system/power setting or event/power log was accessed. No other clone or long-job working copy was changed. Shared IDEAS/README/AGENTS/maps and other pending files are untouched. Stage2–4 never read/hash/fit Eye arrays. Closeout manifests do not reread/hash target-input bulk; authorized-stage receipts retain those commitments.
 
 Reproduce synthetic work only in NEW owned output paths: m62d948_gate.py prepare/execute (never replay m62d948_eye.py);jlp948_build.py,clang++ -O3 -std=c++17jlp948_native.cpp andjlp948_audit.cpp;jlp948_check.py;jlp948_sound_finalize.py;jlp948_run.py prepare/anchor;jlp948_independent.py. Python3.12,numpy,scipy,z3,clang++ suffice. Use repository-local TMPDIR/cache and one numerical worker; frozen inputs/outputs are one-shot. Detailed JSON receipts and ignored-bulk manifest are under results/joint_labelprop_20261102/. No research-map build runs in this side lane.
 
-NEXT: Develop initial-label propagation that uses joint plaintext-equality constraints across card paths, starting from the two failed fully supplied-action/readers plants.
+NEXT: Propagate plaintext-letter domains shared by repeated-passage equality classes into the card-path label cuts, then test fresh supplied-action/reader plants.

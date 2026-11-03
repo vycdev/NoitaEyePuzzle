@@ -41,6 +41,9 @@ def _run(stage):
     start=datetime.datetime.fromisoformat(read(ROOT/'results/joint_labelprop_20261102/START.json')['start_utc'])
     if (datetime.datetime.now(datetime.timezone.utc)-start).total_seconds()<=12000:
      z=read(result);write(R/'L1_EYE_RESULT.json',z);row.update(label='EYE_CANDIDATE'if z['label']=='EYE_CANDIDATE_TIER2'else z['label'],eye_result=z)
+     if z.get('complete'):
+      from jlp948_eyecollect import collect as replay_eye_coverage
+      row['coverage_replay']=replay_eye_coverage(current['clone'])
      if z.get('accepted_keys',0):
       from jlp948_a30load import bootstrap
       bootstrap()
