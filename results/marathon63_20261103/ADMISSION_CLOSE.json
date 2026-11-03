@@ -1,0 +1,83 @@
+{
+  "all_initial_survivors_admitted": true,
+  "budget_seconds": 7800,
+  "charged_machine_seconds": 484.6116757518612,
+  "fresh_correction_additional_forecast_seconds": 1440,
+  "no_budget_incomplete_cells": true,
+  "reserve_seconds": 1500,
+  "rows": [
+    {
+      "forecast_seconds": 920,
+      "gate_status": "COMPLETED",
+      "incomplete": false,
+      "measured_call_and_saved_recount_seconds": 77.79901312314905,
+      "model": "D1",
+      "unused_reservation_seconds": 842.200986876851
+    },
+    {
+      "forecast_seconds": 920,
+      "gate_status": "COMPLETED",
+      "incomplete": false,
+      "measured_call_and_saved_recount_seconds": 83.0349985845387,
+      "model": "G1",
+      "unused_reservation_seconds": 836.9650014154613
+    },
+    {
+      "forecast_seconds": 920,
+      "gate_status": "COMPLETED",
+      "incomplete": false,
+      "measured_call_and_saved_recount_seconds": 5.164320084732026,
+      "model": "V1",
+      "unused_reservation_seconds": 914.835679915268
+    },
+    {
+      "forecast_seconds": 920,
+      "gate_status": "COMPLETED",
+      "incomplete": false,
+      "measured_call_and_saved_recount_seconds": 25.87326808227226,
+      "model": "G2",
+      "unused_reservation_seconds": 894.1267319177277
+    },
+    {
+      "forecast_seconds": 920,
+      "gate_status": "COMPLETED",
+      "incomplete": false,
+      "measured_call_and_saved_recount_seconds": 67.23262846213765,
+      "model": "D2",
+      "unused_reservation_seconds": 852.7673715378623
+    },
+    {
+      "forecast_seconds": 320,
+      "gate_status": "NOT_ADMITTED_FIVE_GATE_QUOTA",
+      "incomplete": false,
+      "measured_call_and_saved_recount_seconds": 0.6379147942643613,
+      "model": "V2",
+      "unused_reservation_seconds": 319.36208520573564
+    },
+    {
+      "forecast_seconds": 320,
+      "gate_status": "NOT_ADMITTED_FIVE_GATE_QUOTA",
+      "incomplete": false,
+      "measured_call_and_saved_recount_seconds": 8.76265833270736,
+      "model": "DG",
+      "unused_reservation_seconds": 311.23734166729264
+    },
+    {
+      "forecast_seconds": 320,
+      "gate_status": "NOT_ADMITTED_FIVE_GATE_QUOTA",
+      "incomplete": false,
+      "measured_call_and_saved_recount_seconds": 3.1654077926650643,
+      "model": "PN",
+      "unused_reservation_seconds": 316.83459220733494
+    },
+    {
+      "forecast_seconds": 320,
+      "gate_status": "NOT_ADMITTED_FIVE_GATE_QUOTA",
+      "incomplete": false,
+      "measured_call_and_saved_recount_seconds": 6.306981207570061,
+      "model": "R1",
+      "unused_reservation_seconds": 313.69301879242994
+    }
+  ],
+  "scope": "Original160s per-cell pilot reservation plus160s fresh-control correction. Top5 add400s gate and200s Eye. Settled calls release their reservation. Per-cell subtotal excludes some globally charged preparation/proof recount overhead; MACHINE.jsonl remains the authoritative inclusive cap."
+}
