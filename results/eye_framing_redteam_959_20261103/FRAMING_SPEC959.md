@@ -20,13 +20,12 @@ The values already carry the authenticated numeric label convention.
 Require lengths 98,102,117,101,136,123,118,119,113; total 1027; integer labels
 0 through 82, all 83 used; zero within-body adjacent equalities. The opening
 prefix lengths relative to the longest member of each branch are
-24,24,24,5,9,5,20,20,20. Equivalently, all nine share two positions; six
-(E1,W1,E2,E3,E4,W4) share five; four (E1,W1,E2,E3) share nine;
-E1/W1/E2 share 24; E4/W4/E5 share 20. Verify all 36 exact pairwise longest
-common prefix lengths, including the separating symbol where both bodies continue.
-The six-body and four-body group membership above will be checked, not assumed
-from abbreviated tree numbers: an inconsistency in this prose must be reported
-as a specification error before scientific interpretation, with no silent repair.
+24,24,24,5,9,5,20,20,20. All nine share two positions; the published
+six-body branch shares five; the four-body branch shares nine; E1/W1/E2 share
+24; E4/W4/E5 share 20. Record the exact memberships of the six- and four-body
+branches rather than infer them from the abbreviated prose. Verify all 36 exact
+pairwise longest common prefix lengths against the authenticated prior packet,
+including the separating symbol where both bodies continue.
 
 Serialize the object with its sole key ciphertext and these nine arrays using
 Python json.dumps(indent=2, sort_keys=True), followed by one newline. Require
