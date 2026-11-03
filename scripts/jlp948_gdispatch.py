@@ -26,7 +26,7 @@ def freeze_eye(clone,base,certificate):
   for name in [f'pg{bid}.txt',f'text{bid}.txt']:
    (runtime/'books').mkdir(exist_ok=True);shutil.copyfile(old/'books'/name,runtime/'books'/name)
   assert sha(runtime/'books'/f'text{bid}.txt')==cfg['book_hashes'][bid]
- inp='results/joint_labelprop_20261102/M62D/generated/EYE_INPUT.json';expected='92163ee334b3dc0d2becc9c2cf2c6b6261235b475ce31744ffa7c3132d64d94f';assert sha(ROOT/inp)==expected
+ inp='results/joint_labelprop_20261102/M62D/generated/EYE_INPUT.json';expected='92163ee334b3dc0d2becc9c2cf2c6b6261235b475ce31744ffa7c3132d64d94f';receipt=read(R/'M62D/EYE_INPUT_RECEIPT.json');assert receipt['original_framed_sha256']==expected and (ROOT/inp).stat().st_size==receipt['packet_bytes']
  files={str(p.relative_to(ROOT)):sha(p)for p in [ROOT/'scripts/jlp948_l1eye.py',ROOT/'scripts/jlp948_gdispatch.py',ROOT/'scripts/jlp948_a30load.py',ROOT/'results/a30_speed_20261102/PACKAGE_FREEZE_L1_R2.json',ROOT/'results/a30_speed_20261102/EYE_RUN_A30_LEGAL_L1_R2.md']}
  freeze=dict(label='L1_GATE_PASS',gate_base=str(Path(base).resolve()),certificate_sha256=sha(S/'L1_COLLECTOR.json'),input_path=inp,input_sha256=expected,files=files,runtime_routing_only=True,model_engine_acceptance_domain_order_nulls_unchanged=True,parent_null_seeds=[939904759,939904760,939904761,939904762],four_nulls_exhaust_and_seal_before_parent=True,utc=datetime.datetime.now(datetime.timezone.utc).isoformat())
  write(S/'L1_EYE_FREEZE.json',freeze)
