@@ -1,0 +1,9 @@
+# Reproduction and preservation
+
+Use/Users/vycdev/eyeloop/venv/bin/python. Inputs and source hashes are inPINS.json,SOURCES.json,BUILD.json. All scientific settings and seeds are committed. Regenerate synthetic work only in a freshDNAM961_REPRO_ID area withDNAM961_REPRO_START_UTC set, retaining the same pins. Run dnam961_stage0.py, dnam961_cells.py, dnam961_build.py, dnam961_sources.py, dnam961_controls.py, dnam961_pilots.py run/grade, and dnam961_groupcheck.py in dependency order. Gate protocols precede generation; all8outputs precede grade. The exact sufficient duplicate-key class proof is inGROUP_COMPRESSION.json.
+
+The executed rolling pipeline used dnam961_gates.py, then per-batch dnam961_eye.py freeze, staged artifact check,commit,push,and only then dnam961_eye.py run. Further admission used dnam961_moregates.py followed by dnam961_repair_progress.py. Never rerun a completed Eye cell; prior actual-input passes and seeds are immutable historical results, not a reproducible experiment license. Each batch release commit is inEYE_RESULTS_BATCH*.json.
+
+Second tier uses dnam961_t2.py freeze/build/run, then dnam961_t2_eye.py freeze,commit,push,run. Only copied task-owned950/951runners are called. Fresh work usesSOURCES_R2.json,dnam961_fresh_sources.py,dnam961_continue_gates.pyanddnam961_eye_r2.py. Original synthetics can be replayed only as historical controls, not new fresh-source gate evidence. All public books and inherited946v3training resources are hashed. Original A27gates reused1540and are invalid; the corrected pool replaces it with1550. SOURCE_REUSE_IMPACT.json preserves the eight uncredited Eye observations. Corrected gates use new96129seeds; affected Eye cells are never rerun.
+
+Closeout runs dnam961_recount.py and dnam961_close.py. Bulk inputs, answers, all keys, binaries and corpora remain ignored withBULK_MANIFEST.json. REQUEST_DRAFT files are unsubmitted handoffs; no live queue request is created.
