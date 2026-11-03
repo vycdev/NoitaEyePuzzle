@@ -1,3 +1,23 @@
+<!-- step957 a27-final -->
+## Daily summary — November 3, 2026 (UTC), step957
+
+We tested the remaining English short rules in their frozen order and used measured costs to decide whether each would fit.
+Every rule had to pass artificial recovery tests and separate checks of its search program before it could be tried on the Eye messages.
+Each permitted Eye search followed a published rule-specific freeze and four matching shuffled controls.
+No readable Eye text appeared in the completed searches, and tests deferred for time remain open.
+The remaining rules now have an offline book package and measured forecasts for the long-job slot.
+
+## Step957 — Final English short-rule attempts
+
+|Date / tier / ID|Hypothesis and test|Result|Scope|
+|---|---|---|---|
+|2026-11-03 / Tier1 /957-H2|Unchanged946 A27 gate;947 runner validation, pushed freeze then single base933/affine Eye attempt if earned.|NOTHING / A27_GATE_PASS; plants [1027, 1027, 1027, 1027]; gate nulls [0, 0, 0, 0]; RUNNER_VALIDATED; EYE_EMPTY; Eye nulls [0, 0, 0, 0].|[Report](A27_EYE_RUN_FINAL_20261103.md); exact finite rule only; deferred tests earn no exclusion or gate credit.|
+|2026-11-03 / Tier1 /957-T1|Unchanged946 A27 gate;947 runner validation, pushed freeze then single base933/affine Eye attempt if earned.|NOTHING / A27_GATE_PASS; plants [1027, 1027, 1027, 1027]; gate nulls [0, 0, 0, 0]; RUNNER_VALIDATED; EYE_EMPTY; Eye nulls [0, 0, 0, 0].|[Report](A27_EYE_RUN_FINAL_20261103.md); exact finite rule only; deferred tests earn no exclusion or gate credit.|
+|2026-11-03 / Tier1 /957-H3|Unchanged946 A27 gate;947 runner validation, pushed freeze then single base933/affine Eye attempt if earned.|UNCLEAR / DEFERRED_TO_SLOT; plants None; gate nulls None; NOT_RUN; NOT_AUTHORIZED; Eye nulls None.|[Report](A27_EYE_RUN_FINAL_20261103.md); exact finite rule only; deferred tests earn no exclusion or gate credit.|
+|2026-11-03 / Tier1 /957-B2|Unchanged946 A27 gate;947 runner validation, pushed freeze then single base933/affine Eye attempt if earned.|UNCLEAR / DEFERRED_TO_SLOT; plants None; gate nulls None; NOT_RUN; NOT_AUTHORIZED; Eye nulls None.|[Report](A27_EYE_RUN_FINAL_20261103.md); exact finite rule only; deferred tests earn no exclusion or gate credit.|
+
+<!-- /step957 a27-final -->
+
 <!-- step952 a27-rest -->
 ## Daily summary — November 3, 2026 (UTC), step952
 
@@ -21648,3 +21668,87 @@ Step955 finished the four leftover Marathon63 gates and their single Eye runs; n
 |2026-11-03 / Tier1 / step955-GXD|G1 + eight ligatures; finite unknown-key decode attempt.|PILOT_FAILS; gate not admitted; no Eye run; [report](M63_REST_CYCLEWALK_20261103.md).|
 |2026-11-03 / Tier1 / step955-GXR|G2 + twin-letter punch; finite unknown-key decode attempt.|PILOT_RECOVERS; 4/4 GATE_PASSES; EYE_EMPTY; [report](M63_REST_CYCLEWALK_20261103.md).|
 |2026-11-03 / Tier1 / step955-GXH|G1 + post-header triangular body gear; finite unknown-key decode attempt.|PILOT_RECOVERS; 4/4 GATE_PASSES; EYE_EMPTY; [report](M63_REST_CYCLEWALK_20261103.md).|
+
+
+# Step954 Tier1 rows
+
+The A30 short-rule queue was completed using the unchanged offline step 942 packages, exact planted recovery and certified null-first single Eye runs. Seven M62 A30 ports were tested: four failed tightness and stopped, while D1, D2 and D4 passed exact gates and returned no legal or readable Eye text.
+
+|Idea|Expected observation / test|Result|Numerical receipt|
+|---|---|---|---|
+|954 A30 H3 R2 legality|Frozen gate then one earned Eye run|NOTHING|4/4plants;4/4nulls;EYE_EMPTY|
+|954 A30 H2 R2 legality|Frozen gate then one earned Eye run|NOTHING|4/4plants;4/4nulls;EYE_EMPTY|
+|954 A30 B3 R2 legality|Frozen gate then one earned Eye run|NOTHING|4/4plants;4/4nulls;EYE_EMPTY|
+|954 A30 T1 R2 legality|Frozen gate then one earned Eye run|NOTHING|4/4plants;4/4nulls;EYE_EMPTY|
+|954 A30 B2 R2 legality|Frozen gate then one earned Eye run|NOTHING|4/4plants;4/4nulls;EYE_EMPTY|
+|954 M62 K1 A30|2plant/2null tightness then4plant/4null gate|UNCLEAR|A30_LOOSE;no gate;no Eye authorization|
+|954 M62 K2 A30|2plant/2null tightness then4plant/4null gate|UNCLEAR|A30_LOOSE;no gate;no Eye authorization|
+|954 M62 R1 A30|2plant/2null tightness then4plant/4null gate|UNCLEAR|A30_LOOSE;no gate;no Eye authorization|
+|954 M62 R2 A30|2plant/2null tightness then4plant/4null gate|UNCLEAR|A30_LOOSE;no gate;no Eye authorization|
+|954 M62 D1 A30|2plant/2null tightness then4plant/4null gate|NOTHING|A30_TIGHT;GATE_PASSES;EYE_EMPTY|
+|954 M62 D2 A30|2plant/2null tightness then4plant/4null gate|NOTHING|A30_TIGHT;GATE_PASSES;EYE_EMPTY|
+|954 M62 D4 A30|2plant/2null tightness then4plant/4null gate|NOTHING|A30_TIGHT;GATE_PASSES;EYE_EMPTY|
+
+Scope: finite keyword models and framing only; no new cipher SIGNAL or family exclusion. Report: [A30 queue and M62 A30](A30_QUEUE_M62A30_20261103.md).
+
+
+Eight new cycle-walk geometries were frozen, 8 passed the owner gate, and 8 authorized Eye runs were empty. The preregistered family reading was FAMILY_LIKE_NULLS; results exclude only the frozen finite key domains and framing.
+
+|Tier|ID|Idea|Result|Receipt|
+|---|---|---|---|---|
+|1|CWG956_P27|CHANGES_EARLY cycle-walk geometry|4/4 GATE_PASSES; EYE_EMPTY; body5=7, tail=1.0|notes/CYCLEWALK_GEOMETRY_20261103.md|
+|1|CWG956_P30|CHANGES_EARLY cycle-walk geometry|4/4 GATE_PASSES; EYE_EMPTY; body5=9, tail=0.2727272727272727|notes/CYCLEWALK_GEOMETRY_20261103.md|
+|1|CWG956_P41|CHANGES_EARLY cycle-walk geometry|4/4 GATE_PASSES; EYE_EMPTY; body5=6, tail=1.0|notes/CYCLEWALK_GEOMETRY_20261103.md|
+|1|CWG956_PS|CHANGES_EARLY cycle-walk geometry|4/4 GATE_PASSES; EYE_EMPTY; body5=7, tail=0.9696969696969697|notes/CYCLEWALK_GEOMETRY_20261103.md|
+|1|CWG956_GA|CHANGES_EARLY cycle-walk geometry|4/4 GATE_PASSES; EYE_EMPTY; body5=10, tail=0.42424242424242425|notes/CYCLEWALK_GEOMETRY_20261103.md|
+|1|CWG956_GB|CHANGES_EARLY cycle-walk geometry|4/4 GATE_PASSES; EYE_EMPTY; body5=9, tail=0.5151515151515151|notes/CYCLEWALK_GEOMETRY_20261103.md|
+|1|CWG956_LI|CHANGES_EARLY cycle-walk geometry|4/4 GATE_PASSES; EYE_EMPTY; body5=7, tail=0.7878787878787878|notes/CYCLEWALK_GEOMETRY_20261103.md|
+|1|CWG956_BW|KEEPS_G1_EARLY cycle-walk geometry|4/4 GATE_PASSES; EYE_EMPTY; body5=13, tail=0.030303030303030304|notes/CYCLEWALK_GEOMETRY_20261103.md|
+|1|CWG956_FAMILY|Seven changed-early geometries; frozen max depth statistic|FAMILY_LIKE_NULLS; conditional null coupling, no cipher SIGNAL|results/cyclewalk_geometry_956_20261103/FAMILY_RESULT.json|
+
+
+Sixteen historical-machine adaptations were frozen (8 NEW/8 FIRST_GATE); five fail hard facts, ten pass four-plant recovery gates, and one fails its pilot. All ten authorized Eye runs and their40 control nulls are empty;320 report-only null placements and independent censuses are complete.
+
+|Date / tier / ID|Hypothesis and test|Result and numbers|Scope / receipt|
+|---|---|---|---|
+|2026-11-03 / Tier1 / 958-AL|Alberti index-letter disk; FIRST_GATE; Selected row on each of two rings rotates by1+d when indexed by the plaintext rank. Paid domain181,521 keys/17.470bits.|EYE_EMPTY; hard4 cases; PILOT_RECOVERS 2/2; GATE_PASSES 4/4; Eye legal0.|Finite declared key domain and artificial source seams only; no family exclusion or cipher SIGNAL. [Report](MARATHON64_20261103.md).|
+|2026-11-03 / Tier1 / 958-BE|Bellaso reciprocal tableau; NEW; Each row reflects its column as r+2d+row-column modulo row width. Paid domain181,521 keys/17.470bits.|EYE_EMPTY; hard4 cases; PILOT_RECOVERS 2/2; GATE_PASSES 4/4; Eye legal0.|Finite declared key domain and artificial source seams only; no family exclusion or cipher SIGNAL. [Report](MARATHON64_20261103.md).|
+|2026-11-03 / Tier1 / 958-TR|Trithemius progressive table; NEW; Rotate a rank-selected prefix of the reader/nonreader list by1+d. Paid domain181,521 keys/17.470bits.|EYE_EMPTY; hard4 cases; PILOT_RECOVERS 2/2; GATE_PASSES 4/4; Eye legal0.|Finite declared key domain and artificial source seams only; no family exclusion or cipher SIGNAL. [Report](MARATHON64_20261103.md).|
+|2026-11-03 / Tier1 / 958-WH|Wheatstone geared pointers; FIRST_GATE; Each ring rotates1+floor(r/3)+d, then exchanges a letter-selected pair of teeth. Paid domain181,521 keys/17.470bits.|EYE_EMPTY; hard4 cases; PILOT_RECOVERS 2/2; GATE_PASSES 4/4; Eye legal0.|Finite declared key domain and artificial source seams only; no family exclusion or cipher SIGNAL. [Report](MARATHON64_20261103.md).|
+|2026-11-03 / Tier1 / 958-HE|Hebern rotor stack; FIRST_GATE; Reader sites are3x3x3: turn one letter-selected axis, then shear the next. Nonreader7x8 uses two reversible shears. Paid domain181,521 keys/17.470bits.|EYE_EMPTY; hard4 cases; PILOT_RECOVERS 2/2; GATE_PASSES 4/4; Eye legal0.|Finite declared key domain and artificial source seams only; no family exclusion or cipher SIGNAL. [Report](MARATHON64_20261103.md).|
+|2026-11-03 / Tier1 / 958-EN|Enigma reflector and rotor conjugation; NEW; Conjugate index reversal by a cubic-sort rotor shifted r+d, separately on both rings. Paid domain181,521 keys/17.470bits.|EYE_EMPTY; hard4 cases; PILOT_RECOVERS 2/2; GATE_PASSES 4/4; Eye legal0.|Finite declared key domain and artificial source seams only; no family exclusion or cipher SIGNAL. [Report](MARATHON64_20261103.md).|
+|2026-11-03 / Tier1 / 958-JE|Jefferson/M-94 cylinder strips; NEW; In a rectangular ring, rotate every row by a row/rank-dependent offset, then shift all rows. Paid domain181,521 keys/17.470bits.|EYE_EMPTY; hard4 cases; PILOT_RECOVERS 2/2; GATE_PASSES 4/4; Eye legal0.|Finite declared key domain and artificial source seams only; no family exclusion or cipher SIGNAL. [Report](MARATHON64_20261103.md).|
+|2026-11-03 / Tier1 / 958-VI|VIC chain-addition board (1950s edge extension); NEW; Reader ternary triple undergoes two reversible a,b,c <- b,c,a+b+c+r+d rounds; nonreader7x8 uses double shears. Paid domain181,521 keys/17.470bits.|EYE_EMPTY; hard4 cases; PILOT_RECOVERS 2/2; GATE_PASSES 4/4; Eye legal0.|Finite declared key domain and artificial source seams only; no family exclusion or cipher SIGNAL. [Report](MARATHON64_20261103.md).|
+|2026-11-03 / Tier1 / 958-PF|Playfair rectangle cell rule; NEW; Swap opposite corners of a letter-selected rectangle in each of3x9 and7x8 boards. Paid domain181,521 keys/17.470bits.|EYE_EMPTY; hard4 cases; PILOT_RECOVERS 2/2; GATE_PASSES 4/4; Eye legal0.|Finite declared key domain and artificial source seams only; no family exclusion or cipher SIGNAL. [Report](MARATHON64_20261103.md).|
+|2026-11-03 / Tier1 / 958-BR|Broken rotor/clock puzzle; NEW; Compose one selected row shift, column shift, inverse row shift, inverse column shift. Paid domain181,521 keys/17.470bits.|EYE_EMPTY; hard4 cases; PILOT_RECOVERS 2/2; GATE_PASSES 4/4; Eye legal0.|Finite declared key domain and artificial source seams only; no family exclusion or cipher SIGNAL. [Report](MARATHON64_20261103.md).|
+|2026-11-03 / Tier1 / 958-M94|M-94 per-line strip offset; FIRST_GATE; Emit D0[(3r+q+(1+d)floor(t/9)) mod83]. Paid domain181,521 keys/17.470bits.|MECH_INCOMPATIBLE; hard4 cases; —; —; Eye legalnot authorized.|Finite declared key domain and artificial source seams only; no family exclusion or cipher SIGNAL. [Report](MARATHON64_20261103.md).|
+|2026-11-03 / Tier1 / 958-REG|Regular-step rotor; FIRST_GATE; Emit D0[(3r+q+(1+d)t) mod83]. Paid domain181,521 keys/17.470bits.|MECH_INCOMPATIBLE; hard4 cases; —; —; Eye legalnot authorized.|Finite declared key domain and artificial source seams only; no family exclusion or cipher SIGNAL. [Report](MARATHON64_20261103.md).|
+|2026-11-03 / Tier1 / 958-OUT|Ciphertext-driven index wheel; NEW; Emit current reader face y then rotate entire deck1+(y+d) mod82. Paid domain181,521 keys/17.470bits.|MECH_INCOMPATIBLE; hard4 cases; —; —; Eye legalnot authorized.|Finite declared key domain and artificial source seams only; no family exclusion or cipher SIGNAL. [Report](MARATHON64_20261103.md).|
+|2026-11-03 / Tier1 / 958-WD|Wadsworth/Wheatstone absolute pointer; FIRST_GATE; Advance output by positive cyclic distance to next rank plus floor(distance/(2+d)); emit. Paid domain181,521 keys/17.470bits.|PILOT_FAILS; hard4 cases; PILOT_FAILS 1/2; —; Eye legalnot authorized.|Finite declared key domain and artificial source seams only; no family exclusion or cipher SIGNAL. [Report](MARATHON64_20261103.md).|
+|2026-11-03 / Tier1 / 958-SC|Straddling checkerboard; FIRST_GATE; Emit one digit-face for every rank and a second prefix-face when rank>=8. Paid domain181,521 keys/17.470bits.|MECH_INCOMPATIBLE; hard4 cases; —; —; Eye legalnot authorized.|Finite declared key domain and artificial source seams only; no family exclusion or cipher SIGNAL. [Report](MARATHON64_20261103.md).|
+|2026-11-03 / Tier1 / 958-PAIR|Playfair pair rectangle; FIRST_GATE; Pair ranks on a9x9 board: same row shift columns1+d, same column shift rows1, otherwise exchange columns; last singleton literal. Paid domain181,521 keys/17.470bits.|MECH_INCOMPATIBLE; hard4 cases; —; —; Eye legalnot authorized.|Finite declared key domain and artificial source seams only; no family exclusion or cipher SIGNAL. [Report](MARATHON64_20261103.md).|
+
+
+Step959 independently rebuilds the authenticated framing, catches6/6 framing and3/3 null mutants, reproduces three empty censuses, and passes four M62 A30 owner gates followed by four empty Eye runs; no readable Eye text appeared. A broader1614-packet historical null audit preserves two strict83-label source-coverage HOLDs for old D4 synthetic controls, while every checked Eye-parent null is sound;957/958 live outputs were not read and the957 B2 slot package remains unpublished.
+
+|ID|Tier|Work|Result|Scope and limits|Evidence|
+|---|---|---|---|---|---|
+|959-FRAME|1|Independent written-spec rebuild and historical consumed-hash inventory|FRAMING_SOUND;6/6 mutants|One raw read; packet92163ee3 exact;109 completed933–956 runs;950 deliberately differs for K0 and records canonical hashes;957/958 live receipts not audited|notes/EYE_FRAMING_REDTEAM_20261103.md; results/eye_framing_redteam_959_20261103/FRAMING_RESULT.json; HISTORICAL_PACKET_HASHES.md|
+|959-NULL|1|Independent exhaustive detector/certificates for shared kernels and mask variants|HOLD: strict historical synthetic83-occupancy failures; actual Eye-parent law NULLS_SOUND|96 fresh builder/mask checks,48 distinct packets;3/3 mutants;1614 distinct historical nulls;948 D4 gate3 and954 D4 gate2 have82-label parents/nulls with exact histograms; do not regrade original gates or invalidate every Eye verdict|results/eye_framing_redteam_959_20261103/HISTORICAL_CONTROL_HOLDS.json; ALL_HISTORICAL_CERTIFICATES.json; NESTED948_CERTIFICATES.json|
+|959-REPLAY|1|New equations/censuses from written specs for933 C1,953 G1,956 BW|3/3 REPLAY_AGREES;0 keys|Six mechanical synthetic controls; exact recorded depth/slope matches; C1 completed once before report-only repair; no earlier Eye runner invoked|results/eye_framing_redteam_959_20261103/REPLAY959.md; REPLAY_RESUME959.md; REPLAY_RESULTS.json|
+|959-M62A30|1|Owner98%+equivalence gates for unchanged954 K1/K2/R1/R2 ports|All4/4 gates pass; all four single Eye runs EYE_EMPTY|Minimum1018/1027 for every legal text;30 texts/plant;30 keys except K2 fourth60;510 legal keys exactly reencrypt;16 gate+16 Eye nulls0; no extra Eye authorization remains|results/eye_framing_redteam_959_20261103/GATE959_RESULTS.json; GATE959_EQUIVALENCE.json; EYE959_RESULTS.json; FINAL_RECOUNT.json|
+|959-SLOT|1|Check957 B2 A27 package and owner long-job slot|NO_PACKAGE; slot idle|Neither required957 queue nor B2 draft on final origin; no request/copy access; no idle wait|results/eye_framing_redteam_959_20261103/SLOT_FINAL.json; QUEUE959.md|
+
+NEXT: Resolve the two historical D4 coverage holds against their frozen source contracts, without rerunning Eyes.
+
+
+# Step960 Tier1 rows
+
+All 48 frozen short-rule/layout cells are exactly output renamings; no DECK_NEW cell survives, so the explicit stop branch prevents pilots, new gates and Eye searches. This proves no new dynamics but does not transfer earlier empty results to the unsearched word-correlated naming families.
+
+|Idea|Test|Result|Scope / receipt|
+|---|---|---|---|
+|new1301 initial-deck variants|Eight layouts × six rules; A27/A30; universal face-renaming induction|Tier1 NOTHING for new dynamics; ALL_SAME_AS_NAMING|48 same / 0 new cells; 177,118,812 synthetic character checks; 0 errors; notes/INITIAL_DECK_VARIANTS_20261103.md|
+|new1255 / 923-U1 row-major affine|Derive induced h at fixed word; compare finite 951 maps; prove seven-column alias|Tier1 UNCLEAR for unsearched naming recovery; no Eye exclusion|Correlated naming; no fresh gate or Eye run; results/initial_deck_960_20261103/EQUIVALENCE.md|
+|960 engine/control preservation|Full 954 H3_P0 replay plus 949 native/Python recount|Tier1 CONTROL_PASS; no fresh gate credit|13,920,788,742 word completions; 296 keys; one exact 1,027-character text; 303,992 returned characters re-encrypted|
+|960 layout aliases|Exact affine transformations and keyword parameter quotient|Tier1 NOTHING for separate row/7-column families|ROW_MAJOR = COL7_ASC via m → 7m; 6/720 base column orders affine; KEYCOL6 has 3 route classes from 36 parameters|

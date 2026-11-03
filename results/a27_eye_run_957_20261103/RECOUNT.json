@@ -1,0 +1,159 @@
+{
+  "historical": [
+    "RECOUNT_B3_HISTORICAL.json",
+    "RECOUNT_L1_HISTORICAL.json"
+  ],
+  "independent_physical": true,
+  "new_rule_receipts": [
+    "RECOUNT_H2.json",
+    "RECOUNT_T1.json"
+  ],
+  "rows": [
+    {
+      "eye": "EYE_EMPTY",
+      "eye_nulls": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "gate": "A27_GATE_PASS",
+      "gate_nulls": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "plant_correct": [
+        1027,
+        1027,
+        1027,
+        1027
+      ],
+      "rule": "B3",
+      "runner": "RUNNER_VALIDATED",
+      "source_step": 947
+    },
+    {
+      "eye": "EYE_EMPTY",
+      "eye_nulls": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "gate": "A27_GATE_PASS",
+      "gate_nulls": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "plant_correct": [
+        1027,
+        1027,
+        1027,
+        1027
+      ],
+      "rule": "L1",
+      "runner": "RUNNER_VALIDATED",
+      "source_step": 952
+    },
+    {
+      "cost": {
+        "eye_elapsed": 211.30581591699956,
+        "gate_all_elapsed": 2338.181217833,
+        "gate_collect_elapsed": 1151.9633710419994,
+        "gate_label": "A27_GATE_PASS",
+        "gate_native_extra": 56.52006239597176,
+        "machine_seconds": 4138.615512562969,
+        "other_elapsed": 89.47569799999837,
+        "rule": "H2",
+        "runner_elapsed": 291.16934737500014,
+        "workers": 2
+      },
+      "eye": "EYE_EMPTY",
+      "eye_nulls": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "failed_conditions": [],
+      "gate": "A27_GATE_PASS",
+      "gate_nulls": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "plant_correct": [
+        1027,
+        1027,
+        1027,
+        1027
+      ],
+      "rule": "H2",
+      "runner": "RUNNER_VALIDATED",
+      "source_step": 957
+    },
+    {
+      "cost": {
+        "eye_elapsed": 243.08008441700076,
+        "gate_all_elapsed": 2608.2756091659994,
+        "gate_collect_elapsed": 1292.4396471250002,
+        "gate_label": "A27_GATE_PASS",
+        "gate_native_extra": 219.78985546595504,
+        "machine_seconds": 4963.082038423954,
+        "other_elapsed": 104.66497595799956,
+        "rule": "T1",
+        "runner_elapsed": 470.33298487499997,
+        "workers": 2
+      },
+      "eye": "EYE_EMPTY",
+      "eye_nulls": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "failed_conditions": [],
+      "gate": "A27_GATE_PASS",
+      "gate_nulls": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "plant_correct": [
+        1027,
+        1027,
+        1027,
+        1027
+      ],
+      "rule": "T1",
+      "runner": "RUNNER_VALIDATED",
+      "source_step": 957
+    },
+    {
+      "eye": "NOT_AUTHORIZED",
+      "eye_nulls": null,
+      "gate": "DEFERRED_TO_SLOT",
+      "gate_nulls": null,
+      "plant_correct": null,
+      "rule": "H3",
+      "runner": "NOT_RUN",
+      "source_step": 957
+    },
+    {
+      "eye": "NOT_AUTHORIZED",
+      "eye_nulls": null,
+      "gate": "DEFERRED_TO_SLOT",
+      "gate_nulls": null,
+      "plant_correct": null,
+      "rule": "B2",
+      "runner": "NOT_RUN",
+      "source_step": 957
+    }
+  ]
+}

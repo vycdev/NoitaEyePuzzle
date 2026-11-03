@@ -1,11 +1,9 @@
 # Noita Eye Messages
 
-**Unsolved; no readable Eye text or key recovered.** Step952: A27_PARTIAL.
+**Step957: A27_PARTIAL. No readable Eye text or accepted key in these A27 runs.**
 
-L1 passed its English A27 gate with four exact plants and empty nulls, then passed two synthetic runner checks. Its one authorized Eye run and four certified parent nulls exhausted empty. Historical B3 was independently recounted and remains EYE_EMPTY.
+The English A27 short-rule attempts are recorded in the [six-rule report](notes/A27_EYE_RUN_FINAL_20261103.md) and [summary](results/a27_eye_run_957_20261103/SUMMARY.json). Passing rules required synthetic recovery, separate runner checks, a pushed freeze and four empty matched nulls before one Eye search. Deferred rules have an [offline slot package](results/a27_eye_run_957_20261103/QUEUE957_A27.md).
 
-H2, T1, H3 and B2 remain deferred: the next rule’s 101.55 machine minute forecast exceeded the 93.55 minutes available after the required closeout reserve. A loop restart required one verification restart; no gate or Eye search was repeated. Exact counts, timing and the six-rule table are in the [report](notes/A27_EYE_RUN_REST_20261103.md) and [receipts](results/a27_eye_run_952_20261103/SUMMARY.json).
+The results cover the frozen rules, base933 framing and affine naming. No wider cipher family is excluded. [Ledger](notes/IDEAS.md), [research map](research-map.html).
 
-These results cover only the frozen rules, English alphabet, base framing and affine naming. No broad cipher family is excluded. [Ledger](notes/IDEAS.md), [research map](research-map.html).
-
-NEXT: Run and independently collect the frozen H2 A27 gate in lane 3, then validate its runner before one conditional Eye attempt.
+NEXT: Run and independently collect the frozen H3 A27 gate in the long-job slot, using the tested offline public-book package and its conditional Eye contract.
