@@ -25,7 +25,8 @@ Before the production raw reader: commit and push exact EYE_RUN951/EYE_FREEZE an
 ```sh
 $P scripts/naming951_eye.py run
 $P scripts/naming951_recount.py
-$P scripts/naming951_finish.py
+$P scripts/naming951_controlrecount.py
+$P scripts/naming951_close.py
 $P scripts/check_artifact_budget.py
 ```
 
