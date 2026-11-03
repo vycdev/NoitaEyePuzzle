@@ -21927,3 +21927,12 @@ I tested seven starting-deck layouts and the specified backlog; no readable Eye 
 |step961 T2 B2_O9|Complete the named 950/951 backlog cell with fresh gate and copied runner|NOTHING|GATE_PASSES; Eye EYE_EMPTY; [report](../DECK_NAMING_CELLS_20261103.md)|
 |step961 T2 H3_O1|Complete the named 950/951 backlog cell with fresh gate and copied runner|NOTHING|GATE_PASSES; Eye EYE_EMPTY; [report](../DECK_NAMING_CELLS_20261103.md)|
 |step961 T2 L1_PR|Complete the named 950/951 backlog cell with fresh gate and copied runner|NOTHING|GATE_PASSES; Eye EYE_EMPTY; [report](../DECK_NAMING_CELLS_20261103.md)|
+
+
+<!-- step966-fold notes/pending/step964_IDEAS_ROWS.md sha256:2c295a26b450cd3a3cc5f1b0b5dc3269884af53df9172d97a5142c64c3969786 -->
+|ID|Tier|Step964 result|Scope/next|
+|---|---|---|---|
+|new1281 B2|1|A27_GATE_PASS4/4exact1027;5/5gate nullsv3-empty. One pushed B2 Eye run EYE_EMPTY:0legal/0v3;four actual nulls0/0;729partitions and4,076,397,261settings each.|Frozen B2/A27/933/affine/v3 only; per-body depths unavailable; no new SIGNAL/Tier2. Do not rerun.|
+|new1302/new1307|1|PILOT_PASSES: exact83origin partition/6ground witnesses;4easy exact rungs, including L with one whole action unknown; negatives2UNSAT/4UNKNOWN plus83easy refutations; resume5=>7and7=>11, no finished repeats. K/KL20-minute true unknown calls both UNKNOWN.|JOB_REQUESTED joint_long_964_20261103,44h/2workers,K/KL/L on both fresh plants+2negatives; two capped cubes cached; synthetic only. Collect on termination; K solves=>new1312 shortest header, L/KL=>naming price, allcap=>rest formulation.|
+
+B2 recovered all four planted texts exactly, rejected all five gate nulls under unchanged v3, and its single Eye search and four matched nulls found no legal key or readable text. The synthetic cube harness passed its controls and resume checks, both 20-minute unknown K/KL calls remained UNKNOWN, and the 44-hour joint job was requested after publication and an idle-slot check.

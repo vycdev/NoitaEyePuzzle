@@ -8,6 +8,8 @@ The east-derived synthetic design test rejects only4/63runnable prior machines; 
 
 These are finite named-key and framing results; the broader cipher families remain open. The owner98%plus proven-equivalence recovery gate is unchanged.
 
+Step964’s [published handoff](notes/B2EYE_JOINTLONG_20261103.md) is folded with its original limits: B2 passes its frozen English gate4/4exact, all five gate nulls are v3-empty, and its single Eye run and four actual-parent nulls have0legal keys. Separate synthetic unknown K/KL pilots remain UNKNOWN after20minutes each; the requested44-hour joint job is synthetic-only and has no gate or Eye credit.
+
 [Ledger](notes/IDEAS.md), [research map](research-map.html).
 
 NEXT: Test paid naming and initial-state priors that broaden early legal support, using fresh synthetic controls before another marathon.

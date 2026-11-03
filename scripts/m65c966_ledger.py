@@ -47,4 +47,21 @@ NEXT: Test paid naming and initial-state priors that broaden early legal support
   if not any(e['path']==path for e in node['evidence']):node['evidence'].append(dict(path=path,label=label))
  mp.write_text(json.dumps(data,indent=2,ensure_ascii=False)+'\n');write(R/'LEDGER_UPDATE.json',dict(rows=len(lines)-2,daily_summary_full_sentences=5,existing_map_node='small-key-recovery-gate-controls',pending_fold=len(fold),AGENTS_unchanged=True));clock('stage5_ledger_checkpoint',pending=len(fold))
 
-if __name__=='__main__':main()
+def latefold():
+ clock('stage5_late_fold_before');p=ROOT/'notes/IDEAS.md';text=p.read_text();receipt=read(R/'LEDGER_FOLD.json');added=[]
+ for q in sorted((ROOT/'notes/pending').glob('*_IDEAS_ROWS.md')):
+  raw=q.read_text();h=sha(q);marker='step966-fold '+str(q.relative_to(ROOT))+' sha256:'+h
+  if marker not in text:text+='\n\n<!-- '+marker+' -->\n'+raw.rstrip()+'\n'
+  row=dict(path=str(q.relative_to(ROOT)),sha256=h,original_limits_preserved=True);receipt['rows'].append(row);added.append(row);q.unlink()
+ p.write_text(text)
+ receipt.update(origin_commit=subprocess.check_output(['git','rev-parse','origin/main'],text=True).strip(),step964_965_pending_present=any('step964_'in r['path']or'step965_'in r['path']for r in receipt['rows']),late_fold=True);write(R/'LEDGER_FOLD.json',receipt)
+ if any('step964_'in r['path']for r in added):
+  p=ROOT/'README.md';text=p.read_text();mark='[Ledger](notes/IDEAS.md), [research map](research-map.html).'
+  text=text.replace(mark,'Step964’s [published handoff](notes/B2EYE_JOINTLONG_20261103.md) is folded with its original limits: B2 passes its frozen English gate4/4exact, all five gate nulls are v3-empty, and its single Eye run and four actual-parent nulls have0legal keys. Separate synthetic unknown K/KL pilots remain UNKNOWN after20minutes each; the requested44-hour joint job is synthetic-only and has no gate or Eye credit.\n\n'+mark);p.write_text(text)
+  p=ROOT/'data/research-map.json';data=read(p);by={n['id']:n for n in data['nodes']};n=by['short-rule-map-screen'];n['observed']+=' Step966 lane1fold of published964: frozen B2/A27gate4/4exact1027,5/5gate nullsv3-empty; one pushed single Eye run and4actual-parent nulls0legal/0v3. All729partitions and4076397261settings exhausted per search. B2authorization consumed, no rerun.';n['limits']+=' Folded964 scope remains B2/A27/base933/affine/v3 only; no per-body depths or new SIGNAL/Tier2. Separate synthetic cube pilots remain UNKNOWN for K/KL after20minutes each; joint_long_964_20261103 was requested for44hours/2workers after publication and idle-slot check. Its result is not collected here and has0gate/Eyecredit.'
+  evidence=dict(path='notes/B2EYE_JOINTLONG_20261103.md',label='Published964 handoff: empty B2 Eye and synthetic-only joint request')
+  if not any(e['path']==evidence['path']for e in n['evidence']):n['evidence'].append(evidence)
+  p.write_text(json.dumps(data,indent=2,ensure_ascii=False)+'\n')
+ update=read(R/'LEDGER_UPDATE.json');update['pending_fold']=len(receipt['rows']);update['late_fold_rows']=added;write(R/'LEDGER_UPDATE.json',update);clock('stage5_late_fold_checkpoint',pending=len(added))
+
+if __name__=='__main__':latefold()if len(sys.argv)>1 and sys.argv[1]=='latefold'else main()

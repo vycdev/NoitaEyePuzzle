@@ -2,7 +2,7 @@
 
 No readable Eye text appeared. All five fresh legality-only gates passed, and all five earned single Eye runs were empty. The shared early-death class is equally common in matched nulls. Its synthetic design screen fails the requested power check, so Stage4 is not authorized.
 
-UTC start **2026-11-03T08:03:57+00:00**; checkpoint **2026-11-03T08:30:36.666128+00:00**. Awake **26.661/240 minutes**; conservative summed machine **9.321/200 minutes**. The never-sleep Mac contract makes elapsed UTC a conservative awake clock. All numerical work uses one worker and one numerical-library thread; slot status changed from finished to occupied during the run. No helper is left running.
+UTC start **2026-11-03T08:03:57+00:00**; checkpoint **2026-11-03T08:34:41.313190+00:00**. Awake **30.739/240 minutes**; conservative summed machine **9.321/200 minutes**. The never-sleep Mac contract makes elapsed UTC a conservative awake clock. All numerical work uses one worker and one numerical-library thread; slot status changed from finished to occupied during the run. No helper is left running.
 
 Stage0 passed105 frozen machine/runner/null/collector file checks, the authenticated framed packet SHA92163ee334b3dc0d2becc9c2cf2c6b6261235b475ce31744ffa7c3132d64d94f, and origin959 FRAMING_SOUND. Hash-only authentication preceded the first pushed content-access contract. No packet/framing failure occurred.
 
