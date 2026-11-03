@@ -1,3 +1,11 @@
+## Daily summary — November 3, 2026 (UTC), step 979
+
+We tested whether placing all guessed openings first and then choosing the message with the fewest possible next letters helps solve the artificial puzzles.
+The program passed its exact small tests and checks with the full answer supplied, and it caught all three planted mistakes.
+The new order kept some correct guesses longer, but searches with no guessed opening still lost the right text very early and recovered no complete message.
+All twelve tested rule and alphabet combinations remained weak within their tested limits, so no fresh recovery gate or Eye search ran and no readable text appeared.
+The separate exact search also found no qualifying result, so we will keep this approach paused and choose a different cipher family.
+
 ## Daily summary — November3,2026 (UTC), step977
 
 We tested whether a language model can fill missing opening guesses for six short puzzle rules with freely named symbols.
@@ -22151,3 +22159,87 @@ Full report: `notes/TIED_ONE_CLOCK_CRIB_20261103.md`; compact receipts: `results
 |2026-11-03 /Tier1 /new1332-B2-A30|A character language prior replaces the missing crib under a free83-label naming.|B1024/16384,8s/call;2plants at1x/0x,2structural nulls and2wrong-menu cribs per plant per width.|NOTHING /BEAM_WEAK;0full legal outputs; no98%recoveries, gate or Eye access.|Finite beam/pilot only; no family exclusion. [Report](FREE_NAMING_BEAM_20261103.md).|
 |2026-11-03 /Tier1 /new1332-controls|The language beam preserves exact puzzle legality and ranks only legal prefixes.|24exact set comparisons/9216tuples,24truth-forced legality paths,3faults; independent physical recount.|CONTROLS_PASS /RECOUNT_PASS; models and original972pins preserved.|Truth control supplies word and text; no recovery credit. [Recount](../results/fn_beam_977_20261103/RECOUNT.json).|
 |2026-11-03 /Tier1 /new1328-NEXT status after977|A pure passage-tie rule may eventually add constraints.|HELD_LOW;973ties bite only at later copies;977loses truth early.|No new tie search; existing impure-rule limits preserved.|A future task needs fresh purity controls and useful earlier propagation; no automatic restart.|
+
+
+An independently written solver reproduced all 19 exhaustive doubled-opening plant results and all 739 empty companion calls; 72 finite exact-set controls and three injected fault checks passed. The shared openings yielded no exhaustive recovery within 60/600-second caps, so no fresh gate or Eye run was eligible and the 40-hour request is NO_GO because its completion cost lacks a supported forecast.
+
+|Tier|ID|Test|Result|Evidence|
+|---|---|---|---|---|
+|1|976-engine|Independent joint word/naming engine; exact 972 set replay|REPLICATES; 19 sets/23 witnesses, 739 empties; 0 cipher SIGNAL|[report](FREE_NAMING_REDTEAM_20261103.md)|
+|1|976-T1-A27|Free 83-label naming; 151 shared-opening letters; two plants|UNCLEAR — 1X_CAPPED; 0/2 exhaustive;60/60s caps|[cell receipt](../results/fn_redteam_976_20261103/CELL_TABLE976.json)|
+|1|976-T1-A30|Free 83-label naming; 151 shared-opening letters; two plants|UNCLEAR — 1X_CAPPED; 0/2 exhaustive;60/60s caps|[cell receipt](../results/fn_redteam_976_20261103/CELL_TABLE976.json)|
+|1|976-H2-A27|Free 83-label naming; 151 shared-opening letters; two plants|UNCLEAR — 1X_CAPPED; 0/2 exhaustive;600/600s caps|[cell receipt](../results/fn_redteam_976_20261103/CELL_TABLE976.json)|
+|1|976-H2-A30|Free 83-label naming; 151 shared-opening letters; two plants|UNCLEAR — 1X_CAPPED; 0/2 exhaustive;60/60s caps|[cell receipt](../results/fn_redteam_976_20261103/CELL_TABLE976.json)|
+|1|976-H3-A27|Free 83-label naming; 151 shared-opening letters; two plants|UNCLEAR — 1X_CAPPED; 0/2 exhaustive;600/600s caps|[cell receipt](../results/fn_redteam_976_20261103/CELL_TABLE976.json)|
+|1|976-H3-A30|Free 83-label naming; 151 shared-opening letters; two plants|UNCLEAR — 1X_CAPPED; 0/2 exhaustive;60/60s caps|[cell receipt](../results/fn_redteam_976_20261103/CELL_TABLE976.json)|
+|1|976-B3-A27|Free 83-label naming; 151 shared-opening letters; two plants|UNCLEAR — 1X_CAPPED; 0/2 exhaustive;60/60s caps|[cell receipt](../results/fn_redteam_976_20261103/CELL_TABLE976.json)|
+|1|976-B3-A30|Free 83-label naming; 151 shared-opening letters; two plants|UNCLEAR — 1X_CAPPED; 0/2 exhaustive;60/60s caps|[cell receipt](../results/fn_redteam_976_20261103/CELL_TABLE976.json)|
+|1|976-L1-A27|Free 83-label naming; 151 shared-opening letters; two plants|UNCLEAR — 1X_CAPPED; 0/2 exhaustive;60/60s caps|[cell receipt](../results/fn_redteam_976_20261103/CELL_TABLE976.json)|
+|1|976-L1-A30|Free 83-label naming; 151 shared-opening letters; two plants|UNCLEAR — 1X_CAPPED; 0/2 exhaustive;60/60s caps|[cell receipt](../results/fn_redteam_976_20261103/CELL_TABLE976.json)|
+|1|976-B2-A27|Free 83-label naming; 151 shared-opening letters; two plants|UNCLEAR — 1X_CAPPED; 0/2 exhaustive;60/60s caps|[cell receipt](../results/fn_redteam_976_20261103/CELL_TABLE976.json)|
+|1|976-B2-A30|Free 83-label naming; 151 shared-opening letters; two plants|UNCLEAR — 1X_CAPPED; 0/2 exhaustive;60/60s caps|[cell receipt](../results/fn_redteam_976_20261103/CELL_TABLE976.json)|
+|1|976-fresh-gate|Conditional fresh ladder, owner gate and actual-input run|NOT_ELIGIBLE; no qualifying cell; no Eye read/hash/fit|[report](FREE_NAMING_REDTEAM_20261103.md)|
+|1|976-new1327|Reprice 40h long-job proposal using independent 1x/node costs|NO_GO;capacity is not a supported completion forecast; not submitted|[price](../results/fn_redteam_976_20261103/REQUEST_DRAFT_976.json)|
+
+
+# Step 978 — lane 2 pending Tier 1 rows
+
+With a one-minute cap, the unchanged exact puzzle solver recovered three of four fresh texts with one and a half times the opening text, and none with the opening text alone. The language-ordered search recovered none of the tested texts with one opening, half an opening or no opening; no Eye packet was read, hashed or fitted.
+
+| Step | Hypothesis | Test | Result | Numerical receipt |
+|---|---|---|---|---|
+| 978a | The exact TIED_ONE solver needs less than twice the shared openings. | Sixteen fresh plants plus matched wrong cribs and kernel nulls, frozen V3 at 60 s. | UNCLEAR for Eyes. | 2x 2/4; 1.5x 3/4; 1x 0/4; 0.5x 0/4; L*_exact=1.5x. |
+| 978b | Public-book character ordering can supply missing opening letters in complete exact search. | Frozen order 4/5 models, discrepancy DFS, historical and fresh cohorts with matched controls. | LM_WEAK; capped search remains UNKNOWN for exclusion. | See PILOT_RESULTS.json for every cap/rung/cohort denominator and budget-unrun cell. |
+| 978c | Ordering preserves puzzle legality and completeness. | Reduced full-set enumeration, four historical 2x key comparisons, three injected faults, separate replay. | Controls PASS; RECOUNT_PASS. | 20 cases / 8,678,400 tuples; 3/3 faults caught; 148 sealed outputs independently recounted. |
+| 978d | Local letter ranks identify the true search path. | Twelve post-pilot planted-answer traces; no recovery credit. | Local ordering is insufficient at the tested caps. | Median first-unknown rank 6, range 1–24; 12/108 rank first; 0–196 language discrepancies; physical branching remains. |
+
+Full report: `notes/LM_TIED_ONE_20261103.md`; compact receipts: `results/lm_tied_one_978_20261103/`.
+
+
+# Step980 / Marathon68 side-lane handoff
+
+The crib-shape pilot tested 600 calls and found 12 MENU_READY cells; the frozen form menus contain 2,000 real entries and 200 matched decoys per alphabet. The fresh owner gate is blocked by unavailable permitted source provenance for steps 978–979, so no Eye input or run occurred.
+
+|ID|Tier|Hypothesis / test|Result|Numerical scope|
+|---|---|---|---|---|
+|M68-T1-A27|1|Long shared-opening continuation under free naming of 83 glyphs; five frozen shapes, 2 truths/shape and 8 wrong controls|UNCLEAR: MENU_READY; S*=SEW|Known=283; wrong median=0.020161 s; gate blocked; 0 Eye calls|
+|M68-T1-A30|1|Long shared-opening continuation under free naming of 83 glyphs; five frozen shapes, 2 truths/shape and 8 wrong controls|UNCLEAR: MENU_READY; S*=S15|Known=228; wrong median=0.018111 s; gate blocked; 0 Eye calls|
+|M68-H2-A27|1|Long shared-opening continuation under free naming of 83 glyphs; five frozen shapes, 2 truths/shape and 8 wrong controls|UNCLEAR: MENU_READY; S*=SE|Known=223; wrong median=0.019222 s; gate blocked; 0 Eye calls|
+|M68-H2-A30|1|Long shared-opening continuation under free naming of 83 glyphs; five frozen shapes, 2 truths/shape and 8 wrong controls|UNCLEAR: MENU_READY; S*=SE|Known=223; wrong median=0.021714 s; gate blocked; 0 Eye calls|
+|M68-H3-A27|1|Long shared-opening continuation under free naming of 83 glyphs; five frozen shapes, 2 truths/shape and 8 wrong controls|UNCLEAR: MENU_READY; S*=SE|Known=223; wrong median=0.093943 s; gate blocked; 0 Eye calls|
+|M68-H3-A30|1|Long shared-opening continuation under free naming of 83 glyphs; five frozen shapes, 2 truths/shape and 8 wrong controls|UNCLEAR: MENU_READY; S*=SE|Known=223; wrong median=0.017914 s; gate blocked; 0 Eye calls|
+|M68-B3-A27|1|Long shared-opening continuation under free naming of 83 glyphs; five frozen shapes, 2 truths/shape and 8 wrong controls|UNCLEAR: MENU_READY; S*=SE|Known=223; wrong median=0.018403 s; gate blocked; 0 Eye calls|
+|M68-B3-A30|1|Long shared-opening continuation under free naming of 83 glyphs; five frozen shapes, 2 truths/shape and 8 wrong controls|UNCLEAR: MENU_READY; S*=SE|Known=223; wrong median=0.019103 s; gate blocked; 0 Eye calls|
+|M68-L1-A27|1|Long shared-opening continuation under free naming of 83 glyphs; five frozen shapes, 2 truths/shape and 8 wrong controls|UNCLEAR: MENU_READY; S*=S15|Known=228; wrong median=0.017149 s; gate blocked; 0 Eye calls|
+|M68-L1-A30|1|Long shared-opening continuation under free naming of 83 glyphs; five frozen shapes, 2 truths/shape and 8 wrong controls|UNCLEAR: MENU_READY; S*=SE|Known=223; wrong median=0.019135 s; gate blocked; 0 Eye calls|
+|M68-B2-A27|1|Long shared-opening continuation under free naming of 83 glyphs; five frozen shapes, 2 truths/shape and 8 wrong controls|UNCLEAR: MENU_READY; S*=S37|Known=333; wrong median=0.020599 s; gate blocked; 0 Eye calls|
+|M68-B2-A30|1|Long shared-opening continuation under free naming of 83 glyphs; five frozen shapes, 2 truths/shape and 8 wrong controls|UNCLEAR: MENU_READY; S*=S2|Known=302; wrong median=0.018460 s; gate blocked; 0 Eye calls|
+|M68-MW|1|paired hazard and prohibition notices; NEW long-crib content menu|UNCLEAR: menu frozen, gate source freshness blocked|250 entries/A; 25 decoys/A; 0 Eye calls|
+|M68-MH|1|shift handover with completed and pending checks; NEW long-crib content menu|UNCLEAR: menu frozen, gate source freshness blocked|250 entries/A; 25 decoys/A; 0 Eye calls|
+|M68-LC|1|ordered gate and valve actions; NEW long-crib content menu|UNCLEAR: menu frozen, gate source freshness blocked|250 entries/A; 25 decoys/A; 0 Eye calls|
+|M68-LB|1|paired conditional branches for high and low water; NEW long-crib content menu|UNCLEAR: menu frozen, gate source freshness blocked|250 entries/A; 25 decoys/A; 0 Eye calls|
+|M68-AI|1|parallel lot descriptions with condition fields; EXTENSION long-crib content menu|UNCLEAR: menu frozen, gate source freshness blocked|250 entries/A; 25 decoys/A; 0 Eye calls|
+|M68-AR|1|catalogue correction slips quoting a prior description; NEW long-crib content menu|UNCLEAR: menu frozen, gate source freshness blocked|250 entries/A; 25 decoys/A; 0 Eye calls|
+|M68-TC|1|three replies to a repeated chorus cue; EXTENSION long-crib content menu|UNCLEAR: menu frozen, gate source freshness blocked|250 entries/A; 25 decoys/A; 0 Eye calls|
+|M68-TS|1|stage directions with delayed echoed instructions; NEW long-crib content menu|UNCLEAR: menu frozen, gate source freshness blocked|250 entries/A; 25 decoys/A; 0 Eye calls|
+
+Details:notes/MARATHON68_FORM_CRIBS_20261103.md;compact receipts and content-addressed menus:results/marathon68_980_20261103/. Owner gate unchanged; no readable Eye text,cipher SIGNAL or family exclusion.
+
+
+## Step979 — Crib-first ordered free-naming beam (new1338)
+
+|Date / tier / ID|Hypothesis and expected observation|Frozen test|Outcome and numbers|Limits|
+|---|---|---|---|---|
+|2026-11-03 / Tier1 / new1338-T1-A27|Exact openings first and one constrained head per expansion retain the true free-naming text longer.|B0x=131072,1x=131072; caps {'0x': 64.0, '1x': 64.0}; original2plants/2nulls/2wrong-menu cribs per plant; complete0x/1x={'0x': True, '1x': True} .|NOTHING / BEAM_WEAK; zero full legal decodes or98%recoveries; no gate/Eye run.|Finite ordered beam, caps UNKNOWN; line rests unless976 reports a1xfinish. [Report](FREE_NAMING_ORDERED_BEAM_20261103.md).|
+|2026-11-03 / Tier1 / new1338-T1-A30|Exact openings first and one constrained head per expansion retain the true free-naming text longer.|B0x=131072,1x=131072; caps {'0x': 64.0, '1x': 64.0}; original2plants/2nulls/2wrong-menu cribs per plant; complete0x/1x={'0x': True, '1x': True} .|NOTHING / BEAM_WEAK; zero full legal decodes or98%recoveries; no gate/Eye run.|Finite ordered beam, caps UNKNOWN; line rests unless976 reports a1xfinish. [Report](FREE_NAMING_ORDERED_BEAM_20261103.md).|
+|2026-11-03 / Tier1 / new1338-H2-A27|Exact openings first and one constrained head per expansion retain the true free-naming text longer.|B0x=131072,1x=131072; caps {'0x': 64.0, '1x': 64.0}; original2plants/2nulls/2wrong-menu cribs per plant; complete0x/1x={'0x': True, '1x': True} .|NOTHING / BEAM_WEAK; zero full legal decodes or98%recoveries; no gate/Eye run.|Finite ordered beam, caps UNKNOWN; line rests unless976 reports a1xfinish. [Report](FREE_NAMING_ORDERED_BEAM_20261103.md).|
+|2026-11-03 / Tier1 / new1338-H2-A30|Exact openings first and one constrained head per expansion retain the true free-naming text longer.|B0x=131072,1x=131072; caps {'0x': 64.0, '1x': 64.0}; original2plants/2nulls/2wrong-menu cribs per plant; complete0x/1x={'0x': True, '1x': True} .|NOTHING / BEAM_WEAK; zero full legal decodes or98%recoveries; no gate/Eye run.|Finite ordered beam, caps UNKNOWN; line rests unless976 reports a1xfinish. [Report](FREE_NAMING_ORDERED_BEAM_20261103.md).|
+|2026-11-03 / Tier1 / new1338-H3-A27|Exact openings first and one constrained head per expansion retain the true free-naming text longer.|B0x=131072,1x=131072; caps {'0x': 64.0, '1x': 64.0}; original2plants/2nulls/2wrong-menu cribs per plant; complete0x/1x={'0x': True, '1x': True} .|NOTHING / BEAM_WEAK; zero full legal decodes or98%recoveries; no gate/Eye run.|Finite ordered beam, caps UNKNOWN; line rests unless976 reports a1xfinish. [Report](FREE_NAMING_ORDERED_BEAM_20261103.md).|
+|2026-11-03 / Tier1 / new1338-H3-A30|Exact openings first and one constrained head per expansion retain the true free-naming text longer.|B0x=131072,1x=131072; caps {'0x': 64.0, '1x': 64.0}; original2plants/2nulls/2wrong-menu cribs per plant; complete0x/1x={'0x': True, '1x': True} .|NOTHING / BEAM_WEAK; zero full legal decodes or98%recoveries; no gate/Eye run.|Finite ordered beam, caps UNKNOWN; line rests unless976 reports a1xfinish. [Report](FREE_NAMING_ORDERED_BEAM_20261103.md).|
+|2026-11-03 / Tier1 / new1338-B3-A27|Exact openings first and one constrained head per expansion retain the true free-naming text longer.|B0x=131072,1x=131072; caps {'0x': 64.0, '1x': 64.0}; original2plants/2nulls/2wrong-menu cribs per plant; complete0x/1x={'0x': True, '1x': True} .|NOTHING / BEAM_WEAK; zero full legal decodes or98%recoveries; no gate/Eye run.|Finite ordered beam, caps UNKNOWN; line rests unless976 reports a1xfinish. [Report](FREE_NAMING_ORDERED_BEAM_20261103.md).|
+|2026-11-03 / Tier1 / new1338-B3-A30|Exact openings first and one constrained head per expansion retain the true free-naming text longer.|B0x=131072,1x=131072; caps {'0x': 64.0, '1x': 64.0}; original2plants/2nulls/2wrong-menu cribs per plant; complete0x/1x={'0x': True, '1x': True} .|NOTHING / BEAM_WEAK; zero full legal decodes or98%recoveries; no gate/Eye run.|Finite ordered beam, caps UNKNOWN; line rests unless976 reports a1xfinish. [Report](FREE_NAMING_ORDERED_BEAM_20261103.md).|
+|2026-11-03 / Tier1 / new1338-L1-A27|Exact openings first and one constrained head per expansion retain the true free-naming text longer.|B0x=131072,1x=131072; caps {'0x': 64.0, '1x': 64.0}; original2plants/2nulls/2wrong-menu cribs per plant; complete0x/1x={'0x': True, '1x': True} .|NOTHING / BEAM_WEAK; zero full legal decodes or98%recoveries; no gate/Eye run.|Finite ordered beam, caps UNKNOWN; line rests unless976 reports a1xfinish. [Report](FREE_NAMING_ORDERED_BEAM_20261103.md).|
+|2026-11-03 / Tier1 / new1338-L1-A30|Exact openings first and one constrained head per expansion retain the true free-naming text longer.|B0x=131072,1x=131072; caps {'0x': 64.0, '1x': 64.0}; original2plants/2nulls/2wrong-menu cribs per plant; complete0x/1x={'0x': True, '1x': True} .|NOTHING / BEAM_WEAK; zero full legal decodes or98%recoveries; no gate/Eye run.|Finite ordered beam, caps UNKNOWN; line rests unless976 reports a1xfinish. [Report](FREE_NAMING_ORDERED_BEAM_20261103.md).|
+|2026-11-03 / Tier1 / new1338-B2-A27|Exact openings first and one constrained head per expansion retain the true free-naming text longer.|B0x=131072,1x=131072; caps {'0x': 64.0, '1x': 64.0}; original2plants/2nulls/2wrong-menu cribs per plant; complete0x/1x={'0x': False, '1x': False} .|NOTHING / BEAM_WEAK; zero full legal decodes or98%recoveries; no gate/Eye run.|Finite ordered beam, caps UNKNOWN; line rests unless976 reports a1xfinish. [Report](FREE_NAMING_ORDERED_BEAM_20261103.md).|
+|2026-11-03 / Tier1 / new1338-B2-A30|Exact openings first and one constrained head per expansion retain the true free-naming text longer.|B0x=16384,1x=16384; caps {'0x': 8.0, '1x': 8.0}; original2plants/2nulls/2wrong-menu cribs per plant; complete0x/1x={'0x': True, '1x': True} .|NOTHING / BEAM_WEAK; zero full legal decodes or98%recoveries; no gate/Eye run.|Finite ordered beam, caps UNKNOWN; line rests unless976 reports a1xfinish. [Report](FREE_NAMING_ORDERED_BEAM_20261103.md).|
+|2026-11-03 / Tier1 / new1338-controls|Exact leaf sets and shared-prefix proof protect puzzle legality.|24exact cases/9216tuples;24supplied-text plus24full-key beam paths;3injected faults; pinned977models.|CONTROLS_PASS / RECOUNT_PASS; 8897 witnesses/271439 characters physically replay; all12labels recounted.|True words/text supplied for legality only; setup fixture correction recorded. [Recount](../results/fn_obeam_979_20261103/RECOUNT.json).|

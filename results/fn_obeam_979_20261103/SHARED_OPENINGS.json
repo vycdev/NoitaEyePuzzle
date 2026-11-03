@@ -1,0 +1,17 @@
+{
+  "all_force_equal_plaintext": true,
+  "alphabets": [
+    27,
+    30
+  ],
+  "implementation": "Earliest body with the same entire ciphertext prefix is representative. Assign one independent letter and advance all its tied body heads. Score every copied body letter at its real multiplicity.",
+  "proof": "Induct on prefix length. Equal previous plaintext under the same fixed key and per-body reset yields the same physical deck and three-letter shift. Equal next ciphertext labels identify the same card, hence reader site. The injective read bank and modular shift give exactly one next letter. Base case uses the common reset deck. This argument is independent of the six short-rule action definitions. It requires equal whole prefixes, not merely equal shifted substrings.",
+  "rules": [
+    "T1",
+    "H2",
+    "H3",
+    "B3",
+    "L1",
+    "B2"
+  ]
+}

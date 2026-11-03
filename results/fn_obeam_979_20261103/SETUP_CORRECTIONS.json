@@ -1,0 +1,5 @@
+{
+  "correction": "Reduce supplied H3 word digits modulo3/4, exactly as in all24 already-passing retention controls; rerun controls. No solver/model/result tuning.",
+  "issue": "The skipped-forced fixture passed the raw H3 word into a canonical-residue digit domain. Phase A admitted zero seeds, so the fault injection site was never reached. This is a fixture precondition failure, not an injected fault escaping a checker.",
+  "stage": "before pilot; production binary unchanged"
+}

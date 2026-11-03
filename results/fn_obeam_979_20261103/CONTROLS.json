@@ -1,0 +1,388 @@
+{
+  "exact_set_cases": [
+    {
+      "A": 3,
+      "N": 11,
+      "expansions": 200,
+      "keys": 8,
+      "leaf_sets_equal": true,
+      "rule": "T1",
+      "tuples": 384
+    },
+    {
+      "A": 4,
+      "N": 13,
+      "expansions": 606,
+      "keys": 8,
+      "leaf_sets_equal": true,
+      "rule": "T1",
+      "tuples": 384
+    },
+    {
+      "A": 27,
+      "N": 59,
+      "expansions": 6680,
+      "keys": 240,
+      "leaf_sets_equal": true,
+      "rule": "T1",
+      "tuples": 384
+    },
+    {
+      "A": 30,
+      "N": 67,
+      "expansions": 11711,
+      "keys": 216,
+      "leaf_sets_equal": true,
+      "rule": "T1",
+      "tuples": 384
+    },
+    {
+      "A": 3,
+      "N": 11,
+      "expansions": 291,
+      "keys": 8,
+      "leaf_sets_equal": true,
+      "rule": "H2",
+      "tuples": 384
+    },
+    {
+      "A": 4,
+      "N": 13,
+      "expansions": 354,
+      "keys": 24,
+      "leaf_sets_equal": true,
+      "rule": "H2",
+      "tuples": 384
+    },
+    {
+      "A": 27,
+      "N": 59,
+      "expansions": 1656,
+      "keys": 64,
+      "leaf_sets_equal": true,
+      "rule": "H2",
+      "tuples": 384
+    },
+    {
+      "A": 30,
+      "N": 67,
+      "expansions": 1254,
+      "keys": 128,
+      "leaf_sets_equal": true,
+      "rule": "H2",
+      "tuples": 384
+    },
+    {
+      "A": 3,
+      "N": 11,
+      "expansions": 2359,
+      "keys": 2,
+      "leaf_sets_equal": true,
+      "rule": "H3",
+      "tuples": 384
+    },
+    {
+      "A": 4,
+      "N": 13,
+      "expansions": 2311,
+      "keys": 1,
+      "leaf_sets_equal": true,
+      "rule": "H3",
+      "tuples": 384
+    },
+    {
+      "A": 27,
+      "N": 59,
+      "expansions": 15940,
+      "keys": 36,
+      "leaf_sets_equal": true,
+      "rule": "H3",
+      "tuples": 384
+    },
+    {
+      "A": 30,
+      "N": 67,
+      "expansions": 20363,
+      "keys": 86,
+      "leaf_sets_equal": true,
+      "rule": "H3",
+      "tuples": 384
+    },
+    {
+      "A": 3,
+      "N": 11,
+      "expansions": 325,
+      "keys": 8,
+      "leaf_sets_equal": true,
+      "rule": "B3",
+      "tuples": 384
+    },
+    {
+      "A": 4,
+      "N": 13,
+      "expansions": 373,
+      "keys": 16,
+      "leaf_sets_equal": true,
+      "rule": "B3",
+      "tuples": 384
+    },
+    {
+      "A": 27,
+      "N": 59,
+      "expansions": 1886,
+      "keys": 384,
+      "leaf_sets_equal": true,
+      "rule": "B3",
+      "tuples": 384
+    },
+    {
+      "A": 30,
+      "N": 67,
+      "expansions": 4021,
+      "keys": 96,
+      "leaf_sets_equal": true,
+      "rule": "B3",
+      "tuples": 384
+    },
+    {
+      "A": 3,
+      "N": 11,
+      "expansions": 189,
+      "keys": 8,
+      "leaf_sets_equal": true,
+      "rule": "L1",
+      "tuples": 384
+    },
+    {
+      "A": 4,
+      "N": 13,
+      "expansions": 810,
+      "keys": 48,
+      "leaf_sets_equal": true,
+      "rule": "L1",
+      "tuples": 384
+    },
+    {
+      "A": 27,
+      "N": 59,
+      "expansions": 1887,
+      "keys": 128,
+      "leaf_sets_equal": true,
+      "rule": "L1",
+      "tuples": 384
+    },
+    {
+      "A": 30,
+      "N": 67,
+      "expansions": 5337,
+      "keys": 240,
+      "leaf_sets_equal": true,
+      "rule": "L1",
+      "tuples": 384
+    },
+    {
+      "A": 3,
+      "N": 11,
+      "expansions": 265,
+      "keys": 8,
+      "leaf_sets_equal": true,
+      "rule": "B2",
+      "tuples": 384
+    },
+    {
+      "A": 4,
+      "N": 13,
+      "expansions": 659,
+      "keys": 16,
+      "leaf_sets_equal": true,
+      "rule": "B2",
+      "tuples": 384
+    },
+    {
+      "A": 27,
+      "N": 59,
+      "expansions": 3441,
+      "keys": 48,
+      "leaf_sets_equal": true,
+      "rule": "B2",
+      "tuples": 384
+    },
+    {
+      "A": 30,
+      "N": 67,
+      "expansions": 8355,
+      "keys": 192,
+      "leaf_sets_equal": true,
+      "rule": "B2",
+      "tuples": 384
+    }
+  ],
+  "faults": [
+    {
+      "caught": true,
+      "fault": "naming not bijective",
+      "reason": "NON_BIJECTIVE_NAMING"
+    },
+    {
+      "caught": true,
+      "fault": "forced event skipped",
+      "reason": "C++ scheduler invariant"
+    },
+    {
+      "caught": true,
+      "fault": "wrong shared-opening tie",
+      "reason": "C++ ciphertext-prefix equality invariant"
+    }
+  ],
+  "label": "CONTROLS_PASS",
+  "models_sha256": "0e3cea60d8dc8aa3b6f43f56c1aee604dee438dc60f9d1e036a195ce017e3f7b",
+  "retention": [
+    {
+      "characters": 1027,
+      "plant": "T1_A27_0",
+      "true_path_legal": true,
+      "true_word_forced": true
+    },
+    {
+      "characters": 1027,
+      "plant": "T1_A27_1",
+      "true_path_legal": true,
+      "true_word_forced": true
+    },
+    {
+      "characters": 1027,
+      "plant": "T1_A30_0",
+      "true_path_legal": true,
+      "true_word_forced": true
+    },
+    {
+      "characters": 1027,
+      "plant": "T1_A30_1",
+      "true_path_legal": true,
+      "true_word_forced": true
+    },
+    {
+      "characters": 1027,
+      "plant": "H2_A27_0",
+      "true_path_legal": true,
+      "true_word_forced": true
+    },
+    {
+      "characters": 1027,
+      "plant": "H2_A27_1",
+      "true_path_legal": true,
+      "true_word_forced": true
+    },
+    {
+      "characters": 1027,
+      "plant": "H2_A30_0",
+      "true_path_legal": true,
+      "true_word_forced": true
+    },
+    {
+      "characters": 1027,
+      "plant": "H2_A30_1",
+      "true_path_legal": true,
+      "true_word_forced": true
+    },
+    {
+      "characters": 1027,
+      "plant": "H3_A27_0",
+      "true_path_legal": true,
+      "true_word_forced": true
+    },
+    {
+      "characters": 1027,
+      "plant": "H3_A27_1",
+      "true_path_legal": true,
+      "true_word_forced": true
+    },
+    {
+      "characters": 1027,
+      "plant": "H3_A30_0",
+      "true_path_legal": true,
+      "true_word_forced": true
+    },
+    {
+      "characters": 1027,
+      "plant": "H3_A30_1",
+      "true_path_legal": true,
+      "true_word_forced": true
+    },
+    {
+      "characters": 1027,
+      "plant": "B3_A27_0",
+      "true_path_legal": true,
+      "true_word_forced": true
+    },
+    {
+      "characters": 1027,
+      "plant": "B3_A27_1",
+      "true_path_legal": true,
+      "true_word_forced": true
+    },
+    {
+      "characters": 1027,
+      "plant": "B3_A30_0",
+      "true_path_legal": true,
+      "true_word_forced": true
+    },
+    {
+      "characters": 1027,
+      "plant": "B3_A30_1",
+      "true_path_legal": true,
+      "true_word_forced": true
+    },
+    {
+      "characters": 1027,
+      "plant": "L1_A27_0",
+      "true_path_legal": true,
+      "true_word_forced": true
+    },
+    {
+      "characters": 1027,
+      "plant": "L1_A27_1",
+      "true_path_legal": true,
+      "true_word_forced": true
+    },
+    {
+      "characters": 1027,
+      "plant": "L1_A30_0",
+      "true_path_legal": true,
+      "true_word_forced": true
+    },
+    {
+      "characters": 1027,
+      "plant": "L1_A30_1",
+      "true_path_legal": true,
+      "true_word_forced": true
+    },
+    {
+      "characters": 1027,
+      "plant": "B2_A27_0",
+      "true_path_legal": true,
+      "true_word_forced": true
+    },
+    {
+      "characters": 1027,
+      "plant": "B2_A27_1",
+      "true_path_legal": true,
+      "true_word_forced": true
+    },
+    {
+      "characters": 1027,
+      "plant": "B2_A30_0",
+      "true_path_legal": true,
+      "true_word_forced": true
+    },
+    {
+      "characters": 1027,
+      "plant": "B2_A30_1",
+      "true_path_legal": true,
+      "true_word_forced": true
+    }
+  ],
+  "same_frozen_model_hashes": true,
+  "scope": "24 reduced exact sets vs972 and independent tuple enumeration, both real alphabets included;24 supplied true-letter/word legality controls, not beam recovery;3 deliberate invariant/leaf faults caught.",
+  "tuple_trials": 9216
+}
