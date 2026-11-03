@@ -6,6 +6,8 @@ H3 recovered all four planted messages exactly and its one authorized Eye run wa
 
 Every Eye run required a pushed freeze and four certified empty parent nulls. These results cover only the stated finite keys, naming and framing; the broader families remain open. The ledger preserves the earlier handoffs and records the lead's D4 resolution: both 82-label nulls match their 82-label synthetic parents. The folded step962 handoff leaves its joint-search forecast unreliable and the 48-hour joint run unpriced, with no joint gate or Eye credit.
 
+The late step961 handoff was folded verbatim with its original source and gate qualifications; its artifacts were not opened.
+
 [Ledger](notes/IDEAS.md), [research map](research-map.html).
 
 NEXT: Gate legality-only selection for the five pilot-stopped machines on fresh books and matched nulls.
