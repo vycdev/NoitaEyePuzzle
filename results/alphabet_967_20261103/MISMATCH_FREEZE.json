@@ -1,0 +1,52 @@
+{
+  "before_study_generation": true,
+  "binary_sha256": "3c2fbcbc0f03d30a9b06fe0682bfb0786bee15c564aacd26c3011cf83689b518",
+  "book": 1709,
+  "files": {
+    "scripts/alph967_common.py": "b83269da9fa9d858008d71ffa2364b2102b1e27df5d7ae321bc1fcc4d4bb4448",
+    "scripts/alph967_independent.py": "58f9721323169910a6d07c517515776b38a2cdc2326459065bde60d88a4c9687",
+    "scripts/alph967_mismatch.py": "4bd4796275472a80dcf2350689a783e9d4f11a775999be2d824912f34a9af79e",
+    "scripts/alph967_models.py": "82c8fd80d64d5cf97a7eb5ce3a050e26d168c41f296afa2cd5634d0f2cb2214d",
+    "scripts/alph967_native.cpp": "a9296e2d82e377756de6200c835138678940f131ff2c0f6dfa9f81e58149d999",
+    "scripts/alph967_null_detect.cpp": "3a7c2c62dc7c626ec26f8af905704779dce389f84d1723d6218f81800a4d2084",
+    "scripts/alph967_null_kernel.cpp": "8c839fda1df45b95fcb9128424f4b3a4e7b047c21d52cbc9b016c4731776a356",
+    "scripts/alph967_nullcheck.py": "c6c7c1b7533b0fbc01e86b0ecf1ba144c0c6ddca829e54e909e589b7f71b6b21",
+    "scripts/alph967_nulls.py": "06b29e0816db95ad6786abcc1551e6a8b51f56f4878a36b720fb385ec46dc08b",
+    "scripts/alph967_plan.py": "56245bb9b37ed497198a81be2ef215406612fe29567d02a028aa81f9e4a34cdd",
+    "scripts/alph967_search.py": "1935a82c230715a9cf61c1debd10706a63e650babcf458e49b35b1f52f80f12a",
+    "scripts/alph967_setup.py": "859e9e354e4eb220fd109a69d12f9f30782c9703066c8c19caf9fee3e7e1b4d5",
+    "scripts/alph967_short.cpp": "14de3eb73c515f98cf7b56ef5b9433c45c9471222b4969af616e269b8c2b0641",
+    "scripts/alph967_shortref.py": "34848c99b827b994d4214bbd7955cef88c5ee83d0025bc0faca0680f9bcb5306",
+    "scripts/alph967_source.py": "344f7fc25cd144062df36488715e0c8dc888b709f71d9726e491d94039ee2ec8"
+  },
+  "null_binary_sha256": "556a6ea59cb1871c5b410999bbd0f1248484669983709156bbd9f9cde82000c3",
+  "protocol": {
+    "cases_per_direction": 2,
+    "directions": [
+      [
+        "A26",
+        "A27"
+      ],
+      [
+        "A27",
+        "A26"
+      ]
+    ],
+    "formula": "base+1000*machine_index+100*direction+case; four block nulls per plant use null_seed+4000*machine_index+400*direction+4*case+i",
+    "key_seed": 967110000,
+    "machines": [
+      "D1",
+      "D2",
+      "G1",
+      "G2",
+      "GA",
+      "GB",
+      "LI",
+      "BW"
+    ],
+    "null_seed": 967120000,
+    "source_seed": 967100000,
+    "verdict": "Across all machine/case/direction/body cells, MIMICS_DEATH iff more than half mismatched depths lie within inclusive min..max of four search-alphabet parent nulls. Otherwise MISMATCH_TOLERANT. Record above-null rates separately per direction. These are a scoped power diagnostic, not family exclusion."
+  },
+  "source_sha256": "15f14014639b99ef636352ea3d021ae5bf83d8972941d500ae1bbad8eeb7bce2"
+}
