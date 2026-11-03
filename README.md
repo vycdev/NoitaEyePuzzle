@@ -1,9 +1,11 @@
 # Noita Eye Messages
 
-**Unsolved; no readable Eye text or key recovered.** Step947 completed the selected frozen English A27 short-rule gates and conditional Eye attempts: A27_EYE_DONE.
+**Unsolved; no readable Eye text or key recovered.** Step952: A27_PARTIAL.
 
-The first twenty B3 chunks projected 234.5 machine minutes for all six gates. The initial ninety-minute gate plan selected B3 and L1. Measured coordinator and collector overhead then limited this run to B3; L1, H2, T1, H3 and B2 remain deferred to lane 3. Exact gate accuracy, null counts, runner controls and Eye verdicts are in the [report](notes/A27_EYE_RUN_20261102.md) and [compact receipts](results/a27_eye_run_20261102/SUMMARY.json). Every Eye attempt required an independently passing gate, separate runner validation and a successfully pushed freeze before raw input access.
+L1 passed its English A27 gate with four exact plants and empty nulls, then passed two synthetic runner checks. Its one authorized Eye run and four certified parent nulls exhausted empty. Historical B3 was independently recounted and remains EYE_EMPTY.
 
-No result excludes a broad cipher family. [Ledger](notes/IDEAS.md), [research map](research-map.html).
+H2, T1, H3 and B2 remain deferred: the next rule’s 101.55 machine minute forecast exceeded the 93.55 minutes available after the required closeout reserve. A loop restart required one verification restart; no gate or Eye search was repeated. Exact counts, timing and the six-rule table are in the [report](notes/A27_EYE_RUN_REST_20261103.md) and [receipts](results/a27_eye_run_952_20261103/SUMMARY.json).
 
-NEXT: Run and independently collect the frozen L1 A27 owner gate in lane 3; its own passing gate and runner validation are required before any Eye attempt.
+These results cover only the frozen rules, English alphabet, base framing and affine naming. No broad cipher family is excluded. [Ledger](notes/IDEAS.md), [research map](research-map.html).
+
+NEXT: Run and independently collect the frozen H2 A27 gate in lane 3, then validate its runner before one conditional Eye attempt.

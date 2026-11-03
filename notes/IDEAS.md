@@ -1,3 +1,24 @@
+<!-- step952 a27-rest -->
+## Daily summary — November 3, 2026 (UTC), step952
+
+We tested another fixed English decoding rule on artificial messages before trying it on the Eye messages.
+It recovered all four artificial messages exactly, and both additional checks also recovered their messages exactly.
+The shuffled comparison messages gave no accepted answers, and the single Eye attempt also gave no answer.
+A loop restart forced one verification step to be repeated, and the measured cost left the remaining rules beyond the required budget reserve.
+No readable Eye text appeared, and the next task is to run the next deferred recovery test.
+
+## Step952 — Remaining English short-rule gates and conditional Eye attempts
+
+|Date / Tier / ID|Hypothesis and test|Result|Scope|
+|---|---|---|---|
+|2026-11-03 / Tier1 /952-L1|Frozen946 whole-key A27 gate; passing rule uses two947stand-in parents, four nulls each, pushed freeze then one Eye run and four parent nulls.|NOTHING / A27_GATE_PASS; plants [1027, 1027, 1027, 1027]; gate nulls [0, 0, 0, 0]; RUNNER_VALIDATED; EYE_EMPTY; Eye nulls [0, 0, 0, 0].|[Report](A27_EYE_RUN_REST_20261103.md); finite frozen base frame/affine naming only; B2retainsv3; no prose/family-exclusion claim.|
+|2026-11-03 / Tier1 /952-H2|Frozen946 whole-key A27 gate; passing rule uses two947stand-in parents, four nulls each, pushed freeze then one Eye run and four parent nulls.|UNCLEAR / DEFERRED_TO_LANE3; plants None; gate nulls None; NOT_RUN; NOT_AUTHORIZED; Eye nulls None.|[Report](A27_EYE_RUN_REST_20261103.md); finite frozen base frame/affine naming only; B2retainsv3; no prose/family-exclusion claim.|
+|2026-11-03 / Tier1 /952-T1|Frozen946 whole-key A27 gate; passing rule uses two947stand-in parents, four nulls each, pushed freeze then one Eye run and four parent nulls.|UNCLEAR / DEFERRED_TO_LANE3; plants None; gate nulls None; NOT_RUN; NOT_AUTHORIZED; Eye nulls None.|[Report](A27_EYE_RUN_REST_20261103.md); finite frozen base frame/affine naming only; B2retainsv3; no prose/family-exclusion claim.|
+|2026-11-03 / Tier1 /952-H3|Frozen946 whole-key A27 gate; passing rule uses two947stand-in parents, four nulls each, pushed freeze then one Eye run and four parent nulls.|UNCLEAR / DEFERRED_TO_LANE3; plants None; gate nulls None; NOT_RUN; NOT_AUTHORIZED; Eye nulls None.|[Report](A27_EYE_RUN_REST_20261103.md); finite frozen base frame/affine naming only; B2retainsv3; no prose/family-exclusion claim.|
+|2026-11-03 / Tier1 /952-B2|Frozen946 whole-key A27 gate; passing rule uses two947stand-in parents, four nulls each, pushed freeze then one Eye run and four parent nulls.|UNCLEAR / DEFERRED_TO_LANE3; plants None; gate nulls None; NOT_RUN; NOT_AUTHORIZED; Eye nulls None.|[Report](A27_EYE_RUN_REST_20261103.md); finite frozen base frame/affine naming only; B2retainsv3; no prose/family-exclusion claim.|
+
+<!-- /step952 a27-rest -->
+
 <!-- step947 a27-eye -->
 ## Daily summary — November 3, 2026 (UTC), step947
 
@@ -21545,3 +21566,85 @@ D1, D2 and D4 each passed all four fresh exact-recovery controls, but their sing
 |L1 R2 legality gate is ready for its single earned Eye run|At least 3/4 plants and all four zero-key nulls, then empty parent nulls|Collect historical old-engine result and hold it; verify 51 L1 R2 pins; submit unchanged queue request|UNCLEAR — L1_R2_REQUESTED|See STAGE_G receipts; no old B2/H3 A27 Eye authorization|
 
 Evidence: [step948 report](JOINT_LABELPROP_20261102.md). Frozen models and finite domains only; no new cipher SIGNAL or broader family exclusion.
+
+
+# Step948 side-lane Tier1 rows
+
+Updated published handoff; the earlier table remains historical, and repeated D1/D2/D4 rows add no new runs.
+
+All four literal models passed their fresh gates, but D1, D2, D4 and L1 each returned zero legal Eye keys, with all sixteen Eye-parent nulls also empty. Label propagation passed its soundness controls but solved neither anchor with all initial labels unknown, so the joint long job remains unready with no forecast slope.
+
+|Hypothesis|Expected observation|Test|Result|Numerical line|
+|---|---|---|---|---|
+|M62 D1 finite keyword deck/update prior explains the framed Eyes|A legal key gives readable exact re-encryption|Unchanged 60,507 keys; fresh 4-plant/4-null gate, one Eye run and four parent nulls|NOTHING — EYE_EMPTY|Gate 4/4 exact; Eye 0 legal/0 admitted; four parent nulls 0 keys|
+|M62 D2 finite keyword deck/update prior explains the framed Eyes|A legal key gives readable exact re-encryption|Unchanged 60,507 keys; fresh 4-plant/4-null gate, one Eye run and four parent nulls|NOTHING — EYE_EMPTY|Gate 4/4 exact; Eye 0 legal/0 admitted; four parent nulls 0 keys|
+|M62 D4 finite keyword deck/update prior explains the framed Eyes|A legal key gives readable exact re-encryption|Unchanged 60,507 keys; fresh 4-plant/4-null gate, one Eye run and four parent nulls|NOTHING — EYE_EMPTY|Gate 4/4 exact; Eye 0 legal/0 admitted; four parent nulls 0 keys|
+|Backward card paths plus Hall matching remove the P874 initial-label wall|Both fresh no-crib anchors solve at 600 seconds|20 independent domain checks, 6 production faults; paired baseline/LPROP anchors and one f=.75 diagnostic|UNCLEAR — LABELS_STILL_WALL|LPROP_SOUND; forecast NO_SLOPE; full domain vectors and cut attribution in report|
+|L1 R2 legality gate is ready for its single earned Eye run|At least 3/4 plants and all four zero-key nulls, then empty parent nulls|Collect historical old-engine result and hold it; verify 51 L1 R2 pins; submit unchanged queue request|UNCLEAR — EYE_EMPTY|See STAGE_G receipts; no old B2/H3 A27 Eye authorization|
+|L1 R2 A30 keyword law explains the framed Eyes|A legal key gives readable exact re-encryption|Unchanged942scientific package;4-plant/4-null gate;single committed Eye run with4parent nulls first|NOTHING — EYE_EMPTY|Gate4/4exact;4nulls0keys;Eye0keys;4parent nulls0keys;13,267,173,368post-warmup settings perpacket|
+
+Evidence: [step948 report](JOINT_LABELPROP_20261102.md). Frozen models and finite domains only; no new cipher SIGNAL or broader family exclusion.
+
+
+# Step951 pending Tier1 rows
+
+No readable Eye text appeared. The arbitrary-naming solver is too loose for all six rules; bounded keyword naming gates and the conditional Eye runs are recorded with exact replay and matched nulls.
+
+|ID|Hypothesis / decode attempt|Expected observation and test|Result|Numbers / scope|
+|---|---|---|---|---|
+|new1286/NF/T1|A27 base933 short rule under any output bijection; EYE_RUN951 prerequisite|Partial injection plus exact delayed-action constraints;20kfull-size controls and4+4power pilot|UNCLEAR / NAMING_FREE_TOO_LOOSE|4/4truth retained but all capped;0/4nulls rejected; no Eye authorization|
+|new1286/NF/H2|A27 base933 short rule under any output bijection; EYE_RUN951 prerequisite|Partial injection plus exact delayed-action constraints;20kfull-size controls and4+4power pilot|UNCLEAR / NAMING_FREE_TOO_LOOSE|4/4truth retained but all capped;0/4nulls rejected; no Eye authorization|
+|new1286/NF/H3|A27 base933 short rule under any output bijection; EYE_RUN951 prerequisite|Partial injection plus exact delayed-action constraints;20kfull-size controls and4+4power pilot|UNCLEAR / NAMING_FREE_TOO_LOOSE|4/4truth retained but all capped;0/4nulls rejected; no Eye authorization|
+|new1286/NF/B3|A27 base933 short rule under any output bijection; EYE_RUN951 prerequisite|Partial injection plus exact delayed-action constraints;20kfull-size controls and4+4power pilot|UNCLEAR / NAMING_FREE_TOO_LOOSE|4/4truth retained but all capped;0/4nulls rejected; no Eye authorization|
+|new1286/NF/L1|A27 base933 short rule under any output bijection; EYE_RUN951 prerequisite|Partial injection plus exact delayed-action constraints;20kfull-size controls and4+4power pilot|UNCLEAR / NAMING_FREE_TOO_LOOSE|4/4truth retained but all capped;1/4nulls rejected; no Eye authorization|
+|new1286/NF/B2|A27 base933 short rule under any output bijection; EYE_RUN951 prerequisite|Partial injection plus exact delayed-action constraints;20kfull-size controls and4+4power pilot|UNCLEAR / NAMING_FREE_TOO_LOOSE|4/4truth retained but all capped;0/4nulls rejected; no Eye authorization|
+|new1286/T1_KM|Non-affineKMnaming, A27 base933 T1; EYE_RUN951|Frozen full key domain; gated synthetic plants/nulls then once on eyes|NOTHING / EYE_EMPTY|4/4gate plants,[0, 0, 0, 0]null keys; Eye0legal keys|
+|new1286/H2_KM|Non-affineKMnaming, A27 base933 H2; EYE_RUN951|Frozen full key domain; gated synthetic plants/nulls then once on eyes|NOTHING / EYE_EMPTY|4/4gate plants,[0, 0, 0, 0]null keys; Eye0legal keys|
+|new1286/H3_KM|Non-affineKMnaming, A27 base933 H3; EYE_RUN951|Frozen full key domain; gated synthetic plants/nulls then once on eyes|NOTHING / EYE_EMPTY|4/4gate plants,[0, 0, 0, 0]null keys; Eye0legal keys|
+|new1286/B3_KM|Non-affineKMnaming, A27 base933 B3; EYE_RUN951|Frozen full key domain; gated synthetic plants/nulls then once on eyes|NOTHING / EYE_EMPTY|4/4gate plants,[0, 0, 0, 0]null keys; Eye0legal keys|
+|new1286/L1_KM|Non-affineKMnaming, A27 base933 L1; EYE_RUN951|Frozen full key domain; gated synthetic plants/nulls then once on eyes|NOTHING / EYE_EMPTY|4/4gate plants,[0, 0, 0, 0]null keys; Eye0legal keys|
+|new1286/B2_KM|Non-affineKMnaming, A27 base933 B2; EYE_RUN951|Frozen full key domain; gated synthetic plants/nulls then once on eyes|NOTHING / EYE_EMPTY|4/4gate plants,[0, 0, 0, 0]null keys; Eye0legal keys|
+|new1286/T1_CT|Non-affineCTnaming, A27 base933 T1; EYE_RUN951|Frozen full key domain; gated synthetic plants/nulls then once on eyes|UNCLEAR / INCOMPLETE|Frozen budget truncation; no Eye run|
+|new1286/H2_CT|Non-affineCTnaming, A27 base933 H2; EYE_RUN951|Frozen full key domain; gated synthetic plants/nulls then once on eyes|NOTHING / EYE_EMPTY|4/4gate plants,[0, 0, 0, 0]null keys; Eye0legal keys|
+|new1286/H3_CT|Non-affineCTnaming, A27 base933 H3; EYE_RUN951|Frozen full key domain; gated synthetic plants/nulls then once on eyes|NOTHING / EYE_EMPTY|4/4gate plants,[0, 0, 0, 0]null keys; Eye0legal keys|
+|new1286/B3_CT|Non-affineCTnaming, A27 base933 B3; EYE_RUN951|Frozen full key domain; gated synthetic plants/nulls then once on eyes|NOTHING / EYE_EMPTY|4/4gate plants,[0, 0, 0, 0]null keys; Eye0legal keys|
+|new1286/L1_CT|Non-affineCTnaming, A27 base933 L1; EYE_RUN951|Frozen full key domain; gated synthetic plants/nulls then once on eyes|NOTHING / EYE_EMPTY|4/4gate plants,[0, 0, 0, 0]null keys; Eye0legal keys|
+|new1286/B2_CT|Non-affineCTnaming, A27 base933 B2; EYE_RUN951|Frozen full key domain; gated synthetic plants/nulls then once on eyes|NOTHING / EYE_EMPTY|4/4gate plants,[0, 0, 0, 0]null keys; Eye0legal keys|
+|new1286/T1_G5|Non-affineG5naming, A27 base933 T1; EYE_RUN951|Frozen full key domain; gated synthetic plants/nulls then once on eyes|NOTHING / EYE_EMPTY|4/4gate plants,[0, 0, 0, 0]null keys; Eye0legal keys|
+|new1286/H2_G5|Non-affineG5naming, A27 base933 H2; EYE_RUN951|Frozen full key domain; gated synthetic plants/nulls then once on eyes|NOTHING / EYE_EMPTY|4/4gate plants,[0, 0, 0, 0]null keys; Eye0legal keys|
+|new1286/H3_G5|Non-affineG5naming, A27 base933 H3; EYE_RUN951|Frozen full key domain; gated synthetic plants/nulls then once on eyes|NOTHING / EYE_EMPTY|4/4gate plants,[0, 0, 0, 0]null keys; Eye0legal keys|
+|new1286/B3_G5|Non-affineG5naming, A27 base933 B3; EYE_RUN951|Frozen full key domain; gated synthetic plants/nulls then once on eyes|NOTHING / EYE_EMPTY|4/4gate plants,[0, 0, 0, 0]null keys; Eye0legal keys|
+|new1286/L1_G5|Non-affineG5naming, A27 base933 L1; EYE_RUN951|Frozen full key domain; gated synthetic plants/nulls then once on eyes|NOTHING / EYE_EMPTY|4/4gate plants,[0, 0, 0, 0]null keys; Eye0legal keys|
+|new1286/B2_G5|Non-affineG5naming, A27 base933 B2; EYE_RUN951|Frozen full key domain; gated synthetic plants/nulls then once on eyes|NOTHING / EYE_EMPTY|4/4gate plants,[0, 0, 0, 0]null keys; Eye0legal keys|
+
+
+Marathon63 froze10 proposals from5 new personas, with6 scoped new mechanisms and4 extensions;9 passed fresh corrected sealed pilots and5 passed all4 owner-gate plants. All5 single Eye runs and20 Eye-parent nulls were empty, with no readable text; the original strict pilot failures and all repair qualifications remain in the report.
+
+|Date / tier / ID|Proposal and key price|Outcome|
+|---|---|---|
+|2026-11-03 / Tier1 / new1290 / M63-V1|Vowel audit twins; drops(a); NEW; 6,806 nominal keys.|EYE_EMPTY; 4/4 owner gate; Eye0 legal/0 admitted; [report](MARATHON63_20261103.md).|
+|2026-11-03 / Tier1 / new1291 / M63-V2|Word-length space trailer; drops(a); NEW; 6,806 nominal keys.|GATE_NOT_ADMITTED_QUOTA; PILOT_RECOVERS; no owner-gate or Eye credit; [report](MARATHON63_20261103.md).|
+|2026-11-03 / Tier1 / new1292 / M63-R1|Twin-letter punch; drops(a); EXTENSION; 6,806 nominal keys.|GATE_NOT_ADMITTED_QUOTA; PILOT_RECOVERS; no owner-gate or Eye credit; [report](MARATHON63_20261103.md).|
+|2026-11-03 / Tier1 / new1293 / M63-DG|Eight common ligatures; drops(b); EXTENSION; 6,806 nominal keys.|GATE_NOT_ADMITTED_QUOTA; PILOT_RECOVERS; no owner-gate or Eye credit; [report](MARATHON63_20261103.md).|
+|2026-11-03 / Tier1 / new1294 / M63-PN|Transcript punctuation register; drops(b); EXTENSION; 6,806 nominal keys.|GATE_NOT_ADMITTED_QUOTA; PILOT_RECOVERS; no owner-gate or Eye credit; [report](MARATHON63_20261103.md).|
+|2026-11-03 / Tier1 / new1295 / M63-CB|Unbroken page cable; drops(c); EXTENSION; 6,806 nominal keys.|MECH_INCOMPATIBLE; no owner-gate or Eye credit; [report](MARATHON63_20261103.md).|
+|2026-11-03 / Tier1 / new1296 / M63-D1|Triangular body gear; drops(d); NEW; 558,092 nominal keys.|EYE_EMPTY; 4/4 owner gate; Eye0 legal/0 admitted; [report](MARATHON63_20261103.md).|
+|2026-11-03 / Tier1 / new1297 / M63-D2|Square body gear; drops(d); NEW; 558,092 nominal keys.|EYE_EMPTY; 4/4 owner gate; Eye0 legal/0 admitted; [report](MARATHON63_20261103.md).|
+|2026-11-03 / Tier1 / new1298 / M63-G1|Cycle-walk arrow odometer; drops(e); NEW; 850,750 nominal keys.|EYE_EMPTY; 4/4 owner gate; Eye0 legal/0 admitted; [report](MARATHON63_20261103.md).|
+|2026-11-03 / Tier1 / new1299 / M63-G2|Cycle-walk arrow product relay; drops(e); NEW; 170,150 nominal keys.|EYE_EMPTY; 4/4 owner gate; Eye0 legal/0 admitted; [report](MARATHON63_20261103.md).|
+
+
+Step955 finished the four leftover Marathon63 gates and their single Eye runs; no readable text appeared. The frozen depth placement puts G1 body5 above64 matched nulls, and five second-change variants were tested under sealed pilots with up to four owner gates; exact outcomes and scope are in the report.
+
+|Date / tier / ID|Mechanism|Outcome|
+|---|---|---|
+|2026-11-03 / Tier1 / step955-REST-V2|Complete leftover953 V2 gate, unchanged settings.|4/4 GATE_PASSES; EYE_EMPTY,0 legal; [report](M63_REST_CYCLEWALK_20261103.md).|
+|2026-11-03 / Tier1 / step955-REST-R1|Complete leftover953 R1 gate, unchanged settings.|4/4 GATE_PASSES; EYE_EMPTY,0 legal; [report](M63_REST_CYCLEWALK_20261103.md).|
+|2026-11-03 / Tier1 / step955-REST-DG|Complete leftover953 DG gate, unchanged settings.|3/4 GATE_PASSES; EYE_EMPTY,0 legal; [report](M63_REST_CYCLEWALK_20261103.md).|
+|2026-11-03 / Tier1 / step955-REST-PN|Complete leftover953 PN gate, unchanged settings.|4/4 GATE_PASSES; EYE_EMPTY,0 legal; [report](M63_REST_CYCLEWALK_20261103.md).|
+|2026-11-03 / Tier1 / step955-DEPTH|Frozen64-null cycle-walk depth placement, no Eye refit.|G1 body5=13>null95=11,max12; sum79>null95=77. G2 body5=8<null95=10.85; report-only, no SIGNAL.|
+|2026-11-03 / Tier1 / step955-GXV|G1 + vowel audit twins; finite unknown-key decode attempt.|PILOT_RECOVERS; 4/4 GATE_PASSES; EYE_EMPTY; [report](M63_REST_CYCLEWALK_20261103.md).|
+|2026-11-03 / Tier1 / step955-GXW|G1 + word-length space trailer; finite unknown-key decode attempt.|PILOT_RECOVERS; 4/4 GATE_PASSES; EYE_EMPTY; [report](M63_REST_CYCLEWALK_20261103.md).|
+|2026-11-03 / Tier1 / step955-GXD|G1 + eight ligatures; finite unknown-key decode attempt.|PILOT_FAILS; gate not admitted; no Eye run; [report](M63_REST_CYCLEWALK_20261103.md).|
+|2026-11-03 / Tier1 / step955-GXR|G2 + twin-letter punch; finite unknown-key decode attempt.|PILOT_RECOVERS; 4/4 GATE_PASSES; EYE_EMPTY; [report](M63_REST_CYCLEWALK_20261103.md).|
+|2026-11-03 / Tier1 / step955-GXH|G1 + post-header triangular body gear; finite unknown-key decode attempt.|PILOT_RECOVERS; 4/4 GATE_PASSES; EYE_EMPTY; [report](M63_REST_CYCLEWALK_20261103.md).|

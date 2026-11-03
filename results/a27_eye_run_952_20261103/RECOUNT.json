@@ -1,0 +1,112 @@
+{
+  "historical_B3": "RECOUNT_B3_HISTORICAL.json",
+  "independent_physical": true,
+  "new_rules": [
+    "RECOUNT_L1.json"
+  ],
+  "summary_rows": [
+    {
+      "eye": "EYE_EMPTY",
+      "eye_nulls": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "gate": "A27_GATE_PASS",
+      "gate_nulls": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "plant_correct": [
+        1027,
+        1027,
+        1027,
+        1027
+      ],
+      "rule": "B3",
+      "runner": "RUNNER_VALIDATED",
+      "source_step": 947
+    },
+    {
+      "cost": {
+        "eye_elapsed": 288.7280806670001,
+        "gate_all_elapsed": 3655.651238208171,
+        "gate_collect_elapsed": 1413.6977433749998,
+        "gate_label": "A27_GATE_PASS",
+        "gate_native_extra": 107.89979351358488,
+        "machine_seconds": 6952.198327930756,
+        "other_elapsed": 120.23767041700012,
+        "rule": "L1",
+        "runner_elapsed": 390.6782827499999,
+        "workers": 2
+      },
+      "eye": "EYE_EMPTY",
+      "eye_nulls": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "failed_conditions": [],
+      "gate": "A27_GATE_PASS",
+      "gate_nulls": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "plant_correct": [
+        1027,
+        1027,
+        1027,
+        1027
+      ],
+      "rule": "L1",
+      "runner": "RUNNER_VALIDATED",
+      "source_step": 952
+    },
+    {
+      "eye": "NOT_AUTHORIZED",
+      "eye_nulls": null,
+      "gate": "DEFERRED_TO_LANE3",
+      "gate_nulls": null,
+      "plant_correct": null,
+      "rule": "H2",
+      "runner": "NOT_RUN",
+      "source_step": 952
+    },
+    {
+      "eye": "NOT_AUTHORIZED",
+      "eye_nulls": null,
+      "gate": "DEFERRED_TO_LANE3",
+      "gate_nulls": null,
+      "plant_correct": null,
+      "rule": "T1",
+      "runner": "NOT_RUN",
+      "source_step": 952
+    },
+    {
+      "eye": "NOT_AUTHORIZED",
+      "eye_nulls": null,
+      "gate": "DEFERRED_TO_LANE3",
+      "gate_nulls": null,
+      "plant_correct": null,
+      "rule": "H3",
+      "runner": "NOT_RUN",
+      "source_step": 952
+    },
+    {
+      "eye": "NOT_AUTHORIZED",
+      "eye_nulls": null,
+      "gate": "DEFERRED_TO_LANE3",
+      "gate_nulls": null,
+      "plant_correct": null,
+      "rule": "B2",
+      "runner": "NOT_RUN",
+      "source_step": 952
+    }
+  ]
+}

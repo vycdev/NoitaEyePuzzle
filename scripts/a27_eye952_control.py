@@ -44,7 +44,7 @@ def finish_rule(rule):
  eye=sum(x['seconds']for x in relevant if x['stage']==f'stage4_eye_{rule}')
  other=sum(x['seconds']for x in relevant if x['stage']in[f'freeze_{rule}',f'recount_{rule}'])
  cost=dict(rule=rule,workers=read(R/f'PLAN_{rule}.json')['workers'],gate_all_elapsed=allrow['elapsed_seconds'],gate_collect_elapsed=collect['elapsed_seconds'],gate_native_extra=allrow['native_extra_seconds'],runner_elapsed=runner,eye_elapsed=eye,other_elapsed=other,machine_seconds=sum(x['seconds']for x in relevant),gate_label=result['label'])
- save(R/f'COST_{rule}.json',cost);checkpoint('rule_'+rule+'_complete',**cost)
+ save(R/f'COST_{rule}.json',cost);checkpoint('rule_'+rule+'_complete',rule=rule,cost=cost)
 
 def main(start,after_all=False):
  for rule in ORDER[ORDER.index(start):]:

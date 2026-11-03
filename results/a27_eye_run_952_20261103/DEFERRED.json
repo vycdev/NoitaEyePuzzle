@@ -1,0 +1,31 @@
+{
+  "not_generated": true,
+  "plan": {
+    "closeout_reserve_seconds": 1200,
+    "components": {
+      "explicit_collect": 1445.3219782481938,
+      "eye": 288.7280806670001,
+      "freeze_frame_recount": 120.23767041700012,
+      "gate_all": 3737.427681520291,
+      "native_extra": 110.31349787778404,
+      "runner": 390.6782827499999
+    },
+    "decision": "DEFERRED_TO_LANE3",
+    "forecast_awake_seconds": 5982.393693602486,
+    "forecast_machine_seconds": 6092.70719148027,
+    "longjob_status": "long job: a30_queue_954_20261103 finished, accepted 11-03 02:12Z, cap 44.0 h, log ~/eyeloop/longjob/job.log",
+    "method": "Timing-only rolling last completed rule; worker scaling applies only outside serial collector; full elapsed plus native worker time charged conservatively.",
+    "reference": "L1",
+    "remaining_awake_seconds": 7261.758481,
+    "remaining_machine_seconds": 6813.242199360174,
+    "rule": "H2",
+    "workers": 2
+  },
+  "reason": "rolling measured machine forecast exceeds remaining budget minus1200s closeout reserve",
+  "rules": [
+    "H2",
+    "T1",
+    "H3",
+    "B2"
+  ]
+}
