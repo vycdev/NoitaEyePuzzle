@@ -1,0 +1,53 @@
+{
+  "command": [
+    "/Users/vycdev/eyeloop/venv/bin/python",
+    "-B",
+    "scripts/jl964_longjob.py",
+    "--resume",
+    "--base",
+    "/Users/vycdev/code/NoitaEyePuzzle-lane3/results/joint_long_964_20261103/generated/pilot_twenty",
+    "--arms-file",
+    "/Users/vycdev/code/NoitaEyePuzzle-lane3/results/joint_long_964_20261103/generated/twenty_ARMS.json",
+    "--cube-cap",
+    "1200",
+    "--job-seconds",
+    "3600",
+    "--max-completions",
+    "1"
+  ],
+  "independent_collection": {
+    "cubes": 1,
+    "keys": 0,
+    "passed": true,
+    "rows": [
+      {
+        "arm": "K_plant0",
+        "id": "6205831d19bbc03ffd6c4bfa66b0b7fd464adf0e8cc332ac2bf4ef9ca9e2c262",
+        "sealed": true,
+        "seconds": 1200.5094072499996,
+        "status": "UNKNOWN"
+      }
+    ]
+  },
+  "not_gate_credit": true,
+  "progress": {
+    "arms": {
+      "K_plant0": {
+        "cubes_done": 1,
+        "cubes_open": 84,
+        "machine_seconds": 1200.5094072499996,
+        "running": 0,
+        "split_depth": 1,
+        "status": "OPEN",
+        "terminal_unknown": 0
+      }
+    },
+    "cubes_done": 1,
+    "cubes_open": 84,
+    "machine_seconds": 1200.5094072499996,
+    "split_depth": 1,
+    "started_utc": "2026-11-03T06:53:12.017107+00:00",
+    "utc": "2026-11-03T07:13:13.189601+00:00",
+    "workers": 0
+  }
+}
