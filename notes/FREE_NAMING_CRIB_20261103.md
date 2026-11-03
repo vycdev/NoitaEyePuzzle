@@ -110,8 +110,9 @@ REQUEST_DRAFT_972.json is **not submitted**. It proposes **H3/A27**
 for lane3 after the active job, priced at a bounded **40 machine hours** with
 one worker:4pilot,24fresh-gate/null,10conditional Eye-parent menus and2reserve.
 This is an allocation proposal, not a runtime prediction: the1x truth timings
-are censored. The current live REQUEST.json, running job copy and protected
-964/965/970/971 task paths are untouched. No global installation, game/save,
+are censored. The live REQUEST.json, running job copy and protected numerical
+964/965/970/971 scripts/results are untouched; only the explicitly authorized
+pending965/970 ledger handoffs were folded and deleted. No global installation, game/save,
 Steam/login, private fixture/historical Eye answer, external research post,
 contact, settings/power change or unrelated-process action occurred.
 
@@ -131,3 +132,6 @@ caches remain ignored under this run's generated directory with a manifest.
 
 NEXT: Complete the H3/A27 free-naming1x crib census and its matched controls
 under a newly frozen long-job budget before attempting a fresh owner gate.
+
+Final Git-delivery clock checkpoint: **2026-11-03T11:30:30.742733+00:00**,
+**56.412 awake minutes**; machine charge remains **44.064 minutes**.
