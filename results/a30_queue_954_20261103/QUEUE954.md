@@ -1,19 +1,19 @@
 # Step954 rolling checkpoint
 
-Order: H3, H2, B3, T1, B2. Last checkpoint: B3 accepted in the slot at
-02:12 UTC on 2026-11-03; numerical work began at 02:13:25 UTC.
+Order: H3, H2, B3, T1, B2. B3 gate and Eye are complete. T1's offline
+freeze and resume control are pushed; its forecast selects the slot.
 
 |Rule|Gate|Eye|
 |---|---|---|
 |H3|A30_LEGAL_GATE_PASS, 4/4 exact, four empty nulls|EYE_EMPTY, four empty nulls|
 |H2|A30_LEGAL_GATE_PASS, 4/4 exact, four empty nulls|EYE_EMPTY, four empty nulls|
-|B3|REQUESTED; slot running; freeze pushed in 9b85c4e7|Not started|
-|T1|Not generated|Not started|
+|B3|A30_LEGAL_GATE_PASS, 4/4 exact, four empty nulls|EYE_EMPTY, four empty nulls|
+|T1|Slot request prepared; not generated|Not started|
 |B2|Not generated|Not started|
 
 The slot job is `a30_queue_954_20261103`, running the rule-specific frozen
-`a30q954_slot.py --rule B3 --resume`. Collect a finished job read-only through
-`a30q954_handoff.py collect --rule B3`. Gate-base copying preserves all sealed
+`a30q954_slot.py --rule T1 --resume`. Collect a finished job read-only through
+`a30q954_handoff.py collect --rule T1`. Gate-base copying preserves all sealed
 bytes; its absolute task-input strings are historical chunk metadata and are
 not rewritten. Do not resume the copied completed gate as a new search.
 
