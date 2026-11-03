@@ -1,3 +1,11 @@
+## Daily summary — November3,2026 (UTC), step977
+
+We tested whether a language model can fill missing opening guesses for six short puzzle rules with freely named symbols.
+The decoder passed 24 exact comparisons, retained 24 supplied true paths and caught all three planted faults while keeping training books separate from the test books.
+Neither tested beam width produced a complete decoding in 288 artificial message, shuffled control and wrong opening calls.
+All twelve rule-and-alphabet cells were weak, so no fresh recovery gate or Eye search ran and no readable plaintext was recovered.
+The next task is to apply all known opening letters before trimming the language beam on fresh artificial examples.
+
 ## Daily summary — November3,2026 (UTC), step973
 
 We tested whether repeated-looking passages supply enough extra letter matches to recover a fully shuffled symbol deck from short openings.
@@ -22110,3 +22118,36 @@ Marathon 67 tested eight keyword-mixed glyph-naming machines, including five sco
 |Tier 1 / M67-FY / FY|explicit keyword Fisher-Yates names 83 glyphs for CL; a legal key would decode all nine bodies and re-encrypt exactly.|30.584652 bits; pilot 2/2 exact, gate 4/4 exact; six matched synthetic nulls empty; Eye 0 keys; four parent nulls empty; Eye depth 17–20 versus 20-null maxima 19–22. [Report](https://github.com/vycdev/NoitaEyePuzzle/blob/main/notes/MARATHON67_20261103.md).|NOTHING / EYE_EMPTY; NEW, finite prior only|
 |Tier 1 / M67-DG / DG|diagonal two-pass column route names 83 glyphs for CL; a legal key would decode all nine bodies and re-encrypt exactly.|30.584652 bits; pilot 2/2 exact, gate 4/4 exact; six matched synthetic nulls empty; Eye 0 keys; four parent nulls empty; Eye depth 18–19 versus 20-null maxima 18–22. [Report](https://github.com/vycdev/NoitaEyePuzzle/blob/main/notes/MARATHON67_20261103.md).|NOTHING / EYE_EMPTY; NEW, finite prior only|
 |Tier 1 / M67-RF / RF|word-driven cut and riffle names 83 glyphs for CL; a legal key would decode all nine bodies and re-encrypt exactly.|30.584652 bits; pilot 2/2 exact, gate 4/4 exact; six matched synthetic nulls empty; Eye 0 keys; four parent nulls empty; Eye depth 17–23 versus 20-null maxima 20–23. [Report](https://github.com/vycdev/NoitaEyePuzzle/blob/main/notes/MARATHON67_20261103.md).|NOTHING / EYE_EMPTY; EXTENSION, finite prior only|
+
+
+# Step 975 — lane 2 pending Tier 1 rows
+
+The native clock-only TIED_ONE solver passes its exhaustive and fault controls, with 60 seconds frozen for the fresh ladder. The fresh ladder was not run because the three-hour new-cell cutoff had passed, and no Eye input was read, hashed or fitted.
+
+| Step | Hypothesis | Test | Result | Numerical receipt |
+|---|---|---|---|---|
+| 975a | Clock-only card paths can replace latent action histories in TIED_ONE. | Native window/card/bank constraints and independent leaf replay. | UNCLEAR for Eyes; synthetic controls pass. | 65.5439 physical-key bits; 20 reduced cases / 8,678,400 complete key-text tuples; 3/3 faults caught. |
+| 975b | Shared openings recover unknown physical keys under adequate native caps. | Frozen old-plant60/300/900 pilot, wrong cribs, then fresh-book ladder. | POWER_PRESENT. | Cap 60s; 4x,2x,1x,0.5x,0x all NOT_RUN (0 plants generated); L*=unmeasured. |
+| 975c | 970 other-family failures disappear at the new cap. | Unchanged frontend, one2x plant each. | UNCLEAR; CYCLE_STENCIL STILL_WALLED, BIT_SWITCH STILL_WALLED, ROUND_ROBIN STILL_WALLED. | Zero complete keys on these three calls; caps remain UNKNOWN for exclusion. |
+
+Full report: `notes/TIED_ONE_CLOCK_CRIB_20261103.md`; compact receipts: `results/tied_one_975_20261103/`.
+
+
+## Step977 — Free-naming language beam (new1332)
+
+|Date / tier / ID|Hypothesis and expected observation|Frozen test|Outcome and numbers|Limits|
+|---|---|---|---|---|
+|2026-11-03 /Tier1 /new1332-T1-A27|A character language prior replaces the missing crib under a free83-label naming.|B1024/16384,8s/call;2plants at1x/0x,2structural nulls and2wrong-menu cribs per plant per width.|NOTHING /BEAM_WEAK;0full legal outputs; no98%recoveries, gate or Eye access.|Finite beam/pilot only; no family exclusion. [Report](FREE_NAMING_BEAM_20261103.md).|
+|2026-11-03 /Tier1 /new1332-T1-A30|A character language prior replaces the missing crib under a free83-label naming.|B1024/16384,8s/call;2plants at1x/0x,2structural nulls and2wrong-menu cribs per plant per width.|NOTHING /BEAM_WEAK;0full legal outputs; no98%recoveries, gate or Eye access.|Finite beam/pilot only; no family exclusion. [Report](FREE_NAMING_BEAM_20261103.md).|
+|2026-11-03 /Tier1 /new1332-H2-A27|A character language prior replaces the missing crib under a free83-label naming.|B1024/16384,8s/call;2plants at1x/0x,2structural nulls and2wrong-menu cribs per plant per width.|NOTHING /BEAM_WEAK;0full legal outputs; no98%recoveries, gate or Eye access.|Finite beam/pilot only; no family exclusion. [Report](FREE_NAMING_BEAM_20261103.md).|
+|2026-11-03 /Tier1 /new1332-H2-A30|A character language prior replaces the missing crib under a free83-label naming.|B1024/16384,8s/call;2plants at1x/0x,2structural nulls and2wrong-menu cribs per plant per width.|NOTHING /BEAM_WEAK;0full legal outputs; no98%recoveries, gate or Eye access.|Finite beam/pilot only; no family exclusion. [Report](FREE_NAMING_BEAM_20261103.md).|
+|2026-11-03 /Tier1 /new1332-H3-A27|A character language prior replaces the missing crib under a free83-label naming.|B1024/16384,8s/call;2plants at1x/0x,2structural nulls and2wrong-menu cribs per plant per width.|NOTHING /BEAM_WEAK;0full legal outputs; no98%recoveries, gate or Eye access.|Finite beam/pilot only; no family exclusion. [Report](FREE_NAMING_BEAM_20261103.md).|
+|2026-11-03 /Tier1 /new1332-H3-A30|A character language prior replaces the missing crib under a free83-label naming.|B1024/16384,8s/call;2plants at1x/0x,2structural nulls and2wrong-menu cribs per plant per width.|NOTHING /BEAM_WEAK;0full legal outputs; no98%recoveries, gate or Eye access.|Finite beam/pilot only; no family exclusion. [Report](FREE_NAMING_BEAM_20261103.md).|
+|2026-11-03 /Tier1 /new1332-B3-A27|A character language prior replaces the missing crib under a free83-label naming.|B1024/16384,8s/call;2plants at1x/0x,2structural nulls and2wrong-menu cribs per plant per width.|NOTHING /BEAM_WEAK;0full legal outputs; no98%recoveries, gate or Eye access.|Finite beam/pilot only; no family exclusion. [Report](FREE_NAMING_BEAM_20261103.md).|
+|2026-11-03 /Tier1 /new1332-B3-A30|A character language prior replaces the missing crib under a free83-label naming.|B1024/16384,8s/call;2plants at1x/0x,2structural nulls and2wrong-menu cribs per plant per width.|NOTHING /BEAM_WEAK;0full legal outputs; no98%recoveries, gate or Eye access.|Finite beam/pilot only; no family exclusion. [Report](FREE_NAMING_BEAM_20261103.md).|
+|2026-11-03 /Tier1 /new1332-L1-A27|A character language prior replaces the missing crib under a free83-label naming.|B1024/16384,8s/call;2plants at1x/0x,2structural nulls and2wrong-menu cribs per plant per width.|NOTHING /BEAM_WEAK;0full legal outputs; no98%recoveries, gate or Eye access.|Finite beam/pilot only; no family exclusion. [Report](FREE_NAMING_BEAM_20261103.md).|
+|2026-11-03 /Tier1 /new1332-L1-A30|A character language prior replaces the missing crib under a free83-label naming.|B1024/16384,8s/call;2plants at1x/0x,2structural nulls and2wrong-menu cribs per plant per width.|NOTHING /BEAM_WEAK;0full legal outputs; no98%recoveries, gate or Eye access.|Finite beam/pilot only; no family exclusion. [Report](FREE_NAMING_BEAM_20261103.md).|
+|2026-11-03 /Tier1 /new1332-B2-A27|A character language prior replaces the missing crib under a free83-label naming.|B1024/16384,8s/call;2plants at1x/0x,2structural nulls and2wrong-menu cribs per plant per width.|NOTHING /BEAM_WEAK;0full legal outputs; no98%recoveries, gate or Eye access.|Finite beam/pilot only; no family exclusion. [Report](FREE_NAMING_BEAM_20261103.md).|
+|2026-11-03 /Tier1 /new1332-B2-A30|A character language prior replaces the missing crib under a free83-label naming.|B1024/16384,8s/call;2plants at1x/0x,2structural nulls and2wrong-menu cribs per plant per width.|NOTHING /BEAM_WEAK;0full legal outputs; no98%recoveries, gate or Eye access.|Finite beam/pilot only; no family exclusion. [Report](FREE_NAMING_BEAM_20261103.md).|
+|2026-11-03 /Tier1 /new1332-controls|The language beam preserves exact puzzle legality and ranks only legal prefixes.|24exact set comparisons/9216tuples,24truth-forced legality paths,3faults; independent physical recount.|CONTROLS_PASS /RECOUNT_PASS; models and original972pins preserved.|Truth control supplies word and text; no recovery credit. [Recount](../results/fn_beam_977_20261103/RECOUNT.json).|
+|2026-11-03 /Tier1 /new1328-NEXT status after977|A pure passage-tie rule may eventually add constraints.|HELD_LOW;973ties bite only at later copies;977loses truth early.|No new tie search; existing impure-rule limits preserved.|A future task needs fresh purity controls and useful earlier propagation; no automatic restart.|

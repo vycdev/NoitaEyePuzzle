@@ -1,0 +1,103 @@
+{
+  "books": [
+    {
+      "A": 27,
+      "book": 2956,
+      "characters": 331362,
+      "comparison_hashes": [
+        "894c80401a077c933813d370d6c0a3662e914667c05cc6284197b2e196d58eae",
+        "abbbc1d40f6a90536c344f0f7d37d1f8382602dbe524df0b152bb0e4a8026c3a"
+      ],
+      "excluded_hash_overlap": false,
+      "excluded_id_overlap": false,
+      "language": "English",
+      "normalized_sha256": "abbbc1d40f6a90536c344f0f7d37d1f8382602dbe524df0b152bb0e4a8026c3a",
+      "raw_sha256": "5f421e09647ac62e84fa8d23ecb52cab28b1c6aa9166999c02e83f4c2ee5b9ff",
+      "title": "The Memoirs of Jacques Casanova de Seingalt, 1725-1798. Volume 06: Paris",
+      "url": "https://www.gutenberg.org/cache/epub/2956/pg2956.txt"
+    },
+    {
+      "A": 27,
+      "book": 4300,
+      "characters": 1424556,
+      "comparison_hashes": [
+        "33131cbb35e45276d7b8adbf2fbe5f3391e3b7cd3dbd84ace4013a7c23ad3a73",
+        "65bdc41ea96c235a579818606ae52607f781e74c44bc67f27254695e2113ff4f"
+      ],
+      "excluded_hash_overlap": false,
+      "excluded_id_overlap": false,
+      "language": "English",
+      "normalized_sha256": "65bdc41ea96c235a579818606ae52607f781e74c44bc67f27254695e2113ff4f",
+      "raw_sha256": "e03094626f9528cf3fc287a49d6edbdbf47cd40483cb13ceb301e74e15ebbf9e",
+      "title": "Ulysses",
+      "url": "https://www.gutenberg.org/cache/epub/4300/pg4300.txt"
+    },
+    {
+      "A": 30,
+      "book": 13745,
+      "characters": 614840,
+      "comparison_hashes": [
+        "4e91cd518dc8e3b64717dd1765e422d33d2ff24a54d2968b73534e088eb7a16a",
+        "faef69684b5728ccb6fcb7664720c1b483d9ec0c3c31238070461d1e538f8765"
+      ],
+      "excluded_hash_overlap": false,
+      "excluded_id_overlap": false,
+      "language": "Finnish",
+      "normalized_sha256": "faef69684b5728ccb6fcb7664720c1b483d9ec0c3c31238070461d1e538f8765",
+      "raw_sha256": "482880877fd18af42b784363414613a91e4461f4b4701d05bfe31db5292941dd",
+      "title": "Lastuja IV-VII",
+      "url": "https://www.gutenberg.org/cache/epub/13745/pg13745.txt"
+    },
+    {
+      "A": 30,
+      "book": 11967,
+      "characters": 313327,
+      "comparison_hashes": [
+        "72521b9cf28bbec490dab29fe22ea1096c656b727622b3db809158102e8fad41",
+        "84d4749db83884cf98aebeca9129edcf7c22f737575bb13ce57574d6cf0ded43"
+      ],
+      "excluded_hash_overlap": false,
+      "excluded_id_overlap": false,
+      "language": "Finnish",
+      "normalized_sha256": "84d4749db83884cf98aebeca9129edcf7c22f737575bb13ce57574d6cf0ded43",
+      "raw_sha256": "e961c000e804efb49e407167929d6108e43b57c552f07880206ba8b540ff88ff",
+      "title": "Sanomalehtimiesajoiltani",
+      "url": "https://www.gutenberg.org/cache/epub/11967/pg11967.txt"
+    }
+  ],
+  "freeze_before_decode": true,
+  "leak_check": {
+    "H_books_excluded": [
+      10927,
+      13850,
+      13919,
+      11296
+    ],
+    "ids_disjoint": true,
+    "normalized_hashes_disjoint": true,
+    "registry_count": 178
+  },
+  "models": [
+    {
+      "A": 27,
+      "bytes": 2207520,
+      "min_logp": -32.12336730957031,
+      "normalization_pass": true,
+      "order": 4,
+      "path": "results/fn_beam_977_20261103/generated/models/A27.bin",
+      "sha256": "999d55fe34a6b5654b8c736fcaa972defef46aa8fcd7f44ee0c8ff0d60c2ff9a",
+      "smoothing": "unigram add0.1; higher orders interpolated Dirichlet total10 against lower-order suffix"
+    },
+    {
+      "A": 30,
+      "bytes": 3351720,
+      "min_logp": -35.91884994506836,
+      "normalization_pass": true,
+      "order": 4,
+      "path": "results/fn_beam_977_20261103/generated/models/A30.bin",
+      "sha256": "43b653f30830420d5aa32743448b55e54c151031b0e3cce9d04134931a22fa71",
+      "smoothing": "unigram add0.1; higher orders interpolated Dirichlet total10 against lower-order suffix"
+    }
+  ],
+  "source_freeze_sha256": "3adadb2a5113368c381d5fea0c86232508a3a85d64bf2a9a079922663b6b066d"
+}
