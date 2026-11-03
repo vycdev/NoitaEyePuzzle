@@ -1,0 +1,499 @@
+{
+  "all_outputs_sealed_before_grade": true,
+  "families": [
+    {
+      "Lstar": "DEFERRED",
+      "bits": 8,
+      "family": 0,
+      "label": "FAMILY_SOLVES",
+      "name": "TIED_ONE",
+      "null_keys": 0,
+      "plants": 2,
+      "plants_solved": 2
+    },
+    {
+      "Lstar": "DEFERRED",
+      "bits": 24,
+      "family": 1,
+      "label": "FAMILY_WALL",
+      "name": "TIED_THREE",
+      "null_keys": 0,
+      "plants": 2,
+      "plants_solved": 1
+    },
+    {
+      "Lstar": "DEFERRED",
+      "bits": 8,
+      "family": 2,
+      "label": "FAMILY_SOLVES",
+      "name": "CYCLE_STENCIL",
+      "null_keys": 0,
+      "plants": 2,
+      "plants_solved": 2
+    },
+    {
+      "Lstar": "DEFERRED",
+      "bits": 12,
+      "family": 3,
+      "label": "FAMILY_SOLVES",
+      "name": "BIT_SWITCH",
+      "null_keys": 0,
+      "plants": 2,
+      "plants_solved": 2
+    },
+    {
+      "Lstar": "DEFERRED",
+      "bits": 12,
+      "family": 4,
+      "label": "FAMILY_SOLVES",
+      "name": "ROUND_ROBIN",
+      "null_keys": 0,
+      "plants": 2,
+      "plants_solved": 2
+    }
+  ],
+  "interpretation": "A capped search is UNKNOWN. Failure measures the unknown reader/label/family-key search together; it does not identify or exclude the cipher.",
+  "label": "SOME_FAMILY_SOLVES",
+  "rows": [
+    {
+      "correct": 1027,
+      "exact_reencrypt": true,
+      "family": 0,
+      "key_returned": true,
+      "kind": "plant",
+      "leaves": 1,
+      "nodes": 446,
+      "output": {
+        "bytes": 1749,
+        "path": "results/struct_actions_970_20261103/generated/outputs/P_TIED_ONE_0.json",
+        "sha256": "97929b1c71f61e21882522ce897eba26ff0390d66c840d86b3227df9e6d70e8e"
+      },
+      "seal": {
+        "bytes": 708,
+        "path": "results/struct_actions_970_20261103/generated/outputs/P_TIED_ONE_0.SEAL.json",
+        "sha256": "7abbefacca0b54a0ba11d63395c7a30cc2a46e35017677c5f1ea4e322b639532"
+      },
+      "seconds": 17.939,
+      "status": "SOLVED",
+      "tag": "P_TIED_ONE_0"
+    },
+    {
+      "correct": 1027,
+      "exact_reencrypt": true,
+      "family": 0,
+      "key_returned": true,
+      "kind": "plant",
+      "leaves": 1,
+      "nodes": 57,
+      "output": {
+        "bytes": 1878,
+        "path": "results/struct_actions_970_20261103/generated/outputs/P_TIED_ONE_1.json",
+        "sha256": "621365eda43ab3bb7951cde31c41354e2eff1e891ba8cbd54c4d7aec090fe457"
+      },
+      "seal": {
+        "bytes": 708,
+        "path": "results/struct_actions_970_20261103/generated/outputs/P_TIED_ONE_1.SEAL.json",
+        "sha256": "8dd09104a22de6a4491177b7c0f7b3664a0418b5fd30479ab82f5f4e47a2d688"
+      },
+      "seconds": 2.32196,
+      "status": "SOLVED",
+      "tag": "P_TIED_ONE_1"
+    },
+    {
+      "correct": null,
+      "exact_reencrypt": false,
+      "family": 0,
+      "key_returned": false,
+      "kind": "wrong",
+      "leaves": 0,
+      "nodes": 27,
+      "output": {
+        "bytes": 256,
+        "path": "results/struct_actions_970_20261103/generated/outputs/W_TIED_ONE.json",
+        "sha256": "4382984d113baa6d15a815766ba67c446a0f172e683601b4cccfd75d0fb8d8e2"
+      },
+      "seal": {
+        "bytes": 701,
+        "path": "results/struct_actions_970_20261103/generated/outputs/W_TIED_ONE.SEAL.json",
+        "sha256": "18fc6a481ea4acc182faaa4c4a03047f8c8501efc1c005809dd5e58f86b143a5"
+      },
+      "seconds": 2.02313,
+      "status": "UNSAT",
+      "tag": "W_TIED_ONE"
+    },
+    {
+      "correct": null,
+      "exact_reencrypt": false,
+      "family": 0,
+      "key_returned": false,
+      "kind": "kernel",
+      "leaves": 0,
+      "nodes": 34,
+      "output": {
+        "bytes": 265,
+        "path": "results/struct_actions_970_20261103/generated/outputs/N_TIED_ONE.json",
+        "sha256": "376324c89e4e7a89f939d8ccb667b8275e2f1eddc7bf3031990236b12923c732"
+      },
+      "seal": {
+        "bytes": 701,
+        "path": "results/struct_actions_970_20261103/generated/outputs/N_TIED_ONE.SEAL.json",
+        "sha256": "403cfbc59e926dd0b0244f17eda2d6ad424ab36de8f22784546a251b6933bd94"
+      },
+      "seconds": 4.70712,
+      "status": "UNKNOWN_CAP",
+      "tag": "N_TIED_ONE"
+    },
+    {
+      "correct": null,
+      "exact_reencrypt": false,
+      "family": 1,
+      "key_returned": false,
+      "kind": "plant",
+      "leaves": 0,
+      "nodes": 702,
+      "output": {
+        "bytes": 270,
+        "path": "results/struct_actions_970_20261103/generated/outputs/P_TIED_THREE_0.json",
+        "sha256": "25960c616fe4a7ec1aa139ff4d871d9cef353fb86318594b14b132727ba5c9c6"
+      },
+      "seal": {
+        "bytes": 714,
+        "path": "results/struct_actions_970_20261103/generated/outputs/P_TIED_THREE_0.SEAL.json",
+        "sha256": "755cdd2171004180b5909ac1f6a48fff8028e0eacae3a5e44e43701351ace261"
+      },
+      "seconds": 22.6696,
+      "status": "UNKNOWN_CAP",
+      "tag": "P_TIED_THREE_0"
+    },
+    {
+      "correct": 1027,
+      "exact_reencrypt": true,
+      "family": 1,
+      "key_returned": true,
+      "kind": "plant",
+      "leaves": 1,
+      "nodes": 17,
+      "output": {
+        "bytes": 1760,
+        "path": "results/struct_actions_970_20261103/generated/outputs/P_TIED_THREE_1.json",
+        "sha256": "a4d77ceb086158e49c16b8c0529c48d731b465df224869e52547b843197e36c0"
+      },
+      "seal": {
+        "bytes": 714,
+        "path": "results/struct_actions_970_20261103/generated/outputs/P_TIED_THREE_1.SEAL.json",
+        "sha256": "e7ffcfb9b4bcc547d3b353f906fcd0d87d7ed7150c55549ded93e7936d1df25a"
+      },
+      "seconds": 2.69992,
+      "status": "SOLVED",
+      "tag": "P_TIED_THREE_1"
+    },
+    {
+      "correct": null,
+      "exact_reencrypt": false,
+      "family": 1,
+      "key_returned": false,
+      "kind": "wrong",
+      "leaves": 0,
+      "nodes": 27,
+      "output": {
+        "bytes": 256,
+        "path": "results/struct_actions_970_20261103/generated/outputs/W_TIED_THREE.json",
+        "sha256": "edd47c4d58be39a4e5558361f212c24deb77e22ed475158668c361aa3ba439b6"
+      },
+      "seal": {
+        "bytes": 708,
+        "path": "results/struct_actions_970_20261103/generated/outputs/W_TIED_THREE.SEAL.json",
+        "sha256": "906149035a58c6381a5ee50d342b5359dc34e58771fc1c94e267a1a81a182b44"
+      },
+      "seconds": 1.99213,
+      "status": "UNSAT",
+      "tag": "W_TIED_THREE"
+    },
+    {
+      "correct": null,
+      "exact_reencrypt": false,
+      "family": 1,
+      "key_returned": false,
+      "kind": "kernel",
+      "leaves": 0,
+      "nodes": 27,
+      "output": {
+        "bytes": 258,
+        "path": "results/struct_actions_970_20261103/generated/outputs/N_TIED_THREE.json",
+        "sha256": "97f0d53154076eb269ab5b394f47762f2049c394de4fc01b62204322871e7627"
+      },
+      "seal": {
+        "bytes": 707,
+        "path": "results/struct_actions_970_20261103/generated/outputs/N_TIED_THREE.SEAL.json",
+        "sha256": "51de6f8421fb4e66476bf623364ca936b417af18f131093f4de3fe488880c013"
+      },
+      "seconds": 4.96839,
+      "status": "UNSAT",
+      "tag": "N_TIED_THREE"
+    },
+    {
+      "correct": 1027,
+      "exact_reencrypt": true,
+      "family": 2,
+      "key_returned": true,
+      "kind": "plant",
+      "leaves": 1,
+      "nodes": 22,
+      "output": {
+        "bytes": 1840,
+        "path": "results/struct_actions_970_20261103/generated/outputs/P_CYCLE_STENCIL_0.json",
+        "sha256": "27163b829b6355427c32e7c8b1948eb2f361ac5726e46431f17a5c59e817c142"
+      },
+      "seal": {
+        "bytes": 723,
+        "path": "results/struct_actions_970_20261103/generated/outputs/P_CYCLE_STENCIL_0.SEAL.json",
+        "sha256": "498e2b50bfc4d2b615a78bf4def8c6611e6d548fb5f3dad5b8bf3dfc516753df"
+      },
+      "seconds": 6.10366,
+      "status": "SOLVED",
+      "tag": "P_CYCLE_STENCIL_0"
+    },
+    {
+      "correct": 1027,
+      "exact_reencrypt": true,
+      "family": 2,
+      "key_returned": true,
+      "kind": "plant",
+      "leaves": 1,
+      "nodes": 16,
+      "output": {
+        "bytes": 1836,
+        "path": "results/struct_actions_970_20261103/generated/outputs/P_CYCLE_STENCIL_1.json",
+        "sha256": "7219ebefd26c561a71fdfa3c94d67fd345c29afa171433c41372d2c120495f46"
+      },
+      "seal": {
+        "bytes": 723,
+        "path": "results/struct_actions_970_20261103/generated/outputs/P_CYCLE_STENCIL_1.SEAL.json",
+        "sha256": "f362245ab49ef3ab4608ca357446dd87b197d926daccebe6a8ef277591d73cbe"
+      },
+      "seconds": 4.66082,
+      "status": "SOLVED",
+      "tag": "P_CYCLE_STENCIL_1"
+    },
+    {
+      "correct": null,
+      "exact_reencrypt": false,
+      "family": 2,
+      "key_returned": false,
+      "kind": "wrong",
+      "leaves": 0,
+      "nodes": 27,
+      "output": {
+        "bytes": 256,
+        "path": "results/struct_actions_970_20261103/generated/outputs/W_CYCLE_STENCIL.json",
+        "sha256": "798386d273fbef5c83813349672e969daf7b0d61887a183c6053ad1361f1552f"
+      },
+      "seal": {
+        "bytes": 717,
+        "path": "results/struct_actions_970_20261103/generated/outputs/W_CYCLE_STENCIL.SEAL.json",
+        "sha256": "7308210a09cfa5413284f3760889195d73d84cb04fef358fc51b9ac0a1a63807"
+      },
+      "seconds": 2.16482,
+      "status": "UNSAT",
+      "tag": "W_CYCLE_STENCIL"
+    },
+    {
+      "correct": null,
+      "exact_reencrypt": false,
+      "family": 2,
+      "key_returned": false,
+      "kind": "kernel",
+      "leaves": 0,
+      "nodes": 27,
+      "output": {
+        "bytes": 257,
+        "path": "results/struct_actions_970_20261103/generated/outputs/N_CYCLE_STENCIL.json",
+        "sha256": "967f7f2ec0178aa2af373e8d66c2da256e69dc19c015a74571ad987f0e71be1e"
+      },
+      "seal": {
+        "bytes": 716,
+        "path": "results/struct_actions_970_20261103/generated/outputs/N_CYCLE_STENCIL.SEAL.json",
+        "sha256": "39ac492bea98c3271b2f99322df53aaf092f4f9002f8ac427d9d201c87aa174c"
+      },
+      "seconds": 5.295,
+      "status": "UNSAT",
+      "tag": "N_CYCLE_STENCIL"
+    },
+    {
+      "correct": 1027,
+      "exact_reencrypt": true,
+      "family": 3,
+      "key_returned": true,
+      "kind": "plant",
+      "leaves": 1,
+      "nodes": 27,
+      "output": {
+        "bytes": 1823,
+        "path": "results/struct_actions_970_20261103/generated/outputs/P_BIT_SWITCH_0.json",
+        "sha256": "029790367f5dd14ea23a362cd1dc4d35db7bb759e1c956f1d79706e5ed8021d8"
+      },
+      "seal": {
+        "bytes": 714,
+        "path": "results/struct_actions_970_20261103/generated/outputs/P_BIT_SWITCH_0.SEAL.json",
+        "sha256": "43bada68f7bc8855b900844938a673291c03f10db8be3a6df3bf290be8709efa"
+      },
+      "seconds": 5.64505,
+      "status": "SOLVED",
+      "tag": "P_BIT_SWITCH_0"
+    },
+    {
+      "correct": 1027,
+      "exact_reencrypt": true,
+      "family": 3,
+      "key_returned": true,
+      "kind": "plant",
+      "leaves": 1,
+      "nodes": 80,
+      "output": {
+        "bytes": 1742,
+        "path": "results/struct_actions_970_20261103/generated/outputs/P_BIT_SWITCH_1.json",
+        "sha256": "e33196f255e2062d512871b08b7ac37603e75b13f25767e96b97533daf9cdecb"
+      },
+      "seal": {
+        "bytes": 714,
+        "path": "results/struct_actions_970_20261103/generated/outputs/P_BIT_SWITCH_1.SEAL.json",
+        "sha256": "f2d27bd570a5a51a55ca25612d885ef462bedcfbb1e9fe5b776c8ec30f82fd10"
+      },
+      "seconds": 4.80677,
+      "status": "SOLVED",
+      "tag": "P_BIT_SWITCH_1"
+    },
+    {
+      "correct": null,
+      "exact_reencrypt": false,
+      "family": 3,
+      "key_returned": false,
+      "kind": "wrong",
+      "leaves": 0,
+      "nodes": 27,
+      "output": {
+        "bytes": 256,
+        "path": "results/struct_actions_970_20261103/generated/outputs/W_BIT_SWITCH.json",
+        "sha256": "c96055f471988d8e2fed0ac57784cfd93e9ad1edd27497028551e3a12eee848b"
+      },
+      "seal": {
+        "bytes": 708,
+        "path": "results/struct_actions_970_20261103/generated/outputs/W_BIT_SWITCH.SEAL.json",
+        "sha256": "1922d09f9188d449365032f7a6aeaff3bf14bdc59171f05bb22d96645c7a803a"
+      },
+      "seconds": 2.43163,
+      "status": "UNSAT",
+      "tag": "W_BIT_SWITCH"
+    },
+    {
+      "correct": null,
+      "exact_reencrypt": false,
+      "family": 3,
+      "key_returned": false,
+      "kind": "kernel",
+      "leaves": 0,
+      "nodes": 27,
+      "output": {
+        "bytes": 259,
+        "path": "results/struct_actions_970_20261103/generated/outputs/N_BIT_SWITCH.json",
+        "sha256": "4a9dc9a781dcf5e8ce353a7882df96dbc8e89ac8e6f3dd122380c8be58a96ea5"
+      },
+      "seal": {
+        "bytes": 707,
+        "path": "results/struct_actions_970_20261103/generated/outputs/N_BIT_SWITCH.SEAL.json",
+        "sha256": "450555171cb018f4f30acc164a175777cf4d37b3f8f0cfa23faa9181328b9484"
+      },
+      "seconds": 6.05053,
+      "status": "UNSAT",
+      "tag": "N_BIT_SWITCH"
+    },
+    {
+      "correct": 1027,
+      "exact_reencrypt": true,
+      "family": 4,
+      "key_returned": true,
+      "kind": "plant",
+      "leaves": 1,
+      "nodes": 711,
+      "output": {
+        "bytes": 1802,
+        "path": "results/struct_actions_970_20261103/generated/outputs/P_ROUND_ROBIN_0.json",
+        "sha256": "a823c958edea068184ae002fa93db52e5f68650c1baa9006dcacaa085ab725da"
+      },
+      "seal": {
+        "bytes": 718,
+        "path": "results/struct_actions_970_20261103/generated/outputs/P_ROUND_ROBIN_0.SEAL.json",
+        "sha256": "636bdf6bab8c5be94c29917ac484ac984aa827403195a1f9bbf1f2817e5ba231"
+      },
+      "seconds": 42.8851,
+      "status": "SOLVED",
+      "tag": "P_ROUND_ROBIN_0"
+    },
+    {
+      "correct": 1027,
+      "exact_reencrypt": true,
+      "family": 4,
+      "key_returned": true,
+      "kind": "plant",
+      "leaves": 1,
+      "nodes": 153,
+      "output": {
+        "bytes": 1799,
+        "path": "results/struct_actions_970_20261103/generated/outputs/P_ROUND_ROBIN_1.json",
+        "sha256": "573ff158908c6420c73239bc2dfff7cbd02808d2c567c4f522b680cf7f393347"
+      },
+      "seal": {
+        "bytes": 718,
+        "path": "results/struct_actions_970_20261103/generated/outputs/P_ROUND_ROBIN_1.SEAL.json",
+        "sha256": "42f478bff3230c66fee959be9afc4b2523cbb95224f9dbf6ee25ada18ece2a7d"
+      },
+      "seconds": 11.5296,
+      "status": "SOLVED",
+      "tag": "P_ROUND_ROBIN_1"
+    },
+    {
+      "correct": null,
+      "exact_reencrypt": false,
+      "family": 4,
+      "key_returned": false,
+      "kind": "wrong",
+      "leaves": 0,
+      "nodes": 27,
+      "output": {
+        "bytes": 256,
+        "path": "results/struct_actions_970_20261103/generated/outputs/W_ROUND_ROBIN.json",
+        "sha256": "8a0f80a2e58fba354d65ef68fca9dd101c888760972d130d6403bb7ac0835ffc"
+      },
+      "seal": {
+        "bytes": 711,
+        "path": "results/struct_actions_970_20261103/generated/outputs/W_ROUND_ROBIN.SEAL.json",
+        "sha256": "b9da2321b9715a27eb7bc2a3ea08fb66d26f1f4fe13db47f512eb18202c18bbe"
+      },
+      "seconds": 2.46923,
+      "status": "UNSAT",
+      "tag": "W_ROUND_ROBIN"
+    },
+    {
+      "correct": null,
+      "exact_reencrypt": false,
+      "family": 4,
+      "key_returned": false,
+      "kind": "kernel",
+      "leaves": 0,
+      "nodes": 51,
+      "output": {
+        "bytes": 265,
+        "path": "results/struct_actions_970_20261103/generated/outputs/N_ROUND_ROBIN.json",
+        "sha256": "c2c9f224b292f7a18d2ff017d1f74073fd6e84625b6049d991748a5b1e44d28a"
+      },
+      "seal": {
+        "bytes": 709,
+        "path": "results/struct_actions_970_20261103/generated/outputs/N_ROUND_ROBIN.SEAL.json",
+        "sha256": "a5ecaa42b6d1bb45adbb7a163d73c6a62ebfb90126b6e295ffd7d607a56358dd"
+      },
+      "seconds": 8.33516,
+      "status": "UNKNOWN_CAP",
+      "tag": "N_ROUND_ROBIN"
+    }
+  ]
+}

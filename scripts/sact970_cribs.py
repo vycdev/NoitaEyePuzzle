@@ -2,18 +2,38 @@
 from sact970_source import *
 import copy
 
+def strict_joint(tag,inp,cap):
+    """Same enclosing budget for each plant and its matched wrong crib."""
+    out=G/'outputs'/f'{tag}.json';seal=out.with_suffix('.SEAL.json')
+    assert not out.exists() and not seal.exists()
+    tic=time.monotonic();capped=False
+    with out.with_suffix('.log').open('w') as log:
+        try:
+            subprocess.run([sys.executable,'-B',str(ROOT/'scripts/sact970_joint.py'),str(inp),str(out),'--cap',str(max(1,cap-2))],
+                           stdout=log,stderr=log,timeout=cap,check=True)
+        except subprocess.TimeoutExpired:
+            capped=True
+            if not out.exists():write(out,dict(status='UNKNOWN_CAP',seconds=time.monotonic()-tic,key=None,plaintext=[],reason='whole-call build/search cap'))
+    elapsed=time.monotonic()-tic
+    write(seal,dict(tag=tag,input=pin(inp),output=pin(out),solver=pin(ROOT/'scripts/sact970_joint.py'),
+          wall_seconds=elapsed,enclosing_cap=capped,outer_cap_seconds=cap,utc=dt.datetime.now(dt.timezone.utc).isoformat()))
+    charge(tag,elapsed)
+    return read(out)
+
 def main():
     checkpoint=boundary('stage3_start');tic=time.monotonic()
     families=[r['family'] for r in read(D/'PILOT_RESULTS.json')['families'] if r['label']=='FAMILY_SOLVES']
     assert families
-    cap=min(300,int(2250/(6*len(families)))-30);nullcap=30
+    cap=min(300,int(2250/(12*len(families))));nullcap=cap
     base=[24,24,24,5,9,5,20,20,20]
     lengths={str(mult):[min(n,mult*k) for n,k in zip(L,base)] for mult in (1,2,4)}
     protocol=dict(families=families,lengths=lengths,base_geometry='Union of three24, three20, four9 and six5 openings; shared nested prefixes are counted once per body.',
-       cap_seconds=cap,null_cap_seconds=nullcap,stage_max_seconds=2700,workers=1,
+       cap_seconds=cap,null_cap_seconds=nullcap,inner_cap_seconds=cap-2,stage_max_seconds=2700,workers=1,
        success='2/2 planted texts at least98% correct with all residuals certified by a legal family key re-encrypting the entire packet exactly; both matched wrong natural-prose crib calls return no key.',
        source_seeds='970401000+1000*family+100*rung_index+replicate',wrong_seeds='970451000+1000*family+100*rung_index+replicate',
-       solver=pin(ROOT/'scripts/sact970_joint.py'),families_pin=pin(D/'ACTION_FAMILIES.json'),frozen_before_generation=True)
+       solver=pin(ROOT/'scripts/sact970_joint.py'),controller=pin(ROOT/'scripts/sact970_cribs.py'),
+       budget_rule='All plant/wrong-crib pairs have the identical enclosing cap including startup and build; two seconds inside it are reserved for result serialization. All48 calls fit the45-minute stage.',
+       families_pin=pin(D/'ACTION_FAMILIES.json'),frozen_before_generation=True)
     assert not (D/'RUNG_DEFINITIONS.json').exists();write(D/'RUNG_DEFINITIONS.json',protocol)
     rows=[]
     for fam in families:
@@ -33,7 +53,7 @@ def main():
     for row in rows:
         callcap=cap if row['kind']=='plant' else nullcap
         assert time.monotonic()-tic+callcap+20<2700
-        result=run_joint(row['tag'],ROOT/row['input']['path'],callcap)
+        result=strict_joint(row['tag'],ROOT/row['input']['path'],callcap)
         print(row['tag'],result['status'],flush=True)
     # Seal audit precedes every evaluator answer read.
     for row in rows:

@@ -2,4 +2,4 @@ Five short rules for the letter actions were built and checked on fresh test mes
 
 |Step|Tier|Idea|Result|Evidence|Scope|
 |---|---|---|---|---|---|
-|970|1|Short-key structured I_ARC actions as a consumer for opening cribs|STRUCTURED_FAMILIES_FROZEN; actions8/24/8/12/12bits|[Report](../STRUCTURED_ACTIONS_CRIB_20261103.md); [Families](../../results/struct_actions_970_20261103/ACTION_FAMILIES.json)|Synthetic only; no owner-gate or Eye credit|
+|970|1|Short-key structured I_ARC actions as a consumer for opening cribs|SOME_FAMILY_SOLVES; actions8/24/8/12/12bits|[Report](../STRUCTURED_ACTIONS_CRIB_20261103.md); [Families](../../results/struct_actions_970_20261103/ACTION_FAMILIES.json)|Synthetic only; no owner-gate or Eye credit|

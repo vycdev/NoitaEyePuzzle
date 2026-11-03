@@ -23,7 +23,7 @@ def report():
         p=pilot['families'][f['id']] if pilot else None
         c=next((c for c in cribs['families'] if c['family']==f['id']),None) if cribs else None
         result=f"{p['label']};{p['plants_solved']}/2" if p else 'Pending'
-        ladder=c['label'] if c else 'DEFERRED: whole-text prerequisite' if pilot else 'Pending'
+        ladder=c['label'] if c else 'Pending opening ladder' if p and p['label']=='FAMILY_SOLVES' else 'DEFERRED: whole-text prerequisite' if pilot else 'Pending'
         lines.append(f"|{f['name']}|{f['fixed_length_action_bits']}|{f['parameter_count']:,}|{result}|{ladder}|")
     lines+=['',
        'TIED_ONE uses one offset per side and one common matching. TIED_THREE uses offsets for three letter classes modulo3. CYCLE_STENCIL moves the adjacent-pair stencil by the letter index. BIT_SWITCH uses the parity of a two-bit letter mask to choose01/23/45 versus02/14/35. ROUND_ROBIN chooses one of the five perfect matchings in a six-player schedule, with one roster site fixed. Each rule is operable from a short table and at most six small parameters.','',
@@ -36,7 +36,8 @@ def report():
         lines+=['The power pilot uses **180seconds per plant and30seconds per null**, inside the requested five-minute per-call ceiling. This allocation fits all five families inside the40-minute stage; ten five-minute plant caps alone would exceed that stage limit. All20outputs were sealed before evaluator grading. Each family has two whole-plaintext plants, one natural wrong-plaintext null and one separate-prose legal random-action kernel null. Kernel nulls are negative controls for the structured prior, not illegal I_ARC packets.','',
           '|Call|Status|Seconds|Nodes|Valid key|','|---|---|---:|---:|---|']
         for r in pilot['rows']:lines.append(f"|{r['tag']}|{r['status']}|{r['seconds']:.3f}|{r['nodes']}|{'yes' if r['exact_reencrypt'] else 'no'}|")
-        lines+=['','Capped results remain UNKNOWN and supply no family-exclusion or cipher SIGNAL. A whole-text solution can have an equivalent key; exact re-encryption is required and the original planted key is not the success target.','']
+        lines+=['','Capped results remain UNKNOWN and supply no family-exclusion or cipher SIGNAL. A whole-text solution can have an equivalent key; exact re-encryption is required and the original planted key is not the success target.',
+          'The preserved diagnostic scheduler allocates a share to each origin and does not revisit capped origins. Thus a call can stop before its enclosing ceiling: the TIED_THREE cap is22.670seconds, and the two capped null calls are4.707/8.335seconds. These are censored origin searches, not completed180/30-second searches or refutations. No hidden retry or regrading is used.','']
     if probes:
         lines+=['Post-pilot component probes are separate diagnostics and never change the frozen pipeline or pilot grades. They use plant0,12seconds per arm; A supplies all true actions and R supplies the ordered read bank/origin. Labels stay free in both arms.','',
           '|Family|A: actions supplied|R: readers supplied|','|---|---|---|']
@@ -45,7 +46,7 @@ def report():
             if rr:
                 aa=next(r for r in rr if r['arm']=='A');bb=next(r for r in rr if r['arm']=='R')
                 lines.append(f"|{f['name']}|{aa['status']},{aa['seconds']:.3f}s|{bb['status']},{bb['seconds']:.3f}s|")
-        lines+=['','These supply contrasts localize practical costs only. A capped arm does not prove that its remaining component is mathematically unidentifiable.','']
+        lines+=['','For the failed TIED_THREE plant, both A and R solve in about0.32–0.34seconds. The remaining measured cost is the coupling of family parameters to the unknown reader coordinates under this scheduler. These supply contrasts localize practical costs only; they do not establish mathematical identifiability or a runtime lower bound.','']
     if not pilot:
         lines+=['Stage1 is checkpointed and pushed before the whole-plaintext power pilot. No ladder or gate has been run.','']
     elif pilot['label']=='NO_FAMILY_SOLVES':
@@ -54,6 +55,8 @@ def report():
         lines+=['Opening ladders use the per-body lengths24,24,24,5,9,5,20,20,20and their2x/4x multiples, clipped at body lengths. RUNG_DEFINITIONS freezes both the overlapping opening geometry and caps before new plants. Every unknown suffix letter remains latent with legality and declared passage/fork constraints only. All ladder outputs are sealed before grading; a recovery requires at least98%correct characters and a legal exact-replay equivalence certificate, with no accepted wrong crib.','']
         for c in cribs['families']:lines.append(c['name']+': '+c['label']+'.')
         lines.append('')
+    else:
+        lines+=['Four families qualify for the opening ladder. The ladder uses identical enclosing budgets for every plant and its matched wrong crib, including frontend build time. Its protocol and fresh inputs will be frozen separately before any ladder call. The native whole-text solver and the latent-letter frontend are explicitly different specializations of the same frozen action model; a full-text pilot pass is not itself a crib-recovery pass.','']
     if recount:
         lines+=['Independent recount: **'+str(recount['sealed_outputs'])+' sealed outputs, '+str(recount['source_packets'])+' generating packets, '+str(recount['passage_checks'])+' passage checks and '+str(recount['fork_checks'])+' fork checks**. It verifies input/output commitments, archived or current executable bytes, every complete key, exact card-position replay, independent family-key membership, source windows and every pilot label. RECOUNT_PASS.','']
     lines+=['Compact receipts are under [results/struct_actions_970_20261103](../results/struct_actions_970_20261103/). SHA_MANIFEST pins ignored bulk inputs, outputs, source answers, public books and executables. Reproduce in order with `sact970_stage1.py`, `sact970_pilot.py`, optionally `sact970_diagnostics.py` and `sact970_cribs.py`, then `sact970_recount.py` and `sact970_close.py`, using `~/eyeloop/venv/bin/python -B scripts/<name>`. Sealed recovery outputs are intentionally never overwritten; regeneration needs a fresh owned output directory or a separately named run. Dependencies: Python3.12, Z3and clang++ C++17; no packages were installed.','',
