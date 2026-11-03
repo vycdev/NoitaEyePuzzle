@@ -66,8 +66,8 @@ Unseen labels form a symbolic permutation class with a complete legal witness.
 
 Engine controls pass **42 exact nominal key/naming/text-set comparisons** on
 N11/A3 andN13/A4 reduced decks, **40,068 explicit tuples**, **6/6 injected
-faults**, and **12 full-size supplied-component controls**. These reduced
-36 controls use a binary six-digit action domain and3! free naming permutations;
+faults**, and **12 full-size supplied-component controls**. The first
+36 reduced controls use a binary six-digit action domain and3! free naming permutations;
 six additional controls enumerate the full3^6 reduced-word alphabet with3! namings;
 they are not an exhaustive full83! proof. Each found key is independently
 forward-deck re-encrypted during production, then replayed in the opposite
@@ -98,6 +98,10 @@ recovery followed by a4x cap does not claim an enlarged legal set.
 
 '''+'\n'.join(line)+f'''
 
+SEARCH_TOO_SLOW prices one parent and four matched-null menus: five times the
+per-parent estimate recorded separately in CELL_TABLE. These censored estimates
+are planning numbers, not completion bounds.
+
 The primary controls comprise **480 wrong-menu cribs** and **48 structural
 nulls**. Wrong cribs are20 deterministic contradictory944 entries per plant.
 Structural controls retain opening/fork values, per-body label histograms,
@@ -111,7 +115,7 @@ frozen companion checks longer-rung controls only where both truth censuses
 are already exhaustive and within2%. The same20 decoys overwrite the starts
 of the longer true prefixes, and the same two structural ciphertexts are reused.
 This adaptive pilot supplement was declared after initialT1/H3 outputs; it is
-not independent validation or an owner gate. Certified L* requires both plant
+not independent validation or an owner gate. L* denotes the first tested rung, not a continuous minimum. Certified L* requires both plant
 censuses and all44 longer-rung controls to finish; an observed fast2x truth
 alone is not L*. No1x outcome, frozen solver, source, budget or selected result
 is replaced. The fixed pilot, companion and time forecasts remain separate.
@@ -174,7 +178,7 @@ The next task is a longer frozen artificial-message census for the cheapest free
  old=next((n for n in data['nodes']if n['id']==node['id']),None)
  if old:old.update(node)
  else:data['nodes'].append(node)
- write(ROOT/'data/research-map.json',data)
+ (ROOT/'data/research-map.json').write_text(json.dumps(data,indent=2,ensure_ascii=False)+'\n')
  write(R/'CLOSE.json',dict(utc=now.isoformat(),awake_minutes=awake,machine_minutes=machine,labels=counts,gates=0,eye_runs=0,readable_eye=False,pending_folded=len(folded),helpers_finished=True,next=best))
  clock('stage5_delivery_checkpoint',awake_minutes=awake,machine_minutes=machine)
 if __name__=='__main__':{'branch':stop_branch,'docs':docs}[sys.argv[1]]()

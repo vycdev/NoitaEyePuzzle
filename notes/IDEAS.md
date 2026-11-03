@@ -1,3 +1,11 @@
+## Daily summary — November3,2026 (UTC), step972
+
+We tested whether guessed shared openings make a completely shuffled symbol deck recoverable under six short cipher rules.
+The engine passed its small exact comparisons and all six planted fault checks, and longer openings recovered public-book text in artificial examples.
+None of the twelve normal-opening cells earned the fresh recovery test needed for an Eye search.
+The artificial-message controls and every capped search are recorded with their limits, and no Eye message was decoded.
+The next task is a longer frozen artificial-message census for the cheapest free-naming cell before any new recovery gate.
+
 <!-- step968 marathon66 -->
 ## Daily summary — November 3, 2026 (UTC), step968
 
@@ -21997,3 +22005,35 @@ Six A30P short-rule cells are already settled by the empty A30 searches; twenty-
 |new1303 short-rule part|1|SOURCE_CONSTRUCTION_PASS; numerical gates 18/18; 12 newly uncovered held|Condition 6 preceding plaintext letters to prove 18 shifted 34-unit ciphertext copies including context of 3. Every short gate is 4/4 exact; six A30P cells inherit 954/948 EYE_EMPTY and get no new Eye run. No new cipher SIGNAL or Tier2 credit.|
 
 NEXT: After the joint job, certify M66 source freshness and execute the 23 held uncovered passing step 969 Eye cells under a new pushed execution freeze.
+
+
+The independent solver did not find a puzzle key in any of four whole-text tests, even after the unfinished test received its full original time allowance. Supplying the letter actions solves the two pilot puzzles in about a second, while supplying most face labels does not; no unknown readable text appeared.
+
+|Step|Tier|Idea|Result|Evidence|Scope|
+|---|---|---|---|---|---|
+|965, closed970|1|Independent known-plaintext I_ARC solver|KP_WALL_CONFIRMED;0/4 at990s; R1 actions2/2; R2 labels0/2;12 null calls0 keys|[Report](../KNOWN_PLAINTEXT_REDTEAM_20261103.md); [KP](../../results/kp_redteam_965_20261103/KP_RESULTS.json)|Binary-preserved completion; final-source bytes missing; no Eye access, gate or exclusion credit|
+
+
+Five short rules for the letter actions were built and checked on fresh test messages from public books. The independent controls pass; the staged record below reports the measured recovery outcomes without any Eye access.
+
+|Step|Tier|Idea|Result|Evidence|Scope|
+|---|---|---|---|---|---|
+|970|1|Short-key structured I_ARC actions as a consumer for opening cribs|SOME_FAMILY_SOLVES; actions8/24/8/12/12bits|[Report](../STRUCTURED_ACTIONS_CRIB_20261103.md); [Families](../../results/struct_actions_970_20261103/ACTION_FAMILIES.json)|Synthetic only; no owner-gate or Eye credit|
+
+## Step972 — Free naming with shared-opening cribs
+
+|Date / tier / ID|Hypothesis and expected observation|Frozen test|Outcome and numbers|Limits|
+|---|---|---|---|---|
+|2026-11-03 /Tier1 /972-T1-A27|Shared natural opening cribs identify a fully shuffled83-label naming under T1.|2fresh conditioned plants;1x/2x/4x/half-x ladder;40wrong cribs+4structural nulls; legality only.|UNCLEAR /SEARCH_TOO_SLOW;1x exact0/2;2x exact1/2;L*=not established;wrong empty38/40;null empty0/4;0gates/0Eye.|Caps UNKNOWN; longer-rung pilots earn no1x gate credit; no family exclusion. [Report](FREE_NAMING_CRIB_20261103.md).|
+|2026-11-03 /Tier1 /972-T1-A30|Shared natural opening cribs identify a fully shuffled83-label naming under T1.|2fresh conditioned plants;1x/2x/4x/half-x ladder;40wrong cribs+4structural nulls; legality only.|UNCLEAR /SEARCH_TOO_SLOW;1x exact0/2;2x exact1/2;L*=not established;wrong empty17/40;null empty0/4;0gates/0Eye.|Caps UNKNOWN; longer-rung pilots earn no1x gate credit; no family exclusion. [Report](FREE_NAMING_CRIB_20261103.md).|
+|2026-11-03 /Tier1 /972-H2-A27|Shared natural opening cribs identify a fully shuffled83-label naming under H2.|2fresh conditioned plants;1x/2x/4x/half-x ladder;40wrong cribs+4structural nulls; legality only.|UNCLEAR /CRIB_TOO_SHORT;1x exact0/2;2x exact2/2;L*=2x;wrong empty40/40;null empty2/4;0gates/0Eye.|Caps UNKNOWN; longer-rung pilots earn no1x gate credit; no family exclusion. [Report](FREE_NAMING_CRIB_20261103.md).|
+|2026-11-03 /Tier1 /972-H2-A30|Shared natural opening cribs identify a fully shuffled83-label naming under H2.|2fresh conditioned plants;1x/2x/4x/half-x ladder;40wrong cribs+4structural nulls; legality only.|UNCLEAR /CRIB_TOO_SHORT;1x exact0/2;2x exact2/2;L*=2x;wrong empty40/40;null empty1/4;0gates/0Eye.|Caps UNKNOWN; longer-rung pilots earn no1x gate credit; no family exclusion. [Report](FREE_NAMING_CRIB_20261103.md).|
+|2026-11-03 /Tier1 /972-H3-A27|Shared natural opening cribs identify a fully shuffled83-label naming under H3.|2fresh conditioned plants;1x/2x/4x/half-x ladder;40wrong cribs+4structural nulls; legality only.|UNCLEAR /CRIB_TOO_SHORT;1x exact0/2;2x exact2/2;L*=2x;wrong empty40/40;null empty4/4;0gates/0Eye.|Caps UNKNOWN; longer-rung pilots earn no1x gate credit; no family exclusion. [Report](FREE_NAMING_CRIB_20261103.md).|
+|2026-11-03 /Tier1 /972-H3-A30|Shared natural opening cribs identify a fully shuffled83-label naming under H3.|2fresh conditioned plants;1x/2x/4x/half-x ladder;40wrong cribs+4structural nulls; legality only.|UNCLEAR /CRIB_TOO_SHORT;1x exact0/2;2x exact2/2;L*=2x;wrong empty40/40;null empty3/4;0gates/0Eye.|Caps UNKNOWN; longer-rung pilots earn no1x gate credit; no family exclusion. [Report](FREE_NAMING_CRIB_20261103.md).|
+|2026-11-03 /Tier1 /972-B3-A27|Shared natural opening cribs identify a fully shuffled83-label naming under B3.|2fresh conditioned plants;1x/2x/4x/half-x ladder;40wrong cribs+4structural nulls; legality only.|UNCLEAR /CRIB_TOO_SHORT;1x exact0/2;2x exact2/2;L*=2x;wrong empty38/40;null empty2/4;0gates/0Eye.|Caps UNKNOWN; longer-rung pilots earn no1x gate credit; no family exclusion. [Report](FREE_NAMING_CRIB_20261103.md).|
+|2026-11-03 /Tier1 /972-B3-A30|Shared natural opening cribs identify a fully shuffled83-label naming under B3.|2fresh conditioned plants;1x/2x/4x/half-x ladder;40wrong cribs+4structural nulls; legality only.|UNCLEAR /CRIB_TOO_SHORT;1x exact0/2;2x exact2/2;L*=2x;wrong empty40/40;null empty0/4;0gates/0Eye.|Caps UNKNOWN; longer-rung pilots earn no1x gate credit; no family exclusion. [Report](FREE_NAMING_CRIB_20261103.md).|
+|2026-11-03 /Tier1 /972-L1-A27|Shared natural opening cribs identify a fully shuffled83-label naming under L1.|2fresh conditioned plants;1x/2x/4x/half-x ladder;40wrong cribs+4structural nulls; legality only.|UNCLEAR /CRIB_TOO_SHORT;1x exact0/2;2x exact2/2;L*=2x;wrong empty40/40;null empty4/4;0gates/0Eye.|Caps UNKNOWN; longer-rung pilots earn no1x gate credit; no family exclusion. [Report](FREE_NAMING_CRIB_20261103.md).|
+|2026-11-03 /Tier1 /972-L1-A30|Shared natural opening cribs identify a fully shuffled83-label naming under L1.|2fresh conditioned plants;1x/2x/4x/half-x ladder;40wrong cribs+4structural nulls; legality only.|UNCLEAR /CRIB_TOO_SHORT;1x exact0/2;2x exact2/2;L*=2x;wrong empty40/40;null empty0/4;0gates/0Eye.|Caps UNKNOWN; longer-rung pilots earn no1x gate credit; no family exclusion. [Report](FREE_NAMING_CRIB_20261103.md).|
+|2026-11-03 /Tier1 /972-B2-A27|Shared natural opening cribs identify a fully shuffled83-label naming under B2.|2fresh conditioned plants;1x/2x/4x/half-x ladder;40wrong cribs+4structural nulls; legality only.|UNCLEAR /SEARCH_TOO_SLOW;1x exact0/2;2x exact0/2;L*=not established;wrong empty35/40;null empty0/4;0gates/0Eye.|Caps UNKNOWN; longer-rung pilots earn no1x gate credit; no family exclusion. [Report](FREE_NAMING_CRIB_20261103.md).|
+|2026-11-03 /Tier1 /972-B2-A30|Shared natural opening cribs identify a fully shuffled83-label naming under B2.|2fresh conditioned plants;1x/2x/4x/half-x ladder;40wrong cribs+4structural nulls; legality only.|UNCLEAR /SEARCH_TOO_SLOW;1x exact0/2;2x exact2/2;L*=not established;wrong empty37/40;null empty0/4;0gates/0Eye.|Caps UNKNOWN; longer-rung pilots earn no1x gate credit; no family exclusion. [Report](FREE_NAMING_CRIB_20261103.md).|
+|2026-11-03 /Tier1 /972-engine|Exact legal free-naming DFS agrees with finite oracle and catches known contradictions.|42reduced exact sets,40,068tuples,6faults,12full-size supplied controls; independent physical replay.|ENGINE_SOUND;6/6faults; all saved witnesses re-encrypt;0actual Eye runs.|Reduced domains and frozen capped full searches; no decoder success outside measured controls. [Recount](../results/free_naming_crib_972_20261103/RECOUNT.json).|
