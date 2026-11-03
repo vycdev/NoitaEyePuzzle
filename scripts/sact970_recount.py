@@ -69,6 +69,22 @@ def decode_positions(key,tapes):
         result.append(row)
     return result
 
+def check_source_projection(packet,base,pt):
+    """Rebuild the declared copied-field projection from public windows."""
+    lengths=list(map(len,base));offsets=[sum(lengths[:b]) for b in range(len(base))]
+    parent=list(range(sum(lengths)))
+    def root(q):
+        while q!=parent[q]:parent[q]=parent[parent[q]];q=parent[q]
+        return q
+    def merge(x,y):
+        x,y=root(x),root(y);parent[max(x,y)]=min(x,y)
+    for i,j,n in packet['tree']:
+        for t in range(n):merge(offsets[i]+t,offsets[j]+t)
+    for h in packet['passages']:
+        for t in range(-3,h['length']):merge(offsets[h['i']]+h['start']+t,offsets[h['j']]+h['other_start']+t)
+    original=sum(base,[])
+    assert [original[root(q)] for q in range(len(original))]==sum(pt,[])
+
 def recount():
     receipts=[]
     # Check every seal and corresponding input before any evaluator answer.
@@ -81,6 +97,9 @@ def recount():
             if current!=seal['binary']:
                 archived=read(D/'ENGINEERING_V0.json')['archived_binary']
                 assert archived['sha256']==seal['binary']['sha256'] and pin(ROOT/archived['path'])==archived
+        if 'solver' in seal and pin(ROOT/seal['solver']['path'])!=seal['solver']:
+            archived=[p for p in read(D/'ENGINEERING_V0.json')['sources'] if p['sha256']==seal['solver']['sha256']]
+            assert len(archived)==1 and pin(ROOT/archived[0]['path'])==archived[0]
     for sp in seals:
         seal=read(sp);out=ROOT/seal['output']['path'];inp=ROOT/seal['input']['path'];x=read(out)
         family=None;valid=False;correct=None;total=None
@@ -96,6 +115,9 @@ def recount():
                 key=x['key'];pt=x['plaintext'];independent_legal(key);verify_family(family,key)
                 assert replay(key,pt)==p['cipher'] and decode_positions(key,p['cipher'])==pt
                 assert all(v<0 or v==pt[b][t] for b,row in enumerate(p['crib']) for t,v in enumerate(row));valid=True
+                for h in p['passages']:
+                    assert pt[h['i']][h['start']:h['end']]==pt[h['j']][h['other_start']:h['other_end']]
+                assert all(pt[i][:f]==pt[j][:f] and pt[i][f]!=pt[j][f] for i,j,f in p['tree'])
                 if p.get('answer_id'):
                     answer=read(G/'answers'/f"{p['answer_id']}.json")['source']['pt']
                     correct=sum(a==b for aa,bb in zip(answer,pt) for a,b in zip(aa,bb));total=sum(map(len,answer))
@@ -118,6 +140,7 @@ def recount():
             assert len(base[b])==start
             base[b].extend(ABC.index(c) for c in book[s:s+n])
         assert base==src['base']
+        check_source_projection(packet,base,pt)
         plants.append(dict(id=packet['id'],**check,characters=sum(map(len,pt))))
     # Rebuild final labels from independent outcomes, without trusting a report.
     final=[]
@@ -130,8 +153,49 @@ def recount():
             label='FAILED_CONTROL' if any(r['key_returned'] for r in nn) or any(r['status']=='UNSAT' for r in pp) else 'FAMILY_SOLVES' if all(r['valid'] for r in pp) else 'FAMILY_WALL'
             assert old['families'][fam]['label']==label
             final.append(dict(family=fam,label=label,solved=sum(r['valid'] for r in pp),null_keys=sum(r['key_returned'] for r in nn)))
+    ladder=[]
+    if (D/'CRIB_RESULTS.json').exists():
+        crib=read(D/'CRIB_RESULTS.json');bytag={r['tag']:r for r in receipts}
+        for row in crib['rows']:
+            found=bytag[row['tag']]
+            assert found['status']==row['status'] and found['key_returned']==row['key_returned'] and found['valid']==row['valid']
+            correct=found['correct'] or 0
+            assert row['correct']==correct and row['total']==sum(L)
+            assert row['meets_recovery']==(found['valid'] and correct/sum(L)>=.98)
+            assert row['residual_equivalence_certified']==found['valid']
+        for family in crib['families']:
+            Lstar=None
+            for rung in (1,2,4):
+                rr=[r for r in crib['rows'] if r['family']==family['family'] and r['rung']==rung]
+                pp=[r for r in rr if r['kind']=='plant'];nn=[r for r in rr if r['kind']=='wrong']
+                assert len(pp)==len(nn)==2
+                passed=all(bytag[r['tag']]['valid'] and (bytag[r['tag']]['correct'] or 0)/sum(L)>=.98 for r in pp) and not any(bytag[r['tag']]['key_returned'] for r in nn)
+                recorded=next(r for r in family['rungs'] if r['rung']==rung)
+                assert recorded['passed']==passed
+                if passed and Lstar is None:Lstar=rung
+            assert family['Lstar']==Lstar
+            ladder.append(dict(family=family['family'],Lstar=Lstar,label=family['label']))
+    gates=[]
+    if (D/'GATE_RESULTS.json').exists():
+        gate=read(D/'GATE_RESULTS.json');bytag={r['tag']:r for r in receipts}
+        for row in gate['rows']:
+            found=bytag[row['tag']];correct=found['correct'] or 0
+            assert found['status']==row['status'] and found['valid']==row['valid'] and found['key_returned']==row['key_returned']
+            assert row['correct']==correct and row['total']==sum(L)
+            assert row['passes']==(found['valid'] and correct/sum(L)>=.98)
+            assert row['residual_equivalence_certified']==found['valid']
+        for family in gate['families']:
+            rr=[r for r in gate['rows'] if r['family']==family['family']]
+            pp=[r for r in rr if r['kind']=='plant'];nn=[r for r in rr if r['kind']=='wrong']
+            assert len(pp)==len(nn)==4
+            success=sum(bytag[r['tag']]['valid'] and (bytag[r['tag']]['correct'] or 0)/sum(L)>=.98 for r in pp)
+            null_keys=sum(bytag[r['tag']]['key_returned'] for r in nn)
+            label='GATE_PASSES' if success>=3 and null_keys==0 else 'GATE_FAILS'
+            assert family['label']==label and family['plants_passed']==success and family['null_keys']==null_keys
+            gates.append(dict(family=family['family'],label=label,plants_passed=success,null_keys=null_keys))
     result=dict(label='RECOUNT_PASS',sealed_outputs=len(receipts),witnesses=sum(r['valid'] for r in receipts),
        source_packets=len(plants),passage_checks=18*len(plants),fork_checks=36*len(plants),rows=receipts,plants=plants,families=final,
+       ladders=ladder,gates=gates,
        checker='Independent card-position physical replay, independent side-key enumeration, canonical-isomorph framing and source-window audit.')
     write(D/'RECOUNT.json',result)
     write(D/'SHA_MANIFEST.json',[pin(p) for p in sorted(G.rglob('*')) if p.is_file()])

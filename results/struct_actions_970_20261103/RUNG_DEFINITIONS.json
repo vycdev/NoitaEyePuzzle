@@ -1,0 +1,69 @@
+{
+  "base_geometry": "Union of three24, three20, four9 and six5 openings; shared nested prefixes are counted once per body.",
+  "budget_rule": "All plant/wrong-crib pairs have the identical enclosing cap including startup and build; two seconds inside it are reserved for result serialization. All48 calls fit the45-minute stage.",
+  "cap_seconds": 46,
+  "controller": {
+    "bytes": 6190,
+    "path": "scripts/sact970_cribs.py",
+    "sha256": "0034fdc542c81176d25aa9ffa0ae095b7b20de9365fbd4f3ca927529f62d29fe"
+  },
+  "families": [
+    0,
+    2,
+    3,
+    4
+  ],
+  "families_pin": {
+    "bytes": 3027,
+    "path": "results/struct_actions_970_20261103/ACTION_FAMILIES.json",
+    "sha256": "f6471207c9b1c7762351b3ce182297ecf42946176a614a7c9ef8e2f9d190cb20"
+  },
+  "frozen_before_generation": true,
+  "inner_cap_seconds": 44,
+  "lengths": {
+    "1": [
+      24,
+      24,
+      24,
+      5,
+      9,
+      5,
+      20,
+      20,
+      20
+    ],
+    "2": [
+      48,
+      48,
+      48,
+      10,
+      18,
+      10,
+      40,
+      40,
+      40
+    ],
+    "4": [
+      96,
+      96,
+      96,
+      20,
+      36,
+      20,
+      80,
+      80,
+      80
+    ]
+  },
+  "null_cap_seconds": 46,
+  "solver": {
+    "bytes": 14698,
+    "path": "scripts/sact970_joint.py",
+    "sha256": "77b1cc534ce164169893c8f52316ab8c9bcdc52ffb2cf573842f3de93da9108a"
+  },
+  "source_seeds": "970401000+1000*family+100*rung_index+replicate",
+  "stage_max_seconds": 2700,
+  "success": "2/2 planted texts at least98% correct with all residuals certified by a legal family key re-encrypting the entire packet exactly; both matched wrong natural-prose crib calls return no key.",
+  "workers": 1,
+  "wrong_seeds": "970451000+1000*family+100*rung_index+replicate"
+}
