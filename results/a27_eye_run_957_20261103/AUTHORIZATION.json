@@ -1,18 +1,18 @@
 {
   "authorized_rules": [
-    "H2"
+    "T1"
   ],
   "before_rule_eye_access": true,
   "files": {
     "results/a27_eye_run_957_20261103/BOOK_PINS.json": "24751f17361ab26cf6eaf1dd3c5d61ebb2734906700f5dd7d959553695e75dc9",
     "results/a27_eye_run_957_20261103/CAP_CONTROL.json": "7f2b7bd14bc2cac2bc40f2e1fa469271accbbeb5fae4f89ff011627a9b11ae94",
     "results/a27_eye_run_957_20261103/COUNT_CONTROLS.json": "3fc01b6830336fcd99a3d3b26f92f284bec75ee0789ca5e071a622f38cab8afb",
-    "results/a27_eye_run_957_20261103/FROZEN_COLLECTOR_H2.json": "4846cc14bee4700f1589a4fbbdee50fcd74cb71b6db97fe1d3e829e54b6d62eb",
-    "results/a27_eye_run_957_20261103/GATE_COLLECTOR_H2.json": "6d7aaa14a3783c3bbed88c9881b1d5dcf59372d9128b5757f414c3f451257cde",
-    "results/a27_eye_run_957_20261103/GATE_OUTPUT_SEAL_H2.json": "4e1de0d4f08b7e92157ce82107c09c076bc04f0f30027189655a5d5cbee00d6d",
+    "results/a27_eye_run_957_20261103/FROZEN_COLLECTOR_T1.json": "21b02f29e83eab0f92586fafe6085f1fe0364bab681c511d1866c7cf02721bef",
+    "results/a27_eye_run_957_20261103/GATE_COLLECTOR_T1.json": "65048a6ac1b8b974e3ac2e2f9c77a68fba3d24853a08f540bbb87ccc82c41a9a",
+    "results/a27_eye_run_957_20261103/GATE_OUTPUT_SEAL_T1.json": "aa67f5161cfb9414cb8f342f110c4787ad6b93148958f65933cf44f62ab42af9",
     "results/a27_eye_run_957_20261103/NULL_BUILD.json": "ca51d79d6d9620a1769b216f2b0d73d53bd75f0ac7c36c0ebf71230a9d6598b6",
     "results/a27_eye_run_957_20261103/PINS.json": "4b7dad2a4bc9be4a15cd9cbe499ace23b6e823e03f8a25e449330f3bc5136feb",
-    "results/a27_eye_run_957_20261103/RUNNER_VALIDATION_H2.json": "f1f255adcfa9b32ddac592d6d9556c81063a01e1fa0e47796c8b9080580d3730",
+    "results/a27_eye_run_957_20261103/RUNNER_VALIDATION_T1.json": "5c6f36ea800fec72ebb5ffac9d2bfdfeaba264c3ab3242ce24efd9b6638f1832",
     "results/a27_eye_run_957_20261103/STANDIN_PLAN.json": "136af2e41ad924f78df76cf5fff0c7ae050a661e52f346dfecd1bb06a8cb0b58",
     "scripts/a27_eye947_capcheck.py": "06ee24f70fef37401dc03de4158ca3fdd428911e2ba6fde36c49535aa8b9216b",
     "scripts/a27_eye947_common.py": "e09f8ba4a27e5a6ee1ede2ab033793a40c71546dab28f62163e1c3dd6124da22",
@@ -34,16 +34,22 @@
     "scripts/a27_eye957_freeze.py": "d93ab8eaa88c27d046c56a3f78001d3a98d9314794e76a15c7080bff5cce8c1d",
     "scripts/a27_eye957_gate.py": "b5a810904db768e283629aca43756eca6cbab0aaa269fe9746d91749aa89a992",
     "scripts/a27_eye957_offline.py": "20c17f7ecaad276ef23adae0ed2a0b6403cf722922ad5faaddebfe8ed532b961",
+    "scripts/a27_eye957_offline_cli.py": "1d93f5145132f83ffcea4255bfdce73bbf162ae4f223a1e05dcb3fa6fab563dc",
+    "scripts/a27_eye957_offline_v2.py": "d1c9a693fdb314892d02d791b58cc35af4d9c34cf4b4ca712033924a115eab36",
+    "scripts/a27_eye957_package.py": "1f9ffd47963e505ff765caa8c09b995266a56cd818d6a4f2f0649a0d47c890e1",
     "scripts/a27_eye957_pins.py": "22151d9f0ed9eca8f8c5134564446e4ece0f7fab2b308ac368ab12250937266a",
     "scripts/a27_eye957_plan.py": "d033447b695a0b725a95f4d994d5a89685a864d0e34600f08f00d6389259c437",
+    "scripts/a27_eye957_provision.py": "bcb9f87aa5f8a1970633fa2f22a651675023db890d762fac847990cf9a2cb568",
     "scripts/a27_eye957_queue.py": "22aa42f99f11c450618270e53f4c998bbbadb3892e502f2371d97465a6ca8537",
     "scripts/a27_eye957_recount.py": "cb108efa6776bc93025e406bad160dd8cce9c96a84c59a8389932fd1328e3848",
     "scripts/a27_eye957_runner.py": "c5f19572f55637f6a49504a483a5efb904cb98183df8be959ce0fc9f989cb0b7",
     "scripts/a27_eye957_slot.py": "bb94f81048d1e3cc2ec4bfc477ca9657d2cfff4b02451a0fcc50164b3e0d8b63",
+    "scripts/a27_eye957_slot_v2.py": "685bf6d8a94fb855e4f2f9f4b32cf01fd9e5e9ec9c264fe50606e909366c255b",
     "scripts/a27_eye957_slotcommon.py": "54e5d4ac58155f81ae9b5bb21333642d066f2fa0b1bf0361e68ca2e3b9628263",
-    "scripts/a27_eye957_status.py": "fa2bdb5c75291b4f2fb6a720d5e8f5e590a8f31224ceb32f3841923e71838f54"
+    "scripts/a27_eye957_status.py": "fa2bdb5c75291b4f2fb6a720d5e8f5e590a8f31224ceb32f3841923e71838f54",
+    "scripts/a27_eye957_v3collect.py": "541eeca9637710d4be8ba0ca53e9f726830e4d8d1d096c778062bab35a9a03c5"
   },
-  "gate_sha256": "6d7aaa14a3783c3bbed88c9881b1d5dcf59372d9128b5757f414c3f451257cde",
+  "gate_sha256": "65048a6ac1b8b974e3ac2e2f9c77a68fba3d24853a08f540bbb87ccc82c41a9a",
   "null_seeds": {
     "B2": [
       928000000,
@@ -84,5 +90,5 @@
   },
   "numerical_workers": 1,
   "search_cap_seconds": 900,
-  "validation_sha256": "f1f255adcfa9b32ddac592d6d9556c81063a01e1fa0e47796c8b9080580d3730"
+  "validation_sha256": "5c6f36ea800fec72ebb5ffac9d2bfdfeaba264c3ab3242ce24efd9b6638f1832"
 }
