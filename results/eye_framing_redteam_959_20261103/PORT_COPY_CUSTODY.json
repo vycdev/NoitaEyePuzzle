@@ -1,0 +1,72 @@
+{
+  "original_ports_sha256": "6f63bbe6bc8e109676c2d2ec5391fe9d942c0548c5e6c9d4318a09ff019e8d57",
+  "rows": [
+    {
+      "changes": "import names only",
+      "copy": "scripts/efrt959_port_models.py",
+      "copy_sha256": "d39897440e82f0c9642860c61f1b12de2d6387e4599e65ce91bab8d2ae3a078c",
+      "replacements": [
+        [
+          "from m62a30954_common import *",
+          "from efrt959_port_common import *"
+        ]
+      ],
+      "source": "scripts/m62a30954_models.py",
+      "source_sha256": "4f1977394199c6ac594b6394b9957cdbe682e07c861256018f5a2d2e14be5a7a"
+    },
+    {
+      "changes": "import names only",
+      "copy": "scripts/efrt959_port_search.py",
+      "copy_sha256": "d7ab680dd4ff7df61fc8e2f58e7f5ded61502ad3ed451150f218b67a5814c4a6",
+      "replacements": [
+        [
+          "from m62a30954_common import *",
+          "from efrt959_port_common import *"
+        ],
+        [
+          "from m62a30954_models import *",
+          "from efrt959_port_models import *"
+        ]
+      ],
+      "source": "scripts/m62a30954_search.py",
+      "source_sha256": "26716f7b337e633508bb2953ccedf536eb373f9219f038fd6daa5e191ede895f"
+    },
+    {
+      "changes": "import names only",
+      "copy": "scripts/efrt959_port_source.py",
+      "copy_sha256": "f72446947831596f15eab499e4d6ddcb5c0d11896025b3269c679e5583d7d192",
+      "replacements": [
+        [
+          "from m62a30954_common import *",
+          "from efrt959_port_common import *"
+        ]
+      ],
+      "source": "scripts/m62a30954_source.py",
+      "source_sha256": "0c1ed3502a1228d4fa8b114581a6eb0ce16c786bcd12fe5f61ef320bebafcb4a"
+    },
+    {
+      "changes": "import names only",
+      "copy": "scripts/efrt959_port_frame.py",
+      "copy_sha256": "e2e5e2eeeaf0c823973a6e0634e4805761279b442c7b2882889d7bffc36041e3",
+      "replacements": [
+        [
+          "from m62a30954_common import *",
+          "from efrt959_port_common import *"
+        ],
+        [
+          "from m62a30954_source import natural,Book,BOOKS",
+          "from efrt959_port_source import natural,Book,BOOKS"
+        ]
+      ],
+      "source": "scripts/m62a30954_frame.py",
+      "source_sha256": "d71b34e790a8e907db3a47ac2739092017e6950a2f8ca098e629b6b4d10bf8ac"
+    },
+    {
+      "byte_identical": true,
+      "copy": "scripts/efrt959_port_native.cpp",
+      "copy_sha256": "4541b7618d4d46a03f88e00c6e63a8aa98de0dd9d608902b7aec7c58b8bc7e97",
+      "source": "scripts/m62a30954_native.cpp",
+      "source_sha256": "4541b7618d4d46a03f88e00c6e63a8aa98de0dd9d608902b7aec7c58b8bc7e97"
+    }
+  ]
+}
