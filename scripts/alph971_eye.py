@@ -2,6 +2,7 @@
 from alph971_ops import *
 from alph971_nulls import null904
 from alph971_nullcheck import certcheck
+from alph971_null959 import independent_blocks,certificate as cert959
 def load_eye(fr):
  assert not(R/'EYE_ACCESS.json').exists(),'NO_SECOND_PACKET_ACCESS'
  cache=ROOT/fr['cache'];out=G/'EYE_INPUT.json';raw_reads=0
@@ -20,7 +21,7 @@ def main():
  clock('stage4_before');pushed(R/'EYE_FREEZE971.json');pushed(R/'EYE_RUN971.md');fr=read(R/'EYE_FREEZE971.json');assert read(R/'FRESHNESS971.json')['label']=='FRESHNESS_PASS'
  for p,h in fr['runtime_files'].items():assert sha(ROOT/p)==h,('RUNTIME_CHANGED',p)
  for n,h in fr['binaries'].items():assert sha(G/n)==h
- ct=load_eye(fr);rows=[];certs=[];seals=[];depths=[]
+ ct=load_eye(fr);rows=[];certs=[];seals=[];depths=[];blocks959=independent_blocks(ct)
  for cell in fr['cells']:
   clock('eye_cell_before',cell=cell['cell'])
   if(datetime.datetime.now(datetime.timezone.utc)-START).total_seconds()>=8400:
@@ -29,7 +30,7 @@ def main():
   for i,seed in enumerate(cell['null_seeds']):
    null,cert=null904(ct,seed)
    if null is None:blocked=True;nulls.append(dict(seed=seed,label='NULL_BUILD_BLOCKED',certificate=cert));break
-   certcheck(ct,null,cert);certs.append(dict(cell=name,index=i,certificate=cert));write(R/'EYE_NULL_CERTIFICATES.json',dict(rows=certs));label=f'EYE_{name}_N{i}';inp=dict(model=cell['model'],alphabet=cell['alphabet'],ciphertext=null);write(G/'inputs'/f'{label}.json',inp);p=G/'outputs'/f'{label}.json';assert not p.exists(),('NO_RERUN',label);out=solve(inp);write(p,out);seals.append(dict(path=str(p.relative_to(ROOT)),sha256=sha(p)));write(R/'EYE_OUTPUT_SEAL.json',dict(rows=seals));dep=diagnostic(inp,out);nulls.append(dict(seed=seed,legal=len(out['hits']),status=out['status'],prefix=dep,certificate_sha256=digest(cert),output=str(p.relative_to(ROOT))))
+   certcheck(ct,null,cert);independent=cert959(ct,null,cert['permutation'],blocks959);assert independent['label']=='NULL_CERTIFIED';assert len(blocks959)==cert['protected_spans'];certs.append(dict(cell=name,index=i,certificate=cert,independent959=independent));write(R/'EYE_NULL_CERTIFICATES.json',dict(rows=certs));label=f'EYE_{name}_N{i}';inp=dict(model=cell['model'],alphabet=cell['alphabet'],ciphertext=null);write(G/'inputs'/f'{label}.json',inp);p=G/'outputs'/f'{label}.json';assert not p.exists(),('NO_RERUN',label);out=solve(inp);write(p,out);seals.append(dict(path=str(p.relative_to(ROOT)),sha256=sha(p)));write(R/'EYE_OUTPUT_SEAL.json',dict(rows=seals));dep=diagnostic(inp,out);nulls.append(dict(seed=seed,legal=len(out['hits']),status=out['status'],prefix=dep,certificate_sha256=digest(cert),output=str(p.relative_to(ROOT))))
    if out['hits']or out['status']!='EXHAUSTIVE':blocked=True;break
   if blocked:
    label='NULL_ACCEPTS'if any(r.get('legal',0)for r in nulls)else'NULL_INCOMPLETE';rows.append(dict(cell=name,group=cell['group'],label=label,eye_calls=0,nulls=nulls));write(R/'EYE_RESULTS.json',dict(rows=rows));clock('eye_cell_checkpoint',cell=name,label=label);continue
