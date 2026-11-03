@@ -1,0 +1,18 @@
+{
+  "affected_control": "pilot_B2_A30_0_wrong1x_corrected",
+  "affected_control_input_sha256": "811c899822785b4a87c35630f81f991d862d74498f10a93fb610d86b5d8bc8e3",
+  "before_replacement_data": true,
+  "extra_audit_workers": 1,
+  "eye_calls": 0,
+  "gate_calls": 0,
+  "old_snapshot_sha256": "99c3cd550a4c09ba91b919cef8cad7d81495daade9eddc0e3b27094161fe32bd",
+  "overlap_end": "2026-11-03T21:03:48.681442+00:00",
+  "overlap_seconds": 18.93103000000019,
+  "overlap_start": "2026-11-03T21:03:29.750412+00:00",
+  "remedy": "Retain the overlapping control and first audit snapshot without credit. Replay exactly the same frozen input once serially, then rerun the independent audit only after observing the native process exit. This cannot erase the19-second resource exception, which is explicitly disclosed.",
+  "replacement": "pilot_B2_A30_0_wrong1x_serial985",
+  "replacement_cap": 60,
+  "search_workers": 1,
+  "strict_one_worker_rule_met": false,
+  "truth_calls_affected": 0
+}

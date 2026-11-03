@@ -1,15 +1,11 @@
 # Noita Eye Messages
 
-**Step966: no readable Eye text appeared.**
+**Step985: word dragging recovered no complete text; no Eye input was accessed.**
 
-The five pilot-stopped Marathon65 machines now pass fresh legality-only gates, each4/4exact, and all five earned Eye runs are empty. The frozen local anatomy is shared with shuffled controls: first-occurrence labels mark524/612Eye deaths and2078/2448null deaths. W3 remains the most frequent deeper body, with dependent four-null comparisons.
+All twelve short-rule and alphabet cells are DRAG_EXPLODES at the frozen settings. Starting without an opening, the first dictionary word fills a65,536-state frontier; true openings also encounter frontier or time caps. The program passes complete small-case comparisons against both earlier engines, supplied-component checks and planted faults. No fresh owner gate or Eye run is earned. The [report](notes/CRIB_DRAG_20261103.md), [cell table](results/crib_drag_985_20261103/CELL_TABLE985.json) and [independent recount](results/crib_drag_985_20261103/RECOUNT.json) retain vocabulary coverage, growth curves and the corrected wrong-control adapter with preserved legacy calls.
 
-The east-derived synthetic design test rejects only4/63runnable prior machines; its positive control passes8/8. That fails the80%power rule, so no new-machine campaign or Eye run is authorized from this screen. The [report](notes/M65_COMPLETION_DEPTH_TARGET_20261103.md), [compact summary](results/m65_completion_966_20261103/SUMMARY.json) and [anatomy table](results/depth_target_966_20261103/ANATOMY_TABLE.md) retain exact limits and the historical61-versus63inventory discrepancy. Pending handoffs are folded into the ledger with their original qualifications.
-
-These are finite named-key and framing results; the broader cipher families remain open. The owner98%plus proven-equivalence recovery gate is unchanged.
-
-Step964’s [published handoff](notes/B2EYE_JOINTLONG_20261103.md) is folded with its original limits: B2 passes its frozen English gate4/4exact, all five gate nulls are v3-empty, and its single Eye run and four actual-parent nulls have0legal keys. Separate synthetic unknown K/KL pilots remain UNKNOWN after20minutes each; the requested44-hour joint job is synthetic-only and has no gate or Eye credit.
+These are bounded synthetic results; the broader cipher families remain open. The owner98% plus proven-equivalence recovery gate is unchanged. Pending handoffs are folded into the ledger with their original limits. Step964’s [published report](notes/B2EYE_JOINTLONG_20261103.md) describes the separate synthetic long-job request; its live job and numerical copy are untouched.
 
 [Ledger](notes/IDEAS.md), [research map](research-map.html).
 
-NEXT: Test paid naming and initial-state priors that broaden early legal support, using fresh synthetic controls before another marathon.
+NEXT: Develop exact later-ciphertext look-ahead on fresh synthetic word-drag controls before another gate.

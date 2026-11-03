@@ -1,0 +1,46 @@
+{
+  "builds": [
+    {
+      "command": [
+        "clang++",
+        "-O3",
+        "-Wno-unqualified-std-cast-call",
+        "-std=c++17",
+        "scripts/cdrag985_engine.cpp",
+        "-o",
+        "/Users/vycdev/code/NoitaEyePuzzle/results/crib_drag_985_20261103/generated/drag985"
+      ],
+      "name": "drag985",
+      "sha256": "75beb9aec2c05b352a5641f59650a0813c69cf6d0c523633cdb592e9177c2470"
+    },
+    {
+      "command": [
+        "clang++",
+        "-O3",
+        "-std=c++17",
+        "-dynamiclib",
+        "scripts/fnc972_engine.cpp",
+        "-o",
+        "/Users/vycdev/code/NoitaEyePuzzle/results/crib_drag_985_20261103/generated/reference/engine972.dylib"
+      ],
+      "name": "ref972",
+      "sha256": "972253c6a94ec1954a6ab37dec14aec502b5f4f33acad1c260bb026d93b68861"
+    },
+    {
+      "command": [
+        "clang++",
+        "-O3",
+        "-Wno-unqualified-std-cast-call",
+        "-std=c++17",
+        "scripts/fnrt976_engine.cpp",
+        "-o",
+        "/Users/vycdev/code/NoitaEyePuzzle/results/crib_drag_985_20261103/generated/reference/engine"
+      ],
+      "name": "ref976",
+      "sha256": "c95b265fd2aac2f26b0b08beab4b4d7438bd72949a32ec549606e7615653eadd"
+    }
+  ],
+  "compiler": "Apple clang version 21.0.0 (clang-2100.3.34.2)\nTarget: arm64-apple-darwin27.0.0\nThread model: posix\nInstalledDir: /Library/Developer/CommandLineTools/usr/bin\n",
+  "ref976_expected": "c95b265fd2aac2f26b0b08beab4b4d7438bd72949a32ec549606e7615653eadd",
+  "ref976_matches": true
+}

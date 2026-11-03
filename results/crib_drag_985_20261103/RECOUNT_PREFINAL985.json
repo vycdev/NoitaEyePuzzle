@@ -1,0 +1,1594 @@
+{
+  "reason": "Started before the final corrected control exited; superseded by the serial final recount.",
+  "snapshot": {
+    "adapter_calls": 135,
+    "adapter_statuses": {
+      "EMPTY": 26,
+      "FRONTIER_CAP": 54,
+      "LEGAL": 37,
+      "TIME_CAP": 18
+    },
+    "all_predecessor_pins_unchanged": true,
+    "eye_calls": 0,
+    "eye_parent_null_calls": 0,
+    "gate_calls": 0,
+    "growth_rows": 2144,
+    "notes": "Independent card-position encoder, independent finite tuple census, hash/row/status/answer recount. Imports no search engine. Capped frontiers remain lower bounds, not empty sets.",
+    "null_checks": [
+      {
+        "A": 27,
+        "histograms": true,
+        "no_doubles": true,
+        "opening_and_fork": true,
+        "protected_witness_patterns": true,
+        "relations": 63,
+        "rule": "H2"
+      },
+      {
+        "A": 30,
+        "histograms": true,
+        "no_doubles": true,
+        "opening_and_fork": true,
+        "protected_witness_patterns": true,
+        "relations": 64,
+        "rule": "H2"
+      },
+      {
+        "A": 27,
+        "histograms": true,
+        "no_doubles": true,
+        "opening_and_fork": true,
+        "protected_witness_patterns": true,
+        "relations": 59,
+        "rule": "H3"
+      },
+      {
+        "A": 30,
+        "histograms": true,
+        "no_doubles": true,
+        "opening_and_fork": true,
+        "protected_witness_patterns": true,
+        "relations": 62,
+        "rule": "H3"
+      },
+      {
+        "A": 27,
+        "histograms": true,
+        "no_doubles": true,
+        "opening_and_fork": true,
+        "protected_witness_patterns": true,
+        "relations": 63,
+        "rule": "B3"
+      },
+      {
+        "A": 30,
+        "histograms": true,
+        "no_doubles": true,
+        "opening_and_fork": true,
+        "protected_witness_patterns": true,
+        "relations": 55,
+        "rule": "B3"
+      },
+      {
+        "A": 30,
+        "histograms": true,
+        "no_doubles": true,
+        "opening_and_fork": true,
+        "protected_witness_patterns": true,
+        "relations": 60,
+        "rule": "L1"
+      },
+      {
+        "A": 27,
+        "histograms": true,
+        "no_doubles": true,
+        "opening_and_fork": true,
+        "protected_witness_patterns": true,
+        "relations": 57,
+        "rule": "T1"
+      },
+      {
+        "A": 30,
+        "histograms": true,
+        "no_doubles": true,
+        "opening_and_fork": true,
+        "protected_witness_patterns": true,
+        "relations": 63,
+        "rule": "T1"
+      },
+      {
+        "A": 27,
+        "histograms": true,
+        "no_doubles": true,
+        "opening_and_fork": true,
+        "protected_witness_patterns": true,
+        "relations": 64,
+        "rule": "L1"
+      },
+      {
+        "A": 27,
+        "histograms": true,
+        "no_doubles": true,
+        "opening_and_fork": true,
+        "protected_witness_patterns": true,
+        "relations": 61,
+        "rule": "B2"
+      },
+      {
+        "A": 30,
+        "histograms": true,
+        "no_doubles": true,
+        "opening_and_fork": true,
+        "protected_witness_patterns": true,
+        "relations": 64,
+        "rule": "B2"
+      }
+    ],
+    "pilot_statuses": {
+      "EMPTY": 23,
+      "FRONTIER_CAP": 54,
+      "TIME_CAP": 18
+    },
+    "production_binary_and_frozen_scripts_unchanged": true,
+    "rank_validation": "Numerical consistency and sealed native-row agreement; stopped frontier states are not independently replayed or dumped. Reduced full-set controls validate the exact mechanics.",
+    "reference972_calls": 13,
+    "reference976_calls": 13,
+    "rows": [
+      {
+        "correct": [],
+        "growth_rows": 6,
+        "hashes_match": true,
+        "keys": 64,
+        "name": "control_T1_3",
+        "oracle": {
+          "keys": 64,
+          "set_sha256": "115de5a202a34249686a0c9e9585fb656b0a288a096dcfefc5e49c74d880c9e9",
+          "tuples": 384
+        },
+        "physical_reencryption": true,
+        "status": "LEGAL"
+      },
+      {
+        "correct": [],
+        "growth_rows": 5,
+        "hashes_match": true,
+        "keys": 48,
+        "name": "control_T1_4",
+        "oracle": {
+          "keys": 48,
+          "set_sha256": "c2f83eaab013dd43d66295ccddbde1caa14cc2af38520cf98d5952e8f5b4c6d2",
+          "tuples": 384
+        },
+        "physical_reencryption": true,
+        "status": "LEGAL"
+      },
+      {
+        "correct": [],
+        "growth_rows": 6,
+        "hashes_match": true,
+        "keys": 64,
+        "name": "control_H2_3",
+        "oracle": {
+          "keys": 64,
+          "set_sha256": "f9ecd1b9bee4b19e737dc0482a7f90e037846879b24898dac13dcdc3cc82dd05",
+          "tuples": 384
+        },
+        "physical_reencryption": true,
+        "status": "LEGAL"
+      },
+      {
+        "correct": [],
+        "growth_rows": 7,
+        "hashes_match": true,
+        "keys": 192,
+        "name": "control_H2_4",
+        "oracle": {
+          "keys": 192,
+          "set_sha256": "56e4d0ecbf44289cd6b0e3678156f69e3225828b61d670e4781b09f7a424433f",
+          "tuples": 384
+        },
+        "physical_reencryption": true,
+        "status": "LEGAL"
+      },
+      {
+        "correct": [],
+        "growth_rows": 9,
+        "hashes_match": true,
+        "keys": 108,
+        "name": "control_H3_3",
+        "oracle": {
+          "keys": 108,
+          "set_sha256": "322725223d750c79bfbb0610cbc8f05581bb82f28ea3496458f44c4496658b64",
+          "tuples": 384
+        },
+        "physical_reencryption": true,
+        "status": "LEGAL"
+      },
+      {
+        "correct": [],
+        "growth_rows": 6,
+        "hashes_match": true,
+        "keys": 50,
+        "name": "control_H3_4",
+        "oracle": {
+          "keys": 50,
+          "set_sha256": "4999e07bc1b80c392a42640139c473057a6eace21e1f06bf8cb0ed5d52cb81e6",
+          "tuples": 384
+        },
+        "physical_reencryption": true,
+        "status": "LEGAL"
+      },
+      {
+        "correct": [],
+        "growth_rows": 7,
+        "hashes_match": true,
+        "keys": 32,
+        "name": "control_B3_3",
+        "oracle": {
+          "keys": 32,
+          "set_sha256": "5dc0eb0a6690f8316cff86260a7ad32b19d12750862ec346f837802bb1ec8aab",
+          "tuples": 384
+        },
+        "physical_reencryption": true,
+        "status": "LEGAL"
+      },
+      {
+        "correct": [],
+        "growth_rows": 5,
+        "hashes_match": true,
+        "keys": 128,
+        "name": "control_B3_4",
+        "oracle": {
+          "keys": 128,
+          "set_sha256": "95e7c365439257ee7d60c116f61853e19d8add38bd878d60c090e87a0e4327ad",
+          "tuples": 384
+        },
+        "physical_reencryption": true,
+        "status": "LEGAL"
+      },
+      {
+        "correct": [],
+        "growth_rows": 6,
+        "hashes_match": true,
+        "keys": 16,
+        "name": "control_L1_3",
+        "oracle": {
+          "keys": 16,
+          "set_sha256": "a6b2539a171e24120dcf4f712ec2778be152406a54e0ec3667c9d832744f0738",
+          "tuples": 384
+        },
+        "physical_reencryption": true,
+        "status": "LEGAL"
+      },
+      {
+        "correct": [],
+        "growth_rows": 6,
+        "hashes_match": true,
+        "keys": 16,
+        "name": "control_L1_4",
+        "oracle": {
+          "keys": 16,
+          "set_sha256": "22460fc78fa6b991c7a87da9b17d4e0859e15c253add15bf9f14ca733ba21c34",
+          "tuples": 384
+        },
+        "physical_reencryption": true,
+        "status": "LEGAL"
+      },
+      {
+        "correct": [],
+        "growth_rows": 5,
+        "hashes_match": true,
+        "keys": 32,
+        "name": "control_B2_3",
+        "oracle": {
+          "keys": 32,
+          "set_sha256": "2e20f2457859987b73b56e834a8855f808ea2a549e9461e4d16040d65234e9a3",
+          "tuples": 384
+        },
+        "physical_reencryption": true,
+        "status": "LEGAL"
+      },
+      {
+        "correct": [],
+        "growth_rows": 4,
+        "hashes_match": true,
+        "keys": 256,
+        "name": "control_B2_4",
+        "oracle": {
+          "keys": 256,
+          "set_sha256": "dc9e8901b3e7a66f906663360de5a56adb272cf958624981a80bdb073f8a2f4e",
+          "tuples": 384
+        },
+        "physical_reencryption": true,
+        "status": "LEGAL"
+      },
+      {
+        "correct": [
+          1027
+        ],
+        "growth_rows": 2,
+        "hashes_match": true,
+        "keys": 1,
+        "name": "fulltext_T1_A27_0",
+        "oracle": null,
+        "physical_reencryption": true,
+        "status": "LEGAL"
+      },
+      {
+        "correct": [
+          1027
+        ],
+        "growth_rows": 182,
+        "hashes_match": true,
+        "keys": 1,
+        "name": "fullkey_T1_A27_0",
+        "oracle": null,
+        "physical_reencryption": true,
+        "status": "LEGAL"
+      },
+      {
+        "correct": [
+          1027
+        ],
+        "growth_rows": 2,
+        "hashes_match": true,
+        "keys": 1,
+        "name": "fulltext_T1_A30_0",
+        "oracle": null,
+        "physical_reencryption": true,
+        "status": "LEGAL"
+      },
+      {
+        "correct": [
+          1027
+        ],
+        "growth_rows": 111,
+        "hashes_match": true,
+        "keys": 1,
+        "name": "fullkey_T1_A30_0",
+        "oracle": null,
+        "physical_reencryption": true,
+        "status": "LEGAL"
+      },
+      {
+        "correct": [
+          1027
+        ],
+        "growth_rows": 2,
+        "hashes_match": true,
+        "keys": 1,
+        "name": "fulltext_H2_A27_0",
+        "oracle": null,
+        "physical_reencryption": true,
+        "status": "LEGAL"
+      },
+      {
+        "correct": [
+          1027
+        ],
+        "growth_rows": 179,
+        "hashes_match": true,
+        "keys": 1,
+        "name": "fullkey_H2_A27_0",
+        "oracle": null,
+        "physical_reencryption": true,
+        "status": "LEGAL"
+      },
+      {
+        "correct": [
+          1027
+        ],
+        "growth_rows": 2,
+        "hashes_match": true,
+        "keys": 1,
+        "name": "fulltext_H2_A30_0",
+        "oracle": null,
+        "physical_reencryption": true,
+        "status": "LEGAL"
+      },
+      {
+        "correct": [
+          1027
+        ],
+        "growth_rows": 128,
+        "hashes_match": true,
+        "keys": 1,
+        "name": "fullkey_H2_A30_0",
+        "oracle": null,
+        "physical_reencryption": true,
+        "status": "LEGAL"
+      },
+      {
+        "correct": [
+          1027
+        ],
+        "growth_rows": 2,
+        "hashes_match": true,
+        "keys": 1,
+        "name": "fulltext_H3_A27_0",
+        "oracle": null,
+        "physical_reencryption": true,
+        "status": "LEGAL"
+      },
+      {
+        "correct": [
+          1027
+        ],
+        "growth_rows": 188,
+        "hashes_match": true,
+        "keys": 1,
+        "name": "fullkey_H3_A27_0",
+        "oracle": null,
+        "physical_reencryption": true,
+        "status": "LEGAL"
+      },
+      {
+        "correct": [
+          1027
+        ],
+        "growth_rows": 2,
+        "hashes_match": true,
+        "keys": 1,
+        "name": "fulltext_H3_A30_0",
+        "oracle": null,
+        "physical_reencryption": true,
+        "status": "LEGAL"
+      },
+      {
+        "correct": [
+          1027
+        ],
+        "growth_rows": 148,
+        "hashes_match": true,
+        "keys": 1,
+        "name": "fullkey_H3_A30_0",
+        "oracle": null,
+        "physical_reencryption": true,
+        "status": "LEGAL"
+      },
+      {
+        "correct": [
+          1027
+        ],
+        "growth_rows": 2,
+        "hashes_match": true,
+        "keys": 1,
+        "name": "fulltext_B3_A27_0",
+        "oracle": null,
+        "physical_reencryption": true,
+        "status": "LEGAL"
+      },
+      {
+        "correct": [
+          1027
+        ],
+        "growth_rows": 194,
+        "hashes_match": true,
+        "keys": 1,
+        "name": "fullkey_B3_A27_0",
+        "oracle": null,
+        "physical_reencryption": true,
+        "status": "LEGAL"
+      },
+      {
+        "correct": [
+          1027
+        ],
+        "growth_rows": 2,
+        "hashes_match": true,
+        "keys": 1,
+        "name": "fulltext_B3_A30_0",
+        "oracle": null,
+        "physical_reencryption": true,
+        "status": "LEGAL"
+      },
+      {
+        "correct": [
+          1027
+        ],
+        "growth_rows": 105,
+        "hashes_match": true,
+        "keys": 1,
+        "name": "fullkey_B3_A30_0",
+        "oracle": null,
+        "physical_reencryption": true,
+        "status": "LEGAL"
+      },
+      {
+        "correct": [
+          1027
+        ],
+        "growth_rows": 2,
+        "hashes_match": true,
+        "keys": 1,
+        "name": "fulltext_L1_A27_0",
+        "oracle": null,
+        "physical_reencryption": true,
+        "status": "LEGAL"
+      },
+      {
+        "correct": [
+          1027
+        ],
+        "growth_rows": 174,
+        "hashes_match": true,
+        "keys": 1,
+        "name": "fullkey_L1_A27_0",
+        "oracle": null,
+        "physical_reencryption": true,
+        "status": "LEGAL"
+      },
+      {
+        "correct": [
+          1027
+        ],
+        "growth_rows": 2,
+        "hashes_match": true,
+        "keys": 1,
+        "name": "fulltext_L1_A30_0",
+        "oracle": null,
+        "physical_reencryption": true,
+        "status": "LEGAL"
+      },
+      {
+        "correct": [
+          1027
+        ],
+        "growth_rows": 133,
+        "hashes_match": true,
+        "keys": 1,
+        "name": "fullkey_L1_A30_0",
+        "oracle": null,
+        "physical_reencryption": true,
+        "status": "LEGAL"
+      },
+      {
+        "correct": [
+          1027
+        ],
+        "growth_rows": 2,
+        "hashes_match": true,
+        "keys": 1,
+        "name": "fulltext_B2_A27_0",
+        "oracle": null,
+        "physical_reencryption": true,
+        "status": "LEGAL"
+      },
+      {
+        "correct": [
+          1027
+        ],
+        "growth_rows": 183,
+        "hashes_match": true,
+        "keys": 1,
+        "name": "fullkey_B2_A27_0",
+        "oracle": null,
+        "physical_reencryption": true,
+        "status": "LEGAL"
+      },
+      {
+        "correct": [
+          1027
+        ],
+        "growth_rows": 2,
+        "hashes_match": true,
+        "keys": 1,
+        "name": "fulltext_B2_A30_0",
+        "oracle": null,
+        "physical_reencryption": true,
+        "status": "LEGAL"
+      },
+      {
+        "correct": [
+          1027
+        ],
+        "growth_rows": 157,
+        "hashes_match": true,
+        "keys": 1,
+        "name": "fullkey_B2_A30_0",
+        "oracle": null,
+        "physical_reencryption": true,
+        "status": "LEGAL"
+      },
+      {
+        "correct": [],
+        "growth_rows": 1,
+        "hashes_match": true,
+        "keys": 0,
+        "name": "fault_1",
+        "oracle": null,
+        "physical_reencryption": true,
+        "status": "EMPTY"
+      },
+      {
+        "correct": [],
+        "growth_rows": 1,
+        "hashes_match": true,
+        "keys": 0,
+        "name": "fault_2",
+        "oracle": null,
+        "physical_reencryption": true,
+        "status": "EMPTY"
+      },
+      {
+        "correct": [],
+        "growth_rows": 1,
+        "hashes_match": true,
+        "keys": 0,
+        "name": "fault_3",
+        "oracle": null,
+        "physical_reencryption": true,
+        "status": "EMPTY"
+      },
+      {
+        "correct": [],
+        "growth_rows": 2,
+        "hashes_match": true,
+        "keys": 0,
+        "name": "pilot_H2_A27_0_truth1x",
+        "oracle": null,
+        "physical_reencryption": true,
+        "status": "FRONTIER_CAP"
+      },
+      {
+        "correct": [],
+        "growth_rows": 2,
+        "hashes_match": true,
+        "keys": 0,
+        "name": "pilot_H2_A27_1_truth1x",
+        "oracle": null,
+        "physical_reencryption": true,
+        "status": "FRONTIER_CAP"
+      },
+      {
+        "correct": [],
+        "growth_rows": 2,
+        "hashes_match": true,
+        "keys": 0,
+        "name": "pilot_H2_A27_0_truth0x",
+        "oracle": null,
+        "physical_reencryption": true,
+        "status": "FRONTIER_CAP"
+      },
+      {
+        "correct": [],
+        "growth_rows": 2,
+        "hashes_match": true,
+        "keys": 0,
+        "name": "pilot_H2_A27_1_truth0x",
+        "oracle": null,
+        "physical_reencryption": true,
+        "status": "FRONTIER_CAP"
+      },
+      {
+        "correct": [],
+        "growth_rows": 1,
+        "hashes_match": true,
+        "keys": 0,
+        "name": "pilot_H2_A27_0_wrong1x",
+        "oracle": null,
+        "physical_reencryption": true,
+        "status": "EMPTY"
+      },
+      {
+        "correct": [],
+        "growth_rows": 2,
+        "hashes_match": true,
+        "keys": 0,
+        "name": "pilot_H2_A27_0_null1x",
+        "oracle": null,
+        "physical_reencryption": true,
+        "status": "FRONTIER_CAP"
+      },
+      {
+        "correct": [],
+        "growth_rows": 2,
+        "hashes_match": true,
+        "keys": 0,
+        "name": "pilot_H2_A27_0_null0x",
+        "oracle": null,
+        "physical_reencryption": true,
+        "status": "FRONTIER_CAP"
+      },
+      {
+        "correct": [],
+        "growth_rows": 1,
+        "hashes_match": true,
+        "keys": 0,
+        "name": "pilot_H2_A30_0_truth1x",
+        "oracle": null,
+        "physical_reencryption": true,
+        "status": "FRONTIER_CAP"
+      },
+      {
+        "correct": [],
+        "growth_rows": 2,
+        "hashes_match": true,
+        "keys": 0,
+        "name": "pilot_H2_A30_1_truth1x",
+        "oracle": null,
+        "physical_reencryption": true,
+        "status": "FRONTIER_CAP"
+      },
+      {
+        "correct": [],
+        "growth_rows": 2,
+        "hashes_match": true,
+        "keys": 0,
+        "name": "pilot_H2_A30_0_truth0x",
+        "oracle": null,
+        "physical_reencryption": true,
+        "status": "FRONTIER_CAP"
+      },
+      {
+        "correct": [],
+        "growth_rows": 2,
+        "hashes_match": true,
+        "keys": 0,
+        "name": "pilot_H2_A30_1_truth0x",
+        "oracle": null,
+        "physical_reencryption": true,
+        "status": "FRONTIER_CAP"
+      },
+      {
+        "correct": [],
+        "growth_rows": 0,
+        "hashes_match": true,
+        "keys": 0,
+        "name": "pilot_H2_A30_0_wrong1x",
+        "oracle": null,
+        "physical_reencryption": true,
+        "status": "EMPTY"
+      },
+      {
+        "correct": [],
+        "growth_rows": 1,
+        "hashes_match": true,
+        "keys": 0,
+        "name": "pilot_H2_A30_0_null1x",
+        "oracle": null,
+        "physical_reencryption": true,
+        "status": "FRONTIER_CAP"
+      },
+      {
+        "correct": [],
+        "growth_rows": 2,
+        "hashes_match": true,
+        "keys": 0,
+        "name": "pilot_H2_A30_0_null0x",
+        "oracle": null,
+        "physical_reencryption": true,
+        "status": "FRONTIER_CAP"
+      },
+      {
+        "correct": [],
+        "growth_rows": 3,
+        "hashes_match": true,
+        "keys": 0,
+        "name": "pilot_H3_A27_0_truth1x",
+        "oracle": null,
+        "physical_reencryption": true,
+        "status": "FRONTIER_CAP"
+      },
+      {
+        "correct": [],
+        "growth_rows": 2,
+        "hashes_match": true,
+        "keys": 0,
+        "name": "pilot_H3_A27_1_truth1x",
+        "oracle": null,
+        "physical_reencryption": true,
+        "status": "FRONTIER_CAP"
+      },
+      {
+        "correct": [],
+        "growth_rows": 2,
+        "hashes_match": true,
+        "keys": 0,
+        "name": "pilot_H3_A27_0_truth0x",
+        "oracle": null,
+        "physical_reencryption": true,
+        "status": "FRONTIER_CAP"
+      },
+      {
+        "correct": [],
+        "growth_rows": 2,
+        "hashes_match": true,
+        "keys": 0,
+        "name": "pilot_H3_A27_1_truth0x",
+        "oracle": null,
+        "physical_reencryption": true,
+        "status": "FRONTIER_CAP"
+      },
+      {
+        "correct": [],
+        "growth_rows": 1,
+        "hashes_match": true,
+        "keys": 0,
+        "name": "pilot_H3_A27_0_wrong1x",
+        "oracle": null,
+        "physical_reencryption": true,
+        "status": "EMPTY"
+      },
+      {
+        "correct": [],
+        "growth_rows": 3,
+        "hashes_match": true,
+        "keys": 0,
+        "name": "pilot_H3_A27_0_null1x",
+        "oracle": null,
+        "physical_reencryption": true,
+        "status": "FRONTIER_CAP"
+      },
+      {
+        "correct": [],
+        "growth_rows": 2,
+        "hashes_match": true,
+        "keys": 0,
+        "name": "pilot_H3_A27_0_null0x",
+        "oracle": null,
+        "physical_reencryption": true,
+        "status": "FRONTIER_CAP"
+      },
+      {
+        "correct": [],
+        "growth_rows": 2,
+        "hashes_match": true,
+        "keys": 0,
+        "name": "pilot_H3_A30_0_truth1x",
+        "oracle": null,
+        "physical_reencryption": true,
+        "status": "FRONTIER_CAP"
+      },
+      {
+        "correct": [],
+        "growth_rows": 2,
+        "hashes_match": true,
+        "keys": 0,
+        "name": "pilot_H3_A30_1_truth1x",
+        "oracle": null,
+        "physical_reencryption": true,
+        "status": "TIME_CAP"
+      },
+      {
+        "correct": [],
+        "growth_rows": 2,
+        "hashes_match": true,
+        "keys": 0,
+        "name": "pilot_H3_A30_0_truth0x",
+        "oracle": null,
+        "physical_reencryption": true,
+        "status": "FRONTIER_CAP"
+      },
+      {
+        "correct": [],
+        "growth_rows": 2,
+        "hashes_match": true,
+        "keys": 0,
+        "name": "pilot_H3_A30_1_truth0x",
+        "oracle": null,
+        "physical_reencryption": true,
+        "status": "FRONTIER_CAP"
+      },
+      {
+        "correct": [],
+        "growth_rows": 1,
+        "hashes_match": true,
+        "keys": 0,
+        "name": "pilot_H3_A30_0_wrong1x",
+        "oracle": null,
+        "physical_reencryption": true,
+        "status": "EMPTY"
+      },
+      {
+        "correct": [],
+        "growth_rows": 2,
+        "hashes_match": true,
+        "keys": 0,
+        "name": "pilot_H3_A30_0_null1x",
+        "oracle": null,
+        "physical_reencryption": true,
+        "status": "FRONTIER_CAP"
+      },
+      {
+        "correct": [],
+        "growth_rows": 2,
+        "hashes_match": true,
+        "keys": 0,
+        "name": "pilot_H3_A30_0_null0x",
+        "oracle": null,
+        "physical_reencryption": true,
+        "status": "FRONTIER_CAP"
+      },
+      {
+        "correct": [],
+        "growth_rows": 4,
+        "hashes_match": true,
+        "keys": 0,
+        "name": "pilot_B3_A27_0_truth1x",
+        "oracle": null,
+        "physical_reencryption": true,
+        "status": "FRONTIER_CAP"
+      },
+      {
+        "correct": [],
+        "growth_rows": 2,
+        "hashes_match": true,
+        "keys": 0,
+        "name": "pilot_B3_A27_1_truth1x",
+        "oracle": null,
+        "physical_reencryption": true,
+        "status": "FRONTIER_CAP"
+      },
+      {
+        "correct": [],
+        "growth_rows": 2,
+        "hashes_match": true,
+        "keys": 0,
+        "name": "pilot_B3_A27_0_truth0x",
+        "oracle": null,
+        "physical_reencryption": true,
+        "status": "FRONTIER_CAP"
+      },
+      {
+        "correct": [],
+        "growth_rows": 2,
+        "hashes_match": true,
+        "keys": 0,
+        "name": "pilot_B3_A27_1_truth0x",
+        "oracle": null,
+        "physical_reencryption": true,
+        "status": "FRONTIER_CAP"
+      },
+      {
+        "correct": [],
+        "growth_rows": 1,
+        "hashes_match": true,
+        "keys": 0,
+        "name": "pilot_B3_A27_0_wrong1x",
+        "oracle": null,
+        "physical_reencryption": true,
+        "status": "EMPTY"
+      },
+      {
+        "correct": [],
+        "growth_rows": 4,
+        "hashes_match": true,
+        "keys": 0,
+        "name": "pilot_B3_A27_0_null1x",
+        "oracle": null,
+        "physical_reencryption": true,
+        "status": "FRONTIER_CAP"
+      },
+      {
+        "correct": [],
+        "growth_rows": 2,
+        "hashes_match": true,
+        "keys": 0,
+        "name": "pilot_B3_A27_0_null0x",
+        "oracle": null,
+        "physical_reencryption": true,
+        "status": "FRONTIER_CAP"
+      },
+      {
+        "correct": [],
+        "growth_rows": 2,
+        "hashes_match": true,
+        "keys": 0,
+        "name": "pilot_B3_A30_0_truth1x",
+        "oracle": null,
+        "physical_reencryption": true,
+        "status": "TIME_CAP"
+      },
+      {
+        "correct": [],
+        "growth_rows": 2,
+        "hashes_match": true,
+        "keys": 0,
+        "name": "pilot_B3_A30_1_truth1x",
+        "oracle": null,
+        "physical_reencryption": true,
+        "status": "TIME_CAP"
+      },
+      {
+        "correct": [],
+        "growth_rows": 2,
+        "hashes_match": true,
+        "keys": 0,
+        "name": "pilot_B3_A30_0_truth0x",
+        "oracle": null,
+        "physical_reencryption": true,
+        "status": "FRONTIER_CAP"
+      },
+      {
+        "correct": [],
+        "growth_rows": 2,
+        "hashes_match": true,
+        "keys": 0,
+        "name": "pilot_B3_A30_1_truth0x",
+        "oracle": null,
+        "physical_reencryption": true,
+        "status": "FRONTIER_CAP"
+      },
+      {
+        "correct": [],
+        "growth_rows": 1,
+        "hashes_match": true,
+        "keys": 0,
+        "name": "pilot_B3_A30_0_wrong1x",
+        "oracle": null,
+        "physical_reencryption": true,
+        "status": "EMPTY"
+      },
+      {
+        "correct": [],
+        "growth_rows": 2,
+        "hashes_match": true,
+        "keys": 0,
+        "name": "pilot_B3_A30_0_null1x",
+        "oracle": null,
+        "physical_reencryption": true,
+        "status": "TIME_CAP"
+      },
+      {
+        "correct": [],
+        "growth_rows": 2,
+        "hashes_match": true,
+        "keys": 0,
+        "name": "pilot_B3_A30_0_null0x",
+        "oracle": null,
+        "physical_reencryption": true,
+        "status": "FRONTIER_CAP"
+      },
+      {
+        "correct": [],
+        "growth_rows": 2,
+        "hashes_match": true,
+        "keys": 0,
+        "name": "pilot_L1_A30_0_truth1x",
+        "oracle": null,
+        "physical_reencryption": true,
+        "status": "TIME_CAP"
+      },
+      {
+        "correct": [],
+        "growth_rows": 2,
+        "hashes_match": true,
+        "keys": 0,
+        "name": "pilot_L1_A30_1_truth1x",
+        "oracle": null,
+        "physical_reencryption": true,
+        "status": "FRONTIER_CAP"
+      },
+      {
+        "correct": [],
+        "growth_rows": 2,
+        "hashes_match": true,
+        "keys": 0,
+        "name": "pilot_L1_A30_0_truth0x",
+        "oracle": null,
+        "physical_reencryption": true,
+        "status": "FRONTIER_CAP"
+      },
+      {
+        "correct": [],
+        "growth_rows": 2,
+        "hashes_match": true,
+        "keys": 0,
+        "name": "pilot_L1_A30_1_truth0x",
+        "oracle": null,
+        "physical_reencryption": true,
+        "status": "FRONTIER_CAP"
+      },
+      {
+        "correct": [],
+        "growth_rows": 1,
+        "hashes_match": true,
+        "keys": 0,
+        "name": "pilot_L1_A30_0_wrong1x",
+        "oracle": null,
+        "physical_reencryption": true,
+        "status": "EMPTY"
+      },
+      {
+        "correct": [],
+        "growth_rows": 2,
+        "hashes_match": true,
+        "keys": 0,
+        "name": "pilot_L1_A30_0_null1x",
+        "oracle": null,
+        "physical_reencryption": true,
+        "status": "TIME_CAP"
+      },
+      {
+        "correct": [],
+        "growth_rows": 2,
+        "hashes_match": true,
+        "keys": 0,
+        "name": "pilot_L1_A30_0_null0x",
+        "oracle": null,
+        "physical_reencryption": true,
+        "status": "FRONTIER_CAP"
+      },
+      {
+        "correct": [],
+        "growth_rows": 1,
+        "hashes_match": true,
+        "keys": 0,
+        "name": "pilot_T1_A27_0_truth1x",
+        "oracle": null,
+        "physical_reencryption": true,
+        "status": "TIME_CAP"
+      },
+      {
+        "correct": [],
+        "growth_rows": 1,
+        "hashes_match": true,
+        "keys": 0,
+        "name": "pilot_T1_A27_1_truth1x",
+        "oracle": null,
+        "physical_reencryption": true,
+        "status": "TIME_CAP"
+      },
+      {
+        "correct": [],
+        "growth_rows": 2,
+        "hashes_match": true,
+        "keys": 0,
+        "name": "pilot_T1_A27_0_truth0x",
+        "oracle": null,
+        "physical_reencryption": true,
+        "status": "FRONTIER_CAP"
+      },
+      {
+        "correct": [],
+        "growth_rows": 2,
+        "hashes_match": true,
+        "keys": 0,
+        "name": "pilot_T1_A27_1_truth0x",
+        "oracle": null,
+        "physical_reencryption": true,
+        "status": "FRONTIER_CAP"
+      },
+      {
+        "correct": [],
+        "growth_rows": 1,
+        "hashes_match": true,
+        "keys": 0,
+        "name": "pilot_T1_A27_0_wrong1x",
+        "oracle": null,
+        "physical_reencryption": true,
+        "status": "EMPTY"
+      },
+      {
+        "correct": [],
+        "growth_rows": 1,
+        "hashes_match": true,
+        "keys": 0,
+        "name": "pilot_T1_A27_0_null1x",
+        "oracle": null,
+        "physical_reencryption": true,
+        "status": "TIME_CAP"
+      },
+      {
+        "correct": [],
+        "growth_rows": 2,
+        "hashes_match": true,
+        "keys": 0,
+        "name": "pilot_T1_A27_0_null0x",
+        "oracle": null,
+        "physical_reencryption": true,
+        "status": "FRONTIER_CAP"
+      },
+      {
+        "correct": [],
+        "growth_rows": 1,
+        "hashes_match": true,
+        "keys": 0,
+        "name": "pilot_T1_A30_0_truth1x",
+        "oracle": null,
+        "physical_reencryption": true,
+        "status": "TIME_CAP"
+      },
+      {
+        "correct": [],
+        "growth_rows": 1,
+        "hashes_match": true,
+        "keys": 0,
+        "name": "pilot_T1_A30_1_truth1x",
+        "oracle": null,
+        "physical_reencryption": true,
+        "status": "TIME_CAP"
+      },
+      {
+        "correct": [],
+        "growth_rows": 2,
+        "hashes_match": true,
+        "keys": 0,
+        "name": "pilot_T1_A30_0_truth0x",
+        "oracle": null,
+        "physical_reencryption": true,
+        "status": "FRONTIER_CAP"
+      },
+      {
+        "correct": [],
+        "growth_rows": 2,
+        "hashes_match": true,
+        "keys": 0,
+        "name": "pilot_T1_A30_1_truth0x",
+        "oracle": null,
+        "physical_reencryption": true,
+        "status": "FRONTIER_CAP"
+      },
+      {
+        "correct": [],
+        "growth_rows": 0,
+        "hashes_match": true,
+        "keys": 0,
+        "name": "pilot_T1_A30_0_wrong1x",
+        "oracle": null,
+        "physical_reencryption": true,
+        "status": "EMPTY"
+      },
+      {
+        "correct": [],
+        "growth_rows": 1,
+        "hashes_match": true,
+        "keys": 0,
+        "name": "pilot_T1_A30_0_null1x",
+        "oracle": null,
+        "physical_reencryption": true,
+        "status": "TIME_CAP"
+      },
+      {
+        "correct": [],
+        "growth_rows": 2,
+        "hashes_match": true,
+        "keys": 0,
+        "name": "pilot_T1_A30_0_null0x",
+        "oracle": null,
+        "physical_reencryption": true,
+        "status": "FRONTIER_CAP"
+      },
+      {
+        "correct": [],
+        "growth_rows": 2,
+        "hashes_match": true,
+        "keys": 0,
+        "name": "pilot_L1_A27_0_truth1x",
+        "oracle": null,
+        "physical_reencryption": true,
+        "status": "FRONTIER_CAP"
+      },
+      {
+        "correct": [],
+        "growth_rows": 2,
+        "hashes_match": true,
+        "keys": 0,
+        "name": "pilot_L1_A27_1_truth1x",
+        "oracle": null,
+        "physical_reencryption": true,
+        "status": "FRONTIER_CAP"
+      },
+      {
+        "correct": [],
+        "growth_rows": 2,
+        "hashes_match": true,
+        "keys": 0,
+        "name": "pilot_L1_A27_0_truth0x",
+        "oracle": null,
+        "physical_reencryption": true,
+        "status": "FRONTIER_CAP"
+      },
+      {
+        "correct": [],
+        "growth_rows": 2,
+        "hashes_match": true,
+        "keys": 0,
+        "name": "pilot_L1_A27_1_truth0x",
+        "oracle": null,
+        "physical_reencryption": true,
+        "status": "FRONTIER_CAP"
+      },
+      {
+        "correct": [],
+        "growth_rows": 1,
+        "hashes_match": true,
+        "keys": 0,
+        "name": "pilot_L1_A27_0_wrong1x",
+        "oracle": null,
+        "physical_reencryption": true,
+        "status": "EMPTY"
+      },
+      {
+        "correct": [],
+        "growth_rows": 2,
+        "hashes_match": true,
+        "keys": 0,
+        "name": "pilot_L1_A27_0_null1x",
+        "oracle": null,
+        "physical_reencryption": true,
+        "status": "FRONTIER_CAP"
+      },
+      {
+        "correct": [],
+        "growth_rows": 2,
+        "hashes_match": true,
+        "keys": 0,
+        "name": "pilot_L1_A27_0_null0x",
+        "oracle": null,
+        "physical_reencryption": true,
+        "status": "FRONTIER_CAP"
+      },
+      {
+        "correct": [],
+        "growth_rows": 1,
+        "hashes_match": true,
+        "keys": 0,
+        "name": "pilot_B2_A27_0_truth1x",
+        "oracle": null,
+        "physical_reencryption": true,
+        "status": "TIME_CAP"
+      },
+      {
+        "correct": [],
+        "growth_rows": 1,
+        "hashes_match": true,
+        "keys": 0,
+        "name": "pilot_B2_A27_1_truth1x",
+        "oracle": null,
+        "physical_reencryption": true,
+        "status": "TIME_CAP"
+      },
+      {
+        "correct": [],
+        "growth_rows": 2,
+        "hashes_match": true,
+        "keys": 0,
+        "name": "pilot_B2_A27_0_truth0x",
+        "oracle": null,
+        "physical_reencryption": true,
+        "status": "FRONTIER_CAP"
+      },
+      {
+        "correct": [],
+        "growth_rows": 2,
+        "hashes_match": true,
+        "keys": 0,
+        "name": "pilot_B2_A27_1_truth0x",
+        "oracle": null,
+        "physical_reencryption": true,
+        "status": "FRONTIER_CAP"
+      },
+      {
+        "correct": [],
+        "growth_rows": 1,
+        "hashes_match": true,
+        "keys": 0,
+        "name": "pilot_B2_A27_0_wrong1x",
+        "oracle": null,
+        "physical_reencryption": true,
+        "status": "EMPTY"
+      },
+      {
+        "correct": [],
+        "growth_rows": 1,
+        "hashes_match": true,
+        "keys": 0,
+        "name": "pilot_B2_A27_0_null1x",
+        "oracle": null,
+        "physical_reencryption": true,
+        "status": "TIME_CAP"
+      },
+      {
+        "correct": [],
+        "growth_rows": 2,
+        "hashes_match": true,
+        "keys": 0,
+        "name": "pilot_B2_A27_0_null0x",
+        "oracle": null,
+        "physical_reencryption": true,
+        "status": "FRONTIER_CAP"
+      },
+      {
+        "correct": [],
+        "growth_rows": 1,
+        "hashes_match": true,
+        "keys": 0,
+        "name": "pilot_B2_A30_0_truth1x",
+        "oracle": null,
+        "physical_reencryption": true,
+        "status": "TIME_CAP"
+      },
+      {
+        "correct": [],
+        "growth_rows": 1,
+        "hashes_match": true,
+        "keys": 0,
+        "name": "pilot_B2_A30_1_truth1x",
+        "oracle": null,
+        "physical_reencryption": true,
+        "status": "TIME_CAP"
+      },
+      {
+        "correct": [],
+        "growth_rows": 2,
+        "hashes_match": true,
+        "keys": 0,
+        "name": "pilot_B2_A30_0_truth0x",
+        "oracle": null,
+        "physical_reencryption": true,
+        "status": "FRONTIER_CAP"
+      },
+      {
+        "correct": [],
+        "growth_rows": 2,
+        "hashes_match": true,
+        "keys": 0,
+        "name": "pilot_B2_A30_1_truth0x",
+        "oracle": null,
+        "physical_reencryption": true,
+        "status": "FRONTIER_CAP"
+      },
+      {
+        "correct": [],
+        "growth_rows": 1,
+        "hashes_match": true,
+        "keys": 0,
+        "name": "pilot_B2_A30_0_wrong1x",
+        "oracle": null,
+        "physical_reencryption": true,
+        "status": "EMPTY"
+      },
+      {
+        "correct": [],
+        "growth_rows": 1,
+        "hashes_match": true,
+        "keys": 0,
+        "name": "pilot_B2_A30_0_null1x",
+        "oracle": null,
+        "physical_reencryption": true,
+        "status": "TIME_CAP"
+      },
+      {
+        "correct": [],
+        "growth_rows": 2,
+        "hashes_match": true,
+        "keys": 0,
+        "name": "pilot_B2_A30_0_null0x",
+        "oracle": null,
+        "physical_reencryption": true,
+        "status": "FRONTIER_CAP"
+      },
+      {
+        "correct": [],
+        "growth_rows": 6,
+        "hashes_match": true,
+        "keys": 33,
+        "name": "control_adapter985_projection",
+        "oracle": {
+          "keys": 33,
+          "set_sha256": "a1237489bd4ab027760b6c36d9493a05e5ba8f7d8cf430e63ad94d60fb6288dc",
+          "tuples": 384
+        },
+        "physical_reencryption": true,
+        "status": "LEGAL"
+      },
+      {
+        "correct": [],
+        "growth_rows": 1,
+        "hashes_match": true,
+        "keys": 0,
+        "name": "pilot_H2_A27_0_wrong1x_corrected",
+        "oracle": null,
+        "physical_reencryption": true,
+        "status": "EMPTY"
+      },
+      {
+        "correct": [],
+        "growth_rows": 1,
+        "hashes_match": true,
+        "keys": 0,
+        "name": "pilot_H2_A30_0_wrong1x_corrected",
+        "oracle": null,
+        "physical_reencryption": true,
+        "status": "EMPTY"
+      },
+      {
+        "correct": [],
+        "growth_rows": 1,
+        "hashes_match": true,
+        "keys": 0,
+        "name": "pilot_H3_A27_0_wrong1x_corrected",
+        "oracle": null,
+        "physical_reencryption": true,
+        "status": "EMPTY"
+      },
+      {
+        "correct": [],
+        "growth_rows": 1,
+        "hashes_match": true,
+        "keys": 0,
+        "name": "pilot_H3_A30_0_wrong1x_corrected",
+        "oracle": null,
+        "physical_reencryption": true,
+        "status": "EMPTY"
+      },
+      {
+        "correct": [],
+        "growth_rows": 1,
+        "hashes_match": true,
+        "keys": 0,
+        "name": "pilot_B3_A27_0_wrong1x_corrected",
+        "oracle": null,
+        "physical_reencryption": true,
+        "status": "EMPTY"
+      },
+      {
+        "correct": [],
+        "growth_rows": 1,
+        "hashes_match": true,
+        "keys": 0,
+        "name": "pilot_B3_A30_0_wrong1x_corrected",
+        "oracle": null,
+        "physical_reencryption": true,
+        "status": "EMPTY"
+      },
+      {
+        "correct": [],
+        "growth_rows": 1,
+        "hashes_match": true,
+        "keys": 0,
+        "name": "pilot_L1_A30_0_wrong1x_corrected",
+        "oracle": null,
+        "physical_reencryption": true,
+        "status": "EMPTY"
+      },
+      {
+        "correct": [],
+        "growth_rows": 1,
+        "hashes_match": true,
+        "keys": 0,
+        "name": "pilot_T1_A27_0_wrong1x_corrected",
+        "oracle": null,
+        "physical_reencryption": true,
+        "status": "EMPTY"
+      },
+      {
+        "correct": [],
+        "growth_rows": 1,
+        "hashes_match": true,
+        "keys": 0,
+        "name": "pilot_T1_A30_0_wrong1x_corrected",
+        "oracle": null,
+        "physical_reencryption": true,
+        "status": "EMPTY"
+      },
+      {
+        "correct": [],
+        "growth_rows": 1,
+        "hashes_match": true,
+        "keys": 0,
+        "name": "pilot_L1_A27_0_wrong1x_corrected",
+        "oracle": null,
+        "physical_reencryption": true,
+        "status": "EMPTY"
+      },
+      {
+        "correct": [],
+        "growth_rows": 1,
+        "hashes_match": true,
+        "keys": 0,
+        "name": "pilot_B2_A27_0_wrong1x_corrected",
+        "oracle": null,
+        "physical_reencryption": true,
+        "status": "EMPTY"
+      }
+    ],
+    "status": "PASS",
+    "total_solver_calls": 161,
+    "witness_characters": 36077,
+    "witnesses": 1063
+  },
+  "valid_final_snapshot": false
+}

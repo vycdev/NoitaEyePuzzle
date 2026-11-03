@@ -1,0 +1,93 @@
+{
+  "before_pilot_data": true,
+  "binary_sha256": "75beb9aec2c05b352a5641f59650a0813c69cf6d0c523633cdb592e9177c2470",
+  "call_cap_seconds": 60,
+  "calls_per_cell": [
+    "1x plant0",
+    "1x plant1",
+    "0x plant0",
+    "0x plant1",
+    "wrong1x plant0 entry0 from original972 944-selector",
+    "structural null0 1x plant0",
+    "structural null0 0x plant0"
+  ],
+  "cells": [
+    [
+      "H2",
+      27
+    ],
+    [
+      "H2",
+      30
+    ],
+    [
+      "H3",
+      27
+    ],
+    [
+      "H3",
+      30
+    ],
+    [
+      "B3",
+      27
+    ],
+    [
+      "B3",
+      30
+    ],
+    [
+      "L1",
+      30
+    ],
+    [
+      "T1",
+      27
+    ],
+    [
+      "T1",
+      30
+    ],
+    [
+      "L1",
+      27
+    ],
+    [
+      "B2",
+      27
+    ],
+    [
+      "B2",
+      30
+    ]
+  ],
+  "controls": "One preselected wrong opening and one preselected structural null per cell, with the null tested on both rungs. Controls must be exhaustive with0keys to qualify; caps are unknown.",
+  "escape": true,
+  "exact_selection": "First emitted complete physical witness; dictionary order by source frequency, trie children by first dictionary occurrence; escape space first then ascending letters; lazy digits smallest radix then index, ascending value; most constrained body by exact next-letter count, body-index ties. No pruning by frequency or language.",
+  "files": {
+    "scripts/cdrag985_common.py": "2d659528494b0ec0fa029941cb55d5d5bcae316589b3fd36606dfc265b0bc424",
+    "scripts/cdrag985_controls.py": "719b4d6f548c97f710a0399f55ef3115bc93e84f7a0a83714dfe8c9a4af4cfa0",
+    "scripts/cdrag985_engine.cpp": "92eca269bc60b088f2009bff9da59cd5a7ebfda336969a0bb439a03fcd3e23c0",
+    "scripts/cdrag985_pilot.py": "1ff81eeaddf5a2e4a2c71c746e568de87e704664ab05875e862685b53bb8f028",
+    "scripts/cdrag985_run.py": "cc1937601ccf5afd6e79d432c734ce03a9253937da7c24abe5eef126e12d7914",
+    "scripts/cdrag985_setup.py": "eb1368458e936f8111b02099f1979ac75bafa31286d81816847b4a0e1a816991"
+  },
+  "four_case_resolution": "972 supplies two plants per cell, not four. If at least one of the two original plants has an exact selected full decode on either rung, generate two supplementary985 development plants from the same pinned972 public books/source law under a separately logged seed985200000+10000*rule_index+100*A+rep. Otherwise even two further successes could not attain3/4 and the4-case passing rule is unreachable, so skip supplementation. A 2/2 observation alone never passes.",
+  "frontier_cap": 65536,
+  "labels": {
+    "DRAG_0X": "3/4 exact selected full decodes at0x and all controls exhaustive0keys",
+    "DRAG_1X": "Otherwise3/4 exact selected full decodes at1x and all controls exhaustive0keys",
+    "DRAG_EXPLODES": "Both original plants on at least one rung reach the frontier cap within word expansion; every observed increasing word transition on that rung has a generated frontier lower bound >2 times its parent count. Partial waves are explicitly censored, not a measured full count.",
+    "DRAG_OOV": "Truth is outside both dictionary and frozen escape",
+    "DRAG_SLOW": "Capped otherwise, including Phase A before word levels"
+  },
+  "max_witnesses": 16,
+  "no_eye_access": true,
+  "node_cap": 200000000,
+  "passing_prices": "Only passing cells:100 wrong openings per cell, same60s cap and selected frozen menu order, within remaining Stage1 budget; incomplete pricing prevents Eye freeze.",
+  "shapes_from": "980 CELL_TABLE980 S_star and PILOT_FREEZE980 shapes",
+  "source": "Original24 development plants, two per cell, intentionally reused; no owner-gate credit.",
+  "stage1_clock": "At most6000s from stage1_build_before and stop by8100s total elapsed; reserve full60s cap+10s before each call.",
+  "vocab_sha256": "0b368dd773d5ef0321607ac9c07f19df4338b90da175a34f8bdc38ba8a6b770b",
+  "vocabulary": 32000
+}
