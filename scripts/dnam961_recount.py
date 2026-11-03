@@ -68,10 +68,10 @@ def main():
   inp=read(R/sr['input']);r=audit(R/sr['output'],sr['output_sha256'],inp['A'],inp['fixed']);assert r['production_calls']==sr['production_calls'];r['stage']='pilot';rows.append(r)
  cells={x['cell']:x for x in read(R/'CELLS.json')['cells']}
  for p in sorted(R.glob('GATE_SEAL961_*.json')):
-  ident=p.stem.removeprefix('GATE_SEAL961_');c=cells[ident];seal=read(p)
+  ident=p.stem.removeprefix('GATE_SEAL961_');repaired=ident.startswith('R2_');ident=ident.removeprefix('R2_');c=cells[ident];seal=read(p)
   for sr in seal['outputs']:
    for k in ['input','answer']:assert sha(R/sr[k])==sr[k+'_sha256']
-   r=audit(R/sr['output'],sr['output_sha256'],c['A'],[-1]*6);r['stage']='gate';rows.append(r)
+   r=audit(R/sr['output'],sr['output_sha256'],c['A'],[-1]*6);r['stage']='gate_source_R2'if repaired else'gate';rows.append(r)
  for c in read(R/'EYE_RESULTS.json').get('results',[]):
   for sr in c['outputs']:
    r=audit(R/sr['output'],sr['output_sha256'],c['A'],[-1]*6);r['stage']='eye_null'if sr['kind']=='NULL'else'eye_parent';rows.append(r)

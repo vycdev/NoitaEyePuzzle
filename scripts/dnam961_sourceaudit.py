@@ -28,7 +28,7 @@ def main():
  # Only source-keyword lines of these public reports were inspected. No live
  # script/results path for957/959 is visited.959source IDs are explicitly named.
  ids.update([62293,22006,43941,41745,434,903,1024,917])
- assert not set(sum(BOOKS.values(),[]))&ids,('FRESHNESS_COLLISION',set(sum(BOOKS.values(),[]))&ids)
- write(R/'SOURCE_FRESHNESS_ADDITIONAL_AUDIT.json',dict(label='PASS',chosen_books=BOOKS,additional_earlier_book_ids=sorted(ids),files=seen,skipped_live_or_unavailable_paths=skipped,public_report_keyword_evidence=['notes/EYE_FRAMING_REDTEAM_20261103.md source paragraph:PG62293/22006/43941/41745','notes/A27_EYE_RUN_REST_20261103.md unchanged946books'],no_collision=True,scope='Later additive audit confirms unchanged961books disjoint from953/955/956/958source receipts and957/959public source disclosures; original pre-generation transitive936-951audit and all frozen source files stay unchanged. No live957/959path was read or hashed.'))
- print(canon(dict(label='PASS',additional_receipts=len(seen),earlier_book_ids=len(ids))))
+ collision=sorted(set(sum(BOOKS.values(),[]))&ids)
+ write(R/'SOURCE_FRESHNESS_ADDITIONAL_AUDIT.json',dict(label='FAILED_CONTROL'if collision else'PASS',collisions=collision,chosen_books=BOOKS,additional_earlier_book_ids=sorted(ids),files=seen,skipped_live_or_unavailable_paths=skipped,public_report_keyword_evidence=['notes/EYE_FRAMING_REDTEAM_20261103.md source paragraph:PG62293/22006/43941/41745','notes/A27_EYE_RUN_REST_20261103.md unchanged946books'],no_collision=not collision,scope='Later additive audit confirms unchanged961books disjoint from953/955/956/958source receipts and957/959public source disclosures; original pre-generation transitive936-951audit and all frozen source files stay unchanged. No live957/959path was read or hashed.'))
+ print(canon(dict(label='FAILED_CONTROL'if collision else'PASS',collisions=collision,additional_receipts=len(seen),earlier_book_ids=len(ids),available_candidates={b:b not in ids for b in [1550,1560,1570,1580,1600,1610,1710]})))
 if __name__=='__main__':main()
