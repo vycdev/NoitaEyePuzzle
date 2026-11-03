@@ -1,13 +1,13 @@
 # Noita Eye Messages
 
-**Step963: no readable Eye text appeared.**
+**Step966: no readable Eye text appeared.**
 
-H3 recovered all four planted messages exactly and its one authorized Eye run was empty. Marathon65 tested thirteen small-key machines across four families: eight passed four exact recovery cases and then had empty Eye runs; five stopped at one-of-two pilots. A separately frozen thirteenth proposal repaired a persona overlap without changing the original batch. See the [report](notes/H3A27_MARATHON65_20261103.md) and [summary](results/marathon65_20261103/SUMMARY.json).
+The five pilot-stopped Marathon65 machines now pass fresh legality-only gates, each4/4exact, and all five earned Eye runs are empty. The frozen local anatomy is shared with shuffled controls: first-occurrence labels mark524/612Eye deaths and2078/2448null deaths. W3 remains the most frequent deeper body, with dependent four-null comparisons.
 
-Every Eye run required a pushed freeze and four certified empty parent nulls. These results cover only the stated finite keys, naming and framing; the broader families remain open. The ledger preserves the earlier handoffs and records the lead's D4 resolution: both 82-label nulls match their 82-label synthetic parents. The folded step962 handoff leaves its joint-search forecast unreliable and the 48-hour joint run unpriced, with no joint gate or Eye credit.
+The east-derived synthetic design test rejects only4/63runnable prior machines; its positive control passes8/8. That fails the80%power rule, so no new-machine campaign or Eye run is authorized from this screen. The [report](notes/M65_COMPLETION_DEPTH_TARGET_20261103.md), [compact summary](results/m65_completion_966_20261103/SUMMARY.json) and [anatomy table](results/depth_target_966_20261103/ANATOMY_TABLE.md) retain exact limits and the historical61-versus63inventory discrepancy. Pending handoffs are folded into the ledger with their original qualifications.
 
-The late step961 handoff was folded verbatim with its original source and gate qualifications; its artifacts were not opened.
+These are finite named-key and framing results; the broader cipher families remain open. The owner98%plus proven-equivalence recovery gate is unchanged.
 
 [Ledger](notes/IDEAS.md), [research map](research-map.html).
 
-NEXT: Gate legality-only selection for the five pilot-stopped machines on fresh books and matched nulls.
+NEXT: Test paid naming and initial-state priors that broaden early legal support, using fresh synthetic controls before another marathon.

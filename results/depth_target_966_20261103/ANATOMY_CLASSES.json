@@ -1,0 +1,49 @@
+{
+  "before_tabulation": true,
+  "comparison": "Compare class frequencies Eye versus each machine matched frozen nulls, equal weight per machine; exact position/gap histograms, opening-protected subset and unfixed tails separately. Eye-specific descriptive flag only if Eye modal class fraction>=.5 and pooled matched-null rate<.1. No statistical significance or cipher SIGNAL.",
+  "east_only_design": [
+    0,
+    2,
+    4,
+    6,
+    8
+  ],
+  "index": "Depth d is number of legal framed symbols; first failing zero-based position is d. Each body resets independently, entire paid key domain. Full-body survivor has no death. No joint-depth claim.",
+  "primary": [
+    "FIRST_OCCURRENCE",
+    "RETURN_GAP1",
+    "RETURN_GAP2",
+    "RETURN_GAP3_5",
+    "RETURN_GAP6_10",
+    "RETURN_GAP_GT10",
+    "FULL_BODY"
+  ],
+  "primary_rule": "At death position d, first occurrence if ciphertext[d] not in body[:d]; otherwise nearest prior occurrence gap k, record exact k and predeclared bin. Gap1 also means no-double event.",
+  "replay_limit": 12,
+  "replay_policy": "Only machines without exact death-depth receipts. Instrument complete frozen domain without changing acceptance; any newly legal full key is FAILED_CONTROL, never a new attempt. Freeze exact choices before replay.",
+  "secondary": [
+    "SHARED_OPENING_INTERIOR",
+    "EXACT_FORK",
+    "POST_SHARED_OPENING",
+    "ISOMORPH_START",
+    "ISOMORPH_END",
+    "ISOMORPH_INTERIOR",
+    "ISOMORPH_BORDER",
+    "OTHER"
+  ],
+  "secondary_rule": "Opening relative to fixed OPEN=[24,24,24,5,9,5,20,20,20]; isomorph coordinates come ONLY from frozen parent null-certificate witnesses, half-open spans[s,s+n). Multiple secondary tags allowed. Border=s-1 or s+n.",
+  "source_allowlist": [
+    "results/m60_eye_run_20261102/EYE_RESULTS.json",
+    "results/m61_gate_eye_20261102/PROFILE_RESULTS.json",
+    "results/marathon62_20261102/EYE_RESULTS.json",
+    "results/marathon63_20261103/EYE_RESULTS.json",
+    "results/m63_rest_955_20261103/EYE_REST_RESULTS.json",
+    "results/m63_rest_955_20261103/EYE_GX_RESULTS.json",
+    "results/cyclewalk_geometry_956_20261103/EYE_RESULTS.json",
+    "results/marathon64_20261103/EYE_RESULTS.json",
+    "results/marathon65_20261103/EYE_RESULTS.json"
+  ],
+  "utc": "2026-11-03T08:16:17.673651+00:00",
+  "verdict": "ANATOMY_SHARED if one primary class accounts for >50% of all Eye machine/body deaths and is the majority class within >=4 of6 campaign strata M60,M61,M62,M63,M64,M65. Otherwise ANATOMY_DIFFUSE. A position is shared if >=50% of machines die there in a body. Report family and campaign dependence; not independent observations.",
+  "west_holdout": "West bodies1,3,5,7 after their OPEN values are excluded from design derivation and target selection; Stage2 descriptive anatomy may examine them as explicitly authorized. This is a prospective design holdout, not historical secrecy."
+}

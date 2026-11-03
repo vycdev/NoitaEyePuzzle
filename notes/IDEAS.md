@@ -1,3 +1,27 @@
+<!-- step966 m65-completion-depth -->
+## Daily summary — November 3, 2026 (UTC), step966
+
+We completed five earlier cipher tests using legal decoding alone on fresh artificial messages from new books.
+All five passed their recovery tests, but their permitted searches of the Eye messages found no readable text.
+Most searches stopped when a symbol appeared for the first time, and matching shuffled messages stopped on the same kind of event almost as often.
+A new test based on that pattern rejected only four of sixty-three earlier machines, so it did not justify building another batch.
+The next task is to test whether restricted label naming or starting states explain the early stops before trying more machines.
+
+## Step966 — Marathon65 completion and early-death target
+
+|Date / tier / ID|Hypothesis and frozen test|Outcome|Scope|
+|---|---|---|---|
+|2026-11-03 / Tier1 / 966-MV2|Explicit post-pilot legality-only rule;181521paid keys, numeric-smallest legal selection, new2plant/2null pilot then4plant/4null owner gate; exact physical re-encryption and reverse census.|NOTHING / LEGAL_PILOT_RECOVERS2/2; GATE_PASSES4/4 at1027/1027; EYE_EMPTY; depths [10, 10, 10, 9, 9, 9, 9, 9, 9];20-null maxima [10, 10, 10, 10, 9, 12, 9, 9, 9].|No body above every20null; original963 pilot result preserved. Fixed English/naming/framing only. [Report](M65_COMPLETION_DEPTH_TARGET_20261103.md).|
+|2026-11-03 / Tier1 / 966-MVA|Explicit post-pilot legality-only rule;181521paid keys, numeric-smallest legal selection, new2plant/2null pilot then4plant/4null owner gate; exact physical re-encryption and reverse census.|NOTHING / LEGAL_PILOT_RECOVERS2/2; GATE_PASSES4/4 at1027/1027; EYE_EMPTY; depths [6, 6, 6, 5, 6, 10, 6, 6, 6];20-null maxima [6, 6, 6, 5, 6, 10, 6, 6, 6].|No body above every20null; original963 pilot result preserved. Fixed English/naming/framing only. [Report](M65_COMPLETION_DEPTH_TARGET_20261103.md).|
+|2026-11-03 / Tier1 / 966-G28|Explicit post-pilot legality-only rule;181521paid keys, numeric-smallest legal selection, new2plant/2null pilot then4plant/4null owner gate; exact physical re-encryption and reverse census.|NOTHING / LEGAL_PILOT_RECOVERS2/2; GATE_PASSES4/4 at1027/1027; EYE_EMPTY; depths [7, 7, 7, 7, 8, 10, 8, 8, 8];20-null maxima [7, 7, 7, 9, 8, 11, 8, 8, 8].|No body above every20null; original963 pilot result preserved. Fixed English/naming/framing only. [Report](M65_COMPLETION_DEPTH_TARGET_20261103.md).|
+|2026-11-03 / Tier1 / 966-SG12|Explicit post-pilot legality-only rule;181521paid keys, numeric-smallest legal selection, new2plant/2null pilot then4plant/4null owner gate; exact physical re-encryption and reverse census.|NOTHING / LEGAL_PILOT_RECOVERS2/2; GATE_PASSES4/4 at1027/1027; EYE_EMPTY; depths [11, 11, 11, 7, 6, 7, 6, 6, 6];20-null maxima [11, 11, 11, 13, 6, 12, 6, 6, 6].|No body above every20null; original963 pilot result preserved. Fixed English/naming/framing only. [Report](M65_COMPLETION_DEPTH_TARGET_20261103.md).|
+|2026-11-03 / Tier1 / 966-MVX|Explicit post-pilot legality-only rule;181521paid keys, numeric-smallest legal selection, new2plant/2null pilot then4plant/4null owner gate; exact physical re-encryption and reverse census.|NOTHING / LEGAL_PILOT_RECOVERS2/2; GATE_PASSES4/4 at1027/1027; EYE_EMPTY; depths [11, 11, 11, 11, 8, 11, 8, 8, 8];20-null maxima [11, 11, 11, 13, 8, 14, 8, 8, 8].|No body above every20null; original963 pilot result preserved. Fixed English/naming/framing only. [Report](M65_COMPLETION_DEPTH_TARGET_20261103.md).|
+|2026-11-03 / Tier1 / 966-anatomy|Freeze local first-occurrence/return-gap/opening/isomorph event classes; reuse exact depths;4M62 instrumented diagnostic parents and16original nulls, no acceptance change.|UNCLEAR / ANATOMY_SHARED; first occurrence524/612Eye versus2078/2448null deaths; all6campaign strata majorities;0bodies have a majority at one exact position; W3 above4nulls19/68.|Generic class, no Eye-specific flag or cipher SIGNAL.63prior receipt-listed machines versus supplied61, plus5new.4/12replay cap used, all remain empty. Counts dependent; [Report](M65_COMPLETION_DEPTH_TARGET_20261103.md).|
+|2026-11-03 / Tier1 / 966-screen|East-only first14output novelty >=61/70 in>=6/8own-model natural-prose plants; powered against all63runnable prior machines; reversible novelty-positive control.|UNCLEAR / SCREEN_UNINFORMATIVE; failure predicted4/63=6.35% versus required51/63; positive8/8;504synthetic power packets.|Owner stop skips Stage4:0new proposals/gates/Eye runs. West tails excluded from target; no posthoc replacement cutoff. [Report](M65_COMPLETION_DEPTH_TARGET_20261103.md).|
+|2026-11-03 / Tier1 / 966-audit|Independently recount saved gate/Eye grades, seals, inputs, pins, census counts and screen decisions; lane1pending fold and map maintenance.|PASS;165production+165reverse censuses,29950965keys in each direction;5owner gates exact20/20plants;5Eye parents+100nulls empty.|No new Eye census during closeout; no broader-family exclusion, no private fixture, no AGENTSgrowth. [Audit](../results/m65_completion_966_20261103/FINAL_AUDIT.json).|
+
+<!-- /step966 m65-completion-depth -->
+
 <!-- step963 h3-marathon65 -->
 ## Daily summary — November 3, 2026 (UTC), step963
 
