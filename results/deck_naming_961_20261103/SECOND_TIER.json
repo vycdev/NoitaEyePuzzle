@@ -1,0 +1,155 @@
+{
+  "books": [
+    1560,
+    1570,
+    1580,
+    1600
+  ],
+  "cells": [
+    {
+      "backend": "frame",
+      "cell": "H2_CE",
+      "rule": "H2",
+      "seedbase": 961500000,
+      "variant": "CE"
+    },
+    {
+      "backend": "name",
+      "cell": "T1_CT",
+      "family": "CT",
+      "rule": "T1",
+      "seedbase": 961504000
+    },
+    {
+      "backend": "frame",
+      "cell": "T1_CE",
+      "rule": "T1",
+      "seedbase": 961508000,
+      "variant": "CE"
+    },
+    {
+      "backend": "frame",
+      "cell": "H3_CE",
+      "rule": "H3",
+      "seedbase": 961512000,
+      "variant": "CE"
+    },
+    {
+      "backend": "frame",
+      "cell": "B3_CE",
+      "rule": "B3",
+      "seedbase": 961516000,
+      "variant": "CE"
+    },
+    {
+      "backend": "frame",
+      "cell": "L1_CE",
+      "rule": "L1",
+      "seedbase": 961520000,
+      "variant": "CE"
+    },
+    {
+      "backend": "frame",
+      "cell": "B2_CE",
+      "rule": "B2",
+      "seedbase": 961524000,
+      "variant": "CE"
+    },
+    {
+      "backend": "frame",
+      "cell": "T1_CP",
+      "rule": "T1",
+      "seedbase": 961528000,
+      "variant": "CP"
+    },
+    {
+      "backend": "frame",
+      "cell": "B3_CP",
+      "rule": "B3",
+      "seedbase": 961532000,
+      "variant": "CP"
+    },
+    {
+      "backend": "frame",
+      "cell": "L1_CP",
+      "rule": "L1",
+      "seedbase": 961536000,
+      "variant": "CP"
+    },
+    {
+      "backend": "frame",
+      "cell": "B2_CP",
+      "rule": "B2",
+      "seedbase": 961540000,
+      "variant": "CP"
+    },
+    {
+      "backend": "frame",
+      "cell": "T1_O9",
+      "rule": "T1",
+      "seedbase": 961544000,
+      "variant": "O9"
+    },
+    {
+      "backend": "frame",
+      "cell": "H3_O9",
+      "rule": "H3",
+      "seedbase": 961548000,
+      "variant": "O9"
+    },
+    {
+      "backend": "frame",
+      "cell": "B3_O9",
+      "rule": "B3",
+      "seedbase": 961552000,
+      "variant": "O9"
+    },
+    {
+      "backend": "frame",
+      "cell": "L1_O9",
+      "rule": "L1",
+      "seedbase": 961556000,
+      "variant": "O9"
+    },
+    {
+      "backend": "frame",
+      "cell": "B2_O9",
+      "rule": "B2",
+      "seedbase": 961560000,
+      "variant": "O9"
+    },
+    {
+      "backend": "frame",
+      "cell": "H3_O1",
+      "rule": "H3",
+      "seedbase": 961564000,
+      "variant": "O1"
+    },
+    {
+      "backend": "frame",
+      "cell": "L1_PR",
+      "rule": "L1",
+      "seedbase": 961568000,
+      "variant": "PR"
+    }
+  ],
+  "count_correction": "Task says16 framing cells but explicitly lists17:6CE+4CP+5O9+1O1+1L1_PR. All17 are included, plus951T1_CT. L1_PR was an incomplete gate, distinct from16 budget-truncated pilot cells.",
+  "created_utc": "2026-11-03T06:35:30.925768+00:00",
+  "declared_count": 18,
+  "forecasts": "One fresh natural plant/one certified synthetic-parent null, w[0]supplied only,30s each. 1.5*elapsed*unknown_rank_count/covered_supplied_count+2sec. Forecast>900s deferred. Fresh four-book8-case gate, original950/951success and946v3 forB2, same cap per gate/Eye/null search. Rolling13case reservations,120seconds closeout reserve.",
+  "frozen_before_testing": true,
+  "parent_files": {
+    "results/framing_variants_20261103/MENU_FREEZE.json": "d4507c50e6009dd756a6ad5b218b7868c92f6cfef2f74988bef48c8c706959d0",
+    "results/naming_nonaffine_20261103/MENU_FREEZE.json": "c9d583beff23c72ec3077b52b5d381611609dcf11256c5fbdb4dedf2fb1579e3",
+    "scripts/frame950_engine.cpp": "69664f4efb5fd30f1ffd9939d847408238e93b697dfc0825e6ac04104bd543c6",
+    "scripts/frame950_independent.cpp": "34da5a9979296dee33609a3a01c5a009f0311b4d37c9f699c04626efb42fb20c",
+    "scripts/frame950_model.py": "1c2f27089240ceb54d35e084c42a4013d8ab488a2ecc69b3527b41d1635231da",
+    "scripts/frame950_native.py": "596ac14578ed8b523d741c4544d02421978c1494af78b4715bc01148f5c120ef",
+    "scripts/naming951_engine.cpp": "fa4626cfae861c0b4510b99daf4785073bd1494f00b116692393a0c25888e47e",
+    "scripts/naming951_independent.cpp": "025b1f2c83dedb8a61efe2c63bbb4576eb5dee23621ecaeb577c877db7bcc785",
+    "scripts/naming951_model.py": "d57d947307c3b7838c9260c30ed74c59fa8f9cadafda1e4e0236ee570f1eb5f3",
+    "scripts/naming951_native.py": "478ff94f2e90a6190f83e581e35e18131f333abf74a9268d84eaff2fec7c5a0f"
+  },
+  "ranking": "H2_CE first;T1_CT next;remaining CE,CP,O9,O1,L1_PR in stated rule order",
+  "source_sha256": "008c2e549fa21348955e012020ea3848f2c8ca0798208548eabeabbe104fd033"
+}
