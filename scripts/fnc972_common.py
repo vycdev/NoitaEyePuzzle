@@ -44,3 +44,7 @@ def fold():
   with ledger.open('a')as f:f.write('\n\n'+txt.rstrip()+'\n')
   rows.append(dict(path=str(p.relative_to(ROOT)),sha256=sha(p),bytes=p.stat().st_size));p.unlink()
  return rows
+def split(x):return[list(x[o:o+n])for o,n in zip(OFF,L)]
+def flatten(x):return sum(x,[])
+def pattern(x):
+ d={};return[d.setdefault(a,len(d))for a in x]

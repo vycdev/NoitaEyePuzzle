@@ -1,0 +1,159 @@
+{
+  "aliases": "Free naming absorbs route; H2 word mod12, H3 first3 mod3 last3 mod4, B3 mod13, L1 mod16 have identical full physical actions. All residues have legal representatives. T1/B2 retain full A^6. Unobserved naming sites are a symbolic permutation class with one complete representative.",
+  "before_generation": true,
+  "books": [
+    {
+      "alphabet": "A27",
+      "book": 4980,
+      "path": "results/free_naming_crib_972_20261103/generated/books/A27_4980.txt",
+      "raw_sha256": "fb240c935826f33a1c2286b591e132b146e549e6c89720a1af0414e52b84625d",
+      "sha256": "3f400b80573fd186ebb1b403c10bd53381671ed8204220e80c6539a8b1ab4cba",
+      "title": "Old Granny Fox",
+      "url": "https://www.gutenberg.org/cache/epub/4980/pg4980.txt"
+    },
+    {
+      "alphabet": "A27",
+      "book": 2917,
+      "path": "results/free_naming_crib_972_20261103/generated/books/A27_2917.txt",
+      "raw_sha256": "fd9eb40398a034202085bd961061c88f37f8590c2357b1b83713356b5c7cc539",
+      "sha256": "660d38a748a4bd3414372e6a817ae2d5d3aaaf93a0f7ca759cfa6ac249f8141a",
+      "title": "The Skin Game (A Tragi-Comedy)",
+      "url": "https://www.gutenberg.org/cache/epub/2917/pg2917.txt"
+    },
+    {
+      "alphabet": "A30",
+      "book": 79313,
+      "path": "results/free_naming_crib_972_20261103/generated/books/A30_79313.txt",
+      "raw_sha256": "000e3ae55398becc9be5a749f7fd2bd26dda7ebe265dbb9418e7c32385debd4c",
+      "sha256": "f4cdd771034d9e42942c844691600759488fec2baa31933514dfed79a2125284",
+      "title": "Ruotsin salo-suomalaisia",
+      "url": "https://www.gutenberg.org/cache/epub/79313/pg79313.txt"
+    },
+    {
+      "alphabet": "A30",
+      "book": 78699,
+      "path": "results/free_naming_crib_972_20261103/generated/books/A30_78699.txt",
+      "raw_sha256": "b89b3431e12af5d1cba4d3808a14f470918fa2853b4992d8f68eb998713ea6b4",
+      "sha256": "8be9ea0539d00cff89c1a4b52d2f604a46d29bf83a91116811acf71c7d45d904",
+      "title": "Ruhtinasöitä",
+      "url": "https://www.gutenberg.org/cache/epub/78699/pg78699.txt"
+    }
+  ],
+  "caps": {
+    "nodes": 200000000,
+    "plant_seconds": 30,
+    "structural_seconds": 10,
+    "witness_limit": 16,
+    "wrong_crib_seconds": 5
+  },
+  "cells": [
+    {
+      "A": 27,
+      "rule": "T1"
+    },
+    {
+      "A": 30,
+      "rule": "T1"
+    },
+    {
+      "A": 27,
+      "rule": "H2"
+    },
+    {
+      "A": 30,
+      "rule": "H2"
+    },
+    {
+      "A": 27,
+      "rule": "H3"
+    },
+    {
+      "A": 30,
+      "rule": "H3"
+    },
+    {
+      "A": 27,
+      "rule": "B3"
+    },
+    {
+      "A": 30,
+      "rule": "B3"
+    },
+    {
+      "A": 27,
+      "rule": "L1"
+    },
+    {
+      "A": 30,
+      "rule": "L1"
+    },
+    {
+      "A": 27,
+      "rule": "B2"
+    },
+    {
+      "A": 30,
+      "rule": "B2"
+    }
+  ],
+  "menu_sha256": "79de1e4985cd20f8658acb5a835e42b4a17ea812507145825088c2535f1331ff",
+  "nulls": "20 deterministic sampled contradictory944 menu entries/plant at1x; 2 unchanged904 structural nulls/plant with the true1x crib. Structural controls protect every detected parent isomorph and all18 planted34-copy relations and borders.",
+  "one_x_definition": "Exactly the shared opening lengths 24/24/24/5/9/5/20/20/20, 151 known characters; fork next characters not supplied. Multipliers use floor and clip by body length.",
+  "plants_per_cell": 2,
+  "prefix_lengths_1x": [
+    24,
+    24,
+    24,
+    5,
+    9,
+    5,
+    20,
+    20,
+    20
+  ],
+  "rungs": [
+    [
+      "1x",
+      1
+    ],
+    [
+      "2x",
+      2
+    ],
+    [
+      "4x",
+      4
+    ],
+    [
+      "0.5x",
+      0.5
+    ]
+  ],
+  "seed_formula": "972100000+10000*rule_index+100*A+plant_index; key +1000; decoy selection +2000; structural +3000+i",
+  "selection": "First numeric canonical word and ascending plaintext index; no scorer. All returned witnesses independently re-encrypted. Tight requires exhaustive census, every admitted text within2% of plant, selected>=98%, exact re-encryption, and every wrong crib/null exhaustive empty. Any witnessed farther alternative proves CRIB_LOOSE; caps UNKNOWN. A cell tight only at2x/4x is CRIB_TOO_SHORT. Forecast>25machine minutes is SEARCH_TOO_SLOW unless proven loose; full-menu forecast uses measured20-decoy mean with true-call upper timing reserve.",
+  "solver_files": {
+    "scripts/fnc972_assets.py": "cb5916528b78985be531e3c51b2cdac8a3a2ae2c1b39d5be920d82275d1d85f0",
+    "scripts/fnc972_common.py": "4e54062e004bb1b0207cc9ab9ffea9f88f3eeb50661329b9de0e2ffa0df2a967",
+    "scripts/fnc972_controls.py": "c91019e3ceed89ec2377402942a131071113c1e5307a07f774d3ffb1b7e0e103",
+    "scripts/fnc972_engine.cpp": "0680fcbadb600d5b77a7afeb4f4baa9f2d1648eb7fbbce47748edf7ea27c8ad3",
+    "scripts/fnc972_native.py": "a237f3e3f98c7b6252fbfa2a287677d9b797f68777982c99bcf48ce4d0dedd58",
+    "scripts/fnc972_nulldetect.cpp": "3a7c2c62dc7c626ec26f8af905704779dce389f84d1723d6218f81800a4d2084",
+    "scripts/fnc972_nullkernel.cpp": "2c69eeeee1e5d69b652283e9b0e5a619e20a0748d5cc93e3c667ae87b9803fe0",
+    "scripts/fnc972_nulls.py": "45590f6680242d506f84331cca54bddfa75e5ff72604920a28a0ce9c31cda6ac",
+    "scripts/fnc972_pilot.py": "eb04b9bdf2a696a328abe26606e2f15e6a77d2a8c75d20c14579384d91fa64c2",
+    "scripts/fnc972_reference.py": "5f97277e8379317e0e42b469ae443e70f0550e61cd2a5caa089ddffd12ddf1bd",
+    "scripts/fnc972_rules.cpp": "bdeb728b99e7b33689a5c3f08a8554a1077bba0c4d2c6af3b56e0c6f904ab01c",
+    "scripts/fnc972_setup.py": "5f71337a67178d400a923b4db432a23827b8ad9c472c090575ee168fd2c8f08c",
+    "scripts/fnc972_source.py": "1f63f11b689557db119a54e627ddb62146c19412d885a9bb8db2571df9d22fb5"
+  },
+  "source": {
+    "A27": [
+      4980,
+      2917
+    ],
+    "A30": [
+      79313,
+      78699
+    ]
+  }
+}
