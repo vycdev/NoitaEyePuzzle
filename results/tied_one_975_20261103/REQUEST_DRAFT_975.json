@@ -1,0 +1,40 @@
+{
+  "cap_seconds": 60,
+  "conservative_generation_recount_closeout_reserve_seconds": 300,
+  "controller": {
+    "bytes": 7993,
+    "path": "scripts/tone975_ladder.py",
+    "sha256": "75348d346a6259ae10038a6d2b8a65dfec673aec4b3284a7b632f4a8ce159ca6"
+  },
+  "hard_priced_ladder_machine_seconds": 4800,
+  "kernel_nulls_per_plant": 1,
+  "maximum_ladder_calls": 80,
+  "plants_not_generated": true,
+  "plants_per_rung": 4,
+  "requested_awake_seconds": 7200,
+  "requested_machine_seconds": 5100,
+  "requires_new_direction": true,
+  "rungs": [
+    4,
+    2,
+    1,
+    0.5,
+    0
+  ],
+  "slot_policy": "One numerical worker while joint_long_964 remains active; no job submitted or long-job path modified.",
+  "solver": {
+    "bytes": 114440,
+    "path": "results/tied_one_975_20261103/generated/solver",
+    "sha256": "48e0535dba3acdeb90e731cc70337c1532692c4733ec06b13d94c1bade8018ea"
+  },
+  "source_books": [
+    120,
+    219,
+    203,
+    521
+  ],
+  "status": "DRAFT_NOT_SUBMITTED",
+  "task": "Execute the frozen60-second fresh-book TIED_ONE ladder, then gate/Eye only if the frozen prerequisites pass",
+  "workers": 1,
+  "wrong_cribs_per_plant": 2
+}

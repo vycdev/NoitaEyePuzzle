@@ -1,0 +1,64 @@
+{
+  "label": "ENGINEERING_V1_ABORTED",
+  "reason": "Single-origin-to-global-cap scheduler could starve other origins. Before any pilot answer grading, replace it by fair iterative origin restarts (.5,2,8,32,... seconds) and deprioritize unconstrained reader-index guesses.",
+  "rows": [
+    {
+      "path": "results/tied_one_975_20261103/generated/outputs/P_300_O_TIED_ONE_1x_0.json",
+      "sha256": "d878fae6e09a19666ef3cbb8ce0385d200a4f9cc1e3065d0bf9733139fc0c9ac",
+      "status": "UNKNOWN_CAP",
+      "seconds": 28.0128,
+      "nodes": 547,
+      "key_returned": false
+    },
+    {
+      "path": "results/tied_one_975_20261103/generated/outputs/P_60_O_TIED_ONE_1x_0.json",
+      "sha256": "0244c60a020709ff5ca4dd116ef432e230323e821e91cf0cc577a366f03b71a0",
+      "status": "UNKNOWN_CAP",
+      "seconds": 60.0008,
+      "nodes": 953,
+      "key_returned": false
+    },
+    {
+      "path": "results/tied_one_975_20261103/generated/outputs/P_60_O_TIED_ONE_1x_1.json",
+      "sha256": "fd178c165f96b79dd88d804c9ed1e347cfecc07eecd8abc1eec7ba4db262c462",
+      "status": "UNKNOWN_CAP",
+      "seconds": 60.0011,
+      "nodes": 1807,
+      "key_returned": false
+    },
+    {
+      "path": "results/tied_one_975_20261103/generated/outputs/P_60_O_TIED_ONE_2x_0.json",
+      "sha256": "393a5b9e9f8021e664e7bf15d1d8ae9ce5d8e92e6f2795801e2e8eb5152a3fc2",
+      "status": "SOLVED",
+      "seconds": 2.11781,
+      "nodes": 857,
+      "key_returned": true
+    },
+    {
+      "path": "results/tied_one_975_20261103/generated/outputs/P_60_O_TIED_ONE_2x_1.json",
+      "sha256": "fd46ca56f83308a0593e014c6cf7143df2cbce9cc57fc7aa312367c180d5844c",
+      "status": "UNKNOWN_CAP",
+      "seconds": 26.0121,
+      "nodes": 17588,
+      "key_returned": false
+    }
+  ],
+  "controller_stop": {
+    "own_parent_pid": 22069,
+    "input": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/tied_one_975_20261103/generated/inputs/P_300_O_TIED_ONE_1x_1.txt",
+    "reason": "aborted engineering origin scheduler; no answer grading"
+  },
+  "grading": "No pilot answers graded; no cap or gate credit. Outputs and seals retained. The old runner pinned the binary path after each call; replacement during abort can make that field identify the stop wrapper. Actual numerical source/binary are retained in engineering_v1 and original CAP_PROTOCOL.",
+  "charged": "All completed calls are in MACHINE; add60s conservative reserve for abort, compiler and unsealed wrapper call.",
+  "pins": {
+    "CAP_PROTOCOL.json": "e5def17d2f858917c30d22a999b840bc8285489f8664d9a65efbf8c49e435ee8",
+    "CAP_CHECKPOINT.json": "909fe6492e53d3ac4f0b8cce1547352f5097ddc8fa21705070811375ba88f951",
+    "SOLVER_FREEZE.json": "9b26350dc72f1ef3a44953092d8cc3de850f4e42086a64ce7ed80c8fce1d59d0",
+    "solver_running_backup": "8ee3b12d09cb0346da67f8676bd69a4eac6f0532688ba6e9a8cd7d71dc51d890",
+    "solver": "8ee3b12d09cb0346da67f8676bd69a4eac6f0532688ba6e9a8cd7d71dc51d890",
+    "CONTROLLER_STOP.json": "16f433caa3904291b4e4eed9d3a6176335f1268f71f2a096b6489e2ea5c698b0",
+    "tone975_build.py": "6c97bd5d1432412d94798437ffe15d79ea4b6b39d3b29d642bc9cad640eefe3a",
+    "tone975_solver.cpp": "b6011c0cba64fea0062ab717df237beed9fc7e6f46b7a8879289b4bfb827a845",
+    "tone975_pilot.py": "54705f3e1a6ad197c630fab25e746310914d159eadab1e14b0589e40116a40e4"
+  }
+}
