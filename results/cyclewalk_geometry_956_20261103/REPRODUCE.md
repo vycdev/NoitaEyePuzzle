@@ -1,0 +1,11 @@
+# Reproduce step956
+
+Use Python3.12 with NumPy and clang++ on macOS. Set TMPDIR to results/cyclewalk_geometry_956_20261103/generated/tmp and PYTHONDONTWRITEBYTECODE=1. All scripts establish one-thread numerical-library and local-cache settings. Historical input/model pins are in PINS.json; public books and exact source hashes in SOURCES.json. Never execute a historical Eye runner.
+
+In a fresh isolated repository copy, with the historical953/955 generated controls and authenticated933 packet available, run the explicit venv Python executable on scripts/cwg956_setup.py, cwg956_freeze.py, cwg956_sources.py; then cwg956_campaign.py build, power, hard, pilot; cwg956_pairs.py; cwg956_pair_complete.py (GB supplemental witnesses and all-mechanical-model admission); cwg956_campaign.py gates. SOURCE_PREFLIGHT_CORRECTION.json replaces rejectedPG65 with64 before source generation. Frozen JSON contains every seed and exact domain. All owner-gate outputs must be sealed before grade; fresh-cohort pilot correction is unchanged953.
+
+Only after gates, run cwg956_eye.py freeze_eye; commit and push EYE_RUN956.md, EYE_FREEZE.json, FAMILY_DEPTH.json and all frozen code. Then run cwg956_eye.py eyes and placements once, guarded against reruns and stopped by any legal Eye candidate. Finally cwg956_finish.py audits, compacts and writes the side-lane handoff. No authorized Eye replay is implied by these instructions; use existing sealed outputs for auditing.
+
+The production native census factors the q-independent tail for each chart and multiplier, then enumerates all83 q values. The independent NumPy census instead filters live (multiplier,q) pairs one token at a time. Forward charts and inverse charts are independently constructed. Full literal physical re-encryption checks every returned key. A27 v3 uses the unchanged953 trained assets and thresholds, not the fresh control books.
+
+For a later synthetic replay in an isolated copy, reset only the operational START clock to the replay start; retain the frozen models, framing, seeds, source bytes, null law, solver, caps and grading rules. Existing production outputs are no-rerun guarded. Audit actual Eye runs from their sealed outputs; do not rerun them. The delivered generated manifest is refreshed after the last worker exits so its log hashes are final.
