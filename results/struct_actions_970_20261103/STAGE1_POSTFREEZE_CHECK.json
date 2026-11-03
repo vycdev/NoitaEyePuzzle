@@ -1,0 +1,13 @@
+{
+  "archived_exact_stage_controller": {
+    "bytes": 2101,
+    "path": "results/struct_actions_970_20261103/generated/frozen_sources/sact970_stage1.py",
+    "sha256": "94f3f8ed1ff0033a9c3557acffe768227c4f4868941b38ea6ae89e07d4845535"
+  },
+  "binary_unchanged": true,
+  "explanation": "Only the stage controller changed after its frozen snapshot: accounting now counts newly executed calls and checks the original first-attempt stage deadline. Recovery source, family definitions, grading, input bytes and caps are unchanged. Archived controller bytes match the freeze SHA256.",
+  "note": "Any listed stage-control or independent-recount change does not alter frozen recovery code, model, inputs, caps or pilot grading.",
+  "source_differences": [
+    "scripts/sact970_stage1.py"
+  ]
+}

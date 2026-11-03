@@ -1,0 +1,63 @@
+{
+  "A": 27,
+  "K": 3,
+  "N": 83,
+  "alphabet": "abcdefghijklmnopqrstuvwxyz ",
+  "cap_note": "180-second plant calls and 30-second null calls fit all five families inside the 40-minute stage and the five-minute per-call ceiling.",
+  "conventions": "Reset deck per body; read rolling index a+sum(previous up to three letters+1) mod27; rotate deck left1; after t>=3 apply action of letter t-3.",
+  "families": [
+    {
+      "description": "One common six-swap action: adjacent rank pairs starting at offsets uX,uY.",
+      "fixed_length_action_bits": 8,
+      "id": 0,
+      "name": "TIED_ONE",
+      "novel_in_task_examples": false,
+      "parameter_count": 182,
+      "parameter_entropy_bits": 7.507794640198696
+    },
+    {
+      "description": "Three actions indexed by letter modulo 3; independent offsets for each class and side.",
+      "fixed_length_action_bits": 24,
+      "id": 1,
+      "name": "TIED_THREE",
+      "novel_in_task_examples": false,
+      "parameter_count": 6028568,
+      "parameter_entropy_bits": 22.52338392059609
+    },
+    {
+      "description": "Adjacent rank pairs starting at u+a modulo side size.",
+      "fixed_length_action_bits": 8,
+      "id": 2,
+      "name": "CYCLE_STENCIL",
+      "novel_in_task_examples": false,
+      "parameter_count": 182,
+      "parameter_entropy_bits": 7.507794640198696
+    },
+    {
+      "description": "Six fixed roster sites u..u+5. Parity of a AND a two-bit mask selects matching 01/23/45 or 02/14/35; this changes pair partners, not support by rotation.",
+      "fixed_length_action_bits": 12,
+      "id": 3,
+      "name": "BIT_SWITCH",
+      "novel_in_task_examples": true,
+      "parameter_count": 2912,
+      "parameter_entropy_bits": 11.507794640198696
+    },
+    {
+      "description": "Six fixed roster sites u..u+5. Use round (a+v*floor(a/3)) mod5 of the six-player round-robin pairing table; v in0..3 per side. Site0 stays fixed while the other five rotate in the schedule.",
+      "fixed_length_action_bits": 12,
+      "id": 4,
+      "name": "ROUND_ROBIN",
+      "novel_in_task_examples": true,
+      "parameter_count": 2912,
+      "parameter_entropy_bits": 11.507794640198696
+    }
+  ],
+  "nuisance": "All 83 labels, independent circular 27-reader bank and 27 cyclic origins remain free; X=first14 sorted readers; Y=first13 sorted nonreaders.",
+  "null_cap_seconds": 30,
+  "pilot_cap_seconds": 180,
+  "seed_recipe": "pilot=970101000+100*family+replicate; key=source_seed+970000000000; wrong=970151000+family; kernel=970171000+family",
+  "separation": "Inputs and answers in separate directories; solver sees only input, never the generating key. Procedural, not OS-isolated, sealing.",
+  "stage2_max_seconds": 2400,
+  "stencil": "TIED/CYCLE use adjacent pairs; BIT_SWITCH and ROUND_ROBIN rematch the six fixed roster ranks. All offsets modulo side size; exactly three disjoint swaps per side.",
+  "success": "2/2 whole-plaintext plants return legal family keys with exact physical replay; neither null returns a key. UNKNOWN is not a refutation."
+}
