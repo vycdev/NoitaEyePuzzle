@@ -1,3 +1,22 @@
+## Daily summary — November 3, 2026 (UTC), step 987
+
+We inspected both supplied versions of Noita and verified that creating the main game object writes zero to the number that can block Eye placement.
+The independent tools and test examples passed, but unidentified objects and copies still prevent a complete account of that number during ordinary play.
+We recovered game-script bindings and the class that clears the side flags, and updated the owner's Windows watch instructions.
+Other lanes completed one text-menu search and three random-table seed searches without readable Eye text, and their pending records are now included below.
+No Eye message was read or decoded in this static run, and the next agent task is to prepare a passive Windows logging script.
+
+## Step 987 — Controlled static Eye counter census and lifecycle retry
+
+|Date / tier / ID|Hypothesis and expected observation|Test|Outcome and numbers|Limits|
+|---|---|---|---|---|
+|2026-11-03 / Tier1 /987-october|Independent code discovery plus local/call-context origins finds the known Game writers and retains unresolved accesses.|Whole virtual text, entry/direct/relocation/export roots plus sweep;16 synthetic cases/build, real anchors and done-byte sets.|UNCLEAR / CONTROLS_PASS;947 accesses:2 GAME,483 NOT_GAME,462 UNKNOWN;1 proved scalar zero at0x5bc846;148 unknown scalar writers;1025 range candidates.|Complete Game writer set and ordinary positive values UNKNOWN; no Eye input or cipher experiment. [Report](EYE_SUPPRESSION_COUNTER_RETRY_20261103.md).|
+|2026-11-03 / Tier1 /987-current|Independent current bytes reproduce the field role and map the writer partner.|Fresh current discovery/provenance with+0xc0 and its own slot/getter; matched real anchors.|UNCLEAR / CONTROLS_PASS;3420 accesses:3 GAME,2424 NOT_GAME,993 UNKNOWN;1 proved scalar zero at0x635da6;517 unknown scalar writers;1067 range candidates.|Byte similarity supplies only candidate partners for unidentified objects; known constructor role maps the proved zero.|
+|2026-11-03 / Tier1 /987-ghidra|Separated saved-project phases provide an independent typed check within90minutes.|RTTI/function/reference phases, optional Parameter ID, targeted full/normalized output and Sleigh checks.|UNCLEAR / CORE_PHASES_COMPLETE;1028 requests:1025 full+3 normalized;2 resolved Game agreements;1 context disagreement;3 boundary differences;1489 byte matches,4 pseudo-only.|Parameter ID outer timeout990.113s;1486 joint UNKNOWNs do not confirm a type;Game RTTI/vtable/destructor UNKNOWN.|
+|2026-11-03 / Tier1 /987-bindings-lifecycle|Literal Lua macros and reset RTTI identify entry paths and counter semantics.|Cached-import call tracking;4 independent Lua macro controls;1174/1585 scalar/range path records;developer label search.|UNCLEAR / API_CONTROLS_PASS;255/375 proved Lua bindings;GameLogSystem reset virtual slot2 in both builds;dev ctor0x5e37d0/zero0x5e3946 and2 getter aliases.|No field name, ordinary nonzero writer or event-specific reset proved;owner Windows watch remains needed;no readable Eye text.|
+
+NEXT: Build a passive WinDbg logging script with singleton rebinding and verified field-write breakpoints for the owner's separate Windows watch.
+
 ## Daily summary — November 3, 2026 (UTC), step 985
 
 We tested whether guessing whole words can fill the missing opening text for six puzzle rules in English and Finnish.
@@ -22319,3 +22338,38 @@ Eleven frozen menu gates produced exact planted puzzle text in 37 of 44 cases, w
 | 1 | Free-naming980 form menu for T1/A27 at frozen S* | Fresh recovery gate passes and a real Eye entry yields a readable legal key | Four plants ×2,000 entries; eight nulls ×500; passing cells use one 6,200-call Eye run | NOTHING | GATE_PASSES (RETAINED); exact 4/4; exhaustive 4/4; truth caps 0; wrong/null keys 0/0; EYE_EMPTY; [report](MARATHON68_COMPLETION_20261103.md) |
 
 B2/A30 was not started under the frozen forecast rule; its request draft is unsubmitted. The report retains the raw grader, original-rule correction and delayed ordering of three Eye runs.
+
+
+<!-- step987 fold step984_IDEAS_ROWS.md sha256:67e1e76ab96f207f723074a3735c773a69761531fa0d1ab20390b7da6012654f -->
+Tier 1 rows for lane 1 integration; step 984 owns this pending file only.
+
+|Tier|Task|Verdict|Evidence|Scope|
+|---|---|---|---|---|
+|1|CL actions with free 83-card names: three crib shapes|SW: 211 letters|225/223/211 letters; each 4/4 exact; all 24 controls empty; 100 wrong-menu calls average 1.051812 s; 0 keys/caps|Development only; shortest of three tested shapes|
+|1|Frozen 980 menu owner gate|PASS|4/4 recoveries; 0 control keys; 0 caps; 500 entries/plant and 8 x 251 null calls|Fresh replacement books; all outputs sealed; 98% plus equivalence rule|
+|1|Single frozen CL/free-naming Eye menu|EYE_EMPTY|2000 real / 200 decoy entries; 0 real, 0 decoy, 0 null keys; 0 caps|Frozen menu only, no whole-family exclusion|
+
+The 211-letter SW crib recovered all four development messages, and the owner gate finished with 4 recoveries and 0 control keys. The frozen Eye menu produced no readable text.
+
+Report: notes/LEADING_FREE_NAMING_MENU_20261103.md; receipts: results/leading_free_naming_menu_984_20261103/.
+NEXT: Build exact lookahead from later ciphertext for CL naming branches and test recovery on fresh plants with 151 known opening letters.
+
+
+<!-- step987 fold step986_IDEAS_ROWS.md sha256:5e58182c59262698d3a141cb47a5bd8e9a52e14b11baaa640081924785322ea0 -->
+We checked twelve ways to build cipher tables from a standard seeded random-number generator, and three complete seed searches produced no readable Eye text. The next task is to test the cheapest deferred proposal with fresh planted messages before searching the eyes.
+
+|Date / Tier / ID|Hypothesis and test|Result and key numbers|Scope|
+|---|---|---|---|
+|2026-11-03 / Tier 1 / M69-01|minstd_rand0 seeded LEAD; NEW; A27 and identity naming; crib-free complete decoding.|UNCLEAR / PILOT_PASS: 2425.8 ns/seed; 1.447 h whole-domain forecast; unsubmitted draft.|Exact generator, stream, alphabet and framing only; no cipher SIGNAL. [Report](MARATHON69_20261103.md).|
+|2026-11-03 / Tier 1 / M69-02|minstd_rand seeded LEAD; NEW; A27 and identity naming; crib-free complete decoding.|UNCLEAR / PILOT_PASS: 2858.5 ns/seed; 1.705 h whole-domain forecast; unsubmitted draft.|Exact generator, stream, alphabet and framing only; no cipher SIGNAL. [Report](MARATHON69_20261103.md).|
+|2026-11-03 / Tier 1 / M69-03|mt19937 seeded LEAD; NEW; A27 and identity naming; crib-free complete decoding.|UNCLEAR / PILOT_PASS: 8652.2 ns/seed; 10.323 h whole-domain forecast; unsubmitted draft.|Exact generator, stream, alphabet and framing only; no cipher SIGNAL. [Report](MARATHON69_20261103.md).|
+|2026-11-03 / Tier 1 / M69-04|Python3.12.Random seeded LEAD; NEW; A27 and identity naming; crib-free complete decoding.|UNCLEAR / PILOT_DEFERRED_TIME_LIMIT: 30390.3 ns/seed; 36.257 h whole-domain forecast; unsubmitted draft.|Exact generator, stream, alphabet and framing only; no cipher SIGNAL. [Report](MARATHON69_20261103.md).|
+|2026-11-03 / Tier 1 / M69-05|java.util.Random seeded LEAD; NEW; A27 and identity naming; crib-free complete decoding.|UNCLEAR / PILOT_PASS: 1795.2 ns/seed; 2.142 h whole-domain forecast; unsubmitted draft.|Exact generator, stream, alphabet and framing only; no cipher SIGNAL. [Report](MARATHON69_20261103.md).|
+|2026-11-03 / Tier 1 / M69-06|MSVC rand seeded LEAD; NEW; A27 and identity naming; crib-free complete decoding.|NOTHING / EYE_EMPTY: 2,147,483,648 seeds in [0, 2147483648); gate 4/4 exact; 1690.1 ns/seed; eight gate and four Eye nulls empty.|Exact generator, stream, alphabet and framing only; no cipher SIGNAL. [Report](MARATHON69_20261103.md).|
+|2026-11-03 / Tier 1 / M69-07|minstd_rand0 seeded B2; EXTENSION; A27 and identity naming; crib-free complete decoding.|UNCLEAR / PILOT_PASS: 653.0 ns/seed; 0.390 h whole-domain forecast; unsubmitted draft.|Exact generator, stream, alphabet and framing only; no cipher SIGNAL. [Report](MARATHON69_20261103.md).|
+|2026-11-03 / Tier 1 / M69-08|minstd_rand seeded H3; EXTENSION; A27 and identity naming; crib-free complete decoding.|NOTHING / EYE_EMPTY: 2,147,483,646 seeds in [1, 2147483647); gate 4/4 exact; 659.3 ns/seed; eight gate and four Eye nulls empty.|Exact generator, stream, alphabet and framing only; no cipher SIGNAL. [Report](MARATHON69_20261103.md).|
+|2026-11-03 / Tier 1 / M69-09|mt19937 seeded T1; EXTENSION; A27 and identity naming; crib-free complete decoding.|UNCLEAR / PILOT_PASS: 4408.1 ns/seed; 5.259 h whole-domain forecast; unsubmitted draft.|Exact generator, stream, alphabet and framing only; no cipher SIGNAL. [Report](MARATHON69_20261103.md).|
+|2026-11-03 / Tier 1 / M69-10|Python3.12.Random seeded H2; EXTENSION; A27 and identity naming; crib-free complete decoding.|UNCLEAR / PILOT_DEFERRED_TIME_LIMIT: 20119.0 ns/seed; 24.003 h whole-domain forecast; unsubmitted draft.|Exact generator, stream, alphabet and framing only; no cipher SIGNAL. [Report](MARATHON69_20261103.md).|
+|2026-11-03 / Tier 1 / M69-11|java.util.Random seeded B3; EXTENSION; A27 and identity naming; crib-free complete decoding.|UNCLEAR / PILOT_PASS: 586.3 ns/seed; 0.700 h whole-domain forecast; unsubmitted draft.|Exact generator, stream, alphabet and framing only; no cipher SIGNAL. [Report](MARATHON69_20261103.md).|
+|2026-11-03 / Tier 1 / M69-12|MSVC rand seeded L1; EXTENSION; A27 and identity naming; crib-free complete decoding.|NOTHING / EYE_EMPTY: 2,147,483,648 seeds in [0, 2147483648); gate 4/4 exact; 433.4 ns/seed; eight gate and four Eye nulls empty.|Exact generator, stream, alphabet and framing only; no cipher SIGNAL. [Report](MARATHON69_20261103.md).|
+

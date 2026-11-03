@@ -1,0 +1,156 @@
+{
+  "october": {
+    "known_reset_function": "0x97ac70",
+    "known_slot": "0xd138e4",
+    "contiguous_code_pointer_array_start": "0xd138dc",
+    "end": "0xd13934",
+    "pointer_count": 22,
+    "before": "0xd4e010",
+    "after": "0xd5ee90",
+    "neighborhood": [
+      {
+        "slot": "0xd138dc",
+        "target": "0x97ab10"
+      },
+      {
+        "slot": "0xd138e0",
+        "target": "0xa9c260"
+      },
+      {
+        "slot": "0xd138e4",
+        "target": "0x97ac70"
+      },
+      {
+        "slot": "0xd138e8",
+        "target": "0xa9c4d0"
+      },
+      {
+        "slot": "0xd138ec",
+        "target": "0x455a80"
+      },
+      {
+        "slot": "0xd138f0",
+        "target": "0x455a90"
+      },
+      {
+        "slot": "0xd138f4",
+        "target": "0x455ab0"
+      },
+      {
+        "slot": "0xd138f8",
+        "target": "0xa9c3b0"
+      },
+      {
+        "slot": "0xd138fc",
+        "target": "0xa9c370"
+      }
+    ],
+    "boundary_and_slot_code_references": [
+      {
+        "address": "0x97aae5",
+        "function": "0x97aa50",
+        "asm": "mov dword ptr [eax], 0xd138dc",
+        "target": "0xd138dc"
+      },
+      {
+        "address": "0xaa4555",
+        "function": "0xaa4490",
+        "asm": "mov dword ptr [eax], 0xd13938",
+        "target": "0xd13938"
+      },
+      {
+        "address": "0xbaa542",
+        "function": "0xbaa520",
+        "asm": "mov dword ptr [eax], 0xd13938",
+        "target": "0xd13938"
+      },
+      {
+        "address": "0xbaa582",
+        "function": "0xbaa560",
+        "asm": "mov dword ptr [eax], 0xd13938",
+        "target": "0xd13938"
+      }
+    ],
+    "classification": "PROVED_GameLogSystem_VTABLE_RESET_SLOT_2",
+    "limits": "Contiguous code pointers alone do not distinguish a vtable, startup initializer list, reset list, or other callback registry.",
+    "RTTI": {
+      "complete_object_locator": "0xd4e010",
+      "type_descriptor": "0xe2adfc",
+      "decorated_name": ".?AVGameLogSystem@@",
+      "vtable": "0xd138dc",
+      "reset_virtual_slot_index": 2,
+      "reset_virtual_slot_byte_offset": 8
+    }
+  },
+  "current": {
+    "known_reset_function": "0xb0a570",
+    "known_slot": "0x104595c",
+    "contiguous_code_pointer_array_start": "0x1045954",
+    "end": "0x10459ac",
+    "pointer_count": 22,
+    "before": "0x1077f18",
+    "after": "0x106b884",
+    "neighborhood": [
+      {
+        "slot": "0x1045954",
+        "target": "0xb0a410"
+      },
+      {
+        "slot": "0x1045958",
+        "target": "0xc7ce30"
+      },
+      {
+        "slot": "0x104595c",
+        "target": "0xb0a570"
+      },
+      {
+        "slot": "0x1045960",
+        "target": "0xc7d0a0"
+      },
+      {
+        "slot": "0x1045964",
+        "target": "0x45c820"
+      },
+      {
+        "slot": "0x1045968",
+        "target": "0x45c830"
+      },
+      {
+        "slot": "0x104596c",
+        "target": "0x45c850"
+      },
+      {
+        "slot": "0x1045970",
+        "target": "0xc7cf80"
+      },
+      {
+        "slot": "0x1045974",
+        "target": "0xc7cf40"
+      }
+    ],
+    "boundary_and_slot_code_references": [
+      {
+        "address": "0xae33ea",
+        "function": "0xae3350",
+        "asm": "mov dword ptr [esi + 0xc0], 0x10459b0",
+        "target": "0x10459b0"
+      },
+      {
+        "address": "0xb0a3e5",
+        "function": "0xb0a350",
+        "asm": "mov dword ptr [eax], 0x1045954",
+        "target": "0x1045954"
+      }
+    ],
+    "classification": "PROVED_GameLogSystem_VTABLE_RESET_SLOT_2",
+    "limits": "Contiguous code pointers alone do not distinguish a vtable, startup initializer list, reset list, or other callback registry.",
+    "RTTI": {
+      "complete_object_locator": "0x1077f18",
+      "type_descriptor": "0x1200cdc",
+      "decorated_name": ".?AVGameLogSystem@@",
+      "vtable": "0x1045954",
+      "reset_virtual_slot_index": 2,
+      "reset_virtual_slot_byte_offset": 8
+    }
+  }
+}

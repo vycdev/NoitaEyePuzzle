@@ -1,0 +1,706 @@
+{
+  "october": {
+    "synthetic": [
+      {
+        "control": "getter",
+        "legacy": [
+          "GAME",
+          0,
+          "EAX from singleton getter at 0x1000"
+        ],
+        "actual": [
+          "GAME",
+          0,
+          "return Game from 0x4371e0 at 0x1000"
+        ],
+        "expected": [
+          "GAME",
+          0
+        ],
+        "passed": true
+      },
+      {
+        "control": "singleton load",
+        "legacy": [
+          "GAME",
+          0,
+          "load from singleton pointer slot at 0x1000"
+        ],
+        "actual": [
+          "GAME",
+          0,
+          "singleton load 0x1000"
+        ],
+        "expected": [
+          "GAME",
+          0
+        ],
+        "passed": true
+      },
+      {
+        "control": "register copy",
+        "legacy": [
+          "GAME",
+          0,
+          "load from singleton pointer slot at 0x1000"
+        ],
+        "actual": [
+          "GAME",
+          0,
+          "CFG singleton load 0x1000"
+        ],
+        "expected": [
+          "GAME",
+          0
+        ],
+        "passed": true
+      },
+      {
+        "control": "pointer adjustment",
+        "legacy": [
+          "GAME",
+          184,
+          "load from singleton pointer slot at 0x1000; adjusted at 0x1005"
+        ],
+        "actual": [
+          "GAME",
+          184,
+          "CFG singleton load 0x1000; lea 0x1005"
+        ],
+        "expected": [
+          "GAME",
+          184
+        ],
+        "passed": true
+      },
+      {
+        "control": "stack address",
+        "legacy": [
+          "NOT_GAME",
+          null,
+          "address in current stack frame at 0x1000"
+        ],
+        "actual": [
+          "NOT_GAME",
+          null,
+          "current stack frame"
+        ],
+        "expected": [
+          "NOT_GAME",
+          null
+        ],
+        "passed": true
+      },
+      {
+        "control": "unknown call",
+        "legacy": [
+          "UNKNOWN",
+          null,
+          "unknown call result/clobber at 0x1000"
+        ],
+        "actual": [
+          "UNKNOWN",
+          null,
+          "call-clobbered eax at 0x1000"
+        ],
+        "expected": [
+          "UNKNOWN",
+          null
+        ],
+        "passed": true
+      },
+      {
+        "control": "branch barrier",
+        "legacy": [
+          "UNKNOWN",
+          null,
+          "unresolved control-flow boundary at 0x1005"
+        ],
+        "actual": [
+          "UNKNOWN",
+          null,
+          "control-flow boundary 0x1005"
+        ],
+        "expected": [
+          "UNKNOWN",
+          null
+        ],
+        "passed": true
+      },
+      {
+        "control": "partial clobber",
+        "legacy": [
+          "UNKNOWN",
+          null,
+          "unsupported register definition at 0x1005: mov al, 7"
+        ],
+        "actual": [
+          "UNKNOWN",
+          null,
+          "unsupported definition 0x1005 mov al, 7"
+        ],
+        "expected": [
+          "UNKNOWN",
+          null
+        ],
+        "passed": true
+      },
+      {
+        "control": "constructor this",
+        "legacy": [
+          "GAME",
+          0,
+          "constructor this at independently verified entry"
+        ],
+        "actual": [
+          "GAME",
+          0,
+          "CFG constructor this 0x5bc6d0"
+        ],
+        "expected": [
+          "GAME",
+          0
+        ],
+        "passed": true
+      },
+      {
+        "control": "planted spilled getter mutant",
+        "bytes": "5589e583ec10e8d56143008945fc31c08b75fcc786b800000001000000c9c3",
+        "access": "0x1013",
+        "actual": [
+          "GAME",
+          0,
+          "CFG Game return 0x1006 target 0x4371e0"
+        ],
+        "expected": [
+          "GAME",
+          0
+        ],
+        "passed": true
+      },
+      {
+        "control": "CFG preserved across both paths",
+        "bytes": "e8db61430089c685c974029090c786b800000001000000c3",
+        "actual": [
+          "GAME",
+          0,
+          "CFG Game return 0x1000 target 0x4371e0"
+        ],
+        "expected": "GAME",
+        "passed": true
+      },
+      {
+        "control": "CFG mixed Game and zero paths",
+        "bytes": "e8db61430089c685c9740231f6c786b800000001000000c3",
+        "actual": [
+          "UNKNOWN",
+          null,
+          "CFG unresolved input/join"
+        ],
+        "expected": "UNKNOWN",
+        "passed": true
+      },
+      {
+        "control": "getter through push/pop",
+        "bytes": "e8db6143005031c05e",
+        "actual": [
+          "GAME",
+          0,
+          "CFG Game return 0x1000 target 0x4371e0; push/pop 0x1005"
+        ],
+        "expected": [
+          "GAME",
+          0
+        ],
+        "passed": true
+      },
+      {
+        "control": "getter through ESP local",
+        "bytes": "83ec10e8d86143008944240431c08b742404",
+        "actual": [
+          "GAME",
+          0,
+          "CFG Game return 0x1003 target 0x4371e0; spill 0x1008"
+        ],
+        "expected": [
+          "GAME",
+          0
+        ],
+        "passed": true
+      },
+      {
+        "control": "thiscall Game seed",
+        "bytes": "89ce",
+        "actual": [
+          "GAME",
+          0,
+          "CFG seeded planted thiscall context"
+        ],
+        "expected": [
+          "GAME",
+          0
+        ],
+        "passed": true
+      },
+      {
+        "control": "stack Game argument seed",
+        "bytes": "5589e58b7508",
+        "actual": [
+          "GAME",
+          0,
+          "interprocedural planted stack-argument context"
+        ],
+        "expected": [
+          "GAME",
+          0
+        ],
+        "passed": true
+      }
+    ],
+    "whole_program": [
+      {
+        "control": "whole-program required anchor",
+        "address": "0x5bc846",
+        "passed": true,
+        "actual": {
+          "address": "0x5bc846",
+          "bytes": "c786b800000000000000",
+          "asm": "mov dword ptr [esi + 0xb8], 0",
+          "function": "0x5bc6d0",
+          "kind": "ZERO",
+          "constant_written": 0,
+          "base_class": "GAME",
+          "game_base_delta": 0,
+          "base": "esi",
+          "index": null,
+          "scale": 1,
+          "width": 4,
+          "effective_Game_offset": "0xb8",
+          "evidence": "CFG constructor this 0x5bc6d0",
+          "discovery": [
+            "recursive",
+            "linear"
+          ],
+          "address_only": false
+        }
+      },
+      {
+        "control": "whole-program required anchor",
+        "address": "0x5a8dc0",
+        "passed": true,
+        "actual": {
+          "address": "0x5a8dc0",
+          "bytes": "83b8b800000000",
+          "asm": "cmp dword ptr [eax + 0xb8], 0",
+          "function": "0x5a8d40",
+          "kind": "READ",
+          "constant_written": null,
+          "base_class": "GAME",
+          "game_base_delta": 0,
+          "base": "eax",
+          "index": null,
+          "scale": 1,
+          "width": 4,
+          "effective_Game_offset": "0xb8",
+          "evidence": "CFG Game return 0x5a8dbb target 0x4371e0",
+          "discovery": [
+            "recursive",
+            "linear"
+          ],
+          "address_only": false
+        }
+      },
+      {
+        "control": "full done-byte writer census",
+        "required_set_one_addresses": [
+          "0x97ae03",
+          "0x97aea0"
+        ],
+        "all_found_writers": [
+          {
+            "address": "0x97ac70",
+            "bytes": "c6059439e40000",
+            "asm": "mov byte ptr [0xe43994], 0",
+            "function": "0x97ac70",
+            "kind": "ZERO"
+          },
+          {
+            "address": "0x97ae03",
+            "bytes": "c6059439e40001",
+            "asm": "mov byte ptr [0xe43994], 1",
+            "function": "0x97ac90",
+            "kind": "WRITE"
+          },
+          {
+            "address": "0x97ac77",
+            "bytes": "c6058239e40000",
+            "asm": "mov byte ptr [0xe43982], 0",
+            "function": "0x97ac70",
+            "kind": "ZERO"
+          },
+          {
+            "address": "0x97aea0",
+            "bytes": "c6058239e40001",
+            "asm": "mov byte ptr [0xe43982], 1",
+            "function": "0x97ac90",
+            "kind": "WRITE"
+          }
+        ],
+        "passed": true
+      }
+    ]
+  },
+  "current": {
+    "synthetic": [
+      {
+        "control": "getter",
+        "legacy": [
+          "GAME",
+          0,
+          "EAX from singleton getter at 0x1000"
+        ],
+        "actual": [
+          "GAME",
+          0,
+          "return Game from 0x439bb0 at 0x1000"
+        ],
+        "expected": [
+          "GAME",
+          0
+        ],
+        "passed": true
+      },
+      {
+        "control": "singleton load",
+        "legacy": [
+          "GAME",
+          0,
+          "load from singleton pointer slot at 0x1000"
+        ],
+        "actual": [
+          "GAME",
+          0,
+          "singleton load 0x1000"
+        ],
+        "expected": [
+          "GAME",
+          0
+        ],
+        "passed": true
+      },
+      {
+        "control": "register copy",
+        "legacy": [
+          "GAME",
+          0,
+          "load from singleton pointer slot at 0x1000"
+        ],
+        "actual": [
+          "GAME",
+          0,
+          "CFG singleton load 0x1000"
+        ],
+        "expected": [
+          "GAME",
+          0
+        ],
+        "passed": true
+      },
+      {
+        "control": "pointer adjustment",
+        "legacy": [
+          "GAME",
+          192,
+          "load from singleton pointer slot at 0x1000; adjusted at 0x1005"
+        ],
+        "actual": [
+          "GAME",
+          192,
+          "CFG singleton load 0x1000; lea 0x1005"
+        ],
+        "expected": [
+          "GAME",
+          192
+        ],
+        "passed": true
+      },
+      {
+        "control": "stack address",
+        "legacy": [
+          "NOT_GAME",
+          null,
+          "address in current stack frame at 0x1000"
+        ],
+        "actual": [
+          "NOT_GAME",
+          null,
+          "current stack frame"
+        ],
+        "expected": [
+          "NOT_GAME",
+          null
+        ],
+        "passed": true
+      },
+      {
+        "control": "unknown call",
+        "legacy": [
+          "UNKNOWN",
+          null,
+          "unknown call result/clobber at 0x1000"
+        ],
+        "actual": [
+          "UNKNOWN",
+          null,
+          "call-clobbered eax at 0x1000"
+        ],
+        "expected": [
+          "UNKNOWN",
+          null
+        ],
+        "passed": true
+      },
+      {
+        "control": "branch barrier",
+        "legacy": [
+          "UNKNOWN",
+          null,
+          "unresolved control-flow boundary at 0x1005"
+        ],
+        "actual": [
+          "UNKNOWN",
+          null,
+          "control-flow boundary 0x1005"
+        ],
+        "expected": [
+          "UNKNOWN",
+          null
+        ],
+        "passed": true
+      },
+      {
+        "control": "partial clobber",
+        "legacy": [
+          "UNKNOWN",
+          null,
+          "unsupported register definition at 0x1005: mov al, 7"
+        ],
+        "actual": [
+          "UNKNOWN",
+          null,
+          "unsupported definition 0x1005 mov al, 7"
+        ],
+        "expected": [
+          "UNKNOWN",
+          null
+        ],
+        "passed": true
+      },
+      {
+        "control": "constructor this",
+        "legacy": [
+          "GAME",
+          0,
+          "constructor this at independently verified entry"
+        ],
+        "actual": [
+          "GAME",
+          0,
+          "CFG constructor this 0x635c20"
+        ],
+        "expected": [
+          "GAME",
+          0
+        ],
+        "passed": true
+      },
+      {
+        "control": "planted spilled getter mutant",
+        "bytes": "5589e583ec10e8a58b43008945fc31c08b75fcc786c000000001000000c9c3",
+        "access": "0x1013",
+        "actual": [
+          "GAME",
+          0,
+          "CFG Game return 0x1006 target 0x439bb0"
+        ],
+        "expected": [
+          "GAME",
+          0
+        ],
+        "passed": true
+      },
+      {
+        "control": "CFG preserved across both paths",
+        "bytes": "e8ab8b430089c685c974029090c786c000000001000000c3",
+        "actual": [
+          "GAME",
+          0,
+          "CFG Game return 0x1000 target 0x439bb0"
+        ],
+        "expected": "GAME",
+        "passed": true
+      },
+      {
+        "control": "CFG mixed Game and zero paths",
+        "bytes": "e8ab8b430089c685c9740231f6c786c000000001000000c3",
+        "actual": [
+          "UNKNOWN",
+          null,
+          "CFG unresolved input/join"
+        ],
+        "expected": "UNKNOWN",
+        "passed": true
+      },
+      {
+        "control": "getter through push/pop",
+        "bytes": "e8ab8b43005031c05e",
+        "actual": [
+          "GAME",
+          0,
+          "CFG Game return 0x1000 target 0x439bb0; push/pop 0x1005"
+        ],
+        "expected": [
+          "GAME",
+          0
+        ],
+        "passed": true
+      },
+      {
+        "control": "getter through ESP local",
+        "bytes": "83ec10e8a88b43008944240431c08b742404",
+        "actual": [
+          "GAME",
+          0,
+          "CFG Game return 0x1003 target 0x439bb0; spill 0x1008"
+        ],
+        "expected": [
+          "GAME",
+          0
+        ],
+        "passed": true
+      },
+      {
+        "control": "thiscall Game seed",
+        "bytes": "89ce",
+        "actual": [
+          "GAME",
+          0,
+          "CFG seeded planted thiscall context"
+        ],
+        "expected": [
+          "GAME",
+          0
+        ],
+        "passed": true
+      },
+      {
+        "control": "stack Game argument seed",
+        "bytes": "5589e58b7508",
+        "actual": [
+          "GAME",
+          0,
+          "interprocedural planted stack-argument context"
+        ],
+        "expected": [
+          "GAME",
+          0
+        ],
+        "passed": true
+      }
+    ],
+    "whole_program": [
+      {
+        "control": "whole-program required anchor",
+        "address": "0x635da6",
+        "passed": true,
+        "actual": {
+          "address": "0x635da6",
+          "bytes": "c786c000000000000000",
+          "asm": "mov dword ptr [esi + 0xc0], 0",
+          "function": "0x635c20",
+          "kind": "ZERO",
+          "constant_written": 0,
+          "base_class": "GAME",
+          "game_base_delta": 0,
+          "base": "esi",
+          "index": null,
+          "scale": 1,
+          "width": 4,
+          "effective_Game_offset": "0xc0",
+          "evidence": "CFG constructor this 0x635c20",
+          "discovery": [
+            "recursive",
+            "linear"
+          ],
+          "address_only": false
+        }
+      },
+      {
+        "control": "whole-program required anchor",
+        "address": "0x61ff00",
+        "passed": true,
+        "actual": {
+          "address": "0x61ff00",
+          "bytes": "83b8c000000000",
+          "asm": "cmp dword ptr [eax + 0xc0], 0",
+          "function": "0x61fe80",
+          "kind": "READ",
+          "constant_written": null,
+          "base_class": "GAME",
+          "game_base_delta": 0,
+          "base": "eax",
+          "index": null,
+          "scale": 1,
+          "width": 4,
+          "effective_Game_offset": "0xc0",
+          "evidence": "CFG Game return 0x61fefb target 0x439bb0",
+          "discovery": [
+            "recursive",
+            "linear"
+          ],
+          "address_only": false
+        }
+      },
+      {
+        "control": "full done-byte writer census",
+        "required_set_one_addresses": [
+          "0xb0a72f",
+          "0xb0a7d8"
+        ],
+        "all_found_writers": [
+          {
+            "address": "0xb0a570",
+            "bytes": "c6050e74200100",
+            "asm": "mov byte ptr [0x120740e], 0",
+            "function": "0xb0a570",
+            "kind": "ZERO"
+          },
+          {
+            "address": "0xb0a72f",
+            "bytes": "c6050e74200101",
+            "asm": "mov byte ptr [0x120740e], 1",
+            "function": "0xb0a590",
+            "kind": "WRITE"
+          },
+          {
+            "address": "0xb0a577",
+            "bytes": "c6050d74200100",
+            "asm": "mov byte ptr [0x120740d], 0",
+            "function": "0xb0a570",
+            "kind": "ZERO"
+          },
+          {
+            "address": "0xb0a7d8",
+            "bytes": "c6050d74200101",
+            "asm": "mov byte ptr [0x120740d], 1",
+            "function": "0xb0a590",
+            "kind": "WRITE"
+          }
+        ],
+        "passed": true
+      }
+    ]
+  },
+  "passed": true,
+  "qualification": "Finite implementation and known-global census controls; not a proof that unknown object/indirect aliases are absent."
+}

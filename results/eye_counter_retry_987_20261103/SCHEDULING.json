@@ -1,0 +1,13 @@
+{
+  "analysis_workers_requested": 1,
+  "Ghidra_max_cpu": 1,
+  "JVM_ActiveProcessorCount": 1,
+  "JVM_GC": "SerialGC",
+  "Stack_analyzer_Max_Threads": 1,
+  "priority_wrappers": [
+    {"command": "/usr/sbin/taskpolicy -b", "result": "setpriority(): Operation not permitted; no analysis launched"},
+    {"command": "/usr/bin/nice -n 10", "result": "setpriority: Operation not permitted; no analysis launched"}
+  ],
+  "resolution": "Retain owner-loop inherited scheduling; no permission request or system-setting change. Priority/CPU affinity cannot be independently changed in this managed sandbox.",
+  "initial_exception": "The first brief synthetic-only control replay overlapped discovery. Every credited control was subsequently rerun serially; all later analysis jobs are serialized."
+}

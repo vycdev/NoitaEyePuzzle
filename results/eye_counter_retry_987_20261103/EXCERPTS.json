@@ -1,0 +1,383 @@
+{
+  "builds": {
+    "october": {
+      "constructor_counter_neighborhood": [
+        {
+          "address": "0x5bc832",
+          "bytes": "c786b0000000c0d40100",
+          "asm": "mov dword ptr [esi + 0xb0], 0x1d4c0"
+        },
+        {
+          "address": "0x5bc83c",
+          "bytes": "c786b400000000000000",
+          "asm": "mov dword ptr [esi + 0xb4], 0"
+        },
+        {
+          "address": "0x5bc846",
+          "bytes": "c786b800000000000000",
+          "asm": "mov dword ptr [esi + 0xb8], 0"
+        },
+        {
+          "address": "0x5bc850",
+          "bytes": "c686bc00000000",
+          "asm": "mov byte ptr [esi + 0xbc], 0"
+        },
+        {
+          "address": "0x5bc857",
+          "bytes": "c786c000000000000000",
+          "asm": "mov dword ptr [esi + 0xc0], 0"
+        }
+      ],
+      "signed_gate": [
+        {
+          "address": "0x5a8dc0",
+          "bytes": "83b8b800000000",
+          "asm": "cmp dword ptr [eax + 0xb8], 0"
+        },
+        {
+          "address": "0x5a8dc7",
+          "bytes": "0f8f8b010000",
+          "asm": "jg 0x5a8f58"
+        }
+      ],
+      "getter_selected": [
+        {
+          "address": "0x437205",
+          "bytes": "a11c37e500",
+          "asm": "mov eax, dword ptr [0xe5371c]"
+        },
+        {
+          "address": "0x43720e",
+          "bytes": "6898010000",
+          "asm": "push 0x198"
+        },
+        {
+          "address": "0x437213",
+          "bytes": "ff15fc24cd00",
+          "asm": "call dword ptr [0xcd24fc]"
+        },
+        {
+          "address": "0x43722c",
+          "bytes": "e89f541800",
+          "asm": "call 0x5bc6d0"
+        },
+        {
+          "address": "0x437231",
+          "bytes": "a31c37e500",
+          "asm": "mov dword ptr [0xe5371c], eax"
+        },
+        {
+          "address": "0x437247",
+          "bytes": "a31c37e500",
+          "asm": "mov dword ptr [0xe5371c], eax"
+        }
+      ],
+      "done_reset": [
+        {
+          "address": "0x97ac70",
+          "bytes": "c6059439e40000",
+          "asm": "mov byte ptr [0xe43994], 0"
+        },
+        {
+          "address": "0x97ac77",
+          "bytes": "c6058239e40000",
+          "asm": "mov byte ptr [0xe43982], 0"
+        }
+      ],
+      "NEW_GAME_PLUS_COUNT_name_branch": [
+        {
+          "address": "0x5bc321",
+          "bytes": "bab858cf00",
+          "asm": "mov edx, 0xcf58b8"
+        },
+        {
+          "address": "0x5bc326",
+          "bytes": "8bcf",
+          "asm": "mov ecx, edi"
+        },
+        {
+          "address": "0x5bc328",
+          "bytes": "e8d321e8ff",
+          "asm": "call 0x43e500"
+        },
+        {
+          "address": "0x5bc32d",
+          "bytes": "84c0",
+          "asm": "test al, al"
+        },
+        {
+          "address": "0x5bc32f",
+          "bytes": "741c",
+          "asm": "je 0x5bc34d"
+        },
+        {
+          "address": "0x5bc331",
+          "bytes": "8bce",
+          "asm": "mov ecx, esi"
+        },
+        {
+          "address": "0x5bc333",
+          "bytes": "e8b822e8ff",
+          "asm": "call 0x43e5f0"
+        },
+        {
+          "address": "0x5bc338",
+          "bytes": "a33811e400",
+          "asm": "mov dword ptr [0xe41138], eax"
+        }
+      ],
+      "requested_Lua_bindings": {
+        "BiomeMapLoad_KeepPlayer": [
+          {
+            "name": "BiomeMapLoad_KeepPlayer",
+            "function": "0x6d4640",
+            "name_address": "0xd08f3c",
+            "registration_function": "0x6ea390",
+            "name_site": "0x6eb4ea",
+            "function_site": "0x6eb4e2",
+            "closure_call": "0x6eb4e8",
+            "setfield_call": "0x6eb4f5",
+            "format": "lua_pushcclosure(L, C_function, 0); lua_setfield(L, LUA_GLOBALSINDEX, name)",
+            "status": "PROVED_LITERAL_LUA_GLOBAL_BINDING"
+          }
+        ],
+        "BiomeMapLoad": [
+          {
+            "name": "BiomeMapLoad",
+            "function": "0x6d4880",
+            "name_address": "0xd08f2c",
+            "registration_function": "0x6ea390",
+            "name_site": "0x6eb4d3",
+            "function_site": "0x6eb4cb",
+            "closure_call": "0x6eb4d1",
+            "setfield_call": "0x6eb4de",
+            "format": "lua_pushcclosure(L, C_function, 0); lua_setfield(L, LUA_GLOBALSINDEX, name)",
+            "status": "PROVED_LITERAL_LUA_GLOBAL_BINDING"
+          }
+        ],
+        "SessionNumbersGetValue": [
+          {
+            "name": "SessionNumbersGetValue",
+            "function": "0x6dede0",
+            "name_address": "0xd08d20",
+            "registration_function": "0x6ea390",
+            "name_site": "0x6eb293",
+            "function_site": "0x6eb28b",
+            "closure_call": "0x6eb291",
+            "setfield_call": "0x6eb29e",
+            "format": "lua_pushcclosure(L, C_function, 0); lua_setfield(L, LUA_GLOBALSINDEX, name)",
+            "status": "PROVED_LITERAL_LUA_GLOBAL_BINDING"
+          }
+        ],
+        "SessionNumbersSetValue": [
+          {
+            "name": "SessionNumbersSetValue",
+            "function": "0x6defc0",
+            "name_address": "0xd08d38",
+            "registration_function": "0x6ea390",
+            "name_site": "0x6eb2aa",
+            "function_site": "0x6eb2a2",
+            "closure_call": "0x6eb2a8",
+            "setfield_call": "0x6eb2b5",
+            "format": "lua_pushcclosure(L, C_function, 0); lua_setfield(L, LUA_GLOBALSINDEX, name)",
+            "status": "PROVED_LITERAL_LUA_GLOBAL_BINDING"
+          }
+        ]
+      }
+    },
+    "current": {
+      "constructor_counter_neighborhood": [
+        {
+          "address": "0x635d92",
+          "bytes": "00c7",
+          "asm": "add bh, al"
+        },
+        {
+          "address": "0x635d94",
+          "bytes": "86b800000000",
+          "asm": "xchg byte ptr [eax], bh"
+        },
+        {
+          "address": "0x635d9a",
+          "bytes": "0000",
+          "asm": "add byte ptr [eax], al"
+        },
+        {
+          "address": "0x635d9c",
+          "bytes": "0066c7",
+          "asm": "add byte ptr [esi - 0x39], ah"
+        },
+        {
+          "address": "0x635d9f",
+          "bytes": "86bc0000000000",
+          "asm": "xchg byte ptr [eax + eax], bh"
+        },
+        {
+          "address": "0x635da6",
+          "bytes": "c786c000000000000000",
+          "asm": "mov dword ptr [esi + 0xc0], 0"
+        },
+        {
+          "address": "0x635db0",
+          "bytes": "c686c400000000",
+          "asm": "mov byte ptr [esi + 0xc4], 0"
+        },
+        {
+          "address": "0x635db7",
+          "bytes": "c786c800000000000000",
+          "asm": "mov dword ptr [esi + 0xc8], 0"
+        }
+      ],
+      "signed_gate": [
+        {
+          "address": "0x61ff00",
+          "bytes": "83b8c000000000",
+          "asm": "cmp dword ptr [eax + 0xc0], 0"
+        },
+        {
+          "address": "0x61ff07",
+          "bytes": "0f8f8b010000",
+          "asm": "jg 0x620098"
+        }
+      ],
+      "getter_selected": [
+        {
+          "address": "0x439bd5",
+          "bytes": "a14c372201",
+          "asm": "mov eax, dword ptr [0x122374c]"
+        },
+        {
+          "address": "0x439bde",
+          "bytes": "68a0010000",
+          "asm": "push 0x1a0"
+        },
+        {
+          "address": "0x439be3",
+          "bytes": "ff150075f000",
+          "asm": "call dword ptr [0xf07500]"
+        },
+        {
+          "address": "0x439bfc",
+          "bytes": "e81fc01f00",
+          "asm": "call 0x635c20"
+        },
+        {
+          "address": "0x439c01",
+          "bytes": "a34c372201",
+          "asm": "mov dword ptr [0x122374c], eax"
+        },
+        {
+          "address": "0x439c17",
+          "bytes": "a34c372201",
+          "asm": "mov dword ptr [0x122374c], eax"
+        }
+      ],
+      "done_reset": [
+        {
+          "address": "0xb0a570",
+          "bytes": "c6050e74200100",
+          "asm": "mov byte ptr [0x120740e], 0"
+        },
+        {
+          "address": "0xb0a577",
+          "bytes": "c6050d74200100",
+          "asm": "mov byte ptr [0x120740d], 0"
+        }
+      ],
+      "requested_Lua_bindings": {
+        "BiomeMapLoad_KeepPlayer": [
+          {
+            "name": "BiomeMapLoad_KeepPlayer",
+            "function": "0x7a71d0",
+            "name_address": "0x10275ac",
+            "registration_function": "0x7ea410",
+            "name_site": "0x7eb9b9",
+            "function_site": "0x7eb9b1",
+            "closure_call": "0x7eb9b7",
+            "setfield_call": "0x7eb9c4",
+            "format": "lua_pushcclosure(L, C_function, 0); lua_setfield(L, LUA_GLOBALSINDEX, name)",
+            "status": "PROVED_LITERAL_LUA_GLOBAL_BINDING"
+          }
+        ],
+        "BiomeMapLoad": [
+          {
+            "name": "BiomeMapLoad",
+            "function": "0x7a75c0",
+            "name_address": "0x102759c",
+            "registration_function": "0x7ea410",
+            "name_site": "0x7eb9a2",
+            "function_site": "0x7eb99a",
+            "closure_call": "0x7eb9a0",
+            "setfield_call": "0x7eb9ad",
+            "format": "lua_pushcclosure(L, C_function, 0); lua_setfield(L, LUA_GLOBALSINDEX, name)",
+            "status": "PROVED_LITERAL_LUA_GLOBAL_BINDING"
+          }
+        ],
+        "SessionNumbersGetValue": [
+          {
+            "name": "SessionNumbersGetValue",
+            "function": "0x7c4060",
+            "name_address": "0x10272d4",
+            "registration_function": "0x7ea410",
+            "name_site": "0x7eb731",
+            "function_site": "0x7eb729",
+            "closure_call": "0x7eb72f",
+            "setfield_call": "0x7eb73c",
+            "format": "lua_pushcclosure(L, C_function, 0); lua_setfield(L, LUA_GLOBALSINDEX, name)",
+            "status": "PROVED_LITERAL_LUA_GLOBAL_BINDING"
+          }
+        ],
+        "SessionNumbersSetValue": [
+          {
+            "name": "SessionNumbersSetValue",
+            "function": "0x7c4400",
+            "name_address": "0x10272ec",
+            "registration_function": "0x7ea410",
+            "name_site": "0x7eb74b",
+            "function_site": "0x7eb743",
+            "closure_call": "0x7eb749",
+            "setfield_call": "0x7eb756",
+            "format": "lua_pushcclosure(L, C_function, 0); lua_setfield(L, LUA_GLOBALSINDEX, name)",
+            "status": "PROVED_LITERAL_LUA_GLOBAL_BINDING"
+          }
+        ]
+      }
+    }
+  },
+  "Lua_binding_controls": [
+    {
+      "name": "BiomeMapLoad_KeepPlayer",
+      "expected_Ghidra_C_function": "0x6d4640",
+      "Capstone_literal_macro_functions": [
+        "0x6d4640"
+      ],
+      "passed": true
+    },
+    {
+      "name": "BiomeMapLoad",
+      "expected_Ghidra_C_function": "0x6d4880",
+      "Capstone_literal_macro_functions": [
+        "0x6d4880"
+      ],
+      "passed": true
+    },
+    {
+      "name": "SessionNumbersGetValue",
+      "expected_Ghidra_C_function": "0x6dede0",
+      "Capstone_literal_macro_functions": [
+        "0x6dede0"
+      ],
+      "passed": true
+    },
+    {
+      "name": "SessionNumbersSetValue",
+      "expected_Ghidra_C_function": "0x6defc0",
+      "Capstone_literal_macro_functions": [
+        "0x6defc0"
+      ],
+      "passed": true
+    }
+  ],
+  "all_Lua_binding_controls_passed": true,
+  "qualification": "Only short relevant excerpts are committed. The Game layout name is observational, not recovered RTTI. Full C/p-code outputs remain ignored."
+}

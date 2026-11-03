@@ -1,0 +1,258 @@
+{
+  "builds": {
+    "october": {
+      "field": "0xb8",
+      "constructor": "0x5bc6d0",
+      "proved_scalar_writers": [
+        {
+          "address": "0x5bc846",
+          "function": "0x5bc6d0",
+          "kind": "ZERO",
+          "constant_written": 0
+        }
+      ],
+      "UNKNOWN_scalar_writer_count": 148,
+      "range_copy_candidate_count": 1025,
+      "write_range_records": 1174,
+      "writer_functions": 840,
+      "all_expected_records_present": true,
+      "paths_receipt": "LIFECYCLE_october.json",
+      "proven_literal_Lua_bindings": 255,
+      "Lua_entry_candidates_with_conditional_constructor_path": 117,
+      "conditional_constructor_Lua_examples": [
+        {
+          "function": "0x6d4880",
+          "event_string_candidates": [
+            "BiomeMapLoad( filename )"
+          ],
+          "Lua_name_candidates": [
+            "BiomeMapLoad"
+          ],
+          "path": [
+            {
+              "caller": "0x6d4880",
+              "site": "0x6d4a38",
+              "target": "0x4371e0",
+              "kind": "CALL"
+            },
+            {
+              "caller": "0x4371e0",
+              "site": "0x43722c",
+              "target": "0x5bc6d0",
+              "kind": "CALL"
+            }
+          ],
+          "label": "LIKELY_STRING_OR_BINDING_CANDIDATE_NOT_EVENT_PROOF"
+        },
+        {
+          "function": "0x6d4640",
+          "event_string_candidates": [
+            "BiomeMapLoad_KeepPlayer( filename, pixel_scenes = 'data/biome/_pixel_scenes.xml' )"
+          ],
+          "Lua_name_candidates": [
+            "BiomeMapLoad_KeepPlayer"
+          ],
+          "path": [
+            {
+              "caller": "0x6d4640",
+              "site": "0x6d481c",
+              "target": "0x6d40b0",
+              "kind": "CALL"
+            },
+            {
+              "caller": "0x6d40b0",
+              "site": "0x6d4152",
+              "target": "0x5bc6d0",
+              "kind": "CALL"
+            }
+          ],
+          "label": "LIKELY_STRING_OR_BINDING_CANDIDATE_NOT_EVENT_PROOF"
+        }
+      ]
+    },
+    "current": {
+      "field": "0xc0",
+      "constructor": "0x635c20",
+      "proved_scalar_writers": [
+        {
+          "address": "0x635da6",
+          "function": "0x635c20",
+          "kind": "ZERO",
+          "constant_written": 0
+        }
+      ],
+      "UNKNOWN_scalar_writer_count": 517,
+      "range_copy_candidate_count": 1067,
+      "write_range_records": 1585,
+      "writer_functions": 1206,
+      "all_expected_records_present": true,
+      "paths_receipt": "LIFECYCLE_current.json",
+      "proven_literal_Lua_bindings": 375,
+      "Lua_entry_candidates_with_conditional_constructor_path": 163,
+      "conditional_constructor_Lua_examples": [
+        {
+          "function": "0x7a75c0",
+          "event_string_candidates": [
+            "BiomeMapLoad( filename:string ) [Deprecated. Might trigger various bugs. Use BiomeMapLoad_KeepPlayer() instead.]"
+          ],
+          "Lua_name_candidates": [
+            "BiomeMapLoad"
+          ],
+          "path": [
+            {
+              "caller": "0x7a75c0",
+              "site": "0x7a797a",
+              "target": "0x439bb0",
+              "kind": "CALL"
+            },
+            {
+              "caller": "0x439bb0",
+              "site": "0x439bfc",
+              "target": "0x635c20",
+              "kind": "CALL"
+            }
+          ],
+          "label": "LIKELY_STRING_OR_BINDING_CANDIDATE_NOT_EVENT_PROOF"
+        },
+        {
+          "function": "0x7a71d0",
+          "event_string_candidates": [
+            "BiomeMapLoad_KeepPlayer( filename:string, pixel_scenes:string = \"data/biome/_pixel_scenes.xml\" )"
+          ],
+          "Lua_name_candidates": [
+            "BiomeMapLoad_KeepPlayer"
+          ],
+          "path": [
+            {
+              "caller": "0x7a71d0",
+              "site": "0x7a754f",
+              "target": "0x7a6ba0",
+              "kind": "CALL"
+            },
+            {
+              "caller": "0x7a6ba0",
+              "site": "0x7a6c47",
+              "target": "0x635c20",
+              "kind": "CALL"
+            }
+          ],
+          "label": "LIKELY_STRING_OR_BINDING_CANDIDATE_NOT_EVENT_PROOF"
+        }
+      ]
+    }
+  },
+  "claims": [
+    {
+      "label": "PROVED",
+      "claim": "Successful lazy singleton construction initializes the signed placement field to zero before pointer publication.",
+      "evidence": "Pinned getter, constructor zero, Capstone controls and independent Ghidra SSA/short excerpts."
+    },
+    {
+      "label": "PROVED",
+      "claim": "The existing-instance getter returns the pointer without itself resetting this field.",
+      "evidence": "Getter disassembly and independent October decompilation."
+    },
+    {
+      "label": "PROVED",
+      "claim": "A signed field value greater than zero returns before the Eye placement loop; zero and negative values pass this particular gate.",
+      "evidence": "Both build gate instructions; October JG and SSA comparison."
+    },
+    {
+      "label": "PROVED",
+      "claim": "After a side placement call returns, the caller sets that side done byte even if the field gate returned early. This gate suppresses the whole attempt rather than selecting replacement message text.",
+      "evidence": "Known caller write sets independently censused in both builds; preserved placement trace."
+    },
+    {
+      "label": "PROVED",
+      "claim": "October NEW_GAME_PLUS_COUNT is a separately named static session global at 0xe41138, distinct from the heap Game+0xb8 field.",
+      "evidence": "Literal name branch at 0x5bc321, value read helper, store at 0x5bc338; no name is assigned to Game+0xb8 from proximity."
+    },
+    {
+      "label": "UNKNOWN",
+      "claim": "The semantic field name and the complete set of indirect or data-driven writers.",
+      "evidence": "All UNKNOWN scalar/range candidates and unresolved object/call contexts remain listed."
+    },
+    {
+      "label": "UNKNOWN",
+      "claim": "Whether an ordinary unmodded run ever reaches the placement gate with a positive value.",
+      "evidence": "No nonzero scalar Game writer is proved; unknown aliases/copies prevent an absence proof."
+    },
+    {
+      "label": "UNKNOWN",
+      "claim": "Counter resets or persistence on new game, death, restart, New Game+, mod initialization, save/load, world reload, pause or menu transitions.",
+      "evidence": "Conditional constructor reachability alone does not prove singleton replacement or reset during any one transition."
+    },
+    {
+      "label": "PROVED",
+      "claim": "The Game+0x94 short-string move context cannot overlap Game+0xb8 when its source obeys the valid short-string length bound: at most 16 bytes are copied, versus 36 bytes to the counter.",
+      "evidence": "0x429af9 string-move helper; generic formal remains UNKNOWN in standalone SSA and the candidate is not removed."
+    },
+    {
+      "label": "UNKNOWN",
+      "claim": "Whether all nine Eye instances coexist in every ordinary run, or whether this counter explains run-to-run absence.",
+      "evidence": "Counter-positive reachability and full lifecycle remain unresolved. Prior placement search and the separate mod-used gate are distinct mechanisms."
+    },
+    {
+      "label": "PROVED",
+      "claim": "This audit supplies no changed Eye message text, alternate nine-message contents or decoder ordering.",
+      "evidence": "No Eye message array was extracted or fitted; no cipher experiment or game execution occurred."
+    }
+  ],
+  "events": [
+    {
+      "event": "new game",
+      "label": "UNKNOWN",
+      "counter_effect": "No event-specific reset or nonzero assignment was proved beyond conditional lazy construction; inspect the per-access caller/pointer records and pinned bounded entry paths."
+    },
+    {
+      "event": "death",
+      "label": "UNKNOWN",
+      "counter_effect": "No event-specific reset or nonzero assignment was proved beyond conditional lazy construction; inspect the per-access caller/pointer records and pinned bounded entry paths."
+    },
+    {
+      "event": "restart",
+      "label": "UNKNOWN",
+      "counter_effect": "No event-specific reset or nonzero assignment was proved beyond conditional lazy construction; inspect the per-access caller/pointer records and pinned bounded entry paths."
+    },
+    {
+      "event": "New Game+ / BiomeMapLoad_KeepPlayer",
+      "label": "UNKNOWN",
+      "counter_effect": "No event-specific reset or nonzero assignment was proved beyond conditional lazy construction; inspect the per-access caller/pointer records and pinned bounded entry paths."
+    },
+    {
+      "event": "mod init",
+      "label": "UNKNOWN",
+      "counter_effect": "No event-specific reset or nonzero assignment was proved beyond conditional lazy construction; inspect the per-access caller/pointer records and pinned bounded entry paths."
+    },
+    {
+      "event": "save",
+      "label": "UNKNOWN",
+      "counter_effect": "No event-specific reset or nonzero assignment was proved beyond conditional lazy construction; inspect the per-access caller/pointer records and pinned bounded entry paths."
+    },
+    {
+      "event": "load",
+      "label": "UNKNOWN",
+      "counter_effect": "No event-specific reset or nonzero assignment was proved beyond conditional lazy construction; inspect the per-access caller/pointer records and pinned bounded entry paths."
+    },
+    {
+      "event": "world reload",
+      "label": "UNKNOWN",
+      "counter_effect": "No event-specific reset or nonzero assignment was proved beyond conditional lazy construction; inspect the per-access caller/pointer records and pinned bounded entry paths."
+    },
+    {
+      "event": "pause",
+      "label": "UNKNOWN",
+      "counter_effect": "No event-specific reset or nonzero assignment was proved beyond conditional lazy construction; inspect the per-access caller/pointer records and pinned bounded entry paths."
+    },
+    {
+      "event": "menu",
+      "label": "UNKNOWN",
+      "counter_effect": "No event-specific reset or nonzero assignment was proved beyond conditional lazy construction; inspect the per-access caller/pointer records and pinned bounded entry paths."
+    }
+  ],
+  "owner_live_watch_still_needed": true,
+  "recovery_gate_unchanged": true,
+  "cipher_experiments": 0,
+  "Eye_message_inputs": 0,
+  "readable_Eye_texts": 0
+}

@@ -1,0 +1,22 @@
+{
+  "schema": "presence-mask-and-values-v1",
+  "definition": "Each row is [presence mask, values]. Bit k means columns[k] is present; values follow present columns in column order. If dictionaries[str(k)] exists, that column value is an index into its dictionary. Missing keys and explicit null are preserved exactly.",
+  "census_roundtrips": [
+    {
+      "file": "CENSUS_october.json",
+      "original_bytes": 1010256,
+      "packed_bytes": 512081,
+      "decoded_sha256": "893b69894a897c4c2076027bf91e5784560faa962202bfd2b854e36bf8bdfab1",
+      "exact_roundtrip": true
+    },
+    {
+      "file": "CENSUS_current.json",
+      "original_bytes": 1949027,
+      "packed_bytes": 396728,
+      "decoded_sha256": "7359dddc5f0a08644ac5d10d7dcead28564cfb2a80f028cb63563b6fd221afca",
+      "exact_roundtrip": true
+    }
+  ],
+  "full_SSA_and_checkpoint_outputs": "Ignored generated files are individually pinned in MANIFEST.json.",
+  "unknown_rows_dropped": 0
+}

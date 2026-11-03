@@ -1,0 +1,29 @@
+{
+  "status": "FAILED_CONTROL_FIXED_ONCE_AND_RERUN_PASS",
+  "failures": [
+    {
+      "build": "october",
+      "control": "CFG mixed Game and zero paths",
+      "expected": "UNKNOWN",
+      "actual": [
+        "NOT_GAME",
+        0,
+        "zero register 0x100b"
+      ]
+    },
+    {
+      "build": "current",
+      "control": "CFG mixed Game and zero paths",
+      "expected": "UNKNOWN",
+      "actual": [
+        "NOT_GAME",
+        0,
+        "zero register 0x100b"
+      ]
+    }
+  ],
+  "cause": "Textual last definitions can be bypassed by an incoming branch.",
+  "fix": "Use the CFG join as authoritative at branch-reachable queries; retain unknown joins.",
+  "regenerated_census": "october_census_corrected.log",
+  "first_small_synthetic_control_overlap": "Initial synthetic-only control replay briefly overlapped code discovery; all credited controls were subsequently replayed serially."
+}
