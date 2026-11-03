@@ -1,0 +1,130 @@
+{
+  "admission": "Rolling cost forecasts plus15min close reserve must fit120 summed machine minutes; release reservations after each phase; at most4 gates even if5 recover. Quota deferral is not budget INCOMPLETE.",
+  "before_any_GX_synthetic_test": true,
+  "books": {
+    "gate": [
+      86,
+      121,
+      141,
+      2852
+    ],
+    "hard": [
+      159,
+      215,
+      220,
+      244
+    ],
+    "pilot": [
+      523,
+      541
+    ]
+  },
+  "files": {
+    "scripts/m63r955_gx.py": "c55da31166421e71f2960056c53d0d22954588caf365604ed2fb2dc715b03a47",
+    "scripts/m63r955_gxindependent.py": "76c3d59820cb5dd3be11fbc60b74363b81c368bb51c5fb86fa09e886587f0913",
+    "scripts/m63r955_gxmodels.py": "c51982ab5e6d7047d5e50c61713532e4a2ba0a3d6cc6b023d4113f57cfa32eed",
+    "scripts/m63r955_gxnative.cpp": "2fab68bb719be36bf81aa5d588901314895b048bb6df13c5d68f45eff3cd8c65",
+    "scripts/m63r955_gxsearch.py": "070037d68c104b1afe3fc3b6315db039b64794c257469a7cd3be5acbcf552fcc",
+    "scripts/m63r955_gxsource.py": "f235b1f3cfa41c2556de44e970e890e3d39b5179c6df3353d3fd9dde26f1e0fd"
+  },
+  "pilot": "2 sealed plants+2 block-preserving nulls, fresh-cohort corrected vector discrimination. Every null must have0 legal keys. Pairwise whole-domain zero-preimage witness against G1/G2 and every surviving other variant before gate.",
+  "rank_if_upper": [
+    "GXH",
+    "GXV",
+    "GXW",
+    "GXD",
+    "GXR"
+  ],
+  "rank_otherwise": [
+    "GXR",
+    "GXV",
+    "GXW",
+    "GXD",
+    "GXH"
+  ],
+  "rank_reason": "If G1 body5 upper-tail, prioritize GXH which leaves the first24 symbols exactly unchanged; others keep G1 naming next. Otherwise smallest domain first, then simple vowel check before word check before ligatures, then largest gear domain.",
+  "rows": [
+    {
+      "base": "G1",
+      "designer_rationale": "A five-vowel audit light can accompany a three-arrow glyph odometer; each vowel consumes a second transmitted glyph.",
+      "exact_model": "For each body reset x=0. x <- x+rate(b,t)*token mod83. Emit P_g((m*x+q) mod83). P_g is unchanged953 G1. No extra initial state or fitted table.",
+      "falsification": "Any failed known-key roundtrip/hard fact, finite-domain control mismatch,>15min per search forecast, sealed pilot/gate failure, or legal matched null ends admission. Empty Eye census excludes only this literal finite model.",
+      "id": "GXV",
+      "keeps_G1_first13_body5": false,
+      "key_bits": 19.698375720627094,
+      "key_domain": 850750,
+      "key_fields": "m1..82,q0..82,g0..124",
+      "naming": "G1: base5 digitwise translation on125 states, cycle-walk until<83.",
+      "no_doubles": "Every legal token and rate is nonzero mod83; P is a permutation.",
+      "second_change": "a:variable output count",
+      "shifted_copies": "Equal token increments induce translations on83-ring; body rates are constant after24, and copies start>=28. Conjugating by the glyph chart preserves equality patterns.",
+      "token_rule": "A27 letters1..26,space27; after each a/e/i/o/u append28/29/30/31/32; canonical audit required."
+    },
+    {
+      "base": "G1",
+      "designer_rationale": "A programmer may append word-length modulo3 to each space before translating the ring to the restricted glyph alphabet.",
+      "exact_model": "For each body reset x=0. x <- x+rate(b,t)*token mod83. Emit P_g((m*x+q) mod83). P_g is unchanged953 G1. No extra initial state or fitted table.",
+      "falsification": "Any failed known-key roundtrip/hard fact, finite-domain control mismatch,>15min per search forecast, sealed pilot/gate failure, or legal matched null ends admission. Empty Eye census excludes only this literal finite model.",
+      "id": "GXW",
+      "keeps_G1_first13_body5": false,
+      "key_bits": 19.698375720627094,
+      "key_domain": 850750,
+      "key_fields": "m1..82,q0..82,g0..124",
+      "naming": "G1: base5 digitwise translation on125 states, cycle-walk until<83.",
+      "no_doubles": "Every legal token and rate is nonzero mod83; P is a permutation.",
+      "second_change": "a:variable output count",
+      "shifted_copies": "Equal token increments induce translations on83-ring; body rates are constant after24, and copies start>=28. Conjugating by the glyph chart preserves equality patterns.",
+      "token_rule": "A27; after each space append28+(preceding word character length mod3), reset word counter."
+    },
+    {
+      "base": "G1",
+      "designer_rationale": "Eight frequent printer ligatures reduce text units before three keyed five-position wheels name each83-ring site.",
+      "exact_model": "For each body reset x=0. x <- x+rate(b,t)*token mod83. Emit P_g((m*x+q) mod83). P_g is unchanged953 G1. No extra initial state or fitted table.",
+      "falsification": "Any failed known-key roundtrip/hard fact, finite-domain control mismatch,>15min per search forecast, sealed pilot/gate failure, or legal matched null ends admission. Empty Eye census excludes only this literal finite model.",
+      "id": "GXD",
+      "keeps_G1_first13_body5": false,
+      "key_bits": 19.698375720627094,
+      "key_domain": 850750,
+      "key_fields": "m1..82,q0..82,g0..124",
+      "naming": "G1: base5 digitwise translation on125 states, cycle-walk until<83.",
+      "no_doubles": "Every legal token and rate is nonzero mod83; P is a permutation.",
+      "second_change": "b:digraph unit",
+      "shifted_copies": "Equal token increments induce translations on83-ring; body rates are constant after24, and copies start>=28. Conjugating by the glyph chart preserves equality patterns.",
+      "token_rule": "Greedy left-to-right th/he/in/er/an/re/on/at ->28..35, other A27 characters1..27."
+    },
+    {
+      "base": "G2",
+      "designer_rationale": "A twin-letter punch saves a token for repeated letters; a two-round arithmetic glyph relay names the83 outputs.",
+      "exact_model": "For each body reset x=0. x <- x+rate(b,t)*token mod83. Emit P_g((m*x+q) mod83). P_g is unchanged953 G2. No extra initial state or fitted table.",
+      "falsification": "Any failed known-key roundtrip/hard fact, finite-domain control mismatch,>15min per search forecast, sealed pilot/gate failure, or legal matched null ends admission. Empty Eye census excludes only this literal finite model.",
+      "id": "GXR",
+      "keeps_G1_first13_body5": false,
+      "key_bits": 17.376447625739733,
+      "key_domain": 170150,
+      "key_fields": "m1..82,q0..82,g0..24",
+      "naming": "G2: two keyed maps(a,b,c)->(b,c,a+b*c+k mod5) on125 states, cycle-walk until<83.",
+      "no_doubles": "Every legal token and rate is nonzero mod83; P is a permutation.",
+      "second_change": "a:variable output count",
+      "shifted_copies": "Equal token increments induce translations on83-ring; body rates are constant after24, and copies start>=28. Conjugating by the glyph chart preserves equality patterns.",
+      "token_rule": "Greedy repeated a..z pair ->28..53; otherwise A27."
+    },
+    {
+      "base": "G1",
+      "designer_rationale": "A body selector can gear a telegraph wheel after the common24-unit header, retaining the same early glyph mapper and header behaviour.",
+      "exact_model": "For each body reset x=0. x <- x+rate(b,t)*token mod83. Emit P_g((m*x+q) mod83). P_g is unchanged953 G1. No extra initial state or fitted table.",
+      "falsification": "Any failed known-key roundtrip/hard fact, finite-domain control mismatch,>15min per search forecast, sealed pilot/gate failure, or legal matched null ends admission. Empty Eye census excludes only this literal finite model.",
+      "id": "GXH",
+      "keeps_G1_first13_body5": true,
+      "key_bits": 22.020303815514456,
+      "key_domain": 4253750,
+      "key_fields": "m1..82,q0..82; packed g=5*chart+(h-1), chart0..124,h1..5",
+      "naming": "G1: base5 digitwise translation on125 states, cycle-walk until<83.",
+      "no_doubles": "Every legal token and rate is nonzero mod83; P is a permutation.",
+      "second_change": "d:post-header body gear",
+      "shifted_copies": "Equal token increments induce translations on83-ring; body rates are constant after24, and copies start>=28. Conjugating by the glyph chart preserves equality patterns.",
+      "token_rule": "Ordinary A27 tokens1..27. Each increment at t>=24 multiplied by h^(b*(b+1)/2) mod83, h1..5; earlier increments unchanged."
+    }
+  ],
+  "settings": "Same120s production/120s independent recensus caps and2000 legal-key cap, same fixed A27v3 and98%+whole-key equivalence rule as953/REST. Whole-domain cost >15machine min ends model as TOO_BIG.",
+  "utc": "2026-11-03T01:54:28.739420+00:00"
+}
