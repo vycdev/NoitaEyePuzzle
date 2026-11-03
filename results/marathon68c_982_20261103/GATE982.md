@@ -1,0 +1,7 @@
+# Frozen owner gate982
+
+Four fresh books per alphabet, one plant per book/cell, and fresh deterministic seeds are fixed in FREEZE982.json. Each S* crib is one hidden real980 entry. The remaining quotient components use verbatim book characters; copied fields and menu/book seams are artificial and disclosed. Every18 copied ciphertext passage (including preceding3 context) and36 opening forks must pass before solving. Free83-label naming, six canonical short-rule coordinates, delayed-three update, reset per body, literal alphabet order a-z/[äöå]/SPACE, and physical timing are unchanged from976/972.
+
+Search all2000 real entries for each of4 plants, plus2 block-preserving nulls/plant on seeded500-entry samples containing hidden entry. Each call has60 steady-clock seconds and a10000000 emergency witness cap. No early stop. All12000 output files and hashes are sealed before any answer-based grade. At least3/4 must have every admitted hidden-entry text>=1007 correct; every residual needs a complete legal key and exact re-encryption. All wrong entries and nulls must be exhaustive empty. A cap is unresolved and prevents passage. All keys replay through unchanged972 backward paths and independent949-spec card-position encryption. Passing releases exactly one Eye run for that cell.
+
+No tuning, replacement plants or gate reruns. No source-prior or language scoring in search. Closeout source collisions revoke affected-alphabet credit.

@@ -1,0 +1,197 @@
+{
+  "budget": {
+    "awake_seconds": 14400,
+    "forecast": "0.5*980 gate forecast +980 Eye forecast (12000 gate calls replacing24000); require1.5x remaining before new cell",
+    "new_cell_cutoff_seconds": 11100,
+    "reserve_seconds": 120,
+    "summed_machine_seconds": 12000,
+    "workers": 1
+  },
+  "eye": {
+    "decoys": 200,
+    "labels": "EYE_EMPTY exhaustive zero; EYE_PARTIAL unresolved with no qualified candidate; EYE_LOOSE any decoy/null key; EYE_CANDIDATE real key with every decoy/null exhaustive empty",
+    "null_entries": 1000,
+    "nulls": 4,
+    "packet_sha256_record_only": "92163ee334b3dc0d2becc9c2cf2c6b6261235b475ce31744ffa7c3132d64d94f",
+    "real": 2000,
+    "run_once": true,
+    "seeds": "982900000+4*j+i"
+  },
+  "eye_access": false,
+  "freshness_closeout_rule": "Before plants, exclude the conservative union of all source IDs and hashes in committed958-978 and980 lists,972/976/977 freezes and H metadata. At closeout fetch again; overlap with published979/981 source IDs or normalized hashes makes affected alphabet cells UNCREDITED and Eye results uncredited observations.",
+  "freshness_sha256": "c2d27079c8ce4b2ae5d28cfd6c9289c82300a8c66afb17d4097f50435998c9cd",
+  "gate": {
+    "cap_seconds": 60,
+    "construction": "980 six-history18-copy quotient of969; S* fixed to hidden real entry; other component letters copied from random book windows with declared seams, ascending body/position assignment and fork advance. All18 cipher isomorphs with3 context plus36 forks certified before search.",
+    "null_entries": 500,
+    "nulls_per_plant": 2,
+    "parent_entries": 2000,
+    "plants": 4,
+    "sample_seeds": "plant982000000+10000*j+100*i; hidden chosen first; null seeds plant+10+k; sample plant+20+k includes hidden and499 others",
+    "success": ">=3/4 have every admitted hidden-entry text >=1007/1027; all residuals legal-key ciphertext-equivalent and exact replay; every wrong entry and null exhaustive empty; all calls sealed before grading"
+  },
+  "libs": {
+    "cross972.dylib": "f0bf9c22039081d6272c6fa45869c660354e9419811d92d2a98bddd3fb49b12d",
+    "engine": "c95b265fd2aac2f26b0b08beab4b4d7438bd72949a32ec549606e7615653eadd",
+    "null.dylib": "831e38c8da7c8cfc11483d25a1a55f2a112e44894900262916b475bc49e0f80f"
+  },
+  "order": [
+    {
+      "A": 27,
+      "S_star": "SE",
+      "pilot_only_eye_forecast_seconds": 283.84709818370175,
+      "pilot_only_gate_forecast_seconds": 926.5241763348458,
+      "rule": "B3"
+    },
+    {
+      "A": 27,
+      "S_star": "SE",
+      "pilot_only_eye_forecast_seconds": 290.4134312379465,
+      "pilot_only_gate_forecast_seconds": 951.9559417492128,
+      "rule": "H2"
+    },
+    {
+      "A": 30,
+      "S_star": "S15",
+      "pilot_only_eye_forecast_seconds": 358.4513103330246,
+      "pilot_only_gate_forecast_seconds": 1224.777249729901,
+      "rule": "T1"
+    },
+    {
+      "A": 30,
+      "S_star": "SE",
+      "pilot_only_eye_forecast_seconds": 409.1903937156894,
+      "pilot_only_gate_forecast_seconds": 1411.8609826630563,
+      "rule": "B3"
+    },
+    {
+      "A": 27,
+      "S_star": "S37",
+      "pilot_only_eye_forecast_seconds": 415.5426916626602,
+      "pilot_only_gate_forecast_seconds": 1436.8508582531358,
+      "rule": "B2"
+    },
+    {
+      "A": 27,
+      "S_star": "S15",
+      "pilot_only_eye_forecast_seconds": 473.5062615863717,
+      "pilot_only_gate_forecast_seconds": 1661.2843129472458,
+      "rule": "L1"
+    },
+    {
+      "A": 30,
+      "S_star": "SE",
+      "pilot_only_eye_forecast_seconds": 548.4980106477742,
+      "pilot_only_gate_forecast_seconds": 1951.1291429913836,
+      "rule": "H2"
+    },
+    {
+      "A": 30,
+      "S_star": "SE",
+      "pilot_only_eye_forecast_seconds": 691.9903132847394,
+      "pilot_only_gate_forecast_seconds": 2506.7931953388616,
+      "rule": "H3"
+    },
+    {
+      "A": 27,
+      "S_star": "SE",
+      "pilot_only_eye_forecast_seconds": 1352.4434379708982,
+      "pilot_only_gate_forecast_seconds": 5063.079793682962,
+      "rule": "H3"
+    },
+    {
+      "A": 30,
+      "S_star": "SE",
+      "pilot_only_eye_forecast_seconds": 1406.5183085447934,
+      "pilot_only_gate_forecast_seconds": 5272.4905843777815,
+      "rule": "L1"
+    },
+    {
+      "A": 27,
+      "S_star": "SEW",
+      "pilot_only_eye_forecast_seconds": 1848.6333153649175,
+      "pilot_only_gate_forecast_seconds": 6984.926511659811,
+      "rule": "T1"
+    },
+    {
+      "A": 30,
+      "S_star": "S2",
+      "pilot_only_eye_forecast_seconds": 21328.816385204263,
+      "pilot_only_gate_forecast_seconds": 82398.12436561857,
+      "rule": "B2"
+    }
+  ],
+  "owned_scripts": {
+    "scripts/m68c982_common.py": "3086c0641afa1c9cd632a0a013e8b761a28d96521238bebd5b43c71831de7f24",
+    "scripts/m68c982_cross.cpp": "ba56c3081905fb8351c44b8532900f3e19784e1f847ff08e9ec71d3fa9f0df1d",
+    "scripts/m68c982_freeze.py": "bf59266c9fca53fbada9dbfa2a16919d4fb027eabb2a12de53a36cc12021cf41",
+    "scripts/m68c982_freshness.py": "41b3ce179565cd11fb23099c28c3ecdce0522f543d6ecbb4046cca43900c0236",
+    "scripts/m68c982_nulls.py": "deaf3e2d59e5def370884d7e43bed2c728adce10e6f873c886afabaa907aa3e7",
+    "scripts/m68c982_recount.py": "1aeb2082608a45e5dbe153f42e4be761b84de1dc66ed917a3a7b4def538f2f25",
+    "scripts/m68c982_run.py": "23f7777ca636fc35d8bb9750be34460d7565b1024c58a4656fa972b979975316",
+    "scripts/m68c982_setup.py": "9a8fd3daa311a0186b268e0bea13e57bdbd864c5d3a6bb2f6a343416cd562d1f",
+    "scripts/m68c982_source.py": "407148bd5bad313365aca620cf4761fab9453dcef1ece3134084cbd2e2d0b02b",
+    "scripts/m68c982_verify.py": "2d788c211cfe891af958b51e6fd589f1c1dcdd32292da452eef10e4edf07bb61"
+  },
+  "pins_sha256": "842ee589acf0827102b71a2f6322c5ee45df43d1bfe553a1b9b94d563db97d3b",
+  "preplant": true,
+  "shapes": {
+    "S15": [
+      36,
+      36,
+      36,
+      8,
+      14,
+      8,
+      30,
+      30,
+      30
+    ],
+    "S2": [
+      48,
+      48,
+      48,
+      10,
+      18,
+      10,
+      40,
+      40,
+      40
+    ],
+    "S37": [
+      37,
+      37,
+      37,
+      37,
+      37,
+      37,
+      37,
+      37,
+      37
+    ],
+    "SE": [
+      48,
+      48,
+      48,
+      5,
+      9,
+      5,
+      20,
+      20,
+      20
+    ],
+    "SEW": [
+      48,
+      48,
+      48,
+      5,
+      9,
+      5,
+      40,
+      40,
+      40
+    ]
+  },
+  "start_utc": "2026-11-03T18:30:21Z",
+  "utc": "2026-11-03T18:36:38.948763+00:00"
+}
