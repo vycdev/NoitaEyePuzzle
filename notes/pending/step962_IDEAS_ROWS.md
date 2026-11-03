@@ -1,4 +1,4 @@
-Step962 tested four real recovery supplies on two freshly frozen affine-deck prose plants and sampled20wrong namings per plant. The generic calibration fails, so the48-hour affine sweep is unpriced and no joint gate or Eye run is requested; the separately frozen B2 package is prepared for the slot.
+Step 962 tested four real recovery supplies on two freshly frozen affine-deck prose plants and 20 wrong namings per plant. Calibration fails, leaving the 48-hour joint sweep unpriced and no joint gate or Eye run requested; the separately verified B2 A27 package is requested through the slot.
 
 |Idea|Prediction|Test|Tier1 result|Limits|
 |---|---|---|---|---|

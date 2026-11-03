@@ -1,7 +1,28 @@
 {
-  "label": "SLOT_PACKAGE_READY",
-  "requested": false,
+  "label": "SLOT_REQUESTED",
+  "requested": true,
+  "requested_utc": "2026-11-03T06:16:23.799330+00:00",
+  "published_code_commit": "601b1097bbf8541dde6e5a157526420e52d785f3",
+  "request": {
+    "name": "joint_longrun_962_20261103",
+    "step": 962,
+    "command": [
+      "/Users/vycdev/eyeloop/venv/bin/python",
+      "-B",
+      "scripts/jlr962_b2slot.py",
+      "--mode",
+      "all",
+      "--resume"
+    ],
+    "max_hours": 48,
+    "workers": 2,
+    "purpose": "Owner step962 StageG: execute pushed957 B2 A27 frozen946 synthetic gate through verified offline path-only962 adaptor; no Eye input."
+  },
+  "request_sha256": "08bf42e25b7afa0e1c5ab3c1e73e01c36142de1268206d86e9006efc194e645b",
+  "pre_request_slot": "long job: a30_queue_954_20261103 finished, accepted 11-03 02:54Z, cap 44.0 h, log ~/eyeloop/longjob/job.log",
   "Eye_run": false,
-  "reason": "B2 verified and offline/resume tested; publish freeze before ignored REQUEST.json",
-  "pushed957_B2_Eye_freeze": false
+  "pushed957_B2_Eye_freeze": false,
+  "job_copy": "~/code/NoitaEyePuzzle-longjob-joint_longrun_962_20261103",
+  "collection": "Frozen946 independent collector with957 path-only independent-v3 alias; copy compact certificate to own clone; do not edit job copy",
+  "pending_acceptance": true
 }
