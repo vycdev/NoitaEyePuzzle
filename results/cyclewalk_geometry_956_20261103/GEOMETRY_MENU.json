@@ -1,0 +1,161 @@
+{
+  "before_any_new_geometry_synthetic_test": true,
+  "books": {
+    "gate": [
+      110,
+      125,
+      269,
+      379
+    ],
+    "hard": [
+      60,
+      65,
+      73,
+      77
+    ],
+    "pilot": [
+      78,
+      81
+    ]
+  },
+  "budgets": {
+    "awake_seconds": 12600,
+    "recount_seconds": 120,
+    "search_seconds": 120,
+    "too_big_seconds": 900,
+    "total_machine_seconds": 9000
+  },
+  "files": {
+    "scripts/cwg956_baseindependent.py": "7d6ade428eab6a08775addac17a53475da57cbd21d4549ae4fc06b86ad91d947",
+    "scripts/cwg956_basemodels.py": "4ba6f9e362a8cdfb76547196e4ddd4f8de40212c5bdcf445700614c59c721fc9",
+    "scripts/cwg956_basenative.cpp": "f7af4f57e84384608a5502cc2f840afe64ee8a0701e6efab9a9c82304bb85759",
+    "scripts/cwg956_basenull_detect.cpp": "3a7c2c62dc7c626ec26f8af905704779dce389f84d1723d6218f81800a4d2084",
+    "scripts/cwg956_basenull_kernel.cpp": "8c839fda1df45b95fcb9128424f4b3a4e7b047c21d52cbc9b016c4731776a356",
+    "scripts/cwg956_basenulls.py": "ca608ba572a078c1064a07f8a9a94b68b1d41944f4b67114bf6fc3800d4692f0",
+    "scripts/cwg956_basereadability.py": "a8e6c72f014322ddf785cf1c37c8b53ea1a92905c0d51de55b835318d694ad80",
+    "scripts/cwg956_baserun.py": "79d82786baa2ccecfbcc25adab44df6facea9a916116a0629a25501f98bbb374",
+    "scripts/cwg956_basesearch.py": "d57a7dc90564b7c7ef2c74e142e379d0ec4c6e86bb66a2d1ed47f02a0dd0ef2c",
+    "scripts/cwg956_basesource.py": "e0b58db85c3d270f7218d0f6054bc66af4e3a4f05a8e644391029333d9d742a8",
+    "scripts/cwg956_baseverify.py": "af748318cbfbd18193749378bdd90ed2e32fb7386a72f2f2e78a7e13ec564832",
+    "scripts/cwg956_common.py": "edffe8a6cee7604e1ad270ded5415f58adb325b3a261a3754d7d5eedd3f8dd86",
+    "scripts/cwg956_freeze.py": "150f89b6f00ac96d8dfce0dd6ea6678dab7b7d8f8f9e9da298b3aa87a1c75f1b",
+    "scripts/cwg956_independent.py": "4e30cc81938386fd28c4edbbb65258aeedbbdecd4297d8df2008d6fed9471cef",
+    "scripts/cwg956_models.py": "c079a46f231486da30e52929f704a0acd4046798823f4a6b6ab71f0e531f5b45",
+    "scripts/cwg956_native.cpp": "650fa2cf2a71c729b61b33a28c83750961665e066b08701ad20a56dd8907b2b1",
+    "scripts/cwg956_search.py": "15fc3610389c9788dee84d1f624bc59314b909d490558efbe3349fa616c538d5",
+    "scripts/cwg956_setup.py": "3fae25e7ea7c7fbcc2a883cb4bba7a9bf88f8b39e3f6cff5112d284d5b7d8ea9",
+    "scripts/cwg956_source.py": "db6a6cdb5e218fae8363500c462202390c11ec42b8c97283a2c542cd030dca79"
+  },
+  "gate": "At most8;four plants/four nulls;>=3 plants98%+proven equivalence, each returned key legal and reencryption exact, every null0keys; unique plaintext exact. Same fixed A27v3 selection.",
+  "no_tuning_after_test": true,
+  "pilot": "Unchanged953 fresh-cohort rule;2/2 plants>=98%+whole-key equivalence, null0keys,at least one shortened null depth component.",
+  "rank": [
+    "P27",
+    "P30",
+    "P41",
+    "PS",
+    "GA",
+    "GB",
+    "LI",
+    "BW"
+  ],
+  "rows": [
+    {
+      "bits": 19.698375720627094,
+      "category": "Partitions",
+      "domain": 850750,
+      "early": "CHANGES_EARLY",
+      "early_definition": "Same admitted first24-symbol body constraints over the whole domain as G1; BW has all125 charts and rate1 through t23.",
+      "exact_model": "Per body reset x=0; token z=index in abcdefghijklmnopqrstuvwxyz(space)+1; x<-(x+rate*increment)mod83; emit P_g((m*x+q)mod83). All rates1 and increments z except specified. Key m1..82,q0..82,g0..124 (BW0..624). u=floor(g/25),v=floor(g/5)mod5,w=gmod5 for non-BW.",
+      "geometry": "Cycles (0..26),(27..53),(54..82); rotate by base5 key digits u,v,w.",
+      "id": "P27",
+      "prediction_body5": "Null-like: predicted not strictly above its fresh null95.",
+      "reason": "Three roughly alphabet-sized drums let a designer keep separate banks for letter groups."
+    },
+    {
+      "bits": 19.698375720627094,
+      "category": "Partitions",
+      "domain": 850750,
+      "early": "CHANGES_EARLY",
+      "early_definition": "Same admitted first24-symbol body constraints over the whole domain as G1; BW has all125 charts and rate1 through t23.",
+      "exact_model": "Per body reset x=0; token z=index in abcdefghijklmnopqrstuvwxyz(space)+1; x<-(x+rate*increment)mod83; emit P_g((m*x+q)mod83). All rates1 and increments z except specified. Key m1..82,q0..82,g0..124 (BW0..624). u=floor(g/25),v=floor(g/5)mod5,w=gmod5 for non-BW.",
+      "geometry": "Cycles lengths30,30,23 in numeric order; rotate by u,v,w.",
+      "id": "P30",
+      "prediction_body5": "Null-like: predicted not strictly above its fresh null95.",
+      "reason": "Two Finnish-sized drums and a remainder are a simple83-symbol inventory split."
+    },
+    {
+      "bits": 19.698375720627094,
+      "category": "Partitions",
+      "domain": 850750,
+      "early": "CHANGES_EARLY",
+      "early_definition": "Same admitted first24-symbol body constraints over the whole domain as G1; BW has all125 charts and rate1 through t23.",
+      "exact_model": "Per body reset x=0; token z=index in abcdefghijklmnopqrstuvwxyz(space)+1; x<-(x+rate*increment)mod83; emit P_g((m*x+q)mod83). All rates1 and increments z except specified. Key m1..82,q0..82,g0..124 (BW0..624). u=floor(g/25),v=floor(g/5)mod5,w=gmod5 for non-BW.",
+      "geometry": "Cycles lengths41,42 in numeric order; rotate by floor(g/5),g mod5.",
+      "id": "P41",
+      "prediction_body5": "Null-like: predicted not strictly above its fresh null95.",
+      "reason": "Two balanced wheels minimize the number of physical drums."
+    },
+    {
+      "bits": 19.698375720627094,
+      "category": "Partitions",
+      "domain": 850750,
+      "early": "CHANGES_EARLY",
+      "early_definition": "Same admitted first24-symbol body constraints over the whole domain as G1; BW has all125 charts and rate1 through t23.",
+      "exact_model": "Per body reset x=0; token z=index in abcdefghijklmnopqrstuvwxyz(space)+1; x<-(x+rate*increment)mod83; emit P_g((m*x+q)mod83). All rates1 and increments z except specified. Key m1..82,q0..82,g0..124 (BW0..624). u=floor(g/25),v=floor(g/5)mod5,w=gmod5 for non-BW.",
+      "geometry": "Sixteen consecutive5-cycles and final3-cycle; cycle j rotates by (u+v*j+w*j*j) modulo its length.",
+      "id": "PS",
+      "prediction_body5": "Null-like: predicted not strictly above its fresh null95.",
+      "reason": "Sixteen five-notch direction wheels plus a3-notch remainder match a five-way glyph designer."
+    },
+    {
+      "bits": 19.698375720627094,
+      "category": "Glyph digit geometry",
+      "domain": 850750,
+      "early": "CHANGES_EARLY",
+      "early_definition": "Same admitted first24-symbol body constraints over the whole domain as G1; BW has all125 charts and rate1 through t23.",
+      "exact_model": "Per body reset x=0; token z=index in abcdefghijklmnopqrstuvwxyz(space)+1; x<-(x+rate*increment)mod83; emit P_g((m*x+q)mod83). All rates1 and increments z except specified. Key m1..82,q0..82,g0..124 (BW0..624). u=floor(g/25),v=floor(g/5)mod5,w=gmod5 for non-BW.",
+      "geometry": "On125 states digits(a,b,c): a+=b+u; then b+=c+v; then c+=a+w, all mod5; iterate this bijection until below83.",
+      "id": "GA",
+      "prediction_body5": "Null-like: predicted not strictly above its fresh null95.",
+      "reason": "A game programmer can move one arrow digit at a time using adjacent digits as small gears."
+    },
+    {
+      "bits": 19.698375720627094,
+      "category": "Glyph digit geometry",
+      "domain": 850750,
+      "early": "CHANGES_EARLY",
+      "early_definition": "Same admitted first24-symbol body constraints over the whole domain as G1; BW has all125 charts and rate1 through t23.",
+      "exact_model": "Per body reset x=0; token z=index in abcdefghijklmnopqrstuvwxyz(space)+1; x<-(x+rate*increment)mod83; emit P_g((m*x+q)mod83). All rates1 and increments z except specified. Key m1..82,q0..82,g0..124 (BW0..624). u=floor(g/25),v=floor(g/5)mod5,w=gmod5 for non-BW.",
+      "geometry": "On125 states: c+=a+w; then b+=c+v; then a+=b+u, all mod5; then(a,b,c)<-(b,c,a); cycle-walk until below83.",
+      "id": "GB",
+      "prediction_body5": "Null-like: predicted not strictly above its fresh null95.",
+      "reason": "Reversing the gear traversal and rotating arrow roles is a distinct plausible implementation."
+    },
+    {
+      "bits": 19.698375720627094,
+      "category": "Letter-indexed steps",
+      "domain": 850750,
+      "early": "CHANGES_EARLY",
+      "early_definition": "Same admitted first24-symbol body constraints over the whole domain as G1; BW has all125 charts and rate1 through t23.",
+      "exact_model": "Per body reset x=0; token z=index in abcdefghijklmnopqrstuvwxyz(space)+1; x<-(x+rate*increment)mod83; emit P_g((m*x+q)mod83). All rates1 and increments z except specified. Key m1..82,q0..82,g0..124 (BW0..624). u=floor(g/25),v=floor(g/5)mod5,w=gmod5 for non-BW.",
+      "geometry": "Unchanged G1 digit-translation chart; increment is z^2 mod83 for A27 token z1..27, rather than z.",
+      "id": "LI",
+      "prediction_body5": "Null-like: predicted not strictly above its fresh null95.",
+      "reason": "A quadratic distance table gives each letter a deterministic unequal step without a free83-table."
+    },
+    {
+      "bits": 22.020303815514456,
+      "category": "Per-body cycle starts and constant step laws",
+      "domain": 4253750,
+      "early": "KEEPS_G1_EARLY",
+      "early_definition": "Same admitted first24-symbol body constraints over the whole domain as G1; BW has all125 charts and rate1 through t23.",
+      "exact_model": "Per body reset x=0; token z=index in abcdefghijklmnopqrstuvwxyz(space)+1; x<-(x+rate*increment)mod83; emit P_g((m*x+q)mod83). All rates1 and increments z except specified. Key m1..82,q0..82,g0..124 (BW0..624). u=floor(g/25),v=floor(g/5)mod5,w=gmod5 for non-BW.",
+      "geometry": "Unchanged G1 chart; g=5*chart+phase, chart0..124,phase0..4. Rate1 before t24; thereafter rate=1+(phase+b) mod5, with zero-based body b. This is a step-wheel start, not a free per-body key.",
+      "id": "BW",
+      "prediction_body5": "G1-like excess may persist but will supply no changed-early family count.",
+      "reason": "A body selector can start a five-setting step wheel at a different notch after the common header."
+    }
+  ],
+  "utc": "2026-11-03T02:24:14.724685+00:00"
+}
