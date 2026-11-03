@@ -25,10 +25,10 @@ def checked_source(src,m,key):
 
 def source_controls():
  clock('stage2_source_before');sf=read(R/'SOURCES.json');rows=[]
- write(R/'SOURCE_CONSTRUCTION_FREEZE.json',dict(before_generation=True,files=files(),seed=969280000,source='Verbatim normalized public prose windows; artificial seams. Six preceding letters are copied so all34 cipher units PLUS preceding3 cipher units have identical relative history/actions. No letter fabrication.',groups=GROUPS,group_order=[0,1,2,4,3],overlap_constraint='Group4 has internal positions34..36 equal to body3 positions59..61, making the later group3 six-letter context consistent in both bodies.',source_sha256=sha(R/'SOURCES.json')))
+ write(R/'SOURCE_CONSTRUCTION_FREEZE.json',dict(before_generation=True,files=files(),seed=969282000,source='Verbatim normalized public prose windows; artificial seams. Six preceding letters are copied so all34 cipher units PLUS preceding3 cipher units have identical relative history/actions. No letter fabrication.',groups=GROUPS,group_order=[0,1,2,4,3],overlap_constraint='Group4 has internal positions34..36 equal to body3 positions59..61, making the later group3 six-letter context consistent in both bodies.',source_sha256=sha(R/'SOURCES.json')))
  for j,m in enumerate(SHORT+RING):
   for ai,alpha in enumerate(['A26','A29','A30P']):
-   A=len(ALPH[alpha]);bid=sf['pilot']['Finnish'if alpha=='A29'else'English'][0];src=packet(alpha,bid,969280000+100*j+ai);key=drawkey(m,A,969290000+100*j+ai);ct=checked_source(src,m,key)
+   A=len(ALPH[alpha]);bid=sf['pilot']['Finnish'if alpha=='A29'else'English'][0];src=packet(alpha,bid,969282000+100*j+ai);key=drawkey(m,A,969292000+100*j+ai);ct=checked_source(src,m,key)
    if m in SHORT:assert short.engine().evaluate(ct,key,m)==src['plaintext']
    else:
     inp=dict(model=m,alphabet=alpha,ciphertext=ct);out=ring.solve(inp);assert any(h['key']==key and h['plaintext']==src['plaintext']for h in out['hits']);ring.compare(inp,out)

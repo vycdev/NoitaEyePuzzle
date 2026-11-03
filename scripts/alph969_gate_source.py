@@ -33,7 +33,13 @@ def packet(alpha,bid,seed):
  def grow(node,start,exclude=()):
   if isinstance(node,int):ids,end,children=[node],min(L[node],OPEN[node]+1),[]
   else:ids,end,children=node
-  part,w=window(end-start,exclude=exclude)
+  if not children and ids==[0]:
+   # The six-letter history starts at22, crossing the24-character opening fork.
+   # Condition the fork letter on the previous two source letters, preserving a
+   # real public three-gram instead of demanding a possibly absent seam trigram.
+   prefix=''.join(pt[0][start-2:start]);sites=[m.start()for m in re.finditer('(?='+re.escape(prefix)+')',text)if m.start()+3<len(text)and text[m.start()+2]not in exclude]
+   assert sites;at=rng.choice(sites)+2;part=text[at:at+1];w=dict(book=bid,alphabet=alpha,offset=at,length=1)
+  else:part,w=window(end-start,exclude=exclude)
   for b in ids:put(b,start,part,w)
   used=[]
   for child in children:used.append(grow(child,end,used))

@@ -1,0 +1,141 @@
+{
+  "alphabet": "A30P",
+  "cell": "H3_A30P",
+  "independent_audits": [
+    {
+      "independence": "Separate chronological initial-face path calculation, independently enumerated keyword routes and action formulas; H3 residue classes tested only if a route-compatible word exists.",
+      "label": "PASS",
+      "legal": 942,
+      "name": "PILOT_H3_A30P_0",
+      "nodes": 32405184,
+      "seconds": 11.18044904099952
+    },
+    {
+      "independence": "Separate chronological initial-face path calculation, independently enumerated keyword routes and action formulas; H3 residue classes tested only if a route-compatible word exists.",
+      "label": "PASS",
+      "legal": 0,
+      "name": "PILOT_H3_A30P_0_NULL",
+      "nodes": 32405184,
+      "seconds": 11.018427166000038
+    },
+    {
+      "independence": "Separate chronological initial-face path calculation, independently enumerated keyword routes and action formulas; H3 residue classes tested only if a route-compatible word exists.",
+      "label": "PASS",
+      "legal": 687,
+      "name": "PILOT_H3_A30P_1",
+      "nodes": 10844928,
+      "seconds": 3.953437333999318
+    },
+    {
+      "independence": "Separate chronological initial-face path calculation, independently enumerated keyword routes and action formulas; H3 residue classes tested only if a route-compatible word exists.",
+      "label": "PASS",
+      "legal": 0,
+      "name": "PILOT_H3_A30P_1_NULL",
+      "nodes": 10844928,
+      "seconds": 3.883321875000547
+    }
+  ],
+  "label": "PILOT_RECOVERS",
+  "model": "H3",
+  "rows": [
+    {
+      "book": 4980,
+      "case": 0,
+      "certified": true,
+      "characters": 1027,
+      "context_copies_pass": 18,
+      "copies_pass": 18,
+      "correct": 1027,
+      "exact": true,
+      "fraction": 1.0,
+      "legal": 942,
+      "null_exhaustive": true,
+      "null_legal": 0,
+      "planted_key": {
+        "A": 30,
+        "mul": 47,
+        "off": 47,
+        "w": [
+          8,
+          24,
+          17,
+          17,
+          27,
+          21
+        ]
+      },
+      "qualifies": true,
+      "residuals": [],
+      "selected_key": {
+        "A": 30,
+        "mul": 47,
+        "off": 47,
+        "w": [
+          2,
+          6,
+          2,
+          5,
+          7,
+          5
+        ]
+      },
+      "tightness": {
+        "all_same_lengths": true,
+        "classes": 1,
+        "guard": "Every complete legal plaintext must be within2% of the first numeric key; if one plaintext class, exact recovery is required.",
+        "label": "TIGHT",
+        "max_selected_distance": 0
+      }
+    },
+    {
+      "book": 2917,
+      "case": 1,
+      "certified": true,
+      "characters": 1027,
+      "context_copies_pass": 18,
+      "copies_pass": 18,
+      "correct": 1027,
+      "exact": true,
+      "fraction": 1.0,
+      "legal": 687,
+      "null_exhaustive": true,
+      "null_legal": 0,
+      "planted_key": {
+        "A": 30,
+        "mul": 1,
+        "off": 27,
+        "w": [
+          25,
+          13,
+          0,
+          11,
+          25,
+          8
+        ]
+      },
+      "qualifies": true,
+      "residuals": [],
+      "selected_key": {
+        "A": 30,
+        "mul": 1,
+        "off": 27,
+        "w": [
+          7,
+          4,
+          0,
+          3,
+          9,
+          0
+        ]
+      },
+      "tightness": {
+        "all_same_lengths": true,
+        "classes": 1,
+        "guard": "Every complete legal plaintext must be within2% of the first numeric key; if one plaintext class, exact recovery is required.",
+        "label": "TIGHT",
+        "max_selected_distance": 0
+      }
+    }
+  ],
+  "seal_sha256": "20575c86e0146d06e2932673c664affd5de9d0bd446938ac999d938f1965133b"
+}
