@@ -20,16 +20,20 @@ def _run(stage):
   target=R/'COLLECTOR928.json'
   if not target.exists():subprocess.run([sys.executable,'-B','scripts/jlp948_collect928.py','--job-root',str(small),'--output',str(target)],check=True)
   c=read(target);row['collection_label']='GATE_FORMAL_PASS_HELD' if c['label']=='A27_GATE_PASS' else 'GATE_FAILS';row['historical_old_engine_937_PRUNE_UNSOUND']=True
- if state=='finished' and current['name']=='a30_speed942_l1':
-  job=Path(current['clone']);base=job/'results/a30_speed_20261102/generated/gate_L1'
+ if state=='finished' and current['name']in ['a30_speed942_l1','a30_l1_r2_948']:
+  job=Path(current['clone']);runtime_relative='results/joint_labelprop_20261102/generated/L1_RUNTIME'if current['name']=='a30_l1_r2_948'else'results/a30_speed_20261102/generated';base=job/runtime_relative/'gate_L1'
   if (base/'RESULT.json').exists():
    previous=R/'L1_DISPATCH.json'
    if previous.exists()and read(previous).get('label')in ['L1_EYE_REQUESTED','EYE_REQUEST_BLOCKED','L1_GATE_FAILS']:
     row.update(read(previous));row['dispatch_reused_no_second_request']=True
    else:
     from jlp948_gdispatch import dispatch
-    row.update(dispatch(job))
+    row.update(dispatch(job,runtime_relative))
   else:row.update(label='STILL_RUNNING',gap='Finished runner has no durable L1 RESULT.json')
+ if current['name']=='a30_speed942_l1'and state=='failed'and (R/'L1_OFFLINE_REQUEST.json').exists():
+  row.update(label='L1_R2_REQUESTED',runtime_precheck_failed=True,repair_request=read(R/'L1_OFFLINE_REQUEST.json'),no_gate_cases_in_initial_attempt=True)
+ if current['name']=='a30_l1_r2_948'and state in ['running','starting']:
+  row.update(label='STILL_RUNNING',gate='L1_R2_OFFLINE_RUNTIME',scientific_package_unchanged=True)
  if current['name']=='l1_eye948':
   if state=='finished':
    result=Path(current['clone'])/'results/joint_labelprop_20261102/generated/L1_RUNTIME/RESULT.json'
@@ -52,7 +56,9 @@ def _run(stage):
   pref='results/a30_speed_20261102/';draft=ROOT/(pref+'REQUEST_DRAFT_L1_R2.json');d=read(draft)
   row['package']=package(d['package'],'925622914b42176fd311d15763fd669396597c61cedc666a26395e8d1faf2dbd')
   target=ROOT/'results/longjob/generated/REQUEST.json'
-  if target.exists() and target.read_bytes()!=draft.read_bytes():row['pending_request']=read(target).get('name')
+  if target.exists():
+   if target.read_bytes()!=draft.read_bytes():row['pending_request']=read(target).get('name')
+   else:row.update(label='L1_R2_REQUESTED',unchanged_request_sha256=sha(target),existing_request_retained_without_rewrite=True)
   else:
    target.parent.mkdir(parents=True,exist_ok=True);target.write_bytes(draft.read_bytes());row['label']='L1_R2_REQUESTED';row['unchanged_request_sha256']=sha(target)
  write(R/(stage+'.json'),row);print(json.dumps({k:row.get(k)for k in ['stage','state','current','label','collection_label']}),flush=True);return row

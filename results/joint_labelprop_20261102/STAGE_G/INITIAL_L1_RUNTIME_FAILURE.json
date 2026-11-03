@@ -1,0 +1,31 @@
+{
+  "label": "RUNTIME_PRECHECK_FAILED_NOT_GATE_FAILURE",
+  "state": "failed",
+  "job": {
+    "name": "a30_speed942_l1",
+    "command": [
+      "/Users/vycdev/eyeloop/venv/bin/python",
+      "-B",
+      "scripts/a30_speed942_longjob.py",
+      "--rule",
+      "L1",
+      "--mode",
+      "all",
+      "--resume"
+    ],
+    "max_hours": 44.0,
+    "workers": 2,
+    "step": 942,
+    "purpose": "",
+    "source": "/Users/vycdev/code/NoitaEyePuzzle-lane3",
+    "accepted": 1793665495,
+    "deadline": 1793823895,
+    "clone": "/Users/vycdev/code/NoitaEyePuzzle-longjob-a30_speed942_l1"
+  },
+  "log": "--- start 2026-11-03T00:25:31Z in /Users/vycdev/code/NoitaEyePuzzle-longjob-a30_speed942_l1\nTraceback (most recent call last):\n  File \"/Users/vycdev/eyeloop/py/lib/python3.12/urllib/request.py\", line 1357, in do_open\n    h.request(req.get_method(), req.selector, req.data, headers,\n  File \"/Users/vycdev/eyeloop/py/lib/python3.12/http/client.py\", line 1386, in request\n    self._send_request(method, url, body, headers, encode_chunked)\n  File \"/Users/vycdev/eyeloop/py/lib/python3.12/http/client.py\", line 1432, in _send_request\n    self.endheaders(body, encode_chunked=encode_chunked)\n  File \"/Users/vycdev/eyeloop/py/lib/python3.12/http/client.py\", line 1381, in endheaders\n    self._send_output(message_body, encode_chunked=encode_chunked)\n  File \"/Users/vycdev/eyeloop/py/lib/python3.12/http/client.py\", line 1141, in _send_output\n    self.send(msg)\n  File \"/Users/vycdev/eyeloop/py/lib/python3.12/http/client.py\", line 1085, in send\n    self.connect()\n  File \"/Users/vycdev/eyeloop/py/lib/python3.12/http/client.py\", line 1520, in connect\n    super().connect()\n  File \"/Users/vycdev/eyeloop/py/lib/python3.12/http/client.py\", line 1051, in connect\n    self.sock = self._create_connection(\n                ^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/vycdev/eyeloop/py/lib/python3.12/socket.py\", line 841, in create_connection\n    for res in getaddrinfo(host, port, 0, SOCK_STREAM):\n               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/vycdev/eyeloop/py/lib/python3.12/socket.py\", line 978, in getaddrinfo\n    for res in _socket.getaddrinfo(host, port, family, type, proto, flags):\n               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nsocket.gaierror: [Errno 8] nodename nor servname provided, or not known\n\nDuring handling of the above exception, another exception occurred:\n\nTraceback (most recent call last):\n  File \"/Users/vycdev/code/NoitaEyePuzzle-longjob-a30_speed942_l1/scripts/a30_speed942_longjob.py\", line 121, in <module>\n    if not (base/'MANIFEST.json').exists():prepare(a.rule,base)\n                                           ^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/vycdev/code/NoitaEyePuzzle-longjob-a30_speed942_l1/scripts/a30_speed942_longjob.py\", line 38, in prepare\n    verify(rule);prepare_start=time.monotonic();cfg=read(R/f'GATE_CONFIG_{rule}.json');ensure_runtime(cfg);assert not (base/'MANIFEST.json').exists(),'COHORT_ALREADY_EXISTS'\n                                                                                       ^^^^^^^^^^^^^^^^^^^\n  File \"/Users/vycdev/code/NoitaEyePuzzle-longjob-a30_speed942_l1/scripts/a30_speed942_longjob.py\", line 33, in ensure_runtime\n    if not raw.exists():raw.write_bytes(urllib.request.urlopen(book['url'],timeout=60).read())\n                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/vycdev/eyeloop/py/lib/python3.12/urllib/request.py\", line 215, in urlopen\n    return opener.open(url, data, timeout)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/vycdev/eyeloop/py/lib/python3.12/urllib/request.py\", line 515, in open\n    response = self._open(req, data)\n               ^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/vycdev/eyeloop/py/lib/python3.12/urllib/request.py\", line 532, in _open\n    result = self._call_chain(self.handle_open, protocol, protocol +\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/vycdev/eyeloop/py/lib/python3.12/urllib/request.py\", line 492, in _call_chain\n    result = func(*args)\n             ^^^^^^^^^^^\n  File \"/Users/vycdev/eyeloop/py/lib/python3.12/urllib/request.py\", line 1405, in https_open\n    return self.do_open(http.client.HTTPSConnection, req,\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/vycdev/eyeloop/py/lib/python3.12/urllib/request.py\", line 1360, in do_open\n    raise URLError(err)\nurllib.error.URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>\n--- end 2026-11-03T00:26:01Z rc=1 state=failed\n",
+  "manifest_exists": false,
+  "gate_cases_generated": 0,
+  "reason": "Missing frozen public books; sandbox DNS/network unavailable. No plant or null case was generated or fitted.",
+  "previous_failed_setup_seconds": 30,
+  "repair": "Exact public hashes provisioned in owned generated/L1_RUNTIME;path-only host calls unchanged942functions;51packagepins preserved."
+}
