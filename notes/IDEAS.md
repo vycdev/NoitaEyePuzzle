@@ -21984,3 +21984,16 @@ The alphabet sweep found that the tested cumulative machines already accept no-s
 |2026-11-03 / Tier1 / 967-short|Six short rules × three alphabets;72 catalogue tuples,18 known full-text controls,36 cost calls.|15 complete under3s cost calls per cell pair;3cost-capped cells;18REQUEST_DRAFT only, no gate/Eye.|Four-cell mismatch admission already filled; copied delayed3 contexts need full-frame source control. [Report](ALPHABET_SWEEP_20261103.md).|
 
 NEXT: Test A26/A27 mismatch on the four keyword-deck ring machines with fresh prose, then conditionally gate their no-space ports under a new frozen admission.
+
+
+<!-- step968-fold notes/pending/step969_IDEAS_ROWS.md sha256:4b9bc7b9737b4d30d3d6fc0f31bd79e34dd4ca217188f0323c4b58985a9306a4 -->
+# Step969 pending Tier1 rows
+
+Six A30P short-rule cells are already settled by the empty A30 searches; twenty-four cells remain uncovered, and the M62 mismatch test gives 137/144 early deaths inside matched-null ranges. Twenty-nine numerical gates pass and K1/A29 is LEGALITY_LOOSE; the twenty-three new Eye attempts are held because the required M66 source inventory is unavailable through allowed paths.
+
+|Idea|Tier|Status|Evidence and limits|
+|---|---|---|---|
+|new1323 alphabet sweep part2|1|6 COVERED /24 NOT_COVERED; Eye DEFERRED|Thirty assigned-base zero witnesses; additional six A30P short-rule identities in old A30 grids, 48 full-base plants; M62 mismatch 137/144. Numerical gates 29/30; K1/A29 LEGALITY_LOOSE; no new Eye access because M66 freshness cannot be certified. notes/ALPHABET_SHORTRULE_20261103.md and results/alphabet2_969_20261103/.|
+|new1303 short-rule part|1|SOURCE_CONSTRUCTION_PASS; numerical gates 18/18; 12 newly uncovered held|Condition 6 preceding plaintext letters to prove 18 shifted 34-unit ciphertext copies including context of 3. Every short gate is 4/4 exact; six A30P cells inherit 954/948 EYE_EMPTY and get no new Eye run. No new cipher SIGNAL or Tier2 credit.|
+
+NEXT: After the joint job, certify M66 source freshness and execute the 23 held uncovered passing step 969 Eye cells under a new pushed execution freeze.
