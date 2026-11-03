@@ -1,5 +1,6 @@
 """Marathon64 literal keyword machines; synthetic/target-agnostic."""
 from m64_pin_common import *
+from functools import lru_cache
 IDS=['AL','BE','TR','WH','HE','EN','JE','VI','PF','BR','M94','REG','OUT','WD','SC','PAIR']
 SURV=IDS[:10]
 BANK=list(range(0,81,3));OTHER=[i for i in range(83)if i not in BANK]
@@ -59,6 +60,7 @@ def rankmove(m,d,r,k,n):
   if col==cc:row=(row-1)%h
   return row*w+col
  raise ValueError(m)
+@lru_cache(None)
 def action(m,d,r):
  p=list(range(83))
  for group in [BANK,OTHER]:
@@ -67,7 +69,7 @@ def action(m,d,r):
 def encode(m,key,pt):
  u,v,d,q=key;D0=deck(u,v);A=order(u,v);out=[]
  for text in pt:
-  D=D0[q:]+D0[:q];row=[];prev=0
+  D=D0[q:]+D0[:q];row=[];prev=0;pos=q
   if m=='PAIR':
    for j in range(0,len(text),2):
     pair=[A.index(ABC.index(c))for c in text[j:j+2]]
@@ -87,7 +89,7 @@ def encode(m,key,pt):
    elif m=='OUT':
     y=D[3*r];row.append(y);z=1+(y+d)%82;D=D[z:]+D[:z]
    elif m=='WD':
-    distance=(r-prev)%27 or 27;prev=r;q=(q+distance+distance//(2+d))%83;row.append(D0[q])
+    distance=(r-prev)%27 or 27;prev=r;pos=(pos+distance+distance//(2+d))%83;row.append(D0[pos])
    elif m=='SC':
     row.append(D[(r+d)%10]);
     if r>=8:row.append(D[(r//10+10+d)%83])
@@ -95,9 +97,16 @@ def encode(m,key,pt):
   out.append(row)
  return out
 def decode(m,key,ct):
- assert m in SURV
+ assert m in SURV+['WD']
  u,v,d,q=key;D0=deck(u,v);letters=order(u,v);out=[]
  for body in ct:
+  if m=='WD':
+   pos=q;prev=0;text=[];allowed={z+z//(2+d):z for z in range(1,28)}
+   for y in body:
+    x=D0.index(y);distance=allowed.get((x-pos)%83)
+    if distance is None:return None
+    prev=(prev+distance)%27;pos=x;text.append(ABC[letters[prev]])
+   out.append(''.join(text));continue
   D=D0[q:]+D0[:q];text=[]
   for y in body:
    site=D.index(y)
@@ -105,3 +114,5 @@ def decode(m,key,ct):
    r=site//3;text.append(ABC[letters[r]]);P=action(m,d,r);D=[D[i]for i in P]
   out.append(''.join(text))
  return out
+
+def rate(m,g,b,t):return 1
