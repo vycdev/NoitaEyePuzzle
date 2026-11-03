@@ -1,0 +1,7 @@
+# Marathon69 single whole-domain Eye run
+
+Pushed freeze and passing owner gate are prerequisites per proposal. Read the933 framed packet only after the pushed freeze; if its local cache is absent, use the exact933 adapter on the raw public messages once, authenticate raw b91075cf and framed92163ee3, drop c0, check9lengths/83labels/no-doubles/36forks. No other framing is permitted.
+
+Before each parent sweep construct and independently certify4Eye-parent nulls at seeds986900000+4j+i, where j is the selected-order index; preserve per-body histograms, opening/fork values, no adjacent doubles, rich shifted isomorphs and their borders. Sweep each on aWwindow chosen uniformly by its seed. A null survivor is EYE_LOOSE and blocks that parent.
+
+For every passing proposal in FREEZE986 order, sweep the entire paid half-open integer domain and identity naming exactly once. Key legality alone accepts complete1027-letter9reset texts; no crib, source, scorer or repair. Seal outputs, then independently decode and re-encrypt every survivor and print the full text. EYE_EMPTY means the complete domain yielded zero; EYE_PARTIAL gives exact covered ranges and draft remainder; EYE_LOOSE means a null/extra survivor; a sole valid survivor is EYE_CANDIDATE requiring Tier2. No new parent sweep starts after3h20; stop at an exact native checkpoint if awake/machine closeout reserves require it. No retry or changed convention is authorized.

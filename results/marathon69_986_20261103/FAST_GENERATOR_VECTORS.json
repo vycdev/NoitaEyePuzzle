@@ -1,0 +1,72 @@
+{
+  "code_sha256": "18fbc9498ee3ae5e1afd9ecf0c26a6c4508f9e75bea308b4b60527e3452cd486",
+  "label": "PASS",
+  "msvc_quotient": {
+    "covers_all32bit_initializations": true,
+    "domain": [
+      0,
+      2147483648
+    ],
+    "proof": "If xprime=x+2^31mod2^32, multiplication by odd214013 preserves this difference and adding2531011 cancels. Output(x)=bits16..30 discards bit31. Inductively all draws, shuffled decks, child seeds and actions agree for every message. Each representative has one omitted seed equivalent for all possible plaintexts, not merely this packet."
+  },
+  "rows": [
+    {
+      "generator": 0,
+      "output10000": 1043618065,
+      "seed": 1
+    },
+    {
+      "generator": 1,
+      "output10000": 399268537,
+      "seed": 1
+    },
+    {
+      "generator": 2,
+      "output10000": 4123659995,
+      "seed": 5489
+    },
+    {
+      "generator": 4,
+      "outputs": [
+        1553932502,
+        2204218161,
+        4007176482,
+        3938977656,
+        3578100110
+      ],
+      "seed": 12345
+    },
+    {
+      "generator": 5,
+      "outputs": [
+        41,
+        18467,
+        6334,
+        26500,
+        19169
+      ],
+      "seed": 1
+    },
+    {
+      "generator": 3,
+      "outputs_checked": 1000,
+      "seed": 0
+    },
+    {
+      "generator": 3,
+      "outputs_checked": 1000,
+      "seed": 1
+    },
+    {
+      "generator": 3,
+      "outputs_checked": 1000,
+      "seed": 986180000
+    },
+    {
+      "generator": 3,
+      "outputs_checked": 1000,
+      "seed": 4294967295
+    }
+  ],
+  "sweep_binary_sha256": "426ee9ec1c72655a4b0e0e7618905821ad42d2c564b2eefe017e44f85279e4d8"
+}

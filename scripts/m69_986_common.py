@@ -28,7 +28,7 @@ def used():return sum(json.loads(s)['seconds']for s in(R/'MACHINE.jsonl').read_t
 
 def clock(stage,**kw):
  now=datetime.datetime.now(datetime.timezone.utc);elapsed=(now-START).total_seconds();assert elapsed<14400,'4h awake limit'
- row=dict(stage=stage,utc=now.isoformat(),awake_seconds=elapsed,machine_seconds=used(),**kw)
+ row=dict(stage=stage,utc=now.isoformat(),awake_seconds=elapsed,machine_seconds=used(),owned_pid=os.getpid(),**kw)
  with(R/'CLOCK.jsonl').open('a')as f:f.write(canon(row)+'\n')
  print(canon(row),flush=True);return row
 
