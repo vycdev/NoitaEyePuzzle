@@ -10,6 +10,11 @@
       "issue": "B3 freeze push rejected while H2 collector updated shared task clock; rebase required clean tracked metadata",
       "repair": "H2 committed all task metadata; serialized pull/rebase and push then succeeded, carrying both freezes at5841a150; B3 test had not started",
       "scientific_effect": false
+    },
+    {
+      "issue": "One-off A27 published-table writer syntax error before any write",
+      "repair": "Corrected conditional whitespace and wrote the metadata table; final AST and saved-output checks cover the report helper",
+      "scientific_effect": false
     }
   ]
 }
