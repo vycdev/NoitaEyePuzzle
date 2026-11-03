@@ -1,0 +1,92 @@
+{
+  "arithmetic": "2*2h + 12*2h + 5*2h + 2h = 40h. Per complete menu, a 2h allocation leaves 7200 - measured_decoy_overhead seconds for the true entry and any hard false entries.",
+  "blocked_until": "Joint long job releases slot; this is an unsubmitted pricing receipt, not a job request.",
+  "cell": {
+    "A": 27,
+    "rule": "H3"
+  },
+  "eye_access": false,
+  "gate_credit": 0,
+  "growth": [
+    {
+      "node_rate_growth": [
+        10.688888888888888
+      ],
+      "plant": "H3_A27_0",
+      "runs": [
+        {
+          "cap": 60,
+          "depth": 199,
+          "exhaustive": false,
+          "nodes": 138240,
+          "seconds": 60.5045,
+          "status": "UNKNOWN"
+        },
+        {
+          "cap": 600,
+          "depth": 199,
+          "exhaustive": false,
+          "nodes": 1477632,
+          "seconds": 600.429,
+          "status": "UNKNOWN"
+        }
+      ]
+    },
+    {
+      "node_rate_growth": [
+        10.105633802816902
+      ],
+      "plant": "H3_A27_1",
+      "runs": [
+        {
+          "cap": 60,
+          "depth": 206,
+          "exhaustive": false,
+          "nodes": 145408,
+          "seconds": 60.1828,
+          "status": "UNKNOWN"
+        },
+        {
+          "cap": 600,
+          "depth": 211,
+          "exhaustive": false,
+          "nodes": 1469440,
+          "seconds": 600.195,
+          "status": "UNKNOWN"
+        }
+      ]
+    }
+  ],
+  "machine_hours": 40,
+  "menu_entries": 4608,
+  "name": "new1327",
+  "null_scope": "The actual required null work cannot be inferred from four sampled wrong cribs. Sealed 2x companions are replayed separately.",
+  "observed_four_wrong_mean_seconds": 0.019808562252364936,
+  "optimistic_menu_wrong_overhead_seconds": 91.25804629664526,
+  "optimistic_true_allowance_within_two_hours_seconds": 7108.741953703355,
+  "prior_allocation_hours": {
+    "conditional_eye_five_menus": 10,
+    "gate_12_menu_calls": 24,
+    "pilot_two_truths": 4,
+    "recount_reserve": 2
+  },
+  "reallocated_capacity": {
+    "all_menu_decoy_seconds": 1733.90287963626,
+    "all_null_search_reserve_seconds": 6.269771250037593,
+    "arithmetic": "(144000 -7200 -19*menu_decoy_cost -12*1.5*observed_null_max)/7",
+    "delivery_reserve_seconds": 7200,
+    "hard_truth_calls": 7,
+    "interpretation": "Capacity ceiling only. Censored600-second measurements and unknown remaining joint-tree size do not establish completion inside this ceiling.",
+    "menu_calls": 19,
+    "null_calls": 12,
+    "null_reserve_multiplier": 1.5,
+    "observed_matched_null_max_seconds": 0.3483206250020885,
+    "per_hard_truth_hours": 5.359516958298164,
+    "per_hard_truth_seconds": 19294.26104987339,
+    "remaining_for_truth_seconds": 135059.8273491137
+  },
+  "reason": "No TIGHT_1X cell or exhaustively recovered1x truth. The reallocated40h budget could fund the computed hours per hard truth, but no measured remaining-work fraction supports a completion forecast inside it. NO_GO is an unsupported-price decision; recovery and the cipher family remain UNKNOWN.",
+  "status": "NO_GO",
+  "submitted": false,
+  "workers": 1
+}
