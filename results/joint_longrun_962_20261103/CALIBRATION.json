@@ -1,0 +1,177 @@
+{
+  "easy_instances_completed": 4,
+  "easy_native_power_label": "FORECAST_UNRELIABLE",
+  "engineering": {
+    "failure": "two generic600sUNKNOWN; third engineering native wrapper rejected illegal support as an error; fixed to exact UNSAT before formal power checks",
+    "label": "FORECAST_UNRELIABLE",
+    "rows": [
+      {
+        "input": {
+          "bytes": 53903,
+          "path": "/Users/vycdev/code/NoitaEyePuzzle-lane3/results/joint_longrun_962_20261103/generated/inputs/calibration0.json",
+          "sha256": "de15e696fa9e9b307d7202a538cf3a3469cdee540e3ab52e1b2b47c8530fcb2d"
+        },
+        "output": {
+          "bytes": 424,
+          "path": "/Users/vycdev/code/NoitaEyePuzzle-lane3/results/joint_longrun_962_20261103/generated/outputs/calibration0.json",
+          "sha256": "a52d50a59804055b9e18cfe4e0cd9a466db5ba2186e914bc23da8acdf6f85fd5"
+        },
+        "seconds": 600.070445917001,
+        "status": "UNKNOWN",
+        "tag": "calibration0"
+      },
+      {
+        "input": {
+          "bytes": 54250,
+          "path": "/Users/vycdev/code/NoitaEyePuzzle-lane3/results/joint_longrun_962_20261103/generated/inputs/calibration1.json",
+          "sha256": "ec4e03095676dbff6c161aa936b40bcf3f534634993a21df7f3fa2fe4d701621"
+        },
+        "output": {
+          "bytes": 425,
+          "path": "/Users/vycdev/code/NoitaEyePuzzle-lane3/results/joint_longrun_962_20261103/generated/outputs/calibration1.json",
+          "sha256": "faeafe51e37d9240f488208c5067ae2898bac787c3a8f591a8d8ec9577969cd8"
+        },
+        "seconds": 600.0486570840003,
+        "status": "UNKNOWN",
+        "tag": "calibration1"
+      }
+    ]
+  },
+  "label": "FORECAST_UNRELIABLE",
+  "reason": "Generic partial-label SMT calibration was capped; easier native supplied-component timing cannot establish reliability for generic unknown-bank SMT arms. No FITS claim or gate request. The original null sample consumed98.6% of work and is explicitly invalid under the10% rule; a fourth easier supply instance is included without regrading the failed original.",
+  "rows": [
+    {
+      "calibrated": false,
+      "factor_error": 16.618684510120424,
+      "forecast": {
+        "build_seconds": 0,
+        "capped": 0,
+        "capped_fraction": 0.0,
+        "estimate_seconds": 0.0028833785231654474,
+        "mean_seconds": 3.4739500279101776e-05,
+        "population": 83,
+        "reliable_censoring": true,
+        "sample_count": 4,
+        "scope": "one-level Knuth/HT exhaustive origin-cube sum; statistical80% upper, not worst-case guarantee",
+        "sd_seconds": 1.1865979429035045e-05,
+        "upper80_seconds": 0.003356319395725768
+      },
+      "independently_verified_witnesses": 1,
+      "input": {
+        "bytes": 53899,
+        "path": "/Users/vycdev/code/NoitaEyePuzzle-lane3/results/joint_longrun_962_20261103/generated/formal/inputs/power_plant0.json",
+        "sha256": "54caedbd2cf2f3315a764612e73d8879a21aa22ee0b4e48fb5103ee49335bbf7"
+      },
+      "measured_full_seconds": 0.04791795799974352,
+      "output": {
+        "bytes": 15782,
+        "path": "/Users/vycdev/code/NoitaEyePuzzle-lane3/results/joint_longrun_962_20261103/generated/formal/outputs/power_plant0.json",
+        "sha256": "865f9ed203da8bfb81986fdf0ab485e5cd0e5f5bd7bc0ffab2abbd1adcf46030"
+      },
+      "sampled_work_fraction": 0.003174697044881756,
+      "seconds": 3.1124725000008766,
+      "status": "FORECAST",
+      "tag": "power_plant0"
+    },
+    {
+      "calibrated": false,
+      "factor_error": 17.213952216446824,
+      "forecast": {
+        "build_seconds": 0,
+        "capped": 0,
+        "capped_fraction": 0.0,
+        "estimate_seconds": 0.0029386772639554692,
+        "mean_seconds": 3.5405750168138184e-05,
+        "population": 83,
+        "reliable_censoring": true,
+        "sample_count": 4,
+        "scope": "one-level Knuth/HT exhaustive origin-cube sum; statistical80% upper, not worst-case guarantee",
+        "sd_seconds": 1.3901504587450724e-05,
+        "upper80_seconds": 0.0034927478106650633
+      },
+      "independently_verified_witnesses": 1,
+      "input": {
+        "bytes": 53896,
+        "path": "/Users/vycdev/code/NoitaEyePuzzle-lane3/results/joint_longrun_962_20261103/generated/formal/inputs/power_plant1.json",
+        "sha256": "ba7a029bc3ec5c2b96e3f859958cd569377df678b2f5af8279c01ec6cb878adf"
+      },
+      "measured_full_seconds": 0.050586250001288136,
+      "output": {
+        "bytes": 15784,
+        "path": "/Users/vycdev/code/NoitaEyePuzzle-lane3/results/joint_longrun_962_20261103/generated/formal/outputs/power_plant1.json",
+        "sha256": "f251a4142cb3bc4e7981c8045acaab020536b4c1697488b82b3967aa2bc722b7"
+      },
+      "sampled_work_fraction": 0.0030500580589720465,
+      "seconds": 2.963773499999661,
+      "status": "FORECAST",
+      "tag": "power_plant1"
+    },
+    {
+      "calibrated": false,
+      "factor_error": 19.035251669074032,
+      "forecast": {
+        "build_seconds": 0,
+        "capped": 0,
+        "capped_fraction": 0.0,
+        "estimate_seconds": 1.027659291715736,
+        "mean_seconds": 0.01238143724958718,
+        "population": 83,
+        "reliable_censoring": true,
+        "sample_count": 4,
+        "scope": "one-level Knuth/HT exhaustive origin-cube sum; statistical80% upper, not worst-case guarantee",
+        "sd_seconds": 0.024685154763011308,
+        "upper80_seconds": 2.011532447971032
+      },
+      "independently_verified_witnesses": 1,
+      "input": {
+        "bytes": 53872,
+        "path": "/Users/vycdev/code/NoitaEyePuzzle-lane3/results/joint_longrun_962_20261103/generated/formal/inputs/power_null.json",
+        "sha256": "bbfe7e551406905180886137880f7dca2699ff805dacf0af7aa7be644dfc131d"
+      },
+      "measured_full_seconds": 0.05398716600029729,
+      "output": {
+        "bytes": 15686,
+        "path": "/Users/vycdev/code/NoitaEyePuzzle-lane3/results/joint_longrun_962_20261103/generated/formal/outputs/power_null.json",
+        "sha256": "51a195cf95f4c37ae32609264c9fe2616df696b80edf0ea1d528fda9c9d8b753"
+      },
+      "sampled_work_fraction": 0.9858801441852061,
+      "seconds": 3.2301463340008922,
+      "status": "FORECAST",
+      "tag": "power_null"
+    },
+    {
+      "calibrated": false,
+      "factor_error": 15.770433949152387,
+      "forecast": {
+        "build_seconds": 0,
+        "capped": 0,
+        "capped_fraction": 0.0,
+        "estimate_seconds": 0.0029551527973126213,
+        "mean_seconds": 3.560425057003158e-05,
+        "population": 83,
+        "reliable_censoring": true,
+        "sample_count": 4,
+        "scope": "one-level Knuth/HT exhaustive origin-cube sum; statistical80% upper, not worst-case guarantee",
+        "sd_seconds": 1.3413176400140196e-05,
+        "upper80_seconds": 0.0034897601079376048
+      },
+      "input": {
+        "bytes": 53520,
+        "path": "/Users/vycdev/code/NoitaEyePuzzle-lane3/results/joint_longrun_962_20261103/generated/formal/inputs/power_plant0_knowntext.json",
+        "sha256": "15dceca4d024f02340c4ba664c53c5908ee956086de7394a1da3291a3bd338f5"
+      },
+      "measured_full_seconds": 0.04660404199967161,
+      "output": {
+        "bytes": 15804,
+        "path": "/Users/vycdev/code/NoitaEyePuzzle-lane3/results/joint_longrun_962_20261103/generated/formal/outputs/power_plant0_knowntext.json",
+        "sha256": "15f82d9b02cc8a63fb34d2ad14f47c301b9d94831872f39c1abe4ce41fd409c0"
+      },
+      "sampled_work_fraction": 0.0033706089555747888,
+      "seconds": 2.7557387500000914,
+      "status": "FORECAST",
+      "supply": "fullplaintext+labels+actions+relative readers, absolute origin free",
+      "tag": "power_plant0_knowntext"
+    }
+  ],
+  "valid_sample_work_instances": 3
+}

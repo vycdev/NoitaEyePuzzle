@@ -1,0 +1,89 @@
+{
+  "amendment1": {
+    "old_protocol_sha256": "5ae096f7f5e2a93133a1c79772217ce652c7ad0051deff62ae5af6b03c5308bd",
+    "reason": "PG30156 is music score, not a natural-prose book; no plant1 or null generated and no recovery called",
+    "replacement": "PG30158",
+    "unchanged": "model,seeds,arms,budgets,forecaster,plant0",
+    "utc": "2026-11-03T04:36:25.878027+00:00"
+  },
+  "amendment2": {
+    "old_null_pin": {
+      "bytes": 25272,
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane3/results/joint_longrun_962_20261103/generated/inputs/null.json",
+      "sha256": "cdf763e7190b75afbe1dcb8b6ec5e0cc06ccc0eb7b63fe193814f161865c140a"
+    },
+    "old_protocol_sha256": "cfd074a832cd31400b3c9ea41d4caa2605e0bd9af0fb77fe9d1f8462f4707f9f",
+    "reason": "924 kernel null retains unrestricted random initial deck; affine prior is planted only for the two plants. Correct overbroad affine-null implementation before any null calibration or recovery. Plant packets unchanged.",
+    "utc": "2026-11-03T04:39:12.952099+00:00"
+  },
+  "amendment3": {
+    "native_calibration_specialization": "all labels/actions/relative readers reduce exactly to83 fixedbank native calls; generic .75 attempt retained asUNKNOWN, never regraded",
+    "old_protocol_sha256": "5e2963ec8e4a76eb58706513878cbc8d8c54e9e62570db81e6a2a3dc5e4fd71d",
+    "reason": "Budget allocation before first unknown-key recovery: generic calibration consumed its600s cap; retain80machine minutes for eight direct attempts and reserve wrong-naming/cube calls within150. All caps are upper limits.",
+    "utc": "2026-11-03T04:48:57.051086+00:00"
+  },
+  "arms": {
+    "A": "all true actions supplied, no labels/crib/readers/origin",
+    "K": "all plaintext; labels/actions/readers/origin free, no affine restriction",
+    "KL": "whole plaintext supplied, affine initial D prior; actions/readers/origin free",
+    "L": "true affine D supplied, no crib; actions/readers/origin free"
+  },
+  "awake_cap_seconds": 12600,
+  "before_generation": true,
+  "books": [
+    30155,
+    30158,
+    30157
+  ],
+  "controls": [
+    "948 R0 canonicalSHA3a74b91a4f5404532c95739624897e151d335804276963f60d6439523381ac48 exact",
+    "independent18/18 ciphertext relation checks,context3 and36forks before any solve",
+    "every supply consistent with truth, truth cube known to be present without supplying origin",
+    "three injected faults rejected"
+  ],
+  "direct_caps_seconds": {
+    "A": 600,
+    "K": 600,
+    "KL": 600,
+    "L": 600
+  },
+  "direct_total_max_seconds": 4800,
+  "forecaster": {
+    "calibration": "three easy fullsize instances: plant0 .75 labels+allactions+relative readers, plant1 fullD+allactions+relative readers, null fullD+allactions+relative readers; true origin withheld; sample8/83 origins first, full83 fresh-solver origin cubes afterwards; each full<=600s; every prediction withinfactor3 required",
+    "call_cap_seconds": 35,
+    "cap_seconds": 1,
+    "estimate": "Horvitz-Thompson/Knuth one-level total =83*sample mean, plus measured build; one-sided80% Student-t upper on mean (finite population correction); sample dispersion and censoring reported; no formal worst-case guarantee",
+    "full_sweep": "true L time +6805*mean wrong L time; wrong capped runs individually cube forecast; 80% uncertainty bound required; bothplants andnull needed for gate",
+    "sample_size": 8,
+    "seed": 962300000,
+    "split": "origin=read[0], exactly83 disjoint exhaustive cubes; other decisions free",
+    "unreliable": ">20% capped cubes OR failed calibration OR >10% work sample on calibration OR incomplete cube sample"
+  },
+  "frozen_utc": "2026-11-03T04:34:03.071877+00:00",
+  "gate_rule": "only reliable L full6806sweep fitsbothplants andnull; require98%pluscertifiedequivalence; no Eye fit inStages1-4",
+  "initial_deck_prior": "Plants D[p]=(a*p+b)%83,a=1..82,b=0..82;6806 namings. Kernel null retains924 random D.",
+  "machine_cap_seconds": 9000,
+  "model": "948 I_ARC: N83 A27, emit rolling reader index; rotate -1 then delayed t-3 letter action, exactly3 disjoint swaps in each X14/Y13; reset9bodies; 18 passage equality classes plus36 openingforks",
+  "naming_seeds": [
+    962110000,
+    962110001,
+    962180000
+  ],
+  "null": "924 kernel: different public prose with context3 repair, independent legal randomactions/readers/random D; operational negative, itself within unknown model; donor supplied records for conditional supplied arms",
+  "sealing": "all production outputs SHA sealed before answer grading; same-executor procedural separation",
+  "seeds": [
+    962100000,
+    962100001,
+    962170000
+  ],
+  "solver": "owned948 SMT exact model for unknownbank arms; byte-identical948 native for R0; copied independent935 physical checker for every witness",
+  "source": "unchanged924 three-context copied-field natural prose; new public PG30155/30158/30157; segmented, seams may be broken",
+  "workers": 2,
+  "wrong_affine": {
+    "cap_seconds": 60,
+    "exclude_true": true,
+    "per_plant": 20,
+    "seed": 962200000,
+    "uniform_without_replacement": true
+  }
+}
