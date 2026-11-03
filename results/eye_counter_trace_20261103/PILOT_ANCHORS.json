@@ -1,0 +1,41 @@
+{
+  "status": "FAILED_TO_ESTABLISH_PILOT_WITHIN_45_MINUTE_BUDGET",
+  "final_pass": false,
+  "ghidra_anchor_exports": 0,
+  "required_anchor_groups": 6,
+  "anchors": [
+    {
+      "anchor": "placement function and signed Game+b8 positive gate",
+      "status": "NOT_EXPORTED_OR_VERIFIED_BY_GHIDRA"
+    },
+    {
+      "anchor": "Game singleton getter",
+      "status": "NOT_EXPORTED_OR_VERIFIED_BY_GHIDRA"
+    },
+    {
+      "anchor": "constructor zero of Game+b8",
+      "status": "NOT_EXPORTED_OR_VERIFIED_BY_GHIDRA"
+    },
+    {
+      "anchor": "west done-byte writer set",
+      "status": "NOT_EXPORTED_OR_VERIFIED_BY_GHIDRA"
+    },
+    {
+      "anchor": "east done-byte writer set",
+      "status": "NOT_EXPORTED_OR_VERIFIED_BY_GHIDRA"
+    },
+    {
+      "anchor": "NEW_GAME_PLUS_COUNT binding to 0xe41138",
+      "status": "NOT_EXPORTED_OR_VERIFIED_BY_GHIDRA"
+    }
+  ],
+  "fresh_pilot_start_utc": "2026-11-03T19:21:24.617106+00:00",
+  "stopped_utc": "2026-11-03T20:06:25.044212+00:00",
+  "outer_returncode": 124,
+  "outer_timeout_seconds": 2700,
+  "analysis_timeout_seconds_requested": 2400,
+  "result": "Auto-analysis did not yield to the export script before the outer cutoff; no auto-analysis timing summary or anchor files were produced. RTTI and type-archive messages were logged.",
+  "settings_correction_after_anchor_miss": "Not possible inside the pilot window: no anchor results arrived before its 45-minute cap. The earlier missing native component was built during Stage 0, not counted as a passed anchor.",
+  "stage_2_and_3_rule": "Stop the full trace and go to Stage 5; obeyed.",
+  "targeted_capstone_checks": "Recorded separately; cannot substitute for this failed Ghidra pilot."
+}

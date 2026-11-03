@@ -1,0 +1,59 @@
+{
+  "status": "CONDITIONAL_GATE_KNOWN_COMPLETE_LIFECYCLE_UNKNOWN",
+  "claims": [
+    {
+      "claim": "Game singleton construction sets the field to zero.",
+      "label": "PROVED",
+      "evidence_or_limit": "Known getter/constructor byte replay in both builds."
+    },
+    {
+      "claim": "The placement function returns when the signed field is greater than zero.",
+      "label": "PROVED",
+      "evidence_or_limit": "Known getter call, dword compare and JG replay in both builds."
+    },
+    {
+      "claim": "Zero and negative values pass this one integer gate.",
+      "label": "PROVED",
+      "evidence_or_limit": "CMP dword,0 followed by signed JG."
+    },
+    {
+      "claim": "Which non-constructor paths set or reset the field, and to which values.",
+      "label": "UNKNOWN",
+      "evidence_or_limit": "Full writer/copy/serialization/Lua/config census was gated off."
+    },
+    {
+      "claim": "New game, death, restart, New Game+, mods, save/load, world reload, pause/menu field lifecycle.",
+      "label": "UNKNOWN",
+      "evidence_or_limit": "Constructor allocation is not proof of each named entry event."
+    },
+    {
+      "claim": "An ordinary unmodded run can reach this gate with a positive field value.",
+      "label": "UNKNOWN",
+      "evidence_or_limit": "No complete writer or lifecycle proof."
+    },
+    {
+      "claim": "A positive value suppresses that whole placement call, rather than selecting a different stored Eye message.",
+      "label": "PROVED",
+      "evidence_or_limit": "Conditional path in historical placement trace, same pinned executables; gate precedes the placement loop."
+    },
+    {
+      "claim": "The side caller still marks its done byte after placement returns, including early return.",
+      "label": "PROVED",
+      "evidence_or_limit": "Historical caller trace and targeted known done-byte store replay; complete reset dispatch remains unknown."
+    },
+    {
+      "claim": "All nine Eyes coexist in every ordinary run.",
+      "label": "UNKNOWN",
+      "evidence_or_limit": "This audit has not established runtime field values or all placement outcomes."
+    },
+    {
+      "claim": "This counter supplies a new ciphertext, decoding order, or reason to remove one published message.",
+      "label": "UNKNOWN",
+      "evidence_or_limit": "No such mechanism was established; no Eye ciphertext was extracted or decoded."
+    }
+  ],
+  "ordinary_unmodded_positive_value": "UNKNOWN",
+  "live_watch_needed": true,
+  "cipher_experiments": 0,
+  "readable_eye_plaintext": false
+}

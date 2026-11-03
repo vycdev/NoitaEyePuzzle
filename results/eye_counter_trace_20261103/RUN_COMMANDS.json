@@ -1,0 +1,43 @@
+{
+  "provision": "python scripts/eye_counter_trace_20261103/provision.py (only with a fresh owner-authorized window; uses committed official pins)",
+  "pilot_actual": {
+    "cmd": [
+      "/Users/vycdev/code/NoitaEyePuzzle/results/eye_counter_trace_20261103/generated/tools/ghidra_12.2_PUBLIC/support/analyzeHeadless",
+      "/Users/vycdev/code/NoitaEyePuzzle/results/eye_counter_trace_20261103/generated/projects",
+      "counter_october_native",
+      "-max-cpu",
+      "1",
+      "-scriptPath",
+      "/Users/vycdev/code/NoitaEyePuzzle/scripts/eye_counter_trace_20261103",
+      "-log",
+      "/Users/vycdev/code/NoitaEyePuzzle/results/eye_counter_trace_20261103/generated/october_ghidra.log",
+      "-scriptlog",
+      "/Users/vycdev/code/NoitaEyePuzzle/results/eye_counter_trace_20261103/generated/october_scripts.log",
+      "-import",
+      "/Users/vycdev/code/NoitaEyePuzzle/results/eye_counter_trace_20261103/generated/oct2020/noita.exe",
+      "-preScript",
+      "CounterOptions.java",
+      "-analysisTimeoutPerFile",
+      "2400",
+      "-postScript",
+      "CounterExport.java",
+      "/Users/vycdev/code/NoitaEyePuzzle/results/eye_counter_trace_20261103/generated/october_ghidra",
+      "october"
+    ],
+    "env": {
+      "JAVA_HOME": "/Users/vycdev/code/NoitaEyePuzzle/results/eye_counter_trace_20261103/generated/tools/jdk-25.0.5+8/Contents/Home",
+      "JAVA_TOOL_OPTIONS": "-Duser.home=/Users/vycdev/code/NoitaEyePuzzle/results/eye_counter_trace_20261103/generated/home -Djava.io.tmpdir=/Users/vycdev/code/NoitaEyePuzzle/results/eye_counter_trace_20261103/generated/tmp -XX:ActiveProcessorCount=1 -XX:+UseSerialGC",
+      "TMPDIR": "/Users/vycdev/code/NoitaEyePuzzle/results/eye_counter_trace_20261103/generated/tmp",
+      "XDG_CONFIG_HOME": "/Users/vycdev/code/NoitaEyePuzzle/results/eye_counter_trace_20261103/generated/home",
+      "XDG_CACHE_HOME": "/Users/vycdev/code/NoitaEyePuzzle/results/eye_counter_trace_20261103/generated/cache"
+    }
+  },
+  "targeted_controls": "PYTHONDONTWRITEBYTECODE=1 python scripts/eye_counter_trace_20261103/controls.py",
+  "stage5": "PYTHONDONTWRITEBYTECODE=1 python scripts/eye_counter_trace_20261103/fallback_receipts.py",
+  "map": [
+    "python scripts/build_research_map.py",
+    "node tests/test_research_map.cjs"
+  ],
+  "artifact": "python scripts/check_artifact_budget.py",
+  "stage2_and_3": "NOT RUN: failed pilot gate"
+}

@@ -1,0 +1,52 @@
+{
+  "utc": "2026-11-03T20:17:58.801407+00:00",
+  "python_sources_ast_pass": [
+    "scripts/eye_counter_trace_20261103/audit.py",
+    "scripts/eye_counter_trace_20261103/backward.py",
+    "scripts/eye_counter_trace_20261103/controls.py",
+    "scripts/eye_counter_trace_20261103/fallback_receipts.py",
+    "scripts/eye_counter_trace_20261103/provision.py",
+    "scripts/eye_counter_trace_20261103/reconcile.py",
+    "scripts/eye_counter_trace_20261103/trace.py"
+  ],
+  "java_compile_pass": true,
+  "targeted_controls_pass": true,
+  "ghidra_anchors_exported": 0,
+  "pilot_pass": false,
+  "full_census_ran": false,
+  "complete_writer_count_each_build": null,
+  "known_zero_writers": {
+    "october": "0x5bc846",
+    "current": "0x635da6"
+  },
+  "own_project_locks": {
+    "utc": "2026-11-03T20:06:52.211689+00:00",
+    "rows": [
+      {
+        "path": "results/eye_counter_trace_20261103/generated/projects/counter_october.lock~",
+        "exists": true,
+        "shared_test_lock": "acquired_then_released"
+      },
+      {
+        "path": "results/eye_counter_trace_20261103/generated/projects/counter_october_native.lock~",
+        "exists": true,
+        "shared_test_lock": "acquired_then_released"
+      }
+    ]
+  },
+  "recovery_gate_or_cipher_signal_credit": 0,
+  "readable_eye_plaintext": false,
+  "game_execution": false,
+  "eye_ciphertext_extraction": false,
+  "data_wak_unpacked": false,
+  "historical_files_preserved": true,
+  "map_tests": "11/11 PASS",
+  "source_scope": "All new code and receipts restricted to this task; no private/cipher input access.",
+  "artifact_budget_first_check": {
+    "passed": true,
+    "result_files": 18,
+    "new_bytes": 51525,
+    "largest_bytes": 8996
+  },
+  "automatic_october_rerun_guard": "Terminal failed pilot blocks another automatic import; new window requires new owner direction and explicit controller update."
+}

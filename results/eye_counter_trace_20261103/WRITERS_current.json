@@ -1,0 +1,44 @@
+{
+  "build": "current",
+  "status": "FULL_CENSUS_NOT_RUN_FAILED_PILOT_TIME_LIMIT",
+  "complete_writer_count": null,
+  "known_writer_count": 1,
+  "known_writers": [
+    {
+      "address": "0x635da6",
+      "function": "0x635c20",
+      "kind": "ZERO",
+      "constant_signed_value": 0,
+      "call_path": [
+        "0x439bb0",
+        "0x635c20"
+      ],
+      "entry_event": "Lazy singleton allocation if slot is null; mapping to new game/death/restart UNKNOWN",
+      "evidence": {
+        "address": "0x635da6",
+        "bytes": "c786c000000000000000",
+        "asm": "mov dword ptr [esi + 0xc0], 0"
+      }
+    }
+  ],
+  "known_reader": [
+    {
+      "address": "0x61ff00",
+      "function": "0x61fe80",
+      "kind": "READ",
+      "effect": "signed >0 returns before Eye placement"
+    },
+    {
+      "address": "0x634382",
+      "function": "0x6342e0",
+      "kind": "READ",
+      "status": "HISTORICAL_SAME_PIN_NOT_REANALYZED",
+      "evidence": "results/anomaly_scan_20261025/COUNTER_RESULT.json",
+      "effect": "Additional unnamed-selector gate recorded in prior bounded audit"
+    }
+  ],
+  "methods_a_and_b": "Not run: failed pilot forbids the full trace",
+  "unknown_bases": "NOT_CENSUSED, not an empty list",
+  "copies_serializers_indirect_calls_lua_config": "NOT_CENSUSED",
+  "coverage_or_absence_claim": false
+}

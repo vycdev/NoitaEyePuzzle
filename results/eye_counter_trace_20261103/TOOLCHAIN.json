@@ -1,0 +1,132 @@
+{
+  "downloads": [
+    {
+      "tool": "temurin21-binaries",
+      "release": "jdk-21.0.13+9",
+      "release_url": "https://github.com/adoptium/temurin21-binaries/releases/tag/jdk-21.0.13%2B9",
+      "file": "results/eye_counter_trace_20261103/generated/tools/OpenJDK21U-jdk_aarch64_mac_hotspot_21.0.13_9.tar.gz",
+      "size": 199754598,
+      "sha256": "bf036b35b071bfb2f54f2c0af8ee8d88afa95ee6eb3dce02c0f94cfc2524d04a",
+      "published_sha256": "bf036b35b071bfb2f54f2c0af8ee8d88afa95ee6eb3dce02c0f94cfc2524d04a",
+      "verified": true
+    },
+    {
+      "tool": "ghidra",
+      "release": "Ghidra_12.2_build",
+      "release_url": "https://github.com/NationalSecurityAgency/ghidra/releases/tag/Ghidra_12.2_build",
+      "file": "results/eye_counter_trace_20261103/generated/tools/ghidra_12.2_PUBLIC_20261016.zip",
+      "size": 569712708,
+      "sha256": "2c2cd776db3c1f6a097ba418922378ac3649cadd5e844a6f5f088ae628a7be67",
+      "published_sha256": "2c2cd776db3c1f6a097ba418922378ac3649cadd5e844a6f5f088ae628a7be67",
+      "verified": true
+    },
+    {
+      "tool": "temurin25-binaries",
+      "release": "jdk-25.0.5+8",
+      "release_url": "https://github.com/adoptium/temurin25-binaries/releases/tag/jdk-25.0.5%2B8",
+      "file": "results/eye_counter_trace_20261103/generated/tools/OpenJDK25U-jdk_aarch64_mac_hotspot_25.0.5_8.tar.gz",
+      "size": 136446056,
+      "sha256": "36dc14d797aaff6d89aab302cd053fdba6207dfdcf772052fa7b023a94b0e857",
+      "published_sha256": "36dc14d797aaff6d89aab302cd053fdba6207dfdcf772052fa7b023a94b0e857",
+      "verified": true,
+      "reason": "Latest Ghidra 12.2 requires Java 25; requested JDK 21 also downloaded and verified."
+    }
+  ],
+  "utc": "2026-11-03T19:09:55.216320+00:00",
+  "analysis_max_cpu": 1,
+  "heap_limit": "8G",
+  "no_global_install": true,
+  "python": "3.12.15 (main, Sep 30 2026, 22:04:19) [Clang 21.1.8 ]",
+  "python_path": "/Users/vycdev/eyeloop/venv/bin/python",
+  "platform": "macOS-27.0.1-arm64-arm-64bit",
+  "packages": {
+    "pefile": "2024.8.26",
+    "capstone": "5.0.9",
+    "lief": "1.0.0"
+  },
+  "native_decompiler": {
+    "path": "results/eye_counter_trace_20261103/generated/tools/ghidra_12.2_PUBLIC/Ghidra/Features/Decompiler/os/mac_arm_64/decompile",
+    "sha256": "742f8839c69b405a2bc82ee29a6a54220035ec0d4de369f0f27217635ed4f78e",
+    "size": 3324216,
+    "source": "bundled source from verified Ghidra release zip",
+    "command": [
+      "make",
+      "-j1",
+      "ghidra_opt",
+      "CXX=clang++ -std=c++17",
+      "ARCH_TYPE=-arch arm64",
+      "ADDITIONAL_FLAGS=-mmacosx-version-min=13.0",
+      "OSDIR=mac_arm_64"
+    ],
+    "compiler": "Apple clang version 21.0.0 (clang-2100.3.34.2)\nTarget: arm64-apple-darwin27.0.0\nThread model: posix\nInstalledDir: /Library/Developer/CommandLineTools/usr/bin\n",
+    "finished_utc": "2026-11-03T19:21:24.274642+00:00"
+  },
+  "initial_tool_smoke": "Headless import worked, native mac_arm_64 decompiler absent; initial own analysis interrupted via its exec session, then native built locally. No anchor graded from this incomplete smoke.",
+  "installed_module_hashes": {
+    "pefile": [
+      {
+        "path": "/Users/vycdev/eyeloop/venv/lib/python3.12/site-packages/pefile.py",
+        "size": 301767,
+        "sha256": "0d0eb68f0f169182613dc64b3ab50b20855508c1c1d2faafe8fccf23edb6a345"
+      }
+    ],
+    "capstone": [
+      {
+        "path": "/Users/vycdev/eyeloop/venv/lib/python3.12/site-packages/capstone/__init__.py",
+        "size": 42593,
+        "sha256": "6f8a27fe069aa89a46974e189b5365d56eb5e02c2fd581d2fbfad7fbba51549f"
+      },
+      {
+        "path": "/Users/vycdev/eyeloop/venv/lib/python3.12/site-packages/capstone/lib/libcapstone.dylib",
+        "size": 7262944,
+        "sha256": "016084c6e70d929249a2abb22f1afda95095294e6cd70f509964ffc54006bf94"
+      }
+    ],
+    "lief": [
+      {
+        "path": "/Users/vycdev/eyeloop/venv/lib/python3.12/site-packages/lief/__init__.py",
+        "size": 842,
+        "sha256": "e719144892ca2f03bf026a4c730e4a289458970d99369b257014bb0d195705d5"
+      },
+      {
+        "path": "/Users/vycdev/eyeloop/venv/lib/python3.12/site-packages/lief/_lief.so",
+        "size": 9296304,
+        "sha256": "13c88967fbfed7561c835cdad7bfaf2c7ee8148915ba02a56e0a470599f64183"
+      }
+    ]
+  },
+  "actual_launch": {
+    "cmd": [
+      "/Users/vycdev/code/NoitaEyePuzzle/results/eye_counter_trace_20261103/generated/tools/ghidra_12.2_PUBLIC/support/analyzeHeadless",
+      "/Users/vycdev/code/NoitaEyePuzzle/results/eye_counter_trace_20261103/generated/projects",
+      "counter_october_native",
+      "-max-cpu",
+      "1",
+      "-scriptPath",
+      "/Users/vycdev/code/NoitaEyePuzzle/scripts/eye_counter_trace_20261103",
+      "-log",
+      "/Users/vycdev/code/NoitaEyePuzzle/results/eye_counter_trace_20261103/generated/october_ghidra.log",
+      "-scriptlog",
+      "/Users/vycdev/code/NoitaEyePuzzle/results/eye_counter_trace_20261103/generated/october_scripts.log",
+      "-import",
+      "/Users/vycdev/code/NoitaEyePuzzle/results/eye_counter_trace_20261103/generated/oct2020/noita.exe",
+      "-preScript",
+      "CounterOptions.java",
+      "-analysisTimeoutPerFile",
+      "2400",
+      "-postScript",
+      "CounterExport.java",
+      "/Users/vycdev/code/NoitaEyePuzzle/results/eye_counter_trace_20261103/generated/october_ghidra",
+      "october"
+    ],
+    "env": {
+      "JAVA_HOME": "/Users/vycdev/code/NoitaEyePuzzle/results/eye_counter_trace_20261103/generated/tools/jdk-25.0.5+8/Contents/Home",
+      "JAVA_TOOL_OPTIONS": "-Duser.home=/Users/vycdev/code/NoitaEyePuzzle/results/eye_counter_trace_20261103/generated/home -Djava.io.tmpdir=/Users/vycdev/code/NoitaEyePuzzle/results/eye_counter_trace_20261103/generated/tmp -XX:ActiveProcessorCount=1 -XX:+UseSerialGC",
+      "TMPDIR": "/Users/vycdev/code/NoitaEyePuzzle/results/eye_counter_trace_20261103/generated/tmp",
+      "XDG_CONFIG_HOME": "/Users/vycdev/code/NoitaEyePuzzle/results/eye_counter_trace_20261103/generated/home",
+      "XDG_CACHE_HOME": "/Users/vycdev/code/NoitaEyePuzzle/results/eye_counter_trace_20261103/generated/cache"
+    }
+  },
+  "local_launcher_sha256": "666ca2ff2718da34828461e36f3b5fb9de62b7f7ef4d8e5b79d99ff4aae544ee",
+  "local_launcher_changes": "MAXMEM_DEFAULT=8G and ParallelGCThreads=1; heap also set through GHIDRA_HEADLESS_MAXMEM=8G."
+}

@@ -1,0 +1,36 @@
+{
+  "build": "october",
+  "status": "FULL_CENSUS_NOT_RUN_FAILED_PILOT_TIME_LIMIT",
+  "complete_writer_count": null,
+  "known_writer_count": 1,
+  "known_writers": [
+    {
+      "address": "0x5bc846",
+      "function": "0x5bc6d0",
+      "kind": "ZERO",
+      "constant_signed_value": 0,
+      "call_path": [
+        "0x4371e0",
+        "0x5bc6d0"
+      ],
+      "entry_event": "Lazy singleton allocation if slot is null; mapping to new game/death/restart UNKNOWN",
+      "evidence": {
+        "address": "0x5bc846",
+        "bytes": "c786b800000000000000",
+        "asm": "mov dword ptr [esi + 0xb8], 0"
+      }
+    }
+  ],
+  "known_reader": [
+    {
+      "address": "0x5a8dc0",
+      "function": "0x5a8d40",
+      "kind": "READ",
+      "effect": "signed >0 returns before Eye placement"
+    }
+  ],
+  "methods_a_and_b": "Not run: failed pilot forbids the full trace",
+  "unknown_bases": "NOT_CENSUSED, not an empty list",
+  "copies_serializers_indirect_calls_lua_config": "NOT_CENSUSED",
+  "coverage_or_absence_claim": false
+}

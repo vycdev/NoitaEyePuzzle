@@ -1,0 +1,349 @@
+{
+  "qualification": "Stage 5 bounded watch-address checks, not full-program analysis",
+  "anchors": [
+    {
+      "build": "october",
+      "qualification": "Targeted replay of historical known anchors only; no Ghidra pilot credit",
+      "getter": "0x4371e0",
+      "singleton_slot_va": "0xe5371c",
+      "singleton_slot_rva": "0xa5371c",
+      "allocation_bytes": 408,
+      "getter_excerpt": [
+        {
+          "address": "0x437205",
+          "bytes": "a11c37e500",
+          "asm": "mov eax, dword ptr [0xe5371c]"
+        },
+        {
+          "address": "0x43720a",
+          "bytes": "85c0",
+          "asm": "test eax, eax"
+        },
+        {
+          "address": "0x43720c",
+          "bytes": "753e",
+          "asm": "jne 0x43724c"
+        },
+        {
+          "address": "0x43720e",
+          "bytes": "6898010000",
+          "asm": "push 0x198"
+        },
+        {
+          "address": "0x437213",
+          "bytes": "ff15fc24cd00",
+          "asm": "call dword ptr [0xcd24fc]"
+        },
+        {
+          "address": "0x437219",
+          "bytes": "83c404",
+          "asm": "add esp, 4"
+        },
+        {
+          "address": "0x43721c",
+          "bytes": "8945f0",
+          "asm": "mov dword ptr [ebp - 0x10], eax"
+        },
+        {
+          "address": "0x43721f",
+          "bytes": "c745fc00000000",
+          "asm": "mov dword ptr [ebp - 4], 0"
+        },
+        {
+          "address": "0x437226",
+          "bytes": "85c0",
+          "asm": "test eax, eax"
+        },
+        {
+          "address": "0x437228",
+          "bytes": "741b",
+          "asm": "je 0x437245"
+        },
+        {
+          "address": "0x43722a",
+          "bytes": "8bc8",
+          "asm": "mov ecx, eax"
+        },
+        {
+          "address": "0x43722c",
+          "bytes": "e89f541800",
+          "asm": "call 0x5bc6d0"
+        },
+        {
+          "address": "0x437231",
+          "bytes": "a31c37e500",
+          "asm": "mov dword ptr [0xe5371c], eax"
+        },
+        {
+          "address": "0x437236",
+          "bytes": "8b4df4",
+          "asm": "mov ecx, dword ptr [ebp - 0xc]"
+        }
+      ],
+      "constructor": "0x5bc6d0",
+      "constructor_esi_definitions_before_zero": [
+        {
+          "address": "0x5bc6f6",
+          "bytes": "8bf1",
+          "asm": "mov esi, ecx"
+        }
+      ],
+      "constructor_zero": {
+        "address": "0x5bc846",
+        "bytes": "c786b800000000000000",
+        "asm": "mov dword ptr [esi + 0xb8], 0"
+      },
+      "placement": "0x5a8d40",
+      "signed_gate_excerpt": [
+        {
+          "address": "0x5a8dbb",
+          "bytes": "e820e4e8ff",
+          "asm": "call 0x4371e0"
+        },
+        {
+          "address": "0x5a8dc0",
+          "bytes": "83b8b800000000",
+          "asm": "cmp dword ptr [eax + 0xb8], 0"
+        },
+        {
+          "address": "0x5a8dc7",
+          "bytes": "0f8f8b010000",
+          "asm": "jg 0x5a8f58"
+        },
+        {
+          "address": "0x5a8dcd",
+          "bytes": "e80ee4e8ff",
+          "asm": "call 0x4371e0"
+        }
+      ]
+    },
+    {
+      "build": "current",
+      "qualification": "Targeted replay of historical known anchors only; no Ghidra pilot credit",
+      "getter": "0x439bb0",
+      "singleton_slot_va": "0x122374c",
+      "singleton_slot_rva": "0xe2374c",
+      "allocation_bytes": 416,
+      "getter_excerpt": [
+        {
+          "address": "0x439bd5",
+          "bytes": "a14c372201",
+          "asm": "mov eax, dword ptr [0x122374c]"
+        },
+        {
+          "address": "0x439bda",
+          "bytes": "85c0",
+          "asm": "test eax, eax"
+        },
+        {
+          "address": "0x439bdc",
+          "bytes": "753e",
+          "asm": "jne 0x439c1c"
+        },
+        {
+          "address": "0x439bde",
+          "bytes": "68a0010000",
+          "asm": "push 0x1a0"
+        },
+        {
+          "address": "0x439be3",
+          "bytes": "ff150075f000",
+          "asm": "call dword ptr [0xf07500]"
+        },
+        {
+          "address": "0x439be9",
+          "bytes": "83c404",
+          "asm": "add esp, 4"
+        },
+        {
+          "address": "0x439bec",
+          "bytes": "8945f0",
+          "asm": "mov dword ptr [ebp - 0x10], eax"
+        },
+        {
+          "address": "0x439bef",
+          "bytes": "c745fc00000000",
+          "asm": "mov dword ptr [ebp - 4], 0"
+        },
+        {
+          "address": "0x439bf6",
+          "bytes": "85c0",
+          "asm": "test eax, eax"
+        },
+        {
+          "address": "0x439bf8",
+          "bytes": "741b",
+          "asm": "je 0x439c15"
+        },
+        {
+          "address": "0x439bfa",
+          "bytes": "8bc8",
+          "asm": "mov ecx, eax"
+        },
+        {
+          "address": "0x439bfc",
+          "bytes": "e81fc01f00",
+          "asm": "call 0x635c20"
+        },
+        {
+          "address": "0x439c01",
+          "bytes": "a34c372201",
+          "asm": "mov dword ptr [0x122374c], eax"
+        },
+        {
+          "address": "0x439c06",
+          "bytes": "8b4df4",
+          "asm": "mov ecx, dword ptr [ebp - 0xc]"
+        }
+      ],
+      "constructor": "0x635c20",
+      "constructor_esi_definitions_before_zero": [
+        {
+          "address": "0x635c46",
+          "bytes": "8bf1",
+          "asm": "mov esi, ecx"
+        }
+      ],
+      "constructor_zero": {
+        "address": "0x635da6",
+        "bytes": "c786c000000000000000",
+        "asm": "mov dword ptr [esi + 0xc0], 0"
+      },
+      "placement": "0x61fe80",
+      "signed_gate_excerpt": [
+        {
+          "address": "0x61fefb",
+          "bytes": "e8b09ce1ff",
+          "asm": "call 0x439bb0"
+        },
+        {
+          "address": "0x61ff00",
+          "bytes": "83b8c000000000",
+          "asm": "cmp dword ptr [eax + 0xc0], 0"
+        },
+        {
+          "address": "0x61ff07",
+          "bytes": "0f8f8b010000",
+          "asm": "jg 0x620098"
+        },
+        {
+          "address": "0x61ff0d",
+          "bytes": "e89e9ce1ff",
+          "asm": "call 0x439bb0"
+        }
+      ]
+    }
+  ],
+  "independent_pe_header_checks": [
+    {
+      "build": "october",
+      "pefile_image_base": "0x400000",
+      "lief_image_base": "0x400000",
+      "section_count_pefile": 8,
+      "section_count_lief": 8,
+      "passed": true
+    },
+    {
+      "build": "current",
+      "pefile_image_base": "0x400000",
+      "lief_image_base": "0x400000",
+      "section_count_pefile": 8,
+      "section_count_lief": 8,
+      "passed": true
+    }
+  ],
+  "done_byte_replays": [
+    {
+      "build": "october",
+      "known_done_byte_stores": [
+        {
+          "global": "0xe43994",
+          "value": 0,
+          "instruction": {
+            "address": "0x97ac70",
+            "bytes": "c6059439e40000",
+            "asm": "mov byte ptr [0xe43994], 0"
+          },
+          "passed": true
+        },
+        {
+          "global": "0xe43982",
+          "value": 0,
+          "instruction": {
+            "address": "0x97ac77",
+            "bytes": "c6058239e40000",
+            "asm": "mov byte ptr [0xe43982], 0"
+          },
+          "passed": true
+        },
+        {
+          "global": "0xe43994",
+          "value": 1,
+          "instruction": {
+            "address": "0x97ae03",
+            "bytes": "c6059439e40001",
+            "asm": "mov byte ptr [0xe43994], 1"
+          },
+          "passed": true
+        },
+        {
+          "global": "0xe43982",
+          "value": 1,
+          "instruction": {
+            "address": "0x97aea0",
+            "bytes": "c6058239e40001",
+            "asm": "mov byte ptr [0xe43982], 1"
+          },
+          "passed": true
+        }
+      ],
+      "qualification": "Known-site byte replay only; the whole-program writer-control census was gated off."
+    },
+    {
+      "build": "current",
+      "known_done_byte_stores": [
+        {
+          "global": "0x120740e",
+          "value": 0,
+          "instruction": {
+            "address": "0xb0a570",
+            "bytes": "c6050e74200100",
+            "asm": "mov byte ptr [0x120740e], 0"
+          },
+          "passed": true
+        },
+        {
+          "global": "0x120740d",
+          "value": 0,
+          "instruction": {
+            "address": "0xb0a577",
+            "bytes": "c6050d74200100",
+            "asm": "mov byte ptr [0x120740d], 0"
+          },
+          "passed": true
+        },
+        {
+          "global": "0x120740e",
+          "value": 1,
+          "instruction": {
+            "address": "0xb0a72f",
+            "bytes": "c6050e74200101",
+            "asm": "mov byte ptr [0x120740e], 1"
+          },
+          "passed": true
+        },
+        {
+          "global": "0x120740d",
+          "value": 1,
+          "instruction": {
+            "address": "0xb0a7d8",
+            "bytes": "c6050d74200101",
+            "asm": "mov byte ptr [0x120740d], 1"
+          },
+          "passed": true
+        }
+      ],
+      "qualification": "Known-site byte replay only; the whole-program writer-control census was gated off."
+    }
+  ]
+}

@@ -1,3 +1,20 @@
+## Daily summary — November 3, 2026 (UTC), step 983
+
+We checked the five supplied game files and built a local tool to read the game program.
+The required first test ran for forty-five minutes without producing its required check results, so the rules stopped the larger trace.
+Small checks confirmed that creating the main game object sets the unnamed number to zero and that a positive value skips an Eye placement attempt.
+We still do not know how that number changes during normal play, and no Eye text was read or decoded.
+The Windows watch instructions are ready, and the next agent task is to diagnose the analysis overrun with progress checkpoints.
+
+## Step 983 — Eye suppression counter static pilot and Windows watch
+
+|Date / tier / ID|Hypothesis and expected observation|Test|Outcome and numbers|Limits|
+|---|---|---|---|---|
+|2026-11-03 / Tier1 / 983-static-pilot|Whole-program typed analysis reproduces the six known anchors before a complete Game-field writer and lifecycle census.|Pinned October retail; Ghidra 12.2, local ARM native build, RTTI and parameter ID enabled; one analysis CPU, 8 GB heap; 40-minute requested analysis limit and 45-minute outer pilot cap.|UNCLEAR / PILOT_TIME_LIMIT; 0/6 Ghidra anchor exports; 2,700.416 awake seconds including shutdown; complete writer counts UNKNOWN.|Stage 2/3 forbidden after failed pilot; no census, WAK extraction, dev matching, Eye input, fitting, cipher SIGNAL or recovery credit. [Report](EYE_SUPPRESSION_COUNTER_TRACE_20261103.md).|
+|2026-11-03 / Tier1 / 983-known-sites-watch|Known singleton and field addresses support exact owner-only Windows observations if static analysis remains open.|Targeted Capstone byte replay, independent pefile/LIEF headers, synthetic register-def-use controls; no whole-program scan or game execution.|NOTHING / TARGETED_CONTROLS_PASS; 9 synthetic +4 field/gate +8 done-store +2 PE-header checks; Java sources4/4 compile; known zero stores 0x5bc846 /0x635da6; allocations408/416bytes.|One known zero writer per build is not a complete count. New game/death/restart/NG+/mod/save/load lifecycle and ordinary unmodded positive values remain UNKNOWN. [Windows watch](../results/eye_counter_trace_20261103/LIVE_WATCH.md).|
+
+NEXT: Diagnose the Ghidra auto-analysis overrun with phase checkpoints before another whole-program census, under a fresh owner/orchestrator window.
+
 ## Daily summary — November 3, 2026 (UTC), step 979
 
 We tested whether placing all guessed openings first and then choosing the message with the fewest possible next letters helps solve the artificial puzzles.

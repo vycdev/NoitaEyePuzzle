@@ -1,0 +1,273 @@
+{
+  "synthetic_def_use": [
+    {
+      "control": "getter",
+      "expected": [
+        "GAME",
+        0
+      ],
+      "actual": [
+        "GAME",
+        0,
+        "EAX from singleton getter at 0x1000"
+      ],
+      "passed": true
+    },
+    {
+      "control": "singleton load",
+      "expected": [
+        "GAME",
+        0
+      ],
+      "actual": [
+        "GAME",
+        0,
+        "load from singleton pointer slot at 0x1000"
+      ],
+      "passed": true
+    },
+    {
+      "control": "register copy",
+      "expected": [
+        "GAME",
+        0
+      ],
+      "actual": [
+        "GAME",
+        0,
+        "load from singleton pointer slot at 0x1000"
+      ],
+      "passed": true
+    },
+    {
+      "control": "pointer adjustment",
+      "expected": [
+        "GAME",
+        184
+      ],
+      "actual": [
+        "GAME",
+        184,
+        "load from singleton pointer slot at 0x1000; adjusted at 0x1005"
+      ],
+      "passed": true
+    },
+    {
+      "control": "stack address",
+      "expected": [
+        "NOT_GAME",
+        null
+      ],
+      "actual": [
+        "NOT_GAME",
+        null,
+        "address in current stack frame at 0x1000"
+      ],
+      "passed": true
+    },
+    {
+      "control": "unknown call",
+      "expected": [
+        "UNKNOWN",
+        null
+      ],
+      "actual": [
+        "UNKNOWN",
+        null,
+        "unknown call result/clobber at 0x1000"
+      ],
+      "passed": true
+    },
+    {
+      "control": "branch barrier",
+      "expected": [
+        "UNKNOWN",
+        null
+      ],
+      "actual": [
+        "UNKNOWN",
+        null,
+        "unresolved control-flow boundary at 0x1005"
+      ],
+      "passed": true
+    },
+    {
+      "control": "partial clobber",
+      "expected": [
+        "UNKNOWN",
+        null
+      ],
+      "actual": [
+        "UNKNOWN",
+        null,
+        "unsupported register definition at 0x1005: mov al, 7"
+      ],
+      "passed": true
+    },
+    {
+      "control": "constructor this",
+      "expected": [
+        "GAME",
+        0
+      ],
+      "actual": [
+        "GAME",
+        0,
+        "constructor this at independently verified entry"
+      ],
+      "passed": true
+    }
+  ],
+  "independent_anchor_bytes": [
+    {
+      "build": "october",
+      "address": "0x5bc846",
+      "bytes": "c786b800000000000000",
+      "asm": "mov dword ptr [esi + 0xb8], 0",
+      "passed": true
+    },
+    {
+      "build": "october",
+      "address": "0x5a8dc0",
+      "bytes": "83b8b800000000",
+      "asm": "cmp dword ptr [eax + 0xb8], 0",
+      "passed": true
+    },
+    {
+      "build": "current",
+      "address": "0x635da6",
+      "bytes": "c786c000000000000000",
+      "asm": "mov dword ptr [esi + 0xc0], 0",
+      "passed": true
+    },
+    {
+      "build": "current",
+      "address": "0x61ff00",
+      "bytes": "83b8c000000000",
+      "asm": "cmp dword ptr [eax + 0xc0], 0",
+      "passed": true
+    }
+  ],
+  "passed": true,
+  "qualification": "These are finite implementation/anchor checks, not whole-program coverage.",
+  "java_source_compilation": {
+    "returncode": 0,
+    "stdout": "",
+    "stderr": "",
+    "qualification": "Compilation only, not whole-program validation"
+  },
+  "known_done_byte_replay": [
+    {
+      "build": "october",
+      "known_done_byte_stores": [
+        {
+          "global": "0xe43994",
+          "value": 0,
+          "instruction": {
+            "address": "0x97ac70",
+            "bytes": "c6059439e40000",
+            "asm": "mov byte ptr [0xe43994], 0"
+          },
+          "passed": true
+        },
+        {
+          "global": "0xe43982",
+          "value": 0,
+          "instruction": {
+            "address": "0x97ac77",
+            "bytes": "c6058239e40000",
+            "asm": "mov byte ptr [0xe43982], 0"
+          },
+          "passed": true
+        },
+        {
+          "global": "0xe43994",
+          "value": 1,
+          "instruction": {
+            "address": "0x97ae03",
+            "bytes": "c6059439e40001",
+            "asm": "mov byte ptr [0xe43994], 1"
+          },
+          "passed": true
+        },
+        {
+          "global": "0xe43982",
+          "value": 1,
+          "instruction": {
+            "address": "0x97aea0",
+            "bytes": "c6058239e40001",
+            "asm": "mov byte ptr [0xe43982], 1"
+          },
+          "passed": true
+        }
+      ],
+      "qualification": "Known-site byte replay only; the whole-program writer-control census was gated off."
+    },
+    {
+      "build": "current",
+      "known_done_byte_stores": [
+        {
+          "global": "0x120740e",
+          "value": 0,
+          "instruction": {
+            "address": "0xb0a570",
+            "bytes": "c6050e74200100",
+            "asm": "mov byte ptr [0x120740e], 0"
+          },
+          "passed": true
+        },
+        {
+          "global": "0x120740d",
+          "value": 0,
+          "instruction": {
+            "address": "0xb0a577",
+            "bytes": "c6050d74200100",
+            "asm": "mov byte ptr [0x120740d], 0"
+          },
+          "passed": true
+        },
+        {
+          "global": "0x120740e",
+          "value": 1,
+          "instruction": {
+            "address": "0xb0a72f",
+            "bytes": "c6050e74200101",
+            "asm": "mov byte ptr [0x120740e], 1"
+          },
+          "passed": true
+        },
+        {
+          "global": "0x120740d",
+          "value": 1,
+          "instruction": {
+            "address": "0xb0a7d8",
+            "bytes": "c6050d74200101",
+            "asm": "mov byte ptr [0x120740d], 1"
+          },
+          "passed": true
+        }
+      ],
+      "qualification": "Known-site byte replay only; the whole-program writer-control census was gated off."
+    }
+  ],
+  "pe_header_crosscheck": [
+    {
+      "build": "october",
+      "pefile_image_base": "0x400000",
+      "lief_image_base": "0x400000",
+      "section_count_pefile": 8,
+      "section_count_lief": 8,
+      "passed": true
+    },
+    {
+      "build": "current",
+      "pefile_image_base": "0x400000",
+      "lief_image_base": "0x400000",
+      "section_count_pefile": 8,
+      "section_count_lief": 8,
+      "passed": true
+    }
+  ],
+  "writer_census_controls": "NOT_RUN_FAILED_PILOT; targeted known-site checks do not demonstrate census recall",
+  "pilot_credit": false
+}
