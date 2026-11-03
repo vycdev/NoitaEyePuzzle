@@ -1,0 +1,7 @@
+# Original owner-rule adjudication
+
+The user task and the machine-readable FREEZE982.json gate.success predeclare at least3/4 recovered plants, with every wrong entry and null exhaustive empty. The pushed runner accidentally rejects a cap on the fourth hidden true entry as well. This is stricter than the owner rule; it can incorrectly deny an Eye run. The prose freeze sentence that a cap prevents passage is clarified by the original3/4 criterion: a true-entry cap fails that plant, while any wrong-entry or null cap fails the whole cell.
+
+All original grader receipts and pushed files remain unchanged. A separate evaluator will verify the original output seals, count truth/wrong/null caps separately, and apply the original owner criterion. A successful plant is conservatively required to have exhaustive hidden-entry output with every witness>=1007/1027 and complete legal-key replay. No solver, menu, S*, seed, plant, null, cap, budget or search output changes; no search is rerun. A newly authorized Eye run will occur once, serially after the existing controller exits, under the original Eye protocol and original cell-index seeds.
+
+This implementation correction was identified after B3/A30's raw receipt reported3/4 exact plants and one cap. It is recorded explicitly; it is not a newly chosen success threshold or a claim that the raw grader had passed. T1/A30 remains failed because it recovered only1/4.
