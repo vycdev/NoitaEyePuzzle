@@ -1,0 +1,94 @@
+{
+  "before_stage3": true,
+  "budget_seconds": 7800,
+  "cells": [
+    {
+      "admitted": true,
+      "eye_forecast_seconds": 200,
+      "gate_forecast_seconds": 400,
+      "model": "D1",
+      "pilot_forecast_seconds": 160,
+      "rank": 1
+    },
+    {
+      "admitted": true,
+      "eye_forecast_seconds": 200,
+      "gate_forecast_seconds": 400,
+      "model": "G1",
+      "pilot_forecast_seconds": 160,
+      "rank": 2
+    },
+    {
+      "admitted": true,
+      "eye_forecast_seconds": 200,
+      "gate_forecast_seconds": 400,
+      "model": "V1",
+      "pilot_forecast_seconds": 160,
+      "rank": 3
+    },
+    {
+      "admitted": true,
+      "eye_forecast_seconds": 200,
+      "gate_forecast_seconds": 400,
+      "model": "G2",
+      "pilot_forecast_seconds": 160,
+      "rank": 4
+    },
+    {
+      "admitted": true,
+      "eye_forecast_seconds": 200,
+      "gate_forecast_seconds": 400,
+      "model": "D2",
+      "pilot_forecast_seconds": 160,
+      "rank": 5
+    },
+    {
+      "admitted": true,
+      "eye_forecast_seconds": 0,
+      "gate_forecast_seconds": 0,
+      "model": "V2",
+      "pilot_forecast_seconds": 160,
+      "rank": 6
+    },
+    {
+      "admitted": true,
+      "eye_forecast_seconds": 0,
+      "gate_forecast_seconds": 0,
+      "model": "DG",
+      "pilot_forecast_seconds": 160,
+      "rank": 7
+    },
+    {
+      "admitted": true,
+      "eye_forecast_seconds": 0,
+      "gate_forecast_seconds": 0,
+      "model": "PN",
+      "pilot_forecast_seconds": 160,
+      "rank": 8
+    },
+    {
+      "admitted": true,
+      "eye_forecast_seconds": 0,
+      "gate_forecast_seconds": 0,
+      "model": "R1",
+      "pilot_forecast_seconds": 160,
+      "rank": 9
+    }
+  ],
+  "forecast_seconds": 4440,
+  "rank": [
+    "D1",
+    "G1",
+    "V1",
+    "G2",
+    "D2",
+    "V2",
+    "DG",
+    "PN",
+    "R1"
+  ],
+  "reserve_seconds": 1500,
+  "rule": "Admit in fixed rank order while forecast plus25min reserve fits. Release unused reservations after each cell; all nine survivors fit now. Up to5 pilot-recovering pairwise-inequivalent models advance in rank order. No model/source/search/threshold adaptation.",
+  "spent_seconds": 37.88904979196377,
+  "utc": "2026-11-03T01:04:17.121135+00:00"
+}
