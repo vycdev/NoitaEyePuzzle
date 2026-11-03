@@ -1,0 +1,276 @@
+{
+  "before_synthetic_test": true,
+  "budgets": {
+    "awake_seconds": 12600,
+    "legal_cap": 10000,
+    "machine_seconds": 9000,
+    "recount_seconds": 900,
+    "search_seconds": 900,
+    "worker": 1
+  },
+  "common": "A27 including space. Key(u,v,d,q),u,v0..26,d0..2,q0..82. Keyword alphabet is deduplicate(u,v,ordinary A27). Initial D0 sorts labels0..82 by(keyword-rank[label mod27],floor(label/27)); each body resets D=D0[q:]+D0[:q]. Letter rank r=keyword-rank[a]. Reader bank0,3,...78; complement remaining56 sites. For P use row widths AL3/8, BE9/8, JE3/8, PF9/8, BR9/8. Exact formulas in pinned m64_models.py. No free wiring, seed-expanded table, crib or fitted naming.",
+  "gate_books": [
+    1206,
+    1407,
+    1695,
+    1718
+  ],
+  "gate_rule": "At most10, >=3/4 plants98%+proven equivalence, unique plaintext exact; each returned key exact physical reencryption;4nulls0legalkeys;alloutputs sealed before grade.",
+  "hard_books": [
+    92,
+    93,
+    95,
+    96
+  ],
+  "historical_sources": [
+    {
+      "supports": "Alberti, Wheatstone and M94 mechanisms",
+      "url": "https://www.nsa.gov/portals/75/documents/news-features/declassified-documents/friedman-documents/correspondence/FOLDER_365/41733849077308.pdf"
+    },
+    {
+      "supports": "Scrambled wheel alphabets, plaintext row and selected ciphertext row",
+      "url": "https://www.nsa.gov/History/National-Cryptologic-Museum/Exhibits-Artifacts/Exhibit-View/Article/2718496/18th-century-cipher-device/"
+    },
+    {
+      "supports": "Hebern rotor machine",
+      "url": "https://americanhistory.si.edu/collections/object/nmah_763313"
+    }
+  ],
+  "model_sha256": "d08cf20c8c1a1ffccfb6bbf6196aa0716ff43a135b9cfd28a02a4ba86af36f14",
+  "new_scope": "Complete finite formulas absent from the focused local historical ledger/model audit; not worldwide novelty. Safe reader wrapper and short keyword deck are inherited M62 machinery.",
+  "personas": "Four reasoning roles of one executor; no subagents.",
+  "pilot_books": [
+    97,
+    99
+  ],
+  "pilot_rule": "953 fresh-cohort correction unchanged;2plants recover>=98% with legal equivalent key,2nulls0legalkeys and each has at least one shortened depth component.",
+  "rank": [
+    "AL",
+    "BE",
+    "TR",
+    "WH",
+    "HE",
+    "EN",
+    "JE",
+    "VI",
+    "PF",
+    "BR",
+    "M94",
+    "REG",
+    "OUT",
+    "WD",
+    "SC",
+    "PAIR"
+  ],
+  "rows": [
+    {
+      "bits": 17.469776936395018,
+      "device": "Alberti index-letter disk",
+      "difference": "A literal small-key, bank-safe index switch; no conventional clock stepping.",
+      "domain": 181521,
+      "id": "AL",
+      "nearest_IDEAS_row": "IM7-R01",
+      "persona": "Papal dispatch cipher secretary",
+      "prediction": "EYE_EMPTY; inherited small keyword naming probably dies at short legal prefixes.",
+      "right_action": "Emit D[3r]; D <- D o P_r o S where S(i)=i+1 mod83; P preserves reader bank and complement. Copied word transports by fixed D2 o D1^-1.",
+      "rule": "Selected row on each of two rings rotates by1+d when indexed by the plaintext rank.",
+      "tag": "FIRST_GATE"
+    },
+    {
+      "bits": 17.469776936395018,
+      "device": "Bellaso reciprocal tableau",
+      "difference": "Row-local reciprocal alphabet is composed on the right after each letter; differs from a global dense bank rotation.",
+      "domain": 181521,
+      "id": "BE",
+      "nearest_IDEAS_row": "IM61-A4; reciprocal tableau prior",
+      "persona": "Papal dispatch cipher secretary",
+      "prediction": "EYE_EMPTY; inherited small keyword naming probably dies at short legal prefixes.",
+      "right_action": "Emit D[3r]; D <- D o P_r o S where S(i)=i+1 mod83; P preserves reader bank and complement. Copied word transports by fixed D2 o D1^-1.",
+      "rule": "Each row reflects its column as r+2d+row-column modulo row width.",
+      "tag": "NEW"
+    },
+    {
+      "bits": 17.469776936395018,
+      "device": "Trithemius progressive table",
+      "difference": "Letter-indexed staircase-prefix progression, with no elapsed-time progression or prefix reversal.",
+      "domain": 181521,
+      "id": "TR",
+      "nearest_IDEAS_row": "IM28-ROTORCOUNT",
+      "persona": "Papal dispatch cipher secretary",
+      "prediction": "EYE_EMPTY; inherited small keyword naming probably dies at short legal prefixes.",
+      "right_action": "Emit D[3r]; D <- D o P_r o S where S(i)=i+1 mod83; P preserves reader bank and complement. Copied word transports by fixed D2 o D1^-1.",
+      "rule": "Rotate a rank-selected prefix of the reader/nonreader list by1+d.",
+      "tag": "NEW"
+    },
+    {
+      "bits": 17.469776936395018,
+      "device": "Wheatstone geared pointers",
+      "difference": "Right-action two-ring gear with one tooth exchange; not the prior cumulative additive wheel.",
+      "domain": 181521,
+      "id": "WH",
+      "nearest_IDEAS_row": "Wheatstone row105",
+      "persona": "Rotor patent examiner of 1923",
+      "prediction": "EYE_EMPTY; inherited small keyword naming probably dies at short legal prefixes.",
+      "right_action": "Emit D[3r]; D <- D o P_r o S where S(i)=i+1 mod83; P preserves reader bank and complement. Copied word transports by fixed D2 o D1^-1.",
+      "rule": "Each ring rotates1+floor(r/3)+d, then exchanges a letter-selected pair of teeth.",
+      "tag": "FIRST_GATE"
+    },
+    {
+      "bits": 17.469776936395018,
+      "device": "Hebern rotor stack",
+      "difference": "First finite whole-key test of this re-cast; fixed letter generators replace autonomous rotor rotation.",
+      "domain": 181521,
+      "id": "HE",
+      "nearest_IDEAS_row": "IM7-R01",
+      "persona": "Rotor patent examiner of 1923",
+      "prediction": "EYE_EMPTY; inherited small keyword naming probably dies at short legal prefixes.",
+      "right_action": "Emit D[3r]; D <- D o P_r o S where S(i)=i+1 mod83; P preserves reader bank and complement. Copied word transports by fixed D2 o D1^-1.",
+      "rule": "Reader sites are3x3x3: turn one letter-selected axis, then shear the next. Nonreader7x8 uses two reversible shears.",
+      "tag": "FIRST_GATE"
+    },
+    {
+      "bits": 17.469776936395018,
+      "device": "Enigma reflector and rotor conjugation",
+      "difference": "Nonlinear rank-selected conjugated reflectors, with the safe one-site turn; no reciprocal output prohibition assumed.",
+      "domain": 181521,
+      "id": "EN",
+      "nearest_IDEAS_row": "IM7-R01",
+      "persona": "Rotor patent examiner of 1923",
+      "prediction": "EYE_EMPTY; inherited small keyword naming probably dies at short legal prefixes.",
+      "right_action": "Emit D[3r]; D <- D o P_r o S where S(i)=i+1 mod83; P preserves reader bank and complement. Copied word transports by fixed D2 o D1^-1.",
+      "rule": "Conjugate index reversal by a cubic-sort rotor shifted r+d, separately on both rings.",
+      "tag": "NEW"
+    },
+    {
+      "bits": 17.469776936395018,
+      "device": "Jefferson/M-94 cylinder strips",
+      "difference": "Shared letter-dependent strip turns rather than per-position strip selection or independent line offsets.",
+      "domain": 181521,
+      "id": "JE",
+      "nearest_IDEAS_row": "M62-D1; strip-system prior",
+      "persona": "Field cipher school instructor of 1918",
+      "prediction": "EYE_EMPTY; inherited small keyword naming probably dies at short legal prefixes.",
+      "right_action": "Emit D[3r]; D <- D o P_r o S where S(i)=i+1 mod83; P preserves reader bank and complement. Copied word transports by fixed D2 o D1^-1.",
+      "rule": "In a rectangular ring, rotate every row by a row/rank-dependent offset, then shift all rows.",
+      "tag": "NEW"
+    },
+    {
+      "bits": 17.469776936395018,
+      "device": "VIC chain-addition board (1950s edge extension)",
+      "difference": "Reversible chain addition on permutation sites, with no variable-length digit expansion; VIC is outside the approximate1950 endpoint and is explicitly requested.",
+      "domain": 181521,
+      "id": "VI",
+      "nearest_IDEAS_row": "A74; IM9-RB",
+      "persona": "Field cipher school instructor of 1918",
+      "prediction": "EYE_EMPTY; inherited small keyword naming probably dies at short legal prefixes.",
+      "right_action": "Emit D[3r]; D <- D o P_r o S where S(i)=i+1 mod83; P preserves reader bank and complement. Copied word transports by fixed D2 o D1^-1.",
+      "rule": "Reader ternary triple undergoes two reversible a,b,c <- b,c,a+b+c+r+d rounds; nonreader7x8 uses double shears.",
+      "tag": "NEW"
+    },
+    {
+      "bits": 17.469776936395018,
+      "device": "Playfair rectangle cell rule",
+      "difference": "A one-letter right-action rectangle permutation, not a conventional two-letter substitution.",
+      "domain": 181521,
+      "id": "PF",
+      "nearest_IDEAS_row": "A74; Playfair rectangular prior",
+      "persona": "Dungeon mechanism puzzle designer",
+      "prediction": "EYE_EMPTY; inherited small keyword naming probably dies at short legal prefixes.",
+      "right_action": "Emit D[3r]; D <- D o P_r o S where S(i)=i+1 mod83; P preserves reader bank and complement. Copied word transports by fixed D2 o D1^-1.",
+      "rule": "Swap opposite corners of a letter-selected rectangle in each of3x9 and7x8 boards.",
+      "tag": "NEW"
+    },
+    {
+      "bits": 17.469776936395018,
+      "device": "Broken rotor/clock puzzle",
+      "difference": "A letter-selected row/column commutator; one failed tooth is implemented as localized noncommutation, not a per-letter tally.",
+      "domain": 181521,
+      "id": "BR",
+      "nearest_IDEAS_row": "868-S3",
+      "persona": "Dungeon mechanism puzzle designer",
+      "prediction": "EYE_EMPTY; inherited small keyword naming probably dies at short legal prefixes.",
+      "right_action": "Emit D[3r]; D <- D o P_r o S where S(i)=i+1 mod83; P preserves reader bank and complement. Copied word transports by fixed D2 o D1^-1.",
+      "rule": "Compose one selected row shift, column shift, inverse row shift, inverse column shift.",
+      "tag": "NEW"
+    },
+    {
+      "bits": 17.469776936395018,
+      "device": "M-94 per-line strip offset",
+      "difference": "Conventional line offset retained as an adverse copy control, no universal right-action claim.",
+      "domain": 181521,
+      "id": "M94",
+      "nearest_IDEAS_row": "strip-system prior",
+      "persona": "Field cipher school instructor of 1918",
+      "prediction": "MECH_INCOMPATIBLE expected: clock/output/parity/variable-length effects break at least one hard fact.",
+      "right_action": "No universal equivariance; retained only if fresh synthetic copied blocks have identical equality kernels.",
+      "rule": "Emit D0[(3r+q+(1+d)floor(t/9)) mod83].",
+      "tag": "FIRST_GATE"
+    },
+    {
+      "bits": 17.469776936395018,
+      "device": "Regular-step rotor",
+      "difference": "Clock-only stepping retained; explain copies only by finite coincidence, predicted to fail.",
+      "domain": 181521,
+      "id": "REG",
+      "nearest_IDEAS_row": "IM7-R01",
+      "persona": "Rotor patent examiner of 1923",
+      "prediction": "MECH_INCOMPATIBLE expected: clock/output/parity/variable-length effects break at least one hard fact.",
+      "right_action": "No universal equivariance; retained only if fresh synthetic copied blocks have identical equality kernels.",
+      "rule": "Emit D0[(3r+q+(1+d)t) mod83].",
+      "tag": "FIRST_GATE"
+    },
+    {
+      "bits": 17.469776936395018,
+      "device": "Ciphertext-driven index wheel",
+      "difference": "Output-numeric-driven movement is a deliberately non-equivariant historical adaptation; finite copies tested.",
+      "domain": 181521,
+      "id": "OUT",
+      "nearest_IDEAS_row": "IM10-OA",
+      "persona": "Dungeon mechanism puzzle designer",
+      "prediction": "MECH_INCOMPATIBLE expected: clock/output/parity/variable-length effects break at least one hard fact.",
+      "right_action": "No universal equivariance; retained only if fresh synthetic copied blocks have identical equality kernels.",
+      "rule": "Emit current reader face y then rotate entire deck1+(y+d) mod82.",
+      "tag": "NEW"
+    },
+    {
+      "bits": 17.469776936395018,
+      "device": "Wadsworth/Wheatstone absolute pointer",
+      "difference": "Absolute-input pointer and gearing retained; previous-rank synchronization alone may not preserve equality kernel.",
+      "domain": 181521,
+      "id": "WD",
+      "nearest_IDEAS_row": "Wheatstone row105",
+      "persona": "Rotor patent examiner of 1923",
+      "prediction": "MECH_INCOMPATIBLE expected: clock/output/parity/variable-length effects break at least one hard fact.",
+      "right_action": "No universal equivariance; retained only if fresh synthetic copied blocks have identical equality kernels.",
+      "rule": "Advance output by positive cyclic distance to next rank plus floor(distance/(2+d)); emit.",
+      "tag": "FIRST_GATE"
+    },
+    {
+      "bits": 17.469776936395018,
+      "device": "Straddling checkerboard",
+      "difference": "Traditional variable-length board retained; no artificial trimming to force body lengths.",
+      "domain": 181521,
+      "id": "SC",
+      "nearest_IDEAS_row": "A74",
+      "persona": "Field cipher school instructor of 1918",
+      "prediction": "MECH_INCOMPATIBLE expected: clock/output/parity/variable-length effects break at least one hard fact.",
+      "right_action": "No universal equivariance; retained only if fresh synthetic copied blocks have identical equality kernels.",
+      "rule": "Emit one digit-face for every rank and a second prefix-face when rank>=8.",
+      "tag": "FIRST_GATE"
+    },
+    {
+      "bits": 17.469776936395018,
+      "device": "Playfair pair rectangle",
+      "difference": "Filler-free paired board retains parity and repeat effects, predicted hard-fact failure.",
+      "domain": 181521,
+      "id": "PAIR",
+      "nearest_IDEAS_row": "rectangular Playfair prior",
+      "persona": "Dungeon mechanism puzzle designer",
+      "prediction": "MECH_INCOMPATIBLE expected: clock/output/parity/variable-length effects break at least one hard fact.",
+      "right_action": "No universal equivariance; retained only if fresh synthetic copied blocks have identical equality kernels.",
+      "rule": "Pair ranks on a9x9 board: same row shift columns1+d, same column shift rows1, otherwise exchange columns; last singleton literal.",
+      "tag": "FIRST_GATE"
+    }
+  ],
+  "utc": "2026-11-03T03:19:55.714849+00:00"
+}
