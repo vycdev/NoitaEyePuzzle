@@ -1,9 +1,11 @@
 # Noita Eye Messages
 
-**Step957: A27_PARTIAL. No readable Eye text or accepted key in these A27 runs.**
+**Step963: no readable Eye text appeared.**
 
-The English A27 short-rule attempts are recorded in the [six-rule report](notes/A27_EYE_RUN_FINAL_20261103.md) and [summary](results/a27_eye_run_957_20261103/SUMMARY.json). Passing rules required synthetic recovery, separate runner checks, a pushed freeze and four empty matched nulls before one Eye search. Deferred rules have an [offline slot package](results/a27_eye_run_957_20261103/QUEUE957_A27.md).
+H3 recovered all four planted messages exactly and its one authorized Eye run was empty. Marathon65 tested thirteen small-key machines across four families: eight passed four exact recovery cases and then had empty Eye runs; five stopped at one-of-two pilots. A separately frozen thirteenth proposal repaired a persona overlap without changing the original batch. See the [report](notes/H3A27_MARATHON65_20261103.md) and [summary](results/marathon65_20261103/SUMMARY.json).
 
-The results cover the frozen rules, base933 framing and affine naming. No wider cipher family is excluded. [Ledger](notes/IDEAS.md), [research map](research-map.html).
+Every Eye run required a pushed freeze and four certified empty parent nulls. These results cover only the stated finite keys, naming and framing; the broader families remain open. The ledger preserves the earlier handoffs and records the lead's D4 resolution: both 82-label nulls match their 82-label synthetic parents. The folded step962 handoff leaves its joint-search forecast unreliable and the 48-hour joint run unpriced, with no joint gate or Eye credit.
 
-NEXT: Run and independently collect the frozen H3 A27 gate in the long-job slot, using the tested offline public-book package and its conditional Eye contract.
+[Ledger](notes/IDEAS.md), [research map](research-map.html).
+
+NEXT: Gate legality-only selection for the five pilot-stopped machines on fresh books and matched nulls.

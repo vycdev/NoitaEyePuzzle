@@ -1,3 +1,33 @@
+<!-- step963 h3-marathon65 -->
+## Daily summary — November 3, 2026 (UTC), step963
+
+We completed the next frozen English decoding rule and tested thirteen small-key machines from four less-tested kinds of cipher.
+Every machine was checked on artificial messages before a passing recovery test could permit one search of the Eye messages.
+The searches also used matching shuffled controls and independent checks of every complete key count.
+No readable Eye text appeared in the completed searches.
+These results cover only the stated machines, naming rules and framing, so the larger cipher families remain open.
+
+## Step963 — Frozen H3 completion and Marathon65
+
+|Date / tier / ID|Hypothesis and frozen test|Outcome|Scope|
+|---|---|---|---|
+|2026-11-03 / Tier1 / 963-H3|Complete unchanged946 H3 A27 whole-key gate through957 in-step path, both collectors, two947 stand-ins/eight nulls, pushed freeze and four actual-parent nulls before one Eye run.|A27_GATE_PASS; plant correct [1027, 1027, 1027, 1027]; gate nulls [0, 0, 0, 0]; EYE_EMPTY.|Original package/books/seeds; finite base933/affine scope only, no family exclusion. [Report](H3A27_MARATHON65_20261103.md).|
+|2026-11-03 / Tier1 / 963-MV2|multi-voice; NEW;181,521 fully paid keys/17.470bits; four hard plants and57 historical whole-domain inequivalence witnesses.|UNCLEAR / PILOT_FAILS; pilot 1/2; gate correct []; Eye depths None;20-null maxima None.|No Eye authorization from this pilot failure. Frozen English source/naming/frame only; no family exclusion or cipher SIGNAL. [Report](H3A27_MARATHON65_20261103.md).|
+|2026-11-03 / Tier1 / 963-MV3|multi-voice; NEW;181,521 fully paid keys/17.470bits; four hard plants and57 historical whole-domain inequivalence witnesses.|NOTHING / EYE_EMPTY; pilot 2/2; gate correct [1027, 1027, 1027, 1027]; Eye depths [9, 9, 9, 10, 9, 12, 9, 9, 9];20-null maxima [9, 9, 9, 13, 9, 14, 9, 9, 9].|Eye comparison is report-only; above-all-null bodies []. Frozen English source/naming/frame only; no family exclusion or cipher SIGNAL. [Report](H3A27_MARATHON65_20261103.md).|
+|2026-11-03 / Tier1 / 963-MVA|multi-voice; NEW;181,521 fully paid keys/17.470bits; four hard plants and57 historical whole-domain inequivalence witnesses.|UNCLEAR / PILOT_FAILS; pilot 1/2; gate correct []; Eye depths None;20-null maxima None.|No Eye authorization from this pilot failure. Frozen English source/naming/frame only; no family exclusion or cipher SIGNAL. [Report](H3A27_MARATHON65_20261103.md).|
+|2026-11-03 / Tier1 / 963-CP9|single-83-cycle; FIRST_GATE;181,521 fully paid keys/17.470bits; four hard plants and57 historical whole-domain inequivalence witnesses.|NOTHING / EYE_EMPTY; pilot 2/2; gate correct [1027, 1027, 1027, 1027]; Eye depths [3, 3, 3, 5, 6, 7, 6, 6, 6];20-null maxima [3, 3, 3, 5, 6, 10, 6, 6, 6].|Eye comparison is report-only; above-all-null bodies []. Frozen English source/naming/frame only; no family exclusion or cipher SIGNAL. [Report](H3A27_MARATHON65_20261103.md).|
+|2026-11-03 / Tier1 / 963-CS8|single-83-cycle; FIRST_GATE;181,521 fully paid keys/17.470bits; four hard plants and57 historical whole-domain inequivalence witnesses.|NOTHING / EYE_EMPTY; pilot 2/2; gate correct [1027, 1027, 1027, 1027]; Eye depths [3, 3, 3, 5, 6, 7, 6, 6, 6];20-null maxima [3, 3, 3, 5, 6, 11, 6, 6, 6].|Eye comparison is report-only; above-all-null bodies []. Frozen English source/naming/frame only; no family exclusion or cipher SIGNAL. [Report](H3A27_MARATHON65_20261103.md).|
+|2026-11-03 / Tier1 / 963-CT3|single-83-cycle; FIRST_GATE;181,521 fully paid keys/17.470bits; four hard plants and57 historical whole-domain inequivalence witnesses.|NOTHING / EYE_EMPTY; pilot 2/2; gate correct [1027, 1027, 1027, 1027]; Eye depths [3, 3, 3, 5, 6, 7, 6, 6, 6];20-null maxima [3, 3, 3, 5, 6, 11, 6, 6, 6].|Eye comparison is report-only; above-all-null bodies []. Frozen English source/naming/frame only; no family exclusion or cipher SIGNAL. [Report](H3A27_MARATHON65_20261103.md).|
+|2026-11-03 / Tier1 / 963-G41|generic shuffle; NEW;181,521 fully paid keys/17.470bits; four hard plants and57 historical whole-domain inequivalence witnesses.|NOTHING / EYE_EMPTY; pilot 2/2; gate correct [1027, 1027, 1027, 1027]; Eye depths [6, 6, 6, 10, 8, 8, 8, 8, 8];20-null maxima [6, 6, 6, 13, 8, 14, 8, 8, 8].|Eye comparison is report-only; above-all-null bodies []. Frozen English source/naming/frame only; no family exclusion or cipher SIGNAL. [Report](H3A27_MARATHON65_20261103.md).|
+|2026-11-03 / Tier1 / 963-G28|generic shuffle; NEW;181,521 fully paid keys/17.470bits; four hard plants and57 historical whole-domain inequivalence witnesses.|UNCLEAR / PILOT_FAILS; pilot 1/2; gate correct []; Eye depths None;20-null maxima None.|No Eye authorization from this pilot failure. Frozen English source/naming/frame only; no family exclusion or cipher SIGNAL. [Report](H3A27_MARATHON65_20261103.md).|
+|2026-11-03 / Tier1 / 963-G17|generic shuffle; NEW;181,521 fully paid keys/17.470bits; four hard plants and57 historical whole-domain inequivalence witnesses.|NOTHING / EYE_EMPTY; pilot 2/2; gate correct [1027, 1027, 1027, 1027]; Eye depths [9, 9, 9, 9, 14, 11, 10, 10, 10];20-null maxima [9, 9, 9, 11, 13, 10, 10, 10, 10].|Eye comparison is report-only; above-all-null bodies [4, 5]. Frozen English source/naming/frame only; no family exclusion or cipher SIGNAL. [Report](H3A27_MARATHON65_20261103.md).|
+|2026-11-03 / Tier1 / 963-SG6|small group; NEW;181,521 fully paid keys/17.470bits; four hard plants and57 historical whole-domain inequivalence witnesses.|NOTHING / EYE_EMPTY; pilot 2/2; gate correct [1027, 1027, 1027, 1027]; Eye depths [5, 5, 5, 7, 6, 6, 6, 6, 6];20-null maxima [5, 5, 5, 11, 6, 9, 6, 6, 6].|Eye comparison is report-only; above-all-null bodies []. Frozen English source/naming/frame only; no family exclusion or cipher SIGNAL. [Report](H3A27_MARATHON65_20261103.md).|
+|2026-11-03 / Tier1 / 963-SG24|small group; NEW;181,521 fully paid keys/17.470bits; four hard plants and57 historical whole-domain inequivalence witnesses.|NOTHING / EYE_EMPTY; pilot 2/2; gate correct [1027, 1027, 1027, 1027]; Eye depths [9, 9, 9, 6, 6, 6, 6, 6, 6];20-null maxima [9, 9, 9, 10, 6, 11, 6, 6, 6].|Eye comparison is report-only; above-all-null bodies []. Frozen English source/naming/frame only; no family exclusion or cipher SIGNAL. [Report](H3A27_MARATHON65_20261103.md).|
+|2026-11-03 / Tier1 / 963-SG12|small group; NEW;181,521 fully paid keys/17.470bits; four hard plants and57 historical whole-domain inequivalence witnesses.|UNCLEAR / PILOT_FAILS; pilot 1/2; gate correct []; Eye depths None;20-null maxima None.|No Eye authorization from this pilot failure. Frozen English source/naming/frame only; no family exclusion or cipher SIGNAL. [Report](H3A27_MARATHON65_20261103.md).|
+|2026-11-03 / Tier1 / 963-MVX|multi-voice; FIRST_GATE;181,521 fully paid keys/17.470bits; four hard plants and57 historical whole-domain inequivalence witnesses.|UNCLEAR / PILOT_FAILS; pilot 1/2; gate correct []; Eye depths None;20-null maxima None.|No Eye authorization from this pilot failure. Frozen English source/naming/frame only; no family exclusion or cipher SIGNAL. [Report](H3A27_MARATHON65_20261103.md).|
+
+<!-- /step963 h3-marathon65 -->
+
 <!-- step957 a27-final -->
 ## Daily summary — November 3, 2026 (UTC), step957
 
@@ -21598,7 +21628,7 @@ All four literal models passed their fresh gates, but D1, D2, D4 and L1 each ret
 |---|---|---|---|---|
 |M62 D1 finite keyword deck/update prior explains the framed Eyes|A legal key gives readable exact re-encryption|Unchanged 60,507 keys; fresh 4-plant/4-null gate, one Eye run and four parent nulls|NOTHING — EYE_EMPTY|Gate 4/4 exact; Eye 0 legal/0 admitted; four parent nulls 0 keys|
 |M62 D2 finite keyword deck/update prior explains the framed Eyes|A legal key gives readable exact re-encryption|Unchanged 60,507 keys; fresh 4-plant/4-null gate, one Eye run and four parent nulls|NOTHING — EYE_EMPTY|Gate 4/4 exact; Eye 0 legal/0 admitted; four parent nulls 0 keys|
-|M62 D4 finite keyword deck/update prior explains the framed Eyes|A legal key gives readable exact re-encryption|Unchanged 60,507 keys; fresh 4-plant/4-null gate, one Eye run and four parent nulls|NOTHING — EYE_EMPTY|Gate 4/4 exact; Eye 0 legal/0 admitted; four parent nulls 0 keys|
+|M62 D4 finite keyword deck/update prior explains the framed Eyes|A legal key gives readable exact re-encryption|Unchanged 60,507 keys; fresh 4-plant/4-null gate, one Eye run and four parent nulls|NOTHING — EYE_EMPTY|Gate 4/4 exact; Eye 0 legal/0 admitted; four parent nulls 0 keys Lead resolution recorded in963: this synthetic gate null has82 labels, exactly matching its82-label parent;959 HOLD resolved, with no Eye rerun or historical regrading.|
 |Backward card paths plus Hall matching remove the P874 initial-label wall|Both fresh no-crib anchors solve at 600 seconds|20 independent domain checks, 6 production faults; paired baseline/LPROP anchors and one f=.75 diagnostic|UNCLEAR — LABELS_STILL_WALL|LPROP_SOUND; forecast NO_SLOPE; full domain vectors and cut attribution in report|
 |L1 R2 legality gate is ready for its single earned Eye run|At least 3/4 plants and all four zero-key nulls, then empty parent nulls|Collect historical old-engine result and hold it; verify 51 L1 R2 pins; submit unchanged queue request|UNCLEAR — EYE_EMPTY|See STAGE_G receipts; no old B2/H3 A27 Eye authorization|
 |L1 R2 A30 keyword law explains the framed Eyes|A legal key gives readable exact re-encryption|Unchanged942scientific package;4-plant/4-null gate;single committed Eye run with4parent nulls first|NOTHING — EYE_EMPTY|Gate4/4exact;4nulls0keys;Eye0keys;4parent nulls0keys;13,267,173,368post-warmup settings perpacket|
@@ -21687,7 +21717,7 @@ The A30 short-rule queue was completed using the unchanged offline step 942 pack
 |954 M62 R2 A30|2plant/2null tightness then4plant/4null gate|UNCLEAR|A30_LOOSE;no gate;no Eye authorization|
 |954 M62 D1 A30|2plant/2null tightness then4plant/4null gate|NOTHING|A30_TIGHT;GATE_PASSES;EYE_EMPTY|
 |954 M62 D2 A30|2plant/2null tightness then4plant/4null gate|NOTHING|A30_TIGHT;GATE_PASSES;EYE_EMPTY|
-|954 M62 D4 A30|2plant/2null tightness then4plant/4null gate|NOTHING|A30_TIGHT;GATE_PASSES;EYE_EMPTY|
+|954 M62 D4 A30|2plant/2null tightness then4plant/4null gate|NOTHING|A30_TIGHT;GATE_PASSES;EYE_EMPTY Lead resolution recorded in963: this synthetic gate null has82 labels, exactly matching its82-label parent;959 HOLD resolved, with no Eye rerun or historical regrading.|
 
 Scope: finite keyword models and framing only; no new cipher SIGNAL or family exclusion. Report: [A30 queue and M62 A30](A30_QUEUE_M62A30_20261103.md).
 
@@ -21741,6 +21771,9 @@ Step959 independently rebuilds the authenticated framing, catches6/6 framing and
 
 NEXT: Resolve the two historical D4 coverage holds against their frozen source contracts, without rerunning Eyes.
 
+Current lead resolution (step963):948 D4 gate3 and954 D4 gate2 have82-label nulls that exactly match their82-label synthetic parents. The959 HOLD is resolved by the lead; its historical receipt and all original gate/Eye grades remain preserved. No Eye or historical gate was rerun.
+
+
 
 # Step960 Tier1 rows
 
@@ -21752,3 +21785,12 @@ All 48 frozen short-rule/layout cells are exactly output renamings; no DECK_NEW 
 |new1255 / 923-U1 row-major affine|Derive induced h at fixed word; compare finite 951 maps; prove seven-column alias|Tier1 UNCLEAR for unsearched naming recovery; no Eye exclusion|Correlated naming; no fresh gate or Eye run; results/initial_deck_960_20261103/EQUIVALENCE.md|
 |960 engine/control preservation|Full 954 H3_P0 replay plus 949 native/Python recount|Tier1 CONTROL_PASS; no fresh gate credit|13,920,788,742 word completions; 296 keys; one exact 1,027-character text; 303,992 returned characters re-encrypted|
 |960 layout aliases|Exact affine transformations and keyword parameter quotient|Tier1 NOTHING for separate row/7-column families|ROW_MAJOR = COL7_ASC via m → 7m; 6/720 base column orders affine; KEYCOL6 has 3 route classes from 36 parameters|
+
+
+<!-- step963-fold notes/pending/step962_IDEAS_ROWS.md sha256:93f4db9d65772517d941b3e05a145034d15b230d57473ad4a8a3c9bfa37f1690 -->
+Step 962 tested four real recovery supplies on two freshly frozen affine-deck prose plants and 20 wrong namings per plant. Calibration fails, leaving the 48-hour joint sweep unpriced and no joint gate or Eye run requested; the separately verified B2 A27 package is requested through the slot.
+
+|Idea|Prediction|Test|Tier1 result|Limits|
+|---|---|---|---|---|
+|new1302 affine initial naming prior|The full6806-naming joint sweep fits44h at2workers|Two formal L plants,40wrong namings, fixed origin cubes, calibrated power checks|UNCLEAR — FORECAST_UNRELIABLE; seeARMS/WRONG_NAMINGS/FORECAST|True naming alone is insufficient; caps remainUNKNOWN; no gate or Eye fit|
+|new1307 known-plaintext ceiling|Whole text breaks the joint key-search wall|K andKL real recovery on both framed plants, exact independent witnesses|UNCLEAR — JOINT_UNREACHABLE_48H|Finite search/budget only; not model exclusion or lower runtime bound|
