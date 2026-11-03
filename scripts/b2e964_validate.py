@@ -16,6 +16,8 @@ def build():
 
 def validate():
  checkpoint('B2_runner_validation_before');tic=time.monotonic()
+ import b2e964_own as own
+ own.operation_start=tic
  from a27_speed946_common import sample
  from a27_speed946_filler import natural
  from a27_speed946_collect import physical

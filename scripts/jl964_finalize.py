@@ -35,13 +35,14 @@ def preseed():
  import shutil
  assert not(G/'STATE.json').exists(),'formal job already started'
  from jl964_collect import collect
- source=G/'pilot_twenty';z=collect(source);assert z['cubes']==1
- rows=[]
- for p in (source/'completed').glob('*.json'):
-  dst=G/'completed'/p.name;dst.parent.mkdir(exist_ok=True)
-  if not dst.exists():shutil.copyfile(p,dst)
-  assert sha(p)==sha(dst);rows.append(dict(path=str(dst.relative_to(ROOT)),sha256=sha(dst)))
- wr(D/'PRESEEDED_CUBE.json',dict(passed=True,rows=rows,source='one frozen1200s K_plant0 origin0 pilot cube; same input and exact partition; reuse completion, never rerun it',job_clock='44h starts in actual job; local pilot time separately charged',collection=z))
+ rows=[];collections=[]
+ for name in ['pilot_twenty','pilot_twenty_KL']:
+  source=G/name;z=collect(source);assert z['cubes']==1;collections.append(z)
+  for p in (source/'completed').glob('*.json'):
+   dst=G/'completed'/p.name;dst.parent.mkdir(exist_ok=True)
+   if not dst.exists():shutil.copyfile(p,dst)
+   assert sha(p)==sha(dst);rows.append(dict(path=str(dst.relative_to(ROOT)),sha256=sha(dst)))
+ wr(D/'PRESEEDED_CUBE.json',dict(passed=True,rows=rows,source='two frozen1200s K/KL_plant0 origin0 pilot cubes; same inputs and exact partition; reuse both completions, never rerun them',job_clock='44h starts in actual job; local pilot time separately charged',collections=collections))
 
 def request():
  req=draft();status=subprocess.check_output(['/Users/vycdev/eyeloop/longjob_runner.sh','status'],text=True).strip();assert any(x in status for x in ['finished','failed','expired','stopped','idle','no current']),status

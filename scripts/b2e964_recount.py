@@ -1,4 +1,4 @@
-"""Owned path-only search recount; certified gate result is authenticated once."""
+"""Owned independent search recount; immutable v3 model is cached per search."""
 from b2e964_own import *
 setup()
 from a27_speed946_collect import physical
@@ -10,7 +10,15 @@ def gate_audit(rule):
  assert sha(Path(z['job_base'])/'RESULT.json')==z['frozen_result_sha256']
  return z
 
+def hits_equal(expected,actual):
+ assert len(expected)==len(actual)
+ for x,y in zip(expected,actual):
+  for name in ['key','plaintext','score']:assert x[name]==y[name],('B2_EXACT_HIT_FIELD',name)
+  for name,value in x['features'].items():assert value==y['features'][name],('B2_EXACT_V3_FIELD',name)
+ # Additional941 diagnostics are retained verbatim; none is an acceptance term.
+
 def search_audit(base,rule):
+ scorer=None
  seal=read(base/'ALL_OUTPUTS_SEALED.json');assert sha(base/'INPUT.json')==seal['input_sha256'];assert sha(base/'MANIFEST.json')==seal['manifest_sha256'];inp=read(base/'INPUT.json');manifest=read(base/'MANIFEST.json');output=read(base/'OUTPUT.json');assert seal['complete']==output['complete'];tested=legal=0;hits=[];depths={}
  for i,s in enumerate(seal['chunks']):
   assert s['index']==i;cp=base/s['path'];assert sha(cp)==s['sha256'];c=read(cp);fixed=[i//27,i%27]+[-1]*4;expected=countwords(inp['labels'],tuple(fixed),27)
@@ -18,7 +26,9 @@ def search_audit(base,rule):
   if rule!='B2':assert c['accepted_hits']==v['hits']
   else:
    from a27_speed946_v3collect import Readability
-   scorer=Readability(ROOT);expected_hits=[]
+   
+   if v['hits']and scorer is None:scorer=Readability(ROOT)
+   expected_hits=[]
    for h in v['hits']:
     f=scorer.features(h['plaintext'])
     if scorer.accepts(f):
@@ -27,7 +37,7 @@ def search_audit(base,rule):
       for b in h['plaintext']:
        if t<len(b):score+=float(scorer.lp[((b[t-3]*27+b[t-2])*27+b[t-1])*27+b[t]])
      expected_hits.append(dict(**h,features=f,score=score))
-   expected_hits.sort(key=lambda h:(-h['score'],h['key']['w'],h['key']['mul'],h['key']['off']));assert c['accepted_hits']==expected_hits
+   expected_hits.sort(key=lambda h:(-h['score'],h['key']['w'],h['key']['mul'],h['key']['off']));hits_equal(expected_hits,c['accepted_hits'])
   for h in c['accepted_hits']:assert h['key']['w'][:2]==fixed[:2],'PARTITION_KEY'
   hits+=c['accepted_hits']
   for d,n in(v.get('depths')or{}).items():depths[d]=depths.get(d,0)+n
@@ -37,7 +47,7 @@ def search_audit(base,rule):
   if rule!='B2':assert c['accepted_hits']==v['hits']
   else:
    from a27_speed946_v3collect import Readability
-   scorer=Readability(ROOT)
+   if c['accepted_hits']and scorer is None:scorer=Readability(ROOT)
    for h in c['accepted_hits']:assert scorer.accepts(scorer.features(h['plaintext']))
   for d,n in(v.get('depths')or{}).items():depths[d]=depths.get(d,0)+n
  hits.sort(key=lambda h:(-h['score'],h['key']['w'],h['key']['mul'],h['key']['off']));assert hits==output['hits']and output['accepted_keys']==len(hits)and output['legal_keys']==legal and output['tested_words']==tested and output['depths']==depths

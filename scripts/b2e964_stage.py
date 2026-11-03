@@ -30,7 +30,15 @@ def status():
  save(R/'SLOT_STATUS.json',row);print(json.dumps(row));return row
 
 def collect():
- checkpoint('stage1_collect_before');tic=time.monotonic();s=status();assert s['complete'],'SLOT_STILL_RUNNING';provision();setup()
+ checkpoint('stage1_collect_before');tic=time.monotonic();s=status();assert s['complete'],'SLOT_STILL_RUNNING'
+ pins=read(ROOT/'results/joint_longrun_962_20261103/STAGE_G_PINS.json')['pins'];owned=read(ROOT/'results/joint_longrun_962_20261103/STAGE_G_FREEZE.json')['owned_files'];rows=[]
+ for row in pins+[dict(path=p,sha256=h)for p,h in owned.items()]:
+  assert sha(JOB/row['path'])==row['sha256'];rows.append(row)
+ for row in read(ROOT/'results/joint_long_964_20261103/PINS.json')['rows']:
+  if row['path'].endswith(('a27_eye947_gatecollect.py','a27_eye957_v3collect.py')):
+   assert sha(Path(row['path']))==row['actual'];assert sha(JOB/Path(row['path']).relative_to(ROOT))==row['actual']
+ save(R/'JOB_COPY_PINS.json',dict(passed=True,rows=rows))
+ provision();setup()
  from a27_eye947_gatecollect import collect_job
  z=collect_job('B2',BASE);old=read(BASE/'RESULT.json')
  for field in ['rule','complete','gate_pass','plant_passes','null_passes','grades','manifest_sha256','seal_sha256']:assert z[field]==old[field],('INDEPENDENT_DISAGREEMENT',field)
