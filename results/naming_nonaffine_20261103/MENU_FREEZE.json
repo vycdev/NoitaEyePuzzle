@@ -1,0 +1,92 @@
+{
+  "families": [
+    {
+      "alphabet": "abcdefghijklmnopqrstuvwxyz ",
+      "family": "KM",
+      "fill_orders": 2,
+      "keyword_length": 2,
+      "menu_sha256": "b3e5824196be6a7882e7ba7fd70d92322e3ccc8c31a40817d85cbf517462ce64",
+      "naming_bits": 10.509775004326936,
+      "nonaffine_distinct_maps": 1458,
+      "rank": 1,
+      "raw_parameter_count": 1458,
+      "rule_word_bits": 28.52932501298081,
+      "total_bits": 39.039100017307746
+    },
+    {
+      "alphabet": "abcdefghijklmnopqrstuvwxyz ",
+      "family": "CT",
+      "fill_orders": 1,
+      "keyword_length": 2,
+      "menu_sha256": "e0d8de98ab0f9fde2514f182ed78c2a429d7aa7d1303c3fe074b215f988f07bb",
+      "naming_bits": 9.509775004326936,
+      "nonaffine_distinct_maps": 702,
+      "rank": 2,
+      "raw_parameter_count": 729,
+      "rule_word_bits": 28.52932501298081,
+      "total_bits": 38.039100017307746
+    },
+    {
+      "alphabet": "abcdefghijklmnopqrstuvwxyz ",
+      "family": "G5",
+      "fill_orders": 1,
+      "keyword_length": 2,
+      "menu_sha256": "bb53be5a2f86d5fe5f5dd7ada94b076a65351f2b3a1a30c676eae2d8458de11e",
+      "naming_bits": 9.509775004326936,
+      "nonaffine_distinct_maps": 718,
+      "rank": 3,
+      "raw_parameter_count": 729,
+      "rule_word_bits": 28.52932501298081,
+      "total_bits": 38.039100017307746
+    }
+  ],
+  "frozen_before_pilots": true,
+  "gate": {
+    "acceptance": "LEGALITY except B2 exact946v3",
+    "all_outputs_sealed_before_grading": true,
+    "books": [
+      1410,
+      1420,
+      1430,
+      1440
+    ],
+    "nulls": 4,
+    "plants": 4,
+    "selection": "lexicographic (naming parameter,six word symbols), before answer reveal",
+    "success": ">=3/4 plaintexts>=98% plus independent legal ciphertext equivalence for all residuals; unique plaintext exact; every case must complete; no null legal keys"
+  },
+  "pilot": {
+    "cap_seconds": 30,
+    "plants": 1,
+    "supplied": "rule keyword coordinate0 only; naming entirely unknown",
+    "synthetic_parents": 1,
+    "too_big_seconds": 900,
+    "unknown_forecast": "1.5 * max(plant,parent) seconds * full/supplied stable rank count plus2s"
+  },
+  "prior_order": "KM then CT then G5, within family T1/H2/H3/B3/L1/B2",
+  "rule_rank": [
+    "T1",
+    "H2",
+    "H3",
+    "B3",
+    "L1",
+    "B2"
+  ],
+  "seeds": {
+    "cost": 951300000,
+    "exactness": 951200000,
+    "eye_null": 951800000,
+    "gate": 951400000,
+    "invariants": 951000000,
+    "power": 951100000
+  },
+  "stage1": {
+    "cap_seconds": 2,
+    "discriminates": "all truths retained, at least3/4 nulls proved EMPTY",
+    "encryptions_per_rule": 20000,
+    "node_cap": 200000,
+    "power_cases_each": 4,
+    "truth_keep": "no false EMPTY; caps explicitly reported, not legal"
+  },
+  "truncation": "Keep cells by frozen rank while conservative9*forecast plus gate8*forecast fits numerical remaining minus2400seconds. Capped pilots forecast from actually covered ranks; zero progress means infinity. Gates and Eye searches cannot exceed900seconds or remaining aggregate budget. Every cap unresolved."
+}

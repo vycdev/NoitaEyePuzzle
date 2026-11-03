@@ -1,0 +1,9 @@
+# EYE_RUN951 — frozen release
+
+This document, EYE_FREEZE.json and every scientific file pinned therein must be committed and pushed before the first raw read. Base933 framing only. Exact source authentication, body names/order, arrays and caps are in EYE_FREEZE.json. If no cell is certified, do not read the raw file.
+
+For each discriminating naming-free rule, construct/certify four new Eye-parent nulls before their searches. Any legal null key or capped null blocks that rule. Only four proved-empty nulls authorize its one arbitrary-bijection test. Full DFS EMPTY proves NAMING_FREE_EMPTY; a complete independently replayed witness proves NAMING_FREE_LEGAL; a cap remains unresolved and earns no EMPTY. No blanket rule exclusion follows from a menu run.
+
+For each gate pass, construct and certify four new Eye-parent nulls with950's pinned942/904/759 kernel, preserving per-body histograms, known opening/fork labels, detected equality-isomorph blocks/borders and no adjacent doubles. Nulls are searched first with the identical whole-key naming menu and cap. Any null legal key (even B2-v3-rejected) or cap blocks that cell. Only four empty nulls authorize the one Eye run. Enumerate the whole frozen map menu and all six rule-word values, m=1/o=0 after exact inverse naming; no supplied symbol, language-guided pruning, extra affine map or framing variant. B2 retains946v3.
+
+Any accepted Eye key is EYE_CANDIDATE: stop all further Eye searches immediately; write its exact key, map and full plaintext to the report. Every returned key independently re-encrypts every body. Frozen rank and prefix-depth conventions are unchanged. Capped searches are INCOMPLETE, never empty. One serial numerical worker; aggregate140machine minutes and3.5hours awake. No forbidden live paths, private fixture or historical Eye answer is read.
