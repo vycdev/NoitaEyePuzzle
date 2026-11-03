@@ -1,0 +1,258 @@
+{
+  "build": {
+    "adapted_sha256": "540d2445ea8d6dce5fefe07194ac2ad5e05def99d3c2113b3df7ca4be944344d",
+    "original_sha256": "63959bcff994f5effe546a11521e170f2c791da047aa9aacfde48d3dac692972",
+    "search_source_identical_after_removing_generator_adapter": true
+  },
+  "cap_seconds": 120,
+  "catalog": [
+    {
+      "domains": [
+        [
+          0
+        ],
+        [
+          0
+        ],
+        [
+          0
+        ],
+        [
+          0
+        ]
+      ],
+      "id": "M63_G1",
+      "keys": 1,
+      "name": "Cycle-walk arrow odometer (G1/G2 free-name action class)",
+      "prior": "notes/MARATHON63_20261103.md"
+    },
+    {
+      "domains": [
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14
+        ],
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26
+        ],
+        [
+          0
+        ],
+        [
+          0
+        ]
+      ],
+      "id": "M61_A1",
+      "keys": 405,
+      "name": "Affine safe-reader map",
+      "prior": "notes/M61_GATE_EYE_20261102.md"
+    },
+    {
+      "domains": [
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26
+        ],
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26
+        ],
+        [
+          0
+        ],
+        [
+          0
+        ]
+      ],
+      "id": "M61_A4",
+      "keys": 729,
+      "name": "Reader/complement rank rotation",
+      "prior": "notes/M61_GATE_EYE_20261102.md"
+    },
+    {
+      "domains": [
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26
+        ],
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26
+        ],
+        [
+          0
+        ],
+        [
+          0
+        ]
+      ],
+      "id": "M62_K1",
+      "keys": 729,
+      "name": "Keyword cumulative rank increment",
+      "prior": "notes/MARATHON62_20261102.md"
+    }
+  ],
+  "eligibility": "Only one-output-per-letter, memoryless reset deck actions fit unchanged981 DFS. Stateful and variable-rate prior machines are not swapped into an incompatible engine.",
+  "key_prior": "All nominal memoryless action keywords after absorbing initial naming and offset into fully free83card names; G1/G2 coincide exactly under free naming and count once",
+  "labels": "W_TIGHT if2/2 exhaustive true keyword/exact text and both nulls empty; otherwise W_SLOW; SW_RECOVERS if2/2 exact, both nulls empty; no owner gate or Eye credit",
+  "nulls": 2,
+  "order": "ascending nominal action key size, then earlier marathon then model ID; G1/G2 alias counted once",
+  "pins": {
+    "notes/M61_GATE_EYE_20261102.md": "6ac6bc996b8f356fcfc39f56cf58ed0f349e2a81f5d29385e5c4d2d39a64f8d6",
+    "notes/MARATHON62_20261102.md": "4eca4ab731f88267e61195a0fc76391ed9830ebbe129810b9be29d8527244e50",
+    "notes/MARATHON63_20261103.md": "009e03da4269149ac8ddf375658bac3540e5ce81489824000d98ad0a16ac0774",
+    "scripts/lfn981_engine.cpp": "63959bcff994f5effe546a11521e170f2c791da047aa9aacfde48d3dac692972",
+    "scripts/m61_models.py": "89ec9291285dc6f182c8c92afa9476f7d896a2be9a8e1b49cab7dba94d1932a1",
+    "scripts/m62_models.py": "e085f75ddd8016ad0472faf34028186d38ab53410b90c1afc755fa6cb67929ea",
+    "scripts/m63_models.py": "76df2cb00aafff163944f2d53311ab522d731908d5359b6b43cc073e838c2833"
+  },
+  "plants": 2,
+  "seeds": "source988500000+100*model_index+i; key988510000+100*model_index+i; null988520000+100*model_index+4*i",
+  "selection": "numeric keyword then naming, no language model",
+  "source": "981 pilot public normalized books31003,31004; new windows; not fresh gate books",
+  "tests": [
+    "whole plaintext",
+    "SW211"
+  ],
+  "witness_limit": 1000,
+  "witness_limit_rule": "WITNESS_LIMIT is UNKNOWN; full-text calls have at most729 representatives so cannot hit this buffer bound"
+}

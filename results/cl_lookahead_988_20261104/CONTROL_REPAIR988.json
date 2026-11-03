@@ -1,0 +1,7 @@
+{
+  "stage": "before development diagnostic and fresh evaluation",
+  "first_control_attempt": "generated/controls.log; original controls_* and tiny/full call outputs retained",
+  "issue": "Retention evaluator required exact q from a canonical unused-name representative; emitted truth text survived, but unused names can differ.",
+  "repair": "Enumerate every unused-name completion in retention controls, explicitly check that the original key is present. Repeat complete controls with controls_r2_ call names.",
+  "engine_changes_before_repeat": "Count/assert cache truth retention and use remaining-label frequency to break MRV ordering ties. No development or fresh plant result has yet been observed."
+}
