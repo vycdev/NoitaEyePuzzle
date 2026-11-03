@@ -1,3 +1,25 @@
+<!-- step947 a27-eye -->
+## Daily summary — November 3, 2026 (UTC), step947
+
+English short-rule recovery work stayed within a measured time allowance, with the remaining tests left queued.
+The recovery checks and checks with artificial messages determined which rules could be tried on the Eye messages.
+Every permitted Eye attempt used the frozen settings and four matching shuffled controls.
+No readable Eye text appeared, and the exact results and limits are preserved in the linked report.
+The next task is to run the next frozen English recovery test before considering another Eye attempt.
+
+## Step947 — English short-rule gates and conditional Eye attempts
+
+|Date / Tier / ID|Hypothesis and test|Result|Scope|
+|---|---|---|---|
+|2026-11-02 / Tier1 /947-B3|Frozen946 A27 full-key gate; if passing, two synthetic runner parents then one Eye run with four exact parent nulls.|NOTHING / A27_GATE_PASS; plants [1027, 1027, 1027, 1027]; gate nulls [0, 0, 0, 0]; RUNNER_VALIDATED; EYE_EMPTY; Eye nulls [0, 0, 0, 0].|[Report](A27_EYE_RUN_20261102.md); finite frozen scope, no prose claim or family exclusion.|
+|2026-11-02 / Tier1 /947-L1|Frozen946 A27 full-key gate; if passing, two synthetic runner parents then one Eye run with four exact parent nulls.|UNCLEAR / DEFERRED_TO_LANE3; plants not run; gate nulls not run; NOT_RUN; NOT_AUTHORIZED; Eye nulls None.|[Report](A27_EYE_RUN_20261102.md); finite frozen scope, no prose claim or family exclusion.|
+|2026-11-02 / Tier1 /947-H2|Frozen946 A27 full-key gate; if passing, two synthetic runner parents then one Eye run with four exact parent nulls.|UNCLEAR / DEFERRED_TO_LANE3; plants not run; gate nulls not run; NOT_RUN; NOT_AUTHORIZED; Eye nulls None.|[Report](A27_EYE_RUN_20261102.md); finite frozen scope, no prose claim or family exclusion.|
+|2026-11-02 / Tier1 /947-T1|Frozen946 A27 full-key gate; if passing, two synthetic runner parents then one Eye run with four exact parent nulls.|UNCLEAR / DEFERRED_TO_LANE3; plants not run; gate nulls not run; NOT_RUN; NOT_AUTHORIZED; Eye nulls None.|[Report](A27_EYE_RUN_20261102.md); finite frozen scope, no prose claim or family exclusion.|
+|2026-11-02 / Tier1 /947-H3|Frozen946 A27 full-key gate; if passing, two synthetic runner parents then one Eye run with four exact parent nulls.|UNCLEAR / DEFERRED_TO_LANE3; plants not run; gate nulls not run; NOT_RUN; NOT_AUTHORIZED; Eye nulls None.|[Report](A27_EYE_RUN_20261102.md); finite frozen scope, no prose claim or family exclusion.|
+|2026-11-02 / Tier1 /947-B2|Frozen946 A27 full-key gate; if passing, two synthetic runner parents then one Eye run with four exact parent nulls.|UNCLEAR / DEFERRED_TO_LANE3; plants not run; gate nulls not run; NOT_RUN; NOT_AUTHORIZED; Eye nulls None.|[Report](A27_EYE_RUN_20261102.md); finite frozen scope, no prose claim or family exclusion.|
+
+<!-- /step947 a27-eye -->
+
 <!-- step946 a27-speed -->
 ## Daily summary — November 2, 2026 (UTC), step946
 
@@ -21444,3 +21466,49 @@ Readable public-book text appeared only in synthetic controls; the independent r
 |1|Formal gate plus agreeing red-team may authorize the frozen request.|Read-only StageG boundary/close checks.|GATE_STILL_RUNNING; request held by PRUNE_UNSOUND.|6/9 graded, 3 exact plants, 3 rejected nulls; 06_PLANT 196/729; 24.263 machine min.|
 
 Report: [B2_ENGINE_REDTEAM_20261102.md](B2_ENGINE_REDTEAM_20261102.md). Receipts: [results](../results/b2_engine_redteam_20261102/). No cipher SIGNAL, family exclusion or recovery-gate credit.
+
+
+# Step 944 side-lane handoff
+
+All six short rules admit the complete opening-mask pattern, but the long ciphertext return blocks do not force copied plaintext. After 48/48 exact fresh plant recoveries, the 4,608 English and 4,256 Finnish form menus admitted zero Eye keys and no readable text.
+
+| Date / Tier / ID | Hypothesis and test | Result | Scope |
+|---|---|---|---|
+| 2026-11-02 / Tier 1 / 944-S | Derive exact B2/H3/T1/H2/B3/L1 opening skeletons. | All six possible; 120,000 random pairs and 1,572,864 reduced exhaustive pairs pass. | No finite synchronization bound. [Report](../FORM_TEMPLATES_20261102.md). |
+| 2026-11-02 / Tier 1 / 944-M | Public record openings and three bilingual finite persona grammars. | 4,608 A27 / 4,256 A30 entries; no complete natural tree in 167 documents. | 512 partial corpus prefixes/A plus complete persona forms. [Menu](../../results/form_templates_20261102/MENU_BUILD.json). |
+| 2026-11-02 / Tier 1 / 944-G | Frozen exact form-recovery gate. | 48/48 exact plants; zero wrong-entry/null keys or caps. | Owner gate unchanged; same-executor output sealing. [Gate](../../results/form_templates_20261102/GATE.json). |
+| 2026-11-02 / Tier 1 / 944-E | One published Eye union/rule/A and four matched decoys. | 53,184 entries / 4,236 group calls; zero keys, null keys or caps. | TEMPLATE_MENU_EMPTY in all 12 cells; finite-menu result. [Results](../../results/form_templates_20261102/EYE_RESULTS.json). |
+
+Full-mask certificate: 265 supplied random legal keys, 161 independently re-encrypted saved packets, both letter outcomes for all 24,300 FREE cells; zero unresolved. Equality masks only, no Eye-key fit or recovery credit. The independent recount passes 197 Eye group calls, including six nonempty catalogues.
+
+NEXT: Build a state-aware form-constraint propagator that applies the postfork return equations before enumerating concrete blank values, validated on fresh short-rule plants.
+
+
+# Step948 side-lane Tier1 rows
+
+D1, D2 and D4 each passed all four fresh exact-recovery controls, but their single Eye runs and all twelve Eye-parent nulls returned zero legal keys. Label propagation passed 20 independent domain audits and six fault controls; joint status is LABELS_STILL_WALL, forecast is NO_SLOPE, and Stage G is SLOT_BUSY.
+
+|Hypothesis|Expected observation|Test|Result|Numerical line|
+|---|---|---|---|---|
+|M62 D1 finite keyword deck/update prior explains the framed Eyes|A legal key gives readable exact re-encryption|Unchanged 60,507 keys; fresh 4-plant/4-null gate, one Eye run and four parent nulls|NOTHING — EYE_EMPTY|Gate 4/4 exact; Eye 0 legal/0 admitted; four parent nulls 0 keys|
+|M62 D2 finite keyword deck/update prior explains the framed Eyes|A legal key gives readable exact re-encryption|Unchanged 60,507 keys; fresh 4-plant/4-null gate, one Eye run and four parent nulls|NOTHING — EYE_EMPTY|Gate 4/4 exact; Eye 0 legal/0 admitted; four parent nulls 0 keys|
+|M62 D4 finite keyword deck/update prior explains the framed Eyes|A legal key gives readable exact re-encryption|Unchanged 60,507 keys; fresh 4-plant/4-null gate, one Eye run and four parent nulls|NOTHING — EYE_EMPTY|Gate 4/4 exact; Eye 0 legal/0 admitted; four parent nulls 0 keys|
+|Backward card paths plus Hall matching remove the P874 initial-label wall|Both fresh no-crib anchors solve at 600 seconds|20 independent domain checks, 6 production faults; paired baseline/LPROP anchors and one f=.75 diagnostic|UNCLEAR — LABELS_STILL_WALL|LPROP_SOUND; forecast NO_SLOPE; full domain vectors and cut attribution in report|
+|L1 R2 legality gate is ready for its single earned Eye run|At least 3/4 plants and all four zero-key nulls, then empty parent nulls|Collect historical old-engine result and hold it; verify 51 L1 R2 pins; submit unchanged queue request|UNCLEAR — SLOT_BUSY|See STAGE_G receipts; no old B2/H3 A27 Eye authorization|
+
+Evidence: [step948 report](../JOINT_LABELPROP_20261102.md). Frozen models and finite domains only; no new cipher SIGNAL or broader family exclusion.
+
+
+# Step949 pending Tier1 rows
+
+The independent physical enumerator and frozen short-rule engines agreed on all 468 synthetic domains, including 1,835,378 key comparisons and 16,518,402 body-depth cells. Readable text appeared only in known public-book synthetic plants; the mandatory mutant pilot caught 11/12, and no Eye input or live verdict was accessed.
+
+|Hypothesis|Expected observation|Test|Result|Numerical line|
+|---|---|---|---|---|
+|942/946 exact legality shortcuts preserve complete key/plaintext sets on adversarial and Eye-shaped synthetic input.|Independent literal physical enumeration agrees, including zero-key body depths.|Frozen main and strict-column cohorts; source pins and all 720-route affine warmup labels.|NOTHING — no engineering counterexample; ENGINE_SOUND on finite domains, no cipher SIGNAL.|180 packets / 468 domains / 1835378 key comparisons; 0 misses / 0 extras; 16518402 depth cells match.|
+|The comparison harness detects plausible pruning/counting faults.|At least 10 of 12 actual source mutants flagged before main generation.|Frozen 108-packet pilot; separate fresh count-cache follow-up.|UNCLEAR — mandatory power passes 11/12; residual limitation retained.|11/12 primary; surviving cache mutant follow-up CAUGHT; 0 gate credit.|
+|An independent full replay can audit a later empty short-rule verdict.|Standalone program and explicit completion contract with an honest forecast.|Two synthetic Eye-shaped parents/rule/alphabet, warmup-valid shards and capped CLI smoke.|UNCLEAR — unsubmitted extrapolation; no actual-input run.|Cheapest B2 A27 = 94.189 compute hours; profile I/O excluded.|
+
+Full report: [ENGINE_REDTEAM_20261102.md](../ENGINE_REDTEAM_20261102.md). Compact receipts: [engine_redteam_20261102](../../results/engine_redteam_20261102/).
+
+NEXT: Build a durable, independently partitioned and resumable replay of the B2 A27 empty short-rule search using the sealed 949 physical decoder.
