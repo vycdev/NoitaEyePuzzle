@@ -1,3 +1,11 @@
+## Daily summary — November3,2026 (UTC), step973
+
+We tested whether repeated-looking passages supply enough extra letter matches to recover a fully shuffled symbol deck from short openings.
+The engine passed exact small examples and replayed the earlier results, but the passage rule still asserted some false letter matches after trimming six letters from each end.
+None of the twelve normal-opening or no-opening tests qualified for the fresh recovery gate needed before an Eye search.
+The artificial examples, matching shuffled controls and capped searches are recorded with their limits, and no Eye text was read or decoded.
+The next task is to make the passage rule retain the real plaintext on fresh artificial examples before spending more time on recovery.
+
 ## Daily summary — November3,2026 (UTC), step972
 
 We tested whether guessed shared openings make a completely shuffled symbol deck recoverable under six short cipher rules.
@@ -22037,3 +22045,54 @@ Five short rules for the letter actions were built and checked on fresh test mes
 |2026-11-03 /Tier1 /972-B2-A27|Shared natural opening cribs identify a fully shuffled83-label naming under B2.|2fresh conditioned plants;1x/2x/4x/half-x ladder;40wrong cribs+4structural nulls; legality only.|UNCLEAR /SEARCH_TOO_SLOW;1x exact0/2;2x exact0/2;L*=not established;wrong empty35/40;null empty0/4;0gates/0Eye.|Caps UNKNOWN; longer-rung pilots earn no1x gate credit; no family exclusion. [Report](FREE_NAMING_CRIB_20261103.md).|
 |2026-11-03 /Tier1 /972-B2-A30|Shared natural opening cribs identify a fully shuffled83-label naming under B2.|2fresh conditioned plants;1x/2x/4x/half-x ladder;40wrong cribs+4structural nulls; legality only.|UNCLEAR /SEARCH_TOO_SLOW;1x exact0/2;2x exact2/2;L*=not established;wrong empty37/40;null empty0/4;0gates/0Eye.|Caps UNKNOWN; longer-rung pilots earn no1x gate credit; no family exclusion. [Report](FREE_NAMING_CRIB_20261103.md).|
 |2026-11-03 /Tier1 /972-engine|Exact legal free-naming DFS agrees with finite oracle and catches known contradictions.|42reduced exact sets,40,068tuples,6faults,12full-size supplied controls; independent physical replay.|ENGINE_SOUND;6/6faults; all saved witnesses re-encrypt;0actual Eye runs.|Reduced domains and frozen capped full searches; no decoder success outside measured controls. [Recount](../results/free_naming_crib_972_20261103/RECOUNT.json).|
+
+
+# Step971 — continuation and completion of new1323
+
+All thirty alphabet checks and engine replays found no readable Eye text or legal key. The fresh recovery test passed, while the running long search is expected to leave many starting cases unfinished at its time limit.
+
+Lane1: update existing new1323; these are its completion receipts, not a new idea-number allocation.
+
+|Entry|Tier|Result|Evidence and limits|
+|---|---:|---|---|
+|new1323 completion|1|NOTHING:30 EYE_EMPTY|23 held uncovered passes +6 A30P replays +fresh-gated K1/A29;120 certified empty Eye-parent nulls.150 saved censuses/120 certificates independently recounted. notes/ALPHABET_EYE_20261103.md; results/alphabet3_971_20261103/.|
+|new1323 freshness|1|FRESHNESS_PASS|12 prior pilot/gate books versus8 M66 books:96 pre-access ID/SHA/200-character A29-view comparisons clear;192 post-run A26/A30P window checks also clear. No replacements. Only published M66 SOURCES/note and independently downloaded public texts used.|
+|new1323 K1/A29 owner gate|1|GATE_PASSES, synthetic only|4 fresh Finnish books; first numeric key;4/4 at1018/1027=99.1237%, every residual physically ciphertext-equivalent;4/4 nulls exhaustive zero-key. All8 outputs sealed before grading;969 grades unchanged; no extra all-alternative tightness guard.|
+|new1323 containment replays|1|6/6 agree with954/948|T1/H2/H3/B3/L1/B2 A30P use969 engine, declared seeds/caps; all empty. No CONTAINMENT_BROKEN. Six confirmations add0 new prior-domain coverage.|
+|new1323 alphabet assumption|1|UNCLEAR beyond finite models|24 previously uncovered cells now have empty censuses; six covered cells independently replayed. Does not exclude A26/A29/A30P plaintext or general deck ciphers. Ring depths2–9 vs null maxima2–10; short lower bounds9–28 vs9–28. R2/A29 west3/body5 exact9vs7 is report-only, no SIGNAL.|
+|joint964 projection from971|1|UNCLEAR / projected partial search|Read-only snapshot23 processed/679 open. At observed20minute slow calls and2workers, about37–38/83 origins processed per arm by44h; slow UNKNOWN origins remain unproved, NULL_K about38 proved. Pre-registered collector rule: unfinished origins mean partial search, not exhaustive wall. No job write or collection.|
+
+NEXT: Calibrate globally mixed keyword naming with CL actions on fresh synthetic books before another owner gate.
+
+
+Four short rules found a valid puzzle key for both whole-text test messages, while the fifth solved one of the two. The opening tests did not qualify any rule for an owner gate, so no Eye input was accessed and no unknown readable text appeared.
+
+|Step|Tier|Idea|Result|Evidence|Scope|
+|---|---|---|---|---|---|
+|970.0|1|TIED_ONE, 8 action bits|FAMILY_SOLVES 2/2; CRIB_TOO_SHORT|[Report](STRUCTURED_ACTIONS_CRIB_20261103.md); [Families](../results/struct_actions_970_20261103/ACTION_FAMILIES.json)|Synthetic only; no owner-gate or Eye credit|
+|970.1|1|TIED_THREE, 24 action bits|FAMILY_WALL 1/2; L* deferred|[Report](STRUCTURED_ACTIONS_CRIB_20261103.md); [Families](../results/struct_actions_970_20261103/ACTION_FAMILIES.json)|Synthetic only; no owner-gate or Eye credit|
+|970.2|1|CYCLE_STENCIL, 8 action bits|FAMILY_SOLVES 2/2; CRIB_TOO_SHORT|[Report](STRUCTURED_ACTIONS_CRIB_20261103.md); [Families](../results/struct_actions_970_20261103/ACTION_FAMILIES.json)|Synthetic only; no owner-gate or Eye credit|
+|970.3|1|BIT_SWITCH, 12 action bits|FAMILY_SOLVES 2/2; CRIB_TOO_SHORT|[Report](STRUCTURED_ACTIONS_CRIB_20261103.md); [Families](../results/struct_actions_970_20261103/ACTION_FAMILIES.json)|Synthetic only; no owner-gate or Eye credit|
+|970.4|1|ROUND_ROBIN, 12 action bits|FAMILY_SOLVES 2/2; CRIB_TOO_SHORT|[Report](STRUCTURED_ACTIONS_CRIB_20261103.md); [Families](../results/struct_actions_970_20261103/ACTION_FAMILIES.json)|Synthetic only; no owner-gate or Eye credit|
+
+
+## Step973 — Map-tied free naming (new1328)
+
+|Date / tier / ID|Hypothesis and frozen test|Outcome|Limits and evidence|
+|---|---|---|---|
+|2026-11-03 /Tier1 /973-T1-A27|Ciphertext-only m=6 tied equality components; original972two plants,1x/0x/half-x/2x, matched original decoys/nulls, unchanged caps.|TIES_TOO_SLOW; priorSEARCH_TOO_SLOW;1xexact0/2,0xexact0/2; executed-node ratio1.3185.|TIES_IMPURE:4140/4144 true retention pairs; caps UNKNOWN, ratios not speedups;0gates/0Eye. [Report](MAP_TIED_FREE_NAMING_20261103.md).|
+|2026-11-03 /Tier1 /973-T1-A30|Ciphertext-only m=6 tied equality components; original972two plants,1x/0x/half-x/2x, matched original decoys/nulls, unchanged caps.|TIES_TOO_SLOW; priorSEARCH_TOO_SLOW;1xexact0/2,0xexact0/2; executed-node ratio1.0511.|TIES_IMPURE:4140/4144 true retention pairs; caps UNKNOWN, ratios not speedups;0gates/0Eye. [Report](MAP_TIED_FREE_NAMING_20261103.md).|
+|2026-11-03 /Tier1 /973-H2-A27|Ciphertext-only m=6 tied equality components; original972two plants,1x/0x/half-x/2x, matched original decoys/nulls, unchanged caps.|TIES_TOO_SLOW; priorCRIB_TOO_SHORT;1xexact0/2,0xexact0/2; executed-node ratio1.0286.|TIES_IMPURE:4140/4144 true retention pairs; caps UNKNOWN, ratios not speedups;0gates/0Eye. [Report](MAP_TIED_FREE_NAMING_20261103.md).|
+|2026-11-03 /Tier1 /973-H2-A30|Ciphertext-only m=6 tied equality components; original972two plants,1x/0x/half-x/2x, matched original decoys/nulls, unchanged caps.|TIES_TOO_SLOW; priorCRIB_TOO_SHORT;1xexact0/2,0xexact0/2; executed-node ratio1.0008.|TIES_IMPURE:4140/4144 true retention pairs; caps UNKNOWN, ratios not speedups;0gates/0Eye. [Report](MAP_TIED_FREE_NAMING_20261103.md).|
+|2026-11-03 /Tier1 /973-H3-A27|Ciphertext-only m=6 tied equality components; original972two plants,1x/0x/half-x/2x, matched original decoys/nulls, unchanged caps.|TIES_TOO_SHORT; priorCRIB_TOO_SHORT;1xexact0/2,0xexact0/2; executed-node ratio0.9949.|TIES_IMPURE:4140/4144 true retention pairs; caps UNKNOWN, ratios not speedups;0gates/0Eye. [Report](MAP_TIED_FREE_NAMING_20261103.md).|
+|2026-11-03 /Tier1 /973-H3-A30|Ciphertext-only m=6 tied equality components; original972two plants,1x/0x/half-x/2x, matched original decoys/nulls, unchanged caps.|TIES_TOO_SHORT; priorCRIB_TOO_SHORT;1xexact0/2,0xexact0/2; executed-node ratio1.0124.|TIES_IMPURE:4140/4144 true retention pairs; caps UNKNOWN, ratios not speedups;0gates/0Eye. [Report](MAP_TIED_FREE_NAMING_20261103.md).|
+|2026-11-03 /Tier1 /973-B3-A27|Ciphertext-only m=6 tied equality components; original972two plants,1x/0x/half-x/2x, matched original decoys/nulls, unchanged caps.|TIES_TOO_SHORT; priorCRIB_TOO_SHORT;1xexact0/2,0xexact0/2; executed-node ratio0.9666.|TIES_IMPURE:4140/4144 true retention pairs; caps UNKNOWN, ratios not speedups;0gates/0Eye. [Report](MAP_TIED_FREE_NAMING_20261103.md).|
+|2026-11-03 /Tier1 /973-B3-A30|Ciphertext-only m=6 tied equality components; original972two plants,1x/0x/half-x/2x, matched original decoys/nulls, unchanged caps.|TIES_TOO_SHORT; priorCRIB_TOO_SHORT;1xexact0/2,0xexact0/2; executed-node ratio0.9860.|TIES_IMPURE:4140/4144 true retention pairs; caps UNKNOWN, ratios not speedups;0gates/0Eye. [Report](MAP_TIED_FREE_NAMING_20261103.md).|
+|2026-11-03 /Tier1 /973-L1-A27|Ciphertext-only m=6 tied equality components; original972two plants,1x/0x/half-x/2x, matched original decoys/nulls, unchanged caps.|TIES_TOO_SHORT; priorCRIB_TOO_SHORT;1xexact0/2,0xexact0/2; executed-node ratio0.8369.|TIES_IMPURE:4140/4144 true retention pairs; caps UNKNOWN, ratios not speedups;0gates/0Eye. [Report](MAP_TIED_FREE_NAMING_20261103.md).|
+|2026-11-03 /Tier1 /973-L1-A30|Ciphertext-only m=6 tied equality components; original972two plants,1x/0x/half-x/2x, matched original decoys/nulls, unchanged caps.|TIES_TOO_SLOW; priorCRIB_TOO_SHORT;1xexact0/2,0xexact0/2; executed-node ratio1.0071.|TIES_IMPURE:4140/4144 true retention pairs; caps UNKNOWN, ratios not speedups;0gates/0Eye. [Report](MAP_TIED_FREE_NAMING_20261103.md).|
+|2026-11-03 /Tier1 /973-B2-A27|Ciphertext-only m=6 tied equality components; original972two plants,1x/0x/half-x/2x, matched original decoys/nulls, unchanged caps.|TIES_TOO_SLOW; priorSEARCH_TOO_SLOW;1xexact0/2,0xexact0/2; executed-node ratio1.0051.|TIES_IMPURE:4140/4144 true retention pairs; caps UNKNOWN, ratios not speedups;0gates/0Eye. [Report](MAP_TIED_FREE_NAMING_20261103.md).|
+|2026-11-03 /Tier1 /973-B2-A30|Ciphertext-only m=6 tied equality components; original972two plants,1x/0x/half-x/2x, matched original decoys/nulls, unchanged caps.|TIES_TOO_SLOW; priorSEARCH_TOO_SLOW;1xexact0/2,0xexact0/2; executed-node ratio0.9976.|TIES_IMPURE:4140/4144 true retention pairs; caps UNKNOWN, ratios not speedups;0gates/0Eye. [Report](MAP_TIED_FREE_NAMING_20261103.md).|
+|2026-11-03 /Tier1 /new1328|Use detector-derived repeated passages as exact plaintext ties to tighten free naming.|TIES_IMPURE; frozen m=6;4140/4144 true pairs on8fresh plants;48reduced exact comparisons,3faults,4untied plant replays pass.|No family exclusion or new gate credit; next needs a truth-retaining tie rule. [Recount](../results/map_tied_naming_973_20261103/RECOUNT.json).|
+|2026-11-03 /Tier1 /new1327 (972 NEXT)|Complete H3/A27 untied1x census under a newly frozen long budget.|DEFERRED;972draft preserved unsubmitted, not superseded by known-impure973ties; no job submission.|973does not establish that the long run is needed; prioritize fixing ciphertext-only ties first. [Draft status](../results/map_tied_naming_973_20261103/DRAFT_STATUS.json).|
+
+Step973 timing exception: TIME_LIMIT_EXCEEDED_CLOSEOUT. Search ended12:52:56UTC; passing recount12:56:46UTC at80.250elapsed minutes; next closeout timestamp15:41:19UTC at244.791minutes. The164.541minute gap has UNKNOWN cause and is not subtracted under the never-sleep contract. No research follows the detected overrun; only required checks/Git delivery. [Receipt](../results/map_tied_naming_973_20261103/TIME_LIMIT.json).

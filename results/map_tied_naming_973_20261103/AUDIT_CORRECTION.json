@@ -1,0 +1,8 @@
+{
+  "issue": "An early recount script was accidentally included in PILOT_FREEZE before extra closeout checks were added.",
+  "changed_file": "scripts/mtn973_recount.py",
+  "restored_sha256": "72481c28324fe3e90f6c788a54f9206ef1ddb0dde11829efe44195a8409afc31",
+  "production_solver_hashes_changed": false,
+  "resolution": "Restored exact original pinned recount; moved added decision checks to mtn973_decision_recount.py; repeat independent recount and run supplement.",
+  "failed_recount_seconds_conservative": 100
+}

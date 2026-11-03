@@ -1,0 +1,112 @@
+{
+  "before_calls": true,
+  "caps": {
+    "nodes": 200000000,
+    "null_seconds": 10,
+    "truth_seconds": 30,
+    "witnesses": 16,
+    "wrong_seconds": 5
+  },
+  "cells": [
+    {
+      "A": 27,
+      "rule": "T1"
+    },
+    {
+      "A": 30,
+      "rule": "T1"
+    },
+    {
+      "A": 27,
+      "rule": "H2"
+    },
+    {
+      "A": 30,
+      "rule": "H2"
+    },
+    {
+      "A": 27,
+      "rule": "H3"
+    },
+    {
+      "A": 30,
+      "rule": "H3"
+    },
+    {
+      "A": 27,
+      "rule": "B3"
+    },
+    {
+      "A": 30,
+      "rule": "B3"
+    },
+    {
+      "A": 27,
+      "rule": "L1"
+    },
+    {
+      "A": 30,
+      "rule": "L1"
+    },
+    {
+      "A": 27,
+      "rule": "B2"
+    },
+    {
+      "A": 30,
+      "rule": "B2"
+    }
+  ],
+  "decoys": "exact20 step972 menu entries per plant;1x primary. Companion for .5x/2x only if both truths exhaustive>=98%; same decoys overwrite starts of true extended prefixes",
+  "labels": "TIES_TIGHT_0X preferred if qualified, else TIES_TIGHT_1X; else TIES_LOOSE for witnessed low accuracy/control keys or exhaustive true rejection caused by impure T; else TIES_TOO_SHORT if2x qualifies; else TIES_TOO_SLOW (capped UNKNOWN)",
+  "long": "one300second truth call per still UNKNOWN1x cell, first UNKNOWN plant, no grading upgrade or gate credit",
+  "menu_sha256": "79de1e4985cd20f8658acb5a835e42b4a17ea812507145825088c2535f1331ff",
+  "mismatch": "TIES_IMPURE true rejections are model-assumption failures, not engine control failures or cipher exclusions",
+  "nulls": "exact2 step972 structural packets per plant, T on own ciphertext; primary1x and0x. Companion .5x/2x only if truths exhaustive>=98%",
+  "plants": "exact24 step972 pilot packets; no new secret source in development",
+  "rungs": [
+    [
+      "1x",
+      1
+    ],
+    [
+      "0x",
+      0
+    ],
+    [
+      "0.5x",
+      0.5
+    ],
+    [
+      "2x",
+      2
+    ]
+  ],
+  "selection": "first deterministic DFS witness; all witnesses independently reencrypt; residual differences equivalent iff alternate legal key reproduces identical ciphertext",
+  "solver_files": {
+    "scripts/mtn973_common.py": "dfdd601b91bbebc272d9d4ad14e40ace7831cab962b8b1dbd31fbbd04b1b461f",
+    "scripts/mtn973_detect.cpp": "8b352a22510afdadfcfeefa0d87b38b6192b992d61a8f09d5d3282515674c772",
+    "scripts/mtn973_engine.cpp": "73aae959a47285f85add844f0e9a3f9ffeabb2b41cf31a381e0a9780c7defb9b",
+    "scripts/mtn973_independent.py": "8c49f2e17c24308c8a8d105d40b7b41bf1b888a063358124f7be1a11eb17df12",
+    "scripts/mtn973_native.py": "5b532b16f91daab7c4d89ef86385a1f548459ab3e8588940662ab12c736223ab",
+    "scripts/mtn973_pilot.py": "0c561877310e306f062f45e8e1d7807a942b28ddf08985d65a8a5a0ac590edc7",
+    "scripts/mtn973_recount.py": "72481c28324fe3e90f6c788a54f9206ef1ddb0dde11829efe44195a8409afc31",
+    "scripts/mtn973_reference.py": "6413285f6dc904ba69b85c345af858ec8017e954888c34c02683076d3deec4d0",
+    "scripts/mtn973_rules.cpp": "bdeb728b99e7b33689a5c3f08a8554a1077bba0c4d2c6af3b56e0c6f904ab01c",
+    "scripts/mtn973_run.py": "a53403950cfc8748aff4791f8bbd4d1215e71e900d903a43bfedd14de4a9724e",
+    "scripts/mtn973_source.py": "35a1cf0ee88ee714c6f3342cc0f07ba1cf3c4107082c9265587db4697454d699",
+    "scripts/mtn973_stage1.py": "d5dbcc4f0b3a1b913c601f1e57b638acb0b85dc88642dfc4114a700b6145798c",
+    "scripts/mtn973_ties.py": "ac6965320556bc46551b43ec12716558fb30257c0a85d5c3d90b75f756db5724"
+  },
+  "ties": {
+    "before_pilot": true,
+    "detector": "8b352a22510afdadfcfeefa0d87b38b6192b992d61a8f09d5d3282515674c772",
+    "independent_detector": "8c49f2e17c24308c8a8d105d40b7b41bf1b888a063358124f7be1a11eb17df12",
+    "label": "TIES_IMPURE",
+    "m": 6,
+    "retention_only_not_universal": true,
+    "rule": "m removed from both ends; every reported detector hit used; no truth-selected hits"
+  },
+  "tight": "both truth censuses exhaustive nonempty; every witness>=1007/1027 and exact reencrypt; applicable wrong and structural controls exhaustive0keys",
+  "zero_x": "empty prefixes; wrong-menu crib trials are inapplicable, not silently treated as empty; both structural nulls tested without cribs"
+}
