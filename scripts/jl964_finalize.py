@@ -58,11 +58,16 @@ def request():
  wr(dest,req);wr(D/'REQUEST_RECORD.json',dict(label='JOB_REQUESTED',request=req,code_commit=commit,slot_status=status,utc=datetime.datetime.now(datetime.timezone.utc).isoformat(),request_sha256=sha(dest)))
 
 def manifest():
- rows=[]
+ groups=[]
  for parent in [G,B/'generated']:
   if not parent.exists():continue
-  for p in sorted(parent.rglob('*')):
-   if p.is_file():rows.append(dict(path=str(p.relative_to(ROOT)),bytes=p.stat().st_size,sha256=sha(p)))
- wr(D/'GENERATED_MANIFEST.json',dict(rows=rows,total_bytes=sum(r['bytes']for r in rows),reproduction=['/Users/vycdev/eyeloop/venv/bin/python -B scripts/jl964_sources.py','/Users/vycdev/eyeloop/venv/bin/python -B scripts/jl964_prepare.py (fresh root, after frozen protocol)','LONGJOB_WORKERS=1 /Users/vycdev/eyeloop/venv/bin/python -B scripts/jl964_pilot.py all','LONGJOB_WORKERS=2 /Users/vycdev/eyeloop/venv/bin/python -B scripts/jl964_longjob.py --resume','/Users/vycdev/eyeloop/venv/bin/python -B scripts/jl964_collect.py results/joint_long_964_20261103/generated','/Users/vycdev/eyeloop/venv/bin/python -B scripts/b2e964_stage.py collect (read-only B2 job copy)']))
+  out=parent/'BULK_MANIFEST.jsonl';rows=0;total=0
+  with out.open('w')as f:
+   for p in sorted(parent.rglob('*')):
+    if not p.is_file()or p==out:continue
+    n=p.stat().st_size;row=dict(path=str(p.relative_to(ROOT)),bytes=n,sha256=sha(p));f.write(json.dumps(row,sort_keys=True,separators=(',',':'))+'\n');rows+=1;total+=n
+  groups.append(dict(root=str(parent.relative_to(ROOT)),files=rows,bytes=total,manifest=str(out.relative_to(ROOT)),manifest_bytes=out.stat().st_size,manifest_sha256=sha(out)))
+ commands=['/Users/vycdev/eyeloop/venv/bin/python -B scripts/jl964_sources.py','/Users/vycdev/eyeloop/venv/bin/python -B scripts/jl964_prepare.py (fresh generated root, existing frozen protocol)','LONGJOB_WORKERS=1 /Users/vycdev/eyeloop/venv/bin/python -B scripts/jl964_pilot.py all','LONGJOB_WORKERS=2 /Users/vycdev/eyeloop/venv/bin/python -B scripts/jl964_longjob.py --resume','/Users/vycdev/eyeloop/venv/bin/python -B scripts/jl964_collect.py results/joint_long_964_20261103/generated','/Users/vycdev/eyeloop/venv/bin/python -B scripts/b2e964_stage.py collect (read-only B2 job copy)']
+ wr(D/'GENERATED_MANIFEST.json',dict(groups=groups,total_bytes=sum(r['bytes']for r in groups),reproduction=commands,dependencies='Python3.12 venv,numpy,z3,clang++; no runtime network or Eye input in joint job; frozen pinned public texts provisioned offline'))
 
 if __name__=='__main__':globals()[sys.argv[1]]()

@@ -1,0 +1,37 @@
+{
+  "label": "SCOPE_EXCEPTION",
+  "cause": "b2e964_own.setup imported946 common before redirecting G; that module mkdir/set TMPDIR used its historical generated path",
+  "directories": [
+    {
+      "path": "results/a27_speed_20261102/generated",
+      "birth_utc": "2026-11-03T07:27:39.814630+00:00",
+      "modified_utc": "2026-11-03T07:27:39.815202+00:00",
+      "entries": [
+        "cache",
+        "books",
+        "tmp"
+      ]
+    },
+    {
+      "path": "results/a27_speed_20261102/generated/tmp",
+      "birth_utc": "2026-11-03T07:27:39.814870+00:00",
+      "modified_utc": "2026-11-03T07:29:24.267759+00:00",
+      "entries": []
+    },
+    {
+      "path": "results/a27_speed_20261102/generated/cache",
+      "birth_utc": "2026-11-03T07:27:39.815043+00:00",
+      "modified_utc": "2026-11-03T07:27:39.815043+00:00",
+      "entries": []
+    },
+    {
+      "path": "results/a27_speed_20261102/generated/books",
+      "birth_utc": "2026-11-03T07:27:39.815196+00:00",
+      "modified_utc": "2026-11-03T07:27:39.815196+00:00",
+      "entries": []
+    }
+  ],
+  "compiler_temp": "Inherited historical946/tmp; its modification time matches null-library compilation. Transient compiler use is inferred from environment and directory metadata.",
+  "historical_results_changed": false,
+  "remediation": "Keep frozen B2 sources and receipts intact; do not delete historical directories. Future adapters must bind a path-only common before import and reset TMPDIR/cache. Requested joint runtime uses jl964_common owned paths and does not import946 common."
+}

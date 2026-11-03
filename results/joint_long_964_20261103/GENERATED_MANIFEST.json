@@ -1,0 +1,30 @@
+{
+  "dependencies": "Python3.12 venv,numpy,z3,clang++; no runtime network or Eye input in joint job; frozen pinned public texts provisioned offline",
+  "groups": [
+    {
+      "bytes": 18264950,
+      "files": 1353,
+      "manifest": "results/joint_long_964_20261103/generated/BULK_MANIFEST.jsonl",
+      "manifest_bytes": 307976,
+      "manifest_sha256": "1c77d9dcaebddcaca1baf8d742b88cbf0fef789ada70ad30d294264a494a2bc3",
+      "root": "results/joint_long_964_20261103/generated"
+    },
+    {
+      "bytes": 62342781,
+      "files": 11088,
+      "manifest": "results/b2_eye_964_20261103/generated/BULK_MANIFEST.jsonl",
+      "manifest_bytes": 1973658,
+      "manifest_sha256": "3f63d5a742da9976ee21ba4569e4d220b528352d1b5686d816d76a0853195185",
+      "root": "results/b2_eye_964_20261103/generated"
+    }
+  ],
+  "reproduction": [
+    "/Users/vycdev/eyeloop/venv/bin/python -B scripts/jl964_sources.py",
+    "/Users/vycdev/eyeloop/venv/bin/python -B scripts/jl964_prepare.py (fresh generated root, existing frozen protocol)",
+    "LONGJOB_WORKERS=1 /Users/vycdev/eyeloop/venv/bin/python -B scripts/jl964_pilot.py all",
+    "LONGJOB_WORKERS=2 /Users/vycdev/eyeloop/venv/bin/python -B scripts/jl964_longjob.py --resume",
+    "/Users/vycdev/eyeloop/venv/bin/python -B scripts/jl964_collect.py results/joint_long_964_20261103/generated",
+    "/Users/vycdev/eyeloop/venv/bin/python -B scripts/b2e964_stage.py collect (read-only B2 job copy)"
+  ],
+  "total_bytes": 80607731
+}
