@@ -75,10 +75,13 @@ def main():
  for c in read(R/'EYE_RESULTS.json').get('results',[]):
   for sr in c['outputs']:
    r=audit(R/sr['output'],sr['output_sha256'],c['A'],[-1]*6);r['stage']='eye_null'if sr['kind']=='NULL'else'eye_parent';rows.append(r)
- for p in list(R.glob('T2_PILOT_SEAL_*.json'))+list(R.glob('T2_GATE_SEAL_*.json'))+list(R.glob('T2_EYE_NULL_SEAL_*.json')):
+ for p in list(R.glob('T2_PILOT_SEAL_*.json'))+list(R.glob('T2_GATE_SEAL_*.json'))+list(R.glob('T2_EYE_NULL_SEAL_*.json'))+list(R.glob('T2_MORE_GATE_SEAL_*.json'))+list(R.glob('T2_MORE_EYE_NULL_SEAL_*.json'))+list(R.glob('T2_H3O1_EYE_NULL_SEAL_*.json'))+list(R.glob('T2_OWNER_EYE_NULL_SEAL_*.json')):
   for sr in read(p)['outputs']:
-   backend='name'if sr['cell']=='T1_CT'else'frame';r=audit(R/sr['output'],sr['output_sha256'],A=27,fixed=read(R/sr['input']).get('fixed',[-1]*6),backend=backend);r['stage']='t2_pilot'if p.name.startswith('T2_PILOT')else't2_gate'if p.name.startswith('T2_GATE')else't2_eye_null';rows.append(r)
- for c in read(R/'T2_EYE_RESULTS.json').get('results',[])if(R/'T2_EYE_RESULTS.json').exists()else[]:
+   backend='name'if sr['cell']=='T1_CT'else'frame';r=audit(R/sr['output'],sr['output_sha256'],A=27,fixed=read(R/sr['input']).get('fixed',[-1]*6),backend=backend);r['stage']='t2_pilot'if p.name.startswith('T2_PILOT')else't2_gate'if p.name.startswith('T2_GATE')or p.name.startswith('T2_MORE_GATE')else't2_eye_null';rows.append(r)
+ eye_rows=[]
+ for name in ['T2_EYE_RESULTS.json','T2_MORE_EYE_RESULTS.json','T2_H3O1_EYE_RESULTS.json','T2_OWNER_EYE_RESULTS.json']:
+  if(R/name).exists():eye_rows+=read(R/name).get('results',[])
+ for c in eye_rows:
   for sr in c.get('outputs',[]):
    if sr['kind']!='EYE':continue
    r=audit(R/sr['output'],sr['output_sha256'],A=27,fixed=[-1]*6,backend='name'if c['cell']=='T1_CT'else'frame');r['stage']='t2_eye_parent';rows.append(r)
