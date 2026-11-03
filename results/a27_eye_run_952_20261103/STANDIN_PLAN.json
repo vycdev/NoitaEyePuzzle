@@ -1,0 +1,52 @@
+{
+  "books": [
+    434,
+    903
+  ],
+  "clarification_before_generation": "Exact recovery applies to selected output. Whether every legal alias names the same text is recorded as a diagnostic, not an additional owner requirement.",
+  "clarification_utc": "2026-11-02T23:34:53.423164+00:00",
+  "eye_access": false,
+  "frozen_before_generation": true,
+  "null_seeds": {
+    "B2": [
+      928000000,
+      928000001,
+      928000002,
+      928000003
+    ],
+    "B3": [
+      946802000,
+      946802001,
+      946802002,
+      946802003
+    ],
+    "H2": [
+      946801000,
+      946801001,
+      946801002,
+      946801003
+    ],
+    "H3": [
+      946805000,
+      946805001,
+      946805002,
+      946805003
+    ],
+    "L1": [
+      946803000,
+      946803001,
+      946803002,
+      946803003
+    ],
+    "T1": [
+      946800000,
+      946800001,
+      946800002,
+      946800003
+    ]
+  },
+  "parents_per_passing_rule": 2,
+  "search": "full unknown key space,729partitions,900machine seconds/search",
+  "seed_formula": "947100000 +10000*index in [B3,L1,H2,T1,H3,B2] +100*j; key seed+1",
+  "success": "both selected parents exact1027 under frozen contract tie rule; every accepted key independently decrypts/re-encrypts; all four fixed nulls certified before fitting and exhaust empty; full unknown key space"
+}
