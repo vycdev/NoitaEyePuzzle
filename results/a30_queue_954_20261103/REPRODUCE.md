@@ -1,0 +1,1 @@
+See notes/A30_QUEUE_M62A30_20261103.md and the exact frozen JSON protocols. All runtime directories, book hashes, package pins, seeds, command entry points and generated manifest hashes are retained. Reproduce synthetic tests in a NEW owned output directory; never rerun the one-shot Eye entry points.

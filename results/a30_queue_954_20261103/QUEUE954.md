@@ -1,24 +1,19 @@
-# Step954 rolling checkpoint
+# Step954 final queue
 
-Order: H3, H2, B3, T1, B2. The first four gates and Eye runs are complete.
-B2's offline freeze and resume control are pushed; its forecast selects the slot.
+The A30 queue is complete. No request remains pending and the last slot job (B2) is finished and collected. No one-shot Eye entry point may be rerun.
 
 |Rule|Gate|Eye|
 |---|---|---|
-|H3|A30_LEGAL_GATE_PASS, 4/4 exact, four empty nulls|EYE_EMPTY, four empty nulls|
-|H2|A30_LEGAL_GATE_PASS, 4/4 exact, four empty nulls|EYE_EMPTY, four empty nulls|
-|B3|A30_LEGAL_GATE_PASS, 4/4 exact, four empty nulls|EYE_EMPTY, four empty nulls|
-|T1|A30_LEGAL_GATE_PASS, 4/4 exact, four empty nulls|EYE_EMPTY, four empty nulls|
-|B2|Slot request prepared; not generated|Not started|
+|H3|A30_LEGAL_GATE_PASS; 4/4 exact; four empty nulls|EYE_EMPTY; four empty nulls|
+|H2|A30_LEGAL_GATE_PASS; 4/4 exact; four empty nulls|EYE_EMPTY; four empty nulls|
+|B3|A30_LEGAL_GATE_PASS; 4/4 exact; four empty nulls|EYE_EMPTY; four empty nulls|
+|T1|A30_LEGAL_GATE_PASS; 4/4 exact; four empty nulls|EYE_EMPTY; four empty nulls|
+|B2|A30_LEGAL_GATE_PASS; 4/4 exact; four empty nulls|EYE_EMPTY; four empty nulls|
 
-The slot job is `a30_queue_954_20261103`, running the rule-specific frozen
-`a30q954_slot.py --rule B2 --resume`. Collect a finished job read-only through
-`a30q954_handoff.py collect --rule B2`. Gate-base copying preserves all sealed
-bytes; its absolute task-input strings are historical chunk metadata and are
-not rewritten. Do not resume the copied completed gate as a new search.
+L1 A30 was already completed in948: 4/4 exact, four empty gate nulls, EYE_EMPTY and four empty parent nulls. It was pinned and carried forward without another run.
 
-M62 A30 is complete: K1/K2/R1/R2 are A30_LOOSE and stopped; D1/D2/D4 are
-A30_TIGHT, GATE_PASSES (4/4 exact each), EYE_EMPTY. No Eye entry point may be
-rerun. All own numerical workers stay stopped while the requested slot uses two.
+M62 A30: K1/K2/R1/R2 are A30_LOOSE and stopped; D1/D2/D4 are A30_TIGHT, GATE_PASSES4/4exact and EYE_EMPTY. All twelve M62 parent nulls are empty.
 
-This file is a rolling checkpoint and will be replaced by the final queue state.
+B3,T1,B2 were collected read-only from their finished slot snapshots into owned generated storage; sealed bytes and historical absolute task-input strings remain unchanged. H3,H2 ran in-step. All five Eye runs were separate, earned, pushed-freeze invocations in-step.
+
+NEXT: Run the frozen H2 A27 gate from the published952handoff; validate its runner before one conditional Eye attempt. This next task was not started here.
