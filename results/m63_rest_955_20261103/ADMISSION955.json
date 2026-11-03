@@ -1,0 +1,54 @@
+{
+  "budget_seconds": 7200,
+  "cells": [
+    {
+      "admitted": true,
+      "label": "ADMITTED",
+      "model": "GXH",
+      "per_call_forecast_seconds": 23.166808000000174,
+      "total_forecast_seconds": 857.1718960000064
+    },
+    {
+      "admitted": true,
+      "label": "ADMITTED",
+      "model": "GXV",
+      "per_call_forecast_seconds": 5.781445331999976,
+      "total_forecast_seconds": 213.9134772839991
+    },
+    {
+      "admitted": true,
+      "label": "ADMITTED",
+      "model": "GXW",
+      "per_call_forecast_seconds": 4.757032499999923,
+      "total_forecast_seconds": 176.01020249999715
+    },
+    {
+      "admitted": true,
+      "label": "ADMITTED",
+      "model": "GXD",
+      "per_call_forecast_seconds": 13.641186418000188,
+      "total_forecast_seconds": 504.723897466007
+    },
+    {
+      "admitted": true,
+      "label": "ADMITTED",
+      "model": "GXR",
+      "per_call_forecast_seconds": 4,
+      "total_forecast_seconds": 148
+    }
+  ],
+  "close_reserve_seconds": 900,
+  "depth_label": "DEPTH_UPPER_TAIL",
+  "gate_quota": 4,
+  "rank": [
+    "GXH",
+    "GXV",
+    "GXW",
+    "GXD",
+    "GXR"
+  ],
+  "reserved_seconds": 1899.8194732500097,
+  "rule": "Release full pilot/pairwise/gate/Eye reservation at phase completion. If forecast exceeds budget defer as TOO_BIG rather than INCOMPLETE; at most4 gates.",
+  "spent_seconds": 333.5832588338709,
+  "utc": "2026-11-03T01:56:15.121260+00:00"
+}
