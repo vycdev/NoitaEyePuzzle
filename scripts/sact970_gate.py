@@ -52,7 +52,8 @@ def run():
                 tag=ident if kind=='plant' else ident+'_wrong';q=copy.deepcopy(p)
                 q['crib']=[[v if t<protocol['crib_lengths'][b] else -1 for t,v in enumerate(row)] for b,row in enumerate(text)]
                 q['class_digest']=digest(groups(False));q['answer_id']=ident
-                q['solver_seed']=970801000+100*fam+2*rep+(kind=='wrong')
+                # Matched gate calls share both the enclosing cap and seed.
+                q['solver_seed']=970801000+100*fam+2*rep
                 inp=G/'inputs'/f'{tag}_solve.json';write(inp,q)
                 rows.append(dict(tag=tag,family=fam,kind=kind,input=pin(inp),answer_id=ident,cap=protocol['cap_seconds']))
     write(D/'GATE_INPUTS.json',rows)

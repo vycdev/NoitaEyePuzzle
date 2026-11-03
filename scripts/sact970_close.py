@@ -5,6 +5,7 @@ def report():
     controls=read(D/'CONTROLS.json') if (D/'CONTROLS.json').exists() else None
     pilot=read(D/'PILOT_RESULTS.json') if (D/'PILOT_RESULTS.json').exists() else None
     cribs=read(D/'CRIB_RESULTS.json') if (D/'CRIB_RESULTS.json').exists() else None
+    gate=read(D/'GATE_RESULTS.json') if (D/'GATE_RESULTS.json').exists() else None
     recount=read(D/'RECOUNT.json') if (D/'RECOUNT.json').exists() else None
     probes=read(D/'COMPONENT_PROBES.json') if (D/'COMPONENT_PROBES.json').exists() else None
     now=dt.datetime.now(dt.timezone.utc);awake=(now-START).total_seconds()/60
@@ -53,8 +54,28 @@ def report():
         lines+=['**Stages3–5 are not run by the explicit Stage2 stop rule.** No family earns a measured L*. The owner gate is **DEFERRED** and Eye work is **DEFERRED, zero runs**. No Eye freeze, raw packet read/hash, crib-menu access, key fit or Tier2candidate occurred. This completes the required conditional path; it is not an unfinished stage caused by a missing helper.','']
     elif cribs:
         lines+=['Opening ladders use the per-body lengths24,24,24,5,9,5,20,20,20and their2x/4x multiples, clipped at body lengths. RUNG_DEFINITIONS freezes both the overlapping opening geometry and caps before new plants. Every unknown suffix letter remains latent with legality and declared passage/fork constraints only. All ladder outputs are sealed before grading; a recovery requires at least98%correct characters and a legal exact-replay equivalence certificate, with no accepted wrong crib.','']
-        for c in cribs['families']:lines.append(c['name']+': '+c['label']+'.')
-        lines.append('')
+        rung=read(D/'RUNG_DEFINITIONS.json')
+        lines+=['The four qualifying families each receive two fresh plants and two matched wrong cribs at every rung: **24 plants and24 wrong-crib calls** total. The identical **'+str(rung['cap_seconds'])+'-second enclosing cap** includes startup, model construction and search; the inner timer is'+str(rung['inner_cap_seconds'])+'seconds. This allocation fits48calls inside the45-minute stage.','',
+          '|Family|1x recovered / null keys|2x recovered / null keys|4x recovered / null keys|L*|',
+          '|---|---|---|---|---|']
+        for c in cribs['families']:
+            entries=[f"{r['recovered']}/2;{r['null_keys']}/2" for r in c['rungs']]
+            lines.append('|'+c['name']+'|'+'|'.join(entries)+'|'+c['label']+'|')
+        builds=[];statuses={};enclosing=0
+        for row in cribs['rows']:
+            x=read(G/'outputs'/f"{row['tag']}.json");seal=read(G/'outputs'/f"{row['tag']}.SEAL.json")
+            statuses[x['status']]=statuses.get(x['status'],0)+1
+            if x.get('build_seconds') is not None:builds.append(x['build_seconds'])
+            enclosing+=seal.get('enclosing_cap',False)
+        lines+=['','Ladder call statuses: '+', '.join(f'{k}={v}' for k,v in sorted(statuses.items()))+'. Enclosing build/search caps='+str(enclosing)+'.'+
+          (f' Recorded frontend builds take{min(builds):.3f}–{max(builds):.3f}seconds.' if builds else '')+
+          ' These capped outcomes measure the frozen frontend and its budget. CRIB_TOO_SHORT is an operational label here, not a proof that the crib fails to identify a unique text or that the family is excluded.','']
+        if not any(c['Lstar']==1 for c in cribs['families']):
+            lines+=['**Owner gate: DEFERRED. Eye: not run, zero input reads/hashes/fits.** No family passes the1x Eye opening geometry, so the explicit Stage4 prerequisite is absent. No gate cases or gate/Eye freeze were generated; `sact970_gate.py` is an uninvoked conditional helper. Stages4–5 are skipped by rule, not left incomplete because of a missing implementation.','',
+             'TIED_ONE has clock-only deck evolution because every letter uses the same action. A native card-path and label-matching frontend can therefore avoid branching on unknown suffix letters during physical propagation. This is the single proposed next task, not a measured speedup or a claim of recovery.','']
+        elif gate:
+            lines+=['Owner-gate outcomes: '+', '.join(f"{r['name']} {r['label']} ({r['plants_passed']}/4;{r['null_keys']} null keys)" for r in gate['families'])+'.','']
+        else:lines+=['One or more families qualify for a separately pushed four-plant owner-gate freeze; that conditional stage is pending.','']
     else:
         lines+=['Four families qualify for the opening ladder. The ladder uses identical enclosing budgets for every plant and its matched wrong crib, including frontend build time. Its protocol and fresh inputs will be frozen separately before any ladder call. The native whole-text solver and the latent-letter frontend are explicitly different specializations of the same frozen action model; a full-text pilot pass is not itself a crib-recovery pass.','']
     if recount:
@@ -62,11 +83,40 @@ def report():
     lines+=['Provenance correction: while locating old965summaries, a narrow log excerpt also displayed a short tail of a synthetic-source patch. It contained no planted answer values or Eye data. No broad log extraction was used to reconstruct the missing frozen source.','',
        'Compact receipts are under [results/struct_actions_970_20261103](../results/struct_actions_970_20261103/). SHA_MANIFEST pins ignored bulk inputs, outputs, source answers, public books and executables. Reproduce in order with `sact970_stage1.py`, `sact970_pilot.py`, optionally `sact970_diagnostics.py` and `sact970_cribs.py`, then `sact970_recount.py` and `sact970_close.py`, using `~/eyeloop/venv/bin/python -B scripts/<name>`. Sealed recovery outputs are intentionally never overwritten; regeneration needs a fresh owned output directory or a separately named run. Dependencies: Python3.12, Z3and clang++ C++17; no packages were installed.','',
        'Only the explicitly owned965/970paths were written. Shared IDEAS, README, AGENTS and research-map files were not edited. No private fixture or scratch scan, historical Eye answer, game/save/login, external contact/post, global install, system/power change, other-process intervention or long-job edit occurred. Side-lane rows are in step965_IDEAS_ROWS and step970_IDEAS_ROWS.','']
-    (ROOT/'notes/STRUCTURED_ACTIONS_CRIB_20261103.md').write_text('\n'.join(lines))
-    sentence1='Five short rules for the letter actions were built and checked on fresh test messages from public books.'
+    text='\n'.join(lines)
+    spacing={
+      'in0.862':'in 0.862','completed965':'completed 965','lowercaseA':'lowercase A','the83-card':'the 83-card','All83':'All 83',
+      'choose01':'choose 01','versus02':'versus 02','lengths24':'lengths 24','20and their2x':'20 and their 2x','least98%correct':'least 98% correct',
+      'Stage4 prerequisite':'Stage 4 prerequisite','Stages4–5':'Stages 4–5',
+      'Step965':'Step 965','at990seconds,0/4keys and0complete leaves':'at 990 seconds, 0/4 keys and 0 complete leaves',
+      '0.862/1.033seconds':'0.862/1.033 seconds','supplying75%of':'supplying 75% of','All39old':'All 39 old','all12historical':'all 12 historical',
+      '/240awake minutes':'/240 awake minutes','/170summed machine minutes':'/170 summed machine minutes','a180-second':'a 180-second',
+      '83face labels':'83 face labels','circular independent27-reader':'circular independent 27-reader','first14sorted':'first 14 sorted','first13sorted':'first 13 sorted',
+      'modulo27':'modulo 27','clock3':'clock 3','left1':'left 1','by1':'by 1','modulo3':'modulo 3',
+      'recorded931/935/948/962/965books':'recorded 931/935/948/962/965 books','preceding three context':'preceding three context',
+      'verifies18/18passage':'verifies 18/18 passage','and36/36forks':'and 36/36 forks','begin970101000':'begin 970101000',
+      'the965 diagnostic':'the 965 diagnostic','a task-owned948-derived':'a task-owned 948-derived','any964runner':'any 964 runner','K/KL/Larm':'K/KL/L arm',
+      '5/5native':'5/5 native','5/5latent-letter':'5/5 latent-letter','all1,027characters':'all 1,027 characters',
+      'a121.045-second':'a 121.045-second','180seconds':'180 seconds','and30seconds':'and 30 seconds','the40-minute':'the 40-minute','All20outputs':'All 20 outputs',
+      'cap is22.670seconds':'cap is 22.670 seconds','are4.707/8.335seconds':'are 4.707/8.335 seconds','completed180/30-second':'completed 180/30-second',
+      'plant0,12seconds':'plant 0, 12 seconds','about0.32':'about 0.32','0.34seconds':'0.34 seconds',
+      'the24':'the 24','and24 wrong-crib':'and 24 wrong-crib','timer is44seconds':'timer is 44 seconds','fits48calls':'fits 48 calls','the45-minute':'the 45-minute',
+      'builds take':'builds take ','the1x Eye':'the 1x Eye','old965summaries':'old 965 summaries',
+      'Python3.12, Z3and':'Python 3.12, Z3 and','owned965/970paths':'owned 965/970 paths'
+    }
+    for old,new in spacing.items():text=text.replace(old,new)
+    (ROOT/'notes/STRUCTURED_ACTIONS_CRIB_20261103.md').write_text(text)
+    sentence1=('Four short rules found a valid puzzle key for both whole-text test messages, while the fifth solved one of the two.' if pilot and pilot['label']=='SOME_FAMILY_SOLVES' else 'Five short rules for the letter actions were built and checked on fresh test messages from public books.')
     sentence2=('None solved both whole-text test messages within the frozen allowance, so the opening-crib ladder and Eye run were skipped and no unknown readable text appeared.' if pilot and pilot['label']=='NO_FAMILY_SOLVES' else 'The independent controls pass; the staged record below reports the measured recovery outcomes without any Eye access.')
-    pending=[sentence1+' '+sentence2,'','|Step|Tier|Idea|Result|Evidence|Scope|','|---|---|---|---|---|---|',
-       '|970|1|Short-key structured I_ARC actions as a consumer for opening cribs|'+label+'; actions8/24/8/12/12bits|[Report](../STRUCTURED_ACTIONS_CRIB_20261103.md); [Families](../../results/struct_actions_970_20261103/ACTION_FAMILIES.json)|Synthetic only; no owner-gate or Eye credit|','']
+    if cribs and not any(c['Lstar']==1 for c in cribs['families']):
+        sentence2=('Some opening tests produced readable synthetic continuation, but no rule met the gate prerequisite and no Eye input was accessed.' if readable else 'The opening tests did not qualify any rule for an owner gate, so no Eye input was accessed and no unknown readable text appeared.')
+    pending=[sentence1+' '+sentence2,'','|Step|Tier|Idea|Result|Evidence|Scope|','|---|---|---|---|---|---|']
+    for f in ff:
+        p=pilot['families'][f['id']] if pilot else None
+        c=next((r for r in cribs['families'] if r['family']==f['id']),None) if cribs else None
+        outcome=(f"{p['label']} {p['plants_solved']}/2" if p else 'Frozen')+'; '+(c['label'] if c else 'L* deferred')
+        pending.append(f"|970.{f['id']}|1|{f['name']}, {f['fixed_length_action_bits']} action bits|{outcome}|[Report](../STRUCTURED_ACTIONS_CRIB_20261103.md); [Families](../../results/struct_actions_970_20261103/ACTION_FAMILIES.json)|Synthetic only; no owner-gate or Eye credit|")
+    pending.append('')
     (ROOT/'notes/pending/step970_IDEAS_ROWS.md').write_text('\n'.join(pending))
     write(D/'STATUS.json',dict(label=label,utc=now.isoformat(),awake_minutes=awake,machine_minutes=used()/60,readable_synthetic_recovery=readable,
        gate='DEFERRED',eye='DEFERRED',eye_runs=0,stage0_commit='e8e4ef5bd'))

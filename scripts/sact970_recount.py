@@ -105,12 +105,15 @@ def recount():
         family=None;valid=False;correct=None;total=None
         if inp.suffix=='.txt':
             family=int(inp.read_text().splitlines()[0].split()[3]);p=parse(inp)
+            if seal['tag'].startswith(('P_','W_','N_')):
+                assert all(v==-1 for k in ('labels','readers','maps') for v in p[k]),'Primary power pilot supplied a nuisance value'
             if x.get('key'):
                 key=x['key'];independent_legal(key);verify_family(family,key,any(n in seal['tag'] for n in ('GRAY_FOLD','DIGIT_GRID')))
                 assert replay(key,p['pt'])==p['cipher']
                 assert decode_positions(key,p['cipher'])==p['pt'];valid=True
         else:
             p=read(inp);family=p['family']
+            if seal['tag'].startswith(('O_','G970_')):assert not p.get('fixed'),'Crib recovery supplied a key component'
             if x.get('key'):
                 key=x['key'];pt=x['plaintext'];independent_legal(key);verify_family(family,key)
                 assert replay(key,pt)==p['cipher'] and decode_positions(key,p['cipher'])==pt
@@ -169,6 +172,7 @@ def recount():
                 rr=[r for r in crib['rows'] if r['family']==family['family'] and r['rung']==rung]
                 pp=[r for r in rr if r['kind']=='plant'];nn=[r for r in rr if r['kind']=='wrong']
                 assert len(pp)==len(nn)==2
+                assert all(bytag[r['tag']]['status']!='UNSAT' for r in pp),'Fresh positive crib plant refuted: FAILED_CONTROL'
                 passed=all(bytag[r['tag']]['valid'] and (bytag[r['tag']]['correct'] or 0)/sum(L)>=.98 for r in pp) and not any(bytag[r['tag']]['key_returned'] for r in nn)
                 recorded=next(r for r in family['rungs'] if r['rung']==rung)
                 assert recorded['passed']==passed
