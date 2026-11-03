@@ -42,10 +42,12 @@ def main():
      values[ident]=source[at%len(source)];source_positions.append((ident,at%len(source)))
    text=[[values[ids[OFF[b]+k]]for k in range(n)]for b,n in enumerate(L)];assert text==an['text'];assert an['w']==[rng.choice(d)for d in domains(A,R)];q=list(range(83));rng.shuffle(q);assert q==an['q'];ct=packet['ciphertext'];assert reencrypt(text,an['w'],q,A,R)==ct;framing(ct)
    for b,s,c,u,n in pairs:assert text[b][s-6:s+n]==text[c][u-6:u+n]and pattern(ct[b][s-3:s+n])==pattern(ct[c][u-3:u+n])
+   last_verified=(A,R,an,ct)
    records.append(dict(plant=name+f'_p{i}',book=book['book'],hidden_entry=entries[hidden]['id'],source_components=len(source_positions),passages=18,forks=36,full_key_characters=1027,status='PASS'))
+ A,R,an,ct=last_verified;assert reencrypt(an['text'],an['w'],an['q'],A,R)==ct;cross972(ct,dict(text=an['text'],w=an['w'],q=an['q']),A,R)
  badq=an['q'][:];u,v=sorted(set(flatten(ct)))[:2];badq[u],badq[v]=badq[v],badq[u];assert reencrypt(an['text'],an['w'],badq,A,R)!=ct
  try:cross972(ct,dict(text=an['text'],w=an['w'],q=badq),A,R)
  except AssertionError:fault_caught=True
  else:raise AssertionError('Injected synthetic naming fault escaped972 verifier')
- charge('independent_source_recount',time.monotonic()-t0);save(OUT/'SOURCE_RECOUNT982.json',dict(status='PASS',plants=records,injected_naming_fault_caught=fault_caught,search_imported=False,scope='Fresh sources, hidden-menu seed and full-key replay; only fully sealed cells.'));boundary('4 independent source audit pass checkpoint')
+ charge('independent_source_recount',time.monotonic()-t0);save(OUT/'SOURCE_RECOUNT982.json',dict(status='PASS',plants=records,fault_model=dict(A=A,rule=R),fault_positive_control=True,injected_naming_fault_caught=fault_caught,search_imported=False,scope='Fresh sources, hidden-menu seed and full-key replay; only fully sealed cells.'));boundary('4 independent source audit pass checkpoint')
 if __name__=='__main__':main()

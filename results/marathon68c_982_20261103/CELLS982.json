@@ -21,10 +21,17 @@
         1027
       ],
       "label": "GATE_PASSES",
+      "null_caps": 0,
       "null_keys": 0,
+      "plaintext_recovered": 4,
+      "raw_grader_label": "GATE_PASSES",
+      "raw_grader_sha256": "20c76aa80397c7225e3f911349d44687796d4a43ec8e331da92ada34c5a4b1c8",
       "reasons": [],
       "recovered": 4,
+      "rule_source": "Owner task and FREEZE982.json gate.success, declared before generation; one failed truth case permitted. No search rerun or success-threshold change.",
       "seal_sha256": "28259e8fab081ff4d2b4f2000ce11dc49c070023d3f637d435183f05a335ad5d",
+      "truth_caps": 0,
+      "wrong_caps": 0,
       "wrong_keys": 0
     }
   },
@@ -50,10 +57,17 @@
         1027
       ],
       "label": "GATE_PASSES",
+      "null_caps": 0,
       "null_keys": 0,
+      "plaintext_recovered": 4,
+      "raw_grader_label": "GATE_PASSES",
+      "raw_grader_sha256": "fe1bfe64fce335974caeb7caed394ffe16f573095b5436a1650fb7ae6bc3f231",
       "reasons": [],
       "recovered": 4,
+      "rule_source": "Owner task and FREEZE982.json gate.success, declared before generation; one failed truth case permitted. No search rerun or success-threshold change.",
       "seal_sha256": "33e431851cc79f59a969b6a48f53419d1146cfa933e7f5b71aa3b9b769b6e0f7",
+      "truth_caps": 0,
+      "wrong_caps": 0,
       "wrong_keys": 0
     }
   },
@@ -70,18 +84,33 @@
         1027
       ],
       "label": "GATE_FAILS",
+      "null_caps": 0,
       "null_keys": 0,
+      "plaintext_recovered": 1,
+      "raw_grader_label": "GATE_FAILS",
+      "raw_grader_sha256": "755d005c4026c6889a131b3efbef9ddc56c6b0476e6717638397922d92f32272",
       "reasons": [
-        "fewer than3/4 plants >=1007/1027",
-        "unresolved calls; wrong/null searches must be exhaustive empty"
+        "fewer than3/4 successful exhaustive plant recoveries"
       ],
-      "recovered": 1,
+      "recovered": 0,
+      "rule_source": "Owner task and FREEZE982.json gate.success, declared before generation; one failed truth case permitted. No search rerun or success-threshold change.",
       "seal_sha256": "afaed441243f37bdef7cf329d22bfb725586af2b5a51efb3821bc877ce564328",
+      "truth_caps": 4,
+      "wrong_caps": 0,
       "wrong_keys": 0
     }
   },
   {
-    "eye": null,
+    "eye": {
+      "calls": 6200,
+      "caps": 0,
+      "cell": "B3_A30",
+      "control_caps": 0,
+      "decoy_null_keys": 0,
+      "label": "EYE_EMPTY",
+      "real_keys": 0,
+      "seal_sha256": "3efbfd1acaec8176f509cc3a61bd661a295694b3e1a25d07a47b235883f85576"
+    },
     "gate": {
       "calls": 12000,
       "caps": 1,
@@ -92,13 +121,18 @@
         1027,
         1027
       ],
-      "label": "GATE_FAILS",
+      "label": "GATE_PASSES",
+      "null_caps": 0,
       "null_keys": 0,
-      "reasons": [
-        "unresolved calls; wrong/null searches must be exhaustive empty"
-      ],
+      "plaintext_recovered": 3,
+      "raw_grader_label": "GATE_FAILS",
+      "raw_grader_sha256": "e0589195ebe9359d249ffddb797d4fc9d8658a9925bf7d4a8e6ff3856fb40b80",
+      "reasons": [],
       "recovered": 3,
+      "rule_source": "Owner task and FREEZE982.json gate.success, declared before generation; one failed truth case permitted. No search rerun or success-threshold change.",
       "seal_sha256": "9771c969362bcbdfd5c98f98d7f99f7d48029e90666e77679f5fde48c6ab4968",
+      "truth_caps": 1,
+      "wrong_caps": 0,
       "wrong_keys": 0
     }
   },
@@ -124,10 +158,17 @@
         1027
       ],
       "label": "GATE_PASSES",
+      "null_caps": 0,
       "null_keys": 0,
+      "plaintext_recovered": 4,
+      "raw_grader_label": "GATE_PASSES",
+      "raw_grader_sha256": "5271e6b9199e36aaf20708536c038a769e043a731ae0f93ba88d303b8c6ba0a4",
       "reasons": [],
       "recovered": 4,
+      "rule_source": "Owner task and FREEZE982.json gate.success, declared before generation; one failed truth case permitted. No search rerun or success-threshold change.",
       "seal_sha256": "10301c3adb3cd0ddc69c78f4517a7b9cb8fa192a9e50d5af65da1009ad3be8cf",
+      "truth_caps": 0,
+      "wrong_caps": 0,
       "wrong_keys": 0
     }
   },
@@ -144,13 +185,19 @@
         0
       ],
       "label": "GATE_FAILS",
+      "null_caps": 0,
       "null_keys": 0,
+      "plaintext_recovered": 2,
+      "raw_grader_label": "GATE_FAILS",
+      "raw_grader_sha256": "1337e1a60f86a51ff88d6f07ca1fa8d2eccb2465ea6c52b429379a772a9675fe",
       "reasons": [
-        "fewer than3/4 plants >=1007/1027",
-        "unresolved calls; wrong/null searches must be exhaustive empty"
+        "fewer than3/4 successful exhaustive plant recoveries"
       ],
       "recovered": 2,
+      "rule_source": "Owner task and FREEZE982.json gate.success, declared before generation; one failed truth case permitted. No search rerun or success-threshold change.",
       "seal_sha256": "82e7221a7a6168b49fce07cd864b21ebb24e2eea1f0874459aed8fa1ddc69c88",
+      "truth_caps": 2,
+      "wrong_caps": 0,
       "wrong_keys": 0
     }
   },
@@ -176,15 +223,31 @@
         1027
       ],
       "label": "GATE_PASSES",
+      "null_caps": 0,
       "null_keys": 0,
+      "plaintext_recovered": 4,
+      "raw_grader_label": "GATE_PASSES",
+      "raw_grader_sha256": "78941e0fb8cc7dc7e1afefff5d2654d7774e92c9afd7362bc8490c68e09f595f",
       "reasons": [],
       "recovered": 4,
+      "rule_source": "Owner task and FREEZE982.json gate.success, declared before generation; one failed truth case permitted. No search rerun or success-threshold change.",
       "seal_sha256": "486f48a99eaf334543824a06cc19306898bfddc74c66b7ab5d3b5999f91f5822",
+      "truth_caps": 0,
+      "wrong_caps": 0,
       "wrong_keys": 0
     }
   },
   {
-    "eye": null,
+    "eye": {
+      "calls": 6200,
+      "caps": 0,
+      "cell": "H3_A30",
+      "control_caps": 0,
+      "decoy_null_keys": 0,
+      "label": "EYE_EMPTY",
+      "real_keys": 0,
+      "seal_sha256": "d9413b8faac595175af4a27c66423bddc846780408d42704661a4d5e7d8872bb"
+    },
     "gate": {
       "calls": 12000,
       "caps": 1,
@@ -195,13 +258,18 @@
         1027,
         1027
       ],
-      "label": "GATE_FAILS",
+      "label": "GATE_PASSES",
+      "null_caps": 0,
       "null_keys": 0,
-      "reasons": [
-        "unresolved calls; wrong/null searches must be exhaustive empty"
-      ],
+      "plaintext_recovered": 3,
+      "raw_grader_label": "GATE_FAILS",
+      "raw_grader_sha256": "b2c4f5c542f497ab64e5faee27a1b031ce2d891e0b0967df195709326c379f82",
+      "reasons": [],
       "recovered": 3,
+      "rule_source": "Owner task and FREEZE982.json gate.success, declared before generation; one failed truth case permitted. No search rerun or success-threshold change.",
       "seal_sha256": "fa79b81dbca7889397e70051ff2dfb8dcf87e11cf0408f6587b0804780ebf326",
+      "truth_caps": 1,
+      "wrong_caps": 0,
       "wrong_keys": 0
     }
   },
@@ -227,15 +295,31 @@
         1027
       ],
       "label": "GATE_PASSES",
+      "null_caps": 0,
       "null_keys": 0,
+      "plaintext_recovered": 4,
+      "raw_grader_label": "GATE_PASSES",
+      "raw_grader_sha256": "89126a5668eb1f8439cd3661b278283ed7a47471e57bd6cc74f6203919004467",
       "reasons": [],
       "recovered": 4,
+      "rule_source": "Owner task and FREEZE982.json gate.success, declared before generation; one failed truth case permitted. No search rerun or success-threshold change.",
       "seal_sha256": "481c5fc85830345d42e44f9797b91abfb14fbba65b3982ccbb2b214cbc045ebb",
+      "truth_caps": 0,
+      "wrong_caps": 0,
       "wrong_keys": 0
     }
   },
   {
-    "eye": null,
+    "eye": {
+      "calls": 6200,
+      "caps": 0,
+      "cell": "L1_A30",
+      "control_caps": 0,
+      "decoy_null_keys": 0,
+      "label": "EYE_EMPTY",
+      "real_keys": 0,
+      "seal_sha256": "01a81ce7f1295dc3d5702b30a492a8a359636a05e2552e46207c2f8514cdf94b"
+    },
     "gate": {
       "calls": 12000,
       "caps": 1,
@@ -246,13 +330,18 @@
         1027,
         1027
       ],
-      "label": "GATE_FAILS",
+      "label": "GATE_PASSES",
+      "null_caps": 0,
       "null_keys": 0,
-      "reasons": [
-        "unresolved calls; wrong/null searches must be exhaustive empty"
-      ],
-      "recovered": 4,
+      "plaintext_recovered": 4,
+      "raw_grader_label": "GATE_FAILS",
+      "raw_grader_sha256": "2afd2563c2ea235d91c09fe76017d7e7c764db19cae9421f7d0c9c83918f05b7",
+      "reasons": [],
+      "recovered": 3,
+      "rule_source": "Owner task and FREEZE982.json gate.success, declared before generation; one failed truth case permitted. No search rerun or success-threshold change.",
       "seal_sha256": "9522aac467ff78675762dfa14f57443c23a02db66cb95eeb7fd73d01c2736d75",
+      "truth_caps": 1,
+      "wrong_caps": 0,
       "wrong_keys": 0
     }
   },
@@ -278,10 +367,17 @@
         1027
       ],
       "label": "GATE_PASSES",
+      "null_caps": 0,
       "null_keys": 0,
+      "plaintext_recovered": 4,
+      "raw_grader_label": "GATE_PASSES",
+      "raw_grader_sha256": "95e90584b8b22f10bd41214503f30a503ada5faa046360e1671905db4827fa20",
       "reasons": [],
       "recovered": 4,
+      "rule_source": "Owner task and FREEZE982.json gate.success, declared before generation; one failed truth case permitted. No search rerun or success-threshold change.",
       "seal_sha256": "457e3d2455df5719f204b237671df4c7aa24749b7a363130591c07910375e43a",
+      "truth_caps": 0,
+      "wrong_caps": 0,
       "wrong_keys": 0
     }
   }
