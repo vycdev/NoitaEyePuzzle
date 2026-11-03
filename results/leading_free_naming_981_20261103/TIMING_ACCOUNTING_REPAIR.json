@@ -1,0 +1,9 @@
+{
+  "utc": "2026-11-03T19:13:32.826441+00:00",
+  "error": "Timer local t was overwritten by a copied-passage start index before final charge. Scientific replay and recount completed; charge then failed. No external timing gap occurred.",
+  "erroneous_row_preserved_verbatim": "{\"name\":\"independent_final_recount\",\"seconds\":62941.780700083,\"total_seconds\":66622.85709795897}",
+  "original_machine_ledger_sha256": "fa1f23f86abdb4fe168db3e3623b206b12339fe4be421031dbe010d45227d579",
+  "actual_utc_start": "2026-11-03T19:12:21.025550+00:00",
+  "conservative_charge_through_repair_seconds": 71.800891,
+  "action": "Exclude only the erroneous row from the active sum, retain it here, charge the entire observed UTC interval as a conservative bound, repair timer name, rerun verification. No scientific output or frozen solver/input/cap changed."
+}
