@@ -1,0 +1,15 @@
+{
+  "bulk_ignored": true,
+  "chunks": [
+    {
+      "bytes": 73546,
+      "files": 494,
+      "path": "results/finnish_relation_1022_20261104/GENERATED_MANIFEST1022_00.tsv",
+      "sha256": "9ad8f2f7a57d3f4d65037d1571b8b4129057c520c325e3b765980cc0eec811d2"
+    }
+  ],
+  "dependencies": "Python3.12 standard library and NumPy; clang++17; native kernels and actions copied byte-for-byte from1017",
+  "files": 494,
+  "regenerate": "First run scripts/fr1022_stage0.py against named lane2 historical inputs, then rebuild the frozen fr1022_relation.cpp with clang++ -O3 -std=c++17 and defines PRUNE_R/PRUNE_J for R=(1,0),J=(0,1),RJ=(1,1); fr1022_build.py is the original one-time source generator, fr1022_controls.py, fr1022_pilot.py freeze/run, fr1022_preparation.py, fr1022_sources.py, fr1022_freeze.py; commit/push freeze before fr1022_gate.py; on pass fr1022_eye.py nulls then fr1022_eye.py; finally fr1022_recount.py and fr1022_close.py. Existing sealed names deliberately refuse overwrite. Replays require an isolated empty task generated directory; do not rerun a fresh gate or Eye sweep for credit.",
+  "seed_namespaces": "1022xxxxxx, exact formulas in PRUNE/GATE/EYE_RUN1022"
+}
