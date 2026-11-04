@@ -4,6 +4,8 @@ Use Python 3.12 in `/Users/vycdev/eyeloop/venv` and Apple clang++. Numerical-lib
 
 The committed PINS1034 records original source/binary/model/menu/framing hashes. Historical synthetic controls and their outputs are at the exact step1028 paths in lane3; no other clone's generated paths are needed. The eight newly reserved Gutenberg source files are authenticated by RESERVATIONS1034 and are unplanted. The committed lane snapshots and metadata inventory used by each audit are recorded; a fresh audit may see later reservations and must not be presented as the historical snapshot.
 
+For a replay in a clean checkout, set the process-local `SC1034_START_UTC` to its new UTC start in ISO format before running commands. This only resets elapsed-time bookkeeping; original source/binary/table/model/menu pins and all numerical settings and seeds remain fixed, and replay timings are not expected to match historical timings. The historical default is the recorded original start.
+
 The scientific execution order was:
 
 ```sh

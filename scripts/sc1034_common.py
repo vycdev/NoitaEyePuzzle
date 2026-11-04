@@ -7,7 +7,7 @@ for k in ['OMP_NUM_THREADS','OPENBLAS_NUM_THREADS','MKL_NUM_THREADS','VECLIB_MAX
 for k in ['TMPDIR','TMP','TEMP']:os.environ[k]=str(G/'tmp')
 os.environ.update(PYTHONDONTWRITEBYTECODE='1',XDG_CACHE_HOME=str(G/'cache'),CLANG_MODULE_CACHE_PATH=str(G/'cache/clang'))
 import json,hashlib,datetime,time,subprocess,random,itertools,functools,math,re,collections,resource,unicodedata,shutil,ast
-START=datetime.datetime.fromisoformat('2026-11-04T23:06:50+00:00')
+START=datetime.datetime.fromisoformat(os.environ.get('SC1034_START_UTC','2026-11-04T23:06:50+00:00'))
 L=[98,102,117,101,136,123,118,119,113];OFF=[sum(L[:i])for i in range(9)];OPEN=[24,24,24,5,9,5,20,20,20]
 ABC={27:'abcdefghijklmnopqrstuvwxyz ',30:'abcdefghijklmnopqrstuvwxyzäöå '};ALPH=ABC
 OLD=ROOT/'results/skeleton_fields_1028_20261104';OG=OLD/'generated'
