@@ -1,0 +1,45 @@
+{
+  "before_gate_generation": true,
+  "budget": {
+    "cap_seconds": 30,
+    "free_capacity_cap_seconds": 20,
+    "free_partitions": 2,
+    "restarts": 32,
+    "steps": 400000
+  },
+  "eye": "One frozen call per gated member. Marker written before call; no retry. Copy law never used as a plaintext crib.",
+  "gate_sha256": "7dde7ee8bbc51021313b879c3c4dd79722c20f7930354b4e8bd085a76c493af5",
+  "members": [],
+  "model_pins": [
+    {
+      "A": 27,
+      "bytes": 2207520,
+      "located": "/Users/vycdev/code/NoitaEyePuzzle/results/fn_beam_977_20261103/generated/models/A27.bin",
+      "min_logp": -32.12336730957031,
+      "normalization_pass": true,
+      "order": 4,
+      "path": "results/fn_beam_977_20261103/generated/models/A27.bin",
+      "sha256": "999d55fe34a6b5654b8c736fcaa972defef46aa8fcd7f44ee0c8ff0d60c2ff9a",
+      "smoothing": "unigram add0.1; higher orders interpolated Dirichlet total10 against lower-order suffix"
+    },
+    {
+      "A": 30,
+      "bytes": 3351720,
+      "located": "/Users/vycdev/code/NoitaEyePuzzle/results/fn_beam_977_20261103/generated/models/A30.bin",
+      "min_logp": -35.91884994506836,
+      "normalization_pass": true,
+      "order": 4,
+      "path": "results/fn_beam_977_20261103/generated/models/A30.bin",
+      "sha256": "43b653f30830420d5aa32743448b55e54c151031b0e3cce9d04134931a22fa71",
+      "smoothing": "unigram add0.1; higher orders interpolated Dirichlet total10 against lower-order suffix"
+    }
+  ],
+  "nulls": "Four unchanged997 block-preserving Eye-parent nulls first; certification mandatory. Seeds999900000+4*j+i, j=100+member_index,i=0..3.",
+  "selection": "Maximum normalized order4 likelihood over frozen restarts/partitions. Print selected decode verbatim if score>=frozen acceptance score; readable prose and exact re-encryption still required for solution.",
+  "thresholds": {
+    "27_1": -2.697096791792345,
+    "27_2": -2.225531851205494,
+    "30_1": -3.1071472918279213,
+    "30_2": -2.294133165183077
+  }
+}
