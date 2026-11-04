@@ -1,3 +1,22 @@
+## Daily summary — November 4, 2026 (UTC), step1001
+
+We added a puzzle solver that allows a few mistakes in guessed opening text and checks each complete answer by rebuilding all nine coded messages.
+The trial with two mistaken letters ran out of time on both made-up puzzles and every wrong or shuffled trial, so no error allowance qualified for the Eye Messages.
+A separate exact spelling-variant method passed fresh recovery checks for both alphabets.
+The permitted Eye searches found no legal key or readable text.
+The next task is to make the solver discard wrong guesses earlier, then repeat the test with two mistaken letters.
+
+## Step1001 — Error-tolerant crib consumer and exact spelling variants
+
+|Date / tier / ID|Hypothesis and expected observation|Test|Result and limits|
+|---|---|---|---|
+|2026-11-04 / Tier1 / 1001-controls|A bounded-error extension preserves exact puzzle key sets and returns physical correction certificates.|20 byte-identical e0 comparisons;24 reduced exhaustive sets,12 with exactly1–3paid errors;2shared-path controls;3fault types.|NOTHING / PASS; every valid witness re-encrypts. Setup corrections preserved; no gate credit from controls.|
+|2026-11-04 / Tier1 / 1001-tolerance|Two wrong crib letters are recoverable with free card naming and orthography classes.|Frozen A4/A27,188,e2;2plants+2wrong+2structural nulls;60s each.|UNCLEAR / TOL_POWERLESS;0/2recovered;all6cap at first wrong keyword;211354624nodes;0witnesses. No ladder, no positive-error gate or Eye run; L* unestablished for all requested alphabets/priors/e.|
+|2026-11-04 / Tier1 / 1001-A27-variants|Frozen global spelling variants enlarge the exact980crib menu without paid mistakes.|A4,188,e0;2pilotplants,fresh4plantgate;252parent-entrygatecalls;4Eye-parentnullsamples of500entries beforeone2000real+200decoyrun.|NOTHING / EYE_EMPTY;gate3/4,exact3/4;5038real/525decoy/5072null nativecalls;0Eye keys. Finite menu only; no arbitrary error-tolerance credit.|
+|2026-11-04 / Tier1 / 1001-A30-variants|Frozen global spelling variants enlarge the exact980crib menu without paid mistakes.|A4,188,e0;2pilotplants,fresh4plantgate;252parent-entrygatecalls;4Eye-parentnullsamples of500entries beforeone2000real+200decoyrun.|NOTHING / EYE_EMPTY;gate4/4,exact4/4;6769real/686decoy/6787null nativecalls;0Eye keys. Finite menu only; no arbitrary error-tolerance credit.|
+
+[Report](TOLERANT_CRIB_CONSUMER_20261104.md); compact receipts:results/tolerant_crib_1001_20261104/. REQUEST_DRAFT_1001.json is unsubmitted; step1000decoy/source inadmissibility remains unchanged. No cipher SIGNAL or Tier2promotion.
+
 ## Daily summary — November 4, 2026 (UTC), step998
 
 We tested 720 ways to order the puzzle symbols from their base-five drawings, using five card rules and six number rules.
@@ -22675,3 +22694,18 @@ Operational qualifications: two prior unused candidate-book reservations withdra
 
 NEXT: Test nonlinear ciphertext-window resynchronizers whose decoder state is observable from a short ciphertext suffix, with fully paid naming.
 
+
+
+# Step 1000 handoff
+
+The Finnish Kalevala has no line-window tuple matching the full opening tree under the pinned normalizer, while the English translation has over 214 million positional tuples and supplied 1,000 distinct cribs. Two made-up English puzzles were recovered exactly, but Hiawatha supplied none of the required matching decoys, so neither the main task nor the fallback qualified for an Eye run.
+
+| Date/tier/ID | Hypothesis and expected observation | Frozen test | Result and limits |
+|---|---|---|---|
+| 2026-11-04/Tier1/1000-FI-A30-A4 | Natural Finnish Kalevala line windows form the nine-body opening tree at 188 letters. | 50 runos; exact pinned 993 normalizer; all 36 LCP/fork conditions; tier A one runo/increasing, B one runo/other, C multiple runos; independent integer recount. | NOTHING/TREE_INCOMPATIBLE: A/B/C = 0/0/0. Conditional E1/W2 root join fails: right subtree only `soi`, left triple lacks `so`. Zero gate/Eye calls; source representation only. |
+| 2026-11-04/Tier1/1000-EN-A27-A4 | Natural English Kalevala line windows provide whole-tree cribs to the free-naming A4 consumer. | Same rule; canonical 1,000 distinct 188-letter cribs; two unknown-key/naming power plants; required Hiawatha decoys = 100. | UNCLEAR/NOT_ADMITTED_DECOY_SHORTAGE: A/B/C = 0/0/214,156,800 (27.6741 positional bits); 2/2 exact power recoveries, 2,000 calls, 1,998 wrong entries empty, 0 caps, 90.315 s. Hiawatha has 0 qualifying tuples, even with its introduction. Zero fresh gates/Eye/null calls; no EYE_EMPTY claim. |
+| 2026-11-04/Tier1/1000-A1-A30-FALLBACK | The same positional source tuples supply the gated 211-letter A1/A30 shape. | Feasibility check before a prospective fresh gate; same source line tuples, longer last-three windows, literal cuts and deduplication. | Finnish TREE_INCOMPATIBLE, 0 entries. English has 6 distinct cribs from the original 1,000, no short tuples, but 0 of 1 required decoy. No fresh gate or Eye run admitted. |
+
+Report: notes/KALEVALA_TREE_CRIBS_20261104.md. Receipts: results/kalevala_tree_1000_20261104/. Source/menu checkpoint pushed as 19f2ef10c; gate/Eye inadmissibility freeze pushed as 917a68af3. The 98% plus proven-equivalence rule is unchanged; no readable Eye text or new SIGNAL.
+
+NEXT: Develop and validate opening-tree-matched decoys for the frozen English Kalevala menu on fresh synthetic A4/A27 puzzles.
