@@ -13,4 +13,4 @@ Readable text appeared only in synthetic book controls; the A4 reset tree fixes 
 
 Report: [MARATHON74_FORM_SKELETON_20261104.md](../MARATHON74_FORM_SKELETON_20261104.md). Receipts: results/marathon 74_1012_20261104/. No shared ledger/map/README/AGENTS or other pending file edited.
 
-NEXT: Publish a permitted source-only 1009/1011 reservation receipt, then run the two frozen owner gates on the pilot-passed A4 form unions.
+NEXT: Export complete source-only 1009/1011 book IDs, hashes and reservation status into an allowed path.

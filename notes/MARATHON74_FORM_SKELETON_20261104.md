@@ -60,4 +60,4 @@ Only owned `m74_1012_*` scripts, task receipts, this report and `notes/pending/s
 
 Checkpoints: pins `3b401f462`; skeleton `5c584992a`; pre-power menu freeze `b8a9935e5`; power `f81e7fc77`; gate boundary `0bf6cb8bd`; Eye disposition `0cf9cbf36`. Stage 5 delivery includes the artifact-budget check, separate recount, pending rows and push.
 
-NEXT: Publish a permitted source-only 1009/1011 reservation receipt, then run the two frozen owner gates on the pilot-passed A4 form unions.
+NEXT: Export complete source-only 1009/1011 book IDs, hashes and reservation status into an allowed path.
