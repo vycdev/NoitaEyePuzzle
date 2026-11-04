@@ -1,9 +1,11 @@
 # Noita Eye Messages
 
-**Step1006: conflict-directed error correction recovered synthetic puzzles; no readable Eye text appeared.**
+**Step1008: joint tolerant crib constraints tested; no readable Eye text appeared.**
 
-The one-error pilot recovered2/2complete texts and rejected all4negatives, pruning99.86%ofkeywords before naming. Two errors also recovered both plants, but one wrong entry capped. The fresh ladder establishes L*(1)=188only at A30; A27's188-letter plants all recover, but one wrong entry remains unresolved. The A30gate recovered3/4exact texts but failed because two matched-null calls capped; no Eye input was accessed. The [report](notes/TOLERANT_BOUND_20261104.md) records the fresh gate, frozen Eye disposition, complete-set proof, negative controls and [separate recount](results/tolerant_bound_1006_20261104/RECOUNT1006.json).
+The bound exhausted 6/6 old correction-mask caps. Fresh e1/e2 pilots recovered 2/2 and 1/2 complete texts; negative emptiness, ladder, gates and frozen Eye dispositions are in the [report](notes/JOINT_TOLERANT_BOUND_20261104.md) and [separate recount](results/joint_bound_1008_20261104/RECOUNT1008.json). Caps leave the broader puzzle family open. The owner's 98% plus proven-equivalence gate is unchanged.
 
-These bounded results leave the broader puzzle family open. The owner's98%plus proven-equivalence gate is unchanged. Pending lane handoffs are folded into the [ledger](notes/IDEAS.md), with the [research map](research-map.html) updated. Other lanes and the long job are untouched.
+Folded lane reports cover [Finnish natural cribs](notes/FINNISH_NATURAL_CRIBS_20261104.md) and [Marathon73](notes/MARATHON73_DECODE_ATTACKS_20261104.md), with no readable Eye text.
 
-NEXT: Build a joint free-class prefix bound with reusable conflict cores, then test fresh synthetic wrong entries and matched nulls.
+See the [ledger](notes/IDEAS.md) and [research map](research-map.html). Other lanes and the long job remain untouched.
+
+NEXT: Test a fresh one-error ladder under the owner’s 98% rule with certified leading-symbol equivalence, preserving the step1008 exact grades.

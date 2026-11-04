@@ -1,3 +1,25 @@
+## Daily summary — November 4, 2026 (UTC), step1008
+
+We made the puzzle solver keep its spelling choices and card positions consistent across all guessed openings.
+It finished all six old trials stuck while placing mistakes, while 26 trials still ran out of time when naming cards.
+The fresh one-error and two-error tests recovered 2 and 1 of their two made-up puzzles, with 4 and 4 of four negative controls rejected completely.
+Neither alphabet recovered enough made-up texts exactly in the longer trial, so no gate or Eye search was permitted.
+The next task is to test fresh made-up puzzles while allowing the proven ambiguity in their first letters under the owner's accuracy rule.
+
+## Step1008 — Joint tolerant bound
+
+|Date / tier / ID|Hypothesis and expected observation|Test|Result and limits|
+|---|---|---|---|
+|2026-11-04 / Tier1 / 1008-controls|Scoped joint crib refutations preserve every legal puzzle solution.|Proof;16 complete old/new/brute-force sets;e1/e2,A27/A30;20 e0 replays;3 faults;positive scoped reuse.|NOTHING / PASS; all witnesses separately physically rebuilt; development overlap and interrupted streams disclosed.|
+|2026-11-04 / Tier1 / 1008-caps|Consistent free choices and shared card labels close correction-mask walls.|Frozen 32 call census;60 s/call;6 MASK,26 NAMING.|UNCLEAR / MASK exhausted 6/6;NAMING exhausted 0/26; caps remain UNKNOWN.|
+|2026-11-04 / Tier1 / 1008-pilot-e1|Joint constraints reject wrong openings before suffix naming.|Fresh A4/A27/188;2 plants+2 wrong+2 structural nulls;60 s.|UNCLEAR / JOINT_OK;exact 2/2;negatives empty 4/4.|
+|2026-11-04 / Tier1 / 1008-pilot-e2|Joint constraints reject wrong openings before suffix naming.|Fresh A4/A27/188;2 plants+2 wrong+2 structural nulls;60 s.|UNCLEAR / JOINT_WALL_OR_SLOW;exact 1/2;negatives empty 4/4.|
+|2026-11-04 / Tier1 / 1008-A27-ladder-gate-eye|Passing fresh recovery admits one frozen tolerant Eye arm.|Exact ladder 2/4; all 6 negatives empty; L*(1) and L*(2) not established.|UNCLEAR / gate not run;negative caps/keys 0/0;Eye real/decoy/null calls 0/0/0, keys 0/0/0;NOT_RUN_NO_GATE.|
+|2026-11-04 / Tier1 / 1008-A30-ladder-gate-eye|Passing fresh recovery admits one frozen tolerant Eye arm.|Exact ladder 2/4; all 6 negatives empty; L*(1) and L*(2) not established.|UNCLEAR / gate not run;negative caps/keys 0/0;Eye real/decoy/null calls 0/0/0, keys 0/0/0;NOT_RUN_NO_GATE.|
+|2026-11-04 / Tier1 / 1008-leading-equivalence|The first plaintext symbol can vary under a legal initial deck while all later text and ciphertext stay fixed.|Physical proof;46683 emitting-letter checks;78 full-message variants;9 positions differ.|NOTHING / exact original leading text is nonidentifiable for the proved class;1018/1027 characters retained;posthoc,no grade or gate credit.|
+
+[Report](JOINT_TOLERANT_BOUND_20261104.md); compact receipts:results/joint_bound_1008_20261104/. The owner 98% plus proven-equivalence gate is unchanged. No cipher SIGNAL.
+
 ## Daily summary — November 4, 2026 (UTC), step1006
 
 We built a puzzle solver that rejects many wrong opening guesses before naming the cards.
@@ -22780,3 +22802,49 @@ The canonical bidirectional bridge is exact on complete controls, but neither kn
 |Supplying the last 17/12/8/4 bridge letters identifies a tractable boundary.|Same plants, split and 300 s ceiling, sparse givens, comparison with1003; whole stage 30 min.|UNCLEAR / known-answer diagnostic; smallest successful b {"bridge": {"0": null, "1": null}, "middle1003": {"0": null, "1": null}}; unmeasured cells 3. No gate credit or natural-menu inference.|[Diagnostic](../results/bridge_1005_20261104/BRIDGE_LENGTHS1005.json)|
 
 Recount: 88 calls, 1317 physical witnesses / 40559 characters; all seals and historical pins pass. Shared ledger/map/README/AGENTS untouched. NEXT: Propagate partial canonical-name constraints from the opening table into unfinished copy seeds before another synthetic true-keyword pilot.
+
+
+## Folded lane handoff: step1004_IDEAS_ROWS.md
+
+Finnish Kalevala and Kanteletar were tested as real crib entries, and both A30 Eye sweeps finished empty after fresh recovery tests. No readable Eye text appeared; the frozen time budget left the A27 Eye sweeps incomplete.
+
+|ID|Hypothesis/test|Real entries|Power exact|Gate|Result|
+|---|---|---|---|---|---|
+|1004:KAL_FI_R2_A30|Tier 1 exact natural Finnish source crib under M61_A4|6478|2/2|4/4|EYE_EMPTY|
+|1004:KANTELETAR_R2_A30|Tier 1 exact natural Finnish source crib under M61_A4|7605|2/2|4/4|EYE_EMPTY|
+|1004:KAL_FI_R2_A27|Tier 1 exact natural Finnish source crib under M61_A4|6478|2/2|4/4|EYE_PARTIAL|
+|1004:KAL_FI_R1_A27|Tier 1 exact natural Finnish source crib under M61_A4|9231|2/2|4/4|EYE_PARTIAL|
+|1004:KAL_FI_R2_A30_A1|Tier 1 exact natural Finnish source crib under M61_A1|4|not activated|not admitted|UNCLEAR / no Eye run|
+|1004:KANTELETAR_R2_A30_A1|Tier 1 exact natural Finnish source crib under M61_A1|4|not activated|not admitted|UNCLEAR / no Eye run|
+
+Report: notes/FINNISH_NATURAL_CRIBS_20261104.md; receipts: results/finnish_natural_1004_20261104/. No family exclusion or solved claim.
+
+Actual-input scope: [{"arm":"KAL_FI_R2_A30","eye_calls":13604,"label":"EYE_EMPTY","null_calls":8400,"planned_eye":13604},{"arm":"KANTELETAR_R2_A30","eye_calls":15971,"label":"EYE_EMPTY","null_calls":8400,"planned_eye":15971},{"arm":"KAL_FI_R2_A27","eye_calls":0,"label":"EYE_PARTIAL","null_calls":2336,"planned_eye":13604},{"arm":"KAL_FI_R1_A27","eye_calls":0,"label":"EYE_PARTIAL","null_calls":0,"planned_eye":19386}]
+
+NEXT: Complete the time-blocked A27 Finnish Eye/null sweeps under the frozen settings and existing seals.
+
+
+
+## Folded lane handoff: step1007_IDEAS_ROWS.md
+
+# Step1007 Tier1 rows — lane2
+
+Marathon73 proposed 13 bounded-key puzzle attacks, 9 scoped new; eight passed structure and pilots, and 6 fresh gates authorized 6 single Eye runs with 0 keys. No readable Eye text appeared; five structure failures and two gate-cap deferrals remain explicit, with exact equivalence certificates and a separate-code recount.
+
+|Tier|ID|Puzzle hypothesis / finite scope|Verdict|Receipt|
+|---|---|---|---|---|
+|1|1007/M73-LIN3|Three-contact archwire sum; NEW_SCOPED; frozen bounded-key A27/933 numeric chart, no crib.|EYE_EMPTY; failed screen properties: none.|notes/MARATHON73_DECODE_ATTACKS_20261104.md; results/marathon73_1007_20261104/VERDICTS1007.json|
+|1|1007/M73-SQ3|Quadratic spring preload; NEW_SCOPED; frozen bounded-key A27/933 numeric chart, no crib.|PILOT_PASS_DEFERRED_GATE_CAP; failed screen properties: none.|notes/MARATHON73_DECODE_ATTACKS_20261104.md; results/marathon73_1007_20261104/VERDICTS1007.json|
+|1|1007/M73-MIR3|Occlusion-controlled reversal; NEW_SCOPED; frozen bounded-key A27/933 numeric chart, no crib.|EYE_EMPTY; failed screen properties: none.|notes/MARATHON73_DECODE_ATTACKS_20261104.md; results/marathon73_1007_20261104/VERDICTS1007.json|
+|1|1007/M73-CROSS3|Cross-channel die shear; NEW_SCOPED; frozen bounded-key A27/933 numeric chart, no crib.|EYE_EMPTY; failed screen properties: none.|notes/MARATHON73_DECODE_ATTACKS_20261104.md; results/marathon73_1007_20261104/VERDICTS1007.json|
+|1|1007/M73-XOR3|Binary lamination contacts; NEW_SCOPED; frozen bounded-key A27/933 numeric chart, no crib.|EYE_EMPTY; failed screen properties: none.|notes/MARATHON73_DECODE_ATTACKS_20261104.md; results/marathon73_1007_20261104/VERDICTS1007.json|
+|1|1007/M73-AFF|Noncommuting melt orientation; EXTENSION; frozen bounded-key A27/933 numeric chart, no crib.|EYE_EMPTY; failed screen properties: none.|notes/MARATHON73_DECODE_ATTACKS_20261104.md; results/marathon73_1007_20261104/VERDICTS1007.json|
+|1|1007/M73-LEAK|State-dependent punch exclusion; NEW_SCOPED; frozen bounded-key A27/933 numeric chart, no crib.|MECH_INCOMPATIBLE; failed screen properties: shifted_isomorphs.|notes/MARATHON73_DECODE_ATTACKS_20261104.md; results/marathon73_1007_20261104/VERDICTS1007.json|
+|1|1007/M73-HOMO|Rotating die-punch homophones; EXTENSION; frozen bounded-key A27/933 numeric chart, no crib.|MECH_INCOMPATIBLE; failed screen properties: all_83_labels, flatness.|notes/MARATHON73_DECODE_ATTACKS_20261104.md; results/marathon73_1007_20261104/VERDICTS1007.json|
+|1|1007/M73-ACC|Two coupled punch accumulators; NEW_SCOPED; frozen bounded-key A27/933 numeric chart, no crib.|MECH_INCOMPATIBLE; failed screen properties: shifted_isomorphs.|notes/MARATHON73_DECODE_ATTACKS_20261104.md; results/marathon73_1007_20261104/VERDICTS1007.json|
+|1|1007/M73-EXCL|Capillary excluded-label rank; NEW_SCOPED; frozen bounded-key A27/933 numeric chart, no crib.|MECH_INCOMPATIBLE; failed screen properties: flatness.|notes/MARATHON73_DECODE_ATTACKS_20261104.md; results/marathon73_1007_20261104/VERDICTS1007.json|
+|1|1007/M73-CARRY|Three-letter capillary carry; NEW_SCOPED; frozen bounded-key A27/933 numeric chart, no crib.|PILOT_PASS_DEFERRED_GATE_CAP; failed screen properties: none.|notes/MARATHON73_DECODE_ATTACKS_20261104.md; results/marathon73_1007_20261104/VERDICTS1007.json|
+|1|1007/M73-PHASE|Three-channel feed comb; EXTENSION; frozen bounded-key A27/933 numeric chart, no crib.|MECH_INCOMPATIBLE; failed screen properties: all_83_labels, flatness.|notes/MARATHON73_DECODE_ATTACKS_20261104.md; results/marathon73_1007_20261104/VERDICTS1007.json|
+|1|1007/M73-R4|Four-contact differential escapement; EXTENSION_FIRST_GATED_CONSUMER; frozen bounded-key A27/933 numeric chart, no crib.|EYE_EMPTY; failed screen properties: none.|notes/MARATHON73_DECODE_ATTACKS_20261104.md; results/marathon73_1007_20261104/VERDICTS1007.json|
+
+NEXT: Build and gate an AFF quotient decoder over six paid non-cubic output charts.
