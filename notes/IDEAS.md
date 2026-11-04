@@ -1,3 +1,41 @@
+<!-- BEGIN_DAILY_STEP1032 -->
+
+## Daily summary — November 4, 2026 (UTC), step 1032
+
+We tested two changes to the card rules that could make a correct guessed opening fail.
+Both programs passed small exhaustive checks and full length examples.
+The fixed source searches could not reproduce all the required Eye structures in any of eight attempts.
+Separate ordinary text tests recovered four of eight test sets, while seven shuffled controls finished empty and one remained unresolved.
+No Eye text was read or decoded, and an exact source feasibility check is needed before these rules can earn an Eye test.
+<!-- END_DAILY_STEP1032 -->
+
+<!-- BEGIN_STEP1032 -->
+## Step 1032 — Marathon77: paired crib deaths under a wrong rule
+
+Three scoped new proposals out of twelve; the requested six-new target was missed and the directed continuation was followed. New roles: piano action regulator, Jacquard card lacing mechanic, chemical nomenclature indexer and proofreading collator. One executor, no subagents.
+
+|Date/tier/ID|Assumption and decode test|Result and limits|
+|---|---|---|
+|2026-11-04/Tier1/1032-PRETURN|EXTENSION; The turn and the class shuffle occur in the opposite order. In physical pull coordinates use C(P_b(p)) rather than P_b(C(p)); H, reader sites, x,k and b=0 stay frozen. Decode: Build both orders, solve all nine bodies from the same151-letter crib, and certify any returned complete text.|UNCLEAR / POWER_NOT_ADMITTED:12 complete controls,4 supplied-text truths,3 sensitive faults pass;0/4 required full-mask sources; ordinary diagnostic2/4exact; nulls4/4empty,0keys; no gate/Eye.|
+|2026-11-04/Tier1/1032-RESERVEWEAVE|NEW_SCOPED; The non-reader route is a laced packet, not numerical site order: with R the sorted physical non-reader sites, rotate R[::2]+R[1::2] by3b+x. The even reader bank rotates by b+x; use P_b C and the existing H. No extra key. Decode: Fit x,k plus free83-card naming against151 correct opening letters, then decode all nine bodies; eventual Eye menu would reuse the exact frozen1013 eligible opening menu.|UNCLEAR / POWER_NOT_ADMITTED:12 complete controls,4 supplied-text truths,3 sensitive faults pass;0/4 required full-mask sources; ordinary diagnostic2/4exact; nulls3/4empty,0keys; no gate/Eye.|
+|2026-11-04/Tier1/1032-READLACE|NEW_SCOPED; The read labels are laced independently of action labels: physical reader for a is2*((u*a+k)mod A), with u=2 for A27 and7 for A30; actions remain indexed by b=a+k. H is rebuilt with these readers. Decode: Recover a full free-naming key with the fixed read/action coupling and decode all bodies.|UNCLEAR / DEFERRED:0 calls,0 coverage; below the frozen top-two score; inherited proposals remain extensions where marked.|
+|2026-11-04/Tier1/1032-CASESTENCIL|NEW_SCOPED; A word-initial vowel selects a persistent vowel stencil until SPACE: read normal letters but index each nonspace action by a+1 modulo A while stencil is on; SPACE clears it after its own action. Reset stencil off per body. Decode: Build a two-state source/action consumer and solve all nine bodies with the stencil computed from every decoded word.|UNCLEAR / DEFERRED:0 calls,0 coverage; below the frozen top-two score; inherited proposals remain extensions where marked.|
+|2026-11-04/Tier1/1032-HINGESELECT|EXTENSION; Reverse a prefix of the physical reader-bank route of length2+(b+x)mod(A-1), keeping the A4 reserve and advance; identity branch remains b=0. Decode: Free-naming complete decode under the changed action table.|UNCLEAR / DEFERRED:0 calls,0 coverage; below the frozen top-two score; inherited proposals remain extensions where marked.|
+|2026-11-04/Tier1/1032-SPACECAST|EXTENSION; SPACE uses the common turn C only, irrespective of k; all other letters use A4. Decode: Decode nine spaced bodies, paying the single fixed SPACE law.|UNCLEAR / DEFERRED:0 calls,0 coverage; below the frozen top-two score; inherited proposals remain extensions where marked.|
+|2026-11-04/Tier1/1032-PAIRDIFF|EXTENSION; Cribs denote source letters but the card machine receives a_t-a_(t-1) modulo A, with zero primer per body. Invert the recurrence for every continuation. Decode: Recover card naming using transformed cribs, inverse-transform and re-encrypt every complete body.|UNCLEAR / DEFERRED:0 calls,0 coverage; below the frozen top-two score; inherited proposals remain extensions where marked.|
+|2026-11-04/Tier1/1032-TRANSPORTCUT|EXTENSION; Use body-aware contradiction dependencies to test whether a copied return was incorrectly promoted into literal text; delete only ties with that named premise. Decode: A complete key and all-nine decode with the exact revised tie set; no language-only projection.|UNCLEAR / DEFERRED:0 calls,0 coverage; below the frozen top-two score; inherited proposals remain extensions where marked.|
+|2026-11-04/Tier1/1032-SIBLINGPAIR|EXTENSION; Use1025’s finite source-only bilingual stem/inflection transducer for the depth20 siblings. Decode: Enumerate complete natural cribs and solve all nine bodies only after the other lane finishes.|UNCLEAR / DEFERRED:0 calls,0 coverage; below the frozen top-two score; overlaps running lane3 blank-field work.|
+|2026-11-04/Tier1/1032-KEYCHECKSUM|EXTENSION; Use the two1025 header sums to determine x,k instead of treating keyword as independent. Decode: Full decode with independently recomputed header-derived key.|UNCLEAR / DEFERRED:0 calls,0 coverage; below the frozen top-two score; inherited proposals remain extensions where marked.|
+|2026-11-04/Tier1/1032-FLOODLAG|EXTENSION; Require equal order5 backoff-state IDs after the13-symbol return, without equating literal letters. Decode: Recover nine legal readable texts satisfying the frozen context-state condition.|UNCLEAR / DEFERRED:0 calls,0 coverage; below the frozen top-two score; inherited proposals remain extensions where marked.|
+|2026-11-04/Tier1/1032-FORKBRIDGE|EXTENSION; Place source word boundaries around fork groups at2/5/9/20/24 and score the nine-character bridge. Decode: Recover complete naturally spaced nine-body text and exact card replay.|UNCLEAR / DEFERRED:0 calls,0 coverage; below the frozen top-two score; inherited proposals remain extensions where marked.|
+|2026-11-04/Tier1/1032-wrong-rule|Apply ordinary A4 to genuine changed-rule plants and their matched nulls with correct151-letter cribs.|NOTHING for these16 finite inputs:0 roots in all8 genuine plants and all8 nulls before language; own-rule genuine roots1/1each. Synthetic counterexample only, no Eye inference.|
+|2026-11-04/Tier1/1032-audit|Independent physical recount and same-seed input regeneration.|PASS:82 decoder calls,12 source-construction calls plus8 same-case source replays;107 witnesses/13274characters;30 reduced complete sets;16 input packets reproduce. No family exclusion or gate credit.|
+
+[Report](MARATHON77_20261104.md); [proposals](../results/marathon77_1032_20261104/PROPOSALS1032.json); [pilot](../results/marathon77_1032_20261104/PILOT1032.json); [recount](../results/marathon77_1032_20261104/RECOUNT1032.json).
+
+NEXT: Build an exact reduced-card oracle for the joint E1/W1 mask and shifted-copy source constraints, then check whether the construction beam discarded valid sources.
+<!-- END_STEP1032 -->
+
 <!-- BEGIN_DAILY_STEP1029 -->
 ## Daily summary — November 4, 2026 (UTC), step 1029
 
@@ -23240,3 +23278,12 @@ The complete frozen opening menu using the English alphabet had no legal CL keyw
 |1030b|1|Swap annealing can recover CL card naming.|At least 3/4 exposed and 2/2 fresh full-domain plants.|Frozen ANNEAL/P1, sealed outputs and exact physical replay.|UNCLEAR for Eye plaintext|Exposed ANNEAL 4/4, P1 4/4 exact; fresh full-domain 1/2 (capped at wrong keyword before planted keyword); owner gate NOT_RUN_FULL_DOMAIN_PREREQUISITE_FAILED; fitted Eye calls 0.|
 
 Report: notes/CL_CENSUS_ANNEAL_20261104.md; compact receipts: results/cl_census_anneal_1030_20261104/.
+
+
+## Folded completion handoff — step1031_IDEAS_ROWS
+
+The CL naming portfolio now enumerates all surviving keyword roots and preserves each annealer between fair cyclic slices. Its finite complete-set, physical truth, sensitive-fault and one-root equivalence controls pass; the six-plant full-domain prerequisite follows after the reservation checkpoint.
+
+|Step|Hypothesis|Expected observation|Test|Result|Numbers|
+|---|---|---|---|---|---|
+|1031a|A fair saved-state portfolio removes the first-root trap|Later legal roots receive naming slices|12 finite complete sets, four truths, three sensitive faults, one-root comparison|UNCLEAR pending full-domain power|12/12 sets;4/4 truths;3/3 faults; exact one-root witness/evaluation match|
