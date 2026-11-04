@@ -1,0 +1,15 @@
+# Conflict-directed error-tolerant puzzle crib consumer, step1006
+
+Work in progress. No readable Eye text has appeared; Eye values have not been read.
+
+Started **2026-11-04T07:31:45Z**, lane1. One serial numerical worker; all elapsed wall time is conservatively charged as awake and machine time, with a200-machine-minute ceiling inside the240-minute awake ceiling. All new task, temporary, cache and bulk files stay in the owned paths `scripts/tc1006_*` and `results/tolerant_bound_1006_20261104/`; this note and required shared-ledger/map housekeeping are the only other edits. Other clones are read-only. No private fixture, historical Eye answer, game/save/login, contact, external research post, unrelated-process action or settings/power/event-log access is used.
+
+Stage0 pins23files, including both frozen menus and their shape. The1001paid-error pilot repeats its60s cap at the first keyword with zero witnesses. The1001e0gate plant reproduces its witness and every non-clock summary counter exactly. Different timed node counts at the pilot cap are expected.
+
+The new method cancels the initial deck from two-output equations, allowing exact free-class reachability checks on individual crib intervals. Contradictory intervals require paid errors. A disjoint-interval packing gives a per-body-path lower bound before any naming expansion. Shared opening corrections count on every descendant path. Search branches only on a violated interval or an exact-oracle enumeration-exhaustion explanation. The latter is essential for preserving optional corrections after an exact solution has already been found. The proof and its uncapped-enumeration scope are in [SOUNDNESS1006](../results/tolerant_bound_1006_20261104/SOUNDNESS1006.md).
+
+Final controls pass16complete key/text/correction set comparisons against both1001and brute force,20e0witness-record replays, and3/3actual injected fault types. Every valid witness is separately physically re-encrypted. A development-only C++overload bug was caught by physical replay before any fresh plant; its failed streams and the full repeated control suite are preserved.
+
+Fresh source reservations are recorded in SOURCES1006.json: eight public books per alphabet, disjoint by source ID and normalized/collapsed hash from1738committed source/freeze metadata manifests. Source identities and reservations are published now to reduce collisions with concurrent lanes; final freshness will be checked again. Synthetic texts use disclosed menu-conditioned and copied-block seams rather than a claim of continuous prose.
+
+The188-letter A27power pilot passes at e1:2/2exact fulltexts and corrections,4/4negatives exhaustive empty,99.8628%root keyword pruning. At e2,2/2plants are exact but only3/4negatives exhaust; one wrong entry caps, so e2fails. Its initial bound prunes94.5607%of started keywords. These are capability results, not a cipher-family exclusion or owner-gate credit. Only e1enters the fresh151/188ladder at both alphabets; results and gated eligibility remain pending.
