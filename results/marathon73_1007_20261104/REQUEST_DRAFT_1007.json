@@ -1,4 +1,20 @@
 {
+  "aff_quotient_draft": {
+    "base_cases": 4961574,
+    "bits": 35.9572558745235,
+    "caveat": "This is an untested algebraic/consumer draft, not an implementation, benchmark, gate pass or authorization for another Eye run. No actual-input values are used to choose exponents.",
+    "conditional_key_extension_count": 729,
+    "derived_without_eye_values": true,
+    "exact_mapping": "Let r_t=1+(a_t+w)mod27, V=(v-u*w)mod27 and K_t=m*s_t. Then delta(x_t)=K_t*r_t and K_(t+1)=K_t*2^(1+(u*(r_t-1)+V)mod27)mod83. After the common first plaintext letter, all9bodies begin their t>=1decode with the same K1. Enumerate b,u,V,K1, not every w/r0 extension at every failed prefix.",
+    "extensions": "For each admitted complete rank trajectory, choose r0 in1..27 and w0..26: a_t=(r_t-1-w)mod27, v=(V+u*w)mod27, m=K1/2^(1+(u*(r0-1)+V)mod27), q=x0-m*r0 mod83. This should bijectively reconstruct every original legal key for a common-first-glyph packet. It needs independent finite-set certification before use.",
+    "implemented_or_tested": false,
+    "loop_base_cases_if_proved": 29769444,
+    "next_hypothesis": "Six explicitly paid non-cubic power charts x^e+b mod83 with e in[7,11,13,17,19,23]. Each exponent is coprime to82; original cube chart is excluded to avoid repeating a consumed Eye domain.",
+    "nominal_next_menu_keys": 66713324004,
+    "scoring": "For each w, all trigram terms from position3onward are fixed independently of r0; optimize the first3positions per reset and add the shared suffix score. Preserve exact integer tie handling.",
+    "submitted": false,
+    "task": "Build and gate an AFF quotient decoder over six paid non-cubic output charts."
+  },
   "deferred": [
     {
       "proposal": 1,
