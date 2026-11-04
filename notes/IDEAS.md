@@ -1,3 +1,34 @@
+## Daily summary — November 4, 2026 (UTC), step998
+
+We tested 720 ways to order the puzzle symbols from their base-five drawings, using five card rules and six number rules.
+The methods recovered the fresh made-up puzzles under the owner's accuracy rule, with every remaining difference checked by rebuilding the same coded messages.
+All permitted searches of the Eye Messages finished without a legal key or readable text.
+The matching shuffled messages also gave no key, and their early stopping points show why search depth alone is not evidence of a solution.
+The next task is to test cyclic rotations of these symbol orders on fresh made-up puzzles before allowing another Eye search.
+
+## Step998 — Glyph-geometry card orders
+
+|Date/tier/ID|Hypothesis and expected observation|Frozen test|Result and limits|
+|---|---|---|---|
+|2026-11-04/Tier1/998-A27-A4|Base-five glyph geometry supplies the complete 83-card naming; the stated short action law yields a full legal text.|720orders;524,880nominalkeys/call;no crib/LM;pilot2plants+2nulls;freshgate4+4;1200s cap;oneEye+4parentnulls aftergate.|NOTHING/EYE_EMPTY:pilot2/2(exact2),gate4/4(exact4);Eye0keys;depth11/nulls[11, 11, 11, 11]. Finite naming/action prior only, no cipher-family exclusion.|
+|2026-11-04/Tier1/998-A27-A1|Base-five glyph geometry supplies the complete 83-card naming; the stated short action law yields a full legal text.|720orders;291,600nominalkeys/call;no crib/LM;pilot2plants+2nulls;freshgate4+4;1200s cap;oneEye+4parentnulls aftergate.|NOTHING/EYE_EMPTY:pilot2/2(exact2),gate4/4(exact4);Eye0keys;depth9/nulls[9, 9, 9, 9]. Finite naming/action prior only, no cipher-family exclusion.|
+|2026-11-04/Tier1/998-A27-K1|Base-five glyph geometry supplies the complete 83-card naming; the stated short action law yields a full legal text.|720orders;524,880nominalkeys/call;no crib/LM;pilot2plants+2nulls;freshgate4+4;1200s cap;oneEye+4parentnulls aftergate.|NOTHING/EYE_EMPTY:pilot2/2(exact2),gate4/4(exact4);Eye0keys;depth10/nulls[10, 10, 10, 10]. Finite naming/action prior only, no cipher-family exclusion.|
+|2026-11-04/Tier1/998-A27-G1|Base-five glyph geometry supplies the complete 83-card naming; the stated short action law yields a full legal text.|720orders;720nominalkeys/call;no crib/LM;pilot2plants+2nulls;freshgate4+4;1200s cap;oneEye+4parentnulls aftergate.|NOTHING/EYE_EMPTY:pilot2/2(exact2),gate4/4(exact4);Eye0keys;depth10/nulls[10, 10, 10, 10]. Finite naming/action prior only, no cipher-family exclusion.|
+|2026-11-04/Tier1/998-A27-CL|Base-five glyph geometry supplies the complete 83-card naming; the stated short action law yields a full legal text.|720orders;382,637,520nominalkeys/call;no crib/LM;pilot2plants+2nulls;freshgate4+4;1200s cap;oneEye+4parentnulls aftergate.|NOTHING/EYE_EMPTY:pilot2/2(exact2),gate4/4(exact4);Eye0keys;depth18/nulls[18, 18, 18, 18]. Finite naming/action prior only, no cipher-family exclusion.|
+|2026-11-04/Tier1/998-A30-A4|Base-five glyph geometry supplies the complete 83-card naming; the stated short action law yields a full legal text.|720orders;648,000nominalkeys/call;no crib/LM;pilot2plants+2nulls;freshgate4+4;1200s cap;oneEye+4parentnulls aftergate.|NOTHING/EYE_EMPTY:pilot2/2(exact2),gate4/4(exact4);Eye0keys;depth13/nulls[13, 13, 13, 13]. Finite naming/action prior only, no cipher-family exclusion.|
+|2026-11-04/Tier1/998-A30-A1|Base-five glyph geometry supplies the complete 83-card naming; the stated short action law yields a full legal text.|720orders;324,000nominalkeys/call;no crib/LM;pilot2plants+2nulls;freshgate4+4;1200s cap;oneEye+4parentnulls aftergate.|NOTHING/EYE_EMPTY:pilot2/2(exact2),gate4/4(exact4);Eye0keys;depth12/nulls[12, 12, 12, 12]. Finite naming/action prior only, no cipher-family exclusion.|
+|2026-11-04/Tier1/998-A30-K1|Base-five glyph geometry supplies the complete 83-card naming; the stated short action law yields a full legal text.|720orders;648,000nominalkeys/call;no crib/LM;pilot2plants+2nulls;freshgate4+4;1200s cap;oneEye+4parentnulls aftergate.|NOTHING/EYE_EMPTY:pilot2/2(exact2),gate4/4(exact4);Eye0keys;depth8/nulls[8, 8, 8, 8]. Finite naming/action prior only, no cipher-family exclusion.|
+|2026-11-04/Tier1/998-A30-G1|Base-five glyph geometry supplies the complete 83-card naming; the stated short action law yields a full legal text.|720orders;720nominalkeys/call;no crib/LM;pilot2plants+2nulls;freshgate4+4;1200s cap;oneEye+4parentnulls aftergate.|NOTHING/EYE_EMPTY:pilot2/2(exact2),gate4/4(exact4);Eye0keys;depth8/nulls[8, 8, 8, 8]. Finite naming/action prior only, no cipher-family exclusion.|
+|2026-11-04/Tier1/998-A30-CL|Base-five glyph geometry supplies the complete 83-card naming; the stated short action law yields a full legal text.|720orders;583,200,000nominalkeys/call;no crib/LM;pilot2plants+2nulls;freshgate4+4;1200s cap;oneEye+4parentnulls aftergate.|NOTHING/EYE_EMPTY:pilot2/2(exact2),gate4/4(exact4);Eye0keys;depth18/nulls[18, 18, 18, 18]. Finite naming/action prior only, no cipher-family exclusion.|
+|2026-11-04/Tier1/998-ARITH-QW|Base-five glyph geometry supplies the complete 83-card naming; the stated short action law yields a full legal text.|720orders;406,726,560nominalkeys/call;no crib/LM;pilot2plants+2nulls;freshgate4+4;1200s cap;oneEye+4parentnulls aftergate.|NOTHING/EYE_EMPTY:pilot2/2(exact0),gate4/4(exact0);Eye0keys;depth13/nulls[13, 13, 13, 13]. Finite naming/action prior only, no cipher-family exclusion.|
+|2026-11-04/Tier1/998-ARITH-TD|Base-five glyph geometry supplies the complete 83-card naming; the stated short action law yields a full legal text.|720orders;406,726,560nominalkeys/call;no crib/LM;pilot2plants+2nulls;freshgate4+4;1200s cap;oneEye+4parentnulls aftergate.|NOTHING/EYE_EMPTY:pilot2/2(exact0),gate4/4(exact0);Eye0keys;depth15/nulls[15, 15, 15, 15]. Finite naming/action prior only, no cipher-family exclusion.|
+|2026-11-04/Tier1/998-ARITH-RJ|Base-five glyph geometry supplies the complete 83-card naming; the stated short action law yields a full legal text.|720orders;406,726,560nominalkeys/call;no crib/LM;pilot2plants+2nulls;freshgate4+4;1200s cap;oneEye+4parentnulls aftergate.|NOTHING/EYE_EMPTY:pilot2/2(exact0),gate4/4(exact0);Eye0keys;depth16/nulls[16, 16, 16, 16]. Finite naming/action prior only, no cipher-family exclusion.|
+|2026-11-04/Tier1/998-ARITH-LR|Base-five glyph geometry supplies the complete 83-card naming; the stated short action law yields a full legal text.|720orders;406,726,560nominalkeys/call;no crib/LM;pilot2plants+2nulls;freshgate4+4;1200s cap;oneEye+4parentnulls aftergate.|NOTHING/EYE_EMPTY:pilot2/2(exact0),gate4/4(exact0);Eye0keys;depth13/nulls[13, 13, 13, 13]. Finite naming/action prior only, no cipher-family exclusion.|
+|2026-11-04/Tier1/998-ARITH-GJ|Base-five glyph geometry supplies the complete 83-card naming; the stated short action law yields a full legal text.|720orders;406,726,560nominalkeys/call;no crib/LM;pilot2plants+2nulls;freshgate4+4;1200s cap;oneEye+4parentnulls aftergate.|NOTHING/EYE_EMPTY:pilot2/2(exact0),gate4/4(exact0);Eye0keys;depth14/nulls[14, 14, 14, 14]. Finite naming/action prior only, no cipher-family exclusion.|
+|2026-11-04/Tier1/998-ARITH-QR|Base-five glyph geometry supplies the complete 83-card naming; the stated short action law yields a full legal text.|720orders;406,726,560nominalkeys/call;no crib/LM;pilot2plants+2nulls;freshgate4+4;1200s cap;oneEye+4parentnulls aftergate.|NOTHING/EYE_EMPTY:pilot2/2(exact0),gate4/4(exact1);Eye0keys;depth14/nulls[14, 14, 14, 14]. Finite naming/action prior only, no cipher-family exclusion.|
+
+[Report](GLYPH_GEOMETRY_ORDERS_20261104.md); compact receipts:results/glyph_orders_998_20261104/. Separate recount:402calls,57,970,810,576nominal key checks,2140witnesses,16one-shotEye searches,64parentnull searches;0Eye keys. Every witness physically re-encrypts. No cipher SIGNAL/Tier 2 promotion; caps remainUNKNOWN.
+
 ## Daily summary — November 4, 2026 (UTC)
 
 We tried restarts, learning from contradictions and a constraint solver to recover the puzzle text from its shared openings.
@@ -22523,3 +22554,124 @@ Twelve proposals, six scoped new, produced six mechanisms that passed the declar
 The full49-position E1/W1 mask was not reproduced by the inherited source construction; no complete Eye-structure fit is claimed. Separate recount:137census calls,57623215candidate-key visits,3389388actual visits,0actual keys/caps; all1008synthetic surviving keys independently replay. Source-supplement timing and audit-only correction are retained in the report.
 
 NEXT: Screen new hidden-state arithmetic transducers against the full E1/W1 mask and shifted-copy isomorphism jointly, on synthetic prose before any gate.
+
+
+<!-- step998 fold notes/pending/step994_IDEAS_ROWS.md sha256:6be585d4d85003d67f63d358737ae3fea3b6c7fa4193b5f79506f36c845f3390 -->
+
+# Step 994 pending Tier 1 rows
+
+Numeric D10/D11 ports passed all eight cells, including 8,000 random independent physical comparisons, 96 reduced exhaustive sets, and 24 injected fault checks. No tested cell cleared the crib-free exact ladder, so the owner gate and Eye searches were not authorized; no readable Eye text appeared.
+
+|ID|Hypothesis|Expected observation and test|Verdict|Numbers|
+|---|---|---|---|---|
+|994-0|M61_A4 naming of 83 cards with D10 numeric plaintext|Fresh whole-text pilot, then unknown-key censuses at 0x/0.5x/1x|UNCLEAR N_WALL|0x exact 0/4, complete 0/4, null keys 0; 0.5x exact 1/4, complete 0/4, null keys 0; 1x exact 4/4, complete 4/4, null keys 0; [report](../NUMERIC_FREE_NAMING_20261104.md)|
+|994-1|M61_A4 naming of 83 cards with D11 numeric plaintext|Fresh whole-text pilot, then unknown-key censuses at 0x/0.5x/1x|UNCLEAR N_WALL|0x exact 0/4, complete 0/4, null keys 0; 0.5x exact 0/4, complete 0/4, null keys 0; 1x exact 2/4, complete 2/4, null keys 0; [report](../NUMERIC_FREE_NAMING_20261104.md)|
+|994-2|M63_G1 naming of 83 cards with D10 numeric plaintext|Fresh whole-text pilot, then unknown-key censuses at 0x/0.5x/1x|UNCLEAR N_WALL|0x exact 0/4, complete 0/4, null keys 0; 0.5x exact 0/4, complete 0/4, null keys 0; 1x exact 0/4, complete 0/4, null keys 0; [report](../NUMERIC_FREE_NAMING_20261104.md)|
+|994-3|M63_G1 naming of 83 cards with D11 numeric plaintext|Fresh whole-text pilot, then unknown-key censuses at 0x/0.5x/1x|UNCLEAR N_WALL|0x exact 0/4, complete 0/4, null keys 0; 0.5x exact 0/4, complete 0/4, null keys 0; 1x exact 0/4, complete 0/4, null keys 0; [report](../NUMERIC_FREE_NAMING_20261104.md)|
+|994-4|CL naming of 83 cards with D10 numeric plaintext|Fresh whole-text pilot, then unknown-key censuses at 0x/0.5x/1x|UNCLEAR N_WALL|0x exact 0/4, complete 0/4, null keys 0; 0.5x exact 0/4, complete 0/4, null keys 0; 1x exact 3/4, complete 3/4, null keys 0; [report](../NUMERIC_FREE_NAMING_20261104.md)|
+|994-5|CL naming of 83 cards with D11 numeric plaintext|Fresh whole-text pilot, then unknown-key censuses at 0x/0.5x/1x|UNCLEAR N_WALL|0x exact 0/4, complete 0/4, null keys 0; 0.5x exact 0/4, complete 0/4, null keys 0; 1x exact 3/4, complete 3/4, null keys 0; [report](../NUMERIC_FREE_NAMING_20261104.md)|
+|994-6|M61_A1 naming of 83 cards with D10 numeric plaintext|Fresh whole-text pilot, then unknown-key censuses at 0x/0.5x/1x|UNCLEAR OPTIONAL_TIME_NOT_ADMITTED|not admitted under the frozen optional-budget rule; [report](../NUMERIC_FREE_NAMING_20261104.md)|
+|994-7|M61_A1 naming of 83 cards with D11 numeric plaintext|Fresh whole-text pilot, then unknown-key censuses at 0x/0.5x/1x|UNCLEAR OPTIONAL_TIME_NOT_ADMITTED|not admitted under the frozen optional-budget rule; [report](../NUMERIC_FREE_NAMING_20261104.md)|
+
+The 300-second A4/D10 fallback completed all eight calls: all four truths and four nulls capped without witnesses, with no N_SLOW_0X draft or Eye authorization.
+
+NEXT: Build and gate a direct cyclic-difference G1 numeric solver on fresh synthetic plants, accounting for the legal reset-phase equivalence.
+
+
+
+<!-- step998 fold notes/pending/step997_IDEAS_ROWS.md sha256:a439a8552029af8956b74cf11d18fe48a68dd9d72f7dd7c5269ede12fa5528ff -->
+
+The four-symbol bursts do not identify the changed plaintext letters, and a common progressive clock fails under the same-plaintext copy interpretation. We screened 80 small ciphers; 18 passed the strict owner gate and gave empty Eye searches, 2 earlier empty calls are uncredited for source freshness, and 1 member failed its null certificate.
+
+All positions below are zero-based 933 framed body clocks. Exact nearest-row quotations are in NOVELTY_COMPLETION997.json; no shared ledger/map file was edited by this lane.
+
+| Tier1 idea | Result and numerical line | Scope |
+|---|---|---|
+| RS997-BURST | UNCLEAR / LAWS_POWERLESS; 100% supplied-input truth retention but every control passes. A3- window counterexample matches the full mask with 1,002 plaintext differences. | Upper support bound only; no inferred two-edit plaintext. |
+| RS997-COPY | NOTHING under copy hypothesis; conditional unclocked copy FAIL:E1[65]=25,E2[77]=0; progressive FAIL:+12 sends 25 to 0 and 54 via E1/E2 and E3/W4. | Copied-plaintext interpretation only; general FC/SY remains open. |
+| RS997-K0 | NOTHING / excluded clockless FC0/SY0 excluded for A27/A30: 83 occupied labels exceeds 27/30. | Public clock variants remain open. |
+| RS997-FC_SUM / Tier1 / extension; nearest IM31-PIPE_SUM | NOTHING / EYE_EMPTY; screen 2 plants; gate 4/4 exact; one Eye domain 279,046,0 keys | FC3; finite declared model only. |
+| RS997-FC_ALT / Tier1 / extension; nearest IM31-PIPE_ALT | NOTHING / SCREEN_FAIL: flatness; screen 2 plants; 0 Eye calls | FC3; finite declared model only. |
+| RS997-FC_END / Tier1 / extension; nearest IM31-PIPE_ENDPOINT | NOTHING / SCREEN_FAIL: flatness,shifted_isomorphs; screen 2 plants; 0 Eye calls | FC3; finite declared model only. |
+| RS997-FC_SQUARE / Tier1 / NEW_SCOPED; nearest 764-DIELECTRIC_FIR32 | NOTHING / SCREEN_FAIL: flatness; screen 2 plants; 0 Eye calls | FC3; finite declared model only. |
+| RS997-FC_CUBE / Tier1 / NEW_SCOPED; nearest 327 | NOTHING / SCREEN_FAIL: flatness; screen 2 plants; 0 Eye calls | FC3; finite declared model only. |
+| RS997-FC_PRODUCT / Tier1 / NEW_SCOPED; nearest IM27-LAT | NOTHING / SCREEN_FAIL: flatness; screen 2 plants; 0 Eye calls | FC3; finite declared model only. |
+| RS997-FC_TRIANGLE / Tier1 / NEW_SCOPED; nearest IM31-PIPE_SUM | NOTHING / SCREEN_FAIL: flatness; screen 2 plants; 0 Eye calls | FC3; finite declared model only. |
+| RS997-FC_XOR / Tier1 / NEW_SCOPED; nearest IM28-LAGXOR | NOTHING / SCREEN_FAIL: all_83_labels,flatness,full_E 1_W 1_mask; screen 2 plants; 0 Eye calls | FC3; finite declared model only. |
+| RS997-SY_SUM / Tier1 / extension; nearest IM31-PIPE_SUM | NOTHING / SCREEN_FAIL: flatness,no_adjacent_doubles; screen 2 plants; 0 Eye calls | SY3; finite declared model only. |
+| RS997-SY_ALT / Tier1 / extension; nearest IM31-PIPE_ALT | NOTHING / SCREEN_FAIL: flatness,no_adjacent_doubles; screen 2 plants; 0 Eye calls | SY3; finite declared model only. |
+| RS997-SY_END / Tier1 / extension; nearest IM31-PIPE_ENDPOINT | NOTHING / SCREEN_FAIL: all_83_labels,flatness,no_adjacent_doubles; screen 2 plants; 0 Eye calls | SY3; finite declared model only. |
+| RS997-SY_SQUARE / Tier1 / NEW_SCOPED; nearest 764-DIELECTRIC_FIR32 | NOTHING / SCREEN_FAIL: flatness,no_adjacent_doubles; screen 2 plants; 0 Eye calls | SY3; finite declared model only. |
+| RS997-SY_CUBE / Tier1 / NEW_SCOPED; nearest 327 | NOTHING / SCREEN_FAIL: all_83_labels,flatness,no_adjacent_doubles; screen 2 plants; 0 Eye calls | SY3; finite declared model only. |
+| RS997-SY_PRODUCT / Tier1 / NEW_SCOPED; nearest IM27-LAT | NOTHING / SCREEN_FAIL: flatness,no_adjacent_doubles; screen 2 plants; 0 Eye calls | SY3; finite declared model only. |
+| RS997-SY_TRIANGLE / Tier1 / NEW_SCOPED; nearest IM31-PIPE_SUM | NOTHING / SCREEN_FAIL: flatness,no_adjacent_doubles; screen 2 plants; 0 Eye calls | SY3; finite declared model only. |
+| RS997-SY_XOR / Tier1 / NEW_SCOPED; nearest IM28-LAGXOR | NOTHING / SCREEN_FAIL: flatness,full_E 1_W 1_mask,no_adjacent_doubles; screen 2 plants; 0 Eye calls | SY3; finite declared model only. |
+| RS997-FC_ROT1 / Tier1 / NEW_SCOPED; nearest 737-THREE_BANK_TURNSTILE | NOTHING / EYE_EMPTY; screen 2 plants; gate 4/4 exact; one Eye domain 279,046,0 keys | FC3; finite declared model only. |
+| RS997-FC_ROT2 / Tier1 / extension; nearest 737-THREE_BANK_TURNSTILE | NOTHING / EYE_EMPTY; screen 2 plants; gate 4/4 exact; one Eye domain 279,046,0 keys | FC3; finite declared model only. |
+| RS997-FC_ROT4 / Tier1 / NEW_SCOPED; nearest 737-THREE_BANK_TURNSTILE | NOTHING / SCREEN_FAIL: flatness; screen 2 plants; 0 Eye calls | FC3; finite declared model only. |
+| RS997-FC_ROT5 / Tier1 / extension; nearest 737-THREE_BANK_TURNSTILE | NOTHING / EYE_EMPTY; screen 2 plants; gate 4/4 exact; one Eye domain 279,046,0 keys | FC3; finite declared model only. |
+| RS997-FC_ROT7 / Tier1 / NEW_SCOPED; nearest 737-THREE_BANK_TURNSTILE | NOTHING / EYE_EMPTY; screen 2 plants; gate 4/4 exact; one Eye domain 279,046,0 keys | FC3; finite declared model only. |
+| RS997-FC_ROT11 / Tier1 / extension; nearest 737-THREE_BANK_TURNSTILE | NOTHING / SCREEN_FAIL: flatness,full_E 1_W 1_mask; screen 2 plants; 0 Eye calls | FC3; finite declared model only. |
+| RS997-FC_ROT13 / Tier1 / NEW_SCOPED; nearest 737-THREE_BANK_TURNSTILE | NOTHING / SCREEN_FAIL: flatness; screen 2 plants; 0 Eye calls | FC3; finite declared model only. |
+| RS997-FC_ROT17 / Tier1 / extension; nearest 737-THREE_BANK_TURNSTILE | NOTHING / EYE_EMPTY; screen 2 plants; gate 4/4 exact; one Eye domain 279,046,0 keys | FC3; finite declared model only. |
+| RS997-SPACE_0 / Tier1 / NEW_SCOPED; nearest IM16-AD | NOTHING / SCREEN_FAIL: flatness,full_E 1_W 1_mask,shifted_isomorphs; screen 2 plants; 0 Eye calls | SPACE-A; finite declared model only. |
+| RS997-SPACE_1 / Tier1 / extension; nearest IM16-AD | NOTHING / SCREEN_FAIL: all_83_labels,flatness,full_E 1_W 1_mask,shifted_isomorphs; screen 2 plants; 0 Eye calls | SPACE-A; finite declared model only. |
+| RS997-SPACE_2 / Tier1 / NEW_SCOPED; nearest IM16-AD | NOTHING / SCREEN_FAIL: flatness,full_E 1_W 1_mask,shifted_isomorphs; screen 2 plants; 0 Eye calls | SPACE-A; finite declared model only. |
+| RS997-SPACE_3 / Tier1 / extension; nearest IM16-AD | NOTHING / SCREEN_FAIL: all_83_labels,flatness,full_E 1_W 1_mask,shifted_isomorphs; screen 2 plants; 0 Eye calls | SPACE-A; finite declared model only. |
+| RS997-SPACE_4 / Tier1 / NEW_SCOPED; nearest IM16-AD | NOTHING / SCREEN_FAIL: flatness,full_E 1_W 1_mask,shifted_isomorphs; screen 2 plants; 0 Eye calls | SPACE-A; finite declared model only. |
+| RS997-SPACE_5 / Tier1 / extension; nearest IM16-AD | NOTHING / SCREEN_FAIL: flatness,full_E 1_W 1_mask,shifted_isomorphs; screen 2 plants; 0 Eye calls | SPACE-A; finite declared model only. |
+| RS997-SPACE_6 / Tier1 / NEW_SCOPED; nearest IM16-AD | NOTHING / SCREEN_FAIL: flatness,full_E 1_W 1_mask,shifted_isomorphs; screen 2 plants; 0 Eye calls | SPACE-A; finite declared model only. |
+| RS997-SPACE_7 / Tier1 / extension; nearest IM16-AD | NOTHING / SCREEN_FAIL: flatness,full_E 1_W 1_mask,shifted_isomorphs; screen 2 plants; 0 Eye calls | SPACE-A; finite declared model only. |
+| RS997-SPACE_CLOCK_0 / Tier1 / NEW_SCOPED; nearest IM31-PIPE_SUM | NOTHING / EYE_EMPTY; screen 2 plants; gate 4/4 exact; one Eye domain 564,898,0 keys | SPACE-B; finite declared model only. |
+| RS997-SPACE_CLOCK_1 / Tier1 / extension; nearest IM16-AD | UNCLEAR / EMPTY_UNCREDITED_SOURCE_ID; screen 2 plants; gate 4/4 exact; one Eye domain 564,898,0 keys | SPACE-B; finite declared model only. |
+| RS997-SPACE_CLOCK_2 / Tier1 / NEW_SCOPED; nearest IM31-PIPE_SUM | NOTHING / SCREEN_FAIL: full_E 1_W 1_mask; screen 2 plants; 0 Eye calls | SPACE-B; finite declared model only. |
+| RS997-SPACE_CLOCK_3 / Tier1 / extension; nearest IM31-PIPE_SUM | UNCLEAR / EMPTY_UNCREDITED_SOURCE_ID; screen 2 plants; gate 4/4 exact; one Eye domain 564,898,0 keys | SPACE-B; finite declared model only. |
+| RS997-SPACE_CLOCK_4 / Tier1 / NEW_SCOPED; nearest IM31-PIPE_SUM | NOTHING / SCREEN_FAIL: full_E 1_W 1_mask; screen 2 plants; 0 Eye calls | SPACE-B; finite declared model only. |
+| RS997-SPACE_CLOCK_5 / Tier1 / extension; nearest IM16-AD | NOTHING / SCREEN_FAIL: full_E 1_W 1_mask,shifted_isomorphs; screen 2 plants; 0 Eye calls | SPACE-B; finite declared model only. |
+| RS997-SPACE_CLOCK_6 / Tier1 / NEW_SCOPED; nearest IM31-PIPE_SUM | NOTHING / EYE_EMPTY; screen 2 plants; gate 4/4 exact; one Eye domain 564,898,0 keys | SPACE-B; finite declared model only. |
+| RS997-SPACE_CLOCK_7 / Tier1 / extension; nearest IM31-PIPE_SUM | NOTHING / SCREEN_FAIL: flatness; screen 2 plants; 0 Eye calls | SPACE-B; finite declared model only. |
+| RS997-FC0_POWER1 / Tier1 / extension; nearest 737-THREE_BANK_TURNSTILE | NOTHING / SCREEN_FAIL: flatness; screen 2 plants; 0 Eye calls | FC0; finite declared model only. |
+| RS997-FC0_POWER2 / Tier1 / extension; nearest 737-THREE_BANK_TURNSTILE | NOTHING / EYE_EMPTY; screen 2 plants; gate 4/4 exact; one Eye domain 279,046,0 keys | FC0; finite declared model only. |
+| RS997-FC0_POWER3 / Tier1 / extension; nearest 737-THREE_BANK_TURNSTILE | NOTHING / EYE_EMPTY; screen 2 plants; gate 4/4 exact; one Eye domain 279,046,0 keys | FC0; finite declared model only. |
+| RS997-FC0_POWER4 / Tier1 / extension; nearest 737-THREE_BANK_TURNSTILE | NOTHING / EYE_EMPTY; screen 2 plants; gate 4/4 exact; one Eye domain 279,046,0 keys | FC0; finite declared model only. |
+| RS997-FC0_POWER5 / Tier1 / NEW_SCOPED; nearest 737-THREE_BANK_TURNSTILE | NOTHING / SCREEN_FAIL: flatness; screen 2 plants; 0 Eye calls | FC0; finite declared model only. |
+| RS997-FC0_POWER6 / Tier1 / NEW_SCOPED; nearest 737-THREE_BANK_TURNSTILE | NOTHING / SCREEN_FAIL: shifted_isomorphs; screen 2 plants; 0 Eye calls | FC0; finite declared model only. |
+| RS997-FC0_POWER7 / Tier1 / NEW_SCOPED; nearest 737-THREE_BANK_TURNSTILE | UNCLEAR / NULL_CONTROL_FAILED; screen 2 plants; gate 4/4 exact; 0 Eye calls | FC0; finite declared model only. |
+| RS997-FC0_POWER8 / Tier1 / NEW_SCOPED; nearest 737-THREE_BANK_TURNSTILE | NOTHING / SCREEN_FAIL: flatness; screen 2 plants; 0 Eye calls | FC0; finite declared model only. |
+| RS997-FC1_POWER1 / Tier1 / extension; nearest IM31-PIPE_SUM | NOTHING / SCREEN_FAIL: all_83_labels; screen 2 plants; 0 Eye calls | FC1; finite declared model only. |
+| RS997-FC1_POWER2 / Tier1 / extension; nearest IM31-PIPE_SUM | NOTHING / EYE_EMPTY; screen 2 plants; gate 4/4 exact; one Eye domain 279,046,0 keys | FC1; finite declared model only. |
+| RS997-FC1_POWER3 / Tier1 / extension; nearest IM31-PIPE_SUM | NOTHING / SCREEN_FAIL: flatness; screen 2 plants; 0 Eye calls | FC1; finite declared model only. |
+| RS997-FC1_POWER4 / Tier1 / extension; nearest IM31-PIPE_SUM | NOTHING / EYE_EMPTY; screen 2 plants; gate 4/4 exact; one Eye domain 279,046,0 keys | FC1; finite declared model only. |
+| RS997-FC1_POWER5 / Tier1 / NEW_SCOPED; nearest IM31-PIPE_SUM | NOTHING / SCREEN_FAIL: full_E 1_W 1_mask; screen 2 plants; 0 Eye calls | FC1; finite declared model only. |
+| RS997-FC1_POWER6 / Tier1 / NEW_SCOPED; nearest IM31-PIPE_SUM | NOTHING / SCREEN_FAIL: flatness,shifted_isomorphs; screen 2 plants; 0 Eye calls | FC1; finite declared model only. |
+| RS997-FC1_POWER7 / Tier1 / NEW_SCOPED; nearest IM31-PIPE_SUM | NOTHING / EYE_EMPTY; screen 2 plants; gate 4/4 exact; one Eye domain 279,046,0 keys | FC1; finite declared model only. |
+| RS997-FC1_POWER8 / Tier1 / NEW_SCOPED; nearest IM31-PIPE_SUM | NOTHING / SCREEN_FAIL: full_E 1_W 1_mask,shifted_isomorphs; screen 2 plants; 0 Eye calls | FC1; finite declared model only. |
+| RS997-FC2_POWER1 / Tier1 / extension; nearest IM31-PIPE_SUM | NOTHING / EYE_EMPTY; screen 2 plants; gate 4/4 exact; one Eye domain 279,046,0 keys | FC2; finite declared model only. |
+| RS997-FC2_POWER2 / Tier1 / extension; nearest IM31-PIPE_SUM | NOTHING / EYE_EMPTY; screen 2 plants; gate 4/4 exact; one Eye domain 279,046,0 keys | FC2; finite declared model only. |
+| RS997-FC2_POWER3 / Tier1 / extension; nearest IM31-PIPE_SUM | NOTHING / SCREEN_FAIL: flatness; screen 2 plants; 0 Eye calls | FC2; finite declared model only. |
+| RS997-FC2_POWER4 / Tier1 / extension; nearest IM31-PIPE_SUM | NOTHING / SCREEN_FAIL: full_E 1_W 1_mask,shifted_isomorphs; screen 2 plants; 0 Eye calls | FC2; finite declared model only. |
+| RS997-FC2_POWER5 / Tier1 / NEW_SCOPED; nearest IM31-PIPE_SUM | NOTHING / SCREEN_FAIL: shifted_isomorphs; screen 2 plants; 0 Eye calls | FC2; finite declared model only. |
+| RS997-FC2_POWER6 / Tier1 / NEW_SCOPED; nearest IM31-PIPE_SUM | NOTHING / EYE_EMPTY; screen 2 plants; gate 4/4 exact; one Eye domain 279,046,0 keys | FC2; finite declared model only. |
+| RS997-FC2_POWER7 / Tier1 / NEW_SCOPED; nearest IM31-PIPE_SUM | NOTHING / EYE_EMPTY; screen 2 plants; gate 4/4 exact; one Eye domain 279,046,0 keys | FC2; finite declared model only. |
+| RS997-FC2_POWER8 / Tier1 / NEW_SCOPED; nearest IM31-PIPE_SUM | NOTHING / SCREEN_FAIL: flatness; screen 2 plants; 0 Eye calls | FC2; finite declared model only. |
+| RS997-SY1_POWER1 / Tier1 / extension; nearest IM31-PIPE_SUM | NOTHING / SCREEN_FAIL: all_83_labels,flatness,no_adjacent_doubles; screen 2 plants; 0 Eye calls | SY1; finite declared model only. |
+| RS997-SY1_POWER2 / Tier1 / extension; nearest IM31-PIPE_SUM | NOTHING / SCREEN_FAIL: all_83_labels,flatness,no_adjacent_doubles; screen 2 plants; 0 Eye calls | SY1; finite declared model only. |
+| RS997-SY1_POWER3 / Tier1 / extension; nearest IM31-PIPE_SUM | NOTHING / SCREEN_FAIL: all_83_labels,flatness,no_adjacent_doubles; screen 2 plants; 0 Eye calls | SY1; finite declared model only. |
+| RS997-SY1_POWER4 / Tier1 / extension; nearest IM31-PIPE_SUM | NOTHING / SCREEN_FAIL: all_83_labels,flatness,no_adjacent_doubles; screen 2 plants; 0 Eye calls | SY1; finite declared model only. |
+| RS997-SY1_POWER5 / Tier1 / NEW_SCOPED; nearest IM31-PIPE_SUM | NOTHING / SCREEN_FAIL: all_83_labels,flatness,no_adjacent_doubles; screen 2 plants; 0 Eye calls | SY1; finite declared model only. |
+| RS997-SY1_POWER6 / Tier1 / NEW_SCOPED; nearest IM31-PIPE_SUM | NOTHING / SCREEN_FAIL: all_83_labels,flatness,no_adjacent_doubles; screen 2 plants; 0 Eye calls | SY1; finite declared model only. |
+| RS997-SY1_POWER7 / Tier1 / NEW_SCOPED; nearest IM31-PIPE_SUM | NOTHING / SCREEN_FAIL: all_83_labels,flatness,no_adjacent_doubles; screen 2 plants; 0 Eye calls | SY1; finite declared model only. |
+| RS997-SY1_POWER8 / Tier1 / NEW_SCOPED; nearest IM31-PIPE_SUM | NOTHING / SCREEN_FAIL: all_83_labels,flatness,no_adjacent_doubles; screen 2 plants; 0 Eye calls | SY1; finite declared model only. |
+| RS997-SY2_POWER1 / Tier1 / extension; nearest IM31-PIPE_SUM | NOTHING / SCREEN_FAIL: all_83_labels,flatness,no_adjacent_doubles; screen 2 plants; 0 Eye calls | SY2; finite declared model only. |
+| RS997-SY2_POWER2 / Tier1 / extension; nearest IM31-PIPE_SUM | NOTHING / SCREEN_FAIL: all_83_labels,flatness,no_adjacent_doubles; screen 2 plants; 0 Eye calls | SY2; finite declared model only. |
+| RS997-SY2_POWER3 / Tier1 / extension; nearest IM31-PIPE_SUM | NOTHING / SCREEN_FAIL: all_83_labels,flatness,no_adjacent_doubles; screen 2 plants; 0 Eye calls | SY2; finite declared model only. |
+| RS997-SY2_POWER4 / Tier1 / extension; nearest IM31-PIPE_SUM | NOTHING / SCREEN_FAIL: flatness,full_E 1_W 1_mask,no_adjacent_doubles; screen 2 plants; 0 Eye calls | SY2; finite declared model only. |
+| RS997-SY2_POWER5 / Tier1 / NEW_SCOPED; nearest IM31-PIPE_SUM | NOTHING / SCREEN_FAIL: flatness,no_adjacent_doubles; screen 2 plants; 0 Eye calls | SY2; finite declared model only. |
+| RS997-SY2_POWER6 / Tier1 / NEW_SCOPED; nearest IM31-PIPE_SUM | NOTHING / SCREEN_FAIL: all_83_labels,flatness,no_adjacent_doubles; screen 2 plants; 0 Eye calls | SY2; finite declared model only. |
+| RS997-SY2_POWER7 / Tier1 / NEW_SCOPED; nearest IM31-PIPE_SUM | NOTHING / SCREEN_FAIL: flatness,no_adjacent_doubles; screen 2 plants; 0 Eye calls | SY2; finite declared model only. |
+| RS997-SY2_POWER8 / Tier1 / NEW_SCOPED; nearest IM31-PIPE_SUM | NOTHING / SCREEN_FAIL: flatness,no_adjacent_doubles; screen 2 plants; 0 Eye calls | SY2; finite declared model only. |
+
+Operational qualifications: two prior unused candidate-book reservations withdraw strict freshness credit from SPACE_CLOCK_1/3; no retry. 32 partial lower-gate plants were preserved after a rejected push, before any solver call; fresh replacement inputs were successfully pushed first. FC0_POWER7 failed because its 82-label parent could not certify the required 83-label null. No readable Eye text, cipher SIGNAL or Tier2 promotion.
+
+NEXT: Test nonlinear ciphertext-window resynchronizers whose decoder state is observable from a short ciphertext suffix, with fully paid naming.
+
