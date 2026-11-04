@@ -53,5 +53,9 @@ Regenerate with Python3.12 at /Users/vycdev/eyeloop/venv/bin/python,
 clang++ -O3 -std=c++17, and numpy only for the unchanged null wrapper.
 Run clrt992_controls.py, clrt992_gate.py, commit/push REPLAY992.md and its
 freeze, authenticate FREEZE_PUSHED992.json, then clrt992_eye.py and
-clrt992_arch.py. All generated outputs/caches remain in the ignored owned
+clrt992_arch.py. Run clrt992_recount.py and clrt992_report.py, required map and
+artifact checks, then clrt992_bulk.py last after all log writers exit (do not
+redirect that final command into generated storage). A new reproduction must
+declare its own start/output root and preserve these historical receipts.
+All generated outputs/caches remain in the ignored owned
 generated directory. Never run the Eye command automatically in routine tests.

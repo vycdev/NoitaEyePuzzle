@@ -55,9 +55,6 @@ def main():
         if sha(path)!=expected['sha256']:changed.append(path)
     assert not changed,'Historical pin changed'
     write(R/'RECOUNT992.json',dict(passed=True,actual_calls=len(calls),groups=counters,witnesses=witness_count,physically_reencrypted_characters=characters,seal_entries_verified=seals,historical_pins_verified=len(pins['files']),changed_pins=changed,solver_wall_minutes=sum(c['wall_seconds'] for c in calls)/60))
-    manifest={str(p.relative_to(ROOT)):dict(sha256=sha(p),bytes=p.stat().st_size) for p in G.iterdir() if p.is_file() and p.name!='BULK_MANIFEST992.json'}
-    write(G/'BULK_MANIFEST992.json',manifest)
-    write(R/'BULK992.json',dict(files=len(manifest),bytes=sum(x['bytes'] for x in manifest.values()),manifest_path=str((G/'BULK_MANIFEST992.json').relative_to(ROOT)),manifest_sha256=sha(G/'BULK_MANIFEST992.json'),regenerate='See ENGINE_SPEC992.md and scripts/clrt992_*; historical source packets read from lane2, writes owned only'))
     checkpoint('stage5_recount_complete',calls=len(calls),witnesses=witness_count,seals=seals)
 
 if __name__=='__main__':main()

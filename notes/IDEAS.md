@@ -1,3 +1,22 @@
+## Daily summary — November 4, 2026 (UTC), step992
+
+We rebuilt the solver for the card puzzle from its written rules using a different search order.
+It matched twelve complete checks on small puzzles and recovered every earlier full message test exactly.
+It also recovered all four additional test messages, while 608 deliberately wrong or shuffled trials gave no solution.
+The Eye search tried 2,000 proposed real guesses and 200 decoys without finding readable text or keys, and 400 matching shuffled trials also gave no key.
+The new search completed one of four tests using only the openings, so the next step is a clause-learning solver on fresh test messages.
+
+## Step992 — Independent CL/free-naming red-team
+
+|Date/tier/ID|Hypothesis and test|Result|Numbers and limits|
+|---|---|---|---|
+|2026-11-04/Tier1/992-controls|Separate-code physical oracle and body-interleaved exact solver reproduce complete legal key sets.|NOTHING/PASS|12tiny full-set comparisons/138240keys;4whole+8ladder exact key/naming/text;16negative controls empty;3fault types caught.|
+|2026-11-04/Tier1/992-gate|Independent SW211solver reproduces984's sealed gate keys and rejects sampled wrong/null entries.|NOTHING/GATE_REPLAY_AGREES|4/4exact,200wrong+408null empty,0caps; historical replay, no fresh-source credit.|
+|2026-11-04/Tier1/992-Eye|Independent frozen menu replay detects a legal key missed by981.|NOTHING/REPLAY_AGREES|2000real+200decoy+400null calls;0keys,0caps,0readable; frozen menu only, no family exclusion.|
+|2026-11-04/Tier1/992-1x|Body-progress letter branching exhausts the true-keyword151-letter naming subtree.|UNCLEAR/ARCH_PARTIAL|1/4exhausted exact at60/300s; caps UNKNOWN, no new Eye authorization.|
+
+[Report](CL_FREE_NAMING_REDTEAM_20261104.md); receipts:results/cl_fn_redteam_992_20261104/.
+
 ## Daily summary — November 4, 2026 (UTC), step 990
 
 We checked two supplied Noita archives and found that both lacked the English and Finnish translation tables needed for natural text guesses.
@@ -22416,3 +22435,38 @@ We checked twelve ways to build cipher tables from a standard seeded random-numb
 |2026-11-03 / Tier 1 / M69-10|Python3.12.Random seeded H2; EXTENSION; A27 and identity naming; crib-free complete decoding.|UNCLEAR / PILOT_DEFERRED_TIME_LIMIT: 20119.0 ns/seed; 24.003 h whole-domain forecast; unsubmitted draft.|Exact generator, stream, alphabet and framing only; no cipher SIGNAL. [Report](MARATHON69_20261103.md).|
 |2026-11-03 / Tier 1 / M69-11|java.util.Random seeded B3; EXTENSION; A27 and identity naming; crib-free complete decoding.|UNCLEAR / PILOT_PASS: 586.3 ns/seed; 0.700 h whole-domain forecast; unsubmitted draft.|Exact generator, stream, alphabet and framing only; no cipher SIGNAL. [Report](MARATHON69_20261103.md).|
 |2026-11-03 / Tier 1 / M69-12|MSVC rand seeded L1; EXTENSION; A27 and identity naming; crib-free complete decoding.|NOTHING / EYE_EMPTY: 2,147,483,648 seeds in [0, 2147483648); gate 4/4 exact; 433.4 ns/seed; eight gate and four Eye nulls empty.|Exact generator, stream, alphabet and framing only; no cipher SIGNAL. [Report](MARATHON69_20261103.md).|
+
+<!-- step992 fold step989_IDEAS_ROWS.md sha256:bf8798b383da7e7b00a399014d4692a37b5b0f68b6906db4716ff4b449b3191e -->
+# Step989 pending Tier 1 rows
+
+Both deferred Python pilots passed, all thirteen owner gates passed 4/4 exact, and all six authorized Eye censuses were empty. The seven remaining integer domains are gated in the unsubmitted new1351 draft; these results apply only to the frozen generator, convention, alphabet, naming and framing.
+
+|ID|Hypothesis / expected observation / test|Result|Numerical evidence|
+|---|---|---|---|
+|M69-07|Frozen 986 seeded puzzle mechanism; expect complete legal text at true seed; fresh geometry gate followed by authorized census when selected.|NOTHING|Gate 4/4 exact, eight empty nulls; EYE_EMPTY; coverage [1, 2,147,483,647); 671.1 ns/entry (Eye observed). [report](MARATHON69_COMPLETION_20261103.md)|
+|M69-11|Frozen 986 seeded puzzle mechanism; expect complete legal text at true seed; fresh geometry gate followed by authorized census when selected.|NOTHING|Gate 4/4 exact, eight empty nulls; EYE_EMPTY; coverage [0, 4,294,967,296); 510.1 ns/entry (Eye observed). [report](MARATHON69_COMPLETION_20261103.md)|
+|M69-04S|Frozen 986 seeded puzzle mechanism; expect complete legal text at true seed; fresh geometry gate followed by authorized census when selected.|NOTHING|Gate 4/4 exact, eight empty nulls; EYE_EMPTY; coverage [0, 121,644); 50837.9 ns/entry (Eye observed). [report](MARATHON69_COMPLETION_20261103.md)|
+|M69-10S|Frozen 986 seeded puzzle mechanism; expect complete legal text at true seed; fresh geometry gate followed by authorized census when selected.|NOTHING|Gate 4/4 exact, eight empty nulls; EYE_EMPTY; coverage [0, 121,644); 37097.2 ns/entry (Eye observed). [report](MARATHON69_COMPLETION_20261103.md)|
+|M69-05N|Frozen 986 seeded puzzle mechanism; expect complete legal text at true seed; fresh geometry gate followed by authorized census when selected.|NOTHING|Gate 4/4 exact, eight empty nulls; EYE_EMPTY; coverage [0, 12,151); 3115.5 ns/entry (Eye observed). [report](MARATHON69_COMPLETION_20261103.md)|
+|M69-11N|Frozen 986 seeded puzzle mechanism; expect complete legal text at true seed; fresh geometry gate followed by authorized census when selected.|NOTHING|Gate 4/4 exact, eight empty nulls; EYE_EMPTY; coverage [0, 12,151); 1284.8 ns/entry (Eye observed). [report](MARATHON69_COMPLETION_20261103.md)|
+|M69-05|Frozen 986 seeded puzzle mechanism; expect complete legal text at true seed; fresh geometry gate followed by authorized census when selected.|UNCLEAR|Gate 4/4 exact, eight empty nulls; PRE_GATE_ONLY; coverage not swept; 1795.2 ns/entry (conservative forecast). [report](MARATHON69_COMPLETION_20261103.md)|
+|M69-02|Frozen 986 seeded puzzle mechanism; expect complete legal text at true seed; fresh geometry gate followed by authorized census when selected.|UNCLEAR|Gate 4/4 exact, eight empty nulls; PRE_GATE_ONLY; coverage not swept; 2858.5 ns/entry (conservative forecast). [report](MARATHON69_COMPLETION_20261103.md)|
+|M69-01|Frozen 986 seeded puzzle mechanism; expect complete legal text at true seed; fresh geometry gate followed by authorized census when selected.|UNCLEAR|Gate 4/4 exact, eight empty nulls; PRE_GATE_ONLY; coverage not swept; 2609.5 ns/entry (conservative forecast). [report](MARATHON69_COMPLETION_20261103.md)|
+|M69-09|Frozen 986 seeded puzzle mechanism; expect complete legal text at true seed; fresh geometry gate followed by authorized census when selected.|UNCLEAR|Gate 4/4 exact, eight empty nulls; PRE_GATE_ONLY; coverage not swept; 4538.1 ns/entry (conservative forecast). [report](MARATHON69_COMPLETION_20261103.md)|
+|M69-03|Frozen 986 seeded puzzle mechanism; expect complete legal text at true seed; fresh geometry gate followed by authorized census when selected.|UNCLEAR|Gate 4/4 exact, eight empty nulls; PRE_GATE_ONLY; coverage not swept; 8652.2 ns/entry (conservative forecast). [report](MARATHON69_COMPLETION_20261103.md)|
+|M69-04|Frozen 986 seeded puzzle mechanism; expect complete legal text at true seed; fresh geometry gate followed by authorized census when selected.|UNCLEAR|Gate 4/4 exact, eight empty nulls; PRE_GATE_ONLY; coverage not swept; 33762.4 ns/entry (conservative forecast). PILOT_PASS (2/2 + empty null). [report](MARATHON69_COMPLETION_20261103.md)|
+|M69-10|Frozen 986 seeded puzzle mechanism; expect complete legal text at true seed; fresh geometry gate followed by authorized census when selected.|UNCLEAR|Gate 4/4 exact, eight empty nulls; PRE_GATE_ONLY; coverage not swept; 22450.8 ns/entry (conservative forecast). PILOT_PASS (2/2 + empty null). [report](MARATHON69_COMPLETION_20261103.md)|
+
+
+<!-- step992 fold step991_IDEAS_ROWS.md sha256:b192618d659d78fd66823096d17d48a96e4a125b10457bc2430698215893f31e -->
+# Step 991 pending Tier 1 rows
+
+Four free-naming action priors passed independent physical checks; A4 and A1 reached the 1.25× rung, while K1 and G1 failed the frozen exact-text ladder. A4’s fresh replacement owner gate passed 4/4 and its single 2,000-real/200-decoy Eye menu was empty; A1 failed 2/4, and all original results remain preserved.
+
+|ID|Hypothesis and expected observation|Test|Verdict and numbers|
+|---|---|---|---|
+|991-M61_A4|Opening cribs identify free 83-card names under the fixed action prior; a matching menu entry should yield a legal readable text|2 independent plants + 1,000 triples; 4-plant ladder with wrong/null controls; conditional frozen menu gate|NOTHING in the frozen Eye menu. P_1_25X; exact 0/4; 4/4; 4/4 at 1× / 1.25× / SW. GATE_PASS, 4/4, 4,008 calls. EYE_EMPTY: 2,000 real + 200 decoy + 2,000 parent-null calls, zero keys/caps. [Report](FREE_PRIOR_MENU_20261104.md)|
+|991-M61_A1|Opening cribs identify free 83-card names under the fixed action prior; a matching menu entry should yield a legal readable text|2 independent plants + 1,000 triples; 4-plant ladder with wrong/null controls; conditional frozen menu gate|UNCLEAR for recovery/model exclusion. P_1_25X; exact 0/4; 4/4; 4/4 at 1× / 1.25× / SW. GATE_FAIL, 2/4, 4,008 calls. Eye not authorized; zero calls. [Report](FREE_PRIOR_MENU_20261104.md)|
+|991-M62_K1|Opening cribs identify free 83-card names under the fixed action prior; a matching menu entry should yield a legal readable text|2 independent plants + 1,000 triples; 4-plant ladder with wrong/null controls; conditional frozen menu gate|UNCLEAR for recovery/model exclusion. P_NONE; exact 0/4; 0/4; 2/4 at 1× / 1.25× / SW. Not eligible; zero gate calls. Eye not authorized; zero calls. [Report](FREE_PRIOR_MENU_20261104.md)|
+|991-M63_G1|Opening cribs identify free 83-card names under the fixed action prior; a matching menu entry should yield a legal readable text|2 independent plants + 1,000 triples; 4-plant ladder with wrong/null controls; conditional frozen menu gate|UNCLEAR for recovery/model exclusion. P_NONE; exact 0/4; 0/4; 2/4 at 1× / 1.25× / SW. Not eligible; zero gate calls. Eye not authorized; zero calls. [Report](FREE_PRIOR_MENU_20261104.md)|
+

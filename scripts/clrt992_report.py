@@ -1,5 +1,19 @@
 """Compact final scientific report and lane1ledger upkeep."""
 from clrt992_common import *
+import re
+
+def readable_note(note):
+    files=[]
+    def protect(match):
+        files.append(match.group());return '\ue000'+str(len(files)-1)+'\ue001'
+    note=re.sub(r'[A-Za-z_][A-Za-z0-9_*]*\.(?:cpp|py|jsonl|json|md)',protect,note)
+    note=note.replace('cll988_*','\ue002').replace('ARCH_CUTS_1Xopens','ARCH_CUTS_1X opens').replace('%plus','% plus')
+    for _ in range(2):
+        note=re.sub(r'([a-z])(\d)',r'\1 \2',note)
+        note=re.sub(r'(\d)([a-z])',r'\1 \2',note)
+    note=re.sub(r'×(?=[a-z])','× ',note).replace('\ue002','cll988_*')
+    for i,name in enumerate(files):note=note.replace('\ue000'+str(i)+'\ue001',name)
+    return note
 
 def main():
     recount=read(R/'RECOUNT992.json');assert recount['passed']
@@ -110,6 +124,9 @@ the owned generated directory. Historical evaluator answers remain read-only
 in lane2. PINS992.json and BULK992.json commit the relevant hashes.
 Missing lane1ignored inputs were found intact in lane2; only exact read-only
 historical paths there were used. No scientific external blocker remained.
+The first bulk manifest preceded the final line in its controller log.
+BULK_REPAIR992.json records the correction; the final bulk seal runs after all
+log writers finish. No scientific input, output seal, grade or verdict changed.
 
 The98%plus proven-equivalence owner rule is unchanged. No private fixture,
 scratch search, historical Eye answer, game/save/Steam/login, installation,
@@ -124,20 +141,20 @@ new prior-search coverage credit.
 
 NEXT: {next_task}
 '''
-    (ROOT/'notes/CL_FREE_NAMING_REDTEAM_20261104.md').write_text(note)
+    (ROOT/'notes/CL_FREE_NAMING_REDTEAM_20261104.md').write_text(readable_note(note))
     # Lane1owns the shared ledger; preserve pending source text with its hash.
     ledger=ROOT/'notes/IDEAS.md';old=ledger.read_text();fold=[];folded=[]
     for p in sorted((ROOT/'notes/pending').glob('*_IDEAS_ROWS.md')):
         text=p.read_text();digest=sha(p)
-        fold.append(f'\n<!-- step992 fold {p.name} sha256:{digest} -->\n'+text+'\n')
+        fold.append(f'\n<!-- step992 fold {p.name} sha256:{digest}; relative links rebased from pending/ -->\n'+text.replace('](../','](')+'\n')
         folded.append(dict(path=str(p.relative_to(ROOT)),sha256=digest,bytes=p.stat().st_size))
     summary=f'''## Daily summary — November 4, 2026 (UTC), step992
 
-We rebuilt a card based puzzle solver from its written rules using a different search order.
-It matched twelve complete small-puzzle checks and recovered every full-size historical control exactly.
-The separate replay recovered all four test messages, and all 608 deliberately wrong or shuffled trials gave no solution.
-The Eye search covered {eye['real_entries']} proposed real guesses and 200 decoys, with no readable text or keys, and 400 matching shuffled trials also gave no key.
-The different search architecture exhausted {arch['cuts']} of four opening-only test puzzles, and the next task stays on fresh synthetic messages.
+We rebuilt the solver for the card puzzle from its written rules using a different search order.
+It matched twelve complete checks on small puzzles and recovered every earlier full message test exactly.
+It also recovered all four additional test messages, while 608 deliberately wrong or shuffled trials gave no solution.
+The Eye search tried {eye['real_entries']:,} proposed real guesses and 200 decoys without finding readable text or keys, and 400 matching shuffled trials also gave no key.
+The new search completed {arch['cuts']} of four tests using only the openings, so the next step is a clause-learning solver on fresh test messages.
 
 ## Step992 — Independent CL/free-naming red-team
 
@@ -153,6 +170,6 @@ The different search architecture exhausted {arch['cuts']} of four opening-only 
 '''
     ledger.write_text(summary+old+''.join(fold))
     for x in folded:(ROOT/x['path']).unlink()
-    write(R/'LEDGER_FOLD992.json',dict(folded=folded,five_sentence_daily_summary=True))
+    write(R/'LEDGER_FOLD992.json',dict(folded=folded,five_sentence_daily_summary=True,relative_links_rebased=True,owned_ledger_paths=['notes/IDEAS.md','research-map.html']+[x['path'] for x in folded]))
 
 if __name__=='__main__':main()
