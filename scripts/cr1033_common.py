@@ -39,15 +39,25 @@ def encode(p):
  for c,r in zip(p['ct'],p['cr']):z.extend([len(c),len(r),*c,*r])
  return' '.join(map(str,z))+'\n'
 def tablepath(model,n=83,a=27,mutant=None):return G/f'tables/{model}_N{n}_A{a}_{mutant or "normal"}.actions'
-def batch(name,model,packets,independent=False,brute=False,mutant=None):
+def batch(name,model,packets,independent=False,brute=False,mutant=None,timeout_seconds=None):
  assert packets and len({(p['n'],p['a'])for p in packets})==1
  ip=G/f'inputs/{name}.in';op=G/f'outputs/{name}.jsonl';assert not ip.exists()and not op.exists(),name
  ip.write_text(''.join(encode(p)for p in packets));n,a=packets[0]['n'],packets[0]['a']
  tab=tablepath(model,n,a,mutant)
  cmd=[str(G/'physical_checker'),model,'brute'if brute else'root',str(tab)if mutant else'-']if independent else[str(G/'root_engine'),str(tab),'-']
  t=time.monotonic()
- with ip.open()as fi,op.open('w')as fo:subprocess.run(cmd,stdin=fi,stdout=fo,check=True,timeout=sum(p['cap']for p in packets)+30)
- out=[json.loads(s)for s in op.read_text().splitlines()];assert len(out)==len(packets)
- rec=dict(name=name,model=model,packets=len(packets),independent=independent,brute=brute,mutant=mutant,input=pin(ip),output=pin(op),table=pin(tab),wall_seconds=time.monotonic()-t)
+ timed_out=False
+ with ip.open()as fi,op.open('w')as fo:
+  try:subprocess.run(cmd,stdin=fi,stdout=fo,check=True,timeout=timeout_seconds if timeout_seconds is not None else sum(p['cap']for p in packets)+30)
+  except subprocess.TimeoutExpired:
+   if timeout_seconds is None:raise
+   timed_out=True
+ out=[]
+ for s in op.read_text().splitlines():
+  try:out.append(json.loads(s))
+  except ValueError:
+   assert timed_out
+ assert len(out)==len(packets)or timed_out
+ rec=dict(name=name,model=model,packets=len(packets),returned_packets=len(out),timed_out=timed_out,independent=independent,brute=brute,mutant=mutant,input=pin(ip),output=pin(op),table=pin(tab),wall_seconds=time.monotonic()-t)
  with(G/'CALLS1033.jsonl').open('a')as f:f.write(json.dumps(rec)+'\n')
  return out,rec
