@@ -62,6 +62,8 @@ def main():
     item=dict(cell=tag,source=s['id'],role=s['role'],representation=rep,A=A,windows=len(rows),passages=len(audit),counts=counts,distinct_cribs_total=distinct,distinct_canonical_retained=len(entries),canonical_positional_visits=visited,failing_body_pair=obstruction(rows,x),status='TREE_COMPATIBLE'if counts['total']else'TREE_INCOMPATIBLE',window_sha256=sha(G/f'windows_{tag}.json'),menu_sha256=sha(G/f'cell_{tag}.json'),all_tier_membership_distinct='not claimed: same string tuple can have positional realizations in different tiers')
     stats.append(item);cells.append((item,entries));write(R/'COUNTS1002.json',dict(cells=stats,finished=len(stats)==len(sources)*6,pinned_counter='scripts/kt1000_menu.py',independent_total_recount=True))
     print(tag,counts['A'],counts['B'],counts['C'],distinct,len(entries),flush=True)
+ if '--census-only'in sys.argv:
+  clock('stage2_census_only_checkpoint',cells=len(stats));return
  menus=[]
  for A in [27,30]:
   real=[];seen=set();reserved=[]
