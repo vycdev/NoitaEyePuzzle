@@ -55,6 +55,12 @@ def main():
     if s['null']==i:assert by[s['name']][1]['ct']==nul
   for s in er:assert by[s['name']][1]['ct']==ct
   eyes.append(a)
+ for a in arms:
+  if a['A']not in[z['A']for z in eyes]:
+   assert not a['passed']and not any(n.startswith(f"EYE_A{a['A']}_")for n in by)
+   eyes.append(dict(A=a['A'],status='NOT_RUN_GATE_FAILED',null_calls=0,eye_calls=0,null_keys=0,eye_keys=0,null_caps=0,eye_caps=0,complete=False))
+ eyes.sort(key=lambda z:z['A'])
+ write(R/'EYE_DISPOSITION1016.json',dict(arms=eyes,packet_read=eye['packet_read'],audit_note='Original campaign persisted the admitted arm; independently add the absent ungated alphabet only after verifying zero submitted calls. No solver output or gate verdict changes.'))
  result=dict(passed=True,gates=arms,eyes=eyes,native_calls=len(calls),all_witnesses_reencrypted=witness_count,characters_reencrypted=characters,nulls_regenerated_and_certified=regenerated_nulls,physical_caps=sum(not s['exhaustive']for s in calls),readable_eye=any(a.get('readable',False)for a in eye['arms']))
  write(R/'RECOUNT1016.json',result);clock('stage5_recount_done',calls=len(calls),witnesses=witness_count,characters=characters,regenerated_nulls=regenerated_nulls)
 if __name__=='__main__':main()
