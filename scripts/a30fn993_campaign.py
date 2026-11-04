@@ -5,7 +5,7 @@ from a30fn993_menu import menus,crib
 from a30fn993_generate import make,PAIRS
 from a30fn993_nulls import null904
 from a30fn993_physical import replay
-from a30fn993_models import replay as replay984
+from a30fn993_models import replay as replay_adapter
 from a30fn993_ladder import ORDER
 
 def grid(stage,model,rung,jobs,deadline):
@@ -74,7 +74,7 @@ def gate():
             hh=sorted([h for s in plant for h in hits(s['name'])],key=lambda h:(h['w'],h['q']))
             ct=read(G/'inputs'/f'gate_{model}_{i}.json')['ciphertext'];correct=[]
             for h in hh:
-                replay(model,h['w'],h['q'],h['text'],ct);replay984(model,h['w'],h['q'],h['text'],ct)
+                replay(model,h['w'],h['q'],h['text'],ct);replay_adapter(model,h['w'],h['q'],h['text'],ct)
                 correct.append(sum(a==b for x,y in zip(h['text'],ans['text'])for a,b in zip(x,y)))
             unique=bool(right)and right['exhaustive']and len(hh)==1 and hh[0]['unseen']==0
             clean=len(plant)==500 and len(null)==502 and all(s['status']=='EMPTY'for s in wrong+null)
@@ -123,7 +123,7 @@ def eye():
         realkeys=sum(s['hits']for s in rows if s['kind']=='real');decoykeys=sum(s['hits']for s in rows if s['kind']=='decoy');caps=sum(not s['exhaustive']for s in rows+nullrows);witnesses=[]
         for s in rows:
             for k,h in enumerate(hits(s['name'])):
-                replay(model,h['w'],h['q'],h['text'],ct);replay984(model,h['w'],h['q'],h['text'],ct)
+                replay(model,h['w'],h['q'],h['text'],ct);replay_adapter(model,h['w'],h['q'],h['text'],ct)
                 check=call(f'witness_{model}_{s["index"]}_{s["kind"]}_{k}',model,ct,h['text'],60,fixedq=h['q'],domains=[[a]for a in h['w']])
                 assert check['exhaustive'] and check['hits']>=1
                 witnesses.append(dict(call=s['name'],text=[''.join(ABC[a]for a in b)for b in h['text']]))
