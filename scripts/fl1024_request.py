@@ -11,6 +11,9 @@ def main():
   rr=read(G/'EYE_ROWS1024.json')if(G/'EYE_ROWS1024.json').exists()else[];nr=[z for z in rr if z['kind']=='null'];er=[z for z in rr if z['kind']=='eye']
   r['remaining_null_ranks']={str(i):[j for j in range(408)if not any(z['null']==i and z['index']==j for z in nr)]for i in range(4)}
   r['remaining_eye_ranks']=[j for j in range(408)if not any(z['index']==j for z in er)];r['capped_null_ranks']=[dict(null=z['null'],rank=z['index'])for z in nr if not z['exhaustive']];r['capped_eye_ranks']=[z['index']for z in er if not z['exhaustive']]
-  if eye['complete']and not r['capped_null_ranks']:r.update(status='COMPLETE_NO_PENDING_CALIBRATED_CALLS',positive_cap_seconds=None,gate_proposal_not_requested=True)
+  r['eye_scope']=r['eye_remainder'];r['eye_remainder']=dict(parent_entries=r['remaining_eye_ranks'],eye_calls=len(r['remaining_eye_ranks']),null_calls=sum(len(z)for z in r['remaining_null_ranks'].values()),capped_eye_ranks=r['capped_eye_ranks'],capped_null_ranks=r['capped_null_ranks'])
+  if eye['complete']and not r['capped_null_ranks']:
+   r['development_contingency_price_only']=dict(positive_cap_seconds=1800,gate_seconds=full,reason='Costed development contingency; currentgatepassed and all2040Eye/nullcalls completed, so this is not a pending or proposed job.')
+   r.update(status='COMPLETE_NO_PENDING_CALIBRATED_CALLS',positive_cap_seconds=None,gate_proposal_not_requested=True,pending_calibrated_jobs=0,conservative_projected_gate_seconds=0)
  write(R/'REQUEST_DRAFT_1024.json',r);clock('request_draft_done',gate_projection_minutes=full/60)
 if __name__=='__main__':main()

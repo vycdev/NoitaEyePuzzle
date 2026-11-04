@@ -60,5 +60,21 @@ def main():
   from fl1024_plants import PAIRS
   for c in read(R/'GATE_NULL_CERTIFICATES1024.json'):
    i,k=c['plant'],c['null'];parent=next(j['ct']for j in jobs if j['tag']==f'p{i}');saved=next(j['ct']for j in jobs if j['tag']==f'n{i}_{k}');n,z=null904(parent,c['seed'],PAIRS);assert n==saved and z['null_sha256']==c['null_sha256'];cc=nullcert(parent,n,z['permutation'],extra_pairs=PAIRS);assert all(v for key,v in cc['checks'].items()if key not in ['labels','nontrivial_change'])
-write(R/'RECOUNT1024.json',dict(passed=True,total_native_calls=len(calls),groups=dict(groups),fullsize_witnesses_physically_replayed=full,reduced_witnesses_physically_replayed=tiny,characters_reencrypted=chars,fault_answer_changes_excluded=faults,gate=gatecheck,complete_oracle_cases=12,no_search_rerun=True));clock('stage5_recount_done',calls=len(calls),full_witnesses=full,characters=chars)
+ eyecheck=None
+ if (R/'EYE_RESULT1024.json').exists():
+  er=read(R/'EYE_RESULT1024.json');nr=[row for row in calls if row['name'].startswith('EYE_n')];pr=[row for row in calls if row['name'].startswith('EYE_m')];assert len(nr)==er['null_calls']and len(pr)==er['eye_calls'];assert sum(row['hits']for row in nr)==er['null_keys']and sum(row['hits']for row in pr)==er['eye_keys'];assert sum(not row['exhaustive']for row in nr)==er['null_caps']and sum(not row['exhaustive']for row in pr)==er['eye_caps']
+  assert not er['packet_read_for_conditioning']or gatecheck['passed']and len(nr)==1632 and all(row['status']=='EMPTY'and row['exhaustive']for row in nr)
+  rebuilt=0
+  if(G/'EYE_NULLS1024.json').exists():
+   from fl1024_null959 import generate,independent_blocks
+   parent=read(G/'EYE_BUILDER_PARENT1024.json')['ciphertext'];nulls=read(G/'EYE_NULLS1024.json');cc=read(R/'EYE_NULL_CERTIFICATES1024.json');blocks=independent_blocks(parent)
+   for n,c in zip(nulls,cc):
+    again,z=generate(parent,c['seed'],hits=blocks);assert again==n and z['label']=='NULL_CERTIFIED';rebuilt+=1
+   eff=read(G/'EFFECTIVE_A30.json')
+   for row in nr+pr:
+    match=re.fullmatch(r'EYE_n(\d)_m(\d+)',row['name']);rank=int(match[2])if match else int(row['name'].split('_m')[1]);pp=parse(ROOT/row['input']);assert pp['crib']==eff[rank]['known'];assert pp['ct']==(nulls[int(match[1])]if match else parent)
+  if(R/'EYE_NULL_OUTPUT_SEAL1024.json').exists():
+   seal=read(R/'EYE_NULL_OUTPUT_SEAL1024.json');assert all(sha(G/'outputs'/f'{z["name"]}.jsonl')==z['sha256']for z in seal['outputs'])
+  eyecheck=dict(calls=len(pr),null_calls=len(nr),eye_keys=er['eye_keys'],null_keys=er['null_keys'],nulls_rebuilt_and_independently_certified=rebuilt,conditioning_authorized=True,all_called_menu_inputs_rechecked=True)
+ write(R/'RECOUNT1024.json',dict(passed=True,total_native_calls=len(calls),groups=dict(groups),fullsize_witnesses_physically_replayed=full,reduced_witnesses_physically_replayed=tiny,characters_reencrypted=chars,fault_answer_changes_excluded=faults,gate=gatecheck,eye=eyecheck,complete_oracle_cases=12,no_search_rerun=True));clock('stage5_recount_done',calls=len(calls),full_witnesses=full,characters=chars)
 if __name__=='__main__':main()

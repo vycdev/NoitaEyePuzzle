@@ -1,5 +1,6 @@
 """Post-pilot truth-path diagnostics, not a recovery attempt or gate credit."""
 from fl1024_common import *
+from fl1024_physical import encrypt
 from fl1024_controls import parse,verify
 from fl1024_pilot import hard_jobs,answer_for,fixed_input
 
@@ -12,7 +13,7 @@ def restricted(src,name,ans):
 def main():
  clock('anatomy_start');rows=[]
  for job in hard_jobs():
-  ans=answer_for(job);A=job['A'];name=job['id'];src=fixed_input(job['job'],f'AN_{name}_ROOT',30)if'job'in job else job['input'];p=parse(src)
+  ans=answer_for(job);A=job['A'];name=job['id'];src=(G/'inputs'/f'AN_{name}_ROOT.in' if (G/'inputs'/f'AN_{name}_ROOT.in').exists()else fixed_input(job['job'],f'AN_{name}_ROOT',30))if'job'in job else job['input'];p=parse(src)
   assert encrypt('M61_A4',ans['w'],ans['q'],ans['text'],A)==p['ct'];assert all(a<0 or ans['text'][b][t]==a for b,r in enumerate(p['crib'])for t,a in enumerate(r))
   for v in ['L','S']:
    tag=f'AN_{v}_{name}';ip=restricted(src,tag,ans);s,hs=execute(tag,ip,variant=v,A=A,cap=30);verify(hs,ip,A);assert any(h['text']==ans['text']for h in hs),'truth path failed'
