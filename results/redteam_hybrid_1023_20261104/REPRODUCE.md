@@ -11,7 +11,9 @@ The historical commands use `/Users/vycdev/eyeloop/venv/bin/python` (Python3.12)
 /Users/vycdev/eyeloop/venv/bin/python scripts/rt1023_controls.py
 RT1023_AUDIT_PHASE=REFRESH /Users/vycdev/eyeloop/venv/bin/python scripts/rt1023_stage0.py
 /Users/vycdev/eyeloop/venv/bin/python scripts/rt1023_exposed.py
+/Users/vycdev/eyeloop/venv/bin/python scripts/rt1023_zero_init.py
 /Users/vycdev/eyeloop/venv/bin/python scripts/rt1023_fresh.py
+/Users/vycdev/eyeloop/venv/bin/python scripts/rt1023_curve.py
 /Users/vycdev/eyeloop/venv/bin/python scripts/rt1023_eye.py
 /Users/vycdev/eyeloop/venv/bin/python scripts/rt1023_recount.py
 ```
@@ -23,3 +25,5 @@ The independent fresh construction preserves all36 pairwise opening forks and18c
 Each exposed/fresh search receives300seconds and first-witness selection. The independent implementation uses LDS throughout, while1019P1 used60seconds annealing then240seconds LDS. Therefore a capped independent replay cannot refute a1019witness or establish that its portfolio fails. Every fresh output is sealed before answer grading. This is procedural separation, not operating-system or independent-human blinding.
 
 The Eye command replays only serialized1019entries. It first traces forced roots without loading any language model; if any keyword survives, it records DISAGREES and never enters naming. Only after all roots reject does it replay the consumer to confirm zero nodes and language evaluations. Prefix-only diagnostics relax the frozen supplied prefixes without branching or fitting a naming. These finite replays earn no new recovery gate or broader menu authorization.
+
+The separately compiled curve helper additionally checks full-ciphertext forced propagation at every uniform prefix cap0..24. It makes no naming branch or language evaluation. Twelve synthetic packets at25caps each must agree with the independently written physical-position propagator before the helper's build/settings are sealed and committed, before Eye access.

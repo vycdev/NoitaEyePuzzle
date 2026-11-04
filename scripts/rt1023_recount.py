@@ -46,7 +46,18 @@ exposed=read(OUT/'EXPOSED1023.json');fresh=read(OUT/'FRESH1023.json')
 negative_keys=sum(bool(r.get('negative_key')) for r in fresh['records'])
 for source in [exposed,fresh]:
     for r in source['records']:
-        if r.get('grade',{}).get('owner_pass'):assert r['grade']['certified'] and r['grade']['reencrypts'] and r['grade']['correct']>=.98*r['grade']['total']
+        if r.get('grade',{}).get('owner_pass'):
+            assert r['grade']['certified'] and r['grade']['reencrypts'] and r['grade']['correct']>=.98*r['grade']['total']
+            witness=next(z for z in map(json.loads,Path(r['call']['output']['path']).read_text().splitlines()) if z['type']=='witness')
+            assert witness['seconds']<=300
+            if source is exposed:
+                answer=read(HIST/f"generated/answers/gate_A{r['A']}_p{r['plant']}.json")
+                packet=read(HIST/f"generated/inputs/gate_A{r['A']}_p{r['plant']}_plant.json")
+            else:
+                answer=read(GEN/f"answers/fresh_{r['plant']}.json");packet=read(r['path'])
+            decoded=physical(83,r['A'],witness['keyword'],witness['q'],ct=packet['ct'])[0]
+            correct=sum(u==v for a,b in zip(decoded,answer['text']) for u,v in zip(a,b))
+            assert correct==r['grade']['correct']
 if eye:
     assert eye['all']['Eye']['entries']==220 and eye['all']['null']['entries']==120
     assert sum(r['language_evaluations'] for r in eye['all'].values())==0

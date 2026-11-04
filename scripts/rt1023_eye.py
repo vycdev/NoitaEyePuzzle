@@ -2,6 +2,7 @@
 from rt1023_common import *
 from rt1023_run import *
 from rt1023_sources import SHAPE
+from rt1023_curve import curve_run
 import collections,itertools,statistics
 
 def ranked(a,group,n):
@@ -124,6 +125,7 @@ def main():
     checkpoint('stage3_before_Eye_access')
     assert read(OUT/'CONTROLS1023.json')['status']=='PASS'
     assert (OUT/'FRESH_OUTPUT_SEAL1023.json').exists()
+    assert read(OUT/'CURVE_CONTROLS1023.json')['status']=='PASS'
     pilot,main=samples();write(OUT/'EYE_SAMPLE1023.json',{'freeze':pin(OUT/'EYE_REPLAY_FREEZE1023.json'),'pilot':pilot,'main':main})
     # Frozen input hashes, not an Eye-menu reconstruction.
     write(GEN/'Eye_input_pins.json',[pin(HIST/'generated/inputs'/f"{r['original_name']}.in") for r in pilot+main])
@@ -140,7 +142,10 @@ def main():
     tables={a:(LMROOT/f'generated/A{a}_N83.actions').read_bytes() for a in [27,30]}
     prefixes=[]
     for i,r in enumerate(records):
-        d=parse_old(HIST/'generated/inputs'/f"{r['original_name']}.in");v=prefix_limit(d,tables[r['A']]);prefixes.append({'original_name':r['original_name'],'kind':r['kind'],'A':r['A'],'group':r['group'],'phase':r['phase'],**v})
+        d=parse_old(HIST/'generated/inputs'/f"{r['original_name']}.in");v=prefix_limit(d,tables[r['A']])
+        rootcounts,call=curve_run(f'root_curve_{i:03}',d)
+        assert rootcounts[0]==r['A']**2 and rootcounts[24]==0
+        prefixes.append({'original_name':r['original_name'],'kind':r['kind'],'A':r['A'],'group':r['group'],'phase':r['phase'],**v,'full_ciphertext_root_counts':rootcounts,'full_ciphertext_largest_root_surviving_prefix':max(l for l,n in enumerate(rootcounts) if n),'root_curve_call':call})
     write(GEN/'prefix_legalities.json',prefixes)
     curves={}
     for kind in ['Eye','null']:
@@ -151,12 +156,17 @@ def main():
     for a,group in sorted({(r['A'],r['group']) for r in prefixes}):
         rows=[r for r in prefixes if r['A']==a and r['group']==group]
         strata.append({'A':a,'group':group,'entries':len(rows),'prefix_max_histogram':dict(sorted(collections.Counter(r['largest_legal_uniform_prefix'] for r in rows).items())),'legal_entry_counts_by_uniform_prefix':[sum(r['largest_legal_uniform_prefix']>=l for r in rows) for l in range(25)]})
+    fullcurves={}
+    for kind in ['Eye','null']:
+        rows=[r for r in prefixes if r['kind']==kind]
+        c=[sum(r['full_ciphertext_root_counts'][l]>0 for r in rows) for l in range(25)]
+        fullcurves[kind]={'entries':len(rows),'root_surviving_entry_counts_by_uniform_prefix':c,'largest_prefix_with_strict_majority':max(l for l,n in enumerate(c) if n>len(rows)/2),'first_prefix_majority_rejected':next((l for l,n in enumerate(c) if n<=len(rows)/2),None),'maximum_accepted_prefix_histogram':dict(sorted(collections.Counter(r['full_ciphertext_largest_root_surviving_prefix'] for r in rows).items()))}
     supports=collections.Counter()
     for r in records:
         for line in Path(r['trace']['output']['path']).read_text().splitlines():
             z=json.loads(line)
             if z['type']=='root':supports.update(z['support'])
     loc=[(j,p) for j,n in enumerate(SHAPE) for p in range(n)]
-    write(OUT/'CONTRA_MAP1023.json',{'status':'REPLAY_AGREES','pilot_effect_separates':separates,'all':distributions(records),'main':distributions([r for r in records if r['phase']=='main']),'prefix_only':curves,'prefix_by_stratum':strata,'conflict_support_crib_positions':[{'body':loc[i][0],'position':loc[i][1],'keyword_conflicts':n} for i,n in sorted(supports.items())],'proof_scope':'sound conservative dependency supports, not minimal cores; keyword counts are dependent diagnostics, not independent trials','prefix_scope':'exact existence of a partial bijective naming for only the supplied prefix equations, with full frozen keyword domains; does not imply full ciphertext consistency','input_pins':pin(GEN/'Eye_input_pins.json'),'full_records':pin(GEN/'all_replay_records.json'),'full_prefix_records':pin(GEN/'prefix_legalities.json')})
+    write(OUT/'CONTRA_MAP1023.json',{'status':'REPLAY_AGREES','pilot_effect_separates':separates,'all':distributions(records),'main':distributions([r for r in records if r['phase']=='main']),'prefix_only':curves,'prefix_by_stratum':strata,'forced_root_prefix':fullcurves,'forced_root_scope':'survival of full-ciphertext forced propagation, hence permission to enter a naming branch in the consumer, but not proof of a complete legal key','conflict_support_crib_positions':[{'body':loc[i][0],'position':loc[i][1],'keyword_conflicts':n} for i,n in sorted(supports.items())],'proof_scope':'sound conservative dependency supports, not minimal cores; keyword counts are dependent diagnostics, not independent trials','prefix_scope':'exact existence of a partial bijective naming for only the supplied prefix equations, with full frozen keyword domains; does not imply full ciphertext consistency','input_pins':pin(GEN/'Eye_input_pins.json'),'full_records':pin(GEN/'all_replay_records.json'),'full_prefix_records':pin(GEN/'prefix_legalities.json')})
     checkpoint('stage3_complete',Eye=220,null=120,language_evaluations=0)
 if __name__=='__main__':main()
