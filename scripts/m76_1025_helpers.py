@@ -6,6 +6,8 @@ def definitions(path,names,context):
  assert {n.name for n in nodes}==set(names)
  exec(compile(ast.Module(body=nodes,type_ignores=[]),str(path),'exec'),context)
 ctx=dict(ROOT=ROOT,GEN=G,OUT=R,read=read,write=write,pin=pin,sha=sha,os=os,subprocess=subprocess,random=random,itertools=itertools,collections=collections,C=C,LENGTHS=L,SHAPE=SHAPE)
+source_tree=ast.parse((ROOT/'scripts/rt1023_sources.py').read_text())
+ctx['COPIES']=next(ast.literal_eval(n.value)for n in source_tree.body if isinstance(n,ast.Assign)and any(isinstance(t,ast.Name)and t.id=='COPIES'for t in n.targets))
 definitions(ROOT/'scripts/rt1023_common.py',['readers','action','physical','grade'],ctx)
 definitions(ROOT/'scripts/rt1023_sources.py',['target_lcp','lcp','plant_text'],ctx)
 definitions(ROOT/'scripts/rt1023_nulls.py',['Hit','arr','pattern','null'],ctx)

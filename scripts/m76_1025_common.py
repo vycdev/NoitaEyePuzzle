@@ -34,12 +34,13 @@ def load_owned(source,name,**replace):
  exec(compile(code,str(source),'exec'),m.__dict__);return m
 def audit(tag):
  """Read committed source/reservation JSON only, never solver/truth payloads."""
- clock('audit_'+tag);ids=set();hashes=set();rows=[];fields=[];roots=[]
+ clock('audit_'+tag);ids=set();hashes=set();rows=[];fields=[];roots=[];descriptors=[]
  def walk(z,p,key=''):
   if isinstance(z,dict):
    for k,v in z.items():
     low=k.lower()
-    if low in {'book','bid','book_id','gutenberg_id','pg_id','pg','ebook_id','text_id'} and str(v).isdigit():ids.add(int(v))
+    if low in {'book','bid','book_id','gutenberg_id','pg_id','pg','ebook_id','text_id'} and str(v).isdigit():
+     ids.add(int(v));descriptors.append(dict(path=p,book=int(v),field=k))
     if low.endswith('ids') and any(w in low for w in ['used','reserv','book','source','gutenberg']):
      vals=v if isinstance(v,list) else list(v) if isinstance(v,dict) else [v]
      ids.update(int(t) for t in vals if str(t).isdigit());fields.append(dict(path=p,field=k,count=len(vals)))
@@ -64,6 +65,6 @@ def audit(tag):
    try:z=json.loads(raw)
    except ValueError:continue
    path=str(root/p);walk(z,path);rows.append(dict(path=path,sha256=hashlib.sha256(raw).hexdigest(),bytes=size))
- inv=dict(roots=roots,files=rows,ids=sorted(ids),hashes=sorted(hashes),explicit_id_fields=fields)
+ inv=dict(roots=roots,files=rows,ids=sorted(ids),hashes=sorted(hashes),explicit_id_fields=fields,book_descriptors=descriptors)
  write(G/f'reservation_inventory_{tag}.json',inv)
  return inv

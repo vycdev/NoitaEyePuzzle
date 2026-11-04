@@ -94,7 +94,7 @@ int main(int argc,char**argv){
  for(int step=0;step<(int)events.size();step++){
   auto e=events[step];vector<Prefix> next;
   for(const auto&p:front){
-   vector<Prefix> child(A);for(int a=0;a<A;a++){child[a].code=p.code+char('A'+a);child[a].text=p.text;child[a].score=nextScore(p,e,a);for(int j:e.bodies)child[a].text[j][e.pos]=a;}
+   vector<Prefix> child(A);for(int a=0;a<A;a++){child[a].code=p.code+char('a'+a);child[a].text=p.text;child[a].score=nextScore(p,e,a);for(int j:e.bodies)child[a].text[j][e.pos]=a;}
    for(int j=0;j<M;j++)for(int z=0;z<plen[j];z++)cr[j][z]=p.text[j][z];
    for(int w:p.words){
     if((parentTests++&127)==0&&elapsed()>=cap){capped=true;break;}

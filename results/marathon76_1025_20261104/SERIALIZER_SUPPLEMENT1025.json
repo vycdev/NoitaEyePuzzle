@@ -1,0 +1,65 @@
+{
+  "all_letters_call": {
+    "binary": {
+      "bytes": 115384,
+      "path": "/Users/vycdev/code/NoitaEyePuzzle/results/marathon76_1025_20261104/generated/grow",
+      "sha256": "b652ba5cdf57ceeac5495c3b551f84cbf8576699b5b0abfc4c1dbb0ec8992185"
+    },
+    "children_tested": 27000,
+    "complete_depth": 1,
+    "input": {
+      "bytes": 29,
+      "path": "/Users/vycdev/code/NoitaEyePuzzle/results/marathon76_1025_20261104/generated/inputs/control_A30_all_letters.in",
+      "sha256": "24d155118219295b5a7af0995310e420a02beb4a1234cc3bdf1537af06b2425f"
+    },
+    "keys": 0,
+    "kind": 0,
+    "model": {
+      "bytes": 100551720,
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane3/results/language_naming_1013_20261104/generated/models/A30_order5.bin",
+      "sha256": "d03c2230c4e911da3475fc0c451cfb0d6c0603e008da0c085b01f62c83b7ea75"
+    },
+    "name": "control_A30_all_letters",
+    "output": {
+      "bytes": 1123,
+      "path": "/Users/vycdev/code/NoitaEyePuzzle/results/marathon76_1025_20261104/generated/outputs/control_A30_all_letters.jsonl",
+      "sha256": "06c72b7fee5ccff437b04d1ae66736f1666fcfd565e522460a8a36fce6ec5c95"
+    },
+    "parent_tests": 900,
+    "retained": 30,
+    "root_tests": 27000,
+    "seconds": 0.176429125,
+    "status": "FRONTIER",
+    "steps": 1,
+    "trimmed": false,
+    "type": "summary",
+    "wall_seconds": 0.38118337499327026
+  },
+  "change": "Serialized logical letters use ASCII97..126 rather than65..94, avoiding JSON backslash at Finnish letter27. Search scores, legality and lexical order are unchanged. All12 complete sets and both full-size curves repeated; explicit30-letter JSON control passes.",
+  "new_binary": {
+    "bytes": 115384,
+    "path": "/Users/vycdev/code/NoitaEyePuzzle/results/marathon76_1025_20261104/generated/grow",
+    "sha256": "b652ba5cdf57ceeac5495c3b551f84cbf8576699b5b0abfc4c1dbb0ec8992185"
+  },
+  "new_build": {
+    "bytes": 1012,
+    "path": "/Users/vycdev/code/NoitaEyePuzzle/results/marathon76_1025_20261104/BUILD1025.json",
+    "sha256": "33d4ef760e95a99cf402c01b14c0d91e2901ae844bf00d2bf1822e165cd1f2f0"
+  },
+  "old_binary": {
+    "bytes": 115384,
+    "path": "/Users/vycdev/code/NoitaEyePuzzle/results/marathon76_1025_20261104/generated/grow_v1",
+    "sha256": "a811f338f3fdc3dbff5ed87570bdf0d22af50dd3e997eda2c80e0c9333da7681"
+  },
+  "old_build": {
+    "bytes": 1012,
+    "path": "/Users/vycdev/code/NoitaEyePuzzle/results/marathon76_1025_20261104/generated/BUILD_V1_1025.json",
+    "sha256": "43637452fba1372aa759f5f042d1a3bc8d7c033312dca08369841d19f961f1b3"
+  },
+  "repeated_controls": {
+    "bytes": 19543,
+    "path": "/Users/vycdev/code/NoitaEyePuzzle/results/marathon76_1025_20261104/CONTROLS1025.json",
+    "sha256": "3e162c3a83fba9d3839e4753bdbf322596073178ba6616fe2108bb16ef4e0e42"
+  },
+  "status": "FROZEN_BEFORE_PILOT_PLANTS"
+}
