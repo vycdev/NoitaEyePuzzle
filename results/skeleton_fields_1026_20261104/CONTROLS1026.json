@@ -1,0 +1,126 @@
+{
+  "complete_sets": [
+    {
+      "exhaustive": true,
+      "i": 0,
+      "keys": 2,
+      "oracle_keys": 2,
+      "set_sha256": "800fb11b317917c22dbe510fae9bd312347fec365cb340266cd9c639ef49559e"
+    },
+    {
+      "exhaustive": true,
+      "i": 1,
+      "keys": 4,
+      "oracle_keys": 4,
+      "set_sha256": "a20e851c4623b3b261752bf7e67bf497749857828267699a10e26ad9554ca6f1"
+    },
+    {
+      "exhaustive": true,
+      "i": 2,
+      "keys": 2,
+      "oracle_keys": 2,
+      "set_sha256": "f4bc88ea65592f2c6d5b1e30e6dd815c1095fcf735e2d9ff3c451b6804df85f0"
+    },
+    {
+      "exhaustive": true,
+      "i": 3,
+      "keys": 4,
+      "oracle_keys": 4,
+      "set_sha256": "013e93b16ca456f17a1b8647e1356c715b925c30a66571be757d9bf880a9fcee"
+    },
+    {
+      "exhaustive": true,
+      "i": 4,
+      "keys": 8,
+      "oracle_keys": 8,
+      "set_sha256": "6945492bfa95ef2a07e90ff6b8396c666b6d5f7e572f868f09565160ca06747f"
+    },
+    {
+      "exhaustive": true,
+      "i": 5,
+      "keys": 4,
+      "oracle_keys": 4,
+      "set_sha256": "6fe17621227ab87e8a4153345e194fc65051336328eff5352fddf2a8b8f39c48"
+    },
+    {
+      "exhaustive": true,
+      "i": 6,
+      "keys": 4,
+      "oracle_keys": 4,
+      "set_sha256": "1974a8f42786ef1f0fd04767bd556c8f20c566608c5ec9cad91a6c1126f8c91d"
+    },
+    {
+      "exhaustive": true,
+      "i": 7,
+      "keys": 4,
+      "oracle_keys": 4,
+      "set_sha256": "d20b8631a4f0f2fcb1647961fb8e0c8c61c59e9d32ed292218ea6af014635f60"
+    },
+    {
+      "exhaustive": true,
+      "i": 8,
+      "keys": 2,
+      "oracle_keys": 2,
+      "set_sha256": "83fc242658ee8e953a086415f2144259636f1f02c53746f956f8bfc740153a45"
+    },
+    {
+      "exhaustive": true,
+      "i": 9,
+      "keys": 2,
+      "oracle_keys": 2,
+      "set_sha256": "79af0dba89916beadf571548f7a37c99a5dab8f73a3923eaa0e7fcf5467c3d41"
+    },
+    {
+      "exhaustive": true,
+      "i": 10,
+      "keys": 8,
+      "oracle_keys": 8,
+      "set_sha256": "886baf34341d51a50727aa47a7927644cda275b67d97ce930d0b9eac82cbc483"
+    },
+    {
+      "exhaustive": true,
+      "i": 11,
+      "keys": 8,
+      "oracle_keys": 8,
+      "set_sha256": "2124d0520ccff73a60c52ba9bd6a808408ff49cdeb73ef499cd6d1f9382ee752"
+    }
+  ],
+  "exposed": [
+    {
+      "A": 27,
+      "i": 0,
+      "keys": 1,
+      "same_complete_set": true
+    },
+    {
+      "A": 27,
+      "i": 1,
+      "keys": 1,
+      "same_complete_set": true
+    },
+    {
+      "A": 30,
+      "i": 2,
+      "keys": 1,
+      "same_complete_set": true
+    },
+    {
+      "A": 30,
+      "i": 3,
+      "keys": 1,
+      "same_complete_set": true
+    }
+  ],
+  "failure": "AssertionError(('fault not caught', 8))",
+  "faults": [
+    {
+      "case": 0,
+      "caught": true,
+      "expected": 2,
+      "fault": 7,
+      "fault_keys": 4
+    }
+  ],
+  "no_post_exposure_repair": true,
+  "passed": false
+}
