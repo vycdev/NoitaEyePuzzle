@@ -1,0 +1,79 @@
+{
+  "eye_access": false,
+  "gate_truth_replays": [
+    {
+      "arm": "KAL_FI_R2_A27",
+      "correct": 1027,
+      "keys": 1,
+      "physical": {
+        "A": 27,
+        "branches": 55282,
+        "cap_seconds": 60,
+        "controller_join_upper_seconds": 0.46834841699455865,
+        "domain": 729,
+        "exhaustive": true,
+        "fault": 0,
+        "hits": 1,
+        "input_sha256": "3b2b64db830a974559460aebc3bd6e46cb1920a7b03ede1ce0e396e83e5e307d",
+        "legal_keywords": 1,
+        "mode": 0,
+        "model": "M61_A4",
+        "name": "REPLAY_KAL_FI_R2_A27",
+        "nodes": 55283,
+        "output_sha256": "a2bf6c6bde425d56b4e4edf8ce6585ff4f8c3b7c5ba145f4e1353993c066c33d",
+        "prefix_rejected": 728,
+        "seconds": 0.136784,
+        "skip": -1,
+        "status": "EXHAUSTIVE",
+        "summary": true,
+        "verification": true,
+        "wall_method": "final outputmtime+10ms bounded by observed monotonicjoin; native search seconds lowerbound",
+        "wall_seconds": 0.46834841699455865,
+        "words": 729
+      }
+    },
+    {
+      "arm": "KAL_FI_R1_A27",
+      "correct": 1027,
+      "keys": 1,
+      "physical": {
+        "A": 27,
+        "branches": 3681,
+        "cap_seconds": 60,
+        "controller_join_upper_seconds": 0.0591076660057297,
+        "domain": 729,
+        "exhaustive": true,
+        "fault": 0,
+        "hits": 1,
+        "input_sha256": "857b5399c5a756056bccf9a5d925e5440adcdee24bd089fdcf151f25db50dea4",
+        "legal_keywords": 1,
+        "mode": 0,
+        "model": "M61_A4",
+        "name": "REPLAY_KAL_FI_R1_A27",
+        "nodes": 3682,
+        "output_sha256": "1fc854db5ef054a691ad31eb0c55575dc432e0e1b5cb0206e02860879a152d96",
+        "prefix_rejected": 728,
+        "seconds": 0.012261,
+        "skip": -1,
+        "status": "EXHAUSTIVE",
+        "summary": true,
+        "verification": true,
+        "wall_method": "final outputmtime+10ms bounded by observed monotonicjoin; native search seconds lowerbound",
+        "wall_seconds": 0.0591076660057297,
+        "words": 729
+      }
+    }
+  ],
+  "generator_replay": {
+    "eye_access": false,
+    "fresh_owner_gate_credit": false,
+    "matched_frozen_input_answer_menu_hashes": true,
+    "matched_nulls": 0,
+    "passed": true,
+    "positive_plants": 24,
+    "scope": "results/finnish_wordstart_1009_20261104/generated/reproduction_20261104T102539761769Z",
+    "solver_replays": 0
+  },
+  "helper": "scripts/fn1004_reproduce.py",
+  "only_adaptation": "outputscope relocated to step1009; all input snapshots read-only"
+}
