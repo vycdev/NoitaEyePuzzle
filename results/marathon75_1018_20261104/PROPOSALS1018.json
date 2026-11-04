@@ -1,33 +1,136 @@
 {
   "schema": "m75-1018-proposals-v1",
   "frozen_before_new_plants": true,
-  "personas": ["Graph rigidity surveyor", "Railway interlocking verifier", "Museum accession-number registrar", "Permutation order statistician"],
+  "personas": [
+    "Graph rigidity surveyor",
+    "Railway interlocking verifier",
+    "Museum accession-number registrar",
+    "Permutation order statistician"
+  ],
   "personas_are_roles_of_one_executor": true,
   "no_language_scoring_or_paid_errors": true,
   "consumer": "owned copy of the pinned 1016/1017 relation consumer; full A4 729/900 unknown keywords, arbitrary naming except the explicitly stated key prior",
   "common_shapes": {
-    "O151": {"prefix_lengths": [24,24,24,5,9,5,20,20,20], "supplied":151},
-    "O133": {"prefix_lengths": [22,22,22,3,7,3,18,18,18], "supplied":133}
+    "O151": {
+      "prefix_lengths": [
+        24,
+        24,
+        24,
+        5,
+        9,
+        5,
+        20,
+        20,
+        20
+      ],
+      "supplied": 151
+    },
+    "O133": {
+      "prefix_lengths": [
+        22,
+        22,
+        22,
+        3,
+        7,
+        3,
+        18,
+        18,
+        18
+      ],
+      "supplied": 133
+    }
   },
   "proposals": [
-    {"id":"COPY", "persona":"Graph rigidity surveyor", "novelty":"EXTENSION", "nearest":"973 map-derived equality ties,1003 relative copy state", "information":"All detected maximal ciphertext isomorphs of length>=24, richness>=3 and literal fraction<=1/4, trimmed six symbols at both ends, are hypothesized equal plaintext. These are a conditional source model, never a theorem about isomorphs.", "addition":"Union equality endpoints; restrict a frontier letter by every already decoded or literal-crib peer, before naming; retain exact final equality checks.", "shapes":["O151","O133"], "predicted_gain":"Copied interior components may couple bodies before 83-card naming branches; target >=2/4 recovery at133 where baseline0/4."},
-    {"id":"RELAC", "persona":"Railway interlocking verifier", "novelty":"NEW_SCOPED", "nearest":"1016/1017 late fork and single-return checks;988 matching", "information":"Only the forced opening equalities/fork inequalities and observed ciphertext equality/difference at simultaneous frontiers; all49 E1/W1 mask positions are retained in the ciphertext.", "addition":"Before binding any new glyph, arc-filter candidate letters against every simultaneous body frontier using their current transported reader sites, glyph equality/inequality, and common-prefix/fork letter relations. Iterate to a fixed point. This is earlier propagation of implied constraints, not extra plaintext.", "shapes":["O151","O133"], "predicted_gain":"A return or fork can prune candidate readers without first guessing a naming; target >10x truth-node reduction."},
-    {"id":"ANCHOR8", "persona":"Museum accession-number registrar", "novelty":"NEW_SCOPED", "nearest":"M66 block naming and earlier supplied-key controls", "information":"Compact partial naming prior q[y]=y for public glyph IDs0..7; the remaining75 cards stay freely named. No planted binding is supplied beyond this frozen rule.", "addition":"Initialize these8 fixed legal naming bindings and enforce them on all outputs; generate keys uniformly conditional on the same prior.", "shapes":["O151","O133"], "predicted_gain":"Eight naming anchors replace opening letters; target >=2/4 at133. Cost log2(83 falling8), explicitly a restricted key model."},
-    {"id":"ORDER12", "persona":"Permutation order statistician", "novelty":"NEW_SCOPED", "nearest":"M66 fixed blocks/rotations; no ordered12/free71 prior in named crib-cut inventory", "information":"Compact partial naming prior q[0]<q[1]<...<q[11], with all sites and the remaining71 labels free; cost log2(12!).", "addition":"Filter candidate naming sites by assigned lower/upper ordered labels and unused-site capacity for unassigned ordered labels; reject only impossible order completions.", "shapes":["O151","O133"], "predicted_gain":"Early order bounds shrink the true naming subtree; target >10x truth-node reduction or >=2/4 at133."},
-    {"id":"AFFINE6", "persona":"Permutation order statistician", "novelty":"EXTENSION", "nearest":"historical affine naming; M66 block naming", "information":"Only labels0..5 lie on one nonconstant affine spine q[y]=(a*y+b) mod83; a in1..82,b in0..82, remaining77 labels free. This is a restricted key prior, not inferred Eye structure.", "addition":"When two spine labels are bound determine(a,b); check every bound spine label and constrain subsequent sites. Before two bindings, retain all feasible affine pairs.", "shapes":["O151","O133"], "predicted_gain":"Four dependent naming positions cost no extra guessed letters; target >=2/4 at133."},
-    {"id":"SCATTER", "persona":"Graph rigidity surveyor", "novelty":"EXTENSION", "nearest":"1003/1005 middle/bridge givens and973 ties", "information":"COPY source predicate plus shorter opening prefixes and two exact letters at the earliest declared copied-passage start of each body, all positions fixed before text generation.", "addition":"Same exact tie consumer with sparse per-position literals. D133 supplies prefixes[20,20,20,1,5,1,16,16,16] plus2 nonoverlapping copied-start positions/body=133; O151 is the common151 prefix shape.", "shapes":["O151","D133"], "predicted_gain":"Move18 literals from openings to copy components, measuring supplied positions and unique tie components separately; target >=2/4 at133. Existing opening menus may have no guesses fitting sparse middle positions."}
+    {
+      "id": "COPY",
+      "persona": "Graph rigidity surveyor",
+      "novelty": "EXTENSION",
+      "nearest": "973 map-derived equality ties,1003 relative copy state",
+      "information": "All detected maximal ciphertext isomorphs of length>=24, richness>=3 and literal fraction<=1/4, trimmed six symbols at both ends, are hypothesized equal plaintext. These are a conditional source model, never a theorem about isomorphs.",
+      "addition": "Union equality endpoints; restrict a frontier letter by every already decoded or literal-crib peer, before naming; retain exact final equality checks.",
+      "shapes": [
+        "O151",
+        "O133"
+      ],
+      "predicted_gain": "Copied interior components may couple bodies before 83-card naming branches; target >=2/4 recovery at133 where baseline0/4."
+    },
+    {
+      "id": "RELAC",
+      "persona": "Railway interlocking verifier",
+      "novelty": "NEW_SCOPED",
+      "nearest": "1016/1017 late fork and single-return checks;988 matching",
+      "information": "Only the forced opening equalities/fork inequalities and observed ciphertext equality/difference at simultaneous frontiers; all49 E1/W1 mask positions are retained in the ciphertext.",
+      "addition": "Before binding any new glyph, arc-filter candidate letters against every simultaneous body frontier using their current transported reader sites, glyph equality/inequality, and common-prefix/fork letter relations. Iterate to a fixed point. This is earlier propagation of implied constraints, not extra plaintext.",
+      "shapes": [
+        "O151",
+        "O133"
+      ],
+      "predicted_gain": "A return or fork can prune candidate readers without first guessing a naming; target >10x truth-node reduction."
+    },
+    {
+      "id": "ANCHOR8",
+      "persona": "Museum accession-number registrar",
+      "novelty": "NEW_SCOPED",
+      "nearest": "M66 block naming and earlier supplied-key controls",
+      "information": "Compact partial naming prior q[y]=y for public glyph IDs0..7; the remaining75 cards stay freely named. No planted binding is supplied beyond this frozen rule.",
+      "addition": "Initialize these8 fixed legal naming bindings and enforce them on all outputs; generate keys uniformly conditional on the same prior.",
+      "shapes": [
+        "O151",
+        "O133"
+      ],
+      "predicted_gain": "Eight naming anchors replace opening letters; target >=2/4 at133. Cost log2(83 falling8), explicitly a restricted key model."
+    },
+    {
+      "id": "ORDER12",
+      "persona": "Permutation order statistician",
+      "novelty": "NEW_SCOPED",
+      "nearest": "M66 fixed blocks/rotations; no ordered12/free71 prior in named crib-cut inventory",
+      "information": "Compact partial naming prior q[0]<q[1]<...<q[11], with all sites and the remaining71 labels free; cost log2(12!).",
+      "addition": "Filter candidate naming sites by assigned lower/upper ordered labels and unused-site capacity for unassigned ordered labels; reject only impossible order completions.",
+      "shapes": [
+        "O151",
+        "O133"
+      ],
+      "predicted_gain": "Early order bounds shrink the true naming subtree; target >10x truth-node reduction or >=2/4 at133."
+    },
+    {
+      "id": "AFFINE6",
+      "persona": "Permutation order statistician",
+      "novelty": "EXTENSION",
+      "nearest": "historical affine naming; M66 block naming",
+      "information": "Only labels0..5 lie on one nonconstant affine spine q[y]=(a*y+b) mod83; a in1..82,b in0..82, remaining77 labels free. This is a restricted key prior, not inferred Eye structure.",
+      "addition": "When two spine labels are bound determine(a,b); check every bound spine label and constrain subsequent sites. Before two bindings, retain all feasible affine pairs.",
+      "shapes": [
+        "O151",
+        "O133"
+      ],
+      "predicted_gain": "Four dependent naming positions cost no extra guessed letters; target >=2/4 at133."
+    },
+    {
+      "id": "SCATTER",
+      "persona": "Graph rigidity surveyor",
+      "novelty": "EXTENSION",
+      "nearest": "1003/1005 middle/bridge givens and973 ties",
+      "information": "COPY source predicate plus shorter opening prefixes and two exact letters at each body earliest declared observed copied-passage start; bodies3 and5 have no observed copy and use their fixed body midpoint instead. All positions are fixed before generation.",
+      "addition": "Same exact tie consumer with sparse per-position literals. D133 supplies prefixes[20,20,20,1,5,1,16,16,16] plus positions52/53,28/29,33/34,50/51,62/63,61/62,56/57,33/34,32/33 in bodies0..8 respectively=133.",
+      "shapes": [
+        "O151",
+        "D133"
+      ],
+      "predicted_gain": "Move18 literals from openings to copy components, measuring supplied positions and unique tie components separately; target >=2/4 at133. Existing opening menus may have no guesses fitting sparse middle positions."
+    }
   ],
   "pilot_rule": {
-    "seed_base":1018100000,
-    "plants":"two English A27 and two Finnish A30 public-book packets per key prior, no truth key supplied; base source law shared across proposals wherever priors permit",
-    "source":"969 union/copy construction adapted to the committed18 observed passage coordinates, shared reset opening tree and complete49-position24=4!=4=4!=13= E1/W1 mask. All copy/fork/mask conditioning disclosed; source-only exact equality is a hypothesis. Key-conditioned mask completion uses only public-book letters. Every required structure is checked before a call; structure-incompatible cells cannot pass.",
-    "cap_seconds":300,
-    "controls":"12 complete reduced comparisons per proposal against the exact unmodified consumer filtered by the declared extra predicate;3 planted fault types caught per proposal",
-    "negatives":"four distinct wrong cribs and two structural null packets per proposal at its shorter shape; any key fails the proposal; every negative must exhaust empty for gate eligibility",
-    "baseline":"unmodified pinned relation binary, same ciphertext, literal positions, unrestricted naming and full keyword domain; no added source or key predicates",
-    "pass":"at least2/4 exact planted texts at a shape with baseline0/4, or completed truth search with >10x node cut; all controls/required negative calls pass and source has observed structure",
-    "selection":"Shortest passing expanded supplied count; within alphabet choose highest exact recovery count, then lowest summed wall seconds, then proposal order. At most one fresh gate/alphabet, at most two total.",
-    "stage2_deadline_seconds":7200,
-    "scheduling":"Serial, proposal order, shorter shape first then151. Reuse a baseline only for byte-identical ciphertext and literal arrays; retain every actual call. Stop starting calls whose full300-second allowance would cross the Stage2 deadline. Unstarted cells stay TIME_LIMIT/UNKNOWN and cannot pass. No cap shortened or unrun result called empty."
+    "seed_base": 1018100000,
+    "plants": "two English A27 and two Finnish A30 public-book packets per key prior, no truth key supplied; base source law shared across proposals wherever priors permit",
+    "source": "969 union/copy construction adapted to the committed18 observed passage coordinates, shared reset opening tree and complete49-position24=4!=4=4!=13= E1/W1 mask. All copy/fork/mask conditioning disclosed; source-only exact equality is a hypothesis. Key-conditioned mask completion uses only public-book letters. Every required structure is checked before a call; structure-incompatible cells cannot pass.",
+    "cap_seconds": 300,
+    "controls": "12 complete reduced comparisons per proposal against the exact unmodified consumer filtered by the declared extra predicate;3 planted fault types caught per proposal",
+    "negatives": "four distinct wrong cribs and two structural null packets per proposal at its shorter shape; any key fails the proposal; every negative must exhaust empty for gate eligibility",
+    "baseline": "unmodified pinned relation binary, same ciphertext, literal positions, unrestricted naming and full keyword domain; no added source or key predicates",
+    "pass": "at least2/4 exact planted texts at a shape with baseline0/4, or completed truth search with >10x node cut; all controls/required negative calls pass and source has observed structure",
+    "selection": "Shortest passing expanded supplied count; within alphabet choose highest exact recovery count, then lowest summed wall seconds, then proposal order. At most one fresh gate/alphabet, at most two total.",
+    "stage2_deadline_seconds": 7200,
+    "scheduling": "Serial, proposal order, shorter shape first then151. Reuse a baseline only for byte-identical ciphertext and literal arrays; retain every actual call. Stop starting calls whose full300-second allowance would cross the Stage2 deadline. Unstarted cells stay TIME_LIMIT/UNKNOWN and cannot pass. No cap shortened or unrun result called empty."
   }
 }
