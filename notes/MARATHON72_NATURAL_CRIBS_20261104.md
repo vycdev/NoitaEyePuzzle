@@ -1,0 +1,61 @@
+# Marathon 72: natural-source opening-tree cribs — step 1002
+
+No readable Eye text appeared. Readable public-book text appeared only in synthetic controls. The sole admitted A27 Eye menu finished **EYE_EMPTY**; A30 received no owner gate or Eye run because two wrong-entry power calls capped.
+
+Conservative start **2026-11-04 05:35:53 UTC**, lane 3. One serial numerical worker and one library thread; every UTC second, including planning and waiting, is charged as awake and conservative machine time. Four-hour awake and 200-minute machine caps remain in force. Stage boundaries and cell/power checkpoints use only the requested read-only long-job status command; the long-job copy and jl964 paths were untouched. Final delivery accounting is in ACCOUNT1002.json.
+
+Stage 0 pins the original 1000 counter/menu builder, 991/A27 and 993/A30 consumers, separate physical encrypter, 959 null builder and every source used. The 933 packet hash came solely from metadata until Stage 4. The English 1000 menu reproduces byte-for-byte (SHA256 `0793320f9978defb8415e77866ab5a6806d4bc0287ee31e76ebf4f6e715fe2e6`), and its seeded power plant reproduces its ciphertext and recovers all 1,027 characters with one exhaustive physical witness. See [pins](../results/marathon72_1002_20261104/PINS1002.json) and [replay](../results/marathon72_1002_20261104/REPLAY1002.json).
+
+Four unused Marathons 66–71 reasoning personas proposed **15 source texts/passages, nine scoped new crib sources**: comparative cosmogony editor, alchemy manuscript conservator, Lutheran cantor and ritual translation philologist. These are one executor’s roles, not independent reviewers. The 15 proposals use 13 source containers; Genesis and Psalms are two passages of PG10, and the English/Latin Newton tablets are two transcriptions of one manuscript. The nine new passages/editions occupy eight Gutenberg books. Their exact-title/component searches in IDEAS, SOURCES and the research map are retained, with the prior-persona note hashes. No worldwide novelty is claimed. [Proposals](../results/marathon72_1002_20261104/PROPOSALS1002.json) records each reason, alphabet, path, URL, hash and licence. Newton transcriptions remain local under their pinned personal/research-use notice; no full transcription is committed.
+
+PROPOSALS/RULES were pushed as **bcff48b40** before any new count. The representations are R0, the original newline-deleting alphabet filter; R1, NFC lowercase with whitespace runs collapsed before punctuation/outside-letter deletion and edge-space stripping; and R2, letters only. The exact printed-line/sentence/verse-number extractor and chapter/poem boundaries are frozen in code. A27 deliberately drops ä/ö/å rather than transliterating them. All counts use the exact 36-fork tree and [30,30,30,6,11,6,25,25,25] = 188-character crib. Tier A is one passage in increasing order, B is another order in one passage, C uses multiple passages. These are necessary tree tests, not complete cipher fits.
+
+|Source|Representation|Alphabet|Tier A / B / C positional tuples|C bits|Distinct crib strings|
+|---|---|---:|---:|---:|---:|
+|KAL_EN|R0|A27|0 / 0 / 214,156,800|27.674092|486,720|
+|KAL_EN|R0|A30|0 / 0 / 214,156,800|27.674092|486,720|
+|KAL_FI|R1|A27|0 / 0 / 12,728,016|23.601504|831,600|
+|KAL_FI|R2|A27|0 / 0 / 441,216|18.751126|6,480|
+|KAL_FI|R2|A30|0 / 0 / 441,216|18.751126|6,480|
+|KANTELETAR|R2|A30|0 / 0 / 1,816,128|20.792434|14,256|
+
+Of **90 cells**, **six are compatible**: R0 **2/30**, R1 **1/30**, R2 **3/30**. Every nonzero result is tier C; tiers A and B are zero in every cell. The remaining **84 TREE_INCOMPATIBLE** cells have a conditional failing body pair and obstruction in [COUNTS1002](../results/marathon72_1002_20261104/COUNTS1002.json). A three-way fork failure is conditional on its third body, not a claim that an isolated pair alone is impossible. All positional and distinct-string totals have independent weighted-prefix recounts. The nine scoped-new source proposals all fail this exact tree/start/representation menu; that says nothing about other editions, starts or ciphers.
+
+Roles were fixed before yield by the seeded source-ID rule: Finnish Kalevala, Latin Newton and Hiawatha are natural D2 sources. The real cap is 2,000 entries per alphabet and 1,000 per source/representation/alphabet, ordered by tier and source position, then the frozen round robin. A27 contains the unchanged **1,000 English Kalevala R0** entries. A30 contains **998 Kanteletar R2** entries after reserving two natural power truths. Each real entry has one random bijective letter-renaming D1 control, fixing SPACE and preserving every tree equality, inequality and repetition; each arm also has **100 natural D2** entries from the preassigned sources. D1 supplies 100% controls and D2 independently meets the 10% minimum. No decoy book was selected on yield.
+
+The initial menu routine had no branch for an A27 real union consisting only of the mandatory historical block. A disclosed post-census/pre-power amendment reserves its next two canonical distinct source tuples (ranks 1,001/1,002), replacing one entry per power menu; each consumed source menu still has at most 1,000 cribs and the Eye menu is unchanged. An initially incorrect prose summary of the non-R0 counts was corrected before plants; the complete stored census never changed. The amended menu was pushed as **e9b9a97d7**. A first-call duplicate-field recorder error was repaired by reusing the hash-authenticated saved call with the same four sealed plants; it did not cause a rerun or new seed. REPAIRS1002.json retains these and minor environment/cache qualifications.
+
+|Arm|Real / D1 / D2 per sweep|Power exact texts|Decoy keys|Wrong-real caps|Admission|
+|---|---:|---:|---:|---:|---|
+|A4/A27|1,000 / 1,000 / 100|2/2, each 1,027/1,027|0|0|Fresh gate|
+|A4/A30|998 / 998 / 100|2/2, each 1,027/1,027|0|2|Not admitted|
+
+The **8,392-call** power grid produced exactly four full-text witnesses. All **3,996 D1** and **400 D2** calls exhausted empty, validating both decoy laws. All wrong entries yielded zero keys, but two A30 wrong-real calls remain UNKNOWN at the unchanged 60-second cap; they are not rejections and prevent A30 power credit. No D1-only-to-D2 fallback was invoked because D1 produced no key. Every plant’s 36 forks and 18 copied passages passed before solving, and every output was sealed before grading. [Power](../results/marathon72_1002_20261104/POWER1002.json), [price](../results/marathon72_1002_20261104/PRICE1002.json).
+
+The fresh A27 gate and conditional Eye protocols were committed and pushed as **8f37d5d3d** before generating any gate plant. The source books are **PG41302, PG41303, PG41304 and PG41309**, disjoint by book ID and normalized/collapsed hashes from the conservative committed 958–1001 union, including the inherited 977 registry. The closeout audit has zero collisions. Literal public-book windows are joined at disclosed fork/copy seams; they are not claimed to be nine continuous passages. A provisional unneeded Finnish book-reservation branch was removed after A30’s already-recorded power failure; no Finnish gate was generated.
+
+The consumer is the unchanged full-domain A4 action prior with free bijective 83-card naming, A27, nine 933 reset bodies, c0 excluded and every c1-onward value retained. It emits at reader 3a then applies its letter action. No language score, orthography tolerance, alternative frame or naming restriction is used. A complete legal key must decode and independently re-encrypt all nine bodies exactly. The owner threshold remains at least 3/4 with at least 98% correct characters and a legal ciphertext-equivalence certificate for every residual; unique plaintext needs exact recovery. Positive census caps may retain a complete emitted physical witness, but every wrong-entry/null control must exhaust empty.
+
+
+|Eye entry class|Calls|Keys|Caps|Wall seconds|Seconds/entry|
+|---|---:|---:|---:|---:|---:|
+|EYE_real|1,000|0|0|46.511|0.046511|
+|EYE_D1|1,000|0|0|45.579|0.045579|
+|EYE_D2|100|0|0|4.562|0.045618|
+|EYE_NULL_real|4,000|0|0|185.340|0.046335|
+|EYE_NULL_D1|4,000|0|0|183.486|0.045871|
+|EYE_NULL_D2|400|0|0|18.365|0.045912|
+
+The fresh A27 owner gate is **4/4**, with selected character counts **1027/1027, 1027/1027, 1027/1027, 1027/1027**. Its 16,800 calls produced 4 physical witnesses and 1 cap. All wrong entries, D1/D2 controls and the four full matched null sweeps have zero keys and zero caps. One positive census capped after its complete exact physical witness was emitted; the pre-plant rule permits that recovery, without claiming an exhaustive key census. Every selected text re-encrypts exactly; the residual is zero in each exact case. [Gate result](../results/marathon72_1002_20261104/GATE_RESULT1002.json).
+
+Four certified Eye-parent nulls, seeds **1002900000–1002900003**, completed **8,400 calls before the actual menu**. The single A27 Eye sweep then consumed **2,100 entries: 1,000 real, 1,000 D1 and 100 D2**. Overall Eye/null keys **0**, caps **0**; verdict **EYE_EMPTY**. Per-class wall/native seconds and exact counts are in [Eye result](../results/marathon72_1002_20261104/EYE_RESULT1002.json). The original framed packet was opened/authenticated once after the gate; recounts use owned copies. No A30 Eye call occurred. The conditional A1/A30 fallback was not activated because A27 passed and its entries meet the required length.
+
+The final separate recount passes **35,693 calls**, **9 witnesses** and **9,243 independently re-encrypted characters**, retaining **3 total caps: two wrong-real power caps and one positive gate census cap**. Both tiny positional/distinct-string oracles pass, all 90 full tree totals agree, all input/answer/output seals and frozen script/build/source pins pass. The additional independent audit binds **35,692 calls** to their exact frozen parents/menus, checks **8 null certificates**, and reconstructs **4,108 gate plaintext characters** from literal source windows. [Recount](../results/marathon72_1002_20261104/RECOUNT1002.json), [audit](../results/marathon72_1002_20261104/AUDIT1002.json).
+
+All four gate outputs were globally sealed before answer grading. Separation is procedural within the same executor, not OS blindness or an independent human review. No gate threshold, model, menu or budget was tuned after answers or Eye access. The actual English menu covers only its first 1,000 of 486,720 distinct eligible source cribs. Empty/capped finite menus do not exclude the remaining Kalevala entries, arbitrary natural sources, Finnish/English, or the broader cipher family. There is no new cipher SIGNAL, Tier 2 promotion or solved claim.
+
+Only the task report, owned m72_1002 scripts/receipts and notes/pending/step1002_IDEAS_ROWS.md are delivered. Shared ledgers, maps, README, AGENTS and other pending files were not edited. No private fixture/historical Eye answer, game/save/login, package install, external post/contact, unrelated-process intervention, settings or power/event logs were accessed. New surviving bulk/cache/temp files are local under this task’s generated directory; the three briefly misplaced task bytecode files were removed. An explicit own-process nice request was denied by the sandbox; no priority/system change was forced. All helpers completed.
+
+Reproduction: use Python 3.12 and Apple clang++ C++17 in a checkout of the final result commit. The exact command is `/Users/vycdev/eyeloop/venv/bin/python scripts/m72_1002_reproduce.py`. It creates a fresh task-owned generated/reproduction_TIMESTAMP directory, verifies cached/public raw-source hashes, rebuilds the pinned native consumers, reproduces all source counts/menus, and regenerates the historical power/gate controls from frozen seeds. `--prepare-only` stops before those synthetic sweeps. It never reads the Eye packet and earns no new gate credit. The helper was syntax-checked; the executed campaign and separate audits verify its constituent generators, not an additional end-to-end replication run. Changed public snapshots stop by hash rather than silently changing the source. Exact sources, dependencies and seeds are also in GENERATED_MANIFEST1002.json.
+
+NEXT: Freeze 211-character Kanteletar R2 cribs for the A1/A30 consumer and run fresh full-menu power controls.
