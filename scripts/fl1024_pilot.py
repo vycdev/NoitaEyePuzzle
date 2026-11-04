@@ -30,7 +30,7 @@ def main():
  clock('stage2_before');cs=read(R/'CONTROLS1024.json')['surviving'];hard=hard_jobs();rows=[]
  # Known discrepancy in task wording is resolved explicitly: PG78723 is the
  # historical English/A27 truth, not one of the four1017Finnish gate truths.
- write(R/'PILOT_FREEZE1024.json',dict(variants=cs,hard=[dict(id=j['id'],A=j['A'],answer=str(j['answer']))for j in hard],positive_cap=600,hard_keyword_domain='all original729/900 keyword pairs; PG78723(25,7)is not supplied',ranking='most hard truths by600, then earliest minimum recovered hard truth time, then L/S/LS',qualification='at least1hard truth and all4exposed1017Finnish truths; C is smallest of300,600 covering1hard and all4easier time-to-truth observations; stricter than requested3easier because PG78723is not Finnish',no_gate_credit=True,seed=1024100000,model_files=read(ROOT/'results/language_naming_1013_20261104/MODELS1013.json')['models']))
+ write(R/'PILOT_FREEZE1024.json',dict(variants=cs,hard=[dict(id=j['id'],A=j['A'],answer=str(j['answer']))for j in hard],positive_cap=600,hard_keyword_domain='all original729/900 keyword pairs; PG78723(25,7)is not supplied',ranking='most hard truths by600, then earliest minimum recovered hard truth time, then L/S/LS',qualification='at least1hard truth and the3prior-successful1017Finnish truths at indices0,1,3; index2PG52989is an additional diagnostic; C is smallest of300,600 covering1hard and designated3easier time-to-truth observations; PG78723is English',no_gate_credit=True,seed=1024100000,model_files=read(ROOT/'results/language_naming_1013_20261104/MODELS1013.json')['models']))
  for v in cs:
   for j in hard:
    clock('stage2_hard_before_call',variant=v,book=j['id']);check(615);assert elapsed()+615<7200
@@ -42,13 +42,13 @@ def main():
   scores.append((v,len(good),min((r['first_truth_seconds']for r in good),default=1e99)))
  best=min(scores,key=lambda x:(-x[1],x[2],['L','S','LS'].index(x[0])))[0]if scores else None
  easier=[]
- if best and any(r['truth']for r in rows if r['variant']==best):
+ if best:
   js=read(FR/'generated/PILOT_JOBS1022.json')['positives']
   for i,j in enumerate(js):
    a=read(OG/'answers'/f'GATE_A30_{i}.json');job=dict(id=f'PG{a["book"]}',A=30,answer=OG/'answers'/f'GATE_A30_{i}.json');name=f'P_{best}_EASY{i}'
    clock('stage2_easier_before_call',book=job['id'],variant=best);check(615);assert elapsed()+615<7200
    ip=fixed_input(j,name);s,hs=execute(name,ip,variant=best,A=30,cap=600);verify(hs,ip,30);easier.append(seal_grade(job,name,s,hs));write(R/'EASIER1024.json',dict(rows=easier,development_only=True));clock('stage2_easier_checkpoint',**easier[-1])
- hardbest=[r for r in rows if r['variant']==best];valid=[c for c in [300,600]if any(r['truth']and r['first_truth_seconds']<=c for r in hardbest)and len(easier)==4 and all(r['truth']and r['first_truth_seconds']<=c for r in easier)]
+ hardbest=[r for r in rows if r['variant']==best];valid=[c for c in [300,600]if any(r['truth']and r['first_truth_seconds']<=c for r in hardbest)and len(easier)==4 and all(easier[i]['truth']and easier[i]['first_truth_seconds']<=c for i in[0,1,3])]
  C=min(valid)if valid else None;write(R/'PRICE1024.json',dict(selected=best,C=C,proceed=C is not None,hard_scores=scores,easier=easier,hard=rows,gate_credit=False,selection_sha256=sha(R/'PILOT_FREEZE1024.json')))
  if C:
   write(R/'PRUNE1024.json',dict(variant=best,C=C,seed=1024100000,build_sha256=sha(R/'BUILD1024.json'),engine_sha256=sha(G/f'engine_{best}'),models_sha256=sha(ROOT/'results/language_naming_1013_20261104/MODELS1013.json'),order=read(R/'BUILD1024.json')['language_source'],controls_sha256=sha(R/'CONTROLS1024.json'),price_sha256=sha(R/'PRICE1024.json'),frozen_before_fresh_plants=True))

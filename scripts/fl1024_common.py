@@ -1,4 +1,4 @@
-"""Step 1022 puzzle workspace. One serial worker; all elapsed time charged."""
+"""Step 1024 puzzle workspace. One serial worker; all elapsed time charged."""
 import os,sys
 sys.dont_write_bytecode=True
 from pathlib import Path
@@ -42,7 +42,7 @@ def execute(name,ip,variant='BASE',A=27,cap=None,table=None):
  ip=Path(ip);op=G/'outputs'/f'{name}.jsonl';assert not op.exists(),name
  engine=G/('baseline'if variant=='BASE'else f'engine_{variant}')
  start=time.monotonic();a=resource.getrusage(resource.RUSAGE_CHILDREN)
- with ip.open()as fi,op.open('w')as fo:subprocess.run([str(engine),str(table or G/'tables'/f'{A}_M61_A4.actions')]+([] if variant in ['BASE','J'] else [str(ROOT/'results/language_naming_1013_20261104/generated/models'/f'A{A}_order5.bin') if A in [27,30] else '-']),stdin=fi,stdout=fo,check=True,timeout=(cap or float(ip.read_text().split()[4]))+15)
+ with ip.open()as fi,op.open('w')as fo:subprocess.run([str(engine),str(table or G/'tables'/f'{A}_M61_A4.actions')]+([] if variant in ['BASE','J'] else [str(ROOT/'results/language_naming_1013_20261104/generated/models'/f'A{A}_order5.bin') if A in [27,30] and variant!='S' else '-']),stdin=fi,stdout=fo,check=True,timeout=(cap or float(ip.read_text().split()[4]))+15)
  cpu=resource.getrusage(resource.RUSAGE_CHILDREN);raw=records(op);s=raw[-1];hs=[h for h in raw if'q'in h];assert s['summary']and s['hits']==len(hs)
  row=dict(s,name=name,variant=variant,A=A,input=str(ip.relative_to(ROOT)),output=str(op.relative_to(ROOT)),input_sha256=sha(ip),output_sha256=sha(op),wall_seconds=time.monotonic()-start,cpu_seconds=cpu.ru_utime+cpu.ru_stime-a.ru_utime-a.ru_stime)
  append(G/'CALLS1024.jsonl',row);print(name,row['status'],row['nodes'],round(row['wall_seconds'],4),flush=True)

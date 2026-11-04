@@ -1,9 +1,9 @@
 """Committed source-only reservation audit in the three task clones."""
 from fl1024_common import *
 import urllib.request
-CLONES=[Path('/Users/vycdev/code/NoitaEyePuzzle'),OLDROOT,ROOT]
+CLONES=[Path('/Users/vycdev/code')/('NoitaEyePuzzle'if i==1 else f'NoitaEyePuzzle-lane{i}')for i in range(1,16)if(Path('/Users/vycdev/code')/('NoitaEyePuzzle'if i==1 else f'NoitaEyePuzzle-lane{i}')/'.git').exists()]
 def metadata():
- used=set();hashes=set();rows=[];inventory=[]
+ used=set();hashes=set();rows=[];inventory=[];objectmeta={}
  def walk(z,key='',trail=()):
   excluded=any(any(t in k for t in['candidate','excluded','rejected','catalog'])for k in trail+(key,))
   if isinstance(z,dict):
@@ -30,13 +30,16 @@ def metadata():
   for batch_start in range(0,len(selected),64):
    batch=selected[batch_start:batch_start+64];requests=''.join(f'{head}:{n}\n'for n in batch).encode();buf=subprocess.check_output(['git','cat-file','--batch'],cwd=clone,input=requests);pos=0
    for n in batch:
-    e=buf.index(b'\n',pos);header=buf[pos:e].split();assert len(header)==3 and header[1]==b'blob',header;size=int(header[2]);data=buf[e+1:e+1+size];pos=e+1+size+1;assert buf[pos-1:pos]==b'\n';text=data.decode(errors='replace');before=set(used)
+    e=buf.index(b'\n',pos);header=buf[pos:e].split();assert len(header)==3 and header[1]==b'blob',header;size=int(header[2]);data=buf[e+1:e+1+size];pos=e+1+size+1;assert buf[pos-1:pos]==b'\n';before=set(used);oid=header[0].decode();cached=objectmeta.get(oid)
+    if cached is not None:
+     rows.append(dict(clone=str(clone),commit=head,path=n,sha256=cached,new_book_ids=[],duplicate_git_blob=True));continue
+    text=data.decode(errors='replace')
     try:
      if n.endswith('.jsonl'):
       for line in text.splitlines():walk(json.loads(line))
      else:walk(json.loads(text))
     except ValueError:used.update(map(int,re.findall(r'(?i)\bPG\s*[_-]?(\d{1,6})\b',text)))
-    hashes.update(re.findall(r'\b[a-f0-9]{64}\b',text));rows.append(dict(clone=str(clone),commit=head,path=n,sha256=hashlib.sha256(data).hexdigest(),new_book_ids=sorted(used-before)))
+    hashes.update(re.findall(r'\b[a-f0-9]{64}\b',text));objectmeta[oid]=hashlib.sha256(data).hexdigest();rows.append(dict(clone=str(clone),commit=head,path=n,sha256=hashlib.sha256(data).hexdigest(),new_book_ids=sorted(used-before)))
    assert pos==len(buf)
    if batch_start%640==0:print('metadata',clone.name,min(batch_start+64,len(selected)),'/',len(selected),flush=True)
  write(G/'RESERVATION_METADATA1024.json',rows);write(R/'RESERVATION_AUDIT1024.json',dict(inventory=[dict(clone=z['clone'],head=z['head'],files=len(z['paths']),paths_sha256=digest(z['paths']))for z in inventory],metadata_files=len(rows),metadata_manifest_sha256=sha(G/'RESERVATION_METADATA1024.json'),used_book_ids=sorted(used),hash_count=len(hashes),forbidden_inputs_read=False))
@@ -44,7 +47,7 @@ def metadata():
 
 def reserve():
 
- clock('stage3_sources_start');assert read(R/'PRICE1024.json')['proceed'];used,hashes,rows=metadata();books=[]
+ clock('stage3_sources_start');assert read(R/'PRICE1024.json')['proceed'];shutil.copy2(R/'RESERVATION_AUDIT1024.json',R/'RESERVATION_AUDIT_INITIAL1024.json');shutil.copy2(G/'RESERVATION_METADATA1024.json',G/'RESERVATION_METADATA_INITIAL1024.json');used,hashes,rows=metadata();books=[]
  url='https://www.gutenberg.org/browse/languages/fi';raw=urllib.request.urlopen(url,timeout=40).read();ids=list(dict.fromkeys(map(int,re.findall(r'href="/ebooks/(\d+)"',raw.decode()))));random.Random(1024000030).shuffle(ids)
  write(G/'CATALOG1024.json',dict(url=url,seed=1024000030,raw_sha256=hashlib.sha256(raw).hexdigest(),ids=ids))
  for bid in ids:
@@ -59,7 +62,7 @@ def reserve():
   if any(h in hashes for h in hs):continue
   q=G/'books'/f'A30_{bid}.txt';q.write_text(text);title=re.search(r'(?m)^Title:\s*(.*)',raw)
   books.append(dict(A=30,book=bid,title=title[1]if title else'',raw_sha256=hs[0],normalized_sha256=hs[1],collapsed_sha256=hs[2],characters=len(text),path=str(q.relative_to(ROOT)),role='fresh_Finnish_relation_owner_gate',status='reserved'));used.add(bid);hashes.update(hs)
-  write(R/'RESERVATIONS1024.json',dict(seed=1024000030,fresh_books=books,frozen_before_plants=True,metadata_files=len(rows),audit_sha256=sha(R/'RESERVATION_AUDIT1024.json'),catalog_sha256=sha(G/'CATALOG1024.json'),rule='first4 language-verified >20000chars in seeded catalogue excluding committed identities and raw/normalized/collapsed hashes in all3clones; metadata-only reads of1013/1015-1021; concurrent later collisions qualify freshness'))
+  write(R/'RESERVATIONS1024.json',dict(seed=1024000030,fresh_books=books,frozen_before_plants=True,metadata_files=len(rows),audit_sha256=sha(R/'RESERVATION_AUDIT1024.json'),catalog_sha256=sha(G/'CATALOG1024.json'),rule='first4 language-verified >20000chars in seeded catalogue excluding committed identities and raw/normalized/collapsed hashes in all15existingclones; metadata-only reads of1013/1015-1023; concurrent later collisions qualify freshness'))
   print('reserved',bid,books[-1]['title'],flush=True)
   if len(books)==4:break
  assert len(books)==4,'fewer than4unused Finnish books';clock('stage3_sources_done',books=[b['book']for b in books])

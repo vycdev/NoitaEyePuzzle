@@ -8,7 +8,7 @@ from fl1024_null959 import generate,independent_blocks,native_blocks
 def build_nulls():
  clock('stage4_null_builder_before');assert read(R/'GATE_RESULT1024.json')['passed'];checkfreeze();f=read(R/'EYE_RUN1024.json');start=time.monotonic();assert not(R/'EYE_NULL_SEAL1024.json').exists()
  p=OLDROOT/read(OLD/'PINS1017.json')['packet933']['path'];assert sha(p)==f['packet_sha256'];write(R/'EYE_NULL_BUILDER_ACCESS1024.json',dict(utc=datetime.datetime.now(datetime.timezone.utc).isoformat(),source=str(p),purpose='dedicated959nullbuilder only; no consumerconditioning',sha256=sha(p)))
- parent=read(p)['ciphertext'];validate_framing(parent);hits=independent_blocks(parent);assert native_blocks(parent,'938_943')==hits
+ parent=read(p)['ciphertext'];write(G/'EYE_BUILDER_PARENT1024.json',dict(ciphertext=parent));validate_framing(parent);hits=independent_blocks(parent);assert native_blocks(parent,'938_943')==hits
  certs=[];nulls=[]
  for seed in f['null_seeds']:
   null,cert=generate(parent,seed,hits=hits);assert cert['label']=='NULL_CERTIFIED',cert;validate_framing(null);certs.append(cert);nulls.append(null)
