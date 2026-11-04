@@ -18,8 +18,8 @@ def main():
     write(R/'EYE_INPUT_RECEIPT1007.json',dict(sha256=PACKET_SHA,bytes=len(raw),gate_passes=qs,only_frame_authentication=True))
     eng=Native();results=[]
     for j in qs:
-        if elapsed()+5*1200+180>=12900:
-            draft=read(R/'REQUEST_DRAFT_1007.json');draft['deferred'].append(dict(proposal=j,reason='Full worst-case4null+1Eye frozen budget plus reserve does not fit3h35stage deadline. No Eye call.'))
+        if elapsed()+1200+180>=12900:
+            draft=read(R/'REQUEST_DRAFT_1007.json');draft['deferred'].append(dict(proposal=j,reason='The next full1200s frozen call plus reserve does not fit3h35stage deadline. No Eye call.'))
             write(R/'REQUEST_DRAFT_1007.json',draft);results.append(dict(proposal=j,label='EYE_NOT_RUN_TIME_LIMIT',eye_calls=0));continue
         certs=[];null_inputs=[]
         for i in range(4):
@@ -27,10 +27,16 @@ def main():
             independent=certificate(ct,nul,c['permutation']);assert independent['label']=='NULL_CERTIFIED',independent
             name=f'eye_{j:02d}_null_{i}';write(G/'inputs'/f'{name}.json',dict(ciphertext=nul,proposal=j));null_inputs.append((name,nul));certs.append(dict(proposal=j,index=i,seed=seed,independent=independent,builder=c))
         write(R/f'EYE_NULL_CERTIFICATES_{j:02d}_1007.json',dict(rows=certs))
-        nullrows=[eng.run(name,j,nul,1200)for name,nul in null_inputs]
+        nullrows=[]
+        for name,nul in null_inputs:
+            if elapsed()+1200+180>=12900:break
+            nullrows.append(eng.run(name,j,nul,1200))
         write(R/f'EYE_NULL_OUTPUT_SEAL_{j:02d}_1007.json',dict(rows=[dict(name=z['name'],sha256=sha(G/'outputs'/f'{z["name"]}.json'))for z in nullrows],before_eye_search=True))
-        if any(not z['complete']or z['legal_keys']for z in nullrows):
+        if len(nullrows)<4 or any(not z['complete']or z['legal_keys']for z in nullrows):
             results.append(dict(proposal=j,label='EYE_NULL_LOOSE'if any(z['legal_keys']for z in nullrows)else'EYE_NULL_UNRESOLVED',eye_calls=0,null_keys=sum(z['legal_keys']for z in nullrows)));continue
+        if elapsed()+1200+180>=12900:
+            draft=read(R/'REQUEST_DRAFT_1007.json');draft['deferred'].append(dict(proposal=j,reason='Four nulls finished, but the full1200sEye budget plus reserve cannot fit3h35stage deadline. No Eye call.'));write(R/'REQUEST_DRAFT_1007.json',draft)
+            results.append(dict(proposal=j,label='EYE_NOT_RUN_TIME_LIMIT',eye_calls=0));continue
         marker=R/f'EYE_STARTED_{j:02d}_1007.json';assert not marker.exists(),'NO_EYE_CALL_RETRY'
         write(marker,dict(proposal=j,utc=datetime.datetime.now(datetime.timezone.utc).isoformat(),gate_pass=True,nulls_zero=True,whole_domain=freeze['domain'],cap=1200,packet_sha256=PACKET_SHA))
         name=f'eye_{j:02d}';write(G/'inputs'/f'{name}.json',dict(ciphertext=ct,proposal=j));z=eng.run(name,j,ct,1200)
