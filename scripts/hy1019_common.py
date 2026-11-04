@@ -31,7 +31,10 @@ def packet995(path):
  domains=[[int(next(tok))for _ in range(int(next(tok)))]for _ in range(4)];q=[int(next(tok))for _ in range(n)];ct=[];cr=[]
  for _ in range(b):
   length,known=int(next(tok)),int(next(tok));ct.append([int(next(tok))for _ in range(length)]);cr.append([int(next(tok))for _ in range(known)])
- assert not list(tok);return dict(n=n,a=a,ct=ct,cr=cr,cap=cap,limit=limit,en=en,variant=variant,seed=seed,profile=profile,domains=domains,q=q)
+ seeds=[]
+ if variant==5:
+  for _ in range(int(next(tok))):seeds.append(dict(keyword=[int(next(tok)),int(next(tok)),0,0],q=[int(next(tok))for _ in range(n)]))
+ assert not list(tok);return dict(seed_names=seeds,n=n,a=a,ct=ct,cr=cr,cap=cap,limit=limit,en=en,variant=variant,seed=seed,profile=profile,domains=domains,q=q)
 
 def encode995(p,admin=True):
  d=[p['n'],p['a'],len(p['ct']),p['cap'],p['limit'],p['en']]

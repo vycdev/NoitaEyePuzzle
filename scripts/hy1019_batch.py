@@ -8,7 +8,7 @@ class Batch:
   self.p=subprocess.Popen([str(binary or G/'batch_engine'),str(PG/f'A{A}_N{N}.actions'),str(PG/f'models/A{A}_order5.bin')if A in[27,30]else'-'],stdin=subprocess.PIPE,stdout=subprocess.PIPE,stderr=subprocess.PIPE,text=True,bufsize=1)
  def solve(self,name,p,arm):
   assert p['a']==self.A and p['n']==self.N;p=dict(p);p['variant']=arm
-  ip=G/f'inputs/{name}.in';op=G/f'outputs/{name}.jsonl';assert not ip.exists()and not op.exists();ip.write_text(encode995(p));start=time.monotonic();deadline=start+p['cap']+30;self.p.stdin.write(ip.read_text());self.p.stdin.flush();rows=[]
+  ip=G/f'inputs/{name}.in';op=G/f'outputs/{name}.jsonl';assert not ip.exists()and not op.exists();ip.write_text(encode995(p)+(' '.join(map(str,[len(p.get("seed_names",[])),*[z for row in p.get("seed_names",[]) for z in [*row["keyword"][:2],*row["q"]]]]))+'\n' if arm==5 else ''));start=time.monotonic();deadline=start+p['cap']+30;self.p.stdin.write(ip.read_text());self.p.stdin.flush();rows=[]
   with op.open('w')as f:
    while True:
     # readline may already have a buffered following summary after a witness.
