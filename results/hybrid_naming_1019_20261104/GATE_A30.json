@@ -1,0 +1,250 @@
+{
+  "A": 30,
+  "caps": 5,
+  "negative_calls": 8,
+  "negative_empty": 7,
+  "negative_keys": 0,
+  "negative_unresolved": 1,
+  "positive_calls": 4,
+  "positive_passes": 3,
+  "records": [
+    {
+      "A": 30,
+      "caps": 0,
+      "certificate": {
+        "A": 30,
+        "certified": true,
+        "ciphertext_sha256": "1312f9158d3a2dc333e2a23186b6c2d35d11f98198f0f4beaf5f81b8cec839fa",
+        "correct": 1027,
+        "planted_key_sha256": "72fc12d1f0e68023419e6803d17fdf7837fdb6a37100d8d2b9721a58ff1e6160",
+        "planted_reencrypts": true,
+        "reason": "TRIVIAL_PLAINTEXT_CLASS",
+        "residual": [],
+        "selected_key_sha256": "72fc12d1f0e68023419e6803d17fdf7837fdb6a37100d8d2b9721a58ff1e6160",
+        "selected_reencrypts": true,
+        "status": "EXACT",
+        "total": 1027
+      },
+      "first_witness_seconds": 24.0256,
+      "keys": 1,
+      "kind": "plant",
+      "name": "gate_A30_p0_plant",
+      "pass_owner": true,
+      "plant": 0,
+      "seconds": 25.257346291997237,
+      "stage_calls": [
+        "gate_A30_p0_plant_anneal"
+      ],
+      "status": "KEY",
+      "within_budget": true
+    },
+    {
+      "A": 30,
+      "caps": 1,
+      "certificate": {
+        "A": 30,
+        "certified": true,
+        "ciphertext_sha256": "8dba2d835c665faac25dd85cb42115da6c5cbc04ee27d0fcda1d20110e6baa4e",
+        "correct": 1027,
+        "planted_key_sha256": "67767be51e7181eb1f59bfcd3fa36e2f7444e9dd62b9524945c61553bc3df55f",
+        "planted_reencrypts": true,
+        "reason": "TRIVIAL_PLAINTEXT_CLASS",
+        "residual": [],
+        "selected_key_sha256": "67767be51e7181eb1f59bfcd3fa36e2f7444e9dd62b9524945c61553bc3df55f",
+        "selected_reencrypts": true,
+        "status": "EXACT",
+        "total": 1027
+      },
+      "first_witness_seconds": 239.4615,
+      "keys": 1,
+      "kind": "plant",
+      "name": "gate_A30_p1_plant",
+      "pass_owner": true,
+      "plant": 1,
+      "seconds": 239.46974354202393,
+      "stage_calls": [
+        "gate_A30_p1_plant_anneal",
+        "gate_A30_p1_plant_lds"
+      ],
+      "status": "KEY",
+      "within_budget": true
+    },
+    {
+      "A": 30,
+      "caps": 2,
+      "certificate": {
+        "certified": false,
+        "correct": 0,
+        "planted_reencrypts": false,
+        "selected_reencrypts": false,
+        "total": 1027
+      },
+      "first_witness_seconds": null,
+      "keys": 0,
+      "kind": "plant",
+      "name": "gate_A30_p2_plant",
+      "pass_owner": false,
+      "plant": 2,
+      "seconds": 300.0110123329505,
+      "stage_calls": [
+        "gate_A30_p2_plant_anneal",
+        "gate_A30_p2_plant_lds"
+      ],
+      "status": "UNRESOLVED_NO_TEXT",
+      "within_budget": false
+    },
+    {
+      "A": 30,
+      "caps": 0,
+      "certificate": {
+        "A": 30,
+        "certified": true,
+        "ciphertext_sha256": "928a578ca415a3cb92b99caff6292bcfc7fa4240d0618901682d8e40c773fe8f",
+        "correct": 1027,
+        "planted_key_sha256": "ab67665c5a1171e445d202852c93ae0eb603506630c466945473fbd2720d39e9",
+        "planted_reencrypts": true,
+        "reason": "TRIVIAL_PLAINTEXT_CLASS",
+        "residual": [],
+        "selected_key_sha256": "ab67665c5a1171e445d202852c93ae0eb603506630c466945473fbd2720d39e9",
+        "selected_reencrypts": true,
+        "status": "EXACT",
+        "total": 1027
+      },
+      "first_witness_seconds": 4.29635,
+      "keys": 1,
+      "kind": "plant",
+      "name": "gate_A30_p3_plant",
+      "pass_owner": true,
+      "plant": 3,
+      "seconds": 4.300687292008661,
+      "stage_calls": [
+        "gate_A30_p3_plant_anneal"
+      ],
+      "status": "KEY",
+      "within_budget": true
+    },
+    {
+      "A": 30,
+      "caps": 0,
+      "first_witness_seconds": null,
+      "keys": 0,
+      "kind": "wrong",
+      "name": "gate_A30_p0_wrong",
+      "negative_no_key": true,
+      "plant": 0,
+      "seconds": 0.006075375014916062,
+      "stage_calls": [
+        "gate_A30_p0_wrong_anneal"
+      ],
+      "status": "EMPTY"
+    },
+    {
+      "A": 30,
+      "caps": 0,
+      "first_witness_seconds": null,
+      "keys": 0,
+      "kind": "wrong",
+      "name": "gate_A30_p1_wrong",
+      "negative_no_key": true,
+      "plant": 1,
+      "seconds": 0.005594874994130805,
+      "stage_calls": [
+        "gate_A30_p1_wrong_anneal"
+      ],
+      "status": "EMPTY"
+    },
+    {
+      "A": 30,
+      "caps": 0,
+      "first_witness_seconds": null,
+      "keys": 0,
+      "kind": "wrong",
+      "name": "gate_A30_p2_wrong",
+      "negative_no_key": true,
+      "plant": 2,
+      "seconds": 0.005818917008582503,
+      "stage_calls": [
+        "gate_A30_p2_wrong_anneal"
+      ],
+      "status": "EMPTY"
+    },
+    {
+      "A": 30,
+      "caps": 0,
+      "first_witness_seconds": null,
+      "keys": 0,
+      "kind": "wrong",
+      "name": "gate_A30_p3_wrong",
+      "negative_no_key": true,
+      "plant": 3,
+      "seconds": 0.00561787499464117,
+      "stage_calls": [
+        "gate_A30_p3_wrong_anneal"
+      ],
+      "status": "EMPTY"
+    },
+    {
+      "A": 30,
+      "caps": 0,
+      "first_witness_seconds": null,
+      "keys": 0,
+      "kind": "null",
+      "name": "gate_A30_p0_null",
+      "negative_no_key": true,
+      "plant": 0,
+      "seconds": 0.005861083016498014,
+      "stage_calls": [
+        "gate_A30_p0_null_anneal"
+      ],
+      "status": "EMPTY"
+    },
+    {
+      "A": 30,
+      "caps": 2,
+      "first_witness_seconds": null,
+      "keys": 0,
+      "kind": "null",
+      "name": "gate_A30_p1_null",
+      "negative_no_key": true,
+      "plant": 1,
+      "seconds": 300.0109218330181,
+      "stage_calls": [
+        "gate_A30_p1_null_anneal",
+        "gate_A30_p1_null_lds"
+      ],
+      "status": "UNRESOLVED_NO_TEXT"
+    },
+    {
+      "A": 30,
+      "caps": 0,
+      "first_witness_seconds": null,
+      "keys": 0,
+      "kind": "null",
+      "name": "gate_A30_p2_null",
+      "negative_no_key": true,
+      "plant": 2,
+      "seconds": 0.00525316598941572,
+      "stage_calls": [
+        "gate_A30_p2_null_anneal"
+      ],
+      "status": "EMPTY"
+    },
+    {
+      "A": 30,
+      "caps": 0,
+      "first_witness_seconds": null,
+      "keys": 0,
+      "kind": "null",
+      "name": "gate_A30_p3_null",
+      "negative_no_key": true,
+      "plant": 3,
+      "seconds": 0.005863958009285852,
+      "stage_calls": [
+        "gate_A30_p3_null_anneal"
+      ],
+      "status": "EMPTY"
+    }
+  ],
+  "unrun": 0,
+  "verdict": "PASS"
+}
