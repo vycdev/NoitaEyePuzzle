@@ -53,6 +53,11 @@ def main():
  pins=read(R/'PINS1006.json')['pins']
  for p in pins:
   f=Path(p['path']);f=f if f.is_absolute()else ROOT/f;assert f.stat().st_size==p['bytes']and sha(f)==p['sha256'],('PIN_CHANGED',str(f))
+ dep=read(R/'DEPENDENCY_PINS1006.json')
+ for pin in dep['supplemental_dependency_pins']:
+  assert sha(ROOT/pin['path'])==pin['sha256'],('DEPENDENCY_CHANGED',pin['path'])
+ for tab in dep['old_new_tables']:
+  A=tab['A'];assert sha(G/'tables'/f'{A}_M61_A4.actions')==tab['sha256']and sha(ROOT/f'results/tolerant_crib_1001_20261104/generated/tables/{A}_M61_A4.actions')==tab['sha256']
  seals=0;planned_unrun=0;planned={}
  for jp in G.glob('*_jobs.json'):
   for j in read(jp):planned[j['name']]=j
@@ -69,6 +74,6 @@ def main():
    else:d=planned[x['name']];planned_unrun+=1
    assert digest([d['ct'],d['crib']])==x['sha256'];seals+=1
  write(G/'CORRECTED_WITNESSES1006.json',witnesses);write(G/'CALL_RECOUNT1006.json',rows)
- out=dict(status='PASS',total_native_calls=len(rows),ledger_calls=len(logged),stage0_calls=len(meta),unlogged_development_calls=1,stage_counts=dict(counts),valid_physically_reencrypted_witnesses=valid,physical_characters=chars,intentional_budget_invalid_fault_witnesses=intentional,development_invalid_physical_witnesses=devinvalid,paid_correction_coordinates=paid,free_correction_coordinates=free,sealed_output_and_input_records=seals,planned_unrun_seal_records=planned_unrun,pins_unchanged=len(pins),caps=sum(x['status']=='UNKNOWN'for x in rows),native_search_seconds=native_seconds,logged_solver_wall_seconds=sum(s['wall_seconds']for s in logged),logged_child_cpu_seconds=sum(s['cpu_seconds']for s in logged),witness_packet_sha256=sha(G/'CORRECTED_WITNESSES1006.json'),call_recount_sha256=sha(G/'CALL_RECOUNT1006.json'),all_output_files_accounted=True,all_witnesses_physically_checked=True)
+ out=dict(status='PASS',total_native_calls=len(rows),ledger_calls=len(logged),stage0_calls=len(meta),unlogged_development_calls=1,stage_counts=dict(counts),valid_physically_reencrypted_witnesses=valid,physical_characters=chars,intentional_budget_invalid_fault_witnesses=intentional,development_invalid_physical_witnesses=devinvalid,paid_correction_coordinates=paid,free_correction_coordinates=free,sealed_output_and_input_records=seals,planned_unrun_seal_records=planned_unrun,pins_unchanged=len(pins),supplemental_pins_unchanged=len(dep['supplemental_dependency_pins']),complete_action_tables_unchanged=2,caps=sum(x['status']=='UNKNOWN'for x in rows),native_search_seconds=native_seconds,logged_solver_wall_seconds=sum(s['wall_seconds']for s in logged),logged_child_cpu_seconds=sum(s['cpu_seconds']for s in logged),witness_packet_sha256=sha(G/'CORRECTED_WITNESSES1006.json'),call_recount_sha256=sha(G/'CALL_RECOUNT1006.json'),all_output_files_accounted=True,all_witnesses_physically_checked=True)
  write(R/'RECOUNT1006.json',out);clock('stage7_recount_checkpoint',calls=len(rows),witnesses=valid,development_invalid=devinvalid)
 if __name__=='__main__':main()
