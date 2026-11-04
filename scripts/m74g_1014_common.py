@@ -30,7 +30,7 @@ def append(p,x):
 def pattern(x):
  d={};return[d.setdefault(a,len(d))for a in x]
 def elapsed():return(datetime.datetime.now(datetime.timezone.utc)-START).total_seconds()
-MACHINE_ALLOWANCE=0
+MACHINE_ALLOWANCE=120
 def check_new(cap=60,reserve=1500):assert elapsed()+MACHINE_ALLOWANCE+cap+reserve<13800,'230 conservative machine minute ceiling, 25 minute closeout reserve'
 def clock(stage,**kw):
- x=dict(stage=stage,utc=datetime.datetime.now(datetime.timezone.utc).isoformat(),awake_seconds=elapsed(),machine_seconds=elapsed()+MACHINE_ALLOWANCE,accounting='all UTC elapsed serial all-elapsed conservative overlap/setup allowance; at most2workers',**kw);append(R/'CLOCK1014.jsonl',x);print(canon(x),flush=True);return x
+ x=dict(stage=stage,utc=datetime.datetime.now(datetime.timezone.utc).isoformat(),awake_seconds=elapsed(),machine_seconds=elapsed()+MACHINE_ALLOWANCE,accounting='all UTC elapsed plus120seconds conservative helper-overlap/setup charge; at most2workers',**kw);append(R/'CLOCK1014.jsonl',x);print(canon(x),flush=True);return x
