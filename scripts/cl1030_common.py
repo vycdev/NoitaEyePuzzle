@@ -1,3 +1,4 @@
+import sys;sys.dont_write_bytecode=True
 """Step 1027 task-owned puzzle IO and physical checks; serial numerical calls."""
 import os,sys
 sys.dont_write_bytecode=True

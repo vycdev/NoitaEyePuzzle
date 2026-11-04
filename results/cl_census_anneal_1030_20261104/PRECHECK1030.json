@@ -2,5 +2,45 @@
   "status": "INFRASTRUCTURE_ONLY",
   "missing_python_alias": "Use /Users/vycdev/eyeloop/venv/bin/python explicitly",
   "premature_soundness_launch": "Binary did not yet exist while stage0 metadata audit was still running; FileNotFoundError; zero scientific solver calls; rerun after build",
-  "scientific_control_failure": false
+  "scientific_control_failure": false,
+  "cache_correction": {
+    "own_pycache_files_removed": [
+      {
+        "path": "scripts/__pycache__/cl1030_stage0.cpython-312.pyc",
+        "sha256": "54bf216e14612c116fae1dcda055c5d6a521b561dfd9cb7621e7f41f6b074126",
+        "bytes": 9533
+      },
+      {
+        "path": "scripts/__pycache__/cl1030_eye.cpython-312.pyc",
+        "sha256": "cf8fc5da5a3988c932f20599094fc86e2c96b65ed8fc82406430182e3f1c1bc5",
+        "bytes": 14827
+      },
+      {
+        "path": "scripts/__pycache__/cl1030_sources.cpython-312.pyc",
+        "sha256": "8730996b695aa404c1f60087b96d0543ab9022b641fd6ce3de7336efcbad4daf",
+        "bytes": 8475
+      },
+      {
+        "path": "scripts/__pycache__/cl1030_nulls.cpython-312.pyc",
+        "sha256": "43d3703292e2bff7c4b5aa6f7f5afe7454b19ce6180b89f02e54cd2b477d537a",
+        "bytes": 9621
+      },
+      {
+        "path": "scripts/__pycache__/cl1030_census.cpython-312.pyc",
+        "sha256": "a8888921f4e246ad2c46afa9f65043f33e99b457468309960e8f273f80912ea3",
+        "bytes": 6462
+      },
+      {
+        "path": "scripts/__pycache__/cl1030_common.cpython-312.pyc",
+        "sha256": "ea913693425611fc444853ef5400f94189f3aa8691d55b1a6a5cb473390c996a",
+        "bytes": 10704
+      },
+      {
+        "path": "scripts/__pycache__/cl1030_soundness.cpython-312.pyc",
+        "sha256": "406368804ad91fe94c5ae3097be739f3b0bec67243700fc884426ca19eee60cd",
+        "bytes": 6655
+      }
+    ],
+    "rule": "All entrypoints disable bytecode before any task imports; temporary/cache outputs remain under task generated storage. Only new cl1030 bytecode was removed."
+  }
 }

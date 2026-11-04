@@ -1,3 +1,4 @@
+import sys;sys.dont_write_bytecode=True
 """Owner-requested stage checkpoint, restricted to step1030 paths."""
 from cl1030_common import *
 stage=sys.argv[1]

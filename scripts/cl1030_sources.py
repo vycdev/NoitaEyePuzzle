@@ -1,3 +1,4 @@
+import sys;sys.dont_write_bytecode=True
 """Fresh verbatim-window plants, independent implementation of the declared source law."""
 from cl1030_common import *
 GEN=G

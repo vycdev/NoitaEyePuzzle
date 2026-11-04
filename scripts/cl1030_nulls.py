@@ -1,3 +1,4 @@
+import sys;sys.dont_write_bytecode=True
 """Use the frozen public 947/759 null law; independently check its certificate."""
 from cl1030_common import *
 GEN=G

@@ -1,5 +1,7 @@
+import sys;sys.dont_write_bytecode=True
 """Port1013 swap naming annealing into the1027 exact CL subtree."""
 from cl1030_common import *
+clock("stage3_anneal_build_start")
 s=(ROOT/'scripts/cg1027_engine.cpp').read_text().replace('#include <string>','#include <string>\n#include <random>')
 s=s.replace('int arm=0,discrepancy_budget=0;', '''set<vector<int>> emitted;mt19937_64 rng; double anneal_stop=0,anneal_seconds=0,lds_seconds=0;
 uint64_t anneal_evaluations=0,anneal_accepted=0,anneal_restarts=0;

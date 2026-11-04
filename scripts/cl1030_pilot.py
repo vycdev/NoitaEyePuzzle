@@ -1,3 +1,4 @@
+import sys;sys.dont_write_bytecode=True
 """Exposed development power pilot; never owner-gate credit."""
 from cl1030_naming import *
 from concurrent.futures import ThreadPoolExecutor

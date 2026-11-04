@@ -1,3 +1,4 @@
+import sys;sys.dont_write_bytecode=True
 """Frozen complete opening-menu legality enumeration, never language or fitting."""
 from cl1030_census import *
 from cl1030_nulls import null

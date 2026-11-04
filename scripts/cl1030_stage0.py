@@ -1,3 +1,4 @@
+import sys;sys.dont_write_bytecode=True
 from cl1030_common import *
 clock('stage0_start')
 old=read(OLD/'PINS1027.json');assets=[Path(x['path'])for x in old['files']]+[ROOT/'scripts/cg1027_roots.cpp',OG/'root_engine',OLD/'ROOT_CENSUS1027.json',ROOT/'scripts/cg1027_engine.cpp',ROOT/'scripts/cg1027_roots.py',ROOT/'scripts/a30fn993_engine.cpp']

@@ -1,3 +1,4 @@
+import sys;sys.dont_write_bytecode=True
 """Synthetic-only CL naming call boundary and physical replay."""
 from cl1030_common import *
 def naming(name,p,arm,model=True,seed=1030300000):

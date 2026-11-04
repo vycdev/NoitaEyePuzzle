@@ -1,3 +1,4 @@
+import sys;sys.dont_write_bytecode=True
 from cl1030_census import *
 clock('stage1_soundness_start')
 rows=[];truths=[];faults=[]

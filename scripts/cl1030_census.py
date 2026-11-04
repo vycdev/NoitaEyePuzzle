@@ -1,3 +1,4 @@
+import sys;sys.dont_write_bytecode=True
 """No-language CL puzzle legality census; no naming branches or key emission."""
 from cl1030_common import *
 def call(name,p,fault=0):
