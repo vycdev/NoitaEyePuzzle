@@ -12,7 +12,7 @@ def harvest(z,key='',trail=()):
  elif key in {'book','bid','book_id','gutenberg_id','pg_id','ebook_id'}and str(z).isdigit()and 10<int(z)<100000:out.add(int(z))
  return out
 
-def audit():
+def audit(tag=""):
  subprocess.run(['git','-c','pack.threads=1','fetch','origin','main'],check=True)
  specs=[f':(glob)results/*_{step}_*/*.json'for step in[1004,*range(1006,1034)]]
  # These pathspecs exclude generated data and protected aliases before git grep
@@ -23,7 +23,7 @@ def audit():
  heads=[(c,subprocess.check_output(['git','rev-parse','HEAD'],cwd=c,text=True).strip(),'lane_head')for c in clones]
  heads.append((ROOT,subprocess.check_output(['git','rev-parse','origin/main'],text=True).strip(),'origin/main'))
  for clone,head,kind in heads:
-  res=subprocess.run(['git','grep','-Il','-E','"(used_ids|reserved_ids|fresh_books|source_books|book_ids|book|bid|book_id|gutenberg_id|pg_id|ebook_id)"',head,'--',*specs],cwd=clone,text=True,capture_output=True);assert res.returncode in[0,1],res.stderr
+  res=subprocess.run(['git','grep','-Il','-E','"(used_ids|reserved_ids|fresh_books|source_books|book_ids|books|book|bid|book_id|gutenberg_id|pg_id|ebook_id)"',head,'--',*specs],cwd=clone,text=True,capture_output=True);assert res.returncode in[0,1],res.stderr
   names=[]
   for s in res.stdout.splitlines():
    n=s.split(':',1)[1];assert not any(x in n.lower()for x in DENY)
@@ -37,8 +37,8 @@ def audit():
     z=json.loads(raw);cache[h]=harvest(z);hashes.update(re.findall(r'\b[a-f0-9]{64}\b',raw.decode()))
    ids=cache[h];used|=ids;rows.append(dict(clone=str(clone),commit=head,path=n,sha256=h,used_or_reserved_ids=sorted(ids)))
   print('audit',clone.name,kind,len(names),flush=True)
- write(G/'RESERVATION_METADATA1034.json',rows)
- write(R/'RESERVATION_AUDIT1034.json',dict(inventory=inventory,all15laneheads_and_origin=True,steps=[1004,*range(1006,1034)],step1009='no manifest; every matching committed metadata file still included',explicit_used_ids=True,protected_aliases_excluded_before_filename_return=True,metadata_files=len(rows),unique_blobs=len(cache),used_ids=sorted(used),metadata=pin(G/'RESERVATION_METADATA1034.json'),snapshot_only=True))
+ write(G/f'RESERVATION_METADATA{tag}1034.json',rows)
+ write(R/f'RESERVATION_AUDIT{tag}1034.json',dict(inventory=inventory,all15laneheads_and_origin=True,steps=[1004,*range(1006,1034)],step1009='no manifest; every matching committed metadata file still included',explicit_used_ids=True,protected_aliases_excluded_before_filename_return=True,metadata_files=len(rows),unique_blobs=len(cache),used_ids=sorted(used),metadata=pin(G/f'RESERVATION_METADATA{tag}1034.json'),snapshot_only=True))
  return used,hashes
 
 def reserve(used,hashes):
