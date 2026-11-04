@@ -1,9 +1,8 @@
 """One earned Eye puzzle census per fresh gate pass; immutable start markers."""
 from m73_1007_common import *
-from m73_1007_native import Native
+from m73_1007_extended import Native,V
 from m73_1007_nulls import null904
 from m73_1007_nullcert import certificate
-import m73_1007_reference as V
 def main():
     assert (R/'GATE_PUSHED1007.json').exists()
     freeze=read(R/'EYE_FREEZE1007.json');gate=read(R/'GATE1007.json')
@@ -38,7 +37,7 @@ def main():
             draft=read(R/'REQUEST_DRAFT_1007.json');draft['deferred'].append(dict(proposal=j,reason='Four nulls finished, but the full1200sEye budget plus reserve cannot fit3h35stage deadline. No Eye call.'));write(R/'REQUEST_DRAFT_1007.json',draft)
             results.append(dict(proposal=j,label='EYE_NOT_RUN_TIME_LIMIT',eye_calls=0));continue
         marker=R/f'EYE_STARTED_{j:02d}_1007.json';assert not marker.exists(),'NO_EYE_CALL_RETRY'
-        write(marker,dict(proposal=j,utc=datetime.datetime.now(datetime.timezone.utc).isoformat(),gate_pass=True,nulls_zero=True,whole_domain=freeze['domain'],cap=1200,packet_sha256=PACKET_SHA))
+        write(marker,dict(proposal=j,utc=datetime.datetime.now(datetime.timezone.utc).isoformat(),gate_pass=True,nulls_zero=True,whole_domain=freeze['model_domains'][str(j)],cap=1200,packet_sha256=PACKET_SHA))
         name=f'eye_{j:02d}';write(G/'inputs'/f'{name}.json',dict(ciphertext=ct,proposal=j));z=eng.run(name,j,ct,1200)
         write(R/f'EYE_OUTPUT_SEAL_{j:02d}_1007.json',dict(name=name,sha256=sha(G/'outputs'/f'{name}.json')))
         witnesses=[]

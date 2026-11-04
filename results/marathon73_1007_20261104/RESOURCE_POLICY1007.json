@@ -1,0 +1,11 @@
+{
+  "accounting": "CLOCK1007.base is all elapsed time charged as primary worker, including planning/waiting. Add a conservative300seconds for every short overlapping R4/compiler/metadata helper combined; this exceeds their measured tool/stage wall time. Final ACCOUNT1007 reports elapsed+300, also native-call wall sums. At the hard4hawake cap this charge is<=14700seconds<18000.",
+  "all_temp_cache_bulk": "Owned results/marathon73_1007_20261104/generated only; no other clone writes.",
+  "clock_workers_field": "The common clock reports per-process workers=1. It is not a global inventory; this receipt records the brief two-worker extension interval.",
+  "hard_awake_seconds": 14400,
+  "machine_budget_seconds": 18000,
+  "max_active_workers": 2,
+  "primary": "One serial native-census process throughout original pilot, fresh gates and earned Eye runs.",
+  "secondary": "Only R4screen/controls/sealed pilot/preparation and compiler/metadata helpers overlapped the primary. R4numerical calls total<5seconds; no second persistent worker. Controllers waiting for compilers do not count as active numerical workers.",
+  "start_utc": "2026-11-04T08:04:51+00:00"
+}
