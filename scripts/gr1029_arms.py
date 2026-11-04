@@ -24,9 +24,9 @@ def evaluate():
    q=lengths[-1][:]
    for j in e['bodies']:q[j]+=1
    lengths.append(q)
-  pair={}
+  pair={};records=[]
   for arm in ['B','D']:
-   records=[];by_variant={}
+   by_variant={}
    for variant in ['plant','null']:
     c=next(c for c in sealed['records']if c['case']==i and c['arm']==arm and c['variant']==variant)['call'];assert sha(c['output']['path'])==c['output']['sha256']
     allrows=[json.loads(s)for s in Path(c['output']['path']).read_text().splitlines()];level={};step_rows=[]
