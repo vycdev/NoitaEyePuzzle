@@ -24,7 +24,7 @@ def batch(jobs):
     return out
 
 def cribs(p,consumer,aware):
-    if consumer=='tolerant':return p['mapped_crib'if aware else'front_crib']
+    if consumer in ['tolerant','gated']:return p['mapped_crib'if aware else'front_crib']
     original=[row[:]for row in p['exact_front151']]
     if consumer in ['LDS','ANNEAL']:return p['exact_mapped151'if aware else'exact_front151']
     # Relation forms: full188 geometry,14original free positions, as1017.
@@ -58,26 +58,27 @@ def run():
     allrows=[]
     for sid in read(R/'DESIGNS1021.json')['selected_pilots']:
         group=[z for z in plans if z['design']==sid]
-        for consumer in ['tolerant','relation','LDS','ANNEAL']:
+        for consumer in ['gated','relation','LDS','ANNEAL']:
             jobs=[]
             for item in group:
                 p=read(G/'inputs'/(item['tag']+'.json'))
                 for aware in [False,True]:
-                    jobs.append(dict(tag=item['tag']+'_'+consumer+('_aware'if aware else'_front'),consumer=consumer,
+                    label='tolerant'if consumer=='gated'and not aware else consumer
+                    jobs.append(dict(tag=item['tag']+'_'+label+('_aware'if aware else'_front'),consumer=consumer,
                         ct=p['ciphertext'],crib=cribs(p,consumer,aware),A=p['A'],cap=60,limit=1,
-                        e=1 if consumer=='tolerant'else 0,orth=consumer=='tolerant',spec=p['spec']if aware else None,baseline=not aware))
+                        e=1 if consumer in ['tolerant','gated']else 0,orth=consumer in ['tolerant','gated'],spec=p['spec']if aware else None,baseline=not aware))
             rows=batch(jobs);allrows+=rows
             # Run all primary negatives. Additional arms get the same negatives
             # when at least2complete witnesses make a power pass possible.
             hits=sum(bool(z['hits'])for z in rows if z['summary']['tag'].endswith('_aware'))
-            if consumer=='tolerant'or hits>=2:
+            if consumer in ['tolerant','gated']or hits>=2:
                 neg=[]
                 for item in group:
                     p=read(G/'inputs'/(item['tag']+'.json'));n=read(G/'inputs'/(item['tag']+'_null.json'))
                     for kind,ct in [('wrong',p['ciphertext']),('masknull',n['ciphertext'])]:
                         if kind=='wrong':
-                            cr=p['wrong_parameter_crib']if consumer=='tolerant'else [r[:]for r in cribs(p,consumer,True)]
-                            if consumer!='tolerant':
+                            cr=p['wrong_parameter_crib']if consumer in ['tolerant','gated']else [r[:]for r in cribs(p,consumer,True)]
+                            if consumer not in ['tolerant','gated']:
                                 # Same exact sparse crib moved with the declared
                                 # wrong permutation, never answer-derived tuning.
                                 badid={'REV':'BLK4_reverse','COL3_forward':'COL5_forward','RAIL2':'RAIL3','BLK4_reverse':'BLK8_reverse'}[sid]
@@ -86,7 +87,7 @@ def run():
                                 cr=[transform(r,bad)for r in orig]
                         else:cr=cribs(p,consumer,True)
                         neg.append(dict(tag=item['tag']+'_'+consumer+'_'+kind,consumer=consumer,ct=ct,crib=cr,A=p['A'],
-                            cap=60,limit=1,e=1 if consumer=='tolerant'else 0,orth=consumer=='tolerant',spec=p['spec']))
+                            cap=60,limit=1,e=1 if consumer in ['tolerant','gated']else 0,orth=consumer in ['tolerant','gated'],spec=p['spec']))
                 allrows+=batch(neg)
             write(G/'pilot_progress.json',allrows)
     write(G/'pilot_results_sealed.json',allrows)
@@ -105,13 +106,26 @@ def grade():
         p=read(G/'inputs'/(item['tag']+'.json'));ans=read(G/'answers'/(item['tag']+'.json'));A=p['A']
         decoded=decode('M61_A4',ans['w'],ans['q'],p['ciphertext'],A)
         assert decoded==ans['text'];assert encrypt('M61_A4',ans['w'],ans['q'],decoded,A)==p['ciphertext']
-        for consumer in ['tolerant','relation','LDS','ANNEAL']:
+        for consumer in ['gated','relation','LDS','ANNEAL']:
             for aware in [False,True]:
-                tag=item['tag']+'_'+consumer+('_aware'if aware else'_front');r=next(z for z in rows if z['summary']['tag']==tag)
+                label='tolerant'if consumer=='gated'and not aware else consumer
+                tag=item['tag']+'_'+label+('_aware'if aware else'_front');r=next(z for z in rows if z['summary']['tag']==tag)
                 selected=None;cert=None
                 if r['hits']:
                     h=r['hits'][0];w=h.get('w',h.get('keyword'));text=decode('M61_A4',w,h['q'],p['ciphertext'],A)
                     assert text is not None and encrypt('M61_A4',w,h['q'],text,A)==p['ciphertext']
+                    given=cribs(p,consumer,aware)
+                    errors=[]
+                    groups=['vw','ck']+(['aäå','oö']if A==30 else[])
+                    for row,cr in zip(text,given):
+                        error=0
+                        for t,a in enumerate(cr):
+                            if a<0:continue
+                            z=row[t]
+                            free=consumer in ['gated','tolerant']and any(ABC[A][a]in g and ABC[A][z]in g for g in groups)
+                            error+=int(a!=z and not free)
+                        errors.append(error)
+                    assert max(errors)<=(1 if consumer in ['gated','tolerant']else 0)
                     selected=dict(w=w,q=h['q'],text=text);cert=checker.certificate(selected,ans,p['ciphertext'],A)
                 out.append(dict(tag=tag,design=item['design'],consumer=consumer,aware=aware,A=A,
                     passed=bool(cert and checker.passes(cert)),correct=cert['correct']if cert else 0,
@@ -120,20 +134,20 @@ def grade():
                 cr=cribs(p,consumer,aware);bodydepth=[]
                 def cost(a,b):
                     if a<0:return 0
-                    if consumer!='tolerant':return int(a!=b)
+                    if consumer not in ['tolerant','gated']:return int(a!=b)
                     groups=['vw','ck']+(['aäå','oö']if A==30 else[])
                     return int(a!=b and not any(ABC[A][a]in g and ABC[A][b]in g for g in groups))
                 for row,c in zip(decoded,cr):
                     errors=0;first=None
                     for t,(a,b)in enumerate(zip(c,row)):
                         errors+=cost(a,b)
-                        if errors>(1 if consumer=='tolerant'else 0):first=t+1;break
+                        if errors>(1 if consumer in ['tolerant','gated']else 0):first=t+1;break
                     bodydepth.append(first)
                 depths.append(dict(tag=item['tag'],consumer=consumer,aware=aware,physical_first_contradiction=[None]*9,
                     crib_first_contradiction_one_based=bodydepth,original_chars_preserved=ans['original_chars_preserved']))
     cells=[]
     for sid in read(R/'DESIGNS1021.json')['selected_pilots']:
-        for c in ['tolerant','relation','LDS','ANNEAL']:
+        for c in ['gated','relation','LDS','ANNEAL']:
             pos=[z for z in out if z['design']==sid and z['consumer']==c and z['aware']]
             negative=[r['summary']for r in rows if r['summary']['tag'].startswith(sid+'_')and'_'+c+'_'in r['summary']['tag']and r['summary']['tag'].endswith(('_wrong','_masknull'))]
             cells.append(dict(design=sid,consumer=c,aware_passes=sum(z['passed']for z in pos),plants=4,

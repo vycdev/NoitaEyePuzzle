@@ -7,10 +7,11 @@ def call(tag,consumer,ct,crib,A,N=83,cap=60,domains=None,fixed=None,mode=0,limit
     guard(cap)
     ds=domains or [list(range(A)),list(range(A)),[0],[0]]
     q=[-1]*N if fixed is None else fixed
-    binary=('baseline_'if baseline else'')+('language'if consumer in ['LDS','ANNEAL','WHOLE']else consumer)
-    if consumer=='tolerant':args=[N,A,len(ct),A,cap,limit,mode,0,-1,e,int(orth)]
+    binary=('baseline_'if baseline else'')+('whole'if consumer=='WHOLE'else'language'if consumer in ['LDS','ANNEAL']else consumer)
+    if consumer=='gated'and baseline:binary='baseline_tolerant'
+    if consumer in ['tolerant','gated']:args=[N,A,len(ct),A,cap,limit,mode,0,-1,e,int(orth)]
     elif consumer=='relation':args=[N,A,len(ct),A,cap,limit,mode,0,-1,28 if len(ct)==9 else -1]
-    else:args=[N,A,len(ct),cap,limit,mode,(1 if consumer=='LDS'else 2)if arm is None else arm,1021030000+sum(map(ord,tag)),0]
+    else:args=[N,A,len(ct),cap,limit,mode,(1 if consumer=='LDS'else 4 if consumer=='WHOLE'else 2)if arm is None else arm,1021030000+sum(map(ord,tag)),0]
     for d in ds:args +=[len(d),*d]
     args+=q
     for b,c in zip(ct,crib):args +=[len(b),len(c),*b,*c]
