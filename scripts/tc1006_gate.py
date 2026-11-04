@@ -12,7 +12,7 @@ def freeze():
  (R/'EYE_RUN1006.md').write_text('# Frozen tolerant Eye run1006\n\n'+json.dumps({k:frozen[k]for k in ['cells','model','framing','orthography','orthography_sha256','cap_seconds','witness_limit','selection','gate_rule','seeds','menus','eye','per_eye_arm_budget_seconds','eye_arm_budget_includes','task_budget','engine_sha256','binary_sha256','procedural_sealing']},sort_keys=True,indent=2)+'\n')
  clock('stage5_freeze_checkpoint',cells=cells)
 def checkfreeze():
- f=read(R/'FREEZE1006.json');assert read(R/'FREEZE_PUSHED1006.json')['pushed'];assert not read(R/'FRESHNESS_CLOSE1006.json')['collisions'];assert sha(ROOT/'scripts/tc1006_engine.cpp')==f['engine_sha256']and sha(G/'engine')==f['binary_sha256'];assert sha(R/'SOURCES1006.json')==f['source_sha256']
+ f=read(R/'FREEZE1006.json');receipt=read(R/'FREEZE_PUSHED1006.json');assert receipt['pushed']and receipt['freeze_sha256']==sha(R/'FREEZE1006.json');assert not read(R/'FRESHNESS_CLOSE1006.json')['collisions'];assert sha(ROOT/'scripts/tc1006_engine.cpp')==f['engine_sha256']and sha(G/'engine')==f['binary_sha256'];assert sha(R/'SOURCES1006.json')==f['source_sha256']
  for p,h in f['scripts'].items():assert sha(ROOT/p)==h,('FROZEN_SCRIPT_CHANGED',p)
  return f
 def truecrib(base,A,e,seed):
