@@ -1,0 +1,107 @@
+{
+  "before_pilot_generation": true,
+  "binaries": {
+    "commands": [
+      [
+        "clang++",
+        "-O3",
+        "-std=c++17",
+        "-dynamiclib",
+        "scripts/m73_1007_engine.cpp",
+        "-o",
+        "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/marathon73_1007_20261104/generated/engine.dylib"
+      ],
+      [
+        "clang++",
+        "-O3",
+        "-std=c++17",
+        "-dynamiclib",
+        "scripts/m73_1007_null_kernel.cpp",
+        "scripts/m73_1007_null_detect.cpp",
+        "-o",
+        "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/marathon73_1007_20261104/generated/null.dylib"
+      ]
+    ],
+    "compiler": "Apple clang version 21.0.0 (clang-2100.3.34.2)\nTarget: arm64-apple-darwin27.0.0\nThread model: posix\nInstalledDir: /Library/Developer/CommandLineTools/usr/bin\n",
+    "rows": [
+      {
+        "bytes": 33856,
+        "path": "results/marathon73_1007_20261104/generated/engine.dylib",
+        "sha256": "5c3fe165354c505ef0da85ee778c7ae63e174f277ecd787f1428cd700c540e30"
+      },
+      {
+        "bytes": 53608,
+        "path": "results/marathon73_1007_20261104/generated/null.dylib",
+        "sha256": "650f0265d1414ed55dc268afe06a6502d8103da9197911f11a94dc029557dd3e"
+      }
+    ]
+  },
+  "books": [
+    4980,
+    2917
+  ],
+  "calls": "2plants/2matched-null calls per compatible proposal, entire11,119,?nominal domain; no best-of-seeds replacement.",
+  "domain": 11118887334,
+  "files": {
+    "scripts/m73_1007_build.py": "a41e2400eb2cd0d965ef42dca47f6df94a34bfa809654c2b6223ac66fb957554",
+    "scripts/m73_1007_campaign.py": "39a0765ee2e32d17a21b5114660567b01b55296e00e66361c5f83337d5e9f3c6",
+    "scripts/m73_1007_common.py": "bfae18ad6e20dcdc3a80f7a45d7c88c2a7cddf1bf36d1ba228484ef7b7bb51f0",
+    "scripts/m73_1007_controls.py": "c98bed6007d23cd28040fc62bdc319bc934695ed2282fc60cc104627644f523a",
+    "scripts/m73_1007_engine.cpp": "ab8a04aa1e2f07a62856d6ab3c15f72d053f47d9f304856ae0b12e6eb64e9938",
+    "scripts/m73_1007_models.py": "3ac2d02b738a12a41a6946fb80fd547646b60145c1e541d5039181ebfface384",
+    "scripts/m73_1007_native.py": "9aa68c16375b1f53769effc390332b14661baffa87e2385134663abb9db0e147",
+    "scripts/m73_1007_null_detect.cpp": "3a7c2c62dc7c626ec26f8af905704779dce389f84d1723d6218f81800a4d2084",
+    "scripts/m73_1007_null_kernel.cpp": "8c839fda1df45b95fcb9128424f4b3a4e7b047c21d52cbc9b016c4731776a356",
+    "scripts/m73_1007_nullcert.py": "9759df9239b32de47ffd737e38ac2f0d160e2194aabf9dc9d061bedcf724bfb6",
+    "scripts/m73_1007_nulls.py": "55faa47e3514382553892e4e23077d8bea3549c2c98ee35c11277cb18c2bab7a",
+    "scripts/m73_1007_precheck.py": "8ab54473c5eef110a2f2a3fe52e7a260e1c2c3dc84a3a0ca8b6fc210b394f0ed",
+    "scripts/m73_1007_prepare.py": "b44dcc57c39ce766982b76e56d29d5c3d1d81db419db959efd9dd4719d91dcad",
+    "scripts/m73_1007_proposals.py": "6e9313cbc9eb1ffddbefbfefe830256d1c1eae23f2173176f8b92f2ca0e910d2",
+    "scripts/m73_1007_reference.py": "4d9e82d632733f060bf8656a8caa2b9b6b9650c952b44564536e6fd0d1e1894d",
+    "scripts/m73_1007_source.py": "18e55c4f8369a39bf144739926aa79f1ca000c213c6544209f83dc980da54812",
+    "scripts/m73_1007_sources.py": "a242781b458a6ff8132829d965d5c641db285caeacc2eebf54b6c51330f010bd"
+  },
+  "language": {
+    "formula": "Integer round(1e6*ln((count_trigram+.1)/(count_context+2.7))); each reset begins two SPACE context symbols; all1027positions scored. Highest complete legal score; tie smallest key. Same table for every model and stage.",
+    "sha256": "5091187e5cd22fa7cf3b219ad3d68d349af109e408e88e36f2739a59f2990f1f",
+    "source_id_or_offset_to_solver": false,
+    "training_books": [
+      {
+        "alphabet": "A27",
+        "book": 4980,
+        "characters": 113761,
+        "path": "results/marathon73_1007_20261104/generated/books/A27_4980.txt",
+        "role": "screen/pilot/train only; not fresh gate",
+        "sha256": "3f400b80573fd186ebb1b403c10bd53381671ed8204220e80c6539a8b1ab4cba"
+      },
+      {
+        "alphabet": "A27",
+        "book": 2917,
+        "characters": 122733,
+        "path": "results/marathon73_1007_20261104/generated/books/A27_2917.txt",
+        "role": "screen/pilot/train only; not fresh gate",
+        "sha256": "660d38a748a4bd3414372e6a817ae2d5d3aaaf93a0f7ca759cfa6ac249f8141a"
+      }
+    ],
+    "trigrams": 19683
+  },
+  "proposals": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    10
+  ],
+  "qualification": "2/2 recover >=98% with complete legal keys and independent exact all-message re-encryption for every residual; both nulls exhaust zero legal keys. Unique plaintext requires exact. All28outputs sealed before any answer.",
+  "seconds_per_call": 1200,
+  "seeds": {
+    "key": "1007210000+10*j+i",
+    "null": "1007220000+10*j+i",
+    "source": "1007200000+10*j+i",
+    "source_feasibility": "At most32 source-only attempts +1000*attempt, all failures retained; no encrypted packet redraw."
+  },
+  "selection": "Highest frozen training trigram score over complete legal keys; exact integer ties choose lowest numeric key. Retain best8witnesses and exact full legal-key count; never project illegal outputs.",
+  "separation": "Separate processes/invocations; input-only consumer never opens answers or source windows. Same executor, no OS or independent-human blindness."
+}

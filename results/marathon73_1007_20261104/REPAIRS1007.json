@@ -1,0 +1,27 @@
+{
+  "rows": [
+    {
+      "error": "The optimized census unnecessarily required all first glyphs to match. Random full-packet controls have independent body first letters. Its literal codec and the independent oracle disagreed with the optimized subdomain census.",
+      "failed_call": "set_00",
+      "failed_output_sha256": "8f8203ad443950017b97a00988b9526472be024592b18be6a30b9fe653bbd74a",
+      "gate_earned": false,
+      "old_binary_sha256": "953680b614dcbf91ed15af68b8c6760918da8e52a81bc735996b63f0248d719d",
+      "old_engine_source_sha256": "b08aaffeac40e5c22198bd32c339098b6da0745114f587696f50129314bfb469",
+      "repair": "Remove the unnecessary shared-first-glyph restriction and decode each body initial letter from its own glyph and common q; keep all existing controls and add versioned rerun outputs. No pilot/gate/Eye plant yet.",
+      "revalidation": "PASS: all7survivors,28full-size roundtrips,28contiguous exact sets,7Cartesian exact sets,21/21faults; new versioned set outputs preserve the failed original.",
+      "stage": "pre-pilot finite set control"
+    },
+    {
+      "error": "Initial campaign syntax omitted spaces in conditional else4/else0 tokens; corrected before freeze/generation. A first solve invocation was then attempted while generation was still running; it failed before loading any packet because the cohort manifest did not yet exist.",
+      "repair": "Wait for owned generator completion, then run the unchanged input-only consumer once per packet. No decode call, answer reveal, seed or plant was repeated. Preserve both logs.",
+      "scientific_settings_changed": false,
+      "stage": "prepilot orchestration"
+    },
+    {
+      "error": "PILOT_FREEZE1007.calls prose contains11,119,? placeholder; its domain integer and every implementation/input domain are the exact11118887334. Frozen JSON preserved.",
+      "repair": "Exact integer remains authoritative; later gate and Eye protocols spell it out.",
+      "scientific_settings_changed": false,
+      "stage": "pilot freeze prose"
+    }
+  ]
+}

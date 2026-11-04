@@ -1,0 +1,36 @@
+{
+  "commands": [
+    [
+      "clang++",
+      "-O3",
+      "-std=c++17",
+      "-dynamiclib",
+      "scripts/m73_1007_engine.cpp",
+      "-o",
+      "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/marathon73_1007_20261104/generated/engine.dylib"
+    ],
+    [
+      "clang++",
+      "-O3",
+      "-std=c++17",
+      "-dynamiclib",
+      "scripts/m73_1007_null_kernel.cpp",
+      "scripts/m73_1007_null_detect.cpp",
+      "-o",
+      "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/marathon73_1007_20261104/generated/null.dylib"
+    ]
+  ],
+  "compiler": "Apple clang version 21.0.0 (clang-2100.3.34.2)\nTarget: arm64-apple-darwin27.0.0\nThread model: posix\nInstalledDir: /Library/Developer/CommandLineTools/usr/bin\n",
+  "rows": [
+    {
+      "bytes": 33856,
+      "path": "results/marathon73_1007_20261104/generated/engine.dylib",
+      "sha256": "5c3fe165354c505ef0da85ee778c7ae63e174f277ecd787f1428cd700c540e30"
+    },
+    {
+      "bytes": 53608,
+      "path": "results/marathon73_1007_20261104/generated/null.dylib",
+      "sha256": "650f0265d1414ed55dc268afe06a6502d8103da9197911f11a94dc029557dd3e"
+    }
+  ]
+}
