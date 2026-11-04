@@ -18,7 +18,7 @@ def metadata(obj):
    hashes.update(re.findall(r'(?<![0-9a-f])[0-9a-f]{64}(?![0-9a-f])',z));ids.update(map(int,re.findall(r'(?:/ebooks/|/epub/|(?:text|pg|A27_|A30_))(\d{3,6})',z)))
  walk(obj);return ids,hashes
 
-def inventory():
+def inventory(suffix=""):
  rows=[];ids=set();hashes=set();filtered=0
  for root in [LANE1,LANE2,ROOT]:
   # Owner explicitly requests all source manifests across these three clones.
@@ -31,7 +31,7 @@ def inventory():
    if len(Path(p).parts)!=3 or p.startswith('results/language_naming_1013_'):continue
    if (root/p).is_file():allowed.append(p)
   # Write exact input allowlist before reading the selected content.
-  write(G/f'source_allowlist_{root.name}.json',dict(root=str(root),paths=allowed,forbidden_names_filtered_before_content=True))
+  write(G/f'source_allowlist_{root.name}{suffix}.json',dict(root=str(root),paths=allowed,forbidden_names_filtered_before_content=True))
   for p in allowed:
    raw=(root/p).read_bytes()
    try:obj=json.loads(raw)
@@ -40,7 +40,7 @@ def inventory():
  reg=read(ROOT/'results/fn_beam_977_20261103/SOURCE_FREEZE.json');ids.update(reg['excluded_ids']);hashes.update(reg['excluded_hashes'])
  # Published permitted1012 report explicitly exports these consumed pilot IDs.
  ids.update([76985,78723,77114,57717])
- write(G/'source_inventory.json',dict(rows=rows,excluded_ids=sorted(ids),excluded_hashes=sorted(hashes)))
+ write(G/('source_inventory'+suffix+'.json'),dict(rows=rows,excluded_ids=sorted(ids),excluded_hashes=sorted(hashes)))
  return ids,hashes,rows,filtered
 
 def main():
@@ -66,6 +66,6 @@ def main():
    except Exception as e:rejected.append(dict(A=A,book=bid,reason=str(e)))
    if sum(x['A']==A for x in chosen)==2:break
   assert sum(x['A']==A for x in chosen)==2,'PUBLIC_SOURCE_UNAVAILABLE'
- write(R/'SOURCES1013.json',dict(chosen=chosen,rejected=rejected,metadata_manifests=len(rows),source_inventory_sha256=sha(G/'source_inventory.json'),disjoint_from_permitted_manifests=True,unavailable_forbidden_reservations=True,gate_freshness_credit=False))
+ write(R/'SOURCES1013.json',dict(chosen=chosen,rejected=rejected,metadata_manifests=len(rows),source_inventory_sha256=sha(G/('source_inventory'+suffix+'.json')),disjoint_from_permitted_manifests=True,unavailable_forbidden_reservations=True,gate_freshness_credit=False))
  clock('stage2_sources_complete',books=[x['book']for x in chosen],qualification='Forbidden reservation provenance unresolved')
 if __name__=='__main__':main()

@@ -86,7 +86,7 @@ def grade():
   ratios.append(dict(plant=i,ratio=b['nodes_to_truth']/l['nodes_to_truth']if b['nodes_to_truth']and l['nodes_to_truth']else None,censored=b['nodes_to_truth']is None or l['nodes_to_truth']is None))
  passed=[arm for arm in [1,2]if counts[str(arm)]>=2]
  if any(x['ratio']is not None and x['ratio']>10 for x in ratios)and 1 not in passed:passed.append(1)
- write(R/'PILOT1013.json',dict(rows=allrows,truth_counts=counts,node_ratios=ratios,passing_arms=passed,pilot_label='PASS'if passed else'POWERLESS',full_required_freshness='BLOCKED_FORBIDDEN_RESERVATIONS',gates_authorized=False))
+ write(R/'PILOT1013.json',dict(rows=allrows,truth_counts=counts,node_ratios=ratios,passing_arms=passed,pilot_label='PASS'if passed else'POWERLESS',full_required_freshness=('SOURCE_IDS_RELEASED_AND_PUBLIC_HASHES_REBUILT'if(R/'RESERVATION_RESOLUTION1013.json').exists()else'BLOCKED_FORBIDDEN_RESERVATIONS'),gates_authorized=False))
  seal('TRACE_OUTPUT_SEAL1013.json',trace_sums);clock('stage2_complete',truth_counts=counts,passing_arms=passed)
 if __name__=='__main__':
  {'generate':generate,'run':run,'grade':grade}[sys.argv[1]]()

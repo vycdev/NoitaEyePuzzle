@@ -82,11 +82,24 @@ def main():
   assert found==r['truth_found'];grades.append(dict(plant=r['plant'],arm=r['arm'],truth_found=found))
  gatefiles=[p for p in [R/'GATE1013.md',R/'EYE_RUN1013.md']if p.exists()]
  # Protocol absence and zero call classifications are checked independently.
- assert not any('gate'in r['name'].lower()or'eye'in r['name'].lower()or'null'in r['name'].lower()for r in calls)
+ assert not any('gate'in r['name'].lower()or'eye'in r['name'].lower()for r in calls)
+ ladder_rows=[]
+ if(R/'LADDER1013.json').exists():
+  for cell in read(R/'LADDER1013.json')['cells']:
+   for verdict in cell['calls']:
+    if verdict['status'].startswith('NOT_'):continue
+    name=verdict['name'];N,A,B,cap,limit,en,arm,ds,fixed,ct,cr=parse(G/f'inputs/{name}.in');raw=[json.loads(z)for z in(G/f'outputs/{name}.jsonl').read_text().splitlines()];summary=raw[-1]
+    assert summary['status']==verdict['status']and summary['keys']==verdict['keys']
+    if verdict['kind']=='plant':
+     ans=read(G/f'answers/ladder_A{A}_p{verdict["plant"]}.json');hs=[h for h in raw[:-1]if h['type']=='witness'];t=PH.decode('M61_A4',hs[0]['keyword'],hs[0]['q'],ct,A)if hs else None;correct=sum(x==y for a,b in zip(t,ans['text'])for x,y in zip(a,b))if t else 0
+     cert=t is not None and all(j==0 for a,b in zip(t,ans['text'])for j,(x,y)in enumerate(zip(a,b))if x!=y)
+     assert verdict['pass_owner']==(correct>=1007 and cert)
+    else:assert verdict['negative_pass']==(summary['status']=='EMPTY'and summary['keys']==0)
+    rec=next(s for s in calls if s['name']==name);assert sha(G/f'outputs/{name}.jsonl')==rec['output_sha256'];ladder_rows.append(dict(name=name,status=verdict['status'],kind=verdict['kind'],verdict_agrees=True))
  pins=0
  for p in read(R/'PINS1013.json')['files']:
   if p.get('hash_only'):continue
   path=Path(p['path']);path=path if path.is_absolute()else ROOT/path;assert sha(path)==p['sha256'];pins+=1
- write((G/('recount_replay_'+datetime.datetime.now(datetime.timezone.utc).strftime('%Y%m%dT%H%M%S')+'.json')if '--offline'in sys.argv else R/'RECOUNT1013.json'),dict(status='PASS',new_calls=len(calls),historical_replays=2,total_calls=len(calls)+2,witness_records=witness_count,physically_reencrypted_characters=totalchars,output_seal_entries=seals,historical_non_Eye_pins_unchanged=pins,gate_calls=0,Eye_calls=0,Eye_parent_null_calls=0,Eye_keys=0,Eye_caps=0,grades=grades,calls=rows,procedural_separation='Separate code/parser/physical formulas; same executor. No search or campaign imports.'))
+ write((G/('recount_replay_'+datetime.datetime.now(datetime.timezone.utc).strftime('%Y%m%dT%H%M%S')+'.json')if '--offline'in sys.argv else R/'RECOUNT1013.json'),dict(status='PASS',new_calls=len(calls),historical_replays=2,total_calls=len(calls)+2,witness_records=witness_count,physically_reencrypted_characters=totalchars,output_seal_entries=seals,historical_non_Eye_pins_unchanged=pins,gate_calls=0,Eye_calls=0,Eye_parent_null_calls=0,Eye_keys=0,Eye_caps=0,grades=grades,ladder_verdicts=ladder_rows,synthetic_structural_null_calls=sum('_null'in r['name']for r in calls),calls=rows,procedural_separation='Separate code/parser/physical formulas; same executor. No search or campaign imports.'))
  checkpoint('stage6_recount_complete',calls=len(calls)+2,witness_records=witness_count)
 if __name__=='__main__':main()
