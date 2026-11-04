@@ -1,0 +1,59 @@
+{
+  "baseline": "unchanged byte-pinned1017consumer",
+  "build_sha256": "75a080b27727156cb2e446eaaf8edeaf203197c809fe5bd0311df8e4c78d84ce",
+  "cap_seconds": 300,
+  "engine_sha256": {
+    "J": "0fc36c5dcc1209d27d6b8d73364813c67f2d4eb50af2fc45028b97c679f13146",
+    "R": "2e3b8dd70a2f72fcb6f4ee49cff98a299dc959ae7b48de49f63ae6785691168c",
+    "RJ": "4600727deddf8d496038945b00b73d4fc9cad9ddd88fe8feb5b7234f87f06014"
+  },
+  "gate_credit": false,
+  "input_order": "20 negatives then four positives then one restricted profile, serial by baseline/R/J/RJ",
+  "negative_names": [
+    "GATE_A30_p0_m002",
+    "GATE_A30_p0_m015",
+    "GATE_A30_p0_m022",
+    "GATE_A30_n2_1_m320",
+    "GATE_A30_n0_1_m052",
+    "GATE_A30_p0_m024",
+    "GATE_A30_p2_m320",
+    "GATE_A30_n1_1_m285",
+    "GATE_A30_p1_m169",
+    "GATE_A30_n3_1_m143",
+    "GATE_A30_n1_0_m041",
+    "GATE_A30_n1_1_m173",
+    "GATE_A30_n1_1_m253",
+    "GATE_A30_n0_0_m024",
+    "GATE_A30_n3_1_m079",
+    "GATE_A30_n2_0_m203",
+    "GATE_A30_n1_0_m311",
+    "GATE_A30_p0_m178",
+    "GATE_A30_n2_1_m077",
+    "GATE_A30_p1_m382"
+  ],
+  "pilot_development_only": true,
+  "positive_names": [
+    "GATE_A30_p0_m268",
+    "GATE_A30_p1_m173",
+    "GATE_A30_p2_m063",
+    "GATE_A30_p3_m102"
+  ],
+  "preparation": "rebuild exposed1017Finnish packets and 8matched nulls once with their frozen books and seeds; common cost charged to each variant",
+  "profile": {
+    "A": 27,
+    "book": 78723,
+    "cap_seconds": 30,
+    "keyword": [
+      25,
+      7
+    ]
+  },
+  "selection": "minimum projected total seconds = sum(4 positive wallseconds)+248*mean(20 negative wallseconds)+measured development preparation seconds; ties exact then R,J,RJ; censored or nonempty negative means infinity; at least2/4truth recoveries within300seconds and projection<=2700 required",
+  "source_sha256": "612946e67677092829e586113905d20594ce6b79c71329dcc07faf2794847e20",
+  "stage_deadline_awake_seconds": 6000,
+  "variants": [
+    "R",
+    "J",
+    "RJ"
+  ]
+}
