@@ -69,7 +69,7 @@ def main():
  for h in read(G/'outputs/replay1004.json')['witnesses']:
   assert PH.encrypt('M61_A4',h['word'],h['q'],h['text'],A)==ct;assert all(t[:len(c)]==c for t,c in zip(h['text'],cr));totalchars+=sum(map(len,h['text']));witness_count+=1
  seals=0
- for filename in ['CONTROLS_OUTPUT_SEAL1013.json','BASELINE_CONTROLS_OUTPUT_SEAL1013.json','PILOT_OUTPUT_SEAL1013.json','TRACE_OUTPUT_SEAL1013.json','FINAL_NAMING_VALIDATION_SEAL1013.json']:
+ for filename in ['CONTROLS_OUTPUT_SEAL1013.json','BASELINE_CONTROLS_OUTPUT_SEAL1013.json','PILOT_OUTPUT_SEAL1013.json','TRACE_OUTPUT_SEAL1013.json','FINAL_NAMING_VALIDATION_SEAL1013.json']+[p.name for p in [R/'LADDER_OUTPUT_SEAL1013.json',R/'BATCH_CONTROLS_SEAL1013.json',R/'KILL_RESUME_OUTPUT_SEAL1013.json',R/'PRICE_OUTPUT_SEAL1013.json',R/'GATE_OUTPUT_SEAL1013.json']if p.exists()]:
   for rec in read(R/filename)['outputs']:
    assert sha(G/f'outputs/{rec["name"]}.jsonl')==rec['sha256'];seals+=1
  pilot=read(R/'PILOT1013.json');grades=[]
@@ -82,7 +82,7 @@ def main():
   assert found==r['truth_found'];grades.append(dict(plant=r['plant'],arm=r['arm'],truth_found=found))
  gatefiles=[p for p in [R/'GATE1013.md',R/'EYE_RUN1013.md']if p.exists()]
  # Protocol absence and zero call classifications are checked independently.
- assert not any('gate'in r['name'].lower()or'eye'in r['name'].lower()for r in calls)
+ assert all(r['name'].startswith(('gate_','eye_','control_','price_','ladder_','pilot_','trace_','verify_'))for r in calls)
  ladder_rows=[]
  if(R/'LADDER1013.json').exists():
   for cell in read(R/'LADDER1013.json')['cells']:
@@ -96,10 +96,21 @@ def main():
      assert verdict['pass_owner']==(correct>=1007 and cert)
     else:assert verdict['negative_pass']==(summary['status']=='EMPTY'and summary['keys']==0)
     rec=next(s for s in calls if s['name']==name);assert sha(G/f'outputs/{name}.jsonl')==rec['output_sha256'];ladder_rows.append(dict(name=name,status=verdict['status'],kind=verdict['kind'],verdict_agrees=True))
+ gate_verdicts=[]
+ if(R/'GATE_RESULTS1013.json').exists():
+  for g in read(R/'GATE_RESULTS1013.json')['grades']:
+   passed=0
+   for positive in g['positives']:
+    if positive['status'].startswith('NOT_')if 'status'in positive else False:continue
+    name=f'gate_A{g["A"]}_p{positive["plant"]}_plant';N,A,B,cap,limit,en,arm,ds,fixed,ct,cr=parse(G/f'inputs/{name}.in');raw=[json.loads(z)for z in(G/f'outputs/{name}.jsonl').read_text().splitlines()];hs=[h for h in raw[:-1]if h['type']=='witness'];ans=read(G/f'answers/gate_A{A}_p{positive["plant"]}.json');text=PH.decode('M61_A4',hs[0]['keyword'],hs[0]['q'],ct,A)if hs else None;correct=sum(x==y for a,b in zip(text,ans['text'])for x,y in zip(a,b))if text else 0;cert=text is not None and all(j==0 for a,b in zip(text,ans['text'])for j,(x,y)in enumerate(zip(a,b))if x!=y);ok=correct>=1007 and cert;assert ok==positive['pass_owner'];passed+=ok
+   negatives=[r for r in g['calls']if r['kind']!='plant'];expect=passed>=3 and all(r['status']=='EMPTY'and r.get('keys')==0 for r in negatives);assert expect==(g['verdict']=='PASS');gate_verdicts.append(dict(A=g['A'],verdict=g['verdict'],positive_passes=passed,agrees=True))
+ if(R/'EYE_OUTPUT_SEAL1013.json').exists():
+  es=read(R/'EYE_OUTPUT_SEAL1013.json');assert sha(es['path'])==es['sha256']
+  for rec in read(es['path'])['outputs']:assert sha(G/f'outputs/{rec["name"]}.jsonl')==rec['sha256'];seals+=1
  pins=0
  for p in read(R/'PINS1013.json')['files']:
   if p.get('hash_only'):continue
   path=Path(p['path']);path=path if path.is_absolute()else ROOT/path;assert sha(path)==p['sha256'];pins+=1
- write((G/('recount_replay_'+datetime.datetime.now(datetime.timezone.utc).strftime('%Y%m%dT%H%M%S')+'.json')if '--offline'in sys.argv else R/'RECOUNT1013.json'),dict(status='PASS',new_calls=len(calls),historical_replays=2,total_calls=len(calls)+2,witness_records=witness_count,physically_reencrypted_characters=totalchars,output_seal_entries=seals,historical_non_Eye_pins_unchanged=pins,gate_calls=0,Eye_calls=0,Eye_parent_null_calls=0,Eye_keys=0,Eye_caps=0,grades=grades,ladder_verdicts=ladder_rows,synthetic_structural_null_calls=sum('_null'in r['name']for r in calls),calls=rows,procedural_separation='Separate code/parser/physical formulas; same executor. No search or campaign imports.'))
+ write((G/('recount_replay_'+datetime.datetime.now(datetime.timezone.utc).strftime('%Y%m%dT%H%M%S')+'.json')if '--offline'in sys.argv else R/'RECOUNT1013.json'),dict(status='PASS',new_calls=len(calls),historical_replays=2,total_calls=len(calls)+2,witness_records=witness_count,physically_reencrypted_characters=totalchars,output_seal_entries=seals,historical_non_Eye_pins_unchanged=pins,gate_calls=sum(r['name'].startswith('gate_')for r in calls),Eye_calls=sum(r['name'].startswith('eye_')and'_parent_'in r['name']for r in calls),Eye_parent_null_calls=sum(r['name'].startswith('eye_')and'_null'in r['name']for r in calls),Eye_keys=sum(r['keys']for r in calls if r['name'].startswith('eye_')and'_parent_'in r['name']),Eye_caps=sum(r['status']=='UNKNOWN'for r in calls if r['name'].startswith('eye_')),grades=grades,gate_verdicts=gate_verdicts,ladder_verdicts=ladder_rows,synthetic_structural_null_calls=sum('_null'in r['name']for r in calls),calls=rows,procedural_separation='Separate code/parser/physical formulas; same executor. No search or campaign imports.'))
  checkpoint('stage6_recount_complete',calls=len(calls)+2,witness_records=witness_count)
 if __name__=='__main__':main()

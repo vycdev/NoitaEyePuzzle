@@ -82,7 +82,7 @@ def run():
     positives=[r for r in cell['calls']if r['kind']=='plant'];neg=[r for r in cell['calls']if r['kind']!='plant'];passes=sum(r.get('pass_owner',False)for r in positives)
     cell['positive_passes']=passes;cell['status']='TIME_LIMIT'if timed else'FAIL_DECISIVE'if futile else'PASS'if passes>=3 and all(r.get('negative_pass',False)for r in neg if r['status']!='NOT_APPLICABLE_NO_CRIB')else'FAIL';cells.append(cell);write(G/'ladder_progress.json',cells)
  seal('LADDER_OUTPUT_SEAL1013.json',sums)
- shortest={str(A):min((r['rung']for r in cells if r['A']==A and r['status']=='PASS'),default=None)for A in [27,30]}
+ shortest={str(A):max((r['rung']for r in cells if r['A']==A and r['status']=='PASS'),default=None)for A in [27,30]}
  write(R/'LADDER1013.json',dict(cells=cells,shortest_passing_rung_index=shortest,rungs=['1x151','0.5x74','0x0'],calls=len(sums),key_calls=sum(s['keys']>0 for s in sums),capped_calls=sum(s['status']=='UNKNOWN'for s in sums),futility_untested=sum(r['status']=='NOT_RUN_FUTILITY'for c in cells for r in c['calls']),time_untested=sum(r['status']=='NOT_RUN_TIME_LIMIT'for c in cells for r in c['calls'])))
  clock('stage3_ladder_complete',shortest=shortest,calls=len(sums))
 if __name__=='__main__':{'prepare':prepare,'generate':generate,'run':run}[sys.argv[1]]()

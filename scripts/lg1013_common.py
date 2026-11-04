@@ -40,3 +40,5 @@ def encode995(p,admin=True):
  for c,r in zip(p['ct'],p['cr']):d += [len(c),len(r),*c,*r]
  return ' '.join(map(str,d))+'\n'
 def flatten(x):return sum(x,[])
+def split(x):return [list(x[sum(L[:i]):sum(L[:i+1])])for i in range(len(L))]
+def digest(x):return hashlib.sha256(canon(x).encode()).hexdigest()
