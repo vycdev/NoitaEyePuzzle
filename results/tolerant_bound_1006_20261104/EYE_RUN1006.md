@@ -51,7 +51,7 @@
   "per_eye_arm_budget_seconds": 1800,
   "procedural_sealing": "same executor; no OS-enforced or independent-human blindness",
   "seeds": {
-    "errors": "gate_seed+2000",
+    "errors": "gate_seed+5000; disjoint from source+1000 and key+2000",
     "eye_null": "1006900000+4j+i;j0A27,j1A30",
     "eye_null_entries": "1006910000+100j+i",
     "gate": "1006300000+100A+i",
