@@ -1,3 +1,4 @@
+import sys;sys.dont_write_bytecode=True
 """Extend977's frozen interpolation from4 to5, keeping training books fixed."""
 from lg1013_common import *
 def main():

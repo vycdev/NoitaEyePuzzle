@@ -1,3 +1,4 @@
+import sys;sys.dont_write_bytecode=True
 from lg1013_run import *
 from lg1013_actions import pull,readers
 

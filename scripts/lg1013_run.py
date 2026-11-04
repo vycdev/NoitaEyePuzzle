@@ -1,3 +1,4 @@
+import sys;sys.dont_write_bytecode=True
 """Serialized call boundary; search never receives evaluator plaintext/naming."""
 from lg1013_common import *
 from lg1013_actions import decode

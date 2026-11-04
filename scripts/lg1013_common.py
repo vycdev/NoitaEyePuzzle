@@ -1,3 +1,4 @@
+import sys;sys.dont_write_bytecode=True
 """Task-owned serial puzzle IO; no imports with historical write side effects."""
 import os,sys
 from pathlib import Path
@@ -38,3 +39,4 @@ def encode995(p,admin=True):
  d+=p['q']
  for c,r in zip(p['ct'],p['cr']):d += [len(c),len(r),*c,*r]
  return ' '.join(map(str,d))+'\n'
+def flatten(x):return sum(x,[])

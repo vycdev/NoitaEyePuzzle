@@ -1,3 +1,4 @@
+import sys;sys.dont_write_bytecode=True
 """V3 lazy CP-SAT encoding of the naming permutation, with exact transducer cuts.
 
 The master has one finite-domain site per glyph, AllDifferent, every forced
@@ -97,7 +98,7 @@ def run():
     if not enum:
      sites=sorted(naming[l]for l in unseen)
      for l,p in zip(unseen,sites):naming[l]=p
-    print(canon(dict(type='witness',keyword=list(word),q=naming,unseen=len(unseen))),flush=True);keys+=1
+    print(canon(dict(type='witness',keyword=list(word),q=naming,unseen=len(unseen),nodes_at_emit=nodes)),flush=True);keys+=1
     labels=list(range(n))if enum else sorted(set(range(n))-set(unseen))
     mdl.add_forbidden_assignments([q[l]for l in labels],[[naming[l]for l in labels]])
     if keys>=limit:limited=True;break

@@ -1,0 +1,41 @@
+{
+  "ANNEAL": "one serial swap chain, fitness6*legal_depth+logp;20k geometric temperature cycle8 to.4;100k restart",
+  "LDS_discrepancy": "count of bindings whose chosen candidate has rank>1, ascending bands0..83",
+  "alphabets": [
+    27,
+    27,
+    30,
+    30
+  ],
+  "arms": [
+    "995V3",
+    "LDS",
+    "ANNEAL"
+  ],
+  "build_sha256": "19bbafe62b58109ef2f34f93aa1f772af06f85860f1a4fa61344b02a908d0b26",
+  "cap_seconds": 300,
+  "controls_sha256": "f1fcc859daec0adebc438c62a17a9f85e65af0e4a1b4e8368c51fbc9e2d45df3",
+  "crib": [
+    24,
+    24,
+    24,
+    5,
+    9,
+    5,
+    20,
+    20,
+    20
+  ],
+  "crib_characters": 151,
+  "maxw": 10000,
+  "model_sha256": "feb7c23799cf070f285ea5e4047e3da77b3d7d3c2ca65b77856e305369014991",
+  "pass_rule": "Either arm exact planted plaintext in>=2/4, or LDS nodes to exact truth more than10x below995V3. Censored no-truth nodes are lower bounds, not measured nodes-to-truth.",
+  "plants": 4,
+  "seeds": {
+    "key": "1013022000+i",
+    "search": "1013023000+10i+arm",
+    "source": "1013021000+i"
+  },
+  "source_freshness": "Permitted metadata disjoint; forbidden1011/1012 reservations externally unverified; no gate credit.",
+  "true_keyword_supplied": true
+}

@@ -1,3 +1,4 @@
+import sys;sys.dont_write_bytecode=True
 """Frozen A4 adapter, parameterized as in1004; no source or Eye access."""
 from lg1013_common import *
 def readers(A,N=83):return [3*a for a in range(A)] if A<=27 and 3*(A-1)<N else [N*a//A for a in range(A)]

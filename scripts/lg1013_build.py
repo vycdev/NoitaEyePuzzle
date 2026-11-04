@@ -1,3 +1,4 @@
+import sys;sys.dont_write_bytecode=True
 """Build task-owned extensions of995's literal baseline search."""
 from lg1013_common import *
 def main():
@@ -147,6 +148,7 @@ void anneal(State root){
  cp=(ROOT/'scripts/n1x995_cp.py').read_text().replace('from n1x995_common import *','from lg1013_common import *').replace('from n1x995_physical_cl import physical_actions\n','').replace('from n1x995_models import pull','from lg1013_actions import pull,readers')
  start=cp.index(' if all(len(c)==len(p)');end=cp.index(' for word in itertools.product(*domains):',start);cp=cp[:start]+cp[end:]
  cp=cp.replace("pull('M61_A4',word,j)","pull('M61_A4',word,j,a,n)").replace('d[3*letter]','d[readers(a,n)[letter]]').replace('d[3*j]','d[readers(a,n)[j]]').replace('after[3*j]','after[readers(a,n)[j]]')
+ cp=cp.replace("dict(type='witness',keyword=list(word),q=naming,unseen=len(unseen))","dict(type='witness',keyword=list(word),q=naming,unseen=len(unseen),nodes_at_emit=nodes)")
  (ROOT/'scripts/lg1013_cp.py').write_text(cp)
  from lg1013_actions import write_table
  tables=[write_table(A)for A in [27,30]]+[write_table(2,7)]

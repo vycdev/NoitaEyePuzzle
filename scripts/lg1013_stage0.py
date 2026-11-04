@@ -1,3 +1,4 @@
+import sys;sys.dont_write_bytecode=True
 from lg1013_common import *
 def main():
  clock('stage0_pins')
