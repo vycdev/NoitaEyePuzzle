@@ -97,7 +97,12 @@ def main():
     for c in controls['contiguous_key_sets']:
         j=c['proposal'];inp=read(G/'inputs'/f'control_v2_{j:02d}_{c["index"]}.json');ct=inp['ciphertext'];pt=inp['plaintext'];key=inp['key']
         assert physical(j,key,pt)==ct and digest(ct)==c['cipher_sha256']
-        lo,hi=c['range'];found=[k for k in range(lo,hi)if decode(j,k,ct)is not None];assert found==c['keys'];witnesses+=1
+        lo,hi=c['range'];found=[]
+        for k in range(lo,hi):
+            recovered=decode(j,k,ct)
+            if recovered is not None:
+                assert physical(j,k,recovered)==ct;found.append(k);witnesses+=1
+        assert found==c['keys']
         if c['index']==3:
             mutant=[b[:]for b in ct]
             for value in range(83):
@@ -113,10 +118,16 @@ def main():
         a=read(G/'inputs'/f'control_00_{i}.json');b=read(G/'inputs'/f'control_v2_00_{i}.json')
         assert a==b
         assert read(G/'outputs'/f'control_00_{i}.json')==read(G/'outputs'/f'control_v2_00_{i}.json')
+        for k in read(G/'outputs'/f'control_00_{i}.json')['keys']:
+            recovered=decode(0,k,a['ciphertext']);assert physical(0,k,recovered)==a['ciphertext'];witnesses+=1
     r4controls=read(R/'R4_CONTROLS1007.json')
     for c in r4controls['finite_sets']:
         a=read(G/'inputs'/f'{c["name"]}.json');assert physical(12,a['key'],a['plaintext'])==a['ciphertext']
-        lo,hi=c['range'];assert [k for k in range(lo,hi)if decode(12,k,a['ciphertext'])is not None]==c['keys'];witnesses+=1
+        lo,hi=c['range'];found=[]
+        for k in range(lo,hi):
+            recovered=decode(12,k,a['ciphertext'])
+            if recovered is not None:assert physical(12,k,recovered)==a['ciphertext'];found.append(k);witnesses+=1
+        assert found==c['keys']
     a=read(G/'inputs/r4control_3.json');pt=a['plaintext'];ct=a['ciphertext'];key=a['key'];mutant=[r[:]for r in ct]
     for value in range(83):
         mutant[-1][-1]=value
@@ -141,6 +152,12 @@ def main():
         else:
             inp=read(ip);ct=inp['ciphertext'];kind='eye_null'if c['name'].startswith('eye_')and'null'in c['name']else'eye'if c['name'].startswith('eye_')else'pilot_null'if c['name'].startswith('pilot_')and'null'in c['name']else'pilot_plant'if c['name'].startswith('pilot_')else'gate_null'if'null'in c['name']else'gate_plant'
         assert digest(ct)==z['input_sha256']
+        if kind=='cartesian_control':
+            hlo,hhi,mlo,mhi,blo,bhi=z['domain'];expected=[]
+            for hh,mm,bb,q in itertools.product(range(hlo,hhi),range(mlo,mhi),range(blo,bhi),range(83)):
+                k=(((hh*82+mm-1)*83+q)*83+bb)
+                if decode(z['proposal'],k,ct)is not None:expected.append(k)
+            assert sorted(h['key']for h in z['top'])==sorted(expected)and z['legal_keys']==len(expected)
         for h in z['top']:
             assert physical(z['proposal'],h['key'],h['plaintext'])==ct and V.score(h['plaintext'])==h['score'];witnesses+=1
         calls.append(dict(name=c['name'],kind=kind,nominal_keys=nom,accounted=z['nominal_accounted'],legal=z['legal_keys'],complete=z['complete'],seconds=z['seconds']))
@@ -167,9 +184,15 @@ def main():
     # Owned saved packets are read for certificates only. No key is tested,
     # no new Eye score/statistic is selected, and no Eye decoder is launched.
     parent=read(G/'EYE_INPUT.json')['ciphertext'];eye=read(R/'EYE_RESULTS1007.json')
+    authorized={r['proposal']for r in read(R/'GATE1007.json')['rows']if r['passed']}
+    actual=[r['proposal']for r in eye['rows']if r['eye_calls']==1]
+    assert len(actual)==len(set(actual))and set(actual)<=authorized
     for row in eye['rows']:
         if row['eye_calls']!=1:continue
         j=row['proposal'];certs=read(R/f'EYE_NULL_CERTIFICATES_{j:02d}_1007.json')['rows'];assert len(certs)==4
+        marker=read(R/f'EYE_STARTED_{j:02d}_1007.json')
+        assert marker['proposal']==j and marker['gate_pass']and marker['nulls_zero']and marker['cap']==1200 and marker['packet_sha256']==PACKET_SHA
+        assert marker['whole_domain']==read(R/'EYE_FREEZE1007.json')['model_domains'][str(j)]
         for c in certs:
             assert c['seed']==1007900000+4*j+c['index']
             nul=read(G/'inputs'/f'eye_{j:02d}_null_{c["index"]}.json')['ciphertext'];nulls.append(dict(name=f'eye_{j:02d}_null_{c["index"]}',**check_null(parent,nul,c['independent'])))
@@ -185,9 +208,18 @@ def main():
         assert sha(G/'books'/f'A27_{b["book"]}.txt')==b['normalized_sha256']
     clockrows=[json.loads(s)for s in(R/'CLOCK1007.jsonl').read_text().splitlines()];last={c['stage']:c['awake_seconds']for c in clockrows}
     for kind in ['pilot','gate']:assert last[f'stage3_solve_{kind}_checkpoint']<last[f'stage3_grade_{kind}_before']
+    assert last['stage3_solve_pilot_checkpoint']<last['R4_grade_before']and last['R4_solve_checkpoint']<last['R4_grade_before']
     assert last['stage3_grade_gate_checkpoint']<last['stage4_earned_eye_runs_before']
+    starts={c['name']:c['awake_seconds']for c in clockrows if c['stage']=='census_before'}
+    finishes={c['name']:c['awake_seconds']for c in clockrows if c['stage']=='census_checkpoint'}
+    for j in actual:
+        assert all(finishes[f'eye_{j:02d}_null_{i}']<starts[f'eye_{j:02d}']for i in range(4))
+    generation=next(c for c in clockrows if c['stage']=='stage3_generate_gate_before')
+    assert datetime.datetime.fromisoformat(read(R/'GATE_PUSHED1007.json')['utc'])<datetime.datetime.fromisoformat(generation['utc'])
     # The two required exposed historical search replays are also counted and
     # every returned control witness is physically re-encrypted.
+    physical_pin=next(p for p in read(R/'PINS1007.json')['rows']if p['path']=='scripts/fpm991_physical.py')
+    assert sha(ROOT/physical_pin['path'])==physical_pin['sha256']
     from fpm991_physical import replay as replay991
     h=json.loads((G/'outputs/replay991.jsonl').read_text().splitlines()[0])
     historical=ROOT/'results/free_prior_menu_991_20261104/generated/inputs/GATEV2_M61_A4_p0_m0246.in'
@@ -210,6 +242,6 @@ def main():
         witnesses+=1
     summary={kind:dict(calls=sum(c['kind']==kind for c in calls),nominal_keys=sum(c['nominal_keys']for c in calls if c['kind']==kind),accounted=sum(c['accounted']for c in calls if c['kind']==kind),legal=sum(c['legal']for c in calls if c['kind']==kind))for kind in sorted({c['kind']for c in calls})}
     ncontig=len(controls['contiguous_key_sets'])+len(r4controls['finite_sets'])+4
-    write(R/'RECOUNT1007.json',dict(label='PASS',census_calls=len(calls),contiguous_brute_calls=ncontig,fixed_key_mutant_brute_calls=8,historical_replay_search_calls=2,all_search_calls=len(calls)+ncontig+8+2,by_kind=summary,calls=calls,screen_replays=screen,source_characters_replayed=source_chars,physical_witnesses_reencrypted=witnesses,injected_faults_rebuilt=faults,null_certificates=len(nulls),synthetic_grades=grades,gate_count=len(read(R/'GATE1007.json')['rows']),eye_calls=eye['actual_calls'],eye_keys=eye['actual_keys'],caps=sum(not c['complete']for c in calls),scope='Separate literal encoders, source-window replay, saved full-domain block accounting, exact finite-domain oracle sets, seal order and null certificates. No additional Eye key search, decode, source scan or scoring. Same author, no independent human audit. Failed prepilot set retained and not credited.'))
+    write(R/'RECOUNT1007.json',dict(label='PASS',census_calls=len(calls),contiguous_brute_calls=ncontig,fixed_key_mutant_brute_calls=8,historical_replay_search_calls=2,all_search_calls=len(calls)+ncontig+8+2,explicit_producer_codec_verifications=87+sum(c['returned_witnesses']for c in recorded),by_kind=summary,calls=calls,screen_replays=screen,source_characters_replayed=source_chars,physical_witnesses_reencrypted=witnesses,injected_faults_rebuilt=faults,null_certificates=len(nulls),synthetic_grades=grades,gate_count=len(read(R/'GATE1007.json')['rows']),eye_calls=eye['actual_calls'],eye_keys=eye['actual_keys'],caps=sum(not c['complete']for c in calls),scope='All production census/finite-control/historical-replay search calls; separate audit oracle computations add no coverage. Separate literal encoders, source-window replay, saved full-domain block accounting, exact finite-domain oracle sets, seal order and null certificates. No additional Eye key search, decode, source scan or scoring. Same author, no independent human audit. Failed prepilot set retained and not credited.'))
     print('RECOUNT PASS',len(calls),'census calls',witnesses,'reencrypted witnesses',flush=True)
 if __name__=='__main__':stage('stage5_separate_code_recount',main)
