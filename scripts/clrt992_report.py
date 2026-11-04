@@ -105,16 +105,22 @@ Independent recount verifies **{recount['actual_calls']}actual calls**,
 **{recount['witnesses']}witnesses / {recount['physically_reencrypted_characters']}characters**,
 **{recount['seal_entries_verified']}seal entries** and
 **{recount['historical_pins_verified']}historical pins**, with0changed pins.
-Full manifests, raw packets, answers and output streams remain ignored under
-the owned generated directory. PINS992.json and BULK992.json commit their hashes.
+Full manifests, new serialized packets and output streams remain ignored under
+the owned generated directory. Historical evaluator answers remain read-only
+in lane2. PINS992.json and BULK992.json commit the relevant hashes.
 Missing lane1ignored inputs were found intact in lane2; only exact read-only
 historical paths there were used. No scientific external blocker remained.
 
 The98%plus proven-equivalence owner rule is unchanged. No private fixture,
 scratch search, historical Eye answer, game/save/Steam/login, installation,
 contact/external research post, system/power settings or unrelated job data
-was used. AGENTS.md and all other task-owned scientific paths are unchanged.
+was used. AGENTS.md and all earlier tasks' pinned scientific artifacts are unchanged.
 No cipher SIGNAL or Tier2promotion follows these empty menus/capped probes.
+The initial map query used a nonexistent notes/RESEARCH_MAP.md path; the actual
+research-map.html was identified and checked during Stage4. The ledger and
+supplied prior notes/specifications were read before controls. MAP_QUERY992.json
+records the timing; this explicitly requested replication earns no novelty or
+new prior-search coverage credit.
 
 NEXT: {next_task}
 '''
@@ -127,10 +133,10 @@ NEXT: {next_task}
         folded.append(dict(path=str(p.relative_to(ROOT)),sha256=digest,bytes=p.stat().st_size))
     summary=f'''## Daily summary — November 4, 2026 (UTC), step992
 
-We rebuilt the CL puzzle solver from its written rules using a different search order.
+We rebuilt a card based puzzle solver from its written rules using a different search order.
 It matched twelve complete small-puzzle checks and recovered every full-size historical control exactly.
-The independent gate replay recovered all four test messages, and all 608 wrong-entry or shuffled-control calls were empty.
-The frozen Eye replay covered {eye['real_entries']} real guesses and 200 decoys, with no readable text or keys, and the400shuffled-control calls returned no keys.
+The separate replay recovered all four test messages, and all 608 deliberately wrong or shuffled trials gave no solution.
+The Eye search covered {eye['real_entries']} proposed real guesses and 200 decoys, with no readable text or keys, and 400 matching shuffled trials also gave no key.
 The different search architecture exhausted {arch['cuts']} of four opening-only test puzzles, and the next task stays on fresh synthetic messages.
 
 ## Step992 — Independent CL/free-naming red-team

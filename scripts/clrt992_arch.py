@@ -26,6 +26,9 @@ def main():
         for w in x['witnesses']:
             text=decode(c,w['keyword'],w['q'])
             matches.append(text==truth and w['q']==answer['q'] and w['keyword']==answer['w'])
+        if x['summary']['status'] in ['EXHAUSTIVE','EMPTY'] and not any(matches):
+            write(R/'FAILED_CONTROL992.json',dict(stage=4,plant=i,cap=x['cap'],reason='Exhausted planted true-keyword subtree omitted the planted legal key'))
+            raise AssertionError('FAILED_CONTROL: planted key omitted by exhaustive census')
         grades.append(dict(plant=i,cap=x['cap'],status=x['summary']['status'],exact_truth_found=any(matches),subtree_exhausted=x['summary']['status'] in ['EXHAUSTIVE','EMPTY'],keys=len(matches),seconds=x['summary']['wall_seconds'],nodes=x['summary']['nodes']))
     cuts=sum(any(x['plant']==i and x['subtree_exhausted'] and x['exact_truth_found'] for x in grades) for i in range(4))
     label='ARCH_CUTS_1X' if cuts>=3 else 'ARCH_PARTIAL' if cuts else 'ARCH_SAME_WALL'
