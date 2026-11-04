@@ -7,6 +7,10 @@ from tol1001_nulls import null904
 from tol1001_physical import replay
 from tol1001_physical27 import replay as replay27
 
+def seal_outputs(name,rows,**fields):
+ p=G/(name+'.json');write(p,dict(outputs=[dict(name=s['name'],sha256=s['output_sha256'])for s in rows],**fields))
+ write(R/(name+'.json'),dict(inventory_path=str(p.relative_to(ROOT)),sha256=sha(p),bytes=p.stat().st_size,outputs_count=len(rows),**fields))
+
 def freeze_check(f):
  assert sha(ROOT/'scripts/tol1001_engine.cpp')==f['solver_sha256'] and sha(G/'engine')==f['binary_sha256']
  assert sha(R/'ORTHOGRAPHY1001.md')==f['orthography_sha256']
@@ -48,7 +52,7 @@ def main():
    if blocked:break
   if blocked:
    result=dict(A=A,label='EYE_NULL_BLOCKED',real_parent_entries=0,decoy_parent_entries=0,null_parent_entries=len({re.sub(r'_v\d+$','',s['name'])for s in nullrows}),null_calls=len(nullrows),null_keys=sum(s['hits']for s in nullrows),caps=sum(not s['exhaustive']for s in nullrows),readable=False);out.append(result);write(R/'EYE1001_RESULT.json',dict(rows=out,authorized=authorized));continue
-  write(R/f'EYE_NULL_OUTPUT_SEAL1001_{A}.json',dict(outputs=[dict(name=s['name'],sha256=s['output_sha256'])for s in nullrows],all_exhaustive_empty=True))
+  seal_outputs(f'EYE_NULL_OUTPUT_SEAL1001_{A}',nullrows,all_exhaustive_empty=True)
   rows=[];counts=dict(real=0,decoy=0);found=[]
   for kind,entries in [('real',real),('decoy',decoy)]:
    for idx,entry in enumerate(entries):
@@ -57,7 +61,7 @@ def main():
     if(idx+1)%100==0:clock('stage4_eye_progress',A=A,kind=kind,parent_entries=idx+1,engine_calls=len(rows))
    if found:break
   caps=sum(not s['exhaustive']for s in rows);result=dict(A=A,model='M61_A4',fallback=True,e=0,shape=188,label='EYE_CANDIDATE'if found else'EYE_PARTIAL'if caps else'EYE_EMPTY',real_parent_entries=counts['real'],decoy_parent_entries=counts['decoy'],real_calls=sum(s['kind']=='real'for s in rows),decoy_calls=sum(s['kind']=='decoy'for s in rows),null_parent_entries=2000,null_calls=len(nullrows),keys=sum(s['hits']for s in rows),caps=caps,corrections=[],readable='ROOT_TEXT_REVIEW'if found else False)
-  out.append(result);write(R/'EYE1001_RESULT.json',dict(rows=out,authorized=authorized));write(R/f'EYE_OUTPUT_SEAL1001_{A}.json',dict(outputs=[dict(name=s['name'],sha256=s['output_sha256'])for s in rows]));clock('stage4_alphabet_checkpoint',A=A,label=result['label'],calls=len(rows)+len(nullrows))
+  out.append(result);write(R/'EYE1001_RESULT.json',dict(rows=out,authorized=authorized));seal_outputs(f'EYE_OUTPUT_SEAL1001_{A}',rows);clock('stage4_alphabet_checkpoint',A=A,label=result['label'],calls=len(rows)+len(nullrows))
   if found:break
  clock('stage4_checkpoint')
 if __name__=='__main__':main()
