@@ -1,0 +1,52 @@
+{
+  "eye_payload_read": false,
+  "fault_selection": "For first sampled variant with a sensitive brute-force fixture; search the12frozen cases; do not claim insensitive corruption caught.",
+  "faults": [
+    "inverse_pull",
+    "identity_zero",
+    "swapped_letters"
+  ],
+  "full_truths_per_variant": 2,
+  "random_at_least10": true,
+  "random_seed": 1036100000,
+  "selected": [
+    "BANK_MINUS1",
+    "BANK_PLUS1",
+    "BANK_PLUS2",
+    "BANK_REVERSE",
+    "INDEX_MINUS1",
+    "INDEX_PLUS1",
+    "INDEX_REVERSE",
+    "OMIT_B",
+    "OMIT_R",
+    "ORDER_BTR",
+    "READER_M4",
+    "RESERVE_MINUS1",
+    "RESERVE_PLUS1",
+    "RESERVE_PLUS2",
+    "RESERVE_REVERSE",
+    "SPACE_TURN_OFF",
+    "TURN_PLUS1",
+    "ZERO_SHUFFLE_ON",
+    "ZERO_TURN_OFF"
+  ],
+  "status": "FROZEN_BEFORE_CONTROLS",
+  "tiny_cases_per_variant": 12,
+  "unique_paths": {
+    "bank_delta": "BANK_PLUS1",
+    "bank_sign": "BANK_REVERSE",
+    "guard": "ZERO_SHUFFLE_ON",
+    "index:MINUS1": "INDEX_MINUS1",
+    "index:PLUS1": "INDEX_PLUS1",
+    "index:REVERSE": "INDEX_REVERSE",
+    "m": "READER_M4",
+    "omit:B": "OMIT_B",
+    "omit:R": "OMIT_R",
+    "order:BTR": "ORDER_BTR",
+    "reserve_delta": "RESERVE_PLUS1",
+    "reserve_sign": "RESERVE_REVERSE",
+    "space_turn": "SPACE_TURN_OFF",
+    "turn": "TURN_PLUS1",
+    "zero_turn": "ZERO_TURN_OFF"
+  }
+}

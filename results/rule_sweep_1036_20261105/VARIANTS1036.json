@@ -1,0 +1,1136 @@
+{
+  "baseline": "b=(letter+k)%27; branch b!=0; bank even sites0..52, reserve remaining sites; B,R,T pull composition; reader c at2*((c+k)%27), conjugated to chart3*c.",
+  "component_list": [
+    "conditional bank pull rotation b+x",
+    "conditional reserve pull rotation3b+x",
+    "unconditional common pull turn+1"
+  ],
+  "equivalence": "Full byte hash first, then anchored canonical action graph under simultaneous site relabelling fixing every named reader, separately for every x,k root. Canonical BFS starts from ordered readers and uses letter-labelled directed action edges. All reached sites have canonical names. Unreached roots use exact raw bytes, preventing unsupported merges. No keyword-domain reindex quotient is asserted.",
+  "excluded_prior": [
+    {
+      "equivalence_hash": "0ecef205adf312b3557ed5c7ab03050940c4f7e2fb18cc56cc14e6544409ae6f",
+      "id": "BASE",
+      "table": {
+        "bytes": 1633689,
+        "path": "/Users/vycdev/code/NoitaEyePuzzle/results/rule_sweep_1036_20261105/generated/tables/BASE_N83_A27_normal.actions",
+        "sha256": "9df03d0cdd31a1a15722ddf5a24e7bd8c081f99ab08e05b29d424e6cf3ed7824"
+      },
+      "unanchored_roots": 0
+    },
+    {
+      "equivalence_hash": "1aad1ce1e86202c8ca1292c8471f0e2b430552dbda33936f39ebfb7ab516d6b2",
+      "id": "PRETURN",
+      "table": {
+        "bytes": 1633689,
+        "path": "/Users/vycdev/code/NoitaEyePuzzle/results/rule_sweep_1036_20261105/generated/tables/PRETURN_N83_A27_normal.actions",
+        "sha256": "e4854545c57994849cc0bb8b6cc2a879bde9a7e5587e53888c5637e1f052e0b8"
+      },
+      "unanchored_roots": 0
+    },
+    {
+      "equivalence_hash": "77023625457a12e19a74100682697e3d40cae12f90a124179a6026ceed47b2b6",
+      "id": "RESERVEWEAVE",
+      "table": {
+        "bytes": 1633689,
+        "path": "/Users/vycdev/code/NoitaEyePuzzle/results/rule_sweep_1036_20261105/generated/tables/RESERVEWEAVE_N83_A27_normal.actions",
+        "sha256": "0c6266096b995bcf39e4fdf59852806f72dbb7d4f8bb774344c7d598aa60ee59"
+      },
+      "unanchored_roots": 0
+    },
+    {
+      "equivalence_hash": "75ffae0889afbc801a06867ad9d256dc18fbac059b0818b9e753809d14b3c8ab",
+      "id": "READLACE",
+      "table": {
+        "bytes": 1633689,
+        "path": "/Users/vycdev/code/NoitaEyePuzzle/results/rule_sweep_1036_20261105/generated/tables/READLACE_N83_A27_normal.actions",
+        "sha256": "9e5fc78499d8e84abfdba92e94b89f2fee237e704285339ad7571174ee2d614d"
+      },
+      "unanchored_roots": 0
+    },
+    {
+      "equivalence_hash": "9a87032fc1acb8c8be075b751998a7b21e044cb8b58a8f443d680771ed578ba2",
+      "id": "HINGESELECT",
+      "table": {
+        "bytes": 1633689,
+        "path": "/Users/vycdev/code/NoitaEyePuzzle/results/rule_sweep_1036_20261105/generated/tables/HINGESELECT_N83_A27_normal.actions",
+        "sha256": "21841b6b0e2a1c0b8bef473fadd8078302dd10cccff841e0b3c0b1fd0730832e"
+      },
+      "unanchored_roots": 0
+    },
+    {
+      "equivalence_hash": "c8849be9f0e4a35ac164cd51b24b44416a327961f6c8d43132fe5b5c32c0a4ac",
+      "id": "SPACECAST",
+      "table": {
+        "bytes": 1633689,
+        "path": "/Users/vycdev/code/NoitaEyePuzzle/results/rule_sweep_1036_20261105/generated/tables/SPACECAST_N83_A27_normal.actions",
+        "sha256": "42149503d5626eac7fc7105aa4bc4a7a01e21f86b545b33b504e6b6f2c7eeaf4"
+      },
+      "unanchored_roots": 0
+    }
+  ],
+  "eye_payload_read": false,
+  "generated": 31,
+  "generator": {
+    "bytes": 3719,
+    "path": "/Users/vycdev/code/NoitaEyePuzzle/scripts/cr1036_models.py",
+    "sha256": "02d2a2e75d9b48699bed1826a9582bd35fd97e5992fa466acd08926a23c698fd"
+  },
+  "neighbourhood": "Exactly one listed field edit: bank/reserve shift offset +/-1,+/-2; turn1 offset +/-1,+/-2; each rotation reversed; either adjacent pair swapped; letter action index +/-1 or negated; zero turn off; literal SPACE turn off; zero shuffle enabled; reader m in2,4,5,7,8; each B/R/T omitted. Exhaustive over this declared finite edit alphabet, not every conceivable changed rule.",
+  "ranking": "Stable generation order within rank: rank0 +/-1 rotation offsets;rank1 adjacent order,direction,index slips;rank2 +/-2 offsets;rank3 zero/SPACE/guard;rank4 reader multipliers;rank5 omissions.",
+  "status": "FROZEN_BEFORE_EYE_ACCESS",
+  "unique": 27,
+  "unique_ids": [
+    "BANK_PLUS1",
+    "RESERVE_PLUS1",
+    "TURN_PLUS1",
+    "BANK_MINUS1",
+    "RESERVE_MINUS1",
+    "TURN_MINUS1",
+    "ORDER_BTR",
+    "BANK_REVERSE",
+    "RESERVE_REVERSE",
+    "TURN_REVERSE",
+    "INDEX_PLUS1",
+    "INDEX_MINUS1",
+    "INDEX_REVERSE",
+    "BANK_PLUS2",
+    "RESERVE_PLUS2",
+    "TURN_PLUS2",
+    "BANK_MINUS2",
+    "RESERVE_MINUS2",
+    "ZERO_TURN_OFF",
+    "SPACE_TURN_OFF",
+    "ZERO_SHUFFLE_ON",
+    "READER_M4",
+    "READER_M5",
+    "READER_M7",
+    "READER_M8",
+    "OMIT_B",
+    "OMIT_R"
+  ],
+  "variants": [
+    {
+      "change": {
+        "field": "bank_delta",
+        "value": 1
+      },
+      "equivalence_hash": "51c155c042df1a3fdbf3278220de58451ddc698d0126e75c7adda792b17168c9",
+      "equivalent_to": null,
+      "full_table_sha256": "e621ea4fcaa0e1a65b8209043d39c014a0810b87cb1e432b702b5fdba3bfe621",
+      "group": "BANK",
+      "id": "BANK_PLUS1",
+      "rank": 0,
+      "spec": {
+        "bank_delta": 1,
+        "bank_sign": 1,
+        "guard": true,
+        "index": "NORMAL",
+        "m": 1,
+        "omit": "NONE",
+        "order": "BRT",
+        "reserve_delta": 0,
+        "reserve_sign": 1,
+        "space_turn": true,
+        "turn": 1,
+        "zero_turn": true
+      },
+      "status": "UNIQUE",
+      "table": {
+        "bytes": 1633689,
+        "path": "/Users/vycdev/code/NoitaEyePuzzle/results/rule_sweep_1036_20261105/generated/tables/BANK_PLUS1_N83_A27_normal.actions",
+        "sha256": "e621ea4fcaa0e1a65b8209043d39c014a0810b87cb1e432b702b5fdba3bfe621"
+      },
+      "unanchored_roots": 0
+    },
+    {
+      "change": {
+        "field": "reserve_delta",
+        "value": 1
+      },
+      "equivalence_hash": "762cca94bc3d21f6ea28715819f047a88bb12e1742b3c56e8bc4b2053195ab00",
+      "equivalent_to": null,
+      "full_table_sha256": "8b5cff4c3207de5092eadf5820f7d32b8f191d34e3f481c9984483f6edf22164",
+      "group": "RESERVE",
+      "id": "RESERVE_PLUS1",
+      "rank": 0,
+      "spec": {
+        "bank_delta": 0,
+        "bank_sign": 1,
+        "guard": true,
+        "index": "NORMAL",
+        "m": 1,
+        "omit": "NONE",
+        "order": "BRT",
+        "reserve_delta": 1,
+        "reserve_sign": 1,
+        "space_turn": true,
+        "turn": 1,
+        "zero_turn": true
+      },
+      "status": "UNIQUE",
+      "table": {
+        "bytes": 1633689,
+        "path": "/Users/vycdev/code/NoitaEyePuzzle/results/rule_sweep_1036_20261105/generated/tables/RESERVE_PLUS1_N83_A27_normal.actions",
+        "sha256": "8b5cff4c3207de5092eadf5820f7d32b8f191d34e3f481c9984483f6edf22164"
+      },
+      "unanchored_roots": 0
+    },
+    {
+      "change": {
+        "field": "turn",
+        "value": 2
+      },
+      "equivalence_hash": "e0e9b554db5dd47bcd7cabcba4e9daa73ceeff191fd7b077f0fef9a89bbdea6e",
+      "equivalent_to": null,
+      "full_table_sha256": "db4cb42124988af5baff476827a9300d2b6cb9e204172a35aec93ab5568f6dfd",
+      "group": "TURN",
+      "id": "TURN_PLUS1",
+      "rank": 0,
+      "spec": {
+        "bank_delta": 0,
+        "bank_sign": 1,
+        "guard": true,
+        "index": "NORMAL",
+        "m": 1,
+        "omit": "NONE",
+        "order": "BRT",
+        "reserve_delta": 0,
+        "reserve_sign": 1,
+        "space_turn": true,
+        "turn": 2,
+        "zero_turn": true
+      },
+      "status": "UNIQUE",
+      "table": {
+        "bytes": 1633689,
+        "path": "/Users/vycdev/code/NoitaEyePuzzle/results/rule_sweep_1036_20261105/generated/tables/TURN_PLUS1_N83_A27_normal.actions",
+        "sha256": "db4cb42124988af5baff476827a9300d2b6cb9e204172a35aec93ab5568f6dfd"
+      },
+      "unanchored_roots": 0
+    },
+    {
+      "change": {
+        "field": "bank_delta",
+        "value": -1
+      },
+      "equivalence_hash": "ef960a04275d9c37d7476879cb0db8a5738e16a79c540060d157d6d69b6b9e11",
+      "equivalent_to": null,
+      "full_table_sha256": "6e99e0a02fd39620776800cb4b190739c84743bfd01253e9b44538d6e46702db",
+      "group": "BANK",
+      "id": "BANK_MINUS1",
+      "rank": 0,
+      "spec": {
+        "bank_delta": -1,
+        "bank_sign": 1,
+        "guard": true,
+        "index": "NORMAL",
+        "m": 1,
+        "omit": "NONE",
+        "order": "BRT",
+        "reserve_delta": 0,
+        "reserve_sign": 1,
+        "space_turn": true,
+        "turn": 1,
+        "zero_turn": true
+      },
+      "status": "UNIQUE",
+      "table": {
+        "bytes": 1633689,
+        "path": "/Users/vycdev/code/NoitaEyePuzzle/results/rule_sweep_1036_20261105/generated/tables/BANK_MINUS1_N83_A27_normal.actions",
+        "sha256": "6e99e0a02fd39620776800cb4b190739c84743bfd01253e9b44538d6e46702db"
+      },
+      "unanchored_roots": 0
+    },
+    {
+      "change": {
+        "field": "reserve_delta",
+        "value": -1
+      },
+      "equivalence_hash": "0c033767d1f7d4a102d97c2b930cff0661304ea9a392c47bf8e296c7f1623c6c",
+      "equivalent_to": null,
+      "full_table_sha256": "c531804026c657bd249d9f2c8dfe22ad2665200ed740289825151eaa1c1fe92a",
+      "group": "RESERVE",
+      "id": "RESERVE_MINUS1",
+      "rank": 0,
+      "spec": {
+        "bank_delta": 0,
+        "bank_sign": 1,
+        "guard": true,
+        "index": "NORMAL",
+        "m": 1,
+        "omit": "NONE",
+        "order": "BRT",
+        "reserve_delta": -1,
+        "reserve_sign": 1,
+        "space_turn": true,
+        "turn": 1,
+        "zero_turn": true
+      },
+      "status": "UNIQUE",
+      "table": {
+        "bytes": 1633689,
+        "path": "/Users/vycdev/code/NoitaEyePuzzle/results/rule_sweep_1036_20261105/generated/tables/RESERVE_MINUS1_N83_A27_normal.actions",
+        "sha256": "c531804026c657bd249d9f2c8dfe22ad2665200ed740289825151eaa1c1fe92a"
+      },
+      "unanchored_roots": 0
+    },
+    {
+      "change": {
+        "field": "turn",
+        "value": 0
+      },
+      "equivalence_hash": "a50f1d416c544232dba6f14c0435b3be2c78a1802fcd405fbf9206dcb99dd969",
+      "equivalent_to": null,
+      "full_table_sha256": "d1d36a5f769a1749f01cd1614e9c6534dadb3977741729d9370400e59819b603",
+      "group": "TURN",
+      "id": "TURN_MINUS1",
+      "rank": 0,
+      "spec": {
+        "bank_delta": 0,
+        "bank_sign": 1,
+        "guard": true,
+        "index": "NORMAL",
+        "m": 1,
+        "omit": "NONE",
+        "order": "BRT",
+        "reserve_delta": 0,
+        "reserve_sign": 1,
+        "space_turn": true,
+        "turn": 0,
+        "zero_turn": true
+      },
+      "status": "UNIQUE",
+      "table": {
+        "bytes": 1633689,
+        "path": "/Users/vycdev/code/NoitaEyePuzzle/results/rule_sweep_1036_20261105/generated/tables/TURN_MINUS1_N83_A27_normal.actions",
+        "sha256": "d1d36a5f769a1749f01cd1614e9c6534dadb3977741729d9370400e59819b603"
+      },
+      "unanchored_roots": 729
+    },
+    {
+      "change": {
+        "field": "order",
+        "value": "RBT"
+      },
+      "equivalence_hash": "0ecef205adf312b3557ed5c7ab03050940c4f7e2fb18cc56cc14e6544409ae6f",
+      "equivalent_to": "BASE",
+      "full_table_sha256": "9df03d0cdd31a1a15722ddf5a24e7bd8c081f99ab08e05b29d424e6cf3ed7824",
+      "group": "ORDER",
+      "id": "ORDER_RBT",
+      "rank": 1,
+      "spec": {
+        "bank_delta": 0,
+        "bank_sign": 1,
+        "guard": true,
+        "index": "NORMAL",
+        "m": 1,
+        "omit": "NONE",
+        "order": "RBT",
+        "reserve_delta": 0,
+        "reserve_sign": 1,
+        "space_turn": true,
+        "turn": 1,
+        "zero_turn": true
+      },
+      "status": "DROP_EQUIVALENT",
+      "table": {
+        "bytes": 1633689,
+        "path": "/Users/vycdev/code/NoitaEyePuzzle/results/rule_sweep_1036_20261105/generated/tables/ORDER_RBT_N83_A27_normal.actions",
+        "sha256": "9df03d0cdd31a1a15722ddf5a24e7bd8c081f99ab08e05b29d424e6cf3ed7824"
+      },
+      "unanchored_roots": 0
+    },
+    {
+      "change": {
+        "field": "order",
+        "value": "BTR"
+      },
+      "equivalence_hash": "f20f4b1e8184e328e04eddf0095ca419e08e1d9b35c5fe52ac5727edc51384f6",
+      "equivalent_to": null,
+      "full_table_sha256": "0938af25b1418a341b9ddeb9107741f83adfa613912a0b957745420668ac66c3",
+      "group": "ORDER",
+      "id": "ORDER_BTR",
+      "rank": 1,
+      "spec": {
+        "bank_delta": 0,
+        "bank_sign": 1,
+        "guard": true,
+        "index": "NORMAL",
+        "m": 1,
+        "omit": "NONE",
+        "order": "BTR",
+        "reserve_delta": 0,
+        "reserve_sign": 1,
+        "space_turn": true,
+        "turn": 1,
+        "zero_turn": true
+      },
+      "status": "UNIQUE",
+      "table": {
+        "bytes": 1633689,
+        "path": "/Users/vycdev/code/NoitaEyePuzzle/results/rule_sweep_1036_20261105/generated/tables/ORDER_BTR_N83_A27_normal.actions",
+        "sha256": "0938af25b1418a341b9ddeb9107741f83adfa613912a0b957745420668ac66c3"
+      },
+      "unanchored_roots": 0
+    },
+    {
+      "change": {
+        "field": "bank_sign",
+        "value": -1
+      },
+      "equivalence_hash": "777c427102a30a01c762e08f8a368341a1e9f7ba06d9c1a6c4d58d2b90e276cb",
+      "equivalent_to": null,
+      "full_table_sha256": "92847e61ad090d8987478147769ad7e2c3482caebbba2be8e65ad427129acba9",
+      "group": "BANK",
+      "id": "BANK_REVERSE",
+      "rank": 1,
+      "spec": {
+        "bank_delta": 0,
+        "bank_sign": -1,
+        "guard": true,
+        "index": "NORMAL",
+        "m": 1,
+        "omit": "NONE",
+        "order": "BRT",
+        "reserve_delta": 0,
+        "reserve_sign": 1,
+        "space_turn": true,
+        "turn": 1,
+        "zero_turn": true
+      },
+      "status": "UNIQUE",
+      "table": {
+        "bytes": 1633689,
+        "path": "/Users/vycdev/code/NoitaEyePuzzle/results/rule_sweep_1036_20261105/generated/tables/BANK_REVERSE_N83_A27_normal.actions",
+        "sha256": "92847e61ad090d8987478147769ad7e2c3482caebbba2be8e65ad427129acba9"
+      },
+      "unanchored_roots": 0
+    },
+    {
+      "change": {
+        "field": "reserve_sign",
+        "value": -1
+      },
+      "equivalence_hash": "f3b4ce5df3dbf0dd0a2186da10b75b7adf3d0f6d6f60291996b015c71f21d5d7",
+      "equivalent_to": null,
+      "full_table_sha256": "26e3018162b261c6bfeae1a7e6c2a330c87a66d3d5c7611b2c6f639bade7de15",
+      "group": "RESERVE",
+      "id": "RESERVE_REVERSE",
+      "rank": 1,
+      "spec": {
+        "bank_delta": 0,
+        "bank_sign": 1,
+        "guard": true,
+        "index": "NORMAL",
+        "m": 1,
+        "omit": "NONE",
+        "order": "BRT",
+        "reserve_delta": 0,
+        "reserve_sign": -1,
+        "space_turn": true,
+        "turn": 1,
+        "zero_turn": true
+      },
+      "status": "UNIQUE",
+      "table": {
+        "bytes": 1633689,
+        "path": "/Users/vycdev/code/NoitaEyePuzzle/results/rule_sweep_1036_20261105/generated/tables/RESERVE_REVERSE_N83_A27_normal.actions",
+        "sha256": "26e3018162b261c6bfeae1a7e6c2a330c87a66d3d5c7611b2c6f639bade7de15"
+      },
+      "unanchored_roots": 0
+    },
+    {
+      "change": {
+        "field": "turn",
+        "value": -1
+      },
+      "equivalence_hash": "9d4d6d5feff739d156016c33f1ee4727b3ebdcf9bdaebfabb602d32c2f7288ac",
+      "equivalent_to": null,
+      "full_table_sha256": "24030099335eb1285ff9967497fd8a94c660326ee8e0039311100e8aa1f0c3aa",
+      "group": "TURN",
+      "id": "TURN_REVERSE",
+      "rank": 1,
+      "spec": {
+        "bank_delta": 0,
+        "bank_sign": 1,
+        "guard": true,
+        "index": "NORMAL",
+        "m": 1,
+        "omit": "NONE",
+        "order": "BRT",
+        "reserve_delta": 0,
+        "reserve_sign": 1,
+        "space_turn": true,
+        "turn": -1,
+        "zero_turn": true
+      },
+      "status": "UNIQUE",
+      "table": {
+        "bytes": 1633689,
+        "path": "/Users/vycdev/code/NoitaEyePuzzle/results/rule_sweep_1036_20261105/generated/tables/TURN_REVERSE_N83_A27_normal.actions",
+        "sha256": "24030099335eb1285ff9967497fd8a94c660326ee8e0039311100e8aa1f0c3aa"
+      },
+      "unanchored_roots": 0
+    },
+    {
+      "change": {
+        "field": "index",
+        "value": "PLUS1"
+      },
+      "equivalence_hash": "c2ab0c6e9ae03840f814a53b614489d1f73e179db165b2f2e436608e25cdff10",
+      "equivalent_to": null,
+      "full_table_sha256": "908ca3a296c057c3ed7a08506e34b5043fa01dca3a1a4fb879b3a444d55b1f89",
+      "group": "INDEX",
+      "id": "INDEX_PLUS1",
+      "rank": 1,
+      "spec": {
+        "bank_delta": 0,
+        "bank_sign": 1,
+        "guard": true,
+        "index": "PLUS1",
+        "m": 1,
+        "omit": "NONE",
+        "order": "BRT",
+        "reserve_delta": 0,
+        "reserve_sign": 1,
+        "space_turn": true,
+        "turn": 1,
+        "zero_turn": true
+      },
+      "status": "UNIQUE",
+      "table": {
+        "bytes": 1633689,
+        "path": "/Users/vycdev/code/NoitaEyePuzzle/results/rule_sweep_1036_20261105/generated/tables/INDEX_PLUS1_N83_A27_normal.actions",
+        "sha256": "908ca3a296c057c3ed7a08506e34b5043fa01dca3a1a4fb879b3a444d55b1f89"
+      },
+      "unanchored_roots": 0
+    },
+    {
+      "change": {
+        "field": "index",
+        "value": "MINUS1"
+      },
+      "equivalence_hash": "47e10e40f4d2b98fe4a1192be43ab9d6711c7ef0113dec8f6c797e4a9365020b",
+      "equivalent_to": null,
+      "full_table_sha256": "5e51b86abda1e410e4c5e67ffdb0130fb836aa1939b62e353018b4e3e1f44b62",
+      "group": "INDEX",
+      "id": "INDEX_MINUS1",
+      "rank": 1,
+      "spec": {
+        "bank_delta": 0,
+        "bank_sign": 1,
+        "guard": true,
+        "index": "MINUS1",
+        "m": 1,
+        "omit": "NONE",
+        "order": "BRT",
+        "reserve_delta": 0,
+        "reserve_sign": 1,
+        "space_turn": true,
+        "turn": 1,
+        "zero_turn": true
+      },
+      "status": "UNIQUE",
+      "table": {
+        "bytes": 1633689,
+        "path": "/Users/vycdev/code/NoitaEyePuzzle/results/rule_sweep_1036_20261105/generated/tables/INDEX_MINUS1_N83_A27_normal.actions",
+        "sha256": "5e51b86abda1e410e4c5e67ffdb0130fb836aa1939b62e353018b4e3e1f44b62"
+      },
+      "unanchored_roots": 0
+    },
+    {
+      "change": {
+        "field": "index",
+        "value": "REVERSE"
+      },
+      "equivalence_hash": "04fe578e9e394e5910aa43da6a0fc14ad34bd32ce2c1e102170796d606b49abd",
+      "equivalent_to": null,
+      "full_table_sha256": "d302e0624d8377ad6f0ba70cb7b03f531b6c39c671ac7b067970f4fe6cc9abc8",
+      "group": "INDEX",
+      "id": "INDEX_REVERSE",
+      "rank": 1,
+      "spec": {
+        "bank_delta": 0,
+        "bank_sign": 1,
+        "guard": true,
+        "index": "REVERSE",
+        "m": 1,
+        "omit": "NONE",
+        "order": "BRT",
+        "reserve_delta": 0,
+        "reserve_sign": 1,
+        "space_turn": true,
+        "turn": 1,
+        "zero_turn": true
+      },
+      "status": "UNIQUE",
+      "table": {
+        "bytes": 1633689,
+        "path": "/Users/vycdev/code/NoitaEyePuzzle/results/rule_sweep_1036_20261105/generated/tables/INDEX_REVERSE_N83_A27_normal.actions",
+        "sha256": "d302e0624d8377ad6f0ba70cb7b03f531b6c39c671ac7b067970f4fe6cc9abc8"
+      },
+      "unanchored_roots": 0
+    },
+    {
+      "change": {
+        "field": "bank_delta",
+        "value": 2
+      },
+      "equivalence_hash": "743c969664d3b9c1bbf79e67e33be067597a66634590d5f30fdf199d803e04ee",
+      "equivalent_to": null,
+      "full_table_sha256": "9759953c469d524d2c5061d5596497d92ba0dd23cfb6065d7f034a8da66fa12a",
+      "group": "BANK",
+      "id": "BANK_PLUS2",
+      "rank": 2,
+      "spec": {
+        "bank_delta": 2,
+        "bank_sign": 1,
+        "guard": true,
+        "index": "NORMAL",
+        "m": 1,
+        "omit": "NONE",
+        "order": "BRT",
+        "reserve_delta": 0,
+        "reserve_sign": 1,
+        "space_turn": true,
+        "turn": 1,
+        "zero_turn": true
+      },
+      "status": "UNIQUE",
+      "table": {
+        "bytes": 1633689,
+        "path": "/Users/vycdev/code/NoitaEyePuzzle/results/rule_sweep_1036_20261105/generated/tables/BANK_PLUS2_N83_A27_normal.actions",
+        "sha256": "9759953c469d524d2c5061d5596497d92ba0dd23cfb6065d7f034a8da66fa12a"
+      },
+      "unanchored_roots": 0
+    },
+    {
+      "change": {
+        "field": "reserve_delta",
+        "value": 2
+      },
+      "equivalence_hash": "f2cb8144a94fa6905c5b1d207414f71ae40770e71640bd7e8d9a1a549afc2419",
+      "equivalent_to": null,
+      "full_table_sha256": "270c554aa75786cacde68a708e457b86f1f3e6cae48c42a7ffdc31bf1b9d3c6d",
+      "group": "RESERVE",
+      "id": "RESERVE_PLUS2",
+      "rank": 2,
+      "spec": {
+        "bank_delta": 0,
+        "bank_sign": 1,
+        "guard": true,
+        "index": "NORMAL",
+        "m": 1,
+        "omit": "NONE",
+        "order": "BRT",
+        "reserve_delta": 2,
+        "reserve_sign": 1,
+        "space_turn": true,
+        "turn": 1,
+        "zero_turn": true
+      },
+      "status": "UNIQUE",
+      "table": {
+        "bytes": 1633689,
+        "path": "/Users/vycdev/code/NoitaEyePuzzle/results/rule_sweep_1036_20261105/generated/tables/RESERVE_PLUS2_N83_A27_normal.actions",
+        "sha256": "270c554aa75786cacde68a708e457b86f1f3e6cae48c42a7ffdc31bf1b9d3c6d"
+      },
+      "unanchored_roots": 0
+    },
+    {
+      "change": {
+        "field": "turn",
+        "value": 3
+      },
+      "equivalence_hash": "7b18aa41fe77a01cca0b6841c636d89e0da3ca22b8b79465fb136969240e210e",
+      "equivalent_to": null,
+      "full_table_sha256": "50c880b8600cac77ed172d32f1392e64c906ad5da7b10a4c7d543f83bb16ee86",
+      "group": "TURN",
+      "id": "TURN_PLUS2",
+      "rank": 2,
+      "spec": {
+        "bank_delta": 0,
+        "bank_sign": 1,
+        "guard": true,
+        "index": "NORMAL",
+        "m": 1,
+        "omit": "NONE",
+        "order": "BRT",
+        "reserve_delta": 0,
+        "reserve_sign": 1,
+        "space_turn": true,
+        "turn": 3,
+        "zero_turn": true
+      },
+      "status": "UNIQUE",
+      "table": {
+        "bytes": 1633689,
+        "path": "/Users/vycdev/code/NoitaEyePuzzle/results/rule_sweep_1036_20261105/generated/tables/TURN_PLUS2_N83_A27_normal.actions",
+        "sha256": "50c880b8600cac77ed172d32f1392e64c906ad5da7b10a4c7d543f83bb16ee86"
+      },
+      "unanchored_roots": 0
+    },
+    {
+      "change": {
+        "field": "bank_delta",
+        "value": -2
+      },
+      "equivalence_hash": "6e97552366206f208d8c693efa4a028e78b22fff058fca3fc0bc9a5ddf098241",
+      "equivalent_to": null,
+      "full_table_sha256": "d2cf8a0dcfef14bf9646abfc2f5eebd12b71921862423580846599ef5ecd9a8b",
+      "group": "BANK",
+      "id": "BANK_MINUS2",
+      "rank": 2,
+      "spec": {
+        "bank_delta": -2,
+        "bank_sign": 1,
+        "guard": true,
+        "index": "NORMAL",
+        "m": 1,
+        "omit": "NONE",
+        "order": "BRT",
+        "reserve_delta": 0,
+        "reserve_sign": 1,
+        "space_turn": true,
+        "turn": 1,
+        "zero_turn": true
+      },
+      "status": "UNIQUE",
+      "table": {
+        "bytes": 1633689,
+        "path": "/Users/vycdev/code/NoitaEyePuzzle/results/rule_sweep_1036_20261105/generated/tables/BANK_MINUS2_N83_A27_normal.actions",
+        "sha256": "d2cf8a0dcfef14bf9646abfc2f5eebd12b71921862423580846599ef5ecd9a8b"
+      },
+      "unanchored_roots": 0
+    },
+    {
+      "change": {
+        "field": "reserve_delta",
+        "value": -2
+      },
+      "equivalence_hash": "1afc34fe466f9a66530db9af996b7e5934144a594193378f8d39861c0276a26b",
+      "equivalent_to": null,
+      "full_table_sha256": "648bc86f904a99013e881d3358c68b7c0f155973b33a7773c231373b8a4cd81d",
+      "group": "RESERVE",
+      "id": "RESERVE_MINUS2",
+      "rank": 2,
+      "spec": {
+        "bank_delta": 0,
+        "bank_sign": 1,
+        "guard": true,
+        "index": "NORMAL",
+        "m": 1,
+        "omit": "NONE",
+        "order": "BRT",
+        "reserve_delta": -2,
+        "reserve_sign": 1,
+        "space_turn": true,
+        "turn": 1,
+        "zero_turn": true
+      },
+      "status": "UNIQUE",
+      "table": {
+        "bytes": 1633689,
+        "path": "/Users/vycdev/code/NoitaEyePuzzle/results/rule_sweep_1036_20261105/generated/tables/RESERVE_MINUS2_N83_A27_normal.actions",
+        "sha256": "648bc86f904a99013e881d3358c68b7c0f155973b33a7773c231373b8a4cd81d"
+      },
+      "unanchored_roots": 0
+    },
+    {
+      "change": {
+        "field": "turn",
+        "value": -1
+      },
+      "equivalence_hash": "9d4d6d5feff739d156016c33f1ee4727b3ebdcf9bdaebfabb602d32c2f7288ac",
+      "equivalent_to": "TURN_REVERSE",
+      "full_table_sha256": "24030099335eb1285ff9967497fd8a94c660326ee8e0039311100e8aa1f0c3aa",
+      "group": "TURN",
+      "id": "TURN_MINUS2",
+      "rank": 2,
+      "spec": {
+        "bank_delta": 0,
+        "bank_sign": 1,
+        "guard": true,
+        "index": "NORMAL",
+        "m": 1,
+        "omit": "NONE",
+        "order": "BRT",
+        "reserve_delta": 0,
+        "reserve_sign": 1,
+        "space_turn": true,
+        "turn": -1,
+        "zero_turn": true
+      },
+      "status": "DROP_EQUIVALENT",
+      "table": {
+        "bytes": 1633689,
+        "path": "/Users/vycdev/code/NoitaEyePuzzle/results/rule_sweep_1036_20261105/generated/tables/TURN_MINUS2_N83_A27_normal.actions",
+        "sha256": "24030099335eb1285ff9967497fd8a94c660326ee8e0039311100e8aa1f0c3aa"
+      },
+      "unanchored_roots": 0
+    },
+    {
+      "change": {
+        "field": "zero_turn",
+        "value": false
+      },
+      "equivalence_hash": "f02bb13978deed1db1ee4403143a00499ab7cbd7ac46c152ee42cdd90d646ba7",
+      "equivalent_to": null,
+      "full_table_sha256": "d74a4e116938e7ad446f823c1e7edb4f7379c64b4e46a558b5a108b896e16125",
+      "group": "ZERO_SPACE",
+      "id": "ZERO_TURN_OFF",
+      "rank": 3,
+      "spec": {
+        "bank_delta": 0,
+        "bank_sign": 1,
+        "guard": true,
+        "index": "NORMAL",
+        "m": 1,
+        "omit": "NONE",
+        "order": "BRT",
+        "reserve_delta": 0,
+        "reserve_sign": 1,
+        "space_turn": true,
+        "turn": 1,
+        "zero_turn": false
+      },
+      "status": "UNIQUE",
+      "table": {
+        "bytes": 1633689,
+        "path": "/Users/vycdev/code/NoitaEyePuzzle/results/rule_sweep_1036_20261105/generated/tables/ZERO_TURN_OFF_N83_A27_normal.actions",
+        "sha256": "d74a4e116938e7ad446f823c1e7edb4f7379c64b4e46a558b5a108b896e16125"
+      },
+      "unanchored_roots": 0
+    },
+    {
+      "change": {
+        "field": "space_turn",
+        "value": false
+      },
+      "equivalence_hash": "131b23d96219860c35aa4649874f659e6162737eb387e8fa025bfc3e50861e2a",
+      "equivalent_to": null,
+      "full_table_sha256": "99c34c2d67e1665936dafac7be5c27991876ccdd7715d493bc9831beb3b468ab",
+      "group": "ZERO_SPACE",
+      "id": "SPACE_TURN_OFF",
+      "rank": 3,
+      "spec": {
+        "bank_delta": 0,
+        "bank_sign": 1,
+        "guard": true,
+        "index": "NORMAL",
+        "m": 1,
+        "omit": "NONE",
+        "order": "BRT",
+        "reserve_delta": 0,
+        "reserve_sign": 1,
+        "space_turn": false,
+        "turn": 1,
+        "zero_turn": true
+      },
+      "status": "UNIQUE",
+      "table": {
+        "bytes": 1633689,
+        "path": "/Users/vycdev/code/NoitaEyePuzzle/results/rule_sweep_1036_20261105/generated/tables/SPACE_TURN_OFF_N83_A27_normal.actions",
+        "sha256": "99c34c2d67e1665936dafac7be5c27991876ccdd7715d493bc9831beb3b468ab"
+      },
+      "unanchored_roots": 0
+    },
+    {
+      "change": {
+        "field": "guard",
+        "value": false
+      },
+      "equivalence_hash": "6137a579c531dcfebe4ebb9548a9479219c07ee3cac55c946817f4a3c8058756",
+      "equivalent_to": null,
+      "full_table_sha256": "9b427d34ecd53f3a54185e5a5383025bac15f2e93ec3574404367bcd15a82edc",
+      "group": "GUARD",
+      "id": "ZERO_SHUFFLE_ON",
+      "rank": 3,
+      "spec": {
+        "bank_delta": 0,
+        "bank_sign": 1,
+        "guard": false,
+        "index": "NORMAL",
+        "m": 1,
+        "omit": "NONE",
+        "order": "BRT",
+        "reserve_delta": 0,
+        "reserve_sign": 1,
+        "space_turn": true,
+        "turn": 1,
+        "zero_turn": true
+      },
+      "status": "UNIQUE",
+      "table": {
+        "bytes": 1633689,
+        "path": "/Users/vycdev/code/NoitaEyePuzzle/results/rule_sweep_1036_20261105/generated/tables/ZERO_SHUFFLE_ON_N83_A27_normal.actions",
+        "sha256": "9b427d34ecd53f3a54185e5a5383025bac15f2e93ec3574404367bcd15a82edc"
+      },
+      "unanchored_roots": 0
+    },
+    {
+      "change": {
+        "field": "m",
+        "value": 2
+      },
+      "equivalence_hash": "75ffae0889afbc801a06867ad9d256dc18fbac059b0818b9e753809d14b3c8ab",
+      "equivalent_to": "READLACE",
+      "full_table_sha256": "9e5fc78499d8e84abfdba92e94b89f2fee237e704285339ad7571174ee2d614d",
+      "group": "READER",
+      "id": "READER_M2",
+      "rank": 4,
+      "spec": {
+        "bank_delta": 0,
+        "bank_sign": 1,
+        "guard": true,
+        "index": "NORMAL",
+        "m": 2,
+        "omit": "NONE",
+        "order": "BRT",
+        "reserve_delta": 0,
+        "reserve_sign": 1,
+        "space_turn": true,
+        "turn": 1,
+        "zero_turn": true
+      },
+      "status": "DROP_EQUIVALENT",
+      "table": {
+        "bytes": 1633689,
+        "path": "/Users/vycdev/code/NoitaEyePuzzle/results/rule_sweep_1036_20261105/generated/tables/READER_M2_N83_A27_normal.actions",
+        "sha256": "9e5fc78499d8e84abfdba92e94b89f2fee237e704285339ad7571174ee2d614d"
+      },
+      "unanchored_roots": 0
+    },
+    {
+      "change": {
+        "field": "m",
+        "value": 4
+      },
+      "equivalence_hash": "d3ddb2875df31b970fa43abe1611d8b58163e8bccba3557231a526286115edd1",
+      "equivalent_to": null,
+      "full_table_sha256": "4fcbae8d189742ab4a16dd4bdb2a2804aa08757d9e1eeae97ac8ce68b21ae292",
+      "group": "READER",
+      "id": "READER_M4",
+      "rank": 4,
+      "spec": {
+        "bank_delta": 0,
+        "bank_sign": 1,
+        "guard": true,
+        "index": "NORMAL",
+        "m": 4,
+        "omit": "NONE",
+        "order": "BRT",
+        "reserve_delta": 0,
+        "reserve_sign": 1,
+        "space_turn": true,
+        "turn": 1,
+        "zero_turn": true
+      },
+      "status": "UNIQUE",
+      "table": {
+        "bytes": 1633689,
+        "path": "/Users/vycdev/code/NoitaEyePuzzle/results/rule_sweep_1036_20261105/generated/tables/READER_M4_N83_A27_normal.actions",
+        "sha256": "4fcbae8d189742ab4a16dd4bdb2a2804aa08757d9e1eeae97ac8ce68b21ae292"
+      },
+      "unanchored_roots": 0
+    },
+    {
+      "change": {
+        "field": "m",
+        "value": 5
+      },
+      "equivalence_hash": "79b37e6beea9b93553c266ab2de611ee1566de3a238d67f65a7edd705e9ffd32",
+      "equivalent_to": null,
+      "full_table_sha256": "568f58eead1380bd56036bafa82e8f591d096a46fc907f3961494cdd284deabf",
+      "group": "READER",
+      "id": "READER_M5",
+      "rank": 4,
+      "spec": {
+        "bank_delta": 0,
+        "bank_sign": 1,
+        "guard": true,
+        "index": "NORMAL",
+        "m": 5,
+        "omit": "NONE",
+        "order": "BRT",
+        "reserve_delta": 0,
+        "reserve_sign": 1,
+        "space_turn": true,
+        "turn": 1,
+        "zero_turn": true
+      },
+      "status": "UNIQUE",
+      "table": {
+        "bytes": 1633689,
+        "path": "/Users/vycdev/code/NoitaEyePuzzle/results/rule_sweep_1036_20261105/generated/tables/READER_M5_N83_A27_normal.actions",
+        "sha256": "568f58eead1380bd56036bafa82e8f591d096a46fc907f3961494cdd284deabf"
+      },
+      "unanchored_roots": 0
+    },
+    {
+      "change": {
+        "field": "m",
+        "value": 7
+      },
+      "equivalence_hash": "bc0f45f2ad50e5c0d0f60fb5a3c702b0f0c527296f319c5bf8767bd9283f8062",
+      "equivalent_to": null,
+      "full_table_sha256": "58f1f9c25107edb8fe25f9482aad80de79af3828aae27967fd02effd6feb089f",
+      "group": "READER",
+      "id": "READER_M7",
+      "rank": 4,
+      "spec": {
+        "bank_delta": 0,
+        "bank_sign": 1,
+        "guard": true,
+        "index": "NORMAL",
+        "m": 7,
+        "omit": "NONE",
+        "order": "BRT",
+        "reserve_delta": 0,
+        "reserve_sign": 1,
+        "space_turn": true,
+        "turn": 1,
+        "zero_turn": true
+      },
+      "status": "UNIQUE",
+      "table": {
+        "bytes": 1633689,
+        "path": "/Users/vycdev/code/NoitaEyePuzzle/results/rule_sweep_1036_20261105/generated/tables/READER_M7_N83_A27_normal.actions",
+        "sha256": "58f1f9c25107edb8fe25f9482aad80de79af3828aae27967fd02effd6feb089f"
+      },
+      "unanchored_roots": 0
+    },
+    {
+      "change": {
+        "field": "m",
+        "value": 8
+      },
+      "equivalence_hash": "d3a6b2efc5c6e906bc3136af7404c907e79d5ad51a9cad8ff78780ef9831469c",
+      "equivalent_to": null,
+      "full_table_sha256": "9707af7c50215f852aacc5ec8c005481051585774d2879f91e935a8ee9dda310",
+      "group": "READER",
+      "id": "READER_M8",
+      "rank": 4,
+      "spec": {
+        "bank_delta": 0,
+        "bank_sign": 1,
+        "guard": true,
+        "index": "NORMAL",
+        "m": 8,
+        "omit": "NONE",
+        "order": "BRT",
+        "reserve_delta": 0,
+        "reserve_sign": 1,
+        "space_turn": true,
+        "turn": 1,
+        "zero_turn": true
+      },
+      "status": "UNIQUE",
+      "table": {
+        "bytes": 1633689,
+        "path": "/Users/vycdev/code/NoitaEyePuzzle/results/rule_sweep_1036_20261105/generated/tables/READER_M8_N83_A27_normal.actions",
+        "sha256": "9707af7c50215f852aacc5ec8c005481051585774d2879f91e935a8ee9dda310"
+      },
+      "unanchored_roots": 0
+    },
+    {
+      "change": {
+        "field": "omit",
+        "value": "B"
+      },
+      "equivalence_hash": "5d6693e090cc1f55823ee26c956d777cc8b3d7d79ae6e6f890fc233a1d34c8a7",
+      "equivalent_to": null,
+      "full_table_sha256": "b76d7569c50fb9ba8deffad5baa733242d48d5b524fb53dd10544ac2a390b550",
+      "group": "OMISSION",
+      "id": "OMIT_B",
+      "rank": 5,
+      "spec": {
+        "bank_delta": 0,
+        "bank_sign": 1,
+        "guard": true,
+        "index": "NORMAL",
+        "m": 1,
+        "omit": "B",
+        "order": "BRT",
+        "reserve_delta": 0,
+        "reserve_sign": 1,
+        "space_turn": true,
+        "turn": 1,
+        "zero_turn": true
+      },
+      "status": "UNIQUE",
+      "table": {
+        "bytes": 1633689,
+        "path": "/Users/vycdev/code/NoitaEyePuzzle/results/rule_sweep_1036_20261105/generated/tables/OMIT_B_N83_A27_normal.actions",
+        "sha256": "b76d7569c50fb9ba8deffad5baa733242d48d5b524fb53dd10544ac2a390b550"
+      },
+      "unanchored_roots": 0
+    },
+    {
+      "change": {
+        "field": "omit",
+        "value": "R"
+      },
+      "equivalence_hash": "4f1eb3b478e7b320b6b77818350425c27c9497e0fe06531a2ff17509b31d3f9a",
+      "equivalent_to": null,
+      "full_table_sha256": "246ad932ede169d487f8f045776d069e47768f2454e271323ffe2175956164ce",
+      "group": "OMISSION",
+      "id": "OMIT_R",
+      "rank": 5,
+      "spec": {
+        "bank_delta": 0,
+        "bank_sign": 1,
+        "guard": true,
+        "index": "NORMAL",
+        "m": 1,
+        "omit": "R",
+        "order": "BRT",
+        "reserve_delta": 0,
+        "reserve_sign": 1,
+        "space_turn": true,
+        "turn": 1,
+        "zero_turn": true
+      },
+      "status": "UNIQUE",
+      "table": {
+        "bytes": 1633689,
+        "path": "/Users/vycdev/code/NoitaEyePuzzle/results/rule_sweep_1036_20261105/generated/tables/OMIT_R_N83_A27_normal.actions",
+        "sha256": "246ad932ede169d487f8f045776d069e47768f2454e271323ffe2175956164ce"
+      },
+      "unanchored_roots": 0
+    },
+    {
+      "change": {
+        "field": "omit",
+        "value": "T"
+      },
+      "equivalence_hash": "a50f1d416c544232dba6f14c0435b3be2c78a1802fcd405fbf9206dcb99dd969",
+      "equivalent_to": "TURN_MINUS1",
+      "full_table_sha256": "d1d36a5f769a1749f01cd1614e9c6534dadb3977741729d9370400e59819b603",
+      "group": "OMISSION",
+      "id": "OMIT_T",
+      "rank": 5,
+      "spec": {
+        "bank_delta": 0,
+        "bank_sign": 1,
+        "guard": true,
+        "index": "NORMAL",
+        "m": 1,
+        "omit": "T",
+        "order": "BRT",
+        "reserve_delta": 0,
+        "reserve_sign": 1,
+        "space_turn": true,
+        "turn": 1,
+        "zero_turn": true
+      },
+      "status": "DROP_EQUIVALENT",
+      "table": {
+        "bytes": 1633689,
+        "path": "/Users/vycdev/code/NoitaEyePuzzle/results/rule_sweep_1036_20261105/generated/tables/OMIT_T_N83_A27_normal.actions",
+        "sha256": "d1d36a5f769a1749f01cd1614e9c6534dadb3977741729d9370400e59819b603"
+      },
+      "unanchored_roots": 729
+    }
+  ]
+}
