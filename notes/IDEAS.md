@@ -1,3 +1,25 @@
+## Daily summary — November 4, 2026 (UTC)
+
+We tried restarts, learning from contradictions and a constraint solver to recover the puzzle text from its shared openings.
+The three difficult examples stayed unresolved, and all four fresh tests stalled while naming cards after reaching the correct short key.
+Four matching shuffled tests also ran out of time, so this method did not qualify for a run on the Eye Messages.
+Other lanes checked Finnish opening guesses and puzzles built from small number rules without readable Eye text, and their records are now included below.
+The next task is to write the two card movements as rules the computer can enforce together, then test the difficult examples.
+
+## Step995 —151-letter naming wall
+
+|Date/tier/ID|Hypothesis and test|Result|Numbers and limits|
+|---|---|---|---|
+|2026-11-04/Tier1/995-wall|Eight randomized body/letter orderings per capped true-keyword plant expose heavy tails.|UNCLEAR/BIG_SUBTREE|0/24exhaustions on plants0–2at30s; baseline1/4at60s; synthetic only.|
+|2026-11-04/Tier1/995-V1|Luby randomized restarts exhaust the151letter naming subtree.|UNCLEAR/VAR_SAME_WALL|1/4exhausted exact at60s;12reduced exact sets+4unique whole controls+3fault types pass.|
+|2026-11-04/Tier1/995-V2|Explained naming conflicts and backjumping exhaust the subtree.|UNCLEAR/VAR_SAME_WALL|0/4exhausted exact at60s;12reduced exact sets+4unique whole controls+3fault types pass.|
+|2026-11-04/Tier1/995-V3|LazyCP-SAT permutation constraints and exact failed-prefix cuts exhaust the subtree.|UNCLEAR/VAR_SAME_WALL|0/4exhausted exact at60s;12reduced exact sets+4unique whole controls+3fault types pass.|
+|2026-11-04/Tier1/995-A4-1x|Unknown keyword/free naming recovers fresh texts from151opening letters.|UNCLEAR/P_NONE|0/4exact; all negatives empty:False; caps UNKNOWN; no gate/Eye authorization.|
+|2026-11-04/Tier1/995-controls|Exact set comparisons and separate physical replay validate each implementation before timing.|NOTHING/PASS|60 reduced sets /691200 nominal keys;20 unique whole-text controls;5 actual dropped-keyword calls;3 fault types per batch.|
+|2026-11-04/Tier1/995-keyword-cost|Wrong-keyword refutation, rather than naming, limits the unknown-keyword opening search.|NOTHING on these plants|Final160/160 sampled wrong-keyword calls empty; all4 fresh plants and4 capped nulls stall in the actual parent keyword; CL maximum-sample full-domain forecast87.422s.|
+
+[Report](NAMING_1X_WALL_20261104.md); compact receipts:results/naming_1x_995_20261104/. Recount:481calls,911witnesses,161seals. No cipher SIGNAL or Tier2promotion. REQUEST_DRAFT_995.json remains unsubmitted.
+
 ## Daily summary — November 4, 2026 (UTC), step992
 
 We rebuilt the solver for the card puzzle from its written rules using a different search order.
@@ -22470,3 +22492,34 @@ Four free-naming action priors passed independent physical checks; A4 and A1 rea
 |991-M62_K1|Opening cribs identify free 83-card names under the fixed action prior; a matching menu entry should yield a legal readable text|2 independent plants + 1,000 triples; 4-plant ladder with wrong/null controls; conditional frozen menu gate|UNCLEAR for recovery/model exclusion. P_NONE; exact 0/4; 0/4; 2/4 at 1× / 1.25× / SW. Not eligible; zero gate calls. Eye not authorized; zero calls. [Report](FREE_PRIOR_MENU_20261104.md)|
 |991-M63_G1|Opening cribs identify free 83-card names under the fixed action prior; a matching menu entry should yield a legal readable text|2 independent plants + 1,000 triples; 4-plant ladder with wrong/null controls; conditional frozen menu gate|UNCLEAR for recovery/model exclusion. P_NONE; exact 0/4; 0/4; 2/4 at 1× / 1.25× / SW. Not eligible; zero gate calls. Eye not authorized; zero calls. [Report](FREE_PRIOR_MENU_20261104.md)|
 
+
+
+The leading card-action puzzle families were ported to the Finnish alphabet and checked against separate physical simulations and exhaustive small controls. No readable Eye text appeared; the exact ladder, gate and menu coverage is recorded below.
+
+|Tier|Hypothesis|Expected observation and test|Result|Numbers / receipt|
+|---|---|---|---|---|
+|1|M61_A4 A30, free 83-card naming, frozen 980 Finnish forms|Fresh 151/188/211-letter ladder, corrected owner gate, one conditional menu|NOTHING (EYE_EMPTY)|Ladder P_1_25X; gate 4/4; Eye 2000 real + 200 decoys; [step 993](A30_FREE_NAMING_20261104.md)|
+|1|M61_A1 A30, free 83-card naming, frozen 980 Finnish forms|Fresh 151/188/211-letter ladder, corrected owner gate, one conditional menu|NOTHING (EYE_EMPTY)|Ladder P_SW; gate 3/4; Eye 2000 real + 200 decoys; [step 993](A30_FREE_NAMING_20261104.md)|
+|1|CL A30, free 83-card naming, frozen 980 Finnish forms|Fresh 151/188/211-letter ladder, corrected owner gate, one conditional menu|UNCLEAR (REQUEST_DRAFT_993)|Ladder P_1_25X, 4/4 at 188 letters; gate not run; forecast 462.637 machine minutes; Eye 0 real + 0 decoys; [step 993](A30_FREE_NAMING_20261104.md)|
+
+
+Twelve proposals, six scoped new, produced six mechanisms that passed the declared structure screen and all four owner recovery plants at 99.12% with certified ciphertext equivalence. All six complete Eye searches and all 60 matched nulls were empty; no readable Eye text appeared.
+
+|Tier/date/step|Mechanism|Test and result|Scope|
+|---|---|---|---|
+|2026-11-04 / Tier1 /996 /M71-QW|Quadratic winding meter; NEW_SCOPED; A27; complete scalar/circuit domain564898nominal keys, no free naming.|MECH_COMPATIBLE; pilot2/2 qualifying; owner gate4/4 at1018/1027 with independently certified equivalence; one complete Eye call0/564898keys, four actual-parent nulls0keys.|Finite declared mechanism/key/alphabet/framing only; full49-position E1/W1 mask not reproduced by the inherited source. [Report](MARATHON71_20261104.md).|
+|2026-11-04 / Tier1 /996 /M71-TD|Triangular detent dial; NEW_SCOPED; A27; complete scalar/circuit domain564898nominal keys, no free naming.|MECH_COMPATIBLE; pilot2/2 qualifying; owner gate4/4 at1018/1027 with independently certified equivalence; one complete Eye call0/564898keys, four actual-parent nulls0keys.|Finite declared mechanism/key/alphabet/framing only; full49-position E1/W1 mask not reproduced by the inherited source. [Report](MARATHON71_20261104.md).|
+|2026-11-04 / Tier1 /996 /M71-TC|Three-phase warning lamp; EXTENSION; A27; complete scalar/circuit domain564898nominal keys, no free naming.|MECH_INCOMPATIBLE on two fixed natural-prose plants: all_83_labels, flatness; copied-passage matches18/18/18, labels73/72, Pearson1471.001/1483.124; no pilot/gate/Eye call.|Finite declared mechanism/key/alphabet/framing only; full49-position E1/W1 mask not reproduced by the inherited source. [Report](MARATHON71_20261104.md).|
+|2026-11-04 / Tier1 /996 /M71-SJ|Signed crossword displacement; NEW_SCOPED; A30; complete scalar/circuit domain564898nominal keys, no free naming.|MECH_INCOMPATIBLE on two fixed natural-prose plants: flatness; copied-passage matches18/18/18, labels83/83, Pearson161.104/180.500; no pilot/gate/Eye call.|Finite declared mechanism/key/alphabet/framing only; full49-position E1/W1 mask not reproduced by the inherited source. [Report](MARATHON71_20261104.md).|
+|2026-11-04 / Tier1 /996 /M71-RJ|Reciprocal letter fraction; NEW_SCOPED; A30; complete scalar/circuit domain564898nominal keys, no free naming.|MECH_COMPATIBLE; pilot2/2 qualifying; owner gate4/4 at1018/1027 with independently certified equivalence; one complete Eye call0/564898keys, four actual-parent nulls0keys.|Finite declared mechanism/key/alphabet/framing only; full49-position E1/W1 mask not reproduced by the inherited source. [Report](MARATHON71_20261104.md).|
+|2026-11-04 / Tier1 /996 /M71-HC|Rotating crossword homophones; EXTENSION; A30; complete scalar/circuit domain564898nominal keys, no free naming.|MECH_INCOMPATIBLE on two fixed natural-prose plants: all_83_labels, flatness; copied-passage matches18/18/18, labels58/57, Pearson1015.026/1022.946; no pilot/gate/Eye call.|Finite declared mechanism/key/alphabet/framing only; full49-position E1/W1 mask not reproduced by the inherited source. [Report](MARATHON71_20261104.md).|
+|2026-11-04 / Tier1 /996 /M71-DD|Second-order DDS phase; EXTENSION; A27; complete scalar/circuit domain564898nominal keys, no free naming.|MECH_INCOMPATIBLE on two fixed natural-prose plants: shifted_isomorphs; copied-passage matches0/0/18, labels83/83, Pearson108.088/88.206; no pilot/gate/Eye call.|Finite declared mechanism/key/alphabet/framing only; full49-position E1/W1 mask not reproduced by the inherited source. [Report](MARATHON71_20261104.md).|
+|2026-11-04 / Tier1 /996 /M71-LR|Punctured seven-bit LFSR; EXTENSION; A27; complete scalar/circuit domain564898nominal keys, no free naming.|MECH_COMPATIBLE; pilot2/2 qualifying; owner gate4/4 at1018/1027 with independently certified equivalence; one complete Eye call0/564898keys, four actual-parent nulls0keys.|Finite declared mechanism/key/alphabet/framing only; full49-position E1/W1 mask not reproduced by the inherited source. [Report](MARATHON71_20261104.md).|
+|2026-11-04 / Tier1 /996 /M71-GJ|Gray impulse phase accumulator; NEW_SCOPED; A27; complete scalar/circuit domain564898nominal keys, no free naming.|MECH_COMPATIBLE; pilot2/2 qualifying; owner gate4/4 at1018/1027 with independently certified equivalence; one complete Eye call0/564898keys, four actual-parent nulls0keys.|Finite declared mechanism/key/alphabet/framing only; full49-position E1/W1 mask not reproduced by the inherited source. [Report](MARATHON71_20261104.md).|
+|2026-11-04 / Tier1 /996 /M71-QR|Quadratic-residue multiplication lesson; NEW_SCOPED; A30; complete scalar/circuit domain564898nominal keys, no free naming.|MECH_COMPATIBLE; pilot2/2 qualifying; owner gate4/4 at1018/1027 with independently certified equivalence; one complete Eye call0/564898keys, four actual-parent nulls0keys.|Finite declared mechanism/key/alphabet/framing only; full49-position E1/W1 mask not reproduced by the inherited source. [Report](MARATHON71_20261104.md).|
+|2026-11-04 / Tier1 /996 /M71-PW|Punctured projective fraction wheel; EXTENSION; A27; complete scalar/circuit domain564898nominal keys, no free naming.|MECH_INCOMPATIBLE on two fixed natural-prose plants: valid_channel; copied-passage matchesinvalid/invalid/18, labelsinvalid/invalid, Pearsoninvalid/invalid; no pilot/gate/Eye call.|Finite declared mechanism/key/alphabet/framing only; full49-position E1/W1 mask not reproduced by the inherited source. [Report](MARATHON71_20261104.md).|
+|2026-11-04 / Tier1 /996 /M71-PL|Pascal81 carry punctuation; EXTENSION; A27; complete scalar/circuit domain564898nominal keys, no free naming.|MECH_INCOMPATIBLE on two fixed natural-prose plants: all_83_labels, flatness, opening_forks, shifted_isomorphs; copied-passage matches1/2/18, labels82/82, Pearson589.924/765.299; no pilot/gate/Eye call.|Finite declared mechanism/key/alphabet/framing only; full49-position E1/W1 mask not reproduced by the inherited source. [Report](MARATHON71_20261104.md).|
+
+The full49-position E1/W1 mask was not reproduced by the inherited source construction; no complete Eye-structure fit is claimed. Separate recount:137census calls,57623215candidate-key visits,3389388actual visits,0actual keys/caps; all1008synthetic surviving keys independently replay. Source-supplement timing and audit-only correction are retained in the report.
+
+NEXT: Screen new hidden-state arithmetic transducers against the full E1/W1 mask and shifted-copy isomorphism jointly, on synthetic prose before any gate.
