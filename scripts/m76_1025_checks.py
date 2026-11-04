@@ -6,7 +6,9 @@ for command in commands:
  records.append(dict(command=command,exit_code=p.returncode,output=p.stdout));print(p.stdout,flush=True)
  assert p.returncode==0
 subprocess.run(['git','add','notes/IDEAS.md','README.md','data/research-map.json','research-map.html','notes/MARATHON76_GROWN_OPENINGS_20261104.md','scripts/m76_1025_*','results/marathon76_1025_20261104'],cwd=ROOT,check=True)
-folded=[r['path']for r in read(R/'HANDOFFS1025.json')['folded']]
+all_folds=[r['path']for r in read(R/'HANDOFFS1025.json')['folded']]
+indexed=set(subprocess.check_output(['git','ls-files','-z','--',*all_folds],cwd=ROOT,text=True).split('\0'))if all_folds else set()
+folded=[path for path in all_folds if path in indexed or (ROOT/path).exists()]
 if folded:subprocess.run(['git','add','--',*folded],cwd=ROOT,check=True)
 command=[PY,'scripts/check_artifact_budget.py'];p=subprocess.run(command,cwd=ROOT,stdout=subprocess.PIPE,stderr=subprocess.STDOUT,text=True,env=os.environ);records.append(dict(command=command,exit_code=p.returncode,output=p.stdout));print(p.stdout,flush=True);assert p.returncode==0
 write(R/'CHECKS1025.json',dict(status='PASS',records=records))

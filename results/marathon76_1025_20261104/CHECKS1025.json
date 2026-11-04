@@ -1,0 +1,29 @@
+{
+  "records": [
+    {
+      "command": [
+        "/Users/vycdev/eyeloop/venv/bin/python",
+        "scripts/build_research_map.py"
+      ],
+      "exit_code": 0,
+      "output": "{\"status\": \"PASS\", \"output\": \"research-map.html\", \"nodes\": 243, \"routes\": 7, \"scoped_exclusions\": 71}\n"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_research_map.cjs"
+      ],
+      "exit_code": 0,
+      "output": "✔ ledger is one rooted tree with every node reachable and no orphan or cycle (10.201ms)\n✔ search returns a matching leaf and its ancestors, without unrelated leaves (26.125083ms)\n✔ scoped-exclusion filtering keeps open ancestors visible (6.63ms)\n✔ focus and pinned filters select only their own matches while retaining paths (10.527625ms)\n✔ calibration and capped Eye evidence stay separate and the root remains unsolved (0.986792ms)\n✔ every branch has a concrete entry condition and stopped searches have a revisit gate (479.785208ms)\n✔ rule paths preserve scope and route coverage accounts for every descendant once (5.235542ms)\n✔ guided steps retain ancestors and immediate choices without pulling in other branches (0.734792ms)\n✔ child groups preserve direct parent choices and subtree counts keep statuses separate (5.1895ms)\n✔ page script references only IDs present in the HTML template (1.033375ms)\n✔ actual page script renders, selects details, filters, and pins through DOM events (257.509166ms)\nℹ tests 11\nℹ suites 0\nℹ pass 11\nℹ fail 0\nℹ cancelled 0\nℹ skipped 0\nℹ todo 0\nℹ duration_ms 822.075708\n"
+    },
+    {
+      "command": [
+        "/Users/vycdev/eyeloop/venv/bin/python",
+        "scripts/check_artifact_budget.py"
+      ],
+      "exit_code": 0,
+      "output": "Staged results: 8 files; new 163,912 bytes; largest 141,964 bytes.\nPASS: artifact budget (metadata only; historical unchanged blobs not inspected).\n"
+    }
+  ],
+  "status": "PASS"
+}

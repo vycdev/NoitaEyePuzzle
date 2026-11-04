@@ -6,13 +6,15 @@ assert read(R/'GATE1025.json')['status']=='NOT_ADMITTED_PILOT_FAILED'
 prop=read(R/'PROPOSALS1025.json');ctrl=read(R/'CONTROLS1025.json');reserve=read(R/'RESERVATIONS1025.json');fresh=read(R/'FRESHNESS_PREPILOT1025.json')
 next_task='Build a shared-prefix propagation cache across all A4 keywords, validate exact reduced prefix sets, then price a fresh bilingual GROW pilot.'
 table=['|Letters/body|True extensions surviving|Wrong extensions surviving|Null true extensions surviving|Null wrong extensions surviving|','|---:|---:|---:|---:|---:|']
-for length,z in p['pooled_extensions'].items():
+for length in sorted(p['pooled_extensions'],key=int):
+ z=p['pooled_extensions'][length]
  a=z['plant'];b=z['null'];table.append(f"|{length}|{a['true_survives']}/{a['body_trials']}|{a['wrong_survives']}/{a['wrong_total']}|{b['true_survives']}/{b['body_trials']}|{b['wrong_survives']}/{b['wrong_total']}|")
 def rankstr(x):return 'not reached'if x.get('not_reached')else('outside8192'if x['rank']is None else str(x['rank']))
-gt=['|Plant|Alphabet|Plant/null status|min letters/body, plant/null|Final frontiers, plant/null|True rank at8/12/16/20/24|First truth loss|','|---:|---|---|---|---|---|---|']
+gt=['|Plant|Alphabet|Plant/null status|min letters/body, plant/null|Final frontiers, plant/null|Last true rank|True rank at8/12/16/20/24|First truth loss|','|---:|---|---|---|---|---|---|---|']
 for g in p['grades']:
  loss=g['first_loss'];lost='not lost in completed waves'if loss is None else f"step{loss['step']},position{loss['position']},bodies{loss['bodies']}"
- gt.append(f"|{g['case']}|A{g['A']}|{g['plant_status']}/{g['null_status']}|{g['plant_complete_depth']}/{g['null_complete_depth']}|{g['plant_final_frontier']}/{g['null_final_frontier']}|"+'/'.join(rankstr(g['ranks_at_lengths'][str(l)])for l in [8,12,16,20,24])+f'|{lost}|')
+ last_rank=read(g['rank_receipt']['path'])[-1]['rank'];last_rank='outside8192'if last_rank is None else str(last_rank)
+ gt.append(f"|{g['case']}|A{g['A']}|{g['plant_status']}/{g['null_status']}|{g['plant_complete_depth']}/{g['null_complete_depth']}|{g['plant_final_frontier']}/{g['null_final_frontier']}|{last_rank}|"+'/'.join(rankstr(g['ranks_at_lengths'][str(l)])for l in [8,12,16,20,24])+f'|{lost}|')
 wrong=sum(z['plant']['wrong_survives']for z in p['pooled_extensions'].values());total=sum(z['plant']['wrong_total']for z in p['pooled_extensions'].values())
 elapsed=(dt.datetime.now(dt.timezone.utc)-START).total_seconds();accounts=dict(start_utc=START.isoformat(),utc=dt.datetime.now(dt.timezone.utc).isoformat(),awake_seconds=elapsed,extra_conservative_metadata_overlap_seconds=60,charged_machine_minutes=(elapsed+60)/60,limit_machine_minutes=210,reserved_closeout_minutes=20,limit_awake_hours=4,numerical_workers=1,helpers_remaining=0,clock_basis='Every elapsedUTCsecond charged on the owner-declared never-sleep Mac; native steady-clock caps. No power/event logs inspected.')
 write(R/'ACCOUNTING1025.json',accounts)
@@ -75,9 +77,19 @@ Owned scripts are scripts/m76_1025_*. Generated books, packets, binaries, caches
 
 No private fixture, broad scratch search, historical Eye answer, game/save/login, global install, external research post/contact, unrelated-process intervention or system/power/event-log access occurs. All writes remain in this repository; historical scientific assets and owner98%-plus-equivalence rule remain unchanged. No new cipher SIGNAL or Tier2promotion is claimed.
 
+Closeout checks pass: research-map build, all 11 map tests, and the staged artifact budget. Compact receipts: [proposal freeze](../results/marathon76_1025_20261104/PROPOSALS1025.json), [pilot](../results/marathon76_1025_20261104/PILOT1025.json), [recount](../results/marathon76_1025_20261104/RECOUNT1025.json), [gate disposition](../results/marathon76_1025_20261104/GATE1025.json).
+
 NEXT: {next_task}
 '''
-(ROOT/'notes/MARATHON76_GROWN_OPENINGS_20261104.md').write_text(report)
+def readable_numbers(text):
+ text=re.sub(r'(?<=\d)(?=[A-Za-z])',' ',text)
+ words=r'the|The|required|Required|and|other|all|least|most|including|stricter|extra|explicit|with|versus|lengths?|depths?|caps?|seeds?|through|targets?|codes?|Codes|Marathons?|Marathon|Step|step|lane|Lane|Tier|order|body|unchanged|old|only|Keep|copied|owner|at|position|expected'
+ text=re.sub(r'\b('+words+r')(?=\d)',r'\1 ',text)
+ text=re.sub(r'%(?=[A-Za-z])','% ',text)
+ text=re.sub(r'\b(most|is|are|all)\*\*(?=[A-Za-z0-9])',r'\1 **',text)
+ for old,new in [('omittedc0','omitted c0'),('C0 COGROW','C0COGROW'),('UTCsecond','UTC second'),('elapsedUTC','elapsed UTC'),('lengthL','length L'),('1025900000+4 j+i','1025900000+4*j+i')]:text=text.replace(old,new)
+ return text
+(ROOT/'notes/MARATHON76_GROWN_OPENINGS_20261104.md').write_text(readable_numbers(report))
 # Fold every currently present lane handoff, verbatim, before appending this run.
 ledgerpath=ROOT/'notes/IDEAS.md';ledger=ledgerpath.read_text();folded=[]
 pending=ROOT/'notes/pending'
@@ -126,6 +138,6 @@ node['next']=next_task
 qualification=' Step1025 conditions its next-letter diagnostic on true earlier prefixes; grouped body counts are dependent. Its finite no-crib frontier does not inherit151-letter gate credit, establish an Eye acceptance length or exclude A4. Unrun Eye/null grown depths are unavailable.'
 if 'Step1025 conditions'not in node['limits']:node['limits']+=qualification
 node['evidence']=[e for e in node.get('evidence',[])if e['path']!='notes/MARATHON76_GROWN_OPENINGS_20261104.md']+[dict(path='notes/MARATHON76_GROWN_OPENINGS_20261104.md',label='1025 grown-opening power pilot and no-gate boundary')]
-mp.write_text(json.dumps(data,indent=2,ensure_ascii=False)+'\n')
+mp.write_text(json.dumps(data,indent=2,ensure_ascii=True)+'\n')
 write(R/'REPRODUCE1025.json',dict(python=PY,dependencies='Python3.12standard library;clang++17;no package install',commands=['python -B scripts/m76_1025_stage0.py (fresh task scope only; committed source/book freeze retained)','clang++ -O3 -std=c++17 scripts/m76_1025_grow.cpp -o results/marathon76_1025_20261104/generated/grow','M76_CONTROL_TAG=v2_ python -B scripts/m76_1025_controls.py (fresh output scope only)','python -B scripts/m76_1025_pilot.py (requires pushed freeze; refuses existing sealed outputs)','python -B scripts/m76_1025_recount.py (first recount; refuses existing verification outputs)','python -B scripts/m76_1025_regenerate.py (first replay scope; no solver calls)','python scripts/build_research_map.py','node tests/test_research_map.cjs','python scripts/check_artifact_budget.py'],seeds=read(R/'PILOT_FREEZE1025.json')['seeds'],sources=[dict(book=b['book'],url=b['url'],raw_sha256=b['raw_sha256'],normalized_sha256=b['normalized_sha256'])for b in reserve['new_books']],reproduction='Fresh clone/task-generated scope required for complete campaign; do not overwrite historical outputs. Download pinned public source URLs if ignored books are missing. Recount/regeneration are synthetic only.'))
 clock('stage4_report_written',folded=[r['path']for r in folded])

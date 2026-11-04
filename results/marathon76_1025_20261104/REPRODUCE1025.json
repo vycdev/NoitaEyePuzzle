@@ -1,0 +1,96 @@
+{
+  "commands": [
+    "python -B scripts/m76_1025_stage0.py (fresh task scope only; committed source/book freeze retained)",
+    "clang++ -O3 -std=c++17 scripts/m76_1025_grow.cpp -o results/marathon76_1025_20261104/generated/grow",
+    "M76_CONTROL_TAG=v2_ python -B scripts/m76_1025_controls.py (fresh output scope only)",
+    "python -B scripts/m76_1025_pilot.py (requires pushed freeze; refuses existing sealed outputs)",
+    "python -B scripts/m76_1025_recount.py (first recount; refuses existing verification outputs)",
+    "python -B scripts/m76_1025_regenerate.py (first replay scope; no solver calls)",
+    "python scripts/build_research_map.py",
+    "node tests/test_research_map.cjs",
+    "python scripts/check_artifact_budget.py"
+  ],
+  "dependencies": "Python3.12standard library;clang++17;no package install",
+  "preservation": "Do not rerun the source selector to reproduce frozen plants. Use PILOT_FREEZE1025 book IDs and hashes; m76_1025_regenerate.py fetches those public pilot books if missing. Full solver reruns require a fresh generated scope and preserve every original output seal.",
+  "python": "/Users/vycdev/eyeloop/venv/bin/python",
+  "reproduction": "Fresh clone/task-generated scope required for complete campaign; do not overwrite historical outputs. Download pinned public source URLs if ignored books are missing. Recount/regeneration are synthetic only.",
+  "seeds": {
+    "key": "1025200000+i",
+    "null": "1025300000+i",
+    "source": "1025100000+i"
+  },
+  "sources": [
+    {
+      "book": 56600,
+      "normalized_sha256": "eef7b4d6c0836901b12fddfc7d2541f027fcd194ff2c2935e2936aff285f5c0a",
+      "raw_sha256": "cdd499ba9bc37af524790fec7918bfbb8c3fee674399bcdde33c860d5e82b399",
+      "url": "https://www.gutenberg.org/cache/epub/56600/pg56600.txt"
+    },
+    {
+      "book": 56601,
+      "normalized_sha256": "2147f832023b7c3535676e25679b4d4fdf13f566a9b1fef454d6bceeecda827b",
+      "raw_sha256": "b9998df5390df3acbc739ce58d30e35c9b606c6af3bb9e4395f15609c98179e6",
+      "url": "https://www.gutenberg.org/cache/epub/56601/pg56601.txt"
+    },
+    {
+      "book": 56602,
+      "normalized_sha256": "730dd0f6768a57755f170613a60776673713ed0cfab8e2a1842fd21745f43df8",
+      "raw_sha256": "9dd1b486ed1530c31c1a3af1c653985a04dc61e93a2eb981cada9115cb001071",
+      "url": "https://www.gutenberg.org/cache/epub/56602/pg56602.txt"
+    },
+    {
+      "book": 56603,
+      "normalized_sha256": "93ce336fce3289f907041945d6bb53ef153149651d5576af177276feed004ea8",
+      "raw_sha256": "4a09485e5b8925ca622ac3973c3204f4a3833d4c57b132532a7eab6110f8eac7",
+      "url": "https://www.gutenberg.org/cache/epub/56603/pg56603.txt"
+    },
+    {
+      "book": 56605,
+      "normalized_sha256": "52fa7a04796a2d9530240b7e1177b4f4f89f76c603a6803db116b226b93fae79",
+      "raw_sha256": "5f032d757d9bca65a2a554af1f1a25a3f029026da4048d2bafada0097cd49723",
+      "url": "https://www.gutenberg.org/cache/epub/56605/pg56605.txt"
+    },
+    {
+      "book": 56608,
+      "normalized_sha256": "b22077189c74f04c38fa867df541608be324392afc50a406a777577bc5b47b8c",
+      "raw_sha256": "75bd14333813781bb12b1e9666b32bf40b38b637602c10b60c98642d46a4555b",
+      "url": "https://www.gutenberg.org/cache/epub/56608/pg56608.txt"
+    },
+    {
+      "book": 55937,
+      "normalized_sha256": "61272a2656f77f46c49b8c2ddb8cd964dea3903c8135f92631ef3539ddf85d58",
+      "raw_sha256": "091b1cae67e3faa8462e8df47e22fbcc034eb157995a778eb0ca9769d05cf15a",
+      "url": "https://www.gutenberg.org/cache/epub/55937/pg55937.txt"
+    },
+    {
+      "book": 50517,
+      "normalized_sha256": "aad4ea3f997ec640a95a621a2f29e2e112b61b5c66d671915a01bc6556021546",
+      "raw_sha256": "de5cd407ab5dc8998bb5de7a128a534c87a2ad836251b2fe085bea8bc80e094a",
+      "url": "https://www.gutenberg.org/cache/epub/50517/pg50517.txt"
+    },
+    {
+      "book": 57727,
+      "normalized_sha256": "f283b76e6ebbd85e9f9641a1483734b0dc628dd0db3450ec41b14f95e66a5478",
+      "raw_sha256": "8bd52455684ef517bca14d5bc3c275ffeeb889ee0fb0be25685acd0c7a7e62e1",
+      "url": "https://www.gutenberg.org/cache/epub/57727/pg57727.txt"
+    },
+    {
+      "book": 54306,
+      "normalized_sha256": "289e7284b97fa26b555455438e5f22501bdf9aad03b323445358d462dee4683e",
+      "raw_sha256": "1678203f364f69d71c36a6bf45aaae7eeddb73dc091791c32830c1a4bfc81e36",
+      "url": "https://www.gutenberg.org/cache/epub/54306/pg54306.txt"
+    },
+    {
+      "book": 71137,
+      "normalized_sha256": "861e9bd4c107a97bd45060fe88a09b949a2c67d81e4874c1b366cea58c99e74b",
+      "raw_sha256": "6a795dba60d395c1cccfdf8e334a64926234458a1bbd001ac3fcf548e64dd330",
+      "url": "https://www.gutenberg.org/cache/epub/71137/pg71137.txt"
+    },
+    {
+      "book": 56125,
+      "normalized_sha256": "f569d1caaae88686bdd3f60d6c6212c840657177f5b4d12d3ece4c70b17e33a2",
+      "raw_sha256": "6df459e8677bd731f489a011e50a5e90853ca43e84f9532c9dae07b1ce412ea7",
+      "url": "https://www.gutenberg.org/cache/epub/56125/pg56125.txt"
+    }
+  ]
+}

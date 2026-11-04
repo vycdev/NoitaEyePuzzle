@@ -1,3 +1,36 @@
+## Daily summary — November 4, 2026 (UTC), step 1025
+
+Four new reasoning roles proposed twelve ways to decode the puzzle, including seven new local hypotheses.
+Only the idea that grows a guessed beginning one letter at a time advanced to fresh English and Finnish trials.
+With the correct earlier letters supplied, every true beginning passed the card rules through 32 letters, while 3652 of 4950 wrong next-letter trials were rejected.
+The search passed its frozen power test on only 0 of four cases, so no new recovery test or Eye search was allowed.
+No readable Eye text appeared, and the next task is to compress the shared beginning search exactly before trying another fresh pilot.
+
+<!-- BEGIN_STEP1025 -->
+## Step1025 — Marathon76 grown shared openings
+
+|Date/tier/ID|Hypothesis and expected observation|Test|Result and scope|
+|---|---|---|---|
+|2026-11-04/Tier1/1025-GROW|Grow one letter at a time in every body in the same full-ciphertext-prefix class, over every A4 keyword and free naming. Keep8192 language-ranked partial cribs; exact full-message forced propagation prunes after each group letter. Grow uniformly through32 letters/body, traversing2/5/9/20/24 and into bodies. (EXTENSION)|Finish each surviving32-letter crib with unchanged1019P1 and independent1023 physical grading.|UNCLEAR / FAIL_POWER: 0/4 affordable retained truths; wrong extensions1298/4950; null-emptyFalse;0gate/Eyecalls. Caps UNKNOWN for exclusion.|
+|2026-11-04/Tier1/1025-SEAMRESET|Treat each opening as at most two verbatim-window seams. Grow the seam positions jointly with text; restart the language history only at these positions, paying log(1/64) per seam. A seam shared before a fork is one shared choice. (NEW_SCOPED)|Recover all nine texts with free naming and the chosen seam/text pair, then exact re-encryption.|UNCLEAR / NOT_RUN: deferred before pilots for frozen cost/overlap priority; no scientific rejection.|
+|2026-11-04/Tier1/1025-FORKBRIDGE|A source prior puts word boundaries immediately on both sides of each fork-letter group at depths2/5/9/20/24; order5 scores the fork plus four letters on each side, with no fixed literal words. (NEW_SCOPED)|A complete naturally spaced nine-body decode satisfying every declared fork-centered boundary.|UNCLEAR / NOT_RUN: deferred before pilots for frozen cost/overlap priority; no scientific rejection.|
+|2026-11-04/Tier1/1025-LEADQUOTIENT|Store one representative of each provably identical post-first-card state, retaining the equivalent leading letters as a set. Spend the saved beam slots on later letters. (EXTENSION)|Complete all nine plaintexts with explicit two-legal-key certificates for leading alternatives.|UNCLEAR / NOT_RUN: deferred before pilots for frozen cost/overlap priority; no scientific rejection.|
+|2026-11-04/Tier1/1025-KEYCHECKSUM|Derive x from sum of the first24 letter indices moduloA and k from the sum of position-times-letter moduloA in body0. Retain only A4 keywords satisfying those two equations; no numeric naming. (NEW_SCOPED)|Decode all bodies under the header-derived keyword, free naming and exact re-encryption.|UNCLEAR / NOT_RUN: deferred before pilots for frozen cost/overlap priority; no scientific rejection.|
+|2026-11-04/Tier1/1025-STOPHARMONIC|Constrain the three fork children at depth24 to a,b,c with b-a=d and c-b=d moduloA for one nonzero d; keep later body text free. This is a literal arithmetic source prior, not inferred musical authorship. (NEW_SCOPED)|A full decode whose three branch letters satisfy the paid interval prior; all d enumerated.|UNCLEAR / NOT_RUN: deferred before pilots for frozen cost/overlap priority; no scientific rejection.|
+|2026-11-04/Tier1/1025-NULLMASS|Rank a partial opening by order5 logP minus log(1+the sum of legal-keyword counts for four matched synthetic null parents carrying that exact prefix). Freeze the estimator on pilot sources; never choose it from Eye outcomes. (NEW_SCOPED)|Use the frozen null-mass rank to complete nine bodies and verify every card.|UNCLEAR / NOT_RUN: deferred before pilots for frozen cost/overlap priority; no scientific rejection.|
+|2026-11-04/Tier1/1025-FLOODLAG|Source law: body0 and body1 are independent prose except that their order5 context states, not literal letters, are equal after the first13-symbol ciphertext return. Require equality only of model backoff-state IDs; card equality remains physical. (NEW_SCOPED)|A full nine-body card-legal decode satisfying the one frozen backoff-state equality.|UNCLEAR / NOT_RUN: deferred before pilots for frozen cost/overlap priority; no scientific rejection.|
+|2026-11-04/Tier1/1025-C0COGROW|Co-grow one extra leading plaintext letter per body under CT framing, or the admissible A30 KEY role, before the shared-prefix tree. (EXTENSION)|Complete and certify all1036CT characters or1027KEY characters with the exact role adapter.|UNCLEAR / NOT_RUN: deferred before pilots for frozen cost/overlap priority; no scientific rejection.|
+|2026-11-04/Tier1/1025-SIBLINGPAIR|At the depth20 fork, siblings6/7/8 are three independent inflections of a shared two-word English/Finnish stem chosen by a source-only finite-state transducer; the transducer is external to the card consumer and supplies full candidate cribs. (NEW_SCOPED)|Enumerate its finite complete cribs, recover free naming, and decode all nine bodies.|UNCLEAR / NOT_RUN: deferred before pilots for frozen cost/overlap priority; no scientific rejection.|
+|2026-11-04/Tier1/1025-KEYQUOTA|Reserve32 beam slots per surviving keyword before merging remaining language-ranked slots, paying duplicates explicitly. (EXTENSION)|P1 completion of the quota-grown frontier with independent physical grading.|UNCLEAR / NOT_RUN: deferred before pilots for frozen cost/overlap priority; no scientific rejection.|
+|2026-11-04/Tier1/1025-NOGOODTRIE|Cache a sound full-propagation contradiction by exact keyword and the shortest proved prefix dependency; reuse it only for descendant crib prefixes. (EXTENSION)|Same complete grown-opening decode with no answer-set change.|UNCLEAR / NOT_RUN: deferred before pilots for frozen cost/overlap priority; no scientific rejection.|
+|2026-11-04/Tier1/1025-controls|Growth preserves legal puzzle prefixes and all keywords.|12complete reduced sets repeated;2full-size curves repeated;30-letter serializer; independent recount.|PASS controls only;45primary calls,164physical replays;0recovery credit.|
+|2026-11-04/Tier1/1025-root-power|True earlier openings remain legal and wrong next letters die.|4fresh bilingual plants,4matched nulls;33uniform caps;8/12/16/20/24all-letter group extensions.|UNCLEAR for decoding:132/132true keyword/cap checks;1298/4950wrong body trials survive; dependent groups disclosed.|
+
+[Report](MARATHON76_GROWN_OPENINGS_20261104.md); [pilot](../results/marathon76_1025_20261104/PILOT1025.json); [recount](../results/marathon76_1025_20261104/RECOUNT1025.json). No readable Eye text; no family exclusion or transferred151-letter gate.
+
+NEXT: Build a shared-prefix propagation cache across all A4 keywords, validate exact reduced prefix sets, then price a fresh bilingual GROW pilot.
+<!-- END_STEP1025 -->
+
 ## Daily summary — November 4, 2026 (UTC), step 1023
 
 We independently rebuilt a language guided card solver and checked its recovered puzzle texts.
@@ -23120,3 +23153,43 @@ Step 1019 is in progress. Historical language-guided naming witnesses replay exa
 |Tier|Idea|Verdict|Evidence|
 |---|---|---|---|
 |1|1019 hybrid language-guided A4 naming|IN_PROGRESS|notes/HYBRID_NAMING_20261104.md|
+
+
+## Folded completion handoff — step1021_IDEAS_ROWS
+
+# Step1021 Tier 1 handoff — whole-message ordering, lane2
+
+Whole-message permutations preserve the legal puzzle-key set within each fixed cipher domain, but a misplaced opening guess can reject the true key at positions1–4. Block-of-four reversal passed one fresh A27 tolerant gate; its conditional, frozen-menu Eye result is recorded in the report and completion receipts, with no readable Eye text observed.
+
+|Tier|Step|Idea / finite scope|Outcome|Evidence|
+|---|---|---|---|---|
+|1|1021|Six whole-message families,19 parameter choices,5 consumers; BASE933 comparator|95 cells:36 CRIB_SCATTERED,36 LANGUAGE_BLIND,18 TRANSPARENT,5 DIFFERENT_CIPHER. Existing crib-free B2/966/968/974/998 runs already cover input-only permutations within their own frozen key domains; no free-naming A4 exclusion.|`notes/WHOLE_MESSAGE_DESIGNS_20261104.md`; `results/whole_message_1021_20261104/DESIGNS1021.json`; `PROOFS1021.md`|
+|1|1021|REV/COL3/RAIL2/BLK4; each2A27+2A30,188/174/151 original-letter guesses transported|Unchanged fronts0/4 everywhere; adapted BLK gated2/4,relation3/4,LDS1/4,ANNEAL0/4; other designs0/4. Correct wire/key never physically contradicts; wrong-front crib breaks at1–4, distinct from historical physical-only depth near18.|`PILOT1021.json`; `ANATOMY1021.json`; full report|
+|1|1021|One complete-body inverse-language prototype on failed REV,120seconds/call|0/4; all4wrong/4null entries also cap, no keys. UNKNOWN; no family exclusion or gate credit.|`WHOLE_POWER1021.json`; `WHOLE_CONTROLS1021.json`|
+|1|1021|Single fresh A27 BLK4/1011-derived e1 owner gate, frozen/pushed before plants|4/4 pass:3exact and1certified1018/1027;8/8matched negatives exhaustive EMPTY. Old relation menu has0/402 potentially consistent first-two-symbol entries for this design; gate uses tolerant MENU1015.|`GATE1021.json`; `GATE_RESULT1021.json`; `FINAL_REPLAY1021.json`; `PUBLIC_MENU_DIAGNOSTIC1021.json`|
+|1|1021|One gate-authorized BASE/A27 BLK4 Eye attempt, frozen4200-menu order|Four Eye-parent nulls receive100frozen real entries each before parent; final parent638/remaining3562/caps0 counts are in `EYE_RESULT1021.json` and exact ranks/hashes in unsubmitted `REQUEST_DRAFT_1021.json`. Incomplete menu coverage is UNKNOWN.|`EYE_RUN1021.json`; `EYE_RESULT1021.json`; `REQUEST_DRAFT_1021.json`; `RECOUNT1021.json`|
+
+Single next agent-only task: build fresh full-geometry plants for aligned end-to-front encryption and power-test the reversed-wire decoder. The suppression-counter item remains retired; this handoff authorizes no repeat Eye sweep.
+
+
+## Folded completion handoff — step1024_IDEAS_ROWS
+
+S's sound suffix bound preserved every control answer and recovered the exposed English hard truth at 436.263 seconds, qualifying at C=600 with the three designated Finnish truths. The fresh Finnish gate produced 3/4 owner passes; the conditional Eye run made 1632 null and 408 Eye calls, with 0 Eye keys and no readable Eye text.
+
+|Tier|Hypothesis|Test|Result|Numerical receipt|
+|---|---|---|---|---|
+|1|Sound suffix reachability makes complete relation naming practical at600seconds|12finite complete sets,4English truths,20Finnish negatives,exposedpositivepilot and frozen freshFinnishgate|UNCLEAR|Scontrols pass;hard1/2;3/3designatedFinnishtruths;gate3/4;[report](../FINNISH_LANGUAGE_RELATION_20261104.md)|
+|1|P1language order can reorder the complete relation consumer|12finite complete sets and EnglishEN0censuscontrol|UNCLEAR|12/12sets;truth .384540s;10.0148scensuscap;L dropped unchanged;LS notadmitted|
+|1|The408-entryA30effective relation menu admits an Eye key|Frozen conditional959nulls-first sweep|NOTHING|null1632/1632,Eye408/408,keys0,caps0;unrunUNKNOWN|
+
+NEXT: Run a new frozen L/LS control and hard-truth pilot separating full-size truth recovery from reduced complete-set validation, to prepare less restrictive crib recovery.
+
+
+## Folded completion handoff — step1026_IDEAS_ROWS
+
+| Step | Tier | Idea / scope | Outcome | Evidence |
+|---|---|---|---|---|
+| 1026 | 1 | Whole blank word fields in 1012 A4 relation forms, F1/F3/F3S, A27/A30 | UNCLEAR: mandatory fault-control stop; no pilot/gate/Eye evidence | [Report](../SKELETON_FIELDS_20261104.md); MENUS1026, CONTROLS1026, RECOUNT1026 |
+| 1026 | 1 | Exact blank-field equality/inequality consumer with pinned S/J relaxation | 12/12 reduced complete physical answer sets and 4/4 exposed truths match; dropped tie caught, dropped inequality not caught, unsound-prune test unrun | CONTROLS1026 and ANATOMY1026; no recovery or exclusion credit |
+
+The blank-field menus contain 392/360/202 effective English entries and 400/360/202 Finnish entries at F1/F3/F3S, with eight real family skeletons per alphabet at F3S. A mandatory fault-control failure stopped the task before pilots, gates or any Eye/null calls; all unrun ranges remain UNKNOWN, and no readable Eye text appeared.
