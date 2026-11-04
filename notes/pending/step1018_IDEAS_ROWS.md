@@ -1,6 +1,6 @@
 # Step1018 Tier1 lane handoff
 
-Six structural or partial-naming proposals (three scoped new) pass 72 complete reduced-set comparisons and 18 injected fault types; the power results and incomplete cells are recorded below. No readable Eye text appeared: 0 Eye and 0 Eye-parent-null calls, with no new owner-gate authorization; the detector-extended copy premise excludes truth in 2/4 prepared packets.
+Six structural or partial-naming proposals (three scoped new) pass 72 complete reduced-set comparisons and three fault types detected for each proposal; the power results and incomplete cells are recorded below. No readable Eye text appeared: 0 Eye and 0 Eye-parent-null calls, with no new owner-gate authorization; the detector-extended copy premise excludes truth in 2/4 prepared packets.
 
 |Tier|Proposal|Result|Evidence|
 |---|---|---|---|
