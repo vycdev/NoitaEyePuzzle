@@ -6,7 +6,7 @@ def plant(pt,m,A,seed,h=1):
  for s in range(m['r']):
   labels=rng.sample(range(83),min(83,A*h))
   # h=1 is an arbitrary injective row. Fallback balanced homophone quotas
-  # use h<=floor(83/A); choices are deterministic public body-clock modulo h.
+  # use h<=floor(83/A), with uniform public-choice-rule homophone selection.
   assert A*h<=83
   E.append([labels[a*h:(a+1)*h]for a in range(A)])
  ct=[];hist=[0]*m['k']
@@ -14,7 +14,7 @@ def plant(pt,m,A,seed,h=1):
   if m['reset']:hist=[0]*m['k']
   body=[]
   for t,a in enumerate(row):
-   s=state(m,hist,t);c=E[s][a][t%h];body.append(c);hist=(hist+[c])[-m['k']:]
+   s=state(m,hist,t);c=E[s][a][rng.randrange(h)if h>1 else 0];body.append(c);hist=(hist+[c])[-m['k']:]
   ct.append(body)
  return ct,E
 def supplied(ct,m,E):
