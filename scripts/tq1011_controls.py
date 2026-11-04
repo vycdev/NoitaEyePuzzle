@@ -75,6 +75,10 @@ def main():
     faults = [dict(name=n,certificate=c) for n,c in zip(
         ['NONLEADING_TEXT_FAULT','LATER_CIPHERTEXT_DECK_FAULT','LEGAL_ONE_BODY_ALTERNATIVE'],[c1,c2,c3])]
     write(G/'HISTORICAL_CERTIFICATES1011.json',full)
+    write(G/'CERTIFICATE_FAULT_PACKETS1011.json',[
+        dict(selected=fault1,planted=ans,ct=ct,A=A,certificate=c1),
+        dict(selected=fault2,planted=ans,ct=ct,A=A,certificate=c2),
+        dict(selected=fault3,planted=planted,ct=ct3,A=A,certificate=c3)])
     write(R/'CERTIFICATE_CONTROLS1011.json',dict(status='PASS',
           historical_selected_alternatives=len(rows),historical_witnesses=len(full),
           historical=rows,constructed_variants=len(variants),variants=variants,
