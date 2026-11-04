@@ -1,5 +1,6 @@
 """Unchanged930 wrapper of904/759; owned binary location only."""
 from tol1001_common import *
+from tol1001_source import flatten,split,validate_framing
 import numpy as np
 def array(x):return np.ascontiguousarray(x,dtype=np.int32)
 import ctypes as C

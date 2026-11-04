@@ -6,7 +6,7 @@ def main():
  (ROOT/'scripts/tol1001_physical27.py').write_bytes((ROOT/'scripts/fpm991_physical.py').read_bytes())
  (ROOT/'scripts/tol1001_physical.py').write_bytes((ROOT/'scripts/a30fn993_physical.py').read_bytes())
  (ROOT/'scripts/tol1001_models.py').write_text((ROOT/'scripts/a30fn993_models.py').read_text().replace('from a30fn993_common import *','from tol1001_common import *'))
- (ROOT/'scripts/tol1001_nulls.py').write_text((ROOT/'scripts/fpm991_nulls.py').read_text().replace('from fpm991_common import *','from tol1001_common import *').replace('null991.dylib','null1001.dylib'))
+ (ROOT/'scripts/tol1001_nulls.py').write_text((ROOT/'scripts/fpm991_nulls.py').read_text().replace('from fpm991_common import *','from tol1001_common import *').replace('null991.dylib','null1001.dylib').replace('from tol1001_common import *','from tol1001_common import *\nfrom tol1001_source import flatten,split,validate_framing'))
  s=(ROOT/'scripts/tol1001_exact30.cpp').read_text()
  s=s.replace('int t[BB];','int t[BB],errors[BB];')
  s=s.replace('int N,A,B,base,mode,fault,limit,skip;', 'int N,A,B,base,mode,fault,limit,skip,budget,orth;')

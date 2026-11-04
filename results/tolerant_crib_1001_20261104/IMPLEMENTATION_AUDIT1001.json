@@ -1,0 +1,13 @@
+{
+  "stage0_actual_replay_invocations": 3,
+  "stage0_distinct_replayed_plants": 2,
+  "stage0_setup_correction": "The first pin script assumed the A30 search wrapper existed in the earlier port-creation commit. It did not; this was a provenance-lookup setup error, not a changed-source or replay mismatch. One A27 recorded replay had completed before that lookup failed. The corrected pin script uses each file's actual last commit plus the pushed gate's frozen hash, then replays A27 and A30. Initial A27 replay output was replaced by the identical-witness repeat, so its initial runtime is unavailable; all elapsed time remains charged. No fresh gate credit is claimed by these historical replays.",
+  "fault_control_setup_correction": "The first nonbijective-naming fault test allowed one paid mismatch and therefore did not force the intended card collision; it returned legal alternatives. A preserved second call with exact e0 cribs forces the collision and the separate checker catches the invalid naming. The engine was unchanged.",
+  "fresh_source_setup_correction": "An initial collector treated every integer in old source plans as a used book ID; candidate plans contain the whole Finnish catalogue. Before any plant, ID collection was restricted to source identities, explicit used/reserved lists and public source URLs/filenames; candidate/excluded/catalogue orders are not consumption records. All hash strings are conservatively retained. The corrected union covers all 1726 source metadata manifests available at that checkpoint.",
+  "temporary_file_correction": "A syntax-only py_compile invocation briefly wrote task-owned bytecode in scripts/__pycache__; those exact tol1001 bytecode files were removed. Scientific data and persistent caches remain under the task's ignored generated directory.",
+  "worker_scope": "All native puzzle-search, compile and numerical calls were serial. Read-only Git metadata diagnostics overlapped housekeeping; no second numerical worker or agent was used.",
+  "blinding": "Same-executor procedural input/output sealing; no OS-enforced or independent-human blindness is claimed.",
+  "historical_scientific_inputs_modified": false,
+  "other_clones_modified": false,
+  "longjob_access": "status only; no job copy or jl964 path access"
+}
