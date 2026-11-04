@@ -1,0 +1,11 @@
+{
+  "already_running_call_cap_unchanged": true,
+  "first_pass_binary_sha256": "17baec02651d5e299319dd1bc415c45c2b3a70954e9c28b66d34f0f13d511f07",
+  "governor_cap_seconds": 15,
+  "governor_installed_utc": "2026-11-04T14:08:25Z",
+  "governor_script": "#!/bin/sh\n# Task-owned census governor: the current child retains its original cap;\n# subsequent first-pass cells get fifteen seconds to preserve retry time.\nexec /Users/vycdev/code/NoitaEyePuzzle/results/tolerant_windows_1015_20261104/generated/counter_v1 \"$1\" \"$2\" 15 \"${4:-}\"\n",
+  "own_controller_pid_from_exact_log": 37626,
+  "own_signal_attempt": "SIGINT denied by sandbox; no process interruption occurred",
+  "process_metadata": "Exact own-log lsof only succeeded; ps/pgrep denied; no unrelated process accessed or changed",
+  "purpose": "Preserve the original30-minute census budget for storage repair and positive witnesses; controls and Eye consumer unchanged"
+}

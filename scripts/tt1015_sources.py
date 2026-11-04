@@ -101,7 +101,7 @@ def main(close=False):
             if sum(b['A']==A for b in books) == 4:break
         assert sum(b['A']==A for b in books) == 4,('PUBLIC_SOURCE_SHORTAGE',A)
     write(R/'RESERVATIONS1015.json',dict(books=books,rejected=rejected,
-          role='first2/alphabet ladder; next4/alphabet gate; stages use disjoint public books',
+          role='four fresh gate-reserved books per alphabet',
           metadata_manifests=len(rows),inventory_sha256=sha(G/'SOURCE_INVENTORY1015.json'),
           excluded_ids=len(ids)-len(books),excluded_hashes=len(hashes)-2*len(books),
           all_id_normalized_collapsed_hashes_fresh=True,

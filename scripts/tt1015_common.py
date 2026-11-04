@@ -3,7 +3,11 @@ import sys;sys.dont_write_bytecode=True
 import os,sys
 from pathlib import Path
 ROOT=Path(__file__).resolve().parents[1]
-R=ROOT/'results/tolerant_windows_1015_20261104';G=R/'generated'
+BASE_R=ROOT/'results/tolerant_windows_1015_20261104'
+R=Path(os.environ.get('TT1015_OUTPUT_ROOT',str(BASE_R))).resolve()
+if R!=BASE_R and not R.is_relative_to(BASE_R/'generated'):
+ raise ValueError('Reproduction writes must remain in step1015 generated storage')
+G=R/'generated'
 LANE3=Path('/Users/vycdev/code/NoitaEyePuzzle-lane3')
 for tc_dir in ['tmp','cache','inputs','outputs','tables','answers','books']:(G/tc_dir).mkdir(parents=True,exist_ok=True)
 for k in ['OMP_NUM_THREADS','OPENBLAS_NUM_THREADS','MKL_NUM_THREADS','VECLIB_MAXIMUM_THREADS','NUMEXPR_NUM_THREADS','BLIS_NUM_THREADS','UV_THREADPOOL_SIZE']:os.environ[k]='1'
@@ -11,6 +15,7 @@ for k in ['TMPDIR','TMP','TEMP']:os.environ[k]=str(G/'tmp')
 os.environ.update(PYTHONDONTWRITEBYTECODE='1',XDG_CACHE_HOME=str(G/'cache'),CLANG_MODULE_CACHE_PATH=str(G/'cache/clang'));sys.dont_write_bytecode=True
 import json,hashlib,datetime,time,subprocess,random,itertools,functools,math,re,collections,resource
 START=datetime.datetime.fromisoformat('2026-11-04T13:12:25+00:00')
+if R!=BASE_R:START=datetime.datetime.now(datetime.timezone.utc)
 EXTRA_MACHINE_SECONDS=0.0 # Serial execution only; all elapsed time conservatively charged.
 L=[98,102,117,101,136,123,118,119,113];OFF=[sum(L[:i])for i in range(9)];OPEN=[24,24,24,5,9,5,20,20,20]
 ABC={27:'abcdefghijklmnopqrstuvwxyz ',30:'abcdefghijklmnopqrstuvwxyzäöå '}
