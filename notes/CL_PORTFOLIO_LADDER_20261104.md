@@ -7,3 +7,16 @@ The new portfolio enumerates the complete 1030 necessary-condition root census b
 Controls pass: 12 reduced complete key/plaintext sets equal exhaustive physical brute force through exact P1 completion; four exposed full-text truths replay correctly; brute-force-selected dropped-root, starved-root and wrong-action faults are all caught. A one-root same-seed comparison matches the unmodified 1030 witness and evaluation count. These exposed controls earn no owner-gate credit.
 
 Stage 0 pins pass. The all-lane reservation audit covers **26,601 committed metadata manifests**, including explicit used/reserved fields; the missing numbered1009name subset is supplemented by its inherited source-only pins. PG56400–56403 remain gate-only reservations, while PG56404/56406/56407/56408 are exposed. Stage1controls and exposed calls overlap the final source-metadata scan, within two numerical workers. No Eye ciphertext has been opened or hashed by step 1031. Shared ledgers/maps, AGENTS, README, other lanes' outputs and the excluded long-job paths remain untouched. The initial discovery included a wider filename inventory than needed; no prohibited private fixture, historical Eye answer, scratch content or long-job content was read or hashed. Later reads use exact allowlisted paths.
+
+Stage 1 full-domain exposed test: **6/6 exact texts**, with complete legal keys and independent physical re-encryption of all1,027characters per plant. Outputs were sealed together before grading. The unchanged1030census independently matches all six portfolio root sets.
+
+|Plant|Surviving roots|Correct|Native seconds|
+|---|---:|---:|---:|
+|0|5|1027/1027|2.735|
+|1|1|1027/1027|11.149|
+|2|1|1027/1027|5.574|
+|3|1|1027/1027|124.257|
+|4|2|1027/1027|96.472|
+|5|1|1027/1027|1.867|
+
+Plant0 from1030now recovers exactly in2.735seconds across five surviving roots, removing the observed first-root trap. No policy was retuned after exposure. The solver, ordering, slices and per-root state are frozen for the ladder.
