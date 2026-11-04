@@ -8,6 +8,12 @@ def project(e,A,shape):
     if any(p is None or len(p)<n for p,n in zip(ps,ns)):return None
     try:return[[ABC[A].index(c)for c in p[:n]]for p,n in zip(ps,ns)]
     except ValueError:return None
+def compatible(k):
+    for b,c,f in TREE:
+        for t in range(min(f,len(k[b]),len(k[c]))):
+            if k[b][t]!=k[c][t]:return False
+        if f<len(k[b])and f<len(k[c])and k[b][f]==k[c][f]:return False
+    return True
 def build(A,shape):
     sources=[];real=[];d2=[];excluded=collections.Counter()
     def add(path,origin,expected=None,filter_fn=None,alphabet_key=False):
@@ -19,6 +25,7 @@ def build(A,shape):
             if filter_fn and not filter_fn(entry):continue
             k=project(entry,A,shape)
             if k is None:excluded[origin]+=1;continue
+            if not compatible(k):excluded[origin+'_known_tree_incompatible']+=1;continue
             real.append(dict(known=k,labels=[dict(origin=origin,id=entry['id'],kind='real')]))
         if not alphabet_key:
             for entry in data.get('D2',[]):
