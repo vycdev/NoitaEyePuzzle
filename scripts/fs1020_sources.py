@@ -5,6 +5,7 @@ ABC={27:'abcdefghijklmnopqrstuvwxyz ',30:'abcdefghijklmnopqrstuvwxyzäöå '}
 def get(url):
     with urllib.request.urlopen(url,timeout=30)as f:return f.read()
 def main():
+    if (R/'SOURCES1020.json').exists():raise SystemExit('Frozen source selection exists; use the offline reproduction script, never replace its catalogue draw.')
     checkpoint('stage2_sources_before')
     freshness=read(R/'FRESHNESS1020.json');mentioned=set();hashes=set()
     for r in freshness['reservation_fields']:

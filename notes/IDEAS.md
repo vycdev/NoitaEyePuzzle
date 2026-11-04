@@ -1,3 +1,67 @@
+## Daily summary — November 4, 2026 (UTC), step1020
+
+We tested whether each message's first symbol tells the card puzzle how to start.
+Simple numeric rotations cannot match the published starts, while a starting action remains possible with 30 letters and an extra encrypted letter remains possible with both alphabets.
+The slower language search recovered one made-up message apart from nine first letters that can change without changing its encrypted form.
+No recovery test passed, so no new gate or Eye search ran, and the closing audit flagged one previously listed Finnish source book.
+Future first-symbol tests need different guessed openings because all 3,014 older language-guided guesses contradict these starting rules.
+
+<!-- BEGIN_STEP1020 -->
+## Step 1020 — First symbols in free-naming A4
+
+|Date/tier/ID|Hypothesis and expected observation|Test|Result and scope|
+|---|---|---|---|
+|2026-11-04/Tier1/1020-OFF|Numeric c0 rotation permits a common first output.|Parity proof and both-sign83-site intersections.|NOTHING / declared role impossible for A27/A30; all namings/texts covered.|
+|2026-11-04/Tier1/1020-KEY|One c0 mod A pre-action accounts for the opening tree.|All729 A27 words; synthetic A30 full-tree witness.|A27 impossible:5 two-output roots,0 third outputs; A30 OPEN.|
+|2026-11-04/Tier1/1020-CT|c0 is an extra unknown leading plaintext output.|Two full-tree synthetic witnesses and exact physical replay.|OPEN in both alphabets; not absorbed by one common naming/reset.|
+|2026-11-04/Tier1/1020-controls|Role adapters preserve every legal reduced answer.|48 complete sets;18 full supplied-key calls;6 distinct native framing faults.|PASS;158 tiny witness records;18 full controls;6/6 faults caught; no recovery credit.|
+|2026-11-04/Tier1/1020-A4-power|188/e1 role-aware recovery beats c0 omission.|CT4 plants,KEY2 admissible plants;6 paired baselines;14 wrong/null calls.|UNCLEAR /0/6 positive keys,6 caps;6 baseline and14 negatives EMPTY; KEY/A27 plants impossible.|
+|2026-11-04/Tier1/1020-language-power|151-letter LDS/ANNEAL can handle c0 roles.|12 positive calls at 300 s; frozen selection, separate seal.|UNCLEAR /LDS1 CTkey/4,KEY0/2;ANNEAL0/6;11 caps; no frozen pilot pass.|
+|2026-11-04/Tier1/1020-equivalence|Different per-body leaders share a provable naming transform.|Pre-answer constructive proof;8 supplied-key variants+24 faults.|Selected LDS text1027/1036=99.13% certified; sealed common-leading grade remains0, effective1/4 still fails.|
+|2026-11-04/Tier1/1020-old-menus|Unchanged151-letter opening guesses transfer to c0 roles.|Exact first-letter action multiplicity bound;3014 menus.|NOTHING /1534 A27+1480 A30 guesses incompatible with CT/KEY; no Eye-array read/fit.|
+|2026-11-04/Tier1/1020-gate-eye|Only a passing frozen pilot admits a fresh gate.|Explicit no-admission receipts and untouched rank/hash draft.|NOT_RUN /0 gate,0 Eye,0 Eye-parent-null calls;0 keys/caps; no cipher SIGNAL.|
+|2026-11-04/Tier1/1020-source-audit|Book reservations exclude prior-used sources.|Closing committed metadata audit and exact original-hash comparison.|QUALIFIED /79710 pilot source and79728 unused gate source were already in used_ids; no fresh-source gate credit.|
+|2026-11-04/Tier1/1020-partB-handoff|Whole-message rearrangement can move the guessed opening.|Future block/columnar/rail/reversal/interleave/end-key power protocol.|NOT_STARTED /A4,relation,LDS,ANNEAL use full ciphertext but anchor cribs at the front; transform crib coordinates before fresh gates.|
+
+[Report](FIRST_SYMBOL_FRAMING_20261104.md); receipts: results/first_symbol_framing_1020_20261104/. True-key omission contradicts at position1 in all 54 bodies; historical fitted-depth18 is a different statistic. The shared98%plus-equivalence owner rule and all historical receipts stay intact.
+
+NEXT: Build c0-compatible natural opening menus and power-test them on fresh synthetic plants before another recovery gate.
+<!-- END_STEP1020 -->
+
+## Folded completion handoff — step1018_IDEAS_ROWS
+
+# Step1018 Tier1 lane handoff
+
+Six structural or partial-naming proposals (three scoped new) pass 72 complete reduced-set comparisons and three fault types detected for each proposal; the power results and incomplete cells are recorded below. No readable Eye text appeared: 0 Eye and 0 Eye-parent-null calls, with no new owner-gate authorization; the detector-extended copy premise excludes truth in 2/4 prepared packets.
+
+|Tier|Proposal|Result|Evidence|
+|---|---|---|---|
+|1|1018-COPY|UNCLEAR / no qualified power; 133 exact 0/1, 151 exact 0/0; negative keys/caps 0/0|[Report](MARATHON75_CRIB_CUTS_20261104.md), POWER1018, ANATOMY1018|
+|1|1018-RELAC|UNCLEAR / no qualified power; 133 exact 0/2, 151 exact 0/0; negative keys/caps 0/0|[Report](MARATHON75_CRIB_CUTS_20261104.md), POWER1018, ANATOMY1018|
+|1|1018-ANCHOR8|UNCLEAR / no qualified power; 133 exact 0/4, 151 exact 0/0; negative keys/caps 0/1|[Report](MARATHON75_CRIB_CUTS_20261104.md), POWER1018, ANATOMY1018|
+|1|1018-ORDER12|UNCLEAR / no qualified power; 133 exact 0/4, 151 exact 0/0; negative keys/caps 0/1|[Report](MARATHON75_CRIB_CUTS_20261104.md), POWER1018, ANATOMY1018|
+|1|1018-AFFINE6|UNCLEAR / no qualified power; 133 exact 0/4, 151 exact 0/0; negative keys/caps 0/1|[Report](MARATHON75_CRIB_CUTS_20261104.md), POWER1018, ANATOMY1018|
+|1|1018-SCATTER|UNCLEAR / no qualified power; 133 exact 0/0, 151 exact 0/0; negative keys/caps 0/0|[Report](MARATHON75_CRIB_CUTS_20261104.md), POWER1018, ANATOMY1018|
+
+Caps and unstarted cells give no family exclusion; conditional copied plaintext and partial naming priors are explicit model assumptions.
+
+NEXT: Test sparse 133-letter cribs with only the 18 declared copy cores on fresh synthetic plants, excluding detector-extended ties.
+
+
+## Folded completion handoff — step1019_IDEAS_ROWS
+
+Combining the two puzzle solvers passed fresh English and Finnish tests, recovering all four English texts and three of four Finnish texts. Both frozen Eye menus and eight matched null menus completed without a key or readable text, while shorter opening guesses still require separate calibration.
+
+|Tier|Idea|Verdict|Evidence|
+|---|---|---|---|
+|1|1019 P1 / H_SEED portfolio development|P1 selected on the frozen 2/4 tie; C=300 seconds|[Report](HYBRID_NAMING_20261104.md)|
+|1|1019 fresh A27 owner gate|PASS; 4/4 exact; 8 empty and 0 unresolved negatives; no negative key|[Gate receipt](../results/hybrid_naming_1019_20261104/GATE_A27.json)|
+|1|1019 fresh A30 owner gate|PASS; 3/4 exact; 7 empty and 1 unresolved negatives; no negative key|[Gate receipt](../results/hybrid_naming_1019_20261104/GATE_A30.json)|
+|1|1019 frozen 151-letter Eye menus, both alphabets|NOTHING: 3,014 parent and 12,056 null entries empty; zero keys/caps; 48-letter entries remain uncalibrated|[Report](HYBRID_NAMING_20261104.md)|
+
+
+Lane1 qualification: step1019 reports its A30 gate PASS with one unresolved negative. Its handoff and count are retained as reported, not described as exhaustive emptiness or transferred into1020authorization. The1020rule requires every negative to exhaust EMPTY.
+
 ## Daily summary — November 4, 2026 (UTC), step1015
 
 We finished all 1,153 remaining old guesses, and none produced an Eye key.

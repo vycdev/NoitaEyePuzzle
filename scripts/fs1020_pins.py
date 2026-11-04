@@ -41,7 +41,7 @@ def main():
             def scan(x,where=''):
                 if isinstance(x,dict):
                     for key,val in x.items():
-                        if any(k in key.lower() for k in ['book','pg_id','gutenberg']) and isinstance(val,(int,str,list)):
+                        if (any(k in key.lower() for k in ['book','pg_id','gutenberg']) or key.lower() in {'used_ids','reserved_ids','all_used_ids','all_reserved_ids'}) and isinstance(val,(int,str,list)):
                             reservations.append(dict(ref=ref,path=p,field=where+key,value=val))
                         scan(val,where+key+'.')
                 elif isinstance(x,list):
