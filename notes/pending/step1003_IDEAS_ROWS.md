@@ -1,0 +1,6 @@
+|Date / Tier|Hypothesis|Test|Verdict / numbers|Limits|
+|---|---|---|---|---|
+|2026-11-04 / Tier1 / 1003-copy-lemma|Copied passages may determine a useful middle search chart.|Exact relative-state algebra; 12 reduced cases and 4 full-size true-key plants.|UNCLEAR / COPY_RELATIVE_STATE_ONLY: 691,200 transition checks, 2,448 paired positions; zero absolute naming bindings without entering-state constraints.|Common plaintext is a framing premise; isomorph alone does not establish it.|
+|2026-11-04 / Tier1 / 1003-middle-out|Starting inside copies may let the 151-letter census exhaust.|Exact complete middle-out engine; 12 complete set comparisons, 4 full-size controls, 3 faults; two 995 true-keyword 300 s pilots.|UNCLEAR / MIDDLE_SAME_WALL: 217,021,440 / 270,154,752 nodes; 427,922 / 18 seed completions; 0 reset connections, 0 witnesses. No ladder, gate or Eye run.|Different counters from 995 V3's 284/258 proposals; capped work is UNKNOWN, not exclusion. [Report](../MIDDLE_OUT_FREE_NAMING_20261104.md).|
+
+Starting inside a copied passage produced many local words but did not connect either planted search back to the common reset. No Eye input was read or hashed, and the failed pilot stopped the ladder, owner gate and Eye run.
