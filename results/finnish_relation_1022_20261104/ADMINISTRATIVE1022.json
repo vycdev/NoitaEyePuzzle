@@ -1,0 +1,23 @@
+{
+  "source_audit_correction": {
+    "first_helper_started_utc": "2026-11-04T18:25:13.842090+00:00",
+    "interrupted_utc": "2026-11-04T18:30:49Z",
+    "exit_code": 130,
+    "reason": "Per-file git show metadata reads were slow; stop own registered helper and replace with serial batches of64 git cat-file requests.",
+    "partial_log": "results/finnish_relation_1022_20261104/generated/SOURCES.log",
+    "fresh_books_selected": 0,
+    "fresh_plants_generated": 0,
+    "gate_retry": false,
+    "pruning_changed": false,
+    "time_charged": true
+  },
+  "own_helper_lookup": {
+    "scope": "Exact command line of this task's fr1022_sources.py only",
+    "result": "pgrep unavailable: sysmon service absent; no process inventory returned",
+    "action": "Own helper stopped through its registered tool session with Ctrl-C; no unrelated process intervention"
+  },
+  "checkpoint_push": {
+    "stage2_initial_push": "rejected because another lane pushed first",
+    "resolution": "Commit own metadata loader change, git pull --rebase, push again before any fresh plant"
+  }
+}
