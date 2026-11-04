@@ -31,3 +31,11 @@ body at that frontier. Exact bands count non-first choices; all branches remain
 in the complete search. Each emitted full key passes a separate physical finish.
 There is no annealing arm. A failed scientific control would stop the task;
 none failed and no exposed-control repair occurred.
+
+Stage2 sealed pilot: FAIL_POWER,0/4 exposed true-keyword recoveries versus the
+historical992 baseline1/4;0/2 fresh full-domain recoveries. All six positive
+calls cap at300 seconds. Eight wrong openings and two structural nulls exhaust
+empty; two other nulls cap without keys. The complete propagation census checks
+all531441 keywords per negative: zero wrong-opening survivors and exactly one
+survivor per null. No gate or Eye run is released. Full report and independent
+recount follow in the closeout checkpoint.
