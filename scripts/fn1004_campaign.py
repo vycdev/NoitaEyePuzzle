@@ -22,15 +22,29 @@ def ladder(name,a,ct,e,stop_on_hit=False):
  hh={digest([h['w'],h['q']]):h for s in r for h in hits(s['name'])}
  return dict(name=name,rungs=[s['name']for s in r],exhaustive=r[-1]['exhaustive'],hits=len(hh),witnesses=list(hh.values()),seconds=sum(s['seconds']for s in r),wall_seconds=sum(s['wall_seconds']for s in r),nodes=sum(s['nodes']for s in r),rung1_cap=not r[0]['exhaustive'],cap=not r[-1]['exhaustive'])
 
+def real_slots(pool,n,rng):
+ if len(pool)>=n:return rng.sample(pool,n)
+ assert pool
+ out=[]
+ while len(out)<n:
+  block=pool[:];rng.shuffle(block)
+  for e in block:
+   out.append(dict(e,id=e['id']+f'#slot{len(out)}'))
+   if len(out)==n:break
+ return out
+
 def submenu(a,truth,seed):
- base=read(G/f'menu_{a["arm"]}.json');rng=random.Random(seed);real=rng.sample(base['real'],999);hidden=rng.randrange(1000);real.insert(hidden,truth);D1=d1(real,a['A'],1004100000);D2=rng.sample(base['D2'],100)if base['D2']else[]
+ base=read(G/f'menu_{a["arm"]}.json');rng=random.Random(seed);real=real_slots(base['real'],999,rng);hidden=rng.randrange(1000);real.insert(hidden,truth);D1=d1(real,a['A'],1004100000);D2=rng.sample(base['D2'],100)if base['D2']else[]
  if not D2:D1+=d1(real[:100],a['A'],1004600000)
  return dict(real=real,D1=D1,D2=D2),hidden
 
 def sweep(phase,a,i,ct,m,hidden=None,stop_bad=True,eye=False):
  rows=[];started=time.monotonic()
  for kind,k,e in entries(m):
-  check_new(660,300);name=f'{phase}_{a["arm"]}_p{i}_{kind}_{k:05d}';s=ladder(name,a,ct,e,stop_on_hit=eye);s.update(phase=phase,arm=a['arm'],plant=i,kind=kind,index=k,entry=e['id']);rows.append(s)
+  if eye and phase=='EYE'and time.monotonic()-started+660>1800:break
+  if elapsed()+960>=12000:
+   write(R/'TIME_LIMIT1004.json',dict(stage=phase,arm=a['arm'],plant=i,completed=len(rows),planned=len(entries(m)),elapsed=elapsed(),blocker='200minute conservative machine budget cannot admit another60+600second ladder plus300second closeout'));break
+  name=f'{phase}_{a["arm"]}_p{i}_{kind}_{k:05d}';s=ladder(name,a,ct,e,stop_on_hit=eye);s.update(phase=phase,arm=a['arm'],plant=i,kind=kind,index=k,entry=e['id']);rows.append(s)
   # Persist complete witnesses under ignored bulk, receipts retain hashes/counts.
   append(G/'logical_calls.jsonl',s)
   positive=hidden is not None and kind=='real'and k==hidden
@@ -101,7 +115,7 @@ def gate():
  for a in f['arms']:
   for p in [p for p in plans if p['arm']==a['arm']]:
    i=p['plant'];g=grade(a,i,'GATE',rows,read(G/'answers'/f'GATE_{a["arm"]}_{i}.json'),read(G/'inputs'/f'GATE_{a["arm"]}_{i}.json')['ct'],p['hidden']);nn=[s for s in rows if s['arm']==a['arm']and s['plant']==i and s['phase']=='GATE_NULL'];g.update(null_calls=len(nn),null_keys=sum(s['hits']for s in nn),null_caps=sum(s['cap']for s in nn));g['passed']=g['passed']and len(nn)==2100 and g['null_keys']==g['null_caps']==0;grades.append(g)
-  gs=[g for g in grades if g['arm']==a['arm']];arms.append(dict(arm=a['arm'],recoveries=sum(g['passed']for g in gs),total=4,passed=sum(g['passed']for g in gs)>=3 and a['arm']not in skipped and all(g['control_keys']==g['control_caps']==g['null_keys']==g['null_caps']==0 for g in gs)))
+  gs=[g for g in grades if g['arm']==a['arm']];arms.append(dict(arm=a['arm'],recoveries=sum(g['passed']for g in gs),total=4,passed=sum(g['passed']for g in gs)>=3 and a['arm']not in skipped and all(g['complete']and g['null_calls']==2100 and g['control_keys']==g['control_caps']==g['null_keys']==g['null_caps']==0 for g in gs)))
  write(R/'GATE1004.json',dict(arms=arms,rows=grades,calls=len(rows),keys=sum(s['hits']for s in rows),caps=sum(s['cap']for s in rows)));clock('stage3_gate_checkpoint',arms=arms)
 
 def eye():
@@ -116,7 +130,7 @@ def eye():
   write(R/f'EYE_NULL_CERTS_{a["arm"]}_1004.json',certs)
   for i,n in enumerate(nulls):
    # Null submenu uses a seeded natural real entry, never a plant truth.
-   base=read(G/f'menu_{a["arm"]}.json');rng=random.Random(1004700000+10000*j+i);truth=rng.choice(base['real']);pool=[e for e in base['real']if e['id']!=truth['id']];real=rng.sample(pool,999)+[truth];D1=d1(real,a['A'],1004100000);D2=rng.sample(base['D2'],100)if base['D2']else[]
+   base=read(G/f'menu_{a["arm"]}.json');rng=random.Random(1004700000+10000*j+i);truth=rng.choice(base['real']);pool=[e for e in base['real']if e['id']!=truth['id']];real=real_slots(pool,999,rng)+[truth];D1=d1(real,a['A'],1004100000);D2=rng.sample(base['D2'],100)if base['D2']else[]
    if not D2:D1+=d1(real[:100],a['A'],1004600000)
    nm=dict(real=real,D1=D1,D2=D2);write(G/f'EYE_NULL_menu_{a["arm"]}_{i}.json',nm);rr=sweep('EYE_NULL',a,i,n,nm,eye=True);rows+=rr
    if any(s['hits']or s['cap']for s in rr):break

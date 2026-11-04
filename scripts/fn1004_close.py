@@ -21,6 +21,32 @@ def main():
   rr=[byname[n]for n in s['rungs']];assert len(rr)in[1,2]and rr[0]['cap_seconds']==60
   if len(rr)==2:assert not rr[0]['exhaustive']and rr[0]['status']=='UNKNOWN'and rr[1]['cap_seconds']==600
   assert s['exhaustive']==rr[-1]['exhaustive'];assert s['cap']==(not rr[-1]['exhaustive']);assert s['hits']==len({digest([h['w'],h['q']])for r in rr for h in [json.loads(t)for t in (G/'outputs'/(r['name']+'.jsonl')).read_text().splitlines()][:-1]})
+ # Bind every logical call back to its exact frozen parent and entry.
+ menu_cache={};parent_cache={}
+ for s in logical:
+  phase,arm,i=s['phase'],s['arm'],s['plant']
+  if phase in ['POWER','GATE','GATE_NULL']:
+   base='GATE'if phase=='GATE_NULL'else phase;mp=G/f'{base}_menu_{arm}_{i}.json';ip=G/'inputs'/f'{phase}_{arm}_{i}.json'
+  elif phase=='EYE_NULL':mp=G/f'EYE_NULL_menu_{arm}_{i}.json';ip=G/'inputs'/f'EYE_NULL_{arm}_{i}.json'
+  else:mp=G/f'menu_{arm}.json';ip=G/'EYE_INPUT.json'
+  if str(mp)not in menu_cache:menu_cache[str(mp)]=read(mp)
+  if str(ip)not in parent_cache:parent_cache[str(ip)]=read(ip)
+  m=menu_cache[str(mp)];parent=parent_cache[str(ip)];e=m[s['kind']][s['index']];assert e['id']==s['entry'];expected=parent.get('ct',parent.get('ciphertext'))
+  for n in s['rungs']:
+   A,ct,crib,dom=parse(G/'inputs'/(n+'.in'));assert ct==expected and crib==[[ALPH[A].index(c)for c in b]for b in e['prefixes']]
+ # All pre-solve input/answer/menu/null seals and null certificates.
+ from fn1004_nulls import certificate
+ for p in list(R.glob('POWER_INPUT_*_1004.json'))+([R/'GATE_INPUT_SEAL1004.json']if(R/'GATE_INPUT_SEAL1004.json').exists()else[]):
+  phase='GATE'if p.name.startswith('GATE')else'POWER'
+  for x in read(p)['plants']:
+   arm,i=x['arm'],x['plant'];assert sha(G/'inputs'/f'{phase}_{arm}_{i}.json')==x['input_sha256'];assert sha(G/'answers'/f'{phase}_{arm}_{i}.json')==x['answer_sha256'];assert sha(G/f'{phase}_menu_{arm}_{i}.json')==x['menu_sha256']
+   if phase=='GATE':assert sha(G/'inputs'/f'GATE_NULL_{arm}_{i}.json')==x['null_sha256']
+ for p in (G/'inputs').glob('*NULL_*.json'):
+  x=read(p);c=x['certificate'];arm_i=p.stem.split('_NULL_',1)[1];parent=read(G/'inputs'/f'GATE_{arm_i}.json')['ct']if p.name.startswith('GATE_NULL')else read(G/'EYE_INPUT.json')['ciphertext'];pairs=[]
+  if p.name.startswith('GATE_NULL'):
+   from fn1004_plants import PAIRS
+   pairs=PAIRS
+  cert=certificate(parent,x['ct'],c['permutation'],extra_pairs=pairs);assert cert['label']=='NULL_CERTIFIED'and cert['null_sha256']==c['null_sha256']and cert['parent_sha256']==c['parent_sha256']
  pins=read(R/'PINS1004.json')
  for p,v in pins['files'].items():assert sha(ROOT/p)==v['sha256']
  for v in pins['sources'].values():assert sha(ROOT/v['path'])==v['sha256']

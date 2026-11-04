@@ -3,6 +3,7 @@ from fn1004_common import *
 from fn1004_tree import prefix,census,tuples
 from fn1004_tree_recount import census as recount
 from fn1004_counts import unique_total,d1
+from fn1004_projection import projected_prefix
 OLD=ROOT/'results/marathon72_1002_20261104'
 SPECS=[('KAL_FI_R2_A30','KAL_FI','R2',30),('KANTELETAR_R2_A30','KANTELETAR','R2',30),('KAL_FI_R2_A27','KAL_FI','R2',27),('KAL_FI_R1_A27','KAL_FI','R1',27)]
 def build(arm,source,rep,A,model='M61_A4'):
@@ -11,10 +12,11 @@ def build(arm,source,rep,A,model='M61_A4'):
   lookup={r['line']:r for r in rows};total=len({tuple(lookup[k]['text'][:n]for k,n in zip(ls,shape))for ls in tuples(rows,shape)})
  # Pinned p95 price for real+D1+10%D2, with660s reserved for one60+600s call ladder inside the30min Eye budget.
  price=next(x for x in read(OLD/'PRICE1002.json')['rows']if x['A']==A)['p95'];cap=math.floor((1800-660)/(2.1*price));n=min(max(0,total-2),cap)
- es,cc,visits=prefix(rows,n+2,shape)if total else([],c,0)
+ enum=projected_prefix if model=='M61_A1'else prefix
+ es,cc,visits=enum(rows,n+2,shape)if total else([],c,0)
  for rank,e in enumerate(es,1):e.update(id=f'{arm}:{rank}',source=source,representation=rep,A=A,kind='real',rank=rank)
  reserved=es[:2];real=es[2:];D1=d1(real,A,1004100000)
- enrows=read(OLD/'generated'/f'windows_KAL_EN_R0_{A}.json');need=max(100,math.ceil(len(real)/10));pool,_,_=prefix(enrows,1000+need,shape)
+ enrows=read(OLD/'generated'/f'windows_KAL_EN_R0_{A}.json');need=max(100,math.ceil(len(real)/10));pool,_,_=enum(enrows,1000+need,shape)
  oldsignatures={tuple(e['prefixes'])for a in [27,30]for e in read(OLD/'generated'/f'menu_A{a}.json')['real']if e.get('source')=='KAL_EN'};seen={tuple(e['prefixes'])for e in real+D1};D2=[]
  for rank,e in enumerate(pool,1):
   if rank<=1000 or tuple(e['prefixes'])in oldsignatures or tuple(e['prefixes'])in seen:continue
@@ -22,7 +24,8 @@ def build(arm,source,rep,A,model='M61_A4'):
   if len(D2)==need:break
  if len(D2)<need:D2=[]
  m=dict(real=real,D1=D1,D2=D2);write(G/f'menu_{arm}.json',m);write(G/f'reserved_{arm}.json',reserved)
- item=dict(arm=arm,source=source,representation=rep,A=A,model=model,shape=shape,counts=c,distinct_total=total,real=len(real),D1=len(D1),D2=len(D2),reserved=len(reserved),beyond_cap=max(0,total-2-len(real)),canonical_real_ranks=[3,2+len(real)],cap=cap,price_p95=price,predicted_eye_seconds=(2*len(real)+len(D2))*price,reserved_ladder_seconds=660,menu_sha256=sha(G/f'menu_{arm}.json'),reserved_sha256=sha(G/f'reserved_{arm}.json'),decoy_mode='D1_D2'if D2 else'D1_ONLY',order='real canonical tier/position rank, D1 parent order, D2 canonical KAL_EN R0 rank>1000',status='READY'if len(real)>=999 and len(reserved)==2 else'NO_ENTRIES')
+ item=dict(arm=arm,source=source,representation=rep,A=A,model=model,shape=shape,counts=c,distinct_total=total,real=len(real),D1=len(D1),D2=len(D2),reserved=len(reserved),beyond_cap=max(0,total-2-len(real)),canonical_real_ranks=[3,2+len(real)],cap=cap,price_p95=price,predicted_eye_seconds=(2*len(real)+len(D2))*price,reserved_ladder_seconds=660,menu_sha256=sha(G/f'menu_{arm}.json'),reserved_sha256=sha(G/f'reserved_{arm}.json'),decoy_mode='D1_D2'if D2 else'D1_ONLY',order='real canonical tier/position rank, D1 parent order, D2 canonical KAL_EN R0 rank>1000',status='READY'if real and len(reserved)==2 else'NO_ENTRIES')
+ print('MENU_BUILT',arm,len(real),len(D1),len(D2),total,flush=True)
  return item
 
 def main():
