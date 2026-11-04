@@ -20,6 +20,7 @@ def main():
   pp=work/shard['id']/'PHYSICAL.jsonl';rr=records(pp);names=[x['name']for x in rr];assert len(names)==len(set(names))and names[:len(before[shard['id']])]==before[shard['id']];physical+=len(rr);interrupted+=len(records(work/shard['id']/'INTERRUPTED.jsonl'))
   ll=records(work/shard['id']/'COVERAGE.jsonl');assert len(ll)==shard['total_calls']and len({x['name']for x in ll})==len(ll);logical+=len(ll);keys+=sum(x['keys']for x in ll)
   for x in rr:assert hashlib.sha256(x['output'].encode()).hexdigest()==x['output_sha256']
+ assert progress['launches_this_invocation']+result['launches_this_invocation']==physical+interrupted
  out=dict(passed=True,synthetic_only=True,shards=2,workers_used=1,production_workers=2,threadless_scheduler=True,physical_calls=physical,interrupted_attempts=interrupted,total_engine_attempts=physical+interrupted,logical_calls=logical,positive_keys=keys,killed_after_committed_physical=sum(map(len,before.values())),checkpoint_present_before_kill=True,completed_work_repeated=0,all_output_hashes=True,final_result_sha256=sha(work/'RESULT.json'),test_limit='Kill/resume exercised one numericalchild to obey step1009 budget; production scheduler accepts LONGJOB_WORKERS=1or2 and capsactiveenginechildren accordingly')
  write(R/'KILL_RESUME1009.json',out);clock('longjob_kill_resume_checkpoint',**out)
  # Exercise the production stop path on a planted packet only, then restart it.

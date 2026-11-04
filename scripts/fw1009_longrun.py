@@ -21,6 +21,8 @@ def records(p):
   out.append(x);good+=len(line)
  if good<len(raw):
   with p.open('r+b')as f:f.truncate(good)
+ if good and not p.read_bytes().endswith(b'\n'):
+  with p.open('ab')as f:f.write(b'\n')
  return out
 
 def input_text(A,ct,e,cap):
@@ -29,6 +31,14 @@ def input_text(A,ct,e,cap):
  args +=[-1]*83
  for b,s in zip(ct,e['prefixes']):c=[ALPH[A].index(z)for z in s];args +=[len(b),len(c)]+b+c
  return ' '.join(map(str,args))+'\n'
+
+def verify_witness(A,h,ct,e):
+ domains=next(x['domains']for x in catalog(A)if x['id']=='M61_A4')
+ assert len(h['w'])==4 and all(v in d for v,d in zip(h['w'],domains))
+ assert sorted(h['q'])==list(range(83))and list(map(len,h['text']))==L
+ assert encrypt('M61_A4',h['w'],h['q'],h['text'],A)==ct
+ assert all(b[:len(ss)]==[ALPH[A].index(z)for z in ss]for b,ss in zip(h['text'],e['prefixes']))
+
 
 class Shard:
  def __init__(self,spec,work,bundle,toy=False):
@@ -60,6 +70,7 @@ class Shard:
    if pn in self.cache:
     p=self.cache[pn];assert p['input_sha256']==hashlib.sha256(input_text(self.A,t[5],t[4],cap).encode()).hexdigest();attempts.append(p)
     if p['summary']['exhaustive']or p['summary']['hits']or rung==2:return self.commit(t,attempts)
+    assert p['summary']['status']=='UNKNOWN','Only a native time cap admits rung2'
    else:return t,rung,cap,attempts
   raise AssertionError('unreachable')
  def commit(self,t,attempts):
@@ -130,13 +141,13 @@ def main():
       for line in lines:
        h=json.loads(line)
        if h.get('summary'):continue
-       assert encrypt('M61_A4',h['w'],h['q'],h['text'],c['shard'].A)==c['t'][5]
-       assert all(b[:len(ss)]==[ALPH[c['shard'].A].index(z)for z in ss]for b,ss in zip(h['text'],c['t'][4]['prefixes']))
+       verify_witness(c['shard'].A,h,c['t'][5],c['t'][4])
        label='EYE_CANDIDATE'if c['t'][0]=='EYE'and c['t'][2]=='real'else'CONSUMER_LOOSE'
        atomic(work/'STOP.json',dict(rule='STOP_ANY_LEGAL_KEY',synthetic_only=args.toy,label=label,shard=c['shard'].id,call=c['name'],entry=c['t'][4]['id'],witness=h,decoded_text=[''.join(ALPH[c['shard'].A][v]for v in b)for b in h['text']],independent_reencryption=True,solved=False));STOP=True;break
      continue
     sel.unregister(c['proc'].stdout);proc=c['proc'];rc=proc.wait();stderr=proc.stderr.read();assert rc==0,(rc,stderr);out=c['buffer'].decode();raw=[json.loads(x)for x in out.splitlines()];summary=raw[-1];hs=raw[:-1];assert summary['hits']==len(hs)
-    for h in hs:assert encrypt('M61_A4',h['w'],h['q'],h['text'],c['shard'].A)==c['t'][5]and all(b[:len(ss)]==[ALPH[c['shard'].A].index(z)for z in ss]for b,ss in zip(h['text'],c['t'][4]['prefixes']))
+    if summary['exhaustive']:assert summary['words']==math.prod(map(len,next(x['domains']for x in catalog(c['shard'].A)if x['id']=='M61_A4')))
+    for h in hs:verify_witness(c['shard'].A,h,c['t'][5],c['t'][4])
     if hs and args.toy:assert c['t'][0]=='EYE'and c['t'][2]=='real'and c['t'][4]['id']==c['shard'].data['expected_entry']and any(digest(h['text'])==c['shard'].data['expected_text_sha256']for h in hs)
     row=dict(name=c['name'],attempt_id=c['attempt_id'],input_sha256=c['input_sha256'],output_sha256=hashlib.sha256(out.encode()).hexdigest(),output=out,summary=summary,witnesses=hs,wall_seconds=time.monotonic()-c['start'],cap_seconds=c['cap'])
     s=c['shard'];append(s.work/'PHYSICAL.jsonl',row);s.physical.append(row);s.cache[row['name']]=row;s.context=None;del active[proc.pid];proc.stdout.close();proc.stderr.close()
