@@ -1,0 +1,27 @@
+{
+  "files": [],
+  "files_count": 45492,
+  "full_manifest_path": "/Users/vycdev/code/NoitaEyePuzzle-lane3/results/hybrid_naming_1019_20261104/generated/FULL_GENERATED_MANIFEST1019.json",
+  "regeneration": [
+    "Use a clean generated directory for implementation replay; do not rerun completed owner gates or claim replayed plants as fresh.",
+    "python -B scripts/hy1019_setup.py",
+    "python -B scripts/hy1019_stage0.py",
+    "python -B scripts/hy1019_build.py",
+    "python -B scripts/hy1019_controls.py",
+    "python -B scripts/hy1019_develop.py freeze",
+    "python -B scripts/hy1019_develop.py run",
+    "python -B scripts/hy1019_prepare.py",
+    "python -B scripts/hy1019_sources.py",
+    "python -B scripts/hy1019_extra_controls.py",
+    "python -B scripts/hy1019_refresh_sources.py",
+    "python -B scripts/hy1019_gate.py freeze",
+    "Commit and push the frozen protocols before any gate plant; preserve PUBLISHED1019.json with that published commit.",
+    "python -B scripts/hy1019_gate.py run ALPHABET DEADLINE_MINUTES",
+    "python -B scripts/hy1019_eye.py ALPHABET (only after its certified fresh gate passes)",
+    "python -B scripts/hy1019_recount.py"
+  ],
+  "requirements": "Python 3.12, numpy, clang++ with C++17; one numerical worker; historical 1013 assets are read-only and must match PINS1019.json",
+  "seeds": "DEVELOPMENT_FREEZE1019.json and HYBRID1019.json; deterministic witness counters are checked, but wall-time-capped streams are not claimed byte-reproducible",
+  "sha256": "1670e1fcc7bc36103fc7163350c66c43243eafeba3375c506f3d0a8cded31789",
+  "total_bytes": 106716428
+}
