@@ -5,6 +5,7 @@ from cr1036_nulls import null
 import argparse,shutil
 
 def main():
+ clock('regeneration_before')
  ap=argparse.ArgumentParser();ap.add_argument('--output',required=True);args=ap.parse_args();dest=(ROOT/args.output).resolve();assert dest.is_relative_to(G)and not dest.exists();dest.mkdir(parents=True);matched=[]
  # Rebuild each normal admitted table independently of the saved bytes.
  for m in read(R/'PRICING1036.json')['admitted']:
@@ -26,5 +27,6 @@ def main():
   for i in range(4):
    child,cert=synthetic_null(ct,1036230000+4*j+i);assert packet(child,cr)==read(G/f'inputs/pilot{j}_null{i}.json');assert cert==read(G/f'inputs/pilot{j}_null{i}_cert.json');replayed+=1
  write(R/'REGENERATION1036.json',dict(status='PASS',normal_tables=len(f['admitted']),native_packet_files=len(matched)-len(f['admitted']),source_key_cases=4,synthetic_null_seed_replays=replayed,output=str(dest),scope='No solver or extra statistical power; exact token packet replay plus independent source/key/ciphertext/null seed reconstruction. Actual Eye nulls independently recertified by recount, not regenerated here.'))
+ clock('regeneration_complete',files=len(matched),null_seed_replays=replayed)
  print('REGENERATION PASS',len(matched),replayed,flush=True)
 if __name__=='__main__':main()

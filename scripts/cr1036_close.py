@@ -16,7 +16,7 @@ def main():
  for group,rows in groups.items():
   names=', '.join(r['model']for r in rows);n=len(rows)
   group_lines.append(f'|{group}|{n}|0/{1534*n}|0/{1534*n}|1|1/2700|')
-  ledger_rows.append(f'|2026-11-05 / Tier 1 / 1036-{group}|One-change A4 {group.lower()} variants: {names}. Frozen 1,534 A27 openings, 151 letters, 729 roots; counts only, matched nulls first.|NOTHING / LEGALITY_EMPTY: all {n} variants Eye 0/{1534*n}, null 0/{1534*n}, 0 caps; exact p=1 each versus Bonferroni 1/2700. Pilot 4/4 true roots, median other-variant kill fraction 1.0. No naming, gate, readable text or family exclusion.|')
+  ledger_rows.append(f'|2026-11-05 / Tier 1 / 1036-{group}|One-change A4 {group.lower()} variants: {names}. Frozen 1,534 A27 openings, 151 letters, 729 roots; counts only, matched nulls first. Expected: a corrected rule retains an Eye root and gives paired p<1/2700.|NOTHING / LEGALITY_EMPTY: all {n} variants Eye 0/{1534*n}, null 0/{1534*n}, 0 caps; exact p=1 each versus Bonferroni 1/2700. Pilot 4/4 true roots, median other-variant kill fraction 1.0. No naming, gate, readable text or family exclusion.|')
  ledgerpath=ROOT/'notes/IDEAS.md';ledger=ledgerpath.read_text();assert '<!-- BEGIN_STEP1036 -->'not in ledger
  ledger,folds=fold_pending(ledger);write(R/'LEDGER_FOLD1036.json',dict(count=len(folds),folded=folds))
  daily='''<!-- BEGIN_DAILY_STEP1036 -->

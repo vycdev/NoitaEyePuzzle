@@ -1,3 +1,33 @@
+<!-- BEGIN_DAILY_STEP1036 -->
+## Daily summary — November 5, 2026 (local date), step 1036
+
+We generated small changes to the puzzle's card rules and kept twenty-seven distinct new versions.
+Tests on invented messages kept all four correct rule choices and usually rejected every other choice.
+Every one of the 1,534 guessed beginnings then failed under all twenty-seven rules, as did every matched shuffled test.
+No readable puzzle text appeared, so no naming search or fresh recovery gate was allowed.
+The next useful step is to explain precisely which opening assumptions cause these contradictions.
+<!-- END_DAILY_STEP1036 -->
+
+<!-- BEGIN_STEP1036 -->
+## Step 1036 — systematic one-change A4 rule sweep
+
+|Date/tier/ID|Assumption and decode test|Result and limits|
+|---|---|---|
+|2026-11-05 / Tier 1 / 1036-BANK|One-change A4 bank variants: BANK_PLUS1, BANK_MINUS1, BANK_REVERSE, BANK_PLUS2, BANK_MINUS2. Frozen 1,534 A27 openings, 151 letters, 729 roots; counts only, matched nulls first. Expected: a corrected rule retains an Eye root and gives paired p<1/2700.|NOTHING / LEGALITY_EMPTY: all 5 variants Eye 0/7670, null 0/7670, 0 caps; exact p=1 each versus Bonferroni 1/2700. Pilot 4/4 true roots, median other-variant kill fraction 1.0. No naming, gate, readable text or family exclusion.|
+|2026-11-05 / Tier 1 / 1036-RESERVE|One-change A4 reserve variants: RESERVE_PLUS1, RESERVE_MINUS1, RESERVE_REVERSE, RESERVE_PLUS2, RESERVE_MINUS2. Frozen 1,534 A27 openings, 151 letters, 729 roots; counts only, matched nulls first. Expected: a corrected rule retains an Eye root and gives paired p<1/2700.|NOTHING / LEGALITY_EMPTY: all 5 variants Eye 0/7670, null 0/7670, 0 caps; exact p=1 each versus Bonferroni 1/2700. Pilot 4/4 true roots, median other-variant kill fraction 1.0. No naming, gate, readable text or family exclusion.|
+|2026-11-05 / Tier 1 / 1036-TURN|One-change A4 turn variants: TURN_PLUS1, TURN_MINUS1, TURN_REVERSE, TURN_PLUS2. Frozen 1,534 A27 openings, 151 letters, 729 roots; counts only, matched nulls first. Expected: a corrected rule retains an Eye root and gives paired p<1/2700.|NOTHING / LEGALITY_EMPTY: all 4 variants Eye 0/6136, null 0/6136, 0 caps; exact p=1 each versus Bonferroni 1/2700. Pilot 4/4 true roots, median other-variant kill fraction 1.0. No naming, gate, readable text or family exclusion.|
+|2026-11-05 / Tier 1 / 1036-ORDER|One-change A4 order variants: ORDER_BTR. Frozen 1,534 A27 openings, 151 letters, 729 roots; counts only, matched nulls first. Expected: a corrected rule retains an Eye root and gives paired p<1/2700.|NOTHING / LEGALITY_EMPTY: all 1 variants Eye 0/1534, null 0/1534, 0 caps; exact p=1 each versus Bonferroni 1/2700. Pilot 4/4 true roots, median other-variant kill fraction 1.0. No naming, gate, readable text or family exclusion.|
+|2026-11-05 / Tier 1 / 1036-INDEX|One-change A4 index variants: INDEX_PLUS1, INDEX_MINUS1, INDEX_REVERSE. Frozen 1,534 A27 openings, 151 letters, 729 roots; counts only, matched nulls first. Expected: a corrected rule retains an Eye root and gives paired p<1/2700.|NOTHING / LEGALITY_EMPTY: all 3 variants Eye 0/4602, null 0/4602, 0 caps; exact p=1 each versus Bonferroni 1/2700. Pilot 4/4 true roots, median other-variant kill fraction 1.0. No naming, gate, readable text or family exclusion.|
+|2026-11-05 / Tier 1 / 1036-ZERO_SPACE|One-change A4 zero_space variants: ZERO_TURN_OFF, SPACE_TURN_OFF. Frozen 1,534 A27 openings, 151 letters, 729 roots; counts only, matched nulls first. Expected: a corrected rule retains an Eye root and gives paired p<1/2700.|NOTHING / LEGALITY_EMPTY: all 2 variants Eye 0/3068, null 0/3068, 0 caps; exact p=1 each versus Bonferroni 1/2700. Pilot 4/4 true roots, median other-variant kill fraction 1.0. No naming, gate, readable text or family exclusion.|
+|2026-11-05 / Tier 1 / 1036-GUARD|One-change A4 guard variants: ZERO_SHUFFLE_ON. Frozen 1,534 A27 openings, 151 letters, 729 roots; counts only, matched nulls first. Expected: a corrected rule retains an Eye root and gives paired p<1/2700.|NOTHING / LEGALITY_EMPTY: all 1 variants Eye 0/1534, null 0/1534, 0 caps; exact p=1 each versus Bonferroni 1/2700. Pilot 4/4 true roots, median other-variant kill fraction 1.0. No naming, gate, readable text or family exclusion.|
+|2026-11-05 / Tier 1 / 1036-READER|One-change A4 reader variants: READER_M4, READER_M5, READER_M7, READER_M8. Frozen 1,534 A27 openings, 151 letters, 729 roots; counts only, matched nulls first. Expected: a corrected rule retains an Eye root and gives paired p<1/2700.|NOTHING / LEGALITY_EMPTY: all 4 variants Eye 0/6136, null 0/6136, 0 caps; exact p=1 each versus Bonferroni 1/2700. Pilot 4/4 true roots, median other-variant kill fraction 1.0. No naming, gate, readable text or family exclusion.|
+|2026-11-05 / Tier 1 / 1036-OMISSION|One-change A4 omission variants: OMIT_B, OMIT_R. Frozen 1,534 A27 openings, 151 letters, 729 roots; counts only, matched nulls first. Expected: a corrected rule retains an Eye root and gives paired p<1/2700.|NOTHING / LEGALITY_EMPTY: all 2 variants Eye 0/3068, null 0/3068, 0 caps; exact p=1 each versus Bonferroni 1/2700. Pilot 4/4 true roots, median other-variant kill fraction 1.0. No naming, gate, readable text or family exclusion.|
+
+[Report](RULE_SWEEP_EYE_20261105.md); [variants](../results/rule_sweep_1036_20261105/VARIANTS1036.json); [pilot](../results/rule_sweep_1036_20261105/PILOT1036.json); [census](../results/rule_sweep_1036_20261105/CENSUS1036.json); [recount](../results/rule_sweep_1036_20261105/RECOUNT1036.json).
+
+NEXT: Build independently replayable minimal contradiction certificates for the frozen openings across the 27 A4 variants.
+<!-- END_STEP1036 -->
+
 <!-- BEGIN_DAILY_STEP1033 -->
 ## Daily summary — November 5, 2026 (local date), step 1033
 
@@ -23341,3 +23371,21 @@ The fair CL portfolio recovered all six exposed texts, including the previously 
 |1031d|1|A fresh CL decoder passes the owner recovery gate.|At least 3/4 valid recoveries and no readable negatives.|One frozen gate, positives first, all outputs sealed.|PASS|3/4 positives; 12/12 zero-output negatives; 0 fitted Eye calls.|
 
 Report: notes/CL_PORTFOLIO_LADDER_20261104.md; receipts: results/cl_ladder_1031_20261104/.
+
+
+## Folded completion handoff — step1034_IDEAS_ROWS
+
+All six frozen F1/F3/F3S blank-field form menus are legality-empty under A4 in both alphabets: 1,916 Eye entries and 1,916 matched null entries have zero surviving keyword roots, with p=1 in every frozen comparison. Independent physical checks and all controls pass; the explicit empty-menu rule skips naming, fresh gates and fitted Eye runs, and no readable Eye text appears.
+
+|Step|Tier|Test|Control|Result|Status and scope|
+|---|---|---|---|---|---|
+|1034|1|A27 F3 full blank-field keyword legality census|360 null entries first; complete 729/900 root domain; independent 50+50 dead entries|Eye 0/360 entries alive; null 0/360; 0 root survivors; 0 caps; p=1|LEGALITY_EMPTY only for frozen MENUS1026 form/A4; no cipher SIGNAL or family exclusion|
+|1034|1|A30 F3 full blank-field keyword legality census|360 null entries first; complete 729/900 root domain; independent 50+50 dead entries|Eye 0/360 entries alive; null 0/360; 0 root survivors; 0 caps; p=1|LEGALITY_EMPTY only for frozen MENUS1026 form/A4; no cipher SIGNAL or family exclusion|
+|1034|1|A27 F1 full blank-field keyword legality census|392 null entries first; complete 729/900 root domain; independent 50+50 dead entries|Eye 0/392 entries alive; null 0/392; 0 root survivors; 0 caps; p=1|LEGALITY_EMPTY only for frozen MENUS1026 form/A4; no cipher SIGNAL or family exclusion|
+|1034|1|A30 F1 full blank-field keyword legality census|400 null entries first; complete 729/900 root domain; independent 50+50 dead entries|Eye 0/400 entries alive; null 0/400; 0 root survivors; 0 caps; p=1|LEGALITY_EMPTY only for frozen MENUS1026 form/A4; no cipher SIGNAL or family exclusion|
+|1034|1|A27 F3S full blank-field keyword legality census|202 null entries first; complete 729/900 root domain; independent 50+50 dead entries|Eye 0/202 entries alive; null 0/202; 0 root survivors; 0 caps; p=1|LEGALITY_EMPTY only for frozen MENUS1026 form/A4; no cipher SIGNAL or family exclusion|
+|1034|1|A30 F3S full blank-field keyword legality census|202 null entries first; complete 729/900 root domain; independent 50+50 dead entries|Eye 0/202 entries alive; null 0/202; 0 root survivors; 0 caps; p=1|LEGALITY_EMPTY only for frozen MENUS1026 form/A4; no cipher SIGNAL or family exclusion|
+
+P1 naming integration (new1465): UNRUN by the task's all-empty condition; no fresh gate credit and no Eye naming. Controls: 12 finite answer-root preservation sets, 3 root-set-changing faults caught, 48/48 truth/rung roots retained, 12/12 matched synthetic-null comparisons empty. Report:notes/SKELETON_CENSUS_EYE_20261105.md; receipts:results/skeleton_census_1034_20261105/.
+
+NEXT: Build compact independently replayable contradiction certificates identifying which frozen literal positions refute each form, without new Eye searching.
