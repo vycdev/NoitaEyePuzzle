@@ -1,0 +1,189 @@
+{
+  "affected": [
+    "M61_A4"
+  ],
+  "not_retried": [
+    "M61_A1:two original cases returned no witness; genuine2/4failure remains"
+  ],
+  "original_cohort_regraded": false,
+  "original_freeze_commit": "d9a626ca6322ecdc1b33537b38f98d76b2eb22c0",
+  "original_freeze_sha256": "8efe033cb48addfaa9cab7580a9d4133ca2abb569ca52a5cb0ed9f2b5a6967c8",
+  "original_result_sha256": "7be9fb36c96144f621da8c85578b9cbecaf5810d6b9ccdef132862ac3cf379c3",
+  "original_results": {
+    "eye_authorized": [],
+    "rows": [
+      {
+        "calls": 4008,
+        "complete": true,
+        "label": "GATE_FAIL",
+        "model": "M61_A4",
+        "passed": false,
+        "recoveries": 2,
+        "rows": [
+          {
+            "book": 41005,
+            "caps": 1,
+            "control_caps": 0,
+            "correct": [
+              1027
+            ],
+            "equivalence_certified": true,
+            "hidden_index": 1416,
+            "null_entries": 502,
+            "null_keys": 0,
+            "plant": 0,
+            "plant_entries": 500,
+            "recovery": false,
+            "residual_count": 0,
+            "right_status": "UNKNOWN",
+            "unique_key": false,
+            "wrong_keys": 0
+          },
+          {
+            "book": 41006,
+            "caps": 0,
+            "control_caps": 0,
+            "correct": [
+              1027
+            ],
+            "equivalence_certified": true,
+            "hidden_index": 1114,
+            "null_entries": 502,
+            "null_keys": 0,
+            "plant": 1,
+            "plant_entries": 500,
+            "recovery": true,
+            "residual_count": 0,
+            "right_status": "EXHAUSTIVE",
+            "unique_key": true,
+            "wrong_keys": 0
+          },
+          {
+            "book": 41007,
+            "caps": 0,
+            "control_caps": 0,
+            "correct": [
+              1027
+            ],
+            "equivalence_certified": true,
+            "hidden_index": 1298,
+            "null_entries": 502,
+            "null_keys": 0,
+            "plant": 2,
+            "plant_entries": 500,
+            "recovery": true,
+            "residual_count": 0,
+            "right_status": "EXHAUSTIVE",
+            "unique_key": true,
+            "wrong_keys": 0
+          },
+          {
+            "book": 41008,
+            "caps": 1,
+            "control_caps": 0,
+            "correct": [
+              1027
+            ],
+            "equivalence_certified": true,
+            "hidden_index": 1407,
+            "null_entries": 502,
+            "null_keys": 0,
+            "plant": 3,
+            "plant_entries": 500,
+            "recovery": false,
+            "residual_count": 0,
+            "right_status": "UNKNOWN",
+            "unique_key": false,
+            "wrong_keys": 0
+          }
+        ],
+        "rung": "1_25X"
+      },
+      {
+        "calls": 4008,
+        "complete": true,
+        "label": "GATE_FAIL",
+        "model": "M61_A1",
+        "passed": false,
+        "recoveries": 2,
+        "rows": [
+          {
+            "book": 41005,
+            "caps": 1,
+            "control_caps": 0,
+            "correct": [],
+            "equivalence_certified": false,
+            "hidden_index": 1769,
+            "null_entries": 502,
+            "null_keys": 0,
+            "plant": 0,
+            "plant_entries": 500,
+            "recovery": false,
+            "residual_count": 0,
+            "right_status": "UNKNOWN",
+            "unique_key": false,
+            "wrong_keys": 0
+          },
+          {
+            "book": 41006,
+            "caps": 1,
+            "control_caps": 0,
+            "correct": [],
+            "equivalence_certified": false,
+            "hidden_index": 694,
+            "null_entries": 502,
+            "null_keys": 0,
+            "plant": 1,
+            "plant_entries": 500,
+            "recovery": false,
+            "residual_count": 0,
+            "right_status": "UNKNOWN",
+            "unique_key": false,
+            "wrong_keys": 0
+          },
+          {
+            "book": 41007,
+            "caps": 0,
+            "control_caps": 0,
+            "correct": [
+              1027
+            ],
+            "equivalence_certified": true,
+            "hidden_index": 1588,
+            "null_entries": 502,
+            "null_keys": 0,
+            "plant": 2,
+            "plant_entries": 500,
+            "recovery": true,
+            "residual_count": 0,
+            "right_status": "EXHAUSTIVE",
+            "unique_key": true,
+            "wrong_keys": 0
+          },
+          {
+            "book": 41008,
+            "caps": 0,
+            "control_caps": 0,
+            "correct": [
+              1027
+            ],
+            "equivalence_certified": true,
+            "hidden_index": 1159,
+            "null_entries": 502,
+            "null_keys": 0,
+            "plant": 3,
+            "plant_entries": 500,
+            "recovery": true,
+            "residual_count": 0,
+            "right_status": "EXHAUSTIVE",
+            "unique_key": true,
+            "wrong_keys": 0
+          }
+        ],
+        "rung": "1_25X"
+      }
+    ]
+  },
+  "reason": "Original freeze copied an extra exhaustive-positive-census condition from984. The owner rule specifies recovery accuracy, legal equivalence and physical replay within budget; it does not require the enumeration of all alternatives to finish after a valid selected witness is returned.",
+  "replacement": "Four new M61_A4plants, four additional disjoint books, new seeds; all settings/source law/search/menu/caps unchanged; complete new output grid sealed before evaluator answers."
+}
