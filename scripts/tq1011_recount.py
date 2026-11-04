@@ -82,6 +82,13 @@ def independently_check_certificate(c,selected,planted,ct,A):
 
 def main():
     clock('stage5_recount_before')
+    frozen_checks=0
+    for fp in [R/'LADDER_RULES1011.json',R/'GATE1011.json']:
+        f=read(fp)
+        for p,h in f['scripts'].items():assert sha(ROOT/p)==h,p;frozen_checks+=1
+        assert sha(G/'engine')==f['binary_sha256']
+        assert sha(ROOT/'scripts/jb1008_engine.cpp')==f['engine_sha256']
+        for t in f['tables']:assert sha(G/'tables'/f"{t['A']}_M61_A4.actions")==t['sha256']
     logged = [json.loads(s) for s in (G/'calls1011.jsonl').read_text().splitlines()]
     by = {s['name']:s for s in logged};assert len(by)==len(logged)
     assert {p.stem for p in (G/'inputs').glob('*.in')}==set(by)
@@ -91,6 +98,11 @@ def main():
         ip,op = G/'inputs'/(name+'.in'),G/'outputs'/(name+'.jsonl')
         assert sha(ip)==s['input_sha256'] and sha(op)==s['output_sha256']
         d = parse_input(ip);out = [json.loads(x) for x in op.read_text().splitlines()]
+        assert d['N']==83 and d['B']==9 and d['base']==d['A'] and d['skip']==-1
+        assert d['e']==1 and d['orth']==1 and d['mode']==0 and d['limit']==10000
+        assert d['domains']==[list(range(d['A'])),list(range(d['A'])),[0],[0]]
+        assert d['fixed']==[-1]*83 and list(map(len,d['ct']))==L and list(map(len,d['crib']))==SHAPES[188]
+        assert d['cap']==(300 if name.endswith('_report300') else 60)
         summary = out[-1];assert summary.get('summary')
         assert all(s[k]==v for k,v in summary.items())
         hs = [h for h in out if 'q' in h];ks = [h for h in out if h.get('keyword_stats')]
@@ -184,7 +196,7 @@ def main():
     extra=extra_control_recount()
     write(G/'CALL_RECOUNT1011.json',rows);write(G/'CORRECTED_WITNESSES1011.json',packet)
     out=dict(status='PASS',native_calls=len(rows),valid_physically_reencrypted_witnesses=len(packet),physical_characters=characters,
-        certificate_recounts=cert_count,control_recounts=extra,pins_unchanged=len(read(R/'PINS1011.json')['pins']),seals_verified=seals,
+        certificate_recounts=cert_count,control_recounts=extra,pins_unchanged=len(read(R/'PINS1011.json')['pins']),frozen_script_checks=frozen_checks,seals_verified=seals,
         all_calls_accounted=True,all_witnesses_physically_checked=True,grades=graded,
         native_search_seconds=sum(s['seconds'] for s in logged),logged_wall_seconds=sum(s['wall_seconds'] for s in logged),
         logged_cpu_seconds=sum(s['cpu_seconds'] for s in logged),

@@ -10,7 +10,7 @@ from tq1011_source import *
 PATTERNS = ['results/*SOURCE*.json','results/*BOOK*.json','results/*FRESHNESS*.json',
             'results/*FREEZE*.json','results/*RESERV*.json']
 
-def inventory():
+def inventory(close=False):
     subprocess.run(['git','fetch','origin','main'],check=True,capture_output=True)
     paths = set(subprocess.check_output(['git','ls-files',*PATTERNS],text=True).splitlines())
     changed = subprocess.check_output(['git','diff','--name-only','HEAD','origin/main','--',*PATTERNS],text=True).splitlines()
@@ -23,14 +23,25 @@ def inventory():
         'jl964' not in p and 'joint_long_964' not in p and
         not p.startswith(str(R.relative_to(ROOT))+'/') and
         re.search(r'/[^/]*(?:SOURCE|BOOK|FRESHNESS|FREEZE|RESERV)[^/]*\.json$',p))
-    rows = []
+    rows = [];reflections=[]
+    rule=read(R/'METADATA_REFLECTION_RULE1011.json') if close and (R/'METADATA_REFLECTION_RULE1011.json').exists() else None
     raw_batch = subprocess.check_output(['git','cat-file','--batch'],input=''.join('origin/main:'+p+'\n' for p in selected).encode())
     offset = 0
     for p in selected:
         end = raw_batch.index(b'\n',offset);header = raw_batch[offset:end].split()
         if header[-1] == b'missing':offset=end+1;continue
         size = int(header[-1]);raw = raw_batch[end+1:end+1+size];offset=end+size+2
-        a,b = metadata(json.loads(raw));ids |= a;hashes |= b
+        obj=json.loads(raw)
+        if rule and p==rule['path']:
+            assert hashlib.sha256(raw).hexdigest()==rule['sha256'],'Changed inherited-inventory metadata needs renewed provenance review'
+            actual_ids,actual_hashes=metadata(obj['fresh_books'])
+            own=read(R/'SOURCES1011.json')['books'];own_ids={b['book'] for b in own}
+            own_hashes={b[k] for b in own for k in ['normalized_sha256','collapsed_sha256']}
+            assert not actual_ids&own_ids and not actual_hashes&own_hashes
+            assert own_ids<=set(obj[rule['field']])
+            obj=dict(obj);obj.pop(rule['field'])
+            reflections.append(dict(path=p,field=rule['field'],ids=sorted(own_ids),sha256=rule['sha256']))
+        a,b = metadata(obj);ids |= a;hashes |= b
         rows.append(dict(path=p,sha256=hashlib.sha256(raw).hexdigest()))
     assert any('1004' in r['path'] for r in rows)
     # Verify every currently committed reservation family is represented. Missing
@@ -39,16 +50,18 @@ def inventory():
         steps={str(step):[r['path'] for r in rows if re.search(r'(?:_|/)'+str(step)+r'(?:_|/)',r['path'])]
                for step in range(958,1011)},
         note='Union of metadata actually committed at fetch time; no uncommitted executor output accessed. Rechecked at closeout.'))
+    if close:write(R/'METADATA_REFLECTION_AUDIT1011.json',dict(reflections=reflections,all_other_metadata_fields_preserved=True))
     return ids,hashes,rows
 
 def main(close=False):
     clock('freshness_close_before' if close else 'stage1_sources_before')
-    ids,hashes,rows = inventory()
+    ids,hashes,rows = inventory(close=close)
     write(G/('SOURCE_INVENTORY_CLOSE1011.json' if close else 'SOURCE_INVENTORY1011.json'),rows)
     if close:
         books = read(R/'SOURCES1011.json')['books']
         bad = [b['book'] for b in books if b['book'] in ids or b['normalized_sha256'] in hashes or b['collapsed_sha256'] in hashes]
         write(R/'FRESHNESS_CLOSE1011.json',dict(collisions=bad,metadata_manifests=len(rows),
+              inherited_summary_reflections=read(R/'METADATA_REFLECTION_AUDIT1011.json')['reflections'],
               inventory_sha256=sha(G/'SOURCE_INVENTORY_CLOSE1011.json')))
         clock('freshness_close_checkpoint',collisions=bad,manifests=len(rows))
         return

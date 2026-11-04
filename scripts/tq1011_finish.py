@@ -5,6 +5,14 @@ from tq1011_common import *
 
 NOTE = ROOT/'notes/TOLERANT_GATE98_20261104.md'
 
+def readable_spacing(text):
+    """Space compact numerical prose while retaining paths and artifact names."""
+    units=('percent|machine|awake|serial|historical|selected|witnesses|constructed|injected|complete|exact|paid|letters|letter|negative|source|wrong|keys|key|real|decoys|decoy|independent|structural|matched|shared|private|natural|plants|plant|bodies|body|physical|characters|character|committed|new|alphabets|alphabet|keywords|keyword|joint|naming|calls|seed|reserved|copied|entries|entry|corrected|full|finite|controls|control|domains|domain|parents|parent|fork|reset|books|book|minutes|minute|frozen|and|has')
+    text=re.sub(r'(\d)(?=(?:'+units+r')\b)',r'\1 ',text)
+    text=re.sub(r'\b(the|all|at|and|or|from|to|with|through|last|first|only|before|after|per|of|in|uses|used|is|has|steps)(?=\d)',r'\1 ',text)
+    for a,b in [("owner's98","owner's 98"),('nine933reset','nine 933 reset'),('LADDER_RULES1011was','LADDER_RULES1011 was'),('ANATOMY1011gives','ANATOMY1011 gives'),('SEED_NULL_RECOUNT1011replays','SEED_NULL_RECOUNT1011 replays'),('source/freeze/reservation','source, freeze and reservation'),('0collisions','0 collisions'),('3/3injected','3/3 injected')]:text=text.replace(a,b)
+    return text
+
 def disposition():
     lad=read(R/'LADDER1011.json')
     if not (R/'GATE_RESULT1011.json').exists():
@@ -24,11 +32,12 @@ def fold_pending():
     rows=[];contents=[]
     for p in paths:
         raw=p.read_text();h=sha(p)
-        rows.append(dict(path=str(p.relative_to(ROOT)),sha256=h,bytes=p.stat().st_size))
+        reports=sorted(set(re.findall(r'notes/[A-Za-z0-9_]+\.md',raw)))
+        rows.append(dict(path=str(p.relative_to(ROOT)),sha256=h,bytes=p.stat().st_size,reports=reports))
         contents.append(f'### {p.stem}\n\n'+raw.strip()+'\n')
     if contents:
         ledger=ROOT/'notes/IDEAS.md'
-        ledger.write_text('## Folded lane handoffs — step1011\n\n'+'\n'.join(contents)+'\n'+ledger.read_text())
+        ledger.write_text(ledger.read_text()+'\n## Folded lane handoffs — step1011\n\n'+'\n'.join(contents)+'\n')
         for p in paths:p.unlink()
     receipt=R/'LEDGER_FOLD1011.json'
     prior=read(receipt)['folded'] if receipt.exists() else []
@@ -36,9 +45,14 @@ def fold_pending():
     return rows
 
 def manifest():
-    rows=[dict(path=str(p.relative_to(ROOT)),sha256=sha(p),bytes=p.stat().st_size)
+    rows=[dict(path=str(p.relative_to(G)),sha256=sha(p),bytes=p.stat().st_size)
           for p in sorted(G.rglob('*')) if p.is_file()]
-    write(R/'GENERATED_MANIFEST1011.json',dict(files=rows,total_bytes=sum(r['bytes'] for r in rows),
+    chunks=[]
+    for i,start in enumerate(range(0,len(rows),1000)):
+        p=R/f'GENERATED_FILES1011_{i:03d}.json';part=rows[start:start+1000]
+        write(p,dict(files=part))
+        chunks.append(dict(path=str(p.relative_to(ROOT)),sha256=sha(p),bytes=p.stat().st_size,files=len(part)))
+    write(R/'GENERATED_MANIFEST1011.json',dict(generated_root=str(G.relative_to(ROOT)),chunks=chunks,file_count=len(rows),total_bytes=sum(r['bytes'] for r in rows),
         dependencies='Python3.12;NumPy for unchanged null wrapper; existing pinned Apple Silicon1008binary/null dylib; clang++17 only if rebuilding',
         commands=['/Users/vycdev/eyeloop/venv/bin/python scripts/tq1011_stage0.py',
                   '/Users/vycdev/eyeloop/venv/bin/python scripts/tq1011_controls.py',
@@ -70,8 +84,11 @@ def main():
         b=next((b for b in eye['arms'] if b['A']==A),None)
         eyes.append(f"|{A}|{b['null_calls'] if b else 0}/{b['real_calls'] if b else 0}/{b['decoy_calls'] if b else 0}|{b['null_keys'] if b else 0}/{b['real_keys'] if b else 0}/{b['decoy_keys'] if b else 0}|{b['caps'] if b else 0}|{str(b['decoy_hit_rate']) if b and b['decoy_calls'] else 'unmeasured'}|{b['status'] if b else 'NOT_RUN_NO_GATE'}|")
     next_task=('Add exact matching constraints across latent suffix card paths, then test fresh one-error puzzles with the action keyword supplied.'
-               if any(not a['passed'] for a in gate['arms']) or not gate['arms']
+               if any(not a['passed'] for a in gate['arms']) or not gate['arms'] or any(a['caps'] for a in eye['arms'])
                else 'Test insertion and deletion tolerance on fresh menu-conditioned puzzles using the same physical replay and equivalence certificate.')
+    if any(not a['menu_complete'] for a in eye['arms']):
+        next_task='Build table-driven bitset propagation for the free-class interval bound, proving complete answer-set equivalence on reduced synthetic cases.'
+    if eyehits:next_task='Independently replay the frozen tolerant Eye candidates and their corrected cribs for Tier2 review, without changing the menu or key selection.'
     coverage=read(R/'COMMITTED_METADATA_COVERAGE1011.json')['steps']
     missing=[s for s in ['1009','1010'] if not coverage[s]]
     note=f'''# Tolerant A4 puzzle consumer under the owner's98-percent rule — step1011
@@ -126,11 +143,11 @@ Two setup guards failed safely before any fresh plant: the first source precheck
 
 NEXT: {next_task}
 '''
-    NOTE.write_text(note)
-    daily=(f'## Daily summary — November4,2026(UTC),step1011\n\n'
+    NOTE.write_text(readable_spacing(note))
+    daily=(f'## Daily summary — November 4, 2026 (UTC), step1011\n\n'
         'We checked a rule that permits small, proven ambiguities in the first letters of made-up puzzle messages.\n'
-        f"The fresh27-letter and30-letter trials recovered {lad['cells'][0]['exact']} and {lad['cells'][1]['exact']} texts exactly, plus {lad['cells'][0]['certified_equivalent']} and {lad['cells'][1]['certified_equivalent']} proven alternatives.\n"
-        f"The two trials completely rejected {sum(c['negative_empty'] for c in lad['cells'])} of their12wrong-guess and shuffled-message controls.\n"
+        f"The fresh trials with 27 and 30 letters recovered {lad['cells'][0]['exact']} and {lad['cells'][1]['exact']} texts exactly, plus {lad['cells'][0]['certified_equivalent']} and {lad['cells'][1]['certified_equivalent']} proven alternatives.\n"
+        f"The two trials completely rejected {sum(c['negative_empty'] for c in lad['cells'])} of their 12 wrong-guess and shuffled-message controls.\n"
         f"The later recovery gates passed for {len(gate['authorized'])} alphabets, and no readable Eye text appeared.\n"
         'The next task is to strengthen the checks on card positions that remain unknown after the guessed openings.\n\n')
     ledger=['## Step1011 — Certified98-percent tolerant consumer\n',
@@ -143,14 +160,18 @@ NEXT: {next_task}
         ledger.append(f"|2026-11-04/Tier1/1011-A{c['A']}-gate-eye|A fresh passing gate admits one frozen tolerant Eye menu.|4plants,20wrong/plant,2nulls/plant;allnegativeempty required.|UNCLEAR;gate={'pass' if a and a['passed'] else 'fail' if a else 'not run'};negativecaps/keys={a['negative_caps'] if a else 0}/{a['negative_keys'] if a else 0};Eye calls null/real/decoy={b['null_calls'] if b else 0}/{b['real_calls'] if b else 0}/{b['decoy_calls'] if b else 0},keys={b['null_keys'] if b else 0}/{b['real_keys'] if b else 0}/{b['decoy_keys'] if b else 0};no readable Eye text.|")
     lp=ROOT/'notes/IDEAS.md'
     assert '## Step1011 — Certified98-percent tolerant consumer' not in lp.read_text()
-    lp.write_text(daily+'\n'.join(ledger)+'\n\n[Report](TOLERANT_GATE98_20261104.md); compact receipts:results/tolerant_gate98_1011_20261104/. Caps are UNKNOWN; no cipher SIGNAL.\n\n'+lp.read_text())
+    lp.write_text(daily+readable_spacing('\n'.join(ledger))+'\n\n[Report](TOLERANT_GATE98_20261104.md); compact receipts: results/tolerant_gate98_1011_20261104/. Caps are UNKNOWN; no cipher SIGNAL.\n\n'+lp.read_text())
+    handoffs=[p for row in folds for p in row['reports']]
+    handoffs += re.findall(r'\]\((notes/[A-Za-z0-9_]+\.md)\)',(ROOT/'README.md').read_text())
+    handoffs=list(dict.fromkeys(p for p in handoffs if p!='notes/TOLERANT_GATE98_20261104.md'))[:4]
+    handoff_text=('Lane reports: '+', '.join(f'[{Path(p).stem.replace("_"," ").title()}]({p})' for p in handoffs)+'.\n\n') if handoffs else ''
     (ROOT/'README.md').write_text(f'''# Noita Eye Messages
 
-**Step1011: certified98-percent tolerant crib tests; no readable Eye text appeared.**
+**Step1011: certified 98-percent tolerant crib tests; no readable Eye text appeared.**
 
-The fresh A27/A30one-error ladders selected{lad['cells'][0]['exact']}/{lad['cells'][1]['exact']}exact texts and{lad['cells'][0]['certified_equivalent']}/{lad['cells'][1]['certified_equivalent']}certified alternatives out of4each. Gate controls and frozen Eye dispositions are in the[report](notes/TOLERANT_GATE98_20261104.md)and[separate recount](results/tolerant_gate98_1011_20261104/RECOUNT1011.json). Historical grades and the owner's98-percent plus proven-equivalence rule are unchanged.
+The fresh A27/A30 one-error ladders selected {lad['cells'][0]['exact']}/{lad['cells'][1]['exact']} exact texts and {lad['cells'][0]['certified_equivalent']}/{lad['cells'][1]['certified_equivalent']} certified alternatives out of 4 each. Gate controls and frozen Eye dispositions are in the [report](notes/TOLERANT_GATE98_20261104.md) and [separate recount](results/tolerant_gate98_1011_20261104/RECOUNT1011.json). Historical grades and the owner's 98-percent plus proven-equivalence rule are unchanged.
 
-See the[ledger](notes/IDEAS.md)and[research map](research-map.html). Other executors and the long job remain untouched. Pending lane handoffs are preserved in the ledger.
+{handoff_text}See the [ledger](notes/IDEAS.md) and [research map](research-map.html). Other executors and the long job remain untouched. Pending lane handoffs are preserved in the ledger.
 
 NEXT: {next_task}
 ''')
