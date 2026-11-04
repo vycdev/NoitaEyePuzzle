@@ -388,24 +388,24 @@
       "A": 27,
       "grades": [
         {
-          "cap": false,
+          "cap": true,
           "certificate": null,
           "correct": null,
           "exact": false,
           "keys": 0,
           "owner_pass": false,
           "plant": 0,
-          "run": false
+          "run": true
         },
         {
-          "cap": false,
+          "cap": true,
           "certificate": null,
           "correct": null,
           "exact": false,
           "keys": 0,
           "owner_pass": false,
           "plant": 1,
-          "run": false
+          "run": true
         },
         {
           "cap": false,
@@ -428,17 +428,30 @@
           "run": false
         }
       ],
-      "keys_per_call": [],
+      "keys_per_call": [
+        {
+          "cap": true,
+          "keys": 0,
+          "kind": "positive",
+          "name": "P_A27_F3S_p0"
+        },
+        {
+          "cap": true,
+          "keys": 0,
+          "kind": "positive",
+          "name": "P_A27_F3S_p1"
+        }
+      ],
       "negative_calls": 0,
       "negative_caps": 0,
       "negative_empty": 0,
       "negative_keys": 0,
-      "positive_calls": 0,
+      "positive_calls": 2,
       "qualified": false,
       "recoveries": 0,
       "rung": "F3S",
-      "seconds": 0,
-      "status": "NOT_RUN_SMALLER_NOT_QUALIFIED_OR_TIME_LIMIT"
+      "seconds": 1207.7558926249912,
+      "status": "RUN"
     },
     {
       "A": 30,
@@ -854,14 +867,14 @@
       "A": 30,
       "grades": [
         {
-          "cap": false,
+          "cap": true,
           "certificate": null,
           "correct": null,
           "exact": false,
           "keys": 0,
           "owner_pass": false,
           "plant": 0,
-          "run": false
+          "run": true
         },
         {
           "cap": false,
@@ -894,22 +907,29 @@
           "run": false
         }
       ],
-      "keys_per_call": [],
+      "keys_per_call": [
+        {
+          "cap": true,
+          "keys": 0,
+          "kind": "positive",
+          "name": "P_A30_F3S_p0"
+        }
+      ],
       "negative_calls": 0,
       "negative_caps": 0,
       "negative_empty": 0,
       "negative_keys": 0,
-      "positive_calls": 0,
+      "positive_calls": 1,
       "qualified": false,
       "recoveries": 0,
       "rung": "F3S",
-      "seconds": 0,
-      "status": "NOT_RUN_SMALLER_NOT_QUALIFIED_OR_TIME_LIMIT"
+      "seconds": 600.2342208329937,
+      "status": "RUN"
     }
   ],
-  "calls": 64,
+  "calls": 67,
   "gate_credit": false,
-  "halt": null,
+  "halt": "110_MINUTE_STAGE2_DEADLINE",
   "sealed_before_comparison": true,
-  "unrun_calls": 32
+  "unrun_calls": 29
 }

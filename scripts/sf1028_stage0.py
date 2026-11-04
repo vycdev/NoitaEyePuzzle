@@ -26,7 +26,7 @@ def audit(target):
   for n in names:
    bn=Path(n).name
    if '/generated/'in n or any(s in n for s in ['skeleton_fields_1026_20261104','skeleton_fields_1028_20261104']):continue
-   if any(t in n.lower()for t in ['jl964','longjob','long_job']):continue
+   if any(t in n.lower()for t in ['jl964','longjob','long_job','joint_long_964']):continue
    if not re.search(r'pin|source|book|reserv|manifest|freshness|baseline|freeze|input_seal|^gate\d',bn,re.I):continue
    if re.search(r'output|witness|recount|result|eye',bn,re.I)or Path(n).suffix not in ['.json','.jsonl','.md']:continue
    selected.append(n)

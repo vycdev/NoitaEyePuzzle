@@ -1,6 +1,7 @@
 """Timed gate/Eye handoff, checkpointing each completed puzzle stage."""
 from sf1028_common import *
 import sf1028_freshness as freshness
+import sf1028_pilot_audit as audit
 import sf1028_gate as gate
 import sf1028_eye as eye
 
@@ -10,7 +11,7 @@ def main():
  selected=read(R/'PRUNE1028.json')['selected']
  if not any(selected.values()):clock('stage3_skipped',reason='NO_PILOT_QUALIFIED_RUNG');return
  if elapsed()+1520>=10200:clock('stage3_skipped',reason='INSUFFICIENT_RESEARCH_BUDGET_FOR_FRESHNESS_AND_ONE_CALL');return
- freshness.main();gate.freeze();checkpoint('Step 1028 freeze fresh blank-field owner gates before plants')
+ audit.main();freshness.main();gate.freeze();checkpoint('Step 1028 freeze fresh blank-field owner gates before plants')
  write(R/'GATE_FREEZE_PUSHED1028.json',dict(pushed_before_plants=True,freeze_sha256=sha(R/'GATE_FREEZE1028.json'),commit=subprocess.check_output(['git','rev-parse','HEAD'],text=True).strip(),utc=datetime.datetime.now(datetime.timezone.utc).isoformat()))
  f=read(R/'GATE_FREEZE1028.json');attempts=0
  for A in f['alphabets']:
