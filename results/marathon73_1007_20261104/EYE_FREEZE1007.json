@@ -1,0 +1,109 @@
+{
+  "actual_calls_per_passing_proposal": 1,
+  "alphabet": "A27 a-z then SPACE",
+  "before_gate_plants": true,
+  "binaries": {
+    "commands": [
+      [
+        "clang++",
+        "-O3",
+        "-std=c++17",
+        "-dynamiclib",
+        "scripts/m73_1007_engine.cpp",
+        "-o",
+        "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/marathon73_1007_20261104/generated/engine.dylib"
+      ],
+      [
+        "clang++",
+        "-O3",
+        "-std=c++17",
+        "-dynamiclib",
+        "scripts/m73_1007_null_kernel.cpp",
+        "scripts/m73_1007_null_detect.cpp",
+        "-o",
+        "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/marathon73_1007_20261104/generated/null.dylib"
+      ]
+    ],
+    "compiler": "Apple clang version 21.0.0 (clang-2100.3.34.2)\nTarget: arm64-apple-darwin27.0.0\nThread model: posix\nInstalledDir: /Library/Developer/CommandLineTools/usr/bin\n",
+    "rows": [
+      {
+        "bytes": 33856,
+        "path": "results/marathon73_1007_20261104/generated/engine.dylib",
+        "sha256": "5c3fe165354c505ef0da85ee778c7ae63e174f277ecd787f1428cd700c540e30"
+      },
+      {
+        "bytes": 53608,
+        "path": "results/marathon73_1007_20261104/generated/null.dylib",
+        "sha256": "650f0265d1414ed55dc268afe06a6502d8103da9197911f11a94dc029557dd3e"
+      },
+      {
+        "path": "results/marathon73_1007_20261104/generated/r4.dylib",
+        "sha256": "7fd448f3ffe0c8dc5de8f64d14c17d9cd78fae8c41844a99b00817dcfe63825d",
+        "source_sha256": "9de4dfe3986234d0c9e42caff123c8221b7024c9ca273e0805df1458d98391c7"
+      }
+    ]
+  },
+  "budget": "One1200s whole-domain Eye call, within30machine-minutes. Each of4same-budget actual-parent nulls first. New calls must fit3h35stage deadline and4hcloseout; at most2workers/300machine-minutes.",
+  "cap_is_unresolved": true,
+  "domain": 11118887334,
+  "fields": "Original mechanisms:u,v,w in0..26; m in1..82; q,b in0..82. R4:c27..56,m1..82,q,b0..82. N(x)=x³+b mod83. No arbitrary reader/letter/card permutation, alternative number chart, extra seed or source-menu index.",
+  "files": {
+    "scripts/m73_1007_build.py": "a41e2400eb2cd0d965ef42dca47f6df94a34bfa809654c2b6223ac66fb957554",
+    "scripts/m73_1007_campaign.py": "39a0765ee2e32d17a21b5114660567b01b55296e00e66361c5f83337d5e9f3c6",
+    "scripts/m73_1007_common.py": "bfae18ad6e20dcdc3a80f7a45d7c88c2a7cddf1bf36d1ba228484ef7b7bb51f0",
+    "scripts/m73_1007_controls.py": "c98bed6007d23cd28040fc62bdc319bc934695ed2282fc60cc104627644f523a",
+    "scripts/m73_1007_engine.cpp": "ab8a04aa1e2f07a62856d6ab3c15f72d053f47d9f304856ae0b12e6eb64e9938",
+    "scripts/m73_1007_extended.py": "bcba19640baa31edf7d7171ece02c74c8f9505370349818f35488185a1b1de55",
+    "scripts/m73_1007_eye.py": "fac13f66586a53c9fb782fe7dc24b379a25c11430400bafa33e47a05b781edd7",
+    "scripts/m73_1007_gate_campaign.py": "9bd728279628678a3aa658ff94673f01aabec18afec0d29194494511629ff8cc",
+    "scripts/m73_1007_models.py": "3ac2d02b738a12a41a6946fb80fd547646b60145c1e541d5039181ebfface384",
+    "scripts/m73_1007_native.py": "9aa68c16375b1f53769effc390332b14661baffa87e2385134663abb9db0e147",
+    "scripts/m73_1007_null_detect.cpp": "3a7c2c62dc7c626ec26f8af905704779dce389f84d1723d6218f81800a4d2084",
+    "scripts/m73_1007_null_kernel.cpp": "8c839fda1df45b95fcb9128424f4b3a4e7b047c21d52cbc9b016c4731776a356",
+    "scripts/m73_1007_nullcert.py": "9759df9239b32de47ffd737e38ac2f0d160e2194aabf9dc9d061bedcf724bfb6",
+    "scripts/m73_1007_nulls.py": "55faa47e3514382553892e4e23077d8bea3549c2c98ee35c11277cb18c2bab7a",
+    "scripts/m73_1007_precheck.py": "8ab54473c5eef110a2f2a3fe52e7a260e1c2c3dc84a3a0ca8b6fc210b394f0ed",
+    "scripts/m73_1007_prepare.py": "b44dcc57c39ce766982b76e56d29d5c3d1d81db419db959efd9dd4719d91dcad",
+    "scripts/m73_1007_proposals.py": "6e9313cbc9eb1ffddbefbfefe830256d1c1eae23f2173176f8b92f2ca0e910d2",
+    "scripts/m73_1007_protocol.py": "8dbaf479d4e3759e5c3b48f35ce02a88972e8b16bf709e3163b26bbd77c4e9e7",
+    "scripts/m73_1007_r4.cpp": "9de4dfe3986234d0c9e42caff123c8221b7024c9ca273e0805df1458d98391c7",
+    "scripts/m73_1007_r4_campaign.py": "0ac4ec745b05f77b535bcd12796e5ab0853d9a9e3f02a349ab82d42466fe81dc",
+    "scripts/m73_1007_reference.py": "4d9e82d632733f060bf8656a8caa2b9b6b9650c952b44564536e6fd0d1e1894d",
+    "scripts/m73_1007_reproduce.py": "c2e74e228a5b1c7733fadd3bf4c474b3b9dfcbc3d94cae838f32d5510c5a6003",
+    "scripts/m73_1007_source.py": "18e55c4f8369a39bf144739926aa79f1ca000c213c6544209f83dc980da54812",
+    "scripts/m73_1007_sources.py": "a242781b458a6ff8132829d965d5c641db285caeacc2eebf54b6c51330f010bd"
+  },
+  "framing": "933drop-c0, nine reset bodies [98,102,117,101,136,123,118,119,113]",
+  "language_sha256": "5091187e5cd22fa7cf3b219ad3d68d349af109e408e88e36f2739a59f2990f1f",
+  "model_domains": {
+    "0": 11118887334,
+    "12": 16946940,
+    "2": 11118887334,
+    "3": 11118887334,
+    "4": 11118887334,
+    "5": 11118887334
+  },
+  "null_builder": "Task-owned byte-identical904/759kernel plus959independent detector/certificate. Keep parent histograms/openings/no doubles and all detected isomorphs/borders; preserve18planted copies explicitly for synthetic controls.",
+  "null_seeds": "1007900000+4*j+i (original proposal index j; i=0..3)",
+  "nulls_per_proposal": 4,
+  "order": "Only fresh GATE_PASS. Build/certify all4actual-parent nulls, consume/seal them and require zero legal keys before one full Eye call. Write immutable started marker before every actual call; no repeats. Stop all later research on any actual legal witness for separate-code exact re-encryption and readability review.",
+  "packet": {
+    "hash_from_metadata_only": true,
+    "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/c1k1_eye_run_20261102/generated/EYE_INPUT.json",
+    "sha256": "92163ee334b3dc0d2becc9c2cf2c6b6261235b475ce31744ffa7c3132d64d94f"
+  },
+  "proposals": [
+    0,
+    2,
+    3,
+    4,
+    5,
+    12
+  ],
+  "reserved_prediction": "A complete legal key exists in this exact nonlinear numeric naming/finite-context mechanism. Public structure is not a holdout; this is not a new statistics search.",
+  "seconds_per_call": 1200,
+  "selection": "Highest fixed integer training-trigram sum over all complete legal keys, ties lowest key; best8returned. No partial decoding, language projection, expected book, exact crib or source coordinates.",
+  "separation": "Separate invocations and input-only consumer, full cohort output seals before evaluator reads any answer; same executor, no OS or human independence.",
+  "source_plan_sha256": "103b1cfe4b382b1f48a7e11196d0ebf33b7d6d1b5cab3da6ad4ac8707f03b85d",
+  "source_sha256": "80ac09b9cfbe066ba37a43a92053bd1ce3778aee8c15925de88a73464dcebddf"
+}
