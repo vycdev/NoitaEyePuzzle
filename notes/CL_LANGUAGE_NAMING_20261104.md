@@ -19,3 +19,15 @@ its task-owned reader was corrected before any new synthetic plant.
 No Eye ciphertext has been read, hashed or fitted in this task. All long-job
 paths and other active tasks remain untouched. Generated data, binaries, caches
 and temporary files stay under this task's ignored generated directory.
+
+Stage 1 controls PASS: 12 complete reduced physical-coordinate sets, covering
+138,240 nominal keys; four exposed full-size truths re-found; three injected
+faults caught (wrong action table, dropped forced card, score-based acceptance).
+Uniform ordering exactly reproduces original 981 witnesses and node counts on
+two historical calls; the task-owned instrumented reference and port also have
+identical hashes of their complete ordered node-state streams. LDS uses the
+981 MRV variable choice and the 1013 order-five forced-path score on the first
+body at that frontier. Exact bands count non-first choices; all branches remain
+in the complete search. Each emitted full key passes a separate physical finish.
+There is no annealing arm. A failed scientific control would stop the task;
+none failed and no exposed-control repair occurred.
