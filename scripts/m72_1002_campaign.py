@@ -11,12 +11,19 @@ def cribs(e,A):return [[ALPH[A].index(c)for c in s]for s in e['prefixes']]
 def entries(m):return [('real',i,e)for i,e in enumerate(m['real'])]+[(k,i,e)for k in ['D1','D2']for i,e in enumerate(m[k])]
 def selected(hh):return min(hh,key=lambda h:(h['w'],h['q']))if hh else None
 
+SAVED={x['name']:x for x in (json.loads(line) for line in (G/'calls1002.jsonl').read_text().splitlines())}if(G/'calls1002.jsonl').exists()else{}
+
+def saved_call(name,ct,crib,A):
+ if name in SAVED:
+  row=SAVED[name];assert sha(G/'inputs'/(name+'.in'))==row['input_sha256']and sha(G/'outputs'/(name+'.jsonl'))==row['output_sha256'];return row
+ return call(name,'M61_A4',ct,crib,A=A)
+
 def sweep(phase,A,plant,ct,menu):
  rows=[];es=entries(menu)
  for k,(kind,i,e)in enumerate(es):
   name=f'{phase}_A{A}_p{plant}_{kind}_{i:04d}'
-  s=call(name,'M61_A4',ct,cribs(e,A),A=A)
-  rows.append(dict(kind=kind,index=i,plant=plant,A=A,phase=phase,entry=e['id'],**s))
+  s=saved_call(name,ct,cribs(e,A),A)
+  rows.append(dict(kind=kind,index=i,plant=plant,phase=phase,entry=e['id'],**s))
   if(k+1)%200==0:
    write(G/f'progress_{phase}_{A}_{plant}.json',dict(completed=k+1,planned=len(es),caps=sum(not x['exhaustive']for x in rows),keys=sum(x['hits']for x in rows)))
    print(phase,A,plant,k+1,'/',len(es),flush=True)
@@ -40,16 +47,20 @@ def grade(A,plant,phase,rr,ans,ct,hidden):
 
 def power():
  clock('stage2_power_before');plans=[];seals=[]
- for arm in read(R/'MENU1002.json')['arms']:
-  A=arm['A'];base=read(G/f'menu_A{A}.json');reserved=read(G/f'power_reserved_A{A}.json')
-  if not base['real']:continue
-  for i,e in enumerate(reserved):
-   seed=1002200000+10000*A+i;rng=random.Random(seed);hidden=rng.randrange(len(base['real']));m=json.loads(canon(base));m['real'][hidden]=e;m['D1']=d1(m['real'],A)
-   source_spec=next(s for s in read(R/'PROPOSALS1002.json')['sources']if s['id']==e['source']);source=normalized_map((ROOT/source_spec['path']).read_text(),A,'R1')[1]
-   ans,ct=menu_plant(e,source,A,seed);ans['hidden']=hidden
-   ip=G/'inputs'/f'POWER_A{A}_{i}.json';ap=G/'answers'/f'POWER_A{A}_{i}.json';mp=G/f'POWER_menu_A{A}_{i}.json';write(ip,dict(ct=ct));write(ap,ans);write(mp,m)
-   seals.append(dict(A=A,plant=i,input_sha256=sha(ip),answer_sha256=sha(ap),menu_sha256=sha(mp),seed=seed,forks=36,copied_passages=18));plans.append((A,i,ct,m))
- write(R/'POWER_INPUT_SEAL1002.json',dict(plants=seals,before_solver=True))
+ if not (R/'POWER_INPUT_SEAL1002.json').exists():
+  for arm in read(R/'MENU1002.json')['arms']:
+   A=arm['A'];base=read(G/f'menu_A{A}.json');reserved=read(G/f'power_reserved_A{A}.json')
+   if not base['real']:continue
+   for i,e in enumerate(reserved):
+    seed=1002200000+10000*A+i;rng=random.Random(seed);hidden=rng.randrange(len(base['real']));m=json.loads(canon(base));m['real'][hidden]=e;m['D1']=d1(m['real'],A)
+    source_spec=next(s for s in read(R/'PROPOSALS1002.json')['sources']if s['id']==e['source']);source=normalized_map((ROOT/source_spec['path']).read_text(),A,'R1')[1]
+    ans,ct=menu_plant(e,source,A,seed);ans['hidden']=hidden
+    ip=G/'inputs'/f'POWER_A{A}_{i}.json';ap=G/'answers'/f'POWER_A{A}_{i}.json';mp=G/f'POWER_menu_A{A}_{i}.json';write(ip,dict(ct=ct));write(ap,ans);write(mp,m)
+    seals.append(dict(A=A,plant=i,input_sha256=sha(ip),answer_sha256=sha(ap),menu_sha256=sha(mp),seed=seed,forks=36,copied_passages=18));plans.append((A,i,ct,m))
+  write(R/'POWER_INPUT_SEAL1002.json',dict(plants=seals,before_solver=True))
+ else:
+  for row in read(R/'POWER_INPUT_SEAL1002.json')['plants']:
+   A,i=row['A'],row['plant'];ip=G/'inputs'/f'POWER_A{A}_{i}.json';mp=G/f'POWER_menu_A{A}_{i}.json';assert sha(ip)==row['input_sha256']and sha(mp)==row['menu_sha256'];plans.append((A,i,read(ip)['ct'],read(mp)))
  rows=[]
  for A,i,ct,m in plans:rows+=sweep('POWER',A,i,ct,m)
  seal('POWER',rows);grades=[];arms=[]
@@ -119,7 +130,7 @@ def eye():
   rows=[]
   for phase,plant,parent in [('EYE_NULL',i,n)for i,n in enumerate(nulls)]+[('EYE',0,ct)]:
    for k,(kind,index,e)in enumerate(entries(m)):
-    name=f'{phase}_A{A}_p{plant}_{kind}_{index:04d}';s=call(name,'M61_A4',parent,cribs(e,A),A=A);row=dict(phase=phase,plant=plant,kind=kind,index=index,A=A,entry=e['id'],**s);rows.append(row)
+    name=f'{phase}_A{A}_p{plant}_{kind}_{index:04d}';s=saved_call(name,parent,cribs(e,A),A);row=dict(phase=phase,plant=plant,kind=kind,index=index,entry=e['id'],**s);rows.append(row)
     if s['hits']:
      hs=hits(name)
      for h in hs:assert encrypt('M61_A4',h['w'],h['q'],h['text'],A)==parent

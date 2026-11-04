@@ -36,14 +36,14 @@ def inventory():
 def main(close=False):
  clock('freshness_close_before'if close else'freshness_before');ids,hashes,rows=inventory();write(G/('fresh_inventory_close.json'if close else'fresh_inventory.json'),rows)
  if close:
-  chosen=read(R/'FRESHNESS1002.json')['chosen'];bad=[x['book']for x in chosen if x['book']in ids or x['normalized_sha256']in hashes or x['collapsed_sha256']in hashes]
+  chosen=read(R/'FRESHNESS1002.json')['chosen'];bad=[x['book']for x in chosen if x['book']in ids or x['normalized_sha256']in hashes or x['collapsed_sha256']in hashes or x['plant_text_sha256']in hashes]
   write(R/'FRESHNESS_CLOSE1002.json',dict(collision_books=bad,credited=not bad,source_lists=len(rows),range='958-1001, including inherited977registry; jl964 excluded by rule'))
   clock('freshness_close_checkpoint',collisions=bad);return
  # Reserve sources before any gate generation. The proposals' own source books
  # cannot double as fresh gate books.
  ids.update(s['book_id']for s in read(R/'PROPOSALS1002.json')['sources']if s['book_id'])
  chosen=[];rejected=[]
- for A in [27,30]:
+ for A in [x['A']for x in read(R/'POWER1002.json')['arms']if x['eligible']]:
   if A==27:candidates=list(range(41301,41500))
   else:
    catalog=urllib.request.urlopen('https://www.gutenberg.org/browse/languages/fi',timeout=40).read();(G/'books/finnish_catalog.html').write_bytes(catalog);candidates=sorted(set(map(int,re.findall(rb'/ebooks/(\d+)',catalog))),reverse=True)
@@ -58,12 +58,13 @@ def main(close=False):
     body=unicodedata.normalize('NFC',raw[start.end():end.start()].lower());text=''.join(c for c in body if c in ALPH[A]);assert len(text)>30000,'short'
     norm=hashlib.sha256(text.encode()).hexdigest();collapsed=hashlib.sha256(' '.join(re.sub('[^'+ALPH[A].strip()+']+',' ',body).split()).encode()).hexdigest()
     assert norm not in hashes and collapsed not in hashes,'hash collision'
-    (G/'books'/f'A{A}_{bid}.txt').write_text(text)
-    row=dict(A=A,book=bid,url=url,title=re.search(r'^Title:\s*(.*)',raw,re.M)[1].strip(),raw_sha256=sha(path),normalized_sha256=norm,collapsed_sha256=collapsed,characters=len(text),licence='Public domain USA, Project Gutenberg source footer')
-    chosen.append(row);arm.append(row);ids.add(bid);hashes.update([norm,collapsed]);print('fresh',A,bid,len(text),flush=True)
+    plant_text=text if A==27 else text.replace(' ','');plant_sha=hashlib.sha256(plant_text.encode()).hexdigest();assert plant_sha not in hashes,'plant representation hash collision'
+    (G/'books'/f'A{A}_{bid}.txt').write_text(plant_text)
+    row=dict(A=A,book=bid,url=url,title=re.search(r'^Title:\s*(.*)',raw,re.M)[1].strip(),raw_sha256=sha(path),normalized_sha256=norm,collapsed_sha256=collapsed,characters=len(text),plant_characters=len(plant_text),plant_representation='R0'if A==27 else'R2',plant_text_sha256=plant_sha,licence='Public domain USA, Project Gutenberg source footer')
+    chosen.append(row);arm.append(row);ids.add(bid);hashes.update([norm,collapsed,plant_sha]);print('fresh',A,bid,len(text),flush=True)
    except Exception as e:rejected.append(dict(A=A,book=bid,reason=str(e)))
    if len(arm)==4:break
   assert len(arm)==4,('public book shortage',A,len(arm))
- write(R/'FRESHNESS1002.json',dict(chosen=chosen,rejected=rejected,source_lists=len(rows),inventory_sha256=sha(G/'fresh_inventory.json'),range='958-1001; current metadata snapshot plus inherited977 registry; jl964 excluded',rule='Four English and four Finnish books; IDs and normalized/collapsed hashes fresh, all reservations count. Closeout collision removes gate credit, no regrade.'))
+ write(R/'FRESHNESS1002.json',dict(chosen=chosen,rejected=rejected,source_lists=len(rows),inventory_sha256=sha(G/'fresh_inventory.json'),range='958-1001; current metadata snapshot plus inherited977 registry; jl964 excluded',rule='Four books per power-qualified alphabet; IDs and normalized/collapsed hashes fresh, all reservations count. Closeout collision removes gate credit, no regrade.'))
  clock('freshness_checkpoint',books=[x['book']for x in chosen])
 if __name__=='__main__':main('--close'in sys.argv)

@@ -1,0 +1,751 @@
+{
+  "algorithm": "Separate weighted-prefix positional and unique-string joins; per-call text parsing; separate physical card-movement replay, no search imported.",
+  "calls": 8393,
+  "caps": 2,
+  "classes": {
+    "POWER": 8392,
+    "REPLAY1000": 1
+  },
+  "historical_pins": true,
+  "input_output_seals": true,
+  "passed": true,
+  "physically_reencrypted_characters": 5135,
+  "task_build_and_script_freeze": true,
+  "tiny_oracles": [
+    {
+      "A": 27,
+      "distinct": 72,
+      "passed": true,
+      "positional": 72
+    },
+    {
+      "A": 30,
+      "distinct": 72,
+      "passed": true,
+      "positional": 72
+    }
+  ],
+  "trees": [
+    {
+      "A": 0,
+      "B": 0,
+      "C": 214156800,
+      "cell": "KAL_EN_R0_27",
+      "total": 214156800,
+      "unique": 486720
+    },
+    {
+      "A": 0,
+      "B": 0,
+      "C": 214156800,
+      "cell": "KAL_EN_R0_30",
+      "total": 214156800,
+      "unique": 486720
+    },
+    {
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "cell": "KAL_EN_R1_27",
+      "total": 0,
+      "unique": 0
+    },
+    {
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "cell": "KAL_EN_R1_30",
+      "total": 0,
+      "unique": 0
+    },
+    {
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "cell": "KAL_EN_R2_27",
+      "total": 0,
+      "unique": 0
+    },
+    {
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "cell": "KAL_EN_R2_30",
+      "total": 0,
+      "unique": 0
+    },
+    {
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "cell": "KAL_FI_R0_27",
+      "total": 0,
+      "unique": 0
+    },
+    {
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "cell": "KAL_FI_R0_30",
+      "total": 0,
+      "unique": 0
+    },
+    {
+      "A": 0,
+      "B": 0,
+      "C": 12728016,
+      "cell": "KAL_FI_R1_27",
+      "total": 12728016,
+      "unique": 831600
+    },
+    {
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "cell": "KAL_FI_R1_30",
+      "total": 0,
+      "unique": 0
+    },
+    {
+      "A": 0,
+      "B": 0,
+      "C": 441216,
+      "cell": "KAL_FI_R2_27",
+      "total": 441216,
+      "unique": 6480
+    },
+    {
+      "A": 0,
+      "B": 0,
+      "C": 441216,
+      "cell": "KAL_FI_R2_30",
+      "total": 441216,
+      "unique": 6480
+    },
+    {
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "cell": "NEWTON_EN_R0_27",
+      "total": 0,
+      "unique": 0
+    },
+    {
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "cell": "NEWTON_EN_R0_30",
+      "total": 0,
+      "unique": 0
+    },
+    {
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "cell": "NEWTON_EN_R1_27",
+      "total": 0,
+      "unique": 0
+    },
+    {
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "cell": "NEWTON_EN_R1_30",
+      "total": 0,
+      "unique": 0
+    },
+    {
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "cell": "NEWTON_EN_R2_27",
+      "total": 0,
+      "unique": 0
+    },
+    {
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "cell": "NEWTON_EN_R2_30",
+      "total": 0,
+      "unique": 0
+    },
+    {
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "cell": "NEWTON_LA_R0_27",
+      "total": 0,
+      "unique": 0
+    },
+    {
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "cell": "NEWTON_LA_R0_30",
+      "total": 0,
+      "unique": 0
+    },
+    {
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "cell": "NEWTON_LA_R1_27",
+      "total": 0,
+      "unique": 0
+    },
+    {
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "cell": "NEWTON_LA_R1_30",
+      "total": 0,
+      "unique": 0
+    },
+    {
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "cell": "NEWTON_LA_R2_27",
+      "total": 0,
+      "unique": 0
+    },
+    {
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "cell": "NEWTON_LA_R2_30",
+      "total": 0,
+      "unique": 0
+    },
+    {
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "cell": "KANTELETAR_R0_27",
+      "total": 0,
+      "unique": 0
+    },
+    {
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "cell": "KANTELETAR_R0_30",
+      "total": 0,
+      "unique": 0
+    },
+    {
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "cell": "KANTELETAR_R1_27",
+      "total": 0,
+      "unique": 0
+    },
+    {
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "cell": "KANTELETAR_R1_30",
+      "total": 0,
+      "unique": 0
+    },
+    {
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "cell": "KANTELETAR_R2_27",
+      "total": 0,
+      "unique": 0
+    },
+    {
+      "A": 0,
+      "B": 0,
+      "C": 1816128,
+      "cell": "KANTELETAR_R2_30",
+      "total": 1816128,
+      "unique": 14256
+    },
+    {
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "cell": "HIAWATHA_R0_27",
+      "total": 0,
+      "unique": 0
+    },
+    {
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "cell": "HIAWATHA_R0_30",
+      "total": 0,
+      "unique": 0
+    },
+    {
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "cell": "HIAWATHA_R1_27",
+      "total": 0,
+      "unique": 0
+    },
+    {
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "cell": "HIAWATHA_R1_30",
+      "total": 0,
+      "unique": 0
+    },
+    {
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "cell": "HIAWATHA_R2_27",
+      "total": 0,
+      "unique": 0
+    },
+    {
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "cell": "HIAWATHA_R2_30",
+      "total": 0,
+      "unique": 0
+    },
+    {
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "cell": "GENESIS_R0_27",
+      "total": 0,
+      "unique": 0
+    },
+    {
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "cell": "GENESIS_R0_30",
+      "total": 0,
+      "unique": 0
+    },
+    {
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "cell": "GENESIS_R1_27",
+      "total": 0,
+      "unique": 0
+    },
+    {
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "cell": "GENESIS_R1_30",
+      "total": 0,
+      "unique": 0
+    },
+    {
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "cell": "GENESIS_R2_27",
+      "total": 0,
+      "unique": 0
+    },
+    {
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "cell": "GENESIS_R2_30",
+      "total": 0,
+      "unique": 0
+    },
+    {
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "cell": "PSALMS_R0_27",
+      "total": 0,
+      "unique": 0
+    },
+    {
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "cell": "PSALMS_R0_30",
+      "total": 0,
+      "unique": 0
+    },
+    {
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "cell": "PSALMS_R1_27",
+      "total": 0,
+      "unique": 0
+    },
+    {
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "cell": "PSALMS_R1_30",
+      "total": 0,
+      "unique": 0
+    },
+    {
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "cell": "PSALMS_R2_27",
+      "total": 0,
+      "unique": 0
+    },
+    {
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "cell": "PSALMS_R2_30",
+      "total": 0,
+      "unique": 0
+    },
+    {
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "cell": "MILTON_R0_27",
+      "total": 0,
+      "unique": 0
+    },
+    {
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "cell": "MILTON_R0_30",
+      "total": 0,
+      "unique": 0
+    },
+    {
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "cell": "MILTON_R1_27",
+      "total": 0,
+      "unique": 0
+    },
+    {
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "cell": "MILTON_R1_30",
+      "total": 0,
+      "unique": 0
+    },
+    {
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "cell": "MILTON_R2_27",
+      "total": 0,
+      "unique": 0
+    },
+    {
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "cell": "MILTON_R2_30",
+      "total": 0,
+      "unique": 0
+    },
+    {
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "cell": "EDDA_R0_27",
+      "total": 0,
+      "unique": 0
+    },
+    {
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "cell": "EDDA_R0_30",
+      "total": 0,
+      "unique": 0
+    },
+    {
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "cell": "EDDA_R1_27",
+      "total": 0,
+      "unique": 0
+    },
+    {
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "cell": "EDDA_R1_30",
+      "total": 0,
+      "unique": 0
+    },
+    {
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "cell": "EDDA_R2_27",
+      "total": 0,
+      "unique": 0
+    },
+    {
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "cell": "EDDA_R2_30",
+      "total": 0,
+      "unique": 0
+    },
+    {
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "cell": "BLAKE_R0_27",
+      "total": 0,
+      "unique": 0
+    },
+    {
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "cell": "BLAKE_R0_30",
+      "total": 0,
+      "unique": 0
+    },
+    {
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "cell": "BLAKE_R1_27",
+      "total": 0,
+      "unique": 0
+    },
+    {
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "cell": "BLAKE_R1_30",
+      "total": 0,
+      "unique": 0
+    },
+    {
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "cell": "BLAKE_R2_27",
+      "total": 0,
+      "unique": 0
+    },
+    {
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "cell": "BLAKE_R2_30",
+      "total": 0,
+      "unique": 0
+    },
+    {
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "cell": "EPICTETUS_R0_27",
+      "total": 0,
+      "unique": 0
+    },
+    {
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "cell": "EPICTETUS_R0_30",
+      "total": 0,
+      "unique": 0
+    },
+    {
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "cell": "EPICTETUS_R1_27",
+      "total": 0,
+      "unique": 0
+    },
+    {
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "cell": "EPICTETUS_R1_30",
+      "total": 0,
+      "unique": 0
+    },
+    {
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "cell": "EPICTETUS_R2_27",
+      "total": 0,
+      "unique": 0
+    },
+    {
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "cell": "EPICTETUS_R2_30",
+      "total": 0,
+      "unique": 0
+    },
+    {
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "cell": "DHAMMAPADA_R0_27",
+      "total": 0,
+      "unique": 0
+    },
+    {
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "cell": "DHAMMAPADA_R0_30",
+      "total": 0,
+      "unique": 0
+    },
+    {
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "cell": "DHAMMAPADA_R1_27",
+      "total": 0,
+      "unique": 0
+    },
+    {
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "cell": "DHAMMAPADA_R1_30",
+      "total": 0,
+      "unique": 0
+    },
+    {
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "cell": "DHAMMAPADA_R2_27",
+      "total": 0,
+      "unique": 0
+    },
+    {
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "cell": "DHAMMAPADA_R2_30",
+      "total": 0,
+      "unique": 0
+    },
+    {
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "cell": "GITA_R0_27",
+      "total": 0,
+      "unique": 0
+    },
+    {
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "cell": "GITA_R0_30",
+      "total": 0,
+      "unique": 0
+    },
+    {
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "cell": "GITA_R1_27",
+      "total": 0,
+      "unique": 0
+    },
+    {
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "cell": "GITA_R1_30",
+      "total": 0,
+      "unique": 0
+    },
+    {
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "cell": "GITA_R2_27",
+      "total": 0,
+      "unique": 0
+    },
+    {
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "cell": "GITA_R2_30",
+      "total": 0,
+      "unique": 0
+    },
+    {
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "cell": "AENEID_R0_27",
+      "total": 0,
+      "unique": 0
+    },
+    {
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "cell": "AENEID_R0_30",
+      "total": 0,
+      "unique": 0
+    },
+    {
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "cell": "AENEID_R1_27",
+      "total": 0,
+      "unique": 0
+    },
+    {
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "cell": "AENEID_R1_30",
+      "total": 0,
+      "unique": 0
+    },
+    {
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "cell": "AENEID_R2_27",
+      "total": 0,
+      "unique": 0
+    },
+    {
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "cell": "AENEID_R2_30",
+      "total": 0,
+      "unique": 0
+    }
+  ],
+  "witnesses": 5
+}

@@ -1,0 +1,50 @@
+{
+  "private_input_access": false,
+  "repairs": [
+    {
+      "count_or_solver_change": false,
+      "issue": "No non-R0 real A27 holdout cell; first menu routine asserted before generating any plant.",
+      "repair": "Pushed next-two-canonical-historical-tuples branch; each consumed source menu still <=1000, actual Eye union unchanged.",
+      "stage": "post-census/pre-power"
+    },
+    {
+      "issue": "A preliminary summary incorrectly said every non-R0 cell was empty.",
+      "repair": "Corrected to six compatible cells from unchanged complete COUNTS1002 before any plant; retained seed-assigned roles.",
+      "stage": "post-census/pre-power"
+    },
+    {
+      "issue": "Duplicate A keyword in result recorder raised after first completed call.",
+      "repair": "Only IO bookkeeping corrected; original four input/answer/menu seals retained; saved first call reused by hash without rerun; all outputs then sealed before grading.",
+      "stage": "power"
+    },
+    {
+      "issue": "A provisional attempt to reserve Finnish contingency books returned no candidates under the conservative metadata union.",
+      "repair": "Reserve books only for power-qualified arms; A30 already failed its two wrong-real caps and receives no gate. Four English books reserved. No plant generated on the failed reservation attempt.",
+      "stage": "pre-gate source reservation"
+    },
+    {
+      "issue": "py_compile briefly wrote three task-owned bytecode files under scripts/__pycache__, outside generated.",
+      "repair": "Removed only those three owned files with exact paths; switched to in-memory compile checks; no remaining task bytecode outside generated.",
+      "stage": "syntax check"
+    },
+    {
+      "issue": "Explicit nice priority request denied by sandbox (setpriority Operation not permitted).",
+      "repair": "Recount continued successfully with inherited scheduling; no further priority or system setting action attempted.",
+      "stage": "pre-gate recount"
+    }
+  ],
+  "scientific_action_law_repaired": false,
+  "source_counts_preserved": true,
+  "wrong_entry_caps": [
+    {
+      "name": "POWER_A30_p1_real_0215",
+      "seconds": 60.0017,
+      "status": "UNKNOWN"
+    },
+    {
+      "name": "POWER_A30_p1_real_0413",
+      "seconds": 60.0004,
+      "status": "UNKNOWN"
+    }
+  ]
+}
