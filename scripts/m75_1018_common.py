@@ -28,11 +28,16 @@ def write(p,x):
 def append(p,x):
     with Path(p).open('a')as f:f.write(canon(x)+'\n')
 def elapsed():return(datetime.datetime.now(datetime.timezone.utc)-START).total_seconds()
+def overlap():
+    p=R/'MACHINE_OVERLAP1018.jsonl'
+    return sum(json.loads(s)['overlap_seconds']for s in p.read_text().splitlines())if p.exists()else 0
+def machine():return elapsed()+120+overlap()
 def clock(stage,**kw):
-    row=dict(stage=stage,utc=datetime.datetime.now(datetime.timezone.utc).isoformat(),awake_seconds=elapsed(),conservative_machine_seconds=elapsed()+120,workers=1,**kw)
+    row=dict(stage=stage,utc=datetime.datetime.now(datetime.timezone.utc).isoformat(),awake_seconds=elapsed(),conservative_machine_seconds=machine(),workers=kw.pop('workers',1),**kw)
     append(R/'CLOCK1018.jsonl',row);print(canon(row),flush=True);return row
 def check(cap=0,deadline=12000):
     assert elapsed()+cap+120<deadline,'Stage/research budget reached; 20 minutes reserved inside220 machine minutes'
+    assert machine()+cap<12000,'200 conservative machine minute research ceiling'
 def pattern(x):
     d={};return[d.setdefault(a,len(d))for a in x]
 def flatten(x):return sum(x,[])
