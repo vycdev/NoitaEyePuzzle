@@ -1,0 +1,2014 @@
+{
+  "bulk_sha256": "4d53a4a42b83a3fc5e983f099e6a55c3b7d2c34ddddde16867c874ceb8c91f06",
+  "checker_sha256": "922ae7e0acea115ff7c42aff4943c2b6002ee9954e58477c8f3f2ab1714783cf",
+  "constructed_variants": 78,
+  "faults": [
+    {
+      "certificate": {
+        "A": 27,
+        "certified": false,
+        "ciphertext_sha256": "7a3d3e8083c10373abe836703e7748061aad03817252be0e692ccf6ec2dd07aa",
+        "correct": 1017,
+        "planted_key_sha256": "679319c1b774373eb3483e1b1e020860191eddd42b0a87f722b984fc3ea51976",
+        "planted_reencrypts": true,
+        "reason": "PHYSICAL_REENCRYPTION_MISMATCH",
+        "residual": [
+          [
+            0,
+            0,
+            7,
+            9
+          ],
+          [
+            0,
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            7,
+            9
+          ],
+          [
+            2,
+            0,
+            7,
+            9
+          ],
+          [
+            3,
+            0,
+            7,
+            9
+          ],
+          [
+            4,
+            0,
+            7,
+            9
+          ],
+          [
+            5,
+            0,
+            7,
+            9
+          ],
+          [
+            6,
+            0,
+            7,
+            9
+          ],
+          [
+            7,
+            0,
+            7,
+            9
+          ],
+          [
+            8,
+            0,
+            7,
+            9
+          ]
+        ],
+        "selected_key_sha256": "4d17295cb9f0ef9c1fd260bd3fe674f3bda89288996693b2873b339722a06752",
+        "selected_reencrypts": false,
+        "status": "UNCERTIFIED",
+        "total": 1027
+      },
+      "name": "NONLEADING_TEXT_FAULT"
+    },
+    {
+      "certificate": {
+        "A": 27,
+        "certified": false,
+        "ciphertext_sha256": "7a3d3e8083c10373abe836703e7748061aad03817252be0e692ccf6ec2dd07aa",
+        "correct": 1027,
+        "planted_key_sha256": "679319c1b774373eb3483e1b1e020860191eddd42b0a87f722b984fc3ea51976",
+        "planted_reencrypts": true,
+        "reason": "PHYSICAL_REENCRYPTION_MISMATCH",
+        "residual": [],
+        "selected_key_sha256": "2e18022e0aa0ada3dc249b8038175b97ddf77963aaafcb87b6603ec355c6d9fc",
+        "selected_reencrypts": false,
+        "status": "UNCERTIFIED",
+        "total": 1027
+      },
+      "name": "LATER_CIPHERTEXT_DECK_FAULT"
+    },
+    {
+      "certificate": {
+        "A": 27,
+        "certified": false,
+        "ciphertext_sha256": "675287177a21aeb6ccdc32524c5fd6a747d5e31566f8f8c1e99af7ec362e5035",
+        "correct": 9,
+        "planted_key_sha256": "1ed067c4df0da9b9e9dc96a408ab637fd49eef0dc4a8ed1d2ab58e427aa4c774",
+        "planted_reencrypts": true,
+        "reason": "RESIDUAL_NOT_NINE_COMMON_LEADERS",
+        "residual": [
+          [
+            8,
+            1,
+            2,
+            3
+          ]
+        ],
+        "selected_key_sha256": "73f0f70ceceb29eecd3a49822415b13f6809cf6290663ada727719db4e4cae0f",
+        "selected_reencrypts": true,
+        "status": "UNCERTIFIED",
+        "total": 10
+      },
+      "name": "LEGAL_ONE_BODY_ALTERNATIVE"
+    }
+  ],
+  "historical": [
+    {
+      "all_witnesses_certified": 1,
+      "call": "PILOT_e2_p1",
+      "selected": {
+        "A": 27,
+        "certified": true,
+        "ciphertext_sha256": "b043b60f6f563a3382d251cb1023dd363b57c5adfb607dea23399a6ba19f5bfa",
+        "construction": {
+          "a": 7,
+          "beta": 20,
+          "common_postread_site": 21,
+          "constructed_key_decodes": true,
+          "constructed_key_reencrypts": true,
+          "constructed_physical_sha256": "95b872fd221a18a632c311196328195009242cb8d97d16a5f8926b644062a005",
+          "constructed_q": [
+            74,
+            44,
+            57,
+            18,
+            5,
+            79,
+            69,
+            0,
+            19,
+            47,
+            67,
+            58,
+            63,
+            48,
+            14,
+            73,
+            26,
+            36,
+            54,
+            41,
+            25,
+            11,
+            27,
+            78,
+            22,
+            3,
+            43,
+            12,
+            45,
+            21,
+            8,
+            68,
+            2,
+            55,
+            42,
+            53,
+            32,
+            1,
+            30,
+            20,
+            24,
+            29,
+            56,
+            31,
+            10,
+            49,
+            38,
+            23,
+            51,
+            82,
+            59,
+            17,
+            16,
+            15,
+            35,
+            6,
+            65,
+            70,
+            66,
+            7,
+            77,
+            71,
+            37,
+            52,
+            13,
+            61,
+            80,
+            75,
+            39,
+            33,
+            9,
+            60,
+            81,
+            28,
+            40,
+            4,
+            64,
+            72,
+            34,
+            50,
+            46,
+            76,
+            62
+          ],
+          "constructed_text_matches_selected": true,
+          "entire_postfirst_deck_equal": true,
+          "physical_initial_sha256": "95217b12eb59b41f45443e26c966719822f6af067cd12462e3876a675b6cc4f3",
+          "reader_sites": [
+            8,
+            34
+          ],
+          "selected_q_equals_construction": true
+        },
+        "correct": 1018,
+        "planted_key_sha256": "efde2c887232809c1a0c1303d5b0f08f3b40f68474fdc7e16da0e60b353fac65",
+        "planted_reencrypts": true,
+        "reason": "M_beta_inverse_M_a_on_initial_deck",
+        "residual": [
+          [
+            0,
+            0,
+            7,
+            20
+          ],
+          [
+            1,
+            0,
+            7,
+            20
+          ],
+          [
+            2,
+            0,
+            7,
+            20
+          ],
+          [
+            3,
+            0,
+            7,
+            20
+          ],
+          [
+            4,
+            0,
+            7,
+            20
+          ],
+          [
+            5,
+            0,
+            7,
+            20
+          ],
+          [
+            6,
+            0,
+            7,
+            20
+          ],
+          [
+            7,
+            0,
+            7,
+            20
+          ],
+          [
+            8,
+            0,
+            7,
+            20
+          ]
+        ],
+        "residual_certificates": [
+          {
+            "class_id": "1008_LEADING",
+            "constructed_key_sha256": "460a15ee326565225804afc02bfa167627cc71f9fbe129f5e906affa5fb70c24",
+            "coordinate": [
+              0,
+              0
+            ]
+          },
+          {
+            "class_id": "1008_LEADING",
+            "constructed_key_sha256": "460a15ee326565225804afc02bfa167627cc71f9fbe129f5e906affa5fb70c24",
+            "coordinate": [
+              1,
+              0
+            ]
+          },
+          {
+            "class_id": "1008_LEADING",
+            "constructed_key_sha256": "460a15ee326565225804afc02bfa167627cc71f9fbe129f5e906affa5fb70c24",
+            "coordinate": [
+              2,
+              0
+            ]
+          },
+          {
+            "class_id": "1008_LEADING",
+            "constructed_key_sha256": "460a15ee326565225804afc02bfa167627cc71f9fbe129f5e906affa5fb70c24",
+            "coordinate": [
+              3,
+              0
+            ]
+          },
+          {
+            "class_id": "1008_LEADING",
+            "constructed_key_sha256": "460a15ee326565225804afc02bfa167627cc71f9fbe129f5e906affa5fb70c24",
+            "coordinate": [
+              4,
+              0
+            ]
+          },
+          {
+            "class_id": "1008_LEADING",
+            "constructed_key_sha256": "460a15ee326565225804afc02bfa167627cc71f9fbe129f5e906affa5fb70c24",
+            "coordinate": [
+              5,
+              0
+            ]
+          },
+          {
+            "class_id": "1008_LEADING",
+            "constructed_key_sha256": "460a15ee326565225804afc02bfa167627cc71f9fbe129f5e906affa5fb70c24",
+            "coordinate": [
+              6,
+              0
+            ]
+          },
+          {
+            "class_id": "1008_LEADING",
+            "constructed_key_sha256": "460a15ee326565225804afc02bfa167627cc71f9fbe129f5e906affa5fb70c24",
+            "coordinate": [
+              7,
+              0
+            ]
+          },
+          {
+            "class_id": "1008_LEADING",
+            "constructed_key_sha256": "460a15ee326565225804afc02bfa167627cc71f9fbe129f5e906affa5fb70c24",
+            "coordinate": [
+              8,
+              0
+            ]
+          }
+        ],
+        "selected_key_sha256": "460a15ee326565225804afc02bfa167627cc71f9fbe129f5e906affa5fb70c24",
+        "selected_reencrypts": true,
+        "status": "CERTIFIED_LEADING",
+        "total": 1027
+      }
+    },
+    {
+      "all_witnesses_certified": 26,
+      "call": "LAD_A27_L188_e1_p0",
+      "selected": {
+        "A": 27,
+        "certified": true,
+        "ciphertext_sha256": "7a3d3e8083c10373abe836703e7748061aad03817252be0e692ccf6ec2dd07aa",
+        "construction": {
+          "a": 7,
+          "beta": 9,
+          "common_postread_site": 51,
+          "constructed_key_decodes": true,
+          "constructed_key_reencrypts": true,
+          "constructed_physical_sha256": "5d43597000f08aaeff7f74881ec52a72a69e3f1cab3c4f38c15db468947be73a",
+          "constructed_q": [
+            4,
+            78,
+            44,
+            43,
+            58,
+            50,
+            0,
+            22,
+            14,
+            69,
+            5,
+            61,
+            51,
+            75,
+            7,
+            2,
+            29,
+            27,
+            38,
+            32,
+            80,
+            71,
+            28,
+            10,
+            53,
+            1,
+            11,
+            6,
+            60,
+            13,
+            77,
+            82,
+            52,
+            63,
+            45,
+            46,
+            37,
+            17,
+            35,
+            36,
+            55,
+            54,
+            15,
+            65,
+            64,
+            3,
+            81,
+            73,
+            31,
+            56,
+            20,
+            12,
+            39,
+            41,
+            33,
+            79,
+            67,
+            48,
+            47,
+            26,
+            57,
+            59,
+            76,
+            34,
+            24,
+            21,
+            62,
+            18,
+            66,
+            49,
+            72,
+            16,
+            25,
+            42,
+            19,
+            68,
+            23,
+            70,
+            74,
+            40,
+            9,
+            30,
+            8
+          ],
+          "constructed_text_matches_selected": true,
+          "entire_postfirst_deck_equal": true,
+          "physical_initial_sha256": "071f3a4631ff5eb583381a68667995af6ddcb7a3f34942d797c776bc9b8448cf",
+          "reader_sites": [
+            30,
+            34
+          ],
+          "selected_q_equals_construction": true
+        },
+        "correct": 1018,
+        "planted_key_sha256": "679319c1b774373eb3483e1b1e020860191eddd42b0a87f722b984fc3ea51976",
+        "planted_reencrypts": true,
+        "reason": "M_beta_inverse_M_a_on_initial_deck",
+        "residual": [
+          [
+            0,
+            0,
+            7,
+            9
+          ],
+          [
+            1,
+            0,
+            7,
+            9
+          ],
+          [
+            2,
+            0,
+            7,
+            9
+          ],
+          [
+            3,
+            0,
+            7,
+            9
+          ],
+          [
+            4,
+            0,
+            7,
+            9
+          ],
+          [
+            5,
+            0,
+            7,
+            9
+          ],
+          [
+            6,
+            0,
+            7,
+            9
+          ],
+          [
+            7,
+            0,
+            7,
+            9
+          ],
+          [
+            8,
+            0,
+            7,
+            9
+          ]
+        ],
+        "residual_certificates": [
+          {
+            "class_id": "1008_LEADING",
+            "constructed_key_sha256": "4d17295cb9f0ef9c1fd260bd3fe674f3bda89288996693b2873b339722a06752",
+            "coordinate": [
+              0,
+              0
+            ]
+          },
+          {
+            "class_id": "1008_LEADING",
+            "constructed_key_sha256": "4d17295cb9f0ef9c1fd260bd3fe674f3bda89288996693b2873b339722a06752",
+            "coordinate": [
+              1,
+              0
+            ]
+          },
+          {
+            "class_id": "1008_LEADING",
+            "constructed_key_sha256": "4d17295cb9f0ef9c1fd260bd3fe674f3bda89288996693b2873b339722a06752",
+            "coordinate": [
+              2,
+              0
+            ]
+          },
+          {
+            "class_id": "1008_LEADING",
+            "constructed_key_sha256": "4d17295cb9f0ef9c1fd260bd3fe674f3bda89288996693b2873b339722a06752",
+            "coordinate": [
+              3,
+              0
+            ]
+          },
+          {
+            "class_id": "1008_LEADING",
+            "constructed_key_sha256": "4d17295cb9f0ef9c1fd260bd3fe674f3bda89288996693b2873b339722a06752",
+            "coordinate": [
+              4,
+              0
+            ]
+          },
+          {
+            "class_id": "1008_LEADING",
+            "constructed_key_sha256": "4d17295cb9f0ef9c1fd260bd3fe674f3bda89288996693b2873b339722a06752",
+            "coordinate": [
+              5,
+              0
+            ]
+          },
+          {
+            "class_id": "1008_LEADING",
+            "constructed_key_sha256": "4d17295cb9f0ef9c1fd260bd3fe674f3bda89288996693b2873b339722a06752",
+            "coordinate": [
+              6,
+              0
+            ]
+          },
+          {
+            "class_id": "1008_LEADING",
+            "constructed_key_sha256": "4d17295cb9f0ef9c1fd260bd3fe674f3bda89288996693b2873b339722a06752",
+            "coordinate": [
+              7,
+              0
+            ]
+          },
+          {
+            "class_id": "1008_LEADING",
+            "constructed_key_sha256": "4d17295cb9f0ef9c1fd260bd3fe674f3bda89288996693b2873b339722a06752",
+            "coordinate": [
+              8,
+              0
+            ]
+          }
+        ],
+        "selected_key_sha256": "4d17295cb9f0ef9c1fd260bd3fe674f3bda89288996693b2873b339722a06752",
+        "selected_reencrypts": true,
+        "status": "CERTIFIED_LEADING",
+        "total": 1027
+      }
+    },
+    {
+      "all_witnesses_certified": 26,
+      "call": "LAD_A27_L188_e1_p0_report300",
+      "selected": {
+        "A": 27,
+        "certified": true,
+        "ciphertext_sha256": "7a3d3e8083c10373abe836703e7748061aad03817252be0e692ccf6ec2dd07aa",
+        "construction": {
+          "a": 7,
+          "beta": 9,
+          "common_postread_site": 51,
+          "constructed_key_decodes": true,
+          "constructed_key_reencrypts": true,
+          "constructed_physical_sha256": "5d43597000f08aaeff7f74881ec52a72a69e3f1cab3c4f38c15db468947be73a",
+          "constructed_q": [
+            4,
+            78,
+            44,
+            43,
+            58,
+            50,
+            0,
+            22,
+            14,
+            69,
+            5,
+            61,
+            51,
+            75,
+            7,
+            2,
+            29,
+            27,
+            38,
+            32,
+            80,
+            71,
+            28,
+            10,
+            53,
+            1,
+            11,
+            6,
+            60,
+            13,
+            77,
+            82,
+            52,
+            63,
+            45,
+            46,
+            37,
+            17,
+            35,
+            36,
+            55,
+            54,
+            15,
+            65,
+            64,
+            3,
+            81,
+            73,
+            31,
+            56,
+            20,
+            12,
+            39,
+            41,
+            33,
+            79,
+            67,
+            48,
+            47,
+            26,
+            57,
+            59,
+            76,
+            34,
+            24,
+            21,
+            62,
+            18,
+            66,
+            49,
+            72,
+            16,
+            25,
+            42,
+            19,
+            68,
+            23,
+            70,
+            74,
+            40,
+            9,
+            30,
+            8
+          ],
+          "constructed_text_matches_selected": true,
+          "entire_postfirst_deck_equal": true,
+          "physical_initial_sha256": "071f3a4631ff5eb583381a68667995af6ddcb7a3f34942d797c776bc9b8448cf",
+          "reader_sites": [
+            30,
+            34
+          ],
+          "selected_q_equals_construction": true
+        },
+        "correct": 1018,
+        "planted_key_sha256": "679319c1b774373eb3483e1b1e020860191eddd42b0a87f722b984fc3ea51976",
+        "planted_reencrypts": true,
+        "reason": "M_beta_inverse_M_a_on_initial_deck",
+        "residual": [
+          [
+            0,
+            0,
+            7,
+            9
+          ],
+          [
+            1,
+            0,
+            7,
+            9
+          ],
+          [
+            2,
+            0,
+            7,
+            9
+          ],
+          [
+            3,
+            0,
+            7,
+            9
+          ],
+          [
+            4,
+            0,
+            7,
+            9
+          ],
+          [
+            5,
+            0,
+            7,
+            9
+          ],
+          [
+            6,
+            0,
+            7,
+            9
+          ],
+          [
+            7,
+            0,
+            7,
+            9
+          ],
+          [
+            8,
+            0,
+            7,
+            9
+          ]
+        ],
+        "residual_certificates": [
+          {
+            "class_id": "1008_LEADING",
+            "constructed_key_sha256": "4d17295cb9f0ef9c1fd260bd3fe674f3bda89288996693b2873b339722a06752",
+            "coordinate": [
+              0,
+              0
+            ]
+          },
+          {
+            "class_id": "1008_LEADING",
+            "constructed_key_sha256": "4d17295cb9f0ef9c1fd260bd3fe674f3bda89288996693b2873b339722a06752",
+            "coordinate": [
+              1,
+              0
+            ]
+          },
+          {
+            "class_id": "1008_LEADING",
+            "constructed_key_sha256": "4d17295cb9f0ef9c1fd260bd3fe674f3bda89288996693b2873b339722a06752",
+            "coordinate": [
+              2,
+              0
+            ]
+          },
+          {
+            "class_id": "1008_LEADING",
+            "constructed_key_sha256": "4d17295cb9f0ef9c1fd260bd3fe674f3bda89288996693b2873b339722a06752",
+            "coordinate": [
+              3,
+              0
+            ]
+          },
+          {
+            "class_id": "1008_LEADING",
+            "constructed_key_sha256": "4d17295cb9f0ef9c1fd260bd3fe674f3bda89288996693b2873b339722a06752",
+            "coordinate": [
+              4,
+              0
+            ]
+          },
+          {
+            "class_id": "1008_LEADING",
+            "constructed_key_sha256": "4d17295cb9f0ef9c1fd260bd3fe674f3bda89288996693b2873b339722a06752",
+            "coordinate": [
+              5,
+              0
+            ]
+          },
+          {
+            "class_id": "1008_LEADING",
+            "constructed_key_sha256": "4d17295cb9f0ef9c1fd260bd3fe674f3bda89288996693b2873b339722a06752",
+            "coordinate": [
+              6,
+              0
+            ]
+          },
+          {
+            "class_id": "1008_LEADING",
+            "constructed_key_sha256": "4d17295cb9f0ef9c1fd260bd3fe674f3bda89288996693b2873b339722a06752",
+            "coordinate": [
+              7,
+              0
+            ]
+          },
+          {
+            "class_id": "1008_LEADING",
+            "constructed_key_sha256": "4d17295cb9f0ef9c1fd260bd3fe674f3bda89288996693b2873b339722a06752",
+            "coordinate": [
+              8,
+              0
+            ]
+          }
+        ],
+        "selected_key_sha256": "4d17295cb9f0ef9c1fd260bd3fe674f3bda89288996693b2873b339722a06752",
+        "selected_reencrypts": true,
+        "status": "CERTIFIED_LEADING",
+        "total": 1027
+      }
+    },
+    {
+      "all_witnesses_certified": 1,
+      "call": "LAD_A27_L188_e1_p2_report300",
+      "selected": {
+        "A": 27,
+        "certified": true,
+        "ciphertext_sha256": "c1052295b45493fd90617c3f2856263935c63d2a4b4dad2f3f53b97f83955325",
+        "construction": {
+          "a": 7,
+          "beta": 16,
+          "common_postread_site": 21,
+          "constructed_key_decodes": true,
+          "constructed_key_reencrypts": true,
+          "constructed_physical_sha256": "13d0935f456da192b65dd377e810d1f1811f75f19102f47c9c797ca466eeda81",
+          "constructed_q": [
+            29,
+            66,
+            32,
+            4,
+            37,
+            23,
+            3,
+            50,
+            38,
+            39,
+            52,
+            81,
+            36,
+            55,
+            6,
+            34,
+            44,
+            27,
+            72,
+            49,
+            60,
+            0,
+            47,
+            8,
+            51,
+            30,
+            9,
+            2,
+            57,
+            71,
+            78,
+            25,
+            46,
+            20,
+            53,
+            18,
+            75,
+            70,
+            62,
+            41,
+            26,
+            28,
+            10,
+            24,
+            21,
+            74,
+            40,
+            58,
+            7,
+            31,
+            1,
+            19,
+            11,
+            68,
+            82,
+            56,
+            65,
+            79,
+            61,
+            76,
+            13,
+            43,
+            12,
+            22,
+            67,
+            59,
+            5,
+            14,
+            80,
+            77,
+            17,
+            69,
+            33,
+            48,
+            35,
+            54,
+            15,
+            16,
+            45,
+            64,
+            42,
+            73,
+            63
+          ],
+          "constructed_text_matches_selected": true,
+          "entire_postfirst_deck_equal": true,
+          "physical_initial_sha256": "b2acbeee47a9d4cfc511a402ca118ac4ed60ecce5271b1b3cf3f4f7f77b9a521",
+          "reader_sites": [
+            30,
+            48
+          ],
+          "selected_q_equals_construction": true
+        },
+        "correct": 1018,
+        "planted_key_sha256": "cec05bfd25c8587a448c15f67a353faf1c7e4048f3cd235bd555e7cb8f5460ee",
+        "planted_reencrypts": true,
+        "reason": "M_beta_inverse_M_a_on_initial_deck",
+        "residual": [
+          [
+            0,
+            0,
+            7,
+            16
+          ],
+          [
+            1,
+            0,
+            7,
+            16
+          ],
+          [
+            2,
+            0,
+            7,
+            16
+          ],
+          [
+            3,
+            0,
+            7,
+            16
+          ],
+          [
+            4,
+            0,
+            7,
+            16
+          ],
+          [
+            5,
+            0,
+            7,
+            16
+          ],
+          [
+            6,
+            0,
+            7,
+            16
+          ],
+          [
+            7,
+            0,
+            7,
+            16
+          ],
+          [
+            8,
+            0,
+            7,
+            16
+          ]
+        ],
+        "residual_certificates": [
+          {
+            "class_id": "1008_LEADING",
+            "constructed_key_sha256": "0936a5c882fa7d32414a799aa650d5805254194884e830dc573937b6a0f508b3",
+            "coordinate": [
+              0,
+              0
+            ]
+          },
+          {
+            "class_id": "1008_LEADING",
+            "constructed_key_sha256": "0936a5c882fa7d32414a799aa650d5805254194884e830dc573937b6a0f508b3",
+            "coordinate": [
+              1,
+              0
+            ]
+          },
+          {
+            "class_id": "1008_LEADING",
+            "constructed_key_sha256": "0936a5c882fa7d32414a799aa650d5805254194884e830dc573937b6a0f508b3",
+            "coordinate": [
+              2,
+              0
+            ]
+          },
+          {
+            "class_id": "1008_LEADING",
+            "constructed_key_sha256": "0936a5c882fa7d32414a799aa650d5805254194884e830dc573937b6a0f508b3",
+            "coordinate": [
+              3,
+              0
+            ]
+          },
+          {
+            "class_id": "1008_LEADING",
+            "constructed_key_sha256": "0936a5c882fa7d32414a799aa650d5805254194884e830dc573937b6a0f508b3",
+            "coordinate": [
+              4,
+              0
+            ]
+          },
+          {
+            "class_id": "1008_LEADING",
+            "constructed_key_sha256": "0936a5c882fa7d32414a799aa650d5805254194884e830dc573937b6a0f508b3",
+            "coordinate": [
+              5,
+              0
+            ]
+          },
+          {
+            "class_id": "1008_LEADING",
+            "constructed_key_sha256": "0936a5c882fa7d32414a799aa650d5805254194884e830dc573937b6a0f508b3",
+            "coordinate": [
+              6,
+              0
+            ]
+          },
+          {
+            "class_id": "1008_LEADING",
+            "constructed_key_sha256": "0936a5c882fa7d32414a799aa650d5805254194884e830dc573937b6a0f508b3",
+            "coordinate": [
+              7,
+              0
+            ]
+          },
+          {
+            "class_id": "1008_LEADING",
+            "constructed_key_sha256": "0936a5c882fa7d32414a799aa650d5805254194884e830dc573937b6a0f508b3",
+            "coordinate": [
+              8,
+              0
+            ]
+          }
+        ],
+        "selected_key_sha256": "0936a5c882fa7d32414a799aa650d5805254194884e830dc573937b6a0f508b3",
+        "selected_reencrypts": true,
+        "status": "CERTIFIED_LEADING",
+        "total": 1027
+      }
+    },
+    {
+      "all_witnesses_certified": 29,
+      "call": "LAD_A30_L188_e1_p0",
+      "selected": {
+        "A": 30,
+        "certified": true,
+        "ciphertext_sha256": "f1150abf442605de03336a90c33ff8e16aa3ab87309a000dad355ba846d64c33",
+        "construction": {
+          "a": 18,
+          "beta": 7,
+          "common_postread_site": 3,
+          "constructed_key_decodes": true,
+          "constructed_key_reencrypts": true,
+          "constructed_physical_sha256": "e5ba3e0512c0cdac57e587e0ba40a57be710150903d798172b7370d53f66f24e",
+          "constructed_q": [
+            1,
+            42,
+            50,
+            9,
+            45,
+            78,
+            70,
+            37,
+            47,
+            36,
+            7,
+            27,
+            3,
+            59,
+            30,
+            58,
+            38,
+            55,
+            31,
+            21,
+            67,
+            19,
+            68,
+            4,
+            71,
+            25,
+            61,
+            23,
+            72,
+            49,
+            79,
+            16,
+            73,
+            39,
+            28,
+            29,
+            62,
+            76,
+            54,
+            41,
+            69,
+            22,
+            8,
+            15,
+            24,
+            26,
+            63,
+            46,
+            43,
+            14,
+            6,
+            18,
+            0,
+            35,
+            56,
+            75,
+            48,
+            2,
+            74,
+            77,
+            44,
+            10,
+            52,
+            12,
+            34,
+            13,
+            40,
+            20,
+            33,
+            53,
+            81,
+            57,
+            32,
+            65,
+            51,
+            17,
+            60,
+            66,
+            82,
+            11,
+            80,
+            5,
+            64
+          ],
+          "constructed_text_matches_selected": true,
+          "entire_postfirst_deck_equal": true,
+          "physical_initial_sha256": "ef834ec94f8e760545380ba14d96994a68a42967b19d3a15ed9713f6c2f7f05d",
+          "reader_sites": [
+            8,
+            46
+          ],
+          "selected_q_equals_construction": true
+        },
+        "correct": 1018,
+        "planted_key_sha256": "3448a539eec119e1ef946a7ff35b9fe1bbfbbb46d7ff50468a17e4a8ce76e410",
+        "planted_reencrypts": true,
+        "reason": "M_beta_inverse_M_a_on_initial_deck",
+        "residual": [
+          [
+            0,
+            0,
+            18,
+            7
+          ],
+          [
+            1,
+            0,
+            18,
+            7
+          ],
+          [
+            2,
+            0,
+            18,
+            7
+          ],
+          [
+            3,
+            0,
+            18,
+            7
+          ],
+          [
+            4,
+            0,
+            18,
+            7
+          ],
+          [
+            5,
+            0,
+            18,
+            7
+          ],
+          [
+            6,
+            0,
+            18,
+            7
+          ],
+          [
+            7,
+            0,
+            18,
+            7
+          ],
+          [
+            8,
+            0,
+            18,
+            7
+          ]
+        ],
+        "residual_certificates": [
+          {
+            "class_id": "1008_LEADING",
+            "constructed_key_sha256": "31b99808f2b5c63a141d81dd28092d4568e805dfbb17211611b4f0b76649d47b",
+            "coordinate": [
+              0,
+              0
+            ]
+          },
+          {
+            "class_id": "1008_LEADING",
+            "constructed_key_sha256": "31b99808f2b5c63a141d81dd28092d4568e805dfbb17211611b4f0b76649d47b",
+            "coordinate": [
+              1,
+              0
+            ]
+          },
+          {
+            "class_id": "1008_LEADING",
+            "constructed_key_sha256": "31b99808f2b5c63a141d81dd28092d4568e805dfbb17211611b4f0b76649d47b",
+            "coordinate": [
+              2,
+              0
+            ]
+          },
+          {
+            "class_id": "1008_LEADING",
+            "constructed_key_sha256": "31b99808f2b5c63a141d81dd28092d4568e805dfbb17211611b4f0b76649d47b",
+            "coordinate": [
+              3,
+              0
+            ]
+          },
+          {
+            "class_id": "1008_LEADING",
+            "constructed_key_sha256": "31b99808f2b5c63a141d81dd28092d4568e805dfbb17211611b4f0b76649d47b",
+            "coordinate": [
+              4,
+              0
+            ]
+          },
+          {
+            "class_id": "1008_LEADING",
+            "constructed_key_sha256": "31b99808f2b5c63a141d81dd28092d4568e805dfbb17211611b4f0b76649d47b",
+            "coordinate": [
+              5,
+              0
+            ]
+          },
+          {
+            "class_id": "1008_LEADING",
+            "constructed_key_sha256": "31b99808f2b5c63a141d81dd28092d4568e805dfbb17211611b4f0b76649d47b",
+            "coordinate": [
+              6,
+              0
+            ]
+          },
+          {
+            "class_id": "1008_LEADING",
+            "constructed_key_sha256": "31b99808f2b5c63a141d81dd28092d4568e805dfbb17211611b4f0b76649d47b",
+            "coordinate": [
+              7,
+              0
+            ]
+          },
+          {
+            "class_id": "1008_LEADING",
+            "constructed_key_sha256": "31b99808f2b5c63a141d81dd28092d4568e805dfbb17211611b4f0b76649d47b",
+            "coordinate": [
+              8,
+              0
+            ]
+          }
+        ],
+        "selected_key_sha256": "31b99808f2b5c63a141d81dd28092d4568e805dfbb17211611b4f0b76649d47b",
+        "selected_reencrypts": true,
+        "status": "CERTIFIED_LEADING",
+        "total": 1027
+      }
+    },
+    {
+      "all_witnesses_certified": 29,
+      "call": "LAD_A30_L188_e1_p0_report300",
+      "selected": {
+        "A": 30,
+        "certified": true,
+        "ciphertext_sha256": "f1150abf442605de03336a90c33ff8e16aa3ab87309a000dad355ba846d64c33",
+        "construction": {
+          "a": 18,
+          "beta": 7,
+          "common_postread_site": 3,
+          "constructed_key_decodes": true,
+          "constructed_key_reencrypts": true,
+          "constructed_physical_sha256": "e5ba3e0512c0cdac57e587e0ba40a57be710150903d798172b7370d53f66f24e",
+          "constructed_q": [
+            1,
+            42,
+            50,
+            9,
+            45,
+            78,
+            70,
+            37,
+            47,
+            36,
+            7,
+            27,
+            3,
+            59,
+            30,
+            58,
+            38,
+            55,
+            31,
+            21,
+            67,
+            19,
+            68,
+            4,
+            71,
+            25,
+            61,
+            23,
+            72,
+            49,
+            79,
+            16,
+            73,
+            39,
+            28,
+            29,
+            62,
+            76,
+            54,
+            41,
+            69,
+            22,
+            8,
+            15,
+            24,
+            26,
+            63,
+            46,
+            43,
+            14,
+            6,
+            18,
+            0,
+            35,
+            56,
+            75,
+            48,
+            2,
+            74,
+            77,
+            44,
+            10,
+            52,
+            12,
+            34,
+            13,
+            40,
+            20,
+            33,
+            53,
+            81,
+            57,
+            32,
+            65,
+            51,
+            17,
+            60,
+            66,
+            82,
+            11,
+            80,
+            5,
+            64
+          ],
+          "constructed_text_matches_selected": true,
+          "entire_postfirst_deck_equal": true,
+          "physical_initial_sha256": "ef834ec94f8e760545380ba14d96994a68a42967b19d3a15ed9713f6c2f7f05d",
+          "reader_sites": [
+            8,
+            46
+          ],
+          "selected_q_equals_construction": true
+        },
+        "correct": 1018,
+        "planted_key_sha256": "3448a539eec119e1ef946a7ff35b9fe1bbfbbb46d7ff50468a17e4a8ce76e410",
+        "planted_reencrypts": true,
+        "reason": "M_beta_inverse_M_a_on_initial_deck",
+        "residual": [
+          [
+            0,
+            0,
+            18,
+            7
+          ],
+          [
+            1,
+            0,
+            18,
+            7
+          ],
+          [
+            2,
+            0,
+            18,
+            7
+          ],
+          [
+            3,
+            0,
+            18,
+            7
+          ],
+          [
+            4,
+            0,
+            18,
+            7
+          ],
+          [
+            5,
+            0,
+            18,
+            7
+          ],
+          [
+            6,
+            0,
+            18,
+            7
+          ],
+          [
+            7,
+            0,
+            18,
+            7
+          ],
+          [
+            8,
+            0,
+            18,
+            7
+          ]
+        ],
+        "residual_certificates": [
+          {
+            "class_id": "1008_LEADING",
+            "constructed_key_sha256": "31b99808f2b5c63a141d81dd28092d4568e805dfbb17211611b4f0b76649d47b",
+            "coordinate": [
+              0,
+              0
+            ]
+          },
+          {
+            "class_id": "1008_LEADING",
+            "constructed_key_sha256": "31b99808f2b5c63a141d81dd28092d4568e805dfbb17211611b4f0b76649d47b",
+            "coordinate": [
+              1,
+              0
+            ]
+          },
+          {
+            "class_id": "1008_LEADING",
+            "constructed_key_sha256": "31b99808f2b5c63a141d81dd28092d4568e805dfbb17211611b4f0b76649d47b",
+            "coordinate": [
+              2,
+              0
+            ]
+          },
+          {
+            "class_id": "1008_LEADING",
+            "constructed_key_sha256": "31b99808f2b5c63a141d81dd28092d4568e805dfbb17211611b4f0b76649d47b",
+            "coordinate": [
+              3,
+              0
+            ]
+          },
+          {
+            "class_id": "1008_LEADING",
+            "constructed_key_sha256": "31b99808f2b5c63a141d81dd28092d4568e805dfbb17211611b4f0b76649d47b",
+            "coordinate": [
+              4,
+              0
+            ]
+          },
+          {
+            "class_id": "1008_LEADING",
+            "constructed_key_sha256": "31b99808f2b5c63a141d81dd28092d4568e805dfbb17211611b4f0b76649d47b",
+            "coordinate": [
+              5,
+              0
+            ]
+          },
+          {
+            "class_id": "1008_LEADING",
+            "constructed_key_sha256": "31b99808f2b5c63a141d81dd28092d4568e805dfbb17211611b4f0b76649d47b",
+            "coordinate": [
+              6,
+              0
+            ]
+          },
+          {
+            "class_id": "1008_LEADING",
+            "constructed_key_sha256": "31b99808f2b5c63a141d81dd28092d4568e805dfbb17211611b4f0b76649d47b",
+            "coordinate": [
+              7,
+              0
+            ]
+          },
+          {
+            "class_id": "1008_LEADING",
+            "constructed_key_sha256": "31b99808f2b5c63a141d81dd28092d4568e805dfbb17211611b4f0b76649d47b",
+            "coordinate": [
+              8,
+              0
+            ]
+          }
+        ],
+        "selected_key_sha256": "31b99808f2b5c63a141d81dd28092d4568e805dfbb17211611b4f0b76649d47b",
+        "selected_reencrypts": true,
+        "status": "CERTIFIED_LEADING",
+        "total": 1027
+      }
+    }
+  ],
+  "historical_grades_unchanged": true,
+  "historical_selected_alternatives": 6,
+  "historical_witnesses": 112,
+  "injected_faults_rejected": 3,
+  "quotient_adopted": false,
+  "status": "PASS",
+  "variants": [
+    {
+      "beta": 0,
+      "call": "PILOT_e21",
+      "status": "CERTIFIED_LEADING"
+    },
+    {
+      "beta": 1,
+      "call": "PILOT_e21",
+      "status": "CERTIFIED_LEADING"
+    },
+    {
+      "beta": 2,
+      "call": "PILOT_e21",
+      "status": "CERTIFIED_LEADING"
+    },
+    {
+      "beta": 4,
+      "call": "PILOT_e21",
+      "status": "CERTIFIED_LEADING"
+    },
+    {
+      "beta": 5,
+      "call": "PILOT_e21",
+      "status": "CERTIFIED_LEADING"
+    },
+    {
+      "beta": 6,
+      "call": "PILOT_e21",
+      "status": "CERTIFIED_LEADING"
+    },
+    {
+      "beta": 7,
+      "call": "PILOT_e21",
+      "status": "EXACT"
+    },
+    {
+      "beta": 8,
+      "call": "PILOT_e21",
+      "status": "CERTIFIED_LEADING"
+    },
+    {
+      "beta": 9,
+      "call": "PILOT_e21",
+      "status": "CERTIFIED_LEADING"
+    },
+    {
+      "beta": 10,
+      "call": "PILOT_e21",
+      "status": "CERTIFIED_LEADING"
+    },
+    {
+      "beta": 11,
+      "call": "PILOT_e21",
+      "status": "CERTIFIED_LEADING"
+    },
+    {
+      "beta": 12,
+      "call": "PILOT_e21",
+      "status": "CERTIFIED_LEADING"
+    },
+    {
+      "beta": 13,
+      "call": "PILOT_e21",
+      "status": "CERTIFIED_LEADING"
+    },
+    {
+      "beta": 14,
+      "call": "PILOT_e21",
+      "status": "CERTIFIED_LEADING"
+    },
+    {
+      "beta": 15,
+      "call": "PILOT_e21",
+      "status": "CERTIFIED_LEADING"
+    },
+    {
+      "beta": 16,
+      "call": "PILOT_e21",
+      "status": "CERTIFIED_LEADING"
+    },
+    {
+      "beta": 17,
+      "call": "PILOT_e21",
+      "status": "CERTIFIED_LEADING"
+    },
+    {
+      "beta": 18,
+      "call": "PILOT_e21",
+      "status": "CERTIFIED_LEADING"
+    },
+    {
+      "beta": 19,
+      "call": "PILOT_e21",
+      "status": "CERTIFIED_LEADING"
+    },
+    {
+      "beta": 20,
+      "call": "PILOT_e21",
+      "status": "CERTIFIED_LEADING"
+    },
+    {
+      "beta": 21,
+      "call": "PILOT_e21",
+      "status": "CERTIFIED_LEADING"
+    },
+    {
+      "beta": 22,
+      "call": "PILOT_e21",
+      "status": "CERTIFIED_LEADING"
+    },
+    {
+      "beta": 23,
+      "call": "PILOT_e21",
+      "status": "CERTIFIED_LEADING"
+    },
+    {
+      "beta": 24,
+      "call": "PILOT_e21",
+      "status": "CERTIFIED_LEADING"
+    },
+    {
+      "beta": 25,
+      "call": "PILOT_e21",
+      "status": "CERTIFIED_LEADING"
+    },
+    {
+      "beta": 26,
+      "call": "PILOT_e21",
+      "status": "CERTIFIED_LEADING"
+    },
+    {
+      "beta": 0,
+      "call": "LAD_A27_L188_e10",
+      "status": "CERTIFIED_LEADING"
+    },
+    {
+      "beta": 1,
+      "call": "LAD_A27_L188_e10",
+      "status": "CERTIFIED_LEADING"
+    },
+    {
+      "beta": 2,
+      "call": "LAD_A27_L188_e10",
+      "status": "CERTIFIED_LEADING"
+    },
+    {
+      "beta": 3,
+      "call": "LAD_A27_L188_e10",
+      "status": "CERTIFIED_LEADING"
+    },
+    {
+      "beta": 4,
+      "call": "LAD_A27_L188_e10",
+      "status": "CERTIFIED_LEADING"
+    },
+    {
+      "beta": 5,
+      "call": "LAD_A27_L188_e10",
+      "status": "CERTIFIED_LEADING"
+    },
+    {
+      "beta": 6,
+      "call": "LAD_A27_L188_e10",
+      "status": "CERTIFIED_LEADING"
+    },
+    {
+      "beta": 7,
+      "call": "LAD_A27_L188_e10",
+      "status": "EXACT"
+    },
+    {
+      "beta": 8,
+      "call": "LAD_A27_L188_e10",
+      "status": "CERTIFIED_LEADING"
+    },
+    {
+      "beta": 9,
+      "call": "LAD_A27_L188_e10",
+      "status": "CERTIFIED_LEADING"
+    },
+    {
+      "beta": 10,
+      "call": "LAD_A27_L188_e10",
+      "status": "CERTIFIED_LEADING"
+    },
+    {
+      "beta": 11,
+      "call": "LAD_A27_L188_e10",
+      "status": "CERTIFIED_LEADING"
+    },
+    {
+      "beta": 12,
+      "call": "LAD_A27_L188_e10",
+      "status": "CERTIFIED_LEADING"
+    },
+    {
+      "beta": 13,
+      "call": "LAD_A27_L188_e10",
+      "status": "CERTIFIED_LEADING"
+    },
+    {
+      "beta": 14,
+      "call": "LAD_A27_L188_e10",
+      "status": "CERTIFIED_LEADING"
+    },
+    {
+      "beta": 15,
+      "call": "LAD_A27_L188_e10",
+      "status": "CERTIFIED_LEADING"
+    },
+    {
+      "beta": 16,
+      "call": "LAD_A27_L188_e10",
+      "status": "CERTIFIED_LEADING"
+    },
+    {
+      "beta": 17,
+      "call": "LAD_A27_L188_e10",
+      "status": "CERTIFIED_LEADING"
+    },
+    {
+      "beta": 18,
+      "call": "LAD_A27_L188_e10",
+      "status": "CERTIFIED_LEADING"
+    },
+    {
+      "beta": 20,
+      "call": "LAD_A27_L188_e10",
+      "status": "CERTIFIED_LEADING"
+    },
+    {
+      "beta": 21,
+      "call": "LAD_A27_L188_e10",
+      "status": "CERTIFIED_LEADING"
+    },
+    {
+      "beta": 22,
+      "call": "LAD_A27_L188_e10",
+      "status": "CERTIFIED_LEADING"
+    },
+    {
+      "beta": 23,
+      "call": "LAD_A27_L188_e10",
+      "status": "CERTIFIED_LEADING"
+    },
+    {
+      "beta": 24,
+      "call": "LAD_A27_L188_e10",
+      "status": "CERTIFIED_LEADING"
+    },
+    {
+      "beta": 25,
+      "call": "LAD_A27_L188_e10",
+      "status": "CERTIFIED_LEADING"
+    },
+    {
+      "beta": 26,
+      "call": "LAD_A27_L188_e10",
+      "status": "CERTIFIED_LEADING"
+    },
+    {
+      "beta": 0,
+      "call": "LAD_A27_L188_e12",
+      "status": "CERTIFIED_LEADING"
+    },
+    {
+      "beta": 1,
+      "call": "LAD_A27_L188_e12",
+      "status": "CERTIFIED_LEADING"
+    },
+    {
+      "beta": 2,
+      "call": "LAD_A27_L188_e12",
+      "status": "CERTIFIED_LEADING"
+    },
+    {
+      "beta": 3,
+      "call": "LAD_A27_L188_e12",
+      "status": "CERTIFIED_LEADING"
+    },
+    {
+      "beta": 4,
+      "call": "LAD_A27_L188_e12",
+      "status": "CERTIFIED_LEADING"
+    },
+    {
+      "beta": 5,
+      "call": "LAD_A27_L188_e12",
+      "status": "CERTIFIED_LEADING"
+    },
+    {
+      "beta": 6,
+      "call": "LAD_A27_L188_e12",
+      "status": "CERTIFIED_LEADING"
+    },
+    {
+      "beta": 7,
+      "call": "LAD_A27_L188_e12",
+      "status": "EXACT"
+    },
+    {
+      "beta": 8,
+      "call": "LAD_A27_L188_e12",
+      "status": "CERTIFIED_LEADING"
+    },
+    {
+      "beta": 9,
+      "call": "LAD_A27_L188_e12",
+      "status": "CERTIFIED_LEADING"
+    },
+    {
+      "beta": 10,
+      "call": "LAD_A27_L188_e12",
+      "status": "CERTIFIED_LEADING"
+    },
+    {
+      "beta": 11,
+      "call": "LAD_A27_L188_e12",
+      "status": "CERTIFIED_LEADING"
+    },
+    {
+      "beta": 12,
+      "call": "LAD_A27_L188_e12",
+      "status": "CERTIFIED_LEADING"
+    },
+    {
+      "beta": 13,
+      "call": "LAD_A27_L188_e12",
+      "status": "CERTIFIED_LEADING"
+    },
+    {
+      "beta": 14,
+      "call": "LAD_A27_L188_e12",
+      "status": "CERTIFIED_LEADING"
+    },
+    {
+      "beta": 15,
+      "call": "LAD_A27_L188_e12",
+      "status": "CERTIFIED_LEADING"
+    },
+    {
+      "beta": 16,
+      "call": "LAD_A27_L188_e12",
+      "status": "CERTIFIED_LEADING"
+    },
+    {
+      "beta": 17,
+      "call": "LAD_A27_L188_e12",
+      "status": "CERTIFIED_LEADING"
+    },
+    {
+      "beta": 18,
+      "call": "LAD_A27_L188_e12",
+      "status": "CERTIFIED_LEADING"
+    },
+    {
+      "beta": 20,
+      "call": "LAD_A27_L188_e12",
+      "status": "CERTIFIED_LEADING"
+    },
+    {
+      "beta": 21,
+      "call": "LAD_A27_L188_e12",
+      "status": "CERTIFIED_LEADING"
+    },
+    {
+      "beta": 22,
+      "call": "LAD_A27_L188_e12",
+      "status": "CERTIFIED_LEADING"
+    },
+    {
+      "beta": 23,
+      "call": "LAD_A27_L188_e12",
+      "status": "CERTIFIED_LEADING"
+    },
+    {
+      "beta": 24,
+      "call": "LAD_A27_L188_e12",
+      "status": "CERTIFIED_LEADING"
+    },
+    {
+      "beta": 25,
+      "call": "LAD_A27_L188_e12",
+      "status": "CERTIFIED_LEADING"
+    },
+    {
+      "beta": 26,
+      "call": "LAD_A27_L188_e12",
+      "status": "CERTIFIED_LEADING"
+    }
+  ]
+}
