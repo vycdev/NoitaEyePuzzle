@@ -1,3 +1,4 @@
+import sys;sys.dont_write_bytecode=True
 from tc1006_search import *
 def oracle(A,ct,crib,dom,fixed,e,orth):
  labels=[y for y in range(83)if fixed[y]<0];sites=sorted(set(range(83))-set(fixed));out=set()

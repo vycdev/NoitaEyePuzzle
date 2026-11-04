@@ -1,9 +1,11 @@
 """Step1006 serial puzzle research; all new runtime files stay task-local."""
+import sys;sys.dont_write_bytecode=True
 import os,sys
 from pathlib import Path
 ROOT=Path(__file__).resolve().parents[1]
 R=ROOT/'results/tolerant_bound_1006_20261104';G=R/'generated'
 LANE3=Path('/Users/vycdev/code/NoitaEyePuzzle-lane3')
+for tc_dir in ['tmp','cache','inputs','outputs','tables','answers','books']:(G/tc_dir).mkdir(parents=True,exist_ok=True)
 for k in ['OMP_NUM_THREADS','OPENBLAS_NUM_THREADS','MKL_NUM_THREADS','VECLIB_MAXIMUM_THREADS','NUMEXPR_NUM_THREADS','BLIS_NUM_THREADS','UV_THREADPOOL_SIZE']:os.environ[k]='1'
 for k in ['TMPDIR','TMP','TEMP']:os.environ[k]=str(G/'tmp')
 os.environ.update(PYTHONDONTWRITEBYTECODE='1',XDG_CACHE_HOME=str(G/'cache'),CLANG_MODULE_CACHE_PATH=str(G/'cache/clang'));sys.dont_write_bytecode=True

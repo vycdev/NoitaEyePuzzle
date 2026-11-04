@@ -1,4 +1,5 @@
 """Unchanged930 wrapper of904/759; owned binary location only."""
+import sys;sys.dont_write_bytecode=True
 from tc1006_common import *
 from tc1006_source import flatten,split,validate_framing
 import numpy as np

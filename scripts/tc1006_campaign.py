@@ -1,4 +1,5 @@
 """Frozen synthetic error pilots. No Eye imports or reads."""
+import sys;sys.dont_write_bytecode=True
 from tc1006_search import *
 from tc1006_source import make,PAIRS,validate_framing,TREE
 from tc1006_nulls import null904

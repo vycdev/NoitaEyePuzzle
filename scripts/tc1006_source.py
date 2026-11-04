@@ -1,4 +1,5 @@
 """Fresh public books and menu-conditioned puzzle plants; no language scoring."""
+import sys;sys.dont_write_bytecode=True
 from tc1006_common import *
 from tc1006_models import catalog,encode
 from tol1001_physical import replay

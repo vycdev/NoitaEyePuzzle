@@ -1,4 +1,5 @@
 """Serial bounded puzzle calls with separate physical re-encryption."""
+import sys;sys.dont_write_bytecode=True
 from tc1006_common import *
 from tc1006_models import catalog
 from tol1001_physical import replay,decode,encrypt

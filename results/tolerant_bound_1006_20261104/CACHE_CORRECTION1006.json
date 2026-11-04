@@ -1,0 +1,22 @@
+{
+  "files": [
+    {
+      "moved_to": "results/tolerant_bound_1006_20261104/generated/cache/initial_bytecode/tc1006_common.cpython-312.pyc",
+      "original": "scripts/__pycache__/tc1006_common.cpython-312.pyc",
+      "sha256": "191a858c9a582fa666c130e3e851a9505d000af7ead1d206efb1a316badbd01d"
+    },
+    {
+      "moved_to": "results/tolerant_bound_1006_20261104/generated/cache/initial_bytecode/tc1006_campaign.cpython-312.pyc",
+      "original": "scripts/__pycache__/tc1006_campaign.cpython-312.pyc",
+      "sha256": "cb35ad17c4cb044b896f57f507db7ab634eb231c03f97053c20bbf100ddc332a"
+    },
+    {
+      "moved_to": "results/tolerant_bound_1006_20261104/generated/cache/initial_bytecode/tc1006_search.cpython-312.pyc",
+      "original": "scripts/__pycache__/tc1006_search.cpython-312.pyc",
+      "sha256": "b31794edae4d442c1cfca4f55f0094091862c2247059de668a2e3e16538d62ba"
+    }
+  ],
+  "prevention": "All tc1006 entry modules disable bytecode before local imports; reproduction commands also set PYTHONDONTWRITEBYTECODE=1",
+  "scientific_settings_unchanged": true,
+  "scope": "Three own Python import byte caches initially landed in ignored scripts/__pycache__; moved intact into task generated/cache; no other cache or process touched"
+}

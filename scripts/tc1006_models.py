@@ -1,4 +1,5 @@
 """Alphabet-parametric puzzle action adapter; no Eye or source access."""
+import sys;sys.dont_write_bytecode=True
 from tc1006_common import *
 
 ORDER=['M61_A4','M61_A1','CL']

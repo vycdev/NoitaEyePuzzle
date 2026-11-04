@@ -1,4 +1,5 @@
 """Fresh A4 tolerance ladder, with capped-truth 300-second report calls."""
+import sys;sys.dont_write_bytecode=True
 from tc1006_campaign import *
 def main():
  clock('stage4_ladder_before');pp=read(R/'PILOT1006.json');assert pp['passing_e'];src=read(R/'SOURCES1006.json');cells=[]

@@ -1,3 +1,4 @@
+import sys;sys.dont_write_bytecode=True
 from tc1006_common import *
 def main():
  clock('stage0_before');pins=[]
