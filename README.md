@@ -1,11 +1,9 @@
 # Noita Eye Messages
 
-**Step1011: certified 98-percent tolerant crib tests; no readable Eye text appeared.**
+**Step1015: tolerant natural windows; no readable Eye text appeared.**
 
-The A27 ladder recovered 3 exact texts and 1 certified alternative; A30 recovered 4 exact texts, out of 4 each. Both owner gates passed. The A27 Eye menu exhausted empty; A30 reached its fixed budget after 1,047 real entries. Details are in the [report](notes/TOLERANT_GATE98_20261104.md) and [separate recount](results/tolerant_gate98_1011_20261104/RECOUNT1011.json). Historical grades and the owner's 98-percent plus proven-equivalence rule are unchanged.
+The old A30 remainder finished all 953 real and 200 decoy calls empty. Tolerant checks prove all 98 source cells compatible, including 85 formerly rejected cells; 37 exact e1 counts finished and 61 remain unknown. Both fresh gates passed 4/4 with all 496 negative calls empty. The frozen Eye runs completed 4,496 menu calls, with 0 keys and 0 caps; 3,904 eligible calls remain unsubmitted.
 
-Folded lane reports cover [Finnish word starts](notes/FINNISH_WORDSTART_CRIBS_20261104.md), the [natural-pipeline audit](notes/NATURAL_PIPELINE_REDTEAM_20261104.md), and [Marathon 74](notes/MARATHON74_FORM_SKELETON_20261104.md).
+Details: [report](notes/TOLERANT_WINDOWS_20261104.md), [recount](results/tolerant_windows_1015_20261104/RECOUNT1015.json), [ledger](notes/IDEAS.md), [research map](research-map.html). Folded lane work includes [Marathon 74 gates](notes/MARATHON74_GATES_20261104.md). The owner 98% plus proven-equivalence rule and historical results are preserved.
 
-See the [ledger](notes/IDEAS.md) and [research map](research-map.html). Other executors and the long job remain untouched. Pending lane handoffs are preserved in the ledger.
-
-NEXT: Build table-driven bitset propagation for the free-class interval bound, proving complete answer-set equivalence on reduced synthetic cases.
+NEXT: Run the gate-admitted frozen1015 remainder with the packaged settings and exact pending ranks.
