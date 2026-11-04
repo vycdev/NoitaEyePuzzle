@@ -20,22 +20,26 @@ def metadata():
   selected=[]
   for n in names:
    bn=Path(n).name
-   if '/generated/'in n or any(t in n.lower()for t in['jl964','longjob','long_job']):continue
+   if '/generated/'in n or 'finnish_relation_1022_20261104'in n or any(t in n.lower()for t in['jl964','longjob','long_job']):continue
    if not re.search(r'pin|source|book|reserv|manifest|freshness|baseline|freeze|^gate\d',bn,re.I):continue
    if re.search(r'output|witness|recount|result|eye',bn,re.I)or Path(n).suffix not in['.json','.jsonl','.md']:continue
    # These are only reservation/pin metadata; never open implementation or run data.
    if any(str(i)in n for i in[1013,1015,1016,1017,1018,1019,1020,1021])and not re.search(r'pin|source|book|reserv|manifest|freeze',bn,re.I):continue
    selected.append(n)
   inventory.append(dict(clone=str(clone),head=head,paths=selected))
-  for n in selected:
-   data=subprocess.check_output(['git','show',f'{head}:{n}'],cwd=clone);text=data.decode(errors='replace');before=set(used)
-   try:
-    if n.endswith('.jsonl'):
-     for line in text.splitlines():walk(json.loads(line))
-    else:walk(json.loads(text))
-   except ValueError:used.update(map(int,re.findall(r'(?i)\bPG\s*[_-]?(\d{1,6})\b',text)))
-   hashes.update(re.findall(r'\b[a-f0-9]{64}\b',text));rows.append(dict(clone=str(clone),commit=head,path=n,sha256=hashlib.sha256(data).hexdigest(),new_book_ids=sorted(used-before)))
- write(G/'RESERVATION_METADATA1022.json',rows);write(R/'RESERVATION_AUDIT1022.json',dict(inventory=inventory,metadata_files=len(rows),metadata_manifest_sha256=sha(G/'RESERVATION_METADATA1022.json'),used_book_ids=sorted(used),hash_count=len(hashes),forbidden_inputs_read=False))
+  for batch_start in range(0,len(selected),64):
+   batch=selected[batch_start:batch_start+64];requests=''.join(f'{head}:{n}\n'for n in batch).encode();buf=subprocess.check_output(['git','cat-file','--batch'],cwd=clone,input=requests);pos=0
+   for n in batch:
+    e=buf.index(b'\n',pos);header=buf[pos:e].split();assert len(header)==3 and header[1]==b'blob',header;size=int(header[2]);data=buf[e+1:e+1+size];pos=e+1+size+1;assert buf[pos-1:pos]==b'\n';text=data.decode(errors='replace');before=set(used)
+    try:
+     if n.endswith('.jsonl'):
+      for line in text.splitlines():walk(json.loads(line))
+     else:walk(json.loads(text))
+    except ValueError:used.update(map(int,re.findall(r'(?i)\bPG\s*[_-]?(\d{1,6})\b',text)))
+    hashes.update(re.findall(r'\b[a-f0-9]{64}\b',text));rows.append(dict(clone=str(clone),commit=head,path=n,sha256=hashlib.sha256(data).hexdigest(),new_book_ids=sorted(used-before)))
+   assert pos==len(buf)
+   if batch_start%640==0:print('metadata',clone.name,min(batch_start+64,len(selected)),'/',len(selected),flush=True)
+ write(G/'RESERVATION_METADATA1022.json',rows);write(R/'RESERVATION_AUDIT1022.json',dict(inventory=[dict(clone=z['clone'],head=z['head'],files=len(z['paths']),paths_sha256=digest(z['paths']))for z in inventory],metadata_files=len(rows),metadata_manifest_sha256=sha(G/'RESERVATION_METADATA1022.json'),used_book_ids=sorted(used),hash_count=len(hashes),forbidden_inputs_read=False))
  return used,hashes,rows
 
 def main():
