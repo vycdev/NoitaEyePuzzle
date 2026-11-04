@@ -38,8 +38,12 @@ def tiny_decode(w,q,ct,A,N):
   out.append(row);reencoded.append(encoded)
  assert reencoded==ct;return out
 
+def checkpoint(stage,**kw):
+ if '--offline' in sys.argv:print(canon(dict(stage=stage,utc=datetime.datetime.now(datetime.timezone.utc).isoformat(),offline_replay=True,**kw)),flush=True)
+ else:clock(stage,**kw)
+
 def main():
- clock('stage6_recount_begin');assert(R/'PILOT_OUTPUT_SEAL1013.json').exists();calls=[json.loads(s)for s in(G/'CALLS1013.jsonl').read_text().splitlines()];totalchars=0;witness_count=0;rows=[]
+ checkpoint('stage6_recount_begin');assert(R/'PILOT_OUTPUT_SEAL1013.json').exists();calls=[json.loads(s)for s in(G/'CALLS1013.jsonl').read_text().splitlines()];totalchars=0;witness_count=0;rows=[]
  for rec in calls:
   name=rec['name'];ip=G/f'inputs/{name}.in';op=G/f'outputs/{name}.jsonl';assert sha(ip)==rec['input_sha256']and sha(op)==rec['output_sha256']
   N,A,B,cap,limit,en,arm,ds,fixed,ct,crib=parse(ip);out=[json.loads(s)for s in op.read_text().splitlines()];summary=out[-1]
@@ -65,7 +69,7 @@ def main():
  for h in read(G/'outputs/replay1004.json')['witnesses']:
   assert PH.encrypt('M61_A4',h['word'],h['q'],h['text'],A)==ct;assert all(t[:len(c)]==c for t,c in zip(h['text'],cr));totalchars+=sum(map(len,h['text']));witness_count+=1
  seals=0
- for filename in ['CONTROLS_OUTPUT_SEAL1013.json','BASELINE_CONTROLS_OUTPUT_SEAL1013.json','PILOT_OUTPUT_SEAL1013.json','TRACE_OUTPUT_SEAL1013.json']:
+ for filename in ['CONTROLS_OUTPUT_SEAL1013.json','BASELINE_CONTROLS_OUTPUT_SEAL1013.json','PILOT_OUTPUT_SEAL1013.json','TRACE_OUTPUT_SEAL1013.json','FINAL_NAMING_VALIDATION_SEAL1013.json']:
   for rec in read(R/filename)['outputs']:
    assert sha(G/f'outputs/{rec["name"]}.jsonl')==rec['sha256'];seals+=1
  pilot=read(R/'PILOT1013.json');grades=[]
@@ -83,6 +87,6 @@ def main():
  for p in read(R/'PINS1013.json')['files']:
   if p.get('hash_only'):continue
   path=Path(p['path']);path=path if path.is_absolute()else ROOT/path;assert sha(path)==p['sha256'];pins+=1
- write(R/'RECOUNT1013.json',dict(status='PASS',new_calls=len(calls),historical_replays=2,total_calls=len(calls)+2,witness_records=witness_count,physically_reencrypted_characters=totalchars,output_seal_entries=seals,historical_non_Eye_pins_unchanged=pins,gate_calls=0,Eye_calls=0,Eye_parent_null_calls=0,Eye_keys=0,Eye_caps=0,grades=grades,calls=rows,procedural_separation='Separate code/parser/physical formulas; same executor. No search or campaign imports.'))
- clock('stage6_recount_complete',calls=len(calls)+2,witness_records=witness_count)
+ write((G/('recount_replay_'+datetime.datetime.now(datetime.timezone.utc).strftime('%Y%m%dT%H%M%S')+'.json')if '--offline'in sys.argv else R/'RECOUNT1013.json'),dict(status='PASS',new_calls=len(calls),historical_replays=2,total_calls=len(calls)+2,witness_records=witness_count,physically_reencrypted_characters=totalchars,output_seal_entries=seals,historical_non_Eye_pins_unchanged=pins,gate_calls=0,Eye_calls=0,Eye_parent_null_calls=0,Eye_keys=0,Eye_caps=0,grades=grades,calls=rows,procedural_separation='Separate code/parser/physical formulas; same executor. No search or campaign imports.'))
+ checkpoint('stage6_recount_complete',calls=len(calls)+2,witness_records=witness_count)
 if __name__=='__main__':main()
