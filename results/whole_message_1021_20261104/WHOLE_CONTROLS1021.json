@@ -1,0 +1,99 @@
+{
+  "exact_finish_sets": [
+    {
+      "i": 0,
+      "input_sha256": "9e9b0e99df2b47805254430e7f3acc2d6476c5f76a7095f621ecf8f54710d659",
+      "keys": 1,
+      "output_sha256": "2708dc94d5bc90b680debc624d6d1d82aa4a87fa7eb3e7a38b06aecb4cb9888c"
+    },
+    {
+      "i": 1,
+      "input_sha256": "cbfa086d920c440cf667570f4d75fbefbdbc56bddaaa53ed62f17048c7feffc5",
+      "keys": 1,
+      "output_sha256": "15b2f5b7135253dc7bef45cabd2e0566ce00b99d586011eb1234200111b48449"
+    },
+    {
+      "i": 2,
+      "input_sha256": "20e613946e103db07dd224a8d4c85f566dff21a3b635547178c5c3c539655b8d",
+      "keys": 1,
+      "output_sha256": "6baab9d0652fb050b20b40c5162c29a81c34e8f60e7ccf03ddef02404087f23f"
+    },
+    {
+      "i": 3,
+      "input_sha256": "3d3558554f5483627b8610a5eb19b7cba3b68b10896f69c04785d72b211c6635",
+      "keys": 0,
+      "output_sha256": "af760e81b83ffe18921be26eb212d91fe64d8dbb75eb490dc1cee5d0b02b1ac8"
+    },
+    {
+      "i": 4,
+      "input_sha256": "82918872d3dde769c6ba96eefda306adc736124ebe97908bc5ae25c783b7265f",
+      "keys": 1,
+      "output_sha256": "0e032c9d00c5aad1e0de5531e85267a2e490aee9ac6f24b6ce0f727e14dfa304"
+    },
+    {
+      "i": 5,
+      "input_sha256": "eb4c6b5de9bca52da758395e5b2b96843ce898dcfe66cfbb6f6e5db6a5990f95",
+      "keys": 2,
+      "output_sha256": "0ebb9d0f6ada81f8a8abd321e88d4028d1e4f080079e7d9c0b2d50fe91b313cf"
+    },
+    {
+      "i": 6,
+      "input_sha256": "4a753d6a78b38d737fa083126ce54279dd3ff76e9d15002543def0cf72a23f32",
+      "keys": 1,
+      "output_sha256": "63dcd2c9d90c5c45b18ff1dcf187c26ce70a827b02b8ae59f069467c051b1ad8"
+    },
+    {
+      "i": 7,
+      "input_sha256": "d81c7c500c48133890e61234bd718a21fceb0360b8258c833c50d6dfd732d456",
+      "keys": 0,
+      "output_sha256": "6edc5d6c176b60a53ce95fce21755574fdea06d08fa3eb75529b56ca7587f897"
+    },
+    {
+      "i": 8,
+      "input_sha256": "021db90a4bb3d727c8b5d6a2a77adf955fac1805e6fa5cb255b48969d493ab74",
+      "keys": 1,
+      "output_sha256": "f25e0c16b093571193b34da8e181d719d4654bcd74faae3002ccd963bd8f1f0d"
+    },
+    {
+      "i": 9,
+      "input_sha256": "55f216156f61835ff22c5f6a38367b07e5c5f2fead7def50a27ff479514b0ab0",
+      "keys": 1,
+      "output_sha256": "7af6e411b86c4569370dbc884ef924d88669aacb2826a7fffb8ffd6c58b3a252"
+    },
+    {
+      "i": 10,
+      "input_sha256": "8c9fd60a5d82fd79414977906f8cab42aec0f88a83aeae784cb7000774d8c2ab",
+      "keys": 1,
+      "output_sha256": "8a1dc50b235b42a5f8edc2cdcb8069e4ae9a911355d9e6390522a49767c6a748"
+    },
+    {
+      "i": 11,
+      "input_sha256": "5adb452dd27dbec451f20b8b4efa2ebe4538b37c36034772ce5673757217a468",
+      "keys": 0,
+      "output_sha256": "4727ba716bd46a4e44befb70d227620cb7d6c3b007f94de5a39ca119c6957119"
+    }
+  ],
+  "faults": [
+    "not_inverted",
+    "wrong_design",
+    "wrong_parameter"
+  ],
+  "full_global_search_controls": [
+    {
+      "A": 27,
+      "characters": 1027,
+      "input_sha256": "213e9f2401e30065095371da0ff5acdf5740941954c1cdce8acd91069192281f",
+      "key_exact": true,
+      "output_sha256": "2aafdd80ceecce2e11840551c09d939fbaa8288bbf4a7cd8cd293205a3e9053c"
+    },
+    {
+      "A": 30,
+      "characters": 1027,
+      "input_sha256": "d2e68723f9bde6a77aa040dbf54c57e756b713797cef4217fc62676575084c24",
+      "key_exact": true,
+      "output_sha256": "66109ea9754cc2c2ec4c711a032b0164a49adb51e507510fc1a0ebc94a03bd9b"
+    }
+  ],
+  "passed": true,
+  "qualification": "Full key-set oracle validates exact finish, not heuristic completeness. Supplied full controls test that global whole-body fitness reaches exact finish correctly."
+}
