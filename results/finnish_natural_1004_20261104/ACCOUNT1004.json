@@ -1,0 +1,51 @@
+{
+  "awake_cap_seconds": 14400,
+  "awake_seconds": 12188.071891,
+  "conservative_machine_seconds": 12188.071904,
+  "helpers_finished_before_delivery": true,
+  "library_threads": 1,
+  "machine_cap_seconds": 12000,
+  "scope": [
+    {
+      "arm": "KAL_FI_R2_A30",
+      "eye_calls": 13604,
+      "label": "EYE_EMPTY",
+      "null_calls": 8400,
+      "planned_eye": 13604
+    },
+    {
+      "arm": "KANTELETAR_R2_A30",
+      "eye_calls": 15971,
+      "label": "EYE_EMPTY",
+      "null_calls": 8400,
+      "planned_eye": 15971
+    },
+    {
+      "arm": "KAL_FI_R2_A27",
+      "eye_calls": 0,
+      "label": "EYE_PARTIAL",
+      "null_calls": 2336,
+      "planned_eye": 13604
+    },
+    {
+      "arm": "KAL_FI_R1_A27",
+      "eye_calls": 0,
+      "label": "EYE_PARTIAL",
+      "null_calls": 0,
+      "planned_eye": 19386
+    }
+  ],
+  "shared_ledgers_maps_readme_agents_untouched": true,
+  "start_utc": "2026-11-04T06:52:03+00:00",
+  "task_time_blocker": {
+    "arm": "KAL_FI_R1_A27",
+    "blocker": "200minute conservative machine budget cannot admit another60second rung1 plus300second closeout",
+    "completed": 0,
+    "elapsed": 11647.268717,
+    "planned": 2100,
+    "plant": 3,
+    "stage": "EYE_NULL"
+  },
+  "utc": "2026-11-04T10:15:11.071586+00:00",
+  "workers": 1
+}

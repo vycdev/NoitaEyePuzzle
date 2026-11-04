@@ -1,0 +1,30 @@
+"""Closeout metadata and plain-English scope; never launches a puzzle solver."""
+from fn1004_common import *
+
+def main():
+ menu=read(R/'MENU1004.json');eye=read(R/'EYE_RUN1004.json');freeze=read(R/'FREEZE1004.json');draft=read(R/'REQUEST_DRAFT_1004.json');remainders=[];scope=[];hit=(R/'EYE_HIT1004.json').exists()
+ for a in freeze['arms']:
+  e=next((e for e in eye['arms']if e['arm']==a['arm']),None);p=G/f'EYE_{a["arm"]}_logical.json';rr=read(p)if p.exists()else[];actual=sum(x['phase']=='EYE'for x in rr);null=sum(x['phase']=='EYE_NULL'for x in rr);scope.append(dict(arm=a['arm'],eye_calls=actual,null_calls=null,label=e['label']if e else'NOT_RUN',planned_eye=2*a['real']+a['D2']))
+  if e and e['complete']:continue
+  pending=[]
+  for phase,plants in [('EYE_NULL',range(4)),('EYE',[0])]:
+   for i in plants:
+    planned={'real':1000,'D1':1000 if a['D2']else 1100,'D2':100 if a['D2']else 0}if phase=='EYE_NULL'else{'real':a['real'],'D1':a['D1'],'D2':a['D2']}
+    for kind,n in planned.items():
+     done={x['index']for x in rr if x['phase']==phase and x['plant']==i and x['kind']==kind};assert done==set(range(len(done)))
+     if len(done)<n:pending.append(dict(phase=phase,plant=i,kind=kind,start_index=len(done),end_index_exclusive=n,calls=n-len(done)))
+  remainders.append(dict(arm=a['arm'],model=a['model'],menu_sha256=a['menu_sha256'],logical_seal_sha256=sha(p)if p.exists()else None,pending=pending,reason='STOP_AFTER_LEGAL_KEY'if hit else'FROZEN_GLOBAL_TIME_ADMISSION_LIMIT',absence_credit=False))
+ draft.update(frozen_run_remainders=remainders,submitted=False,remaining_calls=sum(x['calls']for a in remainders for x in a['pending']),continuation_requires_new_owner_task=True);write(R/'REQUEST_DRAFT_1004.json',draft)
+ repros=sorted(G.glob('reproduction_*/REPRODUCTION1004.json'));repro=read(repros[-1])if repros else None
+ manifest=read(R/'GENERATED_MANIFEST1004.json');manifest.update(exact_synthetic_regeneration_command='/Users/vycdev/eyeloop/venv/bin/python scripts/fn1004_reproduce.py --menus --with-nulls --solve',executed_generator_replay_command='/Users/vycdev/eyeloop/venv/bin/python scripts/fn1004_reproduce.py',executed_generator_replay=repro,regeneration_limit='The full command reconstructs menus and24positiveplants/16matchedsyntheticnulls and replays only archivedPOWER/GATE solvercalls. Eye artifacts are authenticated archives and are never regenerated orfitted bythis helper. The default cached-menu generator replay wasexecuted; optional --menus/--with-nulls/--solve replications werenotexecuted in closeout. Frozencomponents wereindividually exercised bythe actualcampaign.',start_policy='Reproduction uses a new ignored scope and a new accounting start; it earns zero fresh ownergate orEye allowance. Originalexperiment pins and budgets stayunchanged.');write(R/'GENERATED_MANIFEST1004.json',manifest)
+ nextline='NEXT: Independently review the emitted key and all nine decoded bodies without further fitting.'if hit else'NEXT: Complete the time-blocked A27 Finnish Eye/null sweeps under the frozen settings and existing seals.'
+ path=ROOT/'notes/FINNISH_NATURAL_CRIBS_20261104.md';text=path.read_text();text=text[:text.rfind('\nNEXT:')]if'\nNEXT:'in text else text;text=text.replace('|None|','|—|')
+ text+='\n\nFinal actual-input scope:\n\n|Arm|Actual Eye calls|Eye-parent null calls|Verdict|\n|---|---:|---:|---|\n'+'\n'.join(f'|{x["arm"]}|{x["eye_calls"]}|{x["null_calls"]}|{x["label"]}|'for x in scope)+'\n'
+ if remainders:text+='\nThe frozen global admission rule stops new calls when a 60-second first rung plus 300-second closeout no longer fits the 200-minute conservative accounting ceiling. Unrun entries remain UNKNOWN. A27 arms whose four complete null sweeps did not fit received no actual Eye attempt. REQUEST_DRAFT_1004 records every remaining class/index range and is unsubmitted.\n'
+ text+='\nAll16 selected gate texts are exact (1,027/1,027 characters). One positive census remains capped at600seconds after emitting a legal exact-text witness; every control exhausted empty. The source audit independently reconstructs all16,432 planted characters from pinned raw books.\n'
+ if repro:text+='\nThe closeout generator replay reproduced all24 positive input/answer/menu seals byte for byte without Eye access. Reproduction: `/Users/vycdev/eyeloop/venv/bin/python scripts/fn1004_reproduce.py`; optional full synthetic reconstruction/replay: add `--menus --with-nulls --solve`. It uses an ignored output scope, one serial worker, frozen snapshots and seeds; it earns no fresh gate credit. Optional replications were not run again during closeout.\n'
+ text+='\nFrozen push receipts: cap rule `727dd4222`; menu `c5aef46d1` (checkpoint `e980e5b6d`); gate/Eye protocol `f1a560628`; exact-gate certification `c47225236`. Both A1/A30 fallbacks stayed unactivated because no A30 wrong-real call remained capped after rung2.\n\n'+nextline+'\n';path.write_text(text)
+ pending=ROOT/'notes/pending/step1004_IDEAS_ROWS.md';old=pending.read_text();tail=old.split('\n\n',1)[1];summary=('A legal Eye key appeared and all further fitting stopped; its full decoded text is in the report. The candidate needs independent review and is not called solved.'if hit else'Finnish Kalevala and Kanteletar were tested as real crib entries, and both A30 Eye sweeps finished empty after fresh recovery tests. No readable Eye text appeared; the frozen time budget left the A27 Eye sweeps incomplete.');pending.write_text(summary+'\n\n'+tail+'\nActual-input scope: '+canon(scope)+'\n\n'+nextline+'\n')
+ write(R/'ACCOUNT1004.json',dict(start_utc=START.isoformat(),utc=datetime.datetime.now(datetime.timezone.utc).isoformat(),awake_seconds=elapsed(),conservative_machine_seconds=used(),awake_cap_seconds=14400,machine_cap_seconds=12000,workers=1,library_threads=1,scope=scope,task_time_blocker=read(R/'TIME_LIMIT1004.json')if(R/'TIME_LIMIT1004.json').exists()else None,helpers_finished_before_delivery=True,shared_ledgers_maps_readme_agents_untouched=True))
+ print(canon(dict(scope=scope,remaining_calls=draft['remaining_calls'],reproduction=repro,elapsed=elapsed())))
+if __name__=='__main__':main()
