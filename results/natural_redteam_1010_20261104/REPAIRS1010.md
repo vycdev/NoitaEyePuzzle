@@ -1,0 +1,16 @@
+# Corrections and preserved scope
+
+No tree or consumer finite control failed; neither component used its permitted failed-control repair. Original counters, consumers, action laws, menus, caps and historical records were not modified.
+
+The independent raw-book extractor needed recipe corrections. A preliminary Kanteletar boundary matched its contents glossary heading at line 851 instead of the actual glossary at 31372. Choosing the actual heading restored 652 poems. The next complete audit passed 78 of 90 cells; its preserved failures are in `generated/source_audit_before_recipe_correction.json`.
+
+- Kanteletar poem 147 contains a line of ten literal spaces before source line 8122. R0 must retain those spaces. Dropping it produced offset 2014 instead of 2024 under A27, and 2079 instead of 2089 under A30. Poem 520 has a numeric subheading at 20915; excluding that heading makes its first verse start 20916. The corrected auditor retains indented blanks and excludes numeric/Roman subheadings, as the frozen extraction rule requires.
+- Genesis 28:1 begins inside a printed paragraph. The first line-start marker for chapter 28 is 28:2 at source line 2456. The frozen extractor changes chapter at the first line-start marker with a new chapter number. The auditor incorrectly required a marker ending in `:1`, merging chapters 27 and 28. It now follows the specified transition and preserves actual chapter numbers.
+
+These are hand-localized mistakes in the new source auditor, not newly compatible entries. The independent counter already agreed on the frozen windows in all 90 cells. Final raw-source verification also passes 90 of 90 cells; no historical source or menu changed.
+
+The first comparison report incorrectly tagged two capped positive censuses REPLAY_AGREES because their selected witnesses matched exactly. The report was corrected to 218 REPLAY_AGREES plus 2 UNRESOLVED_CAP, preserving all output bytes. All 20 selected complete keywords, namings and texts match the originals. The unresolved censuses are Kanteletar/A30 gate plant 2 (600 seconds) and 1002 English gate plant 1 (60 seconds). Both historical censuses were also unfinished. No cap earns exhaustive agreement, absence or disagreement credit. The frozen positive-witness rule permits verified exact recovery despite an unfinished positive census.
+
+Performance changes cached token-start arrays and pruned unsupported tree domains without changing predicates. An initially unpruned own tree worker overlapped the faster traversal, stayed within two active numerical-worker slots and finished its finite work. A signal attempt on its exact owned PID was denied by the sandbox; no escalation or other-process action occurred. The older traversal's final checkpoint is 10:58:44 UTC. Later owned session IDs were retained; an inefficient source-audit session was interrupted through its own session before the cached implementation reran. Accounting includes all overlap and interrupted work.
+
+Three initial task-module bytecode files were moved from the repository's script-cache directory to `generated/cache/initial_pycache`. Subsequent launches disable bytecode writes. No other cache or historical artifact was removed.
