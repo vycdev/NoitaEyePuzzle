@@ -1,9 +1,9 @@
 # Noita Eye Messages
 
-**Step 1020: first-symbol roles; readable text only in synthetic tests.**
+**Step 1023: independent hybrid naming audit — PARTIAL; no readable Eye text.**
 
-Numeric c0 deck rotations cannot match the public openings. A first-action role remains open with 30 letters, and extra leading ciphertext remains open with 27 or 30. A4 recovered 0/6 plants; LDS produced one 99.13% proven-equivalent result; ANNEAL recovered 0/6. No pilot passed, so no new gate or Eye search ran. All 3,014 older 151-letter guesses also contradict these roles' first-letter geometry. The report retains a Finnish source-book freshness qualification.
+The rebuilt card consumer passes all small exhaustive checks and re-encrypts all 35 saved witnesses. Independent language ordered naming recovers 5/8 exposed and 1/4 fresh texts; all negative calls emit no key, with capped calls retained as unresolved. All 220 frozen Eye and 120 null replays reject before naming or language scoring. The planted death-depth pilot fails its separation rule, so raw prefix counts remain diagnostic and no accepted crib length is established.
 
-Details: [report](notes/FIRST_SYMBOL_FRAMING_20261104.md), [proofs](results/first_symbol_framing_1020_20261104/PROOFS1020.md), [recount](results/first_symbol_framing_1020_20261104/RECOUNT1020.json), [ledger](notes/IDEAS.md), [research map](research-map.html). Folded completions: [Marathon 75](notes/MARATHON75_CRIB_CUTS_20261104.md), [hybrid naming](notes/HYBRID_NAMING_20261104.md). Historical [tolerant windows](notes/TOLERANT_WINDOWS_20261104.md) and all owner rules remain preserved.
+Details: [report](notes/REDTEAM_HYBRID_NAMING_20261104.md), [contradiction map](results/redteam_hybrid_1023_20261104/CONTRA_MAP1023.json), [recount](results/redteam_hybrid_1023_20261104/RECOUNT1023.json), [ledger](notes/IDEAS.md), [research map](research-map.html). Historical [first-symbol work](notes/FIRST_SYMBOL_FRAMING_20261104.md), [hybrid portfolio](notes/HYBRID_NAMING_20261104.md), and folded [Finnish relation pruning](notes/FINNISH_RELATION_PRUNING_20261104.md) retain their own scopes and rules.
 
-NEXT: Build c0-compatible natural opening menus and power-test them on fresh synthetic plants before another recovery gate.
+NEXT: Validate a body-aware contradiction diagnostic on fresh synthetic plants before interpreting Eye death depths.

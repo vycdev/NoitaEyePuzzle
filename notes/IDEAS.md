@@ -1,3 +1,42 @@
+## Daily summary — November 4, 2026 (UTC), step 1023
+
+We independently rebuilt a language guided card solver and checked its recovered puzzle texts.
+Every small exhaustive check and every saved example passed the physical card checks.
+The independent search recovered 5 of eight old examples and 1 of four new examples, with no key from the wrong guesses or shuffled controls.
+All sampled Eye guesses failed before language scoring, and the planned failure-depth test did not distinguish all correct starts from wrong ones.
+No readable Eye text appeared, and the next task is to improve that diagnostic on fresh made-up puzzles before interpreting Eye failure positions.
+
+## Step 1023 — Independent hybrid naming audit
+
+|Date/tier/ID|Hypothesis and expected observation|Test|Result and scope|
+|---|---|---|---|
+|2026-11-04/Tier1/1023-controls|An independent A4 consumer preserves every legal reduced answer and saved witness.|12 complete sets, repeated after initialization hardening; three injected faults; 35 saved witnesses.|UNCLEAR / controls PASS: 24/24 set comparisons, 3/3 faults, 35/35 physical witnesses / 21,791 characters; three exact key/node-count replays.|
+|2026-11-04/Tier1/1023-recovery|Language ordered naming independently recovers the 1019 plants and a fresh source cohort.|Eight exposed and four fresh positives, four wrong cribs, four structural nulls; 300 seconds each.|UNCLEAR / PARTIAL: 5/8 exposed exact; 6/8 owner-grade agreement; 1/4 fresh passes; 0 negative keys; 1 unresolved negatives. LDS-only differs from P1's annealing/LDS scheduler.|
+|2026-11-04/Tier1/1023-Eye-replay|Frozen 151-letter entries reject before any language search.|20 Eye + 20 null pilot, then 200 Eye + 100 null main, disjoint SHA-selected samples.|NOTHING / REPLAY_AGREES: 220/120 entries; zero keys, caps, naming nodes and language evaluations. Finite existing-menu scope only.|
+|2026-11-04/Tier1/1023-contradictions|First-contradiction dependencies identify where supplied openings cease to be legal.|Every keyword root traced; full-ciphertext root and exact prefix-only curves;300synthetic curve controls.|UNCLEAR / CONFIRMATION_ONLY: planted separation3/4fails4/4rule. Raw full-propagation majority cap7letters/body and weaker prefix-only cap7 are descriptive; no accepted crib length is established.|
+
+[Report](REDTEAM_HYBRID_NAMING_20261104.md); [contradiction map](../results/redteam_hybrid_1023_20261104/CONTRA_MAP1023.json); [recount](../results/redteam_hybrid_1023_20261104/RECOUNT1023.json). The shared owner recovery rule and historical capped results remain unchanged.
+
+NEXT: Validate a body-aware contradiction diagnostic on fresh synthetic plants before interpreting Eye death depths.
+
+## Folded completion handoff — step1022_IDEAS_ROWS
+
+# Step 1022 pending Tier 1 rows
+
+No readable Eye text appeared; R, J and RJ passed every control, and selected J projected 342.8 seconds for the full Finnish gate. The fresh gate stopped at its first-plant pricing ceiling with no recovered plant, 19 empty negatives and one positive cap; Eye and Eye-null calls, keys and caps were all zero.
+
+|ID|Tier|Proposal and scope|Controls/result|Verdict|Receipt|
+|---|---|---|---|---|---|
+|FR1022_R|1|Sound earlier relation pruning on synthetic form packets; no family exclusion|12/12tiny, 4/4truths, 20/20negatives, 3/3faults|PASS controls only|results/finnish_relation_1022_20261104/CONTROLS1022.json|
+|FR1022_J|1|Sound earlier relation pruning on synthetic form packets; no family exclusion|12/12tiny, 4/4truths, 20/20negatives, 3/3faults|PASS controls only|results/finnish_relation_1022_20261104/CONTROLS1022.json|
+|FR1022_RJ|1|Sound earlier relation pruning on synthetic form packets; no family exclusion|12/12tiny, 4/4truths, 20/20negatives, 3/3faults|PASS controls only|results/finnish_relation_1022_20261104/CONTROLS1022.json|
+|FR1022_PRICE|1|Frozen exposed Finnish development price, full252calls|selectedJ; projected342.7856764841592s; no gate credit|AFFORDABLE|results/finnish_relation_1022_20261104/PRICE1022.json|
+|FR1022_GATE|1|Fresh Finnish relation owner gate, unchanged1017design|0/4positives; 19/19empty, 0negativecaps|FIRST_PLANT_PRICE_EXCEEDS_45_MINUTES|results/finnish_relation_1022_20261104/GATE_RESULT1022.json|
+|FR1022_EYE|1|One gated408-entry Finnish relation union, four959nullparents|Eye0/0/0; null0/0/0 calls/keys/caps|NOT_RUN_GATE_FAILED; no newSIGNAL|results/finnish_relation_1022_20261104/EYE_RESULT1022.json|
+
+NEXT: Derive a sound suffix reachability bound for the capped PG52999 planted case and validate it against complete reduced answer sets before another fresh gate.
+
+
 ## Daily summary — November 4, 2026 (UTC), step1020
 
 We tested whether each message's first symbol tells the card puzzle how to start.

@@ -33,7 +33,7 @@ for call in calls:
     rows=[json.loads(l) for l in Path(call['output']['path']).read_text().splitlines()];summary=rows[-1]
     witnesses=[r for r in rows if r['type']=='witness'];assert len(witnesses)==summary['keys']==call['keys']
     d=parse_ours(call['input']['path']);statuses[summary['status']]+=1
-    groups['root_diagnostic' if d['mode'] else 'naming_search']+=1
+    groups['root_diagnostic' if d['mode'] else 'consumer_mode']+=1
     root_keywords+=sum(r['type']=='root' for r in rows)
     for w in witnesses:
         assert w['keyword'][0] in d['domains'][0] and w['keyword'][1] in d['domains'][1]

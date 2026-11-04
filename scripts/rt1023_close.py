@@ -9,6 +9,7 @@ if (OUT/'EYE_DISAGREES1023.json').exists():verdict='DISAGREES'
 curve=cm['prefix_only']['Eye'];nul=cm['prefix_only']['null'];rootcurve=cm['forced_root_prefix']['Eye'];rootnull=cm['forced_root_prefix']['null']
 k=rootcurve['largest_prefix_with_strict_majority'];prefix_k=curve['largest_prefix_with_strict_majority'];total_prefix=sum(min(n,k) for n in [24,24,24,5,9,5,20,20,20])
 next_task='Build and power-test natural 151-letter opening menus filtered by full A4 propagation on fresh synthetic puzzles.'
+if not cm['pilot_effect_separates']:next_task='Validate a body-aware contradiction diagnostic on fresh synthetic plants before interpreting Eye death depths.'
 table=['|Alphabet / plant|1019 owner pass|Independent result|Correct / 1027|Same recovered key|Nodes|Seconds|','|---|---|---|---:|---|---:|---:|']
 for r in ex['records']:
     table.append(f"|A{r['A']} / {r['plant']}|{r['original_pass']}|{r['call']['status']}|{r['grade']['correct']}|{r.get('same_key_as_planted','unresolved')}|{r['call']['nodes']}|{r['call']['seconds']:.3f}|")
@@ -19,12 +20,13 @@ for i in range(4):
 prefix_table=['|Uniform prefix cap per body|Eye surviving full propagation|Null surviving full propagation|Eye prefix-only partial naming|Null prefix-only partial naming|','|---:|---:|---:|---:|---:|']
 for l in sorted(set([0,1,2,5,9,20,24,k,min(24,k+1),prefix_k])):
     prefix_table.append(f"|{l}|{rootcurve['root_surviving_entry_counts_by_uniform_prefix'][l]} / 220|{rootnull['root_surviving_entry_counts_by_uniform_prefix'][l]} / 120|{curve['legal_entry_counts_by_uniform_prefix'][l]} / 220|{nul['legal_entry_counts_by_uniform_prefix'][l]} / 120|")
-kill_table=['|Input|Main entries|Deepest first contradiction per entry: min / median / max|Keys / language evaluations|','|---|---:|---|---|']
+kill_table=['|Input|Main entries|Most frequent position / keyword branches|Deepest first contradiction per entry: min / median / max|Keys / language evaluations|','|---|---:|---|---|---|']
 for kind in ['Eye','null']:
-    row=cm['main'][kind];d=row['deepest_death_per_entry'];kill_table.append(f"|{kind}|{row['entries']}|{d['min']} / {d['median']} / {d['max']}|{row['keys']} / {row['language_evaluations']}|")
+    row=cm['main'][kind];d=row['deepest_death_per_entry'];mode=max(row['per_position_keyword_kills'],key=lambda p:row['per_position_keyword_kills'][p]);count=row['per_position_keyword_kills'][mode]
+    kill_table.append(f"|{kind}|{row['entries']}|{mode} / {count}|{d['min']} / {d['median']} / {d['max']}|{row['keys']} / {row['language_evaluations']}|")
 report=f'''# Independent red-team of hybrid naming — step 1023
 
-Readable text appeared only in synthetic plants and historical synthetic witnesses. **No readable Eye text appeared. Verdict: {verdict}.** The saved 1019 witnesses and the sampled Eye verdict independently check out; the separately rebuilt LDS search recovers {ex['recoveries']}/8 exposed and {fresh['passes']}/4 fresh plants, so its recovery-power result is {fresh['stage_verdict']}.
+Readable text appeared only in synthetic plants and historical synthetic witnesses. **No readable Eye text appeared. Verdict: {verdict}.** The saved 1019 witnesses and the sampled Eye verdict independently check out; the separately rebuilt LDS search recovers {ex['recoveries']}/8 exposed and {fresh['passes']}/4 fresh plants, so its recovery-power result is {fresh['stage_verdict']}. The planted death-depth pilot also fails its separation gate; **only the forced-rejection confirmation is credited**, with raw map counts retained descriptively.
 
 Start: **2026-11-04 18:27:37 UTC**, lane 1. Every elapsed UTC second is conservatively charged as awake and single-worker machine time. The Mac no-sleep contract is used without power or event logs. CLOCK1023 records each stage; ACCOUNTING1023 records closeout. Research is limited to 180 minutes, leaving 20 of the 200 machine minutes for closeout, inside the four-hour awake limit. One serial numerical worker is used.
 
@@ -46,9 +48,9 @@ The independent search is **LDS only for 300 seconds**, while frozen 1019 P1 use
 
 {chr(10).join(table)}
 
-The independent result is **{ex['recoveries']}/8 exact recoveries, {ex['grade_agreements']}/8 matching owner grades, {ex['caps']} caps**. Every recovered key matches the planted and saved 1019 key. There is no exhaustive false refutation of a known plant. A cap on a known-positive case cannot contradict its saved legal witness. A serialized-input audit confirms all eight historical positives have fully free naming, all keyword pairs and exactly151 supplied letters; their ten native stage inputs contain no extra seed-naming trailer.
+The independent result is **{ex['recoveries']}/8 exact recoveries, {ex['grade_agreements']}/8 matching owner grades, {ex['caps']} caps**. Every recovered key matches the planted and saved 1019 key. There is no exhaustive false refutation of a known plant. A cap on a known-positive case cannot contradict its saved legal witness. A serialized-input audit confirms all eight historical positives have fully free naming, all keyword pairs and exactly 151 supplied letters; their ten native stage inputs contain no extra seed-naming trailer.
 
-The two additional misses versus1019P1 are English plant3 and Finnish plant3, both originally recovered by its annealing arm. This is consistent with portfolio complementarity. It does not independently validate the missing annealing arm, and no post-answer retry or search tuning is used here.
+The two additional misses versus 1019 P1 are English plant 3 and Finnish plant 3, both originally recovered by its annealing arm. This is consistent with portfolio complementarity. It does not independently validate the missing annealing arm, and no post-answer retry or search tuning is used here.
 
 Four fresh books supply two English and two Finnish plants. The independent source construction uses verbatim book windows, all 36 opening forks and 18 copied 34-character passages; joins between windows are explicit. Each call has the same 151-letter shape and 300-second cap, all 729/900 keywords and free naming. Wrong cribs use separate source streams. The unchanged public 947/759 structural-null kernel is deliberately shared, with separate histogram, opening, block and no-double certificates. All twelve outputs are sealed before answer comparison; procedural separation in one executor is claimed, not OS or independent-human blinding.
 
@@ -62,15 +64,19 @@ The SHA-ordered pilot uses **20 Eye + 20 null entries**; the disjoint main repla
 
 The synthetic pilot compares four structural nulls with their correct frozen opening against the same nulls with independently wrong openings. Its prespecified separation test is **{cm['pilot_effect_separates']}**; EFFECT_PILOT1023 contains each pair. There is no fitted death-depth threshold or Eye significance claim.
 
+The correct/wrong pairs have identical maximal recorded contradiction positions in all four cases. Three correct-crib nulls retain an undecided root, which makes the frozen survival/depth surrogate separate three pairs; the fourth pair does not separate. Under the task's pilot rule the interpretive branch is therefore **not admitted**. The following tables are raw execution receipts, not a validated map of wrong plaintext positions or an accepted crib length. No alternative statistic is tuned or substituted after this failure.
+
 {chr(10).join(kill_table)}
 
 Positions and bodies above are **zero-based** in the omitted-c0 1019 frame. A different forced contradiction occurs for each keyword. The ignored full traces record its body, position, reason and conservative action/binding dependency support; compact per-entry records include the first numeric keyword and deepest first contradiction. Supports are sound supersets, not minimal conflict cores. Pooled keyword counts are dependent diagnostics, not independent samples.
 
-At cap L, each body's frozen crib is truncated to min(L, original length); the full keyword domain remains. The full-ciphertext curve asks whether any keyword survives forced propagation and would reach a naming branch. The separate prefix-only calculation asks exactly whether a partial bijective naming exists for just the supplied prefix equations. Both are report-only relaxations, with no branching, language scoring or new plaintext search. The full-ciphertext curve helper passes12synthetic cases at25caps each against an independent physical-position propagator and is frozen before Eye access.
+At cap L, each body's frozen crib is truncated to min(L, original length); the full keyword domain remains. The full-ciphertext curve asks whether any keyword survives forced propagation and would reach a naming branch. The separate prefix-only calculation asks exactly whether a partial bijective naming exists for just the supplied prefix equations. Both are report-only relaxations, with no branching, language scoring or new plaintext search. The full-ciphertext curve helper passes 12 synthetic cases at 25 caps each against an independent physical-position propagator and is frozen before Eye access.
 
 {chr(10).join(prefix_table)}
 
-The largest cap at which a strict majority of sampled Eye entries **survive full-ciphertext forced propagation** is **{k} letters per body**, corresponding to **{total_prefix} supplied positions** after truncation. The first cap at which a majority is rejected is **{rootcurve['first_prefix_majority_rejected']}**. This is the boundary relevant to reaching the language arm. Root survival still does not prove a complete legal key. The weaker prefix-equation test has majority cap **{prefix_k}**; at the full151positions it permits **{curve['all151_crib_positions_legal']}/220 Eye** partial namings. Full-ciphertext propagation rejects all original entries. CONTRA_MAP1023 also gives alphabet/menu strata, per-position kill counts, Eye/null distributions and crib-support counts.
+The raw largest cap at which a strict majority of sampled Eye entries **survive full-ciphertext forced propagation** is **{k} letters per body**, corresponding to **{total_prefix} supplied positions** after truncation. The first cap at which a majority is rejected is **{rootcurve['first_prefix_majority_rejected']}**. Root survival would reach a naming branch, but proves neither a complete legal key nor any correct opening letters. The weaker prefix-equation test has majority cap **{prefix_k}**; at the full 151 positions it permits **{curve['all151_crib_positions_legal']}/220 Eye** partial namings. Full-ciphertext propagation rejects all original entries. These are balanced-stratum sample counts, not menu-wide prevalence estimates. CONTRA_MAP1023 includes separate alphabet/real/D1 strata, per-position kill counts, Eye/null distributions and crib supports. Because the pilot failed, **no validated acceptance-length conclusion is made**.
+
+In the sampled real-entry subset, the raw full-propagation counts are84/110 surviving at cap 7 and0/110at cap 8. The D1 subset has73/110at cap 7 and5/110at cap 8. These are reported only as deterministic consumer counters; the failed pilot prevents treating them as evidence that any seven plaintext letters are correct.
 
 ## Recount and preservation
 
@@ -91,17 +97,17 @@ summary=f'''## Daily summary — November 4, 2026 (UTC), step 1023
 We independently rebuilt a language guided card solver and checked its recovered puzzle texts.
 Every small exhaustive check and every saved example passed the physical card checks.
 The independent search recovered {ex['recoveries']} of eight old examples and {fresh['passes']} of four new examples, with no key from the wrong guesses or shuffled controls.
-All sampled Eye guesses failed before language scoring, while most shortened guesses survive the first forced checks through {k} letters per message under the frozen opening shape.
-No readable Eye text appeared, and the next task is to test natural opening guesses that satisfy the card rules on fresh made-up puzzles.
+All sampled Eye guesses failed before language scoring, and the planned failure-depth test did not distinguish all correct starts from wrong ones.
+No readable Eye text appeared, and the next task is to improve that diagnostic on fresh made-up puzzles before interpreting Eye failure positions.
 
 ## Step 1023 — Independent hybrid naming audit
 
 |Date/tier/ID|Hypothesis and expected observation|Test|Result and scope|
 |---|---|---|---|
-|2026-11-04/Tier1/1023-controls|An independent A4 consumer preserves every legal reduced answer and saved witness.|12 complete sets, repeated after initialization hardening; three injected faults; 35 saved witnesses.|PASS: 24/24 set comparisons, 3/3 faults, 35/35 physical witnesses / 21,791 characters; three exact key/node-count replays.|
-|2026-11-04/Tier1/1023-recovery|Language ordered naming independently recovers the 1019 plants and a fresh source cohort.|Eight exposed and four fresh positives, four wrong cribs, four structural nulls; 300 seconds each.|{fresh['stage_verdict']}: {ex['recoveries']}/8 exposed exact; {ex['grade_agreements']}/8 owner-grade agreement; {fresh['passes']}/4 fresh passes; {fresh['negative_keys']} negative keys; {fresh['negative_unresolved']} unresolved negatives. LDS-only differs from P1's annealing/LDS scheduler.|
-|2026-11-04/Tier1/1023-Eye-replay|Frozen 151-letter entries reject before any language search.|20 Eye + 20 null pilot, then 200 Eye + 100 null main, disjoint SHA-selected samples.|REPLAY_AGREES: 220/120 entries; zero keys, caps, naming nodes and language evaluations. Finite existing-menu scope only.|
-|2026-11-04/Tier1/1023-contradictions|First-contradiction dependencies identify where supplied openings cease to be legal.|Every keyword root traced; full-ciphertext root and exact prefix-only curves;300synthetic curve controls.|Full-propagation majority cap {k} letters/body ({total_prefix} supplied positions); weaker prefix-only cap {prefix_k}; full151 prefix-only legal {curve['all151_crib_positions_legal']}/220 Eye entries. No complete-key claim from root survival.|
+|2026-11-04/Tier1/1023-controls|An independent A4 consumer preserves every legal reduced answer and saved witness.|12 complete sets, repeated after initialization hardening; three injected faults; 35 saved witnesses.|UNCLEAR / controls PASS: 24/24 set comparisons, 3/3 faults, 35/35 physical witnesses / 21,791 characters; three exact key/node-count replays.|
+|2026-11-04/Tier1/1023-recovery|Language ordered naming independently recovers the 1019 plants and a fresh source cohort.|Eight exposed and four fresh positives, four wrong cribs, four structural nulls; 300 seconds each.|UNCLEAR / {fresh['stage_verdict']}: {ex['recoveries']}/8 exposed exact; {ex['grade_agreements']}/8 owner-grade agreement; {fresh['passes']}/4 fresh passes; {fresh['negative_keys']} negative keys; {fresh['negative_unresolved']} unresolved negatives. LDS-only differs from P1's annealing/LDS scheduler.|
+|2026-11-04/Tier1/1023-Eye-replay|Frozen 151-letter entries reject before any language search.|20 Eye + 20 null pilot, then 200 Eye + 100 null main, disjoint SHA-selected samples.|NOTHING / REPLAY_AGREES: 220/120 entries; zero keys, caps, naming nodes and language evaluations. Finite existing-menu scope only.|
+|2026-11-04/Tier1/1023-contradictions|First-contradiction dependencies identify where supplied openings cease to be legal.|Every keyword root traced; full-ciphertext root and exact prefix-only curves;300synthetic curve controls.|UNCLEAR / CONFIRMATION_ONLY: planted separation3/4fails4/4rule. Raw full-propagation majority cap{k}letters/body and weaker prefix-only cap{prefix_k} are descriptive; no accepted crib length is established.|
 
 [Report](REDTEAM_HYBRID_NAMING_20261104.md); [contradiction map](../results/redteam_hybrid_1023_20261104/CONTRA_MAP1023.json); [recount](../results/redteam_hybrid_1023_20261104/RECOUNT1023.json). The shared owner recovery rule and historical capped results remain unchanged.
 
@@ -116,7 +122,7 @@ readme=f'''# Noita Eye Messages
 
 **Step 1023: independent hybrid naming audit — {verdict}; no readable Eye text.**
 
-The rebuilt card consumer passes all small exhaustive checks and re-encrypts all 35 saved witnesses. Independent language ordered naming recovers {ex['recoveries']}/8 exposed and {fresh['passes']}/4 fresh texts; all negative calls emit no key, with capped calls retained as unresolved. All 220 frozen Eye and 120 null replays reject before naming or language scoring. Most shortened Eye entries survive forced propagation through a cap of {k} letters per message; this does not prove a full key.
+The rebuilt card consumer passes all small exhaustive checks and re-encrypts all 35 saved witnesses. Independent language ordered naming recovers {ex['recoveries']}/8 exposed and {fresh['passes']}/4 fresh texts; all negative calls emit no key, with capped calls retained as unresolved. All 220 frozen Eye and 120 null replays reject before naming or language scoring. The planted death-depth pilot fails its separation rule, so raw prefix counts remain diagnostic and no accepted crib length is established.
 
 Details: [report](notes/REDTEAM_HYBRID_NAMING_20261104.md), [contradiction map](results/redteam_hybrid_1023_20261104/CONTRA_MAP1023.json), [recount](results/redteam_hybrid_1023_20261104/RECOUNT1023.json), [ledger](notes/IDEAS.md), [research map](research-map.html). Historical [first-symbol work](notes/FIRST_SYMBOL_FRAMING_20261104.md), [hybrid portfolio](notes/HYBRID_NAMING_20261104.md), and folded [Finnish relation pruning](notes/FINNISH_RELATION_PRUNING_20261104.md) retain their own scopes and rules.{whole_link}
 
@@ -131,11 +137,12 @@ if whole_folded:
     overview=next((line.strip() for line in body.splitlines() if line.strip() and not line.startswith(('#','|','NEXT:'))),'See folded whole-message handoff for exact scope.')
     node['observed']+=' Folded1021: '+overview
 node['limits']+=' Step1023 uses independent LDS throughout rather than P1 annealing/LDS. Caps are unresolved; relaxed prefix consistency is not a complete key. Root dependency supports are conservative, and keyword frequencies are dependent diagnostics.'
+if not cm['pilot_effect_separates']:node['limits']+=' The death-depth pilot separates3/4pairs but requires4/4; only replay confirmation is admitted. Raw curves do not establish accepted opening length.'
 node['next']=next_task
 node['evidence'] += [{'label':'Independent hybrid audit1023','path':'notes/REDTEAM_HYBRID_NAMING_20261104.md'},{'label':'Frozen contradiction map1023','path':'results/redteam_hybrid_1023_20261104/CONTRA_MAP1023.json'},{'label':'Independent recount1023','path':'results/redteam_hybrid_1023_20261104/RECOUNT1023.json'}]
 if any('1022' in p['path'] for p in folded):node['evidence'].append({'label':'Folded Finnish pruning1022','path':'notes/FINNISH_RELATION_PRUNING_20261104.md'})
 if whole_folded:node['evidence'].append({'label':'Folded whole-message designs1021','path':'notes/WHOLE_MESSAGE_DESIGNS_20261104.md'})
-mp.write_text(json.dumps(m,indent=2,ensure_ascii=False)+'\n')
+mp.write_text(json.dumps(m,indent=2)+'\n')
 
 # Only task-owned caches are moved; other Python caches are never inspected or changed.
 old_caches=list((ROOT/'scripts/__pycache__').glob('rt1023_*.pyc'))
