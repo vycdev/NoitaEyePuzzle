@@ -1,10 +1,15 @@
 import sys;sys.dont_write_bytecode=True
 from cl1035_calls import *
 def records(p):return [json.loads(v)for v in Path(p).read_text().splitlines()]if Path(p).exists()else[]
+def journal(p):
+ if Path(p).exists():
+  with Path(p).open()as stream:
+   for line in stream:yield json.loads(line)
 def run():
- clock('closeout_recount_start');streams={k:records(G/file)for k,file in [('portfolio','CALLS1035.jsonl'),('census','CENSUS_CALLS1035.jsonl'),('independent992','INDEPENDENT_CALLS1035.jsonl'),('independent_census','INDEPENDENT_CENSUS_CALLS1035.jsonl')]};seen=set();witnesses=chars=keywords=0;native=0.;by_status={}
- for kind,rows in streams.items():
-  for row in rows:
+ clock('closeout_recount_start');streams={k:G/file for k,file in [('portfolio','CALLS1035.jsonl'),('census','CENSUS_CALLS1035.jsonl'),('independent992','INDEPENDENT_CALLS1035.jsonl'),('independent_census','INDEPENDENT_CENSUS_CALLS1035.jsonl')]};counts={k:0 for k in streams};seen=set();witnesses=chars=keywords=0;native=0.;by_status={}
+ for kind,path in streams.items():
+  for row in journal(path):
+   counts[kind]+=1
    assert row['name']not in seen,row['name'];seen.add(row['name']);ip=row['input'];op=row['output'];assert sha(ip['path'])==ip['sha256']and sha(op['path'])==op['sha256'];out=records(op['path']);s=out[-1];native+=s['seconds'];by_status[s['status']]=by_status.get(s['status'],0)+1
    if kind=='census':
     p=historical(ip['path']);assert len(out)==1 and s['language_evaluations']==s['hits']==0 and s['words']==math.prod(map(len,p['dom']));assert len(s['survivor_ids'])==s['root_complete']+s['naming_keywords'];keywords+=s['words']
@@ -31,7 +36,7 @@ def run():
    else:assert g['passed']==(g['summary']['hits']==0);grades+=1
  pins=read(R/'PINS1035.json')
  for x in pins['files']:assert sha(x['path'])==x['sha256'],('HISTORICAL_PIN_CHANGED',x['path'])
- write(R/'RECOUNT1035.json',dict(status='PASS',primary_calls=sum(map(len,streams.values())),streams={k:len(v)for k,v in streams.items()},witnesses=witnesses,independently_reencrypted_characters=chars,total_keywords_visited=keywords,native_reported_seconds=native,status_counts=by_status,grades_reconstructed=grades,census_entries_reconstructed=nrows,input_output_hashes_verified=True,preserved_pins_verified=len(pins['files'])))
+ write(R/'RECOUNT1035.json',dict(status='PASS',primary_calls=sum(counts.values()),streams=counts,witnesses=witnesses,independently_reencrypted_characters=chars,total_keywords_visited=keywords,native_reported_seconds=native,status_counts=by_status,grades_reconstructed=grades,census_entries_reconstructed=nrows,input_output_hashes_verified=True,preserved_pins_verified=len(pins['files'])))
  files=[pin(p)for p in sorted(G.rglob('*'))if p.is_file()and p.name!='GENERATED_FILES1035.json'and not any(x in p.parts for x in ['tmp','cache'])];write(G/'GENERATED_FILES1035.json',files);write(R/'GENERATED_MANIFEST1035.json',dict(full_manifest=pin(G/'GENERATED_FILES1035.json'),count=len(files),bytes=sum(x['bytes']for x in files),regeneration='See REPRODUCE1035.md;all task temp/cache/bulk inside ignored generated storage'))
- clock('closeout_recount_complete',calls=sum(map(len,streams.values())),witnesses=witnesses,characters=chars)
+ clock('closeout_recount_complete',calls=sum(counts.values()),witnesses=witnesses,characters=chars)
 if __name__=='__main__':run()

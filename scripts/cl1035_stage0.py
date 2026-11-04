@@ -38,7 +38,7 @@ for c in [L1]+[ROOT.with_name('NoitaEyePuzzle-lane'+str(i))for i in range(2,16)]
  if not(c/'.git').exists():continue
  heads[str(c)]=subprocess.check_output(['git','rev-parse','HEAD'],cwd=c,text=True).strip()
  tracked=subprocess.check_output(['git','ls-files','-z','results'],cwd=c,text=True).split('\0')
- candidates=[p for p in tracked if p.endswith('.json') and '/generated/'not in p and not any(z in p.lower()for z in ['jl964','longjob','long_job','/raw/','/truth/','/answers/']) and not p.startswith('results/cl_census_anneal_1035_')]
+ candidates=[p for p in tracked if p.endswith('.json') and '/generated/'not in p and not any(z in p.lower()for z in ['joint_long_964','jl964','longjob','long_job','/raw/','/truth/','/answers/']) and not p.startswith('results/cl_census_anneal_1035_')]
  allow={p for p in candidates if re.search('RESERV|SOURCE|BOOK|FRESHNESS|MODELS|CORPUS|FREEZE|PROTOCOL',Path(p).name,re.I)}
  safe=[p for p in candidates if not re.search('EYE|INPUT|PACKET|ANSWER|TRUTH|WITNESS|CALLS|FRAME|MENU',Path(p).name,re.I)]
  for k in range(0,len(safe),300):

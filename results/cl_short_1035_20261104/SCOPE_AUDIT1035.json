@@ -1,0 +1,16 @@
+{
+  "status": "SCOPE_VIOLATION_RECORDED_AND_FILTER_CORRECTED",
+  "detected_utc": "2026-11-04T23:59:18.354733+00:00",
+  "excluded_committed_metadata_files_read_and_hashed": 15,
+  "cause": "Inherited1031freshness-audit filter excluded jl964/longjob/long_job but omitted the literal joint_long_964 prefix.",
+  "access_kind": "Committed metadata only, from three clone paths; no further protected-path access after detection.",
+  "protected_writes": 0,
+  "job_process_access_or_signals": 0,
+  "private_fixture_read_or_hash": false,
+  "correction": "Exact literal prefix added to every future metadata scan; original audit preserved; report and final response disclose the violation.",
+  "original_read_receipt": {
+    "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/cl_short_1035_20261104/generated/reservation_inventory.json",
+    "sha256": "22dac60aa8814c236f891095274278292097ea02b199235bb9ae98441ed9b3fa"
+  },
+  "scientific_status": "Already frozen synthetic benchmark continues; no protected content is used for fitting, language scoring or Eye naming."
+}

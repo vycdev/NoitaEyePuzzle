@@ -44,3 +44,5 @@ Final recount and report:
 ```
 
 The initial control-only completed-root loop defect, its outputs, original compiled binary, and reconstructed original source are preserved under PRECHECK receipts and ignored generated storage. Final controls have the `verified_` prefix. These exploratory checks are included in the native-call recount and supply no exposed-ladder or owner-gate credit.
+
+Scope correction: the original inherited metadata filter missed the literal protected namespace and read/hashed 15 committed metadata files from it. SCOPE_AUDIT1035 records that violation; the complete original read receipt is preserved. The corrected source filter excludes the literal namespace before any content access. There were no protected writes or job process accesses/signals. Reproduction must use the corrected exclusions and must not reopen those files.
