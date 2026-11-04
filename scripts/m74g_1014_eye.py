@@ -73,7 +73,9 @@ def main():
  for a in gates:
   A=a['A']
   if not a['passed']:
-   arms.append(dict(A=A,status='NO_GATE_PASS',eye_calls=0,null_calls=0,eye_keys=0,null_keys=0));continue
+   arms.append(dict(A=A,status='NO_GATE_PASS',eye_calls=0,null_calls=0,eye_keys=0,null_keys=0))
+   d=read(R/'REQUEST_DRAFT_1014.json')if(R/'REQUEST_DRAFT_1014.json').exists()else dict(submitted=False,arms=[])
+   d['arms'].append(dict(tag=f'A4_A{A}',A=A,status='BLOCKED_FAILED_GATE',runnable=False,reason='Frozen capped-negative owner gate failed; no Eye/null call authorized',unrun=[dict(role='null'if i<4 else'eye',null=i if i<4 else None,canonical_ranges=[[0,408]])for i in range(5)]));write(R/'REQUEST_DRAFT_1014.json',d);continue
   arms.append(sweep(f'A4_A{A}',A,entries(A),ladder,'60/600',1012900000+4*(0 if A==27 else 1)))
  write(R/'EYE_RESULT1014.json',dict(arms=arms));clock('stage2_complete')
 if __name__=='__main__':main()
