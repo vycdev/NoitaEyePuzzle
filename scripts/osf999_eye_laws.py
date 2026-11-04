@@ -1,5 +1,6 @@
 from osf999_common import *
 from osf999_laws import *
+from osf999_copy_exact import exact_copy
 def main():
  assert(R/'PUSHED_LAWS999.json').exists();f=read(R/'LAWS999.json');assert sha(ROOT/'scripts/osf999_laws.py')==f['code_sha256']
  assert not(R/'EYE_LAW_STARTED999.json').exists(),'ONE_LAW_APPLICATION_ONLY'
@@ -8,7 +9,7 @@ def main():
  ct=[json.loads(raw)['messages'][n]['values'][1:]for n in NAMES];validate_framing(ct);write(G/'EYE_INPUT.json',dict(ciphertext=ct));assert sha(G/'EYE_INPUT.json')==PACKET_SHA
  from osf999_nullcert import independent_blocks
  hits=independent_blocks(ct);pairs=[[h['i'],h['s'],h['j'],h['u'],h['n']]for h in hits if h['d']!=0]
- rows=[dict(map=m['id'],r=m['r'],k=m['k'],A=A,capacity=capacity(ct,m,A),copy=copy_consistency(ct,m,pairs,A),fallback_capacity=capacity(ct,m,A,2))for m in menu()for A in[27,30]]
+ rows=[dict(map=m['id'],r=m['r'],k=m['k'],A=A,capacity=capacity(ct,m,A),copy=exact_copy(ct,m,pairs,A),fallback_capacity=capacity(ct,m,A,2))for m in menu()for A in[27,30]]
  free={}
  for A in[27,30]:
   free[str(A)]=free_r(ct,A,120,seed=999030999)
