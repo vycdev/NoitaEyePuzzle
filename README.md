@@ -1,11 +1,11 @@
 # Noita Eye Messages
 
-**Step1008: joint tolerant crib constraints tested; no readable Eye text appeared.**
+**Step1011: certified 98-percent tolerant crib tests; no readable Eye text appeared.**
 
-The bound exhausted 6/6 old correction-mask caps. Fresh e1/e2 pilots recovered 2/2 and 1/2 complete texts; negative emptiness, ladder, gates and frozen Eye dispositions are in the [report](notes/JOINT_TOLERANT_BOUND_20261104.md) and [separate recount](results/joint_bound_1008_20261104/RECOUNT1008.json). Caps leave the broader puzzle family open. The owner's 98% plus proven-equivalence gate is unchanged.
+The A27 ladder recovered 3 exact texts and 1 certified alternative; A30 recovered 4 exact texts, out of 4 each. Both owner gates passed. The A27 Eye menu exhausted empty; A30 reached its fixed budget after 1,047 real entries. Details are in the [report](notes/TOLERANT_GATE98_20261104.md) and [separate recount](results/tolerant_gate98_1011_20261104/RECOUNT1011.json). Historical grades and the owner's 98-percent plus proven-equivalence rule are unchanged.
 
-Folded lane reports cover [Finnish natural cribs](notes/FINNISH_NATURAL_CRIBS_20261104.md) and [Marathon73](notes/MARATHON73_DECODE_ATTACKS_20261104.md), with no readable Eye text.
+Folded lane reports cover [Finnish word starts](notes/FINNISH_WORDSTART_CRIBS_20261104.md), the [natural-pipeline audit](notes/NATURAL_PIPELINE_REDTEAM_20261104.md), and [Marathon 74](notes/MARATHON74_FORM_SKELETON_20261104.md).
 
-See the [ledger](notes/IDEAS.md) and [research map](research-map.html). Other lanes and the long job remain untouched.
+See the [ledger](notes/IDEAS.md) and [research map](research-map.html). Other executors and the long job remain untouched. Pending lane handoffs are preserved in the ledger.
 
-NEXT: Test a fresh one-error ladder under the owner’s 98% rule with certified leading-symbol equivalence, preserving the step1008 exact grades.
+NEXT: Build table-driven bitset propagation for the free-class interval bound, proving complete answer-set equivalence on reduced synthetic cases.

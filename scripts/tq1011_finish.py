@@ -13,6 +13,14 @@ def readable_spacing(text):
     for a,b in [("owner's98","owner's 98"),('nine933reset','nine 933 reset'),('LADDER_RULES1011was','LADDER_RULES1011 was'),('ANATOMY1011gives','ANATOMY1011 gives'),('SEED_NULL_RECOUNT1011replays','SEED_NULL_RECOUNT1011 replays'),('source/freeze/reservation','source, freeze and reservation'),('0collisions','0 collisions'),('3/3injected','3/3 injected')]:text=text.replace(a,b)
     return text
 
+def report_refs(raw,p):
+    refs=set(re.findall(r'notes/[A-Za-z0-9_]+\.md',raw))
+    for target in re.findall(r'\]\(([^)]+\.md)\)',raw):
+        if '://' in target:continue
+        resolved=(p.parent/target).resolve()
+        if resolved.is_relative_to(ROOT/'notes') and resolved.exists():refs.add(str(resolved.relative_to(ROOT)))
+    return sorted(refs)
+
 def disposition():
     lad=read(R/'LADDER1011.json')
     if not (R/'GATE_RESULT1011.json').exists():
@@ -32,7 +40,7 @@ def fold_pending():
     rows=[];contents=[]
     for p in paths:
         raw=p.read_text();h=sha(p)
-        reports=sorted(set(re.findall(r'notes/[A-Za-z0-9_]+\.md',raw)))
+        reports=report_refs(raw,p)
         rows.append(dict(path=str(p.relative_to(ROOT)),sha256=h,bytes=p.stat().st_size,reports=reports))
         contents.append(f'### {p.stem}\n\n'+raw.strip()+'\n')
     if contents:
@@ -149,7 +157,7 @@ NEXT: {next_task}
         f"The fresh trials with 27 and 30 letters recovered {lad['cells'][0]['exact']} and {lad['cells'][1]['exact']} texts exactly, plus {lad['cells'][0]['certified_equivalent']} and {lad['cells'][1]['certified_equivalent']} proven alternatives.\n"
         f"The two trials completely rejected {sum(c['negative_empty'] for c in lad['cells'])} of their 12 wrong-guess and shuffled-message controls.\n"
         f"The later recovery gates passed for {len(gate['authorized'])} alphabets, and no readable Eye text appeared.\n"
-        'The next task is to strengthen the checks on card positions that remain unknown after the guessed openings.\n\n')
+        'The next task is to make the opening checks faster so that the remaining guesses fit within the same time limit.\n\n')
     ledger=['## Step1011 — Certified98-percent tolerant consumer\n',
         '|Date/tier/ID|Hypothesis and expected observation|Test|Result and limits|',
         '|---|---|---|---|',
@@ -169,7 +177,7 @@ NEXT: {next_task}
 
 **Step1011: certified 98-percent tolerant crib tests; no readable Eye text appeared.**
 
-The fresh A27/A30 one-error ladders selected {lad['cells'][0]['exact']}/{lad['cells'][1]['exact']} exact texts and {lad['cells'][0]['certified_equivalent']}/{lad['cells'][1]['certified_equivalent']} certified alternatives out of 4 each. Gate controls and frozen Eye dispositions are in the [report](notes/TOLERANT_GATE98_20261104.md) and [separate recount](results/tolerant_gate98_1011_20261104/RECOUNT1011.json). Historical grades and the owner's 98-percent plus proven-equivalence rule are unchanged.
+The A27 ladder recovered {lad['cells'][0]['exact']} exact texts and {lad['cells'][0]['certified_equivalent']} certified alternatives; A30 recovered {lad['cells'][1]['exact']} exact texts and {lad['cells'][1]['certified_equivalent']} certified alternatives, out of 4 each. Gate controls and frozen Eye dispositions are in the [report](notes/TOLERANT_GATE98_20261104.md) and [separate recount](results/tolerant_gate98_1011_20261104/RECOUNT1011.json). Historical grades and the owner's 98-percent plus proven-equivalence rule are unchanged.
 
 {handoff_text}See the [ledger](notes/IDEAS.md) and [research map](research-map.html). Other executors and the long job remain untouched. Pending lane handoffs are preserved in the ledger.
 

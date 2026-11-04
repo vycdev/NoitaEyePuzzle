@@ -1,0 +1,800 @@
+{
+  "awake_seconds": 6083.874962,
+  "checker_controls": {
+    "alternatives": 6,
+    "faults_rejected": 3,
+    "variants": 78,
+    "witnesses": 112
+  },
+  "conservative_machine_seconds": 6083.874971,
+  "eye": {
+    "arms": [
+      {
+        "A": 27,
+        "candidate_packet": null,
+        "caps": 0,
+        "decoy_calls": 1100,
+        "decoy_groups": {
+          "D1": {
+            "calls": 1000,
+            "hit_entries": 0
+          },
+          "D2": {
+            "calls": 100,
+            "hit_entries": 0
+          }
+        },
+        "decoy_hit_entries": 0,
+        "decoy_hit_rate": 0.0,
+        "decoy_keys": 0,
+        "e": 1,
+        "menu_complete": true,
+        "null_calls": 400,
+        "null_keys": 0,
+        "real_calls": 1000,
+        "real_keys": 0,
+        "status": "EYE_EMPTY",
+        "wall_seconds": 1715.7064140840084
+      },
+      {
+        "A": 30,
+        "candidate_packet": null,
+        "caps": 0,
+        "decoy_calls": 0,
+        "decoy_hit_entries": 0,
+        "decoy_hit_rate": null,
+        "decoy_keys": 0,
+        "e": 1,
+        "menu_complete": false,
+        "null_calls": 400,
+        "null_keys": 0,
+        "real_calls": 1047,
+        "real_keys": 0,
+        "status": "ARM_OR_TASK_TIME_LIMIT_DURING_MENU",
+        "wall_seconds": 1741.051860624997
+      }
+    ]
+  },
+  "gate": {
+    "arms": [
+      {
+        "A": 27,
+        "all_rows_sha256": "4528cafc3f1a3bb5d46ce2fbb4186ed2dabdac85a33b4668de552841d2f15a09",
+        "calls": 252,
+        "certified_equivalent": 1,
+        "complete": true,
+        "exact": 3,
+        "grades": [
+          {
+            "certificate": {
+              "A": 27,
+              "certified": true,
+              "ciphertext_sha256": "4d3781681a6c26709df5bcd168f005b155974352ab525f1549de98ed0cc10b01",
+              "correct": 1027,
+              "planted_key_sha256": "ddda319834f4ae13849f7ad796b2470dce918d235f6e1834fbf40c7544d8f767",
+              "planted_reencrypts": true,
+              "reason": "TRIVIAL_PLAINTEXT_CLASS",
+              "residual": [],
+              "selected_key_sha256": "ddda319834f4ae13849f7ad796b2470dce918d235f6e1834fbf40c7544d8f767",
+              "selected_reencrypts": true,
+              "status": "EXACT",
+              "total": 1027
+            },
+            "certified_equivalent": false,
+            "correct": 1027,
+            "exact": true,
+            "negative_calls": 62,
+            "negative_caps": 0,
+            "negative_keys": 0,
+            "passed": true,
+            "plant": 0,
+            "positive_keys": 1,
+            "selected_call": "GATE_A27_p0_m0655"
+          },
+          {
+            "certificate": {
+              "A": 27,
+              "certified": true,
+              "ciphertext_sha256": "d02f579b67bc1773d78cdf59e7810962c797c558d628d866aa166b01746fea78",
+              "correct": 1027,
+              "planted_key_sha256": "1396fb8e5ce7fd9b466ce80422698284ec689de4efe3ca61d66d677dca921949",
+              "planted_reencrypts": true,
+              "reason": "TRIVIAL_PLAINTEXT_CLASS",
+              "residual": [],
+              "selected_key_sha256": "1396fb8e5ce7fd9b466ce80422698284ec689de4efe3ca61d66d677dca921949",
+              "selected_reencrypts": true,
+              "status": "EXACT",
+              "total": 1027
+            },
+            "certified_equivalent": false,
+            "correct": 1027,
+            "exact": true,
+            "negative_calls": 62,
+            "negative_caps": 0,
+            "negative_keys": 0,
+            "passed": true,
+            "plant": 1,
+            "positive_keys": 1,
+            "selected_call": "GATE_A27_p1_m0912"
+          },
+          {
+            "certificate": {
+              "A": 27,
+              "certified": true,
+              "ciphertext_sha256": "5522b5a25867beaac7b52d8d10e8cba6948e29016097de240ee4a7dbd12876da",
+              "construction": {
+                "a": 5,
+                "beta": 2,
+                "common_postread_site": 3,
+                "constructed_key_decodes": true,
+                "constructed_key_reencrypts": true,
+                "constructed_physical_sha256": "ed3716a7bd2aedec6b87fc78fa01277d9bcdfee784df837b4db21364f27c013f",
+                "constructed_q": [
+                  1,
+                  48,
+                  71,
+                  33,
+                  49,
+                  39,
+                  23,
+                  50,
+                  29,
+                  55,
+                  13,
+                  14,
+                  72,
+                  20,
+                  64,
+                  30,
+                  79,
+                  5,
+                  3,
+                  42,
+                  41,
+                  37,
+                  61,
+                  45,
+                  58,
+                  52,
+                  59,
+                  44,
+                  36,
+                  54,
+                  25,
+                  17,
+                  78,
+                  82,
+                  68,
+                  75,
+                  65,
+                  74,
+                  35,
+                  28,
+                  18,
+                  80,
+                  38,
+                  63,
+                  8,
+                  66,
+                  47,
+                  73,
+                  70,
+                  9,
+                  2,
+                  67,
+                  51,
+                  56,
+                  81,
+                  10,
+                  22,
+                  15,
+                  32,
+                  57,
+                  12,
+                  46,
+                  11,
+                  34,
+                  16,
+                  76,
+                  31,
+                  62,
+                  60,
+                  21,
+                  7,
+                  77,
+                  0,
+                  4,
+                  19,
+                  53,
+                  40,
+                  69,
+                  6,
+                  26,
+                  43,
+                  27,
+                  24
+                ],
+                "constructed_text_matches_selected": true,
+                "entire_postfirst_deck_equal": true,
+                "physical_initial_sha256": "812353293bdae7a1df33b606f1778242eb7777ea8423e9dd68d80135114db099",
+                "reader_sites": [
+                  20,
+                  14
+                ],
+                "selected_q_equals_construction": true
+              },
+              "correct": 1018,
+              "planted_key_sha256": "124abf648624503678c61db25402bbd72247dcab5a36a5d4195d2a8efdb487fd",
+              "planted_reencrypts": true,
+              "reason": "M_beta_inverse_M_a_on_initial_deck",
+              "residual": [
+                [
+                  0,
+                  0,
+                  5,
+                  2
+                ],
+                [
+                  1,
+                  0,
+                  5,
+                  2
+                ],
+                [
+                  2,
+                  0,
+                  5,
+                  2
+                ],
+                [
+                  3,
+                  0,
+                  5,
+                  2
+                ],
+                [
+                  4,
+                  0,
+                  5,
+                  2
+                ],
+                [
+                  5,
+                  0,
+                  5,
+                  2
+                ],
+                [
+                  6,
+                  0,
+                  5,
+                  2
+                ],
+                [
+                  7,
+                  0,
+                  5,
+                  2
+                ],
+                [
+                  8,
+                  0,
+                  5,
+                  2
+                ]
+              ],
+              "residual_certificates": [
+                {
+                  "class_id": "1008_LEADING",
+                  "constructed_key_sha256": "1eca89ea84c668fc5ab6c7fce464c455bbf1f76a55b02dada231e5e1ed42dddf",
+                  "coordinate": [
+                    0,
+                    0
+                  ]
+                },
+                {
+                  "class_id": "1008_LEADING",
+                  "constructed_key_sha256": "1eca89ea84c668fc5ab6c7fce464c455bbf1f76a55b02dada231e5e1ed42dddf",
+                  "coordinate": [
+                    1,
+                    0
+                  ]
+                },
+                {
+                  "class_id": "1008_LEADING",
+                  "constructed_key_sha256": "1eca89ea84c668fc5ab6c7fce464c455bbf1f76a55b02dada231e5e1ed42dddf",
+                  "coordinate": [
+                    2,
+                    0
+                  ]
+                },
+                {
+                  "class_id": "1008_LEADING",
+                  "constructed_key_sha256": "1eca89ea84c668fc5ab6c7fce464c455bbf1f76a55b02dada231e5e1ed42dddf",
+                  "coordinate": [
+                    3,
+                    0
+                  ]
+                },
+                {
+                  "class_id": "1008_LEADING",
+                  "constructed_key_sha256": "1eca89ea84c668fc5ab6c7fce464c455bbf1f76a55b02dada231e5e1ed42dddf",
+                  "coordinate": [
+                    4,
+                    0
+                  ]
+                },
+                {
+                  "class_id": "1008_LEADING",
+                  "constructed_key_sha256": "1eca89ea84c668fc5ab6c7fce464c455bbf1f76a55b02dada231e5e1ed42dddf",
+                  "coordinate": [
+                    5,
+                    0
+                  ]
+                },
+                {
+                  "class_id": "1008_LEADING",
+                  "constructed_key_sha256": "1eca89ea84c668fc5ab6c7fce464c455bbf1f76a55b02dada231e5e1ed42dddf",
+                  "coordinate": [
+                    6,
+                    0
+                  ]
+                },
+                {
+                  "class_id": "1008_LEADING",
+                  "constructed_key_sha256": "1eca89ea84c668fc5ab6c7fce464c455bbf1f76a55b02dada231e5e1ed42dddf",
+                  "coordinate": [
+                    7,
+                    0
+                  ]
+                },
+                {
+                  "class_id": "1008_LEADING",
+                  "constructed_key_sha256": "1eca89ea84c668fc5ab6c7fce464c455bbf1f76a55b02dada231e5e1ed42dddf",
+                  "coordinate": [
+                    8,
+                    0
+                  ]
+                }
+              ],
+              "selected_key_sha256": "1eca89ea84c668fc5ab6c7fce464c455bbf1f76a55b02dada231e5e1ed42dddf",
+              "selected_reencrypts": true,
+              "status": "CERTIFIED_LEADING",
+              "total": 1027
+            },
+            "certified_equivalent": true,
+            "correct": 1018,
+            "exact": false,
+            "negative_calls": 62,
+            "negative_caps": 0,
+            "negative_keys": 0,
+            "passed": true,
+            "plant": 2,
+            "positive_keys": 26,
+            "selected_call": "GATE_A27_p2_m0743"
+          },
+          {
+            "certificate": {
+              "A": 27,
+              "certified": true,
+              "ciphertext_sha256": "6fd9f7c41844d538bedda6da6fef8ff946ddc80473dfcfc5211420b001fa123f",
+              "correct": 1027,
+              "planted_key_sha256": "4573540edf053f263f0a8ef8f5453cba729288c579838f72d82a3149fc8dc89d",
+              "planted_reencrypts": true,
+              "reason": "TRIVIAL_PLAINTEXT_CLASS",
+              "residual": [],
+              "selected_key_sha256": "4573540edf053f263f0a8ef8f5453cba729288c579838f72d82a3149fc8dc89d",
+              "selected_reencrypts": true,
+              "status": "EXACT",
+              "total": 1027
+            },
+            "certified_equivalent": false,
+            "correct": 1027,
+            "exact": true,
+            "negative_calls": 62,
+            "negative_caps": 0,
+            "negative_keys": 0,
+            "passed": true,
+            "plant": 3,
+            "positive_keys": 1,
+            "selected_call": "GATE_A27_p3_m0791"
+          }
+        ],
+        "negative_calls": 248,
+        "negative_caps": 0,
+        "negative_empty": 248,
+        "negative_keys": 0,
+        "passed": true,
+        "plant_passes": 4,
+        "remaining_calls": 0,
+        "total_keys": 29
+      },
+      {
+        "A": 30,
+        "all_rows_sha256": "ace8244d33bf863efd1b65bbbb82887f5c2875c2175bec5e5b4dc7ba87a79e5d",
+        "calls": 252,
+        "certified_equivalent": 1,
+        "complete": true,
+        "exact": 3,
+        "grades": [
+          {
+            "certificate": {
+              "A": 30,
+              "certified": true,
+              "ciphertext_sha256": "ad79b45016fb36fd7b80bf1d5a78f8d22a6f1b0d30aa886fd7e090b93abc94b9",
+              "correct": 1027,
+              "planted_key_sha256": "085ca9e12acbaa5d50b4e9264005709e4fa9908c2c1087d5607ef50a5ae3a076",
+              "planted_reencrypts": true,
+              "reason": "TRIVIAL_PLAINTEXT_CLASS",
+              "residual": [],
+              "selected_key_sha256": "085ca9e12acbaa5d50b4e9264005709e4fa9908c2c1087d5607ef50a5ae3a076",
+              "selected_reencrypts": true,
+              "status": "EXACT",
+              "total": 1027
+            },
+            "certified_equivalent": false,
+            "correct": 1027,
+            "exact": true,
+            "negative_calls": 62,
+            "negative_caps": 0,
+            "negative_keys": 0,
+            "passed": true,
+            "plant": 0,
+            "positive_keys": 1,
+            "selected_call": "GATE_A30_p0_m1448"
+          },
+          {
+            "certificate": {
+              "A": 30,
+              "certified": true,
+              "ciphertext_sha256": "3b9236a6987be5fa2058b5be201c26478e456f3dfbc24c73f1b49b71a7211d58",
+              "correct": 1027,
+              "planted_key_sha256": "17f8e1bb45d7907d53e0d147bcb9a6199363df055f849bb9eac5f052827a6a1c",
+              "planted_reencrypts": true,
+              "reason": "TRIVIAL_PLAINTEXT_CLASS",
+              "residual": [],
+              "selected_key_sha256": "17f8e1bb45d7907d53e0d147bcb9a6199363df055f849bb9eac5f052827a6a1c",
+              "selected_reencrypts": true,
+              "status": "EXACT",
+              "total": 1027
+            },
+            "certified_equivalent": false,
+            "correct": 1027,
+            "exact": true,
+            "negative_calls": 62,
+            "negative_caps": 0,
+            "negative_keys": 0,
+            "passed": true,
+            "plant": 1,
+            "positive_keys": 1,
+            "selected_call": "GATE_A30_p1_m1551"
+          },
+          {
+            "certificate": {
+              "A": 30,
+              "certified": true,
+              "ciphertext_sha256": "10beab19e3264d8daa6f3bb709cdeb1bc242c2a401401fdc7862a99e83caaff9",
+              "construction": {
+                "a": 29,
+                "beta": 2,
+                "common_postread_site": 1,
+                "constructed_key_decodes": true,
+                "constructed_key_reencrypts": true,
+                "constructed_physical_sha256": "6f4f23435c9565a842d3f55e7ab3e7e6e75355e3d91d05354e95801d73e8b99b",
+                "constructed_q": [
+                  1,
+                  62,
+                  55,
+                  77,
+                  45,
+                  14,
+                  63,
+                  68,
+                  61,
+                  35,
+                  18,
+                  28,
+                  48,
+                  24,
+                  3,
+                  12,
+                  17,
+                  57,
+                  39,
+                  65,
+                  26,
+                  81,
+                  52,
+                  74,
+                  67,
+                  59,
+                  38,
+                  29,
+                  8,
+                  80,
+                  11,
+                  56,
+                  27,
+                  50,
+                  2,
+                  21,
+                  72,
+                  51,
+                  82,
+                  42,
+                  36,
+                  46,
+                  49,
+                  78,
+                  37,
+                  16,
+                  31,
+                  40,
+                  33,
+                  0,
+                  32,
+                  71,
+                  4,
+                  47,
+                  53,
+                  10,
+                  13,
+                  66,
+                  44,
+                  19,
+                  25,
+                  23,
+                  30,
+                  43,
+                  34,
+                  5,
+                  79,
+                  54,
+                  15,
+                  76,
+                  75,
+                  9,
+                  20,
+                  64,
+                  41,
+                  73,
+                  7,
+                  60,
+                  70,
+                  69,
+                  58,
+                  22,
+                  6
+                ],
+                "constructed_text_matches_selected": true,
+                "entire_postfirst_deck_equal": true,
+                "physical_initial_sha256": "811ad8b9c08a5d9101a37df5796fac0edc2ae90eaab88379e5f00ba5c3ae9438",
+                "reader_sites": [
+                  38,
+                  44
+                ],
+                "selected_q_equals_construction": true
+              },
+              "correct": 1018,
+              "planted_key_sha256": "78255103f715ae7fb6158a491a173028eb70fe08208d57cf9147e90d3f23d815",
+              "planted_reencrypts": true,
+              "reason": "M_beta_inverse_M_a_on_initial_deck",
+              "residual": [
+                [
+                  0,
+                  0,
+                  29,
+                  2
+                ],
+                [
+                  1,
+                  0,
+                  29,
+                  2
+                ],
+                [
+                  2,
+                  0,
+                  29,
+                  2
+                ],
+                [
+                  3,
+                  0,
+                  29,
+                  2
+                ],
+                [
+                  4,
+                  0,
+                  29,
+                  2
+                ],
+                [
+                  5,
+                  0,
+                  29,
+                  2
+                ],
+                [
+                  6,
+                  0,
+                  29,
+                  2
+                ],
+                [
+                  7,
+                  0,
+                  29,
+                  2
+                ],
+                [
+                  8,
+                  0,
+                  29,
+                  2
+                ]
+              ],
+              "residual_certificates": [
+                {
+                  "class_id": "1008_LEADING",
+                  "constructed_key_sha256": "f09e63b516582081cb125e1963ff1cd5174a5e73464be4f160992a980ca1f54e",
+                  "coordinate": [
+                    0,
+                    0
+                  ]
+                },
+                {
+                  "class_id": "1008_LEADING",
+                  "constructed_key_sha256": "f09e63b516582081cb125e1963ff1cd5174a5e73464be4f160992a980ca1f54e",
+                  "coordinate": [
+                    1,
+                    0
+                  ]
+                },
+                {
+                  "class_id": "1008_LEADING",
+                  "constructed_key_sha256": "f09e63b516582081cb125e1963ff1cd5174a5e73464be4f160992a980ca1f54e",
+                  "coordinate": [
+                    2,
+                    0
+                  ]
+                },
+                {
+                  "class_id": "1008_LEADING",
+                  "constructed_key_sha256": "f09e63b516582081cb125e1963ff1cd5174a5e73464be4f160992a980ca1f54e",
+                  "coordinate": [
+                    3,
+                    0
+                  ]
+                },
+                {
+                  "class_id": "1008_LEADING",
+                  "constructed_key_sha256": "f09e63b516582081cb125e1963ff1cd5174a5e73464be4f160992a980ca1f54e",
+                  "coordinate": [
+                    4,
+                    0
+                  ]
+                },
+                {
+                  "class_id": "1008_LEADING",
+                  "constructed_key_sha256": "f09e63b516582081cb125e1963ff1cd5174a5e73464be4f160992a980ca1f54e",
+                  "coordinate": [
+                    5,
+                    0
+                  ]
+                },
+                {
+                  "class_id": "1008_LEADING",
+                  "constructed_key_sha256": "f09e63b516582081cb125e1963ff1cd5174a5e73464be4f160992a980ca1f54e",
+                  "coordinate": [
+                    6,
+                    0
+                  ]
+                },
+                {
+                  "class_id": "1008_LEADING",
+                  "constructed_key_sha256": "f09e63b516582081cb125e1963ff1cd5174a5e73464be4f160992a980ca1f54e",
+                  "coordinate": [
+                    7,
+                    0
+                  ]
+                },
+                {
+                  "class_id": "1008_LEADING",
+                  "constructed_key_sha256": "f09e63b516582081cb125e1963ff1cd5174a5e73464be4f160992a980ca1f54e",
+                  "coordinate": [
+                    8,
+                    0
+                  ]
+                }
+              ],
+              "selected_key_sha256": "f09e63b516582081cb125e1963ff1cd5174a5e73464be4f160992a980ca1f54e",
+              "selected_reencrypts": true,
+              "status": "CERTIFIED_LEADING",
+              "total": 1027
+            },
+            "certified_equivalent": true,
+            "correct": 1018,
+            "exact": false,
+            "negative_calls": 62,
+            "negative_caps": 0,
+            "negative_keys": 0,
+            "passed": true,
+            "plant": 2,
+            "positive_keys": 29,
+            "selected_call": "GATE_A30_p2_m0793"
+          },
+          {
+            "certificate": {
+              "A": 30,
+              "certified": true,
+              "ciphertext_sha256": "622653b24def63a63da38cae9a069f9f91d096084fb04ad412144c31a45bdf71",
+              "correct": 1027,
+              "planted_key_sha256": "f760c80075002532207c920c099a55698383e6067cab74e5fc04447d6215ac5f",
+              "planted_reencrypts": true,
+              "reason": "TRIVIAL_PLAINTEXT_CLASS",
+              "residual": [],
+              "selected_key_sha256": "f760c80075002532207c920c099a55698383e6067cab74e5fc04447d6215ac5f",
+              "selected_reencrypts": true,
+              "status": "EXACT",
+              "total": 1027
+            },
+            "certified_equivalent": false,
+            "correct": 1027,
+            "exact": true,
+            "negative_calls": 62,
+            "negative_caps": 0,
+            "negative_keys": 0,
+            "passed": true,
+            "plant": 3,
+            "positive_keys": 1,
+            "selected_call": "GATE_A30_p3_m1603"
+          }
+        ],
+        "negative_calls": 248,
+        "negative_caps": 0,
+        "negative_empty": 248,
+        "negative_keys": 0,
+        "passed": true,
+        "plant_passes": 4,
+        "remaining_calls": 0,
+        "total_keys": 32
+      }
+    ],
+    "authorized": [
+      27,
+      30
+    ]
+  },
+  "ladders": [
+    {
+      "A": 27,
+      "capped": 1,
+      "certified_equivalent": 1,
+      "exact": 3,
+      "negative_empty": 6,
+      "negative_total": 6,
+      "no_witness": 0,
+      "passed": true
+    },
+    {
+      "A": 30,
+      "capped": 0,
+      "certified_equivalent": 0,
+      "exact": 4,
+      "negative_empty": 6,
+      "negative_total": 6,
+      "no_witness": 0,
+      "passed": true
+    }
+  ],
+  "new_cipher_signal": false,
+  "next": "Build table-driven bitset propagation for the free-class interval bound, proving complete answer-set equivalence on reduced synthetic cases.",
+  "pending_folded": 3,
+  "quotient_adopted": false,
+  "readable": false,
+  "start_utc": "2026-11-04T11:13:34+00:00",
+  "utc": "2026-11-04T12:54:57.874944+00:00",
+  "workers": 1
+}

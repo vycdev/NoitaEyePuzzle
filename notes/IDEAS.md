@@ -1,3 +1,23 @@
+## Daily summary — November 4, 2026 (UTC), step1011
+
+We checked a rule that permits small, proven ambiguities in the first letters of made-up puzzle messages.
+The fresh trials with 27 and 30 letters recovered 3 and 4 texts exactly, plus 1 and 0 proven alternatives.
+The two trials completely rejected 12 of their 12 wrong-guess and shuffled-message controls.
+The later recovery gates passed for 2 alphabets, and no readable Eye text appeared.
+The next task is to make the opening checks faster so that the remaining guesses fit within the same time limit.
+
+## Step1011 — Certified 98-percent tolerant consumer
+
+|Date/tier/ID|Hypothesis and expected observation|Test|Result and limits|
+|---|---|---|---|
+|2026-11-04 / Tier1 / 1011-certificate|Leading-letter alternatives can be certified without changing the puzzle search.|6 selected alternatives; 112 witnesses; 78 constructed variants; 3 faults.|NOTHING / PASS; 3/3 faults rejected; quotient not adopted; 1008 grades unchanged.|
+|2026-11-04 / Tier1 / 1011-A27-ladder|The owner's 98-percent rule admits recoverable leading-letter ambiguity.|Fresh 188/e1; 4 plants + 6 negatives; 60 s + 300 s diagnostic.|UNCLEAR; exact 3/4, equivalent 1/4, enumeration capped 1/4; negatives 6/6; L*(1)=188; pass.|
+|2026-11-04 / Tier1 / 1011-A27-gate-eye|A fresh passing gate admits one frozen tolerant Eye menu.|4 plants, 20 wrong entries/plant, 2 nulls/plant; all negatives must exhaust empty.|UNCLEAR; gate 4/4 passes; 248/248 negatives empty, 0 keys/caps; Eye calls null/real/decoy 400/1000/1100, all empty, 0 keys/caps; decoys 0/1100 hits; no readable Eye text.|
+|2026-11-04 / Tier1 / 1011-A30-ladder|The owner's 98-percent rule admits recoverable leading-letter ambiguity.|Fresh 188/e1; 4 plants + 6 negatives; 60 s + 300 s diagnostic.|UNCLEAR; exact 4/4, equivalent 0/4, capped 0/4; negatives 6/6; L*(1)=188; pass.|
+|2026-11-04 / Tier1 / 1011-A30-gate-eye|A fresh passing gate admits one frozen tolerant Eye menu.|4 plants, 20 wrong entries/plant, 2 nulls/plant; all negatives must exhaust empty.|UNCLEAR; gate 4/4 passes; 248/248 negatives empty, 0 keys/caps; Eye calls null/real/decoy 400/1047/0, all empty, 0 keys/caps; 953 real + 200 decoys untested at fixed budget; decoy rate unmeasured; no readable Eye text.|
+
+[Report](TOLERANT_GATE98_20261104.md); compact receipts: results/tolerant_gate98_1011_20261104/. Caps are UNKNOWN; no cipher SIGNAL.
+
 ## Daily summary — November 4, 2026 (UTC), step1008
 
 We made the puzzle solver keep its spelling choices and card positions consistent across all guessed openings.
@@ -22848,3 +22868,59 @@ Marathon73 proposed 13 bounded-key puzzle attacks, 9 scoped new; eight passed st
 |1|1007/M73-R4|Four-contact differential escapement; EXTENSION_FIRST_GATED_CONSUMER; frozen bounded-key A27/933 numeric chart, no crib.|EYE_EMPTY; failed screen properties: none.|notes/MARATHON73_DECODE_ATTACKS_20261104.md; results/marathon73_1007_20261104/VERDICTS1007.json|
 
 NEXT: Build and gate an AFF quotient decoder over six paid non-cubic output charts.
+
+## Folded lane handoffs — step1011
+
+### step1009_IDEAS_ROWS
+
+The frozen A27 Finnish crib continuations and Kanteletar remainder finished empty, and no same-passage word-start tuple fits the opening tree in either pinned Finnish source. No readable Eye text appeared; the full original R1/A27 remainder is packaged and kill/resume tested but remains unsubmitted.
+
+|Tier|Idea / scope|Result|Evidence|
+|---|---|---|---|
+|1|Finish frozen KAL_FI_R2_A27|13,604 Eye calls, 8,400 nulls; 0 keys/caps; EYE_EMPTY|notes/FINNISH_WORDSTART_CRIBS_20261104.md; EYE_COMPLETION1009|
+|1|Finish frozen KAL_FI_R1_A27|19,386 Eye calls, 8,400 nulls; 0 keys/caps; EYE_EMPTY|EYE_COMPLETION1009|
+|1|Kanteletar R2/A30 ranks 7,608–14,256|13,963 Eye calls; reused 8,400 certified nulls; 0 keys/caps; EYE_EMPTY|KANTELETAR_ADDENDUM1009; KANTELETAR_PUSHED1009|
+|1|Every word start, KAL_FI_R1_A27|A=0, B=0, C=95,355,792; no new Eye run|WORDSTART_COUNTS1009|
+|1|Every word start, KAL_FI_R1_A30|A=0, B=0, C=1,037,016,792; no new Eye run|WORDSTART_COUNTS1009|
+|1|Every word start, KAL_FI_R2_A27|A=0, B=0, C=1,306,368; no new Eye run|WORDSTART_COUNTS1009|
+|1|Every word start, KAL_FI_R2_A30|A=0, B=0, C=1,093,248; no new Eye run|WORDSTART_COUNTS1009|
+|1|Every word start, KANTELETAR_R1_A27|A=0, B=0, C=0; no new Eye run|WORDSTART_COUNTS1009|
+|1|Every word start, KANTELETAR_R1_A30|A=0, B=0, C=32,073,408; no new Eye run|WORDSTART_COUNTS1009|
+|1|Every word start, KANTELETAR_R2_A27|A=0, B=0, C=88,704; no new Eye run|WORDSTART_COUNTS1009|
+|1|Every word start, KANTELETAR_R2_A30|A=0, B=0, C=6,360,768; no new Eye run|WORDSTART_COUNTS1009|
+|1|Original R1/A27 long-job remainder|822,367 real; 42 offline shards; 2,079,771 total calls; 31.85 single-worker / 15.93 two-worker hours estimated; unsubmitted|REQUEST_DRAFT_1009; PACKAGE_BUILD1009|
+|1|Package resume and stop controls|4,350 synthetic logical calls; 0 sealed repeats; 1 unsealed retry; both exact plants; verified stop/restart rule|KILL_RESUME1009; STOP_RULE_TEST1009; RESTART_IO1009|
+
+Recount: 76,507 engine attempts including reused controls and synthetic tests; all actual Eye calls empty and uncapped. No new cipher SIGNAL, solved claim or fresh owner-gate credit.
+
+NEXT: Collect joint_long_964, verify the offline step 1009 package hashes, and submit the prepared Finnish R1/A27 remainder under separate owner direction.
+
+### step1010_IDEAS_ROWS
+
+Independent rebuilding found no deleted natural crib or false empty Eye result in the tested pipeline: all 90 tree cells agree, all 20 historical selected witnesses match exactly, and all 200 wrong entries exhaust empty. The 1,500 Eye replays and 6,000 fresh null calls yield no keys; the certificate permits the described unchanged Finnish R1/A27 job, while two positive censuses remain unresolved and the second sample has zero eligible historical ranks.
+
+| Tier | Hypothesis | Expected observation | Test | Result | Numbers and evidence |
+|---|---|---|---|---|---|
+| 1 | The opening-tree counter silently removes compatible cribs. | An independent count/menu admits a spec-valid extra tuple. | Prefix hash joins, brute-force complete sets, raw-book regeneration, all 90 cells and frozen menus. | NOTHING within the audited universe | 90 AGREES / 0 MORE / 0 FEWER; 90/90 raw-source cells; 12 reduced sets and three faults pass. Auditor recipe mistakes corrected; no production change or new menu. [Report](../NATURAL_PIPELINE_REDTEAM_20261104.md). |
+| 1 | A4/188 free naming has a false empty natural-crib result. | The independent consumer finds a missing witness or rejects a historical truth. | Twelve reduced complete sets, four fresh plants, 20 historical truths, 200 wrong calls, 1,500 Eye replays after 6,000 null calls. | NOTHING for false empties; two positive censuses UNCLEAR | 20/20 identical exact selected witnesses; 200/200 wrong empty; 218 agreements plus two unresolved positive caps; 1,500 Eye and 6,000 null calls empty, zero keys/caps. All 3,874,689 action bytes agree. No fresh gate credit or family exclusion. [Certificate](../../results/natural_redteam_1010_20261104/PIPELINE_CERT1010.md). |
+
+NEXT: Bind new1417's components to the certificate and execute its frozen 822,367-entry R1/A27 remainder with required controls. No job was submitted here.
+
+### step1012_IDEAS_ROWS
+
+# Step 1012 Tier 1 handoff — lane 2
+
+Readable text appeared only in synthetic book controls; the A4 reset tree fixes shared prefixes and forks, while postfork ciphertext agreement requires transported-reader alignment. Eight bilingual form families (four scoped new) pass 32/32 exact power plants, but missing permitted 1009/1011 reservation provenance blocks both owner gates, leaving zero Eye and Eye-parent-null calls.
+
+|Tier 1 row|Test and evidence|Disposition/scope|
+|---|---|---|
+|1012-SKELETON|Exact A4 relative-state equation; 188 letters expand 79 logical slots; 8192 reduced ordered pairs/40960 position equations; 4 full-mask witnesses; 3 faults caught.|PROVED conditional reset/tree and return equation; no actual literal letters recovered or fitted.|
+|1012-FORMS|Four new reasoning perspectives, 8 families/4 scoped new; 192 real+192 D1+24 naturalD2/A; 816 entry tree checks; freezeb 8a 9935e 5 before pilots.|Finite literal material/specimen/layer/grammar and extension forms; no new cipher law or natural-source population claim.|
+|1012-POWER|32/32 exact 1027-character texts; 1632 logical/1633 physical calls; 1600 wrong/D1/D2 empty; 33 physical witness records; 1 first-rung truth cap, 0 unresolved.|POWER_PASSES all 16 family/alphabet cells. Every witness re-encrypts; no owner-gate credit.|
+|1012-GATE|14723 permitted tracked source-metadata manifests across 3 clones; 40 concurrent 1009/1011 metadata paths forbidden by prompt and not read/hashed; no complete permitted source-only reservation release.|BLOCKED_RULE_SOURCE_PROVENANCE, 0 owner gates/plants; not recovery failure. Cannot regenerate another run's reservations from public books.|
+|1012-EYE|A27/A30 each 408-entry union remains unrun; every real/D1/D2 and four null-domain range saved with measured conditional price.|NOT_AUTHORIZED_NO_GATE; Eye/null calls 0/0, keys 0/0, caps 0/0; draft unsubmitted; no EYE_EMPTY or family exclusion.|
+|1012-RECOUNT|Separate saved-input parser/physical replay: 33 pilot witnesses 33891 chars +1 historical 1027 +4 mask packets 392; all seals/pins preserved.|PASS; 16 menus/32 plant-input regeneration checked; no new searches or recovery credit.|
+
+Report: [MARATHON74_FORM_SKELETON_20261104.md](../MARATHON74_FORM_SKELETON_20261104.md). Receipts: results/marathon 74_1012_20261104/. No shared ledger/map/README/AGENTS or other pending file edited.
+
+NEXT: Export complete source-only 1009/1011 book IDs, hashes and reservation status into an allowed path.

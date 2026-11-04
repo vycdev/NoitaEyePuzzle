@@ -1,0 +1,81 @@
+{
+  "chunks": [
+    {
+      "bytes": 163614,
+      "files": 1000,
+      "path": "results/tolerant_gate98_1011_20261104/GENERATED_FILES1011_000.json",
+      "sha256": "bcc719aeab979339a17a6c4c2dd75414e7eed98ca101f84b0434116a94cd1132"
+    },
+    {
+      "bytes": 163587,
+      "files": 1000,
+      "path": "results/tolerant_gate98_1011_20261104/GENERATED_FILES1011_001.json",
+      "sha256": "f51e68f3d3385a44b7546b7ae55aa8eeb8c07fbebbf3ca68bcfbcfc42ca7ed65"
+    },
+    {
+      "bytes": 163420,
+      "files": 1000,
+      "path": "results/tolerant_gate98_1011_20261104/GENERATED_FILES1011_002.json",
+      "sha256": "e7a3385132809df7bc70b36d7bce9276b5c73a8ec7cddf72d5ef777fd36bbd9d"
+    },
+    {
+      "bytes": 163020,
+      "files": 1000,
+      "path": "results/tolerant_gate98_1011_20261104/GENERATED_FILES1011_003.json",
+      "sha256": "b37e4575d66c94c2c0f6a5dd7e9608f7e91412af86897422f73bc8ddb556c745"
+    },
+    {
+      "bytes": 166408,
+      "files": 1000,
+      "path": "results/tolerant_gate98_1011_20261104/GENERATED_FILES1011_004.json",
+      "sha256": "62e99bccc200ef992966c9abe664008df0f2d6499176aae4e1e87f1730c2e8ce"
+    },
+    {
+      "bytes": 170020,
+      "files": 1000,
+      "path": "results/tolerant_gate98_1011_20261104/GENERATED_FILES1011_005.json",
+      "sha256": "354b59307965f88160c2fc6b3396031900aa710298ce178aaab64612f269f892"
+    },
+    {
+      "bytes": 169061,
+      "files": 1000,
+      "path": "results/tolerant_gate98_1011_20261104/GENERATED_FILES1011_006.json",
+      "sha256": "95b68219cace277c4c27dcf7d2cb687dd50adc388c1e1cd0f94272b5c591d2a4"
+    },
+    {
+      "bytes": 169420,
+      "files": 1000,
+      "path": "results/tolerant_gate98_1011_20261104/GENERATED_FILES1011_007.json",
+      "sha256": "4985bee9e7d37ee42d47091dc8b80f682094deedda5a9f539b8a08ab2ae8b8e0"
+    },
+    {
+      "bytes": 169198,
+      "files": 1000,
+      "path": "results/tolerant_gate98_1011_20261104/GENERATED_FILES1011_008.json",
+      "sha256": "abb6294ba1269a340c60d4f27f04655220538e6d1771690af72f1fd80bba1db4"
+    },
+    {
+      "bytes": 2719,
+      "files": 16,
+      "path": "results/tolerant_gate98_1011_20261104/GENERATED_FILES1011_009.json",
+      "sha256": "c2466c473bf49922590de9ee5e08e1dcaffdfcb219d77eb1551216e5add8064e"
+    }
+  ],
+  "commands": [
+    "/Users/vycdev/eyeloop/venv/bin/python scripts/tq1011_stage0.py",
+    "/Users/vycdev/eyeloop/venv/bin/python scripts/tq1011_controls.py",
+    "/Users/vycdev/eyeloop/venv/bin/python scripts/tq1011_sources.py",
+    "/Users/vycdev/eyeloop/venv/bin/python scripts/tq1011_ladder.py --freeze",
+    "publish frozen rule and record LADDER_RULES_PUSHED1011.json before any fresh plant",
+    "/Users/vycdev/eyeloop/venv/bin/python scripts/tq1011_ladder.py",
+    "/Users/vycdev/eyeloop/venv/bin/python scripts/tq1011_sources.py --close",
+    "if admitted: tq1011_gate.py --freeze; publish GATE1011/EYE_RUN1011; tq1011_gate.py",
+    "only if gate admits: tq1011_eye.py",
+    "tq1011_finish.py --disposition; tq1011_controls.py; tq1011_anatomy.py; tq1011_recount.py; tq1011_validation.py; tq1011_finish.py"
+  ],
+  "dependencies": "Python3.12;NumPy for unchanged null wrapper; existing pinned Apple Silicon1008binary/null dylib; clang++17 only if rebuilding",
+  "file_count": 9016,
+  "generated_root": "results/tolerant_gate98_1011_20261104/generated",
+  "replay_note": "Freshness inventory grows across the shared loop. Exact prior-call replay uses the committed source IDs, seeds and shapes, and the hash-pinned generated input packets; regenerating a fresh reservation is a new experiment. All bulk generated inputs/answers/outputs/books retained locally under this task path.",
+  "total_bytes": 1124847836
+}
