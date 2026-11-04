@@ -1,0 +1,36 @@
+{
+  "checks": {
+    "alphabet_byte_identical": true,
+    "cap_rule_byte_identical": true,
+    "caps_byte_identical": true,
+    "consumer_byte_identical": true,
+    "shape_byte_identical": true
+  },
+  "comparison": {
+    "alphabet": "abcdefghijklmnopqrstuvwxyz ",
+    "cap_rule": "Any cap is UNKNOWN and fails gate, never rejection.",
+    "cap_seconds": 60,
+    "consumer_binary_sha256": "b9113825b4aac1b10a2568172cb84f195f772703c16e0c6de3373986224d4ed1",
+    "consumer_source_sha256": "63959bcff994f5effe546a11521e170f2c791da047aa9aacfde48d3dac692972",
+    "domain": 531441,
+    "fault": 0,
+    "gate_rule": ">=3/4 exhaustive selected plaintexts>=1007/1027, every residual independently certified ciphertext equivalent and every message re-encrypts; a unique full key requires exact text. All wrong-entry and structural-null calls exhaustive zero. Any cap is UNKNOWN and fails gate, never rejection. Select numeric keyword then naming; no language score.",
+    "limit": 100000,
+    "mode": 0,
+    "shape": [
+      24,
+      24,
+      24,
+      5,
+      9,
+      5,
+      40,
+      40,
+      40
+    ],
+    "skip": -1
+  },
+  "criteria_match": true,
+  "gate_reused": "984 A27 owner gate; no fresh gate credit claimed; conditional on new family power",
+  "original_freeze_sha256": "d088c97462b253fcd6cc4b2539dbc992f9e9a66d25245302d0a88e3ed042eccf"
+}
