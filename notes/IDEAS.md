@@ -1,3 +1,23 @@
+## Daily summary — November 4, 2026 (UTC), step1006
+
+We built a puzzle solver that rejects many wrong opening guesses before naming the cards.
+It recovered both fresh puzzles with one mistaken letter on each path, while the two-mistake trial left one wrong guess unresolved.
+The longer fresh checks qualified only the thirty-letter alphabet for a new recovery gate.
+That gate did not pass all of its fresh controls, so no Eye search was authorized.
+The next task is to keep spelling choices consistent across overlapping checks so that the remaining wrong guesses can be rejected.
+
+## Step1006 — Conflict-directed error bounds
+
+|Date / tier / ID|Hypothesis and expected observation|Test|Result and limits|
+|---|---|---|---|
+|2026-11-04 / Tier1 / 1006-controls|Conflict-directed positional corrections preserve the complete puzzle answer set.|Proof;16old/new/brute-force complete sets at e1/e2andA27/A30;20e0replays;3actual faults.|NOTHING / PASS; independent physical replay of every valid witness; development failure preserved and rejected.|
+|2026-11-04 / Tier1 / 1006-power|Disjoint contradiction spans refute wrong keywords before naming.|A4/A27/188; e1then e2;2plants+2wrong+2structural nulls per rung;60s.|UNCLEAR / e1TOL_OK,2/2exact+4/4empty,99.8628%root pruning; e2both plants exact but1wrong cap,3/4empty,94.5607%root pruning. No e2gate credit.|
+|2026-11-04 / Tier1 / 1006-ladder|Tolerant opening recovery generalizes across length and alphabet.|A4/A27,A30;151,188;e1;4plants+6negatives/cell;60s+300sreport.|UNCLEAR / L*(1) A27=unestablished,A30=188;L*(2)unestablished. A27/188has4/4exact but1wrong cap; free-choice consistency remains a bottleneck.|
+|2026-11-04 / Tier1 / 1006-A27-gate-eye|A fresh passing tolerant method may admit one frozen Eye menu.|Fresh188/e1ladder prerequisite fails; no A27gate cohort or Eye work generated.|UNCLEAR / gate not run,calls=0,negativecaps/keys=0/0;Eye real/decoy/nullcalls=0/0/0,keys=0/0/0;NOT_RUN_NO_GATE.|
+|2026-11-04 / Tier1 / 1006-A30-gate-eye|A fresh passing tolerant method may admit one frozen Eye menu.|Gate188/e1;four plants,20wrong/plant,two matchednulls/plant;frozen budget.|UNCLEAR / gate counted=3/4,exact=3/4,calls=252,negativecaps/keys=2/0;Eye real/decoy/nullcalls=0/0/0,keys=0/0/0;NOT_RUN_NO_GATE.|
+
+[Report](TOLERANT_BOUND_20261104.md); compact receipts:results/tolerant_bound_1006_20261104/. Caps are UNKNOWN, not family exclusions. Owner98%plus certified equivalence is unchanged.
+
 ## Daily summary — November 4, 2026 (UTC), step1001
 
 We added a puzzle solver that allows a few mistakes in guessed opening text and checks each complete answer by rebuilding all nine coded messages.
@@ -22745,3 +22765,18 @@ All 58 tested public state maps require too many different cipher symbols for En
 |2026-11-04 / Tier1 /999-qualifications|Preserve protocol/input/order exceptions.|Supplementary copy extension locally committed but push rejected before law call: descriptive/uncredited. Original capacity/free law push valid. Initial filename traversal qualified; no private content/hash.|PUSH_ORDER_QUALIFICATION999.json; INPUT_SCOPE999.json|
 
 NEXT: Prove tighter free-map capacity bounds with a compact branch-and-price/set-cover certificate on synthetic83-label packets before another observable-state language-recovery campaign.
+
+
+## Folded lane handoff: step1005_IDEAS_ROWS.md
+
+# Step1005 pending lane-1 handoff
+
+The canonical bidirectional bridge is exact on complete controls, but neither known 151-letter wall plant connects: plant 0 cannot leave the seed/backward seam and plant 1's opening table exceeds its frozen disk-row charge. The bridge-length diagnostic remains bounded known-answer development; no ladder, owner gate or Eye run was authorized by the failed pilot.
+
+|Hypothesis|Expected observation and test|Tier1result|Evidence|
+|---|---|---|---|
+|Canonical meeting-deck states join the opening and copy seed without losing legal puzzle keys.|Prove equality of exhausted 1003 answer sets; compare 12 complete reduced sets and four full-size supplied-key plants, force disk spill and 3 faults.|CALIBRATION PASS; 967,680 nominal keys;3/3 faults; no recovered Eye text.|[Report](BRIDGE_FREE_NAMING_20261104.md), [proof](../results/bridge_1005_20261104/BRIDGE_SPEC1005.md)|
+|An 8/9 bidirectional bridge opens the 995 true-keyword 1x wall within 300 seconds.|Same two 995 plants, 1003 seed rule, 151 opening letters,18 copy ties, exact canonical hash joins.|UNCLEAR / BRIDGE_SAME_WALL;55,011/27,889,399 forward rows;0/0 meeting rows, joins, reset connections and witnesses; plant 1 disk-row cap 69.776 s.|[Pilot](../results/bridge_1005_20261104/PILOT1005.json)|
+|Supplying the last 17/12/8/4 bridge letters identifies a tractable boundary.|Same plants, split and 300 s ceiling, sparse givens, comparison with1003; whole stage 30 min.|UNCLEAR / known-answer diagnostic; smallest successful b {"bridge": {"0": null, "1": null}, "middle1003": {"0": null, "1": null}}; unmeasured cells 3. No gate credit or natural-menu inference.|[Diagnostic](../results/bridge_1005_20261104/BRIDGE_LENGTHS1005.json)|
+
+Recount: 88 calls, 1317 physical witnesses / 40559 characters; all seals and historical pins pass. Shared ledger/map/README/AGENTS untouched. NEXT: Propagate partial canonical-name constraints from the opening table into unfinished copy seeds before another synthetic true-keyword pilot.

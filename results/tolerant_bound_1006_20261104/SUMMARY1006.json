@@ -1,0 +1,180 @@
+{
+  "Lstar": {
+    "27": {
+      "1": null,
+      "2": null
+    },
+    "30": {
+      "1": 188,
+      "2": null
+    }
+  },
+  "arms": [
+    {
+      "A": 27,
+      "eye_decoy_calls": 0,
+      "eye_decoy_keys": 0,
+      "eye_null_calls": 0,
+      "eye_null_keys": 0,
+      "eye_real_calls": 0,
+      "eye_real_keys": 0,
+      "eye_status": "NOT_RUN_NO_GATE",
+      "gate_calls": 0,
+      "gate_counted": null,
+      "gate_exact": null,
+      "gate_negative_caps": 0,
+      "gate_negative_keys": 0,
+      "gate_pass": false
+    },
+    {
+      "A": 30,
+      "eye_decoy_calls": 0,
+      "eye_decoy_keys": 0,
+      "eye_null_calls": 0,
+      "eye_null_keys": 0,
+      "eye_real_calls": 0,
+      "eye_real_keys": 0,
+      "eye_status": "NOT_RUN_NO_GATE",
+      "gate_calls": 252,
+      "gate_counted": 3,
+      "gate_exact": 3,
+      "gate_negative_caps": 2,
+      "gate_negative_keys": 0,
+      "gate_pass": false
+    }
+  ],
+  "awake_minutes": 111.60526185,
+  "checkpoint_utc": "2026-11-04T09:23:21.315698+00:00",
+  "conservative_machine_minutes": 111.60526198333334,
+  "e0_replays": 20,
+  "eye_values_read": false,
+  "faults_caught": 3,
+  "next": "Build a joint free-class prefix bound with reusable conflict cores, then test fresh synthetic wrong entries and matched nulls.",
+  "physical_characters": 95014,
+  "pilot": {
+    "label": "TOL_OK",
+    "passing_e": [
+      1
+    ],
+    "rungs": [
+      {
+        "bound_checks": 8111,
+        "bound_pruned": 4425,
+        "bound_pruning_rate": 0.5455554185673777,
+        "grades": [
+          {
+            "capped_keyword": [
+              26,
+              26,
+              0,
+              0
+            ],
+            "correct": 1027,
+            "corrections_exact": true,
+            "exact": true,
+            "keys": 1,
+            "keyword": [
+              6,
+              3,
+              0,
+              0
+            ],
+            "keyword_reached": true,
+            "plant": 0
+          },
+          {
+            "capped_keyword": [
+              26,
+              26,
+              0,
+              0
+            ],
+            "correct": 1027,
+            "corrections_exact": true,
+            "exact": true,
+            "keys": 1,
+            "keyword": [
+              15,
+              12,
+              0,
+              0
+            ],
+            "keyword_reached": true,
+            "plant": 1
+          }
+        ],
+        "label": "TOL_OK",
+        "negative_empty": 4,
+        "negative_keys": 0,
+        "negative_total": 4,
+        "passed": true,
+        "root_pruned": 4368,
+        "root_pruning_rate": 0.9986282578875172,
+        "stage": "PILOT_e1",
+        "words": 4374
+      },
+      {
+        "bound_checks": 1317780,
+        "bound_pruned": 252671,
+        "bound_pruning_rate": 0.1917398958855044,
+        "grades": [
+          {
+            "capped_keyword": [
+              26,
+              26,
+              0,
+              0
+            ],
+            "correct": 1027,
+            "corrections_exact": true,
+            "exact": true,
+            "keys": 1,
+            "keyword": [
+              6,
+              3,
+              0,
+              0
+            ],
+            "keyword_reached": true,
+            "plant": 0
+          },
+          {
+            "capped_keyword": [
+              26,
+              26,
+              0,
+              0
+            ],
+            "correct": 1027,
+            "corrections_exact": true,
+            "exact": true,
+            "keys": 1,
+            "keyword": [
+              15,
+              12,
+              0,
+              0
+            ],
+            "keyword_reached": true,
+            "plant": 1
+          }
+        ],
+        "label": "TOL_SLOW_OR_WALL",
+        "negative_empty": 3,
+        "negative_keys": 0,
+        "negative_total": 4,
+        "passed": false,
+        "root_pruned": 3842,
+        "root_pruning_rate": 0.9456066945606695,
+        "stage": "PILOT_e2",
+        "words": 4063
+      }
+    ]
+  },
+  "proof": "SOUNDNESS1006.md; uncapped complete sets equal1001at every supported error budget",
+  "readable_eye_text": false,
+  "reduced_sets": 16,
+  "start_utc": "2026-11-04T07:31:45+00:00",
+  "total_native_calls": 398,
+  "valid_witnesses": 657
+}

@@ -1,11 +1,9 @@
 # Noita Eye Messages
 
-**Step985: word dragging recovered no complete text; no Eye input was accessed.**
+**Step1006: conflict-directed error correction recovered synthetic puzzles; no readable Eye text appeared.**
 
-All twelve short-rule and alphabet cells are DRAG_EXPLODES at the frozen settings. Starting without an opening, the first dictionary word fills a65,536-state frontier; true openings also encounter frontier or time caps. The program passes complete small-case comparisons against both earlier engines, supplied-component checks and planted faults. No fresh owner gate or Eye run is earned. The [report](notes/CRIB_DRAG_20261103.md), [cell table](results/crib_drag_985_20261103/CELL_TABLE985.json) and [independent recount](results/crib_drag_985_20261103/RECOUNT.json) retain vocabulary coverage, growth curves and the corrected wrong-control adapter with preserved legacy calls.
+The one-error pilot recovered2/2complete texts and rejected all4negatives, pruning99.86%ofkeywords before naming. Two errors also recovered both plants, but one wrong entry capped. The fresh ladder establishes L*(1)=188only at A30; A27's188-letter plants all recover, but one wrong entry remains unresolved. The A30gate recovered3/4exact texts but failed because two matched-null calls capped; no Eye input was accessed. The [report](notes/TOLERANT_BOUND_20261104.md) records the fresh gate, frozen Eye disposition, complete-set proof, negative controls and [separate recount](results/tolerant_bound_1006_20261104/RECOUNT1006.json).
 
-These are bounded synthetic results; the broader cipher families remain open. The owner98% plus proven-equivalence recovery gate is unchanged. Pending handoffs are folded into the ledger with their original limits. Step964’s [published report](notes/B2EYE_JOINTLONG_20261103.md) describes the separate synthetic long-job request; its live job and numerical copy are untouched.
+These bounded results leave the broader puzzle family open. The owner's98%plus proven-equivalence gate is unchanged. Pending lane handoffs are folded into the [ledger](notes/IDEAS.md), with the [research map](research-map.html) updated. Other lanes and the long job are untouched.
 
-[Ledger](notes/IDEAS.md), [research map](research-map.html).
-
-NEXT: Develop exact later-ciphertext look-ahead on fresh synthetic word-drag controls before another gate.
+NEXT: Build a joint free-class prefix bound with reusable conflict cores, then test fresh synthetic wrong entries and matched nulls.
