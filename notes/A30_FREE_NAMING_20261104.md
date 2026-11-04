@@ -2,7 +2,7 @@
 
 No readable Eye text appeared.
 
-Start **2026-11-04T01:06:48+00:00**. Checkpoint **53.091/240 awake minutes**, **57.915/300 conservative machine minutes**. The solver used two worker slots and one library thread each; a brief optional-audit overlap admitted a third own worker, documented in WORKER_DEVIATION993.json and charged an extra 30 machine seconds. All task writes remain local; the joint long job was checked by status only.
+Start **2026-11-04T01:06:48+00:00**. Checkpoint **54.376/240 awake minutes**, **59.200/300 conservative machine minutes**. The solver used two worker slots and one library thread each; a brief optional-audit overlap admitted a third own worker, documented in WORKER_DEVIATION993.json and charged an extra 30 machine seconds. All task writes remain local; the joint long job was checked by status only.
 
 The A30 order is `abcdefghijklmnopqrstuvwxyzäöå `, space last. The port preserves A27 at readers 3a and uses the established 936 spaced readers floor(83a/30) at A30. M61 is conjugated into this chart; CL uses its unchanged rank-route equation on the parameterized bank. A4 has 900, A1 has 360, and CL has 810,000 action keywords. Fully free 83-card naming, exact cribs, legality-only acceptance, no language score, nine 933 reset bodies and packet 92163ee3 remain fixed.
 
