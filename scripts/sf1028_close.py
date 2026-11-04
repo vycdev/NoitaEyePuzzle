@@ -3,7 +3,11 @@ from sf1028_common import *
 from sf1028_menu import parse
 
 def prepare_receipts():
- clock('stage4_close_prepare');p=read(R/'PILOT1028.json');selected=read(R/'PRUNE1028.json')['selected'];gate=read(R/'GATE1028.json')if(R/'GATE1028.json').exists()else dict(arms=[]);eye=read(R/'EYE_RUN1028.json')if(R/'EYE_RUN1028.json').exists()else dict(arms=[])
+ clock('stage4_close_prepare')
+ for name,snapshot in [('GATE1028.json','GATE_BEFORE_CLOSE1028.json'),('EYE_RUN1028.json','EYE_BEFORE_CLOSE1028.json')]:
+  src=R/name;dst=R/snapshot
+  if src.exists()and not dst.exists():dst.write_bytes(src.read_bytes())
+ p=read(R/'PILOT1028.json');selected=read(R/'PRUNE1028.json')['selected'];gate=read(R/'GATE1028.json')if(R/'GATE1028.json').exists()else dict(arms=[]);eye=read(R/'EYE_RUN1028.json')if(R/'EYE_RUN1028.json').exists()else dict(arms=[])
  for A in [27,30]:
   if not any(a['A']==A for a in gate['arms']):gate['arms'].append(dict(A=A,passed=False,status='NOT_RUN_NO_PILOT_QUALIFIED_RUNG'if not selected[str(A)]else'NOT_RUN_TIME_LIMIT',calls=0,remaining_calls=252,plant_passes=None,plants_generated=0,negative_calls=0,negative_empty=0,negative_keys=0,negative_caps=0,keys=0,caps=0))
   if not any(a['A']==A for a in eye['arms']):eye['arms'].append(dict(A=A,rung=selected[str(A)],status='NOT_RUN_GATE_NOT_PASSED'if not next(a for a in gate['arms']if a['A']==A)['passed']else'NOT_RUN_TIME_LIMIT',null_calls=0,null_keys=0,null_caps=0,eye_calls=0,eye_keys=0,eye_caps=0,complete=False,conditioning=False,readable=False))
