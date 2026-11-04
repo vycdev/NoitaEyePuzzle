@@ -125,7 +125,7 @@ def main():
     allcalls=[]; null_checks=[]; physical_survivors=0; equivalence_witnesses=0; grades=[]
     for kind in ['pilot','gate']:
         gen=read(R/f'{kind.upper()}_GENERATED996.json'); seal=read(R/f'{kind.upper()}_OUTPUT_SEAL996.json')
-        assert all(sha(ROOT[s['path']])==s['sha256'] for s in seal['rows'])
+        assert all(sha(ROOT / s['path'])==s['sha256'] for s in seal['rows'])
         recorded=read(R/f'{kind.upper()}996.json'); by_name={g['name']:g for r in recorded['rows'] for g in r['grades']}
         for p in gen['plan']:
             name=p['name']; j=p['proposal']; inp=read(G/'inputs'/f'{name}.json'); z=read(G/'outputs'/f'{name}.json')
@@ -165,7 +165,7 @@ def main():
         assert not z['hits'] and count==c['seed_count'] and c['complete']
         allcalls.append(dict(name=c['name'],kind=c['kind'],proposal=c['proposal'],keys=count,legal=0,seconds=z['seconds']))
     eye_seal=read(R/'EYE_OUTPUT_SEAL996.json')
-    assert all(sha(ROOT[s['path']])==s['sha256'] for s in eye_seal['rows'])
+    assert all(sha(ROOT / s['path'])==s['sha256'] for s in eye_seal['rows'])
     for c in read(R/'CONTROLS996.json')['rows']:
         z=read(G/'outputs'/f'{c["name"]}.json'); a,b=c['range']
         assert z['seed_count']==b-a and sum(z['depth_histogram'].values())==b-a and z['complete']
@@ -180,6 +180,7 @@ def main():
         freeze=read(R/f)
         assert all(sha(ROOT/p)==h for p,h in freeze['files'].items())
         assert all(sha(ROOT/p)==v['sha256'] for p,v in freeze['binaries'].items())
+    assert read(R/'SOURCE_SUPPLEMENT996.json')['label']=='PASS'
     plan=read(R/'GATE_SOURCE_PLAN996.json'); ids=set(plan['excluded_ids']); hashes=set(plan['excluded_hashes'])
     for book in read(R/'GATE_SOURCES996.json')['rows']:
         if 'rejected' in book: continue
