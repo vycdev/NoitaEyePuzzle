@@ -22709,3 +22709,39 @@ The Finnish Kalevala has no line-window tuple matching the full opening tree und
 Report: notes/KALEVALA_TREE_CRIBS_20261104.md. Receipts: results/kalevala_tree_1000_20261104/. Source/menu checkpoint pushed as 19f2ef10c; gate/Eye inadmissibility freeze pushed as 917a68af3. The 98% plus proven-equivalence rule is unchanged; no readable Eye text or new SIGNAL.
 
 NEXT: Develop and validate opening-tree-matched decoys for the frozen English Kalevala menu on fresh synthetic A4/A27 puzzles.
+
+
+# Step 1002 — lane 3 handoff
+
+Fifteen public-domain source proposals were counted in three fixed text representations; six of ninety cells matched the exact opening tree. The English recovery gate passed and its one Eye menu produced no readable text, while two unresolved wrong-entry caps prevented the Finnish menu from advancing.
+
+|Date / Tier / item|Hypothesis and test|Result and numerical scope|Evidence|
+|---|---|---|---|
+|2026-11-04 / Tier1 / 1002-source-tree|Public natural-source tuples under exact R0/R1/R2 and A27/A30, fixed chapter/line starts and 36-fork tree.|UNCLEAR overall; NOTHING for 84 incompatible cells; six compatible, all tier C (R0 2, R1 1, R2 3), A/B zero throughout; positional and distinct totals separately recounted. 15 proposals, nine scoped new.|[Report](../MARATHON72_NATURAL_CRIBS_20261104.md); COUNTS1002|
+|2026-11-04 / Tier1 / 1002-decoys-power|Bijective letter relabellings and seed-assigned natural-source tuples provide tree-matched controls for exact free-naming A4.|CONTROL_PASS for D1 3996/3996 and D2 400/400 exhaustive empty; four truths exact1027/1027. A27 qualifies; A30 remains UNCLEAR with two wrong-real caps, zero wrong/decoy keys and no gate credit. 8392 calls.|POWER1002; REPAIRS1002|
+|2026-11-04 / Tier1 / 1002-owner-Eye|Fresh full-menu A4/A27 gate, then four certified Eye-parent nulls before one frozen 1000-real/1000-D1/100-D2 Eye sweep.|NOTHING for actual menu; gate 4/4; 16,800 calls, 1 positive census cap. Eye/null 10,500 calls, 0 keys, 0 caps, EYE_EMPTY; no readable Eye text or family exclusion.|GATE_RESULT1002; EYE_RESULT1002; RECOUNT1002; AUDIT1002|
+
+NEXT: Freeze 211-character Kanteletar R2 cribs for the A1/A30 consumer and run fresh full-menu power controls.
+
+
+|Date / Tier|Hypothesis|Test|Verdict / numbers|Limits|
+|---|---|---|---|---|
+|2026-11-04 / Tier1 / 1003-copy-lemma|Copied passages may determine a useful middle search chart.|Exact relative-state algebra; 12 reduced cases and 4 full-size true-key plants.|UNCLEAR / COPY_RELATIVE_STATE_ONLY: 691,200 transition checks, 2,448 paired positions; zero absolute naming bindings without entering-state constraints.|Common plaintext is a framing premise; isomorph alone does not establish it.|
+|2026-11-04 / Tier1 / 1003-middle-out|Starting inside copies may let the 151-letter census exhaust.|Exact complete middle-out engine; 12 complete set comparisons, 4 full-size controls, 3 faults; two 995 true-keyword 300 s pilots.|UNCLEAR / MIDDLE_SAME_WALL: 217,021,440 / 270,154,752 nodes; 427,922 / 18 seed completions; 0 reset connections, 0 witnesses. No ladder, gate or Eye run.|Different counters from 995 V3's 284/258 proposals; capped work is UNKNOWN, not exclusion. [Report](../MIDDLE_OUT_FREE_NAMING_20261104.md).|
+
+Starting inside a copied passage produced many local words but did not connect either planted search back to the common reset. No Eye input was read or hashed, and the failed pilot stopped the ladder, owner gate and Eye run.
+
+
+# Step999 lane2 handoff
+
+All 58 tested public state maps require too many different cipher symbols for English or Finnish, and no readable Eye text appeared. The solver and its homophone fallback did not qualify for an Eye run, while the smallest possible number of states remains unresolved.
+
+|Date / Tier / idea|Hypothesis and test|Result / exact scope|Receipt|
+|---|---|---|---|
+|2026-11-04 / Tier1 /999-capacity|Unknown injective substitution selected by58 fixed observable ciphertext histories; exact output-bank capacity.|NOTHING:0/58 Eye maps hold for A27;0/58 for A30. Complete key-independent contradictions for these maps only.|notes/OBSERVABLE_STATE_20261104.md; EYE_LAWS999.json|
+|2026-11-04 / Tier1 /999-free-r|Partition83 predecessor labels into successor banks of size<=A; CP bounds plus frozen maximal-class proof.|UNCLEAR: Eye A27 [21, 23] UNKNOWN; A30 [17, 21] UNKNOWN;16 certified Eye-parent nulls, no certified separation. Nominal proof/model-construction price overrun and partial census preserved.|FREE_R999.json; STAGE1_PRIORITY999.json|
+|2026-11-04 / Tier1 /999-recovery|Unknown row tables by frozen order4 annealing, two plants/two legal nulls per candidate; r2/5/8/12 curves.|0 eligible members; 0 gate plants; 0 owner gates pass; 0 actual Eye searches. Every saved output physically/legal-table replayed.|PILOT999.json; GATE999.json; EYE_RUN999.json; RECOUNT999.json|
+|2026-11-04 / Tier1 /999-homophones|Two disjoint labels per letter per observable state; same pilots and gates.|Capacity holds6/58 English and12/58 Finnish; frozen family representatives tested. No automatic recovery or universal-family exclusion credit.|STATE_MAPS999.json; PILOT999.json|
+|2026-11-04 / Tier1 /999-qualifications|Preserve protocol/input/order exceptions.|Supplementary copy extension locally committed but push rejected before law call: descriptive/uncredited. Original capacity/free law push valid. Initial filename traversal qualified; no private content/hash.|PUSH_ORDER_QUALIFICATION999.json; INPUT_SCOPE999.json|
+
+NEXT: Prove tighter free-map capacity bounds with a compact branch-and-price/set-cover certificate on synthetic83-label packets before another observable-state language-recovery campaign.
