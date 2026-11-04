@@ -23,3 +23,9 @@ MENUS1026 froze before finite plants and was pushed before controls. Effective u
 Stage 1 stopped at **593.119 seconds (9.885 minutes)**. Under the task's explicit fail-any-control rule, Stage 2 pilots and Stage 3 gates/Eye runs are forbidden for this run. The blocker is the mandatory soundness-control stop, not missing code or data. Every rung/alphabet has **0/4 pilot plants run**, no pilot recovery denominator, no pilot keys-per-call observation and no owner-gate credit. Gates: not run. Eye and Eye-parent null calls/keys/caps: **0/0/0**. No actual Eye input was read, hashed or fit. Readable text appeared only in prior exposed synthetic truth controls; no new Eye text appeared.
 
 The remaining receipts separately record all unrun ranges as UNKNOWN. Closeout recount and accounting follow.
+
+Independent closeout recount passes: **30 native calls**, **5 full-size** and **108 reduced** physical witness replays, **6,431 characters**. The latter includes explicitly labeled fault outputs and repeated exposed outputs; none earns recovery credit. The separate enumerator reconstructs all 12 complete sets and verifies that all 12 dropped-inequality complete sets are identical. Every historical pin, frozen menu and consumer hash remains unchanged.
+
+Clock at final receipt generation: **13.427 measured awake minutes**; **15.427 conservatively charged machine minutes**, including two minutes for final Git. No helper or numerical job remains. Staged artifact-budget checks pass; no shared ledger/map build was run. Stage checkpoints are the commits carrying the Stage0 reservation pins, pre-control menu freeze and mandatory-stop control receipt; final closeout is the commit containing this paragraph.
+
+NEXT: Build a fresh reduced physical blank-field control suite with a demonstrably nonredundant whole-field inequality, then validate all three injected faults before a new pilot.
