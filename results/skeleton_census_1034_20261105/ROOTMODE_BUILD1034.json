@@ -1,0 +1,29 @@
+{
+  "binary": {
+    "bytes": 116312,
+    "path": "/Users/vycdev/code/NoitaEyePuzzle-lane3/results/skeleton_census_1034_20261105/generated/root_engine",
+    "sha256": "d04b6ba78fbb23f75cc237d064025b57a4ba88070832be9711c41a92c113cf43"
+  },
+  "compile": "clang++ -O3 -std=c++17 -DROOT_CENSUS1034=1 scripts/sc1034_roots.cpp -o results/skeleton_census_1034_20261105/generated/root_engine",
+  "contradiction_schema": [
+    "keyword_id=u*A+v",
+    "body_zero_based",
+    "position_zero_based",
+    "reason:1nonreader,2binding,3form_fork_transport,4empty_frontier,7injected_unsound"
+  ],
+  "deadline_seconds": 3000,
+  "definition": "For each keyword, repeatedly consume literal letters and already named cards in body order, requiring injective shared naming and the unchanged form/fork/transport relations; then test every simultaneous frontier intersection for nonemptiness without assigning it. No guessed blank letter or name. Survivors are necessary-only, never asserted complete.",
+  "language": false,
+  "naming_branches": false,
+  "parent_source": {
+    "bytes": 20567,
+    "path": "/Users/vycdev/code/NoitaEyePuzzle-lane3/scripts/sf1026_relation.cpp",
+    "sha256": "8a00ea3484b35b00f19e2c82e2aef64c4facc4284e55f09e2ae093bb96783ac6"
+  },
+  "source": {
+    "bytes": 22644,
+    "path": "/Users/vycdev/code/NoitaEyePuzzle-lane3/scripts/sc1034_roots.cpp",
+    "sha256": "b191df81f1ae807102febb138af065c1d39d4af09ca3b5fdb267b62f09e4ad5d"
+  },
+  "speculative_S_J": false
+}
