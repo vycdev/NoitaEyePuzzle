@@ -1,0 +1,7 @@
+# CL short cribs and conflict repair — step 1035
+
+Start 2026-11-04T23:15:25Z. Stage 0 pins and cross-lane source reservation audit are in progress. Only a frozen non-fitting legality census may touch the Eye before a fresh gate passes. At most two numerical workers; task-owned paths only; shared ledgers and protected jobs are untouched.
+
+Stage 0: inherited pins pass; 26,683 committed metadata manifests cover 1004 and 1006–1034 (1009 is supplemented by its source-only inherited pins). Fresh English gate-only books PG56900, PG56902, PG56903 and PG56904 are reserved after the all-lane and pushed-origin audit; no gate plants have been generated. The frozen A27 v3 rules hash is verified through committed SCORER1014 metadata and the copied 1013 equations/model assets, without opening its excluded original path.
+
+CENSUS_PROTOCOL1035 freezes the complete menus before any Eye read: 949 / 920 / 632 deduplicated entries at 16 / 12 / 8 letters per body. Both the 1,534 full-menu entries and 512 two-body entries are truncated and deduplicated at each rung. Nulls run first; the first rung with an Eye survivor is selected. The sole statistical SIGNAL rule is one-sided exact Fisher Eye-over-null survival below .01, also requiring a three-rung Bonferroni adjustment below .01. Dependence among related guesses is disclosed; this is a conservative conditioned-null screen, not an independent-population inference.
