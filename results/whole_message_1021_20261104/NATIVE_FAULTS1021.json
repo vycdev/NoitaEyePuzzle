@@ -1,0 +1,111 @@
+{
+  "checks": 12,
+  "passed": true,
+  "rows": [
+    {
+      "consumer": "tolerant",
+      "faults": {
+        "not_inverted": {
+          "case": 0,
+          "expected_original_sha256": "61c68b3b482f1a6c2a21dc97dbae94c2f99b1558bd475ef4654d029d2915e115",
+          "key_sha256": "df396eda2b55e6319fafc2ddee11c270a5531c1e5d2e38a1f1d9a29691ff483b",
+          "mutant_original_sha256": "1051e100e05a1e6e90c2a8e3f9ca8e9ea58625f2647ba0e7dcfbb9ce07d6eebf",
+          "native_output_sha256": "d9c6929ae19bb8dba4b5046fd65e21a148dab3f4581b3088f832cc333667a495"
+        },
+        "wrong_design": {
+          "case": 0,
+          "expected_original_sha256": "61c68b3b482f1a6c2a21dc97dbae94c2f99b1558bd475ef4654d029d2915e115",
+          "key_sha256": "df396eda2b55e6319fafc2ddee11c270a5531c1e5d2e38a1f1d9a29691ff483b",
+          "mutant_original_sha256": "8ce75428cba5d45f54943ebd042c63fa3d128899b374c68e92ecabe4b0503736",
+          "native_output_sha256": "d9c6929ae19bb8dba4b5046fd65e21a148dab3f4581b3088f832cc333667a495"
+        },
+        "wrong_parameter": {
+          "case": 0,
+          "expected_original_sha256": "61c68b3b482f1a6c2a21dc97dbae94c2f99b1558bd475ef4654d029d2915e115",
+          "key_sha256": "df396eda2b55e6319fafc2ddee11c270a5531c1e5d2e38a1f1d9a29691ff483b",
+          "mutant_original_sha256": "3d41fc9bf97c40ead9ff4432104086fc5bafe8ed07cb2b0326f3311da5645c82",
+          "native_output_sha256": "d9c6929ae19bb8dba4b5046fd65e21a148dab3f4581b3088f832cc333667a495"
+        }
+      }
+    },
+    {
+      "consumer": "relation",
+      "faults": {
+        "not_inverted": {
+          "case": 0,
+          "expected_original_sha256": "2e3d4cac2e88363215605144c52e3f4076fa0f1f88e0952c4b3f57c48c3b4688",
+          "key_sha256": "56513cd9095947b578f44c44df55227c7022e729478ec43ecd5f912446dce73c",
+          "mutant_original_sha256": "9ba17dbb760e39487b82417e38917bd697e3b0b13be0372117f06b5193960592",
+          "native_output_sha256": "140ce2413a7140dbab436719fd6821bb67ffc987d03fb4d3b5243962acc3da69"
+        },
+        "wrong_design": {
+          "case": 0,
+          "expected_original_sha256": "2e3d4cac2e88363215605144c52e3f4076fa0f1f88e0952c4b3f57c48c3b4688",
+          "key_sha256": "56513cd9095947b578f44c44df55227c7022e729478ec43ecd5f912446dce73c",
+          "mutant_original_sha256": "9d1fc44a0c0dfc11d49c861d25a1b7f8a9273d1fbd9f9eed0ab394b1ed93bf46",
+          "native_output_sha256": "140ce2413a7140dbab436719fd6821bb67ffc987d03fb4d3b5243962acc3da69"
+        },
+        "wrong_parameter": {
+          "case": 0,
+          "expected_original_sha256": "2e3d4cac2e88363215605144c52e3f4076fa0f1f88e0952c4b3f57c48c3b4688",
+          "key_sha256": "56513cd9095947b578f44c44df55227c7022e729478ec43ecd5f912446dce73c",
+          "mutant_original_sha256": "c34997c76ab927f1b8a5f8a25b272ca0faeb4bc7483c197603dd4df755a1715a",
+          "native_output_sha256": "140ce2413a7140dbab436719fd6821bb67ffc987d03fb4d3b5243962acc3da69"
+        }
+      }
+    },
+    {
+      "consumer": "LDS",
+      "faults": {
+        "not_inverted": {
+          "case": 0,
+          "expected_original_sha256": "a7000036785fd23c65027df4393c4a1a3ddc3f206df4951b40d0117d1f74c16f",
+          "key_sha256": "3829706acbe90ebdaa15dd0825b54aae18ba9b86086886aa22c6ff83002fc5cc",
+          "mutant_original_sha256": "5cf5afb94c184d0ab5eca8c4e1605b8b7573e90a8ee1b92c8d7fae8961e0e7ff",
+          "native_output_sha256": "455393f623af45feec94717813141cdf98cfb40c99736db4fc0cee8b6b77ebb4"
+        },
+        "wrong_design": {
+          "case": 0,
+          "expected_original_sha256": "a7000036785fd23c65027df4393c4a1a3ddc3f206df4951b40d0117d1f74c16f",
+          "key_sha256": "3829706acbe90ebdaa15dd0825b54aae18ba9b86086886aa22c6ff83002fc5cc",
+          "mutant_original_sha256": "3b2733822731d60b364db2e8e7be2784f4732feb36b218a8ed8d2c722137e6cf",
+          "native_output_sha256": "455393f623af45feec94717813141cdf98cfb40c99736db4fc0cee8b6b77ebb4"
+        },
+        "wrong_parameter": {
+          "case": 0,
+          "expected_original_sha256": "a7000036785fd23c65027df4393c4a1a3ddc3f206df4951b40d0117d1f74c16f",
+          "key_sha256": "3829706acbe90ebdaa15dd0825b54aae18ba9b86086886aa22c6ff83002fc5cc",
+          "mutant_original_sha256": "a73ce51ce3b2b05ae69bc79d48acaefbca0eedcc2a4ec250b8c4015766300397",
+          "native_output_sha256": "455393f623af45feec94717813141cdf98cfb40c99736db4fc0cee8b6b77ebb4"
+        }
+      }
+    },
+    {
+      "consumer": "ANNEAL",
+      "faults": {
+        "not_inverted": {
+          "case": 0,
+          "expected_original_sha256": "bbfa25dfcf86acb474500699d8e21ccf116f71b9bad3d0c3dba112a80bde1968",
+          "key_sha256": "6c8be791bf838f5b0923481c832e4307dbd0ba351bf4d67b02cc5d6bb6f87482",
+          "mutant_original_sha256": "cab9d510d3ce8fcb267cffe056205211243768b6d262828196ebfa42ebc17299",
+          "native_output_sha256": "88f797bf61596a10f289b1a834f20c59f8f0448efd5475df7770d102de351a5e"
+        },
+        "wrong_design": {
+          "case": 0,
+          "expected_original_sha256": "bbfa25dfcf86acb474500699d8e21ccf116f71b9bad3d0c3dba112a80bde1968",
+          "key_sha256": "6c8be791bf838f5b0923481c832e4307dbd0ba351bf4d67b02cc5d6bb6f87482",
+          "mutant_original_sha256": "b31f13f2c8e3f13666ad0ad5c25db236974b262d001c8b02a47e76cf4d5cbe6c",
+          "native_output_sha256": "88f797bf61596a10f289b1a834f20c59f8f0448efd5475df7770d102de351a5e"
+        },
+        "wrong_parameter": {
+          "case": 0,
+          "expected_original_sha256": "bbfa25dfcf86acb474500699d8e21ccf116f71b9bad3d0c3dba112a80bde1968",
+          "key_sha256": "6c8be791bf838f5b0923481c832e4307dbd0ba351bf4d67b02cc5d6bb6f87482",
+          "mutant_original_sha256": "67f08fd05e86bd96799b6bae84d7f0661e2aeed07ee9bf2bd79ac295fe24a136",
+          "native_output_sha256": "88f797bf61596a10f289b1a834f20c59f8f0448efd5475df7770d102de351a5e"
+        }
+      }
+    }
+  ],
+  "scope": "Each fault changes actual saved native complete-witness original text relative to independent physical positions-of-cards decode plus correct inverse. B2 external-boundary15th check remains in CONTROLS1021."
+}

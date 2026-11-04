@@ -51,7 +51,7 @@ def main():
             bad=next(x for x in menu()if x['id']==wrongs[sid]);wrong=known(padded,SHAPE,bad)
             tag=f'{sid}_p{i}'
             packet=dict(A=A,ciphertext=ct,front_crib=crib,mapped_crib=aware,wrong_parameter_crib=wrong,
-                exact_front151=[r[:n]for r,n in zip(original,OPEN)],
+                exact_front151=[r[:n]for r,n in zip(original,OPEN)],exact_original188=[r[:n]for r,n in zip(original,SHAPE)],
                 exact_mapped151=known(original,OPEN,s),spec=s,seed=seed,book=book['book'],kind='plant')
             ap=G/'answers'/(tag+'.json');ip=G/'inputs'/(tag+'.json');write(ap,ans);write(ip,packet)
             plans.append(dict(tag=tag,A=A,design=sid,packet_sha256=sha(ip),answer_sha256=sha(ap)))
