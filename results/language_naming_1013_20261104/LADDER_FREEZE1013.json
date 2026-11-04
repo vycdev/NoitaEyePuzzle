@@ -1,0 +1,66 @@
+{
+  "arms": [
+    1,
+    2
+  ],
+  "cap_native_seconds": 300,
+  "cell_rule": "at least3of4positives and every required negative exhaustiveEMPTY; negative caps fail;0xwrong cribs are N/A because no crib is supplied",
+  "characters": [
+    151,
+    74,
+    0
+  ],
+  "deadline_utc": "2026-11-04T14:48:01+00:00",
+  "futility": "Frozen decisive-failure stop: after2failed positives, or any failed required negative, the cell cannot pass3/4-plus-all-negatives. Remaining prespecified calls are NOT_RUN_FUTILITY, never EMPTY. Four plant inputs are generated regardless. This is a verdict-complete early stop, not full-grid coverage.",
+  "keyword": "all A4 pairs, numeric order, free83-card naming",
+  "limit": 1,
+  "negatives_per_alphabet_rung": {
+    "structural_nulls": 2,
+    "wrong_cribs": 4
+  },
+  "plants_per_alphabet": 4,
+  "positive_rule": ">=98%correct and every residual in leading-reset-symbol class with both complete legal keys re-encrypting all ciphertext; unique-text models require exact",
+  "reuse": "same8fresh plants paired across arms/rungs, no across-rung independence claim",
+  "seed_key": "1013032000+100alphabet_index+plant",
+  "seed_null": "1013039000+100alphabet_index+10rung+null",
+  "seed_search": "1013034000+1000arm+100alphabet_index+10rung+plant",
+  "seed_source": "1013031000+100alphabet_index+plant",
+  "seed_wrong": "1013033000+100alphabet_index+plant",
+  "selection": "first complete emitted physical witness",
+  "shapes": [
+    [
+      24,
+      24,
+      24,
+      5,
+      9,
+      5,
+      20,
+      20,
+      20
+    ],
+    [
+      12,
+      12,
+      12,
+      2,
+      4,
+      2,
+      10,
+      10,
+      10
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  ],
+  "time_stop": "Do not start a call unless its300s cap plus60s overhead fits the150-minute stage3 deadline; remaining cells NOT_RUN_TIME_LIMIT."
+}
