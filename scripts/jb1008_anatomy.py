@@ -16,7 +16,7 @@ def main():
   groups[stage].append(s)
   if s['status']=='UNKNOWN':
    ks=[json.loads(x)for x in(G/'outputs'/(name+'.jsonl')).read_text().splitlines()if '"keyword_stats"'in x]
-   k=ks[-1];caps.append(dict(call=name,A=s['A'],e=s['e'],last=k,summary={t:s[t]for t in ['masks','oracles','nodes','naming_entries','joint_checks','joint_pruned','joint_root_beyond_interval','joint_states','joint_seconds','joint_reuses']},reason='The exact joint crib forest admits a common partial naming and per-path letter choices. The remaining capped work expands or exhausts latent suffix naming, or enumerates optional correction masks after emitted witnesses; joint crib feasibility alone cannot refute legal crib prefixes.'))
+   k=ks[-1];caps.append(dict(call=name,A=s['A'],e=s['e'],last=k,summary={t:s[t]for t in ['masks','oracles','nodes','naming_entries','joint_checks','joint_pruned','joint_root_beyond_interval','joint_states','joint_seconds','joint_reuses']},reason=('A joint crib prefix reached latent suffix naming. The cap leaves its naming subtree or optional correction-mask enumeration unexhausted; crib feasibility alone cannot refute it.'if k['nodes']else'The call remains a timing UNKNOWN during joint queries or correction masks. Internal forest expiry is admission to fallback, not a certificate of joint feasibility or infeasibility.')))
  out={}
  for group,ss in groups.items():
   kk=[json.loads(x)for s in ss for x in(G/'outputs'/(s['name']+'.jsonl')).read_text().splitlines()if '"keyword_stats"'in x]

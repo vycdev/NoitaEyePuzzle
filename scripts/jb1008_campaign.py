@@ -58,6 +58,7 @@ def pilot():
   for j in jobs:
    s,h=call(j['name'],27,j['ct'],j['crib'],e=e,orth=True,cap=60);results.append(dict(kind=j['kind'],plant=j['plant'],**s))
   result=grade(stage,jobs,results);allresults.append(result);clock(f'stage3_e{e}_checkpoint',passed=result['passed'],exact=sum(g['exact']for g in result['grades']),negative_empty=result['negative_empty'],root_pruning_rate=result['root_pruning_rate'])
- write(R/'PILOT1008.json',dict(label='JOINT_OK'if any(x['passed']for x in allresults)else'NO_JOINT_OK_RUNG',rungs=[{k:v for k,v in x.items()if k!='calls'}for x in allresults],passing_e=[e for e,x in zip([1,2],allresults)if x['passed']]))
+ cap=read(R/'CAP_PILOT1008.json');resolved=sum(x['kind']=='MASK'and x['old_hits']==0 and x['status']=='EMPTY'for x in cap['calls']);powerless=resolved==0 and not allresults[0]['passed']
+ write(R/'PILOT1008.json',dict(label='JOINT_POWERLESS'if powerless else'JOINT_OK'if any(x['passed']for x in allresults)else'NO_JOINT_OK_RUNG',mask_negatives_resolved=resolved,joint_powerless=powerless,rungs=[{k:v for k,v in x.items()if k!='calls'}for x in allresults],passing_e=[e for e,x in zip([1,2],allresults)if x['passed']]))
  clock('stage3_pilot_checkpoint',passing_e=[e for e,x in zip([1,2],allresults)if x['passed']])
 if __name__=='__main__':pilot()

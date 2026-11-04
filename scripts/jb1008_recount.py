@@ -13,6 +13,66 @@ def parse_input(p):
 def pcost(x,y,A,orth):
  alpha=ABC[A];groups=['vw','ck']+(['aäå','oö']if A==30 else[])
  return int(x!=y and(not orth or not any(alpha[x]in g and alpha[y]in g for g in groups)))
+def eye_coverage(logged):
+ if not(R/'EYE_ACCESS1008.json').exists():return dict(status='NOT_RUN',raw_reads=0)
+ from jb1008_campaign import menus,crib,PAIRS,null904
+ access=read(R/'EYE_ACCESS1008.json');assert access['raw_reads']==1
+ assert sha(G/'EYE_INPUT1008.json')==read(R/'EYE_INPUT_SEAL1008.json')['sha256']
+ ct=read(G/'EYE_INPUT1008.json')['ciphertext'];allowed=read(R/'GATE_RESULT1008.json')['authorized'];f=read(R/'FREEZE1008.json');arms=read(R/'EYE_RESULT1008.json')['arms'];out=[]
+ for j,A in enumerate([27,30]):
+  ss=[s for s in logged if s['name'].startswith(f'EYE_A{A}_')]
+  if not ss:continue
+  assert A in allowed;e=next(c['e']for c in f['cells']if c['A']==A);real,decoy=menus(A);nulls=[];expected=[]
+  for i in range(4):
+   n,cert=null904(ct,1008900000+4*j+i);assert n is not None
+   assert cert['null_sha256']==read(R/f'EYE_NULL_CERTIFICATES1008_{A}.json')[i]['null_sha256'];nulls.append(n)
+   expected += [f'EYE_A{A}_null{i}_m{k:04d}'for k in random.Random(1008910000+100*j+i).sample(range(len(real)),100)]
+  ns=[s for s in ss if '_null'in s['name']];assert [s['name']for s in ns]==expected[:len(ns)]
+  actual=[s for s in ss if '_null'not in s['name']]
+  if actual:assert len(ns)==400 and all(s['status']=='EMPTY'for s in ns)and all('_null'in s['name']for s in ss[:400])
+  menu_names=[f'EYE_A{A}_real_m{k:04d}'for k in range(len(real))]+[f'EYE_A{A}_decoy_m{k:04d}'for k in range(len(decoy))]
+  assert [s['name']for s in actual]==menu_names[:len(actual)]
+  for s in ss:
+   d=parse_input(G/'inputs'/(s['name']+'.in'));m=re.fullmatch(r'EYE_A\d+_(null\d|real|decoy)_m(\d+)',s['name']);kind,k=m[1],int(m[2])
+   assert d['A']==A and d['e']==e and d['orth']==1 and d['cap']==60 and d['fixed']==[-1]*83 and d['dom']==[list(range(A)),list(range(A)),[0],[0]]
+   assert d['crib']==crib((decoy if kind=='decoy'else real)[k],A)
+   assert d['ct']==(nulls[int(kind[-1])]if kind.startswith('null')else ct)
+  arm=next(a for a in arms if a['A']==A)
+  for kind in['real','decoy','null']:
+   zz=[s for s in ss if ('_null'in s['name']if kind=='null'else'_'+kind+'_'in s['name'])];assert arm[kind+'_calls']==len(zz)and arm[kind+'_keys']==sum(s['hits']for s in zz)
+  out.append(dict(A=A,null_calls=len(ns),menu_calls=len(actual),all_packet_crib_null_order_checks=True))
+ result=dict(status='PASS',raw_reads=1,arms=out);write(R/'EYE_COVERAGE1008.json',result);return result
+def pilot_alternatives():
+ alternatives=[]
+ for e in[1,2]:
+  p=R/f'PILOT_e{e}_RESULT1008.json'
+  if not p.exists():continue
+  for grade in read(p)['grades']:
+   if grade['exact']or not grade['keys']:continue
+   i=grade['plant'];name=f'PILOT_e{e}_p{i}';d=parse_input(G/'inputs'/(name+'.in'));ans=read(G/'answers'/f'PILOT_e{e}_{i}.json')
+   hs=sorted([json.loads(line)for line in(G/'outputs'/(name+'.jsonl')).read_text().splitlines()if '"q"'in line],key=lambda h:(h['w'],h['q']));h=hs[0]
+   assert encrypt('M61_A4',h['w'],h['q'],h['text'],27)==encrypt('M61_A4',ans['w'],ans['q'],ans['text'],27)==d['ct']
+   residual=[[b,t,a,z]for b,(x,y)in enumerate(zip(ans['text'],h['text']))for t,(a,z)in enumerate(zip(x,y))if a!=z];assert 1027-len(residual)==grade['correct']
+   alternatives.append(dict(e=e,plant=i,correct=grade['correct'],residual=residual,ciphertext_equivalence_certified=True,planted_key_sha256=digest([ans['w'],ans['q']]),selected_key_sha256=digest([h['w'],h['q']]),ciphertext_sha256=digest(d['ct']),exact_pilot_credit=False,rule='The pilot explicitly requires exact text and corrections; a98%equivalent alternative does not qualify that rung.'))
+ write(R/'PILOT_EQUIVALENCE1008.json',dict(alternatives=alternatives,posthoc_diagnostic_only=True,grades_unchanged=True))
+def ladder_alternatives():
+ alternatives=[]
+ if not(R/'LADDER1008.json').exists():return
+ for cell in read(R/'LADDER1008.json')['cells']:
+  A,e=cell['A'],cell['e'];tag=f'LAD_A{A}_L188_e{e}'
+  for grade in cell.get('grades',[]):
+   i=grade['plant'];ans=read(G/'answers'/f'{tag}_{i}.json')
+   for suffix,seconds in[('',60),('_report300',300)]:
+    name=f'{tag}_p{i}'+suffix;op=G/'outputs'/(name+'.jsonl')
+    if not op.exists():continue
+    hs=sorted([json.loads(line)for line in op.read_text().splitlines()if '"q"'in line],key=lambda h:(h['w'],h['q']))
+    if not hs or hs[0]['text']==ans['text']:continue
+    h=hs[0];d=parse_input(G/'inputs'/(name+'.in'))
+    assert sorted(ans['q'])==sorted(h['q'])==list(range(83))and all(0<=x<A for x in ans['w'][:2])and ans['w'][2:]==[0,0]
+    assert encrypt('M61_A4',h['w'],h['q'],h['text'],A)==encrypt('M61_A4',ans['w'],ans['q'],ans['text'],A)==d['ct']
+    residual=[[b,t,a,z]for b,(x,y)in enumerate(zip(ans['text'],h['text']))for t,(a,z)in enumerate(zip(x,y))if a!=z]
+    alternatives.append(dict(A=A,e=e,plant=i,cap_seconds=seconds,correct=1027-len(residual),residual=residual,ciphertext_equivalence_certified=True,planted_key_sha256=digest([ans['w'],ans['q']]),selected_key_sha256=digest([h['w'],h['q']]),ciphertext_sha256=digest(d['ct']),exact_ladder_credit=False,posthoc98_rule_credit=False))
+ write(R/'LADDER_EQUIVALENCE1008.json',dict(alternatives=alternatives,posthoc_diagnostic_only=True,grades_unchanged=True))
 def main():
  clock('stage7_recount_before');logged=[json.loads(x)for x in(G/'calls1008.jsonl').read_text().splitlines()];by={x['name']:x for x in logged};assert len(by)==len(logged)
  meta={Path(x['output']).stem:x for x in read(R/'REPLAYS1008.json')};rows=[];witnesses=[];counts=collections.Counter();chars=valid=faultw=0;native=0
@@ -65,11 +125,13 @@ def main():
    except json.JSONDecodeError:assert line==op.read_text().splitlines()[-1]
   hh=[h for h in rr if 'q'in h]
   for h in hh:
-   assert sorted(h['q'])==list(range(83))and encrypt('M61_A4',h['w'],h['q'],h['text'],d['A'])==d['ct']
+   assert sorted(h['q'])==list(range(83))and all(w in dm for w,dm in zip(h['w'],d['dom']))and all(f<0 or f==q for f,q in zip(d['fixed'],h['q']))and encrypt('M61_A4',h['w'],h['q'],h['text'],d['A'])==d['ct']
    err=[sum(pcost(x,h['text'][b][t],d['A'],d['orth'])for t,x in enumerate(c))for b,c in enumerate(d['crib'])];assert max(err,default=0)<=d['e']
-   partial_witnesses+=1;chars+=sum(map(len,h['text']));witnesses.append(dict(call=ip.stem,development_only=True,key=dict(w=h['w'],q=h['q']),text=h['text'],path_paid=err))
+   cc=[[b,t,x,h['text'][b][t],pcost(x,h['text'][b][t],d['A'],d['orth'])]for b,c in enumerate(d['crib'])for t,x in enumerate(c)if x!=h['text'][b][t]]
+   if d['e']or d['orth']:assert cc==h['corrections']and err==h['errors']
+   partial_witnesses+=1;chars+=sum(map(len,h['text']));witnesses.append(dict(call=ip.stem,development_only=True,key=dict(w=h['w'],q=h['q']),text=h['text'],path_paid=err,corrected_crib=cc))
   interrupted.append(dict(name=ip.stem,status='INTERRUPTED_DEVELOPMENT_NO_CREDIT',witnesses=len(hh),input_sha256=sha(ip),output_sha256=sha(op)))
  write(G/'CORRECTED_WITNESSES1008.json',witnesses);write(G/'CALL_RECOUNT1008.json',rows+interrupted)
- out=dict(status='PASS',total_native_calls=len(rows)+len(interrupted),completed_native_calls=len(rows),interrupted_development_calls=len(interrupted),logged_calls=len(by),stage0_calls=len(meta),stage_counts=dict(counts),valid_physically_reencrypted_witnesses=valid,development_partial_physical_witnesses=partial_witnesses,physical_characters=chars,intentional_budget_invalid_fault_witnesses=faultw,pins_unchanged=len(pins),seals_verified=seals,planned_unrun=unrun,caps=sum(x['status']=='UNKNOWN'for x in rows),native_search_seconds=native,logged_wall_seconds=sum(x['wall_seconds']for x in logged),logged_cpu_seconds=sum(x['cpu_seconds']for x in logged),all_calls_accounted=True,all_witnesses_physically_checked=True,call_inventory_sha256=sha(G/'CALL_RECOUNT1008.json'),witness_packet_sha256=sha(G/'CORRECTED_WITNESSES1008.json'))
- write(R/'RECOUNT1008.json',out);clock('stage7_recount_checkpoint',calls=len(rows),witnesses=valid)
+ out=dict(status='PASS',total_native_calls=len(rows)+len(interrupted),completed_native_calls=len(rows),interrupted_development_calls=len(interrupted),logged_calls=len(by),stage0_calls=len(meta),stage_counts=dict(counts),valid_physically_reencrypted_witnesses=valid+partial_witnesses,accepted_model_witnesses=valid,development_partial_physical_witnesses=partial_witnesses,physical_characters=chars,intentional_budget_invalid_fault_witnesses=faultw,pins_unchanged=len(pins),seals_verified=seals,planned_unrun=unrun,caps=sum(x['status']=='UNKNOWN'for x in rows),native_search_seconds=native,logged_wall_seconds=sum(x['wall_seconds']for x in logged),logged_cpu_seconds=sum(x['cpu_seconds']for x in logged),all_calls_accounted=True,all_witnesses_physically_checked=True,eye_coverage=eye_coverage(logged),call_inventory_sha256=sha(G/'CALL_RECOUNT1008.json'),witness_packet_sha256=sha(G/'CORRECTED_WITNESSES1008.json'))
+ pilot_alternatives();ladder_alternatives();write(R/'RECOUNT1008.json',out);clock('stage7_recount_checkpoint',calls=len(rows),witnesses=valid)
 if __name__=='__main__':main()
