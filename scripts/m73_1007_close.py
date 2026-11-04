@@ -29,19 +29,19 @@ def main():
     actual_nominal=sum(x.get('nominal_keys',0)for x in eyes.values());reads='No readable Eye text appeared.'if not ekeys else'An actual legal Eye candidate appeared; see EYE_WITNESSES1007 and its separate-code review.'
     table=['|Proposal|Scope|Screen|Pilot|Gate|Eye/final verdict|','|---|---|---|---|---|---|']
     for r in verdicts:table.append(f'|{r["id"]}|{r["novelty"]}|{r["screen"]}|{r["pilot"]}|{r["gate"]}|{r["verdict"]}|')
-    physical=['|Proposal|Copies /18, plants0/1|Labels, plants0/1|Pearson, plants0/1|Failed properties|','|---|---|---|---|---|']
+    physical=['|Proposal|Copies per plant (of 18)|Labels per plant|Pearson per plant|Failed properties|','|---|---|---|---|---|']
     for j,s in sorted(screen.items()):
-        fs=[p['facts']for p in s['plants']];physical.append(f'|{props[j]["id"]}|{fs[0]["copies"]}/{fs[1]["copies"]}|{fs[0]["labels"]}/{fs[1]["labels"]}|{fs[0]["pearson"]:.3f}/{fs[1]["pearson"]:.3f}|{", ".join(s["failed_properties"])or"none"}|')
+        fs=[p['facts']for p in s['plants']];physical.append(f'|{props[j]["id"]}|{fs[0]["copies"]}, {fs[1]["copies"]}|{fs[0]["labels"]}, {fs[1]["labels"]}|{fs[0]["pearson"]:.3f}, {fs[1]["pearson"]:.3f}|{", ".join(s["failed_properties"])or"none"}|')
     note=f'''# Marathon73: bounded-key decode attacks, step1007, lane2
 
 {reads} The single earned Eye call for each of {neye} mechanisms
-returned {ekeys} legal keys, covering{actual_nominal:,} nominal complete-key
+returned {ekeys} legal keys, covering {actual_nominal:,} nominal complete-key
 tuples in total. All {4*neye} actual-parent null calls were complete and empty.
 These are finite exact-model results, not a broad family exclusion, recovered
 Eye source, independent cipher SIGNAL or Tier2 promotion.
 
 Start: {START.isoformat()}. At the report checkpoint: {account['awake_seconds']/60:.3f}
-awake minutes and{account['conservative_machine_seconds']/60:.3f}conservative
+awake minutes and {account['conservative_machine_seconds']/60:.3f} conservative
 machine minutes, including a 300 second allowance for short overlapping helper
 work. At most two active workers; the main census is serial. Clock basis is
 UTC elapsed on the owner-declared never-sleep Mac, with native monotonic call
@@ -58,6 +58,9 @@ Stage 0 pinned the 959 builder code and FRAMING_SOUND receipt; its separate
 NULLS_SOUND companion metadata receipts are recorded in the later
 PINS_NULL_EVIDENCE_ADDENDUM before Eye access. The initial pin receipt is
 preserved; no builder, null law or frozen setting changed.
+A later synthetic-only supplement reuses that 996 case and replays the second
+plant and both nulls, covering the full exposed two-plant/two-null pilot pair.
+All four exact key sets match; it earns no fresh gate credit or extra Eye run.
 
 Four previously unused reasoning roles of this executor are orthodontic
 archwire technician, polymer extrusion die toolmaker, numismatic die-link
@@ -142,7 +145,7 @@ were never opened; undisclosed uncommitted choices cannot be audited.
 Books are shared across mechanisms with distinct frozen seeds; no
 across-mechanism book independence is claimed.
 
-{ngate}/6 gates pass, with {sum(g['qualifies']for g in ggrades)}/24qualifying
+{ngate}/6 gates pass, with {sum(g['qualifies']for g in ggrades)}/24 qualifying
 and {sum(g['exact']for g in ggrades)}/24 exact plaintexts. Selected character
 counts range {min(gatecorrect)}–{max(gatecorrect)}/1027. All {null_count} matched
 gate nulls have {nullkeys} legal keys. Every selected residual has an explicit
@@ -162,7 +165,7 @@ unsubmitted, because the explicit maximum six gates binds.
 The separate-code recount is PASS: {recount['all_search_calls']} search calls,
 {recount['census_calls']} complete-domain/control censuses,
 {recount['physical_witnesses_reencrypted']} physically re-encrypted witness
-instances, {recount['source_characters_replayed']} literal source characters,
+instances, {recount['source_characters_replayed']:,} literal source characters,
 and {recount['null_certificates']} null certificates. Caps: {recount['caps']}.
 It rebuilds every screen/statistic, finite-set result, source window, fault,
 qualification, retained coverage count and output seal. It does not launch
@@ -185,7 +188,7 @@ Push conflicts were handled by rebasing onto shared main. All bulk/temp/cache
 writes are repository-local; no private fixture/historical Eye answer, game,
 save, login, package install, external post/contact, unrelated-process action,
 power/event log or persistent setting change occurred. All helpers completed.
-Generated bulk has {len(bulk)} files/{sum(x['bytes']for x in bulk)} bytes in the
+Generated bulk has {len(bulk)} files/{sum(x['bytes']for x in bulk):,} bytes in the
 ignored manifest. REPRODUCE1007 documents the tested preparation helper and
 optional exposed synthetic replay, never an Eye rerun.
 
@@ -196,6 +199,7 @@ NEXT: Build and gate an AFF quotient decoder over six paid non-cubic output char
     handoff=['# Step1007 Tier1 rows — lane2','',summary,'','|Tier|ID|Puzzle hypothesis / finite scope|Verdict|Receipt|','|---|---|---|---|---|']
     for v in verdicts:handoff.append(f'|1|1007/{v["id"]}|{v["title"]}; {v["novelty"]}; frozen bounded-key A27/933 numeric chart, no crib.|{v["verdict"]}; failed screen properties: {", ".join(v["failed"])or"none"}.|notes/MARATHON73_DECODE_ATTACKS_20261104.md; results/marathon73_1007_20261104/VERDICTS1007.json|')
     handoff+=['','NEXT: Build and gate an AFF quotient decoder over six paid non-cubic output charts.']
+    (ROOT/'notes/pending').mkdir(parents=True,exist_ok=True)
     (ROOT/'notes/pending/step1007_IDEAS_ROWS.md').write_text('\n'.join(handoff)+'\n')
     clock('stage5_report_and_handoff_checkpoint',gate_passes=ngate,eye_runs=neye,eye_keys=ekeys)
 if __name__=='__main__':stage('stage5_close_artifacts',main)

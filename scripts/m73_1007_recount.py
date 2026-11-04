@@ -27,6 +27,16 @@ def decode(j,key,ct):
     return out
 def lcp(a,b):return next((i for i,(x,y)in enumerate(zip(a,b))if x!=y),min(len(a),len(b)))
 def kernel(xs):return [[i for i,x in enumerate(xs)if x==y]for y in xs]
+def square996(key,cipher):
+    m=1+key//6889;q=key//83%83;b=key%83;text=[]
+    for row in cipher:
+        x=q;body=[]
+        for y in row:
+            z=pow((y-b)%83,55,83);step=(z-x)*pow(m,-1,83)%83;admitted=[a for a in range(27)if(a+1)**2%83==step]
+            assert len(admitted)==1;a=admitted[0];assert ((x+m*(a+1)**2)%83)**3%83==(y-b)%83
+            body.append(a);x=z
+        text.append(body)
+    return text
 def facts(ct,src):
     hist=[sum(row.count(x)for row in ct)for x in range(83)]
     numerator=sum((83*z-1027)**2 for z in hist)//83
@@ -231,17 +241,16 @@ def main():
     assert at==len(args)and replay991('M61_A4',h['w'],h['q'],h['text'],ct)==1027;witnesses+=1
     ct=read(ROOT/'results/marathon71_996_20261104/generated/inputs/pilot_00_0.json')['ciphertext'];oldhits=read(R/'REPLAY1007.json')['pilot996']['keys']
     for key in oldhits:
-        m=1+key//6889;q=key//83%83;b=key%83;text=[]
-        for row in ct:
-            x=q;body=[]
-            for y in row:
-                z=pow((y-b)%83,55,83);step=(z-x)*pow(m,-1,83)%83;admitted=[a for a in range(27)if(a+1)**2%83==step]
-                assert len(admitted)==1;a=admitted[0];assert ((x+m*(a+1)**2)%83)**3%83==(y-b)%83
-                body.append(a);x=z
-            text.append(body)
-        witnesses+=1
+        square996(key,ct);witnesses+=1
+    supplement=read(R/'REPLAY996_COHORT_ADDENDUM1007.json');assert supplement['label']=='PASS'and supplement['additional_calls']==3
+    for r in supplement['rows']:
+        assert sha(ROOT/r['path'])==r['sha256'];z=read(ROOT/r['path']);assert z['complete']and sum(z['depth_histogram'].values())==82*83**2
+        old=ROOT/'results/marathon71_996_20261104/generated';ct=read(old/'inputs'/f'{r["name"]}.json')['ciphertext'];hist=read(old/'outputs'/f'{r["name"]}.json')
+        assert z['keys']==hist['hits']and sha(old/'outputs'/f'{r["name"]}.json')==z['historical_output_sha256']
+        for h in z['witnesses']:
+            text=square996(h['key'],ct);assert digest(text)==h['plaintext_sha256'];witnesses+=1
     summary={kind:dict(calls=sum(c['kind']==kind for c in calls),nominal_keys=sum(c['nominal_keys']for c in calls if c['kind']==kind),accounted=sum(c['accounted']for c in calls if c['kind']==kind),legal=sum(c['legal']for c in calls if c['kind']==kind))for kind in sorted({c['kind']for c in calls})}
     ncontig=len(controls['contiguous_key_sets'])+len(r4controls['finite_sets'])+4
-    write(R/'RECOUNT1007.json',dict(label='PASS',census_calls=len(calls),contiguous_brute_calls=ncontig,fixed_key_mutant_brute_calls=8,historical_replay_search_calls=2,all_search_calls=len(calls)+ncontig+8+2,explicit_producer_codec_verifications=87+sum(c['returned_witnesses']for c in recorded),by_kind=summary,calls=calls,screen_replays=screen,source_characters_replayed=source_chars,physical_witnesses_reencrypted=witnesses,injected_faults_rebuilt=faults,null_certificates=len(nulls),synthetic_grades=grades,gate_count=len(read(R/'GATE1007.json')['rows']),eye_calls=eye['actual_calls'],eye_keys=eye['actual_keys'],caps=sum(not c['complete']for c in calls),scope='All production census/finite-control/historical-replay search calls; separate audit oracle computations add no coverage. Separate literal encoders, source-window replay, saved full-domain block accounting, exact finite-domain oracle sets, seal order and null certificates. No additional Eye key search, decode, source scan or scoring. Same author, no independent human audit. Failed prepilot set retained and not credited.'))
+    write(R/'RECOUNT1007.json',dict(label='PASS',census_calls=len(calls),contiguous_brute_calls=ncontig,fixed_key_mutant_brute_calls=8,historical_replay_search_calls=5,all_search_calls=len(calls)+ncontig+8+5,explicit_producer_codec_verifications=87+sum(c['returned_witnesses']for c in recorded),by_kind=summary,calls=calls,screen_replays=screen,source_characters_replayed=source_chars,physical_witnesses_reencrypted=witnesses,injected_faults_rebuilt=faults,null_certificates=len(nulls),synthetic_grades=grades,gate_count=len(read(R/'GATE1007.json')['rows']),eye_calls=eye['actual_calls'],eye_keys=eye['actual_keys'],caps=sum(not c['complete']for c in calls),scope='All production census/finite-control/historical-replay search calls; separate audit oracle computations add no coverage. Separate literal encoders, source-window replay, saved full-domain block accounting, exact finite-domain oracle sets, seal order and null certificates. No additional Eye key search, decode, source scan or scoring. Same author, no independent human audit. Failed prepilot set retained and not credited.'))
     print('RECOUNT PASS',len(calls),'census calls',witnesses,'reencrypted witnesses',flush=True)
 if __name__=='__main__':stage('stage5_separate_code_recount',main)
