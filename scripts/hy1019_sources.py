@@ -16,14 +16,14 @@ def metadata(obj):
    hashes.update(re.findall(r'(?<![0-9a-f])[0-9a-f]{64}(?![0-9a-f])',z));ids.update(map(int,re.findall(r'(?:/ebooks/|/epub/|(?:text|pg|A27_|A30_))(\d{3,6})',z)))
  walk(obj);return ids,hashes
 
-def inventory():
+def inventory(tag=""):
  ids=set();hashes=set();rows=[];roots=[]
  for root in[LANE1,LANE2,ROOT]:
   head=subprocess.check_output(['git','rev-parse','HEAD'],cwd=root,text=True).strip();roots.append(dict(root=str(root),commit=head))
   patterns=['results/*/SOURCE*.json','results/*/*SOURCE*.json','results/*/BOOK*.json','results/*/*BOOK*.json','results/*/*RESERV*.json','results/*/*FREEZE*.json','results/*/MODELS*.json','results/*/FRESHNESS*.json']
   paths=sorted(set(subprocess.check_output(['git','ls-files',*patterns],cwd=root,text=True).splitlines()))
   paths=[p for p in paths if len(Path(p).parts)==3 and not any(x in p for x in ['jl964','joint_long_964','hybrid_naming_1019_'])]
-  write(G/f'reservation_allowlist_{root.name}.json',dict(root=str(root),head=head,paths=paths,scope='Committed source/reservation metadata only; no solver or source payloads.1015/1018metadata read-only.'))
+  write(G/f'reservation_allowlist_{root.name}{tag}.json',dict(root=str(root),head=head,paths=paths,scope='Committed source/reservation metadata only; no solver or source payloads.1015/1018metadata read-only.'))
   data=subprocess.check_output(['git','cat-file','--batch'],cwd=root,input=''.join(f'{head}:{p}\n'for p in paths).encode());offset=0
   for p in paths:
    end=data.index(b'\n',offset);header=data[offset:end].decode();offset=end+1
@@ -33,7 +33,7 @@ def inventory():
    except ValueError:continue
    aa,bb=metadata(obj);ids|=aa;hashes|=bb;rows.append(dict(root=str(root),path=p,sha256=hashlib.sha256(raw).hexdigest(),ids=sorted(aa)))
  reg=read(ROOT/'results/fn_beam_977_20261103/SOURCE_FREEZE.json');ids.update(reg['excluded_ids']);hashes.update(reg['excluded_hashes']);ids.update(read(PR/'RESERVATION_RELEASE1013.json')['all_reserved_or_used_ids']);hashes.update(read(PR/'RESERVATION_RESOLUTION1013.json')['comparison_hashes'])
- write(G/'reservation_inventory.json',dict(roots=roots,rows=rows,ids=sorted(ids),hashes=sorted(hashes)))
+ write(G/f'reservation_inventory{tag}.json',dict(roots=roots,rows=rows,ids=sorted(ids),hashes=sorted(hashes)))
  return ids,hashes,roots,rows
 
 def main():

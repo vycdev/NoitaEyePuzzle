@@ -17,7 +17,13 @@ def main():
   ct=PHYSICAL.encrypt('M61_A4',plant['w'],plant['q'],plant['text'],A);c=certificate(selected,plant,ct,A);assert passes(c)and c['correct']==1018;records.append(dict(A=A,leading=c['status'],correct=c['correct']))
  text=(PG/'books/text11.txt').read_text();pt=[[ALPH[27].index(c)for c in text[1000+sum(L[:i]):1000+sum(L[:i])+n]]for i,n in enumerate(L)];a,b=features(pt),independent_features(pt)
  for k in a:assert a[k]==b[k]if isinstance(a[k],bool)else abs(a[k]-b[k])<1e-7
- write(R/'EXTRA_CONTROLS1019.json',dict(status='PASS',certificate=records,readability=a,independent_readability=b))
+ replays=[];replay_sums=[]
+ for A,arm,i in[(27,1,3),(30,2,2)]:
+  oldname=f'ladder_A{A}_r0_a{arm}_p{i}_plant';p=packet995(PG/f'inputs/{oldname}.in');p.update(cap=60,limit=1)
+  with Batch(A)as batch:out,summary=batch.solve(f'control_new_engine_replay_A{A}',p,arm)
+  hs=[h for h in out if h['type']=='witness'];old=[json.loads(z)for z in(PG/f'outputs/{oldname}.jsonl').read_text().splitlines()if json.loads(z)['type']=='witness'];assert[{k:v for k,v in h.items()if k!='seconds_at_emit'}for h in hs]==old;assert verify(hs[0],p)is not None;replay_sums.append(summary);replays.append(dict(A=A,arm=arm,nodes=hs[0]['nodes_at_emit'],evaluations=hs[0]['evaluations_at_emit'],same_witness_and_counters=True))
+ seal('NEW_ENGINE_REPLAY_SEAL1019.json',replay_sums)
+ write(R/'EXTRA_CONTROLS1019.json',dict(status='PASS',certificate=records,readability=a,independent_readability=b,new_engine_replays=replays))
  candidate=read(R/'DEVELOPMENT1019.json')['selected'];sums=[];prices=[]
  for A in[27,30]:
   with Batch(A)as batch:

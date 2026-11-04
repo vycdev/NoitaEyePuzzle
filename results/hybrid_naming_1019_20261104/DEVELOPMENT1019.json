@@ -1,0 +1,132 @@
+{
+  "C": 300,
+  "baseline_same_cases": {
+    "ANNEAL": 0,
+    "LDS": 0,
+    "qualification": "Only recorded calls count; the other historical gate arm was not run. Both arms failedpilot2; recorded gate calls capped. No unrun historical recovery is invented."
+  },
+  "counts600": {
+    "P1": 2,
+    "P2": 2
+  },
+  "gate_order": [
+    27,
+    30
+  ],
+  "recovered300": 2,
+  "recovered600": 2,
+  "regression": false,
+  "rows": [
+    {
+      "A": 27,
+      "candidate": "P1",
+      "caps": 0,
+      "first_witness_seconds": 58.022,
+      "plant": "gate_A27_p0",
+      "recovered300": true,
+      "recovered600": true,
+      "stage_calls": [
+        "develop_gate_A27_p0_P1_anneal"
+      ],
+      "truth": true
+    },
+    {
+      "A": 27,
+      "candidate": "P2",
+      "caps": 0,
+      "first_witness_seconds": 59.9083,
+      "plant": "gate_A27_p0",
+      "recovered300": true,
+      "recovered600": true,
+      "stage_calls": [
+        "develop_gate_A27_p0_P2_anneal"
+      ],
+      "truth": true
+    },
+    {
+      "A": 30,
+      "candidate": "P1",
+      "caps": 2,
+      "first_witness_seconds": null,
+      "plant": "gate_A30_p0",
+      "recovered300": false,
+      "recovered600": false,
+      "stage_calls": [
+        "develop_gate_A30_p0_P1_anneal",
+        "develop_gate_A30_p0_P1_lds"
+      ],
+      "truth": false
+    },
+    {
+      "A": 30,
+      "candidate": "P2",
+      "caps": 2,
+      "first_witness_seconds": null,
+      "plant": "gate_A30_p0",
+      "recovered300": false,
+      "recovered600": false,
+      "stage_calls": [
+        "develop_gate_A30_p0_P2_anneal",
+        "develop_gate_A30_p0_P2_lds"
+      ],
+      "truth": false
+    },
+    {
+      "A": 30,
+      "candidate": "P1",
+      "caps": 1,
+      "first_witness_seconds": 235.248,
+      "plant": "gate_A30_p2",
+      "recovered300": true,
+      "recovered600": true,
+      "stage_calls": [
+        "develop_gate_A30_p2_P1_anneal",
+        "develop_gate_A30_p2_P1_lds"
+      ],
+      "truth": true
+    },
+    {
+      "A": 30,
+      "candidate": "P2",
+      "caps": 1,
+      "first_witness_seconds": 323.557,
+      "plant": "gate_A30_p2",
+      "recovered300": false,
+      "recovered600": true,
+      "stage_calls": [
+        "develop_gate_A30_p2_P2_anneal",
+        "develop_gate_A30_p2_P2_lds"
+      ],
+      "truth": true
+    },
+    {
+      "A": 30,
+      "candidate": "P1",
+      "caps": 2,
+      "first_witness_seconds": null,
+      "plant": "pilot2",
+      "recovered300": false,
+      "recovered600": false,
+      "stage_calls": [
+        "develop_pilot2_P1_anneal",
+        "develop_pilot2_P1_lds"
+      ],
+      "truth": false
+    },
+    {
+      "A": 30,
+      "candidate": "P2",
+      "caps": 2,
+      "first_witness_seconds": null,
+      "plant": "pilot2",
+      "recovered300": false,
+      "recovered600": false,
+      "stage_calls": [
+        "develop_pilot2_P2_anneal",
+        "develop_pilot2_P2_lds"
+      ],
+      "truth": false
+    }
+  ],
+  "selected": "P1"
+}

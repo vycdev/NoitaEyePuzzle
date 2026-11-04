@@ -40,6 +40,8 @@ def main():
  # Exact owned compact seal allowlist only; no discovery in historical results.
  for p in sorted(R.glob('*SEAL*.json')):
   d=read(p)
+  if'seal_path'in d:
+   assert sha(d['seal_path'])==d['sha256'];d=read(d['seal_path'])
   if'outputs'not in d:continue
   for r in d['outputs']:assert sha(G/f'outputs/{r["name"]}.jsonl')==r['sha256'];seals+=1
  dev=read(R/'DEVELOPMENT1019.json');dd=read(R/'DEVELOPMENT_FREEZE1019.json');devrows=[]
@@ -57,7 +59,7 @@ def main():
    hh=[(h,t)for name in r['stage_calls']for h,t in texts[name]];assert len(hh)==r['keys']
    if r['kind']=='plant':
     ans=read(G/f'answers/gate_A{A}_p{r["plant"]}.json');p0=packet995(G/f'inputs/{r["stage_calls"][0]}.in');passed=False
-    if hh:c=certificate(dict(w=hh[0][0]['keyword'],q=hh[0][0]['q'],text=hh[0][1]),ans,p0['ct'],A);passed=passes(c);assert c['correct']==r['certificate']['correct']
+    if hh:c=certificate(dict(w=hh[0][0]['keyword'],q=hh[0][0]['q'],text=hh[0][1]),ans,p0['ct'],A);passed=passes(c)and r['first_witness_seconds']is not None and r['first_witness_seconds']<=read(R/'HYBRID1019.json')['C'];assert c['correct']==r['certificate']['correct']
     assert passed==r['pass_owner'];passes_n+=passed
    else:negcalls+=1;negkeys+=len(hh);assert r['negative_no_key']==(not bool(hh))
   verdict='PASS'if passes_n>=3 and negcalls==8 and negkeys==0 else'FAIL';assert verdict==gate['verdict'];gates.append(dict(A=A,verdict=verdict,positives=passes_n,negative_calls=negcalls,negative_keys=negkeys))

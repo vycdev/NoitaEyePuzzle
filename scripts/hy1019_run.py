@@ -2,7 +2,7 @@ import sys;sys.dont_write_bytecode=True
 """Serialized call boundary; search never receives evaluator plaintext/naming."""
 from hy1019_common import *
 from hy1019_actions import decode
-PHYSICAL=load_module(ROOT/'scripts/fn1004_physical.py','physical')
+PHYSICAL=load_module(ROOT/'scripts/hy1019_physical.py','physical')
 def verify(w,p):
  text=decode(tuple(w['keyword']),w['q'],p['ct'],p['a'],p['n'])
  if text is None or any(t[:len(c)]!=c for t,c in zip(text,p['cr'])):return None
