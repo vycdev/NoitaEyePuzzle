@@ -22967,3 +22967,53 @@ Readable text appeared only in synthetic book controls; the A4 reset tree fixes 
 Report: [MARATHON74_FORM_SKELETON_20261104.md](../MARATHON74_FORM_SKELETON_20261104.md). Receipts: results/marathon 74_1012_20261104/. No shared ledger/map/README/AGENTS or other pending file edited.
 
 NEXT: Export complete source-only 1009/1011 book IDs, hashes and reservation status into an allowed path.
+
+
+## Folded lane handoff — step1013
+
+# Step 1013 Tier 1 rows
+
+Language-guided A4 naming passed the 151-letter ladder in English with LDS and Finnish with annealing, after pilot recoveries of 2/4 and 3/4 against V3’s 0/4. The Finnish owner gate failed and the English gate ended incomplete at the budget boundary, so no Eye or Eye-parent-null search ran.
+
+|Tier 1 idea|Controls and trial|Result|Scope|
+|---|---|---|---|
+|Language-ranked exact discrepancy search in the A4 naming subtree|12 complete reduced sets, four whole-text controls, three fault types; four fresh pilot plants; unknown-key ladder|Pilot 2/4 exact; English 151-letter ladder 3/4 with six empty negatives; English gate incomplete after one positive cap|No permanent language pruning; caps UNKNOWN. [Report](LANGUAGE_GUIDED_NAMING_20261104.md).|
+|Annealed free card naming with legal-prefix depth and order-5 language score|Four whole-text controls; exact final-naming checks; fresh bilingual pilot and unknown-key ladder|Pilot 3/4 exact; Finnish 151-letter ladder 3/4 with six empty negatives; gate failed after two positive caps|No owner-gate credit, Eye run, cipher SIGNAL or family exclusion.|
+
+NEXT: Freeze a 60-second ANNEAL / 240-second LDS hybrid on fresh 151-letter plants and matched structural nulls.
+
+
+## Folded lane handoff — step1016
+
+The frozen one-error English form gate passed four exact plants and admitted one null-first Eye sweep; no readable Eye text appeared.
+The Finnish gate stopped on its frozen pricing rule, and the relation consumer remains development-only.
+
+|Date/Tier/Step|Hypothesis|Controls|Result|
+|---|---|---|---|
+|2026-11-04/Tier1/1016-A27|Frozen 1012 form union under 1011 one-error A4/188 consumer.|Fresh 4 book plants;20 wrong+2 nulls perplant;60 s;null-first actual menu.|PASS; plants 4/4; negative keys/caps 0/0; total physical caps 0; Eye/null calls 408/1632,keys 0/0,caps 0/0; no family exclusion.|
+|2026-11-04/Tier1/1016-A30|Frozen 1012 form union under 1011 one-error A4/188 consumer.|Fresh 4 book plants;20 wrong+2 nulls perplant;60 s;null-first actual menu.|FIRST_PLANT_PRICE_EXCEEDS_30_MINUTES; plants 1/4; negative keys/caps 0/0; total physical caps 1; Eye/null calls 0/0,keys 0/0,caps 0/0; no family exclusion.|
+|2026-11-04/Tier1/1016-new1434|Relation-level A4 form consumer frees 14 letters and enforces transported readers/forks.|12 complete reduced oracles,3 faults;2 development plants/A ifbudget.|COMPLETED; EN 1/2 exact (one 300 s truth cap), FI 2/2 exact; 80 wrong entries empty, no capped wrong entries; development only; no Eye freeze/gate credit.|
+
+[Report](TOLERANT_FORMS_20261104.md). Compact receipts: results/tolerant_forms_1016_20261104/.
+
+NEXT: Run a fresh Finnish owner gate for the relation-level form consumer with four unused books and matched structural nulls.
+
+
+## Folded lane handoff — step1017
+
+The decoder tried the existing form guesses while letting the differing opening letters and one field vary. No readable Eye text appeared.
+
+|Tier|Hypothesis|Test|Result|Numerical receipt|
+|---|---|---|---|---|
+|1|Free fork letters and third-primary field permit an exact form decoder|Pinned finite oracle, truth replay and 900-second development diagnosis|UNCLEAR|12/12 finite sets, 3/3 faults; book78723 zero keys/244.8M nodes; [report](RELATION_FORMS_20261104.md)|
+|1|A30 relation forms decode all nine puzzle bodies|Fresh owner gate then null-first effective menu|UNCLEAR|Gate FIRST_PLANT_PRICE_EXCEEDS_45_MINUTES, 0/4, characters 0,0,0,0; negative 3/3, caps0; null0/Eye0, keys0, caps0; Finnish price includes controller interruption; truth not reached; [report](RELATION_FORMS_20261104.md)|
+|1|A27 relation forms decode all nine puzzle bodies|Fresh owner gate then null-first effective menu|NOTHING|Gate PASS, 4/4, characters 1027,1027,1027,1027; negative 248/248, caps0; null1608/Eye402, keys0, caps0; [report](RELATION_FORMS_20261104.md)|
+
+
+## Folded lane handoff — step1019
+
+Step 1019 is in progress. Historical language-guided naming witnesses replay exactly and the Eye input remains sealed.
+
+|Tier|Idea|Verdict|Evidence|
+|---|---|---|---|
+|1|1019 hybrid language-guided A4 naming|IN_PROGRESS|notes/HYBRID_NAMING_20261104.md|

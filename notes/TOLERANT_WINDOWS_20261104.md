@@ -2,7 +2,7 @@
 
 No readable Eye text appeared. No new cipher SIGNAL, Tier2 promotion or cipher-family exclusion is claimed.
 
-Start **2026-11-04T13:12:25+00:00**; report **2026-11-04T16:15:57.199461+00:00**. One serial numerical worker. All elapsed task time is conservatively charged against 200 machine minutes, with 20 reserved for closeout; the awake limit is four hours. Exact checkpoint clocks are in `CLOCK1015.jsonl`.
+Start **2026-11-04T13:12:25+00:00**; report **2026-11-04T16:24:13.222908+00:00**. One serial numerical worker. All elapsed task time is conservatively charged against 200 machine minutes, with 20 reserved for closeout; the awake limit is four hours. Exact checkpoint clocks are in `CLOCK1015.jsonl`.
 
 The frozen1011 A30 remainder is complete: **953 real +200 decoy calls, zero keys, zero caps**. Ranks1048–2000 and2001–2200 ran in the original order at60seconds/call. All four certified1011 A30 parents and400 exhaustive-empty null calls were reused unchanged. The decoy hit rate is **0/200**. Together with1011, A30 now has400 null,2000 real and200 decoy calls, all empty. No historical1011 receipt or request was overwritten.
 
@@ -18,7 +18,7 @@ Controls comprise28 complete positional-set comparisons:12 reduced three-leaf ca
 
 The e1 census attempted all98 cells. Exact counts finished in **37 cells**, with tier A/B/C totals **0/27,810,237/77,650,540,278,419** and **7,073,726,863** distinct cribs summed over those cells. **61 complete counts remain UNKNOWN** at the30-worker-minute census limit. Those cells receive no zero-count or tierA-absence claim.
 
-Independent positive subsets prove compatibility in **98/98 cells**, including **85 formerly TREE_INCOMPATIBLE cells**. They retain **71,823** distinct raw cribs across cells. Combining exact complete-cell counts with positive subsets gives at least **7,073,785,567 new distinct cribs summed by cell**; this is not a globally deduplicated corpus count. Every retained subset correction satisfies the separate shared-span oracle and the1010 literal tree predicate. Every selected real-menu correction also passes the actual exact hash counter.
+Independent positive subsets prove compatibility in **98/98 cells**, including **85 formerly TREE_INCOMPATIBLE cells**. They retain **71,823** distinct raw cribs summed by cell. Combining exact complete-cell counts with positive subsets gives at least **7,073,785,567 new distinct cribs summed by cell**; this is not a globally deduplicated corpus count. Every retained subset correction satisfies the separate shared-span oracle and the1010 literal tree predicate. Every selected real-menu correction also passes the actual exact hash counter.
 
 Census plus menu computation is charged in CENSUS_MACHINE_ACCOUNT1015; the initial continuous work interval includes build/regression overhead. A later no-worker protocol-edit interval is excluded, and retry elapsed time is charged. Initial storage guards are UNKNOWN. V2 discards unreachable intermediate tuple diagrams; it completes three additional cells. The exact census remains incomplete because the fixed worker budget expired.
 
