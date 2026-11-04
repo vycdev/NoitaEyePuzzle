@@ -7,8 +7,15 @@ from nfn994_search import call,hits,seal,selected
 from nfn994_nulls import null904
 
 def freeze():
- clock('stage3_freeze_before');cells=[x for x in read(R/'STAGE2_994.json')['cells']if x['label']=='N_0X']
- f=dict(cells=[dict(model=x['model'],alpha=x['alpha'],j=x['j'])for x in cells],framing='933 nine reset bodies; packet92163ee3; c0dropped',scripts={str(p.relative_to(ROOT)):sha(p)for p in sorted((ROOT/'scripts').glob('nfn994_*'))if p.is_file()and p.suffix!='.pyc'},port_sha256=sha(R/'NUMPORT994.md'),sources_sha256=sha(R/'SOURCES994.json'),stage2_sha256=sha(R/'STAGE2_994.json'),selection='Lexicographically smallest complete(w,q)witness emitted within cap; positive cap does not negate recovered witness;991 corrected rule',owner_rule='At least3/4fresh selected witnesses recover>=1007/1027characters; planted and recovered legal keys re-encrypt all1027values with separate encrypter. Residuals are certified ciphertext equivalent by the recovered legal-key replay. If exhaustive complete census proves plaintext unique require exacttext. All8nullsamples must exhaust0keys; caps unresolved. No retry.',gate_cap_seconds=1800,eye_cap_seconds=1800,gate_seeds='994500000+10000j+i; sourcekey+1000',gate_null_seeds='994700000+10000j+4i+k;k0,1',eye_null_seeds='994900000+4j+i;i0..3',null_law='Unchanged904/759 block-preserving kernel/detector; synthetic18pairs additionally protected; Eye only detector spans; no seed retry',same_solver_budget=True,eye_rule='For each gated cell, four certified Eye-parent nulls must finish empty before one crib-free parent census. Exhaustive0keys EYE_EMPTY; cap EYE_UNRESOLVED with completed keyword lowerfraction, no global search-space fraction claim. Any key: independent physical replay and exact unmodified engine with keyfixed; full numeric text reported. Stop for Tier2 only if frozen meaningfulcheck passes.',meaningful_check='At least3bodies each contain either3consecutive calendar dates YYYYMMDD, years1900..2099, month01..12, day01..28 (D11 permits one or more separators between fields), OR an identical post-opening run of>=24digits shared by3bodies at positions beyond each OPEN and outside the18calibration passages. Numeric formatting alone or opening/copy geometry never qualifies. This is a frozen alert trigger, not proof of solution.',prior_all_nine_information='Body lengths,83labels,no doubles,36openingforks,18copygeometry are prior calibration, not heldout predictions.',alert='Requested ~/eyeloop/ALERT.md is outside permitted write roots; if trigger fires preserve task-local ALERT994.md and report exact filesystem restriction. Never ask for permission.',time_policy='One worker. Calls start only with remaining awake/machine allowance and300scloseout reserve. 1800s is a maximum percall for both freshgate andEye, no retry. Latercells may remain unrun solely on the hard timebudget. No unauthorized Eye values are read ifcells empty.')
+ clock('stage3_freeze_before');stage2_path=R/'STAGE2_994.json'
+ if not stage2_path.exists():
+  stage2_path=R/'STAGE2_CHECKPOINT994.json';completed=read(stage2_path)['cells'];assert {x['j']for x in completed}>=set(range(6))
+  assert all(x['label']!='N_0X'for x in completed),'A live eligible cell requires the final Stage2packet'
+  for j in range(6):
+   assert(R/f'LADDER_SEAL_{j}.json').exists()
+   short=read(R/f'LADDER_{j}.json');assert short['rows'][0]['exact']==0
+ cells=[x for x in read(stage2_path)['cells']if x['label']=='N_0X']
+ f=dict(cells=[dict(model=x['model'],alpha=x['alpha'],j=x['j'])for x in cells],framing='933 nine reset bodies; packet92163ee3; c0dropped',scripts={str(p.relative_to(ROOT)):sha(p)for p in sorted((ROOT/'scripts').glob('nfn994_*'))if p.is_file()and p.suffix!='.pyc'},port_sha256=sha(R/'NUMPORT994.md'),sources_sha256=sha(R/'SOURCES994.json'),stage2_sha256=sha(stage2_path),stage2_evidence=str(stage2_path.relative_to(ROOT)),stage2_timing='All mandatory60sgrids complete/sealed. If300sdiagnostic is stillrunning, it cannot grantN_0Xeligibility or authorize anEye run; complete it before closeout.',selection='Lexicographically smallest complete(w,q)witness emitted within cap; positive cap does not negate recovered witness;991 corrected rule',owner_rule='At least3/4fresh selected witnesses recover>=1007/1027characters; planted and recovered legal keys re-encrypt all1027values with separate encrypter. Residuals are certified ciphertext equivalent by the recovered legal-key replay. If exhaustive complete census proves plaintext unique require exacttext. All8nullsamples must exhaust0keys; caps unresolved. No retry.',gate_cap_seconds=1800,eye_cap_seconds=1800,gate_seeds='994500000+10000j+i; sourcekey+1000',gate_null_seeds='994700000+10000j+4i+k;k0,1',eye_null_seeds='994900000+4j+i;i0..3',null_law='Unchanged904/759 block-preserving kernel/detector; synthetic18pairs additionally protected; Eye only detector spans; no seed retry',same_solver_budget=True,eye_rule='For each gated cell, four certified Eye-parent nulls must finish empty before one crib-free parent census. Exhaustive0keys EYE_EMPTY; cap EYE_UNRESOLVED with completed keyword lowerfraction, no global search-space fraction claim. Any key: independent physical replay and exact unmodified engine with keyfixed; full numeric text reported. Stop for Tier2 only if frozen meaningfulcheck passes.',meaningful_check='At least3bodies each contain either3consecutive calendar dates YYYYMMDD, years1900..2099, month01..12, day01..28 (D11 permits one or more separators between fields), OR an identical post-opening run of>=24digits shared by3bodies at positions beyond each OPEN and outside the18calibration passages. Numeric formatting alone or opening/copy geometry never qualifies. This is a frozen alert trigger, not proof of solution.',prior_all_nine_information='Body lengths,83labels,no doubles,36openingforks,18copygeometry are prior calibration, not heldout predictions.',alert='Requested ~/eyeloop/ALERT.md is outside permitted write roots; if trigger fires preserve task-local ALERT994.md and report exact filesystem restriction. Never ask for permission.',time_policy='One worker. Calls start only with remaining awake/machine allowance and300scloseout reserve. 1800s is a maximum percall for both freshgate andEye, no retry. Latercells may remain unrun solely on the hard timebudget. No unauthorized Eye values are read ifcells empty.')
  write(R/'FREEZE994.json',f)
  for name,title in [('GATE994.md','Fresh numeric owner gate994'),('EYE_RUN994.md','Conditional single crib-free numeric Eye census994')]:
   (R/name).write_text('# '+title+'\n\n'+json.dumps(f,indent=2)+'\n')
@@ -37,22 +44,25 @@ def gates():
  write(R/'GATE_RESULTS994.json',dict(rows=out));clock('stage3_gates_checkpoint',passed=sum(x['passed']for x in out));return out
 
 def meaningful(pt,alpha):
- # Strict deterministic alert check stated in EYE_RUN994.
- abc=ALPH[alpha];strings=[''.join(abc[a]for a in b)for b in pt];counts=[]
- pat=r'(?:19|20)\d{2}(?:0[1-9]|1[0-2])(?:0[1-9]|1\d|2[0-8])'
- for s in strings:
-  s=s if alpha=='D10'else re.sub(r'\|+','',s)
-  counts.append(bool(re.search('(?:'+pat+'){3}',s)))
- if sum(counts)>=3:return dict(trigger=True,criterion='three consecutive calendar dates in>=3bodies')
- protected=set()
+ abc=ALPH[alpha];strings=[''.join(abc[a]for a in b)for b in pt];protected=set()
  for b,s,c,t,le in PAIRS:
-  for body,start in [(b,s),(c,t)]:protected.update((body,k)for k in range(start,start+le))
+  for body,offset in [(b,s),(c,t)]:protected.update((body,k)for k in range(offset,offset+le))
+ year=r'(?:19|20)\d{2}';month=r'(?:0[1-9]|1[0-2])';day=r'(?:0[1-9]|1\d|2[0-8])';sep=''if alpha=='D10'else r'\|*';date=year+sep+month+sep+day;three=date+sep+date+sep+date;date_bodies=[]
  seen=collections.defaultdict(set)
  for b,s in enumerate(strings):
-  for t in range(OPEN[b]+1,len(s)-23):
-   if any((b,k)in protected for k in range(t,t+24)):continue
-   block=s[t:t+24]
-   if block.isdigit():seen[block].add(b)
+  chunks=[];chunk=''
+  for k,c in enumerate(s):
+   if k>OPEN[b]and(b,k)not in protected:chunk+=c
+   else:
+    if chunk:chunks.append(chunk)
+    chunk=''
+  if chunk:chunks.append(chunk)
+  if any(re.search(three,part)for part in chunks):date_bodies.append(b)
+  for part in chunks:
+   for t in range(len(part)-23):
+    block=part[t:t+24]
+    if block.isdigit():seen[block].add(b)
+ if len(date_bodies)>=3:return dict(trigger=True,criterion='three consecutive calendar dates outside calibration in>=3bodies')
  match=next((x for x,bs in seen.items()if len(bs)>=3),None)
  return dict(trigger=match is not None,criterion='shared24digits outside calibration'if match else'none',block=match)
 
@@ -81,7 +91,7 @@ def eye():
      (R/'ALERT994.md').write_text('# Numeric Eye witness meeting frozen alert trigger\n\n'+json.dumps(witnesses[-1],indent=2)+'\n');break
    res=dict(**{k:spec[k]for k in ['model','alpha','j']},label='EYE_WITNESS'if hs else'EYE_EMPTY'if s['exhaustive']else'EYE_UNRESOLVED',call=s,null_calls=neg,certificates=cert,witnesses=witnesses)
   out.append(res);write(R/f'EYE_{j}.json',res);clock('stage4_cell_checkpoint',j=j,label=res['label'])
-  if any(w['meaningful']['trigger']for w in res.get('witnesses',[])):break
+  if res.get('witnesses'):break  # Any verified parent key stops for Tier2 inspection.
  write(R/'EYE_RESULTS994.json',dict(rows=out,eye_values_read=True));clock('stage4_checkpoint')
 if __name__=='__main__':
  if '--freeze'in sys.argv:freeze()

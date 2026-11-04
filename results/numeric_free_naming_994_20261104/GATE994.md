@@ -1,0 +1,43 @@
+# Fresh numeric owner gate994
+
+{
+  "cells": [],
+  "framing": "933 nine reset bodies; packet92163ee3; c0dropped",
+  "scripts": {
+    "scripts/nfn994_build.py": "32f2cf4df76b581ad109527565aaa017933ed600d920e6e42e2bfa71566d6b11",
+    "scripts/nfn994_campaign.py": "73a76398512213664f451c228c9befcfb5e23491e57b85db63d5b9cc8cb42a9d",
+    "scripts/nfn994_close.py": "0d8e938cdee25e5d59f71e3fb0559746aa14b0ee9364a859754524fd32529993",
+    "scripts/nfn994_common.py": "3e3ec6a7822439a183123497945cfe2c4c4f4ec50869161a76b308f2c33149b6",
+    "scripts/nfn994_controls.py": "d2fc066fb5ee07e90abdc7e1a56a830bdbcf3acafd1b6d39a9d6e152c14c9963",
+    "scripts/nfn994_engine.cpp": "29fdcbd984d62662eaa2122f620d32c2f565c87bbdf9ccca3878aa66099984dd",
+    "scripts/nfn994_gate.py": "7f0936e1673a1e5c6845d7cfc5ae506449214f3b9beedc55f63cca6cf6e51a8d",
+    "scripts/nfn994_models.py": "044b84ca5610db854280a05467a04093c9fb3a52a7c78e4b67d48329cf62e81e",
+    "scripts/nfn994_null_detect.cpp": "3a7c2c62dc7c626ec26f8af905704779dce389f84d1723d6218f81800a4d2084",
+    "scripts/nfn994_null_kernel.cpp": "8c839fda1df45b95fcb9128424f4b3a4e7b047c21d52cbc9b016c4731776a356",
+    "scripts/nfn994_nulls.py": "d5b3f6b6a27646e41516251e9680c986eed690d10610da46a6e9bcbf99962ec3",
+    "scripts/nfn994_physical.py": "30d3b2ca362dd5e0dcd62a15c198c5f8e2a76f5c0020f0e03c1d1fecf90d0c09",
+    "scripts/nfn994_pins.py": "ea1ee5c831ba96990472e710edf8ea90cbd7ad3fbdbc10bce94287ca0fdafb1a",
+    "scripts/nfn994_recount.py": "eccd77f0af3809c116ffc06a7d7e74783221cc04534249faecbf184990532d9a",
+    "scripts/nfn994_search.py": "e590e1d9dcff2d53b174e17c1b1ab8fcd0e93986945934cd536afc28fe4f1481",
+    "scripts/nfn994_sources.py": "77aac3ea01b7bfa1ec4d06ef0957fb1658fe30cda4a42474e46bfc4af598489c"
+  },
+  "port_sha256": "4dd96459c757299b7b051caf382f0201cbea3dc4f76759ec6b3f2046d114b98e",
+  "sources_sha256": "53c706771e9d070c69ee96ab7010431b29f28120e9b77c5ea86a2c71661807c5",
+  "stage2_sha256": "0dd2543f1862322884f605fb2aa53a8a83aabbbc7119d567977795177823cd68",
+  "stage2_evidence": "results/numeric_free_naming_994_20261104/STAGE2_CHECKPOINT994.json",
+  "stage2_timing": "All mandatory60sgrids complete/sealed. If300sdiagnostic is stillrunning, it cannot grantN_0Xeligibility or authorize anEye run; complete it before closeout.",
+  "selection": "Lexicographically smallest complete(w,q)witness emitted within cap; positive cap does not negate recovered witness;991 corrected rule",
+  "owner_rule": "At least3/4fresh selected witnesses recover>=1007/1027characters; planted and recovered legal keys re-encrypt all1027values with separate encrypter. Residuals are certified ciphertext equivalent by the recovered legal-key replay. If exhaustive complete census proves plaintext unique require exacttext. All8nullsamples must exhaust0keys; caps unresolved. No retry.",
+  "gate_cap_seconds": 1800,
+  "eye_cap_seconds": 1800,
+  "gate_seeds": "994500000+10000j+i; sourcekey+1000",
+  "gate_null_seeds": "994700000+10000j+4i+k;k0,1",
+  "eye_null_seeds": "994900000+4j+i;i0..3",
+  "null_law": "Unchanged904/759 block-preserving kernel/detector; synthetic18pairs additionally protected; Eye only detector spans; no seed retry",
+  "same_solver_budget": true,
+  "eye_rule": "For each gated cell, four certified Eye-parent nulls must finish empty before one crib-free parent census. Exhaustive0keys EYE_EMPTY; cap EYE_UNRESOLVED with completed keyword lowerfraction, no global search-space fraction claim. Any key: independent physical replay and exact unmodified engine with keyfixed; full numeric text reported. Stop for Tier2 only if frozen meaningfulcheck passes.",
+  "meaningful_check": "At least3bodies each contain either3consecutive calendar dates YYYYMMDD, years1900..2099, month01..12, day01..28 (D11 permits one or more separators between fields), OR an identical post-opening run of>=24digits shared by3bodies at positions beyond each OPEN and outside the18calibration passages. Numeric formatting alone or opening/copy geometry never qualifies. This is a frozen alert trigger, not proof of solution.",
+  "prior_all_nine_information": "Body lengths,83labels,no doubles,36openingforks,18copygeometry are prior calibration, not heldout predictions.",
+  "alert": "Requested ~/eyeloop/ALERT.md is outside permitted write roots; if trigger fires preserve task-local ALERT994.md and report exact filesystem restriction. Never ask for permission.",
+  "time_policy": "One worker. Calls start only with remaining awake/machine allowance and300scloseout reserve. 1800s is a maximum percall for both freshgate andEye, no retry. Latercells may remain unrun solely on the hard timebudget. No unauthorized Eye values are read ifcells empty."
+}
