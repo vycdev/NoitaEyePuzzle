@@ -1,0 +1,10 @@
+{
+  "stage": "pre-freeze calibration only",
+  "issue": "Initial comparison incorrectly included per-keyword elapsed seconds and joint_seconds.",
+  "correction": "Compare exact complete witnesses and every non-clock field; exclude all keys ending seconds.",
+  "historical1011_truth_executions": 2,
+  "historical1014_power_truth_executions": 1,
+  "witness_and_nonclock_fields_match": true,
+  "new_gate_retry": false,
+  "new_gate_credit": false
+}
