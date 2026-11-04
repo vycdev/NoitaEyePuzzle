@@ -37,6 +37,11 @@ def main():
    characters+=replay(model,h['w'],h['q'],h['text'],p['ct'],p['A']);witnesses+=1;keyhashes.append(digest([h['w'],h['q']]))
   k=f'{phase(n)}_A{p["A"]}';st=stats.setdefault(k,dict(calls=0,keys=0,caps=0,exhaustive=0,native_seconds=0.,wall_seconds=0.,kinds={}))
   st['calls']+=1;st['keys']+=len(hs);st['caps']+=not s['exhaustive'];st['exhaustive']+=s['exhaustive'];st['native_seconds']+=s['seconds'];st['wall_seconds']+=c['wall_seconds'];st['kinds'][c['kind']]=st['kinds'].get(c['kind'],0)+1
+ input_seals=0
+ for f in sorted(R.glob('*INPUT_SEAL*1014.json')):
+  x=read(f)
+  for field,folder in [('inputs','inputs'),('answers','answers')]:
+   for name,h in x.get(field,{}).items():assert sha(G/folder/(name+'.json'))==h;input_seals+=1
  # Authenticate every complete input/output seal from separately saved bytes.
  sealentries=0
  for f in sorted(R.glob('*OUTPUT_SEAL*1014.json')):
@@ -122,6 +127,6 @@ def main():
    assert [passed,wrong,capcount]==[f['passed'],f['wrong_keys'],f['caps']];cl_recounts.append(dict(family=f['family'],correct=correct,passed=passed))
  pins=read(R/'PINS1014.json')
  for name,v in pins['files'].items():assert sha(Path(name)if name.startswith('/')else ROOT/name)==v['sha256'],name
- write(R/'RECOUNT1014.json',dict(passed=True,calls=len(calls),witnesses=witnesses,reencrypted_characters=characters,sealed_outputs=sealentries,stats=stats,gates=gate,eyes=eye_recounts,CL_power=cl_recounts,all_original_pins_preserved=True,unique_key_hashes=len(set(keyhashes)),source='separate saved-input parser and raw output census, no search/campaign imports'))
+ write(R/'RECOUNT1014.json',dict(passed=True,calls=len(calls),witnesses=witnesses,reencrypted_characters=characters,sealed_outputs=sealentries,stats=stats,gates=gate,eyes=eye_recounts,CL_power=cl_recounts,all_original_pins_preserved=True,unique_key_hashes=len(set(keyhashes)),input_seal_entries=input_seals,source='separate saved-input parser and raw output census, no search/campaign imports'))
  clock('stage4_recount_pass',calls=len(calls),witnesses=witnesses,characters=characters)
 if __name__=='__main__':main()

@@ -66,7 +66,7 @@
     }
   ],
   "all_original_pins_preserved": true,
-  "calls": 9385,
+  "calls": 11425,
   "eyes": [
     {
       "all_menu_schedules_and_null_certificates_match": true,
@@ -84,6 +84,23 @@
       },
       "status": "EYE_EMPTY",
       "tag": "A4_A27"
+    },
+    {
+      "all_menu_schedules_and_null_certificates_match": true,
+      "calls": {
+        "eye": 408,
+        "null": 1632
+      },
+      "caps": {
+        "eye": 0,
+        "null": 0
+      },
+      "keys": {
+        "eye": 0,
+        "null": 0
+      },
+      "status": "EYE_EMPTY",
+      "tag": "CL_EYE_A27"
     }
   ],
   "gates": [
@@ -112,9 +129,10 @@
       "passed": false
     }
   ],
+  "input_seal_entries": 56,
   "passed": true,
   "reencrypted_characters": 23621,
-  "sealed_outputs": 9385,
+  "sealed_outputs": 11425,
   "source": "separate saved-input parser and raw output census, no search/campaign imports",
   "stats": {
     "A4_eye_A27": {
@@ -142,6 +160,32 @@
       },
       "native_seconds": 2.381725608999999,
       "wall_seconds": 132.7313852115185
+    },
+    "CL_eye_A27": {
+      "calls": 408,
+      "caps": 0,
+      "exhaustive": 408,
+      "keys": 0,
+      "kinds": {
+        "D1": 192,
+        "D2": 24,
+        "real": 192
+      },
+      "native_seconds": 327.3326310000001,
+      "wall_seconds": 379.47664050200547
+    },
+    "CL_eye_null_A27": {
+      "calls": 1632,
+      "caps": 0,
+      "exhaustive": 1632,
+      "keys": 0,
+      "kinds": {
+        "D1": 768,
+        "D2": 96,
+        "real": 768
+      },
+      "native_seconds": 1365.150613000002,
+      "wall_seconds": 1575.6765154349268
     },
     "CL_power_A27": {
       "calls": 816,
