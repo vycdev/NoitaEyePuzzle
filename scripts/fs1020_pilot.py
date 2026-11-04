@@ -82,7 +82,8 @@ def prepare():
             tag=f'{role}_null{i}';np=dict(parent,ciphertext=null)
             write(G/'packets'/(tag+'.json'),np);certs.append(dict(tag=tag,**cert))
     write(R/'PILOT_INPUT_SEAL1020.json',dict(plants=plans,null_certificates=certs,before_any_pilot_call=True))
-    shutil.copyfile(ROOT/'results/tolerant_gate98_1011_20261104/generated/engine',G/'baseline')
+    shutil.copy2(ROOT/'results/tolerant_gate98_1011_20261104/generated/engine',G/'baseline')
+    (G/'baseline').chmod(0o755)
     write(R/'PILOT_FREEZE1020.json',dict(roles_sha256=sha(R/'ROLES1020.json'),source_sha256=sha(R/'SOURCES1020.json'),input_seal_sha256=sha(R/'PILOT_INPUT_SEAL1020.json'),primary='A4/188/e1; full729/900 domain; first complete key',baseline='Unchanged1011 binary; same guessed crib and e1, c0 dropped',cap_seconds=60,primary_negative_rule='4 wrong-c0 entries and4 keep-c0 nulls per CT role;2 wrong-c0 and4 nulls for admissible KEY/A30; every negative must exhaust EMPTY',secondary='LDS and ANNEAL at151,300seconds/case, run only if the primary role fails; exact uncorrupted role-specific crib, full keyword domain. Negatives need run only after2 owner successes.',owner_rule='>=98%, every residual certified with the unchanged1011 class where applicable, exact physical reencryption. No cap or readable-negative credit.',KEY_A27='No plants exist under the fixed role/public opening premises; exact proof substitutes for impossible source generation and earns0 recovery credit.',source_qualification='Synthetic geometry-conditioned opening, fresh public-book suffix; no whole-message naturalness or natural Eye-menu compatibility claim.'))
     checkpoint('stage2_pilot_inputs_sealed',positive_plants=len(plans),nulls=len(certs))
 

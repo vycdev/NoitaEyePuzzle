@@ -12,8 +12,18 @@ def call(tag,A,ct,crib,c0,role,kind='tolerant',e=1,orth=True,cap=60,domains=None
     args+=fixed
     for row,cr in zip(ct,crib):args +=[len(row),len(cr),*row,*cr]
     ip=G/'inputs'/(tag+'.in');op=G/'outputs'/(tag+'.jsonl');mp=G/'inputs'/(tag+'.c0')
-    assert not ip.exists()and not op.exists(),tag
-    ip.write_text(' '.join(map(str,args))+'\n');mp.write_text(' '.join(map(str,c0+[0]*(9-len(c0))))+'\n')
+    encoded=' '.join(map(str,args))+'\n'
+    metadata=' '.join(map(str,c0+[0]*(9-len(c0))))+'\n'
+    if ip.exists():
+        assert ip.read_text()==encoded and mp.read_text()==metadata,('RESUME_INPUT_CHANGED',tag)
+        if op.exists()and op.stat().st_size:
+            old=[json.loads(x)for x in op.read_text().splitlines()]
+            existing=[json.loads(x)for x in (G/'calls.jsonl').read_text().splitlines()if json.loads(x)['tag']==tag]
+            assert existing and existing[-1]['output_sha256']==sha(op)
+            return existing[-1],[h for h in old if 'q'in h and h.get('type')!='summary']
+        write(G/'inputs'/(tag+'.startup.json'),dict(tag=tag,reason='Baseline executable mode was not preserved by copyfile; launch rejected before any native child existed.',input_sha256=sha(ip),old_output_bytes=op.stat().st_size if op.exists()else None))
+    else:
+        ip.write_text(encoded);mp.write_text(metadata)
     table=table or G/f'tables/{A}_M61_A4.actions'
     cmd=[str(G/kind),str(table)]
     if kind=='language':
