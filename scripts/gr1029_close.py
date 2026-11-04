@@ -1,9 +1,9 @@
 """Final scoped report, lane1 ledger integration and compact delivery receipts."""
 from gr1029_common import *
 clock('closeout_start')
-e=read(R/'ENGINE1029.json');s=read(R/'ARM_SELECTION1029.json');rec=read(R/'RECOUNT1029.json');an=read(R/'ANATOMY1029.json');assert rec['status']=='PASS'
+e=read(R/'ENGINE1029.json');s=read(R/'ARM_SELECTION1029.json');rec=read(R/'RECOUNT1029.json');an=read(R/'ANATOMY1029.json');source_join=read(R/'SOURCE_JOIN_ANATOMY1029.json');assert rec['status']=='PASS'
 assert not s['power_pilot_admitted'],'Conditional pilot/gate closeout requires its actual results; do not replace them with this early-stop report.'
-next_task='Test a source-aware opening score that counts each copied opening segment once, using the exposed 1025 plants and the exact GROW2 legality engine before any fresh gate.'
+next_task='Test a source-aware opening score that resets context at declared source joins and counts each shared segment once, on the exposed 1025 plants before any fresh pilot.'
 # All stage boundaries are explicit; no failed development screen is a new gate.
 reason='Neither frozen arm retains/visits the true opening past8letters/body in at least2of4 exposed plants.'
 write(R/'DISPOSITION1029.json',dict(status='STOP_EXPOSED_DEPTH',reason=reason,selected_arm=s['selected_arm'],counts_past8=s['counts_past8'],fresh_power_plants=0,power_calls=0,p1_calls=0,gate_plants=0,gate_calls=0,eye_calls=0,eye_null_calls=0,readable_complete_messages=0,owner_gate='98%plus proven ciphertext equivalence remains unchanged; no gate was admitted or run.',depth_eye=None,depth_eye_null=None,scope='Unrun Eye depths are unavailable. Empty finite beams and capped discrepancy searches provide no family exclusion.'))
@@ -64,7 +64,7 @@ Arm{ s['selected_arm'] } wins the frozen comparison: paired depth wins are B={s[
 
 {body}
 
-“True depth” is the largest verified true logical prefix reached in completed beam waves or D visits, summarized by each body's supplied length. B rank is among retained prefixes at that event depth. D rank is among unique legality-verified visited prefixes at that same event depth; it is not a global breadth rank or an exhaustive frontier. ARM_SELECTION1029 has every event's true rank, frontier/visited-set size and null survival, including unvisited/censored depths. ANATOMY1029 gives first beam loss, pre-legality score rank and D discrepancy requirements. Language ordering or finite search loses/delays the true branch; the true card keyword itself passes all supplied-prefix checks. No discarded candidate is re-searched to manufacture a rank.
+“True depth” is the largest verified true logical prefix reached in completed beam waves or D visits, summarized by each body's supplied length. B rank is among retained prefixes at that event depth. D rank is among unique legality-verified visited prefixes at that same event depth; it is not a global breadth rank or an exhaustive frontier. ARM_SELECTION1029 has every event's true rank, frontier/visited-set size and null survival, including unvisited/censored depths. ANATOMY1029 gives first beam loss, pre-legality score rank and D discrepancy requirements. Language ordering or finite search loses/delays the true branch; the true card keyword itself passes all supplied-prefix checks. No discarded candidate is re-searched to manufacture a rank. A separate post-seal provenance annotation places{source_join['aligned_cases']}/{source_join['total_cases']}first beam losses at source-window starts, where the frozen score still carries context across a manufactured join. This is descriptive evidence about the source/scorer mismatch; no alternative score is tested here.
 
 ## Boundary, recount and delivery
 
