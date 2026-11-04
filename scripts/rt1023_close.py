@@ -38,6 +38,8 @@ Controls pass **12/12 complete reduced sets containing 21 nominal keys**, all **
 
 One equivalent-key control initially selected a Finnish key whose leading class was unique; its precondition was corrected without another scientific search. The unused rolling-history cells in the new consumer were subsequently initialized to zero. All 12 complete sets and three exposed keys **and their node counts** agree exactly before/after that change. The original exposed run stays on its original binary; the initialization-hardened build was committed and pushed as **0e18d3b15** before fresh generation. FRESH_BUILD_SUPPLEMENT1023 preserves both builds. Initial task Python caches were moved into owned generated storage; subsequent processes use a generated cache prefix. These corrections change no sealed search output.
 
+The first Eye lookup omitted the native arm suffix and stopped before opening a scientific entry. The lookup was corrected against the saved EYE_CALLS metadata, with unchanged sampled ranks. The unsuccessful path inventory and log are retained; no historical packet was missing or reconstructed.
+
 ## Exposed agreement and fresh replication
 
 The independent search is **LDS only for 300 seconds**, while frozen 1019 P1 uses 60 seconds of annealing then 240 seconds of LDS. This tests the requested independently rebuilt naming search and does not reproduce P1's annealing stream. All selected complete keys physically verify. Capped calls are UNRESOLVED, never rejections or evidence against the puzzle family.

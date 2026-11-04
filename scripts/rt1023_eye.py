@@ -4,6 +4,14 @@ from rt1023_run import *
 from rt1023_sources import SHAPE
 from rt1023_curve import curve_run
 import collections,itertools,statistics
+ORIGINAL_CALLS={}
+def original_input(name):
+    if not ORIGINAL_CALLS:
+        for a in [27,30]:
+            ORIGINAL_CALLS.update({r['name']:r for r in read(HIST/f'generated/EYE_CALLS_A{a}.json')})
+    record=ORIGINAL_CALLS[name]
+    assert record['status']=='EMPTY' and record['keys']==0 and record['caps']==0 and len(record['stage_calls'])==1
+    return HIST/'generated/inputs'/f"{record['stage_calls'][0]}.in"
 
 def ranked(a,group,n):
     return sorted(range(n),key=lambda i:hashlib.sha256(f'1023600000:{a}:{group}:{i}'.encode()).digest())
@@ -72,7 +80,7 @@ def root_python(d,x,k):
     return {'legal':True,'body':-1,'position':-1,'reason':'','support':[]}
 
 def replay_sample(row,phase,ordinal):
-    old=HIST/'generated/inputs'/f"{row['original_name']}.in";d=parse_old(old)
+    old=original_input(row['original_name']);d=parse_old(old)
     assert d['n']==83 and d['a']==row['A'] and list(map(len,d['cr']))==SHAPE
     assert all(q==-1 for q in d['q']) and d['domains']==[list(range(d['a'])),list(range(d['a'])),[0],[0]]
     name=f"{phase}_{ordinal:03}_{row['original_name']}"
@@ -128,7 +136,7 @@ def main():
     assert read(OUT/'CURVE_CONTROLS1023.json')['status']=='PASS'
     pilot,main=samples();write(OUT/'EYE_SAMPLE1023.json',{'freeze':pin(OUT/'EYE_REPLAY_FREEZE1023.json'),'pilot':pilot,'main':main})
     # Frozen input hashes, not an Eye-menu reconstruction.
-    write(GEN/'Eye_input_pins.json',[pin(HIST/'generated/inputs'/f"{r['original_name']}.in") for r in pilot+main])
+    write(GEN/'Eye_input_pins.json',[pin(original_input(r['original_name'])) for r in pilot+main])
     records=[]
     for phase,sample in [('pilot',pilot),('main',main)]:
         for i,row in enumerate(sample):
@@ -142,7 +150,7 @@ def main():
     tables={a:(LMROOT/f'generated/A{a}_N83.actions').read_bytes() for a in [27,30]}
     prefixes=[]
     for i,r in enumerate(records):
-        d=parse_old(HIST/'generated/inputs'/f"{r['original_name']}.in");v=prefix_limit(d,tables[r['A']])
+        d=parse_old(original_input(r['original_name']));v=prefix_limit(d,tables[r['A']])
         rootcounts,call=curve_run(f'root_curve_{i:03}',d)
         assert rootcounts[0]==r['A']**2 and rootcounts[24]==0
         prefixes.append({'original_name':r['original_name'],'kind':r['kind'],'A':r['A'],'group':r['group'],'phase':r['phase'],**v,'full_ciphertext_root_counts':rootcounts,'full_ciphertext_largest_root_surviving_prefix':max(l for l,n in enumerate(rootcounts) if n),'root_curve_call':call})
