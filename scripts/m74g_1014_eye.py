@@ -13,7 +13,7 @@ def review(h,A,model,name):
  for k in f:
   if type(f[k])in[int,float]:assert abs(f[k]-ind[k])<1e-7
   else:assert f[k]==ind[k]
- out=dict(name=name,A=A,model=model,w=h['w'],q=h['q'],text=literal,A27_v3=f,Finnish_report_only=A==30)
+ out=dict(name=name,A=A,model=model,result_commit=subprocess.check_output(['git','rev-parse','HEAD'],text=True).strip(),rule='Pinned '+model+' actions; fixed933 public glyph IDs; A27reader3a/A30floor83a30; nine body resets; exported full legal keyword and card naming',w=h['w'],q=h['q'],text=literal,A27_v3=f,Finnish_report_only=A==30)
  write(R/f'WITNESS_{name}_1014.json',out);print(canon(out),flush=True)
  return out
 
