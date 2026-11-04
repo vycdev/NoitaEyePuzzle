@@ -1,0 +1,785 @@
+{
+  "accounting": {
+    "awake_cap_seconds": 14400,
+    "awake_seconds": 4109.040858,
+    "extra_margin_seconds": 120,
+    "machine_cap_seconds": 18000,
+    "machine_rule": "all UTCelapsed plus measured concurrent solver overlap plus120s proof/controller allowance",
+    "machine_seconds": 4343.224808029133,
+    "max_numerical_workers": 2,
+    "utc": "2026-11-04T01:00:10.040332+00:00"
+  },
+  "adapter": [
+    {
+      "characters": 301249,
+      "failure": null,
+      "fresh_full_plants": 2,
+      "model": "M61_A4",
+      "random_triples": 1000,
+      "status": "PASS"
+    },
+    {
+      "characters": 297689,
+      "failure": null,
+      "fresh_full_plants": 2,
+      "model": "M61_A1",
+      "random_triples": 1000,
+      "status": "PASS"
+    },
+    {
+      "characters": 304654,
+      "failure": null,
+      "fresh_full_plants": 2,
+      "model": "M62_K1",
+      "random_triples": 1000,
+      "status": "PASS"
+    },
+    {
+      "characters": 298180,
+      "failure": null,
+      "fresh_full_plants": 2,
+      "model": "M63_G1",
+      "random_triples": 1000,
+      "status": "PASS"
+    }
+  ],
+  "eye": {
+    "authorized": [
+      "M61_A4"
+    ],
+    "eye_values_read": true,
+    "rows": [
+      {
+        "caps": 0,
+        "decoy_entries": 200,
+        "decoy_keys": 0,
+        "label": "EYE_EMPTY",
+        "model": "M61_A4",
+        "null_entries": 2000,
+        "readable": false,
+        "real_entries": 2000,
+        "real_keys": 0,
+        "rung": "1_25X"
+      }
+    ]
+  },
+  "gate": {
+    "eye_authorized": [
+      "M61_A4"
+    ],
+    "rows": [
+      {
+        "calls": 4008,
+        "complete": true,
+        "label": "GATE_PASS",
+        "model": "M61_A4",
+        "passed": true,
+        "recoveries": 4,
+        "rows": [
+          {
+            "book": 41009,
+            "caps": 0,
+            "control_caps": 0,
+            "correct": [
+              1027
+            ],
+            "equivalence_certified": true,
+            "hidden_index": 246,
+            "null_entries": 502,
+            "null_keys": 0,
+            "plant": 0,
+            "plant_entries": 500,
+            "recovery": true,
+            "residual_count": 0,
+            "right_status": "EXHAUSTIVE",
+            "unique_key": true,
+            "wrong_keys": 0
+          },
+          {
+            "book": 41010,
+            "caps": 0,
+            "control_caps": 0,
+            "correct": [
+              1027
+            ],
+            "equivalence_certified": true,
+            "hidden_index": 1397,
+            "null_entries": 502,
+            "null_keys": 0,
+            "plant": 1,
+            "plant_entries": 500,
+            "recovery": true,
+            "residual_count": 0,
+            "right_status": "EXHAUSTIVE",
+            "unique_key": true,
+            "wrong_keys": 0
+          },
+          {
+            "book": 41011,
+            "caps": 0,
+            "control_caps": 0,
+            "correct": [
+              1027
+            ],
+            "equivalence_certified": true,
+            "hidden_index": 1326,
+            "null_entries": 502,
+            "null_keys": 0,
+            "plant": 2,
+            "plant_entries": 500,
+            "recovery": true,
+            "residual_count": 0,
+            "right_status": "EXHAUSTIVE",
+            "unique_key": true,
+            "wrong_keys": 0
+          },
+          {
+            "book": 41012,
+            "caps": 0,
+            "control_caps": 0,
+            "correct": [
+              1027
+            ],
+            "equivalence_certified": true,
+            "hidden_index": 914,
+            "null_entries": 502,
+            "null_keys": 0,
+            "plant": 3,
+            "plant_entries": 500,
+            "recovery": true,
+            "residual_count": 0,
+            "right_status": "EXHAUSTIVE",
+            "unique_key": true,
+            "wrong_keys": 0
+          }
+        ],
+        "rung": "1_25X"
+      },
+      {
+        "calls": 4008,
+        "complete": true,
+        "label": "GATE_FAIL",
+        "model": "M61_A1",
+        "passed": false,
+        "recoveries": 2,
+        "rows": [
+          {
+            "book": 41005,
+            "caps": 1,
+            "control_caps": 0,
+            "correct": [],
+            "equivalence_certified": false,
+            "hidden_index": 1769,
+            "null_entries": 502,
+            "null_keys": 0,
+            "plant": 0,
+            "plant_entries": 500,
+            "recovery": false,
+            "residual_count": 0,
+            "right_status": "UNKNOWN",
+            "unique_key": false,
+            "wrong_keys": 0
+          },
+          {
+            "book": 41006,
+            "caps": 1,
+            "control_caps": 0,
+            "correct": [],
+            "equivalence_certified": false,
+            "hidden_index": 694,
+            "null_entries": 502,
+            "null_keys": 0,
+            "plant": 1,
+            "plant_entries": 500,
+            "recovery": false,
+            "residual_count": 0,
+            "right_status": "UNKNOWN",
+            "unique_key": false,
+            "wrong_keys": 0
+          },
+          {
+            "book": 41007,
+            "caps": 0,
+            "control_caps": 0,
+            "correct": [
+              1027
+            ],
+            "equivalence_certified": true,
+            "hidden_index": 1588,
+            "null_entries": 502,
+            "null_keys": 0,
+            "plant": 2,
+            "plant_entries": 500,
+            "recovery": true,
+            "residual_count": 0,
+            "right_status": "EXHAUSTIVE",
+            "unique_key": true,
+            "wrong_keys": 0
+          },
+          {
+            "book": 41008,
+            "caps": 0,
+            "control_caps": 0,
+            "correct": [
+              1027
+            ],
+            "equivalence_certified": true,
+            "hidden_index": 1159,
+            "null_entries": 502,
+            "null_keys": 0,
+            "plant": 3,
+            "plant_entries": 500,
+            "recovery": true,
+            "residual_count": 0,
+            "right_status": "EXHAUSTIVE",
+            "unique_key": true,
+            "wrong_keys": 0
+          }
+        ],
+        "rung": "1_25X"
+      }
+    ]
+  },
+  "ladder": [
+    {
+      "label": "P_1_25X",
+      "model": "M61_A4",
+      "shortest": {
+        "caps": 0,
+        "controls_clean": true,
+        "exact": 4,
+        "null_keys": 0,
+        "passed": true,
+        "plants": 4,
+        "rung": "1_25X",
+        "wrong_keys": 0,
+        "wrong_median": 0.06107885399978841,
+        "wrong_p95": 0.07583287499437574,
+        "wrong_times": [
+          0.04883062500448432,
+          0.051357332995394245,
+          0.07080037500418257,
+          0.07583287499437574
+        ]
+      },
+      "summary": [
+        {
+          "caps": 5,
+          "controls_clean": false,
+          "exact": 0,
+          "null_keys": 0,
+          "passed": false,
+          "plants": 4,
+          "rung": "1X",
+          "wrong_keys": 0,
+          "wrong_median": 0.0633565419993829,
+          "wrong_p95": 0.2565262079879176,
+          "wrong_times": [
+            0.04747866700927261,
+            0.06238070900144521,
+            0.06433237499732058,
+            0.2565262079879176
+          ]
+        },
+        {
+          "caps": 0,
+          "controls_clean": true,
+          "exact": 4,
+          "null_keys": 0,
+          "passed": true,
+          "plants": 4,
+          "rung": "1_25X",
+          "wrong_keys": 0,
+          "wrong_median": 0.06107885399978841,
+          "wrong_p95": 0.07583287499437574,
+          "wrong_times": [
+            0.04883062500448432,
+            0.051357332995394245,
+            0.07080037500418257,
+            0.07583287499437574
+          ]
+        },
+        {
+          "caps": 0,
+          "controls_clean": true,
+          "exact": 4,
+          "null_keys": 0,
+          "passed": true,
+          "plants": 4,
+          "rung": "SW",
+          "wrong_keys": 0,
+          "wrong_median": 0.0685719374960172,
+          "wrong_p95": 0.07703645899891853,
+          "wrong_times": [
+            0.05951245799951721,
+            0.062321999997948296,
+            0.0748218749940861,
+            0.07703645899891853
+          ]
+        }
+      ]
+    },
+    {
+      "label": "P_1_25X",
+      "model": "M61_A1",
+      "shortest": {
+        "caps": 0,
+        "controls_clean": true,
+        "exact": 4,
+        "null_keys": 0,
+        "passed": true,
+        "plants": 4,
+        "rung": "1_25X",
+        "wrong_keys": 0,
+        "wrong_median": 0.049901083497388754,
+        "wrong_p95": 0.05625799999688752,
+        "wrong_times": [
+          0.04427537499577738,
+          0.04458837499259971,
+          0.0552137920021778,
+          0.05625799999688752
+        ]
+      },
+      "summary": [
+        {
+          "caps": 4,
+          "controls_clean": true,
+          "exact": 0,
+          "null_keys": 0,
+          "passed": false,
+          "plants": 4,
+          "rung": "1X",
+          "wrong_keys": 0,
+          "wrong_median": 0.043826853994687553,
+          "wrong_p95": 0.09560775000136346,
+          "wrong_times": [
+            0.03742183299618773,
+            0.041421624991926365,
+            0.04623208299744874,
+            0.09560775000136346
+          ]
+        },
+        {
+          "caps": 0,
+          "controls_clean": true,
+          "exact": 4,
+          "null_keys": 0,
+          "passed": true,
+          "plants": 4,
+          "rung": "1_25X",
+          "wrong_keys": 0,
+          "wrong_median": 0.049901083497388754,
+          "wrong_p95": 0.05625799999688752,
+          "wrong_times": [
+            0.04427537499577738,
+            0.04458837499259971,
+            0.0552137920021778,
+            0.05625799999688752
+          ]
+        },
+        {
+          "caps": 0,
+          "controls_clean": true,
+          "exact": 4,
+          "null_keys": 0,
+          "passed": true,
+          "plants": 4,
+          "rung": "SW",
+          "wrong_keys": 0,
+          "wrong_median": 0.045468063006410375,
+          "wrong_p95": 0.05037416599225253,
+          "wrong_times": [
+            0.04266533299232833,
+            0.04464179200294893,
+            0.04629433400987182,
+            0.05037416599225253
+          ]
+        }
+      ]
+    },
+    {
+      "label": "P_NONE",
+      "model": "M62_K1",
+      "shortest": null,
+      "summary": [
+        {
+          "caps": 4,
+          "controls_clean": true,
+          "exact": 0,
+          "null_keys": 0,
+          "passed": false,
+          "plants": 4,
+          "rung": "1X",
+          "wrong_keys": 0,
+          "wrong_median": 0.045144625000830274,
+          "wrong_p95": 0.057205624994821846,
+          "wrong_times": [
+            0.04038820799905807,
+            0.045104667005944066,
+            0.04518458299571648,
+            0.057205624994821846
+          ]
+        },
+        {
+          "caps": 4,
+          "controls_clean": true,
+          "exact": 0,
+          "null_keys": 0,
+          "passed": false,
+          "plants": 4,
+          "rung": "1_25X",
+          "wrong_keys": 0,
+          "wrong_median": 0.04880341649550246,
+          "wrong_p95": 0.05125966700143181,
+          "wrong_times": [
+            0.04315654200036079,
+            0.047301582992076874,
+            0.05030524999892805,
+            0.05125966700143181
+          ]
+        },
+        {
+          "caps": 1,
+          "controls_clean": true,
+          "exact": 2,
+          "null_keys": 0,
+          "passed": false,
+          "plants": 4,
+          "rung": "SW",
+          "wrong_keys": 0,
+          "wrong_median": 0.05062743749294896,
+          "wrong_p95": 0.06450849999964703,
+          "wrong_times": [
+            0.043345167010556906,
+            0.04871704199467786,
+            0.05253783299122006,
+            0.06450849999964703
+          ]
+        }
+      ]
+    },
+    {
+      "label": "P_NONE",
+      "model": "M63_G1",
+      "shortest": null,
+      "summary": [
+        {
+          "caps": 4,
+          "controls_clean": true,
+          "exact": 0,
+          "null_keys": 0,
+          "passed": false,
+          "plants": 4,
+          "rung": "1X",
+          "wrong_keys": 0,
+          "wrong_median": 0.02964314550627023,
+          "wrong_p95": 0.0409628750057891,
+          "wrong_times": [
+            0.027430709000327624,
+            0.029012500002863817,
+            0.030273791009676643,
+            0.0409628750057891
+          ]
+        },
+        {
+          "caps": 3,
+          "controls_clean": true,
+          "exact": 0,
+          "null_keys": 0,
+          "passed": false,
+          "plants": 4,
+          "rung": "1_25X",
+          "wrong_keys": 0,
+          "wrong_median": 0.02739812549407361,
+          "wrong_p95": 0.029848374993889593,
+          "wrong_times": [
+            0.02288416698866058,
+            0.026487958995858207,
+            0.028308291992289014,
+            0.029848374993889593
+          ]
+        },
+        {
+          "caps": 1,
+          "controls_clean": true,
+          "exact": 2,
+          "null_keys": 0,
+          "passed": false,
+          "plants": 4,
+          "rung": "SW",
+          "wrong_keys": 0,
+          "wrong_median": 0.03601987448928412,
+          "wrong_p95": 0.041668707999633625,
+          "wrong_times": [
+            0.028687332989647985,
+            0.035901832990930416,
+            0.036137915987637825,
+            0.041668707999633625
+          ]
+        }
+      ]
+    }
+  ],
+  "original_gate_preserved": {
+    "eye_authorized": [],
+    "rows": [
+      {
+        "calls": 4008,
+        "complete": true,
+        "label": "GATE_FAIL",
+        "model": "M61_A4",
+        "passed": false,
+        "recoveries": 2,
+        "rows": [
+          {
+            "book": 41005,
+            "caps": 1,
+            "control_caps": 0,
+            "correct": [
+              1027
+            ],
+            "equivalence_certified": true,
+            "hidden_index": 1416,
+            "null_entries": 502,
+            "null_keys": 0,
+            "plant": 0,
+            "plant_entries": 500,
+            "recovery": false,
+            "residual_count": 0,
+            "right_status": "UNKNOWN",
+            "unique_key": false,
+            "wrong_keys": 0
+          },
+          {
+            "book": 41006,
+            "caps": 0,
+            "control_caps": 0,
+            "correct": [
+              1027
+            ],
+            "equivalence_certified": true,
+            "hidden_index": 1114,
+            "null_entries": 502,
+            "null_keys": 0,
+            "plant": 1,
+            "plant_entries": 500,
+            "recovery": true,
+            "residual_count": 0,
+            "right_status": "EXHAUSTIVE",
+            "unique_key": true,
+            "wrong_keys": 0
+          },
+          {
+            "book": 41007,
+            "caps": 0,
+            "control_caps": 0,
+            "correct": [
+              1027
+            ],
+            "equivalence_certified": true,
+            "hidden_index": 1298,
+            "null_entries": 502,
+            "null_keys": 0,
+            "plant": 2,
+            "plant_entries": 500,
+            "recovery": true,
+            "residual_count": 0,
+            "right_status": "EXHAUSTIVE",
+            "unique_key": true,
+            "wrong_keys": 0
+          },
+          {
+            "book": 41008,
+            "caps": 1,
+            "control_caps": 0,
+            "correct": [
+              1027
+            ],
+            "equivalence_certified": true,
+            "hidden_index": 1407,
+            "null_entries": 502,
+            "null_keys": 0,
+            "plant": 3,
+            "plant_entries": 500,
+            "recovery": false,
+            "residual_count": 0,
+            "right_status": "UNKNOWN",
+            "unique_key": false,
+            "wrong_keys": 0
+          }
+        ],
+        "rung": "1_25X"
+      },
+      {
+        "calls": 4008,
+        "complete": true,
+        "label": "GATE_FAIL",
+        "model": "M61_A1",
+        "passed": false,
+        "recoveries": 2,
+        "rows": [
+          {
+            "book": 41005,
+            "caps": 1,
+            "control_caps": 0,
+            "correct": [],
+            "equivalence_certified": false,
+            "hidden_index": 1769,
+            "null_entries": 502,
+            "null_keys": 0,
+            "plant": 0,
+            "plant_entries": 500,
+            "recovery": false,
+            "residual_count": 0,
+            "right_status": "UNKNOWN",
+            "unique_key": false,
+            "wrong_keys": 0
+          },
+          {
+            "book": 41006,
+            "caps": 1,
+            "control_caps": 0,
+            "correct": [],
+            "equivalence_certified": false,
+            "hidden_index": 694,
+            "null_entries": 502,
+            "null_keys": 0,
+            "plant": 1,
+            "plant_entries": 500,
+            "recovery": false,
+            "residual_count": 0,
+            "right_status": "UNKNOWN",
+            "unique_key": false,
+            "wrong_keys": 0
+          },
+          {
+            "book": 41007,
+            "caps": 0,
+            "control_caps": 0,
+            "correct": [
+              1027
+            ],
+            "equivalence_certified": true,
+            "hidden_index": 1588,
+            "null_entries": 502,
+            "null_keys": 0,
+            "plant": 2,
+            "plant_entries": 500,
+            "recovery": true,
+            "residual_count": 0,
+            "right_status": "EXHAUSTIVE",
+            "unique_key": true,
+            "wrong_keys": 0
+          },
+          {
+            "book": 41008,
+            "caps": 0,
+            "control_caps": 0,
+            "correct": [
+              1027
+            ],
+            "equivalence_certified": true,
+            "hidden_index": 1159,
+            "null_entries": 502,
+            "null_keys": 0,
+            "plant": 3,
+            "plant_entries": 500,
+            "recovery": true,
+            "residual_count": 0,
+            "right_status": "EXHAUSTIVE",
+            "unique_key": true,
+            "wrong_keys": 0
+          }
+        ],
+        "rung": "1_25X"
+      }
+    ]
+  },
+  "recount": {
+    "actual_calls": 16400,
+    "answer_seals": 24,
+    "capped_calls": 30,
+    "engine_and_action_tables_unchanged": true,
+    "eye_packet_not_reopened_by_recount": true,
+    "frozen_scripts": 16,
+    "historical_pin_errors": [],
+    "historical_pins": 41,
+    "output_seals": [
+      {
+        "outputs": 2200,
+        "path": "EYE_M61_A4_OUTPUT_SEAL.json",
+        "sha256": "bff9a0dcde8230efa499f62ce23c1deea2498b987e6e8d6de123afbfdce391a2"
+      },
+      {
+        "outputs": 2000,
+        "path": "EYE_NULL_M61_A4_OUTPUT_SEAL.json",
+        "sha256": "1d36b0df3fe4f17e1bf29b663b2fafccb2fe796957dbe00c84787c1f4ff3b15d"
+      },
+      {
+        "outputs": 4008,
+        "path": "GATEV2_M61_A4_OUTPUT_SEAL.json",
+        "sha256": "a3d194eb6e99ff594b5bafd571c2bb960def2b13757050fb81ea67b860ab6612"
+      },
+      {
+        "outputs": 4008,
+        "path": "GATE_M61_A1_OUTPUT_SEAL.json",
+        "sha256": "83626698a3951313df365ce4a5689ce8daae8b97d497028234083731c12ca31f"
+      },
+      {
+        "outputs": 4008,
+        "path": "GATE_M61_A4_OUTPUT_SEAL.json",
+        "sha256": "050bcb855b2438f1ee89046a4a4d1b0549891e0fc812c860d881b750416f101e"
+      },
+      {
+        "outputs": 36,
+        "path": "LADDER_OUTPUT_SEAL_M61_A1.json",
+        "sha256": "f712752099005f5879341e1d4f8eb75d8a3b1b479b5f66d8a98882bf9400f385"
+      },
+      {
+        "outputs": 36,
+        "path": "LADDER_OUTPUT_SEAL_M61_A4.json",
+        "sha256": "2c439f942bd86106afd66e3f5d1a1b15d6e550a69b80eb5861372c19ec47b819"
+      },
+      {
+        "outputs": 36,
+        "path": "LADDER_OUTPUT_SEAL_M62_K1.json",
+        "sha256": "6a206f7128d2b638235525420ae5f7789cbddb1af6773cc688571a97b1ee330f"
+      },
+      {
+        "outputs": 36,
+        "path": "LADDER_OUTPUT_SEAL_M63_G1.json",
+        "sha256": "b84c916631f84ac7f99aab5aed334dbd1aee56cf6f5a45b7a488587f9e3c5f96"
+      },
+      {
+        "outputs": 16,
+        "path": "PRICE_OUTPUT_SEAL_M61_A1.json",
+        "sha256": "03d35eacd06a472e0ad8bf8809c0a684ba9cb97ea61b15e5a8108169148024ad"
+      },
+      {
+        "outputs": 16,
+        "path": "PRICE_OUTPUT_SEAL_M61_A4.json",
+        "sha256": "80e812fa340ecc88e60efd8e711810562ea503f472b928e21a2487ddfb853769"
+      }
+    ],
+    "physical_characters": 44161,
+    "solver_wall_seconds_sum": 2758.4424657968834,
+    "status": "PASS",
+    "statuses": {
+      "EMPTY": 16339,
+      "EXHAUSTIVE": 31,
+      "UNKNOWN": 30
+    },
+    "utc": "2026-11-04T00:56:59.119900+00:00",
+    "witnesses": 43
+  },
+  "report_generation_accounting": {
+    "awake_cap_seconds": 14400,
+    "awake_seconds": 4109.040858,
+    "extra_margin_seconds": 120,
+    "machine_cap_seconds": 18000,
+    "machine_rule": "all UTCelapsed plus measured concurrent solver overlap plus120s proof/controller allowance",
+    "machine_seconds": 4343.224808029133,
+    "max_numerical_workers": 2,
+    "utc": "2026-11-04T01:00:10.040332+00:00"
+  }
+}
