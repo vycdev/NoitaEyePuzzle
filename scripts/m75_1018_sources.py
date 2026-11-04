@@ -2,7 +2,7 @@
 from m75_1018_common import *
 import urllib.request
 CLONES=[Path('/Users/vycdev/code/NoitaEyePuzzle'),ROOT,Path('/Users/vycdev/code/NoitaEyePuzzle-lane3')]
-def metadata():
+def metadata(tag=''):
     used=set();hashes=set();rows=[]
     def walk(z,key='',trail=()):
         if isinstance(z,dict):
@@ -32,8 +32,9 @@ def metadata():
                 else:walk(json.loads(txt))
             except ValueError:used.update(map(int,re.findall(r'(?i)\bPG\s*[_-]?(\d{1,6})\b',txt)))
             hashes.update(re.findall(r'\b[a-f0-9]{64}\b',txt));rows.append(dict(path=str(p),sha256=sha(p),new_book_ids=sorted(used-before)))
-    write(G/'SOURCE_METADATA1018.json',rows)
-    write(R/'SOURCE_AUDIT1018.json',dict(clones=[str(c)for c in CLONES],files=len(rows),used_ids=sorted(used),hash_count=len(hashes),manifest_sha256=sha(G/'SOURCE_METADATA1018.json'),concurrent_reservations=[r for r in rows if any(str(n)in r['path']for n in [1013,1015,1017])],metadata_only=True))
+    stem=(tag+'_'if tag else'')
+    write(G/(stem+'SOURCE_METADATA1018.json'),rows)
+    write(R/(stem+'SOURCE_AUDIT1018.json'),dict(clones=[str(c)for c in CLONES],files=len(rows),used_ids=sorted(used),hash_count=len(hashes),manifest_sha256=sha(G/(stem+'SOURCE_METADATA1018.json')),concurrent_reservations=[r for r in rows if any(str(n)in r['path']for n in [1013,1015,1017])],metadata_only=True))
     return used,hashes
 def main():
     clock('stage2_sources_before');used,hashes=metadata();books=[];catalogs=[]

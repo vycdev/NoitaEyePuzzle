@@ -74,8 +74,14 @@ def grade():
         correct=sum(x==y for x,y in zip(flatten(h['text']),flatten(ans['text'])))if h else 0
         exact=bool(h and h['text']==ans['text']);bexact=bool(base and base['text']==ans['text'])
         retained=prior(ans['q'],s['proposal'])and all(ans['text'][u][t]==ans['text'][v][z]for u,t,v,z in j['ties'])
-        cut=b['nodes']/s['nodes']if s['nodes']and s['exhaustive']and b['exhaustive']and exact and bexact else None
-        row=dict(proposal=s['proposal'],shape=s['shape'],plant=s['plant'],A=s['A'],name=s['name'],exact=exact,correct=correct,keys=s['hits'],exhaustive=s['exhaustive'],baseline_name=b['name'],baseline_exact=bexact,baseline_keys=b['hits'],baseline_exhaustive=b['exhaustive'],nodes=s['nodes'],baseline_nodes=b['nodes'],completed_truth_node_cut=cut,truth_retained_by_extra_predicate=retained,wall_seconds=s['wall_seconds'],baseline_wall_seconds=b['wall_seconds'],reencrypted=bool(h),residual=1027-correct if h else None)
+        # A capped no-witness baseline proves a lower bound on nodes to truth.
+        # Total completed-census nodes are not a first-truth-node measurement.
+        # This interpretation is fixed before any pilot answer file is opened.
+        first= witnesses(s['name'])[:1]
+        first_exact=bool(first and first[0]['text']==ans['text'])
+        cut=b['nodes']/s['first_hit_nodes']if first_exact and s.get('first_hit_nodes')and not b['hits']and not b['exhaustive']else None
+        census_cut=b['nodes']/s['nodes']if s['nodes']and s['exhaustive']and b['exhaustive']and exact and bexact else None
+        row=dict(proposal=s['proposal'],shape=s['shape'],plant=s['plant'],A=s['A'],name=s['name'],exact=exact,correct=correct,keys=s['hits'],exhaustive=s['exhaustive'],baseline_name=b['name'],baseline_exact=bexact,baseline_keys=b['hits'],baseline_exhaustive=b['exhaustive'],nodes=s['nodes'],baseline_nodes=b['nodes'],completed_truth_node_cut=cut,truth_node_cut_is_lower_bound=cut is not None,completed_census_node_ratio=census_cut,truth_retained_by_extra_predicate=retained,wall_seconds=s['wall_seconds'],baseline_wall_seconds=b['wall_seconds'],reencrypted=bool(h),residual=1027-correct if h else None)
         grades.append(row);anatomy.append(dict(**row,true_keyword=ans['w'][:2],last_keyword=s.get('last_keyword'),max_named=s.get('max_named'),dominant_depth=sorted(enumerate(s.get('named_hist',[])),key=lambda x:-x[1])[:6],true_keyword_nodes=s.get('word_nodes',[0]*900)[ans['w'][0]*s['A']+ans['w'][1]],tie_rejects=s.get('tie_rejects',0),prior_rejects=s.get('prior_rejects',0),ac_removed=s.get('ac_removed',0)))
     proposals=[]
     for p in list(IDS)[1:]:
