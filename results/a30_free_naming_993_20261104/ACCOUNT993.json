@@ -1,0 +1,20 @@
+{
+  "accounting": "Charge all UTC elapsed including planning and serialproofs, plus measured own-worker overlap; 25.2s setup overlap and 30s optional-audit deviation charge. Macnever sleeps; no power/eventlogs. Two solver slots; one library thread each; optional audit overlap admitted a third worker briefly and received30sextracharge.",
+  "awake_minutes": 53.0910189,
+  "checkpoint_utc": "2026-11-04T01:59:53.461107+00:00",
+  "conservative_machine_minutes": 57.91519339118398,
+  "limit_awake_minutes": 240,
+  "limit_machine_minutes": 300,
+  "solver_call_wall_seconds": 2362.8646331472587,
+  "start_utc": "2026-11-04T01:06:48+00:00",
+  "worker_deviation": {
+    "audit_status": "Finished; no helper remains",
+    "duration_upper_seconds": 30,
+    "event": "Optional finite action-equation audit launched while the two-slot ladder scheduler was active; this briefly admitted a third task-owned numerical worker.",
+    "extra_machine_seconds_charged": 30,
+    "impact": "No model, source, seeds, call cap, output selection or null law changed. Positive calls kept the same60snativewallcap. Subsequent gate/Eye stages retain only the two-slot solver. Workerlimitcomplianceisnotclaimedforthebriefauditinterval.",
+    "other_processes_touched": false,
+    "utc": "2026-11-04T01:24:38.784565+00:00"
+  },
+  "workers_stopped": true
+}

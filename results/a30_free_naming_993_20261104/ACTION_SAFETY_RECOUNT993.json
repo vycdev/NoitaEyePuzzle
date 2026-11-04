@@ -1,0 +1,30 @@
+{
+  "eye_values_read": false,
+  "proof": "With old deck D and emitted face D[C_a], the next deck is Dnew[p]=D[P[p]]. Immediate repetition at any reader C_b would require P[C_b]=C_a. The audited disjoint reader images rule this out, independently of the free naming.",
+  "rows": [
+    {
+      "actions": 27000,
+      "all_reader_images_outside_bank": true,
+      "model": "M61_A4",
+      "provenance": "ba1da87b3fc157f9a686cb42675c28ba1cc1f4f707ab79d6d247939c52abc9f0",
+      "reader_input_tests": 810000
+    },
+    {
+      "actions": 10800,
+      "all_reader_images_outside_bank": true,
+      "model": "M61_A1",
+      "provenance": "f1692898789c50ead163595be6e7b8f37003c0caaa7b0434f2037a08eba431c1",
+      "reader_input_tests": 324000
+    },
+    {
+      "actions": 900,
+      "all_reader_images_outside_bank": true,
+      "model": "CL",
+      "provenance": "CL equation factors over a and w[a%4], all 900 combinations",
+      "reader_input_tests": 27000
+    }
+  ],
+  "scope_correction": "The optional earlier ACTION_ALGEBRA_AUDIT993 sampled P[C_a] for its current letter. That test alone is insufficient to prove the all-next-letter no-repeat claim. This post-run recount checks P[C_b] outside the entire reader bank for every next letter b and every action. It supplies no additional recovery or gate credit.",
+  "settings_changed": false,
+  "status": "PASS"
+}
