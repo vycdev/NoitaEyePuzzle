@@ -16,9 +16,11 @@ def rawcall(name,a,ct,e,cap):
   s=SAVED[name];assert sha(G/'inputs'/(name+'.in'))==s['input_sha256']and sha(G/'outputs'/(name+'.jsonl'))==s['output_sha256'];return s
  s=call(name,a['model'],ct,cribs(e,a['A']),cap=cap,A=a['A']);SAVED[name]=s;return s
 
-def ladder(name,a,ct,e,stop_on_hit=False):
+def ladder(name,a,ct,e,stop_on_hit=False,eye_remaining=None):
  r=[rawcall(name+'_r1',a,ct,e,60)]
- if not r[-1]['exhaustive']and r[-1]['status']=='UNKNOWN'and not(stop_on_hit and r[-1]['hits']):r.append(rawcall(name+'_r2',a,ct,e,600))
+ if not r[-1]['exhaustive']and r[-1]['status']=='UNKNOWN'and not(stop_on_hit and r[-1]['hits']):
+  if elapsed()+902<12000 and(eye_remaining is None or eye_remaining-r[0]['wall_seconds']>=602):r.append(rawcall(name+'_r2',a,ct,e,600))
+  else:write(R/'TIME_LIMIT1004.json',dict(stage=name,blocker='The600second rung2 plus closeout orperarm30minuteEye budget doesnotfit remainingtime; callstaysUNKNOWN, noabsence/gatecredit',elapsed=elapsed()))
  hh={digest([h['w'],h['q']]):h for s in r for h in hits(s['name'])}
  return dict(name=name,rungs=[s['name']for s in r],exhaustive=r[-1]['exhaustive'],hits=len(hh),witnesses=list(hh.values()),seconds=sum(s['seconds']for s in r),wall_seconds=sum(s['wall_seconds']for s in r),nodes=sum(s['nodes']for s in r),rung1_cap=not r[0]['exhaustive'],cap=not r[-1]['exhaustive'])
 
@@ -41,10 +43,10 @@ def submenu(a,truth,seed):
 def sweep(phase,a,i,ct,m,hidden=None,stop_bad=True,eye=False):
  rows=[];started=time.monotonic()
  for kind,k,e in entries(m):
-  if eye and phase=='EYE'and time.monotonic()-started+660>1800:break
-  if elapsed()+960>=12000:
-   write(R/'TIME_LIMIT1004.json',dict(stage=phase,arm=a['arm'],plant=i,completed=len(rows),planned=len(entries(m)),elapsed=elapsed(),blocker='200minute conservative machine budget cannot admit another60+600second ladder plus300second closeout'));break
-  name=f'{phase}_{a["arm"]}_p{i}_{kind}_{k:05d}';s=ladder(name,a,ct,e,stop_on_hit=eye);s.update(phase=phase,arm=a['arm'],plant=i,kind=kind,index=k,entry=e['id']);rows.append(s)
+  if eye and phase=='EYE'and time.monotonic()-started+62>1800:break
+  if elapsed()+362>=12000:
+   write(R/'TIME_LIMIT1004.json',dict(stage=phase,arm=a['arm'],plant=i,completed=len(rows),planned=len(entries(m)),elapsed=elapsed(),blocker='200minute conservative machine budget cannot admit another60second rung1 plus300second closeout'));break
+  name=f'{phase}_{a["arm"]}_p{i}_{kind}_{k:05d}';s=ladder(name,a,ct,e,stop_on_hit=eye,eye_remaining=1800-(time.monotonic()-started)if eye and phase=='EYE'else None);s.update(phase=phase,arm=a['arm'],plant=i,kind=kind,index=k,entry=e['id']);rows.append(s)
   # Persist complete witnesses under ignored bulk, receipts retain hashes/counts.
   append(G/'logical_calls.jsonl',s)
   positive=hidden is not None and kind=='real'and k==hidden
@@ -135,7 +137,7 @@ def eye():
    nm=dict(real=real,D1=D1,D2=D2);write(G/f'EYE_NULL_menu_{a["arm"]}_{i}.json',nm);rr=sweep('EYE_NULL',a,i,n,nm,eye=True);rows+=rr
    if any(s['hits']or s['cap']for s in rr):break
   if len(rows)==8400 and not any(s['hits']or s['cap']for s in rows):rows+=sweep('EYE',a,0,ct,m,eye=True)
-  seal('EYE_'+a['arm'],rows);classes={k:dict(calls=len(v),keys=sum(s['hits']for s in v),caps=sum(s['cap']for s in v),seconds=sum(s['wall_seconds']for s in v),native_seconds=sum(s['seconds']for s in v))for k in ['EYE_real','EYE_D1','EYE_D2','EYE_NULL_real','EYE_NULL_D1','EYE_NULL_D2']for v in [[s for s in rows if s['phase']+'_'+s['kind']==k]]};complete=len(rows)==8400+len(entries(m));label=read(R/'EYE_HIT1004.json')['label']if(R/'EYE_HIT1004.json').exists()else'EYE_EMPTY'if complete and not any(s['cap']for s in rows)else'EYE_PARTIAL';out.append(dict(arm=a['arm'],label=label,classes=classes,complete=complete,planned_eye=len(entries(m)),nulls_first=True));write(R/'EYE_RUN1004.json',dict(arms=out));clock('stage4_arm_checkpoint',arm=a['arm'],label=label)
+  seal('EYE_'+a['arm'],rows);classes={k:dict(calls=len(v),physical_calls=sum(len(s['rungs'])for s in v),rung1_caps=sum(s['rung1_cap']for s in v),keys=sum(s['hits']for s in v),caps=sum(s['cap']for s in v),seconds=sum(s['wall_seconds']for s in v),native_seconds=sum(s['seconds']for s in v))for k in ['EYE_real','EYE_D1','EYE_D2','EYE_NULL_real','EYE_NULL_D1','EYE_NULL_D2']for v in [[s for s in rows if s['phase']+'_'+s['kind']==k]]};complete=len(rows)==8400+len(entries(m));label=read(R/'EYE_HIT1004.json')['label']if(R/'EYE_HIT1004.json').exists()else'EYE_EMPTY'if complete and not any(s['cap']for s in rows)else'EYE_PARTIAL';out.append(dict(arm=a['arm'],label=label,classes=classes,complete=complete,planned_eye=len(entries(m)),nulls_first=True));write(R/'EYE_RUN1004.json',dict(arms=out));clock('stage4_arm_checkpoint',arm=a['arm'],label=label)
   if(R/'EYE_HIT1004.json').exists():break
  clock('stage4_checkpoint',arms=[dict(arm=a['arm'],label=a['label'])for a in out])
 if __name__=='__main__':{'power':power,'generate':gate_generate,'gate':gate,'eye':eye}[sys.argv[1]]()
