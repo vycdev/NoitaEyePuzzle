@@ -65,3 +65,5 @@ a319dcdc2 step1030 stage0 pins and reservation audit
 ```
 
 NEXT: Enumerate every surviving CL keyword first, then freeze and test fair annealing across all roots on fresh full-domain synthetic plants.
+
+Final verification **2026-11-04T21:57:12.483607+00:00**: **51.791 measured awake / 103.583 conservative machine minutes**, plus a two-machine-minute allowance for final Git closeout, **106 total charged machine minutes**. All 8,082 generated files match their hashes, syntax and staged artifact checks pass, worktree/origin are synchronized at the closeout checkpoint, and no helper remains. Closeout checkpoint: `3d6f7ef94`.
