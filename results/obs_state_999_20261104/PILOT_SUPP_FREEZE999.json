@@ -1,0 +1,215 @@
+{
+  "before_generation": true,
+  "cap_seconds": 15,
+  "members": [
+    {
+      "A": 27,
+      "active_states": 20,
+      "h": 2,
+      "id": "H2_A27_pair_[0, 2]_RESET",
+      "map": {
+        "id": "pair_[0, 2]_RESET",
+        "k": 1,
+        "kind": "pair",
+        "nominal_states": 25,
+        "pair": [
+          0,
+          2
+        ],
+        "r": 20,
+        "reason": "Two visible trigram coordinates select a substitution.",
+        "reset": true
+      },
+      "route": "menu"
+    },
+    {
+      "A": 30,
+      "active_states": 20,
+      "h": 2,
+      "id": "H2_A30_pair_[0, 2]_RESET",
+      "map": {
+        "id": "pair_[0, 2]_RESET",
+        "k": 1,
+        "kind": "pair",
+        "nominal_states": 25,
+        "pair": [
+          0,
+          2
+        ],
+        "r": 20,
+        "reason": "Two visible trigram coordinates select a substitution.",
+        "reset": true
+      },
+      "route": "menu"
+    },
+    {
+      "A": 27,
+      "active_states": 17,
+      "h": 2,
+      "id": "H2_A27_pair_[1, 2]_RESET",
+      "map": {
+        "id": "pair_[1, 2]_RESET",
+        "k": 1,
+        "kind": "pair",
+        "nominal_states": 25,
+        "pair": [
+          1,
+          2
+        ],
+        "r": 17,
+        "reason": "Two visible trigram coordinates select a substitution.",
+        "reset": true
+      },
+      "route": "menu"
+    },
+    {
+      "A": 30,
+      "active_states": 17,
+      "h": 2,
+      "id": "H2_A30_pair_[1, 2]_RESET",
+      "map": {
+        "id": "pair_[1, 2]_RESET",
+        "k": 1,
+        "kind": "pair",
+        "nominal_states": 25,
+        "pair": [
+          1,
+          2
+        ],
+        "r": 17,
+        "reason": "Two visible trigram coordinates select a substitution.",
+        "reset": true
+      },
+      "route": "menu"
+    },
+    {
+      "A": 30,
+      "active_states": 11,
+      "h": 2,
+      "id": "H2_A30_mod_11_RESET",
+      "map": {
+        "id": "mod_11_RESET",
+        "k": 1,
+        "kind": "mod",
+        "nominal_states": 11,
+        "r": 11,
+        "reason": "Small cyclic indicator on the previous public numeric label.",
+        "reset": true
+      },
+      "route": "menu"
+    },
+    {
+      "A": 27,
+      "active_states": 20,
+      "h": 2,
+      "id": "H2_A27_pair_[0, 2]_CARRY",
+      "map": {
+        "id": "pair_[0, 2]_CARRY",
+        "k": 1,
+        "kind": "pair",
+        "nominal_states": 25,
+        "pair": [
+          0,
+          2
+        ],
+        "r": 20,
+        "reason": "Two visible trigram coordinates select a substitution.",
+        "reset": false
+      },
+      "route": "menu"
+    },
+    {
+      "A": 30,
+      "active_states": 20,
+      "h": 2,
+      "id": "H2_A30_pair_[0, 2]_CARRY",
+      "map": {
+        "id": "pair_[0, 2]_CARRY",
+        "k": 1,
+        "kind": "pair",
+        "nominal_states": 25,
+        "pair": [
+          0,
+          2
+        ],
+        "r": 20,
+        "reason": "Two visible trigram coordinates select a substitution.",
+        "reset": false
+      },
+      "route": "menu"
+    },
+    {
+      "A": 27,
+      "active_states": 17,
+      "h": 2,
+      "id": "H2_A27_pair_[1, 2]_CARRY",
+      "map": {
+        "id": "pair_[1, 2]_CARRY",
+        "k": 1,
+        "kind": "pair",
+        "nominal_states": 25,
+        "pair": [
+          1,
+          2
+        ],
+        "r": 17,
+        "reason": "Two visible trigram coordinates select a substitution.",
+        "reset": false
+      },
+      "route": "menu"
+    },
+    {
+      "A": 30,
+      "active_states": 17,
+      "h": 2,
+      "id": "H2_A30_pair_[1, 2]_CARRY",
+      "map": {
+        "id": "pair_[1, 2]_CARRY",
+        "k": 1,
+        "kind": "pair",
+        "nominal_states": 25,
+        "pair": [
+          1,
+          2
+        ],
+        "r": 17,
+        "reason": "Two visible trigram coordinates select a substitution.",
+        "reset": false
+      },
+      "route": "menu"
+    },
+    {
+      "A": 30,
+      "active_states": 11,
+      "h": 2,
+      "id": "H2_A30_mod_11_CARRY",
+      "map": {
+        "id": "mod_11_CARRY",
+        "k": 1,
+        "kind": "mod",
+        "nominal_states": 11,
+        "r": 11,
+        "reason": "Small cyclic indicator on the previous public numeric label.",
+        "reset": false
+      },
+      "route": "menu"
+    }
+  ],
+  "model_prior": "Exactly the original uniform disjoint2-homophone row prior; original997 source conditioning and original977 models unchanged.",
+  "nulls": 2,
+  "original_pilot_sha256": "83e78244717e388ce08bca4855c38a60b09425a39f0f01912938acb7ab46b66b",
+  "plants": 2,
+  "reason": "Coverage completion of ten previously untested maps from the ORIGINAL58-map/18-survivor fallback menu. No failed map is retried; no hyperparameter/score/acceptance threshold is loosened.",
+  "restarts": 16,
+  "seed_namespace": "999250000+1000*j+10*i; key+1, null+2, search999350000+100*j+i",
+  "solver_sha256": "d84fb3fdd4d570f67a4021e138f90645a33670b351d7e1f8c62dac8014c75060",
+  "source_sha256": "d4d80a530e3d75166066fce9d69e46fae5400260cdde6a0b31a2db51950e8931",
+  "steps": 200000,
+  "thresholds": {
+    "27_1": -2.697096791792345,
+    "27_2": -2.225531851205494,
+    "30_1": -3.1071472918279213,
+    "30_2": -2.294133165183077
+  },
+  "wrapper_sha256": "e03f69b3e551d6604a65dd2a07f0894c719848eca2c85b254a7983fe1c2cbdfa"
+}
