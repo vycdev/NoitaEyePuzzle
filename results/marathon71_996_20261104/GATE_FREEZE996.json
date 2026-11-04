@@ -1,0 +1,88 @@
+{
+  "all_cohort_outputs_sealed_before_answers": true,
+  "before_gate_generation": true,
+  "binaries": {
+    "results/marathon71_996_20261104/generated/null.dylib": {
+      "bytes": 53608,
+      "sha256": "40cd497a3bc6568562b3fd736618a4d3087013ab1149f0341e7563217ac5d7a8"
+    },
+    "results/marathon71_996_20261104/generated/sweep.dylib": {
+      "bytes": 50280,
+      "sha256": "e4e52b0042abc61b32f31e3efbdb4808c8b22519e4ea4485def4db6bd5ff3020"
+    }
+  },
+  "domain": [
+    0,
+    564898
+  ],
+  "files": {
+    "scripts/m71_996_campaign.py": "fdd6adf4dc1cf01f090f40866b10d01db28a6ad472dd24bd96ff3cdd76214e3e",
+    "scripts/m71_996_common.py": "e7852b0cbe9398cf6ad4b289a2288c5d4372252f67d02e5a7b43c9966f10364c",
+    "scripts/m71_996_controls.py": "f03fae972059a924a430bd57a8482576d6dc69d41568617197fa5e7c835af8d7",
+    "scripts/m71_996_eye.py": "b880a75d0e48fa8e3ba9a694a39f9a236c24084cdaa649833d4e81cf4c570d9d",
+    "scripts/m71_996_models.py": "51c12bec3ef6d0e04b3da329ff6ab9847373cf2938a888ef26fef7d74406fd82",
+    "scripts/m71_996_native.py": "ac42e87894608b88a5c7757e3d69615fd91964839a493fb4ae4cee49d7119f08",
+    "scripts/m71_996_null_detect.cpp": "3a7c2c62dc7c626ec26f8af905704779dce389f84d1723d6218f81800a4d2084",
+    "scripts/m71_996_null_kernel.cpp": "8c839fda1df45b95fcb9128424f4b3a4e7b047c21d52cbc9b016c4731776a356",
+    "scripts/m71_996_nullcert.py": "167a36d73402294bbd31169f8e2d03a929854c2ce3f05dae5307704091d42508",
+    "scripts/m71_996_nulls.py": "941879f4b948fc7268e6be74a3f666c5eb375c193b404b7bb1c8560058363bef",
+    "scripts/m71_996_proposals.py": "d262b7c7ca1055d8d568bc1049966e3e4b4ec7de284b456f81aedbc4f078e367",
+    "scripts/m71_996_protocol.py": "0caff54171954c60e70e338a2788ef7a194e6b7925d58d7f8e8270ab27b03179",
+    "scripts/m71_996_reference.py": "b18a51a34138c7263556b1131c0d7c375fb2f9a7637561ff475bef4807ab3e11",
+    "scripts/m71_996_screen.py": "7c2abb89ff39113b2a46b4c203b79b6063ed785a528e5acf488ef234d3db9703",
+    "scripts/m71_996_setup.py": "3a9d267903dbe7f61ae350509e980b7622a77b1a2c94aa52abc3f13ca4c5289d",
+    "scripts/m71_996_source.py": "6621e7499b9cec03c45fece5d90aa4aa0d47ddffa01d596903515cd05cdb13a6",
+    "scripts/m71_996_sources.py": "dc4b13362d8ba420f02622a454d93fcd9ddfa24f84ebfbc05c0133caef8a5caa",
+    "scripts/m71_996_sweep.cpp": "7d00441c792cb99515e6cc1a873d82e9d3086a69cfe41ef9e7212f5923ef31c6",
+    "scripts/m71_996_tables.h": "c6327f549d23ca3f7cc0c253ddbdad5fe1e0a39aa8862e3bfb9e07f7c76b899d"
+  },
+  "gate_does_not_retune_structure": "All planted fork/copy/no-double properties replay; Pearson/occupancy are reported without selecting or redrawing any gate case. Two-plant structural compatibility is a finite screen, not a population guarantee.",
+  "gate_script_sha256": "fdd6adf4dc1cf01f090f40866b10d01db28a6ad472dd24bd96ff3cdd76214e3e",
+  "identifiability": "PILOT_FREEZE996 proves a nontrivial common first-character/reset-phase equivalence. Actual complete-census alternatives and independent witnesses are preserved per case.",
+  "max_survivors": 1000,
+  "models": [
+    "QW",
+    "TD",
+    "RJ",
+    "LR",
+    "GJ",
+    "QR"
+  ],
+  "nominal_keys_per_call": 564898,
+  "owner_rule": "At least3/4 fresh plants recover >=98%; every residual is certified ciphertext-equivalent by an independent complete legal-key witness; exact all-message re-encryption; models with proved unique plaintext require exact recovery. All four matched nulls must exhaust with zero legal keys, a stronger condition than no readable text. No retry after failure.",
+  "pilot_results_sha256": "6951c67f01f54cc75154e19f0f5a817aa43e558fe57d34c0c87032a0059434f5",
+  "proposals": [
+    0,
+    1,
+    4,
+    7,
+    8,
+    9
+  ],
+  "seconds_per_call": 1200,
+  "seeds": {
+    "i": "0..3",
+    "key": "996310000+10*j+i",
+    "null": "996320000+10*j+i",
+    "source": "996300000+10*j+i",
+    "source_feasibility": "SCREEN_FREEZE996:32 source-only attempts, +1000 per attempt; no encrypted-packet retry"
+  },
+  "selection": "Minimum numeric legal complete key, unchanged from pilot.",
+  "solver_data": "Input-only consumer; no book ID, source offsets, copied plaintext, opening guess, or expected key reaches the census.",
+  "source_books": {
+    "A27": [
+      71001,
+      71002,
+      71003,
+      71004
+    ],
+    "A30": [
+      79001,
+      79002,
+      79033,
+      79034
+    ]
+  },
+  "source_plan_sha256": "a0cfc21633a2afa815169b917e0d783ef083a46a150c8b632156e9d483b763c6",
+  "sources_sha256": "192e81296aabfa31c04e955da3eaeebcabd4ec7bde91d6f599415af568993430"
+}
