@@ -20,8 +20,9 @@ for r in records:
     if r['witness']:
         w=r['witness'];r['grade']=grade(83,a,d['ct'],w['keyword'],w['q'],ans)
         r['same_key_as_planted']=w['keyword']==ans['w'] and w['q']==ans['q']
-    else:r['grade']={'owner_pass':False,'correct':0,'total':1027,'unresolved':True}
+    else:r['grade']={'owner_pass':False,'correct':0,'total':1027,'unresolved':r['call']['status']=='UNRESOLVED'}
+    r['complete_false_refutation']=r['call']['status']=='COMPLETE' and not r['call']['keys']
     r['grade_agreement']=r['original_pass']==r['grade']['owner_pass']
     del r['witness']
-write(OUT/'EXPOSED1023.json',{'records':records,'recoveries':sum(r['grade']['owner_pass'] for r in records),'grade_agreements':sum(r['grade_agreement'] for r in records),'caps':sum(r['call']['status']=='UNRESOLVED' for r in records)})
+write(OUT/'EXPOSED1023.json',{'records':records,'recoveries':sum(r['grade']['owner_pass'] for r in records),'grade_agreements':sum(r['grade_agreement'] for r in records),'caps':sum(r['call']['status']=='UNRESOLVED' for r in records),'complete_false_refutations':sum(r['complete_false_refutation'] for r in records)})
 checkpoint('stage2_exposed_complete',recoveries=sum(r['grade']['owner_pass'] for r in records))

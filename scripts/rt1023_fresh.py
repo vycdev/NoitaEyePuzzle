@@ -5,6 +5,7 @@ from rt1023_nulls import null
 import random
 checkpoint('stage2_fresh_before_generation')
 assert read(OUT/'FRESH_FREEZE1023.json')['status']=='FROZEN_BEFORE_GENERATION'
+assert read(OUT/'FRESH_BUILD_SUPPLEMENT1023.json')['new_binary']['sha256']==sha(GEN/'engine')
 books=read(OUT/'RESERVATIONS1023.json')['new_books'];packets=[]
 for i,book in enumerate(books):
     a=book['A'];text,source=plant_text(book['book'],a,1023200000+i)
@@ -36,7 +37,8 @@ for r in records:
     else:r['negative_key']=r['witness'] is not None
     del r['witness']
 passes=sum(r.get('grade',{}).get('owner_pass',False) for r in records);negative_keys=sum(r.get('negative_key',False) for r in records)
-exposed=read(OUT/'EXPOSED1023.json')['recoveries']
-verdict='DISAGREES' if negative_keys else ('AGREES' if exposed>=7 and passes>=3 else 'PARTIAL')
+old=read(OUT/'EXPOSED1023.json');exposed=old['recoveries']
+false_refutations=sum(r['call']['status']=='COMPLETE' and not r['call']['keys'] for r in old['records'])
+verdict='DISAGREES' if negative_keys or false_refutations else ('AGREES' if exposed>=7 and passes>=3 else 'PARTIAL')
 write(OUT/'FRESH1023.json',{'records':records,'passes':passes,'negative_keys':negative_keys,'negative_empty':sum(r['kind']!='plant' and r['call']['status']=='COMPLETE' for r in records),'negative_unresolved':sum(r['kind']!='plant' and r['call']['status']=='UNRESOLVED' for r in records),'stage_verdict':verdict})
 checkpoint('stage2_complete',exposed=exposed,fresh=passes,negative_keys=negative_keys,verdict=verdict)

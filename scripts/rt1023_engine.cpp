@@ -147,7 +147,7 @@ int main(int argc,char**argv){
  powers[0]=1;size_t size=0;for(int n=1;n<=5;n++){powers[n]=powers[n-1]*A;offsets[n]=size;size+=powers[n];}
  if(argc>1&&string(argv[1])!="-"){ifstream f(argv[1],ios::binary);lm.resize(size);f.read((char*)lm.data(),size*sizeof(float));if(!f)return 6;}
  for(int x:xs){for(int k:ks){
-  if(stopped||timed())break;xword=x;kword=k;makeActions();started++;State root;if(!initialize(root)){finished++;continue;}
+  if(stopped||timed())break;xword=x;kword=k;makeActions();started++;State root{};if(!initialize(root)){finished++;continue;}
   if(mode){Failure fail;bool legal=traceRoot(root,fail,mode==2);traceOutput(root,fail,legal);finished++;continue;}
   if(!propagate(root)){finished++;continue;}
   for(int band=0;band<=maxBands&&!stopped;band++){

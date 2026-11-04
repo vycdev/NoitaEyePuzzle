@@ -1,0 +1,113 @@
+{
+  "complete_sets": 12,
+  "controls": [
+    {
+      "name": "zero_tiny_00",
+      "same_complete_set": true,
+      "same_nodes": true
+    },
+    {
+      "name": "zero_tiny_01",
+      "same_complete_set": true,
+      "same_nodes": true
+    },
+    {
+      "name": "zero_tiny_02",
+      "same_complete_set": true,
+      "same_nodes": true
+    },
+    {
+      "name": "zero_tiny_03",
+      "same_complete_set": true,
+      "same_nodes": true
+    },
+    {
+      "name": "zero_tiny_04",
+      "same_complete_set": true,
+      "same_nodes": true
+    },
+    {
+      "name": "zero_tiny_05",
+      "same_complete_set": true,
+      "same_nodes": true
+    },
+    {
+      "name": "zero_tiny_06",
+      "same_complete_set": true,
+      "same_nodes": true
+    },
+    {
+      "name": "zero_tiny_07",
+      "same_complete_set": true,
+      "same_nodes": true
+    },
+    {
+      "name": "zero_tiny_08",
+      "same_complete_set": true,
+      "same_nodes": true
+    },
+    {
+      "name": "zero_tiny_09",
+      "same_complete_set": true,
+      "same_nodes": true
+    },
+    {
+      "name": "zero_tiny_10",
+      "same_complete_set": true,
+      "same_nodes": true
+    },
+    {
+      "name": "zero_tiny_11",
+      "same_complete_set": true,
+      "same_nodes": true
+    },
+    {
+      "name": "zero_exposed_A27_0",
+      "same_key": true,
+      "same_nodes": true
+    },
+    {
+      "name": "zero_exposed_A27_2",
+      "same_key": true,
+      "same_nodes": true
+    },
+    {
+      "name": "zero_exposed_A30_0",
+      "same_key": true,
+      "same_nodes": true
+    }
+  ],
+  "exposed_keys_and_node_counts": 3,
+  "fresh_driver": {
+    "bytes": 3263,
+    "path": "/Users/vycdev/code/NoitaEyePuzzle/scripts/rt1023_fresh.py",
+    "sha256": "ef36fb1500bc3784cc3ea965700e4b77561a55f190e63a879995affd364c4b15"
+  },
+  "fresh_freeze": {
+    "bytes": 5209,
+    "path": "/Users/vycdev/code/NoitaEyePuzzle/results/redteam_hybrid_1023_20261104/FRESH_FREEZE1023.json",
+    "sha256": "d41b0d30a580af2e980d64bbc3390b68c9eefb5ab37eba8e733cca408544cd8a"
+  },
+  "new_binary": {
+    "bytes": 77416,
+    "path": "/Users/vycdev/code/NoitaEyePuzzle/results/redteam_hybrid_1023_20261104/generated/engine",
+    "sha256": "77373f70b6fa02d6dcfcef2f635bedb9e15a45a6768d73330435c8ba772895a3"
+  },
+  "old_binary": {
+    "bytes": 77416,
+    "path": "/Users/vycdev/code/NoitaEyePuzzle/results/redteam_hybrid_1023_20261104/generated/engine_v1",
+    "sha256": "f29560b3a5eea02e8395185852c7c0931fafd9d8904a28c148046caf3e6a0cc2"
+  },
+  "reason": "Zero-initialize root state, including not-yet-used rolling-history cells. No action, ranking, propagation, discrepancy or selection change. Earlier scores queried only initialized history, and exact replays agree.",
+  "search_freeze": {
+    "bytes": 1336,
+    "path": "/Users/vycdev/code/NoitaEyePuzzle/results/redteam_hybrid_1023_20261104/SEARCH_FREEZE1023.json",
+    "sha256": "1a5b48a81f35310ba7d067cf5506273e3e2bf92be5a579c4237b7f59d0f2eab8"
+  },
+  "source": {
+    "bytes": 8448,
+    "path": "/Users/vycdev/code/NoitaEyePuzzle/scripts/rt1023_engine.cpp",
+    "sha256": "b1d41a24749c04fd6436c9f9f58647324e0af6bed6ffaac1ef0a0c0af973cf3f"
+  },
+  "status": "FROZEN_BEFORE_GENERATION"
+}

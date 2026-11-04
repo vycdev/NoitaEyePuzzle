@@ -91,6 +91,7 @@ def replay_sample(row,phase,ordinal):
             independent=root_python(d,*z['keyword'])
             assert all(z[k]==independent[k] for k in ['body','position','reason','support','legal']),('FAILED_CONTROL_root_proof',row,z,independent)
     return {**row,'original_pin':pin(old),'disagrees':disagrees,'root_survivors':legal,'trace':tc,'consumer':call,
+            'first_numeric_keyword_failure':{k:roots[0][k] for k in ['keyword','body','position','reason','support']},
             'deepest_first_contradiction':deepest,'kill_counts':[{'body':b,'position':p,'reason':why,'keywords':n} for (b,p,why),n in sorted(hist.items())]}
 
 def effect_pilot():
@@ -146,12 +147,16 @@ def main():
         rows=[r for r in prefixes if r['kind']==kind]
         curve=[sum(r['largest_legal_uniform_prefix']>=l for r in rows) for l in range(25)]
         curves[kind]={'entries':len(rows),'legal_entry_counts_by_uniform_prefix':curve,'largest_prefix_with_strict_majority':max(l for l,n in enumerate(curve) if n>len(rows)/2),'first_prefix_majority_rejected':next((l for l,n in enumerate(curve) if n<=len(rows)/2),None),'all151_crib_positions_legal':curve[24],'prefix_max_histogram':dict(sorted(collections.Counter(r['largest_legal_uniform_prefix'] for r in rows).items()))}
+    strata=[]
+    for a,group in sorted({(r['A'],r['group']) for r in prefixes}):
+        rows=[r for r in prefixes if r['A']==a and r['group']==group]
+        strata.append({'A':a,'group':group,'entries':len(rows),'prefix_max_histogram':dict(sorted(collections.Counter(r['largest_legal_uniform_prefix'] for r in rows).items())),'legal_entry_counts_by_uniform_prefix':[sum(r['largest_legal_uniform_prefix']>=l for r in rows) for l in range(25)]})
     supports=collections.Counter()
     for r in records:
         for line in Path(r['trace']['output']['path']).read_text().splitlines():
             z=json.loads(line)
             if z['type']=='root':supports.update(z['support'])
     loc=[(j,p) for j,n in enumerate(SHAPE) for p in range(n)]
-    write(OUT/'CONTRA_MAP1023.json',{'status':'REPLAY_AGREES','pilot_effect_separates':separates,'all':distributions(records),'main':distributions([r for r in records if r['phase']=='main']),'prefix_only':curves,'conflict_support_crib_positions':[{'body':loc[i][0],'position':loc[i][1],'keyword_conflicts':n} for i,n in sorted(supports.items())],'proof_scope':'sound conservative dependency supports, not minimal cores; keyword counts are dependent diagnostics, not independent trials','prefix_scope':'exact existence of a partial bijective naming for only the supplied prefix equations, with full frozen keyword domains; does not imply full ciphertext consistency','input_pins':pin(GEN/'Eye_input_pins.json'),'full_records':pin(GEN/'all_replay_records.json'),'full_prefix_records':pin(GEN/'prefix_legalities.json')})
+    write(OUT/'CONTRA_MAP1023.json',{'status':'REPLAY_AGREES','pilot_effect_separates':separates,'all':distributions(records),'main':distributions([r for r in records if r['phase']=='main']),'prefix_only':curves,'prefix_by_stratum':strata,'conflict_support_crib_positions':[{'body':loc[i][0],'position':loc[i][1],'keyword_conflicts':n} for i,n in sorted(supports.items())],'proof_scope':'sound conservative dependency supports, not minimal cores; keyword counts are dependent diagnostics, not independent trials','prefix_scope':'exact existence of a partial bijective naming for only the supplied prefix equations, with full frozen keyword domains; does not imply full ciphertext consistency','input_pins':pin(GEN/'Eye_input_pins.json'),'full_records':pin(GEN/'all_replay_records.json'),'full_prefix_records':pin(GEN/'prefix_legalities.json')})
     checkpoint('stage3_complete',Eye=220,null=120,language_evaluations=0)
 if __name__=='__main__':main()
