@@ -1,0 +1,7 @@
+{
+  "corrections": [
+    "Initial pre-plant source scan mistakenly treated candidate-only excluded_ids as used. It left no Finnish candidates. Final scan still audits those files and hashes but used/reserved/book/source ID fields determine consumption; candidate-only exclusions are not claims of use. Explicit used_ids and reserved_or_used_book_ids are always included.",
+    "Initial P1 binary pin used engine instead of batch_engine. Corrected before freeze; every final required pin is present."
+  ],
+  "no_plant_or_scientific_search_before_corrections": true
+}
