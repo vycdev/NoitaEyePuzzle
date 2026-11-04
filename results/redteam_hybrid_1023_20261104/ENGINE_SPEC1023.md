@@ -1,0 +1,11 @@
+# Independent A4 audit1023
+
+The physical encrypter constructs the bank/complement rotations through the physical chart in SPEC1010, then moves labelled cards to inverse-pull destinations. Emission precedes update, each of nine bodies resets, and c0 is omitted exactly as in1019. A27 is a-z and space; A30 is a-z, ä, ö, å and space. There are83cards and every (x,k) pair is retained.
+
+The search stores site-to-initial-site decks, an injective glyph naming and its inverse. It propagates reverse body order to a fixed point and branches at the most advanced unfinished body, ties in reverse body order. Every unused reader origin is a candidate. The order5 score sums the candidate and subsequent forced letters in that body; contradictions sort last but are retained.
+
+A discrepancy is one non-first candidate. Exact increasing bands emit each leaf only in its exact band. Every legal next letter partitions the remaining completions, and the finite number of new naming bindings bounds the band count by83. A fully traversed band with no excluded non-first choice ends the keyword. Unused glyphs receive ascending unused sites, or every permutation in the reduced controls. No language threshold prunes a candidate. A cap is unresolved. This independently rebuilt LDS-only search is an audit algorithm, not an identical replay of the1019annealing random stream or its1:4scheduler.
+
+The owner grader independently checks both legal keys, full nine-body physical decoding/re-encryption and character agreement. For leading residuals, an additional constructive control transforms q by P_beta composed with inverse(P_a), verifies the common post-first physical state, and verifies all subsequent text. A legal pair of complete keys with identical ciphertext is itself an explicit ciphertext-equivalence witness.
+
+Controls comprise12complete reduced sets against a separate physical permutation oracle, three planted fault types, all35saved1019witnesses and all3,874,745 action bytes including the56tiny bytes. One equivalent-key test initially chose a unique-leading Finnish key; its test precondition was corrected to a nontrivial leading class. Earlier seals were reused without another scientific search. No historical solver source was read, copied or imported.
