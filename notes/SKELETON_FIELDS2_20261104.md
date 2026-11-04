@@ -1,0 +1,7 @@
+# Blank-field skeletons, second attempt — step 1028
+
+Started 2026-11-04 20:25:25 UTC, lane 3. One serial numerical worker; every wall second is conservatively charged as machine/awake time. Research stops by 170 minutes, closeout has 20 minutes within the 190 charged-minute ceiling and the 3.5-hour hard limit. Stage deadlines: pins 15, controls 60, pilot 110, gate/Eye 185, close 205 minutes; the stricter machine allowance controls execution.
+
+Only task-owned paths are written. Frozen 1026 menus and production binary remain unchanged; copied Python modules change harness imports and output paths only. No Eye input is accessed until the alphabet-specific owner gate passes. No protected long-job paths, private fixture, historical answer, other-process intervention or shared-ledger/map edits are allowed. All temporary/cache/bulk outputs stay under the owned ignored generated directory.
+
+Stage 0 passed at 220.228 seconds (3.670 charged minutes). PINS1028 authenticates the requested prior receipts, consumer, S/J sources, 1011 checker, independent physical encrypter and 959 null builder. The production binary and MENUS1026 are unchanged. One exposed 1026 truth replays exactly in every non-clock field, with zero gate credit. All 15 committed lane snapshots were audited, including reservation/used_ids metadata through 1027: no conflicting reservation, plant or exposure was found for PG26728/42768/75875/47533 and PG15316/76614/46741/47172. RESERVATIONS1028 inherits these unplanted books; later concurrent reservations still qualify freshness.
