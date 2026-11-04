@@ -15,6 +15,13 @@ def parse_many(path):
 def pattern(row):
  names={};return[names.setdefault(v,len(names))for v in row]
 def lcp(a,b):return next((i for i,(x,y)in enumerate(zip(a,b))if x!=y),min(len(a),len(b)))
+def replay_or_call(name,model,packets,independent=False):
+ previous=[json.loads(s)for s in(G/'CALLS1033.jsonl').read_text().splitlines()]
+ match=next((c for c in previous if c['name']==name),None)
+ if match is None:return batch(name,model,packets,independent=independent)
+ expected=''.join(encode(p)for p in packets);assert Path(match['input']['path']).read_text()==expected
+ for field in['input','output','table']:assert sha(match[field]['path'])==match[field]['sha256']
+ return[json.loads(s)for s in Path(match['output']['path']).read_text().splitlines()],match
 def main():
  clock('recount_before');census=read(R/'CENSUS1033.json');controls=read(R/'CONTROLS1033.json')
  # Two independent consumers verify the complete supplied-key physical controls.
@@ -24,7 +31,7 @@ def main():
   for i in range(4):
    ans=read(G/f'answers/truth_{model}_{i}.json');text,enc=physical(model,83,27,ans['w'],ans['q'],ct=ans['ct']);assert text==ans['text']and enc==ans['ct'];chars+=sum(map(len,text))
    packets.append(packet(ans['ct'],ans['text'],q=ans['q'],word=ans['w']))
-  out,rec=batch('recount_witness_'+model,model,packets);ind,irec=batch('recount_witness_ind_'+model,model,packets,independent=True)
+  out,rec=replay_or_call('recount_witness_'+model,model,packets);ind,irec=replay_or_call('recount_witness_ind_'+model,model,packets,independent=True)
   assert all(x['survivor_ids']==y['survivor_ids']==[27*read(G/f'answers/truth_{model}_{i}.json')['w'][0]+read(G/f'answers/truth_{model}_{i}.json')['w'][1]]and x['root_complete']==1 for i,(x,y)in enumerate(zip(out,ind)))
   witnesses.append(dict(model=model,keys=4,characters=4108,census=rec,independent=irec))
  calls=[json.loads(s)for s in(G/'CALLS1033.jsonl').read_text().splitlines()];assert len(calls)==len({c['name']for c in calls});packet_count=0;keywords=0;seconds=0
@@ -33,8 +40,8 @@ def main():
   ps=parse_many(c['input']['path']);out=[]
   for s in Path(c['output']['path']).read_text().splitlines():
    try:out.append(json.loads(s))
-   except ValueError:assert c['timed_out']
-  assert len(ps)==c['packets']and len(out)==c['returned_packets'];packet_count+=len(out)
+   except ValueError:assert c.get('timed_out',False)
+  assert len(ps)==c['packets']and len(out)==c.get('returned_packets',c['packets']);packet_count+=len(out)
   for p,o in zip(ps,out):
    expected=math.prod(map(len,p['domains']));assert len(o['survivor_ids'])==len(set(o['survivor_ids']))
    assert all((v//p['a'])in p['domains'][0]and(v%p['a'])in p['domains'][1]for v in o['survivor_ids'])

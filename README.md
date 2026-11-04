@@ -1,9 +1,9 @@
 # Noita Eye Messages
 
-**Step 1032: wrong card rules reproduce paired crib deaths in synthetic tests. No Eye text was read or decoded.**
+**Step 1033: all 1,534 frozen openings fail legality under five changed card rules. No readable Eye text appeared.**
 
-A4 rejected correct openings on eight genuine changed-rule test sets and all eight matched nulls before language scoring. Each changed rule recovered two of four ordinary test sets, while the source construction with the required Eye pattern failed its bounded search in all eight attempts. Neither candidate earned a gate or Eye run; these finite results identify no Eye rule or broad family exclusion.
+PRETURN, RESERVEWEAVE, READLACE, HINGESELECT and SPACECAST each leave zero Eye survivors and zero matched-null survivors. All 11,182,860 keyword-root checks finish, and independent checks agree. This settles this opening menu under these exact rules; it does not exclude different openings or the rules themselves. No pilot, recovery gate or naming search is admitted.
 
-Details: [report](notes/MARATHON77_20261104.md), [pilot](results/marathon77_1032_20261104/PILOT1032.json), [independent recount](results/marathon77_1032_20261104/RECOUNT1032.json), [ledger](notes/IDEAS.md), [research map](research-map.html). Other lanes’ handoffs retain their received limits in the ledger.
+Details: [report](notes/CHANGED_RULES_EYE_20261105.md), [census](results/changed_rules_1033_20261105/CENSUS1033.json), [independent recount](results/changed_rules_1033_20261105/RECOUNT1033.json), [ledger](notes/IDEAS.md), [research map](research-map.html). Other lanes' handoffs retain their received limits in the ledger.
 
-NEXT: Build an exact reduced-card oracle for the joint E1/W1 mask and shifted-copy source constraints, then check whether the construction beam discarded valid sources.
+NEXT: Build and validate a two-state CASESTENCIL legality counter, then census the frozen opening menu against matched nulls.

@@ -1,3 +1,30 @@
+<!-- BEGIN_DAILY_STEP1033 -->
+## Daily summary — November 5, 2026 (local date), step 1033
+
+We checked five small changes to the way the puzzle's cards move.
+We first checked the programs on small examples where every possible answer could be counted.
+All 1,534 guessed beginnings failed under every change, and all the matched shuffled tests failed too.
+That result rejects those guesses under those rules but leaves other guesses and rules open.
+No readable puzzle text appeared, and no further decoding test was allowed.
+<!-- END_DAILY_STEP1033 -->
+
+<!-- BEGIN_STEP1033 -->
+## Step 1033 — changed card rules: complete frozen-opening legality census
+
+|Date/tier/ID|Assumption and decode test|Result and limits|
+|---|---|---|
+|2026-11-05/Tier1/1033-PRETURN|Exact1032 changed rule, reset-per-body83cards/A27, x,k,0,0; all1534frozen openings/151letters; counts only; matched nulls first.|NOTHING / LEGALITY_EMPTY for this menu: Eye0/1534 and null0/1534 surviving entries,0root pairs,0caps; one-sided paired exact p=1.0,no SIGNAL.12complete tiny sets,3sensitive faults,4full truths pass; independent50dead Eye+50dead null checks. No naming/gate; no rule-wide exclusion.|
+|2026-11-05/Tier1/1033-RESERVEWEAVE|Exact1032 changed rule, reset-per-body83cards/A27, x,k,0,0; all1534frozen openings/151letters; counts only; matched nulls first.|NOTHING / LEGALITY_EMPTY for this menu: Eye0/1534 and null0/1534 surviving entries,0root pairs,0caps; one-sided paired exact p=1.0,no SIGNAL.12complete tiny sets,3sensitive faults,4full truths pass; independent50dead Eye+50dead null checks. No naming/gate; no rule-wide exclusion.|
+|2026-11-05/Tier1/1033-READLACE|Exact1032 changed rule, reset-per-body83cards/A27, x,k,0,0; all1534frozen openings/151letters; counts only; matched nulls first.|NOTHING / LEGALITY_EMPTY for this menu: Eye0/1534 and null0/1534 surviving entries,0root pairs,0caps; one-sided paired exact p=1.0,no SIGNAL.12complete tiny sets,3sensitive faults,4full truths pass; independent50dead Eye+50dead null checks. No naming/gate; no rule-wide exclusion.|
+|2026-11-05/Tier1/1033-HINGESELECT|Exact1032 changed rule, reset-per-body83cards/A27, x,k,0,0; all1534frozen openings/151letters; counts only; matched nulls first.|NOTHING / LEGALITY_EMPTY for this menu: Eye0/1534 and null0/1534 surviving entries,0root pairs,0caps; one-sided paired exact p=1.0,no SIGNAL.12complete tiny sets,3sensitive faults,4full truths pass; independent50dead Eye+50dead null checks. No naming/gate; no rule-wide exclusion.|
+|2026-11-05/Tier1/1033-SPACECAST|Exact1032 changed rule, reset-per-body83cards/A27, x,k,0,0; all1534frozen openings/151letters; counts only; matched nulls first.|NOTHING / LEGALITY_EMPTY for this menu: Eye0/1534 and null0/1534 surviving entries,0root pairs,0caps; one-sided paired exact p=1.0,no SIGNAL.12complete tiny sets,3sensitive faults,4full truths pass; independent50dead Eye+50dead null checks. No naming/gate; no rule-wide exclusion.|
+|2026-11-05/Tier1/1033-controls|Independent physical coordinates, complete tiny brute force, exposed1032 cross-rule roots and saved-call/null recount.|PASS:60normal complete sets,15answer-changing faults,20fresh supplied-key full truths;8exposed1032 parents each keep1own-rule root and0A4roots. All1534nulls independently recertified;20synthetic keys/20540characters re-encrypt. No unknown-key recovery or owner-gate credit.|
+
+[Report](CHANGED_RULES_EYE_20261105.md); [frozen protocol](../results/changed_rules_1033_20261105/CENSUS_PROTOCOL1033.json); [census](../results/changed_rules_1033_20261105/CENSUS1033.json); [independent recount](../results/changed_rules_1033_20261105/RECOUNT1033.json).
+
+NEXT: Build and validate a two-state CASESTENCIL legality counter, then census the frozen opening menu against matched nulls.
+<!-- END_STEP1033 -->
+
 <!-- BEGIN_DAILY_STEP1032 -->
 
 ## Daily summary — November 4, 2026 (UTC), step 1032
@@ -23287,3 +23314,30 @@ The CL naming portfolio now enumerates all surviving keyword roots and preserves
 |Step|Hypothesis|Expected observation|Test|Result|Numbers|
 |---|---|---|---|---|---|
 |1031a|A fair saved-state portfolio removes the first-root trap|Later legal roots receive naming slices|12 finite complete sets, four truths, three sensitive faults, one-root comparison|UNCLEAR pending full-domain power|12/12 sets;4/4 truths;3/3 faults; exact one-root witness/evaluation match|
+
+
+## Folded completion handoff — step1028_IDEAS_ROWS
+
+The new fault-sensitive suite passed all 12 complete physical answer sets, all 4 exposed truths and all 28 marked fault tests (tie 8, inequality 8, unsound prune 12). The blank-field pilot made 67 calls, selected {'27': 'F3', '30': 'F3'}, and led to 0 Eye calls with 0 keys; no readable Eye text appeared; the initial protected-metadata scope deviation is documented in the report.
+
+|Step|Tier|Hypothesis / scope|Result|Evidence|
+|---|---|---|---|---|
+|1028|1|Fault-sensitive reduced blank-field physical controls, unchanged 1026 S/J consumer|Controls pass 12/12 sets, 4/4 truths, 28/28 sensitive injections; no recovery gate credit|[Report](SKELETON_FIELDS2_20261104.md);CONTROL_SUITE1028,CONTROLS1028,RECOUNT1028|
+|1028|1|Full-keyword blank-field F1/F3/F3S form recovery,A27/A30|UNCLEAR;pilot 67 calls;selected {'27': 'F3', '30': 'F3'};gate A30: TWO_NO_WITNESS_POSITIVES, 0/4, 2 calls, A27: TWO_NO_WITNESS_POSITIVES, 2/4, 4 calls;Eye 0 calls/0 keys|PILOT1028,PRUNE1028,GATE1028,EYE_RUN1028,REQUEST_DRAFT_1028;unrun/capped UNKNOWN|
+
+NEXT: Strengthen the exact joint card naming bound on exposed F3S plants with the keyword supplied, validating it with CONTROL_SUITE1028 before another full-domain pilot.
+
+
+## Folded completion handoff — step1031_IDEAS_ROWS
+
+The fair CL portfolio recovered all six exposed texts, including the previously trapped plant in 2.735 seconds; the ladder selected 151 letters as its shortest passing prefix. No readable Eye text appeared; the owner gate was PASS and the Eye survivor stage was EMPTY_SURVIVOR_QUEUE.
+
+|Step|Tier|Hypothesis|Expected observation|Test|Result|Numbers|
+|---|---|---|---|---|---|---|
+|1031a|1|Saved-state root sharing removes the first-root trap.|Later roots receive naming slices.|Finite complete sets, sensitive faults, physical replay, six exposed plants.|UNCLEAR for Eye plaintext|12/12 sets; 4/4 truths; 3/3 faults; 6/6 exposed exact; plant 0 exact in 2.735 seconds across five roots.|
+|1031b-151|1|A shorter prefix retains naming power.|At least five of six recoveries.|Frozen full-domain 240-second ladder rung, sealed outputs.|PASS_EXPOSED|5/6 at 151 letters; roots 5, 1, 1, 1, 2, 1.|
+|1031b-16|1|A shorter prefix retains naming power.|At least five of six recoveries.|Frozen full-domain 240-second ladder rung, sealed outputs.|FAIL_POWER_UNKNOWN_MODEL|2/6 at 115 letters; roots 27, 3, 1, 3, 20, 1.|
+|1031c|1|The truncated frozen menu has a legal CL root.|At least one surviving keyword.|Complete nulls-first legality census; 50 independent empty checks.|NOTHING_FOR_THIS_MENU|Eye 1534 dead/0 alive; null 1534 dead/0 alive; no naming or language.|
+|1031d|1|A fresh CL decoder passes the owner recovery gate.|At least 3/4 valid recoveries and no readable negatives.|One frozen gate, positives first, all outputs sealed.|PASS|3/4 positives; 12/12 zero-output negatives; 0 fitted Eye calls.|
+
+Report: notes/CL_PORTFOLIO_LADDER_20261104.md; receipts: results/cl_ladder_1031_20261104/.
