@@ -13,7 +13,10 @@ def main():
  # independently verify pilot plant encryption with the saved public-source seeds.
  ctx={};definitions(ROOT/'scripts/cr1033_recount.py',['parse_many'],ctx);ctx['Path']=Path
  for row in(G/'CALLS1036.jsonl').read_text().splitlines():
-  c=json.loads(row);p=dest/(c['name']+'.in');p.write_text(''.join(encode(v)for v in ctx['parse_many'](c['input']['path'])));assert sha(p)==c['input']['sha256'];matched.append(pin(p))
+  c=json.loads(row);p=dest/(c['name']+'.in');ps=ctx['parse_many'](c['input']['path']);
+  for v in ps:
+   if v['cap'].is_integer():v['cap']=int(v['cap'])
+  p.write_text(''.join(encode(v)for v in ps));assert sha(p)==c['input']['sha256'];matched.append(pin(p))
  # Seed replay for all four sources, unknown keys and matched synthetic nulls.
  from cr1036_pilot import synthetic_null
  ctx=dict(random=random,itertools=itertools,collections=collections,GEN=G,LENGTHS=L,SHAPE=SHAPE);tree=ast.parse((ROOT/'scripts/rt1023_sources.py').read_text());ctx['COPIES']=next(ast.literal_eval(n.value)for n in tree.body if isinstance(n,ast.Assign)and any(isinstance(t,ast.Name)and t.id=='COPIES'for t in n.targets));definitions(ROOT/'scripts/rt1023_sources.py',['target_lcp','lcp','plant_text'],ctx)
