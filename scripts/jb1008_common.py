@@ -11,6 +11,7 @@ for k in ['TMPDIR','TMP','TEMP']:os.environ[k]=str(G/'tmp')
 os.environ.update(PYTHONDONTWRITEBYTECODE='1',XDG_CACHE_HOME=str(G/'cache'),CLANG_MODULE_CACHE_PATH=str(G/'cache/clang'));sys.dont_write_bytecode=True
 import json,hashlib,datetime,time,subprocess,random,itertools,functools,math,re,collections,resource
 START=datetime.datetime.fromisoformat('2026-11-04T09:34:09+00:00')
+EXTRA_MACHINE_SECONDS=5.677 # Recorded build/control setup overlap, corrected serially.
 L=[98,102,117,101,136,123,118,119,113];OFF=[sum(L[:i])for i in range(9)];OPEN=[24,24,24,5,9,5,20,20,20]
 ABC={27:'abcdefghijklmnopqrstuvwxyz ',30:'abcdefghijklmnopqrstuvwxyzäöå '}
 SHAPES={151:OPEN,188:[30,30,30,6,11,6,25,25,25],211:[24,24,24,5,9,5,40,40,40],225:[32,32,32,7,12,7,35,34,34]}
@@ -24,7 +25,7 @@ def append(p,x):
  with Path(p).open('a')as f:f.write(canon(x)+'\n')
 def elapsed():return (datetime.datetime.now(datetime.timezone.utc)-START).total_seconds()
 def clock(stage,**kw):
- row=dict(stage=stage,utc=datetime.datetime.now(datetime.timezone.utc).isoformat(),awake_seconds=elapsed(),conservative_machine_seconds=elapsed(),workers=1,**kw);append(R/'CLOCK1008.jsonl',row);print(canon(row),flush=True)
- assert elapsed()<12000,'200 machine minute conservative single-worker limit'
+ row=dict(stage=stage,utc=datetime.datetime.now(datetime.timezone.utc).isoformat(),awake_seconds=elapsed(),conservative_machine_seconds=elapsed()+EXTRA_MACHINE_SECONDS,workers=1,**kw);append(R/'CLOCK1008.jsonl',row);print(canon(row),flush=True)
+ assert elapsed()+EXTRA_MACHINE_SECONDS<12000,'200 machine minute conservative limit'
  return row
-def check(cap=60,reserve=300):assert elapsed()+cap+reserve<12000
+def check(cap=60,reserve=300):assert elapsed()+EXTRA_MACHINE_SECONDS+cap+reserve<12000

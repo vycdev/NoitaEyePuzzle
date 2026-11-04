@@ -1,0 +1,297 @@
+{
+  "all_valid_witnesses_reencrypted": true,
+  "complete_sets": 16,
+  "e0_replays": [
+    {
+      "A": 27,
+      "case": 0,
+      "witness_records_identical": true,
+      "witnesses": 6
+    },
+    {
+      "A": 30,
+      "case": 1,
+      "witness_records_identical": true,
+      "witnesses": 2
+    },
+    {
+      "A": 27,
+      "case": 2,
+      "witness_records_identical": true,
+      "witnesses": 2
+    },
+    {
+      "A": 30,
+      "case": 3,
+      "witness_records_identical": true,
+      "witnesses": 6
+    },
+    {
+      "A": 27,
+      "case": 4,
+      "witness_records_identical": true,
+      "witnesses": 6
+    },
+    {
+      "A": 30,
+      "case": 5,
+      "witness_records_identical": true,
+      "witnesses": 6
+    },
+    {
+      "A": 27,
+      "case": 6,
+      "witness_records_identical": true,
+      "witnesses": 2
+    },
+    {
+      "A": 30,
+      "case": 7,
+      "witness_records_identical": true,
+      "witnesses": 2
+    },
+    {
+      "A": 27,
+      "case": 8,
+      "witness_records_identical": true,
+      "witnesses": 2
+    },
+    {
+      "A": 30,
+      "case": 9,
+      "witness_records_identical": true,
+      "witnesses": 2
+    },
+    {
+      "A": 27,
+      "case": 10,
+      "witness_records_identical": true,
+      "witnesses": 2
+    },
+    {
+      "A": 30,
+      "case": 11,
+      "witness_records_identical": true,
+      "witnesses": 2
+    },
+    {
+      "A": 27,
+      "case": 12,
+      "witness_records_identical": true,
+      "witnesses": 2
+    },
+    {
+      "A": 30,
+      "case": 13,
+      "witness_records_identical": true,
+      "witnesses": 2
+    },
+    {
+      "A": 27,
+      "case": 14,
+      "witness_records_identical": true,
+      "witnesses": 6
+    },
+    {
+      "A": 30,
+      "case": 15,
+      "witness_records_identical": true,
+      "witnesses": 1
+    },
+    {
+      "A": 27,
+      "case": 16,
+      "witness_records_identical": true,
+      "witnesses": 6
+    },
+    {
+      "A": 30,
+      "case": 17,
+      "witness_records_identical": true,
+      "witnesses": 1
+    },
+    {
+      "A": 27,
+      "case": 18,
+      "witness_records_identical": true,
+      "witnesses": 1
+    },
+    {
+      "A": 30,
+      "case": 19,
+      "witness_records_identical": true,
+      "witnesses": 2
+    }
+  ],
+  "exact_replays": 20,
+  "faults_caught": 3,
+  "injected_faults": [
+    {
+      "bad": 0,
+      "caught": true,
+      "fault": "joint cardinality off by one",
+      "good": 1
+    },
+    {
+      "bad": 1,
+      "caught": true,
+      "fault": "ignore inherited opening paid error",
+      "good": 0
+    },
+    {
+      "bad": 0,
+      "bad_reuses": 1,
+      "caught": true,
+      "fault": "core reused outside consulted action-row scope",
+      "good": 1,
+      "trial": 0
+    }
+  ],
+  "physical_encrypter": "scripts/tol1001_physical.py; imports no action adapter",
+  "reduced_complete_sets": [
+    {
+      "A": 27,
+      "case": 0,
+      "e": 1,
+      "nominal_keys": 96,
+      "old_new_bruteforce_equal": true,
+      "set_sha256": "ad0f0032c80694b7db16a9d5d1663c96b73cf7625e6a6f236285abdfff484f02",
+      "witnesses": 6
+    },
+    {
+      "A": 30,
+      "case": 1,
+      "e": 1,
+      "nominal_keys": 96,
+      "old_new_bruteforce_equal": true,
+      "set_sha256": "38d75fb9d06db515172e1b5d348867f68a5342d52a58e91eaed1c310d12c129b",
+      "witnesses": 6
+    },
+    {
+      "A": 27,
+      "case": 2,
+      "e": 2,
+      "nominal_keys": 96,
+      "old_new_bruteforce_equal": true,
+      "set_sha256": "1f74a0d99f99bb3b638c2be26b9d9bd893c1e43ce429e46a90603a49c6db1f44",
+      "witnesses": 6
+    },
+    {
+      "A": 30,
+      "case": 3,
+      "e": 2,
+      "nominal_keys": 96,
+      "old_new_bruteforce_equal": true,
+      "set_sha256": "b908d5fa4143ad429987c7da95dc560e2da613a94e91a0598933c1b4fc0b92b3",
+      "witnesses": 24
+    },
+    {
+      "A": 27,
+      "case": 4,
+      "e": 1,
+      "nominal_keys": 96,
+      "old_new_bruteforce_equal": true,
+      "set_sha256": "a2600e34f88735ec55996cfce3a51177b1371089f75c02bcaa9abfde9f861915",
+      "witnesses": 6
+    },
+    {
+      "A": 30,
+      "case": 5,
+      "e": 1,
+      "nominal_keys": 96,
+      "old_new_bruteforce_equal": true,
+      "set_sha256": "ffd6b3d2b34866c3245d3c506d130bbb857698705b527545b1abf9536bfae9c4",
+      "witnesses": 6
+    },
+    {
+      "A": 27,
+      "case": 6,
+      "e": 2,
+      "nominal_keys": 96,
+      "old_new_bruteforce_equal": true,
+      "set_sha256": "7bf00c0457d57237bd5fa2e71fbfdeece2e20663e58626f6495d5efc9d8a6396",
+      "witnesses": 6
+    },
+    {
+      "A": 30,
+      "case": 7,
+      "e": 2,
+      "nominal_keys": 96,
+      "old_new_bruteforce_equal": true,
+      "set_sha256": "e3725d83b6477c1a38ddbc3e2d7d9f35212718bce41769fdb9f0329b87c3f130",
+      "witnesses": 6
+    },
+    {
+      "A": 27,
+      "case": 8,
+      "e": 1,
+      "nominal_keys": 96,
+      "old_new_bruteforce_equal": true,
+      "set_sha256": "123468680ec551a2c0886e40e6376bb2de8ca5ecf2ebb477eb90b49e7c96a1c5",
+      "witnesses": 6
+    },
+    {
+      "A": 30,
+      "case": 9,
+      "e": 1,
+      "nominal_keys": 96,
+      "old_new_bruteforce_equal": true,
+      "set_sha256": "568914a267779088f8b5abd2f5614ac500f067414839212a5081939cedcbb66c",
+      "witnesses": 2
+    },
+    {
+      "A": 27,
+      "case": 10,
+      "e": 2,
+      "nominal_keys": 96,
+      "old_new_bruteforce_equal": true,
+      "set_sha256": "b4c05f160f7d023dc817a2803d393339a030e62ca4a3e87a134482c6b7493093",
+      "witnesses": 6
+    },
+    {
+      "A": 30,
+      "case": 11,
+      "e": 2,
+      "nominal_keys": 96,
+      "old_new_bruteforce_equal": true,
+      "set_sha256": "3b9d939f36bac07edb9752c301b4d545161524b7ef800cc18092142fc3f5cca4",
+      "witnesses": 24
+    },
+    {
+      "A": 27,
+      "case": 12,
+      "e": 1,
+      "nominal_keys": 96,
+      "old_new_bruteforce_equal": true,
+      "set_sha256": "59ef1a6fd0e34417c96e724344c8719f58cb341ff98c5391131917d8a83df411",
+      "witnesses": 6
+    },
+    {
+      "A": 30,
+      "case": 13,
+      "e": 1,
+      "nominal_keys": 96,
+      "old_new_bruteforce_equal": true,
+      "set_sha256": "ad5274f046994559ed5ef1f0ecc86ca080aa1243b059cb1abad17ba415275121",
+      "witnesses": 24
+    },
+    {
+      "A": 27,
+      "case": 14,
+      "e": 2,
+      "nominal_keys": 96,
+      "old_new_bruteforce_equal": true,
+      "set_sha256": "69177bbe208b53efeda352fd5517dd32db3b6cc647eaada9a3abdb0495b8bfe1",
+      "witnesses": 6
+    },
+    {
+      "A": 30,
+      "case": 15,
+      "e": 2,
+      "nominal_keys": 96,
+      "old_new_bruteforce_equal": true,
+      "set_sha256": "ae449787f43ef78269ad2b36d8168bdaef0143b9fc297622571406470e3bc62e",
+      "witnesses": 6
+    }
+  ]
+}

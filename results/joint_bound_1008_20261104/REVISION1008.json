@@ -1,0 +1,49 @@
+{
+  "reason": "V1 resolves three MASK negatives and two capped plant calls, but per-path relaxation still admits A27 wrong entry. Add one exact joint forest query sharing the card injection, retain separate path budgets. Own V1 controller stopped through its tool session; one partial development call receives no scientific credit.",
+  "stopped_utc": "2026-11-04T09:45:41.070166+00:00",
+  "aborted_files": [
+    {
+      "path": "results/joint_bound_1008_20261104/generated/development_interrupted/CAP_LAD_A27_L151_e1_p0_report300.in",
+      "bytes": 3838,
+      "sha256": "164ae348aaa3aac4196f3d33e68dc9ea719f9053cc6f516e7ddec03caf326c0e"
+    },
+    {
+      "path": "results/joint_bound_1008_20261104/generated/development_interrupted/CAP_LAD_A27_L151_e1_p0_report300.jsonl",
+      "bytes": 139264,
+      "sha256": "225849530079e201bf4b653dc79335fe0562321e60774ae92968e8c74ac0b292"
+    }
+  ],
+  "prior_engine_sha256": "cc88d633acf8e2c22521c6e476952c1dbe257c059303d772e0abcf3f3f3180d1",
+  "control_attempt_interrupted_files": [
+    {
+      "path": "results/joint_bound_1008_20261104/generated/development_interrupted/R2_Czero_new_4.in",
+      "sha256": "c66cb30dd6e9ff835887b829d16bb719bd80edb0e478d87058c950d74984fb6d",
+      "bytes": 409
+    },
+    {
+      "path": "results/joint_bound_1008_20261104/generated/development_interrupted/R2_Czero_new_4.jsonl",
+      "sha256": "4e3b69c258517bbf597b95bee470c9313fe187e3e704a864e62d0ceece427fb3",
+      "bytes": 3863
+    }
+  ],
+  "control_attempt_note": "Controls launched before the build session was confirmed complete; own control session was stopped, all streams preserved, complete suite will be repeated serially. See CLOCK1008 timestamps for overlap.",
+  "resource_correction": {
+    "build_control_overlap_seconds": 5.676165,
+    "maximum_workers_during_setup_overlap": 2,
+    "extra_machine_seconds_charged": 5.677,
+    "subsequent_stages_serial": true
+  },
+  "v2_interrupted_files": [
+    {
+      "path": "results/joint_bound_1008_20261104/generated/development_interrupted/CAP2_LAD_A27_L151_e1_n0.in",
+      "bytes": 3838,
+      "sha256": "81d7da6590a4c6d1e0bef83d65c6160ba1733d1acfd737f6a23228775e39fae9"
+    },
+    {
+      "path": "results/joint_bound_1008_20261104/generated/development_interrupted/CAP2_LAD_A27_L151_e1_n0.jsonl",
+      "bytes": 139264,
+      "sha256": "e2f40b3a29c7dac65a5679f27615fea907c934f400a64540ab072f3988a0785f"
+    }
+  ],
+  "v3_reason": "Unbounded forest root query consumed the entire60s plant call. V3 gives each forest query8s, returning UNKNOWN/admission on its internal cap; only completed refutations prune. V2 preserved separately; all controls and final cap calls repeated."
+}

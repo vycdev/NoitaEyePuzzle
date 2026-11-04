@@ -39,7 +39,7 @@ def grade(stage,jobs,results):
   gg.append(dict(plant=i,exact=bool(hs)and hs[0]['text']==actual,corrections_exact=bool(hs)and hs[0]['corrections']==expected,keyword=ans['w'],keyword_reached=any(x['w']==ans['w']for x in stats_of(s)),capped_keyword=s['last_keyword'],keys=len(hs),correct=sum(x==y for a,b in zip(hs[0]['text'],actual)for x,y in zip(a,b))if hs else 0))
  neg=[x for x in results if x['kind']!='plant'];passed=all(x['exact']and x['corrections_exact']for x in gg)and all(s['status']=='EMPTY'for s in neg)
  words=sum(s['words']for s in results);root=sum(s['root_pruned']for s in results);checks=sum(s['bound_checks']for s in results);prunes=sum(s['bound_pruned']for s in results)
- item=dict(stage=stage,passed=passed,label='TOL_OK'if passed else'TOL_SLOW_OR_WALL',grades=gg,negative_empty=sum(s['status']=='EMPTY'for s in neg),negative_total=len(neg),negative_keys=sum(s['hits']for s in neg),words=words,root_pruned=root,root_pruning_rate=root/words if words else 0,bound_checks=checks,bound_pruned=prunes,bound_pruning_rate=prunes/checks if checks else 0,calls=results)
+ item=dict(stage=stage,passed=passed,label='JOINT_OK'if passed else'JOINT_WALL_OR_SLOW',grades=gg,negative_empty=sum(s['status']=='EMPTY'for s in neg),negative_total=len(neg),negative_keys=sum(s['hits']for s in neg),words=words,root_pruned=root,root_pruning_rate=root/words if words else 0,bound_checks=checks,bound_pruned=prunes,bound_pruning_rate=prunes/checks if checks else 0,calls=results)
  write(R/(stage+'_RESULT1008.json'),item);return item
 
 def pilot():
@@ -58,6 +58,6 @@ def pilot():
   for j in jobs:
    s,h=call(j['name'],27,j['ct'],j['crib'],e=e,orth=True,cap=60);results.append(dict(kind=j['kind'],plant=j['plant'],**s))
   result=grade(stage,jobs,results);allresults.append(result);clock(f'stage3_e{e}_checkpoint',passed=result['passed'],exact=sum(g['exact']for g in result['grades']),negative_empty=result['negative_empty'],root_pruning_rate=result['root_pruning_rate'])
- write(R/'PILOT1008.json',dict(label='TOL_OK'if any(x['passed']for x in allresults)else'BOUND_POWERLESS',rungs=[{k:v for k,v in x.items()if k!='calls'}for x in allresults],passing_e=[e for e,x in zip([1,2],allresults)if x['passed']]))
+ write(R/'PILOT1008.json',dict(label='JOINT_OK'if any(x['passed']for x in allresults)else'NO_JOINT_OK_RUNG',rungs=[{k:v for k,v in x.items()if k!='calls'}for x in allresults],passing_e=[e for e,x in zip([1,2],allresults)if x['passed']]))
  clock('stage3_pilot_checkpoint',passing_e=[e for e,x in zip([1,2],allresults)if x['passed']])
 if __name__=='__main__':pilot()

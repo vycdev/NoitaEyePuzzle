@@ -43,9 +43,9 @@ int bound(const Mask&E,int counts[BB],int lbs[BB],Mask&chosen){boundchecks++;fil
 // no latent suffix or full naming completion is explored by this bound.
 struct JState {int16_t q[NN],iq[NN];uint8_t d[NN];};
 struct JCore {Mask assumptions;uint32_t rows;uint8_t values[30][NN];};
-vector<JCore> jcache[BB];
+vector<JCore> jcache[BB+1];
 uint64_t jchecks=0,jprunes=0,jroots=0,jstates=0,jreuses=0,jstored=0,jrowbits=0,jassumbits=0;
-double jseconds=0;Mask jtrace;uint32_t jrows=0;
+double jseconds=0,jforest_deadline=0;uint64_t junknown=0;bool jgaveup=false;Mask jtrace;uint32_t jrows=0;
 bool jdfs(JState s,int b,int t,int err,const Mask&E){
  jstates++;if((jstates&1023)==0&&timeout())return true; // timeout never proves infeasibility
  if(t==(int)crib[b].size())return true;
@@ -63,6 +63,30 @@ bool jdfs(JState s,int b,int t,int err,const Mask&E){
  }
  return false;
 }
+
+// A second exact query joins the path sequences through one partial injection.
+// Each path resets its deck and error counter, including all shared positions.
+// It stops at the crib frontier and never expands a latent naming subtree.
+bool jforest(JState s,int b,int t,int err,const Mask&E){
+ jstates++;if((jstates&1023)==0){if(timeout())return true;if(seconds()>=jforest_deadline){jgaveup=true;return true;}}
+ if(t==(int)crib[b].size()){
+  if(++b==B)return true;
+  iota(s.d,s.d+N,0);return jforest(s,b,0,0,E);
+ }
+ int g=gid[b][t],y=ct[b][t];if(!E[g])jtrace.set(g);
+ for(int a=0;a<A;a++){
+  if(!E[g]&&cost(crib[b][t],a))continue;
+  int delta=(fault==2&&rep[g]!=b)?0:cost(crib[b][t],a);
+  if(err+delta>budget-(fault==6?1:0))continue;
+  int p=s.d[rs[a]];if(s.q[y]>=0?s.q[y]!=p:s.iq[p]>=0)continue;
+  JState c=s;c.q[y]=p;c.iq[p]=y;
+  if(t+1<(int)crib[b].size()){
+   jrows|=uint32_t(1)<<a;for(int u=0;u<N;u++)c.d[u]=s.d[P[a][u]];
+  }
+  if(jforest(c,b,t+1,err+delta,E))return true;
+ }
+ return false;
+}
 bool jmatch(const JCore&c,const Mask&E){
  if((c.assumptions&E).any())return false;
  if(fault==5)return true; // injected wrong cross-keyword scope, controls only
@@ -73,15 +97,15 @@ bool jmatch(const JCore&c,const Mask&E){
 // inherited opening positions are present in every descendant reset path.
 bool joint(const Mask&E,Mask&explanation){
  double t0=seconds();jchecks++;
- for(int b=0;b<B;b++){
+ for(int b=0;b<=B;b++){
   for(const auto&c:jcache[b])if(jmatch(c,E)){
    explanation=c.assumptions;jreuses++;jprunes++;jseconds+=seconds()-t0;return false;
   }
   JState s;fill(s.q,s.q+N,-1);fill(s.iq,s.iq+N,-1);iota(s.d,s.d+N,0);
   bool fixedok=true;for(int y=0;y<N;y++)if(fixedq[y]>=0){int p=fixedq[y];if(s.iq[p]>=0)fixedok=false;s.q[y]=p;s.iq[p]=y;}
   jtrace.reset();jrows=0;
-  bool sat=fixedok&&jdfs(s,b,0,0,E);
-  if(stopped){jseconds+=seconds()-t0;return true;}
+  jgaveup=false;jforest_deadline=seconds()+8.0;bool sat=fixedok&&(b==B?jforest(s,0,0,0,E):jdfs(s,b,0,0,E));
+  if(stopped){jseconds+=seconds()-t0;return true;}if(jgaveup)junknown++;
   if(!sat){
    JCore c{};c.assumptions=jtrace;c.rows=jrows;
    for(int a=0;a<A;a++)if((jrows>>a)&1)copy(P[a],P[a]+N,c.values[a]);
@@ -103,4 +127,4 @@ int main(int argc,char**argv){if(argc!=2)return 4;ifstream f(argv[1],ios::binary
  // Equal reset-prefix paths with equal expected free classes have one physical
  // paid-error variable, inherited by EACH participating body path.
  for(int b=0;b<B;b++)for(int t=0;t<(int)crib[b].size();t++){int g=-1;for(int c=0;c<b;c++)if(t<(int)crib[c].size()&&cls(crib[b][t])==cls(crib[c][t])&&equal(ct[b].begin(),ct[b].begin()+t+1,ct[c].begin())){g=gid[c][t];break;}if(g<0){g=ng++;if(ng>CC)return 6;rep[g]=b;}gid[b][t]=g;gb[g]|=1<<b;}if(fault==2)for(int g=0;g<ng;g++)gb[g]=1<<rep[g];
- started=chrono::steady_clock::now();keyword(0);cout<<"{\"summary\":true,\"words\":"<<words<<",\"nodes\":"<<nodes<<",\"branches\":"<<branches<<",\"prefix_rejected\":"<<prefixreject<<",\"hits\":"<<hits<<",\"legal_keywords\":"<<legalwords.size()<<",\"exhaustive\":"<<(!stopped&&!limited?"true":"false")<<",\"status\":\""<<(stopped?"UNKNOWN":limited?"WITNESS_LIMIT":hits?"EXHAUSTIVE":"EMPTY")<<"\",\"seconds\":"<<seconds()<<",\"last_keyword\":[";for(int k=0;k<4;k++)cout<<(k?",":"")<<w[k];cout<<"],\"groups\":"<<ng<<",\"root_pruned\":"<<rootprunes<<",\"bound_checks\":"<<boundchecks<<",\"bound_pruned\":"<<boundprunes<<",\"masks\":"<<masks<<",\"oracles\":"<<oracles<<",\"prefix_steps\":"<<presteps<<",\"interval_conflicts\":"<<intervalconflicts<<",\"cores\":"<<cores<<",\"core_bits\":"<<corebits<<",\"joint_checks\":"<<jchecks<<",\"joint_pruned\":"<<jprunes<<",\"joint_root_beyond_interval\":"<<jroots<<",\"joint_reuses\":"<<jreuses<<",\"joint_cores\":"<<jstored<<",\"joint_row_bits\":"<<jrowbits<<",\"joint_assumption_bits\":"<<jassumbits<<",\"joint_states\":"<<jstates<<",\"joint_seconds\":"<<jseconds<<",\"naming_entries\":"<<namingentries<<"}\n";}
+ started=chrono::steady_clock::now();keyword(0);cout<<"{\"summary\":true,\"words\":"<<words<<",\"nodes\":"<<nodes<<",\"branches\":"<<branches<<",\"prefix_rejected\":"<<prefixreject<<",\"hits\":"<<hits<<",\"legal_keywords\":"<<legalwords.size()<<",\"exhaustive\":"<<(!stopped&&!limited?"true":"false")<<",\"status\":\""<<(stopped?"UNKNOWN":limited?"WITNESS_LIMIT":hits?"EXHAUSTIVE":"EMPTY")<<"\",\"seconds\":"<<seconds()<<",\"last_keyword\":[";for(int k=0;k<4;k++)cout<<(k?",":"")<<w[k];cout<<"],\"groups\":"<<ng<<",\"root_pruned\":"<<rootprunes<<",\"bound_checks\":"<<boundchecks<<",\"bound_pruned\":"<<boundprunes<<",\"masks\":"<<masks<<",\"oracles\":"<<oracles<<",\"prefix_steps\":"<<presteps<<",\"interval_conflicts\":"<<intervalconflicts<<",\"cores\":"<<cores<<",\"core_bits\":"<<corebits<<",\"joint_forest_unknown\":"<<junknown<<",\"joint_checks\":"<<jchecks<<",\"joint_pruned\":"<<jprunes<<",\"joint_root_beyond_interval\":"<<jroots<<",\"joint_reuses\":"<<jreuses<<",\"joint_cores\":"<<jstored<<",\"joint_row_bits\":"<<jrowbits<<",\"joint_assumption_bits\":"<<jassumbits<<",\"joint_states\":"<<jstates<<",\"joint_seconds\":"<<jseconds<<",\"naming_entries\":"<<namingentries<<"}\n";}
