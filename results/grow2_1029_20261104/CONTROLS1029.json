@@ -1,0 +1,1695 @@
+{
+  "all_intermediate_keywords_equal": true,
+  "binary": {
+    "bytes": 161368,
+    "path": "/Users/vycdev/code/NoitaEyePuzzle/results/grow2_1029_20261104/generated/grow2_v6",
+    "sha256": "56170c4f341daa13e46cb3671fa3dee237c247db6b3e1a424568f062278d83e5"
+  },
+  "fault_packet_selection": {
+    "bytes": 3337,
+    "path": "/Users/vycdev/code/NoitaEyePuzzle/results/grow2_1029_20261104/FAULT_PACKETS1029.json",
+    "sha256": "fdbb885f4bba67535831f1cac2b4e710b28c0e97d0d04c6e390be7887ef8898f"
+  },
+  "faults": [
+    {
+      "caught": true,
+      "fault": "drop",
+      "fault_prefixes": 0,
+      "injected": {
+        "binary": {
+          "bytes": 161368,
+          "path": "/Users/vycdev/code/NoitaEyePuzzle/results/grow2_1029_20261104/generated/grow2_v6",
+          "sha256": "56170c4f341daa13e46cb3671fa3dee237c247db6b3e1a424568f062278d83e5"
+        },
+        "flags": [
+          "--words",
+          "--drop"
+        ],
+        "input": {
+          "bytes": 43,
+          "path": "/Users/vycdev/code/NoitaEyePuzzle/results/grow2_1029_20261104/generated/inputs/v6_fault_injected_drop.in",
+          "sha256": "89d0a8abe420896aaf9174cc8343bea46d328a89f26c703a4caa4602919fa936"
+        },
+        "kind": 0,
+        "model": null,
+        "name": "v6_fault_injected_drop",
+        "output": {
+          "bytes": 1400,
+          "path": "/Users/vycdev/code/NoitaEyePuzzle/results/grow2_1029_20261104/generated/outputs/v6_fault_injected_drop.jsonl",
+          "sha256": "9082dc8a7d78e82998bea8b5d3908012f690ab10e4ee4da727a0e83cf904d79c"
+        },
+        "summary": {
+          "body_trace_hits": 40,
+          "body_trace_misses": 14,
+          "body_traces": 262172,
+          "cache_evictions": 0,
+          "cache_hits": 0,
+          "cache_misses": 0,
+          "closure_calls": 0,
+          "complete_depth": 2,
+          "extension_tests": 44,
+          "fast_keyword_checks": 44,
+          "keys": 0,
+          "moves": 0,
+          "rank_bounded_unexamined": 0,
+          "rebuild_tests": 0,
+          "retained": 0,
+          "seconds": 0.010566917,
+          "state_cache_bytes": 0,
+          "status": "EMPTY",
+          "steps": 4,
+          "trimmed": false,
+          "type": "summary"
+        },
+        "wall_seconds": 0.0269595000136178
+      },
+      "normal": {
+        "binary": {
+          "bytes": 161368,
+          "path": "/Users/vycdev/code/NoitaEyePuzzle/results/grow2_1029_20261104/generated/grow2_v6",
+          "sha256": "56170c4f341daa13e46cb3671fa3dee237c247db6b3e1a424568f062278d83e5"
+        },
+        "flags": [
+          "--words"
+        ],
+        "input": {
+          "bytes": 43,
+          "path": "/Users/vycdev/code/NoitaEyePuzzle/results/grow2_1029_20261104/generated/inputs/v6_fault_normal_drop.in",
+          "sha256": "89d0a8abe420896aaf9174cc8343bea46d328a89f26c703a4caa4602919fa936"
+        },
+        "kind": 0,
+        "model": null,
+        "name": "v6_fault_normal_drop",
+        "output": {
+          "bytes": 2492,
+          "path": "/Users/vycdev/code/NoitaEyePuzzle/results/grow2_1029_20261104/generated/outputs/v6_fault_normal_drop.jsonl",
+          "sha256": "f4d5115e259109e2ec8d944760b14d4182c71a4fcbbb3fcc2220ffc56b45eaa9"
+        },
+        "summary": {
+          "body_trace_hits": 224,
+          "body_trace_misses": 76,
+          "body_traces": 262172,
+          "cache_evictions": 0,
+          "cache_hits": 0,
+          "cache_misses": 0,
+          "closure_calls": 32,
+          "complete_depth": 4,
+          "extension_tests": 160,
+          "fast_keyword_checks": 88,
+          "keys": 0,
+          "moves": 28,
+          "rank_bounded_unexamined": 0,
+          "rebuild_tests": 0,
+          "retained": 2,
+          "seconds": 0.0103295,
+          "state_cache_bytes": 0,
+          "status": "FRONTIER",
+          "steps": 7,
+          "trimmed": false,
+          "type": "summary"
+        },
+        "wall_seconds": 0.029756042000371963
+      },
+      "normal_prefixes": 2
+    },
+    {
+      "caught": true,
+      "fault": "missing_reset",
+      "fault_prefixes": 0,
+      "injected": {
+        "binary": {
+          "bytes": 161368,
+          "path": "/Users/vycdev/code/NoitaEyePuzzle/results/grow2_1029_20261104/generated/grow2_v6",
+          "sha256": "56170c4f341daa13e46cb3671fa3dee237c247db6b3e1a424568f062278d83e5"
+        },
+        "flags": [
+          "--words",
+          "--reset"
+        ],
+        "input": {
+          "bytes": 43,
+          "path": "/Users/vycdev/code/NoitaEyePuzzle/results/grow2_1029_20261104/generated/inputs/v6_fault_injected_missing_reset.in",
+          "sha256": "89d0a8abe420896aaf9174cc8343bea46d328a89f26c703a4caa4602919fa936"
+        },
+        "kind": 0,
+        "model": null,
+        "name": "v6_fault_injected_missing_reset",
+        "output": {
+          "bytes": 553,
+          "path": "/Users/vycdev/code/NoitaEyePuzzle/results/grow2_1029_20261104/generated/outputs/v6_fault_injected_missing_reset.jsonl",
+          "sha256": "e7fb064d687d256c408eaad03817f6a5d0ba16ca6938be367e1d301dd8dcc8f2"
+        },
+        "summary": {
+          "body_trace_hits": 0,
+          "body_trace_misses": 0,
+          "body_traces": 262172,
+          "cache_evictions": 0,
+          "cache_hits": 0,
+          "cache_misses": 0,
+          "closure_calls": 0,
+          "complete_depth": 1,
+          "extension_tests": 8,
+          "fast_keyword_checks": 0,
+          "keys": 0,
+          "moves": 0,
+          "rank_bounded_unexamined": 0,
+          "rebuild_tests": 0,
+          "retained": 0,
+          "seconds": 0.00971875,
+          "state_cache_bytes": 0,
+          "status": "EMPTY",
+          "steps": 1,
+          "trimmed": false,
+          "type": "summary"
+        },
+        "wall_seconds": 0.026754833001177758
+      },
+      "normal": {
+        "binary": {
+          "bytes": 161368,
+          "path": "/Users/vycdev/code/NoitaEyePuzzle/results/grow2_1029_20261104/generated/grow2_v6",
+          "sha256": "56170c4f341daa13e46cb3671fa3dee237c247db6b3e1a424568f062278d83e5"
+        },
+        "flags": [
+          "--words"
+        ],
+        "input": {
+          "bytes": 43,
+          "path": "/Users/vycdev/code/NoitaEyePuzzle/results/grow2_1029_20261104/generated/inputs/v6_fault_normal_missing_reset.in",
+          "sha256": "89d0a8abe420896aaf9174cc8343bea46d328a89f26c703a4caa4602919fa936"
+        },
+        "kind": 0,
+        "model": null,
+        "name": "v6_fault_normal_missing_reset",
+        "output": {
+          "bytes": 2488,
+          "path": "/Users/vycdev/code/NoitaEyePuzzle/results/grow2_1029_20261104/generated/outputs/v6_fault_normal_missing_reset.jsonl",
+          "sha256": "2c1bafbee42fbdc9fe68102839926796f50349575acdba661d6c17dd4a023031"
+        },
+        "summary": {
+          "body_trace_hits": 224,
+          "body_trace_misses": 76,
+          "body_traces": 262172,
+          "cache_evictions": 0,
+          "cache_hits": 0,
+          "cache_misses": 0,
+          "closure_calls": 32,
+          "complete_depth": 4,
+          "extension_tests": 160,
+          "fast_keyword_checks": 88,
+          "keys": 0,
+          "moves": 28,
+          "rank_bounded_unexamined": 0,
+          "rebuild_tests": 0,
+          "retained": 2,
+          "seconds": 0.011166542,
+          "state_cache_bytes": 0,
+          "status": "FRONTIER",
+          "steps": 7,
+          "trimmed": false,
+          "type": "summary"
+        },
+        "wall_seconds": 0.028286667016800493
+      },
+      "normal_prefixes": 2
+    },
+    {
+      "caught": true,
+      "expected": [
+        [
+          2,
+          3
+        ],
+        []
+      ],
+      "fault": "stale_across_packet_body_reset",
+      "got": [
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "injected": {
+        "binary": {
+          "bytes": 161368,
+          "path": "/Users/vycdev/code/NoitaEyePuzzle/results/grow2_1029_20261104/generated/grow2_v6",
+          "sha256": "56170c4f341daa13e46cb3671fa3dee237c247db6b3e1a424568f062278d83e5"
+        },
+        "flags": [
+          "--stale"
+        ],
+        "input": {
+          "bytes": 105,
+          "path": "/Users/vycdev/code/NoitaEyePuzzle/results/grow2_1029_20261104/generated/inputs/v6_stale_injected.in",
+          "sha256": "4b1ac7368e633a5c8bc9b2fa40295da7f7e2658ce07ade1f8b62abc7ae45c019"
+        },
+        "kind": 3,
+        "model": null,
+        "name": "v6_stale_injected",
+        "output": {
+          "bytes": 812,
+          "path": "/Users/vycdev/code/NoitaEyePuzzle/results/grow2_1029_20261104/generated/outputs/v6_stale_injected.jsonl",
+          "sha256": "b775479a204b841de99100c613fd1243a684926303af4458e64cabaca0dc8236"
+        },
+        "summary": {
+          "body_trace_hits": 0,
+          "body_trace_misses": 0,
+          "body_traces": 262172,
+          "cache_evictions": 0,
+          "cache_hits": 2,
+          "cache_misses": 0,
+          "closure_calls": 16,
+          "extension_tests": 18,
+          "fast_keyword_checks": 0,
+          "keys": 0,
+          "moves": 22,
+          "queries": 1,
+          "rank_bounded_unexamined": 0,
+          "rebuild_tests": 0,
+          "seconds": 0.00166517,
+          "state_cache_bytes": 27756,
+          "status": "COMPLETE",
+          "type": "summary"
+        },
+        "wall_seconds": 0.030212708021281287
+      },
+      "normal": {
+        "binary": {
+          "bytes": 161368,
+          "path": "/Users/vycdev/code/NoitaEyePuzzle/results/grow2_1029_20261104/generated/grow2_v6",
+          "sha256": "56170c4f341daa13e46cb3671fa3dee237c247db6b3e1a424568f062278d83e5"
+        },
+        "flags": [],
+        "input": {
+          "bytes": 105,
+          "path": "/Users/vycdev/code/NoitaEyePuzzle/results/grow2_1029_20261104/generated/inputs/v6_stale_normal.in",
+          "sha256": "4b1ac7368e633a5c8bc9b2fa40295da7f7e2658ce07ade1f8b62abc7ae45c019"
+        },
+        "kind": 3,
+        "model": null,
+        "name": "v6_stale_normal",
+        "output": {
+          "bytes": 810,
+          "path": "/Users/vycdev/code/NoitaEyePuzzle/results/grow2_1029_20261104/generated/outputs/v6_stale_normal.jsonl",
+          "sha256": "ca36796ad5a19b94f3881748057112a8151ebfa6ac4dde0d90c87730c9aa7a9e"
+        },
+        "summary": {
+          "body_trace_hits": 0,
+          "body_trace_misses": 4,
+          "body_traces": 262172,
+          "cache_evictions": 0,
+          "cache_hits": 0,
+          "cache_misses": 1,
+          "closure_calls": 20,
+          "extension_tests": 18,
+          "fast_keyword_checks": 0,
+          "keys": 0,
+          "moves": 22,
+          "queries": 1,
+          "rank_bounded_unexamined": 0,
+          "rebuild_tests": 4,
+          "seconds": 0.00164454,
+          "state_cache_bytes": 27756,
+          "status": "COMPLETE",
+          "type": "summary"
+        },
+        "wall_seconds": 0.0295013329887297
+      }
+    }
+  ],
+  "reduced": [
+    {
+      "all_exact": true,
+      "call": {
+        "binary": {
+          "bytes": 161368,
+          "path": "/Users/vycdev/code/NoitaEyePuzzle/results/grow2_1029_20261104/generated/grow2_v6",
+          "sha256": "56170c4f341daa13e46cb3671fa3dee237c247db6b3e1a424568f062278d83e5"
+        },
+        "flags": [
+          "--words"
+        ],
+        "input": {
+          "bytes": 43,
+          "path": "/Users/vycdev/code/NoitaEyePuzzle/results/grow2_1029_20261104/generated/inputs/v6_reduced_00.in",
+          "sha256": "96834c5681ac5341358d2e3b9965d920bb984109e8b13b875667cee30fb47c21"
+        },
+        "kind": 0,
+        "model": null,
+        "name": "v6_reduced_00",
+        "output": {
+          "bytes": 3761,
+          "path": "/Users/vycdev/code/NoitaEyePuzzle/results/grow2_1029_20261104/generated/outputs/v6_reduced_00.jsonl",
+          "sha256": "d65b3b3d332f42654d970ed9322e48393d76b07122d32a7d9eaa295b91508a9d"
+        },
+        "summary": {
+          "body_trace_hits": 262,
+          "body_trace_misses": 68,
+          "body_traces": 262172,
+          "cache_evictions": 0,
+          "cache_hits": 0,
+          "cache_misses": 0,
+          "closure_calls": 78,
+          "complete_depth": 4,
+          "extension_tests": 156,
+          "fast_keyword_checks": 24,
+          "keys": 0,
+          "moves": 46,
+          "rank_bounded_unexamined": 0,
+          "rebuild_tests": 0,
+          "retained": 8,
+          "seconds": 0.011102833,
+          "state_cache_bytes": 0,
+          "status": "FRONTIER",
+          "steps": 8,
+          "trimmed": false,
+          "type": "summary"
+        },
+        "wall_seconds": 0.46829629101557657
+      },
+      "case": 0,
+      "final_prefixes": 8,
+      "intermediate_sets": 56,
+      "old_consumer": {
+        "consumer": "old_batch",
+        "input": {
+          "bytes": 415,
+          "path": "/Users/vycdev/code/NoitaEyePuzzle/results/grow2_1029_20261104/generated/inputs/v6_reduced_00_old.in",
+          "sha256": "37641ce222402a50cf8534dadde7d7dfabc3484eb8646ea98c9ce66b4b5aa8f9"
+        },
+        "name": "v6_reduced_00_old",
+        "output": {
+          "bytes": 2044,
+          "path": "/Users/vycdev/code/NoitaEyePuzzle/results/grow2_1029_20261104/generated/outputs/v6_reduced_00_old.jsonl",
+          "sha256": "88b8f30bf70d46312fe4ffb78f02c722af23ee94a287e8aadfd796ea9129c73d"
+        },
+        "queries": 56,
+        "seconds": 0.06254949999856763
+      },
+      "oracle": {
+        "consumer": "oracle_batch",
+        "input": {
+          "bytes": 415,
+          "path": "/Users/vycdev/code/NoitaEyePuzzle/results/grow2_1029_20261104/generated/inputs/v6_reduced_00_oracle.in",
+          "sha256": "37641ce222402a50cf8534dadde7d7dfabc3484eb8646ea98c9ce66b4b5aa8f9"
+        },
+        "name": "v6_reduced_00_oracle",
+        "output": {
+          "bytes": 2044,
+          "path": "/Users/vycdev/code/NoitaEyePuzzle/results/grow2_1029_20261104/generated/outputs/v6_reduced_00_oracle.jsonl",
+          "sha256": "88b8f30bf70d46312fe4ffb78f02c722af23ee94a287e8aadfd796ea9129c73d"
+        },
+        "queries": 56,
+        "seconds": 0.059759249998023733
+      },
+      "physical_keys": 8
+    },
+    {
+      "all_exact": true,
+      "call": {
+        "binary": {
+          "bytes": 161368,
+          "path": "/Users/vycdev/code/NoitaEyePuzzle/results/grow2_1029_20261104/generated/grow2_v6",
+          "sha256": "56170c4f341daa13e46cb3671fa3dee237c247db6b3e1a424568f062278d83e5"
+        },
+        "flags": [
+          "--words"
+        ],
+        "input": {
+          "bytes": 43,
+          "path": "/Users/vycdev/code/NoitaEyePuzzle/results/grow2_1029_20261104/generated/inputs/v6_reduced_01.in",
+          "sha256": "bbb03ffc5ac24fc79f6f105f2b0fa96afb3e34effc0b773b707d19ccb73b6c1a"
+        },
+        "kind": 0,
+        "model": null,
+        "name": "v6_reduced_01",
+        "output": {
+          "bytes": 2903,
+          "path": "/Users/vycdev/code/NoitaEyePuzzle/results/grow2_1029_20261104/generated/outputs/v6_reduced_01.jsonl",
+          "sha256": "02534777d077b2773acdad3aa4d10266d160402856ad0e06d7596817c08843b4"
+        },
+        "summary": {
+          "body_trace_hits": 230,
+          "body_trace_misses": 68,
+          "body_traces": 262172,
+          "cache_evictions": 0,
+          "cache_hits": 0,
+          "cache_misses": 0,
+          "closure_calls": 60,
+          "complete_depth": 4,
+          "extension_tests": 132,
+          "fast_keyword_checks": 24,
+          "keys": 0,
+          "moves": 34,
+          "rank_bounded_unexamined": 0,
+          "rebuild_tests": 0,
+          "retained": 2,
+          "seconds": 0.010989709,
+          "state_cache_bytes": 0,
+          "status": "FRONTIER",
+          "steps": 8,
+          "trimmed": false,
+          "type": "summary"
+        },
+        "wall_seconds": 0.028355457994621247
+      },
+      "case": 1,
+      "final_prefixes": 2,
+      "intermediate_sets": 32,
+      "old_consumer": {
+        "consumer": "old_batch",
+        "input": {
+          "bytes": 221,
+          "path": "/Users/vycdev/code/NoitaEyePuzzle/results/grow2_1029_20261104/generated/inputs/v6_reduced_01_old.in",
+          "sha256": "688ccaaff0e6db2c6fe154ead1a205d2a1365534c9459e4f00dc1f3f4da59c8c"
+        },
+        "name": "v6_reduced_01_old",
+        "output": {
+          "bytes": 1166,
+          "path": "/Users/vycdev/code/NoitaEyePuzzle/results/grow2_1029_20261104/generated/outputs/v6_reduced_01_old.jsonl",
+          "sha256": "c185b555b7836afd4d51db338f0d130d3d07af6ce934f11359b187c27f1936ca"
+        },
+        "queries": 32,
+        "seconds": 0.060588583000935614
+      },
+      "oracle": {
+        "consumer": "oracle_batch",
+        "input": {
+          "bytes": 221,
+          "path": "/Users/vycdev/code/NoitaEyePuzzle/results/grow2_1029_20261104/generated/inputs/v6_reduced_01_oracle.in",
+          "sha256": "688ccaaff0e6db2c6fe154ead1a205d2a1365534c9459e4f00dc1f3f4da59c8c"
+        },
+        "name": "v6_reduced_01_oracle",
+        "output": {
+          "bytes": 1166,
+          "path": "/Users/vycdev/code/NoitaEyePuzzle/results/grow2_1029_20261104/generated/outputs/v6_reduced_01_oracle.jsonl",
+          "sha256": "c185b555b7836afd4d51db338f0d130d3d07af6ce934f11359b187c27f1936ca"
+        },
+        "queries": 32,
+        "seconds": 0.043941167008597404
+      },
+      "physical_keys": 4
+    },
+    {
+      "all_exact": true,
+      "call": {
+        "binary": {
+          "bytes": 161368,
+          "path": "/Users/vycdev/code/NoitaEyePuzzle/results/grow2_1029_20261104/generated/grow2_v6",
+          "sha256": "56170c4f341daa13e46cb3671fa3dee237c247db6b3e1a424568f062278d83e5"
+        },
+        "flags": [
+          "--words"
+        ],
+        "input": {
+          "bytes": 43,
+          "path": "/Users/vycdev/code/NoitaEyePuzzle/results/grow2_1029_20261104/generated/inputs/v6_reduced_02.in",
+          "sha256": "a170ac840fb9b3ff8a4513d7f91696ac854faae90f633e550a346505322ffbac"
+        },
+        "kind": 0,
+        "model": null,
+        "name": "v6_reduced_02",
+        "output": {
+          "bytes": 2914,
+          "path": "/Users/vycdev/code/NoitaEyePuzzle/results/grow2_1029_20261104/generated/outputs/v6_reduced_02.jsonl",
+          "sha256": "618f849a7b76923c84fee6896985b3d0b1ab97ef662724ddbbd76f7c958d1e1e"
+        },
+        "summary": {
+          "body_trace_hits": 190,
+          "body_trace_misses": 88,
+          "body_traces": 262172,
+          "cache_evictions": 0,
+          "cache_hits": 0,
+          "cache_misses": 0,
+          "closure_calls": 64,
+          "complete_depth": 4,
+          "extension_tests": 116,
+          "fast_keyword_checks": 8,
+          "keys": 0,
+          "moves": 36,
+          "rank_bounded_unexamined": 0,
+          "rebuild_tests": 0,
+          "retained": 6,
+          "seconds": 0.0102085,
+          "state_cache_bytes": 0,
+          "status": "FRONTIER",
+          "steps": 7,
+          "trimmed": false,
+          "type": "summary"
+        },
+        "wall_seconds": 0.02741641699685715
+      },
+      "case": 2,
+      "final_prefixes": 6,
+      "intermediate_sets": 38,
+      "old_consumer": {
+        "consumer": "old_batch",
+        "input": {
+          "bytes": 259,
+          "path": "/Users/vycdev/code/NoitaEyePuzzle/results/grow2_1029_20261104/generated/inputs/v6_reduced_02_old.in",
+          "sha256": "73abfdee7214de8df6d495c84fb403b97e3e42068e3278999a57bdf09e9fd7c4"
+        },
+        "name": "v6_reduced_02_old",
+        "output": {
+          "bytes": 1358,
+          "path": "/Users/vycdev/code/NoitaEyePuzzle/results/grow2_1029_20261104/generated/outputs/v6_reduced_02_old.jsonl",
+          "sha256": "5b2264e5f9aaccb1bb979b6dbb89de7a06589be2973d652d00f2795571ef60c5"
+        },
+        "queries": 38,
+        "seconds": 0.11872745800064877
+      },
+      "oracle": {
+        "consumer": "oracle_batch",
+        "input": {
+          "bytes": 259,
+          "path": "/Users/vycdev/code/NoitaEyePuzzle/results/grow2_1029_20261104/generated/inputs/v6_reduced_02_oracle.in",
+          "sha256": "73abfdee7214de8df6d495c84fb403b97e3e42068e3278999a57bdf09e9fd7c4"
+        },
+        "name": "v6_reduced_02_oracle",
+        "output": {
+          "bytes": 1358,
+          "path": "/Users/vycdev/code/NoitaEyePuzzle/results/grow2_1029_20261104/generated/outputs/v6_reduced_02_oracle.jsonl",
+          "sha256": "5b2264e5f9aaccb1bb979b6dbb89de7a06589be2973d652d00f2795571ef60c5"
+        },
+        "queries": 38,
+        "seconds": 0.04912549999426119
+      },
+      "physical_keys": 12
+    },
+    {
+      "all_exact": true,
+      "call": {
+        "binary": {
+          "bytes": 161368,
+          "path": "/Users/vycdev/code/NoitaEyePuzzle/results/grow2_1029_20261104/generated/grow2_v6",
+          "sha256": "56170c4f341daa13e46cb3671fa3dee237c247db6b3e1a424568f062278d83e5"
+        },
+        "flags": [
+          "--words"
+        ],
+        "input": {
+          "bytes": 43,
+          "path": "/Users/vycdev/code/NoitaEyePuzzle/results/grow2_1029_20261104/generated/inputs/v6_reduced_03.in",
+          "sha256": "4206a60f3a25da0189043e14e33d2322b1c901978f44a8c3697776a3c5eed31a"
+        },
+        "kind": 0,
+        "model": null,
+        "name": "v6_reduced_03",
+        "output": {
+          "bytes": 3020,
+          "path": "/Users/vycdev/code/NoitaEyePuzzle/results/grow2_1029_20261104/generated/outputs/v6_reduced_03.jsonl",
+          "sha256": "43deed85d4dda84b26bd75e7dfd96cd4ed370f12b848b92e11e5bc9c07459fb2"
+        },
+        "summary": {
+          "body_trace_hits": 210,
+          "body_trace_misses": 76,
+          "body_traces": 262172,
+          "cache_evictions": 0,
+          "cache_hits": 0,
+          "cache_misses": 0,
+          "closure_calls": 50,
+          "complete_depth": 4,
+          "extension_tests": 144,
+          "fast_keyword_checks": 56,
+          "keys": 0,
+          "moves": 36,
+          "rank_bounded_unexamined": 0,
+          "rebuild_tests": 0,
+          "retained": 8,
+          "seconds": 0.010924625,
+          "state_cache_bytes": 0,
+          "status": "FRONTIER",
+          "steps": 7,
+          "trimmed": false,
+          "type": "summary"
+        },
+        "wall_seconds": 0.02964470800361596
+      },
+      "case": 3,
+      "final_prefixes": 8,
+      "intermediate_sets": 40,
+      "old_consumer": {
+        "consumer": "old_batch",
+        "input": {
+          "bytes": 277,
+          "path": "/Users/vycdev/code/NoitaEyePuzzle/results/grow2_1029_20261104/generated/inputs/v6_reduced_03_old.in",
+          "sha256": "6a267282020deb67f4ab4cd8ae21d602d7b634fe4c0d0276cc0e0252958236f4"
+        },
+        "name": "v6_reduced_03_old",
+        "output": {
+          "bytes": 1462,
+          "path": "/Users/vycdev/code/NoitaEyePuzzle/results/grow2_1029_20261104/generated/outputs/v6_reduced_03_old.jsonl",
+          "sha256": "5a30159284e9c2668268449c153f71458fe3c4ceddc83676f04506a06b110f51"
+        },
+        "queries": 40,
+        "seconds": 0.04694716600351967
+      },
+      "oracle": {
+        "consumer": "oracle_batch",
+        "input": {
+          "bytes": 277,
+          "path": "/Users/vycdev/code/NoitaEyePuzzle/results/grow2_1029_20261104/generated/inputs/v6_reduced_03_oracle.in",
+          "sha256": "6a267282020deb67f4ab4cd8ae21d602d7b634fe4c0d0276cc0e0252958236f4"
+        },
+        "name": "v6_reduced_03_oracle",
+        "output": {
+          "bytes": 1462,
+          "path": "/Users/vycdev/code/NoitaEyePuzzle/results/grow2_1029_20261104/generated/outputs/v6_reduced_03_oracle.jsonl",
+          "sha256": "5a30159284e9c2668268449c153f71458fe3c4ceddc83676f04506a06b110f51"
+        },
+        "queries": 40,
+        "seconds": 0.07048175000818446
+      },
+      "physical_keys": 16
+    },
+    {
+      "all_exact": true,
+      "call": {
+        "binary": {
+          "bytes": 161368,
+          "path": "/Users/vycdev/code/NoitaEyePuzzle/results/grow2_1029_20261104/generated/grow2_v6",
+          "sha256": "56170c4f341daa13e46cb3671fa3dee237c247db6b3e1a424568f062278d83e5"
+        },
+        "flags": [
+          "--words"
+        ],
+        "input": {
+          "bytes": 43,
+          "path": "/Users/vycdev/code/NoitaEyePuzzle/results/grow2_1029_20261104/generated/inputs/v6_reduced_04.in",
+          "sha256": "8a38ddccecab2b22d9129d823bf3653dffbc536c776c734191cb1dfb99137d3f"
+        },
+        "kind": 0,
+        "model": null,
+        "name": "v6_reduced_04",
+        "output": {
+          "bytes": 2393,
+          "path": "/Users/vycdev/code/NoitaEyePuzzle/results/grow2_1029_20261104/generated/outputs/v6_reduced_04.jsonl",
+          "sha256": "5227b36ee47c4cf2187823ac5df9bbae78c78c573e36f4a83d0dae0df769eb55"
+        },
+        "summary": {
+          "body_trace_hits": 88,
+          "body_trace_misses": 44,
+          "body_traces": 262172,
+          "cache_evictions": 0,
+          "cache_hits": 0,
+          "cache_misses": 0,
+          "closure_calls": 28,
+          "complete_depth": 4,
+          "extension_tests": 60,
+          "fast_keyword_checks": 24,
+          "keys": 0,
+          "moves": 26,
+          "rank_bounded_unexamined": 0,
+          "rebuild_tests": 0,
+          "retained": 4,
+          "seconds": 0.011064625,
+          "state_cache_bytes": 0,
+          "status": "FRONTIER",
+          "steps": 8,
+          "trimmed": false,
+          "type": "summary"
+        },
+        "wall_seconds": 0.02840654202736914
+      },
+      "case": 4,
+      "final_prefixes": 4,
+      "intermediate_sets": 18,
+      "old_consumer": {
+        "consumer": "old_batch",
+        "input": {
+          "bytes": 153,
+          "path": "/Users/vycdev/code/NoitaEyePuzzle/results/grow2_1029_20261104/generated/inputs/v6_reduced_04_old.in",
+          "sha256": "73b935ab6e86f0d63bc2bf46ea039a42822ef4dd0e4cf0dc0e71c748a1feb3d4"
+        },
+        "name": "v6_reduced_04_old",
+        "output": {
+          "bytes": 652,
+          "path": "/Users/vycdev/code/NoitaEyePuzzle/results/grow2_1029_20261104/generated/outputs/v6_reduced_04_old.jsonl",
+          "sha256": "58e6a1d3f88bf8cf71115d82df70b9d2d692db997bcf6ace1b95555165534372"
+        },
+        "queries": 18,
+        "seconds": 0.06124733301112428
+      },
+      "oracle": {
+        "consumer": "oracle_batch",
+        "input": {
+          "bytes": 153,
+          "path": "/Users/vycdev/code/NoitaEyePuzzle/results/grow2_1029_20261104/generated/inputs/v6_reduced_04_oracle.in",
+          "sha256": "73b935ab6e86f0d63bc2bf46ea039a42822ef4dd0e4cf0dc0e71c748a1feb3d4"
+        },
+        "name": "v6_reduced_04_oracle",
+        "output": {
+          "bytes": 652,
+          "path": "/Users/vycdev/code/NoitaEyePuzzle/results/grow2_1029_20261104/generated/outputs/v6_reduced_04_oracle.jsonl",
+          "sha256": "58e6a1d3f88bf8cf71115d82df70b9d2d692db997bcf6ace1b95555165534372"
+        },
+        "queries": 18,
+        "seconds": 0.062388624995946884
+      },
+      "physical_keys": 24
+    },
+    {
+      "all_exact": true,
+      "call": {
+        "binary": {
+          "bytes": 161368,
+          "path": "/Users/vycdev/code/NoitaEyePuzzle/results/grow2_1029_20261104/generated/grow2_v6",
+          "sha256": "56170c4f341daa13e46cb3671fa3dee237c247db6b3e1a424568f062278d83e5"
+        },
+        "flags": [
+          "--words"
+        ],
+        "input": {
+          "bytes": 43,
+          "path": "/Users/vycdev/code/NoitaEyePuzzle/results/grow2_1029_20261104/generated/inputs/v6_reduced_05.in",
+          "sha256": "a0bd3d04b6f01c16ad7c33e430a7ebc123ad2405ad7ebce37431828b659d037d"
+        },
+        "kind": 0,
+        "model": null,
+        "name": "v6_reduced_05",
+        "output": {
+          "bytes": 2325,
+          "path": "/Users/vycdev/code/NoitaEyePuzzle/results/grow2_1029_20261104/generated/outputs/v6_reduced_05.jsonl",
+          "sha256": "dbd48d2c2a72445d6f46860086c54eba550d56fcf95fb28e168e4a26a45a8071"
+        },
+        "summary": {
+          "body_trace_hits": 90,
+          "body_trace_misses": 44,
+          "body_traces": 262172,
+          "cache_evictions": 0,
+          "cache_hits": 0,
+          "cache_misses": 0,
+          "closure_calls": 26,
+          "complete_depth": 4,
+          "extension_tests": 60,
+          "fast_keyword_checks": 24,
+          "keys": 0,
+          "moves": 22,
+          "rank_bounded_unexamined": 0,
+          "rebuild_tests": 0,
+          "retained": 2,
+          "seconds": 0.010879791,
+          "state_cache_bytes": 0,
+          "status": "FRONTIER",
+          "steps": 8,
+          "trimmed": false,
+          "type": "summary"
+        },
+        "wall_seconds": 0.028750625002430752
+      },
+      "case": 5,
+      "final_prefixes": 2,
+      "intermediate_sets": 16,
+      "old_consumer": {
+        "consumer": "old_batch",
+        "input": {
+          "bytes": 135,
+          "path": "/Users/vycdev/code/NoitaEyePuzzle/results/grow2_1029_20261104/generated/inputs/v6_reduced_05_old.in",
+          "sha256": "1e822ec2930dd4cccb4c566d14d1c88f4aef6df99a958646426ab752bd060e29"
+        },
+        "name": "v6_reduced_05_old",
+        "output": {
+          "bytes": 576,
+          "path": "/Users/vycdev/code/NoitaEyePuzzle/results/grow2_1029_20261104/generated/outputs/v6_reduced_05_old.jsonl",
+          "sha256": "a2ecec500adf00ab5f26a7cb769765dbc6d09633ef8938e5e936004d69f1c48e"
+        },
+        "queries": 16,
+        "seconds": 0.06624683400150388
+      },
+      "oracle": {
+        "consumer": "oracle_batch",
+        "input": {
+          "bytes": 135,
+          "path": "/Users/vycdev/code/NoitaEyePuzzle/results/grow2_1029_20261104/generated/inputs/v6_reduced_05_oracle.in",
+          "sha256": "1e822ec2930dd4cccb4c566d14d1c88f4aef6df99a958646426ab752bd060e29"
+        },
+        "name": "v6_reduced_05_oracle",
+        "output": {
+          "bytes": 576,
+          "path": "/Users/vycdev/code/NoitaEyePuzzle/results/grow2_1029_20261104/generated/outputs/v6_reduced_05_oracle.jsonl",
+          "sha256": "a2ecec500adf00ab5f26a7cb769765dbc6d09633ef8938e5e936004d69f1c48e"
+        },
+        "queries": 16,
+        "seconds": 0.0718599579995498
+      },
+      "physical_keys": 4
+    },
+    {
+      "all_exact": true,
+      "call": {
+        "binary": {
+          "bytes": 161368,
+          "path": "/Users/vycdev/code/NoitaEyePuzzle/results/grow2_1029_20261104/generated/grow2_v6",
+          "sha256": "56170c4f341daa13e46cb3671fa3dee237c247db6b3e1a424568f062278d83e5"
+        },
+        "flags": [
+          "--words"
+        ],
+        "input": {
+          "bytes": 43,
+          "path": "/Users/vycdev/code/NoitaEyePuzzle/results/grow2_1029_20261104/generated/inputs/v6_reduced_06.in",
+          "sha256": "6cd11f1ec0a5dd919763543f304995f80d8a6ee0129342209ad74bf0b0c8b66d"
+        },
+        "kind": 0,
+        "model": null,
+        "name": "v6_reduced_06",
+        "output": {
+          "bytes": 2745,
+          "path": "/Users/vycdev/code/NoitaEyePuzzle/results/grow2_1029_20261104/generated/outputs/v6_reduced_06.jsonl",
+          "sha256": "8acae7e54e17ecf6472f6547689c6f8e5ecd85fd66c9588e6fc53d29bc62ea90"
+        },
+        "summary": {
+          "body_trace_hits": 210,
+          "body_trace_misses": 80,
+          "body_traces": 262172,
+          "cache_evictions": 0,
+          "cache_hits": 0,
+          "cache_misses": 0,
+          "closure_calls": 32,
+          "complete_depth": 4,
+          "extension_tests": 152,
+          "fast_keyword_checks": 88,
+          "keys": 0,
+          "moves": 10,
+          "rank_bounded_unexamined": 0,
+          "rebuild_tests": 0,
+          "retained": 4,
+          "seconds": 0.011407584,
+          "state_cache_bytes": 0,
+          "status": "FRONTIER",
+          "steps": 7,
+          "trimmed": false,
+          "type": "summary"
+        },
+        "wall_seconds": 0.028693542000837624
+      },
+      "case": 6,
+      "final_prefixes": 4,
+      "intermediate_sets": 32,
+      "old_consumer": {
+        "consumer": "old_batch",
+        "input": {
+          "bytes": 215,
+          "path": "/Users/vycdev/code/NoitaEyePuzzle/results/grow2_1029_20261104/generated/inputs/v6_reduced_06_old.in",
+          "sha256": "13266e562c707cfc078b610d4ff294ac5d6369150448c9853b5cf2b5501d36dd"
+        },
+        "name": "v6_reduced_06_old",
+        "output": {
+          "bytes": 1184,
+          "path": "/Users/vycdev/code/NoitaEyePuzzle/results/grow2_1029_20261104/generated/outputs/v6_reduced_06_old.jsonl",
+          "sha256": "6ef74511651a54d64e6b1c00ff10d469a53272ff29b45ac18e74d83669110739"
+        },
+        "queries": 32,
+        "seconds": 0.05932887500966899
+      },
+      "oracle": {
+        "consumer": "oracle_batch",
+        "input": {
+          "bytes": 215,
+          "path": "/Users/vycdev/code/NoitaEyePuzzle/results/grow2_1029_20261104/generated/inputs/v6_reduced_06_oracle.in",
+          "sha256": "13266e562c707cfc078b610d4ff294ac5d6369150448c9853b5cf2b5501d36dd"
+        },
+        "name": "v6_reduced_06_oracle",
+        "output": {
+          "bytes": 1184,
+          "path": "/Users/vycdev/code/NoitaEyePuzzle/results/grow2_1029_20261104/generated/outputs/v6_reduced_06_oracle.jsonl",
+          "sha256": "6ef74511651a54d64e6b1c00ff10d469a53272ff29b45ac18e74d83669110739"
+        },
+        "queries": 32,
+        "seconds": 0.06882545899134129
+      },
+      "physical_keys": 4
+    },
+    {
+      "all_exact": true,
+      "call": {
+        "binary": {
+          "bytes": 161368,
+          "path": "/Users/vycdev/code/NoitaEyePuzzle/results/grow2_1029_20261104/generated/grow2_v6",
+          "sha256": "56170c4f341daa13e46cb3671fa3dee237c247db6b3e1a424568f062278d83e5"
+        },
+        "flags": [
+          "--words"
+        ],
+        "input": {
+          "bytes": 43,
+          "path": "/Users/vycdev/code/NoitaEyePuzzle/results/grow2_1029_20261104/generated/inputs/v6_reduced_07.in",
+          "sha256": "fa72636bd23649e3aa4457c90e9bb0c20ac9eb67337f7afa8c9716a5013b5d85"
+        },
+        "kind": 0,
+        "model": null,
+        "name": "v6_reduced_07",
+        "output": {
+          "bytes": 3622,
+          "path": "/Users/vycdev/code/NoitaEyePuzzle/results/grow2_1029_20261104/generated/outputs/v6_reduced_07.jsonl",
+          "sha256": "2c5eba74e6b22f1a159c5fc65d278d927c7a31642688ca89bf5493a6dc558afd"
+        },
+        "summary": {
+          "body_trace_hits": 234,
+          "body_trace_misses": 68,
+          "body_traces": 262172,
+          "cache_evictions": 0,
+          "cache_hits": 0,
+          "cache_misses": 0,
+          "closure_calls": 74,
+          "complete_depth": 4,
+          "extension_tests": 140,
+          "fast_keyword_checks": 24,
+          "keys": 0,
+          "moves": 82,
+          "rank_bounded_unexamined": 0,
+          "rebuild_tests": 0,
+          "retained": 10,
+          "seconds": 0.013195208,
+          "state_cache_bytes": 0,
+          "status": "FRONTIER",
+          "steps": 8,
+          "trimmed": false,
+          "type": "summary"
+        },
+        "wall_seconds": 0.029592291975859553
+      },
+      "case": 7,
+      "final_prefixes": 10,
+      "intermediate_sets": 52,
+      "old_consumer": {
+        "consumer": "old_batch",
+        "input": {
+          "bytes": 391,
+          "path": "/Users/vycdev/code/NoitaEyePuzzle/results/grow2_1029_20261104/generated/inputs/v6_reduced_07_old.in",
+          "sha256": "ae320c7eee8897078cf0c3e50037b2087f305119d3996a92b46b8f195b21c395"
+        },
+        "name": "v6_reduced_07_old",
+        "output": {
+          "bytes": 1900,
+          "path": "/Users/vycdev/code/NoitaEyePuzzle/results/grow2_1029_20261104/generated/outputs/v6_reduced_07_old.jsonl",
+          "sha256": "4f9ed59e1435439d78e6148ecf5546f6ec8fdb981c8095f80b86dd77247e19ec"
+        },
+        "queries": 52,
+        "seconds": 0.028316957992501557
+      },
+      "oracle": {
+        "consumer": "oracle_batch",
+        "input": {
+          "bytes": 391,
+          "path": "/Users/vycdev/code/NoitaEyePuzzle/results/grow2_1029_20261104/generated/inputs/v6_reduced_07_oracle.in",
+          "sha256": "ae320c7eee8897078cf0c3e50037b2087f305119d3996a92b46b8f195b21c395"
+        },
+        "name": "v6_reduced_07_oracle",
+        "output": {
+          "bytes": 1900,
+          "path": "/Users/vycdev/code/NoitaEyePuzzle/results/grow2_1029_20261104/generated/outputs/v6_reduced_07_oracle.jsonl",
+          "sha256": "4f9ed59e1435439d78e6148ecf5546f6ec8fdb981c8095f80b86dd77247e19ec"
+        },
+        "queries": 52,
+        "seconds": 0.045572707982501015
+      },
+      "physical_keys": 20
+    },
+    {
+      "all_exact": true,
+      "call": {
+        "binary": {
+          "bytes": 161368,
+          "path": "/Users/vycdev/code/NoitaEyePuzzle/results/grow2_1029_20261104/generated/grow2_v6",
+          "sha256": "56170c4f341daa13e46cb3671fa3dee237c247db6b3e1a424568f062278d83e5"
+        },
+        "flags": [
+          "--words"
+        ],
+        "input": {
+          "bytes": 43,
+          "path": "/Users/vycdev/code/NoitaEyePuzzle/results/grow2_1029_20261104/generated/inputs/v6_reduced_08.in",
+          "sha256": "8580cf8a89ebd229fa4502aca1cbb47201c4a76a1bbad35233ec7d4bcbeb9ab4"
+        },
+        "kind": 0,
+        "model": null,
+        "name": "v6_reduced_08",
+        "output": {
+          "bytes": 2061,
+          "path": "/Users/vycdev/code/NoitaEyePuzzle/results/grow2_1029_20261104/generated/outputs/v6_reduced_08.jsonl",
+          "sha256": "b1b87a861767c6882115b29137f554a4b055ca5a56378777b783ade6df4640b8"
+        },
+        "summary": {
+          "body_trace_hits": 84,
+          "body_trace_misses": 60,
+          "body_traces": 262172,
+          "cache_evictions": 0,
+          "cache_hits": 0,
+          "cache_misses": 0,
+          "closure_calls": 40,
+          "complete_depth": 4,
+          "extension_tests": 72,
+          "fast_keyword_checks": 8,
+          "keys": 0,
+          "moves": 42,
+          "rank_bounded_unexamined": 0,
+          "rebuild_tests": 0,
+          "retained": 6,
+          "seconds": 0.011440791,
+          "state_cache_bytes": 0,
+          "status": "FRONTIER",
+          "steps": 5,
+          "trimmed": false,
+          "type": "summary"
+        },
+        "wall_seconds": 0.02907891702488996
+      },
+      "case": 8,
+      "final_prefixes": 6,
+      "intermediate_sets": 24,
+      "old_consumer": {
+        "consumer": "old_batch",
+        "input": {
+          "bytes": 153,
+          "path": "/Users/vycdev/code/NoitaEyePuzzle/results/grow2_1029_20261104/generated/inputs/v6_reduced_08_old.in",
+          "sha256": "eaf4c2707527bf2175e6bd9a9fa76d1a9ef6f27521cb8cd29762b24b4388f507"
+        },
+        "name": "v6_reduced_08_old",
+        "output": {
+          "bytes": 834,
+          "path": "/Users/vycdev/code/NoitaEyePuzzle/results/grow2_1029_20261104/generated/outputs/v6_reduced_08_old.jsonl",
+          "sha256": "7e7f880a045889415720258188854e120d7825506db6cf8e5430b242854011f1"
+        },
+        "queries": 24,
+        "seconds": 0.04259904200443998
+      },
+      "oracle": {
+        "consumer": "oracle_batch",
+        "input": {
+          "bytes": 153,
+          "path": "/Users/vycdev/code/NoitaEyePuzzle/results/grow2_1029_20261104/generated/inputs/v6_reduced_08_oracle.in",
+          "sha256": "eaf4c2707527bf2175e6bd9a9fa76d1a9ef6f27521cb8cd29762b24b4388f507"
+        },
+        "name": "v6_reduced_08_oracle",
+        "output": {
+          "bytes": 834,
+          "path": "/Users/vycdev/code/NoitaEyePuzzle/results/grow2_1029_20261104/generated/outputs/v6_reduced_08_oracle.jsonl",
+          "sha256": "7e7f880a045889415720258188854e120d7825506db6cf8e5430b242854011f1"
+        },
+        "queries": 24,
+        "seconds": 0.06686833300045691
+      },
+      "physical_keys": 192
+    },
+    {
+      "all_exact": true,
+      "call": {
+        "binary": {
+          "bytes": 161368,
+          "path": "/Users/vycdev/code/NoitaEyePuzzle/results/grow2_1029_20261104/generated/grow2_v6",
+          "sha256": "56170c4f341daa13e46cb3671fa3dee237c247db6b3e1a424568f062278d83e5"
+        },
+        "flags": [
+          "--words"
+        ],
+        "input": {
+          "bytes": 43,
+          "path": "/Users/vycdev/code/NoitaEyePuzzle/results/grow2_1029_20261104/generated/inputs/v6_reduced_09.in",
+          "sha256": "83f5f0a7c2180a40539b62ae98e804f3571b06c67efc852a640d31626920a6d5"
+        },
+        "kind": 0,
+        "model": null,
+        "name": "v6_reduced_09",
+        "output": {
+          "bytes": 3757,
+          "path": "/Users/vycdev/code/NoitaEyePuzzle/results/grow2_1029_20261104/generated/outputs/v6_reduced_09.jsonl",
+          "sha256": "a8cce88c24432fcdee43e77bfb7990e933bc4ad78e741dd849620cfd4324a109"
+        },
+        "summary": {
+          "body_trace_hits": 262,
+          "body_trace_misses": 68,
+          "body_traces": 262172,
+          "cache_evictions": 0,
+          "cache_hits": 0,
+          "cache_misses": 0,
+          "closure_calls": 78,
+          "complete_depth": 4,
+          "extension_tests": 156,
+          "fast_keyword_checks": 24,
+          "keys": 0,
+          "moves": 46,
+          "rank_bounded_unexamined": 0,
+          "rebuild_tests": 0,
+          "retained": 8,
+          "seconds": 0.01269125,
+          "state_cache_bytes": 0,
+          "status": "FRONTIER",
+          "steps": 8,
+          "trimmed": false,
+          "type": "summary"
+        },
+        "wall_seconds": 0.031585332995746285
+      },
+      "case": 9,
+      "final_prefixes": 8,
+      "intermediate_sets": 56,
+      "old_consumer": {
+        "consumer": "old_batch",
+        "input": {
+          "bytes": 415,
+          "path": "/Users/vycdev/code/NoitaEyePuzzle/results/grow2_1029_20261104/generated/inputs/v6_reduced_09_old.in",
+          "sha256": "b2e5f2ccc1875e250e04b078f317105e047ce7119f7e552fdd047cf97c327443"
+        },
+        "name": "v6_reduced_09_old",
+        "output": {
+          "bytes": 2044,
+          "path": "/Users/vycdev/code/NoitaEyePuzzle/results/grow2_1029_20261104/generated/outputs/v6_reduced_09_old.jsonl",
+          "sha256": "88b8f30bf70d46312fe4ffb78f02c722af23ee94a287e8aadfd796ea9129c73d"
+        },
+        "queries": 56,
+        "seconds": 0.027239124989137053
+      },
+      "oracle": {
+        "consumer": "oracle_batch",
+        "input": {
+          "bytes": 415,
+          "path": "/Users/vycdev/code/NoitaEyePuzzle/results/grow2_1029_20261104/generated/inputs/v6_reduced_09_oracle.in",
+          "sha256": "b2e5f2ccc1875e250e04b078f317105e047ce7119f7e552fdd047cf97c327443"
+        },
+        "name": "v6_reduced_09_oracle",
+        "output": {
+          "bytes": 2044,
+          "path": "/Users/vycdev/code/NoitaEyePuzzle/results/grow2_1029_20261104/generated/outputs/v6_reduced_09_oracle.jsonl",
+          "sha256": "88b8f30bf70d46312fe4ffb78f02c722af23ee94a287e8aadfd796ea9129c73d"
+        },
+        "queries": 56,
+        "seconds": 0.06579358401359059
+      },
+      "physical_keys": 8
+    },
+    {
+      "all_exact": true,
+      "call": {
+        "binary": {
+          "bytes": 161368,
+          "path": "/Users/vycdev/code/NoitaEyePuzzle/results/grow2_1029_20261104/generated/grow2_v6",
+          "sha256": "56170c4f341daa13e46cb3671fa3dee237c247db6b3e1a424568f062278d83e5"
+        },
+        "flags": [
+          "--words"
+        ],
+        "input": {
+          "bytes": 43,
+          "path": "/Users/vycdev/code/NoitaEyePuzzle/results/grow2_1029_20261104/generated/inputs/v6_reduced_10.in",
+          "sha256": "ec952cf65ad41fd231bb49e8536e1372342d8f12b6502a838a74af6aae12ae14"
+        },
+        "kind": 0,
+        "model": null,
+        "name": "v6_reduced_10",
+        "output": {
+          "bytes": 2139,
+          "path": "/Users/vycdev/code/NoitaEyePuzzle/results/grow2_1029_20261104/generated/outputs/v6_reduced_10.jsonl",
+          "sha256": "a411250b7d8ad1230fee71af7f46c8d55cf065a7f86a7c5be93e11faa24a8d2d"
+        },
+        "summary": {
+          "body_trace_hits": 96,
+          "body_trace_misses": 50,
+          "body_traces": 262172,
+          "cache_evictions": 0,
+          "cache_hits": 0,
+          "cache_misses": 0,
+          "closure_calls": 0,
+          "complete_depth": 4,
+          "extension_tests": 100,
+          "fast_keyword_checks": 100,
+          "keys": 0,
+          "moves": 0,
+          "rank_bounded_unexamined": 0,
+          "rebuild_tests": 0,
+          "retained": 16,
+          "seconds": 0.01174025,
+          "state_cache_bytes": 0,
+          "status": "FRONTIER",
+          "steps": 4,
+          "trimmed": false,
+          "type": "summary"
+        },
+        "wall_seconds": 0.029964833025587723
+      },
+      "case": 10,
+      "final_prefixes": 16,
+      "intermediate_sets": 30,
+      "old_consumer": {
+        "consumer": "old_batch",
+        "input": {
+          "bytes": 175,
+          "path": "/Users/vycdev/code/NoitaEyePuzzle/results/grow2_1029_20261104/generated/inputs/v6_reduced_10_old.in",
+          "sha256": "faecaa3a73a77434274862a409077e22f3a8ead2c5513a8cf31249ac35c8fb9c"
+        },
+        "name": "v6_reduced_10_old",
+        "output": {
+          "bytes": 1086,
+          "path": "/Users/vycdev/code/NoitaEyePuzzle/results/grow2_1029_20261104/generated/outputs/v6_reduced_10_old.jsonl",
+          "sha256": "f9ba94f7150f14afd9697a24dd9e598089acabff4e66ce5dd61e3476f7ae4c3c"
+        },
+        "queries": 30,
+        "seconds": 0.04179020901210606
+      },
+      "oracle": {
+        "consumer": "oracle_batch",
+        "input": {
+          "bytes": 175,
+          "path": "/Users/vycdev/code/NoitaEyePuzzle/results/grow2_1029_20261104/generated/inputs/v6_reduced_10_oracle.in",
+          "sha256": "faecaa3a73a77434274862a409077e22f3a8ead2c5513a8cf31249ac35c8fb9c"
+        },
+        "name": "v6_reduced_10_oracle",
+        "output": {
+          "bytes": 1086,
+          "path": "/Users/vycdev/code/NoitaEyePuzzle/results/grow2_1029_20261104/generated/outputs/v6_reduced_10_oracle.jsonl",
+          "sha256": "f9ba94f7150f14afd9697a24dd9e598089acabff4e66ce5dd61e3476f7ae4c3c"
+        },
+        "queries": 30,
+        "seconds": 0.06663062502047978
+      },
+      "physical_keys": 168
+    },
+    {
+      "all_exact": true,
+      "call": {
+        "binary": {
+          "bytes": 161368,
+          "path": "/Users/vycdev/code/NoitaEyePuzzle/results/grow2_1029_20261104/generated/grow2_v6",
+          "sha256": "56170c4f341daa13e46cb3671fa3dee237c247db6b3e1a424568f062278d83e5"
+        },
+        "flags": [
+          "--words"
+        ],
+        "input": {
+          "bytes": 43,
+          "path": "/Users/vycdev/code/NoitaEyePuzzle/results/grow2_1029_20261104/generated/inputs/v6_reduced_11.in",
+          "sha256": "fe22381533e380003d0e42074f61cdacaa68f6737890108d873033e22f141156"
+        },
+        "kind": 0,
+        "model": null,
+        "name": "v6_reduced_11",
+        "output": {
+          "bytes": 2396,
+          "path": "/Users/vycdev/code/NoitaEyePuzzle/results/grow2_1029_20261104/generated/outputs/v6_reduced_11.jsonl",
+          "sha256": "46871f96680e4dff34fa5644240c20df0d1fa794eb98219e74c3bb0423db4242"
+        },
+        "summary": {
+          "body_trace_hits": 112,
+          "body_trace_misses": 44,
+          "body_traces": 262172,
+          "cache_evictions": 0,
+          "cache_hits": 0,
+          "cache_misses": 0,
+          "closure_calls": 38,
+          "complete_depth": 4,
+          "extension_tests": 72,
+          "fast_keyword_checks": 24,
+          "keys": 0,
+          "moves": 46,
+          "rank_bounded_unexamined": 0,
+          "rebuild_tests": 0,
+          "retained": 2,
+          "seconds": 0.013190084,
+          "state_cache_bytes": 0,
+          "status": "FRONTIER",
+          "steps": 8,
+          "trimmed": false,
+          "type": "summary"
+        },
+        "wall_seconds": 0.030569208989618346
+      },
+      "case": 11,
+      "final_prefixes": 2,
+      "intermediate_sets": 18,
+      "old_consumer": {
+        "consumer": "old_batch",
+        "input": {
+          "bytes": 143,
+          "path": "/Users/vycdev/code/NoitaEyePuzzle/results/grow2_1029_20261104/generated/inputs/v6_reduced_11_old.in",
+          "sha256": "4d0c8a2569495c99155341a2063ef9dedfa4289bcd4276bdbc638e39893e708d"
+        },
+        "name": "v6_reduced_11_old",
+        "output": {
+          "bytes": 650,
+          "path": "/Users/vycdev/code/NoitaEyePuzzle/results/grow2_1029_20261104/generated/outputs/v6_reduced_11_old.jsonl",
+          "sha256": "7fec2d5d02e27aff78668c76cf3548cab121acc2608eee500a07a47635c87209"
+        },
+        "queries": 18,
+        "seconds": 0.06442483401042409
+      },
+      "oracle": {
+        "consumer": "oracle_batch",
+        "input": {
+          "bytes": 143,
+          "path": "/Users/vycdev/code/NoitaEyePuzzle/results/grow2_1029_20261104/generated/inputs/v6_reduced_11_oracle.in",
+          "sha256": "4d0c8a2569495c99155341a2063ef9dedfa4289bcd4276bdbc638e39893e708d"
+        },
+        "name": "v6_reduced_11_oracle",
+        "output": {
+          "bytes": 650,
+          "path": "/Users/vycdev/code/NoitaEyePuzzle/results/grow2_1029_20261104/generated/outputs/v6_reduced_11_oracle.jsonl",
+          "sha256": "7fec2d5d02e27aff78668c76cf3548cab121acc2608eee500a07a47635c87209"
+        },
+        "queries": 18,
+        "seconds": 0.030073792004259303
+      },
+      "physical_keys": 12
+    }
+  ],
+  "scope": "Engine controls, not unknown-opening recovery or gate credit. Every reduced final set is exhaustively physically enumerated; every reported intermediate word set equals unchanged1025 and independent origin-to-site consumers.",
+  "status": "PASS",
+  "true_keywords_all_four_lengths0through32": true,
+  "true_paths": [
+    {
+      "A": 27,
+      "all_intermediate_sets_exact": true,
+      "call": {
+        "binary": {
+          "bytes": 161368,
+          "path": "/Users/vycdev/code/NoitaEyePuzzle/results/grow2_1029_20261104/generated/grow2_v6",
+          "sha256": "56170c4f341daa13e46cb3671fa3dee237c247db6b3e1a424568f062278d83e5"
+        },
+        "flags": [],
+        "input": {
+          "bytes": 19332,
+          "path": "/Users/vycdev/code/NoitaEyePuzzle/results/grow2_1029_20261104/generated/inputs/v6_true_path_0.in",
+          "sha256": "28f8bb0d64a039913220cae6869ccabcd394155f7d19cd944d628dfbb2e02fed"
+        },
+        "kind": 3,
+        "model": null,
+        "name": "v6_true_path_0",
+        "output": {
+          "bytes": 48999,
+          "path": "/Users/vycdev/code/NoitaEyePuzzle/results/grow2_1029_20261104/generated/outputs/v6_true_path_0.jsonl",
+          "sha256": "03f9bf620cd4f06f52d56f664df8c2841f2976ca2bc986fbcbdf67be133d9adc"
+        },
+        "summary": {
+          "body_trace_hits": 0,
+          "body_trace_misses": 729,
+          "body_traces": 813997,
+          "cache_evictions": 0,
+          "cache_hits": 179,
+          "cache_misses": 1,
+          "closure_calls": 994729,
+          "extension_tests": 1028189,
+          "fast_keyword_checks": 0,
+          "keys": 0,
+          "moves": 5652350,
+          "queries": 180,
+          "rank_bounded_unexamined": 0,
+          "rebuild_tests": 729,
+          "seconds": 1.50501,
+          "state_cache_bytes": 1423266,
+          "status": "COMPLETE",
+          "type": "summary"
+        },
+        "wall_seconds": 1.5320742499898188
+      },
+      "case": 0,
+      "old_consumer": {
+        "consumer": "old_batch",
+        "input": {
+          "bytes": 19333,
+          "path": "/Users/vycdev/code/NoitaEyePuzzle/results/grow2_1029_20261104/generated/inputs/v6_true_path_0_old.in",
+          "sha256": "333d684b9bde8e85fd96b1dda3593e5be3b26da0ccaa219ab0cf45444ed219ad"
+        },
+        "name": "v6_true_path_0_old",
+        "output": {
+          "bytes": 43885,
+          "path": "/Users/vycdev/code/NoitaEyePuzzle/results/grow2_1029_20261104/generated/outputs/v6_true_path_0_old.jsonl",
+          "sha256": "09d9de0771a2c8266240e0b3d320da07f1022df9b60e614ef2643dac0e90250a"
+        },
+        "queries": 180,
+        "seconds": 0.3963567909959238
+      },
+      "oracle": {
+        "consumer": "oracle_batch",
+        "input": {
+          "bytes": 19333,
+          "path": "/Users/vycdev/code/NoitaEyePuzzle/results/grow2_1029_20261104/generated/inputs/v6_true_path_0_oracle.in",
+          "sha256": "333d684b9bde8e85fd96b1dda3593e5be3b26da0ccaa219ab0cf45444ed219ad"
+        },
+        "name": "v6_true_path_0_oracle",
+        "output": {
+          "bytes": 43885,
+          "path": "/Users/vycdev/code/NoitaEyePuzzle/results/grow2_1029_20261104/generated/outputs/v6_true_path_0_oracle.jsonl",
+          "sha256": "09d9de0771a2c8266240e0b3d320da07f1022df9b60e614ef2643dac0e90250a"
+        },
+        "queries": 180,
+        "seconds": 0.3022050840081647
+      },
+      "queries": 180,
+      "true_survives": true,
+      "true_word": 43,
+      "uniform_lengths": 33
+    },
+    {
+      "A": 27,
+      "all_intermediate_sets_exact": true,
+      "call": {
+        "binary": {
+          "bytes": 161368,
+          "path": "/Users/vycdev/code/NoitaEyePuzzle/results/grow2_1029_20261104/generated/grow2_v6",
+          "sha256": "56170c4f341daa13e46cb3671fa3dee237c247db6b3e1a424568f062278d83e5"
+        },
+        "flags": [],
+        "input": {
+          "bytes": 19332,
+          "path": "/Users/vycdev/code/NoitaEyePuzzle/results/grow2_1029_20261104/generated/inputs/v6_true_path_1.in",
+          "sha256": "54eb03ff7caf02ce1247eac7566afdc3e03677e4dbbfd61d55b041aee5ac6c9f"
+        },
+        "kind": 3,
+        "model": null,
+        "name": "v6_true_path_1",
+        "output": {
+          "bytes": 61940,
+          "path": "/Users/vycdev/code/NoitaEyePuzzle/results/grow2_1029_20261104/generated/outputs/v6_true_path_1.jsonl",
+          "sha256": "17790301a4ab5bcf4088fb51a12794eec3b77f0fdec5451b382cc3ca9eb17373"
+        },
+        "summary": {
+          "body_trace_hits": 0,
+          "body_trace_misses": 729,
+          "body_traces": 813997,
+          "cache_evictions": 0,
+          "cache_hits": 179,
+          "cache_misses": 1,
+          "closure_calls": 1469662,
+          "extension_tests": 1579235,
+          "fast_keyword_checks": 0,
+          "keys": 0,
+          "moves": 6573714,
+          "queries": 180,
+          "rank_bounded_unexamined": 0,
+          "rebuild_tests": 729,
+          "seconds": 2.04607,
+          "state_cache_bytes": 1420182,
+          "status": "COMPLETE",
+          "type": "summary"
+        },
+        "wall_seconds": 2.073086832999252
+      },
+      "case": 1,
+      "old_consumer": {
+        "consumer": "old_batch",
+        "input": {
+          "bytes": 19333,
+          "path": "/Users/vycdev/code/NoitaEyePuzzle/results/grow2_1029_20261104/generated/inputs/v6_true_path_1_old.in",
+          "sha256": "e02655ae5cf2926fa5db03cb4f5ae3f867a7aa45f3c3118510bfffb865090d8d"
+        },
+        "name": "v6_true_path_1_old",
+        "output": {
+          "bytes": 56825,
+          "path": "/Users/vycdev/code/NoitaEyePuzzle/results/grow2_1029_20261104/generated/outputs/v6_true_path_1_old.jsonl",
+          "sha256": "9ab6ae7bc28bc38e2f6d32bef091a6943584d7ce600588deb8bacdd497ebec69"
+        },
+        "queries": 180,
+        "seconds": 0.6426886660046875
+      },
+      "oracle": {
+        "consumer": "oracle_batch",
+        "input": {
+          "bytes": 19333,
+          "path": "/Users/vycdev/code/NoitaEyePuzzle/results/grow2_1029_20261104/generated/inputs/v6_true_path_1_oracle.in",
+          "sha256": "e02655ae5cf2926fa5db03cb4f5ae3f867a7aa45f3c3118510bfffb865090d8d"
+        },
+        "name": "v6_true_path_1_oracle",
+        "output": {
+          "bytes": 56825,
+          "path": "/Users/vycdev/code/NoitaEyePuzzle/results/grow2_1029_20261104/generated/outputs/v6_true_path_1_oracle.jsonl",
+          "sha256": "9ab6ae7bc28bc38e2f6d32bef091a6943584d7ce600588deb8bacdd497ebec69"
+        },
+        "queries": 180,
+        "seconds": 0.7906081669789273
+      },
+      "queries": 180,
+      "true_survives": true,
+      "true_word": 498,
+      "uniform_lengths": 33
+    },
+    {
+      "A": 30,
+      "all_intermediate_sets_exact": true,
+      "call": {
+        "binary": {
+          "bytes": 161368,
+          "path": "/Users/vycdev/code/NoitaEyePuzzle/results/grow2_1029_20261104/generated/grow2_v6",
+          "sha256": "56170c4f341daa13e46cb3671fa3dee237c247db6b3e1a424568f062278d83e5"
+        },
+        "flags": [],
+        "input": {
+          "bytes": 19321,
+          "path": "/Users/vycdev/code/NoitaEyePuzzle/results/grow2_1029_20261104/generated/inputs/v6_true_path_2.in",
+          "sha256": "a866b21dc84dd6b664718c3a888c89ccb73277ca76a1cc385ab1d1406a8f86cb"
+        },
+        "kind": 3,
+        "model": null,
+        "name": "v6_true_path_2",
+        "output": {
+          "bytes": 61807,
+          "path": "/Users/vycdev/code/NoitaEyePuzzle/results/grow2_1029_20261104/generated/outputs/v6_true_path_2.jsonl",
+          "sha256": "5575df56c58c2e382789e5fd1ac81b5f29a9bc06a0eeb5c5210c72648fc05a93"
+        },
+        "summary": {
+          "body_trace_hits": 0,
+          "body_trace_misses": 900,
+          "body_traces": 1100044,
+          "cache_evictions": 0,
+          "cache_hits": 179,
+          "cache_misses": 1,
+          "closure_calls": 1499396,
+          "extension_tests": 1581271,
+          "fast_keyword_checks": 0,
+          "keys": 0,
+          "moves": 7505661,
+          "queries": 180,
+          "rank_bounded_unexamined": 0,
+          "rebuild_tests": 900,
+          "seconds": 2.2254,
+          "state_cache_bytes": 1656108,
+          "status": "COMPLETE",
+          "type": "summary"
+        },
+        "wall_seconds": 2.254639375023544
+      },
+      "case": 2,
+      "old_consumer": {
+        "consumer": "old_batch",
+        "input": {
+          "bytes": 19322,
+          "path": "/Users/vycdev/code/NoitaEyePuzzle/results/grow2_1029_20261104/generated/inputs/v6_true_path_2_old.in",
+          "sha256": "49e11afebdf918a4dd9d84917b9ffa96cf87b4c5c1b2bb408a99b15c1f6f4f8b"
+        },
+        "name": "v6_true_path_2_old",
+        "output": {
+          "bytes": 56692,
+          "path": "/Users/vycdev/code/NoitaEyePuzzle/results/grow2_1029_20261104/generated/outputs/v6_true_path_2_old.jsonl",
+          "sha256": "a273f34c887bd631260a87f8d9ca5d9d7e78603e768ca22c53ccb9522f7f950b"
+        },
+        "queries": 180,
+        "seconds": 0.5905833749857266
+      },
+      "oracle": {
+        "consumer": "oracle_batch",
+        "input": {
+          "bytes": 19322,
+          "path": "/Users/vycdev/code/NoitaEyePuzzle/results/grow2_1029_20261104/generated/inputs/v6_true_path_2_oracle.in",
+          "sha256": "49e11afebdf918a4dd9d84917b9ffa96cf87b4c5c1b2bb408a99b15c1f6f4f8b"
+        },
+        "name": "v6_true_path_2_oracle",
+        "output": {
+          "bytes": 56692,
+          "path": "/Users/vycdev/code/NoitaEyePuzzle/results/grow2_1029_20261104/generated/outputs/v6_true_path_2_oracle.jsonl",
+          "sha256": "a273f34c887bd631260a87f8d9ca5d9d7e78603e768ca22c53ccb9522f7f950b"
+        },
+        "queries": 180,
+        "seconds": 0.7361073750071228
+      },
+      "queries": 180,
+      "true_survives": true,
+      "true_word": 218,
+      "uniform_lengths": 33
+    },
+    {
+      "A": 30,
+      "all_intermediate_sets_exact": true,
+      "call": {
+        "binary": {
+          "bytes": 161368,
+          "path": "/Users/vycdev/code/NoitaEyePuzzle/results/grow2_1029_20261104/generated/grow2_v6",
+          "sha256": "56170c4f341daa13e46cb3671fa3dee237c247db6b3e1a424568f062278d83e5"
+        },
+        "flags": [],
+        "input": {
+          "bytes": 19327,
+          "path": "/Users/vycdev/code/NoitaEyePuzzle/results/grow2_1029_20261104/generated/inputs/v6_true_path_3.in",
+          "sha256": "6005a67a2cb10c0247f7489065778689d74b81d0a9c2bef01a7063b3862b3b46"
+        },
+        "kind": 3,
+        "model": null,
+        "name": "v6_true_path_3",
+        "output": {
+          "bytes": 60773,
+          "path": "/Users/vycdev/code/NoitaEyePuzzle/results/grow2_1029_20261104/generated/outputs/v6_true_path_3.jsonl",
+          "sha256": "45cb8211fdf474849dc4aff600bb4a7044ea226cd5e35d7b042c946ab8d1a95e"
+        },
+        "summary": {
+          "body_trace_hits": 0,
+          "body_trace_misses": 900,
+          "body_traces": 1100044,
+          "cache_evictions": 0,
+          "cache_hits": 179,
+          "cache_misses": 1,
+          "closure_calls": 1436755,
+          "extension_tests": 1536807,
+          "fast_keyword_checks": 0,
+          "keys": 0,
+          "moves": 7500351,
+          "queries": 180,
+          "rank_bounded_unexamined": 0,
+          "rebuild_tests": 900,
+          "seconds": 2.12674,
+          "state_cache_bytes": 1680780,
+          "status": "COMPLETE",
+          "type": "summary"
+        },
+        "wall_seconds": 2.1564290829992387
+      },
+      "case": 3,
+      "old_consumer": {
+        "consumer": "old_batch",
+        "input": {
+          "bytes": 19328,
+          "path": "/Users/vycdev/code/NoitaEyePuzzle/results/grow2_1029_20261104/generated/inputs/v6_true_path_3_old.in",
+          "sha256": "df5782a78fbf1314b78191b82162bb2600a5f5cba71cd4f4c2c0301007f60129"
+        },
+        "name": "v6_true_path_3_old",
+        "output": {
+          "bytes": 55657,
+          "path": "/Users/vycdev/code/NoitaEyePuzzle/results/grow2_1029_20261104/generated/outputs/v6_true_path_3_old.jsonl",
+          "sha256": "bf9aea4b9ab624cfa430d63a7327ffe0efeee31ae8859351644a2d39e899bac7"
+        },
+        "queries": 180,
+        "seconds": 0.6863864160259254
+      },
+      "oracle": {
+        "consumer": "oracle_batch",
+        "input": {
+          "bytes": 19328,
+          "path": "/Users/vycdev/code/NoitaEyePuzzle/results/grow2_1029_20261104/generated/inputs/v6_true_path_3_oracle.in",
+          "sha256": "df5782a78fbf1314b78191b82162bb2600a5f5cba71cd4f4c2c0301007f60129"
+        },
+        "name": "v6_true_path_3_oracle",
+        "output": {
+          "bytes": 55657,
+          "path": "/Users/vycdev/code/NoitaEyePuzzle/results/grow2_1029_20261104/generated/outputs/v6_true_path_3_oracle.jsonl",
+          "sha256": "bf9aea4b9ab624cfa430d63a7327ffe0efeee31ae8859351644a2d39e899bac7"
+        },
+        "queries": 180,
+        "seconds": 0.734897667018231
+      },
+      "queries": 180,
+      "true_survives": true,
+      "true_word": 120,
+      "uniform_lengths": 33
+    }
+  ]
+}

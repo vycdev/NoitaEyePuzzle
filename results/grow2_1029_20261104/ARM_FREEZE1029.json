@@ -1,0 +1,97 @@
+{
+  "B": {
+    "depth": 32,
+    "kind": 0,
+    "price_seconds": 1.86761625,
+    "ranking": "FrozenMODELS1013 order5 sum across all bodies; ASCII event-code ties; provably lower-scoring children skipped only after8192 legal children retained.",
+    "width": 8192
+  },
+  "D": {
+    "depth": 32,
+    "kind": 4,
+    "search": "Complete finite language-ordered limited-discrepancy DFS. Letter options ordered by same order5 increment then letter. Best option costs0; every non-best costs1. Bands0 through number_of_events. Legality at every child; no fixed-width beam. A cap remains UNKNOWN; empty requires every band complete and zero full-depth leaves."
+  },
+  "alphabet": [
+    27,
+    27,
+    30,
+    30
+  ],
+  "binary": {
+    "bytes": 161368,
+    "path": "/Users/vycdev/code/NoitaEyePuzzle/results/grow2_1029_20261104/generated/grow2_v6",
+    "sha256": "56170c4f341daa13e46cb3671fa3dee237c247db6b3e1a424568f062278d83e5"
+  },
+  "call_order": "For each case0..3: Bnull,Bplant,Dnull,Dplant. One serial worker; all16 outputs sealed before evaluator truth comparisons.",
+  "cap_seconds_per_call": 300,
+  "engine": {
+    "bytes": 19347,
+    "path": "/Users/vycdev/code/NoitaEyePuzzle/results/grow2_1029_20261104/ENGINE1029.json",
+    "sha256": "3c2ad8998574c786e1d127bd607b16a51add6f0e6aa3d50195484c57129bec82"
+  },
+  "inputs": [
+    {
+      "bytes": 10384,
+      "path": "/Users/vycdev/code/NoitaEyePuzzle/results/marathon76_1025_20261104/generated/inputs/pilot_0_plant.json",
+      "sha256": "abdae46268aa947fe40385dab084ba7ee14055cb4112c85e1e08d654b8f11cda"
+    },
+    {
+      "bytes": 10384,
+      "path": "/Users/vycdev/code/NoitaEyePuzzle/results/marathon76_1025_20261104/generated/inputs/pilot_0_null.json",
+      "sha256": "c56cc8cbec40099ad83f8900cc2b0752a5596d8f368dba99ed3cf1fba2222665"
+    },
+    {
+      "bytes": 10384,
+      "path": "/Users/vycdev/code/NoitaEyePuzzle/results/marathon76_1025_20261104/generated/inputs/pilot_1_plant.json",
+      "sha256": "3454fe14cb603515082d1994856fbf78e4adc561b19640c5d08d5ce5a6385bac"
+    },
+    {
+      "bytes": 10384,
+      "path": "/Users/vycdev/code/NoitaEyePuzzle/results/marathon76_1025_20261104/generated/inputs/pilot_1_null.json",
+      "sha256": "1115b01f8f5c701597969d7085b8236d9b0f937721bdbef43942eb20cd648fc4"
+    },
+    {
+      "bytes": 10373,
+      "path": "/Users/vycdev/code/NoitaEyePuzzle/results/marathon76_1025_20261104/generated/inputs/pilot_2_plant.json",
+      "sha256": "3b525a13fbbddfa98e6567e340dba606ff24062cfbb79dd8475363b4a3e32475"
+    },
+    {
+      "bytes": 10373,
+      "path": "/Users/vycdev/code/NoitaEyePuzzle/results/marathon76_1025_20261104/generated/inputs/pilot_2_null.json",
+      "sha256": "1b8711ccc6cd550d287b3b4056efac5efc65241b2a98149737f3a200c60d94e0"
+    },
+    {
+      "bytes": 10379,
+      "path": "/Users/vycdev/code/NoitaEyePuzzle/results/marathon76_1025_20261104/generated/inputs/pilot_3_plant.json",
+      "sha256": "6c533565c8a2fc6af23763249fe15ee5d56d5969adb65506e818f1761007c6c1"
+    },
+    {
+      "bytes": 10379,
+      "path": "/Users/vycdev/code/NoitaEyePuzzle/results/marathon76_1025_20261104/generated/inputs/pilot_3_null.json",
+      "sha256": "b1dc943eb98cb0df4575fc98e10280dbce89106e27a719bd9c60d1a4468b5a1e"
+    }
+  ],
+  "models": [
+    {
+      "bytes": 59603148,
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane3/results/language_naming_1013_20261104/generated/models/A27_order5.bin",
+      "sha256": "a859a9ba10d5408cb17aa4693ccf0d4d45f4da69af7fefee1d948f890bc0f1be"
+    },
+    {
+      "bytes": 100551720,
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane3/results/language_naming_1013_20261104/generated/models/A30_order5.bin",
+      "sha256": "d03c2230c4e911da3475fc0c451cfb0d6c0603e008da0c085b01f62c83b7ea75"
+    }
+  ],
+  "old_outputs_exposed": true,
+  "runner": {
+    "bytes": 6719,
+    "path": "/Users/vycdev/code/NoitaEyePuzzle/scripts/gr1029_arms.py",
+    "sha256": "5e716160edf8f8976ad12ee7c1d789a9bf86fdb6d591769913eed37dc1f0dd69"
+  },
+  "sealing": "Procedural separation by one executor, not OS-enforced or independent human blindness. No answers passed to a search process.",
+  "selection": "Compare largest verified true logical-event prefix, summarized by its minimum letters across9bodies. Arm wins a plant if this uniform depth is strictly greater. Pick more wins. Tie: fewer surviving null prefixes at uniform depth8, with unfinished or unvisited depth scored unbounded (never zero). Exact tie chooses B. D rank/frontier means unique legality-verified visited prefixes at same event depth, not an exhaustively enumerated breadth frontier; this distinction is retained in reporting.",
+  "status": "FROZEN_BEFORE_CALLS",
+  "stop_rule": "If neither arm reaches strictly more than8letters/body in at least2of4exposed plants, stop before any fresh power plant.",
+  "utc": "2026-11-04T21:01:52.799646+00:00"
+}
