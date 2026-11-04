@@ -2,7 +2,8 @@
 from fs1020_common import *
 
 def call(tag,A,ct,crib,c0,role,kind='tolerant',e=1,orth=True,cap=60,domains=None,fixed=None,N=83,table=None,mode=0,arm=1,limit=10000,model=True):
-    checkpoint('before_call',tag=tag,cap_seconds=cap)
+    timing=checkpoint('before_call',tag=tag,cap_seconds=cap)
+    assert timing['awake_seconds']+cap+1200<12000,'20-minute closeout reserve'
     if role=='CT':ct=[[c]+row for c,row in zip(c0,ct)];crib=[[-1]+row for row in crib]
     domains=domains or [list(range(A)),list(range(A)),[0],[0]]
     fixed=fixed if fixed is not None else [-1]*N

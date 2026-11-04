@@ -100,7 +100,7 @@ def main():
     for role in ['KEY','CT']:
         witness=next(w for w in ws if w['role']==role);A=witness['A']
         for name in ['wrong_role','off_by_one_c0','c0_dropped']:
-            wrongrole='BASE'if name in ['wrong_role','c0_dropped']else role
+            wrongrole=('CT'if role=='KEY'else'KEY')if name=='wrong_role'else'BASE'if name=='c0_dropped'else role
             cc=[(v+1)%83 for v in C0]if name=='off_by_one_c0'else C0
             got=decode(wrongrole,witness['w'],witness['q'],witness['ciphertext'],cc,A)
             caught=got is None or not got['full']or got['text']!=witness['text']
