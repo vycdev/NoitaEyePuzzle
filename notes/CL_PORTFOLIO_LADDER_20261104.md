@@ -20,3 +20,12 @@ Stage 1 full-domain exposed test: **6/6 exact texts**, with complete legal keys 
 |5|1|1027/1027|1.867|
 
 Plant0 from1030now recovers exactly in2.735seconds across five surviving roots, removing the observed first-root trap. No policy was retuned after exposure. The solver, ordering, slices and per-root state are frozen for the ladder.
+
+Stage 2 is sealed: **151 letters passes 5/6 exact**, and the 16-letter per-body cap (**115 total letters**) recovers **2/6 exact**. The first-failure rule stops 12-, 8- and 48-letter trials. **R* is the original 151-letter shape**.
+
+|Rung|Survivor roots, plants 0–5|Recovered of 6|
+|---|---|---:|
+|151|5, 1, 1, 1, 2, 1|5/6|
+|16|27, 3, 1, 3, 20, 1|2/6|
+
+All five failed calls received slices at every surviving root; post-seal physical score/depth anatomy is preserved without retuning or regrading. The complete 1,534-entry census list and CENSUS_PROTOCOL1031 are frozen before any Eye read.

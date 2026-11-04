@@ -21,7 +21,7 @@ def pin(p):return dict(path=str(p),sha256=sha(p),bytes=Path(p).stat().st_size)
 def clock(stage,**kw):
  now=datetime.datetime.now(datetime.timezone.utc);elapsed=(now-START).total_seconds();x=dict(stage=stage,utc=now.isoformat(),machine_minutes=2*elapsed/60,awake_minutes=elapsed/60,**kw)
  with (R/'CLOCK1031.jsonl').open('a')as f:f.write(json.dumps(x)+'\n')
- print(json.dumps(x),flush=True);assert elapsed<230*60;return x
+ print(json.dumps(x),flush=True);assert 2*elapsed<(240 if stage.startswith('closeout') else 220)*60;return x
 # Load only pure definitions from the independent physical implementation.
 code=(ROOT/'scripts/clrt992_common.py').read_text();ns={};exec(code[code.index('def physical_actions('):],dict(itertools=itertools),ns)
 physical_actions=ns['physical_actions'];ns['encrypt'].__globals__.update(ns);ns['decode'].__globals__.update(ns)
