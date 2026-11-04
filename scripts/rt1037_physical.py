@@ -115,6 +115,9 @@ def grade(witness, packet, answer=None):
     result['text']=text
     if answer is None:return result
     truth=answer.get('text',answer.get('plaintext'))
+    if truth and isinstance(truth[0],str):
+        alphabet='abcdefghijklmnopqrstuvwxyz '
+        truth=[[alphabet.index(c) for c in body] for body in truth]
     result['correct']=sum(x==y for t,u in zip(text,truth) for x,y in zip(t,u))
     result['exact']=text==truth
     # Equivalent ciphertext under two complete legal CL keys is constructive

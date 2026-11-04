@@ -8,11 +8,11 @@
         "sha256": "45741d4510495b1c8e3a9e54d3b2cc40c7a2b7c85beb112b3c07b51b1cb4c894"
       },
       "grade": {
-        "certificate": "UNCERTIFIED_CL_RESIDUAL",
-        "correct": 0,
+        "certificate": "TRIVIAL_EXACT_CL",
+        "correct": 1027,
         "crib_agrees": true,
-        "exact": false,
-        "owner_pass": false,
+        "exact": true,
+        "owner_pass": true,
         "reencrypts": true,
         "total": 1027
       },
@@ -56,11 +56,11 @@
         "sha256": "485a3b0a4e8e6ef44726f8b42d8304da656bec13d6cc1e82845d2d1c4cc02e07"
       },
       "grade": {
-        "certificate": "UNCERTIFIED_CL_RESIDUAL",
-        "correct": 0,
+        "certificate": "TRIVIAL_EXACT_CL",
+        "correct": 1027,
         "crib_agrees": true,
-        "exact": false,
-        "owner_pass": false,
+        "exact": true,
+        "owner_pass": true,
         "reencrypts": true,
         "total": 1027
       },
@@ -104,11 +104,11 @@
         "sha256": "1a8787ff83b95a9f2df60134f7c1ca21489836f533982b5f61ffa71ac1967942"
       },
       "grade": {
-        "certificate": "UNCERTIFIED_CL_RESIDUAL",
-        "correct": 0,
+        "certificate": "TRIVIAL_EXACT_CL",
+        "correct": 1027,
         "crib_agrees": true,
-        "exact": false,
-        "owner_pass": false,
+        "exact": true,
+        "owner_pass": true,
         "reencrypts": true,
         "total": 1027
       },
@@ -152,11 +152,11 @@
         "sha256": "eb774c8eca3726da624dc078a16288feb9e1a4ce42bed86940aa49e25d44c44e"
       },
       "grade": {
-        "certificate": "UNCERTIFIED_CL_RESIDUAL",
-        "correct": 0,
+        "certificate": "TRIVIAL_EXACT_CL",
+        "correct": 1027,
         "crib_agrees": true,
-        "exact": false,
-        "owner_pass": false,
+        "exact": true,
+        "owner_pass": true,
         "reencrypts": true,
         "total": 1027
       },
@@ -295,54 +295,6 @@
       }
     }
   ],
-  "first_divergence": {
-    "answer": {
-      "bytes": 27581,
-      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/leading_free_naming_981_20261103/generated/answers/ladder2_0.json",
-      "sha256": "45741d4510495b1c8e3a9e54d3b2cc40c7a2b7c85beb112b3c07b51b1cb4c894"
-    },
-    "grade": {
-      "certificate": "UNCERTIFIED_CL_RESIDUAL",
-      "correct": 0,
-      "crib_agrees": true,
-      "exact": false,
-      "owner_pass": false,
-      "reencrypts": true,
-      "total": 1027
-    },
-    "input_source": {
-      "bytes": 13723,
-      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/cl_ladder_1031_20261104/generated/ladder_151_2_packet.json",
-      "sha256": "9603425f26494552f0ccd28e06c0d40f19c18c1431f858a789b94ee65de2227d"
-    },
-    "plant": 2,
-    "summary": {
-      "cap": 300,
-      "evaluations": 989796,
-      "fault": 0,
-      "input": {
-        "bytes": 3697,
-        "path": "/Users/vycdev/code/NoitaEyePuzzle-lane3/results/cl_redteam_1037_20261104/generated/exposed0.in",
-        "sha256": "64a92d1b47e9b585f115fb42fef7ef744063e3e7bb15c22a6edbf393c4fdfa5f"
-      },
-      "keys": 1,
-      "keyword_visits": 1,
-      "mode": 1,
-      "name": "exposed0",
-      "nodes": 0,
-      "output": {
-        "bytes": 535,
-        "path": "/Users/vycdev/code/NoitaEyePuzzle-lane3/results/cl_redteam_1037_20261104/generated/exposed0.jsonl",
-        "sha256": "ac2c620c7586844825dfa96760d9f92d7b0373a6e1ba6d697e4ba0d3dfdbd5a6"
-      },
-      "roots": 1,
-      "seconds": 4.96557,
-      "seed": 1037120000,
-      "status": "KEY",
-      "type": "summary",
-      "wall_seconds": 5.180157458002213
-    }
-  },
   "no_oracle_top_level_executed": true,
   "oracle": {
     "bytes": 5397,
@@ -869,5 +821,6 @@
       }
     }
   ],
-  "status": "FAILED_CONTROL"
+  "schema_correction": "numeric decoder letters were compared with string body text; corrected mapping only, identical sealed searches",
+  "status": "PASS"
 }
