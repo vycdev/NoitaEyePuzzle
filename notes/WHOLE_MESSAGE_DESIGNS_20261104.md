@@ -134,8 +134,11 @@ controls are not fitted recovery pilots or an Eye-depth comparison.
 
 ## Validation and synthetic experiments
 
-Stage1 passes60 complete-set comparisons:12 each for tolerant A4, relation,
-LDS, ANNEAL's exact finish and actual B2. The A4 oracle independently moves
+The required five working interfaces pass60 complete-set comparisons:12 each
+for the corrected1011-derived A4, relation, LDS, ANNEAL's exact finish and
+actual B2. Another12 comparisons cover the initially copied1001 development
+adapter, and12 cover the whole-body prototype's exact finish:84 comparisons
+in total, with the development lineage identified separately. The A4 oracle independently moves
 physical card positions over all4keywords×720namings per case. B2 uses64
 complete six-letter words per case and its unchanged native evaluator.
 ANNEAL's stochastic search is not claimed exhaustive. All15 interface fault
@@ -163,8 +166,89 @@ arms receive those negatives when at least two complete outputs make a pass
 possible. A power pass needs2/4 owner-rule successes and all eight negatives
 exhaustive EMPTY; a negative cap is unresolved and cannot pass.
 
-Final power, whole-body fallback, gate/Eye dispositions and recount follow in
-the closeout section once all frozen outputs are sealed.
+## Power results and where the true key appears broken
+
+All sixteen design/consumer cells recover0/4 with an unchanged front crib.
+Correctly transported crib/language results are:
+
+|Design|1011-derived A4/e1|Relation|LDS|ANNEAL|
+|---|---:|---:|---:|---:|
+|REV|0/4|0/4|0/4|0/4|
+|COL3 forward|0/4|0/4|0/4|0/4|
+|RAIL2|0/4|0/4|0/4|0/4|
+|BLK4 reversal|2/4|3/4|1/4|0/4|
+
+The block A4 arm succeeds on both English cases; both Finnish cases cap.
+The relation arm succeeds on both English and one Finnish case. Its eight
+negatives and the block A4 arm's eight negatives are exhaustive EMPTY. The
+other primary arms emit no negative key, but REV has4 negative caps and
+COL/RAIL have8 each, so these are unresolved controls, not null passes.
+There are168 primary-study calls and6 complete selected witnesses. Eight
+unchanged-front baselines, all exhaustive EMPTY, retain the earlier1001
+consumer; they impose the same fully specified front constraints and are
+identified separately in the native recount. No adapted recovery or gate
+credit comes from that older source. No partial
+projection is awarded plaintext credit. PILOT1021 retains each arm, alphabet,
+time, key, certificate and negative disposition.
+
+ANATOMY1021 replays the true key separately. No correct-wire physical or
+transported true-crib contradiction occurs anywhere in the98–136-symbol
+bodies. With the wrong front placement, the tolerant consumer first exceeds
+its one-error allowance at2–3 for REV,3–4 for COL/RAIL and2 for BLK. Exact
+relation/LDS/ANNEAL front guesses first disagree at1–2,2–3 and1 respectively.
+These known-key crib failures explain one kind of apparent early death;
+they do not shift or explain an earlier crib-free physical rejection of the
+same legal key domain. The historical rough18 and these first-contradiction
+positions measure different events.
+
+Stage3 implements one small whole-body prototype on the failed REV arm. It
+jointly proposes keyword changes and naming swaps, scores the entire inverse
+body with the frozen original-order language model, and admits only an exact
+physical finish. Nearest-reader projection used by its objective is never
+reported as plaintext. Twelve reduced complete-set checks, two full supplied
+keys and three interpretation faults pass. On the same four development
+parents, four wrong entries and four strong nulls at120seconds/call, it
+recovers0/4; all12 calls cap with no key. This is a finite search failure,
+not a reversal exclusion, and it earns no gate credit.
+
+## One fresh gate and conditional Eye attempt
+
+The strongest relation power arm cannot use its old Eye menu: all402 frozen
+1017 guesses violate a necessary first-two-symbol constraint after BLK4
+reversal. With a common reset the first two enciphered letters must agree
+across all nine messages; BLK4 makes these original positions3 and2. The
+entire relation menu specifies inconsistent letters there. This is a public
+source-menu check, not an Eye key fit. The4200 tolerant MENU1015 entries
+survive only that first-two-symbol necessary spelling/error check; full
+admission is not implied.
+
+The usable A27 block A4 arm therefore receives the single fresh gate.
+GATE1021 and EYE_RUN1021, their transitive source/binary hashes, source
+reservations and exact menu transport were pushed in commit7e14e5035 before
+any gate plant. The four new English books are77196,78542,78316 and78182,
+distinct from the four power books and the committed metadata reservations.
+All twelve outputs were sealed before grading. The fixed60second/e1 arm
+passes4/4: three exact1027-character texts and one1018/1027 text with all
+nine remaining differences certified by the unchanged1011 checker. The
+leading encipher-order equivalence transports to original position3 in each
+body. Every selected legal key independently re-encrypts all nine bodies.
+All eight matched negatives are exhaustive EMPTY, with no cap. The first
+plant's observed price projected all twelve calls to116.52seconds, below
+the45minute rule. The result was pushed in commit1eedcc0b0 before Eye fitting.
+
+The gate law remains projected public-book windows in BASE geometry with
+188 supplied original letters, spelling classes and one paid last-position
+error per body. It does not establish recovery of arbitrary continuous
+prose, sparse cribs, A30, aligned end-wire, or combined CT/KEY roles.
+
+After this pass, the protocol builds four actual Eye-parent stronger959 nulls
+with seeds1021900000 through1021900003. Each receives100 frozen distinct real
+MENU1015 guesses, all400 must finish EMPTY before the parent is searched.
+Only then does one frozen sweep use the4200-entry A27 menu transported
+through BLK4, in real/D1/D2 order. Its40minute ceiling is further limited by
+the task's200machine-minute science guard. Unstarted and capped ranks remain
+in REQUEST_DRAFT_1021 with exact IDs and hashes; the draft is unsubmitted and
+does not authorize a repeat. Final counts follow in the completion receipt.
 
 ## Administrative corrections retained
 
@@ -174,6 +258,10 @@ preflight authenticated under ignored storage. Four actual books are reserved
 against committed source identities/hashes, including1004and1006–1020metadata.
 An English catalogue index required the declared language-checked recent-ID
 fallback. No source search touched scratch or private/historical answer data.
+The first filename-only discovery over scripts/notes/results/data was broader
+than the subsequent exact-path allowlists; no scratch path or private content
+was opened or hashed. The refresh also reads nineteen committed PINS manifests
+for source-only reservation identities; the fresh gate books have zero matches.
 
 The first16 preparation parents used969's generic34-character copy grid.
 The audit caught this before any unknown-key search; all parents/nulls were
@@ -191,6 +279,20 @@ Completed inputs/outputs were hash-verified and reused; no completed or capped
 call was repeated. Queue grouping then paired long calls under the same caps,
 seeds and mathematical settings. The corrections are not extra recovery credit.
 
+An exact source-lineage audit then found the historical1011 binary was built
+from jb1008_engine.cpp, not the older1001 source first copied here. The old
+adapter's35 study/development calls remain counted: eight exhaustive front
+baselines retained above, plus27 extra development calls (eight aware, eight
+wrong, eight stronger null and three weak null). They get no1011 adapted
+recovery/gate credit. A separate owned copy of the exact1008/1011 source
+adds only wildcard handling for unspecified positional guesses: an alphabet
+sentinel in the31st free list, no paid cost, no assumption/incidence. Twelve
+reduced complete-set checks and two full comparisons against the unchanged
+1011 binary pass; emitted complete witness sets agree. The corrected arm
+was validated before its new study calls and before gate freezing. The second
+controller stop also occurred only after its own children returned; both
+stop journals and the lineage correction are retained.
+
 An initial temporary keyword inventory was written under `/tmp` and moved
 intact into owned generated storage. All subsequent task bulk/temp/cache and
 compiler outputs are repository-local. No shared ledger/map/README/AGENTS or
@@ -198,3 +300,51 @@ other pending file is edited; lane1 receives only the requested step1021handoff.
 No private fixture, historical Eye answer, game/save/login, installation,
 external research post/contact, unrelated-process intervention, system/power
 setting or event log is accessed.
+
+## Final finite coverage and closeout
+
+No readable Eye text or candidate key appeared. The one authorized attempt
+ends **EYE_INCOMPLETE**, because the global science budget stops the frozen
+menu sweep. All400 Eye-parent null calls are exhaustive EMPTY. Parent
+ranks1–638 are completed (638 real,
+0 D1,0 D2), with0 keys and
+0 caps. The remaining3562 exact menu ranks,
+IDs and transported-crib hashes are in the unsubmitted REQUEST_DRAFT_1021;
+the compact receipt authenticates its full ignored payload. No unstarted
+rank is counted as empty. This is no universal transposition exclusion and
+no completed4200-menu result.
+
+The separate recount checks **1359 native
+subprocess calls**,103 saved witnesses and
+42025 physically re-encrypted characters.
+The768 B2 FFI evaluations are separate:12 complete sets,12 witnesses and
+12,324 additional re-encrypted characters. The calls comprise102 control
+subprocesses,168 primary-study calls (including8 older-source exhaustive
+front baselines),27 extra older-source development calls,12 whole-body
+power calls,12 fresh gate calls,400 Eye-parent null calls and
+638 parent calls. Every saved input/output hash and all25
+historical pins pass; no completed or capped native call was repeated.
+
+Sixteen power parents and their16 matched null arrays reproduce from the
+sealed source/key seeds. Independently, all4 gate parents,8 gate nulls and
+4 Eye-parent nulls reproduce exactly; all4 gate certificates match and
+their inverse-order character counts pass the owner rule. The whole-body
+negative pilot reuses4 power nulls and supplies no independent null sample.
+All84 complete-set comparisons,24 frozen full-body language score checks,
+2,869 length/parameter round trips and4,845 binary words remain validated.
+The finite negative caps above stay UNKNOWN.
+
+The closeout checkpoint is **2026-11-04T20:02:22.297879+00:00**: awake
+140.772 minutes, conservative machine
+199.825 minutes. All UTC time counts
+as awake and measured two-worker overlap is added. Science stopped before
+200machine minutes, leaving the reserved closeout budget; both limits are
+still satisfied. Own numerical children have returned. Generated sources,
+tables, models, binaries, all call streams and rejected-preparation archives
+remain ignored and are authenticated by sharded BULK_MANIFEST1021 receipts.
+Only owned code, compact receipts, this report and the step1021 handoff are
+committed; no map build or shared-ledger change is performed.
+
+Single next agent-only task: build fresh full-geometry plants for aligned
+end-to-front encryption, then power-test the reversed-wire decoder. This
+requires new direction; it is not started here.
