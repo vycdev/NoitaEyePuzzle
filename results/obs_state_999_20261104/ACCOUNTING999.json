@@ -1,0 +1,12 @@
+{
+  "awake_seconds": 5581.515319,
+  "conservative_machine_seconds_including600s_close_reserve": 12363.030638,
+  "hard_awake_limit_seconds": 14400,
+  "helper_status": "All completed or explicitly interrupted owned exec sessions collected; proof subprocesses waited synchronously; ThreadPoolExecutor joins both workers before sealing.",
+  "long_job": "Only required longjob_runner.sh status command, recorded at stage boundaries. No job-copy or jl964 access.",
+  "machine_limit_seconds": 18000,
+  "method": "Twice ALL elapsed awake time plus ten minutes reserved for final Git/checks. This overcharges serial stages, code writing, Git/network waits and idle time; it bounds allocated research worker minutes without inspecting unrelated processes or power logs.",
+  "research_checkpoint_utc": "2026-11-04T06:33:01.515353+00:00",
+  "start_utc": "2026-11-04T05:00:00+00:00",
+  "worker_limit": 2
+}
