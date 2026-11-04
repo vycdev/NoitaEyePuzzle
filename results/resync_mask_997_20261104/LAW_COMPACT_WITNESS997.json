@@ -1,0 +1,41 @@
+{
+  "edges": [
+    {
+      "bodies": [
+        0,
+        2
+      ],
+      "copy": 0,
+      "labels": [
+        25,
+        0
+      ],
+      "offset": 12,
+      "positions": [
+        65,
+        77
+      ]
+    },
+    {
+      "bodies": [
+        4,
+        7
+      ],
+      "copy": 6,
+      "labels": [
+        25,
+        54
+      ],
+      "offset": 12,
+      "positions": [
+        71,
+        83
+      ]
+    }
+  ],
+  "label": "COMMON_RHO_POWER_CONTRADICTION",
+  "new_law_application": false,
+  "packet_access": false,
+  "proof": "Both edges have the same source label and integer clock offset, but different target labels. A fixed permutation power is a function; it cannot satisfy both edges. This rejects only the common-clock/copy interpretation.",
+  "receipt_sha256": "92995e115e9337e79b14ec411f4d5adfdf51c7a941b04923d318ebe1a0018e7a"
+}

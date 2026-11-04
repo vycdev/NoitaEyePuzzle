@@ -1,0 +1,77 @@
+{
+  "before_gate_plants": true,
+  "binaries": {
+    "null": {
+      "bytes": 53608,
+      "sha256": "46ae01009974df30d17f41b00cceade94ff2fbb15931dc294168ecc26739c2c5"
+    },
+    "sweep": {
+      "bytes": 33864,
+      "sha256": "d9de679be3107a2a4299a0a4dc1a39bd141f123e3025f82ef7207e0f312916d4"
+    }
+  },
+  "domain": [
+    0,
+    279046
+  ],
+  "files": {
+    "scripts/rsync997_campaign.py": "69779b86397a0818a8f6cb162dfa9fa8d249ac548e78b951af0e17d98a342134",
+    "scripts/rsync997_common.py": "337a3d2ec347cde614f91307166bb57788352cbf0f36166f2d2fe989d56bc432",
+    "scripts/rsync997_controls.py": "6e338851364c9a38df457c446a33abfaf54bc3fdac0a849dd42105d6213aef20",
+    "scripts/rsync997_expansion.py": "04d2dfc42147d488f95c996143b54b405eb48c211cf6fa9f030dc57a6dcb3676",
+    "scripts/rsync997_extended.py": "6079193de3cc5fe2faf249941453691a094516c368762f8abe1d28f8b8e3e311",
+    "scripts/rsync997_eye.py": "ae6802a32dcfaba312dc573cbf262ce98818c7b9345ba92971d8f7223e5b5517",
+    "scripts/rsync997_law_witness.py": "a102e01565dd75845e4ba102ab12c743c9b34c930af210b68d3f2f78678b2c65",
+    "scripts/rsync997_laws.py": "f5fdff8d5094ed081e4c1228d108a4bbfc7a026ecbaf3127bedb36903c3525f5",
+    "scripts/rsync997_legacy_models.py": "a7f75a981acec40477520396ead08911c703a2ac6dee4fdf80a47a67cfd5d9c2",
+    "scripts/rsync997_legacy_source.py": "838fcef32bff473f54eaa99c9900a19736a76588ec5452668b717fe3ae6b2ec9",
+    "scripts/rsync997_models.py": "41b193e8d6eaf6e151f4529b4a63e8c20b3acd0dd37ec90eb342c3d149ffcb0f",
+    "scripts/rsync997_native.py": "8660e64c47d79deb090ca617639eb9d0ccfadb44cb0fe270bee15a31a590eaba",
+    "scripts/rsync997_null_detect.cpp": "3a7c2c62dc7c626ec26f8af905704779dce389f84d1723d6218f81800a4d2084",
+    "scripts/rsync997_null_kernel.cpp": "8c839fda1df45b95fcb9128424f4b3a4e7b047c21d52cbc9b016c4731776a356",
+    "scripts/rsync997_nullcert.py": "faf881952e7ad2e2ea4ee2a6438d0dfd89a9c8e4f72a84b53280abb09534beae",
+    "scripts/rsync997_nulls.py": "e116d18cff29021d05cf61362b2124428af135a3b85249851442cbdd1ecbad52",
+    "scripts/rsync997_power.py": "0b6aa65f4f850f106fce400425f4545d54d9286ab58d502fddc2cce11db01aff",
+    "scripts/rsync997_protocol.py": "25781af300bed7efaf1b0340b06b7d561e30e8e7d15af4aad92ed21923713f2c",
+    "scripts/rsync997_reference.py": "8ebcd96009074c545025f3380b9b560ac03ac1d66e1bce8d37aec749c29c0485",
+    "scripts/rsync997_screen.py": "f4993e3bd62a705e5bc099dc238383c6acb592168cc7051a04cec48f45b7d7ae",
+    "scripts/rsync997_setup.py": "7fe4612aa76d5bbe370097bf29f9f8f1a50aa9491a7ec5370d456273f7ed9e16",
+    "scripts/rsync997_source.py": "a5386e766edfc19ea653778c724951db7114927befa7049ca36e03d02cf00862",
+    "scripts/rsync997_source_supplement.py": "4e9359c1ef12d218114c5a1f14db23bdb818fe13ed2dd4b0291c24b1e551915f",
+    "scripts/rsync997_sources.py": "4e2661de4cc5655256d9f7b3a120a2cd47f55fc121dc7e832227b81f0740f45e",
+    "scripts/rsync997_sweep.cpp": "ee1819c2b164d7464bb85f7d8f1ee4fde8a24b4b0904ce771308dc330fabb43c"
+  },
+  "key_bits": 18.09014344058309,
+  "max_survivors": 1000,
+  "owner_rule": ">=3/4 EXACT planted plaintexts (stronger than98% plus proven equivalence), exact independent all-message re-encryption; every matched null exhausts with zero legal keys; no retries after a failed gate.",
+  "procedural_separation": "Separate generate, input-only solve, cohort seal and answer-grade invocations in one executor. No independent-human or OS blinding claim.",
+  "proposals": [
+    0,
+    16,
+    17,
+    19,
+    20,
+    23
+  ],
+  "seconds_per_call": 1200,
+  "seeds": "997300000/997310000/997320000+10*j+i for source/key/null,i0..3",
+  "selection": "Minimum numeric complete legal key, all survivors retained. No crib, language model or book identity.",
+  "source_books": {
+    "A27": [
+      71103,
+      71104,
+      71105,
+      71106
+    ],
+    "A30": [
+      79458,
+      76972,
+      31812,
+      63035
+    ]
+  },
+  "source_inventory_sha256": "64b51a7057291c5f744daf248bd5be521a88b3f2627ae5f22a4c0faef8557e68",
+  "source_recipe_sha256": "a5386e766edfc19ea653778c724951db7114927befa7049ca36e03d02cf00862",
+  "sources_sha256": "6f8d13206dc447023e9db4d654b822ba92c8a5d698a959cad51d031454d531ef",
+  "structure": "Frozen synthetic933 prefix tree and two-edit E1/W1 skeleton. Shifted copy topology18 relocated after49,24 symbols with3 preceding letters. Gate structure/occupancy/flatness are all reported; no rejection sampling on ciphertext. Source-only32 feasibility attempts frozen. Initial screen is finite, not a universal flatness claim."
+}
