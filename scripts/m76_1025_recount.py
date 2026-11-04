@@ -40,15 +40,17 @@ for call in calls:
  d=parse(call['input']['path']);rows=[json.loads(s)for s in Path(call['output']['path']).read_text().splitlines()];summary=rows[-1]
  assert summary['type']=='summary'and summary['keys']==0
  assert all(call[k]==v for k,v in summary.items())
- assert call['kind']==d['kind'];event=plan(d['ct'],d['depth']);offset=65 if 'control_grow_'in call['name']and 'v2_'not in call['name']else97
+ assert call['kind']==d['kind'];event=plan(d['ct'],d['depth']);offset=65 if 'control_grow_'in call['name']and 'v2_'not in call['name']else 97
  if d['kind']==0:
   frontier=[r for r in rows if r['type']=='frontier'];assert summary['steps']==len(frontier)
-  previous={'':0.0};history=[[]for _ in range(d['m'])];complete=[0]*d['m']
+  previous={'':0.0};history=[[]for _ in range(d['m'])];complete=[0]*d['m'];previous_word_sum=d['a']**2;complete_parent_tests=0;last_root_tests=0
   for step,row in enumerate(frontier):
    frontier_rows+=1;prefix_records+=row['retained'];e=event[step]
    assert row['step']==step and row['position']==e['position']and row['bodies']==e['bodies']
    assert len(row['prefixes'])==row['retained']and row['retained']<=d['width']and row['retained']<=row['candidates_before_trim']
    assert len({p[0]for p in row['prefixes']})==row['retained']
+   complete_parent_tests+=previous_word_sum;assert row['parent_tests']==complete_parent_tests
+   assert last_root_tests<=row['root_tests']<=d['a']*row['parent_tests'];last_root_tests=row['root_tests']
    scores=[];exact={}
    for code,score,words in row['prefixes']:
     assert len(code)==step+1 and code[:-1]in previous and 0<words<=d['a']**2
@@ -65,10 +67,13 @@ for call in calls:
     exact[code]=expected
     scores.append((code,score,words))
    assert [p[0]for p in scores]==sorted(exact,key=lambda code:(-exact[code],code))
-   previous=exact
+   previous=exact;previous_word_sum=sum(p[2]for p in row['prefixes'])
    for j in e['bodies']:history[j].append(step);complete[j]+=1
    assert row['complete_depth']==min(complete)
   assert summary['retained']==len(previous)and summary['complete_depth']==min(complete)
+  assert summary['root_tests']==summary['children_tested']and summary['root_tests']>=last_root_tests
+  if summary['status']=='CAPPED':assert complete_parent_tests<summary['parent_tests']<=complete_parent_tests+previous_word_sum
+  else:assert summary['parent_tests']==complete_parent_tests and summary['root_tests']==last_root_tests
   if summary['status']=='EMPTY':assert not previous
   elif summary['status']=='FRONTIER':assert len(frontier)==len(event)and previous
   else:assert summary['status']=='CAPPED'
@@ -86,6 +91,9 @@ for call in calls:
     verification.append(dict(name=call['name']+f'_{index}',input=pin(inp),output=pin(out),agrees=True));reduced_final_checks+=1
  else:
   expected=[r for r in rows if r['type']in['true_curve','extension']]
+  if d['kind']==2:
+   curves=[r for r in rows if r['type']=='true_curve'];er=[r for r in rows if r['type']=='extension']
+   assert summary['root_tests']==(len(curves)+len(er))*d['a']**2+d['a']*sum(r['parent_words']for r in er)
   if d['kind']==1:expected=[dict(type='true_curve',length=-1,legal_words=summary['legal_words'])]
   oracle(call['name'],d,expected)
  rowsummary.append(dict(name=call['name'],kind=d['kind'],status=summary['status'],root_tests=summary['root_tests'],keys=0,seconds=summary['seconds'],input_output_seals=True,rows=len(rows)))
