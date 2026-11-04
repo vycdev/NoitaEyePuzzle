@@ -1,8 +1,16 @@
 """Unsubmitted long-job draft priced only from measured exposed pilot calls."""
 from fl1024_common import *
 def main():
- clock('request_draft_start');p=read(R/'PRICE1024.json');calls=records(G/'CALLS1024.jsonl');neg=[z for z in calls if z['name'].startswith('C_S_FI_NEG')];mean=sum(z['wall_seconds']for z in neg)/len(neg)
+ clock('request_draft_start');p=read(R/'PRICE1024.json');calls=records(G/'CALLS1024.jsonl');neg=[z for z in calls if z['name'].startswith('IO_S_FI_NEG')]or[z for z in calls if z['name'].startswith('C_S_FI_NEG')];mean=sum(z['wall_seconds']for z in neg)/len(neg)
  cap=1800;full=4*cap+248*mean;selected=p['selected'];hard=[r for r in p['hard']if r['variant']==selected]
  r=dict(status='DRAFT_ONLY_NOT_SUBMITTED',consumer=selected,positive_cap_seconds=cap,negative_cap_seconds=600,plant_calls=4,negative_calls=248,negative_mean_wall_seconds=mean,conservative_projected_gate_seconds=full,price_law='4*1800 +248*mean(measured20Finnishnegativewalltimes); assumes no positive recovers earlier; overhead/source/null preparation not measured for newbooks and must be separately reserved',measured_hard=hard,positive_censoring='A capped600second call provides no finite upper bound on time to truth. 1800is a proposed allowed budget, not a prediction of success.',fresh_books='unselected; require fresh reservation audit including used_ids and concurrent pins, frozen selection before generation; never reuse exposed1022plants',required_controls='frozen consumer controls retained; L is dropped after stricter full-census control cap; any neworder requires new complete/fault controls beforefreshgate',gate_design='unchanged1017:4uniformrealforms,20wrong effective entries each,2matchedstructuralnulls perplant,252calls; run4positivesfirst;stop2failures or fixedlongjobbudget; outputssealedbeforeanswers; >=3of4at98%plus1011certificate and all9bodyreencryption;all248negativesexhaustEMPTY; cappednegativefails;no retry/regrade',eye_remainder=dict(parent_entries=list(range(408)),null_calls=1632,eye_calls=408,null_seeds=[1024900000+4+i for i in range(4)],required='newgatepass before959Eye-nullconstruction; all1632nullcalls exhaustiveempty before single408Eye-sweep;40machine minutes'),gate_credit=False)
+ gate=read(R/'GATE_RESULT1024.json')if(R/'GATE_RESULT1024.json').exists()else None
+ eye=read(R/'EYE_RESULT1024.json')if(R/'EYE_RESULT1024.json').exists()else None
+ r.update(current_frozen_C=p['C'],current_gate_status=gate['status']if gate else None,current_gate_passes=gate['plant_passes']if gate else None,price_boundary='measured frozen no-model-load S I/O')
+ if eye:
+  rr=read(G/'EYE_ROWS1024.json')if(G/'EYE_ROWS1024.json').exists()else[];nr=[z for z in rr if z['kind']=='null'];er=[z for z in rr if z['kind']=='eye']
+  r['remaining_null_ranks']={str(i):[j for j in range(408)if not any(z['null']==i and z['index']==j for z in nr)]for i in range(4)}
+  r['remaining_eye_ranks']=[j for j in range(408)if not any(z['index']==j for z in er)];r['capped_null_ranks']=[dict(null=z['null'],rank=z['index'])for z in nr if not z['exhaustive']];r['capped_eye_ranks']=[z['index']for z in er if not z['exhaustive']]
+  if eye['complete']and not r['capped_null_ranks']:r.update(status='COMPLETE_NO_PENDING_CALIBRATED_CALLS',positive_cap_seconds=None,gate_proposal_not_requested=True)
  write(R/'REQUEST_DRAFT_1024.json',r);clock('request_draft_done',gate_projection_minutes=full/60)
 if __name__=='__main__':main()
