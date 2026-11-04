@@ -1,0 +1,24 @@
+{
+  "excluded_candidate_fields": [
+    "candidate_order",
+    "candidates",
+    "decoy_indices",
+    "excluded_hashes",
+    "excluded_ids",
+    "indices",
+    "null_indices",
+    "real_indices",
+    "schedule",
+    "selection_trace",
+    "wrong"
+  ],
+  "excluded_metadata_only_lists": [
+    "SOURCE_ALL_IDS",
+    "SOURCE_INVENTORY",
+    "SOURCE_PLAN",
+    "SOURCE_SUPPLEMENT_PLAN"
+  ],
+  "initial_catalogue_inclusive_ids": 11078,
+  "rule": "Disjoint from actual source books and explicit reservations. A published catalogue and an undrawn candidate list are discovery metadata, not used sources. Actual book registries/freshness/freeze records remain in the union; excluded-hash history is reconstructed from source registries. This semantic correction is fixed before anyA30plant.",
+  "source_semantic_ids": 945
+}
