@@ -1,3 +1,27 @@
+<!-- BEGIN_DAILY_STEP1029 -->
+## Daily summary — November 4, 2026 (UTC), step 1029
+
+The new puzzle engine checks shared guessed beginnings much faster while preserving the previous legal possibilities.
+It passed the exact controls and was at least 11.99 times faster on all eight old plant and null cases.
+The beam and language-ordered searches were compared on the four exposed test messages, but neither met the required opening-depth rule.
+No complete readable message was recovered, so no fresh power test, owner recovery gate or Eye search was allowed.
+The next task is to test whether respecting the source joins and counting each shared segment once keeps the correct beginning in the search.
+
+<!-- END_DAILY_STEP1029 -->
+<!-- BEGIN_STEP1029 -->
+## Step 1029 — GROW2 incremental shared-prefix legality
+
+|Date/tier/ID|Hypothesis and expected observation|Test|Result and scope|
+|---|---|---|---|
+|2026-11-04/Tier1/1029-engine|Shared body-prefix state and parent keyword survivors reduce GROW cost without changing legal openings.|Profile 1025;12 exhaustive reduced sets; every intermediate keyword set versus 1025 and origin-to-site oracle;4 true paths 0..32;3 preselected fault packets;8 equal-output prices.|UNCLEAR for decoding / PASS implementation: minimum 11.989 x, pooled 67.970 x. No recovery/gate credit. Hash-only development cache rejected before final controls.|
+|2026-11-04/Tier1/1029-arms|A priced beam or complete language-ordered discrepancy search retains true openings far enough for a fresh pilot.|Frozen B(width8192)/D(increasing bands),16 exposed plant/null calls,300 seconds each; all outputs sealed before truth ranks.|UNCLEAR / STOP_DEPTH: selected B; past 8 letters B 0/4,D 0/4; null empty B 4/4,D 0/4. No fresh power/gate/Eye calls; finite pruning/caps UNKNOWN for exclusion.|
+|2026-11-04/Tier1/1029-recount|Saved output witnesses obey independent physical puzzle propagation.|All call seals/statuses, scores/ranks, four null certificates, every distinct final-engine surviving prefix/keyword witness.|UNCLEAR for solving / PASS control: 86 growth calls authenticated;7442484 physical prefix replays,0 failures,0 complete keys/readable messages.|
+
+[Report](GROW_ENGINE_20261104.md);[engine](../results/grow2_1029_20261104/ENGINE1029.json);[arm comparison](../results/grow2_1029_20261104/ARM_SELECTION1029.json);[recount](../results/grow2_1029_20261104/RECOUNT1029.json).
+
+NEXT: Test a source-aware opening score that resets context at declared source joins and counts each shared segment once, on the exposed 1025 plants before any fresh pilot.
+<!-- END_STEP1029 -->
+
 ## Daily summary — November 4, 2026 (UTC), step 1025
 
 Four new reasoning roles proposed twelve ways to decode the puzzle, including seven new local hypotheses.
@@ -23193,3 +23217,26 @@ NEXT: Run a new frozen L/LS control and hard-truth pilot separating full-size tr
 | 1026 | 1 | Exact blank-field equality/inequality consumer with pinned S/J relaxation | 12/12 reduced complete physical answer sets and 4/4 exposed truths match; dropped tie caught, dropped inequality not caught, unsound-prune test unrun | CONTROLS1026 and ANATOMY1026; no recovery or exclusion credit |
 
 The blank-field menus contain 392/360/202 effective English entries and 400/360/202 Finnish entries at F1/F3/F3S, with eight real family skeletons per alphabet at F3S. A mandatory fault-control failure stopped the task before pilots, gates or any Eye/null calls; all unrun ranges remain UNKNOWN, and no readable Eye text appeared.
+
+
+## Folded completion handoff — step1027_IDEAS_ROWS
+
+Adding an English language model to the card-name search passed correctness checks but recovered 0 of 4 earlier test messages and 0 of 2 fresh test messages. No Eye text was read or recovered, so the required demonstration failed and no owner gate or Eye search ran.
+
+|Tier1|Hypothesis|Test|Result|Numbers|
+|---|---|---|---|---|
+|1027-CL-LDS|The validated LDS language order breaks the CL 151-letter naming wall|12 complete physical sets, 4 exposed truths, 3 faults, nontrivial uniform streams, 4 exposed 300 s true-keyword and 2 fresh full-domain plants, 8 wrong openings and 4 matched nulls|UNCLEAR / FAIL_POWER; no gate or Eye fit|Exposed 0/4 vs historical 1/4; fresh 0/2; negative keys 0; Eye calls 0; caps unknown for exclusion|
+
+Report: [CL_LANGUAGE_NAMING_20261104.md](CL_LANGUAGE_NAMING_20261104.md). Compact receipts: results/cl_language_1027_20261104/.
+
+
+## Folded completion handoff — step1030_IDEAS_ROWS
+
+The complete frozen opening menu using the English alphabet had no legal CL keyword, and no readable Eye text appeared. Both naming methods recovered all four exposed synthetic messages, but the fresh full-domain pilot recovered only one of two, so the owner gate and fitted Eye run stayed blocked.
+
+|Step|Tier|Hypothesis|Expected observation|Test|Result|Numerical scope|
+|---|---|---|---|---|---|---|
+|1030a|1|A frozen A27 opening may admit a CL key.|A surviving forced root.|Complete nulls-first census, physical soundness and separate 992 sample.|NOTHING for this menu|Eye 1534 dead/0 alive; null 1534 dead/0 alive; 531441 keywords each; independent 100 EMPTY; report-only Fisher p=1.|
+|1030b|1|Swap annealing can recover CL card naming.|At least 3/4 exposed and 2/2 fresh full-domain plants.|Frozen ANNEAL/P1, sealed outputs and exact physical replay.|UNCLEAR for Eye plaintext|Exposed ANNEAL 4/4, P1 4/4 exact; fresh full-domain 1/2 (capped at wrong keyword before planted keyword); owner gate NOT_RUN_FULL_DOMAIN_PREREQUISITE_FAILED; fitted Eye calls 0.|
+
+Report: notes/CL_CENSUS_ANNEAL_20261104.md; compact receipts: results/cl_census_anneal_1030_20261104/.

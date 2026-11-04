@@ -1,5 +1,12 @@
 """Final scoped report, lane1 ledger integration and compact delivery receipts."""
 from gr1029_common import *
+def prose_spacing(text):
+ words='past in is conservative adds committed and Eight English Finnish Later first takes inside are stays same reached version priced costs finite order There selected on Arm arm with least profile Profile versus paths true paths minimum pooled selected exposed after any before counts physical reported source native B D Step step Tier1 surviving expected all'.split()
+ text=re.sub(r'\b('+ '|'.join(sorted(set(words),key=len,reverse=True)) +r')(?=\d)',r'\1 ',text)
+ text=re.sub(r'(?<=\d)(?=[A-Za-z])',' ',text)
+ text=text.replace('ArmB','Arm B').replace('ArmD','Arm D').replace('selectedB','selected B').replace('selectedD','selected D').replace('selectsB','selects B').replace('selectsD','selects D')
+ text=re.sub(r',(?=\d{4}\b)',', ',text).replace(',D=',', D=')
+ return text
 clock('closeout_start')
 e=read(R/'ENGINE1029.json');s=read(R/'ARM_SELECTION1029.json');rec=read(R/'RECOUNT1029.json');an=read(R/'ANATOMY1029.json');source_join=read(R/'SOURCE_JOIN_ANATOMY1029.json');assert rec['status']=='PASS'
 assert not s['power_pilot_admitted'],'Conditional pilot/gate closeout requires its actual results; do not replace them with this early-stop report.'
@@ -19,6 +26,10 @@ for path in sorted((ROOT/'notes/pending').glob('*_IDEAS_ROWS.md')):
  row=dict(path=str(path.relative_to(ROOT)),sha256=sha(path),summary=text.split('\n\n')[0],reports=reports)
  if not any(f['path']==row['path']for f in folds):folds.append(row)
  path.unlink()
+for fold in folds:
+ if not fold.get('reports'):
+  prior=subprocess.check_output(['git','show','HEAD:'+fold['path']],text=True)
+  fold['reports']=sorted(set(re.findall(r'\bnotes/[A-Za-z0-9_]+\.md',prior)))
 write(R/'HANDOFFS1029.json',dict(folded=folds,scope='Prose/rows preserved; relative report links rebased for IDEAS. Documentation integration only; no replay, regrading, exclusion or gate credit transferred.'))
 rows=['|Plant|Alphabet|B true depths by body|B last true rank|D true depths by body|D last true rank|B null end|D null end|','|---:|---|---|---:|---|---:|---|---|']
 short=[]
@@ -79,7 +90,7 @@ NEXT: {next_task}
 # Keep numbers and ordinary prose readable without altering formal identifiers.
 report=re.sub(r'(?<=\d)(?=[A-Za-z])',' ',report)
 report=re.sub(r'\b(the|The|all|All|both|with|including|within|Arm|arm|Step|step|lane|Lane|B|D|at|least|most|requires|exceeds|on|through|lengths|calls|every|its|old|new|final|unchanged|into|plus|only|maximum|of)(?=\d)',r'\1 ',report)
-report=report.replace('20:43:29 UTC','20:43:29 UTC').replace('UTCsecond','UTC second')
+report=prose_spacing(report).replace('UTCsecond','UTC second')
 (ROOT/'notes/GROW_ENGINE_20261104.md').write_text(report)
 daily=f'''## Daily summary — November 4, 2026 (UTC), step1029
 
@@ -87,7 +98,7 @@ The new puzzle engine checks shared guessed beginnings much faster while preserv
 It passed the exact controls and was at least {e['minimum_speedup']:.2f} times faster on all eight old plant and null cases.
 The beam and language-ordered searches were compared on the four exposed test messages, but neither met the required opening-depth rule.
 No complete readable message was recovered, so no fresh power test, owner recovery gate or Eye search was allowed.
-The next task is to test whether scoring each copied opening segment once keeps the correct beginning in the search.
+The next task is to test whether respecting the source joins and counting each shared segment once keeps the correct beginning in the search.
 
 '''
 block=f'''<!-- BEGIN_STEP1029 -->
@@ -96,7 +107,7 @@ block=f'''<!-- BEGIN_STEP1029 -->
 |Date/tier/ID|Hypothesis and expected observation|Test|Result and scope|
 |---|---|---|---|
 |2026-11-04/Tier1/1029-engine|Shared body-prefix state and parent keyword survivors reduce GROW cost without changing legal openings.|Profile1025;12exhaustive reduced sets; every intermediate keyword set versus1025and origin-to-site oracle;4true paths0..32;3preselected fault packets;8equal-output prices.|UNCLEAR for decoding / PASS implementation: minimum{e['minimum_speedup']:.3f}x, pooled{e['aggregate_speedup']:.3f}x. No recovery/gate credit. Hash-only development cache rejected before final controls.|
-|2026-11-04/Tier1/1029-arms|A priced beam or complete language-ordered discrepancy search retains true openings far enough for a fresh pilot.|Frozen B8192/Dincreasing bands,16exposed plant/null calls,300seconds each; all outputs sealed before truth ranks.|UNCLEAR / STOP_DEPTH: selected{s['selected_arm']}; past8letters B{s['counts_past8']['B']}/4,D{s['counts_past8']['D']}/4; null empty B{null_empty_B}/4,D{null_empty_D}/4. No fresh power/gate/Eye calls; finite pruning/caps UNKNOWN for exclusion.|
+|2026-11-04/Tier1/1029-arms|A priced beam or complete language-ordered discrepancy search retains true openings far enough for a fresh pilot.|Frozen B(width8192)/D(increasing bands),16exposed plant/null calls,300seconds each; all outputs sealed before truth ranks.|UNCLEAR / STOP_DEPTH: selected{s['selected_arm']}; past8letters B{s['counts_past8']['B']}/4,D{s['counts_past8']['D']}/4; null empty B{null_empty_B}/4,D{null_empty_D}/4. No fresh power/gate/Eye calls; finite pruning/caps UNKNOWN for exclusion.|
 |2026-11-04/Tier1/1029-recount|Saved output witnesses obey independent physical puzzle propagation.|All call seals/statuses, scores/ranks, four null certificates, every distinct final-engine surviving prefix/keyword witness.|UNCLEAR for solving / PASS control: {rec['all_native_calls']}growth calls authenticated;{rec['distinct_physical_prefix_keyword_replays']}physical prefix replays,0failures,0complete keys/readable messages.|
 
 [Report](GROW_ENGINE_20261104.md);[engine](../results/grow2_1029_20261104/ENGINE1029.json);[arm comparison](../results/grow2_1029_20261104/ARM_SELECTION1029.json);[recount](../results/grow2_1029_20261104/RECOUNT1029.json).
@@ -104,15 +115,15 @@ block=f'''<!-- BEGIN_STEP1029 -->
 NEXT: {next_task}
 <!-- END_STEP1029 -->
 '''
-block=re.sub(r'(?<=\d)(?=[A-Za-z])',' ',block);daily=re.sub(r'(?<=\d)(?=[A-Za-z])',' ',daily)
+block=prose_spacing(block);daily=prose_spacing(daily)
 ledger=re.sub(r'<!-- BEGIN_STEP1029 -->.*?<!-- END_STEP1029 -->\n?','',ledger,flags=re.S)
 ledger=re.sub(r'^## Daily summary — November4,2026\(UTC\), step1029\n.*?(?=\n## |\Z)','',ledger,flags=re.S)
 ledger=re.sub(r'<!-- BEGIN_DAILY_STEP1029 -->.*?<!-- END_DAILY_STEP1029 -->\n?','',ledger,flags=re.S)
 ledgerpath.write_text('<!-- BEGIN_DAILY_STEP1029 -->\n'+daily+'<!-- END_DAILY_STEP1029 -->\n'+block+'\n'+ledger.lstrip())
 # Update the existing free-naming branch, retaining every historical scope.
-map_path=ROOT/'data/research-map.json';data=read(map_path);node=next(n for n in data['nodes']if n['id']=='short-rule-free-naming-crib')
+map_path=ROOT/'data/research-map.json';data=json.loads(subprocess.check_output(['git','show','HEAD:data/research-map.json'],text=True));node=next(n for n in data['nodes']if n['id']=='short-rule-free-naming-crib')
 for field in['description','observed','limits']:
- node[field]=re.sub(r' Step1029:.*$','',node[field],flags=re.S)
+ node[field]=re.sub(r' Step ?1029:.*$','',node[field],flags=re.S)
 node['description']+=' Step1029: incremental shared-prefix GROW2 and a priced beam versus complete language-ordered discrepancy search on exposed 1025 plants.'
 node['observed']+=f" Step1029: engine controls pass12sets/4truepaths/3faults; all8old completed-wave outputs match with minimum{e['minimum_speedup']:.3f}x and pooled{e['aggregate_speedup']:.3f}x speedup.16exposed B/Dcalls select{s['selected_arm']}, past8letters B{s['counts_past8']['B']}/4,D{s['counts_past8']['D']}/4; null-empty B{null_empty_B}/4,D{null_empty_D}/4. STOP_DEPTH;0fresh power/gate/Eye calls. Independent{rec['distinct_physical_prefix_keyword_replays']}prefix/keyword replays pass; no readable complete text."
 node['limits']+=' Step1029: Exposed arm selection earns no fresh recovery credit. D ranks count visited legal prefixes rather than an exhaustive breadth frontier; caps remain pending. Copied-prefix letters are still scored once per body. No Eye payload read/hash/fit; unrun grown Eye/null depths unavailable. A0.362416s early development overlap is disclosed and charged60s; final benchmarks and arm calls are serial.'
@@ -123,9 +134,12 @@ for fold in folds:
  node['limits']+=' Folded completion handoff '+Path(fold['path']).stem+': '+fold.get('summary','Its reported scope is preserved in IDEAS.')+' No recovery credit is transferred to GROW2.'
  for report_path in fold.get('reports',[]):
   if not any(x['path']==report_path for x in node['evidence']):node['evidence'].append(dict(label='Folded '+Path(fold['path']).stem,path=report_path))
-data['updated']='2026-11-04';write(map_path,data)
+for field in ['description','observed','limits']:
+ parts=re.split(r'( Step ?1029:)',node[field],maxsplit=1)
+ if len(parts)==3:node[field]=parts[0]+prose_spacing(parts[1]+parts[2])
+data['updated']='2026-11-04';map_path.write_text(json.dumps(data,indent=2,ensure_ascii=True)+'\n')
 fold_brief=' '.join('Folded ['+Path(f['path']).stem+']('+p+'): '+f.get('summary','Scope preserved in ledger.')for f in folds for p in f.get('reports',[]))
-(ROOT/'README.md').write_text(f'''# Noita Eye Messages
+(ROOT/'README.md').write_text(prose_spacing(f'''# Noita Eye Messages
 
 **Step 1029: GROW2 engine passes; opening search stops at the exposed depth gate. No readable Eye text.**
 
@@ -134,7 +148,7 @@ Exact cached propagation is at least {e['minimum_speedup']:.2f} times faster acr
 Details: [report](notes/GROW_ENGINE_20261104.md),[engine](results/grow2_1029_20261104/ENGINE1029.json),[arm comparison](results/grow2_1029_20261104/ARM_SELECTION1029.json),[recount](results/grow2_1029_20261104/RECOUNT1029.json),[ledger](notes/IDEAS.md),[research map](research-map.html). Other lanes' completion handoffs retain their own limits in the ledger.\n\n{fold_brief}
 
 NEXT: {next_task}
-''')
+'''))
 # Manifest only owned generated data; never traverse another lane or scratch.
 files=[pin(p)for p in sorted(G.rglob('*'))if p.is_file()]
 write(R/'GENERATED_MANIFEST1029.json',dict(files=files,scope='Owned generated data only; no other-clone writes. Sealed inputs/outputs are preserved; capped search counts are timing-dependent on regeneration.'))

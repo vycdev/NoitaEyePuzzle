@@ -1,9 +1,11 @@
 # Noita Eye Messages
 
-**Step 1025: grown-opening pilot fails power; no readable Eye text.**
+**Step 1029: GROW2 engine passes; opening search stops at the exposed depth gate. No readable Eye text.**
 
-Four new reasoning roles proposed 12 decode ideas, seven scoped new; only GROW was tested. Correct supplied beginnings survive all 32 tested lengths, with 1298/4950 wrong one-letter body extensions surviving. The 8192-prefix no-crib search passes power on 0/4 plants; caps remain unresolved. No fresh gate, Eye or Eye-parent-null call is admitted.
+Exact cached propagation is at least 11.99 times faster across all eight old completed-wave cases. The frozen beam/discrepancy comparison selects B, but neither reaches the true opening past eight letters per body on two of four plants. No fresh power test, owner gate or Eye run is admitted; caps and finite pruning remain unresolved for the cipher family.
 
-Details: [report](notes/MARATHON76_GROWN_OPENINGS_20261104.md), [pilot](results/marathon76_1025_20261104/PILOT1025.json), [recount](results/marathon76_1025_20261104/RECOUNT1025.json), [ledger](notes/IDEAS.md), [research map](research-map.html). Earlier [1023audit](notes/REDTEAM_HYBRID_NAMING_20261104.md) and [151-letter hybrid gate](notes/HYBRID_NAMING_20261104.md) retain their own scopes.
+Details: [report](notes/GROW_ENGINE_20261104.md),[engine](results/grow2_1029_20261104/ENGINE1029.json),[arm comparison](results/grow2_1029_20261104/ARM_SELECTION1029.json),[recount](results/grow2_1029_20261104/RECOUNT1029.json),[ledger](notes/IDEAS.md),[research map](research-map.html). Other lanes' completion handoffs retain their own limits in the ledger.
 
-NEXT: Build a shared-prefix propagation cache across all A4 keywords, validate exact reduced prefix sets, then price a fresh bilingual GROW pilot.
+Folded [step 1027_IDEAS_ROWS](notes/CL_LANGUAGE_NAMING_20261104.md): Adding an English language model to the card-name search passed correctness checks but recovered 0 of 4 earlier test messages and 0 of 2 fresh test messages. No Eye text was read or recovered, so the required demonstration failed and no owner gate or Eye search ran. Folded [step 1030_IDEAS_ROWS](notes/CL_CENSUS_ANNEAL_20261104.md): The complete frozen opening menu using the English alphabet had no legal CL keyword, and no readable Eye text appeared. Both naming methods recovered all four exposed synthetic messages, but the fresh full-domain pilot recovered only one of two, so the owner gate and fitted Eye run stayed blocked.
+
+NEXT: Test a source-aware opening score that resets context at declared source joins and counts each shared segment once, on the exposed 1025 plants before any fresh pilot.

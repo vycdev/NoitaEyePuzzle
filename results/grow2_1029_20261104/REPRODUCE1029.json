@@ -1,0 +1,26 @@
+{
+  "commands": [
+    "python scripts/gr1029_stage0.py",
+    "python scripts/gr1029_profile.py",
+    "clang++ -std=c++17 -O3 scripts/gr1029_engine.cpp -o results/grow2_1029_20261104/generated/grow2_v6",
+    "python scripts/gr1029_build_consumers.py",
+    "python scripts/gr1029_fault_packets.py",
+    "python scripts/gr1029_controls.py",
+    "python scripts/gr1029_benchmark.py",
+    "python scripts/gr1029_arms.py freeze",
+    "python scripts/gr1029_arms.py run",
+    "python scripts/gr1029_build_replay.py",
+    "python scripts/gr1029_anatomy.py",
+    "python scripts/gr1029_recount.py",
+    "python scripts/gr1029_close.py"
+  ],
+  "dependencies": [
+    "Python3.12standard library",
+    "clang++17ornewer",
+    "pinnedMODELS1013/A4actionassets",
+    "unchanged1019P1binary unused after depth stop"
+  ],
+  "python": "/Users/vycdev/eyeloop/venv/bin/python",
+  "regeneration": "Use a new owned generated directory or verify existing seals; never overwrite sealed outputs. Exact control/price prefix sets are deterministic; capped exposed-search counts depend on measured runtime. Old1025packets/seals and model assets are pinned; no fresh source draw or Eye input is needed.",
+  "seeds": "1029xxxxxx for new development controls;1025seeds only for mandated replay of old exposed plants; Eye1029900000+4*j+i never instantiated."
+}
