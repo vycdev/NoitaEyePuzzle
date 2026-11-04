@@ -29,7 +29,9 @@ def tiny_decode(w,q,ct,A,N):
 def main():
  clock('stage5_recount_begin');calls=[json.loads(z)for z in(G/'CALLS1019.jsonl').read_text().splitlines()];rows=[];chars=0;witnesses=0;byname={};texts={}
  for s in calls:
-  name=s['name'];assert name not in byname;byname[name]=s;ip=G/f'inputs/{name}.in';op=G/f'outputs/{name}.jsonl';assert sha(ip)==s['input_sha256']and sha(op)==s['output_sha256'];p=packet995(ip);out=[json.loads(z)for z in op.read_text().splitlines()];summary=out[-1];hs=[h for h in out if h['type']=='witness'];assert summary['keys']==len(hs)==s['keys']and all(s[k]==summary[k]for k in['status','nodes']);tt=[]
+  name=s['name'];assert name not in byname;byname[name]=s;ip=G/f'inputs/{name}.in';op=G/f'outputs/{name}.jsonl';assert sha(ip)==s['input_sha256']and sha(op)==s['output_sha256'];p=packet995(ip)
+  if name.startswith(('gate_A','eye_A')):assert p['q']==[-1]*83 and p['domains']==[list(range(p['a'])),list(range(p['a'])),[0],[0]]and list(map(len,p['cr']))==OPEN and list(map(len,p['ct']))==L and p['limit']==1 and p['en']==0
+  out=[json.loads(z)for z in op.read_text().splitlines()];summary=out[-1];hs=[h for h in out if h['type']=='witness'];assert summary['keys']==len(hs)==s['keys']and all(s[k]==summary[k]for k in['status','nodes']);tt=[]
   for h in hs:
    w,q=h['keyword'],h['q'];assert sorted(q)==list(range(p['n']))and all(v in d for v,d in zip(w,p['domains']))and all(f<0 or f==q[l]for l,f in enumerate(p['q']))
    if p['n']==83:text=PH.decode('M61_A4',w,q,p['ct'],p['a']);assert text is not None and PH.encrypt('M61_A4',w,q,text,p['a'])==p['ct']
@@ -58,7 +60,7 @@ def main():
    if'stage_calls'not in r:continue
    hh=[(h,t)for name in r['stage_calls']for h,t in texts[name]];assert len(hh)==r['keys'];last=byname[r['stage_calls'][-1]];assert r['status']==('KEY'if hh else'EMPTY'if last['status']=='EMPTY'else'UNRESOLVED_NO_TEXT');assert r['caps']==sum(byname[n]['status']=='UNKNOWN'for n in r['stage_calls'])
    if r['kind']=='plant':
-    ans=read(G/f'answers/gate_A{A}_p{r["plant"]}.json');p0=packet995(G/f'inputs/{r["stage_calls"][0]}.in');passed=False
+    ans=read(G/f'answers/gate_A{A}_p{r["plant"]}.json');p0=packet995(G/f'inputs/{r["stage_calls"][0]}.in');assert PH.encrypt('M61_A4',ans['w'],ans['q'],ans['text'],A)==p0['ct'];passed=False
     if hh:c=certificate(dict(w=hh[0][0]['keyword'],q=hh[0][0]['q'],text=hh[0][1]),ans,p0['ct'],A);passed=passes(c)and r['first_witness_seconds']is not None and r['first_witness_seconds']<=read(R/'HYBRID1019.json')['C'];assert c['correct']==r['certificate']['correct']
     assert passed==r['pass_owner'];passes_n+=passed
    else:negcalls+=1;negkeys+=len(hh);assert r['negative_no_key']==(not bool(hh))
