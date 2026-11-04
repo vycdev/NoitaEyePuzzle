@@ -77,3 +77,12 @@ def null904(parent,seed,extra_pairs=()):
         all_detected_parent_isomorphs_and_borders_protected=True,witnesses=witnesses,
         protected_spans=len(hits),permutation=permutation,info=info.tolist(),
         null_sha256=digest(null),parent_sha256=digest(parent),additional_planted_copy_pairs=len(extra_pairs),additional_pairs_preserved=True,complete_E1_W1_mask_preserved=True,E1_W1_bodies_fixed=True)
+
+# Parent-only detector results are immutable across deterministic null seeds.
+# Reuse them; each null still executes the unchanged kernel with its frozen seed.
+_uncached_discover1034=discover
+_parent_hit_cache1034={}
+def discover(parent):
+    key=digest(parent)
+    if key not in _parent_hit_cache1034:_parent_hit_cache1034[key]=_uncached_discover1034(parent)
+    return _parent_hit_cache1034[key]

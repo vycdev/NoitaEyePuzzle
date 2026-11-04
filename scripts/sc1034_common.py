@@ -54,3 +54,6 @@ def call(name,p):
  rows=records(op);assert len(rows)==1;summary=rows[0];assert summary['hits']==summary['branches']==summary['language_evaluations']==0
  after=resource.getrusage(resource.RUSAGE_CHILDREN);row=dict(name=name,input=pin(ip),output=pin(op),summary=summary,wall_seconds=time.monotonic()-start,cpu_seconds=after.ru_utime+after.ru_stime-before.ru_utime-before.ru_stime)
  append(G/'CALLS1034.jsonl',row);return row
+def receipt(x):
+ """Compact call reference; per-root arrays remain in authenticated bulk output."""
+ return dict(x,summary={**{k:v for k,v in x['summary'].items()if k not in['first_contradictions','survivor_ids']},'survivor_count':len(x['summary']['survivor_ids']),'dead_root_count':len(x['summary']['first_contradictions'])})

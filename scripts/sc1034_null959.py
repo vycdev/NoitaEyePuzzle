@@ -90,3 +90,11 @@ def generate(parent,seed,family='938_943',hits=None,extra_pairs=()):
     null=[list(out[o:o+n])for o,n in zip(OFF,LENGTHS)]
     cert=certificate(parent,null,list(perm),hits,extra_pairs);cert.update(seed=seed,info=list(info),family=family)
     return null,cert
+
+# Independent exhaustive block detection also depends only on the parent.
+_uncached_blocks1034=independent_blocks
+_parent_blocks1034={}
+def independent_blocks(parent):
+    key=digest(parent)
+    if key not in _parent_blocks1034:_parent_blocks1034[key]=_uncached_blocks1034(parent)
+    return _parent_blocks1034[key]
