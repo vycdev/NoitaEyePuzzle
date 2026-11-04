@@ -1,3 +1,47 @@
+## Daily summary — November 4, 2026 (UTC), step 990
+
+We checked two supplied Noita archives and found that both lacked the English and Finnish translation tables needed for natural text guesses.
+We extracted 316 available source files and built eight small sets of complete puzzle keys from spell names, text references, rune assets and material names.
+All eight sets recovered their four new test puzzles exactly, and the matching shuffled controls produced no complete decoding.
+We then tried each set once on the Eye Messages, covering 4,930 distinct proposed real keys and 496 decoys, and found no readable text.
+The records and independent checks are complete, and the next task is to test complete keys built from the native order of the same game tables.
+
+## Step 990 — Marathon70 Noita-native whole-key menus
+
+|Date / tier / ID|Hypothesis and expected observation|Test|Outcome and numbers|Limits|
+|---|---|---|---|---|
+|2026-11-04 / Tier1 / M70-B01|Native actions labels determine a complete CL/A27 key and yield readable complete messages.|Frozen full domain;2 pilot+4 fresh-book gate plants;8 gate nulls;4 Eye-parent nulls before one Eye call.|NOTHING / EYE_EMPTY;pilot2/2,gate4/4 exact;Eye423real+43decoy entries;0 keys/caps.|NEW finite source/complete-key recipe using old CL/B3 rules; no free naming or fitted parameters. [Report](MARATHON70_NOITA_NATIVE_20261104.md).|
+|2026-11-04 / Tier1 / M70-B02|Native actions labels determine a complete B3/A30 key and yield readable complete messages.|Frozen full domain;2 pilot+4 fresh-book gate plants;8 gate nulls;4 Eye-parent nulls before one Eye call.|NOTHING / EYE_EMPTY;pilot2/2,gate4/4 exact;Eye423real+43decoy entries;0 keys/caps.|NEW finite source/complete-key recipe using old CL/B3 rules; no free naming or fitted parameters. [Report](MARATHON70_NOITA_NATIVE_20261104.md).|
+|2026-11-04 / Tier1 / M70-B03|Native references labels determine a complete CL/A27 key and yield readable complete messages.|Frozen full domain;2 pilot+4 fresh-book gate plants;8 gate nulls;4 Eye-parent nulls before one Eye call.|NOTHING / EYE_EMPTY;pilot2/2,gate4/4 exact;Eye1557real+156decoy entries;0 keys/caps.|NEW finite source/complete-key recipe using old CL/B3 rules; no free naming or fitted parameters. [Report](MARATHON70_NOITA_NATIVE_20261104.md).|
+|2026-11-04 / Tier1 / M70-B04|Native references labels determine a complete B3/A30 key and yield readable complete messages.|Frozen full domain;2 pilot+4 fresh-book gate plants;8 gate nulls;4 Eye-parent nulls before one Eye call.|NOTHING / EYE_EMPTY;pilot2/2,gate4/4 exact;Eye1557real+156decoy entries;0 keys/caps.|NEW finite source/complete-key recipe using old CL/B3 rules; no free naming or fitted parameters. [Report](MARATHON70_NOITA_NATIVE_20261104.md).|
+|2026-11-04 / Tier1 / M70-B05|Native runes labels determine a complete CL/A27 key and yield readable complete messages.|Frozen full domain;2 pilot+4 fresh-book gate plants;8 gate nulls;4 Eye-parent nulls before one Eye call.|NOTHING / EYE_EMPTY;pilot2/2,gate4/4 exact;Eye20real+2decoy entries;0 keys/caps.|NEW finite source/complete-key recipe using old CL/B3 rules; no free naming or fitted parameters. [Report](MARATHON70_NOITA_NATIVE_20261104.md).|
+|2026-11-04 / Tier1 / M70-B06|Native runes labels determine a complete B3/A30 key and yield readable complete messages.|Frozen full domain;2 pilot+4 fresh-book gate plants;8 gate nulls;4 Eye-parent nulls before one Eye call.|NOTHING / EYE_EMPTY;pilot2/2,gate4/4 exact;Eye20real+2decoy entries;0 keys/caps.|NEW finite source/complete-key recipe using old CL/B3 rules; no free naming or fitted parameters. [Report](MARATHON70_NOITA_NATIVE_20261104.md).|
+|2026-11-04 / Tier1 / M70-B07|Native materials labels determine a complete CL/A27 key and yield readable complete messages.|Frozen full domain;2 pilot+4 fresh-book gate plants;8 gate nulls;4 Eye-parent nulls before one Eye call.|NOTHING / EYE_EMPTY;pilot2/2,gate4/4 exact;Eye466real+47decoy entries;0 keys/caps.|NEW finite source/complete-key recipe using old CL/B3 rules; no free naming or fitted parameters. [Report](MARATHON70_NOITA_NATIVE_20261104.md).|
+|2026-11-04 / Tier1 / M70-B08|Native materials labels determine a complete B3/A30 key and yield readable complete messages.|Frozen full domain;2 pilot+4 fresh-book gate plants;8 gate nulls;4 Eye-parent nulls before one Eye call.|NOTHING / EYE_EMPTY;pilot2/2,gate4/4 exact;Eye466real+47decoy entries;0 keys/caps.|NEW finite source/complete-key recipe using old CL/B3 rules; no free naming or fitted parameters. [Report](MARATHON70_NOITA_NATIVE_20261104.md).|
+|2026-11-04 / Tier1 / M70-A01|Natural game strings fill an unchanged gated 211-letter crib menu.|Complete archive indices and owner-copy loose-data check.|UNCLEAR / EXTERNAL_INPUT_BLOCKED;0 natural EN/FI values,0 menus,0 planted-entry checks,0 Eye calls.|Missing translation/font files; no forced-equality or shape exclusion. Unsubmitted conditional forecast in REQUEST_DRAFT_990.json.|
+|2026-11-04 / Tier1 / M70-A02|Natural game strings fill an unchanged gated 223-letter crib menu.|Complete archive indices and owner-copy loose-data check.|UNCLEAR / EXTERNAL_INPUT_BLOCKED;0 natural EN/FI values,0 menus,0 planted-entry checks,0 Eye calls.|Missing translation/font files; no forced-equality or shape exclusion. Unsubmitted conditional forecast in REQUEST_DRAFT_990.json.|
+|2026-11-04 / Tier1 / M70-A03|Natural game strings fill an unchanged gated 211-letter crib menu.|Complete archive indices and owner-copy loose-data check.|UNCLEAR / EXTERNAL_INPUT_BLOCKED;0 natural EN/FI values,0 menus,0 planted-entry checks,0 Eye calls.|Missing translation/font files; no forced-equality or shape exclusion. Unsubmitted conditional forecast in REQUEST_DRAFT_990.json.|
+|2026-11-04 / Tier1 / M70-A04|Natural game strings fill an unchanged gated 223-letter crib menu.|Complete archive indices and owner-copy loose-data check.|UNCLEAR / EXTERNAL_INPUT_BLOCKED;0 natural EN/FI values,0 menus,0 planted-entry checks,0 Eye calls.|Missing translation/font files; no forced-equality or shape exclusion. Unsubmitted conditional forecast in REQUEST_DRAFT_990.json.|
+
+Independent recount:152 exhaustive whole-menu sweeps+48 unchanged-consumer calls=200 calls;103132 candidate checks;48 exact witnesses/49296 characters;96 nulls empty;3 posthoc physical fault checks pass. The5428 dictionary entries represent5426 distinct complete keys, including4930 real keys; repeated entries earn no extra unique coverage. No readable Eye text, cipher SIGNAL or Tier2 promotion.
+
+NEXT: Build complete83-card naming recipes from native declaration order and test the resulting finite whole-key menus on fresh plants.
+
+# Step988 Tier 1 handoff
+
+Exact CL look-ahead reduced main DFS nodes but received LOOKAHEAD_NO_GAIN; no fresh ladder, owner gate or Eye run followed the frozen no-gain branch. Four other gated action priors were priced synthetically with fully free card names, unchanged 981 search and certified nulls; no readable Eye text appeared.
+
+|Idea|Tier|Hypothesis and test|Result|Numbers|
+|---|---:|---|---|---|
+|step988-CL-LOOKAHEAD|1|Exact later-ciphertext reachability,83-card domains/matching and bounded full-deck probes cut the true-keyword 151-letter naming subtree.|UNCLEAR /LOOKAHEAD_NO_GAIN; caps remain UNKNOWN.|0/4under 60 s; 28 development calls; 144 tiny set checks; 48 full-text controls. [Report](CL_LOOKAHEAD_OPENING_CRIB_20261104.md).|
+|new1342-step988-M63_G1|1|Free 83-card naming with Cycle-walk arrow odometer (G1/G2 free-name action class); whole text and SW211 on 2 plants + 2 nulls.|UNCLEAR /W_TIGHT, SW_RECOVERS; synthetic pricing only.|1 action keywords; 8 calls; null keys 0; 0 gate/Eye calls.|
+|new1342-step988-M61_A1|1|Free 83-card naming with Affine safe-reader map; whole text and SW211 on 2 plants + 2 nulls.|UNCLEAR /W_TIGHT, SW_RECOVERS; synthetic pricing only.|405 action keywords; 8 calls; null keys 0; 0 gate/Eye calls.|
+|new1342-step988-M61_A4|1|Free 83-card naming with Reader/complement rank rotation; whole text and SW211 on 2 plants + 2 nulls.|UNCLEAR /W_TIGHT, SW_RECOVERS; synthetic pricing only.|729 action keywords; 8 calls; null keys 0; 0 gate/Eye calls.|
+|new1342-step988-M62_K1|1|Free 83-card naming with Keyword cumulative rank increment; whole text and SW211 on 2 plants + 2 nulls.|UNCLEAR /W_TIGHT, SW_RECOVERS; synthetic pricing only.|729 action keywords; 8 calls; null keys 0; 0 gate/Eye calls.|
+
+NEXT: Test 151-letter opening-only cribs for M61_A4 with free 83-card naming on fresh plants and matched wrong-opening/structural-null controls.
+
+
 ## Daily summary — November 3, 2026 (UTC), step 987
 
 We inspected both supplied versions of Noita and verified that creating the main game object writes zero to the number that can block Eye placement.

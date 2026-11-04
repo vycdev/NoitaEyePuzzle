@@ -1,7 +1,42 @@
 {
+  "all_code_and_data_sections_identical": true,
   "bit_identical": false,
+  "changed_load_commands": [
+    25,
+    27,
+    29
+  ],
   "initial_sha256": "7a6d05e56012c592b98492d2d97e22fa7711aca2b2e6c89ea8fdcd01a76f528e",
   "note": "Initial standalone compiler inherited the shell TMPDIR; transient driver object location was not controlled. Rebuild explicitly uses owned ignored temporary/cache paths. Frozen binary was never replaced.",
+  "reason": "Output-basename-dependent Mach-O UUID/signature metadata differs; compare section contents separately. Frozen binary remains in use and unchanged.",
   "rebuilt_sha256": "ab77ba4b46dc1e59f614e2589811044094adb8c9f766de8f69a895ee0abe69d0",
+  "same_basename_bit_identical": true,
+  "same_basename_rebuilt_sha256": "7a6d05e56012c592b98492d2d97e22fa7711aca2b2e6c89ea8fdcd01a76f528e",
+  "sections": {
+    "__DATA_CONST,__got": {
+      "bytes": 392,
+      "sha256": "957331698e496986e3d3001747ffd2608d32d819e63f1f3bbb06f125c0ba26c7"
+    },
+    "__TEXT,__cstring": {
+      "bytes": 148,
+      "sha256": "97287408c6b48f9e0cc5fc6e65679dda2c35f59de80ad4005b5b86797374644f"
+    },
+    "__TEXT,__gcc_except_tab": {
+      "bytes": 452,
+      "sha256": "3de36e0548556e82309c6e8d993e51b2a4672d6c392931a09878644ec8d03d39"
+    },
+    "__TEXT,__stubs": {
+      "bytes": 444,
+      "sha256": "df9e1517813f49e58d646bf99e05f415a57e8e33f23d55c3ac887265ac0a2b06"
+    },
+    "__TEXT,__text": {
+      "bytes": 8208,
+      "sha256": "f89086cb2e8eb1a7161d1ff56e2c383ae3fe2d2ddb95d23417c5ee401fb4d369"
+    },
+    "__TEXT,__unwind_info": {
+      "bytes": 232,
+      "sha256": "a5fa2ddf7e65685cce6d3b06c3c36c0ee99d8f9f98028b05e88dde891d099e90"
+    }
+  },
   "tmpdir": "/Users/vycdev/code/NoitaEyePuzzle/results/marathon70_990_20261104/generated/tmp"
 }
