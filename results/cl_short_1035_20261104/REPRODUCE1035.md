@@ -4,6 +4,8 @@ Python: `/Users/vycdev/eyeloop/venv/bin/python` (Python 3.12); standard library,
 
 All new inputs, outputs, evaluator files, executables, copied public books, caches and temporary storage live under `results/cl_short_1035_20261104/generated/`. The committed generated manifest authenticates the full ignored file manifest. Historical 1030/1031 files are read-only; their committed pins supply exact source/binary/input/output commitments. Separate evaluator files are procedural separation, not an independent-human or OS-level blind.
 
+The actual Eye survivors supply only32letters; the115letter comparison cell is frozen alongside the actual32letter target cell, and all12outputs are sealed before either is graded. Only the actual target cell can satisfy the5/6prerequisite.
+
 The original run uses these entrypoints sequentially (controls can be prepared before the census but never run alongside its two numerical workers):
 
 ```sh
@@ -26,7 +28,7 @@ The scripts retain the original UTC start and enforce the finite run budget. The
 
 ```sh
 clang++ -O3 -std=c++17 scripts/cl1035_portfolio.cpp -o results/cl_short_1035_20261104/generated/portfolio_replay
-results/cl_short_1035_20261104/generated/portfolio_replay 4 /Users/vycdev/code/NoitaEyePuzzle-lane3/results/language_naming_1013_20261104/generated/models/A27_order5.bin 1035300000 1 < results/cl_short_1035_20261104/generated/inputs/ladder_16_0.in
+results/cl_short_1035_20261104/generated/portfolio_replay 4 /Users/vycdev/code/NoitaEyePuzzle-lane3/results/language_naming_1013_20261104/generated/models/A27_order5.bin 1035300000 1 < results/cl_short_1035_20261104/generated/inputs/ladder_full_comparison_16_0.in
 ```
 
 The final argument toggles repair: `0` is the unchanged 1031 reduction, `1` is repair enabled. Exact root sets, finite complete sets and same-seed singleton first-witness evaluation counts are deterministic. Timed multi-root slices depend on machine speed; no bit-identical timing claim is made. Every output witness must be physically decoded and re-encrypted through the independent 992 Python implementation.

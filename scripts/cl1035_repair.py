@@ -53,7 +53,7 @@ def prepare():
   p=read(callrow['packet']['path']);x=census(f'truthroot_target_{rung}_{i}',p);w=read(callrow['answer'])['w'];wid=0
   for v in w:wid=wid*27+v
   assert wid in x['summary']['survivor_ids'];checks.append(dict(plant=i,true_id=wid,count=len(x['summary']['survivor_ids']),call=x))
- write(R/'TRUE_ROOTS_TARGET1035.json',dict(status='PASS',shape=shape,checks=checks))
+ write(G/'TRUE_ROOTS_TARGET_FULL1035.json',dict(status='PASS',shape=shape,checks=checks));write(R/'TRUE_ROOTS_TARGET1035.json',dict(status='PASS',shape=shape,full_checks=pin(G/'TRUE_ROOTS_TARGET_FULL1035.json'),checks=[dict(plant=x['plant'],true_id=x['true_id'],count=x['count'],input=x['call']['input'],output=x['call']['output'])for x in checks]))
 def run():
  clock('stage2_ladder_start');f=read(R/'LADDER_PROTOCOL1035.json');assert sha(G/'portfolio')==f['binary']['sha256']
  def work(c):
@@ -62,7 +62,7 @@ def run():
  seal=R/'LADDER_OUTPUT_SEAL1035.json';write(seal,dict(utc=datetime.datetime.now(datetime.timezone.utc).isoformat(),before_grading=True,outputs=[r['summary']['output']for r in rows]))
  audits=[]
  for row in rows:
-  rel='TRUE_ROOTS_TARGET1035.json'if row['cell']=='eye_shape'else f'TRUE_ROOTS_{f["rung"]}_1035.json';expected=read(R/rel)['checks'][row['plant']];got=sorted(x['id']for x in row['summary']['root_stats']);want=expected['call']['summary']['survivor_ids'];assert got==want,('FULL_DOMAIN_ROOT_MISMATCH',row['plant'],row['cell'])
+  rel='TRUE_ROOTS_TARGET1035.json'if row['cell']=='eye_shape'else f'TRUE_ROOTS_{f["rung"]}_1035.json';packet=read(R/rel);packet=read(packet['full_checks']['path'])if 'full_checks'in packet else packet;expected=packet['checks'][row['plant']];got=sorted(x['id']for x in row['summary']['root_stats']);want=expected['call']['summary']['survivor_ids'];assert got==want,('FULL_DOMAIN_ROOT_MISMATCH',row['plant'],row['cell'])
   audits.append(dict(plant=row['plant'],cell=row['cell'],roots=len(got),exact_id_set_sha256=hashlib.sha256(repr(got).encode()).hexdigest()))
  write(R/'ROOT_DOMAIN_AUDIT1035.json',dict(status='PASS',checks=audits));grades=[grade(r)for r in rows];allocation=[]
  for g in grades:
