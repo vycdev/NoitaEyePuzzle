@@ -1,0 +1,370 @@
+{
+  "before_pilot_generation": true,
+  "binary_sha256": "d776d00636092446972d6693bef8f8eb7d84a3bf0c709399e6aa3a6b8e8c84c6",
+  "cap_seconds": 15,
+  "curves": [
+    {
+      "A": 27,
+      "h": 1,
+      "id": "CURVE_H1_A27_R2",
+      "map": {
+        "id": "MOD2",
+        "k": 1,
+        "kind": "mod",
+        "r": 2,
+        "reset": true
+      },
+      "route": "curve"
+    },
+    {
+      "A": 27,
+      "h": 1,
+      "id": "CURVE_H1_A27_R5",
+      "map": {
+        "id": "MOD5",
+        "k": 1,
+        "kind": "mod",
+        "r": 5,
+        "reset": true
+      },
+      "route": "curve"
+    },
+    {
+      "A": 27,
+      "h": 1,
+      "id": "CURVE_H1_A27_R8",
+      "map": {
+        "id": "MOD8",
+        "k": 1,
+        "kind": "mod",
+        "r": 8,
+        "reset": true
+      },
+      "route": "curve"
+    },
+    {
+      "A": 27,
+      "h": 1,
+      "id": "CURVE_H1_A27_R12",
+      "map": {
+        "id": "MOD12",
+        "k": 1,
+        "kind": "mod",
+        "r": 12,
+        "reset": true
+      },
+      "route": "curve"
+    },
+    {
+      "A": 30,
+      "h": 1,
+      "id": "CURVE_H1_A30_R2",
+      "map": {
+        "id": "MOD2",
+        "k": 1,
+        "kind": "mod",
+        "r": 2,
+        "reset": true
+      },
+      "route": "curve"
+    },
+    {
+      "A": 30,
+      "h": 1,
+      "id": "CURVE_H1_A30_R5",
+      "map": {
+        "id": "MOD5",
+        "k": 1,
+        "kind": "mod",
+        "r": 5,
+        "reset": true
+      },
+      "route": "curve"
+    },
+    {
+      "A": 30,
+      "h": 1,
+      "id": "CURVE_H1_A30_R8",
+      "map": {
+        "id": "MOD8",
+        "k": 1,
+        "kind": "mod",
+        "r": 8,
+        "reset": true
+      },
+      "route": "curve"
+    },
+    {
+      "A": 30,
+      "h": 1,
+      "id": "CURVE_H1_A30_R12",
+      "map": {
+        "id": "MOD12",
+        "k": 1,
+        "kind": "mod",
+        "r": 12,
+        "reset": true
+      },
+      "route": "curve"
+    },
+    {
+      "A": 27,
+      "h": 2,
+      "id": "CURVE_H2_A27_R2",
+      "map": {
+        "id": "MOD2",
+        "k": 1,
+        "kind": "mod",
+        "r": 2,
+        "reset": true
+      },
+      "route": "curve"
+    },
+    {
+      "A": 27,
+      "h": 2,
+      "id": "CURVE_H2_A27_R5",
+      "map": {
+        "id": "MOD5",
+        "k": 1,
+        "kind": "mod",
+        "r": 5,
+        "reset": true
+      },
+      "route": "curve"
+    },
+    {
+      "A": 27,
+      "h": 2,
+      "id": "CURVE_H2_A27_R8",
+      "map": {
+        "id": "MOD8",
+        "k": 1,
+        "kind": "mod",
+        "r": 8,
+        "reset": true
+      },
+      "route": "curve"
+    },
+    {
+      "A": 27,
+      "h": 2,
+      "id": "CURVE_H2_A27_R12",
+      "map": {
+        "id": "MOD12",
+        "k": 1,
+        "kind": "mod",
+        "r": 12,
+        "reset": true
+      },
+      "route": "curve"
+    }
+  ],
+  "fallback": [
+    {
+      "A": 27,
+      "h": 2,
+      "id": "H2_A27_pair_[0, 1]_CARRY",
+      "map": {
+        "id": "pair_[0, 1]_CARRY",
+        "k": 1,
+        "kind": "pair",
+        "pair": [
+          0,
+          1
+        ],
+        "r": 25,
+        "reason": "Two visible trigram coordinates select a substitution.",
+        "reset": false
+      },
+      "route": "menu"
+    },
+    {
+      "A": 27,
+      "h": 2,
+      "id": "H2_A27_pair_[0, 1]_RESET",
+      "map": {
+        "id": "pair_[0, 1]_RESET",
+        "k": 1,
+        "kind": "pair",
+        "pair": [
+          0,
+          1
+        ],
+        "r": 25,
+        "reason": "Two visible trigram coordinates select a substitution.",
+        "reset": true
+      },
+      "route": "menu"
+    },
+    {
+      "A": 30,
+      "h": 2,
+      "id": "H2_A30_band_11_CARRY",
+      "map": {
+        "id": "band_11_CARRY",
+        "k": 1,
+        "kind": "band",
+        "r": 11,
+        "reason": "Equal value bands on the previous public numeric label.",
+        "reset": false
+      },
+      "route": "menu"
+    },
+    {
+      "A": 30,
+      "h": 2,
+      "id": "H2_A30_band_11_RESET",
+      "map": {
+        "id": "band_11_RESET",
+        "k": 1,
+        "kind": "band",
+        "r": 11,
+        "reason": "Equal value bands on the previous public numeric label.",
+        "reset": true
+      },
+      "route": "menu"
+    },
+    {
+      "A": 30,
+      "h": 2,
+      "id": "H2_A30_mod_10_CARRY",
+      "map": {
+        "id": "mod_10_CARRY",
+        "k": 1,
+        "kind": "mod",
+        "r": 10,
+        "reason": "Small cyclic indicator on the previous public numeric label.",
+        "reset": false
+      },
+      "route": "menu"
+    },
+    {
+      "A": 30,
+      "h": 2,
+      "id": "H2_A30_mod_10_RESET",
+      "map": {
+        "id": "mod_10_RESET",
+        "k": 1,
+        "kind": "mod",
+        "r": 10,
+        "reason": "Small cyclic indicator on the previous public numeric label.",
+        "reset": true
+      },
+      "route": "menu"
+    },
+    {
+      "A": 30,
+      "h": 2,
+      "id": "H2_A30_pair_[0, 1]_CARRY",
+      "map": {
+        "id": "pair_[0, 1]_CARRY",
+        "k": 1,
+        "kind": "pair",
+        "pair": [
+          0,
+          1
+        ],
+        "r": 25,
+        "reason": "Two visible trigram coordinates select a substitution.",
+        "reset": false
+      },
+      "route": "menu"
+    },
+    {
+      "A": 30,
+      "h": 2,
+      "id": "H2_A30_pair_[0, 1]_RESET",
+      "map": {
+        "id": "pair_[0, 1]_RESET",
+        "k": 1,
+        "kind": "pair",
+        "pair": [
+          0,
+          1
+        ],
+        "r": 25,
+        "reason": "Two visible trigram coordinates select a substitution.",
+        "reset": true
+      },
+      "route": "menu"
+    }
+  ],
+  "fallback_policy": "Run all frozen fallback representatives after main, even if main is weak.",
+  "free_capacity_cap_seconds": 20,
+  "free_partition_rule": "Hard at-most-planted-r row bound; no extra states are fitted. First feasible partition per seed, canonical state naming by first predecessor. UNKNOWN gives no decoder call. Free routes at unproved Eye minima get no gate credit.",
+  "free_partition_solver_sha256": "155f4a6a623d0495b4fa8576db0998646fd2fe2bf0573cbcabf0b8e0125fba52",
+  "free_partitions": 2,
+  "members": [
+    {
+      "A": 27,
+      "h": 1,
+      "id": "FREE_A27_R23",
+      "map": {
+        "id": "FREE_PLANT_23",
+        "k": 1,
+        "kind": "free",
+        "r": 23,
+        "reset": true
+      },
+      "r_is_proven_minimum": false,
+      "r_status": "BOUNDED_MINIMUM",
+      "route": "free"
+    },
+    {
+      "A": 30,
+      "h": 1,
+      "id": "FREE_A30_R21",
+      "map": {
+        "id": "FREE_PLANT_21",
+        "k": 1,
+        "kind": "free",
+        "r": 21,
+        "reset": true
+      },
+      "r_is_proven_minimum": false,
+      "r_status": "BOUNDED_MINIMUM",
+      "route": "free"
+    }
+  ],
+  "models": [
+    {
+      "A": 27,
+      "bytes": 2207520,
+      "located": "/Users/vycdev/code/NoitaEyePuzzle/results/fn_beam_977_20261103/generated/models/A27.bin",
+      "min_logp": -32.12336730957031,
+      "normalization_pass": true,
+      "order": 4,
+      "path": "results/fn_beam_977_20261103/generated/models/A27.bin",
+      "sha256": "999d55fe34a6b5654b8c736fcaa972defef46aa8fcd7f44ee0c8ff0d60c2ff9a",
+      "smoothing": "unigram add0.1; higher orders interpolated Dirichlet total10 against lower-order suffix"
+    },
+    {
+      "A": 30,
+      "bytes": 3351720,
+      "located": "/Users/vycdev/code/NoitaEyePuzzle/results/fn_beam_977_20261103/generated/models/A30.bin",
+      "min_logp": -35.91884994506836,
+      "normalization_pass": true,
+      "order": 4,
+      "path": "results/fn_beam_977_20261103/generated/models/A30.bin",
+      "sha256": "43b653f30830420d5aa32743448b55e54c151031b0e3cce9d04134931a22fa71",
+      "smoothing": "unigram add0.1; higher orders interpolated Dirichlet total10 against lower-order suffix"
+    }
+  ],
+  "null_policy": "IID source letters on the same fixed reset/copy equality components, same random E prior and plaintext alphabet; all nulls capacity-feasible and legal. In addition report certified block-null capacity results from Stage1. Eye-parent nulls use unchanged997 builder/certificate in Stage4.",
+  "nulls": 2,
+  "plants": 2,
+  "restarts": 16,
+  "sealing": "Whole pilot cohort outputs sealed before any grading; input-only solver does not receive answers. Procedural separation only, no independent-human blinding.",
+  "seed_namespace": "999100000+1000*member_index+10*case; key+1, null+2, solver+3; free partition+4/+5",
+  "selection": "One minimum-r representative per state-map kind/reset/alphabet that passes Eye capacity; family transfer is not gate credit for other maps. If no deterministic menu member, unknown free-g recovery is priced on plants at certified feasible Eye r, with minimum-status disclosed.",
+  "solver_sha256": "d84fb3fdd4d570f67a4021e138f90645a33670b351d7e1f8c62dac8014c75060",
+  "source_books": {
+    "A27": 4980,
+    "A30": 11940
+  },
+  "source_recipe_sha256": "c4a507743d04c0798efc1323cb7f8a54a6dc320662d87c1eb1e3f1b343e02282",
+  "steps": 200000,
+  "threshold": "After pilot seal/grade, per A/h acceptance threshold=max(all optimized legal IID-null scores)+0.10. Gate eligibility requires both plants >=98%, exact legal re-encryption and score >= threshold. Curves diagnostic only; no gate on Eye-capacity-failing maps.",
+  "wrapper_sha256": "e03f69b3e551d6604a65dd2a07f0894c719848eca2c85b254a7983fe1c2cbdfa"
+}

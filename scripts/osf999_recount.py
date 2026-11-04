@@ -38,13 +38,18 @@ def replay(inp,result):
  sc=total/count;assert abs(sc-result['score'])<1e-7
  return count,sc
 def main():
- rows=[];characters=0;native_calls=0;proposals=0;seals=[]
+ rows=[];characters=0;native_calls=0;proposals=0;seals=[];original_characters=0;partition_attempts=[]
  for prefix in['PILOT','GATE']:
   sealpath=R/(prefix+'_SEAL999.json');inputpath=R/(prefix+'_INPUTS999.json')
   if not sealpath.exists():continue
   seal=read(sealpath);seals.append(prefix)
   for name in read(inputpath)['jobs']:
    inp=read(G/'inputs'/(name+'.json'));path=G/'outputs'/(name+'.json');assert sha(path)==seal['outputs'][name];out=read(path)
+   ans=read(G/'answers'/(name+'.json'));origstates=own_states(inp['ciphertext'],ans['true_map'])
+   for crow,prow,srow in zip(inp['ciphertext'],ans['plaintext'],origstates):
+    for c,p,s in zip(crow,prow,srow):assert c in ans['encoding'][s][p];original_characters+=1
+   if inp['route']=='free':assert 'map'not in inp['map']
+   partition_attempts.extend(dict(name=name,**{k:v for k,v in z.items()if k!='partition'})for z in out.get('partition_attempts',[]))
    for k,result in enumerate(out['runs']):
     native_calls+=1;proposals+=result.get('proposals',0)
     if result['status']=='LEGAL':n,sc=replay(inp,result);characters+=n;rows.append(dict(name=name,run=k,characters=n,score=sc,valid=True))
@@ -73,10 +78,26 @@ def main():
      mask=lo|(hi<<64);weight=0
      while mask:low=mask&-mask;weight+=dual['weights'][low.bit_length()-1];mask-=low
      maximum=max(maximum,weight);count+=1
-    assert maximum<=dual['denominator']and sum(dual['weights'])==dual['numerator'];assert(dual['numerator']+dual['denominator']-1)//dual['denominator']<=z['lower_bound'];duals.append(dict(tag=tag,A=int(a),columns=count,integer_maximum=maximum,valid=True))
+    assert maximum<=dual['denominator']and sum(dual['weights'])==dual['numerator'];assert(dual['numerator']+dual['denominator']-1)//dual['denominator']<=z['lower_bound']
+    # Independently enumerate ALL feasible positive-weight predecessor subsets.
+    # Zero-weight nodes cannot increase the maximum; this bypasses the native
+    # dominance/maximal-class implementation entirely and proves the dual bound.
+    suc=[0]*83;previous=0
+    for body in ct:
+     previous=0
+     for c in body:suc[previous]|=1<<c;previous=c
+    active=[i for i,w in enumerate(dual['weights'])if w>0];best=0;visits=0
+    def dfs(at,union,weight):
+     nonlocal best,visits
+     visits+=1;best=max(best,weight)
+     for j in range(at,len(active)):
+      i=active[j];nxt=union|suc[i]
+      if nxt.bit_count()<=int(a):dfs(j+1,nxt,weight+dual['weights'][i])
+    dfs(0,0,0);assert best<=dual['denominator']
+    duals.append(dict(tag=tag,A=int(a),columns=count,integer_maximum=maximum,independent_all_subset_maximum=best,independent_subset_visits=visits,valid=True))
  verdict=read(R/'EYE999_RESULT.json');assert verdict['eye_calls']==0 or read(R/'GATE_RESULT999.json')['label']=='COMPLETE'
  clocks=[json.loads(s)for s in(R/'CLOCK999.jsonl').read_text().splitlines()];statuses=[json.loads(s)for s in(R/'LONGJOB_STATUS999.jsonl').read_text().splitlines()]
  calllog=[json.loads(line)for line in(R/'SOLVER_CALLS999.jsonl').read_text().splitlines()];begins=collections.Counter(z['call_id']for z in calllog if z['event']=='begin');ends=collections.Counter(z['call_id']for z in calllog if z['event']=='end');assert begins==ends and sum(begins.values())==native_calls;assert sum(z['proposals']for z in calllog if z['event']=='end')==proposals
- write(R/'RECOUNT999.json',dict(label='PASS',native_calls=native_calls,control_native_calls=24,all_native_calls_including_controls=native_calls+24,call_log_balanced=True,scored_key_proposals=proposals,independent_reencrypted_characters=characters,outputs=rows,sealed_cohorts=seals,capacity_cells=capacity_cells,capacity_rows=len(laws['rows']),partitions=partitions,integer_dual_certificates=duals,raw_eye_law_reads=laws['raw_reads'],eye_decode_calls=verdict['eye_calls'],eye_parent_null_decode_calls=verdict['null_calls'],law_eye_parent_nulls=len(fr.get('eye_parent_nulls',[])),longjob_status_queries=len(statuses),boundary_checks=sum(z['stage'].endswith(('_before','_checkpoint'))for z in clocks),source_sha256=sha(Path(__file__)),method='Separately written state arithmetic and slot decoding; independent Python LM summation, every saved selected/nonselected restart-group output replayed. Native begin/end log reconciles with seals. Cached Eye packet used only for identical frozen-count recount; no new map or language fit.'))
+ write(R/'RECOUNT999.json',dict(label='PASS',native_calls=native_calls,control_native_calls=24,all_native_calls_including_controls=native_calls+24,call_log_balanced=True,scored_key_proposals=proposals,independent_reencrypted_characters=characters,original_key_reencrypted_characters=original_characters,free_partition_attempts=partition_attempts,outputs=rows,sealed_cohorts=seals,capacity_cells=capacity_cells,capacity_rows=len(laws['rows']),partitions=partitions,integer_dual_certificates=duals,raw_eye_law_reads=laws['raw_reads'],eye_decode_calls=verdict['eye_calls'],eye_parent_null_decode_calls=verdict['null_calls'],law_eye_parent_nulls=len(fr.get('eye_parent_nulls',[])),longjob_status_queries=len(statuses),boundary_checks=sum(z['stage'].endswith(('_before','_checkpoint'))for z in clocks),source_sha256=sha(Path(__file__)),method='Separately written state arithmetic and slot decoding; independent Python LM summation, every saved selected/nonselected restart-group output replayed. All original keys also replayed after seal; hidden free maps absent from solver inputs. Native begin/end log reconciles with seals. Cached Eye packet used only for identical frozen-count recount; no new map or language fit.'))
  print(canon(dict(calls=native_calls,characters=characters,partitions=len(partitions),duals=len(duals))))
 if __name__=='__main__':stage('stage5_independent_recount',main)

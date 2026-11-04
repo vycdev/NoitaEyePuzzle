@@ -4,6 +4,7 @@ from osf999_pilot import null_plain
 from osf999_power import source,plant
 from osf999_solver import run,score,check
 from osf999_laws import free_r
+from osf999_fixed_partition import partition
 def freeze():
  p=read(R/'PILOT999.json');eligible=p['eligible'];members=[m for m in eligible if m['route']!='free'or m.get('r_is_proven_minimum')]
  protocol=dict(members=members,ineligible_free=[m for m in eligible if m not in members],plants_per_member=4,nulls_per_member=4,restarts=32,steps=400000,cap_seconds=30,free_partitions=2,free_capacity_cap_seconds=20,thresholds=p['thresholds'],pilot_sha256=sha(R/'PILOT999.json'),solver_sha256=sha(ROOT/'scripts/osf999_solver.cpp'),wrapper_sha256=sha(ROOT/'scripts/osf999_solver.py'),binary_sha256=sha(G/'solver.dylib'),source_recipe_sha256=sha(ROOT/'scripts/osf999_source.py'),null_policy='Four IID-on-template matched nulls per member; exactly the same source equality components, alphabet, random table and budget. Eye-parent nulls separately use pinned997 certified block preservation.',success='At least3/4 plants >=98% correct characters, every residual certified by an alternative legal key that re-encrypts all1027 characters exactly; every null score below frozen threshold and no readable null text. All outputs globally sealed before reveal. Only exact accepted recovery under the declared model counts. No retries.',source_policy='Four distinct public books per alphabet; IDs/raw/exact/collapsed hashes disjoint from all committed public source manifests at freeze, including candidate reservations. Fresh audit before generation. No gate sources fetched when no eligible member.',seed_namespace='999500000+10000*member_index+100*case, key+1/null+2/solver+3',before_gate_generation=True)
@@ -45,16 +46,16 @@ def make():
    if i>=4:pt,nullinfo=null_plain(src,A,seed+2)
    m=dict(memb['map'])
    if memb['route']=='free':m['map']=[x%m['r']for x in random.Random(seed+8).sample(range(83),83)]
-   ct,E=plant(pt,m,A,seed+1,memb['h']);name='GATE_'+memb['id']+'_'+str(i);inp=dict(name=name,member=memb['id'],route=memb['route'],ciphertext=ct,map=m,A=A,h=memb['h'],seed=seed+3)
-   write(G/'inputs'/(name+'.json'),inp);write(G/'answers'/(name+'.json'),dict(kind='plant'if i<4 else'null',plaintext=pt,source=src,encoding=E,null_certificate=nullinfo));jobs.append(name)
+   ct,E=plant(pt,m,A,seed+1,memb['h']);name='GATE_'+memb['id']+'_'+str(i);public_map={k:v for k,v in m.items()if k!='map'}if memb['route']=='free'else m;inp=dict(name=name,member=memb['id'],route=memb['route'],ciphertext=ct,map=public_map,A=A,h=memb['h'],seed=seed+3)
+   write(G/'inputs'/(name+'.json'),inp);write(G/'answers'/(name+'.json'),dict(kind='plant'if i<4 else'null',plaintext=pt,source=src,encoding=E,true_map=m,null_certificate=nullinfo));jobs.append(name)
  write(R/'GATE_INPUTS999.json',dict(jobs=jobs,inputs={n:sha(G/'inputs'/(n+'.json'))for n in jobs},answer_commitments={n:sha(G/'answers'/(n+'.json'))for n in jobs}))
 def solve(inp,f):
  runs=[]
  if inp['route']=='free':
   for j in range(f['free_partitions']):
-   z=free_r(inp['ciphertext'],inp['A'],f['free_capacity_cap_seconds'],seed=inp['seed']+j+1)
+   z=partition(inp['ciphertext'],inp['A'],inp['map']['r'],inp['seed']+j+1,f['free_capacity_cap_seconds'])
    if 'partition'not in z:continue
-   m=dict(id='RECOVERED_FREE',kind='free',r=z['upper_bound'],k=1,reset=True,map=z['partition']);rr=run(inp['ciphertext'],m,inp['A'],inp['seed']+j,h=inp['h'],restarts=f['restarts'],steps=f['steps'],cap=f['cap_seconds']);rr['recovered_map']=m;runs.append(rr)
+   m=dict(id='RECOVERED_FREE',kind='free',r=inp['map']['r'],k=1,reset=True,map=z['partition']);rr=run(inp['ciphertext'],m,inp['A'],inp['seed']+j,h=inp['h'],restarts=f['restarts'],steps=f['steps'],cap=f['cap_seconds']);rr['recovered_map']=m;runs.append(rr)
  else:runs=[run(inp['ciphertext'],inp['map'],inp['A'],inp['seed'],h=inp['h'],restarts=f['restarts'],steps=f['steps'],cap=f['cap_seconds'])]
  return dict(selected=max(runs,key=lambda z:z.get('score',-1e100))if runs else dict(status='NO_PARTITION',score=-1e100),runs=runs)
 def execute():
