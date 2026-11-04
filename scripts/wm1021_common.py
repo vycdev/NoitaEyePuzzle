@@ -28,8 +28,9 @@ TREE = [(i,j,24 if i<3 and j<3 else 2 if i<3 else 20 if i>=6 else
         for i,j in itertools.combinations(range(9),2)]
 GROUPS = [([0,1,2],[28,31,34]),([0,1,2],[64,67,70]),
           ([3,4,5,6,7],[28,31,34,37,40]),([3,8],[65,73]),([5,8],[78,39])]
-PAIRS = [(b,s,bs[j],ss[j],34) for bs,ss in GROUPS
-         for i,(b,s) in enumerate(zip(bs,ss)) for j in range(i+1,len(bs))]
+# Published positions only, never ciphertext or a historical answer. The
+# older969 synthetic34-grid above is not the public eighteen-passage geometry.
+PAIRS = [tuple(r) for r in json.loads((ROOT/'results/marathon75_1018_20261104/STRUCTURE1018.json').read_text())['pairs']]
 def canon(x): return json.dumps(x,sort_keys=True,separators=(',',':'),ensure_ascii=False,allow_nan=False)
 def digest(x): return hashlib.sha256(canon(x).encode()).hexdigest()
 def sha(p): return hashlib.sha256(Path(p).read_bytes()).hexdigest()
