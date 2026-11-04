@@ -15,8 +15,13 @@ def call(tag,consumer,ct,crib,A,N=83,cap=60,domains=None,fixed=None,mode=0,limit
     args+=q
     for b,c in zip(ct,crib):args +=[len(b),len(c),*b,*c]
     ip=G/'inputs'/(tag+'.in');op=G/'outputs'/(tag+'.jsonl')
-    assert not ip.exists()and not op.exists(),tag
-    ip.write_text(' '.join(map(str,args))+'\n')
+    encoded=' '.join(map(str,args))+'\n'
+    if ip.exists()or op.exists():
+        existing=[json.loads(s)for s in(G/'calls1021.jsonl').read_text().splitlines()if json.loads(s)['tag']==tag]
+        assert len(existing)==1 and ip.read_text()==encoded and existing[0]['input_sha256']==sha(ip)and existing[0]['output_sha256']==sha(op),('RESUME_CHANGED_OR_INCOMPLETE',tag)
+        raw=[json.loads(s)for s in op.read_text().splitlines()]
+        return dict(existing[0],reused_after_queue_restart=True),[h for h in raw[:-1]if'q'in h]
+    ip.write_text(encoded)
     cmd=[str(G/binary),str(table or G/f'tables/A{A}.actions')]
     if consumer in ['LDS','ANNEAL','WHOLE']:
         lm=read(R/'PINS1021.json')['pins'].get(f'LM_A{A}')

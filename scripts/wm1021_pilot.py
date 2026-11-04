@@ -5,6 +5,9 @@ from wm1021_search import call
 from concurrent.futures import ThreadPoolExecutor
 
 def batch(jobs):
+    # Identical finite calls; group quick front/wrong checks separately so two
+    # long adapted/null calls can use the two permitted numerical workers.
+    jobs=sorted(jobs,key=lambda j:(not j.get('baseline',False),j['tag'].endswith('_masknull'),j['tag']))
     out=[]
     for start in range(0,len(jobs),2):
         pair=jobs[start:start+2]
@@ -13,7 +16,8 @@ def batch(jobs):
             futures=[ex.submit(call,**j)for j in pair]
             got=[f.result()for f in futures]
         overlaps=read(G/'overlap.json')if(G/'overlap.json').exists()else[]
-        if len(got)==2:overlaps.append(min(x[0]['wall_seconds']for x in got))
+        fresh=[x for x in got if not x[0].get('reused_after_queue_restart')]
+        if len(fresh)==2:overlaps.append(min(x[0]['wall_seconds']for x in fresh))
         write(G/'overlap.json',overlaps)
         out.extend([dict(summary=s,hits=h)for s,h in got])
         clock('stage2_batch_checkpoint',completed=len(out),jobs=len(jobs))
@@ -70,7 +74,7 @@ def run():
                 neg=[]
                 for item in group:
                     p=read(G/'inputs'/(item['tag']+'.json'));n=read(G/'inputs'/(item['tag']+'_null.json'))
-                    for kind,ct in [('wrong',p['ciphertext']),('null',n['ciphertext'])]:
+                    for kind,ct in [('wrong',p['ciphertext']),('masknull',n['ciphertext'])]:
                         if kind=='wrong':
                             cr=p['wrong_parameter_crib']if consumer=='tolerant'else [r[:]for r in cribs(p,consumer,True)]
                             if consumer!='tolerant':
@@ -131,7 +135,7 @@ def grade():
     for sid in read(R/'DESIGNS1021.json')['selected_pilots']:
         for c in ['tolerant','relation','LDS','ANNEAL']:
             pos=[z for z in out if z['design']==sid and z['consumer']==c and z['aware']]
-            negative=[r['summary']for r in rows if r['summary']['tag'].startswith(sid+'_')and'_'+c+'_'in r['summary']['tag']and r['summary']['tag'].endswith(('_wrong','_null'))]
+            negative=[r['summary']for r in rows if r['summary']['tag'].startswith(sid+'_')and'_'+c+'_'in r['summary']['tag']and r['summary']['tag'].endswith(('_wrong','_masknull'))]
             cells.append(dict(design=sid,consumer=c,aware_passes=sum(z['passed']for z in pos),plants=4,
                 unchanged_passes=sum(z['passed']for z in out if z['design']==sid and z['consumer']==c and not z['aware']),
                 negatives_called=len(negative),negative_keys=sum(z['witnesses']for z in negative),negative_caps=sum(z['status']=='UNKNOWN'for z in negative),
