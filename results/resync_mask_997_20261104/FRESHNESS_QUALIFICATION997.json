@@ -1,0 +1,35 @@
+{
+  "label": "STRICT_ID_FRESHNESS_CREDIT_WITHDRAWN",
+  "books": [
+    59796,
+    76909
+  ],
+  "origin": "results/marathon70_990_20261104/SOURCE_FREEZE990.json:candidate_order:30",
+  "origin_semantics": "Unused candidate reservations; no matching prior raw/exact/collapsed text hash or used-source record found in the506-manifest audit.",
+  "affected_fallback_local_indices": [
+    1,
+    3
+  ],
+  "affected_members": [
+    "SPACE_CLOCK_1",
+    "SPACE_CLOCK_3"
+  ],
+  "affected_gate_cases": [
+    "fb_gate_01_0",
+    "fb_gate_01_1",
+    "fb_gate_03_0",
+    "fb_gate_03_1"
+  ],
+  "affected_actual_calls": [
+    "fb_eye_01",
+    "fb_eye_03"
+  ],
+  "affected_actual_results": "Both complete empty domains. Preserve receipts but assign zero owner-gate/search credit under the strict committed-ID rule.",
+  "original_reports_preserved": true,
+  "recovery_measurements_still_exact": true,
+  "gate_or_eye_retries": 0,
+  "remedy": "No replacement cohort and no repeated Eye call for these members. Strong all-ID preplant audit is mandatory for lower-bound completion.",
+  "main_members_affected": 0,
+  "english_fallback_members_affected": 0,
+  "lower_members_affected": 0
+}
