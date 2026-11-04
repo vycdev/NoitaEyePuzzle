@@ -38,10 +38,30 @@ def condition(name,model,a,base,w,width=16384,cap=60):
  rec.update(edited_source_positions=sum(x!=y for b,c in zip(base,text)for x,y in zip(b,c)),source_law='Literal public windows with source-only supplied-key mask conditioning after the24-character shared prefix; forced copies transport the edited source letters. Not continuous natural prose. No recovery answers given to the puzzle consumer.')
  return text,rec
 
-# Exact1025 null builder definitions, rehomed to task-owned paths. It preserves
-# every E1/W1 mask bit, not just the first49 positions.
-nullctx=dict(ROOT=ROOT,G=G,read=read,pin=pin,subprocess=subprocess,collections=collections,itertools=itertools,C=C,L=L,SHAPE=SHAPE,lcp=lcp)
-definitions(ROOT/'scripts/rt1023_nulls.py',['Hit','arr','pattern'],nullctx)
-nullctx['ctx']=nullctx
-definitions(ROOT/'scripts/m76_1025_helpers.py',['make_null'],nullctx)
-make_null=nullctx['make_null']
+# The959 builder accepts extra protected pairs. Use the1025 full-mask kernel
+# and protect all18 declared pairs even when the detector's thresholds omit one.
+nullctx=dict(C=C);definitions(ROOT/'scripts/rt1023_nulls.py',['Hit','arr'],nullctx)
+def make_null(parent,seed):
+ binary=G/'null1032.dylib'
+ if not binary.exists():subprocess.run(['clang++','-O3','-std=c++17','-dynamiclib',str(ROOT/'scripts/m76_1025_null.cpp'),str(ROOT/'scripts/a27_eye947_detect759.cpp'),'-o',str(binary)],check=True)
+ lib=C.CDLL(str(binary));Hit=nullctx['Hit'];arr=nullctx['arr'];lib.discover881.argtypes=[C.c_void_p,C.c_void_p,C.c_int];lib.null759.argtypes=[C.c_void_p]*5+[C.c_uint64]+[C.c_void_p]*3
+ hs=(Hit*4096)();flat=sum(parent,[]);nh=lib.discover881(arr(flat),hs,4096);assert 0<=nh<4096
+ hits=[{k:getattr(h,k)for k in ['i','j','s','t','u','v','d','n','rich','literal']}for h in hs[:nh]]
+ off=[sum(L[:j])for j in range(9)];mask=[0]*1027;fixed=[0]*1027
+ for j,n in enumerate(SHAPE):fixed[off[j]:off[j]+n+1]=[1]*(n+1)
+ spans=[(h['i'],h['s'],h['j'],h['u'],h['n'])for h in hits]+COPIES
+ for j,s,k,t,n in spans:
+  assert pattern(parent[j][s:s+n])==pattern(parent[k][t:t+n])
+  for b,p in [(j,s),(k,t)]:
+   mask[off[b]+p:off[b]+p+n]=[1]*n
+   for z in [p-1,p+n]:
+    if 0<=z<L[b]:fixed[off[b]+z]=1
+ equal=[parent[0][p]==parent[1][p]for p in range(98)]
+ for p,v in enumerate(equal):
+  if v:fixed[p]=fixed[off[1]+p]=1
+ out=arr([0]*1027);perm=arr([0]*83);info=arr([0]*11)
+ rc=lib.null759(arr(flat),arr(mask),arr(fixed),arr(off),arr(L),seed,out,perm,info);assert rc==0,('bounded null construction',seed,rc)
+ child=[list(out[o:o+n])for o,n in zip(off,L)];cf=sum(child,[]);pf=list(perm);free=[p for p in range(1027)if not mask[p]and not fixed[p]]
+ checks=dict(lengths=list(map(len,child))==L,labels=set(cf)==set(range(83)),histograms=all(collections.Counter(x)==collections.Counter(y)for x,y in zip(parent,child)),no_doubles=all(x!=y for row in child for x,y in zip(row,row[1:])),forks=all(lcp(parent[i],parent[j])==lcp(child[i],child[j])for i,j in itertools.combinations(range(9),2)),e1_w1_mask=equal==[child[0][p]==child[1][p]for p in range(98)],fixed=all(not v or x==y for v,x,y in zip(fixed,flat,cf)),permutation=sorted(pf)==list(range(83)),protected_permutation=all(not v or y==pf[x]for v,x,y in zip(mask,flat,cf)),declared18=all(pattern(child[j][s:s+n])==pattern(child[k][t:t+n])for j,s,k,t,n in COPIES),detected_blocks=all(pattern(child[h['i']][h['s']:h['t']])==pattern(child[h['j']][h['u']:h['v']])and h['n']-len(set(child[h['i']][h['s']:h['t']]))==h['rich']and sum(x==y for x,y in zip(child[h['i']][h['s']:h['t']],child[h['j']][h['u']:h['v']]))==h['literal']for h in hits),changed=sum(x!=y for x,y in zip(flat,cf))>=30,changed_free=sum(flat[p]!=cf[p]for p in free)>=max(1,len(free)//10))
+ assert all(checks.values()),checks
+ return child,dict(status='CERTIFIED',seed=seed,checks=checks,blocks=hits,extra_pairs=COPIES,permutation=pf,fixed=fixed,mask=mask,native_info=list(info),changed=sum(x!=y for x,y in zip(flat,cf)),parent_sha256=digest(parent),null_sha256=digest(child),law='959/947/759 plus1025 full-mask kernel and all18 explicitly protected copied pairs; bounded100000 shuffles per body; no mixing guarantee')

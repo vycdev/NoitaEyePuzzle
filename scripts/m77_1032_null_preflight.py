@@ -2,7 +2,7 @@ from m77_1032_source import *
 clock('stage2_null_before');rows=[];faults=[]
 for model in MODELS:
  for i in [0,2]:
-  ans=read(G/f'answers/control_{model}_{i}.json');parent=ans['ct'];child,cert=make_null(parent,1032060000+10*MODELS.index(model)+i)
+  ans=read(G/f'answers/control_{model}_{i}.json');parent=ans['ct'];child,cert=make_null(parent,1032070000+10*MODELS.index(model)+i)
   assert cert['status']=='CERTIFIED'and all(cert['checks'].values());rows.append(dict(model=model,case=i,certificate=cert))
   # Each tested corruption provably changes an invariant, selected by exhaustive
   # one-coordinate/letter checks on the actual exposed parent.
@@ -20,5 +20,5 @@ for model in MODELS:
     if found:break
    assert found,('insensitive null fault',model,kind);changes[kind]=found
   faults.append(dict(model=model,case=i,caught=changes))
-write(R/'NULL_PREFLIGHT1032.json',dict(status='PASS',actual_constructions=rows,answer_changing_invariant_faults=faults,law='Same1025 supplement to959: full parent E1/W1 mask, all36forks, per-body histograms, detected blocks/borders and no doubles. Required published full mask is a separate positive-parent eligibility check.'))
+write(R/'NULL_FULL18_PREFLIGHT1032.json',dict(status='PASS',actual_constructions=rows,answer_changing_invariant_faults=faults,law='Same1025 supplement to959: full parent E1/W1 mask, all36forks, per-body histograms, detected blocks/borders and no doubles. Required published full mask is a separate positive-parent eligibility check.'))
 clock('stage2_null_complete',actual_nulls=len(rows),invariant_faults=12)

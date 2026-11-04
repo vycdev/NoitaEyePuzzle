@@ -1,0 +1,137 @@
+{
+  "books": [
+    {
+      "A": 27,
+      "book": 56600,
+      "characters": 1452667,
+      "collapsed_sha256": "80a4bf6feaf67184a41485558b2129bbec93573ee474b318a003be54095c9022",
+      "normalized_sha256": "eef7b4d6c0836901b12fddfc7d2541f027fcd194ff2c2935e2936aff285f5c0a",
+      "raw_sha256": "cdd499ba9bc37af524790fec7918bfbb8c3fee674399bcdde33c860d5e82b399",
+      "role": "pilot",
+      "title": "Lewis Arundel; Or, The Railroad Of Life",
+      "token_collapsed_sha256": "ef4a208069e90af53a4a8819f6af96b5402b12c5fe3aa5c321376987e0c53ea9",
+      "url": "https://www.gutenberg.org/cache/epub/56600/pg56600.txt"
+    },
+    {
+      "A": 27,
+      "book": 56601,
+      "characters": 470342,
+      "collapsed_sha256": "1bf66f43fe3ee2004aedc104cfb3f42dd1a780e965eb8ce3f0c52379ee5b6b48",
+      "normalized_sha256": "2147f832023b7c3535676e25679b4d4fdf13f566a9b1fef454d6bceeecda827b",
+      "raw_sha256": "b9998df5390df3acbc739ce58d30e35c9b606c6af3bb9e4395f15609c98179e6",
+      "role": "pilot",
+      "title": "A Text-book of Tanning",
+      "token_collapsed_sha256": "a24cdfa8af9176fd381f7a6c27b6c8ea5812ecfb8cdc53b306fe8aac6ca7b7a4",
+      "url": "https://www.gutenberg.org/cache/epub/56601/pg56601.txt"
+    },
+    {
+      "A": 30,
+      "book": 55937,
+      "characters": 216453,
+      "collapsed_sha256": "c7d99c620e114917d35aed645d188dd7341d0f665f208ccaa0d935430f96e367",
+      "normalized_sha256": "61272a2656f77f46c49b8c2ddb8cd964dea3903c8135f92631ef3539ddf85d58",
+      "raw_sha256": "091b1cae67e3faa8462e8df47e22fbcc034eb157995a778eb0ca9769d05cf15a",
+      "role": "pilot",
+      "title": "Satuja ja tarinoita V",
+      "token_collapsed_sha256": "e0ef1250cf090be51d70a2833992e7550920a666dd6161d17cd0f2a21025e8b7",
+      "url": "https://www.gutenberg.org/cache/epub/55937/pg55937.txt"
+    },
+    {
+      "A": 30,
+      "book": 50517,
+      "characters": 407482,
+      "collapsed_sha256": "b1a360dc8ae59d317fb25134513be6237911308fb152e828a4a82356aa0d63e1",
+      "normalized_sha256": "aad4ea3f997ec640a95a621a2f29e2e112b61b5c66d671915a01bc6556021546",
+      "raw_sha256": "de5cd407ab5dc8998bb5de7a128a534c87a2ad836251b2fe085bea8bc80e094a",
+      "role": "pilot",
+      "title": "Kalulu: prinssi, kuningas ja orja. Kertomus Keski-Afrikasta",
+      "token_collapsed_sha256": "6aac95ea6a7a80396d63badd312cefbce1dc166984eac8cb8efb09e5a75b9337",
+      "url": "https://www.gutenberg.org/cache/epub/50517/pg50517.txt"
+    }
+  ],
+  "candidates": [
+    "PRETURN",
+    "RESERVEWEAVE"
+  ],
+  "cases_per_candidate": 4,
+  "consumer": {
+    "baseline": "Same correct151-letter crib and each matched parent/null under unmodified A4, one second exact search arm0; any cap unresolved. Diagnostic only, not the candidate solver.",
+    "binary": {
+      "bytes": 97200,
+      "path": "/Users/vycdev/code/NoitaEyePuzzle/results/marathon77_1032_20261104/generated/engine",
+      "sha256": "1a2e23137b10e24e0326d3819d84c62531e14c7069d830709989cf0b9921fa52"
+    },
+    "null_rule": "All four null calls must finish EMPTY, zero physical witnesses, for admission; UNKNOWN is unresolved, never rejection.",
+    "owner_success": "At least3/4 REQUIRED-STRUCTURE cases:>=98% correct source text, every difference certified by two complete legal keys for exactly the same ciphertext, all nine bodies re-encrypt exactly; all four matched nulls exhaust empty. Exact text is the trivial class. Ordinary-source fallback successes get zero owner-power credit.",
+    "portfolio": "P1 ANNEAL12seconds then LDS48seconds unless a complete witness was already returned; first witness; all A² keywords and free naming;151 correct opening letters; no whole text or key given",
+    "witness_limit": 1
+  },
+  "diagnostic_fallback": "A failed bounded source construction is NOT a valid required-structure plant. For that same case only, decode its original ordinary public-window source and one matched null as a diagnostic, with zero owner-power credit. This separate finite decode test shows whether changing a rule kills even correct cribs on synthetic parents/nulls; it cannot admit a gate. No replacement positive is counted.",
+  "implementation": {
+    "a27_eye947_detect759.cpp": "8b352a22510afdadfcfeefa0d87b38b6192b992d61a8f09d5d3282515674c772",
+    "hy1019_engine.cpp": "3b94dd5561a6472b01b14231f11e7d1a17d03b77e24ab5e87c9469f9b9f0a1c6",
+    "m76_1025_null.cpp": "1cae0a7d01c05f4584eb0907ab1b7f2c4ad6fa2a56006a5a7ee6c4abbc4d3ad2",
+    "m77_1032_common.py": "66f2d4a9f5376a16effda7ad62af98520300aaa3c04e873b27a3b9d126b87a06",
+    "m77_1032_models.py": "71626095af5733f7cc51f40544557f1fa2c1adb5b47ebf2bc8312a23be54e54f",
+    "m77_1032_pilot.py": "0a6c8230c728494777c9e5e79b6901c8c30313288ccbfe2aa4a13efa33f6eb61",
+    "m77_1032_source.cpp": "f4f989d0ec287b093bec3a86d9857aea268d2fa1fbb2a7525171e5fa8fc7c05b",
+    "m77_1032_source.py": "c0cebed4f49060353043cd836410eb2fd60c57ea28a49a8ce94a90cc27f617da"
+  },
+  "key_seeds": "1032200000+100*candidate_index+i",
+  "negative_readability": "Zero legal returned null keys is stricter than a language threshold; any returned key blocks admission.",
+  "null_binary": {
+    "bytes": 52800,
+    "path": "/Users/vycdev/code/NoitaEyePuzzle/results/marathon77_1032_20261104/generated/null1032.dylib",
+    "sha256": "05e7c553f033d01f1c528822ff777b99fcbff424ac5c73dacb684db34d972dc1"
+  },
+  "null_seeds": "1032300000+100*candidate_index+i",
+  "research_stop_minutes": 150,
+  "sealing": "All candidate and baseline outputs sealed for the entire cohort before evaluator answer-file reads. Procedural separation within one executor; no OS/human independence claimed.",
+  "search_seeds": "1032400000+100*candidate_index+i",
+  "source_binary": {
+    "bytes": 57432,
+    "path": "/Users/vycdev/code/NoitaEyePuzzle/results/marathon77_1032_20261104/generated/source",
+    "sha256": "a022065d367f2de41115e21189e575060d285eb90277a57cf450bedb7c1f95b0"
+  },
+  "source_construction": {
+    "cap_seconds": 60,
+    "law": "Use the public-window36fork/18copied34-letter source, then supplied-key source-only mask conditioning. Keep original24-letter common prose prefix. Require the full98-bit E1/W1 equality mask from959 metadata, all36forks, all18 shifted blocks, all83labels and no doubles. Disclose every changed source coordinate. One attempt per fixed case, no redraw, no wider followup.",
+    "local_pairs": 12,
+    "width": 131072
+  },
+  "source_seeds": "1032100000+100*candidate_index+i",
+  "status": "FROZEN_BEFORE_FOUR_CASE_COHORT",
+  "tables": [
+    {
+      "bytes": 1633689,
+      "path": "/Users/vycdev/code/NoitaEyePuzzle/results/marathon77_1032_20261104/generated/PRETURN_N83_A27_normal.actions",
+      "sha256": "e4854545c57994849cc0bb8b6cc2a879bde9a7e5587e53888c5637e1f052e0b8"
+    },
+    {
+      "bytes": 2241000,
+      "path": "/Users/vycdev/code/NoitaEyePuzzle/results/marathon77_1032_20261104/generated/PRETURN_N83_A30_normal.actions",
+      "sha256": "2722fb07f0aec08add1cd751ad3734cbc4b136a595df5701c126b9e1d0ea1158"
+    },
+    {
+      "bytes": 1633689,
+      "path": "/Users/vycdev/code/NoitaEyePuzzle/results/marathon77_1032_20261104/generated/RESERVEWEAVE_N83_A27_normal.actions",
+      "sha256": "0c6266096b995bcf39e4fdf59852806f72dbb7d4f8bb774344c7d598aa60ee59"
+    },
+    {
+      "bytes": 2241000,
+      "path": "/Users/vycdev/code/NoitaEyePuzzle/results/marathon77_1032_20261104/generated/RESERVEWEAVE_N83_A30_normal.actions",
+      "sha256": "d60d5ef6b450020660610127fc03e7115721a3116928ba392fa0805ac27de799"
+    },
+    {
+      "bytes": 1633689,
+      "path": "/Users/vycdev/code/NoitaEyePuzzle/results/marathon77_1032_20261104/generated/BASE_N83_A27_normal.actions",
+      "sha256": "9df03d0cdd31a1a15722ddf5a24e7bd8c081f99ab08e05b29d424e6cf3ed7824"
+    },
+    {
+      "bytes": 2241000,
+      "path": "/Users/vycdev/code/NoitaEyePuzzle/results/marathon77_1032_20261104/generated/BASE_N83_A30_normal.actions",
+      "sha256": "ba1da87b3fc157f9a686cb42675c28ba1cc1f4f707ab79d6d247939c52abc9f0"
+    }
+  ],
+  "utc": "2026-11-04T22:36:08.902261+00:00"
+}
