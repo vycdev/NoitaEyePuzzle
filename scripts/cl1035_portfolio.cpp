@@ -282,7 +282,7 @@ void portfolio(){
  if(fault==7){auto it=find_if(roots.begin(),roots.end(),[](const Root&r){return r.id==skip;});if(it!=roots.end())roots.erase(it);}
  // Finite P1 controls complete every saved root with exact LDS; no language pruning.
  if(saved==5){
-  for(auto&r:roots){copy(r.key.begin(),r.key.end(),w);arm=3;anneal_stop=min(cap,seconds()+.001);anneal(r.state);arm=1;
+  for(auto&r:roots){copy(r.key.begin(),r.key.end(),w);if(repair_enabled){slice(r,min(cap,seconds()+.001));if(r.initialized&&r.labels.size()>=2)repair(r);}else{arm=3;anneal_stop=min(cap,seconds()+.001);anneal(r.state);}arm=1;
    for(int d=0;d<=N;d++){discrepancy_budget=d;budget_cut=false;dfs(r.state);if(stopped||limited||!budget_cut)break;}if(stopped||limited)break;}
   arm=saved;return;
  }
@@ -315,6 +315,6 @@ int main(int argc,char**argv){
  }
  if(fault==3)for(int a=0;a<A;a++)for(int v=0;v<base;v++)swap(pull[a][v][0],pull[a][v][1]);
  started=chrono::steady_clock::now();if(arm==4||arm==5)portfolio();else keyword(0);
- cout<<"{\"portfolio_roots\":[";for(size_t j=0;j<roots.size();j++){auto&r=roots[j];cout<<(j?",":"")<<"{\"id\":"<<r.id<<",\"forced\":"<<r.forced<<",\"slices\":"<<r.slices<<",\"evaluations\":"<<r.evaluations<<",\"seconds\":"<<r.charged<<"}";}cout<<"],\"root_record\":true}\n";
+ cout<<"{\"portfolio_roots\":[";for(size_t j=0;j<roots.size();j++){auto&r=roots[j];cout<<(j?",":"")<<"{\"id\":"<<r.id<<",\"forced\":"<<r.forced<<",\"slices\":"<<r.slices<<",\"evaluations\":"<<r.evaluations<<",\"seconds\":"<<r.charged<<",\"repairs\":"<<r.repairs<<",\"best_depth\":"<<r.best.depth<<",\"best_fitness\":"<<r.best.fitness<<"}";}cout<<"],\"root_record\":true}\n";
  cout<<"{\"summary\":true,\"words\":"<<words<<",\"nodes\":"<<nodes<<",\"branches\":"<<branches<<",\"prefix_rejected\":"<<prefixreject<<",\"hits\":"<<hits<<",\"legal_keywords\":"<<legalwords.size()<<",\"exhaustive\":"<<(!stopped&&!limited?"true":"false")<<",\"status\":\""<<(stopped?"UNKNOWN":limited?"WITNESS_LIMIT":hits?"EXHAUSTIVE":"EMPTY")<<"\",\"seconds\":"<<seconds()<<",\"stream_hash\":"<<stream_hash<<",\"language_evaluations\":"<<language_evaluations<<",\"naming_keywords\":"<<naming_keywords<<",\"roots_after_prefix\":"<<roots_after_prefix<<",\"propagated_branch_nodes\":"<<roots_after_propagation<<",\"physical_finishes\":"<<physical_finishes<<",\"discrepancy_budget\":"<<discrepancy_budget<<",\"anneal_evaluations\":"<<anneal_evaluations<<",\"anneal_accepted\":"<<anneal_accepted<<",\"anneal_restarts\":"<<anneal_restarts<<",\"anneal_seconds\":"<<anneal_seconds<<",\"lds_seconds\":"<<lds_seconds<<",\"best_fitness\":"<<best_fitness<<",\"repair_enabled\":"<<(repair_enabled?"true":"false")<<",\"repairs\":"<<repairs<<",\"repair_proposals\":"<<repair_proposals<<",\"repair_improvements\":"<<repair_improvements<<",\"repair_forced_violations\":"<<repair_forced_violations<<",\"best_depth\":"<<best_depth<<",\"best_logp\":"<<best_logp<<",\"best_q\":[";for(int y=0;y<N;y++)cout<<(y?",":"")<<preferred[y];cout<<"]}\n";
 }

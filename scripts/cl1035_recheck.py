@@ -24,6 +24,7 @@ def run():
    return dict(rung=rung,entry=j,kind=r['kind'],survivors=r['surviving_keyword_count'],root_census=x,full_solver=dead)
   with ThreadPoolExecutor(max_workers=2)as pool:checks=list(pool.map(check,sample))
   allchecks.extend(checks);clock('stage1_independent_rung',rung=rung,checks=len(checks))
- write(R/'INDEPENDENT1035.json',dict(status='PASS',source=pin(ROOT/'scripts/cl1035_independent.cpp'),binary=pin(G/'independent_census'),parent_source=pin(ROOT/'scripts/clrt992_engine.cpp'),checks=allchecks,dead_full_solver_checks=sum(x['full_solver']is not None for x in allchecks),survivor_census_checks=sum(x['survivors']>0 for x in allchecks),qualification='992body propagation unchanged;independent simultaneous-frontier intersection for exact necessary-condition census;survival does not assert complete-key existence'))
+ write(G/'INDEPENDENT_CHECKS1035.json',allchecks)
+ write(R/'INDEPENDENT1035.json',dict(status='PASS',full_checks=pin(G/'INDEPENDENT_CHECKS1035.json'),source=pin(ROOT/'scripts/cl1035_independent.cpp'),binary=pin(G/'independent_census'),parent_source=pin(ROOT/'scripts/clrt992_engine.cpp'),checked_entries=len(allchecks),dead_full_solver_checks=sum(x['full_solver']is not None for x in allchecks),survivor_census_checks=sum(x['survivors']>0 for x in allchecks),qualification='992body propagation unchanged;independent simultaneous-frontier intersection for exact necessary-condition census;survival does not assert complete-key existence'))
  clock('stage1_complete',checks=len(allchecks),l_eye=f['l_eye'])
 if __name__=='__main__':run()

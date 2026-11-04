@@ -46,8 +46,9 @@ def main():
    text=re.split(r'\*\*\* START OF[^\n]*\n',text,flags=re.I,maxsplit=1)[-1];text=re.split(r'\*\*\* END OF',text,flags=re.I,maxsplit=1)[0]
    text=unicodedata.normalize('NFKD',text.lower());text=''.join(c for c in text if not unicodedata.combining(c));text=re.sub('[^a-z ]',' ',text);text=re.sub(' +',' ',text).strip()
    assert len(text)>20000
+   historical_hashes=set(read(G/'reservation_inventory.json')['hashes']);assert hashlib.sha256(text.encode()).hexdigest()not in historical_hashes and hashlib.sha256(text.replace(' ','').encode()).hexdigest()not in historical_hashes and hashlib.sha256(raw).hexdigest()not in historical_hashes
    np=G/f'books/A27_{bid}.txt';np.write_text(text);title=re.search(r'^Title:\s*(.+)$',header,re.M)
-   books.append(dict(book=bid,title=title.group(1).strip()if title else'',url=url,role='fresh_gate_only',raw_sha256=sha(rawp),normalized_sha256=sha(np),characters=len(text)))
+   books.append(dict(book=bid,title=title.group(1).strip()if title else'',url=url,role='fresh_gate_only',raw_sha256=sha(rawp),normalized_sha256=sha(np),collapsed_sha256=hashlib.sha256(text.replace(' ','').encode()).hexdigest(),characters=len(text)))
    if len(books)==4:break
   except Exception as e:attempts.append(dict(book=bid,error=str(e)))
  assert len(books)==4,('FRESH_ENGLISH_FETCH',attempts)
