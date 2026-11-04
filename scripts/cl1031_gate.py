@@ -40,7 +40,9 @@ def refresh():
  initial=old['book_mentions'];allmentions=initial+mentions
  allowed=['cl_language_1027_','cl_census_anneal_1030_','cl_ladder_1031_']
  bad=[m for m in allmentions if 56400<=m['book']<=56403 and not any(s in m['path']for s in allowed)]
- assert not bad,('EXTERNAL_GATE_BOOK_COLLISION',bad)
+ if bad:
+  write(R/'GATE_FRESHNESS1031.json',dict(status='BLOCKED_EXTERNAL_BOOK_COLLISION',collisions=bad,changed_metadata=changes,gate_plants_generated=0,reason='The fixed gate books have an external use/reservation that is not one of the owner-authorized1027/1030transfers.'))
+  raise RuntimeError('EXTERNAL_GATE_BOOK_COLLISION')
  assert read(ROOT/'results/cl_census_anneal_1030_20261104/GATE1030.json')['owner_gate_calls']==0
  books=old['reserved_gate_books']
  for b in books:

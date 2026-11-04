@@ -29,3 +29,5 @@ Stage 2 is sealed: **151 letters passes 5/6 exact**, and the 16-letter per-body 
 |16|27, 3, 1, 3, 20, 1|2/6|
 
 All five failed calls received slices at every surviving root; post-seal physical score/depth anatomy is preserved without retuning or regrading. The complete 1,534-entry census list and CENSUS_PROTOCOL1031 are frozen before any Eye read.
+
+Stage 3 completes the frozen nulls-first census at R*=151: Eye **1534 dead / 0 alive**; null **1534 dead / 0 alive**. All 50 independent 992 checks are EMPTY, with no keys or caps. The 151-letter menu is **CL_LEGALITY_EMPTY** at R* and every componentwise extension. Fisher p=1 is report-only; related entries and conditioned nulls are not independent samples. This repeats step 1030's parent menu, with fresh null seeds, and adds no family coverage. No naming, fitting or language calls occurred.
