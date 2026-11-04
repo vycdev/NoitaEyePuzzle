@@ -29,5 +29,19 @@ power=read(R/'POWER1030.json');seal=read(R/'POWER_OUTPUT_SEAL1030.json');assert 
 for r in power['grades']:
  p=historical(r['summary']['input']['path']);ans=read(H981/f'answers/ladder2_{r["plant"]}.json');truth=ans['source']['plaintext'];out=records(Path(r['summary']['output']['path']))[:-1];correct=max([sum(a==b for x,y in zip(h['text'],truth)for a,b in zip(x,y))for h in out]or[0]);assert r['correct']==correct;assert r['passed']==(correct>=math.ceil(.98*1027)and bool(out))
 for a in[2,3]:assert power['per_arm'][str(a)]==sum(r['passed']for r in power['grades']if r['arm']==a)
-write(R/'RECOUNT1030.json',dict(status='PASS',primary_calls=sum(map(len,streams.values())),by_stream={k:len(v)for k,v in streams.items()},emitted_witnesses=witnesses,independently_reencrypted_characters=chars,native_reported_seconds=native_seconds,total_keywords_visited=total_keywords,census_entries=len(actual),independent_empty=100,power_grades_reconstructed=8,root_census_has_no_key_output=True,all_input_output_hashes_verified=True,outputs_manifest_sha256=hashlib.sha256(json.dumps(all_outputs,sort_keys=True).encode()).hexdigest()))
+# Fresh full-domain/gate inputs are regenerated from pinned source laws and seeds.
+from cl1030_sources import plant_text
+fresh_grades=0;seed_replays=0
+for fname in ['FULL_DOMAIN_PILOT1030.json','GATE1030.json']:
+ fp=R/fname
+ if not fp.exists():continue
+ result=read(fp)
+ for r in result.get('grades',[]):
+  pp=read(r['packet']['path']);out=records(Path(r['summary']['output']['path']))[:-1]
+  if r['kind']=='positive':
+   ans=read(G/f'answers/{r["name"]}.json');truth=ans['text'];correct=max([sum(a==b for x,y in zip(h['text'],truth)for a,b in zip(x,y))for h in out]or[0]);assert correct==r['correct'];assert r['passed']==(correct>=math.ceil(.98*1027)and bool(out))
+   text,source=plant_text(ans['source']['book'],27,r['seed']);rng=random.Random(r['seed']+100);w=[rng.randrange(27)for _ in range(4)];q=list(range(83));rng.shuffle(q);assert text==truth and source==ans['source'] and w==ans['w'] and q==ans['q'];assert encrypt(text,w,q)==pp['ct'] and [b[:n]for b,n in zip(text,SHAPE)]==pp['cr'];seed_replays+=1
+  else:assert r['passed']==(not out and r['summary']['status']in['EMPTY','UNKNOWN'])
+  fresh_grades+=1
+write(R/'RECOUNT1030.json',dict(status='PASS',primary_calls=sum(map(len,streams.values())),by_stream={k:len(v)for k,v in streams.items()},emitted_witnesses=witnesses,independently_reencrypted_characters=chars,native_reported_seconds=native_seconds,total_keywords_visited=total_keywords,census_entries=len(actual),independent_empty=100,power_grades_reconstructed=8,fresh_grades_reconstructed=fresh_grades,fresh_input_seed_replays=seed_replays,root_census_has_no_key_output=True,all_input_output_hashes_verified=True,outputs_manifest_sha256=hashlib.sha256(json.dumps(all_outputs,sort_keys=True).encode()).hexdigest()))
 clock('closeout_recount_complete',calls=sum(map(len,streams.values())),witnesses=witnesses,reencrypted_characters=chars)

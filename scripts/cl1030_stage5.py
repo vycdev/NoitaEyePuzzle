@@ -69,7 +69,7 @@ def frozen(which):
    for j,index in enumerate(wrong[i]):
     name=f'gate_wrong{i}_{j}';wrongcr=[[ALPH.index(c)for c in s]for s in entries[index]['prefixes']];assert wrongcr!=cr;write(G/f'{name}_packet.json',default(ct,wrongcr));calls.append(dict(name=name,kind='wrong',plant=i,seed=1030540000+10*i+j,menu_index=index,packet=pin(G/f'{name}_packet.json')))
    child,cert=null(ct,1030530000+i);name=f'gate_null{i}';write(G/f'{name}_certificate.json',cert);write(G/f'{name}_packet.json',default(child,cr));calls.append(dict(name=name,kind='null',plant=i,seed=1030550000+i,certificate=pin(G/f'{name}_certificate.json'),packet=pin(G/f'{name}_packet.json')))
- calls.sort(key=lambda r:r['kind']!='positive');write(R/('FULL_DOMAIN_INPUT_SEAL1030.json'if which=='full'else'OWNER_GATE_INPUT_SEAL1030.json'),dict(utc=datetime.datetime.now(datetime.timezone.utc).isoformat(),before_solving=True,protocol=pin(R/('FULL_DOMAIN_PROTOCOL1030.json'if which=='full'else'OWNER_GATE_PROTOCOL1030.json')),calls=calls))
+ calls.sort(key=lambda r:r['kind']!='positive');write(R/('FULL_DOMAIN_INPUT_SEAL1030.json'if which=='full'else'OWNER_GATE_INPUT_SEAL1030.json'),dict(utc=datetime.datetime.now(datetime.timezone.utc).isoformat(),before_solving=True,answer_commitments=[pin(G/f'answers/{r["name"]}.json')for r in calls if r['kind']=='positive'],protocol=pin(R/('FULL_DOMAIN_PROTOCOL1030.json'if which=='full'else'OWNER_GATE_PROTOCOL1030.json')),calls=calls))
  clock('stage5_'+which+'_inputs_sealed',calls=len(calls))
 
 def run(which):
