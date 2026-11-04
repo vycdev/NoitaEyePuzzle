@@ -5,12 +5,17 @@ from fw1009_continue import ladder,hit_stop
 
 def prepare():
  clock('kanteletar_addendum_prepare_before');assert elapsed()+40*60+1500<12000
+ paths=[OG/'source_specs.json',OG/'windows_KANTELETAR_R2_30.json',OG/'windows_KAL_FI_R1_27.json',ROOT/'results/marathon72_1002_20261104/generated/windows_KAL_EN_R0_27.json',ROOT/'results/marathon72_1002_20261104/generated/windows_KAL_EN_R0_30.json',ROOT/'results/marathon72_1002_20261104/PRICE1002.json']
+ write(R/'INPUTS1009.json',dict(utc=datetime.datetime.now(datetime.timezone.utc).isoformat(),before_addendum_count_or_full_package=True,files=[dict(path=str(p.relative_to(ROOT)),bytes=p.stat().st_size,sha256=sha(p))for p in paths]))
  a=next(a for a in read(OLD/'MENU1004.json')['arms']if a['arm']=='KANTELETAR_R2_A30');rows=read(OG/'windows_KANTELETAR_R2_30.json');base=read(OG/'menu_KANTELETAR_R2_A30.json');real=[]
  for rank,e in enumerate(stream_unique(rows),1):
   if rank<=7607:continue
   e.update(id=f'KANTELETAR_R2_A30:{rank}',source='KANTELETAR',representation='R2',A=30,kind='real',rank=rank);real.append(e)
  assert len(real)==6649 and real[-1]['rank']==14256
- dec=[d1_entry(e,30,1009100000+e['rank'])for e in real];need=math.ceil(len(real)/10);D2=[];old={tuple(e['prefixes'])for e in base['D2']};seen={tuple(e['prefixes'])for e in real+dec}
+ dec=[];forbidden={tuple(e['prefixes'])for e in real}
+ for e in real:
+  d=d1_entry(e,30,1009100000+e['rank'],forbidden);dec.append(d);forbidden.add(tuple(d['prefixes']))
+ need=math.ceil(len(real)/10);D2=[];old={tuple(e['prefixes'])for e in base['D2']};seen={tuple(e['prefixes'])for e in real+dec}
  for rank,e in enumerate(stream_unique(read(ROOT/'results/marathon72_1002_20261104/generated/windows_KAL_EN_R0_30.json')),1):
   if rank<=1000 or tuple(e['prefixes'])in old|seen:continue
   e.update(id=f'D2:KANTELETAR_REMAINDER:{rank}',source='KAL_EN',representation='R0',A=30,kind='D2',rank=rank);D2.append(e)
@@ -21,7 +26,7 @@ def prepare():
  doc=dict(before_eye_output=True,arm='KANTELETAR_R2_A30_REMAINDER',parent_arm=a['arm'],model=a['model'],A=30,representation='R2',shape=a['shape'],ranks=[7608,14256],real=len(real),D1=len(dec),D2=len(D2),menu_path=str(mp.relative_to(ROOT)),menu_sha256=sha(mp),cap_rule_sha256=sha(OLD/'CAPS1004.json'),consumer_sha256=sha(G/'engine30'),gate_sha256=sha(OLD/'GATE1004.json'),completed_nulls=dict(calls=8400,keys=0,caps=0,logical_seal_sha256=sha(OG/'EYE_KANTELETAR_R2_A30_logical.json'),certificates_sha256=sha(OLD/'EYE_NULL_CERTS_KANTELETAR_R2_A30_1004.json')),order='real canonical rank, D1 parent order, D2 KAL_EN R0 rank>1000 excluding previous D2',stop='Any legal key: independent physical reencryption, stop all further Eye runs; null/decoy key means consumer loose; unresolvedcap UNKNOWN',eye_cap_seconds=1800,gate_credit='Reuse identical1004 consumer/alphabet/representation/shape/cap gate, four exact plants',seeds='D1=1009100000+canonicalrank; original completednullseeds unchanged',submitted=False)
  write(R/'KANTELETAR_ADDENDUM1009.json',doc);clock('kanteletar_addendum_prepare_checkpoint',real=len(real),D2=len(D2))
 def run():
- clock('kanteletar_addendum_run_before');assert not(R/'EYE_HIT1009.json').exists();d=read(R/'KANTELETAR_ADDENDUM1009.json');assert read(R/'KANTELETAR_PUSHED1009.json')['pushed'];assert sha(ROOT/d['menu_path'])==d['menu_sha256'];m=read(ROOT/d['menu_path']);ct=read(G/'EYE_INPUT.json')['ciphertext'];a=dict(arm=d['arm'],model=d['model'],A=30);rows=[];spent=0
+ clock('kanteletar_addendum_run_before');assert not(R/'EYE_HIT1009.json').exists();d=read(R/'KANTELETAR_ADDENDUM1009.json');pushed=read(R/'KANTELETAR_PUSHED1009.json');assert pushed['pushed']and pushed['protocol_sha256']==sha(R/'KANTELETAR_ADDENDUM1009.json');assert sha(ROOT/d['menu_path'])==d['menu_sha256'];m=read(ROOT/d['menu_path']);ct=read(G/'EYE_INPUT.json')['ciphertext'];a=dict(arm=d['arm'],model=d['model'],A=30);rows=[];spent=0
  for kind in ['real','D1','D2']:
   for k,e in enumerate(m[kind]):
    if spent+62>=1800 or elapsed()+60+1500>=12000:break

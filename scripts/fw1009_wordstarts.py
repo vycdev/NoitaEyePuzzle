@@ -1,7 +1,8 @@
 """All raw Finnish word starts, retaining1002 sections, maps, tree and tiers."""
 from fw1009_common import *
 from fw1009_extract import segments,normalized_map
-from fw1009_tree import census,prefix,all_count,tuples
+from fw1009_tree import prefix,all_count,tuples
+from fw1009_ordered import census,oracle
 from fw1009_tree_recount import census as independent
 import bisect
 
@@ -37,7 +38,7 @@ def contiguous_entries(rows):
  return out
 
 def main():
- clock('stage2_before');assert not(R/'EYE_HIT1009.json').exists()
+ clock('stage2_before');oracle();assert not(R/'EYE_HIT1009.json').exists()
  specs=[s for s in read(OG/'source_specs.json')if s['id']in ['KAL_FI','KANTELETAR']];stats=[];started=time.monotonic();pilot=None
  for s in specs:
   source_start=time.monotonic()
@@ -53,7 +54,7 @@ def main():
     old=set()
     for a in read(OLD/'MENU1004.json')['arms']:
      if a['A']==A:
-      m=read(OG/f'menu_{a["arm"]}.json');old.update(tuple(e['prefixes'])for e in m['real'])
+      m=read(OG/f'menu_{a["arm"]}.json');old.update(tuple(e['prefixes'])for es in m.values()for e in es)
     fresh=[e for e in es if tuple(e['prefixes'])not in old]
     for i,e in enumerate(fresh,1):e.update(id=f'WS_{s["id"]}_{rep}_A{A}:{i}',source=s['id'],representation=rep,A=A,kind='real',rank=i)
     mp=G/f'contiguous_{s["id"]}_{rep}_{A}.json';write(mp,fresh)
