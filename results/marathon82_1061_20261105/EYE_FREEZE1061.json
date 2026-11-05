@@ -1,0 +1,294 @@
+{
+  "acceptance": "Raw null legal emissions block that model. Any readable Eye text stops immediately and is quoted exactly. Eye0/null0 supplies no contrast or SIGNAL.",
+  "alphabet": "abcdefghijklmnopqrstuvwxyz ",
+  "binary": {
+    "bytes": 56616,
+    "path": "results/marathon82_1061_20261105/generated/engine",
+    "sha256": "7de74fead4924547a449404c5e58d9bea26cb3b87b5ec2b7b980797fd84d78d8"
+  },
+  "canonical_domains": {
+    "RAIL3": 53784,
+    "SD_SWAP": 60507
+  },
+  "code": [
+    {
+      "bytes": 3080,
+      "path": "scripts/m82_1061_common.py",
+      "sha256": "243e7b4cd04515eaa8c9452d36a7f132ed8b4986e1020dc5118a162ea9277ae9"
+    },
+    {
+      "bytes": 10032,
+      "path": "scripts/m82_1061_models.py",
+      "sha256": "330748ba6447ce9cfe5ceb7a9bf326cbed02260ce7dd254e50f98f49444f64fa"
+    },
+    {
+      "bytes": 2528,
+      "path": "scripts/m82_1061_deck.py",
+      "sha256": "34deb1d76d068f3e099b87f0d8e8f4a49f3974b388f7b1de14cf05ae29541873"
+    },
+    {
+      "bytes": 5108,
+      "path": "scripts/m82_1061_engine.cpp",
+      "sha256": "3cf354741fa37217691b692f5b5275aa820b85feeffc56d2f1933038e9723969"
+    },
+    {
+      "bytes": 3869,
+      "path": "scripts/m82_1061_source.py",
+      "sha256": "32838ba01b2589f9aff9c19dad4b1f81b4629bac4b55007ba5e9adcb2c389cbe"
+    },
+    {
+      "bytes": 2514,
+      "path": "scripts/m82_1061_oracle.py",
+      "sha256": "7b454c536bfb417f9007fdb0a7d81dcf19817b08841d0803e909ffe32ee7d856"
+    },
+    {
+      "bytes": 3270,
+      "path": "scripts/m82_1061_nulls.py",
+      "sha256": "fa7a55e1f98f2a350d0924e100964039e3544a2099da9d93c555d0b60eb2c77a"
+    },
+    {
+      "bytes": 5963,
+      "path": "scripts/m82_1061_campaign.py",
+      "sha256": "b074a964e9fdc773475b3249b65754576c19e6e36dfa5be9e1cf2fbfe5b13832"
+    },
+    {
+      "bytes": 3530,
+      "path": "scripts/m82_1061_readability.py",
+      "sha256": "2aa07f762dc25f7f3e90744ccf028d8ea517947ea8b87e8d59e31b0b4ce80f4b"
+    },
+    {
+      "bytes": 3006,
+      "path": "scripts/m82_1061_check.py",
+      "sha256": "2f8596c9dbdfc8492ab9988464bcc2cd835c5338a365ec08427b42194a7bba7c"
+    },
+    {
+      "bytes": 2421,
+      "path": "scripts/m82_1061_independent.cpp",
+      "sha256": "a42825f0f070919a18ed8c99b019cffb6233a2edd042382a9fb480e11e52736a"
+    }
+  ],
+  "controller": {
+    "bytes": 8238,
+    "path": "scripts/m82_1061_eye.py",
+    "sha256": "59fb3c87323b1170f14fef22520fc231daa4bdfe4fed4334e8ddcb6add455ff9"
+  },
+  "drop_c0": true,
+  "forecasts": {
+    "FOLD4": {
+      "charged_machine_seconds": 0.08338558202376589,
+      "forecast_parent_plus4nulls_seconds": 5.4169279101188295,
+      "forecast_rule": "Twice measured five-call time plus5seconds setup; heuristic forecast,not a worst-case bound.",
+      "keys": 1,
+      "model": "FOLD4",
+      "one_worker_seconds": 0.04611066699726507,
+      "shards": [
+        {
+          "command": [
+            "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/marathon82_1061_20261105/generated/engine",
+            "0",
+            "83",
+            "27",
+            "0",
+            "0",
+            "2"
+          ],
+          "output": {
+            "bytes": 150,
+            "path": "results/marathon82_1061_20261105/generated/outputs/price_FOLD4_0.json",
+            "sha256": "798cceb83ae20040941e3ae8aa6f99939ac7938a86265a4f10019c11097415cd"
+          }
+        },
+        {
+          "command": [
+            "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/marathon82_1061_20261105/generated/engine",
+            "0",
+            "83",
+            "27",
+            "0",
+            "1",
+            "2"
+          ],
+          "output": {
+            "bytes": 5609,
+            "path": "results/marathon82_1061_20261105/generated/outputs/price_FOLD4_1.json",
+            "sha256": "183c26da7cd23822ccb58582e1c94a5e409f541fd8e13590ad7c995d1abb6a62"
+          }
+        }
+      ],
+      "two_worker_wall_seconds": 0.041692791011882946,
+      "whole_domain": 20169
+    },
+    "RAIL3": {
+      "charged_machine_seconds": 0.2321502499980852,
+      "forecast_parent_plus4nulls_seconds": 6.160751249990426,
+      "forecast_rule": "Twice measured five-call time plus5seconds setup; heuristic forecast,not a worst-case bound.",
+      "keys": 1,
+      "model": "RAIL3",
+      "one_worker_seconds": 0.08443554100813344,
+      "shards": [
+        {
+          "command": [
+            "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/marathon82_1061_20261105/generated/engine",
+            "1",
+            "83",
+            "27",
+            "0",
+            "0",
+            "2"
+          ],
+          "output": {
+            "bytes": 5674,
+            "path": "results/marathon82_1061_20261105/generated/outputs/price_RAIL3_0.json",
+            "sha256": "96f36c56c5feb3ace26a1e6e335a987c20bb587f461129213a103dc19d5a62dc"
+          }
+        },
+        {
+          "command": [
+            "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/marathon82_1061_20261105/generated/engine",
+            "1",
+            "83",
+            "27",
+            "0",
+            "1",
+            "2"
+          ],
+          "output": {
+            "bytes": 149,
+            "path": "results/marathon82_1061_20261105/generated/outputs/price_RAIL3_1.json",
+            "sha256": "f04fd54282cf9b5b3911f49cec3ff25faba571a75471d670eb39f85c4d6d0768"
+          }
+        }
+      ],
+      "two_worker_wall_seconds": 0.1160751249990426,
+      "whole_domain": 53784
+    },
+    "SD_SWAP": {
+      "charged_machine_seconds": 0.20591083395993337,
+      "forecast_parent_plus4nulls_seconds": 6.029554169799667,
+      "forecast_rule": "Twice measured five-call time plus5seconds setup; heuristic forecast,not a worst-case bound.",
+      "keys": 1,
+      "model": "SD_SWAP",
+      "one_worker_seconds": 0.12053945797379129,
+      "shards": [
+        {
+          "command": [
+            "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/marathon82_1061_20261105/generated/engine",
+            "2",
+            "83",
+            "27",
+            "0",
+            "0",
+            "2"
+          ],
+          "output": {
+            "bytes": 150,
+            "path": "results/marathon82_1061_20261105/generated/outputs/price_SD_SWAP_0.json",
+            "sha256": "fd14b9ce81cf9142f0d0ed9d89e41ac08e7f61e212eab4e15cbd7332735aca7d"
+          }
+        },
+        {
+          "command": [
+            "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/marathon82_1061_20261105/generated/engine",
+            "2",
+            "83",
+            "27",
+            "0",
+            "1",
+            "2"
+          ],
+          "output": {
+            "bytes": 5719,
+            "path": "results/marathon82_1061_20261105/generated/outputs/price_SD_SWAP_1.json",
+            "sha256": "370d65584e2f9aa4c20d92751560a8a10f29d477ce696322faa4c20f903671d3"
+          }
+        }
+      ],
+      "two_worker_wall_seconds": 0.10295541697996669,
+      "whole_domain": 60507
+    }
+  },
+  "framing": [
+    98,
+    102,
+    117,
+    101,
+    136,
+    123,
+    118,
+    119,
+    113
+  ],
+  "gate": {
+    "bytes": 10855,
+    "path": "results/marathon82_1061_20261105/GATE1061.json",
+    "sha256": "f6a40f6210ecc9494c6013056e4ea98e5887c704500baf2ae8142f21092ad595"
+  },
+  "gate_freeze": {
+    "bytes": 4690,
+    "path": "results/marathon82_1061_20261105/GATE_FREEZE1061.json",
+    "sha256": "d262acfcfbd95b1b80d94d28937ea9f8445c23f4683fe937c03623e03ca7033a"
+  },
+  "independent_binary": {
+    "bytes": 38712,
+    "path": "results/marathon82_1061_20261105/generated/independent",
+    "sha256": "822dc5b42a12a24531757d7a55df2772748edfcc7721b275af7f6466cacb0487"
+  },
+  "independent_cap_seconds": 60,
+  "independent_gate": {
+    "bytes": 890,
+    "path": "results/marathon82_1061_20261105/INDEPENDENT_GATE1061.json",
+    "sha256": "05dde145328eb6ddad0a6e9cb1cded77a0446a0af1414612f029108ac9f4046a"
+  },
+  "input_order": [
+    "east1",
+    "west1",
+    "east2",
+    "west2",
+    "east3",
+    "west3",
+    "east4",
+    "west4",
+    "east5"
+  ],
+  "models": [
+    "RAIL3",
+    "SD_SWAP"
+  ],
+  "null_binary": {
+    "bytes": 52800,
+    "path": "results/marathon82_1061_20261105/generated/null947.dylib",
+    "sha256": "b4aa892a41d850ba60a28c4e827f7bddee22c826d65fdd526d66120efbf46be8"
+  },
+  "null_law": "Unchanged validated1054/959 adapter: every detected full span under one common permutation,exact histograms,openings/forks,no doubles,fixed first49 E1/W1 cells,>=30 total and>=10% free changes. Declared synthetic copy coordinates protected only if actually isomorphic in this parent,never asserted as Eye plaintext copies.",
+  "null_seeds": "1061900000+100*m+i",
+  "null_sources": [
+    {
+      "bytes": 1883,
+      "path": "scripts/cl1030_null_kernel.cpp",
+      "sha256": "2c69eeeee1e5d69b652283e9b0e5a619e20a0748d5cc93e3c667ae87b9803fe0"
+    },
+    {
+      "bytes": 1698,
+      "path": "scripts/cl1030_null_detect.cpp",
+      "sha256": "8b352a22510afdadfcfeefa0d87b38b6192b992d61a8f09d5d3282515674c772"
+    }
+  ],
+  "nulls_per_model": 4,
+  "output": "Report every legal key,all nine-body decryptions,exact independent re-encryption and frozen A27v3 verdict. Selection stays lexicographic legal key,no score pruning.",
+  "packet_sha256": "92163ee334b3dc0d2becc9c2cf2c6b6261235b475ce31744ffa7c3132d64d94f",
+  "per_model_cap_seconds": 1500,
+  "primary_cap_seconds": 60,
+  "raw_sha256": "b91075cf058a619c1278b83fce58ecc104e37f1cc1649cf203ef0e2f767c7a08",
+  "readability_card": {
+    "bytes": 2216,
+    "path": "results/marathon82_1061_20261105/READABILITY_CARD1061.json",
+    "sha256": "b3b379c4b52166e256a0578d626862da25cea0b171752b59fb32ba4adb10c710"
+  },
+  "single_use": "Four matched actual-parent nulls/model all searched and sealed first. Then exactly one primary full-domain Eye census/model plus one independent verification in the same frozen run. No retries or parameter changes. Stop remaining parents upon any legal witness for direct inspection.",
+  "source_order": [
+    "lane2 canonical959 generated/EYE_INPUT.json",
+    "lane1 canonical959 generated/EYE_INPUT.json",
+    "exact authenticated public data/derived/messages.json fallback"
+  ],
+  "workers": 1
+}
