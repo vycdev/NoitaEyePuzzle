@@ -1,6 +1,6 @@
 """One gated public-puzzle census per recipe; no input access at import."""
 from pd1086_campaign import *
-from pd1086_cp_solver import solve  # Prospective exact census role, same circuit and cap.
+from pd1086_census_solver import solve  # Prospective exact census role, same circuit and cap.
 RAW_SHA='b91075cf058a619c1278b83fce58ecc104e37f1cc1649cf203ef0e2f767c7a08'
 def load_eye():
  candidates=[ROOT/'generated/fs1076/inputs/EYE_INPUT.json',ROOT/'results/redteam_invariant_1065_20261105/generated/packet1065.json',ROOT/'results/eye_framing_redteam_959_20261103/generated/EYE_INPUT.json']

@@ -1,5 +1,5 @@
 {
-  "all_recipes_finished": false,
+  "all_recipes_finished": true,
   "capped_is_not_exclusion": true,
   "kept": [],
   "rows": [
@@ -1051,6 +1051,216 @@
         }
       ],
       "recipe": "BANK2",
+      "verdict": "UNRESOLVED"
+    },
+    {
+      "calls": [
+        {
+          "call": {
+            "A": 27,
+            "cap_seconds": 120,
+            "class_cap": 65536,
+            "classes": 0,
+            "engine": "exact_swap_circuit",
+            "input": {
+              "bytes": 3609,
+              "path": "generated/pd1086/inputs/call_cp_power_H27_plant0.txt",
+              "sha256": "a69c61255a0fb8abee64862b7ce788d2207f364281aaa3d14d525b029c124819"
+            },
+            "label": "cp_power_H27_plant0",
+            "n": 83,
+            "nodes": 1773973,
+            "output": {
+              "bytes": 666,
+              "path": "generated/pd1086/outputs/call_cp_power_H27_plant0.json",
+              "sha256": "195d01d6194c146743ba62318d580d0d5a81166165c7970d00ec630ba52cc0b4"
+            },
+            "recipe": "H27",
+            "seconds": 120.01755933399545,
+            "source": {
+              "bytes": 4827,
+              "path": "scripts/pd1086_cp_solver.py",
+              "sha256": "d633ea39200651144b5d7d60a64646cc570ba0fc78c12d415ce0db71ceddc7ae"
+            },
+            "status": "UNRESOLVED_TIME",
+            "supplied_naming": false
+          },
+          "case": 0,
+          "classes": 0,
+          "development": {
+            "bytes": 75847,
+            "path": "generated/pd1086/development/H270.json",
+            "sha256": "3348dfe88161a9a0e287c2f59f784fadcc5affeb080ac85fbb90a811a862f206"
+          },
+          "kind": "plant",
+          "metrics": {
+            "action_leaves": 0,
+            "max_branch_depth": null,
+            "max_processed_trie_nodes": null,
+            "max_singleton_names": null,
+            "nodes": 1773973,
+            "observed_glyphs": 83,
+            "position_matchings": 0,
+            "seconds": 120.01755933399545,
+            "trie_nodes": 918
+          },
+          "status": "UNRESOLVED_TIME"
+        },
+        {
+          "call": {
+            "A": 27,
+            "cap_seconds": 120,
+            "class_cap": 65536,
+            "classes": 0,
+            "engine": "exact_swap_circuit",
+            "input": {
+              "bytes": 3609,
+              "path": "generated/pd1086/inputs/call_cp_power_H27_null0.txt",
+              "sha256": "0b0ee7b4c9203268d9b0a0769b80e5658df77f245c5ed922ef5fa6b563d967cf"
+            },
+            "label": "cp_power_H27_null0",
+            "n": 83,
+            "nodes": 51031,
+            "output": {
+              "bytes": 657,
+              "path": "generated/pd1086/outputs/call_cp_power_H27_null0.json",
+              "sha256": "ff7596cdd495915331e9d63366ef519ab2c81af41d61bbf8e590b9ee779396c9"
+            },
+            "recipe": "H27",
+            "seconds": 15.841564667003695,
+            "source": {
+              "bytes": 4827,
+              "path": "scripts/pd1086_cp_solver.py",
+              "sha256": "d633ea39200651144b5d7d60a64646cc570ba0fc78c12d415ce0db71ceddc7ae"
+            },
+            "status": "COMPLETE",
+            "supplied_naming": false
+          },
+          "case": 0,
+          "classes": 0,
+          "development": {
+            "bytes": 10273,
+            "path": "generated/pd1086/inputs/power_H27_null0.json",
+            "sha256": "c38ba3e836d51d19933eb56d57209105df2ac69a1b45cbc1a588fbddb1d1d6e3"
+          },
+          "kind": "null",
+          "metrics": {
+            "action_leaves": 0,
+            "max_branch_depth": null,
+            "max_processed_trie_nodes": null,
+            "max_singleton_names": null,
+            "nodes": 51031,
+            "observed_glyphs": 83,
+            "position_matchings": 0,
+            "seconds": 15.841564667003695,
+            "trie_nodes": 918
+          },
+          "status": "COMPLETE"
+        },
+        {
+          "call": {
+            "A": 27,
+            "cap_seconds": 120,
+            "class_cap": 65536,
+            "classes": 0,
+            "engine": "exact_swap_circuit",
+            "input": {
+              "bytes": 3603,
+              "path": "generated/pd1086/inputs/call_cp_power_H27_plant1.txt",
+              "sha256": "98ff9db288222f4cd561194439f6215556bac8fcb21254b465883513f74f9b00"
+            },
+            "label": "cp_power_H27_plant1",
+            "n": 83,
+            "nodes": 2379678,
+            "output": {
+              "bytes": 666,
+              "path": "generated/pd1086/outputs/call_cp_power_H27_plant1.json",
+              "sha256": "f101400a48f00b709779bce2059c4894fdf2d3ff6816bc8a658cb565ff9c48b3"
+            },
+            "recipe": "H27",
+            "seconds": 120.01932691698312,
+            "source": {
+              "bytes": 4827,
+              "path": "scripts/pd1086_cp_solver.py",
+              "sha256": "d633ea39200651144b5d7d60a64646cc570ba0fc78c12d415ce0db71ceddc7ae"
+            },
+            "status": "UNRESOLVED_TIME",
+            "supplied_naming": false
+          },
+          "case": 1,
+          "classes": 0,
+          "development": {
+            "bytes": 62465,
+            "path": "generated/pd1086/development/H271.json",
+            "sha256": "1685e048a3dce84b4fe34219067c7266fae332f3156d05725942fa7db6dcb90d"
+          },
+          "kind": "plant",
+          "metrics": {
+            "action_leaves": 0,
+            "max_branch_depth": null,
+            "max_processed_trie_nodes": null,
+            "max_singleton_names": null,
+            "nodes": 2379678,
+            "observed_glyphs": 83,
+            "position_matchings": 0,
+            "seconds": 120.01932691698312,
+            "trie_nodes": 918
+          },
+          "status": "UNRESOLVED_TIME"
+        },
+        {
+          "call": {
+            "A": 27,
+            "cap_seconds": 120,
+            "class_cap": 65536,
+            "classes": 0,
+            "engine": "exact_swap_circuit",
+            "input": {
+              "bytes": 3603,
+              "path": "generated/pd1086/inputs/call_cp_power_H27_null1.txt",
+              "sha256": "43ff6f627ccb646e27b4f53a356289276b18f843cc9b0815dd7047082d7797ce"
+            },
+            "label": "cp_power_H27_null1",
+            "n": 83,
+            "nodes": 51007,
+            "output": {
+              "bytes": 657,
+              "path": "generated/pd1086/outputs/call_cp_power_H27_null1.json",
+              "sha256": "f177cb87a7c072557be4817e9d3cd1f7be3667a90b2fc4a3d51c7268e15ec3b4"
+            },
+            "recipe": "H27",
+            "seconds": 12.606260416010628,
+            "source": {
+              "bytes": 4827,
+              "path": "scripts/pd1086_cp_solver.py",
+              "sha256": "d633ea39200651144b5d7d60a64646cc570ba0fc78c12d415ce0db71ceddc7ae"
+            },
+            "status": "COMPLETE",
+            "supplied_naming": false
+          },
+          "case": 1,
+          "classes": 0,
+          "development": {
+            "bytes": 10267,
+            "path": "generated/pd1086/inputs/power_H27_null1.json",
+            "sha256": "ba3761f843fa8a1ed2c3d4df9fea74f74449c770d42e756a63a49b1013748940"
+          },
+          "kind": "null",
+          "metrics": {
+            "action_leaves": 0,
+            "max_branch_depth": null,
+            "max_processed_trie_nodes": null,
+            "max_singleton_names": null,
+            "nodes": 51007,
+            "observed_glyphs": 83,
+            "position_matchings": 0,
+            "seconds": 12.606260416010628,
+            "trie_nodes": 918
+          },
+          "status": "COMPLETE"
+        }
+      ],
+      "recipe": "H27",
       "verdict": "UNRESOLVED"
     }
   ]
