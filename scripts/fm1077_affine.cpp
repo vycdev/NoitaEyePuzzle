@@ -1,0 +1,42 @@
+// Exact affine glyph naming extension of the pinned finite puzzle recipes.
+#include "fm1077_recipe.hpp"
+#include <chrono>
+struct Map {int a,b;};
+int main(int argc,char**argv){
+ init();primePow[0]=1;for(int i=1;i<82;i++)primePow[i]=primePow[i-1]*2%83;
+ string name=argv[1];uint64_t lo=0,hi=stoull(argv[2]);double cap=atof(argv[3]);int limit=atoi(argv[4]);int fault=0;bool lawOnly=false;
+ bool NA=name=="AQ82"||name=="AT82"||name=="ABIT82"||name=="AQ41"||name=="DTRI"||name=="S3C7C41";bool enforce=NA&&name!="DTRI"&&name!="S3C7C41";bool qFold=NA&&name!="S3C7C41";
+ Model m;if(!NA)m=model(name);bool fast=!NA&&(m.b||name=="WALL81"||name=="WALL82"||name=="FOLDA81");
+ int B;cin>>B;vector<vector<int>>original(B);for(auto&r:original){int n;cin>>n;r.resize(n);for(int&y:r)cin>>y;}
+ auto start=chrono::steady_clock::now();auto expired=[&](){return chrono::duration<double>(chrono::steady_clock::now()-start).count()>=cap;};bool timed=false,overflow=false;
+ vector<uint64_t>admissibleCoreKeys;vector<pair<uint64_t,vector<vector<int>>>>witnesses;vector<Map>maps;uint64_t legal=0,admissible=0,coreCount=0,firstkey=0,tried=0,pruned=0,mapDone=0;bool unique=true;vector<vector<int>>first;
+ vector<int>bank=NA?vector<int>(27):m.bank;if(NA)for(int a=0;a<27;a++)bank[a]=83*a/27;
+ vector<int>law(NA?82*82*82:0,1);if(enforce)for(int c=0;c<82*82*82;c++)law[c]=na_legal(name,c/(82*82)+1,c/82%82,c%82);
+ vector<uint64_t>eligible;if(enforce)for(int c=0;c<82*82*82;c++)if(law[c])eligible.push_back(uint64_t(c)*83);
+ for(int aa=1;aa<83&&!timed&&!overflow;aa++)for(int bb=0;bb<83&&!timed&&!overflow;bb++){
+ if(expired()){timed=true;break;}int ai=1;while(ai*aa%83!=1)ai++;auto ct=original;for(auto&r:ct)for(int&y:r)y=mod(ai*(y-bb),83);
+ // For these domains all locations outside the stated small suffix/pairs are fixed.
+ if(fast){vector<int>fixed(83,1);if(m.b==2){for(int j=0;j<48;j++)fixed[j]=0;}else if(m.b==9){for(int j=0;j<9;j++)fixed[j]=0;for(int j=13;j<18;j++)fixed[j]=0;}else{for(int j=m.n-11;j<m.n;j++)fixed[j]=0;}
+ bool possible=true;for(const auto&r:ct){auto fs=fastInitial(ident());for(int y:r){if(!fixed[y])break;int a=fastDecode(m,fs,y);if(a<0){possible=false;break;}fastMove(m,fs,a);}if(!possible)break;}
+ if(!possible){pruned+=hi;mapDone++;continue;}}
+ auto pt=ct;Perm resetBase=ident();int resetParity=0;if(fast){resetBase=reset(m,lo);if(name=="FOLDA81"){auto z=unrank(m.n,2*lo);copy(z.begin(),z.end(),resetBase.begin());}}
+ int lastcore=-1;bool coreok=true;
+ for(uint64_t ii=0;ii<(enforce?eligible.size():qFold?hi/83:hi);ii++){uint64_t key=enforce?eligible[ii]:qFold?ii*83:ii;if((key&4095)==0&&expired()){timed=true;break;}tried++;int k=0,u=0,v=0,q=0;if(NA){uint64_t z=key;q=z%83;z/=83;v=z%82;z/=82;u=z%82;k=z/82+1;int core=key/83;if(core!=lastcore){lastcore=core;coreok=!enforce||law[core];if(coreok){coreCount++;if(lawOnly)admissibleCoreKeys.push_back(key-key%83);}}if(!coreok){uint64_t end=min(hi,(key/83+1)*83);key=end-1;continue;}}if(qFold&&q!=0)continue;admissible++;if(lawOnly)continue;
+  auto ini=fast?resetBase:NA?na_reset(name,q):reset(m,key);if(fast&&name=="FOLDA81"&&resetParity)swap(ini[m.n-2],ini[m.n-1]);auto deck=ini;auto fs=fastInitial(ini),fis=fs;bool ok=true;
+  for(size_t b=0;b<ct.size()&&ok;b++){if(fault!=2||b==0){deck=ini;fs=fis;}int prev=0,written=0;
+   for(int y:ct[b]){int a=-1;Perm action;
+    if(fast){if(fault==1){for(int x=0;x<27;x++){auto next=fs;fastMove(m,next,x);if(fastRead(m,next,x)==y){a=x;fs=next;break;}}}else{a=fastDecode(m,fs,y);if(a>=0)fastMove(m,fs,a);}}
+    else if(fault==1){for(int x=0;x<27;x++){auto act=NA?na_update(name,k,u,v,x,prev):m.gen[x%m.gen.size()];if(deck[act[bank[x]]]==y){a=x;action=act;break;}}}
+    else{for(int x=0;x<27;x++)if(deck[bank[x]]==y){a=x;break;}if(a>=0)action=NA?na_update(name,k,u,v,a,prev):m.gen[a%m.gen.size()];}
+    if(a<0){ok=false;break;}pt[b][written++]=a;if(!fast){Perm next;for(int x=0;x<83;x++)next[x]=deck[action[x]];deck=next;}prev=a;
+   }
+  }
+  if(ok){if(!legal){firstkey=key;first=pt;}else if(pt!=first)unique=false;legal++;witnesses.push_back({key,pt}); maps.push_back({aa,bb});if(witnesses.size()>=limit){overflow=true;break;}}
+  if(fast){if(m.b){for(int j=0;j<m.k;j++)if(next_permutation(resetBase.begin()+m.b*j,resetBase.begin()+m.b*(j+1)))break;}else{nextLex(resetBase,m.n,resetParity);if(name=="FOLDA81")nextLex(resetBase,m.n,resetParity);}}
+ }
+
+ if(!timed&&!overflow)mapDone++;
+ }
+ cout<<"{\"status\":\""<<(timed?"UNRESOLVED_TIME":overflow?"UNRESOLVED_STORAGE":"COMPLETE")<<"\",\"nominal_domain\":"<<hi*6806<<",\"maps_complete\":"<<mapDone<<",\"maps_total\":6806,\"keys_tested\":"<<tried<<",\"whole_keys_pruned\":"<<pruned<<",\"q_fold_multiplicity\":"<<(qFold?83:1)<<",\"witnesses\":[";
+ for(size_t i=0;i<witnesses.size();i++){if(i)cout<<',';cout<<"{\"key\":"<<witnesses[i].first<<",\"affine\":["<<maps[i].a<<','<<maps[i].b<<"],\"text\":";emitText(witnesses[i].second);cout<<'}';}cout<<"]}\n";
+}
