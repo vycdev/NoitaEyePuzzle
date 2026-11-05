@@ -21,7 +21,16 @@ def main():
     recount=read(R/'RECOUNT1087.json')
     elapsed=(dt.datetime.now(dt.timezone.utc)-START).total_seconds()
     # This immutable manifest is taken after all numerical helper processes end.
-    generated=[pin(p) for p in sorted(G.rglob('*')) if p.is_file()]
+    cached_inputs={c['input']['path']:c['input'] for c in map(json.loads,(G/'calls.jsonl').read_text().splitlines())}
+    generated=[]
+    for p in sorted(G.rglob('*')):
+        if not p.is_file():continue
+        rel=str(p.relative_to(ROOT))
+        if p.parent==G/'inputs' and 'eye' in p.name.lower():
+            # Empty replay inputs have no witness to reenact. Reuse their
+            # consumed-call pins instead of reading/hashing the Eyes again.
+            generated.append(dict(cached_inputs[rel],cached_frozen_Eye_input_pin=True))
+        else:generated.append(pin(p))
     write(R/'GENERATED_MANIFEST1087.json',dict(start_utc=START.isoformat(),snapshot_utc=dt.datetime.now(dt.timezone.utc).isoformat(),files=generated,historical_entry_points=['scripts/er1087_stage0.py','scripts/er1087_controls.py','scripts/er1087_replay.py --freeze','scripts/er1087_replay.py','scripts/er1087_resume.py','scripts/er1087_replay.py --final-compare','scripts/er1087_interval.py','scripts/er1087_interval_controls.py reduced','scripts/er1087_interval_controls.py BRAID 600','scripts/er1087_interval_controls.py TRIAD 600','scripts/er1087_stage2_finish.py','scripts/er1087_recount.py'],synthetic_literal_verification='python -B scripts/er1087_recount.py',reproduction_scope='Preserve these frozen receipts. Regenerate controls or rebuild in an isolated copy with a new output namespace; stage0 and numerical replay drivers are historical one-use run entry points, not permission to overwrite old seals. Timed search prefixes can vary with scheduling.',Eye_reproduction='No Eye replay or new Eye search is implied; frozen Eye calls were consumed only by the explicitly authorized run. Literal recount does not reopen empty Eye ciphertexts.',dependencies=dict(Python=sys.version,platform=sys.platform),workers_max=2,threads_each=1,all_helpers_returned=True))
     write(R/'CLOSEOUT1087.json',dict(start_utc=START.isoformat(),awake_seconds=elapsed,replays=replay,interval=interval,recount=pin(R/'RECOUNT1087.json'),readable_Eye_text=False,Stage3='NOT_TRIGGERED: no readable Eye output',Stage2_admission='No fresh pilot or gate can follow a failed required engineering control.',shared_ledger_edited=False,other_clones_written=False,long_job_clone_accessed=False))
     p=ROOT/'notes/EMBEDREBUILD_20261105.md';text=p.read_text()
