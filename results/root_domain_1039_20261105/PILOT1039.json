@@ -1,0 +1,206 @@
+{
+  "LOW_POWER": true,
+  "all_first_contradictions_equal": true,
+  "calls": [
+    {
+      "brute": false,
+      "cpu_seconds": 0.435396,
+      "engine": "roots",
+      "input": {
+        "bytes": 277659,
+        "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/root_domain_1039_20261105/generated/inputs/pilot_narrow.in",
+        "sha256": "f549bca91b200363fecd5b685245aaf9b1f5ea371432676863483191a03dfa45"
+      },
+      "mutant": null,
+      "name": "pilot_narrow",
+      "output": {
+        "bytes": 759579,
+        "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/root_domain_1039_20261105/generated/outputs/pilot_narrow.jsonl",
+        "sha256": "4404dec6e442bb7b0791a5c0dc45468b322a52388327b6a9b95e289bb9a9953b"
+      },
+      "packets": 72,
+      "wall_seconds": 0.6474987499823328
+    },
+    {
+      "brute": false,
+      "cpu_seconds": 0.6996699999999999,
+      "engine": "roots",
+      "input": {
+        "bytes": 294003,
+        "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/root_domain_1039_20261105/generated/inputs/pilot_wide.in",
+        "sha256": "b0c9975190131cd38b1d86f464eb1dae7f5cbb01cd5a39030e8b68c87064bc6a"
+      },
+      "mutant": null,
+      "name": "pilot_wide",
+      "output": {
+        "bytes": 917536,
+        "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/root_domain_1039_20261105/generated/outputs/pilot_wide.jsonl",
+        "sha256": "42ca17ea2498d090111274cc7defe30397c2a39d8c7e1d0310ebfd12c2edc732"
+      },
+      "packets": 72,
+      "wall_seconds": 0.8811222079966683
+    }
+  ],
+  "cases": [
+    {
+      "case": 0,
+      "narrow_opening_dies": false,
+      "narrow_root_survives": true,
+      "nonzero": true,
+      "offsets": [
+        9,
+        25
+      ],
+      "true_root": 417,
+      "wide_raw_root_count": 1512,
+      "wide_representatives": [
+        417
+      ],
+      "wide_root_survives": true
+    },
+    {
+      "case": 1,
+      "narrow_opening_dies": false,
+      "narrow_root_survives": true,
+      "nonzero": true,
+      "offsets": [
+        15,
+        42
+      ],
+      "true_root": 227,
+      "wide_raw_root_count": 1512,
+      "wide_representatives": [
+        227
+      ],
+      "wide_root_survives": true
+    },
+    {
+      "case": 2,
+      "narrow_opening_dies": false,
+      "narrow_root_survives": true,
+      "nonzero": true,
+      "offsets": [
+        13,
+        37
+      ],
+      "true_root": 428,
+      "wide_raw_root_count": 1512,
+      "wide_representatives": [
+        428
+      ],
+      "wide_root_survives": true
+    },
+    {
+      "case": 3,
+      "narrow_opening_dies": false,
+      "narrow_root_survives": true,
+      "nonzero": true,
+      "offsets": [
+        8,
+        27
+      ],
+      "true_root": 15,
+      "wide_raw_root_count": 1512,
+      "wide_representatives": [
+        15
+      ],
+      "wide_root_survives": true
+    },
+    {
+      "case": 4,
+      "narrow_opening_dies": false,
+      "narrow_root_survives": true,
+      "nonzero": false,
+      "offsets": [
+        0,
+        0
+      ],
+      "true_root": 333,
+      "wide_raw_root_count": 1512,
+      "wide_representatives": [
+        333
+      ],
+      "wide_root_survives": true
+    },
+    {
+      "case": 5,
+      "narrow_opening_dies": false,
+      "narrow_root_survives": true,
+      "nonzero": false,
+      "offsets": [
+        0,
+        0
+      ],
+      "true_root": 223,
+      "wide_raw_root_count": 1512,
+      "wide_representatives": [
+        223
+      ],
+      "wide_root_survives": true
+    },
+    {
+      "case": 6,
+      "narrow_opening_dies": false,
+      "narrow_root_survives": true,
+      "nonzero": false,
+      "offsets": [
+        0,
+        0
+      ],
+      "true_root": 271,
+      "wide_raw_root_count": 1512,
+      "wide_representatives": [
+        271
+      ],
+      "wide_root_survives": true
+    },
+    {
+      "case": 7,
+      "narrow_opening_dies": false,
+      "narrow_root_survives": true,
+      "nonzero": false,
+      "offsets": [
+        0,
+        0
+      ],
+      "true_root": 489,
+      "wide_raw_root_count": 1512,
+      "wide_representatives": [
+        489
+      ],
+      "wide_root_survives": true
+    }
+  ],
+  "eye_payload_read": false,
+  "independent_all_offset_check": {
+    "brute": false,
+    "cpu_seconds": 1.0035,
+    "engine": "physical",
+    "input": {
+      "bytes": 31574,
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/root_domain_1039_20261105/generated/inputs/pilot_physical_all_offsets.in",
+      "sha256": "13ab538ab0c68703c47b2f6c845f8842ee0cc4dbb237c539ae0a246479b9dcad"
+    },
+    "mutant": null,
+    "name": "pilot_physical_all_offsets",
+    "output": {
+      "bytes": 83935,
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/root_domain_1039_20261105/generated/outputs/pilot_physical_all_offsets.jsonl",
+      "sha256": "9359a6cedd1a037eedc77be1886b9201bea01c3b865988407b25df45c26d6a1a"
+    },
+    "packets": 8,
+    "wall_seconds": 1.270143207977526
+  },
+  "naming_calls": 0,
+  "narrow_wide_equal_entries": 72,
+  "nonzero_openings_killed_by_narrow": 0,
+  "nonzero_true_roots_kept_by_wide": 4,
+  "null_survivors": 10,
+  "null_total": 32,
+  "owner_gate_credit": 0,
+  "result": "Common initial offsets do not widen the free-naming A4 plaintext model. The necessary requested pilot condition fails, so Stage3 is not admitted. This is a completed negative pilot, not a missing-implementation blocker.",
+  "status": "FAIL_REQUIRED_NARROW_DEATH",
+  "wrong_killed": 32,
+  "wrong_total": 32,
+  "zero_true_roots_kept_by_both": 4
+}
