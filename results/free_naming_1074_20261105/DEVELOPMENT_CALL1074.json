@@ -1,0 +1,45 @@
+{
+  "call": {
+    "a": 27,
+    "binary": {
+      "bytes": 57112,
+      "path": "generated/fn1074/free",
+      "sha256": "f15c681bd9c3f3186b5e2b8ba02959194c76e9436e2e065343a2c7570e06e9bb"
+    },
+    "cap": 30,
+    "clock_visits": 1099,
+    "development_only": true,
+    "input": {
+      "bytes": 10281,
+      "path": "generated/fn1074/inputs/dev_uniform.json",
+      "sha256": "7b497741a93fcb54708d88d0d34c10079e75f29aba2215012e6aa4c2eed8894f"
+    },
+    "input_format": "JSON ciphertext; equivalent stdin packet constructed in initial engineering command",
+    "interval": [
+      0,
+      6724
+    ],
+    "kind": "free",
+    "label": "dev_uniform_manual",
+    "limit": 200000,
+    "model": "RANK7",
+    "n": 83,
+    "nominal_domain": 558092,
+    "output": {
+      "bytes": 216781529,
+      "path": "generated/fn1074/outputs/dev_uniform.json",
+      "sha256": "c813948f9b1ad7b1af628b99fdeadd6c4fe4e254cc81911123515dc28fa89d79"
+    },
+    "seconds": 0.33671,
+    "solutions": 200000,
+    "status": "SOLUTION_CAP"
+  },
+  "key": [
+    13,
+    32,
+    54
+  ],
+  "late_accounting": true,
+  "seed": 1074100000,
+  "source": "Uniform synthetic27-rank letters,then random glyph shuffle using the same RNG;no public/eye input. Pre-freeze engineering,never gate credit."
+}

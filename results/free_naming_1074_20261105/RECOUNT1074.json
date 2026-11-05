@@ -4,7 +4,7 @@
     "path": "results/free_naming_1074_20261105/ANATOMY1074.json",
     "sha256": "e203fdc756c3c78875f35a1b3342201973a6018c184021934296786efb7ec906"
   },
-  "calls": 299,
+  "calls": 300,
   "eye_keys": 0,
   "eye_nominal_domain": 7599538930,
   "eye_null_emissions": 0,
@@ -93,10 +93,10 @@
       "structure_pruned": 7813288
     },
     "free_engineering": {
-      "calls": 16,
-      "capped": 3,
+      "calls": 17,
+      "capped": 4,
       "complete": 13,
-      "keys": 12993,
+      "keys": 212993,
       "nominal_covered": 559191,
       "structure_pruned": 4492126
     },
@@ -109,6 +109,8 @@
       "structure_pruned": 0
     }
   },
+  "independent_native_all_naming_oracles": 4,
+  "independent_python_finite_key_oracles": 16,
   "intervals": [
     {
       "complete": true,
@@ -4960,9 +4962,39 @@
       "model": "CARRY13",
       "nominal_keys_covered": 558092,
       "output_sha256": "383a7abf09aa4315e55718a9551c1336ecf5d3814275f28fe31133200907da53"
+    },
+    {
+      "complete": false,
+      "conservative_complete_clock_prefix": [
+        0,
+        1098
+      ],
+      "interval": [
+        0,
+        6724
+      ],
+      "interval_units": "clock pairs with permutation search",
+      "key_independent_pruned": 0,
+      "kind": "free",
+      "label": "dev_uniform_manual",
+      "model": "RANK7",
+      "nominal_keys_covered": 0,
+      "output_sha256": "c813948f9b1ad7b1af628b99fdeadd6c4fe4e254cc81911123515dc28fa89d79"
     }
   ],
   "numerical_workers": 1,
+  "oracle_controls": [
+    {
+      "bytes": 27489,
+      "path": "results/free_naming_1074_20261105/CONTROLS1074.json",
+      "sha256": "a1c070dc3e5a60009bed99c60c125ccb63c470f14be4bf47d8c6861e6c8c421e"
+    },
+    {
+      "bytes": 49669,
+      "path": "results/free_naming_1074_20261105/DEFERRED_CONTROLS1074.json",
+      "sha256": "90648c8f65fa2444ed163ff61719bf5c23575fd25f96a4379c79d88994a7c201"
+    }
+  ],
   "protected1009_touched": false,
   "replay": {
     "bytes": 58138,

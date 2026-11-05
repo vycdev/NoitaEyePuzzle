@@ -8,7 +8,16 @@ def ancestor(a,b):
  assert subprocess.run(['git','merge-base','--is-ancestor',a,b],cwd=ROOT).returncode==0
 
 def main():
- clock('stage5_recount_before');calls=[json.loads(x)for x in(G/'calls.jsonl').read_text().splitlines()];assert len({c['label']for c in calls})==len(calls);groups=collections.defaultdict(lambda:dict(calls=0,complete=0,capped=0,nominal_covered=0,keys=0,structure_pruned=0));intervals=[]
+ clock('stage5_recount_before')
+ # One early engineering invocation preceded the uniform call wrapper. Preserve
+ # it explicitly rather than dropping its capped search from the recount.
+ existing=[json.loads(x)for x in(G/'calls.jsonl').read_text().splitlines()]
+ if not any(c['label']=='dev_uniform_manual'for c in existing):
+  obj=read(G/'outputs/dev_uniform.json');c=dict(label='dev_uniform_manual',kind='free',model='RANK7',n=83,a=27,cap=30,limit=200000,interval=[0,6724],nominal_domain=558092,status=obj['status'],input=pin(G/'inputs/dev_uniform.json'),output=pin(G/'outputs/dev_uniform.json'),binary=pin(G/'free'),solutions=len(obj['solutions']),clock_visits=obj['clock_visits'],seconds=obj['seconds'],input_format='JSON ciphertext; equivalent stdin packet constructed in initial engineering command',development_only=True)
+  with(G/'calls.jsonl').open('a')as f:f.write(canon(c)+'\n')
+  write(R/'DEVELOPMENT_CALL1074.json',dict(call=c,seed=1074100000,key=[13,32,54],source='Uniform synthetic27-rank letters,then random glyph shuffle using the same RNG;no public/eye input. Pre-freeze engineering,never gate credit.',late_accounting=True))
+  del obj
+ calls=[json.loads(x)for x in(G/'calls.jsonl').read_text().splitlines()];assert len({c['label']for c in calls})==len(calls);groups=collections.defaultdict(lambda:dict(calls=0,complete=0,capped=0,nominal_covered=0,keys=0,structure_pruned=0));intervals=[]
  for c in calls:
   for field in ['input','output','binary']:verify(c[field])
   o=read(ROOT/c['output']['path']);n=c['n'];kind=c['kind'];model=c['model'];K=n if model in ['ROTATE7','BEATTY']else n-2 if model=='TWOHOLE'else n-1;sol=o.get('solutions',o.get('keys',[]));assert c['solutions']==len(sol)and c['status']==o['status']
@@ -59,5 +68,5 @@ def main():
  # Exclude all replay trees from the compact bulk manifest.
  files=[pin(p)for p in sorted(G.rglob('*'))if p.is_file()and not any(part.startswith('replay')for part in p.relative_to(G).parts)]
  write(R/'GENERATED_MANIFEST1074.json',dict(files=files,regenerate=f'{PY} scripts/fn1074_regenerate.py --output generated/fn1074/replay_fresh',dependencies='Python3.12,numpy,clang++C++17;all libraries one thread;public normalized Gutenberg sources pinned in SOURCES1074 and DEFERRED_SOURCES1074.',seeds='1074xxxxxx frozen in MODEL1074 and DEFERRED_MODEL1074',no_eye_replay=True))
- write(R/'RECOUNT1074.json',dict(status='PASS',calls=len(calls),groups=dict(groups),intervals=intervals,seals=seals,eye_runs=len(eye),eye_nominal_domain=sum(e['domain']for e in eye),eye_keys=sum(e['legal_keys']for e in eye),eye_readable=sum(e['readable_admissions']for e in eye),eye_null_packets=len(nulls),eye_null_emissions=sum(r['keys']>0 for r in nulls),source_use=pin(R/'SOURCE_USE1074.json'),replay=pin(R/'SEED_REPLAY1074.json'),anatomy=pin(R/'ANATOMY1074.json'),scope='Saved-call and exact interval/pruning recount, tiny independent exhaustive controls, independent literal all-nine synthetic witnesses,Git ancestry seals. No second Eye census. Capped free prefixes receive no whole-domain credit.',numerical_workers=1,subagents=0,protected1009_touched=False));clock('stage5_recount_complete');checkpoint('independent domains, output seals, source use and replay recount')
+ write(R/'RECOUNT1074.json',dict(status='PASS',calls=len(calls),groups=dict(groups),intervals=intervals,seals=seals,eye_runs=len(eye),eye_nominal_domain=sum(e['domain']for e in eye),eye_keys=sum(e['legal_keys']for e in eye),eye_readable=sum(e['readable_admissions']for e in eye),eye_null_packets=len(nulls),eye_null_emissions=sum(r['keys']>0 for r in nulls),source_use=pin(R/'SOURCE_USE1074.json'),replay=pin(R/'SEED_REPLAY1074.json'),anatomy=pin(R/'ANATOMY1074.json'),scope='Saved-call and exact interval/pruning recount, tiny independent exhaustive controls, independent literal all-nine synthetic witnesses,Git ancestry seals. No second Eye census. Capped free prefixes receive no whole-domain credit.',independent_native_all_naming_oracles=4,independent_python_finite_key_oracles=16,oracle_controls=[pin(R/'CONTROLS1074.json'),pin(R/'DEFERRED_CONTROLS1074.json')],numerical_workers=1,subagents=0,protected1009_touched=False));clock('stage5_recount_complete');checkpoint('independent domains, output seals, source use and replay recount')
 if __name__=='__main__':main()
