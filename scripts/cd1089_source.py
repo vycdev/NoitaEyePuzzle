@@ -1,0 +1,31 @@
+from cd1089_models import *
+import ctypes
+import numpy as np
+defs(ROOT/'scripts/rt1065_screen.py',{'independent_detect','frozen_detect','closure','merged','getmaps','commutation'},globals())
+def build_detectors():
+ for source,name in [('rt1065_native.cpp','independent.dylib'),('m61_core751.cpp','frozen751.dylib')]:subprocess.run(['clang++','-O3','-std=c++17','-dynamiclib',str(ROOT/'scripts'/source),'-o',str(G/name)],check=True)
+def base_source(seed,corpus):
+ ns=dict(globals());tree=ast.parse((ROOT/'scripts/rt1065_controls.py').read_text());nodes=[z for z in tree.body if isinstance(z,ast.FunctionDef)and z.name in ['opening','lcp','plaintext']or isinstance(z,ast.Assign)and any(isinstance(t,ast.Name)and t.id=='COPIES'for t in z.targets)];exec(compile(ast.Module(body=nodes,type_ignores=[]),'pinned1065source1089','exec'),ns);return ns['plaintext'](seed,corpus),ns['COPIES']
+def source_join(m,seed,corpus,h):
+ (pt,prov),copies=base_source(seed,corpus);rng=random.Random(seed+5000);joins=[];pt[1][29:32]=pt[0][29:32];pt[1][37:49]=pt[0][37:49]
+ for start,end in [(24,29),(32,37)]:
+  ref=pt[0][start:end]
+  for attempt in range(100000):
+   off=rng.randrange(len(corpus)-4);part=[ABC.index(c)for c in corpus[off:off+5]]
+   if part[-1]==ref[-1]and all(a!=b and h[a]==h[b]for a,b in zip(part[:4],ref[:4]))and(start!=24 or part[0]!=pt[2][24]):
+    pt[1][start:end]=part;joins.append(dict(start=start,offset=off,attempts=attempt+1));break
+  else:raise RuntimeError('Frozen100000class-preserving bridge attempts exhausted')
+ ct=encode(m,pt,list(range(83)),h)
+ if not structural(ct)['mask49']or structural(ct)['forks']!=36:raise RuntimeError('Class-preserving bridge does not realize mask/forks for this recipe')
+ return pt,dict(base_windows=prov,bridges=joins,copies=copies),copies
+
+def measures(ct,copies=None):
+ hits=independent_detect(ct);assert hits==frozen_detect(ct);found=[]
+ if copies:
+  for i,s,j,u,n in copies:found.append(any(h['i']==i and h['j']==j and h['d']==u-s and min(h['t'],s+n)-max(h['s'],s)>=24 for h in hits))
+ mm=merged(hits);return dict(**structural(ct),detected=len(hits),non_identity=sum(any(a!=b for a,b in h['arrows'])for h in hits),merged=len(mm['windows']),closures=mm['closures']['total'],noncommuting=commutation(hits)['noncommuting'],copies_found=sum(found),per_copy_found=found),hits
+
+def facts(ms):return dict(lengths=ms['lengths'],forks=ms['forks']==36,mask=ms['mask49'],no_doubles=ms['doubles']==0,all_labels=ms['labels']==83,pearson=ms['pearson']<=180,copies=ms['copies_found']>=12,non_identity=ms['non_identity']>=18,detected=ms['detected']>=18,merged=ms['merged']>=12,closures=ms['closures']>=7,noncommuting=ms['noncommuting']>=119)
+
+# Literal stricter1084 null function, rebound to task-owned paths.
+defs(ROOT/'scripts/m86_1084_nulls.py', {'make_null'}, globals())
