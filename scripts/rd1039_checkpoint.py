@@ -16,4 +16,5 @@ for i in range(12):
     subprocess.run(['git','pull','--rebase','origin','main'],check=True)
 else:raise RuntimeError('push retry limit')
 row=dict(stage=stage,commit=subprocess.check_output(['git','rev-parse','HEAD'],text=True).strip(),utc=dt.datetime.now(dt.timezone.utc).isoformat())
-append(G/'CHECKPOINTS1039.jsonl',row);print(canon(row),flush=True)
+if stage!='final-closeout':append(G/'CHECKPOINTS1039.jsonl',row)
+print(canon(row),flush=True)
