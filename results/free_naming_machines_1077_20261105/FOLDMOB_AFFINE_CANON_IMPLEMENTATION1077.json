@@ -1,0 +1,32 @@
+{
+  "before_any_affine_plant": true,
+  "binary": {
+    "bytes": 115368,
+    "path": "generated/fm1077/affine_v3",
+    "sha256": "865804025824d8d4feeaac1e6224156fbe190ebbe84dfd84dd1be264a2913465"
+  },
+  "campaign": {
+    "bytes": 11842,
+    "path": "scripts/fm1077_campaign.py",
+    "sha256": "0c4a39b1507022868ce60060391c048a74c13a2af1a000642ea90a58183b31cf"
+  },
+  "controls": {
+    "bytes": 3692,
+    "path": "results/free_naming_machines_1077_20261105/FOLD_CANON_CONTROLS1077.json",
+    "sha256": "bfa5134a505e844670180c36df5f7e89649b6926f795c6b928e47d1ae58ea548"
+  },
+  "machine": "FOLDMOB",
+  "mode": "affine",
+  "proof": "Canonical-prefix optimization: for each affine map with distinct first3numeric labels below82, Ty maps(0,1,infinity)to those labels. Normalize every ciphertext label by inverseTy. Enumerate once all531360resets compatible with normalized prefix(0,1,infinity), cache their after3state and first3plaintext. Each candidate is verified on the entire normalized packet; reconstruct paidreset Ty composed candidate. This is a bijection of the full resetgroup, so no key is lost or duplicated. All other first3patterns use unchanged exhaustive scan. Earlier3point proof: PGL2(F81)acts sharply3transitively on82points. For numeric first3labels distinct and below82, source first3are0..25. Enumerate26^3source triples, retain distinct physical coordinates x0=r_a,x1=U_a(r_b),x2=U_a(U_b(r_c)). IndexT_x maps(0,1,infinity)to(x0,x1,x2), andT_y to numeric first3labels. Unique reset=T_y composed inverseT_x. Its basis images index one of all531360paid resets. Every legal reset has exactly one decoded source triple, so the candidate enumeration is complete without duplicates. Other prefixes use the unchanged full531360reset scan. All other machines, selector, source, null law, budgets and grading unchanged.",
+  "solver_consumer": {
+    "bytes": 2409,
+    "path": "scripts/fm1077_solver.py",
+    "sha256": "7438a1862c0ce4a397e32b807bb368c106a52eeb3d60db1e4c521eba6a914ceb"
+  },
+  "source": {
+    "bytes": 10694,
+    "path": "scripts/fm1077_affine_v3.cpp",
+    "sha256": "c950b73fc25703cc5e25e0b4b9b14bccc2c9ed3f7531a215378a185016d8f0ac"
+  },
+  "stage": "Synthetic-only pre-affine-plant exact acceleration; free-naming engine untouched."
+}
