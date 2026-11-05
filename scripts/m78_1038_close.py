@@ -1,6 +1,15 @@
 """Lane1 ledger upkeep and a concise, bounded Marathon78 record."""
 from m78_1038_common import *
 NEXT='Build and validate the two-state word-initial CASESTENCIL opening counter on fresh synthetic parents before any frozen Eye census.'
+def readable_prose(text):
+    targets={}
+    def hold(m):
+        token='ZZLINK'+chr(65+len(targets))+'ZZ';targets[token]=m.group(0);return token
+    text=re.sub(r'\]\([^)]+\)',hold,text)
+    text=re.sub(r'(?<=[a-z])(?=\d)|(?<=\d)(?=[A-Za-z])',' ',text)
+    for a,b in [('v 3','v3'),('openingforks','opening forks'),('isomorphblocks','isomorph blocks'),('firstdivergence','first divergence'),('percentfree','percent free'),('wrongconfiguration','wrong configuration'),('nativecalls','native calls'),('rootchecks','root checks'),('nativeinputfiles','native input files'),('source/key','source/key'),('deadEye','dead Eye'),('deadnull','dead null'),('parentnulls','parent nulls'),('pendinghand-offs','pending handoffs'),('Tier1row','Tier 1 row'),('Tier 1 row','Tier 1 row'),('P1main','P1 main'),('lane3and','lane 3 and'),('rawA4','raw A4'),('scores16','scores 16'),('own-candidate','own-candidate'),('scores 16,16,15,15','scores 16, 16, 15, 15'),('versus 0.0025,8,946,288','versus 0.0025, 8,946,288'),('checks,zero','checks, zero'),('matchednulls','matched nulls'),('1 pending handoffs','one pending handoff')]:text=text.replace(a,b)
+    for token,target in targets.items():text=text.replace(token,target)
+    return text
 def fold_pending(ledger):
     folds=[]
     for p in sorted((ROOT/'notes/pending').glob('*_IDEAS_ROWS.md')):
@@ -116,7 +125,9 @@ No private fixture, historical Eye answer, game/save/Steam/login, login-dependen
 
 NEXT: {NEXT}
 '''
-    (ROOT/'notes/MARATHON78_20261105.md').write_text(report)
+    finalfresh=read(R/'FRESHNESS1038.json')
+    report=report.replace('## Controls and planted pilots',f'The final committed-book audit covers {finalfresh["files"]} file/ref records and {finalfresh["unique_metadata"]} unique metadata blobs, again finding no actual-use descriptor for the preferred four books. The unused CL portfolio binary and model are authenticated in SUPPLEMENTARY_PINS1038 at close; their source and dispatcher were pinned at stage0, and no late verification is credited as a pre-Eye control.\n\n## Controls and planted pilots')
+    (ROOT/'notes/MARATHON78_20261105.md').write_text(readable_prose(report))
     data=read(ROOT/'data/research-map.json');node=next(n for n in data['nodes']if n['id']=='short-rule-free-naming-crib')
     addition=' Step1038 Marathon78: four unused occupations,12proposals/6scopedNEW,4kept/2NEW. All48complete tiny sets,20sensitivefaults and16fulltruths pass. All4pilots retain4/4trueroots,medianwrongconfigurationkill1;nullsurvival6/5/4/6of16 makes3LOW_POWER. PAIREJECT/GUSSET/PAIRDIFF/RUNSUM each Eye0/1534,null0/1534,p1 versus.0025,0caps;8,946,288censusroots. Independent160deadentry checks agree. No readable text,naming,gate or Eye fit.'
     node['observed']+=addition;node['limits']+=' Step1038 covers only these exact two motion laws/two source recodings,151lettermenus and729roots. Synthetic root-discrimination pilots are not plaintext-recovery evidence;3LOW_POWERarms cannot decode. Conditioned nulls/overlapping menus limit inference.';node['next']=NEXT
@@ -124,7 +135,7 @@ NEXT: {NEXT}
     folded_links=[];folded_summaries=[]
     for f in folds:
         text=subprocess.check_output(['git','cat-file','blob',f['git_blob']],cwd=ROOT).decode()if f['git_blob']else''
-        summary=text.split('\n\n',1)[0].replace('\n',' ').strip()
+        summary=next((p.replace('\n',' ').strip()for p in text.split('\n\n')if p.strip()and not p.lstrip().startswith(('#','|'))),'')
         if summary:folded_summaries.append(summary);node['observed']+=' Folded '+f['path']+': '+summary
         for target in re.findall(r'(?:notes/)?[A-Z][A-Z0-9_]+_2026\d+\.md',text):
             path=target if target.startswith('notes/')else'notes/'+target
@@ -133,7 +144,7 @@ NEXT: {NEXT}
         if not any(e['path']==path for e in node['evidence']):node['evidence'].append(dict(label='Folded lane completion '+Path(path).stem,path=path))
     data['history'].insert(0,dict(date='2026-11-05',summary=addition.strip()));data['updated']='2026-11-05';write(ROOT/'data/research-map.json',data)
     handoffs=' '.join(f'[Related lane report]({p}).'for p in folded_links)
-    (ROOT/'README.md').write_text(f'''# Noita Eye Messages
+    (ROOT/'README.md').write_text(readable_prose(f'''# Noita Eye Messages
 
 **Marathon78: four opening-wall explanations each reject all1,534Eye openings and matchednulls. No readable text appeared.**
 
@@ -142,6 +153,6 @@ Twelve proposals include six scoped new ideas. Four pass planted root pilots, th
 Details: [report](notes/MARATHON78_20261105.md), [proposals](results/marathon78_1038_20261105/PROPOSALS1038.json), [pilot](results/marathon78_1038_20261105/PILOT1038.json), [counts](results/marathon78_1038_20261105/CENSUS1038.json), [ledger](notes/IDEAS.md), [research map](research-map.html). {' '.join(folded_summaries)} {handoffs}
 
 NEXT: {NEXT}
-''')
+'''))
     clock('close_report_complete',pending_folded=len(folds),proposal_rows=12)
 if __name__=='__main__':main()
