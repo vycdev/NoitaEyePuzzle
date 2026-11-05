@@ -1,0 +1,139 @@
+{
+  "canonical_rule": "Remove only top-level measured seconds from native results; retain every other field, unknown field, counter, histogram and hit. Sorted compact UTF8 JSON.",
+  "fresh_gate_credit": 0,
+  "rows": [
+    {
+      "controls": [
+        {
+          "canonical_equal": true,
+          "canonical_sha256": "be58b9ac3a6a9b767b727c581cbdf6a0895b9c5d33e9e0f227833a396fe3a9ec",
+          "hashes": [
+            "3f54a97158e788f6026ae8f06f1d070e735a7b34705d75c0da4c37c8f171326a",
+            "d8315758369db9743d16a9c407a294ce7a64705a1cab2faf0892a1515cc85cae"
+          ],
+          "historical_hits_equal": true,
+          "hits": [
+            670739864
+          ],
+          "name": "gate_07_0",
+          "paths": [
+            "results/m69run_1064_20261105/generated/replay_gate_07_0_0.json",
+            "results/m69run_1064_20261105/generated/replay_gate_07_0_1.json"
+          ],
+          "range": [
+            670737816,
+            670741912
+          ],
+          "removed_seconds": [
+            0.011828374990727752,
+            0.010113291995367035
+          ]
+        },
+        {
+          "canonical_equal": true,
+          "canonical_sha256": "f680a3777d56a46861d5441c087ebe9a5f1cdc6353a274791d871614fd055e78",
+          "hashes": [
+            "50ae59a5ad00c4bb3565e58db25fac86b63ba52b56961409880ba4b7f1867e69",
+            "b2961236a76457586aaabe5070468b614459f45346bc953bee1210c91a53e1e6"
+          ],
+          "historical_hits_equal": true,
+          "hits": [],
+          "name": "gate_07_0_null0",
+          "paths": [
+            "results/m69run_1064_20261105/generated/replay_gate_07_0_null0_0.json",
+            "results/m69run_1064_20261105/generated/replay_gate_07_0_null0_1.json"
+          ],
+          "range": [
+            670737816,
+            670741912
+          ],
+          "removed_seconds": [
+            0.009463791997404769,
+            0.00542033402598463
+          ]
+        }
+      ],
+      "full_tables_equal": true,
+      "id": "M69-02",
+      "independent_bodies_reencrypted": 9,
+      "plant_exact_characters": 1027,
+      "plant_exact_key": true,
+      "status": "PASS",
+      "wrong_window": {
+        "caught": true,
+        "hits": [],
+        "range": [
+          670739865,
+          670743961
+        ]
+      }
+    },
+    {
+      "controls": [
+        {
+          "canonical_equal": true,
+          "canonical_sha256": "07b13c49b54763b3514ba3148045e7232ffe0d22bcc4973e7153785afd02c174",
+          "hashes": [
+            "027d3924733c521e95f8e5bfbbd4d0f7c2da3c0fdd77efaf07f73bf1b620c8e9",
+            "66960c93faabf948f436cc003a7a3f52d79eb28b60fb97d5f8d4d84b16192fa1"
+          ],
+          "historical_hits_equal": true,
+          "hits": [
+            2146003538
+          ],
+          "name": "gate_06_0",
+          "paths": [
+            "results/m69run_1064_20261105/generated/replay_gate_06_0_0.json",
+            "results/m69run_1064_20261105/generated/replay_gate_06_0_1.json"
+          ],
+          "range": [
+            2146001490,
+            2146005586
+          ],
+          "removed_seconds": [
+            0.0028359580028336495,
+            0.003287583007477224
+          ]
+        },
+        {
+          "canonical_equal": true,
+          "canonical_sha256": "4d2362299721f55c19e13c41b7ffa68cbec9e2de3df2200e7aa11f98b1ebf40e",
+          "hashes": [
+            "c952c506024e3dc4a3d80f3e40aa178aa311e4957f07053f4416217e6e3bd36e",
+            "05e2f6e0e5786a1acd861c6a3fbdbda926ce3dd97cd93dae52ecffa64a9f1f6d"
+          ],
+          "historical_hits_equal": true,
+          "hits": [],
+          "name": "gate_06_0_null0",
+          "paths": [
+            "results/m69run_1064_20261105/generated/replay_gate_06_0_null0_0.json",
+            "results/m69run_1064_20261105/generated/replay_gate_06_0_null0_1.json"
+          ],
+          "range": [
+            2146001490,
+            2146005586
+          ],
+          "removed_seconds": [
+            0.005972665996523574,
+            0.007213833014247939
+          ]
+        }
+      ],
+      "full_tables_equal": true,
+      "id": "M69-05",
+      "independent_bodies_reencrypted": 9,
+      "plant_exact_characters": 1027,
+      "plant_exact_key": true,
+      "status": "PASS",
+      "wrong_window": {
+        "caught": true,
+        "hits": [],
+        "range": [
+          2146003539,
+          2146007635
+        ]
+      }
+    }
+  ],
+  "status": "PASS"
+}

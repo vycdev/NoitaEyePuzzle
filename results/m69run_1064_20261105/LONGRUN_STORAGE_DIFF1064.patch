@@ -1,0 +1,11 @@
+--- frozen989
++++ owned1064
+@@ -9,7 +9,7 @@
+  p=argparse.ArgumentParser();p.add_argument('--id',required=True);p.add_argument('--seconds',type=float,required=True);p.add_argument('--out',required=True);p.add_argument('--begin',type=int);p.add_argument('--end',type=int);a=p.parse_args();fr=read(R/'FREEZE989.json');qi,q=next((i,q)for i,q in enumerate(fr['proposals'])if q['id']==a.id);gate=next((x for x in read(R/'GATE_RESULTS989.json')['rows']if x['q']==qi),None);assert gate and gate['label']=='GATED','OWNER_GATE_REQUIRED'
+  for path,h in fr['code_hashes'].items():assert sha(ROOT/path)==h
+  for n,h in fr['binaries'].items():assert sha(G/n)==h
+- assert sha(G/'EYE_INPUT.json')==fr['eye_packet_sha256'];ct=read(G/'EYE_INPUT.json')['ciphertext'];outdir=(ROOT/a.out).resolve();assert outdir.is_relative_to(G.resolve());assert not outdir.exists(),'NO_RETRY';outdir.mkdir(parents=True);e=Engine(q['mode']);start=time.monotonic();deadline=start+a.seconds
++ assert sha(G/'EYE_INPUT.json')==fr['eye_packet_sha256'];ct=read(G/'EYE_INPUT.json')['ciphertext'];outdir=(ROOT/a.out).resolve();assert outdir.is_relative_to((ROOT/'results/m69run_1064_20261105/generated').resolve());assert not outdir.exists(),'NO_RETRY';outdir.mkdir(parents=True);e=Engine(q['mode']);start=time.monotonic();deadline=start+a.seconds
+  def run(ct,rr,name):
+   rows=[];hits=[]
+   for lo,hi in rr:
