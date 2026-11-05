@@ -50,6 +50,8 @@ def queue():
     if start<2**32:
         rate=e['native_seconds']/e['new_seeds']if e and e['new_seeds']else 7595.006/1739980800
         items.append(dict(id='M69-09_SUFFIX',request=pin(R/'CENSUS_FREEZE1078.json'),two_worker_hours=(2**32-start)*rate/7200,worker_hours=(2**32-start)*rate/3600,decode_attempt=f'Exact source-free seeded-deck census [{start},4294967296).',remaining_range=[start,2**32],nulls=pin(R/'NULLS1078.json'),readiness='READY_FROZEN_ONE_WORKER_RESUME; two-worker estimate ideal split, separate nonoverlap range package required before submission.',copy_dependence='COPY_FREE executable audit1072',reason='Cheap completion of a largely covered finite machine before longer menu work.'))
+        if e is not None:
+            items[-1].update(coverage_receipt=pin(R/'EYE1078_M69-09.json'),resume_helper=pin(ROOT/'scripts/tp1078_resume09.py'),one_worker_resume_command=[PY,'-B','scripts/tp1078_resume09.py','--begin',str(start),'--end','4294967296','--seconds','3600','--out',f'generated/tp1078/future_m69_09_{start}'],resume_preflight='Append --preflight; zero numerical calls. Do not execute production continuation in step1078.')
     # Current finite queue: the three still-uncensused989machines, in priced order.
     q=read(OLD/'REQUEST_DRAFT_989.json')
     for name in ['M69-03','M69-10','M69-04']:

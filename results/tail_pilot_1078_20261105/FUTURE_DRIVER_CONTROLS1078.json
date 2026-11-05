@@ -1,0 +1,101 @@
+{
+  "additional_eye_calls": 0,
+  "cases": [
+    {
+      "case": "empty",
+      "completed_fixture_shards": 10,
+      "events": [
+        "null0_0",
+        "null0_1",
+        "null1_0",
+        "null1_1",
+        "null2_0",
+        "null2_1",
+        "null3_0",
+        "null3_1",
+        "parent_0",
+        "parent_1"
+      ],
+      "fixture_only": true,
+      "mode": "empty",
+      "native_calls": 0,
+      "refused": false
+    },
+    {
+      "case": "resume",
+      "completed_fixture_shards": 10,
+      "events": [
+        "null0_0",
+        "null0_0",
+        "null0_1",
+        "null1_0",
+        "null1_1",
+        "null2_0",
+        "null2_1",
+        "null3_0",
+        "null3_1",
+        "parent_0",
+        "parent_1"
+      ],
+      "fixture_only": true,
+      "mode": "resume",
+      "native_calls": 0,
+      "refused": false
+    },
+    {
+      "case": "key",
+      "completed_fixture_shards": 0,
+      "events": [
+        "null0_0"
+      ],
+      "fixture_only": true,
+      "mode": "key",
+      "native_calls": 0,
+      "refused": false
+    },
+    {
+      "case": "null_cap",
+      "completed_fixture_shards": 1,
+      "events": [
+        "null0_0"
+      ],
+      "fixture_only": true,
+      "mode": "null_cap",
+      "native_calls": 0,
+      "refused": true
+    },
+    {
+      "case": "parent_cap",
+      "completed_fixture_shards": 10,
+      "events": [
+        "null0_0",
+        "null0_1",
+        "null1_0",
+        "null1_1",
+        "null2_0",
+        "null2_1",
+        "null3_0",
+        "null3_1",
+        "parent_0",
+        "parent_1"
+      ],
+      "fixture_only": true,
+      "mode": "parent_cap",
+      "native_calls": 0,
+      "refused": false
+    }
+  ],
+  "control": {
+    "bytes": 3479,
+    "path": "scripts/tp1078_future_controls.py",
+    "sha256": "ebccd24d392b28ea03bd64a12374de23c8f691bf64b1337cc49bdd09a2f86144"
+  },
+  "driver": {
+    "bytes": 4904,
+    "path": "scripts/tp1078_future.py",
+    "sha256": "6d98868335f44bcba407b16c4f709defc0cf7809c217f14cb330458f45ff65f7"
+  },
+  "meaning": "Only outer null-first order, durable whole-shard resume, key stop, null-cap refusal and parent-cap UNKNOWN bookkeeping. Fake EMPTY labels supply no puzzle absence or gate credit.",
+  "native_calls": 0,
+  "status": "PASS"
+}

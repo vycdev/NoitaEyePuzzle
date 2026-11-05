@@ -1,4 +1,8 @@
 {
+  "closeout_recount_repair": {
+    "event": "New independent recounter initially expected receipt_path inside raw Runner receipts.",
+    "fix": "Derive receipt_path from each opened file in recounter-local memory; raw receipts/inputs/outputs unchanged. Rerun full recount; no numerical call repeated."
+  },
   "no_completed_call_repeat": true,
   "no_numerical_child_in_stop_batch": true,
   "original_controller_unchanged": true,

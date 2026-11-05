@@ -5,7 +5,7 @@ def pilot():
     seal=read(R/'SHARD1078.json');jobs=read(G/'PLAN1078.json');assert len(jobs)==21004 and sha(G/'PLAN1078.json')==seal['plan']['sha256']
     known={x['name']:x for x in jobs};assert len(known)==21004;rows=[];seen=set();totals=collections.defaultdict(lambda:dict(calls=0,keys=0,caps=0,seconds=0.))
     for p in sorted((G/'pilot').glob('batch_*/calls/*.json')):
-        r=read(p);j=known[r['name']];assert r['name']not in seen;seen.add(r['name']);work=p.parents[1];out=work/r['output_path'];assert sha(out)==r['output_sha256']
+        r=read(p);r['receipt_path']=str(p.relative_to(ROOT));j=known[r['name']];assert r['name']not in seen;seen.add(r['name']);work=p.parents[1];out=work/r['output_path'];assert sha(out)==r['output_sha256']
         assert hashlib.sha256(j['raw_input'].encode()).hexdigest()==r['input_sha256'];assert len(list((work/'attempts').glob(p.stem+'_*.start.json')))==1,'NO_COMPLETED_RETRY'
         starts=list((work/'attempts').glob(p.stem+'_*.start.json'));stem=starts[0].name.removesuffix('.start.json');ip=work/'attempts'/(stem+'.in');assert ip.read_text()==j['raw_input']
         raw=[json.loads(line)for line in out.read_text().splitlines()];s=raw[-1];hh=[x for x in raw if 'q'in x];assert s['summary']and s['hits']==r['hits']==len(hh)
@@ -17,6 +17,7 @@ def pilot():
     entries=read(G/'ENTRIES1078.json');rng=random.Random(1078000001);real=rng.sample(range(1003,486721),2000);d2=set(rng.sample(range(1,48573),200))
     assert [r['rank']for r in entries if r['kind']=='real']==real and [r['rank']for r in entries if r['kind']=='D1']==real and {r['rank']for r in entries if r['kind']=='D2'}==d2
     assert len({digest(e['prefixes'])for e in entries})==4200
+    assert len({r['input_sha256']for r in rows})==len(rows),'duplicate physical input within shard'
     controls=[r for r in rows if r['phase']=='control'];assert len(controls)==4 and all(r['hits']==1 and all(h['characters']==1027 and h['reencrypted_all_nine']for h in r['emitted'])for r in controls)
     price=read(R/'PRICE1078.json')
     for k in ['real','D1','D2']:
@@ -49,6 +50,8 @@ def ranges(rows,begin,end):
 def census():
     clock('stage5_census_recount_before');now=read(R/'EYE1078_M69-09.json');old=read(CP/'EYE1072_M69-09.json');p=read(old['output']['path']);z=read(G/'eye09/eye.json')
     assert sha(old['output']['path'])==old['output']['sha256']and sha(G/'eye09/eye.json')==now['output']['sha256']
+    ct=read(G/'inputs/EYE_INPUT1078.json')['ciphertext']
+    assert list(map(len,ct))==L and p['input_sha256']==z['input_sha256']==digest(ct)
     before=ranges(p['rows'],0,1739980800);after=ranges(z['rows'],1739980800,now['combined_range'][1]);assert sum([r['hits']for r in z['rows']],[])==z['hits']==now['legal_keys']
     assert now['new_seeds']==after['seeds']and now['native_seconds']==after['native_seconds']
     assert read(G/'eye09/SEAL.json')['sha256']==sha(G/'eye09/eye.json')

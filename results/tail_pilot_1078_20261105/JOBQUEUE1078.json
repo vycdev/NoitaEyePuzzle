@@ -1,5 +1,5 @@
 {
-  "as_of_utc": "2026-11-05T16:40:24.848036+00:00",
+  "as_of_utc": "2026-11-05T19:06:04.714222+00:00",
   "collector": {
     "bytes": 3964,
     "path": "results/m69run_1064_20261105/COLLECT1009_READY.json",
@@ -35,18 +35,36 @@
     },
     {
       "copy_dependence": "COPY_FREE executable audit1072",
-      "decode_attempt": "Exact source-free seeded-deck census [1739980800,4294967296).",
+      "coverage_receipt": {
+        "bytes": 876,
+        "path": "results/tail_pilot_1078_20261105/EYE1078_M69-09.json",
+        "sha256": "13bc175a9162ae1fe4bac9adca1ee1ec061175e8dda6916bf8a72cb2ecb0b60e"
+      },
+      "decode_attempt": "Exact source-free seeded-deck census [3690266624,4294967296).",
       "id": "M69-09_SUFFIX",
       "nulls": {
         "bytes": 566,
         "path": "results/tail_pilot_1078_20261105/NULLS1078.json",
         "sha256": "b956fa04de1a413d93a4bbdb7db1c00c449b4f4bfdac4df17dfca7f5af90b954"
       },
+      "one_worker_resume_command": [
+        "/Users/vycdev/eyeloop/venv/bin/python",
+        "-B",
+        "scripts/tp1078_resume09.py",
+        "--begin",
+        "3690266624",
+        "--end",
+        "4294967296",
+        "--seconds",
+        "3600",
+        "--out",
+        "generated/tp1078/future_m69_09_3690266624"
+      ],
       "priority": 2,
       "readiness": "READY_FROZEN_ONE_WORKER_RESUME; two-worker estimate ideal split, separate nonoverlap range package required before submission.",
       "reason": "Cheap completion of a largely covered finite machine before longer menu work.",
       "remaining_range": [
-        1739980800,
+        3690266624,
         4294967296
       ],
       "request": {
@@ -54,8 +72,14 @@
         "path": "results/tail_pilot_1078_20261105/CENSUS_FREEZE1078.json",
         "sha256": "ee340b3ee26e2f56f474cb026dfb265b39d95e47151201a257ccf65d4ca6d6b1"
       },
-      "two_worker_hours": 1.5489584845992885,
-      "worker_hours": 3.097916969198577
+      "resume_helper": {
+        "bytes": 1934,
+        "path": "scripts/tp1078_resume09.py",
+        "sha256": "35c0af5125dd7177591ddf516fcb4f8cada4363722933740fb290b1d6823ddbc"
+      },
+      "resume_preflight": "Append --preflight; zero numerical calls. Do not execute production continuation in step1078.",
+      "two_worker_hours": 0.35577604578852495,
+      "worker_hours": 0.7115520915770499
     },
     {
       "copy_dependence": "COPY_FREE executable audit1072",
@@ -180,7 +204,7 @@
     "path": "results/tail_pilot_1078_20261105/PRICE1078.json",
     "sha256": "cd625eb0f5140d708bbb88803cec17340e61fd3622272c320a2bfdc3d401ccff"
   },
-  "stage3_final": false,
+  "stage3_final": true,
   "status": "RANKED_UNSUBMITTED",
   "submission": "No submission. After terminal1009status, collect withCOLLECT1009_READY before choosing the first ready request. Never open running1009copy or protected outputs."
 }
