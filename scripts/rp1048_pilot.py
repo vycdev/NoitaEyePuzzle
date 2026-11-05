@@ -50,5 +50,12 @@ def grade():
    passed=n5>=math.ceil(.75*n)or n20==n
    verdicts.append(dict(A=a,model=model,plants=n,in_top5=n5,in_top20=n20,status='PASS'if passed else'ROOTPRIOR_WEAK',chosen_k=k,mean_bits_saved=float(np.mean([r['bits_saved']for r in rr])),median_bits_saved=float(np.median([r['bits_saved']for r in rr])),fresh=dict(plants=sum(r['cohort']=='fresh'for r in rr),top5=sum(r['in_top5']for r in rr if r['cohort']=='fresh'),top20=sum(r['in_top20']for r in rr if r['cohort']=='fresh'))))
  write(R/'PILOT_RANKS1048.json',dict(status='COMPLETE',rows=rows,verdicts=verdicts,stage4_admitted=any(v['A']==27 and v['model']=='CL'and v['status']=='PASS'for v in verdicts)))
+ # Exposed historical root sets are opened only now, after all vectors were sealed.
+ old=read(locate(ROOT/'results/cl_short_1035_20261104/generated/TRUE_ROOTS_TARGET_FULL1035.json'));fractions=[]
+ chosen=next(v['chosen_k']for v in verdicts if v['A']==27 and v['model']=='CL')
+ for check in old['checks']:
+  name='historical1035_'+str(check['plant']);s=np.load(G/f'scores/{name}.npy');order=np.lexsort((np.arange(len(s)),-s));rank=np.empty(len(s),dtype=int);rank[order]=np.arange(len(s));roots=np.array(check['call']['summary']['survivor_ids'],dtype=int)
+  fractions.append(dict(plant=check['plant'],before=len(roots),cuts=[dict(fraction=f,after=int(sum(rank[roots]<math.ceil(f*len(s)))),fraction_retained=float(np.mean(rank[roots]<math.ceil(f*len(s)))))for f in [.01,.05,.2]],chosen_k=chosen,true_root_rank=next(r['rank']for r in rows if r['name']==name)))
+ write(R/'PILOT_ROOT_FRACTIONS1048.json',dict(status='COMPLETE',rows=fractions,root_sets=pin(locate(ROOT/'results/cl_short_1035_20261104/generated/TRUE_ROOTS_TARGET_FULL1035.json'))))
  clock('stage2_complete')
 if __name__=='__main__':globals()[sys.argv[1]]()
