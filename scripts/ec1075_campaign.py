@@ -131,7 +131,7 @@ def main(stage):
     from ec1075_qualify import qualify_nominal
     q=qualify_nominal(m)
     if not q['passed']:status.append(dict(machine=m,verdict='CONTROL_FAIL',reason=q));continue
-    if q['price']['seconds']>=1800:status.append(dict(machine=m,verdict='REQUEST_DRAFT_READY',reason='Synthetic full-domain price>=30minutes'));continue
+    if q['price'].get('status')=='UNKNOWN_PRICE_CAP' or q['price']['seconds']>=1800:status.append(dict(machine=m,verdict='REQUEST_DRAFT_READY',reason='Synthetic full-domain pricing capped or>=30minutes',price=q['price']));continue
    pilot=None
    if stage==2:
     pilot=cohort(m,'pilot')

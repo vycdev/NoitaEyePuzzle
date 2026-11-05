@@ -34,7 +34,7 @@ def finish():
   for b in read(p)['books']:used.append(dict(machine=p.name.split('_PILOT_')[0].split('_GATE_')[0],cohort='pilot'if'_PILOT_'in p.name else'gate',**b))
  write(R/'SOURCE_USAGE1075.json',dict(used_ids=sorted({b['book']for b in used}),books=used,training_only_ids=[11,84],reservation=pin(R/'RESERVATIONS1075.json')))
  requests=[s for s in status if s['verdict']=='REQUEST_DRAFT_READY']
- if requests:write(R/'REQUEST_DRAFT_1075_READY.json',dict(status='UNSUBMITTED',machines=requests,freeze=pin(R/'FREEZE1075.json'),workers=1,reason='Full nominal-domain synthetic price exceeded frozen Eye price threshold or completed beyond it; no Eye run authorized.'))
+ if requests:write(R/'REQUEST_DRAFT_1075_READY.json',dict(status='UNSUBMITTED',machines=requests,freeze=pin(R/'FREEZE1075.json'),workers=1,reason='Nominal synthetic pricing was incomplete or reached its frozen price threshold; see exact cap/lower bound per machine. No Eye run authorized.'))
  eye_pins={}
  for s in (G/'CALLS1075.jsonl').read_text().splitlines():
   c=json.loads(s)
@@ -51,7 +51,7 @@ def finish():
     q=read(p);parts.append(f"{cohortname} {q['successes']}/4; correct "+'/'.join(str(r['correct'])for r in q['rows'])+"; witnesses "+'/'.join(str(r['legal_keys'])for r in q['rows'])+f"; nonsilent nulls {q['null_emitting_or_unknown_cases']}/4")
   e=R/f'{m}_EYE1075.json'
   if e.exists():
-   q=read(e);parts.append(f"Eye legal {q['legal_keys']}/{DOMAINS[m]:,}; Eye seconds {q['eye_seconds']}")
+   q=read(e);parts.append(f"Eye legal {q['legal_keys']}; nominal domain {DOMAINS[m]:,}; admissible keys {q.get('call',{}).get('admissible_keys','not counted')}; Eye seconds {q['eye_seconds']}")
   else:parts.append('no Eye call')
   if s.get('reason'):parts.append('reason '+str(s['reason']))
   line=f"**{m}: {s['verdict']}** — "+'; '.join(parts)+'.';lines.append('- '+line);pending.append(f"|2026-11-05/Tier1/1075-{m}|The finite paid puzzle machine explains all nine Eye bodies.|Fresh owner-rule gate, complete witness certificates, silent nulls, exhaustive census only after pass.|{'NOTHING'if s['verdict']=='EYE_EMPTY'else'UNCLEAR'}: "+'; '.join(parts)+". [Report](../EXACT_CENSUS2_20261105.md).|")
