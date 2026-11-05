@@ -34,7 +34,14 @@ def run(stage):
     clock(f'stage3_{stage}_solve_start');seal=read(R/f'{stage.upper()}_INPUT_SEAL1065.json');calls=[]
     for row in seal['cases']:
         for kind in ['plant','null']:
-            cipher=read(ROOT/row[kind]['path'])['ciphertext'];obj,r=solve(cipher,f'{stage}_{kind}_{row["i"]}',cap=90);calls.append(dict(i=row['i'],kind=kind,call=r));print(stage,kind,row['i'],obj['legal_keys'],round(r['seconds'],3),flush=True)
+            cipher=read(ROOT/row[kind]['path'])['ciphertext'];label=f'{stage}_{kind}_{row["i"]}';tick=time.monotonic()
+            try:obj,r=solve(cipher,label,cap=90)
+            except subprocess.TimeoutExpired:
+                obj=dict(status='UNKNOWN_TIME_CAP',legal_keys=None,visits=None,text=[],unique_plaintext=False,first_key=None)
+                output=G/f'decode/{label}.json';write(output,obj)
+                r=dict(label=label,seconds=time.monotonic()-tick,input=row[kind],output=pin(output),domain=DOMAIN,legal_keys=None,status='UNKNOWN_TIME_CAP',visits=None,K=27,A=27,fault=0,supplied_key=None)
+                with (G/'decode_calls.jsonl').open('a') as f:f.write(json.dumps(r,sort_keys=True)+'\n')
+            calls.append(dict(i=row['i'],kind=kind,call=r));print(stage,kind,row['i'],obj['legal_keys'],round(r['seconds'],3),flush=True)
     write(R/f'{stage.upper()}_OUTPUT_SEAL1065.json',dict(calls=calls,all_outputs_sealed_before_answers=True,utc=dt.datetime.now(dt.timezone.utc).isoformat()))
     clock(f'stage3_{stage}_sealed',calls=8)
 

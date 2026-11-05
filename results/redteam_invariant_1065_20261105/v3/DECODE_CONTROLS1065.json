@@ -1,0 +1,1350 @@
+{
+  "fault_classes_caught": {
+    "1": true,
+    "2": true,
+    "3": true
+  },
+  "full_size_supplied_key": [
+    {
+      "call": {
+        "A": 27,
+        "K": 27,
+        "domain": 16777216,
+        "fault": 0,
+        "input": {
+          "bytes": 3010,
+          "path": "results/redteam_invariant_1065_20261105/generated/v3/decode/full_key0.txt",
+          "sha256": "d7692cb104ef1a251d5467458109ce0e2a86b17e5966592ddc77f1aa390fea9a"
+        },
+        "label": "full_key0",
+        "legal_keys": 1,
+        "output": {
+          "bytes": 10252,
+          "path": "results/redteam_invariant_1065_20261105/generated/v3/decode/full_key0.json",
+          "sha256": "46dd3cd1574e87b7e6364ccda16400aab8949e1613e53075d3e4199a86fdbf0b"
+        },
+        "seconds": 0.03998941701138392,
+        "supplied_key": 1910202,
+        "visits": 1
+      },
+      "key": 1910202,
+      "seed": 1065470000
+    },
+    {
+      "call": {
+        "A": 27,
+        "K": 27,
+        "domain": 16777216,
+        "fault": 0,
+        "input": {
+          "bytes": 3021,
+          "path": "results/redteam_invariant_1065_20261105/generated/v3/decode/full_key1.txt",
+          "sha256": "2ae01b641ef7b62bb0aa46136f0db1a1e605a566483e0d38aff62a66add5f578"
+        },
+        "label": "full_key1",
+        "legal_keys": 1,
+        "output": {
+          "bytes": 10237,
+          "path": "results/redteam_invariant_1065_20261105/generated/v3/decode/full_key1.json",
+          "sha256": "6d1e644c4984d5ad02e9cc34ceb39fa3d40e8d4f153be372052f8cd40d70d122"
+        },
+        "seconds": 0.03966012498131022,
+        "supplied_key": 2467400,
+        "visits": 1
+      },
+      "key": 2467400,
+      "seed": 1065470001
+    },
+    {
+      "call": {
+        "A": 27,
+        "K": 27,
+        "domain": 16777216,
+        "fault": 0,
+        "input": {
+          "bytes": 3008,
+          "path": "results/redteam_invariant_1065_20261105/generated/v3/decode/full_key2.txt",
+          "sha256": "0a30f9b9ceaa02688e3f6bf8bcbc6a8adb1981fce968496698efdf7bb5535e51"
+        },
+        "label": "full_key2",
+        "legal_keys": 1,
+        "output": {
+          "bytes": 10264,
+          "path": "results/redteam_invariant_1065_20261105/generated/v3/decode/full_key2.json",
+          "sha256": "eddce542b284a0b5faea65a772098c27ab5d54b275fc3b917cf7da6d7b0a4aa7"
+        },
+        "seconds": 0.04289854201488197,
+        "supplied_key": 2923880,
+        "visits": 1
+      },
+      "key": 2923880,
+      "seed": 1065470002
+    },
+    {
+      "call": {
+        "A": 27,
+        "K": 27,
+        "domain": 16777216,
+        "fault": 0,
+        "input": {
+          "bytes": 3001,
+          "path": "results/redteam_invariant_1065_20261105/generated/v3/decode/full_key3.txt",
+          "sha256": "006a284362b77363f7579fc725e7cd982c9a8cd3438ca44a8e95b8ca4c108dcf"
+        },
+        "label": "full_key3",
+        "legal_keys": 1,
+        "output": {
+          "bytes": 10234,
+          "path": "results/redteam_invariant_1065_20261105/generated/v3/decode/full_key3.json",
+          "sha256": "f445a5c850747491dba1019703bf23e670475857fc05f7cbce890741e509b000"
+        },
+        "seconds": 0.043427291995612904,
+        "supplied_key": 3983352,
+        "visits": 1
+      },
+      "key": 3983352,
+      "seed": 1065470003
+    }
+  ],
+  "independent_oracle": "Literal full83-card forward tables versus circular triple/block native engine; reduced full-domain comparison retains every key and text.",
+  "reduced_cases": [
+    {
+      "call": {
+        "A": 5,
+        "K": 3,
+        "domain": 216,
+        "fault": 0,
+        "input": {
+          "bytes": 61,
+          "path": "results/redteam_invariant_1065_20261105/generated/v3/decode/control0.txt",
+          "sha256": "129a67c72472426686cc868c9ab8ce85a83524cdc1b963c477a690c03558c0fc"
+        },
+        "label": "control0",
+        "legal_keys": 6,
+        "output": {
+          "bytes": 3061,
+          "path": "results/redteam_invariant_1065_20261105/generated/v3/decode/control0.json",
+          "sha256": "9129765a6f0e1ca2dd0c53565d0a21c74f1c3c74f4c657ab02d2442725182157"
+        },
+        "seconds": 0.31132608398911543,
+        "supplied_key": null,
+        "visits": 216
+      },
+      "faults": [
+        {
+          "call": {
+            "A": 5,
+            "K": 3,
+            "domain": 216,
+            "fault": 1,
+            "input": {
+              "bytes": 61,
+              "path": "results/redteam_invariant_1065_20261105/generated/v3/decode/fault0_1.txt",
+              "sha256": "129a67c72472426686cc868c9ab8ce85a83524cdc1b963c477a690c03558c0fc"
+            },
+            "label": "fault0_1",
+            "legal_keys": 0,
+            "output": {
+              "bytes": 250,
+              "path": "results/redteam_invariant_1065_20261105/generated/v3/decode/fault0_1.json",
+              "sha256": "a7d01526213494ef489ff8535d51f378d8d4d27d6beb2fb2eb60fcdb89474977"
+            },
+            "seconds": 0.028829999995650724,
+            "supplied_key": null,
+            "visits": 216
+          },
+          "caught": true,
+          "fault": 1
+        },
+        {
+          "call": {
+            "A": 5,
+            "K": 3,
+            "domain": 216,
+            "fault": 2,
+            "input": {
+              "bytes": 61,
+              "path": "results/redteam_invariant_1065_20261105/generated/v3/decode/fault0_2.txt",
+              "sha256": "129a67c72472426686cc868c9ab8ce85a83524cdc1b963c477a690c03558c0fc"
+            },
+            "label": "fault0_2",
+            "legal_keys": 0,
+            "output": {
+              "bytes": 250,
+              "path": "results/redteam_invariant_1065_20261105/generated/v3/decode/fault0_2.json",
+              "sha256": "448bb548554cff7db0345ba257412221c066b75a056333c389ba51c7f1e3e886"
+            },
+            "seconds": 0.027054083009716123,
+            "supplied_key": null,
+            "visits": 216
+          },
+          "caught": true,
+          "fault": 2
+        },
+        {
+          "call": {
+            "A": 5,
+            "K": 3,
+            "domain": 216,
+            "fault": 3,
+            "input": {
+              "bytes": 61,
+              "path": "results/redteam_invariant_1065_20261105/generated/v3/decode/fault0_3.txt",
+              "sha256": "129a67c72472426686cc868c9ab8ce85a83524cdc1b963c477a690c03558c0fc"
+            },
+            "label": "fault0_3",
+            "legal_keys": 6,
+            "output": {
+              "bytes": 2800,
+              "path": "results/redteam_invariant_1065_20261105/generated/v3/decode/fault0_3.json",
+              "sha256": "180d5bcae392e9fbf7d824a7d5938fead156ef87da9589140a3e7725705deb6c"
+            },
+            "seconds": 0.03314070901251398,
+            "supplied_key": null,
+            "visits": 216
+          },
+          "caught": true,
+          "fault": 3
+        }
+      ],
+      "key": 130,
+      "legal_keys": 6,
+      "seed": 1065460000
+    },
+    {
+      "call": {
+        "A": 5,
+        "K": 3,
+        "domain": 209,
+        "fault": 0,
+        "input": {
+          "bytes": 63,
+          "path": "results/redteam_invariant_1065_20261105/generated/v3/decode/control1.txt",
+          "sha256": "516dfb2781cfae42f1cb321ed17787c1f0693ab403b350ab0b98e338e09d4134"
+        },
+        "label": "control1",
+        "legal_keys": 6,
+        "output": {
+          "bytes": 3060,
+          "path": "results/redteam_invariant_1065_20261105/generated/v3/decode/control1.json",
+          "sha256": "a3a7b31de475074ccccfa2bb36755fcca388967857f18613eb0c3956f3c03246"
+        },
+        "seconds": 0.03676666700630449,
+        "supplied_key": null,
+        "visits": 209
+      },
+      "faults": [
+        {
+          "call": {
+            "A": 5,
+            "K": 3,
+            "domain": 209,
+            "fault": 1,
+            "input": {
+              "bytes": 63,
+              "path": "results/redteam_invariant_1065_20261105/generated/v3/decode/fault1_1.txt",
+              "sha256": "516dfb2781cfae42f1cb321ed17787c1f0693ab403b350ab0b98e338e09d4134"
+            },
+            "label": "fault1_1",
+            "legal_keys": 0,
+            "output": {
+              "bytes": 250,
+              "path": "results/redteam_invariant_1065_20261105/generated/v3/decode/fault1_1.json",
+              "sha256": "88b7a50070d0a86e0c894ffc53c780f1f66236ed419c438e9c278ca0a22f8751"
+            },
+            "seconds": 0.08499908400699496,
+            "supplied_key": null,
+            "visits": 209
+          },
+          "caught": true,
+          "fault": 1
+        },
+        {
+          "call": {
+            "A": 5,
+            "K": 3,
+            "domain": 209,
+            "fault": 2,
+            "input": {
+              "bytes": 63,
+              "path": "results/redteam_invariant_1065_20261105/generated/v3/decode/fault1_2.txt",
+              "sha256": "516dfb2781cfae42f1cb321ed17787c1f0693ab403b350ab0b98e338e09d4134"
+            },
+            "label": "fault1_2",
+            "legal_keys": 0,
+            "output": {
+              "bytes": 251,
+              "path": "results/redteam_invariant_1065_20261105/generated/v3/decode/fault1_2.json",
+              "sha256": "c3a06afa0c08b78202b00ee7a24ffec87fdd1c6ad298b84f0356924aabcb6f6c"
+            },
+            "seconds": 0.03613891699933447,
+            "supplied_key": null,
+            "visits": 209
+          },
+          "caught": true,
+          "fault": 2
+        },
+        {
+          "call": {
+            "A": 5,
+            "K": 3,
+            "domain": 209,
+            "fault": 3,
+            "input": {
+              "bytes": 63,
+              "path": "results/redteam_invariant_1065_20261105/generated/v3/decode/fault1_3.txt",
+              "sha256": "516dfb2781cfae42f1cb321ed17787c1f0693ab403b350ab0b98e338e09d4134"
+            },
+            "label": "fault1_3",
+            "legal_keys": 6,
+            "output": {
+              "bytes": 2799,
+              "path": "results/redteam_invariant_1065_20261105/generated/v3/decode/fault1_3.json",
+              "sha256": "d844ea152091360eebdc3fd05ed3eb5477933107fdf77b91b775c97e1215b8a1"
+            },
+            "seconds": 0.039395208994392306,
+            "supplied_key": null,
+            "visits": 209
+          },
+          "caught": true,
+          "fault": 3
+        }
+      ],
+      "key": 78,
+      "legal_keys": 6,
+      "seed": 1065460001
+    },
+    {
+      "call": {
+        "A": 5,
+        "K": 3,
+        "domain": 216,
+        "fault": 0,
+        "input": {
+          "bytes": 59,
+          "path": "results/redteam_invariant_1065_20261105/generated/v3/decode/control2.txt",
+          "sha256": "b92e5576945cc62abe498818eb984e9ee1fbb7af0eef62f5c720602be40d544d"
+        },
+        "label": "control2",
+        "legal_keys": 8,
+        "output": {
+          "bytes": 3913,
+          "path": "results/redteam_invariant_1065_20261105/generated/v3/decode/control2.json",
+          "sha256": "e12416c0acb25f9ea66c26e02c2df4dfee1954b23d34d1906097d068a52e032c"
+        },
+        "seconds": 0.03334224998252466,
+        "supplied_key": null,
+        "visits": 216
+      },
+      "faults": [
+        {
+          "call": {
+            "A": 5,
+            "K": 3,
+            "domain": 216,
+            "fault": 1,
+            "input": {
+              "bytes": 59,
+              "path": "results/redteam_invariant_1065_20261105/generated/v3/decode/fault2_1.txt",
+              "sha256": "b92e5576945cc62abe498818eb984e9ee1fbb7af0eef62f5c720602be40d544d"
+            },
+            "label": "fault2_1",
+            "legal_keys": 0,
+            "output": {
+              "bytes": 250,
+              "path": "results/redteam_invariant_1065_20261105/generated/v3/decode/fault2_1.json",
+              "sha256": "448bb548554cff7db0345ba257412221c066b75a056333c389ba51c7f1e3e886"
+            },
+            "seconds": 0.04201999999349937,
+            "supplied_key": null,
+            "visits": 216
+          },
+          "caught": true,
+          "fault": 1
+        },
+        {
+          "call": {
+            "A": 5,
+            "K": 3,
+            "domain": 216,
+            "fault": 2,
+            "input": {
+              "bytes": 59,
+              "path": "results/redteam_invariant_1065_20261105/generated/v3/decode/fault2_2.txt",
+              "sha256": "b92e5576945cc62abe498818eb984e9ee1fbb7af0eef62f5c720602be40d544d"
+            },
+            "label": "fault2_2",
+            "legal_keys": 4,
+            "output": {
+              "bytes": 2211,
+              "path": "results/redteam_invariant_1065_20261105/generated/v3/decode/fault2_2.json",
+              "sha256": "fa71431a718ef1567b26b82aa664d9102c25a14566101584fbd3740e53c1e653"
+            },
+            "seconds": 0.03138037500320934,
+            "supplied_key": null,
+            "visits": 216
+          },
+          "caught": true,
+          "fault": 2
+        },
+        {
+          "call": {
+            "A": 5,
+            "K": 3,
+            "domain": 216,
+            "fault": 3,
+            "input": {
+              "bytes": 59,
+              "path": "results/redteam_invariant_1065_20261105/generated/v3/decode/fault2_3.txt",
+              "sha256": "b92e5576945cc62abe498818eb984e9ee1fbb7af0eef62f5c720602be40d544d"
+            },
+            "label": "fault2_3",
+            "legal_keys": 8,
+            "output": {
+              "bytes": 3574,
+              "path": "results/redteam_invariant_1065_20261105/generated/v3/decode/fault2_3.json",
+              "sha256": "970f38a85248ca5ac7fbf7b297988c2442ee854ffe72444109997f8cc48ccddb"
+            },
+            "seconds": 0.037229042005492374,
+            "supplied_key": null,
+            "visits": 216
+          },
+          "caught": true,
+          "fault": 3
+        }
+      ],
+      "key": 75,
+      "legal_keys": 8,
+      "seed": 1065460002
+    },
+    {
+      "call": {
+        "A": 5,
+        "K": 3,
+        "domain": 209,
+        "fault": 0,
+        "input": {
+          "bytes": 61,
+          "path": "results/redteam_invariant_1065_20261105/generated/v3/decode/control3.txt",
+          "sha256": "030bb3592225af2846cb8455e56565989b9cee505a82024bc1eb5837498fe23e"
+        },
+        "label": "control3",
+        "legal_keys": 8,
+        "output": {
+          "bytes": 3911,
+          "path": "results/redteam_invariant_1065_20261105/generated/v3/decode/control3.json",
+          "sha256": "d3403c467f00dc37415119fed05c4ca0fe58974d384df77c1a90eada262c1b72"
+        },
+        "seconds": 0.09939833299722522,
+        "supplied_key": null,
+        "visits": 209
+      },
+      "faults": [
+        {
+          "call": {
+            "A": 5,
+            "K": 3,
+            "domain": 209,
+            "fault": 1,
+            "input": {
+              "bytes": 61,
+              "path": "results/redteam_invariant_1065_20261105/generated/v3/decode/fault3_1.txt",
+              "sha256": "030bb3592225af2846cb8455e56565989b9cee505a82024bc1eb5837498fe23e"
+            },
+            "label": "fault3_1",
+            "legal_keys": 0,
+            "output": {
+              "bytes": 250,
+              "path": "results/redteam_invariant_1065_20261105/generated/v3/decode/fault3_1.json",
+              "sha256": "88b7a50070d0a86e0c894ffc53c780f1f66236ed419c438e9c278ca0a22f8751"
+            },
+            "seconds": 0.03707412499352358,
+            "supplied_key": null,
+            "visits": 209
+          },
+          "caught": true,
+          "fault": 1
+        },
+        {
+          "call": {
+            "A": 5,
+            "K": 3,
+            "domain": 209,
+            "fault": 2,
+            "input": {
+              "bytes": 61,
+              "path": "results/redteam_invariant_1065_20261105/generated/v3/decode/fault3_2.txt",
+              "sha256": "030bb3592225af2846cb8455e56565989b9cee505a82024bc1eb5837498fe23e"
+            },
+            "label": "fault3_2",
+            "legal_keys": 0,
+            "output": {
+              "bytes": 251,
+              "path": "results/redteam_invariant_1065_20261105/generated/v3/decode/fault3_2.json",
+              "sha256": "5a4d22f1ce6331fcc9e606c36bcc6a5249cf6f2b4d6fcb60bf5cf63eef8827f3"
+            },
+            "seconds": 0.03769900000770576,
+            "supplied_key": null,
+            "visits": 209
+          },
+          "caught": true,
+          "fault": 2
+        },
+        {
+          "call": {
+            "A": 5,
+            "K": 3,
+            "domain": 209,
+            "fault": 3,
+            "input": {
+              "bytes": 61,
+              "path": "results/redteam_invariant_1065_20261105/generated/v3/decode/fault3_3.txt",
+              "sha256": "030bb3592225af2846cb8455e56565989b9cee505a82024bc1eb5837498fe23e"
+            },
+            "label": "fault3_3",
+            "legal_keys": 12,
+            "output": {
+              "bytes": 5121,
+              "path": "results/redteam_invariant_1065_20261105/generated/v3/decode/fault3_3.json",
+              "sha256": "d3fe4ea79cd53070d88cf7f38af835e937f0c9af38cc6030f0e97c0f398966bd"
+            },
+            "seconds": 0.034166500001447275,
+            "supplied_key": null,
+            "visits": 209
+          },
+          "caught": true,
+          "fault": 3
+        }
+      ],
+      "key": 160,
+      "legal_keys": 8,
+      "seed": 1065460003
+    },
+    {
+      "call": {
+        "A": 5,
+        "K": 3,
+        "domain": 216,
+        "fault": 0,
+        "input": {
+          "bytes": 61,
+          "path": "results/redteam_invariant_1065_20261105/generated/v3/decode/control4.txt",
+          "sha256": "a8812e18dc0120b7686f38b6829f06f631b84349cab7fcc7a8d448d4f057a4e2"
+        },
+        "label": "control4",
+        "legal_keys": 4,
+        "output": {
+          "bytes": 2211,
+          "path": "results/redteam_invariant_1065_20261105/generated/v3/decode/control4.json",
+          "sha256": "9f23ef395e6db36e73b62d54309dd847681244c4dd6e9ab430367e4c1aaeb98e"
+        },
+        "seconds": 0.02600191699457355,
+        "supplied_key": null,
+        "visits": 216
+      },
+      "faults": [
+        {
+          "call": {
+            "A": 5,
+            "K": 3,
+            "domain": 216,
+            "fault": 1,
+            "input": {
+              "bytes": 61,
+              "path": "results/redteam_invariant_1065_20261105/generated/v3/decode/fault4_1.txt",
+              "sha256": "a8812e18dc0120b7686f38b6829f06f631b84349cab7fcc7a8d448d4f057a4e2"
+            },
+            "label": "fault4_1",
+            "legal_keys": 0,
+            "output": {
+              "bytes": 250,
+              "path": "results/redteam_invariant_1065_20261105/generated/v3/decode/fault4_1.json",
+              "sha256": "448bb548554cff7db0345ba257412221c066b75a056333c389ba51c7f1e3e886"
+            },
+            "seconds": 0.03517812499194406,
+            "supplied_key": null,
+            "visits": 216
+          },
+          "caught": true,
+          "fault": 1
+        },
+        {
+          "call": {
+            "A": 5,
+            "K": 3,
+            "domain": 216,
+            "fault": 2,
+            "input": {
+              "bytes": 61,
+              "path": "results/redteam_invariant_1065_20261105/generated/v3/decode/fault4_2.txt",
+              "sha256": "a8812e18dc0120b7686f38b6829f06f631b84349cab7fcc7a8d448d4f057a4e2"
+            },
+            "label": "fault4_2",
+            "legal_keys": 0,
+            "output": {
+              "bytes": 251,
+              "path": "results/redteam_invariant_1065_20261105/generated/v3/decode/fault4_2.json",
+              "sha256": "9c56ba3deea83b77a89528683e509293a7f0b64407c71cda5f31780009bfd4c4"
+            },
+            "seconds": 0.028517708007711917,
+            "supplied_key": null,
+            "visits": 216
+          },
+          "caught": true,
+          "fault": 2
+        },
+        {
+          "call": {
+            "A": 5,
+            "K": 3,
+            "domain": 216,
+            "fault": 3,
+            "input": {
+              "bytes": 61,
+              "path": "results/redteam_invariant_1065_20261105/generated/v3/decode/fault4_3.txt",
+              "sha256": "a8812e18dc0120b7686f38b6829f06f631b84349cab7fcc7a8d448d4f057a4e2"
+            },
+            "label": "fault4_3",
+            "legal_keys": 4,
+            "output": {
+              "bytes": 2028,
+              "path": "results/redteam_invariant_1065_20261105/generated/v3/decode/fault4_3.json",
+              "sha256": "3731a94e26c260bbb49736d18df5eb2edf5d3fbde4d800ca24d7350d55c00fd8"
+            },
+            "seconds": 0.02869104198180139,
+            "supplied_key": null,
+            "visits": 216
+          },
+          "caught": true,
+          "fault": 3
+        }
+      ],
+      "key": 63,
+      "legal_keys": 4,
+      "seed": 1065460004
+    },
+    {
+      "call": {
+        "A": 5,
+        "K": 3,
+        "domain": 209,
+        "fault": 0,
+        "input": {
+          "bytes": 60,
+          "path": "results/redteam_invariant_1065_20261105/generated/v3/decode/control5.txt",
+          "sha256": "9634d5f207110b152106c6529cda3142a24654e3271501b03f56ef8453f12e9c"
+        },
+        "label": "control5",
+        "legal_keys": 4,
+        "output": {
+          "bytes": 2214,
+          "path": "results/redteam_invariant_1065_20261105/generated/v3/decode/control5.json",
+          "sha256": "421601ea00536ecaeccec925c5bcd09dba374bdaa2083fca9eee6ab21e48a37f"
+        },
+        "seconds": 0.03159804199822247,
+        "supplied_key": null,
+        "visits": 209
+      },
+      "faults": [
+        {
+          "call": {
+            "A": 5,
+            "K": 3,
+            "domain": 209,
+            "fault": 1,
+            "input": {
+              "bytes": 60,
+              "path": "results/redteam_invariant_1065_20261105/generated/v3/decode/fault5_1.txt",
+              "sha256": "9634d5f207110b152106c6529cda3142a24654e3271501b03f56ef8453f12e9c"
+            },
+            "label": "fault5_1",
+            "legal_keys": 0,
+            "output": {
+              "bytes": 250,
+              "path": "results/redteam_invariant_1065_20261105/generated/v3/decode/fault5_1.json",
+              "sha256": "88b7a50070d0a86e0c894ffc53c780f1f66236ed419c438e9c278ca0a22f8751"
+            },
+            "seconds": 0.03044691597460769,
+            "supplied_key": null,
+            "visits": 209
+          },
+          "caught": true,
+          "fault": 1
+        },
+        {
+          "call": {
+            "A": 5,
+            "K": 3,
+            "domain": 209,
+            "fault": 2,
+            "input": {
+              "bytes": 60,
+              "path": "results/redteam_invariant_1065_20261105/generated/v3/decode/fault5_2.txt",
+              "sha256": "9634d5f207110b152106c6529cda3142a24654e3271501b03f56ef8453f12e9c"
+            },
+            "label": "fault5_2",
+            "legal_keys": 0,
+            "output": {
+              "bytes": 251,
+              "path": "results/redteam_invariant_1065_20261105/generated/v3/decode/fault5_2.json",
+              "sha256": "7d8efa6ed9b75c9a0f125d2015806f3b11384bc4d9ce712fe2e941503f58af39"
+            },
+            "seconds": 0.0450243329978548,
+            "supplied_key": null,
+            "visits": 209
+          },
+          "caught": true,
+          "fault": 2
+        },
+        {
+          "call": {
+            "A": 5,
+            "K": 3,
+            "domain": 209,
+            "fault": 3,
+            "input": {
+              "bytes": 60,
+              "path": "results/redteam_invariant_1065_20261105/generated/v3/decode/fault5_3.txt",
+              "sha256": "9634d5f207110b152106c6529cda3142a24654e3271501b03f56ef8453f12e9c"
+            },
+            "label": "fault5_3",
+            "legal_keys": 4,
+            "output": {
+              "bytes": 2031,
+              "path": "results/redteam_invariant_1065_20261105/generated/v3/decode/fault5_3.json",
+              "sha256": "d6434fe0008d75e05595ac7d2751256ce338bd9b8d2839dfc4f4f72e5daa3b51"
+            },
+            "seconds": 0.0281611249956768,
+            "supplied_key": null,
+            "visits": 209
+          },
+          "caught": true,
+          "fault": 3
+        }
+      ],
+      "key": 132,
+      "legal_keys": 4,
+      "seed": 1065460005
+    },
+    {
+      "call": {
+        "A": 5,
+        "K": 3,
+        "domain": 216,
+        "fault": 0,
+        "input": {
+          "bytes": 60,
+          "path": "results/redteam_invariant_1065_20261105/generated/v3/decode/control6.txt",
+          "sha256": "15d0469eeb68afb0c0fb617b1b4ae6781b08d435220398dc92400ba28d4fe5eb"
+        },
+        "label": "control6",
+        "legal_keys": 6,
+        "output": {
+          "bytes": 3063,
+          "path": "results/redteam_invariant_1065_20261105/generated/v3/decode/control6.json",
+          "sha256": "c1e7ad021dba26ce8595280acc7c61262498e42e3756e51ad0651f17b9a26b6a"
+        },
+        "seconds": 0.025387417001184076,
+        "supplied_key": null,
+        "visits": 216
+      },
+      "faults": [
+        {
+          "call": {
+            "A": 5,
+            "K": 3,
+            "domain": 216,
+            "fault": 1,
+            "input": {
+              "bytes": 60,
+              "path": "results/redteam_invariant_1065_20261105/generated/v3/decode/fault6_1.txt",
+              "sha256": "15d0469eeb68afb0c0fb617b1b4ae6781b08d435220398dc92400ba28d4fe5eb"
+            },
+            "label": "fault6_1",
+            "legal_keys": 0,
+            "output": {
+              "bytes": 250,
+              "path": "results/redteam_invariant_1065_20261105/generated/v3/decode/fault6_1.json",
+              "sha256": "9a7c55f66e144577a477b79d15d12544a4281eed2176674a1adcbeb2b7d0a7ed"
+            },
+            "seconds": 0.02291204102220945,
+            "supplied_key": null,
+            "visits": 216
+          },
+          "caught": true,
+          "fault": 1
+        },
+        {
+          "call": {
+            "A": 5,
+            "K": 3,
+            "domain": 216,
+            "fault": 2,
+            "input": {
+              "bytes": 60,
+              "path": "results/redteam_invariant_1065_20261105/generated/v3/decode/fault6_2.txt",
+              "sha256": "15d0469eeb68afb0c0fb617b1b4ae6781b08d435220398dc92400ba28d4fe5eb"
+            },
+            "label": "fault6_2",
+            "legal_keys": 0,
+            "output": {
+              "bytes": 251,
+              "path": "results/redteam_invariant_1065_20261105/generated/v3/decode/fault6_2.json",
+              "sha256": "7da217b55e172e392b8539e090d824ef7496222f218775330a86690e05206534"
+            },
+            "seconds": 0.028153374994872138,
+            "supplied_key": null,
+            "visits": 216
+          },
+          "caught": true,
+          "fault": 2
+        },
+        {
+          "call": {
+            "A": 5,
+            "K": 3,
+            "domain": 216,
+            "fault": 3,
+            "input": {
+              "bytes": 60,
+              "path": "results/redteam_invariant_1065_20261105/generated/v3/decode/fault6_3.txt",
+              "sha256": "15d0469eeb68afb0c0fb617b1b4ae6781b08d435220398dc92400ba28d4fe5eb"
+            },
+            "label": "fault6_3",
+            "legal_keys": 8,
+            "output": {
+              "bytes": 3574,
+              "path": "results/redteam_invariant_1065_20261105/generated/v3/decode/fault6_3.json",
+              "sha256": "d91937463d138871d446fe2d17bc275d3ddf6fea43f7704fb5b1f0924dbc3653"
+            },
+            "seconds": 0.023396500007947907,
+            "supplied_key": null,
+            "visits": 216
+          },
+          "caught": true,
+          "fault": 3
+        }
+      ],
+      "key": 128,
+      "legal_keys": 6,
+      "seed": 1065460006
+    },
+    {
+      "call": {
+        "A": 5,
+        "K": 3,
+        "domain": 209,
+        "fault": 0,
+        "input": {
+          "bytes": 59,
+          "path": "results/redteam_invariant_1065_20261105/generated/v3/decode/control7.txt",
+          "sha256": "6afbe845160af2ab2be8295f6e444cf248369a4d4761c97e35084e65447e9d8b"
+        },
+        "label": "control7",
+        "legal_keys": 6,
+        "output": {
+          "bytes": 3063,
+          "path": "results/redteam_invariant_1065_20261105/generated/v3/decode/control7.json",
+          "sha256": "956898e1d1edb29e9be78d22127fb44a0875c504fdb2a257e84e148a129020e6"
+        },
+        "seconds": 0.021823042014148086,
+        "supplied_key": null,
+        "visits": 209
+      },
+      "faults": [
+        {
+          "call": {
+            "A": 5,
+            "K": 3,
+            "domain": 209,
+            "fault": 1,
+            "input": {
+              "bytes": 59,
+              "path": "results/redteam_invariant_1065_20261105/generated/v3/decode/fault7_1.txt",
+              "sha256": "6afbe845160af2ab2be8295f6e444cf248369a4d4761c97e35084e65447e9d8b"
+            },
+            "label": "fault7_1",
+            "legal_keys": 0,
+            "output": {
+              "bytes": 251,
+              "path": "results/redteam_invariant_1065_20261105/generated/v3/decode/fault7_1.json",
+              "sha256": "3fb953da898801c7d6f511d02cb6941ad87f683fea1f76728d1d4b2b70acb3f9"
+            },
+            "seconds": 0.03656120799132623,
+            "supplied_key": null,
+            "visits": 209
+          },
+          "caught": true,
+          "fault": 1
+        },
+        {
+          "call": {
+            "A": 5,
+            "K": 3,
+            "domain": 209,
+            "fault": 2,
+            "input": {
+              "bytes": 59,
+              "path": "results/redteam_invariant_1065_20261105/generated/v3/decode/fault7_2.txt",
+              "sha256": "6afbe845160af2ab2be8295f6e444cf248369a4d4761c97e35084e65447e9d8b"
+            },
+            "label": "fault7_2",
+            "legal_keys": 0,
+            "output": {
+              "bytes": 251,
+              "path": "results/redteam_invariant_1065_20261105/generated/v3/decode/fault7_2.json",
+              "sha256": "19c6d75c1536022190a90a898a33d01f25dcba18072a3666f040bc09cedbbdef"
+            },
+            "seconds": 0.0857684169895947,
+            "supplied_key": null,
+            "visits": 209
+          },
+          "caught": true,
+          "fault": 2
+        },
+        {
+          "call": {
+            "A": 5,
+            "K": 3,
+            "domain": 209,
+            "fault": 3,
+            "input": {
+              "bytes": 59,
+              "path": "results/redteam_invariant_1065_20261105/generated/v3/decode/fault7_3.txt",
+              "sha256": "6afbe845160af2ab2be8295f6e444cf248369a4d4761c97e35084e65447e9d8b"
+            },
+            "label": "fault7_3",
+            "legal_keys": 8,
+            "output": {
+              "bytes": 3572,
+              "path": "results/redteam_invariant_1065_20261105/generated/v3/decode/fault7_3.json",
+              "sha256": "9e6c59d19ca169a5c79678fa438896ff6aef4a2e8ae1f3498f38da04ed4804bd"
+            },
+            "seconds": 0.029067750001559034,
+            "supplied_key": null,
+            "visits": 209
+          },
+          "caught": true,
+          "fault": 3
+        }
+      ],
+      "key": 189,
+      "legal_keys": 6,
+      "seed": 1065460007
+    },
+    {
+      "call": {
+        "A": 5,
+        "K": 3,
+        "domain": 216,
+        "fault": 0,
+        "input": {
+          "bytes": 58,
+          "path": "results/redteam_invariant_1065_20261105/generated/v3/decode/control8.txt",
+          "sha256": "6db3c47b260aee5017cbabf00f615f326ed1de8cfe47ff9a60319b5e735a9cbf"
+        },
+        "label": "control8",
+        "legal_keys": 2,
+        "output": {
+          "bytes": 1360,
+          "path": "results/redteam_invariant_1065_20261105/generated/v3/decode/control8.json",
+          "sha256": "3a263754a80bf4b58da07da2a6d1b9a322c33a5c1b7db08178e26705798b8e76"
+        },
+        "seconds": 0.042921625019516796,
+        "supplied_key": null,
+        "visits": 216
+      },
+      "faults": [
+        {
+          "call": {
+            "A": 5,
+            "K": 3,
+            "domain": 216,
+            "fault": 1,
+            "input": {
+              "bytes": 58,
+              "path": "results/redteam_invariant_1065_20261105/generated/v3/decode/fault8_1.txt",
+              "sha256": "6db3c47b260aee5017cbabf00f615f326ed1de8cfe47ff9a60319b5e735a9cbf"
+            },
+            "label": "fault8_1",
+            "legal_keys": 0,
+            "output": {
+              "bytes": 250,
+              "path": "results/redteam_invariant_1065_20261105/generated/v3/decode/fault8_1.json",
+              "sha256": "9a7c55f66e144577a477b79d15d12544a4281eed2176674a1adcbeb2b7d0a7ed"
+            },
+            "seconds": 0.024705791991436854,
+            "supplied_key": null,
+            "visits": 216
+          },
+          "caught": true,
+          "fault": 1
+        },
+        {
+          "call": {
+            "A": 5,
+            "K": 3,
+            "domain": 216,
+            "fault": 2,
+            "input": {
+              "bytes": 58,
+              "path": "results/redteam_invariant_1065_20261105/generated/v3/decode/fault8_2.txt",
+              "sha256": "6db3c47b260aee5017cbabf00f615f326ed1de8cfe47ff9a60319b5e735a9cbf"
+            },
+            "label": "fault8_2",
+            "legal_keys": 0,
+            "output": {
+              "bytes": 250,
+              "path": "results/redteam_invariant_1065_20261105/generated/v3/decode/fault8_2.json",
+              "sha256": "c86ee5a7d08e9304c1a1e00f19218c3d0b4774fee5dbc9a74c9ed072f32819d3"
+            },
+            "seconds": 0.0296969169867225,
+            "supplied_key": null,
+            "visits": 216
+          },
+          "caught": true,
+          "fault": 2
+        },
+        {
+          "call": {
+            "A": 5,
+            "K": 3,
+            "domain": 216,
+            "fault": 3,
+            "input": {
+              "bytes": 58,
+              "path": "results/redteam_invariant_1065_20261105/generated/v3/decode/fault8_3.txt",
+              "sha256": "6db3c47b260aee5017cbabf00f615f326ed1de8cfe47ff9a60319b5e735a9cbf"
+            },
+            "label": "fault8_3",
+            "legal_keys": 2,
+            "output": {
+              "bytes": 1255,
+              "path": "results/redteam_invariant_1065_20261105/generated/v3/decode/fault8_3.json",
+              "sha256": "7879b08e9ec832cf1045299d2b0d84c7beebcfa40ded96e866e28da9aaac25c5"
+            },
+            "seconds": 0.05544183301390149,
+            "supplied_key": null,
+            "visits": 216
+          },
+          "caught": true,
+          "fault": 3
+        }
+      ],
+      "key": 55,
+      "legal_keys": 2,
+      "seed": 1065460008
+    },
+    {
+      "call": {
+        "A": 5,
+        "K": 3,
+        "domain": 209,
+        "fault": 0,
+        "input": {
+          "bytes": 63,
+          "path": "results/redteam_invariant_1065_20261105/generated/v3/decode/control9.txt",
+          "sha256": "5f0b989de29da7aa1567d403716d2d2646ba9c30c179ff18200af5a9a20c44f3"
+        },
+        "label": "control9",
+        "legal_keys": 2,
+        "output": {
+          "bytes": 1359,
+          "path": "results/redteam_invariant_1065_20261105/generated/v3/decode/control9.json",
+          "sha256": "e1a788e4d9f546e30278ca1b0d4fb487b2f0776cfee6da9683252b3f4b99f41f"
+        },
+        "seconds": 0.03589204102172516,
+        "supplied_key": null,
+        "visits": 209
+      },
+      "faults": [
+        {
+          "call": {
+            "A": 5,
+            "K": 3,
+            "domain": 209,
+            "fault": 1,
+            "input": {
+              "bytes": 63,
+              "path": "results/redteam_invariant_1065_20261105/generated/v3/decode/fault9_1.txt",
+              "sha256": "5f0b989de29da7aa1567d403716d2d2646ba9c30c179ff18200af5a9a20c44f3"
+            },
+            "label": "fault9_1",
+            "legal_keys": 0,
+            "output": {
+              "bytes": 250,
+              "path": "results/redteam_invariant_1065_20261105/generated/v3/decode/fault9_1.json",
+              "sha256": "88b7a50070d0a86e0c894ffc53c780f1f66236ed419c438e9c278ca0a22f8751"
+            },
+            "seconds": 0.07410966700990684,
+            "supplied_key": null,
+            "visits": 209
+          },
+          "caught": true,
+          "fault": 1
+        },
+        {
+          "call": {
+            "A": 5,
+            "K": 3,
+            "domain": 209,
+            "fault": 2,
+            "input": {
+              "bytes": 63,
+              "path": "results/redteam_invariant_1065_20261105/generated/v3/decode/fault9_2.txt",
+              "sha256": "5f0b989de29da7aa1567d403716d2d2646ba9c30c179ff18200af5a9a20c44f3"
+            },
+            "label": "fault9_2",
+            "legal_keys": 0,
+            "output": {
+              "bytes": 251,
+              "path": "results/redteam_invariant_1065_20261105/generated/v3/decode/fault9_2.json",
+              "sha256": "ba4008ddcc3676b3971678cbeaacabe3909d0a65c9c49122919309e2b7aeb94b"
+            },
+            "seconds": 0.08744333300273865,
+            "supplied_key": null,
+            "visits": 209
+          },
+          "caught": true,
+          "fault": 2
+        },
+        {
+          "call": {
+            "A": 5,
+            "K": 3,
+            "domain": 209,
+            "fault": 3,
+            "input": {
+              "bytes": 63,
+              "path": "results/redteam_invariant_1065_20261105/generated/v3/decode/fault9_3.txt",
+              "sha256": "5f0b989de29da7aa1567d403716d2d2646ba9c30c179ff18200af5a9a20c44f3"
+            },
+            "label": "fault9_3",
+            "legal_keys": 6,
+            "output": {
+              "bytes": 2802,
+              "path": "results/redteam_invariant_1065_20261105/generated/v3/decode/fault9_3.json",
+              "sha256": "a148475dbb1897df327eded2bb64aae89b5fea639f1f3c55ed14dc977f240e94"
+            },
+            "seconds": 0.07343087499612011,
+            "supplied_key": null,
+            "visits": 209
+          },
+          "caught": true,
+          "fault": 3
+        }
+      ],
+      "key": 53,
+      "legal_keys": 2,
+      "seed": 1065460009
+    },
+    {
+      "call": {
+        "A": 5,
+        "K": 3,
+        "domain": 216,
+        "fault": 0,
+        "input": {
+          "bytes": 61,
+          "path": "results/redteam_invariant_1065_20261105/generated/v3/decode/control10.txt",
+          "sha256": "4ffca71d39bfb9c060f0217bad33e1ec6b025525fa8fd37dd0c7e05082d7bfe6"
+        },
+        "label": "control10",
+        "legal_keys": 8,
+        "output": {
+          "bytes": 3915,
+          "path": "results/redteam_invariant_1065_20261105/generated/v3/decode/control10.json",
+          "sha256": "9d4d7ecaf3e32c1f5c5ad41f1ce65c1d06a34ef1f80627aa8626a245827b62e4"
+        },
+        "seconds": 0.02538237499538809,
+        "supplied_key": null,
+        "visits": 216
+      },
+      "faults": [
+        {
+          "call": {
+            "A": 5,
+            "K": 3,
+            "domain": 216,
+            "fault": 1,
+            "input": {
+              "bytes": 61,
+              "path": "results/redteam_invariant_1065_20261105/generated/v3/decode/fault10_1.txt",
+              "sha256": "4ffca71d39bfb9c060f0217bad33e1ec6b025525fa8fd37dd0c7e05082d7bfe6"
+            },
+            "label": "fault10_1",
+            "legal_keys": 0,
+            "output": {
+              "bytes": 250,
+              "path": "results/redteam_invariant_1065_20261105/generated/v3/decode/fault10_1.json",
+              "sha256": "9a7c55f66e144577a477b79d15d12544a4281eed2176674a1adcbeb2b7d0a7ed"
+            },
+            "seconds": 0.02047441600007005,
+            "supplied_key": null,
+            "visits": 216
+          },
+          "caught": true,
+          "fault": 1
+        },
+        {
+          "call": {
+            "A": 5,
+            "K": 3,
+            "domain": 216,
+            "fault": 2,
+            "input": {
+              "bytes": 61,
+              "path": "results/redteam_invariant_1065_20261105/generated/v3/decode/fault10_2.txt",
+              "sha256": "4ffca71d39bfb9c060f0217bad33e1ec6b025525fa8fd37dd0c7e05082d7bfe6"
+            },
+            "label": "fault10_2",
+            "legal_keys": 0,
+            "output": {
+              "bytes": 251,
+              "path": "results/redteam_invariant_1065_20261105/generated/v3/decode/fault10_2.json",
+              "sha256": "9513eb68b0f7c58a7bea0689f3955fd18d9bc30dfd9b9e7ce15a58555acc9acf"
+            },
+            "seconds": 0.06687729101395234,
+            "supplied_key": null,
+            "visits": 216
+          },
+          "caught": true,
+          "fault": 2
+        },
+        {
+          "call": {
+            "A": 5,
+            "K": 3,
+            "domain": 216,
+            "fault": 3,
+            "input": {
+              "bytes": 61,
+              "path": "results/redteam_invariant_1065_20261105/generated/v3/decode/fault10_3.txt",
+              "sha256": "4ffca71d39bfb9c060f0217bad33e1ec6b025525fa8fd37dd0c7e05082d7bfe6"
+            },
+            "label": "fault10_3",
+            "legal_keys": 12,
+            "output": {
+              "bytes": 5119,
+              "path": "results/redteam_invariant_1065_20261105/generated/v3/decode/fault10_3.json",
+              "sha256": "d02999b3a492a8e6c1ed41156f883c59f19a5614cb233ce9a7dd8411e4ae6bf2"
+            },
+            "seconds": 0.02962079201824963,
+            "supplied_key": null,
+            "visits": 216
+          },
+          "caught": true,
+          "fault": 3
+        }
+      ],
+      "key": 145,
+      "legal_keys": 8,
+      "seed": 1065460010
+    },
+    {
+      "call": {
+        "A": 5,
+        "K": 3,
+        "domain": 209,
+        "fault": 0,
+        "input": {
+          "bytes": 61,
+          "path": "results/redteam_invariant_1065_20261105/generated/v3/decode/control11.txt",
+          "sha256": "2c67fe6179f1dcb54f37d2e557b8afb42d2b741dcc0ca040f6b2f1bae2f096b4"
+        },
+        "label": "control11",
+        "legal_keys": 4,
+        "output": {
+          "bytes": 2211,
+          "path": "results/redteam_invariant_1065_20261105/generated/v3/decode/control11.json",
+          "sha256": "a835aae9bef3f7d3791e775fd7345e035bca13fc6612b4ab2ba7c6db87c58be4"
+        },
+        "seconds": 0.023843833012506366,
+        "supplied_key": null,
+        "visits": 209
+      },
+      "faults": [
+        {
+          "call": {
+            "A": 5,
+            "K": 3,
+            "domain": 209,
+            "fault": 1,
+            "input": {
+              "bytes": 61,
+              "path": "results/redteam_invariant_1065_20261105/generated/v3/decode/fault11_1.txt",
+              "sha256": "2c67fe6179f1dcb54f37d2e557b8afb42d2b741dcc0ca040f6b2f1bae2f096b4"
+            },
+            "label": "fault11_1",
+            "legal_keys": 0,
+            "output": {
+              "bytes": 250,
+              "path": "results/redteam_invariant_1065_20261105/generated/v3/decode/fault11_1.json",
+              "sha256": "88b7a50070d0a86e0c894ffc53c780f1f66236ed419c438e9c278ca0a22f8751"
+            },
+            "seconds": 0.03366866701981053,
+            "supplied_key": null,
+            "visits": 209
+          },
+          "caught": true,
+          "fault": 1
+        },
+        {
+          "call": {
+            "A": 5,
+            "K": 3,
+            "domain": 209,
+            "fault": 2,
+            "input": {
+              "bytes": 61,
+              "path": "results/redteam_invariant_1065_20261105/generated/v3/decode/fault11_2.txt",
+              "sha256": "2c67fe6179f1dcb54f37d2e557b8afb42d2b741dcc0ca040f6b2f1bae2f096b4"
+            },
+            "label": "fault11_2",
+            "legal_keys": 0,
+            "output": {
+              "bytes": 251,
+              "path": "results/redteam_invariant_1065_20261105/generated/v3/decode/fault11_2.json",
+              "sha256": "e1e31c5543f0d0368cdcc993400b2374d980327ceee68360dd2d0ff051271fac"
+            },
+            "seconds": 0.02514091701596044,
+            "supplied_key": null,
+            "visits": 209
+          },
+          "caught": true,
+          "fault": 2
+        },
+        {
+          "call": {
+            "A": 5,
+            "K": 3,
+            "domain": 209,
+            "fault": 3,
+            "input": {
+              "bytes": 61,
+              "path": "results/redteam_invariant_1065_20261105/generated/v3/decode/fault11_3.txt",
+              "sha256": "2c67fe6179f1dcb54f37d2e557b8afb42d2b741dcc0ca040f6b2f1bae2f096b4"
+            },
+            "label": "fault11_3",
+            "legal_keys": 4,
+            "output": {
+              "bytes": 2028,
+              "path": "results/redteam_invariant_1065_20261105/generated/v3/decode/fault11_3.json",
+              "sha256": "f97bb82504e73db4851ffe062d8850c2ef31e7a825a492feb1d04d53e2c361e5"
+            },
+            "seconds": 0.030471957987174392,
+            "supplied_key": null,
+            "visits": 209
+          },
+          "caught": true,
+          "fault": 3
+        }
+      ],
+      "key": 201,
+      "legal_keys": 4,
+      "seed": 1065460011
+    }
+  ],
+  "reduced_census_key_text_comparisons": 12,
+  "status": "PASS"
+}
