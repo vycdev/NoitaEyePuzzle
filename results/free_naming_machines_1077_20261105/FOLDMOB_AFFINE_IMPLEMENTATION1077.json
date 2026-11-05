@@ -1,0 +1,32 @@
+{
+  "before_any_affine_plant": true,
+  "binary": {
+    "bytes": 115352,
+    "path": "generated/fm1077/affine_v2",
+    "sha256": "2204cf9e3c6beab5ec4ae1010ada912e7f75bd8cf99aedbdd8cced808f14e5a6"
+  },
+  "campaign": {
+    "bytes": 11729,
+    "path": "scripts/fm1077_campaign.py",
+    "sha256": "1d7a9582363c81cdec4e1c58a1760aaa368fc0224f7ac9f430e9a9ec3885c3a5"
+  },
+  "controls": {
+    "bytes": 3708,
+    "path": "results/free_naming_machines_1077_20261105/FOLD3POINT_CONTROLS1077.json",
+    "sha256": "595b3bb357921b6773c5e5a53823df5c6350c240f4f9bfa099dd85ca8b6b19d4"
+  },
+  "machine": "FOLDMOB",
+  "mode": "affine",
+  "proof": "PGL2(F81)acts sharply3transitively on82points. For numeric first3labels distinct and below82, source first3are0..25. Enumerate26^3source triples, retain distinct physical coordinates x0=r_a,x1=U_a(r_b),x2=U_a(U_b(r_c)). IndexT_x maps(0,1,infinity)to(x0,x1,x2), andT_y to numeric first3labels. Unique reset=T_y composed inverseT_x. Its basis images index one of all531360paid resets. Every legal reset has exactly one decoded source triple, so the candidate enumeration is complete without duplicates. Other prefixes use the unchanged full531360reset scan. All other machines, selector, source, null law, budgets and grading unchanged.",
+  "solver_consumer": {
+    "bytes": 2296,
+    "path": "scripts/fm1077_solver.py",
+    "sha256": "d0546e815481caa72d1d0a3c01043380fcbe4490c2b8b7f0a773b0bc4bcfad0b"
+  },
+  "source": {
+    "bytes": 10337,
+    "path": "scripts/fm1077_affine_v2.cpp",
+    "sha256": "25227d7db3837dde6d2d5e25fa80a53c0d4e35fc085af65709598654c386b22c"
+  },
+  "stage": "Synthetic-only pre-affine-plant exact acceleration; free-naming engine untouched."
+}
