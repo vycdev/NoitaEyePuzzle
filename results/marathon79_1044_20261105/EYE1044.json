@@ -1,0 +1,2243 @@
+{
+  "K": 4,
+  "candidates": [
+    {
+      "candidate": "RINGHEAP",
+      "counter": {
+        "brute": false,
+        "cpu_seconds": 0.11364099999999988,
+        "engine": "counts",
+        "input": {
+          "bytes": 89414,
+          "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/marathon79_1044_20261105/generated/inputs/eyes_RINGHEAP.in",
+          "sha256": "68b1ee4b354af49c49f6db3c6f589fddf1a5eefe178dc357c4f6ae00614a6a47"
+        },
+        "mutant": null,
+        "name": "eyes_RINGHEAP",
+        "output": {
+          "bytes": 4051,
+          "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/marathon79_1044_20261105/generated/outputs/eyes_RINGHEAP.jsonl",
+          "sha256": "f88a18e904946f90a3ce5133da7eac4d76a0326a0150ffcca9e3482d0afea782"
+        },
+        "packets": 26,
+        "wall_seconds": 0.1932520830014255,
+        "words": 18954
+      },
+      "exact_p": 1.0,
+      "exact_p_denominator": 1,
+      "exact_p_numerator": 1,
+      "eye_entries": 26,
+      "eye_keys": 0,
+      "eye_survivors": 0,
+      "null_entries": 104,
+      "null_keys": 0,
+      "null_survivors": 0,
+      "paired_b": 0,
+      "paired_c": 0,
+      "physical_check": {
+        "all_survivors_checked": true,
+        "candidate": "RINGHEAP",
+        "dead_eye_checked": 20,
+        "dead_null_checked": 20,
+        "eye": {
+          "brute": false,
+          "cpu_seconds": 0.9398419999999994,
+          "engine": "physical",
+          "input": {
+            "bytes": 68780,
+            "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/marathon79_1044_20261105/generated/inputs/physical_eyes_RINGHEAP.in",
+            "sha256": "d9421fbdc4464b3ea965395f9dbc8c0376faeb05d2eae84758bbbf6d72e888a3"
+          },
+          "mutant": null,
+          "name": "physical_eyes_RINGHEAP",
+          "output": {
+            "bytes": 1858,
+            "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/marathon79_1044_20261105/generated/outputs/physical_eyes_RINGHEAP.jsonl",
+            "sha256": "9902bcaab82cf2c560e853ba81541c04859bea456f355aa7a12da6df0117a265"
+          },
+          "packets": 20,
+          "wall_seconds": 1.0726559580070898,
+          "words": 14580
+        },
+        "null": {
+          "brute": false,
+          "cpu_seconds": 0.935038,
+          "engine": "physical",
+          "input": {
+            "bytes": 68780,
+            "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/marathon79_1044_20261105/generated/inputs/physical_nulls_RINGHEAP.in",
+            "sha256": "e5a8c14f7cb050e10f5c6978ee24afbd79ce2a815a226637cceabeab60e14cc5"
+          },
+          "mutant": null,
+          "name": "physical_nulls_RINGHEAP",
+          "output": {
+            "bytes": 1857,
+            "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/marathon79_1044_20261105/generated/outputs/physical_nulls_RINGHEAP.jsonl",
+            "sha256": "a0408da029ad2b8f5fb11ed63126a39cd5f8a4d9724a6e2516df59e89fd5cf75"
+          },
+          "packets": 20,
+          "wall_seconds": 1.14497941598529,
+          "words": 14580
+        },
+        "selected_eye": [
+          0,
+          1,
+          2,
+          4,
+          5,
+          6,
+          7,
+          10,
+          11,
+          12,
+          15,
+          16,
+          17,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25
+        ],
+        "selected_null": [
+          2,
+          3,
+          11,
+          23,
+          24,
+          27,
+          35,
+          36,
+          38,
+          47,
+          51,
+          55,
+          63,
+          77,
+          80,
+          85,
+          88,
+          96,
+          98,
+          102
+        ],
+        "status": "AGREES"
+      },
+      "rows": [
+        {
+          "config": 0,
+          "j": 0,
+          "null_survivor_ids": [
+            [],
+            [],
+            [],
+            []
+          ],
+          "survivor_ids": []
+        },
+        {
+          "config": 1,
+          "j": 1,
+          "null_survivor_ids": [
+            [],
+            [],
+            [],
+            []
+          ],
+          "survivor_ids": []
+        },
+        {
+          "config": 2,
+          "j": 2,
+          "null_survivor_ids": [
+            [],
+            [],
+            [],
+            []
+          ],
+          "survivor_ids": []
+        },
+        {
+          "config": 3,
+          "j": 3,
+          "null_survivor_ids": [
+            [],
+            [],
+            [],
+            []
+          ],
+          "survivor_ids": []
+        },
+        {
+          "config": 4,
+          "j": 4,
+          "null_survivor_ids": [
+            [],
+            [],
+            [],
+            []
+          ],
+          "survivor_ids": []
+        },
+        {
+          "config": 5,
+          "j": 5,
+          "null_survivor_ids": [
+            [],
+            [],
+            [],
+            []
+          ],
+          "survivor_ids": []
+        },
+        {
+          "config": 6,
+          "j": 6,
+          "null_survivor_ids": [
+            [],
+            [],
+            [],
+            []
+          ],
+          "survivor_ids": []
+        },
+        {
+          "config": 7,
+          "j": 7,
+          "null_survivor_ids": [
+            [],
+            [],
+            [],
+            []
+          ],
+          "survivor_ids": []
+        },
+        {
+          "config": 8,
+          "j": 8,
+          "null_survivor_ids": [
+            [],
+            [],
+            [],
+            []
+          ],
+          "survivor_ids": []
+        },
+        {
+          "config": 9,
+          "j": 9,
+          "null_survivor_ids": [
+            [],
+            [],
+            [],
+            []
+          ],
+          "survivor_ids": []
+        },
+        {
+          "config": 10,
+          "j": 10,
+          "null_survivor_ids": [
+            [],
+            [],
+            [],
+            []
+          ],
+          "survivor_ids": []
+        },
+        {
+          "config": 11,
+          "j": 11,
+          "null_survivor_ids": [
+            [],
+            [],
+            [],
+            []
+          ],
+          "survivor_ids": []
+        },
+        {
+          "config": 12,
+          "j": 12,
+          "null_survivor_ids": [
+            [],
+            [],
+            [],
+            []
+          ],
+          "survivor_ids": []
+        },
+        {
+          "config": 13,
+          "j": 13,
+          "null_survivor_ids": [
+            [],
+            [],
+            [],
+            []
+          ],
+          "survivor_ids": []
+        },
+        {
+          "config": 14,
+          "j": 14,
+          "null_survivor_ids": [
+            [],
+            [],
+            [],
+            []
+          ],
+          "survivor_ids": []
+        },
+        {
+          "config": 15,
+          "j": 15,
+          "null_survivor_ids": [
+            [],
+            [],
+            [],
+            []
+          ],
+          "survivor_ids": []
+        },
+        {
+          "config": 16,
+          "j": 16,
+          "null_survivor_ids": [
+            [],
+            [],
+            [],
+            []
+          ],
+          "survivor_ids": []
+        },
+        {
+          "config": 17,
+          "j": 17,
+          "null_survivor_ids": [
+            [],
+            [],
+            [],
+            []
+          ],
+          "survivor_ids": []
+        },
+        {
+          "config": 18,
+          "j": 18,
+          "null_survivor_ids": [
+            [],
+            [],
+            [],
+            []
+          ],
+          "survivor_ids": []
+        },
+        {
+          "config": 19,
+          "j": 19,
+          "null_survivor_ids": [
+            [],
+            [],
+            [],
+            []
+          ],
+          "survivor_ids": []
+        },
+        {
+          "config": 22,
+          "j": 20,
+          "null_survivor_ids": [
+            [],
+            [],
+            [],
+            []
+          ],
+          "survivor_ids": []
+        },
+        {
+          "config": 23,
+          "j": 21,
+          "null_survivor_ids": [
+            [],
+            [],
+            [],
+            []
+          ],
+          "survivor_ids": []
+        },
+        {
+          "config": 24,
+          "j": 22,
+          "null_survivor_ids": [
+            [],
+            [],
+            [],
+            []
+          ],
+          "survivor_ids": []
+        },
+        {
+          "config": 25,
+          "j": 23,
+          "null_survivor_ids": [
+            [],
+            [],
+            [],
+            []
+          ],
+          "survivor_ids": []
+        },
+        {
+          "config": 28,
+          "j": 24,
+          "null_survivor_ids": [
+            [],
+            [],
+            [],
+            []
+          ],
+          "survivor_ids": []
+        },
+        {
+          "config": 29,
+          "j": 25,
+          "null_survivor_ids": [
+            [],
+            [],
+            [],
+            []
+          ],
+          "survivor_ids": []
+        }
+      ],
+      "signal": false,
+      "status": "EYE_EMPTY",
+      "strict_threshold": 0.0025,
+      "ties": 26
+    },
+    {
+      "candidate": "FERRERS",
+      "counter": {
+        "brute": false,
+        "cpu_seconds": 0.13536700000000024,
+        "engine": "counts",
+        "input": {
+          "bytes": 110048,
+          "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/marathon79_1044_20261105/generated/inputs/eyes_FERRERS.in",
+          "sha256": "2fb6d9d3358fe0893bed6cd6d58cf5763e3a6506de7ecab608e9c325cca5843f"
+        },
+        "mutant": null,
+        "name": "eyes_FERRERS",
+        "output": {
+          "bytes": 4982,
+          "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/marathon79_1044_20261105/generated/outputs/eyes_FERRERS.jsonl",
+          "sha256": "ea1c726fef8f6cb130227a6df5fa536845589b753242cbe681430592f8bb9d77"
+        },
+        "packets": 32,
+        "wall_seconds": 0.23014174998388626,
+        "words": 23328
+      },
+      "exact_p": 1.0,
+      "exact_p_denominator": 1,
+      "exact_p_numerator": 1,
+      "eye_entries": 32,
+      "eye_keys": 0,
+      "eye_survivors": 0,
+      "null_entries": 128,
+      "null_keys": 0,
+      "null_survivors": 0,
+      "paired_b": 0,
+      "paired_c": 0,
+      "physical_check": {
+        "all_survivors_checked": true,
+        "candidate": "FERRERS",
+        "dead_eye_checked": 20,
+        "dead_null_checked": 20,
+        "eye": {
+          "brute": false,
+          "cpu_seconds": 0.9328209999999997,
+          "engine": "physical",
+          "input": {
+            "bytes": 68780,
+            "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/marathon79_1044_20261105/generated/inputs/physical_eyes_FERRERS.in",
+            "sha256": "70173ce3cad5e4a3fb46a8bcbbe920a01af6b633a10376576cb35dc19be2fcb7"
+          },
+          "mutant": null,
+          "name": "physical_eyes_FERRERS",
+          "output": {
+            "bytes": 1858,
+            "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/marathon79_1044_20261105/generated/outputs/physical_eyes_FERRERS.jsonl",
+            "sha256": "67b5f14f081c0ea8e8883f9d0ce42e8a5aba6efac1ebb3a1536c1bfe27ded716"
+          },
+          "packets": 20,
+          "wall_seconds": 1.104119666008046,
+          "words": 14580
+        },
+        "null": {
+          "brute": false,
+          "cpu_seconds": 0.9359860000000009,
+          "engine": "physical",
+          "input": {
+            "bytes": 68780,
+            "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/marathon79_1044_20261105/generated/inputs/physical_nulls_FERRERS.in",
+            "sha256": "345549f06670e4b1a0d07e0a8acca4a065660faae98cb21f48a81ce880b35a61"
+          },
+          "mutant": null,
+          "name": "physical_nulls_FERRERS",
+          "output": {
+            "bytes": 1858,
+            "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/marathon79_1044_20261105/generated/outputs/physical_nulls_FERRERS.jsonl",
+            "sha256": "29d89f1759f7ace7107febd0afd6d66e1a0c652dc8e712f86d9312831cf05396"
+          },
+          "packets": 20,
+          "wall_seconds": 1.0531944159884006,
+          "words": 14580
+        },
+        "selected_eye": [
+          1,
+          2,
+          7,
+          9,
+          10,
+          11,
+          12,
+          13,
+          15,
+          16,
+          18,
+          19,
+          20,
+          22,
+          23,
+          25,
+          26,
+          27,
+          28,
+          30
+        ],
+        "selected_null": [
+          8,
+          10,
+          13,
+          14,
+          21,
+          25,
+          37,
+          40,
+          42,
+          44,
+          45,
+          49,
+          52,
+          55,
+          89,
+          92,
+          98,
+          107,
+          108,
+          119
+        ],
+        "status": "AGREES"
+      },
+      "rows": [
+        {
+          "config": 0,
+          "j": 26,
+          "null_survivor_ids": [
+            [],
+            [],
+            [],
+            []
+          ],
+          "survivor_ids": []
+        },
+        {
+          "config": 1,
+          "j": 27,
+          "null_survivor_ids": [
+            [],
+            [],
+            [],
+            []
+          ],
+          "survivor_ids": []
+        },
+        {
+          "config": 2,
+          "j": 28,
+          "null_survivor_ids": [
+            [],
+            [],
+            [],
+            []
+          ],
+          "survivor_ids": []
+        },
+        {
+          "config": 3,
+          "j": 29,
+          "null_survivor_ids": [
+            [],
+            [],
+            [],
+            []
+          ],
+          "survivor_ids": []
+        },
+        {
+          "config": 4,
+          "j": 30,
+          "null_survivor_ids": [
+            [],
+            [],
+            [],
+            []
+          ],
+          "survivor_ids": []
+        },
+        {
+          "config": 5,
+          "j": 31,
+          "null_survivor_ids": [
+            [],
+            [],
+            [],
+            []
+          ],
+          "survivor_ids": []
+        },
+        {
+          "config": 6,
+          "j": 32,
+          "null_survivor_ids": [
+            [],
+            [],
+            [],
+            []
+          ],
+          "survivor_ids": []
+        },
+        {
+          "config": 7,
+          "j": 33,
+          "null_survivor_ids": [
+            [],
+            [],
+            [],
+            []
+          ],
+          "survivor_ids": []
+        },
+        {
+          "config": 8,
+          "j": 34,
+          "null_survivor_ids": [
+            [],
+            [],
+            [],
+            []
+          ],
+          "survivor_ids": []
+        },
+        {
+          "config": 9,
+          "j": 35,
+          "null_survivor_ids": [
+            [],
+            [],
+            [],
+            []
+          ],
+          "survivor_ids": []
+        },
+        {
+          "config": 10,
+          "j": 36,
+          "null_survivor_ids": [
+            [],
+            [],
+            [],
+            []
+          ],
+          "survivor_ids": []
+        },
+        {
+          "config": 11,
+          "j": 37,
+          "null_survivor_ids": [
+            [],
+            [],
+            [],
+            []
+          ],
+          "survivor_ids": []
+        },
+        {
+          "config": 12,
+          "j": 38,
+          "null_survivor_ids": [
+            [],
+            [],
+            [],
+            []
+          ],
+          "survivor_ids": []
+        },
+        {
+          "config": 13,
+          "j": 39,
+          "null_survivor_ids": [
+            [],
+            [],
+            [],
+            []
+          ],
+          "survivor_ids": []
+        },
+        {
+          "config": 14,
+          "j": 40,
+          "null_survivor_ids": [
+            [],
+            [],
+            [],
+            []
+          ],
+          "survivor_ids": []
+        },
+        {
+          "config": 15,
+          "j": 41,
+          "null_survivor_ids": [
+            [],
+            [],
+            [],
+            []
+          ],
+          "survivor_ids": []
+        },
+        {
+          "config": 16,
+          "j": 42,
+          "null_survivor_ids": [
+            [],
+            [],
+            [],
+            []
+          ],
+          "survivor_ids": []
+        },
+        {
+          "config": 17,
+          "j": 43,
+          "null_survivor_ids": [
+            [],
+            [],
+            [],
+            []
+          ],
+          "survivor_ids": []
+        },
+        {
+          "config": 18,
+          "j": 44,
+          "null_survivor_ids": [
+            [],
+            [],
+            [],
+            []
+          ],
+          "survivor_ids": []
+        },
+        {
+          "config": 19,
+          "j": 45,
+          "null_survivor_ids": [
+            [],
+            [],
+            [],
+            []
+          ],
+          "survivor_ids": []
+        },
+        {
+          "config": 20,
+          "j": 46,
+          "null_survivor_ids": [
+            [],
+            [],
+            [],
+            []
+          ],
+          "survivor_ids": []
+        },
+        {
+          "config": 21,
+          "j": 47,
+          "null_survivor_ids": [
+            [],
+            [],
+            [],
+            []
+          ],
+          "survivor_ids": []
+        },
+        {
+          "config": 22,
+          "j": 48,
+          "null_survivor_ids": [
+            [],
+            [],
+            [],
+            []
+          ],
+          "survivor_ids": []
+        },
+        {
+          "config": 23,
+          "j": 49,
+          "null_survivor_ids": [
+            [],
+            [],
+            [],
+            []
+          ],
+          "survivor_ids": []
+        },
+        {
+          "config": 24,
+          "j": 50,
+          "null_survivor_ids": [
+            [],
+            [],
+            [],
+            []
+          ],
+          "survivor_ids": []
+        },
+        {
+          "config": 25,
+          "j": 51,
+          "null_survivor_ids": [
+            [],
+            [],
+            [],
+            []
+          ],
+          "survivor_ids": []
+        },
+        {
+          "config": 26,
+          "j": 52,
+          "null_survivor_ids": [
+            [],
+            [],
+            [],
+            []
+          ],
+          "survivor_ids": []
+        },
+        {
+          "config": 27,
+          "j": 53,
+          "null_survivor_ids": [
+            [],
+            [],
+            [],
+            []
+          ],
+          "survivor_ids": []
+        },
+        {
+          "config": 28,
+          "j": 54,
+          "null_survivor_ids": [
+            [],
+            [],
+            [],
+            []
+          ],
+          "survivor_ids": []
+        },
+        {
+          "config": 29,
+          "j": 55,
+          "null_survivor_ids": [
+            [],
+            [],
+            [],
+            []
+          ],
+          "survivor_ids": []
+        },
+        {
+          "config": 30,
+          "j": 56,
+          "null_survivor_ids": [
+            [],
+            [],
+            [],
+            []
+          ],
+          "survivor_ids": []
+        },
+        {
+          "config": 31,
+          "j": 57,
+          "null_survivor_ids": [
+            [],
+            [],
+            [],
+            []
+          ],
+          "survivor_ids": []
+        }
+      ],
+      "signal": false,
+      "status": "EYE_EMPTY",
+      "strict_threshold": 0.0025,
+      "ties": 32
+    },
+    {
+      "candidate": "TIDALPRUFER",
+      "counter": {
+        "brute": false,
+        "cpu_seconds": 0.1366249999999991,
+        "engine": "counts",
+        "input": {
+          "bytes": 110048,
+          "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/marathon79_1044_20261105/generated/inputs/eyes_TIDALPRUFER.in",
+          "sha256": "accb943931cb614d634c75a4f54fd1dc1b0afa03eee91c2243c9637a03a0a7eb"
+        },
+        "mutant": null,
+        "name": "eyes_TIDALPRUFER",
+        "output": {
+          "bytes": 4975,
+          "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/marathon79_1044_20261105/generated/outputs/eyes_TIDALPRUFER.jsonl",
+          "sha256": "78f0ca95966c583384dc2ea41af2e2ad9d7317165ffd1e94bcfd7a6d65b0f97d"
+        },
+        "packets": 32,
+        "wall_seconds": 0.3408902919909451,
+        "words": 23328
+      },
+      "exact_p": 1.0,
+      "exact_p_denominator": 1,
+      "exact_p_numerator": 1,
+      "eye_entries": 32,
+      "eye_keys": 0,
+      "eye_survivors": 0,
+      "null_entries": 128,
+      "null_keys": 0,
+      "null_survivors": 0,
+      "paired_b": 0,
+      "paired_c": 0,
+      "physical_check": {
+        "all_survivors_checked": true,
+        "candidate": "TIDALPRUFER",
+        "dead_eye_checked": 20,
+        "dead_null_checked": 20,
+        "eye": {
+          "brute": false,
+          "cpu_seconds": 0.9382489999999999,
+          "engine": "physical",
+          "input": {
+            "bytes": 68780,
+            "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/marathon79_1044_20261105/generated/inputs/physical_eyes_TIDALPRUFER.in",
+            "sha256": "5ec4299433bcd668d430db686e49bd39f2b7c27358320ebae1fc83df7bf6a7c4"
+          },
+          "mutant": null,
+          "name": "physical_eyes_TIDALPRUFER",
+          "output": {
+            "bytes": 1857,
+            "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/marathon79_1044_20261105/generated/outputs/physical_eyes_TIDALPRUFER.jsonl",
+            "sha256": "2c0290f37c812ebb76ebba3d5219017c034017b666e3244c8585b739d049eab3"
+          },
+          "packets": 20,
+          "wall_seconds": 1.017010042007314,
+          "words": 14580
+        },
+        "null": {
+          "brute": false,
+          "cpu_seconds": 0.9333719999999985,
+          "engine": "physical",
+          "input": {
+            "bytes": 68780,
+            "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/marathon79_1044_20261105/generated/inputs/physical_nulls_TIDALPRUFER.in",
+            "sha256": "56f9fc45bce91c7996b179c8401af2a24ad5ba6c90f729d405d245caef4cb9da"
+          },
+          "mutant": null,
+          "name": "physical_nulls_TIDALPRUFER",
+          "output": {
+            "bytes": 1857,
+            "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/marathon79_1044_20261105/generated/outputs/physical_nulls_TIDALPRUFER.jsonl",
+            "sha256": "5b08dd7fa9250682811a6709078f57c065a992b13b065635fa00f202d3a23586"
+          },
+          "packets": 20,
+          "wall_seconds": 1.092760833009379,
+          "words": 14580
+        },
+        "selected_eye": [
+          0,
+          1,
+          2,
+          5,
+          8,
+          9,
+          11,
+          12,
+          14,
+          16,
+          17,
+          19,
+          20,
+          21,
+          22,
+          24,
+          25,
+          28,
+          29,
+          30
+        ],
+        "selected_null": [
+          5,
+          6,
+          12,
+          14,
+          23,
+          25,
+          29,
+          30,
+          31,
+          43,
+          56,
+          73,
+          78,
+          82,
+          92,
+          95,
+          103,
+          108,
+          111,
+          122
+        ],
+        "status": "AGREES"
+      },
+      "rows": [
+        {
+          "config": 0,
+          "j": 58,
+          "null_survivor_ids": [
+            [],
+            [],
+            [],
+            []
+          ],
+          "survivor_ids": []
+        },
+        {
+          "config": 1,
+          "j": 59,
+          "null_survivor_ids": [
+            [],
+            [],
+            [],
+            []
+          ],
+          "survivor_ids": []
+        },
+        {
+          "config": 2,
+          "j": 60,
+          "null_survivor_ids": [
+            [],
+            [],
+            [],
+            []
+          ],
+          "survivor_ids": []
+        },
+        {
+          "config": 3,
+          "j": 61,
+          "null_survivor_ids": [
+            [],
+            [],
+            [],
+            []
+          ],
+          "survivor_ids": []
+        },
+        {
+          "config": 4,
+          "j": 62,
+          "null_survivor_ids": [
+            [],
+            [],
+            [],
+            []
+          ],
+          "survivor_ids": []
+        },
+        {
+          "config": 5,
+          "j": 63,
+          "null_survivor_ids": [
+            [],
+            [],
+            [],
+            []
+          ],
+          "survivor_ids": []
+        },
+        {
+          "config": 6,
+          "j": 64,
+          "null_survivor_ids": [
+            [],
+            [],
+            [],
+            []
+          ],
+          "survivor_ids": []
+        },
+        {
+          "config": 7,
+          "j": 65,
+          "null_survivor_ids": [
+            [],
+            [],
+            [],
+            []
+          ],
+          "survivor_ids": []
+        },
+        {
+          "config": 8,
+          "j": 66,
+          "null_survivor_ids": [
+            [],
+            [],
+            [],
+            []
+          ],
+          "survivor_ids": []
+        },
+        {
+          "config": 9,
+          "j": 67,
+          "null_survivor_ids": [
+            [],
+            [],
+            [],
+            []
+          ],
+          "survivor_ids": []
+        },
+        {
+          "config": 10,
+          "j": 68,
+          "null_survivor_ids": [
+            [],
+            [],
+            [],
+            []
+          ],
+          "survivor_ids": []
+        },
+        {
+          "config": 11,
+          "j": 69,
+          "null_survivor_ids": [
+            [],
+            [],
+            [],
+            []
+          ],
+          "survivor_ids": []
+        },
+        {
+          "config": 12,
+          "j": 70,
+          "null_survivor_ids": [
+            [],
+            [],
+            [],
+            []
+          ],
+          "survivor_ids": []
+        },
+        {
+          "config": 13,
+          "j": 71,
+          "null_survivor_ids": [
+            [],
+            [],
+            [],
+            []
+          ],
+          "survivor_ids": []
+        },
+        {
+          "config": 14,
+          "j": 72,
+          "null_survivor_ids": [
+            [],
+            [],
+            [],
+            []
+          ],
+          "survivor_ids": []
+        },
+        {
+          "config": 15,
+          "j": 73,
+          "null_survivor_ids": [
+            [],
+            [],
+            [],
+            []
+          ],
+          "survivor_ids": []
+        },
+        {
+          "config": 16,
+          "j": 74,
+          "null_survivor_ids": [
+            [],
+            [],
+            [],
+            []
+          ],
+          "survivor_ids": []
+        },
+        {
+          "config": 17,
+          "j": 75,
+          "null_survivor_ids": [
+            [],
+            [],
+            [],
+            []
+          ],
+          "survivor_ids": []
+        },
+        {
+          "config": 18,
+          "j": 76,
+          "null_survivor_ids": [
+            [],
+            [],
+            [],
+            []
+          ],
+          "survivor_ids": []
+        },
+        {
+          "config": 19,
+          "j": 77,
+          "null_survivor_ids": [
+            [],
+            [],
+            [],
+            []
+          ],
+          "survivor_ids": []
+        },
+        {
+          "config": 20,
+          "j": 78,
+          "null_survivor_ids": [
+            [],
+            [],
+            [],
+            []
+          ],
+          "survivor_ids": []
+        },
+        {
+          "config": 21,
+          "j": 79,
+          "null_survivor_ids": [
+            [],
+            [],
+            [],
+            []
+          ],
+          "survivor_ids": []
+        },
+        {
+          "config": 22,
+          "j": 80,
+          "null_survivor_ids": [
+            [],
+            [],
+            [],
+            []
+          ],
+          "survivor_ids": []
+        },
+        {
+          "config": 23,
+          "j": 81,
+          "null_survivor_ids": [
+            [],
+            [],
+            [],
+            []
+          ],
+          "survivor_ids": []
+        },
+        {
+          "config": 24,
+          "j": 82,
+          "null_survivor_ids": [
+            [],
+            [],
+            [],
+            []
+          ],
+          "survivor_ids": []
+        },
+        {
+          "config": 25,
+          "j": 83,
+          "null_survivor_ids": [
+            [],
+            [],
+            [],
+            []
+          ],
+          "survivor_ids": []
+        },
+        {
+          "config": 26,
+          "j": 84,
+          "null_survivor_ids": [
+            [],
+            [],
+            [],
+            []
+          ],
+          "survivor_ids": []
+        },
+        {
+          "config": 27,
+          "j": 85,
+          "null_survivor_ids": [
+            [],
+            [],
+            [],
+            []
+          ],
+          "survivor_ids": []
+        },
+        {
+          "config": 28,
+          "j": 86,
+          "null_survivor_ids": [
+            [],
+            [],
+            [],
+            []
+          ],
+          "survivor_ids": []
+        },
+        {
+          "config": 29,
+          "j": 87,
+          "null_survivor_ids": [
+            [],
+            [],
+            [],
+            []
+          ],
+          "survivor_ids": []
+        },
+        {
+          "config": 30,
+          "j": 88,
+          "null_survivor_ids": [
+            [],
+            [],
+            [],
+            []
+          ],
+          "survivor_ids": []
+        },
+        {
+          "config": 31,
+          "j": 89,
+          "null_survivor_ids": [
+            [],
+            [],
+            [],
+            []
+          ],
+          "survivor_ids": []
+        }
+      ],
+      "signal": false,
+      "status": "EYE_EMPTY",
+      "strict_threshold": 0.0025,
+      "ties": 32
+    },
+    {
+      "candidate": "ENDWEAVE",
+      "counter": {
+        "brute": false,
+        "cpu_seconds": 0.13531700000000013,
+        "engine": "counts",
+        "input": {
+          "bytes": 110048,
+          "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/marathon79_1044_20261105/generated/inputs/eyes_ENDWEAVE.in",
+          "sha256": "f503b30ca0865b4e4c382ec054948af84b16e0f86f0ebcaa47468afec279e51c"
+        },
+        "mutant": null,
+        "name": "eyes_ENDWEAVE",
+        "output": {
+          "bytes": 4984,
+          "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/marathon79_1044_20261105/generated/outputs/eyes_ENDWEAVE.jsonl",
+          "sha256": "6991796eb9ade2f68e3939dcc5eaf368d9b2561c33e55af48f4032e4b32ce229"
+        },
+        "packets": 32,
+        "wall_seconds": 0.20513024998945184,
+        "words": 23328
+      },
+      "exact_p": 1.0,
+      "exact_p_denominator": 1,
+      "exact_p_numerator": 1,
+      "eye_entries": 32,
+      "eye_keys": 0,
+      "eye_survivors": 0,
+      "null_entries": 128,
+      "null_keys": 0,
+      "null_survivors": 0,
+      "paired_b": 0,
+      "paired_c": 0,
+      "physical_check": {
+        "all_survivors_checked": true,
+        "candidate": "ENDWEAVE",
+        "dead_eye_checked": 20,
+        "dead_null_checked": 20,
+        "eye": {
+          "brute": false,
+          "cpu_seconds": 0.9338470000000021,
+          "engine": "physical",
+          "input": {
+            "bytes": 68780,
+            "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/marathon79_1044_20261105/generated/inputs/physical_eyes_ENDWEAVE.in",
+            "sha256": "16f10123dc0d0565c4488326f642c6a204774b43658610fb6edf4c80e74ada02"
+          },
+          "mutant": null,
+          "name": "physical_eyes_ENDWEAVE",
+          "output": {
+            "bytes": 1855,
+            "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/marathon79_1044_20261105/generated/outputs/physical_eyes_ENDWEAVE.jsonl",
+            "sha256": "2eb7f3441868d316e3f6e1827862ffadb345dd7ee18fcf3be8f7f70596a8f5a3"
+          },
+          "packets": 20,
+          "wall_seconds": 1.0954372080159374,
+          "words": 14580
+        },
+        "null": {
+          "brute": false,
+          "cpu_seconds": 0.9099770000000003,
+          "engine": "physical",
+          "input": {
+            "bytes": 68780,
+            "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/marathon79_1044_20261105/generated/inputs/physical_nulls_ENDWEAVE.in",
+            "sha256": "13c64a293a8ea4482c6faa89539250dd0cae5fa4c0108dd2109aaf474bc08971"
+          },
+          "mutant": null,
+          "name": "physical_nulls_ENDWEAVE",
+          "output": {
+            "bytes": 1857,
+            "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/marathon79_1044_20261105/generated/outputs/physical_nulls_ENDWEAVE.jsonl",
+            "sha256": "d71aacb34098f508b0940e0b1fcaa1a441f1caca7a6d360ae614467e2b1aaa7d"
+          },
+          "packets": 20,
+          "wall_seconds": 0.9520417909952812,
+          "words": 14580
+        },
+        "selected_eye": [
+          6,
+          7,
+          8,
+          9,
+          10,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          26,
+          28,
+          29
+        ],
+        "selected_null": [
+          2,
+          3,
+          11,
+          29,
+          35,
+          36,
+          54,
+          58,
+          64,
+          68,
+          69,
+          70,
+          73,
+          79,
+          84,
+          87,
+          103,
+          105,
+          114,
+          123
+        ],
+        "status": "AGREES"
+      },
+      "rows": [
+        {
+          "config": 0,
+          "j": 90,
+          "null_survivor_ids": [
+            [],
+            [],
+            [],
+            []
+          ],
+          "survivor_ids": []
+        },
+        {
+          "config": 1,
+          "j": 91,
+          "null_survivor_ids": [
+            [],
+            [],
+            [],
+            []
+          ],
+          "survivor_ids": []
+        },
+        {
+          "config": 2,
+          "j": 92,
+          "null_survivor_ids": [
+            [],
+            [],
+            [],
+            []
+          ],
+          "survivor_ids": []
+        },
+        {
+          "config": 3,
+          "j": 93,
+          "null_survivor_ids": [
+            [],
+            [],
+            [],
+            []
+          ],
+          "survivor_ids": []
+        },
+        {
+          "config": 4,
+          "j": 94,
+          "null_survivor_ids": [
+            [],
+            [],
+            [],
+            []
+          ],
+          "survivor_ids": []
+        },
+        {
+          "config": 5,
+          "j": 95,
+          "null_survivor_ids": [
+            [],
+            [],
+            [],
+            []
+          ],
+          "survivor_ids": []
+        },
+        {
+          "config": 6,
+          "j": 96,
+          "null_survivor_ids": [
+            [],
+            [],
+            [],
+            []
+          ],
+          "survivor_ids": []
+        },
+        {
+          "config": 7,
+          "j": 97,
+          "null_survivor_ids": [
+            [],
+            [],
+            [],
+            []
+          ],
+          "survivor_ids": []
+        },
+        {
+          "config": 8,
+          "j": 98,
+          "null_survivor_ids": [
+            [],
+            [],
+            [],
+            []
+          ],
+          "survivor_ids": []
+        },
+        {
+          "config": 9,
+          "j": 99,
+          "null_survivor_ids": [
+            [],
+            [],
+            [],
+            []
+          ],
+          "survivor_ids": []
+        },
+        {
+          "config": 10,
+          "j": 100,
+          "null_survivor_ids": [
+            [],
+            [],
+            [],
+            []
+          ],
+          "survivor_ids": []
+        },
+        {
+          "config": 11,
+          "j": 101,
+          "null_survivor_ids": [
+            [],
+            [],
+            [],
+            []
+          ],
+          "survivor_ids": []
+        },
+        {
+          "config": 12,
+          "j": 102,
+          "null_survivor_ids": [
+            [],
+            [],
+            [],
+            []
+          ],
+          "survivor_ids": []
+        },
+        {
+          "config": 13,
+          "j": 103,
+          "null_survivor_ids": [
+            [],
+            [],
+            [],
+            []
+          ],
+          "survivor_ids": []
+        },
+        {
+          "config": 14,
+          "j": 104,
+          "null_survivor_ids": [
+            [],
+            [],
+            [],
+            []
+          ],
+          "survivor_ids": []
+        },
+        {
+          "config": 15,
+          "j": 105,
+          "null_survivor_ids": [
+            [],
+            [],
+            [],
+            []
+          ],
+          "survivor_ids": []
+        },
+        {
+          "config": 16,
+          "j": 106,
+          "null_survivor_ids": [
+            [],
+            [],
+            [],
+            []
+          ],
+          "survivor_ids": []
+        },
+        {
+          "config": 17,
+          "j": 107,
+          "null_survivor_ids": [
+            [],
+            [],
+            [],
+            []
+          ],
+          "survivor_ids": []
+        },
+        {
+          "config": 18,
+          "j": 108,
+          "null_survivor_ids": [
+            [],
+            [],
+            [],
+            []
+          ],
+          "survivor_ids": []
+        },
+        {
+          "config": 19,
+          "j": 109,
+          "null_survivor_ids": [
+            [],
+            [],
+            [],
+            []
+          ],
+          "survivor_ids": []
+        },
+        {
+          "config": 20,
+          "j": 110,
+          "null_survivor_ids": [
+            [],
+            [],
+            [],
+            []
+          ],
+          "survivor_ids": []
+        },
+        {
+          "config": 21,
+          "j": 111,
+          "null_survivor_ids": [
+            [],
+            [],
+            [],
+            []
+          ],
+          "survivor_ids": []
+        },
+        {
+          "config": 22,
+          "j": 112,
+          "null_survivor_ids": [
+            [],
+            [],
+            [],
+            []
+          ],
+          "survivor_ids": []
+        },
+        {
+          "config": 23,
+          "j": 113,
+          "null_survivor_ids": [
+            [],
+            [],
+            [],
+            []
+          ],
+          "survivor_ids": []
+        },
+        {
+          "config": 24,
+          "j": 114,
+          "null_survivor_ids": [
+            [],
+            [],
+            [],
+            []
+          ],
+          "survivor_ids": []
+        },
+        {
+          "config": 25,
+          "j": 115,
+          "null_survivor_ids": [
+            [],
+            [],
+            [],
+            []
+          ],
+          "survivor_ids": []
+        },
+        {
+          "config": 26,
+          "j": 116,
+          "null_survivor_ids": [
+            [],
+            [],
+            [],
+            []
+          ],
+          "survivor_ids": []
+        },
+        {
+          "config": 27,
+          "j": 117,
+          "null_survivor_ids": [
+            [],
+            [],
+            [],
+            []
+          ],
+          "survivor_ids": []
+        },
+        {
+          "config": 28,
+          "j": 118,
+          "null_survivor_ids": [
+            [],
+            [],
+            [],
+            []
+          ],
+          "survivor_ids": []
+        },
+        {
+          "config": 29,
+          "j": 119,
+          "null_survivor_ids": [
+            [],
+            [],
+            [],
+            []
+          ],
+          "survivor_ids": []
+        },
+        {
+          "config": 30,
+          "j": 120,
+          "null_survivor_ids": [
+            [],
+            [],
+            [],
+            []
+          ],
+          "survivor_ids": []
+        },
+        {
+          "config": 31,
+          "j": 121,
+          "null_survivor_ids": [
+            [],
+            [],
+            [],
+            []
+          ],
+          "survivor_ids": []
+        }
+      ],
+      "signal": false,
+      "status": "EYE_EMPTY",
+      "strict_threshold": 0.0025,
+      "ties": 32
+    }
+  ],
+  "physical_checks": [
+    {
+      "all_survivors_checked": true,
+      "candidate": "RINGHEAP",
+      "dead_eye_checked": 20,
+      "dead_null_checked": 20,
+      "eye": {
+        "brute": false,
+        "cpu_seconds": 0.9398419999999994,
+        "engine": "physical",
+        "input": {
+          "bytes": 68780,
+          "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/marathon79_1044_20261105/generated/inputs/physical_eyes_RINGHEAP.in",
+          "sha256": "d9421fbdc4464b3ea965395f9dbc8c0376faeb05d2eae84758bbbf6d72e888a3"
+        },
+        "mutant": null,
+        "name": "physical_eyes_RINGHEAP",
+        "output": {
+          "bytes": 1858,
+          "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/marathon79_1044_20261105/generated/outputs/physical_eyes_RINGHEAP.jsonl",
+          "sha256": "9902bcaab82cf2c560e853ba81541c04859bea456f355aa7a12da6df0117a265"
+        },
+        "packets": 20,
+        "wall_seconds": 1.0726559580070898,
+        "words": 14580
+      },
+      "null": {
+        "brute": false,
+        "cpu_seconds": 0.935038,
+        "engine": "physical",
+        "input": {
+          "bytes": 68780,
+          "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/marathon79_1044_20261105/generated/inputs/physical_nulls_RINGHEAP.in",
+          "sha256": "e5a8c14f7cb050e10f5c6978ee24afbd79ce2a815a226637cceabeab60e14cc5"
+        },
+        "mutant": null,
+        "name": "physical_nulls_RINGHEAP",
+        "output": {
+          "bytes": 1857,
+          "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/marathon79_1044_20261105/generated/outputs/physical_nulls_RINGHEAP.jsonl",
+          "sha256": "a0408da029ad2b8f5fb11ed63126a39cd5f8a4d9724a6e2516df59e89fd5cf75"
+        },
+        "packets": 20,
+        "wall_seconds": 1.14497941598529,
+        "words": 14580
+      },
+      "selected_eye": [
+        0,
+        1,
+        2,
+        4,
+        5,
+        6,
+        7,
+        10,
+        11,
+        12,
+        15,
+        16,
+        17,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "selected_null": [
+        2,
+        3,
+        11,
+        23,
+        24,
+        27,
+        35,
+        36,
+        38,
+        47,
+        51,
+        55,
+        63,
+        77,
+        80,
+        85,
+        88,
+        96,
+        98,
+        102
+      ],
+      "status": "AGREES"
+    },
+    {
+      "all_survivors_checked": true,
+      "candidate": "FERRERS",
+      "dead_eye_checked": 20,
+      "dead_null_checked": 20,
+      "eye": {
+        "brute": false,
+        "cpu_seconds": 0.9328209999999997,
+        "engine": "physical",
+        "input": {
+          "bytes": 68780,
+          "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/marathon79_1044_20261105/generated/inputs/physical_eyes_FERRERS.in",
+          "sha256": "70173ce3cad5e4a3fb46a8bcbbe920a01af6b633a10376576cb35dc19be2fcb7"
+        },
+        "mutant": null,
+        "name": "physical_eyes_FERRERS",
+        "output": {
+          "bytes": 1858,
+          "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/marathon79_1044_20261105/generated/outputs/physical_eyes_FERRERS.jsonl",
+          "sha256": "67b5f14f081c0ea8e8883f9d0ce42e8a5aba6efac1ebb3a1536c1bfe27ded716"
+        },
+        "packets": 20,
+        "wall_seconds": 1.104119666008046,
+        "words": 14580
+      },
+      "null": {
+        "brute": false,
+        "cpu_seconds": 0.9359860000000009,
+        "engine": "physical",
+        "input": {
+          "bytes": 68780,
+          "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/marathon79_1044_20261105/generated/inputs/physical_nulls_FERRERS.in",
+          "sha256": "345549f06670e4b1a0d07e0a8acca4a065660faae98cb21f48a81ce880b35a61"
+        },
+        "mutant": null,
+        "name": "physical_nulls_FERRERS",
+        "output": {
+          "bytes": 1858,
+          "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/marathon79_1044_20261105/generated/outputs/physical_nulls_FERRERS.jsonl",
+          "sha256": "29d89f1759f7ace7107febd0afd6d66e1a0c652dc8e712f86d9312831cf05396"
+        },
+        "packets": 20,
+        "wall_seconds": 1.0531944159884006,
+        "words": 14580
+      },
+      "selected_eye": [
+        1,
+        2,
+        7,
+        9,
+        10,
+        11,
+        12,
+        13,
+        15,
+        16,
+        18,
+        19,
+        20,
+        22,
+        23,
+        25,
+        26,
+        27,
+        28,
+        30
+      ],
+      "selected_null": [
+        8,
+        10,
+        13,
+        14,
+        21,
+        25,
+        37,
+        40,
+        42,
+        44,
+        45,
+        49,
+        52,
+        55,
+        89,
+        92,
+        98,
+        107,
+        108,
+        119
+      ],
+      "status": "AGREES"
+    },
+    {
+      "all_survivors_checked": true,
+      "candidate": "TIDALPRUFER",
+      "dead_eye_checked": 20,
+      "dead_null_checked": 20,
+      "eye": {
+        "brute": false,
+        "cpu_seconds": 0.9382489999999999,
+        "engine": "physical",
+        "input": {
+          "bytes": 68780,
+          "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/marathon79_1044_20261105/generated/inputs/physical_eyes_TIDALPRUFER.in",
+          "sha256": "5ec4299433bcd668d430db686e49bd39f2b7c27358320ebae1fc83df7bf6a7c4"
+        },
+        "mutant": null,
+        "name": "physical_eyes_TIDALPRUFER",
+        "output": {
+          "bytes": 1857,
+          "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/marathon79_1044_20261105/generated/outputs/physical_eyes_TIDALPRUFER.jsonl",
+          "sha256": "2c0290f37c812ebb76ebba3d5219017c034017b666e3244c8585b739d049eab3"
+        },
+        "packets": 20,
+        "wall_seconds": 1.017010042007314,
+        "words": 14580
+      },
+      "null": {
+        "brute": false,
+        "cpu_seconds": 0.9333719999999985,
+        "engine": "physical",
+        "input": {
+          "bytes": 68780,
+          "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/marathon79_1044_20261105/generated/inputs/physical_nulls_TIDALPRUFER.in",
+          "sha256": "56f9fc45bce91c7996b179c8401af2a24ad5ba6c90f729d405d245caef4cb9da"
+        },
+        "mutant": null,
+        "name": "physical_nulls_TIDALPRUFER",
+        "output": {
+          "bytes": 1857,
+          "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/marathon79_1044_20261105/generated/outputs/physical_nulls_TIDALPRUFER.jsonl",
+          "sha256": "5b08dd7fa9250682811a6709078f57c065a992b13b065635fa00f202d3a23586"
+        },
+        "packets": 20,
+        "wall_seconds": 1.092760833009379,
+        "words": 14580
+      },
+      "selected_eye": [
+        0,
+        1,
+        2,
+        5,
+        8,
+        9,
+        11,
+        12,
+        14,
+        16,
+        17,
+        19,
+        20,
+        21,
+        22,
+        24,
+        25,
+        28,
+        29,
+        30
+      ],
+      "selected_null": [
+        5,
+        6,
+        12,
+        14,
+        23,
+        25,
+        29,
+        30,
+        31,
+        43,
+        56,
+        73,
+        78,
+        82,
+        92,
+        95,
+        103,
+        108,
+        111,
+        122
+      ],
+      "status": "AGREES"
+    },
+    {
+      "all_survivors_checked": true,
+      "candidate": "ENDWEAVE",
+      "dead_eye_checked": 20,
+      "dead_null_checked": 20,
+      "eye": {
+        "brute": false,
+        "cpu_seconds": 0.9338470000000021,
+        "engine": "physical",
+        "input": {
+          "bytes": 68780,
+          "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/marathon79_1044_20261105/generated/inputs/physical_eyes_ENDWEAVE.in",
+          "sha256": "16f10123dc0d0565c4488326f642c6a204774b43658610fb6edf4c80e74ada02"
+        },
+        "mutant": null,
+        "name": "physical_eyes_ENDWEAVE",
+        "output": {
+          "bytes": 1855,
+          "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/marathon79_1044_20261105/generated/outputs/physical_eyes_ENDWEAVE.jsonl",
+          "sha256": "2eb7f3441868d316e3f6e1827862ffadb345dd7ee18fcf3be8f7f70596a8f5a3"
+        },
+        "packets": 20,
+        "wall_seconds": 1.0954372080159374,
+        "words": 14580
+      },
+      "null": {
+        "brute": false,
+        "cpu_seconds": 0.9099770000000003,
+        "engine": "physical",
+        "input": {
+          "bytes": 68780,
+          "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/marathon79_1044_20261105/generated/inputs/physical_nulls_ENDWEAVE.in",
+          "sha256": "13c64a293a8ea4482c6faa89539250dd0cae5fa4c0108dd2109aaf474bc08971"
+        },
+        "mutant": null,
+        "name": "physical_nulls_ENDWEAVE",
+        "output": {
+          "bytes": 1857,
+          "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/marathon79_1044_20261105/generated/outputs/physical_nulls_ENDWEAVE.jsonl",
+          "sha256": "d71aacb34098f508b0940e0b1fcaa1a441f1caca7a6d360ae614467e2b1aaa7d"
+        },
+        "packets": 20,
+        "wall_seconds": 0.9520417909952812,
+        "words": 14580
+      },
+      "selected_eye": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        26,
+        28,
+        29
+      ],
+      "selected_null": [
+        2,
+        3,
+        11,
+        29,
+        35,
+        36,
+        54,
+        58,
+        64,
+        68,
+        69,
+        70,
+        73,
+        79,
+        84,
+        87,
+        103,
+        105,
+        114,
+        123
+      ],
+      "status": "AGREES"
+    }
+  ],
+  "readable_text_observed": false,
+  "scope": "Exact finite prior counts only. Empty results exclude these finite complete-key menus for the959framing, not the A4 family or other plaintexts.",
+  "stage4_candidates": [],
+  "status": "COMPLETE",
+  "strict_threshold": 0.0025,
+  "text_or_key_outputs": 0
+}
