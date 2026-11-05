@@ -15,6 +15,6 @@ for a in [27,30]:
    data=bytearray(v for x,k in itertools.product(range(a),repeat=2)for row in actions(a,[x,k,0,0],'A4')for v in row)
   (G/f'tables/{model}_A{a}.dest').write_bytes(data)
 write(R/'LETTER_MODELS1048.json',models)
-subprocess.run(['clang++','-O3','-std=c++17',str(ROOT/'scripts/rp1048_predict.cpp'),'-o',str(G/'predict')],check=True)
+subprocess.run(['clang++','-O3','-std=c++17',str(ROOT/'scripts/rp1048_predict.cpp'),'-framework','Accelerate','-o',str(G/'predict')],check=True)
 write(R/'BUILD1048.json',dict(binary=pin(G/'predict'),source=pin(ROOT/'scripts/rp1048_predict.cpp'),tables=[pin(p)for p in sorted((G/'tables').glob('*.dest'))],workers=1,threads=1))
 clock('stage1_build_complete')

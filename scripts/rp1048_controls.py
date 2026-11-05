@@ -29,20 +29,21 @@ def empirical(a,w,model,text):
   deck=new
  return counts/(len(text)-83)
 def main():
+ from rp1048_markov_repair import grouped_slow
  clock('stage1_controls_start');models=read(R/'LETTER_MODELS1048.json');records=[];faults=[]
  # Six natural-text comparisons, three per alphabet; A4 independently checked below.
  for a in [27,30]:
   book=next(b for b in read(R/'RESERVATIONS1048.json')['selected']if b['A']==a and b['role']=='calibration')
-  text=Path(book['normalized']['path']).read_text();text=(text+text)[:200000];f=models[str(a)]['probabilities']
+  text=Path(book['normalized']['path']).read_text();text=(text+text)[:200000];f=models[str(a)]['probabilities'];mm=models[str(a)]
   for j in range(3):
    rng=random.Random(1048100000+100*a+j);w=[rng.randrange(a)for _ in range(4)]
-   h=slow(a,w,'CL',f,raw=True);obs=empirical(a,w,'CL',text)
+   h=grouped_slow(a,w,'CL',mm,raw=True);obs=empirical(a,w,'CL',text)
    # Tail beyond135 included in total variation.
    delta=np.abs(h-obs);tv=(delta.sum()+abs((1-h.sum())-(1-obs.sum())))/2
    rec=dict(A=a,w=w,letters=len(text),max_bin_absolute_error=float(delta.max()),total_variation=float(tv),pass_control=bool(delta.max()<=.015 and tv<=.12));records.append(rec)
    if a==27:
     for fault in ['wrong_action','wrong_letter_model','off_by_one']:
-     bad=slow(a,w,'CL',f,raw=True,fault=fault);dd=np.abs(bad-obs);btv=(dd.sum()+abs((1-bad.sum())-(1-obs.sum())))/2
+     bad=grouped_slow(a,w,'CL',mm,raw=True,fault=fault);dd=np.abs(bad-obs);btv=(dd.sum()+abs((1-bad.sum())-(1-obs.sum())))/2
      if not any(z['fault']==fault for z in faults)and(dd.max()>.015 or btv>.12):faults.append(dict(fault=fault,w=w,max_error=float(dd.max()),total_variation=float(btv),caught=True))
   pt=[[ALPH[a].index(c)for c in text[:n]]for n in L];w=[1,2,3,4];q=list(range(83));rng.shuffle(q);ct=encrypt(pt,w,q,a);perm=list(range(83));rng.shuffle(perm)
   assert stats(ct)==stats([[perm[y]for y in row]for row in ct])
