@@ -1,0 +1,31 @@
+{
+  "before_plants": true,
+  "books": "First four disjoint fresh English prose books from reserved slot0, no recovery/detector based source redraw.",
+  "detector": {
+    "bytes": 5024,
+    "path": "scripts/m61_core751.cpp",
+    "sha256": "68a15a941a77df7c17a3e6cd78695c2c08e6267c18e325324312539b684c70b1"
+  },
+  "independent": {
+    "bytes": 2708,
+    "path": "scripts/rt1065_native.cpp",
+    "sha256": "29e8274e024695fb864fe263bcb939b6fc5ea1a7d2c768db2b397c97a25b7681"
+  },
+  "models": [
+    "CYL7",
+    "MATRIX9",
+    "CARILLON",
+    "RETE",
+    "TOPDECK"
+  ],
+  "null_caveat": "Power null disrupts copies. The1084strict recovery null locks them and cannot be a <=1-hit detector negative. Recovery still uses1084strict nulls.",
+  "positive": "TC-style fixed bank3a, emit before right-composing C or (1 4)C according to rank parity. Arbitrary initial deck, no fitted key. Exact copies transport with zero flush; C and transposition generateS83. Existing primitive used as a positive control only.",
+  "power": "Run TOPDECK positive plus one histogram/fork/no-double4character-block null per book FIRST. Each positive must cover>=12/18 imposed copies by>=24 aligned positions in a detector hit; each null must have<=1 detected passage. If not, TRANSPORT_WEAK, no emit-state measurements and theory-only design.",
+  "seeds": [
+    1085010000,
+    1085010001,
+    1085010002,
+    1085010003
+  ],
+  "source": "Pinned1079/1065 joined verbatim prose with36opening forks and18 source copies. Each emit-state arm additionally uses1079two5character mask bridges. Deck positive control uses the same base source without bridge conditioning."
+}
