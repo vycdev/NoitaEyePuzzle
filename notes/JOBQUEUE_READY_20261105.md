@@ -54,3 +54,21 @@ The full frozen-cap bound is **29.683 two-worker hours** (59.367 worker-hours);
 the unchanged75-second external watchdog gives37.104 two-worker hours before
 controller overhead. The production output directory remains absent and no
 `results/longjob/generated/REQUEST.json` is written.
+
+
+Stage2 completes at **07:17:06Z**,1,536.132 awake seconds after start. All
+three TT_A30 D1 diagnostics use the exact pinned1015 engine/table, sequentially
+at one worker, changing only the native cap from60 to900seconds. Each full
+900-keyword domain exhausts with no key and no text:
+
+|Rank|900-second diagnostic|Wall seconds|Keys|Exhaustive keywords|
+|---|---|---:|---:|---:|
+|2078|EMPTY|296.999|0|900|
+|2946|EMPTY|194.041|0|900|
+|3898|EMPTY|355.624|0|900|
+
+The original three60-second UNKNOWN verdicts remain unchanged. These new
+diagnostics add no emitted null key or readable text; no key was available
+for a nine-body witness check. They do not regrade1015 or establish a general
+null false-emission rate. Compact receipts retain every deterministic summary,
+input/output hash and the assertion that only the cap changed.
