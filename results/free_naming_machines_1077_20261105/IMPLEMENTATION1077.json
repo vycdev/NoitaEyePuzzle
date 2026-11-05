@@ -1,0 +1,167 @@
+{
+  "before_any_new_plant": true,
+  "binaries": [
+    {
+      "bytes": 78600,
+      "path": "generated/fm1077/free",
+      "sha256": "38758b5eae3bca6cbbcb470fafa83f3c88135d1feed34b0580c5e6db214be2de"
+    },
+    {
+      "bytes": 98632,
+      "path": "generated/fm1077/affine",
+      "sha256": "c23c9b86dda3e87dd8224a26a258d21bf5fadfa047874da9ac282272e48ec2ff"
+    },
+    {
+      "bytes": 75992,
+      "path": "generated/fm1077/identity",
+      "sha256": "265976eeb3cec6779b81980f2820f675b1696db1c26bfea6e6ce6ed1c85dc3de"
+    }
+  ],
+  "budget": {
+    "bytes": 604,
+    "path": "results/free_naming_machines_1077_20261105/BUDGET_BEFORE_PLANTS1077.json",
+    "sha256": "8c5bba87541bcbc7cefe4093f5a395c9b275d1fec0596f705213d9ba99d1ede7"
+  },
+  "build": {
+    "binaries": [
+      {
+        "bytes": 78600,
+        "path": "generated/fm1077/free",
+        "sha256": "38758b5eae3bca6cbbcb470fafa83f3c88135d1feed34b0580c5e6db214be2de"
+      },
+      {
+        "bytes": 98728,
+        "path": "generated/fm1077/affine",
+        "sha256": "9685effa535a6036f2380fd203811670940910758dd32f97137fbb033bf16fd4"
+      },
+      {
+        "bytes": 75992,
+        "path": "generated/fm1077/identity",
+        "sha256": "265976eeb3cec6779b81980f2820f675b1696db1c26bfea6e6ce6ed1c85dc3de"
+      }
+    ],
+    "sources": [
+      {
+        "bytes": 8042,
+        "path": "scripts/fm1077_recipe.hpp",
+        "sha256": "215c5686c57793bfa7e0c38fda3e1d5b8b23a2ce0eea79a8c3a16c4f68afd5b6"
+      },
+      {
+        "bytes": 4168,
+        "path": "scripts/fm1077_free.cpp",
+        "sha256": "6439ff7b51c23a542fe4defcaacb4d85c39ab0bc6c415b26bbb9e2e8f5fdf115"
+      },
+      {
+        "bytes": 9046,
+        "path": "scripts/fm1077_affine.cpp",
+        "sha256": "8e98e979dcb28586a38e018d0f34dfe022a2fb72f00d97ae90e7950335175664"
+      },
+      {
+        "bytes": 11506,
+        "path": "scripts/fm1077_identity.cpp",
+        "sha256": "87c503b155cc9bb14875d6b9a99651eff079eb2374dd558de5df158983f13662"
+      }
+    ],
+    "threads": 1,
+    "tmpdir": "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/fm1077/tmp"
+  },
+  "controls": {
+    "bytes": 13272,
+    "path": "results/free_naming_machines_1077_20261105/NEW_ENGINE_CONTROLS1077.json",
+    "sha256": "02581948dc8df5d9c929b23b78314e9f102587748a0292d4055e6a8ef0941b59"
+  },
+  "recipe_q_fold_proof": "ForAQ82/AT82/ABIT82/AQ41/DTRI,resetq:x->x+q and sigma_a,b give sigma_a,b composed resetq=sigma_a,b+a*q. Full6806-map run may useq0 with83paid-key multiplicity. Identity-only controls disable quotient. For all free naming, sigma composed anypaidreset is arbitrary; reset0 canonical. Other affine resets retained exactly.",
+  "reset_domain_proof": "RAILPAIR keys are24independent pair flips; WALL9 keys vary first9perm and last5ofsecond9block with rank=rank0+9!*rank1<2^24; WALL81/WALL82 fixed prefix plus11site lex suffix with rank<2^24; FOLDA81 even11site suffix with lexrank//2<2^24. Exact lex-min completion bounds prune only impossible ranks. All unobserved variable entries completed and everypaidkey retained. Small reset groups use exact83point first2/3image index and right-generator transitions.",
+  "selector": {
+    "bytes": 2551,
+    "path": "scripts/fm1077_readability.py",
+    "sha256": "43899b2e90cc53b435a991cf913bb0c0218d0c54c9f7d1a8bea50ad816eb97eb"
+  },
+  "selector_table": {
+    "bytes": 4251656,
+    "path": "generated/ec1075/readability27.npy",
+    "sha256": "2b01ef8ccd90d54b41737d4b5e94c131a96f4bbf3891c130585f759277546fd3"
+  },
+  "sources": [
+    {
+      "bytes": 8042,
+      "path": "scripts/fm1077_recipe.hpp",
+      "sha256": "215c5686c57793bfa7e0c38fda3e1d5b8b23a2ce0eea79a8c3a16c4f68afd5b6"
+    },
+    {
+      "bytes": 3423,
+      "path": "scripts/fm1077_audit.py",
+      "sha256": "28e56f3aed3b54a55905bcb9d7f3f7cab195aa565f3293bff396df9be7bfb564"
+    },
+    {
+      "bytes": 601,
+      "path": "scripts/fm1077_build.py",
+      "sha256": "4ba6e111a5391e816e9a0be04328da562ef42acaf242bf4393ec2cd6b994e217"
+    },
+    {
+      "bytes": 11559,
+      "path": "scripts/fm1077_campaign.py",
+      "sha256": "ee59af833c451c82f1b7350080081e84b7229d17ae295ff648047a9ff24c19ab"
+    },
+    {
+      "bytes": 3135,
+      "path": "scripts/fm1077_common.py",
+      "sha256": "3200467a4f477eaa8a97dad7603d1c93b4fbea687b3ebc5840bb9ee9ecc14b44"
+    },
+    {
+      "bytes": 4536,
+      "path": "scripts/fm1077_engine_controls.py",
+      "sha256": "fb87eb9fc7b8d79ab0ab667ade58b695951e2fe9119f2c7495a3b768219315af"
+    },
+    {
+      "bytes": 5039,
+      "path": "scripts/fm1077_eye.py",
+      "sha256": "55e6acd829641c388edffd2cc34822e7466f44fa035a21148ba09088668a1ffd"
+    },
+    {
+      "bytes": 10030,
+      "path": "scripts/fm1077_m82_recipes.py",
+      "sha256": "fa48d5c2478f144505696ba01fc567fc5385ab78c9edad24fa5c51ed64aa7046"
+    },
+    {
+      "bytes": 3998,
+      "path": "scripts/fm1077_na_recipes.py",
+      "sha256": "2307417633c70201460c8bfcebf03dc671e02e79e4df03e952cd6c578be5acec"
+    },
+    {
+      "bytes": 4154,
+      "path": "scripts/fm1077_qualify.py",
+      "sha256": "4282d836d7d304135a9b9b587ad221e7b1d414eeab6901de734d351d9ec563e4"
+    },
+    {
+      "bytes": 2551,
+      "path": "scripts/fm1077_readability.py",
+      "sha256": "43899b2e90cc53b435a991cf913bb0c0218d0c54c9f7d1a8bea50ad816eb97eb"
+    },
+    {
+      "bytes": 2194,
+      "path": "scripts/fm1077_solver.py",
+      "sha256": "c02e9d93367c50c756ca2820a110e9605a38ea84a93e9faf4691ed563247749d"
+    },
+    {
+      "bytes": 4750,
+      "path": "scripts/fm1077_stage0.py",
+      "sha256": "8c801db0726f48a56aa0d34353dbb0cb6a617ee68c9a792dc94d9d174e9893f1"
+    },
+    {
+      "bytes": 9086,
+      "path": "scripts/fm1077_affine.cpp",
+      "sha256": "0856734edb001561d6876229c4ae5ba5261bb6d028097bbf2f1f1be0cff61026"
+    },
+    {
+      "bytes": 4168,
+      "path": "scripts/fm1077_free.cpp",
+      "sha256": "6439ff7b51c23a542fe4defcaacb4d85c39ab0bc6c415b26bbb9e2e8f5fdf115"
+    },
+    {
+      "bytes": 11506,
+      "path": "scripts/fm1077_identity.cpp",
+      "sha256": "87c503b155cc9bb14875d6b9a99651eff079eb2374dd558de5df158983f13662"
+    }
+  ]
+}
