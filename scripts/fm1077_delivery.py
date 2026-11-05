@@ -27,6 +27,12 @@ def main():
  cppfiles=sorted((ROOT/'scripts').glob('fm1077*.cpp'))
  for p in cppfiles:subprocess.run(['clang++','-std=c++17','-fsyntax-only',str(p)],check=True,stdout=subprocess.DEVNULL,stderr=subprocess.PIPE)
  subprocess.run(['git','diff','--check'],check=True)
+ commits=subprocess.check_output(['git','log','--all','--grep=^Step1077:','--format=%H'],text=True).splitlines();changed=set()
+ for c in commits:
+  changed.update(subprocess.check_output(['git','diff-tree','--no-commit-id','--name-only','-r',c],text=True).splitlines())
+ allowed=lambda p:p.startswith('scripts/fm1077')or p.startswith('results/free_naming_machines_1077_20261105/')or p=='generated/fm1077/.gitignore'or p in ['notes/FREENAMING_MACHINES_20261105.md','notes/pending/step1077_IDEAS_ROWS.md','notes/pending/ALERT_DRAFT_1077.md']
+ assert all(allowed(p)for p in changed),[p for p in changed if not allowed(p)]
+ write(R/'OWNED_PATH_AUDIT1077.json',dict(own_commits=len(commits),changed_files=sorted(changed),all_owned=True,shared_ledgers_map_and_other_pending_untouched=True))
  write(R/'DELIVERY_CHECKS1077.json',dict(python_ast_files=len(pyfiles),cpp_syntax_files=len(cppfiles),whitespace=True,historical_pins_preserved=True,source_freshness=True,seal_ancestry=True,selector_table_matches1075=True,workers_max=2,own_helpers_finished=True,shared_ledgers_and_map_untouched=True,no_research_map_build=True,staged_artifact_budget='Run by checkpoint immediately after staging this receipt.'))
  clock('delivery_audit_complete');checkpoint('source freshness seal ancestry pin preservation and final checks')
 if __name__=='__main__':main()

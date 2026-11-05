@@ -14,6 +14,11 @@ def recount():
    reused[c['input']['path']]=c['input'];continue
   assert sha(ROOT/c['input']['path'])==c['input']['sha256']
   if c['machine']=='TINY':tiny+=1;continue
+  for w in obj['witnesses']:
+   assert 0<=w['key']<DOMAINS[c['machine']]
+   assert sorted(naming(w))==list(range(83))
+   if c['machine']in ['AQ82','AT82','ABIT82','AQ41']:
+    cores=next(z for z in read(ROOT/'results/exact_census_1070_20261105/CONTROLS1070.json')['machines']if z['machine']==c['machine'])['lawful_core_keys'];assert w['key']-w['key']%83 in cores
   if obj['witnesses']:batch.append((c['machine'],packet(ROOT/c['input']['path']),obj['witnesses']))
  rp=G/'replay.txt'
  with rp.open('w')as f:
@@ -26,12 +31,13 @@ def recount():
     for r in w['text']:f.write(str(len(r))+' '+' '.join(map(str,r))+'\n')
  subprocess.run(['clang++','-O3','-std=c++17',str(ROOT/'scripts/fm1077_replay.cpp'),'-o',str(G/'replay')],check=True)
  with rp.open()as f:p=subprocess.run([str(G/'replay')],stdin=f,text=True,capture_output=True,timeout=600,check=True)
- native=json.loads(p.stdout);grades=[];null_transports=0;null_prose=0
+ native=json.loads(p.stdout);grades=[];certrefs=[];null_transports=0;null_prose=0
  for gp in sorted(R.glob('*_GRADE1077.json')):
   grade=read(gp);m=grade['machine'];mode=grade['mode'];stage=grade['cohort'];ins=read(R/f'{m}_{mode}_{stage}_INPUT_SEAL1077.json');outs=read(R/f'{m}_{mode}_{stage}_OUTPUT_SEAL1077.json');successes=0;null_failures=0
   for row,old in zip(ins['cases'],grade['rows']):
    pc=next(c for c in outs['calls']if c['i']==row['i']and c['kind']=='plant');nc=next(c for c in outs['calls']if c['i']==row['i']and c['kind']=='null');obj=read(ROOT/pc['call']['output']['path']);nul=read(ROOT/nc['call']['output']['path']);ans=read(ROOT/row['answer']['path']);ct=read(ROOT/row['plant']['path'])['ciphertext'];w=read(ROOT/pc['selection']['path'])['selected'];fresh=certify(m,obj,w,ans,ct,mode)
    for k in ['success','complete','correct','witnesses','true_class_present','true_class_rank','residuals_certified','residual_certificate']:assert fresh[k]==old[k],(gp.name,row['i'],k)
+   certrefs.append(dict(machine=m,mode=mode,cohort=stage,i=row['i'],planted_key=ans['key'],selected_key=w['key']if w else None,planted_naming_sha256=hashlib.sha256(json.dumps(ans['naming']).encode()).hexdigest(),selected_naming_sha256=hashlib.sha256(json.dumps(naming(w)).encode()).hexdigest()if w else None,answer_pin=row['answer'],selection_pin=pc['selection'],residual_coordinates=[dict(**z,true_witness_key=ans['key'],selected_witness_key=w['key'])for z in fresh['residual_certificate']],both_full_packets_reencrypt=fresh['selected_reencrypts']and fresh['planted_reencrypts'],complete_class_set=fresh['complete'],owner_success=fresh['success']))
    successes+=fresh['success'];silent=nul['status']=='COMPLETE'and not nul['witnesses']
    if mode=='free':
     nct=read(ROOT/row['null']['path'])['ciphertext'];sig=[row['null_permutation'][y]for y in ans['naming']];assert physical(m,ans['key'],ans['plaintext'],sig)==nct;assert old['null_contains_planted_prose'];null_prose+=1;silent=False
@@ -46,6 +52,7 @@ def recount():
  complete_finite_domain=sum((DOMAINS[c['machine']]*(6806 if c['mode']=='affine'else 1))for c in calls if c['machine']!='TINY'and c['mode']!='free'and c['status']=='COMPLETE')
  actual_parent_domain=sum(DOMAINS[c['machine']]*6806 for c in calls if c['label'].endswith('_eye_parent')and c['status']=='COMPLETE')
  result=dict(call_log_final_pin=pin(G/'CALLS1077.jsonl'),complete_finite_nominal_settings_including_repeated_controls=complete_finite_domain,complete_new_eye_parent_nominal_settings=actual_parent_domain,capped_full_domain_credit=0,calls=len(calls),complete_calls=complete,capped_calls=capped,stored_witnesses=keys,native_literal_replay=native,tiny_calls=tiny,cohorts=grades,free_null_class_transports=null_transports,free_null_planted_prose_certificates=null_prose,eye_accesses=eye,new_eye_parent_calls=sum(x['runs']for x in eye),historical_identity_eye_replays=3,zero_witness_eye_input_pins_reused=len(reused),no_zero_eye_packet_reopened=True,gate_rules_independently_recomputed=True)
+ write(R/'CERTIFICATE_WITNESS_REFS1077.json',dict(cases=certrefs,proof='Every certified residual is attached to the sealed planted and selected full key/naming witnesses. Both independently re-encrypt all9bodies identically; this proves membership of their plaintext alternatives in the same legal ciphertext-equivalence class. No single-coordinate edit witness is asserted.'))
  write(R/'RECOUNT1077.json',result);clock('independent_recount_complete',calls=len(calls),witnesses=keys);return result,reused
 
 def manifest(reused):
