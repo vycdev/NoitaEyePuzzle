@@ -1,0 +1,46 @@
+{
+  "A": 3,
+  "N": 7,
+  "baseline": "Reexecute pinned1033/P1 root implementation on the52pinned1036fulltruth packets under the same A4 table; compare all729root answer sets.",
+  "eye_payload_read": false,
+  "fault_scope": "With supplied naming the offset effects are observable; with free naming drop/wrong-group are gauge changes and cannot be caught as different legality sets.",
+  "faults": [
+    "drop_bank",
+    "wrong_group",
+    "short_range"
+  ],
+  "fixed_key_fault_seed": "1039110000+i;first sensitive case among12, based on complete physical brute force",
+  "full_seed": "1039120000+i",
+  "full_truths": 4,
+  "implementations": [
+    {
+      "bytes": 2759,
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/scripts/rd1039_model.py",
+      "sha256": "aaa2705cc603636c47c3faa2c59b1d1f0855c9131da3e9c695e61aa084cd2e30"
+    },
+    {
+      "bytes": 4385,
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/scripts/rd1039_roots.cpp",
+      "sha256": "1bceb58ba4fd3c5d9b28bf4458c62e3989589153a1a3a1b038fa8f5b32efc71d"
+    },
+    {
+      "bytes": 3803,
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/scripts/rd1039_physical.cpp",
+      "sha256": "cd5a424e07dff718618eed5fd7367938fbb898776b5a5f8c094f392e187c7edc"
+    },
+    {
+      "bytes": 7765,
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/scripts/rd1039_controls.py",
+      "sha256": "d2d3af5ae8daa6cefa67a5dea6ded150f3b378e26d5b069abe8bd60899c6b636"
+    }
+  ],
+  "model": {
+    "bytes": 2233,
+    "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/root_domain_1039_20261105/DOMAIN1039.json",
+    "sha256": "cbadae457a91a4f15cfa84ed369b3659eba64ef2485141d2173e86a0ae4ed54e"
+  },
+  "oracle": "All9x,k times12offsets times5040cardnamings: full physical brute force, with full plaintexts as cribs.",
+  "reduced_seed": "1039100000+i",
+  "reduced_sets": 12,
+  "status": "FROZEN_BEFORE_CONTROLS"
+}

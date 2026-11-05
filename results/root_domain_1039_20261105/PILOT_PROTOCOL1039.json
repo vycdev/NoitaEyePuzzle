@@ -1,0 +1,89 @@
+{
+  "books": [
+    {
+      "book": 56600,
+      "source": {
+        "bytes": 1452667,
+        "path": "/Users/vycdev/code/NoitaEyePuzzle/results/marathon77_1032_20261104/generated/books/A27_56600.txt",
+        "sha256": "eef7b4d6c0836901b12fddfc7d2541f027fcd194ff2c2935e2936aff285f5c0a"
+      }
+    },
+    {
+      "book": 56601,
+      "source": {
+        "bytes": 470342,
+        "path": "/Users/vycdev/code/NoitaEyePuzzle/results/marathon77_1032_20261104/generated/books/A27_56601.txt",
+        "sha256": "2147f832023b7c3535676e25679b4d4fdf13f566a9b1fef454d6bceeecda827b"
+      }
+    }
+  ],
+  "budget": {
+    "root_reps": 729,
+    "seconds_per_entry": 30
+  },
+  "cases": 8,
+  "consumer": "Quotiented forced propagation only. All nulls first, then wrong openings, then correct openings. Run both narrow and wide on every input. Seal all output files before answer grading.",
+  "eye_payload_read": false,
+  "implementations": [
+    {
+      "bytes": 2759,
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/scripts/rd1039_model.py",
+      "sha256": "aaa2705cc603636c47c3faa2c59b1d1f0855c9131da3e9c695e61aa084cd2e30"
+    },
+    {
+      "bytes": 8147,
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/scripts/rd1039_pilot.py",
+      "sha256": "89ab85d9efb43cf6c15bf745bb4d4bfb97e5c3ff234824e77fafe49a1060a621"
+    },
+    {
+      "bytes": 460,
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/scripts/rd1039_nulls.py",
+      "sha256": "d972d145a3429b9e27d8f607ec6b9362828693911eb754e2520d8483d4b618a1"
+    },
+    {
+      "bytes": 4385,
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/scripts/rd1039_roots.cpp",
+      "sha256": "1bceb58ba4fd3c5d9b28bf4458c62e3989589153a1a3a1b038fa8f5b32efc71d"
+    },
+    {
+      "bytes": 3628,
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/scripts/rt1023_sources.py",
+      "sha256": "e730917c25931182a5d2d11730d1ca5abdfcfbe16ffb8d7c389fba023b498576"
+    }
+  ],
+  "key_seed": "1039210000+j",
+  "model": {
+    "bytes": 2233,
+    "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/root_domain_1039_20261105/DOMAIN1039.json",
+    "sha256": "cbadae457a91a4f15cfa84ed369b3659eba64ef2485141d2173e86a0ae4ed54e"
+  },
+  "nonzero_cases": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "null_seed": "1039230000+4*j+i",
+  "nulls_per_parent": 4,
+  "offsets": "cases0..3 independently uniform1..26 and1..55;cases4..7zero;commonreset",
+  "pass_rule": {
+    "nonzero_narrow_deaths_required": 4,
+    "nonzero_true_roots_wide_required": 4,
+    "null_survival_rate_at_most": 0.25,
+    "wrong_kill_rate_at_least": 0.8,
+    "zero_true_roots_both_required": 4
+  },
+  "predetermined_observation": "DOMAIN1039proves narrow/wide legality identical. Expect0nonzero narrowdeaths; do not tune model or source to manufacture4.",
+  "source_law": "Exact1036/1023English corpus-window equality chains:9bodies,1027letters,36forks,18copied34letterpassages; exposed56600/56601fine. No Eye payload or masks used.",
+  "source_seed": "1039200000+j",
+  "status": "FROZEN_BEFORE_GENERATION",
+  "stopping": "Any pilot failure blocks Eye census and naming. Wrong/null thresholds additionally markLOW_POWER. No recovery-gate credit.",
+  "wrong_seed": "1039220000+4*j+i",
+  "wrongs_per_parent": 4,
+  "zero_cases": [
+    4,
+    5,
+    6,
+    7
+  ]
+}

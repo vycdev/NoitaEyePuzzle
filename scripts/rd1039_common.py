@@ -52,7 +52,7 @@ def encode(p):
     z+=p['q']
     for c,r in zip(p['ct'],p['cr']):z.extend([len(c),len(r),*c,*r])
     return ' '.join(map(str,z))+'\n'
-def batch(name,packets,engine='roots',brute=False):
+def batch(name,packets,engine='roots',brute=False,mutant=None):
     ip=G/f'inputs/{name}.in';op=G/f'outputs/{name}.jsonl'
     assert not ip.exists() and not op.exists(),name
     ip.write_text(''.join(encode(p) for p in packets))
@@ -60,12 +60,13 @@ def batch(name,packets,engine='roots',brute=False):
     if engine=='roots':cmd+=[str(G/f'tables/A4_N{packets[0]["n"]}_A{packets[0]["a"]}.actions')]
     elif engine=='pinned_roots':cmd+=[str(G/f'tables/A4_N{packets[0]["n"]}_A{packets[0]["a"]}.actions'),'-']
     elif engine=='physical':cmd+=['brute' if brute else 'root']
+    if mutant:cmd.append(mutant)
     before=resource.getrusage(resource.RUSAGE_CHILDREN);t=time.monotonic()
     with ip.open() as fi,op.open('w') as fo:
         subprocess.run(cmd,stdin=fi,stdout=fo,check=True,timeout=sum(p['cap'] for p in packets)+30)
     out=[json.loads(s) for s in op.read_text().splitlines()];assert len(out)==len(packets)
     after=resource.getrusage(resource.RUSAGE_CHILDREN)
-    rec=dict(name=name,engine=engine,brute=brute,packets=len(packets),input=pin(ip),output=pin(op),
+    rec=dict(name=name,engine=engine,brute=brute,mutant=mutant,packets=len(packets),input=pin(ip),output=pin(op),
              wall_seconds=time.monotonic()-t,cpu_seconds=after.ru_utime+after.ru_stime-before.ru_utime-before.ru_stime)
     append(G/'CALLS1039.jsonl',rec)
     return out,rec

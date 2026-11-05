@@ -4,6 +4,7 @@
 #include "hy1019_engine.cpp"
 #undef main
 struct Death { int id,b,t,reason,multiplicity; };
+string fault1039;
 bool force1039(State&s,int&db,int&dt,int&why){
  bool changed=true;
  while(changed){changed=false;
@@ -24,6 +25,8 @@ bool force1039(State&s,int&db,int&dt,int&why){
 }
 // R is a forward physical-position permutation; H is the pinned reader chart.
 array<int,NN> transform1039(const array<int,NN>&q,int k,int u,int v){
+ if(fault1039=="drop_bank")u=0;
+ if(fault1039=="wrong_group"){v=(v+u)%(N-A);u=0;}
  vector<int>h(N,-1),hi(N),bank,rest;
  for(int p=0;p<N;p++)((p%2==0&&p<2*A)?bank:rest).push_back(p);
  for(int z=0;z<A;z++)h[reader(z)]=bank[(z+k)%A];
@@ -37,7 +40,7 @@ array<int,NN> transform1039(const array<int,NN>&q,int k,int u,int v){
  return out;
 }
 int main(int argc,char**argv){
- if(argc!=2)return 8;
+ if(argc!=2&&argc!=3)return 8;if(argc==3)fault1039=argv[2];
  {ifstream f(argv[1],ios::binary);supplied=vector<uint8_t>(istreambuf_iterator<char>(f),{});}
  ios::sync_with_stdio(false);cin.tie(nullptr);
  while(cin>>N>>A>>B>>cap>>limit>>enumerate_unused>>arm>>seed>>profile){
@@ -59,6 +62,7 @@ int main(int argc,char**argv){
   for(int x:domains[0])for(int k:domains[1]){
    for(int z=0;z<A;z++)for(int p=0;p<N;p++)action[z][p]=supplied[((x*A+k)*A+z)*N+p];
    for(int u:domains[2])for(int v:domains[3]){
+    if(fault1039=="short_range"&&u==A-1)continue;
     if(free&&(u!=domains[2][0]||v!=domains[3][0]))continue;
     if(expired()){stop=true;goto done;}
     int multiplicity=free?offsets:1;State s=initial;
