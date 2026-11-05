@@ -1,0 +1,868 @@
+{
+  "affine": {
+    "bytes": 2549,
+    "path": "scripts/fn1074_affine.cpp",
+    "sha256": "d39a7db2b2136f0282932ce2511e6005eff141e937b9f6b3cf87e8b1fcc7f497"
+  },
+  "models": [
+    {
+      "affine_call": {
+        "a": 3,
+        "binary": {
+          "bytes": 39064,
+          "path": "generated/fn1074/affine",
+          "sha256": "af84c23a6467f3598f46bcb5e3d50eb9089fd4d76644abc457037248d3b623d9"
+        },
+        "cap": 120,
+        "clock_visits": 1512,
+        "input": {
+          "bytes": 56,
+          "path": "generated/fn1074/inputs/call_tiny_affine_RANK7.txt",
+          "sha256": "336310df7fab2af29222c63f5b8c6d87da818509f8933937f9b79eb630a6fe4c"
+        },
+        "interval": [
+          0,
+          1512
+        ],
+        "kind": "affine",
+        "label": "tiny_affine_RANK7",
+        "limit": 4096,
+        "model": "RANK7",
+        "n": 7,
+        "nominal_domain": 10584,
+        "output": {
+          "bytes": 214,
+          "path": "generated/fn1074/outputs/call_tiny_affine_RANK7.json",
+          "sha256": "c2cde48507f127f0642e79747ccccb9d732c9ef3b07654c10b385bfefe96ca45"
+        },
+        "seconds": 0.4249759159865789,
+        "solutions": 0,
+        "status": "COMPLETE"
+      },
+      "affine_price": {
+        "a": 27,
+        "binary": {
+          "bytes": 39064,
+          "path": "generated/fn1074/affine",
+          "sha256": "af84c23a6467f3598f46bcb5e3d50eb9089fd4d76644abc457037248d3b623d9"
+        },
+        "cap": 120,
+        "clock_visits": 45763544,
+        "input": {
+          "bytes": 3007,
+          "path": "generated/fn1074/inputs/call_price_affine_RANK7.txt",
+          "sha256": "9b66735107025db52bd31538e2d2dbed4f6cd8c1ceefb1a62e112be29e6d955f"
+        },
+        "interval": [
+          0,
+          45763544
+        ],
+        "kind": "affine",
+        "label": "price_affine_RANK7",
+        "limit": 4096,
+        "model": "RANK7",
+        "n": 83,
+        "nominal_domain": 3798374152,
+        "output": {
+          "bytes": 227,
+          "path": "generated/fn1074/outputs/call_price_affine_RANK7.json",
+          "sha256": "bb4d9d60251e25c738eefed2cd77f42998c89dbbc54ea40c268e300b90159b2c"
+        },
+        "seconds": 3.57062929100357,
+        "solutions": 0,
+        "status": "COMPLETE"
+      },
+      "affine_status": "COMPLETE",
+      "characters": 1027,
+      "faults": {
+        "wrong_clock_part": "Independent literal inverse returns None",
+        "wrong_framing": {
+          "a": 27,
+          "binary": {
+            "bytes": 57112,
+            "path": "generated/fn1074/free",
+            "sha256": "f15c681bd9c3f3186b5e2b8ba02959194c76e9436e2e065343a2c7570e06e9bb"
+          },
+          "cap": 120,
+          "clock_visits": 0,
+          "input": {
+            "bytes": 3005,
+            "path": "generated/fn1074/inputs/call_wrong_frame_RANK7.txt",
+            "sha256": "475c8316949b343fe2047e04e06dd3be0900d81d18309bcfffe6af3ab78e0979"
+          },
+          "interval": [
+            0,
+            6724
+          ],
+          "kind": "free",
+          "label": "wrong_frame_RANK7",
+          "limit": 4096,
+          "model": "RANK7",
+          "n": 83,
+          "nominal_domain": 558092,
+          "output": {
+            "bytes": 167,
+            "path": "generated/fn1074/outputs/call_wrong_frame_RANK7.json",
+            "sha256": "7853117c2b6c33e452470198c6145f20656ea0bae73d78304f8f6fa4147d502e"
+          },
+          "seconds": 0.001401041983626783,
+          "solutions": 0,
+          "status": "STRUCTURE_REJECTED"
+        },
+        "wrong_opening": {
+          "a": 27,
+          "binary": {
+            "bytes": 57112,
+            "path": "generated/fn1074/free",
+            "sha256": "f15c681bd9c3f3186b5e2b8ba02959194c76e9436e2e065343a2c7570e06e9bb"
+          },
+          "cap": 120,
+          "clock_visits": 0,
+          "input": {
+            "bytes": 3007,
+            "path": "generated/fn1074/inputs/call_wrong_open_RANK7.txt",
+            "sha256": "122cd5737772d7d0ad5d7dcc423d037cd9f45eb7b4e5707538c4a5cd58ac50d8"
+          },
+          "interval": [
+            0,
+            6724
+          ],
+          "kind": "free",
+          "label": "wrong_open_RANK7",
+          "limit": 4096,
+          "model": "RANK7",
+          "n": 83,
+          "nominal_domain": 558092,
+          "output": {
+            "bytes": 167,
+            "path": "generated/fn1074/outputs/call_wrong_open_RANK7.json",
+            "sha256": "7853117c2b6c33e452470198c6145f20656ea0bae73d78304f8f6fa4147d502e"
+          },
+          "seconds": 0.00163162499666214,
+          "solutions": 0,
+          "status": "STRUCTURE_REJECTED"
+        }
+      },
+      "free_call": {
+        "a": 3,
+        "binary": {
+          "bytes": 57112,
+          "path": "generated/fn1074/free",
+          "sha256": "f15c681bd9c3f3186b5e2b8ba02959194c76e9436e2e065343a2c7570e06e9bb"
+        },
+        "cap": 120,
+        "clock_visits": 36,
+        "input": {
+          "bytes": 56,
+          "path": "generated/fn1074/inputs/call_tiny_RANK7.txt",
+          "sha256": "336310df7fab2af29222c63f5b8c6d87da818509f8933937f9b79eb630a6fe4c"
+        },
+        "interval": [
+          0,
+          36
+        ],
+        "kind": "free",
+        "label": "tiny_RANK7",
+        "limit": 200000,
+        "model": "RANK7",
+        "n": 7,
+        "nominal_domain": 252,
+        "output": {
+          "bytes": 2252,
+          "path": "generated/fn1074/outputs/call_tiny_RANK7.json",
+          "sha256": "4c146604b25fd16db28d692e5c6bdcba6b485343f239211199eefbca2b93688c"
+        },
+        "seconds": 0.019183625001460314,
+        "solutions": 12,
+        "status": "COMPLETE"
+      },
+      "free_price": {
+        "a": 27,
+        "binary": {
+          "bytes": 57112,
+          "path": "generated/fn1074/free",
+          "sha256": "f15c681bd9c3f3186b5e2b8ba02959194c76e9436e2e065343a2c7570e06e9bb"
+        },
+        "cap": 120,
+        "clock_visits": 3992,
+        "input": {
+          "bytes": 3007,
+          "path": "generated/fn1074/inputs/call_price_free_RANK7.txt",
+          "sha256": "9b66735107025db52bd31538e2d2dbed4f6cd8c1ceefb1a62e112be29e6d955f"
+        },
+        "interval": [
+          0,
+          6724
+        ],
+        "kind": "free",
+        "label": "price_free_RANK7",
+        "limit": 4096,
+        "model": "RANK7",
+        "n": 83,
+        "nominal_domain": 558092,
+        "output": {
+          "bytes": 4439761,
+          "path": "generated/fn1074/outputs/call_price_free_RANK7.json",
+          "sha256": "103f868f55647c5d5d7c9f579b56b24baf3777f4ed3df06b42e15e5056ca09ed"
+        },
+        "seconds": 0.628610582993133,
+        "solutions": 4096,
+        "status": "SOLUTION_CAP"
+      },
+      "free_status": "SOLUTION_CAP",
+      "full_supplied_key_roundtrip": true,
+      "model": "RANK7",
+      "oracle_solutions": 12,
+      "tiny_all_namings": 5040,
+      "tiny_clock_keys": 252,
+      "tiny_n": 7
+    },
+    {
+      "affine_call": {
+        "a": 3,
+        "binary": {
+          "bytes": 39064,
+          "path": "generated/fn1074/affine",
+          "sha256": "af84c23a6467f3598f46bcb5e3d50eb9089fd4d76644abc457037248d3b623d9"
+        },
+        "cap": 120,
+        "clock_visits": 2058,
+        "input": {
+          "bytes": 56,
+          "path": "generated/fn1074/inputs/call_tiny_affine_ROTATE7.txt",
+          "sha256": "3c0fbeaf23af433fdbf8d6e0050e90b4cf71c356a4b2498471115b0cf0e1d563"
+        },
+        "interval": [
+          0,
+          2058
+        ],
+        "kind": "affine",
+        "label": "tiny_affine_ROTATE7",
+        "limit": 4096,
+        "model": "ROTATE7",
+        "n": 7,
+        "nominal_domain": 14406,
+        "output": {
+          "bytes": 214,
+          "path": "generated/fn1074/outputs/call_tiny_affine_ROTATE7.json",
+          "sha256": "fb322e8c23873953a48dc58f9dd04c938ed8399f95b7033896993e8e3e9198c5"
+        },
+        "seconds": 0.012374166981317103,
+        "solutions": 0,
+        "status": "COMPLETE"
+      },
+      "affine_price": {
+        "a": 27,
+        "binary": {
+          "bytes": 39064,
+          "path": "generated/fn1074/affine",
+          "sha256": "af84c23a6467f3598f46bcb5e3d50eb9089fd4d76644abc457037248d3b623d9"
+        },
+        "cap": 120,
+        "clock_visits": 46886534,
+        "input": {
+          "bytes": 2998,
+          "path": "generated/fn1074/inputs/call_price_affine_ROTATE7.txt",
+          "sha256": "b74c2b78c80587f67f59bbaf0c7c22d2a18e94d785aa373547639673d22399b9"
+        },
+        "interval": [
+          0,
+          46886534
+        ],
+        "kind": "affine",
+        "label": "price_affine_ROTATE7",
+        "limit": 4096,
+        "model": "ROTATE7",
+        "n": 83,
+        "nominal_domain": 3891582322,
+        "output": {
+          "bytes": 227,
+          "path": "generated/fn1074/outputs/call_price_affine_ROTATE7.json",
+          "sha256": "d1fc2ca7f9e01182bf3a06bc0f4cedf4d6357bddd3b987f10e0e5156ef3fecae"
+        },
+        "seconds": 4.018751124996925,
+        "solutions": 0,
+        "status": "COMPLETE"
+      },
+      "affine_status": "COMPLETE",
+      "characters": 1027,
+      "faults": {
+        "wrong_clock_part": "Independent literal inverse returns None",
+        "wrong_framing": {
+          "a": 27,
+          "binary": {
+            "bytes": 57112,
+            "path": "generated/fn1074/free",
+            "sha256": "f15c681bd9c3f3186b5e2b8ba02959194c76e9436e2e065343a2c7570e06e9bb"
+          },
+          "cap": 120,
+          "clock_visits": 0,
+          "input": {
+            "bytes": 2995,
+            "path": "generated/fn1074/inputs/call_wrong_frame_ROTATE7.txt",
+            "sha256": "12d975e05154412dd30d4203a4af974f962d45ae5f02a1d329561d76321e83d2"
+          },
+          "interval": [
+            0,
+            6889
+          ],
+          "kind": "free",
+          "label": "wrong_frame_ROTATE7",
+          "limit": 4096,
+          "model": "ROTATE7",
+          "n": 83,
+          "nominal_domain": 571787,
+          "output": {
+            "bytes": 167,
+            "path": "generated/fn1074/outputs/call_wrong_frame_ROTATE7.json",
+            "sha256": "6fd65c0409729c9e569a68df24d052d9ea0c65717be6740c5bbe3b758b544083"
+          },
+          "seconds": 0.002285624999785796,
+          "solutions": 0,
+          "status": "STRUCTURE_REJECTED"
+        },
+        "wrong_opening": {
+          "a": 27,
+          "binary": {
+            "bytes": 57112,
+            "path": "generated/fn1074/free",
+            "sha256": "f15c681bd9c3f3186b5e2b8ba02959194c76e9436e2e065343a2c7570e06e9bb"
+          },
+          "cap": 120,
+          "clock_visits": 0,
+          "input": {
+            "bytes": 2998,
+            "path": "generated/fn1074/inputs/call_wrong_open_ROTATE7.txt",
+            "sha256": "371fbfb2e945f37edbcc4522105302613699909c6d444c353da60a992f109417"
+          },
+          "interval": [
+            0,
+            6889
+          ],
+          "kind": "free",
+          "label": "wrong_open_ROTATE7",
+          "limit": 4096,
+          "model": "ROTATE7",
+          "n": 83,
+          "nominal_domain": 571787,
+          "output": {
+            "bytes": 167,
+            "path": "generated/fn1074/outputs/call_wrong_open_ROTATE7.json",
+            "sha256": "6fd65c0409729c9e569a68df24d052d9ea0c65717be6740c5bbe3b758b544083"
+          },
+          "seconds": 0.002149290987290442,
+          "solutions": 0,
+          "status": "STRUCTURE_REJECTED"
+        }
+      },
+      "free_call": {
+        "a": 3,
+        "binary": {
+          "bytes": 57112,
+          "path": "generated/fn1074/free",
+          "sha256": "f15c681bd9c3f3186b5e2b8ba02959194c76e9436e2e065343a2c7570e06e9bb"
+        },
+        "cap": 120,
+        "clock_visits": 49,
+        "input": {
+          "bytes": 56,
+          "path": "generated/fn1074/inputs/call_tiny_ROTATE7.txt",
+          "sha256": "3c0fbeaf23af433fdbf8d6e0050e90b4cf71c356a4b2498471115b0cf0e1d563"
+        },
+        "interval": [
+          0,
+          49
+        ],
+        "kind": "free",
+        "label": "tiny_ROTATE7",
+        "limit": 200000,
+        "model": "ROTATE7",
+        "n": 7,
+        "nominal_domain": 343,
+        "output": {
+          "bytes": 1733,
+          "path": "generated/fn1074/outputs/call_tiny_ROTATE7.json",
+          "sha256": "e4156dacdf378bca618ab9df8c2538218c3ef0cac6eaaba85627744867a65778"
+        },
+        "seconds": 0.01419862499460578,
+        "solutions": 9,
+        "status": "COMPLETE"
+      },
+      "free_price": {
+        "a": 27,
+        "binary": {
+          "bytes": 57112,
+          "path": "generated/fn1074/free",
+          "sha256": "f15c681bd9c3f3186b5e2b8ba02959194c76e9436e2e065343a2c7570e06e9bb"
+        },
+        "cap": 120,
+        "clock_visits": 4829,
+        "input": {
+          "bytes": 2998,
+          "path": "generated/fn1074/inputs/call_price_free_ROTATE7.txt",
+          "sha256": "b74c2b78c80587f67f59bbaf0c7c22d2a18e94d785aa373547639673d22399b9"
+        },
+        "interval": [
+          0,
+          6889
+        ],
+        "kind": "free",
+        "label": "price_free_ROTATE7",
+        "limit": 4096,
+        "model": "ROTATE7",
+        "n": 83,
+        "nominal_domain": 571787,
+        "output": {
+          "bytes": 4439811,
+          "path": "generated/fn1074/outputs/call_price_free_ROTATE7.json",
+          "sha256": "ad46bea7829d520c5b05ccea4fc5d470ba96c4c4cafb086857a5a150d2505981"
+        },
+        "seconds": 0.693261792010162,
+        "solutions": 4096,
+        "status": "SOLUTION_CAP"
+      },
+      "free_status": "SOLUTION_CAP",
+      "full_supplied_key_roundtrip": true,
+      "model": "ROTATE7",
+      "oracle_solutions": 9,
+      "tiny_all_namings": 5040,
+      "tiny_clock_keys": 343,
+      "tiny_n": 7
+    },
+    {
+      "affine_call": {
+        "a": 3,
+        "binary": {
+          "bytes": 39064,
+          "path": "generated/fn1074/affine",
+          "sha256": "af84c23a6467f3598f46bcb5e3d50eb9089fd4d76644abc457037248d3b623d9"
+        },
+        "cap": 120,
+        "clock_visits": 1512,
+        "input": {
+          "bytes": 56,
+          "path": "generated/fn1074/inputs/call_tiny_affine_FOLD11.txt",
+          "sha256": "635fb77a9c7dda900d2c3e8ccfb4643138c44790e7b4663ecda62c915582edd6"
+        },
+        "interval": [
+          0,
+          1512
+        ],
+        "kind": "affine",
+        "label": "tiny_affine_FOLD11",
+        "limit": 4096,
+        "model": "FOLD11",
+        "n": 7,
+        "nominal_domain": 10584,
+        "output": {
+          "bytes": 214,
+          "path": "generated/fn1074/outputs/call_tiny_affine_FOLD11.json",
+          "sha256": "02498085f10096eb492c4a1ce67f6f23375b45994a5f270fb57c181e996a9855"
+        },
+        "seconds": 0.01470908400369808,
+        "solutions": 0,
+        "status": "COMPLETE"
+      },
+      "affine_price": {
+        "a": 27,
+        "binary": {
+          "bytes": 39064,
+          "path": "generated/fn1074/affine",
+          "sha256": "af84c23a6467f3598f46bcb5e3d50eb9089fd4d76644abc457037248d3b623d9"
+        },
+        "cap": 120,
+        "clock_visits": 45763544,
+        "input": {
+          "bytes": 2967,
+          "path": "generated/fn1074/inputs/call_price_affine_FOLD11.txt",
+          "sha256": "9df357caa64529ec94e38dbe00de287bbcb0d1b7bee26ee2d026d0bc3591f9bd"
+        },
+        "interval": [
+          0,
+          45763544
+        ],
+        "kind": "affine",
+        "label": "price_affine_FOLD11",
+        "limit": 4096,
+        "model": "FOLD11",
+        "n": 83,
+        "nominal_domain": 3798374152,
+        "output": {
+          "bytes": 227,
+          "path": "generated/fn1074/outputs/call_price_affine_FOLD11.json",
+          "sha256": "cf8a1539ddfa13ddebb988dcd8e7d8c7f197d033ab854343c5a43d31810058f1"
+        },
+        "seconds": 3.095070334005868,
+        "solutions": 0,
+        "status": "COMPLETE"
+      },
+      "affine_status": "COMPLETE",
+      "characters": 1027,
+      "faults": {
+        "wrong_clock_part": "Independent literal inverse returns None",
+        "wrong_framing": {
+          "a": 27,
+          "binary": {
+            "bytes": 57112,
+            "path": "generated/fn1074/free",
+            "sha256": "f15c681bd9c3f3186b5e2b8ba02959194c76e9436e2e065343a2c7570e06e9bb"
+          },
+          "cap": 120,
+          "clock_visits": 0,
+          "input": {
+            "bytes": 2964,
+            "path": "generated/fn1074/inputs/call_wrong_frame_FOLD11.txt",
+            "sha256": "fb0dfa1e815f25a240e389b63d91c0fb173bfbcbf40575c42e1b9c3eac81dc15"
+          },
+          "interval": [
+            0,
+            6724
+          ],
+          "kind": "free",
+          "label": "wrong_frame_FOLD11",
+          "limit": 4096,
+          "model": "FOLD11",
+          "n": 83,
+          "nominal_domain": 558092,
+          "output": {
+            "bytes": 167,
+            "path": "generated/fn1074/outputs/call_wrong_frame_FOLD11.json",
+            "sha256": "7853117c2b6c33e452470198c6145f20656ea0bae73d78304f8f6fa4147d502e"
+          },
+          "seconds": 0.0014476249925792217,
+          "solutions": 0,
+          "status": "STRUCTURE_REJECTED"
+        },
+        "wrong_opening": {
+          "a": 27,
+          "binary": {
+            "bytes": 57112,
+            "path": "generated/fn1074/free",
+            "sha256": "f15c681bd9c3f3186b5e2b8ba02959194c76e9436e2e065343a2c7570e06e9bb"
+          },
+          "cap": 120,
+          "clock_visits": 0,
+          "input": {
+            "bytes": 2967,
+            "path": "generated/fn1074/inputs/call_wrong_open_FOLD11.txt",
+            "sha256": "bc94618ab87e3d8644b981090ca50451f874ce0a98c6b6f18053f70f5a2c03aa"
+          },
+          "interval": [
+            0,
+            6724
+          ],
+          "kind": "free",
+          "label": "wrong_open_FOLD11",
+          "limit": 4096,
+          "model": "FOLD11",
+          "n": 83,
+          "nominal_domain": 558092,
+          "output": {
+            "bytes": 167,
+            "path": "generated/fn1074/outputs/call_wrong_open_FOLD11.json",
+            "sha256": "7853117c2b6c33e452470198c6145f20656ea0bae73d78304f8f6fa4147d502e"
+          },
+          "seconds": 0.0015037920093163848,
+          "solutions": 0,
+          "status": "STRUCTURE_REJECTED"
+        }
+      },
+      "free_call": {
+        "a": 3,
+        "binary": {
+          "bytes": 57112,
+          "path": "generated/fn1074/free",
+          "sha256": "f15c681bd9c3f3186b5e2b8ba02959194c76e9436e2e065343a2c7570e06e9bb"
+        },
+        "cap": 120,
+        "clock_visits": 36,
+        "input": {
+          "bytes": 56,
+          "path": "generated/fn1074/inputs/call_tiny_FOLD11.txt",
+          "sha256": "635fb77a9c7dda900d2c3e8ccfb4643138c44790e7b4663ecda62c915582edd6"
+        },
+        "interval": [
+          0,
+          36
+        ],
+        "kind": "free",
+        "label": "tiny_FOLD11",
+        "limit": 200000,
+        "model": "FOLD11",
+        "n": 7,
+        "nominal_domain": 252,
+        "output": {
+          "bytes": 80683,
+          "path": "generated/fn1074/outputs/call_tiny_FOLD11.json",
+          "sha256": "cc0a9bc8fb0e13da1345be8e28533a26f6cea659b46e27a8e03d7eb5fb54b9d1"
+        },
+        "seconds": 0.03088683300302364,
+        "solutions": 468,
+        "status": "COMPLETE"
+      },
+      "free_price": {
+        "a": 27,
+        "binary": {
+          "bytes": 57112,
+          "path": "generated/fn1074/free",
+          "sha256": "f15c681bd9c3f3186b5e2b8ba02959194c76e9436e2e065343a2c7570e06e9bb"
+        },
+        "cap": 120,
+        "clock_visits": 2472,
+        "input": {
+          "bytes": 2967,
+          "path": "generated/fn1074/inputs/call_price_free_FOLD11.txt",
+          "sha256": "9df357caa64529ec94e38dbe00de287bbcb0d1b7bee26ee2d026d0bc3591f9bd"
+        },
+        "interval": [
+          0,
+          6724
+        ],
+        "kind": "free",
+        "label": "price_free_FOLD11",
+        "limit": 4096,
+        "model": "FOLD11",
+        "n": 83,
+        "nominal_domain": 558092,
+        "output": {
+          "bytes": 4439811,
+          "path": "generated/fn1074/outputs/call_price_free_FOLD11.json",
+          "sha256": "77d2cf23131bc134534b8484380bfc8b6ef578cc39a808f0689f1c9f53f133b1"
+        },
+        "seconds": 0.6292472920031287,
+        "solutions": 4096,
+        "status": "SOLUTION_CAP"
+      },
+      "free_status": "SOLUTION_CAP",
+      "full_supplied_key_roundtrip": true,
+      "model": "FOLD11",
+      "oracle_solutions": 468,
+      "tiny_all_namings": 5040,
+      "tiny_clock_keys": 252,
+      "tiny_n": 7
+    },
+    {
+      "affine_call": {
+        "a": 3,
+        "binary": {
+          "bytes": 39064,
+          "path": "generated/fn1074/affine",
+          "sha256": "af84c23a6467f3598f46bcb5e3d50eb9089fd4d76644abc457037248d3b623d9"
+        },
+        "cap": 120,
+        "clock_visits": 1512,
+        "input": {
+          "bytes": 56,
+          "path": "generated/fn1074/inputs/call_tiny_affine_WEAVE3.txt",
+          "sha256": "4c539691eef4f15219ec3a4528ef412b97cfb1f36c58945b0b76af6c7f3acbfb"
+        },
+        "interval": [
+          0,
+          1512
+        ],
+        "kind": "affine",
+        "label": "tiny_affine_WEAVE3",
+        "limit": 4096,
+        "model": "WEAVE3",
+        "n": 7,
+        "nominal_domain": 10584,
+        "output": {
+          "bytes": 214,
+          "path": "generated/fn1074/outputs/call_tiny_affine_WEAVE3.json",
+          "sha256": "42679633b1426cc8be509364e3cce4945c29f5f7fb36fc4606bf8fa71553e436"
+        },
+        "seconds": 0.015031582996016368,
+        "solutions": 0,
+        "status": "COMPLETE"
+      },
+      "affine_price": {
+        "a": 27,
+        "binary": {
+          "bytes": 39064,
+          "path": "generated/fn1074/affine",
+          "sha256": "af84c23a6467f3598f46bcb5e3d50eb9089fd4d76644abc457037248d3b623d9"
+        },
+        "cap": 120,
+        "clock_visits": 45763544,
+        "input": {
+          "bytes": 3000,
+          "path": "generated/fn1074/inputs/call_price_affine_WEAVE3.txt",
+          "sha256": "c393759782702ae8017b0c22f1d564a3c5e3e050a8a81cf6089ca8b0a53f783d"
+        },
+        "interval": [
+          0,
+          45763544
+        ],
+        "kind": "affine",
+        "label": "price_affine_WEAVE3",
+        "limit": 4096,
+        "model": "WEAVE3",
+        "n": 83,
+        "nominal_domain": 3798374152,
+        "output": {
+          "bytes": 227,
+          "path": "generated/fn1074/outputs/call_price_affine_WEAVE3.json",
+          "sha256": "9b281f29f3acb73f5c4a38fce1fd9b5800242bf57da0964384529c8e83f162e1"
+        },
+        "seconds": 2.948873999994248,
+        "solutions": 0,
+        "status": "COMPLETE"
+      },
+      "affine_status": "COMPLETE",
+      "characters": 1027,
+      "faults": {
+        "wrong_clock_part": "Independent literal inverse returns None",
+        "wrong_framing": {
+          "a": 27,
+          "binary": {
+            "bytes": 57112,
+            "path": "generated/fn1074/free",
+            "sha256": "f15c681bd9c3f3186b5e2b8ba02959194c76e9436e2e065343a2c7570e06e9bb"
+          },
+          "cap": 120,
+          "clock_visits": 0,
+          "input": {
+            "bytes": 2998,
+            "path": "generated/fn1074/inputs/call_wrong_frame_WEAVE3.txt",
+            "sha256": "6a42434548d365a2d607c9aa161b3c9c30a671b659e5fe217692f24a80470981"
+          },
+          "interval": [
+            0,
+            6724
+          ],
+          "kind": "free",
+          "label": "wrong_frame_WEAVE3",
+          "limit": 4096,
+          "model": "WEAVE3",
+          "n": 83,
+          "nominal_domain": 558092,
+          "output": {
+            "bytes": 167,
+            "path": "generated/fn1074/outputs/call_wrong_frame_WEAVE3.json",
+            "sha256": "7853117c2b6c33e452470198c6145f20656ea0bae73d78304f8f6fa4147d502e"
+          },
+          "seconds": 0.0023142909922171384,
+          "solutions": 0,
+          "status": "STRUCTURE_REJECTED"
+        },
+        "wrong_opening": {
+          "a": 27,
+          "binary": {
+            "bytes": 57112,
+            "path": "generated/fn1074/free",
+            "sha256": "f15c681bd9c3f3186b5e2b8ba02959194c76e9436e2e065343a2c7570e06e9bb"
+          },
+          "cap": 120,
+          "clock_visits": 0,
+          "input": {
+            "bytes": 3000,
+            "path": "generated/fn1074/inputs/call_wrong_open_WEAVE3.txt",
+            "sha256": "7799bf17392f7489a631361ffd8f10a40789094968a6470bd0b904b17faa481c"
+          },
+          "interval": [
+            0,
+            6724
+          ],
+          "kind": "free",
+          "label": "wrong_open_WEAVE3",
+          "limit": 4096,
+          "model": "WEAVE3",
+          "n": 83,
+          "nominal_domain": 558092,
+          "output": {
+            "bytes": 167,
+            "path": "generated/fn1074/outputs/call_wrong_open_WEAVE3.json",
+            "sha256": "7853117c2b6c33e452470198c6145f20656ea0bae73d78304f8f6fa4147d502e"
+          },
+          "seconds": 0.001566499995533377,
+          "solutions": 0,
+          "status": "STRUCTURE_REJECTED"
+        }
+      },
+      "free_call": {
+        "a": 3,
+        "binary": {
+          "bytes": 57112,
+          "path": "generated/fn1074/free",
+          "sha256": "f15c681bd9c3f3186b5e2b8ba02959194c76e9436e2e065343a2c7570e06e9bb"
+        },
+        "cap": 120,
+        "clock_visits": 36,
+        "input": {
+          "bytes": 56,
+          "path": "generated/fn1074/inputs/call_tiny_WEAVE3.txt",
+          "sha256": "4c539691eef4f15219ec3a4528ef412b97cfb1f36c58945b0b76af6c7f3acbfb"
+        },
+        "interval": [
+          0,
+          36
+        ],
+        "kind": "free",
+        "label": "tiny_WEAVE3",
+        "limit": 200000,
+        "model": "WEAVE3",
+        "n": 7,
+        "nominal_domain": 252,
+        "output": {
+          "bytes": 1219,
+          "path": "generated/fn1074/outputs/call_tiny_WEAVE3.json",
+          "sha256": "66d32b54837bac6cfa0ddae64061165e16829ec89f102ffeb0a04d26d608436f"
+        },
+        "seconds": 0.016335708991391584,
+        "solutions": 6,
+        "status": "COMPLETE"
+      },
+      "free_price": {
+        "a": 27,
+        "binary": {
+          "bytes": 57112,
+          "path": "generated/fn1074/free",
+          "sha256": "f15c681bd9c3f3186b5e2b8ba02959194c76e9436e2e065343a2c7570e06e9bb"
+        },
+        "cap": 120,
+        "clock_visits": 6724,
+        "input": {
+          "bytes": 3000,
+          "path": "generated/fn1074/inputs/call_price_free_WEAVE3.txt",
+          "sha256": "c393759782702ae8017b0c22f1d564a3c5e3e050a8a81cf6089ca8b0a53f783d"
+        },
+        "interval": [
+          0,
+          6724
+        ],
+        "kind": "free",
+        "label": "price_free_WEAVE3",
+        "limit": 4096,
+        "model": "WEAVE3",
+        "n": 83,
+        "nominal_domain": 558092,
+        "output": {
+          "bytes": 227833,
+          "path": "generated/fn1074/outputs/call_price_free_WEAVE3.json",
+          "sha256": "f467eb834a11b34354356eb5c1145d9e62e3a23b2af9447b9a849f244e0270ac"
+        },
+        "seconds": 0.10295966701232828,
+        "solutions": 210,
+        "status": "COMPLETE"
+      },
+      "free_status": "COMPLETE",
+      "full_supplied_key_roundtrip": true,
+      "model": "WEAVE3",
+      "oracle_solutions": 6,
+      "tiny_all_namings": 5040,
+      "tiny_clock_keys": 252,
+      "tiny_n": 7
+    }
+  ],
+  "oracle": {
+    "bytes": 1565,
+    "path": "scripts/fn1074_tiny.cpp",
+    "sha256": "bb9790ed2c1418c6b0dc075b579ac6dc4987988dddd6f14cb1bc06b3cf628a8d"
+  },
+  "solver": {
+    "bytes": 4972,
+    "path": "scripts/fn1074_free.cpp",
+    "sha256": "472eac26053dedf92bb03447b6e1d4390632d2d3357d644dc2cad14ef3aee255"
+  },
+  "status": "PASS"
+}
