@@ -14,9 +14,15 @@ def gather():
   p=base/'PILOT1076.json';pilot=read(p)if p.exists()else dict(models=[],grades=[]);gp=base/'GATE1076.json';gate=read(gp)if gp.exists()else dict(models=[],grades=[]);ep=base/'EYE1076.json';eyes=read(ep)['models']if ep.exists()else[]
   for m in models:
    pi=next((z for z in pilot['models']if z['model']==m),None);ga=next((z for z in gate['models']if z['model']==m),None);eye=next((z for z in eyes if z['model']==m),None)
-   if not pi:continue
+   if not pi:
+    child=base/'cohorts'/m if label=='Finnish'else base
+    limited=child/f'TIME_LIMIT1076_PILOT_{m}.json'
+    if not limited.exists():continue
+    info=read(limited);cases={z['case']:z for z in info['calls']if z['kind']=='input'}
+    pi=dict(model=m,status='INCOMPLETE_TASK_TIME_LIMIT',passes=0,passed=False,class_counts=[cases.get(i,{}).get('classes')for i in range(4)],correct=['NOT_GRADED']*4,true_class_ranks=['NOT_GRADED']*4,null_emitting=sum(z['classes']not in [None,0]for z in info['calls']if z['kind']=='null'),null_readable=None)
+    write(base/f'PILOT1076_{m}.json',dict(summary=pi,grades=[],time_limit=pin(limited),owner_gate_credit=False))
    if not ga:write(base/f'GATE1076_{m}.json',dict(model=m,status='NOT_RUN_PILOT_FAIL',pilot=pin(base/f'PILOT1076_{m}.json'),owner_gate_credit=False,eye_calls=0))
-   if not eye:write(base/f'EYE1076_{m}.json',dict(model=m,status='NOT_RUN_GATE_NOT_PASSED',owner_gate=ga,eye_calls=0,classes=None))
+   if not eye:write(base/f'EYE1076_{m}.json',dict(model=m,status='NOT_RUN_TASK_TIME_LIMIT'if ga and ga['passed']else'NOT_RUN_GATE_NOT_PASSED',owner_gate=ga,eye_calls=0,classes=None))
    profiles.append(dict(profile=label,model=m,pilot=pi,gate=ga,eye=eye,base=str(base.relative_to(ROOT))))
  return profiles
 

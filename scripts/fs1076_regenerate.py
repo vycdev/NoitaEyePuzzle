@@ -20,7 +20,13 @@ def replay():
  bybook={e['book']:e for e in read(R/'SOURCES1076.json')['rows']if e['status']=='PASS_TITLE_REVIEWED_PROSE'}
  if(R/'finnish/SOURCES1076.json').exists():bybook.update({e['book']:e for e in read(R/'finnish/SOURCES1076.json')['rows']if e['status']=='PASS_TITLE_REVIEWED_PROSE'})
  for b in sorted({e['book']for _,_,e in entries}):
-  row=bybook[b];p=ROOT/row['normalized']['path'];assert sha(p)==row['normalized']['sha256'];shutil.copyfile(p,dest/f'books/{"A30"if row.get("language")=="Finnish"else"A27"}_{b}.txt')
+  row=bybook[b];p=ROOT/row['normalized']['path'];out=dest/f'books/{"A30"if row.get("language")=="Finnish"else"A27"}_{b}.txt'
+  if p.exists():assert sha(p)==row['normalized']['sha256'];shutil.copyfile(p,out)
+  else:
+   raw=urllib.request.urlopen(row['url'],timeout=40).read();assert hashlib.sha256(raw).hexdigest()==row['raw']['sha256'];text=raw.decode('utf-8-sig');a=re.search(r'\*\*\* START OF .*?\*\*\*',text);z=re.search(r'\*\*\* END OF .*?\*\*\*',text);assert a and z;text=text[a.end():z.start()].lower()
+   if row.get('language')=='Finnish':text=unicodedata.normalize('NFC',text);normal=' '.join(''.join(c if c in 'abcdefghijklmnopqrstuvwxyzäöå 'else' 'for c in text).split())
+   else:text=''.join(c for c in unicodedata.normalize('NFKD',text)if not unicodedata.combining(c));normal=' '.join(re.sub('[^a-z]+',' ',text).split())
+   out.write_text(normal);assert sha(out)==row['normalized']['sha256']
  checks=[]
  for kind,phase,e in entries:
   seed=e['seed'];mod=numeric if kind=='numeric'else primary;rng=random.Random(seed+100000);K=mod.sizes(e['model'])[0];key=[rng.randrange(K),rng.randrange(K),rng.randrange(83)];naming=list(range(83));random.Random(seed+200000).shuffle(naming);pt,rank,source,facts=(numeric.makeplant if kind=='numeric'else finnish.makeplant if kind=='finnish'else src.makeplant)(e['model'],key,e['book'],seed);ct=[[naming[x]for x in row]for row in rank];answer=dict(key=key,naming=naming,plaintext=pt,source=source);child,cert=null.make_null(ct,seed+300000)
