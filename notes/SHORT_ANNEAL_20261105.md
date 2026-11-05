@@ -53,3 +53,5 @@ An initial pair of own concurrent Git fetches collided and was retried serially;
 NEXT: Validate direct mechanism-and-naming moves at the 151-letter rung on fresh L1/T1 plants, removing the exact-root setup bottleneck.
 
 Final verification at 2026-11-05T07:06:30.603171+00:00: **31.710 awake minutes / 210; 34.054 conservatively charged machine minutes / 200**. One additional awake minute and machine minute are reserved for the final artifact check, commit and push. The final pending handoff was reintroduced after lane 1 folded its earlier provisional row; only step1055_IDEAS_ROWS.md was resolved during rebase, and shared ledgers were left to lane 1.
+
+Completed-run accounting supersedes the preliminary one-minute Git allowance above: 2026-11-05T07:08:38.760797+00:00, 33.846 measured awake minutes and **41.190 conservatively charged machine minutes**, including an additional five minutes charged upfront for this final accounting commit/push. All source/solver/null work is already stopped.
