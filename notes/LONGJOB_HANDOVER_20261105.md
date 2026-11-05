@@ -2,7 +2,7 @@
 
 No readable Eye text appeared. No new Eye menu call ran. The 1015 request is **not written** because its required raw output hash replay control failed.
 
-Start: **2026-11-05T01:55:40+00:00**. Checkpoint: **2026-11-05T04:25:20.681497+00:00**. The limits are four measured awake hours and 150 machine minutes, including 20 for closeout. One numerical worker ran throughout the controls while 964 was running. Blocking scheduler waits use no numerical worker. UTC elapsed time measures awake time under the supplied Mac never-sleeps premise.
+Start: **2026-11-05T01:55:40+00:00**. Checkpoint: **2026-11-05T04:27:58.419941+00:00**. The limits are four measured awake hours and 150 machine minutes, including 20 for closeout. One numerical worker ran throughout the controls while 964 was running. Blocking scheduler waits use no numerical worker. UTC elapsed time measures awake time under the supplied Mac never-sleeps premise.
 
 All draft 1015 SHA-256 pins match lane 1 and the local copies: bulk and as-run bulk, engine, menus, sealed Eye packet, protocol, gate admission, null jobs/certificates and action tables. PINS1045 also records the queue, current-slot metadata and collector hash. The hash-only 1009 audit checks 75 files, including 42 shards, dependencies, bundle and validation receipts: **submission-ready = True**. It was neither submitted nor executed.
 
@@ -21,7 +21,7 @@ The 24 historical replays comprise 20 gate calls and four previously completed E
 
 A wrong 59-second cap is refused before any engine launch. The restart control interrupts a 512-call historical gate-null scratch list after 180 seconds, resumes it and compares it with an uninterrupted 512-call run. It passes: **296 calls completed at stop**, zero completed-call repeats and equal final deterministic state hashes. Raw timings and wall-clock metadata remain preserved separately. The independent recount finds **1049 engine attempts** and **1048 completed control calls**, with no new Eye menu calls. Only the own replay controller and its own numerical child were signalled.
 
-JOINT964: **ALL_CAP**. Latest scheduler observation: `long job: joint_long_964_20261103 expired, accepted 11-03 08:15Z, cap 44.0 h, log ~/eyeloop/longjob/job.log` at 2026-11-05T04:25:19.715014+00:00.
+JOINT964: **ALL_CAP**. Latest scheduler observation: `long job: joint_long_964_20261103 expired, accepted 11-03 08:15Z, cap 44.0 h, log ~/eyeloop/longjob/job.log` at 2026-11-05T04:27:25.970202+00:00.
 
 |Arm|Status|Completed cube calls|Seconds including interruption overhead|Explored fraction|
 |---|---|---:|---:|---:|

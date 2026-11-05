@@ -130,9 +130,9 @@ NEXT: {nexttask}
 
 |Date/tier/ID|Hypothesis and expected observation|Test|Result and limits|
 |---|---|---|---|
-|2026-11-05 / Tier1 / 1045-1015runner|The frozen3904-call remainder can be run durably without changing the puzzle search.|24historical replays; wrong-cap refusal;180second kill/resume on512gate-null calls versus512uninterrupted.|FAILED_CONTROL:24/24status/key/text/semantic hashes;0/24raw hashes due measured times;8planted keys;8empty nulls;restart passes;0newEye calls;no request.|
-|2026-11-05 / Tier1 / 1045-964handover|Terminal joint-passage search can certify exact synthetic solutions or price its finite UNKNOWNcoverage.|Read-only frozen collector after terminal slot; exact plants and independent nine-body replay required.|{verdict}; see per-arm counts, costs and fractions in LONGJOB_HANDOVER_20261105.md.|
-|2026-11-05 / Tier1 / 1045-1009readiness|The offline Finnish package remains hash-identical and ready for a separate authorized submission.|Hash-only75files/42shards, bundle/dependencies/validation receipts;no execution.|READY={ready['submission_ready']};2079771packaged calls;not submitted.|
+|2026-11-05 / Tier 1 / 1045-1015runner|The frozen 3,904-call remainder can run durably without changing the puzzle search.|24 historical replays; wrong-cap refusal; 180-second kill/resume on 512 gate-null calls versus 512 uninterrupted calls.|FAILED_CONTROL: 24/24 status/key/text/deterministic hashes match; 0/24 raw hashes match because measured times differ; 8 planted keys; 8 empty nulls; restart passes; no new Eye call or request.|
+|2026-11-05 / Tier 1 / 1045-964handover|The terminal joint passage search can certify exact synthetic solutions or price finite UNKNOWN coverage.|Read-only frozen collector after terminal status; exact planted text and independent nine-body replay required.|{verdict}; 302 completed calls, zero keys; per-arm counts, costs and root fractions are in LONGJOB_HANDOVER_20261105.md.|
+|2026-11-05 / Tier 1 / 1045-1009readiness|The offline Finnish package remains hash-identical and ready for separate submission direction.|Hash-only checks of 75 files and 42 shards, bundle, dependencies and validation receipts; no execution.|READY = {ready['submission_ready']}; 2,079,771 packaged calls; not submitted.|
 
 [Report](../LONGJOB_HANDOVER_20261105.md); compact receipts: results/longjob_handover_1045_20261105/. No readable Eye text, new gate credit or family exclusion.
 '''
