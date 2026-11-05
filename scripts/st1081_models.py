@@ -23,6 +23,7 @@ def hvalue(m,s,n=83,A=27):
  return 1+z%A
 
 def table(m,n=83,A=27):
+ if not isinstance(m,str):return m
  units=[u for u in range(1,n)if math.gcd(u,n)==1]
  return [[(s+(a+1)*pow(units[(hvalue(m,s,n,A)-1)%len(units)],-1,n))%n for a in range(A)]for s in range(n)]
 def encode(m,q,pt,sigma=None,n=83,A=27,fault=0):
