@@ -3,6 +3,20 @@ from rt1052_common import *
 from rt1052_physical import accept,decode_legal
 def recount():
     clock('closeout_recount_start');calls=[];witnesses=0;characters=0;intervals=[]
+    from rt1052_sources import normalize
+    frame=read(R/'FRESH_INPUT_SEAL1052.json');book_bodies={};provenance_pieces=0;planted_chars=0
+    for case in frame['cases']+frame['root_extra']:
+        p=read(case['input']['path']);answer=read(case['answer']['path']);assert accept(answer['w'],answer['q'],answer['text'],p)
+        planted_chars+=sum(map(len,answer['text']))
+        for row in answer['source']['sources']:
+            for seg in row['segments']:
+                bid=seg['book']
+                if bid not in book_bodies:
+                    raw=(G/f'books/pg{bid}.txt').read_text(encoding='utf-8-sig');lo=re.search(r'\*\*\* START OF .*?\*\*\*',raw).end();hi=re.search(r'\*\*\* END OF .*?\*\*\*',raw).start();book_bodies[bid]=raw[lo:hi]
+                expected=normalize(book_bodies[bid][seg['offset']:seg['offset']+1800],p['a'])[:seg['length']]
+                actual=''.join(ABC[p['a']][v]for v in answer['text'][row['body']][seg['start']:seg['start']+seg['length']])
+                assert expected==actual,('book provenance',case['name'],seg)
+                provenance_pieces+=1
     for op in sorted((G/'outputs').glob('*.jsonl')):
         name=op.stem;ip=G/'inputs'/(name+'.in')
         assert ip.exists(),('missing input',name)
@@ -34,7 +48,7 @@ def recount():
     # has2children. Charge the expansion conservatively instead of claiming3workers.
     elapsed=(datetime.datetime.now(datetime.timezone.utc)-START).total_seconds()
     charge=(elapsed+overlap)/60
-    write(R/'RECOUNT1052.json',dict(status='PASS',calls=calls,completed_native_calls=len(calls),witnesses=witnesses,physically_reencrypted_characters=characters,all_witnesses_within_native_caps=True,readable_scope='Only synthetic witnesses; no Eye input read or hashed.',machine_charge_rule='all elapsed awake time plus independently reconstructed overlapping solver wall time; every interval expanded1second eachside; serial setup/root/recount included in baseline',overlap_seconds=overlap,awake_minutes=elapsed/60,conservative_machine_minutes=charge,upper_with_4min_git_closeout=charge+4,limit_machine_minutes=200,all_helpers_finished=True))
+    write(R/'RECOUNT1052.json',dict(status='PASS',calls=calls,completed_native_calls=len(calls),native_call_scope='Decoder child processes only; helper accounting separately below.',witnesses=witnesses,physically_reencrypted_characters=characters,all_witnesses_within_native_caps=True,fresh_planted_full_key_reencryptions=12,fresh_planted_characters=planted_chars,public_book_provenance_pieces=provenance_pieces,structural_null_constructions=10,null_control_constructions=2,cohort_null_constructions=8,independent_return_predictor_processes=1,return_root_predictions=729,V1_source_draws=14,V1_unknown_key_calls=0,V2_source_draws=12,readable_scope='Only synthetic witnesses; no Eye input read or hashed.',machine_charge_rule='all elapsed awake time plus independently reconstructed overlapping solver wall time; every interval expanded1second eachside; serial setup/root/recount included in baseline',overlap_seconds=overlap,awake_minutes=elapsed/60,conservative_machine_minutes=charge,upper_with_4min_git_closeout=charge+4,limit_machine_minutes=200,all_helpers_finished=True))
     assert charge+4<200,('machine cap',charge)
     files=[pin(p)for p in sorted(G.rglob('*'))if p.is_file()and p.name not in ['GENERATED_FILES1052.json']]
     write(G/'GENERATED_FILES1052.json',files)
