@@ -1,0 +1,1358 @@
+{
+  "a27_v3_source": {
+    "bytes": 3530,
+    "path": "scripts/m82_1061_readability.py",
+    "sha256": "2aa07f762dc25f7f3e90744ccf028d8ea517947ea8b87e8d59e31b0b4ce80f4b"
+  },
+  "before_any_plant": true,
+  "checks": [
+    {
+      "historical_three_faults": {
+        "1": true,
+        "2": true,
+        "3": true
+      },
+      "machine": "RAILRING",
+      "reduced": [
+        {
+          "admissible_keys": 64,
+          "enforce_admissibility": true,
+          "fault": 0,
+          "hi": 127,
+          "input": {
+            "bytes": 227,
+            "path": "generated/ec1075/inputs/qualification_RAILRING_0.txt",
+            "sha256": "b60d26f0448fc68c162719098360b35ceca80853251b3f9da3b9398c62f6c12e"
+          },
+          "label": "qualification_RAILRING_0",
+          "laws_only": false,
+          "legal_keys": 1,
+          "lo": 63,
+          "machine": "RAILRING",
+          "nominal_keys_covered": 64,
+          "output": {
+            "bytes": 2063,
+            "path": "generated/ec1075/outputs/qualification_RAILRING_0.json",
+            "sha256": "a850eeed9fe2f01bc2a785e8b7114ba63d08cf882b4d31b4f337725ccb0abfa9"
+          },
+          "seconds": 0.5118487089930568
+        },
+        {
+          "admissible_keys": 64,
+          "enforce_admissibility": true,
+          "fault": 0,
+          "hi": 83,
+          "input": {
+            "bytes": 226,
+            "path": "generated/ec1075/inputs/qualification_RAILRING_1.txt",
+            "sha256": "6a05d95ca45e178d0c10d7893a8e170e8621d264a6348cb466276553eb003883"
+          },
+          "label": "qualification_RAILRING_1",
+          "laws_only": false,
+          "legal_keys": 1,
+          "lo": 19,
+          "machine": "RAILRING",
+          "nominal_keys_covered": 64,
+          "output": {
+            "bytes": 2067,
+            "path": "generated/ec1075/outputs/qualification_RAILRING_1.json",
+            "sha256": "c98ef8deaa047048826875d78d3e4910055ca882569e3bcbea9c9b9a8b7ed367"
+          },
+          "seconds": 0.012489000015193596
+        },
+        {
+          "admissible_keys": 64,
+          "enforce_admissibility": true,
+          "fault": 0,
+          "hi": 158,
+          "input": {
+            "bytes": 219,
+            "path": "generated/ec1075/inputs/qualification_RAILRING_2.txt",
+            "sha256": "c82af9d1f147e6c4b5beeee1a3447d2b4c578fb6cdec8ebb44731ee1d43c3e78"
+          },
+          "label": "qualification_RAILRING_2",
+          "laws_only": false,
+          "legal_keys": 1,
+          "lo": 94,
+          "machine": "RAILRING",
+          "nominal_keys_covered": 64,
+          "output": {
+            "bytes": 2059,
+            "path": "generated/ec1075/outputs/qualification_RAILRING_2.json",
+            "sha256": "768660a9857daafaf541e3209f4f2bf7f099883c4a528b4649b7859be36ddb67"
+          },
+          "seconds": 0.01200716700986959
+        },
+        {
+          "admissible_keys": 64,
+          "enforce_admissibility": true,
+          "fault": 0,
+          "hi": 128,
+          "input": {
+            "bytes": 227,
+            "path": "generated/ec1075/inputs/qualification_RAILRING_3.txt",
+            "sha256": "ffd7a829c12b1cd88840c2df300f63320b713a4e4e6ba4c05295ce235eaf6acd"
+          },
+          "label": "qualification_RAILRING_3",
+          "laws_only": false,
+          "legal_keys": 1,
+          "lo": 64,
+          "machine": "RAILRING",
+          "nominal_keys_covered": 64,
+          "output": {
+            "bytes": 2055,
+            "path": "generated/ec1075/outputs/qualification_RAILRING_3.json",
+            "sha256": "1ddfb4135286f3da62690860886673ade2a72a8a2e3942f252c86d48e2e73a64"
+          },
+          "seconds": 0.01282587499008514
+        }
+      ],
+      "supplied": {
+        "admissible_keys": 1,
+        "enforce_admissibility": true,
+        "fault": 0,
+        "hi": 55,
+        "input": {
+          "bytes": 2961,
+          "path": "generated/ec1075/inputs/qualification_RAILRING_supplied.txt",
+          "sha256": "5e004563f98a1750d04caa1389b28cd734561e6900f5c3c00100552876e98fd1"
+        },
+        "label": "qualification_RAILRING_supplied",
+        "laws_only": false,
+        "legal_keys": 1,
+        "lo": 54,
+        "machine": "RAILRING",
+        "nominal_keys_covered": 1,
+        "output": {
+          "bytes": 24539,
+          "path": "generated/ec1075/outputs/qualification_RAILRING_supplied.json",
+          "sha256": "6238d1786e283bed32e8624831daff38fa15c8e2e7be4617ddb4ea1430ff21b6"
+        },
+        "seconds": 0.0173290420207195
+      }
+    },
+    {
+      "historical_three_faults": {
+        "1": true,
+        "2": true,
+        "3": true
+      },
+      "machine": "SD_TRIT",
+      "reduced": [
+        {
+          "admissible_keys": 64,
+          "enforce_admissibility": true,
+          "fault": 0,
+          "hi": 2844,
+          "input": {
+            "bytes": 218,
+            "path": "generated/ec1075/inputs/qualification_SD_TRIT_0.txt",
+            "sha256": "be493162ea4b70e0fdb667deeb8275b46749361fb2d32c2ce0105564864219f4"
+          },
+          "label": "qualification_SD_TRIT_0",
+          "laws_only": false,
+          "legal_keys": 1,
+          "lo": 2780,
+          "machine": "SD_TRIT",
+          "nominal_keys_covered": 64,
+          "output": {
+            "bytes": 2053,
+            "path": "generated/ec1075/outputs/qualification_SD_TRIT_0.json",
+            "sha256": "b3f66e44c895ff8891fe5ef51b2bffbc02c286af55269cb43da81953437c02ff"
+          },
+          "seconds": 0.014929416007362306
+        },
+        {
+          "admissible_keys": 64,
+          "enforce_admissibility": true,
+          "fault": 0,
+          "hi": 244,
+          "input": {
+            "bytes": 221,
+            "path": "generated/ec1075/inputs/qualification_SD_TRIT_1.txt",
+            "sha256": "c11765bc9ff365d1a7ed1c193cc3713680cdc451623489f0848b171b5c309fb1"
+          },
+          "label": "qualification_SD_TRIT_1",
+          "laws_only": false,
+          "legal_keys": 1,
+          "lo": 180,
+          "machine": "SD_TRIT",
+          "nominal_keys_covered": 64,
+          "output": {
+            "bytes": 2075,
+            "path": "generated/ec1075/outputs/qualification_SD_TRIT_1.json",
+            "sha256": "88c965bc4d008769a71c47fb0ba839db429d0552c835af252f1a9faee9950b3b"
+          },
+          "seconds": 0.014895041997078806
+        },
+        {
+          "admissible_keys": 64,
+          "enforce_admissibility": true,
+          "fault": 0,
+          "hi": 3933,
+          "input": {
+            "bytes": 220,
+            "path": "generated/ec1075/inputs/qualification_SD_TRIT_2.txt",
+            "sha256": "c93dffc7d3eed48c29bf2c99529bf5756dd03c1a29bae2c304685009eeaa66c2"
+          },
+          "label": "qualification_SD_TRIT_2",
+          "laws_only": false,
+          "legal_keys": 1,
+          "lo": 3869,
+          "machine": "SD_TRIT",
+          "nominal_keys_covered": 64,
+          "output": {
+            "bytes": 2071,
+            "path": "generated/ec1075/outputs/qualification_SD_TRIT_2.json",
+            "sha256": "dfa5a3d6220e6cdc78cd84c9445d30709688d2e09e2b6aad8f7bd20ffd4aeb3e"
+          },
+          "seconds": 0.016404291993239895
+        },
+        {
+          "admissible_keys": 64,
+          "enforce_admissibility": true,
+          "fault": 0,
+          "hi": 929,
+          "input": {
+            "bytes": 214,
+            "path": "generated/ec1075/inputs/qualification_SD_TRIT_3.txt",
+            "sha256": "d9c41cbb557ad62334547193d0b29b75fd0ab6e6f696955ee6e393e688ae9a77"
+          },
+          "label": "qualification_SD_TRIT_3",
+          "laws_only": false,
+          "legal_keys": 1,
+          "lo": 865,
+          "machine": "SD_TRIT",
+          "nominal_keys_covered": 64,
+          "output": {
+            "bytes": 2063,
+            "path": "generated/ec1075/outputs/qualification_SD_TRIT_3.json",
+            "sha256": "512f4f655ff525bee87540aeb71d020c29f64e012d825ee3c13bc0858cc6e7a5"
+          },
+          "seconds": 0.01539491699077189
+        }
+      ],
+      "supplied": {
+        "admissible_keys": 1,
+        "enforce_admissibility": true,
+        "fault": 0,
+        "hi": 2129,
+        "input": {
+          "bytes": 3005,
+          "path": "generated/ec1075/inputs/qualification_SD_TRIT_supplied.txt",
+          "sha256": "52005dda52247bd1b5d5d7da4b51c0a98981dd0cadf6142acac6dba58a025184"
+        },
+        "label": "qualification_SD_TRIT_supplied",
+        "laws_only": false,
+        "legal_keys": 1,
+        "lo": 2128,
+        "machine": "SD_TRIT",
+        "nominal_keys_covered": 1,
+        "output": {
+          "bytes": 24503,
+          "path": "generated/ec1075/outputs/qualification_SD_TRIT_supplied.json",
+          "sha256": "fdaa0e2401b6b58d35f0247ac25abd091cd6124b1e1bea74fbc9a4f992b0e32d"
+        },
+        "seconds": 0.018753582990029827
+      }
+    },
+    {
+      "historical_three_faults": {
+        "1": true,
+        "2": true,
+        "3": true
+      },
+      "machine": "AQ82",
+      "reduced": [
+        {
+          "admissible_keys": 83,
+          "enforce_admissibility": true,
+          "fault": 0,
+          "hi": 25114223,
+          "input": {
+            "bytes": 215,
+            "path": "generated/ec1075/inputs/qualification_AQ82_0.txt",
+            "sha256": "c49a149ae4d61bfa284b52c2b2899c6a250e608e8a0c95a23a8dff2b82b6b63b"
+          },
+          "label": "qualification_AQ82_0",
+          "laws_only": false,
+          "legal_keys": 1,
+          "lo": 25114140,
+          "machine": "AQ82",
+          "nominal_keys_covered": 83,
+          "output": {
+            "bytes": 2083,
+            "path": "generated/ec1075/outputs/qualification_AQ82_0.json",
+            "sha256": "6d5331f80f7100a2b9515e1379dc33291ae33a26b03387000d638f0860fc51d0"
+          },
+          "seconds": 0.014821207994828
+        },
+        {
+          "admissible_keys": 83,
+          "enforce_admissibility": true,
+          "fault": 0,
+          "hi": 25114223,
+          "input": {
+            "bytes": 216,
+            "path": "generated/ec1075/inputs/qualification_AQ82_1.txt",
+            "sha256": "9becde6c7aa58b019b689ff2fd5d220ba8126c91c9679335c2d8c5d66a89a98c"
+          },
+          "label": "qualification_AQ82_1",
+          "laws_only": false,
+          "legal_keys": 1,
+          "lo": 25114140,
+          "machine": "AQ82",
+          "nominal_keys_covered": 83,
+          "output": {
+            "bytes": 2071,
+            "path": "generated/ec1075/outputs/qualification_AQ82_1.json",
+            "sha256": "7e9d134a84f35c052121866135c43124e097d8633fa5070eac933dd7059e340c"
+          },
+          "seconds": 0.0157457499881275
+        },
+        {
+          "admissible_keys": 83,
+          "enforce_admissibility": true,
+          "fault": 0,
+          "hi": 25114223,
+          "input": {
+            "bytes": 222,
+            "path": "generated/ec1075/inputs/qualification_AQ82_2.txt",
+            "sha256": "abbf8c78e7ff720547be84cfc09dabee54ad0f72151c11e4b48f4b1359b3eba1"
+          },
+          "label": "qualification_AQ82_2",
+          "laws_only": false,
+          "legal_keys": 1,
+          "lo": 25114140,
+          "machine": "AQ82",
+          "nominal_keys_covered": 83,
+          "output": {
+            "bytes": 2075,
+            "path": "generated/ec1075/outputs/qualification_AQ82_2.json",
+            "sha256": "58c0afd162821d531ee42e8cf3c1f95285e499025677ea3838ea4e10e58edf7e"
+          },
+          "seconds": 0.01504387499880977
+        },
+        {
+          "admissible_keys": 83,
+          "enforce_admissibility": true,
+          "fault": 0,
+          "hi": 25114223,
+          "input": {
+            "bytes": 221,
+            "path": "generated/ec1075/inputs/qualification_AQ82_3.txt",
+            "sha256": "6e7de9bd9b3630a783ef9b71d7678ce4abe66953304c4b0d467550117dfe50c8"
+          },
+          "label": "qualification_AQ82_3",
+          "laws_only": false,
+          "legal_keys": 1,
+          "lo": 25114140,
+          "machine": "AQ82",
+          "nominal_keys_covered": 83,
+          "output": {
+            "bytes": 2073,
+            "path": "generated/ec1075/outputs/qualification_AQ82_3.json",
+            "sha256": "0a0eadb6700df4430845f8fb68e225feb6804741630606d95806a4fc91fb238c"
+          },
+          "seconds": 0.016728624992538244
+        }
+      ],
+      "supplied": {
+        "admissible_keys": 1,
+        "enforce_admissibility": true,
+        "fault": 0,
+        "hi": 25114189,
+        "input": {
+          "bytes": 2974,
+          "path": "generated/ec1075/inputs/qualification_AQ82_supplied.txt",
+          "sha256": "31f712aa59cc48c954385eb9b22d3af7f888e1d35f6e2cfe692fffb579b850c3"
+        },
+        "label": "qualification_AQ82_supplied",
+        "laws_only": false,
+        "legal_keys": 1,
+        "lo": 25114188,
+        "machine": "AQ82",
+        "nominal_keys_covered": 1,
+        "output": {
+          "bytes": 24479,
+          "path": "generated/ec1075/outputs/qualification_AQ82_supplied.json",
+          "sha256": "7d071e016db8a1064ec209fa59849455b9d3be43dce8beeff12e9123ecbe2b5a"
+        },
+        "seconds": 0.0725338339980226
+      }
+    },
+    {
+      "historical_three_faults": {
+        "1": true,
+        "2": true,
+        "3": true
+      },
+      "machine": "AT82",
+      "reduced": [
+        {
+          "admissible_keys": 83,
+          "enforce_admissibility": true,
+          "fault": 0,
+          "hi": 1116267,
+          "input": {
+            "bytes": 219,
+            "path": "generated/ec1075/inputs/qualification_AT82_0.txt",
+            "sha256": "d8db56e590030248a4a9e89faa04aca1079a2a644e92c19d3d2bb5ac982f2c70"
+          },
+          "label": "qualification_AT82_0",
+          "laws_only": false,
+          "legal_keys": 11,
+          "lo": 1116184,
+          "machine": "AT82",
+          "nominal_keys_covered": 83,
+          "output": {
+            "bytes": 13017,
+            "path": "generated/ec1075/outputs/qualification_AT82_0.json",
+            "sha256": "74451962cb95dc4e2156067d8f31b0264900adea4038c851974d8075bcecbe55"
+          },
+          "seconds": 0.017492541985120624
+        },
+        {
+          "admissible_keys": 83,
+          "enforce_admissibility": true,
+          "fault": 0,
+          "hi": 1116267,
+          "input": {
+            "bytes": 217,
+            "path": "generated/ec1075/inputs/qualification_AT82_1.txt",
+            "sha256": "8a0a48eafd1650167ae0ba373a941b03a59cb96238fc9cc3fb7a894a703eb1a5"
+          },
+          "label": "qualification_AT82_1",
+          "laws_only": false,
+          "legal_keys": 10,
+          "lo": 1116184,
+          "machine": "AT82",
+          "nominal_keys_covered": 83,
+          "output": {
+            "bytes": 11878,
+            "path": "generated/ec1075/outputs/qualification_AT82_1.json",
+            "sha256": "c5e7cc3ffa1949c715dfbc374b892c7649c94004002901595e88dd70476e74ea"
+          },
+          "seconds": 0.016053500003181398
+        },
+        {
+          "admissible_keys": 83,
+          "enforce_admissibility": true,
+          "fault": 0,
+          "hi": 25114223,
+          "input": {
+            "bytes": 222,
+            "path": "generated/ec1075/inputs/qualification_AT82_2.txt",
+            "sha256": "e12dd47232d9db7f6e3a1006b09612382c46b31735dfddf3e522ea81d4620862"
+          },
+          "label": "qualification_AT82_2",
+          "laws_only": false,
+          "legal_keys": 1,
+          "lo": 25114140,
+          "machine": "AT82",
+          "nominal_keys_covered": 83,
+          "output": {
+            "bytes": 2083,
+            "path": "generated/ec1075/outputs/qualification_AT82_2.json",
+            "sha256": "33d4ccd29bb2f55e8da5439922eabf759c390b28d78aa443105c26890f1a5080"
+          },
+          "seconds": 0.016199125006096438
+        },
+        {
+          "admissible_keys": 83,
+          "enforce_admissibility": true,
+          "fault": 0,
+          "hi": 25114223,
+          "input": {
+            "bytes": 222,
+            "path": "generated/ec1075/inputs/qualification_AT82_3.txt",
+            "sha256": "0308a4459c8c93897a68b14eb65e4c00f18a1db62352d6a548bb4b8eb952605a"
+          },
+          "label": "qualification_AT82_3",
+          "laws_only": false,
+          "legal_keys": 1,
+          "lo": 25114140,
+          "machine": "AT82",
+          "nominal_keys_covered": 83,
+          "output": {
+            "bytes": 2067,
+            "path": "generated/ec1075/outputs/qualification_AT82_3.json",
+            "sha256": "d900b3d759d522c3b39b8cc3c9da88d0986e59e9a1029737eefe5dbe5179296f"
+          },
+          "seconds": 0.015533375000813976
+        }
+      ],
+      "supplied": {
+        "admissible_keys": 1,
+        "enforce_admissibility": true,
+        "fault": 0,
+        "hi": 25114202,
+        "input": {
+          "bytes": 2997,
+          "path": "generated/ec1075/inputs/qualification_AT82_supplied.txt",
+          "sha256": "512f6083d49275a3359e5b39fab2e6670bc172d1166ddfcd28d1952aa5fc2255"
+        },
+        "label": "qualification_AT82_supplied",
+        "laws_only": false,
+        "legal_keys": 1,
+        "lo": 25114201,
+        "machine": "AT82",
+        "nominal_keys_covered": 1,
+        "output": {
+          "bytes": 24457,
+          "path": "generated/ec1075/outputs/qualification_AT82_supplied.json",
+          "sha256": "56ff3364e9e1bf13063d8262587c0600c70dab503fca376c9597709c66d03ed9"
+        },
+        "seconds": 0.020083208015421405
+      }
+    },
+    {
+      "historical_three_faults": {
+        "1": true,
+        "2": true,
+        "3": true
+      },
+      "machine": "ABIT82",
+      "reduced": [
+        {
+          "admissible_keys": 83,
+          "enforce_admissibility": true,
+          "fault": 0,
+          "hi": 1116267,
+          "input": {
+            "bytes": 220,
+            "path": "generated/ec1075/inputs/qualification_ABIT82_0.txt",
+            "sha256": "13bf3ff7b14dcf6dbb6f39563a4125726250367e093992ba9018ca0f7adbdd8d"
+          },
+          "label": "qualification_ABIT82_0",
+          "laws_only": false,
+          "legal_keys": 10,
+          "lo": 1116184,
+          "machine": "ABIT82",
+          "nominal_keys_covered": 83,
+          "output": {
+            "bytes": 11958,
+            "path": "generated/ec1075/outputs/qualification_ABIT82_0.json",
+            "sha256": "5ec2fc94eaeb9146f4e62bfb0f87fed25a5216a2a0a9bdba90e67ff72d55d1be"
+          },
+          "seconds": 0.016054042003815994
+        },
+        {
+          "admissible_keys": 83,
+          "enforce_admissibility": true,
+          "fault": 0,
+          "hi": 1118010,
+          "input": {
+            "bytes": 221,
+            "path": "generated/ec1075/inputs/qualification_ABIT82_1.txt",
+            "sha256": "30e3e2b270c6d7fef574d30ba3d199fafc3cc6c731ecbb29908ff7673dcfb599"
+          },
+          "label": "qualification_ABIT82_1",
+          "laws_only": false,
+          "legal_keys": 1,
+          "lo": 1117927,
+          "machine": "ABIT82",
+          "nominal_keys_covered": 83,
+          "output": {
+            "bytes": 2081,
+            "path": "generated/ec1075/outputs/qualification_ABIT82_1.json",
+            "sha256": "30ef27dd3fe6624f13522d71ea8f2a6a5d56b5405c09d10eddf97486964bf4f3"
+          },
+          "seconds": 0.016122665983857587
+        },
+        {
+          "admissible_keys": 83,
+          "enforce_admissibility": true,
+          "fault": 0,
+          "hi": 1116267,
+          "input": {
+            "bytes": 216,
+            "path": "generated/ec1075/inputs/qualification_ABIT82_2.txt",
+            "sha256": "f50b9fa4c84d19f4eda8ff6ed7fcaa2efbb4825c9843cc167dffa762278b7ab0"
+          },
+          "label": "qualification_ABIT82_2",
+          "laws_only": false,
+          "legal_keys": 7,
+          "lo": 1116184,
+          "machine": "ABIT82",
+          "nominal_keys_covered": 83,
+          "output": {
+            "bytes": 8684,
+            "path": "generated/ec1075/outputs/qualification_ABIT82_2.json",
+            "sha256": "4e1094998f592028269973c64cdf2d95dd37c53d335263ea25169280d52764de"
+          },
+          "seconds": 0.016010750026907772
+        },
+        {
+          "admissible_keys": 83,
+          "enforce_admissibility": true,
+          "fault": 0,
+          "hi": 1116267,
+          "input": {
+            "bytes": 218,
+            "path": "generated/ec1075/inputs/qualification_ABIT82_3.txt",
+            "sha256": "e87663a20a2071e0fb52f29688ef4f8a6da7ae48835e63ddcec124315da8f10f"
+          },
+          "label": "qualification_ABIT82_3",
+          "laws_only": false,
+          "legal_keys": 7,
+          "lo": 1116184,
+          "machine": "ABIT82",
+          "nominal_keys_covered": 83,
+          "output": {
+            "bytes": 8676,
+            "path": "generated/ec1075/outputs/qualification_ABIT82_3.json",
+            "sha256": "21d89e38e650e757f7a3c37e10af8e178bbeb8f890b0514e1334d83bb72b5cee"
+          },
+          "seconds": 0.018917124980362132
+        }
+      ],
+      "supplied": {
+        "admissible_keys": 1,
+        "enforce_admissibility": true,
+        "fault": 0,
+        "hi": 25114192,
+        "input": {
+          "bytes": 2987,
+          "path": "generated/ec1075/inputs/qualification_ABIT82_supplied.txt",
+          "sha256": "c80762b3048494aaff34b548b2bf641ffff3f08a67076d907b4403bf73a8fd6c"
+        },
+        "label": "qualification_ABIT82_supplied",
+        "laws_only": false,
+        "legal_keys": 1,
+        "lo": 25114191,
+        "machine": "ABIT82",
+        "nominal_keys_covered": 1,
+        "output": {
+          "bytes": 24469,
+          "path": "generated/ec1075/outputs/qualification_ABIT82_supplied.json",
+          "sha256": "9cd9d2d786858b9ecf7ad7eea9017496bc3470e8d6cdddc8a2ae7ad2bc35ade5"
+        },
+        "seconds": 0.024479541985783726
+      }
+    },
+    {
+      "historical_three_faults": {
+        "1": true,
+        "2": true,
+        "3": true
+      },
+      "machine": "AQ41",
+      "reduced": [
+        {
+          "admissible_keys": 83,
+          "enforce_admissibility": true,
+          "fault": 0,
+          "hi": 25396672,
+          "input": {
+            "bytes": 222,
+            "path": "generated/ec1075/inputs/qualification_AQ41_0.txt",
+            "sha256": "696e9185a59524f0d29af506192b02a9b95dc5b19efa0cae93bbf170ded86861"
+          },
+          "label": "qualification_AQ41_0",
+          "laws_only": false,
+          "legal_keys": 1,
+          "lo": 25396589,
+          "machine": "AQ41",
+          "nominal_keys_covered": 83,
+          "output": {
+            "bytes": 2065,
+            "path": "generated/ec1075/outputs/qualification_AQ41_0.json",
+            "sha256": "d493cf5992823588bb99423da882df1dc361e00eac19cc1065fd76d354134edc"
+          },
+          "seconds": 0.020955166983185336
+        },
+        {
+          "admissible_keys": 83,
+          "enforce_admissibility": true,
+          "fault": 0,
+          "hi": 25393269,
+          "input": {
+            "bytes": 219,
+            "path": "generated/ec1075/inputs/qualification_AQ41_1.txt",
+            "sha256": "45b8fac59bf9f749f6477492e9c6d3d2b4c85747755d10b02d2f967653808345"
+          },
+          "label": "qualification_AQ41_1",
+          "laws_only": false,
+          "legal_keys": 1,
+          "lo": 25393186,
+          "machine": "AQ41",
+          "nominal_keys_covered": 83,
+          "output": {
+            "bytes": 2077,
+            "path": "generated/ec1075/outputs/qualification_AQ41_1.json",
+            "sha256": "12f212b91e33ec38bf43519870dcdf51ad84c53c81186777d34b3177f6c28fb5"
+          },
+          "seconds": 0.026063541998155415
+        },
+        {
+          "admissible_keys": 83,
+          "enforce_admissibility": true,
+          "fault": 0,
+          "hi": 25393269,
+          "input": {
+            "bytes": 221,
+            "path": "generated/ec1075/inputs/qualification_AQ41_2.txt",
+            "sha256": "6d3201f441f89b1fe5774d0dfaf370e86566665b4bd1c77e7090401e5de586c6"
+          },
+          "label": "qualification_AQ41_2",
+          "laws_only": false,
+          "legal_keys": 1,
+          "lo": 25393186,
+          "machine": "AQ41",
+          "nominal_keys_covered": 83,
+          "output": {
+            "bytes": 2079,
+            "path": "generated/ec1075/outputs/qualification_AQ41_2.json",
+            "sha256": "a9bb994799e5e416fb7c909d2a27a7db159f7f50299e73d3782e60d82a31ad7f"
+          },
+          "seconds": 0.020821290992898867
+        },
+        {
+          "admissible_keys": 83,
+          "enforce_admissibility": true,
+          "fault": 0,
+          "hi": 25396672,
+          "input": {
+            "bytes": 223,
+            "path": "generated/ec1075/inputs/qualification_AQ41_3.txt",
+            "sha256": "adb482caaeb0ee503b0f2a076b95d685a06eefb01e267aaf2b2fc6336375bbed"
+          },
+          "label": "qualification_AQ41_3",
+          "laws_only": false,
+          "legal_keys": 1,
+          "lo": 25396589,
+          "machine": "AQ41",
+          "nominal_keys_covered": 83,
+          "output": {
+            "bytes": 2075,
+            "path": "generated/ec1075/outputs/qualification_AQ41_3.json",
+            "sha256": "03eca48bef33e821e329a713ad4b70e997515f0681efafb68fe1153757506e19"
+          },
+          "seconds": 0.025133000017376617
+        }
+      ],
+      "supplied": {
+        "admissible_keys": 1,
+        "enforce_admissibility": true,
+        "fault": 0,
+        "hi": 25114199,
+        "input": {
+          "bytes": 3002,
+          "path": "generated/ec1075/inputs/qualification_AQ41_supplied.txt",
+          "sha256": "86d6cb89b7790e50e2d2bb85528de17aad5f2a85ae5321dac5cb5cc09d2e23c2"
+        },
+        "label": "qualification_AQ41_supplied",
+        "laws_only": false,
+        "legal_keys": 1,
+        "lo": 25114198,
+        "machine": "AQ41",
+        "nominal_keys_covered": 1,
+        "output": {
+          "bytes": 24407,
+          "path": "generated/ec1075/outputs/qualification_AQ41_supplied.json",
+          "sha256": "fc36432923b2f820a63f94bc17b30551680eba548460b525166d0e21650a61c5"
+        },
+        "seconds": 0.017188208003062755
+      }
+    },
+    {
+      "historical_three_faults": {
+        "1": true,
+        "2": true,
+        "3": true
+      },
+      "machine": "FOLDMOB",
+      "reduced": [
+        {
+          "admissible_keys": 64,
+          "enforce_admissibility": true,
+          "fault": 0,
+          "hi": 98663,
+          "input": {
+            "bytes": 220,
+            "path": "generated/ec1075/inputs/qualification_FOLDMOB_0.txt",
+            "sha256": "8dcd0afae95af06bc6b41b3a7e773f65d930dfb77e56282a995c1b37e35049ba"
+          },
+          "label": "qualification_FOLDMOB_0",
+          "laws_only": false,
+          "legal_keys": 1,
+          "lo": 98599,
+          "machine": "FOLDMOB",
+          "nominal_keys_covered": 64,
+          "output": {
+            "bytes": 2065,
+            "path": "generated/ec1075/outputs/qualification_FOLDMOB_0.json",
+            "sha256": "7a950a3320c5715372aa4056acc881b30605ca314298fa2756ce98c447fef7c7"
+          },
+          "seconds": 0.0620018329937011
+        },
+        {
+          "admissible_keys": 64,
+          "enforce_admissibility": true,
+          "fault": 0,
+          "hi": 498958,
+          "input": {
+            "bytes": 220,
+            "path": "generated/ec1075/inputs/qualification_FOLDMOB_1.txt",
+            "sha256": "332a8d2bf2dce0c5cb7b68228a3f2c5661c390b1396d087d0cf56f6ac1d2382a"
+          },
+          "label": "qualification_FOLDMOB_1",
+          "laws_only": false,
+          "legal_keys": 1,
+          "lo": 498894,
+          "machine": "FOLDMOB",
+          "nominal_keys_covered": 64,
+          "output": {
+            "bytes": 2077,
+            "path": "generated/ec1075/outputs/qualification_FOLDMOB_1.json",
+            "sha256": "29dbe0dcbf148df6e146f39385c237fd726fa02e915d89ac538f31b6c7ef84f4"
+          },
+          "seconds": 0.019713165995199233
+        },
+        {
+          "admissible_keys": 64,
+          "enforce_admissibility": true,
+          "fault": 0,
+          "hi": 482176,
+          "input": {
+            "bytes": 221,
+            "path": "generated/ec1075/inputs/qualification_FOLDMOB_2.txt",
+            "sha256": "7fc3d299c0b64ea4c166b95f35bb1db5cf6d3b7d9a6d9e510a303b0c7577fb15"
+          },
+          "label": "qualification_FOLDMOB_2",
+          "laws_only": false,
+          "legal_keys": 1,
+          "lo": 482112,
+          "machine": "FOLDMOB",
+          "nominal_keys_covered": 64,
+          "output": {
+            "bytes": 2077,
+            "path": "generated/ec1075/outputs/qualification_FOLDMOB_2.json",
+            "sha256": "71a6b537fe23dc1828b5da49c416317f0de5dc464eefef1b63762683a7d38642"
+          },
+          "seconds": 0.019668958004331216
+        },
+        {
+          "admissible_keys": 64,
+          "enforce_admissibility": true,
+          "fault": 0,
+          "hi": 514732,
+          "input": {
+            "bytes": 221,
+            "path": "generated/ec1075/inputs/qualification_FOLDMOB_3.txt",
+            "sha256": "18ed23ebd42e3788f6ef41e01a4457ce52251d9e592100de779a4c87c90f8d15"
+          },
+          "label": "qualification_FOLDMOB_3",
+          "laws_only": false,
+          "legal_keys": 1,
+          "lo": 514668,
+          "machine": "FOLDMOB",
+          "nominal_keys_covered": 64,
+          "output": {
+            "bytes": 2073,
+            "path": "generated/ec1075/outputs/qualification_FOLDMOB_3.json",
+            "sha256": "e7305b2661a38a1a65823488a4e5edf36893d43940326f3159093280ef9e47e3"
+          },
+          "seconds": 0.017293249984504655
+        }
+      ],
+      "supplied": {
+        "admissible_keys": 1,
+        "enforce_admissibility": true,
+        "fault": 0,
+        "hi": 44206,
+        "input": {
+          "bytes": 2989,
+          "path": "generated/ec1075/inputs/qualification_FOLDMOB_supplied.txt",
+          "sha256": "4fad729f9acbc86c95ffaa2f9e208de362c2d70364449f49e638c16754b5142a"
+        },
+        "label": "qualification_FOLDMOB_supplied",
+        "laws_only": false,
+        "legal_keys": 1,
+        "lo": 44205,
+        "machine": "FOLDMOB",
+        "nominal_keys_covered": 1,
+        "output": {
+          "bytes": 24461,
+          "path": "generated/ec1075/outputs/qualification_FOLDMOB_supplied.json",
+          "sha256": "a93153861b7e4d52c976dce45c61899ff31dcd72fd37ec51e5a4668f58043fd1"
+        },
+        "seconds": 0.026007209002273157
+      }
+    },
+    {
+      "historical_three_faults": {
+        "1": true,
+        "2": true,
+        "3": true
+      },
+      "machine": "RAILPAIR",
+      "reduced": [
+        {
+          "admissible_keys": 64,
+          "enforce_admissibility": true,
+          "fault": 0,
+          "hi": 883341,
+          "input": {
+            "bytes": 218,
+            "path": "generated/ec1075/inputs/qualification_RAILPAIR_0.txt",
+            "sha256": "5c33269a5f4220ce01dd5558dcbd02ab7721defa48fdc5aa1116ed1b7b414be6"
+          },
+          "label": "qualification_RAILPAIR_0",
+          "laws_only": false,
+          "legal_keys": 8,
+          "lo": 883277,
+          "machine": "RAILPAIR",
+          "nominal_keys_covered": 64,
+          "output": {
+            "bytes": 9735,
+            "path": "generated/ec1075/outputs/qualification_RAILPAIR_0.json",
+            "sha256": "13d15f50011e604b09a6318a7ccc1a5bc9f8398e939bd7e8166c0036c2b06863"
+          },
+          "seconds": 0.020067333010956645
+        },
+        {
+          "admissible_keys": 64,
+          "enforce_admissibility": true,
+          "fault": 0,
+          "hi": 14466928,
+          "input": {
+            "bytes": 211,
+            "path": "generated/ec1075/inputs/qualification_RAILPAIR_1.txt",
+            "sha256": "87e5ef90f90cf4a2c880d38d847778de37a50934f96ddc4f4e89023ad7f8f14c"
+          },
+          "label": "qualification_RAILPAIR_1",
+          "laws_only": false,
+          "legal_keys": 8,
+          "lo": 14466864,
+          "machine": "RAILPAIR",
+          "nominal_keys_covered": 64,
+          "output": {
+            "bytes": 9704,
+            "path": "generated/ec1075/outputs/qualification_RAILPAIR_1.json",
+            "sha256": "7f1266a7ea8e4a5e4b50cb96e1838c7c2a93423f5658bb6f54b74c8606b63f4a"
+          },
+          "seconds": 0.01947324999491684
+        },
+        {
+          "admissible_keys": 64,
+          "enforce_admissibility": true,
+          "fault": 0,
+          "hi": 3062968,
+          "input": {
+            "bytes": 217,
+            "path": "generated/ec1075/inputs/qualification_RAILPAIR_2.txt",
+            "sha256": "5dda078eb9c10e06cbfc4f20d1cfa517e980ca69cc65056c329a49b3d75ef706"
+          },
+          "label": "qualification_RAILPAIR_2",
+          "laws_only": false,
+          "legal_keys": 12,
+          "lo": 3062904,
+          "machine": "RAILPAIR",
+          "nominal_keys_covered": 64,
+          "output": {
+            "bytes": 14166,
+            "path": "generated/ec1075/outputs/qualification_RAILPAIR_2.json",
+            "sha256": "4b608c4f5c23fd6a301054d0412722bbcc77c4e336a5727b9ea15819cbfc38af"
+          },
+          "seconds": 0.021263000002363697
+        },
+        {
+          "admissible_keys": 64,
+          "enforce_admissibility": true,
+          "fault": 0,
+          "hi": 16288305,
+          "input": {
+            "bytes": 219,
+            "path": "generated/ec1075/inputs/qualification_RAILPAIR_3.txt",
+            "sha256": "6a233f7fd25d39346fba04bcc9c03bc20728ec76779a1d14b9e253d2e897c402"
+          },
+          "label": "qualification_RAILPAIR_3",
+          "laws_only": false,
+          "legal_keys": 15,
+          "lo": 16288241,
+          "machine": "RAILPAIR",
+          "nominal_keys_covered": 64,
+          "output": {
+            "bytes": 17541,
+            "path": "generated/ec1075/outputs/qualification_RAILPAIR_3.json",
+            "sha256": "35895d3461dc07aea66f1a2b8913356d860a45cfd8c1d694cbe86357661b8092"
+          },
+          "seconds": 0.02113725000526756
+        }
+      ],
+      "supplied": {
+        "admissible_keys": 1,
+        "enforce_admissibility": true,
+        "fault": 0,
+        "hi": 7096167,
+        "input": {
+          "bytes": 3072,
+          "path": "generated/ec1075/inputs/qualification_RAILPAIR_supplied.txt",
+          "sha256": "4e73d536b2bba2fa7254e5b12ea055148781e53e13fd00e55a6487362cbe2686"
+        },
+        "label": "qualification_RAILPAIR_supplied",
+        "laws_only": false,
+        "legal_keys": 1,
+        "lo": 7096166,
+        "machine": "RAILPAIR",
+        "nominal_keys_covered": 1,
+        "output": {
+          "bytes": 24487,
+          "path": "generated/ec1075/outputs/qualification_RAILPAIR_supplied.json",
+          "sha256": "87c8d080022174949b48ee1bb09d7be0e6b7c8d3a4bf7f1855bc376fc4ee9bbb"
+        },
+        "seconds": 0.023577207990456372
+      }
+    },
+    {
+      "historical_three_faults": {
+        "1": true,
+        "2": true,
+        "3": true
+      },
+      "machine": "WALL81",
+      "reduced": [
+        {
+          "admissible_keys": 64,
+          "enforce_admissibility": true,
+          "fault": 0,
+          "hi": 796245,
+          "input": {
+            "bytes": 214,
+            "path": "generated/ec1075/inputs/qualification_WALL81_0.txt",
+            "sha256": "7e3242f434a5f83263b0d29ef85180b4a3f736498916f46f0af38556a612c6d9"
+          },
+          "label": "qualification_WALL81_0",
+          "laws_only": false,
+          "legal_keys": 64,
+          "lo": 796181,
+          "machine": "WALL81",
+          "nominal_keys_covered": 64,
+          "output": {
+            "bytes": 71181,
+            "path": "generated/ec1075/outputs/qualification_WALL81_0.json",
+            "sha256": "9e2c50abd2200a082cb09a7a769cf494306ac43684b467b1b9a399cec50441e7"
+          },
+          "seconds": 0.023960541002452374
+        },
+        {
+          "admissible_keys": 64,
+          "enforce_admissibility": true,
+          "fault": 0,
+          "hi": 14797265,
+          "input": {
+            "bytes": 215,
+            "path": "generated/ec1075/inputs/qualification_WALL81_1.txt",
+            "sha256": "7bd822d601b4583d858025b2e142f629ed22e0227b1bf48a11de45a2da51e8ce"
+          },
+          "label": "qualification_WALL81_1",
+          "laws_only": false,
+          "legal_keys": 64,
+          "lo": 14797201,
+          "machine": "WALL81",
+          "nominal_keys_covered": 64,
+          "output": {
+            "bytes": 71441,
+            "path": "generated/ec1075/outputs/qualification_WALL81_1.json",
+            "sha256": "7e075ba549105c37b2f3570b21698b957e7c7f3278100793e632266bc9dc68ca"
+          },
+          "seconds": 0.07127887499518692
+        },
+        {
+          "admissible_keys": 64,
+          "enforce_admissibility": true,
+          "fault": 0,
+          "hi": 16082856,
+          "input": {
+            "bytes": 219,
+            "path": "generated/ec1075/inputs/qualification_WALL81_2.txt",
+            "sha256": "1a7b32646b2f975a54973cfd7fa9f66628c0dc1402f7184c9a96a23cc9d160ad"
+          },
+          "label": "qualification_WALL81_2",
+          "laws_only": false,
+          "legal_keys": 64,
+          "lo": 16082792,
+          "machine": "WALL81",
+          "nominal_keys_covered": 64,
+          "output": {
+            "bytes": 71701,
+            "path": "generated/ec1075/outputs/qualification_WALL81_2.json",
+            "sha256": "3ea871b0944180957f350f176dc4821986f3fbb516e3076bd5ccf107b1568500"
+          },
+          "seconds": 0.01792449998902157
+        },
+        {
+          "admissible_keys": 64,
+          "enforce_admissibility": true,
+          "fault": 0,
+          "hi": 15766528,
+          "input": {
+            "bytes": 211,
+            "path": "generated/ec1075/inputs/qualification_WALL81_3.txt",
+            "sha256": "ed1ed94043f29c6608d5ed47932f8cffef94ff1776ec2a1edcb8eea1a72fb940"
+          },
+          "label": "qualification_WALL81_3",
+          "laws_only": false,
+          "legal_keys": 64,
+          "lo": 15766464,
+          "machine": "WALL81",
+          "nominal_keys_covered": 64,
+          "output": {
+            "bytes": 71116,
+            "path": "generated/ec1075/outputs/qualification_WALL81_3.json",
+            "sha256": "87d845f049d40893e167aa0fcdab4aa58763b01adcf5d78828f782101fa1def0"
+          },
+          "seconds": 0.018148999981349334
+        }
+      ],
+      "supplied": {
+        "admissible_keys": 1,
+        "enforce_admissibility": true,
+        "fault": 0,
+        "hi": 8367012,
+        "input": {
+          "bytes": 3055,
+          "path": "generated/ec1075/inputs/qualification_WALL81_supplied.txt",
+          "sha256": "d9a1c6e097d4a850c916ec0702f3d6e321ea6600cc39f5b79c4316a3469043cd"
+        },
+        "label": "qualification_WALL81_supplied",
+        "laws_only": false,
+        "legal_keys": 1,
+        "lo": 8367011,
+        "machine": "WALL81",
+        "nominal_keys_covered": 1,
+        "output": {
+          "bytes": 24483,
+          "path": "generated/ec1075/outputs/qualification_WALL81_supplied.json",
+          "sha256": "2e0920203de7ad1f36b9bb261cb23eb57ad3cf377b8ec08ded644f99801360ed"
+        },
+        "seconds": 0.018867375008994713
+      }
+    },
+    {
+      "historical_three_faults": {
+        "1": true,
+        "2": true,
+        "3": true
+      },
+      "machine": "FOLDA81",
+      "reduced": [
+        {
+          "admissible_keys": 64,
+          "enforce_admissibility": true,
+          "fault": 0,
+          "hi": 13679874,
+          "input": {
+            "bytes": 213,
+            "path": "generated/ec1075/inputs/qualification_FOLDA81_0.txt",
+            "sha256": "b5a9b0bdfca021bbbaaebd1becaa98ecd27e542a2eab4ef683f5bd4938c3b910"
+          },
+          "label": "qualification_FOLDA81_0",
+          "laws_only": false,
+          "legal_keys": 64,
+          "lo": 13679810,
+          "machine": "FOLDA81",
+          "nominal_keys_covered": 64,
+          "output": {
+            "bytes": 71376,
+            "path": "generated/ec1075/outputs/qualification_FOLDA81_0.json",
+            "sha256": "436c02ec3486b2c761421c34089335068e238edfefa9b5428154f050851faaaf"
+          },
+          "seconds": 0.049891832983121276
+        },
+        {
+          "admissible_keys": 64,
+          "enforce_admissibility": true,
+          "fault": 0,
+          "hi": 254628,
+          "input": {
+            "bytes": 215,
+            "path": "generated/ec1075/inputs/qualification_FOLDA81_1.txt",
+            "sha256": "00737ff023fa72503fed9b7b5d79aaf55c4715b8590ace404bef834c8cd8fa14"
+          },
+          "label": "qualification_FOLDA81_1",
+          "laws_only": false,
+          "legal_keys": 64,
+          "lo": 254564,
+          "machine": "FOLDA81",
+          "nominal_keys_covered": 64,
+          "output": {
+            "bytes": 71051,
+            "path": "generated/ec1075/outputs/qualification_FOLDA81_1.json",
+            "sha256": "51f60d0690688ebc3994cf0685865b76820c51bd7cf4824067603b3b2ecc5e14"
+          },
+          "seconds": 0.018162874999688938
+        },
+        {
+          "admissible_keys": 64,
+          "enforce_admissibility": true,
+          "fault": 0,
+          "hi": 12418334,
+          "input": {
+            "bytes": 216,
+            "path": "generated/ec1075/inputs/qualification_FOLDA81_2.txt",
+            "sha256": "f648b16f0e4e9d2ffa239d2c47963455ffb66befa8c759394f1f20f5e3109085"
+          },
+          "label": "qualification_FOLDA81_2",
+          "laws_only": false,
+          "legal_keys": 64,
+          "lo": 12418270,
+          "machine": "FOLDA81",
+          "nominal_keys_covered": 64,
+          "output": {
+            "bytes": 71636,
+            "path": "generated/ec1075/outputs/qualification_FOLDA81_2.json",
+            "sha256": "c52f2daedebd24c0c7538a52c9c6ff6b58a76e1b2fd2cf0160030e5315fd513d"
+          },
+          "seconds": 0.02250770799582824
+        },
+        {
+          "admissible_keys": 64,
+          "enforce_admissibility": true,
+          "fault": 0,
+          "hi": 3497874,
+          "input": {
+            "bytes": 218,
+            "path": "generated/ec1075/inputs/qualification_FOLDA81_3.txt",
+            "sha256": "0c8508961f60274b7661d916d2366a8db95dc409bbe48aa1f76d1e92cb9fe50c"
+          },
+          "label": "qualification_FOLDA81_3",
+          "laws_only": false,
+          "legal_keys": 64,
+          "lo": 3497810,
+          "machine": "FOLDA81",
+          "nominal_keys_covered": 64,
+          "output": {
+            "bytes": 71376,
+            "path": "generated/ec1075/outputs/qualification_FOLDA81_3.json",
+            "sha256": "a3cc11706d70866dcb0b92a27d106c587cfd3a1411ec795bcaff3b8c23626eee"
+          },
+          "seconds": 0.03789666699594818
+        }
+      ],
+      "supplied": {
+        "admissible_keys": 1,
+        "enforce_admissibility": true,
+        "fault": 0,
+        "hi": 10045688,
+        "input": {
+          "bytes": 3077,
+          "path": "generated/ec1075/inputs/qualification_FOLDA81_supplied.txt",
+          "sha256": "38c4eba09570fc9098310ecc1f07bb3502f4a77bef3608a379176979943752a0"
+        },
+        "label": "qualification_FOLDA81_supplied",
+        "laws_only": false,
+        "legal_keys": 1,
+        "lo": 10045687,
+        "machine": "FOLDA81",
+        "nominal_keys_covered": 1,
+        "output": {
+          "bytes": 24489,
+          "path": "generated/ec1075/outputs/qualification_FOLDA81_supplied.json",
+          "sha256": "8e7b2f40a69de1bb0fa3181ce6b5084ee6563ce21da761483bad2c29714424c4"
+        },
+        "seconds": 0.027532583015272394
+      }
+    }
+  ],
+  "correction": "1070legal decoding tests read-bank membership and universal no-double predicate only on1058machines; opening prefixes follow automatically from deterministic identical resets. No passage enters legality. Full-size input canonical openings checked in1075; actual no-doubles only needs explicit conditional source/keydrawing in Stage3; Stage1/2 retain1070generator/key law.",
+  "draw_engine": {
+    "bytes": 93240,
+    "path": "generated/ec1075/ec1075_draw",
+    "sha256": "94dd525bc08916f30bdb6186e141064e46cd16077676d5edc0d307f96ebdfb81"
+  },
+  "engine": {
+    "bytes": 76000,
+    "path": "generated/ec1075/ec1075_engine",
+    "sha256": "7155bc0c2c3a1ae93a34bea03ddda3edc5fba904cb33f6b7344a468edd369c85"
+  },
+  "engine_identical_to1070": true,
+  "files": [
+    {
+      "bytes": 15657,
+      "path": "scripts/ec1075_campaign.py",
+      "sha256": "7501e485af8272a53f562161148ca79380672d7b397013fe979378192bc4c55f"
+    },
+    {
+      "bytes": 3198,
+      "path": "scripts/ec1075_common.py",
+      "sha256": "8011f8e6d0e2500eb6b0156e48abdd0b09fb479095774991adca72aa003469b1"
+    },
+    {
+      "bytes": 1368,
+      "path": "scripts/ec1075_draw.cpp",
+      "sha256": "5485a5f2e1c602f58d85a6a2420ad6c032f82ba481ea674dcff79caef82cb34c"
+    },
+    {
+      "bytes": 11437,
+      "path": "scripts/ec1075_engine.cpp",
+      "sha256": "42b61a19194937ec9f0646b5136c3c6301f360af4e06e6cb6d1bca65d8da2afa"
+    },
+    {
+      "bytes": 10030,
+      "path": "scripts/ec1075_m82_recipes.py",
+      "sha256": "7cf96744fbb17d7f958943a805c524ef66d275b74b8ff472be14ccf6f2a58b34"
+    },
+    {
+      "bytes": 3998,
+      "path": "scripts/ec1075_na_recipes.py",
+      "sha256": "06abcb8c2262fb1390b5c533f6aa9ae7780fb1044710f7450e949b5fa5d3d355"
+    },
+    {
+      "bytes": 4879,
+      "path": "scripts/ec1075_qualify.py",
+      "sha256": "7c3daa4dade295b87cfa807521ff24ec2ba53421dae077ceef68d201445af047"
+    },
+    {
+      "bytes": 2551,
+      "path": "scripts/ec1075_readability.py",
+      "sha256": "1c28ca143362c666c065498df990cb8eb2ce4f0cb396679acb40330dfad3551c"
+    },
+    {
+      "bytes": 3175,
+      "path": "scripts/ec1075_run.py",
+      "sha256": "45ab9c5c45474229430abbf11122b9a3cd3fef292d60dc6741930942f0facbbc"
+    },
+    {
+      "bytes": 7377,
+      "path": "scripts/ec1075_stage0.py",
+      "sha256": "e2b8cf234423860d16475a88b6e04d6b1fbdd005d60473a8ed48577ebedd2a8c"
+    }
+  ],
+  "language_table": {
+    "bytes": 4251656,
+    "path": "generated/ec1075/readability27.npy",
+    "sha256": "2b01ef8ccd90d54b41737d4b5e94c131a96f4bbf3891c130585f759277546fd3"
+  },
+  "selectors_frozen": true,
+  "training": [
+    {
+      "book": 11,
+      "copy": {
+        "bytes": 134715,
+        "path": "generated/ec1075/books/A27_11.txt",
+        "sha256": "cf464b70263d092b7ac7f27483f43ce076c1cac541e026e3f85f763efce102bb"
+      },
+      "source": {
+        "bytes": 134715,
+        "path": "results/exact_census_1070_20261105/generated/books/A27_11.txt",
+        "sha256": "cf464b70263d092b7ac7f27483f43ce076c1cac541e026e3f85f763efce102bb"
+      }
+    },
+    {
+      "book": 84,
+      "copy": {
+        "bytes": 407508,
+        "path": "generated/ec1075/books/A27_84.txt",
+        "sha256": "882433fd3ac1a3dadbd6a35439ef1829402c32139948f890ebc90c9bdedba91e"
+      },
+      "source": {
+        "bytes": 407508,
+        "path": "results/exact_census_1070_20261105/generated/books/A27_84.txt",
+        "sha256": "882433fd3ac1a3dadbd6a35439ef1829402c32139948f890ebc90c9bdedba91e"
+      }
+    }
+  ]
+}

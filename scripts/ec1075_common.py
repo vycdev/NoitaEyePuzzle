@@ -31,7 +31,7 @@ def clock(stage,**kw):
  return elapsed
 
 def checkpoint(message):
- paths=[str(p.relative_to(ROOT)) for pat in ['scripts/ec1075*','results/exact_census2_1075_20261105','notes/EXACT_CENSUS2_20261105.md','notes/pending/step1075_IDEAS_ROWS.md','notes/pending/ALERT_DRAFT_1075.md'] for p in ROOT.glob(pat)]
+ paths=[str(p.relative_to(ROOT)) for pat in ['scripts/ec1075*','generated/ec1075/.gitignore','results/exact_census2_1075_20261105','notes/EXACT_CENSUS2_20261105.md','notes/pending/step1075_IDEAS_ROWS.md','notes/pending/ALERT_DRAFT_1075.md'] for p in ROOT.glob(pat)]
  subprocess.run(['git','add','--',*paths],check=True)
  subprocess.run([PY,'scripts/check_artifact_budget.py'],check=True)
  subprocess.run(['git','diff','--cached','--check'],check=True)
