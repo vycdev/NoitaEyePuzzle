@@ -1,0 +1,51 @@
+"""Step1058 local bookkeeping. Import never reads puzzle inputs."""
+import os
+import sys
+sys.dont_write_bytecode = True
+from pathlib import Path
+ROOT = Path(__file__).resolve().parents[1]
+R = ROOT / 'results/nonabelian_1058_20261105'
+G = R / 'generated'
+for name in ('tmp', 'cache', 'inputs', 'outputs'):
+    (G / name).mkdir(parents=True, exist_ok=True)
+for name in ('OMP_NUM_THREADS', 'OPENBLAS_NUM_THREADS', 'MKL_NUM_THREADS',
+             'VECLIB_MAXIMUM_THREADS', 'NUMEXPR_NUM_THREADS', 'BLIS_NUM_THREADS'):
+    os.environ[name] = '1'
+os.environ.update(TMPDIR=str(G/'tmp'), TMP=str(G/'tmp'), TEMP=str(G/'tmp'),
+                  XDG_CACHE_HOME=str(G/'cache'), PYTHONDONTWRITEBYTECODE='1')
+import json, hashlib, datetime as dt, time, subprocess, random, itertools, collections, re, math
+START = dt.datetime.fromisoformat('2026-11-05T07:14:44+00:00')
+PY = '/Users/vycdev/eyeloop/venv/bin/python'
+L = [98,102,117,101,136,123,118,119,113]
+PACKET_SHA = '92163ee334b3dc0d2becc9c2cf2c6b6261235b475ce31744ffa7c3132d64d94f'
+def read(p): return json.loads(Path(p).read_text())
+def write(p, x):
+    p = Path(p); p.parent.mkdir(parents=True, exist_ok=True)
+    p.write_text(json.dumps(x, sort_keys=True, indent=2, allow_nan=False)+'\n')
+def sha(p): return hashlib.sha256(Path(p).read_bytes()).hexdigest()
+def pin(p):
+    p = Path(p)
+    return dict(path=str(p.relative_to(ROOT)) if p.is_relative_to(ROOT) else str(p),
+                bytes=p.stat().st_size, sha256=sha(p))
+def clock(stage, **kw):
+    now = dt.datetime.now(dt.timezone.utc); elapsed = (now-START).total_seconds()
+    row = dict(stage=stage, utc=now.isoformat(), awake_seconds=elapsed,
+               conservative_machine_seconds=elapsed, **kw)
+    with (R/'CLOCK1058.jsonl').open('a') as f: f.write(json.dumps(row, sort_keys=True)+'\n')
+    print(json.dumps(row), flush=True)
+    assert elapsed < 12000, '200 minute conservative machine allowance'
+    if not stage.startswith('closeout'):
+        assert elapsed < 10800, '20 minutes reserved for closeout'
+    return row
+def checkpoint(message):
+    paths = ['scripts/na1058_*', 'results/nonabelian_1058_20261105',
+             'notes/NONABELIAN_20261105.md', 'notes/pending/step1058_IDEAS_ROWS.md']
+    paths = [p for p in paths if list(ROOT.glob(p))]
+    subprocess.run(['git','add','--',*paths],check=True)
+    subprocess.run([PY,'scripts/check_artifact_budget.py'],check=True)
+    subprocess.run(['git','diff','--cached','--check'],check=True)
+    subprocess.run(['git','commit','-m','Step1058: '+message],check=True)
+    for _ in range(12):
+        if subprocess.run(['git','push','origin','main']).returncode == 0: return
+        subprocess.run(['git','pull','--rebase','origin','main'],check=True)
+    raise RuntimeError('Concurrent push retry allowance exhausted')
