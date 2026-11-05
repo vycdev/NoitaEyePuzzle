@@ -1,0 +1,99 @@
+{
+  "canonicalizer_sha256": "5232807f0da070933145277133d68801e49028f70dfb797260849b7de2f948b9",
+  "collector_sha256": "91b3dfc7ce791b6ce46a91ed2442575562e8e2d4488b4120002f529d7a0dd5e8",
+  "engines_launched": 0,
+  "fake_control_seed": 1064100000,
+  "future_command": "/Users/vycdev/eyeloop/venv/bin/python -B scripts/m69r1064_collect1009.py --source <terminal-job-generated-directory> --output results/m69run_1064_20261105/generated/collected1009",
+  "job": "finnish_r1_a27_1009",
+  "limitations": "Fake empty summaries and null labels are schema fixtures, not native search/gate evidence. Fresh key fixtures prove physical replay only. Live job outputs remain unopened.",
+  "no_search_or_retry": true,
+  "no_source_writes": true,
+  "physical_codec_sha256": "042b7b7c9cff8a3d0402ae28300fd30df1a3db5f04d90b2e410b925ba55c5e41",
+  "pins_sha256": "22f59752dbba343ae48192bd240a1b044f947c828388cd6935e9e1dee161e60a",
+  "planned_production_calls": 2079771,
+  "production_bundle_sha256": "dd599da23d0c13f8f50fcff685d1f466b78b18b25494312e5bcd2a70d876f469",
+  "production_contract_sha256": "03b7952462c58d9c87ebb7211a46a1a72a3d45c64de7f9add52a8ac7e7e5df67",
+  "production_shards": 42,
+  "protected_job_outputs_read": false,
+  "status": "READY",
+  "terminal_guard": "Exact named job finished/failed/expired/stopped scheduler status required before any source path is opened.",
+  "tests": [
+    {
+      "calls": 30,
+      "passed": true,
+      "test": "two complete fake shards"
+    },
+    {
+      "passed": true,
+      "status": "UNKNOWN_PARTIAL_OR_CAP",
+      "test": "missing shard",
+      "uncredited_calls": 15
+    },
+    {
+      "passed": true,
+      "refusal": "DUPLICATED_LOGICAL_CALL",
+      "test": "duplicated logical call"
+    },
+    {
+      "keys": 1,
+      "passed": true,
+      "reencrypted_characters": 1027,
+      "status": "EYE_CANDIDATE",
+      "test": "plant",
+      "uncommitted_call_absence_credit": 0
+    },
+    {
+      "keys": 1,
+      "passed": true,
+      "reencrypted_characters": 1027,
+      "status": "CONSUMER_LOOSE",
+      "test": "null_key",
+      "uncommitted_call_absence_credit": 0
+    },
+    {
+      "keys": 1,
+      "passed": true,
+      "reencrypted_characters": 1027,
+      "status": "CONSUMER_LOOSE",
+      "test": "decoy_key",
+      "uncommitted_call_absence_credit": 0
+    },
+    {
+      "absence_credit": 0,
+      "caps": 1,
+      "durable_logical_rows_recovered": 1,
+      "durable_physical_rows_recovered": 2,
+      "passed": true,
+      "test": "two-rung final cap"
+    },
+    {
+      "caught": [
+        "nodes",
+        "exhaustive",
+        "fixture_unknown_field"
+      ],
+      "ignored": [
+        "seconds",
+        "joint_seconds"
+      ],
+      "passed": true,
+      "test": "timing identity and deterministic-field faults"
+    },
+    {
+      "caps": [
+        60,
+        600
+      ],
+      "native_engine_launches": 0,
+      "passed": true,
+      "test": "frozen native packet compiler identity"
+    },
+    {
+      "passed": true,
+      "refusal": "DUPLICATED_PHYSICAL_CALL",
+      "test": "duplicated physical call"
+    }
+  ],
+  "tests_passed": 10,
+  "tests_script_sha256": "334983bda5dd61a65ed1d765d8974cdd7c592375a04a4e2a1b438ab28f88e704"
+}
