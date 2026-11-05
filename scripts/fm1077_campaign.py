@@ -28,7 +28,10 @@ def sources(m,mode,stage):
 def prepare(m,mode,stage):
  clock('prepare',machine=m,mode=mode,cohort=stage);path=R/f'{m}_{mode}_{stage}_INPUT_SEAL1077.json'
  if path.exists():return read(path)['cases']
- pushed(R/'FREEZE1077.json');pushed(R/'IMPLEMENTATION1077.json');books=sources(m,mode,stage);checkpoint(f'{m} {mode} {stage} source freeze before plants')
+ pushed(R/'FREEZE1077.json');pushed(R/'IMPLEMENTATION1077.json')
+ if m=='FOLDMOB'and mode=='affine':
+  fp=R/'FOLDMOB_AFFINE_IMPLEMENTATION1077.json';pushed(fp);assert sha(ROOT/read(fp)['binary']['path'])==read(fp)['binary']['sha256']
+ books=sources(m,mode,stage);checkpoint(f'{m} {mode} {stage} source freeze before plants')
  cores=None
  if m in NA and m not in ['DTRI','S3C7C41']:cores=next(r for r in read(ROOT/'results/exact_census_1070_20261105/CONTROLS1070.json')['machines']if r['machine']==m)['lawful_core_keys']
  cases=[]

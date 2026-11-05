@@ -9,14 +9,16 @@ def solve(m,ct,label,mode='free',cap=120,limit=None,n=83,a=27,fault=0,hi=None):
  ip=G/'inputs'/f'{label}.txt';op=G/'outputs'/f'{label}.json'
  packet=str(len(ct))+'\n'+'\n'.join(str(len(r))+' '+' '.join(map(str,r))for r in ct)+'\n';ip.write_text(packet)
  if mode=='free':args=[str(G/'free'),m,str(cap),str(limit),str(fault),str(n),str(a)]
- elif mode=='affine':args=[str(G/'affine'),m,str(DOMAINS[m]),str(cap),str(limit)]
+ elif mode=='affine':
+  fp=R/'FOLDMOB_AFFINE_IMPLEMENTATION1077.json';binary=ROOT/read(fp)['binary']['path']if m=='FOLDMOB'and fp.exists()else G/'affine'
+  args=[str(binary),m,str(DOMAINS[m]),str(cap),str(limit)]
  else:args=[str(G/'identity'),m,'0',str(hi or DOMAINS[m]),str(fault),str(int(m not in ['DTRI','S3C7C41']))]
  tick=time.monotonic()
  try:
   if cap<=0:raise subprocess.TimeoutExpired('global_budget_reserve',0)
   p=subprocess.run(args,input=packet,text=True,capture_output=True,timeout=cap+3,check=True);obj=json.loads(p.stdout)
  except subprocess.TimeoutExpired:obj=dict(status='UNRESOLVED_EXTERNAL_CAP',witnesses=[])
- write(op,obj);call=dict(machine=m,label=label,mode=mode,cap=cap,n=n,a=a,fault=fault,seconds=time.monotonic()-tick,status=obj['status'],witnesses=len(obj['witnesses']),input=pin(ip),output=pin(op),binary=pin(G/('identity'if mode=='identity'else mode)))
+ write(op,obj);call=dict(machine=m,label=label,mode=mode,cap=cap,n=n,a=a,fault=fault,seconds=time.monotonic()-tick,status=obj['status'],witnesses=len(obj['witnesses']),input=pin(ip),output=pin(op),binary=pin(Path(args[0])))
  with(G/'CALLS1077.jsonl').open('a')as f:f.write(json.dumps(call,sort_keys=True)+'\n')
  print('call',label,obj['status'],len(obj['witnesses']),round(call['seconds'],3),flush=True);return obj,call
 
