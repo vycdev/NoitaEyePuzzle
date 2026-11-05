@@ -1,0 +1,98 @@
+{
+  "binary": {
+    "bytes": 58264,
+    "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/salad_judge_1042_20261105/generated/adversary",
+    "sha256": "2977194dd67f799edfa17c2538ea0b885c287c9fee659cfa3b009c28d65d16fa"
+  },
+  "classes": {
+    "P": "Exact normalized contiguous public-book windows, word start; final word may be cut.",
+    "S1": "Uniform shuffle of complete internal words of the matching P window; edge fragments retained.",
+    "S2": "Empirical word bigram Markov, unigram fallback. Half source-book, half decoder-training books.",
+    "S3": "Empirical word trigram Markov, bigram then unigram fallback. Half source-book, half decoder-training books; no resets or forced corruption.",
+    "S4": "Conditional character order5 samples from the exact frozen1013/P1 table, temperature1.",
+    "S5": "Beam maximization of exact P1/1013 order5 log score; uniform independent fixed per-position allowed-letter sets. Even split K=8,16,A-1,A; beam64/128 alternating. P1 and1013 use the same score at fixed depth.",
+    "S6": "Even split sorted word lists, shuffled word lists, spelled numerals, repeated word-table templates. No prose snippets.",
+    "S7": "Shuffled original sentence units from source book; report-only, counts as readable."
+  },
+  "heldout_per_class": {
+    "110": 128,
+    "300": 128,
+    "1027": 400
+  },
+  "heldout_scores_opened": false,
+  "heldout_target": "At1027: P>=95% pooled and each predeclared register; eachS1..S6>=99% rejected.110/300report only. Wilson95% intervals.",
+  "implementation": [
+    {
+      "bytes": 8390,
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/scripts/sj1042_generate.py",
+      "sha256": "f805e1529bd02d7e26a490223aa1c1a15c1f061943acb338f504cdb152140b6a"
+    },
+    {
+      "bytes": 2085,
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/scripts/sj1042_adversary.cpp",
+      "sha256": "d487bff0ad3fccd63e825a8cb60c8bf19ae1a2eae24abd8d66f441b44f3373d3"
+    },
+    {
+      "bytes": 2172,
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/scripts/sj1042_common.py",
+      "sha256": "fcb4aefa9dcccf28abc51b860e70a44320ac924cefcf8c294bd3c903b39d4ecf"
+    }
+  ],
+  "lengths": [
+    110,
+    300,
+    1027
+  ],
+  "letter_count_includes_spaces": true,
+  "models": [
+    {
+      "bytes": 59603148,
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane3/results/language_naming_1013_20261104/generated/models/A27_order5.bin",
+      "sha256": "a859a9ba10d5408cb17aa4693ccf0d4d45f4da69af7fefee1d948f890bc0f1be"
+    },
+    {
+      "bytes": 100551720,
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane3/results/language_naming_1013_20261104/generated/models/A30_order5.bin",
+      "sha256": "d03c2230c4e911da3475fc0c451cfb0d6c0603e008da0c085b01f62c83b7ea75"
+    },
+    {
+      "bytes": 331362,
+      "path": "/Users/vycdev/code/NoitaEyePuzzle/results/fn_beam_977_20261103/generated/books/A27_2956.txt",
+      "sha256": "abbbc1d40f6a90536c344f0f7d37d1f8382602dbe524df0b152bb0e4a8026c3a"
+    },
+    {
+      "bytes": 1424556,
+      "path": "/Users/vycdev/code/NoitaEyePuzzle/results/fn_beam_977_20261103/generated/books/A27_4300.txt",
+      "sha256": "65bdc41ea96c235a579818606ae52607f781e74c44bc67f27254695e2113ff4f"
+    },
+    {
+      "bytes": 648399,
+      "path": "/Users/vycdev/code/NoitaEyePuzzle/results/fn_beam_977_20261103/generated/books/A30_13745.txt",
+      "sha256": "faef69684b5728ccb6fcb7664720c1b483d9ec0c3c31238070461d1e538f8765"
+    },
+    {
+      "bytes": 329726,
+      "path": "/Users/vycdev/code/NoitaEyePuzzle/results/fn_beam_977_20261103/generated/books/A30_11967.txt",
+      "sha256": "84d4749db83884cf98aebeca9129edcf7c22f737575bb13ce57574d6cf0ded43"
+    }
+  ],
+  "normalization": {
+    "27": "abcdefghijklmnopqrstuvwxyz ",
+    "30": "abcdefghijklmnopqrstuvwxyzäöå "
+  },
+  "phases": {
+    "heldout": 2,
+    "pilot": 0,
+    "reference": 1
+  },
+  "pilot_target": "At1027: P>=30/32; every S1..S6<=1/32. S7 report only. If no finite design passes, stop heldout validation with LOW_POWER.",
+  "pilots_per_class_length": 32,
+  "reservations": {
+    "bytes": 19183,
+    "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/salad_judge_1042_20261105/RESERVATIONS1042.json",
+    "sha256": "d9f5b467a464c6e0d89706f37acd5f231423cf227f8e16d60ad46c16ee782020"
+  },
+  "seeds": "1042*1000000 + A*10000 + length + phase_code*100000 + index*101 + class_index*7",
+  "space_framing": "one normalized body; no punctuation or sentence boundary supplied to judge",
+  "utc": "2026-11-05T01:03:16.530291+00:00"
+}
