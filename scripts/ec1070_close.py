@@ -100,6 +100,7 @@ Checkpoint history before final closeout:
  for m in MACHINES:
   s=next(x for x in status if x['machine']==m);c=next(x for x in controls if x['machine']==m);ver=s['verdict'];num=f"{s.get('legal_keys',0)}/{s.get('keys_counted',DOMAINS[m]):,}legal; gate{s.get('gate_score','notrun')}; Eye{s.get('eye_wall_seconds','notrun')}s"if ver=='EYE_EMPTY'else f"lawful{c['lawful_domain']}; reason{s.get('reason','cohort rule')}"
   pending.append(f"|2026-11-05/Tier1/1070-{m}|The unchanged paid finite recipe decodes all9Eye bodies without copy assumptions.|Independent complete controls, sealed4/4pilot+freshgate,0/4null emission, one full-domain Eye census.|{'NOTHING'if ver=='EYE_EMPTY'else'UNCLEAR'} / {ver}: {num}. [Report](../EXACT_CENSUS_20261105.md); per-machine receipts results/exact_census_1070_20261105/.|")
+ (ROOT/'notes/pending').mkdir(parents=True,exist_ok=True)
  (ROOT/'notes/pending/step1070_IDEAS_ROWS.md').write_text('\n'.join(pending)+'\n')
  for p in (ROOT/'scripts').glob('ec1070*.py'):ast.parse(p.read_text())
  subprocess.run(['clang++','-std=c++17','-fsyntax-only',str(ROOT/'scripts/ec1070_engine.cpp')],check=True)
