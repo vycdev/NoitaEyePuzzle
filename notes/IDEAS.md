@@ -1,3 +1,25 @@
+<!-- BEGIN_DAILY_STEP1069 -->
+## Daily summary — November 5, 2026, step 1069
+
+We built an exact card-naming decoder that uses repeated passages and a fixed English character model.
+All ten small exhaustive comparisons, four supplied-key examples and three deliberately broken examples passed their controls.
+The frozen four-example pilot recovered 0 complete messages, and it did not recover both examples that had stalled before.
+All four matched shuffled examples produced 0 complete outputs, so the required naming-wall pass still was not achieved.
+No Eye puzzle text was accessed, and the shorter-opening tests and recovery gate stopped at their declared entry rule.
+<!-- END_DAILY_STEP1069 -->
+
+<!-- BEGIN_STEP1069 -->
+## Step 1069 — Known-root A4 naming decoder
+
+|Date / tier / ID|Hypothesis and fixed test|Result and scope|
+|---|---|---|
+|2026-11-05 / Tier 1 / new1578|Exact shared-opening, all18copy and card-relabelling propagation followed by frozen character-ordered LDS can cross the 1063 naming wall at a supplied root; require both wall plants and silent nulls before shorter cribs.|UNCLEAR / KR_WALL: 0/4 owner-rule pilot recoveries at 300 seconds; wall results in report, null emissions 0/4. All 10 complete tiny sets / 4 full keys / 3 faults pass. No fresh ladder, unknown-root price, owner gate, request or Eye packet access. Caps remain UNKNOWN for family exclusion.|
+
+[Report](KNOWN_ROOT_NAMING_20261105.md) · [Controls](../results/known_root_naming_1069_20261105/CONTROLS1069.json) · [Pilot](../results/known_root_naming_1069_20261105/PILOT1069.json) · [Anatomy](../results/known_root_naming_1069_20261105/ANATOMY1069.json) · [Independent recount](../results/known_root_naming_1069_20261105/RECOUNT1069.json).
+
+NEXT: Develop exact naming constraints across copied passages before both starting decks are known, then test on the two supplied-root 1063 wall plants.
+<!-- END_STEP1069 -->
+
 <!-- BEGIN_DAILY_STEP1068 -->
 ## Daily summary — November 5, 2026, step 1068
 
@@ -24073,3 +24095,20 @@ Removing the two rare symbols did not create repeated neighbors or join the copi
 |1|1062 / FOLD4 single Eye run|After fresh gate,search4certified actual-parent nulls first,then one full frozen20,169-key Eye census plus independent verification.|NOTHING / EYE_EMPTY:0/20,169 legal keys/texts;nulls0/4;0 readable Eye texts. Finite recipe only,no group-family exclusion or contrast;one authorization consumed.|FOLD_EYE_FREEZE1062;FOLD_EYE_NULL_SEAL1062;FOLD_EYE1062;RECOUNT1062|
 
 NEXT: Screen an 81-card encoder with 28/35 as fixed pass-through marks against the 18 copy maps, starting with its exact group constraints. Requires new direction; do not start here.
+
+
+<!-- FOLD1069 aa6a5133fc26942644e36b13a9ca8262622133d91116f750fa8501cf6d400ef9 step1065_IDEAS_ROWS.md -->
+The independent rebuild agrees with all 12 conditional group refutations, but true-machine detector controls expose unsafe unconditional copy assumptions;10 refutations are robust to one/two removals,1 pair fragile and1 single fragile within the capped screen. A new exact SD_TRIPLE solver passes its fresh owner gate4/4 exactly and exhausts the single Eye run with0/16,777,216 keys and no readable Eye text.
+
+|Date/step|Tier|Hypothesis and expected result|Test and key numbers|Verdict|
+|---|---|---|---|---|
+|2026-11-05/1065|1|Raw copy-isomorphs safely support unconditional group exclusions; true machines should pass.|12/12 conditional proofs agree; overlap cliques force at least6 failed whole-window copy/context premises; true affine/dihedral/block controls falsely rejected;109/156 plant windows false, matched null1/1 false across1/8 packets.|NOTHING for unconditional rule; SCREEN_UNSOUND;0 cipher SIGNAL.|
+|2026-11-05/1065|1|One/two bad passages may remove old refutations.|18 singles+153 pairs×12;{'PAIR_FRAGILE': 1, 'ROBUST': 10, 'SINGLE_FRAGILE': 1}; capped proof losses stay UNKNOWN, not keys or exclusions.|UNCLEAR for group realisability; critical passages in linked report.|
+|2026-11-05/1065|1|Frozen finite SD_TRIPLE reset recipe may decode Eyes despite copy-screen fragility.|Fresh pilot4/4 exact and owner gate4/4 exact; all 8 gate/pilot nulls empty; Eye0/16,777,216 and4/4 Eye-parent nulls empty.|NOTHING for this exact finite recipe; no readable Eye text.|
+|2026-11-05/1065|1|Pair-fragile recipes warrant a measured price only.|W13C5: 0.575s for 4,096 synthetic reference keys, projected 107.00 minutes over 45,763,544.|UNCLEAR; no fitted Eye run or gate credit.|
+
+Report: [REDTEAM_INVARIANT_20261105.md](../REDTEAM_INVARIANT_20261105.md). Compact receipts: results/redteam_invariant_1065_20261105/. No shared ledger/map/README/AGENTS edits.
+
+NEXT: Extend the exact paid-reset-domain solver to WALL9, with fresh full controls, a new owner gate and one Eye census, without assuming detected passages are plaintext copies.
+
+<!-- END_FOLD1069 -->

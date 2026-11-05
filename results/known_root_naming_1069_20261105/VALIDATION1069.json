@@ -1,0 +1,103 @@
+{
+  "checks": [
+    {
+      "command": [
+        "/Users/vycdev/eyeloop/venv/bin/python",
+        "scripts/build_research_map.py"
+      ],
+      "exit_code": 0,
+      "stdout": "{\"status\": \"PASS\", \"output\": \"research-map.html\", \"nodes\": 243, \"routes\": 7, \"scoped_exclusions\": 71}\n"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_research_map.cjs"
+      ],
+      "exit_code": 0,
+      "stdout": "✔ ledger is one rooted tree with every node reachable and no orphan or cycle (9.018ms)\n✔ search returns a matching leaf and its ancestors, without unrelated leaves (12.470833ms)\n✔ scoped-exclusion filtering keeps open ancestors visible (2.288583ms)\n✔ focus and pinned filters select only their own matches while retaining paths (3.463334ms)\n✔ calibration and capped Eye evidence stay separate and the root remains unsolved (0.449208ms)\n✔ every branch has a concrete entry condition and stopped searches have a revisit gate (485.365291ms)\n✔ rule paths preserve scope and route coverage accounts for every descendant once (5.370375ms)\n✔ guided steps retain ancestors and immediate choices without pulling in other branches (1.488167ms)\n✔ child groups preserve direct parent choices and subtree counts keep statuses separate (8.33325ms)\n✔ page script references only IDs present in the HTML template (1.161292ms)\n✔ actual page script renders, selects details, filters, and pins through DOM events (309.51425ms)\nℹ tests 11\nℹ suites 0\nℹ pass 11\nℹ fail 0\nℹ cancelled 0\nℹ skipped 0\nℹ todo 0\nℹ duration_ms 871.569417\n"
+    },
+    {
+      "command": [
+        "/Users/vycdev/eyeloop/venv/bin/python",
+        "scripts/check_artifact_budget.py"
+      ],
+      "exit_code": 0,
+      "stdout": "Staged results: 9 files; new 51,406 bytes; largest 79,039 bytes.\nPASS: artifact budget (metadata only; historical unchanged blobs not inspected).\n"
+    }
+  ],
+  "controls": "PASS",
+  "current_map_data": {
+    "bytes": 937814,
+    "path": "/Users/vycdev/code/NoitaEyePuzzle/data/research-map.json",
+    "sha256": "81d5093315fe369ecaae3487aed21d84e3cfd23b2b46b9cc41d14c932e2e8c62"
+  },
+  "current_map_html": {
+    "bytes": 880952,
+    "path": "/Users/vycdev/code/NoitaEyePuzzle/research-map.html",
+    "sha256": "8d656c32329d599e4d923f9ca5ac5f56435f2dfa6d3173f721ee87620f091cd2"
+  },
+  "eye_packet_hashes": 0,
+  "eye_packet_reads": 0,
+  "final_map_checks": {
+    "bytes": 1425,
+    "path": "/Users/vycdev/code/NoitaEyePuzzle/results/known_root_naming_1069_20261105/FINAL_MAP_CHECKS1069.json",
+    "sha256": "40b378177215fcc88562552f0ea8030f56dc91ee5e776bba99d92d16f1ece471"
+  },
+  "owner_gate_credit": 0,
+  "publication_fix": "Initial finalization passed all checks but repeated git-add of an already-staged deleted handoff failed; deletion remains staged, final publication stages existing paths only.",
+  "recount": "PASS",
+  "setup_scope_qualification": {
+    "bytes": 1283,
+    "path": "/Users/vycdev/code/NoitaEyePuzzle/results/known_root_naming_1069_20261105/INPUT_SCOPE1069.json",
+    "sha256": "862996af67f624ddb616860fd8f5d385f848ce3995d97f78ab136fe6f53be08b"
+  },
+  "source_pins": [
+    {
+      "bytes": 3497,
+      "path": "/Users/vycdev/code/NoitaEyePuzzle/scripts/kn1069_common.py",
+      "sha256": "a58f2d939487576e14572a4d5e0b38f7278bf5b6c7b0666c51c20b17dd827665"
+    },
+    {
+      "bytes": 4902,
+      "path": "/Users/vycdev/code/NoitaEyePuzzle/scripts/kn1069_stage0.py",
+      "sha256": "fedfdc3b1117bb212faf806707a6bd8d0d912c002a4424ef8152b159dbefa38a"
+    },
+    {
+      "bytes": 11789,
+      "path": "/Users/vycdev/code/NoitaEyePuzzle/scripts/kn1069_engine.cpp",
+      "sha256": "e57c69a617e0627ef081509e4e286a516bfdb486989f724d328cb8d7f18e8ae6"
+    },
+    {
+      "bytes": 3444,
+      "path": "/Users/vycdev/code/NoitaEyePuzzle/scripts/kn1069_run.py",
+      "sha256": "1fc1a31f3c5f5934a5fe3715a7b7af47970b747bb5ba6821c94699e6914f937e"
+    },
+    {
+      "bytes": 3728,
+      "path": "/Users/vycdev/code/NoitaEyePuzzle/scripts/kn1069_controls.py",
+      "sha256": "5c3dbcec592a69166d51b80c434a83f631bd477bed4f516dd1c5db191cb1370b"
+    },
+    {
+      "bytes": 2552,
+      "path": "/Users/vycdev/code/NoitaEyePuzzle/scripts/kn1069_nulls.py",
+      "sha256": "fef3956fa82ab81bb292d8d26009ac9135b4d7823bfc07daa0eebc8eeceacba4"
+    },
+    {
+      "bytes": 6377,
+      "path": "/Users/vycdev/code/NoitaEyePuzzle/scripts/kn1069_pilot.py",
+      "sha256": "c98f223e6545a66020f6d6bdb02e325daf7372a43cbc64aa4b9a9e5799fed2fc"
+    },
+    {
+      "bytes": 10401,
+      "path": "/Users/vycdev/code/NoitaEyePuzzle/scripts/kn1069_recount.py",
+      "sha256": "6e077c435bffafa220d7bdc72d3b62073631ebf6a1985a2c11840cc49538dfe3"
+    },
+    {
+      "bytes": 22028,
+      "path": "/Users/vycdev/code/NoitaEyePuzzle/scripts/kn1069_finish.py",
+      "sha256": "bf8a4d938b609232745c21cda32192900eaf89b15f19a510ace4ace02f373d8e"
+    }
+  ],
+  "status": "PASS",
+  "verdict": "KR_WALL"
+}
