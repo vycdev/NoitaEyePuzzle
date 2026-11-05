@@ -1,26 +1,18 @@
 # Noita Eye Messages
 
-**Marathon86: no readable Eye text appeared.**
+**Step1085: no readable Eye text appeared.**
 
-Twelve proposals include eight scoped new recipes and three naming-invariant refutations. Fresh recovery gates control every free-naming Eye census; capped searches remain unresolved.
+Two fixed copy-transporting register mechanisms passed fresh recovery gates under arbitrary glyph naming. Each authorized exact Eye census returned zero legal plaintext classes.
 
-|Proposal|Verdict|Pilot / fresh gate|
-|---|---|---|
-|CARILLON|EYE_EMPTY|4/4 / 4/4|
-|ANNEAL|EYE_EMPTY|3/4 / 4/4|
-|RETE|EYE_EMPTY|4/4 / 4/4|
-|VAULT|EYE_EMPTY|4/4 / 4/4|
-|CHIME|DEFER_RANK|not run|
-|QUENCH|DEFER_RANK|not run|
-|AZIMUTH|DEFER_RANK|not run|
-|VOUSSOIR|DEFER_RANK|not run|
-|CLOCKONLY|SCREEN_REFUTED|not run|
-|UPRACK|SCREEN_REFUTED|not run|
-|FROZENRETE|SCREEN_REFUTED|not run|
-|TRANSLATION83|DUPLICATE_SKIP|not run|
-|FACT-RANK7|EYE_EMPTY|4/4 / 3/4|
-|FACT-FOLD11|EYE_EMPTY|3/4 / 4/4|
+|Mechanism|Pilot|Fresh gate|Eye|
+|---|---:|---:|---|
+|BRAID_JUMP|3/4|3/4|EYE_EMPTY|
+|TRIAD_JUMP|4/4|4/4|EYE_EMPTY|
 
-[Report](notes/MARATHON86_20261105.md) · [Recount](results/marathon86_1084_20261105/RECOUNT1084.json) · [Ledger](notes/IDEAS.md) · [Research map](research-map.html)
+The detector power check was TRANSPORT_WEAK: it found18,18,15and4of18planted copies, with zero passages in all four block nulls. Its mandatory stop is preserved. The two earlier interval versions each reached65536legal classes and remain unresolved.
 
-NEXT: Build a balanced irregular-port state graph with noncommuting letter moves, then test rejoin, flatness and copied-passage transport on synthetic prose before any new Eye census.
+Independent replay verified131539witnesses and135077982re-encrypted characters. These results exclude only the two exact fixed recipes.
+
+[Report](notes/COPYTRANSPORT_20261105.md) · [Recount](results/copytransport_1085_20261105/RECOUNT1085.json) · [Ledger](notes/IDEAS.md) · [Research map](research-map.html) · [Prior Marathon86](notes/MARATHON86_20261105.md)
+
+NEXT: Develop free-naming recovery for the TC-style copy-transporting deck, using its source-parity action constraints and strict passage-preserving nulls.

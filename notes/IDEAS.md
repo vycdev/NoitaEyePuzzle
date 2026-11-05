@@ -1,3 +1,31 @@
+<!-- BEGIN_DAILY_STEP1085 -->
+## Daily summary — November 5, 2026, step1085
+
+We tested puzzle mechanisms that turn copied writing into repeated patterns with different symbol names.
+The detector missed too many copies in one control, so that comparison stopped under its preset rule.
+Two revised mechanisms recovered at least 98 percent of fresh invented messages, with every remaining difference verified as a valid alternative.
+Each mechanism then completed one allowed search of the real puzzle and found no legal solution.
+No readable Eye text appeared, and the next test should use a deck whose movements depend on the message itself.
+<!-- END_DAILY_STEP1085 -->
+
+<!-- BEGIN_STEP1085 -->
+## Step1085 — native copy transport and exact free naming
+
+|Date / Tier1 / ID|Hypothesis and exact test|Verdict and limits|
+|---|---|---|
+|2026-11-05 / Tier1 /1085-TRANSPORT|Frozen18copy joined-prose detector power check, TC-stylepositive plus4histogram/fork/block nulls; path-local versus universal graph automorphism proof.|TRANSPORT_WEAK: copies18/18/15/4of18, null passages0/0/0/0. Old emit-state diagnosis skipped by rule; no cipher exclusion. All72copy partitions transport exactly; richness loses0/0/3/15.|
+|2026-11-05 / Tier1 /1085-SLEEVE|Fixed native copy transporter with83!shared glyph naming and known public body/time chart; irregular fixed source jumps in JUMP revisions. Exact colored-edge1079embedding,120seconds, complete-classEnglishorder5selection,98%plus certified equivalence. TC-style deck is an existing primitive.|DESIGN_PASS4/4, ranked deferral; copies18/18/18/18. [Report](COPYTRANSPORT_20261105.md).|
+|2026-11-05 / Tier1 /1085-BRAID|Fixed native copy transporter with83!shared glyph naming and known public body/time chart; irregular fixed source jumps in JUMP revisions. Exact colored-edge1079embedding,120seconds, complete-classEnglishorder5selection,98%plus certified equivalence. TC-style deck is an existing primitive.|DESIGN_PASS4/4; copies18/18/17/18; interval free-naming engineering call UNRESOLVED_STORAGE65536classes;0pilots/gates/Eye. [Report](COPYTRANSPORT_20261105.md).|
+|2026-11-05 / Tier1 /1085-TRIAD|Fixed native copy transporter with83!shared glyph naming and known public body/time chart; irregular fixed source jumps in JUMP revisions. Exact colored-edge1079embedding,120seconds, complete-classEnglishorder5selection,98%plus certified equivalence. TC-style deck is an existing primitive.|DESIGN_PASS4/4; copies18/18/18/17; interval free-naming engineering call UNRESOLVED_STORAGE65536classes;0pilots/gates/Eye. [Report](COPYTRANSPORT_20261105.md).|
+|2026-11-05 / Tier1 /1085-TOPDECK|Fixed native copy transporter with83!shared glyph naming and known public body/time chart; irregular fixed source jumps in JUMP revisions. Exact colored-edge1079embedding,120seconds, complete-classEnglishorder5selection,98%plus certified equivalence. TC-style deck is an existing primitive.|DUPLICATE_CONTROL;3/4design passes, copies18/18/18/source-cap;0pilots/gates/Eye. [Report](COPYTRANSPORT_20261105.md).|
+|2026-11-05 / Tier1 /1085-BRAID_JUMP|Fixed native copy transporter with83!shared glyph naming and known public body/time chart; irregular fixed source jumps in JUMP revisions. Exact colored-edge1079embedding,120seconds, complete-classEnglishorder5selection,98%plus certified equivalence. TC-style deck is an existing primitive.|DESIGN_PASS4/4; pilot3/4, freshgate3/4; all8synthetic nulls empty; one exact EYE_EMPTY,0/4emittingEyeparentnulls. [Report](COPYTRANSPORT_20261105.md).|
+|2026-11-05 / Tier1 /1085-TRIAD_JUMP|Fixed native copy transporter with83!shared glyph naming and known public body/time chart; irregular fixed source jumps in JUMP revisions. Exact colored-edge1079embedding,120seconds, complete-classEnglishorder5selection,98%plus certified equivalence. TC-style deck is an existing primitive.|DESIGN_PASS4/4; pilot4/4, freshgate4/4; all8synthetic nulls empty; one exact EYE_EMPTY,0/4emittingEyeparentnulls. [Report](COPYTRANSPORT_20261105.md).|
+
+Independent recount:54calls,131539witnesses,135077982literal re-encrypted characters,135certified residuals,16parent exclusions/1328reset conflicts;91seed replay artifact checks. No readable Eye text.
+
+NEXT: Develop free-naming recovery for the TC-style copy-transporting deck, using its source-parity action constraints and strict passage-preserving nulls.
+<!-- END_STEP1085 -->
+
 <!-- BEGIN_DAILY_STEP1084 -->
 ## Daily summary — November 5, 2026, step1084
 
