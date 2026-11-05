@@ -57,3 +57,5 @@ ee8b7a077 step1037 stage0 pins independent specification and fresh book reservat
 ```
 
 NEXT: Compare the two frozen decoders' candidate depth/language evaluations and restart state on the replay misses before another fresh gate.
+
+Final verification **2026-11-05T00:23:58.173342+00:00**: **48.086 awake minutes**; conservative two-worker upper charge including a further two-machine-minute final Git allowance **98.172/200 machine minutes**. All 193 generated files / 8,832,698 bytes, 71 decoder-call seals and 18 historical/frozen pins verify; syntax, ownership, whitespace and staged artifact checks pass. All declared inputs ran; all owned scientific/audit children finished. The historical per-input schema correction was finalized after the fresh gate, on unchanged sealed streams; it changed no fresh protocol, solver or input.
