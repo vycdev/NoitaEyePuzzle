@@ -1,3 +1,37 @@
+<!-- BEGIN_DAILY_STEP1067 -->
+## Daily summary — November 5, 2026, step 1067
+
+We tried twelve ideas for the hidden text from four new viewpoints, including coats of arms, pronunciation drills, juggling scores, and crystal worksheets.
+All sixteen invented examples kept their correct starting setting, while the four groups rejected 64 of 64, 57 of 64, 64 of 64, and 63 of 64 wrong openings.
+The pronunciation exercises did not pass the required check, so they stopped before testing the puzzle.
+Each of the other three groups rejected all 1,024 puzzle proposals, 1,024 decoys, and 4,096 shuffled comparisons.
+No readable puzzle text appeared, and the results concern only these fixed opening guesses under the chosen card rules.
+<!-- END_DAILY_STEP1067 -->
+
+<!-- BEGIN_STEP1067 -->
+## Step 1067 — Marathon 83 fixed-opening genre census
+
+|Tier/idea/novelty|Persona, source and prior|Result and scope|
+|---|---|---|
+|Tier 1/M83-BLAZON/NEW|heraldic blazon registrar: Serial blazons with variable field, charge and attitude. Nearest: M68 parallel auction lots; different finite heraldic vocabulary and field ordering.|PASS; truth 4/4; wrong 64/64 dead; EYE_ALL_DIE; real 0/1024, decoy 0/1024, null 0/4096 pairs/entries.|
+|Tier 1/M83-CANTING/NEW|heraldic blazon registrar: Canting rebus inventory pairing a charge with a spelled name. Nearest: M68 catalogue forms; explicit wordplay pair source absent.|DEFERRED: unbounded names and bilingual puns make a finite menu arbitrary; 0 Eye calls.|
+|Tier 1/M83-MOTTO/TWIST|heraldic blazon registrar: Repeated motto followed by different shield descriptions. Nearest: M68 chorus replies and earlier refrains.|DUPLICATE source principle; no fresh test; 0 Eye calls.|
+|Tier 1/M83-CRYSTAL/NEW|crystallographic face-index compiler: Spelled face indices and axis labels in a specimen worksheet. Nearest: 1012 material/specimen records; finite signed-index grammar differs.|PASS; truth 4/4; wrong 63/64 dead; EYE_ALL_DIE; real 0/1024, decoy 0/1024, null 0/4096 pairs/entries.|
+|Tier 1/M83-ZONE/NEW|crystallographic face-index compiler: Parallel zone equations with coefficients written as words. Nearest: 912 formula-rich source and 1044 count lists; exact signed-axis equations absent.|DEFERRED: fewer useful prefixes than retained worksheet; 0 Eye calls.|
+|Tier 1/M83-SPECIMEN/TWIST|crystallographic face-index compiler: Mineral names and numbered specimen catalogue entries. Nearest: 1012 specimen/layer forms.|DUPLICATE generic specimen-list principle; 0 Eye calls.|
+|Tier 1/M83-ARTIC/NEW|articulatory phonetics drill author: Ordered minimal-pair pronunciation drills. Nearest: 1012 vowel-harmony exercises; explicit English contrast-pair sequences differ.|CALIB_WEAK; truth 4/4; wrong 57/64 dead; 0 Eye calls.|
+|Tier 1/M83-SPOONER/NEW|articulatory phonetics drill author: Exchange initial sounds of two words and print both forms. Nearest: Earlier anagram source laws; ordered sound-exchange exercise is scoped new.|DEFERRED: many pairs have invalid words without a dictionary source; 0 Eye calls.|
+|Tier 1/M83-RESPONSE/TWIST|articulatory phonetics drill author: Tutor prompt followed by three spoken replies. Nearest: M68 chorus replies.|DUPLICATE repeated-response form; 0 Eye calls.|
+|Tier 1/M83-JUGGLE/NEW|juggling notation adjudicator: Spelled throw-height triples with catch and hand annotations. Nearest: 1044 TENOR count lists; signed/handed cyclic score grammar differs.|PASS; truth 4/4; wrong 64/64 dead; EYE_ALL_DIE; real 0/1024, decoy 0/1024, null 0/4096 pairs/entries.|
+|Tier 1/M83-PASSING/NEW|juggling notation adjudicator: Two-person passing call sheet with alternating hand roles. Nearest: M68 stage directions; explicit paired hand/beat score is scoped new.|DEFERRED: retained throw score is cheaper and covers the opening vocabulary; 0 Eye calls.|
+|Tier 1/M83-COUNTDOWN/TWIST|juggling notation adjudicator: Repeated spoken countdown separated by a refrain. Nearest: 1044 TENOR and earlier numeric-list/refrain sources.|DUPLICATE spelled-count source principle; 0 Eye calls.|
+
+[Report](MARATHON83_20261105.md) · [Calibration](../results/marathon83_1067_20261105/CALIBRATION1067.json) · [Eye census](../results/marathon83_1067_20261105/EYE_CENSUS1067.json) · [Recount](../results/marathon83_1067_20261105/RECOUNT1067.json).
+No readable Eye text, naming search, new recovery-gate credit or universal genre/model exclusion. All 13,436,928 actual-input census roots reject; owner 98% plus equivalence rule unchanged.
+
+NEXT: Calibrate the separate 20-character E4/W4/E5 opening census on fresh structured-list plants before any new fixed Eye guesses.
+<!-- END_STEP1067 -->
+
 <!-- BEGIN_DAILY_STEP1066 -->
 ## Daily summary — November 5, 2026, step 1066
 
