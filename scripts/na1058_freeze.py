@@ -20,7 +20,9 @@ write(R/'MACHINES1058.json',dict(machines=catalogue(),count=7,new_exact_recipes=
     group_tests={'affine':'For any word in passage maps/inverses: two fixed labels plus a moved label refutes AGL under all conjugacies. For any commutator: one fixed plus one moved label refutes AGL, since every affine commutator is a translation. Scan all words length<=4 and generator-pair commutators. Necessary conditions only: absence of a certificate is not a realisation.',
       'dihedral':'A nonidentity rotation is an83-cycle; a reflection has one fixed point and41 transpositions. A partial map with a fixed point, a moved point and a length2 open path cannot be either. Also inherits affine obstruction.',
       'orbit':'The union of all passage arrows must remain within group orbits. A connected component larger than every orbit refutes all conjugate actions, including42+41 and78+5.'}))
-write(R/'SCREEN_FREEZE1058.json',dict(before_computation=True,model=pin(ROOT/'scripts/na1058_models.py'),
+freeze_path=R/(sys.argv[1] if len(sys.argv)>1 else 'SCREEN_FREEZE1058.json')
+assert not freeze_path.exists(),'Freeze files are immutable; choose a new revision name'
+write(freeze_path,dict(before_computation=True,model=pin(ROOT/'scripts/na1058_models.py'),
     machines=pin(R/'MACHINES1058.json'),code=[pin(ROOT/p) for p in ['scripts/na1058_invariants.py','scripts/na1058_words.cpp','scripts/na1058_nulls.py']],
     detector=pin(ROOT/'scripts/m61_core751.cpp'),packet_sha256=PACKET_SHA,
     packet_source_order=['lane2 canonical959 generated/EYE_INPUT.json','lane1 canonical959 generated/EYE_INPUT.json','rebuild canonical bytes from exact public data/derived/messages.json if absent'],

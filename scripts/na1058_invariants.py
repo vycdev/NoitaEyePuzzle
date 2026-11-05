@@ -111,10 +111,12 @@ def evaluate(hits,label):
                    orbit42_refuted=big>42,orbit78_refuted=big>78),merged_passages=m)
 def main():
     clock('stage1_before_invariant_computation')
-    freeze=read(R/'SCREEN_FREEZE1058.json')
+    freeze_path=R/'SCREEN_FREEZE1058_V2.json'
+    if not freeze_path.exists():freeze_path=R/'SCREEN_FREEZE1058.json'
+    freeze=read(freeze_path)
     for p in freeze['code']+[freeze['model'],freeze['detector']]:assert sha(ROOT/p['path'])==p['sha256']
     assert not (R/'EYE_STRUCTURE_ACCESS1058.json').exists(),'SINGLE_STAGE1_MEASUREMENT_ALREADY_STARTED'
-    write(R/'EYE_STRUCTURE_ACCESS1058.json',dict(status='STARTED',utc=dt.datetime.now(dt.timezone.utc).isoformat(),freeze=pin(R/'SCREEN_FREEZE1058.json')))
+    write(R/'EYE_STRUCTURE_ACCESS1058.json',dict(status='STARTED',utc=dt.datetime.now(dt.timezone.utc).isoformat(),freeze=pin(freeze_path)))
     source=None
     for clone in [ROOT,ROOT.with_name('NoitaEyePuzzle')]:
         p=clone/'results/eye_framing_redteam_959_20261103/generated/EYE_INPUT.json'
@@ -155,7 +157,7 @@ def main():
         closure_scope='All keys and all labellings in each refuted group action, conditional on every frozen detected passage being a copied plaintext span with equal entering context. Not a source-free exclusion of the cipher machine.',
         null_interpretation='Isomorph-preserving nulls conjugate all frozen maps, so every labelling-invariant predicate must agree with its parent. This is an instrument fact, not independent significance or an Eye/null contrast.'))
     write(R/'EYE_STRUCTURE_ACCESS1058.json',dict(status='COMPLETE',source=source,packet_sha256=PACKET_SHA,
-        framed_packet_reads=1,eye_key_fits=0,stage5_runs=0,freeze=pin(R/'SCREEN_FREEZE1058.json')))
+        framed_packet_reads=1,eye_key_fits=0,stage5_runs=0,freeze=pin(freeze_path)))
     clock('stage1_complete',status=read(R/'SELECTION1058.json')['status'],models=rows)
     checkpoint('complete frozen invariant screen and matched nulls')
 if __name__=='__main__':main()

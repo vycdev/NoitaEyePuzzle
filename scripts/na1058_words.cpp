@@ -8,7 +8,7 @@ using namespace std;
 using Map=array<int,83>;
 int N,M; vector<Map> gen; long long visited[5]={},ordinary=0,commbad=0;
 vector<int> firstword,firstcomm; Map firstmap{},commmap{};
-Map apply(const Map&a,const Map&b){Map c;c.fill(-1);for(int i=0;i<N;i++)if(a[i]>=0)c[i]=b[a[i]];return c;}
+Map follow_map(const Map&a,const Map&b){Map c;c.fill(-1);for(int i=0;i<N;i++)if(a[i]>=0)c[i]=b[a[i]];return c;}
 void dfs(const Map& f,vector<int>&w,int left){
  if(!w.empty()){
   visited[w.size()]++;int fixed=0,moved=0,domain=0;
@@ -17,7 +17,7 @@ void dfs(const Map& f,vector<int>&w,int left){
   if(domain<3)return;
  }
  if(!left)return;
- for(int j=0;j<(int)gen.size();j++){w.push_back(j);dfs(apply(f,gen[j]),w,left-1);w.pop_back();}
+ for(int j=0;j<(int)gen.size();j++){w.push_back(j);dfs(follow_map(f,gen[j]),w,left-1);w.pop_back();}
 }
 void emit(const vector<int>&w,const Map&f){
  cout<<"{\"word\":[";for(int i=0;i<(int)w.size();i++){if(i)cout<<",";cout<<w[i];}
@@ -36,7 +36,7 @@ int main(int argc,char**argv){
  vector<int>w;dfs(identity,w,4);
  for(int a=0;a<(int)gen.size();a++)for(int b=0;b<(int)gen.size();b++){
   vector<int> v={a,b,a^1,b^1};Map f=identity;
-  for(int k:v)f=apply(f,gen[k]);int fixed=0,moved=0;
+  for(int k:v)f=follow_map(f,gen[k]);int fixed=0,moved=0;
   for(int i=0;i<N;i++)if(f[i]>=0){if(f[i]==i)fixed++;else moved++;}
   if(fixed&&moved){commbad++;if(firstcomm.empty()){firstcomm=v;commmap=f;}}
  }
