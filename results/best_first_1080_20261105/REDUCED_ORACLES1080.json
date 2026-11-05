@@ -1,0 +1,1431 @@
+{
+  "oracle": {
+    "bytes": 1565,
+    "path": "scripts/fn1074_tiny.cpp",
+    "sha256": "bb9790ed2c1418c6b0dc075b579ac6dc4987988dddd6f14cb1bc06b3cf628a8d"
+  },
+  "rows": [
+    {
+      "all_5040_label_permutations": true,
+      "call": {
+        "K": 5,
+        "a": 3,
+        "binary": {
+          "bytes": 100680,
+          "path": "generated/bf1080/search",
+          "sha256": "9f9314d5d24cfaa2487eca6ff022c0724d9e79ce243e61b94a8af8e5b73859b0"
+        },
+        "cap_seconds": 120,
+        "classes": 1,
+        "given_plaintext": false,
+        "input": {
+          "bytes": 78,
+          "path": "generated/bf1080/inputs/call_tiny_RANK7_0_0.txt",
+          "sha256": "248403eb7f997861f0ea46776fdcccf297239c6ba2143e5b9a62a72c537ec5c5"
+        },
+        "label": "tiny_RANK7_0_0",
+        "model": "RANK7",
+        "n": 7,
+        "order": 5,
+        "output": {
+          "bytes": 534,
+          "path": "generated/bf1080/outputs/call_tiny_RANK7_0_0.json",
+          "sha256": "cd4e929df89ee9e8f7d75211668418240020afce3042590d6cecec1ba79e32ad"
+        },
+        "seconds": 0.1273150830238592,
+        "source_order": [
+          0,
+          1,
+          2
+        ],
+        "status": "CERTIFIED_TOPK",
+        "table": {
+          "bytes": 2904,
+          "path": "generated/bf1080/tiny_selector.bin",
+          "sha256": "8562c16acd9503ed715c5e2842985ecd29a5833b0c11509e70085aedd3d67d1f"
+        },
+        "tight_bound": false
+      },
+      "case": 0,
+      "model": "RANK7",
+      "oracle_classes": 1,
+      "oracle_keys": 2,
+      "tight": false,
+      "topk_exact": true
+    },
+    {
+      "all_5040_label_permutations": true,
+      "call": {
+        "K": 5,
+        "a": 3,
+        "binary": {
+          "bytes": 100680,
+          "path": "generated/bf1080/search",
+          "sha256": "9f9314d5d24cfaa2487eca6ff022c0724d9e79ce243e61b94a8af8e5b73859b0"
+        },
+        "cap_seconds": 120,
+        "classes": 1,
+        "given_plaintext": false,
+        "input": {
+          "bytes": 78,
+          "path": "generated/bf1080/inputs/call_tiny_RANK7_0_1.txt",
+          "sha256": "248403eb7f997861f0ea46776fdcccf297239c6ba2143e5b9a62a72c537ec5c5"
+        },
+        "label": "tiny_RANK7_0_1",
+        "model": "RANK7",
+        "n": 7,
+        "order": 5,
+        "output": {
+          "bytes": 533,
+          "path": "generated/bf1080/outputs/call_tiny_RANK7_0_1.json",
+          "sha256": "69b31051c9f1f5260908cb577365ec9bd39846462c425ecd9438d2c1304b1faa"
+        },
+        "seconds": 0.016657041996950284,
+        "source_order": [
+          0,
+          1,
+          2
+        ],
+        "status": "CERTIFIED_TOPK",
+        "table": {
+          "bytes": 2904,
+          "path": "generated/bf1080/tiny_selector.bin",
+          "sha256": "8562c16acd9503ed715c5e2842985ecd29a5833b0c11509e70085aedd3d67d1f"
+        },
+        "tight_bound": true
+      },
+      "case": 0,
+      "model": "RANK7",
+      "oracle_classes": 1,
+      "oracle_keys": 2,
+      "tight": true,
+      "topk_exact": true
+    },
+    {
+      "call": {
+        "K": 5,
+        "a": 3,
+        "binary": {
+          "bytes": 100680,
+          "path": "generated/bf1080/search",
+          "sha256": "9f9314d5d24cfaa2487eca6ff022c0724d9e79ce243e61b94a8af8e5b73859b0"
+        },
+        "cap_seconds": 120,
+        "classes": 0,
+        "given_plaintext": false,
+        "input": {
+          "bytes": 78,
+          "path": "generated/bf1080/inputs/call_tiny_empty_RANK7_0.txt",
+          "sha256": "822ae3a8e9992ac620baf3c277d040e0c4daa948aa7570eab1a052d724d2d2ba"
+        },
+        "label": "tiny_empty_RANK7_0",
+        "model": "RANK7",
+        "n": 7,
+        "order": 5,
+        "output": {
+          "bytes": 326,
+          "path": "generated/bf1080/outputs/call_tiny_empty_RANK7_0.json",
+          "sha256": "362da24581cdf3273919b5db07fc737bd3a9d6fc1f96da1b4f14741444b5927f"
+        },
+        "seconds": 0.018117291998350993,
+        "source_order": [
+          0,
+          1,
+          2
+        ],
+        "status": "EMPTY",
+        "table": {
+          "bytes": 2904,
+          "path": "generated/bf1080/tiny_selector.bin",
+          "sha256": "8562c16acd9503ed715c5e2842985ecd29a5833b0c11509e70085aedd3d67d1f"
+        },
+        "tight_bound": false
+      },
+      "case": 0,
+      "emptiness_equal": true,
+      "model": "RANK7",
+      "oracle_all_label_permutations": true
+    },
+    {
+      "all_5040_label_permutations": true,
+      "call": {
+        "K": 5,
+        "a": 3,
+        "binary": {
+          "bytes": 100680,
+          "path": "generated/bf1080/search",
+          "sha256": "9f9314d5d24cfaa2487eca6ff022c0724d9e79ce243e61b94a8af8e5b73859b0"
+        },
+        "cap_seconds": 120,
+        "classes": 1,
+        "given_plaintext": false,
+        "input": {
+          "bytes": 78,
+          "path": "generated/bf1080/inputs/call_tiny_RANK7_1_0.txt",
+          "sha256": "cef51e2a43b871d0b1f72753fd7468ec23b14cf153eed88e371ec081ae6e8427"
+        },
+        "label": "tiny_RANK7_1_0",
+        "model": "RANK7",
+        "n": 7,
+        "order": 5,
+        "output": {
+          "bytes": 536,
+          "path": "generated/bf1080/outputs/call_tiny_RANK7_1_0.json",
+          "sha256": "3fc17adeb0a8580e41320f44ba63ab5c6e7e276d524c4f752eee018abeab8320"
+        },
+        "seconds": 0.01240099998540245,
+        "source_order": [
+          0,
+          1,
+          2
+        ],
+        "status": "CERTIFIED_TOPK",
+        "table": {
+          "bytes": 2904,
+          "path": "generated/bf1080/tiny_selector.bin",
+          "sha256": "8562c16acd9503ed715c5e2842985ecd29a5833b0c11509e70085aedd3d67d1f"
+        },
+        "tight_bound": false
+      },
+      "case": 1,
+      "model": "RANK7",
+      "oracle_classes": 1,
+      "oracle_keys": 5,
+      "tight": false,
+      "topk_exact": true
+    },
+    {
+      "all_5040_label_permutations": true,
+      "call": {
+        "K": 5,
+        "a": 3,
+        "binary": {
+          "bytes": 100680,
+          "path": "generated/bf1080/search",
+          "sha256": "9f9314d5d24cfaa2487eca6ff022c0724d9e79ce243e61b94a8af8e5b73859b0"
+        },
+        "cap_seconds": 120,
+        "classes": 1,
+        "given_plaintext": false,
+        "input": {
+          "bytes": 78,
+          "path": "generated/bf1080/inputs/call_tiny_RANK7_1_1.txt",
+          "sha256": "cef51e2a43b871d0b1f72753fd7468ec23b14cf153eed88e371ec081ae6e8427"
+        },
+        "label": "tiny_RANK7_1_1",
+        "model": "RANK7",
+        "n": 7,
+        "order": 5,
+        "output": {
+          "bytes": 535,
+          "path": "generated/bf1080/outputs/call_tiny_RANK7_1_1.json",
+          "sha256": "ee81e7c2ab62b409165cea70bd55a9f884c15ce391136a72b4b6c9cd791fdb14"
+        },
+        "seconds": 0.0152182919846382,
+        "source_order": [
+          0,
+          1,
+          2
+        ],
+        "status": "CERTIFIED_TOPK",
+        "table": {
+          "bytes": 2904,
+          "path": "generated/bf1080/tiny_selector.bin",
+          "sha256": "8562c16acd9503ed715c5e2842985ecd29a5833b0c11509e70085aedd3d67d1f"
+        },
+        "tight_bound": true
+      },
+      "case": 1,
+      "model": "RANK7",
+      "oracle_classes": 1,
+      "oracle_keys": 5,
+      "tight": true,
+      "topk_exact": true
+    },
+    {
+      "call": {
+        "K": 5,
+        "a": 3,
+        "binary": {
+          "bytes": 100680,
+          "path": "generated/bf1080/search",
+          "sha256": "9f9314d5d24cfaa2487eca6ff022c0724d9e79ce243e61b94a8af8e5b73859b0"
+        },
+        "cap_seconds": 120,
+        "classes": 0,
+        "given_plaintext": false,
+        "input": {
+          "bytes": 78,
+          "path": "generated/bf1080/inputs/call_tiny_empty_RANK7_1.txt",
+          "sha256": "32720fbcc24db5258a6f9108315561a7a7d30a0ef1d05dd506a3b9c0742a8ef9"
+        },
+        "label": "tiny_empty_RANK7_1",
+        "model": "RANK7",
+        "n": 7,
+        "order": 5,
+        "output": {
+          "bytes": 317,
+          "path": "generated/bf1080/outputs/call_tiny_empty_RANK7_1.json",
+          "sha256": "e3960daf0ef881a5a725f23b833dbaf421d717a0b62a1120f1d1ab07f1c2a614"
+        },
+        "seconds": 0.012108249997254461,
+        "source_order": [
+          0,
+          1,
+          2
+        ],
+        "status": "EMPTY",
+        "table": {
+          "bytes": 2904,
+          "path": "generated/bf1080/tiny_selector.bin",
+          "sha256": "8562c16acd9503ed715c5e2842985ecd29a5833b0c11509e70085aedd3d67d1f"
+        },
+        "tight_bound": false
+      },
+      "case": 1,
+      "emptiness_equal": true,
+      "model": "RANK7",
+      "oracle_all_label_permutations": true
+    },
+    {
+      "framing_fault_call": {
+        "K": 5,
+        "a": 27,
+        "binary": {
+          "bytes": 100680,
+          "path": "generated/bf1080/search",
+          "sha256": "9f9314d5d24cfaa2487eca6ff022c0724d9e79ce243e61b94a8af8e5b73859b0"
+        },
+        "cap_seconds": 120,
+        "classes": 0,
+        "given_plaintext": false,
+        "input": {
+          "bytes": 3040,
+          "path": "generated/bf1080/inputs/call_fault_frame_RANK7.txt",
+          "sha256": "15e97ad9690bf2c8d47255eac9113dd515fa8e6e93c22f1abd0a612184cda30b"
+        },
+        "label": "fault_frame_RANK7",
+        "model": "RANK7",
+        "n": 83,
+        "order": 5,
+        "output": {
+          "bytes": 185,
+          "path": "generated/bf1080/outputs/call_fault_frame_RANK7.json",
+          "sha256": "fa84d7f9c8f012ff7c5bbb820308ba3bc806725952d61bfdb7cff61325652b9f"
+        },
+        "seconds": 0.23031666601309553,
+        "source_order": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26
+        ],
+        "status": "EMPTY",
+        "table": {
+          "bytes": 119206296,
+          "path": "generated/fs1076/selector27.bin",
+          "sha256": "5d1340fbcfc43f6406136809f4f3dd4edbe33a2b9d649a3ba95ffe1dfb55426a"
+        },
+        "tight_bound": false
+      },
+      "model": "RANK7",
+      "supplied_key_characters": 1027,
+      "three_faults_miss": [
+        "wrong_clock",
+        "reset_equals_first_emission",
+        "truncated_body"
+      ]
+    },
+    {
+      "all_5040_label_permutations": true,
+      "call": {
+        "K": 5,
+        "a": 3,
+        "binary": {
+          "bytes": 100680,
+          "path": "generated/bf1080/search",
+          "sha256": "9f9314d5d24cfaa2487eca6ff022c0724d9e79ce243e61b94a8af8e5b73859b0"
+        },
+        "cap_seconds": 120,
+        "classes": 1,
+        "given_plaintext": false,
+        "input": {
+          "bytes": 78,
+          "path": "generated/bf1080/inputs/call_tiny_ROTATE7_0_0.txt",
+          "sha256": "28b9c996cdbf6d058bfc02444f45dc38029d179fb37ec797d887af4fe2e55904"
+        },
+        "label": "tiny_ROTATE7_0_0",
+        "model": "ROTATE7",
+        "n": 7,
+        "order": 5,
+        "output": {
+          "bytes": 534,
+          "path": "generated/bf1080/outputs/call_tiny_ROTATE7_0_0.json",
+          "sha256": "53dae9d006e5001bf7ff1151e715b9ea49b8ff7fda7fc0a348cbed2d26e84d23"
+        },
+        "seconds": 0.013857040990842506,
+        "source_order": [
+          0,
+          1,
+          2
+        ],
+        "status": "CERTIFIED_TOPK",
+        "table": {
+          "bytes": 2904,
+          "path": "generated/bf1080/tiny_selector.bin",
+          "sha256": "8562c16acd9503ed715c5e2842985ecd29a5833b0c11509e70085aedd3d67d1f"
+        },
+        "tight_bound": false
+      },
+      "case": 0,
+      "model": "ROTATE7",
+      "oracle_classes": 1,
+      "oracle_keys": 6,
+      "tight": false,
+      "topk_exact": true
+    },
+    {
+      "all_5040_label_permutations": true,
+      "call": {
+        "K": 5,
+        "a": 3,
+        "binary": {
+          "bytes": 100680,
+          "path": "generated/bf1080/search",
+          "sha256": "9f9314d5d24cfaa2487eca6ff022c0724d9e79ce243e61b94a8af8e5b73859b0"
+        },
+        "cap_seconds": 120,
+        "classes": 1,
+        "given_plaintext": false,
+        "input": {
+          "bytes": 78,
+          "path": "generated/bf1080/inputs/call_tiny_ROTATE7_0_1.txt",
+          "sha256": "28b9c996cdbf6d058bfc02444f45dc38029d179fb37ec797d887af4fe2e55904"
+        },
+        "label": "tiny_ROTATE7_0_1",
+        "model": "ROTATE7",
+        "n": 7,
+        "order": 5,
+        "output": {
+          "bytes": 533,
+          "path": "generated/bf1080/outputs/call_tiny_ROTATE7_0_1.json",
+          "sha256": "0b32591b27abe912f70fec08eb81acdca2f2185a64beef889c8223471b92f70c"
+        },
+        "seconds": 0.013824959023622796,
+        "source_order": [
+          0,
+          1,
+          2
+        ],
+        "status": "CERTIFIED_TOPK",
+        "table": {
+          "bytes": 2904,
+          "path": "generated/bf1080/tiny_selector.bin",
+          "sha256": "8562c16acd9503ed715c5e2842985ecd29a5833b0c11509e70085aedd3d67d1f"
+        },
+        "tight_bound": true
+      },
+      "case": 0,
+      "model": "ROTATE7",
+      "oracle_classes": 1,
+      "oracle_keys": 6,
+      "tight": true,
+      "topk_exact": true
+    },
+    {
+      "call": {
+        "K": 5,
+        "a": 3,
+        "binary": {
+          "bytes": 100680,
+          "path": "generated/bf1080/search",
+          "sha256": "9f9314d5d24cfaa2487eca6ff022c0724d9e79ce243e61b94a8af8e5b73859b0"
+        },
+        "cap_seconds": 120,
+        "classes": 0,
+        "given_plaintext": false,
+        "input": {
+          "bytes": 78,
+          "path": "generated/bf1080/inputs/call_tiny_empty_ROTATE7_0.txt",
+          "sha256": "f1a9cae2899160b2befaa43c99cf45abd29a2012ffc5aa03c515f14cda58b924"
+        },
+        "label": "tiny_empty_ROTATE7_0",
+        "model": "ROTATE7",
+        "n": 7,
+        "order": 5,
+        "output": {
+          "bytes": 326,
+          "path": "generated/bf1080/outputs/call_tiny_empty_ROTATE7_0.json",
+          "sha256": "2262c4cf2ee2c813c8d5746350c03c96c3e7448fb979e77b1e6c0f00b4d6a583"
+        },
+        "seconds": 0.01781799999298528,
+        "source_order": [
+          0,
+          1,
+          2
+        ],
+        "status": "EMPTY",
+        "table": {
+          "bytes": 2904,
+          "path": "generated/bf1080/tiny_selector.bin",
+          "sha256": "8562c16acd9503ed715c5e2842985ecd29a5833b0c11509e70085aedd3d67d1f"
+        },
+        "tight_bound": false
+      },
+      "case": 0,
+      "emptiness_equal": true,
+      "model": "ROTATE7",
+      "oracle_all_label_permutations": true
+    },
+    {
+      "all_5040_label_permutations": true,
+      "call": {
+        "K": 5,
+        "a": 3,
+        "binary": {
+          "bytes": 100680,
+          "path": "generated/bf1080/search",
+          "sha256": "9f9314d5d24cfaa2487eca6ff022c0724d9e79ce243e61b94a8af8e5b73859b0"
+        },
+        "cap_seconds": 120,
+        "classes": 5,
+        "given_plaintext": false,
+        "input": {
+          "bytes": 78,
+          "path": "generated/bf1080/inputs/call_tiny_ROTATE7_1_0.txt",
+          "sha256": "657d27fd1645d5f19db74162efb3552a029d6fb6c15f2ab91267a071ab968624"
+        },
+        "label": "tiny_ROTATE7_1_0",
+        "model": "ROTATE7",
+        "n": 7,
+        "order": 5,
+        "output": {
+          "bytes": 1361,
+          "path": "generated/bf1080/outputs/call_tiny_ROTATE7_1_0.json",
+          "sha256": "c8f1d792f780b89eea8595bd20a4e327abeeafeb183e145d2dd692be6f565d04"
+        },
+        "seconds": 0.01770629099337384,
+        "source_order": [
+          0,
+          1,
+          2
+        ],
+        "status": "CERTIFIED_TOPK",
+        "table": {
+          "bytes": 2904,
+          "path": "generated/bf1080/tiny_selector.bin",
+          "sha256": "8562c16acd9503ed715c5e2842985ecd29a5833b0c11509e70085aedd3d67d1f"
+        },
+        "tight_bound": false
+      },
+      "case": 1,
+      "model": "ROTATE7",
+      "oracle_classes": 5,
+      "oracle_keys": 30,
+      "tight": false,
+      "topk_exact": true
+    },
+    {
+      "all_5040_label_permutations": true,
+      "call": {
+        "K": 5,
+        "a": 3,
+        "binary": {
+          "bytes": 100680,
+          "path": "generated/bf1080/search",
+          "sha256": "9f9314d5d24cfaa2487eca6ff022c0724d9e79ce243e61b94a8af8e5b73859b0"
+        },
+        "cap_seconds": 120,
+        "classes": 5,
+        "given_plaintext": false,
+        "input": {
+          "bytes": 78,
+          "path": "generated/bf1080/inputs/call_tiny_ROTATE7_1_1.txt",
+          "sha256": "657d27fd1645d5f19db74162efb3552a029d6fb6c15f2ab91267a071ab968624"
+        },
+        "label": "tiny_ROTATE7_1_1",
+        "model": "ROTATE7",
+        "n": 7,
+        "order": 5,
+        "output": {
+          "bytes": 1360,
+          "path": "generated/bf1080/outputs/call_tiny_ROTATE7_1_1.json",
+          "sha256": "61f90da7c33b4373b7103ebc34ecc05dbf95a4a911a75199926f4b4b259182e6"
+        },
+        "seconds": 0.01670516698504798,
+        "source_order": [
+          0,
+          1,
+          2
+        ],
+        "status": "CERTIFIED_TOPK",
+        "table": {
+          "bytes": 2904,
+          "path": "generated/bf1080/tiny_selector.bin",
+          "sha256": "8562c16acd9503ed715c5e2842985ecd29a5833b0c11509e70085aedd3d67d1f"
+        },
+        "tight_bound": true
+      },
+      "case": 1,
+      "model": "ROTATE7",
+      "oracle_classes": 5,
+      "oracle_keys": 30,
+      "tight": true,
+      "topk_exact": true
+    },
+    {
+      "call": {
+        "K": 5,
+        "a": 3,
+        "binary": {
+          "bytes": 100680,
+          "path": "generated/bf1080/search",
+          "sha256": "9f9314d5d24cfaa2487eca6ff022c0724d9e79ce243e61b94a8af8e5b73859b0"
+        },
+        "cap_seconds": 120,
+        "classes": 0,
+        "given_plaintext": false,
+        "input": {
+          "bytes": 78,
+          "path": "generated/bf1080/inputs/call_tiny_empty_ROTATE7_1.txt",
+          "sha256": "7683728b00e39f92e558652f7880965201f13fb15f3f036197f38eb988fde87a"
+        },
+        "label": "tiny_empty_ROTATE7_1",
+        "model": "ROTATE7",
+        "n": 7,
+        "order": 5,
+        "output": {
+          "bytes": 326,
+          "path": "generated/bf1080/outputs/call_tiny_empty_ROTATE7_1.json",
+          "sha256": "1fe4cd040820988f5103d4a3e6342b2a8153a04ca0adc817eadab01d4f47b557"
+        },
+        "seconds": 0.015341291989898309,
+        "source_order": [
+          0,
+          1,
+          2
+        ],
+        "status": "EMPTY",
+        "table": {
+          "bytes": 2904,
+          "path": "generated/bf1080/tiny_selector.bin",
+          "sha256": "8562c16acd9503ed715c5e2842985ecd29a5833b0c11509e70085aedd3d67d1f"
+        },
+        "tight_bound": false
+      },
+      "case": 1,
+      "emptiness_equal": true,
+      "model": "ROTATE7",
+      "oracle_all_label_permutations": true
+    },
+    {
+      "framing_fault_call": {
+        "K": 5,
+        "a": 27,
+        "binary": {
+          "bytes": 100680,
+          "path": "generated/bf1080/search",
+          "sha256": "9f9314d5d24cfaa2487eca6ff022c0724d9e79ce243e61b94a8af8e5b73859b0"
+        },
+        "cap_seconds": 120,
+        "classes": 0,
+        "given_plaintext": false,
+        "input": {
+          "bytes": 3062,
+          "path": "generated/bf1080/inputs/call_fault_frame_ROTATE7.txt",
+          "sha256": "9ad5865baeefd7d21ea9b75fb59eb8ad84d7e3f4ec05f96fb8276a2c45b12c94"
+        },
+        "label": "fault_frame_ROTATE7",
+        "model": "ROTATE7",
+        "n": 83,
+        "order": 5,
+        "output": {
+          "bytes": 185,
+          "path": "generated/bf1080/outputs/call_fault_frame_ROTATE7.json",
+          "sha256": "fa84d7f9c8f012ff7c5bbb820308ba3bc806725952d61bfdb7cff61325652b9f"
+        },
+        "seconds": 0.17512199998600408,
+        "source_order": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26
+        ],
+        "status": "EMPTY",
+        "table": {
+          "bytes": 119206296,
+          "path": "generated/fs1076/selector27.bin",
+          "sha256": "5d1340fbcfc43f6406136809f4f3dd4edbe33a2b9d649a3ba95ffe1dfb55426a"
+        },
+        "tight_bound": false
+      },
+      "model": "ROTATE7",
+      "supplied_key_characters": 1027,
+      "three_faults_miss": [
+        "wrong_clock",
+        "reset_equals_first_emission",
+        "truncated_body"
+      ]
+    },
+    {
+      "all_5040_label_permutations": true,
+      "call": {
+        "K": 5,
+        "a": 3,
+        "binary": {
+          "bytes": 100680,
+          "path": "generated/bf1080/search",
+          "sha256": "9f9314d5d24cfaa2487eca6ff022c0724d9e79ce243e61b94a8af8e5b73859b0"
+        },
+        "cap_seconds": 120,
+        "classes": 5,
+        "given_plaintext": false,
+        "input": {
+          "bytes": 78,
+          "path": "generated/bf1080/inputs/call_tiny_FOLD11_0_0.txt",
+          "sha256": "5dcbcea8b0d2675be8ba8dd52558ccc242dbb60ba677ea2dc32cf4f7a1ac2bd0"
+        },
+        "label": "tiny_FOLD11_0_0",
+        "model": "FOLD11",
+        "n": 7,
+        "order": 5,
+        "output": {
+          "bytes": 1406,
+          "path": "generated/bf1080/outputs/call_tiny_FOLD11_0_0.json",
+          "sha256": "0a2dbf785107a48bf40c9a7973b5066b648811953ed9e973cf62e81f0967e96f"
+        },
+        "seconds": 0.020190542010823265,
+        "source_order": [
+          0,
+          1,
+          2
+        ],
+        "status": "CERTIFIED_TOPK",
+        "table": {
+          "bytes": 2904,
+          "path": "generated/bf1080/tiny_selector.bin",
+          "sha256": "8562c16acd9503ed715c5e2842985ecd29a5833b0c11509e70085aedd3d67d1f"
+        },
+        "tight_bound": false
+      },
+      "case": 0,
+      "model": "FOLD11",
+      "oracle_classes": 42,
+      "oracle_keys": 84,
+      "tight": false,
+      "topk_exact": true
+    },
+    {
+      "all_5040_label_permutations": true,
+      "call": {
+        "K": 5,
+        "a": 3,
+        "binary": {
+          "bytes": 100680,
+          "path": "generated/bf1080/search",
+          "sha256": "9f9314d5d24cfaa2487eca6ff022c0724d9e79ce243e61b94a8af8e5b73859b0"
+        },
+        "cap_seconds": 120,
+        "classes": 5,
+        "given_plaintext": false,
+        "input": {
+          "bytes": 78,
+          "path": "generated/bf1080/inputs/call_tiny_FOLD11_0_1.txt",
+          "sha256": "5dcbcea8b0d2675be8ba8dd52558ccc242dbb60ba677ea2dc32cf4f7a1ac2bd0"
+        },
+        "label": "tiny_FOLD11_0_1",
+        "model": "FOLD11",
+        "n": 7,
+        "order": 5,
+        "output": {
+          "bytes": 1395,
+          "path": "generated/bf1080/outputs/call_tiny_FOLD11_0_1.json",
+          "sha256": "9db1a75623bf364e960bba0f18b8504f9239fd49137f65d4aeca92a4a29ad0d5"
+        },
+        "seconds": 0.019783791998634115,
+        "source_order": [
+          0,
+          1,
+          2
+        ],
+        "status": "CERTIFIED_TOPK",
+        "table": {
+          "bytes": 2904,
+          "path": "generated/bf1080/tiny_selector.bin",
+          "sha256": "8562c16acd9503ed715c5e2842985ecd29a5833b0c11509e70085aedd3d67d1f"
+        },
+        "tight_bound": true
+      },
+      "case": 0,
+      "model": "FOLD11",
+      "oracle_classes": 42,
+      "oracle_keys": 84,
+      "tight": true,
+      "topk_exact": true
+    },
+    {
+      "call": {
+        "K": 5,
+        "a": 3,
+        "binary": {
+          "bytes": 100680,
+          "path": "generated/bf1080/search",
+          "sha256": "9f9314d5d24cfaa2487eca6ff022c0724d9e79ce243e61b94a8af8e5b73859b0"
+        },
+        "cap_seconds": 120,
+        "classes": 0,
+        "given_plaintext": false,
+        "input": {
+          "bytes": 78,
+          "path": "generated/bf1080/inputs/call_tiny_empty_FOLD11_0.txt",
+          "sha256": "39c6305335f2bf5d1f47f2fdfef8f04aef6b42af9d3a11cd0d4ec19c835e8840"
+        },
+        "label": "tiny_empty_FOLD11_0",
+        "model": "FOLD11",
+        "n": 7,
+        "order": 5,
+        "output": {
+          "bytes": 328,
+          "path": "generated/bf1080/outputs/call_tiny_empty_FOLD11_0.json",
+          "sha256": "ed17c551ebaeabf8e95e412cb70bf3147e8c3041992ddcc588b9f4650000dc53"
+        },
+        "seconds": 0.01866337499814108,
+        "source_order": [
+          0,
+          1,
+          2
+        ],
+        "status": "EMPTY",
+        "table": {
+          "bytes": 2904,
+          "path": "generated/bf1080/tiny_selector.bin",
+          "sha256": "8562c16acd9503ed715c5e2842985ecd29a5833b0c11509e70085aedd3d67d1f"
+        },
+        "tight_bound": false
+      },
+      "case": 0,
+      "emptiness_equal": true,
+      "model": "FOLD11",
+      "oracle_all_label_permutations": true
+    },
+    {
+      "all_5040_label_permutations": true,
+      "call": {
+        "K": 5,
+        "a": 3,
+        "binary": {
+          "bytes": 100680,
+          "path": "generated/bf1080/search",
+          "sha256": "9f9314d5d24cfaa2487eca6ff022c0724d9e79ce243e61b94a8af8e5b73859b0"
+        },
+        "cap_seconds": 120,
+        "classes": 1,
+        "given_plaintext": false,
+        "input": {
+          "bytes": 78,
+          "path": "generated/bf1080/inputs/call_tiny_FOLD11_1_0.txt",
+          "sha256": "c00c90252f90e34286ab09b45ab159ad60a67b34ec836e92ee563831b5f0a963"
+        },
+        "label": "tiny_FOLD11_1_0",
+        "model": "FOLD11",
+        "n": 7,
+        "order": 5,
+        "output": {
+          "bytes": 521,
+          "path": "generated/bf1080/outputs/call_tiny_FOLD11_1_0.json",
+          "sha256": "9ced0b3397cd8d43fee99ef9f613b615dc4083362544689b58fae9b526a7a191"
+        },
+        "seconds": 0.05096541700186208,
+        "source_order": [
+          0,
+          1,
+          2
+        ],
+        "status": "CERTIFIED_TOPK",
+        "table": {
+          "bytes": 2904,
+          "path": "generated/bf1080/tiny_selector.bin",
+          "sha256": "8562c16acd9503ed715c5e2842985ecd29a5833b0c11509e70085aedd3d67d1f"
+        },
+        "tight_bound": false
+      },
+      "case": 1,
+      "model": "FOLD11",
+      "oracle_classes": 1,
+      "oracle_keys": 6,
+      "tight": false,
+      "topk_exact": true
+    },
+    {
+      "all_5040_label_permutations": true,
+      "call": {
+        "K": 5,
+        "a": 3,
+        "binary": {
+          "bytes": 100680,
+          "path": "generated/bf1080/search",
+          "sha256": "9f9314d5d24cfaa2487eca6ff022c0724d9e79ce243e61b94a8af8e5b73859b0"
+        },
+        "cap_seconds": 120,
+        "classes": 1,
+        "given_plaintext": false,
+        "input": {
+          "bytes": 78,
+          "path": "generated/bf1080/inputs/call_tiny_FOLD11_1_1.txt",
+          "sha256": "c00c90252f90e34286ab09b45ab159ad60a67b34ec836e92ee563831b5f0a963"
+        },
+        "label": "tiny_FOLD11_1_1",
+        "model": "FOLD11",
+        "n": 7,
+        "order": 5,
+        "output": {
+          "bytes": 534,
+          "path": "generated/bf1080/outputs/call_tiny_FOLD11_1_1.json",
+          "sha256": "9ff62b7603e47c4bd6bada14fa7c113f4ad4e03b8aef553aacea4cdb7e309b30"
+        },
+        "seconds": 0.013270958996145055,
+        "source_order": [
+          0,
+          1,
+          2
+        ],
+        "status": "CERTIFIED_TOPK",
+        "table": {
+          "bytes": 2904,
+          "path": "generated/bf1080/tiny_selector.bin",
+          "sha256": "8562c16acd9503ed715c5e2842985ecd29a5833b0c11509e70085aedd3d67d1f"
+        },
+        "tight_bound": true
+      },
+      "case": 1,
+      "model": "FOLD11",
+      "oracle_classes": 1,
+      "oracle_keys": 6,
+      "tight": true,
+      "topk_exact": true
+    },
+    {
+      "call": {
+        "K": 5,
+        "a": 3,
+        "binary": {
+          "bytes": 100680,
+          "path": "generated/bf1080/search",
+          "sha256": "9f9314d5d24cfaa2487eca6ff022c0724d9e79ce243e61b94a8af8e5b73859b0"
+        },
+        "cap_seconds": 120,
+        "classes": 0,
+        "given_plaintext": false,
+        "input": {
+          "bytes": 78,
+          "path": "generated/bf1080/inputs/call_tiny_empty_FOLD11_1.txt",
+          "sha256": "d652a9c6192ee03519cc258f60f04741265f28c61fa664b3dc20fc709f15975c"
+        },
+        "label": "tiny_empty_FOLD11_1",
+        "model": "FOLD11",
+        "n": 7,
+        "order": 5,
+        "output": {
+          "bytes": 328,
+          "path": "generated/bf1080/outputs/call_tiny_empty_FOLD11_1.json",
+          "sha256": "7b607aff7494184aa8161b1065edbda4e245fe5b6e046e95c35f90349295d285"
+        },
+        "seconds": 0.011234375007916242,
+        "source_order": [
+          0,
+          1,
+          2
+        ],
+        "status": "EMPTY",
+        "table": {
+          "bytes": 2904,
+          "path": "generated/bf1080/tiny_selector.bin",
+          "sha256": "8562c16acd9503ed715c5e2842985ecd29a5833b0c11509e70085aedd3d67d1f"
+        },
+        "tight_bound": false
+      },
+      "case": 1,
+      "emptiness_equal": true,
+      "model": "FOLD11",
+      "oracle_all_label_permutations": true
+    },
+    {
+      "framing_fault_call": {
+        "K": 5,
+        "a": 27,
+        "binary": {
+          "bytes": 100680,
+          "path": "generated/bf1080/search",
+          "sha256": "9f9314d5d24cfaa2487eca6ff022c0724d9e79ce243e61b94a8af8e5b73859b0"
+        },
+        "cap_seconds": 120,
+        "classes": 0,
+        "given_plaintext": false,
+        "input": {
+          "bytes": 3063,
+          "path": "generated/bf1080/inputs/call_fault_frame_FOLD11.txt",
+          "sha256": "81fb1a2fa2a1e1c9c924b8308537dd44b8118d3bc1f79595d61b202f7b533396"
+        },
+        "label": "fault_frame_FOLD11",
+        "model": "FOLD11",
+        "n": 83,
+        "order": 5,
+        "output": {
+          "bytes": 185,
+          "path": "generated/bf1080/outputs/call_fault_frame_FOLD11.json",
+          "sha256": "fa84d7f9c8f012ff7c5bbb820308ba3bc806725952d61bfdb7cff61325652b9f"
+        },
+        "seconds": 0.2155874999880325,
+        "source_order": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26
+        ],
+        "status": "EMPTY",
+        "table": {
+          "bytes": 119206296,
+          "path": "generated/fs1076/selector27.bin",
+          "sha256": "5d1340fbcfc43f6406136809f4f3dd4edbe33a2b9d649a3ba95ffe1dfb55426a"
+        },
+        "tight_bound": false
+      },
+      "model": "FOLD11",
+      "supplied_key_characters": 1027,
+      "three_faults_miss": [
+        "wrong_clock",
+        "reset_equals_first_emission",
+        "truncated_body"
+      ]
+    },
+    {
+      "all_5040_label_permutations": true,
+      "call": {
+        "K": 5,
+        "a": 3,
+        "binary": {
+          "bytes": 100680,
+          "path": "generated/bf1080/search",
+          "sha256": "9f9314d5d24cfaa2487eca6ff022c0724d9e79ce243e61b94a8af8e5b73859b0"
+        },
+        "cap_seconds": 120,
+        "classes": 2,
+        "given_plaintext": false,
+        "input": {
+          "bytes": 78,
+          "path": "generated/bf1080/inputs/call_tiny_WEAVE3_0_0.txt",
+          "sha256": "ef9c28e79e047af32f41d73e60d4b231b9c38607b8124b9e1b4723c615ce6ec7"
+        },
+        "label": "tiny_WEAVE3_0_0",
+        "model": "WEAVE3",
+        "n": 7,
+        "order": 5,
+        "output": {
+          "bytes": 741,
+          "path": "generated/bf1080/outputs/call_tiny_WEAVE3_0_0.json",
+          "sha256": "57329c582f31a9a898f13395454e141e157615398bdd00c8ec0212a2c13915c8"
+        },
+        "seconds": 0.017661583988228813,
+        "source_order": [
+          0,
+          1,
+          2
+        ],
+        "status": "CERTIFIED_TOPK",
+        "table": {
+          "bytes": 2904,
+          "path": "generated/bf1080/tiny_selector.bin",
+          "sha256": "8562c16acd9503ed715c5e2842985ecd29a5833b0c11509e70085aedd3d67d1f"
+        },
+        "tight_bound": false
+      },
+      "case": 0,
+      "model": "WEAVE3",
+      "oracle_classes": 2,
+      "oracle_keys": 8,
+      "tight": false,
+      "topk_exact": true
+    },
+    {
+      "all_5040_label_permutations": true,
+      "call": {
+        "K": 5,
+        "a": 3,
+        "binary": {
+          "bytes": 100680,
+          "path": "generated/bf1080/search",
+          "sha256": "9f9314d5d24cfaa2487eca6ff022c0724d9e79ce243e61b94a8af8e5b73859b0"
+        },
+        "cap_seconds": 120,
+        "classes": 2,
+        "given_plaintext": false,
+        "input": {
+          "bytes": 78,
+          "path": "generated/bf1080/inputs/call_tiny_WEAVE3_0_1.txt",
+          "sha256": "ef9c28e79e047af32f41d73e60d4b231b9c38607b8124b9e1b4723c615ce6ec7"
+        },
+        "label": "tiny_WEAVE3_0_1",
+        "model": "WEAVE3",
+        "n": 7,
+        "order": 5,
+        "output": {
+          "bytes": 731,
+          "path": "generated/bf1080/outputs/call_tiny_WEAVE3_0_1.json",
+          "sha256": "616e6ea510e07bf1f9e1ca3c88c1a364dd4a4be35dc5a48750c708fedbd3fe4c"
+        },
+        "seconds": 0.015314749995013699,
+        "source_order": [
+          0,
+          1,
+          2
+        ],
+        "status": "CERTIFIED_TOPK",
+        "table": {
+          "bytes": 2904,
+          "path": "generated/bf1080/tiny_selector.bin",
+          "sha256": "8562c16acd9503ed715c5e2842985ecd29a5833b0c11509e70085aedd3d67d1f"
+        },
+        "tight_bound": true
+      },
+      "case": 0,
+      "model": "WEAVE3",
+      "oracle_classes": 2,
+      "oracle_keys": 8,
+      "tight": true,
+      "topk_exact": true
+    },
+    {
+      "call": {
+        "K": 5,
+        "a": 3,
+        "binary": {
+          "bytes": 100680,
+          "path": "generated/bf1080/search",
+          "sha256": "9f9314d5d24cfaa2487eca6ff022c0724d9e79ce243e61b94a8af8e5b73859b0"
+        },
+        "cap_seconds": 120,
+        "classes": 0,
+        "given_plaintext": false,
+        "input": {
+          "bytes": 78,
+          "path": "generated/bf1080/inputs/call_tiny_empty_WEAVE3_0.txt",
+          "sha256": "c07e61aa9b581d4049d755ec9f546309649f2525bccfb9bb5f2fbdf5d85dbbce"
+        },
+        "label": "tiny_empty_WEAVE3_0",
+        "model": "WEAVE3",
+        "n": 7,
+        "order": 5,
+        "output": {
+          "bytes": 329,
+          "path": "generated/bf1080/outputs/call_tiny_empty_WEAVE3_0.json",
+          "sha256": "ca9deb93e54249f76096d8552e0cce546645e1da141e2f007ea81b44479df95e"
+        },
+        "seconds": 0.01720591599587351,
+        "source_order": [
+          0,
+          1,
+          2
+        ],
+        "status": "EMPTY",
+        "table": {
+          "bytes": 2904,
+          "path": "generated/bf1080/tiny_selector.bin",
+          "sha256": "8562c16acd9503ed715c5e2842985ecd29a5833b0c11509e70085aedd3d67d1f"
+        },
+        "tight_bound": false
+      },
+      "case": 0,
+      "emptiness_equal": true,
+      "model": "WEAVE3",
+      "oracle_all_label_permutations": true
+    },
+    {
+      "all_5040_label_permutations": true,
+      "call": {
+        "K": 5,
+        "a": 3,
+        "binary": {
+          "bytes": 100680,
+          "path": "generated/bf1080/search",
+          "sha256": "9f9314d5d24cfaa2487eca6ff022c0724d9e79ce243e61b94a8af8e5b73859b0"
+        },
+        "cap_seconds": 120,
+        "classes": 1,
+        "given_plaintext": false,
+        "input": {
+          "bytes": 78,
+          "path": "generated/bf1080/inputs/call_tiny_WEAVE3_1_0.txt",
+          "sha256": "c4208c761f4c2caebfe287d849da8c085a27a036288936f20f4dbe05b9006466"
+        },
+        "label": "tiny_WEAVE3_1_0",
+        "model": "WEAVE3",
+        "n": 7,
+        "order": 5,
+        "output": {
+          "bytes": 535,
+          "path": "generated/bf1080/outputs/call_tiny_WEAVE3_1_0.json",
+          "sha256": "7e4399355d7fb1a0cbdde709836eba93cd8295ebf6e1485a217386c2c4f61218"
+        },
+        "seconds": 0.01815483398968354,
+        "source_order": [
+          0,
+          1,
+          2
+        ],
+        "status": "CERTIFIED_TOPK",
+        "table": {
+          "bytes": 2904,
+          "path": "generated/bf1080/tiny_selector.bin",
+          "sha256": "8562c16acd9503ed715c5e2842985ecd29a5833b0c11509e70085aedd3d67d1f"
+        },
+        "tight_bound": false
+      },
+      "case": 1,
+      "model": "WEAVE3",
+      "oracle_classes": 1,
+      "oracle_keys": 5,
+      "tight": false,
+      "topk_exact": true
+    },
+    {
+      "all_5040_label_permutations": true,
+      "call": {
+        "K": 5,
+        "a": 3,
+        "binary": {
+          "bytes": 100680,
+          "path": "generated/bf1080/search",
+          "sha256": "9f9314d5d24cfaa2487eca6ff022c0724d9e79ce243e61b94a8af8e5b73859b0"
+        },
+        "cap_seconds": 120,
+        "classes": 1,
+        "given_plaintext": false,
+        "input": {
+          "bytes": 78,
+          "path": "generated/bf1080/inputs/call_tiny_WEAVE3_1_1.txt",
+          "sha256": "c4208c761f4c2caebfe287d849da8c085a27a036288936f20f4dbe05b9006466"
+        },
+        "label": "tiny_WEAVE3_1_1",
+        "model": "WEAVE3",
+        "n": 7,
+        "order": 5,
+        "output": {
+          "bytes": 535,
+          "path": "generated/bf1080/outputs/call_tiny_WEAVE3_1_1.json",
+          "sha256": "413a57e2900e26bb19c701992072c86292f9b2b28fa8057d75f4e3298f7aa08f"
+        },
+        "seconds": 0.02165166600025259,
+        "source_order": [
+          0,
+          1,
+          2
+        ],
+        "status": "CERTIFIED_TOPK",
+        "table": {
+          "bytes": 2904,
+          "path": "generated/bf1080/tiny_selector.bin",
+          "sha256": "8562c16acd9503ed715c5e2842985ecd29a5833b0c11509e70085aedd3d67d1f"
+        },
+        "tight_bound": true
+      },
+      "case": 1,
+      "model": "WEAVE3",
+      "oracle_classes": 1,
+      "oracle_keys": 5,
+      "tight": true,
+      "topk_exact": true
+    },
+    {
+      "call": {
+        "K": 5,
+        "a": 3,
+        "binary": {
+          "bytes": 100680,
+          "path": "generated/bf1080/search",
+          "sha256": "9f9314d5d24cfaa2487eca6ff022c0724d9e79ce243e61b94a8af8e5b73859b0"
+        },
+        "cap_seconds": 120,
+        "classes": 0,
+        "given_plaintext": false,
+        "input": {
+          "bytes": 78,
+          "path": "generated/bf1080/inputs/call_tiny_empty_WEAVE3_1.txt",
+          "sha256": "bca3143d8e042c0bef1102e305384ddd2af7ef421bd9b9a03dc437f3413ee679"
+        },
+        "label": "tiny_empty_WEAVE3_1",
+        "model": "WEAVE3",
+        "n": 7,
+        "order": 5,
+        "output": {
+          "bytes": 328,
+          "path": "generated/bf1080/outputs/call_tiny_empty_WEAVE3_1.json",
+          "sha256": "f0ac855061613bbf089ad7c413a74e25105b7dc1052bb6fbe76dab70dd86c1e2"
+        },
+        "seconds": 0.015438959002494812,
+        "source_order": [
+          0,
+          1,
+          2
+        ],
+        "status": "EMPTY",
+        "table": {
+          "bytes": 2904,
+          "path": "generated/bf1080/tiny_selector.bin",
+          "sha256": "8562c16acd9503ed715c5e2842985ecd29a5833b0c11509e70085aedd3d67d1f"
+        },
+        "tight_bound": false
+      },
+      "case": 1,
+      "emptiness_equal": true,
+      "model": "WEAVE3",
+      "oracle_all_label_permutations": true
+    },
+    {
+      "framing_fault_call": {
+        "K": 5,
+        "a": 27,
+        "binary": {
+          "bytes": 100680,
+          "path": "generated/bf1080/search",
+          "sha256": "9f9314d5d24cfaa2487eca6ff022c0724d9e79ce243e61b94a8af8e5b73859b0"
+        },
+        "cap_seconds": 120,
+        "classes": 0,
+        "given_plaintext": false,
+        "input": {
+          "bytes": 3060,
+          "path": "generated/bf1080/inputs/call_fault_frame_WEAVE3.txt",
+          "sha256": "f5c56925e6d9d5c91e110cf41614df3b2bf4a3c31d34aa9d02b550de3375e693"
+        },
+        "label": "fault_frame_WEAVE3",
+        "model": "WEAVE3",
+        "n": 83,
+        "order": 5,
+        "output": {
+          "bytes": 185,
+          "path": "generated/bf1080/outputs/call_fault_frame_WEAVE3.json",
+          "sha256": "fa84d7f9c8f012ff7c5bbb820308ba3bc806725952d61bfdb7cff61325652b9f"
+        },
+        "seconds": 0.2146105410065502,
+        "source_order": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26
+        ],
+        "status": "EMPTY",
+        "table": {
+          "bytes": 119206296,
+          "path": "generated/fs1076/selector27.bin",
+          "sha256": "5d1340fbcfc43f6406136809f4f3dd4edbe33a2b9d649a3ba95ffe1dfb55426a"
+        },
+        "tight_bound": false
+      },
+      "model": "WEAVE3",
+      "supplied_key_characters": 1027,
+      "three_faults_miss": [
+        "wrong_clock",
+        "reset_equals_first_emission",
+        "truncated_body"
+      ]
+    }
+  ],
+  "selector_subset": {
+    "bytes": 2904,
+    "path": "generated/bf1080/tiny_selector.bin",
+    "sha256": "8562c16acd9503ed715c5e2842985ecd29a5833b0c11509e70085aedd3d67d1f"
+  },
+  "status": "PASS"
+}
