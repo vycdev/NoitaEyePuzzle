@@ -2,7 +2,7 @@
 from pd1086_common import *
 def child(script,*args):subprocess.run([PY,str(ROOT/'scripts'/script),*args],check=True)
 def main():
- child('pd1086_reach_controls.py');child('pd1086_reach_power.py');ready=read(R/'POWER_REACH1086.json')['kept']
+ child('pd1086_cp_controls.py');child('pd1086_cp_power.py');ready=read(R/'POWER_CP1086.json')['kept']
  if not ready:
   write(R/'RECOVERY_STATUS1086.json',dict(status='NOT_ADMITTED',pilot_calls=0,gate_calls=0,eye_calls=0,reason='No recipe completed the synthetic exact-power prerequisite; caps remain UNKNOWN for identifiability and Eye exclusion.'));clock('stage3_complete_no_qualifier');checkpoint('record recovery and Eye gate not admitted');return
  child('pd1086_campaign.py','freeze')
