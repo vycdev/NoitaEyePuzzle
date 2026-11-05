@@ -35,7 +35,7 @@ def null9():
     clock('stage2_null09_before');f=verify_frozen();q=next(q for q in f['proposals']if q['id']=='M69-09');ct=eye_packet();E=m69_engine();e=E['Engine']()
     import numpy as np
     ns=definitions(ROOT/'scripts/m69c_989_nulls.py',{'Hit','pattern','array','ptr','discover','null904'},dict(G=OLD/'generated',np=np,flatten=lambda x:sum(x,[]),split=lambda x:[list(x[o:o+n])for o,n in zip(OFF,L)],OPEN=[24,24,24,5,9,5,20,20,20],validate_framing=framing))
-    certns=definitions(ROOT/'scripts/m69c_989_nullcert.py',{'certificate','pat'},dict(OPEN=[24,24,24,5,9,5,20,20,20]))
+    certns=definitions(ROOT/'scripts/m69c_989_nullcert.py',{'lcp','pattern','equivalent','independent_blocks','masks','certificate'},dict(OPEN=[24,24,24,5,9,5,20,20,20],LENGTHS=L))
     rows=[]
     for i in range(4):
         clock('stage2_before_null09',case=i);seed=1072900000+i;child,production=ns['null904'](ct,seed);assert child is not None
