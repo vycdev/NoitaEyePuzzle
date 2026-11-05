@@ -1,0 +1,67 @@
+{
+  "D1": 2000,
+  "D2": 200,
+  "batch_size": 64,
+  "bootstrap": {
+    "method": "Stratified percentile bootstrap over completed call wall durations by phase and source kind; multiply by frozen full counts; two-worker price is ideal equal-speed division by2, not measured concurrency.",
+    "replicates": 4000,
+    "seed": 1078000002
+  },
+  "calls": 21004,
+  "control_references": {
+    "bytes": 2085,
+    "path": "generated/tp1078/CONTROL_REFERENCES1078.json",
+    "sha256": "cb7085c6da660d11c3781e1c25f7f586dc8232496cc07e33790fa6e2b61b8e19"
+  },
+  "control_rule": "Four distinct historical completed planted packets selected in1002source order, status exhaustive with a witness; no duration used. Same canonical replay and independent physical checker asTAIL_CONTROLS1059. No fresh gate credit.",
+  "controller": {
+    "bytes": 10043,
+    "path": "scripts/tp1078_pilot.py",
+    "sha256": "6247feb0ad46eef7e7a45d0d92b099d9959794607350e96d20e616b3236dd146"
+  },
+  "entries": {
+    "bytes": 2064222,
+    "path": "generated/tp1078/ENTRIES1078.json",
+    "sha256": "e0162fb6f37053f11d9e5700c6a76a4a6cb9099f534d200de528236c2e8b8a81"
+  },
+  "execution_rule": "Unchanged1059Runner class and native60s/1000witness/729keyword limits, one worker. Pilot supervisor supplies sampled raw packets and task-local outputs. Full null sample after power, before remaining parent calls. Null cap/emission or any Eye key stops.",
+  "hard_stop_utc": "2026-11-05T17:16:07+00:00",
+  "inputs": [
+    {
+      "bytes": 346081,
+      "path": "results/m69run_1059_20261105/REQUEST_DRAFT_1059_READY.json",
+      "sha256": "c4b45c92ff54e89b9a8816d094b5d1956dd66c7614ff28b350d79cab6b09d099"
+    },
+    {
+      "bytes": 1593,
+      "path": "results/m69run_1059_20261105/TAIL_CONTROLS1059.json",
+      "sha256": "941ffb1ad90df7a2ba7b26fc5ac42071cfb710bbdc7ed85bed5e6c739edbc884"
+    },
+    {
+      "bytes": 61929,
+      "path": "results/m69run_1059_20261105/generated/tail_package/PACKETS.json",
+      "sha256": "dd7facbed6a9f76038b417d509b289d7fffb23bc90d9a3b2fbd3c8d47fd61177"
+    }
+  ],
+  "parent_nulls": 4,
+  "plan": {
+    "bytes": 88817988,
+    "path": "generated/tp1078/PLAN1078.json",
+    "sha256": "f993f516b35d87c1f97e964dc51b8eaab1d604a136cde01609cacfc7b4709f9f"
+  },
+  "power_calls": 104,
+  "power_rule": "Four controls plus first50uniformly drawn real ranks and matched50D1; all four must recover their exact historical text and reencrypt all1027characters.100Eye power calls count in the shard and never repeat.",
+  "rank_domain": [
+    1003,
+    486720
+  ],
+  "real": 2000,
+  "runner": {
+    "bytes": 18001,
+    "path": "scripts/m69r1059_tail_runner.py",
+    "sha256": "a90f4f56faf972ca35c0ab29c6dfaf32d4810e9cedfbaa1972e184a39ef5f359"
+  },
+  "seed": 1078000001,
+  "status": "FROZEN_BEFORE_CALLS",
+  "uniform_without_replacement": true
+}
