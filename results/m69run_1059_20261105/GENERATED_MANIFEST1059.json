@@ -1,0 +1,19 @@
+{
+  "bytes": 722040747,
+  "closed_log_resealed": [
+    "results/m69run_1059_20261105/generated/close.log"
+  ],
+  "dependencies": "Python3.12 stdlib, existing NumPy, frozen macOS ARM dylibs; no install/download",
+  "files": 1563,
+  "full_manifest": "results/m69run_1059_20261105/generated/GENERATED_MANIFEST_FULL1059.json",
+  "regeneration_commands": [
+    "/Users/vycdev/eyeloop/venv/bin/python -B scripts/m69r1059_audit.py pins",
+    "/Users/vycdev/eyeloop/venv/bin/python -B scripts/m69r1059_audit.py replay",
+    "/Users/vycdev/eyeloop/venv/bin/python -B scripts/m69r1059_launch.py",
+    "/Users/vycdev/eyeloop/venv/bin/python -B scripts/m69r1059_tail_prepare.py",
+    "/Users/vycdev/eyeloop/venv/bin/python -B scripts/m69r1059_tail_controls.py",
+    "/Users/vycdev/eyeloop/venv/bin/python -B scripts/m69r1059_close.py"
+  ],
+  "regeneration_rule": "Historical committed freeze and generated inputs required. Reproduce numerical calls only in a fresh authorized copy; no-retry guards preserve the single real sweep. Tail production is unsubmitted and never executed in this task. Full manifest excludes itself.",
+  "sha256": "01f34d277268bcb052366f39d03ac53795bcf3be4345f3f5fda2cfd62f624a7c"
+}
