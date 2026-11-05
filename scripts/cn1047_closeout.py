@@ -59,7 +59,7 @@ def recount():
   assert all(flat[i]==cf[i]for i in fixed)and all(cf[i]==pf[flat[i]]for i in mask)
   free=set(range(1027))-fixed-mask;assert sum(flat[i]!=cf[i]for i in free)>=max(1,len(free)//10)and sum(a!=b for a,b in zip(flat,cf))>=30
   null_checks.append(dict(name=c['name'],changed=sum(a!=b for a,b in zip(flat,cf)),free_positions=len(free),status='PASS'))
- write(R/'RECOUNT1047.json',dict(status='PASS',native_calls=len(records),calls_by_binary=dict(counts),keyword_visits=visits,nonfault_emissions=emissions,independently_reencrypted_characters=chars,intentional_fault_emissions=fault_emissions,intentional_fault_physical_failures=fault_bad,preserved_pins=preserved,seal_outputs=seal_count,independent_null_value_checks=null_checks,all_pilot_grades_recomputed=True,details=details))
+ write(R/'RECOUNT1047.json',dict(status='PASS',native_calls=len(records),primary_native_solver_calls=len(records),calls_by_binary=dict(counts),keyword_visits=visits,nonfault_emissions=emissions,independently_reencrypted_characters=chars,intentional_fault_emissions=fault_emissions,intentional_fault_physical_failures=fault_bad,preserved_pins=preserved,seal_outputs=seal_count,independent_null_value_checks=null_checks,all_pilot_grades_recomputed=True,shared_null_builder_calls=8,shared_structure_detector_calls=8,unique_nulls=4,pre_freeze_repeated_null_constructions=4,python_brute_force_sets=12,nominal_complete_oracle_keys=138240,planted_truth_replays=18,planted_truth_reencrypted_characters=18486,counter_scope='63 primary solver streams and their unique emitted witnesses per complete recount pass;8null APIs each include4identical pre-freeze construction repeats after the packet-list TypeError; repeated Python verification is not a new solver trial.',details=details))
  clock('closeout_recount_complete',calls=len(records),emissions=emissions,characters=chars)
 def fold():
  ledger=ROOT/'notes/IDEAS.md';text=ledger.read_text();rows=[]
@@ -76,6 +76,11 @@ def fold():
  ledger.write_text(text);old=read(R/'LEDGER_FOLD1047.json')if(R/'LEDGER_FOLD1047.json').exists()else dict(folded=[]);old['folded']+=rows;old.update(count=len(old['folded']),newly_folded_count=sum(not x.get('already_folded',False)for x in old['folded']),utc=dt.datetime.now(dt.timezone.utc).isoformat(),remaining_pending=len(list((ROOT/'notes/pending').glob('*_IDEAS_ROWS.md'))));write(R/'LEDGER_FOLD1047.json',old);return rows
 def manifest():
  clock('closeout_manifest_start');files=[]
+ build=read(R/'BUILD1047.json');f=read(R/'PILOT_PROTOCOL1047.json');frozen=[]
+ for b in build['builds']:frozen.extend([b['source'],b['binary']])
+ frozen+=f['model_pins']+[f['build'],f['controls']]
+ for x in frozen:assert sha(x['path'])==x['sha256'],('FROZEN_BUILD_OR_MODEL_CHANGED',x['path'])
+ for c in f['calls']:assert sha(c['packet']['path'])==c['packet']['sha256'],('FROZEN_PACKET_CHANGED',c['name'])
  for p in sorted(G.rglob('*')):
   if p.is_file()and p.name!='GENERATED_INVENTORY1047.json':files.append(pin(p))
  inventory=G/'GENERATED_INVENTORY1047.json';write(inventory,files)
@@ -83,6 +88,6 @@ def manifest():
  for x in files:assert sha(x['path'])==x['sha256']
  scripts=list((ROOT/'scripts').glob('cn1047_*.py'))
  for p in scripts:ast.parse(p.read_text())
- write(R/'FINAL_CHECKS1047.json',dict(status='PASS',generated_files=len(files),generated_bytes=sum(x['bytes']for x in files),python_syntax_files=len(scripts),preserved_pin_checks=read(R/'RECOUNT1047.json')['preserved_pins'],no_new_scientific_calls=True))
+ write(R/'FINAL_CHECKS1047.json',dict(status='PASS',generated_files=len(files),generated_bytes=sum(x['bytes']for x in files),python_syntax_files=len(scripts),preserved_pin_checks=read(R/'RECOUNT1047.json')['preserved_pins'],frozen_build_model_protocol_pins=len(frozen),frozen_packet_checks=len(f['calls']),no_new_scientific_calls=True))
  clock('closeout_manifest_complete',files=len(files))
 if __name__=='__main__':{'recount':recount,'fold':fold,'manifest':manifest}[sys.argv[1]]()

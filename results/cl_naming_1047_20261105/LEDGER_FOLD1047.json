@@ -1,5 +1,5 @@
 {
-  "count": 2,
+  "count": 3,
   "folded": [
     {
       "already_folded": false,
@@ -20,9 +20,19 @@
       "policy": "Original labels, limits and hashes preserved; only relative Markdown links rebased from notes/pending to notes.",
       "sha256": "a08116673cdde9fb87be862005823aec49bc055402ac9c691c4b48a1f57eb6da",
       "source_head": "bd746bd7d1513d2d5be8ecb09a1d8ac74c9b46f1"
+    },
+    {
+      "already_folded": false,
+      "bytes": 1524,
+      "content": "The 1015 runner reproduces all puzzle results, but its strict replay control fails because measured times change the raw output hashes, so no new request was written. The 964 handover verdict is ALL_CAP; the 1009 package passes its hash-only readiness check and remains unsubmitted.\n\n|Date/tier/ID|Hypothesis and expected observation|Test|Result and limits|\n|---|---|---|---|\n|2026-11-05 / Tier1 / 1045-1015runner|The frozen3904-call remainder can be run durably without changing the puzzle search.|24historical replays; wrong-cap refusal;180second kill/resume on512gate-null calls versus512uninterrupted.|FAILED_CONTROL:24/24status/key/text/semantic hashes;0/24raw hashes due measured times;8planted keys;8empty nulls;restart passes;0newEye calls;no request.|\n|2026-11-05 / Tier1 / 1045-964handover|Terminal joint-passage search can certify exact synthetic solutions or price its finite UNKNOWNcoverage.|Read-only frozen collector after terminal slot; exact plants and independent nine-body replay required.|ALL_CAP; see per-arm counts, costs and fractions in LONGJOB_HANDOVER_20261105.md.|\n|2026-11-05 / Tier1 / 1045-1009readiness|The offline Finnish package remains hash-identical and ready for a separate authorized submission.|Hash-only75files/42shards, bundle/dependencies/validation receipts;no execution.|READY=True;2079771packaged calls;not submitted.|\n\n[Report](../LONGJOB_HANDOVER_20261105.md); compact receipts: results/longjob_handover_1045_20261105/. No readable Eye text, new gate credit or family exclusion.\n",
+      "git_blob": "0f794ce8ce99dd19f9554278e0ae8cc63a6d28ab",
+      "path": "notes/pending/step1045_IDEAS_ROWS.md",
+      "policy": "Original labels, limits and hashes preserved; only relative Markdown links rebased from notes/pending to notes.",
+      "sha256": "dbb1329a712c4085f30e5050fb2e9e3593c469085390a908bd3ac43bfc084249",
+      "source_head": "91ad4ecb393592c5af493f13fa1b009273686d14"
     }
   ],
-  "newly_folded_count": 2,
+  "newly_folded_count": 3,
   "remaining_pending": 0,
-  "utc": "2026-11-05T04:07:47.936612+00:00"
+  "utc": "2026-11-05T04:28:42.761682+00:00"
 }

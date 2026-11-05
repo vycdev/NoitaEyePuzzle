@@ -1,3 +1,25 @@
+<!-- BEGIN_DAILY_STEP1047 -->
+## Daily summary — November 5, 2026, step 1047
+
+We tested two stronger ways to assign names to the cards in invented puzzle messages while supplying the correct short keyword.
+The original search recovered 0 of six test texts, the method sharing progress among several searches recovered 1, and the method keeping promising partial answers recovered 0 under the same five-minute positive budgets.
+On the four texts with only sixteen opening letters in each of two messages, the three searches recovered 0, 0, and 0 texts respectively.
+Neither new method met all of the required recovery checks, so the full keyword search, fresh recovery test and puzzle decode request were stopped.
+No readable puzzle text appeared, and the next useful test is to measure how many additional correct card names make these invented-message searches work.
+<!-- END_DAILY_STEP1047 -->
+
+<!-- BEGIN_STEP1047 -->
+## Step 1047 — Stronger CL card naming
+
+|Date/tier/ID|Hypothesis, expected observation and concrete test|Result and limits|
+|---|---|---|
+|2026-11-05 / Tier 1 / 1047-CL-REPLICA|Serial12replica exchange may escape the naming wall with the true CL keyword supplied. Freeze unchanged6depth+order5logP and compare300seconds on4English short32+2Finnish capped exposed plants against1031; require2extra owner passes and3/4short32.|UNCLEAR / NAMING_NO_GAIN: A 1/6owner passes, 0/4short32, gain +1;1031 0/6and0/4. Four30second structural nulls per arm emit 0 texts; capped no-output negatives UNKNOWN for exclusion. All30pilot streams sealed before grading; no fresh owner gate credit.|
+|2026-11-05 / Tier 1 / 1047-CL-BEAM|Exact MRV/frontier propagation and a language-guided bounded beam over partial free names may outperform whole-permutation search under identical positive budgets and the same owner-rule pilot.|UNCLEAR / NAMING_NO_GAIN: B 0/6owner passes, 0/4short32, gain +0;0null emissions.12complete reduced sets per arm,4full-size supplied-key emissions,3sensitive faults and exact150804-evaluation one-replica reduction pass. Beam pruning/search caps exclude no cipher family. Stage3ladder0calls; fresh gate0plants/0calls; Eye0reads/hashes/fits; executable request withheld.|
+
+[Report](CL_NAMING_20261105.md); [pilot and seal](../results/cl_naming_1047_20261105/PILOT1047.json); [controls](../results/cl_naming_1047_20261105/CONTROLS1047.json); [recount](../results/cl_naming_1047_20261105/RECOUNT1047.json); [handoffs](../results/cl_naming_1047_20261105/LEDGER_FOLD1047.json).
+
+NEXT: Measure the extra true card-name information needed to recover fresh one-root CL plants, using a frozen name-reveal ladder and matched synthetic nulls.
+<!-- END_STEP1047 -->
 <!-- BEGIN_DAILY_STEP1041 -->
 ## Daily summary — November 5, 2026, step 1041
 
@@ -23612,3 +23634,17 @@ The card-return prior tested every CL keyword and A4 root, using sealed syntheti
 Report: notes/ROOT_PRIOR_20261105.md. Compact receipts: results/root_prior_1048_20261105/. No owner-gate credit, Eye decoding, cipher SIGNAL or Tier2 promotion. 1045/1047 reservation audit is forbidden, so freshness certification has that explicit gap. Initial filename-only results inventory is disclosed; no forbidden content read.
 
 NEXT: Power-test a joint consecutive-return-gap root prior on fresh synthetic CL messages, with the source and ranking frozen before a new pilot.
+
+
+<!-- BEGIN_FOLD1047_step1045_IDEAS_ROWS -->
+## Folded lane handoff — step1045_IDEAS_ROWS
+
+The 1015 runner reproduces all puzzle results, but its strict replay control fails because measured times change the raw output hashes, so no new request was written. The 964 handover verdict is ALL_CAP; the 1009 package passes its hash-only readiness check and remains unsubmitted.
+
+|Date/tier/ID|Hypothesis and expected observation|Test|Result and limits|
+|---|---|---|---|
+|2026-11-05 / Tier1 / 1045-1015runner|The frozen3904-call remainder can be run durably without changing the puzzle search.|24historical replays; wrong-cap refusal;180second kill/resume on512gate-null calls versus512uninterrupted.|FAILED_CONTROL:24/24status/key/text/semantic hashes;0/24raw hashes due measured times;8planted keys;8empty nulls;restart passes;0newEye calls;no request.|
+|2026-11-05 / Tier1 / 1045-964handover|Terminal joint-passage search can certify exact synthetic solutions or price its finite UNKNOWNcoverage.|Read-only frozen collector after terminal slot; exact plants and independent nine-body replay required.|ALL_CAP; see per-arm counts, costs and fractions in LONGJOB_HANDOVER_20261105.md.|
+|2026-11-05 / Tier1 / 1045-1009readiness|The offline Finnish package remains hash-identical and ready for a separate authorized submission.|Hash-only75files/42shards, bundle/dependencies/validation receipts;no execution.|READY=True;2079771packaged calls;not submitted.|
+
+[Report](LONGJOB_HANDOVER_20261105.md); compact receipts: results/longjob_handover_1045_20261105/. No readable Eye text, new gate credit or family exclusion.
