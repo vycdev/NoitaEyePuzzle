@@ -2,7 +2,7 @@
 
 No readable Eye text appeared.
 
-Start: **2026-11-05T04:34:26+00:00**. Checkpoint: **2026-11-05T05:02:22.552198+00:00**, 1676.6 measured awake seconds. The limits are three awake hours and 120 machine minutes, including 20 for closeout. UTC elapsed measures awake time under the supplied never-sleeps premise. Blocking scheduler waits use no numerical worker. Controls use at most two numerical children in total while the slot is empty; local work drops to one once a job is accepted. Long-job worker costs belong to its separately authorized cap.
+Start: **2026-11-05T04:34:26+00:00**. Checkpoint: **2026-11-05T05:35:46.225016+00:00**, 3680.2 measured awake seconds. The limits are three awake hours and 120 machine minutes, including 20 for closeout. UTC elapsed measures awake time under the supplied never-sleeps premise. Blocking scheduler waits use no numerical worker. Controls use at most two numerical children in total while the slot is empty; local work drops to one once a job is accepted. Long-job worker costs belong to its separately authorized cap.
 
 Stage 0: all **35** historical pin checks and **75** hash-only 1009 package checks pass. The runner, engine, menus, sealed Eye packet, frozen protocol, gate admission, null certificates and package payloads match. The previous slot was expired. No joint964 result was reopened. PIPELINE_CERT1010 and its pin receipts are additionally hashed. PINS1050 records the exact input and output scope. The 1009 payloads are hash-only; its request/certificate metadata and runner source were read to preserve the unchanged submission contract.
 
@@ -22,7 +22,7 @@ The pending menu is unchanged: **3,904 calls**; TT_A27 has 1,140 (940 D1, 200 D2
 
 1015 is **not collected in this checkpoint**. The next lane-3 step collects its terminal output; no pending/running outcome or readable passage is inferred.
 
-Latest slot observation (2026-11-05T05:00:52.950540+00:00): `long job: tt1015_remainder_1050 running, accepted 11-05 04:56Z, cap 34.0 h, log ~/eyeloop/longjob/job.log`.
+Latest slot observation (2026-11-05T05:30:54.706787+00:00): `long job: tt1015_remainder_1050 running, accepted 11-05 04:56Z, cap 34.0 h, log ~/eyeloop/longjob/job.log`.
 
 All status checks are in SLOT1050. All request writes are copied in REQUEST1050; no unaccepted request is overwritten. Control bulk and per-row timing values stay ignored and hashed in GENERATED_MANIFEST1050. No shared ledger, README, AGENTS or research-map file is edited. The required two-sentence summary and Tier 1 row are in `notes/pending/step1050_IDEAS_ROWS.md`.
 

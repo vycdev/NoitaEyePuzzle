@@ -51,6 +51,10 @@ def main():
     assert len(jobs)==3904
     groups=collections.defaultdict(collections.Counter)
     manifest=[]; candidates=[]; independent=[]; completed=set(); attempts=0; interrupted=0
+    timing_path=OUT/'generated/COLLECTED_TIMINGS1015.jsonl'
+    timing_path.parent.mkdir(parents=True,exist_ok=True)
+    timing_path.write_text('')
+    timing_rows=0
     for index,job in enumerate(jobs):
         path=SOURCE/'calls'/f'{index:06d}.json'
         entry=menus[job['arm']][job['kind']][job['index']]
@@ -63,6 +67,11 @@ def main():
             A,act,acr=parse(ip)
             assert A==job['A'] and act==ct and acr==crib
             rows=raw_rows(op)
+            removed=split(rows)[1]
+            with timing_path.open('a') as timing_file:
+                timing_file.write(json.dumps(dict(call=job['name'],attempt=start.name,
+                    removed_measurements=removed),separators=(',',':'))+'\n')
+            timing_rows+=len(removed)
             interrupted+=not(rows and rows[-1].get('summary'))
             for number,h in enumerate(row for row in rows if 'q' in row):
                 assert sorted(h['q'])==list(range(83)) and len(h['w'])==4
@@ -114,6 +123,9 @@ def main():
         keys=sum(g['keys'] for g in groups.values()),emitted_including_partial=len(candidates),
         candidates_sha256=sha(OUT/'generated/CANDIDATES1015.json'),
         candidates_path=str((OUT/'generated/CANDIDATES1015.json').relative_to(ROOT)),
+        removed_timings_path=str(timing_path.relative_to(ROOT)),
+        removed_timings_sha256=sha(timing_path),
+        removed_timing_rows=timing_rows,
         eye_parent_nulls=dict(calls=800,exhaustive_empty=800,new_calls=0,
                              receipt_sha256=sha(OUT/'HISTORICAL_NULLS1050.json')),
         decoy_keys=sum(g['keys'] for k,g in groups.items() if not k.endswith(':real')),
