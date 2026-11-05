@@ -35,8 +35,12 @@ def recount():
  clock('closeout_recount_complete',packets=packets,reduced_root_decisions=words,represented_raw_root_decisions=raw,rechecks=sum(c['comparisons']for c in checks))
  return rows,checks,anatomy
 
-def finish():
- rows,checks,anatomy=recount()
+def finish(reuse=False):
+ if reuse:
+  saved=read(R/'RECOUNT1046.json');assert saved['status']=='PASS' and not saved['unresolved']
+  rows=saved['rows'];checks=read(R/'RECHECK1046.json')['frames'];anatomy=read(R/'ANATOMY1046.json')['rows']
+  clock('closeout_resume_after_pending_directory_repair')
+ else:rows,checks,anatomy=recount()
  from lf1046_report import report
  report()
  pending=[
@@ -46,6 +50,7 @@ def finish():
  for r in rows:
   ar=next(z for z in anatomy if z['A']==r['A'] and z['frame']==r['frame'] and z['kind']=='Eye')
   pending.append(f"| 1 | step1046_A{r['A']}_{r['frame']} | The transported frozen crib is legal after a common {r['frame'][-1]}-symbol leader. | 12 complete tiny sets per framing; four-parent power pilot; nulls first; independent 50+50 rechecks. | NOTHING / LEGALITY_EMPTY; no SIGNAL or recovery credit. | Eye 0/{r['entries']}; null 0/0/0/0; p=1; {ar['verdict']}; no caps. | [Leader report](../LEADER_FRAME_20261105.md) |")
+ (ROOT/'notes/pending').mkdir(parents=True,exist_ok=True)
  (ROOT/'notes/pending/step1046_IDEAS_ROWS.md').write_text('\n'.join(pending)+'\n')
  calls=[json.loads(line)for line in (G/'CALLS1046.jsonl').read_text().splitlines()]
  elapsed=(dt.datetime.now(dt.timezone.utc)-START).total_seconds()
@@ -54,4 +59,4 @@ def finish():
  write(R/'GENERATED_MANIFEST1046.json',dict(status='COMPLETE',files=manifest,total_bytes=sum(p['bytes']for p in manifest),regeneration='See notes/LEADER_FRAME_20261105.md and scripts/lf1046_*. Exact inputs, seeds and per-call input/output hashes are retained.',scope='Task-owned ignored output artifacts only; no new scientific payload analysis, private fixture or protected job scan.'))
  clock('closeout_complete',awake_minutes=(dt.datetime.now(dt.timezone.utc)-START).total_seconds()/60)
  checkpoint('complete both leader-frame arms, rechecks and no-admission closeout')
-if __name__=='__main__':finish()
+if __name__=='__main__':finish('--resume-closeout' in sys.argv)
