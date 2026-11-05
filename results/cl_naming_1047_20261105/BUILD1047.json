@@ -1,0 +1,35 @@
+{
+  "arm_A": "12 serial replicas geometrically spaced .4..12; symmetric uniform free-card swaps; alternating nearest-neighbor exchanges every32sweeps; independent100000evaluations/replica random restarts; temperature travels with slot, naming and score exchange together",
+  "arm_B": "MRV shared-frontier domains; exact named-card propagation and singleton bindings; beam widths256/1024/4096/4096 cyclic restarts; score6*depth+logP plus Gumbel priority jitter0/.5/1/2; crib-forced names retained; no language acceptance; bounded beam omissions UNKNOWN",
+  "builds": [
+    {
+      "binary": {
+        "bytes": 153416,
+        "path": "/Users/vycdev/code/NoitaEyePuzzle/results/cl_naming_1047_20261105/generated/naming",
+        "sha256": "d1445338e0eac24d37ad197144ff0430f3abc7c219f26cb019b6b62a2eb4d33a"
+      },
+      "source": {
+        "bytes": 25164,
+        "path": "/Users/vycdev/code/NoitaEyePuzzle/scripts/cn1047_naming.cpp",
+        "sha256": "e45f1ce53d91667288200e27fdb302202fb575ce1a04dfac049219c194c14eed"
+      }
+    },
+    {
+      "binary": {
+        "bytes": 115752,
+        "path": "/Users/vycdev/code/NoitaEyePuzzle/results/cl_naming_1047_20261105/generated/baseline",
+        "sha256": "a882a56097197a83c4c7b00b8c564ef48ff0f5bb2d79b9ef5f966b9f2d8cad38"
+      },
+      "source": {
+        "bytes": 16832,
+        "path": "/Users/vycdev/code/NoitaEyePuzzle/scripts/fcl1041_portfolio.cpp",
+        "sha256": "034c3105661a9294f1ad7011ee0f234a7ecd69289770f167fcf92911eb4589e4"
+      }
+    }
+  ],
+  "fitness": "unchanged6*depth+order5logP",
+  "reduction": "one replica with exchanges off calls unchanged1031one-root anneal including RNG/evaluation path",
+  "status": "BUILT_BEFORE_CONTROLS_AND_PILOT",
+  "threads": 1,
+  "workers": 1
+}
