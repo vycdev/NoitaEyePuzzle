@@ -1,0 +1,79 @@
+{
+  "latent_guard_positive_and_negative": true,
+  "passed": true,
+  "rows": [
+    {
+      "binary": {
+        "bytes": 82408,
+        "path": "generated/jp1088/solver",
+        "sha256": "a4b70bb177b08e2f340a108f8c684162fa7b897fd5e047a3710db20764c08cfe"
+      },
+      "call": {
+        "cap_seconds": 60,
+        "input": {
+          "bytes": 62662,
+          "path": "generated/jp1088/control/final_soft_witness_0.input.json",
+          "sha256": "b44748659e32c98d2d9fdfeb3ec2421caec7594a60681516f99ef7f3768d9c6f"
+        },
+        "kind": "control",
+        "name": "final_soft_witness_0",
+        "output": {
+          "bytes": 20122,
+          "path": "generated/jp1088/control/final_soft_witness_0.output.json",
+          "sha256": "93eff9253850fae0e0c6185180e25e772d250501a3429706fc87bf248bb46062"
+        },
+        "sealed_utc": "2026-11-05T22:38:41.421088+00:00",
+        "seconds": 1.768615500011947
+      },
+      "name": "final_soft_witness_0",
+      "status": "PASS"
+    },
+    {
+      "binary": {
+        "bytes": 82408,
+        "path": "generated/jp1088/solver",
+        "sha256": "a4b70bb177b08e2f340a108f8c684162fa7b897fd5e047a3710db20764c08cfe"
+      },
+      "call": {
+        "cap_seconds": 60,
+        "input": {
+          "bytes": 62670,
+          "path": "generated/jp1088/control/final_soft_witness_1.input.json",
+          "sha256": "889f325c8acd41da54ef0573dd9e919ab9f862036820ce65d264ccdd1379946c"
+        },
+        "kind": "control",
+        "name": "final_soft_witness_1",
+        "output": {
+          "bytes": 20140,
+          "path": "generated/jp1088/control/final_soft_witness_1.output.json",
+          "sha256": "3bf5920d95fad3e4985fcbfd2d696471951c7aad54392840fd932e07c4785950"
+        },
+        "sealed_utc": "2026-11-05T22:38:42.980780+00:00",
+        "seconds": 1.528051208006218
+      },
+      "name": "final_soft_witness_1",
+      "status": "PASS"
+    },
+    {
+      "expected": "SAT",
+      "name": "latent_small_0",
+      "output": {
+        "bytes": 2688,
+        "path": "generated/jp1088/control/latent_small_0.output.json",
+        "sha256": "43155e0995c84a057ff87bf1f2339285e80d4bbeccc8568fc08af329eec53a71"
+      },
+      "status": "PASS"
+    },
+    {
+      "expected": "UNSAT",
+      "name": "latent_small_1",
+      "output": {
+        "bytes": 1167,
+        "path": "generated/jp1088/control/latent_small_1.output.json",
+        "sha256": "f0a8e12e4e08aeab3cfa1cf54e6fd266c2e53d97ff3128e41decc913cc19cb16"
+      },
+      "status": "PASS"
+    }
+  ],
+  "soft_passage_is_not_a_constraint": true
+}

@@ -1,0 +1,67 @@
+{
+  "live_tree_never_read": true,
+  "nonterminal_preaccess_refusal": true,
+  "passed": true,
+  "rows": [
+    {
+      "grade": "EYE_EMPTY",
+      "name": "complete",
+      "remaining": 0,
+      "status": "PASS"
+    },
+    {
+      "grade": "EYE_PARTIAL",
+      "name": "partial_two_half",
+      "remaining": 120,
+      "status": "PASS"
+    },
+    {
+      "error": "RANGE_GAP_OR_OVERLAP",
+      "name": "gap",
+      "status": "PASS_CAUGHT"
+    },
+    {
+      "error": "RANGE_GAP_OR_OVERLAP",
+      "name": "overlap",
+      "status": "PASS_CAUGHT"
+    },
+    {
+      "error": "MISSING_NULL_SEAL",
+      "name": "missing_seal",
+      "status": "PASS_CAUGHT"
+    },
+    {
+      "grade": "KEY",
+      "name": "key_in_chunk",
+      "remaining": 0,
+      "status": "PASS"
+    },
+    {
+      "error": "REFUSE_NONTERMINAL_OR_WRONG_JOB",
+      "name": "nonterminal",
+      "status": "PASS_CAUGHT"
+    },
+    {
+      "error": "RESULT_REMAINDER",
+      "name": "bad_result",
+      "status": "PASS_CAUGHT"
+    },
+    {
+      "error": "('RETAINED_PREFIX_CHANGED', 'M69-03/eye0/chunk_0000000000.json')",
+      "name": "retained_changed",
+      "status": "PASS_CAUGHT"
+    },
+    {
+      "error": "NULL_CHRONOLOGY",
+      "name": "null_order",
+      "status": "PASS_CAUGHT"
+    },
+    {
+      "grade": "KEY",
+      "name": "key_sealed",
+      "remaining": 0,
+      "status": "PASS"
+    }
+  ],
+  "source_unchanged": true
+}

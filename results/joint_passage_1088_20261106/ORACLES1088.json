@@ -1,0 +1,98 @@
+{
+  "matching": {
+    "cases": 48,
+    "exhaustive_matchings": 540,
+    "passed": true,
+    "results": {
+      "bytes": 1057,
+      "path": "generated/jp1088/matching_results.txt",
+      "sha256": "ef02e69222f697fd6709e4d8f003bc37944d3411e7ac2ba8da74bc1a6bc6c1f8"
+    },
+    "source": {
+      "bytes": 591,
+      "path": "scripts/jp1088_match_oracle.cpp",
+      "sha256": "c90e70b1a8cca9b6a96db171ff330b9a3992daca9c69e712e7f4f4f2c73f1630"
+    },
+    "tests": {
+      "bytes": 11643,
+      "path": "generated/jp1088/matching_tests.json",
+      "sha256": "ddff3909b3b0c21ce4ea3b9076347091e68c70b1cdccd94567f6c8ac9364947c"
+    }
+  },
+  "meaning": "Independent exhaustive legal-key decoding vs CP-SAT latent plaintext class sets, with and without guarded passage transport. Native exact matching support separately exhaustively checked. Full-size witness controls test the production graph fork.",
+  "passed": true,
+  "reduced_deck": {
+    "A": 2,
+    "K": 1,
+    "N": 5,
+    "cases": [
+      {
+        "baseline": {
+          "seconds": 1.7351102500106208,
+          "solver_calls": 2,
+          "transport_constraints": 0
+        },
+        "case": 0,
+        "class_set_sha256": "21f8fb4b76e45bb9a3879d24852f6e52a3dc41a065347e16ba937be0d4d03e3f",
+        "legal_keys": 5,
+        "plaintext_classes": 1,
+        "transport": {
+          "seconds": 0.6677015000022948,
+          "solver_calls": 2,
+          "transport_constraints": 3
+        }
+      },
+      {
+        "baseline": {
+          "seconds": 1.1191285829991102,
+          "solver_calls": 2,
+          "transport_constraints": 0
+        },
+        "case": 1,
+        "class_set_sha256": "edba2c8f5ea00d7cdc4496f0a8924d60158705d03b2908f183e8e06aa9baba0d",
+        "legal_keys": 5,
+        "plaintext_classes": 1,
+        "transport": {
+          "seconds": 1.122886415978428,
+          "solver_calls": 2,
+          "transport_constraints": 4
+        }
+      },
+      {
+        "baseline": {
+          "seconds": 0.6921018749999348,
+          "solver_calls": 2,
+          "transport_constraints": 0
+        },
+        "case": 2,
+        "class_set_sha256": "eab833a90d1d81bcd6f3a60d507f15d24c279cc1086653e3a9194d6991c849c3",
+        "legal_keys": 5,
+        "plaintext_classes": 1,
+        "transport": {
+          "seconds": 0.6995015419961419,
+          "solver_calls": 2,
+          "transport_constraints": 4
+        }
+      },
+      {
+        "baseline": {
+          "seconds": 0.22099129197886214,
+          "solver_calls": 1,
+          "transport_constraints": 0
+        },
+        "case": 3,
+        "class_set_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "legal_keys": 0,
+        "plaintext_classes": 0,
+        "transport": {
+          "seconds": 0.22261933298432268,
+          "solver_calls": 1,
+          "transport_constraints": 0
+        }
+      }
+    ],
+    "initial_decks": 120,
+    "legal_keys_per_case": 10800,
+    "legal_layouts": 90
+  }
+}

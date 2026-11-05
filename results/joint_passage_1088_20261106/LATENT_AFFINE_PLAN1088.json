@@ -1,0 +1,102 @@
+{
+  "amendment": "Original KL affine-deck prior is carried into P2/P0, alongside the unrestricted-deck240-second rungs. The formulation/solver/framing stay unchanged. These four supplementary calls use the full1200-second ceiling; their budget and inputs freeze before the first latent call. K outcomes motivated this additional fair comparison; it is not a new formulation, a regrade or an owner gate.",
+  "before_any_latent_call": true,
+  "cap_seconds": 1200,
+  "code_freeze": {
+    "bytes": 4485,
+    "path": "results/joint_passage_1088_20261106/CODE_FREEZE1088.json",
+    "sha256": "f000287743b3463fcd5c3e4809185934783fcf2cc0972d00a5d908d5bc34ab03"
+  },
+  "maximum_additional_seconds": 4800,
+  "program": {
+    "bytes": 3332,
+    "path": "scripts/jp1088_extend.py",
+    "sha256": "4d154f199d39d1960e6669114aaccc8b4c3178ac3a060e479c4cf16318aab6fb"
+  },
+  "rows": [
+    {
+      "answer": "results/joint_long_964_20261103/generated/answers/plant0.json",
+      "arm": "P2_KL_plant0",
+      "cap_seconds": 1200,
+      "cube": {
+        "depth": 0,
+        "origin": 36,
+        "path": []
+      },
+      "historical_status": "NEW",
+      "id": "P2_KL_plant0",
+      "input": {
+        "bytes": 25273,
+        "path": "generated/jp1088/affine_benchmark_inputs/P2_KL_plant0.json",
+        "sha256": "241e49a0a9390c29ba47c28e7bf574b8129cce690db1fa302caea0b46446b2a4"
+      },
+      "null": false,
+      "rung": "P2_KL",
+      "true_cube": true
+    },
+    {
+      "answer": "results/joint_long_964_20261103/generated/answers/plant1.json",
+      "arm": "P2_KL_plant1",
+      "cap_seconds": 1200,
+      "cube": {
+        "depth": 0,
+        "origin": 70,
+        "path": []
+      },
+      "historical_status": "NEW",
+      "id": "P2_KL_plant1",
+      "input": {
+        "bytes": 25260,
+        "path": "generated/jp1088/affine_benchmark_inputs/P2_KL_plant1.json",
+        "sha256": "758964ee599ba749dbbe63cc4aa5e38c215685ebefe34db4f36b2db285b4765a"
+      },
+      "null": false,
+      "rung": "P2_KL",
+      "true_cube": true
+    },
+    {
+      "answer": "results/joint_long_964_20261103/generated/answers/plant0.json",
+      "arm": "P0_KL_plant0",
+      "cap_seconds": 1200,
+      "cube": {
+        "depth": 0,
+        "origin": 36,
+        "path": []
+      },
+      "historical_status": "NEW",
+      "id": "P0_KL_plant0",
+      "input": {
+        "bytes": 25382,
+        "path": "generated/jp1088/affine_benchmark_inputs/P0_KL_plant0.json",
+        "sha256": "a42f13d3c37aa0e5af5a940d6737b9fc828a9ca06064a75dc3020a1c54570f7d"
+      },
+      "null": false,
+      "rung": "P0_KL",
+      "true_cube": true
+    },
+    {
+      "answer": "results/joint_long_964_20261103/generated/answers/plant1.json",
+      "arm": "P0_KL_plant1",
+      "cap_seconds": 1200,
+      "cube": {
+        "depth": 0,
+        "origin": 70,
+        "path": []
+      },
+      "historical_status": "NEW",
+      "id": "P0_KL_plant1",
+      "input": {
+        "bytes": 25371,
+        "path": "generated/jp1088/affine_benchmark_inputs/P0_KL_plant1.json",
+        "sha256": "940b45c2b56d123bdec9630e0e95a21b21ccaef79e48efd2426f212ab30a7c66"
+      },
+      "null": false,
+      "rung": "P0_KL",
+      "true_cube": true
+    }
+  ],
+  "source_scope": "Historical exposed964 plants only; no fresh source/solver tuning, no claim of blind replication. No completed call is repeated.",
+  "success": "Two true cubes recovered>=98%with certified legal all-body equivalence, plus at least half of matching formerlyUNKNOWN origin cubes closed, before any long-job draft. If only true cubes are tested, no complete-grid BEATS_CAP claim.",
+  "utc": "2026-11-05T22:54:35.211783+00:00",
+  "workers": 1
+}

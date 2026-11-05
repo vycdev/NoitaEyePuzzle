@@ -1,0 +1,38 @@
+{
+  "command": [
+    "/Users/vycdev/eyeloop/venv/bin/python",
+    "-B",
+    "scripts/jp1088_collect.py",
+    "--base",
+    "<terminal-job-repository>/results/m69_queue_1082/generated",
+    "--output",
+    "generated/jp1088/terminal_collection/COLLECTED.json"
+  ],
+  "files": [
+    {
+      "bytes": 11680,
+      "path": "scripts/jp1088_collect.py",
+      "sha256": "b26b9494757507c10a4cdf27b1200e3cd79a0ad3803bf74696374a0050ce2cf3"
+    },
+    {
+      "bytes": 3011,
+      "path": "scripts/jp1088_common.py",
+      "sha256": "2c32f7a250b56182fb6e87f3cd103e3c47e4c71761ca09424772824a2a794a79"
+    },
+    {
+      "bytes": 6600,
+      "path": "results/joint_passage_1088_20261106/COLLECT_PLAN1088.json",
+      "sha256": "0624c7435b867cc15b14387d51f921091846cd0189c459a04f25107b936e272e"
+    },
+    {
+      "bytes": 1404,
+      "path": "results/joint_passage_1088_20261106/COLLECT_FIXTURES1088.json",
+      "sha256": "013031e312d8640ac47102fa5316f926576e3a391bf555e5162461774502b400"
+    }
+  ],
+  "fixture_cases": 11,
+  "guard": "Only runner status finished/failed/expired for exact m69_queue_1082, checked before source access. No job collector/driver import. Never run while live.",
+  "key_recovery": "Missing seal reconstructed in owned output from a saved key chunk; source remains read-only.",
+  "live_tree_access": false,
+  "status": "READY_TERMINAL_ONLY_NOT_RUN_ON_LIVE_TREE"
+}
