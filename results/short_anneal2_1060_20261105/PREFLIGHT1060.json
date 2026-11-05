@@ -1,0 +1,5 @@
+{
+  "issue": "Initial concurrent control price call reached a missing task-local model before source preparation copied it; nativeifstream tellg produced bad_alloc.",
+  "correction": "Copy pinned model before controls; assert model exists before every call. All controls rerun before freeze or plants.",
+  "exposed_plants": 0
+}

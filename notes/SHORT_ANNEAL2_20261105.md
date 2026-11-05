@@ -1,0 +1,13 @@
+# Direct short-rule mechanism and naming annealing — step 1060
+
+Owner/orchestrator direction, lane 2. Conservative start **2026-11-05T07:53:50Z**, maximum 210 awake minutes and 200 conservatively charged machine minutes, including 20 reserved for closeout. At most two numerical workers with one library thread each. No Eye file is read or hashed before an admitted Stage 5.
+
+The task repairs the search schedule for L1 and T1 while preserving step 1055's physical rules, canonical domains, scorer, pinned order-four table, corrected 1040 English natural-fork source prior, and exact emitter. Direct proposals change one mechanism digit or swap two naming destinations. Crib/shared-opening inconsistencies incur fitness penalties rather than blocking initialization. Eight timed restarts replace the unreachable 100,000-proposal restart; the geometric temperature endpoints remain 8 and 0.4, with a complete cycle within each time slice.
+
+Freshness uses committed safe metadata for steps 1004 and 1006–1059 across available clone heads and fetched origin/main. The 1009 long job and other protected namespaces are excluded before reads. Only reservation metadata is read for the running 1057/1059 tasks. Missing metadata coverage is explicitly recorded rather than treated as a freshness guarantee. Exposed 1055 books PG75411/74886/37908/72157 cannot supply fresh plants. Gate books are carried forward only if no other metadata reservation collides and 1055 left them unplanted; otherwise a separate fresh pool is used.
+
+All new natural-source, key, search, perturbation and null streams use 1060xxxxxx seeds. Identical replay of the 1055 reduced, supplied-key and fault controls retains their original seeds. Source preparation and freeze are pushed before any fresh plant. Source/key answers remain separate from native solver packets; sealing is procedural within one executor and is not OS-enforced blinding. Reachability explicitly supplies a perturbed planted key and earns no unknown-key recovery credit.
+
+An initial concurrent price call found its task-local model absent and terminated before any plant. The unchanged pinned model was copied, a pre-call existence assertion was added, and all controls were restarted. Details are retained in PREFLIGHT1060.json.
+
+Only task-owned scripts, receipts, this report, and notes/pending/step1060_IDEAS_ROWS.md are changed. Shared ledgers, map files, other pending files, protected jobs, and other clones are not written. No system settings, power/event logs, game/save/login data, private fixture, historical Eye answers, or external research posts are accessed.
