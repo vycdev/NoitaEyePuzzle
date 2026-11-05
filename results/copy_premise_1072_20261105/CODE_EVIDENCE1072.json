@@ -1,0 +1,621 @@
+{
+  "actual_eye_passages": {
+    "bytes": 4100,
+    "path": "/Users/vycdev/code/NoitaEyePuzzle-lane3/results/copy_premise_1072_20261105/MAPS1072.json",
+    "sha256": "df4bbee0a3c61d29cb8406ecb0bd8b05972eb57849d890cde7e912c425c6afc4"
+  },
+  "code": [
+    {
+      "file": {
+        "bytes": 7509,
+        "path": "/Users/vycdev/code/NoitaEyePuzzle-lane3/scripts/m69c_989_menu.cpp",
+        "sha256": "4132c20c84124f53b0eb80528063fa7c740214b7b5484976dd1e4590c0a9c2bd"
+      },
+      "lines": [
+        {
+          "line": 29,
+          "text": "  for(int i=82;i>0;i--){int j=parent.below(i+1);swap(deck[i],deck[j]);if(check){for(int t=0;t<(leading?1:4);t++)if(deck[i]==check[t]&&bank[(i-t+83)%83]<0){rejected=true;return;}}}"
+        },
+        {
+          "line": 30,
+          "text": "  if(check)for(int t=0;t<(leading?1:4);t++)if(deck[0]==check[t]&&bank[(83-t)%83]<0){rejected=true;return;}"
+        },
+        {
+          "line": 42,
+          "text": "  for(int b=0;b<9;b++){"
+        },
+        {
+          "line": 47,
+          "text": "    if(decoding){int v=bank[location[a]];if(v<0)return depth;a=mod(v-shift,27);output[offset+t]=a;}"
+        },
+        {
+          "line": 63,
+          "text": "  if(depth==1027){if(count<(uint64_t)capacity)hits[count]=uint32_t(s);count++;if(count>(uint64_t)capacity){s++;break;}}"
+        },
+        {
+          "line": 94,
+          "text": "  if(depth==1027){if(count<(uint64_t)capacity)hits[count]=uint32_t(s);count++;if(count>(uint64_t)capacity){s++;break;}}"
+        }
+      ]
+    },
+    {
+      "file": {
+        "bytes": 10327,
+        "path": "/Users/vycdev/code/NoitaEyePuzzle-lane3/scripts/m69c_989_run.py",
+        "sha256": "e6461c73a662f1dcfb8822d9c0135c2277e67e30d57b9459d65f291202adfea4"
+      },
+      "lines": [
+        {
+          "line": 6,
+          "text": "from m69c_989_nulls import null904"
+        },
+        {
+          "line": 26,
+          "text": "  src=S.packet('A27',bid,989200000+100*qi+i);idx=random.Random(989210000+100*qi+i).randrange(*q['domain']);seed=key(q,idx);ct=V.codec(j,seed,src['plaintext']);f=V.facts(ct,src);assert f['shifted_copies']==18 and f['opening_forks']==36;assert V.provenance(src)==1027;assert e.codec(j,idx,src['plaintext'])==ct and e.tables(j,idx)==V.tables(j,seed)"
+        },
+        {
+          "line": 30,
+          "text": "   ns=989230000+100*qi+2*i+k;nul,cert=null904(ct,ns,src['pairs']);assert nul is not None,('NULL_BUILD_BLOCKED',q['id'],i,k,cert);ind=certificate(ct,nul,cert['permutation'],extra_pairs=src['pairs']);assert ind['label']=='NULL_CERTIFIED';nn=f'{name}_null{k}';write(G/'inputs'/f'{nn}.json',dict(proposal=j,proposal_id=q['id'],mode=q['mode'],ciphertext=nul,ranges=rr));names.append(nn);certs.append(dict(name=nn,plant=name,seed=ns,production=cert,independent=ind,pairs=src['pairs']))"
+        },
+        {
+          "line": 40,
+          "text": "  if 'null'in n:nullok &= out['complete']and not out['hits'];continue"
+        },
+        {
+          "line": 42,
+          "text": "  for idx in out['hits']:"
+        },
+        {
+          "line": 44,
+          "text": "  ok=out['complete'] and out['hits']==[ans['seed']]and checks[0]['correct']==1027"
+        },
+        {
+          "line": 45,
+          "text": "  grades.append(dict(name=n,seed=ans['seed'],effective_seed=ans['effective_seed'],hits=out['hits'],exact_unique=ok,correct=1027 if ok else max([c['correct']for c in checks],default=0),candidate_checks=checks,facts=inp['facts']))"
+        },
+        {
+          "line": 63,
+          "text": " raw=(ROOT/'data/derived/messages.json').read_bytes();assert hashlib.sha256(raw).hexdigest()==fr['raw_sha256'];data=json.loads(raw)['messages'];names=['east1','west1','east2','west2','east3','west3','east4','west4','east5'];ct=[data[n]['values'][1:]for n in names];validate_framing(ct);assert all(a!=b for row in ct for a,b in zip(row,row[1:]));assert set(flatten(ct))==set(range(83));write(G/'EYE_INPUT.json',dict(ciphertext=ct));assert sha(G/'EYE_INPUT.json')==fr['eye_packet_sha256'];write(R/'EYE_INPUT_RECEIPT989.json',dict(raw_sha256=fr['raw_sha256'],framed_sha256=sha(G/'EYE_INPUT.json'),raw_reads=1,opening_forks=36,labels=83,characters=1027,adapter='Exact frozen986/933 dropsc0'))"
+        },
+        {
+          "line": 74,
+          "text": "   ns=989900000+4*qi+i;nul,cert=null904(ct,ns);assert nul is not None;ind=certificate(ct,nul,cert['permutation']);assert ind['label']=='NULL_CERTIFIED';rr=[q['domain']]if q['mode']else ranges(q,random.Random(ns).randrange(*q['domain']),q['W'],0);n=f'eye_{qi:02d}_null{i}';write(G/'inputs'/f'{n}.json',dict(proposal=q['j'],proposal_id=q['id'],mode=q['mode'],ciphertext=nul,ranges=rr));nulls.append(n);certs.append(dict(name=n,seed=ns,production=cert,independent=ind))"
+        }
+      ]
+    },
+    {
+      "file": {
+        "bytes": 3438,
+        "path": "/Users/vycdev/code/NoitaEyePuzzle/scripts/m81_1054_engine.cpp",
+        "sha256": "5a7cca15400450c7b6427f8e102954daa4930af041e0b3036c8ee0245423a0e2"
+      },
+      "lines": [
+        {
+          "line": 14,
+          "text": "bool finalize(int model,int n,int a,const std::array<int,4>&key,const Rows&p,const Rows&c,int fault){"
+        },
+        {
+          "line": 39,
+          "text": "        for(int j=0;j<B;++j){int z=key[3],b=0;"
+        },
+        {
+          "line": 42,
+          "text": "                if(d==0)return;"
+        },
+        {
+          "line": 45,
+          "text": "                if(x>=a)return;"
+        },
+        {
+          "line": 49,
+          "text": "        ++finalized;if(!finalize(model,n,a,key,p,c,fault))return;"
+        },
+        {
+          "line": 66,
+          "text": "    for(size_t i=0;i<keys.size();++i){if(i)std::cout<<\",\";std::cout<<\"[\";for(int j=0;j<4;++j){if(j)std::cout<<\",\";std::cout<<keys[i][j];}std::cout<<\"]\";}"
+        },
+        {
+          "line": 68,
+          "text": "    if(!keys.empty())for(int j=0;j<4;++j){if(j)std::cout<<\",\";std::cout<<best[j];}"
+        }
+      ]
+    },
+    {
+      "file": {
+        "bytes": 7763,
+        "path": "/Users/vycdev/code/NoitaEyePuzzle/scripts/m81_1054_eye.py",
+        "sha256": "8c9cf78e152e237c5a27d4b190a065c85773813c958ad80652c5bc13406faa17"
+      },
+      "lines": [
+        {
+          "line": 37,
+          "text": "    assert [a==b for a,b in zip(cipher[0][:49],cipher[1][:49])]==MASK"
+        },
+        {
+          "line": 38,
+          "text": "    assert all(lcp(cipher[i],cipher[j])==target_lcp(i,j) for i,j in itertools.combinations(range(9),2))"
+        },
+        {
+          "line": 43,
+          "text": "            tick=time.monotonic();child,cert=null(cipher,1054900000+100*m+i)"
+        },
+        {
+          "line": 47,
+          "text": "            negative.append(dict(model=model,case=i,keys=len(output['keys']),call=call,independent=independent,certificate=pin(R/f'EYE_NULL_{model}_{i}_1054.json')))"
+        },
+        {
+          "line": 48,
+          "text": "            print(name,'keys',len(output['keys']),flush=True)"
+        },
+        {
+          "line": 59,
+          "text": "        for key in output['keys']:"
+        },
+        {
+          "line": 61,
+          "text": "        if output['keys']:"
+        }
+      ]
+    },
+    {
+      "file": {
+        "bytes": 5108,
+        "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/scripts/m82_1061_engine.cpp",
+        "sha256": "3cf354741fa37217691b692f5b5275aa820b85feeffc56d2f1933038e9723969"
+      },
+      "lines": [
+        {
+          "line": 11,
+          "text": "bool canonical(int m,int u,int v,int a){"
+        },
+        {
+          "line": 27,
+          "text": "bool finalize(int m,int n,int a,Key key,const Rows&p,const Rows&ct,int fault){"
+        },
+        {
+          "line": 57,
+          "text": "        for(int b=0;b<B;++b){if(b&&fault!=2)init();"
+        },
+        {
+          "line": 61,
+          "text": "                else if(site%3||ch>=a)return;"
+        },
+        {
+          "line": 73,
+          "text": "        ++finals;if(!finalize(m,n,a,key,p,ct,fault))return;"
+        },
+        {
+          "line": 78,
+          "text": "        if(!canonical(m,u,v,a))continue;"
+        }
+      ]
+    },
+    {
+      "file": {
+        "bytes": 8238,
+        "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/scripts/m82_1061_eye.py",
+        "sha256": "59fb3c87323b1170f14fef22520fc231daa4bdfe4fed4334e8ddcb6add455ff9"
+      },
+      "lines": [
+        {
+          "line": 61,
+          "text": "            child,cert=null(cipher,1061900000+100*m+i);cp=R/f'EYE_NULL_{model}_{i}_1061.json';write(cp,cert)"
+        },
+        {
+          "line": 64,
+          "text": "            nulls.append(dict(model=model,case=i,keys=len(out['keys']),readable=sum(features(w['plaintext'])['accepted_v3'] for w in out['witnesses']),primary=call,independent=check,certificate=pin(cp)))"
+        },
+        {
+          "line": 73,
+          "text": "        for w in out['witnesses']:"
+        }
+      ]
+    },
+    {
+      "file": {
+        "bytes": 5108,
+        "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/scripts/ss1062_engine.cpp",
+        "sha256": "3cf354741fa37217691b692f5b5275aa820b85feeffc56d2f1933038e9723969"
+      },
+      "lines": [
+        {
+          "line": 11,
+          "text": "bool canonical(int m,int u,int v,int a){"
+        },
+        {
+          "line": 27,
+          "text": "bool finalize(int m,int n,int a,Key key,const Rows&p,const Rows&ct,int fault){"
+        },
+        {
+          "line": 57,
+          "text": "        for(int b=0;b<B;++b){if(b&&fault!=2)init();"
+        },
+        {
+          "line": 61,
+          "text": "                else if(site%3||ch>=a)return;"
+        },
+        {
+          "line": 73,
+          "text": "        ++finals;if(!finalize(m,n,a,key,p,ct,fault))return;"
+        },
+        {
+          "line": 78,
+          "text": "        if(!canonical(m,u,v,a))continue;"
+        }
+      ]
+    },
+    {
+      "file": {
+        "bytes": 14358,
+        "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/scripts/ss1062_fold.py",
+        "sha256": "0c72ea968a7f717af3cded29775e9a2be857f6722eb2598febde8330514f8f5e"
+      },
+      "lines": [
+        {
+          "line": 27,
+          "text": "        assert out['keys']==expected and out['witnesses']==witnesses,('COMPLETE_WITNESS_MISMATCH',i)"
+        },
+        {
+          "line": 32,
+          "text": "            mutants.append(dict(fault=fault,name=name,case=i,caught=out['keys']!=expected or out['witnesses']!=witnesses,"
+        },
+        {
+          "line": 33,
+          "text": "               same_key_set=out['keys']==expected,different_text_witness_set=out['witnesses']!=witnesses,call=call))"
+        },
+        {
+          "line": 88,
+          "text": "        ff=facts(ct);assert ff['doubles']==0 and ff['copies']==18 and ff['forks']==36 and ff['labels']==83,ff"
+        },
+        {
+          "line": 90,
+          "text": "        write(ip,dict(ciphertext=ct));write(ap,dict(plaintext=plain,key=key,source=src));child,cert=null(ct,base+20000+i);write(np,dict(ciphertext=child));cp=R/f'{prefix}_NULL_{i}_1062.json';write(cp,cert)"
+        },
+        {
+          "line": 104,
+          "text": "        for w in out['witnesses']:"
+        },
+        {
+          "line": 131,
+          "text": "        clock('stage5_fold_eye_before_null',case=i);child,cert=null(ct,1062900000+i);cp=R/f'FOLD_EYE_NULL_{i}_1062.json';write(cp,cert)"
+        },
+        {
+          "line": 137,
+          "text": "    if out['witnesses']:"
+        },
+        {
+          "line": 139,
+          "text": "        for w in out['witnesses']:"
+        }
+      ]
+    },
+    {
+      "file": {
+        "bytes": 4753,
+        "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/scripts/rt1065_decode_v3.cpp",
+        "sha256": "5e1df63095453998e19246ec080b0e0d6df809142c9f0eee37b3586079003fde"
+      },
+      "lines": [
+        {
+          "line": 15,
+          "text": "bool observe(State&s,int a,int y){if(a>=A-2)return y==3*K+a-(A-2);if(y<0||y>=3*K)return false;int b=s.order[(s.head+a/3)%K];if(y/3!=b)return false;int slot=s.inside[b][a%3];unsigned mask=0;for(int d=0;d<6;d++)if((s.mask[b]>>d&1)&&perm[d][slot]==y%3)mask|=1u<<d;if(!mask)return false;"
+        },
+        {
+          "line": 17,
+          "text": "uint64_t countKeys(const State&s){int digit[27];uint64_t r=domain-1;for(int j=0;j<K;j++){digit[j]=r%6;r/=6;}uint64_t tight=1,loose=0;"
+        },
+        {
+          "line": 21,
+          "text": "void finish(const State&s){uint64_t n=countKeys(s);if(!n)return;auto plain=text();if(legal&&plain!=first)uniqueText=false;if(!legal||s.minimum<selected){selected=s.minimum;first=plain;}legal+=n;classes++;if(domain<=100000)enumerate(s,0,0,plain);}"
+        },
+        {
+          "line": 24,
+          "text": "  if(beginbody[t]&&(fault!=2||t==0))resetPositions(s);"
+        },
+        {
+          "line": 25,
+          "text": "  vector<pair<int,State>>choices;for(int a=0;a<A;a++){State next=s;if(fault==1)turn(next,a);if(observe(next,a,ct[t])){if(fault!=1)turn(next,a);choices.push_back({a,next});}}"
+        },
+        {
+          "line": 29,
+          "text": " }finish(s);"
+        }
+      ]
+    },
+    {
+      "file": {
+        "bytes": 3249,
+        "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/scripts/rt1065_eye_v3.py",
+        "sha256": "79eed15b324e59948d6fd29b18cb82c0183363807278aa127230b8582d586d42"
+      },
+      "lines": [
+        {
+          "line": 8,
+          "text": "        rng=random.Random(1065900000+i);pi=list(range(83));rng.shuffle(pi);child=[[pi[x] for x in b] for b in packet];nh=independent_detect(child);assert len(nh)==len(hits)"
+        },
+        {
+          "line": 11,
+          "text": "        p=G/f'eye/null_{i}.json';write(p,dict(ciphertext=child));obj,r=solve(child,f'eye_null_{i}');rows.append(dict(seed=1065900000+i,input=pin(p),call=r,legal_keys=obj['legal_keys']))"
+        },
+        {
+          "line": 19,
+          "text": "    packet=read(G.parent/'packet1065.json')['ciphertext'];obj,r=solve(packet,'eye_parent');replay=obj['legal_keys']==0 or physical(obj['first_key'],obj['text'])==packet;assert replay"
+        },
+        {
+          "line": 20,
+          "text": "    write(R/'EYE1065.json',dict(status='EXHAUSTED' if not obj['legal_keys'] else 'LEGAL_TEXT',machine='SD_TRIPLE',domain=DOMAIN,visits=obj['visits'],legal_keys=obj['legal_keys'],text_classes='0' if not obj['legal_keys'] else '1' if obj['unique_plaintext'] else 'multiple',readable='REQUIRES_INSPECTION' if obj['legal_keys'] else False,reencryption=replay,call=r,nulls=read(R/'EYE_NULL_SEAL1065.json')['nulls'],scope='One exact frozen finite recipe. No group or source-free invariant exclusion.'))"
+        },
+        {
+          "line": 21,
+          "text": "    write(R/'EYE_ACCESS1065.json',dict(status='COMPLETE',utc=dt.datetime.now(dt.timezone.utc).isoformat(),runs=1,packet_sha256=PACKET_SHA,source_reopened=False));clock('stage3_eye_checkpoint',legal_keys=obj['legal_keys'])"
+        }
+      ]
+    }
+  ],
+  "equalities": {
+    "native_legality_opening_cribs": 0,
+    "native_legality_other_map_classes": 0,
+    "native_legality_passage_equalities": 0,
+    "read_adapter_E1W1_mask": "1054 checks exact49cell ciphertext mask; other adapters lengths/range/no-doubles and989also36forks. These authenticate the one input,not candidate plaintext copies.",
+    "read_adapter_opening_forks": 36
+  },
+  "fault_implication": "A same-reset injective machine forces matching reset-prefix plaintext from matching ciphertext prefixes. This is a derived machine property. A shifted passage needs its own entering state and is never forced equal here.",
+  "no_doubles": "Input facts checked by adapters and guaranteed structurally by leading/delayed, arithmetic and reader-swap recipes; no independent candidate filter equates source passages. SD_TRIPLE itself does not guarantee no-doubles; original1065gate explicitly disclosed this and the functional proof records doubles without conditioning.",
+  "synthetic1054_1061_1062_copies": [
+    [
+      0,
+      54,
+      1,
+      57,
+      34
+    ],
+    [
+      0,
+      54,
+      2,
+      60,
+      34
+    ],
+    [
+      1,
+      57,
+      2,
+      60,
+      34
+    ],
+    [
+      3,
+      50,
+      4,
+      52,
+      34
+    ],
+    [
+      3,
+      50,
+      5,
+      54,
+      34
+    ],
+    [
+      3,
+      50,
+      6,
+      56,
+      34
+    ],
+    [
+      3,
+      50,
+      7,
+      58,
+      34
+    ],
+    [
+      3,
+      50,
+      8,
+      60,
+      34
+    ],
+    [
+      4,
+      52,
+      5,
+      54,
+      34
+    ],
+    [
+      4,
+      52,
+      6,
+      56,
+      34
+    ],
+    [
+      4,
+      52,
+      7,
+      58,
+      34
+    ],
+    [
+      4,
+      52,
+      8,
+      60,
+      34
+    ],
+    [
+      5,
+      54,
+      6,
+      56,
+      34
+    ],
+    [
+      5,
+      54,
+      7,
+      58,
+      34
+    ],
+    [
+      5,
+      54,
+      8,
+      60,
+      34
+    ],
+    [
+      6,
+      56,
+      7,
+      58,
+      34
+    ],
+    [
+      6,
+      56,
+      8,
+      60,
+      34
+    ],
+    [
+      7,
+      58,
+      8,
+      60,
+      34
+    ]
+  ],
+  "synthetic989_copies": [
+    [
+      0,
+      28,
+      1,
+      31,
+      34
+    ],
+    [
+      0,
+      28,
+      2,
+      34,
+      34
+    ],
+    [
+      1,
+      31,
+      2,
+      34,
+      34
+    ],
+    [
+      0,
+      64,
+      1,
+      67,
+      34
+    ],
+    [
+      0,
+      64,
+      2,
+      70,
+      34
+    ],
+    [
+      1,
+      67,
+      2,
+      70,
+      34
+    ],
+    [
+      3,
+      28,
+      4,
+      31,
+      34
+    ],
+    [
+      3,
+      28,
+      5,
+      34,
+      34
+    ],
+    [
+      3,
+      28,
+      6,
+      37,
+      34
+    ],
+    [
+      3,
+      28,
+      7,
+      40,
+      34
+    ],
+    [
+      4,
+      31,
+      5,
+      34,
+      34
+    ],
+    [
+      4,
+      31,
+      6,
+      37,
+      34
+    ],
+    [
+      4,
+      31,
+      7,
+      40,
+      34
+    ],
+    [
+      5,
+      34,
+      6,
+      37,
+      34
+    ],
+    [
+      5,
+      34,
+      7,
+      40,
+      34
+    ],
+    [
+      6,
+      37,
+      7,
+      40,
+      34
+    ],
+    [
+      3,
+      65,
+      8,
+      73,
+      34
+    ],
+    [
+      5,
+      78,
+      8,
+      39,
+      34
+    ]
+  ],
+  "synthetic989_entering_history": 6
+}
