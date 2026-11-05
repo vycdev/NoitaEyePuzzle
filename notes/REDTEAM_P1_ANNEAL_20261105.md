@@ -4,7 +4,7 @@ Readable text appeared only in synthetic controls and plants. No Eye input was r
 
 **ANNEAL_REPLICATES** and **ROOT_ORDER_HOLDS**. The new annealer recovers **4/4 English and 4/4 Finnish** fresh texts exactly; unchanged P1 recovers **4/4 English and 4/4 Finnish**. Neither search receives hidden answer information.
 
-Start: **2026-11-05T04:57:55+00:00**, lane 2. At the final pin/manifest check: **66.844 awake minutes**, **133.688/200 conservatively charged machine minutes**, plus a further two wall minutes / four machine minutes for final Git. Every elapsed awake second is conservatively charged twice, including orchestration and idle time. The awake ceiling is 210 minutes, with at most two numerical workers and one library thread per worker. All helpers have finished.
+Start: **2026-11-05T04:57:55+00:00**, lane 2. At the final completion audit: **70.154 awake minutes**, **140.308/200 conservatively charged machine minutes**, plus one wall minute / two machine minutes to push this final budget receipt. Every elapsed awake second is conservatively charged twice, including orchestration and idle time. The awake ceiling is 210 minutes, with at most two numerical workers and one library thread per worker. All helpers have finished.
 
 The task red-teams the components supporting REQUEST_DRAFT_1051 and the crib-free A4 proposal. Step 1051 contributes reservation metadata only: its scripts, scientific inputs, seeds, books and results are not used. No actual-input run is admitted here.
 
