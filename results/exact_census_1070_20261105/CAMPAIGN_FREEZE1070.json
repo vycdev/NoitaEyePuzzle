@@ -1,0 +1,255 @@
+{
+  "before_any_plant": true,
+  "control_development": "Initial qualification mistakenly sampled nominal1058 keys; these diagnostics check raw mechanics only; lawful controls supplied after complete domain census. No failed valid-key control regraded. Three zero-lawful-domain machines remain CONTROL_FAIL; cannot generate a legal full-size plant without changing frozen recipe.",
+  "controls_summary": [
+    {
+      "fault_classes_caught": {
+        "1": true,
+        "2": true,
+        "3": true
+      },
+      "fullsize_key_lawful": true,
+      "machine": "AQ82",
+      "raw_fullsize_roundtrip": true,
+      "status": "CONTROL_PASS"
+    },
+    {
+      "fault_classes_caught": {
+        "1": true,
+        "2": true,
+        "3": true
+      },
+      "fullsize_key_lawful": true,
+      "machine": "AT82",
+      "raw_fullsize_roundtrip": true,
+      "status": "CONTROL_PASS"
+    },
+    {
+      "fault_classes_caught": {
+        "1": true,
+        "2": true,
+        "3": true
+      },
+      "fullsize_key_lawful": true,
+      "machine": "ABIT82",
+      "raw_fullsize_roundtrip": true,
+      "status": "CONTROL_PASS"
+    },
+    {
+      "fault_classes_caught": {
+        "1": true,
+        "2": true,
+        "3": true
+      },
+      "fullsize_key_lawful": true,
+      "machine": "AQ41",
+      "raw_fullsize_roundtrip": true,
+      "status": "CONTROL_PASS"
+    },
+    {
+      "fault_classes_caught": {
+        "1": true,
+        "2": true,
+        "3": true
+      },
+      "fullsize_key_lawful": false,
+      "machine": "DTRI",
+      "raw_fullsize_roundtrip": true,
+      "status": "CONTROL_FAIL"
+    },
+    {
+      "fault_classes_caught": {
+        "1": true,
+        "2": true,
+        "3": true
+      },
+      "fullsize_key_lawful": false,
+      "machine": "S3C7C41",
+      "raw_fullsize_roundtrip": true,
+      "status": "CONTROL_FAIL"
+    },
+    {
+      "fault_classes_caught": {
+        "1": true,
+        "2": true,
+        "3": true
+      },
+      "fullsize_key_lawful": false,
+      "machine": "W13C5",
+      "raw_fullsize_roundtrip": true,
+      "status": "CONTROL_FAIL"
+    },
+    {
+      "fault_classes_caught": {
+        "1": true,
+        "2": true,
+        "3": true
+      },
+      "fullsize_key_lawful": true,
+      "machine": "SD_TRIT",
+      "raw_fullsize_roundtrip": true,
+      "status": "CONTROL_PASS"
+    },
+    {
+      "fault_classes_caught": {
+        "1": true,
+        "2": true,
+        "3": true
+      },
+      "fullsize_key_lawful": true,
+      "machine": "RAILRING",
+      "raw_fullsize_roundtrip": true,
+      "status": "CONTROL_PASS"
+    },
+    {
+      "fault_classes_caught": {
+        "1": true,
+        "2": true,
+        "3": true
+      },
+      "fullsize_key_lawful": true,
+      "machine": "FOLDMOB",
+      "raw_fullsize_roundtrip": true,
+      "status": "CONTROL_PASS"
+    },
+    {
+      "fault_classes_caught": {
+        "1": true,
+        "2": true,
+        "3": true
+      },
+      "fullsize_key_lawful": true,
+      "machine": "WALL9",
+      "raw_fullsize_roundtrip": true,
+      "status": "CONTROL_PASS"
+    },
+    {
+      "fault_classes_caught": {
+        "1": true,
+        "2": true,
+        "3": true
+      },
+      "fullsize_key_lawful": true,
+      "machine": "RAILPAIR",
+      "raw_fullsize_roundtrip": true,
+      "status": "CONTROL_PASS"
+    },
+    {
+      "fault_classes_caught": {
+        "1": true,
+        "2": true,
+        "3": true
+      },
+      "fullsize_key_lawful": true,
+      "machine": "WALL81",
+      "raw_fullsize_roundtrip": true,
+      "status": "CONTROL_PASS"
+    },
+    {
+      "fault_classes_caught": {
+        "1": true,
+        "2": true,
+        "3": true
+      },
+      "fullsize_key_lawful": true,
+      "machine": "WALL82",
+      "raw_fullsize_roundtrip": true,
+      "status": "CONTROL_PASS"
+    },
+    {
+      "fault_classes_caught": {
+        "1": true,
+        "2": true,
+        "3": true
+      },
+      "fullsize_key_lawful": true,
+      "machine": "FOLDA81",
+      "raw_fullsize_roundtrip": true,
+      "status": "CONTROL_PASS"
+    }
+  ],
+  "engine_freeze": {
+    "bytes": 1045,
+    "path": "results/exact_census_1070_20261105/ENGINE_FREEZE1070.json",
+    "sha256": "6903078a4755202f58b886d5322dd7d451bc43404ced09468064ceb0e14c39fc"
+  },
+  "files": [
+    {
+      "bytes": 14470,
+      "path": "scripts/ec1070_campaign.py",
+      "sha256": "4f9ed4ef024edb2ffc6d01d9e2101dfb39f77d2938aa391da51359e727750dc0"
+    },
+    {
+      "bytes": 2551,
+      "path": "scripts/ec1070_readability.py",
+      "sha256": "cb5a722a0977f6001f91c69a7420a923e5d516a51b78562dae9c3ec55fd17266"
+    },
+    {
+      "bytes": 7926,
+      "path": "scripts/ec1070_run.py",
+      "sha256": "0e891c9eb951d101fe525b4282ce2b7f9f0eca0bc7c54ae05b6d33fe719de884"
+    },
+    {
+      "bytes": 3151,
+      "path": "scripts/ec1070_preplant.py",
+      "sha256": "059081f40df2910e62c9d6b78ce486af43de0cacd8b57b882f3bf30c2000e6b5"
+    }
+  ],
+  "independent_admissibility": {
+    "bytes": 3219,
+    "path": "results/exact_census_1070_20261105/INDEPENDENT_ADMISSIBILITY1070.json",
+    "sha256": "d15c9e978d5242bf1d92eff6c498c538ac90ee6de303187ba1c43a0bce850b28"
+  },
+  "key_prior": "1058: uniform admissible core times uniform q0..82, no rejection/redraw; other machines uniform full nominal integer domain. Exact original admissibility unchanged.",
+  "language_table": {
+    "bytes": 4251656,
+    "path": "results/exact_census_1070_20261105/generated/readability27.npy",
+    "sha256": "2b01ef8ccd90d54b41737d4b5e94c131a96f4bbf3891c130585f759277546fd3"
+  },
+  "language_training_books": [
+    {
+      "book": 11,
+      "characters": 134715,
+      "collapsed_sha256": "df33afecaa039100737eda91b5f950df7abc53fe7b6504bd4a46f3a3ad750e37",
+      "language": "English",
+      "long_line_fraction": 0.6872493985565357,
+      "normalized": {
+        "bytes": 134715,
+        "path": "results/exact_census_1070_20261105/generated/books/A27_11.txt",
+        "sha256": "cf464b70263d092b7ac7f27483f43ce076c1cac541e026e3f85f763efce102bb"
+      },
+      "normalized_newline_sha256": "32a7ab3c784dbb0182cfb7ea2e1acbc20c2101892e82ad8e95a89c14646e0f11",
+      "raw": {
+        "bytes": 174311,
+        "path": "results/exact_census_1070_20261105/generated/books/pg11.txt",
+        "sha256": "01b38ea4c710a84bc18d0bd41271a5a1a92b94e97b2812f4dece97d4a694725e"
+      },
+      "title": "Alice's Adventures in Wonderland",
+      "url": "https://www.gutenberg.org/cache/epub/11/pg11.txt"
+    },
+    {
+      "book": 84,
+      "characters": 407508,
+      "collapsed_sha256": "25db31f1322fa271e9472ef212c6d54a4893663f0b120395053f18e01df19abd",
+      "language": "English",
+      "long_line_fraction": 0.8856519707119489,
+      "normalized": {
+        "bytes": 407508,
+        "path": "results/exact_census_1070_20261105/generated/books/A27_84.txt",
+        "sha256": "882433fd3ac1a3dadbd6a35439ef1829402c32139948f890ebc90c9bdedba91e"
+      },
+      "normalized_newline_sha256": "3f31cd61257951d5828f24ac939cd1df60421df30667a21c6e80946114efbf15",
+      "raw": {
+        "bytes": 448885,
+        "path": "results/exact_census_1070_20261105/generated/books/pg84.txt",
+        "sha256": "2b97b7f8aad508649481d8dd4f6b54f9b965ddb3ba634e9151c815f537b49e42"
+      },
+      "title": "Frankenstein; or, The modern Prometheus",
+      "url": "https://www.gutenberg.org/cache/epub/84/pg84.txt"
+    }
+  ],
+  "nulls": "Common83-label bijections; all observed equality/isomorph structure exactly transported. No claim of null exchangeability or copy truth.",
+  "pilot_and_gate": "Both4/4 exact and all9bodies reencrypt, all4nulls zero legal emissions, all8outputs pushed before answers. No Eye call after failed/capped cohort.",
+  "readability_rule": "Unchanged1061 A27v3, report-only; never selects/prunes keys. All legal text emissions retained.",
+  "source_preflight": "Before plants only: English header,25000normalized characters,>=.45 fraction of nonempty lines longer than55characters, first4 eligible in each immutable8candidate pool. All source/raw/normalized/collapsed hashes disjoint from foreign union. Pilot/gate books distinct and unique per machine."
+}
