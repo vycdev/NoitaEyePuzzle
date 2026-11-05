@@ -4,7 +4,7 @@ def table(a,model):return np.memmap(G/f'tables/{model}_A{a}.logs',dtype='float64
 def score(ct,a,model):return table(a,model)@np.array(stats(ct)['post_open']['hist'],dtype=float)
 def generate():
  clock('stage2_generation_start');assert read(R/'CONTROLS1048.json')['status']=='PASS'
- spec=read(R/'STAT_SPEC1048.json');write(R/'PILOT_PROTOCOL1048.json',dict(status='FROZEN_BEFORE_NEW_PLANTS',fresh=dict(A27_CL=8,A30_CL=4,A27_A4=4,A30_A4=4),historical=dict(A27_CL=6,A30_CL=4),pass_rule='CL alphabet passes top5percent retention in>=75percent of ALL its fresh+historical plants, otherwise top20percent retention in ALL. Fresh and historical also reported separately. A4 reported separately under same fraction rule. No tuning.',seeds='source1048200000+1000*A+i; key1048201000+1000*A+i+100*model_index;source rejection increments by100000',source_law=pin(ROOT/'scripts/hy1019_sourceplant.py'),books=read(R/'RESERVATIONS1048.json')['selected'],owner_gate_credit=0,procedural_separation='Generator and grader share filesystem; scorer receives ciphertext only; answers separate and opened after all score vectors sealed. Historical texts already exposed.',historical_policy='Only ciphertext supplied to scorer; no old cribs, sourcewindows,truth IDs or names supplied.1041FIbooks are used only through explicitly requested exposed ciphertexts/answers, never as source prose.'))
+ spec=read(R/'STAT_SPEC1048.json');write(R/'PILOT_PROTOCOL1048.json',dict(status='FROZEN_BEFORE_NEW_PLANTS',fresh=dict(A27_CL=8,A30_CL=4,A27_A4=4,A30_A4=4),historical=dict(A27_CL=6,A30_CL=4),pass_rule='CL alphabet passes top5percent retention in>=75percent of ALL its fresh+historical plants, otherwise top20percent retention in ALL. Fresh and historical also reported separately. A4 reported separately under same fraction rule. No tuning.',seeds='source1048200000+1000*A+i; key1048201000+1000*A+i+100*model_index;source rejection increments by1000',source_law=pin(ROOT/'scripts/hy1019_sourceplant.py'),books=read(R/'RESERVATIONS1048.json')['selected'],owner_gate_credit=0,procedural_separation='Generator and grader share filesystem; scorer receives ciphertext only; answers separate and opened after all score vectors sealed. Historical texts already exposed.',historical_policy='Only ciphertext supplied to scorer; no old cribs, sourcewindows,truth IDs or names supplied.1041FIbooks are used only through explicitly requested exposed ciphertexts/answers, never as source prose.'))
  ctx=source_context();inputs=[];answers=[]
  for a in [27,30]:
   books=[b['book']for b in read(R/'RESERVATIONS1048.json')['selected']if b['A']==a and b['role']=='pilot']
@@ -12,7 +12,7 @@ def generate():
    for i in range((8 if a==27 else 4)if model=='CL'else 4):
     seed=1048200000+1000*a+i
     for retry in range(50):
-     try:src=ctx['packet']('A'+str(a),books[i%len(books)],seed+100000*retry);break
+     try:src=ctx['packet']('A'+str(a),books[i%len(books)],seed+1000*retry);break
      except AssertionError as e:
       if str(e).find('CONDITIONED_PREFIX_ABSENT')<0:raise
     else:raise RuntimeError('SOURCE_CONSTRUCTION_EXHAUSTED')
@@ -23,9 +23,11 @@ def generate():
     inputs.append(dict(name=name,A=a,model=model,cohort='fresh',input=pin(ip),answer=pin(ap)));answers.append(pin(ap))
  for c in read(ROOT/'results/cl_short_1035_20261104/LADDER_PROTOCOL1035.json')['calls']:
   if c['cell']!='eye_shape':continue
+  assert sha(locate(c['packet']['path']))==c['packet']['sha256']
   p=read(locate(c['packet']['path']));name='historical1035_'+str(c['plant']);ip=G/f'inputs/{name}.json';write(ip,dict(ct=p['ct'],A=27,model='CL'))
   inputs.append(dict(name=name,A=27,model='CL',cohort='historical1035',input=pin(ip),answer=pin(locate(c['answer'])),original_packet=pin(locate(c['packet']['path']))))
  for i,c in enumerate(c for c in read(ROOT/'results/finnish_cl_1041_20261105/GATE_INPUT_SEAL1041.json')['calls']if c['kind']=='positive'):
+  assert sha(locate(c['packet']['path']))==c['packet']['sha256'];assert sha(locate(c['answer']['path']))==c['answer']['sha256']
   p=read(locate(c['packet']['path']));name='historical1041_'+str(i);ip=G/f'inputs/{name}.json';write(ip,dict(ct=p['ct'],A=30,model='CL'))
   inputs.append(dict(name=name,A=30,model='CL',cohort='historical1041',input=pin(ip),answer=pin(locate(c['answer']['path'])),original_packet=pin(locate(c['packet']['path']))))
  write(R/'PILOT_INPUT_SEAL1048.json',dict(inputs=inputs,before_scoring=True,answers_opened_for_scoring=False))
@@ -49,9 +51,10 @@ def grade():
    rr=[r for r in rows if r['A']==a and r['model']==model];n=len(rr);n5=sum(r['in_top5']for r in rr);n20=sum(r['in_top20']for r in rr);k=.05 if n5>=math.ceil(.75*n)else .2
    passed=n5>=math.ceil(.75*n)or n20==n
    verdicts.append(dict(A=a,model=model,plants=n,in_top5=n5,in_top20=n20,status='PASS'if passed else'ROOTPRIOR_WEAK',chosen_k=k,mean_bits_saved=float(np.mean([r['bits_saved']for r in rr])),median_bits_saved=float(np.median([r['bits_saved']for r in rr])),fresh=dict(plants=sum(r['cohort']=='fresh'for r in rr),top5=sum(r['in_top5']for r in rr if r['cohort']=='fresh'),top20=sum(r['in_top20']for r in rr if r['cohort']=='fresh'))))
- write(R/'PILOT_RANKS1048.json',dict(status='COMPLETE',rows=rows,verdicts=verdicts,stage4_admitted=any(v['A']==27 and v['model']=='CL'and v['status']=='PASS'for v in verdicts)))
+ power_label='ROOTPRIOR_WEAK'if not any(v['model']=='CL'and v['status']=='PASS'for v in verdicts)else'CL_POWER_PASS'
+ write(R/'PILOT_RANKS1048.json',dict(status='COMPLETE',power_label=power_label,rows=rows,verdicts=verdicts,stage4_admitted=any(v['A']==27 and v['model']=='CL'and v['status']=='PASS'for v in verdicts)))
  # Exposed historical root sets are opened only now, after all vectors were sealed.
- old=read(locate(ROOT/'results/cl_short_1035_20261104/generated/TRUE_ROOTS_TARGET_FULL1035.json'));fractions=[]
+ rootpath=locate(ROOT/'results/cl_short_1035_20261104/generated/TRUE_ROOTS_TARGET_FULL1035.json');expected=next(p for p in read(R/'ROOTSET_PINS1048.json')['files']if p['path'].endswith('TRUE_ROOTS_TARGET_FULL1035.json'));assert sha(rootpath)==expected['sha256'];old=read(rootpath);fractions=[]
  chosen=next(v['chosen_k']for v in verdicts if v['A']==27 and v['model']=='CL')
  for check in old['checks']:
   name='historical1035_'+str(check['plant']);s=np.load(G/f'scores/{name}.npy');order=np.lexsort((np.arange(len(s)),-s));rank=np.empty(len(s),dtype=int);rank[order]=np.arange(len(s));roots=np.array(check['call']['summary']['survivor_ids'],dtype=int)

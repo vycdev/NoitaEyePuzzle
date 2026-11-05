@@ -13,7 +13,7 @@ def freeze():
  manifest=read(locate(ROOT/'results/cl_short_1035_20261104/generated/GENERATED_FILES1035.json'))
  rootpins=[p for p in manifest if re.search(r'/outputs/census_16_\d+_-1\.jsonl$',p['path'])or p['path'].endswith('TRUE_ROOTS_TARGET_FULL1035.json')]
  write(R/'ROOTSET_PINS1048.json',dict(historical_manifest=pin(locate(ROOT/'results/cl_short_1035_20261104/generated/GENERATED_FILES1035.json')),files=rootpins,contents_not_read=True))
- rows=read(R/'PILOT_RANKS1048.json');write(R/'EYE_FREEZE1048.json',dict(status='FROZEN_BEFORE_EYE_READ',stat_spec=pin(R/'STAT_SPEC1048.json'),scorer=pin(ROOT/'scripts/rp1048_stage3.py'),predictions=pin(R/'PREDICTIONS1048.json'),pilot=pin(R/'PILOT_RANKS1048.json'),chosen_k=rows['verdicts'],simulator=pin(G/'simulate'),simulation_source=pin(ROOT/'scripts/rp1048_simulate.cpp'),fit_samples=500,fit_roots='20best per alphabet per model;pilot true roots additionally simulated as calibration controls',fit_percentile='(0.5+count(simscore<observed)+0.5*count(equal))/(501)',fit_caveat='500draws cannot establish99.9percent tail exclusion;top20doesnotcoverfullrootdomain.LEADING_MISFIT unavailable atthisMCresolution;otherwiseFIT_UNCLEAR.',source_seeds='1048300000+1000*A+i,retry+100000',null_seeds=[1048900000+i for i in range(4)],null_library=pin(G/'null_947.dylib'),eye_access='builder authenticates public parent once solely to generate4nulls;Eye S and ranking evaluated once only after all4null statistics/scores sealed. No key,naming,plaintext orlanguage search.'))
+ rows=read(R/'PILOT_RANKS1048.json');write(R/'EYE_FREEZE1048.json',dict(status='FROZEN_BEFORE_EYE_READ',stat_spec=pin(R/'STAT_SPEC1048.json'),scorer=pin(ROOT/'scripts/rp1048_stage3.py'),predictions=pin(R/'PREDICTIONS1048.json'),pilot=pin(R/'PILOT_RANKS1048.json'),chosen_k=rows['verdicts'],simulator=pin(G/'simulate'),simulation_source=pin(ROOT/'scripts/rp1048_simulate.cpp'),fit_samples=500,fit_roots='20best per alphabet per model;pilot true roots additionally simulated as calibration controls',fit_percentile='(0.5+count(simscore<observed)+0.5*count(equal))/(501)',fit_caveat='500draws cannot establish99.9percent tail exclusion;top20doesnotcoverfullrootdomain.LEADING_MISFIT unavailable atthisMCresolution;otherwiseFIT_UNCLEAR.',source_seeds='1048300000+1000*A+i,retry+1000',null_seeds=[1048900000+i for i in range(4)],null_library=pin(G/'null_947.dylib'),eye_access='builder authenticates public parent once solely to generate4nulls;Eye S and ranking evaluated once only after all4null statistics/scores sealed. No key,naming,plaintext orlanguage search.'))
  clock('stage3_frozen')
 def nulls():
  clock('stage3_nulls_start');assert(R/'EYE_FREEZE1048.json').exists()
@@ -56,12 +56,12 @@ def fit():
   books=[b['book']for b in read(R/'RESERVATIONS1048.json')['selected']if b['A']==a and b['role']=='pilot'];packets=[];retrycounts=[]
   for i in range(500):
    for retry in range(50):
-    try:src=ctx['packet']('A'+str(a),books[i%len(books)],1048300000+1000*a+i+100000*retry);break
+    try:src=ctx['packet']('A'+str(a),books[i%len(books)],1048300000+1000*a+i+1000*retry);break
     except AssertionError as e:
      if str(e).find('CONDITIONED_PREFIX_ABSENT')<0:raise
    else:raise RuntimeError('FIT_SOURCE_CONSTRUCTION_EXHAUSTED')
    packets.append(src['plaintext']);retrycounts.append(retry)
-  sourcepath=G/f'inputs/fit_A{a}_source.json';write(sourcepath,dict(books=books,seeds='1048300000+1000*A+i+100000*retry',retries=retrycounts,plaintexts=packets));samplepins.append(pin(sourcepath))
+  sourcepath=G/f'inputs/fit_A{a}_source.json';write(sourcepath,dict(books=books,seeds='1048300000+1000*A+i+1000*retry',retries=retrycounts,plaintexts=packets));samplepins.append(pin(sourcepath))
   for model in ['CL','A4']:
    best=next(r for r in eye['rankings']if r['A']==a and r['model']==model);ids=[r['id']for r in best['top20']]
    plants=[r for r in pilot['rows']if r['A']==a and r['model']==model];ids=list(dict.fromkeys(ids+[r['true_id']for r in plants]))

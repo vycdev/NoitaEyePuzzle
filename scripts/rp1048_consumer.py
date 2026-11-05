@@ -42,10 +42,12 @@ def run():
  ns=dict(itertools=itertools);definitions(ROOT/'scripts/fcl1041_physical.py',{'readers','destinations','enc','dec','grade','math_ceil98'},ns);grades=[]
  for c,o in zip(calls,outputs):
   rr=[json.loads(s)for s in Path(o['output']['path']).read_text().splitlines()];witnesses=[r for r in rr if 'w'in r and 'q'in r];assert len(witnesses)<=1
-  if c['kind']=='negative':assert not witnesses,('NEGATIVE_EMISSION',c['name']);grades.append(dict(name=c['name'],kind='negative',emissions=0));continue
-  p=read(c['original_packet']['path']);grade=ns['grade'](p,witnesses[0]if witnesses else None,read(c['answer']['path']));grades.append(dict(name=c['name'],kind='positive',**grade))
- recovered=sum(g.get('owner_pass',False)for g in grades);write(R/'LADDER1048.json',dict(status='COMPLETE',recovered=recovered,positives=6,grades=grades,baseline='0/6',negative_emissions=0,eye_decodes=0,owner_gate_credit=0))
- if recovered>=3:
+  if c['kind']=='negative':grades.append(dict(name=c['name'],kind='negative',emissions=len(witnesses)));continue
+  p=read(c['original_packet']['path']);answer=read(c['answer']['path']);pt=answer.get('text',answer.get('plaintext'))
+  if isinstance(pt[0],str):pt=[[ALPH[27].index(z)for z in body]for body in pt]
+  answer=dict(answer,text=pt);grade=ns['grade'](p,witnesses[0]if witnesses else None,answer);grades.append(dict(name=c['name'],kind='positive',**grade))
+ recovered=sum(g.get('owner_pass',False)for g in grades);negative_emissions=sum(g['emissions']for g in grades if g['kind']=='negative');write(R/'LADDER1048.json',dict(status='COMPLETE'if not negative_emissions else'FAILED_NEGATIVE_CONTROL',recovered=recovered,positives=6,grades=grades,baseline='0/6',negative_emissions=negative_emissions,eye_decodes=0,owner_gate_credit=0))
+ if recovered>=3 and not negative_emissions:
   overlap=read(R/'OVERLAP1048.json');entries=next(z['entries_kept']for z in overlap['summary']if z['fraction']==cut)
   write(R/'REQUEST_DRAFT_1048.json',dict(submitted=False,status='DRAFT_ONLY',fresh_english_gate=dict(positives=4,shape=[16,16,0,0,0,0,0,0,0],cut=cut,budget_seconds=240,source='fournewEnglishbooksaftercompleteaccessiblefreshnessrefresh;1045/1047reservationauditrequiresnewauthorization',success='>=3of4atleast98percentcorrectplusallresidualscertifiedandfullreencryption;matchednegativesemitzero',freeze='exactscorer,namingpolicy,source,geometry,nulls,budget,seeds,inputcommitmentsbeforeplants;alloutputssealedbeforeanswers'),eye_queue=dict(entries=entries,order='gatefirst;matchednullsbeforeonefrozenEyeconsumerqueue;survivoronlyshort48restrictedtoEyepriorcut'),forecast=dict(measured_positive_seconds=sum(o['seconds']for c,o in zip(calls,outputs)if c['kind']=='positive'),eye_cap_seconds=240*entries),sampler1047='Mayreplace1031onlyafteritsowngate;1047pathswereforbiddenhereandnopassingstatuswasinspected.',no_eye_decode_in_this_step=True))
  clock('stage4_complete')
