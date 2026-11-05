@@ -51,14 +51,25 @@ def physical(model,key,text,n=83):
  return out
 
 def literal_decode(model,key,ct,n=83,a=27):
- # Independent per-body forward-prefix continuation, used only on returned keys.
- ans=[]
+ u,v,q=key;ans=[];route=order(model,n)
  for row in ct:
-  body=[]
+  p=q;p2=(q+1)%n;previous_source=26;carry=0;body=[]
   for t,y in enumerate(row):
-   choices=[x for x in range(a)if physical(model,key,[body+[x]],n=n)[0][-1]==y]
-   if len(choices)!=1:return None
-   body.append(choices[0])
+   if model=='BEATTY':
+    origin=(u*t+v*t//n)%n;chart=[(origin+j)%n for j in range(n)if(origin+j)%n!=p];h=0
+   elif model in ['WALSHSTEP','CARRY13']:
+    chart=[(p+j)%n for j in range(1,n)];h=u*t+v*(sum(map(int,bin(t)[2:]))%2 if model=='WALSHSTEP'else carry)
+   else:
+    chart=[j for j in range(n)if j!=p and(model!='TWOHOLE'or j!=p2)];h=u*(t^(t//2))+v*t if model=='GRAYCLOCK'else u*t+v
+   if y not in chart:return None
+   rank=chart.index(y)
+   if model=='BEATTY':x=rank
+   else:
+    if model in ['BITRANK','ODDSKIP']:rank=route.index(rank)
+    x=(rank-h)%len(chart)
+    if model=='RUNFLIP'and previous_source==26:x=(-x)%len(chart)
+   if x>=a:return None
+   body.append(x);p2,p=p,y;previous_source=x;carry=(x+carry)//13%3
   ans.append(body)
  return ans
 
