@@ -43,7 +43,7 @@ def run():
  for c,o in zip(calls,outputs):
   rr=[json.loads(s)for s in Path(o['output']['path']).read_text().splitlines()];witnesses=[r for r in rr if 'w'in r and 'q'in r];assert len(witnesses)<=1
   if c['kind']=='negative':grades.append(dict(name=c['name'],kind='negative',emissions=len(witnesses)));continue
-  p=read(c['original_packet']['path']);answer=read(c['answer']['path']);pt=answer.get('text',answer.get('plaintext'))
+  p=read(c['original_packet']['path']);answer=read(c['answer']['path']);pt=answer.get('text',answer.get('plaintext',answer.get('source',{}).get('plaintext')))
   if isinstance(pt[0],str):pt=[[ALPH[27].index(z)for z in body]for body in pt]
   answer=dict(answer,text=pt);grade=ns['grade'](p,witnesses[0]if witnesses else None,answer);grades.append(dict(name=c['name'],kind='positive',**grade))
  recovered=sum(g.get('owner_pass',False)for g in grades);negative_emissions=sum(g['emissions']for g in grades if g['kind']=='negative');write(R/'LADDER1048.json',dict(status='COMPLETE'if not negative_emissions else'FAILED_NEGATIVE_CONTROL',recovered=recovered,positives=6,grades=grades,baseline='0/6',negative_emissions=negative_emissions,eye_decodes=0,owner_gate_credit=0))

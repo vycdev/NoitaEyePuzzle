@@ -9,6 +9,11 @@ def scalar_controls():
    ident=r['id'];ref=grouped_slow(a,keyword(ident,a,model),model,mm);error=abs(float(t[ident]@hist-ref@hist));assert error<1e-10;checks.append(dict(A=a,model=model,id=ident,scalar_error=error))
  write(R/'SCALAR_CONTROLS1048.json',dict(status='PASS',independent_keyword_scores=len(checks),checks=checks,counts='fixedsyntheticcounts(j*13+7)mod11,65bins;noEyeinput'))
  clock('stage1_scalar_controls_complete')
+def book_disjoint():
+ cal={b['book']for b in read(R/'RESERVATIONS1048.json')['selected']if b['role']=='calibration'}
+ plants={int(read(r['answer']['path'])['source']['book'])for r in read(R/'PILOT_INPUT_SEAL1048.json')['inputs']}
+ assert not cal&plants
+ write(R/'SOURCE_DISJOINT1048.json',dict(status='PASS',calibration_ids=sorted(cal),all_actual_plant_book_ids=sorted(plants),overlap=[]))
 def recount():
  clock('closeout_recount_start');assert read(R/'CONTROLS1048.json')['status']=='PASS';checks=[]
  for p in read(R/'PINS1048.json')['files']:
@@ -17,7 +22,7 @@ def recount():
  rows=read(R/'PILOT_INPUT_SEAL1048.json')['inputs'];scoreseal={r['name']:r for r in read(R/'PILOT_SCORE_SEAL1048.json')['scores']};ranks={r['name']:r for r in read(R/'PILOT_RANKS1048.json')['rows']};chars=0
  for row in rows:
   for r in [row['input'],row['answer'],scoreseal[row['name']]['score']]:assert sha(r['path'])==r['sha256']
-  packet=read(row['input']['path']);ans=read(row['answer']['path']);pt=ans.get('text',ans.get('plaintext'));a=row['A']
+  packet=read(row['input']['path']);ans=read(row['answer']['path']);pt=ans.get('text',ans.get('plaintext',ans.get('source',{}).get('plaintext')));a=row['A']
   if isinstance(pt[0],str):pt=[[ALPH[a].index(c)for c in body]for body in pt]
   assert ns['encrypt']('CL'if row['model']=='CL'else'M61_A4',ans['w'],ans['q'],pt,a)==packet['ct'];chars+=sum(map(len,pt))
   scores=np.load(scoreseal[row['name']]['score']['path']);rr=ranks[row['name']];assert rr['rank']==int(sum(scores>=scores[rr['true_id']]-1e-10))
