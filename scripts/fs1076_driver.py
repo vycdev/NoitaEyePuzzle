@@ -1,6 +1,7 @@
 """Serial continuation; gates determine all actual-puzzle calls."""
 from fs1076_common import *
 def call(script,*args,env=None):
+ if script=='fs1076_finnish.py'and args==('eye_nulls',):script='fs1076_fi_eye_resume.py';args=()
  clock('driver_before',script=script,args=args);name='_'.join([script.removesuffix('.py'),*args]);p=G/(name+'.driver.log')
  with p.open('w')as f:r=subprocess.run([PY,str(ROOT/'scripts'/script),*args],stdout=f,stderr=subprocess.STDOUT,env=env)
  print('DRIVER',script,args,r.returncode,flush=True)
