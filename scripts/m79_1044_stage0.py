@@ -31,7 +31,7 @@ for name,clone,rel in binary_paths:
         binaries.append(dict(name=name,status='REBUILT_FROM_PINNED_SOURCE',**pin(G/name)))
 assert sha(G/'p1')==read(ROOT/'results/hybrid_naming_1019_20261104/BUILD1019.json')['binary_sha256']
 excluded=['joint_long_964','jl964','longjob','long_job']
-pathspec=[':(glob)results/*/*.json']+[':(exclude,icase)*'+v+'*' for v in excluded]
+pathspec=[':(glob)results/*/*.json']+[':(exclude,icase)results/*'+v+'*' for v in excluded]
 steps={1004,*range(1006,1044)};heads=[];inventory=[];unique={};fields=[];ids=set();coverage=set()
 def scan(z,context,trail=''):
     if isinstance(z,dict):
@@ -75,6 +75,7 @@ for lane in range(1,16):
                 try:scan(json.loads(raw),dict(path=p,blob=oid))
                 except (ValueError,UnicodeError):pass
             inventory.append(dict(clone=str(clone),ref=ref,path=p,blob=oid,**unique[oid]))
+assert len(inventory)>100 and len(coverage)>30,('INCOMPLETE_FRESHNESS_AUDIT',len(inventory),sorted(coverage))
 write(G/'reservation_inventory.json',dict(heads=heads,files=inventory,fields=fields,all_mentioned_ids=sorted(ids)))
 explicit_excluded={56900,56902,56903,56904,56602,56603,56605,56608}
 books=[]
