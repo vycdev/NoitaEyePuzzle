@@ -1,6 +1,6 @@
 {
   "canonicalizer_sha256": "5232807f0da070933145277133d68801e49028f70dfb797260849b7de2f948b9",
-  "collector_sha256": "91b3dfc7ce791b6ce46a91ed2442575562e8e2d4488b4120002f529d7a0dd5e8",
+  "collector_sha256": "53caa4bdff6979e05b901089497e71a7e76f68284ba6dbbd949b18ec5a6609bc",
   "engines_launched": 0,
   "fake_control_seed": 1064100000,
   "future_command": "/Users/vycdev/eyeloop/venv/bin/python -B scripts/m69r1064_collect1009.py --source <terminal-job-generated-directory> --output results/m69run_1064_20261105/generated/collected1009",
@@ -61,8 +61,8 @@
     {
       "absence_credit": 0,
       "caps": 1,
-      "durable_logical_rows_recovered": 1,
-      "durable_physical_rows_recovered": 2,
+      "durable_logical_rows_recovered": 13,
+      "durable_physical_rows_recovered": 14,
       "passed": true,
       "test": "two-rung final cap"
     },
@@ -92,8 +92,13 @@
       "passed": true,
       "refusal": "DUPLICATED_PHYSICAL_CALL",
       "test": "duplicated physical call"
+    },
+    {
+      "passed": true,
+      "refusal": "NONCONTIGUOUS_LOGICAL_COVERAGE",
+      "test": "missing null-first logical prefix"
     }
   ],
-  "tests_passed": 10,
-  "tests_script_sha256": "334983bda5dd61a65ed1d765d8974cdd7c592375a04a4e2a1b438ab28f88e704"
+  "tests_passed": 11,
+  "tests_script_sha256": "7465587a7402d6cd0c28eb9985c7c1527ed4cbe0b2b52a958b8b72fa04fa579d"
 }

@@ -163,6 +163,8 @@ def grade(bundle, source, output, synthetic=False):
             assert len(physical_by)==len(ph), 'DUPLICATED_PHYSICAL_CALL'
             logical_by={x['name']:x for x in logical}
             assert len(logical_by)==len(logical), 'DUPLICATED_LOGICAL_CALL'
+            expected_order=list(expected)
+            assert list(logical_by)==expected_order[:len(logical)], 'NONCONTIGUOUS_LOGICAL_COVERAGE'
             attempt_ids={x['attempt_id'] for x in ph+interruptions}
             assert len(attempt_ids)==len(ph)+len(interruptions), 'DUPLICATED_ATTEMPT'
             for n in data['nulls']:
@@ -174,6 +176,10 @@ def grade(bundle, source, output, synthetic=False):
                 assert stem in expected and rung in ['1','2'], 'UNKNOWN_PHYSICAL_CALL'
                 assert row['cap_seconds']==(60 if rung=='1' else 600)
                 raw=physical(expected[stem],row)
+                if rung=='2':
+                    assert stem+'_r1' in physical_by, 'RUNG2_WITHOUT_RUNG1'
+                    previous=physical_by[stem+'_r1']['summary']
+                    assert previous['status']=='UNKNOWN' and not previous['exhaustive'] and not previous['hits'], 'ILLEGAL_RUNG2'
                 for h in row['witnesses']:
                     add_candidate(expected[stem],h,row['name'])
                 timings.write(json.dumps(dict(call=row['name'],removed=split(raw)[1]),
@@ -208,10 +214,15 @@ def grade(bundle, source, output, synthetic=False):
             # Completed physical rows without logical commits are retained, never
             # promoted to a completed logical call or silently retried.
             incomplete_physical+=len(set(physical_by)-used)
+            if set(physical_by)-used:
+                assert len(logical)<len(expected_order), 'EXTRA_PHYSICAL_AFTER_COMPLETE'
+                assert all(n.rsplit('_r',1)[0]==expected_order[len(logical)]
+                           for n in set(physical_by)-used), 'NONCONTIGUOUS_UNCOMMITTED_PHYSICAL'
             active_path=work/'ACTIVE.json'
             active=read(active_path) if active_path.exists() else None
             if active and active['attempt_id'] not in attempt_ids:
                 stem,rung=active['name'].rsplit('_r',1)
+                assert rung in ['1','2'] and active['cap_seconds']==(60 if rung=='1' else 600)
                 assert stem in expected and active['input_sha256']==input_hash(expected[stem],active['cap_seconds'])
                 interrupted_total+=1
             for row in interruptions:

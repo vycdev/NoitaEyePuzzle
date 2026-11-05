@@ -10,7 +10,7 @@ import random
 import shutil
 import ast
 
-TESTROOT=G/'collector_tests_v2'
+TESTROOT=G/'collector_tests_v3'
 
 def jsonl(path,rows):
     path.parent.mkdir(parents=True,exist_ok=True)
@@ -128,12 +128,23 @@ def main():
                     (t['phase']=='NULL' if mode=='null_key' else t['phase']=='EYE') and
                     t['kind']==('D1' if mode=='decoy_key' else 'real'))
         task=expected[target]
+        # Preserve the exact null-first prefix before the key/cap under test.
+        prior_ph=[]
+        prior_ll=[]
+        for n,t in expected.items():
+            if n==target:
+                break
+            p=native(t,n)
+            prior_ph.append(p)
+            prior_ll.append(logical(t,n,[p]))
+        jsonl(work/'PHYSICAL.jsonl',prior_ph)
+        jsonl(work/'COVERAGE.jsonl',prior_ll)
         if mode=='cap':
             # The final600second cap is committed and blocked, never EMPTY.
             attempts=[native(task,target,1,cap=True),native(task,target,2,cap=True)]
             row=logical(task,target,attempts)
-            jsonl(work/'PHYSICAL.jsonl',attempts)
-            jsonl(work/'COVERAGE.jsonl',[row])
+            jsonl(work/'PHYSICAL.jsonl',prior_ph+attempts)
+            jsonl(work/'COVERAGE.jsonl',prior_ll+[row])
             write(work/'BLOCKED.json',dict(rule='Unresolved600secondcap UNKNOWN; no shardabsencecredit',call=row))
             # Reproduce Runner.progress's documented omission of blocked rows.
             write(source/'RESULT.json',dict(shards_total=2,shards_done=0,logical_calls_done=0,
@@ -153,12 +164,14 @@ def main():
         if mode=='cap':
             assert z['status']=='UNKNOWN_PARTIAL_OR_CAP' and z['caps']==1
             assert z['groups']['EYE_real']['exhaustive_empty']==0
-            assert z['runner_count_difference']['logical']==1 and z['runner_count_difference']['physical']==2
+            assert z['runner_count_difference']['logical']==len(prior_ll)+1
+            assert z['runner_count_difference']['physical']==len(prior_ph)+2
             outcomes.append(dict(test='two-rung final cap',passed=True,caps=1,absence_credit=0,
-                                 durable_logical_rows_recovered=1,durable_physical_rows_recovered=2))
+                                 durable_logical_rows_recovered=len(prior_ll)+1,
+                                 durable_physical_rows_recovered=len(prior_ph)+2))
         else:
             assert z['status']==('EYE_CANDIDATE' if mode=='plant' else 'CONSUMER_LOOSE')
-            assert z['unique_legal_keys']==1 and z['physical_characters']==1027 and z['done']==0
+            assert z['unique_legal_keys']==1 and z['physical_characters']==1027 and z['done']==len(prior_ll)
             outcomes.append(dict(test=mode,passed=True,status=z['status'],keys=1,
                                  reencrypted_characters=1027,uncommitted_call_absence_credit=0))
 
@@ -203,6 +216,19 @@ def main():
         assert str(e)=='DUPLICATED_PHYSICAL_CALL'
     outcomes.append(dict(test='duplicated physical call',passed=True,
                          refusal='DUPLICATED_PHYSICAL_CALL'))
+
+    gap=TESTROOT/'coverage_gap'
+    shutil.copytree(base,gap)
+    path=gap/'fake_0/COVERAGE.jsonl'
+    rows,_=ledger(path)
+    jsonl(path,rows[1:])
+    try:
+        grade(bundle,gap,TESTROOT/'grade_gap',True)
+        raise RuntimeError('GAP_NOT_CAUGHT')
+    except AssertionError as e:
+        assert str(e)=='NONCONTIGUOUS_LOGICAL_COVERAGE'
+    outcomes.append(dict(test='missing null-first logical prefix',passed=True,
+                         refusal='NONCONTIGUOUS_LOGICAL_COVERAGE'))
     receipt=dict(status='READY',job=JOB,protected_job_outputs_read=False,engines_launched=0,
         fake_control_seed=1064100000,tests=outcomes,tests_passed=len(outcomes),
         planned_production_calls=2079771,production_shards=42,
