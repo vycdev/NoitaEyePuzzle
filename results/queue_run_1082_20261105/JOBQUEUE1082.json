@@ -29,7 +29,7 @@
         "M69-04"
       ],
       "priority": 1,
-      "readiness": "READY_UNSUBMITTED",
+      "readiness": "SUBMITTED_WAITING_FOR_RESULT",
       "request": {
         "bytes": 25530,
         "path": "results/queue_run_1082_20261105/REQUEST_DRAFT_1082_READY.json",
@@ -73,6 +73,12 @@
     "path": "results/tail_pilot_1078_20261105/JOBQUEUE1078.json",
     "sha256": "fed4b7c97d815de7fecc2ca80b15abeec9d7bfbe528bd7bc34fcc61a9902bb06"
   },
-  "status": "RANKED_UNSUBMITTED",
-  "submission": "Only exact terminal1009 status, pinned independent collection with no key/rate lead, tested top entry and rechecked pins permit REQUEST."
+  "status": "TOP_REQUEST_SUBMITTED",
+  "submission": "M69 package submitted after clean terminal1009grade, passed native kill/resume and58rechecked pins. Do not resubmit the top entry; collect only after its named terminal status.",
+  "submission_receipt": {
+    "bytes": 1540,
+    "path": "results/queue_run_1082_20261105/SUBMISSION1082.json",
+    "sha256": "b22c243488d6ae90d0d3deee52db78342af946e252c8482166bd031b51ce3afc"
+  },
+  "submitted_entry": "M69_03_10_04_PACKAGE"
 }
