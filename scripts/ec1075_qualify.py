@@ -9,7 +9,10 @@ def qualify_nominal(m):
    mut,c=solve(m,ct,f'{m}_reduced{j}_fault{f}',lo,hi,fault=f,enforce=False);different=mut['witnesses']!=expected;caught[f]|=different;faults.append(dict(fault=f,caught=different,call=c))
   rows.append(dict(j=j,lo=lo,hi=hi,key=key,agrees=True,call=call,faults=faults))
  key=rng.randrange(DOMAINS[m]);text=[[rng.randrange(27)for _ in range(n)]for n in L];ct=physical(m,key,text);obj,call=solve(m,ct,f'{m}_supplied_key',key,key+1,enforce=False);assert obj['text']==text
- price_obj,price=solve(m,ct,f'{m}_synthetic_full_domain_price',enforce=False,cap=1800)
+ try:price_obj,price=solve(m,ct,f'{m}_synthetic_full_domain_price',enforce=False,cap=1800)
+ except subprocess.TimeoutExpired:
+  price=dict(seconds=1800,status='UNKNOWN_PRICE_CAP',lower_bound_seconds=1800,nominal_domain=DOMAINS[m],coverage_credit=0)
+  write(R/f'{m}_PRICE_CAP1075.json',price)
  result=dict(machine=m,passed=all(caught.values()),reduced=rows,fault_classes_caught=caught,supplied_key_roundtrip=call,price=price,domain=DOMAINS[m],admissibility=False)
  write(R/f'{m}_CONTROLS_PRICE1075.json',result);clock('nominal_qualification_complete',machine=m,seconds=price['seconds']);checkpoint(f'{m} nominal-domain controls and synthetic price');return result
 
