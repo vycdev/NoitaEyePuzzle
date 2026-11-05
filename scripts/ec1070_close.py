@@ -19,7 +19,11 @@ def recount():
     if call['enforce_admissibility']and call['machine']in NA:assert namespaces()[0]['no_double_key'](call['machine'],tuple_key(w['key']))
     pairs+=1;chars+=sum(map(len,w['text']));mutant_pairs+=call['fault']!=0
   rows.append(dict(machine=call['machine'],label=call['label'],nominal_keys_covered=obj['nominal_keys_covered'],witnesses=len(witness),seconds=call['seconds'],output=call['output'],reencryption_pairs=len(witness)))
- result=dict(calls=len(calls),nominal_keys_covered=sum(r['nominal_keys_covered']for r in rows),emitted_pairs=pairs,characters=chars,mutant_pairs=mutant_pairs,ordinary_pairs=pairs-mutant_pairs,independent_forward_reencrypts_all=True,verification='Literal Python whole-deck implementation from pinned recipes, separate from C++ enumerator. Every emitted pair, including semantic-fault diagnostics under their disclosed fault law, re-encrypted. Zero-witness Eye inputs are never reopened during recount.',rows=rows)
+ caps=[]
+ for seal in sorted(R.glob('*_OUTPUT_SEAL1070.json')):
+  for row in read(seal).get('calls',[]):
+   if row['call'].get('status')=='UNKNOWN_TIME_CAP':caps.append(dict(seal=pin(seal),i=row['i'],kind=row['kind'],call=row['call'],nominal_key_coverage_credit=0))
+ result=dict(capped_calls=caps,calls=len(calls),nominal_keys_covered=sum(r['nominal_keys_covered']for r in rows),emitted_pairs=pairs,characters=chars,mutant_pairs=mutant_pairs,ordinary_pairs=pairs-mutant_pairs,independent_forward_reencrypts_all=True,verification='Literal Python whole-deck implementation from pinned recipes, separate from C++ enumerator. Every emitted pair, including semantic-fault diagnostics under their disclosed fault law, re-encrypted. Zero-witness Eye inputs are never reopened during recount.',rows=rows)
  write(R/'RECOUNT1070.json',result);clock('closeout_recount_complete',pairs=pairs,characters=chars,calls=len(calls));return result
 
 def finish():
@@ -34,7 +38,7 @@ def finish():
    ready.append(dict(machine=m,nominal_domain=DOMAINS[m],measured_price_seconds=c['price']['seconds'],status=s,gate_receipts=pins,engine=pin(G/'ec1070_engine'),freeze=pin(R/'FREEZE1070.json')))
   write(R/'REQUEST_DRAFT_1070_READY.json',dict(status='UNSUBMITTED',machines=ready,scope='Draft for lane3 job queue only; no submission and no repeat of consumed Eye authorizations.',workers=1))
  used_books=[]
- for p in sorted(list(R.glob('*_SOURCE_FREEZE1070.json'))+list(R.glob('*_SOURCE_FREEZE_SUPPLEMENT1070.json'))):
+ for p in sorted(list(R.glob('*_SOURCE_FREEZE1070.json'))+list(R.glob('*_SOURCE_FREEZE_SUPPLEMENT*1070.json'))):
   used_books.extend(dict(machine=next(m for m in sorted(MACHINES,key=len,reverse=True)if p.name.startswith(m+'_')),cohort='gate'if'_GATE_'in p.name else'pilot',**b)for b in read(p)['books'])
  write(R/'SOURCE_USAGE1070.json',dict(used_ids=sorted({b['book']for b in used_books}),books=used_books,training_only_ids=[11,84],reserved_manifest=pin(R/'RESERVATIONS1070.json')))
  eye_pins={}
@@ -43,7 +47,7 @@ def finish():
   if '_eye_'in call['label']:
    for k in ['input','output']:eye_pins[call[k]['path']]=call[k]
  generated=[eye_pins.get(str(p.relative_to(ROOT)))or pin(p)for p in sorted(G.rglob('*'))if p.is_file()];write(R/'GENERATED_MANIFEST1070.json',dict(files=generated,file_count=len(generated),eye_input_pins_reused_from_sealed_calls_without_reopening=True,bytes=sum(p['bytes']for p in generated),reproduction='Use new owned output directory and a new clock. ec1070_stage0.py;ec1070_freshness.py;ec1070_admissibility.py;ec1070_run.py;ec1070_preplant.py;ec1070_campaign.py;ec1070_close.py. Never rerun consumed Eye stages. Regenerate public source URLs from reservations/source freezes; fixed1070seeds and laws are committed.',dependencies='Python3.12,numpy,clang++ C++17; standard library; no package installs.',workers=1))
- head=subprocess.check_output(['git','rev-parse','HEAD'],text=True).strip();history=subprocess.check_output(['git','log','--format=%h %s','--all','--grep=Step1070:'],text=True).splitlines();lines=[]
+ head=subprocess.check_output(['git','rev-parse','HEAD'],text=True).strip();history=subprocess.check_output(['git','log','--format=%h %s','--all','--grep=Step1070:'],text=True).splitlines();history=[h for h in history if any(x in h for x in ['push source reservations','reservation delta','checkpoint complete','freeze tested','passing gate and one-call','four sealed Eye-parent','single full-domain Eye','fresh source-only','final independent recount'])];lines=[]
  for m in MACHINES:
   s=next(x for x in status if x['machine']==m);c=next(x for x in controls if x['machine']==m);gate=str(s.get('gate_score'))+'/4'if s.get('gate_score')is not None else'not run';wall=f"{s['eye_wall_seconds']:.6f}s"if'eye_wall_seconds'in s else'no Eye call';keys=f"{s['keys_counted']:,} nominal / {s['admissible_keys']:,} admissible / {s['legal_keys']} legal"if'keys_counted'in s else f"{DOMAINS[m]:,} nominal / {c['lawful_domain']:,} admissible"
   lines.append(f"- **{m}: {s['verdict']}**; {keys}; pilot {s.get('pilot_score','not run')}; gate {gate}; {wall}.")
@@ -84,13 +88,13 @@ Passing gate receipts and the Eye freeze are pushed, then four actual-parent com
 
 ## Recount and delivery
 
-RECOUNT1070 independently re-encrypts **{r['emitted_pairs']:,}emitted key/text pairs /{r['characters']:,}characters**, including **{r['ordinary_pairs']:,}ordinary** and **{r['mutant_pairs']:,}deliberate-fault** pairs under their disclosed rules. It accounts for **{r['calls']}complete calls /{r['nominal_keys_covered']:,}nominal key visits** across development, qualification, prices, pilots, gates and Eye/null calls; repeated diagnostics earn no extra recovery credit. Zero-witness Eye inputs are not reopened at closeout. The generated manifest hashes every task-local input, evaluator answer, output, public book, table and binary; all bulk stays ignored.
+RECOUNT1070 independently re-encrypts **{r['emitted_pairs']:,}emitted key/text pairs /{r['characters']:,}characters**, including **{r['ordinary_pairs']:,}ordinary** and **{r['mutant_pairs']:,}deliberate-fault** pairs under their disclosed rules. It accounts for **{r['calls']}complete calls /{r['nominal_keys_covered']:,}nominal paid keys covered** across development, qualification, prices, pilots, gates and Eye/null calls; exact q-independent legality rejection counts all paid qvalues without looping illegal qentries. Repeated diagnostics earn no extra recovery credit. **{len(r['capped_calls'])} capped production calls remain UNKNOWN with zero coverage/recovery credit**; their sealed receipts are listed separately in RECOUNT1070. Zero-witness Eye inputs are not reopened at closeout. The generated manifest hashes every task-local input, evaluator answer, output, public book, table and binary; all bulk stays ignored.
 
 Artifact budget, Python ASTs, C++syntax and whitespace are checked before the final commit. No research-map build is run in this side lane. All task/temp/cache writes stay in this repository; other clones are read-only source/metadata locations. No private fixture/scratch search, historical Eye answer, protected long-job scientific content, game/Steam/login, global install, external research post/contact, other-process intervention, power/system setting or event-log access occurs. The requested Git pushes are the only external writes.
 
 Checkpoint history before final closeout:
 
-'''+ '\n'.join('- '+v for v in history)+'\n\nNEXT: Measure plaintext ambiguity on the revealed finite-recipe synthetic censuses and freeze fresh98percent-plus-certified-equivalence gates for the machines blocked only by the stricter exact4of4rule.\n'
+'''+ '\n'.join('- '+v for v in history)+'\n\nNEXT: Run a fresh98percent-plus-certified-equivalence gate for RAILRING using the frozen exact decoder; keep every1070strict4of4verdict unchanged.\n'
  (ROOT/'notes/EXACT_CENSUS_20261105.md').write_text(text)
  pending=['The exact finite-recipe censuses bypass the detector\'s unproven copy premises; per-machine verdicts and gate receipts are in the linked report. No readable Eye plaintext appeared, and three1058recipes have empty lawful key domains under their frozen universal no-double rule.','','|Date/Tier/ID|Hypothesis|Expected/test|Result|','|---|---|---|---|']
  for m in MACHINES:
