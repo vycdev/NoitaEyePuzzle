@@ -1,0 +1,44 @@
+{
+  "arm": "CYL7",
+  "before_new_gate_plants": true,
+  "budget": {
+    "classes": 65536,
+    "seconds": 300
+  },
+  "cohort": "gate_owner",
+  "files": [
+    {
+      "bytes": 8334,
+      "path": "scripts/sp1083_owner_rule.py",
+      "sha256": "642b0e5f913f738ae12367505f2c4f961e413becdb898e472573c03101d0a9e7"
+    }
+  ],
+  "kind": "EN32",
+  "model_and_settings": {
+    "bytes": 2534,
+    "path": "results/starprop_1083_20261105/WIDE_ALPHABETS_FREEZE1083.json",
+    "sha256": "72babd167074148490bda0e3b1604e073dc3af7ea05e5185d8d594a6cbda9ed8"
+  },
+  "nulls": 4,
+  "nulls_law": "Unchanged frozen block law, all83generating-table reset conflicts and whole-family two-edge parent exclusion.",
+  "owner_gate": "Atleast3/4>=98%withlegalfullciphertext-equivalencewitnesses;all4nullscompleteempty. IncompleteplantcensusesremainUNKNOWN.",
+  "owner_rule": "# Owner decision: recovery gate amended to 98% plus proven equivalence (October 27, 2026)\n\nAfter notes/RING_PLAINTEXT_IDENTIFIABILITY_20261027.md showed that ring-type near-class ciphers\nadmit thousands of ciphertext-equivalent plaintexts differing in 1-17 of 1,027 characters (so exact\nplaintext is unrecoverable in principle), the owner, asked directly by the orchestrator (Claude),\nchose \"98% + provably equivalent\". This replaces the exact-plaintext gate below. A fitted\nunknown-key recovery method passes when, in at least 3 of 4 fresh planted cases within a frozen\nbudget: at least 98% of plaintext characters are recovered correctly; every remaining difference\nfrom the planted text is certified to lie in the model's ciphertext-equivalence class (the\nalternative re-encrypts to exactly the same ciphertext under a legal key); the recovered key\nre-encrypts every message exactly; and matched null controls produce no readable text. Freeze the\nmodel, framing, solver, budget, inputs, nulls and success rule before generating the planted cases;\nseal outputs before revealing answers. Passing authorizes one actual-input run on the eyes under\nthe same frozen settings. Models whose plaintext is unique still need exact recovery to count the\nequivalence class as trivial. All other rules, including the standing owner authorization, apply.\n\n",
+  "plants": 4,
+  "seed_base": 1083720000,
+  "selector": {
+    "bytes": 2824,
+    "path": "results/starprop_1083_20261105/SELECTOR_EN32_FREEZE1083.json",
+    "sha256": "2f1f10d02c8579a707fac26c173149a97f0503d249559ee3980a0f0be70aff72"
+  },
+  "solver": {
+    "bytes": 81416,
+    "path": "generated/sp1083/fixed",
+    "sha256": "c9fff1bc7488a026d10362b32bcfa4c2f9c78b9829bb672e9011623beaa6b1dd"
+  },
+  "source": "First4new eligible public books from unchanged reserved pools; no source/key/outcome redraw. Same SOURCE_JOIN_FREEZE1079.",
+  "success_rule": {
+    "bytes": 3288,
+    "path": "results/starprop_1083_20261105/OWNER_RULE_CLARIFICATION1083.json",
+    "sha256": "a971ffa6d85c2f07ab62c34cf65c16e5dfcd41fd7947c5d1086978e5b8dbf5a8"
+  }
+}
