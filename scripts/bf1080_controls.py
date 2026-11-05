@@ -94,6 +94,14 @@ def known_controls():
    if exists:assert plaintext(o['classes'][0],list(map(len,ct)))==given
    rows.append(dict(model=m,case=ci,oracle_parent_exists=exists,exact_containment_equal=True,call=c))
  write(R/'PARENT_CONTAINMENT_CONTROLS1080.json',dict(status='PASS',rows=rows));clock('parent_containment_controls_complete')
+def preservation():
+ clock('readonly_preservation_before');rows=[]
+ for row in read(OLD/'ENUM1076.json')['rows']:
+  for k in ['input','output']:
+   p=row['call'][k];assert sha(ROOT/p['path'])==p['sha256'];rows.append(p)
+ for p in read(R/'PINS1080.json')['files']+read(R/'PINS1080.json')['selectors']:
+  assert sha(ROOT/p['path'])==p['sha256'];rows.append(p)
+ write(R/'READONLY_PRESERVATION1080.json',dict(status='PASS',files=rows,old_saved_inputs_outputs=32,old_sources_pins_unchanged=True));clock('readonly_preservation_complete',files=len(rows))
 def replay():
  clock('stage1_historical_empty_before');rows=[]
  for a,base in [(27,OLD),(30,OLD/'finnish/cohorts/WEAVE3')]:

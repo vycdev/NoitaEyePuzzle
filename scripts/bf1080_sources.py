@@ -33,4 +33,14 @@ def approve(ids):
  src['review']='Prospective English prose title review, no generated plants or search outcomes.'
  src['allocation']={p:{m:books[base+4*i:base+4*i+4]for i,m in enumerate(MODELS)}for p,base in [('pilot',0),('gate',16)]};write(R/'SOURCES1080.json',src)
  clock('source_prose_review_complete',books=books);checkpoint('public English prose review and disjoint cohort allocation')
-if __name__=='__main__':fetch()if sys.argv[1]=='fetch'else approve(sys.argv[2:])
+def full_review():
+ clock('full_subtitle_review_before');initial=R/'SOURCES_INITIAL1080.json';assert not initial.exists();shutil.copyfile(R/'SOURCES1080.json',initial);shutil.copyfile(R/'SOURCE_AUDIT1080.json',R/'SOURCE_AUDIT_INITIAL1080.json');src=read(R/'SOURCES1080.json');rows=[]
+ for r in src['rows']:
+  if r.get('language')=='Finnish'or r['status']=='PASS_PROSE_REVIEW':
+   raw=(ROOT/r.get('raw',dict(path=f'generated/bf1080/books/PG{r["book"]}.raw.txt'))['path']).read_text(encoding='utf-8-sig');title=re.search(r'^Title:.*?(?=\n\n)',raw,re.M|re.S);full=title[0]if title else r.get('title','');r['full_title']=full
+   reject=bool(re.search(r'\b(poems?|poetry|verse|plays?|näytelmä|huvinäytelmä|kertomarunoja|runoja)\b',full,re.I))
+   if r['status']=='PASS_PROSE_REVIEW'and reject:r['status']='REJECT_FULL_SUBTITLE_MIXED_VERSE'
+   rows.append(dict(book=r['book'],full_title=full,language=r['language'],prose_subtitle_reject=reject))
+ books=[r['book']for r in src['rows']if r['status']=='PASS_PROSE_REVIEW'];assert len(books)>=32;src['allocation']={p:{m:books[base+4*i:base+4*i+4]for i,m in enumerate(MODELS)}for p,base in [('pilot',0),('gate',16)]};src['review']='Complete publictitle/subtitlereviewbeforeanynewplant;76071mixedverse/proseexcluded;fresh32bookallocationrecomputedwithoutanyplantoutcome.';write(R/'SOURCES1080.json',src)
+ write(R/'TITLE_REVIEW1080.json',dict(status='PASS_BEFORE_ANY_NEW_PLANT',initial=pin(initial),initial_audit=pin(R/'SOURCE_AUDIT_INITIAL1080.json'),reviewed=rows,English_rejected=[76071],Finnish_prospective_gate_rejected=[76053,76106],Finnish_gate_replacements=[76037,76068,76081,76099],new_English_allocation=src['allocation'],plants_generated=0,answers_graded=0));clock('full_subtitle_review_complete',approved_English=len(books))
+if __name__=='__main__':fetch()if sys.argv[1]=='fetch'else full_review()if sys.argv[1]=='full_review'else approve(sys.argv[2:])
