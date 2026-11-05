@@ -7,7 +7,7 @@ def main():
   if f['path']=='AGENTS.md':
    assert p.read_text().split('# Superseded:')[0]==doc['owner_rule'];rows.append(dict(path=f['path'],owner_rule_unchanged=True,full_live_document_changed=sha(p)!=f['sha256']));continue
   assert sha(p)==f['sha256'],f['path'];rows.append(dict(path=f['path'],unchanged=True))
- for p in [R/'UNKNOWN_IMPLEMENTATION1083.json',R/'BUILD1083.json']:
+ for p in [R/'UNKNOWN_IMPLEMENTATION1083.json',R/'BUILD1083.json',R/'OWNER_RULE_CLARIFICATION1083.json']+list(R.glob('*_OWNER_GATE_FREEZE1083.json')):
   d=read(p);files=d.get('files',[])
   for row in d.get('rows',[]):files.extend([row['source'],row['binary']])
   for f in files:assert sha(ROOT/f['path'])==f['sha256'],f['path']
