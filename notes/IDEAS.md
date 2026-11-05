@@ -1,3 +1,26 @@
+<!-- BEGIN_DAILY_STEP1068 -->
+## Daily summary — November 5, 2026, step 1068
+
+We checked whether a second shared twenty-letter header gives a useful test of proposed puzzle text.
+All eight invented messages kept their correct starting setting, and all three deliberately broken examples were caught.
+The test rejected 112 of 128 wrong headers, below the required 95 percent threshold.
+The failed calibration stopped all proposed real-puzzle and shuffled-puzzle tests before any menu was built.
+No readable puzzle text appeared, and the next useful experiment should use repeated blocks without guessing an opening sentence.
+<!-- END_DAILY_STEP1068 -->
+
+<!-- BEGIN_STEP1068 -->
+## Step 1068 — Second-header shape calibration
+
+|Date / tier / ID|Hypothesis and fixed test|Result and scope|
+|---|---|---|
+|2026-11-05 / Tier 1 / new1580|A second 20-letter header with reset-forced prefixes can reject wrong source guesses; eight fresh prose/list plants, 16 wrong headers each, all 729 A4 roots.|UNCLEAR / SHAPE20_WEAK: truths 8/8; faults 3/3; wrong 112/128 dead (87.500%); 16 wrong entries / 21 pairs survive. Mean 0.008793s/entry. 0 menus, Eye/null calls or readable Eye text. Mandatory stop; no family exclusion or gate credit.|
+|2026-11-05 / Tier 1 / new1566|Can E4/E5 share an uninterrupted header past ciphertext fork20 because label28 agrees at26? Deterministic common-reset A4 argument, no search.|NOTHING / CLOSED_BY_A4_RESET_ARGUMENT: equal plaintext through20 would force equal ciphertext there; later common label is state-dependent. Later plaintext agreement remains possible and supplies no crib.|
+
+[Report](OPENING20_20261105.md) · [Calibration](../results/opening20_1068_20261105/CALIBRATION1068.json) · [Anatomy](../results/opening20_1068_20261105/ANATOMY1068.json) · [Recount](../results/opening20_1068_20261105/RECOUNT1068.json).
+
+NEXT: Develop a crib-free A4 consistency test from the repeated-block constraints, and calibrate it on fresh synthetic plants before any Eye use.
+<!-- END_STEP1068 -->
+
 <!-- BEGIN_DAILY_STEP1067 -->
 ## Daily summary — November 5, 2026, step 1067
 
