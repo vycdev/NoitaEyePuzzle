@@ -1,6 +1,6 @@
 # Pass-through marks and fresh FOLD4 qualification — step1062, lane2
 
-Research is in progress. Start **2026-11-05T09:15:34Z**; hard cap **210 measured awake minutes**, with a15-minute closeout reserve. The Mac never sleeps; all wall elapsed time is conservatively charged. Numerical work is limited to two serial native workers, with library thread pools fixed to one.
+**No readable Eye text appeared. P1 gains no recovery from the mark cribs; fresh FOLD4 passes its pilot/gate exactly, then has no legal Eye key.** Start **2026-11-05T09:15:34Z**; hard cap **210 measured awake minutes**, with a15-minute closeout reserve. The Mac never sleeps; all wall elapsed time is conservatively charged. Numerical work is limited to two serial native workers, with library thread pools fixed to one.
 
 ## Prospective pins and reservations
 
@@ -28,4 +28,46 @@ The synthetic mark glyphs83/84 are disjoint from the83ordinary glyphs, so there 
 
 All24outputs must be sealed before evaluator answers are reopened. This is procedural separation within one executor, not OS-enforced or independent-human blinding. Nulls preserve histograms, no doubles, opening forks, detected full isomorph spans under one common permutation, first49cells in E1/W1 and the14post-mark ciphertext sites. Caps without a key are UNKNOWN for model exclusion. The owner rule remains>=98%correct with every residual certified by an explicit legal same-ciphertext replay; the stricter null condition is zero legal emissions.
 
-Pilot, gate, Eye and FOLD4 results will be appended after their frozen stages finish.
+All24outputs are sealed before evaluator reveal. The pilot finishes at **10:23:29.567724Z /67.926awake minutes**.
+
+|P1 arm|Owner passes|Exact texts|Null legal emissions|
+|---|---:|---:|---:|
+|24letters in E1/W1, no mark information|0/4|0/4|0/4|
+|Same48letters plus14space-after cribs|0/4|0/4|0/4|
+|0letters plus14space-after cribs|0/4|0/4|0/4|
+
+**MARKS_NO_GAIN.** Every positive LDS call caps as UNKNOWN without a complete key/text; none is a family exclusion. No P1 gate or Eye plant/run is started, and no request draft is needed: the task's pilot prerequisite fails. Stage3/4 not-authorization receipts name that rule precisely. Four post-reveal provenance audits independently confirm all56marks correspond to exact public punctuation boundary offsets.
+
+The order5model regenerates to the exact historical1013/1019 hash **a859a9ba10d5408cb17aa4693ccf0d4d45f4da69af7fefee1d948f890bc0f1be**. This preservation equality is checked after generation; the actual model and scientific equations were already frozen before plants. No model choice, source choice, budget or success rule changes after generation.
+
+## Stage5: fresh FOLD4 qualification and single Eye census
+
+FOLD4 starts at **10:23:54.965526Z**, after the marks pilot stops, well before the2:40start limit. The scientific decoder is the unchanged1061 FOLD4 recipe: emitD[3a], pullT_a composed withC whereC(i)=i+1mod83, T_0identity and T_a(a>0)the two unit-stride swaps; all bodies resetD[i]=i+q. Numeric labels, letter naming and reset translation are fixed/paid as before. Complete action-table enumeration reconfirms **20,169canonical keys**, including the(u,v)~(u+3v,-v)quotient. This is fresh qualification, never retrospective restoration of1061's FAILED_CONTROL receipt.
+
+**12fresh reduced complete key-and-text sets** agree with an independent exhaustive forward source-word/key enumerator and a second literal whole-deck native census. Three fault classes are detected: wrong move/turn order9/12, missing reset9/12, ignored final observed label12/12. Critically, **all9wrong-order differences have identical key sets but different text-witness sets**; key-only comparisons would miss every one. Ignored-tail faults also have4key-only misses. **4full-size supplied-key truths /4,108characters** independently re-encrypt exactly. A full-domain price including the independent check forecasts5.780seconds for parent+4nulls plus the declared setup allowance; this is a measured forecast, not an upper bound.
+
+Fresh pilot books are **PG61016/61017**, and fresh gate books are separate **PG61000/61021/61025/61029**. All six IDs and raw/normalized/collapsed hashes are disjoint from the permitted pre-task union and reserved before any plant. Sources are the frozen1061 unedited public-window law with36opening forks and18shifted34-character copies, explicit seams and no Eye49mask conditioning. Full-size planted packets each have83labels, zero doubles, all36forks and18copies. No source/key redraw occurs.
+
+|FOLD4 stage|Exact owner recoveries|Null legal emissions|Result|
+|---|---:|---:|---|
+|Sealed pilot|4/4|0/4|PILOT_PASS|
+|Fresh owner gate|4/4|0/4|GATE_PASS|
+|Single exhaustive Eye census|0/20,169legal keys|0/4|EYE_EMPTY|
+
+Each planted packet has exactly one legal key and one plaintext class, so exact text is required and obtained: **8,216/8,216plant characters** re-encrypt independently. All8primary and8independent results per phase are sealed before evaluator reveal. The gate is pushed in765e70aa2; the single-use Eye freeze in173e413d2. All4actual-parent null outputs are searched and pushed in40fab141e before the parent call. Every full copy span, histogram, fork, first49cells, no-double and nonidentity certificate passes. Neither a language score nor a crib reaches FOLD4; the report-only A27v3 card never selects or prunes keys.
+
+The one parent primary census plus its independent verification both exhaust20,169keys and return **0legal texts**. The four matched actual-parent nulls also have0legal keys. No readability threshold is needed to establish the absence of a candidate. This is a finite frozen FOLD4 recipe result, not an exclusion ofA83/S83, pass-through marks, all A4ciphers or other deck machines. Empty parent and nulls supply no contrast or new cipher SIGNAL. The single Eye authorization is consumed; do not replay it.
+
+## Stage6: independent recount, preservation and delivery
+
+An independent direct occupancy/binomial dynamic program agrees exactly with the frozen probability polynomial; three tiny exhaustive site-subset tests also agree. It confirms **P=0.21455865030285406**. The one-sided plus-one decoy ranks are **11/201=.0547263682** for total passage length and **201/201=1** for joins. The actual18passages retain the original515summed letters; no new joined window appears.
+
+RECOUNT1062 authenticates **72P1native phase calls** (24controls+48pilot phases), **23control witnesses /8,321re-encrypted characters**, and **6,780.096aggregate native worker seconds**. Aggregate worker time is distinct from elapsed awake time and includes controls. All24pilot selections are empty. FOLD4 authenticates **74primary calls /451,882canonical starts** and **34independent calls /445,758whole-key visits**. Every **203ordinary witness /14,301characters** and **685mutant witness /3,425characters** is independently replayed; mutant witnesses are checked under their deliberately altered rules and earn no lawful-model recovery credit. Eye witness/re-encryption counts are0/0. Closeout inherits authenticated empty-Eye input hashes without refitting or reopening those inputs for decoder work.
+
+Scientific stages finish **10:24:51.147945Z /69.286awake minutes**. All own numerical children have returned. FINAL_VALIDATION1062 records Python syntax, exact historical model equality, all public source hashes and unchanged scientific source/receipt pins. Shared IDEAS/README/AGENTS/research-map files and other pending files are not locally edited; no research-map build runs. The lane's Tier1rows and exactly two plain-English summary sentences are in notes/pending/step1062_IDEAS_ROWS.md.
+
+GENERATED_MANIFEST1062 binds all ignored corpora, source/evaluator/input/output packets, binaries, model assets and logs. Exact source URLs/hashes and1062xxxxxxseeds are in the freezes/receipts. Original command sequence is: `ss1062_stage0.py`; `ss1062_facts.py freeze` then `run`; `ss1062_sources.py`; `ss1062_pcontrols.py`; `ss1062_pcampaign.py freeze` then `pilot`; `ss1062_tail.py`; `ss1062_recount.py`; `ss1062_account.py`; `ss1062_finish.py`, using `/Users/vycdev/eyeloop/venv/bin/python`. Synthetic reproduction needs a new owned output directory/start clock with the pinned scientific settings; these commands are not authorization to replay consumed Eye runs.
+
+No private fixture/scratch search, historical Eye answer, protected job content/alias/process, other-clone write, game/Steam/save/login, package/global installation, contact/external research post, unrelated-process intervention, system/power setting or event-log access occurs. Public text downloads and the requested Git pushes are the only network actions. Initial `python` was absent from the tool shell PATH; all research commands use the explicit existing venv interpreter. Every task/temp/cache/bulk write stays repository-local. Artifact-budget and whitespace checks are enforced on staged owned files before final commit/push.
+
+NEXT: Screen an81-card encoder with28/35as fixed pass-through marks against the18copy maps, starting with its exact group constraints. New owner/orchestrator direction is required; do not start it here.
