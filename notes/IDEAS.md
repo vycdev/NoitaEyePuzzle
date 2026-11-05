@@ -23575,3 +23575,40 @@ Step1046 tests whether one or two common framed symbols precede the hidden text 
 | Step | Hypothesis | Test | Result | Numbers |
 |---|---|---|---|---|
 |1046|Shared one/two-symbol leader shifts the old crib frontier|Prove DETACH/ENCIPH reductions; independent tiny controls, power pilots, null-first frozen census|IN_PROGRESS|Stage0 pins and four fresh English book reservations complete|
+
+
+<!-- BEGIN_FOLD1047_step1046_IDEAS_ROWS -->
+## Folded lane handoff — step1046_IDEAS_ROWS
+
+The old opening menus stay empty after removing or enciphering a common one- or two-symbol leader. Both alphabets match all four null controls with p = 1, so no readable text or recovery gate is admitted.
+
+| Tier | ID | Hypothesis | Test | Result | Numerical evidence | Report |
+|---|---|---|---|---|---|---|
+| 1 | step1046_A27_DETACH_1 | The transported frozen crib is legal after a common 1-symbol leader. | 12 complete tiny sets per framing; four-parent power pilot; nulls first; independent 50+50 rechecks. | NOTHING / LEGALITY_EMPTY; no SIGNAL or recovery credit. | Eye 0/1534; null 0/0/0/0; p=1; DEATHS_FIXED; no caps. | [Leader report](LEADER_FRAME_20261105.md) |
+| 1 | step1046_A27_DETACH_2 | The transported frozen crib is legal after a common 2-symbol leader. | 12 complete tiny sets per framing; four-parent power pilot; nulls first; independent 50+50 rechecks. | NOTHING / LEGALITY_EMPTY; no SIGNAL or recovery credit. | Eye 0/1534; null 0/0/0/0; p=1; DEATHS_FIXED; no caps. | [Leader report](LEADER_FRAME_20261105.md) |
+| 1 | step1046_A27_ENCIPH_1 | The transported frozen crib is legal after a common 1-symbol leader. | 12 complete tiny sets per framing; four-parent power pilot; nulls first; independent 50+50 rechecks. | NOTHING / LEGALITY_EMPTY; no SIGNAL or recovery credit. | Eye 0/1534; null 0/0/0/0; p=1; DEATHS_FIXED; no caps. | [Leader report](LEADER_FRAME_20261105.md) |
+| 1 | step1046_A27_ENCIPH_2 | The transported frozen crib is legal after a common 2-symbol leader. | 12 complete tiny sets per framing; four-parent power pilot; nulls first; independent 50+50 rechecks. | NOTHING / LEGALITY_EMPTY; no SIGNAL or recovery credit. | Eye 0/1534; null 0/0/0/0; p=1; DEATHS_FIXED; no caps. | [Leader report](LEADER_FRAME_20261105.md) |
+| 1 | step1046_A30_DETACH_1 | The transported frozen crib is legal after a common 1-symbol leader. | 12 complete tiny sets per framing; four-parent power pilot; nulls first; independent 50+50 rechecks. | NOTHING / LEGALITY_EMPTY; no SIGNAL or recovery credit. | Eye 0/1480; null 0/0/0/0; p=1; DEATHS_FIXED; no caps. | [Leader report](LEADER_FRAME_20261105.md) |
+| 1 | step1046_A30_DETACH_2 | The transported frozen crib is legal after a common 2-symbol leader. | 12 complete tiny sets per framing; four-parent power pilot; nulls first; independent 50+50 rechecks. | NOTHING / LEGALITY_EMPTY; no SIGNAL or recovery credit. | Eye 0/1480; null 0/0/0/0; p=1; DEATHS_FIXED; no caps. | [Leader report](LEADER_FRAME_20261105.md) |
+| 1 | step1046_A30_ENCIPH_1 | The transported frozen crib is legal after a common 1-symbol leader. | 12 complete tiny sets per framing; four-parent power pilot; nulls first; independent 50+50 rechecks. | NOTHING / LEGALITY_EMPTY; no SIGNAL or recovery credit. | Eye 0/1480; null 0/0/0/0; p=1; DEATHS_FIXED; no caps. | [Leader report](LEADER_FRAME_20261105.md) |
+| 1 | step1046_A30_ENCIPH_2 | The transported frozen crib is legal after a common 2-symbol leader. | 12 complete tiny sets per framing; four-parent power pilot; nulls first; independent 50+50 rechecks. | NOTHING / LEGALITY_EMPTY; no SIGNAL or recovery credit. | Eye 0/1480; null 0/0/0/0; p=1; DEATHS_FIXED; no caps. | [Leader report](LEADER_FRAME_20261105.md) |
+
+
+<!-- BEGIN_FOLD1047_step1048_IDEAS_ROWS -->
+## Folded lane handoff — step1048_IDEAS_ROWS
+
+# Step1048 pending Tier1 rows
+
+The card-return prior tested every CL keyword and A4 root, using sealed synthetic rankings and one frozen Eye ranking. CL mean savings were 1.794 bits for A27 and 2.635 bits for A30; the fit label is LEADING_FITS, the diagnostic top 20% keeps 123 of 218 short48 entries (11,607 to 2,182 entry/root incidences), and the failed CL power pilot prevents a decode replay, with no readable Eye text recovered.
+
+| Hypothesis | Expected observation | Test | Tier1 result | Numerical scope |
+|---|---|---|---|---|
+| Naming-free CL return gaps prioritize physical keywords | True keyword ranks high without guessed letters | Exact stationary first-return model; 8 English/4 Finnish fresh and 6 English/4 Finnish exposed plants | UNCLEAR; allocation-only pilot, no cipher SIGNAL | A27top5 2/14,top20 3/14; A30top5 2/8,top20 3/8 |
+| A4 roots have a useful return-gap prior | True roots retain under a small cut | Four fresh plants per alphabet, all 729/900 roots | UNCLEAR; see separate power rows | A27: 3/4 in top 5%, 3/4 in top 20%; A30: 0/4 in top 5%, 2/4 in top 20% |
+| Leading physical roots reproduce the frozen Eye score | A selected root gives a central98% Eye score | 20 best per domain, 500 public-prose simulations per root, four certified parent nulls first | UNCLEAR; LEADING_FITS is conditional scalar fit | 1,343,070rootpredictions;4certifiednulls;oneEyeS;99.9%exclusion unresolved |
+| Prior cuts reduce the 218 short48 queues | Many entries retain fewer necessary roots | Intersect one sealed Eye order with authenticated 1035 root sets | UNCLEAR; count reduction needs power before use | top20%: 123/218;11,607→2,182 incidences |
+| Root-prior order improves short-crib naming | More recoveries than0/6 | Conditional unchanged 1031 consumer at 240 seconds per plant, two structural nulls | NOT_ADMITTED_ROOTPRIOR_WEAK | NOT RUN: A27 did not pass the frozen root-prior power rule. Historical baseline remains 0/6. |
+
+Report: notes/ROOT_PRIOR_20261105.md. Compact receipts: results/root_prior_1048_20261105/. No owner-gate credit, Eye decoding, cipher SIGNAL or Tier2 promotion. 1045/1047 reservation audit is forbidden, so freshness certification has that explicit gap. Initial filename-only results inventory is disclosed; no forbidden content read.
+
+NEXT: Power-test a joint consecutive-return-gap root prior on fresh synthetic CL messages, with the source and ranking frozen before a new pilot.
