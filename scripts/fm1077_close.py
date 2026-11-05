@@ -42,7 +42,7 @@ def recount():
   grades.append(dict(machine=m,mode=mode,cohort=stage,successes=successes,null_failures=null_failures,cases=4))
  eye=[]
  for p in R.glob('*_EYE_ACCESS1077.json'):
-  x=read(p);assert x['runs']in[0,1];m,mode=p.name.split('_')[:2];gate=read(R/f'{m}_{mode}_gate_GRADE1077.json');assert gate['passed'];eye.append(dict(machine=m,mode=mode,runs=x['runs'],status=x['status']))
+  x=read(p);assert x['runs']in[0,1];m,mode=p.name.removesuffix('_EYE_ACCESS1077.json').rsplit('_',1);gate=read(R/f'{m}_{mode}_gate_GRADE1077.json');assert gate['passed'];eye.append(dict(machine=m,mode=mode,runs=x['runs'],status=x['status']))
  result=dict(calls=len(calls),complete_calls=complete,capped_calls=capped,stored_witnesses=keys,native_literal_replay=native,tiny_calls=tiny,cohorts=grades,free_null_class_transports=null_transports,free_null_planted_prose_certificates=null_prose,eye_accesses=eye,new_eye_parent_calls=sum(x['runs']for x in eye),historical_identity_eye_replays=3,zero_witness_eye_input_pins_reused=len(reused),no_zero_eye_packet_reopened=True,gate_rules_independently_recomputed=True)
  write(R/'RECOUNT1077.json',result);clock('independent_recount_complete',calls=len(calls),witnesses=keys);return result,reused
 
@@ -54,7 +54,7 @@ def manifest(reused):
   rel=str(p.relative_to(ROOT));files.append(reused[rel]if rel in reused else pin(p))
  chunks=[files[i:i+500]for i in range(0,len(files),500)]
  for i,rows in enumerate(chunks):write(R/f'GENERATED_MANIFEST1077_PART{i:02}.json',dict(files=rows))
- write(R/'GENERATED_MANIFEST1077.json',dict(files=len(files),bytes=sum(p['bytes']for p in files),parts=[pin(R/f'GENERATED_MANIFEST1077_PART{i:02}.json')for i in range(len(chunks))],dependencies='Python3.12,numpy,clang++17 compiler; standard libraries; no package install',regeneration='python scripts/fm1077_build.py; python scripts/fm1077_qualify.py; python scripts/fm1077_engine_controls.py; python scripts/fm1077_campaign.py free; python scripts/fm1077_campaign.py affine; python scripts/fm1077_close.py (historical sealed cohort generation is deterministic from recorded seeds/book bytes; do not repeat consumed Eye calls)',public_sources='Per-cohort SOURCE1077 receipts, raw/normalized pins and exact publicURLs',mutable_logs_excluded=True,reused_empty_eye_input_pins=len(reused)))
+ write(R/'GENERATED_MANIFEST1077.json',dict(files=len(files),bytes=sum(p['bytes']for p in files),parts=[pin(R/f'GENERATED_MANIFEST1077_PART{i:02}.json')for i in range(len(chunks))],dependencies='Python3.12,numpy,clang++17 compiler; standard libraries; no package install',regeneration='python scripts/fm1077_regenerate.py (synthetic-only replay from frozen public book bytes and source/seed receipts; verify SOURCE1077raw/normalized hashes when restoring books). Engine commands and binary/source pins are recorded percall. Never repeat consumed Eye calls or regrade historical gates.',public_sources='Per-cohort SOURCE1077 receipts, raw/normalized pins and exact publicURLs',mutable_logs_excluded=True,reused_empty_eye_input_pins=len(reused)))
 
 def main():
  result,reused=recount();manifest(reused);clock('closeout_recount_manifest');checkpoint('independent recount and generated manifest')

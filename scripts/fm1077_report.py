@@ -9,7 +9,7 @@ def main():
   chosen=gr or pr;counts='/'.join(str(r['witnesses'])+('+'if not r['complete']else'')for r in chosen['rows'])if chosen else'—';correct='/'.join(str(r['correct'])if r['complete']else'UNKNOWN'for r in chosen['rows'])if chosen else'—';ranks='/'.join(str(r['true_class_rank'])if r['true_class_rank']is not None else'UNKNOWN'for r in chosen['rows'])if chosen else'—'
   eyekeys=str(e['eye_keys'])if e and e.get('eye_keys')is not None else'—';seconds=f"{e['eye_seconds']:.6f}"if e and e.get('eye_seconds')is not None else'—';verdict=a['verdict'];rows.append(f"|{m}|NEW|{f.get('pilot','—')}/4|{a.get('pilot','—')}/4|{a.get('gate','—')}/4|{counts}|{correct}|{ranks}|{eyekeys}|{seconds}|{verdict}|")
   pending.append(f"|FM1077-{m}|Tier 1|Free output naming and all 6,806 affine naming maps for {m}|UNCLEAR for unrestricted naming; affine {verdict}|Free pilot {f.get('pilot','—')}/4, affine pilot {a.get('pilot','—')}/4, gate {a.get('gate','—')}/4; complete/lower-bound witnesses {counts}; Eye keys {eyekeys}, seconds {seconds}. All absorption verdicts NEW; capped cases confer no exclusion. [Report](../FREENAMING_MACHINES_20261105.md).|")
-  if e and e.get('eye_keys')is not None:parent.append((m,e))
+  if e and e.get('call'):parent.append((m,e))
  for p in R.glob('*_affine_*_GRADE1077.json'):synthetic_nulls+=4
  for p in R.glob('*_affine_EYE_NULL_SEAL1077.json'):eye_nulls+=4
  accepted=sum(card.get('card',{}).get('accepted_v3',False)for _,e in parent for card in e.get('emitted',[]));readable=accepted
