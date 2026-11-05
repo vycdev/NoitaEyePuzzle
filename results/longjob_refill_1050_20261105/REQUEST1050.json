@@ -11,7 +11,7 @@
         "final_runner_sha256": "6cc0a4d13c3c81af945f909d3f76866ca1b33fccb86919d622534b67964023a6"
       },
       "git_commit": "715b83eeb6485767d2c52a9ab4d635182ff22af6",
-      "latest_slot_status": "long job: tt1015_remainder_1050 running, accepted 11-05 04:56Z, cap 34.0 h, log ~/eyeloop/longjob/job.log",
+      "latest_slot_status": "long job: tt1015_remainder_1050 finished, accepted 11-05 04:56Z, cap 34.0 h, log ~/eyeloop/longjob/job.log",
       "request": {
         "command": [
           "/Users/vycdev/eyeloop/venv/bin/python",
@@ -30,6 +30,35 @@
       "request_sha256": "cc8b34be338073d4a2ab26656d2990f3629b24839aea972dd90a48e26d65df1a",
       "status_before": "long job: joint_long_964_20261103 expired, accepted 11-03 08:15Z, cap 44.0 h, log ~/eyeloop/longjob/job.log",
       "utc": "2026-11-05T04:50:42.030974+00:00"
+    },
+    {
+      "accepted": false,
+      "checks": {
+        "draft_sha256": "03b7952462c58d9c87ebb7211a46a1a72a3d45c64de7f9add52a8ac7e7e5df67",
+        "hash_checks": 75,
+        "unchanged_command": true
+      },
+      "git_commit": "4ea86a53486f6c2d0e87d01375d7929fa95367cf",
+      "request": {
+        "command": [
+          "/Users/vycdev/eyeloop/venv/bin/python",
+          "-B",
+          "scripts/fw1009_longrun.py",
+          "--resume",
+          "--bundle",
+          "results/finnish_wordstart_1009_20261104/generated/LONGJOB_BUNDLE1009.json",
+          "--workdir",
+          "results/finnish_wordstart_1009_20261104/generated/longjob_execution"
+        ],
+        "max_hours": 44,
+        "name": "finnish_r1_a27_1009",
+        "purpose": "Complete the original 1004 Finnish Kalevala R1/A27 crib remainder with matched nulls and decoys; any legal key decodes all nine bodies.",
+        "step": 1009,
+        "workers": 2
+      },
+      "request_sha256": "c21e10ecaf9d7cc66e27de3bb59e0b97e37d4e1a541fd3ae49fad5fac42ac882",
+      "status_before": "long job: tt1015_remainder_1050 finished, accepted 11-05 04:56Z, cap 34.0 h, log ~/eyeloop/longjob/job.log",
+      "utc": "2026-11-05T06:32:43.584525+00:00"
     }
   ]
 }

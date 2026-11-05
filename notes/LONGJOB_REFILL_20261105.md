@@ -2,7 +2,7 @@
 
 No readable Eye text appeared.
 
-Start: **2026-11-05T04:34:26+00:00**. Checkpoint: **2026-11-05T05:35:46.225016+00:00**, 3680.2 measured awake seconds. The limits are three awake hours and 120 machine minutes, including 20 for closeout. UTC elapsed measures awake time under the supplied never-sleeps premise. Blocking scheduler waits use no numerical worker. Controls use at most two numerical children in total while the slot is empty; local work drops to one once a job is accepted. Long-job worker costs belong to its separately authorized cap.
+Start: **2026-11-05T04:34:26+00:00**. Checkpoint: **2026-11-05T06:34:58.319401+00:00**, 7232.3 measured awake seconds. The limits are three awake hours and 120 machine minutes, including 20 for closeout. UTC elapsed measures awake time under the supplied never-sleeps premise. Blocking scheduler waits use no numerical worker. Controls use at most two numerical children in total while the slot is empty; local work drops to one once a job is accepted. Long-job worker costs belong to its separately authorized cap.
 
 Stage 0: all **35** historical pin checks and **75** hash-only 1009 package checks pass. The runner, engine, menus, sealed Eye packet, frozen protocol, gate admission, null certificates and package payloads match. The previous slot was expired. No joint964 result was reopened. PIPELINE_CERT1010 and its pin receipts are additionally hashed. PINS1050 records the exact input and output scope. The 1009 payloads are hash-only; its request/certificate metadata and runner source were read to preserve the unchanged submission contract.
 
@@ -20,12 +20,24 @@ The pending menu is unchanged: **3,904 calls**; TT_A27 has 1,140 (940 D1, 200 D2
 
 **tt1015_remainder_1050**: accepted; workers 2, cap 34 hours. Written 2026-11-05T04:50:42.030974+00:00; code commit `715b83eeb6485767d2c52a9ab4d635182ff22af6`. Exact request copy and SHA-256 are in REQUEST1050. The output directory was verified empty, with no control state, and is passed explicitly by `--workdir`.
 
-1015 is **not collected in this checkpoint**. The next lane-3 step collects its terminal output; no pending/running outcome or readable passage is inferred.
+**finnish_r1_a27_1009**: written, awaiting acceptance; workers 2, cap 44 hours. Written 2026-11-05T06:32:43.584525+00:00; code commit `4ea86a53486f6c2d0e87d01375d7929fa95367cf`. Exact request copy and SHA-256 are in REQUEST1050. All75package hashes were checked again immediately before writing; command, worker count, purpose and 44-hour cap match the frozen 1009 draft.
 
-Latest slot observation (2026-11-05T05:30:54.706787+00:00): `long job: tt1015_remainder_1050 running, accepted 11-05 04:56Z, cap 34.0 h, log ~/eyeloop/longjob/job.log`.
+1015 was collected after terminal scheduler status: **MENU_FINISHED_WITH_UNKNOWN_CAPS**; independently recounted **3904 completed calls**, **0 unrun**, **0 completed-call keys**, **0 witnesses including interrupted attempts**. Every emitted witness is independently re-encrypted and decoded across all nine bodies; Eye hits are compared with the 800 authenticated Eye-parent nulls and the frozen D1/D2 decoys. All-call state hash matches the runner.
+
+|Arm and kind|Calls|Keys|Caps|Exhaustive empty|
+|---|---:|---:|---:|---:|
+|TT_A27:D1|940|0|0|940|
+|TT_A27:D2|200|0|0|200|
+|TT_A30:D1|2000|0|3|1997|
+|TT_A30:D2|200|0|0|200|
+|TT_A30:real|564|0|0|564|
+
+COLLECTED1015 and RECOUNT_COLLECTED1015 hold the terminal receipts. All 564 real calls and 3,337 of 3,340 new decoy calls exhaust EMPTY. The three native 60-second TT_A30 D1 caps are ranks 2078, 2946 and 3898; they receive no absence credit or automatic retry. All 800 matched Eye-parent null calls are exhaustive EMPTY. No cipher-family exclusion or new signal follows.
+
+Latest slot observation (2026-11-05T06:34:07.710484+00:00): `long job: tt1015_remainder_1050 finished, accepted 11-05 04:56Z, cap 34.0 h, log ~/eyeloop/longjob/job.log`.
 
 All status checks are in SLOT1050. All request writes are copied in REQUEST1050; no unaccepted request is overwritten. Control bulk and per-row timing values stay ignored and hashed in GENERATED_MANIFEST1050. No shared ledger, README, AGENTS or research-map file is edited. The required two-sentence summary and Tier 1 row are in `notes/pending/step1050_IDEAS_ROWS.md`.
 
 No Eye fitting, private fixture, historical Eye answer, game/save/login access, download, package installation, external post, contact, other-process intervention or system/power change occurred. The owner recovery gate and historical artifacts remain unchanged. No readable Eye passage, new cipher SIGNAL or Tier 2 promotion is claimed.
 
-NEXT: Collect and independently grade the terminal tt1015_remainder_1050 result under the frozen 1015 protocol, then track the queued 1009 run.
+NEXT: Collect and independently grade the terminal 1009 run under its frozen package.
