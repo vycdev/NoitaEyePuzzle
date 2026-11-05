@@ -1,5 +1,18 @@
 """Reduced full-class comparisons and the two formerly capped controls."""
 from er1087_interval import *
+def identity(m):
+    old=next(c for c in read(ROOT/'results/copytransport_1085_20261105/INTERVAL_STALL1085.json')['prices'] if c['model']==m)
+    p=locate(old['input']['path']);assert sha(p)==old['input']['sha256']
+    v=list(map(int,p.read_text().split()));off=83*27
+    assert v[:off]==[(s+a+1)%83 for s in range(83) for a in range(27)]
+    B=v[off];off+=1;ct=[]
+    for _ in range(B):size=v[off];off+=1;ct.append(v[off:off+size]);off+=size
+    assert v[off]==49;off+=1
+    assert v[off:]==[x for b in range(B) for x in chart(m,b)]
+    fullpath=locate(f'generated/ct1085/outputs/full_{m}.json');full=read(fullpath)
+    assert ct==full['ciphertext'] and encode(m,full['q'],full['text'],full['naming'])==ct
+    write(R/f'{m}_ENGINEERING_IDENTITY1087.json',dict(status='PASS',model=m,original_stalled_input=old['input'],literal_same_ciphertext=True,literal_same_interval_transition_table=True,literal_same_switch_and_charts=True,truth_control=pin(fullpath),original_status=old['status'],original_stall_classes=old['witnesses']))
+    return full
 def prefix_witnesses(path,limit=5000):
     """Stream a bounded prefix of the already sealed synthetic class set."""
     decoder=json.JSONDecoder()
@@ -42,7 +55,7 @@ def reduced():
     write(R/'INTERVAL_REDUCED1087.json',dict(status='PASS',rows=rows))
     checkpoint('qualify register best-first adapter against all four1085 reduced class sets')
 def engineering(m,cap=600):
-    full=read(locate(f'generated/ct1085/outputs/full_{m}.json'))
+    full=identity(m)
     ct=full['ciphertext'];truth=full['text'];q=full['q'];sig=full['naming']
     assert encode(m,q,truth,sig)==ct
     # Prove whether the requested true-class-in-top5 condition is even possible.
