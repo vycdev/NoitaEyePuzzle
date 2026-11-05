@@ -3,7 +3,7 @@ from fm1077_solver import *
 _tree=ast.parse((ROOT/'scripts/rt1065_controls.py').read_text());_nodes=[n for n in _tree.body if isinstance(n,ast.FunctionDef)and n.name in ['opening','lcp','plaintext']or isinstance(n,ast.Assign)and any(isinstance(t,ast.Name)and t.id=='COPIES'for t in n.targets)];exec(compile(ast.Module(body=_nodes,type_ignores=[]),'pinned1075_source1077','exec'),globals())
 ORDER=['RAILRING','SD_TRIT','AQ82','AT82','ABIT82','AQ41','FOLDMOB','RAILPAIR','WALL9','WALL81','WALL82','FOLDA81','DTRI','S3C7C41']
 def settings():return read(R/'FREEZE1077.json')
-def seed(m,mode,stage):return settings()[stage+'_seeds'][m]+(2000000 if mode=='affine'else 0)
+def seed(m,mode,stage):return read(R/'AFFINE_PRODUCTION_FREEZE1077.json')[stage+'_seeds'][m]if mode=='affine'else settings()[stage+'_seeds'][m]
 def opening_ok(text):return list(map(len,text))==L and all(lcp(text[i],text[j])==opening(i,j)for i,j in itertools.combinations(range(9),2))
 def fetch(bid):
  p=G/f'books/pg{bid}.txt';url=f'https://www.gutenberg.org/cache/epub/{bid}/pg{bid}.txt'
@@ -29,6 +29,7 @@ def prepare(m,mode,stage):
  clock('prepare',machine=m,mode=mode,cohort=stage);path=R/f'{m}_{mode}_{stage}_INPUT_SEAL1077.json'
  if path.exists():return read(path)['cases']
  pushed(R/'FREEZE1077.json');pushed(R/'IMPLEMENTATION1077.json')
+ if mode=='affine':pushed(R/'AFFINE_PRODUCTION_FREEZE1077.json')
  if m=='FOLDMOB'and mode=='affine':
   fp=R/('FOLDMOB_AFFINE_CANON_IMPLEMENTATION1077.json'if(R/'FOLDMOB_AFFINE_CANON_IMPLEMENTATION1077.json').exists()else'FOLDMOB_AFFINE_IMPLEMENTATION1077.json');pushed(fp);assert sha(ROOT/read(fp)['binary']['path'])==read(fp)['binary']['sha256']
  if mode=='affine'and m in ['WALL81','FOLDA81']and(R/'RESET_PREFIX_IMPLEMENTATION1077.json').exists():
