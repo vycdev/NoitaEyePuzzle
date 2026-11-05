@@ -1,0 +1,43 @@
+{
+  "binary": {
+    "bytes": 57032,
+    "path": "results/marathon81_1054_20261105/generated/engine",
+    "sha256": "70db73af86ef5f0df2b392f83968d4ff5f15fb9fb326e5eea211d8232a2d1270"
+  },
+  "budget_seconds_per_call": 60,
+  "controls": {
+    "bytes": 38721,
+    "path": "results/marathon81_1054_20261105/CONTROLS1054.json",
+    "sha256": "3333800ad0519865ab08187fd1837c29d0d6c33a2d8f4a2095099be13f277059"
+  },
+  "crib_letters": 0,
+  "facts": "Generate all4 fixed parents without redraw; source constructor and framing identical to frozen Stage2. Report fact failures without source/key tuning.",
+  "key_seed": "1054310000+100*m+i",
+  "model": {
+    "bytes": 6925,
+    "path": "scripts/m81_1054_model.py",
+    "sha256": "d64eea3c8f476bcd6ccea4737c662a915e20a4f8b68f32023a971a29992c5d18"
+  },
+  "models": [
+    "QROW",
+    "TRIROW"
+  ],
+  "null_seed": "1054320000+100*m+i",
+  "nulls_per_model": 4,
+  "plants_per_model": 4,
+  "seal": "Seal all16 output packets for both models before opening any planted answer packet for grading; same-executor procedural separation.",
+  "selection": "Lexicographically smallest complete legal(k,u,v,q), no text score or judge. Report all complete legal keys.",
+  "solver": {
+    "bytes": 3438,
+    "path": "scripts/m81_1054_engine.cpp",
+    "sha256": "5a7cca15400450c7b6427f8e102954daa4930af041e0b3036c8ee0245423a0e2"
+  },
+  "solver_starts_per_call": 14886936,
+  "source_books": [
+    1095,
+    430
+  ],
+  "source_seed": "1054300000+100*m+i",
+  "success": "At least3/4 >=98% characters; every residual is a legal ciphertext-equivalent plaintext; all9 bodies reencrypt exactly; zero null emissions. Unique plaintext must be exact.",
+  "whole_domain_keys": 45763544
+}

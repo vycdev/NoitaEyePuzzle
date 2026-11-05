@@ -1,0 +1,1264 @@
+{
+  "binary": {
+    "bytes": 57032,
+    "path": "results/marathon81_1054_20261105/generated/engine",
+    "sha256": "70db73af86ef5f0df2b392f83968d4ff5f15fb9fb326e5eea211d8232a2d1270"
+  },
+  "caught_faults": 6,
+  "development": [
+    {
+      "call": {
+        "a": 27,
+        "decoded_events": 37081754,
+        "fault": 0,
+        "finalizer_calls": 4,
+        "input": {
+          "bytes": 2997,
+          "path": "results/marathon81_1054_20261105/generated/inputs/call_development_QROW.txt",
+          "sha256": "6dcbc0639fc958bbc67a4173b2ebfd0c13b83e998c024d181d2340a2336b0c37"
+        },
+        "keys": 4,
+        "label": "development_QROW",
+        "model": "QROW",
+        "n": 83,
+        "output": {
+          "bytes": 2909,
+          "path": "results/marathon81_1054_20261105/generated/outputs/call_development_QROW.json",
+          "sha256": "c222e762c9d8908138caeb72f63f6b4a769ead823a6f90b890e4ace60c54d045"
+        },
+        "selected_characters": 1027,
+        "starts": 14886936,
+        "supplied_key": false,
+        "wall_seconds": 3.77289004198974
+      },
+      "key_count": 4,
+      "model": "QROW"
+    },
+    {
+      "call": {
+        "a": 27,
+        "decoded_events": 37088394,
+        "fault": 0,
+        "finalizer_calls": 2,
+        "input": {
+          "bytes": 2992,
+          "path": "results/marathon81_1054_20261105/generated/inputs/call_development_TRIROW.txt",
+          "sha256": "2579f59b1051e08cc3bfd3c82a6479dc98829620b21a47f265da9d204ee40e42"
+        },
+        "keys": 2,
+        "label": "development_TRIROW",
+        "model": "TRIROW",
+        "n": 83,
+        "output": {
+          "bytes": 2883,
+          "path": "results/marathon81_1054_20261105/generated/outputs/call_development_TRIROW.json",
+          "sha256": "169d9e6ba708bc3f7d94412425f2351f19b176898b92241434797f26057af2a0"
+        },
+        "selected_characters": 1027,
+        "starts": 14886936,
+        "supplied_key": false,
+        "wall_seconds": 3.737795583991101
+      },
+      "key_count": 2,
+      "model": "TRIROW"
+    }
+  ],
+  "faults": [
+    {
+      "call": {
+        "a": 2,
+        "decoded_events": 320,
+        "fault": 1,
+        "finalizer_calls": 0,
+        "input": {
+          "bytes": 20,
+          "path": "results/marathon81_1054_20261105/generated/inputs/call_fault_QROW_1_0.txt",
+          "sha256": "32fb841cd2d384f17ecdb6f2ed8ce6c849e3e726fcfd88bff4a3d3abe5b241eb"
+        },
+        "keys": 0,
+        "label": "fault_QROW_1_0",
+        "model": "QROW",
+        "n": 5,
+        "output": {
+          "bytes": 140,
+          "path": "results/marathon81_1054_20261105/generated/outputs/call_fault_QROW_1_0.json",
+          "sha256": "11cf4c6c6f0d807a39f130dc98ac2262cd2c527a1752b5df385d35bc00160406"
+        },
+        "selected_characters": 0,
+        "starts": 128,
+        "supplied_key": false,
+        "wall_seconds": 0.007815416989615187
+      },
+      "case": 0,
+      "caught": true,
+      "expected": 4,
+      "fault": 1,
+      "model": "QROW",
+      "mutant": 0,
+      "name": "discard decoded predecessor"
+    },
+    {
+      "call": {
+        "a": 2,
+        "decoded_events": 400,
+        "fault": 2,
+        "finalizer_calls": 7,
+        "input": {
+          "bytes": 20,
+          "path": "results/marathon81_1054_20261105/generated/inputs/call_fault_QROW_2_1.txt",
+          "sha256": "307e64e3c752a7556d2576ef661ab78f82a7e2aea10b3bf343645a77e294f2ad"
+        },
+        "keys": 7,
+        "label": "fault_QROW_2_1",
+        "model": "QROW",
+        "n": 5,
+        "output": {
+          "bytes": 233,
+          "path": "results/marathon81_1054_20261105/generated/outputs/call_fault_QROW_2_1.json",
+          "sha256": "4891ffea0d0eb797e1d8d317197b69bacc3f07a8153db171c79a699dde413afc"
+        },
+        "selected_characters": 7,
+        "starts": 128,
+        "supplied_key": false,
+        "wall_seconds": 0.01030604200786911
+      },
+      "case": 1,
+      "caught": true,
+      "expected": 8,
+      "fault": 2,
+      "model": "QROW",
+      "mutant": 7,
+      "name": "wrong row modulus83 instead82"
+    },
+    {
+      "call": {
+        "a": 2,
+        "decoded_events": 368,
+        "fault": 3,
+        "finalizer_calls": 8,
+        "input": {
+          "bytes": 20,
+          "path": "results/marathon81_1054_20261105/generated/inputs/call_fault_QROW_3_0.txt",
+          "sha256": "32fb841cd2d384f17ecdb6f2ed8ce6c849e3e726fcfd88bff4a3d3abe5b241eb"
+        },
+        "keys": 8,
+        "label": "fault_QROW_3_0",
+        "model": "QROW",
+        "n": 5,
+        "output": {
+          "bytes": 243,
+          "path": "results/marathon81_1054_20261105/generated/outputs/call_fault_QROW_3_0.json",
+          "sha256": "99c0aba98cde574d12a2c2185a642a15364305138b17f4df797665e555120ba9"
+        },
+        "selected_characters": 7,
+        "starts": 128,
+        "supplied_key": false,
+        "wall_seconds": 0.01069762499537319
+      },
+      "case": 0,
+      "caught": true,
+      "expected": 4,
+      "fault": 3,
+      "model": "QROW",
+      "mutant": 8,
+      "name": "ignore last observed character"
+    },
+    {
+      "call": {
+        "a": 2,
+        "decoded_events": 352,
+        "fault": 1,
+        "finalizer_calls": 0,
+        "input": {
+          "bytes": 20,
+          "path": "results/marathon81_1054_20261105/generated/inputs/call_fault_TRIROW_1_0.txt",
+          "sha256": "751f0e7a66e21ba373e22a2732c3ff231a33f1be052aefbc3878ac99713d11a1"
+        },
+        "keys": 0,
+        "label": "fault_TRIROW_1_0",
+        "model": "TRIROW",
+        "n": 5,
+        "output": {
+          "bytes": 140,
+          "path": "results/marathon81_1054_20261105/generated/outputs/call_fault_TRIROW_1_0.json",
+          "sha256": "e971f4732e229ef8cb821aeeb4d89cea2018759df05c9b8513a108b95a761724"
+        },
+        "selected_characters": 0,
+        "starts": 128,
+        "supplied_key": false,
+        "wall_seconds": 0.011343292018864304
+      },
+      "case": 0,
+      "caught": true,
+      "expected": 12,
+      "fault": 1,
+      "model": "TRIROW",
+      "mutant": 0,
+      "name": "discard decoded predecessor"
+    },
+    {
+      "call": {
+        "a": 2,
+        "decoded_events": 394,
+        "fault": 2,
+        "finalizer_calls": 9,
+        "input": {
+          "bytes": 20,
+          "path": "results/marathon81_1054_20261105/generated/inputs/call_fault_TRIROW_2_0.txt",
+          "sha256": "751f0e7a66e21ba373e22a2732c3ff231a33f1be052aefbc3878ac99713d11a1"
+        },
+        "keys": 9,
+        "label": "fault_TRIROW_2_0",
+        "model": "TRIROW",
+        "n": 5,
+        "output": {
+          "bytes": 253,
+          "path": "results/marathon81_1054_20261105/generated/outputs/call_fault_TRIROW_2_0.json",
+          "sha256": "e98e41bbd55525e448420044d1f3a02eae1b40944989b027acbd0257af8bd570"
+        },
+        "selected_characters": 7,
+        "starts": 128,
+        "supplied_key": false,
+        "wall_seconds": 0.010790958011057228
+      },
+      "case": 0,
+      "caught": true,
+      "expected": 12,
+      "fault": 2,
+      "model": "TRIROW",
+      "mutant": 9,
+      "name": "wrong row modulus83 instead82"
+    },
+    {
+      "call": {
+        "a": 2,
+        "decoded_events": 404,
+        "fault": 3,
+        "finalizer_calls": 16,
+        "input": {
+          "bytes": 20,
+          "path": "results/marathon81_1054_20261105/generated/inputs/call_fault_TRIROW_3_0.txt",
+          "sha256": "751f0e7a66e21ba373e22a2732c3ff231a33f1be052aefbc3878ac99713d11a1"
+        },
+        "keys": 16,
+        "label": "fault_TRIROW_3_0",
+        "model": "TRIROW",
+        "n": 5,
+        "output": {
+          "bytes": 324,
+          "path": "results/marathon81_1054_20261105/generated/outputs/call_fault_TRIROW_3_0.json",
+          "sha256": "3ef4ebfae33a01dfcbc116484a12edc1e909f105c7f362df01fe717463e932b5"
+        },
+        "selected_characters": 7,
+        "starts": 128,
+        "supplied_key": false,
+        "wall_seconds": 0.012501332996180281
+      },
+      "case": 0,
+      "caught": true,
+      "expected": 12,
+      "fault": 3,
+      "model": "TRIROW",
+      "mutant": 16,
+      "name": "ignore last observed character"
+    }
+  ],
+  "independence": "Separate literal forward source-word enumeration, production inverse decoder and direct physical replay; same executor, no independent person/OS blindness.",
+  "reduced": [
+    {
+      "call": {
+        "a": 2,
+        "decoded_events": 368,
+        "fault": 0,
+        "finalizer_calls": 4,
+        "input": {
+          "bytes": 20,
+          "path": "results/marathon81_1054_20261105/generated/inputs/call_tiny_QROW_0.txt",
+          "sha256": "32fb841cd2d384f17ecdb6f2ed8ce6c849e3e726fcfd88bff4a3d3abe5b241eb"
+        },
+        "keys": 4,
+        "label": "tiny_QROW_0",
+        "model": "QROW",
+        "n": 5,
+        "output": {
+          "bytes": 203,
+          "path": "results/marathon81_1054_20261105/generated/outputs/call_tiny_QROW_0.json",
+          "sha256": "31441d771faaf7b005bcabf7e3120f5af39d32e587ea7a6cdff361c00a3b4052"
+        },
+        "selected_characters": 7,
+        "starts": 128,
+        "supplied_key": false,
+        "wall_seconds": 0.42240133398445323
+      },
+      "case": 0,
+      "complete_keys": 320,
+      "expected": 4,
+      "model": "QROW",
+      "observed": 4
+    },
+    {
+      "call": {
+        "a": 2,
+        "decoded_events": 404,
+        "fault": 0,
+        "finalizer_calls": 8,
+        "input": {
+          "bytes": 20,
+          "path": "results/marathon81_1054_20261105/generated/inputs/call_tiny_QROW_1.txt",
+          "sha256": "307e64e3c752a7556d2576ef661ab78f82a7e2aea10b3bf343645a77e294f2ad"
+        },
+        "keys": 8,
+        "label": "tiny_QROW_1",
+        "model": "QROW",
+        "n": 5,
+        "output": {
+          "bytes": 243,
+          "path": "results/marathon81_1054_20261105/generated/outputs/call_tiny_QROW_1.json",
+          "sha256": "a7ccb5350f3eb2cbbd21643515ce7ee3e0c427f4b4353f939dacddac8a67e31b"
+        },
+        "selected_characters": 7,
+        "starts": 128,
+        "supplied_key": false,
+        "wall_seconds": 0.011928666004678234
+      },
+      "case": 1,
+      "complete_keys": 320,
+      "expected": 8,
+      "model": "QROW",
+      "observed": 8
+    },
+    {
+      "call": {
+        "a": 2,
+        "decoded_events": 488,
+        "fault": 0,
+        "finalizer_calls": 0,
+        "input": {
+          "bytes": 20,
+          "path": "results/marathon81_1054_20261105/generated/inputs/call_tiny_QROW_2.txt",
+          "sha256": "78a12ea3a980ea186254fb4cd4522fdd3abf0bf433ef27d5bfd48ff32e8d7e32"
+        },
+        "keys": 0,
+        "label": "tiny_QROW_2",
+        "model": "QROW",
+        "n": 5,
+        "output": {
+          "bytes": 140,
+          "path": "results/marathon81_1054_20261105/generated/outputs/call_tiny_QROW_2.json",
+          "sha256": "414f9e04179e3a9dbf7571a098a7afcdf43098154c63794b4ec4b838ef7c1f2d"
+        },
+        "selected_characters": 0,
+        "starts": 128,
+        "supplied_key": false,
+        "wall_seconds": 0.011618874996202067
+      },
+      "case": 2,
+      "complete_keys": 320,
+      "expected": 0,
+      "model": "QROW",
+      "observed": 0
+    },
+    {
+      "call": {
+        "a": 2,
+        "decoded_events": 404,
+        "fault": 0,
+        "finalizer_calls": 12,
+        "input": {
+          "bytes": 20,
+          "path": "results/marathon81_1054_20261105/generated/inputs/call_tiny_QROW_3.txt",
+          "sha256": "e41cadfdb8bb373954fb9c7831d9cd7c3b06226f4d1b8b5903eafb0e6f8724c7"
+        },
+        "keys": 12,
+        "label": "tiny_QROW_3",
+        "model": "QROW",
+        "n": 5,
+        "output": {
+          "bytes": 284,
+          "path": "results/marathon81_1054_20261105/generated/outputs/call_tiny_QROW_3.json",
+          "sha256": "64bc91289f0101cdda5553fb6725842336322871ef88f06c50efff6261e00c1e"
+        },
+        "selected_characters": 7,
+        "starts": 128,
+        "supplied_key": false,
+        "wall_seconds": 0.012124583008699119
+      },
+      "case": 3,
+      "complete_keys": 320,
+      "expected": 12,
+      "model": "QROW",
+      "observed": 12
+    },
+    {
+      "call": {
+        "a": 2,
+        "decoded_events": 372,
+        "fault": 0,
+        "finalizer_calls": 8,
+        "input": {
+          "bytes": 20,
+          "path": "results/marathon81_1054_20261105/generated/inputs/call_tiny_QROW_4.txt",
+          "sha256": "33f14090156e82f3600aafd4c8e76580ff59489509811a88cfce6f325ab35f98"
+        },
+        "keys": 8,
+        "label": "tiny_QROW_4",
+        "model": "QROW",
+        "n": 5,
+        "output": {
+          "bytes": 243,
+          "path": "results/marathon81_1054_20261105/generated/outputs/call_tiny_QROW_4.json",
+          "sha256": "f0fd800b752a3a557e11dc5bad2455c949c38ed6dc1474e16a2f01604d9af238"
+        },
+        "selected_characters": 7,
+        "starts": 128,
+        "supplied_key": false,
+        "wall_seconds": 0.011762250011088327
+      },
+      "case": 4,
+      "complete_keys": 320,
+      "expected": 8,
+      "model": "QROW",
+      "observed": 8
+    },
+    {
+      "call": {
+        "a": 2,
+        "decoded_events": 432,
+        "fault": 0,
+        "finalizer_calls": 0,
+        "input": {
+          "bytes": 20,
+          "path": "results/marathon81_1054_20261105/generated/inputs/call_tiny_QROW_5.txt",
+          "sha256": "4380df04469a94fb40e4e7909d7489c3e78a24cf64ba1450e82ac236671774ee"
+        },
+        "keys": 0,
+        "label": "tiny_QROW_5",
+        "model": "QROW",
+        "n": 5,
+        "output": {
+          "bytes": 141,
+          "path": "results/marathon81_1054_20261105/generated/outputs/call_tiny_QROW_5.json",
+          "sha256": "75993e6721cdbe05f6d35000334c14ed880e9699b293f4307cf60f5a5e86c03f"
+        },
+        "selected_characters": 0,
+        "starts": 128,
+        "supplied_key": false,
+        "wall_seconds": 0.012804625002900138
+      },
+      "case": 5,
+      "complete_keys": 320,
+      "expected": 0,
+      "model": "QROW",
+      "observed": 0
+    },
+    {
+      "call": {
+        "a": 2,
+        "decoded_events": 476,
+        "fault": 0,
+        "finalizer_calls": 8,
+        "input": {
+          "bytes": 20,
+          "path": "results/marathon81_1054_20261105/generated/inputs/call_tiny_QROW_6.txt",
+          "sha256": "6bf0d3278e6677cb73095c0b050c2cae51a0200637d3b1c65f38f5d4588e92ae"
+        },
+        "keys": 8,
+        "label": "tiny_QROW_6",
+        "model": "QROW",
+        "n": 5,
+        "output": {
+          "bytes": 242,
+          "path": "results/marathon81_1054_20261105/generated/outputs/call_tiny_QROW_6.json",
+          "sha256": "39afe310e70ebda39bfb26b267b331d6146a880193eec89216d48c4f5a281213"
+        },
+        "selected_characters": 7,
+        "starts": 128,
+        "supplied_key": false,
+        "wall_seconds": 0.012927083997055888
+      },
+      "case": 6,
+      "complete_keys": 320,
+      "expected": 8,
+      "model": "QROW",
+      "observed": 8
+    },
+    {
+      "call": {
+        "a": 2,
+        "decoded_events": 384,
+        "fault": 0,
+        "finalizer_calls": 12,
+        "input": {
+          "bytes": 20,
+          "path": "results/marathon81_1054_20261105/generated/inputs/call_tiny_QROW_7.txt",
+          "sha256": "666bdb39d594a2826ba289241a75c7759ad1f1abdae3e1e30c0b4576b05e8bd2"
+        },
+        "keys": 12,
+        "label": "tiny_QROW_7",
+        "model": "QROW",
+        "n": 5,
+        "output": {
+          "bytes": 284,
+          "path": "results/marathon81_1054_20261105/generated/outputs/call_tiny_QROW_7.json",
+          "sha256": "a008dec393ff4a41095d65c01b3887a3227c6a08d293b6ed3b5d301f38f85118"
+        },
+        "selected_characters": 7,
+        "starts": 128,
+        "supplied_key": false,
+        "wall_seconds": 0.01165983299142681
+      },
+      "case": 7,
+      "complete_keys": 320,
+      "expected": 12,
+      "model": "QROW",
+      "observed": 12
+    },
+    {
+      "call": {
+        "a": 2,
+        "decoded_events": 424,
+        "fault": 0,
+        "finalizer_calls": 4,
+        "input": {
+          "bytes": 20,
+          "path": "results/marathon81_1054_20261105/generated/inputs/call_tiny_QROW_8.txt",
+          "sha256": "6c5729bef0022671c931a59c103a9c329aa5f04303b64f381a8d58a2bf9f5a7f"
+        },
+        "keys": 4,
+        "label": "tiny_QROW_8",
+        "model": "QROW",
+        "n": 5,
+        "output": {
+          "bytes": 203,
+          "path": "results/marathon81_1054_20261105/generated/outputs/call_tiny_QROW_8.json",
+          "sha256": "676a557d51f84ec3c673c87efa0b4b990b91553abd0c6b92433e4372e69ff1dc"
+        },
+        "selected_characters": 7,
+        "starts": 128,
+        "supplied_key": false,
+        "wall_seconds": 0.013871083006961271
+      },
+      "case": 8,
+      "complete_keys": 320,
+      "expected": 4,
+      "model": "QROW",
+      "observed": 4
+    },
+    {
+      "call": {
+        "a": 2,
+        "decoded_events": 440,
+        "fault": 0,
+        "finalizer_calls": 24,
+        "input": {
+          "bytes": 20,
+          "path": "results/marathon81_1054_20261105/generated/inputs/call_tiny_QROW_9.txt",
+          "sha256": "17925ae8e0eb82489a1ed4daa56de38fec260bfdca21b6974f3cab1eaf2a0f1d"
+        },
+        "keys": 24,
+        "label": "tiny_QROW_9",
+        "model": "QROW",
+        "n": 5,
+        "output": {
+          "bytes": 401,
+          "path": "results/marathon81_1054_20261105/generated/outputs/call_tiny_QROW_9.json",
+          "sha256": "2e56dab2941691ab769c917274fa25318b235461c55c073d3bee926b4476a6d7"
+        },
+        "selected_characters": 7,
+        "starts": 128,
+        "supplied_key": false,
+        "wall_seconds": 0.01154604199109599
+      },
+      "case": 9,
+      "complete_keys": 320,
+      "expected": 24,
+      "model": "QROW",
+      "observed": 24
+    },
+    {
+      "call": {
+        "a": 2,
+        "decoded_events": 388,
+        "fault": 0,
+        "finalizer_calls": 12,
+        "input": {
+          "bytes": 20,
+          "path": "results/marathon81_1054_20261105/generated/inputs/call_tiny_QROW_10.txt",
+          "sha256": "f0eaa5a3d188574774a9a764d931cc64ed90f3efb856f1fd1baf1af19ba75b3b"
+        },
+        "keys": 12,
+        "label": "tiny_QROW_10",
+        "model": "QROW",
+        "n": 5,
+        "output": {
+          "bytes": 284,
+          "path": "results/marathon81_1054_20261105/generated/outputs/call_tiny_QROW_10.json",
+          "sha256": "06a747d15b139b6298a8e5af03fe8f24a3435d96c57d815d48793784ce5229fc"
+        },
+        "selected_characters": 7,
+        "starts": 128,
+        "supplied_key": false,
+        "wall_seconds": 0.009398540976690128
+      },
+      "case": 10,
+      "complete_keys": 320,
+      "expected": 12,
+      "model": "QROW",
+      "observed": 12
+    },
+    {
+      "call": {
+        "a": 2,
+        "decoded_events": 404,
+        "fault": 0,
+        "finalizer_calls": 16,
+        "input": {
+          "bytes": 20,
+          "path": "results/marathon81_1054_20261105/generated/inputs/call_tiny_QROW_11.txt",
+          "sha256": "bb69d5c608e741d5fda1282685f9e30d8d3b16d171faafbbc9025b3b27c1a952"
+        },
+        "keys": 16,
+        "label": "tiny_QROW_11",
+        "model": "QROW",
+        "n": 5,
+        "output": {
+          "bytes": 323,
+          "path": "results/marathon81_1054_20261105/generated/outputs/call_tiny_QROW_11.json",
+          "sha256": "7344c44189e89dee3b16bf74f2a7f596d0dbe723d08c3263203cd99bee033c52"
+        },
+        "selected_characters": 7,
+        "starts": 128,
+        "supplied_key": false,
+        "wall_seconds": 0.011382500000763685
+      },
+      "case": 11,
+      "complete_keys": 320,
+      "expected": 16,
+      "model": "QROW",
+      "observed": 16
+    },
+    {
+      "call": {
+        "a": 2,
+        "decoded_events": 404,
+        "fault": 0,
+        "finalizer_calls": 12,
+        "input": {
+          "bytes": 20,
+          "path": "results/marathon81_1054_20261105/generated/inputs/call_tiny_TRIROW_0.txt",
+          "sha256": "751f0e7a66e21ba373e22a2732c3ff231a33f1be052aefbc3878ac99713d11a1"
+        },
+        "keys": 12,
+        "label": "tiny_TRIROW_0",
+        "model": "TRIROW",
+        "n": 5,
+        "output": {
+          "bytes": 284,
+          "path": "results/marathon81_1054_20261105/generated/outputs/call_tiny_TRIROW_0.json",
+          "sha256": "e3632be270279223ee6cde2f8e9e4e670906675e06e185a612743d0e1bddf24f"
+        },
+        "selected_characters": 7,
+        "starts": 128,
+        "supplied_key": false,
+        "wall_seconds": 0.012979791994439438
+      },
+      "case": 0,
+      "complete_keys": 320,
+      "expected": 12,
+      "model": "TRIROW",
+      "observed": 12
+    },
+    {
+      "call": {
+        "a": 2,
+        "decoded_events": 408,
+        "fault": 0,
+        "finalizer_calls": 8,
+        "input": {
+          "bytes": 20,
+          "path": "results/marathon81_1054_20261105/generated/inputs/call_tiny_TRIROW_1.txt",
+          "sha256": "11dae26a195b6749f8209aacb08ae10cd695be497f8358635abd09fc5c24f122"
+        },
+        "keys": 8,
+        "label": "tiny_TRIROW_1",
+        "model": "TRIROW",
+        "n": 5,
+        "output": {
+          "bytes": 243,
+          "path": "results/marathon81_1054_20261105/generated/outputs/call_tiny_TRIROW_1.json",
+          "sha256": "e9112c1154535cedb7b3afdd62f390c281fdb74ce7dab0f32df87ac83f62c128"
+        },
+        "selected_characters": 7,
+        "starts": 128,
+        "supplied_key": false,
+        "wall_seconds": 0.012528124992968515
+      },
+      "case": 1,
+      "complete_keys": 320,
+      "expected": 8,
+      "model": "TRIROW",
+      "observed": 8
+    },
+    {
+      "call": {
+        "a": 2,
+        "decoded_events": 388,
+        "fault": 0,
+        "finalizer_calls": 12,
+        "input": {
+          "bytes": 20,
+          "path": "results/marathon81_1054_20261105/generated/inputs/call_tiny_TRIROW_2.txt",
+          "sha256": "3301c81b66accba17962c42d574be827bc753b8295214df3cff5beaf8c2c005f"
+        },
+        "keys": 12,
+        "label": "tiny_TRIROW_2",
+        "model": "TRIROW",
+        "n": 5,
+        "output": {
+          "bytes": 284,
+          "path": "results/marathon81_1054_20261105/generated/outputs/call_tiny_TRIROW_2.json",
+          "sha256": "f92944f46ad6b738d9e97876a666b3dad74e777fa73471fa4c730bbcf376524f"
+        },
+        "selected_characters": 7,
+        "starts": 128,
+        "supplied_key": false,
+        "wall_seconds": 0.011928541003726423
+      },
+      "case": 2,
+      "complete_keys": 320,
+      "expected": 12,
+      "model": "TRIROW",
+      "observed": 12
+    },
+    {
+      "call": {
+        "a": 2,
+        "decoded_events": 424,
+        "fault": 0,
+        "finalizer_calls": 8,
+        "input": {
+          "bytes": 20,
+          "path": "results/marathon81_1054_20261105/generated/inputs/call_tiny_TRIROW_3.txt",
+          "sha256": "16b7e2995b582170304e76fbade1e04d40bb87d37f1c89a8a5a5a355fc20a09a"
+        },
+        "keys": 8,
+        "label": "tiny_TRIROW_3",
+        "model": "TRIROW",
+        "n": 5,
+        "output": {
+          "bytes": 243,
+          "path": "results/marathon81_1054_20261105/generated/outputs/call_tiny_TRIROW_3.json",
+          "sha256": "e23d88af723b5e2cee060c4402b3851ed4904e4de7cc77539b2a0ae4e51dd8f9"
+        },
+        "selected_characters": 7,
+        "starts": 128,
+        "supplied_key": false,
+        "wall_seconds": 0.012588500016136095
+      },
+      "case": 3,
+      "complete_keys": 320,
+      "expected": 8,
+      "model": "TRIROW",
+      "observed": 8
+    },
+    {
+      "call": {
+        "a": 2,
+        "decoded_events": 372,
+        "fault": 0,
+        "finalizer_calls": 8,
+        "input": {
+          "bytes": 20,
+          "path": "results/marathon81_1054_20261105/generated/inputs/call_tiny_TRIROW_4.txt",
+          "sha256": "f86e2e29194080684b7ae518c86a0205fba4ee50afaec7a8727368fded98a43a"
+        },
+        "keys": 8,
+        "label": "tiny_TRIROW_4",
+        "model": "TRIROW",
+        "n": 5,
+        "output": {
+          "bytes": 243,
+          "path": "results/marathon81_1054_20261105/generated/outputs/call_tiny_TRIROW_4.json",
+          "sha256": "77cc00b53ebbd00b86fe4420f364a56e8db4f60756410ea0b9e411a527ca5620"
+        },
+        "selected_characters": 7,
+        "starts": 128,
+        "supplied_key": false,
+        "wall_seconds": 0.0133896250044927
+      },
+      "case": 4,
+      "complete_keys": 320,
+      "expected": 8,
+      "model": "TRIROW",
+      "observed": 8
+    },
+    {
+      "call": {
+        "a": 2,
+        "decoded_events": 404,
+        "fault": 0,
+        "finalizer_calls": 0,
+        "input": {
+          "bytes": 20,
+          "path": "results/marathon81_1054_20261105/generated/inputs/call_tiny_TRIROW_5.txt",
+          "sha256": "f359084b07a55aec426048863b6a4a0a6bd8c4994a2f3a741c54982930bd3bd1"
+        },
+        "keys": 0,
+        "label": "tiny_TRIROW_5",
+        "model": "TRIROW",
+        "n": 5,
+        "output": {
+          "bytes": 140,
+          "path": "results/marathon81_1054_20261105/generated/outputs/call_tiny_TRIROW_5.json",
+          "sha256": "1708469b167039d237caf1bff4d49d2d79953fa811e7368802039bad2d4791b5"
+        },
+        "selected_characters": 0,
+        "starts": 128,
+        "supplied_key": false,
+        "wall_seconds": 0.012394874996971339
+      },
+      "case": 5,
+      "complete_keys": 320,
+      "expected": 0,
+      "model": "TRIROW",
+      "observed": 0
+    },
+    {
+      "call": {
+        "a": 2,
+        "decoded_events": 512,
+        "fault": 0,
+        "finalizer_calls": 24,
+        "input": {
+          "bytes": 20,
+          "path": "results/marathon81_1054_20261105/generated/inputs/call_tiny_TRIROW_6.txt",
+          "sha256": "db7224d13334ce90c7a2760c3e50da3c194775cf553951efa9675c3375ce38b7"
+        },
+        "keys": 24,
+        "label": "tiny_TRIROW_6",
+        "model": "TRIROW",
+        "n": 5,
+        "output": {
+          "bytes": 404,
+          "path": "results/marathon81_1054_20261105/generated/outputs/call_tiny_TRIROW_6.json",
+          "sha256": "d0138f9793b4b0dc8458b53e648c0f795963b9870172b7b311529214525c51b2"
+        },
+        "selected_characters": 7,
+        "starts": 128,
+        "supplied_key": false,
+        "wall_seconds": 0.01250587499816902
+      },
+      "case": 6,
+      "complete_keys": 320,
+      "expected": 24,
+      "model": "TRIROW",
+      "observed": 24
+    },
+    {
+      "call": {
+        "a": 2,
+        "decoded_events": 388,
+        "fault": 0,
+        "finalizer_calls": 4,
+        "input": {
+          "bytes": 20,
+          "path": "results/marathon81_1054_20261105/generated/inputs/call_tiny_TRIROW_7.txt",
+          "sha256": "f3c15631f77cb2c32626882ebbf47841469d71e68eaec6bbec7241e8f802be97"
+        },
+        "keys": 4,
+        "label": "tiny_TRIROW_7",
+        "model": "TRIROW",
+        "n": 5,
+        "output": {
+          "bytes": 203,
+          "path": "results/marathon81_1054_20261105/generated/outputs/call_tiny_TRIROW_7.json",
+          "sha256": "5b90bc88e0e9187e394f69fc29ce33e6ab5e8c855d89908b661b456bea9e72c8"
+        },
+        "selected_characters": 7,
+        "starts": 128,
+        "supplied_key": false,
+        "wall_seconds": 0.013181209011236206
+      },
+      "case": 7,
+      "complete_keys": 320,
+      "expected": 4,
+      "model": "TRIROW",
+      "observed": 4
+    },
+    {
+      "call": {
+        "a": 2,
+        "decoded_events": 404,
+        "fault": 0,
+        "finalizer_calls": 0,
+        "input": {
+          "bytes": 20,
+          "path": "results/marathon81_1054_20261105/generated/inputs/call_tiny_TRIROW_8.txt",
+          "sha256": "17f66ced2e8405414df2b3770078acde1fec4e14da72b203aa027836587fa90c"
+        },
+        "keys": 0,
+        "label": "tiny_TRIROW_8",
+        "model": "TRIROW",
+        "n": 5,
+        "output": {
+          "bytes": 140,
+          "path": "results/marathon81_1054_20261105/generated/outputs/call_tiny_TRIROW_8.json",
+          "sha256": "b9249d606eb1277b80d0e3957cc34de11e7b835a26ac460f1bac67e720da44a4"
+        },
+        "selected_characters": 0,
+        "starts": 128,
+        "supplied_key": false,
+        "wall_seconds": 0.010096374986460432
+      },
+      "case": 8,
+      "complete_keys": 320,
+      "expected": 0,
+      "model": "TRIROW",
+      "observed": 0
+    },
+    {
+      "call": {
+        "a": 2,
+        "decoded_events": 388,
+        "fault": 0,
+        "finalizer_calls": 4,
+        "input": {
+          "bytes": 20,
+          "path": "results/marathon81_1054_20261105/generated/inputs/call_tiny_TRIROW_9.txt",
+          "sha256": "2be1491b01c97d4ce08532c71f95cab48aaa8637cb3b0184329000b28cb0c295"
+        },
+        "keys": 4,
+        "label": "tiny_TRIROW_9",
+        "model": "TRIROW",
+        "n": 5,
+        "output": {
+          "bytes": 203,
+          "path": "results/marathon81_1054_20261105/generated/outputs/call_tiny_TRIROW_9.json",
+          "sha256": "098d7f3214b28b332d2b1058d46121640b91cf84c8435769611c9408160d427b"
+        },
+        "selected_characters": 7,
+        "starts": 128,
+        "supplied_key": false,
+        "wall_seconds": 0.01277483400190249
+      },
+      "case": 9,
+      "complete_keys": 320,
+      "expected": 4,
+      "model": "TRIROW",
+      "observed": 4
+    },
+    {
+      "call": {
+        "a": 2,
+        "decoded_events": 488,
+        "fault": 0,
+        "finalizer_calls": 12,
+        "input": {
+          "bytes": 20,
+          "path": "results/marathon81_1054_20261105/generated/inputs/call_tiny_TRIROW_10.txt",
+          "sha256": "78422d24cc9f09a37b6b35b0ea6faa56b4ae14497418e230efe4fbcd2c53d775"
+        },
+        "keys": 12,
+        "label": "tiny_TRIROW_10",
+        "model": "TRIROW",
+        "n": 5,
+        "output": {
+          "bytes": 282,
+          "path": "results/marathon81_1054_20261105/generated/outputs/call_tiny_TRIROW_10.json",
+          "sha256": "0d97213b6c0f4a977bb1bad905c5d0d143e5318c3a8904e8d12c9d6d4927e9e1"
+        },
+        "selected_characters": 7,
+        "starts": 128,
+        "supplied_key": false,
+        "wall_seconds": 0.012650416989345104
+      },
+      "case": 10,
+      "complete_keys": 320,
+      "expected": 12,
+      "model": "TRIROW",
+      "observed": 12
+    },
+    {
+      "call": {
+        "a": 2,
+        "decoded_events": 396,
+        "fault": 0,
+        "finalizer_calls": 0,
+        "input": {
+          "bytes": 20,
+          "path": "results/marathon81_1054_20261105/generated/inputs/call_tiny_TRIROW_11.txt",
+          "sha256": "197f580a855b262d3bf5ad5705efcb7448e9dadde3f17cbba6f942bb6d425c09"
+        },
+        "keys": 0,
+        "label": "tiny_TRIROW_11",
+        "model": "TRIROW",
+        "n": 5,
+        "output": {
+          "bytes": 140,
+          "path": "results/marathon81_1054_20261105/generated/outputs/call_tiny_TRIROW_11.json",
+          "sha256": "fe0cf7a1792296cc2087934964ede5de27b6b3426798b33e34ec2cd325b607c0"
+        },
+        "selected_characters": 0,
+        "starts": 128,
+        "supplied_key": false,
+        "wall_seconds": 0.011720374983269721
+      },
+      "case": 11,
+      "complete_keys": 320,
+      "expected": 0,
+      "model": "TRIROW",
+      "observed": 0
+    }
+  ],
+  "reduced_sets": 24,
+  "source": {
+    "bytes": 3438,
+    "path": "scripts/m81_1054_engine.cpp",
+    "sha256": "5a7cca15400450c7b6427f8e102954daa4930af041e0b3036c8ee0245423a0e2"
+  },
+  "status": "PASS",
+  "supplied_truths": [
+    {
+      "call": {
+        "a": 27,
+        "decoded_events": 1027,
+        "fault": 0,
+        "finalizer_calls": 1,
+        "input": {
+          "bytes": 3007,
+          "path": "results/marathon81_1054_20261105/generated/inputs/call_truth_QROW_0.txt",
+          "sha256": "3efa8d113b8265498adbc71df72e9ac715facda2aae346ec6565d2a664e00d60"
+        },
+        "keys": 1,
+        "label": "truth_QROW_0",
+        "model": "QROW",
+        "n": 83,
+        "output": {
+          "bytes": 2860,
+          "path": "results/marathon81_1054_20261105/generated/outputs/call_truth_QROW_0.json",
+          "sha256": "6d64e3dc29741702693cc756e658ae9ce0f7b9c51947e03a0c0017e9ec031eb7"
+        },
+        "selected_characters": 1027,
+        "starts": 1,
+        "supplied_key": true,
+        "wall_seconds": 0.009317832998931408
+      },
+      "case": 0,
+      "characters": 1027,
+      "model": "QROW",
+      "reencrypted": 1027
+    },
+    {
+      "call": {
+        "a": 27,
+        "decoded_events": 1027,
+        "fault": 0,
+        "finalizer_calls": 1,
+        "input": {
+          "bytes": 2990,
+          "path": "results/marathon81_1054_20261105/generated/inputs/call_truth_QROW_1.txt",
+          "sha256": "c32070f97a80f7b65d4a94ceac3a6e7431290ea3521a41d197c3fecfacc56b4b"
+        },
+        "keys": 1,
+        "label": "truth_QROW_1",
+        "model": "QROW",
+        "n": 83,
+        "output": {
+          "bytes": 2847,
+          "path": "results/marathon81_1054_20261105/generated/outputs/call_truth_QROW_1.json",
+          "sha256": "69ee7cc1b76d606b4fce696729de968b872b27b2f822a68a211d732947174a52"
+        },
+        "selected_characters": 1027,
+        "starts": 1,
+        "supplied_key": true,
+        "wall_seconds": 0.01310287497472018
+      },
+      "case": 1,
+      "characters": 1027,
+      "model": "QROW",
+      "reencrypted": 1027
+    },
+    {
+      "call": {
+        "a": 27,
+        "decoded_events": 1027,
+        "fault": 0,
+        "finalizer_calls": 1,
+        "input": {
+          "bytes": 3005,
+          "path": "results/marathon81_1054_20261105/generated/inputs/call_truth_QROW_2.txt",
+          "sha256": "5d274089e75b975c0c443a2ba4cad9cf230cfefeeca665be1a34107a7b458b5a"
+        },
+        "keys": 1,
+        "label": "truth_QROW_2",
+        "model": "QROW",
+        "n": 83,
+        "output": {
+          "bytes": 2903,
+          "path": "results/marathon81_1054_20261105/generated/outputs/call_truth_QROW_2.json",
+          "sha256": "d5df9e71ccc7c41255d0dd0ea9578fc180eb416259f249c7a2627fb71422a9cb"
+        },
+        "selected_characters": 1027,
+        "starts": 1,
+        "supplied_key": true,
+        "wall_seconds": 0.013739041984081268
+      },
+      "case": 2,
+      "characters": 1027,
+      "model": "QROW",
+      "reencrypted": 1027
+    },
+    {
+      "call": {
+        "a": 27,
+        "decoded_events": 1027,
+        "fault": 0,
+        "finalizer_calls": 1,
+        "input": {
+          "bytes": 2996,
+          "path": "results/marathon81_1054_20261105/generated/inputs/call_truth_QROW_3.txt",
+          "sha256": "4fb089b8f500b212240aee4b2961fa549c3b6022964a9b2e32d08855a3c29cfa"
+        },
+        "keys": 1,
+        "label": "truth_QROW_3",
+        "model": "QROW",
+        "n": 83,
+        "output": {
+          "bytes": 2882,
+          "path": "results/marathon81_1054_20261105/generated/outputs/call_truth_QROW_3.json",
+          "sha256": "81d9d6c48fd14ebea6213d539697a4e1a5ba5e97d57e4f16a61178704bb24a62"
+        },
+        "selected_characters": 1027,
+        "starts": 1,
+        "supplied_key": true,
+        "wall_seconds": 0.017623082996578887
+      },
+      "case": 3,
+      "characters": 1027,
+      "model": "QROW",
+      "reencrypted": 1027
+    },
+    {
+      "call": {
+        "a": 27,
+        "decoded_events": 1027,
+        "fault": 0,
+        "finalizer_calls": 1,
+        "input": {
+          "bytes": 3018,
+          "path": "results/marathon81_1054_20261105/generated/inputs/call_truth_TRIROW_0.txt",
+          "sha256": "c8f2322a32c51c7844e3d583e38d817df1f3d83337b8a0532d937e739cce7163"
+        },
+        "keys": 1,
+        "label": "truth_TRIROW_0",
+        "model": "TRIROW",
+        "n": 83,
+        "output": {
+          "bytes": 2892,
+          "path": "results/marathon81_1054_20261105/generated/outputs/call_truth_TRIROW_0.json",
+          "sha256": "263cb12ce233a34d1c4827ba6bbccfe38d192a2b46a8058341c6066d4d70fa02"
+        },
+        "selected_characters": 1027,
+        "starts": 1,
+        "supplied_key": true,
+        "wall_seconds": 0.01584162499057129
+      },
+      "case": 0,
+      "characters": 1027,
+      "model": "TRIROW",
+      "reencrypted": 1027
+    },
+    {
+      "call": {
+        "a": 27,
+        "decoded_events": 1027,
+        "fault": 0,
+        "finalizer_calls": 1,
+        "input": {
+          "bytes": 2982,
+          "path": "results/marathon81_1054_20261105/generated/inputs/call_truth_TRIROW_1.txt",
+          "sha256": "09530282087a33dca1b92e34e283c392e83e17d7d149a4c6c3e835f22c2fd14e"
+        },
+        "keys": 1,
+        "label": "truth_TRIROW_1",
+        "model": "TRIROW",
+        "n": 83,
+        "output": {
+          "bytes": 2877,
+          "path": "results/marathon81_1054_20261105/generated/outputs/call_truth_TRIROW_1.json",
+          "sha256": "d969353dd2bd46465d1f81d16760f645ad2965ef1169bbe65b07c46fbbc8c415"
+        },
+        "selected_characters": 1027,
+        "starts": 1,
+        "supplied_key": true,
+        "wall_seconds": 0.016674457991030067
+      },
+      "case": 1,
+      "characters": 1027,
+      "model": "TRIROW",
+      "reencrypted": 1027
+    },
+    {
+      "call": {
+        "a": 27,
+        "decoded_events": 1027,
+        "fault": 0,
+        "finalizer_calls": 1,
+        "input": {
+          "bytes": 3003,
+          "path": "results/marathon81_1054_20261105/generated/inputs/call_truth_TRIROW_2.txt",
+          "sha256": "39292ed2638eb25c37579f2a699481b5fc072ebbc9ce3c88ee318df829e8a42d"
+        },
+        "keys": 1,
+        "label": "truth_TRIROW_2",
+        "model": "TRIROW",
+        "n": 83,
+        "output": {
+          "bytes": 2845,
+          "path": "results/marathon81_1054_20261105/generated/outputs/call_truth_TRIROW_2.json",
+          "sha256": "df4a8f48f5d71eddd64160aa0f6479358c74c471b4a53e8e1bf8c5dfa1af838c"
+        },
+        "selected_characters": 1027,
+        "starts": 1,
+        "supplied_key": true,
+        "wall_seconds": 0.016902457980904728
+      },
+      "case": 2,
+      "characters": 1027,
+      "model": "TRIROW",
+      "reencrypted": 1027
+    },
+    {
+      "call": {
+        "a": 27,
+        "decoded_events": 1027,
+        "fault": 0,
+        "finalizer_calls": 1,
+        "input": {
+          "bytes": 3020,
+          "path": "results/marathon81_1054_20261105/generated/inputs/call_truth_TRIROW_3.txt",
+          "sha256": "5c99f1098f8b60c9c38ab171b05a7232588e8b53360c659760cfa1ad5a9c70f2"
+        },
+        "keys": 1,
+        "label": "truth_TRIROW_3",
+        "model": "TRIROW",
+        "n": 83,
+        "output": {
+          "bytes": 2910,
+          "path": "results/marathon81_1054_20261105/generated/outputs/call_truth_TRIROW_3.json",
+          "sha256": "9e6f1a81b83e36b387e896d256f059cc2f73e51677ffe1884d565b20808b40e5"
+        },
+        "selected_characters": 1027,
+        "starts": 1,
+        "supplied_key": true,
+        "wall_seconds": 0.020408541982760653
+      },
+      "case": 3,
+      "characters": 1027,
+      "model": "TRIROW",
+      "reencrypted": 1027
+    }
+  ],
+  "truth_characters": 8216,
+  "truth_reencrypted": 8216
+}
