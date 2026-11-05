@@ -771,6 +771,129 @@
       ],
       "recipe": "BANK2",
       "verdict": "UNRESOLVED"
+    },
+    {
+      "calls": [
+        {
+          "call": {
+            "A": 27,
+            "cap_seconds": 120,
+            "class_cap": 65536,
+            "classes": 0,
+            "engine": "exact_canonical_first_witness_swap_circuit",
+            "input": {
+              "bytes": 3609,
+              "path": "generated/pd1086/inputs/call_first_power_H27_plant0.txt",
+              "sha256": "a69c61255a0fb8abee64862b7ce788d2207f364281aaa3d14d525b029c124819"
+            },
+            "label": "first_power_H27_plant0",
+            "n": 83,
+            "nodes": 669464,
+            "output": {
+              "bytes": 1394,
+              "path": "generated/pd1086/outputs/call_first_power_H27_plant0.json",
+              "sha256": "5fbc0fabebbbba9b36c209859ee7facf5cc90a335296fd54083e0f6d2822e548"
+            },
+            "recipe": "H27",
+            "seconds": 120.68905524999718,
+            "source": {
+              "bytes": 5324,
+              "path": "scripts/pd1086_first_solver.py",
+              "sha256": "a3a246a4d5f8675c4fa46a958ecba634062e962b2c4f70fa31084db6354ab162"
+            },
+            "status": "UNRESOLVED_TIME",
+            "supplied_naming": false
+          },
+          "case": 0,
+          "emitted_witnesses": 0,
+          "exact_total_classes": null,
+          "kind": "plant",
+          "pass_": false,
+          "status": "UNRESOLVED_TIME"
+        },
+        {
+          "call": {
+            "A": 27,
+            "cap_seconds": 120,
+            "class_cap": 65536,
+            "classes": 0,
+            "engine": "exact_canonical_first_witness_swap_circuit",
+            "input": {
+              "bytes": 3609,
+              "path": "generated/pd1086/inputs/call_first_power_H27_null0.txt",
+              "sha256": "0b0ee7b4c9203268d9b0a0769b80e5658df77f245c5ed922ef5fa6b563d967cf"
+            },
+            "label": "first_power_H27_null0",
+            "n": 83,
+            "nodes": 0,
+            "output": {
+              "bytes": 1380,
+              "path": "generated/pd1086/outputs/call_first_power_H27_null0.json",
+              "sha256": "45ac92009b7a201d074403165f8d1ecec124427c872402346a6968557da3d73b"
+            },
+            "recipe": "H27",
+            "seconds": 4.891508125001565,
+            "source": {
+              "bytes": 5324,
+              "path": "scripts/pd1086_first_solver.py",
+              "sha256": "a3a246a4d5f8675c4fa46a958ecba634062e962b2c4f70fa31084db6354ab162"
+            },
+            "status": "COMPLETE",
+            "supplied_naming": false
+          },
+          "case": 0,
+          "emitted_witnesses": 0,
+          "exact_total_classes": 0,
+          "kind": "null",
+          "pass_": true,
+          "status": "COMPLETE"
+        },
+        {
+          "call": {
+            "A": 27,
+            "cap_seconds": 120,
+            "class_cap": 65536,
+            "classes": 0,
+            "engine": "exact_canonical_first_witness_swap_circuit",
+            "input": {
+              "bytes": 3603,
+              "path": "generated/pd1086/inputs/call_first_power_H27_plant1.txt",
+              "sha256": "98ff9db288222f4cd561194439f6215556bac8fcb21254b465883513f74f9b00"
+            },
+            "label": "first_power_H27_plant1",
+            "n": 83,
+            "nodes": 964050,
+            "output": {
+              "bytes": 1394,
+              "path": "generated/pd1086/outputs/call_first_power_H27_plant1.json",
+              "sha256": "f69f8a2c8d95c3d324a6f665d0014e6a9c048e22f5a0a37475e409ac4b2e6d58"
+            },
+            "recipe": "H27",
+            "seconds": 120.31349391699769,
+            "source": {
+              "bytes": 5324,
+              "path": "scripts/pd1086_first_solver.py",
+              "sha256": "a3a246a4d5f8675c4fa46a958ecba634062e962b2c4f70fa31084db6354ab162"
+            },
+            "status": "UNRESOLVED_TIME",
+            "supplied_naming": false
+          },
+          "case": 1,
+          "emitted_witnesses": 0,
+          "exact_total_classes": null,
+          "kind": "plant",
+          "pass_": false,
+          "status": "UNRESOLVED_TIME"
+        },
+        {
+          "case": 1,
+          "kind": "null",
+          "pass_": false,
+          "status": "UNRESOLVED_STAGE2_TIME_LIMIT"
+        }
+      ],
+      "recipe": "H27",
+      "verdict": "UNRESOLVED"
     }
   ]
 }
