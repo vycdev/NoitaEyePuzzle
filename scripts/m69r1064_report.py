@@ -109,7 +109,10 @@ def main():
         'exact-path allowlisted. No game/save/login, installation/download, contact/external research post, '
         'other-process intervention, system/power change or event-log access occurred. All writes are '
         'repository-local. The owner recovery gate remains **98% plus proven equivalence**. No new cipher '
-        'SIGNAL, Tier 2 promotion or solved claim is made without a legal Eye key.'])
+        'SIGNAL, Tier 2 promotion or solved claim is made.',
+        '', 'Closeout repair: the final report writer recreates the missing `notes/pending/` directory '
+        'before writing this task\'s rows. The directory was absent after the parallel-lane rebase. '
+        'No numerical result, input, seal or shared ledger changed; see REPAIRS1064.json.'])
     partial=next((e for e in eyes if e['resume_command']),None)
     next_task=(f'Continue only the frozen {partial["id"]} suffix '
         f'[{partial["resume_range"][0]}, {partial["resume_range"][1]}) using its pushed null seals and ready continuation helper.'
@@ -130,7 +133,9 @@ def main():
     pending.append(f'|1|Frozen 1009 outputs can be independently collected after terminal status|'
         f'42 shards / 2,079,771 planned calls; 71 pins; {collector["tests_passed"]} passing checks; zero live output reads|'
         'READY, unexecuted on production|COLLECT1009_READY.json|')
-    (ROOT/'notes/pending/step1064_IDEAS_ROWS.md').write_text('\n'.join(pending)+'\n')
+    pending_path=ROOT/'notes/pending/step1064_IDEAS_ROWS.md'
+    pending_path.parent.mkdir(parents=True,exist_ok=True)
+    pending_path.write_text('\n'.join(pending)+'\n')
     clock('final_report_checkpoint',eye_keys=hits,collector_tests=collector['tests_passed'])
 
 if __name__=='__main__':

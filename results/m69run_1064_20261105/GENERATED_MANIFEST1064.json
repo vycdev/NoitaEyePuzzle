@@ -1,0 +1,34 @@
+{
+  "bytes": 6299868,
+  "control_seeds": [
+    1064100000
+  ],
+  "dependencies": "Python3.12 stdlib; frozen macOS ARM989 dylibs and existing NumPy only for conditional A27v3 scoring. No installation/download.",
+  "files": 249,
+  "frozen_eye_null_seeds": {
+    "M69-02": [
+      989900028,
+      989900029,
+      989900030,
+      989900031
+    ],
+    "M69-05": [
+      989900024,
+      989900025,
+      989900026,
+      989900027
+    ]
+  },
+  "manifest_path": "results/m69run_1064_20261105/generated/GENERATED_MANIFEST_FULL1064.json",
+  "regeneration_commands": [
+    "/Users/vycdev/eyeloop/venv/bin/python -B scripts/m69r1064_audit.py pins",
+    "/Users/vycdev/eyeloop/venv/bin/python -B scripts/m69r1064_audit.py replay",
+    "/Users/vycdev/eyeloop/venv/bin/python -B scripts/m69r1064_collect1009.py --readiness",
+    "/Users/vycdev/eyeloop/venv/bin/python -B scripts/m69r1064_collecttests.py",
+    "/Users/vycdev/eyeloop/venv/bin/python -B scripts/m69r1064_hit.py",
+    "/Users/vycdev/eyeloop/venv/bin/python -B scripts/m69r1064_launch.py M69-02",
+    "/Users/vycdev/eyeloop/venv/bin/python -B scripts/m69r1064_launch.py M69-05"
+  ],
+  "regeneration_rule": "Fresh isolated authorized reproduction only; never rerun any covered Eye range or overwrite controls in this clone. Historical frozen inputs required. A27v3 assets copied read-only from exact lane1 paths and hash-authenticated. Fake transcript fixtures are not native search evidence. No1009 job output is needed.",
+  "sha256": "1b7b84fe73db8c3ba65f6d5cb4d412584d22533aa2aa10de4e717067599c196f"
+}
