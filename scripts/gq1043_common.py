@@ -48,14 +48,14 @@ def encode(d,cap=240,depth=32,kind=0):
  return ' '.join(map(str,z))+'\n'
 def oldpacket(case,variant):return P25/f'generated/inputs/pilot_{case}_{variant}.json'
 def priorpath(a):return next(z['model']['path']for z in read(P40/'PRIORS1040.json')['models']if z['A']==a)
-def run(name,packet,arm,cap=240,flags=(),binary=None,raw=None):
+def run(name,packet,arm,cap=240,flags=(),binary=None,raw=None,model_override=None):
  clock('before_call',name=name,arm=arm,cap=cap)
  inp=G/f'inputs/{name}.in';out=G/f'outputs/{name}.jsonl';assert not out.exists(),name
  d=read(packet);inp.write_text(raw if raw is not None else encode(d,cap))
  exe=Path(binary or read(P40/'ENGINE1040.json')['binary']['path'])
  extra=list(flags)
  if arm=='P_WORD':extra+=['--prior',priorpath(d['a']),'--word']
- model=H13/f'generated/models/A{d["a"]}_order5.bin'
+ model=Path(model_override or H13/f'generated/models/A{d["a"]}_order5.bin')
  command=[str(exe),str(model),*extra];began=time.monotonic()
  with inp.open()as f,out.open('w')as o:p=subprocess.run(command,stdin=f,stdout=o,stderr=subprocess.PIPE,timeout=cap+60,env=os.environ)
  assert p.returncode==0,(name,p.returncode,p.stderr.decode())
