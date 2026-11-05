@@ -12,6 +12,10 @@ def main():
   if e and e.get('call'):parent.append((m,e))
  for p in R.glob('*_affine_*_GRADE1077.json'):synthetic_nulls+=4
  for p in R.glob('*_affine_EYE_NULL_SEAL1077.json'):eye_nulls+=4
+ synthetic_null_emitting=sum(r['null_witnesses']>0 for g in pilots+gates for r in g['rows']);synthetic_null_unresolved=sum(not r['null_silent']and not r['null_witnesses']for g in pilots+gates for r in g['rows'])
+ parent_null_emitting=0;parent_null_unresolved=0
+ for p in R.glob('*_affine_EYE_NULL_SEAL1077.json'):
+  x=read(p);parent_null_emitting+=sum(r['witnesses']>0 for r in x['nulls']);parent_null_unresolved+=sum(not r['complete']for r in x['nulls'])
  accepted=sum(card.get('card',{}).get('accepted_v3',False)for _,e in parent for card in e.get('emitted',[]));readable=accepted
  empty=sum(e.get('eye_keys')==0 for _,e in parent);caps=sum(not r['complete']for g in pilots+gates for r in g['rows']);now=dt.datetime.now(dt.timezone.utc);elapsed=(now-START).total_seconds()
  overview=f"No readable Eye text appeared. All fourteen machines are NEW under arbitrary glyph naming; all 56 unrestricted-naming plants are unresolved at the frozen30second cap with0found witnesses, and their56common-rename nulls constructively contain the planted prose. Affine fallback has {sum(g['passed']for g in pilots)}/14 passing pilots, {sum(g['passed']for g in gates)}/{len(gates)} passing fresh gates, {len(parent)} consumed parent calls and {empty} exact empty Eye sets."
@@ -30,7 +34,7 @@ The witness/correct/rank columns describe the fresh affine gate when one exists,
 |---|---|---|---|---|---|---|---|---|---|---|
 '''+ '\n'.join(rows)+f'''
 
-There are **{synthetic_nulls} fresh affine synthetic nulls**, **{eye_nulls} Eye-parent nulls**, and **{caps} capped affine plant cases**. Exact null emission/status counts are in each GRADE and EYE_NULL_SEAL receipt. Parent calls occur only after pushed fresh3/4-or-better pilot and gate grades and four pushed silent, complete parent nulls. One emitting null blocks a parent; more than one is NULL_LOOSE. Every consumed parent keyset is sealed before text/readability review. No parent is repeated. REQUEST_DRAFT_1077_READY exists: **{(R/'REQUEST_DRAFT_1077_READY.json').exists()}**; any such draft remains unsubmitted.
+There are **{synthetic_nulls} fresh affine synthetic nulls**, **{eye_nulls} Eye-parent nulls**, and **{caps} capped affine plant cases**. Synthetic nulls: {synthetic_null_emitting}emitting, {synthetic_null_unresolved}unresolved; Eye-parent nulls: {parent_null_emitting}emitting, {parent_null_unresolved}unresolved. Exact per-case values are in each GRADE and EYE_NULL_SEAL receipt. Parent calls occur only after pushed fresh3/4-or-better pilot and gate grades and four pushed silent, complete parent nulls. One emitting null blocks a parent; more than one is NULL_LOOSE. Every consumed parent keyset is sealed before text/readability review. No parent is repeated. REQUEST_DRAFT_1077_READY exists: **{(R/'REQUEST_DRAFT_1077_READY.json').exists()}**; any such draft remains unsubmitted.
 
 ## Absorption proof and exact scope
 
@@ -79,6 +83,6 @@ NEXT: Build and validate non-isomorphic matched nulls for unrestricted glyph nam
  (ROOT/'notes/FREENAMING_MACHINES_20261105.md').write_text(text)
  summary=f"No readable Eye text appeared. All fourteen machines gain a new free-naming degree of freedom; all56free plants remain capped, while affine fallback yields{len(parent)}gated single-use Eye calls with{empty}exact empty sets."
  (ROOT/'notes/pending/step1077_IDEAS_ROWS.md').write_text(summary+'\n\n|ID|Tier|Idea|Verdict|Evidence|\n|---|---|---|---|---|\n'+'\n'.join(pending)+'\n\nNEXT: Build and validate non-isomorphic matched nulls for unrestricted glyph naming on fresh synthetic RAILRING packets.\n')
- write(R/'REPORT_SUMMARY1077.json',dict(affine_pilots=len(pilots),passing_affine_pilots=sum(g['passed']for g in pilots),affine_gates=len(gates),passing_affine_gates=sum(g['passed']for g in gates),new_eye_parent_calls=len(parent),empty_new_eyes=empty,synthetic_affine_nulls=synthetic_nulls,eye_parent_nulls=eye_nulls,readable_v3_emissions=readable,awake_seconds=elapsed))
+ write(R/'REPORT_SUMMARY1077.json',dict(affine_pilots=len(pilots),passing_affine_pilots=sum(g['passed']for g in pilots),affine_gates=len(gates),passing_affine_gates=sum(g['passed']for g in gates),new_eye_parent_calls=len(parent),empty_new_eyes=empty,synthetic_affine_nulls=synthetic_nulls,eye_parent_nulls=eye_nulls,readable_v3_emissions=readable,synthetic_null_emitting=synthetic_null_emitting,synthetic_null_unresolved=synthetic_null_unresolved,parent_null_emitting=parent_null_emitting,parent_null_unresolved=parent_null_unresolved,awake_seconds=elapsed))
  clock('report_written');checkpoint('deliver free naming machine report and lane1 pending rows')
 if __name__=='__main__':main()

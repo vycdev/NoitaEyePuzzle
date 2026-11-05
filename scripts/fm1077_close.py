@@ -43,7 +43,9 @@ def recount():
  eye=[]
  for p in R.glob('*_EYE_ACCESS1077.json'):
   x=read(p);assert x['runs']in[0,1];m,mode=p.name.removesuffix('_EYE_ACCESS1077.json').rsplit('_',1);gate=read(R/f'{m}_{mode}_gate_GRADE1077.json');assert gate['passed'];eye.append(dict(machine=m,mode=mode,runs=x['runs'],status=x['status']))
- result=dict(calls=len(calls),complete_calls=complete,capped_calls=capped,stored_witnesses=keys,native_literal_replay=native,tiny_calls=tiny,cohorts=grades,free_null_class_transports=null_transports,free_null_planted_prose_certificates=null_prose,eye_accesses=eye,new_eye_parent_calls=sum(x['runs']for x in eye),historical_identity_eye_replays=3,zero_witness_eye_input_pins_reused=len(reused),no_zero_eye_packet_reopened=True,gate_rules_independently_recomputed=True)
+ complete_finite_domain=sum((DOMAINS[c['machine']]*(6806 if c['mode']=='affine'else 1))for c in calls if c['machine']!='TINY'and c['mode']!='free'and c['status']=='COMPLETE')
+ actual_parent_domain=sum(DOMAINS[c['machine']]*6806 for c in calls if c['label'].endswith('_eye_parent')and c['status']=='COMPLETE')
+ result=dict(call_log_final_pin=pin(G/'CALLS1077.jsonl'),complete_finite_nominal_settings_including_repeated_controls=complete_finite_domain,complete_new_eye_parent_nominal_settings=actual_parent_domain,capped_full_domain_credit=0,calls=len(calls),complete_calls=complete,capped_calls=capped,stored_witnesses=keys,native_literal_replay=native,tiny_calls=tiny,cohorts=grades,free_null_class_transports=null_transports,free_null_planted_prose_certificates=null_prose,eye_accesses=eye,new_eye_parent_calls=sum(x['runs']for x in eye),historical_identity_eye_replays=3,zero_witness_eye_input_pins_reused=len(reused),no_zero_eye_packet_reopened=True,gate_rules_independently_recomputed=True)
  write(R/'RECOUNT1077.json',result);clock('independent_recount_complete',calls=len(calls),witnesses=keys);return result,reused
 
 def manifest(reused):

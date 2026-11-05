@@ -7,7 +7,7 @@ def main():
  clock('delivery_audit_start');pins=[]
  for p in read(R/'PINS1077.json')['files']:
   assert sha(ROOT/p['path'])==p['sha256'],p['path'];pins.append(p)
- write(R/'PRESERVATION1077.json',dict(all_initial_pins_match=True,files=pins,historical_inputs_reopened=False))
+ write(R/'PRESERVATION1077.json',dict(all_initial_pins_match=True,files=pins,historical_eye_ciphertext_reopened_in_this_audit=False))
  source=[];foreign=read(G/'foreign_union1077.json');reserved=set(read(R/'RESERVATIONS1077.json')['reserved_ids']);seen=set();ownhash=set()
  for p in sorted(R.glob('*_INPUT_SEAL1077.json')):
   x=read(p);src=read(R/f"{x['machine']}_{x['mode']}_{x['cohort']}_SOURCE1077.json")
