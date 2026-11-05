@@ -6,6 +6,7 @@ ROOT=Path(__file__).resolve().parents[1]
 R=ROOT/'results/steptable_1081_20261105';G=ROOT/'generated/st1081'
 for s in ['tmp','cache','inputs','answers','outputs','books']:(G/s).mkdir(parents=True,exist_ok=True)
 R.mkdir(parents=True,exist_ok=True)
+(G/'.gitignore').write_text('*\n')
 for k in ['OMP_NUM_THREADS','OPENBLAS_NUM_THREADS','MKL_NUM_THREADS','VECLIB_MAXIMUM_THREADS','NUMEXPR_NUM_THREADS','BLIS_NUM_THREADS']:os.environ[k]='1'
 os.environ.update(TMPDIR=str(G/'tmp'),TMP=str(G/'tmp'),TEMP=str(G/'tmp'),XDG_CACHE_HOME=str(G/'cache'),CLANG_MODULE_CACHE_PATH=str(G/'cache/clang'),PYTHONDONTWRITEBYTECODE='1')
 import json,hashlib,datetime as dt,time,subprocess,random,itertools,collections,re,math,ast,urllib.request,unicodedata,shutil
@@ -20,7 +21,7 @@ def pin(p):
  p=Path(p);p=p if p.is_absolute()else ROOT/p
  return dict(path=str(p.relative_to(ROOT))if p.is_relative_to(ROOT)else str(p),bytes=p.stat().st_size,sha256=sha(p))
 def clock(stage,**kw):
- now=dt.datetime.now(dt.timezone.utc);e=(now-START).total_seconds();row=dict(stage=stage,utc=now.isoformat(),awake_seconds=e,workers=1,**kw)
+ now=dt.datetime.now(dt.timezone.utc);e=(now-START).total_seconds();row=dict(stage=stage,utc=now.isoformat(),awake_seconds=e,workers_max=2,**kw)
  with(R/'CLOCK1081.jsonl').open('a')as f:f.write(json.dumps(row,sort_keys=True)+'\n')
  print(json.dumps(row),flush=True);assert e<12600,'3.5 hour hard limit';return e
 def checkpoint(message):

@@ -83,3 +83,15 @@ def oracle(ct,n,A,arm):
      pt.append(tuple(row))
     classes.add(tuple(pt));legalkeys+=math.prod(len(legal[s])for s in range(n)if s not in used)
  return classes,legalkeys
+
+# Shared two-slot blocking locks cover both the explicit graph adapter and CP.
+_raw_run=run
+def run(*args,**kwargs):
+ import fcntl
+ fd=os.open(G/'tmp/worker0.lock',os.O_CREAT|os.O_RDWR,0o600)
+ try:
+  try:fcntl.flock(fd,fcntl.LOCK_EX|fcntl.LOCK_NB)
+  except BlockingIOError:
+   os.close(fd);fd=os.open(G/'tmp/worker1.lock',os.O_CREAT|os.O_RDWR,0o600);fcntl.flock(fd,fcntl.LOCK_EX)
+  return _raw_run(*args,**kwargs)
+ finally:os.close(fd)
