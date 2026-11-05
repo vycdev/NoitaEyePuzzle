@@ -1,9 +1,9 @@
 # Noita Eye Messages
 
-**Marathon84: four finite decoders pass fresh recovery gates; all four Eye censuses are empty. No readable Eye text appeared.**
+**Free-naming pilots fail; seven gated finite Eye searches are empty. No readable Eye text appeared.**
 
-Twelve proposals include nine scoped new recipes. RANK7, ROTATE7, FOLD11 and WEAVE3 each pass 4/4 fresh owner cases with 99.124–100% character recovery and exact certified re-encryption. Every gate null is silent. The four complete Eye domains total 2,246,063 keys; all return zero legal keys, as do sixteen histogram-preserving Eye-parent nulls. Passage patterns rank only and never exclude a machine.
+All four unrestricted glyph-naming pilots score 0/4, with 15 of 16 hitting a 4096-key cap and the remaining case below 98% recovery. Affine RANK7 and WEAVE3 pass fresh gates 4/4 and 3/4; five deferred numeric recipes also pass. Their seven complete Eye domains total 7,599,538,930 nominal settings, with 0 legal keys and 0 emitting nulls among 28 matched Eye-parent puzzles. Arbitrary naming remains unexcluded, and passage patterns never exclude a machine.
 
-[Report](notes/MARATHON84_20261105.md) · [Gates](results/marathon84_1073_20261105/GATE1073.json) · [Eye censuses](results/marathon84_1073_20261105/EYE1073.json) · [Recount](results/marathon84_1073_20261105/RECOUNT1073.json) · [Ledger](notes/IDEAS.md) · [Research map](research-map.html)
+[Report](notes/FREENAMING_20261105.md) · [Frozen model](results/free_naming_1074_20261105/MODEL1074.json) · [Gates](results/free_naming_1074_20261105/GATE1074.json) · [Recount](results/free_naming_1074_20261105/RECOUNT1074.json) · [Ledger](notes/IDEAS.md) · [Research map](research-map.html)
 
-NEXT: Gate an affine-labelled extension of the clocked deleted-symbol charts on fresh prose, then price its complete unknown-key domain.
+NEXT: Build a language-aware selector over certified free-naming alternatives on fresh synthetic WEAVE3 prose, keeping exact re-encryption and matched nulls.

@@ -1,0 +1,376 @@
+{
+  "deferred": [
+    {
+      "correct": [
+        1027,
+        1027,
+        1027,
+        1027
+      ],
+      "exact": 4,
+      "model": "BITRANK",
+      "null_emissions": 0,
+      "passed": false,
+      "passes": 2,
+      "status": "GATE_FAIL"
+    },
+    {
+      "correct": [
+        1018,
+        1018,
+        1018,
+        1027
+      ],
+      "exact": 1,
+      "model": "BEATTY",
+      "null_emissions": 0,
+      "passed": true,
+      "passes": 3,
+      "status": "PASS"
+    },
+    {
+      "correct": [
+        1027,
+        1027,
+        0,
+        1009
+      ],
+      "exact": 2,
+      "model": "TWOHOLE",
+      "null_emissions": 0,
+      "passed": true,
+      "passes": 3,
+      "status": "PASS"
+    },
+    {
+      "correct": [
+        1027,
+        1027,
+        1027,
+        1027
+      ],
+      "exact": 4,
+      "model": "ODDSKIP",
+      "null_emissions": 0,
+      "passed": true,
+      "passes": 3,
+      "status": "PASS"
+    },
+    {
+      "correct": [
+        1027,
+        1018,
+        1018,
+        1018
+      ],
+      "exact": 1,
+      "model": "GRAYCLOCK",
+      "null_emissions": 0,
+      "passed": true,
+      "passes": 4,
+      "status": "PASS"
+    },
+    {
+      "correct": [
+        1018,
+        1027,
+        1009,
+        1018
+      ],
+      "exact": 1,
+      "model": "CARRY13",
+      "null_emissions": 0,
+      "passed": true,
+      "passes": 4,
+      "status": "PASS"
+    }
+  ],
+  "main_charts": [
+    {
+      "affine_domain": 3798374152,
+      "affine_gate": {
+        "correct": [
+          1018,
+          1027,
+          1018,
+          1027
+        ],
+        "exact": 2,
+        "kind": "affine",
+        "model": "RANK7",
+        "null_emissions": 0,
+        "passed": true,
+        "passes": 4,
+        "status": "PASS"
+      },
+      "affine_pilot": {
+        "correct": [
+          1018,
+          1018,
+          1027,
+          1027
+        ],
+        "exact": 2,
+        "kind": "affine",
+        "model": "RANK7",
+        "null_emissions": 0,
+        "passed": true,
+        "passes": 4,
+        "status": "PASS"
+      },
+      "eye": {
+        "call": {
+          "a": 27,
+          "binary": {
+            "bytes": 39064,
+            "path": "generated/fn1074/affine",
+            "sha256": "af84c23a6467f3598f46bcb5e3d50eb9089fd4d76644abc457037248d3b623d9"
+          },
+          "cap": 120,
+          "clock_visits": 45763544,
+          "input": {
+            "bytes": 2992,
+            "path": "generated/fn1074/inputs/call_eye_affine_RANK7_parent.txt",
+            "sha256": "80265f583edf1bab88def4cd277d62afa9657114e305262ef24a7f9d277032a9"
+          },
+          "interval": [
+            0,
+            45763544
+          ],
+          "kind": "affine",
+          "label": "eye_affine_RANK7_parent",
+          "limit": 4096,
+          "model": "RANK7",
+          "n": 83,
+          "nominal_domain": 3798374152,
+          "output": {
+            "bytes": 227,
+            "path": "generated/fn1074/outputs/call_eye_affine_RANK7_parent.json",
+            "sha256": "60b58625494d155cea18c330153e7e861d9673f76a8d6c303ba0b0541e219c76"
+          },
+          "seconds": 3.3724320420005824,
+          "solutions": 0,
+          "status": "COMPLETE"
+        },
+        "domain": 3798374152,
+        "kind": "affine",
+        "legal_keys": 0,
+        "model": "RANK7",
+        "null": {
+          "NULL_LOOSE": false,
+          "emitting_nulls": 0,
+          "model": "RANK7"
+        },
+        "readable_admissions": 0,
+        "scope": "All6806affine maps and all1073clock/reset keys. Identity-map prior overlap is included but earns no new prior coverage. No arbitrary naming exclusion. Acceptance alone is not a solve.",
+        "status": "EYE_EMPTY",
+        "witnesses": []
+      },
+      "free_gate": "NOT_RUN_FN_WALL",
+      "free_pilot": {
+        "correct": [
+          749,
+          723,
+          542,
+          476
+        ],
+        "exact": 0,
+        "kind": "free",
+        "model": "RANK7",
+        "null_emissions": 0,
+        "passed": false,
+        "passes": 0,
+        "status": "FN_WALL"
+      },
+      "model": "RANK7"
+    },
+    {
+      "affine_domain": 3891582322,
+      "affine_gate": null,
+      "affine_pilot": {
+        "correct": [
+          1018,
+          46,
+          1027,
+          1018
+        ],
+        "exact": 1,
+        "kind": "affine",
+        "model": "ROTATE7",
+        "null_emissions": 0,
+        "passed": false,
+        "passes": 2,
+        "status": "GATE_FAIL"
+      },
+      "eye": null,
+      "free_gate": "NOT_RUN_FN_WALL",
+      "free_pilot": {
+        "correct": [
+          962,
+          793,
+          790,
+          930
+        ],
+        "exact": 0,
+        "kind": "free",
+        "model": "ROTATE7",
+        "null_emissions": 0,
+        "passed": false,
+        "passes": 0,
+        "status": "FN_WALL"
+      },
+      "model": "ROTATE7"
+    },
+    {
+      "affine_domain": 3798374152,
+      "affine_gate": {
+        "correct": [
+          1018,
+          1018,
+          1018,
+          1027
+        ],
+        "exact": 1,
+        "kind": "affine",
+        "model": "FOLD11",
+        "null_emissions": 0,
+        "passed": false,
+        "passes": 2,
+        "status": "GATE_FAIL"
+      },
+      "affine_pilot": {
+        "correct": [
+          1018,
+          1018,
+          1018,
+          1018
+        ],
+        "exact": 0,
+        "kind": "affine",
+        "model": "FOLD11",
+        "null_emissions": 0,
+        "passed": true,
+        "passes": 4,
+        "status": "PASS"
+      },
+      "eye": null,
+      "free_gate": "NOT_RUN_FN_WALL",
+      "free_pilot": {
+        "correct": [
+          913,
+          911,
+          840,
+          826
+        ],
+        "exact": 0,
+        "kind": "free",
+        "model": "FOLD11",
+        "null_emissions": 0,
+        "passed": false,
+        "passes": 0,
+        "status": "FN_WALL"
+      },
+      "model": "FOLD11"
+    },
+    {
+      "affine_domain": 3798374152,
+      "affine_gate": {
+        "correct": [
+          1027,
+          1027,
+          1027,
+          1027
+        ],
+        "exact": 4,
+        "kind": "affine",
+        "model": "WEAVE3",
+        "null_emissions": 0,
+        "passed": true,
+        "passes": 3,
+        "status": "PASS"
+      },
+      "affine_pilot": {
+        "correct": [
+          1027,
+          1027,
+          0,
+          1027
+        ],
+        "exact": 3,
+        "kind": "affine",
+        "model": "WEAVE3",
+        "null_emissions": 0,
+        "passed": true,
+        "passes": 3,
+        "status": "PASS"
+      },
+      "eye": {
+        "call": {
+          "a": 27,
+          "binary": {
+            "bytes": 39064,
+            "path": "generated/fn1074/affine",
+            "sha256": "af84c23a6467f3598f46bcb5e3d50eb9089fd4d76644abc457037248d3b623d9"
+          },
+          "cap": 120,
+          "clock_visits": 45763544,
+          "input": {
+            "bytes": 2992,
+            "path": "generated/fn1074/inputs/call_eye_affine_WEAVE3_parent.txt",
+            "sha256": "80265f583edf1bab88def4cd277d62afa9657114e305262ef24a7f9d277032a9"
+          },
+          "interval": [
+            0,
+            45763544
+          ],
+          "kind": "affine",
+          "label": "eye_affine_WEAVE3_parent",
+          "limit": 4096,
+          "model": "WEAVE3",
+          "n": 83,
+          "nominal_domain": 3798374152,
+          "output": {
+            "bytes": 227,
+            "path": "generated/fn1074/outputs/call_eye_affine_WEAVE3_parent.json",
+            "sha256": "996651aaff27cff8bac595b7e02f03d87fe221cc8951f14cdacc193c951be062"
+          },
+          "seconds": 3.436305125011131,
+          "solutions": 0,
+          "status": "COMPLETE"
+        },
+        "domain": 3798374152,
+        "kind": "affine",
+        "legal_keys": 0,
+        "model": "WEAVE3",
+        "null": {
+          "NULL_LOOSE": false,
+          "emitting_nulls": 0,
+          "model": "WEAVE3"
+        },
+        "readable_admissions": 0,
+        "scope": "All6806affine maps and all1073clock/reset keys. Identity-map prior overlap is included but earns no new prior coverage. No arbitrary naming exclusion. Acceptance alone is not a solve.",
+        "status": "EYE_EMPTY",
+        "witnesses": []
+      },
+      "free_gate": "NOT_RUN_FN_WALL",
+      "free_pilot": {
+        "correct": [
+          168,
+          855,
+          929,
+          980
+        ],
+        "exact": 0,
+        "kind": "free",
+        "model": "WEAVE3",
+        "null_emissions": 0,
+        "passed": false,
+        "passes": 0,
+        "status": "FN_WALL"
+      },
+      "model": "WEAVE3"
+    }
+  ],
+  "no_free_gate_run": true,
+  "owner_gate_rule": ">=98% correct plus certified legal ciphertext equivalence in>=3/4fresh cases;exact all-nine re-encryption;silent nulls;unique plaintext requires exact"
+}
