@@ -1,3 +1,32 @@
+<!-- BEGIN_DAILY_STEP1086 -->
+## Daily summary — November 5, 2026, step1086
+
+We tested eight public rules for moving a deck of symbols.
+Six rules reproduced the required copied-passage patterns in invented messages.
+A fresh test on four invented puzzles failed because every recovery search ran out of time.
+Separate checks found different legal readings of the same invented text, so fitting the symbols alone does not identify the writing.
+No real Eye Messages were opened, and no readable Eye text appeared.
+<!-- END_DAILY_STEP1086 -->
+
+<!-- BEGIN_STEP1086 -->
+## Step1086 — parity-port decks under free naming
+
+| Date / Tier1 / ID | Hypothesis and exact test | Verdict and limits |
+|---|---|---|
+|2026-11-05 / Tier1 /1086-TOPDECK|Bank(3a+0)mod83; outputD(bank[a]); then public C or(1 4)C by parity; shared arbitrary initial naming and reset. MOD3hasthirdpublicaction; H27pays27unknownclassbits. Frozen4developmentplants, exact complete reduced oracles,120seconds/65536classcap, strict1084locked-passageblocknulls.|UNRESOLVED; admission4/4. Circuit plants UNRESOLVED_TIME:0, UNRESOLVED_TIME:0; null exact classes 0, 0. Pilot notrun; gate notrun; Eye notauthorized. Caps UNKNOWN, no broad family exclusion. [Report](PARITYDECK_20261105.md).|
+|2026-11-05 / Tier1 /1086-PORT7|Bank(3a+0)mod83; outputD(bank[a]); then public C or(1 7)C by parity; shared arbitrary initial naming and reset. MOD3hasthirdpublicaction; H27pays27unknownclassbits. Frozen4developmentplants, exact complete reduced oracles,120seconds/65536classcap, strict1084locked-passageblocknulls.|UNRESOLVED; admission4/4. Circuit plants UNRESOLVED_TIME:1, UNRESOLVED_TIME:0; null exact classes 0, 0. Pilot notrun; gate notrun; Eye notauthorized. Caps UNKNOWN, no broad family exclusion. [Report](PARITYDECK_20261105.md).|
+|2026-11-05 / Tier1 /1086-PORT10|Bank(3a+0)mod83; outputD(bank[a]); then public C or(1 10)C by parity; shared arbitrary initial naming and reset. MOD3hasthirdpublicaction; H27pays27unknownclassbits. Frozen4developmentplants, exact complete reduced oracles,120seconds/65536classcap, strict1084locked-passageblocknulls.|UNRESOLVED; admission4/4. Circuit plants UNRESOLVED_TIME:0, UNRESOLVED_TIME:0; null exact classes 0, 0. Pilot notrun; gate notrun; Eye notauthorized. Caps UNKNOWN, no broad family exclusion. [Report](PARITYDECK_20261105.md).|
+|2026-11-05 / Tier1 /1086-BANK1|Bank(3a+1)mod83; outputD(bank[a]); then public C or(1 4)C by parity; shared arbitrary initial naming and reset. MOD3hasthirdpublicaction; H27pays27unknownclassbits. Frozen4developmentplants, exact complete reduced oracles,120seconds/65536classcap, strict1084locked-passageblocknulls.|PILOT_FAIL; admission4/4. Circuit plants UNRESOLVED_TIME:1, UNRESOLVED_TIME:1; null exact classes 0, 0. Pilot 0/4; gate notrun; Eye notauthorized. Caps UNKNOWN, no broad family exclusion. [Report](PARITYDECK_20261105.md).|
+|2026-11-05 / Tier1 /1086-BANK2|Bank(3a+2)mod83; outputD(bank[a]); then public C or(1 4)C by parity; shared arbitrary initial naming and reset. MOD3hasthirdpublicaction; H27pays27unknownclassbits. Frozen4developmentplants, exact complete reduced oracles,120seconds/65536classcap, strict1084locked-passageblocknulls.|UNRESOLVED; admission3/4. Circuit plants UNRESOLVED_TIME:0, UNRESOLVED_TIME:0; null exact classes 0, 0. Pilot notrun; gate notrun; Eye notauthorized. Caps UNKNOWN, no broad family exclusion. [Report](PARITYDECK_20261105.md).|
+|2026-11-05 / Tier1 /1086-BANK6|Bank(6a+0)mod83; outputD(bank[a]); then public C or(1 4)C by parity; shared arbitrary initial naming and reset. MOD3hasthirdpublicaction; H27pays27unknownclassbits. Frozen4developmentplants, exact complete reduced oracles,120seconds/65536classcap, strict1084locked-passageblocknulls.|DROPPED_SCREEN; admission0/4. Circuit plants not run; null exact classes not run. Pilot notrun; gate notrun; Eye notauthorized. Caps UNKNOWN, no broad family exclusion. [Report](PARITYDECK_20261105.md).|
+|2026-11-05 / Tier1 /1086-MOD3|Bank(3a+0)mod83; outputD(bank[a]); then public C or(1 4)C by mod3; shared arbitrary initial naming and reset. MOD3hasthirdpublicaction; H27pays27unknownclassbits. Frozen4developmentplants, exact complete reduced oracles,120seconds/65536classcap, strict1084locked-passageblocknulls.|DROPPED_SCREEN; admission1/4. Circuit plants not run; null exact classes not run. Pilot notrun; gate notrun; Eye notauthorized. Caps UNKNOWN, no broad family exclusion. [Report](PARITYDECK_20261105.md).|
+|2026-11-05 / Tier1 /1086-H27|Bank(3a+0)mod83; outputD(bank[a]); then public C or(1 4)C by unknown; shared arbitrary initial naming and reset. MOD3hasthirdpublicaction; H27pays27unknownclassbits. Frozen4developmentplants, exact complete reduced oracles,120seconds/65536classcap, strict1084locked-passageblocknulls.|UNRESOLVED; admission3/4. Circuit plants UNRESOLVED_TIME:0, UNRESOLVED_TIME:0; null exact classes 0, 0. Pilot notrun; gate notrun; Eye notauthorized. Caps UNKNOWN, no broad family exclusion. [Report](PARITYDECK_20261105.md).|
+
+Six of eight recipes pass the frozen development screen. The exact swap circuit emits 3 legal development witnesses; 12/12 strict nulls exhaust empty. Fresh pilot results: BANK1: 0/4. Pilot cohorts 1, fresh gates 0, actual Eye calls 0. Caps never establish emptiness, exact class totals, or plaintext unidentifiability.
+
+NEXT: Implement a language-ranked joint naming/action search for the parity-deck model and validate it on fresh plants.
+<!-- END_STEP1086 -->
+
 <!-- BEGIN_DAILY_STEP1085 -->
 ## Daily summary — November 5, 2026, step 1085
 
@@ -24472,3 +24501,36 @@ The nine deferred gear tables passed every fresh pilot and gate under arbitrary 
 |1081/P/unknown step table|eight floor tables k=5..12; free naming, affine quotient as applicable|PASS, pilot 4/4, null emissions 0/8, unresolved nulls 0; gate 4/4; EYE_EMPTY.|
 |1081/MEM2V8/two-symbol memory|h=1+((floor(s/7)+I(previous=0))mod27),83 paid q|Pilot 4/4, gate 4/4, EYE_EMPTY.|
 |1081/family null certificate|Repeated directed glyph edge requires two different parent source ranks|Literal two-position contradiction excludes every memoryless nonzero step table, reset and naming for that parent prose; no distributional/p-value claim.|
+
+
+# Step 1082 lane 3 handoff
+
+M69-09 reached 4,294,967,296 of 4,294,967,296 seeds with zero keys; the 1021 menu completed 3,562 calls with 0 keys and no readable Eye text. The native M69 package kill/resume test passed with zero completed repeats, and the ready draft is priced at 32.993 hours for two workers; 1009 was collected and a job was submitted.
+
+|Tier|Hypothesis|Test|Result|Numerical receipt|
+|---|---|---|---|---|
+|1|Frozen M69-09 seed law contains a legal all-nine-body puzzle key|Finish only its untouched suffix with pushed null seals|NOTHING readable; EYE_EMPTY for the exact frozen domain|604,700,672 new seeds; joined 4,294,967,296; zero keys; four historical null windows empty|
+|1|new1467: Gated BLK4 A27 natural cribs recover a legal Eye key above matched decoys|Two exact historical controls then frozen1021 remainder at one worker|NOTHING readable; EYE_EMPTY|3,562/3562 calls; 0 caps; 0 UNRUN; 0 keys; real excess False|
+|1|M69-03/10/04 can be exhaustively queued with null-first durable resume|Fresh prescribed null windows, retained real prefixes, own SIGKILL/restart|READY_UNSUBMITTED unless SUBMISSION1082 records otherwise; no new gate credit|Zero completed repeats; 3 x 4194304 Eye seeds; 32.993 measured two-worker hours for selected machines|
+
+Report: [QUEUE_RUN_20261105.md](../QUEUE_RUN_20261105.md). Exact receipts: results/queue_run_1082_20261105/. NEXT: Build a terminal-only independent collector for m69_queue_1082, with synthetic checks of partial two-half coverage and key seals.
+
+
+# Step1083 Tier1 handoff
+
+No readable Eye text appeared. Outgoing-star H27/C82 power checks remain bounded puzzle research; wider-alphabet fixed-family results and exact owner gates are recorded below.
+
+|Tier|Task row|Result|Evidence|
+|---|---|---|---|
+|1|1083-H27: unknown step-table outgoing-star class census|UNRESOLVED; owner0/4; null emissions0/8, unresolved8; Eye not authorized|notes/STARPROP_20261105.md; results/starprop_1083_20261105/H27_A27_pilot_GRADE1083.json|
+|1|1083-C82: unknown step-table outgoing-star class census|UNRESOLVED; owner0/4; null emissions0/8, unresolved8; Eye not authorized|notes/STARPROP_20261105.md; results/starprop_1083_20261105/C82_A27_pilot_GRADE1083.json|
+|1|1083-CYL7-FI29: fixed gear table wider source steps|Pilot4/4; freshgate4/4; Eye EYE_EMPTY keys0|notes/STARPROP_20261105.md; results/starprop_1083_20261105|
+|1|1083-MATRIX9-FI29: fixed gear table wider source steps|Pilot4/4; freshgate4/4; Eye EYE_EMPTY keys0|notes/STARPROP_20261105.md; results/starprop_1083_20261105|
+|1|1083-P-FI29: fixed gear table wider source steps|Pilot4/4; freshgate4/4; Eye EYE_EMPTY keys0|notes/STARPROP_20261105.md; results/starprop_1083_20261105|
+|1|1083-CYL7-EN32: fixed gear table wider source steps|Pilot3/4; freshgate4/4; Eye EYE_EMPTY keys0|notes/STARPROP_20261105.md; results/starprop_1083_20261105|
+|1|1083-MATRIX9-EN32: fixed gear table wider source steps|Pilot3/4; freshgate3/4; Eye EYE_EMPTY keys0|notes/STARPROP_20261105.md; results/starprop_1083_20261105|
+|1|1083-P-EN32: fixed gear table wider source steps|Pilot2/4; fresh gate not run; Eye not authorized keys—|notes/STARPROP_20261105.md; results/starprop_1083_20261105|
+
+Owner grades use the literal 98% plus legal-equivalence rule. Original stricter census grades remain preserved; the two additional EN32 Eye runs used separately frozen fresh gates, not posthoc old-case authorization.
+
+NEXT: Implement the exact small-domain Hall reduction and run fresh H27/C82 pilots.

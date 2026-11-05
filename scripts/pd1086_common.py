@@ -34,9 +34,10 @@ def checkpoint(message,extra=()):
  subprocess.run(['git','add','--',*paths],check=True);subprocess.run([PY,'scripts/check_artifact_budget.py'],check=True);subprocess.run(['git','diff','--cached','--check'],check=True)
  if subprocess.run(['git','diff','--cached','--quiet']).returncode==0:return
  subprocess.run(['git','-c','pack.threads=1','commit','-m','Step1086 parity decks: '+message],check=True)
- for attempt in range(20):
+ for attempt in range(6):
   if subprocess.run(['git','-c','pack.threads=1','push','origin','main']).returncode==0:return
   subprocess.run(['git','-c','pack.threads=1','pull','--rebase','origin','main'],check=True)
+  if attempt<5:time.sleep(min(5+5*attempt,30))
  raise RuntimeError('Concurrent delivery retry cap')
 def lcp(a,b):return next((i for i,(x,y)in enumerate(zip(a,b))if x!=y),min(len(a),len(b)))
 def pattern(x):
