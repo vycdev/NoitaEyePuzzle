@@ -22,7 +22,8 @@ int main(int argc,char**argv){
  for(int g=1;g<136;g++)for(int b=0;b<9;b++)opportunity[g]+=max(0,L[b]-O[b]-g);
  int reader[30];for(int a=0;a<A;a++)reader[a]=A<=27?3*a:N*a/A;
  auto start=chrono::steady_clock::now();
- for(int id=0;id<roots;id++){
+ int first=argc>7?stoi(argv[7]):0;
+ for(int id=first;id<first+roots;id++){
   int w[4]{},z=id;for(int j=(model=="CL"?3:1);j>=0;j--){w[j]=z%A;z/=A;}
   const uint8_t*P[30];const uint8_t*D[30];
   for(int a=0;a<A;a++){int index=model=="CL"?a*A+w[a%4]:(w[0]*A+w[1])*A+a;P[a]=&pull[index*N];D[a]=&dest[index*N];}
