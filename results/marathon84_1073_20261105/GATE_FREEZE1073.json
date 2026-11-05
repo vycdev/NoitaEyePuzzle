@@ -1,0 +1,88 @@
+{
+  "allocation": {
+    "FOLD11": [
+      23108,
+      25778,
+      25673,
+      23624
+    ],
+    "RANK7": [
+      24929,
+      22129,
+      31270,
+      25875
+    ],
+    "ROTATE7": [
+      62754,
+      41510,
+      50290,
+      20958
+    ],
+    "WEAVE3": [
+      45027,
+      57821,
+      42081,
+      27478
+    ]
+  },
+  "before_generation": true,
+  "cap_seconds": 120,
+  "controls": {
+    "bytes": 69522,
+    "path": "results/marathon84_1073_20261105/CONTROLS1073.json",
+    "sha256": "bac41487caeee41cf36ca6906a74fa7b6f12c7150f70132caf5b70b322e6b50a"
+  },
+  "generator": {
+    "bytes": 4357,
+    "path": "scripts/m84_1073_sources.py",
+    "sha256": "6ad70cef96412e09f2cc243c9fa8eea05e17d7667e0ab47c436d43c157dbd87b"
+  },
+  "independent": {
+    "bytes": 38088,
+    "path": "generated/m84_1073/independent",
+    "sha256": "8b980989f2fe57fae750ab8bb7211d883de62a8de148de5f5cce3d6aba5aaeb4"
+  },
+  "model": {
+    "bytes": 2725,
+    "path": "scripts/m84_1073_model.py",
+    "sha256": "2db9f6ad06ecf39ae48098e644f6a9b0adfda80ab3b85f327746aa736a1ecee2"
+  },
+  "models": [
+    "RANK7",
+    "ROTATE7",
+    "FOLD11",
+    "WEAVE3"
+  ],
+  "null": {
+    "bytes": 1308,
+    "path": "scripts/m84_1073_nulls.py",
+    "sha256": "6fbb90ae7144d33c75a02467603434aa73ecb90c6bd7ba994c223421ed7ef1fb"
+  },
+  "nulls": 4,
+  "output_seal": "All outputs for cohort pushed before any answer read for grading.",
+  "pilot": {
+    "bytes": 248100,
+    "path": "results/marathon84_1073_20261105/PILOT1073.json",
+    "sha256": "bcd046c19651ebb28d1fe7aaa1296484cb2fc938f95385d82c2cad693d310407"
+  },
+  "plants": 4,
+  "primary": {
+    "bytes": 38824,
+    "path": "generated/m84_1073/engine",
+    "sha256": "1fe6428eed12b5e3b530bb2069083dfe053acabb5b5212c2080492e5bbef65a8"
+  },
+  "seeds": "1073300000+100*m+i source;1073310000+100*m+i key;1073320000+100*m+i null",
+  "selector": "Lexicographically first complete key; score report-only.",
+  "solver": {
+    "bytes": 1486,
+    "path": "scripts/m84_1073_solver.py",
+    "sha256": "835549d79030133a3b661bb659f7e391ff82ea8f5936383f2cf9f5f82c01ed50"
+  },
+  "source": "Separate unused public prose books, no controls/pilot books. Same framing,model,encrypter,solver,120s/call,selector,null law and success rule frozen before plants.",
+  "sources": {
+    "bytes": 22634,
+    "path": "results/marathon84_1073_20261105/SOURCES1073.json",
+    "sha256": "fcc02de7eb4cd2b86dafa9bfa5e98bec30ef4cbda0aaa6de5c751ad15c7b113d"
+  },
+  "success": ">=3/4 owner-rule recoveries>=98%,legal ciphertext-equivalent residuals,exact all-body reencryption,unique plaintext requires exact;0readable nulls. Frozen facts require all83,pearson<=180,max<=35,mask49,36forks,lengths,no doubles and noncopied passage. A fact failure fails that plant, no redraw."
+}
