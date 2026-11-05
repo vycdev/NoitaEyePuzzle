@@ -1,0 +1,26 @@
+{
+  "H27_completed_grade": {
+    "bytes": 1757,
+    "path": "results/steptable_1081_20261105/H27_pilot_GRADE1081.json",
+    "sha256": "49bde8743e306cf9ce0d6169aab124d3639b20ab06702def56ee87f07d72871a"
+  },
+  "changes": "Blocking task-owned checkpoint flock; idempotent cohort/input reuse. No numerical model, selector, source bytes, seed, cap or success-rule change. Existing C82 answers remain sealed until outputs are pushed.",
+  "reason": "Concurrent task-owned Git checkpoint collision during C82 input-seal commit; no C82 solver call had started.",
+  "retained_input_seal": {
+    "bytes": 6065,
+    "path": "results/steptable_1081_20261105/C82_pilot_INPUT_SEAL1081.json",
+    "sha256": "bc695033ed2b82210983fbf17dd8d725c46544790e42dc48c1051a00e1b80cf5"
+  },
+  "scripts": [
+    {
+      "bytes": 3258,
+      "path": "scripts/st1081_common.py",
+      "sha256": "c8980421900f723ea90eb38732240311bd7536e01972318975e2b06b05ea2cfb"
+    },
+    {
+      "bytes": 6783,
+      "path": "scripts/st1081_unknown_campaign.py",
+      "sha256": "1ec8b7cb7b61510e669211bc358db8d71e8bbdb93dbe615ab964983a9bd92436"
+    }
+  ]
+}

@@ -126,6 +126,13 @@ def recount_certificates():
     a=read(ROOT/c['answer']['path']);child=read(ROOT/c['null']['path'])['ciphertext'];cert=read(ROOT/c['certificate']['path']);resets+=check_conflicts('MEM2',a['plaintext'],child,cert['parent_plaintext_exclusion']);nulls+=1
  return dict(synthetic_nulls=nulls,all_reset_first_conflicts=resets,whole_arbitrary_table_two_edge_certificates=edges)
 
+def recount_eye_attestations():
+ rows=[]
+ for p in sorted(R.glob('*EYE_NULLCERT*_1081.json')):
+  cert=read(p);call=cert.get('exact_exhaustion')or cert.get('whole_family_empty_exhaustion')or cert.get('whole_memory_family_empty_exhaustion')or cert.get('whole_family_empty_exhaustion')
+  assert call is not None,(p.name,'missing complete empty attestation');assert call['status']=='COMPLETE'and call.get('witnesses',call.get('saved_classes'))==0;obj=read(ROOT/call['output']['path']);assert obj['status']=='COMPLETE'and not obj['witnesses'];assert sha(ROOT/call['output']['path'])==call['output']['sha256'];rows.append(dict(certificate=pin(p),empty_call_output=call['output']))
+ return rows
+
 def recount_grades():
  import numpy as np
  lp=np.load(G/'readability27.npy');rows=[]
@@ -178,5 +185,5 @@ def manifest(allcalls):
  return dict(files=len(files),bytes=sum(v['bytes']for v in files))
 
 def main():
- clock('stage5_recount_before');summ,w,ch,calls=recount_calls();cert=recount_certificates();grades=recount_grades();man=manifest(calls);write(R/'RECOUNT1081.json',dict(all_pass=True,call_logs=summ,total_saved_witnesses=w,total_characters=ch,certificates=cert,grades=grades,manifest=man,independent='Literal integer arithmetic and full naming/reset replay; imports no inverse solver, optimized table, selector or encryption helper. Frozen numerical A27table used only to independently recount scores/ranks and grades.',eye_policy='CompleteEMPTYEye inputs not reopened forrecount ormanifest; their sealedinputpins retained. Every emitted witness and allsynthetictruth-exclusioncertificates replayed.'));clock('stage5_recount_complete',witnesses=w,characters=ch);checkpoint('independently recount every witness, null certificate, class rank and owner grade')
+ clock('stage5_recount_before');summ,w,ch,calls=recount_calls();cert=recount_certificates();eye_attestations=recount_eye_attestations();grades=recount_grades();man=manifest(calls);write(R/'RECOUNT1081.json',dict(all_pass=True,call_logs=summ,total_saved_witnesses=w,total_characters=ch,certificates=cert,eye_empty_attestations=eye_attestations,grades=grades,manifest=man,independent='Literal integer arithmetic and full naming/reset replay; imports no inverse solver, optimized table, selector or encryption helper. Frozen numerical A27table used only to independently recount scores/ranks and grades.',eye_policy='CompleteEMPTYEye inputs not reopened forrecount ormanifest; their sealedinputpins retained. Every emitted witness and allsynthetictruth-exclusioncertificates replayed.'));clock('stage5_recount_complete',witnesses=w,characters=ch);checkpoint('independently recount every witness, null certificate, class rank and owner grade')
 if __name__=='__main__':main()
