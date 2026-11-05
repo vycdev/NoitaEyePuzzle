@@ -7,7 +7,7 @@ R=ROOT/'results/marathon85_1079_20261105';G=ROOT/'generated/m85_1079'
 for s in ['tmp','cache','inputs','answers','outputs','books']:(G/s).mkdir(parents=True,exist_ok=True)
 R.mkdir(parents=True,exist_ok=True)
 for k in ['OMP_NUM_THREADS','OPENBLAS_NUM_THREADS','MKL_NUM_THREADS','VECLIB_MAXIMUM_THREADS','NUMEXPR_NUM_THREADS','BLIS_NUM_THREADS']:os.environ[k]='1'
-os.environ.update(TMPDIR=str(G/'tmp'),TMP=str(G/'tmp'),TEMP=str(G/'tmp'),XDG_CACHE_HOME=str(G/'cache'),PYTHONDONTWRITEBYTECODE='1')
+os.environ.update(TMPDIR=str(G/'tmp'),TMP=str(G/'tmp'),TEMP=str(G/'tmp'),XDG_CACHE_HOME=str(G/'cache'),CLANG_MODULE_CACHE_PATH=str(G/'cache/clang'),PYTHONDONTWRITEBYTECODE='1')
 import json,hashlib,datetime as dt,time,subprocess,random,itertools,collections,re,math,ast,urllib.request,unicodedata,shutil
 START=dt.datetime.fromisoformat('2026-11-05T17:50:39+00:00');PY=sys.executable
 L=[98,102,117,101,136,123,118,119,113];ALPH='abcdefghijklmnopqrstuvwxyz '

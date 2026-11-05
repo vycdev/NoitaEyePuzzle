@@ -1,0 +1,98 @@
+{
+  "empty_eye_inputs_not_reopened": true,
+  "eye_single_use_checks": [
+    {
+      "all_empty": true,
+      "keys": 0,
+      "machine": "MATRIX9",
+      "mode": "free",
+      "parent_nulls": 4,
+      "runs": 1
+    },
+    {
+      "all_empty": true,
+      "keys": 0,
+      "machine": "CYL7",
+      "mode": "free",
+      "parent_nulls": 4,
+      "runs": 1
+    },
+    {
+      "all_empty": true,
+      "keys": 0,
+      "machine": "FOLDMOB",
+      "mode": "affine",
+      "parent_nulls": 4,
+      "runs": 1
+    }
+  ],
+  "grades": [
+    {
+      "cohort": "gate",
+      "machine": "CYL7",
+      "mode": "free",
+      "rows": 4,
+      "successes": 4
+    },
+    {
+      "cohort": "pilot",
+      "machine": "CYL7",
+      "mode": "free",
+      "rows": 4,
+      "successes": 4
+    },
+    {
+      "cohort": "gate",
+      "machine": "FOLDMOB",
+      "mode": "affine",
+      "rows": 4,
+      "successes": 4
+    },
+    {
+      "cohort": "pilot",
+      "machine": "FOLDMOB",
+      "mode": "affine",
+      "rows": 4,
+      "successes": 4
+    },
+    {
+      "cohort": "gate",
+      "machine": "MATRIX9",
+      "mode": "free",
+      "rows": 4,
+      "successes": 4
+    },
+    {
+      "cohort": "pilot",
+      "machine": "MATRIX9",
+      "mode": "free",
+      "rows": 4,
+      "successes": 4
+    }
+  ],
+  "literal_replay": {
+    "calls": 71,
+    "characters": 329017,
+    "mismatches": 0,
+    "witnesses": 358
+  },
+  "nonrename_nulls_independently_excluded": 16,
+  "primary_calls": 78,
+  "replay_binary": {
+    "bytes": 75128,
+    "path": "generated/m85_1079/replay",
+    "sha256": "88141f3d5ad531a2eed24caad8a66e52a466436f5c4c9da7330b7b82bb16c5d3"
+  },
+  "replay_source": {
+    "bytes": 1445,
+    "path": "scripts/m85_1079_replay.cpp",
+    "sha256": "41dddf58e69223a373b8aab8a09cca574620dbdc333965491e5d04d7add1a223"
+  },
+  "reset_conflicts_checked": 1328,
+  "residual_coordinates_rechecked": 135,
+  "saved_solver_witnesses": 326,
+  "scope": "Literal full forward execution of every saved solver witness, all8full-key engineering controls and all planted answers. Full9body residual-equivalence certificates rechecked. No inverse solver, approximate graph score or language pruning in replay. No Eye fit/rerun during closeout.",
+  "status_counts": {
+    "COMPLETE": 78
+  }
+}
