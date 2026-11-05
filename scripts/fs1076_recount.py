@@ -1,6 +1,10 @@
 """Independent streaming recount; no Eye solver is invoked."""
 from fs1076_common import *
 import ijson
+def profile_bases():
+ bases=[R,R/'numeric',R/'finnish'];p=R/'finnish/cohorts'
+ if p.exists():bases+=sorted(q for q in p.iterdir()if q.is_dir())
+ return bases
 
 def packet(path):
  vals=list(map(int,Path(path).read_text().split()));b=vals[0];p=1;rows=[]
@@ -34,12 +38,31 @@ def recount():
   assert counts['classes']<=c['limit'];rows.append(dict(label=c['label'],model=m,status=head['status'],**counts,raw_key_multiplier=math.factorial(n-len(set(sum(ct,[])))),input=c['input'],output=c['output'],class_size_range=[min(sizes),max(sizes)]if sizes else[],output_complete=head['status']in ['COMPLETE','STRUCTURE_REJECTED']))
   print('RECOUNT',c['label'],head['status'],counts['classes'],flush=True)
  seals=[]
- for base in [R,R/'numeric',R/'finnish']:
+ for base in profile_bases():
   for phase in ['PILOT','GATE']:
    p=base/f'{phase}_OUTPUT1076.json'
    if not p.exists():continue
    rel=str(p.relative_to(ROOT));pushed(p);log=subprocess.check_output(['git','log','--format=%H','--',rel],cwd=ROOT,text=True).splitlines();assert log;seals.append(dict(path=rel,sha256=sha(p),seal_commit=log[0],pushed=True,complete_cohort=read(p)['complete_cohort']))
- for p in R.glob('EYE*SEAL1076.json'):pushed(p);seals.append(dict(path=str(p.relative_to(ROOT)),sha256=sha(p),pushed=True))
+ for base in profile_bases():
+  for p in base.glob('EYE*SEAL1076.json'):pushed(p);seals.append(dict(path=str(p.relative_to(ROOT)),sha256=sha(p),pushed=True))
+ selection_checks=[]
+ for base in profile_bases():
+  for phase in ['PILOT','GATE']:
+   p=base/f'{phase}_OUTPUT1076.json'
+   if not p.exists():continue
+   for z in read(p)['outputs']:
+    sp=ROOT/z['selection']['path'];assert sha(sp)==z['selection']['sha256'];s=read(sp);c=z['call']
+    if s['status']=='SELECTED':
+     assert c['status']=='COMPLETE';assert sha(ROOT/s['ranks']['path'])==s['ranks']['sha256']and sha(ROOT/s['scores']['path'])==s['scores']['sha256'];count=0;previous=float('inf')
+     with(ROOT/s['ranks']['path']).open()as f:
+      for line in f:
+       v=json.loads(line);count+=1;assert v['rank']==count and v['log_likelihood']<=previous;previous=v['log_likelihood']
+       if count==1:assert v['class_index']==s['selected']['class_index']and v['core_sha256']==s['selected']['core_sha256']
+     assert count==c['classes']
+     with(ROOT/s['scores']['path']).open()as f:assert sum(1 for _ in f)==c['exact_texts']
+    elif s['status']=='UNRESOLVED':assert c['status']not in ['COMPLETE','STRUCTURE_REJECTED']
+    else:assert s['status']=='EMPTY'and c['classes']==0 and c['status']in ['COMPLETE','STRUCTURE_REJECTED']
+    selection_checks.append(dict(label=c['label'],status=s['status'],ranks_checked=c['classes']if s['status']=='SELECTED'else 0))
  manifest=[]
  for p in sorted(G.rglob('*')):
   if p.is_file():manifest.append(pin(p))
@@ -47,6 +70,6 @@ def recount():
  enum=read(R/'ENUM1076.json');eye=[]
  for p in [R/'EYE1076.json',R/'numeric/EYE1076.json',R/'finnish/EYE1076.json']:
   if p.exists():eye+=read(p)['models']
- write(R/'RECOUNT1076.json',dict(status='PASS',calls=len(rows),metadata_receipts=len(records),duplicate_receipts=duplicates,rows=rows,seals=seals,engineering_complete=enum['complete'],engineering_counts=[dict(model=z['model'],case=z['case'],classes=z['classes'],status=z['call']['status'])for z in enum['rows']],eye_parent_calls=sum('_parent'in x['label']for x in rows),eye_classes=sum(x['classes']for x in eye),all_class_multiplicities_and_unique_cores_checked=True,all_retained_call_pins_verified=True,caps_never_count_as_complete=True,manifest=pin(R/'GENERATED_MANIFEST1076.json'),no_eye_solver_rerun=True))
+ write(R/'RECOUNT1076.json',dict(status='PASS',calls=len(rows),metadata_receipts=len(records),duplicate_receipts=duplicates,rows=rows,seals=seals,selection_checks=selection_checks,engineering_complete=enum['complete'],engineering_counts=[dict(model=z['model'],case=z['case'],classes=z['classes'],status=z['call']['status'])for z in enum['rows']],eye_parent_calls=sum('_parent'in x['label']for x in rows),eye_classes=sum(x['classes']for x in eye),all_class_multiplicities_and_unique_cores_checked=True,all_retained_call_pins_verified=True,caps_never_count_as_complete=True,manifest=pin(R/'GENERATED_MANIFEST1076.json'),no_eye_solver_rerun=True))
  clock('stage6_recount_complete',calls=len(rows));checkpoint('independent class, multiplicity, input/output and pushed-seal recount')
 if __name__=='__main__':recount()
