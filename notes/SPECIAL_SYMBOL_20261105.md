@@ -38,7 +38,7 @@ All24outputs are sealed before evaluator reveal. The pilot finishes at **10:23:2
 
 **MARKS_NO_GAIN.** Every positive LDS call caps as UNKNOWN without a complete key/text; none is a family exclusion. No P1 gate or Eye plant/run is started, and no request draft is needed: the task's pilot prerequisite fails. Stage3/4 not-authorization receipts name that rule precisely. Four post-reveal provenance audits independently confirm all 56 marks correspond to exact public punctuation boundary offsets.
 
-The order5model regenerates to the exact historical1013/1019 hash **a 859a9ba10d5408cb17aa4693ccf0d4d45f4da69af7fefee1d948f890bc0f1be**. This preservation equality is checked after generation; the actual model and scientific equations were already frozen before plants. No model choice, source choice, budget or success rule changes after generation.
+The order5model regenerates to the exact historical1013/1019 hash **a859a9ba10d5408cb17aa4693ccf0d4d45f4da69af7fefee1d948f890bc0f1be**. This preservation equality is checked after generation; the actual model and scientific equations were already frozen before plants. No model choice, source choice, budget or success rule changes after generation.
 
 ## Stage5: fresh FOLD4 qualification and single Eye census
 
@@ -46,7 +46,7 @@ FOLD4 starts at **10:23:54.965526Z**, after the marks pilot stops, well before t
 
 **12 fresh reduced complete key-and-text sets** agree with an independent exhaustive forward source-word/key enumerator and a second literal whole-deck native census. Three fault classes are detected: wrong move/turn order9/12, missing reset9/12, ignored final observed label12/12. Critically, **all 9 wrong-order differences have identical key sets but different text-witness sets**; key-only comparisons would miss every one. Ignored-tail faults also have4key-only misses. **4 full-size supplied-key truths /4,108 characters** independently re-encrypt exactly. A full-domain price including the independent check forecasts5.780 seconds for parent+4nulls plus the declared setup allowance; this is a measured forecast, not an upper bound.
 
-Fresh pilot books are **PG61016/61017**, and fresh gate books are separate **PG61000/61021/61025/61029**. All six IDs and raw/normalized/collapsed hashes are disjoint from the permitted pre-task union and reserved before any plant. Sources are the frozen1061 unedited public-window law with36opening forks and 18shifted34-character copies, explicit seams and no Eye49mask conditioning. Full-size planted packets each have83labels, zero doubles, all 36forks and 18 copies. No source/key redraw occurs.
+Fresh pilot books are **PG61016/61017**, and fresh gate books are separate **PG61000/61021/61025/61029**. All six IDs and raw/normalized/collapsed hashes are disjoint from the permitted pre-task union and reserved before any plant. Sources are the frozen1061 unedited public-window law with 36opening forks and 18shifted34-character copies, explicit seams and no Eye49mask conditioning. Full-size planted packets each have83labels, zero doubles, all 36forks and 18 copies. No source/key redraw occurs.
 
 |FOLD4 stage|Exact owner recoveries|Null legal emissions|Result|
 |---|---:|---:|---|
@@ -70,4 +70,4 @@ GENERATED_MANIFEST1062 binds all ignored corpora, source/evaluator/input/output 
 
 No private fixture/scratch search, historical Eye answer, protected job content/alias/process, other-clone write, game/Steam/save/login, package/global installation, contact/external research post, unrelated-process intervention, system/power setting or event-log access occurs. Public text downloads and the requested Git pushes are the only network actions. Initial `python` was absent from the tool shell PATH; all research commands use the explicit existing venv interpreter. Every task/temp/cache/bulk write stays repository-local. Artifact-budget and whitespace checks are enforced on staged owned files before final commit/push.
 
-NEXT: Screen an 81-card encoder with28/35 as fixed pass-through marks against the 18 copy maps, starting with its exact group constraints. New owner/orchestrator direction is required; do not start it here.
+NEXT: Screen an 81-card encoder with 28/35 as fixed pass-through marks against the 18 copy maps, starting with its exact group constraints. New owner/orchestrator direction is required; do not start it here.

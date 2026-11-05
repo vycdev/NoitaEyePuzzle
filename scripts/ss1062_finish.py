@@ -4,7 +4,9 @@ import ast
 
 def polish_report(text):
     # Add prose spacing without touching hashes,paths,status IDs or model names.
-    text=re.sub(r"\b(The|the|all|and|in|at|of|each|Both|both|after|before|by|to|no|or|on|for|a|an)(?=\d)",r"\1 ",text)
+    text=re.sub(r"\ba ([0-9a-f]{63})\b",r"a\1",text)
+    text=text.replace("an81-card","an 81-card")
+    text=re.sub(r"\b(The|the|all|and|in|at|of|each|Both|both|after|before|by|to|no|or|on|for|with)(?=\d)",r"\1 ",text)
     nouns='awake|measured|minute|minutes|worker|workers|cell|cells|label|labels|times|sites|site|characters|character|letters|letter|count|counts|window|windows|marks|mark|space|SPACE|copied|copy|copies|joins|join|canonical|legal|ordinary|possible|glyphs|glyph|plants|plant|fresh|full|reduced|conditional|control|controls|truths|truth|fault|faults|wrong|identical|primary|independent|native|phase|pilot|output|outputs|source|sources|key|keys|word|words|whole|for|per|of|and|with|as|to|search|seconds|exact|supplied|positive|positive|root|readable|text|texts|reset|components|qualifying|one|first|separate'
     text=re.sub(r"\b(\d[\d,.]*)(?=(?:"+nouns+r")\b)",r"\1 ",text)
     for a,b in {'P1gate':'P1 gate','P1supports':'P1 supports','P1native':'P1 native','FOLD4starts':'FOLD4 starts','20,169keys':'20,169 keys','1062xxxxxxseeds':'1062xxxxxx seeds','cap. Sources':'cap. Sources','FAILED_CONTROLunchanged':'FAILED_CONTROL unchanged','PILOT_PASSunchanged':'PILOT_PASS unchanged'}.items():text=text.replace(a,b)
