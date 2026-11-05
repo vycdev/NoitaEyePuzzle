@@ -1,0 +1,311 @@
+{
+  "body_names": [
+    "E1",
+    "W1",
+    "E2",
+    "W2",
+    "E3",
+    "W3",
+    "E4",
+    "W4",
+    "E5"
+  ],
+  "consequences": "Bodies0-2:first2; bodies3/5:first5; body4:first9, all copied from supplied second-triple header only.",
+  "effective_shape": [
+    2,
+    2,
+    2,
+    5,
+    9,
+    5,
+    20,
+    20,
+    20
+  ],
+  "independent_header_letters": 20,
+  "levels": [
+    {
+      "groups": [
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ]
+      ],
+      "shared_letters": 2
+    },
+    {
+      "groups": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ]
+      ],
+      "shared_letters": 5
+    },
+    {
+      "groups": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          4,
+          6,
+          7,
+          8
+        ]
+      ],
+      "shared_letters": 9
+    },
+    {
+      "groups": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          6,
+          7,
+          8
+        ]
+      ],
+      "shared_letters": 20
+    },
+    {
+      "groups": [
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "shared_letters": 24
+    }
+  ],
+  "new1566": {
+    "argument": "A4 resets every body to the same initial deck and uses the same bijective card naming, reader bank and deterministic letter action. Equal plaintext prefixes therefore give equal states and equal next ciphertext labels. The observed E4/E5 ciphertext fork at zero-based position 20 proves their plaintext characters differ at 20, so an uninterrupted common plaintext header cannot extend past 20. Their common label 28 at position 26 is evaluated in potentially different states and does not imply a common letter or erase the earlier fork. Later plaintext agreement remains possible; this observation alone supplies no additional crib.",
+    "label_at26": [
+      76,
+      76
+    ],
+    "status": "CLOSED_BY_A4_RESET_ARGUMENT"
+  },
+  "no_search": true,
+  "pair_lcp": [
+    {
+      "i": 0,
+      "j": 1,
+      "letters": 24
+    },
+    {
+      "i": 0,
+      "j": 2,
+      "letters": 24
+    },
+    {
+      "i": 0,
+      "j": 3,
+      "letters": 2
+    },
+    {
+      "i": 0,
+      "j": 4,
+      "letters": 2
+    },
+    {
+      "i": 0,
+      "j": 5,
+      "letters": 2
+    },
+    {
+      "i": 0,
+      "j": 6,
+      "letters": 2
+    },
+    {
+      "i": 0,
+      "j": 7,
+      "letters": 2
+    },
+    {
+      "i": 0,
+      "j": 8,
+      "letters": 2
+    },
+    {
+      "i": 1,
+      "j": 2,
+      "letters": 24
+    },
+    {
+      "i": 1,
+      "j": 3,
+      "letters": 2
+    },
+    {
+      "i": 1,
+      "j": 4,
+      "letters": 2
+    },
+    {
+      "i": 1,
+      "j": 5,
+      "letters": 2
+    },
+    {
+      "i": 1,
+      "j": 6,
+      "letters": 2
+    },
+    {
+      "i": 1,
+      "j": 7,
+      "letters": 2
+    },
+    {
+      "i": 1,
+      "j": 8,
+      "letters": 2
+    },
+    {
+      "i": 2,
+      "j": 3,
+      "letters": 2
+    },
+    {
+      "i": 2,
+      "j": 4,
+      "letters": 2
+    },
+    {
+      "i": 2,
+      "j": 5,
+      "letters": 2
+    },
+    {
+      "i": 2,
+      "j": 6,
+      "letters": 2
+    },
+    {
+      "i": 2,
+      "j": 7,
+      "letters": 2
+    },
+    {
+      "i": 2,
+      "j": 8,
+      "letters": 2
+    },
+    {
+      "i": 3,
+      "j": 4,
+      "letters": 5
+    },
+    {
+      "i": 3,
+      "j": 5,
+      "letters": 5
+    },
+    {
+      "i": 3,
+      "j": 6,
+      "letters": 5
+    },
+    {
+      "i": 3,
+      "j": 7,
+      "letters": 5
+    },
+    {
+      "i": 3,
+      "j": 8,
+      "letters": 5
+    },
+    {
+      "i": 4,
+      "j": 5,
+      "letters": 5
+    },
+    {
+      "i": 4,
+      "j": 6,
+      "letters": 9
+    },
+    {
+      "i": 4,
+      "j": 7,
+      "letters": 9
+    },
+    {
+      "i": 4,
+      "j": 8,
+      "letters": 9
+    },
+    {
+      "i": 5,
+      "j": 6,
+      "letters": 5
+    },
+    {
+      "i": 5,
+      "j": 7,
+      "letters": 5
+    },
+    {
+      "i": 5,
+      "j": 8,
+      "letters": 5
+    },
+    {
+      "i": 6,
+      "j": 7,
+      "letters": 20
+    },
+    {
+      "i": 6,
+      "j": 8,
+      "letters": 20
+    },
+    {
+      "i": 7,
+      "j": 8,
+      "letters": 20
+    }
+  ],
+  "primary_shape": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    20,
+    20,
+    20
+  ],
+  "public_packet": {
+    "bytes": 10277,
+    "path": "/Users/vycdev/code/NoitaEyePuzzle-lane3/results/finnish_natural_1004_20261104/generated/EYE_INPUT.json",
+    "sha256": "92163ee334b3dc0d2becc9c2cf2c6b6261235b475ce31744ffa7c3132d64d94f"
+  },
+  "supplied_positions": 85
+}
