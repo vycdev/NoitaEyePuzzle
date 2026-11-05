@@ -1,0 +1,23 @@
+{
+  "bytes": 13127320,
+  "dependencies": {
+    "clang": "Apple clang version 21.0.0 (clang-2100.3.34.2)",
+    "packages": "Python standard library only; compiled serial C++17 and one task-local dylib",
+    "python": "3.12.15 (main, Sep 30 2026, 22:04:19) [Clang 21.1.8 ]"
+  },
+  "eye_parent_and_native_input_hashes": "Inherited Stage4/creation receipts; no parent or native Eye call input reopened during closeout. Redundant synthetic null JSON serialization hashes are artifact bookkeeping, not actual-input research.",
+  "files": 353,
+  "manifest": {
+    "bytes": 94898,
+    "path": "results/marathon81_1054_20261105/generated/MANIFEST1054.json",
+    "sha256": "56112ff69e2582fdf5daf179165e048af42bfec726fca810aa4f6ad479f601b6"
+  },
+  "native_compile_commands": [
+    "clang++ -O3 -std=c++17 scripts/m81_1054_engine.cpp -o results/marathon81_1054_20261105/generated/engine",
+    "clang++ -O3 -std=c++17 scripts/m81_1054_independent.cpp -o results/marathon81_1054_20261105/generated/independent",
+    "clang++ -O3 -std=c++17 -dynamiclib scripts/cl1030_null_kernel.cpp scripts/cl1030_null_detect.cpp -o results/marathon81_1054_20261105/generated/null947.dylib"
+  ],
+  "regeneration_scope": "Synthetic packet bytes and answer provenance reproduce from public source hashes and frozen seeds; reproduction writes new files under generated/reproduction, never overwrites scientific originals. Native semantic key sets are deterministic; timing/clock fields and binary bytes are platform dependent. Consumed Eye authorizations must not be rerun.",
+  "seeds": "1054xxxxxx; exact formulas in PROPOSALS/PILOT_FREEZE/GATE_FREEZE/EYE_FREEZE",
+  "synthetic_regeneration_command": "/Users/vycdev/eyeloop/venv/bin/python -B scripts/m81_1054_reproduce.py --sources"
+}

@@ -1,0 +1,31 @@
+{
+  "folds": [
+    {
+      "bytes": 885,
+      "git_blob": "0fea8926bfd9830419f23d7968bfaf5fe8bc028b",
+      "original_text": "The timing-blind 1015 replay matched 24/24 canonical transcripts and caught 6/6 non-timing faults; the terminal remainder completed 3904 calls with 0 keys and 3 UNKNOWN caps, with no emitted text. tt1015_remainder_1050 was accepted; finnish_r1_a27_1009 was accepted.\n\n|Tier|Item|Status|Evidence|Limits|\n|---|---|---|---|---|\n|1|1050 timing-blind replay|PASS:24/24 canonical,6/6 faults,zero restart repeats|`results/longjob_refill_1050_20261105/RUNNER_CONTROLS1050.json`|Implementation controls; no fresh gate credit|\n|1|1015 frozen remainder|3,904 calls; 0 keys; 3 D1 caps UNKNOWN|`notes/LONGJOB_REFILL_20261105.md`; `results/longjob_refill_1050_20261105/COLLECTED1015.json`|No readable text or family exclusion; no cap retry|\n|1|1009 frozen package handover|finnish_r1_a27_1009 accepted|`results/longjob_refill_1050_20261105/REQUEST1050.json`|Unchanged package; separate 44-hour job|\n",
+      "path": "notes/pending/step1050_IDEAS_ROWS.md",
+      "sha256": "6eeccb4df3c2546b5533330ee3ab1c11ba12a404fa82fde3fe527946eb33305a",
+      "status": "FOLDED_VERBATIM_WITH_RELATIVE_LINK_REBASE"
+    },
+    {
+      "bytes": 1422,
+      "git_blob": "39b81269613b093d57d549624e708df53d0d38a5",
+      "original_text": "# Step 1053 lane 2 handoff\n\nWe built two fresh English A4 plants with all eighteen Eye-shaped copied passages and all 36 opening forks, and independently replayed their sources, physical encryptions and detected ties. The unchanged detector and six-letter trim covered 229 and 262 positions at 100% and 98.52% purity, so the required 250 positions per plant failed and no decoder pilot, owner gate, Eye search or request draft was admitted.\n\n| Date / tier / task | Hypothesis and expected result | Test and numerical result | Status and limits |\n|---|---|---|---|\n|2026-11-05 / Tier 1 / step1053|Exact copied interior passages provide enough ciphertext-only ties to admit a P1 naming pilot at the 48-letter shape.|Two fresh English A4 plants; exact 18 copies/36 forks, 363 copied positions in 111 classes; m=6 detector ties: 229 positions,159/159 true pairs and 262 positions,200/203 true pairs; both detector replays and 2,054-character physical replays pass.|UNCLEAR / TIES_BELOW_COVERAGE: first plant misses the frozen250-position prerequisite. Zero search calls; all arms, null emissions, anatomy,96-letter rung and owner gate are not measured. No REQUEST_DRAFT_1053. [Report](../MAP_TIED_P1_20261105.md), [recount](../../results/map_tied_p1_1053_20261105/RECOUNT1053.json).|\n\nNEXT: Measure detector-strength and six-letter-trimming losses against the eighteen exact copied passages on a fresh A4 Eye-geometry cohort.\n",
+      "path": "notes/pending/step1053_IDEAS_ROWS.md",
+      "sha256": "db7e1219c97307d836e3544627e6ee5b66f029c9b41f74a75999712493df8967",
+      "status": "FOLDED_VERBATIM_WITH_RELATIVE_LINK_REBASE"
+    },
+    {
+      "bytes": 576,
+      "git_blob": "c565930b4d1716c5cb2cd7591c7b5e5c312081ca",
+      "original_text": "Step 1055 is evaluating whole-text annealing for six short card rules with arbitrary symbol names on fresh English synthetic puzzle messages. The Eye packet remains unopened beyond its pinned hash, and no actual-input plaintext has appeared.\n\n| Tier | Task | Hypothesis and expected observation | Test | Result |\n|---|---|---|---|---|\n| 1 | 1055 short-rule annealing | Whole-text scoring may recover names and small mechanism keys where exact search capped. | Independent physical controls, then frozen 151-letter and zero-letter synthetic rungs. | IN PROGRESS; no Eye fit. |\n",
+      "path": "notes/pending/step1055_IDEAS_ROWS.md",
+      "sha256": "576c4481948331d7c112bdb60e8f03185c7d1882f5efe28cfcc11373bccbfd3b",
+      "status": "FOLDED_VERBATIM_WITH_RELATIVE_LINK_REBASE"
+    }
+  ],
+  "original_sha256_preserved": true,
+  "protected_outputs_opened": false,
+  "qualification": "Pending1050/1053 handoffs are explicitly authorized ledger inputs; no referenced protected job path or process is followed. Prior1050 history remains; this delivered addendum retains its3 UNKNOWN caps."
+}

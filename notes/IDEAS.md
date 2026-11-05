@@ -1,3 +1,36 @@
+<!-- BEGIN_DAILY_STEP1054 -->
+## Daily summary — November 5, 2026, step 1054
+
+We proposed twelve routes away from the stalled card-naming search, including eight new finite recipes and four duplicates that we dropped.
+Two arithmetic puzzles passed the required pattern checks and each recovered all four invented pilot texts exactly.
+Both fresh recovery tests passed all four cases, with every remaining first-letter difference proved to produce exactly the same puzzle symbols.
+The two permitted searches of the Eye Messages and all eight shuffled comparisons found no legal key or readable puzzle text.
+The next useful task is to test a short-crib constraint solver for these source-context arithmetic puzzles when the glyph coordinates are unknown.
+<!-- END_DAILY_STEP1054 -->
+
+<!-- BEGIN_STEP1054 -->
+## Step 1054 — Marathon 81: arithmetic context routes
+
+|Date / tier / proposal|Mechanism, prediction and concrete test|Result and scope|
+|---|---|---|
+|2026-11-05 / Tier1 /1054-QROW /NEW|forensic palynologist: A27 ranks a=0..26, output z in F83, reset z=q and source history=0. Increment d=k*(1+(a+h) mod82) mod83, emit z=(z+d) mod83. k in1..82,q in0..82,u,v in0..81. Canonical numeric labels, no card deck or free alphabet. All four key fields are paid. Inverse tries all 27 source letters and rejects nonunique transitions. h=(u*b+v*b*b) mod82, b=previous plaintext rank. Test: Enumerate k,u,v and first source rank; derive q from first output, decode all9 bodies. Every emission must have a unique inverse and re-encrypt exactly. Select lexicographically smallest legal key, without a language score. Nearest prior: IM16-CW context additive phase; 20261011 direct affine previous-letter feedback; M71 arithmetic machines. Those do not test this nonlinear mod82 predecessor-row family and complete crib-free legality consumer.|NOTHING / EYE_EMPTY: screen2/2, pilot4/4 exact, gate4/4 owner passes ([1018, 1027, 1027, 1018]/1027),0/4 gate null emissions; Eye0/45763544 keys, four Eye-parent nulls0 keys. Finite numeric-coordinate family only; no broad exclusion or SIGNAL.|
+|2026-11-05 / Tier1 /1054-TRIROW /NEW|forensic palynologist: A27 ranks a=0..26, output z in F83, reset z=q and source history=0. Increment d=k*(1+(a+h) mod82) mod83, emit z=(z+d) mod83. k in1..82,q in0..82,u,v in0..81. Canonical numeric labels, no card deck or free alphabet. All four key fields are paid. Inverse tries all 27 source letters and rejects nonunique transitions. h=(u*b*(b+1)//2+v*(b%3)) mod82, b=previous plaintext rank. Test: Same whole-domain legality consumer with the triangular row table; check reduced complete answer sets against literal source enumeration. Nearest prior: Same context-phase priors as QROW; triangular predecessor field plus mod3 class is a different explicit finite family, not a new general accumulator principle.|NOTHING / EYE_EMPTY: screen2/2, pilot4/4 exact, gate4/4 owner passes ([1027, 1018, 1027, 1027]/1027),0/4 gate null emissions; Eye0/45763544 keys, four Eye-parent nulls0 keys. Finite numeric-coordinate family only; no broad exclusion or SIGNAL.|
+|2026-11-05 / Tier1 /1054-LAG2 /NEW|forensic palynologist: A27 ranks a=0..26, output z in F83, reset z=q and source history=0. Increment d=k*(1+(a+h) mod82) mod83, emit z=(z+d) mod83. k in1..82,q in0..82,u,v in0..81. Canonical numeric labels, no card deck or free alphabet. All four key fields are paid. Inverse tries all 27 source letters and rejects nonunique transitions. h=(u*b+v*c*c) mod82; b,c=previous and penultimate source ranks. Test: Bounded source-window construction, complete fact screen, then enumerate the finite key domain only if all facts pass. Nearest prior: IM28-LAGXOR, IM16-CW,940-E2. Exact two-register mod82 row family absent from focused review.|NOTHING / KILLED_FROZEN_SOURCE_OR_FACTS: failures ['copies,mask', 'copies']; shifted pairs [6, 13]/18. Bounded source-mask failure is not an impossibility proof; no pilot, gate or Eye call.|
+|2026-11-05 / Tier1 /1054-WORDAGE /NEW|speech audiometry technician: A27 ranks a=0..26, output z in F83, reset z=q and source history=0. Increment d=k*(1+(a+h) mod82) mod83, emit z=(z+d) mod83. k in1..82,q in0..82,u,v in0..81. Canonical numeric labels, no card deck or free alphabet. All four key fields are paid. Inverse tries all 27 source letters and rejects nonunique transitions. h=(u*w+v*w*w) mod82; w=letters since last space mod27, updated after emission. Test: Natural prose copy windows begin at unrestricted offsets. Require every full shifted pair and exact mask under the frozen bounded source constructor. Nearest prior: M65-MV word synchronization and IM15-HY punctuation latch; exact word-age row is scoped new.|NOTHING / KILLED_FROZEN_SOURCE_OR_FACTS: failures ['copies,mask', 'copies,mask']; shifted pairs [3, 3]/18. Bounded source-mask failure is not an impossibility proof; no pilot, gate or Eye call.|
+|2026-11-05 / Tier1 /1054-RANKHIST /NEW|speech audiometry technician: A27 ranks a=0..26, output z in F83, reset z=q and source history=0. Increment d=k*(1+(a+h) mod82) mod83, emit z=(z+d) mod83. k in1..82,q in0..82,u,v in0..81. Canonical numeric labels, no card deck or free alphabet. All four key fields are paid. Inverse tries all 27 source letters and rejects nonunique transitions. h=(u*n[a]+v*sum(n)) mod82; n is a 27-vector of previous source counts. Increment n[a] after emission. Test: Check local inverse uniqueness first, then all observed facts. Complete key search is finite but history is inferred during decoding. Nearest prior: Recency/cyclic homophones and adaptive finite-memory ensembles are prior; this count-conditioned immediate mod82 row is the new finite recipe.|NOTHING / KILLED_FROZEN_SOURCE_OR_FACTS: failures ['copies,inverse,mask', 'copies,inverse,mask']; shifted pairs [0, 0]/18. Bounded source-mask failure is not an impossibility proof; no pilot, gate or Eye call.|
+|2026-11-05 / Tier1 /1054-VOICE2 /NEW|fermentation kineticist: Two source-selected accumulators z0=z1=q. Active voice j=word parity; its raw label r=(zj+k*(a+1)+u)mod83. Delete the previous emitted label from numeric0..82 and emit the r%82-th remaining label. Set zj=raw; toggle j on space. v is a second voice additive bias (j*v). Test: Forward screen and invertible-step audit. A noninjective reachable source row is killed before any recovery pilot. Nearest prior: 847 independent-stream theorem, M65-MV, IM11-DL. Coupled previous-output deletion plus word-selected dual accumulators is this exact extension; no independent-stream claim.|NOTHING / KILLED_FROZEN_SOURCE_OR_FACTS: failures ['copies,forks,mask', 'copies,inverse,mask']; shifted pairs [0, 0]/18. Bounded source-mask failure is not an impossibility proof; no pilot, gate or Eye call.|
+|2026-11-05 / Tier1 /1054-GAPLEASE /NEW|fermentation kineticist: A27 ranks a=0..26, output z in F83, reset z=q and source history=0. Increment d=k*(1+(a+h) mod82) mod83, emit z=(z+d) mod83. k in1..82,q in0..82,u,v in0..81. Canonical numeric labels, no card deck or free alphabet. All four key fields are paid. Inverse tries all 27 source letters and rejects nonunique transitions. h=(u*min(26,t-last[a])+v*(b%3)) mod82; unseen last[a]=-27, b=previous rank; update last[a]=t. Test: Use natural prose and test exact output facts plus per-step source injectivity. No projection of ambiguous steps is allowed. Nearest prior: Return-gap source models and recency pools are prior; exact per-source age lease in an immediate arithmetic row is new relative to the local catalogue.|NOTHING / KILLED_FROZEN_SOURCE_OR_FACTS: failures ['copies,inverse,mask', 'copies,forks,inverse,mask']; shifted pairs [0, 0]/18. Bounded source-mask failure is not an impossibility proof; no pilot, gate or Eye call.|
+|2026-11-05 / Tier1 /1054-LOCALRANK /NEW|tidal-pool ecologist: A27 ranks a=0..26, output z in F83, reset z=q and source history=0. Increment d=k*(1+(a+h) mod82) mod83, emit z=(z+d) mod83. k in1..82,q in0..82,u,v in0..81. Canonical numeric labels, no card deck or free alphabet. All four key fields are paid. Inverse tries all 27 source letters and rejects nonunique transitions. h=(u*rank[a]+v*b*b) mod82; rank is the current move-to-front order of A27, initially ordinary; move a to front after emission. Test: Production step uniqueness and full18-pair/mask screen, with exact re-encryption required for any eventual candidate. Nearest prior: MTF, source recency and IM7-N02 are inherited. The exact context-shifted mod82 row with a source MTF order is new only as a complete construction.|NOTHING / KILLED_FROZEN_SOURCE_OR_FACTS: failures ['copies,inverse,mask', 'copies,forks,inverse,mask']; shifted pairs [0, 0]/18. Bounded source-mask failure is not an impossibility proof; no pilot, gate or Eye call.|
+|2026-11-05 / Tier1 /1054-DIFF83 /DUPLICATE|tidal-pool ecologist: Cumulative fixed letter increments are already tested by C1; no new coverage. Test: Drop before numerical work. Nearest prior: 930 C1 /933 Eye run;1044 PEALDIFF|DUPLICATE / not tested; Cumulative fixed letter increments are already tested by C1; no new coverage. Correct key-domain bookkeeping is in DOMAIN_CORRECTIONS1054.|
+|2026-11-05 / Tier1 /1054-LENGTHDECK /DUPLICATE|tidal-pool ecologist: Complete fixed naming from public lengths is explicitly out of scope. Test: Drop before numerical work. Nearest prior: 1044 Marathon79|DUPLICATE / not tested; Complete fixed naming from public lengths is explicitly out of scope. Correct key-domain bookkeeping is in DOMAIN_CORRECTIONS1054.|
+|2026-11-05 / Tier1 /1054-OPENBOOK /DUPLICATE|speech audiometry technician: A guessed natural opening menu is explicitly out of scope. Test: Drop before numerical work. Nearest prior: 1002,1004,1019,1041|DUPLICATE / not tested; A guessed natural opening menu is explicitly out of scope. Correct key-domain bookkeeping is in DOMAIN_CORRECTIONS1054.|
+|2026-11-05 / Tier1 /1054-PASSAGETIE /DUPLICATE|fermentation kineticist: Passage ties inside P1 are the running1053 question and explicitly out of scope. Test: Drop before numerical work. Nearest prior: 1053 owner task|DUPLICATE / not tested; Passage ties inside P1 are the running1053 question and explicitly out of scope. Correct key-domain bookkeeping is in DOMAIN_CORRECTIONS1054.|
+
+[Report](MARATHON81_20261105.md); [pilot](../results/marathon81_1054_20261105/PILOT1054.json); [gate](../results/marathon81_1054_20261105/GATE1054.json); [Eye runs](../results/marathon81_1054_20261105/EYE1054.json); [independent recount](../results/marathon81_1054_20261105/RECOUNT1054.json).
+
+NEXT: Build and power-test a synthetic-only48-letter constraint solver for source-context arithmetic with unknown glyph coordinates.
+<!-- END_STEP1054 -->
+
 <!-- BEGIN_DAILY_STEP1051 -->
 ## Daily summary — November 5, 2026, step 1051
 
@@ -23731,3 +23764,41 @@ Readable text appeared only in synthetic tests, where the independently built se
 | 1 | 1052: independent 1048 A4 A27 root order | ROOT_ORDER_HOLDS; pilot rho 1; fresh top 5% 6/8; mean 5.406 bits; retain all 729 roots | [ROOTORDER1052](../results/redteam_p1_anneal_1052_20261105/ROOTORDER1052.json) |
 
 NEXT: Test the independent annealer at the exact 48-letter crib shape on fresh synthetic natural-fork plants and matched negatives, retaining every A4 root in the schedule.
+
+
+<!-- FOLD1054 6eeccb4df3c2546b5533330ee3ab1c11ba12a404fa82fde3fe527946eb33305a -->
+## Delivered lane handoff — step1050_IDEAS_ROWS
+
+The timing-blind 1015 replay matched 24/24 canonical transcripts and caught 6/6 non-timing faults; the terminal remainder completed 3904 calls with 0 keys and 3 UNKNOWN caps, with no emitted text. tt1015_remainder_1050 was accepted; finnish_r1_a27_1009 was accepted.
+
+|Tier|Item|Status|Evidence|Limits|
+|---|---|---|---|---|
+|1|1050 timing-blind replay|PASS:24/24 canonical,6/6 faults,zero restart repeats|`results/longjob_refill_1050_20261105/RUNNER_CONTROLS1050.json`|Implementation controls; no fresh gate credit|
+|1|1015 frozen remainder|3,904 calls; 0 keys; 3 D1 caps UNKNOWN|`notes/LONGJOB_REFILL_20261105.md`; `results/longjob_refill_1050_20261105/COLLECTED1015.json`|No readable text or family exclusion; no cap retry|
+|1|1009 frozen package handover|finnish_r1_a27_1009 accepted|`results/longjob_refill_1050_20261105/REQUEST1050.json`|Unchanged package; separate 44-hour job|
+
+
+
+<!-- FOLD1054 db7e1219c97307d836e3544627e6ee5b66f029c9b41f74a75999712493df8967 -->
+## Delivered lane handoff — step1053_IDEAS_ROWS
+
+# Step 1053 lane 2 handoff
+
+We built two fresh English A4 plants with all eighteen Eye-shaped copied passages and all 36 opening forks, and independently replayed their sources, physical encryptions and detected ties. The unchanged detector and six-letter trim covered 229 and 262 positions at 100% and 98.52% purity, so the required 250 positions per plant failed and no decoder pilot, owner gate, Eye search or request draft was admitted.
+
+| Date / tier / task | Hypothesis and expected result | Test and numerical result | Status and limits |
+|---|---|---|---|
+|2026-11-05 / Tier 1 / step1053|Exact copied interior passages provide enough ciphertext-only ties to admit a P1 naming pilot at the 48-letter shape.|Two fresh English A4 plants; exact 18 copies/36 forks, 363 copied positions in 111 classes; m=6 detector ties: 229 positions,159/159 true pairs and 262 positions,200/203 true pairs; both detector replays and 2,054-character physical replays pass.|UNCLEAR / TIES_BELOW_COVERAGE: first plant misses the frozen250-position prerequisite. Zero search calls; all arms, null emissions, anatomy,96-letter rung and owner gate are not measured. No REQUEST_DRAFT_1053. [Report](MAP_TIED_P1_20261105.md), [recount](../results/map_tied_p1_1053_20261105/RECOUNT1053.json).|
+
+NEXT: Measure detector-strength and six-letter-trimming losses against the eighteen exact copied passages on a fresh A4 Eye-geometry cohort.
+
+
+
+<!-- FOLD1054 576c4481948331d7c112bdb60e8f03185c7d1882f5efe28cfcc11373bccbfd3b -->
+## Delivered lane handoff — step1055_IDEAS_ROWS
+
+Step 1055 is evaluating whole-text annealing for six short card rules with arbitrary symbol names on fresh English synthetic puzzle messages. The Eye packet remains unopened beyond its pinned hash, and no actual-input plaintext has appeared.
+
+| Tier | Task | Hypothesis and expected observation | Test | Result |
+|---|---|---|---|---|
+| 1 | 1055 short-rule annealing | Whole-text scoring may recover names and small mechanism keys where exact search capped. | Independent physical controls, then frozen 151-letter and zero-letter synthetic rungs. | IN PROGRESS; no Eye fit. |
