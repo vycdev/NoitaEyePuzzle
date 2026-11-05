@@ -422,6 +422,216 @@
       ],
       "recipe": "PORT7",
       "verdict": "UNRESOLVED"
+    },
+    {
+      "calls": [
+        {
+          "call": {
+            "A": 27,
+            "cap_seconds": 120,
+            "class_cap": 65536,
+            "classes": 0,
+            "engine": "exact_swap_circuit",
+            "input": {
+              "bytes": 3607,
+              "path": "generated/pd1086/inputs/call_cp_power_PORT10_plant0.txt",
+              "sha256": "c8992bf290b0b5feb8989a4d37f27a5ef3e627bfa39667af2552dc9e147885a5"
+            },
+            "label": "cp_power_PORT10_plant0",
+            "n": 83,
+            "nodes": 2264424,
+            "output": {
+              "bytes": 666,
+              "path": "generated/pd1086/outputs/call_cp_power_PORT10_plant0.json",
+              "sha256": "c6170ed3a340ee8d12e0f658c74ab9ae513f105bacb46e6933b4b66466452914"
+            },
+            "recipe": "PORT10",
+            "seconds": 120.01593441600562,
+            "source": {
+              "bytes": 4827,
+              "path": "scripts/pd1086_cp_solver.py",
+              "sha256": "d633ea39200651144b5d7d60a64646cc570ba0fc78c12d415ce0db71ceddc7ae"
+            },
+            "status": "UNRESOLVED_TIME",
+            "supplied_naming": false
+          },
+          "case": 0,
+          "classes": 0,
+          "development": {
+            "bytes": 68969,
+            "path": "generated/pd1086/development/PORT100.json",
+            "sha256": "d1ce3ceee5da33bed2620d0464487ed3055e35b42559e9aaa1bffa28805a2df0"
+          },
+          "kind": "plant",
+          "metrics": {
+            "action_leaves": 0,
+            "max_branch_depth": null,
+            "max_processed_trie_nodes": null,
+            "max_singleton_names": null,
+            "nodes": 2264424,
+            "observed_glyphs": 83,
+            "position_matchings": 0,
+            "seconds": 120.01593441600562,
+            "trie_nodes": 918
+          },
+          "status": "UNRESOLVED_TIME"
+        },
+        {
+          "call": {
+            "A": 27,
+            "cap_seconds": 120,
+            "class_cap": 65536,
+            "classes": 0,
+            "engine": "exact_swap_circuit",
+            "input": {
+              "bytes": 3607,
+              "path": "generated/pd1086/inputs/call_cp_power_PORT10_null0.txt",
+              "sha256": "3eecffbedf2f398dee5cc9860d2e3e7b0859dea4caa9b7f96fdeeff71ede9885"
+            },
+            "label": "cp_power_PORT10_null0",
+            "n": 83,
+            "nodes": 64328,
+            "output": {
+              "bytes": 656,
+              "path": "generated/pd1086/outputs/call_cp_power_PORT10_null0.json",
+              "sha256": "a98cf3eb86bc589542f5dbf1eaa0ebfefd3b4f53198b38e032241fc5c6466530"
+            },
+            "recipe": "PORT10",
+            "seconds": 9.616189249994932,
+            "source": {
+              "bytes": 4827,
+              "path": "scripts/pd1086_cp_solver.py",
+              "sha256": "d633ea39200651144b5d7d60a64646cc570ba0fc78c12d415ce0db71ceddc7ae"
+            },
+            "status": "COMPLETE",
+            "supplied_naming": false
+          },
+          "case": 0,
+          "classes": 0,
+          "development": {
+            "bytes": 10271,
+            "path": "generated/pd1086/inputs/power_PORT10_null0.json",
+            "sha256": "dbd060ff6ce70e6bdee4d028f170d9c2fbf4dc3d830d4812dfd48ab2a31717b2"
+          },
+          "kind": "null",
+          "metrics": {
+            "action_leaves": 0,
+            "max_branch_depth": null,
+            "max_processed_trie_nodes": null,
+            "max_singleton_names": null,
+            "nodes": 64328,
+            "observed_glyphs": 83,
+            "position_matchings": 0,
+            "seconds": 9.616189249994932,
+            "trie_nodes": 918
+          },
+          "status": "COMPLETE"
+        },
+        {
+          "call": {
+            "A": 27,
+            "cap_seconds": 120,
+            "class_cap": 65536,
+            "classes": 0,
+            "engine": "exact_swap_circuit",
+            "input": {
+              "bytes": 3611,
+              "path": "generated/pd1086/inputs/call_cp_power_PORT10_plant1.txt",
+              "sha256": "076b07a723711cc9d7dbd0e7902caf42f95811a42571be1877f6922e9bf2f134"
+            },
+            "label": "cp_power_PORT10_plant1",
+            "n": 83,
+            "nodes": 2162679,
+            "output": {
+              "bytes": 666,
+              "path": "generated/pd1086/outputs/call_cp_power_PORT10_plant1.json",
+              "sha256": "3150b6c4e73fc2ad2f6d391d6bdcd78c37dbadb4f4400ac2cba2fac1a82d2c32"
+            },
+            "recipe": "PORT10",
+            "seconds": 120.01460450000013,
+            "source": {
+              "bytes": 4827,
+              "path": "scripts/pd1086_cp_solver.py",
+              "sha256": "d633ea39200651144b5d7d60a64646cc570ba0fc78c12d415ce0db71ceddc7ae"
+            },
+            "status": "UNRESOLVED_TIME",
+            "supplied_naming": false
+          },
+          "case": 1,
+          "classes": 0,
+          "development": {
+            "bytes": 66371,
+            "path": "generated/pd1086/development/PORT101.json",
+            "sha256": "5da9d530fc73e1aa42a6d22824e90a9f2646817b9b811a529525aebad1fdce73"
+          },
+          "kind": "plant",
+          "metrics": {
+            "action_leaves": 0,
+            "max_branch_depth": null,
+            "max_processed_trie_nodes": null,
+            "max_singleton_names": null,
+            "nodes": 2162679,
+            "observed_glyphs": 83,
+            "position_matchings": 0,
+            "seconds": 120.01460450000013,
+            "trie_nodes": 918
+          },
+          "status": "UNRESOLVED_TIME"
+        },
+        {
+          "call": {
+            "A": 27,
+            "cap_seconds": 120,
+            "class_cap": 65536,
+            "classes": 0,
+            "engine": "exact_swap_circuit",
+            "input": {
+              "bytes": 3611,
+              "path": "generated/pd1086/inputs/call_cp_power_PORT10_null1.txt",
+              "sha256": "74425167f73ec025e2d934ae0f5b956e936e322a57e323651cd57a44922d5796"
+            },
+            "label": "cp_power_PORT10_null1",
+            "n": 83,
+            "nodes": 51055,
+            "output": {
+              "bytes": 655,
+              "path": "generated/pd1086/outputs/call_cp_power_PORT10_null1.json",
+              "sha256": "e30f02d73fdb1092e4d244f01f194e4dfe178ec2c74856debd73eabf94818b6d"
+            },
+            "recipe": "PORT10",
+            "seconds": 9.305698792013573,
+            "source": {
+              "bytes": 4827,
+              "path": "scripts/pd1086_cp_solver.py",
+              "sha256": "d633ea39200651144b5d7d60a64646cc570ba0fc78c12d415ce0db71ceddc7ae"
+            },
+            "status": "COMPLETE",
+            "supplied_naming": false
+          },
+          "case": 1,
+          "classes": 0,
+          "development": {
+            "bytes": 10275,
+            "path": "generated/pd1086/inputs/power_PORT10_null1.json",
+            "sha256": "0cec4ec160b4a4ef1293ff1f1c1448190eaa1644a3461f155e4b2ff3c408532d"
+          },
+          "kind": "null",
+          "metrics": {
+            "action_leaves": 0,
+            "max_branch_depth": null,
+            "max_processed_trie_nodes": null,
+            "max_singleton_names": null,
+            "nodes": 51055,
+            "observed_glyphs": 83,
+            "position_matchings": 0,
+            "seconds": 9.305698792013573,
+            "trie_nodes": 918
+          },
+          "status": "COMPLETE"
+        }
+      ],
+      "recipe": "PORT10",
+      "verdict": "UNRESOLVED"
     }
   ]
 }

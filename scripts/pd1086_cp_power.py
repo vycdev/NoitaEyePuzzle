@@ -2,7 +2,7 @@ from pd1086_cp_solver import *
 from pd1086_source import make_null
 
 def main():
- clock('stage2_cp_power_before');proposals=read(R/'PROPOSALS1086.json');rows=[];assert read(R/'CONTROLS_REACH1086.json')['status']=='PASS'
+ clock('stage2_cp_power_before');proposals=read(R/'PROPOSALS1086.json');rows=read(R/'POWER_CP1086.json')['rows']if(R/'POWER_CP1086.json').exists()else[];assert read(R/'CONTROLS_REACH1086.json')['status']=='PASS'
  write(R/'POWER_CP_FREEZE1086.json',dict(before_any_recovery_plant=True,cap_seconds=120,class_cap=65536,recipes=proposals['kept'],cases='First2frozendevelopmentparentsperrecipe;strict1084nullseeds1086030000+100*menuindex+case. Completedbaselineinputsexactlyreused;othernullsgeneratedonceunderthesamepreviouslyfrozenlaw.',implementation=pin(R/'IMPLEMENTATION_CP1086.json'),baseline=pin(R/'POWER1086.json'),baseline_status=pin(R/'REACH_RETIREMENT1086.json'),success='Bothparentsandbothnullsfinish;eachnull<=1class. AnycapUNRESOLVED,completednull>1NULL_LOOSErequiresnewbestfirstfreeze.'));checkpoint('freeze swap circuit on unchanged development source law')
  inputs=[]
  for name in proposals['kept']:
@@ -14,6 +14,7 @@ def main():
    inputs.append(dict(recipe=name,case=k,plant=dev['artifact'],null=pin(ip),certificate=pin(cp)))
  write(R/'POWER_CP_INPUT_SEAL1086.json',dict(rows=inputs,before_calls=True));checkpoint('seal all exact power inputs before swap circuit')
  for name in proposals['kept']:
+  if any(r['recipe']==name for r in rows):continue
   m=recipe(name);calls=[]
   for c in [r for r in inputs if r['recipe']==name]:
    for kind in ['plant','null']:
