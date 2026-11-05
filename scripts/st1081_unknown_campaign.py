@@ -4,6 +4,8 @@ from st1081_certificates import edge_conflict,verify
 from concurrent.futures import ThreadPoolExecutor
 
 def prepare(arm,cohort):
+ existing=R/f'{arm}_{cohort}_INPUT_SEAL1081.json'
+ if existing.exists():return read(existing)['cases']
  books=sources(arm,'free',cohort);cases=[]
  for i,b in enumerate(books):
   ss={'H27':1081300000,'C82':1081320000}[arm]+(10000 if cohort=='gate'else 0)+i;rng=random.Random(ss);hs=[rng.randrange(1,28 if arm=='H27'else 83)for _ in range(83)];cs=[pow(v,-1,83)for v in hs];T=[[(s+(a+1)*cs[s])%83 for a in range(27)]for s in range(83)];q=rng.randrange(83);corpus=(ROOT/b['normalized']['path']).read_text();pt,prov=source_join(T,q,ss,corpus);sig=list(range(83));random.Random(ss+3000).shuffle(sig);w=dict(key=q,naming=sig,c=cs);ct=forward(w,pt);base=G/arm/cohort;ip=base/f'plant{i}.json';ap=base/f'answer{i}.json';write(ip,dict(ciphertext=ct));write(ap,dict(witness=w,plaintext=pt,book=b['book'],source_provenance=prov));nulls=[]
@@ -13,6 +15,8 @@ def prepare(arm,cohort):
  return cases
 
 def cohort(arm,co):
+ existing=R/f'{arm}_{co}_GRADE1081.json'
+ if existing.exists():return read(existing)
  clock('stage2_'+co+'_prepare',arm=arm);settings=read(R/'UNKNOWN_IMPLEMENTATION1081.json');pushed(R/'UNKNOWN_ARMS_FREEZE1081.json');pushed(R/'UNKNOWN_IMPLEMENTATION1081.json');cases=prepare(arm,co);ins=R/f'{arm}_{co}_INPUT_SEAL1081.json';write(ins,dict(cases=cases,arm=arm,cohort=co));checkpoint(f'{arm} seal fresh {co} plants and certified block nulls');tasks=[]
  for c in cases:
   tasks.append((c['i'],'plant',c['plant']))

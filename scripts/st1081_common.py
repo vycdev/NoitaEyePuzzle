@@ -35,3 +35,12 @@ def checkpoint(message):
  raise RuntimeError('Concurrent push retries exhausted')
 def pushed(p):
  p=Path(p);raw=subprocess.check_output(['git','show','origin/main:'+str(p.relative_to(ROOT))]);assert hashlib.sha256(raw).hexdigest()==sha(p)
+
+# Task-owned controllers can checkpoint concurrently; serialize only their Git
+# transactions. Other lanes retain their normal independent push/rebase flow.
+_checkpoint_unlocked=checkpoint
+def checkpoint(message):
+ import fcntl
+ with(G/'tmp/checkpoint.lock').open('a')as lock:
+  fcntl.flock(lock,fcntl.LOCK_EX)
+  return _checkpoint_unlocked(message)
