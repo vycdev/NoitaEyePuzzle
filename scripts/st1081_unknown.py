@@ -95,3 +95,7 @@ def run(*args,**kwargs):
    os.close(fd);fd=os.open(G/'tmp/worker1.lock',os.O_CREAT|os.O_RDWR,0o600);fcntl.flock(fd,fcntl.LOCK_EX)
   return _raw_run(*args,**kwargs)
  finally:os.close(fd)
+
+def run_restricted(model_name,ct,label,cap=300):
+ """Exact specialization when every h entry is supplied; same legal set."""
+ return solve(model_name,ct,label,cap=cap)

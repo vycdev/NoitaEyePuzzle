@@ -33,7 +33,7 @@ def price_and_freeze():
  clock('stage2_price_before');rows=[]
  for i,arm in enumerate(['H27','C82']):
   rng=random.Random(1081001000+i);hs=[rng.randrange(1,28 if arm=='H27'else 83)for _ in range(83)];sig=list(range(83));rng.shuffle(sig);w=dict(key=rng.randrange(83),naming=sig,c=[pow(v,-1,83)for v in hs]);pt=[[rng.randrange(27)for _ in range(n)]for n in L];ct=forward(w,pt);obj,call=run(ct,arm,f'price_{arm}',cap=60);p=G/'outputs'/f'price_{arm}_truth.json';write(p,dict(witness=w,plaintext=pt,ciphertext=ct));rows.append(dict(call=call,truth=pin(p)))
- write(R/'UNKNOWN_PRICE1081.json',dict(rows=rows,before_power_plants=True));write(R/'UNKNOWN_IMPLEMENTATION1081.json',dict(before_power_plants=True,cap_seconds=60,storage_cap_classes=65536,storage_cap_bytes=536870912,price=pin(R/'UNKNOWN_PRICE1081.json'),reduced_controls=pin(R/'UNKNOWN_REDUCED_CONTROLS1081.json'),files=[pin(ROOT/'scripts/st1081_unknown.py'),pin(ROOT/'scripts/st1081_unknown_campaign.py'),pin(ROOT/'scripts/st1081_certificates.py')],cap_reason='60seconds is the engineering price cap and production budget, frozen before power plants; at most24pilot calls across botharms, atmost2singlethread numericalworkers. Incomplete class sets and true ranksUNKNOWN.',null_certificate_upgrade='Repeated directed glyph edge requiring two distinct known parent source ranks excludes every memoryless nonzero step table, naming and reset. Verify before accepting any unknown-family null; frozen1079block selection remains unchanged.'))
+ write(R/'UNKNOWN_PRICE1081.json',dict(rows=rows,before_power_plants=True));write(R/'UNKNOWN_IMPLEMENTATION1081.json',dict(before_power_plants=True,cap_seconds=60,storage_cap_classes=4096,storage_cap_bytes=536870912,price=pin(R/'UNKNOWN_PRICE1081.json'),reduced_controls=pin(R/'UNKNOWN_REDUCED_CONTROLS1081.json'),files=[pin(ROOT/'scripts/st1081_unknown.py'),pin(ROOT/'scripts/st1081_unknown_campaign.py'),pin(ROOT/'scripts/st1081_certificates.py')],cap_reason='60seconds is the engineering price cap and production budget, frozen before power plants; at most24pilot calls across botharms, atmost2singlethread numericalworkers. Incomplete class sets and true ranksUNKNOWN.',null_certificate_upgrade='Repeated directed glyph edge requiring two distinct known parent source ranks excludes every memoryless nonzero step table, naming and reset. Verify before accepting any unknown-family null; frozen1079block selection remains unchanged.'))
  checkpoint('price unknown-table calls and freeze60second power cap and family-wide null certificates')
 
 def main():
@@ -42,6 +42,8 @@ def main():
   p=cohort(arm,'pilot')
   if p['passed']:
    g=cohort(arm,'gate')
-   if g['passed']:raise RuntimeError('Passing unknown arm requires frozen Eye adapter before proceeding')
+   if g['passed']:
+    from st1081_unknown_eye import eye
+    eye(arm)
  clock('stage2_unknown_complete');checkpoint('complete arbitrary-table power checks')
 if __name__=='__main__':main()
