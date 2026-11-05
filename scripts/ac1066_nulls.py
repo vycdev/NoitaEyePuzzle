@@ -15,4 +15,4 @@ def build(stage,a,seeds):
  write(R/f'{stage.upper()}_NULL_INPUT_SEAL1066_A{a}.json',dict(stage=stage,A=a,nulls=rows,builder=pin(ROOT/'scripts/hy1019_eye_nulls.py'),library=pin(lib),parent_access='Builder only, for preservation masks and certificates; no parent legality census, fit or naming.',all_certified=True))
  clock(stage+'_null_builder_complete',A=a,count=len(rows));return rows
 if __name__=='__main__':
- a=int(sys.argv[2]);stage=sys.argv[1];seeds=[1066200000,1066200001]if stage=='price'else read(R/'FREEZE1066.json')['null_seeds'];build(stage,a,seeds)
+ a=int(sys.argv[2]);stage=sys.argv[1];seeds=[1066200000,1066200001]if stage=='price'else read(R/('FREEZE1066.json'if a==27 else'FREEZE_A30_1066.json'))['null_seeds'];build(stage,a,seeds)
