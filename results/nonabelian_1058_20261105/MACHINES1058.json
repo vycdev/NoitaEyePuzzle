@@ -1,0 +1,92 @@
+{
+  "admissibility": "For every a,b,c in A27, U(a,b)(r_c)!=r_a; this gives universal no adjacent doubles. Every local read bank is injective. Illegal keys are outside the model.",
+  "common": "A27 ranks0..26, r_a=floor(83*a/27), context b=previous rank initially0. State permutation g, emit g(r_a), then right-compose g<-g U(a,b), b<-a. Affine U(x)=primitive^e*x+k*(1+(a+h) mod82) mod83. Keys k1..82,u/v0..81,q0..82; reset translation q, or the explicit two-orbit reset in code. Every body resets. No free output naming.",
+  "count": 7,
+  "group_tests": {
+    "affine": "For any word in passage maps/inverses: two fixed labels plus a moved label refutes AGL under all conjugacies. For any commutator: one fixed plus one moved label refutes AGL, since every affine commutator is a translation. Scan all words length<=4 and generator-pair commutators. Necessary conditions only: absence of a certificate is not a realisation.",
+    "dihedral": "A nonidentity rotation is an83-cycle; a reflection has one fixed point and41 transpositions. A partial map with a fixed point, a moved point and a length2 open path cannot be either. Also inherits affine obstruction.",
+    "orbit": "The union of all passage arrows must remain within group orbits. A connected component larger than every orbit refutes all conjugate actions, including42+41 and78+5."
+  },
+  "machines": [
+    {
+      "bits": 25.447695445201177,
+      "canonical_labels": true,
+      "domain_note": "Nominal fully paid key tuples; no-double legality may reduce this domain. No quotient multiplicity is hidden.",
+      "formula": "e=u(a+1)+v*b^2; h=u*b+v*b^2",
+      "free_naming": false,
+      "group": "AGL(1,83)",
+      "id": "AQ82",
+      "novelty": "NEW exact finite recipe; QROW/IM16-AC3 and511 affine registers are prior",
+      "whole_domain": 45763544
+    },
+    {
+      "bits": 25.447695445201177,
+      "canonical_labels": true,
+      "domain_note": "Nominal fully paid key tuples; no-double legality may reduce this domain. No quotient multiplicity is hidden.",
+      "formula": "e=u(a+1)+v*b(b+1)/2; h=u*b(b+1)/2+v*(b mod3)",
+      "free_naming": false,
+      "group": "AGL(1,83)",
+      "id": "AT82",
+      "novelty": "NEW exact finite recipe; TRIROW/IM16 affine context are prior",
+      "whole_domain": 45763544
+    },
+    {
+      "bits": 25.447695445201177,
+      "canonical_labels": true,
+      "domain_note": "Nominal fully paid key tuples; no-double legality may reduce this domain. No quotient multiplicity is hidden.",
+      "formula": "if b even e=u,h=v*b; otherwise e=v,h=u*b",
+      "free_naming": false,
+      "group": "AGL(1,83)",
+      "id": "ABIT82",
+      "novelty": "NEW exact finite recipe; context latches/two-mode affine are prior",
+      "whole_domain": 45763544
+    },
+    {
+      "bits": 25.447695445201177,
+      "canonical_labels": true,
+      "domain_note": "Nominal fully paid key tuples; no-double legality may reduce this domain. No quotient multiplicity is hidden.",
+      "formula": "e=2[u(a+1)+v*b^2]; h=u*b+v*b^2",
+      "free_naming": false,
+      "group": "C83:C41",
+      "id": "AQ41",
+      "novelty": "NEW exact finite recipe;511 subgroup is prior",
+      "whole_domain": 45763544
+    },
+    {
+      "bits": 25.447695445201177,
+      "canonical_labels": true,
+      "domain_note": "Nominal fully paid key tuples; no-double legality may reduce this domain. No quotient multiplicity is hidden.",
+      "formula": "e=41*((a+b+u) mod2); h=u*b(b+1)/2+v*(b mod3)",
+      "free_naming": false,
+      "group": "D83",
+      "id": "DTRI",
+      "novelty": "EXTENSION of511 global dihedral/IM16-DC3; no new group credit",
+      "whole_domain": 45763544
+    },
+    {
+      "bits": 25.447695445201177,
+      "canonical_labels": true,
+      "domain_note": "Nominal fully paid key tuples; no-double legality may reduce this domain. No quotient multiplicity is hidden.",
+      "formula": "regular S3 on each of7 blocks of6, common block rotation, independent41-cycle; see executable update",
+      "free_naming": false,
+      "group": "S3 x C7 x C41 on42+41",
+      "id": "S3C7C41",
+      "novelty": "NEW exact finite recipe; IM12-O5 regular42+41 bundle is nearest prior; no new abstract group credit",
+      "whole_domain": 45763544
+    },
+    {
+      "bits": 25.447695445201177,
+      "canonical_labels": true,
+      "domain_note": "Nominal fully paid key tuples; no-double legality may reduce this domain. No quotient multiplicity is hidden.",
+      "formula": "one context-selected regularS3 block, common13-block rotation, independent5-cycle; see executable update",
+      "free_naming": false,
+      "group": "S3 wr C13 x C5 on78+5",
+      "id": "W13C5",
+      "novelty": "NEW exact finite recipe; IM15 chambers/IM16-NS sectors are prior",
+      "whole_domain": 45763544
+    }
+  ],
+  "new_abstract_groups": 0,
+  "new_exact_recipes": 6,
+  "proof": "If source and previous-source context match on a copied span, both states right-compose exactly the same U at each step. Therefore g_right*g_left^-1 is one constant permutation sigma across that span and carries every emitted label to its mate. It lies in the declared group (possibly a reset conjugate for the small intransitive actions, preserving orbit-size bounds). Noncommuting sigmas are permitted. This does not assert every detected isomorph is a true plaintext copy."
+}

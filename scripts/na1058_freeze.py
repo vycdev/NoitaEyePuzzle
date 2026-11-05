@@ -4,7 +4,8 @@ clock('stage1_freeze_start')
 assert read(R/'RESERVATIONS1058.json')['plants_generated']==0
 prior=['notes/IDEAS.md','data/research-map.json','notes/PASSAGE_MAP_GROUP_STRUCTURE_20261029.md',
        'notes/PRIME_DEGREE_GROUP_REGISTERS_20261030.md','notes/NEAR_COPY_SOURCE_20261031.md',
-       'scripts/m61_core751.cpp','scripts/cl1030_null_kernel.cpp','scripts/cl1030_null_detect.cpp']
+       'scripts/m61_core751.cpp','scripts/cl1030_null_kernel.cpp','scripts/cl1030_null_detect.cpp',
+       'results/near_copy_source_20261031/EYE_RECOUNT.json']
 queries=['quadratic.{0,80}affine','triangular.{0,80}(affine|dihedral)',
          'context.{0,60}(bit|two.mode).{0,60}affine','S3.{0,30}(C7|C13|wreath)',
          'AGL|dihedral|regular nonabelian|IM16-AC3|IM12-O5']
