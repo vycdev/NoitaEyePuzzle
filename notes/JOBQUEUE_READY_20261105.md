@@ -1,74 +1,61 @@
 # Job queue readiness — step 1056
 
-No readable Eye text has appeared in this task.
+No readable Eye text appeared. Readable text returned only in historical synthetic gate replays; the three decoy diagnostics emitted no text.
 
-Start: **2026-11-05T06:51:30Z**. The hard limit is 9,000 measured awake seconds.
-Under the supplied never-sleeps premise, UTC elapsed counts as awake time.
-Local numerical work is sequential, with one engine child and all numerical
-thread limits set to one. No fresh Eye menu call or job submission is authorized
-locally. The running1009 copy and protected aliases are untouched; only the
-permitted scheduler status command is used.
+Start: **2026-11-05T06:51:30+00:00**. Hard limit: 9,000 measured awake seconds. UTC elapsed counts as awake time under the supplied never-sleeps premise. All numerical work used **one worker**, sequentially, with library thread limits of one. The running 1009 copy and its protected aliases were untouched; only the permitted scheduler status command was used. No request was written to the occupied submission slot.
 
-Stage0 completes at **06:55:47Z**, after257.316 awake seconds. All **8,188**
-exact-path hash checks pass. These authenticate the1021 draft, original and
-BLK4 menus, gate/admission, null certificates, complete historical call journal,
-all400 Eye-parent null results, all638 completed Eye results,1050 runner and
-timing canonicalizer,1015 engine/table and terminal decoy input receipts.
-The full pin list is ignored and authenticated by `PINS1056.json`.
-Ignored1021 artifacts were read from lane2 and copied only into this task's
-generated storage. No other clone is written.
+|Checkpoint|UTC|Awake seconds|
+|---|---|---:|
+|stage0_checkpoint|2026-11-05T06:55:47.315960+00:00|257.316|
+|stage1_checkpoint|2026-11-05T07:02:48.048581+00:00|678.049|
+|stage2_checkpoint|2026-11-05T07:17:06.132423+00:00|1536.132|
+|stage3_checkpoint|2026-11-05T07:22:34.721920+00:00|1864.722|
+|closeout_checkpoint|2026-11-05T07:23:18.301656+00:00|1908.302|
 
-Stage1 completes at **07:02:25Z**,655.257 awake seconds after start. All controls pass. The owned runner is mechanically copied from1050;
-`RUNNER_DIFF1056.patch` and its receipt show only storage,1021 menu/gate
-admission and the BLK4 transport hook changes. The entire Runner class retains
-identical scheduling, launch, checkpoint, replay, resume, stop and timeout code
-after storage-path substitution. The frozen1021 settings remain A27, BASE,
-60seconds, one witness, e1, spelling groups,729 keywords and83! naming.
-The pending menu has1,362 real entries plus2,000 D1 and200 D2 decoys.
+Stage 0 passes **8,188 hash checks**. These authenticate the 1021 draft, original and BLK4 menus, gate, null certificates, historical call journal and relevant input/output files; the 1050 runner and canonicalizer; and the 1015 engine, table and terminal decoy receipts. Ignored 1021 files were read from exact lane-2 paths and copied only into this task's generated storage. The full pin list is ignored and authenticated by [PINS1056](../results/jobqueue_1056_20261105/PINS1056.json). All 400 historical Eye-parent null calls and 638 completed parent calls are authenticated exhaustive EMPTY, with no key or cap.
 
-No shared ledger, README, AGENTS, research-map or other pending file is edited.
-Historical verdicts and the owner98% plus proven-equivalence gate are preserved.
+The owned runner is mechanically copied from 1050. [The diff](../results/jobqueue_1056_20261105/RUNNER_DIFF1056.patch) and [section audit](../results/jobqueue_1056_20261105/RUNNER_DIFF1056.json) limit changes to storage paths, 1021 menu/gate admission and the BLK4 transport hook. The entire Runner class is unchanged after storage-path substitution: scheduling, launch, replay comparison, checkpoint, resume, adoption, stop and timeout logic remain identical. Wildcard cribs are checked only at specified positions, and full decoded texts are inverted back to original order. The frozen settings remain BASE, A27 `abcdefghijklmnopqrstuvwxyz `, c0 dropped, nine common-reset bodies totaling 1,027 characters, 60 native seconds, one witness, e1, spelling classes `vw`/`ck`, all 729 keyword pairs and free 83-card naming. No engine source or mathematical setting changed.
 
+Stage 1 controls pass:
 
-All **16/16** timing-blind canonical replays match statuses, exhaustive flags,
-keys, texts and every deterministic counter:4 gate-selected keys,8 gate nulls
-and4 historical Eye calls. Raw output hashes match0/16 because durations differ.
-All4 selected keys physically re-encrypt4,108 characters across36 bodies.
-Three plants return the exact planted text/key; the fourth returns its original
-certified leading-symbol equivalent, preserving the historical gate grade.
-No fresh recovery-gate credit is claimed.
+- **16/16 timing-blind canonical replays**: four gate plants, eight gate nulls and four already-completed Eye calls. Status, exhaustive flags, keys, texts and every deterministic counter match. Only top-level `seconds` and `joint_seconds` are removed by the unchanged DETREPLAY1050 rule; raw hashes match 0/16, and both sets of durations remain separately hashed.
+- **4/4 gate-selected keys return**, with 4,108 characters independently decoded and re-encrypted over all nine bodies per key. Three are the exact planted texts/keys; the fourth is the same certified leading-symbol equivalent returned historically. This supplies implementation evidence, no fresh recovery-gate credit.
+- An actual interruption after 2 checkpointed calls resumes to **24/24**, matches a separate uninterrupted **24/24** canonical state and repeats **zero completed calls**. Only the own controller and its own engine child are signalled.
+- Wrong 59-second cap is refused by the same packet validator used before launch; wrong copied-menu hash is refused by CLI preflight. Both launch zero engines. Three canonical faults—key letter, exhaustive flag and an added non-timing field—are caught. Timing-only mutation preserves identity.
+- All **3,562 production packets** separately pass admission and framing validation without an engine launch. The production output directory remains absent.
 
-The actual kill/resume control finishes24/24 historical gate-null calls and a
-separate uninterrupted24/24 list with identical canonical final states and
-**zero repeated completed calls**. Only this controller and its own engine
-child are signalled. Wrong59-second cap and wrong copied-menu hash are both
-refused before engine launch. Three canonicalizer faults—key letter, exhaustive
-flag and added non-timing field—are caught; timing-only changes preserve identity.
+[REQUEST_DRAFT_1021_READY.json](../results/jobqueue_1056_20261105/REQUEST_DRAFT_1021_READY.json) supplies the scheduler-compatible exact command, workers **2**, cap **40 hours**, purpose and execution/control hashes. It remains **unsubmitted**. Pending ranks are 639–4200: **1,362 real, 2,000 D1 and 200 D2**. Completed/capped calls are never retried automatically.
 
-`REQUEST_DRAFT_1021_READY.json` contains the exact scheduler-compatible command,
-workers2,40-hour scheduler cap,60-second frozen native cap, purpose and every
-execution-package/control hash. The3,562-call remainder is priced at **0.628
-hours with two workers** from the four historical Eye replay timings. This is
-an indicative real-entry proxy, not a random sample or a measured decoy price.
-The full frozen-cap bound is **29.683 two-worker hours** (59.367 worker-hours);
-the unchanged75-second external watchdog gives37.104 two-worker hours before
-controller overhead. The production output directory remains absent and no
-`results/longjob/generated/REQUEST.json` is written.
+The four historical Eye replays average **1.268560 seconds**. Extrapolating that real-entry proxy across the remainder gives **0.628 hours with two workers**. This is not a random sample or a measured decoy price. The frozen native-cap arithmetic gives **29.683 two-worker hours** / **59.367 worker-hours**, plus startup/controller overhead. The unchanged 75-second watchdog arithmetic is 37.104 two-worker hours before overhead; the scheduler cap provides headroom. See [PRICE1056](../results/jobqueue_1056_20261105/PRICE1056.json).
 
+Stage 2 changes only the cap from 60 to **900 seconds**, using the exact pinned 1015 engine and table at one worker:
 
-Stage2 completes at **07:17:06Z**,1,536.132 awake seconds after start. All
-three TT_A30 D1 diagnostics use the exact pinned1015 engine/table, sequentially
-at one worker, changing only the native cap from60 to900seconds. Each full
-900-keyword domain exhausts with no key and no text:
-
-|Rank|900-second diagnostic|Wall seconds|Keys|Exhaustive keywords|
+|TT_A30 D1 rank|Diagnostic result|Wall seconds|Keys|Exhaustive keywords|
 |---|---|---:|---:|---:|
 |2078|EMPTY|296.999|0|900|
 |2946|EMPTY|194.041|0|900|
 |3898|EMPTY|355.624|0|900|
 
-The original three60-second UNKNOWN verdicts remain unchanged. These new
-diagnostics add no emitted null key or readable text; no key was available
-for a nine-body witness check. They do not regrade1015 or establish a general
-null false-emission rate. Compact receipts retain every deterministic summary,
-input/output hash and the assertion that only the cap changed.
+All three diagnostics are exhaustive EMPTY and emit no key or text. No witness therefore exists to re-encrypt. The original three 60-second UNKNOWN verdicts remain preserved without regrading. These diagnostics add no decoy-key emission; they do not establish a general false-emission rate or a cipher-family exclusion. [DECOY_RESULTS1056](../results/jobqueue_1056_20261105/DECOY_RESULTS1056.json) retains every summary, input/output hash and cap-only comparison.
+
+The decode-value order for the 1009 collection step is below. This is a judgment about useful remaining coverage and readiness, not a calibrated probability of success. Seed representatives and real source cribs are different units.
+
+|Order / job|Gate|Unrun coverage|Null emissions so far|Priced hours|
+|---|---|---|---|---|
+|1 — READY 1021 BLK4|PASS 4/4; tested executable runner|1,362 real / 3,562 total calls|0/400 Eye-parent null calls; 0/8 gate negatives|0.628 indicative / 29.683 native-cap hours at two workers; scheduler cap 40 h|
+|2 — new1351 M69-01|PASS 4/4 exact|2,147,483,646 seed representatives|0/8 gate nulls; four parent-null windows still due|1.605 worker-hours including nulls; published command uses one worker|
+|3 — new1400 English Kalevala R0 tail, after preparation|Historical 1002 PASS 4/4 exact|Nominal 485,718 real ranks after 1,000 searched and two reserved|0/8,400 historical parent-null calls; 0/1,100 parent D1/D2 calls|6.589 parent-only hours at two workers with the same decoy ratio; future null work unpriced|
+
+The English tail figure is not a claim of globally novel physical queries: no cross-task crib deduplication was performed. Its estimate covers 1,020,008 parent/decoy calls at the historical real-call rate; it excludes an unpublished future null/shard plan. No executable `new1400` remainder draft was found in the named 1002 draft locations. Freeze the exact remainder and controls and validate its runner before submission. M69-01 already has a frozen gated range and command, subject to the ordinary package preflight. The first slot recommendation is the ready 1021 decode attempt.
+
+`REQUEST_DRAFT_1054` was **not published** at origin snapshot `909ffbc23926bba71292b5a0218b0fc082886e50`. It is not ranked. Only the permitted pushed-draft lookup was made; no other 1054 path was read or written. Recheck that draft at 1009 collection and include it only with a passed frozen gate and unrun Eye entries.
+
+The other named drafts are excluded: **1019** has zero calibrated unrun entries (3,014 parent and 12,056 null calls completed with no key); **1020** has no admitted gate; **1028** has no authorized gate (English 2/4, Finnish zero of two run). The later 1034 frozen-form legality census is also empty, and supplies no reason to queue another fitted search. Exact candidate metadata and hashes are in [JOBQUEUE1056](../results/jobqueue_1056_20261105/JOBQUEUE1056.json).
+
+The independent closeout recount passes all request hashes, 16 canonical replays, both 24-call restart ledgers, every decoy input/output and cap-only change, and all task-script syntax checks. It checks four physical witnesses / 4,108 characters. There are 64 completed control calls, one interrupted control attempt, and three diagnostic calls; no fresh real Eye entry runs. [FINAL_RECOUNT1056](../results/jobqueue_1056_20261105/FINAL_RECOUNT1056.json) and [GENERATED_MANIFEST1056](../results/jobqueue_1056_20261105/GENERATED_MANIFEST1056.json) authenticate the compact outcome and ignored bulk, with exact reproduction commands. All own numerical helpers have returned.
+
+One filename-only discovery lookup was broader than the exact-path practice. It opened no scratch, private fixture or historical Eye-answer content; subsequent content reads were task allowlists. Shared ledger/map/README/AGENTS and other pending files are untouched. Lane 1 folded and deleted the earlier step-1056 pending handoff during a concurrent push; rebase preserved the updated own handoff without editing that fold. All scientific receipts and historical verdicts remain unchanged.
+
+No game/save/login access, new source download, install, external research post/contact, other-process intervention, system/power change or event-log access occurred. All new temporary/cache/bulk writes stay under this task's ignored generated storage. The owner gate remains 98% plus proven ciphertext equivalence. No new cipher SIGNAL, Tier 2 promotion or solved claim is made.
+
+NEXT: At terminal 1009 status, independently collect and grade its results, then submit the ready 1021 package under the frozen settings.
