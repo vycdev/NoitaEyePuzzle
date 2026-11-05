@@ -32,9 +32,13 @@ def write(p, o):
 def manifest():
     files = []
     dest = G/'GENERATED_MANIFEST_FULL1045.json'
-    for p in sorted(G.rglob('*')):
-        if p.is_file() and not p.is_symlink() and p != dest:
-            files.append(dict(path=str(p.relative_to(ROOT)), bytes=p.stat().st_size, sha256=sha(p)))
+    for folder in [G, R/'generated']:
+        for p in sorted(folder.rglob('*')):
+            if p.is_file() and not p.is_symlink() and p != dest:
+                files.append(dict(path=str(p.relative_to(ROOT)), bytes=p.stat().st_size, sha256=sha(p)))
+    external = ROOT/'results/joint_long_964_20261103/generated/COLLECTED_SLOT1045.json'
+    if external.exists():
+        files.append(dict(path=str(external.relative_to(ROOT)), bytes=external.stat().st_size, sha256=sha(external)))
     write(dest, dict(files=files, scope='Only step1045-owned generated paths'))
     write(R/'GENERATED_MANIFEST1045.json', dict(full_path=str(dest.relative_to(ROOT)),
           sha256=sha(dest), bytes=dest.stat().st_size, files=len(files), total_bytes=sum(f['bytes'] for f in files),
@@ -72,7 +76,17 @@ def report():
                  'Stage 0 read the explicitly named handoff, current-slot metadata and collector adaptor to pin them; '
                  'the adaptor source was also displayed. Later live-slot checks use only `longjob_runner.sh status`. '
                  'Collection is pending terminal scheduler status.\n')
-    nexttask = ('Freeze an explicitly authorized deterministic-transcript replay rule for1015, repeat the required controls, and request the unchanged gated remainder.'
+    joint_detail = ''
+    if collected:
+        joint_detail = f'''The 302 completed calls comprise 300 new slot calls and two cached calls from step 964; 264 are UNKNOWN and 38 are UNSAT. No key or planted passage was recovered. Every completed call is a depth-zero origin root. The displayed explored fractions count roots with completed calls; they do not measure legal key-space probability or exhaustive search progress. Exhaustive closure is **0%** for every arm except NULL_K, which closes **38/83 = 45.78313%**. All depth-one children of UNKNOWN roots remain queued. Two final origin-37 calls, on L_plant1 and NULL_L, were interrupted and are not counted as completed.
+
+Completed call timers total **{collected['completed_call_seconds']:,.3f} seconds**. Adding the saved **{collected['global_interruption_seconds']:,.3f} interrupted seconds** gives **{collected['cumulative_worker_seconds_including_interruption']:,.3f} cumulative worker seconds**. Subtracting the cached **{collected['cached_pre_slot_seconds']:,.3f} seconds** exactly once gives **{collected['new_slot_worker_seconds_including_interruption']:,.3f} new slot worker seconds**. The old STATE stores only one global interruption timer, not individual terminal-call durations. The two corresponding table entries are certified bounds including that overhead; their combined total is exactly **{collected['interrupted_pair_total_seconds_including_overhead']:,.3f} seconds**. The single scheduler log session and both orphan input digests identify those two arms; no arbitrary split is claimed as measured.
+
+For end-to-end pricing, twice the persisted controller start-to-final-PROGRESS span is **{collected['new_slot_two_worker_elapsed_envelope_seconds']:,.3f} seconds**. It includes **{collected['unallocated_controller_launch_idle_capacity_seconds']:,.3f} seconds** of launch/idle capacity outside recorded worker attempts, which cannot be attributed to particular arms. This envelope is separate from executed numerical work.
+
+This joint formulation rests. Leading-family crib work has no joint-solver consumer from this result. No uncensored cost forecast for the 6,806 namings follows from the failures.
+'''
+    nexttask = ('Freeze an explicitly authorized deterministic transcript replay rule for 1015, repeat the required controls, and request the unchanged gated remainder.'
                 if verdict in ('ALL_CAP', 'STILL_RUNNING') else
                 'Measure the shortest known header for the solved964plant.' if verdict == 'SOLVED_K' else
                 'Price the6806letter namings from the solved964L/KLcost.' if verdict == 'SOLVED_L_OR_KL' else
@@ -84,6 +98,8 @@ No readable Eye text appeared. No new Eye menu call ran. The 1015 request is **n
 Start: **2026-11-05T01:55:40+00:00**. Checkpoint: **{now}**. The limits are four measured awake hours and 150 machine minutes, including 20 for closeout. One numerical worker ran throughout the controls while 964 was running. Blocking scheduler waits use no numerical worker. UTC elapsed time measures awake time under the supplied Mac never-sleeps premise.
 
 All draft 1015 SHA-256 pins match lane 1 and the local copies: bulk and as-run bulk, engine, menus, sealed Eye packet, protocol, gate admission, null jobs/certificates and action tables. PINS1045 also records the queue, current-slot metadata and collector hash. The hash-only 1009 audit checks 75 files, including 42 shards, dependencies, bundle and validation receipts: **submission-ready = {ready['submission_ready']}**. It was neither submitted nor executed.
+
+Within the 964 namespace, Stage 0 examined the explicitly named handoff, current-slot metadata and collector adaptor to pin them; the adaptor source was also displayed. Subsequent live checks used only scheduler status. Running-copy data and the core collector were first inspected after the 04:18:24 UTC terminal observation.
 
 The independent draft recount finds **3,904 pending calls**:
 
@@ -100,6 +116,7 @@ A wrong 59-second cap is refused before any engine launch. The restart control i
 
 JOINT964: **{verdict}**. Latest scheduler observation: `{slot['status']}` at {slot['utc']}.
 {slot_text}
+{joint_detail}
 The terminal collection uses the frozen read-only adapter and independent nine-body checker. CHECKPOINTED_STOP alone is incomplete. Exact planted text and nine-body re-encryption are required for SOLVED; any negative-arm key is FAILED_CONTROL. Costs include recorded interruption overhead; fractions are reported only where the saved state supports them. Capped search is UNKNOWN for model exclusion.
 
 REQUEST.json was **not written or accepted**. REQUEST1045 records that disposition. There is no new 1015 Eye outcome. The 1009 draft remains ready and unsubmitted. The grown-opening line and tasks 1041/1044 were untouched. No shared ledger, README, AGENTS or research-map file was edited; the two-sentence summary and Tier 1 rows are in the required pending file.
