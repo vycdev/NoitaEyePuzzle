@@ -73,7 +73,7 @@ def main():
     except StopIteration:active.remove((j,it));continue
     h=sig(e['prefixes'])
     if h in used or h in d2old or h in d2used:continue
-    d2used.add(h);used.add(h);yield dict(**e,id=f'D2:KAL_FI_R{1+j}:{e["id"]}',rank=len(d2used),kind='D2')
+    d2used.add(h);used.add(h);yield e|dict(id=f'D2:KAL_FI_R{1+j}:{e["id"]}',rank=len(d2used),kind='D2')
  ng=natural();shards=[];d1count=d2count=realcount=0;stream=remaining.open()
  while True:
   chunk=[json.loads(line)for line in itertools.islice(stream,500)]

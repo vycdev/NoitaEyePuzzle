@@ -1,0 +1,144 @@
+--- scripts/jq1056_runner.py
++++ scripts/m69r1059_tail_runner.py
+@@ -21,9 +21,9 @@
+ from pathlib import Path
+ 
+ ROOT = Path(__file__).resolve().parents[1]
+-R = ROOT/'results/jobqueue_1056_20261105'
+-OLD = ROOT/'results/jobqueue_1056_20261105/generated/package1021'
+-BASE = ROOT/'results/jobqueue_1056_20261105/generated/production'
++R = ROOT/'results/m69run_1059_20261105'
++OLD = R/'generated/tail_package'
++BASE = R/'generated/tail_production'/os.environ.get('M69R1059_PHASE','parent')/os.environ.get('M69R1059_SHARD','0')
+ CHECKS = R
+ CONTROL_BASE = CHECKS/'generated/controls'
+ ABC = {27: 'abcdefghijklmnopqrstuvwxyz ', 30: 'abcdefghijklmnopqrstuvwxyzäöå '}
+@@ -73,27 +73,7 @@
+ 
+ 
+ def parse_packet(raw):
+-    words = raw.split()
+-    require(len(words) >= 11, 'short packet')
+-    vals = [int(x) for x in words[:4]]
+-    N, A, B, WA = vals
+-    cap = float(words[4])
+-    limit, mode, fault, skip, e, orth = map(int, words[5:11])
+-    i = 11
+-    domains = []
+-    for _ in range(4):
+-        n = int(words[i]); i += 1
+-        domains.append(list(map(int, words[i:i+n]))); i += n
+-    fixed = list(map(int, words[i:i+83])); i += 83
+-    ct, crib = [], []
+-    for _ in range(B):
+-        n, m = map(int, words[i:i+2]); i += 2
+-        ct.append(list(map(int, words[i:i+n]))); i += n
+-        crib.append(list(map(int, words[i:i+m]))); i += m
+-    require(i == len(words), 'trailing packet data')
+-    return dict(N=N, A=A, B=B, WA=WA, cap=cap, limit=limit, mode=mode,
+-                fault=fault, skip=skip, e=e, orth=orth, domains=domains,
+-                fixed=fixed, ct=ct, crib=crib)
++    return hook.validate_packet(raw,27)
+ 
+ 
+ def validate_packet(raw, A):
+@@ -101,7 +81,7 @@
+ 
+ 
+ def packet(A, ct, crib):
+-    args = [83, A, 9, A, 60, 1, 0, 0, -1, 1, 1]
++    args = [83, A, 9, A, 60, 1000, 0, 0, -1]
+     for d in [list(range(A)), list(range(A)), [0], [0]]:
+         args += [len(d)]+d
+     args += [-1]*83
+@@ -111,7 +91,7 @@
+ 
+ 
+ from lj1050_canonical import semantic_output
+-import jq1056_admission as hook
++import m69r1059_tail_admission as hook
+ 
+ def mapped_bodies(rows):
+     return [hook.mapped(row) for row in rows]
+@@ -125,46 +105,8 @@
+     return hook.physical_module()
+ 
+ 
+-def check_witness(h, p, physical):
+-    A = p['A']
+-    require(sorted(h.get('q', [])) == list(range(83)) and len(h.get('w', [])) == 4 and
+-            all(h['w'][i] in p['domains'][i] for i in range(4)), 'illegal emitted key')
+-    require(list(map(len, h.get('text', []))) == LENGTHS and
+-            all(type(c) is int and 0 <= c < A for b in h['text'] for c in b), 'emitted text shape')
+-    require(physical.encrypt('M61_A4', h['w'], h['q'], h['text'], A) == p['ct'],
+-            'independent nine-body re-encryption')
+-    require(physical.decode('M61_A4', h['w'], h['q'], p['ct'], A) == h['text'],
+-            'independent nine-body decode')
+-    cc = [[b, t, a, h['text'][b][t], paid(a, h['text'][b][t], A)]
+-          for b, row in enumerate(p['crib']) for t, a in enumerate(row) if a >= 0 and a != h['text'][b][t]]
+-    err = [sum(c[4] for c in cc if c[0] == b) for b in range(9)]
+-    require(cc == h.get('corrections') and err == h.get('errors') and max(err) <= 1,
+-            'emitted tolerant correction certificate')
+-    rs, initial, moves = physical.physical_key('M61_A4', h['w'], h['q'], A)
+-    choices = []
+-    if len({b[0] for b in h['text']}) == 1:
+-        a = h['text'][0][0]
+-        _, chart, _ = physical.physical_key('M61_A4', h['w'], list(range(83)), A)
+-        invchart = [chart.index(i) for i in range(83)]
+-        for beta in range(A):
+-            if moves[beta][rs[beta]] != moves[a][rs[a]]:
+-                continue
+-            invmove = [moves[beta].index(i) for i in range(83)]
+-            q = [invchart[invmove[moves[a][v]]] for v in initial]
+-            text = [[beta]+b[1:] for b in h['text']]
+-            require(physical.encrypt('M61_A4', h['w'], q, text, A) == p['ct'],
+-                    'leading-equivalence replay')
+-            totals = [sum(paid(x, y, A) for x, y in zip(c, t) if x >= 0) for c, t in zip(p['crib'], text)]
+-            choices.append(dict(letter=ABC[A][beta], letter_id=beta,
+-                                key_sha256=digest([h['w'], q]),
+-                                within_crib_budget=max(totals) <= 1, paid_path_totals=totals))
+-    return dict(w=h['w'], q=h['q'], text=h['text'],
+-                full_bodies=[''.join(ABC[A][c] for c in b) for b in h['text']],
+-                original_order_bodies=[''.join(ABC[A][c] for c in b) for b in mapped_bodies(h['text'])],
+-                corrected_crib=cc, paid_positions=[c for c in cc if c[4]], paid_path_totals=err,
+-                reencrypted_all_nine=True, characters=sum(LENGTHS),
+-                equivalence_class=dict(class_id='1008_LEADING' if choices else 'SINGLE_RETURNED_WITNESS',
+-                                       leading_choices=choices, fixed_suffix_sha256=digest([b[1:] for b in h['text']])))
++def check_witness(h,p,physical):
++    return hook.check_witness(h,p,physical)
+ 
+ 
+ def preflight():
+@@ -194,7 +136,7 @@
+         self.plan_hash = digest([{k: v for k, v in j.items() if k != 'raw_input'} |
+                                  {'input_sha256': hashlib.sha256(j['raw_input'].encode()).hexdigest()} for j in jobs])
+         frozen = dict(plan_sha256=self.plan_hash, jobs=len(jobs), replay=replay,
+-                      engine_sha256=sha(OLD/'engine'), manifest_sha256=sha(R/'PACKAGE1056.json'))
++                      engine_sha256=sha(OLD/'engine'), manifest_sha256=sha(R/'TAIL_PACKAGE1059.json'))
+         state = work/'STATE.json'
+         if state.exists():
+             require(read(state) == frozen, 'resume plan/code/input change')
+@@ -407,7 +349,7 @@
+                   any(not r['exhaustive'] for r in self.done.values()) else
+                   'EYE_EMPTY' if len(self.done) == len(self.jobs) else 'CHECKPOINTED_STOP')
+         result = self.progress(status)
+-        result['historical_nulls'] = read(R/'HISTORICAL_NULLS1056.json') if not self.replay else None
++        result['historical_nulls'] = read(R/'TAIL_NULL_PLAN1059.json') if not self.replay else None
+         result['readability'] = 'PENDING_FULL_BODY_REVIEW' if candidates and not self.replay else 'NO_NEW_EYE_TEXT'
+         result['final_state_sha256'] = digest([dict(name=r['name'], status=r['status'],
+                        exhaustive=r['exhaustive'], keys=r['raw_witnesses_sha256'],
+@@ -435,12 +377,12 @@
+     require(workers in (1, 2), 'LONGJOB_WORKERS must be1or2')
+     preflight()
+     if a.preflight:
+-        print('PREFLIGHT_PASS:3562 frozen pending calls; no engine executed')
++        print('PREFLIGHT_PASS:1059 exact frozen tail shard; no engine executed; no engine executed')
+         return
+     require(a.resume or a.replay_list, 'explicit --resume or historical replay list required')
+     work = a.workdir.resolve()
+     require(work.is_relative_to(CONTROL_BASE) if a.replay_list else work == BASE,
+-            'workdir must stay in step1056 production or separate control storage')
++            'workdir must stay in step1059 production or separate control storage')
+     if not a.replay_list:
+         require(work == BASE, 'production workdir')
+     jobs = replay_plan(a.replay_list) if a.replay_list else production_plan()
