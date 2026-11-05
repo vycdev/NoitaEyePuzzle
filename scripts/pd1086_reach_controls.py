@@ -1,0 +1,21 @@
+from pd1086_reach_solver import *
+from pd1086_controls import oracle,literal_encode
+
+def main():
+ clock('stage2_reach_controls_before');subprocess.run([PY,str(ROOT/'scripts/pd1086_reach_build.py'),'--compile'],check=True);rows=[]
+ for idx,name in enumerate(['TOPDECK','MOD3','H27']):
+  for n in [7,8]:
+   m=recipe(name,n,3);seed=1086020000+100*idx+n;rng=random.Random(seed);sigma=list(range(n));rng.shuffle(sigma);h=classes(m,seed);pt=[[rng.randrange(3)for _ in range(12+b)]for b in range(3)];ct=literal_encode(m,pt,sigma,h);o,c=solve(m,ct,f'reach_oracle_{name}_{n}',cap=60);expected,legal=oracle(m,ct);actual={tuple(map(tuple,w['text']))for w in o['witnesses']};assert o['status']=='COMPLETE'and actual==expected,(name,n,len(actual),len(expected));p=G/f'controls/reach_oracle_{name}_{n}.json';write(p,dict(recipe=m,seed=seed,naming=sigma,classmap=h,plaintext=pt,ciphertext=ct,expected=[list(map(list,z))for z in sorted(expected)]));rows.append(dict(recipe=name,n=n,all_namings=math.factorial(n),classes=len(expected),physical_keys=legal,exact_class_sets=True,artifact=pin(p),call=c))
+ # Short packets deliberately retain multiple legal texts and unused names.
+ for idx,name in enumerate(['TOPDECK','H27']):
+  for n in [7,8]:
+   m=recipe(name,n,3);seed=1086022000+100*idx+n;rng=random.Random(seed);sigma=list(range(n));rng.shuffle(sigma);h=classes(m,seed);pt=[[rng.randrange(3)for _ in range(5)]];ct=literal_encode(m,pt,sigma,h);o,c=solve(m,ct,f'reach_multi_{name}_{n}',cap=60);expected,legal=oracle(m,ct);actual={tuple(map(tuple,w['text']))for w in o['witnesses']};assert o['status']=='COMPLETE'and actual==expected;assert len(expected)>1;p=G/f'controls/reach_multi_{name}_{n}.json';write(p,dict(recipe=m,seed=seed,naming=sigma,classmap=h,plaintext=pt,ciphertext=ct,expected=[list(map(list,z))for z in sorted(expected)]));rows.append(dict(recipe=name,n=n,all_namings=math.factorial(n),classes=len(expected),physical_keys=legal,exact_class_sets=True,artifact=pin(p),call=c))
+ full=[]
+ for name in ['TOPDECK','PORT7','MOD3','H27']:
+  a=read(G/f'controls/full_{name}.json');o,c=solve(a['recipe'],a['ciphertext'],f'reach_supplied_{name}',cap=60,supplied=a['naming'],given_classmap=a['classmap']);assert o['status']=='COMPLETE'and len(o['witnesses'])==1 and o['witnesses'][0]['text']==a['plaintext'];full.append(dict(recipe=name,call=c,correct=1027,reencrypts=literal_encode(a['recipe'],a['plaintext'],a['naming'],a['classmap'])==a['ciphertext']))
+ # Sensitivity faults independently retain their original supplied-key meaning.
+ faults=read(R/'CONTROLS1086.json')['sensitive_faults'];assert all(f['miss']for f in faults)
+ write(R/'CONTROLS_REACH1086.json',dict(status='PASS',reduced=rows,full=full,sensitive_faults=faults,baseline=pin(R/'CONTROLS1086.json'),names_only_H27_diagnostic=dict(status='UNRESOLVED_TIME',seconds=60,output=pin(G/'outputs/call_supplied_H27_names_only.json'),scope='Initial H27qualification omitted its unknown class map; this is an incomplete-key diagnostic, not a failed full-key control. Original output preserved.')))
+ write(R/'IMPLEMENTATION_REACH1086.json',dict(source=pin(ROOT/'scripts/pd1086_search_reach.cpp'),binary=pin(G/'search_reach'),builder=pin(ROOT/'scripts/pd1086_reach_build.py'),wrapper=pin(ROOT/'scripts/pd1086_reach_solver.py'),controls=pin(R/'CONTROLS_REACH1086.json'),baseline=pin(R/'IMPLEMENTATION1086.json'),exactness='For each relativeclock l and site x, R_0(x)={x},R_l(x)=union_cR_(l-1)(U_c(x)). This contains every length-l public action history. B_l=union_aR_l(bank[a]). For each ready ciphertext-trie node v and glyph y, precompute S_v(y)=intersection B_(depth(w)-depth(v)) over descendant w emitting y. Then every legal completion requires pos[y] in P_v(S_v(y)). Apply these necessary constraints to all future occurrences before baseline class branching. A global injective P commutes with intersections. No true class sequence, copy equality, language score or source text is used. Same all-different,Hall,reset and complete matching semantics.',cap_seconds=120,class_cap=65536,selector='PinnedEnglishorder5;Finnishorder4pinned;A27v3reportonly. Engineering revision before any recovery plant. Baseline power results retained unregraded.'))
+ clock('stage2_reach_controls_complete',reduced=len(rows),full=len(full));checkpoint('qualify all-history future occurrence propagation')
+if __name__=='__main__':main()
