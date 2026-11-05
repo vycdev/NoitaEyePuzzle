@@ -1,18 +1,18 @@
-# Salad readability judge — step1042, November5,2026
+# Salad readability judge — step 1042, November 5, 2026
 
 **LOW_POWER for English; FI_UNRESOLVED for Finnish. No judge is adopted.** No Eye ciphertext was opened, hashed or fitted. Readable material is confined to known synthetic/public-book controls and their retained recoveries; there is no new puzzle decryption.
 
-The twelve frozen English pilot configurations all fail the declared salad limit. The selected diagnostic rule retains30/32 real1027-character controls but also accepts14/32 word-bigram and13/32 word-trigram salads. The selected Finnish rule retains10/32 real controls and accepts2/32 of each word-Markov class. The mandatory pilot stop rule therefore prevents all heldout candidate generation/scoring in both arms.
+The twelve frozen English pilot configurations all fail the declared salad limit. The selected diagnostic rule retains 30/32 real 1027-character controls but also accepts 14/32 word-bigram and 13/32 word-trigram salads. The selected Finnish rule retains 10/32 real controls and accepts 2/32 of each word-Markov class. The mandatory pilot stop rule therefore prevents all heldout candidate generation/scoring in both arms.
 
 The requested entrypoint is [sj1042_judge.py](../scripts/sj1042_judge.py). It returns `status=LOW_POWER`, `certification_eligible=false`, `accepted=null`, and `null_clause_pass=null`. A caller must require certification eligibility; an unvalidated result cannot discharge the owner gate’s null clause. No owner gate, shared decoder, ledger, map or AGENTS rule was changed.
 
 ## Sources, scope and timing
 
-Start00:51:48UTC. Stage0 completed01:02:07; Stage1 completed01:05:38; both Stage2 freezes completed by01:12:17; Stage3 stop receipts at01:13:35; retained Stage4 finished01:25:30. The report is written at01:36:00UTC, after44.21awake minutes. A conservative two-worker bound charges88.42machine minutes including all closeout, below200. Intermediate clocks used a one-worker column; the explicit final2×elapsed bound supersedes it and covers brief overlap in read-only CLI checks. Numerical training and beam phases use one single-thread worker.
+Start 00:51:48 UTC. Stage 0 completed 01:02:07; Stage 1 completed 01:05:38; both Stage 2 freezes completed by 01:12:17; Stage 3 stop receipts at 01:13:35; retained Stage 4 finished 01:25:30. The report is written at 01:39:41 UTC, after 47.89 awake minutes. A conservative two-worker bound charges 95.78 machine minutes including all closeout, below 200. Intermediate clocks used a one-worker column; the explicit final 2×elapsed bound supersedes it and covers brief overlap in read-only CLI checks. Numerical training and beam phases use one single-thread worker.
 
-Freshness uses the corrected1035 protected-prefix filter before Git filename discovery. It covers29,565 tracked metadata files across lane clones (3,126 unique blobs), every requested step1004and1006–1041 including available commitb55e4a62d, used/reserved ID fields and a refreshed pushed-origin delta. The supplemental field audit adds596 conservative IDs to1,945initial exclusions, and the selected-ID replay finds zero book-context collisions. Raw/normalized source hashes are also checked. Working copies may contain newer tracked reservations than their recorded HEADs; these are conservatively excluded as well.
+Freshness uses the corrected 1035 protected-prefix filter before Git filename discovery. It covers 29,565 tracked metadata files across lane clones (3,126 unique blobs), every requested step 1004 and 1006–1041 including available commit b55e4a62d, used/reserved ID fields and a refreshed pushed-origin delta. The supplemental field audit adds 596 conservative IDs to 1,945 initial exclusions, and the selected-ID replay finds zero book-context collisions. Raw/normalized source hashes are also checked. Working copies may contain newer tracked reservations than their recorded HEADs; these are conservatively excluded as well.
 
-The20chosen books split into5calibration and5test books per language, with no selected ID/hash collision. Within each calibration book, first60% trains the word/tag/association model, next20% supplies contrast references, last20% supplies pilot windows and threshold calibration. Test books are downloaded/normalized/sealed but never judge-scored. This pilot uses held-out portions of calibration books; it is not book-disjoint validation. The ten test books remain reserved and unused for judge evaluation.
+The 20 chosen books split into 5 calibration and 5 test books per language, with no selected ID/hash collision. Within each calibration book, first 60% trains the word/tag/association model, next 20% supplies contrast references, last 20% supplies pilot windows and threshold calibration. Test books are downloaded/normalized/sealed but never judge-scored. This pilot uses held-out portions of calibration books; it is not book-disjoint validation. The ten test books remain reserved and unused for judge evaluation.
 
 | Alphabet | Role | Register | Gutenberg book | Title |
 |---|---|---|---:|---|
@@ -39,19 +39,19 @@ The20chosen books split into5calibration and5test books per language, with no se
 
 ## Frozen classes and judge design
 
-Class definitions, seeds, lengths, model/binary pins and success rules were frozen and pushed before new judge design. A27=`abcdefghijklmnopqrstuvwxyz SPACE`; A30=`abcdefghijklmnopqrstuvwxyzäöå SPACE`. Normalize NFC/lowercase, replace every nonalphabet run by one space, collapse spaces; preserve repeated letters. Length includes spaces. Primary synthetic candidates are single bodies of110,300or1027characters, with complete-word starts and potentially clipped final words. No punctuation, book sentence markers, register label, or word repair is supplied to the judge.
+Class definitions, seeds, lengths, model/binary pins and success rules were frozen and pushed before new judge design. A27=`abcdefghijklmnopqrstuvwxyz SPACE`; A30=`abcdefghijklmnopqrstuvwxyzäöå SPACE`. Normalize NFC/lowercase, replace every nonalphabet run by one space, collapse spaces; preserve repeated letters. Length includes spaces. Primary synthetic candidates are single bodies of110, 300 or 1,027 characters, with complete-word starts and potentially clipped final words. No punctuation, book sentence markers, register label, or word repair is supplied to the judge.
 
-P is a contiguous real-book window. S1 shuffles its internal complete words while preserving edge fragments. S2/S3 use empirical word bigram/trigram chains, half from the same source-book phase and half from the pinned decoder-training books, with ordinary backoff and no forced corruption. S4 samples the exact1013character-order5 table. S5 beam-maximizes that same table under fixed random per-position letter sets (K=8,16,A−1,A; beam64/128); P1 uses the identical table, and its6×depth term is constant at fixed length. These restrictions approximate local legality pruning and are not a full wrong-key decoder. S6 evenly mixes sorted/shuffled word lists, spelled numerals and repeated table cells. S7 permutes contiguous original sentence units and is report-only readable.
+P is a contiguous real-book window. S1 shuffles its internal complete words while preserving edge fragments. S2 / S3 use empirical word bigram/trigram chains, half from the same source-book phase and half from the pinned decoder-training books, with ordinary backoff and no forced corruption. S4 samples the exact 1013 character-order 5 table. S5 beam-maximizes that same table under fixed random per-position letter sets (K=8,16,A−1,A; beam 64/128); P1 uses the identical table, and its 6×depth term is constant at fixed length. These restrictions approximate local legality pruning and are not a full wrong-key decoder. S6 evenly mixes sorted/shuffled word lists, spelled numerals and repeated table cells. S7 permutes contiguous original sentence units and is report-only readable.
 
-V5 learns five-word and seven-tag interpolated models, content associations at distances3–15words, and recurrence at distances4–100, only from calibration training portions. Function-word identities and two-letter suffix tags are fixed; features include long-context gains/increments, associations, repetition/order, lexical coverage and diversity. These are grammar/coherence proxies, not a semantic parser.
+V5 learns five-word and seven-tag interpolated models, content associations at distances 3–15 words, and recurrence at distances 4–100, only from calibration training portions. Function-word identities and two-letter suffix tags are fixed; features include long-context gains/increments, associations, repetition/order, lexical coverage and diversity. These are grammar/coherence proxies, not a semantic parser.
 
-At each length, features are centered/scaled against32S4+32S5reference emissions. A class-balanced L2 logistic contrast is fitted on separate reference P versusS1–S6; twelve predeclared combinations use three feature families and L2=.001,.01,.1,1. Pilot thresholds retain the third-lowest P score and require exceeding the third-highest decoder-reference score (empirical tail rank≤3/65), plus≥8closed tokens. The selected rule is the full linear feature family with L2=.1 in both languages. These empirical ranks are not calibrated semantic p-values. Pilot thresholds are fitted on calibration data, so the pilot rates are optimistic calibration rates.
+At each length, features are centered/scaled against 32 S4 +32 S5 reference emissions. A class-balanced L2 logistic contrast is fitted on separate reference P versus S1 – S6 ; twelve predeclared combinations use three feature families and L2 =.001,.01,.1,1. Pilot thresholds retain the third-lowest P score and require exceeding the third-highest decoder-reference score (empirical tail rank≤3/65), plus≥8 closed tokens. The selected rule is the full linear feature family with L2 =.1 in both languages. These empirical ranks are not calibrated semantic p-values. Pilot thresholds are fitted on calibration data, so the pilot rates are optimistic calibration rates.
 
-Pilot eligibility at1027is P≥30/32and everyS1–S6≤1/32; zero of twelve configurations pass in either language. A passing arm would next require, on separate test books, P≥95%overall and in each register and≥99%rejection for eachS1–S6. No such heldout claim is made.
+Pilot eligibility at 1027 is P≥30/32 and every S1 – S6 ≤1/32; zero of twelve configurations pass in either language. A passing arm would next require, on separate test books, P≥95%overall and in each register and≥99%rejection for each S1 – S6 . No such heldout claim is made.
 
 ## Acceptance and rejection counts
 
-All cells below are accepted/32. S7 counts as readable and is not a negative. Rejection rate for a salad class is1−acceptance. The full Wilson intervals follow in the appendix and JSON receipts.
+All cells below are accepted/32. S7 counts as readable and is not a negative. Rejection rate for a salad class is 1−acceptance. The full Wilson intervals follow in the appendix and JSON receipts.
 
 | Arm/rule | Length | P | S1 | S2 | S3 | S4 | S5 | S6 | S7 |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
@@ -68,13 +68,13 @@ All cells below are accepted/32. S7 counts as readable and is not a negative. Re
 | A30 v5 | 300 | 15 | 1 | 4 | 7 | 0 | 0 | 0 | 26 |
 | A30 v5 | 1027 | 10 | 0 | 2 | 2 | 0 | 0 | 0 | 27 |
 
-V3 is the literal917 rule in both alphabets, not an adopted Finnish929rule. Its original thresholds were frozen for nine bodies totaling1027characters; single-body and short-length transfer here is descriptive. This new anatomy does not replace the historical512/512word-Markov acceptance finding.
+V3 is the literal 917 rule in both alphabets, not an adopted Finnish 929 rule. Its original thresholds were frozen for nine bodies totaling 1027 characters; single-body and short-length transfer here is descriptive. This new anatomy does not replace the historical 512/512 word-Markov acceptance finding.
 
 ## Heldout stop and retained decoder wiring
 
 Both `HELDOUT_A27_1042.json` and `HELDOUT_A30_1042.json` say `NOT_RUN_BY_PILOT_STOP_RULE`: zero heldout packets generated and zero heldout judge scores. The exact blocker is the owner-specified failed-pilot stop rule, not missing data/code, a timeout, or an unavailable helper. The implementation for frozen heldout validation is included but barred by those failed freezes.
 
-Read-only retained checks preserve nine-body framing and physically replay every complete emitted key against its synthetic packet; all14re-encrypt exactly. No evaluator-answer file, Eye packet or decoder menu is needed. Forty wrong/null calls emit zero complete texts, so they provide zero complete negative-text trials for this judge.
+Read-only retained checks preserve nine-body framing and physically replay every complete emitted key against its synthetic packet; all 14 re-encrypt exactly. No evaluator-answer file, Eye packet or decoder menu is needed. Forty wrong/null calls emit zero complete texts, so they provide zero complete negative-text trials for this judge.
 
 | Decoder | Alphabet | Known recoveries | Diagnostic passes | Diagnostic disagreements |
 |---|---|---:|---:|---:|
@@ -99,7 +99,7 @@ Every full-text disagreement is listed here; each is a known recovery rejected b
 - `1019:gate_A30_p1_plant_lds:0` (A30, contrast0.10844259).
 - `1019:gate_A30_p3_plant_anneal:0` (A30, contrast-0.04647073).
 
-All unique states in every retained1025pilot-null and1029armBnull frontier are scored, across all recorded waves. LDS visit traces are not beam emissions and are excluded. These partial prefixes are outside the1027-character acceptance target.
+All unique states in every retained 1025 pilot-null and 1029 armBnull frontier are scored, across all recorded waves. LDS visit traces are not beam emissions and are excluded. These partial prefixes are outside the 1027-character acceptance target.
 
 | Step/call | A | Prefix states | Diagnostic accepted | Character range |
 |---|---:|---:|---:|---|
@@ -112,19 +112,19 @@ All unique states in every retained1025pilot-null and1029armBnull frontier are s
 | 1029/arm_B_2_null | 30 | 539,177 | 141,702 | 9–187 |
 | 1029/arm_B_3_null | 30 | 379,652 | 181,626 | 9–129 |
 
-Total1,867,959partial null states;857,120diagnostic accepts. All individual decisions, including every positive diagnostic on a null prefix, are in the sealed ignored score stream pinned by `RETAINED1042.json` and the generated manifest. These correlated partial states are not independent readability trials, full messages, certified readable nulls, or gate credit. There is no missing retained input.
+Total 1,867,959 partial null states; 857,120 diagnostic accepts. All individual decisions, including every positive diagnostic on a null prefix, are in the sealed ignored score stream pinned by `RETAINED1042.json` and the generated manifest. These correlated partial states are not independent readability trials, full messages, certified readable nulls, or gate credit. There is no missing retained input.
 
 ## Failure anatomy and limits
 
-All English S2/S3accepts are from the same calibration books:14/16and13/16; decoder-book variants are0/16and0/16. Their longest copied source runs are at most92and269characters, so long literal copying does not explain away the English failure. This points to source/style recognition rather than adequate prose coherence. Finnish source-book S3has11/16windows with a≥half-length literal run and one exact1027-character source window; the class can contain real prose and should not be equated automatically with unreadability. These observations are posthoc and do not change labels or frozen rates.
+All English S2 / S3 accepts are from the same calibration books:14/16 and 13/16; decoder-book variants are 0/16 and 0/16. Their longest copied source runs are at most 92 and 269 characters, so long literal copying does not explain away the English failure. This points to source/style recognition rather than adequate prose coherence. Finnish source-book S3 has 11/16 windows with a≥half-length literal run and one exact 1027-character source window; the class can contain real prose and should not be equated automatically with unreadability. These observations are posthoc and do not change labels or frozen rates.
 
-A posthoc reset-only check splits the existing1027pilot strings into98,102,117,101,136,123,118,119,113characters without changing a character or refitting. English v5P becomes31/32but S2/S3become15/32each; Finnish P becomes13/32and S2/S3become4/32each. Thus resets alone do not repair the failure. Retained sources also have normalization/seam differences:1037collapses repeated characters, while1019filters away nonalphabet characters rather than replacing all punctuation/newlines by spaces. No spelling/spacing repair was applied to retained outputs. Corpus/register and exact decoder normalization/framing transfer remain unvalidated.
+A posthoc reset-only check splits the existing 1027 pilot strings into 98,102,117,101,136,123,118,119,113 characters without changing a character or refitting. English v5 P becomes 31/32 but S2 / S3 become 15/32 each; Finnish P becomes 13/32 and S2 / S3 become 4/32 each. Thus resets alone do not repair the failure. Retained sources also have normalization/seam differences:1037 collapses repeated characters, while 1019 filters away nonalphabet characters rather than replacing all punctuation/newlines by spaces. No spelling/spacing repair was applied to retained outputs. Corpus/register and exact decoder normalization/framing transfer remain unvalidated.
 
-This is failure of a finite, calibration-only feature family under these sources and adversaries. It is not an exclusion of all readability methods, a cipher-family result, or a new recovery gate. No1040new prior was used.
+This is failure of a finite, calibration-only feature family under these sources and adversaries. It is not an exclusion of all readability methods, a cipher-family result, or a new recovery gate. No 1040 new prior was used.
 
 ## Reproduction, independent checks and frozen hashes
 
-Independent scalar recount passes1,871,045baseline/selected/retained decisions; the separate balanced-loss grid replay passes18,432decisions across24configurations, for1,889,477total. Maximum selected scalar-score discrepancy is1.78e-15; exact-threshold Float64 boundary rows are preserved. Legacy reference equations agree on72cases. All768generator log scores agree with an independent decoder-table sum within printed-score rounding, and8finite seed replays match. Both compressed judge models rebuild byte-for-byte in a new ignored directory. Posthoc class counts and the operational CLI’s unknown/null behavior are also recounted/checked.
+Independent scalar recount passes 1,871,045 baseline/selected/retained decisions; the separate balanced-loss grid replay passes 18,432 decisions across 24 configurations, for 1,889,477 total. Maximum selected scalar-score discrepancy is 1.78e-15 ; exact-threshold Float 64 boundary rows are preserved. Legacy reference equations agree on 72 cases. All 768 generator log scores agree with an independent decoder-table sum within printed-score rounding, and 8 finite seed replays match. Both compressed judge models rebuild byte-for-byte in a new ignored directory. Posthoc class counts and the operational CLI’s unknown/null behavior are also recounted/checked.
 
 Bulk corpora, models, numerical arrays, compiler output and per-text scores remain ignored. `GENERATED_MANIFEST1042.json` records every size/hash and the original command order; `sj1042_regenerate.py` rebuilds only frozen judge assets in a separate ignored directory. The runtime entrypoint can read its pinned model asset from this lane without retraining.
 
@@ -146,7 +146,8 @@ Input is an exact lowercase A27/A30 string, list of body strings, or `{"text": [
 
 Checkpoint commits before final closeout:
 
-- `4b33b1d99dfbb771ca9ae81d56b23e45f404f87b step1042 stage4 audit retained puzzle decoder emissions without adoption`
+- `8317dfd40a68ad4910c06e318ff2ae0894b27cbd step1042 closeout recount readability failures and preserve unscored test books`
+- `27654cb5158c2dc4596e37a19ce8efe9b1e1d8b9 step1042 stage4 audit retained puzzle decoder emissions without adoption`
 - `f2e26d9744446e725e37962e619428eec8d04922 step1042 stage3 preserve heldout books under failed-pilot stop rule`
 - `c236ea10bacab3256594893b91f373ebd4f22d0c step1042 stage2 freeze failed long-context readability pilots`
 - `f8cbc0430c82566487e64e8f256fff18958b13a9 step1042 stage1 replay v3 on frozen decoder-shaped salad classes`
@@ -157,7 +158,7 @@ Scope corrections: the initial helper filename inventory exposed an unrelated hi
 
 ## Wilson appendix
 
-Intervals are nominal95%Wilson intervals per synthetic draw, as requested. They are descriptive: windows overlap and each register has only one book per arm, so they do not establish population-wide register coverage. Rejection intervals are complements of acceptance intervals.
+Intervals are nominal 95%Wilson intervals per synthetic draw, as requested. They are descriptive: windows overlap and each register has only one book per arm, so they do not establish population-wide register coverage. Rejection intervals are complements of acceptance intervals.
 
 ### A27 v3
 
@@ -275,4 +276,4 @@ Intervals are nominal95%Wilson intervals per synthetic draw, as requested. They 
 | 1027 | S6 | 0/32 | 0.00%; 0.00–10.72% | 100.00%; 89.28–100.00% |
 | 1027 | S7 | 27/32 | 84.38%; 68.25–93.14% | 15.62%; 6.86–31.75% |
 
-NEXT: Standardize readability normalization and nine-body framing across P1/CL/GROW2, then freeze a matched same-book salad benchmark before another judge.
+NEXT: Standardize readability normalization and nine-body framing across P1 /CL/GROW 2, then freeze a matched same-book salad benchmark before another judge.

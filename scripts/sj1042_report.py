@@ -3,6 +3,30 @@ from sj1042_common import *
 import subprocess,platform
 def pct(x):return f'{100*x:.2f}%'
 def interval(x):return f'{100*x[0]:.2f}–{100*x[1]:.2f}%'
+def tidy_pending(text):
+    for old,new in [('Frozen32','Frozen 32'),('accepts2','accepts 2'),('accepts0','accepts 0'),
+       ('| LOW_POWER:','| UNCLEAR / LOW_POWER:'),('FI_UNRESOLVED/LOW_POWER:','UNCLEAR / FI_UNRESOLVED / LOW_POWER:'),
+       (':0/12',': 0/12'),('Read-only1031/1037CL,1019P1,1025/1029retained','Read-only 1031/1037 CL, 1019 P1, 1025/1029 retained'),
+       ('adoption:1/14','adoption: 1/14'),(';40','; 40'),('857120/1867959partial','857,120/1,867,959 partial'),
+       ('PASS:1','PASS: 1'),(';768','; 768'),(',8 seed',', 8 seed'),(',72 legacy',', 72 legacy'),(',2 byte',', 2 byte')]:text=text.replace(old,new)
+    return text
+def humanise(markdown):
+    """Separate words/numbers in narrative while preserving paths, pins and IDs."""
+    markdown=markdown.replace('November5,2026','November 5, 2026').replace('110,300or1027characters','110, 300 or 1,027 characters')
+    markdown=markdown.replace('Total1,867,959partial null states;857,120diagnostic accepts.','Total 1,867,959 partial null states; 857,120 diagnostic accepts.')
+    output=[];fenced=False
+    for line in markdown.splitlines():
+        if line.startswith('```'):fenced=not fenced;output.append(line);continue
+        if fenced or line.startswith('|') or '`' in line or '](' in line:output.append(line);continue
+        saved=[]
+        def protect(m):
+            # Alphabetic placeholders survive the boundary-spacing expressions.
+            token='ZZLABEL'+chr(65+len(saved))+'ZZ';saved.append((token,m.group()));return ' '+token+' '
+        line=re.sub(r'[0-9a-f]{9,64}|A27|A30|S[1-7]|P1|L2|[vV][345]|\d+(?:\.\d+)?e[-+]\d+',protect,line)
+        line=re.sub(r'(?<=[A-Za-z])(?=\d)|(?<=\d)(?=[A-Za-z])',' ',line)
+        for token,value in saved:line=line.replace(token,value)
+        line=re.sub(r' {2,}',' ',line).strip();output.append(line)
+    return '\n'.join(output)+'\n'
 def main():
     clock('closeout_report_before');v3=read(R/'V3_ANATOMY1042.json');ret=read(R/'RETAINED1042.json');rec=read(R/'RECOUNT1042.json');grid=read(R/'GRID_REPLAY1042.json')
     assert rec['status']==grid['status']==read(R/'REPRODUCTION1042.json')['status']==read(R/'GENERATOR_CHECK1042.json')['status']=='PASS'
@@ -107,7 +131,7 @@ def main():
                 ci=r['wilson95'];s.append(f'| {r["length"]} | {r["kind"]} | {r["accepted"]}/{r["n"]} | {pct(r["acceptance"])}; {interval(ci)} | {pct(1-r["acceptance"])}; {interval([1-ci[1],1-ci[0]])} |')
             s.append('')
     next_task='Standardize readability normalization and nine-body framing across P1/CL/GROW2, then freeze a matched same-book salad benchmark before another judge.'
-    s+=['NEXT: '+next_task,''];(ROOT/'notes/SALAD_JUDGE_20261105.md').write_text('\n'.join(s))
+    s+=['NEXT: '+next_task,''];(ROOT/'notes/SALAD_JUDGE_20261105.md').write_text(humanise('\n'.join(s)))
     pending='''Longer language context still failed to separate natural puzzle-like prose from decoder-shaped word salad. No Eye ciphertext was accessed, and both frozen judges remain unsuitable for certifying the gate’s null clause.
 
 | Tier1 row | Hypothesis / expected observation | Test | Result and numbers |
@@ -123,6 +147,7 @@ Adoption proposal: do not adopt this v5 freeze for the owner gate’s null claus
 Report: [SALAD_JUDGE_20261105.md](../SALAD_JUDGE_20261105.md). Compact receipts: results/salad_judge_1042_20261105/. Ten downloaded heldout books remain reserved and unscored.
 
 NEXT: '''+next_task+'\n'
-    (ROOT/'notes/pending/step1042_IDEAS_ROWS.md').write_text(pending)
+    for old,new in [('32/class/length','32 per class/length'),('at1027','at 1027'),('ENP','EN P '),('FIP','FI P '),('0/12eligible','0/12 eligible'),('selectedP','selected P '),('S1..S6','S1–S6'),('lengths110/300/1027','lengths 110/300/1027'),('1/14known','1/14 known'),('40negative','40 negative'),('1878959decisions','1878959 decisions'),('1889477decisions','1,889,477 decisions'),('768generator','768 generator'),('8seed','8 seed'),('72legacy','72 legacy'),('2byte-exact','2 byte-exact'),('Twelve frozen','Twelve frozen')]:pending=pending.replace(old,new)
+    (ROOT/'notes/pending/step1042_IDEAS_ROWS.md').write_text(tidy_pending(pending))
     clock('closeout_report_complete',conservative_two_worker_machine_minutes=2*(dt.datetime.now(dt.timezone.utc)-START).total_seconds()/60)
 if __name__=='__main__':main()
