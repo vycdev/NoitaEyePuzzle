@@ -68,6 +68,17 @@ class Circuit:
         indices=self.source_index if kind=='A'else self.action_index
         for node,value in zip(order,prefix):model.Add(model.GetIntVarFromProtoIndex(indices[node])==value)
         return model
+    def first(self,deadline,language):
+        solver=cp_model.CpSolver();solver.parameters.num_search_workers=1
+        solver.parameters.random_seed=1086000000
+        solver.parameters.max_time_in_seconds=max(.001,deadline-time.monotonic())
+        st=solver.Solve(self.model)
+        if st not in [cp_model.OPTIMAL,cp_model.FEASIBLE]:return [],solver.StatusName(st)
+        text=[[solver.Value(self.letters[v])for v in path]for path in self.paths]
+        naming=[solver.Value(x)for x in self.initial]
+        h=[solver.Value(x)for x in self.H]if self.H is not None else self.hm
+        assert encode(self.m,text,naming,h)==self.ct
+        return [dict(text=text,naming=naming,classmap=h,score=language.score(text))],solver.StatusName(st)
     def propagate(self,prefix,kind,seconds=.4):
         model=self.fixed(prefix,kind);solver=cp_model.CpSolver()
         solver.parameters.num_search_workers=1;solver.parameters.random_seed=1086000000
@@ -138,7 +149,11 @@ def solve(m,ct,label,arm,cap=600,beam_width=32,supplied=None,given_classmap=None
     tick=time.monotonic();deadline=tick+cap;language=Language();c=Circuit(m,ct,supplied,given_classmap)
     ip=G/f'inputs/{label}.json';write(ip,dict(recipe=m,ciphertext=ct,arm=arm,cap=cap,beam_width=beam_width,supplied_naming=supplied,supplied_classmap=given_classmap))
     tracepath=G/f'outputs/{label}.trace.jsonl';trace=tracepath.open('w');counts=collections.Counter();best=[];calls=0;maxdepth=0
-    root,info=c.propagate((),arm,min(.4,max(.001,deadline-time.monotonic())));calls+=1
+    # Same exact feasibility warm start for every plant and null. An infeasible
+    # root proves EMPTY; a witness only seeds the candidate lower bound.
+    best,probe=c.first(min(deadline,time.monotonic()+15),language);calls+=1
+    if probe=='INFEASIBLE':root=None;info=dict(status=probe,exact_root_probe=True)
+    else:root,info=c.propagate((),arm,min(.4,max(.001,deadline-time.monotonic())));calls+=1
     ub=language.bound(c.paths,root)if root else None
     frontier=[];beam=[];pending=None;exhausted=root is None;serial=0
     if root is not None:
@@ -200,7 +215,7 @@ def solve(m,ct,label,arm,cap=600,beam_width=32,supplied=None,given_classmap=None
         # Beam emptiness after truncation is never an exact model exclusion.
         if status=='BEAM_COMPLETE'and not best:status='BEAM_NO_WITNESS'
     trace.close()
-    out=dict(status=status,arm=arm,K=5,witnesses=best,seconds=time.monotonic()-tick,cap_seconds=cap,circuit_calls=calls,search_variables=len(c.order)if arm=='A'else len(c.action_order),trie_nodes=len(c.order),max_depth=maxdepth,accepted_prefix_counts_by_depth=dict(counts),counts_are_visited_not_exhaustive=True,frontier_upper=(-frontier[0][0]if frontier else None)if arm=='A'else(max((x[0]for x in beam),default=None)),frontier=[dict(prefix=p,upper=-u)for u,i,p,d in frontier]if arm=='A'else[dict(prefix=p,upper=u)for u,p,d in beam],pending=pending,trace=pin(tracepath),root_propagation=info if root is None else None,legality='Pinned1086 circuit builder unchanged; source/action prefix equalities added outside; presolve UNKNOWN retains all unproved possibilities. Only INFEASIBLE prunes legality. Full witnesses solved by exact circuit.',bound='1080 factor maxima,4096 fallback,upward additions,gamma allowance; no detected-passage pruning or ordering hint',beam_width=beam_width if arm=='B'else None)
+    out=dict(status=status,arm=arm,K=5,witnesses=best,seconds=time.monotonic()-tick,cap_seconds=cap,circuit_calls=calls,root_probe_status=probe,root_probe_seconds=15,search_variables=len(c.order)if arm=='A'else len(c.action_order),trie_nodes=len(c.order),max_depth=maxdepth,accepted_prefix_counts_by_depth=dict(counts),counts_are_visited_not_exhaustive=True,frontier_upper=(-frontier[0][0]if frontier else None)if arm=='A'else(max((x[0]for x in beam),default=None)),frontier=[dict(prefix=p,upper=-u)for u,i,p,d in frontier]if arm=='A'else[dict(prefix=p,upper=u)for u,p,d in beam],pending=pending,trace=pin(tracepath),root_propagation=info if root is None else None,legality='Pinned1086 circuit builder unchanged; source/action prefix equalities added outside; presolve UNKNOWN retains all unproved possibilities. Circuit INFEASIBLE or exact Hall failure prunes legality. Full witnesses solved by exact circuit.',bound='1080 factor maxima,4096 fallback,upward additions,gamma allowance; no detected-passage pruning or ordering hint',beam_width=beam_width if arm=='B'else None)
     op=G/f'outputs/{label}.json';write(op,out)
     call=dict(label=label,arm=arm,recipe=m['name'],status=status,classes=len(best),seconds=out['seconds'],cap=cap,input=pin(ip),output=pin(op),trace=pin(tracepath),supplied_key=supplied is not None,source=pin(Path(__file__)))
     with (G/'calls.jsonl').open('a')as f:f.write(canon(call)+'\n')

@@ -31,6 +31,7 @@ def brute(m,ct):
 
 def main():
     clock('stage1_controls_before');language=Language();reduced=[];full=[];faults=[]
+    tag=sys.argv[1]if len(sys.argv)>1 else'qual4'
     for n in [7,8]:
         # Multi-answer packets ensure the ordering comparison is nontrivial.
         x=read(OLDG/f'controls/reach_multi_TOPDECK_{n}.json');m=x['recipe'];ct=x['ciphertext']
@@ -38,7 +39,7 @@ def main():
         for w in expected:w['score']=language.score(w['text'])
         expected=ranked(expected)
         for arm in ['A','B']:
-            o,call=solve(m,ct,f'qual2_top5_{arm}_{n}',arm,cap=60,beam_width=32)
+            o,call=solve(m,ct,f'{tag}_top5_{arm}_{n}',arm,cap=60,beam_width=32)
             assert [w['text']for w in o['witnesses']]==[w['text']for w in expected],(n,arm,o['status'])
             if arm=='A':assert o['status']=='CERTIFIED_TOPK'
             assert all(literal(m,w['text'],w['naming'],w['classmap'])==ct for w in o['witnesses'])
@@ -48,7 +49,7 @@ def main():
         rr=next(z for z in props['rows']if z['recipe']==name);artifact=rr['cases'][0]['artifact'];x=read(ROOT/artifact['path']);m=recipe(name)
         assert x['book']not in language.meta['training_ids']if 'book'in x else True
         for arm in ['A','B']:
-            o,call=solve(m,x['ciphertext'],f'qual2_full_{arm}_{name}',arm,cap=60,beam_width=32,supplied=x['naming'],given_classmap=x['classmap'])
+            o,call=solve(m,x['ciphertext'],f'{tag}_full_{arm}_{name}',arm,cap=60,beam_width=32,supplied=x['naming'],given_classmap=x['classmap'])
             assert o['witnesses']and o['witnesses'][0]['text']==x['plaintext'],(name,arm,o['status'])
             assert literal(m,o['witnesses'][0]['text'],o['witnesses'][0]['naming'],o['witnesses'][0]['classmap'])==x['ciphertext']
             full.append(dict(arm=arm,recipe=name,correct=1027,joined_prose=True,development=artifact,call=call))
