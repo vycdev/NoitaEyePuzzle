@@ -1,0 +1,2226 @@
+{
+  "bytes": 36702062,
+  "commands": [
+    "python scripts/m82_1061_stage0.py",
+    "python scripts/m82_1061_freeze.py",
+    "python scripts/m82_1061_screen.py",
+    "python scripts/m82_1061_sources.py",
+    "clang++ -O3 -std=c++17 scripts/m82_1061_engine.cpp -o <NEW_GENERATED>/engine",
+    "For each model and(17,5)/(83,27),run action_quotient_audit and write KEY_CANONICAL1061 as in the recorded build command.",
+    "python scripts/m82_1061_prepare.py",
+    "python scripts/m82_1061_readability.py",
+    "python scripts/m82_1061_controls.py",
+    "python scripts/m82_1061_campaign.py pilot",
+    "python scripts/m82_1061_check.py",
+    "python scripts/m82_1061_gatefreeze.py",
+    "python scripts/m82_1061_campaign.py gate",
+    "python scripts/m82_1061_check.py",
+    "python scripts/m82_1061_mapcheck.py",
+    "python scripts/m82_1061_recount.py"
+  ],
+  "dependencies": "Python3.12,numpy,ortools,python-sat;clang++17. All were preinstalled; no package installation.",
+  "eye_input_content_reopens": 0,
+  "eye_input_hashes_inherited": 11,
+  "files": [
+    {
+      "bytes": 16950,
+      "path": "results/marathon82_1061_20261105/generated/answers/gate_RAIL3_0.json",
+      "sha256": "257c11a5b5e6a5e9dac9ea8aeccf143e7d43665e9a3f0ae0f2911b1d31cba74a"
+    },
+    {
+      "bytes": 16941,
+      "path": "results/marathon82_1061_20261105/generated/answers/gate_RAIL3_1.json",
+      "sha256": "223a6f22090d76a1911ccbc4aa8eeaf4691a591f4dd2803c457d3f3d7c125ed5"
+    },
+    {
+      "bytes": 16950,
+      "path": "results/marathon82_1061_20261105/generated/answers/gate_RAIL3_2.json",
+      "sha256": "dc5ed9de25ac9d42bb259317caef8896357025b624e162935b32b6d643bd4aec"
+    },
+    {
+      "bytes": 16876,
+      "path": "results/marathon82_1061_20261105/generated/answers/gate_RAIL3_3.json",
+      "sha256": "a1927e8ab6187d46c36e9c514a5f5d303dac73eb56615667a7678dd2e16fcdde"
+    },
+    {
+      "bytes": 16954,
+      "path": "results/marathon82_1061_20261105/generated/answers/gate_SD_SWAP_0.json",
+      "sha256": "24942a68cdf70688e6338b2202a6bc76b8b0e73caf686a868c99205e940003bb"
+    },
+    {
+      "bytes": 16894,
+      "path": "results/marathon82_1061_20261105/generated/answers/gate_SD_SWAP_1.json",
+      "sha256": "be106a2a6ae922b6d8fab56b47f5239666d0c482d50b340a35d63b2e8179d426"
+    },
+    {
+      "bytes": 16976,
+      "path": "results/marathon82_1061_20261105/generated/answers/gate_SD_SWAP_2.json",
+      "sha256": "e3851d368149379ab13dc21ad4915338a8089424080c47cd08fd3fdc14e9f025"
+    },
+    {
+      "bytes": 16850,
+      "path": "results/marathon82_1061_20261105/generated/answers/gate_SD_SWAP_3.json",
+      "sha256": "cb0a59468f81130ca0ec7295c29a8ab5e3781b5372a149d682884b9a057ff4b8"
+    },
+    {
+      "bytes": 16897,
+      "path": "results/marathon82_1061_20261105/generated/answers/pilot_RAIL3_0.json",
+      "sha256": "5faa99750c121b4f522092514d928a32a558bc4b04fb41003dc880ba0c7de16f"
+    },
+    {
+      "bytes": 16932,
+      "path": "results/marathon82_1061_20261105/generated/answers/pilot_RAIL3_1.json",
+      "sha256": "6155cd5a1056a4b480d4944ec7e5c62833819e3481be950fbac03e9943d084b8"
+    },
+    {
+      "bytes": 17014,
+      "path": "results/marathon82_1061_20261105/generated/answers/pilot_RAIL3_2.json",
+      "sha256": "8862fbcb55606f6f8e11744c379db700dfa651c205aa9cfde3d56ca1832f814c"
+    },
+    {
+      "bytes": 16983,
+      "path": "results/marathon82_1061_20261105/generated/answers/pilot_RAIL3_3.json",
+      "sha256": "085113e04182b8bff28d6988a84606e8ae8cd5b157a3cdf34b2ee82961bdbb12"
+    },
+    {
+      "bytes": 16929,
+      "path": "results/marathon82_1061_20261105/generated/answers/pilot_SD_SWAP_0.json",
+      "sha256": "f2a8790010ae24f1acf4c074bd5a7ddfe3487b2c5516c3492ba4882cd02cda9f"
+    },
+    {
+      "bytes": 16916,
+      "path": "results/marathon82_1061_20261105/generated/answers/pilot_SD_SWAP_1.json",
+      "sha256": "4ed311382605057e675399dda3ec9c95635dd140df969f96d0bde2e3f5d4269f"
+    },
+    {
+      "bytes": 16949,
+      "path": "results/marathon82_1061_20261105/generated/answers/pilot_SD_SWAP_2.json",
+      "sha256": "8a977df517be68231e8cc67aff5d0a092fea0a12521c141f03d4b976317f6ee8"
+    },
+    {
+      "bytes": 16959,
+      "path": "results/marathon82_1061_20261105/generated/answers/pilot_SD_SWAP_3.json",
+      "sha256": "695c491090ec6cb5ed0bffced58b47460872d706e73a86b82987eb89e91e4bff"
+    },
+    {
+      "bytes": 134715,
+      "path": "results/marathon82_1061_20261105/generated/books/A27_11.txt",
+      "sha256": "cf464b70263d092b7ac7f27483f43ce076c1cac541e026e3f85f763efce102bb"
+    },
+    {
+      "bytes": 941466,
+      "path": "results/marathon82_1061_20261105/generated/books/A27_60000.txt",
+      "sha256": "ceca0bf1f907ec3524f3b3a6eacbd53258a3e1b6c09a6f1255834b40ca6b53b7"
+    },
+    {
+      "bytes": 521180,
+      "path": "results/marathon82_1061_20261105/generated/books/A27_60001.txt",
+      "sha256": "3c60eaeef7619203234dee47b4f930153d93b126149e02d40f08464526d79bfe"
+    },
+    {
+      "bytes": 31395,
+      "path": "results/marathon82_1061_20261105/generated/books/A27_60002.txt",
+      "sha256": "96e309906dc231a632bd7262429e3c3c601babbc6f2445867a9993036d0e22e0"
+    },
+    {
+      "bytes": 298394,
+      "path": "results/marathon82_1061_20261105/generated/books/A27_60003.txt",
+      "sha256": "253b386456fea7510a824e1bfde47af0e33aa44ff175f141f65c0e65daef7aaa"
+    },
+    {
+      "bytes": 374856,
+      "path": "results/marathon82_1061_20261105/generated/books/A27_60004.txt",
+      "sha256": "b25c08b8ccb4e026c6ee8c0786a940e9c045199f2d974538ece150dfc63b7d31"
+    },
+    {
+      "bytes": 186270,
+      "path": "results/marathon82_1061_20261105/generated/books/A27_60005.txt",
+      "sha256": "7469b72aab9fbf555d833794c23455a2c07689a705dea060fd3572d530dfa8f0"
+    },
+    {
+      "bytes": 133217,
+      "path": "results/marathon82_1061_20261105/generated/books/A27_60006.txt",
+      "sha256": "7e56c25ee75fc55be92fd0ff934533d084d64f4e9f148bbbebb4f72d919c4878"
+    },
+    {
+      "bytes": 575182,
+      "path": "results/marathon82_1061_20261105/generated/books/A27_60007.txt",
+      "sha256": "3130b5c2626e7329b50f6cf2889e2cb68be28730bdcd04d7c831936307a9d3b2"
+    },
+    {
+      "bytes": 366384,
+      "path": "results/marathon82_1061_20261105/generated/books/A27_60008.txt",
+      "sha256": "17ad305eab1183c80d4476b92faec54253210fa1367fb63d37dea2640d132587"
+    },
+    {
+      "bytes": 100097,
+      "path": "results/marathon82_1061_20261105/generated/books/A27_60009.txt",
+      "sha256": "f1dc7cb767e235421c2cb30e08094f12b6b917c3e17295477abb92072e840952"
+    },
+    {
+      "bytes": 326353,
+      "path": "results/marathon82_1061_20261105/generated/books/A27_60010.txt",
+      "sha256": "76e4566963bcddef5f41f35e8199bb86ecb8fcd24ccb47932ef9679396d09ea0"
+    },
+    {
+      "bytes": 60877,
+      "path": "results/marathon82_1061_20261105/generated/books/A27_60011.txt",
+      "sha256": "3f2ccacae5fcbd7b0f9963429ba39dbbdd685cb3d51cd66466f43b6f44e282d6"
+    },
+    {
+      "bytes": 66893,
+      "path": "results/marathon82_1061_20261105/generated/books/A27_60014.txt",
+      "sha256": "a07e68b536cf3ed37ba38a8abb4711c1f76ff5a5414fef162225408a26f6fd05"
+    },
+    {
+      "bytes": 191091,
+      "path": "results/marathon82_1061_20261105/generated/books/A27_60015.txt",
+      "sha256": "137fb22bffdc00704f64a17215c17933c6abec6194f17ae89b1ff68e16a65e3c"
+    },
+    {
+      "bytes": 407508,
+      "path": "results/marathon82_1061_20261105/generated/books/A27_84.txt",
+      "sha256": "882433fd3ac1a3dadbd6a35439ef1829402c32139948f890ebc90c9bdedba91e"
+    },
+    {
+      "bytes": 174311,
+      "path": "results/marathon82_1061_20261105/generated/books/pg11.txt",
+      "sha256": "01b38ea4c710a84bc18d0bd41271a5a1a92b94e97b2812f4dece97d4a694725e"
+    },
+    {
+      "bytes": 1035408,
+      "path": "results/marathon82_1061_20261105/generated/books/pg60000.txt",
+      "sha256": "c08966bd89ec36a3612d2a1c7fee7aca4c4d4caf2d7febc733e9a479c3a7baf8"
+    },
+    {
+      "bytes": 583802,
+      "path": "results/marathon82_1061_20261105/generated/books/pg60001.txt",
+      "sha256": "89cb48cf65381fe8c026f1d3909b18a3be88b97af4dafd96cce4629a90247518"
+    },
+    {
+      "bytes": 60367,
+      "path": "results/marathon82_1061_20261105/generated/books/pg60002.txt",
+      "sha256": "cce6699d6625208b4fa313845f6813b9bc8fd44461eecfbd90c1df560b2a3b6e"
+    },
+    {
+      "bytes": 376068,
+      "path": "results/marathon82_1061_20261105/generated/books/pg60003.txt",
+      "sha256": "ca13ec765c93d7b4a1af2392e4c1415856ad9f0432bccee080091afdc3da9b26"
+    },
+    {
+      "bytes": 424276,
+      "path": "results/marathon82_1061_20261105/generated/books/pg60004.txt",
+      "sha256": "ee38dccf138a53e93ae2cb762d8a2a7ecf376485dea841633f0d0221754536e5"
+    },
+    {
+      "bytes": 220481,
+      "path": "results/marathon82_1061_20261105/generated/books/pg60005.txt",
+      "sha256": "22907090ddc08df9d1ef19ec791b7bceedf2de2736027593cfdbc2bc9a038c67"
+    },
+    {
+      "bytes": 166868,
+      "path": "results/marathon82_1061_20261105/generated/books/pg60006.txt",
+      "sha256": "9f4c5e55e8a6ebf2dc1eca62ef190329caffa8b6aaf092820d89bb4d54c51041"
+    },
+    {
+      "bytes": 700004,
+      "path": "results/marathon82_1061_20261105/generated/books/pg60007.txt",
+      "sha256": "368434c81c51e885dd8214536fcfbdefd9b5c894c1915e62b72ec4d9f8de6022"
+    },
+    {
+      "bytes": 434793,
+      "path": "results/marathon82_1061_20261105/generated/books/pg60008.txt",
+      "sha256": "850d5686956f9e2a13719aa2d37edf09ab17658c0b36e65429e88a6cfd870d15"
+    },
+    {
+      "bytes": 132771,
+      "path": "results/marathon82_1061_20261105/generated/books/pg60009.txt",
+      "sha256": "e696d7df8ac9e859462cc4046b9f400cbbb8807d533a78effe18c78f260eac3a"
+    },
+    {
+      "bytes": 376526,
+      "path": "results/marathon82_1061_20261105/generated/books/pg60010.txt",
+      "sha256": "d6d1cedad83555d14eae28d6e3e282c98c7cd566c1871c5a6290f7d9f8ffe9f8"
+    },
+    {
+      "bytes": 89943,
+      "path": "results/marathon82_1061_20261105/generated/books/pg60011.txt",
+      "sha256": "b047dbefb381ccde0ad87a5d861730ac4c6ffe443f6ab24481b7bc8754506221"
+    },
+    {
+      "bytes": 22430,
+      "path": "results/marathon82_1061_20261105/generated/books/pg60012.txt",
+      "sha256": "2d827b6eacd832a97f7f5b538de8d0f09731bec171bd5a249d81c222d2d6039b"
+    },
+    {
+      "bytes": 26365,
+      "path": "results/marathon82_1061_20261105/generated/books/pg60013.txt",
+      "sha256": "300c6891ba84c4e4a0924792b149f9c43992c0ef81b0e297198dfb44ba0092d4"
+    },
+    {
+      "bytes": 95408,
+      "path": "results/marathon82_1061_20261105/generated/books/pg60014.txt",
+      "sha256": "de435ca9b9b3c3cff4ef5a4bd5ef3ad74b481a69c193aa6207cc4a1cc6c8e00b"
+    },
+    {
+      "bytes": 238512,
+      "path": "results/marathon82_1061_20261105/generated/books/pg60015.txt",
+      "sha256": "74c0a5fd56cbee8fa6cfbd197ff03299eac9c412c9965279d0668cac3de74377"
+    },
+    {
+      "bytes": 448885,
+      "path": "results/marathon82_1061_20261105/generated/books/pg84.txt",
+      "sha256": "2b97b7f8aad508649481d8dd4f6b54f9b965ddb3ba634e9151c815f537b49e42"
+    },
+    {
+      "bytes": 74332,
+      "path": "results/marathon82_1061_20261105/generated/calls.jsonl",
+      "sha256": "57e80923ab35b524e1139afd93a20360cf093b3a444b64a89cd152171aa7b77c"
+    },
+    {
+      "bytes": 6520,
+      "path": "results/marathon82_1061_20261105/generated/controls_initial.py",
+      "sha256": "f6101211d1d43637635aa78da0873d2e18d6fe7a0cafe835d50072aa32db72c4"
+    },
+    {
+      "bytes": 56616,
+      "path": "results/marathon82_1061_20261105/generated/engine",
+      "sha256": "7de74fead4924547a449404c5e58d9bea26cb3b87b5ec2b7b980797fd84d78d8"
+    },
+    {
+      "bytes": 38712,
+      "path": "results/marathon82_1061_20261105/generated/independent",
+      "sha256": "822dc5b42a12a24531757d7a55df2772748edfcc7721b275af7f6466cacb0487"
+    },
+    {
+      "bytes": 43937,
+      "path": "results/marathon82_1061_20261105/generated/independent_calls.jsonl",
+      "sha256": "15da7030097bc0611a244cab13b875cf8fcce17a1d98958ec435416cbad02615"
+    },
+    {
+      "bytes": 3009,
+      "path": "results/marathon82_1061_20261105/generated/inputs/call_development_FOLD4.txt",
+      "sha256": "de198e53fa86db1e8da151e09843b5442d086d3ac8b1a6dfbe7d82bb44b18b32"
+    },
+    {
+      "bytes": 3009,
+      "path": "results/marathon82_1061_20261105/generated/inputs/call_development_RAIL3.txt",
+      "sha256": "a535cab6a1197e5c57a6b852189706ade70cc7619504f3be98b72925959cca42"
+    },
+    {
+      "bytes": 3008,
+      "path": "results/marathon82_1061_20261105/generated/inputs/call_development_SD_SWAP.txt",
+      "sha256": "229bafc79226aa1eea2d1dbb3419001ad9913200e82376adb43948c600a23194"
+    },
+    {
+      "bytes": 2992,
+      "digest_inherited_from_stage5": true,
+      "path": "results/marathon82_1061_20261105/generated/inputs/call_eye_RAIL3_0_null.txt",
+      "sha256": "35f3496b35270dc29310de05ecd7ce93f22c1601014d64547b7d4fc4b01fc08b"
+    },
+    {
+      "bytes": 2992,
+      "digest_inherited_from_stage5": true,
+      "path": "results/marathon82_1061_20261105/generated/inputs/call_eye_RAIL3_1_null.txt",
+      "sha256": "07906fb4021e84c4f6722fd95881a81b065ea43e3b5ecd35547015f7b153028a"
+    },
+    {
+      "bytes": 2992,
+      "digest_inherited_from_stage5": true,
+      "path": "results/marathon82_1061_20261105/generated/inputs/call_eye_RAIL3_2_null.txt",
+      "sha256": "488fb9ec1105ca1f5d5f92ab5369f651a233a9b049b4a774f337ecac40718a05"
+    },
+    {
+      "bytes": 2992,
+      "digest_inherited_from_stage5": true,
+      "path": "results/marathon82_1061_20261105/generated/inputs/call_eye_RAIL3_3_null.txt",
+      "sha256": "11f55a3e5a330eb9a1a43f8ef16cd459d6df6e61d9cdb1f3a2cb108ed2e7bd50"
+    },
+    {
+      "bytes": 2992,
+      "digest_inherited_from_stage5": true,
+      "path": "results/marathon82_1061_20261105/generated/inputs/call_eye_RAIL3_parent.txt",
+      "sha256": "80265f583edf1bab88def4cd277d62afa9657114e305262ef24a7f9d277032a9"
+    },
+    {
+      "bytes": 2992,
+      "digest_inherited_from_stage5": true,
+      "path": "results/marathon82_1061_20261105/generated/inputs/call_eye_SD_SWAP_0_null.txt",
+      "sha256": "9e31e4c6303f54ee891054d652bf4be6a05ae5e4aca41c485fbf280a42512d4e"
+    },
+    {
+      "bytes": 2992,
+      "digest_inherited_from_stage5": true,
+      "path": "results/marathon82_1061_20261105/generated/inputs/call_eye_SD_SWAP_1_null.txt",
+      "sha256": "3feb9da3c81829168df9300b521bdf274f6231aac427c34969763516cd8fa32c"
+    },
+    {
+      "bytes": 2992,
+      "digest_inherited_from_stage5": true,
+      "path": "results/marathon82_1061_20261105/generated/inputs/call_eye_SD_SWAP_2_null.txt",
+      "sha256": "cb82cb708955f123b30dfbe99799250c47d7cad8700f1c41355e01f1edd3d1a8"
+    },
+    {
+      "bytes": 2992,
+      "digest_inherited_from_stage5": true,
+      "path": "results/marathon82_1061_20261105/generated/inputs/call_eye_SD_SWAP_3_null.txt",
+      "sha256": "32c2bb6f27a39b629b806954d1ba1a88af79f87713129f176b0405a0971f973f"
+    },
+    {
+      "bytes": 2992,
+      "digest_inherited_from_stage5": true,
+      "path": "results/marathon82_1061_20261105/generated/inputs/call_eye_SD_SWAP_parent.txt",
+      "sha256": "80265f583edf1bab88def4cd277d62afa9657114e305262ef24a7f9d277032a9"
+    },
+    {
+      "bytes": 17,
+      "path": "results/marathon82_1061_20261105/generated/inputs/call_fault2_FOLD4_1_0.txt",
+      "sha256": "f196d41f9e0a2f193c44488838e5f7bbce8fce71dbe6f74b869e536f4e503341"
+    },
+    {
+      "bytes": 17,
+      "path": "results/marathon82_1061_20261105/generated/inputs/call_fault2_FOLD4_2_0.txt",
+      "sha256": "f196d41f9e0a2f193c44488838e5f7bbce8fce71dbe6f74b869e536f4e503341"
+    },
+    {
+      "bytes": 17,
+      "path": "results/marathon82_1061_20261105/generated/inputs/call_fault2_FOLD4_3_0.txt",
+      "sha256": "f196d41f9e0a2f193c44488838e5f7bbce8fce71dbe6f74b869e536f4e503341"
+    },
+    {
+      "bytes": 18,
+      "path": "results/marathon82_1061_20261105/generated/inputs/call_fault2_FOLD4_3_1.txt",
+      "sha256": "d9841700bbab3664c927e9358ec87a5f134afb11eb479baad1ad0ae50f9f368b"
+    },
+    {
+      "bytes": 17,
+      "path": "results/marathon82_1061_20261105/generated/inputs/call_fault_FOLD4_1_0.txt",
+      "sha256": "f196d41f9e0a2f193c44488838e5f7bbce8fce71dbe6f74b869e536f4e503341"
+    },
+    {
+      "bytes": 18,
+      "path": "results/marathon82_1061_20261105/generated/inputs/call_fault_FOLD4_1_1.txt",
+      "sha256": "d9841700bbab3664c927e9358ec87a5f134afb11eb479baad1ad0ae50f9f368b"
+    },
+    {
+      "bytes": 18,
+      "path": "results/marathon82_1061_20261105/generated/inputs/call_fault_FOLD4_1_10.txt",
+      "sha256": "7af3967dad3a5f6e97d869e83cd7d69a62f2ae4d7362b9463d5d02e905e2edb1"
+    },
+    {
+      "bytes": 20,
+      "path": "results/marathon82_1061_20261105/generated/inputs/call_fault_FOLD4_1_11.txt",
+      "sha256": "de5ff50786d09ad2a3d38210ada48be1fe2e6074c24bc6ac0a93e4dba9fb8481"
+    },
+    {
+      "bytes": 18,
+      "path": "results/marathon82_1061_20261105/generated/inputs/call_fault_FOLD4_1_2.txt",
+      "sha256": "fe51a32ae92d65faeab041b5f383137abd37735f3d007c05f7bf2f518ddd2593"
+    },
+    {
+      "bytes": 18,
+      "path": "results/marathon82_1061_20261105/generated/inputs/call_fault_FOLD4_1_3.txt",
+      "sha256": "5326a2902c137e1ab0df7e108dcc9bd0df47cf8821f460ce82ce199c30992add"
+    },
+    {
+      "bytes": 18,
+      "path": "results/marathon82_1061_20261105/generated/inputs/call_fault_FOLD4_1_4.txt",
+      "sha256": "427d9e0b9efaecac18aa22ffe0d52d5d593c870d6e1e3e56b4c6bb2f01a82487"
+    },
+    {
+      "bytes": 18,
+      "path": "results/marathon82_1061_20261105/generated/inputs/call_fault_FOLD4_1_5.txt",
+      "sha256": "ab2ea07d852bf3280ac5d533bfccbf84c22c2eb947bf4881c88e3153f05bf5ac"
+    },
+    {
+      "bytes": 20,
+      "path": "results/marathon82_1061_20261105/generated/inputs/call_fault_FOLD4_1_6.txt",
+      "sha256": "dc4ba1ba6122a6fc32868387da461c2940151fa1a910a0b573e63e1ba26f3d9c"
+    },
+    {
+      "bytes": 19,
+      "path": "results/marathon82_1061_20261105/generated/inputs/call_fault_FOLD4_1_7.txt",
+      "sha256": "454226f3104e1061c66b223105d14157e5e302cb74ecc2496b1b5f02eb0db2d0"
+    },
+    {
+      "bytes": 18,
+      "path": "results/marathon82_1061_20261105/generated/inputs/call_fault_FOLD4_1_8.txt",
+      "sha256": "b98589c1c20c046c5055ed51cad4a0e50befbaff5073c2429474eb5ab85df20c"
+    },
+    {
+      "bytes": 20,
+      "path": "results/marathon82_1061_20261105/generated/inputs/call_fault_FOLD4_1_9.txt",
+      "sha256": "53dec740f08d36dfe4b8a6c490c99e63d01aee20aa76ae1dea361a1bb4a7cf51"
+    },
+    {
+      "bytes": 17,
+      "path": "results/marathon82_1061_20261105/generated/inputs/call_fault_RAIL3_1_0.txt",
+      "sha256": "9d4f53b6951d8090c4b7a1940461ef0e2c28b088c1dc3e81850974cc3ad7b333"
+    },
+    {
+      "bytes": 17,
+      "path": "results/marathon82_1061_20261105/generated/inputs/call_fault_RAIL3_2_0.txt",
+      "sha256": "9d4f53b6951d8090c4b7a1940461ef0e2c28b088c1dc3e81850974cc3ad7b333"
+    },
+    {
+      "bytes": 17,
+      "path": "results/marathon82_1061_20261105/generated/inputs/call_fault_RAIL3_3_0.txt",
+      "sha256": "9d4f53b6951d8090c4b7a1940461ef0e2c28b088c1dc3e81850974cc3ad7b333"
+    },
+    {
+      "bytes": 16,
+      "path": "results/marathon82_1061_20261105/generated/inputs/call_fault_SD_SWAP_1_0.txt",
+      "sha256": "efa42eec92b6bd0360a8c6836de92da01dbbad28e1d86d04d0b3a899aa82d493"
+    },
+    {
+      "bytes": 16,
+      "path": "results/marathon82_1061_20261105/generated/inputs/call_fault_SD_SWAP_2_0.txt",
+      "sha256": "efa42eec92b6bd0360a8c6836de92da01dbbad28e1d86d04d0b3a899aa82d493"
+    },
+    {
+      "bytes": 16,
+      "path": "results/marathon82_1061_20261105/generated/inputs/call_fault_SD_SWAP_3_0.txt",
+      "sha256": "efa42eec92b6bd0360a8c6836de92da01dbbad28e1d86d04d0b3a899aa82d493"
+    },
+    {
+      "bytes": 3013,
+      "path": "results/marathon82_1061_20261105/generated/inputs/call_gate_RAIL3_0_input.txt",
+      "sha256": "3ef0e3c91dbb816383273a9c527f0fe467e5b00844ca1bd6142a6dc560fcc807"
+    },
+    {
+      "bytes": 3013,
+      "path": "results/marathon82_1061_20261105/generated/inputs/call_gate_RAIL3_0_null.txt",
+      "sha256": "032b538b4771eb4c33d44031bb5c916bfe785ebb3c7d7d3088262966ebe8c03c"
+    },
+    {
+      "bytes": 2997,
+      "path": "results/marathon82_1061_20261105/generated/inputs/call_gate_RAIL3_1_input.txt",
+      "sha256": "abc7bc573d29ef5767cf0ca51d2705cb38e7eb75590d5f53bb88a8037e093f62"
+    },
+    {
+      "bytes": 2997,
+      "path": "results/marathon82_1061_20261105/generated/inputs/call_gate_RAIL3_1_null.txt",
+      "sha256": "4ba760628221625af0ab2a34fb21d36b5c55b4c7e605f7285223b16799b9d303"
+    },
+    {
+      "bytes": 3008,
+      "path": "results/marathon82_1061_20261105/generated/inputs/call_gate_RAIL3_2_input.txt",
+      "sha256": "b9a857d1e2ac82caa6eb91d8bf543a2afc466aeffdeb69b8de44d909211332f0"
+    },
+    {
+      "bytes": 3008,
+      "path": "results/marathon82_1061_20261105/generated/inputs/call_gate_RAIL3_2_null.txt",
+      "sha256": "6d0b5d1a163675efd0631ba7fcb07f4e1ffff4fb39d374dcc6668df2e7bbe6e1"
+    },
+    {
+      "bytes": 2993,
+      "path": "results/marathon82_1061_20261105/generated/inputs/call_gate_RAIL3_3_input.txt",
+      "sha256": "fe6057829cecac6d5d112005198d0b3a3f62944bb15145c7edbc1f78b0b350ac"
+    },
+    {
+      "bytes": 2993,
+      "path": "results/marathon82_1061_20261105/generated/inputs/call_gate_RAIL3_3_null.txt",
+      "sha256": "ca96603393d65018861c32aa9130e44defea539ba5f1890a99c582a7420d827f"
+    },
+    {
+      "bytes": 3000,
+      "path": "results/marathon82_1061_20261105/generated/inputs/call_gate_SD_SWAP_0_input.txt",
+      "sha256": "813cd9becc30ff103d9b50f6620a486db85716acd6a2c9a5cf661d6c7f600c4a"
+    },
+    {
+      "bytes": 3000,
+      "path": "results/marathon82_1061_20261105/generated/inputs/call_gate_SD_SWAP_0_null.txt",
+      "sha256": "d66e794538a7e6970cb0084455406883a6f1a44ade0f2bec50a77f6134ae008c"
+    },
+    {
+      "bytes": 3006,
+      "path": "results/marathon82_1061_20261105/generated/inputs/call_gate_SD_SWAP_1_input.txt",
+      "sha256": "16725c606bc44177900e840390bd9c5ca7a5e37bbddace8b7aaa35d68c2c1e30"
+    },
+    {
+      "bytes": 3006,
+      "path": "results/marathon82_1061_20261105/generated/inputs/call_gate_SD_SWAP_1_null.txt",
+      "sha256": "71c84b3a65a98727592cd527ab69b0d8127da79b85d768c4dbb0aaf71dd52993"
+    },
+    {
+      "bytes": 3006,
+      "path": "results/marathon82_1061_20261105/generated/inputs/call_gate_SD_SWAP_2_input.txt",
+      "sha256": "a3772815155a9f4ca3c57cb3aaeb382f8c0bbb3158700b36af328fdff69ac2d1"
+    },
+    {
+      "bytes": 3006,
+      "path": "results/marathon82_1061_20261105/generated/inputs/call_gate_SD_SWAP_2_null.txt",
+      "sha256": "5e7c1ad0bcbe981e194f0c2c54f166cd0eea39d25eda01de9289cecc24c245ea"
+    },
+    {
+      "bytes": 2987,
+      "path": "results/marathon82_1061_20261105/generated/inputs/call_gate_SD_SWAP_3_input.txt",
+      "sha256": "1fbb3d6bec56ddb18efd3aa92265fa35e53201d2a787e86702b2cf4fd965d955"
+    },
+    {
+      "bytes": 2987,
+      "path": "results/marathon82_1061_20261105/generated/inputs/call_gate_SD_SWAP_3_null.txt",
+      "sha256": "b150e7966629a2de8fc9935f56c1d6e743cd0c07009d0133cfccedf976f59b1b"
+    },
+    {
+      "bytes": 2967,
+      "path": "results/marathon82_1061_20261105/generated/inputs/call_pilot_RAIL3_0_input.txt",
+      "sha256": "561e2d6b3a957afe500fbdc65da3362f81440690054082b505391f14acb811f0"
+    },
+    {
+      "bytes": 2967,
+      "path": "results/marathon82_1061_20261105/generated/inputs/call_pilot_RAIL3_0_null.txt",
+      "sha256": "20ccac7326332b0ec10114c528e925550739f6ca603c2d475a6f413421256898"
+    },
+    {
+      "bytes": 2988,
+      "path": "results/marathon82_1061_20261105/generated/inputs/call_pilot_RAIL3_1_input.txt",
+      "sha256": "09fa2eddfea9db43e0e2589cb098bfbba1fe1d5ab8e931de602be28a053bdafd"
+    },
+    {
+      "bytes": 2988,
+      "path": "results/marathon82_1061_20261105/generated/inputs/call_pilot_RAIL3_1_null.txt",
+      "sha256": "fee02c777add486c76c2e6f6720fe3d03a0f9b066fc778955c2526643d438c9d"
+    },
+    {
+      "bytes": 2982,
+      "path": "results/marathon82_1061_20261105/generated/inputs/call_pilot_RAIL3_2_input.txt",
+      "sha256": "45c3a313a2e1ddea131e882ba22ae421cabf0f35a68b82d2077350e020daddd1"
+    },
+    {
+      "bytes": 2982,
+      "path": "results/marathon82_1061_20261105/generated/inputs/call_pilot_RAIL3_2_null.txt",
+      "sha256": "be718b0972e3dcdc701681f4917b3665879d880cd41698a3eca020b864362ce6"
+    },
+    {
+      "bytes": 3003,
+      "path": "results/marathon82_1061_20261105/generated/inputs/call_pilot_RAIL3_3_input.txt",
+      "sha256": "2ccb23965efcbf4db57614430a1ca68c5af5ccafd3fe2a246d6dd62c740d62bb"
+    },
+    {
+      "bytes": 3003,
+      "path": "results/marathon82_1061_20261105/generated/inputs/call_pilot_RAIL3_3_null.txt",
+      "sha256": "3475bcd5c82ed5f386d35e987fe026ed6a8cecbf9563e807571d3c706586f575"
+    },
+    {
+      "bytes": 3007,
+      "path": "results/marathon82_1061_20261105/generated/inputs/call_pilot_SD_SWAP_0_input.txt",
+      "sha256": "c07caaa13aea4bb9be1455361a696c2cb905c79f2d3f956160d92f0f1635c5c6"
+    },
+    {
+      "bytes": 3007,
+      "path": "results/marathon82_1061_20261105/generated/inputs/call_pilot_SD_SWAP_0_null.txt",
+      "sha256": "ec4efdb53fbf961aeef13fd72202f4906653b0e58e9da6f133734f612a5bab5b"
+    },
+    {
+      "bytes": 3007,
+      "path": "results/marathon82_1061_20261105/generated/inputs/call_pilot_SD_SWAP_1_input.txt",
+      "sha256": "b87ecea571bacaeaa3935d8d92819bd2ede50e42c6d9e978921073afb436eced"
+    },
+    {
+      "bytes": 3007,
+      "path": "results/marathon82_1061_20261105/generated/inputs/call_pilot_SD_SWAP_1_null.txt",
+      "sha256": "bc0cc0930fde11cf51b32ef27abd7e4200f9be6da338c980633aa032b52a2e66"
+    },
+    {
+      "bytes": 2980,
+      "path": "results/marathon82_1061_20261105/generated/inputs/call_pilot_SD_SWAP_2_input.txt",
+      "sha256": "bcc7389e6c10bc95ebf410fe77d221c6c824b2bbd6bade01ff1e50a362b630f8"
+    },
+    {
+      "bytes": 2980,
+      "path": "results/marathon82_1061_20261105/generated/inputs/call_pilot_SD_SWAP_2_null.txt",
+      "sha256": "603a834d66a74b0327bd0c4756da6f11849868df96c58ac7f1cf77ddef7e5930"
+    },
+    {
+      "bytes": 2978,
+      "path": "results/marathon82_1061_20261105/generated/inputs/call_pilot_SD_SWAP_3_input.txt",
+      "sha256": "d7748ae8702e6e9e40dc3fcc2802f9e23860e146671023415fe550cfcf2f3d36"
+    },
+    {
+      "bytes": 2978,
+      "path": "results/marathon82_1061_20261105/generated/inputs/call_pilot_SD_SWAP_3_null.txt",
+      "sha256": "4670caa3c17bf35285d1454c4bb937d813c2eb20489ebd4e0cd7df3851ed093d"
+    },
+    {
+      "bytes": 17,
+      "path": "results/marathon82_1061_20261105/generated/inputs/call_tiny2_FOLD4_0.txt",
+      "sha256": "f196d41f9e0a2f193c44488838e5f7bbce8fce71dbe6f74b869e536f4e503341"
+    },
+    {
+      "bytes": 18,
+      "path": "results/marathon82_1061_20261105/generated/inputs/call_tiny2_FOLD4_1.txt",
+      "sha256": "d9841700bbab3664c927e9358ec87a5f134afb11eb479baad1ad0ae50f9f368b"
+    },
+    {
+      "bytes": 18,
+      "path": "results/marathon82_1061_20261105/generated/inputs/call_tiny2_FOLD4_10.txt",
+      "sha256": "7af3967dad3a5f6e97d869e83cd7d69a62f2ae4d7362b9463d5d02e905e2edb1"
+    },
+    {
+      "bytes": 20,
+      "path": "results/marathon82_1061_20261105/generated/inputs/call_tiny2_FOLD4_11.txt",
+      "sha256": "de5ff50786d09ad2a3d38210ada48be1fe2e6074c24bc6ac0a93e4dba9fb8481"
+    },
+    {
+      "bytes": 18,
+      "path": "results/marathon82_1061_20261105/generated/inputs/call_tiny2_FOLD4_2.txt",
+      "sha256": "fe51a32ae92d65faeab041b5f383137abd37735f3d007c05f7bf2f518ddd2593"
+    },
+    {
+      "bytes": 18,
+      "path": "results/marathon82_1061_20261105/generated/inputs/call_tiny2_FOLD4_3.txt",
+      "sha256": "5326a2902c137e1ab0df7e108dcc9bd0df47cf8821f460ce82ce199c30992add"
+    },
+    {
+      "bytes": 18,
+      "path": "results/marathon82_1061_20261105/generated/inputs/call_tiny2_FOLD4_4.txt",
+      "sha256": "427d9e0b9efaecac18aa22ffe0d52d5d593c870d6e1e3e56b4c6bb2f01a82487"
+    },
+    {
+      "bytes": 18,
+      "path": "results/marathon82_1061_20261105/generated/inputs/call_tiny2_FOLD4_5.txt",
+      "sha256": "ab2ea07d852bf3280ac5d533bfccbf84c22c2eb947bf4881c88e3153f05bf5ac"
+    },
+    {
+      "bytes": 20,
+      "path": "results/marathon82_1061_20261105/generated/inputs/call_tiny2_FOLD4_6.txt",
+      "sha256": "dc4ba1ba6122a6fc32868387da461c2940151fa1a910a0b573e63e1ba26f3d9c"
+    },
+    {
+      "bytes": 19,
+      "path": "results/marathon82_1061_20261105/generated/inputs/call_tiny2_FOLD4_7.txt",
+      "sha256": "454226f3104e1061c66b223105d14157e5e302cb74ecc2496b1b5f02eb0db2d0"
+    },
+    {
+      "bytes": 18,
+      "path": "results/marathon82_1061_20261105/generated/inputs/call_tiny2_FOLD4_8.txt",
+      "sha256": "b98589c1c20c046c5055ed51cad4a0e50befbaff5073c2429474eb5ab85df20c"
+    },
+    {
+      "bytes": 20,
+      "path": "results/marathon82_1061_20261105/generated/inputs/call_tiny2_FOLD4_9.txt",
+      "sha256": "53dec740f08d36dfe4b8a6c490c99e63d01aee20aa76ae1dea361a1bb4a7cf51"
+    },
+    {
+      "bytes": 17,
+      "path": "results/marathon82_1061_20261105/generated/inputs/call_tiny_FOLD4_0.txt",
+      "sha256": "f196d41f9e0a2f193c44488838e5f7bbce8fce71dbe6f74b869e536f4e503341"
+    },
+    {
+      "bytes": 18,
+      "path": "results/marathon82_1061_20261105/generated/inputs/call_tiny_FOLD4_1.txt",
+      "sha256": "d9841700bbab3664c927e9358ec87a5f134afb11eb479baad1ad0ae50f9f368b"
+    },
+    {
+      "bytes": 18,
+      "path": "results/marathon82_1061_20261105/generated/inputs/call_tiny_FOLD4_10.txt",
+      "sha256": "7af3967dad3a5f6e97d869e83cd7d69a62f2ae4d7362b9463d5d02e905e2edb1"
+    },
+    {
+      "bytes": 20,
+      "path": "results/marathon82_1061_20261105/generated/inputs/call_tiny_FOLD4_11.txt",
+      "sha256": "de5ff50786d09ad2a3d38210ada48be1fe2e6074c24bc6ac0a93e4dba9fb8481"
+    },
+    {
+      "bytes": 18,
+      "path": "results/marathon82_1061_20261105/generated/inputs/call_tiny_FOLD4_2.txt",
+      "sha256": "fe51a32ae92d65faeab041b5f383137abd37735f3d007c05f7bf2f518ddd2593"
+    },
+    {
+      "bytes": 18,
+      "path": "results/marathon82_1061_20261105/generated/inputs/call_tiny_FOLD4_3.txt",
+      "sha256": "5326a2902c137e1ab0df7e108dcc9bd0df47cf8821f460ce82ce199c30992add"
+    },
+    {
+      "bytes": 18,
+      "path": "results/marathon82_1061_20261105/generated/inputs/call_tiny_FOLD4_4.txt",
+      "sha256": "427d9e0b9efaecac18aa22ffe0d52d5d593c870d6e1e3e56b4c6bb2f01a82487"
+    },
+    {
+      "bytes": 18,
+      "path": "results/marathon82_1061_20261105/generated/inputs/call_tiny_FOLD4_5.txt",
+      "sha256": "ab2ea07d852bf3280ac5d533bfccbf84c22c2eb947bf4881c88e3153f05bf5ac"
+    },
+    {
+      "bytes": 20,
+      "path": "results/marathon82_1061_20261105/generated/inputs/call_tiny_FOLD4_6.txt",
+      "sha256": "dc4ba1ba6122a6fc32868387da461c2940151fa1a910a0b573e63e1ba26f3d9c"
+    },
+    {
+      "bytes": 19,
+      "path": "results/marathon82_1061_20261105/generated/inputs/call_tiny_FOLD4_7.txt",
+      "sha256": "454226f3104e1061c66b223105d14157e5e302cb74ecc2496b1b5f02eb0db2d0"
+    },
+    {
+      "bytes": 18,
+      "path": "results/marathon82_1061_20261105/generated/inputs/call_tiny_FOLD4_8.txt",
+      "sha256": "b98589c1c20c046c5055ed51cad4a0e50befbaff5073c2429474eb5ab85df20c"
+    },
+    {
+      "bytes": 20,
+      "path": "results/marathon82_1061_20261105/generated/inputs/call_tiny_FOLD4_9.txt",
+      "sha256": "53dec740f08d36dfe4b8a6c490c99e63d01aee20aa76ae1dea361a1bb4a7cf51"
+    },
+    {
+      "bytes": 17,
+      "path": "results/marathon82_1061_20261105/generated/inputs/call_tiny_RAIL3_0.txt",
+      "sha256": "9d4f53b6951d8090c4b7a1940461ef0e2c28b088c1dc3e81850974cc3ad7b333"
+    },
+    {
+      "bytes": 16,
+      "path": "results/marathon82_1061_20261105/generated/inputs/call_tiny_RAIL3_1.txt",
+      "sha256": "94f1cbee442e2de545dbebc8c0a64a7c6f4f01481b32bcde1e59dbb3800d7384"
+    },
+    {
+      "bytes": 19,
+      "path": "results/marathon82_1061_20261105/generated/inputs/call_tiny_RAIL3_10.txt",
+      "sha256": "999a9c9881328bcd01d74244cf72b4005fc3b4e3a49d021eeb2ababeccb0bc69"
+    },
+    {
+      "bytes": 17,
+      "path": "results/marathon82_1061_20261105/generated/inputs/call_tiny_RAIL3_11.txt",
+      "sha256": "fcc06309e85a07aaf8dab46558e672ea8843ba12bb94789b78a7950afb39d778"
+    },
+    {
+      "bytes": 17,
+      "path": "results/marathon82_1061_20261105/generated/inputs/call_tiny_RAIL3_2.txt",
+      "sha256": "c4411c2d694cb2eb1bff6e0ab72f4d7bb8215e7a4fd6f25a5eac2fc7eb2658ba"
+    },
+    {
+      "bytes": 17,
+      "path": "results/marathon82_1061_20261105/generated/inputs/call_tiny_RAIL3_3.txt",
+      "sha256": "ba75e4640144d7f694fdde3c50f47a37692a06599c6a48ac2ce79b9f53b19ede"
+    },
+    {
+      "bytes": 18,
+      "path": "results/marathon82_1061_20261105/generated/inputs/call_tiny_RAIL3_4.txt",
+      "sha256": "555849cd63904f44a25c9f2e721c48db0eff0cdf1368f86975fc5a611c91d6ca"
+    },
+    {
+      "bytes": 16,
+      "path": "results/marathon82_1061_20261105/generated/inputs/call_tiny_RAIL3_5.txt",
+      "sha256": "84182c0dbf57ab9790bc05055bed28dc9843bed7912703ef6879b79d9c52052e"
+    },
+    {
+      "bytes": 19,
+      "path": "results/marathon82_1061_20261105/generated/inputs/call_tiny_RAIL3_6.txt",
+      "sha256": "094a21112e46546347456a7ee72918f694e469c8ca295752ac4245eb0d781f75"
+    },
+    {
+      "bytes": 20,
+      "path": "results/marathon82_1061_20261105/generated/inputs/call_tiny_RAIL3_7.txt",
+      "sha256": "a1c713acfd53b1021bbfc48e6f78c9dfb7a3f4e09890a91854035b92e475164e"
+    },
+    {
+      "bytes": 19,
+      "path": "results/marathon82_1061_20261105/generated/inputs/call_tiny_RAIL3_8.txt",
+      "sha256": "71558b3e6c05ea4638bab4bb42fffcf8557810dcdcd739faeb78f66e64304c28"
+    },
+    {
+      "bytes": 19,
+      "path": "results/marathon82_1061_20261105/generated/inputs/call_tiny_RAIL3_9.txt",
+      "sha256": "e26bd57144ff7d76d2d0b8aa90c6e3da8e48cf74f3711c2d1f71ab79e0e0ec84"
+    },
+    {
+      "bytes": 16,
+      "path": "results/marathon82_1061_20261105/generated/inputs/call_tiny_SD_SWAP_0.txt",
+      "sha256": "efa42eec92b6bd0360a8c6836de92da01dbbad28e1d86d04d0b3a899aa82d493"
+    },
+    {
+      "bytes": 19,
+      "path": "results/marathon82_1061_20261105/generated/inputs/call_tiny_SD_SWAP_1.txt",
+      "sha256": "95b4273201675e7b3793cbe9d29987bbbf88d0f57ed9f428146e850a66d7520a"
+    },
+    {
+      "bytes": 18,
+      "path": "results/marathon82_1061_20261105/generated/inputs/call_tiny_SD_SWAP_10.txt",
+      "sha256": "7e21771bd6b59c8d00a1bcddd4db3e2ce094d8653179a1d335c8804c17b4699f"
+    },
+    {
+      "bytes": 19,
+      "path": "results/marathon82_1061_20261105/generated/inputs/call_tiny_SD_SWAP_11.txt",
+      "sha256": "7017645945c7f3bc9c86d41a6875907b5cc5154045add234326d801984da5025"
+    },
+    {
+      "bytes": 19,
+      "path": "results/marathon82_1061_20261105/generated/inputs/call_tiny_SD_SWAP_2.txt",
+      "sha256": "db6afdd1f37e1bd3d7f92941756ccc3f42c2f840422c9b3aa2309a26d283178c"
+    },
+    {
+      "bytes": 18,
+      "path": "results/marathon82_1061_20261105/generated/inputs/call_tiny_SD_SWAP_3.txt",
+      "sha256": "a9c64dddf5cf69b65a8507b9018f6bcc80b55f4887f8625fa5daf037d20aaa22"
+    },
+    {
+      "bytes": 17,
+      "path": "results/marathon82_1061_20261105/generated/inputs/call_tiny_SD_SWAP_4.txt",
+      "sha256": "152411df1ba4edf033dd78156849d9f5e88073e9db61a61207b243f36ad61717"
+    },
+    {
+      "bytes": 19,
+      "path": "results/marathon82_1061_20261105/generated/inputs/call_tiny_SD_SWAP_5.txt",
+      "sha256": "d8c6281baadd544ffd62539ccbb9e354f600338c5b684d3c7a613524b30e4410"
+    },
+    {
+      "bytes": 17,
+      "path": "results/marathon82_1061_20261105/generated/inputs/call_tiny_SD_SWAP_6.txt",
+      "sha256": "f7f40de5e44dc483b11f073cf6a7b0563b310aaa53a9b88ff559407d83d2153e"
+    },
+    {
+      "bytes": 20,
+      "path": "results/marathon82_1061_20261105/generated/inputs/call_tiny_SD_SWAP_7.txt",
+      "sha256": "6c1d9886865de2841eccb00b07e88e20be6f368ab0b53891c36719bac46b69c4"
+    },
+    {
+      "bytes": 17,
+      "path": "results/marathon82_1061_20261105/generated/inputs/call_tiny_SD_SWAP_8.txt",
+      "sha256": "ad905938de44e16d95773b122646bfee638a8b9773c4e47ab0fe609e84e89787"
+    },
+    {
+      "bytes": 17,
+      "path": "results/marathon82_1061_20261105/generated/inputs/call_tiny_SD_SWAP_9.txt",
+      "sha256": "4467de0cc9710179a6f99786d521acbe80cf753fef8fd717ff6ec1953eae4c55"
+    },
+    {
+      "bytes": 3009,
+      "path": "results/marathon82_1061_20261105/generated/inputs/call_truth_FOLD4_0.txt",
+      "sha256": "de198e53fa86db1e8da151e09843b5442d086d3ac8b1a6dfbe7d82bb44b18b32"
+    },
+    {
+      "bytes": 2996,
+      "path": "results/marathon82_1061_20261105/generated/inputs/call_truth_FOLD4_1.txt",
+      "sha256": "2cb305eebfca78756ece259263ae9b5a043f93801b405f62f4df6a0610f3bd8b"
+    },
+    {
+      "bytes": 3018,
+      "path": "results/marathon82_1061_20261105/generated/inputs/call_truth_FOLD4_2.txt",
+      "sha256": "4876a43b199361da54e92f762b7bae964b4e83e5433d5e2f99ddf612c002ee91"
+    },
+    {
+      "bytes": 2999,
+      "path": "results/marathon82_1061_20261105/generated/inputs/call_truth_FOLD4_3.txt",
+      "sha256": "d8de1d26d25ff03a079f9a7a8c762416115c53c803414da35f94ccb2c2ff37b3"
+    },
+    {
+      "bytes": 3009,
+      "path": "results/marathon82_1061_20261105/generated/inputs/call_truth_RAIL3_0.txt",
+      "sha256": "a535cab6a1197e5c57a6b852189706ade70cc7619504f3be98b72925959cca42"
+    },
+    {
+      "bytes": 2969,
+      "path": "results/marathon82_1061_20261105/generated/inputs/call_truth_RAIL3_1.txt",
+      "sha256": "5f18ea8013c5a2990b36dee785d9b422789049c5ebb2d00b752db92d406ba63e"
+    },
+    {
+      "bytes": 2993,
+      "path": "results/marathon82_1061_20261105/generated/inputs/call_truth_RAIL3_2.txt",
+      "sha256": "454c66967275c1b72adb1b71af2fb1553b115eff393ba8e1978d7f73c0eb6045"
+    },
+    {
+      "bytes": 3000,
+      "path": "results/marathon82_1061_20261105/generated/inputs/call_truth_RAIL3_3.txt",
+      "sha256": "92dbebb77fbd78ded27d75bd922d88f346564d8d4d0aaa3ba5f90bec59711cb2"
+    },
+    {
+      "bytes": 3008,
+      "path": "results/marathon82_1061_20261105/generated/inputs/call_truth_SD_SWAP_0.txt",
+      "sha256": "229bafc79226aa1eea2d1dbb3419001ad9913200e82376adb43948c600a23194"
+    },
+    {
+      "bytes": 3004,
+      "path": "results/marathon82_1061_20261105/generated/inputs/call_truth_SD_SWAP_1.txt",
+      "sha256": "667aaa14b3ee8efdb63d87b4b239dda08ddf7e51068173df52f48288bb8225af"
+    },
+    {
+      "bytes": 2998,
+      "path": "results/marathon82_1061_20261105/generated/inputs/call_truth_SD_SWAP_2.txt",
+      "sha256": "3129268016c782e3b008bc739dbf45b7f181976bb10225fb644db823d70f81ec"
+    },
+    {
+      "bytes": 2993,
+      "path": "results/marathon82_1061_20261105/generated/inputs/call_truth_SD_SWAP_3.txt",
+      "sha256": "7887639c746425ef76a2bdb8ddba743eb9f316c940df85c197c0ad5c29ad38db"
+    },
+    {
+      "bytes": 10277,
+      "digest_inherited_from_stage5": true,
+      "path": "results/marathon82_1061_20261105/generated/inputs/eye_frozen.json",
+      "sha256": "92163ee334b3dc0d2becc9c2cf2c6b6261235b475ce31744ffa7c3132d64d94f"
+    },
+    {
+      "bytes": 10298,
+      "path": "results/marathon82_1061_20261105/generated/inputs/gate_RAIL3_0.json",
+      "sha256": "7974057d04d940e27eefd71a9e79abf1ac9cf49e478a658bd02c9b0de870b003"
+    },
+    {
+      "bytes": 10298,
+      "path": "results/marathon82_1061_20261105/generated/inputs/gate_RAIL3_0_null.json",
+      "sha256": "b00fa9190b201727bb0cee7d5cae752da384d00a52ddfd652ca9773cd5084970"
+    },
+    {
+      "bytes": 10282,
+      "path": "results/marathon82_1061_20261105/generated/inputs/gate_RAIL3_1.json",
+      "sha256": "f43eeccd929a7cb84240a05d92c131bb8a0c036d550b38861a9dbdb4cdf96621"
+    },
+    {
+      "bytes": 10282,
+      "path": "results/marathon82_1061_20261105/generated/inputs/gate_RAIL3_1_null.json",
+      "sha256": "b780302da533c2b9c2cb7438b2c0bc15a2c2a8b6dfe5e2be04f257a54148a925"
+    },
+    {
+      "bytes": 10293,
+      "path": "results/marathon82_1061_20261105/generated/inputs/gate_RAIL3_2.json",
+      "sha256": "6e9e960e3aabca43fa2a5f24f9de3af3d6b67942f829964a4b49cc525aac7d86"
+    },
+    {
+      "bytes": 10293,
+      "path": "results/marathon82_1061_20261105/generated/inputs/gate_RAIL3_2_null.json",
+      "sha256": "db691b125b0fc34ecb94f590fafea041cef8433ff7272a8733fed008f89bfb2e"
+    },
+    {
+      "bytes": 10278,
+      "path": "results/marathon82_1061_20261105/generated/inputs/gate_RAIL3_3.json",
+      "sha256": "aec970a1384297cc64ce4f91328f9c0b3184910c10f415b77b80b1affab0aca7"
+    },
+    {
+      "bytes": 10278,
+      "path": "results/marathon82_1061_20261105/generated/inputs/gate_RAIL3_3_null.json",
+      "sha256": "ad0da2596f61fc9b91efc8e52bcd524c49cc7f2fd71213cf80ea1701c5b2f7e2"
+    },
+    {
+      "bytes": 10285,
+      "path": "results/marathon82_1061_20261105/generated/inputs/gate_SD_SWAP_0.json",
+      "sha256": "0c58c4a44253b883a063ae3265c96eaf2071a027a32f7b5e71cc72364a1906c8"
+    },
+    {
+      "bytes": 10285,
+      "path": "results/marathon82_1061_20261105/generated/inputs/gate_SD_SWAP_0_null.json",
+      "sha256": "e452ef0c458d0b93836ab0499b5d4f3d9c0ef6c360a0b630ae92c7b85c87a399"
+    },
+    {
+      "bytes": 10291,
+      "path": "results/marathon82_1061_20261105/generated/inputs/gate_SD_SWAP_1.json",
+      "sha256": "799d6214c1090a8a2227b05e063fae8c01a887ead3408d83ee3b71cb0c6ab672"
+    },
+    {
+      "bytes": 10291,
+      "path": "results/marathon82_1061_20261105/generated/inputs/gate_SD_SWAP_1_null.json",
+      "sha256": "68e33fe35160b8a8370702a111318de39d11ef98cbb06ef17c368e170f1812ca"
+    },
+    {
+      "bytes": 10291,
+      "path": "results/marathon82_1061_20261105/generated/inputs/gate_SD_SWAP_2.json",
+      "sha256": "4e451cf38cad784cc767b20641383097df3f9f41aaeb08f6bfe208ccb8203725"
+    },
+    {
+      "bytes": 10291,
+      "path": "results/marathon82_1061_20261105/generated/inputs/gate_SD_SWAP_2_null.json",
+      "sha256": "41466b52650eaed6006a746617a0654d42bebf605d31cbd1950e4656b4890d19"
+    },
+    {
+      "bytes": 10272,
+      "path": "results/marathon82_1061_20261105/generated/inputs/gate_SD_SWAP_3.json",
+      "sha256": "25c4ff66e6149ee21430ac89fee166833c9e7a68257b4fdd9b04b0cc91907448"
+    },
+    {
+      "bytes": 10272,
+      "path": "results/marathon82_1061_20261105/generated/inputs/gate_SD_SWAP_3_null.json",
+      "sha256": "e5f65bbc83c2069c0081e69dd9df48dfa029a9c802dc9a3b82bc0608a8d6ebbd"
+    },
+    {
+      "bytes": 5547403,
+      "path": "results/marathon82_1061_20261105/generated/inputs/partition_3.cnf",
+      "sha256": "c212922ed12c8d89a342127b19096588bfbe4dd1f0829170f54f9f522fe512ae"
+    },
+    {
+      "bytes": 7940367,
+      "path": "results/marathon82_1061_20261105/generated/inputs/partition_9.cnf",
+      "sha256": "123dd0922a7240935493aa0701174cf3817594d28e9c3463142d1e8386e58d5d"
+    },
+    {
+      "bytes": 10252,
+      "path": "results/marathon82_1061_20261105/generated/inputs/pilot_RAIL3_0.json",
+      "sha256": "48decfb7c6ecd7218750345e37cc3bfa21d1aa4a8ac526e9808f93bab42284e5"
+    },
+    {
+      "bytes": 10252,
+      "path": "results/marathon82_1061_20261105/generated/inputs/pilot_RAIL3_0_null.json",
+      "sha256": "c320d18f74b35babdd9ebf3d6e56f6c184dd1504a7c52e7917c870264ff25483"
+    },
+    {
+      "bytes": 10273,
+      "path": "results/marathon82_1061_20261105/generated/inputs/pilot_RAIL3_1.json",
+      "sha256": "34720018456af6898195bbd631c7426b18aefdbe2fb02dad7002a44be9079e68"
+    },
+    {
+      "bytes": 10273,
+      "path": "results/marathon82_1061_20261105/generated/inputs/pilot_RAIL3_1_null.json",
+      "sha256": "c116995f16e3b8b31395776291cb182af4425b49ec33fea2b3cbd5fffb4cca0f"
+    },
+    {
+      "bytes": 10267,
+      "path": "results/marathon82_1061_20261105/generated/inputs/pilot_RAIL3_2.json",
+      "sha256": "13d295047283ce22f758653ac6e53463ae40c0b76419c202ae60684d0d607d9b"
+    },
+    {
+      "bytes": 10267,
+      "path": "results/marathon82_1061_20261105/generated/inputs/pilot_RAIL3_2_null.json",
+      "sha256": "2963fba98ece774a0e0900ffdefe7523311e45afd768cd53fe8c8f506960c459"
+    },
+    {
+      "bytes": 10288,
+      "path": "results/marathon82_1061_20261105/generated/inputs/pilot_RAIL3_3.json",
+      "sha256": "8e987e0ea70ed75e9acbc356f59956f54c3b254dcdbcc7c4808923cbd214377e"
+    },
+    {
+      "bytes": 10288,
+      "path": "results/marathon82_1061_20261105/generated/inputs/pilot_RAIL3_3_null.json",
+      "sha256": "7e6520eb49e80078d82c9524e0e6f3469b43cbccec22af7da2bfb96607f38947"
+    },
+    {
+      "bytes": 10292,
+      "path": "results/marathon82_1061_20261105/generated/inputs/pilot_SD_SWAP_0.json",
+      "sha256": "0f7a396ba4753108a2483d6a778d6eb0db1a2ce82faf0fc89fa5d533e161d3fc"
+    },
+    {
+      "bytes": 10292,
+      "path": "results/marathon82_1061_20261105/generated/inputs/pilot_SD_SWAP_0_null.json",
+      "sha256": "f6a7e5567e3095cc02023751ffbb9864b6616d15358d5ea72b0a147be50167d4"
+    },
+    {
+      "bytes": 10292,
+      "path": "results/marathon82_1061_20261105/generated/inputs/pilot_SD_SWAP_1.json",
+      "sha256": "cdeee1d4278e97768c2b8e180b2dfbbe9caba2fb5047f4673879c09ad1326f90"
+    },
+    {
+      "bytes": 10292,
+      "path": "results/marathon82_1061_20261105/generated/inputs/pilot_SD_SWAP_1_null.json",
+      "sha256": "e84607744d77181577168f80cf5677cf6ae370c158d85cbb8382fcdd83700ffd"
+    },
+    {
+      "bytes": 10265,
+      "path": "results/marathon82_1061_20261105/generated/inputs/pilot_SD_SWAP_2.json",
+      "sha256": "a418cd653e1bc0c42ed551d4d137f0792d394e31a76f789d6c33c1d08d471261"
+    },
+    {
+      "bytes": 10265,
+      "path": "results/marathon82_1061_20261105/generated/inputs/pilot_SD_SWAP_2_null.json",
+      "sha256": "c3f88b2096205754268d74633701406b3e0de80ed03e5607702a2fba24fc9ac4"
+    },
+    {
+      "bytes": 10263,
+      "path": "results/marathon82_1061_20261105/generated/inputs/pilot_SD_SWAP_3.json",
+      "sha256": "5ecf0a9d6550a18fce4793c416792e126e4e48116dc10028a953342c80895823"
+    },
+    {
+      "bytes": 10263,
+      "path": "results/marathon82_1061_20261105/generated/inputs/pilot_SD_SWAP_3_null.json",
+      "sha256": "6ebb1264575c636ff0cc4fae85c0eca99a2e5d3463b864324d4abd55a16c28c6"
+    },
+    {
+      "bytes": 20465,
+      "path": "results/marathon82_1061_20261105/generated/inputs/stage1_maps.json",
+      "sha256": "20e1eda4a528d502227c5a8986a8a802eedf6faf9cae7a74b6e78f0146903359"
+    },
+    {
+      "bytes": 52800,
+      "path": "results/marathon82_1061_20261105/generated/null947.dylib",
+      "sha256": "b4aa892a41d850ba60a28c4e827f7bddee22c826d65fdd526d66120efbf46be8"
+    },
+    {
+      "bytes": 5610,
+      "path": "results/marathon82_1061_20261105/generated/outputs/call_development_FOLD4.json",
+      "sha256": "ea0f6df0148714bfa60a8c6f7999579c4a022f83a279a99517c357ff1534c2c7"
+    },
+    {
+      "bytes": 5675,
+      "path": "results/marathon82_1061_20261105/generated/outputs/call_development_RAIL3.json",
+      "sha256": "76bbd66df49302eaec87cf33d4ace356181403d1d7258eef7c14e86c399b9c23"
+    },
+    {
+      "bytes": 5720,
+      "path": "results/marathon82_1061_20261105/generated/outputs/call_development_SD_SWAP.json",
+      "sha256": "a920fe9d1fe85778cea40dc9e1faf18e2749bb4e89e8bea80ca2b919303e02b9"
+    },
+    {
+      "bytes": 150,
+      "path": "results/marathon82_1061_20261105/generated/outputs/call_eye_RAIL3_0_null.json",
+      "sha256": "c56f87dd2b38d87f399324dde611da7f315340ce3fb0e293efc9ca421df4c439"
+    },
+    {
+      "bytes": 149,
+      "path": "results/marathon82_1061_20261105/generated/outputs/call_eye_RAIL3_1_null.json",
+      "sha256": "8d07a7335945725861c68a91064e7578509614f53f2078f1d31e08eaed6aa5f6"
+    },
+    {
+      "bytes": 150,
+      "path": "results/marathon82_1061_20261105/generated/outputs/call_eye_RAIL3_2_null.json",
+      "sha256": "6ec13d35d74a775f318d5991cd74297a2da9b9155906e2c4e79d541c6aa3fe82"
+    },
+    {
+      "bytes": 150,
+      "path": "results/marathon82_1061_20261105/generated/outputs/call_eye_RAIL3_3_null.json",
+      "sha256": "de71b63d29e9c0f57b6eddb833b12b99d1acaa157ba16aa5930b69e89a6e4d9d"
+    },
+    {
+      "bytes": 150,
+      "path": "results/marathon82_1061_20261105/generated/outputs/call_eye_RAIL3_parent.json",
+      "sha256": "c707f0f5538687d72340456cc9ae0ccd5dd7c2ccbef61cb40cf8c48476a65452"
+    },
+    {
+      "bytes": 150,
+      "path": "results/marathon82_1061_20261105/generated/outputs/call_eye_SD_SWAP_0_null.json",
+      "sha256": "2897081703714f63e0bcb802c9ed7d2b28a40962813b89349706a65a9d26753c"
+    },
+    {
+      "bytes": 150,
+      "path": "results/marathon82_1061_20261105/generated/outputs/call_eye_SD_SWAP_1_null.json",
+      "sha256": "da8f505a05a73be25918b90b1d6a5cdd00e785513e02903f0b0ea2539471aeb7"
+    },
+    {
+      "bytes": 150,
+      "path": "results/marathon82_1061_20261105/generated/outputs/call_eye_SD_SWAP_2_null.json",
+      "sha256": "49742b5e64dd62a33066ed42809e41bdbc35a9d7c3c737ac777b96de3fe64acc"
+    },
+    {
+      "bytes": 150,
+      "path": "results/marathon82_1061_20261105/generated/outputs/call_eye_SD_SWAP_3_null.json",
+      "sha256": "a36815154038f495b2ce8117e37178d0b5eb27e0a2b67fc365d5543f395cfb5c"
+    },
+    {
+      "bytes": 150,
+      "path": "results/marathon82_1061_20261105/generated/outputs/call_eye_SD_SWAP_parent.json",
+      "sha256": "09645c3a043366d967e447e17141dfdf865dc6eda7f72321ef546756a783d1d3"
+    },
+    {
+      "bytes": 684,
+      "path": "results/marathon82_1061_20261105/generated/outputs/call_fault2_FOLD4_1_0.json",
+      "sha256": "85ac402ca3ac9dc7482f271e47599ff36a348a8aea6eae50986d9b89fc2090ac"
+    },
+    {
+      "bytes": 476,
+      "path": "results/marathon82_1061_20261105/generated/outputs/call_fault2_FOLD4_2_0.json",
+      "sha256": "c29b11be8078c8fed1c33b921e46ecfa6cc20e81e11180b34989639825365feb"
+    },
+    {
+      "bytes": 685,
+      "path": "results/marathon82_1061_20261105/generated/outputs/call_fault2_FOLD4_3_0.json",
+      "sha256": "1a4aead1b6f11a0fadc4973277f64d2d27de723e37eeb7c20ad49f8e76f3cb05"
+    },
+    {
+      "bytes": 2245,
+      "path": "results/marathon82_1061_20261105/generated/outputs/call_fault2_FOLD4_3_1.json",
+      "sha256": "c7da3c450e2610a6379bbc439526b71e10c4e4f553481b82775d94ed0bee74f5"
+    },
+    {
+      "bytes": 685,
+      "path": "results/marathon82_1061_20261105/generated/outputs/call_fault_FOLD4_1_0.json",
+      "sha256": "e2b596a0cbda9fb30f0b0a26fe6f107c1cb96bc963a23b42e8d09c0d5544b0dc"
+    },
+    {
+      "bytes": 1725,
+      "path": "results/marathon82_1061_20261105/generated/outputs/call_fault_FOLD4_1_1.json",
+      "sha256": "39c142a392e9b6001541d5a0831b670114ac0e951cc3ec238d0d20fe15b5385e"
+    },
+    {
+      "bytes": 704,
+      "path": "results/marathon82_1061_20261105/generated/outputs/call_fault_FOLD4_1_10.json",
+      "sha256": "6faf4f41b70e0bc8dff42bda9383cfeac55126fbcc8ae0363657e12c7c546f60"
+    },
+    {
+      "bytes": 147,
+      "path": "results/marathon82_1061_20261105/generated/outputs/call_fault_FOLD4_1_11.json",
+      "sha256": "9a51a9b4741bbf80252a3a949dddcd6b8565eea622f07499cf5b4c925bb43cad"
+    },
+    {
+      "bytes": 146,
+      "path": "results/marathon82_1061_20261105/generated/outputs/call_fault_FOLD4_1_2.json",
+      "sha256": "d966a3d1b1f09f049c1cb7eea405abde84d5582d1d9e96a564126b9e273b317f"
+    },
+    {
+      "bytes": 685,
+      "path": "results/marathon82_1061_20261105/generated/outputs/call_fault_FOLD4_1_3.json",
+      "sha256": "7185a4072b4d45bef573ce4380950aad0036c097cbd6e17bfd6f2e46c0e1885a"
+    },
+    {
+      "bytes": 1205,
+      "path": "results/marathon82_1061_20261105/generated/outputs/call_fault_FOLD4_1_4.json",
+      "sha256": "c838c642abba8955cbed9fe13a456ed102ddedda52f55299e4b8dd1bc122f6a4"
+    },
+    {
+      "bytes": 147,
+      "path": "results/marathon82_1061_20261105/generated/outputs/call_fault_FOLD4_1_5.json",
+      "sha256": "a89d5bd958b2abf40b94c4df71d07add8a09eea8b17cf329934d1c64fa6dd0bf"
+    },
+    {
+      "bytes": 2265,
+      "path": "results/marathon82_1061_20261105/generated/outputs/call_fault_FOLD4_1_6.json",
+      "sha256": "aa5afea11b2971569274a5d9c725eff51a177d8ee48801f21393cb6d001d54a0"
+    },
+    {
+      "bytes": 1745,
+      "path": "results/marathon82_1061_20261105/generated/outputs/call_fault_FOLD4_1_7.json",
+      "sha256": "bba502adb1bd6bb119481cc1f33ed9928f09c8695836d8b27424c96c5bff4049"
+    },
+    {
+      "bytes": 148,
+      "path": "results/marathon82_1061_20261105/generated/outputs/call_fault_FOLD4_1_8.json",
+      "sha256": "e77ff7908a3e475062e5133c65d53e94861707bd933ff1c53c4be6cae01d3a41"
+    },
+    {
+      "bytes": 1205,
+      "path": "results/marathon82_1061_20261105/generated/outputs/call_fault_FOLD4_1_9.json",
+      "sha256": "4ae234bfa9233aa41058cf09ff775cb759fb8c8337fb5dc4ee5dc4f08ba7b837"
+    },
+    {
+      "bytes": 1246,
+      "path": "results/marathon82_1061_20261105/generated/outputs/call_fault_RAIL3_1_0.json",
+      "sha256": "b91a771753dea3678fceec29ac93bc00cff5e76eb56d9839c6a1c7fc78538f6e"
+    },
+    {
+      "bytes": 760,
+      "path": "results/marathon82_1061_20261105/generated/outputs/call_fault_RAIL3_2_0.json",
+      "sha256": "8b319621c0f8012bf4f198d56987a8ff8cc7c929bb8c4b853a3d1f158b491d3b"
+    },
+    {
+      "bytes": 1765,
+      "path": "results/marathon82_1061_20261105/generated/outputs/call_fault_RAIL3_3_0.json",
+      "sha256": "c89ea0b5fc948a26a0ed293d7a854941535fb4d68434d4f1e8846185a3b179bf"
+    },
+    {
+      "bytes": 4165,
+      "path": "results/marathon82_1061_20261105/generated/outputs/call_fault_SD_SWAP_1_0.json",
+      "sha256": "18770e4bf7b47219c3ab945e0d55a776f573c089f3b71b44e5db987e95eec40a"
+    },
+    {
+      "bytes": 3844,
+      "path": "results/marathon82_1061_20261105/generated/outputs/call_fault_SD_SWAP_2_0.json",
+      "sha256": "f70cc51932479f500cc85928c8646b5af6b3c0388821324c2f5496f07aa1643e"
+    },
+    {
+      "bytes": 4165,
+      "path": "results/marathon82_1061_20261105/generated/outputs/call_fault_SD_SWAP_3_0.json",
+      "sha256": "806441f3887678b1c323f8b2ea60abdcc3e05dca02290213ab464ca77d948cf7"
+    },
+    {
+      "bytes": 5583,
+      "path": "results/marathon82_1061_20261105/generated/outputs/call_gate_RAIL3_0_input.json",
+      "sha256": "81b0daf52047debfe99c4c5bd95aeb8257c519cedf5e412567602c069fc345e1"
+    },
+    {
+      "bytes": 151,
+      "path": "results/marathon82_1061_20261105/generated/outputs/call_gate_RAIL3_0_null.json",
+      "sha256": "3e5f2c2afabe3ce92020d28ff193a8694513c4770ea3a0bc29533da88d4d41ee"
+    },
+    {
+      "bytes": 5622,
+      "path": "results/marathon82_1061_20261105/generated/outputs/call_gate_RAIL3_1_input.json",
+      "sha256": "836ede2f92af236b46f863cf59116dab52b0a899e40afe4faa3cc7bce7383dfd"
+    },
+    {
+      "bytes": 149,
+      "path": "results/marathon82_1061_20261105/generated/outputs/call_gate_RAIL3_1_null.json",
+      "sha256": "2638110bceb2eeaa1c79b520a6816c50d2eb07611c52c7630a3ee6ac9f7d432c"
+    },
+    {
+      "bytes": 5619,
+      "path": "results/marathon82_1061_20261105/generated/outputs/call_gate_RAIL3_2_input.json",
+      "sha256": "0838f8c10defb5b56c0b40700877fe37f239794b42914b801fbcc2462731fd6e"
+    },
+    {
+      "bytes": 149,
+      "path": "results/marathon82_1061_20261105/generated/outputs/call_gate_RAIL3_2_null.json",
+      "sha256": "dff877e6f00f6b2f5139047b2a29ac6673065a1c09f530b62fb07f4b66aeb636"
+    },
+    {
+      "bytes": 5535,
+      "path": "results/marathon82_1061_20261105/generated/outputs/call_gate_RAIL3_3_input.json",
+      "sha256": "1f5eaf14cd2c5d98be00c5f936310842a3a2b66e559621cc344517502478bcf0"
+    },
+    {
+      "bytes": 150,
+      "path": "results/marathon82_1061_20261105/generated/outputs/call_gate_RAIL3_3_null.json",
+      "sha256": "a863160b600a871b0076e43b8730d6f8905e54ea72875916b8444914f933539c"
+    },
+    {
+      "bytes": 5592,
+      "path": "results/marathon82_1061_20261105/generated/outputs/call_gate_SD_SWAP_0_input.json",
+      "sha256": "4c6458cf75c19ac5d2548483efbafa035e8d63fb873e493a0fff27fc1b3e89ed"
+    },
+    {
+      "bytes": 151,
+      "path": "results/marathon82_1061_20261105/generated/outputs/call_gate_SD_SWAP_0_null.json",
+      "sha256": "4f011c1e4b5fba31abcde4025381cf2f17298ffb3f366cb2dc440ce4bf091cc4"
+    },
+    {
+      "bytes": 5500,
+      "path": "results/marathon82_1061_20261105/generated/outputs/call_gate_SD_SWAP_1_input.json",
+      "sha256": "f651e0ad1f89fab6708843c30e187f7eec0573f9325bb608719aedefe73cadd0"
+    },
+    {
+      "bytes": 151,
+      "path": "results/marathon82_1061_20261105/generated/outputs/call_gate_SD_SWAP_1_null.json",
+      "sha256": "645e9182462d3ae0f1664f3dc4993d3cf2e9783ec47aa26f015ffb846811f5eb"
+    },
+    {
+      "bytes": 5652,
+      "path": "results/marathon82_1061_20261105/generated/outputs/call_gate_SD_SWAP_2_input.json",
+      "sha256": "9b1f9a3fa21bae1ae5b282bde65690a901cde4ec68829c40e90200ce3f8111a4"
+    },
+    {
+      "bytes": 150,
+      "path": "results/marathon82_1061_20261105/generated/outputs/call_gate_SD_SWAP_2_null.json",
+      "sha256": "b15db2cd3ce88e69633b34965c3e31a42cac914dff912f21e290cf36eb291f67"
+    },
+    {
+      "bytes": 5490,
+      "path": "results/marathon82_1061_20261105/generated/outputs/call_gate_SD_SWAP_3_input.json",
+      "sha256": "4da223ab23d8ab14abcb3ed7ed0c21d5e5b9179f1cc1a4a7971ea507ea2fe4f5"
+    },
+    {
+      "bytes": 151,
+      "path": "results/marathon82_1061_20261105/generated/outputs/call_gate_SD_SWAP_3_null.json",
+      "sha256": "11be9fd161590517055d07aafc8feee85aa5a6231ac362f338531807d574e513"
+    },
+    {
+      "bytes": 5536,
+      "path": "results/marathon82_1061_20261105/generated/outputs/call_pilot_RAIL3_0_input.json",
+      "sha256": "e6e24063a7bc8f9c7da11647df254f025fd8192acd5faa07f20b532e59273e97"
+    },
+    {
+      "bytes": 151,
+      "path": "results/marathon82_1061_20261105/generated/outputs/call_pilot_RAIL3_0_null.json",
+      "sha256": "50a375081bf09dbfc5958bfece00af141231ab94bc260956aab1714822c4add3"
+    },
+    {
+      "bytes": 5590,
+      "path": "results/marathon82_1061_20261105/generated/outputs/call_pilot_RAIL3_1_input.json",
+      "sha256": "bfed466799c32fa66f8eef525711a78040ebc00ca097db1589faeb2037d8d792"
+    },
+    {
+      "bytes": 151,
+      "path": "results/marathon82_1061_20261105/generated/outputs/call_pilot_RAIL3_1_null.json",
+      "sha256": "c36fe21377a297edfeb515d4677304750018b7ed994baf9038ea34983e99f8d2"
+    },
+    {
+      "bytes": 5736,
+      "path": "results/marathon82_1061_20261105/generated/outputs/call_pilot_RAIL3_2_input.json",
+      "sha256": "9562a7bdaa89d8f578ad7423050b2b2debe870eb1068d54c933ce1fe0d8d3331"
+    },
+    {
+      "bytes": 150,
+      "path": "results/marathon82_1061_20261105/generated/outputs/call_pilot_RAIL3_2_null.json",
+      "sha256": "158733919c3e58b48bd871dd16f458a20b7393a8b46b21c99f00952763a6b9bb"
+    },
+    {
+      "bytes": 5663,
+      "path": "results/marathon82_1061_20261105/generated/outputs/call_pilot_RAIL3_3_input.json",
+      "sha256": "0ed92f0f14654aa9762cc23122e5f875d4d9ecadca67d8213e68d9da4acca604"
+    },
+    {
+      "bytes": 151,
+      "path": "results/marathon82_1061_20261105/generated/outputs/call_pilot_RAIL3_3_null.json",
+      "sha256": "65e5bd2afd0e530cb49f6fd90b5a31db1dbfd61583a58477287cb76199421992"
+    },
+    {
+      "bytes": 5581,
+      "path": "results/marathon82_1061_20261105/generated/outputs/call_pilot_SD_SWAP_0_input.json",
+      "sha256": "4cfc9c762649d9ec7786bee6751c8615d9b6c2d7c72a66aaa68a5e792fe4e051"
+    },
+    {
+      "bytes": 151,
+      "path": "results/marathon82_1061_20261105/generated/outputs/call_pilot_SD_SWAP_0_null.json",
+      "sha256": "5dd78bf7b1b40f355b63838c099f3fc2ad5a65931b9a03484cce0199cd1047ba"
+    },
+    {
+      "bytes": 5543,
+      "path": "results/marathon82_1061_20261105/generated/outputs/call_pilot_SD_SWAP_1_input.json",
+      "sha256": "c8d4e06ca10fa2c993b8211c73c2432461b82eae97095ded765baec3510c6252"
+    },
+    {
+      "bytes": 150,
+      "path": "results/marathon82_1061_20261105/generated/outputs/call_pilot_SD_SWAP_1_null.json",
+      "sha256": "f1ff211fb823cc8714f7f96c60bb13bc3f038287de24198f914236d2916117fa"
+    },
+    {
+      "bytes": 5631,
+      "path": "results/marathon82_1061_20261105/generated/outputs/call_pilot_SD_SWAP_2_input.json",
+      "sha256": "a4bf9c2613b56ecac9142d5fb1596229ae0d74f7dff628397799a8c9f01db93f"
+    },
+    {
+      "bytes": 151,
+      "path": "results/marathon82_1061_20261105/generated/outputs/call_pilot_SD_SWAP_2_null.json",
+      "sha256": "55f846e6874dd8d06fd42ff9a073afea7dd9f2942db9537cfe024948d39ade46"
+    },
+    {
+      "bytes": 5630,
+      "path": "results/marathon82_1061_20261105/generated/outputs/call_pilot_SD_SWAP_3_input.json",
+      "sha256": "2bf19c86116e12ecaa3e7feac5854a9fda93f2198abaefbfab05f2ef3c1c2c9d"
+    },
+    {
+      "bytes": 151,
+      "path": "results/marathon82_1061_20261105/generated/outputs/call_pilot_SD_SWAP_3_null.json",
+      "sha256": "002c7d7de71d1c0a3482ad88740ccdbd4e3d318fba9272281b670e2d11710d1a"
+    },
+    {
+      "bytes": 684,
+      "path": "results/marathon82_1061_20261105/generated/outputs/call_tiny2_FOLD4_0.json",
+      "sha256": "caad5a307dd32b7910b82a3ceb8711728a2e17c13a70a36e7fb6d15200283c68"
+    },
+    {
+      "bytes": 1725,
+      "path": "results/marathon82_1061_20261105/generated/outputs/call_tiny2_FOLD4_1.json",
+      "sha256": "d1f30e5d8085e24e982d4209eace6dda0ab2bcd3a6e367e91415ebabe3193397"
+    },
+    {
+      "bytes": 706,
+      "path": "results/marathon82_1061_20261105/generated/outputs/call_tiny2_FOLD4_10.json",
+      "sha256": "a4476edae93b675222032a6027f05c8207aba2c46390a575a0029c6a539840ba"
+    },
+    {
+      "bytes": 148,
+      "path": "results/marathon82_1061_20261105/generated/outputs/call_tiny2_FOLD4_11.json",
+      "sha256": "1027d78b2702b30bedfd0fb238442de5f7160e1b8b3929215b55c5b31960ba25"
+    },
+    {
+      "bytes": 144,
+      "path": "results/marathon82_1061_20261105/generated/outputs/call_tiny2_FOLD4_2.json",
+      "sha256": "8c0b41cf1f7530b4c0374625e90c7f21c3996b51f51226753fa5f4b5964ac5d8"
+    },
+    {
+      "bytes": 682,
+      "path": "results/marathon82_1061_20261105/generated/outputs/call_tiny2_FOLD4_3.json",
+      "sha256": "2795e88adf07d06b3c29d7988f62308334416f7d04f370051391c2a16538b68f"
+    },
+    {
+      "bytes": 1204,
+      "path": "results/marathon82_1061_20261105/generated/outputs/call_tiny2_FOLD4_4.json",
+      "sha256": "246e855d0e6060f9111f7fbfc6f61052ae3bbe5264fa3953970f5914cb23087e"
+    },
+    {
+      "bytes": 148,
+      "path": "results/marathon82_1061_20261105/generated/outputs/call_tiny2_FOLD4_5.json",
+      "sha256": "568dfa7e15e2c2e9f4ed5e7e1f496cb9225ae6b535c19dddf9e028699e8ee168"
+    },
+    {
+      "bytes": 2265,
+      "path": "results/marathon82_1061_20261105/generated/outputs/call_tiny2_FOLD4_6.json",
+      "sha256": "0fd74af9052080b891e22f6be01961a2f77d46fa479039853af43b2207ea6375"
+    },
+    {
+      "bytes": 1745,
+      "path": "results/marathon82_1061_20261105/generated/outputs/call_tiny2_FOLD4_7.json",
+      "sha256": "2b0582d123c41e0efde129d0c08f8ac32ecd96317bdb6d19adfc757054314392"
+    },
+    {
+      "bytes": 148,
+      "path": "results/marathon82_1061_20261105/generated/outputs/call_tiny2_FOLD4_8.json",
+      "sha256": "e278942d7a0e34f93f4ffa5c42f6d00892516962b2812b349b6cc5c4d4b5be94"
+    },
+    {
+      "bytes": 1203,
+      "path": "results/marathon82_1061_20261105/generated/outputs/call_tiny2_FOLD4_9.json",
+      "sha256": "9359f3272ef81d78f7ac2de28de709a57bfe32eb0d971b336298faefd86c9355"
+    },
+    {
+      "bytes": 685,
+      "path": "results/marathon82_1061_20261105/generated/outputs/call_tiny_FOLD4_0.json",
+      "sha256": "28dae503ca547dfde71d4712e4e0956da12a22c4716d12dd2764538f27ef5f08"
+    },
+    {
+      "bytes": 1725,
+      "path": "results/marathon82_1061_20261105/generated/outputs/call_tiny_FOLD4_1.json",
+      "sha256": "686687def87cb3eb60871148a476ab84f4e6a8916c168d6d415f539d1714f75a"
+    },
+    {
+      "bytes": 706,
+      "path": "results/marathon82_1061_20261105/generated/outputs/call_tiny_FOLD4_10.json",
+      "sha256": "07aebf02f4999a81bc3a3f7be160f779250c9a282c5044ff53cbcfff9d9f2853"
+    },
+    {
+      "bytes": 148,
+      "path": "results/marathon82_1061_20261105/generated/outputs/call_tiny_FOLD4_11.json",
+      "sha256": "8146ffd17e78315ab0070a75ab8664780d50c8e71721e28a2fa7abd55baa197a"
+    },
+    {
+      "bytes": 148,
+      "path": "results/marathon82_1061_20261105/generated/outputs/call_tiny_FOLD4_2.json",
+      "sha256": "ac55a4ebe8522b1117b4ef4ff29a26c265972a57d0fc88cde0df19e580dad227"
+    },
+    {
+      "bytes": 685,
+      "path": "results/marathon82_1061_20261105/generated/outputs/call_tiny_FOLD4_3.json",
+      "sha256": "7c3baf576192eb6f2b2b084df98232cf78ef7fab8b122edd42fc44f91eeaf92a"
+    },
+    {
+      "bytes": 1205,
+      "path": "results/marathon82_1061_20261105/generated/outputs/call_tiny_FOLD4_4.json",
+      "sha256": "c4a74608870580ad76aea1bc20a2af1e252f7ce02c2c12c3d35f3f07bcd673b0"
+    },
+    {
+      "bytes": 148,
+      "path": "results/marathon82_1061_20261105/generated/outputs/call_tiny_FOLD4_5.json",
+      "sha256": "272229ecda02c52d0441e59a346664d20da457d294099890d22a44869223174a"
+    },
+    {
+      "bytes": 2265,
+      "path": "results/marathon82_1061_20261105/generated/outputs/call_tiny_FOLD4_6.json",
+      "sha256": "6dc0d2f3f09c8daa5995ab0536b3ad97b085ab53c27fe9cc83fc92a308b50589"
+    },
+    {
+      "bytes": 1745,
+      "path": "results/marathon82_1061_20261105/generated/outputs/call_tiny_FOLD4_7.json",
+      "sha256": "526d34f903576ea1f8a4b8443fafb7b3ea40c6d9349d270d7ef5d20819eaa122"
+    },
+    {
+      "bytes": 147,
+      "path": "results/marathon82_1061_20261105/generated/outputs/call_tiny_FOLD4_8.json",
+      "sha256": "9f65543cff3ddcf77e3255f5cef6ebebab07080376d1f769f2206dba1ae345a9"
+    },
+    {
+      "bytes": 1205,
+      "path": "results/marathon82_1061_20261105/generated/outputs/call_tiny_FOLD4_9.json",
+      "sha256": "4634ba59c8af02c8ad23c8bd8a29684ed9db1f980e66a086c7d57c616a8f0b69"
+    },
+    {
+      "bytes": 1243,
+      "path": "results/marathon82_1061_20261105/generated/outputs/call_tiny_RAIL3_0.json",
+      "sha256": "fbecbe965746ebac1dc7798a87f23b074c6304503c8c21a14d67f6b89b21dcac"
+    },
+    {
+      "bytes": 1764,
+      "path": "results/marathon82_1061_20261105/generated/outputs/call_tiny_RAIL3_1.json",
+      "sha256": "6fdef1101286c885a40f79ea038d07ef02be3d1f35ac6bea7487723e9997465e"
+    },
+    {
+      "bytes": 685,
+      "path": "results/marathon82_1061_20261105/generated/outputs/call_tiny_RAIL3_10.json",
+      "sha256": "87892b4e02fefaf41320ccfe287385e96a31c2e9a3de95015675dd07561d9f6f"
+    },
+    {
+      "bytes": 148,
+      "path": "results/marathon82_1061_20261105/generated/outputs/call_tiny_RAIL3_11.json",
+      "sha256": "fc7eb22312f658d7663f3c4d574049d976979dc47e224be63b8997f5e93ae380"
+    },
+    {
+      "bytes": 148,
+      "path": "results/marathon82_1061_20261105/generated/outputs/call_tiny_RAIL3_2.json",
+      "sha256": "44e96684fc88ecbe45100a48b7bffdf718dedc9b62f996cfbf4d5dc1c6b95009"
+    },
+    {
+      "bytes": 1786,
+      "path": "results/marathon82_1061_20261105/generated/outputs/call_tiny_RAIL3_3.json",
+      "sha256": "b561918afc495aeaeb84be824be560e5ca80f8f215d37a29cd637d3fd5cd4bcd"
+    },
+    {
+      "bytes": 704,
+      "path": "results/marathon82_1061_20261105/generated/outputs/call_tiny_RAIL3_4.json",
+      "sha256": "4d60db546a6adb4456333eae0937fab90732e04e5493bd5bcdcdbd7b090b9209"
+    },
+    {
+      "bytes": 147,
+      "path": "results/marathon82_1061_20261105/generated/outputs/call_tiny_RAIL3_5.json",
+      "sha256": "745b22ffae957e17c6cddfd324407d44a540decf515d7c2b70bf15e6fff722a7"
+    },
+    {
+      "bytes": 1745,
+      "path": "results/marathon82_1061_20261105/generated/outputs/call_tiny_RAIL3_6.json",
+      "sha256": "f7dd4dcfff4f6c60562c3adb2265d7a8c9070630aea619b4f3f19e7cf5d43c52"
+    },
+    {
+      "bytes": 1202,
+      "path": "results/marathon82_1061_20261105/generated/outputs/call_tiny_RAIL3_7.json",
+      "sha256": "66dd004f7f2712785f59761bb6566dd2247131b2561b8736e68ac1fbb5e3b103"
+    },
+    {
+      "bytes": 148,
+      "path": "results/marathon82_1061_20261105/generated/outputs/call_tiny_RAIL3_8.json",
+      "sha256": "502067c1124a5099226691a28bb86bf38a528385ddd8d478e629b270283b25b8"
+    },
+    {
+      "bytes": 1205,
+      "path": "results/marathon82_1061_20261105/generated/outputs/call_tiny_RAIL3_9.json",
+      "sha256": "868f756eb6526da5082f77038b2eff3d69a395cb1e2cea4a52b5f4a39b830faf"
+    },
+    {
+      "bytes": 4165,
+      "path": "results/marathon82_1061_20261105/generated/outputs/call_tiny_SD_SWAP_0.json",
+      "sha256": "678fc1d1fc35b47e4a0d27fd4eb05752ca3b3e1a21f1a8d5b243bc3458bddedc"
+    },
+    {
+      "bytes": 2815,
+      "path": "results/marathon82_1061_20261105/generated/outputs/call_tiny_SD_SWAP_1.json",
+      "sha256": "3df86cbef09498d4f78aaedf0d19a77997f1814473ec41451d1aafc33477920f"
+    },
+    {
+      "bytes": 1516,
+      "path": "results/marathon82_1061_20261105/generated/outputs/call_tiny_SD_SWAP_10.json",
+      "sha256": "890da1a611cbee018038f09a8c79cab51468e939f37f77711cc6608a1a20419e"
+    },
+    {
+      "bytes": 148,
+      "path": "results/marathon82_1061_20261105/generated/outputs/call_tiny_SD_SWAP_11.json",
+      "sha256": "9a439ec86f5291fc22ec65fee7384a6f631e0165e6857d9a338c0b60f8403321"
+    },
+    {
+      "bytes": 148,
+      "path": "results/marathon82_1061_20261105/generated/outputs/call_tiny_SD_SWAP_2.json",
+      "sha256": "e3bd72b57f90a2cee1ad29da4a57b15c4371fe143d29f987ce937c5ca2120a5f"
+    },
+    {
+      "bytes": 2765,
+      "path": "results/marathon82_1061_20261105/generated/outputs/call_tiny_SD_SWAP_3.json",
+      "sha256": "95b48d79294bf4b40f27b7f560d591706012990e3d88015579a65731e3439a3b"
+    },
+    {
+      "bytes": 1516,
+      "path": "results/marathon82_1061_20261105/generated/outputs/call_tiny_SD_SWAP_4.json",
+      "sha256": "a598d40582f815230889320c8d9f726126b9dae937cd9927039f53a7a270ae70"
+    },
+    {
+      "bytes": 148,
+      "path": "results/marathon82_1061_20261105/generated/outputs/call_tiny_SD_SWAP_5.json",
+      "sha256": "218f28e71aa71046dd5be9ae7538413fde9aed56532811d5cadadb509044c0c7"
+    },
+    {
+      "bytes": 2815,
+      "path": "results/marathon82_1061_20261105/generated/outputs/call_tiny_SD_SWAP_6.json",
+      "sha256": "55fb9cfccdc405c62728c0fc126f1b738dfab22d333ae6c2b3bb86e2aaa646ce"
+    },
+    {
+      "bytes": 1516,
+      "path": "results/marathon82_1061_20261105/generated/outputs/call_tiny_SD_SWAP_7.json",
+      "sha256": "d0526d0f00524939ec07199b09e40a67ccb6a34d6779bed9e4c18b03ff48b049"
+    },
+    {
+      "bytes": 148,
+      "path": "results/marathon82_1061_20261105/generated/outputs/call_tiny_SD_SWAP_8.json",
+      "sha256": "cc12b6d262d729ece1df7c34a6930da7671e9bb0a6fe80777de2441b4c8fc364"
+    },
+    {
+      "bytes": 2812,
+      "path": "results/marathon82_1061_20261105/generated/outputs/call_tiny_SD_SWAP_9.json",
+      "sha256": "b834722b76e7ce3511fdd2438bb24b258347ac6171b5a8b9c243ef118ba7a0a1"
+    },
+    {
+      "bytes": 5607,
+      "path": "results/marathon82_1061_20261105/generated/outputs/call_truth_FOLD4_0.json",
+      "sha256": "524702785e064f063830ed74dcc6e86ebc06faa33ae3fb834d3e5d91112d5497"
+    },
+    {
+      "bytes": 5570,
+      "path": "results/marathon82_1061_20261105/generated/outputs/call_truth_FOLD4_1.json",
+      "sha256": "0248298b768aa8f7ac8b34cc136877b4739b68f6e718dc5be7448a6a1b28b994"
+    },
+    {
+      "bytes": 5696,
+      "path": "results/marathon82_1061_20261105/generated/outputs/call_truth_FOLD4_2.json",
+      "sha256": "b4220b32f38bb34bb8116f588d8cd2aca5a738c0e08ad1d1283d1af3574d2377"
+    },
+    {
+      "bytes": 5576,
+      "path": "results/marathon82_1061_20261105/generated/outputs/call_truth_FOLD4_3.json",
+      "sha256": "af2dc30bfeae58a677eaad57703442aefe619b458b50963bd3f0feead16d88fa"
+    },
+    {
+      "bytes": 5671,
+      "path": "results/marathon82_1061_20261105/generated/outputs/call_truth_RAIL3_0.json",
+      "sha256": "1fb259c6bd88cdfb4cd3f8db660d88234bfc963abbb0c93db838d924d0fcf176"
+    },
+    {
+      "bytes": 5614,
+      "path": "results/marathon82_1061_20261105/generated/outputs/call_truth_RAIL3_1.json",
+      "sha256": "b56cce90155723168152be9e0d866dc119e303064c380390601a88d0bba2158c"
+    },
+    {
+      "bytes": 5664,
+      "path": "results/marathon82_1061_20261105/generated/outputs/call_truth_RAIL3_2.json",
+      "sha256": "eb5fa6b2f885bad0872039db6604002c4579b880e4a92c28117e7deb6f60b3c8"
+    },
+    {
+      "bytes": 5596,
+      "path": "results/marathon82_1061_20261105/generated/outputs/call_truth_RAIL3_3.json",
+      "sha256": "54e7416e9bf325e98cfe27fc7f2ce5b1bb3fc06e88d6a457aab773b71ee603d7"
+    },
+    {
+      "bytes": 5716,
+      "path": "results/marathon82_1061_20261105/generated/outputs/call_truth_SD_SWAP_0.json",
+      "sha256": "9fc81b5fb7221979c785346e388c88b2faef7d52e4ce2537f3d62aeb79644a1c"
+    },
+    {
+      "bytes": 5613,
+      "path": "results/marathon82_1061_20261105/generated/outputs/call_truth_SD_SWAP_1.json",
+      "sha256": "f29955812107f74b6a766e7da44dc11ce324f3f098ff8993d4cfef10c81374ab"
+    },
+    {
+      "bytes": 5648,
+      "path": "results/marathon82_1061_20261105/generated/outputs/call_truth_SD_SWAP_2.json",
+      "sha256": "7ba223ba600bbb886796cf823f74a74fcc3161c2239ed1364cbf3d1bd0ff1aed"
+    },
+    {
+      "bytes": 5574,
+      "path": "results/marathon82_1061_20261105/generated/outputs/call_truth_SD_SWAP_3.json",
+      "sha256": "bdf5e6d2b4425cb093771cffd3decabec4865f7fc202af258020a61e39c9d024"
+    },
+    {
+      "bytes": 95,
+      "path": "results/marathon82_1061_20261105/generated/outputs/independent_development_FOLD4.json",
+      "sha256": "a8462bec14ff5da17b835328b0ce7d3f17ffbac6ef21abdbe49b158fc0786067"
+    },
+    {
+      "bytes": 96,
+      "path": "results/marathon82_1061_20261105/generated/outputs/independent_development_RAIL3.json",
+      "sha256": "d99b4dcadfc82a81c7cb1e5fe35ec023661e10455e8a5769472e7fe1c09d4119"
+    },
+    {
+      "bytes": 97,
+      "path": "results/marathon82_1061_20261105/generated/outputs/independent_development_SD_SWAP.json",
+      "sha256": "33c267b7903679a9f400883ea056417ddacab3bb55ebbeffcbcda0c313ba9803"
+    },
+    {
+      "bytes": 86,
+      "path": "results/marathon82_1061_20261105/generated/outputs/independent_eye_RAIL3_0_null.json",
+      "sha256": "b74db53ed1ba46565296b486d98af903371dbcbea27a1173a7efdf47c4a359f1"
+    },
+    {
+      "bytes": 86,
+      "path": "results/marathon82_1061_20261105/generated/outputs/independent_eye_RAIL3_1_null.json",
+      "sha256": "0e6e8af8b5d79ec16b1ca8c270f0205dcff2e4d0ea36e959ff392ab76290ab2f"
+    },
+    {
+      "bytes": 86,
+      "path": "results/marathon82_1061_20261105/generated/outputs/independent_eye_RAIL3_2_null.json",
+      "sha256": "bc1522ba0d4a857fdeee9b54959611801911e6d402c53413f07abd0809c2a76e"
+    },
+    {
+      "bytes": 86,
+      "path": "results/marathon82_1061_20261105/generated/outputs/independent_eye_RAIL3_3_null.json",
+      "sha256": "13228a6a4a08382b9bd741c4bf8bac79532cbd4d8d1e6f8ad69bbb441a2d3912"
+    },
+    {
+      "bytes": 86,
+      "path": "results/marathon82_1061_20261105/generated/outputs/independent_eye_RAIL3_parent.json",
+      "sha256": "76becd1277bf54593a0d27864b8601a0754fe2ffb0e502a10286d314bd4499dd"
+    },
+    {
+      "bytes": 86,
+      "path": "results/marathon82_1061_20261105/generated/outputs/independent_eye_SD_SWAP_0_null.json",
+      "sha256": "b030f865760827cefedc8a99fdb56237890fe896cedce816eb3bd1e92ba17520"
+    },
+    {
+      "bytes": 86,
+      "path": "results/marathon82_1061_20261105/generated/outputs/independent_eye_SD_SWAP_1_null.json",
+      "sha256": "9b84335722c8e8aed418b813a2d7d16b053feb5f1310e1ff90a8c75ed81c2932"
+    },
+    {
+      "bytes": 86,
+      "path": "results/marathon82_1061_20261105/generated/outputs/independent_eye_SD_SWAP_2_null.json",
+      "sha256": "e7f300ec5ebbc19ecfb0deeceb9740edae754c6ca1beee813dfc53cc41ad4f5a"
+    },
+    {
+      "bytes": 86,
+      "path": "results/marathon82_1061_20261105/generated/outputs/independent_eye_SD_SWAP_3_null.json",
+      "sha256": "735fea2a151038b9cbb86224ddd38a163ab01a573e2b4d61e850666682431f04"
+    },
+    {
+      "bytes": 86,
+      "path": "results/marathon82_1061_20261105/generated/outputs/independent_eye_SD_SWAP_parent.json",
+      "sha256": "89a1bc4d34e78758ceac506df9deb0a21dc5c9ec267bb4e0d9570bf49757eede"
+    },
+    {
+      "bytes": 96,
+      "path": "results/marathon82_1061_20261105/generated/outputs/independent_gate_RAIL3_0_input.json",
+      "sha256": "d316649acb93952f39c8f570c956aa70cdddb7f339d05902a02a72520740fd6a"
+    },
+    {
+      "bytes": 86,
+      "path": "results/marathon82_1061_20261105/generated/outputs/independent_gate_RAIL3_0_null.json",
+      "sha256": "952634dc00383d1a463fb3b7820f30156eb529ad74cfc6a5c1cb3ec2d2e61618"
+    },
+    {
+      "bytes": 97,
+      "path": "results/marathon82_1061_20261105/generated/outputs/independent_gate_RAIL3_1_input.json",
+      "sha256": "ea00adf83be450dc1a59652d2d849c6f53c335b838c5e03fc055a101b1afff3d"
+    },
+    {
+      "bytes": 86,
+      "path": "results/marathon82_1061_20261105/generated/outputs/independent_gate_RAIL3_1_null.json",
+      "sha256": "e1ee875028697f773667ca6ab21a6875be92cdfa234003874d1b42e648ee71b7"
+    },
+    {
+      "bytes": 96,
+      "path": "results/marathon82_1061_20261105/generated/outputs/independent_gate_RAIL3_2_input.json",
+      "sha256": "7c8c231fda883b72edea49cd5c64548d6da18243c2baf5774de39af517af91ce"
+    },
+    {
+      "bytes": 87,
+      "path": "results/marathon82_1061_20261105/generated/outputs/independent_gate_RAIL3_2_null.json",
+      "sha256": "16a209b6177dbca8f0881318e750ad3bfc2c06dd51dd8027a4fb79933c8a18d8"
+    },
+    {
+      "bytes": 96,
+      "path": "results/marathon82_1061_20261105/generated/outputs/independent_gate_RAIL3_3_input.json",
+      "sha256": "e2b794e0e8b96a218847e940c2d05e91a4d149ad3aa78bd0c3fe0512e216d019"
+    },
+    {
+      "bytes": 86,
+      "path": "results/marathon82_1061_20261105/generated/outputs/independent_gate_RAIL3_3_null.json",
+      "sha256": "3e849a7d30563fb2b6f0aaf77fcdb8e99b7c825f683ed1bf92f040a344c647a0"
+    },
+    {
+      "bytes": 97,
+      "path": "results/marathon82_1061_20261105/generated/outputs/independent_gate_SD_SWAP_0_input.json",
+      "sha256": "9b895059a17e3469f739e2452894bac9572055d9d53ac8328eec92d7484b769e"
+    },
+    {
+      "bytes": 86,
+      "path": "results/marathon82_1061_20261105/generated/outputs/independent_gate_SD_SWAP_0_null.json",
+      "sha256": "34d5059cb35ba0b1cb89757a9f011f39c9b83ab00cfa3883f16d2f5147a083f2"
+    },
+    {
+      "bytes": 95,
+      "path": "results/marathon82_1061_20261105/generated/outputs/independent_gate_SD_SWAP_1_input.json",
+      "sha256": "7fb68d8df74d18cd9ae4056de75399756655a0658e6b545764f750827d61d285"
+    },
+    {
+      "bytes": 86,
+      "path": "results/marathon82_1061_20261105/generated/outputs/independent_gate_SD_SWAP_1_null.json",
+      "sha256": "fce2105dcb9218eb8d9eb4c26d03aab27ea59ef86813d6ea7dd445db163c0087"
+    },
+    {
+      "bytes": 95,
+      "path": "results/marathon82_1061_20261105/generated/outputs/independent_gate_SD_SWAP_2_input.json",
+      "sha256": "684009dab1fba3dc7f76766bc072484fa1153985887a5f7c42c4a07fe679e619"
+    },
+    {
+      "bytes": 87,
+      "path": "results/marathon82_1061_20261105/generated/outputs/independent_gate_SD_SWAP_2_null.json",
+      "sha256": "a2886dea1966975b2de36c6620748512b0eee503443d4d400e384be8affca146"
+    },
+    {
+      "bytes": 96,
+      "path": "results/marathon82_1061_20261105/generated/outputs/independent_gate_SD_SWAP_3_input.json",
+      "sha256": "56f3fb8d55cf977f5a8b85b85b07d6b84b0221eee9cbc0f154c5a5f5e6b05c5b"
+    },
+    {
+      "bytes": 87,
+      "path": "results/marathon82_1061_20261105/generated/outputs/independent_gate_SD_SWAP_3_null.json",
+      "sha256": "98458db7c0465122784c42243b84a7cace79e558df82d95d2c892df68faed545"
+    },
+    {
+      "bytes": 96,
+      "path": "results/marathon82_1061_20261105/generated/outputs/independent_pilot_RAIL3_0_input.json",
+      "sha256": "982f0438b49606c42106a78d4ac3641edbc4dfd07e20db7fdd4c5cbbb39d3f70"
+    },
+    {
+      "bytes": 87,
+      "path": "results/marathon82_1061_20261105/generated/outputs/independent_pilot_RAIL3_0_null.json",
+      "sha256": "a0195dc8f59eb1dace7b9f98c69aa71326b84cef2bea4ac00c2a95f20eceb14d"
+    },
+    {
+      "bytes": 95,
+      "path": "results/marathon82_1061_20261105/generated/outputs/independent_pilot_RAIL3_1_input.json",
+      "sha256": "82288d8274df80c3fa6320fd9a527d7aee64b6230fa9496baf01601246c4f4ff"
+    },
+    {
+      "bytes": 87,
+      "path": "results/marathon82_1061_20261105/generated/outputs/independent_pilot_RAIL3_1_null.json",
+      "sha256": "476765e3f7165b5ad8fcdbe5796bc28017434d2cd4ec6eafd955de7747f85b85"
+    },
+    {
+      "bytes": 95,
+      "path": "results/marathon82_1061_20261105/generated/outputs/independent_pilot_RAIL3_2_input.json",
+      "sha256": "ac25751942ee081c8c85c00f4a09011278dbaf84271bcfe5350570b9b1a8625e"
+    },
+    {
+      "bytes": 87,
+      "path": "results/marathon82_1061_20261105/generated/outputs/independent_pilot_RAIL3_2_null.json",
+      "sha256": "354287a1a849b726cf7fef06911f5bd0415dae78b8fc91264ae44c36e84fe454"
+    },
+    {
+      "bytes": 96,
+      "path": "results/marathon82_1061_20261105/generated/outputs/independent_pilot_RAIL3_3_input.json",
+      "sha256": "09ad256bc6cdf00d80c0d9520c0f251fb31210507625ed887dc1fd5a2ef5b040"
+    },
+    {
+      "bytes": 87,
+      "path": "results/marathon82_1061_20261105/generated/outputs/independent_pilot_RAIL3_3_null.json",
+      "sha256": "f8d5bd188f01a7bc031df514cd8ba8b4bff136294f5b41b6236d3c037cd6eb1d"
+    },
+    {
+      "bytes": 96,
+      "path": "results/marathon82_1061_20261105/generated/outputs/independent_pilot_SD_SWAP_0_input.json",
+      "sha256": "e9b489a71fa5c4d85ace162af6c23e06e4a374de347223e6c514716814f82e97"
+    },
+    {
+      "bytes": 87,
+      "path": "results/marathon82_1061_20261105/generated/outputs/independent_pilot_SD_SWAP_0_null.json",
+      "sha256": "0c5b73dd00186722dff10a603a37edab97c37c13ca6a5a772eb959bf3f468a47"
+    },
+    {
+      "bytes": 93,
+      "path": "results/marathon82_1061_20261105/generated/outputs/independent_pilot_SD_SWAP_1_input.json",
+      "sha256": "55d110496306841fd9998e1ccad9e3d27a670a9cf251c6c886d282d15ad42e0f"
+    },
+    {
+      "bytes": 86,
+      "path": "results/marathon82_1061_20261105/generated/outputs/independent_pilot_SD_SWAP_1_null.json",
+      "sha256": "59160050696d17e0ef56a1a910c3b8c03eea8458d78edfe778485f1dd3504c0e"
+    },
+    {
+      "bytes": 96,
+      "path": "results/marathon82_1061_20261105/generated/outputs/independent_pilot_SD_SWAP_2_input.json",
+      "sha256": "ac4b5d761c9fd6dcdc9dca7043f7240dec86e7d14f5af7143cd053fd21df08d5"
+    },
+    {
+      "bytes": 86,
+      "path": "results/marathon82_1061_20261105/generated/outputs/independent_pilot_SD_SWAP_2_null.json",
+      "sha256": "07c7483aef706d2b46d9b80ab93a3b00dfb4caafea3f8bcc4957a59c4855fbd9"
+    },
+    {
+      "bytes": 95,
+      "path": "results/marathon82_1061_20261105/generated/outputs/independent_pilot_SD_SWAP_3_input.json",
+      "sha256": "ee9c665300e7fdf1be1db6e7d134fafa5567de55adacee5fd20829304da026b7"
+    },
+    {
+      "bytes": 87,
+      "path": "results/marathon82_1061_20261105/generated/outputs/independent_pilot_SD_SWAP_3_null.json",
+      "sha256": "d937ea9423b9bdacba484d8310dfea2b8c79aca4ecb81d7034b75a8690397fe3"
+    },
+    {
+      "bytes": 163,
+      "path": "results/marathon82_1061_20261105/generated/outputs/independent_tiny_FOLD4_0.json",
+      "sha256": "1831a0056d34641d76c71d7297efd6864ec9fe474a4e68fef13a1ad63fc288e8"
+    },
+    {
+      "bytes": 323,
+      "path": "results/marathon82_1061_20261105/generated/outputs/independent_tiny_FOLD4_1.json",
+      "sha256": "e7c5fb6a33bf1aa2d03ce9ddc1e2ea72071dcc174b28c3731c804fa13fafe515"
+    },
+    {
+      "bytes": 173,
+      "path": "results/marathon82_1061_20261105/generated/outputs/independent_tiny_FOLD4_10.json",
+      "sha256": "9006ee5c718bde2dd754d5ebc085b8e68b526f31936171efc978b5e7847821ed"
+    },
+    {
+      "bytes": 84,
+      "path": "results/marathon82_1061_20261105/generated/outputs/independent_tiny_FOLD4_11.json",
+      "sha256": "8f932caabc6bfd626cf59b772e9d0e0a615e6b447ffae1b40b4e2d6d227116cc"
+    },
+    {
+      "bytes": 83,
+      "path": "results/marathon82_1061_20261105/generated/outputs/independent_tiny_FOLD4_2.json",
+      "sha256": "9fb82294cb4a57b0a169aae2420894373bd5694064076c56797501f4f1ea467c"
+    },
+    {
+      "bytes": 163,
+      "path": "results/marathon82_1061_20261105/generated/outputs/independent_tiny_FOLD4_3.json",
+      "sha256": "4a641e94cd95c67b102f25fe1c6d9f8e3cb5bac118b6f9d7afd83de758c95df0"
+    },
+    {
+      "bytes": 243,
+      "path": "results/marathon82_1061_20261105/generated/outputs/independent_tiny_FOLD4_4.json",
+      "sha256": "5aa85bb3fa98e76e77a26830ab3b1e8862cfd3ea359424ca6420b62bf4f6f479"
+    },
+    {
+      "bytes": 84,
+      "path": "results/marathon82_1061_20261105/generated/outputs/independent_tiny_FOLD4_5.json",
+      "sha256": "513352d744e77381c0f6695f9e007658889676e7545663bde5883bee5c9e3a36"
+    },
+    {
+      "bytes": 413,
+      "path": "results/marathon82_1061_20261105/generated/outputs/independent_tiny_FOLD4_6.json",
+      "sha256": "0421bfc1a973919008201acf5f62f955dfe3069aaf7d2b4262b09f01b694768a"
+    },
+    {
+      "bytes": 332,
+      "path": "results/marathon82_1061_20261105/generated/outputs/independent_tiny_FOLD4_7.json",
+      "sha256": "1505cb8b28b28768326ce3f30c090ad20b31db59f9fb9162207ec5ec87639915"
+    },
+    {
+      "bytes": 84,
+      "path": "results/marathon82_1061_20261105/generated/outputs/independent_tiny_FOLD4_8.json",
+      "sha256": "a243fc42867ec4c75fe230fd5477a71fa13cdcbde3ad01a4bea8fc26b0b724e7"
+    },
+    {
+      "bytes": 242,
+      "path": "results/marathon82_1061_20261105/generated/outputs/independent_tiny_FOLD4_9.json",
+      "sha256": "be981bf89926a869ff74f22753ae35a162c316ca41b15cc1b33c76147c2e2686"
+    },
+    {
+      "bytes": 263,
+      "path": "results/marathon82_1061_20261105/generated/outputs/independent_tiny_RAIL3_0.json",
+      "sha256": "f2e5f88a659b5fe4835cbec4f40243c5021d2a649145eed7249e9f0e9a8c44c1"
+    },
+    {
+      "bytes": 343,
+      "path": "results/marathon82_1061_20261105/generated/outputs/independent_tiny_RAIL3_1.json",
+      "sha256": "7cb374b567b9923ed8d1c80bf16ad7fc055c89e511791515b033db146456e9e3"
+    },
+    {
+      "bytes": 161,
+      "path": "results/marathon82_1061_20261105/generated/outputs/independent_tiny_RAIL3_10.json",
+      "sha256": "d443a8505ac265320f548bd65c31230796fa81eefd68af2beaa8feb9deca541f"
+    },
+    {
+      "bytes": 84,
+      "path": "results/marathon82_1061_20261105/generated/outputs/independent_tiny_RAIL3_11.json",
+      "sha256": "31675b34aa482e83f097aec707003e7e30745256a36f786d91dfca67ff707552"
+    },
+    {
+      "bytes": 84,
+      "path": "results/marathon82_1061_20261105/generated/outputs/independent_tiny_RAIL3_2.json",
+      "sha256": "5aba5ea977e5123f65d0711bee4c3369625d86c391e9d6914807b603dc49fb8d"
+    },
+    {
+      "bytes": 353,
+      "path": "results/marathon82_1061_20261105/generated/outputs/independent_tiny_RAIL3_3.json",
+      "sha256": "2efb643488a7ed4ce6d25b5f1376feec2b2c69570f3783697b6a6b9ce3efcfff"
+    },
+    {
+      "bytes": 173,
+      "path": "results/marathon82_1061_20261105/generated/outputs/independent_tiny_RAIL3_4.json",
+      "sha256": "414feaf50eb78e6368d6b79891bc70e0298a36841a7940b90b8ab49235463421"
+    },
+    {
+      "bytes": 84,
+      "path": "results/marathon82_1061_20261105/generated/outputs/independent_tiny_RAIL3_5.json",
+      "sha256": "b5a2f3f0fa9d7ce8d59ee3820b45dcccd5d8864c981d99b8d5aa9198448d1301"
+    },
+    {
+      "bytes": 332,
+      "path": "results/marathon82_1061_20261105/generated/outputs/independent_tiny_RAIL3_6.json",
+      "sha256": "978ee8a08ca45b98c6335b3571abdc0fdb3cd8db2d5abbdb194acbadf7d1f262"
+    },
+    {
+      "bytes": 243,
+      "path": "results/marathon82_1061_20261105/generated/outputs/independent_tiny_RAIL3_7.json",
+      "sha256": "fea62b5805071fd8e6105dd876441936aade0b4c275fdf3f80651e2400ff1990"
+    },
+    {
+      "bytes": 83,
+      "path": "results/marathon82_1061_20261105/generated/outputs/independent_tiny_RAIL3_8.json",
+      "sha256": "13785a4a68769052fe49f4bc5e919d0e6a0cea393afaca96c82e4a8b56adaf8e"
+    },
+    {
+      "bytes": 243,
+      "path": "results/marathon82_1061_20261105/generated/outputs/independent_tiny_RAIL3_9.json",
+      "sha256": "65254b845efe164baf721b85265650fde23ef647b0d0f1e0bcf633dae78e8f20"
+    },
+    {
+      "bytes": 733,
+      "path": "results/marathon82_1061_20261105/generated/outputs/independent_tiny_SD_SWAP_0.json",
+      "sha256": "0c45b067600063c98ef92540e05abc34d89bb316485d9b9f21d56da92304d118"
+    },
+    {
+      "bytes": 508,
+      "path": "results/marathon82_1061_20261105/generated/outputs/independent_tiny_SD_SWAP_1.json",
+      "sha256": "eb587ad07fce2c713f3e603a3ee31cbb6cee164b48dc77544994d7cf9ea1f82b"
+    },
+    {
+      "bytes": 308,
+      "path": "results/marathon82_1061_20261105/generated/outputs/independent_tiny_SD_SWAP_10.json",
+      "sha256": "e0850c35ce0e6933501f6f3824217a010b6acc8ba7e9b47a40e21423c6e3d425"
+    },
+    {
+      "bytes": 84,
+      "path": "results/marathon82_1061_20261105/generated/outputs/independent_tiny_SD_SWAP_11.json",
+      "sha256": "38688759025d67455344882884570e4a3db5b6eb5e3762a359fa82548d52e7b5"
+    },
+    {
+      "bytes": 84,
+      "path": "results/marathon82_1061_20261105/generated/outputs/independent_tiny_SD_SWAP_2.json",
+      "sha256": "31126d2da57f5548f2ea49dd89fbf2b26972f785e5c5551a00c92c7eba0d21df"
+    },
+    {
+      "bytes": 483,
+      "path": "results/marathon82_1061_20261105/generated/outputs/independent_tiny_SD_SWAP_3.json",
+      "sha256": "df38356695cea8917c1a9bf6725c3e5b9896d05293ec641ceb79bdee6ee34f1a"
+    },
+    {
+      "bytes": 308,
+      "path": "results/marathon82_1061_20261105/generated/outputs/independent_tiny_SD_SWAP_4.json",
+      "sha256": "7f80f3ca720bddcc3b0591682dfdbc91eb96be1b306c069562e7fc0341860cda"
+    },
+    {
+      "bytes": 84,
+      "path": "results/marathon82_1061_20261105/generated/outputs/independent_tiny_SD_SWAP_5.json",
+      "sha256": "1eabdfd94324f54ac6a60a13f64971e1258c380b0e7122337a33664db34650d9"
+    },
+    {
+      "bytes": 508,
+      "path": "results/marathon82_1061_20261105/generated/outputs/independent_tiny_SD_SWAP_6.json",
+      "sha256": "21b00e0e76428171231c86baa0210467725aaaeb7d86ffe6e4b204721dcd0e3c"
+    },
+    {
+      "bytes": 308,
+      "path": "results/marathon82_1061_20261105/generated/outputs/independent_tiny_SD_SWAP_7.json",
+      "sha256": "e9ed0403927e0822799d28137cf7669ea2d3258c4704325b3d1768d0570ac5e6"
+    },
+    {
+      "bytes": 84,
+      "path": "results/marathon82_1061_20261105/generated/outputs/independent_tiny_SD_SWAP_8.json",
+      "sha256": "74a2855e7b56771ab3405f8f1e609ec0f0e45e1229598785e0ee754c8d8454f0"
+    },
+    {
+      "bytes": 508,
+      "path": "results/marathon82_1061_20261105/generated/outputs/independent_tiny_SD_SWAP_9.json",
+      "sha256": "dbffc8a7af86fe94d134d9121063015fe1e408bc4267904757643cef19843cc7"
+    },
+    {
+      "bytes": 5926178,
+      "path": "results/marathon82_1061_20261105/generated/outputs/partition_3.drup",
+      "sha256": "3b491ca38a55cd2b3ef6cacc0dc00866f497f3c81d8bcdb45b1fed11738a26e7"
+    },
+    {
+      "bytes": 18,
+      "path": "results/marathon82_1061_20261105/generated/outputs/partition_9.drup",
+      "sha256": "4ec9f8d21c2212f2f84c99af7f0c6c6a0be76ade26c35985e877926bea8b681f"
+    },
+    {
+      "bytes": 150,
+      "path": "results/marathon82_1061_20261105/generated/outputs/price_FOLD4_0.json",
+      "sha256": "798cceb83ae20040941e3ae8aa6f99939ac7938a86265a4f10019c11097415cd"
+    },
+    {
+      "bytes": 5609,
+      "path": "results/marathon82_1061_20261105/generated/outputs/price_FOLD4_1.json",
+      "sha256": "183c26da7cd23822ccb58582e1c94a5e409f541fd8e13590ad7c995d1abb6a62"
+    },
+    {
+      "bytes": 5674,
+      "path": "results/marathon82_1061_20261105/generated/outputs/price_RAIL3_0.json",
+      "sha256": "96f36c56c5feb3ace26a1e6e335a987c20bb587f461129213a103dc19d5a62dc"
+    },
+    {
+      "bytes": 149,
+      "path": "results/marathon82_1061_20261105/generated/outputs/price_RAIL3_1.json",
+      "sha256": "f04fd54282cf9b5b3911f49cec3ff25faba571a75471d670eb39f85c4d6d0768"
+    },
+    {
+      "bytes": 150,
+      "path": "results/marathon82_1061_20261105/generated/outputs/price_SD_SWAP_0.json",
+      "sha256": "fd14b9ce81cf9142f0d0ed9d89e41ac08e7f61e212eab4e15cbd7332735aca7d"
+    },
+    {
+      "bytes": 5719,
+      "path": "results/marathon82_1061_20261105/generated/outputs/price_SD_SWAP_1.json",
+      "sha256": "370d65584e2f9aa4c20d92751560a8a10f29d477ce696322faa4c20f903671d3"
+    },
+    {
+      "bytes": 4251656,
+      "path": "results/marathon82_1061_20261105/generated/readability27.npy",
+      "sha256": "2b01ef8ccd90d54b41737d4b5e94c131a96f4bbf3891c130585f759277546fd3"
+    },
+    {
+      "bytes": 1345501,
+      "path": "results/marathon82_1061_20261105/generated/reservation_inventory.json",
+      "sha256": "0e55ee3f43df1132b3ea1c9e351c5b54d1f1d7736c1df9ecf34613ceb64c0829"
+    }
+  ],
+  "files_count": 437,
+  "historical_failure": "generated/controls_initial.py and CONTROL_DEVELOPMENT1061 preserve the first uncaught FOLD4 fault. A clean reproduction must retain its FAILED_CONTROL decision; repaired diagnostics are not restored admission.",
+  "owned_root": "results/marathon82_1061_20261105/generated",
+  "regeneration": "Use a NEW owned output directory and START; the original Stage5 Eye authorization is consumed. Rebuild from the compact scripts and frozen1061xxxxxx seeds. Never execute the original Eye controller again."
+}
