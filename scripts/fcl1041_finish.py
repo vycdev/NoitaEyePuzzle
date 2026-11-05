@@ -21,6 +21,7 @@ def main():
  clock('closeout_report_start');c=read(R/'CENSUS1041.json');pilot=read(R/'PILOT1041.json');gate=read(R/'GATE1041.json')if(R/'GATE1041.json').exists()else dict(status='UNRUN_PILOT_FAIL',positive_passes=0,exact=0,negative_passes=0);d=read(R/'DEATH_COMPARISON1041.json');recount=read(R/'RECOUNT1041.json');assert recount['status']=='PASS'
  eye_result=read(R/'EYE_RUN1041.json');assert eye_result['status']=='EYE_RUN_EMPTY'and eye_result['key_outputs']==0,'ALERT_OUTPUT_REQUIRES_REVIEW_BEFORE_EMPTY_REPORT'
  if gate['status']=='GATE_PASS':next_task='Census the independently frozen Finnish openings from step 1040 under CL, then admit only statistically qualified survivors to the gated1041decoder.'
+ elif pilot['status']=='PASS':next_task='Benchmark a serial replica-exchange card-naming sampler on fresh Finnish CL plants with one surviving keyword and the unchanged language assets.'
  else:next_task='Use the sealed Finnish CL pilot anatomy to isolate the naming-search failure on fresh synthetic plants with the true action keyword supplied.'
  folds=fold_pending();foldreceipt=read(R/'LEDGER_FOLD1041.json');lp=ROOT/'notes/IDEAS.md';ledger=lp.read_text();marker='<!-- BEGIN_STEP1041 -->';assert marker not in ledger
  gate_details=(f"gate {gate['positive_passes']}/4 owner passes, {gate['exact']}/4 exact, {gate['negative_passes']}/8 negative passes"if gate['status']!='UNRUN_PILOT_FAIL'else'gate not run because the two-case pilot prerequisite failed; zero gate plants or calls')
@@ -52,6 +53,13 @@ NEXT: {next_task}
  elapsed=(dt.datetime.now(dt.timezone.utc)-START).total_seconds()/60
  ctrl=read(R/'CONTROLS1041.json');res=read(R/'RESERVATIONS1041.json');price=read(R/'PRICING1041.json')
  table='\n'.join(f'|{name}|{x["keyword_deaths"]:,}|'+', '.join(f'{k}: {v:,}'for k,v in x['body_histogram'].items())+'|'+', '.join(f'{k}: {v:,}'for k,v in x['position_histogram'].items())+'|'for name,x in [('A30CL Eye',d['CL_A30_Eye']),('A30CL null',d['CL_A30_null']),('A27CL historical20',d['CL_A27_frozen20']),('A30A4 Eye',d['A4_A30_Eye'])])
+ recovery_rows=[]
+ for group,trial in [('pilot',pilot),('gate',gate)]:
+  for item in trial.get('grades',[]):
+   if item['kind']!='positive':continue
+   g=item['grade'];s=item['call']['summary'];recovery_rows.append(f'|{group}: {item["name"]}|{g["correct"]}/{g["total"]}|{g["owner_pass"]}|{s["seconds"]:.3f}|{s["status"]}|{len(g.get("allocation",[]))}|')
+ recovery_table='|Plant|Correct characters|Owner rule|Native seconds|Search status|Surviving roots|\n|---|---:|---|---:|---|---:|\n'+'\n'.join(recovery_rows)
+ negative_caps=sum(x['call']['summary']['status']=='UNKNOWN'for x in gate.get('grades',[])if x['kind']!='positive')
  report=f'''# Finnish openings under CL — step 1041
 
 **No readable Eye text appeared. Verdict: {c['verdict']}; {pilot['status']}; {gate['status']}; EYE_RUN_EMPTY.** Readable recovered text, when present, belongs only to public-book synthetic controls/plants. The frozen1,480entry Finnish A30 menu leaves **Eye {c['eye_alive']}/{c['selected_entries']} and null {c['null_alive']}/{c['selected_entries']} surviving entries**, exact one-sided paired p={c['paired_one_sided_p']}. This settles only those openings, CL, the993A30chart and the full810,000keyword domain.
@@ -90,7 +98,11 @@ DEATH_COMPARISON1041preserves every body-position bin and normalization limits. 
 
 The exposed151-letter pilot requires **both2plants exact within300seconds each** and seals both outputs before answer grading. Result: **{pilot['exact']}/2exact, {pilot['status']}**. All roots, true-root retention, per-root work allocation, best decoded depth/logP and caps are retained. No score or partial projection counts as recovered text and no failed plant is retuned or retried. Source windows follow the unchanged1031law with36openingforks and18copied34character passages, disclosed seams rather than nine continuous documents.
 
+{recovery_table}
+
 Gate status **{gate['status']}**: **{gate_details}**. Gate execution is conditional on the two-case pilot passing. A run freezes and pushes four fresh source books, seeds, framing,810,000root domain,300second caps, unchanged solver/model and4wrong-opening+4structural-null negatives before generating any plant. All12outputs are sealed before revealing any positive answers. The owner rule requires at least3/4with≥98percentcorrect, both complete legal keys certifying every residual's ciphertext equivalence, exact re-encryption of every body and no readable negatives. Zero complete negative emissions is the stricter applied check. Capped no-output negatives are UNKNOWN for exclusion. Separate evaluator answer files provide procedural separation in one executor, not OS or independent-human blinding.
+
+Matched negative caps: **{negative_caps}**. Their no-output status earns no model-exclusion credit. Individual negative inputs, status, timing and zero-emission checks remain in GATE1041.
 
 **EYE_RUN_EMPTY:** no fitted Eye naming call is made without both GATE_PASS and census survivors beating nulls. The census itself is propagation-only and is not a decode attempt or owner-gate credit. No partial guessed Eye plaintext is emitted. No source/menu expansion or changed decoder is licensed by a failed pilot/gate.
 

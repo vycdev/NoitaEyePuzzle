@@ -38,12 +38,20 @@ def recount():
  assert ee==c['Eye_only']and nn==c['null_only']and float(tail)==c['paired_one_sided_p']and (tail<Fraction(1,100))==c['signal']
  # Recheck every null from actual parent/child values, not certificate flags.
  from fcl1041_nulls import lcp
- parent=read(G/'Eye_census_parent.json')['ciphertext'];flat=sum(parent,[]);off=[sum(LENGTHS[:i])for i in range(9)];null_checks=0
+ Eye_parent=read(G/'Eye_census_parent.json')['ciphertext'];off=[sum(LENGTHS[:i])for i in range(9)];null_checks=Counter()
  def pattern(z):
   names={};return [names.setdefault(x,len(names))for x in z]
- for r in rows:
-  if r['kind']!='null':continue
-  saved=read(G/f'null_{r["entry"]}.json');child=saved['ciphertext'];cert=saved['certificate'];cf=sum(child,[]);mask=[False]*1027;fixed=[False]*1027
+ def null_cases():
+  for r in rows:
+   if r['kind']!='null':continue
+   saved=read(G/f'null_{r["entry"]}.json');yield 'Eye',Eye_parent,saved['ciphertext'],saved['certificate'],1041900000+4*r['entry']
+  if(R/'GATE_INPUT_SEAL1041.json').exists():
+   gate_calls=read(R/'GATE_INPUT_SEAL1041.json')['calls'];by_name={x['name']:x for x in gate_calls};protocol=read(R/'GATE_PROTOCOL1041.json')
+   for c in gate_calls:
+    if c['kind']!='null':continue
+    i=int(c['name'].removeprefix('gate_null'));parent=read(by_name['gate_positive'+str(i)]['packet']['path'])['ct'];child=read(c['packet']['path'])['ct'];cert=read(c['certificate']['path']);yield 'gate',parent,child,cert,protocol['null_seeds'][i]
+ for kind,parent,child,cert,expected_seed in null_cases():
+  flat=sum(parent,[]);cf=sum(child,[]);mask=[False]*1027;fixed=[False]*1027
   for b,n in enumerate(SHAPE):fixed[off[b]:off[b]+n+1]=[True]*(n+1)
   for h in cert['blocks']:
    i,j,s,t,u,v=h['i'],h['j'],h['s'],h['t'],h['u'],h['v'];assert pattern(child[i][s:t])==pattern(child[j][u:v])and h['n']-len(set(child[i][s:t]))==h['rich']and sum(x==y for x,y in zip(child[i][s:t],child[j][u:v]))==h['literal']
@@ -54,7 +62,7 @@ def recount():
   assert list(map(len,child))==LENGTHS and set(cf)==set(range(83))and all(Counter(x)==Counter(y)for x,y in zip(parent,child))and all(x!=y for b in child for x,y in zip(b,b[1:]))
   assert all(lcp(parent[i],parent[j])==lcp(child[i],child[j])for i,j in itertools.combinations(range(9),2))and all(not f or x==y for f,x,y in zip(fixed,flat,cf))
   perm=cert['permutation'];assert sorted(perm)==list(range(83))and all(not m or y==perm[x]for m,x,y in zip(mask,flat,cf))and sum(x!=y for x,y in zip(flat,cf))>=30
-  free=[i for i in range(1027)if not mask[i]and not fixed[i]];assert sum(flat[i]!=cf[i]for i in free)>=max(1,len(free)//10);assert cert['seed']==1041900000+4*r['entry'];null_checks+=1
+  free=[i for i in range(1027)if not mask[i]and not fixed[i]];assert sum(flat[i]!=cf[i]for i in free)>=max(1,len(free)//10);assert cert['seed']==expected_seed;null_checks[kind]+=1
  nullseal=read(R/'NULL_CENSUS_SEAL1041.json');eyeseal=read(R/'EYE_CENSUS_SEAL1041.json');assert nullseal['utc']<eyeseal['utc']
  null_order=[j for j,x in enumerate(calls)if x['name'].startswith('census_null_')];eye_order=[j for j,x in enumerate(calls)if x['name'].startswith('census_Eye_')];assert max(null_order)<min(eye_order)and len(null_order)==len(eye_order)==c['selected_entries']
  for sealed in (nullseal,eyeseal):assert sha(sealed['file']['path'])==sealed['file']['sha256']
@@ -68,7 +76,7 @@ def recount():
    if row['kind']!='positive' or not row['grade']['emissions']:continue
    call=calls_by[row['name']];p=read(call['packet']['path']);ans=read(call['answer']['path']);out=[json.loads(x)for x in Path(row['call']['output']['path']).read_text().splitlines()];h=next(x for x in out if 'w'in x);g=grader(83,30,p['ct'],h['w'],h['q'],ans);assert g['correct']==row['grade']['correct']and g['owner_pass']==row['grade']['owner_pass'];grade_checks.append(dict(name=row['name'],grade=g))
  write(G/'recount_calls.json',checked)
- write(R/'RECOUNT1041.json',dict(status='PASS',native_calls=len(calls),calls_by_engine=dict(by),keyword_visits=visits,emitted_witnesses=emissions,independently_reencrypted_characters=chars,capped_calls=caps,census_eye_alive=counts['Eye'],census_null_alive=counts['null'],census_keywords=c['keywords'],exact_paired_tail=dict(Eye_only=ee,null_only=nn,numerator=tail.numerator,denominator=tail.denominator,p=float(tail)),nulls_before_Eye=True,independently_recertified_Eye_nulls=null_checks,call_recount=pin(G/'recount_calls.json'),independent1023CLadapter_grades=grade_checks,grader=pin(ROOT/'scripts/rt1023_common.py'),physical_adapter=pin(ROOT/'scripts/fcl1041_recount.py'),no_new_solver_calls=True));clock('closeout_recount_complete',calls=len(calls),emissions=emissions,characters=chars)
+ write(R/'RECOUNT1041.json',dict(status='PASS',native_calls=len(calls),calls_by_engine=dict(by),keyword_visits=visits,emitted_witnesses=emissions,independently_reencrypted_characters=chars,capped_calls=caps,census_eye_alive=counts['Eye'],census_null_alive=counts['null'],census_keywords=c['keywords'],exact_paired_tail=dict(Eye_only=ee,null_only=nn,numerator=tail.numerator,denominator=tail.denominator,p=float(tail)),nulls_before_Eye=True,independently_recertified_Eye_nulls=null_checks['Eye'],independently_recertified_gate_nulls=null_checks['gate'],call_recount=pin(G/'recount_calls.json'),independent1023CLadapter_grades=grade_checks,grader=pin(ROOT/'scripts/rt1023_common.py'),physical_adapter=pin(ROOT/'scripts/fcl1041_recount.py'),no_new_solver_calls=True));clock('closeout_recount_complete',calls=len(calls),emissions=emissions,characters=chars)
 
 def manifest():
  files=[]
