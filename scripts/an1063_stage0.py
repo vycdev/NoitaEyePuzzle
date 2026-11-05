@@ -1,8 +1,8 @@
 """Read committed source descriptors only; reject protected namespaces first."""
 from an1063_common import *
 STEPS={1004,*range(1006,1063)}
-DENY=['joint_long','jl964','longjob','long_job','lj1050','tt1015_remainder_1050','cl_census_anneal_1035','/generated/','/raw/','/truth/','/answers/']
-def audit():
+DENY=['joint_long','jl964','longjob','long_job','lj1050','1045','1050','tt1015','tolerant_windows_1015','cl_census_anneal_1035','/generated/','/raw/','/truth/','/answers/']
+def audit(tag=''):
     subprocess.run(['git','-c','pack.threads=1','fetch','origin','main'],check=True)
     ids={35414,49621,47634,75017};hashes=set();rows=[];seen=set();heads=[];coverage=set()
     def walk(x,key=''):
@@ -25,7 +25,7 @@ def audit():
             head=subprocess.check_output(['git','rev-parse',ref],cwd=root,text=True).strip()
             heads.append(dict(lane=lane,ref=ref,head=head))
             specs=[f':(glob)results/*/*{tag}*.json' for tag in tags]
-            excludes=[':(exclude)results/'+v+'*' for v in DENY if '/' not in v]
+            excludes=[':(exclude,icase)results/*'+v+'*' for v in DENY if '/' not in v]
             # Enumerate top-level JSON metadata only, applying namespace exclusions first.
             paths=subprocess.check_output(['git','ls-files','--',':(glob)results/*/*.json',*excludes],cwd=root,text=True).splitlines()
             if ref=='origin/main':paths+=subprocess.check_output(['git','diff','--name-only','HEAD',ref,'--',':(glob)results/*/*.json',*excludes],cwd=root,text=True).splitlines()
@@ -53,8 +53,9 @@ def audit():
                     seen.add(h)
                     try:walk(json.loads(data))
                     except ValueError:pass
-    write(G/'freshness_inventory.json',dict(files=rows,ids=sorted(ids),hashes=sorted(hashes)))
-    return dict(heads=heads,observations=len(rows),unique_blobs=len(seen),coverage=sorted(coverage),missing_steps=sorted(STEPS-coverage),inventory=pin(G/'freshness_inventory.json'),filter=DENY,ids=sorted(ids),hashes=sorted(hashes))
+    dest=G/(f'freshness_{tag}_inventory.json' if tag else 'freshness_inventory.json')
+    write(dest,dict(files=rows,ids=sorted(ids),hashes=sorted(hashes)))
+    return dict(heads=heads,observations=len(rows),unique_blobs=len(seen),coverage=sorted(coverage),missing_steps=sorted(STEPS-coverage),inventory=pin(dest),filter=DENY,ids=sorted(ids),hashes=sorted(hashes))
 def main():
     clock('stage0_before',restart_does_not_reset_clock=True)
     old=read(OLD/'PINS1057.json');files=[]

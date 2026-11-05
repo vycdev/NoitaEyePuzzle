@@ -20,6 +20,7 @@ SHAPE = [24,24,0,0,0,0,0,0,0]
 ABC = {27:'abcdefghijklmnopqrstuvwxyz ',30:'abcdefghijklmnopqrstuvwxyzäöå '}
 def read(p): return json.loads(Path(p).read_text(encoding='utf-8-sig'))
 def canon(x): return json.dumps(x,sort_keys=True,separators=(',',':'),ensure_ascii=False,allow_nan=False)
+def digest(x): return hashlib.sha256(canon(x).encode()).hexdigest()
 def write(p,x):
     p=Path(p);p.parent.mkdir(parents=True,exist_ok=True)
     p.write_text(json.dumps(x,indent=2,sort_keys=True,ensure_ascii=False,allow_nan=False)+'\n')

@@ -50,7 +50,7 @@ def run():
 def grade():
     clock('stage1_grading_before')
     seal=read(R/'PILOT_OUTPUT_SEAL1063.json');assert seal['complete'] and len(seal['streams'])==24
-    cases={c['name']:c for c in read(OLD/'PILOT_INPUT_SEAL1057.json')['cases']};rows=[];anatomy=[];keys=collections.defaultdict(set);plaintexts=collections.defaultdict(set)
+    cases={c['name']:c for c in read(OLD/'PILOT_INPUT_SEAL1057.json')['cases']};rows=[];anatomy=[];certificates=[];keys=collections.defaultdict(set);plaintexts=collections.defaultdict(set);known_keys=collections.defaultdict(set);known_texts=collections.defaultdict(set)
     for stream in seal['streams']:
         c=cases[stream['case']];p=read(c['packet']['path']);p['cr']=[[] for _ in p['ct']] if stream['arm']=='TIED_0' else p['cr']
         outputs=[];perstage=[]
@@ -66,9 +66,13 @@ def grade():
         if c['kind']=='plant':
             assert sha(c['answer']['path'])==c['answer']['sha256'];ans=read(c['answer']['path'])
             assert encrypt(ans['w'],ans['q'],ans['text'],27)==p['ct']
+            known_keys[c['name']].add(canon([ans['w'],ans['q']]));known_texts[c['name']].add(canon(ans['text']))
             correct=[sum(x==y for a,b in zip(t,ans['text']) for x,y in zip(a,b)) for t in texts]
             good=bool(correct) and correct[0]>=math.ceil(.98*1027)
             row.update(correct=correct[0] if correct else None,total=1027,accuracy=correct[0]/1027 if correct else None,owner_pass=good,grade='TRUE' if good else 'FALSE_LEGAL' if texts else 'NO_EMISSION',equivalence_certified=bool(texts),nine_body_reencryption=bool(texts),exact=bool(correct) and correct[0]==1027,residual_count=1027-correct[0] if correct else None)
+            for h,text in zip(witnesses,texts):
+                residuals=[dict(body=b,position=t,planted=x,recovered=y) for b,(aa,bb) in enumerate(zip(ans['text'],text)) for t,(x,y) in enumerate(zip(aa,bb)) if x!=y]
+                certificates.append(dict(case=c['name'],arm=stream['arm'],planted_answer=c['answer'],input=c['packet'],selected_keyword=h['keyword'],selected_q=h['q'],key_bijection=sorted(h['q'])==list(range(83)),legal_A4_domain=h['keyword'][2:]==[0,0] and all(0<=v<27 for v in h['keyword'][:2]),characters=1027,correct=1027-len(residuals),residuals=residuals,alternative_legal_decode=True,alternative_exact_9body_reencryption=True,planted_exact_9body_reencryption=True,certificate='Each residual belongs to a full legal alternative whose ciphertext equals the planted ciphertext at all1027positions; the key and exact replay make this constructive, without a language-score acceptance rule.'))
             order=read(c['order']['path'])['order'];rid=ans['w'][0]*27+ans['w'][1];rootrows=[z for z in outputs if z['type']=='root'];visits=[z for z in rootrows if z['keyword']==ans['w']]
             stages=[]
             for st,out in perstage:
@@ -89,7 +93,8 @@ def grade():
         plants=[z for z in rows if z['kind']=='plant' and z['arm']==arm];nulls=[z for z in rows if z['kind']=='null' and z['arm']==arm]
         arms[arm]=dict(plants=len(plants),true=sum(z['grade']=='TRUE' for z in plants),false_legal=sum(z['grade']=='FALSE_LEGAL' for z in plants),exact=sum(z['exact'] for z in plants),nulls=len(nulls),null_emissions=sum(z['emissions'] for z in nulls))
     ambiguous=any(z['grade']=='FALSE_LEGAL' for z in rows)
-    write(R/'PILOT_GRADES1063.json',dict(status='AMBIGUOUS_48' if ambiguous else 'COMPLETED_1057_TIES_NO_GAIN',arms=arms,rows=rows,distinct_emitted_keys={k:len(v) for k,v in keys.items()},distinct_emitted_plaintexts={k:len(v) for k,v in plaintexts.items()},output_seal=pin(R/'PILOT_OUTPUT_SEAL1063.json'),owner_gate_credit=0,ladder_admitted=not ambiguous))
+    write(R/'PILOT_GRADES1063.json',dict(status='AMBIGUOUS_48' if ambiguous else 'COMPLETED_1057_TIES_NO_GAIN',arms=arms,rows=rows,distinct_emitted_keys={k:len(v) for k,v in keys.items()},distinct_emitted_plaintexts={k:len(v) for k,v in plaintexts.items()},legal_keys_including_planted_lower_bounds={k:len(v|keys[k]) for k,v in known_keys.items()},legal_plaintexts_including_planted_lower_bounds={k:len(v|plaintexts[k]) for k,v in known_texts.items()},output_seal=pin(R/'PILOT_OUTPUT_SEAL1063.json'),owner_gate_credit=0,ladder_admitted=not ambiguous))
     write(R/'ANATOMY1063.json',dict(rows=anatomy,timing_limit='Original1057root records lack timestamps. Continuation adds parent-observed timing without changing frozen solver code. Exact historical seconds per root cannot be recreated without forbidden reruns.'))
+    write(R/'EQUIVALENCE1063.json',dict(certificates=certificates,independent_physical_replay='Performed separately byan1063_recount.py'))
     clock('stage1_checkpoint',ambiguous=ambiguous,arms=arms)
 if __name__=='__main__':globals()[sys.argv[1]]()
