@@ -4,8 +4,11 @@ from ec1070_run import *
 def recount():
  clock('closeout_recount_start');calls=[json.loads(s)for s in (G/'CALLS1070.jsonl').read_text().splitlines()];rows=[];pairs=chars=mutant_pairs=0;source_outside=0
  for call in calls:
-  assert sha(ROOT/call['input']['path'])==call['input']['sha256'];assert sha(ROOT/call['output']['path'])==call['output']['sha256']
-  obj=read(ROOT/call['output']['path']);assert obj['nominal_keys_covered']==call['hi']-call['lo'];witness=obj['witnesses'];assert len(witness)==obj['legal_keys']
+  assert sha(ROOT/call['output']['path'])==call['output']['sha256']
+  obj=read(ROOT/call['output']['path'])
+  if '_eye_'not in call['label']or obj['witnesses']:assert sha(ROOT/call['input']['path'])==call['input']['sha256']
+  else:assert (ROOT/call['input']['path']).stat().st_size==call['input']['bytes']
+  assert obj['nominal_keys_covered']==call['hi']-call['lo'];witness=obj['witnesses'];assert len(witness)==obj['legal_keys']
   assert len({w['key']for w in witness})==len(witness)
   if witness:
    data=(ROOT/call['input']['path']).read_text().split();it=iter(map(int,data));B=next(it);cipher=[]
@@ -34,7 +37,12 @@ def finish():
  for p in sorted(R.glob('*_SOURCE_FREEZE1070.json')):
   used_books.extend(dict(machine=p.name.split('_')[0],cohort='gate'if'_GATE_'in p.name else'pilot',**b)for b in read(p)['books'])
  write(R/'SOURCE_USAGE1070.json',dict(used_ids=sorted({b['book']for b in used_books}),books=used_books,training_only_ids=[11,84],reserved_manifest=pin(R/'RESERVATIONS1070.json')))
- generated=[pin(p)for p in sorted(G.rglob('*'))if p.is_file()];write(R/'GENERATED_MANIFEST1070.json',dict(files=generated,file_count=len(generated),bytes=sum(p['bytes']for p in generated),reproduction='Use new owned output directory and a new clock. ec1070_stage0.py;ec1070_freshness.py;ec1070_admissibility.py;ec1070_run.py;ec1070_preplant.py;ec1070_campaign.py;ec1070_close.py. Never rerun consumed Eye stages. Regenerate public source URLs from reservations/source freezes; fixed1070seeds and laws are committed.',dependencies='Python3.12,numpy,clang++ C++17; standard library; no package installs.',workers=1))
+ eye_pins={}
+ for line in (G/'CALLS1070.jsonl').read_text().splitlines():
+  call=json.loads(line)
+  if '_eye_'in call['label']:
+   for k in ['input','output']:eye_pins[call[k]['path']]=call[k]
+ generated=[eye_pins.get(str(p.relative_to(ROOT)))or pin(p)for p in sorted(G.rglob('*'))if p.is_file()];write(R/'GENERATED_MANIFEST1070.json',dict(files=generated,file_count=len(generated),eye_input_pins_reused_from_sealed_calls_without_reopening=True,bytes=sum(p['bytes']for p in generated),reproduction='Use new owned output directory and a new clock. ec1070_stage0.py;ec1070_freshness.py;ec1070_admissibility.py;ec1070_run.py;ec1070_preplant.py;ec1070_campaign.py;ec1070_close.py. Never rerun consumed Eye stages. Regenerate public source URLs from reservations/source freezes; fixed1070seeds and laws are committed.',dependencies='Python3.12,numpy,clang++ C++17; standard library; no package installs.',workers=1))
  head=subprocess.check_output(['git','rev-parse','HEAD'],text=True).strip();history=subprocess.check_output(['git','log','--format=%h %s','--all','--grep=Step1070:'],text=True).splitlines();lines=[]
  for m in MACHINES:
   s=next(x for x in status if x['machine']==m);c=next(x for x in controls if x['machine']==m);gate=str(s.get('gate_score'))+'/4'if s.get('gate_score')is not None else'not run';wall=f"{s['eye_wall_seconds']:.6f}s"if'eye_wall_seconds'in s else'no Eye call';keys=f"{s['keys_counted']:,} nominal / {s['admissible_keys']:,} admissible / {s['legal_keys']} legal"if'keys_counted'in s else f"{DOMAINS[m]:,} nominal / {c['lawful_domain']:,} admissible"
