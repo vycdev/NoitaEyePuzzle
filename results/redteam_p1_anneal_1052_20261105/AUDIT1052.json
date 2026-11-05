@@ -1,0 +1,61 @@
+{
+  "P1": {
+    "binary": {
+      "bytes": 97200,
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane3/results/hybrid_naming_1019_20261104/generated/batch_engine",
+      "sha256": "1a2e23137b10e24e0326d3819d84c62531e14c7069d830709989cf0b9921fa52"
+    },
+    "initial_state": "same serialized unknown q and full domains; unchanged arm2; original frozen action and language tables; arm1 starts afresh without annealer best naming",
+    "inspection_lines": [
+      185,
+      186,
+      188,
+      197,
+      198,
+      199,
+      201,
+      202,
+      206
+    ],
+    "new_implementation_did_not_read_or_copy_annealing_code": true,
+    "source_hash_only": {
+      "bytes": 12561,
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/scripts/hy1019_engine.cpp",
+      "sha256": "3b94dd5561a6472b01b14231f11e7d1a17d03b77e24ab5e87c9469f9b9f0a1c6"
+    },
+    "static_IO_audit": "After the new engine was committed, inspected only original file-open and stdin initialization statements: two immutable ifstreams (action bytes and LM), q initialized to -1 then stdin, ciphertext and crib stdin, preferred naming trailer only arm5 (unused). No answer or source/key seed file read."
+  },
+  "allowed_input_fields": [
+    "n",
+    "a",
+    "ct",
+    "cr",
+    "dom",
+    "q",
+    "cap",
+    "limit",
+    "seed",
+    "arm"
+  ],
+  "answer_files": "Opened only by evaluator after a per-output SHA seal; same executor procedural separation, not OS blinding",
+  "controls_supplied_keys": "Four explicit controls intentionally supply keys; scientific replay and fresh calls do not.",
+  "new_engine": {
+    "initial_state": "stdin ciphertext, supplied crib prefixes, all A4 keyword domains, all -1 naming, distinct public search RNG seed; compulsory crib bindings then shuffled unused sites",
+    "reads": "one immutable order5 float table only; C++ has no answer/plaintext/key/seed-file opens",
+    "source": {
+      "bytes": 7449,
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/scripts/rt1052_anneal.cpp",
+      "sha256": "b07b2432c6b70f995e916f9a410c5f58ab5838c8fcbac78f5f60064672ebcc77"
+    }
+  },
+  "no_1051_science_read": true,
+  "no_eye_input": true,
+  "parser_correction": "P1 witness has no text field. Initial control grader raised KeyError after output sealing; it now independently decodes the key, preserving all existing outputs and repeating no search. Four new/full-key controls subsequently pass.",
+  "seed_separation": "all task RNG seeds1052xxxxxx; source/key/search streams distinct; source and key seeds never in solver input",
+  "status": "PASS",
+  "wrapper": {
+    "bytes": 2943,
+    "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/scripts/rt1052_run.py",
+    "sha256": "bad7a2779155f8ea5fb19674f2761feb921c122d5eb42b8c25eaed03f8a58f22"
+  }
+}

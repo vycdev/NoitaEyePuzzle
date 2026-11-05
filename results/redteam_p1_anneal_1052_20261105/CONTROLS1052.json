@@ -1,0 +1,1285 @@
+{
+  "binary": {
+    "bytes": 78760,
+    "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/redteam_p1_anneal_1052_20261105/generated/anneal",
+    "sha256": "cc85b85767f19e321ebad7155b8977b75bac4e0900925121f36286f92608744e"
+  },
+  "characters_per_engine": 4108,
+  "clarification": "Reduced enumeration uses the new annealer action generator, fixed-point propagation, decoder and exact acceptance predicate; enumeration validates its complete feasible answer set, not stochastic completeness. No 151-letter benchmark plant exists yet.",
+  "exhaustive_sets_equal": 12,
+  "faults": [
+    {
+      "caught": true,
+      "type": "encrypter_shift"
+    },
+    {
+      "caught": true,
+      "type": "legality_nonbijective"
+    },
+    {
+      "caught": true,
+      "type": "acceptance_score_only_corrupted_text"
+    }
+  ],
+  "full_truths": [
+    {
+      "A": 27,
+      "calls": [
+        {
+          "arm": 2,
+          "cap": 10,
+          "emissions": 1,
+          "engine": "new",
+          "independent_reencryptions": 1,
+          "input": {
+            "bytes": 3694,
+            "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/redteam_p1_anneal_1052_20261105/generated/inputs/control_truth_0_new.in",
+            "sha256": "ed478ad35070ffcaf11c172a0cf4b7d3d57b82989544085e4bb1730696e48e38"
+          },
+          "name": "control_truth_0_new",
+          "output": {
+            "bytes": 3233,
+            "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/redteam_p1_anneal_1052_20261105/generated/outputs/control_truth_0_new.jsonl",
+            "sha256": "ac1f203fc795b65bda7adf3d3cba486b8cc617610ce24b79ba219d0f20a9e123"
+          },
+          "reused_sealed_control_only": true,
+          "sealed_before_grading_utc": "2026-11-05T05:04:51.038801+00:00",
+          "seed": 1052021000,
+          "summary": {
+            "best_depth": 1027,
+            "best_fitness": -1057.49136736,
+            "evaluations": 2,
+            "keys": 1,
+            "roots": 1,
+            "seconds": 0.002448375,
+            "status": "KEY",
+            "type": "summary"
+          },
+          "wall_seconds": 4.1601015254855156e-07,
+          "witness_times": [
+            0.001973625
+          ]
+        },
+        {
+          "arm": 2,
+          "cap": 10,
+          "emissions": 1,
+          "engine": "P1",
+          "independent_reencryptions": 1,
+          "input": {
+            "bytes": 3694,
+            "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/redteam_p1_anneal_1052_20261105/generated/inputs/control_truth_0_P1.in",
+            "sha256": "ed478ad35070ffcaf11c172a0cf4b7d3d57b82989544085e4bb1730696e48e38"
+          },
+          "name": "control_truth_0_P1",
+          "output": {
+            "bytes": 929,
+            "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/redteam_p1_anneal_1052_20261105/generated/outputs/control_truth_0_P1.jsonl",
+            "sha256": "8cd79568feb7e5255e523813df1aab0be0ffafcdb777d34e627f0da9c7d0aa53"
+          },
+          "reused_sealed_control_only": true,
+          "sealed_before_grading_utc": "2026-11-05T05:04:51.063125+00:00",
+          "seed": 1052021000,
+          "summary": {
+            "accepted": 0,
+            "active_discrepancy_budget": 0,
+            "best_fitness": -1057.49,
+            "best_prefix_depth": 1027,
+            "best_prefix_logp": -7219.49,
+            "best_q": [
+              79,
+              71,
+              70,
+              16,
+              25,
+              66,
+              31,
+              11,
+              42,
+              43,
+              20,
+              29,
+              39,
+              6,
+              67,
+              52,
+              3,
+              69,
+              77,
+              1,
+              51,
+              13,
+              53,
+              24,
+              38,
+              48,
+              14,
+              54,
+              30,
+              65,
+              15,
+              18,
+              9,
+              10,
+              0,
+              63,
+              56,
+              49,
+              50,
+              76,
+              60,
+              8,
+              7,
+              26,
+              61,
+              75,
+              82,
+              34,
+              81,
+              5,
+              28,
+              44,
+              55,
+              2,
+              46,
+              17,
+              21,
+              22,
+              35,
+              45,
+              59,
+              27,
+              80,
+              62,
+              33,
+              68,
+              73,
+              41,
+              37,
+              78,
+              74,
+              40,
+              4,
+              19,
+              47,
+              32,
+              12,
+              64,
+              57,
+              58,
+              23,
+              36,
+              72
+            ],
+            "completed_discrepancy_budget": -1,
+            "evaluations": 0,
+            "keys": 1,
+            "keywords_finished": 0,
+            "keywords_started": 1,
+            "nodes": 1,
+            "restarts": 0,
+            "seconds": 0.000514542,
+            "status": "WITNESS_LIMIT",
+            "type": "summary"
+          },
+          "wall_seconds": 4.159810487180948e-07,
+          "witness_times": [
+            0.000430208
+          ]
+        }
+      ],
+      "case": 0,
+      "characters": 1027
+    },
+    {
+      "A": 27,
+      "calls": [
+        {
+          "arm": 2,
+          "cap": 10,
+          "emissions": 1,
+          "engine": "new",
+          "independent_reencryptions": 1,
+          "input": {
+            "bytes": 3706,
+            "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/redteam_p1_anneal_1052_20261105/generated/inputs/control_truth_1_new.in",
+            "sha256": "dba91e7f9aa358d994c0b1dba8dab0d1c97be50ebf3d55a8239c4078b52e7e38"
+          },
+          "name": "control_truth_1_new",
+          "output": {
+            "bytes": 3218,
+            "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/redteam_p1_anneal_1052_20261105/generated/outputs/control_truth_1_new.jsonl",
+            "sha256": "eb3119e7db18522af73bb90ffd9ad3b02c7301e15fef7beb163f0c332b16adbd"
+          },
+          "reused_sealed_control_only": false,
+          "sealed_before_grading_utc": "2026-11-05T05:04:51.313093+00:00",
+          "seed": 1052021001,
+          "summary": {
+            "best_depth": 1027,
+            "best_fitness": -1251.21992456,
+            "evaluations": 2,
+            "keys": 1,
+            "roots": 1,
+            "seconds": 0.001840334,
+            "status": "KEY",
+            "type": "summary"
+          },
+          "wall_seconds": 0.15744870799244381,
+          "witness_times": [
+            0.001425959
+          ]
+        },
+        {
+          "arm": 2,
+          "cap": 10,
+          "emissions": 1,
+          "engine": "P1",
+          "independent_reencryptions": 1,
+          "input": {
+            "bytes": 3706,
+            "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/redteam_p1_anneal_1052_20261105/generated/inputs/control_truth_1_P1.in",
+            "sha256": "dba91e7f9aa358d994c0b1dba8dab0d1c97be50ebf3d55a8239c4078b52e7e38"
+          },
+          "name": "control_truth_1_P1",
+          "output": {
+            "bytes": 927,
+            "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/redteam_p1_anneal_1052_20261105/generated/outputs/control_truth_1_P1.jsonl",
+            "sha256": "f7759ab510f0675e85b9afac1f7256a26426e8df0d4d205974d964966428919c"
+          },
+          "reused_sealed_control_only": false,
+          "sealed_before_grading_utc": "2026-11-05T05:04:52.392603+00:00",
+          "seed": 1052021001,
+          "summary": {
+            "accepted": 0,
+            "active_discrepancy_budget": 0,
+            "best_fitness": -1251.22,
+            "best_prefix_depth": 1027,
+            "best_prefix_logp": -7413.22,
+            "best_q": [
+              39,
+              35,
+              33,
+              57,
+              28,
+              73,
+              82,
+              12,
+              8,
+              0,
+              56,
+              25,
+              32,
+              69,
+              7,
+              26,
+              77,
+              70,
+              38,
+              27,
+              18,
+              54,
+              74,
+              17,
+              48,
+              15,
+              67,
+              20,
+              62,
+              23,
+              42,
+              75,
+              53,
+              79,
+              13,
+              58,
+              5,
+              31,
+              4,
+              65,
+              81,
+              43,
+              21,
+              19,
+              9,
+              71,
+              11,
+              66,
+              76,
+              61,
+              78,
+              41,
+              36,
+              10,
+              52,
+              24,
+              63,
+              37,
+              68,
+              80,
+              29,
+              40,
+              60,
+              45,
+              55,
+              64,
+              46,
+              30,
+              72,
+              2,
+              1,
+              51,
+              47,
+              50,
+              34,
+              14,
+              59,
+              6,
+              3,
+              16,
+              22,
+              44,
+              49
+            ],
+            "completed_discrepancy_budget": -1,
+            "evaluations": 0,
+            "keys": 1,
+            "keywords_finished": 0,
+            "keywords_started": 1,
+            "nodes": 1,
+            "restarts": 0,
+            "seconds": 0.000645,
+            "status": "WITNESS_LIMIT",
+            "type": "summary"
+          },
+          "wall_seconds": 1.0644043749780394,
+          "witness_times": [
+            0.000551334
+          ]
+        }
+      ],
+      "case": 1,
+      "characters": 1027
+    },
+    {
+      "A": 30,
+      "calls": [
+        {
+          "arm": 2,
+          "cap": 10,
+          "emissions": 1,
+          "engine": "new",
+          "independent_reencryptions": 1,
+          "input": {
+            "bytes": 3691,
+            "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/redteam_p1_anneal_1052_20261105/generated/inputs/control_truth_2_new.in",
+            "sha256": "da09cbc2dbe8445bf7035ab4d5b8bb94ba770fb961bfee9232f2edc283948274"
+          },
+          "name": "control_truth_2_new",
+          "output": {
+            "bytes": 3236,
+            "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/redteam_p1_anneal_1052_20261105/generated/outputs/control_truth_2_new.jsonl",
+            "sha256": "118970cc1d840f4c47b4e565756f650e1f37c13d90b9f284b74b12f3e211f317"
+          },
+          "reused_sealed_control_only": false,
+          "sealed_before_grading_utc": "2026-11-05T05:04:53.197564+00:00",
+          "seed": 1052021002,
+          "summary": {
+            "best_depth": 1027,
+            "best_fitness": -2538.14886561,
+            "evaluations": 2,
+            "keys": 1,
+            "roots": 1,
+            "seconds": 0.0089305,
+            "status": "KEY",
+            "type": "summary"
+          },
+          "wall_seconds": 0.5040834999817889,
+          "witness_times": [
+            0.008323708
+          ]
+        },
+        {
+          "arm": 2,
+          "cap": 10,
+          "emissions": 1,
+          "engine": "P1",
+          "independent_reencryptions": 1,
+          "input": {
+            "bytes": 3691,
+            "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/redteam_p1_anneal_1052_20261105/generated/inputs/control_truth_2_P1.in",
+            "sha256": "da09cbc2dbe8445bf7035ab4d5b8bb94ba770fb961bfee9232f2edc283948274"
+          },
+          "name": "control_truth_2_P1",
+          "output": {
+            "bytes": 928,
+            "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/redteam_p1_anneal_1052_20261105/generated/outputs/control_truth_2_P1.jsonl",
+            "sha256": "506214af6368a0c4a443daccc88f6d307f88db727f7deccd4bfc0486eae5d21d"
+          },
+          "reused_sealed_control_only": false,
+          "sealed_before_grading_utc": "2026-11-05T05:04:55.582233+00:00",
+          "seed": 1052021002,
+          "summary": {
+            "accepted": 0,
+            "active_discrepancy_budget": 0,
+            "best_fitness": -2538.15,
+            "best_prefix_depth": 1027,
+            "best_prefix_logp": -8700.15,
+            "best_q": [
+              1,
+              27,
+              73,
+              34,
+              53,
+              28,
+              57,
+              7,
+              15,
+              62,
+              71,
+              47,
+              16,
+              70,
+              52,
+              80,
+              31,
+              64,
+              18,
+              24,
+              43,
+              23,
+              14,
+              3,
+              11,
+              5,
+              56,
+              33,
+              20,
+              4,
+              25,
+              39,
+              21,
+              19,
+              12,
+              68,
+              41,
+              13,
+              77,
+              58,
+              30,
+              66,
+              35,
+              67,
+              50,
+              36,
+              46,
+              76,
+              60,
+              78,
+              10,
+              75,
+              8,
+              2,
+              0,
+              65,
+              55,
+              9,
+              54,
+              40,
+              6,
+              37,
+              26,
+              17,
+              59,
+              29,
+              63,
+              74,
+              45,
+              81,
+              49,
+              38,
+              42,
+              82,
+              22,
+              48,
+              72,
+              61,
+              69,
+              44,
+              79,
+              32,
+              51
+            ],
+            "completed_discrepancy_budget": -1,
+            "evaluations": 0,
+            "keys": 1,
+            "keywords_finished": 0,
+            "keywords_started": 1,
+            "nodes": 1,
+            "restarts": 0,
+            "seconds": 0.000766084,
+            "status": "WITNESS_LIMIT",
+            "type": "summary"
+          },
+          "wall_seconds": 2.3259565829939675,
+          "witness_times": [
+            0.000641459
+          ]
+        }
+      ],
+      "case": 2,
+      "characters": 1027
+    },
+    {
+      "A": 30,
+      "calls": [
+        {
+          "arm": 2,
+          "cap": 10,
+          "emissions": 1,
+          "engine": "new",
+          "independent_reencryptions": 1,
+          "input": {
+            "bytes": 3700,
+            "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/redteam_p1_anneal_1052_20261105/generated/inputs/control_truth_3_new.in",
+            "sha256": "2720439a84611643f9fd508974f14ceaaa0dda7f955263ab79ea5ee1a192f0ac"
+          },
+          "name": "control_truth_3_new",
+          "output": {
+            "bytes": 3242,
+            "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/redteam_p1_anneal_1052_20261105/generated/outputs/control_truth_3_new.jsonl",
+            "sha256": "8d6097ce48882f0ff98925cccfd6be068da7cc6fa521dba607a773b7ac646b05"
+          },
+          "reused_sealed_control_only": false,
+          "sealed_before_grading_utc": "2026-11-05T05:04:55.764081+00:00",
+          "seed": 1052021003,
+          "summary": {
+            "best_depth": 1027,
+            "best_fitness": -2408.04402876,
+            "evaluations": 2,
+            "keys": 1,
+            "roots": 1,
+            "seconds": 0.000908625,
+            "status": "KEY",
+            "type": "summary"
+          },
+          "wall_seconds": 0.11970920898602344,
+          "witness_times": [
+            0.000705542
+          ]
+        },
+        {
+          "arm": 2,
+          "cap": 10,
+          "emissions": 1,
+          "engine": "P1",
+          "independent_reencryptions": 1,
+          "input": {
+            "bytes": 3700,
+            "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/redteam_p1_anneal_1052_20261105/generated/inputs/control_truth_3_P1.in",
+            "sha256": "2720439a84611643f9fd508974f14ceaaa0dda7f955263ab79ea5ee1a192f0ac"
+          },
+          "name": "control_truth_3_P1",
+          "output": {
+            "bytes": 925,
+            "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/redteam_p1_anneal_1052_20261105/generated/outputs/control_truth_3_P1.jsonl",
+            "sha256": "207cc4bdb5604fb7c71d94a49741f18aed93e7083f1fcda58570f6fb83cdf6ff"
+          },
+          "reused_sealed_control_only": false,
+          "sealed_before_grading_utc": "2026-11-05T05:04:58.846756+00:00",
+          "seed": 1052021003,
+          "summary": {
+            "accepted": 0,
+            "active_discrepancy_budget": 0,
+            "best_fitness": -2408.04,
+            "best_prefix_depth": 1027,
+            "best_prefix_logp": -8570.04,
+            "best_q": [
+              60,
+              0,
+              49,
+              47,
+              67,
+              14,
+              48,
+              15,
+              80,
+              43,
+              35,
+              21,
+              44,
+              33,
+              66,
+              37,
+              42,
+              7,
+              20,
+              75,
+              18,
+              26,
+              53,
+              36,
+              30,
+              16,
+              27,
+              23,
+              11,
+              38,
+              78,
+              72,
+              9,
+              12,
+              71,
+              45,
+              1,
+              63,
+              82,
+              70,
+              6,
+              65,
+              31,
+              25,
+              2,
+              29,
+              41,
+              56,
+              61,
+              55,
+              10,
+              24,
+              59,
+              52,
+              64,
+              74,
+              28,
+              5,
+              77,
+              17,
+              58,
+              40,
+              54,
+              8,
+              73,
+              46,
+              22,
+              13,
+              68,
+              81,
+              79,
+              19,
+              34,
+              3,
+              32,
+              62,
+              76,
+              39,
+              4,
+              57,
+              51,
+              50,
+              69
+            ],
+            "completed_discrepancy_budget": -1,
+            "evaluations": 0,
+            "keys": 1,
+            "keywords_finished": 0,
+            "keywords_started": 1,
+            "nodes": 1,
+            "restarts": 0,
+            "seconds": 0.000746,
+            "status": "WITNESS_LIMIT",
+            "type": "summary"
+          },
+          "wall_seconds": 2.9571241249796003,
+          "witness_times": [
+            0.000639709
+          ]
+        }
+      ],
+      "case": 3,
+      "characters": 1027
+    }
+  ],
+  "reduced_sets": [
+    {
+      "A": 2,
+      "call": {
+        "arm": 2,
+        "cap": 60,
+        "emissions": 16,
+        "engine": "new",
+        "independent_reencryptions": 16,
+        "input": {
+          "bytes": 97,
+          "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/redteam_p1_anneal_1052_20261105/generated/inputs/control_reduced_0.in",
+          "sha256": "71caef588f258a5f0d6f42552d34705e2386eb895370192991cb6c154e5dc1d8"
+        },
+        "name": "control_reduced_0",
+        "output": {
+          "bytes": 2290,
+          "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/redteam_p1_anneal_1052_20261105/generated/outputs/control_reduced_0.jsonl",
+          "sha256": "e2defc45521b7e03687496f19d62dadd18027fa915d6178ea311bfed49f07f82"
+        },
+        "reused_sealed_control_only": true,
+        "sealed_before_grading_utc": "2026-11-05T05:04:46.977627+00:00",
+        "seed": 1052011000,
+        "summary": {
+          "best_depth": 10,
+          "best_fitness": 60,
+          "evaluations": 480,
+          "keys": 16,
+          "roots": 4,
+          "seconds": 0.004558084,
+          "status": "KEY",
+          "type": "summary"
+        },
+        "wall_seconds": 2.910092007368803e-07,
+        "witness_times": [
+          7.9709e-05,
+          0.000646959,
+          0.000683875,
+          0.000704417,
+          0.003127917,
+          0.003400792,
+          0.003447917,
+          0.003481709,
+          0.003526459,
+          0.0035405,
+          0.003555042,
+          0.003566375,
+          0.0042595,
+          0.004362292,
+          0.00439175,
+          0.004406959
+        ]
+      },
+      "case": 0,
+      "engine_keys": 16,
+      "equal": true,
+      "n": 5,
+      "oracle_keys": 16
+    },
+    {
+      "A": 2,
+      "call": {
+        "arm": 2,
+        "cap": 60,
+        "emissions": 2,
+        "engine": "new",
+        "independent_reencryptions": 2,
+        "input": {
+          "bytes": 105,
+          "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/redteam_p1_anneal_1052_20261105/generated/inputs/control_reduced_1.in",
+          "sha256": "1f5894d19e3d4bc98503bace7fac709bdcedf4a98b8cf8fb2200bb8075635305"
+        },
+        "name": "control_reduced_1",
+        "output": {
+          "bytes": 404,
+          "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/redteam_p1_anneal_1052_20261105/generated/outputs/control_reduced_1.jsonl",
+          "sha256": "80bd20b066384001b5dbe2c98e2124c795aa28ed9df3761194d873b7f72cc2e5"
+        },
+        "reused_sealed_control_only": true,
+        "sealed_before_grading_utc": "2026-11-05T05:04:46.988834+00:00",
+        "seed": 1052011001,
+        "summary": {
+          "best_depth": 12,
+          "best_fitness": 72,
+          "evaluations": 24,
+          "keys": 2,
+          "roots": 4,
+          "seconds": 0.000332042,
+          "status": "KEY",
+          "type": "summary"
+        },
+        "wall_seconds": 5.409820005297661e-07,
+        "witness_times": [
+          0.000105667,
+          0.000284959
+        ]
+      },
+      "case": 1,
+      "engine_keys": 2,
+      "equal": true,
+      "n": 5,
+      "oracle_keys": 2
+    },
+    {
+      "A": 2,
+      "call": {
+        "arm": 2,
+        "cap": 60,
+        "emissions": 0,
+        "engine": "new",
+        "independent_reencryptions": 0,
+        "input": {
+          "bytes": 113,
+          "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/redteam_p1_anneal_1052_20261105/generated/inputs/control_reduced_2.in",
+          "sha256": "ee93c24e1bab7c4fa4f6bdd3a05cfd39df481aaa984169a0a8bd474c3db3efda"
+        },
+        "name": "control_reduced_2",
+        "output": {
+          "bytes": 130,
+          "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/redteam_p1_anneal_1052_20261105/generated/outputs/control_reduced_2.jsonl",
+          "sha256": "bdb1865a87474abda52f6bb5ee122329d336e969f6eb95547033bd34917edc74"
+        },
+        "reused_sealed_control_only": true,
+        "sealed_before_grading_utc": "2026-11-05T05:04:46.997197+00:00",
+        "seed": 1052011002,
+        "summary": {
+          "best_depth": 0,
+          "best_fitness": -1e+100,
+          "evaluations": 0,
+          "keys": 0,
+          "roots": 0,
+          "seconds": 6.6166e-05,
+          "status": "EMPTY",
+          "type": "summary"
+        },
+        "wall_seconds": 1.66997779160738e-07,
+        "witness_times": []
+      },
+      "case": 2,
+      "engine_keys": 0,
+      "equal": true,
+      "n": 5,
+      "oracle_keys": 0
+    },
+    {
+      "A": 2,
+      "call": {
+        "arm": 2,
+        "cap": 60,
+        "emissions": 16,
+        "engine": "new",
+        "independent_reencryptions": 16,
+        "input": {
+          "bytes": 97,
+          "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/redteam_p1_anneal_1052_20261105/generated/inputs/control_reduced_3.in",
+          "sha256": "20025eb42105b75fbd4fcc82a3390622504802e29f644279b4fff3ad5d447505"
+        },
+        "name": "control_reduced_3",
+        "output": {
+          "bytes": 2289,
+          "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/redteam_p1_anneal_1052_20261105/generated/outputs/control_reduced_3.jsonl",
+          "sha256": "13bda3e6a212e1c4ecf74c93d0a550555bdf6d983074156e5de0df3e680e9a44"
+        },
+        "reused_sealed_control_only": true,
+        "sealed_before_grading_utc": "2026-11-05T05:04:47.004320+00:00",
+        "seed": 1052011003,
+        "summary": {
+          "best_depth": 10,
+          "best_fitness": 60,
+          "evaluations": 480,
+          "keys": 16,
+          "roots": 4,
+          "seconds": 0.00116975,
+          "status": "KEY",
+          "type": "summary"
+        },
+        "wall_seconds": 2.500019036233425e-07,
+        "witness_times": [
+          6.65e-05,
+          0.000220458,
+          0.000374833,
+          0.000499083,
+          0.000549,
+          0.000576666,
+          0.000606041,
+          0.000633625,
+          0.0006715,
+          0.000701916,
+          0.000792041,
+          0.000824041,
+          0.000860625,
+          0.000883125,
+          0.000912375,
+          0.000934583
+        ]
+      },
+      "case": 3,
+      "engine_keys": 16,
+      "equal": true,
+      "n": 5,
+      "oracle_keys": 16
+    },
+    {
+      "A": 2,
+      "call": {
+        "arm": 2,
+        "cap": 60,
+        "emissions": 8,
+        "engine": "new",
+        "independent_reencryptions": 8,
+        "input": {
+          "bytes": 105,
+          "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/redteam_p1_anneal_1052_20261105/generated/inputs/control_reduced_4.in",
+          "sha256": "1f67a8b06b8464ec5035da9d0ac1cee595e109cd14d90b4a80cf5c6c50c4c617"
+        },
+        "name": "control_reduced_4",
+        "output": {
+          "bytes": 1234,
+          "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/redteam_p1_anneal_1052_20261105/generated/outputs/control_reduced_4.jsonl",
+          "sha256": "3aa385ccfc345bcc5a89977909a205f29d70592804a200051168634547eda85a"
+        },
+        "reused_sealed_control_only": true,
+        "sealed_before_grading_utc": "2026-11-05T05:04:47.010397+00:00",
+        "seed": 1052011004,
+        "summary": {
+          "best_depth": 12,
+          "best_fitness": 72,
+          "evaluations": 96,
+          "keys": 8,
+          "roots": 4,
+          "seconds": 0.000578292,
+          "status": "KEY",
+          "type": "summary"
+        },
+        "wall_seconds": 2.0899460650980473e-07,
+        "witness_times": [
+          7.8917e-05,
+          0.000209208,
+          0.000285083,
+          0.000319833,
+          0.000366167,
+          0.000393208,
+          0.00044975,
+          0.000480208
+        ]
+      },
+      "case": 4,
+      "engine_keys": 8,
+      "equal": true,
+      "n": 5,
+      "oracle_keys": 8
+    },
+    {
+      "A": 2,
+      "call": {
+        "arm": 2,
+        "cap": 60,
+        "emissions": 0,
+        "engine": "new",
+        "independent_reencryptions": 0,
+        "input": {
+          "bytes": 113,
+          "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/redteam_p1_anneal_1052_20261105/generated/inputs/control_reduced_5.in",
+          "sha256": "60a48bda5245dba8cb0a49265bfea9466f71a154c5ee52ef264fff5721790ec1"
+        },
+        "name": "control_reduced_5",
+        "output": {
+          "bytes": 130,
+          "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/redteam_p1_anneal_1052_20261105/generated/outputs/control_reduced_5.jsonl",
+          "sha256": "545633a2fb5ca7a31296f48666e00307cb10d5385a80207346abecac09d389e5"
+        },
+        "reused_sealed_control_only": true,
+        "sealed_before_grading_utc": "2026-11-05T05:04:47.016200+00:00",
+        "seed": 1052011005,
+        "summary": {
+          "best_depth": 0,
+          "best_fitness": -1e+100,
+          "evaluations": 0,
+          "keys": 0,
+          "roots": 0,
+          "seconds": 6.6375e-05,
+          "status": "EMPTY",
+          "type": "summary"
+        },
+        "wall_seconds": 3.7500285543501377e-07,
+        "witness_times": []
+      },
+      "case": 5,
+      "engine_keys": 0,
+      "equal": true,
+      "n": 5,
+      "oracle_keys": 0
+    },
+    {
+      "A": 2,
+      "call": {
+        "arm": 2,
+        "cap": 60,
+        "emissions": 16,
+        "engine": "new",
+        "independent_reencryptions": 16,
+        "input": {
+          "bytes": 97,
+          "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/redteam_p1_anneal_1052_20261105/generated/inputs/control_reduced_6.in",
+          "sha256": "83780b08bb93c26b20e8cedb654443342281ba3e55b78cb76107f846fac0c7de"
+        },
+        "name": "control_reduced_6",
+        "output": {
+          "bytes": 2290,
+          "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/redteam_p1_anneal_1052_20261105/generated/outputs/control_reduced_6.jsonl",
+          "sha256": "6a7829236392d3d3f14f888815222707bb8ff1df2e2293442c54020d4ac96bf6"
+        },
+        "reused_sealed_control_only": true,
+        "sealed_before_grading_utc": "2026-11-05T05:04:47.025583+00:00",
+        "seed": 1052011006,
+        "summary": {
+          "best_depth": 10,
+          "best_fitness": 60,
+          "evaluations": 480,
+          "keys": 16,
+          "roots": 4,
+          "seconds": 0.0011995,
+          "status": "KEY",
+          "type": "summary"
+        },
+        "wall_seconds": 1.66997779160738e-07,
+        "witness_times": [
+          7.7041e-05,
+          0.000368458,
+          0.000510916,
+          0.0005535,
+          0.000605791,
+          0.000637791,
+          0.000662583,
+          0.000690583,
+          0.000725833,
+          0.000753208,
+          0.000832666,
+          0.000860958,
+          0.000894625,
+          0.000920083,
+          0.000942,
+          0.000967375
+        ]
+      },
+      "case": 6,
+      "engine_keys": 16,
+      "equal": true,
+      "n": 5,
+      "oracle_keys": 16
+    },
+    {
+      "A": 2,
+      "call": {
+        "arm": 2,
+        "cap": 60,
+        "emissions": 8,
+        "engine": "new",
+        "independent_reencryptions": 8,
+        "input": {
+          "bytes": 105,
+          "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/redteam_p1_anneal_1052_20261105/generated/inputs/control_reduced_7.in",
+          "sha256": "59b77719eac6cc6fef48856f721e5ef76c422a2fc8ae454df8804cc4fc789203"
+        },
+        "name": "control_reduced_7",
+        "output": {
+          "bytes": 1227,
+          "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/redteam_p1_anneal_1052_20261105/generated/outputs/control_reduced_7.jsonl",
+          "sha256": "7ec2da409dc53b317be445e1d5993b36fc5f6f07d33604001361f5d4d39381c9"
+        },
+        "reused_sealed_control_only": true,
+        "sealed_before_grading_utc": "2026-11-05T05:04:47.042296+00:00",
+        "seed": 1052011007,
+        "summary": {
+          "best_depth": 12,
+          "best_fitness": 72,
+          "evaluations": 96,
+          "keys": 8,
+          "roots": 4,
+          "seconds": 0.000521,
+          "status": "KEY",
+          "type": "summary"
+        },
+        "wall_seconds": 4.159810487180948e-07,
+        "witness_times": [
+          6.9042e-05,
+          0.000155708,
+          0.000198417,
+          0.000236,
+          0.000302208,
+          0.000332542,
+          0.000376542,
+          0.00041125
+        ]
+      },
+      "case": 7,
+      "engine_keys": 8,
+      "equal": true,
+      "n": 5,
+      "oracle_keys": 8
+    },
+    {
+      "A": 2,
+      "call": {
+        "arm": 2,
+        "cap": 60,
+        "emissions": 0,
+        "engine": "new",
+        "independent_reencryptions": 0,
+        "input": {
+          "bytes": 119,
+          "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/redteam_p1_anneal_1052_20261105/generated/inputs/control_reduced_8.in",
+          "sha256": "f802dbc134edc126fe3df7af0f089888bfd8ceb80286560ad6750c7acf5e2dc6"
+        },
+        "name": "control_reduced_8",
+        "output": {
+          "bytes": 130,
+          "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/redteam_p1_anneal_1052_20261105/generated/outputs/control_reduced_8.jsonl",
+          "sha256": "30cd001550b183e56daeac47b690fc075d71a382fb5fc5e299ecd236e5ee750a"
+        },
+        "reused_sealed_control_only": true,
+        "sealed_before_grading_utc": "2026-11-05T05:04:48.151987+00:00",
+        "seed": 1052011008,
+        "summary": {
+          "best_depth": 0,
+          "best_fitness": -1e+100,
+          "evaluations": 0,
+          "keys": 0,
+          "roots": 0,
+          "seconds": 5.6083e-05,
+          "status": "EMPTY",
+          "type": "summary"
+        },
+        "wall_seconds": 5.00003807246685e-07,
+        "witness_times": []
+      },
+      "case": 8,
+      "engine_keys": 0,
+      "equal": true,
+      "n": 7,
+      "oracle_keys": 0
+    },
+    {
+      "A": 2,
+      "call": {
+        "arm": 2,
+        "cap": 60,
+        "emissions": 4,
+        "engine": "new",
+        "independent_reencryptions": 4,
+        "input": {
+          "bytes": 103,
+          "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/redteam_p1_anneal_1052_20261105/generated/inputs/control_reduced_9.in",
+          "sha256": "486999c483bdec3d484ce10264e2665ceb35aacb6acdec4776300f6ac241f8f2"
+        },
+        "name": "control_reduced_9",
+        "output": {
+          "bytes": 695,
+          "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/redteam_p1_anneal_1052_20261105/generated/outputs/control_reduced_9.jsonl",
+          "sha256": "31be0038a6af23e9b08787eadd56bde11aff1148bd956367a769b6be8c06399d"
+        },
+        "reused_sealed_control_only": true,
+        "sealed_before_grading_utc": "2026-11-05T05:04:48.845618+00:00",
+        "seed": 1052011009,
+        "summary": {
+          "best_depth": 10,
+          "best_fitness": 60,
+          "evaluations": 20160,
+          "keys": 4,
+          "roots": 4,
+          "seconds": 0.036411125,
+          "status": "KEY",
+          "type": "summary"
+        },
+        "wall_seconds": 7.089984137564898e-07,
+        "witness_times": [
+          0.011187708,
+          0.019309208,
+          0.030272708,
+          0.034050417
+        ]
+      },
+      "case": 9,
+      "engine_keys": 4,
+      "equal": true,
+      "n": 7,
+      "oracle_keys": 4
+    },
+    {
+      "A": 2,
+      "call": {
+        "arm": 2,
+        "cap": 60,
+        "emissions": 4,
+        "engine": "new",
+        "independent_reencryptions": 4,
+        "input": {
+          "bytes": 111,
+          "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/redteam_p1_anneal_1052_20261105/generated/inputs/control_reduced_10.in",
+          "sha256": "923f175cbf85e9483363ddaa5aec0e27db40667e39eb4ef0b323717bb9ff3658"
+        },
+        "name": "control_reduced_10",
+        "output": {
+          "bytes": 705,
+          "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/redteam_p1_anneal_1052_20261105/generated/outputs/control_reduced_10.jsonl",
+          "sha256": "a47de95490016117bc6622f62724bb3ead30407957d9020becf431511d043113"
+        },
+        "reused_sealed_control_only": true,
+        "sealed_before_grading_utc": "2026-11-05T05:04:50.143659+00:00",
+        "seed": 1052011010,
+        "summary": {
+          "best_depth": 12,
+          "best_fitness": 72,
+          "evaluations": 2880,
+          "keys": 4,
+          "roots": 4,
+          "seconds": 0.005599375,
+          "status": "KEY",
+          "type": "summary"
+        },
+        "wall_seconds": 4.169996827840805e-07,
+        "witness_times": [
+          0.00184175,
+          0.002300625,
+          0.002807625,
+          0.002985417
+        ]
+      },
+      "case": 10,
+      "engine_keys": 4,
+      "equal": true,
+      "n": 7,
+      "oracle_keys": 4
+    },
+    {
+      "A": 2,
+      "call": {
+        "arm": 2,
+        "cap": 60,
+        "emissions": 0,
+        "engine": "new",
+        "independent_reencryptions": 0,
+        "input": {
+          "bytes": 119,
+          "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/redteam_p1_anneal_1052_20261105/generated/inputs/control_reduced_11.in",
+          "sha256": "6f2b661d951ee2b376dc13f71d69c2122c0413600805f5b63fa52cfbcaaa4093"
+        },
+        "name": "control_reduced_11",
+        "output": {
+          "bytes": 130,
+          "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/redteam_p1_anneal_1052_20261105/generated/outputs/control_reduced_11.jsonl",
+          "sha256": "d28e8ee41c5b5eb0fecd2ff6294285c388c584399b2a39c60dbd51821f88d63c"
+        },
+        "reused_sealed_control_only": true,
+        "sealed_before_grading_utc": "2026-11-05T05:04:51.013930+00:00",
+        "seed": 1052011011,
+        "summary": {
+          "best_depth": 0,
+          "best_fitness": -1e+100,
+          "evaluations": 0,
+          "keys": 0,
+          "roots": 0,
+          "seconds": 6.2625e-05,
+          "status": "EMPTY",
+          "type": "summary"
+        },
+        "wall_seconds": 8.329807315021753e-07,
+        "witness_times": []
+      },
+      "case": 11,
+      "engine_keys": 0,
+      "equal": true,
+      "n": 7,
+      "oracle_keys": 0
+    }
+  ],
+  "source": {
+    "bytes": 7449,
+    "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/scripts/rt1052_anneal.cpp",
+    "sha256": "b07b2432c6b70f995e916f9a410c5f58ab5838c8fcbac78f5f60064672ebcc77"
+  },
+  "status": "PASS",
+  "truths_per_engine": 4
+}
