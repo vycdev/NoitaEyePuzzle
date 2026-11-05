@@ -120,10 +120,13 @@ def recount_certificates():
        if bad:break
       assert bad==record
      resets+=83;nulls+=1
-  p=R/f'MEM2_{co}_INPUT_SEAL1081.json'
-  if p.exists():
-   for c in read(p)['cases']:
-    a=read(ROOT/c['answer']['path']);child=read(ROOT/c['null']['path'])['ciphertext'];cert=read(ROOT/c['certificate']['path']);resets+=check_conflicts('MEM2',a['plaintext'],child,cert['parent_plaintext_exclusion']);nulls+=1
+  for memory_arm in ['MEM2','MEM2V8']:
+   p=R/f'{memory_arm}_{co}_INPUT_SEAL1081.json'
+   if p.exists():
+    for c in read(p)['cases']:
+     a=read(ROOT/c['answer']['path'])
+     for nr in [dict(input=c['null'],certificate=c['certificate']),*c.get('extra_nulls',[])]:
+      child=read(ROOT/nr['input']['path'])['ciphertext'];cert=read(ROOT/nr['certificate']['path']);resets+=check_conflicts('MEM2',a['plaintext'],child,cert['parent_plaintext_exclusion']);nulls+=1
  return dict(synthetic_nulls=nulls,all_reset_first_conflicts=resets,whole_arbitrary_table_two_edge_certificates=edges)
 
 def recount_eye_attestations():
@@ -141,7 +144,7 @@ def recount_grades():
   groups=[]
   p=R/f'FIXED_{co}_INPUT_SEAL1081.json'
   if p.exists():groups.extend((r['machine'],r['cases'],read(R/f'{r["machine"]}_{co}_GRADE1081.json'),read(R/f'FIXED_{co}_OUTPUT_SEAL1081.json')['calls'])for r in read(p)['cohorts'])
-  for arm in ['H27','C82','P','MEM2']:
+  for arm in ['H27','C82','P','MEM2','MEM2V8']:
    p=R/f'{arm}_{co}_INPUT_SEAL1081.json'
    if p.exists():groups.append((arm,read(p)['cases'],read(R/f'{arm}_{co}_GRADE1081.json'),read(R/f'{arm}_{co}_OUTPUT_SEAL1081.json')['calls']))
   for m,cases,grade,calls in groups:
