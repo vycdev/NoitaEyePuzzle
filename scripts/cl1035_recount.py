@@ -19,10 +19,10 @@ def run():
     p=historical(ip['path']);hs=[h for h in out if 'w'in h];assert len(hs)==s['hits'];roots=next(h['portfolio_roots']for h in out if h.get('root_record'));assert len(roots)==row['survivor_count']and roots==sorted(roots,key=lambda r:(-r['forced'],r['id']));keywords+=s['words']
     for h in hs:
      assert sorted(h['q'])==list(range(p['n']))and all(v in p['dom'][j]for j,v in enumerate(h['w']));text=decode(p['ct'],h['w'],h['q'],p['n'],p['a']);assert text==h['text']and encrypt(text,h['w'],h['q'],p['n'],p['a'])==p['ct'];assert all(t[:len(c)]==c for t,c in zip(text,p['cr']));witnesses+=1;chars+=sum(map(len,text))
- census=read(R/'EYE_CENSUS1035.json');journal=records(G/'EYE_CENSUS_JOURNAL1035.jsonl');nrows=0
+ census=read(R/'EYE_CENSUS1035.json');census_journal=records(G/'EYE_CENSUS_JOURNAL1035.jsonl');nrows=0
  for r in census['rungs']:
   declared=records(r['full_survivor_list']['path']);computed=[]
-  for x in journal:
+  for x in census_journal:
    if x['row']['rung']!=r['rung']:continue
    row=x['row'];s=records(x['call']['output']['path'])[-1];assert not s['root_complete']and row['surviving_keyword_ids']==s['survivor_ids']and row['surviving_keyword_count']==len(s['survivor_ids']);computed.append(row)
   assert sorted(computed,key=lambda x:(x['kind'],x['entry']))==declared
