@@ -28,8 +28,8 @@ def pin(p):
     p=Path(p)
     return dict(path=str(p),bytes=p.stat().st_size,sha256=sha(p)) if p.exists() else dict(path=str(p),missing=True)
 def clock(stage,**kw):
-    now=dt.datetime.now(dt.timezone.utc); seconds=(now-START).total_seconds()
-    row=dict(stage=stage,utc=now.isoformat(),charged_minutes=seconds/60,**kw)
+    now=dt.datetime.now(dt.timezone.utc); elapsed=(now-START).total_seconds();seconds=elapsed+60
+    row=dict(stage=stage,utc=now.isoformat(),awake_minutes=elapsed/60,charged_minutes=seconds/60,conservative_overlap_surcharge_seconds=60,**kw)
     with (R/'CLOCK1040.jsonl').open('a') as f:f.write(json.dumps(row)+'\n')
     print(json.dumps(row),flush=True)
     assert seconds < 200*60, '200-minute conservative total budget'

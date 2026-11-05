@@ -19,10 +19,9 @@ def triple_options(rows,n):
     for prefix,rr in groups(rows,n).items():
         bb=branches(rr,n)
         if len(bb)>=3:out.append(dict(prefix=prefix,rows=[v[0]for v in list(bb.values())[:3]],join=False))
-    if out:return out,'NATURAL'
     for r in rows:
         if r['text'][n-1]==' ':out.append(dict(prefix=r['text'][:n],rows=[r]*3,join=True))
-    return out,'ONE_JOIN_FALLBACK'
+    return out,'NATURAL_THEN_DISCLOSED_FALLBACK'
 def choose_text(books,a,seed):
     rows=pool(books,a);rng=random.Random(seed);rng.shuffle(rows)
     main,mainmode=triple_options(rows,24);deep,deepmode=triple_options(rows,20)
@@ -39,7 +38,9 @@ def choose_text(books,a,seed):
             if upper:skeletons.append((q,b4,other,upper))
     if not skeletons:
         return None,dict(status='NO_SKELETON',candidate_starts=len(rows),main_mode=mainmode,deep_mode=deepmode,main_candidates=len(main),deep_candidates=len(deep))
-    q,b4,other,upper=rng.choice(skeletons);m=rng.choice(upper)
+    best=min(int(q['join'])+min(int(m['join'])for m in upper)for q,b4,other,upper in skeletons)
+    skeletons=[s for s in skeletons if int(s[0]['join'])+min(int(m['join'])for m in s[3])==best]
+    q,b4,other,upper=rng.choice(skeletons);upper=[m for m in upper if int(q['join'])+int(m['join'])==best];m=rng.choice(upper)
     selected=[None]*9;selected[4]=rng.choice(b4)
     choices=rng.sample(list(other),2);selected[3]=rng.choice(other[choices[0]]);selected[5]=rng.choice(other[choices[1]])
     for j,r in zip([0,1,2],m['rows']):selected[j]=r
@@ -60,7 +61,7 @@ def choose_text(books,a,seed):
             s=r['text'];sources.append(dict(body=j,book=r['book'],offset=r['offset'],join=None,segments=[dict(start=0,length=length,book=r['book'],offset=r['offset'])]))
         text.append([ABC[a].index(c)for c in s[:length]])
     assert all(lcp(text[i],text[j])==target_lcp(i,j)for i,j in itertools.combinations(range(9),2))
-    return text,dict(status='BUILT',A=a,seed=seed,candidate_starts=len(rows),main_mode=mainmode,deep_mode=deepmode,main_natural_candidates=0 if mainmode!='NATURAL'else len(main),deep_natural_candidates=0 if deepmode!='NATURAL'else len(deep),sources=sources,joins=[s['join']|dict(body=s['body'])for s in sources if s['join']],first32_joins=sum(bool(s['join']and s['join']['position']<32)for s in sources),copied_passages='None added: preserving the book continuation avoids extra seams; nulls preserve every discovered isomorph block of their parent.',scope='Exposed natural-source construction, not an independent owner gate. Source joins are fallback clauses and explicitly disclosed; no random letter edits.')
+    return text,dict(status='BUILT',A=a,seed=seed,candidate_starts=len(rows),main_mode='ONE_JOIN_FALLBACK'if m['join']else'NATURAL',deep_mode='ONE_JOIN_FALLBACK'if q['join']else'NATURAL',main_natural_candidates=sum(not v['join']for v in main),deep_natural_candidates=sum(not v['join']for v in deep),sources=sources,joins=[s['join']|dict(body=s['body'])for s in sources if s['join']],first32_joins=sum(bool(s['join']and s['join']['position']<32)for s in sources),copied_passages='None added: preserving the book continuation avoids extra seams; nulls preserve every discovered isomorph block of their parent.',scope='Exposed natural-source construction, not an independent owner gate. Source joins are fallback clauses and explicitly disclosed; no random letter edits.')
 def null_builder():
     # Extract mathematical definitions only; redirect all writes to this task.
     context=dict(ctx);definitions(ROOT/'scripts/rt1023_nulls.py',['Hit','arr','pattern'],context)

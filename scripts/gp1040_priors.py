@@ -6,6 +6,7 @@ def main():
     subprocess.run(['clang++','-std=c++17','-O3',str(ROOT/'scripts/gp1040_model.cpp'),'-o',str(G/'models/model_tool')],check=True)
     report=[];models=[]
     for a in [27,30]:
+        clock('before_alphabet_prior',A=a)
         train=[b for b in books if b['A']==a and b['role']=='prior_train'];held=[b for b in books if b['A']==a and b['role']=='prior_heldout']
         lines=[];counts={}
         for b in train:
@@ -15,14 +16,14 @@ def main():
             lines.extend(enc(s['text'][:160],a)for s in chosen)
         tp=G/f'models/A{a}_train.txt';tp.write_text('\n'.join(lines)+'\n');mp=G/f'models/A{a}_prior.bin'
         with tp.open()as f:
-            z=subprocess.check_output([str(G/'models/model_tool'),'train',str(a),str(mp)],stdin=f,text=True)
+            z=subprocess.check_output([str(G/'models/model_tool'),'train',str(a),str(mp)],stdin=f,text=True,timeout=600)
         print('model',a,z.strip(),flush=True);models.append(dict(A=a,model=pin(mp),training_book_counts=counts,training=pin(tp),build=json.loads(z)))
         lines=[];bybook=[]
         for b in held:
             segs=read(b['segments']['path']);random.Random(1040200000+b['book']).shuffle(segs)
             selected=segs[:min(1000,len(segs))];lines.extend(enc(s['text'][:32],a)for s in selected);bybook.append(dict(book=b['book'],starts=len(selected)))
         hp=G/f'models/A{a}_heldout.txt';hp.write_text('\n'.join(lines)+'\n')
-        with hp.open()as f:out=subprocess.check_output([str(G/'models/model_tool'),'eval',str(mp)],stdin=f,text=True)
+        with hp.open()as f:out=subprocess.check_output([str(G/'models/model_tool'),'eval',str(mp)],stdin=f,text=True,timeout=300)
         (G/f'models/A{a}_heldout_scores.jsonl').write_text(out);loss=np.array([json.loads(s)for s in out.splitlines()])
         baseline=np.memmap(H13/f'generated/models/A{a}_order5.bin',dtype=np.float32,mode='r');offset={n:sum(a**j for j in range(1,n))for n in range(1,6)};base=[]
         for line in lines:
