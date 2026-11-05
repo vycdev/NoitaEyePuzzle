@@ -39,3 +39,6 @@
 {"stage": "stage2_pilot_config", "utc": "2026-11-05T00:11:13.120790+00:00", "charged_minutes": 9.9853465, "parent_candidate": "RUNSUM", "test_configuration": "A4"}
 {"stage": "stage2_complete", "utc": "2026-11-05T00:11:15.453791+00:00", "charged_minutes": 10.024229850000001, "summaries": [{"model": "PAIREJECT", "status": "PASS", "roots": 4, "median_kill": 1.0, "nulls": 6, "LOW_POWER": true}, {"model": "GUSSET", "status": "PASS", "roots": 4, "median_kill": 1.0, "nulls": 5, "LOW_POWER": true}, {"model": "PAIRDIFF", "status": "PASS", "roots": 4, "median_kill": 1.0, "nulls": 4, "LOW_POWER": false}, {"model": "RUNSUM", "status": "PASS", "roots": 4, "median_kill": 1.0, "nulls": 6, "LOW_POWER": true}]}
 {"stage": "checkpoint_before", "utc": "2026-11-05T00:12:48.532712+00:00", "charged_minutes": 11.575545199999999, "checkpoint": "stage2-pilots-complete"}
+{"stage": "stage3_protocol_before", "utc": "2026-11-05T00:12:52.131405+00:00", "charged_minutes": 11.635523416666667}
+{"stage": "stage3_protocol_frozen", "utc": "2026-11-05T00:12:53.859084+00:00", "charged_minutes": 11.664318066666668, "models": ["PAIREJECT", "GUSSET", "PAIRDIFF", "RUNSUM"], "threshold": 0.0025}
+{"stage": "checkpoint_before", "utc": "2026-11-05T00:12:54.031936+00:00", "charged_minutes": 11.667198933333333, "checkpoint": "stage3-frozen-eye-protocols"}

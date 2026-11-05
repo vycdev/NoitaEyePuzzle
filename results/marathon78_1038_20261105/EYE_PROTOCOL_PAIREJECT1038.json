@@ -1,0 +1,133 @@
+{
+  "LOW_POWER": true,
+  "absolute_stage3_cutoff_charged_minutes": 170,
+  "aggregate_census_minutes": 100,
+  "all_tested_candidates": [
+    "PAIREJECT",
+    "GUSSET",
+    "PAIRDIFF",
+    "RUNSUM"
+  ],
+  "alphabet": "abcdefghijklmnopqrstuvwxyz ",
+  "base_menu": {
+    "bytes": 712926,
+    "path": "/Users/vycdev/code/NoitaEyePuzzle-lane3/results/language_naming_1013_20261104/generated/EYE_MENU_A27.json",
+    "sha256": "0af469afab467461c7bdf7536fe5caa9437aeff8a11bc6cf01ee2e8bd02c1376"
+  },
+  "binaries": [
+    {
+      "bytes": 113816,
+      "path": "/Users/vycdev/code/NoitaEyePuzzle/results/marathon78_1038_20261105/generated/root_engine",
+      "sha256": "a8735db66c35430f604154ed58420a32854101c7510cf37d1d03502b55609dc3"
+    },
+    {
+      "bytes": 58384,
+      "path": "/Users/vycdev/code/NoitaEyePuzzle/results/marathon78_1038_20261105/generated/physical_checker",
+      "sha256": "efd2225ec02f6ced0d1fa9963b489956b44d423c7b7a308fbe43950b355c9c1b"
+    }
+  ],
+  "candidate": "PAIREJECT",
+  "cap_seconds_per_entry": 30,
+  "comparison": {
+    "alternative": "Eye has more surviving entries than matched nulls",
+    "limitations": "Overlapping menus and feasibility-conditioned nulls are not independent population observations. Diagnostic for this finite frozen menu, not family evidence.",
+    "signal": "p<0.01/number_candidates_tested; sole SIGNAL rule. LOW_POWER retained descriptively and not admitted todecode.",
+    "statistic": "E=Eye-onlysurvivingentries,N=null-onlysurvivingentries;p=sum(C(E+N,k),k=E..E+N)/2**(E+N),or1 if no discordance",
+    "test": "one-sided exact paired discordance binomial (conditional McNemar)",
+    "threshold": 0.0025
+  },
+  "crib_letters": 151,
+  "entry_count": 1534,
+  "eye_packet_sha256": "92163ee334b3dc0d2becc9c2cf2c6b6261235b475ce31744ffa7c3132d64d94f",
+  "implementations": [
+    {
+      "bytes": 2336,
+      "path": "/Users/vycdev/code/NoitaEyePuzzle/scripts/m78_1038_models.py",
+      "sha256": "49682af55199113437bc3c2a8e5340a1e9acf3af6ef34b28c381f91f1b80056c"
+    },
+    {
+      "bytes": 4136,
+      "path": "/Users/vycdev/code/NoitaEyePuzzle/scripts/m78_1038_physical.py",
+      "sha256": "dceeea55d9a34fe84d4115f149ed139c2ef691b808fcdca1de583f5d0ee29604"
+    },
+    {
+      "bytes": 448,
+      "path": "/Users/vycdev/code/NoitaEyePuzzle/scripts/m78_1038_nulls.py",
+      "sha256": "0bfb3c21874e34afdd0f61517f5b6959a5259a3ed09481087c469b94606be4c8"
+    },
+    {
+      "bytes": 12634,
+      "path": "/Users/vycdev/code/NoitaEyePuzzle/scripts/m78_1038_census.py",
+      "sha256": "3210d38c86e9c3ecbaa1221633ec8b91442d2842f1a448904638abebdc533187"
+    },
+    {
+      "bytes": 1805,
+      "path": "/Users/vycdev/code/NoitaEyePuzzle/scripts/cr1033_roots.cpp",
+      "sha256": "ff7bb2311a11b740dfbefd4063f453450b21f94cad7798ad7b73f2aaaddcdfa7"
+    },
+    {
+      "bytes": 4333,
+      "path": "/Users/vycdev/code/NoitaEyePuzzle/scripts/cr1033_checker.cpp",
+      "sha256": "8a8fa20adbeb0e64eb7d7984a6cee652051cfe5c9674f3b75840ca230aa50278"
+    },
+    {
+      "bytes": 3206,
+      "path": "/Users/vycdev/code/NoitaEyePuzzle/scripts/cl1030_nulls.py",
+      "sha256": "2a05b014cf0114980eb8fb37e620e39d1e6dec47a8b72a6ee295d9924e54d1de"
+    },
+    {
+      "bytes": 1883,
+      "path": "/Users/vycdev/code/NoitaEyePuzzle/scripts/cl1030_null_kernel.cpp",
+      "sha256": "2c69eeeee1e5d69b652283e9b0e5a619e20a0748d5cc93e3c667ae87b9803fe0"
+    },
+    {
+      "bytes": 1698,
+      "path": "/Users/vycdev/code/NoitaEyePuzzle/scripts/cl1030_null_detect.cpp",
+      "sha256": "8b352a22510afdadfcfeefa0d87b38b6192b992d61a8f09d5d3282515674c772"
+    }
+  ],
+  "keyword_form": "x,k,0,0;x,k in0..26;rootid27*x+k",
+  "keywords": 729,
+  "menu": {
+    "bytes": 3441780,
+    "path": "/Users/vycdev/code/NoitaEyePuzzle/results/marathon78_1038_20261105/generated/MENU_PAIREJECT1038.json",
+    "sha256": "5b66f309e67a0d6ddc6e5d98c6b88022e2156778699c0a3df3760852c9d8195c"
+  },
+  "null_law": "Unchanged pinned1030/959/947/759: lengths,83labels,bodyhistograms,no doubles,36openingforks,detected isomorphblocks/borders,fixed opening/first-divergence positions,>=30changes and>=10percentfreechanges. No redraw or relaxed certificate.",
+  "null_seeds": "1038900000+4*j+i,i=0",
+  "nulls_per_entry": 1,
+  "order": "Generate all1534matched nulls once; run and seal ALL candidate null counts before ANY candidate Eye counts. Run candidates in frozen kept order. No naming,language score,key output or fitting.",
+  "physical_table": {
+    "bytes": 1633689,
+    "path": "/Users/vycdev/code/NoitaEyePuzzle/results/marathon78_1038_20261105/generated/tables/PHYSICAL_PAIREJECT_N83_A27.actions",
+    "sha256": "c2a05fe116f5415c7d60ec7b8a26b68535d1d0adbd7ab64a8f312dcd05740615"
+  },
+  "pilot": {
+    "bytes": 34799,
+    "path": "/Users/vycdev/code/NoitaEyePuzzle/results/marathon78_1038_20261105/PILOT1038.json",
+    "sha256": "4c3d021baaa117004a33d1abb2bb5933dcd6526587e63ebe1868c6f5eb0bf758"
+  },
+  "prior_all_nine_information": "Published959framing/forks/isomorphs;frozen1013/1019menu;1019/1023A4deaths;1030/1031CLdeaths;1033/1034/1036counts/earlybindingwall. No held-outmessage9claim.",
+  "reading_rule": "No root is LEGALITY_EMPTY for this opening/model/domain. Root survival is necessary compatibility only, not a complete-key witness. Caps areUNRESOLVED, never dead.",
+  "recheck": "Seed1038920000+candidate_index;20dead Eye and20dead null entries per candidate plus EVERY survivor; independent compiled forward-position checker and separately built physical tables; compare all729rootIDs.",
+  "shape": [
+    24,
+    24,
+    24,
+    5,
+    9,
+    5,
+    20,
+    20,
+    20
+  ],
+  "stage4": "Only nonLOW_POWER Eye survivors admit4exposedparents at300secondsP1 each. >=3of4owner98percent+exactphysicalequivalence admits one fresh4ENgate with8negatives,reservedbooks,protocol frozen before plants,outputs sealed before answers. Gatepass admits one survivor-onlyEye run,readability beside matchednulls. FreezeREQUEST_DRAFT1038if time insufficient.",
+  "status": "FROZEN_BEFORE_EYE_PAYLOAD",
+  "table": {
+    "bytes": 1633689,
+    "path": "/Users/vycdev/code/NoitaEyePuzzle/results/marathon78_1038_20261105/generated/tables/PAIREJECT_N83_A27_normal.actions",
+    "sha256": "c2a05fe116f5415c7d60ec7b8a26b68535d1d0adbd7ab64a8f312dcd05740615"
+  },
+  "unexamined_prediction": "Does this frozen candidate retain any root for this transformed or original opening menu, and does paired root-entry survival exceed its matchednulls under the exact frozen test?",
+  "utc": "2026-11-05T00:12:52.551737+00:00"
+}
