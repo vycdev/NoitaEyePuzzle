@@ -51,6 +51,7 @@ def replay_plan(path,validate):
 def production_plan(packet):
  pkg,manifest=preflight();controls=read(R/'TAIL_CONTROLS1059.json');require(controls['status']=='PASS','FAILED_CONTROL')
  for p,h in controls['execution_hashes'].items():require(sha(ROOT/p)==h,'untested execution code '+p)
+ for p,h in controls['receipts'].items():require(sha(ROOT/p)==h,'changed control receipt '+p)
  shard=int(os.environ['M69R1059_SHARD']);phase=os.environ['M69R1059_PHASE'];require(phase in ['null0','null1','null2','null3','parent'],'phase')
  item=manifest['shards'][shard];path=ROOT/item['path'];require(sha(path)==item['sha256'],'shard menu hash');es=read(path)
  ct=read(G/'tail_package/PACKETS.json')[phase]['ciphertext'];jobs=[]

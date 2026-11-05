@@ -3,7 +3,7 @@ from m69r1059_audit import *
 import ast
 
 def build():
- source=ROOT/'scripts/jq1056_runner.py';original=source.read_text();s=original
+ source=ROOT/'scripts/jq1056_runner.py';controls=read(ROOT/'results/jobqueue_1056_20261105/RUNNER_CONTROLS1056.json');assert sha(source)==controls['runner_sha256'];assert sha(ROOT/'scripts/lj1050_canonical.py')==controls['canonicalizer_sha256'];original=source.read_text();s=original
  replacements={
  "R = ROOT/'results/jobqueue_1056_20261105'":"R = ROOT/'results/m69run_1059_20261105'",
  "OLD = ROOT/'results/jobqueue_1056_20261105/generated/package1021'":"OLD = R/'generated/tail_package'",

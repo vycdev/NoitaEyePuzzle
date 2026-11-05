@@ -4,7 +4,7 @@ import copy,collections,os
 from lj1050_canonical import canonical_sha256,parse_raw,split
 
 def env():return dict(os.environ,LONGJOB_WORKERS='1',PYTHONDONTWRITEBYTECODE='1')
-def command(spec,work):return[sys.executable,'-B','scripts/m69r1059_tail_runner.py','--replay-list',str(spec),'--workdir',str(work)]
+def command(spec,work):return[sys.executable,'-B','scripts/m69r1059_tail_driver.py','--replay-list',str(spec),'--workdir',str(work)]
 def run(spec,work):
  work.mkdir(parents=True,exist_ok=True);cp=subprocess.run(command(spec,work),cwd=ROOT,env=env(),capture_output=True,text=True,timeout=1200);(work/'controller.log').write_text(cp.stdout+cp.stderr);assert cp.returncode==0,cp.stderr[-4000:];return read(work/'RESULT.json')
 
@@ -66,8 +66,14 @@ def main():
  execution=[ROOT/'scripts/m69r1059_tail_runner.py',ROOT/'scripts/m69r1059_tail_admission.py',ROOT/'scripts/m69r1059_tail_driver.py',ROOT/'scripts/m69r1059_audit.py',ROOT/'scripts/lj1050_canonical.py']
  controls=dict(status='PASS',request_allowed=True,canonical_replays=8,canonical_faults=3,completed_call_repeats=0,execution_hashes={str(p.relative_to(ROOT)):sha(p)for p in execution},receipts={str((R/n).relative_to(ROOT)):sha(R/n)for n in ['TAIL_PACKAGE1059.json','TAIL_REPLAYS1059.json','TAIL_FAULTS1059.json','TAIL_RESTART1059.json','TAIL_RUNNER_DIFF1059.json','TAIL_NULL_PLAN1059.json','TAIL_PRICE1059.json']})
  write(R/'TAIL_CONTROLS1059.json',controls)
- ready=dict(name='english_kalevala_r0_a27_1059',job_id='english_kalevala_r0_a27_1059',step=1059,parent_draft='new1400',command=[sys.executable,'-B','scripts/m69r1059_tail_driver.py'],workers=1,max_hours=math_ceil(price['projected_all_worker_hours']*1.5+4),purpose='Complete1002 gated exact A4/A27 English Kalevala R0 ranks1003..486720 with1:1 D1,10%D2 and four full matched parent-null passes first; stop on any legal key for independent physical/readability review.',status='READY',unsubmitted=True,request_allowed=True,remaining_real=counts['real'],remaining_parent_calls=counts['parent'],total_calls_with_four_nulls=counts['total'],remaining_crib_sha256=package['remaining_sha256'],controls_sha256=sha(R/'TAIL_CONTROLS1059.json'),hashes=package['metadata']|package['payload_hashes']|controls['execution_hashes']|controls['receipts'],submission_rule='Do not write REQUEST.json or submit here. Owner/orchestrator chooses a later available slot. Scheduler max_hours is an indicative interrupt/resume window, not a native-cap worst-case guarantee.',local_new_tail_eye_calls=0,price=price,production_directory_absent=not(G/'tail_production').exists())
- assert ready['production_directory_absent'];write(R/'REQUEST_DRAFT_1059_READY.json',ready)
+ ready=dict(name='english_kalevala_r0_a27_1059',job_id='english_kalevala_r0_a27_1059',step=1059,parent_draft='new1400',command=[sys.executable,'-B','scripts/m69r1059_tail_driver.py'],workers=1,max_hours=40,purpose='Complete1002 gated exact A4/A27 English Kalevala R0 ranks1003..486720 with1:1 D1,10%D2 and four full matched parent-null passes first; stop on any legal key for independent physical/readability review.',status='READY',unsubmitted=True,request_allowed=True,remaining_real=counts['real'],remaining_parent_calls=counts['parent'],total_calls_with_four_nulls=counts['total'],remaining_crib_sha256=package['remaining_sha256'],controls_sha256=sha(R/'TAIL_CONTROLS1059.json'),hashes=package['metadata']|package['payload_hashes']|controls['execution_hashes']|controls['receipts'],submission_rule='Do not write REQUEST.json or submit here. Owner/orchestrator chooses a later available slot. Scheduler max_hours is an indicative interrupt/resume window, not a native-cap worst-case guarantee.',local_new_tail_eye_calls=0,price=price,production_directory_absent=not(G/'tail_production').exists())
+ assert ready['production_directory_absent']
+ ready['hashes'].update({x['path']:x['sha256']for x in read(G/'tail_package/SHARDS.json')['shards']})
+ ready['hashes'][package['remaining_path']]=package['remaining_sha256']
+ ready['hashes'][str((R/'TAIL_CONTROLS1059.json').relative_to(ROOT))]=sha(R/'TAIL_CONTROLS1059.json')
+ ready['required_ignored_inputs']=[dict(path=p,sha256=h,bytes=(ROOT/p).stat().st_size)for p,h in ready['hashes'].items()if '/generated/'in p]
+ ready['input_copy_rule']='Copy all required_ignored_inputs with identical relative paths and hashes before a future authorized runner invocation; no copy to the occupied long-job slot occurs here.'
+ write(R/'REQUEST_DRAFT_1059_READY.json',ready)
  clock('stage4_checkpoint',status='READY',canonical_replays=8,total_calls=counts['total'],projected_hours=price['projected_all_worker_hours'])
 def math_ceil(x):return int(-(-x//1))
 if __name__=='__main__':main()
