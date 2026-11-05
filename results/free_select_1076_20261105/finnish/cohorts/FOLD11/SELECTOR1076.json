@@ -1,0 +1,135 @@
+{
+  "A27_v3": "Report only; never used to prune or rank.",
+  "alphabet": "abcdefghijklmnopqrstuvwxyzäöå ",
+  "books": [
+    {
+      "book": 46575,
+      "maximum_training_characters": 250000,
+      "normalized": {
+        "bytes": 195080,
+        "path": "generated/fs1076/books/A30_46575.txt",
+        "sha256": "20805185c63fa720f2fe5f51fa0ceaa1f664f0df1bbf9b7d2c51371d56339cd6"
+      },
+      "role": "selector_training"
+    },
+    {
+      "book": 52554,
+      "maximum_training_characters": 250000,
+      "normalized": {
+        "bytes": 197752,
+        "path": "generated/fs1076/books/A30_52554.txt",
+        "sha256": "9dcc49ba168c82b93a39eff746e8e58303afd4376a128738382697b512797501"
+      },
+      "role": "selector_training"
+    },
+    {
+      "book": 52961,
+      "maximum_training_characters": 250000,
+      "normalized": {
+        "bytes": 779169,
+        "path": "generated/fs1076/books/A30_52961.txt",
+        "sha256": "673c49455832bcf3246bc5a461c7b5580c24f2b8fdd1aea974cc6f60627c4027"
+      },
+      "role": "selector_training"
+    },
+    {
+      "book": 19125,
+      "maximum_training_characters": 250000,
+      "normalized": {
+        "bytes": 173162,
+        "path": "generated/fs1076/books/A30_19125.txt",
+        "sha256": "3ebf93f06c83221b3281e048a658059ee193aa03616266f3ad1d9775a6537f58"
+      },
+      "role": "selector_training"
+    },
+    {
+      "book": 53470,
+      "maximum_training_characters": 250000,
+      "normalized": {
+        "bytes": 132575,
+        "path": "generated/fs1076/books/A30_53470.txt",
+        "sha256": "a5eea0489596f318252a8421f120720d4c3469d3f9a670957552e8ac074c9618"
+      },
+      "role": "selector_training"
+    },
+    {
+      "book": 14894,
+      "maximum_training_characters": 250000,
+      "normalized": {
+        "bytes": 170070,
+        "path": "generated/fs1076/books/A30_14894.txt",
+        "sha256": "e776b2406b30807f329ab5e566df3b72d8ef3c32383a019d8100ede81cefacdb"
+      },
+      "role": "selector_training"
+    }
+  ],
+  "budget": {
+    "bytes": 880,
+    "path": "results/free_select_1076_20261105/finnish/ENUM_FREEZE1076.json",
+    "sha256": "2e49b3ac620f782b748f924ea1cb0c901dee5800e27ee4dd95cb3c6e58715205"
+  },
+  "counts": [
+    {
+      "observations": 1072770,
+      "order": 1,
+      "types": 30
+    },
+    {
+      "observations": 1072764,
+      "order": 2,
+      "types": 555
+    },
+    {
+      "observations": 1072758,
+      "order": 3,
+      "types": 5394
+    },
+    {
+      "observations": 1072752,
+      "order": 4,
+      "types": 28610
+    }
+  ],
+  "mass": 10.0,
+  "native_source": {
+    "bytes": 948,
+    "path": "scripts/fs1076_score.cpp",
+    "sha256": "3b393f6c2e8402296b4fe1ba8dc210a4f4c60456c300c194f2af2db26c3ce50e"
+  },
+  "order": 4,
+  "scorer": {
+    "bytes": 38744,
+    "path": "generated/fs1076/score30",
+    "sha256": "0a37191a665056ad8bf6a83ee6d0979ce54ea878d2ba15c41e17b3cbc305639b"
+  },
+  "selection": "Complete legal sets only. Sum natural log conditional character probabilities over each of nine independently reset bodies. Class score=max over all distinct first-character variants. Highest likelihood wins. Exact score ties: lexicographically smallest flattened plaintext rank sequence, then canonical [u,v,q,inverse].",
+  "smoothing": "Unigram add0.1; recursive suffix interpolation (count+10*P_lower)/(context_count+10).",
+  "source": {
+    "bytes": 8855,
+    "path": "scripts/fs1076_finnish.py",
+    "sha256": "eeba18453cb121c4019d8e65787cddbf7ef8b99edc7579e0bb6d8daadb3ee849"
+  },
+  "status": "FROZEN_BEFORE_FRESH_PLANTS",
+  "success": "Complete call, input facts pass, >=98% characters, both legal keys reencrypt every body exactly; unique exact plaintext requires exact. 3/4 and no readable null top choices. Capped calls unresolved and never ranked.",
+  "table": {
+    "bytes": 6703440,
+    "path": "generated/fs1076/selector30.bin",
+    "sha256": "e3467f6924e864aa061323ddbf5f3ccc3ba088bb1f59e527729e3598200aa686"
+  },
+  "training_ids": [
+    46575,
+    52554,
+    52961,
+    19125,
+    53470,
+    14894
+  ],
+  "used_ids": [
+    46575,
+    52554,
+    52961,
+    19125,
+    53470,
+    14894
+  ]
+}
