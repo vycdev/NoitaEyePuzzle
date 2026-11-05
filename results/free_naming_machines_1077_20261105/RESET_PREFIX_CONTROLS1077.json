@@ -1,0 +1,140 @@
+{
+  "cases": [
+    {
+      "equal_complete_set": true,
+      "i": 1,
+      "identity_complete_witnesses": 74,
+      "machine": "WALL81",
+      "output": {
+        "bytes": 1056206,
+        "path": "generated/fm1077/outputs/prefix_control_WALL81_1.json",
+        "sha256": "6f953b78978adbe72385ea6b5edb22c53005b2b74854f11350913d8a3e7ed4d6"
+      },
+      "prior": {
+        "bytes": 1062691,
+        "path": "generated/ec1075/outputs/WALL81_gate_plant_1.json",
+        "sha256": "75365a7c61443c6a80b9ab54098573683f1e6a4be0168dd5bf4c2c3a0ed27b1d"
+      }
+    },
+    {
+      "equal_complete_set": true,
+      "i": 3,
+      "identity_complete_witnesses": 1200,
+      "machine": "WALL81",
+      "output": {
+        "bytes": 17095460,
+        "path": "generated/fm1077/outputs/prefix_control_WALL81_3.json",
+        "sha256": "bbbd2ca78dee963e014217bd7eb2600347f05cc282440544c4391ef2ea781e2e"
+      },
+      "prior": {
+        "bytes": 17047879,
+        "path": "generated/ec1075/outputs/WALL81_gate_plant_3.json",
+        "sha256": "3052deeebf3c58a6842776e99c542de81295905e8e69df5449b2fe050a8b533e"
+      }
+    },
+    {
+      "equal_complete_set": true,
+      "i": 1,
+      "identity_complete_witnesses": 8,
+      "machine": "FOLDA81",
+      "output": {
+        "bytes": 114262,
+        "path": "generated/fm1077/outputs/prefix_control_FOLDA81_1.json",
+        "sha256": "68a5a68705c2b9af1c4133a9e4f8d821d4797f39ad63351756ffa1a15e326134"
+      },
+      "prior": {
+        "bytes": 123901,
+        "path": "generated/ec1075/outputs/FOLDA81_gate_plant_1.json",
+        "sha256": "4417041a8bd17ef29669adaf17dfd83bd7d2dbc1d6260190cae1eb2cd32ececd"
+      }
+    },
+    {
+      "equal_complete_set": true,
+      "i": 2,
+      "identity_complete_witnesses": 854,
+      "machine": "FOLDA81",
+      "output": {
+        "bytes": 12177747,
+        "path": "generated/fm1077/outputs/prefix_control_FOLDA81_2.json",
+        "sha256": "bf90e768a51a53d25679c0d82789317e805ddc613d2ac5087253c3030cec5772"
+      },
+      "prior": {
+        "bytes": 12146786,
+        "path": "generated/ec1075/outputs/FOLDA81_gate_plant_2.json",
+        "sha256": "abcb6064550a192d2aa9d98e87df5dee5773cca39d1962fa3f2c7ff50e5a33e7"
+      }
+    }
+  ],
+  "prices": [
+    {
+      "call": {
+        "a": 27,
+        "binary": {
+          "bytes": 116104,
+          "path": "generated/fm1077/affine_v4",
+          "sha256": "a35b8027e0d4126ed2dca9e5d65418fb31bc18a4145018b9007b566c6da3387b"
+        },
+        "cap": 120,
+        "fault": 0,
+        "input": {
+          "bytes": 3046,
+          "path": "generated/fm1077/inputs/price_prefix_WALL81.txt",
+          "sha256": "47c260ea2c537023ce2406fecae074ee477aa2145e96c010fafbc734d66d2258"
+        },
+        "label": "price_prefix_WALL81",
+        "machine": "WALL81",
+        "mode": "affine",
+        "n": 83,
+        "output": {
+          "bytes": 1540729,
+          "path": "generated/fm1077/outputs/price_prefix_WALL81.json",
+          "sha256": "5baf9a55eafd64217eaca461c3f6609f4c3e0e7b26b104b32f0d9e307b283d08"
+        },
+        "seconds": 4.072503584000515,
+        "status": "COMPLETE",
+        "witnesses": 108
+      },
+      "equal_full_affine_witness_set": true,
+      "prior_output": {
+        "bytes": 1540731,
+        "path": "generated/fm1077/outputs/price_affine_WALL81.json",
+        "sha256": "7b1a12e515eafb39d532c31c815445844d6fe3980a1127eaaef5b1d20990016a"
+      }
+    },
+    {
+      "call": {
+        "a": 27,
+        "binary": {
+          "bytes": 116104,
+          "path": "generated/fm1077/affine_v4",
+          "sha256": "a35b8027e0d4126ed2dca9e5d65418fb31bc18a4145018b9007b566c6da3387b"
+        },
+        "cap": 120,
+        "fault": 0,
+        "input": {
+          "bytes": 3038,
+          "path": "generated/fm1077/inputs/price_prefix_FOLDA81.txt",
+          "sha256": "d214a190ff935b87999061a145f5e3819d1c9c306233ed53d4b72b22e9a69cb8"
+        },
+        "label": "price_prefix_FOLDA81",
+        "machine": "FOLDA81",
+        "mode": "affine",
+        "n": 83,
+        "output": {
+          "bytes": 14503,
+          "path": "generated/fm1077/outputs/price_prefix_FOLDA81.json",
+          "sha256": "51ce36a5bd3392455b55431c644f428047e756d3d8aa3e14ae6b6e91138e01cd"
+        },
+        "seconds": 0.42852887499611825,
+        "status": "COMPLETE",
+        "witnesses": 1
+      },
+      "equal_full_affine_witness_set": true,
+      "prior_output": {
+        "bytes": 14507,
+        "path": "generated/fm1077/outputs/price_affine_FOLDA81.json",
+        "sha256": "612014447a91c62bd4092bf99cf3e28736a1cf145370cb86205b60bdd40efe9b"
+      }
+    }
+  ]
+}

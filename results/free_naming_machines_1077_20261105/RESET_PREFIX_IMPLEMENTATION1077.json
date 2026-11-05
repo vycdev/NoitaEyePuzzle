@@ -1,0 +1,35 @@
+{
+  "before_any_affine_plant": true,
+  "binary": {
+    "bytes": 116104,
+    "path": "generated/fm1077/affine_v4",
+    "sha256": "a35b8027e0d4126ed2dca9e5d65418fb31bc18a4145018b9007b566c6da3387b"
+  },
+  "campaign": {
+    "bytes": 12076,
+    "path": "scripts/fm1077_campaign.py",
+    "sha256": "32c68691f4748bcdf77db63fd6a0989e8aa40b9099e63df27450ddfad00d2420"
+  },
+  "controls": {
+    "bytes": 4585,
+    "path": "results/free_naming_machines_1077_20261105/RESET_PREFIX_CONTROLS1077.json",
+    "sha256": "071072f6a55d43b59298f91120a56827c040c4d9ac5a604513b2e615b64d37dd"
+  },
+  "machines": [
+    "WALL81",
+    "FOLDA81"
+  ],
+  "mode": "affine",
+  "proof": "The exact same paid-reset position groups, all-different assignments, lex-min rank bounds and unused-entry completions are traversed in a different order. A ciphertext prefix trie shares deterministic reset states; every ready edge is decoded from its own parentstate. Select the ready edge with minimum current legal choices, enumerate every choice, and backtrack the same global initialreset bijection. Each fullpath assigns all9texts and completes allunemitted paid resetentries. This is a permutation of the old exact search tree, preserving everykey/plaintext. No scorer or sourcecopy constraint enters search.",
+  "solver_consumer": {
+    "bytes": 2571,
+    "path": "scripts/fm1077_solver.py",
+    "sha256": "755838f280209d133460bca679344e942327cc7664d41762a4dc7bc9936ed8b3"
+  },
+  "source": {
+    "bytes": 11812,
+    "path": "scripts/fm1077_affine_v4.cpp",
+    "sha256": "cd8a725637e4af315cb5f285b318b0dfc949f1b1e038bd8c6c9ea4718cf7dfe7"
+  },
+  "unchanged": "Models, domains, percall120second budget, source seeds, sourcebooks, selector, nulls and grades. Free solver unchanged."
+}
