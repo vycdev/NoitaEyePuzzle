@@ -32,7 +32,12 @@ def aggregate(rows):
   for b,t,n in x:hist[(b,t)]+=n
  total=sum(hist.values());pos=Counter();body=Counter()
  for (b,t),n in hist.items():body[b+1]+=n;pos[t+1]+=n
- return dict(keyword_deaths=total,body_histogram=dict(sorted(body.items())),position_histogram=dict(sorted(pos.items())),body_position_histogram=[[b+1,t+1,n]for(b,t),n in sorted(hist.items())],positions_are_one_based=True)
+ cumulative=0;median=None
+ for t,n in sorted(pos.items()):
+  cumulative+=n
+  if median is None and 2*cumulative>=total:median=t
+ modal=max(hist,key=hist.get)if hist else None
+ return dict(keyword_deaths=total,body_histogram=dict(sorted(body.items())),position_histogram=dict(sorted(pos.items())),body_position_histogram=[[b+1,t+1,n]for(b,t),n in sorted(hist.items())],positions_are_one_based=True,median_position_within_body=median,modal_body_position=[modal[0]+1,modal[1]+1]if modal else None,first_body_fraction=body[1]/total if total else None)
 
 def run():
  clock('stage2_death_comparison_start');rows=[json.loads(x)for x in (G/'CENSUS_ENTRIES_FULL1041.jsonl').read_text().splitlines()];a4=[];checks=[]
@@ -44,6 +49,7 @@ def run():
  a27=[]
  for kind in ('null0','parent'):
   a27.extend(read(G/f'outputs/replay_A27_{kind}_{j}.jsonl')['death_histogram']for j in range(10))
- report=dict(status='COMPLETE',CL_A30_Eye=aggregate([r['death_histogram']for r in rows if r['kind']=='Eye']),CL_A30_null=aggregate([r['death_histogram']for r in rows if r['kind']=='null']),CL_A27_frozen20=aggregate(a27),A4_A30_Eye=aggregate(a4),A4_survivor_entries=sum(bool(x['survivor_ids'])for x in checks),A4_calls=len(checks),A4_outputs=pin(G/'A4_comparison_entries.jsonl'),caveat='Keyword-weighted deterministic search-order deaths; CL810000vsA4900per entry; A27comparison20frozen calls only, not a fresh whole-menu census. Menus and keyword dependencies prevent treating histogram counts as independent evidence.')
+ paired_null={r['entry']:r for r in rows if r['kind']=='null'}
+ report=dict(status='COMPLETE',paired_identical_death_histograms=sum(r['death_histogram']==paired_null[r['entry']]['death_histogram']for r in rows if r['kind']=='Eye'),CL_A30_Eye=aggregate([r['death_histogram']for r in rows if r['kind']=='Eye']),CL_A30_null=aggregate([r['death_histogram']for r in rows if r['kind']=='null']),CL_A27_frozen20=aggregate(a27),A4_A30_Eye=aggregate(a4),A4_survivor_entries=sum(bool(x['survivor_ids'])for x in checks),A4_calls=len(checks),A4_outputs=pin(G/'A4_comparison_entries.jsonl'),caveat='Keyword-weighted deterministic search-order deaths; CL810000vsA4900per entry; A27comparison20frozen calls only, not a fresh whole-menu census. Menus and keyword dependencies prevent treating histogram counts as independent evidence.')
  write(R/'DEATH_COMPARISON1041.json',report);clock('stage2_death_comparison_complete')
 if __name__=='__main__':{'build':build,'run':run}[sys.argv[1]]()

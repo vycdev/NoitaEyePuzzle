@@ -10,4 +10,8 @@ Stage 1 controls pass: **12/12 complete reduced sets** match physical brute forc
 
 CENSUS_PROTOCOL1041 freezes the complete selection, null seeds `1041900000+4j`, count-only output, paired one-sided p<0.01 SIGNAL rule, independent checks and death-position accounting before Eye payload access. The 20-entry A27 replay uses already exposed historical inputs only after this protocol is pushed. First-contradiction positions follow the fixed body-major prefix/forced-propagation order; they are search locations, not recovered words.
 
-Scientific stages are in progress. No readable Eye output, fitted Eye naming call or gate credit is claimed at this checkpoint.
+Stage 2 is complete: **Eye 0/1,480 survivors, null 0/1,480, exact paired one-sided p=1**. All **2,397,600,000 keyword checks** finish without caps, naming branches, language calls or key outputs. The independently written 1037 chart port agrees on **50/50 dead entries**, split 25 Eye and 25 null. Every one of the 1,480 Eye/null pairs has an identical first-contradiction histogram.
+
+Of 1,198,800,000 keyword deaths in each A30 CL cohort, 1,198,799,997 occur in body 1 and three in body 4. The median position within the failed body is **11**, and the mode is body 1, position **12**. The 20 frozen A27 CL replay calls and all 1,480 A30 A4 comparison calls have median **12** and mode body 1, position **12**; A4 again leaves zero roots. Positions are one-based, keyword-weighted and tied to the frozen checking order. These diagnose these guessed openings, not recovered words or a broader cipher-family exclusion.
+
+The Finnish exposed pilot and conditional fresh owner gate remain to run. No readable Eye output, fitted Eye naming call or gate credit is claimed at this checkpoint.

@@ -35,10 +35,11 @@ def audit(label='initial'):
   for rel in allowed:
    p=base/rel
    if not p.is_file():continue
-   try:x=read(p)
+   try:
+    raw=p.read_bytes();x=json.loads(raw.decode('utf-8-sig'))
    except(ValueError,UnicodeError):continue
    ii,hh,ff=metadata(x);ids|=ii;hashes|=hh;fields.extend(dict(path=str(p),field=f)for f in ff)
-   inventory.append(dict(**pin(p),book_ids=sorted(ii)))
+   inventory.append(dict(path=str(p),sha256=hashlib.sha256(raw).hexdigest(),bytes=len(raw),book_ids=sorted(ii)))
    for n in [1004,*range(1006,1041)]:
     if re.search(r'(?<!\d)'+str(n)+r'(?!\d)',rel):coverage.add(n)
  # Running1040has an uncommitted reservation receipt; owner permits read-only
@@ -46,7 +47,7 @@ def audit(label='initial'):
  for base in [ROOT,*[ROOT.with_name('NoitaEyePuzzle-lane'+str(i))for i in range(2,16)]]:
   p=base/'results/grow_prior_1040_20261105/RESERVATIONS1040.json'
   if p.is_file():
-   ii,hh,ff=metadata(read(p));ids|=ii;hashes|=hh;fields.extend(dict(path=str(p),field=f)for f in ff);inventory.append(dict(**pin(p),book_ids=sorted(ii),running_reservation_only=True));coverage.add(1040)
+   raw=p.read_bytes();ii,hh,ff=metadata(json.loads(raw.decode('utf-8-sig')));ids|=ii;hashes|=hh;fields.extend(dict(path=str(p),field=f)for f in ff);inventory.append(dict(path=str(p),sha256=hashlib.sha256(raw).hexdigest(),bytes=len(raw),book_ids=sorted(ii),running_reservation_only=True));coverage.add(1040)
  write(G/f'reservation_inventory_{label}.json',dict(files=inventory,used_or_reserved_ids=sorted(ids),hashes=sorted(hashes),fields=fields,heads=heads))
  return ids,hashes,dict(heads=heads,manifests=len(inventory),explicit_fields=len(fields),numbered_coverage=sorted(coverage),missing_numbered_metadata=sorted({1004,*range(1006,1041)}-coverage),inventory=pin(G/f'reservation_inventory_{label}.json'),protected_aliases_filtered_before_content=True)
 
