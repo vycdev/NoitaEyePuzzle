@@ -1,0 +1,220 @@
+{
+  "faults": [
+    {
+      "arm": "H27",
+      "artifact": {
+        "bytes": 22002,
+        "path": "generated/sp1083/outputs/roundtrip_H27.json",
+        "sha256": "aae3e61545a74832c6485a527cec8e01270599ed8f3e32da04c9e90eb292f095"
+      },
+      "three_faults_miss": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "arm": "C82",
+      "artifact": {
+        "bytes": 22034,
+        "path": "generated/sp1083/outputs/roundtrip_C82.json",
+        "sha256": "eeeb3a5dc07f9da4a9a2dba76b6fea0ad4950896a01a387cb004b5246023aa89"
+      },
+      "three_faults_miss": [
+        true,
+        true,
+        true
+      ]
+    }
+  ],
+  "rows": [
+    {
+      "all_namings": 5040,
+      "arm": "H27",
+      "call": {
+        "A": 2,
+        "arm": "H27",
+        "binary": {
+          "bytes": 96808,
+          "path": "generated/sp1083/star",
+          "sha256": "810aa00a3da8915c41338b4c014ebaede30c3d809163e8b009133457fe3e69ea"
+        },
+        "cap": 120,
+        "classes": 1,
+        "input": {
+          "bytes": 104,
+          "path": "generated/sp1083/inputs/reduced_H27_7.txt",
+          "sha256": "dee2e7a1d664d4a9bff72c7cb12856e5d8527ae85ef7a90085e7b0b09be5089b"
+        },
+        "label": "reduced_H27_7",
+        "n": 7,
+        "output": {
+          "bytes": 1220,
+          "path": "generated/sp1083/outputs/reduced_H27_7.json",
+          "sha256": "16191f494fadb3088205e39f3199714f033c3e92cb24f12fa71886f8192596b5"
+        },
+        "saved_classes": 1,
+        "search": {
+          "hall_calls": 72,
+          "last_depth": 0,
+          "last_open_glyphs": 0,
+          "leaves": 1,
+          "max_depth": 0,
+          "min_open_glyphs": 0,
+          "nodes": 1,
+          "star_candidates": 121
+        },
+        "seconds": 0.3308602909964975,
+        "status": "COMPLETE",
+        "storage_cap": 4096
+      },
+      "classes": 1,
+      "exact_set_match": true,
+      "expanded_legal_keys": 7,
+      "n": 7,
+      "resets": 7,
+      "table_choices": 128
+    },
+    {
+      "all_namings": 5040,
+      "arm": "C82",
+      "call": {
+        "A": 2,
+        "arm": "C82",
+        "binary": {
+          "bytes": 96808,
+          "path": "generated/sp1083/star",
+          "sha256": "810aa00a3da8915c41338b4c014ebaede30c3d809163e8b009133457fe3e69ea"
+        },
+        "cap": 120,
+        "classes": 8,
+        "input": {
+          "bytes": 104,
+          "path": "generated/sp1083/inputs/reduced_C82_7.txt",
+          "sha256": "2136301ce997835b43977b309b30eb2a971b8290c2b22539d4915d1fed63e8c2"
+        },
+        "label": "reduced_C82_7",
+        "n": 7,
+        "output": {
+          "bytes": 7635,
+          "path": "generated/sp1083/outputs/reduced_C82_7.json",
+          "sha256": "e9b927165c34e15b93f6ab42bc113fb7d6eb70b0be30297b689a3d4fddd81d77"
+        },
+        "saved_classes": 8,
+        "search": {
+          "hall_calls": 319,
+          "last_depth": 1,
+          "last_open_glyphs": 0,
+          "leaves": 13,
+          "max_depth": 3,
+          "min_open_glyphs": 0,
+          "nodes": 22,
+          "star_candidates": 915
+        },
+        "seconds": 0.013385083002503961,
+        "status": "COMPLETE",
+        "storage_cap": 4096
+      },
+      "classes": 8,
+      "exact_set_match": true,
+      "expanded_legal_keys": 1596,
+      "n": 7,
+      "resets": 7,
+      "table_choices": 279936
+    },
+    {
+      "all_namings": 40320,
+      "arm": "H27",
+      "call": {
+        "A": 2,
+        "arm": "H27",
+        "binary": {
+          "bytes": 96808,
+          "path": "generated/sp1083/star",
+          "sha256": "810aa00a3da8915c41338b4c014ebaede30c3d809163e8b009133457fe3e69ea"
+        },
+        "cap": 120,
+        "classes": 2,
+        "input": {
+          "bytes": 104,
+          "path": "generated/sp1083/inputs/reduced_H27_8.txt",
+          "sha256": "c4ab528d46f5ad9d454d5ed2b92ce1141519c3f7149f8be1f31b9edf35882eb3"
+        },
+        "label": "reduced_H27_8",
+        "n": 8,
+        "output": {
+          "bytes": 2187,
+          "path": "generated/sp1083/outputs/reduced_H27_8.json",
+          "sha256": "5893ab59bd0c0d8e281161e98903635f2e5c6338ccb1a0140b0eff9284b5d0f8"
+        },
+        "saved_classes": 2,
+        "search": {
+          "hall_calls": 48,
+          "last_depth": 1,
+          "last_open_glyphs": 0,
+          "leaves": 2,
+          "max_depth": 1,
+          "min_open_glyphs": 0,
+          "nodes": 3,
+          "star_candidates": 96
+        },
+        "seconds": 0.014060541987419128,
+        "status": "COMPLETE",
+        "storage_cap": 4096
+      },
+      "classes": 2,
+      "exact_set_match": true,
+      "expanded_legal_keys": 16,
+      "n": 8,
+      "resets": 8,
+      "table_choices": 1
+    },
+    {
+      "all_namings": 40320,
+      "arm": "C82",
+      "call": {
+        "A": 2,
+        "arm": "C82",
+        "binary": {
+          "bytes": 96808,
+          "path": "generated/sp1083/star",
+          "sha256": "810aa00a3da8915c41338b4c014ebaede30c3d809163e8b009133457fe3e69ea"
+        },
+        "cap": 120,
+        "classes": 1,
+        "input": {
+          "bytes": 104,
+          "path": "generated/sp1083/inputs/reduced_C82_8.txt",
+          "sha256": "7a3c2f543320a9c41fa0f91c17207e68138f18b73cafcb6a4aefec97b81b190b"
+        },
+        "label": "reduced_C82_8",
+        "n": 8,
+        "output": {
+          "bytes": 1250,
+          "path": "generated/sp1083/outputs/reduced_C82_8.json",
+          "sha256": "5e485629fb752e9f729b6bbdea0aac58ab0ec91997b90d21a784f378ab06228f"
+        },
+        "saved_classes": 1,
+        "search": {
+          "hall_calls": 383,
+          "last_depth": 1,
+          "last_open_glyphs": 0,
+          "leaves": 1,
+          "max_depth": 1,
+          "min_open_glyphs": 0,
+          "nodes": 5,
+          "star_candidates": 500
+        },
+        "seconds": 0.008365459012566134,
+        "status": "COMPLETE",
+        "storage_cap": 4096
+      },
+      "classes": 1,
+      "exact_set_match": true,
+      "expanded_legal_keys": 32,
+      "n": 8,
+      "resets": 8,
+      "table_choices": 65536
+    }
+  ]
+}
