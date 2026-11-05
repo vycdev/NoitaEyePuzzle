@@ -40,4 +40,4 @@ def parent(a=27):
  write(R/('EYE_CENSUS1066.json'if a==27 else'EYE_CENSUS_A30_1066.json'),result)
  if a==27:write(R/'DECOY_CENSUS1066.json',decoy or dict(status='NOT_RUN_TIME',resume='decoy0..511'))
  clock('stage2_parent_complete',A=a,verdict=verdict)
-if __name__=='__main__':globals()[sys.argv[1]](int(sys.argv[2])if len(sys.argv)>2 else27)
+if __name__=='__main__':globals()[sys.argv[1]](int(sys.argv[2])if len(sys.argv)>2 else 27)

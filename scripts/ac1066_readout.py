@@ -56,6 +56,6 @@ def main():
   path=R/('EYE_CENSUS1066.json'if a==27 else'EYE_CENSUS_A30_1066.json')
   if path.exists():
    e=read(path)
-   if e['verdict']=='EYE_PARTIAL':request.setdefault('resume',[]).append(dict(A=a,real_next=e['real']['next_entry'],decoy_next=e['decoy']['next_entry']if e['decoy']else0,freeze=str(R/('FREEZE1066.json'if a==27 else'FREEZE_A30_1066.json'))))
+   if e['verdict']=='EYE_PARTIAL':request.setdefault('resume',[]).append(dict(A=a,real_next=e['real']['next_entry'],decoy_next=e['decoy']['next_entry']if e['decoy']else 0,freeze=str(R/('FREEZE1066.json'if a==27 else'FREEZE_A30_1066.json'))))
  write(R/'REQUEST_DRAFT_1066.json',request);clock('stage3_readout_complete',pairs=len(records))
 if __name__=='__main__':main()
