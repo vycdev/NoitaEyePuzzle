@@ -1,0 +1,3163 @@
+{
+  "books": [
+    20118,
+    34858,
+    40882,
+    47362,
+    47839,
+    59437,
+    70506,
+    78163
+  ],
+  "cases": [
+    {
+      "A": 27,
+      "answer": {
+        "bytes": 16303,
+        "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/redteam_p1_anneal_1052_20261105/generated/answers/fresh_v2_A27_p0.json",
+        "sha256": "68e759251c44b479dee5ca5482d855e35c68e1a7e518e119154b80370c4398e1"
+      },
+      "input": {
+        "bytes": 13209,
+        "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/redteam_p1_anneal_1052_20261105/generated/inputs/fresh_v2_A27_p0.json",
+        "sha256": "563532d3dabdb7e2975120586bd6a429c4befc3ce9effaa68c8d1ba983d98e18"
+      },
+      "name": "fresh_v2_A27_p0",
+      "negative": {
+        "bytes": 13208,
+        "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/redteam_p1_anneal_1052_20261105/generated/inputs/fresh_v2_A27_p0_null.json",
+        "sha256": "f23cb3039221c2131da15126cc06e37a0b463f1f54484a2008969fcea9fe589a"
+      },
+      "negative_kind": "structural_null",
+      "null_certificate": {
+        "bytes": 16133,
+        "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/redteam_p1_anneal_1052_20261105/generated/inputs/fresh_v2_A27_p0_null_certificate.json",
+        "sha256": "5610a83e774b0f16dcb39959f17a55bbe74d5e5f6deb1caddd87069e5726d9a9"
+      },
+      "plant": 0,
+      "source": {
+        "A": 27,
+        "candidate_starts": 23724,
+        "copied_passages": "None added: preserving the book continuation avoids extra seams; nulls preserve every discovered isomorph block of their parent.",
+        "deep_mode": "NATURAL",
+        "deep_natural_candidates": 5,
+        "first32_joins": 3,
+        "joins": [
+          {
+            "body": 0,
+            "book": 70506,
+            "following_is_sentence_clause_start": true,
+            "offset": 228220,
+            "position": 24,
+            "word_boundary": true
+          },
+          {
+            "body": 1,
+            "book": 34858,
+            "following_is_sentence_clause_start": true,
+            "offset": 82956,
+            "position": 24,
+            "word_boundary": true
+          },
+          {
+            "body": 2,
+            "book": 40882,
+            "following_is_sentence_clause_start": true,
+            "offset": 60521,
+            "position": 24,
+            "word_boundary": true
+          }
+        ],
+        "main_mode": "ONE_JOIN_FALLBACK",
+        "main_natural_candidates": 0,
+        "scope": "Exposed natural-source construction, not an independent owner gate. Source joins are fallback clauses and explicitly disclosed; no random letter edits.",
+        "seed": 1052310000,
+        "sources": [
+          {
+            "body": 0,
+            "book": 40882,
+            "join": {
+              "book": 70506,
+              "following_is_sentence_clause_start": true,
+              "offset": 228220,
+              "position": 24,
+              "word_boundary": true
+            },
+            "offset": 440370,
+            "prefix_length": 24,
+            "segments": [
+              {
+                "book": 40882,
+                "length": 24,
+                "offset": 440370,
+                "quality": "punctuation_clause_start_not_abbreviation_not_heading",
+                "start": 0
+              },
+              {
+                "book": 70506,
+                "length": 74,
+                "offset": 228220,
+                "quality": "punctuation_clause_start_not_abbreviation_not_heading",
+                "start": 24
+              }
+            ]
+          },
+          {
+            "body": 1,
+            "book": 40882,
+            "join": {
+              "book": 34858,
+              "following_is_sentence_clause_start": true,
+              "offset": 82956,
+              "position": 24,
+              "word_boundary": true
+            },
+            "offset": 440370,
+            "prefix_length": 24,
+            "segments": [
+              {
+                "book": 40882,
+                "length": 24,
+                "offset": 440370,
+                "quality": "punctuation_clause_start_not_abbreviation_not_heading",
+                "start": 0
+              },
+              {
+                "book": 34858,
+                "length": 78,
+                "offset": 82956,
+                "quality": "punctuation_clause_start_not_abbreviation_not_heading",
+                "start": 24
+              }
+            ]
+          },
+          {
+            "body": 2,
+            "book": 40882,
+            "join": {
+              "book": 40882,
+              "following_is_sentence_clause_start": true,
+              "offset": 60521,
+              "position": 24,
+              "word_boundary": true
+            },
+            "offset": 440370,
+            "prefix_length": 24,
+            "segments": [
+              {
+                "book": 40882,
+                "length": 24,
+                "offset": 440370,
+                "quality": "punctuation_clause_start_not_abbreviation_not_heading",
+                "start": 0
+              },
+              {
+                "book": 40882,
+                "length": 93,
+                "offset": 60521,
+                "quality": "punctuation_clause_start_not_abbreviation_not_heading",
+                "start": 24
+              }
+            ]
+          },
+          {
+            "body": 3,
+            "book": 34858,
+            "join": null,
+            "offset": 568059,
+            "segments": [
+              {
+                "book": 34858,
+                "length": 101,
+                "offset": 568059,
+                "quality": "punctuation_clause_start_not_abbreviation_not_heading",
+                "start": 0
+              }
+            ]
+          },
+          {
+            "body": 4,
+            "book": 70506,
+            "join": null,
+            "offset": 82262,
+            "segments": [
+              {
+                "book": 70506,
+                "length": 136,
+                "offset": 82262,
+                "quality": "punctuation_clause_start_not_abbreviation_not_heading",
+                "start": 0
+              }
+            ]
+          },
+          {
+            "body": 5,
+            "book": 34858,
+            "join": null,
+            "offset": 849469,
+            "segments": [
+              {
+                "book": 34858,
+                "length": 123,
+                "offset": 849469,
+                "quality": "punctuation_clause_start_not_abbreviation_not_heading",
+                "start": 0
+              }
+            ]
+          },
+          {
+            "body": 6,
+            "book": 34858,
+            "join": null,
+            "offset": 872646,
+            "segments": [
+              {
+                "book": 34858,
+                "length": 118,
+                "offset": 872646,
+                "quality": "punctuation_clause_start_not_abbreviation_not_heading",
+                "start": 0
+              }
+            ]
+          },
+          {
+            "body": 7,
+            "book": 40882,
+            "join": null,
+            "offset": 263109,
+            "segments": [
+              {
+                "book": 40882,
+                "length": 119,
+                "offset": 263109,
+                "quality": "punctuation_clause_start_not_abbreviation_not_heading",
+                "start": 0
+              }
+            ]
+          },
+          {
+            "body": 8,
+            "book": 40882,
+            "join": null,
+            "offset": 45461,
+            "segments": [
+              {
+                "book": 40882,
+                "length": 113,
+                "offset": 45461,
+                "quality": "punctuation_clause_start_not_abbreviation_not_heading",
+                "start": 0
+              }
+            ]
+          }
+        ],
+        "status": "BUILT"
+      }
+    },
+    {
+      "A": 27,
+      "answer": {
+        "bytes": 16297,
+        "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/redteam_p1_anneal_1052_20261105/generated/answers/fresh_v2_A27_p1.json",
+        "sha256": "b00feb47a8def3dd7a994aa346ce09a9dff84172436471a0e4e6ec177c4561ad"
+      },
+      "input": {
+        "bytes": 13209,
+        "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/redteam_p1_anneal_1052_20261105/generated/inputs/fresh_v2_A27_p1.json",
+        "sha256": "7193425cc2a1039ba27017847543b488c8e524f72312968ba205dce94f25b5d6"
+      },
+      "name": "fresh_v2_A27_p1",
+      "negative": {
+        "bytes": 13208,
+        "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/redteam_p1_anneal_1052_20261105/generated/inputs/fresh_v2_A27_p1_null.json",
+        "sha256": "ff61954c18c58e240d36fc8d8d5e73b06157671aa4d35ea147af0e2957b05cd6"
+      },
+      "negative_kind": "structural_null",
+      "null_certificate": {
+        "bytes": 16133,
+        "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/redteam_p1_anneal_1052_20261105/generated/inputs/fresh_v2_A27_p1_null_certificate.json",
+        "sha256": "9b3325491f1fe11750fb198b98fa9d7f3bf84d9d4e156e6bc36cc9f8353bb143"
+      },
+      "plant": 1,
+      "source": {
+        "A": 27,
+        "candidate_starts": 23724,
+        "copied_passages": "None added: preserving the book continuation avoids extra seams; nulls preserve every discovered isomorph block of their parent.",
+        "deep_mode": "NATURAL",
+        "deep_natural_candidates": 5,
+        "first32_joins": 3,
+        "joins": [
+          {
+            "body": 0,
+            "book": 40882,
+            "following_is_sentence_clause_start": true,
+            "offset": 353421,
+            "position": 24,
+            "word_boundary": true
+          },
+          {
+            "body": 1,
+            "book": 59437,
+            "following_is_sentence_clause_start": true,
+            "offset": 264657,
+            "position": 24,
+            "word_boundary": true
+          },
+          {
+            "body": 2,
+            "book": 34858,
+            "following_is_sentence_clause_start": true,
+            "offset": 967150,
+            "position": 24,
+            "word_boundary": true
+          }
+        ],
+        "main_mode": "ONE_JOIN_FALLBACK",
+        "main_natural_candidates": 0,
+        "scope": "Exposed natural-source construction, not an independent owner gate. Source joins are fallback clauses and explicitly disclosed; no random letter edits.",
+        "seed": 1052310001,
+        "sources": [
+          {
+            "body": 0,
+            "book": 34858,
+            "join": {
+              "book": 40882,
+              "following_is_sentence_clause_start": true,
+              "offset": 353421,
+              "position": 24,
+              "word_boundary": true
+            },
+            "offset": 941425,
+            "prefix_length": 24,
+            "segments": [
+              {
+                "book": 34858,
+                "length": 24,
+                "offset": 941425,
+                "quality": "punctuation_clause_start_not_abbreviation_not_heading",
+                "start": 0
+              },
+              {
+                "book": 40882,
+                "length": 74,
+                "offset": 353421,
+                "quality": "punctuation_clause_start_not_abbreviation_not_heading",
+                "start": 24
+              }
+            ]
+          },
+          {
+            "body": 1,
+            "book": 34858,
+            "join": {
+              "book": 59437,
+              "following_is_sentence_clause_start": true,
+              "offset": 264657,
+              "position": 24,
+              "word_boundary": true
+            },
+            "offset": 941425,
+            "prefix_length": 24,
+            "segments": [
+              {
+                "book": 34858,
+                "length": 24,
+                "offset": 941425,
+                "quality": "punctuation_clause_start_not_abbreviation_not_heading",
+                "start": 0
+              },
+              {
+                "book": 59437,
+                "length": 78,
+                "offset": 264657,
+                "quality": "punctuation_clause_start_not_abbreviation_not_heading",
+                "start": 24
+              }
+            ]
+          },
+          {
+            "body": 2,
+            "book": 34858,
+            "join": {
+              "book": 34858,
+              "following_is_sentence_clause_start": true,
+              "offset": 967150,
+              "position": 24,
+              "word_boundary": true
+            },
+            "offset": 941425,
+            "prefix_length": 24,
+            "segments": [
+              {
+                "book": 34858,
+                "length": 24,
+                "offset": 941425,
+                "quality": "punctuation_clause_start_not_abbreviation_not_heading",
+                "start": 0
+              },
+              {
+                "book": 34858,
+                "length": 93,
+                "offset": 967150,
+                "quality": "punctuation_clause_start_not_abbreviation_not_heading",
+                "start": 24
+              }
+            ]
+          },
+          {
+            "body": 3,
+            "book": 70506,
+            "join": null,
+            "offset": 121686,
+            "segments": [
+              {
+                "book": 70506,
+                "length": 101,
+                "offset": 121686,
+                "quality": "punctuation_clause_start_not_abbreviation_not_heading",
+                "start": 0
+              }
+            ]
+          },
+          {
+            "body": 4,
+            "book": 70506,
+            "join": null,
+            "offset": 60318,
+            "segments": [
+              {
+                "book": 70506,
+                "length": 136,
+                "offset": 60318,
+                "quality": "punctuation_clause_start_not_abbreviation_not_heading",
+                "start": 0
+              }
+            ]
+          },
+          {
+            "body": 5,
+            "book": 70506,
+            "join": null,
+            "offset": 158733,
+            "segments": [
+              {
+                "book": 70506,
+                "length": 123,
+                "offset": 158733,
+                "quality": "punctuation_clause_start_not_abbreviation_not_heading",
+                "start": 0
+              }
+            ]
+          },
+          {
+            "body": 6,
+            "book": 40882,
+            "join": null,
+            "offset": 45461,
+            "segments": [
+              {
+                "book": 40882,
+                "length": 118,
+                "offset": 45461,
+                "quality": "punctuation_clause_start_not_abbreviation_not_heading",
+                "start": 0
+              }
+            ]
+          },
+          {
+            "body": 7,
+            "book": 40882,
+            "join": null,
+            "offset": 986146,
+            "segments": [
+              {
+                "book": 40882,
+                "length": 119,
+                "offset": 986146,
+                "quality": "punctuation_clause_start_not_abbreviation_not_heading",
+                "start": 0
+              }
+            ]
+          },
+          {
+            "body": 8,
+            "book": 34858,
+            "join": null,
+            "offset": 872646,
+            "segments": [
+              {
+                "book": 34858,
+                "length": 113,
+                "offset": 872646,
+                "quality": "punctuation_clause_start_not_abbreviation_not_heading",
+                "start": 0
+              }
+            ]
+          }
+        ],
+        "status": "BUILT"
+      }
+    },
+    {
+      "A": 27,
+      "answer": {
+        "bytes": 16278,
+        "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/redteam_p1_anneal_1052_20261105/generated/answers/fresh_v2_A27_p2.json",
+        "sha256": "26fea70e0cbfa8b3afecafba49330d4ec796311e58d174edc02c2415547c3f4d"
+      },
+      "input": {
+        "bytes": 13213,
+        "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/redteam_p1_anneal_1052_20261105/generated/inputs/fresh_v2_A27_p2.json",
+        "sha256": "3e2c5eb7237753bb2c8b62d6df2855aefe7f77f0f274f2af747aa3c94cc21444"
+      },
+      "name": "fresh_v2_A27_p2",
+      "negative": {
+        "bytes": 13212,
+        "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/redteam_p1_anneal_1052_20261105/generated/inputs/fresh_v2_A27_p2_null.json",
+        "sha256": "2d3b52246b0336fbcad23811189b752154df72ed9fb508e723629f54d4b40a4b"
+      },
+      "negative_kind": "structural_null",
+      "null_certificate": {
+        "bytes": 16134,
+        "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/redteam_p1_anneal_1052_20261105/generated/inputs/fresh_v2_A27_p2_null_certificate.json",
+        "sha256": "59c4909df02cccd9bdd9bc4292a04291babff5a6c09922fe7d6b9f2b377d6dea"
+      },
+      "plant": 2,
+      "source": {
+        "A": 27,
+        "candidate_starts": 23724,
+        "copied_passages": "None added: preserving the book continuation avoids extra seams; nulls preserve every discovered isomorph block of their parent.",
+        "deep_mode": "NATURAL",
+        "deep_natural_candidates": 5,
+        "first32_joins": 3,
+        "joins": [
+          {
+            "body": 0,
+            "book": 34858,
+            "following_is_sentence_clause_start": true,
+            "offset": 73287,
+            "position": 24,
+            "word_boundary": true
+          },
+          {
+            "body": 1,
+            "book": 40882,
+            "following_is_sentence_clause_start": true,
+            "offset": 934225,
+            "position": 24,
+            "word_boundary": true
+          },
+          {
+            "body": 2,
+            "book": 34858,
+            "following_is_sentence_clause_start": true,
+            "offset": 76119,
+            "position": 24,
+            "word_boundary": true
+          }
+        ],
+        "main_mode": "ONE_JOIN_FALLBACK",
+        "main_natural_candidates": 0,
+        "scope": "Exposed natural-source construction, not an independent owner gate. Source joins are fallback clauses and explicitly disclosed; no random letter edits.",
+        "seed": 1052310002,
+        "sources": [
+          {
+            "body": 0,
+            "book": 40882,
+            "join": {
+              "book": 34858,
+              "following_is_sentence_clause_start": true,
+              "offset": 73287,
+              "position": 24,
+              "word_boundary": true
+            },
+            "offset": 985886,
+            "prefix_length": 24,
+            "segments": [
+              {
+                "book": 40882,
+                "length": 24,
+                "offset": 985886,
+                "quality": "punctuation_clause_start_not_abbreviation_not_heading",
+                "start": 0
+              },
+              {
+                "book": 34858,
+                "length": 74,
+                "offset": 73287,
+                "quality": "punctuation_clause_start_not_abbreviation_not_heading",
+                "start": 24
+              }
+            ]
+          },
+          {
+            "body": 1,
+            "book": 40882,
+            "join": {
+              "book": 40882,
+              "following_is_sentence_clause_start": true,
+              "offset": 934225,
+              "position": 24,
+              "word_boundary": true
+            },
+            "offset": 985886,
+            "prefix_length": 24,
+            "segments": [
+              {
+                "book": 40882,
+                "length": 24,
+                "offset": 985886,
+                "quality": "punctuation_clause_start_not_abbreviation_not_heading",
+                "start": 0
+              },
+              {
+                "book": 40882,
+                "length": 78,
+                "offset": 934225,
+                "quality": "punctuation_clause_start_not_abbreviation_not_heading",
+                "start": 24
+              }
+            ]
+          },
+          {
+            "body": 2,
+            "book": 40882,
+            "join": {
+              "book": 34858,
+              "following_is_sentence_clause_start": true,
+              "offset": 76119,
+              "position": 24,
+              "word_boundary": true
+            },
+            "offset": 985886,
+            "prefix_length": 24,
+            "segments": [
+              {
+                "book": 40882,
+                "length": 24,
+                "offset": 985886,
+                "quality": "punctuation_clause_start_not_abbreviation_not_heading",
+                "start": 0
+              },
+              {
+                "book": 34858,
+                "length": 93,
+                "offset": 76119,
+                "quality": "punctuation_clause_start_not_abbreviation_not_heading",
+                "start": 24
+              }
+            ]
+          },
+          {
+            "body": 3,
+            "book": 34858,
+            "join": null,
+            "offset": 905974,
+            "segments": [
+              {
+                "book": 34858,
+                "length": 101,
+                "offset": 905974,
+                "quality": "punctuation_clause_start_not_abbreviation_not_heading",
+                "start": 0
+              }
+            ]
+          },
+          {
+            "body": 4,
+            "book": 34858,
+            "join": null,
+            "offset": 512150,
+            "segments": [
+              {
+                "book": 34858,
+                "length": 136,
+                "offset": 512150,
+                "quality": "punctuation_clause_start_not_abbreviation_not_heading",
+                "start": 0
+              }
+            ]
+          },
+          {
+            "body": 5,
+            "book": 59437,
+            "join": null,
+            "offset": 190356,
+            "segments": [
+              {
+                "book": 59437,
+                "length": 123,
+                "offset": 190356,
+                "quality": "punctuation_clause_start_not_abbreviation_not_heading",
+                "start": 0
+              }
+            ]
+          },
+          {
+            "body": 6,
+            "book": 40882,
+            "join": null,
+            "offset": 936802,
+            "segments": [
+              {
+                "book": 40882,
+                "length": 118,
+                "offset": 936802,
+                "quality": "punctuation_clause_start_not_abbreviation_not_heading",
+                "start": 0
+              }
+            ]
+          },
+          {
+            "body": 7,
+            "book": 34858,
+            "join": null,
+            "offset": 591154,
+            "segments": [
+              {
+                "book": 34858,
+                "length": 119,
+                "offset": 591154,
+                "quality": "punctuation_clause_start_not_abbreviation_not_heading",
+                "start": 0
+              }
+            ]
+          },
+          {
+            "body": 8,
+            "book": 40882,
+            "join": null,
+            "offset": 995799,
+            "segments": [
+              {
+                "book": 40882,
+                "length": 113,
+                "offset": 995799,
+                "quality": "punctuation_clause_start_not_abbreviation_not_heading",
+                "start": 0
+              }
+            ]
+          }
+        ],
+        "status": "BUILT"
+      }
+    },
+    {
+      "A": 27,
+      "answer": {
+        "bytes": 16295,
+        "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/redteam_p1_anneal_1052_20261105/generated/answers/fresh_v2_A27_p3.json",
+        "sha256": "1284c312ce42ebc741ef1bc712e90da7d6e9b1e831c5bbdbc2cede31dfd203fe"
+      },
+      "input": {
+        "bytes": 13203,
+        "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/redteam_p1_anneal_1052_20261105/generated/inputs/fresh_v2_A27_p3.json",
+        "sha256": "84d6dab113a5e00d275a6824f81ceaf8d72227ec75516af95267af4d26457ffb"
+      },
+      "name": "fresh_v2_A27_p3",
+      "negative": {
+        "bytes": 13202,
+        "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/redteam_p1_anneal_1052_20261105/generated/inputs/fresh_v2_A27_p3_null.json",
+        "sha256": "88172b10596c5ff1775e88a8f03159443042bd1b4562652ba7f5d9ed22511817"
+      },
+      "negative_kind": "structural_null",
+      "null_certificate": {
+        "bytes": 16150,
+        "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/redteam_p1_anneal_1052_20261105/generated/inputs/fresh_v2_A27_p3_null_certificate.json",
+        "sha256": "a98f0ac689912bc8dded6a67e985453388b38593f23998b1ca5999782aa3f919"
+      },
+      "plant": 3,
+      "source": {
+        "A": 27,
+        "candidate_starts": 23724,
+        "copied_passages": "None added: preserving the book continuation avoids extra seams; nulls preserve every discovered isomorph block of their parent.",
+        "deep_mode": "NATURAL",
+        "deep_natural_candidates": 5,
+        "first32_joins": 3,
+        "joins": [
+          {
+            "body": 0,
+            "book": 34858,
+            "following_is_sentence_clause_start": true,
+            "offset": 541210,
+            "position": 24,
+            "word_boundary": true
+          },
+          {
+            "body": 1,
+            "book": 59437,
+            "following_is_sentence_clause_start": true,
+            "offset": 250535,
+            "position": 24,
+            "word_boundary": true
+          },
+          {
+            "body": 2,
+            "book": 40882,
+            "following_is_sentence_clause_start": true,
+            "offset": 289502,
+            "position": 24,
+            "word_boundary": true
+          }
+        ],
+        "main_mode": "ONE_JOIN_FALLBACK",
+        "main_natural_candidates": 0,
+        "scope": "Exposed natural-source construction, not an independent owner gate. Source joins are fallback clauses and explicitly disclosed; no random letter edits.",
+        "seed": 1052310003,
+        "sources": [
+          {
+            "body": 0,
+            "book": 40882,
+            "join": {
+              "book": 34858,
+              "following_is_sentence_clause_start": true,
+              "offset": 541210,
+              "position": 24,
+              "word_boundary": true
+            },
+            "offset": 799291,
+            "prefix_length": 24,
+            "segments": [
+              {
+                "book": 40882,
+                "length": 24,
+                "offset": 799291,
+                "quality": "punctuation_clause_start_not_abbreviation_not_heading",
+                "start": 0
+              },
+              {
+                "book": 34858,
+                "length": 74,
+                "offset": 541210,
+                "quality": "punctuation_clause_start_not_abbreviation_not_heading",
+                "start": 24
+              }
+            ]
+          },
+          {
+            "body": 1,
+            "book": 40882,
+            "join": {
+              "book": 59437,
+              "following_is_sentence_clause_start": true,
+              "offset": 250535,
+              "position": 24,
+              "word_boundary": true
+            },
+            "offset": 799291,
+            "prefix_length": 24,
+            "segments": [
+              {
+                "book": 40882,
+                "length": 24,
+                "offset": 799291,
+                "quality": "punctuation_clause_start_not_abbreviation_not_heading",
+                "start": 0
+              },
+              {
+                "book": 59437,
+                "length": 78,
+                "offset": 250535,
+                "quality": "punctuation_clause_start_not_abbreviation_not_heading",
+                "start": 24
+              }
+            ]
+          },
+          {
+            "body": 2,
+            "book": 40882,
+            "join": {
+              "book": 40882,
+              "following_is_sentence_clause_start": true,
+              "offset": 289502,
+              "position": 24,
+              "word_boundary": true
+            },
+            "offset": 799291,
+            "prefix_length": 24,
+            "segments": [
+              {
+                "book": 40882,
+                "length": 24,
+                "offset": 799291,
+                "quality": "punctuation_clause_start_not_abbreviation_not_heading",
+                "start": 0
+              },
+              {
+                "book": 40882,
+                "length": 93,
+                "offset": 289502,
+                "quality": "punctuation_clause_start_not_abbreviation_not_heading",
+                "start": 24
+              }
+            ]
+          },
+          {
+            "body": 3,
+            "book": 40882,
+            "join": null,
+            "offset": 669668,
+            "segments": [
+              {
+                "book": 40882,
+                "length": 101,
+                "offset": 669668,
+                "quality": "punctuation_clause_start_not_abbreviation_not_heading",
+                "start": 0
+              }
+            ]
+          },
+          {
+            "body": 4,
+            "book": 34858,
+            "join": null,
+            "offset": 152142,
+            "segments": [
+              {
+                "book": 34858,
+                "length": 136,
+                "offset": 152142,
+                "quality": "punctuation_clause_start_not_abbreviation_not_heading",
+                "start": 0
+              }
+            ]
+          },
+          {
+            "body": 5,
+            "book": 34858,
+            "join": null,
+            "offset": 73725,
+            "segments": [
+              {
+                "book": 34858,
+                "length": 123,
+                "offset": 73725,
+                "quality": "punctuation_clause_start_not_abbreviation_not_heading",
+                "start": 0
+              }
+            ]
+          },
+          {
+            "body": 6,
+            "book": 34858,
+            "join": null,
+            "offset": 157253,
+            "segments": [
+              {
+                "book": 34858,
+                "length": 118,
+                "offset": 157253,
+                "quality": "punctuation_clause_start_not_abbreviation_not_heading",
+                "start": 0
+              }
+            ]
+          },
+          {
+            "body": 7,
+            "book": 34858,
+            "join": null,
+            "offset": 154037,
+            "segments": [
+              {
+                "book": 34858,
+                "length": 119,
+                "offset": 154037,
+                "quality": "punctuation_clause_start_not_abbreviation_not_heading",
+                "start": 0
+              }
+            ]
+          },
+          {
+            "body": 8,
+            "book": 34858,
+            "join": null,
+            "offset": 385127,
+            "segments": [
+              {
+                "book": 34858,
+                "length": 113,
+                "offset": 385127,
+                "quality": "punctuation_clause_start_not_abbreviation_not_heading",
+                "start": 0
+              }
+            ]
+          }
+        ],
+        "status": "BUILT"
+      }
+    },
+    {
+      "A": 30,
+      "answer": {
+        "bytes": 18183,
+        "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/redteam_p1_anneal_1052_20261105/generated/answers/fresh_v2_A30_p0.json",
+        "sha256": "a43a3ef93856492cc80697834c2b50fe618c08ac221eb46250b45d7efa80a545"
+      },
+      "input": {
+        "bytes": 13263,
+        "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/redteam_p1_anneal_1052_20261105/generated/inputs/fresh_v2_A30_p0.json",
+        "sha256": "f5d03d30d06359242058864a656fa1895a5fb7ee7125df3404443d0885e00227"
+      },
+      "name": "fresh_v2_A30_p0",
+      "negative": {
+        "bytes": 13262,
+        "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/redteam_p1_anneal_1052_20261105/generated/inputs/fresh_v2_A30_p0_null.json",
+        "sha256": "3ca3f18b2a4ad9c5d135b00632dcd14191425bf8cd1cdcda56bdd64dc6256d6a"
+      },
+      "negative_kind": "structural_null",
+      "null_certificate": {
+        "bytes": 16142,
+        "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/redteam_p1_anneal_1052_20261105/generated/inputs/fresh_v2_A30_p0_null_certificate.json",
+        "sha256": "36c1a6fc83213e96fb848df211183cb8fb7a530624746003daefcc6b6cc2b756"
+      },
+      "plant": 0,
+      "source": {
+        "A": 30,
+        "candidate_starts": 6156,
+        "copied_passages": "None added: preserving the book continuation avoids extra seams; nulls preserve every discovered isomorph block of their parent.",
+        "deep_mode": "ONE_JOIN_FALLBACK",
+        "deep_natural_candidates": 0,
+        "first32_joins": 6,
+        "joins": [
+          {
+            "body": 0,
+            "book": 47362,
+            "following_is_sentence_clause_start": true,
+            "offset": 301269,
+            "position": 24,
+            "word_boundary": true
+          },
+          {
+            "body": 1,
+            "book": 47362,
+            "following_is_sentence_clause_start": true,
+            "offset": 93378,
+            "position": 24,
+            "word_boundary": true
+          },
+          {
+            "body": 2,
+            "book": 47362,
+            "following_is_sentence_clause_start": true,
+            "offset": 286502,
+            "position": 24,
+            "word_boundary": true
+          },
+          {
+            "body": 6,
+            "book": 47839,
+            "following_is_sentence_clause_start": true,
+            "offset": 185753,
+            "position": 20,
+            "word_boundary": true
+          },
+          {
+            "body": 7,
+            "book": 47839,
+            "following_is_sentence_clause_start": true,
+            "offset": 122860,
+            "position": 20,
+            "word_boundary": true
+          },
+          {
+            "body": 8,
+            "book": 47839,
+            "following_is_sentence_clause_start": true,
+            "offset": 156861,
+            "position": 20,
+            "word_boundary": true
+          }
+        ],
+        "main_mode": "ONE_JOIN_FALLBACK",
+        "main_natural_candidates": 0,
+        "scope": "Exposed natural-source construction, not an independent owner gate. Source joins are fallback clauses and explicitly disclosed; no random letter edits.",
+        "seed": 1052310100,
+        "sources": [
+          {
+            "body": 0,
+            "book": 47839,
+            "join": {
+              "book": 47362,
+              "following_is_sentence_clause_start": true,
+              "offset": 301269,
+              "position": 24,
+              "word_boundary": true
+            },
+            "offset": 168690,
+            "prefix_length": 24,
+            "segments": [
+              {
+                "book": 47839,
+                "length": 24,
+                "offset": 168690,
+                "quality": "punctuation_clause_start_not_abbreviation_not_heading",
+                "start": 0
+              },
+              {
+                "book": 47362,
+                "length": 74,
+                "offset": 301269,
+                "quality": "punctuation_clause_start_not_abbreviation_not_heading",
+                "start": 24
+              }
+            ]
+          },
+          {
+            "body": 1,
+            "book": 47839,
+            "join": {
+              "book": 47362,
+              "following_is_sentence_clause_start": true,
+              "offset": 93378,
+              "position": 24,
+              "word_boundary": true
+            },
+            "offset": 168690,
+            "prefix_length": 24,
+            "segments": [
+              {
+                "book": 47839,
+                "length": 24,
+                "offset": 168690,
+                "quality": "punctuation_clause_start_not_abbreviation_not_heading",
+                "start": 0
+              },
+              {
+                "book": 47362,
+                "length": 78,
+                "offset": 93378,
+                "quality": "punctuation_clause_start_not_abbreviation_not_heading",
+                "start": 24
+              }
+            ]
+          },
+          {
+            "body": 2,
+            "book": 47839,
+            "join": {
+              "book": 47362,
+              "following_is_sentence_clause_start": true,
+              "offset": 286502,
+              "position": 24,
+              "word_boundary": true
+            },
+            "offset": 168690,
+            "prefix_length": 24,
+            "segments": [
+              {
+                "book": 47839,
+                "length": 24,
+                "offset": 168690,
+                "quality": "punctuation_clause_start_not_abbreviation_not_heading",
+                "start": 0
+              },
+              {
+                "book": 47362,
+                "length": 93,
+                "offset": 286502,
+                "quality": "punctuation_clause_start_not_abbreviation_not_heading",
+                "start": 24
+              }
+            ]
+          },
+          {
+            "body": 3,
+            "book": 47362,
+            "join": null,
+            "offset": 15774,
+            "segments": [
+              {
+                "book": 47362,
+                "length": 101,
+                "offset": 15774,
+                "quality": "punctuation_clause_start_not_abbreviation_not_heading",
+                "start": 0
+              }
+            ]
+          },
+          {
+            "body": 4,
+            "book": 47362,
+            "join": null,
+            "offset": 81573,
+            "segments": [
+              {
+                "book": 47362,
+                "length": 136,
+                "offset": 81573,
+                "quality": "punctuation_clause_start_not_abbreviation_not_heading",
+                "start": 0
+              }
+            ]
+          },
+          {
+            "body": 5,
+            "book": 47362,
+            "join": null,
+            "offset": 162867,
+            "segments": [
+              {
+                "book": 47362,
+                "length": 123,
+                "offset": 162867,
+                "quality": "punctuation_clause_start_not_abbreviation_not_heading",
+                "start": 0
+              }
+            ]
+          },
+          {
+            "body": 6,
+            "book": 47362,
+            "join": {
+              "book": 47839,
+              "following_is_sentence_clause_start": true,
+              "offset": 185753,
+              "position": 20,
+              "word_boundary": true
+            },
+            "offset": 357650,
+            "prefix_length": 20,
+            "segments": [
+              {
+                "book": 47362,
+                "length": 20,
+                "offset": 357650,
+                "quality": "punctuation_clause_start_not_abbreviation_not_heading",
+                "start": 0
+              },
+              {
+                "book": 47839,
+                "length": 98,
+                "offset": 185753,
+                "quality": "punctuation_clause_start_not_abbreviation_not_heading",
+                "start": 20
+              }
+            ]
+          },
+          {
+            "body": 7,
+            "book": 47362,
+            "join": {
+              "book": 47839,
+              "following_is_sentence_clause_start": true,
+              "offset": 122860,
+              "position": 20,
+              "word_boundary": true
+            },
+            "offset": 357650,
+            "prefix_length": 20,
+            "segments": [
+              {
+                "book": 47362,
+                "length": 20,
+                "offset": 357650,
+                "quality": "punctuation_clause_start_not_abbreviation_not_heading",
+                "start": 0
+              },
+              {
+                "book": 47839,
+                "length": 99,
+                "offset": 122860,
+                "quality": "punctuation_clause_start_not_abbreviation_not_heading",
+                "start": 20
+              }
+            ]
+          },
+          {
+            "body": 8,
+            "book": 47362,
+            "join": {
+              "book": 47839,
+              "following_is_sentence_clause_start": true,
+              "offset": 156861,
+              "position": 20,
+              "word_boundary": true
+            },
+            "offset": 357650,
+            "prefix_length": 20,
+            "segments": [
+              {
+                "book": 47362,
+                "length": 20,
+                "offset": 357650,
+                "quality": "punctuation_clause_start_not_abbreviation_not_heading",
+                "start": 0
+              },
+              {
+                "book": 47839,
+                "length": 93,
+                "offset": 156861,
+                "quality": "punctuation_clause_start_not_abbreviation_not_heading",
+                "start": 20
+              }
+            ]
+          }
+        ],
+        "status": "BUILT"
+      }
+    },
+    {
+      "A": 30,
+      "answer": {
+        "bytes": 18154,
+        "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/redteam_p1_anneal_1052_20261105/generated/answers/fresh_v2_A30_p1.json",
+        "sha256": "46616861e9b685b75fb7e3069cae87c300f152621fd543111bea81cac1a09863"
+      },
+      "input": {
+        "bytes": 13286,
+        "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/redteam_p1_anneal_1052_20261105/generated/inputs/fresh_v2_A30_p1.json",
+        "sha256": "31a053fd6b090ae8e720b02c558306d9d75d75efc3e815f8a420dadcc048f9b5"
+      },
+      "name": "fresh_v2_A30_p1",
+      "negative": {
+        "bytes": 13285,
+        "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/redteam_p1_anneal_1052_20261105/generated/inputs/fresh_v2_A30_p1_null.json",
+        "sha256": "7c44b64a2bea62798966a17e51bdd618ac39f31ec50d9e871f95c2516743ab04"
+      },
+      "negative_kind": "structural_null",
+      "null_certificate": {
+        "bytes": 16133,
+        "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/redteam_p1_anneal_1052_20261105/generated/inputs/fresh_v2_A30_p1_null_certificate.json",
+        "sha256": "de0965cda307e87ec47f13b12d19fe66b30c2436b81e64ffa58674db5d2bc32d"
+      },
+      "plant": 1,
+      "source": {
+        "A": 30,
+        "candidate_starts": 6156,
+        "copied_passages": "None added: preserving the book continuation avoids extra seams; nulls preserve every discovered isomorph block of their parent.",
+        "deep_mode": "ONE_JOIN_FALLBACK",
+        "deep_natural_candidates": 0,
+        "first32_joins": 6,
+        "joins": [
+          {
+            "body": 0,
+            "book": 47362,
+            "following_is_sentence_clause_start": true,
+            "offset": 232041,
+            "position": 24,
+            "word_boundary": true
+          },
+          {
+            "body": 1,
+            "book": 78163,
+            "following_is_sentence_clause_start": true,
+            "offset": 5771,
+            "position": 24,
+            "word_boundary": true
+          },
+          {
+            "body": 2,
+            "book": 47362,
+            "following_is_sentence_clause_start": true,
+            "offset": 74602,
+            "position": 24,
+            "word_boundary": true
+          },
+          {
+            "body": 6,
+            "book": 78163,
+            "following_is_sentence_clause_start": true,
+            "offset": 24728,
+            "position": 20,
+            "word_boundary": true
+          },
+          {
+            "body": 7,
+            "book": 47362,
+            "following_is_sentence_clause_start": true,
+            "offset": 27044,
+            "position": 20,
+            "word_boundary": true
+          },
+          {
+            "body": 8,
+            "book": 47362,
+            "following_is_sentence_clause_start": true,
+            "offset": 128483,
+            "position": 20,
+            "word_boundary": true
+          }
+        ],
+        "main_mode": "ONE_JOIN_FALLBACK",
+        "main_natural_candidates": 0,
+        "scope": "Exposed natural-source construction, not an independent owner gate. Source joins are fallback clauses and explicitly disclosed; no random letter edits.",
+        "seed": 1052310101,
+        "sources": [
+          {
+            "body": 0,
+            "book": 47839,
+            "join": {
+              "book": 47362,
+              "following_is_sentence_clause_start": true,
+              "offset": 232041,
+              "position": 24,
+              "word_boundary": true
+            },
+            "offset": 44219,
+            "prefix_length": 24,
+            "segments": [
+              {
+                "book": 47839,
+                "length": 24,
+                "offset": 44219,
+                "quality": "punctuation_clause_start_not_abbreviation_not_heading",
+                "start": 0
+              },
+              {
+                "book": 47362,
+                "length": 74,
+                "offset": 232041,
+                "quality": "punctuation_clause_start_not_abbreviation_not_heading",
+                "start": 24
+              }
+            ]
+          },
+          {
+            "body": 1,
+            "book": 47839,
+            "join": {
+              "book": 78163,
+              "following_is_sentence_clause_start": true,
+              "offset": 5771,
+              "position": 24,
+              "word_boundary": true
+            },
+            "offset": 44219,
+            "prefix_length": 24,
+            "segments": [
+              {
+                "book": 47839,
+                "length": 24,
+                "offset": 44219,
+                "quality": "punctuation_clause_start_not_abbreviation_not_heading",
+                "start": 0
+              },
+              {
+                "book": 78163,
+                "length": 78,
+                "offset": 5771,
+                "quality": "punctuation_clause_start_not_abbreviation_not_heading",
+                "start": 24
+              }
+            ]
+          },
+          {
+            "body": 2,
+            "book": 47839,
+            "join": {
+              "book": 47362,
+              "following_is_sentence_clause_start": true,
+              "offset": 74602,
+              "position": 24,
+              "word_boundary": true
+            },
+            "offset": 44219,
+            "prefix_length": 24,
+            "segments": [
+              {
+                "book": 47839,
+                "length": 24,
+                "offset": 44219,
+                "quality": "punctuation_clause_start_not_abbreviation_not_heading",
+                "start": 0
+              },
+              {
+                "book": 47362,
+                "length": 93,
+                "offset": 74602,
+                "quality": "punctuation_clause_start_not_abbreviation_not_heading",
+                "start": 24
+              }
+            ]
+          },
+          {
+            "body": 3,
+            "book": 47362,
+            "join": null,
+            "offset": 206483,
+            "segments": [
+              {
+                "book": 47362,
+                "length": 101,
+                "offset": 206483,
+                "quality": "punctuation_clause_start_not_abbreviation_not_heading",
+                "start": 0
+              }
+            ]
+          },
+          {
+            "body": 4,
+            "book": 47362,
+            "join": null,
+            "offset": 55633,
+            "segments": [
+              {
+                "book": 47362,
+                "length": 136,
+                "offset": 55633,
+                "quality": "punctuation_clause_start_not_abbreviation_not_heading",
+                "start": 0
+              }
+            ]
+          },
+          {
+            "body": 5,
+            "book": 47362,
+            "join": null,
+            "offset": 120731,
+            "segments": [
+              {
+                "book": 47362,
+                "length": 123,
+                "offset": 120731,
+                "quality": "punctuation_clause_start_not_abbreviation_not_heading",
+                "start": 0
+              }
+            ]
+          },
+          {
+            "body": 6,
+            "book": 47362,
+            "join": {
+              "book": 78163,
+              "following_is_sentence_clause_start": true,
+              "offset": 24728,
+              "position": 20,
+              "word_boundary": true
+            },
+            "offset": 163901,
+            "prefix_length": 20,
+            "segments": [
+              {
+                "book": 47362,
+                "length": 20,
+                "offset": 163901,
+                "quality": "punctuation_clause_start_not_abbreviation_not_heading",
+                "start": 0
+              },
+              {
+                "book": 78163,
+                "length": 98,
+                "offset": 24728,
+                "quality": "punctuation_clause_start_not_abbreviation_not_heading",
+                "start": 20
+              }
+            ]
+          },
+          {
+            "body": 7,
+            "book": 47362,
+            "join": {
+              "book": 47362,
+              "following_is_sentence_clause_start": true,
+              "offset": 27044,
+              "position": 20,
+              "word_boundary": true
+            },
+            "offset": 163901,
+            "prefix_length": 20,
+            "segments": [
+              {
+                "book": 47362,
+                "length": 20,
+                "offset": 163901,
+                "quality": "punctuation_clause_start_not_abbreviation_not_heading",
+                "start": 0
+              },
+              {
+                "book": 47362,
+                "length": 99,
+                "offset": 27044,
+                "quality": "punctuation_clause_start_not_abbreviation_not_heading",
+                "start": 20
+              }
+            ]
+          },
+          {
+            "body": 8,
+            "book": 47362,
+            "join": {
+              "book": 47362,
+              "following_is_sentence_clause_start": true,
+              "offset": 128483,
+              "position": 20,
+              "word_boundary": true
+            },
+            "offset": 163901,
+            "prefix_length": 20,
+            "segments": [
+              {
+                "book": 47362,
+                "length": 20,
+                "offset": 163901,
+                "quality": "punctuation_clause_start_not_abbreviation_not_heading",
+                "start": 0
+              },
+              {
+                "book": 47362,
+                "length": 93,
+                "offset": 128483,
+                "quality": "punctuation_clause_start_not_abbreviation_not_heading",
+                "start": 20
+              }
+            ]
+          }
+        ],
+        "status": "BUILT"
+      }
+    },
+    {
+      "A": 30,
+      "answer": {
+        "bytes": 18172,
+        "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/redteam_p1_anneal_1052_20261105/generated/answers/fresh_v2_A30_p2.json",
+        "sha256": "984d2c53a488f343bf36d43d489ef23c1adc313294d69989bffb9cf62bd873aa"
+      },
+      "input": {
+        "bytes": 13287,
+        "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/redteam_p1_anneal_1052_20261105/generated/inputs/fresh_v2_A30_p2.json",
+        "sha256": "09a450297a88a56a37dfd041ebd3360b226bda782874bd760868e42d302c2dfb"
+      },
+      "name": "fresh_v2_A30_p2",
+      "negative": {
+        "bytes": 13286,
+        "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/redteam_p1_anneal_1052_20261105/generated/inputs/fresh_v2_A30_p2_null.json",
+        "sha256": "62767b5787ad70f15c08898e46f854235d80fb7549f029f02b9fbd618197aadb"
+      },
+      "negative_kind": "structural_null",
+      "null_certificate": {
+        "bytes": 16133,
+        "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/redteam_p1_anneal_1052_20261105/generated/inputs/fresh_v2_A30_p2_null_certificate.json",
+        "sha256": "79debc79bca6e417555d267427baf11b3757144eb12d29263cec026201abb87a"
+      },
+      "plant": 2,
+      "source": {
+        "A": 30,
+        "candidate_starts": 6156,
+        "copied_passages": "None added: preserving the book continuation avoids extra seams; nulls preserve every discovered isomorph block of their parent.",
+        "deep_mode": "ONE_JOIN_FALLBACK",
+        "deep_natural_candidates": 0,
+        "first32_joins": 6,
+        "joins": [
+          {
+            "body": 0,
+            "book": 47362,
+            "following_is_sentence_clause_start": true,
+            "offset": 108451,
+            "position": 24,
+            "word_boundary": true
+          },
+          {
+            "body": 1,
+            "book": 47839,
+            "following_is_sentence_clause_start": true,
+            "offset": 10234,
+            "position": 24,
+            "word_boundary": true
+          },
+          {
+            "body": 2,
+            "book": 47362,
+            "following_is_sentence_clause_start": true,
+            "offset": 42036,
+            "position": 24,
+            "word_boundary": true
+          },
+          {
+            "body": 6,
+            "book": 47362,
+            "following_is_sentence_clause_start": true,
+            "offset": 27044,
+            "position": 20,
+            "word_boundary": true
+          },
+          {
+            "body": 7,
+            "book": 47362,
+            "following_is_sentence_clause_start": true,
+            "offset": 175269,
+            "position": 20,
+            "word_boundary": true
+          },
+          {
+            "body": 8,
+            "book": 47839,
+            "following_is_sentence_clause_start": true,
+            "offset": 90088,
+            "position": 20,
+            "word_boundary": true
+          }
+        ],
+        "main_mode": "ONE_JOIN_FALLBACK",
+        "main_natural_candidates": 0,
+        "scope": "Exposed natural-source construction, not an independent owner gate. Source joins are fallback clauses and explicitly disclosed; no random letter edits.",
+        "seed": 1052310102,
+        "sources": [
+          {
+            "body": 0,
+            "book": 47362,
+            "join": {
+              "book": 47362,
+              "following_is_sentence_clause_start": true,
+              "offset": 108451,
+              "position": 24,
+              "word_boundary": true
+            },
+            "offset": 81103,
+            "prefix_length": 24,
+            "segments": [
+              {
+                "book": 47362,
+                "length": 24,
+                "offset": 81103,
+                "quality": "punctuation_clause_start_not_abbreviation_not_heading",
+                "start": 0
+              },
+              {
+                "book": 47362,
+                "length": 74,
+                "offset": 108451,
+                "quality": "punctuation_clause_start_not_abbreviation_not_heading",
+                "start": 24
+              }
+            ]
+          },
+          {
+            "body": 1,
+            "book": 47362,
+            "join": {
+              "book": 47839,
+              "following_is_sentence_clause_start": true,
+              "offset": 10234,
+              "position": 24,
+              "word_boundary": true
+            },
+            "offset": 81103,
+            "prefix_length": 24,
+            "segments": [
+              {
+                "book": 47362,
+                "length": 24,
+                "offset": 81103,
+                "quality": "punctuation_clause_start_not_abbreviation_not_heading",
+                "start": 0
+              },
+              {
+                "book": 47839,
+                "length": 78,
+                "offset": 10234,
+                "quality": "punctuation_clause_start_not_abbreviation_not_heading",
+                "start": 24
+              }
+            ]
+          },
+          {
+            "body": 2,
+            "book": 47362,
+            "join": {
+              "book": 47362,
+              "following_is_sentence_clause_start": true,
+              "offset": 42036,
+              "position": 24,
+              "word_boundary": true
+            },
+            "offset": 81103,
+            "prefix_length": 24,
+            "segments": [
+              {
+                "book": 47362,
+                "length": 24,
+                "offset": 81103,
+                "quality": "punctuation_clause_start_not_abbreviation_not_heading",
+                "start": 0
+              },
+              {
+                "book": 47362,
+                "length": 93,
+                "offset": 42036,
+                "quality": "punctuation_clause_start_not_abbreviation_not_heading",
+                "start": 24
+              }
+            ]
+          },
+          {
+            "body": 3,
+            "book": 47362,
+            "join": null,
+            "offset": 382584,
+            "segments": [
+              {
+                "book": 47362,
+                "length": 101,
+                "offset": 382584,
+                "quality": "punctuation_clause_start_not_abbreviation_not_heading",
+                "start": 0
+              }
+            ]
+          },
+          {
+            "body": 4,
+            "book": 47362,
+            "join": null,
+            "offset": 13462,
+            "segments": [
+              {
+                "book": 47362,
+                "length": 136,
+                "offset": 13462,
+                "quality": "punctuation_clause_start_not_abbreviation_not_heading",
+                "start": 0
+              }
+            ]
+          },
+          {
+            "body": 5,
+            "book": 47839,
+            "join": null,
+            "offset": 141997,
+            "segments": [
+              {
+                "book": 47839,
+                "length": 123,
+                "offset": 141997,
+                "quality": "punctuation_clause_start_not_abbreviation_not_heading",
+                "start": 0
+              }
+            ]
+          },
+          {
+            "body": 6,
+            "book": 47362,
+            "join": {
+              "book": 47362,
+              "following_is_sentence_clause_start": true,
+              "offset": 27044,
+              "position": 20,
+              "word_boundary": true
+            },
+            "offset": 304353,
+            "prefix_length": 20,
+            "segments": [
+              {
+                "book": 47362,
+                "length": 20,
+                "offset": 304353,
+                "quality": "punctuation_clause_start_not_abbreviation_not_heading",
+                "start": 0
+              },
+              {
+                "book": 47362,
+                "length": 98,
+                "offset": 27044,
+                "quality": "punctuation_clause_start_not_abbreviation_not_heading",
+                "start": 20
+              }
+            ]
+          },
+          {
+            "body": 7,
+            "book": 47362,
+            "join": {
+              "book": 47362,
+              "following_is_sentence_clause_start": true,
+              "offset": 175269,
+              "position": 20,
+              "word_boundary": true
+            },
+            "offset": 304353,
+            "prefix_length": 20,
+            "segments": [
+              {
+                "book": 47362,
+                "length": 20,
+                "offset": 304353,
+                "quality": "punctuation_clause_start_not_abbreviation_not_heading",
+                "start": 0
+              },
+              {
+                "book": 47362,
+                "length": 99,
+                "offset": 175269,
+                "quality": "punctuation_clause_start_not_abbreviation_not_heading",
+                "start": 20
+              }
+            ]
+          },
+          {
+            "body": 8,
+            "book": 47362,
+            "join": {
+              "book": 47839,
+              "following_is_sentence_clause_start": true,
+              "offset": 90088,
+              "position": 20,
+              "word_boundary": true
+            },
+            "offset": 304353,
+            "prefix_length": 20,
+            "segments": [
+              {
+                "book": 47362,
+                "length": 20,
+                "offset": 304353,
+                "quality": "punctuation_clause_start_not_abbreviation_not_heading",
+                "start": 0
+              },
+              {
+                "book": 47839,
+                "length": 93,
+                "offset": 90088,
+                "quality": "punctuation_clause_start_not_abbreviation_not_heading",
+                "start": 20
+              }
+            ]
+          }
+        ],
+        "status": "BUILT"
+      }
+    },
+    {
+      "A": 30,
+      "answer": {
+        "bytes": 18164,
+        "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/redteam_p1_anneal_1052_20261105/generated/answers/fresh_v2_A30_p3.json",
+        "sha256": "d75c998b0cadaf0e56a6aa9285b31b8343565292e54c3d95de9e60d987205baf"
+      },
+      "input": {
+        "bytes": 13281,
+        "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/redteam_p1_anneal_1052_20261105/generated/inputs/fresh_v2_A30_p3.json",
+        "sha256": "178bd076f6be8e7797e071f518a5693338bb61ddbfba1260b9990b93f1481f9b"
+      },
+      "name": "fresh_v2_A30_p3",
+      "negative": {
+        "bytes": 13280,
+        "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/redteam_p1_anneal_1052_20261105/generated/inputs/fresh_v2_A30_p3_null.json",
+        "sha256": "bf896bf72e6d61cbbb9d8ba75d6d5029e64e5e41942b57373262fce744298754"
+      },
+      "negative_kind": "structural_null",
+      "null_certificate": {
+        "bytes": 16310,
+        "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/redteam_p1_anneal_1052_20261105/generated/inputs/fresh_v2_A30_p3_null_certificate.json",
+        "sha256": "1a6997147a3647d2df669615cf43c5006eea7d29f3c1eba1cf38697efe5c55eb"
+      },
+      "plant": 3,
+      "source": {
+        "A": 30,
+        "candidate_starts": 6156,
+        "copied_passages": "None added: preserving the book continuation avoids extra seams; nulls preserve every discovered isomorph block of their parent.",
+        "deep_mode": "ONE_JOIN_FALLBACK",
+        "deep_natural_candidates": 0,
+        "first32_joins": 6,
+        "joins": [
+          {
+            "body": 0,
+            "book": 47362,
+            "following_is_sentence_clause_start": true,
+            "offset": 27044,
+            "position": 24,
+            "word_boundary": true
+          },
+          {
+            "body": 1,
+            "book": 47362,
+            "following_is_sentence_clause_start": true,
+            "offset": 278789,
+            "position": 24,
+            "word_boundary": true
+          },
+          {
+            "body": 2,
+            "book": 47362,
+            "following_is_sentence_clause_start": true,
+            "offset": 208638,
+            "position": 24,
+            "word_boundary": true
+          },
+          {
+            "body": 6,
+            "book": 47362,
+            "following_is_sentence_clause_start": true,
+            "offset": 168801,
+            "position": 20,
+            "word_boundary": true
+          },
+          {
+            "body": 7,
+            "book": 47362,
+            "following_is_sentence_clause_start": true,
+            "offset": 27044,
+            "position": 20,
+            "word_boundary": true
+          },
+          {
+            "body": 8,
+            "book": 47839,
+            "following_is_sentence_clause_start": true,
+            "offset": 99923,
+            "position": 20,
+            "word_boundary": true
+          }
+        ],
+        "main_mode": "ONE_JOIN_FALLBACK",
+        "main_natural_candidates": 0,
+        "scope": "Exposed natural-source construction, not an independent owner gate. Source joins are fallback clauses and explicitly disclosed; no random letter edits.",
+        "seed": 1052310103,
+        "sources": [
+          {
+            "body": 0,
+            "book": 47362,
+            "join": {
+              "book": 47362,
+              "following_is_sentence_clause_start": true,
+              "offset": 27044,
+              "position": 24,
+              "word_boundary": true
+            },
+            "offset": 78501,
+            "prefix_length": 24,
+            "segments": [
+              {
+                "book": 47362,
+                "length": 24,
+                "offset": 78501,
+                "quality": "punctuation_clause_start_not_abbreviation_not_heading",
+                "start": 0
+              },
+              {
+                "book": 47362,
+                "length": 74,
+                "offset": 27044,
+                "quality": "punctuation_clause_start_not_abbreviation_not_heading",
+                "start": 24
+              }
+            ]
+          },
+          {
+            "body": 1,
+            "book": 47362,
+            "join": {
+              "book": 47362,
+              "following_is_sentence_clause_start": true,
+              "offset": 278789,
+              "position": 24,
+              "word_boundary": true
+            },
+            "offset": 78501,
+            "prefix_length": 24,
+            "segments": [
+              {
+                "book": 47362,
+                "length": 24,
+                "offset": 78501,
+                "quality": "punctuation_clause_start_not_abbreviation_not_heading",
+                "start": 0
+              },
+              {
+                "book": 47362,
+                "length": 78,
+                "offset": 278789,
+                "quality": "punctuation_clause_start_not_abbreviation_not_heading",
+                "start": 24
+              }
+            ]
+          },
+          {
+            "body": 2,
+            "book": 47362,
+            "join": {
+              "book": 47362,
+              "following_is_sentence_clause_start": true,
+              "offset": 208638,
+              "position": 24,
+              "word_boundary": true
+            },
+            "offset": 78501,
+            "prefix_length": 24,
+            "segments": [
+              {
+                "book": 47362,
+                "length": 24,
+                "offset": 78501,
+                "quality": "punctuation_clause_start_not_abbreviation_not_heading",
+                "start": 0
+              },
+              {
+                "book": 47362,
+                "length": 93,
+                "offset": 208638,
+                "quality": "punctuation_clause_start_not_abbreviation_not_heading",
+                "start": 24
+              }
+            ]
+          },
+          {
+            "body": 3,
+            "book": 47362,
+            "join": null,
+            "offset": 31818,
+            "segments": [
+              {
+                "book": 47362,
+                "length": 101,
+                "offset": 31818,
+                "quality": "punctuation_clause_start_not_abbreviation_not_heading",
+                "start": 0
+              }
+            ]
+          },
+          {
+            "body": 4,
+            "book": 47362,
+            "join": null,
+            "offset": 46196,
+            "segments": [
+              {
+                "book": 47362,
+                "length": 136,
+                "offset": 46196,
+                "quality": "punctuation_clause_start_not_abbreviation_not_heading",
+                "start": 0
+              }
+            ]
+          },
+          {
+            "body": 5,
+            "book": 47362,
+            "join": null,
+            "offset": 276533,
+            "segments": [
+              {
+                "book": 47362,
+                "length": 123,
+                "offset": 276533,
+                "quality": "punctuation_clause_start_not_abbreviation_not_heading",
+                "start": 0
+              }
+            ]
+          },
+          {
+            "body": 6,
+            "book": 47362,
+            "join": {
+              "book": 47362,
+              "following_is_sentence_clause_start": true,
+              "offset": 168801,
+              "position": 20,
+              "word_boundary": true
+            },
+            "offset": 335400,
+            "prefix_length": 20,
+            "segments": [
+              {
+                "book": 47362,
+                "length": 20,
+                "offset": 335400,
+                "quality": "punctuation_clause_start_not_abbreviation_not_heading",
+                "start": 0
+              },
+              {
+                "book": 47362,
+                "length": 98,
+                "offset": 168801,
+                "quality": "punctuation_clause_start_not_abbreviation_not_heading",
+                "start": 20
+              }
+            ]
+          },
+          {
+            "body": 7,
+            "book": 47362,
+            "join": {
+              "book": 47362,
+              "following_is_sentence_clause_start": true,
+              "offset": 27044,
+              "position": 20,
+              "word_boundary": true
+            },
+            "offset": 335400,
+            "prefix_length": 20,
+            "segments": [
+              {
+                "book": 47362,
+                "length": 20,
+                "offset": 335400,
+                "quality": "punctuation_clause_start_not_abbreviation_not_heading",
+                "start": 0
+              },
+              {
+                "book": 47362,
+                "length": 99,
+                "offset": 27044,
+                "quality": "punctuation_clause_start_not_abbreviation_not_heading",
+                "start": 20
+              }
+            ]
+          },
+          {
+            "body": 8,
+            "book": 47362,
+            "join": {
+              "book": 47839,
+              "following_is_sentence_clause_start": true,
+              "offset": 99923,
+              "position": 20,
+              "word_boundary": true
+            },
+            "offset": 335400,
+            "prefix_length": 20,
+            "segments": [
+              {
+                "book": 47362,
+                "length": 20,
+                "offset": 335400,
+                "quality": "punctuation_clause_start_not_abbreviation_not_heading",
+                "start": 0
+              },
+              {
+                "book": 47839,
+                "length": 93,
+                "offset": 99923,
+                "quality": "punctuation_clause_start_not_abbreviation_not_heading",
+                "start": 20
+              }
+            ]
+          }
+        ],
+        "status": "BUILT"
+      }
+    }
+  ],
+  "fresh_freeze": {
+    "bytes": 17815,
+    "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/redteam_p1_anneal_1052_20261105/FRESH_FREEZE1052.json",
+    "sha256": "36de3b4cd7f92b991b8f26a584f7d8e8e3e5c7dde52411b23b25718c193e5c4a"
+  },
+  "root_extra": [
+    {
+      "answer": {
+        "bytes": 16314,
+        "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/redteam_p1_anneal_1052_20261105/generated/answers/root_extra_0.json",
+        "sha256": "d0040d0cea65ce0a58ddd1406f14fc7b7544313c8cbc5041e05d97dcba873336"
+      },
+      "input": {
+        "bytes": 10382,
+        "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/redteam_p1_anneal_1052_20261105/generated/inputs/root_extra_0.json",
+        "sha256": "335185291a253ffe92472aa801a3d9fcb1c796c1c2024fdb2f16d6a7c1a239ed"
+      },
+      "name": "root_extra_0",
+      "source": {
+        "A": 27,
+        "candidate_starts": 23724,
+        "copied_passages": "None added: preserving the book continuation avoids extra seams; nulls preserve every discovered isomorph block of their parent.",
+        "deep_mode": "NATURAL",
+        "deep_natural_candidates": 5,
+        "first32_joins": 3,
+        "joins": [
+          {
+            "body": 0,
+            "book": 40882,
+            "following_is_sentence_clause_start": true,
+            "offset": 91490,
+            "position": 24,
+            "word_boundary": true
+          },
+          {
+            "body": 1,
+            "book": 59437,
+            "following_is_sentence_clause_start": true,
+            "offset": 137616,
+            "position": 24,
+            "word_boundary": true
+          },
+          {
+            "body": 2,
+            "book": 34858,
+            "following_is_sentence_clause_start": true,
+            "offset": 562597,
+            "position": 24,
+            "word_boundary": true
+          }
+        ],
+        "main_mode": "ONE_JOIN_FALLBACK",
+        "main_natural_candidates": 0,
+        "scope": "Exposed natural-source construction, not an independent owner gate. Source joins are fallback clauses and explicitly disclosed; no random letter edits.",
+        "seed": 1052710000,
+        "sources": [
+          {
+            "body": 0,
+            "book": 40882,
+            "join": {
+              "book": 40882,
+              "following_is_sentence_clause_start": true,
+              "offset": 91490,
+              "position": 24,
+              "word_boundary": true
+            },
+            "offset": 900503,
+            "prefix_length": 24,
+            "segments": [
+              {
+                "book": 40882,
+                "length": 24,
+                "offset": 900503,
+                "quality": "punctuation_clause_start_not_abbreviation_not_heading",
+                "start": 0
+              },
+              {
+                "book": 40882,
+                "length": 74,
+                "offset": 91490,
+                "quality": "punctuation_clause_start_not_abbreviation_not_heading",
+                "start": 24
+              }
+            ]
+          },
+          {
+            "body": 1,
+            "book": 40882,
+            "join": {
+              "book": 59437,
+              "following_is_sentence_clause_start": true,
+              "offset": 137616,
+              "position": 24,
+              "word_boundary": true
+            },
+            "offset": 900503,
+            "prefix_length": 24,
+            "segments": [
+              {
+                "book": 40882,
+                "length": 24,
+                "offset": 900503,
+                "quality": "punctuation_clause_start_not_abbreviation_not_heading",
+                "start": 0
+              },
+              {
+                "book": 59437,
+                "length": 78,
+                "offset": 137616,
+                "quality": "punctuation_clause_start_not_abbreviation_not_heading",
+                "start": 24
+              }
+            ]
+          },
+          {
+            "body": 2,
+            "book": 40882,
+            "join": {
+              "book": 34858,
+              "following_is_sentence_clause_start": true,
+              "offset": 562597,
+              "position": 24,
+              "word_boundary": true
+            },
+            "offset": 900503,
+            "prefix_length": 24,
+            "segments": [
+              {
+                "book": 40882,
+                "length": 24,
+                "offset": 900503,
+                "quality": "punctuation_clause_start_not_abbreviation_not_heading",
+                "start": 0
+              },
+              {
+                "book": 34858,
+                "length": 93,
+                "offset": 562597,
+                "quality": "punctuation_clause_start_not_abbreviation_not_heading",
+                "start": 24
+              }
+            ]
+          },
+          {
+            "body": 3,
+            "book": 40882,
+            "join": null,
+            "offset": 669668,
+            "segments": [
+              {
+                "book": 40882,
+                "length": 101,
+                "offset": 669668,
+                "quality": "punctuation_clause_start_not_abbreviation_not_heading",
+                "start": 0
+              }
+            ]
+          },
+          {
+            "body": 4,
+            "book": 34858,
+            "join": null,
+            "offset": 415952,
+            "segments": [
+              {
+                "book": 34858,
+                "length": 136,
+                "offset": 415952,
+                "quality": "punctuation_clause_start_not_abbreviation_not_heading",
+                "start": 0
+              }
+            ]
+          },
+          {
+            "body": 5,
+            "book": 34858,
+            "join": null,
+            "offset": 73725,
+            "segments": [
+              {
+                "book": 34858,
+                "length": 123,
+                "offset": 73725,
+                "quality": "punctuation_clause_start_not_abbreviation_not_heading",
+                "start": 0
+              }
+            ]
+          },
+          {
+            "body": 6,
+            "book": 34858,
+            "join": null,
+            "offset": 157253,
+            "segments": [
+              {
+                "book": 34858,
+                "length": 118,
+                "offset": 157253,
+                "quality": "punctuation_clause_start_not_abbreviation_not_heading",
+                "start": 0
+              }
+            ]
+          },
+          {
+            "body": 7,
+            "book": 34858,
+            "join": null,
+            "offset": 154037,
+            "segments": [
+              {
+                "book": 34858,
+                "length": 119,
+                "offset": 154037,
+                "quality": "punctuation_clause_start_not_abbreviation_not_heading",
+                "start": 0
+              }
+            ]
+          },
+          {
+            "body": 8,
+            "book": 34858,
+            "join": null,
+            "offset": 385127,
+            "segments": [
+              {
+                "book": 34858,
+                "length": 113,
+                "offset": 385127,
+                "quality": "punctuation_clause_start_not_abbreviation_not_heading",
+                "start": 0
+              }
+            ]
+          }
+        ],
+        "status": "BUILT"
+      }
+    },
+    {
+      "answer": {
+        "bytes": 16293,
+        "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/redteam_p1_anneal_1052_20261105/generated/answers/root_extra_1.json",
+        "sha256": "f448afd6706c3a673c79da7d07c688e438ea680c6e249f096f0709f6af245d7f"
+      },
+      "input": {
+        "bytes": 10375,
+        "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/redteam_p1_anneal_1052_20261105/generated/inputs/root_extra_1.json",
+        "sha256": "2acc4b52323928b89846f14ef0ff7bc53096f43bea309e824914d445f479c648"
+      },
+      "name": "root_extra_1",
+      "source": {
+        "A": 27,
+        "candidate_starts": 23724,
+        "copied_passages": "None added: preserving the book continuation avoids extra seams; nulls preserve every discovered isomorph block of their parent.",
+        "deep_mode": "NATURAL",
+        "deep_natural_candidates": 5,
+        "first32_joins": 3,
+        "joins": [
+          {
+            "body": 0,
+            "book": 40882,
+            "following_is_sentence_clause_start": true,
+            "offset": 332202,
+            "position": 24,
+            "word_boundary": true
+          },
+          {
+            "body": 1,
+            "book": 59437,
+            "following_is_sentence_clause_start": true,
+            "offset": 31219,
+            "position": 24,
+            "word_boundary": true
+          },
+          {
+            "body": 2,
+            "book": 59437,
+            "following_is_sentence_clause_start": true,
+            "offset": 239926,
+            "position": 24,
+            "word_boundary": true
+          }
+        ],
+        "main_mode": "ONE_JOIN_FALLBACK",
+        "main_natural_candidates": 0,
+        "scope": "Exposed natural-source construction, not an independent owner gate. Source joins are fallback clauses and explicitly disclosed; no random letter edits.",
+        "seed": 1052710001,
+        "sources": [
+          {
+            "body": 0,
+            "book": 40882,
+            "join": {
+              "book": 40882,
+              "following_is_sentence_clause_start": true,
+              "offset": 332202,
+              "position": 24,
+              "word_boundary": true
+            },
+            "offset": 466895,
+            "prefix_length": 24,
+            "segments": [
+              {
+                "book": 40882,
+                "length": 24,
+                "offset": 466895,
+                "quality": "punctuation_clause_start_not_abbreviation_not_heading",
+                "start": 0
+              },
+              {
+                "book": 40882,
+                "length": 74,
+                "offset": 332202,
+                "quality": "punctuation_clause_start_not_abbreviation_not_heading",
+                "start": 24
+              }
+            ]
+          },
+          {
+            "body": 1,
+            "book": 40882,
+            "join": {
+              "book": 59437,
+              "following_is_sentence_clause_start": true,
+              "offset": 31219,
+              "position": 24,
+              "word_boundary": true
+            },
+            "offset": 466895,
+            "prefix_length": 24,
+            "segments": [
+              {
+                "book": 40882,
+                "length": 24,
+                "offset": 466895,
+                "quality": "punctuation_clause_start_not_abbreviation_not_heading",
+                "start": 0
+              },
+              {
+                "book": 59437,
+                "length": 78,
+                "offset": 31219,
+                "quality": "punctuation_clause_start_not_abbreviation_not_heading",
+                "start": 24
+              }
+            ]
+          },
+          {
+            "body": 2,
+            "book": 40882,
+            "join": {
+              "book": 59437,
+              "following_is_sentence_clause_start": true,
+              "offset": 239926,
+              "position": 24,
+              "word_boundary": true
+            },
+            "offset": 466895,
+            "prefix_length": 24,
+            "segments": [
+              {
+                "book": 40882,
+                "length": 24,
+                "offset": 466895,
+                "quality": "punctuation_clause_start_not_abbreviation_not_heading",
+                "start": 0
+              },
+              {
+                "book": 59437,
+                "length": 93,
+                "offset": 239926,
+                "quality": "punctuation_clause_start_not_abbreviation_not_heading",
+                "start": 24
+              }
+            ]
+          },
+          {
+            "body": 3,
+            "book": 34858,
+            "join": null,
+            "offset": 434485,
+            "segments": [
+              {
+                "book": 34858,
+                "length": 101,
+                "offset": 434485,
+                "quality": "punctuation_clause_start_not_abbreviation_not_heading",
+                "start": 0
+              }
+            ]
+          },
+          {
+            "body": 4,
+            "book": 34858,
+            "join": null,
+            "offset": 415952,
+            "segments": [
+              {
+                "book": 34858,
+                "length": 136,
+                "offset": 415952,
+                "quality": "punctuation_clause_start_not_abbreviation_not_heading",
+                "start": 0
+              }
+            ]
+          },
+          {
+            "body": 5,
+            "book": 34858,
+            "join": null,
+            "offset": 73725,
+            "segments": [
+              {
+                "book": 34858,
+                "length": 123,
+                "offset": 73725,
+                "quality": "punctuation_clause_start_not_abbreviation_not_heading",
+                "start": 0
+              }
+            ]
+          },
+          {
+            "body": 6,
+            "book": 34858,
+            "join": null,
+            "offset": 385127,
+            "segments": [
+              {
+                "book": 34858,
+                "length": 118,
+                "offset": 385127,
+                "quality": "punctuation_clause_start_not_abbreviation_not_heading",
+                "start": 0
+              }
+            ]
+          },
+          {
+            "body": 7,
+            "book": 34858,
+            "join": null,
+            "offset": 157253,
+            "segments": [
+              {
+                "book": 34858,
+                "length": 119,
+                "offset": 157253,
+                "quality": "punctuation_clause_start_not_abbreviation_not_heading",
+                "start": 0
+              }
+            ]
+          },
+          {
+            "body": 8,
+            "book": 34858,
+            "join": null,
+            "offset": 154037,
+            "segments": [
+              {
+                "book": 34858,
+                "length": 113,
+                "offset": 154037,
+                "quality": "punctuation_clause_start_not_abbreviation_not_heading",
+                "start": 0
+              }
+            ]
+          }
+        ],
+        "status": "BUILT"
+      }
+    },
+    {
+      "answer": {
+        "bytes": 16316,
+        "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/redteam_p1_anneal_1052_20261105/generated/answers/root_extra_2.json",
+        "sha256": "1eabdd545ce2af94d0891b1195cb5e6f61a59c5f073a64af97d6302023308667"
+      },
+      "input": {
+        "bytes": 10386,
+        "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/redteam_p1_anneal_1052_20261105/generated/inputs/root_extra_2.json",
+        "sha256": "38527a04ec9ef33fa0f53305cfd432fabfc7cbbb41655de6ce44fd562e1f3d7f"
+      },
+      "name": "root_extra_2",
+      "source": {
+        "A": 27,
+        "candidate_starts": 23724,
+        "copied_passages": "None added: preserving the book continuation avoids extra seams; nulls preserve every discovered isomorph block of their parent.",
+        "deep_mode": "NATURAL",
+        "deep_natural_candidates": 5,
+        "first32_joins": 3,
+        "joins": [
+          {
+            "body": 0,
+            "book": 40882,
+            "following_is_sentence_clause_start": true,
+            "offset": 817629,
+            "position": 24,
+            "word_boundary": true
+          },
+          {
+            "body": 1,
+            "book": 34858,
+            "following_is_sentence_clause_start": true,
+            "offset": 553554,
+            "position": 24,
+            "word_boundary": true
+          },
+          {
+            "body": 2,
+            "book": 40882,
+            "following_is_sentence_clause_start": true,
+            "offset": 642750,
+            "position": 24,
+            "word_boundary": true
+          }
+        ],
+        "main_mode": "ONE_JOIN_FALLBACK",
+        "main_natural_candidates": 0,
+        "scope": "Exposed natural-source construction, not an independent owner gate. Source joins are fallback clauses and explicitly disclosed; no random letter edits.",
+        "seed": 1052710002,
+        "sources": [
+          {
+            "body": 0,
+            "book": 34858,
+            "join": {
+              "book": 40882,
+              "following_is_sentence_clause_start": true,
+              "offset": 817629,
+              "position": 24,
+              "word_boundary": true
+            },
+            "offset": 941425,
+            "prefix_length": 24,
+            "segments": [
+              {
+                "book": 34858,
+                "length": 24,
+                "offset": 941425,
+                "quality": "punctuation_clause_start_not_abbreviation_not_heading",
+                "start": 0
+              },
+              {
+                "book": 40882,
+                "length": 74,
+                "offset": 817629,
+                "quality": "punctuation_clause_start_not_abbreviation_not_heading",
+                "start": 24
+              }
+            ]
+          },
+          {
+            "body": 1,
+            "book": 34858,
+            "join": {
+              "book": 34858,
+              "following_is_sentence_clause_start": true,
+              "offset": 553554,
+              "position": 24,
+              "word_boundary": true
+            },
+            "offset": 941425,
+            "prefix_length": 24,
+            "segments": [
+              {
+                "book": 34858,
+                "length": 24,
+                "offset": 941425,
+                "quality": "punctuation_clause_start_not_abbreviation_not_heading",
+                "start": 0
+              },
+              {
+                "book": 34858,
+                "length": 78,
+                "offset": 553554,
+                "quality": "punctuation_clause_start_not_abbreviation_not_heading",
+                "start": 24
+              }
+            ]
+          },
+          {
+            "body": 2,
+            "book": 34858,
+            "join": {
+              "book": 40882,
+              "following_is_sentence_clause_start": true,
+              "offset": 642750,
+              "position": 24,
+              "word_boundary": true
+            },
+            "offset": 941425,
+            "prefix_length": 24,
+            "segments": [
+              {
+                "book": 34858,
+                "length": 24,
+                "offset": 941425,
+                "quality": "punctuation_clause_start_not_abbreviation_not_heading",
+                "start": 0
+              },
+              {
+                "book": 40882,
+                "length": 93,
+                "offset": 642750,
+                "quality": "punctuation_clause_start_not_abbreviation_not_heading",
+                "start": 24
+              }
+            ]
+          },
+          {
+            "body": 3,
+            "book": 70506,
+            "join": null,
+            "offset": 195911,
+            "segments": [
+              {
+                "book": 70506,
+                "length": 101,
+                "offset": 195911,
+                "quality": "punctuation_clause_start_not_abbreviation_not_heading",
+                "start": 0
+              }
+            ]
+          },
+          {
+            "body": 4,
+            "book": 34858,
+            "join": null,
+            "offset": 257568,
+            "segments": [
+              {
+                "book": 34858,
+                "length": 136,
+                "offset": 257568,
+                "quality": "punctuation_clause_start_not_abbreviation_not_heading",
+                "start": 0
+              }
+            ]
+          },
+          {
+            "body": 5,
+            "book": 70506,
+            "join": null,
+            "offset": 158733,
+            "segments": [
+              {
+                "book": 70506,
+                "length": 123,
+                "offset": 158733,
+                "quality": "punctuation_clause_start_not_abbreviation_not_heading",
+                "start": 0
+              }
+            ]
+          },
+          {
+            "body": 6,
+            "book": 40882,
+            "join": null,
+            "offset": 986146,
+            "segments": [
+              {
+                "book": 40882,
+                "length": 118,
+                "offset": 986146,
+                "quality": "punctuation_clause_start_not_abbreviation_not_heading",
+                "start": 0
+              }
+            ]
+          },
+          {
+            "body": 7,
+            "book": 34858,
+            "join": null,
+            "offset": 872646,
+            "segments": [
+              {
+                "book": 34858,
+                "length": 119,
+                "offset": 872646,
+                "quality": "punctuation_clause_start_not_abbreviation_not_heading",
+                "start": 0
+              }
+            ]
+          },
+          {
+            "body": 8,
+            "book": 40882,
+            "join": null,
+            "offset": 45461,
+            "segments": [
+              {
+                "book": 40882,
+                "length": 113,
+                "offset": 45461,
+                "quality": "punctuation_clause_start_not_abbreviation_not_heading",
+                "start": 0
+              }
+            ]
+          }
+        ],
+        "status": "BUILT"
+      }
+    },
+    {
+      "answer": {
+        "bytes": 16302,
+        "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/redteam_p1_anneal_1052_20261105/generated/answers/root_extra_3.json",
+        "sha256": "c42a0e545e764b49506a87398d264541723106ccacd3460792de1fbe64130beb"
+      },
+      "input": {
+        "bytes": 10394,
+        "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/redteam_p1_anneal_1052_20261105/generated/inputs/root_extra_3.json",
+        "sha256": "442dce3401b2a312debc9f8608d75431e73e263c18dbaf35fb44e6c94cddffbf"
+      },
+      "name": "root_extra_3",
+      "source": {
+        "A": 27,
+        "candidate_starts": 23724,
+        "copied_passages": "None added: preserving the book continuation avoids extra seams; nulls preserve every discovered isomorph block of their parent.",
+        "deep_mode": "NATURAL",
+        "deep_natural_candidates": 5,
+        "first32_joins": 3,
+        "joins": [
+          {
+            "body": 0,
+            "book": 34858,
+            "following_is_sentence_clause_start": true,
+            "offset": 881599,
+            "position": 24,
+            "word_boundary": true
+          },
+          {
+            "body": 1,
+            "book": 34858,
+            "following_is_sentence_clause_start": true,
+            "offset": 683090,
+            "position": 24,
+            "word_boundary": true
+          },
+          {
+            "body": 2,
+            "book": 34858,
+            "following_is_sentence_clause_start": true,
+            "offset": 155261,
+            "position": 24,
+            "word_boundary": true
+          }
+        ],
+        "main_mode": "ONE_JOIN_FALLBACK",
+        "main_natural_candidates": 0,
+        "scope": "Exposed natural-source construction, not an independent owner gate. Source joins are fallback clauses and explicitly disclosed; no random letter edits.",
+        "seed": 1052710003,
+        "sources": [
+          {
+            "body": 0,
+            "book": 40882,
+            "join": {
+              "book": 34858,
+              "following_is_sentence_clause_start": true,
+              "offset": 881599,
+              "position": 24,
+              "word_boundary": true
+            },
+            "offset": 970982,
+            "prefix_length": 24,
+            "segments": [
+              {
+                "book": 40882,
+                "length": 24,
+                "offset": 970982,
+                "quality": "punctuation_clause_start_not_abbreviation_not_heading",
+                "start": 0
+              },
+              {
+                "book": 34858,
+                "length": 74,
+                "offset": 881599,
+                "quality": "punctuation_clause_start_not_abbreviation_not_heading",
+                "start": 24
+              }
+            ]
+          },
+          {
+            "body": 1,
+            "book": 40882,
+            "join": {
+              "book": 34858,
+              "following_is_sentence_clause_start": true,
+              "offset": 683090,
+              "position": 24,
+              "word_boundary": true
+            },
+            "offset": 970982,
+            "prefix_length": 24,
+            "segments": [
+              {
+                "book": 40882,
+                "length": 24,
+                "offset": 970982,
+                "quality": "punctuation_clause_start_not_abbreviation_not_heading",
+                "start": 0
+              },
+              {
+                "book": 34858,
+                "length": 78,
+                "offset": 683090,
+                "quality": "punctuation_clause_start_not_abbreviation_not_heading",
+                "start": 24
+              }
+            ]
+          },
+          {
+            "body": 2,
+            "book": 40882,
+            "join": {
+              "book": 34858,
+              "following_is_sentence_clause_start": true,
+              "offset": 155261,
+              "position": 24,
+              "word_boundary": true
+            },
+            "offset": 970982,
+            "prefix_length": 24,
+            "segments": [
+              {
+                "book": 40882,
+                "length": 24,
+                "offset": 970982,
+                "quality": "punctuation_clause_start_not_abbreviation_not_heading",
+                "start": 0
+              },
+              {
+                "book": 34858,
+                "length": 93,
+                "offset": 155261,
+                "quality": "punctuation_clause_start_not_abbreviation_not_heading",
+                "start": 24
+              }
+            ]
+          },
+          {
+            "body": 3,
+            "book": 34858,
+            "join": null,
+            "offset": 641627,
+            "segments": [
+              {
+                "book": 34858,
+                "length": 101,
+                "offset": 641627,
+                "quality": "punctuation_clause_start_not_abbreviation_not_heading",
+                "start": 0
+              }
+            ]
+          },
+          {
+            "body": 4,
+            "book": 34858,
+            "join": null,
+            "offset": 512150,
+            "segments": [
+              {
+                "book": 34858,
+                "length": 136,
+                "offset": 512150,
+                "quality": "punctuation_clause_start_not_abbreviation_not_heading",
+                "start": 0
+              }
+            ]
+          },
+          {
+            "body": 5,
+            "book": 59437,
+            "join": null,
+            "offset": 190356,
+            "segments": [
+              {
+                "book": 59437,
+                "length": 123,
+                "offset": 190356,
+                "quality": "punctuation_clause_start_not_abbreviation_not_heading",
+                "start": 0
+              }
+            ]
+          },
+          {
+            "body": 6,
+            "book": 40882,
+            "join": null,
+            "offset": 961923,
+            "segments": [
+              {
+                "book": 40882,
+                "length": 118,
+                "offset": 961923,
+                "quality": "punctuation_clause_start_not_abbreviation_not_heading",
+                "start": 0
+              }
+            ]
+          },
+          {
+            "body": 7,
+            "book": 34858,
+            "join": null,
+            "offset": 591154,
+            "segments": [
+              {
+                "book": 34858,
+                "length": 119,
+                "offset": 591154,
+                "quality": "punctuation_clause_start_not_abbreviation_not_heading",
+                "start": 0
+              }
+            ]
+          },
+          {
+            "body": 8,
+            "book": 40882,
+            "join": null,
+            "offset": 227091,
+            "segments": [
+              {
+                "book": 40882,
+                "length": 113,
+                "offset": 227091,
+                "quality": "punctuation_clause_start_not_abbreviation_not_heading",
+                "start": 0
+              }
+            ]
+          }
+        ],
+        "status": "BUILT"
+      }
+    }
+  ],
+  "status": "ALL_PLANTS_SEALED_BEFORE_SEARCH",
+  "utc": "2026-11-05T05:45:01.637872+00:00"
+}
