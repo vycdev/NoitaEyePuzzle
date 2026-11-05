@@ -1,0 +1,124 @@
+{
+  "arms": [
+    "P1_48",
+    "TIED_48",
+    "TIED_0"
+  ],
+  "build": {
+    "bytes": 1050,
+    "path": "/Users/vycdev/code/NoitaEyePuzzle/results/tied_faithful_1057_20261105/BUILD1057.json",
+    "sha256": "b9404ac3ada1bb2e4002db728d4fff9012de719733cf4ce959c2368c7b56ca06"
+  },
+  "cap_per_arm_seconds": 300,
+  "controls": {
+    "bytes": 1777,
+    "path": "/Users/vycdev/code/NoitaEyePuzzle/results/tied_faithful_1057_20261105/CONTROLS1057.json",
+    "sha256": "7cfb139e43540ec4b0d426d11c421d51732141d8195714007dcc549950cf99cf"
+  },
+  "files": [
+    {
+      "bytes": 14723,
+      "path": "/Users/vycdev/code/NoitaEyePuzzle/scripts/tp1057_engine.cpp",
+      "sha256": "b1b9977241dfe2d7c0ed00a8bed14ab3f58196c31d6e1b8fca9c1971da53603e"
+    },
+    {
+      "bytes": 2817,
+      "path": "/Users/vycdev/code/NoitaEyePuzzle/scripts/tp1057_run.py",
+      "sha256": "bc45463c32038eb74595986524feac81547dbe3e35b2239455033ab4aea8230d"
+    },
+    {
+      "bytes": 9149,
+      "path": "/Users/vycdev/code/NoitaEyePuzzle/scripts/tp1057_pilot.py",
+      "sha256": "7934c01460dcbb74abab6d026872536654c78f846cd16153637fafac7972bb0e"
+    },
+    {
+      "bytes": 4066,
+      "path": "/Users/vycdev/code/NoitaEyePuzzle/scripts/tp1057_plants.py",
+      "sha256": "6aaac253bbe95938694649b0173541660ea58220d9c9e8bb5e57419dad120700"
+    },
+    {
+      "bytes": 2391,
+      "path": "/Users/vycdev/code/NoitaEyePuzzle/scripts/tp1057_ties.py",
+      "sha256": "35eb7bc15c05754e2b4e4ee0b98ca9ed84667678a8255b97abba50456d53aa84"
+    },
+    {
+      "bytes": 2309,
+      "path": "/Users/vycdev/code/NoitaEyePuzzle/scripts/rt1052_physical.py",
+      "sha256": "7808e85a20fe07e1d39cb7574ab1098d0542779e9b1627648f3858de8a86c6bc"
+    },
+    {
+      "bytes": 5491,
+      "path": "/Users/vycdev/code/NoitaEyePuzzle/scripts/gr1029_helpers.py",
+      "sha256": "66bb1401150592be4972a8a802a89d9d178858eef7259ac299df29925090deba"
+    },
+    {
+      "bytes": 2125,
+      "path": "/Users/vycdev/code/NoitaEyePuzzle/scripts/m76_1025_null.cpp",
+      "sha256": "1cae0a7d01c05f4584eb0907ab1b7f2c4ad6fa2a56006a5a7ee6c4abbc4d3ad2"
+    },
+    {
+      "bytes": 1698,
+      "path": "/Users/vycdev/code/NoitaEyePuzzle/scripts/a27_eye947_detect759.cpp",
+      "sha256": "8b352a22510afdadfcfeefa0d87b38b6192b992d61a8f09d5d3282515674c772"
+    }
+  ],
+  "frozen_before_pilot_sources_and_plants": true,
+  "hard_soft_rule": "TIED_48andTIED_0use HARDif allparentdetectorpairs100percenttrue, otherwiseSOFT. Null modes follow parent; nulltiesfromownciphertext. All-hit sixlettertrim unchanged.",
+  "information": {
+    "P1_48": [
+      24,
+      24,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "TIED_0": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "TIED_48": [
+      24,
+      24,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "margin": 0,
+  "nulls": 4,
+  "openings": "Ciphertextidenticalprefixes impose sharedplaintext equalities withoutlettervalues.",
+  "plants": 4,
+  "root_order": "All729A4A27roots ranked by own ciphertext1048histogram, no cut. P1annealer can consume its stage cap at the first surviving root; capped remainder UNKNOWN.",
+  "seed_streams": {
+    "key": "1057410000+i",
+    "null": "1057420000+i",
+    "search": "1057430000+i identicalacrossarms",
+    "source": "1057400000+i"
+  },
+  "selection": "First exact legal complete witness only; score never accepts.",
+  "separation": "Inputs haveciphertext, allowedcribs, ties, rootorder, unknownnames, publicdomains/caps and searchseed only. No source/key seeds, answers or sourcepath to nativeconsumer. Sameexecutor procedural separation, noOSblindingclaim.",
+  "shares": {
+    "LDS": 240,
+    "anneal": 60
+  },
+  "soft_penalty_per_disagreement": 6,
+  "source_law": "Unchanged1053natural-fork and overlay law; replace geometry by symmetric margin extensions clipped jointly at body bounds; opening equality components stay fixed to the original1040forks. If geometry contradicts fixed openings record construction failure, never redraw.",
+  "stage2_stop_minutes": 120,
+  "success_rule": "At least3/4recover98percent with every residual certified by legal equivalent keys and exact9body reencryption, zero null emissions. Unique plaintext requires exact.",
+  "ties_gain": "A tiedarm passes3of4ownergrades with zero ownnull emissions while untieddoesnotpass."
+}
