@@ -1,0 +1,90 @@
+{
+  "before_fresh_fold_plant": true,
+  "binary": {
+    "bytes": 116296,
+    "path": "generated/m85_1079/fold",
+    "sha256": "d89164255f6795290adbc841ca21acb4027559cbd5101ad21901656eebd2e0b9"
+  },
+  "controls": {
+    "bytes": 9304,
+    "path": "results/marathon85_1079_20261105/FOLD_CONTROLS1079.json",
+    "sha256": "acbee935537ecbd1bde4a935aafa4540bd2844a51e8f3f4fb9e1cfb4cd5249d8"
+  },
+  "eye_null_seed": 1079960000,
+  "files": [
+    {
+      "bytes": 11474,
+      "path": "scripts/m85_1079_fold.cpp",
+      "sha256": "ded87610a026feeb0f40388207a855add7ed035949657429a85df6d5cc23cd0e"
+    },
+    {
+      "bytes": 8052,
+      "path": "scripts/m85_1079_fold_recipe.hpp",
+      "sha256": "d225287719196346a44d3f3ad2e259debecfcde35fd518f677eb9fb16ee9c82d"
+    },
+    {
+      "bytes": 8880,
+      "path": "scripts/m85_1079_fold_model.py",
+      "sha256": "5ffff1146e8cc8f3a586d2be9a6c70b501cd6ce484bb5ee2ab008ff0f796e849"
+    },
+    {
+      "bytes": 7430,
+      "path": "scripts/m85_1079_campaign.py",
+      "sha256": "59b87d776af8fc549fab4042db157c21dff5b5bbbdbbb955430503f7b623ac9f"
+    },
+    {
+      "bytes": 1680,
+      "path": "scripts/m85_1079_solver.py",
+      "sha256": "fefc23d0fdf313f31606cbfebb3227a10d472c2e57bfe6ab509011371a8561c3"
+    },
+    {
+      "bytes": 5520,
+      "path": "scripts/m85_1079_eye.py",
+      "sha256": "dcedd5c750e3670a9ff63d8e0137d4054b8af27d82618c828f3340f041477844"
+    },
+    {
+      "bytes": 2726,
+      "path": "scripts/m85_1079_sources.py",
+      "sha256": "326202654cab204d7c4cccdc60386c4a59a54d0710296df9a1ff541a7c7c51af"
+    }
+  ],
+  "gate_seed": 1079800000,
+  "model": "Exactly1077FOLDMOB, full531360PGL2(F81)resets and6806affine names, unchanged fixed source ranks, bank, actions, reset, source prior, owner rule,selector120secondcap100000key limit.",
+  "null_law": "Retain1077commonuniform83labelpermutation, meaningful only in affine scope. Four plant nulls percohort andfourEyeparentnulls; any emitting/unresolved blocks,>=2NULL_LOOSE.",
+  "owner_rule": "A fitted unknown-key recovery method passes when, in at least 3 of 4 fresh planted cases within a frozen budget: at least 98% of plaintext characters are recovered correctly; every remaining difference from the planted text is certified to lie in the model's ciphertext-equivalence class (the alternative re-encrypts to exactly the same ciphertext under a legal key); the recovered key re-encrypts every message exactly; and matched null controls produce no readable text. Models whose plaintext is unique still need exact recovery to count the equivalence class as trivial.",
+  "pilot_seed": 1079700000,
+  "price": {
+    "A": 27,
+    "binary": {
+      "bytes": 116296,
+      "path": "generated/m85_1079/fold",
+      "sha256": "d89164255f6795290adbc841ca21acb4027559cbd5101ad21901656eebd2e0b9"
+    },
+    "cap": 120,
+    "input": {
+      "bytes": 2968,
+      "path": "generated/m85_1079/inputs/fold_repeated_full6806_price.txt",
+      "sha256": "88fce9b33c24a70616cd961bbbe1b1c8f49c05d6aaf66384df8c807568c0c0c1"
+    },
+    "label": "fold_repeated_full6806_price",
+    "machine": "FOLDMOB",
+    "mode": "affine",
+    "n": 83,
+    "output": {
+      "bytes": 14511,
+      "path": "generated/m85_1079/outputs/fold_repeated_full6806_price.json",
+      "sha256": "0c7997e3a504e4ca4017e5abfd7d926662c2ce351508fad62287fd28a81bb3cd"
+    },
+    "seconds": 6.776124500000151,
+    "status": "COMPLETE",
+    "witnesses": 1
+  },
+  "proof": "For each numeric-affine map, find earliest prefix of body0 containing three distinct active labels below82. Let Ty be the unique projectivity taking(0,1,infinity)to these anchors. Apply inverseTy to all labels, retaining marker82. The normalized prefix may repeat or contain82. Enumerate all531360resets compatible with this canonical prefix once; cache each reset, unique decoded prefix, and state after the entire prefix. Verify each cached state on every remaining label of all9bodies. Reconstruct original reset Ty composed canonical reset. This is a bijection of the entire paid reset group; no source/label tuple or legal key is lost. If fewer than3active labels occur, retain full scan. Cache keys include the whole normalized prefix, so marker and repeated patterns are never conflated.",
+  "scope": "6806of83!namings; identity subset overlaps historical work, no new identity coverage credit. No1077cohort regraded.",
+  "selector_pin": {
+    "bytes": 4251656,
+    "path": "generated/m85_1079/readability27.npy",
+    "sha256": "2b01ef8ccd90d54b41737d4b5e94c131a96f4bbf3891c130585f759277546fd3"
+  },
+  "source_law": "Exact1070generator,36opening forks+18synthetic shifted34copies; no detected Eye passage reaches solver. English normalized public prose,>=25000chars,>=.45long-line fraction, first4eligible in20candidate reserved pool. No redraw after generation or outcome. Untouched books for every cohort/machine; PG11/84 training disjoint."
+}
