@@ -28,7 +28,9 @@ def main():
   m.BASE=G/'production1021';m.CONTROL_BASE=G/'controls1021'
   if a.stage=='controls':
    spec=read(ROOT/'results/jobqueue_1056_20261105/generated/controls/REPLAY_LIST.json')
-   spec['calls']=[x for x in spec['calls']if x['source_name'].endswith('plant')][:2];assert len(spec['calls'])==2
+   grades=read(ROOT/'results/whole_message_1021_20261104/GATE_RESULT1021.json')['grades']
+   exact={f'GATE_p{x["i"]}_plant'for x in grades if x['certificate']['status']=='EXACT'and x['certificate']['correct']==1027}
+   spec['calls']=[x for x in spec['calls']if x['source_name']in exact][:2];assert len(spec['calls'])==2
    write(G/'CONTROL_LIST1082.json',spec)
    sys.argv=['jq1056_runner.py','--replay-list',str(G/'CONTROL_LIST1082.json'),'--workdir',str(m.CONTROL_BASE/'replay')]
   else:

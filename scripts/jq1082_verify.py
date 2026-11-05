@@ -48,10 +48,15 @@ def menu():
  real=groups.get('real',{});decoys=[x for k,x in groups.items()if k!='real'];dc=sum(x['calls']for x in decoys);ds=sum(x['surviving_calls']for x in decoys);dr=ds/dc if dc else None
  lead=bool(real.get('surviving_calls',0)and dr is not None and real['survivor_rate']>dr)
  caps=sum(x['caps']for x in groups.values());keys=sum(x['keys']for x in groups.values())
+ partial=[]
+ for p in sorted((work/'attempts').glob('*_PARTIAL_KEYS.json')):
+  z=read(p);assert z['call']in {j['name']for j in jobs};assert z['emitted']
+  partial.append(dict(receipt=pin(p),call=z['call'],keys=len(z['emitted'])))
+ keys+=sum(x['keys']for x in partial)
  dtimes=sum([v for k,v in times.items()if k!='real'],[])
  combined_decoys=dict(calls=dc,surviving_calls=ds,keys=sum(x['keys']for x in decoys),caps=sum(x['caps']for x in decoys),median_seconds=quantile(dtimes,.5),p90_seconds=quantile(dtimes,.9),p99_seconds=quantile(dtimes,.99),cap_rate=sum(x['caps']for x in decoys)/dc if dc else None,survivor_rate=dr)
  verdict='EYE_CANDIDATE'if keys else'EYE_EMPTY'if len(rows)==len(jobs)and not caps else'UNKNOWN_CAPS'if not unrun else'EYE_PARTIAL'
- write(R/'MENU1082.json',dict(status='PASS',verdict=verdict,calls=len(rows),total=len(jobs),unrun=len(unrun),caps=caps,keys=keys,groups=groups,combined_decoys=combined_decoys,decoy_rate=dr,real_above_decoy_rate=lead,resume=unrun[0]if unrun else None,resume_command=[PY,'-B','scripts/jq1082_launch.py','1021'],unrun_list=pin(G/'UNRUN1082.json'),no_completed_retry=True,frozen_order=True,all_summaries_and_hashes_recounted=True))
+ write(R/'MENU1082.json',dict(status='PASS',verdict=verdict,calls=len(rows),total=len(jobs),unrun=len(unrun),caps=caps,keys=keys,partial_key_receipts=partial,groups=groups,combined_decoys=combined_decoys,decoy_rate=dr,real_above_decoy_rate=lead,resume=unrun[0]if unrun else None,resume_command=[PY,'-B','scripts/jq1082_launch.py','1021'],unrun_list=pin(G/'UNRUN1082.json'),no_completed_retry=True,frozen_order=True,all_summaries_and_hashes_recounted=True))
 def longjob(base):
  rows=[];machines={};fr=read(OLD/'FREEZE989.json')
  for id in ['M69-03','M69-10','M69-04']:
