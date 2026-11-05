@@ -1,0 +1,1703 @@
+{
+  "candidate_status": {
+    "PINPATH": "PASS",
+    "TWINPATH": "PASS"
+  },
+  "complete_legal_key_instances": 164,
+  "complete_reduced_sets_per_candidate": 12,
+  "complete_root_cases": 48,
+  "faults": [
+    {
+      "a": 2,
+      "case": 0,
+      "code_path": "one-card predecessor",
+      "ct": [
+        [
+          0,
+          2,
+          3
+        ],
+        [
+          3,
+          1,
+          3
+        ]
+      ],
+      "expected": [
+        0,
+        3
+      ],
+      "fault": 1,
+      "label": 0,
+      "mutant": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "n": 4,
+      "oracle": "complete words AND independent forward sets",
+      "w": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "a": 2,
+      "case": 0,
+      "code_path": "one-card predecessor",
+      "ct": [
+        [
+          0,
+          2,
+          3
+        ],
+        [
+          3,
+          1,
+          3
+        ]
+      ],
+      "expected": [
+        0,
+        3
+      ],
+      "fault": 2,
+      "label": 3,
+      "mutant": [],
+      "n": 4,
+      "oracle": "complete words AND independent forward sets",
+      "w": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "a": 2,
+      "case": 0,
+      "code_path": "coupled two-card predecessor",
+      "ct": [
+        [
+          0,
+          2,
+          3
+        ],
+        [
+          3,
+          1,
+          3
+        ]
+      ],
+      "expected": [
+        [
+          0,
+          3
+        ],
+        [
+          3,
+          0
+        ]
+      ],
+      "fault": 1,
+      "labels": [
+        0,
+        3
+      ],
+      "mutant": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          2
+        ]
+      ],
+      "n": 4,
+      "oracle": "complete words AND independent forward sets",
+      "w": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "a": 2,
+      "case": 0,
+      "code_path": "coupled two-card predecessor",
+      "ct": [
+        [
+          0,
+          2,
+          3
+        ],
+        [
+          3,
+          1,
+          3
+        ]
+      ],
+      "expected": [
+        [
+          0,
+          3
+        ],
+        [
+          3,
+          0
+        ]
+      ],
+      "fault": 2,
+      "labels": [
+        0,
+        3
+      ],
+      "mutant": [],
+      "n": 4,
+      "oracle": "complete words AND independent forward sets",
+      "w": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "attempt": 8,
+      "code_path": "initial-site Hall matching",
+      "domains": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        1
+      ],
+      "fault": 1,
+      "mutant": true,
+      "n": 4,
+      "oracle": false,
+      "oracle_kind": "all24complete assignments"
+    },
+    {
+      "attempt": 46,
+      "code_path": "initial-site Hall matching",
+      "domains": [
+        1,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        1,
+        0
+      ],
+      "fault": 2,
+      "mutant": false,
+      "n": 4,
+      "oracle": true,
+      "oracle_kind": "all24complete assignments"
+    }
+  ],
+  "projection_sets_compared": 600,
+  "scope": "Exact abstract projection sets equal complete-word enumeration and independent forward sets; full physical-key answer sets are SUBSETS of projection constraints. False positives are expected and disclosed. No claim that projection conjunction is complete-key satisfiability.",
+  "sensitive_faults_per_new_acceptance_path": 2,
+  "sets": [
+    {
+      "a": 2,
+      "all_keywords": 4,
+      "case": 0,
+      "ct": [
+        [
+          0,
+          2,
+          3
+        ],
+        [
+          3,
+          1,
+          3
+        ]
+      ],
+      "full_namings_per_keyword": 24,
+      "n": 4,
+      "q": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "rows": [
+        {
+          "complete_keys": 4,
+          "one_survives": true,
+          "pair_relation_sizes": [
+            4,
+            4,
+            2,
+            2,
+            4,
+            4
+          ],
+          "twin_survives": true,
+          "w": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "complete_keys": 4,
+          "one_survives": true,
+          "pair_relation_sizes": [
+            4,
+            4,
+            2,
+            2,
+            4,
+            4
+          ],
+          "twin_survives": true,
+          "w": [
+            0,
+            1,
+            0,
+            0
+          ]
+        },
+        {
+          "complete_keys": 4,
+          "one_survives": true,
+          "pair_relation_sizes": [
+            4,
+            4,
+            2,
+            2,
+            4,
+            4
+          ],
+          "twin_survives": true,
+          "w": [
+            1,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "complete_keys": 4,
+          "one_survives": true,
+          "pair_relation_sizes": [
+            4,
+            4,
+            2,
+            2,
+            4,
+            4
+          ],
+          "twin_survives": true,
+          "w": [
+            1,
+            1,
+            0,
+            0
+          ]
+        }
+      ],
+      "truew": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "a": 2,
+      "all_keywords": 4,
+      "case": 1,
+      "ct": [
+        [
+          3,
+          2,
+          0,
+          3
+        ],
+        [
+          3,
+          1,
+          4,
+          0
+        ]
+      ],
+      "full_namings_per_keyword": 120,
+      "n": 5,
+      "q": [
+        3,
+        2,
+        4,
+        0,
+        1
+      ],
+      "rows": [
+        {
+          "complete_keys": 0,
+          "one_survives": false,
+          "pair_relation_sizes": [
+            0,
+            0,
+            0,
+            0,
+            2,
+            4,
+            6,
+            0,
+            6,
+            4
+          ],
+          "twin_survives": false,
+          "w": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "complete_keys": 0,
+          "one_survives": false,
+          "pair_relation_sizes": [
+            0,
+            0,
+            0,
+            0,
+            2,
+            4,
+            6,
+            0,
+            6,
+            4
+          ],
+          "twin_survives": false,
+          "w": [
+            0,
+            1,
+            0,
+            0
+          ]
+        },
+        {
+          "complete_keys": 2,
+          "one_survives": true,
+          "pair_relation_sizes": [
+            4,
+            4,
+            2,
+            2,
+            6,
+            2,
+            6,
+            2,
+            6,
+            4
+          ],
+          "twin_survives": true,
+          "w": [
+            1,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "complete_keys": 2,
+          "one_survives": true,
+          "pair_relation_sizes": [
+            4,
+            4,
+            2,
+            2,
+            6,
+            2,
+            6,
+            2,
+            6,
+            4
+          ],
+          "twin_survives": true,
+          "w": [
+            1,
+            1,
+            0,
+            0
+          ]
+        }
+      ],
+      "truew": [
+        1,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "a": 2,
+      "all_keywords": 4,
+      "case": 2,
+      "ct": [
+        [
+          1,
+          3,
+          2,
+          0,
+          1
+        ],
+        [
+          2,
+          0,
+          2,
+          3,
+          2
+        ]
+      ],
+      "full_namings_per_keyword": 24,
+      "n": 4,
+      "q": [
+        1,
+        3,
+        0,
+        2
+      ],
+      "rows": [
+        {
+          "complete_keys": 4,
+          "one_survives": true,
+          "pair_relation_sizes": [
+            4,
+            4,
+            2,
+            2,
+            4,
+            4
+          ],
+          "twin_survives": true,
+          "w": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "complete_keys": 4,
+          "one_survives": true,
+          "pair_relation_sizes": [
+            4,
+            4,
+            2,
+            2,
+            4,
+            4
+          ],
+          "twin_survives": true,
+          "w": [
+            0,
+            1,
+            0,
+            0
+          ]
+        },
+        {
+          "complete_keys": 4,
+          "one_survives": true,
+          "pair_relation_sizes": [
+            4,
+            4,
+            2,
+            2,
+            4,
+            4
+          ],
+          "twin_survives": true,
+          "w": [
+            1,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "complete_keys": 4,
+          "one_survives": true,
+          "pair_relation_sizes": [
+            4,
+            4,
+            2,
+            2,
+            4,
+            4
+          ],
+          "twin_survives": true,
+          "w": [
+            1,
+            1,
+            0,
+            0
+          ]
+        }
+      ],
+      "truew": [
+        1,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "a": 2,
+      "all_keywords": 4,
+      "case": 3,
+      "ct": [
+        [
+          2,
+          0,
+          1
+        ],
+        [
+          2,
+          0,
+          3
+        ]
+      ],
+      "full_namings_per_keyword": 120,
+      "n": 5,
+      "q": [
+        2,
+        3,
+        0,
+        4,
+        1
+      ],
+      "rows": [
+        {
+          "complete_keys": 8,
+          "one_survives": true,
+          "pair_relation_sizes": [
+            6,
+            4,
+            6,
+            8,
+            4,
+            4,
+            6,
+            4,
+            8,
+            6
+          ],
+          "twin_survives": true,
+          "w": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "complete_keys": 8,
+          "one_survives": true,
+          "pair_relation_sizes": [
+            6,
+            4,
+            6,
+            8,
+            4,
+            4,
+            6,
+            4,
+            8,
+            6
+          ],
+          "twin_survives": true,
+          "w": [
+            0,
+            1,
+            0,
+            0
+          ]
+        },
+        {
+          "complete_keys": 4,
+          "one_survives": true,
+          "pair_relation_sizes": [
+            6,
+            4,
+            6,
+            10,
+            4,
+            6,
+            10,
+            4,
+            8,
+            10
+          ],
+          "twin_survives": true,
+          "w": [
+            1,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "complete_keys": 4,
+          "one_survives": true,
+          "pair_relation_sizes": [
+            6,
+            4,
+            6,
+            10,
+            4,
+            6,
+            10,
+            4,
+            8,
+            10
+          ],
+          "twin_survives": true,
+          "w": [
+            1,
+            1,
+            0,
+            0
+          ]
+        }
+      ],
+      "truew": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "a": 2,
+      "all_keywords": 4,
+      "case": 4,
+      "ct": [
+        [
+          3,
+          2,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          3,
+          2
+        ]
+      ],
+      "full_namings_per_keyword": 24,
+      "n": 4,
+      "q": [
+        3,
+        2,
+        1,
+        0
+      ],
+      "rows": [
+        {
+          "complete_keys": 4,
+          "one_survives": true,
+          "pair_relation_sizes": [
+            4,
+            4,
+            2,
+            2,
+            4,
+            4
+          ],
+          "twin_survives": true,
+          "w": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "complete_keys": 4,
+          "one_survives": true,
+          "pair_relation_sizes": [
+            4,
+            4,
+            2,
+            2,
+            4,
+            4
+          ],
+          "twin_survives": true,
+          "w": [
+            0,
+            1,
+            0,
+            0
+          ]
+        },
+        {
+          "complete_keys": 4,
+          "one_survives": true,
+          "pair_relation_sizes": [
+            4,
+            4,
+            2,
+            2,
+            4,
+            4
+          ],
+          "twin_survives": true,
+          "w": [
+            1,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "complete_keys": 4,
+          "one_survives": true,
+          "pair_relation_sizes": [
+            4,
+            4,
+            2,
+            2,
+            4,
+            4
+          ],
+          "twin_survives": true,
+          "w": [
+            1,
+            1,
+            0,
+            0
+          ]
+        }
+      ],
+      "truew": [
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "a": 2,
+      "all_keywords": 4,
+      "case": 5,
+      "ct": [
+        [
+          1,
+          3,
+          4,
+          2,
+          3
+        ],
+        [
+          1,
+          3,
+          4,
+          1,
+          0
+        ]
+      ],
+      "full_namings_per_keyword": 120,
+      "n": 5,
+      "q": [
+        4,
+        3,
+        1,
+        2,
+        0
+      ],
+      "rows": [
+        {
+          "complete_keys": 8,
+          "one_survives": true,
+          "pair_relation_sizes": [
+            4,
+            6,
+            6,
+            4,
+            4,
+            4,
+            4,
+            2,
+            6,
+            6
+          ],
+          "twin_survives": true,
+          "w": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "complete_keys": 8,
+          "one_survives": true,
+          "pair_relation_sizes": [
+            4,
+            6,
+            6,
+            4,
+            4,
+            4,
+            4,
+            2,
+            6,
+            6
+          ],
+          "twin_survives": true,
+          "w": [
+            0,
+            1,
+            0,
+            0
+          ]
+        },
+        {
+          "complete_keys": 0,
+          "one_survives": true,
+          "pair_relation_sizes": [
+            2,
+            4,
+            6,
+            8,
+            4,
+            2,
+            4,
+            6,
+            4,
+            2
+          ],
+          "twin_survives": true,
+          "w": [
+            1,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "complete_keys": 0,
+          "one_survives": true,
+          "pair_relation_sizes": [
+            2,
+            4,
+            6,
+            8,
+            4,
+            2,
+            4,
+            6,
+            4,
+            2
+          ],
+          "twin_survives": true,
+          "w": [
+            1,
+            1,
+            0,
+            0
+          ]
+        }
+      ],
+      "truew": [
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "a": 2,
+      "all_keywords": 4,
+      "case": 6,
+      "ct": [
+        [
+          0,
+          3,
+          0
+        ],
+        [
+          2,
+          3,
+          0
+        ]
+      ],
+      "full_namings_per_keyword": 24,
+      "n": 4,
+      "q": [
+        0,
+        2,
+        3,
+        1
+      ],
+      "rows": [
+        {
+          "complete_keys": 4,
+          "one_survives": true,
+          "pair_relation_sizes": [
+            4,
+            2,
+            4,
+            4,
+            6,
+            4
+          ],
+          "twin_survives": true,
+          "w": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "complete_keys": 4,
+          "one_survives": true,
+          "pair_relation_sizes": [
+            4,
+            2,
+            4,
+            4,
+            6,
+            4
+          ],
+          "twin_survives": true,
+          "w": [
+            0,
+            1,
+            0,
+            0
+          ]
+        },
+        {
+          "complete_keys": 4,
+          "one_survives": true,
+          "pair_relation_sizes": [
+            4,
+            2,
+            4,
+            4,
+            6,
+            4
+          ],
+          "twin_survives": true,
+          "w": [
+            1,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "complete_keys": 4,
+          "one_survives": true,
+          "pair_relation_sizes": [
+            4,
+            2,
+            4,
+            4,
+            6,
+            4
+          ],
+          "twin_survives": true,
+          "w": [
+            1,
+            1,
+            0,
+            0
+          ]
+        }
+      ],
+      "truew": [
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "a": 2,
+      "all_keywords": 4,
+      "case": 7,
+      "ct": [
+        [
+          4,
+          3,
+          2,
+          3
+        ],
+        [
+          4,
+          1,
+          2,
+          0
+        ]
+      ],
+      "full_namings_per_keyword": 120,
+      "n": 5,
+      "q": [
+        3,
+        2,
+        1,
+        4,
+        0
+      ],
+      "rows": [
+        {
+          "complete_keys": 0,
+          "one_survives": false,
+          "pair_relation_sizes": [
+            0,
+            6,
+            0,
+            0,
+            6,
+            0,
+            0,
+            0,
+            4,
+            0
+          ],
+          "twin_survives": false,
+          "w": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "complete_keys": 0,
+          "one_survives": false,
+          "pair_relation_sizes": [
+            0,
+            6,
+            0,
+            0,
+            6,
+            0,
+            0,
+            0,
+            4,
+            0
+          ],
+          "twin_survives": false,
+          "w": [
+            0,
+            1,
+            0,
+            0
+          ]
+        },
+        {
+          "complete_keys": 2,
+          "one_survives": true,
+          "pair_relation_sizes": [
+            6,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4
+          ],
+          "twin_survives": true,
+          "w": [
+            1,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "complete_keys": 2,
+          "one_survives": true,
+          "pair_relation_sizes": [
+            6,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4
+          ],
+          "twin_survives": true,
+          "w": [
+            1,
+            1,
+            0,
+            0
+          ]
+        }
+      ],
+      "truew": [
+        1,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "a": 2,
+      "all_keywords": 4,
+      "case": 8,
+      "ct": [
+        [
+          3,
+          2,
+          0,
+          1,
+          3
+        ],
+        [
+          3,
+          2,
+          0,
+          1,
+          0
+        ]
+      ],
+      "full_namings_per_keyword": 24,
+      "n": 4,
+      "q": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "rows": [
+        {
+          "complete_keys": 4,
+          "one_survives": true,
+          "pair_relation_sizes": [
+            4,
+            4,
+            2,
+            2,
+            4,
+            4
+          ],
+          "twin_survives": true,
+          "w": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "complete_keys": 4,
+          "one_survives": true,
+          "pair_relation_sizes": [
+            4,
+            4,
+            2,
+            2,
+            4,
+            4
+          ],
+          "twin_survives": true,
+          "w": [
+            0,
+            1,
+            0,
+            0
+          ]
+        },
+        {
+          "complete_keys": 4,
+          "one_survives": true,
+          "pair_relation_sizes": [
+            4,
+            4,
+            2,
+            2,
+            4,
+            4
+          ],
+          "twin_survives": true,
+          "w": [
+            1,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "complete_keys": 4,
+          "one_survives": true,
+          "pair_relation_sizes": [
+            4,
+            4,
+            2,
+            2,
+            4,
+            4
+          ],
+          "twin_survives": true,
+          "w": [
+            1,
+            1,
+            0,
+            0
+          ]
+        }
+      ],
+      "truew": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "a": 2,
+      "all_keywords": 4,
+      "case": 9,
+      "ct": [
+        [
+          3,
+          4,
+          0
+        ],
+        [
+          1,
+          4,
+          1
+        ]
+      ],
+      "full_namings_per_keyword": 120,
+      "n": 5,
+      "q": [
+        4,
+        3,
+        1,
+        0,
+        2
+      ],
+      "rows": [
+        {
+          "complete_keys": 0,
+          "one_survives": false,
+          "pair_relation_sizes": [
+            0,
+            6,
+            0,
+            6,
+            0,
+            0,
+            0,
+            4,
+            8,
+            4
+          ],
+          "twin_survives": false,
+          "w": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "complete_keys": 0,
+          "one_survives": false,
+          "pair_relation_sizes": [
+            0,
+            6,
+            0,
+            6,
+            0,
+            0,
+            0,
+            4,
+            8,
+            4
+          ],
+          "twin_survives": false,
+          "w": [
+            0,
+            1,
+            0,
+            0
+          ]
+        },
+        {
+          "complete_keys": 2,
+          "one_survives": true,
+          "pair_relation_sizes": [
+            2,
+            10,
+            2,
+            6,
+            4,
+            2,
+            2,
+            6,
+            10,
+            2
+          ],
+          "twin_survives": true,
+          "w": [
+            1,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "complete_keys": 2,
+          "one_survives": true,
+          "pair_relation_sizes": [
+            2,
+            10,
+            2,
+            6,
+            4,
+            2,
+            2,
+            6,
+            10,
+            2
+          ],
+          "twin_survives": true,
+          "w": [
+            1,
+            1,
+            0,
+            0
+          ]
+        }
+      ],
+      "truew": [
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "a": 2,
+      "all_keywords": 4,
+      "case": 10,
+      "ct": [
+        [
+          2,
+          3,
+          2,
+          3
+        ],
+        [
+          2,
+          3,
+          2,
+          0
+        ]
+      ],
+      "full_namings_per_keyword": 24,
+      "n": 4,
+      "q": [
+        2,
+        0,
+        3,
+        1
+      ],
+      "rows": [
+        {
+          "complete_keys": 4,
+          "one_survives": true,
+          "pair_relation_sizes": [
+            4,
+            4,
+            2,
+            6,
+            4,
+            4
+          ],
+          "twin_survives": true,
+          "w": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "complete_keys": 4,
+          "one_survives": true,
+          "pair_relation_sizes": [
+            4,
+            4,
+            2,
+            6,
+            4,
+            4
+          ],
+          "twin_survives": true,
+          "w": [
+            0,
+            1,
+            0,
+            0
+          ]
+        },
+        {
+          "complete_keys": 4,
+          "one_survives": true,
+          "pair_relation_sizes": [
+            4,
+            4,
+            2,
+            6,
+            4,
+            4
+          ],
+          "twin_survives": true,
+          "w": [
+            1,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "complete_keys": 4,
+          "one_survives": true,
+          "pair_relation_sizes": [
+            4,
+            4,
+            2,
+            6,
+            4,
+            4
+          ],
+          "twin_survives": true,
+          "w": [
+            1,
+            1,
+            0,
+            0
+          ]
+        }
+      ],
+      "truew": [
+        1,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "a": 2,
+      "all_keywords": 4,
+      "case": 11,
+      "ct": [
+        [
+          4,
+          0,
+          3,
+          4,
+          2
+        ],
+        [
+          4,
+          1,
+          3,
+          0,
+          1
+        ]
+      ],
+      "full_namings_per_keyword": 120,
+      "n": 5,
+      "q": [
+        1,
+        2,
+        3,
+        4,
+        0
+      ],
+      "rows": [
+        {
+          "complete_keys": 8,
+          "one_survives": true,
+          "pair_relation_sizes": [
+            2,
+            6,
+            6,
+            4,
+            6,
+            6,
+            4,
+            4,
+            4,
+            4
+          ],
+          "twin_survives": true,
+          "w": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "complete_keys": 8,
+          "one_survives": true,
+          "pair_relation_sizes": [
+            2,
+            6,
+            6,
+            4,
+            6,
+            6,
+            4,
+            4,
+            4,
+            4
+          ],
+          "twin_survives": true,
+          "w": [
+            0,
+            1,
+            0,
+            0
+          ]
+        },
+        {
+          "complete_keys": 0,
+          "one_survives": true,
+          "pair_relation_sizes": [
+            4,
+            4,
+            0,
+            0,
+            2,
+            0,
+            0,
+            8,
+            2,
+            4
+          ],
+          "twin_survives": false,
+          "w": [
+            1,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "complete_keys": 0,
+          "one_survives": true,
+          "pair_relation_sizes": [
+            4,
+            4,
+            0,
+            0,
+            2,
+            0,
+            0,
+            8,
+            2,
+            4
+          ],
+          "twin_survives": false,
+          "w": [
+            1,
+            1,
+            0,
+            0
+          ]
+        }
+      ],
+      "truew": [
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "status": "PASS",
+  "supplied": [
+    {
+      "case": 0,
+      "characters": 1027,
+      "one_survives": true,
+      "physical_reencrypts": true,
+      "twin_survives": true
+    },
+    {
+      "case": 1,
+      "characters": 1027,
+      "one_survives": true,
+      "physical_reencrypts": true,
+      "twin_survives": true
+    },
+    {
+      "case": 2,
+      "characters": 1027,
+      "one_survives": true,
+      "physical_reencrypts": true,
+      "twin_survives": true
+    },
+    {
+      "case": 3,
+      "characters": 1027,
+      "one_survives": true,
+      "physical_reencrypts": true,
+      "twin_survives": true
+    }
+  ]
+}
