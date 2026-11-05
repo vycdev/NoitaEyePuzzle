@@ -4,7 +4,7 @@ DENY=['joint_long','jl964','longjob','long_job','long-job','lj1050','1045','1050
 def fold():
  p=ROOT/'notes/IDEAS.md';raw=p.read_bytes();rows=[]
  for q in sorted((ROOT/'notes/pending').glob('*_IDEAS_ROWS.md')):
-  b=q.read_bytes();rows.append(dict(path=str(q.relative_to(ROOT)),bytes=len(b),sha256=hashlib.sha256(b).hexdigest()))
+  b=q.read_bytes();saved=G/'ledger_fold_payloads'/q.name;saved.parent.mkdir(parents=True,exist_ok=True);saved.write_bytes(b);rows.append(dict(path=str(q.relative_to(ROOT)),bytes=len(b),sha256=hashlib.sha256(b).hexdigest()))
   if b not in raw:raw+=b'\n\n'+b
   rows[-1]['byte_for_byte_payload_present']=b in raw;q.unlink()
  if rows:p.write_bytes(raw)
