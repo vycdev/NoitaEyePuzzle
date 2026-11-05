@@ -40,6 +40,14 @@ def main():
   label=p.stem
   # Baseline oracle filenames differ by no prefix; reach names match labels.
   op=G/f'outputs/call_{label}.json';o=read(op);assert {tuple(map(tuple,w['text']))for w in o['witnesses']}=={tuple(map(tuple,w))for w in x['expected']}
- write(R/'RECOUNT1086.json',dict(status='PASS',active_calls=len(rows),journal_calls=len(journal),statuses=dict(collections.Counter(r['status']for r in rows)),witnesses=witnesses,reencrypted_characters=characters,rows=rows,superseded_unsealed_controls=superseded,scope='Independent literal deck arrays and source ranks, every emitted witness, all active call hashes and reduced complete class sets. Empty/capped calls are not rerun. Superseded first qualification controls are disclosed; no sealed scientific output is overwritten.'))
+
+ conditional_witnesses=conditional_characters=0
+ if(R/'ACTION_ORACLE1086.json').exists():
+  props=read(R/'PROPOSALS1086.json')
+  for r in read(R/'ACTION_ORACLE1086.json')['rows']:
+   m=__import__('pd1086_models').recipe(r['recipe']);idx=int(r['label'][-1]);dev=next(v for v in props['rows']if v['recipe']==r['recipe'])['cases'][idx];ct=read(ROOT/dev['artifact']['path'])['ciphertext'];out=read(ROOT/r['output']['path'])
+   for w in out['witnesses']:
+    assert sorted(w['naming'])==list(range(m['n']));assert literal(m['bank'],m['actions'],w['text'],w['naming'],w['classmap'])==ct;conditional_witnesses+=1;conditional_characters+=sum(map(len,w['text']))
+ write(R/'RECOUNT1086.json',dict(status='PASS',conditional_witnesses=conditional_witnesses,conditional_reencrypted_characters=conditional_characters,active_calls=len(rows),journal_calls=len(journal),statuses=dict(collections.Counter(r['status']for r in rows)),witnesses=witnesses,reencrypted_characters=characters,rows=rows,superseded_unsealed_controls=superseded,scope='Independent literal deck arrays and source ranks, every emitted witness, all active call hashes and reduced complete class sets. Empty/capped calls are not rerun. Superseded first qualification controls are disclosed; no sealed scientific output is overwritten.'))
  clock('stage5_recount_complete',calls=len(rows),witnesses=witnesses,characters=characters)
 if __name__=='__main__':main()
