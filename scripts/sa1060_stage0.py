@@ -36,13 +36,16 @@ def audit(tag):
 def main():
  import shutil
  clock('stage0_start');inv=audit('INITIAL')
- old=read(ROOT/'results/short_anneal_1055_20261105/RESERVATIONS1055.json');gate=[35414,49621,47634,75017]
+ old=read(ROOT/'results/short_anneal_1055_20261105/RESERVATIONS1055.json');gate=[35414,49621,47634,75017];assert not set(gate)&set(old['used_ids'])
  # An unplanted 1055 reservation may be carried forward; any other reservation collision retires it.
  collisions=[]
  for row in inv['files']:
   if 'short_anneal_1055_'in row['path']:continue
   raw=subprocess.check_output(['git','show',row['head']+':'+row['path']],cwd=row['root'],text=True)
-  if any(re.search(r'(?<!\d)'+str(b)+r'(?!\d)',raw)for b in gate):collisions.append(row)
+  doc=json.loads(raw)
+  # Inherited forbidden unions are exposure inventories, not another task's reservation.
+  actual={k:doc[k]for k in ['reserved_ids','used_ids','gate_books','pilot_books','spare_books','books']if k in doc}
+  if any(re.search(r'(?<!\d)'+str(b)+r'(?!\d)',json.dumps(actual))for b in gate):collisions.append(row)
  prior=read(ROOT/'results/short_anneal_1055_20261105/CLOSE1055.json')
  catp=L3/'results/skeleton_fields_1026_20261104/generated/CATALOG_A27.json'
  cat=read(catp)['ids'];random.Random(1060000000).shuffle(cat);fresh=[b for b in cat if b not in inv['ids']and b not in [75411,74886,37908,72157]][:24]
