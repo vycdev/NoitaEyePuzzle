@@ -133,7 +133,7 @@ def final_compare():
             rows.append(dict(item=item['item'],label=c['label'],complete=c['complete'],reference_complete=refcomplete,new_complete=newcomplete,saved_classes=len(actual),reference_classes=len(reference),legal_extras=len(extra) if refcomplete else None,exact_set_agrees=c['complete'] and actual==reference))
     write(R/'REPLAY_FINAL_COMPARISON1087.json',dict(status='REPLAY_DISAGREES' if disagrees else 'PASS',rows=rows,disagreements=disagrees,rule='A constructive legal extra contradicts a complete reference even if the new search caps; missing classes count as disagreement only after new exhaustion. Caps never agreement.'))
     assert not disagrees,disagrees
-    print('All complete sets agree; every capped saved prefix is a reference subset.',flush=True)
+    print('Every comparable complete set agrees; no saved prefix contradicts an exhausted set.',flush=True)
     checkpoint('audit every complete set and capped prefix before interval controls')
 if __name__=='__main__':
     if '--freeze' in sys.argv:freeze()
