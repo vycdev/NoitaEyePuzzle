@@ -59,6 +59,8 @@ def recount_calls():
     # COMPLETE EMPTY Eye inputs need no literal replay; retain their sealed pins.
     continue
    ct=txt_ct(call,kind=='memory')if kind in ['fixed','memory']else json_ct(call);m='MEM2'if kind=='memory'else'UNKNOWN'if kind=='unknown'else'P'if kind=='P'else call['machine'];n=call.get('n',83);A=call.get('A',27)
+   if kind=='unknown':
+    meta=read(ROOT/call['input']['path']);n=meta['n'];A=meta['A']
    if m=='P'and kind=='fixed':
     k=int(re.search(r'_k(\d+)$',call['label'])[1])
    else:k=None
@@ -129,6 +131,31 @@ def recount_certificates():
       child=read(ROOT/nr['input']['path'])['ciphertext'];cert=read(ROOT/nr['certificate']['path']);resets+=check_conflicts('MEM2',a['plaintext'],child,cert['parent_plaintext_exclusion']);nulls+=1
  return dict(synthetic_nulls=nulls,all_reset_first_conflicts=resets,whole_arbitrary_table_two_edge_certificates=edges)
 
+def recount_planted_and_control_keys():
+ rows=[]
+ def check(m,w,pt,ct,label,arm=None):
+  assert literal(m,w,pt)==ct,label
+  if 'c'in w:
+   assert len(w['c'])==83 and all(1<=c<83 for c in w['c'])
+   if arm=='H27':assert all(pow(c,-1,83)<=27 for c in w['c'])
+  rows.append(dict(label=label,machine=m,characters=sum(map(len,pt))))
+ for co in ['pilot','gate']:
+  p=R/f'FIXED_{co}_INPUT_SEAL1081.json'
+  if p.exists():
+   for group in read(p)['cohorts']:
+    for c in group['cases']:
+     a=read(ROOT/c['answer']['path']);check(group['machine'],a,a['plaintext'],read(ROOT/c['plant']['path'])['ciphertext'],group['machine']+'_'+co+'_'+str(c['i']))
+  for arm in ['H27','C82','P','MEM2','MEM2V8']:
+   p=R/f'{arm}_{co}_INPUT_SEAL1081.json'
+   if not p.exists():continue
+   for c in read(p)['cases']:
+    a=read(ROOT/c['answer']['path']);w=a.get('witness',a);m='MEM2'if arm.startswith('MEM2')else'P'if arm=='P'else'UNKNOWN';check(m,w,a['plaintext'],read(ROOT/c['plant']['path'])['ciphertext'],arm+'_'+co+'_'+str(c['i']),arm)
+ for name in ['unknown_roundtrip_H27','unknown_roundtrip_C82','price_H27_truth','price_C82_truth','P_price_truth','MEM2_roundtrip','MEM2V8_roundtrip']:
+  p=G/'outputs'/f'{name}.json'
+  if not p.exists():continue
+  a=read(p);w=a.get('witness',a);m='MEM2'if name.startswith('MEM2')else'UNKNOWN';check(m,w,a['plaintext'],a['ciphertext'],name,'H27'if'H27'in name else None)
+ return rows
+
 def recount_eye_attestations():
  rows=[]
  for p in sorted(R.glob('*EYE_NULLCERT*_1081.json')):
@@ -188,5 +215,5 @@ def manifest(allcalls):
  return dict(files=len(files),bytes=sum(v['bytes']for v in files))
 
 def main():
- clock('stage5_recount_before');summ,w,ch,calls=recount_calls();cert=recount_certificates();eye_attestations=recount_eye_attestations();grades=recount_grades();man=manifest(calls);write(R/'RECOUNT1081.json',dict(all_pass=True,call_logs=summ,total_saved_witnesses=w,total_characters=ch,certificates=cert,eye_empty_attestations=eye_attestations,grades=grades,manifest=man,independent='Literal integer arithmetic and full naming/reset replay; imports no inverse solver, optimized table, selector or encryption helper. Frozen numerical A27table used only to independently recount scores/ranks and grades.',eye_policy='CompleteEMPTYEye inputs not reopened forrecount ormanifest; their sealedinputpins retained. Every emitted witness and allsynthetictruth-exclusioncertificates replayed.'));clock('stage5_recount_complete',witnesses=w,characters=ch);checkpoint('independently recount every witness, null certificate, class rank and owner grade')
+ clock('stage5_recount_before');summ,w,ch,calls=recount_calls();cert=recount_certificates();additional=recount_planted_and_control_keys();inverse_w,inverse_chars=w,ch;w+=len(additional);ch+=sum(v['characters']for v in additional);eye_attestations=recount_eye_attestations();grades=recount_grades();man=manifest(calls);write(R/'RECOUNT1081.json',dict(all_pass=True,call_logs=summ,total_saved_witnesses=w,total_characters=ch,inverse_saved_witnesses=inverse_w,inverse_characters=inverse_chars,planted_and_control_full_keys=additional,certificates=cert,eye_empty_attestations=eye_attestations,grades=grades,manifest=man,independent='Literal integer arithmetic and full naming/reset replay; imports no inverse solver, optimized table, selector or encryption helper. Frozen numerical A27table used only to independently recount scores/ranks and grades.',eye_policy='CompleteEMPTYEye inputs not reopened forrecount ormanifest; their sealedinputpins retained. Every emitted witness and allsynthetictruth-exclusioncertificates replayed.'));clock('stage5_recount_complete',witnesses=w,characters=ch);checkpoint('independently recount every witness, null certificate, class rank and owner grade')
 if __name__=='__main__':main()
