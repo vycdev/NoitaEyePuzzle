@@ -17,7 +17,7 @@ def constraints(ct,arm,n=83,A=27,fixed=None,gauge=True):
  md=cp_model.CpModel();labels=sorted(set(sum(ct,[])));M=len(labels);ix={y:i for i,y in enumerate(labels)};out={y:set()for y in labels}
  for r in ct:
   for x,y in zip(r,r[1:]):out[x].add(y)
- active=[y for y in labels if out[y]];values=list(range(1,n))if arm=='C82'else list(range(1,min(A,n-1)+1));p={y:md.new_int_var(0,n-1,f'p{y}')for y in labels};h={y:md.new_int_var_from_domain(cp_model.Domain.from_values(values),f'h{y}')for y in active};q=md.new_int_var(0,n-1,'q');hr=md.new_int_var_from_domain(cp_model.Domain.from_values(values),'hr');md.add_all_different(list(p.values()))
+ active=[y for y in labels if out[y]];values=[v for v in range(1,n)if math.gcd(v,n)==1 and (arm=='C82' or v<=A)];p={y:md.new_int_var(0,n-1,f'p{y}')for y in labels};h={y:md.new_int_var_from_domain(cp_model.Domain.from_values(values),f'h{y}')for y in active};q=md.new_int_var(0,n-1,'q');hr=md.new_int_var_from_domain(cp_model.Domain.from_values(values),'hr');md.add_all_different(list(p.values()))
  if fixed is not None:
   for y in active:md.add_element(p[y],fixed,h[y])
   md.add_element(q,fixed,hr)
@@ -28,7 +28,7 @@ def constraints(ct,arm,n=83,A=27,fixed=None,gauge=True):
  legal=[(d,hv)for d in range(1,n)for hv in values if 1<=d*hv%n<=A]
  edges=sorted({(x,y)for r in ct for x,y in zip(r,r[1:])});diff={}
  def arc(u,v,hv,tag):
-  d=md.new_int_var(0,n-1,'d'+tag);md.add_modulo_equality(d,v-u+n,n);md.add_allowed_assignments([d,hv],legal);return d
+  d=md.new_int_var(0,n-1,'d'+tag);raw=md.new_int_var(1,2*n-1,'raw'+tag);md.add(raw==v-u+n);md.add_modulo_equality(d,raw,n);md.add_allowed_assignments([d,hv],legal);return d
  for x,y in edges:diff[x,y]=arc(p[x],p[y],h[x],str(x)+'_'+str(y))
  starts=sorted({r[0]for r in ct if r});rd={y:arc(q,p[y],hr,'r_'+str(y))for y in starts}
  for y in active:
@@ -64,7 +64,7 @@ def run(ct,arm,label,cap=60,limit=65536,n=83,A=27,fixed=None,gauge=True):
 def oracle(ct,n,A,arm):
  # Enumerates every naming and table. Local table factorization avoids an
  # artificial factorial/table Cartesian loop but expands every legal table.
- labels=sorted(set(sum(ct,[])));classes=set();legalkeys=0;values=list(range(1,n))if arm=='C82'else list(range(1,min(A,n-1)+1))
+ labels=sorted(set(sum(ct,[])));classes=set();legalkeys=0;values=[v for v in range(1,n)if math.gcd(v,n)==1 and (arm=='C82' or v<=A)]
  for perm in itertools.permutations(range(n)):
   pos={y:perm[y]for y in range(n)}
   for q in range(n):
