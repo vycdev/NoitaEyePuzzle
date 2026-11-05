@@ -1,0 +1,14 @@
+{
+  "early_commands": [
+    "clang++ -O3 -std=c++17 scripts/fn1074_free.cpp -o generated/fn1074/free",
+    "clang++ -O3 -std=c++17 scripts/fn1074_affine.cpp -o generated/fn1074/affine",
+    "clang++ -O3 -std=c++17 scripts/fn1074_tiny.cpp -o generated/fn1074/tiny"
+  ],
+  "later_builds": "fn1074_common sets TMPDIR,TMP,TEMP,XDG_CACHE_HOME and CLANG_MODULE_CACHE_PATH to owned generated storage before Python-launched builds. Synthetic regeneration uses that route.",
+  "limitation": "These three direct shell builds inherited the runtime temporary-directory setting; temporary-object locality was not explicitly pinned or audited. No claim that every transient compiler write stayed inside the repository is made.",
+  "no_other_process_or_setting_intervention": true,
+  "no_system_temp_audit": true,
+  "retained_inputs_outputs_cache_bulk": "All retained task artifacts are repository-local under generated/fn1074 or owned tracked paths.",
+  "scientific_outputs_and_frozen_binary_hashes_unchanged": true,
+  "status": "EARLY_COMPILER_TEMP_UNPINNED"
+}
