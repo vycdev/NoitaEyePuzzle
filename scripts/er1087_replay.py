@@ -84,7 +84,8 @@ def run():
         records=[];cts=[];characters=0;verdict='REPLAY_AGREES'
         for call in row['calls']:
             ct,n,A=decode_input(call,step,'K5' if base=='P' else base)
-            cts.append((call['label'],ct));expected=read(pinned(call['output']));assert expected['status']=='COMPLETE'
+            cts.append((call['label'],ct));expected=read(pinned(call['output']));refcomplete=expected['status']=='COMPLETE'
+            if not refcomplete:verdict='REPLAY_CAPPED'
             models=['K'+str(k) for k in range(5,13)] if base=='P' else [base]
             actual=set();components=[];start=time.monotonic()
             for m in models:
@@ -95,9 +96,10 @@ def run():
                 actual.update(tuple(w['flat']) for w in obj['witnesses'])
                 if obj['status']!='COMPLETE':verdict='REPLAY_CAPPED';break
             reference=old_classes(expected)
-            rec=dict(label=call['label'],reference_input=call['input'],reference_output=call['output'],expected_classes=len(reference),actual_classes=len(actual),components=components,complete=all(c['status']=='COMPLETE' for c in components) and len(components)==len(models))
-            if rec['complete'] and actual!=reference:
-                verdict='REPLAY_DISAGREES';write(R/'EXACT_DIFFERENCE1087.json',dict(item=name,label=call['label'],missing=[list(x) for x in sorted(reference-actual)],extra=[list(x) for x in sorted(actual-reference)],reference_output=call['output'],components=components))
+            newcomplete=all(c['status']=='COMPLETE' for c in components) and len(components)==len(models)
+            rec=dict(label=call['label'],reference_input=call['input'],reference_output=call['output'],reference_status=expected['status'],reference_complete=refcomplete,expected_classes=len(reference),actual_classes=len(actual),components=components,complete=newcomplete and refcomplete,new_exhausted=newcomplete)
+            if (refcomplete and actual-reference) or (newcomplete and reference-actual):
+                verdict='REPLAY_DISAGREES';write(R/'EXACT_DIFFERENCE1087.json',dict(item=name,label=call['label'],missing=[list(x) for x in sorted(reference-actual)] if newcomplete else [],unresolved_reference_classes=0 if newcomplete else len(reference-actual),extra=[list(x) for x in sorted(actual-reference)] if refcomplete else [],reference_output=call['output'],components=components))
             records.append(rec)
             if verdict=='REPLAY_DISAGREES':break
         certificates=[]
@@ -114,4 +116,26 @@ def run():
             clock('stage1_disagreement_stop',item=name);checkpoint('record independent replay disagreement; stop subsequent experiments');return
         if clock('after_replay_item',item=name)>5400:break
     clock('stage1_replays_complete');checkpoint('independent frozen Eye and gate class-set replay results')
-if __name__=='__main__':freeze() if '--freeze' in sys.argv else run()
+def final_compare():
+    rows=[];disagrees=[]
+    for item in read(R/'REPLAY_SUMMARY1087.json')['items']:
+        result=read(R/f'REPLAY_{item["item"]}1087.json')
+        for c in result['calls']:
+            reference=old_classes(read(pinned(c['reference_output'])));actual=set()
+            for component in c['components']:
+                actual.update(tuple(w['flat']) for w in read(ROOT/component['output']['path'])['witnesses'])
+            extra=actual-reference
+            refcomplete=c.get('reference_complete',True)
+            newcomplete=c.get('new_exhausted',c['complete'])
+            bad=(refcomplete and bool(extra)) or (newcomplete and bool(reference-actual))
+            if bad:
+                disagrees.append(dict(item=item['item'],label=c['label'],extra=[list(x) for x in sorted(extra)],missing=[list(x) for x in sorted(reference-actual)] if c['complete'] else [],complete=c['complete']))
+            rows.append(dict(item=item['item'],label=c['label'],complete=c['complete'],reference_complete=refcomplete,new_complete=newcomplete,saved_classes=len(actual),reference_classes=len(reference),legal_extras=len(extra) if refcomplete else None,exact_set_agrees=c['complete'] and actual==reference))
+    write(R/'REPLAY_FINAL_COMPARISON1087.json',dict(status='REPLAY_DISAGREES' if disagrees else 'PASS',rows=rows,disagreements=disagrees,rule='A constructive legal extra contradicts a complete reference even if the new search caps; missing classes count as disagreement only after new exhaustion. Caps never agreement.'))
+    assert not disagrees,disagrees
+    print('All complete sets agree; every capped saved prefix is a reference subset.',flush=True)
+    checkpoint('audit every complete set and capped prefix before interval controls')
+if __name__=='__main__':
+    if '--freeze' in sys.argv:freeze()
+    elif '--final-compare' in sys.argv:final_compare()
+    else:run()

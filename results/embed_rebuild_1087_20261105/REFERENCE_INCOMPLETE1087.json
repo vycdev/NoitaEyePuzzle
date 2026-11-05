@@ -1,0 +1,25 @@
+{
+  "discovery": "The frozen gate_owner reference itself has two UNRESOLVED_TIME calls, including an18-witness partial set. No complete historical class sets exist for those two sealed outputs. The earlier reference-COMPLETE assertion stopped before any call on plant2. Completed independent calls are reused byte-for-byte; no Eye or capped plant is rerun.",
+  "item": "MATRIX9_EN32",
+  "reference_outputs": [
+    {
+      "label": "MATRIX9_EN32_gate_owner_plant_2",
+      "output": {
+        "bytes": 233,
+        "path": "generated/sp1083/outputs/MATRIX9_EN32_gate_owner_plant_2.json",
+        "sha256": "609509e87fdcf28f852e6964f83763a79425eace0560ccc1cdeae60b56895bb8"
+      },
+      "status": "UNRESOLVED_TIME"
+    },
+    {
+      "label": "MATRIX9_EN32_gate_owner_plant_3",
+      "output": {
+        "bytes": 292878,
+        "path": "generated/sp1083/outputs/MATRIX9_EN32_gate_owner_plant_3.json",
+        "sha256": "9ac26b275cb3b2726c1608ecb9091dbbbe29f2b1be490c726ef0bcb891481d20"
+      },
+      "status": "UNRESOLVED_TIME"
+    }
+  ],
+  "rule": "Complete references require exact sets after new exhaustion. Partial references allow only witness/subset checks and never agreement. Any own cap or reference cap makes the item REPLAY_CAPPED."
+}
