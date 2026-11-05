@@ -1,0 +1,108 @@
+{
+  "allocations": [
+    {
+      "cohort": "pilot",
+      "extra_reserved_ids": [
+        65064,
+        65065,
+        65066,
+        65067,
+        65068,
+        65069,
+        65070,
+        65071
+      ],
+      "input_seal_exists": false,
+      "machine": "AQ41",
+      "old_source_preflight": {
+        "bytes": 3647,
+        "path": "results/exact_census_1070_20261105/AQ41_PILOT_SOURCE_FREEZE1070.json",
+        "sha256": "ca67b82dd0dd60ee4c15197720951d5a79534d6ccd918cdc44afbda1a33aed27"
+      }
+    },
+    {
+      "cohort": "pilot",
+      "extra_reserved_ids": [
+        65072,
+        65073,
+        65074,
+        65075,
+        65076,
+        65077,
+        65078,
+        65079
+      ],
+      "input_seal_exists": false,
+      "machine": "RAILPAIR",
+      "old_source_preflight": {
+        "bytes": 3643,
+        "path": "results/exact_census_1070_20261105/RAILPAIR_PILOT_SOURCE_FREEZE1070.json",
+        "sha256": "844693b372d448122b938aa96c42d305a87dd0db87b0d2b34f003694c1057274"
+      }
+    },
+    {
+      "cohort": "pilot",
+      "extra_reserved_ids": [
+        65080,
+        65081,
+        65082,
+        65083,
+        65084,
+        65085,
+        65086,
+        65087
+      ],
+      "input_seal_exists": false,
+      "machine": "WALL82",
+      "old_source_preflight": {
+        "bytes": 3732,
+        "path": "results/exact_census_1070_20261105/WALL82_PILOT_SOURCE_FREEZE1070.json",
+        "sha256": "a016fadef87330c0a6fab93818a6e871346a36aedf58722d1a52e0ab9d716d1e"
+      }
+    },
+    {
+      "cohort": "pilot",
+      "extra_reserved_ids": [
+        65088,
+        65089,
+        65090,
+        65091,
+        65092,
+        65093,
+        65094,
+        65095
+      ],
+      "input_seal_exists": false,
+      "machine": "FOLDA81",
+      "old_source_preflight": {
+        "bytes": 3694,
+        "path": "results/exact_census_1070_20261105/FOLDA81_PILOT_SOURCE_FREEZE1070.json",
+        "sha256": "f41f9c466f3b3a605ed81ca011dc145c360d786f40b261f18873577a167a0a8a"
+      }
+    }
+  ],
+  "before_affected_plants": true,
+  "campaign_parent": {
+    "bytes": 14470,
+    "path": "scripts/ec1070_campaign.py",
+    "sha256": "4f9ed4ef024edb2ffc6d01d9e2101dfb39f77d2938aa391da51359e727750dc0"
+  },
+  "code": {
+    "bytes": 5516,
+    "path": "scripts/ec1070_resume_sources.py",
+    "sha256": "49c37d96d5c8f7833365929ad284bff8967f2f612bf9b130c4e34fc018065c0c"
+  },
+  "compiled_functions": {
+    "bytes": 7372,
+    "path": "results/exact_census_1070_20261105/generated/source_repair_functions.py.txt",
+    "sha256": "94c98a868ac3fb8fec6674f191a248382f186f81508cf4e424be190eeab9bc04"
+  },
+  "engine_unchanged": {
+    "bytes": 76000,
+    "path": "results/exact_census_1070_20261105/generated/ec1070_engine",
+    "sha256": "8c5e1743bf2d5a1af938f7604c2b73f174441237893c69f5aedeb75f166ea568"
+  },
+  "reason": "Two or more8-book pools may contain fewer than4eligible English prose books. This is regenerable public-source preflight work, not an external blocker. Expand only unplanted cohorts using independently freshness-checked unused reservations. No plaintext/output-based selection and no failed pilot/gate retry.",
+  "required": "Same4/4exact, all9reencrypt,0/4null; all8outputs pushed before answers, oneEyecallafterfreshgate. The old partial source freeze is preserved.",
+  "seed_selector_null_gate_and_eye_rules_unchanged": true
+}
