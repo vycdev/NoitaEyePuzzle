@@ -44,7 +44,7 @@ def finish():
   if '_eye_'in c['label']:
    for k in ['input','output']:eye_pins[c[k]['path']]=c[k]
  generated=[eye_pins.get(str(p.relative_to(ROOT)))or pin(p)for p in sorted(G.rglob('*'))if p.is_file()and p.suffix not in ['.log']]
- write(R/'GENERATED_MANIFEST1075.json',dict(files=generated,file_count=len(generated),bytes=sum(p['bytes']for p in generated),logs_excluded_as_mutable=True,eye_pins_reused_without_reopen=True,reproduction='Python3.12,numpy,clang++C++17. Use new owned namespace/start; never replay consumed Eye stages. ec1075_stage0.py; ec1075_qualify.py; ec1075_pin_card.py; ec1075_campaign.py1,2,3; ec1075_close.py. Public URLs and seeds retained in sources/inputseals; no package installs.',compiler='clang++ -O3 -std=c++17 scripts/ec1075_engine.cpp -o generated/ec1075/ec1075_engine; equivalent draw command',workers=1))
+ write(R/'GENERATED_MANIFEST1075.json',dict(files=generated,file_count=len(generated),bytes=sum(p['bytes']for p in generated),logs_excluded_as_mutable=True,eye_pins_reused_without_reopen=True,reproduction='Python3.12,numpy,clang++C++17. Use new owned namespace/start; never replay consumed Eye stages. ec1075_stage0.py; ec1075_qualify.py; ec1075_pin_card.py; ec1075_campaign.py1,2,3; ec1075_condition.py on the unchanged W13C5 failure; ec1075_delivery.py; ec1075_close.py. Public URLs and seeds retained in sources/inputseals; no package installs.',compiler='clang++ -O3 -std=c++17 scripts/ec1075_engine.cpp -o generated/ec1075/ec1075_engine; equivalent draw command',workers=1))
  from ec1075_report import render
  render()
  for p in (ROOT/'scripts').glob('ec1075*.py'):ast.parse(p.read_text())

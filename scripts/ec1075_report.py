@@ -16,7 +16,8 @@ def render():
   correct='/'.join('UNKNOWN'if z['capped']else str(z['correct'])for z in coh.get('gate',coh.get('pilot',{})).get('rows',[]))or'—';witness='/'.join(str(z['legal_keys'])if z['legal_keys']is not None else'UNKNOWN'for z in coh.get('gate',coh.get('pilot',{})).get('rows',[]))or'—'
   sec=f"{e['eye_seconds']:.6f}"if e.get('eye_seconds')is not None else'—';legal=str(e['legal_keys'])if e.get('legal_keys')is not None else'—'
   rows.append(f"|{m}|{s['verdict']}|{pilot}|{gate}|{correct}|{witness}|{legal}|{sec}|")
-  ledger.append(f"|2026-11-05 / Tier 1 / 1075-{m}|The frozen finite puzzle machine decodes all nine bodies.|Fresh 98% plus equivalence gate, silent nulls, then one exhaustive census.|{'NOTHING'if s['verdict']=='EYE_EMPTY'else'UNCLEAR'}: {s['verdict']}; pilot {pilot}; gate {gate}; correct {correct}/1027; legal Eye keys {legal}; Eye {sec} seconds. [Report](../EXACT_CENSUS2_20261105.md).|")
+  ledger.append(f"|2026-11-05 / Tier 1 / 1075-{m}|The frozen finite puzzle machine decodes all nine bodies.|Fresh 98% plus equivalence gate, silent nulls, then one exhaustive census.|{'NOTHING'if s['verdict']=='EYE_EMPTY'else'UNCLEAR'}: {s['verdict']}; pilot {pilot}; gate {gate}; correct per case [{correct}], out of 1027 each; legal Eye keys {legal}; Eye {sec} seconds. [Report](../EXACT_CENSUS2_20261105.md).|")
+  if m=='W13C5' and s['verdict']=='CONDITIONED_SOURCE_EMPTY':ledger[-1]=ledger[-1][:-1]+' Fixed PG66506 source: 0/45,763,544 double-free keys; no gate/Eye; not a whole-machine exclusion.|'
  successful=[m for m,s in status.items()if s['verdict']=='EYE_EMPTY'];requests=R/'REQUEST_DRAFT_1075_READY.json';nominal=[]
  for m in ACTIVE[-3:]:
   p=R/f'{m}_CONTROLS_PRICE1075.json'
@@ -25,7 +26,7 @@ def render():
  clocks=[json.loads(s)for s in (R/'CLOCK1075.jsonl').read_text().splitlines()];stages=[c for c in clocks if c['stage']in ['stage0_frozen','stage_complete','independent_recount_complete']]
  timing='\n'.join(f"- {c['stage']}"+(f" {c['stage_number']}"if'stage_number'in c else'')+f": {c['utc']}, {c['awake_seconds']:.3f} elapsed awake seconds."for c in stages)
  condition=read(R/'W13C5_CONDITION_EXACT1075.json')if(R/'W13C5_CONDITION_EXACT1075.json').exists()else None
- condition_text=('W13C5 cannot supply its first frozen source plant: PG66506, seed1075520000. The one-million-draw sampler failure was followed by an exact census of all551368core tuples, covering all45763544nominal keys, with zero double-free keys. An independent NumPy coordinate calculation agrees, and24full physical encodings check the actual-triple predicate. The required geometry-conditioned key distribution is therefore empty for this particular plaintext. The frozen no-source-redraw rule prevents the gate; no gate or Eye call is made. This is not a whole-machine exclusion. See W13C5_CONDITION_EXACT1075.json.').replace('all551368','all 551,368 ').replace('all45763544','all 45,763,544 ').replace('and24','and 24 ')if condition else ''
+ condition_text=('W13C5 cannot supply its first frozen source plant: PG66506, seed 1075520000. The one-million-draw sampler failure was followed by an exact census of all551368core tuples, covering all45763544nominal keys, with zero double-free keys. An independent NumPy coordinate calculation agrees, and24full physical encodings check the actual-triple predicate. The required geometry-conditioned key distribution is therefore empty for this particular plaintext. The frozen no-source-redraw rule prevents the gate; no gate or Eye call is made. This is not a whole-machine exclusion. See W13C5_CONDITION_EXACT1075.json.').replace('all551368','all 551,368 ').replace('all45763544','all 45,763,544 ').replace('and24','and 24 ')if condition else ''
  fresh=read(R/'RESERVATIONS1075.json')['audit'];manifest=read(R/'GENERATED_MANIFEST1075.json');text=f'''# Owner-rule gates and exact finite-machine censuses — step 1075
 
 Started **2026-11-05 14:12:50 UTC**. The hard limit is 12,600 measured awake seconds; this Mac never sleeps, so UTC elapsed is the conservative awake measure. One computational worker and one thread per numerical library were used; qualification briefly overlapped the metadata audit, within the two-worker limit.
@@ -62,7 +63,7 @@ For Stage 1, AQ82 and AT82 have 166 admissible paid keys each, ABIT82 has 249, a
 
 DTRI, S3C7C41 and W13C5 remove the sufficient universal condition and pay **all 45,763,544 nominal tuples each**. Legality is exact consistency with the observed ciphertext, opening geometry and the actual output's no-doubles condition. Each receives four reduced complete key/text comparisons against literal Python simulation, a supplied-key round trip, three semantic fault controls (action before emission, missing reset and ignored final label), and synthetic full-domain pricing before any fresh gate.
 
-'''+ '\n'.join(nominal)+'''
+'''+ '\n'.join(nominal)+'\n\n'+condition_text+'''
 
 Nominal keys can emit adjacent doubles, which breaks Eye geometry. The pre-plant freeze therefore samples nominal keys conditioned only on the generated plant's actual double-free output, with mt19937_64(seed + 2000), at most 1,000,000 draws and no source redraw. For adjacent source ranks a,c with preceding rank b, equality is equivalent to r_a = U(a,b)(r_c), because the current physical deck is a bijection. The sampler checks exactly these actual triples, then an independent full physical encoding verifies the ciphertext. This does not reinstate the universal condition.
 
@@ -82,14 +83,14 @@ Per-call caps are 120 seconds, except FOLDA81 at 300 and nominal Stage 3 calls a
 
 ## Independent recount and delivery
 
-RECOUNT1075 checks **{recount['calls']:,} complete calls / {recount['nominal_keys_covered']:,} nominal key slots**, **{recount['emitted_pairs']:,} emitted key/text pairs / {recount['characters']:,} characters**, including {recount['fault_pairs']:,} deliberate-fault pairs under their recorded laws. All full witnesses re-encrypt independently; cohort grades, selected witnesses, residual certificates, seals, counts and one-call Eye limits are recounted. Repeated diagnostics confer no extra scientific credit. {len(recount['caps'])} capped cohort calls retain zero domain coverage credit. Zero-witness Eye inputs are not reopened at closeout.
+RECOUNT1075 checks **{recount['calls']:,} complete calls / {recount['nominal_keys_covered']:,} nominal key slots**, **{recount['emitted_pairs']:,} emitted key/text pairs / {recount['characters']:,} characters**, including {recount['fault_pairs']:,} deliberate-fault pairs under their recorded laws. All full witnesses re-encrypt independently; cohort grades, selected witnesses, residual certificates, seals, counts and one-call Eye limits are recounted. Repeated diagnostics confer no extra scientific credit. The {len(recount['caps'])} capped cohort call has zero domain coverage credit. Zero-witness Eye inputs are not reopened at closeout.
 
 GENERATED_MANIFEST1075 binds {manifest['file_count']:,} ignored files / {manifest['bytes']:,} bytes under generated/ec1075, with public sources, seeds, commands, inputs, separate answers, outputs, tables and binaries. Mutable live logs are excluded. Only owned ec1075 scripts, exact_census2_1075 receipts, this report and the requested pending rows are written; 1070 data remains read-only. Shared IDEAS, README, AGENTS and research-map files and other pending files are untouched. No research-map build runs.
 
 Python AST, C++ syntax, whitespace and staged artifact-budget checks are required for delivery. No private fixture/scratch search, protected scientific alias, historical Eye answer, game/Steam/login, install, external research post/contact, other-process intervention or system/power/event-log access occurred. Requested Git pushes are the only external writes.
 
-NEXT: Test the full nominal AQ82 domain with actual-output-only no-doubles legality and a fresh owner-rule gate, preserving this task's restricted-domain verdict.
+NEXT: Freeze a rule for jointly conditioning W13C5 source texts and keys, then run a fresh owner-rule gate.
 '''
  (ROOT/'notes/EXACT_CENSUS2_20261105.md').write_text(text)
- p=ROOT/'notes/pending/step1075_IDEAS_ROWS.md';p.parent.mkdir(parents=True,exist_ok=True);p.write_text(f'Fresh owner-rule gates authorized {len(successful)} finite-machine Eye censuses with zero legal keys and no readable text. Complete witness certificates and silent controls support the stated finite scopes, while every earlier 1070 verdict remains unchanged.\n\n|Date / Tier / ID|Hypothesis|Test|Result|\n|---|---|---|---|\n'+'\n'.join(ledger)+'\n')
+ p=ROOT/'notes/pending/step1075_IDEAS_ROWS.md';p.parent.mkdir(parents=True,exist_ok=True);p.write_text(f'Twelve frozen puzzle machines passed fresh recovery checks and had no legal keys for the Eye messages, and no readable text appeared. An exhaustive check showed that the remaining machine could not encode its required test text without adjacent repeated symbols.\n\n|Date / Tier / ID|Hypothesis|Test|Result|\n|---|---|---|---|\n'+'\n'.join(ledger)+'\n')
 if __name__=='__main__':render()

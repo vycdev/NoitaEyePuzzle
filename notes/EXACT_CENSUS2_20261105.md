@@ -50,6 +50,8 @@ DTRI, S3C7C41 and W13C5 remove the sufficient universal condition and pay **all 
 - S3C7C41: controls pass; full nominal price 83.736 seconds (COMPLETE).
 - W13C5: controls pass; full nominal price 79.660 seconds (COMPLETE).
 
+W13C5 cannot supply its first frozen source plant: PG66506, seed 1075520000. The one-million-draw sampler failure was followed by an exact census of all 551,368 core tuples, covering all 45,763,544 nominal keys, with zero double-free keys. An independent NumPy coordinate calculation agrees, and 24 full physical encodings check the actual-triple predicate. The required geometry-conditioned key distribution is therefore empty for this particular plaintext. The frozen no-source-redraw rule prevents the gate; no gate or Eye call is made. This is not a whole-machine exclusion. See W13C5_CONDITION_EXACT1075.json.
+
 Nominal keys can emit adjacent doubles, which breaks Eye geometry. The pre-plant freeze therefore samples nominal keys conditioned only on the generated plant's actual double-free output, with mt19937_64(seed + 2000), at most 1,000,000 draws and no source redraw. For adjacent source ranks a,c with preceding rank b, equality is equivalent to r_a = U(a,b)(r_c), because the current physical deck is a bijection. The sampler checks exactly these actual triples, then an independent full physical encoding verifies the ciphertext. This does not reinstate the universal condition.
 
 Canonical 933 framing drops c0, fixes the order east1/west1/east2/west2/east3/west3/east4/west4/east5, and retains lengths 98/102/117/101/136/123/118/119/113, totaling 1,027 characters. Packet SHA is `92163ee334b3dc0d2becc9c2cf2c6b6261235b475ce31744ffa7c3132d64d94f`. The alphabet is a–z plus SPACE; emission precedes the action, every body resets, and previous-source context starts at 0.
@@ -72,10 +74,10 @@ Per-call caps are 120 seconds, except FOLDA81 at 300 and nominal Stage 3 calls a
 
 ## Independent recount and delivery
 
-RECOUNT1075 checks **275 complete calls / 4,619,816,729 nominal key slots**, **3,995 emitted key/text pairs / 3,486,240 characters**, including 12 deliberate-fault pairs under their recorded laws. All full witnesses re-encrypt independently; cohort grades, selected witnesses, residual certificates, seals, counts and one-call Eye limits are recounted. Repeated diagnostics confer no extra scientific credit. 1 capped cohort calls retain zero domain coverage credit. Zero-witness Eye inputs are not reopened at closeout.
+RECOUNT1075 checks **275 complete calls / 4,619,816,729 nominal key slots**, **3,995 emitted key/text pairs / 3,486,240 characters**, including 12 deliberate-fault pairs under their recorded laws. All full witnesses re-encrypt independently; cohort grades, selected witnesses, residual certificates, seals, counts and one-call Eye limits are recounted. Repeated diagnostics confer no extra scientific credit. The 1 capped cohort call has zero domain coverage credit. Zero-witness Eye inputs are not reopened at closeout.
 
 GENERATED_MANIFEST1075 binds 1,010 ignored files / 110,421,828 bytes under generated/ec1075, with public sources, seeds, commands, inputs, separate answers, outputs, tables and binaries. Mutable live logs are excluded. Only owned ec1075 scripts, exact_census2_1075 receipts, this report and the requested pending rows are written; 1070 data remains read-only. Shared IDEAS, README, AGENTS and research-map files and other pending files are untouched. No research-map build runs.
 
 Python AST, C++ syntax, whitespace and staged artifact-budget checks are required for delivery. No private fixture/scratch search, protected scientific alias, historical Eye answer, game/Steam/login, install, external research post/contact, other-process intervention or system/power/event-log access occurred. Requested Git pushes are the only external writes.
 
-NEXT: Test the full nominal AQ82 domain with actual-output-only no-doubles legality and a fresh owner-rule gate, preserving this task's restricted-domain verdict.
+NEXT: Freeze a rule for jointly conditioning W13C5 source texts and keys, then run a fresh owner-rule gate.
