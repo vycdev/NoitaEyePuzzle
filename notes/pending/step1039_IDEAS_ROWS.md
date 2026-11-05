@@ -1,8 +1,0 @@
-Common initial bank and reserve offsets add no new A4 roots because the free initial card naming absorbs them exactly: 1,102,248 nominal roots reduce to the existing 729. The frozen synthetic pilot keeps all eight true roots under both domains but has 10/32 surviving null entries, so its LOW_POWER stop forbids any Eye census, owner gate or naming run; no readable Eye text appears.
-
-|Tier|ID|Hypothesis and expected observation|Test|Result|Numerical line|Report|
-|---|---|---|---|---|---|---|
-|1|step1039_initial_offsets|Common initial bank/reserve starts supply roots absent from the729narrow A4roots.|Exact naming-conjugation proof; full widened tiny brute force; pinned-control and physical replays.|NOTHING: all offsets are already covered by the free initial naming.|1,102,248nominal/729quotient roots;12complete tiny sets;3supplied-naming faults caught;54pinned control sets identical;4nonzero fulltruths pass.|[Root domain report](../ROOT_DOMAIN_EYE_20261105.md)|
-|1|step1039_offset_pilot|Correct nonzero starts die under narrow roots and the full151letter menu remains selective against nulls.|Frozen8synthetic parents,32wrong openings and32matched structural nulls; nulls first; sealed narrow/wide outputs.|UNCLEAR/LOW_POWER: explicit stop before Eye access; no recovery or cipherSIGNALcredit.|0/4required narrow deaths;4/4nonzero and4/4zero true roots survive both;32/32wrong killed;10/32null survive;0newEye/nullcalls;newp unmeasured.|[Root domain report](../ROOT_DOMAIN_EYE_20261105.md)|
-
-NEXT: Test independent bank and reserve update constants on fresh synthetic openings, quotient redundant parameters, and price a genuine widened legality census before any Eye access.

@@ -1,11 +1,20 @@
 # Noita Eye Messages
 
-**Marathon 78: four opening-wall explanations each reject all 1,534 Eye openings and matched nulls. No readable text appeared.**
+**Finnish CL: no legal roots for any of the 1,480 frozen Eye openings or matched nulls; no readable Eye text.**
 
-Twelve proposals include six scoped new ideas. Four pass planted root pilots, though three are low power against nulls. Paired-contact transport, folded routes, adjacent-difference recoding and cumulative-sum recoding all leave zero Eye or null survivors: exact p=1 each versus 0.0025, 8,946,288 root checks, zero caps. Independent checks agree. No naming search or recovery gate is admitted; these results settle the frozen menus only.
+The census checked 2,397,600,000 keyword settings, with nulls sealed first and paired p=1. The Finnish decoder recovered both exposed pilot texts exactly, but its fresh gate failed: 2/4 exact recoveries and 0/8 negative text emissions. No fitted Eye call ran. These results cover the frozen opening menu and rule, without excluding CL more broadly.
 
-Details: [report](notes/MARATHON78_20261105.md), [proposals](results/marathon78_1038_20261105/PROPOSALS1038.json), [pilot](results/marathon78_1038_20261105/PILOT1038.json), [counts](results/marathon78_1038_20261105/CENSUS1038.json), [ledger](notes/IDEAS.md), [research map](research-map.html). The shorter opening menu leaves 218 Eye entries alive, with matching null counts and no readable Eye text. Conflict-guided repair recovered 0 of six plants at 32 letters and 1 of six at 115 letters, so no new gate or Eye fit ran; the report also discloses 15 protected metadata reads from an inherited filter that is now fixed. [Related lane report](notes/CL_SHORT_CRIBS_20261104.md).
+[Report](notes/FINNISH_CL_EYE_20261105.md) · [Counts](results/finnish_cl_1041_20261105/CENSUS1041.json) · [Ledger](notes/IDEAS.md) · [Research map](research-map.html)
 
-Readable text appeared only in synthetic plants and controls; no Eye input or menu was opened. The independent CL red-team verdict is PARTIAL: roots agree 12/12, historical gate 2/4, fresh gate 4/4; 1035's dependent Eye outputs should be held pending resolution. [Related lane report](notes/CL_REDTEAM_20261104.md).
+Six lane handoffs were folded. Original labels, limits and hashes remain in the [fold receipt](results/finnish_cl_1041_20261105/LEDGER_FOLD1041.json).
 
-NEXT: Build and validate the two-state word-initial CASESTENCIL opening counter on fresh synthetic parents before any frozen Eye census.
+|Step|Received result and limit|Report|
+|---|---|---|
+|1039|Offsets add no roots; LOW_POWER, no Eye run.|[Root domains](notes/ROOT_DOMAIN_EYE_20261105.md)|
+|1040|Finnish prior gain 0.0503 bits/character misses 0.15; no growth search.|[Opening prior](notes/GROW_PRIOR_20261105.md)|
+|1042|Both prose judges remain unsuitable for gate-null certification; no Eye access.|[Prose judges](notes/SALAD_JUDGE_20261105.md)|
+|1043|GROW2 replay SAME_WALL; no complete readable message.|[Growth replay](notes/GROW_REPLAY_20261105.md)|
+|1044|Four complete-key attacks leave no Eye survivors; no naming or gate.|[Marathon 79](notes/MARATHON79_20261105.md)|
+|1045|Timing hashes fail strict replay; handover reports STILL_RUNNING; request stays unsubmitted.|[Administrative handoff](notes/LONGJOB_HANDOVER_20261105.md)|
+
+NEXT: Benchmark a serial replica-exchange card-naming sampler on fresh Finnish CL plants with one surviving keyword and unchanged language assets.

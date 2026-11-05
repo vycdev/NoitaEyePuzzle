@@ -1,3 +1,26 @@
+<!-- BEGIN_DAILY_STEP1041 -->
+## Daily summary — November 5, 2026, step 1041
+
+We checked all 1,480 frozen Finnish guesses for the beginnings of the nine puzzle messages under the CL card rule.
+The checks left 0 puzzle guesses and 0 matched shuffled guesses alive, giving a paired probability of 1.
+Small examples with every answer counted, four Finnish truths and three deliberate program faults all passed their checks.
+The Finnish decoder recovered 2 of two exposed test texts exactly, and its fresh gate result was gate fail.
+No readable puzzle text appeared, and the next work is a separate synthetic or newly frozen opening test within the same recovery rules.
+<!-- END_DAILY_STEP1041 -->
+
+<!-- BEGIN_STEP1041 -->
+## Step 1041 — Finnish openings under CL
+
+|Date/tier/ID|Hypothesis, expected observation and concrete test|Result and limits|
+|---|---|---|
+|2026-11-05 / Tier 1 / 1041-FI-CL-CENSUS|The frozen 1013 Finnish A30 opening menu may be compatible with CL despite its earlier A4 deaths. Enumerate all 810,000 keywords per entry with propagation only, one certified947/759Eye-parent null first; expect more Eye-only than null-only surviving entries with exact paired p<0.01.|NOTHING / CL_A30_EMPTY: Eye 0/1480, null 0/1480, p=1.0, 2,397,600,000 keyword checks, zero naming calls or key outputs. All12complete reduced sets,4Finnishtruths,3faults,20A27replaycounts pass;50deadentries and every survivor independently checked. Fixed menu/chart only, no family exclusion.|
+|2026-11-05 / Tier 1 / 1041-FI-CL-PORTFOLIO|Port the frozen1031all-roots portfolio to993A30readers and1013Finnish order-five assets; require two exposed exact151-letter recoveries before a new frozen owner gate of4plants+8negatives.|UNCLEAR / PASS / GATE_FAIL: pilot 2/2exact; gate 2/4 owner passes, 2/4 exact, 8/8 negative passes. All emissions independently physically re-encrypt. A cap is a gate failure and UNKNOWN for model exclusion. No fitted Eye call without both gate and qualified target survivors.|
+
+[Report](FINNISH_CL_EYE_20261105.md); [pins](../results/finnish_cl_1041_20261105/PINS1041.json); [counts](../results/finnish_cl_1041_20261105/CENSUS1041.json); [death positions](../results/finnish_cl_1041_20261105/DEATH_COMPARISON1041.json); [pilot](../results/finnish_cl_1041_20261105/PILOT1041.json); [recount](../results/finnish_cl_1041_20261105/RECOUNT1041.json).
+
+NEXT: Benchmark a serial replica-exchange card-naming sampler on fresh Finnish CL plants with one surviving keyword and the unchanged language assets.
+<!-- END_STEP1041 -->
+
 <!-- BEGIN_DAILY_STEP1038 -->
 ## Daily summary — November 5, 2026, step 1038
 
@@ -23451,3 +23474,95 @@ Readable text appeared only in synthetic plants and controls; no Eye input or me
 Report: [CL_REDTEAM_20261104.md](CL_REDTEAM_20261104.md). Receipts: results/cl_redteam_1037_20261104/.
 
 NEXT: Compare the two frozen decoders' candidate depth/language evaluations and restart state on the replay misses before another fresh gate.
+
+
+## Folded completion handoff — step1039_IDEAS_ROWS
+
+Common initial bank and reserve offsets add no new A4 roots because the free initial card naming absorbs them exactly: 1,102,248 nominal roots reduce to the existing 729. The frozen synthetic pilot keeps all eight true roots under both domains but has 10/32 surviving null entries, so its LOW_POWER stop forbids any Eye census, owner gate or naming run; no readable Eye text appears.
+
+|Tier|ID|Hypothesis and expected observation|Test|Result|Numerical line|Report|
+|---|---|---|---|---|---|---|
+|1|step1039_initial_offsets|Common initial bank/reserve starts supply roots absent from the729narrow A4roots.|Exact naming-conjugation proof; full widened tiny brute force; pinned-control and physical replays.|NOTHING: all offsets are already covered by the free initial naming.|1,102,248nominal/729quotient roots;12complete tiny sets;3supplied-naming faults caught;54pinned control sets identical;4nonzero fulltruths pass.|[Root domain report](ROOT_DOMAIN_EYE_20261105.md)|
+|1|step1039_offset_pilot|Correct nonzero starts die under narrow roots and the full151letter menu remains selective against nulls.|Frozen8synthetic parents,32wrong openings and32matched structural nulls; nulls first; sealed narrow/wide outputs.|UNCLEAR/LOW_POWER: explicit stop before Eye access; no recovery or cipherSIGNALcredit.|0/4required narrow deaths;4/4nonzero and4/4zero true roots survive both;32/32wrong killed;10/32null survive;0newEye/nullcalls;newp unmeasured.|[Root domain report](ROOT_DOMAIN_EYE_20261105.md)|
+
+NEXT: Test independent bank and reserve update constants on fresh synthetic openings, quotient redundant parameters, and price a genuine widened legality census before any Eye access.
+
+
+## Folded completion handoff — step1040_IDEAS_ROWS
+
+The corrected opening model improves English by 0.2220 bits per character but Finnish by only 0.0503, below the required 0.15, so no opening-growth search ran. Four corrected synthetic plants and four matched nulls are sealed and independently checked, while the first extractor's invalid samples and results are preserved and clearly marked.
+
+|Tier|Step|Idea / test|Result|Evidence and limit|
+|---|---:|---|---|---|
+|1|1040|Order 9 sentence/clause character prior plus word-prefix mixture, with fresh sentence-only heldout books|PRIOR_NO_GAIN|First 12 loss EN: order 52.493558, P_LONG2.491878, P_WORD2.271593; FI:2.733619/2.943711/2.683356. Gains 0.221965/0.050263; BOTH required>=.15. Independent 87,648 character audit agrees. Initial heading/clause-contaminated test preserved as invalid development; classifier corrected, fixed model definitions refit, entirely fresh heldout books used. No growth/P1/gate/Eye calls or readable recovery. [Report](GROW_PRIOR_20261105.md), [priors](../results/grow_prior_1040_20261105/PRIORS1040.json).|
+|1|1040|Corrected natural-fork source plants with exact nine-body lengths and 2/5/9/20/24 forks|PLANTS_ONLY_CERTIFIED|Four corrected plants/four nulls; six disclosed joins per plant at 20/24, none before 20 and at mostone/body. Every other character follows its own public-book continuation. Histograms, 36 forks,parent isomorph blocks,E1/W1 masks and change floors independently checked. All 4108 corrected characters re-encrypt under supplied legal keys. Old seals preserved. True ranks/depths and null end depths unmeasured after prior stop; no family or gate credit. [Plants](../results/grow_prior_1040_20261105/PLANTS1040.json), [recount](../results/grow_prior_1040_20261105/RECOUNT1040.json).|
+
+NEXT: Develop a Finnish subword opening prior on disjoint development books and validate it on fresh sentence-start books before resuming GROW2.
+
+
+## Folded completion handoff — step1042_IDEAS_ROWS
+
+Longer language context still failed to separate natural puzzle-like prose from decoder-shaped word salad. No Eye ciphertext was accessed, and both frozen judges remain unsuitable for certifying the gate’s null clause.
+
+| Tier1 row | Hypothesis / expected observation | Test | Result and numbers |
+|---|---|---|---|
+| 1042-v3 | Existing readability rejects decoder-shaped salad while retaining new registers. | Frozen 32 per class/length, A27/A30, lengths 110/300/1027. | NOTHING for readiness: at 1027 EN P 27/32, S1–S6 accepts 2/11/9/0/8/0; FI P 3/32, accepts 2/1/1/0/6/1. |
+| 1042-v5-EN | Calibration-only word5/tag7/context features plus decoder-relative contrast separate prose. | Twelve frozen feature/L2 designs; separate calibration model/reference/pilot portions. | UNCLEAR / LOW_POWER: 0/12 eligible; selected P 30/32, S1–S6 accepts 0/14/13/0/1/0. Heldout not run by mandatory stop rule. |
+| 1042-v5-FI | The same design ports to A30 with Finnish-only training. | Independent Finnish model, calibration and freeze. | UNCLEAR / FI_UNRESOLVED / LOW_POWER: 0/12 eligible; selected P 10/32, S1–S6 accepts 0/2/2/0/0/0. Heldout not run. |
+| 1042-wire | Frozen judge accepts known full recoveries and rejects actual decoder null emissions. | Read-only 1031/1037 CL, 1019 P1, 1025/1029 retained null beams. | NOTHING for adoption: 1/14 known full recoveries passes; 40 negative calls emit no complete text;857,120/1,867,959 partial null states pass diagnostically, never operationally. |
+| 1042-audit | Frozen scores and models reproduce independently. | Scalar recount, balanced-loss grid replay, generator-table sums/seeds, byte-exact model rebuild. | PASS: 1,889,477 decisions independently recounted; 768 generator scores, 8 seed replays, 72 legacy-equation controls, 2 byte-exact models. No Eye/gate/recovery credit. |
+
+Adoption proposal: do not adopt this v5 freeze for the owner gate’s null clause. The new `scripts/sj1042_judge.py` interface returns LOW_POWER with null acceptance/null-clause fields; later gates must require certification_eligible before using a decision. A future successful, separately frozen judge must pass book/register heldout targets and matched decoder normalization/framing/emission checks before adoption; no AGENTS or shared decoder changes are made here.
+
+Report: [SALAD_JUDGE_20261105.md](SALAD_JUDGE_20261105.md). Compact receipts: results/salad_judge_1042_20261105/. Ten downloaded heldout books remain reserved and unscored.
+
+NEXT: Standardize readability normalization and nine-body framing across P1/CL/GROW2, then freeze a matched same-book salad benchmark before another judge.
+
+
+## Folded completion handoff — step1043_IDEAS_ROWS
+
+No complete readable message was recovered: the frozen GROW2 replay ended SAME_WALL, with all four natural plants and the English nulls measured under the fixed 8,192 frontier. Score controls passed, every emitted prefix was independently re-encrypted, and the long-job slot outcome was still running.
+
+|Tier|Hypothesis|Expected observation|Test|Result|Numerical receipt|
+|---|---|---|---|---|---|
+|1|Natural forks remove the manufactured-join wall.|Order 5 retains truth through 12 letters/body in at least 3 of 4 natural plants.|Frozen 1043 order-5 Arm B replay on sealed 1040 plants.|NOTHING|True uniform depths: 2, 3, 4, 5; [report](GROW_REPLAY_20261105.md).|
+|1|The frozen English word prior repairs early opening growth.|Both natural EN plants reach 12 and old EN plants improve; 20 plus matched null extinction admits pilot.|Frozen 12-call score-only replay, 240 s/call.|NOTHING|SAME_WALL; 16 calls, 7,578,320 prefix occurrences, 0 physical failures, 0 complete texts; [report](GROW_REPLAY_20261105.md).|
+
+
+## Folded completion handoff — step1044_IDEAS_ROWS
+
+# Step 1044 pending Tier 1 rows
+
+Four attacks used the known message lengths to build small sets of complete puzzle keys, without guessing any opening letters; all passed their invented-message pilots and were empty on the nine Eye Messages. No readable Eye text appeared, and the lack of survivors prevented a naming run or owner recovery gate.
+
+| Tier / proposal / scope | Persona and hypothesis | Test and expected observation | Outcome |
+|---|---|---|---|
+|Tier 1 /1044-RINGHEAP /NEW|dendrochronologist: A4 initial naming is the breadth-first traversal of the Cartesian tree of 83 cyclic body-length priorities. Priorities at i are (L[(i+s)%9]+floor((i+s)/9)*(1+s%5), i*(2 s+1) mod 83, i). Inorder glyphs 0..82; min-priority heap; s 0..15, left/right child order d 0/1; q is inverse traversal.|Public lengths determine a small complete-key prior; all body interiors and ends enforce legality, with zero plaintext supplied. Nearest: M67-RS (stable residue-sort naming for CL); Cartesian-tree traversal is absent from the searched ledger. Exact framing-derived prior NEW; naming priors themselves are established.|NOTHING / EYE_EMPTY: pilot 4/4 truths, 0/16 nulls, 100% median wrong-key kill; Eye 0/26, null 0/104, exact p=1, threshold 0.0025; no naming/gate.|
+|Tier 1 /1044-RULERDEAL /NEW|dendrochronologist: Deal glyphs by the 2-adic valuation of i+1 into rails, rotate each rail by L[(rail+s)%9] mod its size, then interleave rails by increasing valuation; s 0..15 and reversal.|A ruler-sequence deck prior is tested by full crib-free decoding. Nearest: M53-L1 bit-reversal threading; fixed valuation-rail rotations differ from bit-reversal. Scoped exact prior only.|UNTESTED / DEFERRED: below the four retained candidates in the frozen cost/plausibility ranking; 0 new negative coverage.|
+|Tier 1 /1044-ANNULAR /EXTENSION|dendrochronologist: Add common initial bank/reserve rotations before any body.|Proposed end phase disappears into the free initial card naming. Nearest: 1039 DOMAIN: exact bijection of whole key spaces under common initial rotations.|DUPLICATE: proved/tested prior equivalence; 0 new experimental coverage.|
+|Tier 1 /1044-FERRERS /NEW|dental ceramist: Fill glyphs 0..82 in ragged rows of width 3+(L[(r+s)%9]+s) mod 7, truncating only the last row. Read columns alternately down/up with parity c+d, s 0..15, d 0/1; invert order to q.|A compact irregular written-table key suggested by the nine message lengths; no guessed letters or text menu. Nearest: M67-RS and earlier grid/route naming trials; this exact length-derived ragged-column prior is absent. NEW applies only to this complete recipe.|NOTHING / EYE_EMPTY: pilot 4/4 truths, 0/16 nulls, 100% median wrong-key kill; Eye 0/32, null 0/128, exact p=1, threshold 0.0025; no naming/gate.|
+|Tier 1 /1044-CROWNGRAY /EXTENSION|dental ceramist: Use reflected Gray-code rank, discard values>=83, rotate by a body-length residue, and decode A4 with that fixed naming.|Binary label geometry rather than an opening crib. Nearest: IM15-BC / M53-L1 bit-reversed crossing/threading; same broad bit-routing leverage.|UNTESTED / DEFERRED: below the four retained candidates in the frozen cost/plausibility ranking; 0 new negative coverage.|
+|Tier 1 /1044-MARGIN /NEW|dental ceramist: Use the same finite length-derived ragged rows but read successive outer borders clockwise, shortening every exposed row at each turn; two spiral directions and 16 source phases.|Irregular-border writing prior is concrete and yields a complete naming for P1. Nearest: M67-RS route priors; exact ragged-border peeling absent from search.|UNTESTED / DEFERRED: below the four retained candidates in the frozen cost/plausibility ranking; 0 new negative coverage.|
+|Tier 1 /1044-TIDALPRUFER /NEW|hydrographic surveyor: Form an 81-entry Pruefer word v_i=(abs(L[(i+s)%9]-L[(i+s+1)%9])+(s+1)*i+s) mod 83. Decode by smallest leaf; breadth-first walk from s mod 83 with ascending/descending neighbours d; invert traversal to q.|Length differences give a compact tree-shaped key, checked by all nine full bodies. Nearest: M67-RS and M53 key naming constructions; Pruefer decoding of framing differences absent. Scoped recipe NEW.|NOTHING / EYE_EMPTY: pilot 4/4 truths, 0/16 nulls, 100% median wrong-key kill; Eye 0/32, null 0/128, exact p=1, threshold 0.0025; no naming/gate.|
+|Tier 1 /1044-ENDWEAVE /EXTENSION|hydrographic surveyor: Fill rows of width 1+L[(r+s)%9] mod 13 with glyphs 0..82; emit the jth cell from alternating row ends, rows forward/backward d; s 0..15. Invert the complete route to q.|End alignment and unequal body lengths motivate a whole-key prior instead of plaintext guesses. Nearest: M67-RS route naming and the established ragged/rail transposition class; explicit EXTENSION.|NOTHING / EYE_EMPTY: pilot 4/4 truths, 0/16 nulls, 100% median wrong-key kill; Eye 0/32, null 0/128, exact p=1, threshold 0.0025; no naming/gate.|
+|Tier 1 /1044-ROWREVERSE /EXTENSION|hydrographic surveyor: Reverse each full ciphertext body and use the corresponding inverse A4 action and emit/update convention in P1.|Message ends replace starts as entry points. Nearest: 959 framing alternatives and inverse-direction deck proposals; reverse decoding requires a final-state key, so this is not a free reset reversal.|UNTESTED / DEFERRED: below the four retained candidates in the frozen cost/plausibility ranking; 0 new negative coverage.|
+|Tier 1 /1044-CHANGE83 /NEW|campanologist: Start with glyph order 0..82 and run 83 adjacent swaps at j=(L[t mod 9]+s*t) mod 82, then reverse the swap time order for d 1. Invert the resulting order to q; s 0..15.|Bell-change style key generated from framing alone; all letters remain unknown. Nearest: M67-JS Josephus and M67-RS; adjacent-change composition is distinct from deletion and stable sort. Scoped exact prior NEW.|UNTESTED / DEFERRED: below the four retained candidates in the frozen cost/plausibility ranking; 0 new negative coverage.|
+|Tier 1 /1044-PEALDIFF /EXTENSION|campanologist: Restrict consecutive glyph differences to a 27 residue alphabet after an affine numeric naming.|A cumulative pointer exposes plaintext differences without an opening. Nearest: 930 C1 owner gate and 933 frozen Eye run: all 82 difference residues and zero legal keys.|DUPLICATE: proved/tested prior equivalence; 0 new experimental coverage.|
+|Tier 1 /1044-TENOR /NEW|campanologist: Use a non-prose repeated count list as the source:9 body-length codes in spelled English, permuted by 16 cyclic phases and optional reversal, with word separators; encode through A4 and test whole-body symbolic constraints.|Hidden plaintext might be a count table rather than prose; no 151-letter opening menu is used. Nearest: Step 912 formula-rich source and non-prose crib menus; exact body-length count-list grammar absent.|UNTESTED / DEFERRED: below the four retained candidates in the frozen cost/plausibility ranking; 0 new negative coverage.|
+
+Detailed report: `notes/MARATHON79_20261105.md`; receipts: `results/marathon79_1044_20261105/`. Seven scoped NEW recipes, five extensions; four kept, three NEW. NEW credits only the exact finite recipe absent from the full local search, not an entire cipher family.
+
+NEXT: Build and pilot a reverse A4/CL consumer for shared unnamed terminal symbols, with transported final decks and no opening crib.
+
+
+## Folded completion handoff — step1045_IDEAS_ROWS
+
+The 1015 runner reproduces all puzzle results, but its strict replay control fails because measured times change the raw output hashes, so no new request was written. The 964 handover verdict is STILL_RUNNING; the 1009 package passes its hash-only readiness check and remains unsubmitted.
+
+|Date/tier/ID|Hypothesis and expected observation|Test|Result and limits|
+|---|---|---|---|
+|2026-11-05 / Tier1 / 1045-1015runner|The frozen3904-call remainder can be run durably without changing the puzzle search.|24historical replays; wrong-cap refusal;180second kill/resume on512gate-null calls versus512uninterrupted.|FAILED_CONTROL:24/24status/key/text/semantic hashes;0/24raw hashes due measured times;8planted keys;8empty nulls;restart passes;0newEye calls;no request.|
+|2026-11-05 / Tier1 / 1045-964handover|Terminal joint-passage search can certify exact synthetic solutions or price its finite UNKNOWNcoverage.|Read-only frozen collector after terminal slot; exact plants and independent nine-body replay required.|STILL_RUNNING; see per-arm counts, costs and fractions in LONGJOB_HANDOVER_20261105.md.|
+|2026-11-05 / Tier1 / 1045-1009readiness|The offline Finnish package remains hash-identical and ready for a separate authorized submission.|Hash-only75files/42shards, bundle/dependencies/validation receipts;no execution.|READY=True;2079771packaged calls;not submitted.|
+
+[Report](LONGJOB_HANDOVER_20261105.md); compact receipts: results/longjob_handover_1045_20261105/. No readable Eye text, new gate credit or family exclusion.
