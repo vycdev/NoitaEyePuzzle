@@ -1,4 +1,4 @@
-The timing-blind 1015 replay matches 24/24 canonical transcripts, catches 6/6 non-timing faults, and preserves all eight planted keys with empty matched nulls. tt1015_remainder_1050 written and awaiting acceptance.
+The timing-blind 1015 replay matches 24/24 canonical transcripts, catches 6/6 non-timing faults, and preserves all eight planted keys with empty matched nulls. tt1015_remainder_1050 accepted.
 
 |Tier|Item|Status|Evidence|Limits|
 |---|---|---|---|---|
