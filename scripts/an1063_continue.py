@@ -43,7 +43,7 @@ def run():
             if st['emissions'] or st['summary']['status']=='EMPTY':break
         streams.append(dict(case=c['case'],kind='plant',arm=c['arm'],mode=c['mode'],stages=stages,packet=c['packet'],permitted_crib_shape=list(map(len,p['cr']))))
         seen.add((c['case'],c['arm']))
-        write(R/'CONTINUATION_PROGRESS1063.json',dict(streams=streams,answers_compared=False))
+        write(G/'CONTINUATION_PROGRESS1063.json',dict(streams=streams,answers_compared=False))
     assert len(streams)==24 and len(seen)==24
     write(R/'PILOT_OUTPUT_SEAL1063.json',dict(status='ALL24STREAMS_SEALED_BEFORE_GRADING',complete=True,utc=dt.datetime.now(dt.timezone.utc).isoformat(),streams=streams,answers_compared=False,preserved_partial_seal=continuation['existing_seal'],new_portfolios=4))
     clock('stage1_outputs_sealed',streams=24)
