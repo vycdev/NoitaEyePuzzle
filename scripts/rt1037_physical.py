@@ -120,8 +120,12 @@ def grade(witness, packet, answer=None):
         truth=[[alphabet.index(c) for c in body] for body in truth]
     result['correct']=sum(x==y for t,u in zip(text,truth) for x,y in zip(t,u))
     result['exact']=text==truth
-    # Equivalent ciphertext under two complete legal CL keys is constructive
-    # evidence, but freeze nontrivial credit until a CL residual checker exists.
     result['certificate']='TRIVIAL_EXACT_CL' if result['exact'] else 'UNCERTIFIED_CL_RESIDUAL'
     result['owner_pass']=bool(result['reencrypts'] and result['crib_agrees'] and result['exact'])
+    if 'w' in answer and 'q' in answer:
+        from rt1037_certificate import certificate,passes
+        cert=certificate(dict(w=w,q=q,text=text),dict(w=answer['w'],q=answer['q'],text=truth),packet['cipher'],a)
+        result['certificate_detail']=cert
+        result['certificate']=cert['status']
+        result['owner_pass']=bool(result['crib_agrees'] and passes(cert))
     return result
