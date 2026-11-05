@@ -1,0 +1,223 @@
+--- scripts/lj1050_tt1015.py
++++ scripts/jq1056_runner.py
+@@ -21,10 +21,10 @@
+ from pathlib import Path
+ 
+ ROOT = Path(__file__).resolve().parents[1]
+-R = ROOT/'results/longjob_handover_1045_20261105'
+-OLD = ROOT/'results/tolerant_windows_1015_20261104'
+-BASE = ROOT/'results/tt1015_remainder_1050/generated'
+-CHECKS = ROOT/'results/longjob_refill_1050_20261105'
++R = ROOT/'results/jobqueue_1056_20261105'
++OLD = ROOT/'results/jobqueue_1056_20261105/generated/package1021'
++BASE = ROOT/'results/jobqueue_1056_20261105/generated/production'
++CHECKS = R
+ CONTROL_BASE = CHECKS/'generated/controls'
+ ABC = {27: 'abcdefghijklmnopqrstuvwxyz ', 30: 'abcdefghijklmnopqrstuvwxyzäöå '}
+ SHAPE = [30, 30, 30, 6, 11, 6, 25, 25, 25]
+@@ -97,23 +97,11 @@
+ 
+ 
+ def validate_packet(raw, A):
+-    p = parse_packet(raw)
+-    require(p['N'] == 83 and p['A'] == A and p['B'] == 9 and p['WA'] == A,
+-            'framing or alphabet')
+-    require(p['cap'] == 60 and p['limit'] == 10000 and p['mode'] == 0 and
+-            p['fault'] == 0 and p['skip'] == -1 and p['e'] == 1 and p['orth'] == 1,
+-            'cap/solver/e/orthography differs from frozen1015')
+-    require(p['domains'] == [list(range(A)), list(range(A)), [0], [0]] and
+-            p['fixed'] == [-1]*83, 'keyword domain/naming')
+-    require(list(map(len, p['ct'])) == LENGTHS and list(map(len, p['crib'])) == SHAPE,
+-            'body/crib lengths')
+-    require(all(type(c) is int and 0 <= c < 83 for b in p['ct'] for c in b) and
+-            all(0 <= c < A for b in p['crib'] for c in b), 'symbol range')
+-    return p
++    return hook.validate_packet(raw, A, parse_packet)
+ 
+ 
+ def packet(A, ct, crib):
+-    args = [83, A, 9, A, 60, 10000, 0, 0, -1, 1, 1]
++    args = [83, A, 9, A, 60, 1, 0, 0, -1, 1, 1]
+     for d in [list(range(A)), list(range(A)), [0], [0]]:
+         args += [len(d)]+d
+     args += [-1]*83
+@@ -123,6 +111,10 @@
+ 
+ 
+ from lj1050_canonical import semantic_output
++import jq1056_admission as hook
++
++def mapped_bodies(rows):
++    return [hook.mapped(row) for row in rows]
+ 
+ 
+ def paid(a, b, A):
+@@ -130,15 +122,7 @@
+ 
+ 
+ def physical_module():
+-    import importlib.util
+-    p = ROOT/'scripts/tol1001_physical.py'
+-    expected = next(x['expected'] for x in read(R/'HASHES1015.json')['files']
+-                    if x['path'] == 'scripts/tol1001_physical.py')
+-    require(sha(p) == expected, 'independent physical checker hash')
+-    spec = importlib.util.spec_from_file_location('physical1045', p)
+-    m = importlib.util.module_from_spec(spec)
+-    spec.loader.exec_module(m)
+-    return m
++    return hook.physical_module()
+ 
+ 
+ def check_witness(h, p, physical):
+@@ -152,7 +136,7 @@
+     require(physical.decode('M61_A4', h['w'], h['q'], p['ct'], A) == h['text'],
+             'independent nine-body decode')
+     cc = [[b, t, a, h['text'][b][t], paid(a, h['text'][b][t], A)]
+-          for b, row in enumerate(p['crib']) for t, a in enumerate(row) if a != h['text'][b][t]]
++          for b, row in enumerate(p['crib']) for t, a in enumerate(row) if a >= 0 and a != h['text'][b][t]]
+     err = [sum(c[4] for c in cc if c[0] == b) for b in range(9)]
+     require(cc == h.get('corrections') and err == h.get('errors') and max(err) <= 1,
+             'emitted tolerant correction certificate')
+@@ -170,12 +154,13 @@
+             text = [[beta]+b[1:] for b in h['text']]
+             require(physical.encrypt('M61_A4', h['w'], q, text, A) == p['ct'],
+                     'leading-equivalence replay')
+-            totals = [sum(paid(x, y, A) for x, y in zip(c, t)) for c, t in zip(p['crib'], text)]
++            totals = [sum(paid(x, y, A) for x, y in zip(c, t) if x >= 0) for c, t in zip(p['crib'], text)]
+             choices.append(dict(letter=ABC[A][beta], letter_id=beta,
+                                 key_sha256=digest([h['w'], q]),
+                                 within_crib_budget=max(totals) <= 1, paid_path_totals=totals))
+     return dict(w=h['w'], q=h['q'], text=h['text'],
+                 full_bodies=[''.join(ABC[A][c] for c in b) for b in h['text']],
++                original_order_bodies=[''.join(ABC[A][c] for c in b) for b in mapped_bodies(h['text'])],
+                 corrected_crib=cc, paid_positions=[c for c in cc if c[4]], paid_path_totals=err,
+                 reencrypted_all_nine=True, characters=sum(LENGTHS),
+                 equivalence_class=dict(class_id='1008_LEADING' if choices else 'SINGLE_RETURNED_WITNESS',
+@@ -183,80 +168,15 @@
+ 
+ 
+ def preflight():
+-    hashes = read(R/'HASHES1015.json')
+-    require(hashes['status'] == 'PASS', 'HASH_MISMATCH_1015')
+-    for x in hashes['files']:
+-        require(sha(ROOT/x['path']) == x['expected'], 'pinned file '+x['path'])
+-    draft = read(OLD/'REQUEST_DRAFT_1015.json')
+-    require(draft['model'] == 'M61_A4' and draft['seconds_per_call'] == 60, 'draft settings')
+-    full = read(ROOT/draft['bulk_path'])
+-    admission = read(OLD/'GATE_ADMISSION1015.json')
+-    require(sha(OLD/'GATE1015.json') == admission['gate_sha256'] and
+-            sha(OLD/'GATE_RESULT1015.json') == admission['gate_result_sha256'], 'gate admission')
+-    jobs = []
+-    for compact, arm in zip(draft['arms'], full):
+-        require({k: v for k, v in arm.items() if k not in ('remaining', 'remaining_null_jobs')} == compact,
+-                'compact/bulk arm mismatch')
+-        require(arm['id'] in admission['authorized'] and arm['gate_eligible'] and
+-                not arm['null_validation_failed'], 'arm not gate admitted')
+-        require(arm['cap_seconds'] == 60 and arm['e'] == 1 and arm['orth'] is True,
+-                'arm cap/e/orthography')
+-        require(arm['capped_ranks_are_not_automatically_retried'], 'capped rank policy')
+-        require(not arm['remaining_null_jobs'], 'this pinned draft has no pending null calls')
+-        m = read(ROOT/arm['menu_path'])
+-        menu = [(kind, i, entry) for kind in ('real', 'D1', 'D2') for i, entry in enumerate(m[kind])]
+-        ranks = []
+-        capped = {x['rank'] for x in arm['capped_submitted_ranks']}
+-        for item in arm['remaining']:
+-            rank = item['rank']; kind, index, entry = menu[rank-1]
+-            require(rank not in capped and (item['kind'], item['index']) == (kind, index), 'rank/index/cap')
+-            ranks.append(rank)
+-            jobs.append(dict(name=f'EYE1015_{arm["id"]}_r{rank:05d}', A=arm['A'], arm=arm['id'],
+-                             kind=kind, rank=rank, index=index, entry_id=entry['id']))
+-        require(ranks == sorted(set(ranks)) and len(ranks) == arm['remaining_menu_calls'] ==
+-                arm['eligible_remaining_calls'], 'pending call counts/order')
+-    require(len(full) == 2 and len(jobs) == 3904, 'frozen total')
+-    return draft, jobs
++    return hook.preflight()
+ 
+ 
+ def production_plan():
+-    draft, jobs = preflight()
+-    controls = read(CHECKS/'RUNNER_CONTROLS1050.json')
+-    require(controls['status'] == 'PASS' and controls['request_allowed'], 'FAILED_CONTROL; no Eye remainder')
+-    require(controls['runner_sha256'] == sha(Path(__file__)), 'runner differs from tested version')
+-    for name, expected in controls['receipts'].items():
+-        require(sha(ROOT/name) == expected, 'control receipt '+name)
+-    nulls = read(R/'HISTORICAL_NULLS1045.json')
+-    require(nulls['status'] == 'PASS' and nulls['calls'] == 800, 'historical Eye-parent null validation')
+-    ct = read(ROOT/draft['eye_packet_path'])['ciphertext']
+-    menus = {a['id']: read(ROOT/a['menu_path']) for a in draft['arms']}
+-    for j in jobs:
+-        entry = menus[j['arm']][j['kind']][j['index']]
+-        crib = [[ABC[j['A']].index(c) for c in s[:n]] for s, n in zip(entry['prefixes'], SHAPE)]
+-        j['raw_input'] = packet(j['A'], ct, crib)
+-    return jobs
++    return hook.production_plan(packet)
+ 
+ 
+ def replay_plan(path):
+-    spec = read(path)
+-    require(spec.get('mode') == 'COMPLETED1015_REPLAY', 'not a historical replay list')
+-    calls = {r['name']: r for r in map(json.loads, (OLD/'generated/calls1015.jsonl').read_text().splitlines())}
+-    jobs = []
+-    eyes = set()
+-    for i, item in enumerate(spec['calls']):
+-        name = item['source_name']; old = calls[name]
+-        require(sha(ROOT/item['input_path']) == item['input_sha256'] == old['input_sha256'] and
+-                sha(ROOT/item['output_path']) == item['output_sha256'] == old['output_sha256'],
+-                'replay source hash')
+-        raw = (ROOT/item['input_path']).read_text()
+-        validate_packet(raw, old['A'])
+-        if name.startswith('EYE'):
+-            eyes.add(name)
+-        jobs.append(dict(name=f'replay_{i:06d}_{name}', source_name=name, A=old['A'],
+-                         kind='replay', arm='REPLAY', raw_input=raw,
+-                         reference_output_path=item['output_path'], reference_output_sha256=item['output_sha256']))
+-    require(len(eyes) <= 12, 'at most12 already-run Eye calls')
+-    return jobs
++    return hook.replay_plan(path, validate_packet)
+ 
+ 
+ class Runner:
+@@ -274,7 +194,7 @@
+         self.plan_hash = digest([{k: v for k, v in j.items() if k != 'raw_input'} |
+                                  {'input_sha256': hashlib.sha256(j['raw_input'].encode()).hexdigest()} for j in jobs])
+         frozen = dict(plan_sha256=self.plan_hash, jobs=len(jobs), replay=replay,
+-                      engine_sha256=sha(OLD/'generated/engine'), manifest_sha256=sha(R/'HASHES1015.json'))
++                      engine_sha256=sha(OLD/'engine'), manifest_sha256=sha(R/'PACKAGE1056.json'))
+         state = work/'STATE.json'
+         if state.exists():
+             require(read(state) == frozen, 'resume plan/code/input change')
+@@ -399,8 +319,8 @@
+             env[k] = str(self.work/'tmp')
+         env['XDG_CACHE_HOME'] = str(self.work/'cache')
+         fi = ip.open('rb')
+-        proc = subprocess.Popen([str(OLD/'generated/engine'),
+-                    str(OLD/f'generated/tables/{j["A"]}_M61_A4.actions')],
++        proc = subprocess.Popen([str(OLD/'engine'),
++                    str(OLD/f'tables/{j["A"]}_M61_A4.actions')],
+                     stdin=fi, stdout=subprocess.PIPE, stderr=subprocess.PIPE, env=env)
+         fi.close()
+         # Engine output is drained by readiness events, with no numerical Python threads.
+@@ -487,7 +407,7 @@
+                   any(not r['exhaustive'] for r in self.done.values()) else
+                   'EYE_EMPTY' if len(self.done) == len(self.jobs) else 'CHECKPOINTED_STOP')
+         result = self.progress(status)
+-        result['historical_nulls'] = read(R/'HISTORICAL_NULLS1045.json') if not self.replay else None
++        result['historical_nulls'] = read(R/'HISTORICAL_NULLS1056.json') if not self.replay else None
+         result['readability'] = 'PENDING_FULL_BODY_REVIEW' if candidates and not self.replay else 'NO_NEW_EYE_TEXT'
+         result['final_state_sha256'] = digest([dict(name=r['name'], status=r['status'],
+                        exhaustive=r['exhaustive'], keys=r['raw_witnesses_sha256'],
+@@ -515,12 +435,12 @@
+     require(workers in (1, 2), 'LONGJOB_WORKERS must be1or2')
+     preflight()
+     if a.preflight:
+-        print('PREFLIGHT_PASS:3904 frozen pending calls; no engine executed')
++        print('PREFLIGHT_PASS:3562 frozen pending calls; no engine executed')
+         return
+     require(a.resume or a.replay_list, 'explicit --resume or historical replay list required')
+     work = a.workdir.resolve()
+     require(work.is_relative_to(CONTROL_BASE) if a.replay_list else work == BASE,
+-            'workdir must stay in step1050 production or separate control storage')
++            'workdir must stay in step1056 production or separate control storage')
+     if not a.replay_list:
+         require(work == BASE, 'production workdir')
+     jobs = replay_plan(a.replay_list) if a.replay_list else production_plan()
