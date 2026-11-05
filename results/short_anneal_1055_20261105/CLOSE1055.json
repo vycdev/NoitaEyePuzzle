@@ -1,0 +1,45 @@
+{
+  "budget": {
+    "awake_seconds": 1902.603171,
+    "conservative_machine_seconds": 2043.2440991045198,
+    "ledger_seconds": 810.9740743135335,
+    "library_threads_per_worker": 1,
+    "numerical_remaining_seconds": 8756.75590089548,
+    "reserved_closeout_seconds": 1200,
+    "rule": "Every awake second plus upper bound on own second-worker overlap; includes all administration, network, compilation, source preparation, serial controls, waits, recount and Git. Maximum with independently overcharged stage ledger.",
+    "second_worker_overlap_upper_seconds": 140.64092810451984,
+    "stage": "final_verification",
+    "utc": "2026-11-05T07:06:30.603171+00:00",
+    "workers_at_most": 2
+  },
+  "next": "Validate direct mechanism-and-naming moves at the151-letter rung on fresh L1/T1 plants, removing the exact-root setup bottleneck.",
+  "owner_gate_credit": 0,
+  "readable_Eye_text": false,
+  "readable_unknown_key_text": false,
+  "remaining_helpers": 0,
+  "report": "notes/SHORT_ANNEAL_20261105.md",
+  "request_draft_exists": false,
+  "shared_files_owned_by_lane1_edited": false,
+  "stage0": "PASS",
+  "stage1": "PASS_CONTROLS_PRICE_FREEZE",
+  "stage2": {
+    "L1": {
+      "exact": 0,
+      "null_emissions": 0,
+      "nulls": 0,
+      "owner": 0,
+      "positives": 2,
+      "verdict": "ANNEAL_WEAK"
+    },
+    "T1": {
+      "exact": 0,
+      "null_emissions": 0,
+      "nulls": 0,
+      "owner": 0,
+      "positives": 2,
+      "verdict": "ANNEAL_WEAK"
+    }
+  },
+  "stages3_4_5": "NOT_ADMITTED_BY_USER_SANITY_STOP",
+  "status": "COMPLETE_CONDITIONAL_TASK"
+}
