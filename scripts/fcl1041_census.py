@@ -36,16 +36,17 @@ def run():
   seal=G/f'{kind}_census_sealed.jsonl';seal.write_text(''.join(json.dumps(x,separators=(',',':'))+'\n'for x in rows if x['kind']==kind))
   write(R/f'{kind.upper()}_CENSUS_SEAL1041.json',dict(utc=dt.datetime.now(dt.timezone.utc).isoformat(),entries=len(f['selection']),before_Eye_counts=kind=='null',file=pin(seal)))
   clock('stage2_'+kind+'_sealed')
- out=R/'CENSUS_ENTRIES1041.jsonl';out.write_text(''.join(json.dumps(x,separators=(',',':'))+'\n'for x in rows))
+ full=G/'CENSUS_ENTRIES_FULL1041.jsonl';full.write_text(''.join(json.dumps(x,separators=(',',':'))+'\n'for x in rows))
+ out=R/'CENSUS_ENTRIES1041.jsonl';out.write_text(''.join(json.dumps({k:x[k]for k in ('entry','id','kind','surviving_keyword_count','survivor_keyword_ids')},separators=(',',':'))+'\n'for x in rows))
  eye={x['entry']:x for x in rows if x['kind']=='Eye'};nulls={x['entry']:x for x in rows if x['kind']=='null'}
  e=sum(bool(x['surviving_keyword_count'])and not nulls[j]['surviving_keyword_count']for j,x in eye.items());n=sum(bool(x['surviving_keyword_count'])and not eye[j]['surviving_keyword_count']for j,x in nulls.items())
  from scipy.stats import binom
  p=float(binom.sf(e-1,e+n,.5))if e+n else 1.0;ea=sum(bool(x['surviving_keyword_count'])for x in eye.values());na=sum(bool(x['surviving_keyword_count'])for x in nulls.values())
- write(R/'CENSUS1041.json',dict(status='COMPLETE_SELECTED_MENU',verdict='CL_A30_EMPTY'if ea==0 else'SIGNAL'if p<.01 else'SURVIVORS_LIKE_NULLS',selected_entries=len(eye),full_menu=len(eye)==1480,eye_alive=ea,eye_dead=len(eye)-ea,null_alive=na,null_dead=len(nulls)-na,Eye_only=e,null_only=n,paired_one_sided_p=p,signal=p<.01,keywords=810000*len(rows),caps=0,naming_branches=0,language_calls=0,key_outputs=0,rows=pin(out),scope='Only frozen151-letter Finnish menu, CL,993A30chart and full810000keywords; no family exclusion'))
+ write(R/'CENSUS1041.json',dict(status='COMPLETE_SELECTED_MENU',verdict='CL_A30_EMPTY'if ea==0 else'SIGNAL'if p<.01 else'SURVIVORS_LIKE_NULLS',selected_entries=len(eye),full_menu=len(eye)==1480,eye_alive=ea,eye_dead=len(eye)-ea,null_alive=na,null_dead=len(nulls)-na,Eye_only=e,null_only=n,paired_one_sided_p=p,signal=p<.01,keywords=810000*len(rows),caps=0,naming_branches=0,language_calls=0,key_outputs=0,rows=pin(out),full_rows=pin(full),scope='Only frozen151-letter Finnish menu, CL,993A30chart and full810000keywords; no family exclusion'))
  clock('stage2_census_complete',eye_alive=ea,null_alive=na,p=p)
 
 def checks():
- clock('stage2_independent_start');rows=[json.loads(x)for x in(R/'CENSUS_ENTRIES1041.jsonl').read_text().splitlines()];rng=random.Random(1041920000);sample=[]
+ clock('stage2_independent_start');rows=[json.loads(x)for x in(G/'CENSUS_ENTRIES_FULL1041.jsonl').read_text().splitlines()];rng=random.Random(1041920000);sample=[]
  for kind in ('Eye','null'):sample+=rng.sample([x for x in rows if x['kind']==kind and not x['surviving_keyword_count']],25)
  sample +=[x for x in rows if x['surviving_keyword_count']];results=[]
  for k,r in enumerate(sample):

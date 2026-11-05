@@ -35,7 +35,7 @@ def aggregate(rows):
  return dict(keyword_deaths=total,body_histogram=dict(sorted(body.items())),position_histogram=dict(sorted(pos.items())),body_position_histogram=[[b+1,t+1,n]for(b,t),n in sorted(hist.items())],positions_are_one_based=True)
 
 def run():
- clock('stage2_death_comparison_start');rows=[json.loads(x)for x in (R/'CENSUS_ENTRIES1041.jsonl').read_text().splitlines()];a4=[];checks=[]
+ clock('stage2_death_comparison_start');rows=[json.loads(x)for x in (G/'CENSUS_ENTRIES_FULL1041.jsonl').read_text().splitlines()];a4=[];checks=[]
  for i,r in enumerate(x for x in rows if x['kind']=='Eye'):
   p=parse(G/f'inputs/census_Eye_{r["entry"]}.in');p['dom']=[list(range(30)),list(range(30)),[0],[0]];p['cap']=60
   _,rec=call(f'comparison_a4_{r["entry"]}',p,'a4',2);s=rec['summary'];assert s['status']=='ROOT_CENSUS'and s['words']==900 and s['hits']==s['language_evaluations']==0;a4.append(s['death_histogram']);checks.append(dict(entry=r['entry'],survivor_ids=s['survivor_ids'],output=rec['output']))
