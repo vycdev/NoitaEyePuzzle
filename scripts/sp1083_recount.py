@@ -50,7 +50,12 @@ def main():
  for seal in sorted(R.glob('*_INPUT_SEAL1083.json')):
   data=read(seal)
   if 'cases'not in data:continue
-  tag=seal.name.removesuffix('_INPUT_SEAL1083.json');grade=read(R/f'{tag}_GRADE1083.json');outs=read(R/f'{tag}_OUTPUT_SEAL1083.json')['calls'];kind=data['kind'];A={'A27':27,'FI29':29,'EN32':32}[kind]
+  tag=seal.name.removesuffix('_INPUT_SEAL1083.json');grade=read(R/f'{tag}_GRADE1083.json');outs=read(R/f'{tag}_OUTPUT_SEAL1083.json')['calls'];kind=data['kind'];
+  for entry in outs:
+   for f in [entry['call']['output'],entry['selection']]:assert sha(ROOT/f['path'])==f['sha256']
+  for case in data['cases']:
+   for f in [case['plant'],case['answer']]+[x[k]for x in case['nulls']for k in ['input','certificate']]:assert sha(ROOT/f['path'])==f['sha256']
+  A={'A27':27,'FI29':29,'EN32':32}[kind]
   for c,row in zip(data['cases'],grade['rows']):
    a=read(ROOT/c['answer']['path']);pt=a['plaintext'];w=a['witness'];parent=read(ROOT/c['plant']['path'])['ciphertext'];legal(w,data['arm'],A=A);assert literal(w,pt)==parent;truths+=1;chars+=sum(map(len,pt))
    for nc in c['nulls']:
@@ -70,7 +75,7 @@ def main():
        f[s]=glyph;iv[glyph]=s
       if found:break
      assert found==claim;(certs:=certs+1)
-   pc=next(v for v in outs if v['i']==c['i']and v['kind']=='plant');o=read(ROOT/pc['call']['output']['path']);sw=read(ROOT/pc['selection']['path'])['selected'];complete=o['status']=='COMPLETE';texts={tuple(map(tuple,v['text']))for v in o['witnesses']};present=tuple(map(tuple,pt))in texts;correct=sum(x==y for r,s in zip(pt,sw['text'])for x,y in zip(r,s))if sw else 0;reen=bool(sw)and literal(sw,sw['text'])==parent;certified=complete and present and reen;success=certified and correct>=.98*sum(L)and(len(texts)!=1 or correct==sum(L));assert row['correct']==correct and row['success']==success and row['residuals_certified']==certified
+   pc=next(v for v in outs if v['i']==c['i']and v['kind']=='plant');o=read(ROOT/pc['call']['output']['path']);sw=read(ROOT/pc['selection']['path'])['selected'];complete=o['status']=='COMPLETE';texts={tuple(map(tuple,v['text']))for v in o['witnesses']};present=tuple(map(tuple,pt))in texts;correct=sum(x==y for r,s in zip(pt,sw['text'])for x,y in zip(r,s))if sw else 0;reen=bool(sw)and literal(sw,sw['text'])==parent;certified=complete and present and reen;success=certified and correct>=.98*sum(L)and(len(texts)!=1 or correct==sum(L));assert row['correct']==correct and row['success']==success and row['residuals_certified']==certified;assert row['true_class_present']==present and row['saved_classes']==len(texts)and row['complete_classes']==(len(texts)if complete else None)
    if certified:
     res=[dict(body=i,offset=j,truth=x,selected=y)for i,(r,s)in enumerate(zip(pt,sw['text']))for j,(x,y)in enumerate(zip(r,s))if x!=y];assert res==row['residuals']
    if complete and present:
@@ -81,6 +86,7 @@ def main():
      if sw:
       chosen=min(o['witnesses'],key=lambda v:(-score(v),v['key'],v['naming'],v['text'],v.get('c',[])));assert chosen==sw
    grade_rows+=1
+  ns=[read(ROOT[v['call']['output']['path']])for v in outs if v['kind']!='plant'];em=sum(bool(v['witnesses'])for v in ns);un=sum(v['status']!='COMPLETE'for v in ns);assert grade['null_emissions']==em and grade['null_unresolved']==un and grade['nulls']==len(ns);assert grade['successes']==sum(v['success']for v in grade['rows']);assert grade['passed']==(grade['successes']>=3 and em==0 and un==0)
  # Full supplied-key semantic controls and engineering price truths.
  for p in G.glob('outputs/*truth.json'):
   x=read(p);legal(x['witness'],'H27'if'H27'in p.name else'C82');assert literal(x['witness'],x['plaintext'])==x['ciphertext'];truths+=1;chars+=sum(map(len,x['plaintext']))
@@ -92,5 +98,9 @@ def main():
    if name.startswith('P'):w['parameter_k']=int(name[1:]);name='P'
    legal(w,name,A=29 if'FI29'in p.name else 32)
   assert literal(x['witness'],x['plaintext'])==x['ciphertext'];truths+=1;chars+=sum(map(len,x['plaintext']))
- result=dict(witnesses=checked,planted_and_fullkey_truths=truths,characters=chars,reset_conflict_certificates=certs,two_edge_certificates=twoedge,grade_rows=grade_rows,mismatches=0,empty_eye_calls_not_reopened=empty_eye,records=records,method='Literal legal-table membership plus emit-next-state modular forward recurrence; no inverse/encrypter imports. Recomputes grades/residuals/selector ranks and knowntext certificates. Completed latest engineering outputs perpath retained; interrupted unsaved calls earn no coverage.');write(R/'RECOUNT1083.json',result);clock('stage4_independent_recount_complete',**{k:v for k,v in result.items()if isinstance(v,int)});checkpoint('independently recount every saved witness and certificate')
+ eye_certificates=0
+ for sp in R.glob('*_EYE_NULL_SEAL1083.json'):
+  for entry in read(sp)['nulls']:
+   call=entry['call'];obj=read(ROOT/call['output']['path']);cert=read(ROOT/entry['certificate']['path']);assert sha(ROOT/entry['certificate']['path'])==entry['certificate']['sha256'];assert (cert['complete_empty_exclusion']is not None)==(obj['status']=='COMPLETE'and not obj['witnesses']);eye_certificates+=1
+ result=dict(witnesses=checked,planted_and_fullkey_truths=truths,characters=chars,reset_conflict_certificates=certs,two_edge_certificates=twoedge,grade_rows=grade_rows,eye_empty_certificates=eye_certificates,mismatches=0,empty_eye_calls_not_reopened=empty_eye,records=records,method='Literal legal-table membership plus emit-next-state modular forward recurrence; no inverse/encrypter imports. Recomputes grades/residuals/selector ranks and knowntext certificates. Completed latest engineering outputs perpath retained; interrupted unsaved calls earn no coverage.');write(R/'RECOUNT1083.json',result);clock('stage4_independent_recount_complete',**{k:v for k,v in result.items()if isinstance(v,int)});checkpoint('independently recount every saved witness and certificate')
 if __name__=='__main__':main()
