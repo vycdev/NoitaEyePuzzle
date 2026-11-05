@@ -1,0 +1,511 @@
+{
+  "admissibility": false,
+  "domain": 45763544,
+  "fault_classes_caught": {
+    "1": true,
+    "2": true,
+    "3": true
+  },
+  "machine": "W13C5",
+  "passed": true,
+  "price": {
+    "admissible_keys": 45763544,
+    "enforce_admissibility": false,
+    "fault": 0,
+    "hi": 45763544,
+    "input": {
+      "bytes": 2991,
+      "path": "generated/ec1075/inputs/W13C5_synthetic_full_domain_price.txt",
+      "sha256": "83e7462bc3623994b2dc46979ce27e787516033dc02329e8e6db523e9638bd48"
+    },
+    "label": "W13C5_synthetic_full_domain_price",
+    "laws_only": false,
+    "legal_keys": 6,
+    "lo": 0,
+    "machine": "W13C5",
+    "nominal_keys_covered": 45763544,
+    "output": {
+      "bytes": 95704,
+      "path": "generated/ec1075/outputs/W13C5_synthetic_full_domain_price.json",
+      "sha256": "3642bd2901a630caeb8b9da808d59ba3b1db3cc05798cbb49cef8afbdccf3931"
+    },
+    "seconds": 79.66026174998842
+  },
+  "reduced": [
+    {
+      "agrees": true,
+      "call": {
+        "admissible_keys": 64,
+        "enforce_admissibility": false,
+        "fault": 0,
+        "hi": 38495085,
+        "input": {
+          "bytes": 373,
+          "path": "generated/ec1075/inputs/W13C5_reduced0.txt",
+          "sha256": "1f0702699d876c33233db0c64e5b6ca8ffdc8f9bda019d563107644e81d26126"
+        },
+        "label": "W13C5_reduced0",
+        "laws_only": false,
+        "legal_keys": 1,
+        "lo": 38495021,
+        "machine": "W13C5",
+        "nominal_keys_covered": 64,
+        "output": {
+          "bytes": 3329,
+          "path": "generated/ec1075/outputs/W13C5_reduced0.json",
+          "sha256": "943379a88e2415371c1b526c9cfb1440c191f90d3fb4f60363b2d758e1f164ae"
+        },
+        "seconds": 0.011280542006716132
+      },
+      "faults": [
+        {
+          "call": {
+            "admissible_keys": 64,
+            "enforce_admissibility": false,
+            "fault": 1,
+            "hi": 38495085,
+            "input": {
+              "bytes": 373,
+              "path": "generated/ec1075/inputs/W13C5_reduced0_fault1.txt",
+              "sha256": "1f0702699d876c33233db0c64e5b6ca8ffdc8f9bda019d563107644e81d26126"
+            },
+            "label": "W13C5_reduced0_fault1",
+            "laws_only": false,
+            "legal_keys": 0,
+            "lo": 38495021,
+            "machine": "W13C5",
+            "nominal_keys_covered": 64,
+            "output": {
+              "bytes": 235,
+              "path": "generated/ec1075/outputs/W13C5_reduced0_fault1.json",
+              "sha256": "e9e1574d974a7880b99de30c1ea138a05e5d31ad1111fce827c438e6629d7032"
+            },
+            "seconds": 0.012403375003486872
+          },
+          "caught": true,
+          "fault": 1
+        },
+        {
+          "call": {
+            "admissible_keys": 64,
+            "enforce_admissibility": false,
+            "fault": 2,
+            "hi": 38495085,
+            "input": {
+              "bytes": 373,
+              "path": "generated/ec1075/inputs/W13C5_reduced0_fault2.txt",
+              "sha256": "1f0702699d876c33233db0c64e5b6ca8ffdc8f9bda019d563107644e81d26126"
+            },
+            "label": "W13C5_reduced0_fault2",
+            "laws_only": false,
+            "legal_keys": 0,
+            "lo": 38495021,
+            "machine": "W13C5",
+            "nominal_keys_covered": 64,
+            "output": {
+              "bytes": 235,
+              "path": "generated/ec1075/outputs/W13C5_reduced0_fault2.json",
+              "sha256": "e9e1574d974a7880b99de30c1ea138a05e5d31ad1111fce827c438e6629d7032"
+            },
+            "seconds": 0.010127791989361867
+          },
+          "caught": true,
+          "fault": 2
+        },
+        {
+          "call": {
+            "admissible_keys": 64,
+            "enforce_admissibility": false,
+            "fault": 3,
+            "hi": 38495085,
+            "input": {
+              "bytes": 373,
+              "path": "generated/ec1075/inputs/W13C5_reduced0_fault3.txt",
+              "sha256": "1f0702699d876c33233db0c64e5b6ca8ffdc8f9bda019d563107644e81d26126"
+            },
+            "label": "W13C5_reduced0_fault3",
+            "laws_only": false,
+            "legal_keys": 1,
+            "lo": 38495021,
+            "machine": "W13C5",
+            "nominal_keys_covered": 64,
+            "output": {
+              "bytes": 3259,
+              "path": "generated/ec1075/outputs/W13C5_reduced0_fault3.json",
+              "sha256": "0f41b8b1f325ea10b629470beb98629e874c20bfe6a1b9a71e233d185176f6f0"
+            },
+            "seconds": 0.011205874994629994
+          },
+          "caught": true,
+          "fault": 3
+        }
+      ],
+      "hi": 38495085,
+      "j": 0,
+      "key": 38495082,
+      "lo": 38495021
+    },
+    {
+      "agrees": true,
+      "call": {
+        "admissible_keys": 64,
+        "enforce_admissibility": false,
+        "fault": 0,
+        "hi": 28385504,
+        "input": {
+          "bytes": 370,
+          "path": "generated/ec1075/inputs/W13C5_reduced1.txt",
+          "sha256": "af36d218b59d4e0e88645ccfc00d7c4c8459075eeae1e1a671d4393cb2697fc5"
+        },
+        "label": "W13C5_reduced1",
+        "laws_only": false,
+        "legal_keys": 1,
+        "lo": 28385440,
+        "machine": "W13C5",
+        "nominal_keys_covered": 64,
+        "output": {
+          "bytes": 3337,
+          "path": "generated/ec1075/outputs/W13C5_reduced1.json",
+          "sha256": "35faa63e57d87cc18abed0087f73d59ecd28d224d7362e1f820a208fddcde161"
+        },
+        "seconds": 0.010947208997095004
+      },
+      "faults": [
+        {
+          "call": {
+            "admissible_keys": 64,
+            "enforce_admissibility": false,
+            "fault": 1,
+            "hi": 28385504,
+            "input": {
+              "bytes": 370,
+              "path": "generated/ec1075/inputs/W13C5_reduced1_fault1.txt",
+              "sha256": "af36d218b59d4e0e88645ccfc00d7c4c8459075eeae1e1a671d4393cb2697fc5"
+            },
+            "label": "W13C5_reduced1_fault1",
+            "laws_only": false,
+            "legal_keys": 0,
+            "lo": 28385440,
+            "machine": "W13C5",
+            "nominal_keys_covered": 64,
+            "output": {
+              "bytes": 235,
+              "path": "generated/ec1075/outputs/W13C5_reduced1_fault1.json",
+              "sha256": "e9e1574d974a7880b99de30c1ea138a05e5d31ad1111fce827c438e6629d7032"
+            },
+            "seconds": 0.016894166998099536
+          },
+          "caught": true,
+          "fault": 1
+        },
+        {
+          "call": {
+            "admissible_keys": 64,
+            "enforce_admissibility": false,
+            "fault": 2,
+            "hi": 28385504,
+            "input": {
+              "bytes": 370,
+              "path": "generated/ec1075/inputs/W13C5_reduced1_fault2.txt",
+              "sha256": "af36d218b59d4e0e88645ccfc00d7c4c8459075eeae1e1a671d4393cb2697fc5"
+            },
+            "label": "W13C5_reduced1_fault2",
+            "laws_only": false,
+            "legal_keys": 0,
+            "lo": 28385440,
+            "machine": "W13C5",
+            "nominal_keys_covered": 64,
+            "output": {
+              "bytes": 235,
+              "path": "generated/ec1075/outputs/W13C5_reduced1_fault2.json",
+              "sha256": "e9e1574d974a7880b99de30c1ea138a05e5d31ad1111fce827c438e6629d7032"
+            },
+            "seconds": 0.01122287500766106
+          },
+          "caught": true,
+          "fault": 2
+        },
+        {
+          "call": {
+            "admissible_keys": 64,
+            "enforce_admissibility": false,
+            "fault": 3,
+            "hi": 28385504,
+            "input": {
+              "bytes": 370,
+              "path": "generated/ec1075/inputs/W13C5_reduced1_fault3.txt",
+              "sha256": "af36d218b59d4e0e88645ccfc00d7c4c8459075eeae1e1a671d4393cb2697fc5"
+            },
+            "label": "W13C5_reduced1_fault3",
+            "laws_only": false,
+            "legal_keys": 1,
+            "lo": 28385440,
+            "machine": "W13C5",
+            "nominal_keys_covered": 64,
+            "output": {
+              "bytes": 3265,
+              "path": "generated/ec1075/outputs/W13C5_reduced1_fault3.json",
+              "sha256": "f907c4f651b1e13fa601590647d7da80425361f3d3803d1a34eb5e49d96f7a03"
+            },
+            "seconds": 0.008547042001737282
+          },
+          "caught": true,
+          "fault": 3
+        }
+      ],
+      "hi": 28385504,
+      "j": 1,
+      "key": 28385473,
+      "lo": 28385440
+    },
+    {
+      "agrees": true,
+      "call": {
+        "admissible_keys": 64,
+        "enforce_admissibility": false,
+        "fault": 0,
+        "hi": 14677167,
+        "input": {
+          "bytes": 373,
+          "path": "generated/ec1075/inputs/W13C5_reduced2.txt",
+          "sha256": "3ec4dcbe8174b5fde42e42e33b01b3cbce1d75001740ce34efa8e4277dcb5737"
+        },
+        "label": "W13C5_reduced2",
+        "laws_only": false,
+        "legal_keys": 1,
+        "lo": 14677103,
+        "machine": "W13C5",
+        "nominal_keys_covered": 64,
+        "output": {
+          "bytes": 3327,
+          "path": "generated/ec1075/outputs/W13C5_reduced2.json",
+          "sha256": "d43c0ba58b8831513d1f6d89936856d41cd4e12ca2b2238927c368b1fcf85b72"
+        },
+        "seconds": 0.009007374988868833
+      },
+      "faults": [
+        {
+          "call": {
+            "admissible_keys": 64,
+            "enforce_admissibility": false,
+            "fault": 1,
+            "hi": 14677167,
+            "input": {
+              "bytes": 373,
+              "path": "generated/ec1075/inputs/W13C5_reduced2_fault1.txt",
+              "sha256": "3ec4dcbe8174b5fde42e42e33b01b3cbce1d75001740ce34efa8e4277dcb5737"
+            },
+            "label": "W13C5_reduced2_fault1",
+            "laws_only": false,
+            "legal_keys": 0,
+            "lo": 14677103,
+            "machine": "W13C5",
+            "nominal_keys_covered": 64,
+            "output": {
+              "bytes": 235,
+              "path": "generated/ec1075/outputs/W13C5_reduced2_fault1.json",
+              "sha256": "e9e1574d974a7880b99de30c1ea138a05e5d31ad1111fce827c438e6629d7032"
+            },
+            "seconds": 0.011094125016825274
+          },
+          "caught": true,
+          "fault": 1
+        },
+        {
+          "call": {
+            "admissible_keys": 64,
+            "enforce_admissibility": false,
+            "fault": 2,
+            "hi": 14677167,
+            "input": {
+              "bytes": 373,
+              "path": "generated/ec1075/inputs/W13C5_reduced2_fault2.txt",
+              "sha256": "3ec4dcbe8174b5fde42e42e33b01b3cbce1d75001740ce34efa8e4277dcb5737"
+            },
+            "label": "W13C5_reduced2_fault2",
+            "laws_only": false,
+            "legal_keys": 0,
+            "lo": 14677103,
+            "machine": "W13C5",
+            "nominal_keys_covered": 64,
+            "output": {
+              "bytes": 235,
+              "path": "generated/ec1075/outputs/W13C5_reduced2_fault2.json",
+              "sha256": "e9e1574d974a7880b99de30c1ea138a05e5d31ad1111fce827c438e6629d7032"
+            },
+            "seconds": 0.007913416979135945
+          },
+          "caught": true,
+          "fault": 2
+        },
+        {
+          "call": {
+            "admissible_keys": 64,
+            "enforce_admissibility": false,
+            "fault": 3,
+            "hi": 14677167,
+            "input": {
+              "bytes": 373,
+              "path": "generated/ec1075/inputs/W13C5_reduced2_fault3.txt",
+              "sha256": "3ec4dcbe8174b5fde42e42e33b01b3cbce1d75001740ce34efa8e4277dcb5737"
+            },
+            "label": "W13C5_reduced2_fault3",
+            "laws_only": false,
+            "legal_keys": 1,
+            "lo": 14677103,
+            "machine": "W13C5",
+            "nominal_keys_covered": 64,
+            "output": {
+              "bytes": 3257,
+              "path": "generated/ec1075/outputs/W13C5_reduced2_fault3.json",
+              "sha256": "32bc81e538532039bfcbaed62bf8f4a4eb2a5051a45dfebdbdc047b3c701f9f5"
+            },
+            "seconds": 0.008540250011719763
+          },
+          "caught": true,
+          "fault": 3
+        }
+      ],
+      "hi": 14677167,
+      "j": 2,
+      "key": 14677166,
+      "lo": 14677103
+    },
+    {
+      "agrees": true,
+      "call": {
+        "admissible_keys": 64,
+        "enforce_admissibility": false,
+        "fault": 0,
+        "hi": 3876080,
+        "input": {
+          "bytes": 380,
+          "path": "generated/ec1075/inputs/W13C5_reduced3.txt",
+          "sha256": "91aa3808fa7fb277147a4315f8673a459e72202505dbdc49c7d0bc63e50d6693"
+        },
+        "label": "W13C5_reduced3",
+        "laws_only": false,
+        "legal_keys": 1,
+        "lo": 3876016,
+        "machine": "W13C5",
+        "nominal_keys_covered": 64,
+        "output": {
+          "bytes": 3329,
+          "path": "generated/ec1075/outputs/W13C5_reduced3.json",
+          "sha256": "56a875048cb6015814fcdeb046dca347bd47a7a0fb49c878cebbba63950e00ea"
+        },
+        "seconds": 0.00873008300550282
+      },
+      "faults": [
+        {
+          "call": {
+            "admissible_keys": 64,
+            "enforce_admissibility": false,
+            "fault": 1,
+            "hi": 3876080,
+            "input": {
+              "bytes": 380,
+              "path": "generated/ec1075/inputs/W13C5_reduced3_fault1.txt",
+              "sha256": "91aa3808fa7fb277147a4315f8673a459e72202505dbdc49c7d0bc63e50d6693"
+            },
+            "label": "W13C5_reduced3_fault1",
+            "laws_only": false,
+            "legal_keys": 0,
+            "lo": 3876016,
+            "machine": "W13C5",
+            "nominal_keys_covered": 64,
+            "output": {
+              "bytes": 235,
+              "path": "generated/ec1075/outputs/W13C5_reduced3_fault1.json",
+              "sha256": "e9e1574d974a7880b99de30c1ea138a05e5d31ad1111fce827c438e6629d7032"
+            },
+            "seconds": 0.010658457991667092
+          },
+          "caught": true,
+          "fault": 1
+        },
+        {
+          "call": {
+            "admissible_keys": 64,
+            "enforce_admissibility": false,
+            "fault": 2,
+            "hi": 3876080,
+            "input": {
+              "bytes": 380,
+              "path": "generated/ec1075/inputs/W13C5_reduced3_fault2.txt",
+              "sha256": "91aa3808fa7fb277147a4315f8673a459e72202505dbdc49c7d0bc63e50d6693"
+            },
+            "label": "W13C5_reduced3_fault2",
+            "laws_only": false,
+            "legal_keys": 0,
+            "lo": 3876016,
+            "machine": "W13C5",
+            "nominal_keys_covered": 64,
+            "output": {
+              "bytes": 235,
+              "path": "generated/ec1075/outputs/W13C5_reduced3_fault2.json",
+              "sha256": "e9e1574d974a7880b99de30c1ea138a05e5d31ad1111fce827c438e6629d7032"
+            },
+            "seconds": 0.009572625014698133
+          },
+          "caught": true,
+          "fault": 2
+        },
+        {
+          "call": {
+            "admissible_keys": 64,
+            "enforce_admissibility": false,
+            "fault": 3,
+            "hi": 3876080,
+            "input": {
+              "bytes": 380,
+              "path": "generated/ec1075/inputs/W13C5_reduced3_fault3.txt",
+              "sha256": "91aa3808fa7fb277147a4315f8673a459e72202505dbdc49c7d0bc63e50d6693"
+            },
+            "label": "W13C5_reduced3_fault3",
+            "laws_only": false,
+            "legal_keys": 1,
+            "lo": 3876016,
+            "machine": "W13C5",
+            "nominal_keys_covered": 64,
+            "output": {
+              "bytes": 3257,
+              "path": "generated/ec1075/outputs/W13C5_reduced3_fault3.json",
+              "sha256": "493d818de3f0c291723102962798211d637aa21f52975bbc593de1250aa3ad8d"
+            },
+            "seconds": 0.008091416006209329
+          },
+          "caught": true,
+          "fault": 3
+        }
+      ],
+      "hi": 3876080,
+      "j": 3,
+      "key": 3876057,
+      "lo": 3876016
+    }
+  ],
+  "supplied_key_roundtrip": {
+    "admissible_keys": 1,
+    "enforce_admissibility": false,
+    "fault": 0,
+    "hi": 13438102,
+    "input": {
+      "bytes": 2991,
+      "path": "generated/ec1075/inputs/W13C5_supplied_key.txt",
+      "sha256": "83e7462bc3623994b2dc46979ce27e787516033dc02329e8e6db523e9638bd48"
+    },
+    "label": "W13C5_supplied_key",
+    "laws_only": false,
+    "legal_keys": 1,
+    "lo": 13438101,
+    "machine": "W13C5",
+    "nominal_keys_covered": 1,
+    "output": {
+      "bytes": 24485,
+      "path": "generated/ec1075/outputs/W13C5_supplied_key.json",
+      "sha256": "6f57f2b7f36f8e4edc22490278df3022bf7cbb8067eb145e6beab9129e476fa4"
+    },
+    "seconds": 0.008247374993516132
+  }
+}
