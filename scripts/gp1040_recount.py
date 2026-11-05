@@ -49,7 +49,7 @@ def main():
     assert len({c['name']for c in calls})==len(calls);receipts=[];prefixes=chars=0
     protocols=[]
     for n in ['REPLAY_PROTOCOL1040.json','PILOT_PROTOCOL1040.json']:
-        if(R/n).exists():protocols+=read(R/n)['calls']
+        if(R/n).exists():protocols+=read(R/n).get('calls',[])
     for c in calls:
         for key in ['input','output','binary','model']:assert sha(c[key]['path'])==c[key]['sha256']
         if c['kind']!=0:continue
