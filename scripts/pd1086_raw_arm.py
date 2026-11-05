@@ -51,6 +51,11 @@ def action(which,phase=None):
   ns[which]('BANK1',phase)
   if which=='prepare':
    p=RR/f'BANK1_{phase}_INPUT_SEAL1086.json';x=read(p);x.update(arm='RAW_FIRST',source_manifest=pin(R/f'RAW_BANK1_{phase}_SOURCE1086.json'));write(p,x);checkpoint(f'raw BANK1 {phase} bind disjoint source manifest')
+  if which=='grade':
+   gp=RR/f'BANK1_{phase}_GRADE1086.json';grade=read(gp);calls=read(RR/f'BANK1_{phase}_OUTPUT_SEAL1086.json')['calls']
+   for row in grade['rows']:
+    own=[c for c in calls if c['i']==row['i']];row['within_frozen_call_budget']=len(own)==2 and all(c['call']['seconds']<=120 for c in own);row['success']=row['success']and row['within_frozen_call_budget'];row['null_empty']=row['null_empty']and row['within_frozen_call_budget']
+   grade['successes']=sum(r['success']for r in grade['rows']);grade['passed']=grade['successes']>=3 and all(r['null_empty']for r in grade['rows']);grade['strict_call_budget_checked']=True;write(gp,grade);checkpoint(f'raw BANK1 {phase} seal strict120second budget grading')
  else:ens[which]('BANK1')
  merge_journal()
 
