@@ -31,6 +31,8 @@ def prepare(m,mode,stage):
  pushed(R/'FREEZE1077.json');pushed(R/'IMPLEMENTATION1077.json')
  if m=='FOLDMOB'and mode=='affine':
   fp=R/('FOLDMOB_AFFINE_CANON_IMPLEMENTATION1077.json'if(R/'FOLDMOB_AFFINE_CANON_IMPLEMENTATION1077.json').exists()else'FOLDMOB_AFFINE_IMPLEMENTATION1077.json');pushed(fp);assert sha(ROOT/read(fp)['binary']['path'])==read(fp)['binary']['sha256']
+ if mode=='affine'and m in ['WALL81','FOLDA81']and(R/'RESET_PREFIX_IMPLEMENTATION1077.json').exists():
+  fp=R/'RESET_PREFIX_IMPLEMENTATION1077.json';pushed(fp);assert sha(ROOT/read(fp)['binary']['path'])==read(fp)['binary']['sha256']
  books=sources(m,mode,stage);checkpoint(f'{m} {mode} {stage} source freeze before plants')
  cores=None
  if m in NA and m not in ['DTRI','S3C7C41']:cores=next(r for r in read(ROOT/'results/exact_census_1070_20261105/CONTROLS1070.json')['machines']if r['machine']==m)['lawful_core_keys']
