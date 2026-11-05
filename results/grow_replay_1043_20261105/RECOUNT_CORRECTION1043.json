@@ -1,0 +1,12 @@
+{
+  "cause": "A strict sort on15-significant-digit serialized scores can invent a tie that did not exist in native double ranking.",
+  "correction": "Check adjacent score monotonicity within1e-10; retain serialized order and report ambiguous near ties. Exact historical-control stream equality remains unchanged.",
+  "failed_check": {
+    "bytes": 731,
+    "path": "/Users/vycdev/code/NoitaEyePuzzle-lane3/results/grow_replay_1043_20261105/generated/recount_driver_first_attempt.log",
+    "sha256": "0c6769b60856a4dc99f7cd46e4dcb52b9b1758fb2cbd28253c356a16d02ea639"
+  },
+  "growth_calls_repeated": 0,
+  "scientific_settings_changed": false,
+  "utc": "2026-11-05T01:35:30.348759+00:00"
+}

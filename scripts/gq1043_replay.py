@@ -24,6 +24,17 @@ def decode(code,ev,a):
  for c,e in zip(code,ev):
   for j in e['bodies']:out[j]+=ABC[a][ord(c)-97]
  return out
+DIST_CACHE={}
+def distributions(a,contexts):
+ missing=list(dict.fromkeys(s for s in contexts if(a,s)not in DIST_CACHE))
+ if missing:
+  number=sum(1 for _ in(G/'SCORE_CALLS1043.jsonl').open())if(G/'SCORE_CALLS1043.jsonl').exists()else 0
+  inp=G/f'inputs/anatomy_score_{number:03}.txt';out=G/f'outputs/anatomy_score_{number:03}.jsonl';inp.write_text('\n'.join(missing)+'\n');began=time.monotonic()
+  with inp.open()as f,out.open('w')as o:p=subprocess.run([str(P40/'generated/models/model_tool'),'dist',priorpath(a)],stdin=f,stdout=o,stderr=subprocess.PIPE,check=True)
+  rows=[json.loads(s)for s in out.read_text().splitlines()];assert len(rows)==len(missing)
+  for s,row in zip(missing,rows):DIST_CACHE[a,s]=row
+  with(G/'SCORE_CALLS1043.jsonl').open('a')as f:f.write(json.dumps(dict(A=a,contexts=len(missing),input=pin(inp),output=pin(out),seconds=time.monotonic()-began))+'\n')
+ return {s:DIST_CACHE[a,s]for s in contexts}
 def increments(a,arm,codes,ev,step):
  e=ev[step];j=e['bodies'][0];indices=[k for k,z in enumerate(ev[:step])if j in z['bodies']]
  prefixes={code:''.join(code[k]for k in indices)for code in codes};out={}
@@ -34,8 +45,7 @@ def increments(a,arm,codes,ev,step):
    for ch in s[-(n-1):]if n>1 else'':idx=idx*a+ord(ch)-97
    out[code]=[len(e['bodies'])*float(m[offset+idx*a+k])for k in range(a)]
  else:
-  unique=list(dict.fromkeys(prefixes.values()));p=subprocess.run([str(P40/'generated/models/model_tool'),'dist',priorpath(a)],input='\n'.join(unique)+'\n',text=True,capture_output=True,check=True)
-  scores=dict(zip(unique,[json.loads(s)for s in p.stdout.splitlines()]))
+  scores=distributions(a,list(prefixes.values()))
   for code,s in prefixes.items():out[code]=[len(e['bodies'])*math.log(v[1])for v in scores[s]]
  return out
 def grade():
@@ -47,13 +57,14 @@ def grade():
    desc=read(P40/'PLANTS1040.json')['cases'][c['case']]['answer']if c['source']=='1040'else pin(P25/f'generated/answers/pilot_{c["case"]}.json')
    check(desc);ans=read(desc['path']);reveal.append(desc)
    truth=''.join(chr(97+ans['text'][e['bodies'][0]][e['position']])for e in ev)
+   if c['arm']=='P_WORD':distributions(a,[''.join(chr(97+x)for x in ans['text'][e['bodies'][0]][:e['position']])for e in ev if e['position']in[7,11,15,19]])
    for row in front:
     k=row['step']+1;rank=next((i+1 for i,p in enumerate(row['prefixes'])if p[0]==truth[:k]),None)
     if rank is not None:last=k
     elif loss is None:loss=k
     ranks.append(dict(events=k,position=row['position'],bodies=row['bodies'],body_depths=ll[k],uniform_depth=min(ll[k]),true_rank=rank,retained=row['retained']))
    for n in [8,12,16,20]:
-    target=max(k for k in range(len(ll))if min(ll[k])==n);row=next((z for z in ranks if z['events']==target),None)
+    target=next(k for k in range(len(ll))if ll[k]==[n]*9);row=next((z for z in ranks if z['events']==target),None)
     letters=[]
     for step,e in enumerate(ev):
      if e['position']!=n-1:continue
