@@ -21,7 +21,15 @@ def namespaces():
  raw.G=RG;census.G=RG
  def solve(m,ct,label,**kw):return raw.solve(m,ct,'raw_'+label,**kw)
  def sources(slot,label):
-  phase='gate'if label.endswith('_gate')else'pilot';return source.sources(18 if phase=='gate'else 17,'RAW_BANK1_'+phase)
+  phase='gate'if label.endswith('_gate')else'pilot';rows=source.sources(18 if phase=='gate'else 17,'RAW_BANK1_'+phase);current=R/f'RAW_BANK1_{phase}_SOURCE1086.json';old=set();prior=[]
+  for p in sorted(R.glob('*_SOURCE1086.json')):
+   if p==current:continue
+   prior.append(pin(p))
+   for b in read(p)['books']:old.update([b['raw']['sha256'],b['normalized']['sha256'],b['collapsed_sha256'],b['normalized_newline_sha256']])
+  seen=set()
+  for b in rows:
+   hs={b['raw']['sha256'],b['normalized']['sha256'],b['collapsed_sha256'],b['normalized_newline_sha256']};assert not hs&(old|seen),'Own-cohort source hash collision before any raw-arm plant';seen.update(hs)
+  write(RR/f'FRESHNESS_{phase}1086.json',dict(status='PASS',before_any_cohort_plant=True,books=[b['book']for b in rows],prior_source_manifests=prior,raw_normalized_collapsed_and_newline_hashes_disjoint=True));checkpoint(f'raw BANK1 {phase} own-source separation before plants');return rows
  ns=dict(campaign.__dict__);ns.update(R=RR,G=RG,solve=solve,sources=sources)
  defs(ROOT/'scripts/pd1086_campaign.py',{'score_set','prepare','run','grade'},ns)
  ens=dict(eye.__dict__);ens.update(R=R,G=RG,solve=lambda m,ct,label,**kw:census.solve(m,ct,'raw_'+label,**kw),RAW_R=RR)
