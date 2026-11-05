@@ -3,9 +3,20 @@ from gp1040_sources import *
 def pool(books,a):
     rows=[];seen=set()
     for b in books:
+        raw=(G/f'books/pg{b["book"]}.txt').read_text(encoding='utf-8-sig');lo=re.search(r'\*\*\* START OF .*?\*\*\*',raw).end();hi=re.search(r'\*\*\* END OF .*?\*\*\*',raw).start();body=raw[lo:hi]
+        boundaries={}
+        for match in re.finditer(r'[.!?;:,](?:["”’\x27)\]]*)\s+',body):
+            before=body[max(0,match.start()-24):match.start()];word=re.search(r'([\w]+)$',before)
+            if body[match.start()]=='.'and word and(word[1].lower()in{'mr','mrs','ms','dr','gen','col','lt','st','no','vol','fig','capt','prof','rev','esq','pp','p','mme','mm','m','n','o'}or re.fullmatch(r'[ivxlcdm]+',word[1],re.I)):continue
+            boundaries[match.end()]=match.group(0).strip()
         for s in read(b['segments']['path']):
             if len(s['text'])<160 or s['text'] in seen:continue
-            seen.add(s['text']);rows.append(dict(**s,book=b['book']))
+            off=s['offset']
+            if off not in boundaries or off<1500 or off>len(body)-800:continue
+            tail=body[off:off+1200];line=tail.lstrip().splitlines()[0]
+            if len(line)<35 or len(re.split(r'\n\s*\n',tail,maxsplit=1)[0])<150:continue
+            if re.match(r'^(?:[ivxlcdm]{2,}|chapter|contents|sisällys|sisällysluettelo)\b',s['text']):continue
+            seen.add(s['text']);rows.append(dict(**s,book=b['book'],boundary=boundaries[off],quality='punctuation_clause_start_not_abbreviation_not_heading'))
     return rows
 def groups(rows,n):
     out=collections.defaultdict(list)
@@ -56,9 +67,9 @@ def choose_text(books,a,seed):
             selectedletters=random.Random(seed+(0 if j<3 else 100)).sample(letters,3)
             c=selectedletters[j if j<3 else j-6]
             continuation=rng.choice(first[c]);s=r['text'][:n]+continuation['text']
-            sources.append(dict(body=j,book=r['book'],offset=r['offset'],prefix_length=n,join=dict(position=n,word_boundary=True,following_is_sentence_clause_start=True,book=continuation['book'],offset=continuation['offset']),segments=[dict(start=0,length=n,book=r['book'],offset=r['offset']),dict(start=n,length=length-n,book=continuation['book'],offset=continuation['offset'])]))
+            sources.append(dict(body=j,book=r['book'],offset=r['offset'],prefix_length=n,join=dict(position=n,word_boundary=True,following_is_sentence_clause_start=True,book=continuation['book'],offset=continuation['offset']),segments=[dict(start=0,length=n,book=r['book'],offset=r['offset'],quality=r['quality']),dict(start=n,length=length-n,book=continuation['book'],offset=continuation['offset'],quality=continuation['quality'])]))
         else:
-            s=r['text'];sources.append(dict(body=j,book=r['book'],offset=r['offset'],join=None,segments=[dict(start=0,length=length,book=r['book'],offset=r['offset'])]))
+            s=r['text'];sources.append(dict(body=j,book=r['book'],offset=r['offset'],join=None,segments=[dict(start=0,length=length,book=r['book'],offset=r['offset'],quality=r['quality'])]))
         text.append([ABC[a].index(c)for c in s[:length]])
     assert all(lcp(text[i],text[j])==target_lcp(i,j)for i,j in itertools.combinations(range(9),2))
     return text,dict(status='BUILT',A=a,seed=seed,candidate_starts=len(rows),main_mode='ONE_JOIN_FALLBACK'if m['join']else'NATURAL',deep_mode='ONE_JOIN_FALLBACK'if q['join']else'NATURAL',main_natural_candidates=sum(not v['join']for v in main),deep_natural_candidates=sum(not v['join']for v in deep),sources=sources,joins=[s['join']|dict(body=s['body'])for s in sources if s['join']],first32_joins=sum(bool(s['join']and s['join']['position']<32)for s in sources),copied_passages='None added: preserving the book continuation avoids extra seams; nulls preserve every discovered isomorph block of their parent.',scope='Exposed natural-source construction, not an independent owner gate. Source joins are fallback clauses and explicitly disclosed; no random letter edits.')

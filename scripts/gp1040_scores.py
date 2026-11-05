@@ -10,7 +10,8 @@ def increments(a,arm,parents,ev,step):
             for c in s[-(n-1):]if n>1 else'':idx=idx*a+ord(c)-97
             out[code]=[len(e['bodies'])*float(m[offset+idx*a+k])for k in range(a)]
     else:
-        unique=list(dict.fromkeys(prefixes.values()));proc=subprocess.run([str(G/'models/model_tool'),'dist',str(G/f'models/A{a}_prior.bin')],input='\n'.join(unique)+'\n',text=True,capture_output=True,check=True)
+        modelpath=next(z['model']['path']for z in read(R/'PRIORS1040.json')['models']if z['A']==a)
+        unique=list(dict.fromkeys(prefixes.values()));proc=subprocess.run([str(G/'models/model_tool'),'dist',modelpath],input='\n'.join(unique)+'\n',text=True,capture_output=True,check=True)
         scores=dict(zip(unique,[json.loads(s)for s in proc.stdout.splitlines()]));choice=next(r['selected']for r in read(R/'PRIORS1040.json')['heldout']if r['A']==a);column=int(choice=='P_WORD')
         for code,s in prefixes.items():out[code]=[len(e['bodies'])*math.log(v[column])for v in scores[s]]
     return out

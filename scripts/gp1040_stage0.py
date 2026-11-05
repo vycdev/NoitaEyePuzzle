@@ -1,10 +1,10 @@
 from gp1040_common import *
 DENY=['joint_long','jl964','longjob','long_job','/generated/','/raw/','/truth/','/answers/']
-def audit(tag):
+def audit(tag,extra_steps=()):
     clock('freshness_'+tag)
     subprocess.run(['git','-c','pack.threads=1','fetch','origin','main'],check=True)
     ids=set(); hashes=set(); rows=[]; mentions=[]; fields=[];heads=[];coverage=set();cache={}
-    steps={1004,*range(1006,1040)}
+    steps={1004,*range(1006,1040),*extra_steps}
     specs=[f':(glob)results/*_{n}_*/*.json'for n in steps]+[f':(exclude,glob)**/*{v}*/**'for v in ['joint_long','jl964','longjob','long_job']]+[f':(exclude,glob)**/*{v}*'for v in ['joint_long','jl964','longjob','long_job']]
     def walk(z,path,trail=()):
         if isinstance(z,dict):

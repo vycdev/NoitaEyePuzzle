@@ -1,0 +1,38 @@
+{
+  "all_new_training_and_heldout_ids_absent_from_initial_inventory": true,
+  "checks": [
+    {
+      "A": 27,
+      "all_32_cumulative_loss_rows_agree": true,
+      "characters": 64000,
+      "gain_first12_bits": 0.13831772550580101,
+      "max_per_character_error_bits": 4.973799150320701e-14,
+      "model": {
+        "bytes": 266765002,
+        "path": "/Users/vycdev/code/NoitaEyePuzzle-lane3/results/grow_prior_1040_20261105/generated/models/A27_prior.bin",
+        "sha256": "7faeb932643a924d2fc183085ccd2a11b05178ea8fce1dca6369138c31e9c307"
+      },
+      "passes": false,
+      "starts": 2000
+    },
+    {
+      "A": 30,
+      "all_32_cumulative_loss_rows_agree": true,
+      "characters": 64000,
+      "gain_first12_bits": 0.1875208007183513,
+      "max_per_character_error_bits": 5.1514348342607263e-14,
+      "model": {
+        "bytes": 276262881,
+        "path": "/Users/vycdev/code/NoitaEyePuzzle-lane3/results/grow_prior_1040_20261105/generated/models/A30_prior.bin",
+        "sha256": "f0d71b7bd142e7909d85c835f422e551773c8acaced7ae37f45050f68d41efd8"
+      },
+      "passes": true,
+      "starts": 2000
+    }
+  ],
+  "gate_verdict": "PRIOR_NO_GAIN",
+  "growth_calls": 0,
+  "scope": "Independent scalar Python likelihoods from count assets, including all heldout first1..32loss tables and exact order5 baseline; no prior refit or parameter selection.",
+  "status": "PASS",
+  "training_heldout_plants_disjoint": true
+}

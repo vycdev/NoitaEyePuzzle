@@ -4,7 +4,7 @@ import mmap,struct,numpy as np
 def verify():
     clock('independent_prior_verification_start');receipt=read(R/'PRIORS1040.json');checks=[]
     for desc in receipt['heldout']:
-        a=desc['A'];path=G/f'models/A{a}_prior.bin';handle=path.open('rb');m=mmap.mmap(handle.fileno(),0,access=mmap.ACCESS_READ)
+        a=desc['A'];path=Path(next(z['model']['path']for z in receipt['models']if z['A']==a));handle=path.open('rb');m=mmap.mmap(handle.fileno(),0,access=mmap.ACCESS_READ)
         actual_a,n=struct.unpack_from('<iQ',m,0);assert actual_a==a;chars={};pos=12
         for _ in range(n):
             key=struct.unpack_from('<Q',m,pos)[0];chars[key]=pos+8;pos+=136

@@ -24,8 +24,8 @@ int main(){double cap;int width,kind;if(!(cin>>n>>a>>m>>cap>>width>>depth>>kind)
  vector<pair<int,vector<int>>> ev;
  for(int p=0;p<depth;p++){vector<vector<int>> groups;for(int j=0;j<m;j++){int g=-1;for(int i=0;i<int(groups.size());i++)if(equal(cipher[j].begin(),cipher[j].begin()+p+1,cipher[groups[i][0]].begin())){g=i;break;}if(g<0)groups.push_back({j});else groups[g].push_back(j);}for(auto v:groups)ev.push_back({p,v});}
  uint64_t count=0,failures=0,characters=0;string code;int word;
- while(cin>>code>>word){if(code=="-")code.clear();if(code.size()>ev.size()||word<0||word>=a*a)return 3;
-  vector<vector<int>> crib(m);for(size_t k=0;k<code.size();k++)for(int j:ev[k].second){crib[j].push_back(code[k]-97);characters++;}
+ while(cin>>code>>word){if(code=="-")code.clear();if((code!="@"&&code.size()>ev.size())||word<0||word>=a*a)return 3;
+  vector<vector<int>> crib(m);if(code=="@"){crib=known;for(auto&v:crib)characters+=v.size();}else for(size_t k=0;k<code.size();k++)for(int j:ev[k].second){crib[j].push_back(code[k]-97);characters++;}
   if(!legal(crib,word)){failures++;if(failures<5)cout<<"{\\"failure\\":"<<count<<"}\\n";}count++;
  }
  cout<<"{\\"witnesses\\":"<<count<<",\\"characters_reencrypted\\":"<<characters<<",\\"failures\\":"<<failures<<"}\\n";return failures?1:0;
@@ -72,8 +72,40 @@ def main():
         with ip.open()as f,op.open('w')as o:p=subprocess.run([str(G/'verify')],stdin=f,stdout=o,stderr=subprocess.PIPE,timeout=180)
         result=read(op);assert p.returncode==0 and result['failures']==0 and result['witnesses']==count,(c['name'],result,p.stderr.decode())
         prefixes+=count;chars+=result['characters_reencrypted'];receipts.append(dict(name=c['name'],reported_prefixes=count,summary=last,physical=result,input=pin(ip),output=pin(op),seconds=time.monotonic()-began))
+    plant_controls=[]
+    if(R/'PLANTS1040.json').exists():
+        from gp1040_sources import normalize
+        import unicodedata
+        bodies={}
+        for case in read(R/'PLANTS1040.json')['cases']:
+            d=read(case['input']['path']);answer=read(case['answer']['path']);a=d['a']
+            assert sorted(answer['q'])==list(range(83))and answer['w'][2:]==[0,0]
+            assert physical(83,a,answer['w'],answer['q'],text=answer['text'])[1]==d['ct']
+            for source in case['source']['sources']:
+                j=source['body'];assembled=''
+                for segment in source['segments']:
+                    bid=segment['book']
+                    if bid not in bodies:
+                        raw=(G/f'books/pg{bid}.txt').read_text(encoding='utf-8-sig');lo=re.search(r'\*\*\* START OF .*?\*\*\*',raw).end();hi=re.search(r'\*\*\* END OF .*?\*\*\*',raw).start();bodies[bid]=raw[lo:hi]
+                    assert len(assembled)==segment['start']
+                    # Independent provenance extraction from punctuation-preserving source.
+                    tail=unicodedata.normalize('NFC',bodies[bid][segment['offset']:segment['offset']+1800].lower());tail=re.sub(r'\s+',' ',''.join(c for c in tail if c in ABC[a]or c.isspace())).strip()
+                    assembled+=tail[:segment['length']]
+                assert assembled==''.join(ABC[a][c]for c in answer['text'][j])
+                if source['join']:
+                    join=source['join'];assert assembled[join['position']-1]==' 'and join['position']in[20,24]
+            label=Path(case['input']['path']).stem
+            full=dict(d,cr=answer['text']);ip=G/f'inputs/fullplant_reencrypt_{label}.in';op=G/f'outputs/fullplant_reencrypt_{label}.json'
+            ip.write_text(encode(full,cap=30,kind=5,depth=0)+'@ '+str(answer['w'][0]*a+answer['w'][1])+'\n')
+            with ip.open()as f,op.open('w')as o:subprocess.run([str(G/'verify')],stdin=f,stdout=o,check=True,timeout=30)
+            got=read(op);assert got==dict(witnesses=1,characters_reencrypted=1027,failures=0)
+            plant_controls.append(dict(case=case['case'],source_provenance_exact=True,full_supplied_key_reencryption=True,characters=1027,input=pin(ip),output=pin(op)))
+            with(G/'PHYSICAL_CALLS1040.jsonl').open('a')as ledger:ledger.write(json.dumps(plant_controls[-1])+'\n')
     for p in read(R/'PINS1040.json')['files']:assert sha(p['path'])==p['sha256']
     nulls=independent_nulls()if(R/'PLANTS1040.json').exists()else[]
-    write(R/'RECOUNT1040.json',dict(status='PASS',native_calls=len(calls),growth_calls=sum(c['kind']==0 for c in calls),control_calls=sum(c['kind']!=0 for c in calls),physical_reencryption_calls=len(receipts),prefix_occurrences=prefixes,characters_reencrypted=chars,failures=0,calls=receipts,nulls=nulls,verifier=binary,pins_unchanged=True,complete_keys=0,complete_readable_messages=0,eye_calls=0,scope='Every emitted prefix occurrence has a reported surviving keyword, passes independent full-ciphertext forced propagation, and exactly re-encrypts every emitted body prefix under a completed legal card naming. This is a prefix witness, not full-message recovery.'))
+    physical_history=[json.loads(s)for s in(G/'PHYSICAL_CALLS1040.jsonl').read_text().splitlines()]
+    for c in physical_history:
+        assert sha(c['input']['path'])==c['input']['sha256']and sha(c['output']['path'])==c['output']['sha256']
+    write(R/'RECOUNT1040.json',dict(status='PASS',growth_native_calls=len(calls),growth_calls=sum(c['kind']==0 for c in calls),growth_control_calls=sum(c['kind']!=0 for c in calls),physical_prefix_reencryption_calls=len(receipts),prefix_occurrences=prefixes,prefix_characters_reencrypted=chars,failures=0,calls=receipts,nulls=nulls,verifier=binary,pins_unchanged=True,plant_controls=plant_controls,full_supplied_key_reencryption_native_calls=len(physical_history),retained_development_physical_calls=len(physical_history)-len(plant_controls),all_physical_history=physical_history,full_plant_characters_reencrypted=sum(p['characters']for p in plant_controls),prior_training_native_calls=2,prior_heldout_evaluation_native_calls=2,null_construction_ffi_calls=8,isomorph_discovery_ffi_calls=8,complete_recovered_keys=0,complete_recovered_readable_messages=0,eye_calls=0,scope='No growth calls or emitted prefixes exist after PRIOR_NO_GAIN. The zero-prefix audit is vacuous and earns no decoder credit. Four current and four preserved development supplied-key physical controls each re-encrypt1027characters. Both plant versions and all8null/discovery kernel calls retained. Prior2train/2evaluationcalls authenticated in PRIORS and PRIOR_VERIFICATION.'))
     clock('recount_complete',calls=len(calls),prefixes=prefixes,characters=chars)
 if __name__=='__main__':main()

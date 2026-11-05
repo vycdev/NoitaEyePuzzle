@@ -10,7 +10,8 @@ def run(name,d,arm,variant,case,cap=240,kind=0,queries=None,depth=32):
     if arm=='order5':binary=Path(read(OLD/'ENGINE1029.json')['binary']['path']);flags=[]
     else:
         binary=G/'grow_prior';choice=next(r['selected']for r in read(R/'PRIORS1040.json')['heldout']if r['A']==d['a'])
-        flags=['--prior',str(G/f'models/A{d["a"]}_prior.bin')]+(['--word']if choice=='P_WORD'else[])
+        modelpath=next(z['model']['path']for z in read(R/'PRIORS1040.json')['models']if z['A']==d['a'])
+        flags=['--prior',modelpath]+(['--word']if choice=='P_WORD'else[])
     cmd=[str(binary),str(H13/f'generated/models/A{d["a"]}_order5.bin'),*flags]
     began=time.monotonic()
     with inp.open()as f,out.open('w')as o:p=subprocess.run(cmd,stdin=f,stdout=o,stderr=subprocess.PIPE,timeout=cap+45,env=os.environ)
