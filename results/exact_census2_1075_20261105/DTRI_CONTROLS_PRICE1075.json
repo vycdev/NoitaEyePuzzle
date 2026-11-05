@@ -1,0 +1,511 @@
+{
+  "admissibility": false,
+  "domain": 45763544,
+  "fault_classes_caught": {
+    "1": true,
+    "2": true,
+    "3": true
+  },
+  "machine": "DTRI",
+  "passed": true,
+  "price": {
+    "admissible_keys": 45763544,
+    "enforce_admissibility": false,
+    "fault": 0,
+    "hi": 45763544,
+    "input": {
+      "bytes": 2969,
+      "path": "generated/ec1075/inputs/DTRI_synthetic_full_domain_price.txt",
+      "sha256": "abec695a2fbfd6ae5be41da8de349268e7624082b8ffa95c2f489cd18c889756"
+    },
+    "label": "DTRI_synthetic_full_domain_price",
+    "laws_only": false,
+    "legal_keys": 1,
+    "lo": 0,
+    "machine": "DTRI",
+    "nominal_keys_covered": 45763544,
+    "output": {
+      "bytes": 24518,
+      "path": "generated/ec1075/outputs/DTRI_synthetic_full_domain_price.json",
+      "sha256": "d1b79ede07a241d71eedb4fedcd2656f4d2ea0d26f64e88cbc2ec1b96d9af645"
+    },
+    "seconds": 32.261539458006155
+  },
+  "reduced": [
+    {
+      "agrees": true,
+      "call": {
+        "admissible_keys": 64,
+        "enforce_admissibility": false,
+        "fault": 0,
+        "hi": 2071088,
+        "input": {
+          "bytes": 367,
+          "path": "generated/ec1075/inputs/DTRI_reduced0.txt",
+          "sha256": "938553818c9d538c4315403dae205a3c6983e478fe096ed2bd5128c7443988ea"
+        },
+        "label": "DTRI_reduced0",
+        "laws_only": false,
+        "legal_keys": 1,
+        "lo": 2071024,
+        "machine": "DTRI",
+        "nominal_keys_covered": 64,
+        "output": {
+          "bytes": 3341,
+          "path": "generated/ec1075/outputs/DTRI_reduced0.json",
+          "sha256": "2929f6660105cadb6f75f230b68038880a150e6fdd63dcfa0e35131b8ca49a7a"
+        },
+        "seconds": 0.015734874992631376
+      },
+      "faults": [
+        {
+          "call": {
+            "admissible_keys": 64,
+            "enforce_admissibility": false,
+            "fault": 1,
+            "hi": 2071088,
+            "input": {
+              "bytes": 367,
+              "path": "generated/ec1075/inputs/DTRI_reduced0_fault1.txt",
+              "sha256": "938553818c9d538c4315403dae205a3c6983e478fe096ed2bd5128c7443988ea"
+            },
+            "label": "DTRI_reduced0_fault1",
+            "laws_only": false,
+            "legal_keys": 0,
+            "lo": 2071024,
+            "machine": "DTRI",
+            "nominal_keys_covered": 64,
+            "output": {
+              "bytes": 235,
+              "path": "generated/ec1075/outputs/DTRI_reduced0_fault1.json",
+              "sha256": "2c0117b7e3d9adfd55501c3956423524fd9605e8cd6ef569dd8ca0e8ca14bcf0"
+            },
+            "seconds": 0.012798291019862518
+          },
+          "caught": true,
+          "fault": 1
+        },
+        {
+          "call": {
+            "admissible_keys": 64,
+            "enforce_admissibility": false,
+            "fault": 2,
+            "hi": 2071088,
+            "input": {
+              "bytes": 367,
+              "path": "generated/ec1075/inputs/DTRI_reduced0_fault2.txt",
+              "sha256": "938553818c9d538c4315403dae205a3c6983e478fe096ed2bd5128c7443988ea"
+            },
+            "label": "DTRI_reduced0_fault2",
+            "laws_only": false,
+            "legal_keys": 0,
+            "lo": 2071024,
+            "machine": "DTRI",
+            "nominal_keys_covered": 64,
+            "output": {
+              "bytes": 235,
+              "path": "generated/ec1075/outputs/DTRI_reduced0_fault2.json",
+              "sha256": "2c0117b7e3d9adfd55501c3956423524fd9605e8cd6ef569dd8ca0e8ca14bcf0"
+            },
+            "seconds": 0.012977874983334914
+          },
+          "caught": true,
+          "fault": 2
+        },
+        {
+          "call": {
+            "admissible_keys": 64,
+            "enforce_admissibility": false,
+            "fault": 3,
+            "hi": 2071088,
+            "input": {
+              "bytes": 367,
+              "path": "generated/ec1075/inputs/DTRI_reduced0_fault3.txt",
+              "sha256": "938553818c9d538c4315403dae205a3c6983e478fe096ed2bd5128c7443988ea"
+            },
+            "label": "DTRI_reduced0_fault3",
+            "laws_only": false,
+            "legal_keys": 1,
+            "lo": 2071024,
+            "machine": "DTRI",
+            "nominal_keys_covered": 64,
+            "output": {
+              "bytes": 3269,
+              "path": "generated/ec1075/outputs/DTRI_reduced0_fault3.json",
+              "sha256": "545b8c86afd6a2850aa7526d87eb0837d39bf55bcd90937c068dce248742b68e"
+            },
+            "seconds": 0.013695625006221235
+          },
+          "caught": true,
+          "fault": 3
+        }
+      ],
+      "hi": 2071088,
+      "j": 0,
+      "key": 2071038,
+      "lo": 2071024
+    },
+    {
+      "agrees": true,
+      "call": {
+        "admissible_keys": 64,
+        "enforce_admissibility": false,
+        "fault": 0,
+        "hi": 42511913,
+        "input": {
+          "bytes": 376,
+          "path": "generated/ec1075/inputs/DTRI_reduced1.txt",
+          "sha256": "6facf5e9805b8d8bc8ba60b18206c883309746e6bf4de90d92a0a2962017d220"
+        },
+        "label": "DTRI_reduced1",
+        "laws_only": false,
+        "legal_keys": 1,
+        "lo": 42511849,
+        "machine": "DTRI",
+        "nominal_keys_covered": 64,
+        "output": {
+          "bytes": 3319,
+          "path": "generated/ec1075/outputs/DTRI_reduced1.json",
+          "sha256": "82f432f3eebdd9c711fc34415779b13bc30ab86bdd8534cd9d910a6a7be7076d"
+        },
+        "seconds": 0.014734625001437962
+      },
+      "faults": [
+        {
+          "call": {
+            "admissible_keys": 64,
+            "enforce_admissibility": false,
+            "fault": 1,
+            "hi": 42511913,
+            "input": {
+              "bytes": 376,
+              "path": "generated/ec1075/inputs/DTRI_reduced1_fault1.txt",
+              "sha256": "6facf5e9805b8d8bc8ba60b18206c883309746e6bf4de90d92a0a2962017d220"
+            },
+            "label": "DTRI_reduced1_fault1",
+            "laws_only": false,
+            "legal_keys": 0,
+            "lo": 42511849,
+            "machine": "DTRI",
+            "nominal_keys_covered": 64,
+            "output": {
+              "bytes": 235,
+              "path": "generated/ec1075/outputs/DTRI_reduced1_fault1.json",
+              "sha256": "e9e1574d974a7880b99de30c1ea138a05e5d31ad1111fce827c438e6629d7032"
+            },
+            "seconds": 0.014784082974074408
+          },
+          "caught": true,
+          "fault": 1
+        },
+        {
+          "call": {
+            "admissible_keys": 64,
+            "enforce_admissibility": false,
+            "fault": 2,
+            "hi": 42511913,
+            "input": {
+              "bytes": 376,
+              "path": "generated/ec1075/inputs/DTRI_reduced1_fault2.txt",
+              "sha256": "6facf5e9805b8d8bc8ba60b18206c883309746e6bf4de90d92a0a2962017d220"
+            },
+            "label": "DTRI_reduced1_fault2",
+            "laws_only": false,
+            "legal_keys": 0,
+            "lo": 42511849,
+            "machine": "DTRI",
+            "nominal_keys_covered": 64,
+            "output": {
+              "bytes": 235,
+              "path": "generated/ec1075/outputs/DTRI_reduced1_fault2.json",
+              "sha256": "e9e1574d974a7880b99de30c1ea138a05e5d31ad1111fce827c438e6629d7032"
+            },
+            "seconds": 0.016751457995269448
+          },
+          "caught": true,
+          "fault": 2
+        },
+        {
+          "call": {
+            "admissible_keys": 64,
+            "enforce_admissibility": false,
+            "fault": 3,
+            "hi": 42511913,
+            "input": {
+              "bytes": 376,
+              "path": "generated/ec1075/inputs/DTRI_reduced1_fault3.txt",
+              "sha256": "6facf5e9805b8d8bc8ba60b18206c883309746e6bf4de90d92a0a2962017d220"
+            },
+            "label": "DTRI_reduced1_fault3",
+            "laws_only": false,
+            "legal_keys": 1,
+            "lo": 42511849,
+            "machine": "DTRI",
+            "nominal_keys_covered": 64,
+            "output": {
+              "bytes": 3249,
+              "path": "generated/ec1075/outputs/DTRI_reduced1_fault3.json",
+              "sha256": "c069f762fa21221aca04e1b209be23fba20109cdddbd4d74a762aae97eae5c9a"
+            },
+            "seconds": 0.017315917008090764
+          },
+          "caught": true,
+          "fault": 3
+        }
+      ],
+      "hi": 42511913,
+      "j": 1,
+      "key": 42511862,
+      "lo": 42511849
+    },
+    {
+      "agrees": true,
+      "call": {
+        "admissible_keys": 64,
+        "enforce_admissibility": false,
+        "fault": 0,
+        "hi": 18520297,
+        "input": {
+          "bytes": 380,
+          "path": "generated/ec1075/inputs/DTRI_reduced2.txt",
+          "sha256": "d9d02f1369d9522583e7fc2e7ffbc0918f06e99ecb350d9e4ae4cf6506be5ae7"
+        },
+        "label": "DTRI_reduced2",
+        "laws_only": false,
+        "legal_keys": 1,
+        "lo": 18520233,
+        "machine": "DTRI",
+        "nominal_keys_covered": 64,
+        "output": {
+          "bytes": 3339,
+          "path": "generated/ec1075/outputs/DTRI_reduced2.json",
+          "sha256": "8d1d85cccf7a0bdf55a1f57ae042c8dbde9a56065d435df657748703916fd217"
+        },
+        "seconds": 0.01533524997648783
+      },
+      "faults": [
+        {
+          "call": {
+            "admissible_keys": 64,
+            "enforce_admissibility": false,
+            "fault": 1,
+            "hi": 18520297,
+            "input": {
+              "bytes": 380,
+              "path": "generated/ec1075/inputs/DTRI_reduced2_fault1.txt",
+              "sha256": "d9d02f1369d9522583e7fc2e7ffbc0918f06e99ecb350d9e4ae4cf6506be5ae7"
+            },
+            "label": "DTRI_reduced2_fault1",
+            "laws_only": false,
+            "legal_keys": 0,
+            "lo": 18520233,
+            "machine": "DTRI",
+            "nominal_keys_covered": 64,
+            "output": {
+              "bytes": 235,
+              "path": "generated/ec1075/outputs/DTRI_reduced2_fault1.json",
+              "sha256": "e9e1574d974a7880b99de30c1ea138a05e5d31ad1111fce827c438e6629d7032"
+            },
+            "seconds": 0.017068874993128702
+          },
+          "caught": true,
+          "fault": 1
+        },
+        {
+          "call": {
+            "admissible_keys": 64,
+            "enforce_admissibility": false,
+            "fault": 2,
+            "hi": 18520297,
+            "input": {
+              "bytes": 380,
+              "path": "generated/ec1075/inputs/DTRI_reduced2_fault2.txt",
+              "sha256": "d9d02f1369d9522583e7fc2e7ffbc0918f06e99ecb350d9e4ae4cf6506be5ae7"
+            },
+            "label": "DTRI_reduced2_fault2",
+            "laws_only": false,
+            "legal_keys": 0,
+            "lo": 18520233,
+            "machine": "DTRI",
+            "nominal_keys_covered": 64,
+            "output": {
+              "bytes": 235,
+              "path": "generated/ec1075/outputs/DTRI_reduced2_fault2.json",
+              "sha256": "e9e1574d974a7880b99de30c1ea138a05e5d31ad1111fce827c438e6629d7032"
+            },
+            "seconds": 0.015844790992559865
+          },
+          "caught": true,
+          "fault": 2
+        },
+        {
+          "call": {
+            "admissible_keys": 64,
+            "enforce_admissibility": false,
+            "fault": 3,
+            "hi": 18520297,
+            "input": {
+              "bytes": 380,
+              "path": "generated/ec1075/inputs/DTRI_reduced2_fault3.txt",
+              "sha256": "d9d02f1369d9522583e7fc2e7ffbc0918f06e99ecb350d9e4ae4cf6506be5ae7"
+            },
+            "label": "DTRI_reduced2_fault3",
+            "laws_only": false,
+            "legal_keys": 1,
+            "lo": 18520233,
+            "machine": "DTRI",
+            "nominal_keys_covered": 64,
+            "output": {
+              "bytes": 3273,
+              "path": "generated/ec1075/outputs/DTRI_reduced2_fault3.json",
+              "sha256": "d0f4d2a99c8e900eef936746ee8fade6d1454c8ceb9a69a84283296befa58b5c"
+            },
+            "seconds": 0.01615262497216463
+          },
+          "caught": true,
+          "fault": 3
+        }
+      ],
+      "hi": 18520297,
+      "j": 2,
+      "key": 18520260,
+      "lo": 18520233
+    },
+    {
+      "agrees": true,
+      "call": {
+        "admissible_keys": 64,
+        "enforce_admissibility": false,
+        "fault": 0,
+        "hi": 45091672,
+        "input": {
+          "bytes": 369,
+          "path": "generated/ec1075/inputs/DTRI_reduced3.txt",
+          "sha256": "5761c03c1915884784c456ccbe1df2b25299d767abc13b9b6c2ca20da150343b"
+        },
+        "label": "DTRI_reduced3",
+        "laws_only": false,
+        "legal_keys": 1,
+        "lo": 45091608,
+        "machine": "DTRI",
+        "nominal_keys_covered": 64,
+        "output": {
+          "bytes": 3325,
+          "path": "generated/ec1075/outputs/DTRI_reduced3.json",
+          "sha256": "1ee1eb626e83b55b28bdd45bee92fa8c6b72cab833de444558eb71b777633290"
+        },
+        "seconds": 0.013070582994259894
+      },
+      "faults": [
+        {
+          "call": {
+            "admissible_keys": 64,
+            "enforce_admissibility": false,
+            "fault": 1,
+            "hi": 45091672,
+            "input": {
+              "bytes": 369,
+              "path": "generated/ec1075/inputs/DTRI_reduced3_fault1.txt",
+              "sha256": "5761c03c1915884784c456ccbe1df2b25299d767abc13b9b6c2ca20da150343b"
+            },
+            "label": "DTRI_reduced3_fault1",
+            "laws_only": false,
+            "legal_keys": 0,
+            "lo": 45091608,
+            "machine": "DTRI",
+            "nominal_keys_covered": 64,
+            "output": {
+              "bytes": 235,
+              "path": "generated/ec1075/outputs/DTRI_reduced3_fault1.json",
+              "sha256": "e9e1574d974a7880b99de30c1ea138a05e5d31ad1111fce827c438e6629d7032"
+            },
+            "seconds": 0.014689167001051828
+          },
+          "caught": true,
+          "fault": 1
+        },
+        {
+          "call": {
+            "admissible_keys": 64,
+            "enforce_admissibility": false,
+            "fault": 2,
+            "hi": 45091672,
+            "input": {
+              "bytes": 369,
+              "path": "generated/ec1075/inputs/DTRI_reduced3_fault2.txt",
+              "sha256": "5761c03c1915884784c456ccbe1df2b25299d767abc13b9b6c2ca20da150343b"
+            },
+            "label": "DTRI_reduced3_fault2",
+            "laws_only": false,
+            "legal_keys": 0,
+            "lo": 45091608,
+            "machine": "DTRI",
+            "nominal_keys_covered": 64,
+            "output": {
+              "bytes": 235,
+              "path": "generated/ec1075/outputs/DTRI_reduced3_fault2.json",
+              "sha256": "e9e1574d974a7880b99de30c1ea138a05e5d31ad1111fce827c438e6629d7032"
+            },
+            "seconds": 0.011650666012428701
+          },
+          "caught": true,
+          "fault": 2
+        },
+        {
+          "call": {
+            "admissible_keys": 64,
+            "enforce_admissibility": false,
+            "fault": 3,
+            "hi": 45091672,
+            "input": {
+              "bytes": 369,
+              "path": "generated/ec1075/inputs/DTRI_reduced3_fault3.txt",
+              "sha256": "5761c03c1915884784c456ccbe1df2b25299d767abc13b9b6c2ca20da150343b"
+            },
+            "label": "DTRI_reduced3_fault3",
+            "laws_only": false,
+            "legal_keys": 1,
+            "lo": 45091608,
+            "machine": "DTRI",
+            "nominal_keys_covered": 64,
+            "output": {
+              "bytes": 3257,
+              "path": "generated/ec1075/outputs/DTRI_reduced3_fault3.json",
+              "sha256": "310af07a98f23d6282f4da13de9e990984dabe04f6cb9ffca309ae47076bc808"
+            },
+            "seconds": 0.009571208007400855
+          },
+          "caught": true,
+          "fault": 3
+        }
+      ],
+      "hi": 45091672,
+      "j": 3,
+      "key": 45091658,
+      "lo": 45091608
+    }
+  ],
+  "supplied_key_roundtrip": {
+    "admissible_keys": 1,
+    "enforce_admissibility": false,
+    "fault": 0,
+    "hi": 6956918,
+    "input": {
+      "bytes": 2969,
+      "path": "generated/ec1075/inputs/DTRI_supplied_key.txt",
+      "sha256": "abec695a2fbfd6ae5be41da8de349268e7624082b8ffa95c2f489cd18c889756"
+    },
+    "label": "DTRI_supplied_key",
+    "laws_only": false,
+    "legal_keys": 1,
+    "lo": 6956917,
+    "machine": "DTRI",
+    "nominal_keys_covered": 1,
+    "output": {
+      "bytes": 24499,
+      "path": "generated/ec1075/outputs/DTRI_supplied_key.json",
+      "sha256": "4b11eae49cdfd8e98a5ebf553097e1674513cb1362a14e1b16acff7ac9ce9fa4"
+    },
+    "seconds": 0.016157457983354107
+  }
+}
