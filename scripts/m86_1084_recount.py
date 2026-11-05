@@ -78,8 +78,9 @@ def graph_recount():
  rows=[];certificates=residuals=0
  for p in sorted(R.glob('*_GRADE1084.json')):
   if p.name.startswith('FILLER_'):continue
-  gr=read(p);m=gr['model'];phase=gr['phase'];inp=R/f'{m}_{phase}_INPUT_SEAL1084.json';outp=R/f'{m}_{phase}_OUTPUT_SEAL1084.json';ins=read(inp);outs=read(outp)['calls'];passes=0
+  gr=read(p);m=gr['model'];phase=gr['phase'];inp=R/f'{m}_{phase}_INPUT_SEAL1084.json';outp=R/f'{m}_{phase}_OUTPUT_SEAL1084.json';assert pin(inp)==gr['input_seal']and pin(outp)==gr['output_seal'];ins=read(inp);outs=read(outp)['calls'];passes=0
   for e,old in zip(ins['cases'],gr['rows']):
+   assert all(sha(ROOT/e[k]['path'])==e[k]['sha256']for k in ['plant','answer','null','certificate'])
    ans=read(ROOT/e['answer']['path']);ct=read(ROOT/e['plant']['path'])['ciphertext'];pc=next(z for z in outs if z['i']==e['i']and z['kind']=='plant');nc=next(z for z in outs if z['i']==e['i']and z['kind']=='null');o=read(ROOT/pc['call']['output']['path']);no=read(ROOT/nc['call']['output']['path']);selected=read(ROOT/pc['selection']['path'])['selected'];ws=o['witnesses'];expected=min(ws,key=lambda w:(-scalar(w),w['text'],w['key'],w['naming']))if ws and o['status']=='COMPLETE'else None;assert expected==selected
    if selected:assert read(ROOT/pc['selection']['path'])['score']==scalar(selected)
    truth=ans['plaintext'];assert forward(m,ans['key'],truth,ans['naming'])==ct;witnesses+=1;characters+=1027;texts={tuple(map(tuple,w['text']))for w in ws};true=tuple(map(tuple,truth))in texts;cor=sum(a==b for r,s in zip(truth,selected['text'])for a,b in zip(r,s))if selected else 0;sr=bool(selected)and forward(m,selected['key'],selected['text'],selected['naming'])==ct;cert=o['status']=='COMPLETE'and true and sr;success=cert and cor>=1007 and(len(texts)!=1 or cor==1027)and e['facts']['pass'];rank=1+sum(scalar(w)>scalar(dict(text=truth))for w in ws)if o['status']=='COMPLETE'and true else None;diff=[dict(body=i,offset=j,truth=a,selected=b)for i,(r,s)in enumerate(zip(truth,selected['text']))for j,(a,b)in enumerate(zip(r,s))if a!=b]if selected else[];assert old['success']==success and old['correct']==cor and old['true_class_rank']==rank;assert old['residuals']==(diff if cert else[]);residuals+=len(diff);assert old['null_silent']==(no['status']=='COMPLETE'and not no['witnesses']);passes+=success
@@ -90,7 +91,13 @@ def graph_recount():
  eye=[]
  for p in sorted(R.glob('*_EYE_ACCESS1084.json')):
   if p.name.startswith('FILLER_'):continue
-  z=read(p);assert z['parent_calls']in[0,1];m=p.name.split('_')[0];result=read(R/f'{m}_EYE1084.json');eye.append(dict(model=m,parent_calls=z['parent_calls'],verdict=result['verdict'],classes=result['classes']))
+  z=read(p);assert z['parent_calls']in[0,1];m=p.name.split('_')[0];result=read(R/f'{m}_EYE1084.json');null_inputs=read(R/f'{m}_EYE_NULL_INPUT_SEAL1084.json')['nulls'];null_outputs=read(R/f'{m}_EYE_NULL_OUTPUT_SEAL1084.json')['calls'];assert len(null_inputs)==len(null_outputs)==4
+  # This is a property audit of the already sealed parent, not a second census.
+  parent=read(G/f'inputs/eye_{m}.json')['ciphertext']
+  for ni,no in zip(null_inputs,null_outputs):
+   child=read(ROOT/ni['input']['path'])['ciphertext'];cert=read(ROOT/ni['certificate']['path']);out=read(ROOT/no['call']['output']['path']);assert no['empty']and out['status']=='COMPLETE'and not out['witnesses'];assert all(collections.Counter(a)==collections.Counter(b)for a,b in zip(parent,child));assert pattern(sum(parent,[]))!=pattern(sum(child,[]));assert structural(child)['forks']==36 and structural(child)['mask49']and structural(child)['doubles']==0
+   assert all(parent[b][t]==child[b][t]for b,ts in enumerate(cert['fixed_positions'])for t in ts);assert all(pattern(child[h['i']][h['s']:h['t']])==pattern(child[h['j']][h['u']:h['v']])for h in cert['detected_blocks']);assert len(cert['detected_blocks'])==18
+  eye.append(dict(model=m,parent_calls=z['parent_calls'],verdict=result['verdict'],classes=result['classes'],null_certificates_rechecked=4))
  return dict(calls=len(calls),statuses=dict(counts),witnesses=witnesses,reencrypted_characters=characters,grades=rows,residual_coordinates=residuals,parent_null_certificates=certificates,reset_conflicts=83*certificates,eye=eye,controls_oracles=len(controls['reduced']),semantic_faults=controls['semantic_faults'])
 def replay():
  from m86_1084_source import source_join
@@ -126,11 +133,15 @@ def filler_recount():
  for p in sorted(R.glob('FILLER_*_GRADE1084.json')):
   gr=read(p);m=gr['model'];phase=gr['phase'];ip=R/f'FILLER_{m}_{phase}_INPUT_SEAL1084.json';op=R/f'FILLER_{m}_{phase}_OUTPUT_SEAL1084.json';passes=0
   for e,row in zip(read(ip)['entries'],gr['rows']):
+   assert all(sha(ROOT/e[k]['path'])==e[k]['sha256']for k in ['input','answer','null','certificate'])
    eq=read(ROOT/row['equivalence']['path']);ans=eq['planted'];ct=read(ROOT/e['input']['path'])['ciphertext'];assert [[ans['naming'][y]for y in r]for r in ns['physical'](m,ans['key'],ans['plaintext'])]==ct;witnesses+=1;characters+=1027
    pt=eq['selected_plaintext'];cor=sum(a==b for r,s in zip(ans['plaintext'],pt)for a,b in zip(r,s))if pt else 0;assert cor==row['correct'];assert row['facts']==e['facts']and e['facts']['pass'];passed=row['status']=='CERTIFIED_TOPK'and cor>=1007 and row['null_empty']and row['parent_absent'];assert row['success']==passed;passes+=passed
    if pt:assert audit['literal'](m,ct,eq['selected']['solution'],27,83,list(range(27)))==pt
   assert gr['successes']==passes and gr['passed']==(passes>=3 and all(z['null_empty']and z['parent_absent']for z in gr['rows']));rows.append(dict(model=m,phase=phase,successes=passes,seal_ancestor_commits=seal_order(ip,op,p)))
- return dict(calls=len(calls),statuses=dict(collections.Counter(c['status']for c in calls)),witnesses=witnesses,reencrypted_characters=characters,grades=rows)
+ eyes=[]
+ for p in sorted(R.glob('FILLER_*_EYE_ACCESS1084.json')):
+  m=p.name.split('_')[1];access=read(p);assert access['parent_calls']in[0,1];nulls=read(R/f'FILLER_{m}_EYE_NULL_OUTPUT_SEAL1084.json')['rows'];assert len(nulls)==4 and all(z['call']['status']=='EMPTY'for z in nulls);assert all(read(ROOT/z['certificate']['path'])['all_original_isomorphs_preserved']for z in nulls);eyes.append(dict(model=m,parent_calls=access['parent_calls'],nulls_empty=4))
+ return dict(calls=len(calls),statuses=dict(collections.Counter(c['status']for c in calls)),witnesses=witnesses,reencrypted_characters=characters,grades=rows,eye=eyes)
 def filler_replay():
  from m86_1084_filler import context,FG
  ns=context();rows=[]
@@ -145,6 +156,6 @@ def filler_replay():
    sig=list(range(83));random.Random(1084800000+10000*mi+1000*gate+i).shuffle(sig);ct=[[sig[y]for y in r]for r in rank];child,cert=ns['make_null'](ct,1084900000+10000*mi+1000*gate+i);assert read(ROOT/e['input']['path'])==dict(ciphertext=ct);assert read(ROOT/e['answer']['path'])==dict(key=key,naming=sig,plaintext=pt,source=prov);assert read(ROOT/e['null']['path'])==dict(ciphertext=child);oldcert=read(ROOT/e['certificate']['path']);assert all(oldcert[k]==v for k,v in cert.items());rows.append(dict(model=m,phase=phase,case=i,book=e['book'],fact_draws=len(e['draws']),artifacts=3,exact=True))
  return rows
 def main():
- clock('stage5_recount_before');graph=graph_recount();fill=filler_recount()if(R/'FILLER_FREEZE1084.json').exists()else{};write(R/'RECOUNT1084.json',dict(status='PASS',graph=graph,filler=fill,scope='Independent explicit port ordering and literal list chart forward execution of every returned witness and planted answer. Scalar selectors, null conflicts, residuals, grades, seals and single-use Eye records checked. No Eye solver rerun, empty Eye input not reopened.'))
+ clock('stage5_recount_before');graph=graph_recount();fill=filler_recount()if(R/'FILLER_FREEZE1084.json').exists()else{};write(R/'RECOUNT1084.json',dict(status='PASS',graph=graph,filler=fill,scope='Independent explicit port ordering and literal list chart forward execution of every returned witness and planted answer. Scalar selectors, null conflicts, residuals, grades, seals and single-use Eye records checked. Sealed graph Eye packets used only to verify null invariants; no Eye solver rerun or new setting.'))
  clock('stage5_recount_complete',graph_witnesses=graph['witnesses'],graph_characters=graph['reencrypted_characters']);checks=replay();fchecks=filler_replay()if fill else[];write(R/'SEED_REPLAY1084.json',dict(status='PASS',graph=checks,filler=fchecks,plants=len(checks)+len(fchecks),artifact_checks=4*len(checks)+3*len(fchecks),fresh_synthetic_only=True,no_eye_run=True));clock('stage5_seed_replay_complete',plants=len(checks)+len(fchecks));checkpoint('recount every witness null grade seal and replay frozen synthetic seeds')
 if __name__=='__main__':main()
