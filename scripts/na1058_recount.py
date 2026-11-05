@@ -102,6 +102,68 @@ def certify(hits,certificate,commutator=False):
         a,b,c,d=certificate['word'];assert c==(a^1) and d==(b^1)
     return dict(word=certificate['word'],fixed=fixed,moved=moved,arrows=arrows)
 
+def merged_geometry(hits):
+    # Interval connected components, independently of the primary sorted fold.
+    remaining=set(range(len(hits)));out=[];conflicts=[]
+    while remaining:
+        seed=min(remaining);component={seed};queue=[seed];remaining.remove(seed)
+        for i in queue:
+            a=hits[i]
+            for j in sorted(remaining):
+                b=hits[j]
+                if (a['i'],a['j'],a['d'])==(b['i'],b['j'],b['d']) and max(a['s'],b['s'])<=min(a['t'],b['t']):
+                    component.add(j);queue.append(j)
+            remaining-=component
+        group=[hits[i] for i in sorted(component)];first=group[0];lo=min(h['s'] for h in group);hi=max(h['t'] for h in group)
+        out.append(dict(first,s=lo,t=hi,u=lo+first['d'],v=hi+first['d'],n=hi-lo))
+        arrows=set(tuple(p) for h in group for p in h['arrows'])
+        forward=collections.defaultdict(set);inverse=collections.defaultdict(set)
+        for a,b in arrows:forward[a].add(b);inverse[b].add(a)
+        bad_in={str(a):sorted(bs) for a,bs in forward.items() if len(bs)>1}
+        bad_out={str(b):sorted(as_) for b,as_ in inverse.items() if len(as_)>1}
+        if bad_in or bad_out:conflicts.append(dict(members=sorted(component),pair=[first['i'],first['j']],offset=first['d'],domain_conflicts=bad_in,range_conflicts=bad_out))
+    return dict(windows=len(out),closures=cycle_count(out),inconsistent_unions=conflicts,
+                warning='These are coordinate-union closures, not valid merged partial permutations. No conflicting arrow is overwritten for a group claim.')
+
+def affine_pair_witness(hits):
+    for i,j in itertools.combinations(range(len(hits)),2):
+        f=dict(hits[i]['arrows']);g=dict(hits[j]['arrows'])
+        shared=sorted(f.keys()&g.keys());same=[a for a in shared if f[a]==g[a]];different=[a for a in shared if f[a]!=g[a]]
+        if len(same)>=2 and different:
+            a=different[0]
+            return dict(maps=[i,j],agreement_arrows=[[x,f[x]] for x in same],
+                        disagreement=[a,f[a],g[a]],
+                        proof='Two affine permutations agreeing at two distinct inputs are identical: their affine difference has two roots. The unequal output at the third input contradicts this under every global labelling. This is a shorter post-measurement rendering of the frozen short-word test, not a new selected significance endpoint.')
+    return None
+
+def independent_word_counts(hits,saved):
+    # Dynamic counting of identical partial actions, rather than the native word DFS.
+    generators=[]
+    for h in hits:
+        generators.append(dict(h['arrows']));generators.append({b:a for a,b in h['arrows']})
+    states={tuple((i,i) for i in range(83)):1};visits=[];bad=0;state_sizes=[]
+    for depth in range(1,5):
+        next_states=collections.Counter()
+        for pairs,multiplicity in states.items():
+            if len(pairs)<3:continue
+            for g in generators:
+                action=tuple((a,g[b]) for a,b in pairs if b in g)
+                next_states[action]+=multiplicity
+        states=next_states;visits.append(sum(states.values()));state_sizes.append(len(states))
+        for pairs,multiplicity in states.items():
+            if sum(a==b for a,b in pairs)>=2 and any(a!=b for a,b in pairs):bad+=multiplicity
+    comm=0
+    for a,b in itertools.product(range(len(generators)),repeat=2):
+        image={x:x for x in range(83)}
+        for j in [a,b,a^1,b^1]:
+            image={x:generators[j][y] for x,y in image.items() if y in generators[j]}
+        comm+=any(x==y for x,y in image.items()) and any(x!=y for x,y in image.items())
+    assert visits==saved['words_visited_by_length']
+    assert bad==saved['two_fixed_moved_words']
+    assert comm==saved['fixed_moved_commutators']
+    return dict(words_visited_by_length=visits,two_fixed_moved_words=bad,
+                fixed_moved_commutators=comm,distinct_partial_actions_by_depth=state_sizes)
+
 def main():
     clock('closeout_independent_recount_start')
     inputs=read(R/'MAPS1058.json');measure=read(R/'INVARIANTS1058.json')
@@ -133,8 +195,19 @@ def main():
         assert not any(a==b for row in child for a,b in zip(row,row[1:]))
         for h in inputs:
             assert all(child[h['i']][h['s']+t]==p[cached[h['i']][h['s']+t]] and child[h['j']][h['u']+t]==p[cached[h['j']][h['u']+t]] for t in range(h['n']))
+    geometry=merged_geometry(inputs)
+    assert geometry['windows']==len(measure['merged_passages'])==12
+    historical=read(ROOT/'results/near_copy_source_20261031/EYE_RECOUNT.json')
+    assert geometry['closures']['total']==historical['closures_m']['total']==7
+    assert len(geometry['inconsistent_unions'])==len(measure['merged_conflicts'])==3
+    word_counts=independent_word_counts(inputs,measure['words'])
+    for z in nulls:
+        for field in ['words_visited_by_length','two_fixed_moved_words','fixed_moved_commutators']:
+            assert z['words'][field]==word_counts[field]
     write(R/'RECOUNT1058.json',dict(status='PASS',implementation=pin(Path(__file__)),rows=rows,
         obstruction_certificates=certificates,adjacent_doubles=len(double_positions),labels=83,
+        merged_coordinate_geometry=geometry,affine_pair_witness=affine_pair_witness(inputs),
+        independently_counted_words=word_counts,null_word_counts_equal_by_certified_common_conjugation=True,
         recovery_witnesses_emitted=0,reencrypted_recovery_witnesses=0,eye_source_reopened=False,
         scope='Independent graph BFS, weak-component path classification, all-root orientation-deduplicated interval cycles, scalar map compositions, and label-by-label proof-certificate replay. No call/import of the primary invariant functions. Cached Stage1 projection only.'))
     clock('closeout_independent_recount_complete',rows=len(rows),certificates=len(certificates))
