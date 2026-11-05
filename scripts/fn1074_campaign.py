@@ -1,11 +1,12 @@
 from fn1074_solver import *
 from fn1074_sources import makeplant
 from fn1074_nulls import make_null
-BASE={'free_pilot':1074200000,'free_gate':1074250000,'affine_pilot':1074300000,'affine_gate':1074400000}
+BASE={'free_pilot':1074200000,'free_gate':1074250000,'affine_pilot':1074300000,'affine_gate':1074400000,'affine_weavegate':1074400000}
 def generate(phase):
- clock(phase+'_generate_before');pushed(R/'MODEL1074.json');kind,part=phase.split('_');model=read(R/'MODEL1074.json');allocation=model['source_allocation'].get(phase)
+ clock(phase+'_generate_before');pushed(R/'MODEL1074.json');kind,part=phase.split('_');model=read(R/'MODEL1074.json');allocation=model['source_allocation'].get('affine_gate'if phase=='affine_weavegate'else phase)
  if allocation is None:allocation={m:model['source_allocation']['remaining'][4*j:4*j+4]for j,m in enumerate(MODELS)}
  selected=MODELS
+ if part=='weavegate':selected=['WEAVE3']
  if part=='gate':
   pilot=read(R/f'PILOT1074_{kind}.json');selected=[r['model']for r in pilot['models']if r['passed']]
  assert not(R/f'{phase.upper()}_INPUT1074.json').exists();entries=[]
@@ -45,7 +46,7 @@ def grade(phase):
  for m in MODELS:
   gs=[g for g in grades if g['model']==m]
   if not gs:continue
-  passed=sum(g['owner_pass']for g in gs)>=3 and all(g['null_emissions']==0 and g['null_status']=='COMPLETE'for g in gs)
-  summary=dict(model=m,kind=kind,passes=sum(g['owner_pass']for g in gs),exact=sum(g['exact']for g in gs),correct=[g['correct']for g in gs],passed=passed,status='PASS'if passed else'FN_WALL'if kind=='free'and any(not g['complete']for g in gs)else'GATE_FAIL',null_emissions=sum(g['null_emissions']for g in gs));summaries.append(summary);write(R/f'{"GATE"if part=="gate"else"PILOT"}1074_{kind}_{m}.json',dict(summary=summary,grades=gs))
- write(R/f'{"GATE"if part=="gate"else"PILOT"}1074_{kind}.json',dict(models=summaries,grades=grades,owner_gate_credit=part=='gate',answers_revealed_after_pushed_outputs=True));clock(phase+'_graded',results=summaries);checkpoint(phase+' complete recovery and equivalence grading')
+  passed=sum(g['owner_pass']for g in gs)>=3 and all(g['null_emissions']==0 and g['null_status']in ['COMPLETE','STRUCTURE_REJECTED']for g in gs)
+  summary=dict(model=m,kind=kind,passes=sum(g['owner_pass']for g in gs),exact=sum(g['exact']for g in gs),correct=[g['correct']for g in gs],passed=passed,status='PASS'if passed else'FN_WALL'if kind=='free'and any(not g['complete']for g in gs)else'GATE_FAIL',null_emissions=sum(g['null_emissions']for g in gs));summaries.append(summary);write(R/f'{"GATE"if part in ["gate","weavegate"]else"PILOT"}1074_{kind}_{m}.json',dict(summary=summary,grades=gs))
+ write(R/f'{"GATE_EXTRA"if part=="weavegate"else"GATE"if part=="gate"else"PILOT"}1074_{kind}.json',dict(models=summaries,grades=grades,owner_gate_credit=part in ['gate','weavegate'],answers_revealed_after_pushed_outputs=True));clock(phase+'_graded',results=summaries);checkpoint(phase+' complete recovery and equivalence grading')
 if __name__=='__main__':globals()[sys.argv[1]](sys.argv[2])

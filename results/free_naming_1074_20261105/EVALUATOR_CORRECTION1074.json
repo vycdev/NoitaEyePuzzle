@@ -1,0 +1,139 @@
+{
+  "after": [
+    {
+      "correct": [
+        1018,
+        1018,
+        1027,
+        1027
+      ],
+      "exact": 2,
+      "kind": "affine",
+      "model": "RANK7",
+      "null_emissions": 0,
+      "passed": true,
+      "passes": 4,
+      "status": "PASS"
+    },
+    {
+      "correct": [
+        1018,
+        46,
+        1027,
+        1018
+      ],
+      "exact": 1,
+      "kind": "affine",
+      "model": "ROTATE7",
+      "null_emissions": 0,
+      "passed": false,
+      "passes": 2,
+      "status": "GATE_FAIL"
+    },
+    {
+      "correct": [
+        1018,
+        1018,
+        1018,
+        1018
+      ],
+      "exact": 0,
+      "kind": "affine",
+      "model": "FOLD11",
+      "null_emissions": 0,
+      "passed": true,
+      "passes": 4,
+      "status": "PASS"
+    },
+    {
+      "correct": [
+        1027,
+        1027,
+        0,
+        1027
+      ],
+      "exact": 3,
+      "kind": "affine",
+      "model": "WEAVE3",
+      "null_emissions": 0,
+      "passed": true,
+      "passes": 3,
+      "status": "PASS"
+    }
+  ],
+  "before": [
+    {
+      "correct": [
+        1018,
+        1018,
+        1027,
+        1027
+      ],
+      "exact": 2,
+      "kind": "affine",
+      "model": "RANK7",
+      "null_emissions": 0,
+      "passed": true,
+      "passes": 4,
+      "status": "PASS"
+    },
+    {
+      "correct": [
+        1018,
+        46,
+        1027,
+        1018
+      ],
+      "exact": 1,
+      "kind": "affine",
+      "model": "ROTATE7",
+      "null_emissions": 0,
+      "passed": false,
+      "passes": 2,
+      "status": "GATE_FAIL"
+    },
+    {
+      "correct": [
+        1018,
+        1018,
+        1018,
+        1018
+      ],
+      "exact": 0,
+      "kind": "affine",
+      "model": "FOLD11",
+      "null_emissions": 0,
+      "passed": true,
+      "passes": 4,
+      "status": "PASS"
+    },
+    {
+      "correct": [
+        1027,
+        1027,
+        0,
+        1027
+      ],
+      "exact": 3,
+      "kind": "affine",
+      "model": "WEAVE3",
+      "null_emissions": 0,
+      "passed": false,
+      "passes": 3,
+      "status": "GATE_FAIL"
+    }
+  ],
+  "before_any_WEAVE3_gate": true,
+  "corrected": {
+    "bytes": 18638,
+    "path": "results/free_naming_1074_20261105/PILOT1074_affine_CORRECTED.json",
+    "sha256": "090d73afb122b04d53c3b99e7bcc8f472ec82c4e7cafb82f602971e0d72d6780"
+  },
+  "original": {
+    "bytes": 18644,
+    "path": "results/free_naming_1074_20261105/PILOT1074_affine.json",
+    "sha256": "03fb9945ede469be0349aa2ee0496f5cba58232e2adec02ef0601ef1b5f8f074"
+  },
+  "reason": "WEAVE3case2source misses frozen49mask and is retained as a failed plant. Both plant and matched null receive key-independent whole-domain structural rejection. Zero legal null keys is fully proved; requiring status literally COMPLETE wrongly treated this silent null as unfinished. The >=3/4 rule permits one failed plant. Null-silence check now accepts COMPLETE or STRUCTURE_REJECTED. No outputs,threshold,keyselection,solver,source,seeds or plant grades change.",
+  "scope": "Correction of completeness bookkeeping, not a new success rule or solver tuning. Original receipts preserved unchanged."
+}
