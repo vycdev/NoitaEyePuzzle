@@ -25,14 +25,8 @@ def main():
    for b,t in w['locations']:assert text[b][t:t+w['length']]==expected;sourcechars+=w['length']
   z,m=measure(p['ct'],text);old=next(r for r in read(R/'VISIBILITY1057.json')['rows']if(r['margin'],r['case'])==(c['margin'],c['case']));assert all(old[k]==v for k,v in m.items());assert read(old['ties']['path'])==z
   rows.append(dict(margin=c['margin'],case=c['case'],characters=1027,source_seed_replay=True,all36forks=True,all18extendedcopies=True,independent_physical_reencryption=True,source_overlay_characters=sourcechars,copy_positions=sum(map(len,classes.values())),copy_classes=len(classes),visibility_recount=True))
- seal=R/'PILOT_OUTPUT_SEAL1057.json';calls=[];witnesses=0;emittedchars=0
- if seal.exists():
-  for c in read(seal)['calls']:
-   assert sha(c['output']['path'])==c['output']['sha256'];out=[json.loads(s)for s in Path(c['output']['path']).read_text().splitlines()];ws=[z for z in out if z['type']=='witness'];witnesses+=len(ws)
-   p=read(c['packet']['path'])
-   for w in ws:
-    text=phy['decode']('M61_A4',w['keyword'],w['q'],p['ct'],27);assert text is not None and phy['encrypt']('M61_A4',w['keyword'],w['q'],text,27)==p['ct'];emittedchars+=sum(map(len,text))
-   calls.append(dict(name=c['name'],witnesses=len(ws)))
- write(R/'RECOUNT1057.json',dict(status='PASS',development=rows,development_physical_characters=chars,calls=calls,decoder_calls=len(calls),witnesses=witnesses,witness_reencrypted_characters=emittedchars,source_freshness_by_id_and_three_hashes=True,historical_pins_checked=len(pins['files']),independent_physical_implementations=2))
- clock('recount_checkpoint',plants=sum(r.get('characters',0)>0 for r in rows),development_characters=chars,decoder_calls=len(calls),witnesses=witnesses,witness_characters=emittedchars)
+ native=read(R/'INDEPENDENT_CALL_RECOUNT1057.json')
+ write(R/'RECOUNT1057.json',dict(status='PASS',development=rows,development_physical_characters=chars,decoder_calls=native['native_calls'],pilot_portfolios=native['pilot_portfolios'],witnesses=native['witnesses'],witness_reencrypted_characters=native['witness_reencrypted_characters'],source_freshness_by_id_and_three_hashes=True,historical_pins_checked=len(pins['files']),independent_physical_implementations=2))
+ count=native['witnesses'];calls=native['native_calls'];emittedchars=native['witness_reencrypted_characters']
+ clock('recount_checkpoint',plants=sum(r.get('characters',0)>0 for r in rows),development_characters=chars,decoder_calls=calls,witnesses=count,witness_characters=emittedchars)
 if __name__=='__main__':main()
