@@ -1,0 +1,62 @@
+{
+  "books": [
+    56600,
+    56601,
+    56600,
+    56601
+  ],
+  "cap_seconds": 30,
+  "configurations": [
+    "PAIREJECT",
+    "GUSSET",
+    "PAIRDIFF",
+    "RUNSUM",
+    "A4"
+  ],
+  "eye_payload_read": false,
+  "implementations": [
+    {
+      "bytes": 2336,
+      "path": "/Users/vycdev/code/NoitaEyePuzzle/scripts/m78_1038_models.py",
+      "sha256": "49682af55199113437bc3c2a8e5340a1e9acf3af6ef34b28c381f91f1b80056c"
+    },
+    {
+      "bytes": 4136,
+      "path": "/Users/vycdev/code/NoitaEyePuzzle/scripts/m78_1038_physical.py",
+      "sha256": "dceeea55d9a34fe84d4115f149ed139c2ef691b808fcdca1de583f5d0ee29604"
+    },
+    {
+      "bytes": 1171,
+      "path": "/Users/vycdev/code/NoitaEyePuzzle/scripts/m78_1038_sources.py",
+      "sha256": "66e41a94846dd92281cf57db9e94e743f0ac044009b75738d46dd3c38273e5f7"
+    },
+    {
+      "bytes": 448,
+      "path": "/Users/vycdev/code/NoitaEyePuzzle/scripts/m78_1038_nulls.py",
+      "sha256": "0bfb3c21874e34afdd0f61517f5b6959a5259a3ed09481087c469b94606be4c8"
+    },
+    {
+      "bytes": 6528,
+      "path": "/Users/vycdev/code/NoitaEyePuzzle/scripts/m78_1038_pilot.py",
+      "sha256": "1be8c18493f879466d14eed22bd1a346ec5b834750fb85f7ba4b2d5babaa6e8f"
+    }
+  ],
+  "key_seeds": "1038210000+100*model_index+j",
+  "low_power_rule": "ownnull survival>4/16 marksLOW_POWER; no Stage4 decode for it.",
+  "models": [
+    "PAIREJECT",
+    "GUSSET",
+    "PAIRDIFF",
+    "RUNSUM"
+  ],
+  "null_law": "Exactly pinned1030law, no fallback, weakened invariants or redraw.",
+  "null_seeds": "1038220000+100*model_index+4*j+i,i=0..3",
+  "nulls_per_parent": 4,
+  "owner_gate_credit": 0,
+  "parents_per_candidate": 4,
+  "pass_rule": "owntrue root survives>=3/4 AND (median wholewrongconfiguration killfraction>=0.8 OR nullsurvival<=4/16). Wrong configurations are the other3kept plus rawA4; each has its complete729rootdomain. Unresolved alive, never killed.",
+  "separation": "Inputs and answer files separate; all root outputs sealed before answer-file grading. One executor and shared filesystem, procedural separation only.",
+  "source": "Unchanged1023 joined public-book windows with36openingforks/18sourcecopy constraints. Recoding is applied after source construction; no fullciphertext-mask claim.",
+  "source_seeds": "1038200000+100*model_index+j",
+  "status": "FROZEN_BEFORE_PLANTS"
+}

@@ -1,0 +1,45 @@
+{
+  "eye_payload_read": false,
+  "full_key_seed": "1038120000+100*model_index+i",
+  "full_source_seed": "1038110000+100*model_index+i",
+  "full_truths_per_candidate": 4,
+  "models": [
+    "PAIREJECT",
+    "GUSSET",
+    "PAIRDIFF",
+    "RUNSUM"
+  ],
+  "recoding_faults": [
+    "other_recurrence",
+    "primer_one",
+    "no_body_reset"
+  ],
+  "sensitive_fault_rule": "Enumerate all12frozen tiny fixtures under a fault; choose first whose complete brute root set differs. Require>=2sensitive faults for each table path and>=2for each recoding path. Insensitive faults are disclosed and uncredited.",
+  "status": "FROZEN_BEFORE_CONTROL_PLANTS",
+  "table_faults": {
+    "GUSSET": [
+      "wrong_fold",
+      "inverse_pull",
+      "identity_zero",
+      "swapped_letters"
+    ],
+    "PAIRDIFF": [
+      "inverse_pull",
+      "identity_zero",
+      "swapped_letters"
+    ],
+    "PAIREJECT": [
+      "wrong_transport",
+      "inverse_pull",
+      "identity_zero",
+      "swapped_letters"
+    ],
+    "RUNSUM": [
+      "inverse_pull",
+      "identity_zero",
+      "swapped_letters"
+    ]
+  },
+  "tiny_seed": "1038100000+100*model_index+i",
+  "tiny_sets_per_candidate": 12
+}
