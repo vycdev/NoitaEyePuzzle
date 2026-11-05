@@ -24,6 +24,29 @@ def fold_pending(ledger):
         folds.append(dict(path=rel,bytes=len(raw),sha256=hashlib.sha256(raw).hexdigest(),git_blob=blob or None,source_head=subprocess.check_output(['git','rev-parse','HEAD'],cwd=ROOT,text=True).strip(),link_policy='Relative Markdown links rebased from notes/pending to notes; received status and limitations preserved.'))
         p.unlink()
     return ledger,folds
+def fold_more():
+    """Fold a handoff that arrived during final Git publication."""
+    clock('close_late_handoff_before')
+    lp=ROOT/'notes/IDEAS.md';ledger,added=fold_pending(lp.read_text());assert added
+    lp.write_text(ledger);receipt=read(R/'LEDGER_FOLD1038.json');receipt['folded']+=added;receipt['count']=len(receipt['folded']);receipt['late_close_utc']=dt.datetime.now(dt.timezone.utc).isoformat();receipt['origin_head']=subprocess.check_output(['git','rev-parse','origin/main'],cwd=ROOT,text=True).strip();write(R/'LEDGER_FOLD1038.json',receipt)
+    data=read(ROOT/'data/research-map.json');node=next(n for n in data['nodes']if n['id']=='short-rule-free-naming-crib');brief=[];links=[]
+    for f in added:
+        text=subprocess.check_output(['git','cat-file','blob',f['git_blob']],cwd=ROOT).decode()
+        summary=next((p.replace('\n',' ').strip()for p in text.split('\n\n')if p.strip()and not p.lstrip().startswith(('#','|'))),'')
+        brief.append(summary);node['observed']+=' Folded '+f['path']+': '+summary
+        for target in re.findall(r'(?:notes/)?[A-Z][A-Z0-9_]+_2026\d+\.md',text):
+            path=target if target.startswith('notes/')else'notes/'+target
+            if(ROOT/path).is_file()and path not in links:links.append(path)
+    for path in links:
+        if not any(e['path']==path for e in node['evidence']):node['evidence'].append(dict(label='Folded lane completion '+Path(path).stem,path=path))
+    node['limits']+=' Received1037verdictPARTIAL: dependent1035Eyeoutputs should be held pending replay resolution; its4/4fresh synthetic gate does not erase2/4historical replay.'
+    data['history'].insert(0,dict(date='2026-11-05',summary='Step1038close folds late handoff: '+' '.join(brief)));write(ROOT/'data/research-map.json',data)
+    p=ROOT/'README.md';s=p.read_text();extra=' '.join(brief)+' '+' '.join(f'[Related lane report]({v}).'for v in links)
+    p.write_text(s.replace('\nNEXT:','\n'+extra+'\n\nNEXT:'))
+    p=ROOT/'notes/MARATHON78_20261105.md';s=p.read_text();s=re.sub(r'Lane 1 folds \*\*[^*]+\*\*','Lane 1 folds **'+str(receipt['count'])+' pending handoffs**',s)
+    extra='A second handoff arrived during the final push/rebase and was folded before completion. '+' '.join(brief)
+    p.write_text(s.replace('\nAdministrative corrections:', '\n'+extra+'\n\nAdministrative corrections:'))
+    clock('close_late_handoff_complete',added=len(added),total=receipt['count'])
 def main():
     clock('close_report_before')
     c=read(R/'CENSUS1038.json');pilot=read(R/'PILOT1038.json');ctrl=read(R/'CONTROLS1038.json');rr=read(R/'RECOUNT1038.json');res=read(R/'RESERVATIONS1038.json');proposal=read(R/'PROPOSALS1038.json');pub=read(R/'PROTOCOL_PUBLICATION1038.json')
@@ -155,4 +178,4 @@ Details: [report](notes/MARATHON78_20261105.md), [proposals](results/marathon78_
 NEXT: {NEXT}
 '''))
     clock('close_report_complete',pending_folded=len(folds),proposal_rows=12)
-if __name__=='__main__':main()
+if __name__=='__main__':fold_more()if len(sys.argv)>1 and sys.argv[1]=='fold-more'else main()

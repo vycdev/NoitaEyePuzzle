@@ -1,7 +1,7 @@
 from m78_1038_common import *
 stage=sys.argv[1];clock('checkpoint_before',checkpoint=stage)
 paths=[str(p.relative_to(ROOT))for p in(ROOT/'scripts').glob('m78_1038_*')if p.is_file()]+['results/marathon78_1038_20261105']
-if stage=='close':paths+=['notes/MARATHON78_20261105.md','notes/IDEAS.md','data/research-map.json','research-map.html','README.md','notes/pending']
+if stage.startswith('close'):paths+=['notes/MARATHON78_20261105.md','notes/IDEAS.md','data/research-map.json','research-map.html','README.md','notes/pending']
 paths=[p for p in paths if(ROOT/p).exists()or p=='notes/pending']
 subprocess.run(['git','add','--',*paths],check=True)
 subprocess.run([PY,'scripts/check_artifact_budget.py'],check=True)
