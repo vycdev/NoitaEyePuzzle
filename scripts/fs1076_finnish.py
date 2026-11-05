@@ -5,12 +5,15 @@ import numpy as np
 ABC='abcdefghijklmnopqrstuvwxyzäöå ';ALPH=ABC;COPIES=[];FI_ROOT=R/'finnish';R=FI_ROOT;CHART=os.environ.get('FS1076_FI_CHART');
 if CHART:
  assert CHART in MODELS;R=FI_ROOT/'cohorts'/CHART
-R.mkdir(parents=True,exist_ok=True);CAP=base.CAP;LIMIT=base.LIMIT;ORDER=4;MASS=10.0
+R.mkdir(parents=True,exist_ok=True);CAP=60;LIMIT=base.LIMIT;ORDER=4;MASS=10.0
 coreof=base.coreof;firstof=base.firstof;class_plain=base.class_plain;loadout=base.loadout
 from fs1076_nulls import make_null
 
 def encode(m,key,text,check_inverse=False,n=83,a=30):return primary.encode(m,key,text,check_inverse,n=n,a=a)
-def solve(m,ct,label,**kw):return base.solve(m,ct,'finnish_'+label,a=30,**kw)
+def solve(m,ct,label,**kw):
+ kw.setdefault('cap',CAP)
+ kw.setdefault('output_grace',90)
+ return base.solve(m,ct,'finnish_'+label,a=30,**kw)
 def decode_solution(m,ct,s,n=83,a=30):return base.decode_solution(m,ct,s,n=n,a=a)
 def target_lcp(i,j):return fork(i,j)
 def features(pt):return dict(accepted_v3=False,applicable=False)
@@ -51,9 +54,11 @@ def controls():
    for t,(a,y)in enumerate(zip(row,rr)):
     assert y in {primary.emit(m,key,t,p,z)for z in range(30)};p=y;allowed+=1
   rows.append(dict(model=m,characters=sum(L),full_supplied_A30_inverse_and_physical_reencryption=True,inverse_collisions=col,wrong_supplied_clock_misses=True,framing_faults=[c1,c2],exact7label_class_oracle=pin(ROOT/'results/free_select_1076_20261105/CONTROLS1076.json'),necessary_full_A30_domains_checked=allowed))
- write(R/'CONTROLS1076.json',dict(status='PASS',rows=rows,binary=pin(G/'enum'),alphabet=ABC));clock('finnish_controls_complete');checkpoint('Finnish A30 full-key and exact tiny class controls')
+ write(R/'CONTROLS1076.json',dict(status='PASS',rows=rows,binary=pin(G/'enum'),alphabet=ABC))
+ write(R/'ENUM_FREEZE1076.json',dict(status='FROZEN_BEFORE_ANY_FINNISH_PLANT',parent=pin(R.parent/'ENUM_FREEZE1076.json'),binary=pin(G/'enum'),cap_seconds=CAP,class_cap=LIMIT,alphabet=ABC,reason='Prospective60-second native-search cap for the independent Finnish fallback to preserve the whole3.5-hour task budget. No Finnish plants generated or graded before this choice;pilot,owner gate and Eye use identical60-second settings.',quotient='Same exact suffix classes and retained reset-first-letter variants;all storage/time caps unresolved;language never prunes.'))
+ clock('finnish_controls_complete');checkpoint('Finnish A30 full-key controls and prospective60-second enumeration budget')
 def freeze():
- clock('finnish_freeze_before');assert read(R/'CONTROLS1076.json')['status']=='PASS';pushed(R/'SELECTOR1076.json');parent=read(R.parent/'MODEL1076.json');parent.update(status='FROZEN_BEFORE_FINNISH_PLANTS',scope='The same four free-naming charts with fixed A30 source ranks a..z,ä,ö,å,SPACE;every clock/reset field unknown;all83!glyph names.',alphabet=ABC,selector=pin(R/'SELECTOR1076.json'),sources=pin(R/'SOURCES1076.json'),source_allocation=read(R/'SOURCES1076.json')['allocation'],controls=pin(R/'CONTROLS1076.json'),campaign=pin(Path(__file__)),seeds=dict(pilot=1076610000,gate=1076620000,key_offset=100000,naming_offset=200000,null_offset=300000),null='Conservatively require all4 matched null complete legal sets empty;A27v3 inapplicable to Finnish A30,reported N/A.',owner_rule='Same >=98%plus legal equivalence and exact all-nine-body reencryption,3of4;unique exact plaintext requires exact;every capped call unresolved. Additionally all4matched null sets must be completely empty.');write(R/'MODEL1076.json',parent);clock('finnish_frozen');checkpoint('freeze Finnish A30 selector, prose and owner gate fallback')
+ clock('finnish_freeze_before');assert read(R/'CONTROLS1076.json')['status']=='PASS';pushed(R/'SELECTOR1076.json');parent=read(R.parent/'MODEL1076.json');parent.update(status='FROZEN_BEFORE_FINNISH_PLANTS',scope='The same four free-naming charts with fixed A30 source ranks a..z,ä,ö,å,SPACE;every clock/reset field unknown;all83!glyph names.',alphabet=ABC,cap_seconds=CAP,class_cap=LIMIT,eye='One gated exhaustive A30 Eye census under the identical60-second native budget and200000-class cap;nulls first and every class sealed before readout.',enumerator=pin(R/'ENUM_FREEZE1076.json'),selector=pin(R/'SELECTOR1076.json'),sources=pin(R/'SOURCES1076.json'),source_allocation=read(R/'SOURCES1076.json')['allocation'],controls=pin(R/'CONTROLS1076.json'),campaign=pin(Path(__file__)),seeds=dict(pilot=1076610000,gate=1076620000,key_offset=100000,naming_offset=200000,null_offset=300000),null='Conservatively require all4 matched null complete legal sets empty;A27v3 inapplicable to Finnish A30,reported N/A.',owner_rule='Same >=98%plus legal equivalence and exact all-nine-body reencryption,3of4;unique exact plaintext requires exact;every capped call unresolved. Additionally all4matched null sets must be completely empty.');write(R/'MODEL1076.json',parent);clock('finnish_frozen');checkpoint('freeze Finnish A30 selector, prose and owner gate fallback')
 
 independent_features=features
 

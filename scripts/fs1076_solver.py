@@ -41,7 +41,7 @@ def class_plain(c,v,lengths=L):
  for i,n in enumerate(lengths):
   row=flat[off:off+n];row[0]=ord(v['first'][i])-97;pt.append(row);off+=n
  return pt
-def solve(model,ct,label,n=83,a=27,framed=True,cap=CAP,limit=LIMIT,binary=None,modelid=None,clocksize=None):
+def solve(model,ct,label,n=83,a=27,framed=True,cap=CAP,limit=LIMIT,binary=None,modelid=None,clocksize=None,output_grace=30):
  awake=clock('call_before',label=label)
  if awake+cap+1200>12600:raise RuntimeError('TASK_TIME_LIMIT_NEW_CALL_FORBIDDEN: reserve full frozen call plus20minutes for recount/delivery')
  K=clocksize or sizes(model,n)[0];binary=binary or G/'enum';modelid=MODELS.index(model)if modelid is None else modelid;packet=str(len(ct))+'\n'+'\n'.join(str(len(r))+' '+' '.join(map(str,r))for r in ct)+'\n'
@@ -51,7 +51,7 @@ def solve(model,ct,label,n=83,a=27,framed=True,cap=CAP,limit=LIMIT,binary=None,m
  if not good:out=dict(status='STRUCTURE_REJECTED',clock_interval=[0,K*K],clock_visits=0,whole_domain_pruned=K*K*n,classes=[])
  else:
   with op.open('w')as f:
-   p=subprocess.run([str(binary),str(modelid),str(n),str(a),str(cap),str(limit)],input=packet,text=True,stdout=f,stderr=subprocess.PIPE,timeout=cap+30)
+   p=subprocess.run([str(binary),str(modelid),str(n),str(a),str(cap),str(limit)],input=packet,text=True,stdout=f,stderr=subprocess.PIPE,timeout=cap+output_grace)
   assert p.returncode==0,(p.returncode,p.stderr);out=loadout(op)
  if not good:write(op,out)
  stats=dict(classes=0,exact_texts=0,keys=0)

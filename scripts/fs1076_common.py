@@ -41,8 +41,9 @@ def checkpoint(message,extra=()):
  subprocess.run([PY,'scripts/check_artifact_budget.py'],cwd=ROOT,check=True)
  subprocess.run(['git','diff','--cached','--check'],cwd=ROOT,check=True)
  subprocess.run(['git','-c','pack.threads=1','commit','-m','Step1076 language-selected free naming: '+message],cwd=ROOT,check=True)
- for _ in range(20):
+ for attempt in range(20):
   if subprocess.run(['git','-c','pack.threads=1','push','origin','main'],cwd=ROOT).returncode==0:return subprocess.check_output(['git','rev-parse','HEAD'],cwd=ROOT,text=True).strip()
+  time.sleep(min(2+attempt,10))
   subprocess.run(['git','-c','pack.threads=1','pull','--rebase','--autostash','origin','main'],cwd=ROOT,check=True)
  raise RuntimeError('Concurrent push retries exhausted')
 def pushed(p):
