@@ -1,0 +1,75 @@
+{
+  "K": 5,
+  "arm_A": "Global certified best-first over source letters in breadth-ready order of the shared nine-body ciphertext trie. CP presolve domains and exact Hall matching; factor-admissible SELECTOR1076 upper bound; top five full plaintext classes; strict bound certificate or CAPPED.",
+  "arm_B": "Width32 action-history beam in breadth-ready trie order; optimistic frozen language-factor ranking; completed histories passed to exact supplied-action circuit for naming and full plaintext-class enumeration. Heuristic results have no top-K certificate.",
+  "arms": [
+    "A",
+    "B"
+  ],
+  "beam_width": 32,
+  "before_any_fresh_plant": true,
+  "bound_choice": "1080 initial independent-factor bound with4096fallback/upward sums and roundoff slack; optional tighter body-DP disabled.",
+  "bound_pin": {
+    "bytes": 12424,
+    "path": "scripts/bf1080_search.cpp",
+    "sha256": "0b988a549995532124d56471fafabad2ef123ba51e50b30f22708a1d1a30786f"
+  },
+  "budget_pin": {
+    "bytes": 1198,
+    "path": "results/best_first_1080_20261105/SEARCH_BUDGET1080.json",
+    "sha256": "3d529def401db6c31f196f7643c56e5609be7a57a076904874ac5253b5da07f1"
+  },
+  "cap_seconds": 600,
+  "circuit": {
+    "bytes": 4827,
+    "path": "scripts/pd1086_cp_solver.py",
+    "sha256": "d633ea39200651144b5d7d60a64646cc570ba0fc78c12d415ce0db71ceddc7ae"
+  },
+  "circuit_builder_sha256": "6218427199a4545f00f0f2fdd8b9525a35a22590f4cb4170e9a004499477f006",
+  "cohort_execution": "Four null calls serially, then four plant calls per arm in two single-worker child processes. No grading or tuning during calls.",
+  "engineering_rule": "Planted full plaintext class must appear in the returned top5 on each exposed parent. Cohort evaluated only after all12outputs are sealed. Any failed required control means FAILED_CONTROL and no new scientific calls.",
+  "inputs": {
+    "bytes": 4054,
+    "path": "results/langdeck_1090_20261106/ENGINEERING_INPUT_SEAL1090.json",
+    "sha256": "16d3a5c62b593cd95b60478e7058c12149008fdb87733067da5c739fc20f62dc"
+  },
+  "maximum_numerical_processes": 2,
+  "node_presolve_seconds": 0.4,
+  "null_law": {
+    "bytes": 3219,
+    "path": "scripts/m86_1084_nulls.py",
+    "sha256": "cd3fa5cb7ce350dd3a94ab058f8c28f8cc2afa3a0b9f2bcea17dbc5edd78aa58"
+  },
+  "null_requirement": "Conservatively require exact EMPTY, stronger than empty or unreadable.",
+  "owner_rule": "3/4 fresh cases >=98%; every residual constructively equivalent; recovered legal key reencrypts all nine bodies exactly; unique plaintext exact; all matched nulls empty or unreadable; fresh gate follows fresh pilot; freeze and seal outputs before grade.",
+  "power_rule": "Same12calls also supply the requested exposed BANK1 power check without repeat: >=2/4 selected top-ranked outputs >=98% with constructive equivalence; both strict nulls exact EMPTY. Otherwise LR_WALL; no fresh plants.",
+  "qualification": {
+    "bytes": 18833,
+    "path": "results/langdeck_1090_20261106/CONTROLS1090.json",
+    "sha256": "8023346ad17b82f5d26c880debd5b34c6cdc78054a43e45c75e6e52463e24bfc"
+  },
+  "recipe_gate_limit": 3,
+  "recipes": [
+    "BANK1",
+    "PORT7",
+    "TOPDECK",
+    "PORT10",
+    "BANK2",
+    "H27"
+  ],
+  "root_exact_feasibility_probe_seconds": 15,
+  "seed_range": "1090xxxxxx; existing1086exposed parents and strict nulls reused exactly, no new seed draw yet.",
+  "selector": {
+    "bytes": 119206296,
+    "path": "generated/fs1076/selector27.bin",
+    "sha256": "5d1340fbcfc43f6406136809f4f3dd4edbe33a2b9d649a3ba95ffe1dfb55426a"
+  },
+  "soft_hint": "OFF; no detected passage constrains any plaintext or legality.",
+  "source": {
+    "bytes": 14835,
+    "path": "scripts/lr1090_solver.py",
+    "sha256": "ab15b6e3773353aca96dc7a12ed4feb7109a0082ae876360eab0e9ccaddec169"
+  },
+  "source_law": "1085joined-prose plants already exposed by1086; no random-rank recovery engineering or opening-template menu.",
+  "threads_per_process": 1
+}
