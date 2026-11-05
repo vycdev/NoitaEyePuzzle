@@ -1,0 +1,38 @@
+{
+  "domain": 45763544,
+  "failure": {
+    "bytes": 431,
+    "path": "results/exact_census2_1075_20261105/W13C5_GATE_GENERATION_FAILURE1075.json",
+    "sha256": "2b4d35e177c3bc51aa3a61290e9425df595cdb595776e39ec47ef9edfdfe75f8"
+  },
+  "helpers": [
+    {
+      "bytes": 1021,
+      "path": "scripts/ec1075_condition.cpp",
+      "sha256": "ecfe04f2ad3dda60e4fb92fb9f058b6bde326ab87248b62b6eb82754b874b61f"
+    },
+    {
+      "bytes": 4803,
+      "path": "scripts/ec1075_condition.py",
+      "sha256": "70ded666b11efe13549e8d1b7799096a4fa09ede68c6a0910816af27a028c0c0"
+    },
+    {
+      "bytes": 76384,
+      "path": "generated/ec1075/ec1075_condition",
+      "sha256": "fe61596bbfe8aaf99399fbe9389d53c7841aac173a7f3889ad8084d1336c1fb5"
+    }
+  ],
+  "input": {
+    "bytes": 12386,
+    "path": "generated/ec1075/W13C5_same_failed_source_condition.json",
+    "sha256": "62551f63828aad4ba5f1f381ea939f335cdc171afd8a2e32fc4475b508965dfa"
+  },
+  "no_eye_read_or_fit": true,
+  "predicate": "For each actually occurring source triple(b,a,c), reject iff r_a=U(a,b)(r_c). This is independent of q and prior state because the physical deck is a bijection. Census all551368cores times83q. Separate NumPy direct coordinate formulas and physical forward spot controls.",
+  "purpose": "Exact diagnostic of same previously failed source, no replacement or redraw; no gate credit or Eye authorization.",
+  "source_freeze": {
+    "bytes": 3885,
+    "path": "results/exact_census2_1075_20261105/W13C5_GATE_SOURCE_FREEZE1075.json",
+    "sha256": "34310e7c6f88075db0ffcb4354f0b8516585477cea14d8cf79c1138e61dc0f01"
+  }
+}
