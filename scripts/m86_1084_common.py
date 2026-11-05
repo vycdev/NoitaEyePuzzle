@@ -44,7 +44,13 @@ def checkpoint(message,extra=()):
  subprocess.run([PY,'scripts/check_artifact_budget.py'],cwd=ROOT,check=True)
  subprocess.run(['git','diff','--cached','--check'],cwd=ROOT,check=True)
  if subprocess.run(['git','diff','--cached','--quiet']).returncode==0:return subprocess.check_output(['git','rev-parse','HEAD'],text=True).strip()
- subprocess.run(['git','-c','pack.threads=1','commit','-m','Step1084 certified puzzle selection: '+message],cwd=ROOT,check=True)
+ for attempt in range(6):
+  commit=subprocess.run(['git','-c','pack.threads=1','commit','-m','Step1084 Marathon86: '+message],cwd=ROOT,text=True,capture_output=True)
+  if commit.returncode==0:
+   print(commit.stdout,flush=True);break
+  if 'index.lock'in commit.stderr and attempt<5:
+   print('Transient own-repository Git lock; waiting5seconds before commit retry.',flush=True);time.sleep(5);continue
+  raise RuntimeError(commit.stdout+commit.stderr)
  for attempt in range(20):
   if subprocess.run(['git','-c','pack.threads=1','push','origin','main'],cwd=ROOT).returncode==0:return subprocess.check_output(['git','rev-parse','HEAD'],cwd=ROOT,text=True).strip()
   subprocess.run(['git','-c','pack.threads=1','pull','--rebase','--autostash','origin','main'],cwd=ROOT,check=True)
