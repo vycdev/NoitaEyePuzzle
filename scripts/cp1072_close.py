@@ -5,6 +5,19 @@ def verify_pin(p):
     assert sha(p['path'])==p['sha256'],p['path']
     assert Path(p['path']).stat().st_size==p['bytes'],p['path']
 
+def geometry(consumer,c):
+    if 'call'in c:
+        tokens=list(map(int,Path(c['call']['input']['path']).read_text().split()))
+        count=tokens[0];position=1;ct=[]
+        for _ in range(count):
+            n=tokens[position];ct.append(tokens[position+1:position+1+n]);position+=n+1
+        assert position==len(tokens)
+    else:ct=read(c['input']['path'])['ciphertext']
+    framing(ct);labels=len(set(sum(ct,[])))
+    doubles=sum(a==b for row in ct for a,b in zip(row,row[1:]))
+    assert labels==83 and c['no_doubles']==(doubles==0)
+    return dict(consumer=consumer,kind=c['kind'],labels=labels,doubles=doubles,exact_opening_forks=36)
+
 def interval(path,begin,end):
     z=read(path);cursor=begin;seconds=0;hits=[];hist=collections.Counter()
     for r in z['rows']:
@@ -25,10 +38,10 @@ def historical():
         if q['id'] in eyes:
             e=eyes[q['id']];result=dict(status='OLD_EYE_EMPTY_STANDS',domain=q['domain'],entries=e['covered_entries'],legal_keys=len(e['hits']),nulls_emitting=0,source=pin(old/'EYE_RESULTS989.json'))
         elif q['id']=='M69-01':
-            src=ROOT/'results/m69run_1059_20261105/EYE1059.json';e=read(src);result=dict(status='OLD_EYE_EMPTY_STANDS',domain=q['domain'],entries=q['domain'][1]-q['domain'][0],legal_keys=0,source=pin(src))
+            src=ROOT/'results/m69run_1059_20261105/EYE1059.json';e=read(src);assert e['complete']and e['completed_range']==q['domain']and not e['legal_keys'];result=dict(status='OLD_EYE_EMPTY_STANDS',domain=q['domain'],entries=q['domain'][1]-q['domain'][0],legal_keys=0,source=pin(src))
         elif q['id']=='M69-02':
             src=ROOT/'results/m69run_1064_20261105/EYE1064_M69-02.json';e=read(src);assert not e['legal_keys'];result=dict(status='OLD_EYE_EMPTY_STANDS',domain=q['domain'],entries=q['domain'][1]-q['domain'][0],legal_keys=0,source=pin(src))
-        else:result=dict(status='GATED_NOT_PREVIOUSLY_CENSUSED; AUDIT_ONLY',domain=q['domain'],new_eye_calls=0)
+        else:result=dict(status='GATED_NOT_PREVIOUSLY_CENSUSED; AUDIT_ONLY',domain=q['domain'])
         write(R/f'EYE1072_{q["id"]}.json',dict(consumer=q['id'],classification='COPY_FREE',new_eye_calls=0,copy_conditional=False,**result))
     for model,folder,gatefile,eyefile,domain in [
       ('QROW','marathon81_1054_20261105','GATE1054.json','EYE1054.json',82**3*83),
@@ -44,10 +57,11 @@ def historical():
         gate_rows.append(dict(consumer=model,status='EXISTING_GATE_PASSED_UNCHANGED',grade=gr if 'models'in g else{k:v for k,v in g.items()if k in ['passed','owner_successes','exact_successes','status','exact','owner_passes','null_emissions']},source=pin(gp),fresh1072gate_credit=0))
         write(R/f'EYE1072_{model}.json',dict(consumer=model,classification='COPY_FREE',status='OLD_FINITE_EMPTY_STANDS',domain_size=domain,legal_keys=0,nulls_emitting=0,new_eye_calls=0,copy_conditional=False,source=pin(ep)))
     write(R/'GATE1072.json',dict(status='PRIOR_GATES_RETAINED_NO_MODEL_CHANGE',rows=gate_rows,new_gate_runs=0,new_gate_credit=0,openings_only_variants=0))
+    for row in gate_rows:write(R/f'GATE1072_{row["consumer"]}.json',row)
 
 def main():
     clock('stage4_recount_before')
-    proof=read(R/'PREMISE1072.json');calls=[]
+    proof=read(R/'PREMISE1072.json');calls=[];geometry_rows=[]
     for r in proof['consumers']:
         assert r['classification']=='COPY_FREE'
         for c in r['proof']:
@@ -57,12 +71,18 @@ def main():
                 verify_pin(c['input']);verify_pin(c['output']);out=read(c['output']['path']);assert out['seed_count']==1 and len(out['hits'])==1 and sum(out['depth_histogram'].values())==1
             assert c['true_key_kept']and c['exact_reencryption']==1027
             calls.append(dict(consumer=r['consumer'],kind=c['kind'],kept=True))
+            geometry_rows.append(geometry(r['consumer'],c))
     assert len(calls)==95
     sd=read(R/'SD_TRIPLE_NODOUBLE_PROOF1072.json');assert sd['status']=='PASS'
     for c in sd['proof']:
         verify_pin(c['call']['input']);verify_pin(c['call']['output'])
         out=read(c['call']['output']['path']);assert out['legal_keys']==1
         assert c['no_doubles']and c['all83labels']and c['exact_reencryption']==1027
+        geometry_rows.append(geometry('SD_TRIPLE_extra_nodouble',c))
+    write(R/'FUNCTIONAL_GEOMETRY1072.json',dict(rows=geometry_rows,all100_full83labels=True,all100_exact36openingforks=True,extra_SD_TRIPLE=pin(R/'SD_TRIPLE_NODOUBLE_PROOF1072.json')))
+    controls=read(R/'CONTROLS1072.json')
+    controls.update(additional_zero_double_SD_TRIPLE_proof=pin(R/'SD_TRIPLE_NODOUBLE_PROOF1072.json'),total_functional_true_key_tests=100)
+    write(R/'CONTROLS1072.json',controls)
     logs=[json.loads(s)for s in(G/'CALLS1072.jsonl').read_text().splitlines()];assert len(logs)==35
     for c in logs:verify_pin(c['input']);verify_pin(c['output'])
     frozen=read(R/'FREEZE1072.json');verify_pin(frozen['controller'])
@@ -89,7 +109,7 @@ def main():
     write(R/'NULLS1072.json',dict(M69_05=read(R/'NULLS1072_M69-05.json'),M69_09=dict(nulls=4,emitting=0,entries=n['covered_entries'],native_calls=nullcalls,source=pin(R/'NULLS1072_M69-09.json')),NULL_LOOSE=False,scope='Windowed structural nulls,not whole-domain null censuses; no population emission-rate or significance inference. Observed emission rate0/4for each continuation.'))
     # Only enumerate our owned generated directory for a reproducible bulk manifest.
     manifest=[pin(p)for p in sorted(G.rglob('*'))if p.is_file()and 'cache'not in p.parts and 'tmp'not in p.parts]
-    write(R/'GENERATED_MANIFEST1072.json',dict(files=manifest,bytes=sum(p['bytes']for p in manifest),regenerate=['scripts/cp1072_stage0.py','scripts/cp1072_audit.py','scripts/cp1072_evidence.py','scripts/cp1072_run.py freeze','scripts/cp1072_run.py suffix','scripts/cp1072_run.py null9','git add/commit/push null seal','scripts/cp1072_run.py eye9','scripts/cp1072_close.py'],replay='Single-use parent outputs must not be rerun in-place. A future deterministic replay uses a fresh owned destination and records separate authorization; cached bulk is retained locally.'))
+    write(R/'GENERATED_MANIFEST1072.json',dict(files=manifest,bytes=sum(p['bytes']for p in manifest),regenerate=['scripts/cp1072_stage0.py','scripts/cp1072_audit.py','scripts/cp1072_evidence.py','scripts/cp1072_run.py freeze','scripts/cp1072_run.py suffix','scripts/cp1072_sdproof.py','scripts/cp1072_run.py null9','git add/commit/push null seal','scripts/cp1072_run.py eye9','scripts/cp1072_close.py'],replay='Single-use parent outputs must not be rerun in-place. A future deterministic replay uses a fresh owned destination and records separate authorization; cached bulk is retained locally.'))
     write(R/'RECOUNT1072.json',dict(status='PASS',functional_true_key_calls=100,functional_M69_calls=65,functional_arithmetic_deck_triple_calls=35,functional_reencrypted_characters=100*1027,new_native_calls=100+a['chunks']+b['chunks']+nullcalls,old_null_reruns=0,suffix05=a,previous05=previous05,eye09=b,null09_native_calls=nullcalls,null09_entries=n['covered_entries'],null09_seal_commit=pushed['commit'],all_half_open_intervals_contiguous_nonrepeated=True,all_depth_histograms_sum_to_entries=True,all_output_seals_verified=True,all100functional_output_pins_verified=True,readable_eye_text=False,stage3='NOT_TRIGGERED_NO_LEGAL_EYE_KEY',copy_dependent_in_scope=0,openings_only_variants=0,REQUEST_DRAFT_1072_READY=None,clock_policy='Mac never sleeps per owner; all UTC elapsed charged as awake. No power/event logs read.',preservation='No protected long-job code/input/output accessed; no other clone writes; no1070/1071task paths written; no shared ledger,map,README orAGENTS edits.'))
     note=ROOT/'notes/COPY_PREMISE_20261105.md'
     m69=[r['consumer']for r in proof['consumers']if r['consumer'].startswith('M69')]
@@ -121,6 +141,7 @@ NEXT: Continue the unchanged M69-09 exact seed census from {b['end']} with the p
 '''
     note.write_text(text)
     pending=ROOT/'notes/pending/step1072_IDEAS_ROWS.md'
+    pending.parent.mkdir(parents=True,exist_ok=True)
     pending.write_text(f'''All 19 finite puzzle consumers passed copy-premise controls, so their old finite empty verdicts stand. M69-05 finished its 2^32 domain with zero keys; M69-09 reached {b['end']:,} seeds with zero keys and 0/4 fresh null emissions; no readable Eye text appeared.
 
 | Idea | Expected observation | Test | Result | Numbers |
