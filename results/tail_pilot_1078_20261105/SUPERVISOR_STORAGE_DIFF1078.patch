@@ -1,0 +1,34 @@
+--- frozen1078run
++++ storage_only_resume1078
+@@ -1,6 +1,10 @@
+-def run():
+-    clock('stage1_power_before');jobs=verify();m=runner_module();m.preflight();records=[];power_pass=False;stop_reason=None
+-    cursor=0;batch=0
++def run_resume():
++    clock('stage1_resume_before');jobs=verify();m=runner_module();m.preflight();records=read(G/'BATCHES1078.json');power_pass=read(R/'POWER1078.json')['status']=='PASS';stop_reason=None
++    assert records and records[-1]['done']==records[-1]['end']-records[-1]['begin']
++    cursor=records[-1]['end'];batch=records[-1]['batch']+1
++    logpath=G/'BATCH_LOG1078.jsonl';assert not logpath.exists()
++    with logpath.open('w')as f:
++        for rec in records:f.write(canon(rec)+'\n')
+     while cursor<len(jobs)and elapsed()<4800-80:
+         # Controls are isolated replay-mode calls, interspersed with Eye calls.
+         # The numerical Runner and its native packet are unchanged in both modes.
+@@ -14,7 +18,8 @@
+         try:z=runner.run()
+         finally:
+             signal.setitimer(signal.ITIMER_REAL,0);signal.signal(signal.SIGALRM,oldhandler);runner.cleanup()
+-        rec=dict(batch=batch,begin=cursor,end=end,control_replay=ctl,done=z['done'],caps=z['caps'],status=z['status'],wall_seconds=time.monotonic()-before,result=pin(work/'RESULT.json'));records.append(rec);write(G/'BATCHES1078.json',records)
++        rec=dict(batch=batch,begin=cursor,end=end,control_replay=ctl,done=z['done'],caps=z['caps'],status=z['status'],wall_seconds=time.monotonic()-before,result=pin(work/'RESULT.json'));records.append(rec)
++        with logpath.open('a')as f:f.write(canon(rec)+'\n')
+         complete=end-cursor==z['done']
+         if ctl:
+             row=read(work/'calls/000000.json')if z['done']else{}
+@@ -30,6 +35,7 @@
+             write(R/'POWER1078.json',dict(status='PASS'if power_pass else'FAIL',calls=104,real=50,D1=50,controls=4,exact_reencrypted_controls=sum(x['hits']==1 for x in controls),per_call_timings_recorded=True,outputs_digest=digest({x['name']:x['output_sha256']for x in rr}),control_rows=[dict(name=x['name'],hits=x['hits'],seconds=x['wall_seconds'],reference_match=x['replay_comparison'])for x in controls],fresh_gate_credit=0))
+             clock('stage1_power_checkpoint',status='PASS'if power_pass else'FAIL')
+             if not power_pass:stop_reason='POWER_CONTROL_FAILED';break
++    write(G/'BATCHES1078.json',records)
+     rr=extract_rows();names={x['name']for x in rr};assert len(names)==len(rr)
+     write(G/'ROWS1078.json',rr);write(G/'UNRUN1078.json',[dict(name=j['name'],phase=j['phase'],kind=j['kind'],source_kind=j['source_kind'],rank=j['rank'])for j in jobs if j['name']not in names])
+     write(R/'PILOT_CHECKPOINT1078.json',dict(status=stop_reason or('COMPLETE'if len(rr)==len(jobs)else'TIME_LIMIT_UNRUN_REMAINDER'),completed=len(rr),unrun=len(jobs)-len(rr),power_pass=power_pass,rows=pin(G/'ROWS1078.json'),batches=pin(G/'BATCHES1078.json'),unrun_manifest=pin(G/'UNRUN1078.json'),outputs_sealed_before_price=True,output_digest=digest({x['name']:x['output_sha256']for x in rr})))

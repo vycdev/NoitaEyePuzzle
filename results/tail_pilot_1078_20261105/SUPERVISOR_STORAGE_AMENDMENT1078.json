@@ -1,0 +1,39 @@
+{
+  "changes": "Only resume after existing complete batch plus append-only batch receipt, with one final aggregate write. Same ordered jobs, packet bytes, batch boundaries, native Runner class, worker count, caps, planted success rule and80minute stop. No completed call repeated. Original frozen controller is unchanged and preserved.",
+  "completed_calls": 6790,
+  "completed_receipt_index": {
+    "bytes": 855543,
+    "path": "generated/tp1078/maintenance/BEFORE_RESUME_INDEX1078.json",
+    "sha256": "65ba3f21343aafd7da7a0940de65c6b46f5d2864138b0d9095306663434e5774"
+  },
+  "diff": {
+    "bytes": 3065,
+    "path": "results/tail_pilot_1078_20261105/SUPERVISOR_STORAGE_DIFF1078.patch",
+    "sha256": "5bdf52ffbc334c5bb618368c8bd9ee53a0e331f66b8f4ca3bfea25fef07761b6"
+  },
+  "intentional_refusal_marker": {
+    "bytes": 171,
+    "path": "generated/tp1078/maintenance/STOP_MARKER_STATE1078.json",
+    "sha256": "90dcfefa4096c1b420761fd2dde242df255e548550fc83476c90d00c14a10850"
+  },
+  "native_calls_at_stop_batch": 0,
+  "old_batches": {
+    "bytes": 1917680,
+    "path": "generated/tp1078/maintenance/BATCHES_BEFORE_RESUME1078.json",
+    "sha256": "01df96c439b68d00531af94907ca48057aeb66d95b79617f762119c2283bf256"
+  },
+  "original_controller": {
+    "bytes": 10043,
+    "path": "generated/tp1078/maintenance/tp1078_pilot_original.py",
+    "sha256": "6247feb0ad46eef7e7a45d0d92b099d9959794607350e96d20e616b3236dd146"
+  },
+  "reason": "Quadratic receipt rewriting was consuming avoidable IO and elapsed time. Explicit own-task STATE mismatch stopped constructor before launching the next numerical child; marker is preserved outside the resume directory.",
+  "resume_controller": {
+    "bytes": 4309,
+    "path": "scripts/tp1078_pilot_resume.py",
+    "sha256": "958f68fa3a54f987f8a6e66634c22fe0d9723abafd9de190f0de134e3f6c08a1"
+  },
+  "resume_plan_index": 6790,
+  "status": "FROZEN_BEFORE_RESUMED_CALLS",
+  "stopped_before_batch": 5029
+}
