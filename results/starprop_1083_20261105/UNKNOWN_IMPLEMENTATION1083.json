@@ -1,0 +1,61 @@
+{
+  "arms": [
+    "H27",
+    "C82"
+  ],
+  "before_power_plants": true,
+  "cap_seconds": 180,
+  "files": [
+    {
+      "bytes": 8172,
+      "path": "scripts/sp1083_star.cpp",
+      "sha256": "ab182c1e6b985d9419dcef869fb312e16a5773c76833b19d36f97cf53201b7eb"
+    },
+    {
+      "bytes": 1783,
+      "path": "scripts/sp1083_engine.py",
+      "sha256": "450402c26900d6e492878ec3101760f9bb9b28a9de41af8c0d721b315dd40f8c"
+    },
+    {
+      "bytes": 12715,
+      "path": "scripts/sp1083_campaign.py",
+      "sha256": "164b06ed28f65b33093683e81934caa38767e7e25c929d0330c6a4eec0447e74"
+    },
+    {
+      "bytes": 4789,
+      "path": "scripts/sp1083_source.py",
+      "sha256": "b4b50bb1da0855aa6d98bd3863c6c84fbf754dd753b7a396a81b756848e08992"
+    },
+    {
+      "bytes": 695,
+      "path": "scripts/sp1083_models.py",
+      "sha256": "21985412b1422ae9e7435cb89917ca416ab86d8f523e128cf9661534a08d8b47"
+    },
+    {
+      "bytes": 3371,
+      "path": "scripts/sp1083_common.py",
+      "sha256": "b811d6dd9cddf7ec54661dcf0ef3ec100dc2e0d25eafd74f5190c21954fa5732"
+    },
+    {
+      "bytes": 97304,
+      "path": "generated/sp1083/star",
+      "sha256": "6533c3ff00f0237778361784874cd9bae10ebb7a2a960c6629cc71e350e01f09"
+    }
+  ],
+  "forecast": "Sparse outstars can admit many distinct texts. Stronger propagation may still cap; incomplete counts/ranksUNKNOWN. Two emittingnullsNULL_LOOSE; zero saved on a cap never rejection.",
+  "gauge": "For u nonzero,v arbitrary, f_new(g)=u*f(g)+v, q_new=u*q+v, c_new(u*s+v)=u*c(s). Then (f_new(next)-f_new(current))/c_new(current)=(f(next)-f(current))/c(current)=a+1, so every source letter is invariant. C82 is closed under all6806affine maps; fix the least observed active glyph tostate0 and its c to1. This is a unique representative of every affine orbit. H27 is closed under translations, so fix that glyph to0. A scale u is allowed only when every used c*u has reciprocal1..27; deduplicate whole plaintext classes, quotienting these residual legal scale copies without discarding any source class. Unused table entries and unobserved naming entries are canonical completed; they cannot affect decoded text.",
+  "nulls": "8pilot blocklaw nulls with literal twoedge family-wide parent exclusion;4freshgate nulls. Allnulls must completeempty.",
+  "owner_rule": "# Owner decision: recovery gate amended to 98% plus proven equivalence (October 27, 2026)\n\nAfter notes/RING_PLAINTEXT_IDENTIFIABILITY_20261027.md showed that ring-type near-class ciphers\nadmit thousands of ciphertext-equivalent plaintexts differing in 1-17 of 1,027 characters (so exact\nplaintext is unrecoverable in principle), the owner, asked directly by the orchestrator (Claude),\nchose \"98% + provably equivalent\". This replaces the exact-plaintext gate below. A fitted\nunknown-key recovery method passes when, in at least 3 of 4 fresh planted cases within a frozen\nbudget: at least 98% of plaintext characters are recovered correctly; every remaining difference\nfrom the planted text is certified to lie in the model's ciphertext-equivalence class (the\nalternative re-encrypts to exactly the same ciphertext under a legal key); the recovered key\nre-encrypts every message exactly; and matched null controls produce no readable text. Freeze the\nmodel, framing, solver, budget, inputs, nulls and success rule before generating the planted cases;\nseal outputs before revealing answers. Passing authorizes one actual-input run on the eyes under\nthe same frozen settings. Models whose plaintext is unique still need exact recovery to count the\nequivalence class as trivial. All other rules, including the standing owner authorization, apply.\n\n",
+  "power": ">=3/4ownerpasses and all8nullscompleteempty=>freshsealedgate;passedgate=>fourEye-parentnulls thenoneexhaustiveEyeifprice<1800s,otherwise unsubmittedREQUEST_DRAFT_1083_READY.",
+  "price": {
+    "bytes": 2769,
+    "path": "results/starprop_1083_20261105/UNKNOWN_PRICE1083.json",
+    "sha256": "ffe79b7e41d67c8b2b5c8002a816698cc6803e34012a58ebde4d737b7d7a9eee"
+  },
+  "propagation": "Joint(state,h)domains per glyph; whole outgoing star injective letter/successor matching; reverse support across in-stars and step-aware reciprocal-edge supports; global naming Hall; reset star plus shared step on equality; largest outstar first; first searchglyph(largestoutstar,leastglyph tie)state0 and C82h1; same1081affinequotient with a different deterministic anchor. Language ranks complete plaintext classes after legality only.",
+  "sealing": "Same executor procedural separation. Inputs/answers pinned and pushed before solving; outputs/selections pushed before answers reopen.",
+  "seeds": "H27pilot1083100000+i,C82pilot1083120000+i;gate+10000,naming+3000,null+1000*(j+1)",
+  "source": "Unchanged SOURCE_JOIN_FREEZE1079, fresh disjoint English prose per arm/cohort; no answers in search.",
+  "storage_bytes": 536870912,
+  "storage_classes": 4096
+}
