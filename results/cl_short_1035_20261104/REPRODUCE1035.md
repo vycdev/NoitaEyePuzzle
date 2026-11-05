@@ -27,7 +27,7 @@ Only a 5/6 exposed ladder pass permits `cl1035_gate.py refresh`, `freeze`, and `
 The scripts retain the original UTC start and enforce the finite run budget. They intentionally cannot silently start a new research run at a later date. To independently replay a preserved *synthetic* native input without changing the historical controller or rerunning the campaign:
 
 ```sh
-clang++ -O3 -std=c++17 scripts/cl1035_portfolio.cpp -o results/cl_short_1035_20261104/generated/portfolio_replay
+TMPDIR=results/cl_short_1035_20261104/generated/tmp CLANG_MODULE_CACHE_PATH=results/cl_short_1035_20261104/generated/cache/clang clang++ -O3 -std=c++17 scripts/cl1035_portfolio.cpp -o results/cl_short_1035_20261104/generated/portfolio_replay
 results/cl_short_1035_20261104/generated/portfolio_replay 4 /Users/vycdev/code/NoitaEyePuzzle-lane3/results/language_naming_1013_20261104/generated/models/A27_order5.bin 1035300000 1 < results/cl_short_1035_20261104/generated/inputs/ladder_full_comparison_16_0.in
 ```
 
