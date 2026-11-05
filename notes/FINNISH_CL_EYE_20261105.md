@@ -6,4 +6,8 @@ Stage 0 pins the 993 A30 CL chart and 810,000-keyword law, 1030 propagation-only
 
 RESERVATIONS1041 records a committed metadata audit across the lane clones, with protected aliases filtered before content reads. Six public Finnish books are reserved separately for two exposed pilots and a four-case fresh gate. PG64477/60577/53293/70141 are explicitly excluded for concurrent step 1040. Source raw, normalized and collapsed hashes are checked against the audited union. Procedural answer separation will be used; no OS or independent-human blinding is claimed.
 
+Stage 1 controls pass: **12/12 complete reduced sets** match physical brute force, **4/4 supplied-key Finnish truths** retain exactly their original keyword, and **3/3 brute-selected faults** are caught. The independently written 1037 chart port agrees. The 40-entry frozen synthetic timing subset, with 40 nulls before 40 parents, projects **75.064 machine minutes** for all 1,480 Eye/null pairs. This is below the 90-minute threshold, so the full menu is selected and no remainder request is needed. The estimate uses synthetic stand-ins and is not an Eye result.
+
+CENSUS_PROTOCOL1041 freezes the complete selection, null seeds `1041900000+4j`, count-only output, paired one-sided p<0.01 SIGNAL rule, independent checks and death-position accounting before Eye payload access. The 20-entry A27 replay uses already exposed historical inputs only after this protocol is pushed. First-contradiction positions follow the fixed body-major prefix/forced-propagation order; they are search locations, not recovered words.
+
 Scientific stages are in progress. No readable Eye output, fitted Eye naming call or gate credit is claimed at this checkpoint.
