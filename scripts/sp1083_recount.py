@@ -8,6 +8,17 @@ def literal(w,text,n=83):
   for rank in row:state=(state+(rank+1)*w['c'][state])%n;body.append(w['naming'][state])
   cipher.append(body)
  return cipher
+def legal(w,arm,n=83,A=27,physical_table=None):
+ cs=w['c'];assert len(cs)==n and all(0<c<n and math.gcd(c,n)==1 for c in cs)
+ if arm=='H27':assert all(pow(c,-1,n)<=A for c in cs)
+ if physical_table is not None:
+  assert all(physical_table[state][a]==(state+(a+1)*cs[state])%n for state in range(n)for a in range(A))
+ elif arm in ['CYL7','MATRIX9','P']:
+  if arm=='P':k=w['parameter_k'];assert 5<=k<=12
+  for state,c in enumerate(cs):
+   h=1+((state//7)%27 if arm=='CYL7'else (3*(state%9)+(state//9)%3)%27 if arm=='MATRIX9'else (state//k)%27)
+   assert c*h%n==1
+ return True
 def read_ct(call):
  p=ROOT/call['input']['path'];assert sha(p)==call['input']['sha256'];data=p.read_text();n=call.get('n',83);A=call.get('A',27)
  if p.suffix=='.json':return json.loads(data)['ciphertext']
@@ -27,9 +38,13 @@ def main():
   obj=read(ROOT/path);assert sha(ROOT/path)==call['output']['sha256'],path
   if not obj['witnesses']:
    empty_eye+=int('eye' in call['label']);continue
-  ct=read_ct(call);n=call.get('n',83);A=call.get('A',27)
+  ct=read_ct(call);n=call.get('n',83);A=call.get('A',27);physical=None
+  if 'binary'in call and Path(call['binary']['path']).name=='fixed':
+   toks=list(map(int,(ROOT/call['input']['path']).read_text().split()));physical=[toks[state*A:(state+1)*A]for state in range(n)]
+  elif call['label'].startswith('restricted_'):
+   hs=list(map(int,(ROOT/call['input']['path']).read_text().split()))[:n];physical=[[(state+(a+1)*pow(hs[state],-1,n))%n for a in range(A)]for state in range(n)]
   for w in obj['witnesses']:
-   assert all(0<=a<A for r in w['text']for a in r);assert literal(w,w['text'],n)==ct,(call['label'],'witness');checked+=1;chars+=sum(map(len,w['text']))
+   legal(w,call['arm'],n,A,physical);assert all(0<=a<A for r in w['text']for a in r);assert literal(w,w['text'],n)==ct,(call['label'],'witness');checked+=1;chars+=sum(map(len,w['text']))
   records.append(dict(label=call['label'],witnesses=len(obj['witnesses'])))
  certs=twoedge=truths=grade_rows=0
  for seal in sorted(R.glob('*_INPUT_SEAL1083.json')):
@@ -37,7 +52,7 @@ def main():
   if 'cases'not in data:continue
   tag=seal.name.removesuffix('_INPUT_SEAL1083.json');grade=read(R/f'{tag}_GRADE1083.json');outs=read(R/f'{tag}_OUTPUT_SEAL1083.json')['calls'];kind=data['kind'];A={'A27':27,'FI29':29,'EN32':32}[kind]
   for c,row in zip(data['cases'],grade['rows']):
-   a=read(ROOT/c['answer']['path']);pt=a['plaintext'];w=a['witness'];parent=read(ROOT/c['plant']['path'])['ciphertext'];assert literal(w,pt)==parent;truths+=1;chars+=sum(map(len,pt))
+   a=read(ROOT/c['answer']['path']);pt=a['plaintext'];w=a['witness'];parent=read(ROOT/c['plant']['path'])['ciphertext'];legal(w,data['arm'],A=A);assert literal(w,pt)==parent;truths+=1;chars+=sum(map(len,pt))
    for nc in c['nulls']:
     nul=read(ROOT/nc['input']['path'])['ciphertext'];cert=read(ROOT/nc['certificate']['path']);edge=cert['whole_family_two_edge_exclusion'];coords=[];ranks=[]
     for label in ['first','second']:
@@ -71,5 +86,5 @@ def main():
   x=read(p);assert literal(x['witness'],x['plaintext'])==x['ciphertext'];truths+=1;chars+=sum(map(len,x['plaintext']))
  for p in list(G.glob('outputs/roundtrip_*.json'))+list(G.glob('outputs/widecontrol_*.json')):
   x=read(p);assert literal(x['witness'],x['plaintext'])==x['ciphertext'];truths+=1;chars+=sum(map(len,x['plaintext']))
- result=dict(witnesses=checked,planted_and_fullkey_truths=truths,characters=chars,reset_conflict_certificates=certs,two_edge_certificates=twoedge,grade_rows=grade_rows,mismatches=0,empty_eye_calls_not_reopened=empty_eye,records=records,method='Literal emit-next-state modular forward recurrence; no inverse/encrypter imports. Recomputes grades/residuals/selector ranks and knowntext certificates. Completed latest engineering outputs perpath retained; interrupted unsaved calls earn no coverage.');write(R/'RECOUNT1083.json',result);clock('stage4_independent_recount_complete',**{k:v for k,v in result.items()if isinstance(v,int)});checkpoint('independently recount every saved witness and certificate')
+ result=dict(witnesses=checked,planted_and_fullkey_truths=truths,characters=chars,reset_conflict_certificates=certs,two_edge_certificates=twoedge,grade_rows=grade_rows,mismatches=0,empty_eye_calls_not_reopened=empty_eye,records=records,method='Literal legal-table membership plus emit-next-state modular forward recurrence; no inverse/encrypter imports. Recomputes grades/residuals/selector ranks and knowntext certificates. Completed latest engineering outputs perpath retained; interrupted unsaved calls earn no coverage.');write(R/'RECOUNT1083.json',result);clock('stage4_independent_recount_complete',**{k:v for k,v in result.items()if isinstance(v,int)});checkpoint('independently recount every saved witness and certificate')
 if __name__=='__main__':main()
