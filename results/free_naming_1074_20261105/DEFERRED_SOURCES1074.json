@@ -2,38 +2,108 @@
   "allocation": {
     "BEATTY": {
       "gate": [
-        10865,
-        20668,
-        20956,
-        66446
+        43296,
+        39733,
+        10712,
+        51783
       ],
       "pilot": [
-        22674,
-        79847,
-        22064,
-        25992
+        25992,
+        10865,
+        20668,
+        66446
       ]
     },
     "BITRANK": {
       "gate": [
-        22321,
-        3733,
         2813,
-        10890
+        10890,
+        22674,
+        22064
       ],
       "pilot": [
         8901,
-        25101,
         66451,
-        27458
+        22321,
+        3733
       ]
     },
     "CARRY13": {
       "gate": [
+        64535,
+        59508,
+        66516,
+        24787
+      ],
+      "pilot": [
+        22382,
+        26524,
+        43627,
+        37955
+      ]
+    },
+    "GRAYCLOCK": {
+      "gate": [
+        34318,
+        23434,
+        764,
+        9197
+      ],
+      "pilot": [
+        13416,
+        15147,
+        16895,
+        711
+      ]
+    },
+    "ODDSKIP": {
+      "gate": [
+        525,
+        23645,
+        67149,
+        27272
+      ],
+      "pilot": [
+        22219,
+        25283,
+        1058,
+        22069
+      ]
+    },
+    "RUNFLIP": {
+      "gate": [
+        26646,
+        2557,
+        26085,
+        690
+      ],
+      "pilot": [
+        24727,
+        329,
+        60440,
+        23666
+      ]
+    },
+    "TWOHOLE": {
+      "gate": [
+        58057,
+        26862,
+        36223,
+        26493
+      ],
+      "pilot": [
+        22269,
+        39752,
+        31885,
+        49947
+      ]
+    },
+    "WALSHSTEP": {
+      "gate": [
         21959,
         27238,
-        51090,
-        12996
+        12996,
+        22973
       ],
       "pilot": [
         56550,
@@ -41,79 +111,47 @@
         25299,
         70079
       ]
-    },
-    "GRAYCLOCK": {
-      "gate": [
-        27272,
-        13416,
-        15147,
-        16895
-      ],
-      "pilot": [
-        525,
-        1521,
-        23645,
-        67149
-      ]
-    },
-    "ODDSKIP": {
-      "gate": [
-        22219,
-        25283,
-        1058,
-        22069
-      ],
-      "pilot": [
-        58057,
-        26862,
-        36223,
-        26493
-      ]
-    },
-    "RUNFLIP": {
-      "gate": [
-        24727,
-        329,
-        60440,
-        23666
-      ],
-      "pilot": [
-        43296,
-        39733,
-        10712,
-        51783
-      ]
-    },
-    "TWOHOLE": {
-      "gate": [
-        22269,
-        39752,
-        31885,
-        49947
-      ],
-      "pilot": [
-        26646,
-        2557,
-        26085,
-        690
-      ]
-    },
-    "WALSHSTEP": {
-      "gate": [
-        764,
-        48130,
-        1508,
-        9197
-      ],
-      "pilot": [
-        711,
-        34318,
-        23434,
-        47676
-      ]
     }
   },
   "before_plants": true,
+  "excluded": [
+    {
+      "book": 25101,
+      "title": "The Continental Monthly, Vol 2, No 6, December 1862"
+    },
+    {
+      "book": 27458,
+      "title": "Aeschylus' Prometheus Bound and the Seven Against Thebes"
+    },
+    {
+      "book": 79847,
+      "title": "On shipboard"
+    },
+    {
+      "book": 20956,
+      "title": "In The Yule-Log Glow, Book IV"
+    },
+    {
+      "book": 1521,
+      "title": "King Henry V"
+    },
+    {
+      "book": 47676,
+      "title": "The Amores; or, Amours"
+    },
+    {
+      "book": 48130,
+      "title": "French Idioms and Proverbs"
+    },
+    {
+      "book": 1508,
+      "title": "The Taming of the Shrew"
+    },
+    {
+      "book": 51090,
+      "title": "A Polyglot of Foreign Proverbs"
+    }
+  ],
   "rows": [
     {
       "book": 8901,
@@ -1301,7 +1339,185 @@
       "status": "PASS",
       "title": "True Version of the Philippine Revolution",
       "url": "https://www.gutenberg.org/cache/epub/12996/pg12996.txt"
+    },
+    {
+      "book": 22973,
+      "characters": 361066,
+      "language": "English",
+      "normalized": {
+        "bytes": 361066,
+        "path": "generated/fn1074/books/A27_22973.txt",
+        "sha256": "bc2b33f0f692c1d50fb7a3d5748b564614cbc2a52f4adfa80c09ad80f2aa42be"
+      },
+      "raw": {
+        "bytes": 398765,
+        "path": "generated/fn1074/books/PG22973.raw.txt",
+        "sha256": "45118aba86e9b9cad5a42c64aebeff0f245e60d95f55cc8c3716a25ade26d279"
+      },
+      "status": "PASS",
+      "title": "The English Husbandman",
+      "url": "https://www.gutenberg.org/cache/epub/22973/pg22973.txt"
+    },
+    {
+      "book": 22382,
+      "characters": 989191,
+      "language": "English",
+      "normalized": {
+        "bytes": 989191,
+        "path": "generated/fn1074/books/A27_22382.txt",
+        "sha256": "bfcc953343b67115dfe46d79de775d1a4948cee85caa2e11cfefbe828f16006d"
+      },
+      "raw": {
+        "bytes": 1112888,
+        "path": "generated/fn1074/books/PG22382.raw.txt",
+        "sha256": "950a94e38c13eeba30db3420503db649bf56f47f8303b3e038cc983ad6ec775f"
+      },
+      "status": "PASS",
+      "title": "The Iliad",
+      "url": "https://www.gutenberg.org/cache/epub/22382/pg22382.txt"
+    },
+    {
+      "book": 26524,
+      "characters": 876570,
+      "language": "English",
+      "normalized": {
+        "bytes": 876570,
+        "path": "generated/fn1074/books/A27_26524.txt",
+        "sha256": "0bab8fdc1693cb814457ea1f6f1b16db87fe6fe91983177f7f6186195b4636f2"
+      },
+      "raw": {
+        "bytes": 956323,
+        "path": "generated/fn1074/books/PG26524.raw.txt",
+        "sha256": "f808010c69896467e66458570b306c4d1a0c972b5718146dae5a2a290c757fad"
+      },
+      "status": "PASS",
+      "title": "The Huguenots in France",
+      "url": "https://www.gutenberg.org/cache/epub/26524/pg26524.txt"
+    },
+    {
+      "book": 1568,
+      "status": "SOURCE_REJECTED_NONPROSE_TITLE",
+      "title": "Poems"
+    },
+    {
+      "book": 43627,
+      "characters": 632767,
+      "language": "English",
+      "normalized": {
+        "bytes": 632767,
+        "path": "generated/fn1074/books/A27_43627.txt",
+        "sha256": "750145a69934bbf35e549bc1ebd5ed8d17f08cb0407a1b2ec138603927605b32"
+      },
+      "raw": {
+        "bytes": 707689,
+        "path": "generated/fn1074/books/PG43627.raw.txt",
+        "sha256": "71391518b3fb81de898bbecd36b6ddb355686c2906590320aa655ab3dfcf7152"
+      },
+      "status": "PASS",
+      "title": "Strange Stories from a Chinese Studio, Vol. 1 (of 2)",
+      "url": "https://www.gutenberg.org/cache/epub/43627/pg43627.txt"
+    },
+    {
+      "book": 37955,
+      "characters": 575790,
+      "language": "English",
+      "normalized": {
+        "bytes": 575790,
+        "path": "generated/fn1074/books/A27_37955.txt",
+        "sha256": "7cd79631548672e98e2a3c7e4bda2740fe41888496df23bd009bf4b5a35f3226"
+      },
+      "raw": {
+        "bytes": 655641,
+        "path": "generated/fn1074/books/PG37955.raw.txt",
+        "sha256": "147b73712dffdaf38d623449ec9b93f03b9553bb8adb80edc28f402294ca5e9a"
+      },
+      "status": "PASS",
+      "title": "The Life and Letters of Mary Wollstonecraft Shelley, Volume 1 (of 2)",
+      "url": "https://www.gutenberg.org/cache/epub/37955/pg37955.txt"
+    },
+    {
+      "book": 64535,
+      "characters": 286755,
+      "language": "English",
+      "normalized": {
+        "bytes": 286755,
+        "path": "generated/fn1074/books/A27_64535.txt",
+        "sha256": "5a41982995b6f348d9948ea1b6d816a504fdd18dbf0a4803667270e46e412d60"
+      },
+      "raw": {
+        "bytes": 409167,
+        "path": "generated/fn1074/books/PG64535.raw.txt",
+        "sha256": "ee0248df67a9c4f3ef4c4855bbf130ac275179b656e52e7c0c795cf9649c39e8"
+      },
+      "status": "PASS",
+      "title": "A Record of Buddhistic Kingdoms",
+      "url": "https://www.gutenberg.org/cache/epub/64535/pg64535.txt"
+    },
+    {
+      "book": 59508,
+      "characters": 18802,
+      "language": "English",
+      "normalized": {
+        "bytes": 18802,
+        "path": "generated/fn1074/books/A27_59508.txt",
+        "sha256": "783ff04b6a5da6dc113ad6be88456364268a51b860302021f67d4e01a91859cd"
+      },
+      "raw": {
+        "bytes": 42098,
+        "path": "generated/fn1074/books/PG59508.raw.txt",
+        "sha256": "d60a3b50997f256aebf6cedc91463570996d41ae529c376a40e82dc74f8eb1fc"
+      },
+      "status": "PASS",
+      "title": "Index of the Project Gutenberg Works of the Brothers Grimm",
+      "url": "https://www.gutenberg.org/cache/epub/59508/pg59508.txt"
+    },
+    {
+      "book": 26535,
+      "status": "SOURCE_REJECTED_NONPROSE_TITLE",
+      "title": "The Standard Electrical Dictionary"
+    },
+    {
+      "book": 66516,
+      "characters": 250009,
+      "language": "English",
+      "normalized": {
+        "bytes": 250009,
+        "path": "generated/fn1074/books/A27_66516.txt",
+        "sha256": "9d21715726bd30831b73e55ef1e74364002ac83540d9db0de97fc4e9c19e462e"
+      },
+      "raw": {
+        "bytes": 292791,
+        "path": "generated/fn1074/books/PG66516.raw.txt",
+        "sha256": "67abb3f0ac476e8956c707d57d97c1ee6b784fc11547cc72180bb9d928f2edc5"
+      },
+      "status": "PASS",
+      "title": "Hawaiian Legends of Volcanoes (mythology)",
+      "url": "https://www.gutenberg.org/cache/epub/66516/pg66516.txt"
+    },
+    {
+      "book": 23974,
+      "error": "<HTTPError 404: 'Not Found'>",
+      "status": "FETCH_FAILED"
+    },
+    {
+      "book": 24787,
+      "characters": 1068096,
+      "language": "English",
+      "normalized": {
+        "bytes": 1068096,
+        "path": "generated/fn1074/books/A27_24787.txt",
+        "sha256": "7326e37458243f28c104da52f3e28c72c60fca089e7c179627aad75025d7a2a5"
+      },
+      "raw": {
+        "bytes": 1221827,
+        "path": "generated/fn1074/books/PG24787.raw.txt",
+        "sha256": "c192c769fe50a6c4b4de69a95667563a56258f284ab91805d2480eb5e30de19d"
+      },
+      "status": "PASS",
+      "title": "The South of France—East Half",
+      "url": "https://www.gutenberg.org/cache/epub/24787/pg24787.txt"
     }
   ],
+  "source_only_correction": "Explicit title review removes plays,verse,phrasebooks and ambiguous mixed collections before any deferred scientific plant;no outcome-based source selection.",
   "used_ids": []
 }
