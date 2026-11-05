@@ -1,10 +1,10 @@
 """Freeze a local novelty review and twelve concrete puzzle proposals."""
 from m78_1038_common import *
 clock('stage1_proposals_before')
-roles=['braille embosser service technician','sail loft pattern cutter','spectrograph slit-mask machinist','book-sewing frame setter']
+roles=['zip-fastener tooth-setting mechanic','sail loft pattern cutter','spectrograph slit-mask machinist','book-sewing frame setter']
 paths=[ROOT/'notes/IDEAS.md']+sorted(p for p in(ROOT/'notes').glob('*MARATHON*')if p.is_file()and p.name!='MARATHON78_20261105.md')
 texts={str(p.relative_to(ROOT)):p.read_text()for p in paths}
-role_queries=[r'braille.{0,30}(emboss|technician)|embosser',r'sail.{0,15}(loft|maker)|sailmaker',r'spectrograph|slit.mask',r'book.sewing|bookbinder|book.binding.{0,20}(frame|setter)']
+role_queries=[r'zip.fastener|zipper.{0,25}(mechanic|technician)|tooth.setting',r'sail.{0,15}(loft|maker)|sailmaker',r'spectrograph|slit.mask',r'book.sewing|bookbinder|book.binding.{0,20}(frame|setter)']
 role_results=[]
 for role,query in zip(roles,role_queries):
     hits=[dict(path=p,line=i+1,text=s[:700])for p,t in texts.items()for i,s in enumerate(t.splitlines())if re.search(query,s,re.I)]
