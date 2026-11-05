@@ -1,0 +1,132 @@
+{
+  "convention": "A27 ranks0..26; nine bodies reset. State is a permutation D. Emit D[R[a]], then right-compose D<-D U_a. Numeric labels0..82 fixed. No free naming table.",
+  "copy_proof": "If two genuine source spans agree, both states right-compose the same U_a sequence. D_right D_left^-1 is constant throughout the copied span and carries every emitted label to its partner. It lies in the generated action group (conjugated by the canonical reset if necessary). This is a conditional copy theorem, not a claim that every equality-pattern match is copied plaintext.",
+  "count": 12,
+  "deck_group_proof": "C is83-cycle. SD_SWAP has an identity T at a=u-v mod27 and a nontrivial transposition for another letter, so its group contains C and a transposition; prime-degree classification plus the fixed-points obstruction gives S83. RAIL3 and FOLD4 have U0=C and a nontrivial3-cycle/double-transposition. Those fix>=79 points, so their generated prime-degree group cannot lie in AGL1(83); classification forces A83. All their generators are even. Thus RAIL3/FOLD4 generate exactly A83 for every key.",
+  "extensions": 5,
+  "key_symmetries": "Physical sites and numeric outputs are canonical; no arbitrary conjugacy is a key. Factoradic resets enumerate distinct permutations. The kept complete key triples are checked for identical action/reset tables and any collision is canonically quotiented before the pilot. No letter renaming is free.",
+  "machines": [
+    {
+      "bits": 15.884814435673862,
+      "group": "S83",
+      "id": "SD_SWAP",
+      "nearest_prior": "Near-class single swaps are prior; unlike M69 there is no seeded shuffle/table and unlike M62 D1 no keyword deck or fixed paired swap rack. The two explicit letter slopes are the paid recipe.",
+      "novelty": "NEW",
+      "persona": "square-dance caller",
+      "recipe": "u,v=0..26,q=0..82. Swap reader sites3(a+u mod27),3(2a+v mod27), then pull T o C; reset translation q.",
+      "whole_keys": 60507
+    },
+    {
+      "bits": 12.661778097771988,
+      "group": "AGL1_81+1+1",
+      "id": "SD_TRIT",
+      "nearest_prior": "1058 affine machines extended to an81-point orbit; same sharp-two obstruction principle, no new abstract family.",
+      "novelty": "EXTENSION",
+      "persona": "square-dance caller",
+      "recipe": "Key enumerates all affine resets x->b*x+c over F81,6480 keys. Updates cycle through primitive multiplication,translation by1,identity. Fix81,82; readers0..24,81,82.",
+      "whole_keys": 6480
+    },
+    {
+      "bits": 24.0,
+      "group": "S3wrS27+1+1",
+      "id": "SD_TRIPLE",
+      "nearest_prior": "1058 W13C5 has max orbit78; this uses full transitive81-point block wreath and explicit factorial rank, not seeded naming.",
+      "novelty": "NEW",
+      "persona": "square-dance caller",
+      "recipe": "Key is24-bit mixed-factoradic wreath reset. Updates cycle through within-first-triple cycle/swap and whole-triple cycle/swap; fix81,82. Readers0..24,81,82.",
+      "whole_keys": 16777216
+    },
+    {
+      "bits": 15.773783123285117,
+      "group": "A83",
+      "id": "RAIL3",
+      "nearest_prior": "Near-class short cycles are prior; this exact three-site letter-offset construction differs from M62/M69 and974 keyword naming.",
+      "novelty": "NEW",
+      "persona": "railway shunting-yard dispatcher",
+      "recipe": "u=0..26,v=0..24,q=0..82. For a>0 cycle reader indices(a+u),(a+u+1),(a+u+v+2)mod27; a=0 uses identity T. Pull T o C; reset q.",
+      "whole_keys": 56025
+    },
+    {
+      "bits": 24.0,
+      "group": "S2wrS41+1",
+      "id": "RAILPAIR",
+      "nearest_prior": "Full82-point imprimitive pair action replaces1058 orbit42/78 recipes; the24-bit factoradic reset is fixed, not a free naming table.",
+      "novelty": "NEW",
+      "persona": "railway shunting-yard dispatcher",
+      "recipe": "Key is24-bit mixed-factoradic wreath reset. Updates first-pair flip plus whole-pair cycle/swap; fix82. Readers0..25,82.",
+      "whole_keys": 16777216
+    },
+    {
+      "bits": 7.357552004618084,
+      "group": "D82+1",
+      "id": "RAILRING",
+      "nearest_prior": "1058 D83 changed to82+1; dihedral mechanism is explicitly inherited.",
+      "novelty": "EXTENSION",
+      "persona": "railway shunting-yard dispatcher",
+      "recipe": "Key enumerates82 rotations and two orientations. Updates alternate rotation+1 and reflection on0..81,fix82; readers0..25,82.",
+      "whole_keys": 164
+    },
+    {
+      "bits": 24.0,
+      "group": "S9wrS9+1+1",
+      "id": "WALL9",
+      "nearest_prior": "A full81-point9x9 wreath is distinct from1058 W13C5 and from keyword/seeded83-card naming.",
+      "novelty": "NEW",
+      "persona": "mahjong wall builder",
+      "recipe": "Key is24-bit mixed-factoradic wreath reset. Updates cycle through first-nine cycle/swap and whole-nine block cycle/swap; fix81,82; readers0..24,81,82.",
+      "whole_keys": 16777216
+    },
+    {
+      "bits": 24.0,
+      "group": "S81+1+1",
+      "id": "WALL81",
+      "nearest_prior": "Bounded initial-deck prior inherited from M62/M69; factoradic prefix rather than PRNG is only a disclosed extension.",
+      "novelty": "EXTENSION",
+      "persona": "mahjong wall builder",
+      "recipe": "Key is first2^24 lex factoradic81-permutations. Updates alternate81-cycle and(0,1),fix81,82; readers0..24,81,82.",
+      "whole_keys": 16777216
+    },
+    {
+      "bits": 24.0,
+      "group": "S82+1",
+      "id": "WALL82",
+      "nearest_prior": "Explicit82-point parity-wall deal with one fixed visible marker differs from full83-card keyword/seeded machines; no abstract-group novelty.",
+      "novelty": "NEW",
+      "persona": "mahjong wall builder",
+      "recipe": "Key is first2^24 lex factoradic82-permutations. Updates cycle through82-cycle,(0,1),and reversed even/odd wall deal; fix82; readers0..25,82.",
+      "whole_keys": 16777216
+    },
+    {
+      "bits": 15.299851934952706,
+      "group": "A83",
+      "id": "FOLD4",
+      "nearest_prior": "Double swaps are prior, including near-class k2. The unit-stride four-page letter-controlled imposition, numeric reset and whole-domain consumer are this scoped-new recipe.",
+      "novelty": "NEW",
+      "persona": "bookbinder imposing folded signatures",
+      "recipe": "u=0..26,v in unitsmod27,q=0..82. For a>0 swap reader-index pairs(c,c+v),(c+2v,c+3v),c=a+u mod27; a=0 identity. Pull T o C; reset q.",
+      "whole_keys": 40338
+    },
+    {
+      "bits": 19.01933010239007,
+      "group": "PGL2_81+1",
+      "id": "FOLDMOB",
+      "nearest_prior": "Projective/Mobius group register is inherited;82+1 orbit is a focused extension.",
+      "novelty": "EXTENSION",
+      "persona": "bookbinder imposing folded signatures",
+      "recipe": "Key enumerates normalized nonsingular2x2 matrices over F81 modulo scalars. Updates x+1,primitive*x,1/x on P1(F81),fix82; readers0..25,82.",
+      "whole_keys": 531360
+    },
+    {
+      "bits": 24.0,
+      "group": "A81+1+1",
+      "id": "FOLDA81",
+      "nearest_prior": "Parity-restricted factoradic reset is an extension of initial-deck priors, not a new deck principle.",
+      "novelty": "EXTENSION",
+      "persona": "bookbinder imposing folded signatures",
+      "recipe": "Key is first2^24 even lex factoradic81-permutations. Updates81-cycle and(0,1,2),fix81,82; readers0..24,81,82.",
+      "whole_keys": 16777216
+    }
+  ],
+  "new": 7,
+  "no_double_proof": "For kept deck recipes R[a]=3a,0<=a<27. C sends the entire reader bank to its disjoint complement. T preserves the reader bank. Thus U_a(R[b]) is outside the bank for every a,b, proving no adjacent double and injective27-way local inverse."
+}
