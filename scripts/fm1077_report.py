@@ -60,6 +60,8 @@ AFFINE_PRODUCTION_FREEZE1077, pushed inc9e785a28before affine plants, pins the f
 
 Selection is the maximum unchanged A27_V3_PIN1075 four-gram sum over complete legal plaintext classes, with deterministic(key,naming,text)ties. Local equations and the tableSHA2b01ef8ccd90d54b41737d4b5e94c131a96f4bbf3891c130585f759277546fd3 are pinned; PG11/84train only. No score affects legality or pruning. The historical cc686780designation is authenticated through the permitted1075pin, without opening its protected alias. Word/pairv3admission is used only when reviewing a legal Eye emission.
 
+FOLDMOB affine pilot:3/4plant recoveries, but its first plant and matched null cap at120seconds because the first3ciphertext labels repeat. The required complete silent null is unproved, so no fresh gate or Eye call is authorized. This input-dependent full-scan fallback is retained; no outcome is redrawn or regraded.
+
 ## Owner-rule grades, null limitation and sealing
 
 Each machine/mode needs a sealed4plant pilot with at least3passes, then a separate fresh4plant gate. A pass requires at least98%correct characters, exact full9body re-encryption and constructive equivalence certificates for every residual. A unique plaintext requires exact recovery. Both the selected witness and the planted plaintext class must occur in the complete enumerated set. Each certified residual lists body/offset and the different symbols; the sealed selected and planted full keys/naming tables independently re-encrypt the identical packet. Full witness sets, selected outputs, scores and inputs are sealed and pushed before answers reopen. This is same-executor procedural separation, without OS isolation or independent-human blindness.
@@ -78,11 +80,11 @@ SEED_REPLAY1077 regenerates **{seed['cases']} synthetic plants / {seed['packets'
 
 Only fm1077scripts/generated, this report, owned receipts and the requestedstep1077pending handoff are written. Shared IDEAS,README,AGENTS,researchmap and otherpending files are untouched; no map build runs. Historical1070/1074/1075sources, binary inputs and outcomes remain read-only. An initial filename-only inventory was broader than the later exact-path allowlist; protected aliases/private contents were not opened. No private fixture/scratch search, historical Eye answer, game/Steam/saves/login, global installation, external post/contact, other-process intervention, system/power-setting or event-log access occurs. PublicGutenbergGETs and requestedGit delivery are the only network actions.
 
-NEXT: Build and validate non-isomorphic matched nulls for unrestricted glyph naming on fresh synthetic RAILRING packets.
+NEXT: Generalize FOLDMOB’s exact affine normalization to repeated-label prefixes, then test a newly frozen fresh pilot and gate.
 '''
  (ROOT/'notes/FREENAMING_MACHINES_20261105.md').write_text(text)
  summary=f"No readable Eye text appeared. All fourteen machines gain a new free-naming degree of freedom; all56free plants remain capped, while affine fallback yields{len(parent)}gated single-use Eye calls with{empty}exact empty sets."
- (ROOT/'notes/pending/step1077_IDEAS_ROWS.md').write_text(summary+'\n\n|ID|Tier|Idea|Verdict|Evidence|\n|---|---|---|---|---|\n'+'\n'.join(pending)+'\n\nNEXT: Build and validate non-isomorphic matched nulls for unrestricted glyph naming on fresh synthetic RAILRING packets.\n')
+ (ROOT/'notes/pending/step1077_IDEAS_ROWS.md').write_text(summary+'\n\n|ID|Tier|Idea|Verdict|Evidence|\n|---|---|---|---|---|\n'+'\n'.join(pending)+'\n\nNEXT: Generalize FOLDMOB’s exact affine normalization to repeated-label prefixes, then test a newly frozen fresh pilot and gate.\n')
  write(R/'REPORT_SUMMARY1077.json',dict(affine_pilots=len(pilots),passing_affine_pilots=sum(g['passed']for g in pilots),affine_gates=len(gates),passing_affine_gates=sum(g['passed']for g in gates),new_eye_parent_calls=len(parent),empty_new_eyes=empty,synthetic_affine_nulls=synthetic_nulls,eye_parent_nulls=eye_nulls,readable_v3_emissions=readable,synthetic_null_emitting=synthetic_null_emitting,synthetic_null_unresolved=synthetic_null_unresolved,parent_null_emitting=parent_null_emitting,parent_null_unresolved=parent_null_unresolved,awake_seconds=elapsed))
  clock('report_written');checkpoint('deliver free naming machine report and lane1 pending rows')
 if __name__=='__main__':main()
