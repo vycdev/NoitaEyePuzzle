@@ -20,14 +20,14 @@ def checkpins():
  return f
 
 def build(stage,rules):
- clock(f'{stage}_build_before');f=checkpins();stageindex={'sanity':2,'R0':3,'gate':4}[stage];count=2 if stage=='sanity'else4;res=read(R/'RESERVATIONS1055.json');ids=f['source_pools']['gate'if stage=='gate'else'sanity'];books=[b for b in res['books']if b['book']in ids];choose=definitions()['choose_text'];cases=[]
+ clock(f'{stage}_build_before');f=checkpins();stageindex={'sanity':2,'R0':3,'gate':4}[stage];count=2 if stage=='sanity'else 4;res=read(R/'RESERVATIONS1055.json');ids=f['source_pools']['gate'if stage=='gate'else'sanity'];books=[b for b in res['books']if b['book']in ids];choose=definitions()['choose_text'];cases=[]
  for rule in rules:
   ri=RULES.index(rule)
   for i in range(count):
    text,source=choose(books,27,1055100000+10000*stageindex+100*ri+i);assert text is not None,('no source skeleton',stage,rule,i,source)
    rng=random.Random(1055200000+10000*stageindex+100*ri+i);w=[rng.randrange(27)for _ in range(6)];q=list(range(83));rng.shuffle(q);ct=encrypt(text,w,q,rule,27)
    assert all(lcp(ct[j],ct[k])==target_lcp(j,k)for j,k in itertools.combinations(range(9),2));assert decode(ct,w,q,rule,27)==text
-   shape=OPEN if stage=='sanity'else[0]*9;p=dict(rule=rule,ct=ct,cr=[row[:n]for row,n in zip(text,shape)],cap=120 if stage=='sanity'else600,seed=1055300000+10000*stageindex+100*ri+i,domain=canonical(rule))
+   shape=OPEN if stage=='sanity'else[0]*9;p=dict(rule=rule,ct=ct,cr=[row[:n]for row,n in zip(text,shape)],cap=120 if stage=='sanity'else 600,seed=1055300000+10000*stageindex+100*ri+i,domain=canonical(rule))
    name=f'{stage}_{rule}_{i}';ip=G/f'inputs/{name}.json';ap=G/f'answers/{name}.json';write(ip,p);write(ap,dict(w=w,q=q,text=text,source=source));row=dict(rule=rule,case=i,name=name,input=pin(ip),answer=pin(ap),source=source)
    if stage!='sanity':
     child,cert=make_null(ct,1055400000+10000*stageindex+100*ri+i);np=G/f'inputs/{name}_null.json';cp=G/f'inputs/{name}_null_certificate.json';write(np,dict(p,ct=child,cap=60));write(cp,cert);row.update(null=pin(np),null_certificate=pin(cp))
@@ -52,7 +52,7 @@ def run(stage):
   for kind in ['positive']if stage=='sanity'else['positive','null']:
    p=read(c['input'if kind=='positive'else'null']['path'])
    if stage=='R48':
-    p=dict(p);answer=read(c['answer']['path']);p['cr']=[row[:n]for row,n in zip(answer['text'],[24,24,0,0,0,0,0,0,0])];p['cap']=300 if kind=='positive'else60
+    p=dict(p);answer=read(c['answer']['path']);p['cr']=[row[:n]for row,n in zip(answer['text'],[24,24,0,0,0,0,0,0,0])];p['cap']=300 if kind=='positive'else 60
    jobs.append((c,kind,p))
  def work(job):
   c,kind,p=job;return call(f'{stage}_{c["rule"]}_{c["case"]}_{kind}',p)
