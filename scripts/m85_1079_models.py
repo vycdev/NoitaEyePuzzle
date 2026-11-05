@@ -22,7 +22,9 @@ def hvalue(m,s,n=83,A=27):
  else:raise ValueError(m)
  return 1+z%A
 
-def table(m,n=83,A=27):return [[(s+(a+1)*pow(hvalue(m,s,n,A),-1,n))%n for a in range(A)]for s in range(n)]
+def table(m,n=83,A=27):
+ units=[u for u in range(1,n)if math.gcd(u,n)==1]
+ return [[(s+(a+1)*pow(units[(hvalue(m,s,n,A)-1)%len(units)],-1,n))%n for a in range(A)]for s in range(n)]
 def encode(m,q,pt,sigma=None,n=83,A=27,fault=0):
  T=table(m,n,A);sigma=list(range(n))if sigma is None else sigma;out=[];s=q
  for bi,row in enumerate(pt):
