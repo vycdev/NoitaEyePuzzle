@@ -1,3 +1,28 @@
+<!-- BEGIN_DAILY_STEP1066 -->
+## Daily summary — November 5, 2026, step 1066
+
+We checked proposed puzzle openings by applying fixed card rules without guessing the remaining text.
+The checks kept all twelve correct invented examples and rejected all three deliberately broken examples.
+They rejected 186 of 192 wrong invented openings, although one invented message let several wrong openings through.
+All 512 English-alphabet puzzle proposals failed, as did 512 decoys and 2,048 shuffled comparisons; the optional Finnish-alphabet check also rejected all 512 proposals and 1,024 comparisons.
+No readable puzzle text appeared, and the next useful task is to test a method that uses repeated blocks without assuming an opening sentence.
+<!-- END_DAILY_STEP1066 -->
+
+<!-- BEGIN_STEP1066 -->
+## Step 1066 — Fixed 48-letter A4 legality census
+
+|Date / tier / ID|Frozen test|Result and limits|
+|---|---|---|
+|2026-11-05 / Tier 1 / 1066-CALIBRATION|Unchanged 1019 propagation over all 729 roots; eight exposed and four fresh margin-zero plants; 16 disjoint-book decoys per plant; three physical faults.|PASS: truths 12/12, sole root each; faults 3/3; decoys 186/192 dead (96.875%), with six entries/eight root pairs surviving. Worst plant: 11/16 dead. Aggregate 95% rule; no naming or recovery-gate credit.|
+|2026-11-05 / Tier 1 / 1066-A27-CENSUS|Pushed freeze; four fresh null menus sealed and pushed first; 512 real and 512 frozen decoy entries, each over all 729 roots.|NOTHING / EYE_ALL_DIE: real 0/512, decoy 0/512, null 0/2048 surviving entries or root pairs; 2,239,488 root rejections. Zero naming, language or key outputs; no readable Eye text. Finite fixed-crib menu under A4.|
+|2026-11-05 / Tier 1 / 1066-A30-CENSUS|Pinned A30 engine; two fresh Finnish truth controls; two fresh null menus sealed and pushed before 512 real entries; all 900 roots.|NOTHING / A30_ALL_DIE: truths 2/2, sole root each; real 0/512 and null 0/1024 surviving entries or root pairs; 1,382,400 root rejections. No A30 decoy comparison or naming-gate credit.|
+|2026-11-05 / Tier 1 / 1066-READOUT-RECOUNT|Forced text only for every target survivor; independent packet/output recount; lane 1 fold.|No target survivors, forced text or naming request. Twelve synthetic readout controls pass. 4,849 calls and 3,795,735 roots independently counted; every saved output accounted for.|
+
+[Report](A4_CENSUS48_20261105.md) · [Calibration](../results/a4_census48_1066_20261105/CALIBRATION1066.json) · [A27 census](../results/a4_census48_1066_20261105/EYE_CENSUS1066.json) · [A30 census](../results/a4_census48_1066_20261105/EYE_CENSUS_A30_1066.json) · [Independent recount](../results/a4_census48_1066_20261105/RECOUNT1066.json).
+
+NEXT: Build a crib-free A4 root test from repeated-block constraints and validate it on fresh synthetic plants and matched nulls.
+<!-- END_STEP1066 -->
+
 <!-- BEGIN_DAILY_STEP1063 -->
 ## Daily summary — November 5, 2026, step 1063
 

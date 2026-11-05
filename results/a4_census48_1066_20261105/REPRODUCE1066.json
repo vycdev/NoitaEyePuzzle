@@ -1,0 +1,57 @@
+{
+  "commands": [
+    "python scripts/ac1066_stage0.py",
+    "push reservations checkpoint beforeplants",
+    "python scripts/ac1066_sources.py",
+    "python scripts/ac1066_calibrate.py",
+    "python scripts/ac1066_nulls.py price 27",
+    "python scripts/ac1066_price_freeze.py",
+    "push FREEZE1066 beforeStage 2",
+    "python scripts/ac1066_nulls.py census 27",
+    "python scripts/ac1066_eye.py nulls 27",
+    "pushNULL_SEALSbeforeparent",
+    "python scripts/ac1066_eye.py parent 27",
+    "python scripts/ac1066_a30.py prepare",
+    "pushA30 freeze",
+    "python scripts/ac1066_nulls.py census 30",
+    "python scripts/ac1066_eye.py nulls 30",
+    "pushA30nullseal",
+    "python scripts/ac1066_a30.py parent",
+    "python scripts/ac1066_readout.py",
+    "python scripts/ac1066_recount.py",
+    "python scripts/ac1066_finish.py document",
+    "python scripts/build_research_map.py",
+    "node tests/test_research_map.cjs",
+    "python scripts/ac1066_finish.py manifest",
+    "python scripts/check_artifact_budget.py"
+  ],
+  "dependencies": "Python standard library, clang++ C++17, Git, Node; no package install or language model table.",
+  "library_threads": 1,
+  "python": "3.12.15 (main, Sep 30 2026, 22:04:19) [Clang 21.1.8 ]",
+  "python_executable": "/Users/vycdev/eyeloop/venv/bin/python",
+  "replay_rule": "Completednativecalls are immutable andnever rerun asfresh evidence; use savedstream recount/readout. Independent fresh reproduction requires newoutput directory and newsource reservations, not overwriting thisrun.",
+  "seeds": {
+    "a27_null": [
+      1066300000,
+      1066300001,
+      1066300002,
+      1066300003
+    ],
+    "a30_null": [
+      1066420000,
+      1066420001
+    ],
+    "decoy": 1066120000,
+    "finnish_key": 1066410000,
+    "finnish_source": 1066400000,
+    "key": 1066110000,
+    "price_null": [
+      1066200000,
+      1066200001
+    ],
+    "source": 1066100000
+  },
+  "start_utc": "2026-11-05T10:51:30+00:00",
+  "toolchain": "Apple clang version 21.0.0 (clang-2100.3.34.2)",
+  "workers": 1
+}

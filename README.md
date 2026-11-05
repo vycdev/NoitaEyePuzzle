@@ -1,13 +1,13 @@
 # Noita Eye Messages
 
-**P1 at 48 letters: 1057 is complete; new annealing ladder LADDER_PARTIAL.**
+**The fixed 48-letter A4 opening census found no legal surviving opening.**
 
-Both old candidates exactly recover their invented message and are the same legal key. The completed pilot is untied 48: 1/4, tied 48: 1/4, tied zero: 0/4, with all twelve null trials silent. Both 48-letter arms reached the true starting setting in every plant; assigning the card names remained the bottleneck.
+Synthetic calibration kept 12/12 correct starting settings, caught 3/3 faults and rejected 186/192 wrong openings (96.875%). Rejection power varied across invented messages.
 
-The fresh six-minute comparison gives native A 2/4 and rotating B 2/4 owner successes. Fresh gate: NOT_ADMITTED: neither development arm passes the frozen ladder. No REQUEST_DRAFT_1063 exists; no Eye price is admitted.
+For the real puzzle, all 512 A27 proposals fail every one of 729 starting settings; 512 decoys and 2,048 null entries also fail. The optional A30 check keeps 2/2 Finnish controls and rejects all 512 real plus 1,024 null entries across 900 settings each.
 
-No Eye message was decoded or fitted in this step, and the puzzle remains unsolved. The report discloses a protected metadata audit-scope mistake and its corrected pre-plant check.
+No readable Eye text appeared. This was deterministic legality checking with fixed cribs; no naming search was run, and the puzzle remains unsolved.
 
-[Report](notes/ANNEAL48_20261105.md) · [Completed pilot](results/anneal48_1063_20261105/PILOT_GRADES1063.json) · [Ladder](results/anneal48_1063_20261105/LADDER1063.json) · [Ledger](notes/IDEAS.md) · [Research map](research-map.html)
+[Report](notes/A4_CENSUS48_20261105.md) · [Calibration](results/a4_census48_1066_20261105/CALIBRATION1066.json) · [Census](results/a4_census48_1066_20261105/EYE_CENSUS1066.json) · [Ledger](notes/IDEAS.md) · [Research map](research-map.html)
 
-NEXT: Measure how many additional correct card names enable 48-letter P1 recovery on a frozen fresh-plant name-reveal ladder.
+NEXT: Build a crib-free A4 root test from repeated-block constraints and validate it on fresh synthetic plants and matched nulls.
