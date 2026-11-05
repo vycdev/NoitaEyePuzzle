@@ -24,14 +24,14 @@ def main():
  nr_cert_paths=list(R.glob('*_NULLCERT*_1079.json'));blockcerts=[read(p)for p in nr_cert_paths if 'parent_plaintext_exclusion'in read(p)];replacements=sum(len(c['replacements'])for c in blockcerts)
  report=f'''# Marathon85 — step1079, lane2
 
-No readable Eye text appeared. CYL7 and MATRIX9 each pass a free-naming pilot4/4 and a separate fresh gate4/4, then exhaust their single Eye calls with zero legal classes. The FOLDMOB repeated-prefix repair passes its new affine pilot4/4 and gate4/4 exactly and also gives an empty single Eye call. All36 matched synthetic/Eye-parent nulls are complete and empty; no NULL_LOOSE, cipher SIGNAL, Tier2 promotion or solve claim occurs.
+No readable Eye text appeared. CYL7 and MATRIX9 each pass a free-naming pilot4/4 and a separate fresh gate4/4, then exhaust their single Eye calls with zero legal classes. The FOLDMOB repeated-prefix repair passes its new affine pilot4/4 and gate4/4 under the owner equivalence rule and also gives an empty single Eye call. All36 matched synthetic/Eye-parent nulls are complete and empty; no NULL_LOOSE, cipher SIGNAL, Tier2 promotion or solve claim occurs.
 
 Start **{START.isoformat()}**. Report snapshot **{now.isoformat()}**, **{elapsed:.3f} awake seconds ({elapsed/60:.3f}minutes)**, under12600seconds. Every UTC second is charged on this nonsleeping Mac. Stage0/1 finish before15/50minutes; stages2/3 settle at19.437/21.858minutes; the FOLDMOB campaign finishes at30.471minutes. CLOCK1079 records each stage/call/checkpoint. There is one serial numerical search worker and one numerical-library thread; compilation occasionally overlaps that worker, at most2 active computational workers. No subagents or busy loops are used, and all own children finish.
 
 ## Exact outcomes
 
 {header}{rows}
-The free rows count complete **plaintext classes**, with one legal key/naming representative retained per class; unused-name factorial completions are quotiented. All16 free plants have exactly one observed-glyph embedding. Their reset alternatives leave13–20 plaintext classes; two selections are exact1027/1027, fourteen are1018/1027=99.124%. Every residual is one of the nine body-first letters. Both selected and planted full legal witnesses independently re-encrypt the entire identical9body ciphertext, so these residuals meet the amended owner rule. The true class often ranks poorly (up to18); high accuracy here comes from structural recovery of all post-first letters, not from exact language selection of the first letter. FOLDMOB has one witness and exact text/rank1 in all8 fresh plants.
+The free rows count complete **plaintext classes**, with one legal key/naming representative retained per class; unused-name factorial completions are quotiented. All16 free plants have exactly one observed-glyph embedding. Their reset alternatives leave13–20 plaintext classes; two selections are exact1027/1027, fourteen are1018/1027=99.124%. Every residual is one of the nine body-first letters. Both selected and planted full legal witnesses independently re-encrypt the entire identical9body ciphertext, so these residuals meet the amended owner rule. The true class often ranks poorly (up to18); high accuracy here comes from structural recovery of all post-first letters, not from exact language selection of the first letter. FOLDMOB has exact text/rank1 in all four pilot cases and the first three gate cases. Its last gate has two witnesses, true-class rank2 and a certified1018/1027selection; all four gate cases pass the owner rule.
 
 For **each** machine:8/8 synthetic matched nulls and4/4 Eye-parent nulls emit0; all calls are COMPLETE. The affine fallback for the two new machines is **not triggered**, since both free pilots pass. FOLDMOB covers6806of83!namings and531360resets permap ({531360*6806:,} nominal settings); its identity subset overlaps historical work and earns no new identity coverage. No1077cohort is regraded.
 
@@ -83,17 +83,22 @@ No private Finnish fixture or scratch search, historical puzzle answer, game/Ste
 
 NEXT: {NEXT}
 '''
+ protected=[]
+ def protect(match):
+  protected.append(match[0]);return '§'+str(len(protected)-1)+'§'
+ report=re.sub(r'[0-9a-f]{64}|(?:scripts|results|generated|notes|/var)/[^\s;,*)]+',protect,report)
  report=re.sub(r'([a-z])(?=[0-9])',r'\1 ',report)
  report=re.sub(r'([0-9])(?=[a-z])',r'\1 ',report)
- report=report.replace('sha 256','sha256').replace('mod 27','mod 27')
+ report=re.sub(r'§(\d+)§',lambda m:protected[int(m[1])],report)
+ report=report.replace('sha 256','sha256')
  (ROOT/'notes/MARATHON85_20261105.md').write_text(report)
- pending='The two new mechanisms recovered at least 99.12% of every fresh test message even when all 83 glyph names were arbitrary, but their two Eye searches found no legal text. The repaired FOLDMOB solver also recovered every fresh test exactly and found no legal Eye text; all 36 matched nulls were empty.\n\n'
+ pending='The two new mechanisms recovered at least 99.12% of every fresh test message even when all 83 glyph names were arbitrary, but their two Eye searches found no legal text. The repaired FOLDMOB solver also passed every fresh test under the equivalence rule and found no legal Eye text; all 36 matched nulls were empty.\n\n'
  pending+='|Tier1 / proposal|Scope and exact test|Outcome and limit|\n|---|---|---|\n'
  for p in pro['proposals']:
   m=p['id'];desc=p['law'].split(';')[0]
   result='Free pilot4/4,fresh gate4/4; one embedding/plant; all8synthetic+4Eye-parentnulls empty; Eye0.'if m in ['CYL7','MATRIX9']else'Exact SUM83duplicate; skipped,0newcoverage.'if p['novelty']=='DUPLICATE'else'Rank-deferred proposal; constructive features only, no numerical rejection.'
   pending+=f"|1079/{m}/{p['novelty']}|{desc}; q83, free83!naming excluded from paid cost.|{result} [Report](../MARATHON85_20261105.md)|\n"
- pending+='|1079/FOLDMOB repeated-prefix repair|Four prefreeze full531360reset comparisons; exact earliest3active-anchor normalization; four further fixed-engine XYY/XXY/XXX/marker comparisons.|Affine6806of83!: fresh pilot4/4andgate4/4exact,12/12nulls empty, sole Eye0in16.712302s; historical cohorts preserved.|\n'
+ pending+='|1079/FOLDMOB repeated-prefix repair|Four prefreeze full531360reset comparisons; exact earliest3active-anchor normalization; four further fixed-engine XYY/XXY/XXX/marker comparisons.|Affine6806of83!: fresh pilot4/4exact and gate4/4owner passes (3exact,1certified1018/1027),12/12nulls empty, sole Eye0in16.712302s; historical cohorts preserved.|\n'
  pending+=f"|1079/free-naming null law|Post-opening block permutation; same histogram/forks/no-doubles, changed equality/isomorph signature. All83reset truth-exclusion certificates per synthetic null.|16synthetic certificates/1328independent conflicts;8Eye-parent exact empty-set certificates. No renaming-closed null law, no p-value.|\n|1079/recount|{res['primary_calls']}complete calls; independent literal forward and seed replay.|{res['literal_replay']['witnesses']}records/{res['literal_replay']['characters']}characters,0mismatches;24plants/96artifacts byte-identical. Source/mask joins and compiler-temp exception disclosed.|\n"
  (ROOT/'notes/pending').mkdir(parents=True,exist_ok=True)
  (ROOT/'notes/pending/step1079_IDEAS_ROWS.md').write_text(pending)
