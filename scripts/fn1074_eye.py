@@ -22,7 +22,7 @@ def census():
  write(R/'EYE_KEY_SEAL1074.json',dict(rows=rows,sealed_before_plaintext_decode=True));x=read(R/'EYE_ACCESS1074.json');x.update(status='KEYS_SEALED',parent_calls=len(rows));write(R/'EYE_ACCESS1074.json',x);clock('stage3_keys_sealed');checkpoint('seal complete affine Eye key sets before text readout')
 def decode():
  clock('stage4_decode_before');pushed(R/'EYE_KEY_SEAL1074.json');rows=read(R/'EYE_KEY_SEAL1074.json')['rows'];null=read(R/'NULLS1074.json');ct=read(G/'inputs/EYE_INPUT.json')['ciphertext'];results=[]
- from m84_1073_readability import features,independent_features
+ from fn1074_readability import features,independent_features
  for r in rows:
   witnesses=[]
   for s in r['keys']:

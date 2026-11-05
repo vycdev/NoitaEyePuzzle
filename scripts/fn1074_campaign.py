@@ -38,7 +38,7 @@ def grade(phase):
    assert a['affine']+a['key']in sol
   nullreadable=0
   if ns:
-   from m84_1073_readability import features
+   from fn1074_readability import features
    nullreadable=sum(features(decode_solution(model,read(ROOT/e['null']['path'])['ciphertext'],s,kind=kind))['accepted_v3']for s in ns[:64])
   passed=complete and e['facts']['pass']and correct/sum(L)>=.98 and valid and(unique is not True or correct==sum(L))and not ns and neg['status']=='COMPLETE'
   grades.append(dict(model=model,case=e['case'],status=o['status'],legal_solutions=len(sol),complete=complete,correct=correct,total=sum(L),owner_pass=passed,exact=correct==sum(L),valid_all_nine_reencryption=valid,residuals_certified=valid,unique_plaintext=unique,facts=e['facts'],null_emissions=len(ns),null_status=neg['status'],null_readable_sample=nullreadable,selected=sol[0]if sol else None,planted_key=a['key'],ciphertext_equivalence='Selected independent literal inverse re-encrypts every character through the legal selected naming; planted source independently re-encrypts identically. Capped collections are not exhaustive and receive no gate credit.'))
