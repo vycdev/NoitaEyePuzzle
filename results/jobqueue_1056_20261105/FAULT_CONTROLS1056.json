@@ -1,0 +1,30 @@
+{
+  "canonical_faults": [
+    {
+      "caught": true,
+      "fault": "key_letter"
+    },
+    {
+      "caught": true,
+      "fault": "exhaustive"
+    },
+    {
+      "caught": true,
+      "fault": "unlisted_non_timing_field"
+    }
+  ],
+  "menu_restored_sha256": "5cda5100b112c27fbb4a389b6e80a0d149c29e81edb9a9fbf8918da57123bf15",
+  "status": "PASS",
+  "timing_only_identity_preserved": true,
+  "wrong_cap": {
+    "engine_launches": 0,
+    "reason": "REFUSED1056: cap/limit/e/orthography",
+    "refused": true
+  },
+  "wrong_menu_hash": {
+    "engine_launches": 0,
+    "reason": "ValueError: REFUSED1056: payload/menu hash results/jobqueue_1056_20261105/generated/package1021/original_menu.json",
+    "refused": true,
+    "returncode": 1
+  }
+}
