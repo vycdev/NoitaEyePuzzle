@@ -28,7 +28,7 @@ for fi,frame in enumerate(FRAMES):
   found=None
   for i in range(100):
    n,a=7,2;w=[rng.randrange(a),rng.randrange(a),0,0];q=list(range(n));rng.shuffle(q)
-   lead=[rng.randrange(a)for _ in range(h)];text=[[rng.randrange(a)for _ in range(5)]for _ in range(3)]
+   lead=[rng.randrange(a)for _ in range(h)];common=rng.randrange(a);text=[[common]+[rng.randrange(a)for _ in range(4)]for _ in range(3)]
    if mode:ct=physical('M61_A4',n,a,w,q,text=[lead+t for t in text])[1]
    else:ct=[rng.sample(range(n),h)+t for t in physical('M61_A4',n,a,w,q,text=text)[1]];ct=[ct[0][:h]+c[h:]for c in ct]
    p=packet(ct,text,frame,a,n,word=w,cap=20)

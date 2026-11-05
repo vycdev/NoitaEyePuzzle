@@ -60,7 +60,9 @@ def source_context(h):
   if isinstance(node,int):return node
   bs,end,children=node;return(bs,end-h,[shrink(c)for c in children])
  ctx['TOPO']=shrink(ctx['TOPO']);ctx['GROUPS']=[(bs,[s-h for s in starts])for bs,starts in ctx['GROUPS']]
- definitions(ROOT/'scripts/hy1019_sourceplant.py',['validate_framing','packet','provenance'],ctx)
+ src=(ROOT/'scripts/hy1019_sourceplant.py').read_text().replace('return part[0]','return part[0] if part else None').replace('return 1027','return sum(L)')
+ nodes=[n for n in ast.parse(src).body if isinstance(n,ast.FunctionDef)and n.name in ['validate_framing','packet','provenance']]
+ exec(compile(ast.Module(body=nodes,type_ignores=[]),'source1046','exec'),ctx)
  return ctx
 # Dynamic-length copy of the exact959 null law. Both framings construct
 # nulls on the retained suffix; the original leader is then prepended unchanged.
