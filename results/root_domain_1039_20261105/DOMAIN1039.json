@@ -1,0 +1,22 @@
+{
+  "distinction": "Adding offsets to every character shuffle, moving readers relative to the update, or choosing different offsets per body would change the model; these are not common initial offsets and are not silently substituted here.",
+  "explicit_extension": {
+    "bank_offset": "u in0..26: rotate the27even physical bank sites once before each body",
+    "common_reset": "same u,v and same free initial naming in all9bodies",
+    "orientation": "forward physical group rotation",
+    "reserve_offset": "v in0..55: rotate the56remaining physical sites once before each body"
+  },
+  "no_new_eye_inference": "Existing counts can transfer by this proof, but will be labelled historical rather than reported as a new census.",
+  "offset_pairs_per_xk": 1512,
+  "pilot_implication": "Every correct nonzero-offset plant must keep the same x,k under the narrow free-naming domain. The requested4/4narrow deaths are mathematically impossible. Run the frozen pilot anyway to demonstrate this before any Eye contact.",
+  "pinned_root": {
+    "fourth": "fixed zero placeholder; no A4 action or initial-state code reads this coordinate",
+    "k": "0..26, both b and the physical reader chart depend on k",
+    "third": "fixed zero placeholder; no A4 action or initial-state code reads this coordinate",
+    "x": "0..26, enters bank shift b+x and reserve shift 3b+x when b=(letter+k)mod27 is nonzero"
+  },
+  "proof": "Let H_k map chart sites to physical positions and R_uv be the common initial position permutation. With free bijective card naming q, set q0=H_k^-1 R_uv H_k q. Every offset initial physical card position R_uv(H_k(q[y])) equals H_k(q0[y]). Readers and every subsequent A4 action are unchanged. Thus all9plaintexts and ciphertexts coincide in both directions, with inverse q=H_k^-1 R_uv^-1 H_k q0. For each x,k the offset key spaces are bijective copies. In origin propagation, all bindings transform by one common permutation, preserving equalities, injectivity, forced suffix decoding and the first contradiction location. This remains true for arbitrary cribs and skeleton field constraints.",
+  "quotient_roots_per_entry": 729,
+  "raw_roots_per_entry": 1102248,
+  "status": "PROVED_COMMON_INITIAL_OFFSETS_ARE_GAUGE"
+}
