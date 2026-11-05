@@ -69,8 +69,8 @@ def fold():
    label,target=m.groups()
    if '://'in target or target.startswith(('/','#')):return m.group(0)
    path,sep,anchor=target.partition('#');dest=os.path.relpath((p.parent/path).resolve(),ROOT/'notes');return'['+label+']('+dest+('#'+anchor if sep else'')+')'
-  adjusted=re.sub(r'\[([^\]]+)\]\(([^)]+)\)',fix,raw.decode());marker='<!-- BEGIN_FOLD1047_'+p.stem+' -->'
-  already=raw.decode().strip()in text or adjusted.strip()in text or marker in text
+  adjusted=re.sub(r'\[([^\]]+)\]\(([^)]+)\)',fix,raw.decode());marker='<!-- BEGIN_FOLD1047_'+p.stem+'_'+hashlib.sha256(raw).hexdigest()[:12]+' -->'
+  already=raw.decode().strip()in text or adjusted.strip()in text
   if not already:text+='\n\n'+marker+'\n## Folded lane handoff — '+p.stem+'\n\n'+adjusted.rstrip()+'\n'
   rows.append(dict(path=rel,sha256=hashlib.sha256(raw).hexdigest(),bytes=len(raw),git_blob=blob or None,source_head=source_head,content=raw.decode(),already_folded=already,policy='Original labels, limits and hashes preserved; only relative Markdown links rebased from notes/pending to notes.'));p.unlink()
  ledger.write_text(text);old=read(R/'LEDGER_FOLD1047.json')if(R/'LEDGER_FOLD1047.json').exists()else dict(folded=[]);old['folded']+=rows;old.update(count=len(old['folded']),newly_folded_count=sum(not x.get('already_folded',False)for x in old['folded']),utc=dt.datetime.now(dt.timezone.utc).isoformat(),remaining_pending=len(list((ROOT/'notes/pending').glob('*_IDEAS_ROWS.md'))));write(R/'LEDGER_FOLD1047.json',old);return rows
