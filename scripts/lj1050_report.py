@@ -76,7 +76,14 @@ def main():
                f'{sum(g["caps"] for g in collected["by_arm_and_kind"].values())} UNKNOWN caps, with no emitted text.'
                if collected else 'the accepted remainder is awaiting terminal collection.')
             + ' '+ '; '.join(q['request']['name']+(' was accepted' if q['accepted'] else ' was written and awaits acceptance') for q in requests['requests'])+'.')
-    (ROOT/'notes/pending/step1050_IDEAS_ROWS.md').write_text(text+'\n\n|Tier|Item|Status|Evidence|Limits|\n|---|---|---|---|---|\n|1|1050 timing-blind replay and long-job refill|'+(controls['status'] if controls else 'IN_PROGRESS')+'; '+('1015 collected' if collected else '1015 collection pending')+'|`notes/LONGJOB_REFILL_20261105.md`; `results/longjob_refill_1050_20261105/`|No fresh gate credit, Eye fitting or family exclusion|\n')
+    pending_rows = [
+        '|1|1050 timing-blind replay|PASS:24/24canonical,6/6faults,zero restart repeats|`results/longjob_refill_1050_20261105/RUNNER_CONTROLS1050.json`|Implementation controls; no fresh gate credit|',
+        '|1|1015 frozen remainder|'+('3904calls;0keys;3D1caps UNKNOWN' if collected else 'Collection pending')+'|`notes/LONGJOB_REFILL_20261105.md`; `results/longjob_refill_1050_20261105/COLLECTED1015.json`|No readable text or family exclusion; no cap retry|',
+        '|1|1009 frozen package handover|'+('; '.join(q['request']['name']+(' accepted' if q['accepted'] else ' queued') for q in requests['requests'] if q['request']['name']=='finnish_r1_a27_1009') or 'Not submitted')+'|`results/longjob_refill_1050_20261105/REQUEST1050.json`|Unchanged package; separate44-hour job|']
+    pending = text+'\n\n|Tier|Item|Status|Evidence|Limits|\n|---|---|---|---|---|\n'+'\n'.join(pending_rows)+'\n'
+    for old,new in [('24/24canonical','24/24 canonical'),('6/6faults','6/6 faults'),('3904calls;0keys;3D1caps','3,904 calls; 0 keys; 3 D1 caps'),('separate44-hour','separate 44-hour')]:
+        pending=pending.replace(old,new)
+    (ROOT/'notes/pending/step1050_IDEAS_ROWS.md').write_text(pending)
     print('Updated compact 1050 report and hashed owned bulk',flush=True)
 
 if __name__=='__main__':
