@@ -9,7 +9,7 @@ def literal(w,text,n=83):
   cipher.append(body)
  return cipher
 def legal(w,arm,n=83,A=27,physical_table=None):
- cs=w['c'];assert len(cs)==n and all(0<c<n and math.gcd(c,n)==1 for c in cs)
+ cs=w['c'];assert 0<=w['key']<n;assert len(cs)==n and all(0<c<n and math.gcd(c,n)==1 for c in cs)
  if arm=='H27':assert all(pow(c,-1,n)<=A for c in cs)
  if physical_table is not None:
   assert all(physical_table[state][a]==(state+(a+1)*cs[state])%n for state in range(n)for a in range(A))
