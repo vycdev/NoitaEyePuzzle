@@ -67,6 +67,9 @@ def solve(m,cipher,label,lo=0,hi=None,fault=0,enforce=None,laws=False,cap=None):
  hi=DOMAINS[m]if hi is None else hi
  if enforce is None:enforce=m not in ['DTRI','S3C7C41','W13C5']
  if cap is None:cap=300 if m=='FOLDA81'else 1800 if m in ['DTRI','S3C7C41','W13C5']else 120
+ remaining=11700-(dt.datetime.now(dt.timezone.utc)-START).total_seconds()
+ if remaining<=0:raise subprocess.TimeoutExpired('frozen-overall-budget-reserve',0)
+ cap=min(cap,remaining)
  inp=G/'inputs'/f'{label}.txt';inp.parent.mkdir(parents=True,exist_ok=True)
  inp.write_text(str(len(cipher))+'\n'+'\n'.join(str(len(b))+' '+' '.join(map(str,b))for b in cipher)+'\n')
  args=[str(G/'ec1075_engine'),m,str(lo),str(hi),str(fault),str(int(enforce))]+(['laws']if laws else [])
