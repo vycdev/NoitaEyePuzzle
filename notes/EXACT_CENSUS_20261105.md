@@ -1,70 +1,72 @@
-# Exact finite-machine Eye censuses, step1070 — November5,2026
+# Exact finite-machine Eye censuses — step 1070
 
-Start **2026-11-05 12:53:19UTC**; one computational worker, numerical libraries one thread; at most two task workers during the independent admissibility check. Hard cap3.5hours, no new machine after180minutes. Owned paths are `scripts/ec1070*`, `results/exact_census_1070_20261105/`, this report and the1070pending files. No shared ledger, README, AGENTS or map edits.
+Started **2026-11-05 12:53:19 UTC**. Numerical research finished at 13:58:32 UTC; the independent recount finished at 14:00:13 UTC. All work stays within the 3.5-hour awake limit. Production uses one computational worker and one thread per numerical library; at most two workers overlap during independent checks.
 
-The detector's copied-plaintext premises are unproven after1065. This run uses direct exact legality of each paid finite recipe, independent of those premises. SD_TRIPLE, RAIL3, SD_SWAP, QROW and TRIROW are not repeated; FOLD4 remains excluded. No new group-wide exclusion or unrestricted naming claim is made.
+**WALL9 and WALL82 each have zero legal keys over all 16,777,216 nominal keys. No readable Eye plaintext appeared.** These are exact exclusions of their frozen finite recipes, independent of the detector's unproven copied-plaintext premises. They do not exclude their entire permutation groups, other reset priors or free output naming.
 
-## Outcomes
+## Per-machine results
 
-- **AQ82: PILOT_FAIL**; 45,763,544 nominal / 166 admissible; pilot 2; gate not run; no Eye call.
-- **AT82: PILOT_FAIL**; 45,763,544 nominal / 166 admissible; pilot 3; gate not run; no Eye call.
-- **ABIT82: PILOT_FAIL**; 45,763,544 nominal / 249 admissible; pilot 0; gate not run; no Eye call.
-- **AQ41: PILOT_FAIL**; 45,763,544 nominal / 664 admissible; pilot 2; gate not run; no Eye call.
-- **DTRI: CONTROL_FAIL**; 45,763,544 nominal / 0 admissible; pilot not run; gate not run; no Eye call.
-- **S3C7C41: CONTROL_FAIL**; 45,763,544 nominal / 0 admissible; pilot not run; gate not run; no Eye call.
-- **W13C5: CONTROL_FAIL**; 45,763,544 nominal / 0 admissible; pilot not run; gate not run; no Eye call.
-- **SD_TRIT: PILOT_FAIL**; 6,480 nominal / 6,480 admissible; pilot 2; gate not run; no Eye call.
-- **RAILRING: PILOT_FAIL**; 164 nominal / 164 admissible; pilot 3; gate not run; no Eye call.
-- **FOLDMOB: PILOT_FAIL**; 531,360 nominal / 531,360 admissible; pilot 3; gate not run; no Eye call.
-- **WALL9: EYE_EMPTY**; 16,777,216 nominal / 16,777,216 admissible / 0 legal; pilot 4; gate 4/4; 6.575372s.
-- **RAILPAIR: GATE_FAIL**; 16,777,216 nominal / 16,777,216 admissible; pilot 4; gate 2/4; no Eye call.
-- **WALL81: PILOT_FAIL**; 16,777,216 nominal / 16,777,216 admissible; pilot 0; gate not run; no Eye call.
-- **WALL82: EYE_EMPTY**; 16,777,216 nominal / 16,777,216 admissible / 0 legal; pilot 4; gate 4/4; 6.596301s.
-- **FOLDA81: DEFERRED**; 16,777,216 nominal / 16,777,216 admissible; pilot 0; gate not run; no Eye call.
+- **AQ82: PILOT_FAIL** — pilot 2/4; gate not run; no Eye call.
+- **AT82: PILOT_FAIL** — pilot 3/4; gate not run; no Eye call.
+- **ABIT82: PILOT_FAIL** — pilot 0/4; gate not run; no Eye call.
+- **AQ41: PILOT_FAIL** — pilot 2/4; gate not run; no Eye call.
+- **DTRI: CONTROL_FAIL** — pilot not run; gate not run; no Eye call.
+- **S3C7C41: CONTROL_FAIL** — pilot not run; gate not run; no Eye call.
+- **W13C5: CONTROL_FAIL** — pilot not run; gate not run; no Eye call.
+- **SD_TRIT: PILOT_FAIL** — pilot 2/4; gate not run; no Eye call.
+- **RAILRING: PILOT_FAIL** — pilot 3/4; gate not run; no Eye call.
+- **FOLDMOB: PILOT_FAIL** — pilot 3/4; gate not run; no Eye call.
+- **WALL9: EYE_EMPTY** — pilot 4/4; gate 4/4; 0/16,777,216 legal keys; Eye 6.575 seconds.
+- **RAILPAIR: GATE_FAIL** — pilot 4/4; gate 2/4; no Eye call.
+- **WALL81: PILOT_FAIL** — pilot 0/4; gate not run; no Eye call.
+- **WALL82: EYE_EMPTY** — pilot 4/4; gate 4/4; 0/16,777,216 legal keys; Eye 6.596 seconds.
+- **FOLDA81: DEFERRED** — pilot 0/4; gate not run; no Eye call; one 120-second pilot cap remains UNKNOWN.
 
-No readable Eye plaintext appeared. Readable synthetic public-domain prose is supplied only by the planted controls; it is not Eye evidence. Every permitted actual call is unique per machine, at the frozen settings and full nominal domain. `STATUS1070.json` and the per-machine Eye/gate seals hold exact counts and wall times. REQUEST_DRAFT_1070_READY exists: **True**, always unsubmitted.
+Both Eye calls are unique and consumed. The other thirteen machines have no Eye call. Eight failed pilots, RAILPAIR failed its fresh gate, three have empty lawful domains, and FOLDA81 has a capped pilot. These are the unchanged outcomes of this task's stronger **4/4 exact** rule; no failure is regraded under the standing 98% plus proven-equivalence rule.
 
-## Pins, reservations and framing
+[REQUEST_DRAFT_1070_READY.json](../results/exact_census_1070_20261105/REQUEST_DRAFT_1070_READY.json) exists and is **unsubmitted**. It contains only FOLDA81: domain 16,777,216, measured full-domain price 106.950 seconds, the frozen 120-second call budget, and pinned pilot/protocol receipts. Its capped call has no recovery or exclusion credit. The three completed FOLDA81 plants also failed exact recovery.
 
-RESERVATIONS1070 and FREEZE1070 were pushed before any plant (initial freeze commit b373979f5). PINS1070 authenticates1058/1061recipe code,1065explicit enumerator and exact solver, gate/null protocol and canonical933packet hash `92163ee334b3dc0d2becc9c2cf2c6b6261235b475ce31744ffa7c3132d64d94f`. Body lengths are98/102/117/101/136/123/118/119/113, totaling1027characters. The packet is opened only inside a particular passing machine's gated Eye/null stage; no pre-gate Eye read or hash occurs.
+## Frozen scope and input discipline
 
-Freshness audits cover accessible committed reservation/source metadata from1004and1006–1070 across the clones, with explicit `used_ids` and `books` discovery. FRESHNESS_DELTA1070 corrects an initial overbroad `tolerant` namespace filter to the protected1015alias only, adding permitted1006/1011/1016metadata before plants. Protected1045/1050/1015aliases remain excluded, with missing-step metadata disclosed. Own1070 reservations are removed from the foreign collision union; all240candidate IDs are disjoint. Only exact safe metadata blobs are parsed, never protected scientific containers. Source preflights, raw/normalized/collapsed hashes and URLs are committed per cohort. When an original8-candidate pool lacks4eligible books, SOURCE_REPAIR_FREEZE1070 appends unused freshness-checked reservations from zero-lawful-domain machines before any affected cohort plants. The initial partial source freeze is preserved, no sealed cohort is retried, and all recipe/solver/seed/selection/gate/null rules stay unchanged. Pilot/gate books are distinct, unique per machine; training PG11/84is report-only and not a fresh plant source.
+[RESERVATIONS1070](../results/exact_census_1070_20261105/RESERVATIONS1070.json) and [FREEZE1070](../results/exact_census_1070_20261105/FREEZE1070.json) were pushed before any plant in **b373979f5**. Recipe copies replace only the historical bookkeeping imports. Emission, action order, previous-letter context, body resets, fixed readers, numeric labels and paid key domains remain exactly as frozen in 1058/1061. SD_TRIPLE, RAIL3, SD_SWAP, QROW and TRIROW are not repeated; FOLD4 remains excluded.
 
-## Exact models and qualification
+The canonical 933 framing has body lengths 98/102/117/101/136/123/118/119/113, totaling 1,027 characters, and packet SHA-256 `92163ee334b3dc0d2becc9c2cf2c6b6261235b475ce31744ffa7c3132d64d94f`. Only a machine with a pushed passing gate opens the packet inside its Eye/null stage. No pre-gate Eye packet read, hash or fit occurs. Zero-witness Eye inputs are not reopened during closeout; the manifest reuses their sealed call pins.
 
-The unchanged1058admissibility predicate quantifies all27current ranks,27previous ranks and27possible next ranks; a key is legal only if no next emitted card can double. Q is irrelevant to this predicate. Native forward-image enumeration of551,368core tuples times83q values agrees with an independent NumPy inverse-site census: AQ82/AT82/ABIT82/AQ41have166/166/249/664lawful keys. DTRI/S3C7C41/W13C5havezero, so a lawful full-size control or plant is impossible without changing the frozen model. These three remain CONTROL_FAIL, no pilot/gate/Eye call. The zero-lawful-domain result is source-free, but is not reported as a consumed Eye census.
+Freshness audits read accessible, committed source/reservation metadata for 1004 and 1006–1070, including explicit `used_ids` and `books` fields. An initial overbroad namespace filter omitted allowed 1006/1011/1016 metadata; the corrected delta was pushed before plants in **1a0f95b28**. Protected 1015/1045/1050 aliases remain excluded before listing or reading. The 240 reserved candidate IDs are disjoint from the accessible foreign union, excluding this run's own reservation from that union.
 
-Every qualified machine has at least4complete reduced key-and-text comparisons against the literal Python forward-deck oracle, one full-size supplied lawful key roundtrip and three caught semantic faults: action-before-emission, omitted body reset and ignored last observed label. Native witness lists retain every legal key/text pair; no scorer filters or selects. Reduced domains are contiguous paid rank intervals; the full83-card physical action is retained.1058lawful intervals span every83q of an enumerated lawful core.
+Four initial pilot pools had only three eligible English prose books; WALL82's gate pool had two. Separately pushed source-only supplements append unused, freshness-checked reservations from the zero-lawful-domain machines **before the affected cohort is planted**. Original partial source freezes are preserved. No sealed pilot or gate is retried, and no recipe, solver, seed, selector, null law, budget or grading rule changes. Source choice follows the same deterministic eligibility filter and candidate order. Raw, normalized and collapsed hashes, titles and public URLs are retained in the source receipts. Pilot and gate books are separate; PG11/84 train only the report-only v3 card.
 
-Development receipts are preserved. Initial1058qualification mistakenly sampled nominal rather than lawful keys; those raw mechanical diagnostics had admissibility disabled and they were outside the lawful subset and provisional setup flags were not valid-key solver failures. Final lawful controls were completed before any plant; no failed valid-key control was regraded. An initial WALL9price hit120seconds; resetting fixed factoradic prefixes efficiently and restricting parity computation to the moved suffix preceded a complete new qualification/price pass. The frozen production engine is unchanged after ENGINE_FREEZE1070/CAMPAIGN_FREEZE1070. Models whose lawful domain is empty remain blocked by the recipe rule.
+## Qualification and lawful domains
 
-## Sealed pilots, gates and Eye calls
+One C++ engine performs the exact census. Sparse physical actions, inverse card/block positions and incremental factoradic resets improve its speed while preserving every paid key. Initial WALL9 implementations hit the 120-second pricing cap; all implementation changes and a complete qualification rerun precede the production freeze. Final measured full-domain prices include WALL9 27.892 seconds, RAILPAIR 13.798, WALL81 57.392, WALL82 59.461 and FOLDA81 106.950.
 
-The frozen source generator joins verbatim normalized prose windows to impose36opening forks and18shifted34-character synthetic copies. It is not nine continuous documents, and does not impose the actual Eye49-cell equality mask or claim all detected passages are true copies. Source eligibility (English header,25000normalized characters,at least45%long nonempty lines) and deterministic candidate order are fixed before plants.1058keys are sampled uniformly from legal cores times q; others from the full nominal integer domain. No key/source redraw follows a plant outcome.
+Each of the twelve qualified machines passes four complete reduced key/text comparisons against literal Python deck simulation, a full-size supplied lawful-key round trip, and detection of three faults: action before emission, missing body reset and an ignored last label. Reduced domains retain the full 83-card physical recipe. Comparison uses complete witness sets, including plaintexts. No language score selects or prunes a key; the selector is the first legal paid key.
 
-Each machine requires4/4exact pilot texts, then4/4fresh exact gate texts from untouched books; every character and all9body re-encryptions pass. Each cohort's four common-label-permutation nulls must emit zero legal texts. All8outputs are sealed and pushed before evaluator answers reopen. This is same-executor procedural separation, not OS-enforced or independent-human blindness. The task's exact4/4rule is stronger than the standing98%+proven-equivalence gate, which remains unchanged.
+The frozen 1058 admissibility condition forbids adjacent doubles for every current rank, previous rank and possible next rank. Reset q cannot change this equality condition. Native forward-image checks over 551,368 core tuples agree with an independent NumPy inverse-site census:
 
-Passing gate receipts and the Eye freeze are pushed, then four actual-parent common-bijection null outputs are sealed and pushed, then the sole parent call runs. These nulls preserve all equality/isomorph structure under common conjugacy; no exchangeability or significance claim is made. Every emitted legal key and full plaintext would be retained, independently re-encrypted and checked using frozen report-only A27v3. No post-Eye fitting, parameter variation, packet re-framing or repeated actual census is permitted.
+- AQ82: 166 lawful keys; AT82: 166; ABIT82: 249; AQ41: 664.
+- DTRI, S3C7C41 and W13C5: **zero lawful keys** out of 45,763,544 nominal tuples each.
 
-## Recount and delivery
+A lawful full-size control or plant cannot be generated for those three without changing the frozen recipe, so they remain CONTROL_FAIL and receive no pilot, gate or Eye call. Their raw mechanical diagnostics earn no lawful-recovery credit. Initial qualification mistakenly sampled nominal rather than lawful 1058 keys; the valid-key controls were completed before any plant, with the initial setup flags retained in development receipts.
 
-RECOUNT1070 independently re-encrypts **3,458emitted key/text pairs /1,181,748characters**, including **2,561ordinary** and **897deliberate-fault** pairs under their disclosed rules. It accounts for **1203complete calls /5,021,992,008nominal paid keys covered** across development, qualification, prices, pilots, gates and Eye/null calls; exact q-independent legality rejection counts all paid qvalues without looping illegal qentries. Repeated diagnostics earn no extra recovery credit. **1 capped production calls remain UNKNOWN with zero coverage/recovery credit**; their sealed receipts are listed separately in RECOUNT1070. Zero-witness Eye inputs are not reopened at closeout. The generated manifest hashes every task-local input, evaluator answer, output, public book, table and binary; all bulk stays ignored.
+## Sealing, gates and nulls
 
-Artifact budget, Python ASTs, C++syntax and whitespace are checked before the final commit. No research-map build is run in this side lane. All task/temp/cache writes stay in this repository; other clones are read-only source/metadata locations. No private fixture/scratch search, historical Eye answer, protected long-job scientific content, game/Steam/login, global install, external research post/contact, other-process intervention, power/system setting or event-log access occurs. The requested Git pushes are the only external writes.
+The frozen generator joins public-domain prose windows to impose 36 opening forks and 18 shifted 34-character synthetic copies. It does not impose the actual Eye equality mask or assume every detected passage is a true copy. No plant outcome triggers a key or source redraw.
 
-Checkpoint history before final closeout:
+Each machine needs four exact pilot texts, followed by four exact fresh gate texts from untouched books. Every character must match and all nine bodies must re-encrypt. Each cohort has four common-label-permutation nulls requiring zero legal emissions. All eight outputs are sealed and pushed before answers reopen. This is same-executor procedural separation, not independent-human or OS-enforced blindness.
 
-- 90e6e5806 Step1070: WALL82 single full-domain Eye census EYE_EMPTY legal0
-- d29f04bc8 Step1070: WALL82 push four sealed Eye-parent isomorph null outputs
-- 368be6121 Step1070: WALL82 push passing gate and one-call Eye freeze
-- d75ff1ab8 Step1070: freeze fresh source-only preflight supplements before any affected cohort plants
-- 1de1489f2 Step1070: freeze fresh source-only preflight supplements before any affected cohort plants
-- 403c2c614 Step1070: WALL9 single full-domain Eye census EYE_EMPTY legal0
-- e0643823f Step1070: WALL9 push four sealed Eye-parent isomorph null outputs
-- 389cba781 Step1070: WALL9 push passing gate and one-call Eye freeze
-- 85fd66a5c Step1070: freeze tested census implementation, independent lawful domains and report-only v3 card before plants
-- 512bc86f6 Step1070: checkpoint complete per-machine controls, admissibility census and measured full-domain prices
-- 1a0f95b28 Step1070: push corrected1006-1070 reservation delta before any plant
-- b373979f5 Step1070: push source reservations and frozen fifteen-machine exact census protocol before plants
+WALL9 and WALL82 each pass pilot 4/4, gate 4/4 and all required nulls. Passing gate and Eye-freeze receipts are pushed, then four actual-parent null outputs are sealed and pushed, then the sole parent call runs. Common bijections preserve all equality/isomorph structure; no exchangeability or significance claim is made. The frozen v3 language check is report-only and would inspect every legal Eye emission; both parent censuses have none.
 
-NEXT: Run a fresh98percent-plus-certified-equivalence gate for RAILRING using the frozen exact decoder; keep every1070strict4of4verdict unchanged.
+Several failed pilot selections differ from the planted prose in only 9 of 1,027 characters while re-encrypting exactly. They still fail this task's exact 4/4 requirement. A future 98%-plus-equivalence gate requires a new freeze and fresh plants; these cohorts confer no such gate credit.
+
+## Recount, artifacts and delivery
+
+[RECOUNT1070](../results/exact_census_1070_20261105/RECOUNT1070.json) independently re-encrypts **3,458 emitted key/text pairs / 1,181,748 characters**: 2,561 ordinary diagnostic pairs and 897 intentional-fault pairs under their recorded rules. It accounts for 1,203 completed calls covering 5,021,992,008 nominal paid keys across development, controls, prices and production. Exact q-independent rejection covers all illegal q values without individual iteration. Repeated diagnostics earn no extra scientific credit. The one capped production call is listed separately as UNKNOWN with zero coverage credit.
+
+[GENERATED_MANIFEST1070](../results/exact_census_1070_20261105/GENERATED_MANIFEST1070.json) binds 1,811 ignored generated files (89,260,739 bytes), including public sources, synthetic inputs, separate answers, outputs, tables and binaries. Source URLs, fixed seeds, compiler command and reproduction stages are committed. Reproduction must use a new owned output directory/clock and must never replay a consumed Eye stage. The successful recount was reused unchanged after recreating the owned pending directory following concurrent ledger folding; [CLOSEOUT_REUSE1070](../results/exact_census_1070_20261105/CLOSEOUT_REUSE1070.json) authenticates the unchanged call log.
+
+Python AST, C++ syntax, whitespace and staged artifact-budget checks pass. Only `ec1070*`, `exact_census_1070_20261105`, this report and the 1070 pending rows are written. Shared IDEAS/README/AGENTS/map files and other pending files are untouched; no research-map build runs. All task/temp/cache writes are repository-local. There is no private-fixture/scratch search, historical-answer or protected-job scientific access, game/Steam/login, install, contact, external research post, other-process intervention, system/power change or event-log access. Git delivery is explicitly requested.
+
+Key pushed checkpoints: freeze **b373979f5**; corrected freshness **1a0f95b28**; controls/prices **512bc86f6**; production freeze **85fd66a5c**; WALL9 parent **403c2c614**; WALL82 parent **90e6e5806**; independent recount/manifest **db670c799**. Detailed per-cohort seals preserve the full checkpoint chain.
+
+NEXT: Run a fresh 98%-plus-certified-equivalence gate for RAILRING using the frozen exact decoder, preserving every 1070 verdict.
