@@ -1,0 +1,112 @@
+{
+  "arms": [
+    "baseline24",
+    "marks24",
+    "marks0"
+  ],
+  "before_plants": true,
+  "binary": {
+    "bytes": 97192,
+    "path": "results/special_symbol_1062_20261105/generated/pengine",
+    "sha256": "149d3b4cf7ef521c5467a65b8fe9fa4adf7aae5983f396309fe9485d6866d3cb"
+  },
+  "books": [
+    35414,
+    49621
+  ],
+  "code": [
+    {
+      "bytes": 751,
+      "path": "scripts/ss1062_pcommon.py",
+      "sha256": "961fe9a74faea13fe86917dd1d338d8501ca7fbf605fb4f1ecef4974de389e8b"
+    },
+    {
+      "bytes": 12616,
+      "path": "scripts/ss1062_pengine.cpp",
+      "sha256": "e0287fa84463296aceed07b35696b9922c7eb5579e915cca1aae0acdbf9b0e30"
+    },
+    {
+      "bytes": 2231,
+      "path": "scripts/ss1062_prun.py",
+      "sha256": "ced5fc79067046fe25a7b9a425930d7c80e71acba7e8988c6c5f78df16717063"
+    },
+    {
+      "bytes": 1384,
+      "path": "scripts/ss1062_pactions.py",
+      "sha256": "239e12818ff664cf9768151be01718462ab2a85e8ec9562471e97a89fe6342e9"
+    },
+    {
+      "bytes": 2825,
+      "path": "scripts/ss1062_pphysical.py",
+      "sha256": "042b7b7c9cff8a3d0402ae28300fd30df1a3db5f04d90b2e410b925ba55c5e41"
+    },
+    {
+      "bytes": 4231,
+      "path": "scripts/ss1062_marksource.py",
+      "sha256": "d9fd020f31e6d111e5d291bbad67b13b070888ebaec9ec10351922dddc41ae4d"
+    },
+    {
+      "bytes": 12322,
+      "path": "scripts/ss1062_pcampaign.py",
+      "sha256": "1dd2ea4e398d31d96adb74310b1c229c9acd8c5e35d278a7ddef82fba7f696c2"
+    },
+    {
+      "bytes": 9855,
+      "path": "scripts/ss1062_facts.py",
+      "sha256": "baf3bc3797342bb5399701b249398bc2031f9bc8dd0a41f1f161db08d0e9206f"
+    }
+  ],
+  "controls": {
+    "bytes": 47437,
+    "path": "results/special_symbol_1062_20261105/P1_CONTROLS1062.json",
+    "sha256": "daedf7d45411ee4a2183e6750997c294cbfbcf679b107e991881421cf3398817"
+  },
+  "gain": "MARKS_GAIN if either marks arm>=3of4,or beats baseline by>=2with all four nulls silent;else MARKS_NO_GAIN. Only>=3of4arm can advance to fresh owner gate.",
+  "gate_books": [
+    47634,
+    75017
+  ],
+  "glyph_scope": "Synthetic out-of-alphabet marks83/84 are disjoint from83ordinary deck labels:85possible glyphs. Eye marks28/35 would leave81observed ordinary glyphs in an83-card model. The equation-level solver allows unused labels; this is a declared support-distribution mismatch,not an81-card model or empirical support match.",
+  "model": {
+    "bytes": 59603148,
+    "path": "results/special_symbol_1062_20261105/generated/models/A27_order5.bin",
+    "sha256": "a859a9ba10d5408cb17aa4693ccf0d4d45f4da69af7fefee1d948f890bc0f1be"
+  },
+  "null_binary": {
+    "bytes": 35016,
+    "path": "results/special_symbol_1062_20261105/generated/pnull.dylib",
+    "sha256": "619350a6120c6e308a14d16ed22ae49153d163ae6d20e24ee8ec8c41929b9938"
+  },
+  "null_count": 4,
+  "owner_released_pool": true,
+  "paired_baseline": "All arms decode identical stripped ordinary stream. baseline24 has only24letters in E1/W1. marks24 additionally knows14literalSPACE positions after removed marks. marks0 has only those14SPACE cribs. Baseline means no mark information; it does not treat mark glyphs as letters.",
+  "per_call_seconds": 300,
+  "portfolio": "P1 exactly ANNEAL60then unseeded LDS240; all729 A4 pairs,numeric order,free83-label naming,first legal witness,limit1. Sparse crib holes have no constraint.",
+  "positive_count": 4,
+  "seal": "Same-executor procedural split: all24outputs sealed before evaluator answers reopen; solvers receive ciphertext and frozen crib array only,never key/source/fulltext. No OS-level or human blinding claimed.",
+  "seed_law": "1062300000+i source;1062310000+i key;1062320000+i null;1062330000+i markclass;1062500000+i search shared across arms",
+  "shape": [
+    24,
+    24,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "source_law": "1027-cell Eye lengths.14pass-through marks(7of each)inserted at exact public punctuation/clause boundaries outside18planted34-character copy spans and beyond openings. Underlying ordinary stream1013cells,per-body lengthsL-[1,1,0,1,2,5,1,2,1]. Public normalized windows,seams disclosed. Boundaries selected before key,never source/key redraw.36forks/18source copies,no49mask conditioning.",
+  "sources": {
+    "bytes": 9396,
+    "path": "results/special_symbol_1062_20261105/SOURCE_PREFLIGHT1062.json",
+    "sha256": "b44ae65fee930e5bb256e46077a0cb6f5d1dde4f06cda7d2c57457a9d64fc410"
+  },
+  "success": "Owner>=98% correct with selected legal key exactly reencrypting every ordinary cell and reinserting fixed mark glyphs to reproduce full marked packet; planted key also reencrypts. Every residual explicitly certified by both legal reencryption witnesses. No readable null output; stricter0legal null emissions required. Unique plaintext models need exact.",
+  "table": {
+    "bytes": 1633689,
+    "path": "results/special_symbol_1062_20261105/generated/A27_N83.actions",
+    "sha256": "9df03d0cdd31a1a15722ddf5a24e7bd8c081f99ab08e05b29d424e6cf3ed7824"
+  },
+  "workers": 2
+}
