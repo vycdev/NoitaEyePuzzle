@@ -1,0 +1,72 @@
+{
+  "code": {
+    "scripts/lj1050_canonical.py": "5232807f0da070933145277133d68801e49028f70dfb797260849b7de2f948b9",
+    "scripts/lj1050_tt1015.py": "6cc0a4d13c3c81af945f909d3f76866ca1b33fccb86919d622534b67964023a6"
+  },
+  "evidence": {
+    "joint_duration_accumulation_lines": [
+      99,
+      102,
+      108,
+      114,
+      117
+    ],
+    "keyword_output_line": 125,
+    "other_measured_output_fields": [],
+    "path": "scripts/jb1008_engine.cpp",
+    "seconds_definition_line": 24,
+    "sha256": "3582ec5d3255650f0af5db35e3d8b108c85aac665716fd17ffdd75652bca240f",
+    "summary_output_line": 130
+  },
+  "frozen_before_any_rerun": true,
+  "no_new_eye_calls_in_controls": true,
+  "owner_direction": "step1050 timing-blind replay rule supersedes step1045 raw-byte equality requirement only",
+  "removed_fields": [
+    "seconds",
+    "joint_seconds"
+  ],
+  "runner_changes": {
+    "changes": [
+      "task-owned production and separate control paths",
+      "import frozen canonicalizer",
+      "read step1050 admission receipt; authenticate referenced receipt paths",
+      "permit replay storage outside production output"
+    ],
+    "original_sha256": "bc649546f0685c9d3bc1c0ca1baa9f245b5b7e6b8ac511211502132a0a6b2e71",
+    "unchanged_source_sections": [
+      "parse_packet",
+      "validate_packet",
+      "packet",
+      "replay_plan",
+      "Runner",
+      "preflight",
+      "physical_module",
+      "check_witness"
+    ]
+  },
+  "scope": "Only exact top-level fields of engine output rows, never nested fields",
+  "serialization": {
+    "allow_nan": false,
+    "encoding": "UTF-8",
+    "ensure_ascii": true,
+    "format": "ordered array of parsed JSONL objects",
+    "nested_fields": "all preserved",
+    "row_order": "preserved",
+    "separators": [
+      ",",
+      ":"
+    ],
+    "sort_keys": true,
+    "unknown_fields": "preserved and compared"
+  },
+  "success": {
+    "canonical_replays": "24/24 identical; every non-timing value identical",
+    "fault_controls": "6/6 key letter, text character, status, exhaustive flag, witness, unlisted non-timing field detected",
+    "nulls": "8 replayed gate nulls empty;800 historical Eye-parent nulls authenticated exhaustive EMPTY",
+    "plants": "8 planted keys returned; all emitted witnesses independently re-encrypt all nine bodies",
+    "refusal": "wrong cap and wrong menu hash before engine launch",
+    "restart": "512-call historical gate-null interruption/resume; no completed repeats; equal canonical final state"
+  },
+  "timings": "Stored separately with row indices, both original and replay values; raw output hashes retained",
+  "utc": "2026-11-05T04:37:00.293363+00:00"
+}
