@@ -1,0 +1,339 @@
+{
+  "affine": {
+    "domains": {
+      "FOLD11": 3798374152,
+      "RANK7": 3798374152,
+      "ROTATE7": 3891582322,
+      "WEAVE3": 3798374152
+    },
+    "enumeration": "Map a,b then clock u,v; t>=1 legality does not depend on q and prunes whole83-q subtrees exactly. Enumerate q only after every suffix is legal.",
+    "law": "L(n)=(a*n+b)mod83;a=1..82,b=0..82",
+    "maps": 6806
+  },
+  "binaries": [
+    {
+      "bytes": 57112,
+      "path": "generated/fn1074/free",
+      "sha256": "f15c681bd9c3f3186b5e2b8ba02959194c76e9436e2e065343a2c7570e06e9bb"
+    },
+    {
+      "bytes": 39064,
+      "path": "generated/fn1074/affine",
+      "sha256": "af84c23a6467f3598f46bcb5e3d50eb9089fd4d76644abc457037248d3b623d9"
+    }
+  ],
+  "cap_seconds_per_call": 120,
+  "charts": [
+    {
+      "alphabet": "a..z,SPACE=26",
+      "bits": 19.09014344058309,
+      "cheapness": 1.0,
+      "disposition": "KEEP_ORDERED",
+      "domain": 558092,
+      "facts": "83 possible output labels; clock/key mixing aims for near-flat counts (measured prospectively, never automatic). Deletion or positive increment proves no adjacent doubles. Common reset and injective rows preserve shared-prefix forks at2/5/9/20/24. Source-window joins condition the E1/W1 24=4!4=4!13= mask; state-merging hole charts can rejoin after divergence. No claim every source/key generates the mask.",
+      "id": "RANK7",
+      "inverse": "For each complete key, reconstruct the pre-emission state, try all27 input letters, require exactly one matching output at every position and replay every body. Enumerate keys lexicographically(u,v,q); no text score, crib, book identity or passage constraint.",
+      "key": {
+        "intervals": "half-open",
+        "q": [
+          0,
+          83
+        ],
+        "u": [
+          0,
+          82
+        ],
+        "v": [
+          0,
+          82
+        ]
+      },
+      "nearest_prior": "Punctured-affine preflight120 and M73 EXCL: delete-previous rank is prior. Here the row depends only on the paid two-speed public clock, not previous source ranks or a reversible affine action.",
+      "novelty": "NEW",
+      "persona": "marquetry veneer cutter",
+      "plausibility": 0.7,
+      "prediction": "At a fixed clock, plaintext ranks must occupy the stated27-way chart; the leading arbitrary near-class deck has no such clock-only chart. Hole charts admit state coalescence under common continuation, unlike a permutation on full deck states.",
+      "product": 0.7,
+      "rank": 1,
+      "recipe": "h=(u*t+v*floor(t/7)) mod82; r=(a+h) mod82; emit H(r,p). Reset p=q at each body; t starts0 and increments once per emitted character; after emission p=output. H(r,p)=r+1[r>=p]. All labels are canonical numeric0..82; no other naming/key.",
+      "safe_adapter": {
+        "machine_excluded": false,
+        "rank": 1,
+        "status": "CONDITIONAL_ONLY"
+      }
+    },
+    {
+      "alphabet": "a..z,SPACE=26",
+      "bits": 19.125118294040774,
+      "cheapness": 1.0,
+      "disposition": "KEEP_ORDERED",
+      "domain": 571787,
+      "facts": "83 possible output labels; clock/key mixing aims for near-flat counts (measured prospectively, never automatic). Deletion or positive increment proves no adjacent doubles. Common reset and injective rows preserve shared-prefix forks at2/5/9/20/24. Source-window joins condition the E1/W1 24=4!4=4!13= mask; state-merging hole charts can rejoin after divergence. No claim every source/key generates the mask.",
+      "id": "ROTATE7",
+      "inverse": "For each complete key, reconstruct the pre-emission state, try all27 input letters, require exactly one matching output at every position and replay every body. Enumerate keys lexicographically(u,v,q); no text score, crib, book identity or passage constraint.",
+      "key": {
+        "intervals": "half-open",
+        "q": [
+          0,
+          83
+        ],
+        "u": [
+          0,
+          83
+        ],
+        "v": [
+          0,
+          83
+        ]
+      },
+      "nearest_prior": "M73 EXCL and M64 regular-step rotor: this rotates the deletion order itself, so both the omitted point and wrap boundary move, rather than merely shifting a residue or naming a deck.",
+      "novelty": "NEW",
+      "persona": "tapestry cartoon pricker",
+      "plausibility": 0.68,
+      "prediction": "At a fixed clock, plaintext ranks must occupy the stated27-way chart; the leading arbitrary near-class deck has no such clock-only chart. Hole charts admit state coalescence under common continuation, unlike a permutation on full deck states.",
+      "product": 0.68,
+      "rank": 2,
+      "recipe": "o=(u*t+v*floor(t/7)) mod83; z=(p-o) mod83; emit (o+H(a,z)) mod83. Reset p=q at each body; t starts0 and increments once per emitted character; after emission p=output. H(r,p)=r+1[r>=p]. All labels are canonical numeric0..82; no other naming/key.",
+      "safe_adapter": {
+        "machine_excluded": false,
+        "rank": 1,
+        "status": "CONDITIONAL_ONLY"
+      }
+    },
+    {
+      "alphabet": "a..z,SPACE=26",
+      "bits": 19.09014344058309,
+      "cheapness": 0.8,
+      "disposition": "KEEP_ORDERED",
+      "domain": 558092,
+      "facts": "83 possible output labels; clock/key mixing aims for near-flat counts (measured prospectively, never automatic). Deletion or positive increment proves no adjacent doubles. Common reset and injective rows preserve shared-prefix forks at2/5/9/20/24. Source-window joins condition the E1/W1 24=4!4=4!13= mask; state-merging hole charts can rejoin after divergence. No claim every source/key generates the mask.",
+      "id": "FOLD11",
+      "inverse": "For each complete key, reconstruct the pre-emission state, try all27 input letters, require exactly one matching output at every position and replay every body. Enumerate keys lexicographically(u,v,q); no text score, crib, book identity or passage constraint.",
+      "key": {
+        "intervals": "half-open",
+        "q": [
+          0,
+          83
+        ],
+        "u": [
+          0,
+          82
+        ],
+        "v": [
+          0,
+          82
+        ]
+      },
+      "nearest_prior": "M78 PANELREVERSE and M73 EXCL: fixed reverse-tail82-rank chart after a paid two-speed clock, not a held bank/reverse-before-turn action.",
+      "novelty": "NEW",
+      "persona": "marquetry veneer cutter",
+      "plausibility": 0.56,
+      "prediction": "At a fixed clock, plaintext ranks must occupy the stated27-way chart; the leading arbitrary near-class deck has no such clock-only chart. Hole charts admit state coalescence under common continuation, unlike a permutation on full deck states.",
+      "product": 0.44800000000000006,
+      "rank": 3,
+      "recipe": "h=(u*t+v*floor(t/11)) mod82; r=(a+h) mod82; replace r by r if r<41 else122-r; emit H(r,p). Reset p=q at each body; t starts0 and increments once per emitted character; after emission p=output. H(r,p)=r+1[r>=p]. All labels are canonical numeric0..82; no other naming/key.",
+      "safe_adapter": {
+        "machine_excluded": false,
+        "rank": 1,
+        "status": "CONDITIONAL_ONLY"
+      }
+    },
+    {
+      "alphabet": "a..z,SPACE=26",
+      "bits": 19.09014344058309,
+      "cheapness": 0.8,
+      "disposition": "KEEP_ORDERED",
+      "domain": 558092,
+      "facts": "83 possible output labels; clock/key mixing aims for near-flat counts (measured prospectively, never automatic). Deletion or positive increment proves no adjacent doubles. Common reset and injective rows preserve shared-prefix forks at2/5/9/20/24. Source-window joins condition the E1/W1 24=4!4=4!13= mask; state-merging hole charts can rejoin after divergence. No claim every source/key generates the mask.",
+      "id": "WEAVE3",
+      "inverse": "For each complete key, reconstruct the pre-emission state, try all27 input letters, require exactly one matching output at every position and replay every body. Enumerate keys lexicographically(u,v,q); no text score, crib, book identity or passage constraint.",
+      "key": {
+        "intervals": "half-open",
+        "q": [
+          0,
+          83
+        ],
+        "u": [
+          0,
+          82
+        ],
+        "v": [
+          0,
+          82
+        ]
+      },
+      "nearest_prior": "M78 ZIPSEAM and fixed interleaves: this three-residue list indexes the live deleted-label chart, with no deck or letter action table.",
+      "novelty": "NEW",
+      "persona": "tapestry cartoon pricker",
+      "plausibility": 0.52,
+      "prediction": "At a fixed clock, plaintext ranks must occupy the stated27-way chart; the leading arbitrary near-class deck has no such clock-only chart. Hole charts admit state coalescence under common continuation, unlike a permutation on full deck states.",
+      "product": 0.41600000000000004,
+      "rank": 4,
+      "recipe": "h=(u*t+v*floor(t/3)) mod82; r=(a+h) mod82; let W be0..81 sorted by (j mod3,floor(j/3)); emit H(W[r],p). Reset p=q at each body; t starts0 and increments once per emitted character; after emission p=output. H(r,p)=r+1[r>=p]. All labels are canonical numeric0..82; no other naming/key.",
+      "safe_adapter": {
+        "machine_excluded": false,
+        "rank": 1,
+        "status": "CONDITIONAL_ONLY"
+      }
+    }
+  ],
+  "controls": {
+    "bytes": 27489,
+    "path": "results/free_naming_1074_20261105/CONTROLS1074.json",
+    "sha256": "a1c070dc3e5a60009bed99c60c125ccb63c470f14be4bf47d8c6861e6c8c421e"
+  },
+  "definition": "Unknown bijection L:chart ranks0..82 -> observed labels0..82. Emit L(1073_emit(u,v,q,t,p,a)); rank-state p is L^-1(previous output), reset p=q each body, t=0. All u,v,q fields retain 1073 domains.",
+  "equivalence": "Permutations on labels never emitted are quotiented by assigning their unused ranks in ascending label order. This is exact because those labels are never previous body outputs; q is an independent rank. Every observed-label assignment and every legal q is retained. Equal decoded plaintexts are ciphertext-equivalent keys; differing legal decoded texts are reported as ciphertext-equivalent plaintext alternatives, never presumed to equal the plant. q can change only body-first letters for a fixed naming and clock.",
+  "eye": "Exactly one whole-domain production run/chart/labelkind after owner gate;keyset sealed/pushed before independent literal all-nine decode/reencryption/frozen A27v3 report. Affine legacy identity naming overlap acknowledged. No pruning from report-only passage scores.",
+  "facts": "Lengths,36forks,49mask,no doubles,83labels,Pearson<=180,maxcount<=35,deliberately noncopied passage;fact failure fails plant.",
+  "forecast": {
+    "bytes": 6470,
+    "path": "results/free_naming_1074_20261105/FORECAST1074.json",
+    "sha256": "cb407c6df11fe13c6c4c6797eb65c26dc251d29699be5302cca90d2c98bec571"
+  },
+  "framing": "933 nine bodies, independent resets, exact lengths,36forks and49mask. No passage constraints in solver.",
+  "free_solution_cap": 4096,
+  "generator": {
+    "bytes": 2712,
+    "path": "scripts/fn1074_sources.py",
+    "sha256": "cf97f6c60abc841392664a7bfe028e333b9f3f0469ff71f2a502d0f21f9304d0"
+  },
+  "legality": {
+    "fixed_orders": "x_y=L^-1(y), x_p=L^-1(previous label); r=x_y-1[x_y>x_p]; a=(P_X^-1(r)-u*t-v*floor(t/d_X)) mod82 must be0..26. d=7,11,3 and P=identity,reverse-tail,three-residue order.",
+    "initial": "At body first use q in place of x_p. Require x_y!=x_p. q is a rank, outside the label all-different constraint.",
+    "propagation": "For every occurrence, intersect the observed label rank-domain with union over all previous ranks of the legal27-source outputs; then exact arc consistency on chronological binary constraints, all-different singleton elimination and augmenting-path Hall feasibility; MRV backtracking. Enumerate all u,v clocks.",
+    "rotating": "o=(u*t+v*floor(t/7))mod83; z=(x_y-o)mod83; h=(x_p-o)mod83; a=z-1[z>h] must be0..26."
+  },
+  "name": "FN-X and affine-X",
+  "null": "1073 exact histogram/fork/mask/length/no-double/all18isomorph-pattern kernel; no plaintext-copy assumption. Eye four outputs sealed/pushed first;>1/4 emitting=>NULL_LOOSE.",
+  "oversize": "Ungated FN_WALL charts receive no Eye run or Eye queue request. A passing but oversized chart gets unsubmitted resumable null-first REQUEST_DRAFT_1074_READY.",
+  "owner_success": "Fresh4 gate cases;>=3/4 recover>=98%correct,legal selected residual differences certified by all-nine exact re-encryption; unique plaintext requires exact;nulls must emit no readable text. Every capped solve fails. All output sets pushed before answer files are read for grading.",
+  "pilot": "4cases/chart plus4matched nulls; complete solve and >=3/4 owner-rule passes required; cap=>FN_WALL, no Eye fit.",
+  "restriction": "Only glyph names are unknown. Source ranks remain alphabetical a..z, SPACE=26. No arbitrary source-rank naming.",
+  "scorer": {
+    "bytes": 2084,
+    "path": "results/marathon84_1073_20261105/SCORER1073.json",
+    "sha256": "39e56bd47c680996fb9352cf4959297f614413da60c1101b41be017e75cc8594"
+  },
+  "seeds": "free_pilot1074200000,free_gate1074250000,affine_pilot1074300000,affine_gate1074400000 +1000*m+i; key+100000; naming+200000;null+300000;Eye null1074900000+100*m+i",
+  "selection": "First emitted full key under deterministic clock order, MRV low-label tie/ascending rank values/q ascending. Affine uses lexicographic a,b,u,v,q. No language or passage score.",
+  "solver": [
+    {
+      "bytes": 4972,
+      "path": "scripts/fn1074_free.cpp",
+      "sha256": "472eac26053dedf92bb03447b6e1d4390632d2d3357d644dc2cad14ef3aee255"
+    },
+    {
+      "bytes": 2549,
+      "path": "scripts/fn1074_affine.cpp",
+      "sha256": "d39a7db2b2136f0282932ce2511e6005eff141e937b9f6b3cf87e8b1fcc7f497"
+    },
+    {
+      "bytes": 1978,
+      "path": "scripts/fn1074_solver.py",
+      "sha256": "7273ac9f56a67cae333bf09ad8a5c8a080c73c5dece2efb93cf1bacdeeaac235"
+    }
+  ],
+  "source": "Fresh reserved English public prose, artificial fork-boundary joins and two model-conditioned four-character windows, no copy overlays, explicit noncopied shifted passage; no redraw after plant.",
+  "source_allocation": {
+    "affine_gate": {
+      "FOLD11": [
+        27633,
+        24253,
+        21816,
+        22202
+      ],
+      "RANK7": [
+        21041,
+        3285,
+        14114,
+        25082
+      ],
+      "ROTATE7": [
+        79879,
+        25799,
+        68907,
+        43579
+      ],
+      "WEAVE3": [
+        27778,
+        34632,
+        337,
+        21620
+      ]
+    },
+    "affine_pilot": {
+      "FOLD11": [
+        42709,
+        9097,
+        17702,
+        17797
+      ],
+      "RANK7": [
+        14721,
+        63481,
+        42930,
+        1190
+      ],
+      "ROTATE7": [
+        27285,
+        646,
+        25858,
+        48296
+      ],
+      "WEAVE3": [
+        2275,
+        10935,
+        79862,
+        26137
+      ]
+    },
+    "free_pilot": {
+      "FOLD11": [
+        2027,
+        26928,
+        46743,
+        365
+      ],
+      "RANK7": [
+        71663,
+        25813,
+        1312,
+        7959
+      ],
+      "ROTATE7": [
+        7100,
+        1579,
+        26440,
+        559
+      ],
+      "WEAVE3": [
+        2715,
+        890,
+        5117,
+        23474
+      ]
+    },
+    "remaining": [
+      26653,
+      25016,
+      79845,
+      26838,
+      15383,
+      33224,
+      60852,
+      20978,
+      28199,
+      32449,
+      27948,
+      26475,
+      59607,
+      1947,
+      33102,
+      40236
+    ]
+  },
+  "status": "FROZEN_BEFORE_PILOTS",
+  "threads": 1,
+  "workers": 1
+}
