@@ -39,7 +39,9 @@ def definitions(path,names,ctx):
     exec(compile(ast.Module(body=nodes,type_ignores=[]),str(path),'exec'),ctx)
 def checkpoint(message):
     owned=['scripts/lf1046_*','results/leader_frame_1046_20261105','notes/LEADER_FRAME_20261105.md','notes/pending/step1046_IDEAS_ROWS.md']
-    subprocess.run(['git','add','--',*owned],cwd=ROOT,check=True)
+    # Lane1may consume/remove this task's preliminary pending file during rebase.
+    present=[str(p.relative_to(ROOT))for pattern in owned for p in ROOT.glob(pattern)]
+    subprocess.run(['git','add','--',*present],cwd=ROOT,check=True)
     subprocess.run([PY,'scripts/check_artifact_budget.py'],cwd=ROOT,check=True)
     subprocess.run(['git','diff','--cached','--check'],cwd=ROOT,check=True)
     subprocess.run(['git','commit','-m','Step1046 shared leader: '+message],cwd=ROOT,check=True)
