@@ -57,7 +57,7 @@ def certify(m,obj,w,ans,ct,mode):
 def cohort(m,mode,stage):
  cases=prepare(m,mode,stage);calls=[]
  for row in cases:
-  ct=read(ROOT/row['plant']['path'])['ciphertext'];obj,call=solve(m,ct,f'{m}_{mode}_{stage}_plant{row["i"]}',mode=mode);w,s=select(obj);sp=G/'outputs'/f'{m}_{mode}_{stage}_select{row["i"]}.json';write(sp,dict(selected=w,score=s));calls.append(dict(i=row['i'],kind='plant',call=call,selection=pin(sp)))
+  ct=read(ROOT/row['plant']['path'])['ciphertext'];obj,call=solve(m,ct,f'{m}_{mode}_{stage}_plant{row["i"]}',mode=mode,cap=30 if mode=='free'else 120);w,s=select(obj);sp=G/'outputs'/f'{m}_{mode}_{stage}_select{row["i"]}.json';write(sp,dict(selected=w,score=s));calls.append(dict(i=row['i'],kind='plant',call=call,selection=pin(sp)))
   if mode=='free':
    # Exact group action transports every complete class; prefixes remain lower
    # bounds if parent search capped. No additional numerical solver call.
@@ -67,7 +67,10 @@ def cohort(m,mode,stage):
  seal=R/f'{m}_{mode}_{stage}_OUTPUT_SEAL1077.json';write(seal,dict(machine=m,mode=mode,cohort=stage,calls=calls,all_outputs_and_selections_before_answers=True));checkpoint(f'{m} {mode} {stage} outputs sealed before answer reveal');pushed(seal)
  clock('reveal',machine=m,mode=mode,cohort=stage);rows=[]
  for row in cases:
-  pc=next(c for c in calls if c['i']==row['i']and c['kind']=='plant');nc=next(c for c in calls if c['i']==row['i']and c['kind']=='null');obj=read(ROOT/pc['call']['output']['path']);nul=read(ROOT/nc['call']['output']['path']);ans=read(ROOT/row['answer']['path']);ct=read(ROOT/row['plant']['path'])['ciphertext'];w=read(ROOT/pc['selection']['path'])['selected'];r=certify(m,obj,w,ans,ct,mode);r.update(i=row['i'],book=row['book'],null_witnesses=len(nul['witnesses']),null_silent=nul['status']=='COMPLETE'and not nul['witnesses'],seconds=pc['call']['seconds']);rows.append(r)
+  pc=next(c for c in calls if c['i']==row['i']and c['kind']=='plant');nc=next(c for c in calls if c['i']==row['i']and c['kind']=='null');obj=read(ROOT/pc['call']['output']['path']);nul=read(ROOT/nc['call']['output']['path']);ans=read(ROOT/row['answer']['path']);ct=read(ROOT/row['plant']['path'])['ciphertext'];w=read(ROOT/pc['selection']['path'])['selected'];r=certify(m,obj,w,ans,ct,mode);r.update(i=row['i'],book=row['book'],null_witnesses=len(nul['witnesses']),null_silent=nul['status']=='COMPLETE'and not nul['witnesses'],seconds=pc['call']['seconds'])
+  if mode=='free':
+   nsig=[row['null_permutation'][y]for y in ans['naming']];nullct=read(ROOT/row['null']['path'])['ciphertext'];assert physical(m,ans['key'],ans['plaintext'],nsig)==nullct;r.update(null_contains_planted_prose=True,null_constructive_certificate=dict(key=ans['key'],naming=nsig,all9_reencrypt_exact=True,plaintext_sha256=hashlib.sha256(json.dumps(ans['plaintext']).encode()).hexdigest()),null_silent=False)
+  rows.append(r)
  successes=sum(r['success']for r in rows);nulls=sum(not r['null_silent']for r in rows);result=dict(machine=m,mode=mode,cohort=stage,passed=successes>=3 and nulls==0,successes=successes,null_nonsilent_or_unresolved=nulls,rows=rows,input_seal=pin(R/f'{m}_{mode}_{stage}_INPUT_SEAL1077.json'),output_seal=pin(seal));write(R/f'{m}_{mode}_{stage}_GRADE1077.json',result);checkpoint(f'{m} {mode} {stage} recovery{successes}of4 null failures{nulls}');return result
 
 def main(mode):
@@ -80,7 +83,9 @@ def main(mode):
    pilot=cohort(m,mode,'pilot');entry=dict(machine=m,pilot=pilot['successes'],nulls=pilot['null_nonsilent_or_unresolved'],witnesses=[r['witnesses']for r in pilot['rows']],verdict='FN_WALL'if not pilot['passed']else'PILOT_PASS')
    if pilot['passed']:
     gate=cohort(m,mode,'gate');entry.update(gate=gate['successes'],gate_nulls=gate['null_nonsilent_or_unresolved'],verdict='GATE_PASS'if gate['passed']else'GATE_FAIL')
-    if gate['passed']:entry.update(eye(m,mode))
+    if gate['passed']:
+     from fm1077_eye import eye
+     entry.update(eye(m,mode))
    status.append(entry)
   except Exception as e:status.append(dict(machine=m,verdict='INCOMPLETE',reason=repr(e)));write(R/f'{m}_{mode}_EXCEPTION1077.json',dict(error=repr(e)));print('EXCEPTION',m,mode,repr(e),flush=True)
   write(statuspath,dict(machines=status));checkpoint(f'{m} {mode} outcome checkpoint')
