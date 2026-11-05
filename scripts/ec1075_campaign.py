@@ -65,8 +65,8 @@ def selected(m,obj):
 def safe_solve(m,cipher,label,**kw):
  clock('before_call',machine=m,label=label)
  try:return solve(m,cipher,label,**kw)
- except subprocess.TimeoutExpired:
-  obj=dict(status='UNKNOWN_TIME_CAP',legal_keys=None,text=[],witnesses=[]);out=G/'outputs'/f'{label}_CAP.json';write(out,obj);call=dict(output=pin(out),seconds=kw.get('cap',settings(m)['cap_seconds']),status='UNKNOWN_TIME_CAP',machine=m,label=label);return obj,call
+ except subprocess.TimeoutExpired as e:
+  obj=dict(status='UNKNOWN_TIME_CAP',legal_keys=None,text=[],witnesses=[]);out=G/'outputs'/f'{label}_CAP.json';write(out,obj);ip=G/'inputs'/f'{label}.txt';call=dict(output=pin(out),input=pin(ip)if ip.exists()else None,lo=kw.get('lo',0),hi=kw.get('hi',DOMAINS[m]),seconds=float(e.timeout),status='UNKNOWN_TIME_CAP',machine=m,label=label,coverage_credit=0);return obj,call
 
 def certify(m,obj,w,ans,cipher):
  if obj['status']!='COMPLETE' or not w:return dict(success=False,correct=0,total=sum(L),capped=obj['status']!='COMPLETE',legal_keys=obj['legal_keys'],residual_certificate=[])
@@ -125,7 +125,9 @@ def main(stage):
  clock('stage_start',stage_number=stage);ms={1:STAGE1,2:STAGE2,3:STAGE3}[stage];status=read(R/'STATUS1075.json')['machines']if(R/'STATUS1075.json').exists()else[]
  for m in ms:
   if any(s['machine']==m for s in status):continue
-  clock('before_machine',machine=m,stage_number=stage)
+  elapsed=clock('before_machine',machine=m,stage_number=stage)
+  if elapsed>={1:5400,2:8400,3:10800}[stage]:
+   status.append(dict(machine=m,verdict='INCOMPLETE_TIME_LIMIT',reason='Frozen stage deadline exhausted before starting this machine'));write(R/'STATUS1075.json',dict(machines=status));continue
   try:
    if stage==3:
     from ec1075_qualify import qualify_nominal

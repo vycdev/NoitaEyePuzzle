@@ -14,18 +14,21 @@ def recount():
     pairs+=1;chars+=sum(map(len,w['text']));faultpairs+=call['fault']!=0
   rows.append(dict(machine=call['machine'],label=call['label'],domain=[call['lo'],call['hi']],nominal_covered=obj['nominal_keys_covered'],witnesses=obj['legal_keys'],seconds=call['seconds'],output=call['output']))
  assert len(eye_parents)==len(set(eye_parents)),'No repeat Eye census'
+ eye_attempts=[p.name.split('_EYE_ACCESS')[0]for p in R.glob('*_EYE_ACCESS1075.json')if read(p).get('runs')==1]
+ assert set(eye_parents)<=set(eye_attempts)
  cohorts=[]
  for sf in sorted(R.glob('*_OUTPUT_SEAL1075.json')):
   seal=read(sf);m=seal['machine'];stage=seal['cohort'];inp=read(R/f'{m}_{stage.upper()}_INPUT_SEAL1075.json');result=read(R/f'{m}_{stage.upper()}1075.json');assert len(inp['cases'])==4 and len(seal['calls'])==8
   for cr in seal['calls']:
+   op=cr['call']['output'];assert sha(ROOT/op['path'])==op['sha256']
    for what in ['selection']:
     p=cr[what];assert sha(ROOT/p['path'])==p['sha256']
-   if cr['call'].get('status')=='UNKNOWN_TIME_CAP':caps.append(dict(machine=m,stage=stage,kind=cr['kind'],i=cr['i'],call=cr['call'],coverage_credit=0))
+   if cr['call'].get('status')=='UNKNOWN_TIME_CAP':caps.append(dict(machine=m,stage=stage,kind=cr['kind'],i=cr['i'],call=cr['call'],requested_domain=[0,DOMAINS[m]],input=pin(G/'inputs'/f"{cr['call']['label']}.txt"),coverage_credit=0))
   for case,grade in zip(inp['cases'],result['rows']):
    ans=read(ROOT/case['answer']['path']);assert sha(ROOT/case['answer']['path'])==case['answer']['sha256'];ct=read(ROOT/case['plant']['path'])['ciphertext'];cr=next(c for c in seal['calls']if c['kind']=='plant'and c['i']==case['i']);obj=read(ROOT/cr['call']['output']['path']);w=read(ROOT/cr['selection']['path'])['selected'];c=certify(m,obj,w,ans,ct);assert all(c[k]==grade[k]for k in c),f'{m}{stage}grade mismatch'
    if m in STAGE2 and w:assert selected(m,obj)==w
   cohorts.append(dict(machine=m,cohort=stage,successes=result['successes'],passed=result['passed'],plant_correct=[r['correct']for r in result['rows']],legal_witnesses=[r['legal_keys']for r in result['rows']],null_emissions=result['null_emitting_or_unknown_cases'],input_seal=pin(R/f'{m}_{stage.upper()}_INPUT_SEAL1075.json'),output_seal=pin(sf)))
- result=dict(calls=len(calls),nominal_keys_covered=sum(c['nominal_covered']for c in rows),emitted_pairs=pairs,characters=chars,fault_pairs=faultpairs,unique_eye_parents=eye_parents,caps=caps,cohorts=cohorts,all_witnesses_independently_reencrypt=True,all_seals_and_grades_verified=True,eye_zero_witness_inputs_not_reopened=True,rows=rows)
+ result=dict(calls=len(calls),nominal_keys_covered=sum(c['nominal_covered']for c in rows),emitted_pairs=pairs,characters=chars,fault_pairs=faultpairs,unique_eye_parents=eye_parents,all_eye_attempts_including_caps=eye_attempts,caps=caps,cohorts=cohorts,all_witnesses_independently_reencrypt=True,all_seals_and_grades_verified=True,eye_zero_witness_inputs_not_reopened=True,rows=rows)
  write(R/'RECOUNT1075.json',result);clock('independent_recount_complete',calls=len(calls),pairs=pairs,characters=chars);return result
 
 def finish():
