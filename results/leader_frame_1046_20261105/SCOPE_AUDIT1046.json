@@ -8,5 +8,7 @@
   ],
   "eye_payload_access": false,
   "private_fixture_access": false,
-  "status": "PASS"
+  "protected_payload_access": false,
+  "scope_correction": "The single direct clang++ counter rebuild after the initial build was invoked from the shell without explicitly exporting task-local TMPDIR/cache variables. Retained binary output is task-local, but transient compiler/linker intermediates may have inherited the OS temporary directory. No OS-temp contents were searched or audited. All Python-managed builds inherit the task-local environment, and no scientific source or result is changed by this disclosure.",
+  "status": "PROTECTED_INPUT_SCOPE_PASS_TEMP_POLICY_GAP_DISCLOSED"
 }
