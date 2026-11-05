@@ -1,0 +1,56 @@
+{
+  "allocations": [
+    {
+      "cohort": "gate",
+      "extra_reserved_ids": [
+        65096,
+        65097,
+        65098,
+        65099,
+        65100,
+        65101,
+        65102,
+        65103,
+        65104,
+        65105,
+        65106,
+        65107,
+        65108,
+        65109,
+        65110,
+        65111
+      ],
+      "input_seal_exists": false,
+      "machine": "WALL82",
+      "old_source_preflight": {
+        "bytes": 2810,
+        "path": "results/exact_census_1070_20261105/WALL82_GATE_SOURCE_FREEZE_SUPPLEMENT1070.json",
+        "sha256": "42006b7a59db607fd0897b703d6399d6f1346b2edba201a02189f47762a76a96"
+      }
+    }
+  ],
+  "before_affected_plants": true,
+  "campaign_parent": {
+    "bytes": 14470,
+    "path": "scripts/ec1070_campaign.py",
+    "sha256": "4f9ed4ef024edb2ffc6d01d9e2101dfb39f77d2938aa391da51359e727750dc0"
+  },
+  "code": {
+    "bytes": 5873,
+    "path": "scripts/ec1070_resume_sources2.py",
+    "sha256": "a7cf11b129eca181585f5839d31f8ebaa7a08b932d3e5ccd1aa0ad6318a7b2bb"
+  },
+  "compiled_functions": {
+    "bytes": 7378,
+    "path": "results/exact_census_1070_20261105/generated/source_repair2_functions.py.txt",
+    "sha256": "8f98459bf97614a1ce032fc9f5e5fae5f0c9d6c6e8d383bcfd087c4e55bfd11a"
+  },
+  "engine_unchanged": {
+    "bytes": 76000,
+    "path": "results/exact_census_1070_20261105/generated/ec1070_engine",
+    "sha256": "8c5e1743bf2d5a1af938f7604c2b73f174441237893c69f5aedeb75f166ea568"
+  },
+  "reason": "Two or more8-book pools may contain fewer than4eligible English prose books. This is regenerable public-source preflight work, not an external blocker. Expand only unplanted cohorts using independently freshness-checked unused reservations. No plaintext/output-based selection and no failed pilot/gate retry.",
+  "required": "Same4/4exact, all9reencrypt,0/4null; all8outputs pushed before answers, oneEyecallafterfreshgate. The old partial source freeze is preserved.",
+  "seed_selector_null_gate_and_eye_rules_unchanged": true
+}

@@ -16,7 +16,7 @@ def main():
   m=s['machine'];stage='gate'if(R/f'{m}_PILOT1070.json').exists()and read(R/f'{m}_PILOT1070.json')['passed']else'pilot'
   assert not (R/f'{m}_{stage.upper()}_INPUT_SEAL1070.json').exists(),'No sealed cohort can be retried'
   assert not (R/f'{m}_EYE_ACCESS1070.json').exists(),'No consumed Eye stage can be retried'
-  extras=unused[:8];unused=unused[8:];assert len(extras)==8
+  extras=unused[:16];unused=unused[16:];assert len(extras)==16
   allocations.append(dict(machine=m,cohort=stage,extra_reserved_ids=extras,old_source_preflight=pin(next(p for p in [R/f'{m}_{stage.upper()}_SOURCE_FREEZE_SUPPLEMENT1070.json',R/f'{m}_{stage.upper()}_SOURCE_FREEZE1070.json']if p.exists())),input_seal_exists=False))
  supplement=R/'RESERVATIONS_SOURCE_SUPPLEMENT2_1070.json';write(supplement,dict(before_affected_plants=True,reserved_ids=[b for a in allocations for b in a['extra_reserved_ids']],used_ids=[],books=[dict(book=b,machine=a['machine'],role=a['cohort']+'_candidate_supplement')for a in allocations for b in a['extra_reserved_ids']],allocations=allocations,origin='Already reserved and freshness-checked unused public books from the three zero-lawful-domain machines. No new unreserved ID or protected alias is followed.',no_plant_regeneration=True))
  # Recompile only three campaign functions in an isolated namespace. Changes
