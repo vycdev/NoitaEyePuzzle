@@ -1,0 +1,101 @@
+{
+  "answers_graded": false,
+  "existing_seal": {
+    "bytes": 135785,
+    "path": "/Users/vycdev/code/NoitaEyePuzzle/results/tied_faithful_1057_20261105/PILOT_OUTPUT_SEAL1057.json",
+    "sha256": "6d979dbd321d2795898c4dac3c7e3270a3e57e719d5612f6ae41934f1e6f6208"
+  },
+  "remaining": [
+    {
+      "LDS_seconds": 240,
+      "anneal_seconds": 60,
+      "arm": "TIED_0",
+      "case": "pilot_plant2",
+      "mode": 2,
+      "native_seconds": 300,
+      "order": {
+        "bytes": 24551,
+        "path": "/Users/vycdev/code/NoitaEyePuzzle/results/tied_faithful_1057_20261105/generated/inputs/pilot_plant2_order.json",
+        "sha256": "d10997355ed2f4e6f692e8d5c7b78f00788999d11f50076d6118007e3a4ef83b"
+      },
+      "packet": {
+        "bytes": 10879,
+        "path": "/Users/vycdev/code/NoitaEyePuzzle/results/tied_faithful_1057_20261105/generated/inputs/pilot_plant2.json",
+        "sha256": "330ae2ddd911d5ba31e2342274edae31ac060508de8d25b8eaf115c4b017da68"
+      },
+      "ties": {
+        "bytes": 13576,
+        "path": "/Users/vycdev/code/NoitaEyePuzzle/results/tied_faithful_1057_20261105/generated/inputs/pilot_plant2_ties.json",
+        "sha256": "fac8224f0cacbb8985d268791293afd2eda72ad42bf08ffcfc2f08881d2f29d0"
+      }
+    },
+    {
+      "LDS_seconds": 240,
+      "anneal_seconds": 60,
+      "arm": "P1_48",
+      "case": "pilot_plant3",
+      "mode": 0,
+      "native_seconds": 300,
+      "order": {
+        "bytes": 24564,
+        "path": "/Users/vycdev/code/NoitaEyePuzzle/results/tied_faithful_1057_20261105/generated/inputs/pilot_plant3_order.json",
+        "sha256": "19f3503885822e5d86c5b25d87d7a20e6e40761f293129d3842a4489a7968d31"
+      },
+      "packet": {
+        "bytes": 10864,
+        "path": "/Users/vycdev/code/NoitaEyePuzzle/results/tied_faithful_1057_20261105/generated/inputs/pilot_plant3.json",
+        "sha256": "b28570c03a57fb07d8aef2f97dd3245a0f0d676641a4586dab4cec2e70cfd5d0"
+      },
+      "ties": null
+    },
+    {
+      "LDS_seconds": 240,
+      "anneal_seconds": 60,
+      "arm": "TIED_48",
+      "case": "pilot_plant3",
+      "mode": 1,
+      "native_seconds": 300,
+      "order": {
+        "bytes": 24564,
+        "path": "/Users/vycdev/code/NoitaEyePuzzle/results/tied_faithful_1057_20261105/generated/inputs/pilot_plant3_order.json",
+        "sha256": "19f3503885822e5d86c5b25d87d7a20e6e40761f293129d3842a4489a7968d31"
+      },
+      "packet": {
+        "bytes": 10864,
+        "path": "/Users/vycdev/code/NoitaEyePuzzle/results/tied_faithful_1057_20261105/generated/inputs/pilot_plant3.json",
+        "sha256": "b28570c03a57fb07d8aef2f97dd3245a0f0d676641a4586dab4cec2e70cfd5d0"
+      },
+      "ties": {
+        "bytes": 7638,
+        "path": "/Users/vycdev/code/NoitaEyePuzzle/results/tied_faithful_1057_20261105/generated/inputs/pilot_plant3_ties.json",
+        "sha256": "65cdc83368f1b6e8ed6b3508d247886ad4c8607fcd41da2fd83b79f7c5dcd338"
+      }
+    },
+    {
+      "LDS_seconds": 240,
+      "anneal_seconds": 60,
+      "arm": "TIED_0",
+      "case": "pilot_plant3",
+      "mode": 1,
+      "native_seconds": 300,
+      "order": {
+        "bytes": 24564,
+        "path": "/Users/vycdev/code/NoitaEyePuzzle/results/tied_faithful_1057_20261105/generated/inputs/pilot_plant3_order.json",
+        "sha256": "19f3503885822e5d86c5b25d87d7a20e6e40761f293129d3842a4489a7968d31"
+      },
+      "packet": {
+        "bytes": 10864,
+        "path": "/Users/vycdev/code/NoitaEyePuzzle/results/tied_faithful_1057_20261105/generated/inputs/pilot_plant3.json",
+        "sha256": "b28570c03a57fb07d8aef2f97dd3245a0f0d676641a4586dab4cec2e70cfd5d0"
+      },
+      "ties": {
+        "bytes": 7638,
+        "path": "/Users/vycdev/code/NoitaEyePuzzle/results/tied_faithful_1057_20261105/generated/inputs/pilot_plant3_ties.json",
+        "sha256": "65cdc83368f1b6e8ed6b3508d247886ad4c8607fcd41da2fd83b79f7c5dcd338"
+      }
+    }
+  ],
+  "rules": "Neverreruncompletednativecalls orrewriteexistingoutputs. Keepengine, models, seedstreams, ties, openingconstraints,rootorder,300secondbudgets andsuccessrulefixed. Runonlythese4portfolios, thencreateanewfull24stream sealpreservingthispartialseal. Onlythen openplantanswersforaccuracy/nameanatomy. Callingcurrentrunentrypointunchangedwillcorrectlyrejectexistinginputs; acontinuationadaptermustskipsealedstreams. NoEye fit or gate isadmittedbythisreceipt.",
+  "selected_candidates_graded": false,
+  "status": "REQUIRES_NEW_OWNER_DIRECTION_AND_NEW_ADMINISTRATIVE_WINDOW"
+}

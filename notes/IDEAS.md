@@ -1,3 +1,27 @@
+<!-- BEGIN_DAILY_STEP1057 -->
+## Daily summary — November 5, 2026, step 1057
+
+We tested whether repeated passages help solve invented puzzle messages with little or no supplied opening text.
+Two development messages exposed enough repeated windows without extending the copies, although only three of four fresh messages kept that visibility.
+The comparison searches emitted no text, but the deadline left the planted pilot incomplete, with two candidate keys still ungraded.
+No readable puzzle text appeared, and a separate check ruled out the proposed arithmetic extension under its copied-passage assumption.
+The next task is to seal the remaining frozen pilot outputs before opening its answers.
+<!-- END_DAILY_STEP1057 -->
+
+<!-- BEGIN_STEP1057 -->
+## Step 1057 — Passage ties on Eye-shaped synthetic messages
+
+|Date / tier / ID|Hypothesis and frozen test|Result and limits|
+|---|---|---|
+|2026-11-05 / Tier 1 /1057-VISIBILITY|Copies extended by 0, 6 or 12 letters per side may expose at least 16/18 geometry windows, 239 trimmed positions and 98% true ties on both development draws; choose the smallest margin without decoder feedback.|UNCLEAR / margin 0 qualifies: 18/17 windows, 273/265 positions, both 100% purity. Margin 6: one valid draw has 18 windows/389 positions/97.49% purity; one opening-fork failure. Both margin-12 draws conflict with sampled fixed openings. Fresh margin-0 cohort qualifies 3/4; no redraw or A4-family exclusion.|
+|2026-11-05 / Tier 1 /1057-P1-TIES|At equal 300-second caps compare untied P1 at 48 letters, tied P1 at 48, and tied P1 at zero; freeze all inputs and seal all 24 streams before answer-derived grading.|UNCLEAR / TIES_NO_GAIN by upper bound: Stage 2 stops at 118.290 minutes with 20/24 streams. Untied/tied48 each emit one candidate in 3 completed plants; tied0 emits none in 2. Every arm can reach at most 2/4 even granting all candidates and unrun plants success. All 12 matched null trials emit 0. Accuracy and name anatomy remain ungraded; no false 0/4 claim. Gate/Eye/request 0. Both emitted keys independently re-encrypt all nine bodies.|
+|2026-11-05 / Tier 1 /1057-QROW-COORDINATES|A common unknown glyph labelling might rescue QROW/TRIROW, whose genuine copied spans must be translations in the 83-element additive group.|NOTHING / REFUTED for this extension: 128/182 jointly defined squares fail commutation, including historical extras 119/173. Independent direct recount and arbitrary relabelling agree; four planted translation controls have 0 failures. No decoding, new statistical signal or general context-cipher exclusion.|
+
+[Report](TIED_FAITHFUL_20261105.md); [pilot/time stop](../results/tied_faithful_1057_20261105/PILOT1057.json); [decision bound](../results/tied_faithful_1057_20261105/DECISION1057.json); [independent calls](../results/tied_faithful_1057_20261105/INDEPENDENT_CALL_RECOUNT1057.json); [fold receipts](../results/tied_faithful_1057_20261105/LEDGER_FOLD1057.json).
+
+NEXT: Complete the four unrun frozen pilot trials and seal all 24 outputs before accuracy or name-anatomy grading; preserve all existing outputs and budgets.
+<!-- END_STEP1057 -->
+
 <!-- BEGIN_DAILY_STEP1054 -->
 ## Daily summary — November 5, 2026, step 1054
 
@@ -29,6 +53,9 @@ The next useful task is to test a short-crib constraint solver for these source-
 [Report](MARATHON81_20261105.md); [pilot](../results/marathon81_1054_20261105/PILOT1054.json); [gate](../results/marathon81_1054_20261105/GATE1054.json); [Eye runs](../results/marathon81_1054_20261105/EYE1054.json); [independent recount](../results/marathon81_1054_20261105/RECOUNT1054.json).
 
 NEXT: Build and power-test a synthetic-only48-letter constraint solver for source-context arithmetic with unknown glyph coordinates.
+
+Step 1057 review of this NEXT: **REFUTED for the QROW/TRIROW common-coordinate translation extension**, conditional on the eighteen passages being genuine copied spans. There are 128 unequal endpoints in 182 defined commutation squares, including the historical 119/173 extra-map count; changing glyph coordinates cannot make translations noncommute. See [the structural receipt](../results/tied_faithful_1057_20261105/NEXT1054_VERDICT1057.json). This is a known-map obstruction, not a new cipher signal or a rejection of every context machine.
+
 <!-- END_STEP1054 -->
 
 <!-- BEGIN_DAILY_STEP1051 -->
@@ -23822,3 +23849,88 @@ The frozen block-reversal menu is ready for the next long-job slot while the Fin
 |Tier|Hypothesis and expected observation|Test|Result and numbers|
 |---|---|---|---|
 |1|The timing-blind1050 runner can execute the remaining frozen1021 block-reversal puzzle menu without changing its mathematical search.|Pin inputs, replay completed calls, test restart/refusals/faults, then price the remainder.|NOTHING readable;8,188 pin checks pass;16/16 canonical replays,4/4 selected keys,3/3 canonical faults,2/2 refusals and24-call restart pass with0 repeats;3,562 calls remain, including1,362 real;0.628 indicative /29.683 frozen-cap two-worker hours.|
+
+
+<!-- FOLD1057 04be744e009a779dca307a44bd328e987c4d78e3d6ce2e4100d73d98929ea890 -->
+## Delivered final handoff — step1055_IDEAS_ROWS
+
+Whole-text annealing for two selected short card rules recovered none of four fresh English synthetic puzzle texts at the 151-letter sanity rung. No unknown-key readable text appeared, and the frozen stop prevented zero-letter tests, gates and Eye fitting.
+
+| Tier | Task / rule | Hypothesis / test | Result | Numerical receipt |
+|---|---|---|---|---|
+| 1 | 1055 / T1 | Whole-text annealing with free names and small mechanism keys; independent controls then price/sanity. | UNCLEAR: ANNEAL_WEAK pipeline, no family exclusion | 12 reduced sets, 4 full-key truths, 3 faults pass; 394.654 seconds/million; 0/2 exact, 0 roots and 0 annealing proposals. [Report](SHORT_ANNEAL_20261105.md). |
+| 1 | 1055 / H2 | Whole-text annealing with free names and small mechanism keys; independent controls then price/sanity. | UNCLEAR: priced only, not selected for sanity | 12 reduced sets, 4 full-key truths, 3 faults pass; 582.356 seconds/million; 0 natural plants. [Report](SHORT_ANNEAL_20261105.md). |
+| 1 | 1055 / H3 | Whole-text annealing with free names and small mechanism keys; independent controls then price/sanity. | UNCLEAR: priced only, not selected for sanity | 12 reduced sets, 4 full-key truths, 3 faults pass; 458.846 seconds/million; 0 natural plants. [Report](SHORT_ANNEAL_20261105.md). |
+| 1 | 1055 / B3 | Whole-text annealing with free names and small mechanism keys; independent controls then price/sanity. | UNCLEAR: priced only, not selected for sanity | 12 reduced sets, 4 full-key truths, 3 faults pass; 506.176 seconds/million; 0 natural plants. [Report](SHORT_ANNEAL_20261105.md). |
+| 1 | 1055 / L1 | Whole-text annealing with free names and small mechanism keys; independent controls then price/sanity. | UNCLEAR: ANNEAL_WEAK pipeline, no family exclusion | 12 reduced sets, 4 full-key truths, 3 faults pass; 359.238 seconds/million; 0/2 exact, names 31/83 and 34/83, wrong best mechanisms. [Report](SHORT_ANNEAL_20261105.md). |
+| 1 | 1055 / B2 | Whole-text annealing with free names and small mechanism keys; independent controls then price/sanity. | UNCLEAR: priced only, not selected for sanity | 12 reduced sets, 4 full-key truths, 3 faults pass; 402.109 seconds/million; 0 natural plants. [Report](SHORT_ANNEAL_20261105.md). |
+
+
+<!-- FOLD1057 95d423823f69efe2645186204334629d313e1a906673620d9c0da03ecd3cd22c -->
+## Delivered final handoff — step1056_IDEAS_ROWS
+
+The frozen block reversal menu is ready for the next long job, and all three previously capped decoy calls now finish empty at a longer cap. No readable Eye text appeared, and no new real Eye menu call ran locally.
+
+|Tier|Hypothesis and expected observation|Test|Result and numbers|
+|---|---|---|---|
+|1|The timing-blind 1050 runner can execute the remaining frozen 1021 block reversal menu without changing its mathematical search.|Pin inputs; replay completed calls; test restart, refusals and faults; price and validate the remainder.|NOTHING readable: 8,188 pin checks; 16/16 canonical replays; 4/4 selected keys; 3/3 faults; 2/2 refusals; 24-call restart with zero completed repeats. Ready: 1,362 real / 3,562 total calls; 0.628 indicative / 29.683 native-cap hours at two workers.|
+|1|The three 1015 decoy caps are expensive finite refutations rather than emitted puzzle keys.|Same pinned engine and settings, cap 900 seconds, one worker, sequential; preserve frozen 60-second grades.|NOTHING: ranks 2078/2946/3898 each exhaustive EMPTY over 900 keywords, zero keys/text; 296.999/194.041/355.624 seconds.|
+|1|A queue ordered by gate, remaining decode coverage, null emissions and runtime prioritizes useful complete outputs.|Metadata-only ranking of named frozen drafts; inspect only a pushed 1054 request if present.|1021 first, M69-01 second (1.605 worker-hours), English R0 tail after its remainder/null runner is frozen (6.589 parent-only hours at two workers). 1054 unpublished at snapshot; 1019 complete; 1020/1028 ungated.|
+
+
+<!-- FOLD1057 64449a6a7d169d36022efda3798db17bc46268711c4a207ec0fa4f6dee08531e -->
+## Delivered final handoff — step1058_IDEAS_ROWS
+
+# Step1058 — lane2 Tier1 handoff
+
+Seven finite nonabelian machines were frozen, including six new complete recipes, and all fail exact group-action tests under every labelling if all18 detected passages are assumed to be equal-context plaintext copies. No readable Eye text appeared; four matched structural nulls fail identically, so no recovery pilot, owner gate or exhaustive Eye search was started.
+
+|Tier1 ID|Hypothesis/test|Result and scope|Receipt|
+|---|---|---|---|
+|1058-AQ82/AT82/ABIT82/AQ41|Affine context-row and bit-selected machines can realise all frozen passage maps under some labelling.|SCREEN_OUT: maps8/9 agree3→22 and4→37 but disagree42→54/82;2,604 short words fix>=2 and move another;18 commutators fix and move. Exact conditional group-completion obstruction, not a source-free cipher exclusion.|notes/NONABELIAN_20261105.md; RECOUNT1058|
+|1058-DTRI|A small triangular dihedral row repairs commuting translation transport.|SCREEN_OUT: map0 fixes30 and contains49→4→23, impossible for identity,83-rotation or reflection. Explicit extension, no new group credit.|INVARIANTS1058; MACHINES1058|
+|1058-S3C7C41/W13C5|Finite-key regularS3/block actions on42+41 or78+5 support the map.|SCREEN_OUT:81-label arrow-union component exceeds maximum orbit42/78 under every conjugacy. Both complete recipes scoped new; primitives inherited.|RECOUNT1058|
+|1058-map/null|Merged closure geometry and group compatibility must remain separate; an invariant screen needs an informative comparator.|18raw maps/69closures;12merged coordinate windows/7closures but3inconsistent arrow unions. Legacy NC119/173; all-pair128/182; components81+1+1;0doubles. All4 common-conjugation nulls refuted identically; any invariant-only parent pass would force all-null pass, hence uninformative.|NULL_SCREEN1058; RECOUNT1058|
+|1058-control/closeout|Independently verify the structural stop before recovery.|16affine positive sets,0false refutations;3negative controls caught; independent recount/word counts PASS. Kept0/7; recovery controls/pilot/gate/Eye searches0; emitted keys0/readable0; NO_QUALIFIER. Stage0 milestone late64.581s; prefreeze historical-map exposure and pretarget build/audit repairs disclosed.|STAGE_STATUS1058; DELIVERY_CHECKS1058|
+
+The closure is conditional on every detected passage being a genuine equal-context plaintext copy; accidental or restarted isomorphs remain open. Full report: notes/NONABELIAN_20261105.md; compact receipts: results/nonabelian_1058_20261105/.
+
+NEXT: Build synthetic provenance controls for a group-invariant screen that allows accidental and restarted isomorphs, before another small-group recovery campaign.
+
+
+<!-- FOLD1057 e4de72558d98e9a77e4f1688ded961b0e80f9d45db0f26892b5ca6f8b708d7fb -->
+## Delivered final handoff — step1060_IDEAS_ROWS
+
+| Tier | Task | Result | Evidence | Next |
+|---|---|---|---|---|
+| 1 | 1060: L1 direct mechanism/naming annealing | MOVES_WEAK; k8 0/4, requires 3/4 | [Report](SHORT_ANNEAL2_20261105.md); results/short_anneal2_1060_20261105/REACH1060.json | Separate naming-only and mechanism-only perturbation controls. |
+| 1 | 1060: T1 direct mechanism/naming annealing | MOVES_WEAK; k8 0/4, requires 3/4 | [Report](SHORT_ANNEAL2_20261105.md); results/short_anneal2_1060_20261105/REACH1060.json | Separate naming-only and mechanism-only perturbation controls. |
+
+Step 1060 removes exact-root setup and visits eight timed restarts in all 32 supplied-key perturbation calls, with 72 exhaustive controls, 24 supplied-key truths and 18 faults passing. Both L1 and T1 fail the required k8 power check, so fresh sanity, shorter rungs, owner gates and all Eye work remain unrun, with no unknown-key plaintext or cipher SIGNAL.
+
+
+<!-- FOLD1057 9ae084d870f4f73b67e1bd32bd24699a6384b4769c94b2f85dcb8284c3ddfedc -->
+## Delivered final handoff — step1061_IDEAS_ROWS
+
+Marathon 82 proposed twelve small-key machines, seven new exact recipes, and verified that the raw map has an 81-label component with 28 and 35 isolated. Two machines passed exact fresh recovery gates but their exhaustive Eye runs and all eight Eye-parent nulls had no legal keys or readable Eye text; FOLD4 retained its failed-control status after an initially uncaught fault.
+
+|Step / tier / ID|Hypothesis and expected observation|Test|Result and numerical scope|
+|---|---|---|---|
+|1061 / Tier1 / SD_SWAP / NEW|Two letter-index slopes select a bank swap; copied relabellings generateS83.|Raw-map completions,canonical60,507-key decoder,full controls,4+4 sealed pilot and fresh gate,one frozen Eye run.|NOTHING / EYE_EMPTY: pilot4/4 exact,gate4/4 exact,all8 synthetic nulls0,Eye0/60,507 and4 Eye-null emissions0. Numeric reset only,no free naming.|
+|1061 / Tier1 / SD_TRIT / extension|Affine81-point motion plus two fixed labels can carry every raw copy map.|Frozen short-word fixed-point certificate under arbitrary labelling.|NOTHING / SCREEN_OUT: word fixes7 active points and moves another; nonidentity affine line map fixes≤1. Conditional genuine-copy interpretation only.|
+|1061 / Tier1 / SD_TRIPLE / NEW|FullS3 wrS27 on81 points plus two fixed labels admits the maps.|Exact common3-block partition via CP-SAT,independent Glucose4 CNF.|NOTHING / SCREEN_OUT: both UNSAT;316,944 CNF clauses. All keys/labellings in this action,conditional on raw passages being genuine copies.|
+|1061 / Tier1 / RAIL3 / NEW|A letter-controlled reader triple with a common83-cycle givesA83 copy relabellings.|Explicit even completions,canonical53,784-key decoder,full controls,4+4 sealed pilot and gate,one frozen Eye run.|NOTHING / EYE_EMPTY: pilot4/4 exact,gate4/4 exact,all8 synthetic nulls0,Eye0/53,784 and4 Eye-null emissions0.|
+|1061 / Tier1 / RAILPAIR / NEW|An82-point pair-wreath action plus one fixed label carries the maps.|Exact common41-pair partition under arbitrary labelling.|UNCLEAR / REALISABLE_UNSELECTED: explicit41-pair witness,one isolated label joins the82 orbit.16,777,216 reset keys; not among cheapest3. Group pass is not evidence; singleton-reader no-double issue remains.|
+|1061 / Tier1 / RAILRING / extension|D82 plus one fixed label carries raw copied spans.|Map0 fixed-point/path proof.|NOTHING / SCREEN_OUT: fixes30 and49→4→23; neither nonidentity rotation nor involutive reflection.164 reset keys.|
+|1061 / Tier1 / WALL9 / NEW|FullS9 wrS9 on81 points plus two fixed labels admits the maps.|Exact common9-block partition via two implementations.|NOTHING / SCREEN_OUT: CP-SAT and independent453,024-clause CNF UNSAT. Conditional copy-group refutation.|
+|1061 / Tier1 / WALL81 / extension|Bounded factoradic reset inS81+1+1 permits raw maps.|Explicit full permutation completions.|UNCLEAR / REALISABLE_UNSELECTED:18 completions,16,777,216 reset keys; not retained. No no-double/full-cipher validation from group completion.|
+|1061 / Tier1 / WALL82 / NEW|An82-point parity wall deal with fixed marker permits raw maps.|ExplicitS82+1 completions.|UNCLEAR / REALISABLE_UNSELECTED:18 completions,16,777,216 reset keys; no recovery/gate/Eye call.|
+|1061 / Tier1 / FOLD4 / NEW|Unit-stride four-site double swaps and an83-cycle give a small-keyA83 machine.|Exact group completion;20,169 canonical keys;complete controls.|UNCLEAR / FAILED_CONTROL: initial wrong-order fault compared key sets only and was uncaught on12 sets;8 nonempty witness sets differ. Repaired3-fault/12-set/4-truth diagnostics pass but do not restore admission. Pilot/gate/Eye0/0/0.|
+|1061 / Tier1 / FOLDMOB / extension|PGL2(81)+1 carries every raw map.|Independent frozen-word replay under arbitrary labelling.|NOTHING / SCREEN_OUT:7 active fixed points plus a moved point contradict projectivity bound≤2.531,360 reset keys.|
+|1061 / Tier1 / FOLDA81 / extension|Even factoradic81-point deck with two fixed labels permits raw maps.|Explicit even completions.|UNCLEAR / REALISABLE_UNSELECTED:18 completions,16,777,216 reset keys; no recovery/gate/Eye call.|
+|1061 / Tier1 / group-and-recount|Verify degree83 restriction and raw-map component/fixed-label counts independently.|Burnside+CFSG prime-degree list,projective-degree arithmetic,three component implementations,108 full completion checks.|NOTHING / VERIFIED: transitive groups are affine or containA83;81+1+1,isolated28/35,no label defined-and-fixed in all18 maps. Same-map nulls make every group pass non-evidential.|
+|1061 / Tier1 / controls-and-limits|Complete legality and independent replay,without language pruning,make finite Eye emptiness reviewable.|48 reduced comparisons including12 repeated diagnostics;12 full truths;127 primary/81 independent calls;all1,410 ordinary/mutant witnesses recounted.|PASS engineering for2 models only.894 ordinary witnesses/39,218 re-encrypted chars,516 mutant traces separately. Readability card accepts1/8 pilot and2/8 gate truths;report-only,no Eye legal text. No SIGNAL,Tier2 promotion or broadA83/S83 exclusion.|
+
+Report: notes/MARATHON82_20261105.md. Receipts: results/marathon82_1061_20261105/. Owner98% plus proven-equivalence gate is unchanged; both admitted cohorts recover all eight fresh gate texts exactly. Stage0 audit/reservations met the initial milestone, but receipt-pin supplementation was late; no full15-minute pin milestone is claimed. Shared ledger/map/AGENTS were not edited by lane2.
+
+NEXT: Requalify FOLD4 on a fresh independently enumerated control cohort with full key-and-text fault checks before a new sealed pilot and owner gate.

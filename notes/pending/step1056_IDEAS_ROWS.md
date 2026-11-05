@@ -1,7 +1,0 @@
-The frozen block reversal menu is ready for the next long job, and all three previously capped decoy calls now finish empty at a longer cap. No readable Eye text appeared, and no new real Eye menu call ran locally.
-
-|Tier|Hypothesis and expected observation|Test|Result and numbers|
-|---|---|---|---|
-|1|The timing-blind 1050 runner can execute the remaining frozen 1021 block reversal menu without changing its mathematical search.|Pin inputs; replay completed calls; test restart, refusals and faults; price and validate the remainder.|NOTHING readable: 8,188 pin checks; 16/16 canonical replays; 4/4 selected keys; 3/3 faults; 2/2 refusals; 24-call restart with zero completed repeats. Ready: 1,362 real / 3,562 total calls; 0.628 indicative / 29.683 native-cap hours at two workers.|
-|1|The three 1015 decoy caps are expensive finite refutations rather than emitted puzzle keys.|Same pinned engine and settings, cap 900 seconds, one worker, sequential; preserve frozen 60-second grades.|NOTHING: ranks 2078/2946/3898 each exhaustive EMPTY over 900 keywords, zero keys/text; 296.999/194.041/355.624 seconds.|
-|1|A queue ordered by gate, remaining decode coverage, null emissions and runtime prioritizes useful complete outputs.|Metadata-only ranking of named frozen drafts; inspect only a pushed 1054 request if present.|1021 first, M69-01 second (1.605 worker-hours), English R0 tail after its remainder/null runner is frozen (6.589 parent-only hours at two workers). 1054 unpublished at snapshot; 1019 complete; 1020/1028 ungated.|

@@ -1,13 +1,13 @@
 # Noita Eye Messages
 
-**Marathon81: two new arithmetic decoders pass their synthetic recovery gates; both Eye searches are empty.**
+**Passage ties: the frozen pilot cannot reach its recovery threshold; no Eye run was authorized.**
 
-Twelve proposals included eight scoped new recipes and four dropped duplicates. Two source-context arithmetic models reproduced all18 shifted copies,36 opening forks and the complete49-position E1/W1 mask on synthetic prose. Each recovered4/4 pilot texts exactly and passed4/4 fresh owner gates; all remaining first-letter differences are certified ciphertext-equivalent.
+Zero copy margin qualified on both development messages: 18/17 detected windows and 273/265 trimmed positions, with 100% true ties against a 239-position reference. Visibility transferred to three of four fresh plants. The two-hour pilot deadline stopped the run after 20 of 24 trials: both 48-letter arms emitted one candidate in three completed plants, while the zero-letter arm emitted none in two. All twelve matched null trials emitted nothing. Even perfect grades on every candidate and unrun plant give at most 2/4 per arm, below 3/4. Candidate accuracy and answer-based name anatomy remain ungraded until all outputs are sealed.
 
-Each single frozen Eye run exhausted45,763,544 legal key tuples, with four certified Eye-parent nulls searched first. Both Eyes and all eight nulls yielded zero keys, and the independently written forward-chart census agreed. No readable Eye text appeared; these are finite numeric-coordinate results, not a family exclusion.
+The structural closeout refutes the proposed QROW/TRIROW extension with one common unknown glyph labelling, conditional on the eighteen passages being genuine copies: 128 of 182 defined map squares fail to commute. No readable Eye text appeared; the puzzle remains unsolved.
 
-[Report](notes/MARATHON81_20261105.md) · [Gates](results/marathon81_1054_20261105/GATE1054.json) · [Eye runs](results/marathon81_1054_20261105/EYE1054.json) · [Recount](results/marathon81_1054_20261105/RECOUNT1054.json) · [Ledger](notes/IDEAS.md) · [Research map](research-map.html)
+[Report](notes/TIED_FAITHFUL_20261105.md) · [Decision bound](results/tied_faithful_1057_20261105/DECISION1057.json) · [Independent recount](results/tied_faithful_1057_20261105/INDEPENDENT_CALL_RECOUNT1057.json) · [Ledger](notes/IDEAS.md) · [Research map](research-map.html)
 
-Delivered1050/1053 and in-progress1055/1056 handoffs are preserved with their original hashes in [the fold receipt](results/marathon81_1054_20261105/LEDGER_FOLD1054.json). Step1050 retains its three unresolved caps; step1053 stopped before a recovery pilot because one plant missed its250-position tie-coverage prerequisite.
+Delivered updates from steps 1055, 1056, 1058, 1060 and 1061 are preserved with original hashes in [the fold receipt](results/tied_faithful_1057_20261105/LEDGER_FOLD1057.json).
 
-NEXT: Build and power-test a synthetic-only48-letter constraint solver for source-context arithmetic with unknown glyph coordinates.
+NEXT: Complete the four unrun frozen pilot trials and seal all 24 outputs before accuracy or name-anatomy grading.
