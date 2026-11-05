@@ -85,4 +85,6 @@ Startup correction: bare `python` was absent from the noninteractive PATH. That 
 
 No private fixture or historical Eye answer, game/save/Steam/login, login-dependent download, global installation, contact, external research post, unrelated-process intervention, persistent setting, or power/event-log operation occurs. Public Finnish texts require no login. No new cipher SIGNAL or Tier 2 promotion is claimed.
 
+Closeout addendum: One further pending handoff arrived during publication and were folded without changing their labels, limits or hashes. Total folded: 7. Step 1046 tests whether one or two common framed symbols precede the hidden text under the frozen A4 opening menus. Work is in progress; no Eye census or readable output yet.
+
 NEXT: Benchmark a serial replica-exchange card-naming sampler on fresh Finnish CL plants with one surviving keyword and unchanged language assets.

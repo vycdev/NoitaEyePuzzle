@@ -11,27 +11,27 @@ Resolve the1013A30menu and order-five model through the exact original paths or 
 Commands, in a clean replay checkout, with stage0 source identities held to the committed reservation:
 
 ```sh
-python -B scripts/fcl1041_build.py
-python -B scripts/fcl1041_controls.py controls
-python -B scripts/fcl1041_controls.py price
-python -B scripts/fcl1041_comparison.py build
-python -B scripts/fcl1041_census.py freeze
+/Users/vycdev/eyeloop/venv/bin/python -B scripts/fcl1041_build.py
+/Users/vycdev/eyeloop/venv/bin/python -B scripts/fcl1041_controls.py controls
+/Users/vycdev/eyeloop/venv/bin/python -B scripts/fcl1041_controls.py price
+/Users/vycdev/eyeloop/venv/bin/python -B scripts/fcl1041_comparison.py build
+/Users/vycdev/eyeloop/venv/bin/python -B scripts/fcl1041_census.py freeze
 # Commit and push the census protocol before any Eye payload access.
-python -B scripts/fcl1041_census.py a27
-python -B scripts/fcl1041_census.py run
-python -B scripts/fcl1041_census.py checks
-python -B scripts/fcl1041_comparison.py run
-python -B scripts/fcl1041_decoder.py pilot
+/Users/vycdev/eyeloop/venv/bin/python -B scripts/fcl1041_census.py a27
+/Users/vycdev/eyeloop/venv/bin/python -B scripts/fcl1041_census.py run
+/Users/vycdev/eyeloop/venv/bin/python -B scripts/fcl1041_census.py checks
+/Users/vycdev/eyeloop/venv/bin/python -B scripts/fcl1041_comparison.py run
+/Users/vycdev/eyeloop/venv/bin/python -B scripts/fcl1041_decoder.py pilot
 ```
 
 Only if both pilot plants recover exactly:
 
 ```sh
-python -B scripts/fcl1041_decoder.py freeze
+/Users/vycdev/eyeloop/venv/bin/python -B scripts/fcl1041_decoder.py freeze
 # Commit and push GATE_PROTOCOL1041 before generating gate plants.
-python -B scripts/fcl1041_decoder.py prepare
+/Users/vycdev/eyeloop/venv/bin/python -B scripts/fcl1041_decoder.py prepare
 # Commit and push the input/answer commitments before solving.
-python -B scripts/fcl1041_decoder.py gate
+/Users/vycdev/eyeloop/venv/bin/python -B scripts/fcl1041_decoder.py gate
 ```
 
 If the pilot fails, the gate remains unrun and its reserved books are not planted. Apply `eye_freeze` after the pilot/gate: zero qualified Eye survivors or a missing passing gate writes EYE_RUN_EMPTY with zero fitted calls. Only a passing gate and the frozen paired signal can admit a separately pushed survivor-only Eye protocol. Do not use a replay to expand that authority.
@@ -39,9 +39,9 @@ If the pilot fails, the gate remains unrun and its reserved books are not plante
 After all executed outputs are sealed and graded:
 
 ```sh
-python -B scripts/fcl1041_regenerate.py
-python -B scripts/fcl1041_recount.py recount
-python -B scripts/fcl1041_recount.py manifest
+/Users/vycdev/eyeloop/venv/bin/python -B scripts/fcl1041_regenerate.py
+/Users/vycdev/eyeloop/venv/bin/python -B scripts/fcl1041_recount.py recount
+/Users/vycdev/eyeloop/venv/bin/python -B scripts/fcl1041_recount.py manifest
 ```
 
 The first command regenerates only already-called synthetic plants from the frozen book/seed law, asserting exact packet and answer hashes, and makes zero solver calls. It never generates unrun gate plants after pilot failure. The recount uses a separate serializer/parser, independent forward physical re-encryption, the1023owner grader with an explicit CL physical adapter, and null certificate checks reconstructed from actual parent/child values. Every native call is journaled in ignored CALLS1041.jsonl. Complete census inputs/outputs, death histograms, keyword IDs and null certificates are retained under generated; compact counts/IDs and aggregate histograms are committed. No historical artifact is overwritten or regraded by these commands.

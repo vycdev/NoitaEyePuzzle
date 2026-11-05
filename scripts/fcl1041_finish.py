@@ -10,7 +10,7 @@ def fold_pending():
    if '://'in target or target.startswith(('/','#')):return m.group(0)
    path,sep,anchor=target.partition('#');dest=os.path.relpath((p.parent/path).resolve(),ROOT/'notes');return '['+label+']('+dest+('#'+anchor if sep else'')+')'
   adjusted=re.sub(r'\[([^\]]+)\]\(([^)]+)\)',link,raw.decode())
-  if raw.decode().strip()not in ledger:ledger+='\n\n## Folded completion handoff — '+p.stem+'\n\n'+adjusted.rstrip()+'\n'
+  if raw.decode().strip()not in ledger:ledger+='\n\n## Folded lane handoff — '+p.stem+'\n\n'+adjusted.rstrip()+'\n'
   folds.append(dict(path=rel,sha256=hashlib.sha256(raw).hexdigest(),bytes=len(raw),git_blob=blob or None,source_head=subprocess.check_output(['git','rev-parse','HEAD'],text=True).strip(),content=raw.decode(),link_policy='Only relative Markdown destination rebasing from notes/pending to notes; labels, limits, hashes and original content preserved.'));p.unlink()
  lp.write_text(ledger)
  old=read(R/'LEDGER_FOLD1041.json')if(R/'LEDGER_FOLD1041.json').exists()else dict(folded=[])
@@ -164,7 +164,7 @@ def late():
  for p in links:
   if not any(e['path']==p for e in node['evidence']):node['evidence'].append(dict(label='Late folded lane report',path=p))
  data['history'].insert(0,dict(date='2026-11-05',summary='Step1041late close folds '+str(len(added))+' pending handoffs: '+' '.join(brief)));write(ROOT/'data/research-map.json',data)
- p=ROOT/'README.md';s=p.read_text();s=s.replace('\nNEXT:','\n'+' '.join(brief)+' '+' '.join(f'[Folded lane report]({v}).'for v in links)+'\n\nNEXT:');p.write_text(s)
+ p=ROOT/'README.md';s=p.read_text();s=re.sub(r'(?:Six|\d+) lane handoffs were folded\.',str(read(R/'LEDGER_FOLD1041.json')['count'])+' lane handoffs were folded.',s);s=s.replace('\nNEXT:','\n'+' '.join(brief)+' '+' '.join(f'[Folded lane report]({v}).'for v in links)+'\n\nNEXT:');p.write_text(s)
  p=ROOT/'notes/FINNISH_CL_EYE_20261105.md';s=p.read_text();p.write_text(s.replace('\nNEXT:','\nCloseout addendum: '+str(len(added))+' further pending handoffs arrived during publication and were folded without changing their labels, limits or hashes. Total folded: '+str(read(R/'LEDGER_FOLD1041.json')['count'])+'. '+' '.join(brief)+'\n\nNEXT:'))
  clock('closeout_late_fold_complete',added=len(added))
 

@@ -1,11 +1,11 @@
 <!-- BEGIN_DAILY_STEP1041 -->
 ## Daily summary — November 5, 2026, step 1041
 
-We checked all 1,480 frozen Finnish guesses for the beginnings of the nine puzzle messages under the CL card rule.
-The checks left 0 puzzle guesses and 0 matched shuffled guesses alive, giving a paired probability of 1.
-Small examples with every answer counted, four Finnish truths and three deliberate program faults all passed their checks.
-The Finnish decoder recovered 2 of two exposed test texts exactly, and its fresh gate result was gate fail.
-No readable puzzle text appeared, and the next work is a separate synthetic or newly frozen opening test within the same recovery rules.
+We tested 1,480 Finnish guesses for the beginnings of the nine puzzle messages.
+Every guess failed for both the original puzzle and its matched shuffled messages, so no useful difference appeared.
+Small cases with every answer counted, four known Finnish texts and three deliberate program mistakes all passed their checks.
+The decoder recovered both development texts exactly but only two of four fresh texts, so its required recovery test failed.
+No readable puzzle text appeared, and the next step is to test a stronger way to assign the names on the cards using new invented messages.
 <!-- END_DAILY_STEP1041 -->
 
 <!-- BEGIN_STEP1041 -->
@@ -13,8 +13,8 @@ No readable puzzle text appeared, and the next work is a separate synthetic or n
 
 |Date/tier/ID|Hypothesis, expected observation and concrete test|Result and limits|
 |---|---|---|
-|2026-11-05 / Tier 1 / 1041-FI-CL-CENSUS|The frozen 1013 Finnish A30 opening menu may be compatible with CL despite its earlier A4 deaths. Enumerate all 810,000 keywords per entry with propagation only, one certified947/759Eye-parent null first; expect more Eye-only than null-only surviving entries with exact paired p<0.01.|NOTHING / CL_A30_EMPTY: Eye 0/1480, null 0/1480, p=1.0, 2,397,600,000 keyword checks, zero naming calls or key outputs. All12complete reduced sets,4Finnishtruths,3faults,20A27replaycounts pass;50deadentries and every survivor independently checked. Fixed menu/chart only, no family exclusion.|
-|2026-11-05 / Tier 1 / 1041-FI-CL-PORTFOLIO|Port the frozen1031all-roots portfolio to993A30readers and1013Finnish order-five assets; require two exposed exact151-letter recoveries before a new frozen owner gate of4plants+8negatives.|UNCLEAR / PASS / GATE_FAIL: pilot 2/2exact; gate 2/4 owner passes, 2/4 exact, 8/8 negative passes. All emissions independently physically re-encrypt. A cap is a gate failure and UNKNOWN for model exclusion. No fitted Eye call without both gate and qualified target survivors.|
+|2026-11-05 / Tier 1 / 1041-FI-CL-CENSUS|The frozen 1013 Finnish A30 opening menu may be compatible with CL despite its earlier A4 deaths. Enumerate all 810,000 keywords per entry with propagation only, one certified 947/759 Eye-parent null first; expect more Eye-only than null-only surviving entries with exact paired p<0.01.|NOTHING / CL_A30_EMPTY: Eye 0/1480, null 0/1480, p=1.0, 2,397,600,000 keyword checks, zero naming calls or key outputs. All 12 complete reduced sets, 4 Finnish truths, 3 faults and 20 A27 replay counts pass; 50 dead entries and every survivor independently checked. Fixed menu/chart only, no family exclusion.|
+|2026-11-05 / Tier 1 / 1041-FI-CL-PORTFOLIO|Port the frozen 1031 all-roots portfolio to 993 A30 readers and 1013 Finnish order-five assets; require two exposed exact 151-letter recoveries before a new frozen owner gate of 4 plants and 8 negatives.|UNCLEAR / PILOT_PASS / GATE_FAIL: pilot 2/2 exact; gate 2/4 owner passes, 2/4 exact, zero text emissions on all 8 negatives; six empty and two capped UNKNOWN. All emissions independently physically re-encrypt. A cap is a gate failure and UNKNOWN for model exclusion. No fitted Eye call without both gate and qualified target survivors.|
 
 [Report](FINNISH_CL_EYE_20261105.md); [pins](../results/finnish_cl_1041_20261105/PINS1041.json); [counts](../results/finnish_cl_1041_20261105/CENSUS1041.json); [death positions](../results/finnish_cl_1041_20261105/DEATH_COMPARISON1041.json); [pilot](../results/finnish_cl_1041_20261105/PILOT1041.json); [recount](../results/finnish_cl_1041_20261105/RECOUNT1041.json).
 
@@ -23566,3 +23566,12 @@ The 1015 runner reproduces all puzzle results, but its strict replay control fai
 |2026-11-05 / Tier1 / 1045-1009readiness|The offline Finnish package remains hash-identical and ready for a separate authorized submission.|Hash-only75files/42shards, bundle/dependencies/validation receipts;no execution.|READY=True;2079771packaged calls;not submitted.|
 
 [Report](LONGJOB_HANDOVER_20261105.md); compact receipts: results/longjob_handover_1045_20261105/. No readable Eye text, new gate credit or family exclusion.
+
+
+## Folded lane handoff — step1046_IDEAS_ROWS
+
+Step1046 tests whether one or two common framed symbols precede the hidden text under the frozen A4 opening menus. Work is in progress; no Eye census or readable output yet.
+
+| Step | Hypothesis | Test | Result | Numbers |
+|---|---|---|---|---|
+|1046|Shared one/two-symbol leader shifts the old crib frontier|Prove DETACH/ENCIPH reductions; independent tiny controls, power pilots, null-first frozen census|IN_PROGRESS|Stage0 pins and four fresh English book reservations complete|

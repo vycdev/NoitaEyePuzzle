@@ -6,7 +6,7 @@ The census checked 2,397,600,000 keyword settings, with nulls sealed first and p
 
 [Report](notes/FINNISH_CL_EYE_20261105.md) · [Counts](results/finnish_cl_1041_20261105/CENSUS1041.json) · [Ledger](notes/IDEAS.md) · [Research map](research-map.html)
 
-Six lane handoffs were folded. Original labels, limits and hashes remain in the [fold receipt](results/finnish_cl_1041_20261105/LEDGER_FOLD1041.json).
+7 lane handoffs were folded. Original labels, limits and hashes remain in the [fold receipt](results/finnish_cl_1041_20261105/LEDGER_FOLD1041.json).
 
 |Step|Received result and limit|Report|
 |---|---|---|
@@ -16,5 +16,7 @@ Six lane handoffs were folded. Original labels, limits and hashes remain in the 
 |1043|GROW2 replay SAME_WALL; no complete readable message.|[Growth replay](notes/GROW_REPLAY_20261105.md)|
 |1044|Four complete-key attacks leave no Eye survivors; no naming or gate.|[Marathon 79](notes/MARATHON79_20261105.md)|
 |1045|Timing hashes fail strict replay; handover reports STILL_RUNNING; request stays unsubmitted.|[Administrative handoff](notes/LONGJOB_HANDOVER_20261105.md)|
+
+Step 1046 tests whether one or two common framed symbols precede the hidden text under the frozen A4 opening menus. Work is in progress; no Eye census or readable output yet.
 
 NEXT: Benchmark a serial replica-exchange card-naming sampler on fresh Finnish CL plants with one surviving keyword and unchanged language assets.
