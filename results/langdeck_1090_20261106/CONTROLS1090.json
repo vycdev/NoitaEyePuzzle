@@ -1,0 +1,594 @@
+{
+  "boundchecks": [
+    {
+      "score": -176.19391071951048,
+      "upper": -64.83485374012642
+    },
+    {
+      "score": -179.15329382942565,
+      "upper": -95.16323657145462
+    },
+    {
+      "score": -195.42042248754154,
+      "upper": -95.5604859146829
+    },
+    {
+      "score": -164.45621363286324,
+      "upper": -85.04606468807238
+    },
+    {
+      "score": -142.90197515084492,
+      "upper": -88.87580071430524
+    },
+    {
+      "score": -179.2722462682102,
+      "upper": -79.55663314367719
+    },
+    {
+      "score": -182.97875126524585,
+      "upper": -90.38531542559083
+    },
+    {
+      "score": -166.84831819347022,
+      "upper": -73.07179742144503
+    },
+    {
+      "score": -190.04106341879927,
+      "upper": -73.00766315856556
+    },
+    {
+      "score": -161.8004054656607,
+      "upper": -74.94475022305122
+    },
+    {
+      "score": -162.933874682324,
+      "upper": -75.74542707450286
+    },
+    {
+      "score": -179.12003423388876,
+      "upper": -70.65626937819434
+    },
+    {
+      "score": -158.97032246125667,
+      "upper": -60.50393388698238
+    },
+    {
+      "score": -187.05241599400583,
+      "upper": -77.77868638168685
+    },
+    {
+      "score": -199.71325570581223,
+      "upper": -91.86130429419414
+    },
+    {
+      "score": -168.63660800697198,
+      "upper": -92.26486027983006
+    }
+  ],
+  "engineering": "Joined-prose free recovery remains separately required. Reduced algebraic checks are not source-power checks.",
+  "full": [
+    {
+      "arm": "A",
+      "call": {
+        "arm": "A",
+        "cap": 60,
+        "classes": 1,
+        "input": {
+          "bytes": 13657,
+          "path": "generated/lr1090/inputs/qual2_full_A_TOPDECK.json",
+          "sha256": "68e596e7f39f4a3452f73d642667bbe1674470675dd653a29b6dc3e1372d773c"
+        },
+        "label": "qual2_full_A_TOPDECK",
+        "output": {
+          "bytes": 16550,
+          "path": "generated/lr1090/outputs/qual2_full_A_TOPDECK.json",
+          "sha256": "ef1cb7d3492d5264e1d5bf8767d7bfd679a4b28a59160bcfe211f3db88ebfa91"
+        },
+        "recipe": "TOPDECK",
+        "seconds": 0.7450040839903522,
+        "source": {
+          "bytes": 12813,
+          "path": "scripts/lr1090_solver.py",
+          "sha256": "acf50e7e53c012ae93a98e570cb08eb0989c95d261003dfa41f26d5a6f29dfcf"
+        },
+        "status": "CERTIFIED_TOPK",
+        "supplied_key": true,
+        "trace": {
+          "bytes": 2466,
+          "path": "generated/lr1090/outputs/qual2_full_A_TOPDECK.trace.jsonl",
+          "sha256": "ce8add2dfb86083a3e5d8171a63e35271bb29629e1b4a7c1521e7ea7bd315fc0"
+        }
+      },
+      "correct": 1027,
+      "development": {
+        "bytes": 68718,
+        "path": "generated/pd1086/development/TOPDECK0.json",
+        "sha256": "527b9cc6cb2133bba90b3d9af63db15eac554d9984ac4b53d2ad451dc30c6a27"
+      },
+      "joined_prose": true,
+      "recipe": "TOPDECK"
+    },
+    {
+      "arm": "B",
+      "call": {
+        "arm": "B",
+        "cap": 60,
+        "classes": 1,
+        "input": {
+          "bytes": 13657,
+          "path": "generated/lr1090/inputs/qual2_full_B_TOPDECK.json",
+          "sha256": "80d9d5398d62d0c53d32d05d7ecc47c2aab4c0982a5a0e572cca678116aa2d82"
+        },
+        "label": "qual2_full_B_TOPDECK",
+        "output": {
+          "bytes": 16547,
+          "path": "generated/lr1090/outputs/qual2_full_B_TOPDECK.json",
+          "sha256": "6395cef53f576764c2dccf70b5538b9a75c32222b1e6efa28663571b029582d1"
+        },
+        "recipe": "TOPDECK",
+        "seconds": 0.7377092499809805,
+        "source": {
+          "bytes": 12813,
+          "path": "scripts/lr1090_solver.py",
+          "sha256": "acf50e7e53c012ae93a98e570cb08eb0989c95d261003dfa41f26d5a6f29dfcf"
+        },
+        "status": "BEAM_COMPLETE",
+        "supplied_key": true,
+        "trace": {
+          "bytes": 1930,
+          "path": "generated/lr1090/outputs/qual2_full_B_TOPDECK.trace.jsonl",
+          "sha256": "0ee95bf6f4040274b9d782a02fdeb578d16216f8df1b27020d92cc982d6610cf"
+        }
+      },
+      "correct": 1027,
+      "development": {
+        "bytes": 68718,
+        "path": "generated/pd1086/development/TOPDECK0.json",
+        "sha256": "527b9cc6cb2133bba90b3d9af63db15eac554d9984ac4b53d2ad451dc30c6a27"
+      },
+      "joined_prose": true,
+      "recipe": "TOPDECK"
+    },
+    {
+      "arm": "A",
+      "call": {
+        "arm": "A",
+        "cap": 60,
+        "classes": 1,
+        "input": {
+          "bytes": 13634,
+          "path": "generated/lr1090/inputs/qual2_full_A_PORT7.json",
+          "sha256": "1423d60e7938437b2b59adbb60e90b965378791760f1a28aec2b3bd8e24274fc"
+        },
+        "label": "qual2_full_A_PORT7",
+        "output": {
+          "bytes": 16745,
+          "path": "generated/lr1090/outputs/qual2_full_A_PORT7.json",
+          "sha256": "08e2332cc03722525bfaad0679cfca09888df7c0157d6d4716c8062c06291622"
+        },
+        "recipe": "PORT7",
+        "seconds": 3.1400379999831785,
+        "source": {
+          "bytes": 12813,
+          "path": "scripts/lr1090_solver.py",
+          "sha256": "acf50e7e53c012ae93a98e570cb08eb0989c95d261003dfa41f26d5a6f29dfcf"
+        },
+        "status": "CERTIFIED_TOPK",
+        "supplied_key": true,
+        "trace": {
+          "bytes": 18703,
+          "path": "generated/lr1090/outputs/qual2_full_A_PORT7.trace.jsonl",
+          "sha256": "c9466f4dd16611e72caf0cb3dde4265fbd843d36122d015ca3f9fe3a425a47f5"
+        }
+      },
+      "correct": 1027,
+      "development": {
+        "bytes": 60515,
+        "path": "generated/pd1086/development/PORT70.json",
+        "sha256": "cbe90b81f5b96e57632d258b002a19a5c8aa629e6e1b29d92ec6ec18da8e24c9"
+      },
+      "joined_prose": true,
+      "recipe": "PORT7"
+    },
+    {
+      "arm": "B",
+      "call": {
+        "arm": "B",
+        "cap": 60,
+        "classes": 1,
+        "input": {
+          "bytes": 13634,
+          "path": "generated/lr1090/inputs/qual2_full_B_PORT7.json",
+          "sha256": "d83543a4450f381461da9079e1e24ef6d95c1b5a02ad9de9962d3990d4a01587"
+        },
+        "label": "qual2_full_B_PORT7",
+        "output": {
+          "bytes": 16574,
+          "path": "generated/lr1090/outputs/qual2_full_B_PORT7.json",
+          "sha256": "cb9424d06533e4b139fd6acccd2afff1cb19c31f7b6e7d516e58819d1039c2a6"
+        },
+        "recipe": "PORT7",
+        "seconds": 0.6793850409740116,
+        "source": {
+          "bytes": 12813,
+          "path": "scripts/lr1090_solver.py",
+          "sha256": "acf50e7e53c012ae93a98e570cb08eb0989c95d261003dfa41f26d5a6f29dfcf"
+        },
+        "status": "BEAM_COMPLETE",
+        "supplied_key": true,
+        "trace": {
+          "bytes": 1930,
+          "path": "generated/lr1090/outputs/qual2_full_B_PORT7.trace.jsonl",
+          "sha256": "d2f4c80aa860a73224dd0443b3192df5974a28237493911897eae9378d089f10"
+        }
+      },
+      "correct": 1027,
+      "development": {
+        "bytes": 60515,
+        "path": "generated/pd1086/development/PORT70.json",
+        "sha256": "cbe90b81f5b96e57632d258b002a19a5c8aa629e6e1b29d92ec6ec18da8e24c9"
+      },
+      "joined_prose": true,
+      "recipe": "PORT7"
+    },
+    {
+      "arm": "A",
+      "call": {
+        "arm": "A",
+        "cap": 60,
+        "classes": 1,
+        "input": {
+          "bytes": 13676,
+          "path": "generated/lr1090/inputs/qual2_full_A_BANK1.json",
+          "sha256": "fe61fcfc126db4170a2381b64ebe903f4f8530e4894df15f4dce9df964e0000e"
+        },
+        "label": "qual2_full_A_BANK1",
+        "output": {
+          "bytes": 16798,
+          "path": "generated/lr1090/outputs/qual2_full_A_BANK1.json",
+          "sha256": "979e3386328d8dcd66d7fd4ded455ab8d227601e17a1ad4a2cafd4b36079d61f"
+        },
+        "recipe": "BANK1",
+        "seconds": 4.405199375003576,
+        "source": {
+          "bytes": 12813,
+          "path": "scripts/lr1090_solver.py",
+          "sha256": "acf50e7e53c012ae93a98e570cb08eb0989c95d261003dfa41f26d5a6f29dfcf"
+        },
+        "status": "CERTIFIED_TOPK",
+        "supplied_key": true,
+        "trace": {
+          "bytes": 29009,
+          "path": "generated/lr1090/outputs/qual2_full_A_BANK1.trace.jsonl",
+          "sha256": "4fc5e3565974613e1086975a188e187f16e9c94ad72ddef556e4f2b870da9e3e"
+        }
+      },
+      "correct": 1027,
+      "development": {
+        "bytes": 69578,
+        "path": "generated/pd1086/development/BANK10.json",
+        "sha256": "85d655843a7a2a73aa80dbe2fa9e03abf1cd80b9d34855b93eea50463682991a"
+      },
+      "joined_prose": true,
+      "recipe": "BANK1"
+    },
+    {
+      "arm": "B",
+      "call": {
+        "arm": "B",
+        "cap": 60,
+        "classes": 1,
+        "input": {
+          "bytes": 13676,
+          "path": "generated/lr1090/inputs/qual2_full_B_BANK1.json",
+          "sha256": "40a554840b6132317492a9ceb194c3323beaad7be4423e4a58a58fd793ed92f0"
+        },
+        "label": "qual2_full_B_BANK1",
+        "output": {
+          "bytes": 16531,
+          "path": "generated/lr1090/outputs/qual2_full_B_BANK1.json",
+          "sha256": "0cd4800dafbbccb4a5c6621538303b320497ca99eb2005752e4e6e6d505ebe67"
+        },
+        "recipe": "BANK1",
+        "seconds": 0.7353075000282843,
+        "source": {
+          "bytes": 12813,
+          "path": "scripts/lr1090_solver.py",
+          "sha256": "acf50e7e53c012ae93a98e570cb08eb0989c95d261003dfa41f26d5a6f29dfcf"
+        },
+        "status": "BEAM_COMPLETE",
+        "supplied_key": true,
+        "trace": {
+          "bytes": 1931,
+          "path": "generated/lr1090/outputs/qual2_full_B_BANK1.trace.jsonl",
+          "sha256": "a64f16da1fefc82024099740d4d2950df89ecc516ee404b2fe86e0b2cbddaa76"
+        }
+      },
+      "correct": 1027,
+      "development": {
+        "bytes": 69578,
+        "path": "generated/pd1086/development/BANK10.json",
+        "sha256": "85d655843a7a2a73aa80dbe2fa9e03abf1cd80b9d34855b93eea50463682991a"
+      },
+      "joined_prose": true,
+      "recipe": "BANK1"
+    },
+    {
+      "arm": "A",
+      "call": {
+        "arm": "A",
+        "cap": 60,
+        "classes": 1,
+        "input": {
+          "bytes": 13654,
+          "path": "generated/lr1090/inputs/qual2_full_A_H27.json",
+          "sha256": "418b7edc1eee31ab2a3abd0f94beddd5a91f7a699ab44ec416277704e363adcb"
+        },
+        "label": "qual2_full_A_H27",
+        "output": {
+          "bytes": 16598,
+          "path": "generated/lr1090/outputs/qual2_full_A_H27.json",
+          "sha256": "3a70c02cf686054bc99c99bb4768e8e8d3727a6eb49521d3aeb6e2b40c803af8"
+        },
+        "recipe": "H27",
+        "seconds": 1.6849331249832176,
+        "source": {
+          "bytes": 12813,
+          "path": "scripts/lr1090_solver.py",
+          "sha256": "acf50e7e53c012ae93a98e570cb08eb0989c95d261003dfa41f26d5a6f29dfcf"
+        },
+        "status": "CERTIFIED_TOPK",
+        "supplied_key": true,
+        "trace": {
+          "bytes": 9203,
+          "path": "generated/lr1090/outputs/qual2_full_A_H27.trace.jsonl",
+          "sha256": "8b7cec2f682757299ad53f706675b67e90f079c4abbc88fa7152cf0e4014195b"
+        }
+      },
+      "correct": 1027,
+      "development": {
+        "bytes": 75847,
+        "path": "generated/pd1086/development/H270.json",
+        "sha256": "3348dfe88161a9a0e287c2f59f784fadcc5affeb080ac85fbb90a811a862f206"
+      },
+      "joined_prose": true,
+      "recipe": "H27"
+    },
+    {
+      "arm": "B",
+      "call": {
+        "arm": "B",
+        "cap": 60,
+        "classes": 1,
+        "input": {
+          "bytes": 13654,
+          "path": "generated/lr1090/inputs/qual2_full_B_H27.json",
+          "sha256": "741882347c6144d61ea586bab79989c32f794daf0969dfe9063c2ba80c6dc19e"
+        },
+        "label": "qual2_full_B_H27",
+        "output": {
+          "bytes": 16524,
+          "path": "generated/lr1090/outputs/qual2_full_B_H27.json",
+          "sha256": "3d370f63d890c7018a6dc78a341456139756918de88f637eead5ab5c9b3fb2e2"
+        },
+        "recipe": "H27",
+        "seconds": 0.7442451250099111,
+        "source": {
+          "bytes": 12813,
+          "path": "scripts/lr1090_solver.py",
+          "sha256": "acf50e7e53c012ae93a98e570cb08eb0989c95d261003dfa41f26d5a6f29dfcf"
+        },
+        "status": "BEAM_COMPLETE",
+        "supplied_key": true,
+        "trace": {
+          "bytes": 1931,
+          "path": "generated/lr1090/outputs/qual2_full_B_H27.trace.jsonl",
+          "sha256": "1e3c99dec78548ae78c729306132e52bdc3c7129635fb7387c2ae149fff6ac5e"
+        }
+      },
+      "correct": 1027,
+      "development": {
+        "bytes": 75847,
+        "path": "generated/pd1086/development/H270.json",
+        "sha256": "3348dfe88161a9a0e287c2f59f784fadcc5affeb080ac85fbb90a811a862f206"
+      },
+      "joined_prose": true,
+      "recipe": "H27"
+    }
+  ],
+  "reduced": [
+    {
+      "all_namings": 5040,
+      "arm": "A",
+      "call": {
+        "arm": "A",
+        "cap": 60,
+        "classes": 5,
+        "input": {
+          "bytes": 564,
+          "path": "generated/lr1090/inputs/qual2_top5_A_7.json",
+          "sha256": "16362be7f8d647eaa68f08b8dcb5735fb5525d63d31e1318a99e7ce5d5b10647"
+        },
+        "label": "qual2_top5_A_7",
+        "output": {
+          "bytes": 3079,
+          "path": "generated/lr1090/outputs/qual2_top5_A_7.json",
+          "sha256": "ce82c5131beea55b3131c82516e3c39ba2d38a215306d1986e3d48fe0289caab"
+        },
+        "recipe": "TOPDECK",
+        "seconds": 0.22469574998831376,
+        "source": {
+          "bytes": 12813,
+          "path": "scripts/lr1090_solver.py",
+          "sha256": "acf50e7e53c012ae93a98e570cb08eb0989c95d261003dfa41f26d5a6f29dfcf"
+        },
+        "status": "CERTIFIED_TOPK",
+        "supplied_key": false,
+        "trace": {
+          "bytes": 1077,
+          "path": "generated/lr1090/outputs/qual2_top5_A_7.trace.jsonl",
+          "sha256": "8fe829665a6debdcd8f2250bcbf3987b1bfe1b7c880905cdf56efea8e03e2d69"
+        }
+      },
+      "expected_scores": [
+        -18.912353783395886,
+        -19.489845009931326,
+        -19.582788821658365,
+        -19.772316550344215,
+        -20.813788887795607
+      ],
+      "n": 7,
+      "top5_exact": true
+    },
+    {
+      "all_namings": 5040,
+      "arm": "B",
+      "call": {
+        "arm": "B",
+        "cap": 60,
+        "classes": 5,
+        "input": {
+          "bytes": 564,
+          "path": "generated/lr1090/inputs/qual2_top5_B_7.json",
+          "sha256": "42ccf100d362828c04e8c0219ba9c2d99cac4793d7df406e087d65e609606c52"
+        },
+        "label": "qual2_top5_B_7",
+        "output": {
+          "bytes": 2607,
+          "path": "generated/lr1090/outputs/qual2_top5_B_7.json",
+          "sha256": "347993e6e7c8d02c9f7bacf0b08a0589c1aa74e7544604436103922b6afafe32"
+        },
+        "recipe": "TOPDECK",
+        "seconds": 0.17056924998178147,
+        "source": {
+          "bytes": 12813,
+          "path": "scripts/lr1090_solver.py",
+          "sha256": "acf50e7e53c012ae93a98e570cb08eb0989c95d261003dfa41f26d5a6f29dfcf"
+        },
+        "status": "BEAM_COMPLETE",
+        "supplied_key": false,
+        "trace": {
+          "bytes": 1108,
+          "path": "generated/lr1090/outputs/qual2_top5_B_7.trace.jsonl",
+          "sha256": "bdb06c71b6c147d477201dc6ad969f9cd4b5f165874be466d50f829f3c74b172"
+        }
+      },
+      "expected_scores": [
+        -18.912353783395886,
+        -19.489845009931326,
+        -19.582788821658365,
+        -19.772316550344215,
+        -20.813788887795607
+      ],
+      "n": 7,
+      "top5_exact": true
+    },
+    {
+      "all_namings": 40320,
+      "arm": "A",
+      "call": {
+        "arm": "A",
+        "cap": 60,
+        "classes": 2,
+        "input": {
+          "bytes": 586,
+          "path": "generated/lr1090/inputs/qual2_top5_A_8.json",
+          "sha256": "97bf5207d35cbbcb679a3c3efa8d2c0a368caea8375bafc14a55c3a9c3701f36"
+        },
+        "label": "qual2_top5_A_8",
+        "output": {
+          "bytes": 1667,
+          "path": "generated/lr1090/outputs/qual2_top5_A_8.json",
+          "sha256": "d637009bd3e521d2015c5a2bf2d4fa394ac2ff2e880b9826c2bf10ee271019e2"
+        },
+        "recipe": "TOPDECK",
+        "seconds": 0.11061237499234267,
+        "source": {
+          "bytes": 12813,
+          "path": "scripts/lr1090_solver.py",
+          "sha256": "acf50e7e53c012ae93a98e570cb08eb0989c95d261003dfa41f26d5a6f29dfcf"
+        },
+        "status": "CERTIFIED_TOPK",
+        "supplied_key": false,
+        "trace": {
+          "bytes": 382,
+          "path": "generated/lr1090/outputs/qual2_top5_A_8.trace.jsonl",
+          "sha256": "632ffb56ac8eb88bf50bd2d99c732c41b878146b5c654dc602991495e997d0ef"
+        }
+      },
+      "expected_scores": [
+        -26.64438104384273,
+        -26.946875407735504
+      ],
+      "n": 8,
+      "top5_exact": true
+    },
+    {
+      "all_namings": 40320,
+      "arm": "B",
+      "call": {
+        "arm": "B",
+        "cap": 60,
+        "classes": 2,
+        "input": {
+          "bytes": 586,
+          "path": "generated/lr1090/inputs/qual2_top5_B_8.json",
+          "sha256": "37612c7750e2e6cf943b0dea5555bc4f69872369abc1c823b6210cef2e567ae0"
+        },
+        "label": "qual2_top5_B_8",
+        "output": {
+          "bytes": 1640,
+          "path": "generated/lr1090/outputs/qual2_top5_B_8.json",
+          "sha256": "2185c97d0edf8cfc4597cf1789d479604a198273e3e18f9703db11434dae32c8"
+        },
+        "recipe": "TOPDECK",
+        "seconds": 0.10857791698072106,
+        "source": {
+          "bytes": 12813,
+          "path": "scripts/lr1090_solver.py",
+          "sha256": "acf50e7e53c012ae93a98e570cb08eb0989c95d261003dfa41f26d5a6f29dfcf"
+        },
+        "status": "BEAM_COMPLETE",
+        "supplied_key": false,
+        "trace": {
+          "bytes": 443,
+          "path": "generated/lr1090/outputs/qual2_top5_B_8.trace.jsonl",
+          "sha256": "eeb0d84048eaf78ccb51b12865a3ac9d13f5c5dceb5a9a9cef4b9b9405543be3"
+        }
+      },
+      "expected_scores": [
+        -26.64438104384273,
+        -26.946875407735504
+      ],
+      "n": 8,
+      "top5_exact": true
+    }
+  ],
+  "sensitive_faults": [
+    {
+      "caught": true,
+      "fault": "wrong_transposition",
+      "scope": "Same supplied joined-prose key and plaintext, not exclusion under arbitrary alternative names.",
+      "status": "INFEASIBLE"
+    },
+    {
+      "caught": true,
+      "fault": "wrong_bank",
+      "scope": "Same supplied joined-prose key and plaintext, not exclusion under arbitrary alternative names.",
+      "status": "INFEASIBLE"
+    },
+    {
+      "caught": true,
+      "fault": "off_by_one_parity",
+      "scope": "Same supplied joined-prose key and plaintext, not exclusion under arbitrary alternative names.",
+      "status": "INFEASIBLE"
+    },
+    {
+      "caught": true,
+      "fault": "broken_injectivity",
+      "scope": "Same supplied joined-prose key and plaintext, not exclusion under arbitrary alternative names.",
+      "status": "INFEASIBLE"
+    }
+  ],
+  "status": "PASS_ALGEBRAIC"
+}

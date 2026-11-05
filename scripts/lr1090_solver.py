@@ -55,6 +55,7 @@ class Language:
 class Circuit:
     def __init__(self,m,ct,supplied=None,given_classmap=None):
         self.m=m;self.ct=ct
+        self.hm=classes(m)if given_classmap is None else list(given_classmap)
         self.model,self.initial,self.H,self.trie,self.paths,self.letters=build(m,ct,supplied,given_classmap)
         self.order=sorted(self.letters,key=lambda v:(self.trie[v]['depth'],v))
         self.action_order=[v for v in self.order if self.trie[v]['ch']]
@@ -83,6 +84,11 @@ class Circuit:
                 for i in range(0,len(d),2):
                     for a in range(max(0,d[i]),min(self.m['A']-1,d[i+1])+1):mask|=1<<a
                 if mask:domains[node]=mask
+            for node,ix in self.action_index.items():
+                ds=tight[ix].domain;mask=0
+                for i in range(0,len(ds),2):
+                    for a in range(max(0,ds[i]),min(1,ds[i+1])+1):mask|=1<<a
+                if mask:domains[-node]=mask
         if kind=='A':
             for v,a in zip(self.order,prefix):domains[v]=1<<a
         return domains,dict(status=solver.StatusName(st),seconds=solver.WallTime(),tightened=len(tight)==self.nvars)
@@ -97,7 +103,7 @@ class Circuit:
             if st not in [cp_model.OPTIMAL,cp_model.FEASIBLE]:break
             text=[[solver.Value(self.letters[v])for v in path]for path in self.paths]
             naming=[solver.Value(x)for x in self.initial]
-            h=[solver.Value(x)for x in self.H]if self.H is not None else classes(self.m)
+            h=[solver.Value(x)for x in self.H]if self.H is not None else self.hm
             assert encode(self.m,text,naming,h)==self.ct
             out.append(dict(text=text,naming=naming,classmap=h,score=language.score(text)))
             model.AddForbiddenAssignments([self.letters[v]for v in self.order],[[solver.Value(self.letters[v])for v in self.order]])
@@ -129,6 +135,8 @@ def solve(m,ct,label,arm,cap=600,beam_width=32,supplied=None,given_classmap=None
             negub,_,prefix,domains=heapq.heappop(frontier)
             if len(best)==5 and -negub<best[-1]['score']:
                 heapq.heappush(frontier,(negub,serial,prefix,domains));break
+            while len(prefix)<len(c.order)and domains[c.order[len(prefix)]].bit_count()==1:
+                prefix=prefix+(domains[c.order[len(prefix)]].bit_length()-1,)
             maxdepth=max(maxdepth,len(prefix));trace.write(canon(dict(event='expand',prefix=prefix,upper=-negub,frontier=len(frontier)))+'\n')
             if len(prefix)==len(c.order):
                 ws,done,cpstatus=c.complete(prefix,'A',deadline,language)
@@ -152,28 +160,28 @@ def solve(m,ct,label,arm,cap=600,beam_width=32,supplied=None,given_classmap=None
     else:
         # Approximate ordering only: circuit domains -> same optimistic language
         # bound. No action history is supplied from a plant or a crib.
-        for depth in range(len(c.action_order)+1):
-            if not beam or time.monotonic()>=deadline:break
-            maxdepth=depth
-            trace.write(canon(dict(event='beam',depth=depth,states=[dict(prefix=p,upper=u,rank=i+1)for i,(u,p,d)in enumerate(beam)]))+'\n')
-            if depth==len(c.action_order):
-                for u,p,d in beam:
-                    ws,done,cpstatus=c.complete(p,'B',deadline,language);best=ranked(best+ws)
-                    if time.monotonic()>=deadline:break
-                break
+        while beam and time.monotonic()<deadline:
             nxt=[]
             for u,p,d in beam:
-                for a in range(2):
+                while len(p)<len(c.action_order)and d.get(-c.action_order[len(p)],3).bit_count()==1:
+                    p=p+(d[-c.action_order[len(p)]].bit_length()-1,)
+                maxdepth=max(maxdepth,len(p))
+                trace.write(canon(dict(event='beam_state',depth=len(p),prefix=p,upper=u))+'\n')
+                if len(p)==len(c.action_order)or all(d[v].bit_count()==1 for v in c.order):
+                    ws,done,cpstatus=c.complete(p,'B',deadline,language);best=ranked(best+ws)
+                    if not done:pending=dict(prefix=p,depth=len(p),reason='naming_completion_capped');break
+                    continue
+                for a in [v for v in range(2)if d.get(-c.action_order[len(p)],3)>>v&1]:
                     if time.monotonic()>=deadline:
-                        pending=dict(prefix=p,depth=depth);break
+                        pending=dict(prefix=p,depth=len(p));break
                     nd,info=c.propagate(p+(a,),'B',min(.4,max(.001,deadline-time.monotonic())));calls+=1
                     if nd is None:continue
-                    b=language.bound(c.paths,nd);nxt.append((b,p+(a,),nd));counts[depth+1]+=1
+                    b=language.bound(c.paths,nd);nxt.append((b,p+(a,),nd));counts[len(p)+1]+=1
                 if pending:break
             if pending:break
-            nxt.sort(key=lambda x:(-x[0],x[1]));beam=nxt[:beam_width]
+            nxt.sort(key=lambda x:(-x[0],x[1]));trace.write(canon(dict(event='beam_selection',states=[dict(prefix=p,upper=u,rank=i+1,retained=i<beam_width)for i,(u,p,d)in enumerate(nxt)]))+'\n');beam=nxt[:beam_width]
         exhausted=root is None or not beam and pending is None
-        status='EMPTY'if root is None else'BEAM_COMPLETE'if maxdepth==len(c.action_order)and time.monotonic()<deadline else'CAPPED'
+        status='EMPTY'if root is None else'BEAM_COMPLETE'if exhausted and time.monotonic()<deadline else'CAPPED'
         # Beam emptiness after truncation is never an exact model exclusion.
         if status=='BEAM_COMPLETE'and not best:status='BEAM_NO_WITNESS'
     trace.close()
