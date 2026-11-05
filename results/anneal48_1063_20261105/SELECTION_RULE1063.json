@@ -1,0 +1,7 @@
+{
+  "authority": "Owner task: an arm passes at the smallest budget with>=3/4 owner success and a silent null; if both pass take the lower median emission time.",
+  "before_ladder_answer_grading": true,
+  "implementation_qualification": "Initial local freeze/grade helper sorts all passing cells by budget before median. That could differ when arms first pass at different rungs. Preserve that frozen receipt/code; this adapter applies the owner instruction without changing solver, source, inputs, budgets or success counts. Development is not owner-gate credit.",
+  "median": "Median of successful first-emission times at that arm first passing rung, as declared in the original local freeze. Ties chooseA.",
+  "utc": "2026-11-05T10:09:47.372783+00:00"
+}
