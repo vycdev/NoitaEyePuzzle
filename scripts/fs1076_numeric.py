@@ -39,8 +39,24 @@ def freeze():
  clock('numeric_freeze_before');assert read(R/'CONTROLS1076.json')['status']=='PASS';s=read(BASE_R/'SOURCES1076.json');alloc=s['allocation']['fallback'];write(R/'RESERVATIONS1076.json',dict(reserved_ids=[b for m in MODELS for phase in ['pilot','gate']for b in alloc[m][phase]],used_ids=[],books=[dict(book=b,role=phase,model=m)for m in MODELS for phase in ['pilot','gate']for b in alloc[m][phase]]))
  parent=read(BASE_R/'MODEL1076.json');parent.update(status='FROZEN_BEFORE_NUMERIC_PLANTS',models=MODELS,scope='Same five previously gated numeric recipes, now arbitrary83!glyph names; source ranks fixedA27. All clock and reset fields unknown.',source_allocation={phase:{m:alloc[m][phase]for m in MODELS}for phase in ['pilot','gate']},binary=pin(G/'numeric'),enumerator_source=pin(ROOT/'scripts/fs1076_numeric.cpp'),controls=pin(R/'CONTROLS1076.json'),campaign=pin(Path(__file__)),seeds=dict(pilot=1076500000,gate=1076600000,key_offset=100000,naming_offset=200000,null_offset=300000),selector=pin(BASE_R/'SELECTOR1076.json'))
  write(R/'MODEL1076.json',parent);clock('numeric_frozen');checkpoint('freeze five free-naming numeric fallback pilots and owner gates')
+
+# Reuse the same null-first, single-use census and seal-before-read protocol.
+for name in ['prepare','nulls','census','decode']:
+ node=next(n for n in ast.parse((ROOT/'scripts/fs1076_eye.py').read_text()).body if isinstance(n,ast.FunctionDef)and n.name==name)
+ node.name='eye_'+name
+ if name=='nulls':
+  start=next(i for i,z in enumerate(node.body)if isinstance(z,ast.Assign)and any(isinstance(t,ast.Name)and t.id=='raw'for t in z.targets))
+  end=next(i for i,z in enumerate(node.body)if isinstance(z,ast.Assign)and any(isinstance(t,ast.Name)and t.id=='facts'for t in z.targets))
+  known=ast.parse("ct=read(G/'inputs/EYE_INPUT.json')['ciphertext'];assert sha(G/'inputs/EYE_INPUT.json')==PACKET_SHA").body
+  node.body[start:end]=[ast.If(test=ast.parse("(G/'inputs/EYE_INPUT.json').exists()",mode='eval').body,body=known,orelse=node.body[start:end])]
+  ast.fix_missing_locations(node)
+
+ src=ast.unparse(node).replace('1076400000','1076750000')
+ src=src.replace("G / 'enum'","G / 'numeric'")
+ src=src.replace('inputs/eye_','inputs/numeric_eye_').replace('outputs/eye_','outputs/numeric_eye_').replace("raw_reads=1","raw_reads=0 if (G / 'inputs/EYE_INPUT.json').exists() else 1")
+ exec(compile(src,'shared1076_eye_'+name,'exec'),globals())
 if __name__=='__main__':
  action=sys.argv[1]
- if action in ['controls','freeze']:globals()[action]()
+ if action.startswith('eye_') or action in ['controls','freeze']:globals()[action]()
  elif action=='generate':generate(sys.argv[2],sys.argv[3:]or None)
  else:globals()[action](sys.argv[2])

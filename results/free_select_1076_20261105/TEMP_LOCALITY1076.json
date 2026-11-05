@@ -1,0 +1,7 @@
+{
+  "status": "DISCLOSED_INSTALL_TEMP_GAP",
+  "runtime": "Task Python modules force TMPDIR/TMP/TEMP, compiler caches, XDG and SQLite temporary storage under generated/fs1076 before compiler, scoring and null helper calls.",
+  "package": "The public ijson3.6.0 wheel was installed only in the owner-authorized eyeloop venv; PIP_CACHE_DIR was repository-local.",
+  "gap": "The one pip-install shell command did not explicitly override TMPDIR/TMP/TEMP. Its transient temporary-file locality was not audited and is not claimed to have been repository-local.",
+  "subsequent_policy": "Any further package installation must also explicitly set the task-local temporary environment. No global software, settings, power/event logs or unrelated processes are used."
+}
