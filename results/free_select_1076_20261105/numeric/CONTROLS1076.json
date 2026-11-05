@@ -1,0 +1,535 @@
+{
+  "binary": {
+    "bytes": 59384,
+    "path": "generated/fs1076/numeric",
+    "sha256": "f6a895d2f4fc50b6baebe6d4272e51c921a47a6ec57a0ef6e2e618acd2475216"
+  },
+  "models": [
+    {
+      "all_class_multiplicities_equal": true,
+      "call": {
+        "a": 3,
+        "binary": {
+          "bytes": 59384,
+          "path": "generated/fs1076/numeric",
+          "sha256": "f6a895d2f4fc50b6baebe6d4272e51c921a47a6ec57a0ef6e2e618acd2475216"
+        },
+        "cap": 300,
+        "classes": 4,
+        "exact_texts": 8,
+        "input": {
+          "bytes": 56,
+          "path": "generated/fs1076/inputs/call_numeric_tiny_BEATTY.txt",
+          "sha256": "5c26bcdea82a5ca4b8c3ed911fb20722263e96dc745fb406939327f07f4bc3a9"
+        },
+        "keys": 14,
+        "label": "numeric_tiny_BEATTY",
+        "limit": 200000,
+        "model": "BEATTY",
+        "n": 7,
+        "output": {
+          "bytes": 1289,
+          "path": "generated/fs1076/outputs/call_numeric_tiny_BEATTY.json",
+          "sha256": "654f7181b001fd129531944dbd5bcd8f1ea759a2fae34fc54ce3bceb05e6373f"
+        },
+        "raw_key_class_size_multiplier": 1,
+        "seconds": 0.20189912500791252,
+        "status": "COMPLETE",
+        "unemitted_labels": 0
+      },
+      "carry_control": null,
+      "faults": [
+        {
+          "a": 27,
+          "binary": {
+            "bytes": 59384,
+            "path": "generated/fs1076/numeric",
+            "sha256": "f6a895d2f4fc50b6baebe6d4272e51c921a47a6ec57a0ef6e2e618acd2475216"
+          },
+          "cap": 300,
+          "classes": 0,
+          "exact_texts": 0,
+          "input": {
+            "bytes": 2987,
+            "path": "generated/fs1076/inputs/call_numeric_fault_open_BEATTY.txt",
+            "sha256": "9cb6f2d6dd7d83912a55517d49df6bcb71a4bcfa5ed67f824beb2a932b2e0503"
+          },
+          "keys": 0,
+          "label": "numeric_fault_open_BEATTY",
+          "limit": 200000,
+          "model": "BEATTY",
+          "n": 83,
+          "output": {
+            "bytes": 151,
+            "path": "generated/fs1076/outputs/call_numeric_fault_open_BEATTY.json",
+            "sha256": "b2edf30aaab69e203ce8b106ed48c1a2da014fd8601fedafcf8ad2a18b9b1d80"
+          },
+          "raw_key_class_size_multiplier": 1,
+          "seconds": 0.0024834999931044877,
+          "status": "STRUCTURE_REJECTED",
+          "unemitted_labels": 0
+        },
+        {
+          "a": 27,
+          "binary": {
+            "bytes": 59384,
+            "path": "generated/fs1076/numeric",
+            "sha256": "f6a895d2f4fc50b6baebe6d4272e51c921a47a6ec57a0ef6e2e618acd2475216"
+          },
+          "cap": 300,
+          "classes": 0,
+          "exact_texts": 0,
+          "input": {
+            "bytes": 2984,
+            "path": "generated/fs1076/inputs/call_numeric_fault_frame_BEATTY.txt",
+            "sha256": "48935adfdaf73c304ef3651cfa18870d7f8b76774989ec57e058485c2582fb07"
+          },
+          "keys": 0,
+          "label": "numeric_fault_frame_BEATTY",
+          "limit": 200000,
+          "model": "BEATTY",
+          "n": 83,
+          "output": {
+            "bytes": 151,
+            "path": "generated/fs1076/outputs/call_numeric_fault_frame_BEATTY.json",
+            "sha256": "b2edf30aaab69e203ce8b106ed48c1a2da014fd8601fedafcf8ad2a18b9b1d80"
+          },
+          "raw_key_class_size_multiplier": 1,
+          "seconds": 0.002468625025358051,
+          "status": "STRUCTURE_REJECTED",
+          "unemitted_labels": 0
+        },
+        "Wrong supplied clock rejected by independent inverse"
+      ],
+      "model": "BEATTY",
+      "oracle_classes": 4,
+      "oracle_keys": 14,
+      "oracle_variants": 8,
+      "supplied_full_key_characters": 1027,
+      "supplied_key_exact": true
+    },
+    {
+      "all_class_multiplicities_equal": true,
+      "call": {
+        "a": 3,
+        "binary": {
+          "bytes": 59384,
+          "path": "generated/fs1076/numeric",
+          "sha256": "f6a895d2f4fc50b6baebe6d4272e51c921a47a6ec57a0ef6e2e618acd2475216"
+        },
+        "cap": 300,
+        "classes": 3,
+        "exact_texts": 3,
+        "input": {
+          "bytes": 56,
+          "path": "generated/fs1076/inputs/call_numeric_tiny_TWOHOLE.txt",
+          "sha256": "c066fcf4370e295aefbad675f4b4e19b745aaf38c0832b15ba6f2335d7a7dea0"
+        },
+        "keys": 3,
+        "label": "numeric_tiny_TWOHOLE",
+        "limit": 200000,
+        "model": "TWOHOLE",
+        "n": 7,
+        "output": {
+          "bytes": 730,
+          "path": "generated/fs1076/outputs/call_numeric_tiny_TWOHOLE.json",
+          "sha256": "c769f47aec0fa938dea261ef794b16b07717191e947ff4b1b2ab6998c03e019b"
+        },
+        "raw_key_class_size_multiplier": 1,
+        "seconds": 0.01815545800491236,
+        "status": "COMPLETE",
+        "unemitted_labels": 0
+      },
+      "carry_control": null,
+      "faults": [
+        {
+          "a": 27,
+          "binary": {
+            "bytes": 59384,
+            "path": "generated/fs1076/numeric",
+            "sha256": "f6a895d2f4fc50b6baebe6d4272e51c921a47a6ec57a0ef6e2e618acd2475216"
+          },
+          "cap": 300,
+          "classes": 0,
+          "exact_texts": 0,
+          "input": {
+            "bytes": 2998,
+            "path": "generated/fs1076/inputs/call_numeric_fault_open_TWOHOLE.txt",
+            "sha256": "68a8d35bc671945e03245d8ad1fb86683636321b845938132a94627633f2087f"
+          },
+          "keys": 0,
+          "label": "numeric_fault_open_TWOHOLE",
+          "limit": 200000,
+          "model": "TWOHOLE",
+          "n": 83,
+          "output": {
+            "bytes": 151,
+            "path": "generated/fs1076/outputs/call_numeric_fault_open_TWOHOLE.json",
+            "sha256": "8b1bdeecfc9c2fc00dad1a7e22d031f173c3146a1e3679e4c803623fb57ef41f"
+          },
+          "raw_key_class_size_multiplier": 1,
+          "seconds": 0.002056541998172179,
+          "status": "STRUCTURE_REJECTED",
+          "unemitted_labels": 0
+        },
+        {
+          "a": 27,
+          "binary": {
+            "bytes": 59384,
+            "path": "generated/fs1076/numeric",
+            "sha256": "f6a895d2f4fc50b6baebe6d4272e51c921a47a6ec57a0ef6e2e618acd2475216"
+          },
+          "cap": 300,
+          "classes": 0,
+          "exact_texts": 0,
+          "input": {
+            "bytes": 2995,
+            "path": "generated/fs1076/inputs/call_numeric_fault_frame_TWOHOLE.txt",
+            "sha256": "3f6d1a2c36ec69a210afb4e88edf35f8f651a5d6119db659d2ce4dd4a3710a39"
+          },
+          "keys": 0,
+          "label": "numeric_fault_frame_TWOHOLE",
+          "limit": 200000,
+          "model": "TWOHOLE",
+          "n": 83,
+          "output": {
+            "bytes": 151,
+            "path": "generated/fs1076/outputs/call_numeric_fault_frame_TWOHOLE.json",
+            "sha256": "8b1bdeecfc9c2fc00dad1a7e22d031f173c3146a1e3679e4c803623fb57ef41f"
+          },
+          "raw_key_class_size_multiplier": 1,
+          "seconds": 0.0019126250117551535,
+          "status": "STRUCTURE_REJECTED",
+          "unemitted_labels": 0
+        },
+        "Wrong supplied clock rejected by independent inverse"
+      ],
+      "model": "TWOHOLE",
+      "oracle_classes": 3,
+      "oracle_keys": 3,
+      "oracle_variants": 3,
+      "supplied_full_key_characters": 1027,
+      "supplied_key_exact": true
+    },
+    {
+      "all_class_multiplicities_equal": true,
+      "call": {
+        "a": 3,
+        "binary": {
+          "bytes": 59384,
+          "path": "generated/fs1076/numeric",
+          "sha256": "f6a895d2f4fc50b6baebe6d4272e51c921a47a6ec57a0ef6e2e618acd2475216"
+        },
+        "cap": 300,
+        "classes": 2,
+        "exact_texts": 2,
+        "input": {
+          "bytes": 56,
+          "path": "generated/fs1076/inputs/call_numeric_tiny_ODDSKIP.txt",
+          "sha256": "0c169f903d47fbbd999aab6b4a867a326a55a9e6b24143d06d183bf4d5c71374"
+        },
+        "keys": 12,
+        "label": "numeric_tiny_ODDSKIP",
+        "limit": 200000,
+        "model": "ODDSKIP",
+        "n": 7,
+        "output": {
+          "bytes": 526,
+          "path": "generated/fs1076/outputs/call_numeric_tiny_ODDSKIP.json",
+          "sha256": "597865417f413115844876481e48f1e7c886309f7126c79821104cde55664ec2"
+        },
+        "raw_key_class_size_multiplier": 1,
+        "seconds": 0.012097207974875346,
+        "status": "COMPLETE",
+        "unemitted_labels": 0
+      },
+      "carry_control": null,
+      "faults": [
+        {
+          "a": 27,
+          "binary": {
+            "bytes": 59384,
+            "path": "generated/fs1076/numeric",
+            "sha256": "f6a895d2f4fc50b6baebe6d4272e51c921a47a6ec57a0ef6e2e618acd2475216"
+          },
+          "cap": 300,
+          "classes": 0,
+          "exact_texts": 0,
+          "input": {
+            "bytes": 3012,
+            "path": "generated/fs1076/inputs/call_numeric_fault_open_ODDSKIP.txt",
+            "sha256": "a747a1769f7e75422e0a22dd04fe5c390ef7dfd8905fafeac12a313f049eb5e6"
+          },
+          "keys": 0,
+          "label": "numeric_fault_open_ODDSKIP",
+          "limit": 200000,
+          "model": "ODDSKIP",
+          "n": 83,
+          "output": {
+            "bytes": 151,
+            "path": "generated/fs1076/outputs/call_numeric_fault_open_ODDSKIP.json",
+            "sha256": "4ed2a611a607ed349f16ec2d039409d53f7c01066dfd7b7a676bc61403fd55c4"
+          },
+          "raw_key_class_size_multiplier": 1,
+          "seconds": 0.0018385409784968942,
+          "status": "STRUCTURE_REJECTED",
+          "unemitted_labels": 0
+        },
+        {
+          "a": 27,
+          "binary": {
+            "bytes": 59384,
+            "path": "generated/fs1076/numeric",
+            "sha256": "f6a895d2f4fc50b6baebe6d4272e51c921a47a6ec57a0ef6e2e618acd2475216"
+          },
+          "cap": 300,
+          "classes": 0,
+          "exact_texts": 0,
+          "input": {
+            "bytes": 3009,
+            "path": "generated/fs1076/inputs/call_numeric_fault_frame_ODDSKIP.txt",
+            "sha256": "a973d6696275c7158abd4c8b0f70b8126829ba4dbe64b725f1af7517dcc6fa36"
+          },
+          "keys": 0,
+          "label": "numeric_fault_frame_ODDSKIP",
+          "limit": 200000,
+          "model": "ODDSKIP",
+          "n": 83,
+          "output": {
+            "bytes": 151,
+            "path": "generated/fs1076/outputs/call_numeric_fault_frame_ODDSKIP.json",
+            "sha256": "4ed2a611a607ed349f16ec2d039409d53f7c01066dfd7b7a676bc61403fd55c4"
+          },
+          "raw_key_class_size_multiplier": 1,
+          "seconds": 0.0024959580041468143,
+          "status": "STRUCTURE_REJECTED",
+          "unemitted_labels": 0
+        },
+        "Wrong supplied clock rejected by independent inverse"
+      ],
+      "model": "ODDSKIP",
+      "oracle_classes": 2,
+      "oracle_keys": 12,
+      "oracle_variants": 2,
+      "supplied_full_key_characters": 1027,
+      "supplied_key_exact": true
+    },
+    {
+      "all_class_multiplicities_equal": true,
+      "call": {
+        "a": 3,
+        "binary": {
+          "bytes": 59384,
+          "path": "generated/fs1076/numeric",
+          "sha256": "f6a895d2f4fc50b6baebe6d4272e51c921a47a6ec57a0ef6e2e618acd2475216"
+        },
+        "cap": 300,
+        "classes": 36,
+        "exact_texts": 60,
+        "input": {
+          "bytes": 56,
+          "path": "generated/fs1076/inputs/call_numeric_tiny_GRAYCLOCK.txt",
+          "sha256": "060a48e47c43a5d95319fbfce7139d29a69d8382d1c0237faa53eefc45c77f63"
+        },
+        "keys": 180,
+        "label": "numeric_tiny_GRAYCLOCK",
+        "limit": 200000,
+        "model": "GRAYCLOCK",
+        "n": 7,
+        "output": {
+          "bytes": 9645,
+          "path": "generated/fs1076/outputs/call_numeric_tiny_GRAYCLOCK.json",
+          "sha256": "bec3bc4c23d60cff9066d4ae81461a68743c64a8e04527cb0adc1478529dd27f"
+        },
+        "raw_key_class_size_multiplier": 1,
+        "seconds": 0.02543450001394376,
+        "status": "COMPLETE",
+        "unemitted_labels": 1
+      },
+      "carry_control": null,
+      "faults": [
+        {
+          "a": 27,
+          "binary": {
+            "bytes": 59384,
+            "path": "generated/fs1076/numeric",
+            "sha256": "f6a895d2f4fc50b6baebe6d4272e51c921a47a6ec57a0ef6e2e618acd2475216"
+          },
+          "cap": 300,
+          "classes": 0,
+          "exact_texts": 0,
+          "input": {
+            "bytes": 2997,
+            "path": "generated/fs1076/inputs/call_numeric_fault_open_GRAYCLOCK.txt",
+            "sha256": "7e79a6cf3a82c9300d4995f7e2934e13e8ca20ccab40954186bdc0e23b6abbb1"
+          },
+          "keys": 0,
+          "label": "numeric_fault_open_GRAYCLOCK",
+          "limit": 200000,
+          "model": "GRAYCLOCK",
+          "n": 83,
+          "output": {
+            "bytes": 151,
+            "path": "generated/fs1076/outputs/call_numeric_fault_open_GRAYCLOCK.json",
+            "sha256": "4ed2a611a607ed349f16ec2d039409d53f7c01066dfd7b7a676bc61403fd55c4"
+          },
+          "raw_key_class_size_multiplier": 1,
+          "seconds": 0.0010913749865721911,
+          "status": "STRUCTURE_REJECTED",
+          "unemitted_labels": 0
+        },
+        {
+          "a": 27,
+          "binary": {
+            "bytes": 59384,
+            "path": "generated/fs1076/numeric",
+            "sha256": "f6a895d2f4fc50b6baebe6d4272e51c921a47a6ec57a0ef6e2e618acd2475216"
+          },
+          "cap": 300,
+          "classes": 0,
+          "exact_texts": 0,
+          "input": {
+            "bytes": 2994,
+            "path": "generated/fs1076/inputs/call_numeric_fault_frame_GRAYCLOCK.txt",
+            "sha256": "d00c2d32122f95a511f47664719bc9575700aa12b2bd69a79e4334eb143af6c3"
+          },
+          "keys": 0,
+          "label": "numeric_fault_frame_GRAYCLOCK",
+          "limit": 200000,
+          "model": "GRAYCLOCK",
+          "n": 83,
+          "output": {
+            "bytes": 151,
+            "path": "generated/fs1076/outputs/call_numeric_fault_frame_GRAYCLOCK.json",
+            "sha256": "4ed2a611a607ed349f16ec2d039409d53f7c01066dfd7b7a676bc61403fd55c4"
+          },
+          "raw_key_class_size_multiplier": 1,
+          "seconds": 0.001672917016549036,
+          "status": "STRUCTURE_REJECTED",
+          "unemitted_labels": 0
+        },
+        "Wrong supplied clock rejected by independent inverse"
+      ],
+      "model": "GRAYCLOCK",
+      "oracle_classes": 36,
+      "oracle_keys": 180,
+      "oracle_variants": 60,
+      "supplied_full_key_characters": 1027,
+      "supplied_key_exact": true
+    },
+    {
+      "all_class_multiplicities_equal": true,
+      "call": {
+        "a": 3,
+        "binary": {
+          "bytes": 59384,
+          "path": "generated/fs1076/numeric",
+          "sha256": "f6a895d2f4fc50b6baebe6d4272e51c921a47a6ec57a0ef6e2e618acd2475216"
+        },
+        "cap": 300,
+        "classes": 1,
+        "exact_texts": 3,
+        "input": {
+          "bytes": 56,
+          "path": "generated/fs1076/inputs/call_numeric_tiny_CARRY13.txt",
+          "sha256": "aece70a9475b9d947add48f55bf152fb391c9f50bce4336d218bc396a7c79240"
+        },
+        "keys": 126,
+        "label": "numeric_tiny_CARRY13",
+        "limit": 200000,
+        "model": "CARRY13",
+        "n": 7,
+        "output": {
+          "bytes": 503,
+          "path": "generated/fs1076/outputs/call_numeric_tiny_CARRY13.json",
+          "sha256": "aecf34f5e49c5323645a2550b11ac6c91a70ed7a8d8b39eae10965c1f8db3e3c"
+        },
+        "raw_key_class_size_multiplier": 1,
+        "seconds": 0.029589500016300008,
+        "status": "COMPLETE",
+        "unemitted_labels": 0
+      },
+      "carry_control": "Full A27 random supplied-key packet exercises nonzero carry states",
+      "faults": [
+        {
+          "a": 27,
+          "binary": {
+            "bytes": 59384,
+            "path": "generated/fs1076/numeric",
+            "sha256": "f6a895d2f4fc50b6baebe6d4272e51c921a47a6ec57a0ef6e2e618acd2475216"
+          },
+          "cap": 300,
+          "classes": 0,
+          "exact_texts": 0,
+          "input": {
+            "bytes": 2977,
+            "path": "generated/fs1076/inputs/call_numeric_fault_open_CARRY13.txt",
+            "sha256": "559bf97adbb68168f0401c81952702c8b0f8d5b7326dd8e27b276cc8fd141331"
+          },
+          "keys": 0,
+          "label": "numeric_fault_open_CARRY13",
+          "limit": 200000,
+          "model": "CARRY13",
+          "n": 83,
+          "output": {
+            "bytes": 151,
+            "path": "generated/fs1076/outputs/call_numeric_fault_open_CARRY13.json",
+            "sha256": "4ed2a611a607ed349f16ec2d039409d53f7c01066dfd7b7a676bc61403fd55c4"
+          },
+          "raw_key_class_size_multiplier": 1,
+          "seconds": 0.0025112500006798655,
+          "status": "STRUCTURE_REJECTED",
+          "unemitted_labels": 0
+        },
+        {
+          "a": 27,
+          "binary": {
+            "bytes": 59384,
+            "path": "generated/fs1076/numeric",
+            "sha256": "f6a895d2f4fc50b6baebe6d4272e51c921a47a6ec57a0ef6e2e618acd2475216"
+          },
+          "cap": 300,
+          "classes": 0,
+          "exact_texts": 0,
+          "input": {
+            "bytes": 2976,
+            "path": "generated/fs1076/inputs/call_numeric_fault_frame_CARRY13.txt",
+            "sha256": "2df885c939a50e49c5a614f25bb8eff1fa4769469c812a9b31d09879116d3f74"
+          },
+          "keys": 0,
+          "label": "numeric_fault_frame_CARRY13",
+          "limit": 200000,
+          "model": "CARRY13",
+          "n": 83,
+          "output": {
+            "bytes": 151,
+            "path": "generated/fs1076/outputs/call_numeric_fault_frame_CARRY13.json",
+            "sha256": "4ed2a611a607ed349f16ec2d039409d53f7c01066dfd7b7a676bc61403fd55c4"
+          },
+          "raw_key_class_size_multiplier": 1,
+          "seconds": 0.0019805410120170563,
+          "status": "STRUCTURE_REJECTED",
+          "unemitted_labels": 0
+        },
+        "Wrong supplied clock rejected by independent inverse"
+      ],
+      "model": "CARRY13",
+      "oracle_classes": 1,
+      "oracle_keys": 126,
+      "oracle_variants": 3,
+      "supplied_full_key_characters": 1027,
+      "supplied_key_exact": true
+    }
+  ],
+  "oracle": {
+    "bytes": 1885,
+    "path": "scripts/fs1076_numeric_oracle.cpp",
+    "sha256": "7c78f6b4387071f5bf6167cd7e9b0017ee87f951c9c0f7aeb450eeca03b09faf"
+  },
+  "source": {
+    "bytes": 7625,
+    "path": "scripts/fs1076_numeric.cpp",
+    "sha256": "8674a815ff9853d38fbb8793aab0c480f850f124a1351b47f70b261ab795f2b3"
+  },
+  "status": "PASS"
+}
