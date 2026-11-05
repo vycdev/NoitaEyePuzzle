@@ -1,9 +1,9 @@
 # Noita Eye Messages
 
-**Complete-class language selection tested; no readable Eye text appeared.**
+**Certified best-first language selection tested; no readable Eye text appeared.**
 
-Eight of sixteen earlier free-naming packets now exhaust; the rest reach the frozen 200,000-class cap. Fresh planted tests use a frozen language selector, exact all-nine-body re-encryption and matched nulls. 2 independently gated free-naming Eye censuses emit 0 classes, with 0 emitting nulls among 8 Eye-parent controls. Capped profiles remain unresolved; fixed source ranks and conditional public prose limit the conclusion.
+All eight complete saved rankings agree exactly; 7/8 previously capped puzzles now certify their best five classes. Fresh English and Finnish pilots use exact all-nine-body replay and parent-excluding nulls. 3 gated chart/family Eye runs retain 0 legal classes; 0/12 Eye-parent nulls emit. Capped calls remain unresolved, and source-order permutations preserve legality.
 
-[Report](notes/FREESELECT_20261105.md) · [Selector](results/free_select_1076_20261105/SELECTOR1076.json) · [Recount](results/free_select_1076_20261105/RECOUNT1076.json) · [Ledger](notes/IDEAS.md) · [Research map](research-map.html)
+[Report](notes/BESTFIRST_20261105.md) · [Recount](results/best_first_1080_20261105/RECOUNT1080.json) · [Ledger](notes/IDEAS.md) · [Research map](research-map.html)
 
-NEXT: Build a compact symbolic census of capped RANK7 plaintext alternatives and validate exact language selection on fresh prose before another Eye fit.
+NEXT: Freeze a fact-conditioned RANK7 prose source law and run a fresh pilot and owner gate with the unchanged certified search.

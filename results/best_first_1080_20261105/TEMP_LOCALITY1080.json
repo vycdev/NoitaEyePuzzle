@@ -1,0 +1,7 @@
+{
+  "status": "INITIAL_DEVELOPMENT_COMPILE_LOCALITY_NOT_ESTABLISHED",
+  "initial_manual_build": "The first direct clang++ development commands did not explicitly set TMPDIR or compiler-cache variables. Their transient locations were not audited, so repository-locality is not claimed for those transients.",
+  "production": "bf1080_common.py sets TMPDIR, TMP, TEMP, XDG_CACHE_HOME, CLANG_MODULE_CACHE_PATH and SQLITE_TMPDIR under generated/bf1080 before subprocess builds or scientific runs. The production native binary was rebuilt through bf1080_solver.py before any fresh plant.",
+  "retained_calls": "All 317 retained native-call binary pins match the final production binary; the independent recount passes.",
+  "scope": "No system temporary-directory scan, other-process intervention, setting change or cleanup was performed. Retained task artifacts and scientific bulk are repository-local."
+}

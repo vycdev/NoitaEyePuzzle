@@ -1,3 +1,29 @@
+<!-- BEGIN_DAILY_STEP1080 -->
+## Daily summary — November 5, 2026, step 1080
+
+We built a search that proves which five legal decodings have the best frozen language scores without listing every alternative.
+It matches all eight earlier complete rankings and certifies 7 of the eight previously capped puzzles after a stronger bound is used where needed.
+Fresh invented prose tests keep correct text, exact puzzle replay, shuffled controls and incomplete searches separate.
+The 3 authorized chart or source-order searches produced 0 legal Eye decodings and no readable Eye text.
+The next test should condition RANK7 source generation on the public count checks before drawing new test cases, then repeat the recovery gates.
+<!-- END_DAILY_STEP1080 -->
+
+<!-- BEGIN_STEP1080 -->
+## Step 1080 — Certified best-first language selection
+
+|Date / Tier 1 / ID|Hypothesis, expected observation and test|Result and limits|
+|---|---|---|
+|2026-11-05 / Tier 1 / 1080-EN_RANK7|A frozen character model can select a correct decoding under unknown 83-glyph naming and every clock/reset key. Certify the best five classes within 120 seconds; test four fresh plants and matched parent-excluding nulls before a separate fresh owner gate.|UNCLEAR / INPUT_FACT_FAILURE: pilot 2/4; [1027, 1027, 1018, 1027]; fresh gate not run (pilot failed); Eye not authorized. Unresolved calls fail recovery and remain UNKNOWN for exclusion. Frozen input-fact failures are retained without redraw. A27 v3 is report-only. No broader cipher exclusion or solve claim.|
+|2026-11-05 / Tier 1 / 1080-EN_ROTATE7|A frozen character model can select a correct decoding under unknown 83-glyph naming and every clock/reset key. Certify the best five classes within 120 seconds; test four fresh plants and matched parent-excluding nulls before a separate fresh owner gate.|NOTHING / EYE_EMPTY: pilot 3/4; [1027, 1027, 1018, 1027]; fresh gate 3/4; [1018, 1018, 0, 1018]; Eye EMPTY; 0 classes; 0/4 emitting nulls. Unresolved calls fail recovery and remain UNKNOWN for exclusion. Frozen input-fact failures are retained without redraw. A27 v3 is report-only. No broader cipher exclusion or solve claim.|
+|2026-11-05 / Tier 1 / 1080-EN_FOLD11|A frozen character model can select a correct decoding under unknown 83-glyph naming and every clock/reset key. Certify the best five classes within 120 seconds; test four fresh plants and matched parent-excluding nulls before a separate fresh owner gate.|UNCLEAR / INPUT_FACT_FAILURE AND CAP: pilot 1/4; [0, 1018, 1027, 1027]; fresh gate not run (pilot failed); Eye not authorized. Unresolved calls fail recovery and remain UNKNOWN for exclusion. Frozen input-fact failures are retained without redraw. A27 v3 is report-only. No broader cipher exclusion or solve claim.|
+|2026-11-05 / Tier 1 / 1080-FI_ROTATE7|A frozen character model can select a correct decoding under unknown 83-glyph naming and every clock/reset key. Certify the best five classes within 120 seconds; test four fresh plants and matched parent-excluding nulls before a separate fresh owner gate.|NOTHING / EYE_EMPTY: pilot 4/4; [1027, 1027, 1027, 1027]; fresh gate 4/4; [1018, 1027, 1027, 1027]; Eye EMPTY; 0 classes; 0/4 emitting nulls. Unresolved calls fail recovery and remain UNKNOWN for exclusion. Frozen input-fact failures are retained without redraw. A27 v3 is report-only. No broader cipher exclusion or solve claim.|
+|2026-11-05 / Tier 1 / 1080-ORDER_WEAVE3|A frozen character model can select a correct decoding under unknown 83-glyph naming and every clock/reset key. Certify the best five classes within 120 seconds; test four fresh plants and matched parent-excluding nulls before a separate fresh owner gate. Also search the ten frozen source orders without supplying the planted order.|NOTHING / EYE_EMPTY: pilot 4/4; [1027, 1027, 1027, 1027]; fresh gate 3/4; [1027, 1027, 1027, 0]; Eye EMPTY; 0 classes; 0/4 emitting nulls. Unresolved calls fail recovery and remain UNKNOWN for exclusion. Frozen input-fact failures are retained without redraw. A27 v3 is report-only. The structured-order Eye result repeats the earlier WEAVE3 legality conclusion and adds no independent cipher coverage.|
+
+[Report](BESTFIRST_20261105.md) · [Saved controls](../results/best_first_1080_20261105/SAVED_CONTROLS1080.json) · [Recount](../results/best_first_1080_20261105/RECOUNT1080.json).
+
+NEXT: Freeze a fact-conditioned RANK7 prose source law and run a fresh pilot and owner gate with the unchanged certified search.
+<!-- END_STEP1080 -->
+
 <!-- BEGIN_DAILY_STEP1076 -->
 ## Daily summary — November 5, 2026, step 1076
 
@@ -24328,3 +24354,56 @@ No readable Eye text appeared. All fourteen machines need an extra glyph-naming 
 |FM1077-S3C7C41|Tier 1|Free output naming and all 6,806 affine naming maps for S3C7C41|UNCLEAR for unrestricted naming; affine FN_WALL|Free pilot 0/4, affine pilot 0/4, gate —/4; complete/lower-bound witnesses 0+/0+/0+/0+; Eye keys —, seconds —. All absorption verdicts NEW; capped cases confer no exclusion. [Report](../FREENAMING_MACHINES_20261105.md).|
 
 NEXT: Generalize FOLDMOB’s exact affine normalization to repeated-label prefixes, then test a newly frozen fresh pilot and gate.
+
+
+<!-- step1080-fold step1078_IDEAS_ROWS.md sha256:2df521de78e26d37aa6f1e675ec7a1432576a0a6392629d13c667c6432a2fb63 -->
+The uniform 1059 tail pilot completed 21,004 calls with no Eye/null keys or caps and a conservative ideal two-worker forecast of 48.673 hours (TAIL_SPLIT); readable text appeared only in four historical synthetic controls. The unsubmitted queue ranks 1021 first, while M69-09 exact coverage now reaches [0, 3690266624) with zero keys and an explicit untouched suffix.
+
+|Tier|ID|Status|Evidence / result|
+|---|---|---|---|
+|1|new1570|TAIL_SPLIT|Seed 1078000001: uniform 2,000 real + 2,000 D1 + 200 D2, four parent nulls; 21,004 completed calls, 4/4 exact historical controls, zero Eye/null keys and caps. Two-worker planning price 48.673h, 95% [48.580, 48.767]; small-batch overhead and ideal scaling qualified. First unsubmitted draft ranks 1003–439002, resume 439003. PRICE1078.json; notes/TAIL_PILOT_20261105.md. No fresh gate credit.|
+|1|new1593|RANKED_UNSUBMITTED|JOBQUEUE1078: 1021_BLK4_A27, M69-09_SUFFIX, M69-03, M69-10, M69-04, 1059_ENGLISH_KALEVALA_TAIL. Each entry binds hashes, price, decode attempt, nulls and readiness; no copy-dependent key acceptance. No submission; protected 1009 job untouched.|
+|1|new1351_M69-09|EYE_PARTIAL|1,950,285,824 new seeds; combined [0, 3690266624), zero keys; exact resume [3690266624, 4294967296). Reused four pushed 1072 null seals, unchanged engine/helper, no overlap. RECOUNT_CENSUS1078.json. Time-limit remainder only.|
+
+
+<!-- step1080-fold step1079_IDEAS_ROWS.md sha256:12106da6ee12194b84010c03ec04f1fc85095bc84ec9f72c0365f23e0978dc0f -->
+The two new mechanisms recovered at least 99.12% of every fresh test message even when all 83 glyph names were arbitrary, but their two Eye searches found no legal text. The repaired FOLDMOB solver also passed every fresh test under the equivalence rule and found no legal Eye text; all 36 matched nulls were empty.
+
+|Tier1 / proposal|Scope and exact test|Outcome and limit|
+|---|---|---|
+|1079/CYL7/NEW|h(s)=1+(floor(s/7))mod27; q83, free83!naming excluded from paid cost.|Free pilot4/4,fresh gate4/4; one embedding/plant; all8synthetic+4Eye-parentnulls empty; Eye0. [Report](../MARATHON85_20261105.md)|
+|1079/MATRIX9/NEW|h(s)=1+(3*(s mod9)+(floor(s/9)mod3))mod27; q83, free83!naming excluded from paid cost.|Free pilot4/4,fresh gate4/4; one embedding/plant; all8synthetic+4Eye-parentnulls empty; Eye0. [Report](../MARATHON85_20261105.md)|
+|1079/NOMOQR/NEW|h(s)=1+(s^2+3s)mod27; q83, free83!naming excluded from paid cost.|Rank-deferred proposal; constructive features only, no numerical rejection. [Report](../MARATHON85_20261105.md)|
+|1079/LENSGRAY/EXTENSION|h(s)=1+(s XOR floor(s/2))mod27; q83, free83!naming excluded from paid cost.|Rank-deferred proposal; constructive features only, no numerical rejection. [Report](../MARATHON85_20261105.md)|
+|1079/STARFIVE/NEW|h(s)=1+(s^3+5s+1)mod27; q83, free83!naming excluded from paid cost.|Rank-deferred proposal; constructive features only, no numerical rejection. [Report](../MARATHON85_20261105.md)|
+|1079/MATRIXCARRY/NEW|h(s)=1+(floor(s/3)+2*(s mod3))mod27; q83, free83!naming excluded from paid cost.|Rank-deferred proposal; constructive features only, no numerical rejection. [Report](../MARATHON85_20261105.md)|
+|1079/NOMOXOR/EXTENSION|h(s)=1+(s XOR(2s))mod27; q83, free83!naming excluded from paid cost.|Rank-deferred proposal; constructive features only, no numerical rejection. [Report](../MARATHON85_20261105.md)|
+|1079/LENSRAY/NEW|h(s)=1+(floor(sqrt(83s)))mod27; q83, free83!naming excluded from paid cost.|Rank-deferred proposal; constructive features only, no numerical rejection. [Report](../MARATHON85_20261105.md)|
+|1079/TERNARY/NEW|h(s)=1+(sum of base3 digits of s)mod27; q83, free83!naming excluded from paid cost.|Rank-deferred proposal; constructive features only, no numerical rejection. [Report](../MARATHON85_20261105.md)|
+|1079/ROWSHEAR/EXTENSION|h(s)=1+((s mod9)+2floor(s/9))mod27; q83, free83!naming excluded from paid cost.|Rank-deferred proposal; constructive features only, no numerical rejection. [Report](../MARATHON85_20261105.md)|
+|1079/LENSREV/NEW|h(s)=1+(reverse five base3 digits of s)mod27; q83, free83!naming excluded from paid cost.|Rank-deferred proposal; constructive features only, no numerical rejection. [Report](../MARATHON85_20261105.md)|
+|1079/RINGSTEP/DUPLICATE|h(s)=1+(0)mod27; q83, free83!naming excluded from paid cost.|Exact SUM83duplicate; skipped,0newcoverage. [Report](../MARATHON85_20261105.md)|
+|1079/FOLDMOB repeated-prefix repair|Four prefreeze full531360reset comparisons; exact earliest3active-anchor normalization; four further fixed-engine XYY/XXY/XXX/marker comparisons.|Affine6806of83!: fresh pilot4/4exact and gate4/4owner passes (3exact,1certified1018/1027),12/12nulls empty, sole Eye0in16.712302s; historical cohorts preserved.|
+|1079/free-naming null law|Post-opening block permutation; same histogram/forks/no-doubles, changed equality/isomorph signature. All83reset truth-exclusion certificates per synthetic null.|16synthetic certificates/1328independent conflicts;8Eye-parent exact empty-set certificates. No renaming-closed null law, no p-value.|
+|1079/recount|86complete calls; independent literal forward and seed replay.|366records/337233characters,0mismatches;24plants/96artifacts byte-identical. Source/mask joins and compiler-temp exception disclosed.|
+
+
+<!-- step1080-fold step1081_IDEAS_ROWS.md sha256:55796de42e47ecea1c84796534b4b4690b5f37972b09a7f083454a6b2d62aeb7 -->
+The nine deferred gear tables passed every fresh pilot and gate under arbitrary glyph names, and their authorized Eye censuses found no legal text. The arbitrary-table arms remain unresolved under the frozen budget; the fallback and memory results are recorded separately below.
+
+|Tier1 / proposal|Exact scope|Outcome and limit|
+|---|---|---|
+|1081/NOMOQR/deferred fixed table|Pinned 1079 formula; 83 resets; 83! free naming|Pilot 4/4, gate 4/4; EYE_EMPTY, Eye keys 0. [Report](../STEPTABLE_20261105.md)|
+|1081/LENSGRAY/deferred fixed table|Pinned 1079 formula; 83 resets; 83! free naming|Pilot 4/4, gate 4/4; EYE_EMPTY, Eye keys 0. [Report](../STEPTABLE_20261105.md)|
+|1081/STARFIVE/deferred fixed table|Pinned 1079 formula; 83 resets; 83! free naming|Pilot 4/4, gate 4/4; EYE_EMPTY, Eye keys 0. [Report](../STEPTABLE_20261105.md)|
+|1081/MATRIXCARRY/deferred fixed table|Pinned 1079 formula; 83 resets; 83! free naming|Pilot 4/4, gate 4/4; EYE_EMPTY, Eye keys 0. [Report](../STEPTABLE_20261105.md)|
+|1081/NOMOXOR/deferred fixed table|Pinned 1079 formula; 83 resets; 83! free naming|Pilot 4/4, gate 4/4; EYE_EMPTY, Eye keys 0. [Report](../STEPTABLE_20261105.md)|
+|1081/LENSRAY/deferred fixed table|Pinned 1079 formula; 83 resets; 83! free naming|Pilot 4/4, gate 4/4; EYE_EMPTY, Eye keys 0. [Report](../STEPTABLE_20261105.md)|
+|1081/TERNARY/deferred fixed table|Pinned 1079 formula; 83 resets; 83! free naming|Pilot 4/4, gate 4/4; EYE_EMPTY, Eye keys 0. [Report](../STEPTABLE_20261105.md)|
+|1081/ROWSHEAR/deferred fixed table|Pinned 1079 formula; 83 resets; 83! free naming|Pilot 4/4, gate 4/4; EYE_EMPTY, Eye keys 0. [Report](../STEPTABLE_20261105.md)|
+|1081/LENSREV/deferred fixed table|Pinned 1079 formula; 83 resets; 83! free naming|Pilot 4/4, gate 4/4; EYE_EMPTY, Eye keys 0. [Report](../STEPTABLE_20261105.md)|
+|1081/H27/unknown step table|h in 1..27; free naming, affine quotient as applicable|UNRESOLVED, pilot 0/4, null emissions 0/8, unresolved nulls 8; no Eye authorization.|
+|1081/C82/unknown step table|c nonzero F83; free naming, affine quotient as applicable|UNRESOLVED, pilot 0/4, null emissions 0/8, unresolved nulls 8; no Eye authorization.|
+|1081/P/unknown step table|eight floor tables k=5..12; free naming, affine quotient as applicable|PASS, pilot 4/4, null emissions 0/8, unresolved nulls 0; gate 4/4; EYE_EMPTY.|
+|1081/MEM2V8/two-symbol memory|h=1+((floor(s/7)+I(previous=0))mod27),83 paid q|Pilot 4/4, gate 4/4, EYE_EMPTY.|
+|1081/family null certificate|Repeated directed glyph edge requires two different parent source ranks|Literal two-position contradiction excludes every memoryless nonzero step table, reset and naming for that parent prose; no distributional/p-value claim.|
