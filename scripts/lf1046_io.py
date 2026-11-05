@@ -3,6 +3,7 @@ from lf1046_common import *
 import ctypes as C
 ALPHABETS={27:ALPH,30:'abcdefghijklmnopqrstuvwxyzäöå '}
 FRAMES=['DETACH_1','DETACH_2','ENCIPH_1','ENCIPH_2']
+def lcp(a,b):return next((i for i,(x,y)in enumerate(zip(a,b))if x!=y),min(len(a),len(b)))
 def parameters(frame):return int(frame[-1]),int(frame.startswith('ENCIPH'))
 def packet(ct,cr,frame,a=27,n=83,q=None,word=None,cap=30):
  h,mode=parameters(frame)
@@ -78,7 +79,8 @@ def null_context(h):
  ctx['library']=library;return ctx
 NULL_CONTEXTS={}
 def make_null(parent,h,seed,hits=None):
- ctx=NULL_CONTEXTS.setdefault(h,null_context(h));suffix=[b[h:]for b in parent]
+ if h not in NULL_CONTEXTS:NULL_CONTEXTS[h]=null_context(h)
+ ctx=NULL_CONTEXTS[h];suffix=[b[h:]for b in parent]
  hits=ctx['independent_blocks'](suffix)if hits is None else hits
  child,cert=ctx['generate'](suffix,seed,'947',hits);assert cert['label']=='NULL_CERTIFIED',cert
  return[p[:h]+c for p,c in zip(parent,child)],cert
