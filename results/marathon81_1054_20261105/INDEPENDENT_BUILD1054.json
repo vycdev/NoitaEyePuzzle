@@ -1,0 +1,805 @@
+{
+  "algorithm": "Forward reachable successor charts, all k/u/v/q keys; no modular inverse or first-source-rank enumeration. Primary arithmetic model definition shared, traversal independently implemented.",
+  "binary": {
+    "bytes": 39256,
+    "path": "results/marathon81_1054_20261105/generated/independent",
+    "sha256": "13a09ba890eeec19418fd5d8cb26dbd7d4a81e61a75c1e88a474435f56624e63"
+  },
+  "complete_tiny_sets": 24,
+  "full_censuses": 34,
+  "replay": [
+    {
+      "events": 67958362,
+      "input": {
+        "bytes": 2997,
+        "path": "results/marathon81_1054_20261105/generated/inputs/call_development_QROW.txt",
+        "sha256": "6dcbc0639fc958bbc67a4173b2ebfd0c13b83e998c024d181d2340a2336b0c37"
+      },
+      "keys": 4,
+      "label": "development_QROW",
+      "model": "QROW",
+      "output": {
+        "bytes": 143,
+        "path": "results/marathon81_1054_20261105/generated/outputs/check_development_QROW.json",
+        "sha256": "effb69d2fc9e29f062482d5960ad2190ea752bfaa615dedcd2688b59bc998462"
+      },
+      "primary_output": {
+        "bytes": 2909,
+        "path": "results/marathon81_1054_20261105/generated/outputs/call_development_QROW.json",
+        "sha256": "c222e762c9d8908138caeb72f63f6b4a769ead823a6f90b890e4ace60c54d045"
+      },
+      "wall_seconds": 13.629961792001268,
+      "whole_keys": 45763544
+    },
+    {
+      "events": 67965002,
+      "input": {
+        "bytes": 2992,
+        "path": "results/marathon81_1054_20261105/generated/inputs/call_development_TRIROW.txt",
+        "sha256": "2579f59b1051e08cc3bfd3c82a6479dc98829620b21a47f265da9d204ee40e42"
+      },
+      "keys": 2,
+      "label": "development_TRIROW",
+      "model": "TRIROW",
+      "output": {
+        "bytes": 117,
+        "path": "results/marathon81_1054_20261105/generated/outputs/check_development_TRIROW.json",
+        "sha256": "055cf0c454a3c421ea169f3a054568104007424001365dbdd233985d8b52f1cc"
+      },
+      "primary_output": {
+        "bytes": 2883,
+        "path": "results/marathon81_1054_20261105/generated/outputs/call_development_TRIROW.json",
+        "sha256": "169d9e6ba708bc3f7d94412425f2351f19b176898b92241434797f26057af2a0"
+      },
+      "wall_seconds": 9.08593912498327,
+      "whole_keys": 45763544
+    },
+    {
+      "events": 67958482,
+      "input": {
+        "bytes": 3003,
+        "path": "results/marathon81_1054_20261105/generated/inputs/call_pilot_QROW_0_null.txt",
+        "sha256": "6f0af7c4125ad859a41597b4d5dd93d503f69d0e41884f67447ee24f95a76194"
+      },
+      "keys": 0,
+      "label": "pilot_QROW_0_null",
+      "model": "QROW",
+      "output": {
+        "bytes": 90,
+        "path": "results/marathon81_1054_20261105/generated/outputs/check_pilot_QROW_0_null.json",
+        "sha256": "a5ea43160901fd34b79c35e788520d70cf1438056b09708926c70160613bc43c"
+      },
+      "primary_output": {
+        "bytes": 147,
+        "path": "results/marathon81_1054_20261105/generated/outputs/call_pilot_QROW_0_null.json",
+        "sha256": "27557e6ee07b579bee0c136f5699d23754a83988b71ecd03e8838b3252e885c8"
+      },
+      "wall_seconds": 16.07960129098501,
+      "whole_keys": 45763544
+    },
+    {
+      "events": 67981506,
+      "input": {
+        "bytes": 2984,
+        "path": "results/marathon81_1054_20261105/generated/inputs/call_pilot_QROW_1_null.txt",
+        "sha256": "49b64f7ab6be7f271e0ed02cc98a487c343418230db8543b5d8bd7b9c5b660df"
+      },
+      "keys": 0,
+      "label": "pilot_QROW_1_null",
+      "model": "QROW",
+      "output": {
+        "bytes": 89,
+        "path": "results/marathon81_1054_20261105/generated/outputs/check_pilot_QROW_1_null.json",
+        "sha256": "acf2ad5c09c2f27fcb70ddf957015cd8f8dccbbde5dfdea7453e04ac8c26728d"
+      },
+      "primary_output": {
+        "bytes": 147,
+        "path": "results/marathon81_1054_20261105/generated/outputs/call_pilot_QROW_1_null.json",
+        "sha256": "2925a7ba20b36822a528a0069b4c24cff620dd2db98382d9827a343a4877b170"
+      },
+      "wall_seconds": 15.979186540993396,
+      "whole_keys": 45763544
+    },
+    {
+      "events": 68015032,
+      "input": {
+        "bytes": 2994,
+        "path": "results/marathon81_1054_20261105/generated/inputs/call_pilot_QROW_2_null.txt",
+        "sha256": "7d6fda94169c150db4b8550b43fa8af6f4824e99349f00ed8fd60067667e7792"
+      },
+      "keys": 0,
+      "label": "pilot_QROW_2_null",
+      "model": "QROW",
+      "output": {
+        "bytes": 90,
+        "path": "results/marathon81_1054_20261105/generated/outputs/check_pilot_QROW_2_null.json",
+        "sha256": "cc2465bf1492e7da0cf99e01c44d9ddf38f3ba4cd54cd3f692fda99aa6a3e869"
+      },
+      "primary_output": {
+        "bytes": 147,
+        "path": "results/marathon81_1054_20261105/generated/outputs/call_pilot_QROW_2_null.json",
+        "sha256": "c357f4d91e4bb83827087a8f9d5b7b2ccb788826e6148254f28134ef0c4cbffe"
+      },
+      "wall_seconds": 11.390262625005562,
+      "whole_keys": 45763544
+    },
+    {
+      "events": 67956490,
+      "input": {
+        "bytes": 2996,
+        "path": "results/marathon81_1054_20261105/generated/inputs/call_pilot_QROW_3_null.txt",
+        "sha256": "ff8345e4670701c7ef516a0a2cfba9c321d3b11b164f3a2885c2b86b599a03df"
+      },
+      "keys": 0,
+      "label": "pilot_QROW_3_null",
+      "model": "QROW",
+      "output": {
+        "bytes": 90,
+        "path": "results/marathon81_1054_20261105/generated/outputs/check_pilot_QROW_3_null.json",
+        "sha256": "9295b7bb64f19d9da462a32df3b9caed84162c8efad9a7cecf4e2a8428c67572"
+      },
+      "primary_output": {
+        "bytes": 147,
+        "path": "results/marathon81_1054_20261105/generated/outputs/call_pilot_QROW_3_null.json",
+        "sha256": "0dff0e098c8a1f5ed15654c37160a56f433701371f814e55a6e39ed488b06ce9"
+      },
+      "wall_seconds": 10.31994487499469,
+      "whole_keys": 45763544
+    },
+    {
+      "events": 67958019,
+      "input": {
+        "bytes": 2994,
+        "path": "results/marathon81_1054_20261105/generated/inputs/call_pilot_TRIROW_0_null.txt",
+        "sha256": "3844973b6c9c0626f506be844aefdb2c3f2899ff3b5266762425d3c50a9b43af"
+      },
+      "keys": 0,
+      "label": "pilot_TRIROW_0_null",
+      "model": "TRIROW",
+      "output": {
+        "bytes": 90,
+        "path": "results/marathon81_1054_20261105/generated/outputs/check_pilot_TRIROW_0_null.json",
+        "sha256": "a0eaf299eb2e96c47e20e727d6dcbd88a6bb19b2e7d53b1f7c15d0ee3dc063b7"
+      },
+      "primary_output": {
+        "bytes": 147,
+        "path": "results/marathon81_1054_20261105/generated/outputs/call_pilot_TRIROW_0_null.json",
+        "sha256": "c0e6ae353029b5ed5f8ee066bbf52af50f1b4398013968c771019add73087f80"
+      },
+      "wall_seconds": 9.265963832993293,
+      "whole_keys": 45763544
+    },
+    {
+      "events": 67951936,
+      "input": {
+        "bytes": 2999,
+        "path": "results/marathon81_1054_20261105/generated/inputs/call_pilot_TRIROW_1_null.txt",
+        "sha256": "c796892accbd278395082730fcf158695e79f58b3ef7a10844339e4cd9a9af3d"
+      },
+      "keys": 0,
+      "label": "pilot_TRIROW_1_null",
+      "model": "TRIROW",
+      "output": {
+        "bytes": 90,
+        "path": "results/marathon81_1054_20261105/generated/outputs/check_pilot_TRIROW_1_null.json",
+        "sha256": "8ed993c3c877a7fd85c2160f1a8a442f143ae9db770b5f18c9d951c4c712ac71"
+      },
+      "primary_output": {
+        "bytes": 147,
+        "path": "results/marathon81_1054_20261105/generated/outputs/call_pilot_TRIROW_1_null.json",
+        "sha256": "4cac5c139f4674d35ac50c6d257977dde80da6f562844210f1f12cf077d8cb22"
+      },
+      "wall_seconds": 14.225866666994989,
+      "whole_keys": 45763544
+    },
+    {
+      "events": 67956138,
+      "input": {
+        "bytes": 2978,
+        "path": "results/marathon81_1054_20261105/generated/inputs/call_pilot_TRIROW_2_null.txt",
+        "sha256": "f51aa8f0268cb9307b0258421db0e64580a9b13fc49dc0fef98cfde166e4efd9"
+      },
+      "keys": 0,
+      "label": "pilot_TRIROW_2_null",
+      "model": "TRIROW",
+      "output": {
+        "bytes": 89,
+        "path": "results/marathon81_1054_20261105/generated/outputs/check_pilot_TRIROW_2_null.json",
+        "sha256": "492b391ed54000373e6a70c33354e1452652cbb665d415ab5f0765b0d88f3082"
+      },
+      "primary_output": {
+        "bytes": 147,
+        "path": "results/marathon81_1054_20261105/generated/outputs/call_pilot_TRIROW_2_null.json",
+        "sha256": "b1f744c2e2f00d1e707ce5ddd56dd943c16417fc02f1b3f8fb959c4b35824808"
+      },
+      "wall_seconds": 11.534736500005238,
+      "whole_keys": 45763544
+    },
+    {
+      "events": 67956358,
+      "input": {
+        "bytes": 2981,
+        "path": "results/marathon81_1054_20261105/generated/inputs/call_pilot_TRIROW_3_null.txt",
+        "sha256": "4d8395f7a5d3c1bfb34f4737eb963c0459bc7926db34fcf40a2ec297b137256f"
+      },
+      "keys": 0,
+      "label": "pilot_TRIROW_3_null",
+      "model": "TRIROW",
+      "output": {
+        "bytes": 90,
+        "path": "results/marathon81_1054_20261105/generated/outputs/check_pilot_TRIROW_3_null.json",
+        "sha256": "b4611470e04de9763139b52ee73647e918d7e8cc6b09c78faac6d3eb059fc70e"
+      },
+      "primary_output": {
+        "bytes": 147,
+        "path": "results/marathon81_1054_20261105/generated/outputs/call_pilot_TRIROW_3_null.json",
+        "sha256": "0e0b8c25a633a02db0a7857e43421a5b5cb07027dc19acdf98ae0b49e2de22ba"
+      },
+      "wall_seconds": 10.956861790997209,
+      "whole_keys": 45763544
+    },
+    {
+      "events": 67962390,
+      "input": {
+        "bytes": 3003,
+        "path": "results/marathon81_1054_20261105/generated/inputs/call_pilot_QROW_0_input.txt",
+        "sha256": "b866fbb6f8a736c0f5ea7fa82bc7babb5fd2dca003f6801af215df6d69d5e3f4"
+      },
+      "keys": 4,
+      "label": "pilot_QROW_0_input",
+      "model": "QROW",
+      "output": {
+        "bytes": 141,
+        "path": "results/marathon81_1054_20261105/generated/outputs/check_pilot_QROW_0_input.json",
+        "sha256": "2257b840633c0ea4e1f89d360f1066296491b1c8e9c50246ac382aad6a84ff81"
+      },
+      "primary_output": {
+        "bytes": 2880,
+        "path": "results/marathon81_1054_20261105/generated/outputs/call_pilot_QROW_0_input.json",
+        "sha256": "f58d0834d8f531ea7017a37f9396f7c1b2c7cfa8f459640b1708e027f000f965"
+      },
+      "wall_seconds": 12.897410499979742,
+      "whole_keys": 45763544
+    },
+    {
+      "events": 67983460,
+      "input": {
+        "bytes": 2984,
+        "path": "results/marathon81_1054_20261105/generated/inputs/call_pilot_QROW_1_input.txt",
+        "sha256": "4ef94b0aa073dbfec62b31d8c2bdcff0ae5fa8ddcf60159b5f5f0420aeaf0c55"
+      },
+      "keys": 2,
+      "label": "pilot_QROW_1_input",
+      "model": "QROW",
+      "output": {
+        "bytes": 115,
+        "path": "results/marathon81_1054_20261105/generated/outputs/check_pilot_QROW_1_input.json",
+        "sha256": "d203cc9392b37dcdb1e5e4d6464771a8dee9123c97830d93ca57a46c7f570cff"
+      },
+      "primary_output": {
+        "bytes": 2885,
+        "path": "results/marathon81_1054_20261105/generated/outputs/call_pilot_QROW_1_input.json",
+        "sha256": "e48fed7cb5e25cd41507bee3b3a0d6f2f370a38ada72948f1554299aa0201ad2"
+      },
+      "wall_seconds": 9.644153583009029,
+      "whole_keys": 45763544
+    },
+    {
+      "events": 68016982,
+      "input": {
+        "bytes": 2994,
+        "path": "results/marathon81_1054_20261105/generated/inputs/call_pilot_QROW_2_input.txt",
+        "sha256": "dad08cc92ecd2d84c554f694263eae326c52df9ba65ec6707cde98a9bcc6b9fe"
+      },
+      "keys": 2,
+      "label": "pilot_QROW_2_input",
+      "model": "QROW",
+      "output": {
+        "bytes": 114,
+        "path": "results/marathon81_1054_20261105/generated/outputs/check_pilot_QROW_2_input.json",
+        "sha256": "53d70dfefcc64ce9354ca2279bb8f3da89fb94dccb09dab799ccbef8825fdaaf"
+      },
+      "primary_output": {
+        "bytes": 2855,
+        "path": "results/marathon81_1054_20261105/generated/outputs/call_pilot_QROW_2_input.json",
+        "sha256": "9de7365f4993e4dd610d8771f2ca1331af19d533253ac371ed8b74ccaa47e3e0"
+      },
+      "wall_seconds": 8.989878334017703,
+      "whole_keys": 45763544
+    },
+    {
+      "events": 67958352,
+      "input": {
+        "bytes": 2996,
+        "path": "results/marathon81_1054_20261105/generated/inputs/call_pilot_QROW_3_input.txt",
+        "sha256": "34020a83c8fefaec77f827f0cdc238394b21f790e80b4c6101b2ff9f55602ce0"
+      },
+      "keys": 2,
+      "label": "pilot_QROW_3_input",
+      "model": "QROW",
+      "output": {
+        "bytes": 115,
+        "path": "results/marathon81_1054_20261105/generated/outputs/check_pilot_QROW_3_input.json",
+        "sha256": "bceadf1d2d7624036c3372811d99406aa522f9a08f188a0f1c1845357306dfc0"
+      },
+      "primary_output": {
+        "bytes": 2886,
+        "path": "results/marathon81_1054_20261105/generated/outputs/call_pilot_QROW_3_input.json",
+        "sha256": "e515975f453dd33cb4a4793370bf37c1f45a805374696ddb3711277d2ca354c6"
+      },
+      "wall_seconds": 11.561348041985184,
+      "whole_keys": 45763544
+    },
+    {
+      "events": 67958952,
+      "input": {
+        "bytes": 2994,
+        "path": "results/marathon81_1054_20261105/generated/inputs/call_pilot_TRIROW_0_input.txt",
+        "sha256": "dd62c19b2828647e9f142fb37c25e4c05e7a464339cb0b7c824a0b140b55d7f2"
+      },
+      "keys": 1,
+      "label": "pilot_TRIROW_0_input",
+      "model": "TRIROW",
+      "output": {
+        "bytes": 103,
+        "path": "results/marathon81_1054_20261105/generated/outputs/check_pilot_TRIROW_0_input.json",
+        "sha256": "d3a7da9f24d1405f9375828ab9f0337a1043c13e8768efae753e99e06132f88e"
+      },
+      "primary_output": {
+        "bytes": 2857,
+        "path": "results/marathon81_1054_20261105/generated/outputs/call_pilot_TRIROW_0_input.json",
+        "sha256": "eff33dad7b69bc15e386b378bc96956009e55aab1b779e2878cb972a2a4bffdd"
+      },
+      "wall_seconds": 12.64726412500022,
+      "whole_keys": 45763544
+    },
+    {
+      "events": 67953457,
+      "input": {
+        "bytes": 2999,
+        "path": "results/marathon81_1054_20261105/generated/inputs/call_pilot_TRIROW_1_input.txt",
+        "sha256": "9da1bb1a8ae8749c8b0ba7b11588c05e83251cd0b0e1e81a8af7ecf4ad280ad2"
+      },
+      "keys": 1,
+      "label": "pilot_TRIROW_1_input",
+      "model": "TRIROW",
+      "output": {
+        "bytes": 103,
+        "path": "results/marathon81_1054_20261105/generated/outputs/check_pilot_TRIROW_1_input.json",
+        "sha256": "c8a39b8f2768c823aa61b2b384a3e293de560140141cbf6039e0f82c9e8e4974"
+      },
+      "primary_output": {
+        "bytes": 2894,
+        "path": "results/marathon81_1054_20261105/generated/outputs/call_pilot_TRIROW_1_input.json",
+        "sha256": "1cc17a13b18316042822d53a13a27cd8068cf5c3bfd5091a7cf33f33794eb7bd"
+      },
+      "wall_seconds": 11.938863207993563,
+      "whole_keys": 45763544
+    },
+    {
+      "events": 67959069,
+      "input": {
+        "bytes": 2978,
+        "path": "results/marathon81_1054_20261105/generated/inputs/call_pilot_TRIROW_2_input.txt",
+        "sha256": "8670cec90618d9ee7944955cfaf16a1380a673ed9bae98fd674819679b524a2d"
+      },
+      "keys": 3,
+      "label": "pilot_TRIROW_2_input",
+      "model": "TRIROW",
+      "output": {
+        "bytes": 130,
+        "path": "results/marathon81_1054_20261105/generated/outputs/check_pilot_TRIROW_2_input.json",
+        "sha256": "92da7211d0844c8685e7638326dc3397b0f0911f79387cf7e1e386f41019f8fc"
+      },
+      "primary_output": {
+        "bytes": 2888,
+        "path": "results/marathon81_1054_20261105/generated/outputs/call_pilot_TRIROW_2_input.json",
+        "sha256": "68a4bee4d97cb31d3478929af356a42999f4063256d94e24b1c647c741cad585"
+      },
+      "wall_seconds": 11.89249408300384,
+      "whole_keys": 45763544
+    },
+    {
+      "events": 67958306,
+      "input": {
+        "bytes": 2981,
+        "path": "results/marathon81_1054_20261105/generated/inputs/call_pilot_TRIROW_3_input.txt",
+        "sha256": "bfa654e3dc8926da2e1d6cdc58d9d15cb2f1828a9f7d086c33a0f0ff4f6dbb3f"
+      },
+      "keys": 2,
+      "label": "pilot_TRIROW_3_input",
+      "model": "TRIROW",
+      "output": {
+        "bytes": 117,
+        "path": "results/marathon81_1054_20261105/generated/outputs/check_pilot_TRIROW_3_input.json",
+        "sha256": "32129cff45b1636ba7d798ad35ebfebb64b4495efffa18d9b4e4021666ce8ee1"
+      },
+      "primary_output": {
+        "bytes": 2869,
+        "path": "results/marathon81_1054_20261105/generated/outputs/call_pilot_TRIROW_3_input.json",
+        "sha256": "d26ee6714522d1df25797db3930baf367e6e98bfc44393d997ce9d466e52c39d"
+      },
+      "wall_seconds": 13.48659408299136,
+      "whole_keys": 45763544
+    },
+    {
+      "events": 67964244,
+      "input": {
+        "bytes": 3006,
+        "path": "results/marathon81_1054_20261105/generated/inputs/call_gate_QROW_0_null.txt",
+        "sha256": "3503f9b47c6799fec794919135530cad293484f3ec01f0a5cc3d26e112c723a4"
+      },
+      "keys": 0,
+      "label": "gate_QROW_0_null",
+      "model": "QROW",
+      "output": {
+        "bytes": 90,
+        "path": "results/marathon81_1054_20261105/generated/outputs/check_gate_QROW_0_null.json",
+        "sha256": "15802878b4f79928588ddd26c4fe55e5f8ced5728bea51602dd0709ca0afe138"
+      },
+      "primary_output": {
+        "bytes": 146,
+        "path": "results/marathon81_1054_20261105/generated/outputs/call_gate_QROW_0_null.json",
+        "sha256": "5876746620df577b7cc9cccf58543cacafba96f8f896ac45a107dec421fca504"
+      },
+      "wall_seconds": 10.44081745800213,
+      "whole_keys": 45763544
+    },
+    {
+      "events": 67950842,
+      "input": {
+        "bytes": 2971,
+        "path": "results/marathon81_1054_20261105/generated/inputs/call_gate_QROW_1_null.txt",
+        "sha256": "c39b6978dff686ca042667fde522e75f6582ae0d266985cfd83783bd7a54efde"
+      },
+      "keys": 0,
+      "label": "gate_QROW_1_null",
+      "model": "QROW",
+      "output": {
+        "bytes": 90,
+        "path": "results/marathon81_1054_20261105/generated/outputs/check_gate_QROW_1_null.json",
+        "sha256": "f419fe6190dc53caa846a93982aa6ba3fcbbae21948181f25b29810a5c4b1867"
+      },
+      "primary_output": {
+        "bytes": 147,
+        "path": "results/marathon81_1054_20261105/generated/outputs/call_gate_QROW_1_null.json",
+        "sha256": "682763cd82565b7d2cc6c698b3c82cc2258975f74befcfaf26ba784f74f12cf6"
+      },
+      "wall_seconds": 8.60552091698628,
+      "whole_keys": 45763544
+    },
+    {
+      "events": 67945960,
+      "input": {
+        "bytes": 2977,
+        "path": "results/marathon81_1054_20261105/generated/inputs/call_gate_QROW_2_null.txt",
+        "sha256": "2d9bf2e3f6692916c8f643786edad57bf6c17d4757d419b80a60354a0ee868d3"
+      },
+      "keys": 0,
+      "label": "gate_QROW_2_null",
+      "model": "QROW",
+      "output": {
+        "bytes": 90,
+        "path": "results/marathon81_1054_20261105/generated/outputs/check_gate_QROW_2_null.json",
+        "sha256": "30cba1c6f7a19062d31d66834b89e3d20e94a51b2307675d77664aeda99263fb"
+      },
+      "primary_output": {
+        "bytes": 147,
+        "path": "results/marathon81_1054_20261105/generated/outputs/call_gate_QROW_2_null.json",
+        "sha256": "5fe2d9c67d603dba1dea58290667c96d3a97e49c3eb586b60fdc4ea272191dd3"
+      },
+      "wall_seconds": 8.225919667020207,
+      "whole_keys": 45763544
+    },
+    {
+      "events": 67951970,
+      "input": {
+        "bytes": 3004,
+        "path": "results/marathon81_1054_20261105/generated/inputs/call_gate_QROW_3_null.txt",
+        "sha256": "7e06b1e90994c5455658eff31ed09b56ef3a86fa757eb2784afde935560a9436"
+      },
+      "keys": 0,
+      "label": "gate_QROW_3_null",
+      "model": "QROW",
+      "output": {
+        "bytes": 89,
+        "path": "results/marathon81_1054_20261105/generated/outputs/check_gate_QROW_3_null.json",
+        "sha256": "b34ef8999c9e4cf0ef94e10a751ea9ff535942a9fc5004b11b7b4f1d2396b883"
+      },
+      "primary_output": {
+        "bytes": 147,
+        "path": "results/marathon81_1054_20261105/generated/outputs/call_gate_QROW_3_null.json",
+        "sha256": "14e06191246f8e3002b2b753244f8c0aead66de637e13f4dd7343725d75df7e4"
+      },
+      "wall_seconds": 8.337722625001334,
+      "whole_keys": 45763544
+    },
+    {
+      "events": 68037293,
+      "input": {
+        "bytes": 2981,
+        "path": "results/marathon81_1054_20261105/generated/inputs/call_gate_TRIROW_0_null.txt",
+        "sha256": "0f54aaf7dfcfac8547ba9e57a3b8bde5e304a56049a184caabc71a5830ddff72"
+      },
+      "keys": 0,
+      "label": "gate_TRIROW_0_null",
+      "model": "TRIROW",
+      "output": {
+        "bytes": 90,
+        "path": "results/marathon81_1054_20261105/generated/outputs/check_gate_TRIROW_0_null.json",
+        "sha256": "aebf497c6afc917e8f1b4d989e22e10c25895873b19163ad954b5c9610a7523e"
+      },
+      "primary_output": {
+        "bytes": 147,
+        "path": "results/marathon81_1054_20261105/generated/outputs/call_gate_TRIROW_0_null.json",
+        "sha256": "4cece14fd1144bc97983210b7fd5710446ce9c903567eac72851f29f7745b3ed"
+      },
+      "wall_seconds": 9.866455415991368,
+      "whole_keys": 45763544
+    },
+    {
+      "events": 67963280,
+      "input": {
+        "bytes": 2990,
+        "path": "results/marathon81_1054_20261105/generated/inputs/call_gate_TRIROW_1_null.txt",
+        "sha256": "c1992b9fec42900c84247748cb85ab5ef9eb2653e726c8b153d8c0992659b0d4"
+      },
+      "keys": 0,
+      "label": "gate_TRIROW_1_null",
+      "model": "TRIROW",
+      "output": {
+        "bytes": 90,
+        "path": "results/marathon81_1054_20261105/generated/outputs/check_gate_TRIROW_1_null.json",
+        "sha256": "58ed349f224302bca5b281a237fd7450ad8a45e298e540646fc4ed83d17787c6"
+      },
+      "primary_output": {
+        "bytes": 147,
+        "path": "results/marathon81_1054_20261105/generated/outputs/call_gate_TRIROW_1_null.json",
+        "sha256": "368c1fe71a6dd760ea6d48c239283faf78263bf9623733a7ea951295bca5c93b"
+      },
+      "wall_seconds": 11.516379750013584,
+      "whole_keys": 45763544
+    },
+    {
+      "events": 67952549,
+      "input": {
+        "bytes": 3015,
+        "path": "results/marathon81_1054_20261105/generated/inputs/call_gate_TRIROW_2_null.txt",
+        "sha256": "041a977ad59b4885c8bc4a88f441026a00bb62e6b10d9404886577dbeeef1ba7"
+      },
+      "keys": 0,
+      "label": "gate_TRIROW_2_null",
+      "model": "TRIROW",
+      "output": {
+        "bytes": 89,
+        "path": "results/marathon81_1054_20261105/generated/outputs/check_gate_TRIROW_2_null.json",
+        "sha256": "ce46a72e9f3c44b1e1754fde8a74f41c6709f9bd2d183c436fffdef92517bff0"
+      },
+      "primary_output": {
+        "bytes": 147,
+        "path": "results/marathon81_1054_20261105/generated/outputs/call_gate_TRIROW_2_null.json",
+        "sha256": "3b3e041abc205e754a1355c36ef7fe53cd4d03f2982f8f39e4aae335ce5f46b1"
+      },
+      "wall_seconds": 15.522661166003672,
+      "whole_keys": 45763544
+    },
+    {
+      "events": 67950596,
+      "input": {
+        "bytes": 3009,
+        "path": "results/marathon81_1054_20261105/generated/inputs/call_gate_TRIROW_3_null.txt",
+        "sha256": "3648c22be116030316600a8a95d56c9a4a578fdf418544deeb69a63fb524efae"
+      },
+      "keys": 0,
+      "label": "gate_TRIROW_3_null",
+      "model": "TRIROW",
+      "output": {
+        "bytes": 90,
+        "path": "results/marathon81_1054_20261105/generated/outputs/check_gate_TRIROW_3_null.json",
+        "sha256": "31898824c1c16e679e3e9ae74a11d5bfe1e3a78881acf22242cfeb240e62d2fd"
+      },
+      "primary_output": {
+        "bytes": 147,
+        "path": "results/marathon81_1054_20261105/generated/outputs/call_gate_TRIROW_3_null.json",
+        "sha256": "c379d6b631b4c84947427424a5e63de660e9d4a4042fb0be809840841f6d3dfa"
+      },
+      "wall_seconds": 8.908991957985563,
+      "whole_keys": 45763544
+    },
+    {
+      "events": 67968152,
+      "input": {
+        "bytes": 3006,
+        "path": "results/marathon81_1054_20261105/generated/inputs/call_gate_QROW_0_input.txt",
+        "sha256": "b193164f8ae24c167e55ac61ad31f2cb3669a0992250975de6e5b8299e33fbc1"
+      },
+      "keys": 4,
+      "label": "gate_QROW_0_input",
+      "model": "QROW",
+      "output": {
+        "bytes": 141,
+        "path": "results/marathon81_1054_20261105/generated/outputs/check_gate_QROW_0_input.json",
+        "sha256": "296f6b735a04ce5cfab30a374ba91d13e8431367f14aa52aee15a29a291d2031"
+      },
+      "primary_output": {
+        "bytes": 2891,
+        "path": "results/marathon81_1054_20261105/generated/outputs/call_gate_QROW_0_input.json",
+        "sha256": "df2725c29f4388a80ddac33dd4459751c943a724242de343a882f161c3c5b6ca"
+      },
+      "wall_seconds": 9.093088958994485,
+      "whole_keys": 45763544
+    },
+    {
+      "events": 67952796,
+      "input": {
+        "bytes": 2971,
+        "path": "results/marathon81_1054_20261105/generated/inputs/call_gate_QROW_1_input.txt",
+        "sha256": "87245a9545f17c1e201452b70ce7fcb0dfb2555e10732d69657c51b29637c4b1"
+      },
+      "keys": 2,
+      "label": "gate_QROW_1_input",
+      "model": "QROW",
+      "output": {
+        "bytes": 117,
+        "path": "results/marathon81_1054_20261105/generated/outputs/check_gate_QROW_1_input.json",
+        "sha256": "cbc4d3a71778fbfee5869f2daea0b292155cdf3e4eff2184cc5ba7ec505c673e"
+      },
+      "primary_output": {
+        "bytes": 2886,
+        "path": "results/marathon81_1054_20261105/generated/outputs/call_gate_QROW_1_input.json",
+        "sha256": "09408b6b63a22e67144eb81ab51f34bc8a12ddc036459f8070a0652288556369"
+      },
+      "wall_seconds": 13.415042167005595,
+      "whole_keys": 45763544
+    },
+    {
+      "events": 67947914,
+      "input": {
+        "bytes": 2977,
+        "path": "results/marathon81_1054_20261105/generated/inputs/call_gate_QROW_2_input.txt",
+        "sha256": "ef996e95b644a306b79298191bcbcdf329658aff9628534378d7a936e1832e68"
+      },
+      "keys": 2,
+      "label": "gate_QROW_2_input",
+      "model": "QROW",
+      "output": {
+        "bytes": 117,
+        "path": "results/marathon81_1054_20261105/generated/outputs/check_gate_QROW_2_input.json",
+        "sha256": "65c539e36c16bfe50f485025e40b43974c282752d3595d0940ef1887ef44ba28"
+      },
+      "primary_output": {
+        "bytes": 2926,
+        "path": "results/marathon81_1054_20261105/generated/outputs/call_gate_QROW_2_input.json",
+        "sha256": "4ae42203e03c1d61243c9c373fa9fb6069afdf0ec4cc5de584ae85dab62c45c2"
+      },
+      "wall_seconds": 8.62074145799852,
+      "whole_keys": 45763544
+    },
+    {
+      "events": 67955702,
+      "input": {
+        "bytes": 3004,
+        "path": "results/marathon81_1054_20261105/generated/inputs/call_gate_QROW_3_input.txt",
+        "sha256": "280c1029fc82291deeb48e2797eccb91c946fcd342fb12945a5c640736928d16"
+      },
+      "keys": 4,
+      "label": "gate_QROW_3_input",
+      "model": "QROW",
+      "output": {
+        "bytes": 143,
+        "path": "results/marathon81_1054_20261105/generated/outputs/check_gate_QROW_3_input.json",
+        "sha256": "cc3d866733f1a4e47ea84d263d1fa36fbebfa3b04cc74cdce1c6989dbfe7be02"
+      },
+      "primary_output": {
+        "bytes": 2937,
+        "path": "results/marathon81_1054_20261105/generated/outputs/call_gate_QROW_3_input.json",
+        "sha256": "c207a118d5cf2c5c58b14abdc62a593eb5792ae7e2c95252eaeebd2cf1643836"
+      },
+      "wall_seconds": 8.432495959015796,
+      "whole_keys": 45763544
+    },
+    {
+      "events": 68038269,
+      "input": {
+        "bytes": 2981,
+        "path": "results/marathon81_1054_20261105/generated/inputs/call_gate_TRIROW_0_input.txt",
+        "sha256": "cf2f35500a2103dacb3231e1d2b85555bbd9352bd3087bdae06ffa7c5dcc862b"
+      },
+      "keys": 1,
+      "label": "gate_TRIROW_0_input",
+      "model": "TRIROW",
+      "output": {
+        "bytes": 103,
+        "path": "results/marathon81_1054_20261105/generated/outputs/check_gate_TRIROW_0_input.json",
+        "sha256": "f6a89e57497c13aaae612fa45ad975f1d8ea26bfe09c7718bb8c31e49e4f580f"
+      },
+      "primary_output": {
+        "bytes": 2866,
+        "path": "results/marathon81_1054_20261105/generated/outputs/call_gate_TRIROW_0_input.json",
+        "sha256": "fb62ba76ae2e0d0bd21db4059734cd58b43f1842f359992c9b9fa45ec3cabe8b"
+      },
+      "wall_seconds": 7.793911082990235,
+      "whole_keys": 45763544
+    },
+    {
+      "events": 67965234,
+      "input": {
+        "bytes": 2990,
+        "path": "results/marathon81_1054_20261105/generated/inputs/call_gate_TRIROW_1_input.txt",
+        "sha256": "2a4b25c71914f5b8892055c8d294bd9e9607f2f61470088a6c23665a77614e68"
+      },
+      "keys": 2,
+      "label": "gate_TRIROW_1_input",
+      "model": "TRIROW",
+      "output": {
+        "bytes": 117,
+        "path": "results/marathon81_1054_20261105/generated/outputs/check_gate_TRIROW_1_input.json",
+        "sha256": "a842e5fb2525d4e0bb6ac06236d4bcbd89112ebaa9ca92ed3f3489aa397abe80"
+      },
+      "primary_output": {
+        "bytes": 2899,
+        "path": "results/marathon81_1054_20261105/generated/outputs/call_gate_TRIROW_1_input.json",
+        "sha256": "869fcffb9acfb6500d415bf720f58eb81747becd06aac5cc3bfacc61e47ed36c"
+      },
+      "wall_seconds": 7.9798149169946555,
+      "whole_keys": 45763544
+    },
+    {
+      "events": 67953526,
+      "input": {
+        "bytes": 3015,
+        "path": "results/marathon81_1054_20261105/generated/inputs/call_gate_TRIROW_2_input.txt",
+        "sha256": "30d861b0ef3dfb03980d0a67ecf308ee56e5ead24b958f946cb87442d705bd1c"
+      },
+      "keys": 1,
+      "label": "gate_TRIROW_2_input",
+      "model": "TRIROW",
+      "output": {
+        "bytes": 103,
+        "path": "results/marathon81_1054_20261105/generated/outputs/check_gate_TRIROW_2_input.json",
+        "sha256": "caafa6df749ca0277d0d56d22f62fd5e0f4ad3266f0a833750f2bb4bdc1d9fcc"
+      },
+      "primary_output": {
+        "bytes": 2894,
+        "path": "results/marathon81_1054_20261105/generated/outputs/call_gate_TRIROW_2_input.json",
+        "sha256": "ca4163acb6ada4ca77099c0ab60938c4fed84cae1ebe30fceed69c443139c28c"
+      },
+      "wall_seconds": 10.916266790998634,
+      "whole_keys": 45763544
+    },
+    {
+      "events": 67951571,
+      "input": {
+        "bytes": 3009,
+        "path": "results/marathon81_1054_20261105/generated/inputs/call_gate_TRIROW_3_input.txt",
+        "sha256": "8c70beab5cf4d939ee194ccefa9e39153ee6f4d788a395957b9234bfab9928ad"
+      },
+      "keys": 1,
+      "label": "gate_TRIROW_3_input",
+      "model": "TRIROW",
+      "output": {
+        "bytes": 102,
+        "path": "results/marathon81_1054_20261105/generated/outputs/check_gate_TRIROW_3_input.json",
+        "sha256": "fcdea5557b3786dd8d44f2a6f399fcd1bb20faf482028846d5b2ba4117df367b"
+      },
+      "primary_output": {
+        "bytes": 2886,
+        "path": "results/marathon81_1054_20261105/generated/outputs/call_gate_TRIROW_3_input.json",
+        "sha256": "0a4c39ffd7a6e448cd4f50d4e1e729c14d91fa76771104718ff6f4f5b891e7ca"
+      },
+      "wall_seconds": 15.506593083002372,
+      "whole_keys": 45763544
+    }
+  ],
+  "source": {
+    "bytes": 2017,
+    "path": "scripts/m81_1054_independent.cpp",
+    "sha256": "e5ed20a357656900017c24bd7be977eb973f4703a7529c34c4580b11cf53b70c"
+  },
+  "status": "PASS",
+  "wrapper": {
+    "bytes": 2327,
+    "path": "scripts/m81_1054_check.py",
+    "sha256": "b3c5f2ccef351edc2ac4f4391eff00d2fcbb9e10cada8323d731401815787276"
+  }
+}
