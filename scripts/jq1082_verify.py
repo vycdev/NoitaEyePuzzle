@@ -21,6 +21,8 @@ def census():
  for row in n['rows']:
   for k in ['input','output']:assert sha(row[k]['path'])==row[k]['sha256']
   z=read(row['output']['path']);assert z['complete']and not z['hits'];nt+=sum(v['seed_count']for v in z['rows'])
+  for v in z['rows']:assert v['seed_count']==v['end']-v['begin']==sum(v['depth_histogram'].values())
+  ip=read(row['input']['path']);assert ip['ranges']==row['ranges']and ip['seed']==row['seed']
  assert nt==33554432
  write(R/'RECOUNT_CENSUS1082.json',dict(status='PASS',intervals=receipts,joined_range=new['combined_range'],total_seeds=sum(x['seeds']for x in receipts),null_seeds=nt,nulls=4,new_null_calls=0,legal_keys=len(hits),verdict=new['label'],resume_range=new['resume_range'],same_ciphertext=True,no_gap_or_overlap=True))
 def quantile(xs,q):
@@ -28,12 +30,15 @@ def quantile(xs,q):
 def menu():
  import jq1056_runner as m
  work=G/'production1021';jobs=m.production_plan();rows=[];groups={};times={};names=set()
+ starts_by_index=collections.defaultdict(list)
+ for sp in (work/'attempts').glob('*.start.json'):starts_by_index[int(sp.name[:6])].append(sp)
  for p in sorted((work/'calls').glob('*.json')):
   i=int(p.stem);j=jobs[i];x=read(p);assert x['name']==j['name']and x['name']not in names;names.add(x['name']);rows.append(x)
   assert sha(work/x['output_path'])==x['output_sha256'];raw=[json.loads(s)for s in (work/x['output_path']).read_text().splitlines()];out=raw[-1]
   assert out['summary']and out['hits']==x['hits']==sum('q'in v for v in raw);assert x['exhaustive']==out['exhaustive']and x['status']==out['status']
+  if out['exhaustive']and not out['hits']:assert out['status']=='EMPTY'and out['words']==729 and out['last_keyword']==[26,26,0,0]
   assert hashlib.sha256(j['raw_input'].encode()).hexdigest()==x['input_sha256'];assert m.digest(m.semantic_output(raw))==x['semantic_output_sha256']
-  starts=sorted((work/'attempts').glob(p.stem+'_*.start.json'));assert starts
+  starts=sorted(starts_by_index[i]);assert starts
   completed=0
   for sp in starts:
    a=read(sp);op=work/a['output_path'];pp=m.Runner.parse_output(op)if op.exists()else[]
@@ -59,9 +64,13 @@ def menu():
  write(R/'MENU1082.json',dict(status='PASS',verdict=verdict,calls=len(rows),total=len(jobs),unrun=len(unrun),caps=caps,keys=keys,partial_key_receipts=partial,groups=groups,combined_decoys=combined_decoys,decoy_rate=dr,real_above_decoy_rate=lead,resume=unrun[0]if unrun else None,resume_command=[PY,'-B','scripts/jq1082_launch.py','1021'],unrun_list=pin(G/'UNRUN1082.json'),no_completed_retry=True,frozen_order=True,all_summaries_and_hashes_recounted=True))
 def longjob(base):
  rows=[];machines={};fr=read(OLD/'FREEZE989.json')
+ frozen_ranges=definitions(ROOT/'scripts/m69c_989_engine.py',{'ranges'})['ranges']
  for id in ['M69-03','M69-10','M69-04']:
   if not(base/id/'INPUTS.json').exists():continue
   inp=read(base/id/'INPUTS.json');q=next(x for x in fr['proposals']if x['id']==id);assert inp['proposal']==q
+  jq=next(x for x in read(TP/'JOBQUEUE1078.json')['items']if x['id']==id)
+  assert [x['seed']for x in inp['nulls']]==jq['nulls']['seeds']and q['W']==jq['nulls']['window']
+  for p in inp['nulls']:assert p['ranges']==frozen_ranges(q,random.Random(p['seed']).randrange(*q['domain']),q['W'],0)
   stats=dict(eye_seeds=0,eye_seconds=0.,null_seeds=0,null_seconds=0.,keys=0,eye_ranges=[])
   for kind in [f'null{i}'for i in range(4)]+['eye0','eye1']:
    rr=[read(p)for p in sorted((base/id/kind).glob('chunk_*.json'))]
@@ -79,13 +88,16 @@ def longjob(base):
     prefix='null'if kind.startswith('null')else'eye';stats[prefix+'_seeds']+=v['seeds'];stats[prefix+'_seconds']+=v['native_seconds'];stats['keys']+=sum(len(x['hits'])for x in part)
    rows+=rr
   assert stats['null_seeds']==4*q['W'];machines[id]=stats
+  seal=read(base/id/'NULL_SEAL.json');assert seal['before_eye']and seal['input']['sha256']==sha(base/id/'INPUTS.json')
+  for x in seal['chunks']:
+   rel=Path(x['path']);assert sha(base/id/rel.parts[-2]/rel.name)==x['sha256']
  write(R/'RECOUNT_LONGJOB1082.json',dict(status='PASS',machines=machines,chunks=len(rows),keys=sum(x['keys']for x in machines.values()),exact_native_histograms=True,no_gap_or_overlap=True,base=str(base.relative_to(ROOT))))
 def manifest():
  files=[]
  for base in [G,ROOT/'results/m69_queue_1082/generated']:
   if base.exists():files += [pin(p)for p in sorted(base.rglob('*'))if p.is_file()and p.name!='GENERATED_MANIFEST_FULL1082.json']
  full=G/'GENERATED_MANIFEST_FULL1082.json';write(full,dict(files=files,self_excluded=True))
- write(R/'GENERATED_MANIFEST1082.json',dict(status='SEALED',files=len(files),bytes=sum(x['bytes']for x in files),full_manifest=pin(full),dependencies='Python3.12 stdlib/numpy; frozen989dylib and1056native1021package; no install or download.',seeds='1082xxxxxx controls; inherited989900040-051null windows unchanged.',reproduction='Read-only recount: python -B scripts/jq1082_verify.py census/menu/longjob/manifest. Never rerun completed Eye seeds or calls. Remaining menu resume uses jq1082_launch.py 1021; future M69 uses REQUEST_DRAFT_1082_READY.',protected1009_touched=False))
+ write(R/'GENERATED_MANIFEST1082.json',dict(status='SEALED',files=len(files),bytes=sum(x['bytes']for x in files),full_manifest=pin(full),dependencies='Python3.12 stdlib/numpy; frozen989dylib and1056native1021package; no install or download.',seeds='No new random plants: inherited989900040-051null windows, deterministic real prefixes and historical1021control seeds.',unused_new_seed_namespace='1082xxxxxx',reproduction='Read-only recount: python -B scripts/jq1082_verify.py census/menu/longjob/manifest. Never rerun completed Eye seeds or calls. Remaining menu resume uses jq1082_launch.py 1021; future M69 uses REQUEST_DRAFT_1082_READY.',protected1009_touched=False))
 if __name__=='__main__':
  action=sys.argv[1]
  if action=='longjob':longjob(Path(sys.argv[2])if len(sys.argv)>2 else G/'m69_test')

@@ -30,14 +30,18 @@ def main():
   if not passed:allowed=False;reasons.append('Top request lacks a passed kill/resume test.')
   for p,h in req.get('hashes',{}).items():assert sha(ROOT/p)==h,('SUBMISSION_PIN_MISMATCH',p)
   for x in req.get('required_ignored_inputs',[]):assert (ROOT/x['path']).stat().st_size==x['bytes']
+  if 'continuation_manifest'in req:
+   for x in read(ROOT/req['continuation_manifest']['path'])['files']:assert sha(ROOT/x['path'])==x['sha256']and(ROOT/x['path']).stat().st_size==x['bytes']
  # Delivery precedes submission, as LONGJOB.md requires.
  if subprocess.run(['git','diff','--quiet','HEAD','--','scripts/jq1082_m69.py','scripts/jq1082_launch.py','scripts/jq1082_common.py'],cwd=ROOT).returncode:allowed=False;reasons.append('Executable changes are not committed yet.')
  head=subprocess.check_output(['git','rev-parse','HEAD'],text=True).strip();remote=subprocess.check_output(['git','rev-parse','origin/main'],text=True).strip()
  if head!=remote:allowed=False;reasons.append('Local HEAD differs from the last fetched/pushed origin main; deliver and recheck first.')
  target=ROOT/'results/longjob/generated/REQUEST.json'
  if target.exists():allowed=False;reasons.append('Scheduler request path is already occupied; no overwrite.')
+ latest=status('stage4_pre_submit')
+ if not re.search(r'long job: finnish_r1_a27_1009 (finished|failed|expired),',latest):allowed=False;reasons.append('Scheduler state changed during collection; no new request written.')
  if allowed:
   write(target,{k:req[k]for k in ['name','step','command','max_hours','workers','purpose']})
- write(R/'SUBMISSION1082.json',dict(status='SUBMITTED'if allowed else'NOT_SUBMITTED',observation=observation,collected=True,collection=pin(out/'COLLECTED1009.json'),submitted=allowed,reasons=reasons,top=top,request=pin(target)if allowed else None,delivery_commit=head,rate_comparison=dict(real=real,decoy_calls=dc,decoy_keys=dk),guard='No running-job path operation; collector main independently repeated terminal status guard.'))
+ write(R/'SUBMISSION1082.json',dict(status='SUBMITTED'if allowed else'NOT_SUBMITTED',observation=observation,pre_submit_observation=latest,collected=True,collection=pin(out/'COLLECTED1009.json'),submitted=allowed,reasons=reasons,top=top,request=pin(target)if allowed else None,delivery_commit=head,rate_comparison=dict(real=real,decoy_calls=dc,decoy_keys=dk),guard='No running-job path operation; collector main independently repeated terminal status guard.'))
  clock('stage4_checkpoint',submitted=allowed)
 if __name__=='__main__':main()

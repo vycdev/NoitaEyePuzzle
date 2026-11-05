@@ -1,6 +1,11 @@
 """Storage-only launch configuration of unchanged, SHA-pinned puzzle runners."""
 from jq1082_common import *
 import argparse, shutil
+def compact_controls(rows,out):
+ records=[]
+ for i,x in enumerate(rows):
+  records.append(dict(source_name=x['source_name'],status=x['status'],exhaustive=x['exhaustive'],hits=x['hits'],wall_seconds=x['wall_seconds'],comparisons=x['replay_comparison'],all_nine_reencrypted=all(h['reencrypted_all_nine']for h in x['emitted']),characters=sum(h['characters']for h in x['emitted']),output_sha256=x['output_sha256'],semantic_output_sha256=x['semantic_output_sha256'],bulk_receipt=pin(out/'calls'/f'{i:06d}.json')))
+ write(R/'CONTROLS1082.json',dict(status='PASS',canonical_exact_recoveries=2,characters_reencrypted=2054,rows=records,recovery_gate_credit=0))
 def main():
  ap=argparse.ArgumentParser();ap.add_argument('stage',choices=['09','controls','1021']);ap.add_argument('--future',action='store_true');a=ap.parse_args()
  assert not a.future or a.stage=='1021'
@@ -9,6 +14,11 @@ def main():
    print(canon(dict(stage=label,utc=dt.datetime.now(dt.timezone.utc).isoformat(),future_resume=True)),flush=True)
   else:clock(label)
  p=read(R/'PINS1082.json');assert (R/'RESERVATIONS1082.json').exists()
+ if a.future:
+  req=read(R/'REQUEST_DRAFT_1021_RESUME1082_READY.json')
+  for path,h in req['hashes'].items():assert sha(ROOT/path)==h,('FUTURE_RESUME_PIN',path)
+  for x in read(ROOT/req['continuation_manifest']['path'])['files']:
+   assert sha(ROOT/x['path'])==x['sha256']and(ROOT/x['path']).stat().st_size==x['bytes']
  key='09'if a.stage=='09'else'1021';assert p['groups'][key]['status']=='PASS'
  stamp('stage1_before'if key=='09'else'stage2_'+a.stage+'_before')
  if not a.future:status(a.stage+'_before')
@@ -51,7 +61,7 @@ def main():
   for x in rows:
    assert x['hits']==1 and all(x['replay_comparison'][k]for k in ['status_match','exhaustive_match','keys_and_text_match','semantic_output_hash_match'])
    assert all(h['reencrypted_all_nine']and h['characters']==1027 for h in x['emitted'])
-  write(R/'CONTROLS1082.json',dict(status='PASS',canonical_exact_recoveries=2,characters_reencrypted=2054,rows=rows,recovery_gate_credit=0))
+  compact_controls(rows,out)
  stamp(a.stage+'_checkpoint')
  if not a.future:status(a.stage+'_checkpoint')
 if __name__=='__main__':main()

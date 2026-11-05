@@ -73,6 +73,14 @@ def recover_key_seals(base):
   if z['hits']:
    out=base/f'KEY_SEAL_{z["machine"]}_{z["kind"]}.json'
    if not out.exists():write(out,dict(before_decoding=True,recovered_from_durable_chunk=True,machine=z['machine'],kind=z['kind'],chunk=pin(p),keys=z['hits'],input_sha256=z['input_sha256']))
+def validate_null_seal(base,id):
+ seal=read(base/id/'NULL_SEAL.json');assert seal['before_eye']
+ assert sha(base/id/'INPUTS.json')==seal['input']['sha256']
+ for x in seal['chunks']:
+  # Adopted test storage can move; authenticate the same logical null chunk.
+  rel=Path(x['path']);p=base/id/rel.parts[-2]/rel.name
+  assert rel.parts[-2]in [f'null{i}'for i in range(4)]and sha(p)==x['sha256']
+ assert all(n['complete']and not n['keys']for n in seal['nulls'])
 def worker(base,id,kind,limit):
  inputs=read(base/id/'INPUTS.json');q=inputs['proposal'];e=engine();d=base/id/kind;d.mkdir(parents=True,exist_ok=True)
  if kind.startswith('null'):
@@ -156,10 +164,19 @@ def run(base,ids,limit,pause_after):
    s=summary(base,ids,limit)['machines'][id];assert all(n['complete']and not n['keys']for n in s['nulls']),'NULL_NOT_EMPTY'
    seal=base/id/'NULL_SEAL.json'
    if not seal.exists():write(seal,dict(before_eye=True,input=pin(base/id/'INPUTS.json'),nulls=s['nulls'],chunks=[pin(p)for p in sorted((base/id).glob('null*/chunk_*.json'))]))
+   validate_null_seal(base,id)
    if not batch(id,['eye0','eye1']if limit>2**31 else['eye0']):break
   s=progress('KEY_SEALED'if any(base.glob('KEY_SEAL_*.json'))else'CHECKPOINTED_STOP'if stop else'TEST_COMPLETE'if limit<2**32 else'EYE_EMPTY')
   if not s['keys']and not stop:assert all(x['eye_complete']for x in s['machines'].values())
   write(base/'RESULT.json',s);print(canon(s),flush=True)
+ except Exception as error:
+  write(base/'STOP',dict(reason='OWN_CONTROLLER_ERROR',error=str(error)))
+  for _,p in children:
+   if p.poll()is None:
+    try:p.wait(timeout=55)
+    except subprocess.TimeoutExpired:p.terminate();p.wait(timeout=5)
+  s=progress('FAILED_CHECKPOINTED');s['error']=str(error);write(base/'RESULT.json',s)
+  raise
  finally:
   # Only own helpers are stopped; native40s chunk returns durably first.
   if any(p.poll()is None for _,p in children):write(base/'STOP',dict(reason='CONTROLLER_EXIT'))
