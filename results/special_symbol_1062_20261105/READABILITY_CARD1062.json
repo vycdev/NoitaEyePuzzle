@@ -1,0 +1,51 @@
+{
+  "equations": {
+    "bytes": 3526,
+    "path": "scripts/ss1062_readability.py",
+    "sha256": "12216afaa1fa2c08f69066e9d645a9be8390bf02cd507d495c38b04421e8da1b"
+  },
+  "permitted_prior": {
+    "bytes": 4531,
+    "path": "scripts/m62_readability.py",
+    "sha256": "dfb89ddd2aa706b894a2c9e7902dc438074e85a83c3721de26e28e1681883b02"
+  },
+  "qualification": "Same A27v3 equations/thresholds from permitted scalar source. Training bytes regenerated under1062 NFKD normalization,pinned here; no claim of byte identity to historical LM. No protected long-job path read.",
+  "status": "FROZEN_BEFORE_PILOT",
+  "table": {
+    "bytes": 4251656,
+    "path": "results/special_symbol_1062_20261105/generated/readability27.npy",
+    "sha256": "2b01ef8ccd90d54b41737d4b5e94c131a96f4bbf3891c130585f759277546fd3"
+  },
+  "thresholds": {
+    "ascending_ceiling": 0.6561797752808989,
+    "llr_floor": -2.5039815487179156,
+    "ngram_floor": -2007.5453470565105,
+    "repeat_ceiling": 0.07380952380952381,
+    "word_ceiling": 2076.646370214399
+  },
+  "training_books": [
+    {
+      "book": 11,
+      "boundaries": 4504,
+      "characters": 134715,
+      "collapsed_sha256": "df33afecaa039100737eda91b5f950df7abc53fe7b6504bd4a46f3a3ad750e37",
+      "language": "English",
+      "normalized_sha256": "cf464b70263d092b7ac7f27483f43ce076c1cac541e026e3f85f763efce102bb",
+      "raw_sha256": "01b38ea4c710a84bc18d0bd41271a5a1a92b94e97b2812f4dece97d4a694725e",
+      "title": "Alice's Adventures in Wonderland",
+      "url": "https://www.gutenberg.org/cache/epub/11/pg11.txt"
+    },
+    {
+      "book": 84,
+      "boundaries": 9345,
+      "characters": 407508,
+      "collapsed_sha256": "25db31f1322fa271e9472ef212c6d54a4893663f0b120395053f18e01df19abd",
+      "language": "English",
+      "normalized_sha256": "882433fd3ac1a3dadbd6a35439ef1829402c32139948f890ebc90c9bdedba91e",
+      "raw_sha256": "2b97b7f8aad508649481d8dd4f6b54f9b965ddb3ba634e9151c815f537b49e42",
+      "title": "Frankenstein; or, The modern Prometheus",
+      "url": "https://www.gutenberg.org/cache/epub/84/pg84.txt"
+    }
+  ],
+  "use": "Report every legal candidate verdict. Selection and recovery use exact legality and lexicographic key only; null requirement is stronger:0legal emissions. No score prunes any key."
+}
