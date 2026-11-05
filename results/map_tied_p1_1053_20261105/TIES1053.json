@@ -1,0 +1,72 @@
+{
+  "binary": {
+    "bytes": 34944,
+    "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/map_tied_p1_1053_20261105/generated/detect.dylib",
+    "sha256": "ef0ca9d0c64790d697dea8cdb5bee87bc29574429bb3e6a57cc4925a084e7a7a"
+  },
+  "detector": {
+    "bytes": 1698,
+    "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/scripts/mtn973_detect.cpp",
+    "sha256": "8b352a22510afdadfcfeefa0d87b38b6192b992d61a8f09d5d3282515674c772"
+  },
+  "gate": "At least250trimmed-tie positions per developmentplant;>=99percent purity for botharms;otherwiseSOFTonly whencoveragepasses.",
+  "label_correction": "The first wrapper conflated a failed250position threshold with zero detectableties. Seven and fifteen hits are present. Only the label is corrected; no ciphertext, plant, seed, tie, purity result or threshold changes.",
+  "rows": [
+    {
+      "case": 0,
+      "detector_independent_agreement": true,
+      "false_pair_examples": [],
+      "false_pairs": 0,
+      "pairs": 159,
+      "passages": 7,
+      "positions": 229,
+      "purity": 1.0,
+      "ties": {
+        "bytes": 6764,
+        "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/map_tied_p1_1053_20261105/generated/inputs/dev0_ties.json",
+        "sha256": "2ce992cee9676409019b2ae87ed779a54f1933ace609fc08d7442c7330bae57c"
+      },
+      "true_pairs": 159
+    },
+    {
+      "case": 1,
+      "detector_independent_agreement": true,
+      "false_pair_examples": [
+        [
+          154,
+          296
+        ],
+        [
+          184,
+          296
+        ],
+        [
+          185,
+          297
+        ]
+      ],
+      "false_pairs": 3,
+      "pairs": 203,
+      "passages": 15,
+      "positions": 262,
+      "purity": 0.9852216748768473,
+      "ties": {
+        "bytes": 9613,
+        "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/map_tied_p1_1053_20261105/generated/inputs/dev1_ties.json",
+        "sha256": "741c535bc25dee62c0d45cf93fd177de1ac15073f7a6e00139dcdc4d6b820f53"
+      },
+      "true_pairs": 200
+    }
+  ],
+  "stage2_admitted": false,
+  "status": "TIES_BELOW_COVERAGE",
+  "trim": {
+    "before_pilot": true,
+    "detector": "8b352a22510afdadfcfeefa0d87b38b6192b992d61a8f09d5d3282515674c772",
+    "independent_detector": "8c49f2e17c24308c8a8d105d40b7b41bf1b888a063358124f7be1a11eb17df12",
+    "label": "TIES_IMPURE",
+    "m": 6,
+    "retention_only_not_universal": true,
+    "rule": "m removed from both ends; every reported detector hit used; no truth-selected hits"
+  }
+}

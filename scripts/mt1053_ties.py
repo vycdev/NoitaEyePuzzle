@@ -24,7 +24,7 @@ def main():
   flat=sum(read(c['answer']['path'])['text'],[]);true=sum(flat[a]==flat[b]for a,b in z['pairs']);bad=[p for p in z['pairs']if flat[p[0]]!=flat[p[1]]]
   dest=G/f'inputs/dev{c["case"]}_ties.json';write(dest,z)
   rows.append(dict(case=c['case'],positions=z['positions'],pairs=z['pair_count'],true_pairs=true,false_pairs=len(bad),purity=true/z['pair_count']if z['pair_count']else None,passages=len(z['passages']),false_pair_examples=bad[:10],detector_independent_agreement=True,ties=pin(dest)))
- status='TIES_ABSENT_A4'if any(z['positions']<250 for z in rows)else'TIES_SOFT_ONLY'if any(z['purity']<.99 for z in rows)else'TIES_DETECTED_A4'
- write(R/'TIES1053.json',dict(status=status,rows=rows,gate='At least250trimmed-tie positions per developmentplant;>=99percent purity for botharms;otherwiseSOFTonly whencoveragepasses.',trim=read(ROOT/'results/map_tied_naming_973_20261103/TIE_FREEZE.json'),detector=pin(ROOT/'scripts/mtn973_detect.cpp'),binary=pin(G/'detect.dylib'),stage2_admitted=status!='TIES_ABSENT_A4'))
+ status='TIES_ABSENT_A4'if any(z['positions']==0 for z in rows)else'TIES_BELOW_COVERAGE'if any(z['positions']<250 for z in rows)else'TIES_SOFT_ONLY'if any(z['purity']<.99 for z in rows)else'TIES_DETECTED_A4'
+ write(R/'TIES1053.json',dict(status=status,rows=rows,gate='At least250trimmed-tie positions per developmentplant;>=99percent purity for botharms;otherwiseSOFTonly whencoveragepasses.',trim=read(ROOT/'results/map_tied_naming_973_20261103/TIE_FREEZE.json'),detector=pin(ROOT/'scripts/mtn973_detect.cpp'),binary=pin(G/'detect.dylib'),stage2_admitted=status in ['TIES_SOFT_ONLY','TIES_DETECTED_A4']))
  clock('stage1_checkpoint',status=status,rows=rows)
 if __name__=='__main__':main()
