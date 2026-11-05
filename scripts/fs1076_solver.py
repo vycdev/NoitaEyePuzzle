@@ -42,7 +42,8 @@ def class_plain(c,v,lengths=L):
   row=flat[off:off+n];row[0]=ord(v['first'][i])-97;pt.append(row);off+=n
  return pt
 def solve(model,ct,label,n=83,a=27,framed=True,cap=CAP,limit=LIMIT,binary=None,modelid=None,clocksize=None):
- clock('call_before',label=label)
+ awake=clock('call_before',label=label)
+ if awake+cap+1200>12600:raise RuntimeError('TASK_TIME_LIMIT_NEW_CALL_FORBIDDEN: reserve full frozen call plus20minutes for recount/delivery')
  K=clocksize or sizes(model,n)[0];binary=binary or G/'enum';modelid=MODELS.index(model)if modelid is None else modelid;packet=str(len(ct))+'\n'+'\n'.join(str(len(r))+' '+' '.join(map(str,r))for r in ct)+'\n'
  ip=G/f'inputs/call_{label}.txt';ip.write_text(packet);op=G/f'outputs/call_{label}.json'
  good=not framed or(list(map(len,ct))==L and all(lcp(ct[i],ct[j])==k for i,j,k in TREE)and[x==y for x,y in zip(ct[0][:49],ct[1][:49])]==MASK)
