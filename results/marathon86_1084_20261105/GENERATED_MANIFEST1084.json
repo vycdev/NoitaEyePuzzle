@@ -3678,14 +3678,19 @@
     }
   ],
   "regeneration": [
-    "/Users/vycdev/eyeloop/venv/bin/python scripts/m86_1084_regenerate.py",
-    "/Users/vycdev/eyeloop/venv/bin/python scripts/m86_1084_controls.py (qualification only, historical explicit replay authorized by this task)",
-    "/Users/vycdev/eyeloop/venv/bin/python scripts/m86_1084_campaign.py run MODEL PHASE (synthetic calls only; rerun timestamps/caps may differ)",
-    "/Users/vycdev/eyeloop/venv/bin/python scripts/m86_1084_filler.py run MODEL PHASE (synthetic calls only)",
-    "/Users/vycdev/eyeloop/venv/bin/python scripts/m86_1084_recount.py"
+    "/Users/vycdev/eyeloop/venv/bin/python -B scripts/m86_1084_regenerate.py",
+    "/Users/vycdev/eyeloop/venv/bin/python -B scripts/m86_1084_controls.py (qualification only, historical explicit replay authorized by this task)",
+    "/Users/vycdev/eyeloop/venv/bin/python -B scripts/m86_1084_campaign.py run MODEL PHASE (synthetic calls only; rerun timestamps/caps may differ)",
+    "/Users/vycdev/eyeloop/venv/bin/python -B scripts/m86_1084_filler.py run MODEL PHASE (synthetic calls only)",
+    "/Users/vycdev/eyeloop/venv/bin/python -B scripts/m86_1084_recount.py"
   ],
   "seeds": "1084xxxxxx",
   "source_urls": "All *_SOURCE1084.json metadata, per-case book assignments in input seals.",
+  "temporary_cache_correction": {
+    "bytes": 1930,
+    "path": "results/marathon86_1084_20261105/TEMP_LOCALITY1084.json",
+    "sha256": "26dc00733704007c04baa913df6f027dfeb17620a64f7463c1a9d3306fc84426"
+  },
   "threads": 1,
   "total_bytes": 68442167,
   "workers": 1

@@ -2,10 +2,10 @@
 ## Daily summary — November 5, 2026, step1084
 
 We considered twelve puzzle mechanisms from four new craft and instrument viewpoints.
-Three mechanisms failed simple rules about repeated symbols or possible paths, and four new graph rules received full recovery tests.
-Each real-puzzle search required fresh invented-message recovery and silent shuffled controls first.
-No readable Eye text appeared in the authorized searches, and every capped search remains unresolved.
-The next useful test should balance the graph transitions while checking whether copied prose keeps the same symbol pattern.
+Three failed simple rules about repeated symbols or possible paths, and four new decoding rules received full recovery tests.
+Before trying a rule on the real puzzle, we checked that it could recover invented messages and reject scrambled comparisons.
+No readable Eye text appeared, and searches that ran out of time remain unresolved.
+Next we should try rules that spread the symbols more evenly while preserving the patterns of repeated passages.
 <!-- END_DAILY_STEP1084 -->
 
 <!-- BEGIN_STEP1084 -->
