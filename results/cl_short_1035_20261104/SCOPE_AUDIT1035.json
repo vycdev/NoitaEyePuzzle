@@ -3,7 +3,7 @@
   "detected_utc": "2026-11-04T23:59:18.354733+00:00",
   "excluded_committed_metadata_files_read_and_hashed": 15,
   "cause": "Inherited1031freshness-audit filter excluded jl964/longjob/long_job but omitted the literal joint_long_964 prefix.",
-  "access_kind": "Committed metadata only, from three clone paths; no further protected-path access after detection.",
+  "access_kind": "15confirmed direct reads/hashes of committed metadata across three clone paths, plus a metadata-discovery search whose protected file count was not recorded; no further protected-path access after detection.",
   "protected_writes": 0,
   "job_process_access_or_signals": 0,
   "private_fixture_read_or_hash": false,
@@ -12,5 +12,6 @@
     "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/cl_short_1035_20261104/generated/reservation_inventory.json",
     "sha256": "22dac60aa8814c236f891095274278292097ea02b199235bb9ae98441ed9b3fa"
   },
-  "scientific_status": "Already frozen synthetic benchmark continues; no protected content is used for fitting, language scoring or Eye naming."
+  "scientific_status": "Already frozen synthetic benchmark continues; no protected content is used for fitting, language scoring or Eye naming.",
+  "metadata_discovery_search_scope_violation": "The initial git-grep metadata-discovery pass also included the protected namespace because it shared the same missing-prefix filter. The preserved receipt confirms15direct read/hash files; the complete discovery-search file count was not recorded and is not asserted."
 }

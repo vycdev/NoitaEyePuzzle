@@ -2,7 +2,7 @@
 
 **Readable text appeared only in synthetic controls. No readable Eye text appeared.**
 
-Start **2026-11-04T23:15:25+00:00**, lane 2. Report time **2026-11-05T00:16:42.053997+00:00**; **61.284 awake minutes / 122.568 conservatively charged machine minutes**. Every elapsed second is charged twice, including metadata, both-worker overlap, reasoning, waits and Git. The limits are four awake hours and 280 machine minutes, with 20 machine minutes reserved for closeout. At most two numerical workers run, each with one library thread. No helper remains after completion.
+Start **2026-11-04T23:15:25+00:00**, lane 2. Report time **2026-11-05T00:18:23.398187+00:00**; **62.973 awake minutes / 125.947 conservatively charged machine minutes**. Every elapsed second is charged twice, including metadata, both-worker overlap, reasoning, waits and Git. The limits are four awake hours and 280 machine minutes, with 20 machine minutes reserved for closeout. At most two numerical workers run, each with one library thread. No helper remains after completion.
 
 Stage 0 verifies all inherited 1031/1030 pins, sealed exposed packets/outputs, independent 992 solver and physical encrypter, 1013 order-five models, 1011 checker, 959/947 null law, 1019 menu receipt and framing hash from committed metadata. The all-lane audit covers **26,683 committed manifests**, including 1004 and 1006–1034; missing-name 1009 is supplied by its source-only inherited pins. Pushed-origin source metadata is checked too. Fresh English gate-only sources are PG56900, PG56902, PG56903, PG56904. PG56400–56408 and lane 1 reservations PG56602/56603/56605/56608 are excluded. Unplanted reserved books earn no gate credit.
 
@@ -53,11 +53,12 @@ Fitted Eye stage: **NOT_RUN_RECOVERY_GATE_NOT_REACHED**; 0 Eye calls, 0 matched-
 
 Independent closeout recount **PASS**: **2,116 primary native calls**, **1,105,397,676 keyword visits**, **303 emitted witnesses**, **20,311 independently re-encrypted characters**. Every recorded input/output hash, census row and completed grade is reconstructed; 71 historical/frozen pins remain unchanged. GENERATED_MANIFEST1035 authenticates ignored bulk; REPRODUCE1035 gives commands.
 
-Writes are confined to task-owned scripts, results, report and pending handoff. Shared ledgers/maps/README/AGENTS, other lanes’ task outputs and protected job files are never modified. Scope violation: the inherited freshness filter omitted the literal protected namespace and read and hashed 15 committed metadata files in it. SCOPE_AUDIT1035 preserves the access receipt and corrected filter; no further protected-path access occurred after detection, and no job process was accessed or signalled. No private fixture, historical Eye answer, game/save/Steam/login, contact, external research post, unrelated-process intervention, power/event log or persistent setting change occurs. Repository pushes are requested stage checkpoints.
+Writes are confined to task-owned scripts, results, report and pending handoff. Shared ledgers/maps/README/AGENTS, other lanes’ task outputs and protected job files are never modified. Scope violation: the inherited freshness filter omitted the literal protected namespace and directly read and hashed 15 confirmed committed metadata files in it; the metadata-discovery search also included that namespace, with its full file count unrecorded. SCOPE_AUDIT1035 preserves the access receipt and corrected filter; no further protected-path access occurred after detection, and no job process was accessed or signalled. No private fixture, historical Eye answer, game/save/Steam/login, contact, external research post, unrelated-process intervention, power/event log or persistent setting change occurs. Repository pushes are requested stage checkpoints.
 
 Checkpoint commits:
 
 ```text
+646523b9b step1035 closeout verified recount report manifest and pending handoff
 d7a1429a5 step1035 stage2 sealed repair benchmark fails actual short target and records anatomy
 ee2bd8c48 step1035 record protected metadata scope breach and correct inherited audit filter
 915cd7eed step1035 stage2 corrected repair controls and sealed two-shape benchmark inputs
