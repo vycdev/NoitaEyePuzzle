@@ -1,12 +1,21 @@
 """Absorption proofs and supplied full-key naming checks (synthetic only)."""
 from fm1077_common import *
+import functools
 _NS=None
 def namespaces():
  global _NS
  if _NS is None:
   _NS=[]
   for kind in ['na','m82']:
-   ns={k:v for k,v in globals().items()if not k.startswith('__')};exec((ROOT/f'scripts/fm1077_{kind}_recipes.py').read_text(),ns);_NS.append(ns)
+   ns={k:v for k,v in globals().items()if not k.startswith('__')};exec((ROOT/f'scripts/fm1077_{kind}_recipes.py').read_text(),ns)
+   for f in ['gf_mul','gf_power']:
+    if f in ns:ns[f]=functools.lru_cache(None)(ns[f])
+   if kind=='na':
+    original=ns['update']
+    @functools.lru_cache(8192)
+    def cached(m,k,u,v,a,b):return original(m,(k,u,v,0),a,b)
+    ns['update']=lambda m,key,a,b:cached(m,*key[:3],a,b)
+   _NS.append(ns)
  return _NS
 
 def tuple_key(index):

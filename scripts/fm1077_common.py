@@ -35,7 +35,7 @@ def checkpoint(message):
  subprocess.run(['git','-c','pack.threads=1','commit','-m','Step1077: '+message],check=True)
  for _ in range(15):
   if subprocess.run(['git','-c','pack.threads=1','push','origin','main']).returncode==0:return
-  subprocess.run(['git','-c','pack.threads=1','pull','--rebase','origin','main'],check=True)
+  subprocess.run(['git','-c','pack.threads=1','pull','--rebase','--autostash','origin','main'],check=True)
  raise RuntimeError('Concurrent push retries exhausted')
 def pushed(p):
  p=Path(p);raw=subprocess.check_output(['git','show','origin/main:'+str(p.relative_to(ROOT))]);assert hashlib.sha256(raw).hexdigest()==sha(p)
