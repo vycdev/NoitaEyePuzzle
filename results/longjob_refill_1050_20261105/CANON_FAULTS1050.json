@@ -1,0 +1,46 @@
+{
+  "canonicalizer_sha256": "5232807f0da070933145277133d68801e49028f70dfb797260849b7de2f948b9",
+  "cases": [
+    {
+      "baseline": "f5daa9aedbd74e1fe22d9876c678b78731e01b3fa64a3583da7295c44b5d32b7",
+      "caught": true,
+      "changed": "98cfac93dc2fa5af664854ffeb6248e2352f3ce0d6da117b91e9c143c6690569",
+      "fault": "key_letter"
+    },
+    {
+      "baseline": "f5daa9aedbd74e1fe22d9876c678b78731e01b3fa64a3583da7295c44b5d32b7",
+      "caught": true,
+      "changed": "5c09c28106c8eda492a236f84f4dac3835c74e54ce381ad50cc593578d903ec6",
+      "fault": "text_character"
+    },
+    {
+      "baseline": "f5daa9aedbd74e1fe22d9876c678b78731e01b3fa64a3583da7295c44b5d32b7",
+      "caught": true,
+      "changed": "59c44e2f68141cc93b19f77283532df1ac7fbaeb321ab0e4a781800d38dbda81",
+      "fault": "status"
+    },
+    {
+      "baseline": "f5daa9aedbd74e1fe22d9876c678b78731e01b3fa64a3583da7295c44b5d32b7",
+      "caught": true,
+      "changed": "502952e42e73191c89f55655a72fdbc914dc695bb6c5a313abc471a032ff8727",
+      "fault": "exhaustive_flag"
+    },
+    {
+      "baseline": "f5daa9aedbd74e1fe22d9876c678b78731e01b3fa64a3583da7295c44b5d32b7",
+      "caught": true,
+      "changed": "d7db96a07c4317d89421723598d9034ebe00fd54de1886b7502ca0cc455871ce",
+      "fault": "witness"
+    },
+    {
+      "baseline": "f5daa9aedbd74e1fe22d9876c678b78731e01b3fa64a3583da7295c44b5d32b7",
+      "caught": true,
+      "changed": "f0a5777b78ad981bbb4bc32f395f0df5fda4e3093164e317210d7fdbba1f4064",
+      "fault": "unlisted_non_timing_field"
+    }
+  ],
+  "caught": 6,
+  "passed": true,
+  "required": 6,
+  "timing_only_changes_equal": true,
+  "utc": "2026-11-05T04:38:04.106112+00:00"
+}
