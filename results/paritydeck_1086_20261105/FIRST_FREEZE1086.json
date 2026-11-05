@@ -1,0 +1,43 @@
+{
+  "before_any_recovery_plant": true,
+  "cap_seconds": 120,
+  "circuit_controls": {
+    "bytes": 16212,
+    "path": "results/paritydeck_1086_20261105/CONTROLS_CP1086.json",
+    "sha256": "2ec8dd7ac392b7d5dbb69a5117a5cc9d8170388845d4abb7f5a19b4c9198014a"
+  },
+  "class_cap": 65536,
+  "eligibility": "Allsixadmittedrecipesinthefrozenmenuorder;canonicalfirstoccurrenceglyphgaugeisprospectiveandlosslessunderfreenaming.Noansweraccuracyorreadabilityusedtoselectrecipes.",
+  "engineering_parent": {
+    "bytes": 44803,
+    "path": "results/paritydeck_1086_20261105/POWER_CP1086.json",
+    "sha256": "965673884324cf4f590f44e34cba75e6304d90a85dda81126459dd30e57388dc"
+  },
+  "exact_census_source": {
+    "bytes": 5281,
+    "path": "scripts/pd1086_census_solver.py",
+    "sha256": "c98247edd7df7009a3e8dbefadc0db6c7cfc5306bc80ff4502797fc7ffdde5db"
+  },
+  "eye": "Beforefreshplants,role-specificmodeisfrozen: samecircuit,publicrecipe,120secondcap,oneworker,seedandinputs. Eye/nullcensusescontinuetoblockemittedplaintextsundertheexistingexactenumerator. OnlyINFEASIBLEgivesanemptyfinitecensus/exclusion;capsremainUNKNOWN. A gate testsselectedplaintextrecovery,notproofthatallotherlegalplaintextshavebeenenumerated.",
+  "first_controls": {
+    "bytes": 30489,
+    "path": "results/paritydeck_1086_20261105/CONTROLS_FIRST1086.json",
+    "sha256": "7db0783f0830cc9c06c03c029c064e7765c49404e0dc6bec02f9355ec7891578"
+  },
+  "power": "Rerunthose2parentsand2nullswithfirstwitnessmode;parentsmustSAT,nullsmustCOMPLETEEMPTY. Exacttinyclass-setcensuscontrolsalreadyqualifytheunderlyingcircuit;checkfirstwitnessmembershipandfourfull-keytruths.",
+  "recipes": [
+    "TOPDECK",
+    "PORT7",
+    "PORT10",
+    "BANK1",
+    "BANK2",
+    "H27"
+  ],
+  "recovery": "Single exact feasibility solve. On SAT, emit and select first legal full plaintext/key, then finish. No uniqueness, global ranking or completed positive-class census is claimed. On INFEASIBLE return COMPLETEEMPTY. UNKNOWN fails. DefaultCPordering,seed1086000000andoneworkerunchanged.",
+  "selection": "FirstlegalCPwitness. Englishorder5scoreisreportonlyonthissinglecandidate;Finnishorder4pinned;A27v3reportonly. No sourcebook, crib, supplied naming, supplied class map or answer reaches search.",
+  "source": {
+    "bytes": 5324,
+    "path": "scripts/pd1086_first_solver.py",
+    "sha256": "a3a246a4d5f8675c4fa46a958ecba634062e962b2c4f70fa31084db6354ab162"
+  }
+}
