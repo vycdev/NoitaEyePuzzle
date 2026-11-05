@@ -1,15 +1,38 @@
 {
-  "historical_gate_positive_passes": 0,
-  "historical_ladder151_passes": 0,
+  "comparison_supplement": "status synonyms normalized; negative output presence compared independently from positive owner grade; no searches rerun",
+  "historical_gate_positive_passes": 3,
+  "historical_ladder151_passes": 5,
+  "historical_stream_schema_correction": "1031witness rows use w/q without type; summary uses hits. Both mapped explicitly on unchanged sealed streams.",
   "ladder151_passes": 6,
   "negative_outputs": 0,
+  "one_build_recovers_other_caps": [
+    "ladder_151_3",
+    "gate_positive3"
+  ],
   "recoveries": [
     {
       "group": "ladder151",
       "historical": {
-        "correct": 0,
-        "owner_pass": false,
-        "reencrypts": false,
+        "certificate": "EXACT",
+        "certificate_detail": {
+          "A": 27,
+          "certified": true,
+          "ciphertext_sha256": "8300a6123c61692c156752dd6cd3776a6ce7a70c47a55a6fd3c308973a9f21bc",
+          "correct": 1027,
+          "planted_key_sha256": "8f9d34c2a40331f5edd7a0eb224df5492a2cbe3bed8c97361bc270487b2d9fe9",
+          "planted_reencrypts": true,
+          "reason": "TRIVIAL_PLAINTEXT_CLASS",
+          "residual": [],
+          "selected_key_sha256": "8f9d34c2a40331f5edd7a0eb224df5492a2cbe3bed8c97361bc270487b2d9fe9",
+          "selected_reencrypts": true,
+          "status": "EXACT",
+          "total": 1027
+        },
+        "correct": 1027,
+        "crib_agrees": true,
+        "exact": true,
+        "owner_pass": true,
+        "reencrypts": true,
         "total": 1027
       },
       "historical_summary": {
@@ -126,7 +149,8 @@
       },
       "kind": "positive",
       "name": "ladder_151_0",
-      "one_succeeds_other_caps": true,
+      "one_succeeds_other_caps": false,
+      "per_input_recovery_agreement": true,
       "plant": 0,
       "rebuilt": {
         "certificate": "TRIVIAL_EXACT_CL",
@@ -138,8 +162,10 @@
         "total": 1027
       },
       "rebuilt_status": "KEY",
-      "same_key": false,
-      "same_owner_grade": false,
+      "same_key": true,
+      "same_output_presence": true,
+      "same_owner_grade": true,
+      "same_status_category": true,
       "summary": {
         "cap": 240,
         "evaluations": 4062864,
@@ -170,9 +196,26 @@
     {
       "group": "ladder151",
       "historical": {
-        "correct": 0,
-        "owner_pass": false,
-        "reencrypts": false,
+        "certificate": "EXACT",
+        "certificate_detail": {
+          "A": 27,
+          "certified": true,
+          "ciphertext_sha256": "d8274af1c2cb50727dbae38f2ab7463da91070ed58e7142e9093b27c0e428b60",
+          "correct": 1027,
+          "planted_key_sha256": "154cb3c67a8e81a993c4f41cd872b64b28c3a9ff5fcc6956a2c38276a37607ae",
+          "planted_reencrypts": true,
+          "reason": "TRIVIAL_PLAINTEXT_CLASS",
+          "residual": [],
+          "selected_key_sha256": "154cb3c67a8e81a993c4f41cd872b64b28c3a9ff5fcc6956a2c38276a37607ae",
+          "selected_reencrypts": true,
+          "status": "EXACT",
+          "total": 1027
+        },
+        "correct": 1027,
+        "crib_agrees": true,
+        "exact": true,
+        "owner_pass": true,
+        "reencrypts": true,
         "total": 1027
       },
       "historical_summary": {
@@ -289,7 +332,8 @@
       },
       "kind": "positive",
       "name": "ladder_151_1",
-      "one_succeeds_other_caps": true,
+      "one_succeeds_other_caps": false,
+      "per_input_recovery_agreement": true,
       "plant": 1,
       "rebuilt": {
         "certificate": "TRIVIAL_EXACT_CL",
@@ -301,8 +345,10 @@
         "total": 1027
       },
       "rebuilt_status": "KEY",
-      "same_key": false,
-      "same_owner_grade": false,
+      "same_key": true,
+      "same_output_presence": true,
+      "same_owner_grade": true,
+      "same_status_category": true,
       "summary": {
         "cap": 240,
         "evaluations": 462187,
@@ -333,9 +379,26 @@
     {
       "group": "ladder151",
       "historical": {
-        "correct": 0,
-        "owner_pass": false,
-        "reencrypts": false,
+        "certificate": "EXACT",
+        "certificate_detail": {
+          "A": 27,
+          "certified": true,
+          "ciphertext_sha256": "9d147694a480f7f3df54415a7ec99cfba31d36cdb57f6741506aedbc8c1b64a8",
+          "correct": 1027,
+          "planted_key_sha256": "e31cefd10ebf41c6f20527bee0e4e0e52cab749a9c4570aeee03d411ac67dfac",
+          "planted_reencrypts": true,
+          "reason": "TRIVIAL_PLAINTEXT_CLASS",
+          "residual": [],
+          "selected_key_sha256": "e31cefd10ebf41c6f20527bee0e4e0e52cab749a9c4570aeee03d411ac67dfac",
+          "selected_reencrypts": true,
+          "status": "EXACT",
+          "total": 1027
+        },
+        "correct": 1027,
+        "crib_agrees": true,
+        "exact": true,
+        "owner_pass": true,
+        "reencrypts": true,
         "total": 1027
       },
       "historical_summary": {
@@ -452,7 +515,8 @@
       },
       "kind": "positive",
       "name": "ladder_151_2",
-      "one_succeeds_other_caps": true,
+      "one_succeeds_other_caps": false,
+      "per_input_recovery_agreement": true,
       "plant": 2,
       "rebuilt": {
         "certificate": "TRIVIAL_EXACT_CL",
@@ -464,8 +528,10 @@
         "total": 1027
       },
       "rebuilt_status": "KEY",
-      "same_key": false,
-      "same_owner_grade": false,
+      "same_key": true,
+      "same_output_presence": true,
+      "same_owner_grade": true,
+      "same_status_category": true,
       "summary": {
         "cap": 240,
         "evaluations": 894672,
@@ -616,6 +682,7 @@
       "kind": "positive",
       "name": "ladder_151_3",
       "one_succeeds_other_caps": true,
+      "per_input_recovery_agreement": false,
       "plant": 3,
       "rebuilt": {
         "certificate": "TRIVIAL_EXACT_CL",
@@ -628,7 +695,9 @@
       },
       "rebuilt_status": "KEY",
       "same_key": false,
+      "same_output_presence": false,
       "same_owner_grade": false,
+      "same_status_category": false,
       "summary": {
         "cap": 240,
         "evaluations": 4322528,
@@ -659,9 +728,26 @@
     {
       "group": "ladder151",
       "historical": {
-        "correct": 0,
-        "owner_pass": false,
-        "reencrypts": false,
+        "certificate": "EXACT",
+        "certificate_detail": {
+          "A": 27,
+          "certified": true,
+          "ciphertext_sha256": "7fddf8f379abe4e10ea61d0e0b0f4687139253b968e65e8aa8cf4d103c0ca30e",
+          "correct": 1027,
+          "planted_key_sha256": "4e77b5742e7c63d87fbe6cb8ef5531bf4774ab065206d25d5541e915cf88f6d7",
+          "planted_reencrypts": true,
+          "reason": "TRIVIAL_PLAINTEXT_CLASS",
+          "residual": [],
+          "selected_key_sha256": "4e77b5742e7c63d87fbe6cb8ef5531bf4774ab065206d25d5541e915cf88f6d7",
+          "selected_reencrypts": true,
+          "status": "EXACT",
+          "total": 1027
+        },
+        "correct": 1027,
+        "crib_agrees": true,
+        "exact": true,
+        "owner_pass": true,
+        "reencrypts": true,
         "total": 1027
       },
       "historical_summary": {
@@ -778,7 +864,8 @@
       },
       "kind": "positive",
       "name": "ladder_151_4",
-      "one_succeeds_other_caps": true,
+      "one_succeeds_other_caps": false,
+      "per_input_recovery_agreement": true,
       "plant": 4,
       "rebuilt": {
         "certificate": "TRIVIAL_EXACT_CL",
@@ -790,8 +877,10 @@
         "total": 1027
       },
       "rebuilt_status": "KEY",
-      "same_key": false,
-      "same_owner_grade": false,
+      "same_key": true,
+      "same_output_presence": true,
+      "same_owner_grade": true,
+      "same_status_category": true,
       "summary": {
         "cap": 240,
         "evaluations": 24474226,
@@ -822,9 +911,26 @@
     {
       "group": "ladder151",
       "historical": {
-        "correct": 0,
-        "owner_pass": false,
-        "reencrypts": false,
+        "certificate": "EXACT",
+        "certificate_detail": {
+          "A": 27,
+          "certified": true,
+          "ciphertext_sha256": "a4452f86bb3d1ec89daff89925e5412684828941a0e8963e5ff556cea51a7bdc",
+          "correct": 1027,
+          "planted_key_sha256": "9d07735c55ed1987cef9ae9b443702d62f08dfbd2dc15c13fcaf5b2e67db22e1",
+          "planted_reencrypts": true,
+          "reason": "TRIVIAL_PLAINTEXT_CLASS",
+          "residual": [],
+          "selected_key_sha256": "9d07735c55ed1987cef9ae9b443702d62f08dfbd2dc15c13fcaf5b2e67db22e1",
+          "selected_reencrypts": true,
+          "status": "EXACT",
+          "total": 1027
+        },
+        "correct": 1027,
+        "crib_agrees": true,
+        "exact": true,
+        "owner_pass": true,
+        "reencrypts": true,
         "total": 1027
       },
       "historical_summary": {
@@ -941,7 +1047,8 @@
       },
       "kind": "positive",
       "name": "ladder_151_5",
-      "one_succeeds_other_caps": true,
+      "one_succeeds_other_caps": false,
+      "per_input_recovery_agreement": true,
       "plant": 5,
       "rebuilt": {
         "certificate": "TRIVIAL_EXACT_CL",
@@ -953,8 +1060,10 @@
         "total": 1027
       },
       "rebuilt_status": "KEY",
-      "same_key": false,
-      "same_owner_grade": false,
+      "same_key": true,
+      "same_output_presence": true,
+      "same_owner_grade": true,
+      "same_status_category": true,
       "summary": {
         "cap": 240,
         "evaluations": 74366,
@@ -1105,6 +1214,7 @@
       "kind": "positive",
       "name": "gate_positive0",
       "one_succeeds_other_caps": false,
+      "per_input_recovery_agreement": true,
       "plant": 0,
       "rebuilt": {
         "correct": 0,
@@ -1114,7 +1224,9 @@
       },
       "rebuilt_status": "UNRESOLVED",
       "same_key": false,
+      "same_output_presence": true,
       "same_owner_grade": true,
+      "same_status_category": true,
       "summary": {
         "cap": 300,
         "evaluations": 84520490,
@@ -1145,9 +1257,26 @@
     {
       "group": "gate1031",
       "historical": {
-        "correct": 0,
-        "owner_pass": false,
-        "reencrypts": false,
+        "certificate": "EXACT",
+        "certificate_detail": {
+          "A": 27,
+          "certified": true,
+          "ciphertext_sha256": "78b08c5eadfaf983786ee785b2dccbdef92a3645444578de25b2e7cb1e5aaa5c",
+          "correct": 1027,
+          "planted_key_sha256": "cfc4db6a108f1599ee3a09631899a8118612a3ae15fb0d035275d6ffcaf6d87b",
+          "planted_reencrypts": true,
+          "reason": "TRIVIAL_PLAINTEXT_CLASS",
+          "residual": [],
+          "selected_key_sha256": "cfc4db6a108f1599ee3a09631899a8118612a3ae15fb0d035275d6ffcaf6d87b",
+          "selected_reencrypts": true,
+          "status": "EXACT",
+          "total": 1027
+        },
+        "correct": 1027,
+        "crib_agrees": true,
+        "exact": true,
+        "owner_pass": true,
+        "reencrypts": true,
         "total": 1027
       },
       "historical_summary": {
@@ -1264,7 +1393,8 @@
       },
       "kind": "positive",
       "name": "gate_positive1",
-      "one_succeeds_other_caps": true,
+      "one_succeeds_other_caps": false,
+      "per_input_recovery_agreement": true,
       "plant": 1,
       "rebuilt": {
         "certificate": "TRIVIAL_EXACT_CL",
@@ -1276,8 +1406,10 @@
         "total": 1027
       },
       "rebuilt_status": "KEY",
-      "same_key": false,
-      "same_owner_grade": false,
+      "same_key": true,
+      "same_output_presence": true,
+      "same_owner_grade": true,
+      "same_status_category": true,
       "summary": {
         "cap": 300,
         "evaluations": 162178,
@@ -1308,9 +1440,26 @@
     {
       "group": "gate1031",
       "historical": {
-        "correct": 0,
-        "owner_pass": false,
-        "reencrypts": false,
+        "certificate": "EXACT",
+        "certificate_detail": {
+          "A": 27,
+          "certified": true,
+          "ciphertext_sha256": "74f3b7ffd810555af156adb35d37c66871ab2f806f418ccff4e0095b36c95d59",
+          "correct": 1027,
+          "planted_key_sha256": "df6a16f92cfb8423752efde4dab89281ae5b9ed7881559e6fbb724c2108a8ca5",
+          "planted_reencrypts": true,
+          "reason": "TRIVIAL_PLAINTEXT_CLASS",
+          "residual": [],
+          "selected_key_sha256": "df6a16f92cfb8423752efde4dab89281ae5b9ed7881559e6fbb724c2108a8ca5",
+          "selected_reencrypts": true,
+          "status": "EXACT",
+          "total": 1027
+        },
+        "correct": 1027,
+        "crib_agrees": true,
+        "exact": true,
+        "owner_pass": true,
+        "reencrypts": true,
         "total": 1027
       },
       "historical_summary": {
@@ -1427,7 +1576,8 @@
       },
       "kind": "positive",
       "name": "gate_positive2",
-      "one_succeeds_other_caps": true,
+      "one_succeeds_other_caps": false,
+      "per_input_recovery_agreement": true,
       "plant": 2,
       "rebuilt": {
         "certificate": "TRIVIAL_EXACT_CL",
@@ -1439,8 +1589,10 @@
         "total": 1027
       },
       "rebuilt_status": "KEY",
-      "same_key": false,
-      "same_owner_grade": false,
+      "same_key": true,
+      "same_output_presence": true,
+      "same_owner_grade": true,
+      "same_status_category": true,
       "summary": {
         "cap": 300,
         "evaluations": 7322844,
@@ -1471,9 +1623,26 @@
     {
       "group": "gate1031",
       "historical": {
-        "correct": 0,
-        "owner_pass": false,
-        "reencrypts": false,
+        "certificate": "EXACT",
+        "certificate_detail": {
+          "A": 27,
+          "certified": true,
+          "ciphertext_sha256": "4efda98997d376750d88fef6cc3a9b27e68af330c52fef87e15176695709202e",
+          "correct": 1027,
+          "planted_key_sha256": "34337d5e867e8ca15f0ab7232306bfdb5abff173fcfe5253f1062337b313e549",
+          "planted_reencrypts": true,
+          "reason": "TRIVIAL_PLAINTEXT_CLASS",
+          "residual": [],
+          "selected_key_sha256": "34337d5e867e8ca15f0ab7232306bfdb5abff173fcfe5253f1062337b313e549",
+          "selected_reencrypts": true,
+          "status": "EXACT",
+          "total": 1027
+        },
+        "correct": 1027,
+        "crib_agrees": true,
+        "exact": true,
+        "owner_pass": true,
+        "reencrypts": true,
         "total": 1027
       },
       "historical_summary": {
@@ -1590,7 +1759,8 @@
       },
       "kind": "positive",
       "name": "gate_positive3",
-      "one_succeeds_other_caps": false,
+      "one_succeeds_other_caps": true,
+      "per_input_recovery_agreement": false,
       "plant": 3,
       "rebuilt": {
         "correct": 0,
@@ -1600,7 +1770,9 @@
       },
       "rebuilt_status": "UNRESOLVED",
       "same_key": false,
-      "same_owner_grade": true,
+      "same_output_presence": false,
+      "same_owner_grade": false,
+      "same_status_category": false,
       "summary": {
         "cap": 300,
         "evaluations": 59000322,
@@ -1751,6 +1923,7 @@
       "kind": "wrong",
       "name": "gate_wrong0_0",
       "one_succeeds_other_caps": false,
+      "per_input_recovery_agreement": true,
       "plant": 0,
       "rebuilt": {
         "correct": 0,
@@ -1760,7 +1933,9 @@
       },
       "rebuilt_status": "EMPTY",
       "same_key": false,
+      "same_output_presence": true,
       "same_owner_grade": true,
+      "same_status_category": true,
       "summary": {
         "cap": 300,
         "evaluations": 0,
@@ -1911,6 +2086,7 @@
       "kind": "wrong",
       "name": "gate_wrong0_1",
       "one_succeeds_other_caps": false,
+      "per_input_recovery_agreement": true,
       "plant": 0,
       "rebuilt": {
         "correct": 0,
@@ -1920,7 +2096,9 @@
       },
       "rebuilt_status": "EMPTY",
       "same_key": false,
+      "same_output_presence": true,
       "same_owner_grade": true,
+      "same_status_category": true,
       "summary": {
         "cap": 300,
         "evaluations": 0,
@@ -2071,6 +2249,7 @@
       "kind": "null",
       "name": "gate_null0",
       "one_succeeds_other_caps": false,
+      "per_input_recovery_agreement": true,
       "plant": 0,
       "rebuilt": {
         "correct": 0,
@@ -2080,7 +2259,9 @@
       },
       "rebuilt_status": "EMPTY",
       "same_key": false,
+      "same_output_presence": true,
       "same_owner_grade": true,
+      "same_status_category": true,
       "summary": {
         "cap": 300,
         "evaluations": 0,
@@ -2231,6 +2412,7 @@
       "kind": "wrong",
       "name": "gate_wrong1_0",
       "one_succeeds_other_caps": false,
+      "per_input_recovery_agreement": true,
       "plant": 1,
       "rebuilt": {
         "correct": 0,
@@ -2240,7 +2422,9 @@
       },
       "rebuilt_status": "EMPTY",
       "same_key": false,
+      "same_output_presence": true,
       "same_owner_grade": true,
+      "same_status_category": true,
       "summary": {
         "cap": 300,
         "evaluations": 0,
@@ -2391,6 +2575,7 @@
       "kind": "wrong",
       "name": "gate_wrong1_1",
       "one_succeeds_other_caps": false,
+      "per_input_recovery_agreement": true,
       "plant": 1,
       "rebuilt": {
         "correct": 0,
@@ -2400,7 +2585,9 @@
       },
       "rebuilt_status": "EMPTY",
       "same_key": false,
+      "same_output_presence": true,
       "same_owner_grade": true,
+      "same_status_category": true,
       "summary": {
         "cap": 300,
         "evaluations": 0,
@@ -2551,6 +2738,7 @@
       "kind": "null",
       "name": "gate_null1",
       "one_succeeds_other_caps": false,
+      "per_input_recovery_agreement": true,
       "plant": 1,
       "rebuilt": {
         "correct": 0,
@@ -2560,7 +2748,9 @@
       },
       "rebuilt_status": "UNRESOLVED",
       "same_key": false,
+      "same_output_presence": true,
       "same_owner_grade": true,
+      "same_status_category": true,
       "summary": {
         "cap": 300,
         "evaluations": 131295853,
@@ -2711,6 +2901,7 @@
       "kind": "wrong",
       "name": "gate_wrong2_0",
       "one_succeeds_other_caps": false,
+      "per_input_recovery_agreement": true,
       "plant": 2,
       "rebuilt": {
         "correct": 0,
@@ -2720,7 +2911,9 @@
       },
       "rebuilt_status": "EMPTY",
       "same_key": false,
+      "same_output_presence": true,
       "same_owner_grade": true,
+      "same_status_category": true,
       "summary": {
         "cap": 300,
         "evaluations": 0,
@@ -2871,6 +3064,7 @@
       "kind": "wrong",
       "name": "gate_wrong2_1",
       "one_succeeds_other_caps": false,
+      "per_input_recovery_agreement": true,
       "plant": 2,
       "rebuilt": {
         "correct": 0,
@@ -2880,7 +3074,9 @@
       },
       "rebuilt_status": "EMPTY",
       "same_key": false,
+      "same_output_presence": true,
       "same_owner_grade": true,
+      "same_status_category": true,
       "summary": {
         "cap": 300,
         "evaluations": 0,
@@ -3031,6 +3227,7 @@
       "kind": "null",
       "name": "gate_null2",
       "one_succeeds_other_caps": false,
+      "per_input_recovery_agreement": true,
       "plant": 2,
       "rebuilt": {
         "correct": 0,
@@ -3040,7 +3237,9 @@
       },
       "rebuilt_status": "EMPTY",
       "same_key": false,
+      "same_output_presence": true,
       "same_owner_grade": true,
+      "same_status_category": true,
       "summary": {
         "cap": 300,
         "evaluations": 0,
@@ -3191,6 +3390,7 @@
       "kind": "wrong",
       "name": "gate_wrong3_0",
       "one_succeeds_other_caps": false,
+      "per_input_recovery_agreement": true,
       "plant": 3,
       "rebuilt": {
         "correct": 0,
@@ -3200,7 +3400,9 @@
       },
       "rebuilt_status": "EMPTY",
       "same_key": false,
+      "same_output_presence": true,
       "same_owner_grade": true,
+      "same_status_category": true,
       "summary": {
         "cap": 300,
         "evaluations": 0,
@@ -3351,6 +3553,7 @@
       "kind": "wrong",
       "name": "gate_wrong3_1",
       "one_succeeds_other_caps": false,
+      "per_input_recovery_agreement": true,
       "plant": 3,
       "rebuilt": {
         "correct": 0,
@@ -3360,7 +3563,9 @@
       },
       "rebuilt_status": "EMPTY",
       "same_key": false,
+      "same_output_presence": true,
       "same_owner_grade": true,
+      "same_status_category": true,
       "summary": {
         "cap": 300,
         "evaluations": 0,
@@ -3511,6 +3716,7 @@
       "kind": "null",
       "name": "gate_null3",
       "one_succeeds_other_caps": false,
+      "per_input_recovery_agreement": true,
       "plant": 3,
       "rebuilt": {
         "correct": 0,
@@ -3520,7 +3726,9 @@
       },
       "rebuilt_status": "UNRESOLVED",
       "same_key": false,
+      "same_output_presence": true,
       "same_owner_grade": true,
+      "same_status_category": true,
       "summary": {
         "cap": 300,
         "evaluations": 95496046,

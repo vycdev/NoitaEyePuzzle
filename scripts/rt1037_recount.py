@@ -64,6 +64,10 @@ pins=[]
 for item in read(R/'PINS1037.json')['files']:
     assert sha(item['path'])==item['sha256'],('historical pin changed',item['path'])
     pins.append(item)
+if (R/'PINS_SUPPLEMENT1037.json').exists():
+    for item in read(R/'PINS_SUPPLEMENT1037.json')['files']:
+        assert sha(item['path'])==item['sha256']
+        pins.append(item)
 historical_witnesses=0;historical_characters=0
 if (R/'REPLAY_OUTPUT_SEAL1037.json').exists():
     base=ROOT/'results/cl_ladder_1031_20261104'

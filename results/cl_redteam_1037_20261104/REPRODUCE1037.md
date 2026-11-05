@@ -1,0 +1,7 @@
+# Reproduction order
+
+Use Python3.12 at /Users/vycdev/eyeloop/venv/bin/python, clang++17, standard library only; all numerical libraries one thread. Historical synthetic packets and answers are read-only exact paths in lane2. Public sources are PG34916/38353/48197/75677 at https://www.gutenberg.org/cache/epub/ID/pgID.txt. No Eye command exists.
+
+The historical run order is rt1037_stage0.py; rt1037_controls.py; rt1037_exposed.py; rt1037_regrade_controls.py(schema correction on existing streams only); rt1037_audit_refresh.py(expanded committed metadata audit); rt1037_replay.py; rt1037_pre_gate.py(certificate controls and frozen gate); rt1037_replay_compare.py(historical w/q/hits mapping on sealed streams); rt1037_recount.py; rt1037_finish.py. Gate protocol/input checkpoints occur automatically before generation/solving. Scripts refuse to overwrite scientific streams. A new replication must declare a new result root/start/seeds rather than overwriting this sealed experiment. Current grader accepts numeric or historical string plaintext; initial failed representation receipt remains pinned.
+
+Run python scripts/check_artifact_budget.py on staged changes, git diff --check, and compile all owned Python source text for syntax. Do not build shared maps. Finish writes the generated manifest only after all scientific/audit workers stop; run it without redirecting its log into generated storage. GATE1037 and REPLAY1037 distinguish capped searches from empty results.
