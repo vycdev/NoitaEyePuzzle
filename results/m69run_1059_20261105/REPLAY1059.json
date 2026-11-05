@@ -1,0 +1,60 @@
+{
+  "bodies_reencrypted": 9,
+  "canonical_rule": "Only top-level measured seconds removed from each native call. Every other field, unknown field, counter, histogram and hit retained; sorted compact JSON UTF8. Two replays at identical short windows, historical hit-set comparison, independent physical codec and full table check. No fresh gate credit.",
+  "fault": {
+    "caught": true,
+    "kind": "wrong seed window excludes planted key",
+    "range": [
+      1966888446,
+      1966892542
+    ]
+  },
+  "plant_exact_characters": 1027,
+  "removed_timings": [
+    [
+      0.010244375007459894,
+      0.009966040990548208
+    ],
+    [
+      0.009874375013168901,
+      0.010366166010499
+    ]
+  ],
+  "rows": [
+    {
+      "canonical_equal": true,
+      "canonical_sha256": "29e4bdae98f315e256b3ff4f77a91151285e93234f68110e3f519f37faba955c",
+      "historical_hits_equal": true,
+      "hits": [
+        1966888445
+      ],
+      "name": "gate_08_0",
+      "range": [
+        1966886397,
+        1966890493
+      ],
+      "raw_sha256": [
+        "2b25c341d4184019e4ed72102a13f4c966b86a55f228cae3dfe8d73f2f72b329",
+        "1b60bc055b9c16b705103855ffd51ed3ebbc25b15586c09ce5380409c3b09fc4"
+      ],
+      "reencrypts_nine_bodies": true
+    },
+    {
+      "canonical_equal": true,
+      "canonical_sha256": "b178617a61cce8e1bd73b9f2e63704b712e3754dd7e403ac2160e96154c11748",
+      "historical_hits_equal": true,
+      "hits": [],
+      "name": "gate_08_0_null0",
+      "range": [
+        1966886397,
+        1966890493
+      ],
+      "raw_sha256": [
+        "64df7ebefdb0f670dc3f4eb52c3aeb3de320187ed209de00c7130a9b9eec9830",
+        "a61012d87833c8ba02ab4bab4f8201d25f3d2b70b407cd43dd4056d50888ae2b"
+      ],
+      "reencrypts_nine_bodies": false
+    }
+  ],
+  "status": "PASS"
+}
