@@ -53,6 +53,10 @@
   "parser_correction": "P1 witness has no text field. Initial control grader raised KeyError after output sealing; it now independently decodes the key, preserving all existing outputs and repeating no search. Four new/full-key controls subsequently pass.",
   "seed_separation": "all task RNG seeds1052xxxxxx; source/key/search streams distinct; source and key seeds never in solver input",
   "status": "PASS",
+  "temporary_directory_exception": {
+    "correction": "All Python workers set TMP/TEMP/TMPDIR and compiler/library caches inside this task generated directory before any child. Future standalone commands also use task-local TMPDIR. No persistent setting changed.",
+    "initial_standalone_compiles": "The standalone clang++ compile commands inherited macOS TMPDIR /var/folders/hm/mnf_m3g51_d_r70bwck_8pl40000gn/T/ rather than task-local generated/tmp. Compiler intermediate placement was not captured; a claim that every temporary write was task-local is therefore not made."
+  },
   "wrapper": {
     "bytes": 2943,
     "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/scripts/rt1052_run.py",
