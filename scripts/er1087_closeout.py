@@ -54,6 +54,9 @@ def main():
         '',
         'NEXT: Freeze a score-appropriate synthetic engineering admission test for interval top-K selection, then qualify it on joined-prose BRAID/TRIAD controls before any fresh recovery pilot.'
     ]))
+    text=text.replace('Lane 1 bulk is read-only; no lane 1 parity-deck path, lane 3 queue path or long-job clone is opened.','Lane 1 bulk is read-only; lane 1 and lane 3 task paths are not written, and the long-job clone is not accessed.').replace('protected result alias, historical answer,','protected result alias, historical Eye answer,')
+    next_line=next(line for line in text.splitlines() if line.startswith('NEXT:'))
+    text=text.replace(next_line+'\n','').rstrip()+'\n\n'+next_line+'\n'
     p.write_text(text)
     lines=['# Step 1087 Tier 1 handoff','',
         'The independent rebuild reports each named frozen graph-census replay separately and checks its synthetic and Eye-parent block certificates; any capped class-set comparison remains unresolved. The interval engineering outcomes grant no fresh Eye authorization in this run, and no readable Eye text appeared.','',
