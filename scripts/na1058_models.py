@@ -39,8 +39,13 @@ def initial(name,key):
     # One paid reset field; all states stay in the indicated fixed group.
     q=key[3]
     if name in IDS[:5]:return affine(1,q)
-    n=42 if name=='S3C7C41' else 78
-    return tuple((x+q)%n if x<n else n+(x-n+q)%(83-n) for x in range(83))
+    blocks=7 if name=='S3C7C41' else 13
+    n=6*blocks;out=[]
+    for x in range(83):
+        if x>=n:out.append(n+(x-n+q)%(83-n));continue
+        block,site=divmod(x,6);i,j=divmod(site,2)
+        out.append(6*((block+q)%blocks)+2*((i+(-1)**j*(q%3))%3)+(j+q)%2)
+    return tuple(out)
 def encode(name,key,rows):
     out=[]
     for row in rows:
