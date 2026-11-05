@@ -27,6 +27,7 @@ def namespaces():
  ens=dict(eye.__dict__);ens.update(R=R,G=RG,solve=lambda m,ct,label,**kw:census.solve(m,ct,'raw_'+label,**kw),RAW_R=RR)
  nodes=[n for n in ast.parse((ROOT/'scripts/pd1086_eye.py').read_text()).body if isinstance(n,ast.FunctionDef)and n.name in ['load_eye','eye','readout']]
  text=ast.unparse(ast.Module(body=nodes,type_ignores=[])).replace("gate = R / f'{name}_gate_GRADE1086.json'", "gate = RAW_R / f'{name}_gate_GRADE1086.json'").replace("pin(R / 'RECOVERY_FREEZE1086.json')", "pin(RAW_R / 'RECOVERY_FREEZE1086.json')")
+ assert "gate = RAW_R /"in text,'Raw gate path must be bound before any input access'
  exec(compile(text,'prospectively_frozen_raw_eye_roles','exec'),ens);return ns,ens
 
 def merge_journal():
@@ -71,6 +72,8 @@ def go():
   RG.mkdir(parents=True,exist_ok=True);subprocess.run(['clang++','-O3','-std=c++17',str(ROOT/'scripts/fs1076_score.cpp'),'-o',str(RG/'score')],check=True)
  for phase in ['pilot','gate']:
   if phase=='gate'and not read(RR/'BANK1_pilot_GRADE1086.json')['passed']:break
+  if phase=='gate'and clock('raw_gate_budget_check')+13*120+1200>12600:
+   write(RR/'STATUS1086.json',dict(status='GATE_NOT_STARTED_TASK_TIME_LIMIT'));break
   for step in ['prepare','run','grade']:subprocess.run([PY,str(ROOT/'scripts/pd1086_raw_arm.py'),step,phase],check=True)
  if(RR/'BANK1_gate_GRADE1086.json').exists()and read(RR/'BANK1_gate_GRADE1086.json')['passed']:
   subprocess.run([PY,str(ROOT/'scripts/pd1086_raw_arm.py'),'eye'],check=True)
