@@ -1,11 +1,15 @@
 {
-  "awake_seconds": 590.287015,
-  "closeout_reserved_seconds": 1200,
-  "conservative_machine_seconds": 590.287015,
-  "rule": "Every elapsed second plus half of all parallel-call wall durations, including administration and Git.",
-  "second_worker_overlap_upper_seconds": 0,
-  "stage": "reach_forecast",
-  "threads_per_worker": 1,
-  "utc": "2026-11-05T08:03:40.287258+00:00",
-  "workers": 2
+  "awake_seconds": 1717.097593,
+  "conservative_machine_seconds": 3336.9389985840253,
+  "final_numerical_work_complete": true,
+  "future_git_admin_allowance_seconds": 300,
+  "machine_accounted_so_far_seconds": 3036.9389985840253,
+  "numerical_threads_per_worker": 1,
+  "parallel_search_second_worker_overlap_upper_seconds": 961.8306365840253,
+  "preparation_second_worker_overlap_upper_seconds": 358.010769,
+  "reserved_closeout_seconds": 1200,
+  "rule": "Every elapsed second plus whole initial preparation interval as an upper bound on initial second-worker overlap, plus half all parallel search-call durations. Includes administrative, source/network, compile, controls, failed setup, waits, recount and Git.",
+  "stage": "final_before_git",
+  "utc": "2026-11-05T08:22:27.097593+00:00",
+  "workers_at_most": 2
 }

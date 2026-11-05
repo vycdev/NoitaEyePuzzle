@@ -1,0 +1,82 @@
+{
+  "Eye_input_read_or_hash": false,
+  "no_unknown_key_or_gate_credit": true,
+  "reason": "Each rule fails frozen supplied-key k8 reachability requirement >=3/4. Later stages are not admitted, rather than incomplete or failed unseen cohorts.",
+  "request_draft": false,
+  "rules": {
+    "L1": {
+      "by_k": {
+        "16": {
+          "exact": 0,
+          "owner": 0,
+          "total": 4
+        },
+        "2": {
+          "exact": 1,
+          "owner": 1,
+          "total": 4
+        },
+        "4": {
+          "exact": 1,
+          "owner": 1,
+          "total": 4
+        },
+        "8": {
+          "exact": 0,
+          "owner": 0,
+          "total": 4
+        }
+      },
+      "exact": 2,
+      "null_keys": 0,
+      "nulls": 0,
+      "owner": 2,
+      "passed": false,
+      "positives": 16,
+      "verdict": "MOVES_WEAK"
+    },
+    "T1": {
+      "by_k": {
+        "16": {
+          "exact": 0,
+          "owner": 0,
+          "total": 4
+        },
+        "2": {
+          "exact": 2,
+          "owner": 2,
+          "total": 4
+        },
+        "4": {
+          "exact": 1,
+          "owner": 1,
+          "total": 4
+        },
+        "8": {
+          "exact": 0,
+          "owner": 0,
+          "total": 4
+        }
+      },
+      "exact": 3,
+      "null_keys": 0,
+      "nulls": 0,
+      "owner": 3,
+      "passed": false,
+      "positives": 16,
+      "verdict": "MOVES_WEAK"
+    }
+  },
+  "stage_calls": {
+    "Eye": 0,
+    "Eye_parent_null": 0,
+    "R0": 0,
+    "R48": 0,
+    "gate": 0,
+    "gate_null": 0,
+    "reach": 32,
+    "sanity": 0
+  },
+  "status": "COMPLETE_CONDITIONAL_STOP_MOVES_WEAK",
+  "workers_finished": true
+}
