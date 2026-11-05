@@ -32,6 +32,8 @@ def recount():
  for row in pilot['grades']:
   c=row['case'];p=read(c['packet']['path']);out=list(map(json.loads,Path(row['call']['output']['path']).read_text().splitlines()));hs=[h for h in out if 'w'in h]
   if c['kind']=='positive':
+   roots=next(h['portfolio_roots']for h in out if h.get('root_record'));assert len(roots)==1 and roots[0]['id']==c['true_keyword']and out[-1]['words']==1,('TRUE_KEYWORD_RETENTION',c['name'])
+   if hs:assert out[-1]['seconds']<=p['cap'],('POSITIVE_WITNESS_OUTSIDE_FROZEN_BUDGET',c['name'])
    assert sha(c['answer']['path'])==c['answer']['sha256'];ans=read(c['answer']['path']);ans['text']=ans.get('text',ans.get('source',{}).get('plaintext'));assert enc(ans['text'],ans['w'],ans['q'],p['n'],p['a'])==p['ct'];assert all(t[:len(k)]==k for t,k in zip(ans['text'],p['cr']));assert grade(p,hs[0]if hs else None,ans)==row['grade']
   else:assert len(hs)==row['grade']['emissions']
  # Verify the actual synthetic null values again, independent of saved flags.

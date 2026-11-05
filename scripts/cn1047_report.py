@@ -13,9 +13,9 @@ def main():
 ## Daily summary — November 5, 2026, step 1047
 
 We tested two stronger ways to assign names to the cards in invented puzzle messages while supplying the correct short keyword.
-The original search recovered {t['1031']['owner_passes']} of six test texts, replica exchange recovered {t['A']['owner_passes']}, and the guided beam recovered {t['B']['owner_passes']} under the same five-minute positive budgets.
+The original search recovered {t['1031']['owner_passes']} of six test texts, the method sharing progress among several searches recovered {t['A']['owner_passes']}, and the method keeping promising partial answers recovered {t['B']['owner_passes']} under the same five-minute positive budgets.
 On the four texts with only sixteen opening letters in each of two messages, the three searches recovered {t['1031']['short32_passes']}, {t['A']['short32_passes']}, and {t['B']['short32_passes']} texts respectively.
-Neither new method met the required improvement, so the full keyword search, fresh recovery test and puzzle decode request were stopped.
+Neither new method met all of the required recovery checks, so the full keyword search, fresh recovery test and puzzle decode request were stopped.
 No readable puzzle text appeared, and the next useful test is to measure how many additional correct card names make these invented-message searches work.
 <!-- END_DAILY_STEP1047 -->
 
@@ -47,7 +47,7 @@ Readable text appears only in synthetic controls or planted cases. **NAMING_NO_G
 |Arm|Owner-rule recoveries|Exact|Short32|Gain over1031|Structural-null emissions|
 |---|---:|---:|---:|---:|---:|
 '''+''.join(f"|{a}|{t[a]['owner_passes']}/6|{t[a]['exact']}/6|{t[a]['short32_passes']}/4|{t[a].get('gain_over_1031',0):+d}|{t[a]['null_emissions']}/4|\n"for a in('1031','A','B'))+'''
-The six positive cases each receive a 300-second cap under all three arms, with identical seed by case. The two structural nulls per alphabet each receive the separately frozen 30-second cap. All thirty output streams are sealed before answer-based grading; exposed answers provide procedural separation only, not independent-human or OS blinding. Every actual complete candidate is independently decoded and re-encrypted. Residual alternatives count only with two legal complete CL keys producing exactly the same full ciphertext and at least 98% character agreement. Exact answers have trivial residual certificates.
+The six positive cases each receive a 300-second cap under all three arms, with identical seed by case. The two structural nulls per alphabet each receive the separately frozen 30-second cap. These conditioned nulls preserve the frozen structures and carry no mixing guarantee. All thirty output streams are sealed before answer-based grading; exposed answers provide procedural separation only, not independent-human or OS blinding. A separate pre-seal check reads only the exposed answer schemas and confirms numeric letter lists; it changes no grader or search. Every actual complete candidate is independently decoded and re-encrypted, and the recount requires positive witnesses to finish within the frozen budget. Capped beam searches can overrun the nominal cap slightly while finishing a batch; their no-output results remain failures and UNKNOWN for exclusion. Residual alternatives count only with two legal complete CL keys producing exactly the same full ciphertext and at least 98% character agreement. Exact answers have trivial residual certificates.
 
 Depth is the total physically decoded prefix length in the best scored state, **not recovered-character accuracy**. Forced/free names describe the supplied-keyword root before search, not a claim that free names are incorrect. A complete permutation assigns all names even when its suffix fails physically. The beam's selected partial-state name count and last improvement times, exchange rates, expansion/pruning counts and progress traces remain in authenticated streams.
 
