@@ -112,3 +112,29 @@ def cohort(co):
    scores={tuple(map(tuple,v['text'])):score(v)for v in o['witnesses']};ts=scores[tuple(map(tuple,tr))];rank=1+sum(v>ts for v in scores.values())
   residual=[dict(body=i,offset=j,truth=x,selected=y)for i,(r,s)in enumerate(zip(tr,w['text']))for j,(x,y)in enumerate(zip(r,s))if x!=y]if w else[];rows.append(dict(i=c['i'],correct=correct,success=cert and correct>=.98*sum(L)and(not unique or correct==sum(L)),complete=complete,classes=len(texts)if complete else None,saved_classes=len(texts),true_class_present=present,true_class_rank=rank,residuals_certified=cert,residuals=residual if cert else[],null_silent=nu['status']=='COMPLETE'and not nu['witnesses'],null_witnesses=len(nu['witnesses']),seconds=pc['call']['seconds']))
  success=sum(v['success']for v in rows);result=dict(machine='MEM2',cohort=co,successes=success,passed=success>=3 and all(v['null_silent']for v in rows),rows=rows);write(R/f'MEM2_{co}_GRADE1081.json',result);checkpoint(f'MEM2 {co} owner grade{success}/4');return result
+
+def eye():
+ from st1081_eye import load_eye
+ clock('stage3_eye_before');gp=R/'MEM2_gate_GRADE1081.json';pushed(gp);assert read(gp)['passed'];assert not(R/'MEM2_EYE_ACCESS1081.json').exists();price=read(R/'MEM2_IMPLEMENTATION1081.json')['price']
+ if price['status']!='COMPLETE'or price['seconds']>=1800:
+  write(R/'REQUEST_DRAFT_1081_READY_MEM2.json',dict(submitted=False,price=price));checkpoint('MEM2 unsubmitted expensive request draft');return
+ write(R/'MEM2_EYE_FREEZE1081.json',dict(before_packet_access=True,gate=pin(gp),price=price,cap_seconds=120,storage_cap=4096,runs=1,packet_sha256=PACKET_SHA));checkpoint('freeze single authorized memory Eye census');ct,ap=load_eye();write(R/'MEM2_EYE_ACCESS1081.json',dict(status='STARTED',runs=0,**ap));ns=[]
+ for i in range(4):
+  child,cert=null(ct,1081590000+i);obj,call=msolve(child,f'MEM2_eye_null{i}');cp=R/f'MEM2_EYE_NULLCERT{i}_1081.json';cert['whole_memory_family_empty_exhaustion']=call if obj['status']=='COMPLETE'and not obj['witnesses']else None;write(cp,cert);ns.append(dict(call=call,certificate=pin(cp)))
+ write(R/'MEM2_EYE_NULL_SEAL1081.json',dict(nulls=ns,before_parent=True));checkpoint('seal four memory Eye-parent nulls')
+ if any(v['call']['status']!='COMPLETE'or v['call']['witnesses']for v in ns):
+  write(R/'MEM2_EYE1081.json',dict(verdict='PARENT_BLOCKED_BY_NULLS',eye_keys=None,eye_seconds=None));return
+ obj,call=msolve(ct,'MEM2_eye_parent');seal=R/'MEM2_EYE_KEY_SEAL1081.json';write(seal,dict(call=call,sealed_before_text_review=True));checkpoint('seal sole memory Eye key set');pushed(seal)
+ from st1081_readability import features,model
+ review=[]
+ for w in obj['witnesses']:
+  assert forward(w['key'],w['text'],w['naming'])==ct;rs=[''.join(ALPH[a]for a in r)for r in w['text']];card=features(w['text']);words=' '.join(rs).split();review.append(dict(witness=w,text=rs,card=card,word_review=dict(words=len(words),known_training_words=sum(z in model()['counts']for z in words))));print('MEM2 LEGAL EYE CLASS\n'+'\n'.join(rs),flush=True)
+ rp=G/'outputs/MEM2_eye_review.json';write(rp,dict(classes=review));result=dict(verdict='UNRESOLVED_EYE'if obj['status']!='COMPLETE'else'EYE_EMPTY'if not review else'LEGAL_TEXT',eye_keys=len(review)if obj['status']=='COMPLETE'else None,eye_seconds=call['seconds'],call=call,review=pin(rp),readable_v3=sum(v['card']['accepted_v3']for v in review));write(R/'MEM2_EYE1081.json',result);write(R/'MEM2_EYE_ACCESS1081.json',dict(status='COMPLETE',runs=1,**ap));checkpoint(f'MEM2 Eye result {result["verdict"]}')
+
+def main():
+ clock('stage3_start');assert not(G/'STAGE2_RUNNING').exists(),'Stage3skipped whileStage2running';freeze();p=cohort('pilot')
+ if p['passed']:
+  g=cohort('gate')
+  if g['passed']:eye()
+ clock('stage3_complete');checkpoint('two-symbol-memory stage complete')
+if __name__=='__main__':main()
