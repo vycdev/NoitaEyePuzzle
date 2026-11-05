@@ -1,0 +1,1549 @@
+{
+  "models": [
+    {
+      "engineering_facts": {
+        "doubles": 0,
+        "forks": 36,
+        "labels": 83,
+        "lengths": true,
+        "mask49": true,
+        "max_count": 26,
+        "pass": false,
+        "pearson": 199.41187925998054
+      },
+      "faults": {
+        "framing": {
+          "a": 27,
+          "binary": {
+            "bytes": 56472,
+            "path": "generated/fn1074/deferred",
+            "sha256": "e0ed3ee377d57ccef8285528a7c0b0ea02c966ea00c7114e89aa21ecf13c8594"
+          },
+          "cap": 120,
+          "domain": 558092,
+          "input": {
+            "bytes": 3005,
+            "path": "generated/fn1074/inputs/call_deferred_wrong_frame_BITRANK.txt",
+            "sha256": "fa265520ecc98a49e32ba1f0548552ced203879ae088a02ed32866457bbfa1ec"
+          },
+          "interval": [
+            0,
+            558092
+          ],
+          "kind": "deferred",
+          "label": "deferred_wrong_frame_BITRANK",
+          "model": "BITRANK",
+          "n": 83,
+          "output": {
+            "bytes": 133,
+            "path": "generated/fn1074/outputs/call_deferred_wrong_frame_BITRANK.json",
+            "sha256": "b2da3c93737b9af24d141ad9a5acbb41c8f6211ccf533772e3d4bf027ad81f3b"
+          },
+          "seconds": 0.0027077500126324594,
+          "solutions": 0,
+          "status": "STRUCTURE_REJECTED",
+          "visits": 0
+        },
+        "opening": {
+          "a": 27,
+          "binary": {
+            "bytes": 56472,
+            "path": "generated/fn1074/deferred",
+            "sha256": "e0ed3ee377d57ccef8285528a7c0b0ea02c966ea00c7114e89aa21ecf13c8594"
+          },
+          "cap": 120,
+          "domain": 558092,
+          "input": {
+            "bytes": 3007,
+            "path": "generated/fn1074/inputs/call_deferred_wrong_open_BITRANK.txt",
+            "sha256": "66784cba554ce336f831f0cef718e6e8e717f00ee7f88dcf527f09650e49333f"
+          },
+          "interval": [
+            0,
+            558092
+          ],
+          "kind": "deferred",
+          "label": "deferred_wrong_open_BITRANK",
+          "model": "BITRANK",
+          "n": 83,
+          "output": {
+            "bytes": 133,
+            "path": "generated/fn1074/outputs/call_deferred_wrong_open_BITRANK.json",
+            "sha256": "b2da3c93737b9af24d141ad9a5acbb41c8f6211ccf533772e3d4bf027ad81f3b"
+          },
+          "seconds": 0.0021943750034552068,
+          "solutions": 0,
+          "status": "STRUCTURE_REJECTED",
+          "visits": 0
+        },
+        "wrong_clock": "Independent literal decode rejects u+1"
+      },
+      "full_key": [
+        56,
+        26,
+        46
+      ],
+      "full_size_roundtrip_characters": 1027,
+      "model": "BITRANK",
+      "price": {
+        "a": 27,
+        "binary": {
+          "bytes": 56472,
+          "path": "generated/fn1074/deferred",
+          "sha256": "e0ed3ee377d57ccef8285528a7c0b0ea02c966ea00c7114e89aa21ecf13c8594"
+        },
+        "cap": 120,
+        "domain": 558092,
+        "input": {
+          "bytes": 3007,
+          "path": "generated/fn1074/inputs/call_deferred_price_BITRANK.txt",
+          "sha256": "04297440de61056f24a2e0ae1f2bda0ebf28241335afa03f46fd872b76de7fa5"
+        },
+        "interval": [
+          0,
+          558092
+        ],
+        "kind": "deferred",
+        "label": "deferred_price_BITRANK",
+        "model": "BITRANK",
+        "n": 83,
+        "output": {
+          "bytes": 11981,
+          "path": "generated/fn1074/outputs/call_deferred_price_BITRANK.json",
+          "sha256": "ab7a0d1e7d24518e56ff99c6a68940291d9c7beeb8f9027cff248df1737713ca"
+        },
+        "seconds": 0.07248441598494537,
+        "solutions": 44,
+        "status": "COMPLETE",
+        "visits": 558092
+      },
+      "status": "PASS",
+      "tiny": [
+        {
+          "call": {
+            "a": 3,
+            "binary": {
+              "bytes": 56472,
+              "path": "generated/fn1074/deferred",
+              "sha256": "e0ed3ee377d57ccef8285528a7c0b0ea02c966ea00c7114e89aa21ecf13c8594"
+            },
+            "cap": 120,
+            "domain": 252,
+            "input": {
+              "bytes": 56,
+              "path": "generated/fn1074/inputs/call_deferred_tiny_BITRANK_0.txt",
+              "sha256": "f3e191f74b3bd66c4ddf774e7e86075d0d2aca2f101201ebe4e315eee7e89a43"
+            },
+            "interval": [
+              0,
+              252
+            ],
+            "kind": "deferred",
+            "label": "deferred_tiny_BITRANK_0",
+            "model": "BITRANK",
+            "n": 7,
+            "output": {
+              "bytes": 519,
+              "path": "generated/fn1074/outputs/call_deferred_tiny_BITRANK_0.json",
+              "sha256": "4af1d274dfd994037f1a4a3c8c67ac169136fcbc0e6ce95cd9325b322915ebea"
+            },
+            "seconds": 0.4838069579855073,
+            "solutions": 4,
+            "status": "COMPLETE",
+            "visits": 252
+          },
+          "full_key_domain": 252,
+          "oracle_keys": 4
+        },
+        {
+          "call": {
+            "a": 3,
+            "binary": {
+              "bytes": 56472,
+              "path": "generated/fn1074/deferred",
+              "sha256": "e0ed3ee377d57ccef8285528a7c0b0ea02c966ea00c7114e89aa21ecf13c8594"
+            },
+            "cap": 120,
+            "domain": 252,
+            "input": {
+              "bytes": 56,
+              "path": "generated/fn1074/inputs/call_deferred_tiny_BITRANK_1.txt",
+              "sha256": "8988026e3b78ba604534305eb5bfa09d6384225d359b14887fb0b838fcc51edb"
+            },
+            "interval": [
+              0,
+              252
+            ],
+            "kind": "deferred",
+            "label": "deferred_tiny_BITRANK_1",
+            "model": "BITRANK",
+            "n": 7,
+            "output": {
+              "bytes": 594,
+              "path": "generated/fn1074/outputs/call_deferred_tiny_BITRANK_1.json",
+              "sha256": "fabc15c6519c5aa3bc70fe1c303ab084b5a27978a24f02eef7529e2562992eca"
+            },
+            "seconds": 0.012857916997745633,
+            "solutions": 6,
+            "status": "COMPLETE",
+            "visits": 252
+          },
+          "full_key_domain": 252,
+          "oracle_keys": 6
+        }
+      ]
+    },
+    {
+      "engineering_facts": {
+        "doubles": 0,
+        "forks": 36,
+        "labels": 83,
+        "lengths": true,
+        "mask49": true,
+        "max_count": 27,
+        "pass": true,
+        "pearson": 132.1713729308666
+      },
+      "faults": {
+        "framing": {
+          "a": 27,
+          "binary": {
+            "bytes": 56472,
+            "path": "generated/fn1074/deferred",
+            "sha256": "e0ed3ee377d57ccef8285528a7c0b0ea02c966ea00c7114e89aa21ecf13c8594"
+          },
+          "cap": 120,
+          "domain": 571787,
+          "input": {
+            "bytes": 2993,
+            "path": "generated/fn1074/inputs/call_deferred_wrong_frame_BEATTY.txt",
+            "sha256": "a616b17de09894d24dafe1d05f681e6020198b683915b7d69f319630c8ec8576"
+          },
+          "interval": [
+            0,
+            571787
+          ],
+          "kind": "deferred",
+          "label": "deferred_wrong_frame_BEATTY",
+          "model": "BEATTY",
+          "n": 83,
+          "output": {
+            "bytes": 133,
+            "path": "generated/fn1074/outputs/call_deferred_wrong_frame_BEATTY.json",
+            "sha256": "0fda60f2b994218ea9abd74e9d07c4764617ede412e7b6c9fcc948d0e3649e0d"
+          },
+          "seconds": 0.0018590410181786865,
+          "solutions": 0,
+          "status": "STRUCTURE_REJECTED",
+          "visits": 0
+        },
+        "opening": {
+          "a": 27,
+          "binary": {
+            "bytes": 56472,
+            "path": "generated/fn1074/deferred",
+            "sha256": "e0ed3ee377d57ccef8285528a7c0b0ea02c966ea00c7114e89aa21ecf13c8594"
+          },
+          "cap": 120,
+          "domain": 571787,
+          "input": {
+            "bytes": 2996,
+            "path": "generated/fn1074/inputs/call_deferred_wrong_open_BEATTY.txt",
+            "sha256": "c7c18884e7681e02dca3a2d054e277d6d6dce671c13777bf36c3254070171be6"
+          },
+          "interval": [
+            0,
+            571787
+          ],
+          "kind": "deferred",
+          "label": "deferred_wrong_open_BEATTY",
+          "model": "BEATTY",
+          "n": 83,
+          "output": {
+            "bytes": 133,
+            "path": "generated/fn1074/outputs/call_deferred_wrong_open_BEATTY.json",
+            "sha256": "0fda60f2b994218ea9abd74e9d07c4764617ede412e7b6c9fcc948d0e3649e0d"
+          },
+          "seconds": 0.0027119579899590462,
+          "solutions": 0,
+          "status": "STRUCTURE_REJECTED",
+          "visits": 0
+        },
+        "wrong_clock": "Independent literal decode rejects u+1"
+      },
+      "full_key": [
+        50,
+        50,
+        54
+      ],
+      "full_size_roundtrip_characters": 1027,
+      "model": "BEATTY",
+      "price": {
+        "a": 27,
+        "binary": {
+          "bytes": 56472,
+          "path": "generated/fn1074/deferred",
+          "sha256": "e0ed3ee377d57ccef8285528a7c0b0ea02c966ea00c7114e89aa21ecf13c8594"
+        },
+        "cap": 120,
+        "domain": 571787,
+        "input": {
+          "bytes": 2996,
+          "path": "generated/fn1074/inputs/call_deferred_price_BEATTY.txt",
+          "sha256": "bc1d43fbeb0674796a8affea81f542a2cc4fef19737610665d46fbac21443196"
+        },
+        "interval": [
+          0,
+          571787
+        ],
+        "kind": "deferred",
+        "label": "deferred_price_BEATTY",
+        "model": "BEATTY",
+        "n": 83,
+        "output": {
+          "bytes": 13558,
+          "path": "generated/fn1074/outputs/call_deferred_price_BEATTY.json",
+          "sha256": "163e38cd29d28e5c47b422e0dd05af29113adb835466f03dbcc7380880774348"
+        },
+        "seconds": 0.17577224998967722,
+        "solutions": 82,
+        "status": "COMPLETE",
+        "visits": 571787
+      },
+      "status": "PASS",
+      "tiny": [
+        {
+          "call": {
+            "a": 3,
+            "binary": {
+              "bytes": 56472,
+              "path": "generated/fn1074/deferred",
+              "sha256": "e0ed3ee377d57ccef8285528a7c0b0ea02c966ea00c7114e89aa21ecf13c8594"
+            },
+            "cap": 120,
+            "domain": 343,
+            "input": {
+              "bytes": 56,
+              "path": "generated/fn1074/inputs/call_deferred_tiny_BEATTY_0.txt",
+              "sha256": "8b457cb977f57d170f094f26d4af4226ed0361be90262bfedd23f566e24c5852"
+            },
+            "interval": [
+              0,
+              343
+            ],
+            "kind": "deferred",
+            "label": "deferred_tiny_BEATTY_0",
+            "model": "BEATTY",
+            "n": 7,
+            "output": {
+              "bytes": 558,
+              "path": "generated/fn1074/outputs/call_deferred_tiny_BEATTY_0.json",
+              "sha256": "a1a831efeb1f27ab93c4667d815994f34caf4b40659794edcfbd9e64aeb76aff"
+            },
+            "seconds": 0.02003183402121067,
+            "solutions": 5,
+            "status": "COMPLETE",
+            "visits": 343
+          },
+          "full_key_domain": 343,
+          "oracle_keys": 5
+        },
+        {
+          "call": {
+            "a": 3,
+            "binary": {
+              "bytes": 56472,
+              "path": "generated/fn1074/deferred",
+              "sha256": "e0ed3ee377d57ccef8285528a7c0b0ea02c966ea00c7114e89aa21ecf13c8594"
+            },
+            "cap": 120,
+            "domain": 343,
+            "input": {
+              "bytes": 56,
+              "path": "generated/fn1074/inputs/call_deferred_tiny_BEATTY_1.txt",
+              "sha256": "1c7b99d4c85aa30220f27eee66e27a843e22beff6dc6befc364af380dd25cfcc"
+            },
+            "interval": [
+              0,
+              343
+            ],
+            "kind": "deferred",
+            "label": "deferred_tiny_BEATTY_1",
+            "model": "BEATTY",
+            "n": 7,
+            "output": {
+              "bytes": 599,
+              "path": "generated/fn1074/outputs/call_deferred_tiny_BEATTY_1.json",
+              "sha256": "e9e20aac1bb881281342c994a5ecfb79f9892a7db8ba7ae9b9f3aae017946250"
+            },
+            "seconds": 0.031822541990550235,
+            "solutions": 6,
+            "status": "COMPLETE",
+            "visits": 343
+          },
+          "full_key_domain": 343,
+          "oracle_keys": 6
+        }
+      ]
+    },
+    {
+      "engineering_facts": {
+        "doubles": 0,
+        "forks": 36,
+        "labels": 83,
+        "lengths": true,
+        "mask49": true,
+        "max_count": 23,
+        "pass": true,
+        "pearson": 112.9367088607595
+      },
+      "faults": {
+        "framing": {
+          "a": 27,
+          "binary": {
+            "bytes": 56472,
+            "path": "generated/fn1074/deferred",
+            "sha256": "e0ed3ee377d57ccef8285528a7c0b0ea02c966ea00c7114e89aa21ecf13c8594"
+          },
+          "cap": 120,
+          "domain": 558092,
+          "input": {
+            "bytes": 2988,
+            "path": "generated/fn1074/inputs/call_deferred_wrong_frame_RUNFLIP.txt",
+            "sha256": "f2875c56ed9d7dec708e70684e5c33457eebd2de7fbd2ee85acef6d24f75af1f"
+          },
+          "interval": [
+            0,
+            558092
+          ],
+          "kind": "deferred",
+          "label": "deferred_wrong_frame_RUNFLIP",
+          "model": "RUNFLIP",
+          "n": 83,
+          "output": {
+            "bytes": 133,
+            "path": "generated/fn1074/outputs/call_deferred_wrong_frame_RUNFLIP.json",
+            "sha256": "b2da3c93737b9af24d141ad9a5acbb41c8f6211ccf533772e3d4bf027ad81f3b"
+          },
+          "seconds": 0.0018748330185189843,
+          "solutions": 0,
+          "status": "STRUCTURE_REJECTED",
+          "visits": 0
+        },
+        "opening": {
+          "a": 27,
+          "binary": {
+            "bytes": 56472,
+            "path": "generated/fn1074/deferred",
+            "sha256": "e0ed3ee377d57ccef8285528a7c0b0ea02c966ea00c7114e89aa21ecf13c8594"
+          },
+          "cap": 120,
+          "domain": 558092,
+          "input": {
+            "bytes": 2991,
+            "path": "generated/fn1074/inputs/call_deferred_wrong_open_RUNFLIP.txt",
+            "sha256": "b9d507565c710c31dfe97ebcd6878cf8c92e013a1b17a1ac36aaa199101d09cf"
+          },
+          "interval": [
+            0,
+            558092
+          ],
+          "kind": "deferred",
+          "label": "deferred_wrong_open_RUNFLIP",
+          "model": "RUNFLIP",
+          "n": 83,
+          "output": {
+            "bytes": 133,
+            "path": "generated/fn1074/outputs/call_deferred_wrong_open_RUNFLIP.json",
+            "sha256": "b2da3c93737b9af24d141ad9a5acbb41c8f6211ccf533772e3d4bf027ad81f3b"
+          },
+          "seconds": 0.0015960409946274012,
+          "solutions": 0,
+          "status": "STRUCTURE_REJECTED",
+          "visits": 0
+        },
+        "wrong_clock": "Independent literal decode rejects u+1"
+      },
+      "full_key": [
+        63,
+        3,
+        25
+      ],
+      "full_size_roundtrip_characters": 1027,
+      "model": "RUNFLIP",
+      "price": {
+        "a": 27,
+        "binary": {
+          "bytes": 56472,
+          "path": "generated/fn1074/deferred",
+          "sha256": "e0ed3ee377d57ccef8285528a7c0b0ea02c966ea00c7114e89aa21ecf13c8594"
+        },
+        "cap": 120,
+        "domain": 558092,
+        "input": {
+          "bytes": 2991,
+          "path": "generated/fn1074/inputs/call_deferred_price_RUNFLIP.txt",
+          "sha256": "158f6821ed2e781c1cf6389d57b07f71daa60ae23d997ade5a4c6a5b35f116da"
+        },
+        "interval": [
+          0,
+          558092
+        ],
+        "kind": "deferred",
+        "label": "deferred_price_RUNFLIP",
+        "model": "RUNFLIP",
+        "n": 83,
+        "output": {
+          "bytes": 13505,
+          "path": "generated/fn1074/outputs/call_deferred_price_RUNFLIP.json",
+          "sha256": "db26cd272390558faafa27c6b07f1d946ecf2bf45577abc9bc108a95e6a2d8df"
+        },
+        "seconds": 0.057669625006383285,
+        "solutions": 82,
+        "status": "COMPLETE",
+        "visits": 558092
+      },
+      "status": "PASS",
+      "tiny": [
+        {
+          "call": {
+            "a": 3,
+            "binary": {
+              "bytes": 56472,
+              "path": "generated/fn1074/deferred",
+              "sha256": "e0ed3ee377d57ccef8285528a7c0b0ea02c966ea00c7114e89aa21ecf13c8594"
+            },
+            "cap": 120,
+            "domain": 252,
+            "input": {
+              "bytes": 56,
+              "path": "generated/fn1074/inputs/call_deferred_tiny_RUNFLIP_0.txt",
+              "sha256": "41d5162845632590d50ba6fd6af5cb6176180de6e9429c6d2940a81961e0aeaf"
+            },
+            "interval": [
+              0,
+              252
+            ],
+            "kind": "deferred",
+            "label": "deferred_tiny_RUNFLIP_0",
+            "model": "RUNFLIP",
+            "n": 7,
+            "output": {
+              "bytes": 597,
+              "path": "generated/fn1074/outputs/call_deferred_tiny_RUNFLIP_0.json",
+              "sha256": "9851df9faef1d8d940660f32a3421700f78ed0733c93244c15d96c20ed3252f5"
+            },
+            "seconds": 0.021549540979322046,
+            "solutions": 6,
+            "status": "COMPLETE",
+            "visits": 252
+          },
+          "full_key_domain": 252,
+          "oracle_keys": 6
+        },
+        {
+          "call": {
+            "a": 3,
+            "binary": {
+              "bytes": 56472,
+              "path": "generated/fn1074/deferred",
+              "sha256": "e0ed3ee377d57ccef8285528a7c0b0ea02c966ea00c7114e89aa21ecf13c8594"
+            },
+            "cap": 120,
+            "domain": 252,
+            "input": {
+              "bytes": 56,
+              "path": "generated/fn1074/inputs/call_deferred_tiny_RUNFLIP_1.txt",
+              "sha256": "5efa74bac2fc2280029fcf1e7f13b7d77335e983f349859e9b5c7a12486f7e7c"
+            },
+            "interval": [
+              0,
+              252
+            ],
+            "kind": "deferred",
+            "label": "deferred_tiny_RUNFLIP_1",
+            "model": "RUNFLIP",
+            "n": 7,
+            "output": {
+              "bytes": 441,
+              "path": "generated/fn1074/outputs/call_deferred_tiny_RUNFLIP_1.json",
+              "sha256": "b8f6ac8e7f03f1e2e83f29e587a8e92be9afbeaf774c18bb86a7ab12d2277e10"
+            },
+            "seconds": 0.09193075000075623,
+            "solutions": 2,
+            "status": "COMPLETE",
+            "visits": 252
+          },
+          "full_key_domain": 252,
+          "oracle_keys": 2
+        }
+      ]
+    },
+    {
+      "engineering_facts": {
+        "doubles": 0,
+        "forks": 36,
+        "labels": 83,
+        "lengths": true,
+        "mask49": true,
+        "max_count": 36,
+        "pass": false,
+        "pearson": 344.56085686465434
+      },
+      "faults": {
+        "framing": {
+          "a": 27,
+          "binary": {
+            "bytes": 56472,
+            "path": "generated/fn1074/deferred",
+            "sha256": "e0ed3ee377d57ccef8285528a7c0b0ea02c966ea00c7114e89aa21ecf13c8594"
+          },
+          "cap": 120,
+          "domain": 544563,
+          "input": {
+            "bytes": 2981,
+            "path": "generated/fn1074/inputs/call_deferred_wrong_frame_TWOHOLE.txt",
+            "sha256": "d4d99e88dfafc224629d2bbed6eafa96a30fe416a735760d2fbf996925b3d6f8"
+          },
+          "interval": [
+            0,
+            544563
+          ],
+          "kind": "deferred",
+          "label": "deferred_wrong_frame_TWOHOLE",
+          "model": "TWOHOLE",
+          "n": 83,
+          "output": {
+            "bytes": 133,
+            "path": "generated/fn1074/outputs/call_deferred_wrong_frame_TWOHOLE.json",
+            "sha256": "3c81447a13c53668fe4ce3434a790807f15780387a0159e84947e0e649b5156a"
+          },
+          "seconds": 0.0015442080039065331,
+          "solutions": 0,
+          "status": "STRUCTURE_REJECTED",
+          "visits": 0
+        },
+        "opening": {
+          "a": 27,
+          "binary": {
+            "bytes": 56472,
+            "path": "generated/fn1074/deferred",
+            "sha256": "e0ed3ee377d57ccef8285528a7c0b0ea02c966ea00c7114e89aa21ecf13c8594"
+          },
+          "cap": 120,
+          "domain": 544563,
+          "input": {
+            "bytes": 2984,
+            "path": "generated/fn1074/inputs/call_deferred_wrong_open_TWOHOLE.txt",
+            "sha256": "19bc7167b51ed71790650afd1e8b45019393f567c1e43e3d9793e44d50254375"
+          },
+          "interval": [
+            0,
+            544563
+          ],
+          "kind": "deferred",
+          "label": "deferred_wrong_open_TWOHOLE",
+          "model": "TWOHOLE",
+          "n": 83,
+          "output": {
+            "bytes": 133,
+            "path": "generated/fn1074/outputs/call_deferred_wrong_open_TWOHOLE.json",
+            "sha256": "3c81447a13c53668fe4ce3434a790807f15780387a0159e84947e0e649b5156a"
+          },
+          "seconds": 0.0015123749908525497,
+          "solutions": 0,
+          "status": "STRUCTURE_REJECTED",
+          "visits": 0
+        },
+        "wrong_clock": "Independent literal decode rejects u+1"
+      },
+      "full_key": [
+        72,
+        38,
+        25
+      ],
+      "full_size_roundtrip_characters": 1027,
+      "model": "TWOHOLE",
+      "price": {
+        "a": 27,
+        "binary": {
+          "bytes": 56472,
+          "path": "generated/fn1074/deferred",
+          "sha256": "e0ed3ee377d57ccef8285528a7c0b0ea02c966ea00c7114e89aa21ecf13c8594"
+        },
+        "cap": 120,
+        "domain": 544563,
+        "input": {
+          "bytes": 2984,
+          "path": "generated/fn1074/inputs/call_deferred_price_TWOHOLE.txt",
+          "sha256": "55101510b92c2f28431f72f97c4a7322056d5beb910dae806789b4be2cc6685b"
+        },
+        "interval": [
+          0,
+          544563
+        ],
+        "kind": "deferred",
+        "label": "deferred_price_TWOHOLE",
+        "model": "TWOHOLE",
+        "n": 83,
+        "output": {
+          "bytes": 13443,
+          "path": "generated/fn1074/outputs/call_deferred_price_TWOHOLE.json",
+          "sha256": "0a05a54d6fd081d22527d9490afdcb6771c24806f7253efb0bc4d5265d1cff0d"
+        },
+        "seconds": 0.11515958298696205,
+        "solutions": 80,
+        "status": "COMPLETE",
+        "visits": 544563
+      },
+      "status": "PASS",
+      "tiny": [
+        {
+          "call": {
+            "a": 3,
+            "binary": {
+              "bytes": 56472,
+              "path": "generated/fn1074/deferred",
+              "sha256": "e0ed3ee377d57ccef8285528a7c0b0ea02c966ea00c7114e89aa21ecf13c8594"
+            },
+            "cap": 120,
+            "domain": 175,
+            "input": {
+              "bytes": 56,
+              "path": "generated/fn1074/inputs/call_deferred_tiny_TWOHOLE_0.txt",
+              "sha256": "f035bbee797429d9abba28fe48f21c5fa0e9bfc9b0ba4e3473a93a1e2acc6279"
+            },
+            "interval": [
+              0,
+              175
+            ],
+            "kind": "deferred",
+            "label": "deferred_tiny_TWOHOLE_0",
+            "model": "TWOHOLE",
+            "n": 7,
+            "output": {
+              "bytes": 441,
+              "path": "generated/fn1074/outputs/call_deferred_tiny_TWOHOLE_0.json",
+              "sha256": "bd8d2176a7d3a520683e2001cf60636bb96345298fe41515322a9c413f4c02b1"
+            },
+            "seconds": 0.016858624992892146,
+            "solutions": 2,
+            "status": "COMPLETE",
+            "visits": 175
+          },
+          "full_key_domain": 175,
+          "oracle_keys": 2
+        },
+        {
+          "call": {
+            "a": 3,
+            "binary": {
+              "bytes": 56472,
+              "path": "generated/fn1074/deferred",
+              "sha256": "e0ed3ee377d57ccef8285528a7c0b0ea02c966ea00c7114e89aa21ecf13c8594"
+            },
+            "cap": 120,
+            "domain": 175,
+            "input": {
+              "bytes": 56,
+              "path": "generated/fn1074/inputs/call_deferred_tiny_TWOHOLE_1.txt",
+              "sha256": "548b66ac0c75aa4fb76841dae53b4c1bd2874502304e1796bf0d3ab9db572800"
+            },
+            "interval": [
+              0,
+              175
+            ],
+            "kind": "deferred",
+            "label": "deferred_tiny_TWOHOLE_1",
+            "model": "TWOHOLE",
+            "n": 7,
+            "output": {
+              "bytes": 519,
+              "path": "generated/fn1074/outputs/call_deferred_tiny_TWOHOLE_1.json",
+              "sha256": "6a36ce88e6f6dde8b88cb08e3bc0e8898aec0e7337b57a45f57775f27d63d108"
+            },
+            "seconds": 0.014937833009753376,
+            "solutions": 4,
+            "status": "COMPLETE",
+            "visits": 175
+          },
+          "full_key_domain": 175,
+          "oracle_keys": 4
+        }
+      ]
+    },
+    {
+      "engineering_facts": {
+        "doubles": 0,
+        "forks": 36,
+        "labels": 83,
+        "lengths": true,
+        "mask49": true,
+        "max_count": 25,
+        "pass": false,
+        "pearson": 191.81499513145084
+      },
+      "faults": {
+        "framing": {
+          "a": 27,
+          "binary": {
+            "bytes": 56472,
+            "path": "generated/fn1074/deferred",
+            "sha256": "e0ed3ee377d57ccef8285528a7c0b0ea02c966ea00c7114e89aa21ecf13c8594"
+          },
+          "cap": 120,
+          "domain": 558092,
+          "input": {
+            "bytes": 3000,
+            "path": "generated/fn1074/inputs/call_deferred_wrong_frame_ODDSKIP.txt",
+            "sha256": "d4087913c6d36448540a8712488abab02cf7f2a44d97d88b301af8fe21d13e55"
+          },
+          "interval": [
+            0,
+            558092
+          ],
+          "kind": "deferred",
+          "label": "deferred_wrong_frame_ODDSKIP",
+          "model": "ODDSKIP",
+          "n": 83,
+          "output": {
+            "bytes": 133,
+            "path": "generated/fn1074/outputs/call_deferred_wrong_frame_ODDSKIP.json",
+            "sha256": "b2da3c93737b9af24d141ad9a5acbb41c8f6211ccf533772e3d4bf027ad81f3b"
+          },
+          "seconds": 0.001820000004954636,
+          "solutions": 0,
+          "status": "STRUCTURE_REJECTED",
+          "visits": 0
+        },
+        "opening": {
+          "a": 27,
+          "binary": {
+            "bytes": 56472,
+            "path": "generated/fn1074/deferred",
+            "sha256": "e0ed3ee377d57ccef8285528a7c0b0ea02c966ea00c7114e89aa21ecf13c8594"
+          },
+          "cap": 120,
+          "domain": 558092,
+          "input": {
+            "bytes": 3003,
+            "path": "generated/fn1074/inputs/call_deferred_wrong_open_ODDSKIP.txt",
+            "sha256": "8e43c5fb002e659734e5717de91d598074724894ac98221312ffccdf956d3649"
+          },
+          "interval": [
+            0,
+            558092
+          ],
+          "kind": "deferred",
+          "label": "deferred_wrong_open_ODDSKIP",
+          "model": "ODDSKIP",
+          "n": 83,
+          "output": {
+            "bytes": 133,
+            "path": "generated/fn1074/outputs/call_deferred_wrong_open_ODDSKIP.json",
+            "sha256": "b2da3c93737b9af24d141ad9a5acbb41c8f6211ccf533772e3d4bf027ad81f3b"
+          },
+          "seconds": 0.0031672090117353946,
+          "solutions": 0,
+          "status": "STRUCTURE_REJECTED",
+          "visits": 0
+        },
+        "wrong_clock": "Independent literal decode rejects u+1"
+      },
+      "full_key": [
+        60,
+        70,
+        60
+      ],
+      "full_size_roundtrip_characters": 1027,
+      "model": "ODDSKIP",
+      "price": {
+        "a": 27,
+        "binary": {
+          "bytes": 56472,
+          "path": "generated/fn1074/deferred",
+          "sha256": "e0ed3ee377d57ccef8285528a7c0b0ea02c966ea00c7114e89aa21ecf13c8594"
+        },
+        "cap": 120,
+        "domain": 558092,
+        "input": {
+          "bytes": 3003,
+          "path": "generated/fn1074/inputs/call_deferred_price_ODDSKIP.txt",
+          "sha256": "38f247c4bfa928631a29860b3d14aa3e7a1c496fee6b0519f32ec0885890331f"
+        },
+        "interval": [
+          0,
+          558092
+        ],
+        "kind": "deferred",
+        "label": "deferred_price_ODDSKIP",
+        "model": "ODDSKIP",
+        "n": 83,
+        "output": {
+          "bytes": 12345,
+          "path": "generated/fn1074/outputs/call_deferred_price_ODDSKIP.json",
+          "sha256": "f395ea1ecff3e8c54908a1dc20eb1d4f8a619813dd9e829ce116c0c37b8d49a7"
+        },
+        "seconds": 0.06947691697860137,
+        "solutions": 53,
+        "status": "COMPLETE",
+        "visits": 558092
+      },
+      "status": "PASS",
+      "tiny": [
+        {
+          "call": {
+            "a": 3,
+            "binary": {
+              "bytes": 56472,
+              "path": "generated/fn1074/deferred",
+              "sha256": "e0ed3ee377d57ccef8285528a7c0b0ea02c966ea00c7114e89aa21ecf13c8594"
+            },
+            "cap": 120,
+            "domain": 252,
+            "input": {
+              "bytes": 56,
+              "path": "generated/fn1074/inputs/call_deferred_tiny_ODDSKIP_0.txt",
+              "sha256": "ce996f51dde45959cb5e95f4da3cd7183ee5e35fc03e32bfae8415ebf2c82b1f"
+            },
+            "interval": [
+              0,
+              252
+            ],
+            "kind": "deferred",
+            "label": "deferred_tiny_ODDSKIP_0",
+            "model": "ODDSKIP",
+            "n": 7,
+            "output": {
+              "bytes": 441,
+              "path": "generated/fn1074/outputs/call_deferred_tiny_ODDSKIP_0.json",
+              "sha256": "1f7798585f0cd0b593805d39dfad00bf557c4bad217643713c26fedc49c0e293"
+            },
+            "seconds": 0.01694649999262765,
+            "solutions": 2,
+            "status": "COMPLETE",
+            "visits": 252
+          },
+          "full_key_domain": 252,
+          "oracle_keys": 2
+        },
+        {
+          "call": {
+            "a": 3,
+            "binary": {
+              "bytes": 56472,
+              "path": "generated/fn1074/deferred",
+              "sha256": "e0ed3ee377d57ccef8285528a7c0b0ea02c966ea00c7114e89aa21ecf13c8594"
+            },
+            "cap": 120,
+            "domain": 252,
+            "input": {
+              "bytes": 56,
+              "path": "generated/fn1074/inputs/call_deferred_tiny_ODDSKIP_1.txt",
+              "sha256": "950d582cf28ae565c1e6ea7d177e7ee269b392e835d66dda9b556cfd299d358d"
+            },
+            "interval": [
+              0,
+              252
+            ],
+            "kind": "deferred",
+            "label": "deferred_tiny_ODDSKIP_1",
+            "model": "ODDSKIP",
+            "n": 7,
+            "output": {
+              "bytes": 480,
+              "path": "generated/fn1074/outputs/call_deferred_tiny_ODDSKIP_1.json",
+              "sha256": "7f52e0baaf27f5469fb3b2ab7a4010e5a0e2f0b0df4a106d81a097bfb91a42d7"
+            },
+            "seconds": 0.01662895901245065,
+            "solutions": 3,
+            "status": "COMPLETE",
+            "visits": 252
+          },
+          "full_key_domain": 252,
+          "oracle_keys": 3
+        }
+      ]
+    },
+    {
+      "engineering_facts": {
+        "doubles": 0,
+        "forks": 36,
+        "labels": 83,
+        "lengths": true,
+        "mask49": true,
+        "max_count": 28,
+        "pass": false,
+        "pearson": 187.77409931840313
+      },
+      "faults": {
+        "framing": {
+          "a": 27,
+          "binary": {
+            "bytes": 56472,
+            "path": "generated/fn1074/deferred",
+            "sha256": "e0ed3ee377d57ccef8285528a7c0b0ea02c966ea00c7114e89aa21ecf13c8594"
+          },
+          "cap": 120,
+          "domain": 558092,
+          "input": {
+            "bytes": 2981,
+            "path": "generated/fn1074/inputs/call_deferred_wrong_frame_GRAYCLOCK.txt",
+            "sha256": "8336769ac2d041a79a6ff2a70db95fe46946a7017c63aecf33c85564a8c927c8"
+          },
+          "interval": [
+            0,
+            558092
+          ],
+          "kind": "deferred",
+          "label": "deferred_wrong_frame_GRAYCLOCK",
+          "model": "GRAYCLOCK",
+          "n": 83,
+          "output": {
+            "bytes": 133,
+            "path": "generated/fn1074/outputs/call_deferred_wrong_frame_GRAYCLOCK.json",
+            "sha256": "b2da3c93737b9af24d141ad9a5acbb41c8f6211ccf533772e3d4bf027ad81f3b"
+          },
+          "seconds": 0.0017578750266693532,
+          "solutions": 0,
+          "status": "STRUCTURE_REJECTED",
+          "visits": 0
+        },
+        "opening": {
+          "a": 27,
+          "binary": {
+            "bytes": 56472,
+            "path": "generated/fn1074/deferred",
+            "sha256": "e0ed3ee377d57ccef8285528a7c0b0ea02c966ea00c7114e89aa21ecf13c8594"
+          },
+          "cap": 120,
+          "domain": 558092,
+          "input": {
+            "bytes": 2984,
+            "path": "generated/fn1074/inputs/call_deferred_wrong_open_GRAYCLOCK.txt",
+            "sha256": "d24e3b1c68a94981908eb1be688697071b57a99a7d8a0326f27f86d8df1f021c"
+          },
+          "interval": [
+            0,
+            558092
+          ],
+          "kind": "deferred",
+          "label": "deferred_wrong_open_GRAYCLOCK",
+          "model": "GRAYCLOCK",
+          "n": 83,
+          "output": {
+            "bytes": 133,
+            "path": "generated/fn1074/outputs/call_deferred_wrong_open_GRAYCLOCK.json",
+            "sha256": "b2da3c93737b9af24d141ad9a5acbb41c8f6211ccf533772e3d4bf027ad81f3b"
+          },
+          "seconds": 0.002492833009455353,
+          "solutions": 0,
+          "status": "STRUCTURE_REJECTED",
+          "visits": 0
+        },
+        "wrong_clock": "Independent literal decode rejects u+1"
+      },
+      "full_key": [
+        29,
+        4,
+        42
+      ],
+      "full_size_roundtrip_characters": 1027,
+      "model": "GRAYCLOCK",
+      "price": {
+        "a": 27,
+        "binary": {
+          "bytes": 56472,
+          "path": "generated/fn1074/deferred",
+          "sha256": "e0ed3ee377d57ccef8285528a7c0b0ea02c966ea00c7114e89aa21ecf13c8594"
+        },
+        "cap": 120,
+        "domain": 558092,
+        "input": {
+          "bytes": 2984,
+          "path": "generated/fn1074/inputs/call_deferred_price_GRAYCLOCK.txt",
+          "sha256": "1c375ca421acd37aec4d180cd3f0a42b97269d2018be39aee28579a7dc2ccfc2"
+        },
+        "interval": [
+          0,
+          558092
+        ],
+        "kind": "deferred",
+        "label": "deferred_price_GRAYCLOCK",
+        "model": "GRAYCLOCK",
+        "n": 83,
+        "output": {
+          "bytes": 13472,
+          "path": "generated/fn1074/outputs/call_deferred_price_GRAYCLOCK.json",
+          "sha256": "4466e7a8c8ac9a298c1063b45f25cb12431f90f1f15a0e478bc881a810a88c77"
+        },
+        "seconds": 0.10592187498696148,
+        "solutions": 82,
+        "status": "COMPLETE",
+        "visits": 558092
+      },
+      "status": "PASS",
+      "tiny": [
+        {
+          "call": {
+            "a": 3,
+            "binary": {
+              "bytes": 56472,
+              "path": "generated/fn1074/deferred",
+              "sha256": "e0ed3ee377d57ccef8285528a7c0b0ea02c966ea00c7114e89aa21ecf13c8594"
+            },
+            "cap": 120,
+            "domain": 252,
+            "input": {
+              "bytes": 56,
+              "path": "generated/fn1074/inputs/call_deferred_tiny_GRAYCLOCK_0.txt",
+              "sha256": "7ba734749b273a095b1729b00436cb2d06f8b20250802d297f6ba6a8cbc73e89"
+            },
+            "interval": [
+              0,
+              252
+            ],
+            "kind": "deferred",
+            "label": "deferred_tiny_GRAYCLOCK_0",
+            "model": "GRAYCLOCK",
+            "n": 7,
+            "output": {
+              "bytes": 555,
+              "path": "generated/fn1074/outputs/call_deferred_tiny_GRAYCLOCK_0.json",
+              "sha256": "e44a5839a059219e9a0bcdf7f2cf0ffd91faa0c2bc371241d8edbec2696449b6"
+            },
+            "seconds": 0.021779959002742544,
+            "solutions": 5,
+            "status": "COMPLETE",
+            "visits": 252
+          },
+          "full_key_domain": 252,
+          "oracle_keys": 5
+        },
+        {
+          "call": {
+            "a": 3,
+            "binary": {
+              "bytes": 56472,
+              "path": "generated/fn1074/deferred",
+              "sha256": "e0ed3ee377d57ccef8285528a7c0b0ea02c966ea00c7114e89aa21ecf13c8594"
+            },
+            "cap": 120,
+            "domain": 252,
+            "input": {
+              "bytes": 56,
+              "path": "generated/fn1074/inputs/call_deferred_tiny_GRAYCLOCK_1.txt",
+              "sha256": "9ab16a2d21227d6b8f414089d64f3e7187c9aa855f71c1a8cf635dfbebc3bb04"
+            },
+            "interval": [
+              0,
+              252
+            ],
+            "kind": "deferred",
+            "label": "deferred_tiny_GRAYCLOCK_1",
+            "model": "GRAYCLOCK",
+            "n": 7,
+            "output": {
+              "bytes": 558,
+              "path": "generated/fn1074/outputs/call_deferred_tiny_GRAYCLOCK_1.json",
+              "sha256": "100c9ee8359629288fb53ad77b0ecd1d6960fe083798ded17f30c7148c945eef"
+            },
+            "seconds": 0.02318295801524073,
+            "solutions": 5,
+            "status": "COMPLETE",
+            "visits": 252
+          },
+          "full_key_domain": 252,
+          "oracle_keys": 5
+        }
+      ]
+    },
+    {
+      "engineering_facts": {
+        "doubles": 0,
+        "forks": 35,
+        "labels": 83,
+        "lengths": true,
+        "mask49": false,
+        "max_count": 27,
+        "pass": false,
+        "pearson": 134.27263875365142
+      },
+      "faults": {
+        "framing": {
+          "a": 27,
+          "binary": {
+            "bytes": 56472,
+            "path": "generated/fn1074/deferred",
+            "sha256": "e0ed3ee377d57ccef8285528a7c0b0ea02c966ea00c7114e89aa21ecf13c8594"
+          },
+          "cap": 120,
+          "domain": 558092,
+          "input": {
+            "bytes": 2998,
+            "path": "generated/fn1074/inputs/call_deferred_wrong_frame_WALSHSTEP.txt",
+            "sha256": "590af41d1f1b3bd328c5e6b7c41feee661c733a3980e4f0e3057544926b00620"
+          },
+          "interval": [
+            0,
+            558092
+          ],
+          "kind": "deferred",
+          "label": "deferred_wrong_frame_WALSHSTEP",
+          "model": "WALSHSTEP",
+          "n": 83,
+          "output": {
+            "bytes": 133,
+            "path": "generated/fn1074/outputs/call_deferred_wrong_frame_WALSHSTEP.json",
+            "sha256": "b2da3c93737b9af24d141ad9a5acbb41c8f6211ccf533772e3d4bf027ad81f3b"
+          },
+          "seconds": 0.0021820830006618053,
+          "solutions": 0,
+          "status": "STRUCTURE_REJECTED",
+          "visits": 0
+        },
+        "opening": {
+          "a": 27,
+          "binary": {
+            "bytes": 56472,
+            "path": "generated/fn1074/deferred",
+            "sha256": "e0ed3ee377d57ccef8285528a7c0b0ea02c966ea00c7114e89aa21ecf13c8594"
+          },
+          "cap": 120,
+          "domain": 558092,
+          "input": {
+            "bytes": 3001,
+            "path": "generated/fn1074/inputs/call_deferred_wrong_open_WALSHSTEP.txt",
+            "sha256": "86e930177aeaa917c40ee9c3c0ca4a25f60c6bff36e9e1e76eb79b060d2be988"
+          },
+          "interval": [
+            0,
+            558092
+          ],
+          "kind": "deferred",
+          "label": "deferred_wrong_open_WALSHSTEP",
+          "model": "WALSHSTEP",
+          "n": 83,
+          "output": {
+            "bytes": 133,
+            "path": "generated/fn1074/outputs/call_deferred_wrong_open_WALSHSTEP.json",
+            "sha256": "b2da3c93737b9af24d141ad9a5acbb41c8f6211ccf533772e3d4bf027ad81f3b"
+          },
+          "seconds": 0.003458874998614192,
+          "solutions": 0,
+          "status": "STRUCTURE_REJECTED",
+          "visits": 0
+        },
+        "wrong_clock": "Independent literal decode rejects u+1"
+      },
+      "full_key": [
+        10,
+        59,
+        32
+      ],
+      "full_size_roundtrip_characters": 1027,
+      "model": "WALSHSTEP",
+      "price": {
+        "a": 27,
+        "binary": {
+          "bytes": 56472,
+          "path": "generated/fn1074/deferred",
+          "sha256": "e0ed3ee377d57ccef8285528a7c0b0ea02c966ea00c7114e89aa21ecf13c8594"
+        },
+        "cap": 120,
+        "domain": 558092,
+        "input": {
+          "bytes": 3001,
+          "path": "generated/fn1074/inputs/call_deferred_price_WALSHSTEP.txt",
+          "sha256": "c3996c91fd2e47bc500a6aebaa50ae9634f8a4ab07140b8aad193c7f1eece5b0"
+        },
+        "interval": [
+          0,
+          558092
+        ],
+        "kind": "deferred",
+        "label": "deferred_price_WALSHSTEP",
+        "model": "WALSHSTEP",
+        "n": 83,
+        "output": {
+          "bytes": 133,
+          "path": "generated/fn1074/outputs/call_deferred_price_WALSHSTEP.json",
+          "sha256": "b2da3c93737b9af24d141ad9a5acbb41c8f6211ccf533772e3d4bf027ad81f3b"
+        },
+        "seconds": 0.001952500024344772,
+        "solutions": 0,
+        "status": "STRUCTURE_REJECTED",
+        "visits": 0
+      },
+      "status": "PASS",
+      "tiny": [
+        {
+          "call": {
+            "a": 3,
+            "binary": {
+              "bytes": 56472,
+              "path": "generated/fn1074/deferred",
+              "sha256": "e0ed3ee377d57ccef8285528a7c0b0ea02c966ea00c7114e89aa21ecf13c8594"
+            },
+            "cap": 120,
+            "domain": 252,
+            "input": {
+              "bytes": 56,
+              "path": "generated/fn1074/inputs/call_deferred_tiny_WALSHSTEP_0.txt",
+              "sha256": "7540f3413fded4ab4b97f6829bdbc9951037169d48b8f42ee0ff43d843bbef99"
+            },
+            "interval": [
+              0,
+              252
+            ],
+            "kind": "deferred",
+            "label": "deferred_tiny_WALSHSTEP_0",
+            "model": "WALSHSTEP",
+            "n": 7,
+            "output": {
+              "bytes": 441,
+              "path": "generated/fn1074/outputs/call_deferred_tiny_WALSHSTEP_0.json",
+              "sha256": "feff551192535977bbbf3dd1670d82132b298de7e15c8b3898f8797b4537aa67"
+            },
+            "seconds": 0.020478749996982515,
+            "solutions": 2,
+            "status": "COMPLETE",
+            "visits": 252
+          },
+          "full_key_domain": 252,
+          "oracle_keys": 2
+        },
+        {
+          "call": {
+            "a": 3,
+            "binary": {
+              "bytes": 56472,
+              "path": "generated/fn1074/deferred",
+              "sha256": "e0ed3ee377d57ccef8285528a7c0b0ea02c966ea00c7114e89aa21ecf13c8594"
+            },
+            "cap": 120,
+            "domain": 252,
+            "input": {
+              "bytes": 56,
+              "path": "generated/fn1074/inputs/call_deferred_tiny_WALSHSTEP_1.txt",
+              "sha256": "d136c7ff38718d12f84f99892c104ee2a5fd40638c1b185a9fa71607246f567a"
+            },
+            "interval": [
+              0,
+              252
+            ],
+            "kind": "deferred",
+            "label": "deferred_tiny_WALSHSTEP_1",
+            "model": "WALSHSTEP",
+            "n": 7,
+            "output": {
+              "bytes": 480,
+              "path": "generated/fn1074/outputs/call_deferred_tiny_WALSHSTEP_1.json",
+              "sha256": "920a597eca92ad35aaae9f4eb9d9f4c7dfefba354a384848521ff7db152000c8"
+            },
+            "seconds": 0.02046025000163354,
+            "solutions": 3,
+            "status": "COMPLETE",
+            "visits": 252
+          },
+          "full_key_domain": 252,
+          "oracle_keys": 3
+        }
+      ]
+    },
+    {
+      "engineering_facts": {
+        "doubles": 0,
+        "forks": 36,
+        "labels": 83,
+        "lengths": true,
+        "mask49": true,
+        "max_count": 25,
+        "pass": true,
+        "pearson": 108.24926971762416
+      },
+      "faults": {
+        "framing": {
+          "a": 27,
+          "binary": {
+            "bytes": 56472,
+            "path": "generated/fn1074/deferred",
+            "sha256": "e0ed3ee377d57ccef8285528a7c0b0ea02c966ea00c7114e89aa21ecf13c8594"
+          },
+          "cap": 120,
+          "domain": 558092,
+          "input": {
+            "bytes": 2987,
+            "path": "generated/fn1074/inputs/call_deferred_wrong_frame_CARRY13.txt",
+            "sha256": "c0430372dccdf896bc7520fbd0bb92fbeaa65b1f0d248205ab4898338ffb2255"
+          },
+          "interval": [
+            0,
+            558092
+          ],
+          "kind": "deferred",
+          "label": "deferred_wrong_frame_CARRY13",
+          "model": "CARRY13",
+          "n": 83,
+          "output": {
+            "bytes": 133,
+            "path": "generated/fn1074/outputs/call_deferred_wrong_frame_CARRY13.json",
+            "sha256": "b2da3c93737b9af24d141ad9a5acbb41c8f6211ccf533772e3d4bf027ad81f3b"
+          },
+          "seconds": 0.0023704580089543015,
+          "solutions": 0,
+          "status": "STRUCTURE_REJECTED",
+          "visits": 0
+        },
+        "opening": {
+          "a": 27,
+          "binary": {
+            "bytes": 56472,
+            "path": "generated/fn1074/deferred",
+            "sha256": "e0ed3ee377d57ccef8285528a7c0b0ea02c966ea00c7114e89aa21ecf13c8594"
+          },
+          "cap": 120,
+          "domain": 558092,
+          "input": {
+            "bytes": 2990,
+            "path": "generated/fn1074/inputs/call_deferred_wrong_open_CARRY13.txt",
+            "sha256": "36f111261857e41ad2dfd98a8f1076f1f45b827df811a641909f57425df1b801"
+          },
+          "interval": [
+            0,
+            558092
+          ],
+          "kind": "deferred",
+          "label": "deferred_wrong_open_CARRY13",
+          "model": "CARRY13",
+          "n": 83,
+          "output": {
+            "bytes": 133,
+            "path": "generated/fn1074/outputs/call_deferred_wrong_open_CARRY13.json",
+            "sha256": "b2da3c93737b9af24d141ad9a5acbb41c8f6211ccf533772e3d4bf027ad81f3b"
+          },
+          "seconds": 0.0030192090198397636,
+          "solutions": 0,
+          "status": "STRUCTURE_REJECTED",
+          "visits": 0
+        },
+        "wrong_clock": "Independent literal decode rejects u+1"
+      },
+      "full_key": [
+        24,
+        2,
+        63
+      ],
+      "full_size_roundtrip_characters": 1027,
+      "model": "CARRY13",
+      "price": {
+        "a": 27,
+        "binary": {
+          "bytes": 56472,
+          "path": "generated/fn1074/deferred",
+          "sha256": "e0ed3ee377d57ccef8285528a7c0b0ea02c966ea00c7114e89aa21ecf13c8594"
+        },
+        "cap": 120,
+        "domain": 558092,
+        "input": {
+          "bytes": 2990,
+          "path": "generated/fn1074/inputs/call_deferred_price_CARRY13.txt",
+          "sha256": "1054fec5baef569749b3d709217ff5f66a10790fe41b1b864832b32e2ac186af"
+        },
+        "interval": [
+          0,
+          558092
+        ],
+        "kind": "deferred",
+        "label": "deferred_price_CARRY13",
+        "model": "CARRY13",
+        "n": 83,
+        "output": {
+          "bytes": 11225,
+          "path": "generated/fn1074/outputs/call_deferred_price_CARRY13.json",
+          "sha256": "f0e2ea8af583679877ec9e208178319492bdf355b71d5edc9d98d0def1d4203e"
+        },
+        "seconds": 0.07573675000458024,
+        "solutions": 27,
+        "status": "COMPLETE",
+        "visits": 558092
+      },
+      "status": "PASS",
+      "tiny": [
+        {
+          "call": {
+            "a": 3,
+            "binary": {
+              "bytes": 56472,
+              "path": "generated/fn1074/deferred",
+              "sha256": "e0ed3ee377d57ccef8285528a7c0b0ea02c966ea00c7114e89aa21ecf13c8594"
+            },
+            "cap": 120,
+            "domain": 252,
+            "input": {
+              "bytes": 56,
+              "path": "generated/fn1074/inputs/call_deferred_tiny_CARRY13_0.txt",
+              "sha256": "ede37e24c6684e731916f2d00cd71e8fa2786879e21582d95d553ac177ce5bad"
+            },
+            "interval": [
+              0,
+              252
+            ],
+            "kind": "deferred",
+            "label": "deferred_tiny_CARRY13_0",
+            "model": "CARRY13",
+            "n": 7,
+            "output": {
+              "bytes": 832,
+              "path": "generated/fn1074/outputs/call_deferred_tiny_CARRY13_0.json",
+              "sha256": "bbb1d7161a2bbfb75a89dad602ad0ad601468288a1156346dab749ee7087a4b9"
+            },
+            "seconds": 0.022256166994338855,
+            "solutions": 12,
+            "status": "COMPLETE",
+            "visits": 252
+          },
+          "full_key_domain": 252,
+          "oracle_keys": 12
+        },
+        {
+          "call": {
+            "a": 3,
+            "binary": {
+              "bytes": 56472,
+              "path": "generated/fn1074/deferred",
+              "sha256": "e0ed3ee377d57ccef8285528a7c0b0ea02c966ea00c7114e89aa21ecf13c8594"
+            },
+            "cap": 120,
+            "domain": 252,
+            "input": {
+              "bytes": 56,
+              "path": "generated/fn1074/inputs/call_deferred_tiny_CARRY13_1.txt",
+              "sha256": "3c6389abec0345cd06fc7f894b91982bbaf801a163761a1720088a774edbaa62"
+            },
+            "interval": [
+              0,
+              252
+            ],
+            "kind": "deferred",
+            "label": "deferred_tiny_CARRY13_1",
+            "model": "CARRY13",
+            "n": 7,
+            "output": {
+              "bytes": 831,
+              "path": "generated/fn1074/outputs/call_deferred_tiny_CARRY13_1.json",
+              "sha256": "d1d8d2c3b585d2d18fad82d3f9de0229ceb5c20ad2e6d39cf05b8fe72769bcaf"
+            },
+            "seconds": 0.07800808400497772,
+            "solutions": 12,
+            "status": "COMPLETE",
+            "visits": 252
+          },
+          "full_key_domain": 252,
+          "oracle_keys": 12
+        }
+      ]
+    }
+  ],
+  "status": "PASS"
+}
