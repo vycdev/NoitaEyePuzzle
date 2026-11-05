@@ -30,7 +30,7 @@ def clock(stage,**kw):
  print(canon(x),flush=True);assert s<12600,'210-minute hard limit';return s
 
 def checkpoint(message,extra=()):
- paths=[str(p.relative_to(ROOT))for p in(ROOT/'scripts').glob('cd1089_*')]+[str(R.relative_to(ROOT))]+list(extra)
+ paths=[str(p.relative_to(ROOT))for p in(ROOT/'scripts').glob('cd1089_*')]+[str(R.relative_to(ROOT))]+[str((G/'.gitignore').relative_to(ROOT))]+list(extra)
  subprocess.run(['git','add','--',*paths],check=True);subprocess.run([PY,'scripts/check_artifact_budget.py'],check=True);subprocess.run(['git','diff','--cached','--check'],check=True)
  if subprocess.run(['git','diff','--cached','--quiet']).returncode==0:return
  subprocess.run(['git','-c','pack.threads=1','commit','-m','Step1089 crib decks: '+message],check=True)
