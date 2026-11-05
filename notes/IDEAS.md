@@ -1,3 +1,26 @@
+<!-- BEGIN_DAILY_STEP1051 -->
+## Daily summary — November 5, 2026, step 1051
+
+We tested three ways to solve invented card-puzzle messages using the same 48 opening letters.
+The original method recovered 0 of four texts, the method sharing progress among searches recovered 0, and adding a keyword order based on repeated symbols recovered 0.
+Each method also ran on two shuffled comparison messages and emitted no text from either.
+The required improvement was not reached, so no fresh recovery gate or real-puzzle request was allowed.
+Readable text appeared only in known synthetic controls, and the next useful test is to measure how many extra correct card names make these searches work.
+<!-- END_DAILY_STEP1051 -->
+
+<!-- BEGIN_STEP1051 -->
+## Step 1051 — A4 short-crib naming
+
+|Date/tier/ID|Hypothesis and frozen test|Result and limits|
+|---|---|---|
+|2026-11-05 / Tier 1 / 1051-A4-RX|Port1047 twelve-replica exchange into P1 A4 naming, with all729roots unknown and 48letters [24,24,0,...]; four1040natural-fork development plants,300s positive/60s null caps, unchanged1:4 naming/LDS shares. Require>=3/4 and>=2 more recoveries thanP1, null emissions0.|UNCLEAR / NO_GAIN: P1 0/4, RX 0/4 owner passes; all18streams sealed before grading; two structural nulls per arm emit0.12complete tiny sets/3faults/4full truths/pinned1019exact replay pass. No fresh gate or Eye fit; caps UNKNOWN for family exclusion.|
+|2026-11-05 / Tier 1 / 1051-A4-RXR|Order every A4 root by1048 return-gap likelihood from each input own ciphertext; same RX sampler, no root cut or answer information supplied.|UNCLEAR / NO_GAIN: RXR 0/4, nulls0/2. Sealed-trace anatomy reports true-root ranks, visits, selected prefix depths and bound-name agreement. No gate plants, no executable request, no Eye read/hash/fit; no family exclusion or cipher SIGNAL.|
+
+[Report](A4_SHORT_NAMING_20261105.md); [pilot](../results/a4_short_naming_1051_20261105/PILOT1051.json); [anatomy](../results/a4_short_naming_1051_20261105/ANATOMY1051.json); [recount](../results/a4_short_naming_1051_20261105/RECOUNT1051.json); [fold receipt](../results/a4_short_naming_1051_20261105/LEDGER_FOLD1051.json).
+
+NEXT: Measure how many extra correct card names enable A4 recovery at the 48-letter crib shape, using a frozen name-reveal ladder and matched synthetic nulls.
+<!-- END_STEP1051 -->
+
 <!-- BEGIN_DAILY_STEP1047 -->
 ## Daily summary — November 5, 2026, step 1047
 
@@ -23662,3 +23685,49 @@ The 1015 runner reproduces all puzzle results, but its strict replay control fai
 |2026-11-05 / Tier 1 / 1045-1009readiness|The offline Finnish package remains hash-identical and ready for separate submission direction.|Hash-only checks of 75 files and 42 shards, bundle, dependencies and validation receipts; no execution.|READY = True; 2,079,771 packaged calls; not submitted.|
 
 [Report](LONGJOB_HANDOVER_20261105.md); compact receipts: results/longjob_handover_1045_20261105/. No readable Eye text, new gate credit or family exclusion.
+
+
+<!-- BEGIN_FOLD1051_step1049_IDEAS_ROWS_28d3a57ba6d3 -->
+## Folded lane handoff — step1049_IDEAS_ROWS
+
+We used four new personas to propose twelve crib-free puzzle tests, with seven scoped NEW recipes, and tested two exact card-path filters against complete tiny answers and public-prose plants. Both filters kept the true roots but failed the frozen power rule against matched nulls, so no Eye payload was opened and nothing readable appeared.
+
+| Tier 1 idea | Persona and concrete test | Nearest prior / scope | Outcome |
+|---|---|---|---|
+|1049-PINPATH / NEW|master-key locksmith: Backward one-card observation automata over every label and every complete body. Intersect the allowed INITIAL sites across the nine resets, then require an83-label/site Hall matching. Actual occurrences AND nonoccurrences constrain each path; no language probabilities.|step988-CL-LOOKAHEAD uses later reachability after a151-letter crib;1048 tracks a stochastic returned card. Exact all-body initial-domain intersection plus Hall with ZERO supplied text is the scoped new recipe, not a new reachability principle.|UNCLEAR / FAIL_POWER: truth 4/4, median wrong-root removal 0.000%, nulls alive 16/16; no Eye test; [report](MARATHON80_20261105.md).|
+|1049-TWINPATH / NEW|master-key locksmith: After PINPATH, track two distinct cards under the SAME unknown action at every tick. Intersect their allowed ordered INITIAL-site pairs across all bodies and enforce the one-card domains. Test the four label pairs with largest total counts, tie by labels; labels are selected without named letters.|step988 single-card/known-prefix reachability and888-LU2 bidirectional letter paths; pair-coupled ZERO-crib reset intersections are a scoped extension in abstraction size but a NEW exact consumer recipe. It does not assert repeated plaintext or solve the joint passage problem.|UNCLEAR / FAIL_POWER: truth 4/4, median wrong-root removal 0.000%, nulls alive 16/16; no Eye test; [report](MARATHON80_20261105.md).|
+|1049-MASTERPIN / EXTENSION|master-key locksmith: Treat the common first two unnamed symbols as a key-dependent initial reader offset.|1039 DOMAIN;1044 ANNULAR; common initial permutations absorb into free naming.|DROP_DUPLICATE; no pilot or Eye coverage; [report](MARATHON80_20261105.md).|
+|1049-CREASEHOL / NEW|origami crease-pattern designer: Build the groupoid of partial glyph bijections on the18interior passages; require every supported zero-offset closed crease walk to have identity holonomy on observed labels.|core751 algebra already computes triangular and longer cycles. This explicit full supported-path composition is a new proposed consumer recipe only; no novelty for cycle algebra.|DROP_NULL_PRESERVED; no pilot or Eye coverage; [report](MARATHON80_20261105.md).|
+|1049-CREASERANK / NEW|origami crease-pattern designer: Use the rank/nullity of the passage-to-glyph incidence matrix and its overlap kernels to demand a small state-coordinate quotient.|core751 detected-block incidence and earlier map/copy invariants; the explicit rational-rank quotient recipe is scoped NEW.|DROP_NULL_PRESERVED; no pilot or Eye coverage; [report](MARATHON80_20261105.md).|
+|1049-CREASEWORD / EXTENSION|origami crease-pattern designer: Require the unnamed plaintext words underlying the18isomorph passages to agree, then propagate their action products.|The excluded joint repeated-passage solver already has this constraint.|DROP_DUPLICATE; no pilot or Eye coverage; [report](MARATHON80_20261105.md).|
+|1049-ENDRESET / NEW|telegraph code-book clerk: Each complete body is a closed action word: its final physical deck equals the common initial deck. Lengths and the last emissions become key constraints without naming any terminal letter.|959 reverse framing and1044 ROWREVERSE do not impose complete deck closure; nearest839 finite product/terminal proofs. Scoped NEW source/mechanism assumption, not an observed Eye fact.|DEFER_COST; no pilot or Eye coverage; [report](MARATHON80_20261105.md).|
+|1049-ENDWORD / EXTENSION|telegraph code-book clerk: All nine bodies end with the same unnamed two-letter terminator; transport each final deck backwards rather than assuming a reset at the end.|IDEAS explicit NEXT after1044: reverse A4/CL consumer for shared unnamed terminal symbols; also1044 ROWREVERSE.|DEFER_COST; no pilot or Eye coverage; [report](MARATHON80_20261105.md).|
+|1049-CHECKPAIR / NEW|telegraph code-book clerk: Interpret the final two unnamed source symbols as a base27 weighted sum of all prior letter indices, under one unknown cyclic letter-origin gauge shared across bodies.|The historical mod101/nine-branch checksums concern public output sums; this exact terminal SOURCE checksum with unknown key/origin is a distinct finite rule, scoped NEW.|DEFER_COST; no pilot or Eye coverage; [report](MARATHON80_20261105.md).|
+|1049-BREATHCOVER / NEW|plainchant neume copyist: Require each final source symbol to have occurred earlier in that body AND in the corresponding other members of its opening-fork branch; propagate this as terminal reader-set membership, leaving its identity unnamed.|Whole-body/opening trees1021 and terminal NEXT after1044; this exact cross-branch source-set endpoint condition is a new weak source constraint, not an observed plaintext fact.|DEFER_WEAK_COST; no pilot or Eye coverage; [report](MARATHON80_20261105.md).|
+|1049-AMBITUS / EXTENSION|plainchant neume copyist: Remember the preceding unnamed source letter in a one-card automaton and forbid immediate source-letter repeats; ciphertext no-doubles alone does not imply this.|1048 uses a full first-order source Markov model and earlier source plants collapse adjacent doubles. Exact grammar support is an extension of that supplied source assumption.|DEFER_COST; no pilot or Eye coverage; [report](MARATHON80_20261105.md).|
+|1049-ANTIPHON / EXTENSION|plainchant neume copyist: Read the copied interior shapes as repeated unnamed source refrains with their starts shifted by the supplied offsets.|Excluded joint repeated-passage solver/core751 source-equality framing; W2/W3 absence does not create a new equation.|DROP_DUPLICATE; no pilot or Eye coverage; [report](MARATHON80_20261105.md).|
+
+NEXT: Build and power-test a reverse A4 consumer for one shared unnamed terminal symbol, with each final deck tied to its forward body; start with complete reduced answer sets.
+
+
+<!-- BEGIN_FOLD1051_step1050_IDEAS_ROWS_5bd8632fa66c -->
+## Folded lane handoff — step1050_IDEAS_ROWS
+
+The timing-blind 1015 replay matches 24/24 canonical transcripts, catches 6/6 non-timing faults, and preserves all eight planted keys with empty matched nulls. tt1015_remainder_1050 accepted.
+
+|Tier|Item|Status|Evidence|Limits|
+|---|---|---|---|---|
+|1|1050 timing-blind replay and long-job refill|PASS; 1015 collection pending|`notes/LONGJOB_REFILL_20261105.md`; `results/longjob_refill_1050_20261105/`|No fresh gate credit, Eye fitting or family exclusion|
+
+
+<!-- BEGIN_FOLD1051_step1052_IDEAS_ROWS_167c4e8d916d -->
+## Folded lane handoff — step1052_IDEAS_ROWS
+
+Readable text appeared only in synthetic tests, where the independently built search and the original search each recovered all four English and all four Finnish messages. A separately rebuilt method for ordering starting settings matched the old calculation and placed the correct setting in the first five percent for six of eight new tests; the Eye Messages themselves were never opened or fitted.
+
+| Tier | Task | Result | Evidence |
+|---|---|---|---|
+| 1 | 1052: independent P1 annealing | ANNEAL_REPLICATES; new exposed 5/8, fresh 4/4 EN + 4/4 FI; P1 fresh 4/4 EN + 4/4 FI; negative keys 0/0; four capped no-key controls per arm | [report](REDTEAM_P1_ANNEAL_20261105.md) |
+| 1 | 1052: independent 1048 A4 A27 root order | ROOT_ORDER_HOLDS; pilot rho 1; fresh top 5% 6/8; mean 5.406 bits; retain all 729 roots | [ROOTORDER1052](../results/redteam_p1_anneal_1052_20261105/ROOTORDER1052.json) |
+
+NEXT: Test the independent annealer at the exact 48-letter crib shape on fresh synthetic natural-fork plants and matched negatives, retaining every A4 root in the schedule.

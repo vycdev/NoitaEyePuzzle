@@ -1,11 +1,13 @@
 # Noita Eye Messages
 
-**CL naming pilot: original policy 0/6, replica exchange 1/6, guided beam 0/6; no readable Eye text.**
+**A4 short-crib pilot: P1 0/4, replica exchange 0/4, replica exchange with root ordering 0/4; no readable Eye text.**
 
-The true keyword was supplied on six exposed synthetic cases, with the same five-minute positive budget for every arm. Short32 recoveries were 0/4, 0/4 and 0/4. Neither new search met the required improvement and short-crib threshold. Four structural nulls per arm emitted no text under separately frozen 30-second caps; capped nulls remain unresolved for exclusion. The full-domain ladder, fresh owner gate and executable Eye request were stopped. No Eye input was read, hashed or fitted.
+Four English synthetic plants supplied only 48 opening letters, with all 729 keywords and card names unknown. Every arm used the same five-minute positive budget and two one-minute structural nulls; all six null runs emitted no text. The required gain failed, so no fresh owner gate or executable Eye request was admitted. Exact controls and the independent physical recount pass; capped searches leave the model unresolved.
 
-[Report](notes/CL_NAMING_20261105.md) · [Sealed pilot](results/cl_naming_1047_20261105/PILOT1047.json) · [Ledger](notes/IDEAS.md) · [Research map](research-map.html) · [Fold receipt](results/cl_naming_1047_20261105/LEDGER_FOLD1047.json)
+[Report](notes/A4_SHORT_NAMING_20261105.md) · [Pilot](results/a4_short_naming_1051_20261105/PILOT1051.json) · [Ledger](notes/IDEAS.md) · [Research map](research-map.html) · [Fold receipt](results/a4_short_naming_1051_20261105/LEDGER_FOLD1051.json)
 
-Earlier Finnish CL result: all 1,480 frozen Eye openings and matched nulls had zero roots; its fresh recovery gate was 2/4 exact. [Previous report](notes/FINNISH_CL_EYE_20261105.md). Historical handoff labels, limits and hashes remain in the ledger and fold receipts.
+Folded lane handoffs: [step1049](notes/MARATHON80_20261105.md) found its two crib-free filters too weak to admit Eye access; [step1050](notes/LONGJOB_REFILL_20261105.md) passed 24 canonical replays and six injected faults and handed off the pending 1015 remainder. Their original contents and hashes remain in the fold receipt; this executor does not inspect the protected job.
 
-NEXT: Measure the extra true card-name information needed to recover fresh one-root CL plants, using a frozen name-reveal ladder and matched synthetic nulls.
+Additional received handoff — step1052_IDEAS_ROWS (separate 151-letter crib comparison): Readable text appeared only in synthetic tests, where the independently built search and the original search each recovered all four English and all four Finnish messages. A separately rebuilt method for ordering starting settings matched the old calculation and placed the correct setting in the first five percent for six of eight new tests; the Eye Messages themselves were never opened or fitted.
+
+NEXT: Measure how many extra correct card names enable A4 recovery at the 48-letter crib shape, using a frozen name-reveal ladder and matched synthetic nulls.

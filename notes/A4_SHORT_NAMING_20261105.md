@@ -54,3 +54,7 @@ FRESHNESS_SUPPLEMENT1051 replays all 315 unique committed metadata versions to c
 All task/bulk/cache/temp writes stay inside this repository. No private fixture or historical Eye answer, game/save/login, protected job alias, other process, system/power setting or event log is used. No package installation, contact or external research post occurs. Shared publication is the requested Git commit/push only. The owner recovery gate and all historical receipts remain unchanged; no cipher SIGNAL, family exclusion or Tier 2 promotion follows.
 
 NEXT: Measure how many extra correct card names enable A4 recovery at the 48-letter crib shape, using a frozen name-reveal ladder and matched synthetic nulls.
+
+Lane 1 folded all three delivered handoffs (1049, 1050 and the final 1052 version), preserving original contents, Git blobs and SHA-256 values in LEDGER_FOLD1051 before deleting the pending copies. README and the existing research-map naming node distinguish 1052’s separate 151-letter calibration from this 48-letter pilot. The five-sentence daily summary and both Tier 1 rows are in IDEAS.
+
+Final metadata checks at **80.671 charged minutes** pass frozen source pins, all original handoff hashes, the five-sentence summary and zero pending files. The research map has **243 nodes** and all **11 tests pass**. ACCOUNTING1051 adds a five-minute final-publication allowance, for a conservative upper charge of **85.671/190 minutes**. All numerical helpers have exited.
