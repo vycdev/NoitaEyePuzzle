@@ -1,0 +1,88 @@
+{
+  "binary": {
+    "bytes": 57032,
+    "path": "results/marathon81_1054_20261105/generated/engine",
+    "sha256": "70db73af86ef5f0df2b392f83968d4ff5f15fb9fb326e5eea211d8232a2d1270"
+  },
+  "books": [
+    811,
+    2804,
+    1872,
+    3836
+  ],
+  "budget_seconds_per_call": 60,
+  "domain": 45763544,
+  "eye_admission": "Only gate-passing models, one frozen Eye call each, matched Eye-parent nulls first,20min total per candidate, one numerical worker. Any null key blocks its parent. No readability judge; independent physical replay and Eye/null contrast only. Eye nulls protect every detected isomorph and first49 E1/W1 cells; the arbitrary synthetic copy coordinates are not asserted on the Eye packet.",
+  "framing": {
+    "copies": "group[0,1,2] starts[54,57,60] and group[3..8] starts[50,52,54,56,58,60], all34, giving18 nonzero-offset pairs",
+    "lengths": [
+      98,
+      102,
+      117,
+      101,
+      136,
+      123,
+      118,
+      119,
+      113
+    ],
+    "mask": "body0/body1 first49:24=,4different,4=,4different,13=; source equal at28..31 and36..48; resample four-letter divergent natural windows at24 and32 to reproduce exact output mask, max10000 fixed-seed draws/gap, no key redraw",
+    "opening_forks": "target_lcp as1035,36 pairs",
+    "source": "Unedited normalized public-prose windows over equality runs, disclosed joins. Copy and mask geometry imposed synthetically, not claimed to be spontaneous prose."
+  },
+  "grader": {
+    "bytes": 5667,
+    "path": "scripts/m81_1054_pilot.py",
+    "sha256": "4a446bf8d7f73433ef292554208ffa3ba58aad7ada2e67000adf979bf540f0e7"
+  },
+  "key_seed": "1054410000+100*m+i",
+  "model": {
+    "bytes": 6925,
+    "path": "scripts/m81_1054_model.py",
+    "sha256": "d64eea3c8f476bcd6ccea4737c662a915e20a4f8b68f32023a971a29992c5d18"
+  },
+  "models": [
+    "QROW",
+    "TRIROW"
+  ],
+  "null": {
+    "bytes": 3263,
+    "path": "scripts/m81_1054_nulls.py",
+    "sha256": "9615ec49a86d868075134e6f608ab3954a07ec454ca8b7168b44592b1b668530"
+  },
+  "null_seed": "1054420000+100*m+i",
+  "nulls_per_model": 4,
+  "plants_per_model": 4,
+  "seal": "All16 output files sealed before answer grading.",
+  "selection": "Lexicographically smallest complete legal key; no language score or readability judge.",
+  "solver": {
+    "bytes": 3438,
+    "path": "scripts/m81_1054_engine.cpp",
+    "sha256": "5a7cca15400450c7b6427f8e102954daa4930af041e0b3036c8ee0245423a0e2"
+  },
+  "source_hashes": [
+    {
+      "collapsed_sha256": "b0ec3fed72ad218e4f7396b7ca8670977ea7f2d02a5614cbe6beb50dfa3b1526",
+      "normalized_sha256": "ce09783d2645d33a61be191b0963b90fbaacd3574dbb04e3574bac492db295f7",
+      "raw_sha256": "ed9c5ab98d0edb04961e6862d8e13c2da598744f9a3509430c9b15169c8716ca"
+    },
+    {
+      "collapsed_sha256": "0557e82d3cee6fff450dca2b01ef94dc35567edcdf960083b94de6b79efcbeea",
+      "normalized_sha256": "695fab03c3aba12996dd50420bf3d78e005af76e08a2fc3e00d15cbcfd14a0b5",
+      "raw_sha256": "ac6fa95008760c4a1d6e4a6492ae29927f9dfb07e8f81ae20d4dcfee3b4940fb"
+    },
+    {
+      "collapsed_sha256": "a588e667e33113b12ef8f7540ca3e534f69f37d00452277728205790a78c9ec1",
+      "normalized_sha256": "b0cca664e9f44382bd80d84124fb14f7475ce8b239f89e5c3394525ce9d1e969",
+      "raw_sha256": "d2f52629a4ee192ee9a51c4ce80d7f74ac0259bce79e1e8392bc8f1d35e8dc5a"
+    },
+    {
+      "collapsed_sha256": "cd3f7cf4b55c473ad0b4ef0fa5c4743729ae8be8dd6ee05e5ad1aee6a106ab38",
+      "normalized_sha256": "2bf4604008c747ea42f7f13932eeed03255fdc83d6654b2cdca62dc67c4c9198",
+      "raw_sha256": "353a8e4b5106e6132617d4af511347789386457b63b78335fc7ece122ff8ad28"
+    }
+  ],
+  "source_seed": "1054400000+100*m+i",
+  "starts": 14886936,
+  "success": ">=3/4 recover>=98% with every difference certified by exact legal same-ciphertext reencryption of all9 bodies; unique plaintext exact; zero null emissions."
+}
