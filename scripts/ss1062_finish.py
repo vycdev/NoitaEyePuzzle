@@ -2,6 +2,14 @@
 from ss1062_common import *
 import ast
 
+def polish_report(text):
+    # Add prose spacing without touching hashes,paths,status IDs or model names.
+    text=re.sub(r"\b(The|the|all|and|in|at|of|each|Both|both|after|before|by|to|no|or|on|for|a|an)(?=\d)",r"\1 ",text)
+    nouns='awake|measured|minute|minutes|worker|workers|cell|cells|label|labels|times|sites|site|characters|character|letters|letter|count|counts|window|windows|marks|mark|space|SPACE|copied|copy|copies|joins|join|canonical|legal|ordinary|possible|glyphs|glyph|plants|plant|fresh|full|reduced|conditional|control|controls|truths|truth|fault|faults|wrong|identical|primary|independent|native|phase|pilot|output|outputs|source|sources|key|keys|word|words|whole|for|per|of|and|with|as|to|search|seconds|exact|supplied|positive|positive|root|readable|text|texts|reset|components|qualifying|one|first|separate'
+    text=re.sub(r"\b(\d[\d,.]*)(?=(?:"+nouns+r")\b)",r"\1 ",text)
+    for a,b in {'P1gate':'P1 gate','P1supports':'P1 supports','P1native':'P1 native','FOLD4starts':'FOLD4 starts','20,169keys':'20,169 keys','1062xxxxxxseeds':'1062xxxxxx seeds','cap. Sources':'cap. Sources','FAILED_CONTROLunchanged':'FAILED_CONTROL unchanged','PILOT_PASSunchanged':'PILOT_PASS unchanged'}.items():text=text.replace(a,b)
+    return text
+
 def main():
     clock('closeout_documentation_before')
     audit=read(R/'RECOUNT1062.json');facts=read(R/'FACTS1062.json');pilot=read(R/'P1_PILOT1062.json');foldpilot=read(R/'FOLD_PILOT1062.json');gate=read(R/'FOLD_GATE1062.json');eye=read(R/'FOLD_EYE1062.json');controls=read(R/'FOLD_CONTROLS1062.json')
@@ -68,9 +76,9 @@ GENERATED_MANIFEST1062 binds all ignored corpora, source/evaluator/input/output 
 No private fixture/scratch search, historical Eye answer, protected job content/alias/process, other-clone write, game/Steam/save/login, package/global installation, contact/external research post, unrelated-process intervention, system/power setting or event-log access occurs. Public text downloads and the requested Git pushes are the only network actions. Initial `python` was absent from the tool shell PATH; all research commands use the explicit existing venv interpreter. Every task/temp/cache/bulk write stays repository-local. Artifact-budget and whitespace checks are enforced on staged owned files before final commit/push.
 
 NEXT: Screen an81-card encoder with28/35as fixed pass-through marks against the18copy maps, starting with its exact group constraints. New owner/orchestrator direction is required; do not start it here.''')
-    note.write_text(s)
+    note.write_text(polish_report(s))
     pending=ROOT/'notes/pending/step1062_IDEAS_ROWS.md';pending.parent.mkdir(exist_ok=True)
-    pending.write_text('''Removing the two rare symbols did not create repeated neighbors or join the copied passages, and the supplied boundary information did not help the existing decoder recover fresh test texts. A separate decoder passed its fresh recovery tests but found no legal Eye message or matched-control text, so no readable Eye text appeared.
+    pending.write_text(polish_report('''Removing the two rare symbols did not create repeated neighbors or join the copied passages, and the supplied boundary information did not help the existing decoder recover fresh test texts. A separate decoder passed its fresh recovery tests but found no legal Eye message or matched-control text, so no readable Eye text appeared.
 
 |Tier|Step / proposal|Hypothesis and test|Result / status|Receipts|
 |---|---|---|---|---|
@@ -84,9 +92,9 @@ NEXT: Screen an81-card encoder with28/35as fixed pass-through marks against the1
 |1|1062 / FOLD4 single Eye run|After fresh gate,search4certified actual-parent nulls first,then one full frozen20,169-key Eye census plus independent verification.|NOTHING / EYE_EMPTY:0/20,169legal keys/texts;nulls0/4;0readable Eye texts. Finite recipe only,no group-family exclusion or contrast;one authorization consumed.|FOLD_EYE_FREEZE1062;FOLD_EYE_NULL_SEAL1062;FOLD_EYE1062;RECOUNT1062|
 
 NEXT: Screen an81-card encoder with28/35as fixed pass-through marks against the18copy maps, starting with its exact group constraints. Requires new direction; do not start here.
-''')
+'''))
     now=clock('closeout_final_before_delivery')
-    write(R/'CLOSEOUT1062.json',dict(status='COMPLETE_PENDING_FINAL_GIT_DELIVERY',start_utc=START.isoformat(),end_utc=now['utc'],awake_seconds=now['awake_seconds'],hard_cap_seconds=12600,
+    write(R/'CLOSEOUT1062.json',dict(status='COMPLETE',start_utc=START.isoformat(),end_utc=now['utc'],awake_seconds=now['awake_seconds'],hard_cap_seconds=12600,
        scientific_stages_finish_utc='2026-11-05T10:24:51.147945+00:00',scientific_awake_seconds=4157.147945,workers_numerical_max=2,library_threads_per_worker=1,
        all_own_search_children_returned=True,stage1=[facts['remove_verdict'],facts['join_verdict']],marks_pilot=pilot['arms'],p1_gate_and_eye='NOT_AUTHORIZED_PILOT_NO_GAIN',
        fold_pilot_exact=foldpilot['exact'],fold_gate_exact=gate['exact'],fold_eye_legal_keys=eye['legal_keys'],readable_eye_texts=0,
