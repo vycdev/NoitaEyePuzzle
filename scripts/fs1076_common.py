@@ -7,6 +7,7 @@ R=ROOT/'results/free_select_1076_20261105';G=ROOT/'generated/fs1076'
 for p in [R,G,*[G/s for s in ['tmp','cache','books','inputs','answers','outputs']]]:p.mkdir(parents=True,exist_ok=True)
 for k in ['OMP_NUM_THREADS','OPENBLAS_NUM_THREADS','MKL_NUM_THREADS','VECLIB_MAXIMUM_THREADS','NUMEXPR_NUM_THREADS','BLIS_NUM_THREADS','UV_THREADPOOL_SIZE']:os.environ[k]='1'
 os.environ.update(TMPDIR=str(G/'tmp'),TMP=str(G/'tmp'),TEMP=str(G/'tmp'),XDG_CACHE_HOME=str(G/'cache'),CLANG_MODULE_CACHE_PATH=str(G/'cache/clang'),PYTHONDONTWRITEBYTECODE='1')
+os.environ['SQLITE_TMPDIR']=str(G/'tmp')
 import ast,collections,copy,ctypes as C,datetime as dt,hashlib,itertools,json,math,random,re,shutil,subprocess,time,unicodedata,urllib.request
 START=dt.datetime.fromisoformat('2026-11-05T14:53:04+00:00')
 PY='/Users/vycdev/eyeloop/venv/bin/python'
@@ -21,7 +22,11 @@ TREE=[(i,j,fork(i,j)) for i in range(9)for j in range(i+1,9)]
 def read(p):return json.loads(Path(p).read_text(encoding='utf-8-sig'))
 def canon(x):return json.dumps(x,sort_keys=True,separators=(',',':'),ensure_ascii=False,allow_nan=False)
 def digest(x):return hashlib.sha256(canon(x).encode()).hexdigest()
-def sha(p):return hashlib.sha256(Path(p).read_bytes()).hexdigest()
+def sha(p):
+ h=hashlib.sha256()
+ with Path(p).open('rb')as f:
+  for chunk in iter(lambda:f.read(1048576),b''):h.update(chunk)
+ return h.hexdigest()
 def pin(p):
  p=Path(p);return dict(path=str(p.relative_to(ROOT))if p.is_relative_to(ROOT)else str(p),sha256=sha(p),bytes=p.stat().st_size)
 def write(p,x):
@@ -31,14 +36,14 @@ def clock(stage,**kw):
  with(R/'CLOCK1076.jsonl').open('a')as f:f.write(canon(x)+'\n')
  print(canon(x),flush=True);assert s<12600,'3.5h hard limit';return s
 def checkpoint(message,extra=()):
- paths=[str(p.relative_to(ROOT))for p in(ROOT/'scripts').glob('fs1076*')]+[str(R.relative_to(ROOT))]+list(extra)
+ paths=[str(p.relative_to(ROOT))for p in(ROOT/'scripts').glob('fs1076*')]+[str(R.relative_to(ROOT)),'.gitignore']+list(extra)
  subprocess.run(['git','add','--',*paths],cwd=ROOT,check=True)
  subprocess.run([PY,'scripts/check_artifact_budget.py'],cwd=ROOT,check=True)
  subprocess.run(['git','diff','--cached','--check'],cwd=ROOT,check=True)
  subprocess.run(['git','-c','pack.threads=1','commit','-m','Step1076 language-selected free naming: '+message],cwd=ROOT,check=True)
  for _ in range(20):
   if subprocess.run(['git','-c','pack.threads=1','push','origin','main'],cwd=ROOT).returncode==0:return subprocess.check_output(['git','rev-parse','HEAD'],cwd=ROOT,text=True).strip()
-  subprocess.run(['git','-c','pack.threads=1','pull','--rebase','origin','main'],cwd=ROOT,check=True)
+  subprocess.run(['git','-c','pack.threads=1','pull','--rebase','--autostash','origin','main'],cwd=ROOT,check=True)
  raise RuntimeError('Concurrent push retries exhausted')
 def pushed(p):
  rel=str(Path(p).relative_to(ROOT));raw=subprocess.check_output(['git','show','origin/main:'+rel],cwd=ROOT);assert hashlib.sha256(raw).hexdigest()==sha(p),('NOT_PUSHED',rel)

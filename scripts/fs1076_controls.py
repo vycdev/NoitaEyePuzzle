@@ -26,14 +26,24 @@ def tiny():
 def engineering():
  clock('stage1_engineering_before');old=read(ROOT/'results/free_naming_1074_20261105/FREE_PILOT_INPUT1074.json')['entries'];outs=read(ROOT/'results/free_naming_1074_20261105/FREE_PILOT_OUTPUT1074.json')['outputs'];rows=[]
  for e in old:
-  label=f"engineering_{e['model']}_{e['case']}";ct=read(ROOT/e['input']['path'])['ciphertext'];o,c=solve(e['model'],ct,label)
-  prev=next(x for x in outs if(x['model'],x['case'],x['kind'])==(e['model'],e['case'],'input'));p=read(ROOT/prev['call']['output']['path']);actual={(z['core'],v['first'])for z in o['classes']for v in z['variants']}
+  label=f"engineering_{e['model']}_{e['case']}";ct=read(ROOT/e['input']['path'])['ciphertext'];op=G/f'outputs/call_{label}.json'
+  if op.exists():
+   o=loadout(op);stats=dict(classes=0,exact_texts=0,keys=0)
+   for z in o['classes']:stats['classes']+=1;stats['exact_texts']+=len(z['variants']);stats['keys']+=z['class_size']
+   c=dict(label=label,model=e['model'],n=83,a=27,cap=CAP,limit=LIMIT,status=o['status'],input=pin(G/f'inputs/call_{label}.txt'),output=pin(op),binary=pin(G/'enum'),**stats,seconds=o['seconds'],recovered_after_transient_interruption=True)
+   with(G/'calls.jsonl').open('a')as f:f.write(canon(c)+'\n')
+  else:o,c=solve(e['model'],ct,label)
+  prev=next(x for x in outs if(x['model'],x['case'],x['kind'])==(e['model'],e['case'],'input'));p=read(ROOT/prev['call']['output']['path'])
   expected=set()
   for s in p['solutions']:
-   pt=decode_solution(e['model'],ct,s);expected.add((coreof(pt),firstof(pt)))
-  assert expected<=actual,(e['model'],e['case'],'old prefix omitted')
-  if p['status']=='COMPLETE':assert o['status']=='COMPLETE'and expected==actual
-  rows.append(dict(model=e['model'],case=e['case'],old_status=p['status'],old_saved_text_variants=len(expected),complete_set_equality_required=p['status']=='COMPLETE',comparison='EQUAL'if expected==actual else'OLD_PREFIX_CONTAINED',call=c,classes=len(o['classes']),exact_text_variants=len(actual),enumerated_keys=sum(z['class_size']for z in o['classes'])))
+   pt=fast_decode(e['model'],ct,s);expected.add((coreof(pt),firstof(pt)))
+  found=set()
+  for z in o['classes']:
+   for v in z['variants']:
+    if(z['core'],v['first'])in expected:found.add((z['core'],v['first']))
+  assert found==expected,(e['model'],e['case'],'old prefix omitted')
+  if p['status']=='COMPLETE':assert o['status']=='COMPLETE'and c['exact_texts']==len(expected)
+  rows.append(dict(model=e['model'],case=e['case'],old_status=p['status'],old_saved_text_variants=len(expected),complete_set_equality_required=p['status']=='COMPLETE',comparison='EQUAL'if c['exact_texts']==len(expected)else'OLD_PREFIX_CONTAINED',call=c,classes=c['classes'],exact_text_variants=c['exact_texts'],enumerated_keys=c['keys']))
   write(R/'ENUM1076.json',dict(rows=rows,engineering_only=True,complete=sum(r['call']['status']=='COMPLETE'for r in rows),no_new_plants=True));print('ENGINEERING',e['model'],e['case'],c['status'],c['classes'],c['keys'],flush=True)
  clock('stage1_complete',complete=sum(r['call']['status']=='COMPLETE'for r in rows));checkpoint('1074 engineering ciphertext class censuses, no new plants')
 if __name__=='__main__':globals()[sys.argv[1]]()
