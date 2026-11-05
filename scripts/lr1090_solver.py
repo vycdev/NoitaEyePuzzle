@@ -79,6 +79,21 @@ class Circuit:
         domains={v:(1<<self.m['A'])-1 for v in self.order}
         response=solver.ResponseProto();tight=response.tightened_variables
         if len(tight)==self.nvars:
+            # Exact Hall feasibility on the circuit's initial naming domains.
+            # A failed perfect matching proves that no circuit completion exists.
+            name_domains=[]
+            for var in self.initial:
+                ds=tight[var.Index()].domain
+                name_domains.append([a for i in range(0,len(ds),2)for a in range(ds[i],ds[i+1]+1)])
+            owner={}
+            def augment(v,seen):
+                for value in name_domains[v]:
+                    if value in seen:continue
+                    seen.add(value)
+                    if value not in owner or augment(owner[value],seen):owner[value]=v;return True
+                return False
+            if any(not augment(v,set())for v in sorted(range(len(name_domains)),key=lambda v:len(name_domains[v]))):
+                return None,dict(status='HALL_INFEASIBLE',seconds=solver.WallTime())
             for node,ix in self.source_index.items():
                 d=tight[ix].domain;mask=0
                 for i in range(0,len(d),2):
