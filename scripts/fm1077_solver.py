@@ -10,7 +10,7 @@ def solve(m,ct,label,mode='free',cap=120,limit=None,n=83,a=27,fault=0,hi=None):
  packet=str(len(ct))+'\n'+'\n'.join(str(len(r))+' '+' '.join(map(str,r))for r in ct)+'\n';ip.write_text(packet)
  if mode=='free':args=[str(G/'free'),m,str(cap),str(limit),str(fault),str(n),str(a)]
  elif mode=='affine':
-  fp=R/'FOLDMOB_AFFINE_IMPLEMENTATION1077.json';binary=ROOT/read(fp)['binary']['path']if m=='FOLDMOB'and fp.exists()else G/'affine'
+  fp=R/('FOLDMOB_AFFINE_CANON_IMPLEMENTATION1077.json'if(R/'FOLDMOB_AFFINE_CANON_IMPLEMENTATION1077.json').exists()else'FOLDMOB_AFFINE_IMPLEMENTATION1077.json');binary=ROOT/read(fp)['binary']['path']if m=='FOLDMOB'and fp.exists()else G/'affine'
   args=[str(binary),m,str(DOMAINS[m]),str(cap),str(limit)]
  else:args=[str(G/'identity'),m,'0',str(hi or DOMAINS[m]),str(fault),str(int(m not in ['DTRI','S3C7C41']))]
  tick=time.monotonic()
