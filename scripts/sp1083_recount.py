@@ -69,7 +69,7 @@ def main():
  # Full supplied-key semantic controls and engineering price truths.
  for p in G.glob('outputs/*truth.json'):
   x=read(p);assert literal(x['witness'],x['plaintext'])==x['ciphertext'];truths+=1;chars+=sum(map(len,x['plaintext']))
- for p in G.glob('outputs/roundtrip_*.json'):
+ for p in list(G.glob('outputs/roundtrip_*.json'))+list(G.glob('outputs/widecontrol_*.json')):
   x=read(p);assert literal(x['witness'],x['plaintext'])==x['ciphertext'];truths+=1;chars+=sum(map(len,x['plaintext']))
  result=dict(witnesses=checked,planted_and_fullkey_truths=truths,characters=chars,reset_conflict_certificates=certs,two_edge_certificates=twoedge,grade_rows=grade_rows,mismatches=0,empty_eye_calls_not_reopened=empty_eye,records=records,method='Literal emit-next-state modular forward recurrence; no inverse/encrypter imports. Recomputes grades/residuals/selector ranks and knowntext certificates. Completed latest engineering outputs perpath retained; interrupted unsaved calls earn no coverage.');write(R/'RECOUNT1083.json',result);clock('stage4_independent_recount_complete',**{k:v for k,v in result.items()if isinstance(v,int)});checkpoint('independently recount every saved witness and certificate')
 if __name__=='__main__':main()
