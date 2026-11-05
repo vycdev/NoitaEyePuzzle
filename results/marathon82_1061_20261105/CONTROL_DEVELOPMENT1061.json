@@ -1,0 +1,15 @@
+{
+  "calls": 24,
+  "fault_type": 1,
+  "initial_source": {
+    "bytes": 6520,
+    "path": "results/marathon82_1061_20261105/generated/controls_initial.py",
+    "sha256": "f6101211d1d43637635aa78da0873d2e18d6fe7a0cafe835d50072aa32db72c4"
+  },
+  "model": "FOLD4",
+  "reason": "Initial wrong-order mutant compared only key sets and was not caught on12 shallow reduced sets. Complete plaintext-witness comparison was missing from fault readout. Strict task rule retains FAILED_CONTROL; no FOLD4 pilot/gate/Eye run.",
+  "reduced_sets": 12,
+  "repair": "Compare entire key/plaintext witness sets before testing the other two machines. FOLD4 diagnostics may run but cannot restore admission on this cohort.",
+  "status": "FAILED_CONTROL",
+  "utc": "2026-11-05T08:48:59.579370+00:00"
+}

@@ -30,12 +30,15 @@ def pin(p):
                 bytes=p.stat().st_size, sha256=sha(p))
 def clock(stage, **kw):
     now = dt.datetime.now(dt.timezone.utc); elapsed = (now-START).total_seconds()
+    extra_path=R/'EXTRA_MACHINE1061.jsonl'
+    extra=sum(json.loads(s)['seconds'] for s in extra_path.read_text().splitlines()) if extra_path.exists() else 0
+    charged=elapsed+extra
     row = dict(stage=stage, utc=now.isoformat(), awake_seconds=elapsed,
-               conservative_machine_seconds=elapsed, **kw)
+               conservative_machine_seconds=charged, **kw)
     with (R/'CLOCK1061.jsonl').open('a') as f: f.write(json.dumps(row, sort_keys=True)+'\n')
     print(json.dumps(row), flush=True)
-    assert elapsed < 12000, '200-minute conservative machine ceiling'
-    if not stage.startswith('closeout'): assert elapsed < 10800, '20-minute closeout reserve'
+    assert charged < 12000, '200-minute conservative machine ceiling'
+    if not stage.startswith('closeout'): assert charged < 10800, '20-minute closeout reserve'
     return row
 def checkpoint(message):
     paths = ['scripts/m82_1061_*', 'results/marathon82_1061_20261105',

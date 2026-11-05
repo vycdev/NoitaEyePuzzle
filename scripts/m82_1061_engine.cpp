@@ -44,7 +44,7 @@ bool finalize(int m,int n,int a,Key key,const Rows&p,const Rows&ct,int fault){
     }return true;
 }
 int main(int argc,char**argv){
-    if(argc!=5&&argc!=8)return 2;
+    if(argc!=5&&argc!=7&&argc!=8)return 2;
     int m=std::stoi(argv[1]),n=std::stoi(argv[2]),a=std::stoi(argv[3]),fault=std::stoi(argv[4]);
     int B;std::cin>>B;if(B<1)return 3;Rows ct(B);
     for(auto&r:ct){int len;std::cin>>len;r.resize(len);for(int&x:r){std::cin>>x;if(x<0||x>=n)return 4;}}
@@ -76,7 +76,7 @@ int main(int argc,char**argv){
     if(argc==8){Key k;for(int i=0;i<3;++i)k[i]=std::stoi(argv[i+5]);test(k);}
     else for(int u=0;u<a;++u)for(int v=(m==0?1:0);v<(m==1?a-2:a);++v){
         if(!canonical(m,u,v,a))continue;
-        for(int q=0;q<n;++q)test({u,v,q});
+        for(int q=0;q<n;++q){if(argc==7 && q%std::stoi(argv[6])!=std::stoi(argv[5]))continue;test({u,v,q});}
     }
     auto rows=[](const Rows&r){std::cout<<"[";for(size_t i=0;i<r.size();++i){if(i)std::cout<<",";std::cout<<"[";for(size_t j=0;j<r[i].size();++j){if(j)std::cout<<",";std::cout<<r[i][j];}std::cout<<"]";}std::cout<<"]";};
     auto key=[](const Key&k){std::cout<<"["<<k[0]<<","<<k[1]<<","<<k[2]<<"]";};

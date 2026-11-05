@@ -1,0 +1,2774 @@
+{
+  "binary": {
+    "bytes": 56616,
+    "path": "results/marathon82_1061_20261105/generated/engine",
+    "sha256": "7de74fead4924547a449404c5e58d9bea26cb3b87b5ec2b7b980797fd84d78d8"
+  },
+  "caught_faults": 9,
+  "development": [
+    {
+      "call": {
+        "a": 27,
+        "events": 43303,
+        "fault": 0,
+        "finalizer_calls": 1,
+        "input": {
+          "bytes": 3009,
+          "path": "results/marathon82_1061_20261105/generated/inputs/call_development_FOLD4.txt",
+          "sha256": "de198e53fa86db1e8da151e09843b5442d086d3ac8b1a6dfbe7d82bb44b18b32"
+        },
+        "keys": 1,
+        "label": "development_FOLD4",
+        "model": "FOLD4",
+        "n": 83,
+        "output": {
+          "bytes": 5610,
+          "path": "results/marathon82_1061_20261105/generated/outputs/call_development_FOLD4.json",
+          "sha256": "ea0f6df0148714bfa60a8c6f7999579c4a022f83a279a99517c357ff1534c2c7"
+        },
+        "starts": 20169,
+        "supplied_key": false,
+        "wall_seconds": 0.04611066699726507
+      },
+      "model": "FOLD4"
+    },
+    {
+      "call": {
+        "a": 27,
+        "events": 136143,
+        "fault": 0,
+        "finalizer_calls": 1,
+        "input": {
+          "bytes": 3009,
+          "path": "results/marathon82_1061_20261105/generated/inputs/call_development_RAIL3.txt",
+          "sha256": "a535cab6a1197e5c57a6b852189706ade70cc7619504f3be98b72925959cca42"
+        },
+        "keys": 1,
+        "label": "development_RAIL3",
+        "model": "RAIL3",
+        "n": 83,
+        "output": {
+          "bytes": 5675,
+          "path": "results/marathon82_1061_20261105/generated/outputs/call_development_RAIL3.json",
+          "sha256": "76bbd66df49302eaec87cf33d4ace356181403d1d7258eef7c14e86c399b9c23"
+        },
+        "starts": 53784,
+        "supplied_key": false,
+        "wall_seconds": 0.08443554100813344
+      },
+      "model": "RAIL3"
+    },
+    {
+      "call": {
+        "a": 27,
+        "events": 129021,
+        "fault": 0,
+        "finalizer_calls": 1,
+        "input": {
+          "bytes": 3008,
+          "path": "results/marathon82_1061_20261105/generated/inputs/call_development_SD_SWAP.txt",
+          "sha256": "229bafc79226aa1eea2d1dbb3419001ad9913200e82376adb43948c600a23194"
+        },
+        "keys": 1,
+        "label": "development_SD_SWAP",
+        "model": "SD_SWAP",
+        "n": 83,
+        "output": {
+          "bytes": 5720,
+          "path": "results/marathon82_1061_20261105/generated/outputs/call_development_SD_SWAP.json",
+          "sha256": "a920fe9d1fe85778cea40dc9e1faf18e2749bb4e89e8bea80ca2b919303e02b9"
+        },
+        "starts": 60507,
+        "supplied_key": false,
+        "wall_seconds": 0.12053945797379129
+      },
+      "model": "SD_SWAP"
+    }
+  ],
+  "faults": [
+    {
+      "call": {
+        "a": 5,
+        "events": 310,
+        "fault": 1,
+        "finalizer_calls": 10,
+        "input": {
+          "bytes": 17,
+          "path": "results/marathon82_1061_20261105/generated/inputs/call_fault2_FOLD4_1_0.txt",
+          "sha256": "f196d41f9e0a2f193c44488838e5f7bbce8fce71dbe6f74b869e536f4e503341"
+        },
+        "keys": 10,
+        "label": "fault2_FOLD4_1_0",
+        "model": "FOLD4",
+        "n": 17,
+        "output": {
+          "bytes": 684,
+          "path": "results/marathon82_1061_20261105/generated/outputs/call_fault2_FOLD4_1_0.json",
+          "sha256": "85ac402ca3ac9dc7482f271e47599ff36a348a8aea6eae50986d9b89fc2090ac"
+        },
+        "starts": 170,
+        "supplied_key": false,
+        "wall_seconds": 0.0844858749769628
+      },
+      "case": 0,
+      "caught": true,
+      "expected_keys": 10,
+      "fault": 1,
+      "model": "FOLD4",
+      "mutant_keys": 10,
+      "name": "wrong order of turn and letter move"
+    },
+    {
+      "call": {
+        "a": 5,
+        "events": 308,
+        "fault": 2,
+        "finalizer_calls": 6,
+        "input": {
+          "bytes": 17,
+          "path": "results/marathon82_1061_20261105/generated/inputs/call_fault2_FOLD4_2_0.txt",
+          "sha256": "f196d41f9e0a2f193c44488838e5f7bbce8fce71dbe6f74b869e536f4e503341"
+        },
+        "keys": 6,
+        "label": "fault2_FOLD4_2_0",
+        "model": "FOLD4",
+        "n": 17,
+        "output": {
+          "bytes": 476,
+          "path": "results/marathon82_1061_20261105/generated/outputs/call_fault2_FOLD4_2_0.json",
+          "sha256": "c29b11be8078c8fed1c33b921e46ecfa6cc20e81e11180b34989639825365feb"
+        },
+        "starts": 170,
+        "supplied_key": false,
+        "wall_seconds": 0.01587379098054953
+      },
+      "case": 0,
+      "caught": true,
+      "expected_keys": 10,
+      "fault": 2,
+      "model": "FOLD4",
+      "mutant_keys": 6,
+      "name": "missing body reset"
+    },
+    {
+      "call": {
+        "a": 5,
+        "events": 340,
+        "fault": 3,
+        "finalizer_calls": 40,
+        "input": {
+          "bytes": 18,
+          "path": "results/marathon82_1061_20261105/generated/inputs/call_fault2_FOLD4_3_1.txt",
+          "sha256": "d9841700bbab3664c927e9358ec87a5f134afb11eb479baad1ad0ae50f9f368b"
+        },
+        "keys": 40,
+        "label": "fault2_FOLD4_3_1",
+        "model": "FOLD4",
+        "n": 17,
+        "output": {
+          "bytes": 2245,
+          "path": "results/marathon82_1061_20261105/generated/outputs/call_fault2_FOLD4_3_1.json",
+          "sha256": "c7da3c450e2610a6379bbc439526b71e10c4e4f553481b82775d94ed0bee74f5"
+        },
+        "starts": 170,
+        "supplied_key": false,
+        "wall_seconds": 0.01797595899552107
+      },
+      "case": 1,
+      "caught": true,
+      "expected_keys": 30,
+      "fault": 3,
+      "model": "FOLD4",
+      "mutant_keys": 40,
+      "name": "ignored final observed label"
+    },
+    {
+      "call": {
+        "a": 5,
+        "events": 330,
+        "fault": 1,
+        "finalizer_calls": 20,
+        "input": {
+          "bytes": 17,
+          "path": "results/marathon82_1061_20261105/generated/inputs/call_fault_RAIL3_1_0.txt",
+          "sha256": "9d4f53b6951d8090c4b7a1940461ef0e2c28b088c1dc3e81850974cc3ad7b333"
+        },
+        "keys": 20,
+        "label": "fault_RAIL3_1_0",
+        "model": "RAIL3",
+        "n": 17,
+        "output": {
+          "bytes": 1246,
+          "path": "results/marathon82_1061_20261105/generated/outputs/call_fault_RAIL3_1_0.json",
+          "sha256": "b91a771753dea3678fceec29ac93bc00cff5e76eb56d9839c6a1c7fc78538f6e"
+        },
+        "starts": 170,
+        "supplied_key": false,
+        "wall_seconds": 0.022862749989144504
+      },
+      "case": 0,
+      "caught": true,
+      "expected_keys": 20,
+      "fault": 1,
+      "model": "RAIL3",
+      "mutant_keys": 20,
+      "name": "wrong order of turn and letter move"
+    },
+    {
+      "call": {
+        "a": 5,
+        "events": 321,
+        "fault": 2,
+        "finalizer_calls": 11,
+        "input": {
+          "bytes": 17,
+          "path": "results/marathon82_1061_20261105/generated/inputs/call_fault_RAIL3_2_0.txt",
+          "sha256": "9d4f53b6951d8090c4b7a1940461ef0e2c28b088c1dc3e81850974cc3ad7b333"
+        },
+        "keys": 11,
+        "label": "fault_RAIL3_2_0",
+        "model": "RAIL3",
+        "n": 17,
+        "output": {
+          "bytes": 760,
+          "path": "results/marathon82_1061_20261105/generated/outputs/call_fault_RAIL3_2_0.json",
+          "sha256": "8b319621c0f8012bf4f198d56987a8ff8cc7c929bb8c4b853a3d1f158b491d3b"
+        },
+        "starts": 170,
+        "supplied_key": false,
+        "wall_seconds": 0.07832779199816287
+      },
+      "case": 0,
+      "caught": true,
+      "expected_keys": 20,
+      "fault": 2,
+      "model": "RAIL3",
+      "mutant_keys": 11,
+      "name": "missing body reset"
+    },
+    {
+      "call": {
+        "a": 5,
+        "events": 330,
+        "fault": 3,
+        "finalizer_calls": 30,
+        "input": {
+          "bytes": 17,
+          "path": "results/marathon82_1061_20261105/generated/inputs/call_fault_RAIL3_3_0.txt",
+          "sha256": "9d4f53b6951d8090c4b7a1940461ef0e2c28b088c1dc3e81850974cc3ad7b333"
+        },
+        "keys": 30,
+        "label": "fault_RAIL3_3_0",
+        "model": "RAIL3",
+        "n": 17,
+        "output": {
+          "bytes": 1765,
+          "path": "results/marathon82_1061_20261105/generated/outputs/call_fault_RAIL3_3_0.json",
+          "sha256": "c89ea0b5fc948a26a0ed293d7a854941535fb4d68434d4f1e8846185a3b179bf"
+        },
+        "starts": 170,
+        "supplied_key": false,
+        "wall_seconds": 0.014345333009259775
+      },
+      "case": 0,
+      "caught": true,
+      "expected_keys": 20,
+      "fault": 3,
+      "model": "RAIL3",
+      "mutant_keys": 30,
+      "name": "ignored final observed label"
+    },
+    {
+      "call": {
+        "a": 5,
+        "events": 825,
+        "fault": 1,
+        "finalizer_calls": 75,
+        "input": {
+          "bytes": 16,
+          "path": "results/marathon82_1061_20261105/generated/inputs/call_fault_SD_SWAP_1_0.txt",
+          "sha256": "efa42eec92b6bd0360a8c6836de92da01dbbad28e1d86d04d0b3a899aa82d493"
+        },
+        "keys": 75,
+        "label": "fault_SD_SWAP_1_0",
+        "model": "SD_SWAP",
+        "n": 17,
+        "output": {
+          "bytes": 4165,
+          "path": "results/marathon82_1061_20261105/generated/outputs/call_fault_SD_SWAP_1_0.json",
+          "sha256": "18770e4bf7b47219c3ab945e0d55a776f573c089f3b71b44e5db987e95eec40a"
+        },
+        "starts": 425,
+        "supplied_key": false,
+        "wall_seconds": 0.02135300001828
+      },
+      "case": 0,
+      "caught": true,
+      "expected_keys": 75,
+      "fault": 1,
+      "model": "SD_SWAP",
+      "mutant_keys": 75,
+      "name": "wrong order of turn and letter move"
+    },
+    {
+      "call": {
+        "a": 5,
+        "events": 819,
+        "fault": 2,
+        "finalizer_calls": 69,
+        "input": {
+          "bytes": 16,
+          "path": "results/marathon82_1061_20261105/generated/inputs/call_fault_SD_SWAP_2_0.txt",
+          "sha256": "efa42eec92b6bd0360a8c6836de92da01dbbad28e1d86d04d0b3a899aa82d493"
+        },
+        "keys": 69,
+        "label": "fault_SD_SWAP_2_0",
+        "model": "SD_SWAP",
+        "n": 17,
+        "output": {
+          "bytes": 3844,
+          "path": "results/marathon82_1061_20261105/generated/outputs/call_fault_SD_SWAP_2_0.json",
+          "sha256": "f70cc51932479f500cc85928c8646b5af6b3c0388821324c2f5496f07aa1643e"
+        },
+        "starts": 425,
+        "supplied_key": false,
+        "wall_seconds": 0.021800250018713996
+      },
+      "case": 0,
+      "caught": true,
+      "expected_keys": 75,
+      "fault": 2,
+      "model": "SD_SWAP",
+      "mutant_keys": 69,
+      "name": "missing body reset"
+    },
+    {
+      "call": {
+        "a": 5,
+        "events": 825,
+        "fault": 3,
+        "finalizer_calls": 75,
+        "input": {
+          "bytes": 16,
+          "path": "results/marathon82_1061_20261105/generated/inputs/call_fault_SD_SWAP_3_0.txt",
+          "sha256": "efa42eec92b6bd0360a8c6836de92da01dbbad28e1d86d04d0b3a899aa82d493"
+        },
+        "keys": 75,
+        "label": "fault_SD_SWAP_3_0",
+        "model": "SD_SWAP",
+        "n": 17,
+        "output": {
+          "bytes": 4165,
+          "path": "results/marathon82_1061_20261105/generated/outputs/call_fault_SD_SWAP_3_0.json",
+          "sha256": "806441f3887678b1c323f8b2ea60abdcc3e05dca02290213ab464ca77d948cf7"
+        },
+        "starts": 425,
+        "supplied_key": false,
+        "wall_seconds": 0.02412112499587238
+      },
+      "case": 0,
+      "caught": true,
+      "expected_keys": 75,
+      "fault": 3,
+      "model": "SD_SWAP",
+      "mutant_keys": 75,
+      "name": "ignored final observed label"
+    }
+  ],
+  "independence": "Forward enumeration of every reduced source word and every canonical key through literal whole-deck arrays; production uses circular deck/inverse locations. Separate literal replay checks full truths and production finalizer. One executor,not human or OS blinding.",
+  "models": [
+    {
+      "model": "FOLD4",
+      "reason": "Initial wrong-order fault uncaught; diagnostic repair does not restore admission.",
+      "status": "FAILED_CONTROL"
+    },
+    {
+      "model": "RAIL3",
+      "reason": "12 complete sets,3 caught faults,4 full truths and full-domain price.",
+      "status": "PASS"
+    },
+    {
+      "model": "SD_SWAP",
+      "reason": "12 complete sets,3 caught faults,4 full truths and full-domain price.",
+      "status": "PASS"
+    }
+  ],
+  "prices": [
+    {
+      "charged_machine_seconds": 0.08338558202376589,
+      "forecast_parent_plus4nulls_seconds": 5.4169279101188295,
+      "forecast_rule": "Twice measured five-call time plus5seconds setup; heuristic forecast,not a worst-case bound.",
+      "keys": 1,
+      "model": "FOLD4",
+      "one_worker_seconds": 0.04611066699726507,
+      "shards": [
+        {
+          "command": [
+            "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/marathon82_1061_20261105/generated/engine",
+            "0",
+            "83",
+            "27",
+            "0",
+            "0",
+            "2"
+          ],
+          "output": {
+            "bytes": 150,
+            "path": "results/marathon82_1061_20261105/generated/outputs/price_FOLD4_0.json",
+            "sha256": "798cceb83ae20040941e3ae8aa6f99939ac7938a86265a4f10019c11097415cd"
+          }
+        },
+        {
+          "command": [
+            "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/marathon82_1061_20261105/generated/engine",
+            "0",
+            "83",
+            "27",
+            "0",
+            "1",
+            "2"
+          ],
+          "output": {
+            "bytes": 5609,
+            "path": "results/marathon82_1061_20261105/generated/outputs/price_FOLD4_1.json",
+            "sha256": "183c26da7cd23822ccb58582e1c94a5e409f541fd8e13590ad7c995d1abb6a62"
+          }
+        }
+      ],
+      "two_worker_wall_seconds": 0.041692791011882946,
+      "whole_domain": 20169
+    },
+    {
+      "charged_machine_seconds": 0.2321502499980852,
+      "forecast_parent_plus4nulls_seconds": 6.160751249990426,
+      "forecast_rule": "Twice measured five-call time plus5seconds setup; heuristic forecast,not a worst-case bound.",
+      "keys": 1,
+      "model": "RAIL3",
+      "one_worker_seconds": 0.08443554100813344,
+      "shards": [
+        {
+          "command": [
+            "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/marathon82_1061_20261105/generated/engine",
+            "1",
+            "83",
+            "27",
+            "0",
+            "0",
+            "2"
+          ],
+          "output": {
+            "bytes": 5674,
+            "path": "results/marathon82_1061_20261105/generated/outputs/price_RAIL3_0.json",
+            "sha256": "96f36c56c5feb3ace26a1e6e335a987c20bb587f461129213a103dc19d5a62dc"
+          }
+        },
+        {
+          "command": [
+            "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/marathon82_1061_20261105/generated/engine",
+            "1",
+            "83",
+            "27",
+            "0",
+            "1",
+            "2"
+          ],
+          "output": {
+            "bytes": 149,
+            "path": "results/marathon82_1061_20261105/generated/outputs/price_RAIL3_1.json",
+            "sha256": "f04fd54282cf9b5b3911f49cec3ff25faba571a75471d670eb39f85c4d6d0768"
+          }
+        }
+      ],
+      "two_worker_wall_seconds": 0.1160751249990426,
+      "whole_domain": 53784
+    },
+    {
+      "charged_machine_seconds": 0.20591083395993337,
+      "forecast_parent_plus4nulls_seconds": 6.029554169799667,
+      "forecast_rule": "Twice measured five-call time plus5seconds setup; heuristic forecast,not a worst-case bound.",
+      "keys": 1,
+      "model": "SD_SWAP",
+      "one_worker_seconds": 0.12053945797379129,
+      "shards": [
+        {
+          "command": [
+            "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/marathon82_1061_20261105/generated/engine",
+            "2",
+            "83",
+            "27",
+            "0",
+            "0",
+            "2"
+          ],
+          "output": {
+            "bytes": 150,
+            "path": "results/marathon82_1061_20261105/generated/outputs/price_SD_SWAP_0.json",
+            "sha256": "fd14b9ce81cf9142f0d0ed9d89e41ac08e7f61e212eab4e15cbd7332735aca7d"
+          }
+        },
+        {
+          "command": [
+            "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/marathon82_1061_20261105/generated/engine",
+            "2",
+            "83",
+            "27",
+            "0",
+            "1",
+            "2"
+          ],
+          "output": {
+            "bytes": 5719,
+            "path": "results/marathon82_1061_20261105/generated/outputs/price_SD_SWAP_1.json",
+            "sha256": "370d65584e2f9aa4c20d92751560a8a10f29d477ce696322faa4c20f903671d3"
+          }
+        }
+      ],
+      "two_worker_wall_seconds": 0.10295541697996669,
+      "whole_domain": 60507
+    }
+  ],
+  "reduced": [
+    {
+      "call": {
+        "a": 5,
+        "events": 310,
+        "fault": 0,
+        "finalizer_calls": 10,
+        "input": {
+          "bytes": 17,
+          "path": "results/marathon82_1061_20261105/generated/inputs/call_tiny2_FOLD4_0.txt",
+          "sha256": "f196d41f9e0a2f193c44488838e5f7bbce8fce71dbe6f74b869e536f4e503341"
+        },
+        "keys": 10,
+        "label": "tiny2_FOLD4_0",
+        "model": "FOLD4",
+        "n": 17,
+        "output": {
+          "bytes": 684,
+          "path": "results/marathon82_1061_20261105/generated/outputs/call_tiny2_FOLD4_0.json",
+          "sha256": "caad5a307dd32b7910b82a3ceb8711728a2e17c13a70a36e7fb6d15200283c68"
+        },
+        "starts": 170,
+        "supplied_key": false,
+        "wall_seconds": 0.16284770800848491
+      },
+      "case": 0,
+      "keys": 10,
+      "model": "FOLD4",
+      "whole_keys": 170
+    },
+    {
+      "call": {
+        "a": 5,
+        "events": 340,
+        "fault": 0,
+        "finalizer_calls": 30,
+        "input": {
+          "bytes": 18,
+          "path": "results/marathon82_1061_20261105/generated/inputs/call_tiny2_FOLD4_1.txt",
+          "sha256": "d9841700bbab3664c927e9358ec87a5f134afb11eb479baad1ad0ae50f9f368b"
+        },
+        "keys": 30,
+        "label": "tiny2_FOLD4_1",
+        "model": "FOLD4",
+        "n": 17,
+        "output": {
+          "bytes": 1725,
+          "path": "results/marathon82_1061_20261105/generated/outputs/call_tiny2_FOLD4_1.json",
+          "sha256": "d1f30e5d8085e24e982d4209eace6dda0ab2bcd3a6e367e91415ebabe3193397"
+        },
+        "starts": 170,
+        "supplied_key": false,
+        "wall_seconds": 0.018749249982647598
+      },
+      "case": 1,
+      "keys": 30,
+      "model": "FOLD4",
+      "whole_keys": 170
+    },
+    {
+      "call": {
+        "a": 5,
+        "events": 250,
+        "fault": 0,
+        "finalizer_calls": 0,
+        "input": {
+          "bytes": 18,
+          "path": "results/marathon82_1061_20261105/generated/inputs/call_tiny2_FOLD4_2.txt",
+          "sha256": "fe51a32ae92d65faeab041b5f383137abd37735f3d007c05f7bf2f518ddd2593"
+        },
+        "keys": 0,
+        "label": "tiny2_FOLD4_2",
+        "model": "FOLD4",
+        "n": 17,
+        "output": {
+          "bytes": 144,
+          "path": "results/marathon82_1061_20261105/generated/outputs/call_tiny2_FOLD4_2.json",
+          "sha256": "8c0b41cf1f7530b4c0374625e90c7f21c3996b51f51226753fa5f4b5964ac5d8"
+        },
+        "starts": 170,
+        "supplied_key": false,
+        "wall_seconds": 0.01923400000669062
+      },
+      "case": 2,
+      "keys": 0,
+      "model": "FOLD4",
+      "whole_keys": 170
+    },
+    {
+      "call": {
+        "a": 5,
+        "events": 270,
+        "fault": 0,
+        "finalizer_calls": 10,
+        "input": {
+          "bytes": 18,
+          "path": "results/marathon82_1061_20261105/generated/inputs/call_tiny2_FOLD4_3.txt",
+          "sha256": "5326a2902c137e1ab0df7e108dcc9bd0df47cf8821f460ce82ce199c30992add"
+        },
+        "keys": 10,
+        "label": "tiny2_FOLD4_3",
+        "model": "FOLD4",
+        "n": 17,
+        "output": {
+          "bytes": 682,
+          "path": "results/marathon82_1061_20261105/generated/outputs/call_tiny2_FOLD4_3.json",
+          "sha256": "2795e88adf07d06b3c29d7988f62308334416f7d04f370051391c2a16538b68f"
+        },
+        "starts": 170,
+        "supplied_key": false,
+        "wall_seconds": 0.05395579099422321
+      },
+      "case": 3,
+      "keys": 10,
+      "model": "FOLD4",
+      "whole_keys": 170
+    },
+    {
+      "call": {
+        "a": 5,
+        "events": 310,
+        "fault": 0,
+        "finalizer_calls": 20,
+        "input": {
+          "bytes": 18,
+          "path": "results/marathon82_1061_20261105/generated/inputs/call_tiny2_FOLD4_4.txt",
+          "sha256": "427d9e0b9efaecac18aa22ffe0d52d5d593c870d6e1e3e56b4c6bb2f01a82487"
+        },
+        "keys": 20,
+        "label": "tiny2_FOLD4_4",
+        "model": "FOLD4",
+        "n": 17,
+        "output": {
+          "bytes": 1204,
+          "path": "results/marathon82_1061_20261105/generated/outputs/call_tiny2_FOLD4_4.json",
+          "sha256": "246e855d0e6060f9111f7fbfc6f61052ae3bbe5264fa3953970f5914cb23087e"
+        },
+        "starts": 170,
+        "supplied_key": false,
+        "wall_seconds": 0.018764167005429044
+      },
+      "case": 4,
+      "keys": 20,
+      "model": "FOLD4",
+      "whole_keys": 170
+    },
+    {
+      "call": {
+        "a": 5,
+        "events": 280,
+        "fault": 0,
+        "finalizer_calls": 0,
+        "input": {
+          "bytes": 18,
+          "path": "results/marathon82_1061_20261105/generated/inputs/call_tiny2_FOLD4_5.txt",
+          "sha256": "ab2ea07d852bf3280ac5d533bfccbf84c22c2eb947bf4881c88e3153f05bf5ac"
+        },
+        "keys": 0,
+        "label": "tiny2_FOLD4_5",
+        "model": "FOLD4",
+        "n": 17,
+        "output": {
+          "bytes": 148,
+          "path": "results/marathon82_1061_20261105/generated/outputs/call_tiny2_FOLD4_5.json",
+          "sha256": "568dfa7e15e2c2e9f4ed5e7e1f496cb9225ae6b535c19dddf9e028699e8ee168"
+        },
+        "starts": 170,
+        "supplied_key": false,
+        "wall_seconds": 0.019542166002793238
+      },
+      "case": 5,
+      "keys": 0,
+      "model": "FOLD4",
+      "whole_keys": 170
+    },
+    {
+      "call": {
+        "a": 5,
+        "events": 350,
+        "fault": 0,
+        "finalizer_calls": 40,
+        "input": {
+          "bytes": 20,
+          "path": "results/marathon82_1061_20261105/generated/inputs/call_tiny2_FOLD4_6.txt",
+          "sha256": "dc4ba1ba6122a6fc32868387da461c2940151fa1a910a0b573e63e1ba26f3d9c"
+        },
+        "keys": 40,
+        "label": "tiny2_FOLD4_6",
+        "model": "FOLD4",
+        "n": 17,
+        "output": {
+          "bytes": 2265,
+          "path": "results/marathon82_1061_20261105/generated/outputs/call_tiny2_FOLD4_6.json",
+          "sha256": "0fd74af9052080b891e22f6be01961a2f77d46fa479039853af43b2207ea6375"
+        },
+        "starts": 170,
+        "supplied_key": false,
+        "wall_seconds": 0.019873582990840077
+      },
+      "case": 6,
+      "keys": 40,
+      "model": "FOLD4",
+      "whole_keys": 170
+    },
+    {
+      "call": {
+        "a": 5,
+        "events": 310,
+        "fault": 0,
+        "finalizer_calls": 30,
+        "input": {
+          "bytes": 19,
+          "path": "results/marathon82_1061_20261105/generated/inputs/call_tiny2_FOLD4_7.txt",
+          "sha256": "454226f3104e1061c66b223105d14157e5e302cb74ecc2496b1b5f02eb0db2d0"
+        },
+        "keys": 30,
+        "label": "tiny2_FOLD4_7",
+        "model": "FOLD4",
+        "n": 17,
+        "output": {
+          "bytes": 1745,
+          "path": "results/marathon82_1061_20261105/generated/outputs/call_tiny2_FOLD4_7.json",
+          "sha256": "2b0582d123c41e0efde129d0c08f8ac32ecd96317bdb6d19adfc757054314392"
+        },
+        "starts": 170,
+        "supplied_key": false,
+        "wall_seconds": 0.020241916994564235
+      },
+      "case": 7,
+      "keys": 30,
+      "model": "FOLD4",
+      "whole_keys": 170
+    },
+    {
+      "call": {
+        "a": 5,
+        "events": 310,
+        "fault": 0,
+        "finalizer_calls": 0,
+        "input": {
+          "bytes": 18,
+          "path": "results/marathon82_1061_20261105/generated/inputs/call_tiny2_FOLD4_8.txt",
+          "sha256": "b98589c1c20c046c5055ed51cad4a0e50befbaff5073c2429474eb5ab85df20c"
+        },
+        "keys": 0,
+        "label": "tiny2_FOLD4_8",
+        "model": "FOLD4",
+        "n": 17,
+        "output": {
+          "bytes": 148,
+          "path": "results/marathon82_1061_20261105/generated/outputs/call_tiny2_FOLD4_8.json",
+          "sha256": "e278942d7a0e34f93f4ffa5c42f6d00892516962b2812b349b6cc5c4d4b5be94"
+        },
+        "starts": 170,
+        "supplied_key": false,
+        "wall_seconds": 0.01964391701039858
+      },
+      "case": 8,
+      "keys": 0,
+      "model": "FOLD4",
+      "whole_keys": 170
+    },
+    {
+      "call": {
+        "a": 5,
+        "events": 290,
+        "fault": 0,
+        "finalizer_calls": 20,
+        "input": {
+          "bytes": 20,
+          "path": "results/marathon82_1061_20261105/generated/inputs/call_tiny2_FOLD4_9.txt",
+          "sha256": "53dec740f08d36dfe4b8a6c490c99e63d01aee20aa76ae1dea361a1bb4a7cf51"
+        },
+        "keys": 20,
+        "label": "tiny2_FOLD4_9",
+        "model": "FOLD4",
+        "n": 17,
+        "output": {
+          "bytes": 1203,
+          "path": "results/marathon82_1061_20261105/generated/outputs/call_tiny2_FOLD4_9.json",
+          "sha256": "9359f3272ef81d78f7ac2de28de709a57bfe32eb0d971b336298faefd86c9355"
+        },
+        "starts": 170,
+        "supplied_key": false,
+        "wall_seconds": 0.020201665989588946
+      },
+      "case": 9,
+      "keys": 20,
+      "model": "FOLD4",
+      "whole_keys": 170
+    },
+    {
+      "call": {
+        "a": 5,
+        "events": 320,
+        "fault": 0,
+        "finalizer_calls": 10,
+        "input": {
+          "bytes": 18,
+          "path": "results/marathon82_1061_20261105/generated/inputs/call_tiny2_FOLD4_10.txt",
+          "sha256": "7af3967dad3a5f6e97d869e83cd7d69a62f2ae4d7362b9463d5d02e905e2edb1"
+        },
+        "keys": 10,
+        "label": "tiny2_FOLD4_10",
+        "model": "FOLD4",
+        "n": 17,
+        "output": {
+          "bytes": 706,
+          "path": "results/marathon82_1061_20261105/generated/outputs/call_tiny2_FOLD4_10.json",
+          "sha256": "a4476edae93b675222032a6027f05c8207aba2c46390a575a0029c6a539840ba"
+        },
+        "starts": 170,
+        "supplied_key": false,
+        "wall_seconds": 0.022293209010967985
+      },
+      "case": 10,
+      "keys": 10,
+      "model": "FOLD4",
+      "whole_keys": 170
+    },
+    {
+      "call": {
+        "a": 5,
+        "events": 290,
+        "fault": 0,
+        "finalizer_calls": 0,
+        "input": {
+          "bytes": 20,
+          "path": "results/marathon82_1061_20261105/generated/inputs/call_tiny2_FOLD4_11.txt",
+          "sha256": "de5ff50786d09ad2a3d38210ada48be1fe2e6074c24bc6ac0a93e4dba9fb8481"
+        },
+        "keys": 0,
+        "label": "tiny2_FOLD4_11",
+        "model": "FOLD4",
+        "n": 17,
+        "output": {
+          "bytes": 148,
+          "path": "results/marathon82_1061_20261105/generated/outputs/call_tiny2_FOLD4_11.json",
+          "sha256": "1027d78b2702b30bedfd0fb238442de5f7160e1b8b3929215b55c5b31960ba25"
+        },
+        "starts": 170,
+        "supplied_key": false,
+        "wall_seconds": 0.026675499975681305
+      },
+      "case": 11,
+      "keys": 0,
+      "model": "FOLD4",
+      "whole_keys": 170
+    },
+    {
+      "call": {
+        "a": 5,
+        "events": 330,
+        "fault": 0,
+        "finalizer_calls": 20,
+        "input": {
+          "bytes": 17,
+          "path": "results/marathon82_1061_20261105/generated/inputs/call_tiny_RAIL3_0.txt",
+          "sha256": "9d4f53b6951d8090c4b7a1940461ef0e2c28b088c1dc3e81850974cc3ad7b333"
+        },
+        "keys": 20,
+        "label": "tiny_RAIL3_0",
+        "model": "RAIL3",
+        "n": 17,
+        "output": {
+          "bytes": 1243,
+          "path": "results/marathon82_1061_20261105/generated/outputs/call_tiny_RAIL3_0.json",
+          "sha256": "fbecbe965746ebac1dc7798a87f23b074c6304503c8c21a14d67f6b89b21dcac"
+        },
+        "starts": 170,
+        "supplied_key": false,
+        "wall_seconds": 0.021125500003108755
+      },
+      "case": 0,
+      "keys": 20,
+      "model": "RAIL3",
+      "whole_keys": 170
+    },
+    {
+      "call": {
+        "a": 5,
+        "events": 330,
+        "fault": 0,
+        "finalizer_calls": 30,
+        "input": {
+          "bytes": 16,
+          "path": "results/marathon82_1061_20261105/generated/inputs/call_tiny_RAIL3_1.txt",
+          "sha256": "94f1cbee442e2de545dbebc8c0a64a7c6f4f01481b32bcde1e59dbb3800d7384"
+        },
+        "keys": 30,
+        "label": "tiny_RAIL3_1",
+        "model": "RAIL3",
+        "n": 17,
+        "output": {
+          "bytes": 1764,
+          "path": "results/marathon82_1061_20261105/generated/outputs/call_tiny_RAIL3_1.json",
+          "sha256": "6fdef1101286c885a40f79ea038d07ef02be3d1f35ac6bea7487723e9997465e"
+        },
+        "starts": 170,
+        "supplied_key": false,
+        "wall_seconds": 0.02227916699484922
+      },
+      "case": 1,
+      "keys": 30,
+      "model": "RAIL3",
+      "whole_keys": 170
+    },
+    {
+      "call": {
+        "a": 5,
+        "events": 280,
+        "fault": 0,
+        "finalizer_calls": 0,
+        "input": {
+          "bytes": 17,
+          "path": "results/marathon82_1061_20261105/generated/inputs/call_tiny_RAIL3_2.txt",
+          "sha256": "c4411c2d694cb2eb1bff6e0ab72f4d7bb8215e7a4fd6f25a5eac2fc7eb2658ba"
+        },
+        "keys": 0,
+        "label": "tiny_RAIL3_2",
+        "model": "RAIL3",
+        "n": 17,
+        "output": {
+          "bytes": 148,
+          "path": "results/marathon82_1061_20261105/generated/outputs/call_tiny_RAIL3_2.json",
+          "sha256": "44e96684fc88ecbe45100a48b7bffdf718dedc9b62f996cfbf4d5dc1c6b95009"
+        },
+        "starts": 170,
+        "supplied_key": false,
+        "wall_seconds": 0.04606170899933204
+      },
+      "case": 2,
+      "keys": 0,
+      "model": "RAIL3",
+      "whole_keys": 170
+    },
+    {
+      "call": {
+        "a": 5,
+        "events": 310,
+        "fault": 0,
+        "finalizer_calls": 30,
+        "input": {
+          "bytes": 17,
+          "path": "results/marathon82_1061_20261105/generated/inputs/call_tiny_RAIL3_3.txt",
+          "sha256": "ba75e4640144d7f694fdde3c50f47a37692a06599c6a48ac2ce79b9f53b19ede"
+        },
+        "keys": 30,
+        "label": "tiny_RAIL3_3",
+        "model": "RAIL3",
+        "n": 17,
+        "output": {
+          "bytes": 1786,
+          "path": "results/marathon82_1061_20261105/generated/outputs/call_tiny_RAIL3_3.json",
+          "sha256": "b561918afc495aeaeb84be824be560e5ca80f8f215d37a29cd637d3fd5cd4bcd"
+        },
+        "starts": 170,
+        "supplied_key": false,
+        "wall_seconds": 0.022107915981905535
+      },
+      "case": 3,
+      "keys": 30,
+      "model": "RAIL3",
+      "whole_keys": 170
+    },
+    {
+      "call": {
+        "a": 5,
+        "events": 290,
+        "fault": 0,
+        "finalizer_calls": 10,
+        "input": {
+          "bytes": 18,
+          "path": "results/marathon82_1061_20261105/generated/inputs/call_tiny_RAIL3_4.txt",
+          "sha256": "555849cd63904f44a25c9f2e721c48db0eff0cdf1368f86975fc5a611c91d6ca"
+        },
+        "keys": 10,
+        "label": "tiny_RAIL3_4",
+        "model": "RAIL3",
+        "n": 17,
+        "output": {
+          "bytes": 704,
+          "path": "results/marathon82_1061_20261105/generated/outputs/call_tiny_RAIL3_4.json",
+          "sha256": "4d60db546a6adb4456333eae0937fab90732e04e5493bd5bcdcdbd7b090b9209"
+        },
+        "starts": 170,
+        "supplied_key": false,
+        "wall_seconds": 0.024300457997014746
+      },
+      "case": 4,
+      "keys": 10,
+      "model": "RAIL3",
+      "whole_keys": 170
+    },
+    {
+      "call": {
+        "a": 5,
+        "events": 280,
+        "fault": 0,
+        "finalizer_calls": 0,
+        "input": {
+          "bytes": 16,
+          "path": "results/marathon82_1061_20261105/generated/inputs/call_tiny_RAIL3_5.txt",
+          "sha256": "84182c0dbf57ab9790bc05055bed28dc9843bed7912703ef6879b79d9c52052e"
+        },
+        "keys": 0,
+        "label": "tiny_RAIL3_5",
+        "model": "RAIL3",
+        "n": 17,
+        "output": {
+          "bytes": 147,
+          "path": "results/marathon82_1061_20261105/generated/outputs/call_tiny_RAIL3_5.json",
+          "sha256": "745b22ffae957e17c6cddfd324407d44a540decf515d7c2b70bf15e6fff722a7"
+        },
+        "starts": 170,
+        "supplied_key": false,
+        "wall_seconds": 0.018880040996009484
+      },
+      "case": 5,
+      "keys": 0,
+      "model": "RAIL3",
+      "whole_keys": 170
+    },
+    {
+      "call": {
+        "a": 5,
+        "events": 330,
+        "fault": 0,
+        "finalizer_calls": 30,
+        "input": {
+          "bytes": 19,
+          "path": "results/marathon82_1061_20261105/generated/inputs/call_tiny_RAIL3_6.txt",
+          "sha256": "094a21112e46546347456a7ee72918f694e469c8ca295752ac4245eb0d781f75"
+        },
+        "keys": 30,
+        "label": "tiny_RAIL3_6",
+        "model": "RAIL3",
+        "n": 17,
+        "output": {
+          "bytes": 1745,
+          "path": "results/marathon82_1061_20261105/generated/outputs/call_tiny_RAIL3_6.json",
+          "sha256": "f7dd4dcfff4f6c60562c3adb2265d7a8c9070630aea619b4f3f19e7cf5d43c52"
+        },
+        "starts": 170,
+        "supplied_key": false,
+        "wall_seconds": 0.01905650002299808
+      },
+      "case": 6,
+      "keys": 30,
+      "model": "RAIL3",
+      "whole_keys": 170
+    },
+    {
+      "call": {
+        "a": 5,
+        "events": 300,
+        "fault": 0,
+        "finalizer_calls": 20,
+        "input": {
+          "bytes": 20,
+          "path": "results/marathon82_1061_20261105/generated/inputs/call_tiny_RAIL3_7.txt",
+          "sha256": "a1c713acfd53b1021bbfc48e6f78c9dfb7a3f4e09890a91854035b92e475164e"
+        },
+        "keys": 20,
+        "label": "tiny_RAIL3_7",
+        "model": "RAIL3",
+        "n": 17,
+        "output": {
+          "bytes": 1202,
+          "path": "results/marathon82_1061_20261105/generated/outputs/call_tiny_RAIL3_7.json",
+          "sha256": "66dd004f7f2712785f59761bb6566dd2247131b2561b8736e68ac1fbb5e3b103"
+        },
+        "starts": 170,
+        "supplied_key": false,
+        "wall_seconds": 0.0196834160014987
+      },
+      "case": 7,
+      "keys": 20,
+      "model": "RAIL3",
+      "whole_keys": 170
+    },
+    {
+      "call": {
+        "a": 5,
+        "events": 280,
+        "fault": 0,
+        "finalizer_calls": 0,
+        "input": {
+          "bytes": 19,
+          "path": "results/marathon82_1061_20261105/generated/inputs/call_tiny_RAIL3_8.txt",
+          "sha256": "71558b3e6c05ea4638bab4bb42fffcf8557810dcdcd739faeb78f66e64304c28"
+        },
+        "keys": 0,
+        "label": "tiny_RAIL3_8",
+        "model": "RAIL3",
+        "n": 17,
+        "output": {
+          "bytes": 148,
+          "path": "results/marathon82_1061_20261105/generated/outputs/call_tiny_RAIL3_8.json",
+          "sha256": "502067c1124a5099226691a28bb86bf38a528385ddd8d478e629b270283b25b8"
+        },
+        "starts": 170,
+        "supplied_key": false,
+        "wall_seconds": 0.019760082999709994
+      },
+      "case": 8,
+      "keys": 0,
+      "model": "RAIL3",
+      "whole_keys": 170
+    },
+    {
+      "call": {
+        "a": 5,
+        "events": 280,
+        "fault": 0,
+        "finalizer_calls": 20,
+        "input": {
+          "bytes": 19,
+          "path": "results/marathon82_1061_20261105/generated/inputs/call_tiny_RAIL3_9.txt",
+          "sha256": "e26bd57144ff7d76d2d0b8aa90c6e3da8e48cf74f3711c2d1f71ab79e0e0ec84"
+        },
+        "keys": 20,
+        "label": "tiny_RAIL3_9",
+        "model": "RAIL3",
+        "n": 17,
+        "output": {
+          "bytes": 1205,
+          "path": "results/marathon82_1061_20261105/generated/outputs/call_tiny_RAIL3_9.json",
+          "sha256": "868f756eb6526da5082f77038b2eff3d69a395cb1e2cea4a52b5f4a39b830faf"
+        },
+        "starts": 170,
+        "supplied_key": false,
+        "wall_seconds": 0.02180870799929835
+      },
+      "case": 9,
+      "keys": 20,
+      "model": "RAIL3",
+      "whole_keys": 170
+    },
+    {
+      "call": {
+        "a": 5,
+        "events": 360,
+        "fault": 0,
+        "finalizer_calls": 10,
+        "input": {
+          "bytes": 19,
+          "path": "results/marathon82_1061_20261105/generated/inputs/call_tiny_RAIL3_10.txt",
+          "sha256": "999a9c9881328bcd01d74244cf72b4005fc3b4e3a49d021eeb2ababeccb0bc69"
+        },
+        "keys": 10,
+        "label": "tiny_RAIL3_10",
+        "model": "RAIL3",
+        "n": 17,
+        "output": {
+          "bytes": 685,
+          "path": "results/marathon82_1061_20261105/generated/outputs/call_tiny_RAIL3_10.json",
+          "sha256": "87892b4e02fefaf41320ccfe287385e96a31c2e9a3de95015675dd07561d9f6f"
+        },
+        "starts": 170,
+        "supplied_key": false,
+        "wall_seconds": 0.02126458298880607
+      },
+      "case": 10,
+      "keys": 10,
+      "model": "RAIL3",
+      "whole_keys": 170
+    },
+    {
+      "call": {
+        "a": 5,
+        "events": 310,
+        "fault": 0,
+        "finalizer_calls": 0,
+        "input": {
+          "bytes": 17,
+          "path": "results/marathon82_1061_20261105/generated/inputs/call_tiny_RAIL3_11.txt",
+          "sha256": "fcc06309e85a07aaf8dab46558e672ea8843ba12bb94789b78a7950afb39d778"
+        },
+        "keys": 0,
+        "label": "tiny_RAIL3_11",
+        "model": "RAIL3",
+        "n": 17,
+        "output": {
+          "bytes": 148,
+          "path": "results/marathon82_1061_20261105/generated/outputs/call_tiny_RAIL3_11.json",
+          "sha256": "fc7eb22312f658d7663f3c4d574049d976979dc47e224be63b8997f5e93ae380"
+        },
+        "starts": 170,
+        "supplied_key": false,
+        "wall_seconds": 0.022135291976155713
+      },
+      "case": 11,
+      "keys": 0,
+      "model": "RAIL3",
+      "whole_keys": 170
+    },
+    {
+      "call": {
+        "a": 5,
+        "events": 825,
+        "fault": 0,
+        "finalizer_calls": 75,
+        "input": {
+          "bytes": 16,
+          "path": "results/marathon82_1061_20261105/generated/inputs/call_tiny_SD_SWAP_0.txt",
+          "sha256": "efa42eec92b6bd0360a8c6836de92da01dbbad28e1d86d04d0b3a899aa82d493"
+        },
+        "keys": 75,
+        "label": "tiny_SD_SWAP_0",
+        "model": "SD_SWAP",
+        "n": 17,
+        "output": {
+          "bytes": 4165,
+          "path": "results/marathon82_1061_20261105/generated/outputs/call_tiny_SD_SWAP_0.json",
+          "sha256": "678fc1d1fc35b47e4a0d27fd4eb05752ca3b3e1a21f1a8d5b243bc3458bddedc"
+        },
+        "starts": 425,
+        "supplied_key": false,
+        "wall_seconds": 0.022210625000298023
+      },
+      "case": 0,
+      "keys": 75,
+      "model": "SD_SWAP",
+      "whole_keys": 425
+    },
+    {
+      "call": {
+        "a": 5,
+        "events": 700,
+        "fault": 0,
+        "finalizer_calls": 50,
+        "input": {
+          "bytes": 19,
+          "path": "results/marathon82_1061_20261105/generated/inputs/call_tiny_SD_SWAP_1.txt",
+          "sha256": "95b4273201675e7b3793cbe9d29987bbbf88d0f57ed9f428146e850a66d7520a"
+        },
+        "keys": 50,
+        "label": "tiny_SD_SWAP_1",
+        "model": "SD_SWAP",
+        "n": 17,
+        "output": {
+          "bytes": 2815,
+          "path": "results/marathon82_1061_20261105/generated/outputs/call_tiny_SD_SWAP_1.json",
+          "sha256": "3df86cbef09498d4f78aaedf0d19a77997f1814473ec41451d1aafc33477920f"
+        },
+        "starts": 425,
+        "supplied_key": false,
+        "wall_seconds": 0.057309958996484056
+      },
+      "case": 1,
+      "keys": 50,
+      "model": "SD_SWAP",
+      "whole_keys": 425
+    },
+    {
+      "call": {
+        "a": 5,
+        "events": 775,
+        "fault": 0,
+        "finalizer_calls": 0,
+        "input": {
+          "bytes": 19,
+          "path": "results/marathon82_1061_20261105/generated/inputs/call_tiny_SD_SWAP_2.txt",
+          "sha256": "db6afdd1f37e1bd3d7f92941756ccc3f42c2f840422c9b3aa2309a26d283178c"
+        },
+        "keys": 0,
+        "label": "tiny_SD_SWAP_2",
+        "model": "SD_SWAP",
+        "n": 17,
+        "output": {
+          "bytes": 148,
+          "path": "results/marathon82_1061_20261105/generated/outputs/call_tiny_SD_SWAP_2.json",
+          "sha256": "e3bd72b57f90a2cee1ad29da4a57b15c4371fe143d29f987ce937c5ca2120a5f"
+        },
+        "starts": 425,
+        "supplied_key": false,
+        "wall_seconds": 0.018517457996495068
+      },
+      "case": 2,
+      "keys": 0,
+      "model": "SD_SWAP",
+      "whole_keys": 425
+    },
+    {
+      "call": {
+        "a": 5,
+        "events": 700,
+        "fault": 0,
+        "finalizer_calls": 50,
+        "input": {
+          "bytes": 18,
+          "path": "results/marathon82_1061_20261105/generated/inputs/call_tiny_SD_SWAP_3.txt",
+          "sha256": "a9c64dddf5cf69b65a8507b9018f6bcc80b55f4887f8625fa5daf037d20aaa22"
+        },
+        "keys": 50,
+        "label": "tiny_SD_SWAP_3",
+        "model": "SD_SWAP",
+        "n": 17,
+        "output": {
+          "bytes": 2765,
+          "path": "results/marathon82_1061_20261105/generated/outputs/call_tiny_SD_SWAP_3.json",
+          "sha256": "95b48d79294bf4b40f27b7f560d591706012990e3d88015579a65731e3439a3b"
+        },
+        "starts": 425,
+        "supplied_key": false,
+        "wall_seconds": 0.02258008299395442
+      },
+      "case": 3,
+      "keys": 50,
+      "model": "SD_SWAP",
+      "whole_keys": 425
+    },
+    {
+      "call": {
+        "a": 5,
+        "events": 700,
+        "fault": 0,
+        "finalizer_calls": 25,
+        "input": {
+          "bytes": 17,
+          "path": "results/marathon82_1061_20261105/generated/inputs/call_tiny_SD_SWAP_4.txt",
+          "sha256": "152411df1ba4edf033dd78156849d9f5e88073e9db61a61207b243f36ad61717"
+        },
+        "keys": 25,
+        "label": "tiny_SD_SWAP_4",
+        "model": "SD_SWAP",
+        "n": 17,
+        "output": {
+          "bytes": 1516,
+          "path": "results/marathon82_1061_20261105/generated/outputs/call_tiny_SD_SWAP_4.json",
+          "sha256": "a598d40582f815230889320c8d9f726126b9dae937cd9927039f53a7a270ae70"
+        },
+        "starts": 425,
+        "supplied_key": false,
+        "wall_seconds": 0.05583100000512786
+      },
+      "case": 4,
+      "keys": 25,
+      "model": "SD_SWAP",
+      "whole_keys": 425
+    },
+    {
+      "call": {
+        "a": 5,
+        "events": 675,
+        "fault": 0,
+        "finalizer_calls": 0,
+        "input": {
+          "bytes": 19,
+          "path": "results/marathon82_1061_20261105/generated/inputs/call_tiny_SD_SWAP_5.txt",
+          "sha256": "d8c6281baadd544ffd62539ccbb9e354f600338c5b684d3c7a613524b30e4410"
+        },
+        "keys": 0,
+        "label": "tiny_SD_SWAP_5",
+        "model": "SD_SWAP",
+        "n": 17,
+        "output": {
+          "bytes": 148,
+          "path": "results/marathon82_1061_20261105/generated/outputs/call_tiny_SD_SWAP_5.json",
+          "sha256": "218f28e71aa71046dd5be9ae7538413fde9aed56532811d5cadadb509044c0c7"
+        },
+        "starts": 425,
+        "supplied_key": false,
+        "wall_seconds": 0.023911583004519343
+      },
+      "case": 5,
+      "keys": 0,
+      "model": "SD_SWAP",
+      "whole_keys": 425
+    },
+    {
+      "call": {
+        "a": 5,
+        "events": 775,
+        "fault": 0,
+        "finalizer_calls": 50,
+        "input": {
+          "bytes": 17,
+          "path": "results/marathon82_1061_20261105/generated/inputs/call_tiny_SD_SWAP_6.txt",
+          "sha256": "f7f40de5e44dc483b11f073cf6a7b0563b310aaa53a9b88ff559407d83d2153e"
+        },
+        "keys": 50,
+        "label": "tiny_SD_SWAP_6",
+        "model": "SD_SWAP",
+        "n": 17,
+        "output": {
+          "bytes": 2815,
+          "path": "results/marathon82_1061_20261105/generated/outputs/call_tiny_SD_SWAP_6.json",
+          "sha256": "55fb9cfccdc405c62728c0fc126f1b738dfab22d333ae6c2b3bb86e2aaa646ce"
+        },
+        "starts": 425,
+        "supplied_key": false,
+        "wall_seconds": 0.022285374987404794
+      },
+      "case": 6,
+      "keys": 50,
+      "model": "SD_SWAP",
+      "whole_keys": 425
+    },
+    {
+      "call": {
+        "a": 5,
+        "events": 625,
+        "fault": 0,
+        "finalizer_calls": 25,
+        "input": {
+          "bytes": 20,
+          "path": "results/marathon82_1061_20261105/generated/inputs/call_tiny_SD_SWAP_7.txt",
+          "sha256": "6c1d9886865de2841eccb00b07e88e20be6f368ab0b53891c36719bac46b69c4"
+        },
+        "keys": 25,
+        "label": "tiny_SD_SWAP_7",
+        "model": "SD_SWAP",
+        "n": 17,
+        "output": {
+          "bytes": 1516,
+          "path": "results/marathon82_1061_20261105/generated/outputs/call_tiny_SD_SWAP_7.json",
+          "sha256": "d0526d0f00524939ec07199b09e40a67ccb6a34d6779bed9e4c18b03ff48b049"
+        },
+        "starts": 425,
+        "supplied_key": false,
+        "wall_seconds": 0.054339458991307765
+      },
+      "case": 7,
+      "keys": 25,
+      "model": "SD_SWAP",
+      "whole_keys": 425
+    },
+    {
+      "call": {
+        "a": 5,
+        "events": 775,
+        "fault": 0,
+        "finalizer_calls": 0,
+        "input": {
+          "bytes": 17,
+          "path": "results/marathon82_1061_20261105/generated/inputs/call_tiny_SD_SWAP_8.txt",
+          "sha256": "ad905938de44e16d95773b122646bfee638a8b9773c4e47ab0fe609e84e89787"
+        },
+        "keys": 0,
+        "label": "tiny_SD_SWAP_8",
+        "model": "SD_SWAP",
+        "n": 17,
+        "output": {
+          "bytes": 148,
+          "path": "results/marathon82_1061_20261105/generated/outputs/call_tiny_SD_SWAP_8.json",
+          "sha256": "cc12b6d262d729ece1df7c34a6930da7671e9bb0a6fe80777de2441b4c8fc364"
+        },
+        "starts": 425,
+        "supplied_key": false,
+        "wall_seconds": 0.07589458298753016
+      },
+      "case": 8,
+      "keys": 0,
+      "model": "SD_SWAP",
+      "whole_keys": 425
+    },
+    {
+      "call": {
+        "a": 5,
+        "events": 725,
+        "fault": 0,
+        "finalizer_calls": 50,
+        "input": {
+          "bytes": 17,
+          "path": "results/marathon82_1061_20261105/generated/inputs/call_tiny_SD_SWAP_9.txt",
+          "sha256": "4467de0cc9710179a6f99786d521acbe80cf753fef8fd717ff6ec1953eae4c55"
+        },
+        "keys": 50,
+        "label": "tiny_SD_SWAP_9",
+        "model": "SD_SWAP",
+        "n": 17,
+        "output": {
+          "bytes": 2812,
+          "path": "results/marathon82_1061_20261105/generated/outputs/call_tiny_SD_SWAP_9.json",
+          "sha256": "b834722b76e7ce3511fdd2438bb24b258347ac6171b5a8b9c243ef118ba7a0a1"
+        },
+        "starts": 425,
+        "supplied_key": false,
+        "wall_seconds": 0.059510249993763864
+      },
+      "case": 9,
+      "keys": 50,
+      "model": "SD_SWAP",
+      "whole_keys": 425
+    },
+    {
+      "call": {
+        "a": 5,
+        "events": 700,
+        "fault": 0,
+        "finalizer_calls": 25,
+        "input": {
+          "bytes": 18,
+          "path": "results/marathon82_1061_20261105/generated/inputs/call_tiny_SD_SWAP_10.txt",
+          "sha256": "7e21771bd6b59c8d00a1bcddd4db3e2ce094d8653179a1d335c8804c17b4699f"
+        },
+        "keys": 25,
+        "label": "tiny_SD_SWAP_10",
+        "model": "SD_SWAP",
+        "n": 17,
+        "output": {
+          "bytes": 1516,
+          "path": "results/marathon82_1061_20261105/generated/outputs/call_tiny_SD_SWAP_10.json",
+          "sha256": "890da1a611cbee018038f09a8c79cab51468e939f37f77711cc6608a1a20419e"
+        },
+        "starts": 425,
+        "supplied_key": false,
+        "wall_seconds": 0.019640583981527016
+      },
+      "case": 10,
+      "keys": 25,
+      "model": "SD_SWAP",
+      "whole_keys": 425
+    },
+    {
+      "call": {
+        "a": 5,
+        "events": 725,
+        "fault": 0,
+        "finalizer_calls": 0,
+        "input": {
+          "bytes": 19,
+          "path": "results/marathon82_1061_20261105/generated/inputs/call_tiny_SD_SWAP_11.txt",
+          "sha256": "7017645945c7f3bc9c86d41a6875907b5cc5154045add234326d801984da5025"
+        },
+        "keys": 0,
+        "label": "tiny_SD_SWAP_11",
+        "model": "SD_SWAP",
+        "n": 17,
+        "output": {
+          "bytes": 148,
+          "path": "results/marathon82_1061_20261105/generated/outputs/call_tiny_SD_SWAP_11.json",
+          "sha256": "9a439ec86f5291fc22ec65fee7384a6f631e0165e6857d9a338c0b60f8403321"
+        },
+        "starts": 425,
+        "supplied_key": false,
+        "wall_seconds": 0.02046083300956525
+      },
+      "case": 11,
+      "keys": 0,
+      "model": "SD_SWAP",
+      "whole_keys": 425
+    }
+  ],
+  "reduced_sets": 36,
+  "source": {
+    "bytes": 5108,
+    "path": "scripts/m82_1061_engine.cpp",
+    "sha256": "3cf354741fa37217691b692f5b5275aa820b85feeffc56d2f1933038e9723969"
+  },
+  "status": "TWO_PASS_ONE_FAILED_CONTROL",
+  "supplied_truths": [
+    {
+      "call": {
+        "a": 27,
+        "events": 1027,
+        "fault": 0,
+        "finalizer_calls": 1,
+        "input": {
+          "bytes": 3009,
+          "path": "results/marathon82_1061_20261105/generated/inputs/call_truth_FOLD4_0.txt",
+          "sha256": "de198e53fa86db1e8da151e09843b5442d086d3ac8b1a6dfbe7d82bb44b18b32"
+        },
+        "keys": 1,
+        "label": "truth_FOLD4_0",
+        "model": "FOLD4",
+        "n": 83,
+        "output": {
+          "bytes": 5607,
+          "path": "results/marathon82_1061_20261105/generated/outputs/call_truth_FOLD4_0.json",
+          "sha256": "524702785e064f063830ed74dcc6e86ebc06faa33ae3fb834d3e5d91112d5497"
+        },
+        "starts": 1,
+        "supplied_key": true,
+        "wall_seconds": 0.020960249996278435
+      },
+      "case": 0,
+      "characters": 1027,
+      "facts": {
+        "copies": 18,
+        "doubles": 0,
+        "forks": 36,
+        "labels": 83,
+        "lengths": [
+          98,
+          102,
+          117,
+          101,
+          136,
+          123,
+          118,
+          119,
+          113
+        ],
+        "mask49": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          true,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "max_count": 23,
+        "pearson": 83.68062317429407
+      },
+      "model": "FOLD4",
+      "reencrypted": 1027
+    },
+    {
+      "call": {
+        "a": 27,
+        "events": 1027,
+        "fault": 0,
+        "finalizer_calls": 1,
+        "input": {
+          "bytes": 2996,
+          "path": "results/marathon82_1061_20261105/generated/inputs/call_truth_FOLD4_1.txt",
+          "sha256": "2cb305eebfca78756ece259263ae9b5a043f93801b405f62f4df6a0610f3bd8b"
+        },
+        "keys": 1,
+        "label": "truth_FOLD4_1",
+        "model": "FOLD4",
+        "n": 83,
+        "output": {
+          "bytes": 5570,
+          "path": "results/marathon82_1061_20261105/generated/outputs/call_truth_FOLD4_1.json",
+          "sha256": "0248298b768aa8f7ac8b34cc136877b4739b68f6e718dc5be7448a6a1b28b994"
+        },
+        "starts": 1,
+        "supplied_key": true,
+        "wall_seconds": 0.024783958011539653
+      },
+      "case": 1,
+      "characters": 1027,
+      "facts": {
+        "copies": 18,
+        "doubles": 0,
+        "forks": 36,
+        "labels": 83,
+        "lengths": [
+          98,
+          102,
+          117,
+          101,
+          136,
+          123,
+          118,
+          119,
+          113
+        ],
+        "mask49": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          true,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "max_count": 27,
+        "pearson": 131.524829600779
+      },
+      "model": "FOLD4",
+      "reencrypted": 1027
+    },
+    {
+      "call": {
+        "a": 27,
+        "events": 1027,
+        "fault": 0,
+        "finalizer_calls": 1,
+        "input": {
+          "bytes": 3018,
+          "path": "results/marathon82_1061_20261105/generated/inputs/call_truth_FOLD4_2.txt",
+          "sha256": "4876a43b199361da54e92f762b7bae964b4e83e5433d5e2f99ddf612c002ee91"
+        },
+        "keys": 1,
+        "label": "truth_FOLD4_2",
+        "model": "FOLD4",
+        "n": 83,
+        "output": {
+          "bytes": 5696,
+          "path": "results/marathon82_1061_20261105/generated/outputs/call_truth_FOLD4_2.json",
+          "sha256": "b4220b32f38bb34bb8116f588d8cd2aca5a738c0e08ad1d1283d1af3574d2377"
+        },
+        "starts": 1,
+        "supplied_key": true,
+        "wall_seconds": 0.022803583007771522
+      },
+      "case": 2,
+      "characters": 1027,
+      "facts": {
+        "copies": 18,
+        "doubles": 0,
+        "forks": 36,
+        "labels": 83,
+        "lengths": [
+          98,
+          102,
+          117,
+          101,
+          136,
+          123,
+          118,
+          119,
+          113
+        ],
+        "mask49": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          true,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "max_count": 23,
+        "pearson": 130.2317429406037
+      },
+      "model": "FOLD4",
+      "reencrypted": 1027
+    },
+    {
+      "call": {
+        "a": 27,
+        "events": 1027,
+        "fault": 0,
+        "finalizer_calls": 1,
+        "input": {
+          "bytes": 2999,
+          "path": "results/marathon82_1061_20261105/generated/inputs/call_truth_FOLD4_3.txt",
+          "sha256": "d8de1d26d25ff03a079f9a7a8c762416115c53c803414da35f94ccb2c2ff37b3"
+        },
+        "keys": 1,
+        "label": "truth_FOLD4_3",
+        "model": "FOLD4",
+        "n": 83,
+        "output": {
+          "bytes": 5576,
+          "path": "results/marathon82_1061_20261105/generated/outputs/call_truth_FOLD4_3.json",
+          "sha256": "af2dc30bfeae58a677eaad57703442aefe619b458b50963bd3f0feead16d88fa"
+        },
+        "starts": 1,
+        "supplied_key": true,
+        "wall_seconds": 0.09002412500558421
+      },
+      "case": 3,
+      "characters": 1027,
+      "facts": {
+        "copies": 18,
+        "doubles": 0,
+        "forks": 36,
+        "labels": 83,
+        "lengths": [
+          98,
+          102,
+          117,
+          101,
+          136,
+          123,
+          118,
+          119,
+          113
+        ],
+        "mask49": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          false,
+          false,
+          true,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          true,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          true,
+          false,
+          false,
+          false,
+          false
+        ],
+        "max_count": 24,
+        "pearson": 116.33106134371958
+      },
+      "model": "FOLD4",
+      "reencrypted": 1027
+    },
+    {
+      "call": {
+        "a": 27,
+        "events": 1027,
+        "fault": 0,
+        "finalizer_calls": 1,
+        "input": {
+          "bytes": 3009,
+          "path": "results/marathon82_1061_20261105/generated/inputs/call_truth_RAIL3_0.txt",
+          "sha256": "a535cab6a1197e5c57a6b852189706ade70cc7619504f3be98b72925959cca42"
+        },
+        "keys": 1,
+        "label": "truth_RAIL3_0",
+        "model": "RAIL3",
+        "n": 83,
+        "output": {
+          "bytes": 5671,
+          "path": "results/marathon82_1061_20261105/generated/outputs/call_truth_RAIL3_0.json",
+          "sha256": "1fb259c6bd88cdfb4cd3f8db660d88234bfc963abbb0c93db838d924d0fcf176"
+        },
+        "starts": 1,
+        "supplied_key": true,
+        "wall_seconds": 0.021348375012166798
+      },
+      "case": 0,
+      "characters": 1027,
+      "facts": {
+        "copies": 18,
+        "doubles": 0,
+        "forks": 36,
+        "labels": 83,
+        "lengths": [
+          98,
+          102,
+          117,
+          101,
+          136,
+          123,
+          118,
+          119,
+          113
+        ],
+        "mask49": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "max_count": 23,
+        "pearson": 127.80720545277508
+      },
+      "model": "RAIL3",
+      "reencrypted": 1027
+    },
+    {
+      "call": {
+        "a": 27,
+        "events": 1027,
+        "fault": 0,
+        "finalizer_calls": 1,
+        "input": {
+          "bytes": 2969,
+          "path": "results/marathon82_1061_20261105/generated/inputs/call_truth_RAIL3_1.txt",
+          "sha256": "5f18ea8013c5a2990b36dee785d9b422789049c5ebb2d00b752db92d406ba63e"
+        },
+        "keys": 1,
+        "label": "truth_RAIL3_1",
+        "model": "RAIL3",
+        "n": 83,
+        "output": {
+          "bytes": 5614,
+          "path": "results/marathon82_1061_20261105/generated/outputs/call_truth_RAIL3_1.json",
+          "sha256": "b56cce90155723168152be9e0d866dc119e303064c380390601a88d0bba2158c"
+        },
+        "starts": 1,
+        "supplied_key": true,
+        "wall_seconds": 0.02112133300397545
+      },
+      "case": 1,
+      "characters": 1027,
+      "facts": {
+        "copies": 18,
+        "doubles": 0,
+        "forks": 36,
+        "labels": 83,
+        "lengths": [
+          98,
+          102,
+          117,
+          101,
+          136,
+          123,
+          118,
+          119,
+          113
+        ],
+        "mask49": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          true,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "max_count": 22,
+        "pearson": 111.1587147030185
+      },
+      "model": "RAIL3",
+      "reencrypted": 1027
+    },
+    {
+      "call": {
+        "a": 27,
+        "events": 1027,
+        "fault": 0,
+        "finalizer_calls": 1,
+        "input": {
+          "bytes": 2993,
+          "path": "results/marathon82_1061_20261105/generated/inputs/call_truth_RAIL3_2.txt",
+          "sha256": "454c66967275c1b72adb1b71af2fb1553b115eff393ba8e1978d7f73c0eb6045"
+        },
+        "keys": 1,
+        "label": "truth_RAIL3_2",
+        "model": "RAIL3",
+        "n": 83,
+        "output": {
+          "bytes": 5664,
+          "path": "results/marathon82_1061_20261105/generated/outputs/call_truth_RAIL3_2.json",
+          "sha256": "eb5fa6b2f885bad0872039db6604002c4579b880e4a92c28117e7deb6f60b3c8"
+        },
+        "starts": 1,
+        "supplied_key": true,
+        "wall_seconds": 0.021003292000386864
+      },
+      "case": 2,
+      "characters": 1027,
+      "facts": {
+        "copies": 18,
+        "doubles": 0,
+        "forks": 36,
+        "labels": 83,
+        "lengths": [
+          98,
+          102,
+          117,
+          101,
+          136,
+          123,
+          118,
+          119,
+          113
+        ],
+        "mask49": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "max_count": 22,
+        "pearson": 116.33106134371958
+      },
+      "model": "RAIL3",
+      "reencrypted": 1027
+    },
+    {
+      "call": {
+        "a": 27,
+        "events": 1027,
+        "fault": 0,
+        "finalizer_calls": 1,
+        "input": {
+          "bytes": 3000,
+          "path": "results/marathon82_1061_20261105/generated/inputs/call_truth_RAIL3_3.txt",
+          "sha256": "92dbebb77fbd78ded27d75bd922d88f346564d8d4d0aaa3ba5f90bec59711cb2"
+        },
+        "keys": 1,
+        "label": "truth_RAIL3_3",
+        "model": "RAIL3",
+        "n": 83,
+        "output": {
+          "bytes": 5596,
+          "path": "results/marathon82_1061_20261105/generated/outputs/call_truth_RAIL3_3.json",
+          "sha256": "54e7416e9bf325e98cfe27fc7f2ce5b1bb3fc06e88d6a457aab773b71ee603d7"
+        },
+        "starts": 1,
+        "supplied_key": true,
+        "wall_seconds": 0.020077291992492974
+      },
+      "case": 3,
+      "characters": 1027,
+      "facts": {
+        "copies": 18,
+        "doubles": 0,
+        "forks": 36,
+        "labels": 83,
+        "lengths": [
+          98,
+          102,
+          117,
+          101,
+          136,
+          123,
+          118,
+          119,
+          113
+        ],
+        "mask49": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          true,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "max_count": 22,
+        "pearson": 94.51022395326193
+      },
+      "model": "RAIL3",
+      "reencrypted": 1027
+    },
+    {
+      "call": {
+        "a": 27,
+        "events": 1027,
+        "fault": 0,
+        "finalizer_calls": 1,
+        "input": {
+          "bytes": 3008,
+          "path": "results/marathon82_1061_20261105/generated/inputs/call_truth_SD_SWAP_0.txt",
+          "sha256": "229bafc79226aa1eea2d1dbb3419001ad9913200e82376adb43948c600a23194"
+        },
+        "keys": 1,
+        "label": "truth_SD_SWAP_0",
+        "model": "SD_SWAP",
+        "n": 83,
+        "output": {
+          "bytes": 5716,
+          "path": "results/marathon82_1061_20261105/generated/outputs/call_truth_SD_SWAP_0.json",
+          "sha256": "9fc81b5fb7221979c785346e388c88b2faef7d52e4ce2537f3d62aeb79644a1c"
+        },
+        "starts": 1,
+        "supplied_key": true,
+        "wall_seconds": 0.02798062501824461
+      },
+      "case": 0,
+      "characters": 1027,
+      "facts": {
+        "copies": 18,
+        "doubles": 0,
+        "forks": 36,
+        "labels": 83,
+        "lengths": [
+          98,
+          102,
+          117,
+          101,
+          136,
+          123,
+          118,
+          119,
+          113
+        ],
+        "mask49": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          false,
+          false,
+          false,
+          false,
+          true,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          true,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "max_count": 28,
+        "pearson": 132.3330087633885
+      },
+      "model": "SD_SWAP",
+      "reencrypted": 1027
+    },
+    {
+      "call": {
+        "a": 27,
+        "events": 1027,
+        "fault": 0,
+        "finalizer_calls": 1,
+        "input": {
+          "bytes": 3004,
+          "path": "results/marathon82_1061_20261105/generated/inputs/call_truth_SD_SWAP_1.txt",
+          "sha256": "667aaa14b3ee8efdb63d87b4b239dda08ddf7e51068173df52f48288bb8225af"
+        },
+        "keys": 1,
+        "label": "truth_SD_SWAP_1",
+        "model": "SD_SWAP",
+        "n": 83,
+        "output": {
+          "bytes": 5613,
+          "path": "results/marathon82_1061_20261105/generated/outputs/call_truth_SD_SWAP_1.json",
+          "sha256": "f29955812107f74b6a766e7da44dc11ce324f3f098ff8993d4cfef10c81374ab"
+        },
+        "starts": 1,
+        "supplied_key": true,
+        "wall_seconds": 0.026174291997449473
+      },
+      "case": 1,
+      "characters": 1027,
+      "facts": {
+        "copies": 18,
+        "doubles": 0,
+        "forks": 36,
+        "labels": 83,
+        "lengths": [
+          98,
+          102,
+          117,
+          101,
+          136,
+          123,
+          118,
+          119,
+          113
+        ],
+        "mask49": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          true,
+          false,
+          false
+        ],
+        "max_count": 27,
+        "pearson": 153.0223953261928
+      },
+      "model": "SD_SWAP",
+      "reencrypted": 1027
+    },
+    {
+      "call": {
+        "a": 27,
+        "events": 1027,
+        "fault": 0,
+        "finalizer_calls": 1,
+        "input": {
+          "bytes": 2998,
+          "path": "results/marathon82_1061_20261105/generated/inputs/call_truth_SD_SWAP_2.txt",
+          "sha256": "3129268016c782e3b008bc739dbf45b7f181976bb10225fb644db823d70f81ec"
+        },
+        "keys": 1,
+        "label": "truth_SD_SWAP_2",
+        "model": "SD_SWAP",
+        "n": 83,
+        "output": {
+          "bytes": 5648,
+          "path": "results/marathon82_1061_20261105/generated/outputs/call_truth_SD_SWAP_2.json",
+          "sha256": "7ba223ba600bbb886796cf823f74a74fcc3161c2239ed1364cbf3d1bd0ff1aed"
+        },
+        "starts": 1,
+        "supplied_key": true,
+        "wall_seconds": 0.02666141599183902
+      },
+      "case": 2,
+      "characters": 1027,
+      "facts": {
+        "copies": 18,
+        "doubles": 0,
+        "forks": 36,
+        "labels": 83,
+        "lengths": [
+          98,
+          102,
+          117,
+          101,
+          136,
+          123,
+          118,
+          119,
+          113
+        ],
+        "mask49": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          false,
+          true,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "max_count": 20,
+        "pearson": 84.97370983446933
+      },
+      "model": "SD_SWAP",
+      "reencrypted": 1027
+    },
+    {
+      "call": {
+        "a": 27,
+        "events": 1027,
+        "fault": 0,
+        "finalizer_calls": 1,
+        "input": {
+          "bytes": 2993,
+          "path": "results/marathon82_1061_20261105/generated/inputs/call_truth_SD_SWAP_3.txt",
+          "sha256": "7887639c746425ef76a2bdb8ddba743eb9f316c940df85c197c0ad5c29ad38db"
+        },
+        "keys": 1,
+        "label": "truth_SD_SWAP_3",
+        "model": "SD_SWAP",
+        "n": 83,
+        "output": {
+          "bytes": 5574,
+          "path": "results/marathon82_1061_20261105/generated/outputs/call_truth_SD_SWAP_3.json",
+          "sha256": "bdf5e6d2b4425cb093771cffd3decabec4865f7fc202af258020a61e39c9d024"
+        },
+        "starts": 1,
+        "supplied_key": true,
+        "wall_seconds": 0.02514683300978504
+      },
+      "case": 3,
+      "characters": 1027,
+      "facts": {
+        "copies": 18,
+        "doubles": 0,
+        "forks": 36,
+        "labels": 83,
+        "lengths": [
+          98,
+          102,
+          117,
+          101,
+          136,
+          123,
+          118,
+          119,
+          113
+        ],
+        "mask49": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          true,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "max_count": 27,
+        "pearson": 118.27069133398248
+      },
+      "model": "SD_SWAP",
+      "reencrypted": 1027
+    }
+  ],
+  "truth_characters": 12324
+}

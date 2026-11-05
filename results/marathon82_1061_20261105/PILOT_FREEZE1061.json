@@ -1,0 +1,113 @@
+{
+  "all_key_domain": "KEY_CANONICAL1061,all canonical triples",
+  "alphabet": "abcdefghijklmnopqrstuvwxyz ",
+  "binary": {
+    "bytes": 56616,
+    "path": "results/marathon82_1061_20261105/generated/engine",
+    "sha256": "7de74fead4924547a449404c5e58d9bea26cb3b87b5ec2b7b980797fd84d78d8"
+  },
+  "books": [
+    60001,
+    60010
+  ],
+  "code": [
+    {
+      "bytes": 3080,
+      "path": "scripts/m82_1061_common.py",
+      "sha256": "243e7b4cd04515eaa8c9452d36a7f132ed8b4986e1020dc5118a162ea9277ae9"
+    },
+    {
+      "bytes": 10032,
+      "path": "scripts/m82_1061_models.py",
+      "sha256": "330748ba6447ce9cfe5ceb7a9bf326cbed02260ce7dd254e50f98f49444f64fa"
+    },
+    {
+      "bytes": 2528,
+      "path": "scripts/m82_1061_deck.py",
+      "sha256": "34deb1d76d068f3e099b87f0d8e8f4a49f3974b388f7b1de14cf05ae29541873"
+    },
+    {
+      "bytes": 5108,
+      "path": "scripts/m82_1061_engine.cpp",
+      "sha256": "3cf354741fa37217691b692f5b5275aa820b85feeffc56d2f1933038e9723969"
+    },
+    {
+      "bytes": 3869,
+      "path": "scripts/m82_1061_source.py",
+      "sha256": "32838ba01b2589f9aff9c19dad4b1f81b4629bac4b55007ba5e9adcb2c389cbe"
+    },
+    {
+      "bytes": 2514,
+      "path": "scripts/m82_1061_oracle.py",
+      "sha256": "7b454c536bfb417f9007fdb0a7d81dcf19817b08841d0803e909ffe32ee7d856"
+    },
+    {
+      "bytes": 3270,
+      "path": "scripts/m82_1061_nulls.py",
+      "sha256": "fa7a55e1f98f2a350d0924e100964039e3544a2099da9d93c555d0b60eb2c77a"
+    },
+    {
+      "bytes": 5963,
+      "path": "scripts/m82_1061_campaign.py",
+      "sha256": "b074a964e9fdc773475b3249b65754576c19e6e36dfa5be9e1cf2fbfe5b13832"
+    },
+    {
+      "bytes": 3530,
+      "path": "scripts/m82_1061_readability.py",
+      "sha256": "2aa07f762dc25f7f3e90744ccf028d8ea517947ea8b87e8d59e31b0b4ce80f4b"
+    }
+  ],
+  "controls": {
+    "bytes": 73626,
+    "path": "results/marathon82_1061_20261105/CONTROLS1061.json",
+    "sha256": "9ebe3c8300e589a62738885b0bbd199cbce693cb88f946cc67c08b058b670a48"
+  },
+  "framing": [
+    98,
+    102,
+    117,
+    101,
+    136,
+    123,
+    118,
+    119,
+    113
+  ],
+  "key_seeds": "1061310000+100*m+i",
+  "models": [
+    "RAIL3",
+    "SD_SWAP"
+  ],
+  "null_seeds": "1061320000+100*m+i",
+  "null_sources": [
+    {
+      "bytes": 1883,
+      "path": "scripts/cl1030_null_kernel.cpp",
+      "sha256": "2c69eeeee1e5d69b652283e9b0e5a619e20a0748d5cc93e3c667ae87b9803fe0"
+    },
+    {
+      "bytes": 1698,
+      "path": "scripts/cl1030_null_detect.cpp",
+      "sha256": "8b352a22510afdadfcfeefa0d87b38b6192b992d61a8f09d5d3282515674c772"
+    }
+  ],
+  "nulls_per_model": 4,
+  "per_call_cap_seconds": 60,
+  "plants_per_model": 4,
+  "readability_card": {
+    "bytes": 2216,
+    "path": "results/marathon82_1061_20261105/READABILITY_CARD1061.json",
+    "sha256": "b3b379c4b52166e256a0578d626862da25cea0b171752b59fb32ba4adb10c710"
+  },
+  "seal": "All16 output packets across both admitted machines sealed before reopening any evaluator answer. Procedural same-executor separation,not OS-enforced.",
+  "selection": "Lexicographically first complete legal key; report every legal key/text. No score,crib,source offset or book identity reaches solver.",
+  "source_law": "SOURCE_FREEZE1061 unchanged. No source/key redraw; four fixed plants even if a diagnostic fails.",
+  "source_seeds": "1061300000+100*m+i",
+  "sources": {
+    "bytes": 7822,
+    "path": "results/marathon82_1061_20261105/SOURCES1061.json",
+    "sha256": "cea3bf46140aea79e8f004a52f8790fdacf06f5afb52fc4c73479af3fce7e2bc"
+  },
+  "success": "4/4 recoveries>=98%,every residual certified legal ciphertext-equivalent,all9 exact reencryption; unique plaintext requires exact.0null legal emissions.",
+  "workers": 1
+}
