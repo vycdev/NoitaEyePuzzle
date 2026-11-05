@@ -1,0 +1,50 @@
+{
+  "AGENTS_unchanged": true,
+  "artifact_budget": "Required checkpoint tool runs on actual staged set immediately before commit",
+  "checks": [
+    {
+      "command": [
+        "/Users/vycdev/eyeloop/venv/bin/python",
+        "scripts/build_research_map.py"
+      ],
+      "returncode": 0,
+      "stderr": "",
+      "stdout": "{\"status\": \"PASS\", \"output\": \"research-map.html\", \"nodes\": 243, \"routes\": 7, \"scoped_exclusions\": 71}\n"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_research_map.cjs"
+      ],
+      "returncode": 0,
+      "stderr": "",
+      "stdout": "✔ ledger is one rooted tree with every node reachable and no orphan or cycle (9.109291ms)\n✔ search returns a matching leaf and its ancestors, without unrelated leaves (16.63275ms)\n✔ scoped-exclusion filtering keeps open ancestors visible (4.360042ms)\n✔ focus and pinned filters select only their own matches while retaining paths (7.888541ms)\n✔ calibration and capped Eye evidence stay separate and the root remains unsolved (0.903291ms)\n✔ every branch has a concrete entry condition and stopped searches have a revisit gate (466.957083ms)\n✔ rule paths preserve scope and route coverage accounts for every descendant once (5.730584ms)\n✔ guided steps retain ancestors and immediate choices without pulling in other branches (0.780667ms)\n✔ child groups preserve direct parent choices and subtree counts keep statuses separate (5.836625ms)\n✔ page script references only IDs present in the HTML template (1.392375ms)\n✔ actual page script renders, selects details, filters, and pins through DOM events (253.503917ms)\nℹ tests 11\nℹ suites 0\nℹ pass 11\nℹ fail 0\nℹ cancelled 0\nℹ skipped 0\nℹ todo 0\nℹ duration_ms 792.806666\n"
+    },
+    {
+      "command": [
+        "/Users/vycdev/eyeloop/venv/bin/python",
+        "scripts/build_research_map.py",
+        "--check"
+      ],
+      "returncode": 0,
+      "stderr": "",
+      "stdout": "{\"status\": \"PASS\", \"output\": \"research-map.html\", \"nodes\": 243, \"routes\": 7, \"scoped_exclusions\": 71}\n"
+    }
+  ],
+  "other_clone_writes": false,
+  "protected_job_touched": false,
+  "recount": {
+    "bytes": 80955,
+    "path": "results/marathon84_1073_20261105/RECOUNT1073.json",
+    "sha256": "d8f6795958a388edc8926e6e062444befe72af18e26403a3edca141abdb42487"
+  },
+  "seed_replay": {
+    "bytes": 24168,
+    "path": "results/marathon84_1073_20261105/SEED_REPLAY1073.json",
+    "sha256": "c5010414349c6848dc4a2d615ba964a477ca45eb7ceb8592f8e9728369062d82"
+  },
+  "status": "PASS",
+  "syntax": "All owned Python ASTs parse",
+  "threads": 1,
+  "workers": 1
+}

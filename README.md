@@ -1,9 +1,9 @@
 # Noita Eye Messages
 
-**Copy-core validation is CORES_WEAK. No readable Eye text appeared.**
+**Marathon84: four finite decoders pass fresh recovery gates; all four Eye censuses are empty. No readable Eye text appeared.**
 
-The frozen trim kept 82.15% of planted copy positions with 17/6,053 false positions (0.281%), but only 5/12 fresh plants had no false whole window; 10 were required. Four matched nulls emitted no windows. One public-packet application leaves 4/18 unproven candidates: passage 0 drops, and passages 10 and 17 shrink to 25 characters. Relabelling refutations remain conditional, and joint-solver pricing is not admitted.
+Twelve proposals include nine scoped new recipes. RANK7, ROTATE7, FOLD11 and WEAVE3 each pass 4/4 fresh owner cases with 99.124–100% character recovery and exact certified re-encryption. Every gate null is silent. The four complete Eye domains total 2,246,063 keys; all return zero legal keys, as do sixteen histogram-preserving Eye-parent nulls. Passage patterns rank only and never exclude a machine.
 
-[Report](notes/COPY_CORES_20261105.md) · [Fresh validation](results/copy_cores_1071_20261105/FRESH_RESULT1071.json) · [Ledger](notes/IDEAS.md) · [Research map](research-map.html)
+[Report](notes/MARATHON84_20261105.md) · [Gates](results/marathon84_1073_20261105/GATE1073.json) · [Eye censuses](results/marathon84_1073_20261105/EYE1073.json) · [Recount](results/marathon84_1073_20261105/RECOUNT1073.json) · [Ledger](notes/IDEAS.md) · [Research map](research-map.html)
 
-NEXT: Test three-body corroboration of copy cores on fresh synthetic plants, targeting false whole windows before any further Eye use.
+NEXT: Gate an affine-labelled extension of the clocked deleted-symbol charts on fresh prose, then price its complete unknown-key domain.
