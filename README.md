@@ -1,9 +1,26 @@
 # Noita Eye Messages
 
-**Certified best-first language selection tested; no readable Eye text appeared.**
+**Marathon86: no readable Eye text appeared.**
 
-All eight complete saved rankings agree exactly; 7/8 previously capped puzzles now certify their best five classes. Fresh English and Finnish pilots use exact all-nine-body replay and parent-excluding nulls. 3 gated chart/family Eye runs retain 0 legal classes; 0/12 Eye-parent nulls emit. Capped calls remain unresolved, and source-order permutations preserve legality.
+Twelve proposals include eight scoped new recipes and three naming-invariant refutations. Fresh recovery gates control every free-naming Eye census; capped searches remain unresolved.
 
-[Report](notes/BESTFIRST_20261105.md) · [Recount](results/best_first_1080_20261105/RECOUNT1080.json) · [Ledger](notes/IDEAS.md) · [Research map](research-map.html)
+|Proposal|Verdict|Pilot / fresh gate|
+|---|---|---|
+|CARILLON|EYE_EMPTY|4/4 / 4/4|
+|ANNEAL|EYE_EMPTY|3/4 / 4/4|
+|RETE|EYE_EMPTY|4/4 / 4/4|
+|VAULT|EYE_EMPTY|4/4 / 4/4|
+|CHIME|DEFER_RANK|not run|
+|QUENCH|DEFER_RANK|not run|
+|AZIMUTH|DEFER_RANK|not run|
+|VOUSSOIR|DEFER_RANK|not run|
+|CLOCKONLY|SCREEN_REFUTED|not run|
+|UPRACK|SCREEN_REFUTED|not run|
+|FROZENRETE|SCREEN_REFUTED|not run|
+|TRANSLATION83|DUPLICATE_SKIP|not run|
+|FACT-RANK7|EYE_EMPTY|4/4 / 3/4|
+|FACT-FOLD11|EYE_EMPTY|3/4 / 4/4|
 
-NEXT: Freeze a fact-conditioned RANK7 prose source law and run a fresh pilot and owner gate with the unchanged certified search.
+[Report](notes/MARATHON86_20261105.md) · [Recount](results/marathon86_1084_20261105/RECOUNT1084.json) · [Ledger](notes/IDEAS.md) · [Research map](research-map.html)
+
+NEXT: Build a balanced irregular-port state graph with noncommuting letter moves, then test rejoin, flatness and copied-passage transport on synthetic prose before any new Eye census.
