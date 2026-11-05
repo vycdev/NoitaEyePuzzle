@@ -1,0 +1,59 @@
+{
+  "L2": [
+    0.001,
+    0.01,
+    0.1,
+    1.0
+  ],
+  "classes": {
+    "bytes": 4499,
+    "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/salad_judge_1042_20261105/CLASSES_FREEZE1042.json",
+    "sha256": "c6b6de2175192358a29eaffd4546a4e63edb704216b4d596a246c882a982b4f4"
+  },
+  "code": [
+    {
+      "bytes": 7664,
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/scripts/sj1042_model.py",
+      "sha256": "0f196000a6c8c0d1550fe032e697379fc19d1937929d4bc3569c0827ded74c74"
+    },
+    {
+      "bytes": 7674,
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/scripts/sj1042_fit.py",
+      "sha256": "07ca996f8f88fbe119bd7ac6ece53fd8505411b2008db902cba279ddcbb49d02"
+    },
+    {
+      "bytes": 2172,
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/scripts/sj1042_common.py",
+      "sha256": "fcb4aefa9dcccf28abc51b860e70a44320ac924cefcf8c294bd3c903b39d4ecf"
+    }
+  ],
+  "contrast": "At each length, center and scale each feature by the32S4+32S5 calibration reference emissions; scales floored at.05. Fit class-balanced L2 logistic contrast on separate reference P vsS1..S6, pooled across lengths. S7 never trains classifier.",
+  "families": [
+    "long_only",
+    "long_lexical",
+    "long_interactions"
+  ],
+  "features": [
+    "word_logp5",
+    "word_gain5",
+    "word_increment5v3",
+    "tag_gain7",
+    "tag_increment7v3",
+    "skip_coherence3to15",
+    "content_recurrence4to100",
+    "content_clustering",
+    "known_character_fraction",
+    "negative_repeat_trigram",
+    "negative_ascending",
+    "function_fraction",
+    "mean_word_length",
+    "lexical_diversity"
+  ],
+  "model": "Word order5, function/suffix-tag order7, distance3..15 content association and recurrence4..100; models train only on first60% calibration books. No sentence punctuation is supplied or inferred from book annotations.",
+  "no_new_judge_features_scored": true,
+  "operational": "Even a pilotPASS remains UNVALIDATED until frozen heldout targets and retained-emission checks pass.110/300report only; no Eye run or gate amendment in this task.",
+  "selection": "Choose a1027pilot passingP>=30and eachS1..S6<=1. Tie: most acceptedP, fewest accepted salads, simpler family, then stronger L2. If none pass, recordLOW_POWER and do not generate/score heldout packets.",
+  "stop": "English and Finnish are independent arms. Failed arm has no heldout scoring and no acceptance authorization. A failed1027pilot also bars110/300heldout validation for that arm.",
+  "thresholds": "At each length, accept at or above the third-lowest of32pilotP scores (retains30 absent ties), and above the third-highest of64referenceS4/S5 scores (empirical upper-tail rank<=3/65). Minimum8closed tokens. No heldout score is used.",
+  "utc": "2026-11-05T01:10:55.545742+00:00"
+}
