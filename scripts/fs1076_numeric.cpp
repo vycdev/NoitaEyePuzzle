@@ -19,10 +19,11 @@ int main(int argc,char**argv){int M=atoi(argv[1]),N=atoi(argv[2]),A=atoi(argv[3]
  std::vector<Bits>base(K);for(int h=0;h<K;h++)for(int a=0;a<A;a++)base[h]|=Bits(1)<<mod(a+h,K);
  auto two=[&](int h,int p,int p2){if(p==p2)return Bits(0);int lo=std::min(p,p2),hi=std::max(p,p2);return ((base[h]&less(lo))|((base[h]<<1)&less(hi)&~less(lo+1))|((base[h]<<2)&~less(hi+1)))&ALL;};
  auto src=[&](int u,int v,int t,int p,int p2,int y,int carry){if(y==p||(M==1&&y==p2))return -1;if(M==0){int o=mod(u*t+v*t/N,N),z=mod(y-o,N),hole=mod(p-o,N);return z-(z>hole);}if(M==4)return mod(mod(y-p,N)-1-u*t-v*carry,N-1);int r=y-(y>p);if(M==1)r-=(y>p2);if(M==2)r=iodd[r];return mod(r-(M==3?u*(t^(t/2))+v*t:u*t+v),K);};
+ int given_u=-1,given_v=-1,given_q=-1;std::vector<int>given(N);if(argc>8){given_u=atoi(argv[6]);given_v=atoi(argv[7]);given_q=atoi(argv[8]);for(int&j:given)std::cin>>j;}
  auto start=std::chrono::steady_clock::now();bool timeout=false,overflow=false;unsigned long long nodes=0,leaves=0,visits=0,assignments=0;std::vector<Class>classes;std::unordered_map<std::string,size_t>index;
  auto expired=[&](){if(std::chrono::duration<double>(std::chrono::steady_clock::now()-start).count()>cap)timeout=true;return timeout;};
- for(int clock=0;clock<K*K&&!overflow&&!expired();clock++){visits++;int u=clock/K,v=clock%K;std::vector<Edge>edges;int nv=N+1;for(auto&r:ct){int p=N,p2=N,cp=nv++;for(int t=0;t<(int)r.size();t++){int cn=nv++;edges.push_back({p,p2,r[t],t,cp,cn,t==0});p2=p;p=r[t];cp=cn;}}
-  std::vector<Bits>d(nv,ALL);if(M==4){for(int j=N+1;j<nv;j++)d[j]=7;for(auto&e:edges)if(e.t==0)d[e.cp]=1;}
+ for(int clock=0;clock<K*K&&!overflow&&!expired();clock++){int u=clock/K,v=clock%K;if(given_u>=0&&(u!=given_u||v!=given_v))continue;visits++;std::vector<Edge>edges;int nv=N+1;for(auto&r:ct){int p=N,p2=N,cp=nv++;for(int t=0;t<(int)r.size();t++){int cn=nv++;edges.push_back({p,p2,r[t],t,cp,cn,t==0});p2=p;p=r[t];cp=cn;}}
+  std::vector<Bits>d(nv,ALL);if(given_u>=0){for(int j=0;j<N;j++)d[j]=Bits(1)<<given[j];d[N]=Bits(1)<<given_q;}if(M==4){for(int j=N+1;j<nv;j++)d[j]=7;for(auto&e:edges)if(e.t==0)d[e.cp]=1;}
   std::vector<std::vector<Bits>>rel(K,std::vector<Bits>(N));std::vector<Bits>un(K);
   if(M!=1&&M!=4){for(int h=0;h<K;h++)for(int p=0;p<N;p++)for(int y=0;y<N;y++){int a;if(y==p)continue;if(M==0){int z=mod(y-h,N),hole=mod(p-h,N);a=z-(z>hole);}else{int r=y-(y>p);if(M==2)r=iodd[r];a=mod(r-h,K);}if(a<A){rel[h][p]|=Bits(1)<<y;un[h]|=Bits(1)<<y;}}}
   if(M==4){for(int h=0;h<K;h++)for(int p=0;p<N;p++)for(int a=0;a<A;a++)rel[h][p]|=Bits(1)<<mod(p+1+mod(a+h,K),N);}

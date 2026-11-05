@@ -1,0 +1,140 @@
+{
+  "A27_v3": "Report only; never used to prune or rank.",
+  "alphabet": "abcdefghijklmnopqrstuvwxyz ",
+  "books": [
+    {
+      "book": 22408,
+      "maximum_training_characters": 250000,
+      "normalized": {
+        "bytes": 67709,
+        "path": "generated/fs1076/books/A27_22408.txt",
+        "sha256": "261ce3ebd258acf20acabbc6e9de01c0eae56bdcc59e6cbb016b2ad8e66dfe8d"
+      },
+      "role": "selector_training"
+    },
+    {
+      "book": 26734,
+      "maximum_training_characters": 250000,
+      "normalized": {
+        "bytes": 297273,
+        "path": "generated/fs1076/books/A27_26734.txt",
+        "sha256": "9a41dc02aae86474e47c38258c78ea725b8058f39bba8a9abd34eedf25251cf4"
+      },
+      "role": "selector_training"
+    },
+    {
+      "book": 25780,
+      "maximum_training_characters": 250000,
+      "normalized": {
+        "bytes": 363574,
+        "path": "generated/fs1076/books/A27_25780.txt",
+        "sha256": "57ee12c788d08bb0eae3c3e9383ba0c70758db23c80ef8ef2514aba847f769ce"
+      },
+      "role": "selector_training"
+    },
+    {
+      "book": 45723,
+      "maximum_training_characters": 250000,
+      "normalized": {
+        "bytes": 678496,
+        "path": "generated/fs1076/books/A27_45723.txt",
+        "sha256": "c4aea320ab9836672bca04767e261f6ab2de3054de05c2ef6dc22159b4b2d938"
+      },
+      "role": "selector_training"
+    },
+    {
+      "book": 21415,
+      "maximum_training_characters": 250000,
+      "normalized": {
+        "bytes": 75928,
+        "path": "generated/fs1076/books/A27_21415.txt",
+        "sha256": "44303216e7414d8515fddac8e81c6bd6ed93d0306d32bbdfacd2ca1096f3ed86"
+      },
+      "role": "selector_training"
+    },
+    {
+      "book": 5803,
+      "maximum_training_characters": 250000,
+      "normalized": {
+        "bytes": 248604,
+        "path": "generated/fs1076/books/A27_5803.txt",
+        "sha256": "26d6b35db1ab7a686814eb2b646b346a5d7fb0538b3d6eab8576e6fe8c56d09a"
+      },
+      "role": "selector_training"
+    }
+  ],
+  "budget": {
+    "bytes": 1624,
+    "path": "results/free_select_1076_20261105/ENUM_FREEZE1076.json",
+    "sha256": "7a30316c6762f9260a02919b63959c6e7804fda4f15a0f0c18187d8f43ca4c72"
+  },
+  "counts": [
+    {
+      "observations": 1142241,
+      "order": 1,
+      "types": 27
+    },
+    {
+      "observations": 1142235,
+      "order": 2,
+      "types": 556
+    },
+    {
+      "observations": 1142229,
+      "order": 3,
+      "types": 5371
+    },
+    {
+      "observations": 1142223,
+      "order": 4,
+      "types": 25733
+    },
+    {
+      "observations": 1142217,
+      "order": 5,
+      "types": 79266
+    }
+  ],
+  "mass": 10.0,
+  "native_source": {
+    "bytes": 948,
+    "path": "scripts/fs1076_score.cpp",
+    "sha256": "3b393f6c2e8402296b4fe1ba8dc210a4f4c60456c300c194f2af2db26c3ce50e"
+  },
+  "order": 5,
+  "scorer": {
+    "bytes": 38744,
+    "path": "generated/fs1076/score",
+    "sha256": "18df9ff1ec87e53e1141c5c9f8bb62dc6dffab42f57186b58f9459ab4be71cab"
+  },
+  "selection": "Complete legal sets only. Sum natural log conditional character probabilities over each of nine independently reset bodies. Class score=max over all distinct first-character variants. Highest likelihood wins. Exact score ties: lexicographically smallest flattened plaintext rank sequence, then canonical [u,v,q,inverse].",
+  "smoothing": "Unigram add0.1; recursive suffix interpolation (count+10*P_lower)/(context_count+10).",
+  "source": {
+    "bytes": 4327,
+    "path": "scripts/fs1076_selector.py",
+    "sha256": "1ae7019e8d24994fd9a5343d449efe89ebeab8bed2330de8b5e27ee9a547d4aa"
+  },
+  "status": "FROZEN_BEFORE_FRESH_PLANTS",
+  "success": "Complete call, input facts pass, >=98% characters, both legal keys reencrypt every body exactly; unique exact plaintext requires exact. 3/4 and no readable null top choices. Capped calls unresolved and never ranked.",
+  "table": {
+    "bytes": 119206296,
+    "path": "generated/fs1076/selector27.bin",
+    "sha256": "5d1340fbcfc43f6406136809f4f3dd4edbe33a2b9d649a3ba95ffe1dfb55426a"
+  },
+  "training_ids": [
+    22408,
+    26734,
+    25780,
+    45723,
+    21415,
+    5803
+  ],
+  "used_ids": [
+    22408,
+    26734,
+    25780,
+    45723,
+    21415,
+    5803
+  ]
+}
