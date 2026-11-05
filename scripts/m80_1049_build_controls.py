@@ -1,4 +1,5 @@
 """Build exact projection consumers; compare with complete reduced word/key sets."""
+import sys; sys.dont_write_bytecode = True
 from m80_1049_model import *
 clock('stage2_build_start')
 pushed(R/'PROPOSALS1049.json')

@@ -1,4 +1,29 @@
 {
+  "bytecode_cache_correction": {
+    "correction": "Moved only these three task-owned files to task generated/cache/early_bytecode; entrypoints now disable bytecode before imports. No scientific logic, model, seeds, thresholds or outputs changed.",
+    "files": [
+      {
+        "bytes": 8822,
+        "initial_path": "scripts/__pycache__/m80_1049_common.cpython-312.pyc",
+        "moved_to": "results/marathon80_1049_20261105/generated/cache/early_bytecode/m80_1049_common.cpython-312.pyc",
+        "sha256": "a0849cfd5094f9bb4bf30f324e313b59ec0ec3cd2455d58a14b5777fde1ebe21"
+      },
+      {
+        "bytes": 14209,
+        "initial_path": "scripts/__pycache__/m80_1049_model.cpython-312.pyc",
+        "moved_to": "results/marathon80_1049_20261105/generated/cache/early_bytecode/m80_1049_model.cpython-312.pyc",
+        "sha256": "2748cf2408c4a1a4f7ac737ac1ae44050f360ec5498676ecf627ab17a68211b3"
+      },
+      {
+        "bytes": 3755,
+        "initial_path": "scripts/__pycache__/m80_1049_census.cpython-312.pyc",
+        "moved_to": "results/marathon80_1049_20261105/generated/cache/early_bytecode/m80_1049_census.cpython-312.pyc",
+        "sha256": "f790a03448ce1c6721c0ce51d87a28049dac90f7ce9097b54489b580d94d08b0"
+      }
+    ],
+    "initial_gap": "Three task imports wrote bytecode in ignored scripts/__pycache__ before common-module flags executed. All were repository-local but outside task generated storage.",
+    "status": "CORRECTED_BEFORE_CLOSEOUT"
+  },
   "eye_payload_access": false,
   "forbidden_contents_read": false,
   "initial_filename_discovery": "One initial git ls-files query listed PINS filenames including protected names before the scope audit was read. No protected content read or hashed in that discovery. Subsequent discovery applies corrected filter before reads.",

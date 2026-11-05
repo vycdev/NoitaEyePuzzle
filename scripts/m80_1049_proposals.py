@@ -1,4 +1,5 @@
 """Freeze twelve persona proposals before building their puzzle consumers."""
+import sys; sys.dont_write_bytecode = True
 from m80_1049_common import *
 clock('stage1_proposals_start')
 personas=['master-key locksmith','origami crease-pattern designer','telegraph code-book clerk','plainchant neume copyist']

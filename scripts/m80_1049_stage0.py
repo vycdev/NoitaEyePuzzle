@@ -1,4 +1,5 @@
 """Pins and committed reservations only; no Eye payload or protected job access."""
+import sys; sys.dont_write_bytecode = True
 from m80_1049_common import *
 import shutil
 clock('stage0_start')
