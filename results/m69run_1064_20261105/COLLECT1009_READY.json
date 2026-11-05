@@ -1,9 +1,11 @@
 {
   "canonicalizer_sha256": "5232807f0da070933145277133d68801e49028f70dfb797260849b7de2f948b9",
-  "collector_sha256": "53caa4bdff6979e05b901089497e71a7e76f68284ba6dbbd949b18ec5a6609bc",
+  "collector_sha256": "ca2adbffecd0e5718c9b0a1006ae96caeff00cdda816faca35a02e9e591b1f97",
   "engines_launched": 0,
   "fake_control_seed": 1064100000,
-  "future_command": "/Users/vycdev/eyeloop/venv/bin/python -B scripts/m69r1064_collect1009.py --source <terminal-job-generated-directory> --output results/m69run_1064_20261105/generated/collected1009",
+  "future_command": "/Users/vycdev/eyeloop/venv/bin/python -B scripts/m69r1064_collect1009.py --source /Users/vycdev/code/NoitaEyePuzzle-longjob-finnish_r1_a27_1009/results/finnish_wordstart_1009_20261104/generated/longjob_execution --output results/m69run_1064_20261105/generated/collected1009",
+  "future_guard_tests_sha256": "0e5f3144a44176b8e43ed8c46ee912b9409b6d6c91a736f24feda6abfd0d6445",
+  "future_source_path_note": "Conventional copy path from1050 pattern; literal only, never inspected in1064. Terminal guard always precedes any source operation.",
   "job": "finnish_r1_a27_1009",
   "limitations": "Fake empty summaries and null labels are schema fixtures, not native search/gate evidence. Fresh key fixtures prove physical replay only. Live job outputs remain unopened.",
   "no_search_or_retry": true,
@@ -97,8 +99,18 @@
       "passed": true,
       "refusal": "NONCONTIGUOUS_LOGICAL_COVERAGE",
       "test": "missing null-first logical prefix"
+    },
+    {
+      "passed": true,
+      "test": "future collection independent of expired1064 clock"
+    },
+    {
+      "actual_job_reads": 0,
+      "passed": true,
+      "scheduler_status_mocked": true,
+      "test": "running scheduler refusal before any source path operation"
     }
   ],
-  "tests_passed": 11,
+  "tests_passed": 13,
   "tests_script_sha256": "7465587a7402d6cd0c28eb9985c7c1527ed4cbe0b2b52a958b8b72fa04fa579d"
 }

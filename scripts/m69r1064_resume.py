@@ -69,7 +69,10 @@ def main():
                           args.begin,args.end,args.seconds,out)
     if result['hits']:
         from m69r1064_hit import grade_hits
-        grade_hits(args.id,result['hits'])
+        def continuation_clock(stage,**kw):
+            print(json.dumps(dict(stage=stage,utc=utc().isoformat(),**kw)),flush=True)
+        grade_hits(args.id,result['hits'],checkpoint=continuation_clock,
+                   destination=out/'HITS.json')
     print(json.dumps(read(out/'FINISH.json')),flush=True)
 
 def fake_tests():

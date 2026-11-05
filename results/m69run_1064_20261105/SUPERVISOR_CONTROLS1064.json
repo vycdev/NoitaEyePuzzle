@@ -1,0 +1,29 @@
+{
+  "actual_eye_reads": 0,
+  "actual_frozen_run_body": true,
+  "actual_owned_trace": true,
+  "first_key_chunk_stops": true,
+  "frozen_copy_sha256": "ff17e9601ace0795627d1ac5e995285b4ec597c852026573fa42572f217b3801",
+  "native_calls": 0,
+  "null_key_stops": true,
+  "runtime_warning": "Python3.12 warns about two initially unbound locals during the deliberate trace-line jump. All exact saved outputs and first-chunk stop counts pass; no warning was suppressed.",
+  "status": "PASS",
+  "supervisor_sha256": "5bb0e8d859ec99f039394656ff64cfe556b2b2681010ecbfe94791ca7be0e08b",
+  "tests": [
+    {
+      "fake_calls": 4,
+      "passed": true,
+      "test": "empty"
+    },
+    {
+      "fake_calls": 1,
+      "passed": true,
+      "test": "eye_key"
+    },
+    {
+      "fake_calls": 1,
+      "passed": true,
+      "test": "null_key"
+    }
+  ]
+}

@@ -328,8 +328,9 @@ def grade(bundle, source, output, synthetic=False):
     write(output/'COLLECTED1009.json',receipt)
     return receipt
 
-def readiness():
-    clock('collector_pins_before')
+def readiness(record_task_clock=True):
+    if record_task_clock:
+        clock('collector_pins_before')
     draft=read(DRAFT)
     assert draft['name']==JOB and draft['validation_passed'] and draft['workers']==2
     assert sha(BUNDLE)==draft['bundle_sha256']
@@ -359,7 +360,8 @@ def readiness():
     write(R/'COLLECT1009_PINS1064.json',dict(status='PASS',draft_sha256=sha(DRAFT),
         bundle_sha256=sha(BUNDLE),files=rows,shards=42,planned_calls=2079771,
         protected_job_outputs_read=False,engines_launched=0))
-    clock('collector_pins_checkpoint',status='PASS',checks=len(rows))
+    if record_task_clock:
+        clock('collector_pins_checkpoint',status='PASS',checks=len(rows))
 
 def main():
     p=argparse.ArgumentParser()
@@ -376,7 +378,7 @@ def main():
     # source precedes the exact terminal observation.
     observation=subprocess.check_output(['/Users/vycdev/eyeloop/longjob_runner.sh','status'],text=True)
     assert re.search(r'long job: '+JOB+r' (finished|failed|expired|stopped),',observation), 'RUNNING_JOB_REFUSED_WITHOUT_OUTPUT_READ'
-    readiness()
+    readiness(record_task_clock=False)
     receipt=grade(read(BUNDLE),Path(args.source),Path(args.output),False)
     write(Path(args.output)/'TERMINAL_OBSERVATION.json',dict(utc=utc().isoformat(),status=observation))
     print(json.dumps(receipt),flush=True)

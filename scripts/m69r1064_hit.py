@@ -55,8 +55,8 @@ def score(packet):
     return dict(features=features,accepts_frozen_v3=model.accepts(features),
                 acceptance_is_not_solution=True)
 
-def grade_hits(name,hits):
-    clock('key_review_before',id=name,keys=len(hits))
+def grade_hits(name,hits,checkpoint=clock,destination=None):
+    checkpoint('key_review_before',id=name,keys=len(hits))
     import m69c_989_reference as V
     environment()
     proposal=next(x['proposal'] for x in read(R/'PINS1064.json')['rows'] if x['row']['id']==name)
@@ -69,8 +69,8 @@ def grade_hits(name,hits):
         rows.append(dict(seed=seed,independent_all_nine_reencrypt=True,
                          text=[''.join(V.ABC[v] for v in b) for b in pt],
                          frozen_a27_v3=score(pt),solved=False))
-    write(G/f'HIT1064_{name}.json',dict(status='TIER2_CANDIDATE',rows=rows,solved=False))
-    clock('key_review_checkpoint',id=name,keys=len(hits),status='TIER2_CANDIDATE')
+    write(destination or G/f'HIT1064_{name}.json',dict(status='TIER2_CANDIDATE',rows=rows,solved=False))
+    checkpoint('key_review_checkpoint',id=name,keys=len(hits),status='TIER2_CANDIDATE')
     return rows
 
 if __name__=='__main__':
