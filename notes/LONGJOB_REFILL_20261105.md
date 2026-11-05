@@ -2,7 +2,7 @@
 
 No readable Eye text appeared.
 
-Start: **2026-11-05T04:34:26+00:00**. Checkpoint: **2026-11-05T04:50:19.004428+00:00**, 953.0 measured awake seconds. The limits are three awake hours and 120 machine minutes, including 20 for closeout. UTC elapsed measures awake time under the supplied never-sleeps premise. Blocking scheduler waits use no numerical worker. Controls use at most two numerical children in total while the slot is empty; local work drops to one once a job is accepted. Long-job worker costs belong to its separately authorized cap.
+Start: **2026-11-05T04:34:26+00:00**. Checkpoint: **2026-11-05T04:50:55.146527+00:00**, 989.1 measured awake seconds. The limits are three awake hours and 120 machine minutes, including 20 for closeout. UTC elapsed measures awake time under the supplied never-sleeps premise. Blocking scheduler waits use no numerical worker. Controls use at most two numerical children in total while the slot is empty; local work drops to one once a job is accepted. Long-job worker costs belong to its separately authorized cap.
 
 Stage 0: all **35** historical pin checks and **75** hash-only 1009 package checks pass. The runner, engine, menus, sealed Eye packet, frozen protocol, gate admission, null certificates and package payloads match. The previous slot was expired. No joint964 result was reopened. PIPELINE_CERT1010 and its pin receipts are additionally hashed. PINS1050 records the exact input and output scope.
 
@@ -18,9 +18,11 @@ Independent recount: **1049 attempts / 1048 completed control calls**, with all 
 
 The pending menu is unchanged: **3,904 calls**; TT_A27 has 1,140 (940 D1, 200 D2); TT_A30 has 2,764 (564 real, 2,000 D1, 200 D2). Alphabet order, 60-second cap, e1, spelling groups, full 729/900 keyword domains, free 83-card naming and 10,000-witness limit remain frozen. Completed caps are never retried.
 
+**tt1015_remainder_1050**: written, awaiting acceptance; workers 2, cap 34 hours. Written 2026-11-05T04:50:42.030974+00:00; code commit `715b83eeb6485767d2c52a9ab4d635182ff22af6`. Exact request copy and SHA-256 are in REQUEST1050. The output directory was verified empty, with no control state, and is passed explicitly by `--workdir`.
+
 1015 is **not collected in this checkpoint**. The next lane-3 step collects its terminal output; no pending/running outcome or readable passage is inferred.
 
-Latest slot observation (2026-11-05T04:49:30.745680+00:00): `long job: joint_long_964_20261103 expired, accepted 11-03 08:15Z, cap 44.0 h, log ~/eyeloop/longjob/job.log`.
+Latest slot observation (2026-11-05T04:50:52.529513+00:00): `long job: joint_long_964_20261103 expired, accepted 11-03 08:15Z, cap 44.0 h, log ~/eyeloop/longjob/job.log`.
 
 All status checks are in SLOT1050. All request writes are copied in REQUEST1050; no unaccepted request is overwritten. Control bulk and per-row timing values stay ignored and hashed in GENERATED_MANIFEST1050. No shared ledger, README, AGENTS or research-map file is edited. The required two-sentence summary and Tier 1 row are in `notes/pending/step1050_IDEAS_ROWS.md`.
 
