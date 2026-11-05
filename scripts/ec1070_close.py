@@ -34,8 +34,8 @@ def finish():
    ready.append(dict(machine=m,nominal_domain=DOMAINS[m],measured_price_seconds=c['price']['seconds'],status=s,gate_receipts=pins,engine=pin(G/'ec1070_engine'),freeze=pin(R/'FREEZE1070.json')))
   write(R/'REQUEST_DRAFT_1070_READY.json',dict(status='UNSUBMITTED',machines=ready,scope='Draft for lane3 job queue only; no submission and no repeat of consumed Eye authorizations.',workers=1))
  used_books=[]
- for p in sorted(R.glob('*_SOURCE_FREEZE1070.json')):
-  used_books.extend(dict(machine=p.name.split('_')[0],cohort='gate'if'_GATE_'in p.name else'pilot',**b)for b in read(p)['books'])
+ for p in sorted(list(R.glob('*_SOURCE_FREEZE1070.json'))+list(R.glob('*_SOURCE_FREEZE_SUPPLEMENT1070.json'))):
+  used_books.extend(dict(machine=next(m for m in sorted(MACHINES,key=len,reverse=True)if p.name.startswith(m+'_')),cohort='gate'if'_GATE_'in p.name else'pilot',**b)for b in read(p)['books'])
  write(R/'SOURCE_USAGE1070.json',dict(used_ids=sorted({b['book']for b in used_books}),books=used_books,training_only_ids=[11,84],reserved_manifest=pin(R/'RESERVATIONS1070.json')))
  eye_pins={}
  for line in (G/'CALLS1070.jsonl').read_text().splitlines():
@@ -64,7 +64,7 @@ No readable Eye plaintext appeared. Readable synthetic public-domain prose is su
 
 RESERVATIONS1070 and FREEZE1070 were pushed before any plant (initial freeze commit b373979f5). PINS1070 authenticates1058/1061recipe code,1065explicit enumerator and exact solver, gate/null protocol and canonical933packet hash `92163ee334b3dc0d2becc9c2cf2c6b6261235b475ce31744ffa7c3132d64d94f`. Body lengths are98/102/117/101/136/123/118/119/113, totaling1027characters. The packet is opened only inside a particular passing machine's gated Eye/null stage; no pre-gate Eye read or hash occurs.
 
-Freshness audits cover accessible committed reservation/source metadata from1004and1006–1070 across the clones, with explicit `used_ids` and `books` discovery. FRESHNESS_DELTA1070 corrects an initial overbroad `tolerant` namespace filter to the protected1015alias only, adding permitted1006/1011/1016metadata before plants. Protected1045/1050/1015aliases remain excluded, with missing-step metadata disclosed. Own1070 reservations are removed from the foreign collision union; all240candidate IDs are disjoint. Only exact safe metadata blobs are parsed, never protected scientific containers. Source preflights, raw/normalized/collapsed hashes and URLs are committed per cohort. Pilot/gate books are distinct, unique per machine; training PG11/84is report-only and not a fresh plant source.
+Freshness audits cover accessible committed reservation/source metadata from1004and1006–1070 across the clones, with explicit `used_ids` and `books` discovery. FRESHNESS_DELTA1070 corrects an initial overbroad `tolerant` namespace filter to the protected1015alias only, adding permitted1006/1011/1016metadata before plants. Protected1045/1050/1015aliases remain excluded, with missing-step metadata disclosed. Own1070 reservations are removed from the foreign collision union; all240candidate IDs are disjoint. Only exact safe metadata blobs are parsed, never protected scientific containers. Source preflights, raw/normalized/collapsed hashes and URLs are committed per cohort. When an original8-candidate pool lacks4eligible books, SOURCE_REPAIR_FREEZE1070 appends unused freshness-checked reservations from zero-lawful-domain machines before any affected cohort plants. The initial partial source freeze is preserved, no sealed cohort is retried, and all recipe/solver/seed/selection/gate/null rules stay unchanged. Pilot/gate books are distinct, unique per machine; training PG11/84is report-only and not a fresh plant source.
 
 ## Exact models and qualification
 
@@ -90,7 +90,7 @@ Artifact budget, Python ASTs, C++syntax and whitespace are checked before the fi
 
 Checkpoint history before final closeout:
 
-'''+ '\n'.join('- '+v for v in history)+'\n\nNEXT: Independently audit the1058universal no-double domain collapse and derive a nonempty corrected recipe before any new sealed control campaign.\n'
+'''+ '\n'.join('- '+v for v in history)+'\n\nNEXT: Measure plaintext ambiguity on the revealed finite-recipe synthetic censuses and freeze fresh98percent-plus-certified-equivalence gates for the machines blocked only by the stricter exact4of4rule.\n'
  (ROOT/'notes/EXACT_CENSUS_20261105.md').write_text(text)
  pending=['The exact finite-recipe censuses bypass the detector\'s unproven copy premises; per-machine verdicts and gate receipts are in the linked report. No readable Eye plaintext appeared, and three1058recipes have empty lawful key domains under their frozen universal no-double rule.','','|Date/Tier/ID|Hypothesis|Expected/test|Result|','|---|---|---|---|']
  for m in MACHINES:
