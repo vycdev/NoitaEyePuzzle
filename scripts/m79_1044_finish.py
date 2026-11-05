@@ -93,8 +93,39 @@ Stage checkpoints: valid Stage0 c1d5da0f6; proposals9d2b990f5; controls/pilotsc8
 
 NEXT: Build and pilot a reverse A4/CL consumer for shared unnamed terminal symbols, with transported final decks and no opening crib.
 '''
-(ROOT/'notes/MARATHON79_20261105.md').write_text(report)
+def polish(text):
+    # Prose only: preserve paths in backticks and exact commit identifiers.
+    for path in ['scripts/m79_1044_*','notes/pending/step1044_IDEAS_ROWS.md','notes/*MARATHON*']:
+        text=text.replace(path,'`'+path+'`')
+    for prefix,key in [('proposals','9d2b990f5'),('controls/pilots','c871ab5cc'),('protocols','46f54b178'),('Stage4stop','952ac977c')]:
+        text=text.replace(prefix+key,prefix+' '+key)
+    protected={}
+    def hold(m):
+        key='@TOKEN'+chr(65+len(protected)//26)+chr(65+len(protected)%26)+'@';protected[key]=m.group(0);return key
+    text=re.sub(r'`[^`]*`|\b[0-9a-f]{9,40}\b',hold,text)
+    text=re.sub(r'(?<=[a-z])(?=\d)|(?<=\d)(?=[a-z])',' ',text)
+    text=re.sub(r'Stage([0-5])',r'Stage \1',text)
+    text=re.sub(r'([,;])(?=[A-Za-z])',r'\1 ',text)
+    text=re.sub(r'(?<=[A-Za-z%])([,;])(?=\d)',r'\1 ',text)
+    text=re.sub(r'([A-Z]\d),(\d)',r'\1, \2',text)
+    text=re.sub(r'(?<=[%!])(?=[a-z])',' ',text)
+    text=text.replace('newcoverage','new coverage').replace('threshold.0025','threshold 0.0025').replace('exact p 1','exact p=1')
+    for key,value in protected.items():text=text.replace(key,value)
+    return text
+(ROOT/'notes/MARATHON79_20261105.md').write_text(polish(report))
+pending=ROOT/'notes/pending/step1044_IDEAS_ROWS.md'
+pending.write_text(polish(pending.read_text()).replace('``','`'))
 for p in (ROOT/'scripts').glob('m79_1044_*.py'):compile(p.read_text(),str(p),'exec')
 for p in [*R.glob('*.json')]:read(p)
+def allowed(path):
+    return path.startswith(('scripts/m79_1044_','results/marathon79_1044_20261105/')) or path in ['notes/MARATHON79_20261105.md','notes/pending/step1044_IDEAS_ROWS.md']
+history=subprocess.check_output(['git','log','--format=%H','--grep=^Step1044 Marathon79:'],text=True).splitlines();owned=set()
+for commit in history:
+    names=subprocess.check_output(['git','diff-tree','--no-commit-id','--name-only','-r',commit],text=True).splitlines()
+    assert all(allowed(p) for p in names),(commit,names)
+    owned.update(names)
+changed=subprocess.check_output(['git','diff','--name-only'],text=True).splitlines()
+assert all(allowed(p) for p in changed),changed
+write(R/'VALIDATION1044.json',dict(status='PASS',own_commits_audited=len(history),owned_paths=len(owned),shared_ledgers_modified_by_own_commits=False,python_syntax='PASS',compact_json='PASS',all54numerical_output_seals='PASS',artifact_budget='Required checkpoint check immediately follows; commit occurs only on pass',no_eye_payload_read_in_closeout=True))
 clock('stage5_complete_before_final_push',measured_minutes=minutes,conservative_machine_minutes=charged,generated_files=len(rows))
-checkpoint('closeout report twelve ledger rows exact recount and generated manifest')
+checkpoint('final readable report and owned-path validation')
