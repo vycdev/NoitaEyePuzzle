@@ -1,13 +1,13 @@
 # Noita Eye Messages
 
-**Passage ties: the frozen pilot cannot reach its recovery threshold; no Eye run was authorized.**
+**P1 at 48 letters: 1057 is complete; new annealing ladder LADDER_PARTIAL.**
 
-Zero copy margin qualified on both development messages: 18/17 detected windows and 273/265 trimmed positions, with 100% true ties against a 239-position reference. Visibility transferred to three of four fresh plants. The two-hour pilot deadline stopped the run after 20 of 24 trials: both 48-letter arms emitted one candidate in three completed plants, while the zero-letter arm emitted none in two. All twelve matched null trials emitted nothing. Even perfect grades on every candidate and unrun plant give at most 2/4 per arm, below 3/4. Candidate accuracy and answer-based name anatomy remain ungraded until all outputs are sealed.
+Both old candidates exactly recover their invented message and are the same legal key. The completed pilot is untied 48: 1/4, tied 48: 1/4, tied zero: 0/4, with all twelve null trials silent. Both 48-letter arms reached the true starting setting in every plant; assigning the card names remained the bottleneck.
 
-The structural closeout refutes the proposed QROW/TRIROW extension with one common unknown glyph labelling, conditional on the eighteen passages being genuine copies: 128 of 182 defined map squares fail to commute. No readable Eye text appeared; the puzzle remains unsolved.
+The fresh six-minute comparison gives native A 2/4 and rotating B 2/4 owner successes. Fresh gate: NOT_ADMITTED: neither development arm passes the frozen ladder. No REQUEST_DRAFT_1063 exists; no Eye price is admitted.
 
-[Report](notes/TIED_FAITHFUL_20261105.md) · [Decision bound](results/tied_faithful_1057_20261105/DECISION1057.json) · [Independent recount](results/tied_faithful_1057_20261105/INDEPENDENT_CALL_RECOUNT1057.json) · [Ledger](notes/IDEAS.md) · [Research map](research-map.html)
+No Eye message was decoded or fitted in this step, and the puzzle remains unsolved. The report discloses a protected metadata audit-scope mistake and its corrected pre-plant check.
 
-Delivered updates from steps 1055, 1056, 1058, 1060 and 1061 are preserved with original hashes in [the fold receipt](results/tied_faithful_1057_20261105/LEDGER_FOLD1057.json).
+[Report](notes/ANNEAL48_20261105.md) · [Completed pilot](results/anneal48_1063_20261105/PILOT_GRADES1063.json) · [Ladder](results/anneal48_1063_20261105/LADDER1063.json) · [Ledger](notes/IDEAS.md) · [Research map](research-map.html)
 
-NEXT: Complete the four unrun frozen pilot trials and seal all 24 outputs before accuracy or name-anatomy grading.
+NEXT: Measure how many additional correct card names enable 48-letter P1 recovery on a frozen fresh-plant name-reveal ladder.

@@ -1,3 +1,27 @@
+<!-- BEGIN_DAILY_STEP1063 -->
+## Daily summary — November 5, 2026, step 1063
+
+We finished the earlier experiment and confirmed that both reported candidates recovered the entire invented text.
+The two methods using 48 supplied letters each recovered one of four messages, while the method with no supplied letters recovered none.
+With up to six minutes of naming search, the original schedule recovered 2 of four new messages and the rotating schedule recovered 2 of four.
+The new comparison did not meet the required threshold, so no fresh recovery test or real-puzzle request was allowed.
+No Eye message was decoded, and the next task is to measure how many additional correct card names enable 48-letter P1 recovery on a frozen fresh-plant name-reveal ladder.
+<!-- END_DAILY_STEP1063 -->
+
+<!-- BEGIN_STEP1063 -->
+## Step1063 — Completed1057 and48-letter annealing ladder
+
+|Date / tier / ID|Frozen test|Result and limits|
+|---|---|---|
+|2026-11-05 / Tier1 /1063-FINISH1057|Only four missing300s portfolios; preserve20prior streams and seal all24before answers.|TRUE2/2 emissions, same legal key, exact1027/1027and83/83names; untied48/tied48/tied0=1/1/0owner successes of4each, nulls0/12. True ranks249/123/183/92, reached as first observed surviving root in both48-letter arms; later unvisited roots remain UNKNOWN; zero-letter arm0/4visits. No FALSE_LEGAL or ambiguity claim.|
+|2026-11-05 / Tier1 /1063-LADDER|Four fresh margin0plants, two structural nulls; untied nativeA versus persistent60s root-slicedB,360s caps,60/180/360grades.|LADDER_PARTIAL; A2/4,B2/4at360s. All ten outputs sealed first; all four draws retained, visibility3/4. Root starvation unsupported on1057; caps remain UNKNOWN, no family exclusion.|
+|2026-11-05 / Tier1 /1063-GATE-REQUEST|Only passing development arm/budget receives fresh4plant/4null owner gate; pass permits an unsubmitted512entry request.|NOT_ADMITTED: neither development arm passes the frozen ladder. Request exists=False, submitted=false; Eye calls0. Protected1015metadata audit-scope error and corrected pre-plant audit disclosed in report.|
+
+[Report](ANNEAL48_20261105.md); [completed1057grades](../results/anneal48_1063_20261105/PILOT_GRADES1063.json); [ladder](../results/anneal48_1063_20261105/LADDER1063.json); [independent recount](../results/anneal48_1063_20261105/FINAL_RECOUNT1063.json); [handoff hashes](../results/anneal48_1063_20261105/LEDGER_FOLD1063.json).
+
+NEXT: Measure how many additional correct card names enable 48-letter P1 recovery on a frozen fresh-plant name-reveal ladder.
+<!-- END_STEP1063 -->
+
 <!-- BEGIN_DAILY_STEP1057 -->
 ## Daily summary — November 5, 2026, step 1057
 
@@ -20,6 +44,9 @@ The next task is to seal the remaining frozen pilot outputs before opening its a
 [Report](TIED_FAITHFUL_20261105.md); [pilot/time stop](../results/tied_faithful_1057_20261105/PILOT1057.json); [decision bound](../results/tied_faithful_1057_20261105/DECISION1057.json); [independent calls](../results/tied_faithful_1057_20261105/INDEPENDENT_CALL_RECOUNT1057.json); [fold receipts](../results/tied_faithful_1057_20261105/LEDGER_FOLD1057.json).
 
 NEXT: Complete the four unrun frozen pilot trials and seal all 24 outputs before accuracy or name-anatomy grading; preserve all existing outputs and budgets.
+
+
+Step1063 completion: all24streams are now sealed and graded; untied48/tied48/tied0 finish1/1/0of4, both candidates TRUE/exact and the same key, nulls0/12. The earlier incomplete snapshot remains historical; see [the completion report](ANNEAL48_20261105.md).
 <!-- END_STEP1057 -->
 
 <!-- BEGIN_DAILY_STEP1054 -->
@@ -23934,3 +23961,33 @@ Marathon 82 proposed twelve small-key machines, seven new exact recipes, and ver
 Report: notes/MARATHON82_20261105.md. Receipts: results/marathon82_1061_20261105/. Owner98% plus proven-equivalence gate is unchanged; both admitted cohorts recover all eight fresh gate texts exactly. Stage0 audit/reservations met the initial milestone, but receipt-pin supplementation was late; no full15-minute pin milestone is claimed. Shared ledger/map/AGENTS were not edited by lane2.
 
 NEXT: Requalify FOLD4 on a fresh independently enumerated control cohort with full key-and-text fault checks before a new sealed pilot and owner gate.
+
+
+<!-- FOLD1063 c1c0bfbf848539f1100efc06129bfc2028c28ce09b4d9656df6e7272c20534f1 -->
+## Delivered final handoff — step1059_IDEAS_ROWS
+
+The frozen seeded-deck Eye sweep completed its reported range after four sealed empty parent-null windows, and no readable Eye text appeared. The English Kalevala tail now has a tested, unsubmitted draft with exact remaining cribs and matched controls.
+
+|Tier|Hypothesis / expected observation|Test / numbers|Result|Receipt|
+|---|---|---|---|---|
+|1|Frozen M69-01 minstd_rand0/LEAD legal seeds may decode all nine bodies|2,147,483,646 seeds; four null windows /67,108,864 seeds;0 legal keys|NOTHING: scoped EYE_EMPTY|notes/M69RUN_20261105.md; EYE1059.json|
+|1|Exact gated1002 English R0 tail can be made safely resumable|485,718 real;5,100,040 total calls with nulls;8/8 canonical controls,3/3 faults,0 repeats|READY, unsubmitted; no fresh tail Eye solve|REQUEST_DRAFT_1059_READY.json; TAIL_CONTROLS1059.json|
+
+
+<!-- FOLD1063 b871dfb5a10b27f6cc6ed962cd44dfc98f73fea0fcbfa40cacfc96245ec3258c -->
+## Delivered final handoff — step1062_IDEAS_ROWS
+
+Removing the two rare symbols did not create repeated neighbors or join the copied passages, and the supplied boundary information did not help the existing decoder recover fresh test texts. A separate decoder passed its fresh recovery tests but found no legal Eye message or matched-control text, so no readable Eye text appeared.
+
+|Tier|Step / proposal|Hypothesis and test|Result / status|Receipts|
+|---|---|---|---|---|
+|1|1062 / marks rarity|At least two count>=7 labels omit all copied sites more often than chance; exact fixed-count/site-reassignment probability.|NOTHING:77 qualifying labels,363covered/1027 sites,absent28/35with7each;exactP=.21455865030285406;independent occupancyDP+3tiny exhaustive checks agree. Name-only relabeling is invariant,P=1.|notes/SPECIAL_SYMBOL_20261105.md;FACTS1062,PROBABILITY_RECOUNT1062|
+|1|1062 / REMOVE|Pass-through marks do not advance a no-double encoder; delete all 14 and test neighbors.|UNCLEAR / NOT_REFUTED:0new adjacent doubles;REMOVE_FEASIBLE. E4/E5raw26=framed25,label28is report-only.|results/special_symbol_1062_20261105/FACTS1062.json|
+|1|1062 / joins|Removing real marks improves total passage length AND window joins beyond200count/body-matched decoys'95th percentiles.|NOTHING / JOIN_NONE:515 letters/0 joins versus514/7;plus-one ranks11/201and201/201. All decoys use exact count-seven labels and per-body quotas. Length alone exceeds its percentile;prospective conjunction fails.|FACTS_FREEZE1062;FACTS1062|
+|1|1062 / P1 controls|1019P1 supports sparse post-markSPACEcribs without changing its action/search law.|PASS:12 conditional reduced full-witness sets,8 full truths/8216chars,4 wrong sparse-crib faults;order5model byte-identical to historical. No recovery gate credit from supplied components.|P1_CONTROLS1062;P1_MODEL1062;FINAL_VALIDATION1062|
+|1|1062 / P1 marks pilot|Four fresh A27plants+4nulls;paired baseline48letters,marks+48 letters,marks+0 letters;ANNEAL60+LDS240percall;all 24 outputs sealed.|NOTHING / MARKS_NO_GAIN:0/4owner recoveries in all 3arms,0/12null emissions;all 12 positive LDS calls UNKNOWN. No P1 gate/Eye/request draft. Synthetic85possibleglyphs versus Eye83support mismatch prospectively disclosed;not an 81-card test or model exclusion.|P1_PILOT_FREEZE1062;P1_PILOT1062;P1_STAGE3_STATUS1062;P1_STAGE4_STATUS1062|
+|1|1062 / FOLD4 fresh qualification|Complete key-and-text comparisons catch1061's missed wrong-order class before any fresh pilot.|PASS:12 fresh exhaustive sets,3 fault classes caught9/9/12of12;wrong-order9identical-key/different-text cases;4 full supplied truths. Historical1061FAILED_CONTROL unchanged.|FOLD_CONTROLS1062|
+|1|1062 / FOLD4 pilot+gate|Exhaust20,169 canonical keys per packet;4 fresh pilot+4nulls,then4new gate+4nulls;seal outputs before reveal.|PASS:pilot4/4 exact and gate4/4 exact;all 8nulls0legal keys;each plant one plaintext class,8216/8216chars independently re-encrypt. Fresh reserved/hash-disjoint public books.|FOLD_PILOT1062;FOLD_GATE1062;FOLD_PILOT_FREEZE1062;FOLD_GATE_FREEZE1062|
+|1|1062 / FOLD4 single Eye run|After fresh gate,search4certified actual-parent nulls first,then one full frozen20,169-key Eye census plus independent verification.|NOTHING / EYE_EMPTY:0/20,169 legal keys/texts;nulls0/4;0 readable Eye texts. Finite recipe only,no group-family exclusion or contrast;one authorization consumed.|FOLD_EYE_FREEZE1062;FOLD_EYE_NULL_SEAL1062;FOLD_EYE1062;RECOUNT1062|
+
+NEXT: Screen an 81-card encoder with 28/35 as fixed pass-through marks against the 18 copy maps, starting with its exact group constraints. Requires new direction; do not start here.
