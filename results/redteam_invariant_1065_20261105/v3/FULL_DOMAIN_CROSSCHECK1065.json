@@ -1,0 +1,40 @@
+{
+  "checked_call": {
+    "A": 27,
+    "K": 27,
+    "domain": 16777216,
+    "fault": 0,
+    "input": {
+      "bytes": 2996,
+      "path": "results/redteam_invariant_1065_20261105/generated/v3/decode/crosscheck_v2_price_full.txt",
+      "sha256": "17b0826ef4833ba8de6b4acb1699a56d4e7fda3380771a4d88c7bcdadb5884bd"
+    },
+    "label": "crosscheck_v2_price_full",
+    "legal_keys": 1,
+    "output": {
+      "bytes": 10276,
+      "path": "results/redteam_invariant_1065_20261105/generated/v3/decode/crosscheck_v2_price_full.json",
+      "sha256": "997c8796f6c084c2b129537776226bfddc57c1ca659ff59334a308074804a97c"
+    },
+    "seconds": 2.431972708000103,
+    "supplied_key": null,
+    "visits": 16777216
+  },
+  "checked_method": "Exact disjoint reset-domain census and bounded base6 count",
+  "legal_keys": 1,
+  "nominal_keys": 16777216,
+  "reference": {
+    "bytes": 10158,
+    "path": "results/redteam_invariant_1065_20261105/generated/v2/decode/price_full.json",
+    "sha256": "16237d1b4ef2781d10453c8b80d4d3cfcb3a1f4174682c835ad5a0150ea0ac22"
+  },
+  "reference_method": "Explicit enumeration of every paid2^24 reset rank",
+  "scope": "Previously generated random synthetic packet only; no Eye input or historical plaintext read; no Eye decoder replay.",
+  "selected_text_identical": true,
+  "source_packet": {
+    "bytes": 2996,
+    "path": "results/redteam_invariant_1065_20261105/generated/v2/decode/price_full.txt",
+    "sha256": "17b0826ef4833ba8de6b4acb1699a56d4e7fda3380771a4d88c7bcdadb5884bd"
+  },
+  "status": "PASS"
+}
