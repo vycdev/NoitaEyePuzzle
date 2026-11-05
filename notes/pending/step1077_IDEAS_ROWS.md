@@ -1,4 +1,4 @@
-No readable Eye text appeared. All fourteen machines gain a new free-naming degree of freedom; all56free plants remain capped, while affine fallback yields11gated single-use Eye calls with11exact empty sets.
+No readable Eye text appeared. All fourteen machines need an extra glyph-naming choice; all 56 unrestricted plants remain capped, while eleven gated affine Eye runs each have zero legal keys.
 
 |ID|Tier|Idea|Verdict|Evidence|
 |---|---|---|---|---|

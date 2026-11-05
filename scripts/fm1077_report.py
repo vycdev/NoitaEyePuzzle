@@ -86,5 +86,7 @@ NEXT: Generalize FOLDMOB’s exact affine normalization to repeated-label prefix
  summary=f"No readable Eye text appeared. All fourteen machines gain a new free-naming degree of freedom; all56free plants remain capped, while affine fallback yields{len(parent)}gated single-use Eye calls with{empty}exact empty sets."
  (ROOT/'notes/pending/step1077_IDEAS_ROWS.md').write_text(summary+'\n\n|ID|Tier|Idea|Verdict|Evidence|\n|---|---|---|---|---|\n'+'\n'.join(pending)+'\n\nNEXT: Generalize FOLDMOB’s exact affine normalization to repeated-label prefixes, then test a newly frozen fresh pilot and gate.\n')
  write(R/'REPORT_SUMMARY1077.json',dict(affine_pilots=len(pilots),passing_affine_pilots=sum(g['passed']for g in pilots),affine_gates=len(gates),passing_affine_gates=sum(g['passed']for g in gates),new_eye_parent_calls=len(parent),empty_new_eyes=empty,synthetic_affine_nulls=synthetic_nulls,eye_parent_nulls=eye_nulls,readable_v3_emissions=readable,synthetic_null_emitting=synthetic_null_emitting,synthetic_null_unresolved=synthetic_null_unresolved,parent_null_emitting=parent_null_emitting,parent_null_unresolved=parent_null_unresolved,awake_seconds=elapsed))
+ from fm1077_polish import polish
+ polish()
  clock('report_written');checkpoint('deliver free naming machine report and lane1 pending rows')
 if __name__=='__main__':main()
