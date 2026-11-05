@@ -75,10 +75,11 @@ if (R/'REPLAY_OUTPUT_SEAL1037.json').exists():
             path=Path(item['path']);packet=read(packets[path.stem])
             cipher=packet.get('cipher',packet.get('ct'));known=packet.get('crib',packet.get('cr'))
             for row in [json.loads(x) for x in path.read_text().splitlines()]:
-                if row.get('type')!='witness':continue
-                text=oracle['decode'](cipher,row['keyword'],row['q'])
+                if 'q' not in row or not ('w' in row or 'keyword' in row):continue
+                word=row.get('keyword',row.get('w'))
+                text=oracle['decode'](cipher,word,row['q'])
                 assert all(t[:len(p)]==p for t,p in zip(text,known))
-                assert oracle['encrypt'](text,row['keyword'],row['q'])==cipher
+                assert oracle['encrypt'](text,word,row['q'])==cipher
                 historical_witnesses+=1;historical_characters+=sum(map(len,cipher))
 freshchecks=[]
 if (R/'GATE_INPUT_SEAL1037.json').exists():

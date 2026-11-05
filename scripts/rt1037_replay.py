@@ -61,7 +61,7 @@ for row,p,output,s in calls:
     matching=[v for k,v in oldstreams.items() if k==name or k.startswith(name+'_')]
     assert len(matching)==1,(name,list(oldstreams))
     oldrows=matching[0]
-    oldw=next((x for x in oldrows if x.get('type')=='witness'),None)
+    oldw=next((dict(x,keyword=x.get('keyword',x.get('w'))) for x in oldrows if 'q' in x and ('w' in x or 'keyword' in x)),None)
     oldgrade=grade(oldw,p,ans);oldgrade.pop('text',None)
     grades.append(dict(name=name,group=row['group'],kind=row['kind'],plant=row['plant'],
         rebuilt=selected,historical=oldgrade,rebuilt_status=s['status'],historical_summary=oldrows[-1],
