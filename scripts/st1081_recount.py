@@ -20,8 +20,10 @@ def height(m,s):
  else:raise ValueError(m)
  return z
 
+INV_CACHE={}
 def literal(m,w,pt,n=83,A=27):
  units=[u for u in range(1,n)if math.gcd(u,n)==1];out=[]
+ if n not in INV_CACHE:INV_CACHE[n]={u:next(v for v in range(1,n)if v*u%n==1)for u in units}
  for r in pt:
   s=w['key'];prev=s;row=[]
   for a in r:
@@ -30,7 +32,7 @@ def literal(m,w,pt,n=83,A=27):
     if m=='MEM2':z=(s//7)%A+(prev==0)
     elif m=='P':z=(s//w['parameter_k'])%A
     else:z=height(m,s)%A
-    h=units[z%len(units)];c=next(v for v in range(1,n)if v*h%n==1)
+    h=units[z%len(units)];c=INV_CACHE[n][h]
    target=(s+(a+1)*c)%n;row.append(w['naming'][target]);prev,s=s,target
   out.append(row)
  return out
@@ -63,7 +65,11 @@ def recount_calls():
    seen=set()
    for w in ws:
     if k is not None:w={**w,'parameter_k':k}
-    key=tuple(map(tuple,w['text']));assert key not in seen;seen.add(key);assert len(w['naming'])==n and sorted(w['naming'])==list(range(n));assert literal(m,w,w['text'],n,A)==ct,(filename,call['label']);witnesses+=1;chars+=sum(map(len,w['text']))
+    key=tuple(map(tuple,w['text']));assert key not in seen;seen.add(key);
+    if m=='UNKNOWN':
+     assert all(0<v<n and math.gcd(v,n)==1 for v in w['c'])
+     if call.get('arm')=='H27':assert all(pow(v,-1,n)<=A for v in w['c'])
+    assert len(w['naming'])==n and sorted(w['naming'])==list(range(n));assert literal(m,w,w['text'],n,A)==ct,(filename,call['label']);witnesses+=1;chars+=sum(map(len,w['text']))
   totalchars+=chars;totalw+=witnesses;summary.append(dict(log=filename,calls=count,witnesses=witnesses,characters=chars,complete=sum(v['status']=='COMPLETE'for v in calls),unresolved=sum(v['status']!='COMPLETE'for v in calls)))
  return summary,totalw,totalchars,allcalls
 
@@ -136,8 +142,16 @@ def recount_grades():
     pc=next(v for v in calls if v['i']==c['i']and v['kind']=='plant'and v.get('machine',m)==m);obj=read(ROOT/pc['call']['output']['path']);ans=read(ROOT/c['answer']['path']);ws=obj['witnesses'];truth=ans['plaintext'];selected=read(ROOT/pc['selection']['path'])['selected'];complete=obj['status']=='COMPLETE';texts={tuple(map(tuple,w['text']))for w in ws};present=tuple(map(tuple,truth))in texts;correct=sum(a==b for r,s in zip(truth,selected['text'])for a,b in zip(r,s))if selected else 0;assert correct==gr['correct']and present==gr['true_class_present'];rank=None
     if complete and present:
      vals={tuple(map(tuple,w['text'])):score(w)for w in ws};ts=vals[tuple(map(tuple,truth))];rank=1+sum(v>ts for v in vals.values())
-    assert rank==gr['true_class_rank'];cert=complete and present and bool(selected);success=cert and correct>=.98*sum(L)and(len(texts)!=1 or correct==sum(L));assert success==gr['success'];rows.append(dict(machine=m,cohort=co,i=c['i'],success=success,correct=correct,classes=len(texts)if complete else None,rank=rank))
+    assert rank==gr['true_class_rank']
+    if ws:
+     best=min(ws,key=lambda w:(-score(w),w['key'],w['naming'],w['text']));assert selected==best
+    residual=[dict(body=i,offset=j,truth=a,selected=b)for i,(r,s)in enumerate(zip(truth,selected['text']))for j,(a,b)in enumerate(zip(r,s))if a!=b]if selected else[]
+    if gr['residuals_certified']:assert residual==gr.get('residual_certificate',gr.get('residuals'))
+    nullcalls=[v['call']for v in calls if v['i']==c['i']and v['kind']!='plant'and v.get('machine',m)==m];silent=all(v['status']=='COMPLETE'and v.get('witnesses',v.get('saved_classes'))==0 for v in nullcalls)
+    if 'null_silent'in gr:assert silent==gr['null_silent']
+    cert=complete and present and bool(selected);success=cert and correct>=.98*sum(L)and(len(texts)!=1 or correct==sum(L));assert success==gr['success'];rows.append(dict(machine=m,cohort=co,i=c['i'],success=success,correct=correct,classes=len(texts)if complete else None,rank=rank))
    assert sum(v['success']for v in grade['rows'])==grade['successes']
+   relevant=[v['call']for v in calls if v['kind']!='plant'and v.get('machine',m)==m];silent=all(v['status']=='COMPLETE'and v.get('witnesses',v.get('saved_classes'))==0 for v in relevant);assert grade['passed']==(grade['successes']>=3 and silent)
  return rows
 
 def manifest(allcalls):
@@ -154,7 +168,7 @@ def manifest(allcalls):
  for c in allcalls:walk(c)
  files=[]
  for p in sorted(G.rglob('*')):
-  if not p.is_file()or p.suffix=='.log'or p.name.endswith('.lock')or p.name=='.gitignore':continue
+  if not p.is_file()or p.suffix=='.log'or p.name.endswith('.lock')or p.name in ['.gitignore','MANIFEST1081.json']:continue
   rel=str(p.relative_to(ROOT));eye='eye'in p.name.lower()and'inputs'in p.parts
   if eye:
    assert rel in cached,'Missing sealed Eye input pin';rec={**cached[rel],'hash_reused_without_reopening':True}
