@@ -1,0 +1,31 @@
+{
+  "before_plants": true,
+  "controls": {
+    "bytes": 376553,
+    "path": "results/exact_census_1070_20261105/CONTROLS1070.json",
+    "sha256": "28945dcb9feb182db86e05aa5b3b62facf028f1bc3752546f2c5e293f7997c06"
+  },
+  "engine": {
+    "bytes": 76000,
+    "path": "results/exact_census_1070_20261105/generated/ec1070_engine",
+    "sha256": "8c5e1743bf2d5a1af938f7604c2b73f174441237893c69f5aedeb75f166ea568"
+  },
+  "gate_success_rule": "4/4 exact + all9re-encrypt +0/4 null emissions; fixed in FREEZE1070 before any plants.",
+  "price": {
+    "bytes": 2861,
+    "path": "results/exact_census_1070_20261105/PRICE1070.json",
+    "sha256": "d6c4cf28288e9ec52cb3779bed9c7bebc5bdb95d23c8164832e8ce26603e8b58"
+  },
+  "sources": [
+    {
+      "bytes": 11437,
+      "path": "scripts/ec1070_engine.cpp",
+      "sha256": "42b61a19194937ec9f0646b5136c3c6301f360af4e06e6cb6d1bca65d8da2afa"
+    },
+    {
+      "bytes": 7926,
+      "path": "scripts/ec1070_run.py",
+      "sha256": "0e891c9eb951d101fe525b4282ce2b7f9f0eca0bc7c54ae05b6d33fe719de884"
+    }
+  ]
+}

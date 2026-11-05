@@ -41,20 +41,33 @@ Perm na_update(string name,int k,int u,int v,int a,int b){Perm p;int e=0,h=0;
  int m=primePow[e%82],t=k*(1+(a+h)%82)%83;for(int x=0;x<83;x++)p[x]=(m*x+t)%83;return p;}
 Perm na_reset(string name,int q){Perm p;if(name=="S3C7C41"||name=="W13C5"){int blocks=name=="S3C7C41"?7:13,n=6*blocks;for(int x=0;x<83;x++){if(x>=n){p[x]=n+(x-n+q)%(83-n);continue;}int block=x/6,i=x%6/2,j=x%2;p[x]=6*((block+q)%blocks)+2*mod(i+(j?-(q%3):q%3),3)+(j+q)%2;}}else for(int x=0;x<83;x++)p[x]=(x+q)%83;return p;}
 bool na_legal(string name,int k,int u,int v){for(int a=0;a<27;a++)for(int b=0;b<27;b++){auto p=na_update(name,k,u,v,a,b);int r=83*a/27;for(int c=0;c<27;c++)if(p[83*c/27]==r)return false;}return true;}
+// Sparse physical actions and lexicographic reset advancement preserve each paid key.
+struct FastState{Perm deck,inv;array<int,41>order,invo;int head=0;};
+FastState fastInitial(Perm p){FastState s;s.deck=p;for(int i=0;i<83;i++)s.inv[p[i]]=i;iota(s.order.begin(),s.order.end(),0);iota(s.invo.begin(),s.invo.end(),0);return s;}
+int fastRead(const Model&m,const FastState&s,int a){int site=m.bank[a];if(site>=m.n)return site;if(m.b)return s.deck[m.b*s.order[(s.head+site/m.b)%m.k]+site%m.b];return s.deck[(s.head+site)%m.n];}
+int fastDecode(const Model&m,const FastState&s,int y){if(y>=m.n){if(m.n==81)return y==81?25:y==82?26:-1;return y==82?26:-1;}int pos=s.inv[y],site;if(m.b){int block=pos/m.b;site=((s.invo[block]-s.head+m.k)%m.k)*m.b+pos%m.b;}else site=(pos-s.head+m.n)%m.n;int limit=m.n==81?25:26;return site<limit?site:-1;}
+void fastMove(const Model&m,FastState&s,int a){int g=a%m.gen.size();if(m.b){int off=m.b*s.order[s.head];if(g==0){int t=s.deck[off];for(int x=0;x<m.b-1;x++)s.deck[off+x]=s.deck[off+x+1];s.deck[off+m.b-1]=t;for(int x=0;x<m.b;x++)s.inv[s.deck[off+x]]=off+x;}else if(g==1){swap(s.deck[off],s.deck[off+1]);s.inv[s.deck[off]]=off;s.inv[s.deck[off+1]]=off+1;}else if(g==2)s.head=(s.head+1)%m.k;else{int j=(s.head+1)%m.k;swap(s.order[s.head],s.order[j]);s.invo[s.order[s.head]]=s.head;s.invo[s.order[j]]=j;}return;}
+ if(g==0)s.head=(s.head+1)%m.n;
+ else if(g==1){int i=s.head,j=(s.head+1)%m.n;if(m.name=="FOLDA81"){int k=(s.head+2)%m.n,t=s.deck[i];s.deck[i]=s.deck[j];s.deck[j]=s.deck[k];s.deck[k]=t;s.inv[s.deck[k]]=k;}else swap(s.deck[i],s.deck[j]);s.inv[s.deck[i]]=i;s.inv[s.deck[j]]=j;}
+ else {Perm p=s.deck;for(int i=0;i<m.n;i++)s.deck[i]=p[(s.head+m.gen[g][i])%m.n];for(int i=0;i<m.n;i++)s.inv[s.deck[i]]=i;s.head=0;}}
+void nextLex(Perm&p,int n,int&parity){int i=n-2;while(i>=0&&p[i]>=p[i+1])i--;if(i<0){reverse(p.begin(),p.begin()+n);parity^=(n/2)%2;return;}int j=n-1;while(p[j]<=p[i])j--;swap(p[i],p[j]);parity^=1;reverse(p.begin()+i+1,p.begin()+n);parity^=((n-i-1)/2)%2;}
 void emitText(const vector<vector<int>>&p){cout<<'[';for(size_t b=0;b<p.size();b++){if(b)cout<<',';cout<<'[';for(size_t i=0;i<p[b].size();i++){if(i)cout<<',';cout<<p[b][i];}cout<<']';}cout<<']';}
 int main(int argc,char**argv){init();primePow[0]=1;for(int i=1;i<82;i++)primePow[i]=primePow[i-1]*2%83;string name=argv[1];uint64_t lo=stoull(argv[2]),hi=stoull(argv[3]);int fault=atoi(argv[4]);bool enforce=argc<=5||atoi(argv[5]);bool NA=name=="AQ82"||name=="AT82"||name=="ABIT82"||name=="AQ41"||name=="DTRI"||name=="S3C7C41"||name=="W13C5";bool lawOnly=argc>6&&string(argv[6])=="laws";Model m;if(!NA)m=model(name);
+ bool fast=!NA&&(m.b||name=="WALL81"||name=="WALL82"||name=="FOLDA81");Perm resetBase=ident();int resetParity=0;if(fast){if(name=="FOLDA81"){auto z=unrank(m.n,2*lo);copy(z.begin(),z.end(),resetBase.begin());for(int i=0;i<m.n;i++)for(int j=i+1;j<m.n;j++)resetParity^=resetBase[i]>resetBase[j];}else resetBase=reset(m,lo);}
  vector<vector<int>>ct;int B;cin>>B;ct.resize(B);for(auto&row:ct){int n;cin>>n;row.resize(n);for(int&y:row)cin>>y;if(fault==3&&!row.empty())row.pop_back();}
- vector<uint64_t> admissibleCoreKeys;uint64_t legal=0,admissible=0,coreCount=0,firstkey=0;bool unique=true;vector<vector<int>>first;vector<pair<uint64_t,vector<vector<int>>>>witnesses;int lastcore=-1;bool coreok=true;vector<int>bank=NA?vector<int>(27):m.bank;if(NA)for(int a=0;a<27;a++)bank[a]=83*a/27;
+ vector<uint64_t> admissibleCoreKeys;vector<vector<int>>pt=ct;uint64_t legal=0,admissible=0,coreCount=0,firstkey=0;bool unique=true;vector<vector<int>>first;vector<pair<uint64_t,vector<vector<int>>>>witnesses;int lastcore=-1;bool coreok=true;vector<int>bank=NA?vector<int>(27):m.bank;if(NA)for(int a=0;a<27;a++)bank[a]=83*a/27;
  for(uint64_t key=lo;key<hi;key++){int k=0,u=0,v=0,q=0;if(NA){uint64_t z=key;q=z%83;z/=83;v=z%82;z/=82;u=z%82;k=z/82+1;int core=key/83;if(core!=lastcore){lastcore=core;coreok=!enforce||na_legal(name,k,u,v);if(coreok){coreCount++;if(lawOnly)admissibleCoreKeys.push_back(key-key%83);}}if(!coreok){uint64_t end=min(hi,(key/83+1)*83);key=end-1;continue;}}admissible++;if(lawOnly)continue;
-  auto ini=NA?na_reset(name,q):reset(m,key),deck=ini;vector<vector<int>>pt;bool ok=true;
-  for(size_t b=0;b<ct.size()&&ok;b++){if(fault!=2||b==0)deck=ini;int prev=0;vector<int>row;
+  auto ini=fast?resetBase:NA?na_reset(name,q):reset(m,key);if(fast&&name=="FOLDA81"&&resetParity)swap(ini[m.n-2],ini[m.n-1]);auto deck=ini;auto fs=fastInitial(ini),fis=fs;bool ok=true;
+  for(size_t b=0;b<ct.size()&&ok;b++){if(fault!=2||b==0){deck=ini;fs=fis;}int prev=0,written=0;
    for(int y:ct[b]){int a=-1;Perm action;
-    if(fault==1){for(int x=0;x<27;x++){auto act=NA?na_update(name,k,u,v,x,prev):m.gen[x%m.gen.size()];if(deck[act[bank[x]]]==y){a=x;action=act;break;}}}
+    if(fast){if(fault==1){for(int x=0;x<27;x++){auto next=fs;fastMove(m,next,x);if(fastRead(m,next,x)==y){a=x;fs=next;break;}}}else{a=fastDecode(m,fs,y);if(a>=0)fastMove(m,fs,a);}}
+    else if(fault==1){for(int x=0;x<27;x++){auto act=NA?na_update(name,k,u,v,x,prev):m.gen[x%m.gen.size()];if(deck[act[bank[x]]]==y){a=x;action=act;break;}}}
     else{for(int x=0;x<27;x++)if(deck[bank[x]]==y){a=x;break;}if(a>=0)action=NA?na_update(name,k,u,v,a,prev):m.gen[a%m.gen.size()];}
-    if(a<0){ok=false;break;}row.push_back(a);Perm next;for(int x=0;x<83;x++)next[x]=deck[action[x]];deck=next;prev=a;
-   }pt.push_back(row);
+    if(a<0){ok=false;break;}pt[b][written++]=a;if(!fast){Perm next;for(int x=0;x<83;x++)next[x]=deck[action[x]];deck=next;}prev=a;
+   }
   }
   if(ok){if(!legal){firstkey=key;first=pt;}else if(pt!=first)unique=false;legal++;witnesses.push_back({key,pt});}
+  if(fast){if(m.b){for(int j=0;j<m.k;j++)if(next_permutation(resetBase.begin()+m.b*j,resetBase.begin()+m.b*(j+1)))break;}else{nextLex(resetBase,m.n,resetParity);if(name=="FOLDA81")nextLex(resetBase,m.n,resetParity);}}
  }
  cout<<"{\"status\":\"COMPLETE\",\"nominal_keys_covered\":"<<hi-lo<<",\"admissible_keys\":"<<admissible<<",\"admissible_cores\":"<<coreCount<<",\"legal_keys\":"<<legal<<",\"unique_plaintext\":"<<(unique?"true":"false")<<",\"first_key\":"<<firstkey<<",\"text\":";emitText(first);cout<<",\"admissible_core_keys\":[";for(size_t i=0;i<admissibleCoreKeys.size();i++){if(i)cout<<',';cout<<admissibleCoreKeys[i];}cout<<"],\"witnesses\":[";for(size_t i=0;i<witnesses.size();i++){if(i)cout<<',';cout<<"{\"key\":"<<witnesses[i].first<<",\"text\":";emitText(witnesses[i].second);cout<<'}';}cout<<"]}\n";
 }

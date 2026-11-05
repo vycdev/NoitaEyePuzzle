@@ -1,0 +1,19 @@
+{
+  "before_any_plant": true,
+  "price_caps": [
+    {"machine": "WALL9", "implementation": "literal whole83-card updates and per-key factoradic construction", "cap_seconds": 120, "status": "UNKNOWN_TIME_CAP"},
+    {"machine": "WALL9", "implementation": "skip fixed factoradic prefixes and suffix-only parity", "cap_seconds": 120, "status": "UNKNOWN_TIME_CAP"},
+    {"machine": "WALL9", "implementation": "circular sparse actions with source-bank scanning", "cap_seconds": 120, "status": "UNKNOWN_TIME_CAP"}
+  ],
+  "improvement": "Explicit iteration still visits every nominal key. Use card-position and block-position inverse tables, sparse exact action updates, incremental lexicographic reset enumeration, and one reusable plaintext buffer. Production recipes, reset ranks, selector and120-second cap are unchanged.",
+  "price_slice": {
+    "machine": "WALL9", "lo": 0, "hi": 167772,
+    "literal_wall_seconds": 1.42, "literal_user_cpu_seconds": 1.31,
+    "final_wall_seconds": 0.55, "final_user_cpu_seconds": 0.29,
+    "complete_key_text_outputs_equal": true,
+    "scope": "Development slice has no legal keys and is not a substitute for positive controls. Every full qualification comparison is rerun before production freeze."
+  },
+  "qualification_correction": "Initial qualification mistakenly sampled nominal1058 keys outside the legal universal-no-double subset. Their provisional setup-failure labels do not count as valid-key solver failures. Legal full-size and complete reduced controls are supplied from independently enumerated legal cores before any plant. Three recipes with zero legal cores remain CONTROL_FAIL.",
+  "source_law_or_eye_tuning": false,
+  "pilot_gate_eye_packets_generated": 0
+}

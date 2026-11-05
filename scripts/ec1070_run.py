@@ -10,6 +10,15 @@ def namespaces():
   for ns in _NS:
    for k in ['gf_mul','gf_power']:
     if k in ns:ns[k]=functools.lru_cache(None)(ns[k])
+  na=_NS[0];original_update=na['update']
+  @functools.lru_cache(8192)
+  def cached_update(m,k,u,v,a,b):return original_update(m,(k,u,v,0),a,b)
+  def update(m,key,a,b):return cached_update(m,*key[:3],a,b)
+  na['update']=update
+  original_law=na['no_double_key']
+  @functools.lru_cache(None)
+  def legal(m,k,u,v):return original_law(m,(k,u,v,0))
+  na['no_double_key']=lambda m,key:legal(m,*key[:3])
  return _NS
 
 def tuple_key(index):
@@ -71,33 +80,39 @@ def stage1():
  rows=[]
  for mi,m in enumerate(MACHINES):
   clock('stage1_machine',machine=m);rng=random.Random(1070000000+mi);cs=[];caught={1:False,2:False,3:False}
+  lawobj=None;lawcall=None
+  if m in NA:
+   lawobj,lawcall=solve(m,[],f'qualified_laws_{m}',laws=True)
+  lawful_bases=lawobj['admissible_core_keys'] if lawobj else None
   for j in range(4):
-   lo=rng.randrange(DOMAINS[m]-64);hi=lo+64;key=rng.randrange(lo,hi)
+   lo=rng.choice(lawful_bases) if lawful_bases else rng.randrange(DOMAINS[m]-64);hi=lo+(83 if lawful_bases else 64);key=rng.randrange(lo,hi)
    text=[[rng.randrange(27)for _ in range(42)]for _ in range(3)];cipher=physical(m,key,text)
    # The raw mechanical diagnostic is necessary when the universal no-double
    # subset is empty. It never earns a lawful plant or recovery-gate credit.
-   expected=oracle(m,cipher,lo,hi,enforce=False);obj,call=solve(m,cipher,f'control_{m}_{j}',lo,hi,enforce=False)
+   expected=oracle(m,cipher,lo,hi,enforce=False);obj,call=solve(m,cipher,f'qualified_control_{m}_{j}',lo,hi,enforce=False)
    equal=obj['witnesses']==expected;assert equal,(m,j,'oracle mismatch')
    faults=[]
    for fault in [1,2,3]:
-    mutant,rc=solve(m,cipher,f'control_{m}_{j}_fault{fault}',lo,hi,fault,enforce=False);different=mutant['witnesses']!=expected;caught[fault]|=different;faults.append(dict(fault=fault,caught=different,call=rc))
+    mutant,rc=solve(m,cipher,f'qualified_control_{m}_{j}_fault{fault}',lo,hi,fault,enforce=False);different=mutant['witnesses']!=expected;caught[fault]|=different;faults.append(dict(fault=fault,caught=different,call=rc))
    lawful_expected=oracle(m,cipher,lo,hi,enforce=True)if m in NA else expected
-   lawful,lc=solve(m,cipher,f'control_{m}_{j}_lawful',lo,hi)
+   lawful,lc=solve(m,cipher,f'qualified_control_{m}_{j}_lawful',lo,hi)
    assert lawful['witnesses']==lawful_expected
    cs.append(dict(seed=1070000000+mi,key=key,range=[lo,hi],complete_key_text_agrees=equal,witnesses=len(expected),call=call,lawful_call=lc,faults=faults))
-  text=[[rng.randrange(27)for _ in range(n)]for n in L];key=rng.randrange(DOMAINS[m]);cipher=physical(m,key,text)
-  obj,call=solve(m,cipher,f'fullsize_{m}',key,key+1,enforce=False)
+  text=[[rng.randrange(27)for _ in range(n)]for n in L];key=(rng.choice(lawful_bases)+rng.randrange(83)) if lawful_bases else rng.randrange(DOMAINS[m]);cipher=physical(m,key,text)
+  obj,call=solve(m,cipher,f'qualified_fullsize_{m}',key,key+1,enforce=False)
   roundtrip=obj['text']==text and physical(m,key,obj['text'])==cipher
   lawful_key=True
   if m in NA:lawful_key=namespaces()[0]['no_double_key'](m,tuple_key(key))
   # Price the full nominal domain on independent random source; NA additionally
   # certifies the exact q-independent lawful-key count across all core tuples.
   rcipher=physical(m,rng.randrange(DOMAINS[m]),[[rng.randrange(27)for _ in range(n)]for n in L])
-  po,price=solve(m,rcipher,f'price_{m}',laws=m in NA)
+  po,price=solve(m,rcipher,f'qualified_price_{m}')
+  if lawobj:assert po['admissible_keys']==lawobj['admissible_keys']
   valid=roundtrip and all(caught.values()) and (m not in NA or lawful_key)
-  row=dict(machine=m,nominal_domain=DOMAINS[m],controls=cs,fault_classes_caught=caught,raw_fullsize_roundtrip=roundtrip,fullsize_key_lawful=lawful_key,fullsize_call=call,price=price,lawful_domain=po['admissible_keys'],status='CONTROL_PASS'if valid else'CONTROL_FAIL',reason=None if valid else'No lawful full-size control: universal no-double domain empty.'if po['admissible_keys']==0 else'Full-size supplied random key is outside frozen admissibility or semantic fault undetected.')
+  row=dict(machine=m,nominal_domain=DOMAINS[m],controls=cs,fault_classes_caught=caught,raw_fullsize_roundtrip=roundtrip,fullsize_key_lawful=lawful_key,fullsize_call=call,lawful_count_call=lawcall,lawful_core_keys=lawful_bases,price=price,lawful_domain=po['admissible_keys'],status='CONTROL_PASS'if valid else'CONTROL_FAIL',reason=None if valid else'No lawful full-size control: universal no-double domain empty.'if po['admissible_keys']==0 else'Full-size supplied random key is outside frozen admissibility or semantic fault undetected.')
   rows.append(row);write(R/'CONTROLS1070.json',dict(machines=rows,engine=pin(G/'ec1070_engine'),source=pin(ROOT/'scripts/ec1070_engine.cpp'),independent=pin(ROOT/'scripts/ec1070_run.py')));print(m,row['status'],'price',round(price['seconds'],3),'lawful_domain',po['admissible_keys'],flush=True)
  write(R/'PRICE1070.json',dict(order=[r['machine']for r in sorted(rows,key=lambda r:r['price']['seconds'])],machines=[dict(machine=r['machine'],nominal_domain=r['nominal_domain'],seconds=r['price']['seconds'],status=r['status'],lawful_domain=r['lawful_domain'])for r in rows],workers=1,production_cap_seconds=120))
+ write(R/'DEVELOPMENT_NOTE1070.json',dict(before_plants=True,initial=pin(R/'DEVELOPMENT_CONTROLS1070.json'),initial_engine=pin(G/'development_engine'),initial_outcome='Reduced machinery comparisons and all faults passed. Random nominal1058 diagnostic keys were outside lawful subset; provisional CONTROL_FAIL labels were setup qualification flags, not failed lawful solver controls. Final lawful controls use enumerated admissible cores. Three empty models remain CONTROL_FAIL. InitialWALL9price capped120s; optimize identity factoradic prefixes and rerun all controls/prices before any freeze/plant.',no_pilot_or_gate_outputs_seen=True))
  write(R/'ENGINE_FREEZE1070.json',dict(before_plants=True,engine=pin(G/'ec1070_engine'),sources=[pin(ROOT/'scripts/ec1070_engine.cpp'),pin(ROOT/'scripts/ec1070_run.py')],controls=pin(R/'CONTROLS1070.json'),price=pin(R/'PRICE1070.json'),gate_success_rule='4/4 exact + all9re-encrypt +0/4 null emissions; fixed in FREEZE1070 before any plants.'))
  clock('stage1_complete');checkpoint('checkpoint complete per-machine controls, admissibility census and measured full-domain prices')
 if __name__=='__main__':stage1()
