@@ -1,0 +1,10 @@
+{
+  "before_any_gate_plant": true,
+  "effect": "Clarifies initial conservative EMPTY-only automatic grade; provisional automatic failure with legal nulls stays pending until review, never misreported as an owner failure.",
+  "grader": {
+    "bytes": 7316,
+    "path": "scripts/cd1089_ladder.py",
+    "sha256": "1935b3ae71039247877ab814603acebe378857f2531986154355bec84391d884"
+  },
+  "rule": "Owner criterion is EMPTY or unreadable, not EMPTY only. All eight null outputs must finish within cap. Exact EMPTY suffices; any legal null witness is sealed and receives full-text semantic review outside the supplied crib by this executor before a gate verdict. A27v3 is report-only, not an acceptance threshold. A substantive readable continuation on any matched null fails. Positive/capped null with no resolved review cannot authorize Eye access."
+}

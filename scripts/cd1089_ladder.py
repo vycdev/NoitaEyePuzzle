@@ -60,9 +60,9 @@ def grade(name,rung,phase):
   for q in [q for q in out['calls']if q['i']==c['i']and q['kind']!='plant']:
    if 'call'not in q:
     nulls.append(dict(i=c['i'],kind=q['kind'],empty=False,not_run=q['not_run']));continue
-   no=read(ROOT/q['call']['output']['path']);nulls.append(dict(i=c['i'],kind=q['kind'],empty=no['status']=='COMPLETE'and not no['witnesses'],status=no['status'],legal=len(no['witnesses']),call=q['call']))
+   no=read(ROOT/q['call']['output']['path']);nulls.append(dict(i=c['i'],kind=q['kind'],empty=no['status']=='COMPLETE'and not no['witnesses'],unreadable_review='PENDING'if no['witnesses']else None,status=no['status'],legal=len(no['witnesses']),call=q['call']))
  successes=sum(r['success']for r in rows);passed=successes>=3 and(phase!='gate'or len(nulls)==8 and all(n['empty']for n in nulls))
- result=dict(recipe=name,rung=rung,shape=inp['shape'],phase=phase,successes=successes,passed=passed,rows=rows,nulls=nulls,eye_authorized=phase=='gate'and passed)
+ result=dict(recipe=name,rung=rung,shape=inp['shape'],phase=phase,successes=successes,passed=passed,rows=rows,nulls=nulls,eye_authorized=phase=='gate'and passed,null_readability_review_pending=any(n.get('unreadable_review')=='PENDING'for n in nulls))
  write(R/f'{name}_{phase}{rung}_GRADE1089.json',result);clock('stage2_cohort_checkpoint',recipe=name,rung=rung,phase=phase,successes=successes,passed=passed)
  return result
 
