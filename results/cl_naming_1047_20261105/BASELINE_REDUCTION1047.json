@@ -1,0 +1,36 @@
+{
+  "A27_equations": [
+    "readers[a]=3*a",
+    "letter_at[pos] valid iff pos<3*A and pos%3==0",
+    "on valid reader positions letter_at[pos]=pos/3",
+    "reader bank membership equals original p<3*A and p%3==0"
+  ],
+  "control": "CONTROLS1047 one-root witness matches the original policy under this exact A27 chart reduction with150804evaluations",
+  "no_solver_call": true,
+  "original": {
+    "bytes": 16594,
+    "path": "/Users/vycdev/code/NoitaEyePuzzle/scripts/cl1031_portfolio.cpp",
+    "sha256": "4ea67233693cc3f0be86bb250cd9a90de837dc3a6d53a9a88a0bd43686f738aa"
+  },
+  "ported": {
+    "bytes": 16832,
+    "path": "/Users/vycdev/code/NoitaEyePuzzle/scripts/fcl1041_portfolio.cpp",
+    "sha256": "034c3105661a9294f1ad7011ee0f234a7ecd69289770f167fcf92911eb4589e4"
+  },
+  "scientific_settings_changed": false,
+  "status": "PASS",
+  "transform": {
+    "bytes": 3747,
+    "path": "/Users/vycdev/code/NoitaEyePuzzle/scripts/fcl1041_build.py",
+    "sha256": "b0a707d8094c967b213f8aa583023740329e497d0bf783f2c005cd81f9c811b6"
+  },
+  "unchanged_code": [
+    "all naming policies",
+    "fitness",
+    "RNG calls and anneal proposal order",
+    "root order and slices",
+    "physical acceptance",
+    "full keyword enumeration"
+  ],
+  "whole_source_is_exact_declared_port": true
+}
