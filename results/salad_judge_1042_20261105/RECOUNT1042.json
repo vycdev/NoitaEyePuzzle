@@ -1,0 +1,418 @@
+{
+  "boundary_policy": "Independent scalar score agrees within1e-8. Decisions use the sealed Float64 score at exact frozen thresholds; rounding is not a reason to regrade a boundary row.",
+  "complete_disagreements": [
+    "1031:gate_positive1:0",
+    "1031:gate_positive2:0",
+    "1031:gate_positive3:0",
+    "1037:gate_positive1:0",
+    "1037:gate_positive2:0",
+    "1037:gate_positive3:0",
+    "1019:gate_A27_p0_plant_anneal:0",
+    "1019:gate_A27_p1_plant_anneal:0",
+    "1019:gate_A27_p2_plant_anneal:0",
+    "1019:gate_A27_p3_plant_anneal:0",
+    "1019:gate_A30_p0_plant_anneal:0",
+    "1019:gate_A30_p1_plant_lds:0",
+    "1019:gate_A30_p3_plant_anneal:0"
+  ],
+  "heldout_scores": 0,
+  "input_checks": [
+    {
+      "A": 27,
+      "classes": 24,
+      "phase": "pilot",
+      "rows": 768,
+      "status": "PASS"
+    },
+    {
+      "A": 30,
+      "classes": 24,
+      "phase": "pilot",
+      "rows": 768,
+      "status": "PASS"
+    },
+    {
+      "A": 27,
+      "classes": 24,
+      "phase": "reference",
+      "rows": 768,
+      "status": "PASS"
+    },
+    {
+      "A": 30,
+      "classes": 24,
+      "phase": "reference",
+      "rows": 768,
+      "status": "PASS"
+    }
+  ],
+  "legacy_decisions": 1536,
+  "maximum_independent_scalar_score_error": 1.7763568394002505e-15,
+  "new_rule_fits": 0,
+  "pilot_decisions": 1536,
+  "preserved": [
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/cl_short_1035_20261104/SCOPE_AUDIT1035.json",
+      "unchanged": true
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/finnish_readability_v4_20261102/PINS.json",
+      "unchanged": true
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/finnish_readability_v4_20261102/DESIGN_V4.md",
+      "unchanged": true
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/finnish_readability_v4_20261102/DESIGN_V4_FREEZE.json",
+      "unchanged": true
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/finnish_readability_v4_20261102/CALIBRATION.json",
+      "unchanged": true
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/finnish_readability_v4_20261102/STAGE_STATUS.json",
+      "unchanged": true
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/finnish_gate_a30_20261102/BOOKS_V32.json",
+      "unchanged": true
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/finnish_gate_a30_20261102/CALIBRATION.json",
+      "unchanged": true
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/language_naming_1013_20261104/MODELS1013.json",
+      "unchanged": true
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/scripts/lg1013_models.py",
+      "unchanged": true
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/scripts/hy1019_engine.cpp",
+      "unchanged": true
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/scripts/hy1019_v3.py",
+      "unchanged": true
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/scripts/rt1023_common.py",
+      "unchanged": true
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/scripts/finnish_gate925_readability.py",
+      "unchanged": true
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/scripts/finnish_gate925_rule.py",
+      "unchanged": true
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/small_key_longjob_20261102/READABILITY_V3.md",
+      "unchanged": true
+    }
+  ],
+  "retained_beam_decisions": 1867959,
+  "retained_complete_decisions": 14,
+  "selected_counts": {
+    "27": [
+      {
+        "accepted": 23,
+        "kind": "P",
+        "length": 110,
+        "n": 32
+      },
+      {
+        "accepted": 8,
+        "kind": "S1",
+        "length": 110,
+        "n": 32
+      },
+      {
+        "accepted": 22,
+        "kind": "S2",
+        "length": 110,
+        "n": 32
+      },
+      {
+        "accepted": 16,
+        "kind": "S3",
+        "length": 110,
+        "n": 32
+      },
+      {
+        "accepted": 2,
+        "kind": "S4",
+        "length": 110,
+        "n": 32
+      },
+      {
+        "accepted": 6,
+        "kind": "S5",
+        "length": 110,
+        "n": 32
+      },
+      {
+        "accepted": 8,
+        "kind": "S6",
+        "length": 110,
+        "n": 32
+      },
+      {
+        "accepted": 30,
+        "kind": "S7",
+        "length": 110,
+        "n": 32
+      },
+      {
+        "accepted": 26,
+        "kind": "P",
+        "length": 300,
+        "n": 32
+      },
+      {
+        "accepted": 0,
+        "kind": "S1",
+        "length": 300,
+        "n": 32
+      },
+      {
+        "accepted": 16,
+        "kind": "S2",
+        "length": 300,
+        "n": 32
+      },
+      {
+        "accepted": 19,
+        "kind": "S3",
+        "length": 300,
+        "n": 32
+      },
+      {
+        "accepted": 0,
+        "kind": "S4",
+        "length": 300,
+        "n": 32
+      },
+      {
+        "accepted": 4,
+        "kind": "S5",
+        "length": 300,
+        "n": 32
+      },
+      {
+        "accepted": 4,
+        "kind": "S6",
+        "length": 300,
+        "n": 32
+      },
+      {
+        "accepted": 32,
+        "kind": "S7",
+        "length": 300,
+        "n": 32
+      },
+      {
+        "accepted": 30,
+        "kind": "P",
+        "length": 1027,
+        "n": 32
+      },
+      {
+        "accepted": 0,
+        "kind": "S1",
+        "length": 1027,
+        "n": 32
+      },
+      {
+        "accepted": 14,
+        "kind": "S2",
+        "length": 1027,
+        "n": 32
+      },
+      {
+        "accepted": 13,
+        "kind": "S3",
+        "length": 1027,
+        "n": 32
+      },
+      {
+        "accepted": 0,
+        "kind": "S4",
+        "length": 1027,
+        "n": 32
+      },
+      {
+        "accepted": 1,
+        "kind": "S5",
+        "length": 1027,
+        "n": 32
+      },
+      {
+        "accepted": 0,
+        "kind": "S6",
+        "length": 1027,
+        "n": 32
+      },
+      {
+        "accepted": 26,
+        "kind": "S7",
+        "length": 1027,
+        "n": 32
+      }
+    ],
+    "30": [
+      {
+        "accepted": 13,
+        "kind": "P",
+        "length": 110,
+        "n": 32
+      },
+      {
+        "accepted": 1,
+        "kind": "S1",
+        "length": 110,
+        "n": 32
+      },
+      {
+        "accepted": 9,
+        "kind": "S2",
+        "length": 110,
+        "n": 32
+      },
+      {
+        "accepted": 6,
+        "kind": "S3",
+        "length": 110,
+        "n": 32
+      },
+      {
+        "accepted": 0,
+        "kind": "S4",
+        "length": 110,
+        "n": 32
+      },
+      {
+        "accepted": 0,
+        "kind": "S5",
+        "length": 110,
+        "n": 32
+      },
+      {
+        "accepted": 3,
+        "kind": "S6",
+        "length": 110,
+        "n": 32
+      },
+      {
+        "accepted": 25,
+        "kind": "S7",
+        "length": 110,
+        "n": 32
+      },
+      {
+        "accepted": 15,
+        "kind": "P",
+        "length": 300,
+        "n": 32
+      },
+      {
+        "accepted": 1,
+        "kind": "S1",
+        "length": 300,
+        "n": 32
+      },
+      {
+        "accepted": 4,
+        "kind": "S2",
+        "length": 300,
+        "n": 32
+      },
+      {
+        "accepted": 7,
+        "kind": "S3",
+        "length": 300,
+        "n": 32
+      },
+      {
+        "accepted": 0,
+        "kind": "S4",
+        "length": 300,
+        "n": 32
+      },
+      {
+        "accepted": 0,
+        "kind": "S5",
+        "length": 300,
+        "n": 32
+      },
+      {
+        "accepted": 0,
+        "kind": "S6",
+        "length": 300,
+        "n": 32
+      },
+      {
+        "accepted": 26,
+        "kind": "S7",
+        "length": 300,
+        "n": 32
+      },
+      {
+        "accepted": 10,
+        "kind": "P",
+        "length": 1027,
+        "n": 32
+      },
+      {
+        "accepted": 0,
+        "kind": "S1",
+        "length": 1027,
+        "n": 32
+      },
+      {
+        "accepted": 2,
+        "kind": "S2",
+        "length": 1027,
+        "n": 32
+      },
+      {
+        "accepted": 2,
+        "kind": "S3",
+        "length": 1027,
+        "n": 32
+      },
+      {
+        "accepted": 0,
+        "kind": "S4",
+        "length": 1027,
+        "n": 32
+      },
+      {
+        "accepted": 0,
+        "kind": "S5",
+        "length": 1027,
+        "n": 32
+      },
+      {
+        "accepted": 0,
+        "kind": "S6",
+        "length": 1027,
+        "n": 32
+      },
+      {
+        "accepted": 27,
+        "kind": "S7",
+        "length": 1027,
+        "n": 32
+      }
+    ]
+  },
+  "status": "PASS",
+  "threshold_boundary_rows": 9,
+  "total_decisions": 1871045
+}
