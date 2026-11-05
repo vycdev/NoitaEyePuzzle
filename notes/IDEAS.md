@@ -1,3 +1,26 @@
+<!-- BEGIN_DAILY_STEP1071 -->
+## Daily summary — November 5, 2026, step 1071
+
+We tested whether trimming repeated-looking puzzle passages removes their false copied edges.
+The frozen rule made 17 false position claims among 6,053 kept positions in twelve new invented examples.
+It kept 82.15 percent of the planted copy positions, but only five examples had no false copied window, below the required ten.
+Applied once to the public puzzle, it left four of eighteen passages as unproven candidates, dropping passage zero and trimming passages ten and seventeen.
+No readable Eye text appeared, and the failed safety check stopped the algebra tests and long solver pricing.
+<!-- END_DAILY_STEP1071 -->
+
+<!-- BEGIN_STEP1071 -->
+## Step 1071 — Copy-core validation before joint decoding
+
+|Date / tier / ID|Hypothesis and frozen test|Result and scope|
+|---|---|---|
+|2026-11-05 / Tier 1 / new1587|Ciphertext-only four-position end trim, minimum24, deterministic inconsistent-overlap selection; eight exposed development plants, then12fresh geometry plants and4matched nulls.|UNCLEAR / CORES_WEAK:17/6053false positions(0.2809%),6033/7344retained(82.1487%),only5/12plants false-window-free versus required10;8false whole windows/254cores,nulls0windows. No hard copy proof, exclusion or gate credit.|
+|2026-11-05 / Tier 1 / new1574|Apply the frozen rule once and assess critical0/10/17before relabelling refutations or joint price.|Only4/18diagnostic Eye cores(8/10/14/17);0dropped,10and17trimmed to25. All12refutations+additiveZ83STILL_CONDITIONAL; Stage3b/4skipped,0solvercalls,0requestdrafts,0readableEyeoutputs.|
+
+[Report](COPY_CORES_20261105.md) · [Frozen rule](../results/copy_cores_1071_20261105/CERTRULE1071.json) · [Fresh result](../results/copy_cores_1071_20261105/FRESH_RESULT1071.json) · [Eye diagnostic](../results/copy_cores_1071_20261105/CORES1071.json) · [Recount](../results/copy_cores_1071_20261105/RECOUNT1071.json).
+
+NEXT: Test three-body corroboration of copy cores on fresh synthetic plants, targeting false whole windows before any further Eye use.
+<!-- END_STEP1071 -->
+
 <!-- BEGIN_DAILY_STEP1069 -->
 ## Daily summary — November 5, 2026, step 1069
 
@@ -24112,3 +24135,15 @@ Report: [REDTEAM_INVARIANT_20261105.md](../REDTEAM_INVARIANT_20261105.md). Compa
 NEXT: Extend the exact paid-reset-domain solver to WALL9, with fresh full controls, a new owner gate and one Eye census, without assuming detected passages are plaintext copies.
 
 <!-- END_FOLD1069 -->
+
+
+<!-- step1071-fold step1064_IDEAS_ROWS.md sha256:fdae44274a88847af3a11d7485d457b030ed5eb016bf8eea7939b5627ba8a35a -->
+## Delivered handoff — step1064_IDEAS_ROWS
+
+The frozen M69 sweeps checked the exact intervals reported below after four sealed empty null windows per machine, and no readable Eye text appeared. The 1009 terminal collector is ready with 13 passing fake-job and guard checks; the running job outputs remain unopened.
+
+|Tier|Hypothesis / expected observation|Test / key numbers|Result|Receipt|
+|---|---|---|---|---|
+|1|Frozen M69-02 seed may legally decode all nine Eye bodies|2,147,483,646 contiguous seeds; four null windows / 67,108,864 seeds; 0 keys; 94.152 native minutes|NOTHING within complete frozen domain|notes/M69RUN2_20261105.md; EYE1064_M69-02.json|
+|1|Frozen M69-05 seed may legally decode all nine Eye bodies|3,638,165,504 contiguous seeds; four null windows / 67,108,864 seeds; 0 keys; 110.522 native minutes|UNCLEAR: unsearched suffix remains|notes/M69RUN2_20261105.md; EYE1064_M69-05.json|
+|1|Frozen 1009 outputs can be independently collected after terminal status|42 shards / 2,079,771 planned calls; 71 pins; 13 passing checks; zero live output reads|READY, unexecuted on production|COLLECT1009_READY.json|

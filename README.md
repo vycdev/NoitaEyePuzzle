@@ -1,9 +1,9 @@
 # Noita Eye Messages
 
-**The supplied-root naming decoder remains blocked: KR_WALL. No Eye packet was accessed.**
+**Copy-core validation is CORES_WEAK. No readable Eye text appeared.**
 
-Exact copy constraints plus language-ordered search recovered 0/4 synthetic examples at 300 seconds each, without recovering both prior wall examples. All four matched nulls emitted 0 keys. Ten complete small answer sets, four supplied-key replays and three fault controls passed. Shorter cribs and the owner gate were not admitted.
+The frozen trim kept 82.15% of planted copy positions with 17/6,053 false positions (0.281%), but only 5/12 fresh plants had no false whole window; 10 were required. Four matched nulls emitted no windows. One public-packet application leaves 4/18 unproven candidates: passage 0 drops, and passages 10 and 17 shrink to 25 characters. Relabelling refutations remain conditional, and joint-solver pricing is not admitted.
 
-[Report](notes/KNOWN_ROOT_NAMING_20261105.md) · [Pilot](results/known_root_naming_1069_20261105/PILOT1069.json) · [Ledger](notes/IDEAS.md) · [Research map](research-map.html)
+[Report](notes/COPY_CORES_20261105.md) · [Fresh validation](results/copy_cores_1071_20261105/FRESH_RESULT1071.json) · [Ledger](notes/IDEAS.md) · [Research map](research-map.html)
 
-NEXT: Develop exact naming constraints across copied passages before both starting decks are known, then test on the two supplied-root 1063 wall plants.
+NEXT: Test three-body corroboration of copy cores on fresh synthetic plants, targeting false whole windows before any further Eye use.
