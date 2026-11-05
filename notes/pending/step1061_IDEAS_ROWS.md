@@ -1,4 +1,4 @@
-Marathon82 proposed twelve small-key machines, seven new exact recipes, and verified that the raw map has an81-label component with28 and35 isolated. Two machines passed exact fresh recovery gates but their exhaustive Eye runs and all eight Eye-parent nulls had no legal keys or readable Eye text; FOLD4 remained failed-control after an initially uncaught fault.
+Marathon 82 proposed twelve small-key machines, seven new exact recipes, and verified that the raw map has an 81-label component with 28 and 35 isolated. Two machines passed exact fresh recovery gates but their exhaustive Eye runs and all eight Eye-parent nulls had no legal keys or readable Eye text; FOLD4 retained its failed-control status after an initially uncaught fault.
 
 |Step / tier / ID|Hypothesis and expected observation|Test|Result and numerical scope|
 |---|---|---|---|

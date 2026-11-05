@@ -60,7 +60,7 @@ def main():
       final_git_allowance_seconds=180,conservative_delivery_minutes=(snapshot['conservative_machine_seconds']+180)/60,
       limits=dict(awake_seconds=12600,charged_machine_seconds=12000,closeout_reserve_seconds=1200,max_numerical_workers=2),
       all_work_complete=True,helpers_remaining=0,worker_scope='One serial numerical worker except three two-shard full-domain prices; all six own Popen children communicated and returned. Primary/independent/compile/null helpers all ran synchronously and returned.',
-      primary_calls=127,independent_censuses=81,compiler_calls=6,
+      primary_calls=127,independent_censuses=81,binary_build_calls=6,native_syntax_checks_this_closeout=2,
       stage0_qualification='Initial script/report/framing pins and reservations finish4.413minutes; required receipt-level pins supplemented later. Full15-minute Stage0 pin milestone not claimed.',
       checks=checks,shared_files_edited=[],other_pending_files_edited=[],research_map_build_run=False,
       external_blocks=[],request_draft=None,readable_eye_text=False,legal_eye_keys=0,
