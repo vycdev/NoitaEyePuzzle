@@ -1,0 +1,120 @@
+{
+  "Eye": {
+    "cap": 30,
+    "keys": 0,
+    "model": "EDGE_ROTORS",
+    "output": {
+      "bytes": 137,
+      "path": "generated/em1133/outputs/EYE_CENSUS.json",
+      "sha256": "41c605b9953060b04acbbf17e0482a7b66f7af1dcf34fc837e5097cb026b3384"
+    },
+    "seconds": 1.3931557500036433,
+    "status": "COMPLETE",
+    "tested": 27224
+  },
+  "core": {
+    "bytes": 4201,
+    "path": "results/edgemask_1133_20261106/EYE_MINIMAL_CORE_CERT1133.json",
+    "sha256": "489b121f170f1e7be68014b60ef37c4a9e17a4c76c4e48e53980d69dfc8c2c64"
+  },
+  "model": "EDGE_ROTORS",
+  "nulls": [
+    {
+      "call": {
+        "cap": 30,
+        "keys": 0,
+        "model": "EDGE_ROTORS",
+        "output": {
+          "bytes": 137,
+          "path": "generated/em1133/outputs/EYE_NULL_0.json",
+          "sha256": "198c3b24145998da9f380fd614a46deb4f2ec4f4efadfdcf51362d5fa41e85da"
+        },
+        "seconds": 1.3927929170313291,
+        "status": "COMPLETE",
+        "tested": 27224
+      },
+      "case": 0,
+      "independent": {
+        "independent_calibration": false,
+        "status": "UNSAT_BY_IDENTICAL_CERTIFIED_CORE"
+      },
+      "same_cells_as_Eye_core": true,
+      "seed": 1133300000,
+      "verdict": "DEAD"
+    },
+    {
+      "call": {
+        "cap": 30,
+        "keys": 0,
+        "model": "EDGE_ROTORS",
+        "output": {
+          "bytes": 136,
+          "path": "generated/em1133/outputs/EYE_NULL_1.json",
+          "sha256": "e30f11420401e0a822a091d02a83200fe905d74adc8d7d8a01a7af00c939a2f9"
+        },
+        "seconds": 1.392052082985174,
+        "status": "COMPLETE",
+        "tested": 27224
+      },
+      "case": 1,
+      "independent": {
+        "independent_calibration": false,
+        "status": "UNSAT_BY_IDENTICAL_CERTIFIED_CORE"
+      },
+      "same_cells_as_Eye_core": true,
+      "seed": 1133300001,
+      "verdict": "DEAD"
+    },
+    {
+      "call": {
+        "cap": 30,
+        "keys": 0,
+        "model": "EDGE_ROTORS",
+        "output": {
+          "bytes": 137,
+          "path": "generated/em1133/outputs/EYE_NULL_2.json",
+          "sha256": "cc740f9332b9b181b5d407501da46a8c2aeff2c5b501e9a599f12c7acbefad66"
+        },
+        "seconds": 1.3919098330079578,
+        "status": "COMPLETE",
+        "tested": 27224
+      },
+      "case": 2,
+      "independent": {
+        "independent_calibration": false,
+        "status": "UNSAT_BY_IDENTICAL_CERTIFIED_CORE"
+      },
+      "same_cells_as_Eye_core": true,
+      "seed": 1133300002,
+      "verdict": "DEAD"
+    },
+    {
+      "call": {
+        "cap": 30,
+        "keys": 0,
+        "model": "EDGE_ROTORS",
+        "output": {
+          "bytes": 137,
+          "path": "generated/em1133/outputs/EYE_NULL_3.json",
+          "sha256": "177f74c1afcd85fe10ed6b1b5f2fb9f1349af922fa5e7ab784912233794a479d"
+        },
+        "seconds": 1.5723485410562716,
+        "status": "COMPLETE",
+        "tested": 27224
+      },
+      "case": 3,
+      "independent": {
+        "independent_calibration": false,
+        "status": "UNSAT_BY_IDENTICAL_CERTIFIED_CORE"
+      },
+      "same_cells_as_Eye_core": true,
+      "seed": 1133300003,
+      "verdict": "DEAD"
+    }
+  ],
+  "owner_gate_required": false,
+  "plaintext_selected": false,
+  "raw_imports": 1,
+  "scope": "Only27224tuples under frozen933framing. Same-core null deaths are not independent calibration.",
+  "verdict": "DEAD"
+}

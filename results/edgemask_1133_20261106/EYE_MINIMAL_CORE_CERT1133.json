@@ -1,0 +1,289 @@
+{
+  "calls": [
+    {
+      "deleted": 0,
+      "nodes": 18347,
+      "seconds": 0.00544246,
+      "status": "SAT"
+    },
+    {
+      "deleted": 1,
+      "nodes": 9962,
+      "seconds": 0.00290696,
+      "status": "SAT"
+    },
+    {
+      "deleted": 2,
+      "nodes": 3735,
+      "seconds": 0.00118042,
+      "status": "SAT"
+    },
+    {
+      "deleted": 3,
+      "nodes": 6101,
+      "seconds": 0.00257113,
+      "status": "SAT"
+    },
+    {
+      "deleted": 4,
+      "nodes": 1832,
+      "seconds": 0.000710167,
+      "status": "SAT"
+    },
+    {
+      "deleted": 5,
+      "nodes": 1834,
+      "seconds": 0.000728917,
+      "status": "SAT"
+    },
+    {
+      "deleted": 6,
+      "nodes": 8323,
+      "seconds": 0.00371317,
+      "status": "SAT"
+    },
+    {
+      "deleted": 7,
+      "nodes": 13060,
+      "seconds": 0.00590817,
+      "status": "SAT"
+    },
+    {
+      "deleted": 8,
+      "nodes": 26680,
+      "seconds": 0.0122111,
+      "status": "SAT"
+    }
+  ],
+  "complete_independent_search": {
+    "nodes": 40492,
+    "seconds": 0.0188758,
+    "status": "UNSAT",
+    "tested": 27224
+  },
+  "core": [
+    {
+      "body": 0,
+      "clock": 0,
+      "glyph": 66
+    },
+    {
+      "body": 0,
+      "clock": 1,
+      "glyph": 5
+    },
+    {
+      "body": 0,
+      "clock": 2,
+      "glyph": 48
+    },
+    {
+      "body": 0,
+      "clock": 3,
+      "glyph": 62
+    },
+    {
+      "body": 0,
+      "clock": 4,
+      "glyph": 13
+    },
+    {
+      "body": 0,
+      "clock": 5,
+      "glyph": 75
+    },
+    {
+      "body": 0,
+      "clock": 6,
+      "glyph": 29
+    },
+    {
+      "body": 0,
+      "clock": 7,
+      "glyph": 24
+    },
+    {
+      "body": 0,
+      "clock": 8,
+      "glyph": 61
+    }
+  ],
+  "deletion_minimal": true,
+  "deletion_witnesses": [
+    {
+      "deleted_clock": 0,
+      "key": [
+        0,
+        6,
+        30
+      ],
+      "source_word": [
+        22,
+        21,
+        0,
+        11,
+        3,
+        16,
+        23,
+        26,
+        5
+      ]
+    },
+    {
+      "deleted_clock": 1,
+      "key": [
+        0,
+        9,
+        21
+      ],
+      "source_word": [
+        1,
+        9,
+        0,
+        7,
+        12,
+        1,
+        15,
+        8,
+        23
+      ]
+    },
+    {
+      "deleted_clock": 2,
+      "key": [
+        0,
+        9,
+        21
+      ],
+      "source_word": [
+        1,
+        25,
+        0,
+        7,
+        12,
+        1,
+        15,
+        8,
+        23
+      ]
+    },
+    {
+      "deleted_clock": 3,
+      "key": [
+        0,
+        27,
+        14
+      ],
+      "source_word": [
+        1,
+        18,
+        10,
+        0,
+        14,
+        11,
+        5,
+        22,
+        18
+      ]
+    },
+    {
+      "deleted_clock": 4,
+      "key": [
+        0,
+        13,
+        47
+      ],
+      "source_word": [
+        8,
+        22,
+        10,
+        21,
+        0,
+        21,
+        1,
+        3,
+        11
+      ]
+    },
+    {
+      "deleted_clock": 5,
+      "key": [
+        0,
+        14,
+        76
+      ],
+      "source_word": [
+        7,
+        25,
+        26,
+        26,
+        12,
+        8,
+        17,
+        5,
+        26
+      ]
+    },
+    {
+      "deleted_clock": 6,
+      "key": [
+        0,
+        67,
+        24
+      ],
+      "source_word": [
+        24,
+        26,
+        13,
+        2,
+        12,
+        0,
+        14,
+        0,
+        11
+      ]
+    },
+    {
+      "deleted_clock": 7,
+      "key": [
+        1,
+        24,
+        54
+      ],
+      "source_word": [
+        14,
+        12,
+        19,
+        8,
+        20,
+        10,
+        12,
+        0,
+        21
+      ]
+    },
+    {
+      "deleted_clock": 8,
+      "key": [
+        2,
+        53,
+        24
+      ],
+      "source_word": [
+        21,
+        5,
+        16,
+        14,
+        20,
+        26,
+        23,
+        0,
+        0
+      ]
+    }
+  ],
+  "domain": 27224,
+  "method": "Independent C++literal path search enumerates every affine key and every latent source continuation at deleted cells. Each retained-cell deletion has a full literal-checked plaintext/key witness. Only E1is required, so this necessary contradiction also excludes the full packet.",
+  "prefix_length": 9,
+  "status": "UNSAT"
+}
