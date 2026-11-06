@@ -18,10 +18,10 @@ def inputs():
  assert len(sources)==4,'Time/data limit before four distinct qualified prose books'
  write(R/'GATE_SOURCES1129.json',dict(books=sources,used_ids=[s['book'] for s in sources],attempts=attempts));members={r['uid']:r['model'] for r in read(R/'MEMBERS1129.json')};cases=[];nulls=[]
  for i,seed in enumerate(f['seeds']):
-  clock('stage3_parent_before',case=i);uid=random.Random(seed).choice(IDS);a=fragmented(members[uid],seed,[sources[i]['book']]);a['member_uid']=uid;ans=G/f'gate/answer{i}.json';write(ans,a);p=G/f'gate/plant{i}.json';write(p,dict(ciphertext=a['ciphertext'],crib=[r[:n] for r,n in zip(a['plaintext'],SHAPE)],seed=seed));cases.append(dict(case=i,seed=seed,packet=pin(p),answer=pin(ans),books=a['books'],joins=BOUNDS[1:],parent_qualifies=True))
+  clock('stage3_parent_before',case=i);uid=random.Random(seed).choice(IDS);a=fragmented(members[uid],seed,[sources[i]['book']]);a['member_uid']=uid;ans=G/f'gate_prose/answer{i}.json';write(ans,a);p=G/f'gate_prose/plant{i}.json';write(p,dict(ciphertext=a['ciphertext'],crib=[r[:n] for r,n in zip(a['plaintext'],SHAPE)],seed=seed));cases.append(dict(case=i,seed=seed,packet=pin(p),answer=pin(ans),books=a['books'],joins=BOUNDS[1:],parent_qualifies=True))
  prepare_nulls()
  for i,seed in enumerate(f['null_seeds']):
-  x=read(ROOT/cases[i]['packet']['path']);ct,cert=strict_null(x['ciphertext'],seed);p=G/f'gate/null{i}.json';write(p,dict(ciphertext=ct,crib=x['crib'],certificate=cert));nulls.append(dict(case=i,seed=seed,packet=pin(p),certificate=cert))
+  x=read(ROOT/cases[i]['packet']['path']);ct,cert=strict_null(x['ciphertext'],seed);p=G/f'gate_prose/null{i}.json';write(p,dict(ciphertext=ct,crib=x['crib'],certificate=cert));nulls.append(dict(case=i,seed=seed,packet=pin(p),certificate=cert))
  write(R/'GATE_INPUT_SEAL1129.json',dict(cases=cases,nulls=nulls,before_calls=True,separation='Generator subprocess writes answers; search and selector receive packets and keys only. Same-executor procedural separation, no OS-isolation claim. Selected outputs pushed before evaluator opens answers.'))
  # Do not mutate the already-frozen reservation descriptor. Usage is a separate receipt.
  write(R/'SOURCE_USAGE1129.json',dict(used_ids=[s['book'] for s in sources],reservations=pin(R/'RESERVATIONS1129.json'),seeds=f['seeds']))
@@ -46,7 +46,7 @@ def select():
     s=select_complete(members[uid],ct,r);readable+=s['readable_candidates']
     if s['selected']:
      one=s['selected'];tie=(-one['score'],sum(one['plaintext'],[]),uid,one['key']['inverse_naming'],one['key']['h']);winners.append((tie,dict(uid=uid,**one)))
-   winner=min(winners,key=lambda x:x[0])[1] if winners else None;p=G/f'gate/selection_{kind}{i}.json';write(p,dict(selected=winner,readable_candidates=readable));selections.append(dict(kind=kind,case=i,selected=pin(p),readable_candidates=readable,all40decisive=len(rr)==40 and all(r['status']!='CAPPED' for r in rr)))
+   winner=min(winners,key=lambda x:x[0])[1] if winners else None;p=G/f'gate_prose/selection_{kind}{i}.json';write(p,dict(selected=winner,readable_candidates=readable));selections.append(dict(kind=kind,case=i,selected=pin(p),readable_candidates=readable,all40decisive=len(rr)==40 and all(r['status']!='CAPPED' for r in rr)))
  write(R/'GATE_SELECTION_SEAL1129.json',dict(selections=selections,before_answer_access=True,outputs=pin(R/'GATE_OUTPUT_SEAL1129.json'),selector=pin(ROOT/'results/free_select_1076_20261105/SELECTOR1076.json')));clock('stage3_selection_sealed');checkpoint('stage3 seal fixed-selector choices before answer reveal')
 
 def grade():

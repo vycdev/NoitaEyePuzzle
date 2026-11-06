@@ -2,10 +2,10 @@
 from cb1129_runner import *
 import ctypes
 import numpy as np
-GATE_CANDIDATES=read(R/'RESERVATIONS1129.json')['reserved_ids']
+GATE_CANDIDATES=[1059,1441,2373,3031] # Prose genres verified before these source contents.
 BOUNDS=[0,2,5,9,20,24,28,32,36,49]
 def fetch(book):
-    assert book in read(R/'RESERVATIONS1129.json')['reserved_ids']
+    assert book in GATE_CANDIDATES and book in read(R/'RESERVATIONS1129.json')['reserved_ids']
     rawp=G/f'books/PG{book}.raw.txt';rawp.parent.mkdir(parents=True,exist_ok=True);url=f'https://www.gutenberg.org/cache/epub/{book}/pg{book}.txt'
     if not rawp.exists():rawp.write_bytes(urllib.request.urlopen(url,timeout=25).read())
     raw=rawp.read_text(encoding='utf-8-sig');language=re.search(r'^Language:\s*(.+)$',raw,re.M);title=re.search(r'^Title:\s*(.+)$',raw,re.M);assert language and language[1].strip()=='English'
