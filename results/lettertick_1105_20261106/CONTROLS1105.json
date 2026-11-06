@@ -1,0 +1,556 @@
+{
+  "control_disagreements": 0,
+  "exhaustive_namings": 60480,
+  "exhaustive_source_tick_words": 3072,
+  "fault_scope": "F free naming/ticks; F2 supplied-key full unchanged prefix; wrongR supplied-key; brokenprefix supplied source-prefix. No unsupported unknown-key fault exclusion.",
+  "faults": [
+    {
+      "classes": 0,
+      "coordinates": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "kind": "F_type_one_cell",
+      "proof": "B intersects neither B+1 nor B+2; free ticks and free naming cannot realize pair.",
+      "supplied_key_test": true
+    },
+    {
+      "coordinates": [
+        [
+          4,
+          66
+        ],
+        [
+          4,
+          126
+        ]
+      ],
+      "inverse": null,
+      "kind": "F2_type_one_cell",
+      "lag": 60,
+      "proof": "Supplied naming and every unchanged earlier observation determine all preceding ranks/ticks uniquely; repeated label is outside forced occupied bank.",
+      "supplied_key_premise": true
+    },
+    {
+      "inverse": null,
+      "kind": "wrong_rank_set",
+      "proof": "Supplied naming gives deterministic inverse; first disagreement leaves occupied bank.",
+      "wrong_R": [
+        26
+      ]
+    },
+    {
+      "coordinates": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "kind": "broken_shared_prefix",
+      "known_prefix_premise": true,
+      "proof": "Supplied equal source prefix and common reset force equal emissions before49; a one-cell unequal insertion cannot re-encrypt."
+    }
+  ],
+  "full_characters": 4108,
+  "full_size": [
+    {
+      "artifact": {
+        "bytes": 30784,
+        "path": "generated/lt1105/controls/full0.json",
+        "sha256": "cae8485e3d6fecfbc8b02f4f081b37b3c0e787299e864ca01c65bfa7b2af758e"
+      },
+      "case": 0,
+      "characters": 1027,
+      "exact": true
+    },
+    {
+      "artifact": {
+        "bytes": 30867,
+        "path": "generated/lt1105/controls/full1.json",
+        "sha256": "46957dff671e6f427cbb78c64d3738f33d7bea209fe34e11dd777786f33d156e"
+      },
+      "case": 1,
+      "characters": 1027,
+      "exact": true
+    },
+    {
+      "artifact": {
+        "bytes": 30814,
+        "path": "generated/lt1105/controls/full2.json",
+        "sha256": "2818f42b8e52a1c2b99a5d18457def389c5e771c06d014aaf8d370dad17ccc86"
+      },
+      "case": 2,
+      "characters": 1027,
+      "exact": true
+    },
+    {
+      "artifact": {
+        "bytes": 30898,
+        "path": "generated/lt1105/controls/full3.json",
+        "sha256": "2903403bf620b0b5b14ea3d81902cfac60c60bb921c03cea24189b432cebb198"
+      },
+      "case": 3,
+      "characters": 1027,
+      "exact": true
+    }
+  ],
+  "reduced_packets": [
+    {
+      "EMPTY": false,
+      "case": 0,
+      "classes": 1,
+      "member": {
+        "A": 2,
+        "R": [
+          0
+        ],
+        "bank": [
+          0,
+          4
+        ],
+        "gap4_indices": [
+          0,
+          1
+        ],
+        "n": 7,
+        "name": "LT_00_01_R0",
+        "period": 0,
+        "switch": 2
+      },
+      "nodes": 13,
+      "oracle": {
+        "binary_tick_sequences": 256,
+        "legal_namings": 2,
+        "namings": 5040,
+        "source_words": 256
+      }
+    },
+    {
+      "EMPTY": false,
+      "case": 1,
+      "classes": 4,
+      "member": {
+        "A": 2,
+        "R": [
+          1
+        ],
+        "bank": [
+          0,
+          4
+        ],
+        "gap4_indices": [
+          0,
+          1
+        ],
+        "n": 7,
+        "name": "LT_00_01_R1",
+        "period": 0,
+        "switch": 3
+      },
+      "nodes": 17,
+      "oracle": {
+        "binary_tick_sequences": 256,
+        "legal_namings": 24,
+        "namings": 5040,
+        "source_words": 256
+      }
+    },
+    {
+      "EMPTY": true,
+      "case": 2,
+      "classes": 0,
+      "member": {
+        "A": 2,
+        "R": [
+          0
+        ],
+        "bank": [
+          0,
+          4
+        ],
+        "gap4_indices": [
+          0,
+          1
+        ],
+        "n": 7,
+        "name": "LT_00_01_R0",
+        "period": 0,
+        "switch": 2
+      },
+      "nodes": 3,
+      "oracle": {
+        "binary_tick_sequences": 256,
+        "legal_namings": 0,
+        "namings": 5040,
+        "source_words": 256
+      }
+    },
+    {
+      "EMPTY": false,
+      "case": 3,
+      "classes": 2,
+      "member": {
+        "A": 2,
+        "R": [
+          1
+        ],
+        "bank": [
+          0,
+          4
+        ],
+        "gap4_indices": [
+          0,
+          1
+        ],
+        "n": 7,
+        "name": "LT_00_01_R1",
+        "period": 0,
+        "switch": 3
+      },
+      "nodes": 11,
+      "oracle": {
+        "binary_tick_sequences": 256,
+        "legal_namings": 12,
+        "namings": 5040,
+        "source_words": 256
+      }
+    },
+    {
+      "EMPTY": false,
+      "case": 4,
+      "classes": 1,
+      "member": {
+        "A": 2,
+        "R": [
+          0
+        ],
+        "bank": [
+          0,
+          4
+        ],
+        "gap4_indices": [
+          0,
+          1
+        ],
+        "n": 7,
+        "name": "LT_00_01_R0",
+        "period": 0,
+        "switch": 2
+      },
+      "nodes": 10,
+      "oracle": {
+        "binary_tick_sequences": 256,
+        "legal_namings": 6,
+        "namings": 5040,
+        "source_words": 256
+      }
+    },
+    {
+      "EMPTY": true,
+      "case": 5,
+      "classes": 0,
+      "member": {
+        "A": 2,
+        "R": [
+          1
+        ],
+        "bank": [
+          0,
+          4
+        ],
+        "gap4_indices": [
+          0,
+          1
+        ],
+        "n": 7,
+        "name": "LT_00_01_R1",
+        "period": 0,
+        "switch": 3
+      },
+      "nodes": 5,
+      "oracle": {
+        "binary_tick_sequences": 256,
+        "legal_namings": 0,
+        "namings": 5040,
+        "source_words": 256
+      }
+    },
+    {
+      "EMPTY": false,
+      "case": 6,
+      "classes": 5,
+      "member": {
+        "A": 2,
+        "R": [
+          0
+        ],
+        "bank": [
+          0,
+          4
+        ],
+        "gap4_indices": [
+          0,
+          1
+        ],
+        "n": 7,
+        "name": "LT_00_01_R0",
+        "period": 0,
+        "switch": 2
+      },
+      "nodes": 26,
+      "oracle": {
+        "binary_tick_sequences": 256,
+        "legal_namings": 10,
+        "namings": 5040,
+        "source_words": 256
+      }
+    },
+    {
+      "EMPTY": false,
+      "case": 7,
+      "classes": 1,
+      "member": {
+        "A": 2,
+        "R": [
+          1
+        ],
+        "bank": [
+          0,
+          4
+        ],
+        "gap4_indices": [
+          0,
+          1
+        ],
+        "n": 7,
+        "name": "LT_00_01_R1",
+        "period": 0,
+        "switch": 3
+      },
+      "nodes": 23,
+      "oracle": {
+        "binary_tick_sequences": 256,
+        "legal_namings": 1,
+        "namings": 5040,
+        "source_words": 256
+      }
+    },
+    {
+      "EMPTY": true,
+      "case": 8,
+      "classes": 0,
+      "member": {
+        "A": 2,
+        "R": [
+          0
+        ],
+        "bank": [
+          0,
+          4
+        ],
+        "gap4_indices": [
+          0,
+          1
+        ],
+        "n": 7,
+        "name": "LT_00_01_R0",
+        "period": 0,
+        "switch": 2
+      },
+      "nodes": 3,
+      "oracle": {
+        "binary_tick_sequences": 256,
+        "legal_namings": 0,
+        "namings": 5040,
+        "source_words": 256
+      }
+    },
+    {
+      "EMPTY": false,
+      "case": 9,
+      "classes": 1,
+      "member": {
+        "A": 2,
+        "R": [
+          1
+        ],
+        "bank": [
+          0,
+          4
+        ],
+        "gap4_indices": [
+          0,
+          1
+        ],
+        "n": 7,
+        "name": "LT_00_01_R1",
+        "period": 0,
+        "switch": 3
+      },
+      "nodes": 18,
+      "oracle": {
+        "binary_tick_sequences": 256,
+        "legal_namings": 1,
+        "namings": 5040,
+        "source_words": 256
+      }
+    },
+    {
+      "EMPTY": false,
+      "case": 10,
+      "classes": 1,
+      "member": {
+        "A": 2,
+        "R": [
+          0
+        ],
+        "bank": [
+          0,
+          4
+        ],
+        "gap4_indices": [
+          0,
+          1
+        ],
+        "n": 7,
+        "name": "LT_00_01_R0",
+        "period": 0,
+        "switch": 2
+      },
+      "nodes": 11,
+      "oracle": {
+        "binary_tick_sequences": 256,
+        "legal_namings": 2,
+        "namings": 5040,
+        "source_words": 256
+      }
+    },
+    {
+      "EMPTY": true,
+      "case": 11,
+      "classes": 0,
+      "member": {
+        "A": 2,
+        "R": [
+          1
+        ],
+        "bank": [
+          0,
+          4
+        ],
+        "gap4_indices": [
+          0,
+          1
+        ],
+        "n": 7,
+        "name": "LT_00_01_R1",
+        "period": 0,
+        "switch": 3
+      },
+      "nodes": 3,
+      "oracle": {
+        "binary_tick_sequences": 256,
+        "legal_namings": 0,
+        "namings": 5040,
+        "source_words": 256
+      }
+    }
+  ],
+  "static_mutants": [
+    {
+      "case": 0,
+      "mutant_classes": 6,
+      "same_class_set": true,
+      "static_EMPTY": false,
+      "static_classes": 6
+    },
+    {
+      "case": 1,
+      "mutant_classes": 0,
+      "same_class_set": true,
+      "static_EMPTY": true,
+      "static_classes": 0
+    },
+    {
+      "case": 2,
+      "mutant_classes": 0,
+      "same_class_set": true,
+      "static_EMPTY": true,
+      "static_classes": 0
+    },
+    {
+      "case": 3,
+      "mutant_classes": 0,
+      "same_class_set": true,
+      "static_EMPTY": true,
+      "static_classes": 0
+    },
+    {
+      "case": 4,
+      "mutant_classes": 0,
+      "same_class_set": true,
+      "static_EMPTY": true,
+      "static_classes": 0
+    },
+    {
+      "case": 5,
+      "mutant_classes": 0,
+      "same_class_set": true,
+      "static_EMPTY": true,
+      "static_classes": 0
+    },
+    {
+      "case": 6,
+      "mutant_classes": 4,
+      "same_class_set": true,
+      "static_EMPTY": false,
+      "static_classes": 4
+    },
+    {
+      "case": 7,
+      "mutant_classes": 0,
+      "same_class_set": true,
+      "static_EMPTY": true,
+      "static_classes": 0
+    },
+    {
+      "case": 8,
+      "mutant_classes": 0,
+      "same_class_set": true,
+      "static_EMPTY": true,
+      "static_classes": 0
+    },
+    {
+      "case": 9,
+      "mutant_classes": 0,
+      "same_class_set": true,
+      "static_EMPTY": true,
+      "static_classes": 0
+    },
+    {
+      "case": 10,
+      "mutant_classes": 0,
+      "same_class_set": true,
+      "static_EMPTY": true,
+      "static_classes": 0
+    },
+    {
+      "case": 11,
+      "mutant_classes": 0,
+      "same_class_set": true,
+      "static_EMPTY": true,
+      "static_classes": 0
+    }
+  ],
+  "status": "PASS"
+}

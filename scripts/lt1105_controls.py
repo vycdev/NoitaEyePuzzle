@@ -16,7 +16,7 @@ def main():
     ph,ts=physical_word(m,w['text']);assert [[w['naming'][x] for x in row] for row in ph]==ct and ts==w['tick_counts']
    reduced.append(dict(case=i,member=m,classes=len(actual),EMPTY=not actual,oracle=counts,nodes=o['nodes']))
    # Tick-one mutant must equal the pinned1094 static matching census.
-   ns=dict(globals());ns['sites']=lambda mm,b,t:sites(mm,b,t,t);ns['encode']=lambda mm,tt,nn:encode(mm,tt,nn,fixed_tick=True)
+   ns=dict(globals(),CAP=30,LIMIT=65536);ns['sites']=lambda mm,b,t:sites(mm,b,t,t);ns['encode']=lambda mm,tt,nn:encode(mm,tt,nn,fixed_tick=True)
    defs(ROOT/'scripts/m87_1091_census.py',{'census'},ns);old=ns['census'](m,ct,10,65536);mut=census(m,ct,10,65536,fixed_tick=True)
    assert old['status']==mut['status']=='COMPLETE' and {tuple(map(tuple,w['text'])) for w in old['witnesses']}=={tuple(map(tuple,w['text'])) for w in mut['witnesses']}
    mutants.append(dict(case=i,static_classes=old['classes'],mutant_classes=mut['classes'],same_class_set=True,static_EMPTY=old['classes']==0))
