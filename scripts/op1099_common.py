@@ -26,7 +26,7 @@ def defs(path,names,ns):
  nodes=[n for n in ast.parse(Path(path).read_text()).body if isinstance(n,(ast.FunctionDef,ast.ClassDef))and n.name in names];assert {n.name for n in nodes}==set(names);exec(compile(ast.Module(body=nodes,type_ignores=[]),str(path),'exec'),ns)
 def clock(stage,**kw):
  now=dt.datetime.now(dt.timezone.utc);s=(now-START).total_seconds();x=dict(stage=stage,utc=now.isoformat(),awake_seconds=s,workers=1,threads=1,**kw)
- dest=(G/'CLOCK_EYE_CALLS1099.jsonl')if stage in ['call_before','call_after']and str(kw.get('label','')).startswith('eye_')else(R/'CLOCK1099.jsonl')
+ dest=(G/'CLOCK_CALLS_AFTER_PAIR1099.jsonl')if stage in ['call_before','call_after']else(R/'CLOCK1099.jsonl')
  with dest.open('a')as f:f.write(canon(x)+'\n')
  print(canon(x),flush=True);assert s<12600,'210-minute hard limit';return s
 

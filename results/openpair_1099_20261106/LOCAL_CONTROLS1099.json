@@ -1,0 +1,49 @@
+{
+  "full_packet_legal_is_not_claimed_from_LOCAL_SAT": true,
+  "negative_oracles_written_before_solver": true,
+  "parity_first": "Fixed search branches the retained chronological parity variables before residual naming/source variables; search order does not change feasibility.",
+  "rows": [
+    {
+      "EMPTY": 23,
+      "LOCAL_SAT": 4,
+      "all_full_legal_cribs_pass": true,
+      "cribs": 27,
+      "full_classes": 1,
+      "local_classes": 10,
+      "n": 7,
+      "oracle": {
+        "bytes": 4649,
+        "path": "generated/op1099/local_controls/oracle7.json",
+        "sha256": "d5540f83c802200f60e10bda14a9da67acb5f685e542161832d4d98471279699"
+      },
+      "permutations": 5040,
+      "result": {
+        "bytes": 27833,
+        "path": "generated/op1099/local_controls/result7.json",
+        "sha256": "2e47a2e294bbd3420e048bed2a085cb874876004515ce7ca4125b3233522e1cf"
+      }
+    },
+    {
+      "EMPTY": 23,
+      "LOCAL_SAT": 4,
+      "all_full_legal_cribs_pass": true,
+      "cribs": 27,
+      "full_classes": 1,
+      "local_classes": 10,
+      "n": 8,
+      "oracle": {
+        "bytes": 4680,
+        "path": "generated/op1099/local_controls/oracle8.json",
+        "sha256": "d363a72997cf9742335093bc29a73072e51320774bb52130eaa10c99b2204a15"
+      },
+      "permutations": 40320,
+      "result": {
+        "bytes": 27839,
+        "path": "generated/op1099/local_controls/result8.json",
+        "sha256": "49826713143cba49703b220435deae8ec176ab7f748b8f0dfd52cc2e22f10f80"
+      }
+    }
+  ],
+  "soundness": "Delete every ciphertext/source/action constraint strictly after windowW=maxopening+8. Restrict any full legal naming and plaintext to that prefix: all retained element, parity, swap, reset-sharing and permutation constraints still hold. Therefore local EMPTY implies no full extension. The deterministic prefix-origin collision is a necessary injective naming condition. A cap passes to expansion and never prunes.",
+  "status": "PASS"
+}
