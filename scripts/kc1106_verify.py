@@ -3,6 +3,9 @@ from kc1106_common import *
 def physical(ct,m,w):
     # Deliberately no circuit/model import: rebuild the two public permutations.
     n=m['n'];K=m['K'];end=m['endpoint'];C=[(x+1)%n for x in range(n)]
+    bank_offset={'BANK1':1,'BANK2':2}.get(m['name'],0) if n==83 else 0
+    assert m['bank']==[(3*a+bank_offset)%n for a in range(m['A'])]
+    assert len(set(m['bank']))==m['A']
     edges=[None,(1,end)]
     if K==3:edges.append(next((u,v) for u in range(1,n) for v in range(u+1,n) if not {u,v}&{1,end}))
     actions=[]
