@@ -80,7 +80,8 @@ def reencrypt():
         for row in block['rows']:
             a=read(ROOT/row['artifact']['path']);o=a['output']
             if o['status']=='SAT':assert literal(cl,o['key'],o['plaintext'])==a['ciphertext'];records.append(dict(kind='rotor_iid_prefix',codec=cl['id'],characters=49))
-    write(R/'REENCRYPTION1153.json',dict(status='PASS',returned_or_planted_key_uses=len(records),printed_characters=sum(r['characters'] for r in records),rows=records,qualification='Every stored SATkey is independently re-encrypted. Reduced rotor SATkeys are independently re-encrypted inline before their image census is accepted; those transient witnesses are not double-counted here.'))
+    inline=sum(row['SAT'] for p in rotor.get('controls',[]) for row in read(ROOT/p['path'])['rows'])
+    write(R/'REENCRYPTION1153.json',dict(status='PASS',returned_or_planted_stored_key_uses=len(records),printed_characters=sum(r['characters'] for r in records),reduced_rotor_SAT_keys_reencrypted_inline=inline,rows=records,qualification='Every stored SATkey is independently re-encrypted. Reduced rotor SATkeys are independently re-encrypted inline before their image census is accepted; those transient witnesses are reported separately, not double-counted as stored outputs.'))
 
 def random_replay():
     from fd3b_1153_count import random_packet,menu_solve
@@ -104,12 +105,20 @@ def preservation():
         assert pin(ROOT/p['path'])==p;checks.append(p)
     assert sha(R/'CLASSDEF1153.json')=='c7591ab1b1beaed53346584bfc1cdc561fb7794e3fa066877ad8daa5ff5a3d0a'
     for p in read(R/'FREEZE1153.json')['runtime']:assert pin(ROOT/p['path'])==p
-    assert 'at least 98%' in (ROOT/'AGENTS.md').read_text().split('# Superseded:')[0]
-    write(R/'PRESERVATION1153.json',dict(status='PASS',historical_pins_unchanged=len(checks),class_definition_unchanged=True,Eye_frozen_runtime_unchanged=True,owner_98percent_plus_equivalence_unchanged=True,protected_inputs='No private fixture, historical puzzle answer, kc1152/k0count,sd1151/srcdec,longjob,queue,game,Steam,saves,settings,power/eventlogs or otherclone writes. No contact or research post. Git delivery only.',process_inventory=pin(R/'PROCESS1153.jsonl')))
+    owner=(ROOT/'AGENTS.md').read_text().split('# Superseded:')[0]
+    old_owner=subprocess.check_output(['git','show','cb954793a:AGENTS.md'],cwd=ROOT,text=True,timeout=10).split('# Superseded:')[0]
+    assert owner==old_owner and 'at least 98%' in owner
+    for p in read(R/'ROTOR83_CLASSDEF1153.json')['runtime']:assert pin(ROOT/p['path'])==p
+    if (R/'ROTOR_COUNTGATE1153.json').exists():
+        p=read(R/'ROTOR_COUNTGATE1153.json')['runtime'];assert pin(ROOT/p['path'])==p
+    write(R/'PRESERVATION1153.json',dict(status='PASS',historical_pins_unchanged=len(checks),class_definition_unchanged=True,Eye_frozen_runtime_unchanged=True,rotor_frozen_runtime_unchanged=True,owner_98percent_plus_equivalence_unchanged=True,owner_section_sha256=hashlib.sha256(owner.encode()).hexdigest(),protected_inputs='No private fixture, historical puzzle answer, kc1152/k0count,sd1151/srcdec,longjob,queue,game,Steam,saves,settings,power/eventlogs or otherclone writes. No contact or research post. Git delivery only.',process_inventory=pin(R/'PROCESS1153.jsonl')))
 
 def manifest():
     files=[pin(p) for p in sorted(G.rglob('*')) if p.is_file()]
-    write(R/'GENERATED_MANIFEST1153.json',dict(status='OWNED_SNAPSHOT',files=files,total_bytes=sum(p['bytes'] for p in files),regenerate='In a fresh isolated checkout with the pinned1150generated677receipts/books and framed cache present: run venv Python scripts/fd3b_1153_admin.py stage0; fd3b_1153_stage1.py run; fd3b_1153_stage2.py run; fd3b_1153_stage3.py run; fd3b_1153_stage4.py run; fd3b_1153_rotor.py run; fd3b_1153_rotor_draft.py run; fd3b_1153_finish.py run. All numerical descendants are foreground,bounded,serial and reaped. Existing sealed runs must not be overwritten.',dependencies='Python3.12,numpy,scipy,ortools,clang++; suppliedeyeloopvenv, one numericalworker/thread. No package installs or source downloads in1153.',historical_dependencies=[pin(OLD_R/'CLASSDEF1150.json'),pin(OLD_R/'FAMILY_SCREEN_PARTIAL1150.json'),pin(OLD_R/'SOURCES1150.json')],seeds='All frozen seeds and budgets in CLASSDEF1153, RESERVATIONS1153, POWER_PROTOCOL1153, FREEZE1153 and ROTOR_COUNTGATE1153.'))
+    parts=[]
+    for i in range(0,len(files),800):
+        p=R/f'GENERATED_MANIFEST1153_PART{i//800:02}.json';write(p,dict(files=files[i:i+800]));parts.append(pin(p))
+    write(R/'GENERATED_MANIFEST1153.json',dict(status='OWNED_SNAPSHOT',files_count=len(files),parts=parts,total_bytes=sum(p['bytes'] for p in files),regenerate='In a fresh isolated checkout with the pinned1150generated677receipts/books and framed cache present: run venv Python scripts/fd3b_1153_admin.py stage0; fd3b_1153_stage1.py run; fd3b_1153_stage2.py run; fd3b_1153_stage3.py run; fd3b_1153_stage4.py run; fd3b_1153_rotor.py run; fd3b_1153_rotor_draft.py run; fd3b_1153_finish.py run. All numerical descendants are foreground,bounded,serial and reaped. Existing sealed runs must not be overwritten.',dependencies='Python3.12,numpy,scipy,ortools,clang++; suppliedeyeloopvenv, one numericalworker/thread. No package installs or source downloads in1153.',historical_dependencies=[pin(OLD_R/'CLASSDEF1150.json'),pin(OLD_R/'FAMILY_SCREEN_PARTIAL1150.json'),pin(OLD_R/'SOURCES1150.json')],seeds='All frozen seeds and budgets in CLASSDEF1153, RESERVATIONS1153, POWER_PROTOCOL1153, FREEZE1153 and ROTOR_COUNTGATE1153.'))
 
 def run():
     before('stage5_close_before')
