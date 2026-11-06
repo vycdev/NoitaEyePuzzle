@@ -43,7 +43,7 @@ def build(m,ct,hits,supplied=None,passage_off=False,crib=None):
   for b,row in enumerate(crib):
    for t,v in enumerate(row):
     if v>=0:model.add(aa[b][t]==v)
- ks=[];invvars={}
+ ks=[];invvars={};rawsite={}
  for b,row in enumerate(ct):
   k=[model.new_int_var(0,t,f'k{b}_{t}')for t in range(len(row)+1)];model.add(k[0]==0);ks.append(k)
   p=charts(n,tuple(m['bank']),m['switch'],b);iv=[p.index(x)for x in range(n)]
@@ -53,11 +53,16 @@ def build(m,ct,hits,supplied=None,passage_off=False,crib=None):
     if (b,y)not in invvars:
      u=model.new_int_var(0,n-1,f'inv{b}_{y}');model.add_element(pos[y],iv,u);invvars[b,y]=u
     v=invvars[b,y]
+   rawsite[b,t]=v
    wrap=model.new_int_var(-2*len(row)//n-2,2,f'w{b}_{t}');model.add(v-t-k[t]==z[r]+n*wrap)
  offsets=[]
  if not passage_off:
   for j,h in enumerate(hits):
    i,b,s,u=h['i'],h['j'],h['s'],h['u'];d=model.new_int_var(u-2*s,2*u-s,f'delta{j}');model.add(d==u+ks[b][u]-s-ks[i][s]);offsets.append(d)
+   md=model.new_int_var(0,n-1,f'moddelta{j}');shift=(2*max(map(len,ct))//n+2)*n;model.add_modulo_equality(md,d+shift,n)
+   # Redundant exact transport equations expose constant-offset naming propagation.
+   for r in range(h['n']):
+    wrap=model.new_bool_var(f'transportwrap{j}_{r}');model.add(rawsite[b,u+r]-rawsite[i,s+r]==md-n*wrap)
    for r in range(1,h['n']+1):model.add(ks[b][u+r]-ks[i][s+r]==ks[b][u]-ks[i][s])
  if offsets:model.add_decision_strategy(offsets,cp_model.CHOOSE_MIN_DOMAIN_SIZE,cp_model.SELECT_MIN_VALUE)
  model.add_decision_strategy(list(pos.values()),cp_model.CHOOSE_MIN_DOMAIN_SIZE,cp_model.SELECT_MIN_VALUE)

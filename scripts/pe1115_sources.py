@@ -16,15 +16,19 @@ def fetch(book):
  return dict(book=book,title=title[1].strip(),url=url,raw=pin(p),normalized=pin(norm),hashes=hashes)
 
 def plant(m,seed,book):
- # Every full body is a continuous prose window. Nearby source offsets create
- # authentic repeated source passages, without overlays or random-letter joins.
- rng=random.Random(seed);text=(G/f'books/A27_{book}.txt').read_text();sig=list(range(83));rng.shuffle(sig);rejections=[]
+ # Every body is continuous prose around a naturally recurring30character
+ # phrase. At least one body uses a unique occurrence, leaving free null cells.
+ rng=random.Random(seed);text=(G/f'books/A27_{book}.txt').read_text();sig=list(range(83));rng.shuffle(sig);groups=collections.defaultdict(list)
+ for p in range(200,len(text)-200):
+  if text[p-1]==' ':groups[text[p:p+30]].append(p)
+ fragment,occurrences=min(groups.items(),key=lambda kv:(-len(kv[1]),kv[0]));assert len(occurrences)>=3
+ chosen=rng.sample(occurrences,min(9,len(occurrences)));anchors=[chosen[1+b%(len(chosen)-1)]for b in range(8)]+[chosen[0]];rejections=[]
  for attempt in range(200):
-  anchor=rng.randrange(500,len(text)-1000);offsets=[anchor+11*b for b in range(9)];pt=[[ABC.index(c)for c in text[p:p+n]]for p,n in zip(offsets,L)];ct=encode(m,pt,sig)
+  starts=[rng.randint(54,min(68,n-32))for n in L];offsets=[p-t for p,t in zip(anchors,starts)];pt=[[ABC.index(c)for c in text[p:p+n]]for p,n in zip(offsets,L)];ct=encode(m,pt,sig)
   if any(a==b for row in ct for a,b in zip(row,row[1:])):rejections.append(dict(attempt=attempt,reason='switch_boundary_double'));continue
   hits=independent_detect(ct);assert hits==frozen_detect(ct);good=[h for h in hits if copies_hold(pt,[h])]
   if len(good)<12:rejections.append(dict(attempt=attempt,reason='fewer_than12genuine_detected_sourcecopies',genuine=len(good),detected=len(hits)));continue
-  return dict(member=m,seed=seed,book=book,plaintext=pt,naming=sig,ciphertext=ct,source=dict(law='Nine continuous normalized natural-prose windows at11character-separated offsets. No overlays/joins. This favorable repeated-source geometry departs from the Eye opening tree and49mask; diagnostic power only, no gate credit.',offsets=offsets,anchor=anchor,attempt=attempt,rejections=rejections,mask49=[a==b for a,b in zip(ct[0][:49],ct[1][:49])],historical_mask49_matches=[a==b for a,b in zip(ct[0][:49],ct[1][:49])]==MASK,exact_opening_forks=sum(lcp(ct[i],ct[j])==k for i,j,k in TREE)),detector_audit=dict(total=len(hits),genuine_equal_source=len(good),false_equal_source_indices=[i for i,h in enumerate(hits)if not copies_hold(pt,[h])],hits=hits))
+  return dict(member=m,seed=seed,book=book,plaintext=pt,naming=sig,ciphertext=ct,source=dict(law='Nine continuous normalized natural-text windows around naturally recurring30character phrase. No overlays/joins. At least one unique occurrence. Source is prose books, with any naturally quoted verse retained. Diagnostic geometry departs from Eye opening tree/49mask; no gate credit.',offsets=offsets,phrase=fragment,phrase_occurrence_count=len(occurrences),chosen_occurrences=anchors,phrase_positions=starts,attempt=attempt,rejections=rejections,mask49=[a==b for a,b in zip(ct[0][:49],ct[1][:49])],historical_mask49_matches=[a==b for a,b in zip(ct[0][:49],ct[1][:49])]==MASK,exact_opening_forks=sum(lcp(ct[i],ct[j])==k for i,j,k in TREE)),detector_audit=dict(total=len(hits),genuine_equal_source=len(good),false_equal_source_indices=[i for i,h in enumerate(hits)if not copies_hold(pt,[h])],hits=hits))
  raise RuntimeError('Prospective200constructionattempts exhausted')
 
 def strict_null(parent,seed):
@@ -39,7 +43,7 @@ def strict_null(parent,seed):
 
 def prepare_sources():
  # Title choices made before reading prose or generating any planted packet.
- plan=dict(pilot_books=[154,169,447,574],gate_books='remaining reserved IDs unread; gate needs a new qualifying exact-framing source law',selection='Four fresh reserved English prose titles, ascending declared order; no search outcomes used',plant_law='Continuous nearby windows, fixed11source offset step;200attempt cap for no doubles and>=12genuine detected copies. No rejection on accidental detector hits or solver/language outcomes.',qualifying_framing=False)
+ plan=dict(pilot_books=[154,169,447,574],gate_books='remaining reserved IDs unread; gate needs a new qualifying exact-framing source law',selection='Four fresh reserved English prose titles, ascending declared order; no search outcomes used',plant_law='Continuous windows around the most frequent natural30character word-start phrase, tie lexical; at least one unique occurrence;200attempt cap for no doubles and>=12genuine detected copies. No rejection on accidental detector hits or solver/language outcomes.',qualifying_framing=False)
  write(R/'SOURCE_PLAN1115.json',plan);books=[]
  for b in plan['pilot_books']:books.append(fetch(b))
  write(R/'SOURCES1115.json',dict(books=books,used_ids=plan['pilot_books'],source_plan=pin(R/'SOURCE_PLAN1115.json')))
