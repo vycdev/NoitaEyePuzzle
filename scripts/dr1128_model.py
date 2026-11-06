@@ -175,9 +175,62 @@ def exhaustive(spec):
                 if literal_check(spec,w):out.append(w)
     return out
 def canonical(w):return tuple(w['P']),w['q'],tuple(map(tuple,w['assignment']))
+def pair_core_solve(spec,cap):
+    """Disclosed per-core fixed-P encoding: intersect same-pair relations.
+
+    Relation construction uses forward chart application and literal step
+    addition. Intersecting constraints on an identical coordinate pair is
+    exactly conjunction; no added observation or guessed coordinate is used.
+    """
+    from ortools.sat.python import cp_model
+    began=time.monotonic();n=spec.get('n',83);A=spec.get('A',27)
+    P=spec.get('pin_P') or permutation(spec['pin_D'],n);D=P[1:A+1]
+    ph=charts(P,spec.get('B',9));labels=sorted({g for f in spec['facts'] for g in f['edge'][:2]}|set(spec.get('labels',[])))
+    if n not in labels:labels.append(n)
+    domains={g:set(range(n)) for g in labels};tables={}
+    for f in spec['facts']:
+        u,v,p,c=f['edge'];tuples=set()
+        for s in range(n):
+            x=s if u==n else ph[p][s]
+            for d in D:
+                y=ph[c][(s+d)%n]
+                if u==v and x!=y:continue
+                if u!=v and u!=n and v!=n and x==y:continue
+                tuples.add((x,y))
+        if u==v:domains[u]&={x for x,y in tuples};continue
+        pair=(min(u,v),max(u,v))
+        if u>v:tuples={(y,x) for x,y in tuples}
+        tables[pair]=tables[pair]&tuples if pair in tables else tuples
+    changed=True
+    while changed:
+        changed=False
+        for (u,v),pairs in tables.items():
+            active={(x,y) for x,y in pairs if x in domains[u] and y in domains[v]}
+            du={x for x,y in active};dv={y for x,y in active}
+            if domains[u]!=du:domains[u]=du;changed=True
+            if domains[v]!=dv:domains[v]=dv;changed=True
+    m=cp_model.CpModel();pos={g:m.new_int_var_from_domain(cp_model.Domain.from_values(sorted(domains[g]) or [0]),f'x{g}') for g in labels}
+    if any(not domains[g] for g in labels):m.add(False)
+    m.add_all_different([pos[g] for g in labels if g!=n])
+    if sorted(P)!=list(range(n)) or P[0]!=0 or (spec.get('rung','G1')=='G1' and P!=permutation(D,n)):m.add(False)
+    for (u,v),pairs in tables.items():
+        m.add_allowed_assignments([pos[u],pos[v]],sorted((x,y) for x,y in pairs if x in domains[u] and y in domains[v]))
+    hint=spec.get('hint')
+    if hint:
+        for g,x in hint['assignment']:
+            if g in pos:m.add_hint(pos[g],x)
+        m.add_hint(pos[n],hint['q'])
+    solver=cp_model.CpSolver();solver.parameters.num_search_workers=1;solver.parameters.random_seed=1128000000
+    solver.parameters.max_time_in_seconds=max(.001,cap-(time.monotonic()-began));build=time.monotonic()-began
+    st=solver.solve(m);out=dict(status='UNSAT' if st==cp_model.INFEASIBLE else 'SAT' if st in [cp_model.OPTIMAL,cp_model.FEASIBLE] else 'CAPPED' if st==cp_model.UNKNOWN else 'MODEL_INVALID',engine='per_core_pair_intersection',seconds=time.monotonic()-began,build_seconds=build,branches=solver.num_branches,conflicts=solver.num_conflicts,pair_tables=len(tables),model_variables=len(m.proto.variables),model_constraints=len(m.proto.constraints))
+    if out['status']=='SAT':out['witnesses']=[dict(P=P,q=solver.value(pos[n]),assignment=[[g,solver.value(pos[g])] for g in labels if g!=n])]
+    if out['status']=='UNSAT' and spec.get('core'):out['core_indices']=list(range(len(spec['facts'])))
+    return out
+
 if __name__=='__main__':
     spec=read(sys.argv[2]);engine=sys.argv[1];cap=float(sys.argv[3])
+    if spec.get('speed_lever'):assert read(R/'LEVER_CONTROLS1128.json')['status']=='PASS'
     fixed=engine=='cp' and not spec.get('enumerate') and ('pin_P' in spec or ('pin_D' in spec and spec.get('rung','G1')=='G1'))
-    obj=fixed_sat_solve(spec,cap) if fixed else cp_solve(spec,cap) if engine=='cp' else z3_solve(spec,cap) if engine=='z3' else dict(status='SAT',witnesses=exhaustive(spec),enumeration_complete=True)
+    obj=pair_core_solve(spec,cap) if spec.get('speed_lever')=='per_core_pair_intersection' else fixed_sat_solve(spec,cap) if fixed else cp_solve(spec,cap) if engine=='cp' else z3_solve(spec,cap) if engine=='z3' else dict(status='SAT',witnesses=exhaustive(spec),enumeration_complete=True)
     # The parent persists the returned status/result before validating a witness.
     print(json.dumps(obj,sort_keys=True))

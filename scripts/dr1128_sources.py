@@ -46,7 +46,7 @@ def fresh_sources():
         write(R/'PILOT_SOURCES1128.json',dict(books=chosen,used_ids=[b['book'] for b in chosen],rejected=rejected,before_plants=True))
         if len(chosen)==4:break
     if len(chosen)!=4:raise RuntimeError('PUBLIC_SOURCE_PREFLIGHT_EXHAUSTED')
-    res['used_ids']=[b['book'] for b in chosen];write(R/'RESERVATIONS1128.json',res);return chosen
+    res['used_ids']=[b['book'] for b in chosen];res['books']=chosen;write(R/'RESERVATIONS1128.json',res);return chosen
 def language():
     def locate(rel):
         for lane in [3,1,2,*range(4,16)]:

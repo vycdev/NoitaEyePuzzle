@@ -1,110 +1,120 @@
-"""Close mandatory failed-control stop; no further solver or Eye calls."""
-from dr1128_controls import loadcores
+"""Step1128 truthful closeout, independent replay, pins and compact manifest."""
 from dr1128_solver import *
-def premise_certificate():
-    row=next(r for r in read(R/'PINNED_CORE_CONTROLS1128.json')['rows'] if r['model']=='GRAY_JUMP')
-    facts=read(ROOT/row['receipt']['path'])['facts'];spec=read(G/'inputs/pinned_GRAY_JUMP_cp.json')
-    cp=read(G/'outputs/pinned_GRAY_JUMP_cp.child.json');lit=read(G/'outputs/pinned_GRAY_JUMP_literal.child.json')
-    cw=cp['result']['witnesses'][0];lw=dict(P=cw['P'],q=0,assignment=lit['result']['assignment'])
-    # A reset, if present in a core, is separate from injective glyph naming.
-    if any(g==83 for g,x in lw['assignment']):
-        lw['q']=dict(lw['assignment'])[83];lw['assignment']=[p for p in lw['assignment'] if p[0]!=83]
-    assert literal_check(spec,cw) and literal_check(spec,lw)
-    ph=charts(cw['P'],9);pos=dict(lw['assignment']);points=[]
-    for f in facts:
-        u,v,p,c=f['edge'];s=lw['q'] if u==83 else ph[p].index(pos[u]);target=ph[c].index(pos[v]);d=(target-s)%83
-        assert d in row['D']
-        points.append(dict(id=f['id'],edge=f['edge'],source_ring=s,target_ring=target,step=d,step_index=row['D'].index(d)))
-    obj=dict(status='PROVEN_PREMISE_FAULT',model='GRAY_JUMP',core_receipt=row['receipt'],fact_count=len(facts),old_charts_match_G1=False,D=row['D'],P_D=cw['P'],SAT_master_witness=cw,independent_literal_witness=lw,checked_fact_trace=points,old_receipt_literal_status='UNSAT under inherited GRAY_JUMP charts',new_derived_chart_status='SAT in both exact engines, both witnesses checked by forward card movements',interpretation='The old observed facts transfer, but the old fixed-chart impossibility does not. The required five-UNSAT validation assertion is false for the requested G1 interpretation. This says nothing about the full Eye packet or the union.',Eye_packet_imports=0,plaintext_shown=False)
-    write(R/'PREMISE_FAULT1128.json',obj);return obj
+def maybe(name,default=None):
+    p=R/name;return read(p) if p.exists() else default
+
 def seed_replay():
     rows=[]
-    for case,seed in enumerate(range(1128100000,1128100004)):
-        old=read(G/f'answers/control{case}.json');rng=random.Random(seed);D=rng.sample(range(1,83),27);P=permutation(D);q=rng.randrange(83);sigma=rng.sample(range(83),83);pt=[[rng.randrange(27) for _ in range(length)] for length in L];ct=encode(D,P,q,pt,sigma)
-        same=all(old[k]==v for k,v in dict(D=D,P=P,q=q,naming=sigma,plaintext=pt,ciphertext=ct).items());assert same
-        assert physical_facts(ct)==read(G/f'inputs/full_control{case}_cp.json')['facts']
-        rows.append(dict(seed=seed,exact_replay=True))
+    for case in range(4):
+        p=G/f'answers/control{case}.json'
+        if not p.exists():continue
+        old=read(p);seed=1128100000+case;rng=random.Random(seed);D=rng.sample(range(1,83),27);P=permutation(D);q=rng.randrange(83);sigma=rng.sample(range(83),83);pt=[[rng.randrange(27) for _ in range(length)] for length in L];ct=encode(D,P,q,pt,sigma)
+        assert all(old[k]==v for k,v in dict(D=D,P=P,q=q,naming=sigma,plaintext=pt,ciphertext=ct).items());rows.append(dict(seed=seed,exact_replay=True))
     reduced=[]
     for case in range(12):
         n=3 if case<4 else 5;A=1 if n==3 else 2;rng=random.Random(1128001000+case);D=rng.sample(range(1,n),A);P=permutation(D,n);sigma=rng.sample(range(n),n);q=rng.randrange(n);ct=encode(D,P,q,[[rng.randrange(A) for _ in range(5)] for _ in range(2)],sigma,2)
         if case%3==1:ct[0][1]=ct[0][0]
         fs=physical_facts(ct,n,2)
         if case%3==2:fs=fs[::3]
-        for rung in ['G1','G2']:assert fs==read(G/f'inputs/reduced{case}_{rung}_cp.json')['facts']
+        for rung in ['G1','G2']:
+            p=G/f'inputs/reduced{case}_{rung}_cp.json'
+            if p.exists():assert fs==read(p)['facts']
         reduced.append(dict(seed=1128001000+case,exact_replay=True))
-    write(R/'SEED_REPLAY1128.json',dict(status='PASS',full=rows,reduced=reduced,source_fetches=0,null_draws=0))
+    pilot=[]
+    if (R/'PILOT1128.json').exists():
+        from dr1128_sources import source_join,strict_null
+        for c in read(R/'PILOT1128.json')['cases']:
+            a=read(ROOT/c['answer']['path']);rng=random.Random(c['seed']);D=rng.sample(range(1,83),27);P=permutation(D);q=rng.randrange(83);sig=rng.sample(range(83),83)
+            pt,prov,copies=source_join(D,P,q,c['seed'],(ROOT/c['source']['path']).read_text());ct=encode(D,P,q,pt,sig)
+            assert all(a[k]==v for k,v in dict(D=D,P=P,q=q,naming=sig,plaintext=pt,provenance=prov,copies=copies).items());assert ct==read(ROOT/c['plant']['path'])['ciphertext']
+            try:nul,cert=strict_null(ct,1128250000+c['case'])
+            except ValueError as e:nul=None;cert=json.loads(str(e))
+            except RuntimeError as e:nul=None;cert=dict(status='NULL_BUILD_ATTEMPT_CAP',seed=1128250000+c['case'],error=str(e),no_redraw=True)
+            assert nul==read(ROOT/c['null']['path'])['ciphertext'];assert cert==read(R/f'NULLCERT_pilot{c["case"]}_1128.json')
+            pilot.append(dict(seed=c['seed'],null_seed=1128250000+c['case'],exact_source_key_null_replay=True))
+    write(R/'SEED_REPLAY1128.json',dict(status='PASS',full=rows,reduced=reduced,pilot=pilot))
+
 def verify():
-    keys=0;chars=0;streams=[]
+    streams=[];keys=chars=checked=0
+    # Every complete full-control key and pilot/ Eye target key is checked.
+    packets=[]
     for case in range(4):
-        x=read(G/f'answers/control{case}.json');path=G/f'outputs/full_control{case}_census.keys.jsonl';count=0
+        p=G/f'answers/control{case}.json'
+        if p.exists():
+            a=read(p);packets.append((a['P'],a['D'],a['ciphertext'],G/f'outputs/full_control{case}_census.keys.jsonl'))
+    for lp in sorted((G/'outputs').glob('*.loop.json')):
+        o=read(lp);t=o.get('target')
+        if not t:continue
+        label=lp.name[:-len('.loop.json')];ip=G/f'inputs/{label}.json'
+        if not ip.exists():continue
+        packets.append((t['P'],t['D'],read(ip)['ciphertext'],ROOT/t['census']['key_file']))
+    for P,D,ct,path in packets:
+        count=0
         for line in path.read_text().splitlines():
-            w=json.loads(line);assert literal_reencrypt(x['P'],x['D'],x['ciphertext'],w);keys+=1;chars+=sum(map(len,w['text']));count+=1
+            w=json.loads(line)
+            if 'text' not in w:
+                pos={g:i for i,g in enumerate(w['naming'])};ph=charts(P,len(ct));pt=[]
+                for b,row in enumerate(ct):
+                    x=w['key'];text=[]
+                    for t,g in enumerate(row):
+                        y=pos[g] if t<49 else ph[b].index(pos[g]);d=(y-x)%len(P);assert d in D;text.append(D.index(d));x=y
+                    pt.append(text)
+                w=dict(w,text=pt)
+            assert literal_reencrypt(P,D,ct,w);keys+=1;chars+=sum(map(len,w['text']));count+=1
         streams.append(dict(stream=pin(path),keys=count))
-    checked=0;calls=0;caps=[]
+    calls=[]
     for p in sorted((G/'outputs').glob('*.child.json')):
-        rec=read(p);calls+=1;obj=rec.get('result') or {}
-        if rec['status']=='WATCHDOG_CAP':caps.append(dict(label=rec['label'],cap=rec['cap'],seconds=rec['seconds']))
-        if obj.get('status')=='SAT' and 'witnesses' in obj:
-            ip=G/f'inputs/{rec["label"]}.json'
-            if not ip.exists():continue
+        rec=read(p);obj=rec.get('result') or {};calls.append(dict(label=rec['label'],status=rec['status'],cap=rec['cap'],seconds=rec['seconds'],hard_killed=rec.get('hard_killed')))
+        ip=G/f'inputs/{rec["label"]}.json'
+        if obj.get('status')=='SAT' and 'witnesses' in obj and ip.exists():
             spec=read(ip)
             for w in obj['witnesses']:assert literal_check(spec,w);checked+=1
-    write(R/'REENCRYPTION1128.json',dict(status='PASS',full_key_streams=streams,full_keys=keys,characters=chars,master_coordinate_witnesses_checked=checked,child_receipts=calls,watchdog_caps=caps,scope='Every reported full packet key is independently re-encrypted. Partial core witnesses certify only their listed physical facts; no full packet decode is inferred.'))
-    return keys,chars,checked,caps
+    write(R/'REENCRYPTION1128.json',dict(status='PASS',full_keys=keys,characters=chars,streams=streams,master_coordinate_witnesses_checked=checked,scope='Partial coordinate witnesses certify only their listed facts. Count-only keys are internally decoded solely for forward replay and no text is emitted.'))
+    write(R/'ANATOMY1128.json',dict(calls=calls,solver_child_seconds=sum(r['seconds'] for r in calls),watchdog_kills=sum(bool(r['hard_killed']) for r in calls),loop_calls=[dict(file=pin(p),verdict=read(p)['verdict'],iterations=read(p).get('iteration_count',0),timing=read(p).get('timing',{}),facts=read(p).get('learned_fact_count',0)) for p in sorted((G/'outputs').glob('*.loop.json'))]))
+    return keys,chars,checked
+
 def main():
-    clock('closeout_before');assert read(R/'CONTROLS1128.json')['status']=='FAILED_CONTROL'
-    # Preserve the initial pre-repair inventory before the list-schema admission repair.
-    original=read(R/'CORE_INPUTS1128.json');write(R/'CORE_INPUTS_INITIAL1128.json',original)
-    cores,fs=loadcores();premise=premise_certificate();seed_replay();keys,chars,witnesses,caps=verify()
+    clock('closeout_before');seed_replay();keys,chars,checked=verify()
     pins=read(R/'PINS1128.json');pres=[dict(path=p['path'],same=sha(ROOT/p['path'])==p['sha256']) for p in pins['files']];assert all(p['same'] for p in pres)
     owner=(ROOT/'AGENTS.md').read_text().split('# Superseded:')[0];assert hashlib.sha256(owner.encode()).hexdigest()==pins['owner_rule_sha256']
-    write(R/'PRESERVATION1128.json',dict(status='PASS',files=pres,owner_rule_unchanged=True,source_packet_read_or_hash=False,protected_lane_outputs_read=False,shared_files_edited=False))
-    write(R/'STAGE_DISPOSITION1128.json',dict(status='FAILED_CONTROL_STOP',blocking_rule='Task Stage1: FAILED_CONTROL stops the step.',precise_blocker='G1 with the GRAY_JUMP codebook is SAT on its105fact1120core under P_D-derived charts, while the required control demands UNSAT. The old receipt fixes inherited charts, not P_D powers. Three other pinned masters cap; no timeout is credited.',stage0='COMPLETE',stage1='FAILED_CONTROL',stage2=dict(G1='NOT_RUN_STOP_RULE',G2='NOT_RUN_STOP_RULE',shrunk_core_sizes=None,certified_union_available=len(fs)),stage3=dict(verdict='NOT_RUN_STOP_RULE',iterations=0,master_seconds=0,census_seconds=0,extractor_seconds=0,plants=0,nulls=0),stage4=dict(G1='NOT_RUN_STOP_RULE',G2='NOT_RUN_STOP_RULE',Eye_nulls_run=0,Eye_packet_imports=0,FREEZE1128_pushed=False),stage5=dict(gates=0,passes=0,Eye_decodes=0),readable_text=False,long_job_request=False,loop_implementation='Unqualified scaffold; never run. Master call guard forbids loop after failed controls.'))
-    repair=read(R/'BUILD_REPAIR1128.json');repair['development_addendum']='A fixed-P one-hot support SAT specialization was added during development to reduce pinned-query overhead. Some supplied-key controls used it; recorded per-child engine fields distinguish them. Its cap signal did not return in three calls, so the parent hard watchdog killed them at30seconds and persisted UNKNOWN. No solver mismatch was relabelled, no five-replay PASS was claimed, and the substantive GRAY_JUMP premise failure stops the step.';write(R/'BUILD_REPAIR1128.json',repair)
-    with (R/'SOUNDNESS1128.md').open('a') as f:f.write('\n## Post-control disposition\n\nThe fixed-P specialization also has a one-hot SAT support encoding, with injective glyph columns and fact assumption literals. Three pinned calls hit the outer watchdog and remain UNKNOWN. The GRAY_JUMP changed-chart query is SAT in that encoding and in independent literal enumeration, so Stage1 is FAILED_CONTROL and every later stage is stopped. The loop/extractor and natural-prose helpers are unqualified scaffolds, never invoked. No claim that the final development revision passed a complete frozen control suite is made.\n')
-    elapsed=clock('closeout_verified',keys=keys,characters=chars,coordinate_witnesses=witnesses)
-    (ROOT/'notes/DERIVE2_20261106.md').write_text(f'''# DERIVE — unknown codebook and derived charts, step1128
+    write(R/'PRESERVATION1128.json',dict(status='PASS',files=pres,owner_rule_unchanged=True,shared_files_edited=False,private_fixture_access=False,other_clone_writes=False))
+    controls=maybe('CONTROLS1128.json',{});union=maybe('CORE_UNION1128.json',dict(rows=[]));power=maybe('POWER1128.json',{});eye=maybe('EYE1128.json',dict(rows=[]));gate=maybe('GATE1128.json',{})
+    blocked=controls.get('status') if controls.get('status')!='PASS' else 'CLASS_DEAD_BY_CORES' if len(union['rows'])==2 and all(r['verdict']=='CLASS_DEAD_BY_CORES' for r in union['rows']) else power.get('verdict','INCOMPLETE_TIME_LIMIT')
+    imports=1 if (R/'EYE_INPUT_RECEIPT1128.json').exists() else 0
+    disposition=dict(status=blocked,controls=controls.get('status'),core_union=[dict(rung=r['rung'],verdict=r['verdict'],master_seconds=r['master'].get('seconds')) for r in union['rows']],pilot=dict(verdict=power.get('verdict','NOT_RUN'),plant_successes=power.get('plant_successes',0),null_successes=power.get('null_successes',0),run=bool(power)),Eye_packet_imports=imports,Eye_arms=[dict(rung=r['rung'],verdict=r['verdict']) for r in eye['rows']],Eye_nulls_run=eye.get('null_packets',0),gate=gate.get('verdict','NOT_RUN'),Eye_decodes=gate.get('Eye_decodes',0),readable_Eye_text=gate.get('readable_Eye_text',False))
+    if controls.get('status')!='PASS':disposition['precise_blocker']='Stage1 mandatory stop after a master replay remains capped on its single allowed retry, or a wrong control value. Timeouts do not exclude any class.'
+    elif not imports:disposition['precise_blocker']='Stage4 requires POWERED or Stage2 SAT witnesses. Neither condition holds.' if not any(r['verdict']=='SAT' for r in union['rows']) and not power.get('POWERED') else 'Stage2 excludes both rungs, so the task skips directly to closeout.'
+    write(R/'STAGE_DISPOSITION1128.json',disposition)
+    elapsed=clock('closeout_verified',keys=keys,characters=chars,coordinate_witnesses=checked)
+    replayrows=controls.get('matching_replays',[]);initial=controls.get('initial_replays',[])
+    lines=['# DERIVE2 — unknown puzzle codebook with derived charts, step1128','', 'No readable Eye text appeared.' if not disposition['readable_Eye_text'] else 'Readable Eye text appeared; see the gate receipt.', '',f'Start **{START.isoformat()}**, lane2; hard limit12,600 measured awake seconds. Verification at {elapsed:.3f} seconds. At most two numerical workers, one thread each; no subagents. Stage checkpoints and UTC clocks are in [CLOCK1128](../results/derive2_1128_20261106/CLOCK1128.jsonl). Shared ledgers, maps, AGENTS.md and other pending files were untouched.','', 'The unknown permutation fixes0 and begins with the27 distinct nonzero letter steps. G1 orders the complement tail; G2 leaves it free. Before49 charts are identity; afterwards body b uses P^b. Physical edge facts impose inverse-coordinate step membership with one injective glyph naming and a separate common reset. No language, assumed-copy or plaintext equation enters the symbolic master.','', 'The corrected premise audit matches TRIANGLE, SYMMETRIC, RECIPROCAL and FIBONACCI to the frozen1120derived-chart source at all747 chart points per recipe. GRAY_JUMP uses inherited charts in1120 and is a positive105fact transfer control here; SQUARE_RANK was unpowered and is not a replay. No full packet is reconstructed from prior cores. [Premise audit](../results/derive2_1128_20261106/PREMISE_MATCH1128.json).','',f'Controls: {controls.get("reduced_instances",0)} reduced instances ×2 rungs, {controls.get("full_supplied_key_cases",0)} supplied-codebook plants, {controls.get("proven_premise_faults",0)} independently proved faults. Qualification: **{controls.get("status","INCOMPLETE")}**. Every returned coordinate witness is independently checked. Each of the four full-size controls has a complete census retaining its true key and exact forward re-encryption. These are development controls, not owner-gate credit.','', '|Replay|Master status|Master outer seconds|Literal status|','|---|---|---|---|']
+    for r in initial:lines.append(f'|{r["model"]}|{r["cp_status"]}|{r["master_seconds"]:.3f}|{r["literal_status"]}|')
+    if (R/'SPEED_LEVER1128.json').exists():
+        lines+=['','One speed lever was disclosed before the single retry: fixed-P pair relations are intersected per core before exact table encoding. The same-pair intersections are conjunctions of the existing facts; no new premise is added. Twelve fresh fixed-P reduced instances ×2rungs match exhaustive verdicts.']
+        for r in replayrows:lines.append(f'- Retry {r["model"]}: {r["cp_status"]}, {r["master_seconds"]:.3f} master seconds; literal {r["literal_status"]}.')
+    else:lines+=['','The per-core speed lever was prepared and checked on24 reduced fixed-P verdicts but was not activated because no matching replay capped.']
+    lines+=['', 'The1124 harness contract is ported to owned process groups: cap+10 hard kills, build/import time charged, late results capped, receipts persisted before assertions. Its deliberate overdue-child check passes. Six count-only comparisons preserve complete synthetic key sets and emit no plaintext or selected candidate.','', 'The core union contains **241 distinct physical facts from26 committed certificates** in1117,1120,1121. Old impossibility verdicts are not transferred to the new codebook class.']
+    for r in union['rows']:lines.append(f'- {r["rung"]}: {r["verdict"]}; master {r["master"].get("seconds",0):.3f}s, {len(r.get("witness_codebooks",[]))} witness codebooks. Core size {r.get("shrunk_core_size")}; deletion minimality is not claimed unless separately certified.')
+    if not union['rows']:lines+=['Core-union calls were not run under the Stage1 stop rule.']
+    lines+=['',f'Pilot: {power.get("verdict","NOT_RUN")}; qualifying plants {power.get("plant_successes",0)}/4, qualifying nulls {power.get("null_successes",0)}/4. Inputs are pushed before solver calls and every output is sealed and pushed before answer grading. This is same-executor procedural separation, not OS-enforced or independent-human blindness. Caps and infeasible strict nulls fail power; no outcome-conditioned redraw is allowed.']
+    for r in power.get('rows',[]):lines.append(f'- Case{r["case"]}: plant {r["plant_verdict"]}, {r["correct"]}/1027 correct; null {r["null_verdict"]}. Plant/null iterations {r["plant_iterations"]}/{r["null_iterations"]}; master/census/extractor times {r["plant_timing"]}/{r["null_timing"]}.')
+    lines+=['',f'Eye source imports: **{imports}**; frozen Eye loops: {len(eye["rows"])} arms; Eye-parent null packets: {eye.get("null_packets",0)}. Gate: **{gate.get("verdict","NOT_RUN")}**; Eye decodes {gate.get("Eye_decodes",0)}.']
+    for r in eye['rows']:lines.append(f'- Eye {r["rung"]}: {r["verdict"]}; keys {r.get("keys")}; nulls {r.get("null_verdicts")}.')
+    if disposition.get('precise_blocker'):lines+=['',disposition['precise_blocker']]
+    lines+=['', 'The reservation audit covers1004 and1006–1128 through exact administrative paths asserted before content access. It explicitly records prior-used/reserved IDs, current reservations and used books. Freshness is conditional on accessible metadata; protected or missing descriptors give no assurance. An initial alias omission read only active1126/1127 administrative reservation descriptors. Those aliases were then denied and the audit rebuilt without them; no clean whole-run input-scope qualification is claimed. No active puzzle output was opened. [Input-scope exception](../results/derive2_1128_20261106/INPUT_SCOPE1128.json).','', f'Closeout independently re-encrypts {keys} reported full keys/{chars:,} characters and checks {checked:,} partial coordinate witnesses. All generated control, source, key and strict-null draws are seed-replayed where run. The owner98%plus-proven-equivalence rule, historical solver/source receipts, SELECTOR1076 and A27v3 pins are unchanged. Bulk stays ignored under generated/dr1128; the manifest lists hashes and regeneration. No private fixture, historical Eye answer, active protected puzzle output, game/Steam/save/login, external research post/contact, package/global installation, unrelated-process intervention, power/event-log or settings access occurred. Only owned children were stopped.','', 'NEXT: '+('Develop a stronger symbolic encoding for the unknown codebook on fresh synthetic fact sets, measuring construction and search separately.' if blocked in ['DERIVE2_WALL','DERIVE2_MASTER_WALL','INCOMPLETE_TIME_LIMIT'] else 'Use the certified core-union result to choose the next structurally distinct puzzle chart class.')]
+    (ROOT/'notes/DERIVE2_20261106.md').write_text('\n'.join(lines)+'\n')
+    (ROOT/'notes/pending/step1128_IDEAS_ROWS.md').write_text(f'''# Step1128 lane2 handoff
 
-No readable Eye text appeared. **FAILED_CONTROL stops the step:** the required GRAY_JUMP replay is SAT under codebook-derived charts, even though its old fixed-chart certificate is UNSAT. No Eye packet was imported, read or hashed, and no Eye decode or owner gate ran.
+The corrected derived-chart master has qualification {controls.get('status','INCOMPLETE')}, with four matching replay premises and a separate positive GRAY_JUMP transfer control. The core-union and sealed-pilot outcome is {blocked}; readable Eye text: {disposition['readable_Eye_text']}.
 
-Start **2026-11-06T13:45:36Z**, lane3, hard cap12,600 measured awake seconds; verification used {elapsed:.3f} seconds. One numerical worker/thread at a time, no subagents, repository-local task/temp/cache writes. Every executed stage and closeout is committed and pushed; shared ledgers/maps/AGENTS and other pending files are untouched. [CLOCK1128](../results/derive2_1128_20261106/CLOCK1128.jsonl) records stage checks.
-
-The implementation has an unknown-permutation CP-SAT master, a separate Z3 encoding, literal reduced enumeration, fixed-codebook native census adapter, support-SAT specialization for pinned P, and unqualified loop/extractor/prose scaffolds. G1 orders the complement tail of P=[0,D,remaining sites]; G2 frees that tail. Inverse chart channels express P[z_b]=z_(b-1), physical edges require their modular difference in D, and shared reset q is separate from the injective glyph naming. No language or assumed-copy equation enters the master. [SOUNDNESS1128](../results/derive2_1128_20261106/SOUNDNESS1128.md) preceded controls; its post-control appendix discloses the development specialization and final unqualified state.
-
-Stage0 pins the933/959packet metadata92163ee3…,1120census/certifier sources, strict null law, inherited1054/1076builder, SELECTOR1076,A27v3 and unchanged owner98%plus-proven-equivalence rule. The repaired fail-closed exact-path book audit reads4,620accessible administrative records, asserts the allowlist before content access and excludes running1122/1124,fs1123,ks1119,1066aliases and long-job paths. [RESERVATIONS1128](../results/derive2_1128_20261106/RESERVATIONS1128.json) lists protected/missing coverage; freshness is conditional on those accessible records. No prose was fetched or used. Committed certified core facts from1117,1120,1121are pinned; the final inventory contains{len(cores)}certificates and{len(fs)}distinct facts. A pre-control loader encountered1121's list of hidden-component proofs; [BUILD_REPAIR1128](../results/derive2_1128_20261106/BUILD_REPAIR1128.json) preserves the exception and repair. The initial23certificate inventory is preserved separately, and the corrected list-schema inventory adds1121before closeout; no union solve used either inventory.
-
-[REDUCED_CONTROLS1128](../results/derive2_1128_20261106/REDUCED_CONTROLS1128.json) passes12instances×2rungs: complete CP-SAT survivor sets equal exhaustive D/P,q,naming enumeration, and Z3 agrees on every SAT/UNSAT verdict. [FULL_CONTROLS1128](../results/derive2_1128_20261106/FULL_CONTROLS1128.json) passes4fresh supplied-D full-size uniform plants, seeds1128100000–3; each complete census retains its true key and has exactly1full key. All4proven same-chart nonzero-step faults are UNSAT in CP-SAT and Z3. Controls are development checks, not owner-gate credit or a final frozen all-green suite.
-
-|1120codebook pinned in G1|Pinned master|Independent literal check|Charts match old certificate?|
-|---|---|---|---|
-|TRIANGLE_RANK|Watchdog cap; UNKNOWN|UNSAT|Yes|
-|SYMMETRIC_RANK|Watchdog cap; UNKNOWN|UNSAT|Yes|
-|RECIPROCAL_RANK|UNSAT|UNSAT|Yes|
-|FIBONACCI_RANK|Watchdog cap; UNKNOWN|UNSAT|Yes|
-|GRAY_JUMP|SAT|SAT|No|
-
-The three caps each had20second solve budgets and30second parent watchdogs. Their literal proofs do not substitute for the missing master verdicts. More decisively, [PREMISE_FAULT1128](../results/derive2_1128_20261106/PREMISE_FAULT1128.json) supplies two checked30glyph coordinate witnesses and a forward-step trace for all105facts under the derived-chart GRAY_JUMP codebook. The1120source's GRAY_JUMP branch uses inherited body charts; it is a separately powered historical control, not one of the new derived-chart recipes. SQUARE_RANK was admitted but failed null power and has no Eye exclusion in that record. Its place cannot silently be substituted into a five-UNSAT replay contract. Physical observations transfer to new charts; their old impossibility verdict does not. This positive core witness does **not** prove a full Eye key or even compatibility with the certified core union.
-
-The task explicitly says **“FAILED_CONTROL stops the step.”** That rule is the precise blocker for dependent stages, not missing data or an unfinished helper. Stage2G2/G1union verdicts are **NOT RUN**, with no shrunk core sizes. Stage3pilot is **NOT RUN**,0iterations and0master/census/extractor pilot seconds,0plants/nulls. Stage4G1/G2Eye loops and all4Eye-parent nulls are **NOT RUN**; no FREEZE1128 was issued and no Eye import occurred. Stage5has0gates,0passes and0Eye decodes. No CLASS_DEAD,OPEN,DERIVE_WALL,POWERED or priced long-job claim is made. [STAGE_DISPOSITION1128](../results/derive2_1128_20261106/STAGE_DISPOSITION1128.json) records each condition.
-
-Closeout independently re-encrypts all{keys}reported full keys/{chars:,}characters, rechecks{witnesses:,}returned coordinate witnesses, and exactly seed-replays all4full-size and12reduced draws. [REENCRYPTION1128](../results/derive2_1128_20261106/REENCRYPTION1128.json),[SEED_REPLAY1128](../results/derive2_1128_20261106/SEED_REPLAY1128.json) and preservation pins pass. Bulk remains ignored under generated/dr1128 with a compact manifest and regeneration instructions. The fatal premise certificate is compact and committed. No private fixture,historical answer,protected lane output,long-job data,game/Steam/save/login,contact/external research post,installation,other-process intervention,system/power setting or event-log access occurred.
-
-NEXT: Correct the pinned-replay contract to the four matching1120derived-chart recipes plus a positive GRAY_JUMP transfer control, then requalify the unknown-codebook master before the core-union arm.
-''')
-    (ROOT/'notes/pending/step1128_IDEAS_ROWS.md').write_text('''# Step1128 lane3 handoff
-
-The unknown-codebook master matches exhaustive reduced puzzle oracles and all four supplied-codebook full-size controls, but the mandatory five-codebook replay fails because GRAY_JUMP changes its chart law. The explicit FAILED_CONTROL rule stops the core-union, pilot and Eye stages; no readable text or class exclusion is claimed.
-
-|Tier|Idea|Status|Evidence|Scope / next|
+|Tier|Idea|Status|Evidence|Scope|
 |---|---|---|---|---|
-|1|Unknown27step codebook with its own derived chart powers; G1ascending complement/G2free tail|FAILED_CONTROL; dependent stages not run|[DERIVE](../DERIVE2_20261106.md),[controls](../../results/derive2_1128_20261106/CONTROLS1128.json)|12reduced instances×2rungs exact;4full supplied-Dplants retained;4premise faults UNSAT;1/5pinned replay UNSAT,3UNKNOWN,1SAT. No Eye import/gate/decode.|
-|1|Transfer old physical core observations into a new chart family|PROVEN_PREMISE_FAULT in requested replay expectation|[105fact SAT certificate](../../results/derive2_1128_20261106/PREMISE_FAULT1128.json)|GRAY_JUMP's old inherited-chart exclusion does not imply a derived-chart exclusion; two checked30glyph witnesses satisfy the transferred core. No full Eye or core-union witness follows.|
+|1|Unknown27step codebook with its derived chart powers, G1ordered/G2free tail|{blocked}|[DERIVE2](../DERIVE2_20261106.md),[controls](../../results/derive2_1128_20261106/CONTROLS1128.json)|{controls.get('reduced_rung_comparisons',0)} reduced comparisons;4supplied-codebook controls;4proven faults; Eye imports{imports}; gate{gate.get('verdict','NOT_RUN')}. Capped calls remain UNKNOWN.|
+|1|Correct replay-premise transfer|Four UNSAT premises match; GRAY_JUMP is positive-only|[PREMISE_MATCH1128](../../results/derive2_1128_20261106/PREMISE_MATCH1128.json)|105GRAY_JUMP facts; no full packet inference from core SAT.|
 
-NEXT: Correct the pinned-replay contract to four matching derived-chart recipes plus a positive GRAY_JUMP transfer control, then requalify the master.
+NEXT: {lines[-1][6:]}
 ''')
-    manifest=[]
-    for p in sorted(G.rglob('*')):
-        if p.is_file() and p.suffix!='.log':manifest.append(pin(p))
-    write(R/'GENERATED_MANIFEST1128.json',dict(files=manifest,total_bytes=sum(p['bytes'] for p in manifest),excluded_volatile_logs='*.log: process logs are not scientific input/output receipts and may still receive checkpoint output.',regeneration='Run scripts/dr1128_regenerate.py --synthetic in this clone. It reproduces the seeded supplied-key/reduced packet facts without fetching books, reading Eye data or launching solvers. Full original development calls: scripts/dr1128_controls.py (stops with FAILED_CONTROL). Do not run dependent stage scripts under the failed-control stop.',dependencies=['Python3.12','numpy','ortools','z3-solver','python-sat','clang++17'],Eye_packet_imports=0))
-    clock('closeout_complete',status='FAILED_CONTROL_STOP');checkpoint('closeout proven chart-premise fault and stopped-stage receipts')
+    manifest=[pin(p) for p in sorted(G.rglob('*')) if p.is_file() and p.suffix!='.log']
+    write(R/'GENERATED_MANIFEST1128.json',dict(files=manifest,total_bytes=sum(p['bytes'] for p in manifest),excluded='*.log ongoing administrative command logs',regeneration='Python3.12 in ~/eyeloop/venv; run scripts/dr1128_regenerate.py --synthetic for uniform controls. Replay synthetic scientific stages with dr1128_controls.py, then dr1128_stage2.py and dr1128_stage3.py inputs/run/grade, honoring all stage guards and push seals. Never regenerate Eye access automatically.',dependencies=['ortools','z3-solver','python-sat','numpy','clang++17'],Eye_packet_imports=imports))
+    clock('closeout_complete',status=blocked);checkpoint('closeout verified results and stage disposition')
 if __name__=='__main__':main()

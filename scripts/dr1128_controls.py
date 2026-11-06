@@ -31,7 +31,7 @@ The fixed-P census receives explicit step tables and forward body charts through
 
 A failed complete census permits a refutation only when the pinned-P CP master proves a physical fact subset UNSAT and a separately written forward-step literal enumerator confirms that subset UNSAT. CP assumptions supply a sufficient core, then quick greedy deletion may reduce it; no minimality claim is needed. Learning these physical facts in one shared master cannot remove any codebook compatible with the whole packet, since each learned fact is observed in that packet and independently rechecked. It may remove the tested codebook and others. A master UNSAT excludes the entire named rung only with independent confirmation; UNKNOWN never excludes it. Blocking a codebook alone is not substituted for a fact certificate.
 
-Prior certified cores refer to old fixed charts. Their factual observations transfer, but their old impossibility verdicts do not. In particular, the final1120 census includes GRAY_JUMP, whose source uses inherited charts rather than P_D powers; a replay under changed charts is a separate query and is never described as the same certificate. Stage1 explicitly audits this premise. Strict-null infeasibility is a failure and is never redrawn. Pilot inputs precede calls and all outputs precede grading in pushed checkpoints; separation is procedural within one executor, not independent-human or OS isolation. Only POWERED permits the frozen full Eye count loop, and only a subsequent fresh owner gate permits Eye language selection.
+Prior certified cores refer to old fixed charts. Their factual observations transfer, but their old impossibility verdicts do not. In particular, the final1120 census includes GRAY_JUMP, whose source uses inherited charts rather than P_D powers; a replay under changed charts is a separate query and is never described as the same certificate. Stage1 explicitly audits this premise. Strict-null infeasibility is a failure and is never redrawn. Pilot inputs precede calls and all outputs precede grading in pushed checkpoints; separation is procedural within one executor, not independent-human or OS isolation. POWERED or Stage2 SAT witnesses permit report-only frozen Eye exclusion loops; only POWERED permits recovery qualification, and only a subsequent fresh owner gate permits Eye language selection.
 ''')
 def reduced():
     rows=[]
@@ -80,28 +80,87 @@ def faults():
         good=co['status']==zo['status']=='UNSAT';rows.append(dict(case=case,rung=rung,context=context,cp=co['status'],z3=zo['status'],pass_=good))
         write(R/'FAULT_CONTROLS1128.json',dict(status='RUNNING' if good else 'FAILED_CONTROL',rows=rows));assert good,('FAILED_CONTROL_FAULT',rows[-1])
     write(R/'FAULT_CONTROLS1128.json',dict(status='PASS',rows=rows));return rows
-def pinned_cores():
-    # Read definitions only: never import the historical module's mutable paths.
+def model_namespace():
     ns=dict(globals());ns['lru_cache']=__import__('functools').lru_cache
     ns['NEW_MODELS']=['ODD_RANK','SQUARE_RANK','TRIANGLE_RANK','GOLDEN_RANK','BITRANK_H0','BITRANK_H1','SYMMETRIC_RANK','RECIPROCAL_RANK','FIBONACCI_RANK']
     defs(ROOT/'scripts/m92_1120_models.py',{'steps','inherited_steps','inherited_chart','walkperm','chart'},ns)
-    census_index=read(ROOT/'results/marathon92_1120_20261106/EYE_CENSUS1120.json');rows=[]
-    for row in census_index['rows']:
-        name=row['model'];path=row['core']['receipt']['path'];assert re.fullmatch(r'results/marathon92_1120_20261106/CORE_[A-Z_]+_1120.json',path)
+    return ns
+
+def premise_match():
+    """No solving: compare all forward chart points with committed1120 law."""
+    ns=model_namespace();oldpins=read(ROOT/'results/marathon92_1120_20261106/FREEZE1120.json')
+    source=next(p for p in oldpins['pins'] if p['path']=='scripts/m92_1120_models.py')
+    assert sha(ROOT/source['path'])==source['sha256'],'1120_MODEL_PIN_MISMATCH'
+    index=read(ROOT/'results/marathon92_1120_20261106/EYE_CENSUS1120.json');rows=[]
+    for row in index['rows']:
+        name=row['model'];path=row['core']['receipt']['path']
+        assert re.fullmatch(r'results/marathon92_1120_20261106/CORE_[A-Z_]+_1120.json',path)
+        assert sha(ROOT/path)==row['core']['receipt']['sha256']
         core=read(ROOT/path);D=list(ns['steps'](name));P=permutation(D)
-        same=all(list(ns['chart'](name,b))==charts(P,9)[b] for b in range(9))
+        match=all(list(ns['chart'](name,b))==charts(P,9)[b] for b in range(9))
+        rows.append(dict(model=name,receipt=pin(path),D=D,P=P,charts_match_old_certificate=match,chart_points_checked=747,facts=len(core['facts']),replay_role='UNSAT_REPLAY' if match else 'POSITIVE_TRANSFER'))
+    expected={'TRIANGLE_RANK','SYMMETRIC_RANK','RECIPROCAL_RANK','FIBONACCI_RANK'}
+    assert {r['model'] for r in rows if r['charts_match_old_certificate']}==expected
+    assert {r['model'] for r in rows if not r['charts_match_old_certificate']}=={'GRAY_JUMP'}
+    obj=dict(status='PASS',before_any_solver=True,source_pin=source,rows=rows,UNSAT_replays=sorted(expected),removed=['GRAY_JUMP'],not_a_replay=dict(SQUARE_RANK='Unpowered in1120; no Eye exclusion certificate'),rule='P_D exactly as1120; old physical facts transfer, old chart axioms and UNSAT verdicts transfer only when the full forward charts match.',Eye_packet_imports=0)
+    write(R/'PREMISE_MATCH1128.json',obj);return obj
+
+def pinned_cores(premise,lever=False):
+    rows=[]
+    for row in premise['rows']:
+        if not row['charts_match_old_certificate']:continue
+        name=row['model'];core=read(ROOT/row['receipt']['path']);D=row['D'];P=row['P']
+        label=f'pinned_{name}'+('_lever' if lever else '')
         spec=dict(n=83,A=27,B=9,rung='G1',pin_D=D,facts=core['facts'],core=True)
-        co,cr=master(spec,f'pinned_{name}_cp',20)
-        li,lr=literal_core(P,D,core['facts'],f'pinned_{name}_literal',20)
+        if lever:spec['speed_lever']='per_core_pair_intersection'
+        clock('stage1_replay_before',model=name,lever=lever,cap=300)
+        co,cr=master(spec,label+'_cp',300)
+        li,lr=literal_core(P,D,core['facts'],label+'_literal',300)
         good=co['status']==li['status']=='UNSAT'
-        rows.append(dict(model=name,receipt=pin(path),D=D,charts_match_old_certificate=same,cp_status=co['status'],literal_status=li['status'],seconds=cr['seconds']+lr['seconds'],pass_=good))
-        write(R/'PINNED_CORE_CONTROLS1128.json',dict(status='RUNNING',rows=rows))
-    passed=all(r['pass_'] for r in rows)
-    write(R/'PINNED_CORE_CONTROLS1128.json',dict(status='PASS' if passed else 'FAILED_CONTROL',rows=rows,premise_mismatch=[r['model'] for r in rows if not r['charts_match_old_certificate']]))
-    return passed,rows
+        rows.append(dict(model=name,receipt=row['receipt'],D=D,charts_match_old_certificate=True,master=co,literal=li,cp_status=co['status'],literal_status=li['status'],master_seconds=cr['seconds'],literal_seconds=lr['seconds'],pass_=good,lever=lever))
+        write(R/('PINNED_CORE_LEVER1128.json' if lever else 'PINNED_CORE_CONTROLS1128.json'),dict(status='RUNNING',rows=rows))
+        clock('stage1_replay_complete',model=name,cp=co['status'],literal=li['status'],seconds=cr['seconds'])
+        if co['status']=='SAT' or li['status']!='UNSAT':raise RuntimeError('FAILED_CONTROL_REPLAY_VALUE')
+    write(R/('PINNED_CORE_LEVER1128.json' if lever else 'PINNED_CORE_CONTROLS1128.json'),dict(status='PASS' if all(r['pass_'] for r in rows) else 'CAPPED',rows=rows))
+    return rows
+
+def positive_transfer(premise):
+    row=next(r for r in premise['rows'] if r['model']=='GRAY_JUMP');facts=read(ROOT/row['receipt']['path'])['facts'];assert len(facts)==105
+    spec=dict(n=83,A=27,B=9,rung='G1',pin_D=row['D'],facts=facts)
+    co,cr=master(spec,'positive_GRAY_JUMP_cp',300);li,lr=literal_core(row['P'],row['D'],facts,'positive_GRAY_JUMP_literal',300)
+    checked=0
+    if co['status']=='SAT':
+        for w in co['witnesses']:assert literal_check(spec,w);checked+=1
+    if li['status']=='SAT':
+        w=dict(P=row['P'],q=0,assignment=li['assignment'])
+        if 83 in dict(w['assignment']):w['q']=dict(w['assignment'])[83];w['assignment']=[x for x in w['assignment'] if x[0]!=83]
+        assert literal_check(spec,w);checked+=1
+    good=co['status']==li['status']=='SAT' and checked>=2
+    write(R/'POSITIVE_TRANSFER1128.json',dict(status='PASS' if good else 'FAILED_CONTROL',master=co,literal=li,checked_witnesses=checked,facts=105,master_seconds=cr['seconds'],literal_seconds=lr['seconds'],scope='Core-only witnesses under P_D; no full Eye packet compatibility claim.'))
+    assert good,'FAILED_CONTROL_POSITIVE_TRANSFER'
+    return good
+
 def main():
-    clock('stage1_before');soundness();build_rows=build();loadcores()
-    reduced_rows=reduced();full_rows=full_controls();fault_rows=faults();passed,pin_rows=pinned_cores()
-    write(R/'CONTROLS1128.json',dict(status='PASS' if passed else 'FAILED_CONTROL',reduced_instances=12,reduced_rung_comparisons=len(reduced_rows),full_supplied_key_cases=len(full_rows),proven_premise_faults=len(fault_rows),pinned_core_replays=pin_rows,builds=build_rows,no_Eye_packet_import=True))
-    clock('stage1_complete',status='PASS' if passed else 'FAILED_CONTROL');checkpoint('stage1 exact models and required control results')
+    clock('stage1_before');premise=premise_match();soundness()
+    # Each same-chart equal-glyph fact forces inverse-coordinate delta zero;
+    # every legal D excludes zero. This proof does not depend on a solver.
+    proof=dict(status='PROVEN_BEFORE_SOLVING',faults=[dict(case=i,rung='G1' if i<2 else 'G2',glyph=i,context=0 if i%2==0 else 3,delta=0,allowed_nonzero_steps=list(range(1,83)),contradiction='P^context is bijective, so equal glyphs give equal inverse coordinates; zero is excluded from D.') for i in range(4)])
+    assert all(0 not in f['allowed_nonzero_steps'] for f in proof['faults']);write(R/'FAULT_PREMISES1128.json',proof)
+    # Verify the hard kill on an owned deliberately overdue child.
+    dog=child('watchdog_control',[sys.executable,'-c','import time; time.sleep(20)'],.1,result_json=False)
+    assert dog['hard_killed'] and dog['status']=='WATCHDOG_CAP'
+    write(R/'WATCHDOG_CONTROL1128.json',dog)
+    build_rows=build();cores,fs=loadcores();assert len(cores)==26 and len(fs)==241
+    reduced_rows=reduced();full_rows=full_controls();fault_rows=faults();pin_rows=pinned_cores(premise)
+    positive_transfer(premise)
+    capped=any(r['cp_status'] in ['CAPPED','WATCHDOG_CAP'] for r in pin_rows)
+    lever_rows=[]
+    if capped:
+        write(R/'SPEED_LEVER1128.json',dict(status='DISCLOSED_BEFORE_RETRY',lever='per_core_pair_intersection',meaning='For pinned P only, intersect all forward fact relations for each glyph pair before table encoding. These are conjunctions of existing facts, with exact same-glyph and injectivity filtering; no new physical premise or guessed key.',retry_count=1,cap=300))
+        checkpoint('stage1 persist capped replays and disclose one per-core speed lever')
+        lever_rows=pinned_cores(premise,True)
+    active=lever_rows or pin_rows
+    status='PASS' if all(r['pass_'] for r in active) else 'DERIVE2_MASTER_WALL'
+    write(R/'CONTROLS1128.json',dict(status=status,reduced_instances=12,reduced_rung_comparisons=len(reduced_rows),full_supplied_key_cases=len(full_rows),proven_premise_faults=len(fault_rows),matching_replays=active,initial_replays=pin_rows,positive_transfer='PASS',builds=build_rows,no_Eye_packet_import=True))
+    clock('stage1_complete',status=status);checkpoint('stage1 corrected replay qualification '+status)
 if __name__=='__main__':main()
