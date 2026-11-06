@@ -42,7 +42,7 @@ def feasible(packet,curves,order):
 def curve(packet,profile):
  T=max(map(len,packet));order=orders(profile,T);w=[];minimal=[]
  for t in range(T):
-  lo=w[-1]if w else27;hi=83
+  lo=w[-1]if w else 27;hi=83
   while lo<hi:
    mid=(lo+hi)//2;trial=w+[mid]*(T-t)
    # Future positions are maximally loose; only the current prefix is constrained.
@@ -50,7 +50,7 @@ def curve(packet,profile):
    if feasible(packet,trial,order)['status']=='OPEN':hi=mid
    else:lo=mid+1
   w.append(lo)
-  if lo>(w[-2]if t else27):
+  if lo>(w[-2]if t else 27):
    bad=feasible(packet,w[:-1]+[lo-1]+[83]*(T-t-1),order);assert bad['status']=='EMPTY'
    minimal.append(dict(clock=t,width=lo,previous_width_fails=bad))
  final=feasible(packet,w,order);assert final['status']=='OPEN'
