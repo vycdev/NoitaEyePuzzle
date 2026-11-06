@@ -1,0 +1,311 @@
+{
+  "Eye_read": false,
+  "arms": {
+    "P": "Inherited public source-rank parity h[a]=a%2; extra actions have no parity class and cannot be selected. This is a k2specialization, not a claim that parity uses3or4actions.",
+    "U": "Every fixed h:{0..26}->{0..K-1}, relaxed to independent node actions for sound deletions. No source/naming prior."
+  },
+  "before_any_plant": true,
+  "control_seeds": {
+    "faults": 1110120000,
+    "full": 1110110000,
+    "k2_sample": 1110108000,
+    "reduced": 1110100000
+  },
+  "family_a": [
+    {
+      "A": 27,
+      "K": 3,
+      "arm": "U",
+      "bank": [
+        0,
+        3,
+        6,
+        9,
+        12,
+        15,
+        18,
+        21,
+        24,
+        27,
+        30,
+        33,
+        36,
+        39,
+        42,
+        45,
+        48,
+        51,
+        54,
+        57,
+        60,
+        63,
+        66,
+        69,
+        72,
+        75,
+        78
+      ],
+      "edges": [
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "m": 3,
+      "n": 83,
+      "name": "TOPDECK",
+      "s": 0
+    },
+    {
+      "A": 27,
+      "K": 3,
+      "arm": "U",
+      "bank": [
+        0,
+        3,
+        6,
+        9,
+        12,
+        15,
+        18,
+        21,
+        24,
+        27,
+        30,
+        33,
+        36,
+        39,
+        42,
+        45,
+        48,
+        51,
+        54,
+        57,
+        60,
+        63,
+        66,
+        69,
+        72,
+        75,
+        78
+      ],
+      "edges": [
+        [
+          1,
+          7
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "m": 3,
+      "n": 83,
+      "name": "PORT7",
+      "s": 0
+    },
+    {
+      "A": 27,
+      "K": 3,
+      "arm": "U",
+      "bank": [
+        0,
+        3,
+        6,
+        9,
+        12,
+        15,
+        18,
+        21,
+        24,
+        27,
+        30,
+        33,
+        36,
+        39,
+        42,
+        45,
+        48,
+        51,
+        54,
+        57,
+        60,
+        63,
+        66,
+        69,
+        72,
+        75,
+        78
+      ],
+      "edges": [
+        [
+          1,
+          10
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "m": 3,
+      "n": 83,
+      "name": "PORT10",
+      "s": 0
+    },
+    {
+      "A": 27,
+      "K": 3,
+      "arm": "U",
+      "bank": [
+        1,
+        4,
+        7,
+        10,
+        13,
+        16,
+        19,
+        22,
+        25,
+        28,
+        31,
+        34,
+        37,
+        40,
+        43,
+        46,
+        49,
+        52,
+        55,
+        58,
+        61,
+        64,
+        67,
+        70,
+        73,
+        76,
+        79
+      ],
+      "edges": [
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "m": 3,
+      "n": 83,
+      "name": "BANK1",
+      "s": 1
+    },
+    {
+      "A": 27,
+      "K": 3,
+      "arm": "U",
+      "bank": [
+        2,
+        5,
+        8,
+        11,
+        14,
+        17,
+        20,
+        23,
+        26,
+        29,
+        32,
+        35,
+        38,
+        41,
+        44,
+        47,
+        50,
+        53,
+        56,
+        59,
+        62,
+        65,
+        68,
+        71,
+        74,
+        77,
+        80
+      ],
+      "edges": [
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "m": 3,
+      "n": 83,
+      "name": "BANK2",
+      "s": 2
+    }
+  ],
+  "family_a_alias": "H27 is exactly TOPDECK under U; no duplicate count",
+  "family_b": {
+    "bank_members": 6806,
+    "catalogue": {
+      "bytes": 4907281,
+      "path": "generated/kt1110/edge_catalogue.json",
+      "sha256": "5e893e6f6255d6b4fc50a4c83fa16b0a420807365b911ff6e11aed81344a3a8b"
+    },
+    "edge_orbits": 69741,
+    "members": 474657246,
+    "rule": "Every unordered pair of distinct transpositions of83sites, all82*83arithmetic banks. Canonicalize translation over the<=4endpoints, sort both unordered edges; never collapse reflection for fixed C+1.",
+    "topologies": {
+      "disjoint": 66420,
+      "shared": 3321
+    }
+  },
+  "family_c": {
+    "conditional": "Activate only if Stage2 full a+b forecast <1800seconds on one worker",
+    "rule": "For every a/b geometry append the lexicographically first nonzero transposition disjoint from the union of the existing endpoints. Deduplicate resulting unordered triples by translation; sort nonbase actions and remap h. No result-based member selection.",
+    "status": "FROZEN_CONDITIONAL_NOT_ACTIVATED"
+  },
+  "gate": "Only independently verified Eye OPEN powered members with>=3/4Eye-parent-nulldeaths; at most2members; hidden-map census+SELECTOR1076priced at60s; fresh frozen4case >=98%+certifiedequivalence3/4gate before one Eye decode sweep.",
+  "implementation": [
+    {
+      "bytes": 8783,
+      "path": "scripts/kt1110_independent.py",
+      "sha256": "ac8d6589c2d90f3d235e045dc7bf21befdb1c47ea1b096ef928b0553a264c26a"
+    },
+    {
+      "bytes": 8096,
+      "path": "scripts/kt1110_native.cpp",
+      "sha256": "ae777869564843f85dbaa12a8064aabff7634aff22fb0f76f8b4077f45334f35"
+    },
+    {
+      "bytes": 2199,
+      "path": "scripts/kt1110_native.py",
+      "sha256": "01f9cbf39e6d7e97b0a15456a462223f0a860d7d376874e9a591a46858ca9de6"
+    }
+  ],
+  "power": {
+    "nulls_per_arm": 4,
+    "plants_per_arm": 2,
+    "rule": "Both applicable fresh plants OPEN and >=3/4strict1084nulls DEAD. OPEN only relaxation, not SAT or recovery.",
+    "sample_rule": "Frozen random-phase systematic exactlyceil(1%ofmembers), id=(phase+floor(j*N/S))modN. Each subfamily a singleton and b topology priced separately; all sample calls use one predeclared synthetic parent. Per-arm power controls are separate fresh member-matched plants/nulls.",
+    "sample_seed": 1110209000,
+    "seeds_start": 1110200000
+  },
+  "price": {
+    "contingency": 1.5,
+    "draft_remainder": true,
+    "one_worker_limit": 3600,
+    "subset_rule": "If full powered sweep forecast exceeds3600s, keep the first r systematic sample positions per edge-orbit, where r is the largest common bank-stratum count whose conservative forecast is<=2400s; rank is (bank+17*edge_id)mod6806. No Eye-dependent selection."
+  },
+  "tierA": "Exact single-card initial-origin reachability with unrestricted past actions; same-glyph disjoint pair or empty intersection.",
+  "tierB": "Unary Hall first, then full origin/source/action/shared-naming fixed point and exact matching. Every deletion preserves every complete physical witness."
+}
