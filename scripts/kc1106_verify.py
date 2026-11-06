@@ -25,17 +25,19 @@ def fixed_nulls():
     from kc1106_solver import solve
     from kc1106_model import recipe
     from kc1106_sources import make_null,build_detectors
+    import kc1106_sources as source_ns
+    defs(ROOT/'scripts/pd1086_source.py',{'exclusion'},source_ns.__dict__)
     clock('stage1_supplement_fixed_recipe_nulls_before');build_detectors();rows=[]
     old=read(ROOT/'results/paritydeck_1086_20261105/POWER_CP_INPUT_SEAL1086.json')['rows']
     for i,name in enumerate(['TOPDECK','PORT7','PORT10','BANK1','BANK2']):
         row=next(r for r in old if r['recipe']==name and r['case']==0)
         x=read(G/f'controls/legacy_{name}0.json');m=recipe(name);h=[a%2 for a in range(27)]
         seed=1086030000+100*(['TOPDECK','PORT7','PORT10','BANK1','BANK2','BANK6','MOD3','H27'].index(name))
-        child,cert=make_null(m,x['ciphertext'],seed,truth=None)
-        # Historical null draw used parent-text exclusion. Check its committed
-        # selected attempt directly, rather than assuming that conditioning inert.
+        child,cert=make_null(x['recipe'],x['ciphertext'],seed,truth=x['plaintext'])
+        # Historical controls retain their original parent-text-exclusion filter.
+        # The fresh whole-class pilot uses no such conditioning.
         oldcert=read(ROOT/row['certificate']['path'])
-        assert cert['attempt']==oldcert['attempt']
+        assert canon(cert)==canon(oldcert)
         p=G/f'controls/fixed_legacy_null_{name}.json';write(p,dict(ciphertext=child));assert sha(p)==row['null']['sha256']
         out,call=solve(m,child,f'fixed_legacy_null_{name}',cap=120,fixed_h=h)
         assert out['status']=='UNSAT',(name,out['status'])
