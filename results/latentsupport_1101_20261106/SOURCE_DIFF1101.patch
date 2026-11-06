@@ -1,0 +1,62 @@
+--- scripts/lb1097_solver.cpp
++++ scripts/ls1101_solver.cpp
+@@ -1,5 +1,5 @@
+ #define main lb1095_full_main
+-#include "lb1097_full.cpp"
++#include "ls1101_full.cpp"
+ #undef main
+ struct LatentSolver{
+  double cap;uint32_t seed;chrono::steady_clock::time_point start;
+@@ -176,6 +176,7 @@
+    for(int c=0;c<ns;c++)if(pop(dom[I[c]])>1&&!narrow(I[c],~singles))return false;
+    return true;
+  }
++ #include "ls1101_support.inc"
+  bool propagate(){
+    while(head<(int)q.size()){
+      if((head&255)==0&&!clockok())return false;
+@@ -185,7 +186,10 @@
+      else if(task==bankTask)ok=bank();else if(task==matchTask)ok=labelmatching();
+      else if(task<guardTask)ok=observation(task-obsTask);else if(task<neqTask)ok=guard(task-guardTask);else ok=inequality(task-neqTask);
+      if(!ok){conflicts++;return false;}
+-   }q.clear();head=0;return true;
++   }q.clear();head=0;
++   if(!sharedsupport())return false;
++   if(!q.empty())return propagate();
++   return true;
+  }
+  bool completeaction(int a,Mask side,int pairs,array<int,83>&out){
+    if(!side)return pairs==0;
+@@ -238,11 +242,13 @@
+    int openLatent=0;for(int c=0;c<(int)classInitial.size();c++)openLatent+=pop(dom[CO+c])>1;
+    if(depth==0)rootOpenLatent=openLatent;if(depth>=maxDepth)deepestOpenLatent=openLatent;minOpenLatent=min(minOpenLatent,openLatent);
+    int choice=-1,best=1000000;
++   if(supportOn&&latentFirst)for(int c=0;c<(int)classInitial.size();c++){int n=pop(dom[CO+c]);if(n>1&&n<=3&&n<best){best=n;choice=CO+c;}}
++   if(choice>=0){earlyLatentBranches++;latentBranches++;}
+    // Naming first, then physical bank membership, then readers, then actions.
+    // Unobserved naming variables may now be assigned; this changes only order.
+-   for(int c=0;c<ns;c++){int n=pop(dom[I[c]]);
++   for(int c=0;c<ns&&choice<CO;c++){int n=pop(dom[I[c]]);
+      if(n>1&&n<best){best=n;choice=I[c];}}
+-   if(choice>=0)namingBranches++;
++   if(choice>=0&&choice<CO)namingBranches++;
+    vector<int> uses(na*ns,0);array<int,83> siteUses{};
+    for(auto e:edges){
+      if(e.a< -1&&pop(dom[CO-2-e.a])==1)e.a=first(dom[CO-2-e.a]);if(e.a<0)continue;
+@@ -422,7 +428,7 @@
+    for(int i=0;i<(int)unequal.size();i++){auto [c,d]=unequal[i];classWatch[c].push_back(neqTask+i);classWatch[d].push_back(neqTask+i);}
+  }
+  void run(){
+-   start=chrono::steady_clock::now();buildlatent();cubeDeadline=cap;cubes=1;
++   start=chrono::steady_clock::now();buildlatent();supportInit();cubeDeadline=cap;cubes=1;
+    dom.assign(CO+classInitial.size(),full);dom[RX]=dom[RY]=0;trail.clear();q.clear();head=0;fill(queued.begin(),queued.end(),0);xp=yp=ALL;
+    bool ok=initialValid;
+    for(int c=0;c<(int)classInitial.size();c++)ok=ok&&narrow(CO+c,classInitial[c]);
+@@ -453,6 +459,7 @@
+    f<<",\"root_open_latent_classes\":"<<rootOpenLatent<<",\"deepest_open_latent_classes\":"<<deepestOpenLatent
+     <<",\"minimum_open_latent_classes\":"<<minOpenLatent<<",\"latent_branches\":"<<latentBranches
+     <<",\"latent_edge_calls\":"<<latentEdgeCalls<<",\"observation_calls\":"<<observationCalls<<",\"guard_calls\":"<<guardCalls<<",\"guard_activations\":"<<guardActive;
++   supportOutput(f);
+    if(solved){f<<",\"plaintext\":[";for(int b=0;b<(int)answerPlain.size();b++){f<<(b?",[":"[");for(int t=0;t<(int)answerPlain[b].size();t++)f<<(t?",":"")<<answerPlain[b][t];f<<"]";}f<<"]";}
+    if(enumerateAll){f<<",\"class_set\":[";int k=0;for(auto row:solutions){f<<(k++?",[":"[");for(int t=0;t<(int)row.size();t++)f<<(t?",":"")<<row[t];f<<"]";}f<<"]";}
+    int never=0;for(char v:everFixed)never+=!v;f<<",\"action_images_never_fixed\":"<<never<<",\"soft_priority_uses\":"<<softPriorityUses;

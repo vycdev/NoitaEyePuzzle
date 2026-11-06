@@ -1,0 +1,124 @@
+{
+  "certificates": [
+    {
+      "both_keys_legal_and_all_nine_bodies_reencrypt": true,
+      "ciphertext": {
+        "bytes": 25199,
+        "path": "generated/ls1101/pilot/pilot_A_P4_plant3.input.json",
+        "sha256": "ffe2e6a37c78fe7b49ddb843cd47bc2d8ef9cd8e8cf2d8057bc53c6c34b2c886"
+      },
+      "correct": 1020,
+      "differences": [
+        {
+          "body": 4,
+          "planted": 13,
+          "position": 130,
+          "returned": 17
+        },
+        {
+          "body": 4,
+          "planted": 26,
+          "position": 131,
+          "returned": 22
+        },
+        {
+          "body": 4,
+          "planted": 7,
+          "position": 133,
+          "returned": 1
+        },
+        {
+          "body": 4,
+          "planted": 8,
+          "position": 134,
+          "returned": 5
+        },
+        {
+          "body": 4,
+          "planted": 18,
+          "position": 135,
+          "returned": 0
+        },
+        {
+          "body": 7,
+          "planted": 3,
+          "position": 117,
+          "returned": 4
+        },
+        {
+          "body": 7,
+          "planted": 14,
+          "position": 118,
+          "returned": 13
+        }
+      ],
+      "name": "pilot_A_P4_plant3",
+      "planted": {
+        "bytes": 67634,
+        "path": "generated/bf1092/fresh_answers/plant3.json",
+        "sha256": "5d5bde28fc2f52c4b3a022ab478325afbeba593defd6db132ece348aa3751b9d"
+      },
+      "returned": {
+        "bytes": 20871,
+        "path": "generated/ls1101/pilot/pilot_A_P4_plant3.output.json",
+        "sha256": "757961a2001acca403bab956377000f926e264b6d34ff0b9b329721013b6ee87"
+      },
+      "total": 1027
+    },
+    {
+      "both_keys_legal_and_all_nine_bodies_reencrypt": true,
+      "ciphertext": {
+        "bytes": 25199,
+        "path": "generated/ls1101/pilot/pilot_B_P4_plant3.input.json",
+        "sha256": "d35485ff02a45957454d5306066d4379960d0cd7bffa75cd714553d71250c497"
+      },
+      "correct": 1022,
+      "differences": [
+        {
+          "body": 4,
+          "planted": 13,
+          "position": 130,
+          "returned": 17
+        },
+        {
+          "body": 4,
+          "planted": 26,
+          "position": 131,
+          "returned": 22
+        },
+        {
+          "body": 4,
+          "planted": 7,
+          "position": 133,
+          "returned": 1
+        },
+        {
+          "body": 4,
+          "planted": 8,
+          "position": 134,
+          "returned": 5
+        },
+        {
+          "body": 4,
+          "planted": 18,
+          "position": 135,
+          "returned": 0
+        }
+      ],
+      "name": "pilot_B_P4_plant3",
+      "planted": {
+        "bytes": 67634,
+        "path": "generated/bf1092/fresh_answers/plant3.json",
+        "sha256": "5d5bde28fc2f52c4b3a022ab478325afbeba593defd6db132ece348aa3751b9d"
+      },
+      "returned": {
+        "bytes": 20872,
+        "path": "generated/ls1101/pilot/pilot_B_P4_plant3.output.json",
+        "sha256": "7d0aaabdddaa8a9c286860d9791a7331d435d331bc4c6612769c921af01b8164"
+      },
+      "total": 1027
+    }
+  ],
+  "passed": true,
+  "rule": "Both complete legal key/plaintext witnesses produce exactly the same nine-body ciphertext; residual differences certified jointly."
+}

@@ -1,0 +1,243 @@
+{
+  "KL": "true-origin cube, affine naming, no language prior, all passages/forks retained",
+  "arm_order": "A0,A1,A2,A3,B0,B1,B2,B3; B3 run conservatively because A does not count counterfactual B opportunities",
+  "arm_selection": "most qualifying recoveries, then total call seconds, then A",
+  "arms": {
+    "A": "cut on; inherited branch order",
+    "B": "cut on; latent class of size2/3 first"
+  },
+  "before_any_benchmark": true,
+  "binary": {
+    "bytes": 160312,
+    "path": "generated/ls1101/solver",
+    "sha256": "1fc01269ff25d0c1bcd42e856c42076a11a19335d34b39e3d75f739280200b79"
+  },
+  "budgets": {
+    "exposed_P4_seconds": 450,
+    "fresh_per_call_seconds": 600,
+    "weak_report_only_seconds": 1200
+  },
+  "controls": [
+    {
+      "bytes": 17595,
+      "path": "results/latentsupport_1101_20261106/FAULT_CONTROLS1101.json",
+      "sha256": "63dc150c8745bfaaa37d104997c29a31c3ae90a1f15a430fdd16bcea6a38f3d9"
+    },
+    {
+      "bytes": 113164,
+      "path": "results/latentsupport_1101_20261106/REDUCED_CONTROLS1101.json",
+      "sha256": "8ff7dc7ca70ba059bf3bb0c5c5eb356ae0e9b72b90381dec7759bc314590fc54"
+    },
+    {
+      "bytes": 58334,
+      "path": "results/latentsupport_1101_20261106/BRANCH_CONTROLS1101.json",
+      "sha256": "02ef91770093fa17671c1b31c4e9a869f37de4527480f189bad78770aafd6d96"
+    },
+    {
+      "bytes": 2997,
+      "path": "results/latentsupport_1101_20261106/FULL_CONTROLS1101.json",
+      "sha256": "53fff954734a703fc4d9ff0fd3b7b6e9d19f9cc28593bb1034faecc4bc44d4e6"
+    },
+    {
+      "bytes": 1270,
+      "path": "results/latentsupport_1101_20261106/STRESS1101.json",
+      "sha256": "00a4a68dd59990bb4305da3a07a706bc9bd89e5fabc2634d91bd172dc7fbb6ed"
+    }
+  ],
+  "eye_input_read": false,
+  "fresh": {
+    "books": [
+      59004,
+      59005,
+      59006,
+      59007,
+      59008
+    ],
+    "key_seeds": [
+      1101201000,
+      1101201001,
+      1101201002,
+      1101201003
+    ],
+    "law": "unchanged964 source/context3 repair,867 key and affine naming",
+    "naming_seeds": [
+      1101111000,
+      1101111001,
+      1101111002,
+      1101111003
+    ],
+    "solver_seeds": [
+      1101123000,
+      1101123001,
+      1101123002,
+      1101123003
+    ],
+    "source_seeds": [
+      1101101000,
+      1101101001,
+      1101101002,
+      1101101003,
+      1101101004
+    ]
+  },
+  "ladder": {
+    "lengths": {
+      "P1": [
+        24,
+        24,
+        24,
+        5,
+        9,
+        5,
+        20,
+        20,
+        20
+      ],
+      "P2": [
+        48,
+        48,
+        48,
+        10,
+        18,
+        10,
+        40,
+        40,
+        40
+      ],
+      "P4": [
+        96,
+        96,
+        96,
+        20,
+        36,
+        20,
+        80,
+        80,
+        80
+      ]
+    },
+    "order": [
+      "P4",
+      "P2",
+      "P1"
+    ],
+    "stop": "first rung below3/4 or180min",
+    "wrong_crib": "extra-book prefix, no legal re-encrypting witness accepted",
+    "wrong_origin": "origin+1 mod83"
+  },
+  "module_schedule": "all repeated classes, unbounded primitive probes on reduced;4 unresolved repeated classes/full propagation, smallest domain then rotating ties;2048 primitive tasks per hypothesis; unknown retained",
+  "owner_gate_credit": 0,
+  "pilot_pass": "an arm >=2/4 exact or >=98% plus certified ciphertext-equivalence and exact all-nine-body re-encryption",
+  "production_repairs": 0,
+  "qualified_freeze": true,
+  "soundness_note": {
+    "bytes": 3774,
+    "path": "notes/LATENTSUPPORT_20261106.md",
+    "sha256": "a12557a55b1d78a90be4fa5930f1287e04aea79c22f3b3d93459a372038123bf"
+  },
+  "sources": [
+    {
+      "bytes": 6468,
+      "path": "scripts/ls1101_benchmark.py",
+      "sha256": "1cec78971f669f6e8bc0b752f5b01ca3f472ea418842f3c0aac9217033c4c9c1"
+    },
+    {
+      "bytes": 2014,
+      "path": "scripts/ls1101_build.py",
+      "sha256": "f20a17652d66ccece2cf73c4f477acc43f18ef9177856bc9110e4e2cf7c3e5de"
+    },
+    {
+      "bytes": 2465,
+      "path": "scripts/ls1101_calls.py",
+      "sha256": "39381e1e0419364d9d7153d95e7a84bd99a0b467e542bde56eb1c408effc23e0"
+    },
+    {
+      "bytes": 3059,
+      "path": "scripts/ls1101_common.py",
+      "sha256": "238a296267d6a8dcb6da214c4c652a6c9678863bbf807cb7b570e8dd4f7c7fab"
+    },
+    {
+      "bytes": 5457,
+      "path": "scripts/ls1101_controls.py",
+      "sha256": "31ea06dfeebd6bd3c3f718a046144670fd2d91a57ecd3d8cf939c4513bc3ee47"
+    },
+    {
+      "bytes": 22577,
+      "path": "scripts/ls1101_full.cpp",
+      "sha256": "94e5b02381ff38dc3898f636a2802f8a32024d64007d1aa2d083deb02aebe7df"
+    },
+    {
+      "bytes": 2849,
+      "path": "scripts/ls1101_geometry.py",
+      "sha256": "cdfd6f929ca2fc2ef740ec9b63b5a9a82507e9481b505fd38fabd445cb476885"
+    },
+    {
+      "bytes": 5159,
+      "path": "scripts/ls1101_independent.py",
+      "sha256": "73ad65271a24f02bba9111739d0dc2719547b5b455ed754abfdda1bbd9814592"
+    },
+    {
+      "bytes": 5546,
+      "path": "scripts/ls1101_ladder.py",
+      "sha256": "49137e1146cdc74aba5f356a01ca548170055b258da7755079429da2d498d1a9"
+    },
+    {
+      "bytes": 1902,
+      "path": "scripts/ls1101_physical.py",
+      "sha256": "f8d8e6950d58bcf231c522f3419047aa6b01dca2c8863edeac3bce92e99d73df"
+    },
+    {
+      "bytes": 3860,
+      "path": "scripts/ls1101_recount.py",
+      "sha256": "95dfab601524889741bd4e36a98266c44e5169da3b92dee92d7b3180ff166fca"
+    },
+    {
+      "bytes": 1359,
+      "path": "scripts/ls1101_reduced.py",
+      "sha256": "57a852fd2bf7bb7cacddec6bc990901da71ce189c13e53260d007a9c235fb6ad"
+    },
+    {
+      "bytes": 2679,
+      "path": "scripts/ls1101_replay.py",
+      "sha256": "794a6d947b93ea2fbf02a095fe9c8209cfa01d4bd3266d9c8cc33d3dc1cfacf9"
+    },
+    {
+      "bytes": 5870,
+      "path": "scripts/ls1101_run.py",
+      "sha256": "6ca09c65963fe3001dc4ecf282dc72d1e1daa8251615aae878c9dc6d3421250a"
+    },
+    {
+      "bytes": 30120,
+      "path": "scripts/ls1101_solver.cpp",
+      "sha256": "b2095ee92a63d8ea18f4e0d5240afb09233f4caae3b4e97731c524004f589454"
+    },
+    {
+      "bytes": 3580,
+      "path": "scripts/ls1101_stage0.py",
+      "sha256": "9757094f3cc682169c0f6e71cfaa7fd7b6046ae1bfe61f0246fbb3f678900a90"
+    },
+    {
+      "bytes": 5430,
+      "path": "scripts/ls1101_stress.cpp",
+      "sha256": "4b9a397b6b16fe73285662facafc841f749316bcf72bcaf21798e28b64231b6a"
+    },
+    {
+      "bytes": 4155,
+      "path": "scripts/ls1101_stress.py",
+      "sha256": "14ff4281ccf33e0684f7d1e3c9ef11a8ee916d8912369d1c443b80ef574a5060"
+    },
+    {
+      "bytes": 28962,
+      "path": "scripts/ls1101_stress_impl.inc",
+      "sha256": "2c711a85f58cfce61388014927bf0e739417fcfc9ddc1aa88c5f2fe3babd6c65"
+    },
+    {
+      "bytes": 4335,
+      "path": "scripts/ls1101_support.inc",
+      "sha256": "c1aa7da58eb4eced4dd4303edf6b6e90215ba87d65d863821882f2d51046adcb"
+    }
+  ],
+  "utc": "2026-11-06T03:36:41.830236+00:00",
+  "weak_selection": "among calls with support_action_images_removed>0 choose largest max_depth, then fewest deepest_open_latent_classes, then smallest plant, then A; at most one1200s report-only call",
+  "workers": 1
+}

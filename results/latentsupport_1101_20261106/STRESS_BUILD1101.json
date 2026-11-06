@@ -1,0 +1,28 @@
+{
+  "audit_source": {
+    "bytes": 28962,
+    "path": "scripts/ls1101_stress_impl.inc",
+    "sha256": "2c711a85f58cfce61388014927bf0e739417fcfc9ddc1aa88c5f2fe3babd6c65"
+  },
+  "binary": {
+    "bytes": 160872,
+    "path": "generated/ls1101/stress",
+    "sha256": "5b635c9a843f84433cc70131cfa5c16302ca39ef750110c628cd6fe4d9569346"
+  },
+  "commands": [
+    [
+      "clang++",
+      "-O2",
+      "-std=c++17",
+      "/Users/vycdev/code/NoitaEyePuzzle-lane3/scripts/ls1101_stress.cpp",
+      "-o",
+      "/Users/vycdev/code/NoitaEyePuzzle-lane3/generated/ls1101/stress"
+    ]
+  ],
+  "instrumentation": "Only records compressed node -> physical path coordinates; constraint code/module unchanged.",
+  "production_binary": {
+    "bytes": 160312,
+    "path": "generated/ls1101/solver",
+    "sha256": "1fc01269ff25d0c1bcd42e856c42076a11a19335d34b39e3d75f739280200b79"
+  }
+}

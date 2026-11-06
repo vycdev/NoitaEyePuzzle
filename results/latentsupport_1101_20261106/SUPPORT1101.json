@@ -1,0 +1,26 @@
+{
+  "binary": {
+    "bytes": 160312,
+    "path": "generated/ls1101/solver",
+    "sha256": "1fc01269ff25d0c1bcd42e856c42076a11a19335d34b39e3d75f739280200b79"
+  },
+  "classes": "Repeated physical occurrences, all candidate letters per selected class",
+  "completeness": "Necessary propagation relaxation; full-size probes capped2048 primitive tasks and4 repeated classes/visit; no completeness claim.",
+  "cut_off": "same binary LS1101_CUT=0",
+  "module": {
+    "bytes": 4335,
+    "path": "scripts/ls1101_support.inc",
+    "sha256": "c1aa7da58eb4eced4dd4303edf6b6e90215ba87d65d863821882f2d51046adcb"
+  },
+  "prebenchmark_note": {
+    "bytes": 3774,
+    "path": "notes/LATENTSUPPORT_20261106.md",
+    "sha256": "a12557a55b1d78a90be4fa5930f1287e04aea79c22f3b3d93459a372038123bf"
+  },
+  "preserved_prebenchmark_note": {
+    "bytes": 3774,
+    "path": "results/latentsupport_1101_20261106/SUPPORT1101.md",
+    "sha256": "a12557a55b1d78a90be4fa5930f1287e04aea79c22f3b3d93459a372038123bf"
+  },
+  "soundness": "Each legal completion survives its own class-letter hypothesis and hence the union; unknown retained. Shared action/node/reader variables make the checks joint. RX/RY required-role masks are not union-projected."
+}
