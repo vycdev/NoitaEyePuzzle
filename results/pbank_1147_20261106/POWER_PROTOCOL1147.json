@@ -1,0 +1,98 @@
+{
+  "Eye_reads": 0,
+  "bank_model": {
+    "bytes": 9059,
+    "path": "results/pbank_1147_20261106/BANKMODEL1147.json",
+    "sha256": "a4c33e6c992b59dce19374b38ca520685cdac1ad453e6a5e956426c7caf8c739"
+  },
+  "code": [
+    {
+      "bytes": 3884,
+      "path": "scripts/pb1147_common.py",
+      "sha256": "e12cb6096df19b8e795bb838c79870ded96a916f119ec5de426540a07d77c7bd"
+    },
+    {
+      "bytes": 9106,
+      "path": "scripts/pb1147_r0.py",
+      "sha256": "7aa7b62319d79d3d09fcedbfda47a88f0934e88df94e2227398b7c8d235f3dbd"
+    },
+    {
+      "bytes": 7874,
+      "path": "scripts/pb1147_model.py",
+      "sha256": "e99269a416f18790641a8f12ea13394b24680d14fc65bf92c385ffb003d711f7"
+    },
+    {
+      "bytes": 530,
+      "path": "scripts/pb1147_consumer.py",
+      "sha256": "08067e7e19c3557b503db515ccccd68a0627b818e7badf282f2ef106ae403a57"
+    },
+    {
+      "bytes": 5338,
+      "path": "scripts/pb1147_source.py",
+      "sha256": "252e92cc09b1cb42a2160489bb6e6f1246fdee1f51dcec019fdff2880b277692"
+    },
+    {
+      "bytes": 11184,
+      "path": "scripts/pb1147_campaign.py",
+      "sha256": "ddfd924879204f377c996a494427bc6542d0d663124ae077e471805b1e9ab197"
+    },
+    {
+      "bytes": 2410,
+      "path": "scripts/pb1147_nulls.py",
+      "sha256": "4ed40fabb447e9b26b9dcdf41b0a822f0d5f27db88694f17bc6afbc3f47b8285"
+    },
+    {
+      "bytes": 1537,
+      "path": "scripts/pb1147_detector.cpp",
+      "sha256": "ac0a8761056c0123c42ea2e489d60061d13ea8fe45040cb2d6c34e417aa76937"
+    },
+    {
+      "bytes": 1079,
+      "path": "scripts/pb1147_readability.py",
+      "sha256": "135c77a1bc0ca6795aee8ec7773dff50b02f76af9bb6554d8bbb4df62a96d634"
+    }
+  ],
+  "gate_rule": "ForFULL_POWEREDroutesonly,R2first. Fourfreshplants/fourstrictnulls:>=3/4with>=1007correct,everyresiduallegalciphertext-equivalent,andexactreencryption;allnullsUNSAToremptyunreadableA27v3. Anycapfailsgate;failedgatesremainfailed.",
+  "horizon": "Full1027forpilot. Hstar=1027onlyifbothunknownsolverplantcallsSATandatleast2of4strictnullcallsUNSAT. Shortestnullprefixnotrequired;mustbelawdifferentinside1027.",
+  "hosts": [
+    "P_ECHO",
+    "P_PAIR"
+  ],
+  "null_law": "Unchanged1084blockshufflewithalloriginaldetectedspans/borders,first49E1/W1,forkboundaries,histograms,nodoubleslocked;>=30changedcellsandglobalpatternchanged. Exactunknown-bankparent-sourcecyclecontradictionrequiredonplants;lawdiffersinsidetestedhorizon(new1844). Nooutputconditioning.",
+  "owner_rule_sha256": "3057ecfdfd2ef54a85611f1ff2595ef0d7c22d7540e40ec2be8d1c5d196d7984",
+  "power_rule": "FULL_POWERED:2/2plantscorrect>=1007of1027withliterallegalkeyequivalencecertificatesandall4nullsUNSAT. EXCLUSION_POWERED:bothunknownsolverplantsSATandatleast2/4nullsUNSATatHstar1027. OtherwiseWALL. Exactrequiredifprovedunique.",
+  "rung_order": [
+    "R1",
+    "R2"
+  ],
+  "seal": "Pushmodel/source/solver/budget/successprotocolbeforegeneration. Pushallinputhashesbeforestandalonesolver. Pushalloutputsbeforesparategradeopensanswers. Proceduralseparationinoneexecutor,noclaimofOSsecrecyorhumanblinding.",
+  "seeds": {
+    "Eye_parent_nulls": [
+      1147300000,
+      1147300001,
+      1147300002,
+      1147300003
+    ],
+    "gate_nulls": [
+      1147450000,
+      1147450001,
+      1147450002,
+      1147450003
+    ],
+    "gate_plants": [
+      1147400000,
+      1147400001,
+      1147400002,
+      1147400003
+    ],
+    "pilot_nulls": "1147150000+100*hostordinal+10*rungindex+case0..3",
+    "pilot_plants": "1147100000+100*hostordinal+10*rungindex+case0..1"
+  },
+  "selection": "Firstlegalkeywithoutlanguagechoice. Accuracyusesnamedalphabet;bankrelabellingaloneisnotrecovery. Residualcertificatesaretheactualtwolegalfullkeysreencryptingthesamect.",
+  "solver": "ExactCP-SATjointbankanddials;AllDifferentbank,publicletterrankclock. R2B[0]=0exacttranslationgauge. Automaticsearch,oneworker,seed1147,firstlegalkey,noLMscore/cribs/sourcepriorsinsolver.",
+  "solver_seconds": 60,
+  "source": "Exactownedpb1147_sourceverbatimwindowcontract;onekey/bookdraw,first2booksforpilot,last4forgate. Knownfork/mask/copygeometryandnoadjacentemitteddoublesaresourcepriors;noencoderusescopycoordinates.",
+  "standalone_cap_seconds": 75,
+  "status": "FROZEN_BEFORE_FRESH_PLANTS",
+  "stop_rule": "Perhost/rung:stopatfirstsolverWALLorinputgenerationfailure;remainingsealedpacketsareNOT_RUN_FIRST_WALL. No expanded study or ownergateforWALL."
+}
