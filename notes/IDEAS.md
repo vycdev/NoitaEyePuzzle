@@ -1,3 +1,13 @@
+<!-- BEGIN_DAILY_STEP1152 -->
+## Daily summary — November 6, 2026, step 1152
+
+We counted several letter-dependent puzzle models and built an exact search with restricted glyph names.
+The small keyword models pass the counting test, while a much larger eight-swap model does not.
+Exhaustive small examples checked the counting method and search, including two deliberately impossible puzzles.
+Fresh artificial-message testing is next, and the real Eye messages remain unopened at this checkpoint.
+The completed bank and digit-block studies were folded into the shared record.
+<!-- END_DAILY_STEP1152 -->
+
 <!-- BEGIN_DAILY_STEP1149 -->
 ## Daily summary — November 6, 2026, step 1149
 
@@ -25721,3 +25731,55 @@ FAMDIV surveyed 27 cipher class rows, 25 barely touched, and found 12 exact scop
 
 NEXT: Derive opening-boundary constraints and a block-aware public-prose constructor for the frozen two-round Feistel design, using synthetic data only.
 <!-- END_STEP1149 -->
+
+
+<!-- FOLDED_step1147_IDEAS_ROWS.md -->
+# Step1147 PBANK — lane2 pending Tier1 rows
+
+Paid unknown letter banks pass counting, but both hosts hit the frozen first planted-case wall for R1 and R2, so none earned power or a fresh gate. The known-bank replay and frozen Eye horizon results are recorded below; no readable Eye text appeared.
+
+| Idea | Expected observation | Test | Verdict | Numerical line / receipt |
+|---|---|---|---|---|
+| PBANK R1: paid unknown letter bank | Fresh unknown-key recovery or settled strict-null rejection | Joint bank/dial CP-SAT, exhaustive controls, frozen pilot | UNCLEAR | 405.513773 paid bits; Eclasses1027=10^-378.810806; P_ECHO:WALL; P_PAIR:WALL; [report](PBANK_20261106.md) |
+| PBANK R2: paid unknown letter bank | Fresh unknown-key recovery or settled strict-null rejection | Joint bank/dial CP-SAT, exhaustive controls, frozen pilot | UNCLEAR | 477.623707 paid bits; Eclasses1027=10^-359.022631; P_ECHO:WALL; P_PAIR:WALL; [report](PBANK_20261106.md) |
+| PBANK R0 earliest Eye death | Exact Eye prefix compared with frozen random bands | Exact 1143 replay, finite frontier search, 64 iid framed controls/host | UNCLEAR: exact death capped; historical R0 exclusion reproduced | P_ECHO:death=WALL,SAT/UNSAT=(128, 256),random=[51, 149],envelope=[51, 256],NO_EYE_SPECIFIC_CLAIM; P_PAIR:death=WALL,SAT/UNSAT=(128, 256),random=[51, 151],envelope=[51, 256],NO_EYE_SPECIFIC_CLAIM |
+
+NEXT: Test R2 unknown-bank recovery with the dials supplied on fresh synthetic P_ECHO/P_PAIR packets.
+
+
+<!-- FOLDED_step1148_IDEAS_ROWS.md -->
+# Step 1148 FAMDIV2 — lane 3 pending Tier 1 rows
+
+Three literal digit/block puzzle decoders were built and checked against exhaustive reduced controls and full-size planted keys. All frozen Eye routes and sixteen strict parent-null routes are exactly UNSAT; both COUNT-cleared prose pilots are WALL and no readable plaintext or owner gate resulted.
+
+|Class / subclass|Status|Exact result / numbers|
+|---|---|---|
+|QTRIFID125 parent, A27 canonical table,19 periods/6 orientations|NOTHING / scoped REFUTED|All 114 settings UNSAT at 1027; inverse support 119..125; COUNT pass; pilot WALL 0/4; gate unused; iid/conditioned 0/64 each.|
+|QTRIFID125 p=3,all 6 orientations,RESET=FINAL_TABLE|NOTHING / scoped REFUTED|Every free 27-cell table excluded: inverse support 125..125>27. Full mechanical menu COUNT applies only to parent; no individual period power claim.|
+|QTRIFID125 p=4,all 6 orientations,RESET=FINAL_TABLE|NOTHING / scoped REFUTED|Every free 27-cell table excluded: inverse support 119..123>27. Full mechanical menu COUNT applies only to parent; no individual period power claim.|
+|QTRIFID125 p=5,all 6 orientations,RESET=FINAL_TABLE|NOTHING / scoped REFUTED|Every free 27-cell table excluded: inverse support 120..124>27. Full mechanical menu COUNT applies only to parent; no individual period power claim.|
+|QTRIFID125 p=6,all 6 orientations,RESET=FINAL_TABLE|NOTHING / scoped REFUTED|Every free 27-cell table excluded: inverse support 122..123>27. Full mechanical menu COUNT applies only to parent; no individual period power claim.|
+|QTRIFID125 p=7,all 6 orientations,RESET=FINAL_TABLE|NOTHING / scoped REFUTED|Every free 27-cell table excluded: inverse support 121..124>27. Full mechanical menu COUNT applies only to parent; no individual period power claim.|
+|QTRIFID125 p=8,all 6 orientations,RESET=FINAL_TABLE|NOTHING / scoped REFUTED|Every free 27-cell table excluded: inverse support 121..124>27. Full mechanical menu COUNT applies only to parent; no individual period power claim.|
+|QTRIFID125 p=9,all 6 orientations,RESET=FINAL_TABLE|NOTHING / scoped REFUTED|Every free 27-cell table excluded: inverse support 125..125>27. Full mechanical menu COUNT applies only to parent; no individual period power claim.|
+|QTRIFID125 p=10,all 6 orientations,RESET=FINAL_TABLE|NOTHING / scoped REFUTED|Every free 27-cell table excluded: inverse support 119..123>27. Full mechanical menu COUNT applies only to parent; no individual period power claim.|
+|QTRIFID125 p=11,all 6 orientations,RESET=FINAL_TABLE|NOTHING / scoped REFUTED|Every free 27-cell table excluded: inverse support 122..124>27. Full mechanical menu COUNT applies only to parent; no individual period power claim.|
+|QTRIFID125 p=12,all 6 orientations,RESET=FINAL_TABLE|NOTHING / scoped REFUTED|Every free 27-cell table excluded: inverse support 125..125>27. Full mechanical menu COUNT applies only to parent; no individual period power claim.|
+|QTRIFID125 p=13,all 6 orientations,RESET=FINAL_TABLE|NOTHING / scoped REFUTED|Every free 27-cell table excluded: inverse support 120..125>27. Full mechanical menu COUNT applies only to parent; no individual period power claim.|
+|QTRIFID125 p=14,all 6 orientations,RESET=FINAL_TABLE|NOTHING / scoped REFUTED|Every free 27-cell table excluded: inverse support 121..124>27. Full mechanical menu COUNT applies only to parent; no individual period power claim.|
+|QTRIFID125 p=15,all 6 orientations,RESET=FINAL_TABLE|NOTHING / scoped REFUTED|Every free 27-cell table excluded: inverse support 125..125>27. Full mechanical menu COUNT applies only to parent; no individual period power claim.|
+|QTRIFID125 p=16,all 6 orientations,RESET=FINAL_TABLE|NOTHING / scoped REFUTED|Every free 27-cell table excluded: inverse support 122..124>27. Full mechanical menu COUNT applies only to parent; no individual period power claim.|
+|QTRIFID125 p=17,all 6 orientations,RESET=FINAL_TABLE|NOTHING / scoped REFUTED|Every free 27-cell table excluded: inverse support 121..124>27. Full mechanical menu COUNT applies only to parent; no individual period power claim.|
+|QTRIFID125 p=18,all 6 orientations,RESET=FINAL_TABLE|NOTHING / scoped REFUTED|Every free 27-cell table excluded: inverse support 124..125>27. Full mechanical menu COUNT applies only to parent; no individual period power claim.|
+|QTRIFID125 p=19,all 6 orientations,RESET=FINAL_TABLE|NOTHING / scoped REFUTED|Every free 27-cell table excluded: inverse support 120..123>27. Full mechanical menu COUNT applies only to parent; no individual period power claim.|
+|QTRIFID125 p=20,all 6 orientations,RESET=FINAL_TABLE|NOTHING / scoped REFUTED|Every free 27-cell table excluded: inverse support 121..124>27. Full mechanical menu COUNT applies only to parent; no individual period power claim.|
+|QTRIFID125 p=whole-body,all 6 orientations,RESET=FINAL_TABLE|NOTHING / scoped REFUTED|Every free 27-cell table excluded: inverse support 123..125>27. Full mechanical menu COUNT applies only to parent; no individual period power claim.|
+|HILL5 k=2,canonical embedding,RESET=FINAL_TABLE|NOTHING / scoped REFUTED|Eye and 4 parent nulls UNSAT; random 0/64 iid and 0/64 opening-conditioned; COUNT FAIL: E49<=10^-1.854146,pilot stopped; no owner gate.|
+|HILL5 k=3,canonical embedding,RESET=FINAL_TABLE|NOTHING / scoped REFUTED|Eye and 4 parent nulls UNSAT; random 0/64 iid and 0/64 opening-conditioned; COUNT PASS,pilot WALL 0/4; no owner gate.|
+|HILL83 k=2,canonical embedding,RESET=FINAL_TABLE|NOTHING / scoped REFUTED|Eye and 4 parent nulls UNSAT; random 0/64 iid and 0/64 opening-conditioned; COUNT FAIL: E49<=10^-14.795653,pilot stopped; no owner gate.|
+|HILL5 k=1|NOTHING / exact REFUTED|At most 27 printed glyphs for every fixed invertible 3 digit matrix; 83 labels impossible.|
+|FINAL_STATE carry for all three read-only hosts|NOTHING / exact RESET alias|No evolving key/table/matrix, pending block or clock carried; same all-key legality.|
+
+Report: [FAMDIV2_20261106.md](FAMDIV2_20261106.md). Receipts: results/famdiv2_1148_20261106/. These are numeric-model exclusions, not wider-family, statistical-anomaly or plaintext claims.
+
+NEXT: Close all remaining canonical quinary Trifid periods under a fresh all-period freeze using inverse support.

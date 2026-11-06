@@ -1,11 +1,11 @@
 # Noita Eye Messages
 
-**Step 1149: no readable Eye text; the real messages stayed unopened.**
+**Step 1152: counting audit complete; synthetic decoder pilot pending.**
 
-Marathon 97 tested 16 proposals across barely explored cipher families. Fifteen failed their frozen synthetic source tests; the difference code can emit only 53 of the required 83 symbols. Zero designs were admitted, so pilots, recovery gates and Eye runs were skipped. All 6,144 fixed-key encoder checks and 30 source replays passed. A brief worker-overlap incident was stopped and documented.
+Free-naming A4 passes the counting window (E49 = 10^103.561; Eclasses1027 = 10^-373.424). A fixed-frame eight-swap endpoint submodel is PAD_LIKE (10^232.616 surviving classes). The new BLOCK3 naming route passes both existential pattern screens and is frozen for a fresh pilot. No Eye file has been read or hashed in this run.
 
-The shared ledger now includes steps 1143, 1145, 1146 and 1149. These source-test failures leave the broader cipher families open.
+The completed steps 1147 and 1148 are folded into the ledger and map; their scoped exclusions and capped searches retain their original limits.
 
-[Current report](notes/MARATHON97_20261106.md) · [Kill table](results/marathon97_1149_20261106/KILL_TABLE1149.json) · [Ledger](notes/IDEAS.md) · [Research map](research-map.html)
+[Current report](notes/K0COUNT_20261106.md) · [Counts](results/k0count_1152_20261106/COUNT1152.json) · [Ledger](notes/IDEAS.md) · [Research map](research-map.html)
 
-NEXT: Build a block-aware synthetic prose constructor for the frozen two-round Feistel design.
+NEXT: Run the frozen structured-naming A4 pilot before any recovery gate.
