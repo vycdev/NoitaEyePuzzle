@@ -26,18 +26,28 @@ def audit_selection(obj,selection,table):
  return dict(status='PASS',classes=len(vals),all_ranks_agree=True,max_score_error=error)
 def seal_commit(p):return subprocess.check_output(['git','log','--diff-filter=A','--format=%H','-1','--',str(p.relative_to(ROOT))],cwd=ROOT,text=True).strip()
 def recount():
- clock('stage4_recount_before');table=table_load();rows=[];chars=0;ranked_classes=0;checked={}
+ clock('stage4_recount_before');table=table_load();rows=[];chars=0;ranked_classes=0;checked={};projections=[]
  def pins_check(x):
   if isinstance(x,dict):
    if {'path','sha256','bytes'}<=set(x):
     if x['path'] not in checked:
-     p=ROOT/x['path'];assert p.stat().st_size==x['bytes'] and sha(p)==x['sha256'],x['path'];checked[x['path']]=x['sha256']
+     p=ROOT/x['path'];actual=pin(p)
+     if actual['bytes']!=x['bytes'] or actual['sha256']!=x['sha256']:
+      assert x['path'].startswith('generated/m87_1091/inputs/'),x['path']
+      # Historical solve() reused the pre-solve path for its recipe wrapper.
+      # Reconstruct the original sealed ciphertext-only bytes without a write.
+      projected=(json.dumps(dict(ciphertext=read(p)['ciphertext']),sort_keys=True,indent=2,ensure_ascii=False,allow_nan=False)+'\n').encode()
+      assert len(projected)==x['bytes'] and hashlib.sha256(projected).hexdigest()==x['sha256'],x['path']
+      projections.append(dict(original_input_seal=x,current_historical_wrapper=actual,ciphertext_only_projection_exact=True))
+     checked[x['path']]=x['sha256']
     else:assert checked[x['path']]==x['sha256']
    for v in x.values():pins_check(v)
   elif isinstance(x,list):
    for v in x:pins_check(v)
  for p in [R/'RETRO1093.json',R/'AMBIGUITY_SCORES1093.json',*R.glob('*_INPUT_SEAL1093.json'),*R.glob('*_OUTPUT_SEAL1093.json'),*R.glob('*_EYE_CLASS_SEAL1093.json')]:pins_check(read(p))
  for r in read(R/'RETRO1093.json')['rows']:
+  oldcall=next(z['call'] for z in read(OLD/f'{r["recipe"]}_pilot_OUTPUT_SEAL1091.json')['calls'] if z['kind']=='plant' and z['i']==r['case'])
+  assert sha(ROOT/oldcall['input']['path'])==oldcall['input']['sha256'] and oldcall['input']['path']==r['input']['path']
   obj=read(ROOT/r['output']['path']);a=audit_selection(obj,r['selection'],table);ct=read(ROOT/r['input']['path'])['ciphertext'];T=physical(recipe(r['recipe']),ct);chosen=read(ROOT/r['selection']['selected']['path']);ans=read(ROOT/r['answer']['path'])
   for w in chosen['top5']:chars+=replay_witness(recipe(r['recipe']),ct,w,T)
   chars+=replay_witness(recipe(r['recipe']),ct,dict(text=ans['plaintext'],naming=ans['naming']),T)
@@ -73,7 +83,8 @@ def recount():
      ct=read(ROOT/c['call']['input']['path'])['ciphertext'];T=physical(recipe(name),ct)
      for w in read(ROOT/c['selection']['selected']['path'])['top5']:chars+=replay_witness(recipe(name),ct,w,T)
     rows.append(dict(label=c['call']['label'],**a));ranked_classes+=a.get('classes',0)
- write(R/'RECOUNT1093.json',dict(status='PASS',independent_scorer='Separate Python scalar suffix-index implementation from frozen little-endian doubles; no production scorer import.',ranked_classes=ranked_classes,selections_and_empty_calls=len(rows),ambiguity_pairs=15,reencrypted_characters=chars,sealed_file_pins_verified=len(checked),cohorts=cohorts,rows=rows,eye_solver_not_rerun=True))
+ write(R/'HISTORICAL_INPUT_ADAPTER1093.json',dict(status='PASS',rows=projections,reason='1091solve reused each prepared plant path to add recipe and supplied_naming. Currentbytes match the historical output-seal callinput pin; projecting ciphertext-only reconstructs original inputseal bytes exactly. No1091filewrite, cipher change, class change, ranking change or regrade.',first_check_stopped_before_scoring=True))
+ write(R/'RECOUNT1093.json',dict(status='PASS',independent_scorer='Separate Python scalar suffix-index implementation from frozen little-endian doubles; no production scorer import.',ranked_classes=ranked_classes,selections_and_empty_calls=len(rows),ambiguity_pairs=15,reencrypted_characters=chars,sealed_file_pins_verified=len(checked),historical_input_projection_adapter=pin(R/'HISTORICAL_INPUT_ADAPTER1093.json'),cohorts=cohorts,rows=rows,eye_solver_not_rerun=True))
  clock('stage4_recount_complete',ranked_classes=ranked_classes,reencrypted_characters=chars)
 def replay():
  from ws1093_campaign import source_join,make_null,build_detectors
@@ -93,8 +104,9 @@ def replay():
  write(R/'SEED_REPLAY1093.json',dict(status='PASS',new_plants=plants,deterministic_artifact_checks=checks,synthetic_null_certificates_verified=plants,eye_parent_nulls_replayed=eye_nulls,eye_solver_not_rerun=True))
  clock('stage4_seed_replay_complete',new_plants=plants,checks=checks,eye_parent_nulls=eye_nulls)
 def manifest():
+ import importlib.metadata
  files=[pin(p) for p in sorted(G.rglob('*')) if p.is_file() and not any(x in ['tmp','cache'] for x in p.relative_to(G).parts)]
- write(R/'GENERATED_MANIFEST1093.json',dict(files=files,retained_bytes=sum(x['bytes'] for x in files),seeds=read(R/'SELECT_FREEZE1093.json')['gate_seeds'],dependencies=dict(python=sys.version,platform=sys.platform,compiler='clang++ -O3 -std=c++17; detector -dynamiclib',threads=1),synthetic_replay='/Users/vycdev/eyeloop/venv/bin/python -B scripts/ws1093_recount.py replay',selection_recount='/Users/vycdev/eyeloop/venv/bin/python -B scripts/ws1093_recount.py recount',regeneration='Frozen book URLs and normalization in each SOURCE1093; INPUT_SEAL1093 records seeds; prepare uses unchanged source_join, Random(seed+3000) naming and strict null Random(seed+1000). census cap120/classcap65536; SELECTOR1076table and prior1091bulk read-only. Recount/replay do not run another Eye census.',external_readonly_table=pin(ROOT/'generated/fs1076/selector27.bin')))
+ write(R/'GENERATED_MANIFEST1093.json',dict(files=files,retained_bytes=sum(x['bytes'] for x in files),seeds=read(R/'SELECT_FREEZE1093.json')['gate_seeds'],dependencies=dict(python=sys.version,numpy=importlib.metadata.version('numpy'),platform=sys.platform,compiler='clang++ -O3 -std=c++17; detector -dynamiclib',threads=1),synthetic_replay='/Users/vycdev/eyeloop/venv/bin/python -B scripts/ws1093_recount.py replay',selection_recount='/Users/vycdev/eyeloop/venv/bin/python -B scripts/ws1093_recount.py recount',report_table_regeneration='/Users/vycdev/eyeloop/venv/bin/python -B scripts/ws1093_report_adapter.py qualify',regeneration='Frozen book URLs and normalization in each SOURCE1093; INPUT_SEAL1093 records seeds; prepare uses unchanged source_join, Random(seed+3000) naming and strict null Random(seed+1000). census cap120/classcap65536; SELECTOR1076table and prior1091bulk read-only. Recount/replay do not run another Eye census.',external_readonly_table=pin(ROOT/'generated/fs1076/selector27.bin')))
  preserved=[]
  for p in read(R/'PINS1093.json')['files']:
   assert sha(ROOT/p['path'])==p['sha256'],p['path'];preserved.append(p)

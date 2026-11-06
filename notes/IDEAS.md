@@ -1,3 +1,27 @@
+<!-- BEGIN_DAILY_STEP1093 -->
+## Daily summary — November 6, 2026, step 1093
+
+We used a fixed English model to choose among the legal readings of three invented symbol machines.
+It chose the exact planted text in all twelve earlier examples.
+The two machines allowed forward by the plan then faced fresh puzzles and matched scrambled controls.
+The fresh recovery results were WIRELOOP 3 out of four, SCRIM 4 out of four.
+No readable Eye text appeared, and the next task is to test the remaining machine on fresh invented puzzles before applying it to the real puzzle.
+<!-- END_DAILY_STEP1093 -->
+
+<!-- BEGIN_STEP1093 -->
+## Step 1093 — English selection over Marathon 87 free-naming sets
+
+|Date /Tier 1 /ID|Hypothesis, expected observation and test|Verdict and numerical scope|
+|---|---|---|
+|2026-11-06 /Tier 1 /1093-WIRELOOP|Unchanged SELECTOR1076order5English table selects among COMPLETE1091free-naming classes; expect >=1007/1027in3/4. Retro report-only, then fresh disjoint4plant/4strict1084null gate;120s/65536classes, atmost2recipes; same-settings oneEyecensus only after gate.|UNCLEAR; retro planted ranks [1, 1, 1, 1], correct [1027, 1027, 1027, 1027]/1027, classes [32, 16, 2, 6]; fresh gate 3/4, null failures 0; Eye EYE_EMPTY, 0 classes. No readable Eye text or broad family exclusion. [Report](WIRESELECT_20261106.md).|
+|2026-11-06 /Tier 1 /1093-SCRIM|Unchanged SELECTOR1076order5English table selects among COMPLETE1091free-naming classes; expect >=1007/1027in3/4. Retro report-only, then fresh disjoint4plant/4strict1084null gate;120s/65536classes, atmost2recipes; same-settings oneEyecensus only after gate.|UNCLEAR; retro planted ranks [1, 1, 1, 1], correct [1027, 1027, 1027, 1027]/1027, classes [1280, 192, 160, 420]; fresh gate 4/4, null failures 0; Eye EYE_EMPTY, 0 classes. No readable Eye text or broad family exclusion. [Report](WIRESELECT_20261106.md).|
+|2026-11-06 /Tier 1 /1093-RESIST|Unchanged SELECTOR1076order5English table selects among COMPLETE1091free-naming classes; expect >=1007/1027in3/4. Retro report-only, then fresh disjoint4plant/4strict1084null gate;120s/65536classes, atmost2recipes; same-settings oneEyecensus only after gate.|UNCLEAR; retro planted ranks [1, 1, 1, 1], correct [1027, 1027, 1027, 1027]/1027, classes [896, 1152, 384, 1176]; gate DEFERRED_TWO_RECIPE_LIMIT; Eye NOT_AUTHORIZED. No readable Eye text or broad family exclusion. [Report](WIRESELECT_20261106.md).|
+
+All15prior ambiguity pairs favor the plant under the fixed English score; both legal texts still exactly reencrypt. Independent recount: 16005 ranks, 141726 reencrypted characters; 8 seed-replayed fresh plants. RESIST receives no transferred gate credit.
+
+NEXT: Run a fresh disjoint RESIST owner gate with the unchanged English selector, then one Eye census only if that gate passes.
+<!-- END_STEP1093 -->
+
 <!-- BEGIN_DAILY_STEP1091 -->
 ## Daily summary — November 6, 2026, step 1091
 
