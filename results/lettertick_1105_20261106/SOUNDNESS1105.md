@@ -44,3 +44,21 @@ by itself prove the old t=48/49 chart boundary when q differs from t. That premi
 is audited explicitly. Likewise arbitrary natural differing opening bridges can
 change tick counts and destroy later equality; exposed source construction must
 record any conditioning and the 1054 screen must not assume static-clock facts.
+
+## Pre-Eye legality propagation (synthetic timing correction)
+
+The four original CP timing probes, including two legal plants, cap at15seconds.
+Before any Eye access, add the following necessary-domain propagator to the
+legality-only inverter; the full recovery census/price and model are unchanged.
+For each body and current physical glyph domain D, retain a directed edge
+(t,k)->(t+1,k+bit) exactly when some rank with that bit emits a site in D.
+Compute forward reachability from(0,0) and backward reachability from every final
+count. An occurrence supports site x exactly when an edge emitting x lies on a
+complete path. Intersect these supports across its glyph occurrences and repeat.
+Every actual schedule uses such edges throughout, so no legal solution is removed.
+An empty path/domain proves impossibility; a fixed point alone is NOT a joint
+schedule witness. Surviving domains may constrain the exact CP solver only when
+not extracting assumption cores; otherwise independent assumptions retain their
+original meaning. Core minimization can use an empty automaton as a sound UNSAT
+predicate. Its final core is separately reconstructed in Z3, and each deletion
+still needs an actual scalar-checked SAT schedule.
