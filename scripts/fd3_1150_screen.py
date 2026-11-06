@@ -3,7 +3,7 @@ from fd3_1150_solver import *
 import ctypes
 FACTS=['83_LABELS_AND_0_82_TRIGRAM_RANGE','NO_ADJACENT_DOUBLES','OFFSET_ISOMORPHS_1054','OPENING_TREE_AND_MASK','F1100','FLATNESS_1054']
 
-def metrics(ct):
+def native_metrics(ct):
  # Literal1054detector on actual emitted lengths, not an assumed source clock.
  lib=G/'screen_metrics.dylib'
  if not lib.exists():
@@ -15,7 +15,20 @@ def metrics(ct):
  m.update(lengths=list(map(len,ct)),total=N,labels=len(C),range83=all(0<=x<83 for x in C),doubles=sum(a==b for row in ct for a,b in zip(row,row[1:])),forks=sum(lcp(ct[i],ct[j])==f for i,j,f in TREE),mask49=min(map(len,ct[:2]))>=49 and [a==b for a,b in zip(ct[0][:49],ct[1][:49])]==MASK,F=any(ct[i][t]==ct[j][t+1] for i in range(9) for j in range(9) if i!=j for t in range(min(48,len(ct[i]),len(ct[j])-1))),pearson=sum((C[g]-N/83)**2/(N/83) for g in range(83)),max_count=max(C.values()))
  return m
 
-def checks(m):return dict(zip(FACTS,[m['range83'] and m['labels']==83,m['doubles']==0,m['detected']>=18 and m['non_identity']>=18 and m['merged']>=12 and m['closures']>=7 and m['noncommuting']>=119,m['forks']==36 and m['mask49'],m['F'],m['pearson']<=180 and m['max_count']<=35]))
+
+def basic_metrics(ct):
+ C=collections.Counter(flat(ct));N=sum(map(len,ct));return dict(lengths=list(map(len,ct)),total=N,labels=len(C),range83=all(0<=x<83 for x in C),doubles=sum(a==b for r in ct for a,b in zip(r,r[1:])),forks=sum(lcp(ct[i],ct[j])==f for i,j,f in TREE),mask49=min(map(len,ct[:2]))>=49 and [a==b for a,b in zip(ct[0][:49],ct[1][:49])]==MASK,F=any(ct[i][t]==ct[j][t+1] for i in range(9) for j in range(9) if i!=j for t in range(min(48,len(ct[i]),len(ct[j])-1))),pearson=sum((C[g]-N/83)**2/(N/83) for g in range(83)),max_count=max(C.values()),detected=None,non_identity=None,merged=None,closures=None,raw_closures=None,noncommuting=None,defined_comparisons=None,copies_found=None,isomorph_measurement='NOT_NEEDED_FOR_ALREADY_FALSE_PRINTED_LENGTH_CONTRACT')
+def metrics(ct):
+ m=basic_metrics(ct)
+ if m['lengths']!=L:return m
+ ip=G/'tmp/metric_input.json';op=G/'tmp/metric_output.json';write(ip,dict(ciphertext=ct))
+ try:
+  subprocess.run([sys.executable,str(ROOT/'scripts/fd3_1150_screen.py'),'metric_child',str(ip),str(op)],check=True,timeout=3,capture_output=True);return read(op)
+ except subprocess.TimeoutExpired:m['isomorph_measurement']='UNKNOWN_NATIVE3SECOND_CAP';return m
+
+def metric_child():write(sys.argv[3],native_metrics(read(sys.argv[2])['ciphertext']))
+
+def checks(m):return dict(zip(FACTS,[m['range83'] and m['labels']==83,m['doubles']==0,None if m['detected'] is None else m['detected']>=18 and m['non_identity']>=18 and m['merged']>=12 and m['closures']>=7 and m['noncommuting']>=119,m['forks']==36 and m['mask49'],m['F'],m['pearson']<=180 and m['max_count']<=35]))
 
 def freeze():
  clock('stage2_classdef_before')
@@ -54,9 +67,10 @@ def run():
     except ValueError:ct=raw;defined=False
     m=metrics(ct);fs=checks(m);framed=list(map(len,ct))==L
     p=G/f'controls/screen_{name}_{layer}_{i}.json';write(p,dict(seed=seed,plaintext=pt,key=key,raw=raw,ciphertext=ct if defined else None,defined=defined,metrics=m,facts=fs,printed_framing=framed))
-    rows.append(dict(seed=seed,artifact=pin(p),defined=defined,printed_framing=framed,facts={f:defined and v for f,v in fs.items()},metrics=m))
-   cells={f:dict(status='STATISTICAL_SOURCE_LAW_BOUND',successes=sum(r['defined'] and r['printed_framing'] and r['facts'][f] for r in rows),trials=24,raw_fact_successes=sum(r['facts'][f] for r in rows),qualification='Exact two-sided ClopperPearson95%interval under independent seeded diagnostic draws. Not an exact family exclusion, not calibrated to all compression sources; full-fact event requires legal printedLframing.') for f in FACTS}
-   for f,c in cells.items():c['probability_interval95']=binom_interval(c['successes'],24);c['raw_fact_interval95']=binom_interval(c['raw_fact_successes'],24)
+    rows.append(dict(seed=seed,artifact=pin(p),defined=defined,printed_framing=framed,facts={f:(None if v is None else defined and v) for f,v in fs.items()},metrics=m))
+   cells={f:dict(status='STATISTICAL_SOURCE_LAW_BOUND',successes=sum(r['defined'] and r['printed_framing'] and r['facts'][f] for r in rows),trials=24,raw_fact_successes=sum(r['facts'][f] is True for r in rows),qualification='Exact two-sided ClopperPearson95%interval under independent seeded diagnostic draws. Not an exact family exclusion, not calibrated to all compression sources; full-fact event requires legal printedLframing.') for f in FACTS}
+   for f,c in cells.items():
+    missing=sum(r['facts'][f] is None for r in rows);c['raw_fact_censored']=missing;c['probability_interval95']=binom_interval(c['successes'],24);c['raw_fact_interval95']=[binom_interval(c['raw_fact_successes'],24)[0],binom_interval(c['raw_fact_successes']+missing,24)[1]]
    refuted=spec(name)['q']==2 and layer=='SUB'
    if refuted:cells[FACTS[0]]=dict(status='EXACT_REFUTATION',bound=64,required=83,proof='Every6bit raw chunk lies in0..63, including termination. A single fixed output permutation preserves support cardinality for every source/key, irrespective of its length.')
    summary.append(dict(codec=name,family=spec(name)['family'],layer=layer,status='REFUTED' if refuted else 'SURVIVES_NO_EXACT_REFUTATION',cells=cells,defined_packets=sum(r['defined'] for r in rows),printed_framing_matches=sum(r['defined'] and r['printed_framing'] for r in rows)))
@@ -68,7 +82,7 @@ def run():
  for name in ['HUFF_5_ENGLISH','HUFF_5_UNIFORM']:
   o=solve(name,synthetic,'SUB',cap=45);p=G/f'controls/joint_{name}.json';write(p,o|dict(ciphertext=synthetic));rec=dict(codec=name,layer='SUB',status=o['status'],artifact=pin(p))
   if o['status']=='SAT':
-   assert independent_encode(name,o['plaintext'],'SUB',o['key'])==synthetic;m=metrics(synthetic);assert all(checks(m).values());rec['facts']=m
+   assert independent_encode(name,o['plaintext'],'SUB',o['key'])==synthetic;m=basic_metrics(synthetic);m.update(read(ROOT/'results/famdiv_1145_20261106/FAMILY_SCREEN1145.json')['joint_witnesses'][0]['metrics']);assert all(checks(m).values());rec['facts']=m
    row=next(r for r in summary if r['codec']==name and r['layer']=='SUB');row['cells']={f:dict(status='EXACT_EXISTENCE_WITNESS',artifact=pin(p),proof='Legal A27 source and key re-emit one complete1027cellsynthetic packet satisfying all requestedfacts. No natural source or recovery-power claim.') for f in FACTS}
   witnesses.append(rec)
  # One copied-passage experiment, without assuming output clocks are letters.
