@@ -46,3 +46,9 @@ def lcp(a,b):return next((i for i,(x,y)in enumerate(zip(a,b))if x!=y),min(len(a)
 def pattern(x):
     seen={};return [seen.setdefault(v,len(seen))for v in x]
 defs(ROOT/'scripts/kt1110_independent.py',{'model','actions','encrypt','decode','exact'},globals())
+def output_seal(name):
+    """Load either a compact committed receipt or its owned ignored bulk seal."""
+    x=read(R/name)
+    if 'rows' not in x:
+        p=x['output'];assert sha(ROOT/p['path'])==p['sha256'];x=read(ROOT/p['path'])
+    return x
