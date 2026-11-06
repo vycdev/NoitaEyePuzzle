@@ -1,0 +1,5 @@
+# Initial filename discovery scope correction
+
+The first discovery command used `rg --files` with task-name and A27/a27 filename globs over notes, scripts, results and tests, limited to the first160 displayed paths. This filename-only inventory was broader than the standing exact-path rule and listed protected tolerant/A27 result names. It did not open, hash or search any result-file contents, private fixture, answer, raw Eye packet or running-lane scientific content. No broad scratch search occurred.
+
+The task was then narrowed to the explicitly named prior scripts/receipts and task-owned paths. The administrative freshness audit uses top-level Git paths, excludes the protected1066aliases and active1130/1131namespaces before content access, and asserts the allowlist both before batch reads and for each blob. The initial filename inventory supplies no scientific evidence or freshness coverage. Report the filename-scope lapse separately from the unchanged content-access assertions; do not claim that every initial filename discovery was allowlisted.
