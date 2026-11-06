@@ -32,7 +32,7 @@ def main():
  rate=1.5*max(r['per_call_seconds'] for r in per);whole=max(0,min(122,math.floor((3600/rate-122*8000)/(93600-8000))));prefix=[]
  if whole:prefix=[dict(member=m['name'],entries_each=9360) for m in members[:whole]]
  else:
-  fit=min(9360,math.floor((3600/rate-122*8000)/10))
+  fit=max(0,min(9360,math.floor((3600/rate-122*8000)/10)))
   if fit:prefix=[dict(member=members[0]['name'],entries_each=fit)]
  if not prefix:write(R/'WALL1139.json',dict(status='WALL1139',failure='PRICE_WALL: even one paired entry cannot fit60minutes at the measured conservative rate.',Eye_reads=0));checkpoint('stage2 price wall');return
  chosen=sum(p['entries_each'] for p in prefix);extra_null_calls=sum(8*sum(i>=next((p['entries_each'] for p in prefix if p['member']==m['name']),0) for i in indices) for m in members);prefp=G/'price/prefix.json';write(prefp,prefix);remaining=[dict(member=m['name'],start_each=next((p['entries_each'] for p in prefix if p['member']==m['name']),0),stop_each=9360) for m in members];remaining=[r for r in remaining if r['start_each']<r['stop_each']];rest=G/'price/remainder.json';write(rest,remaining)
