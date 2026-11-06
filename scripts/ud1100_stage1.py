@@ -35,7 +35,7 @@ def gate_calls():
 
 def main():
  clock('stage1_before');pushed(R/'PINS1100.json');calls=historical_calls();checks=[];cores=[];mismatches=[]
- # Stratified sample: ten from each parent null index, spread across families.
+ # Uniform sample of40 consumed parent-null member calls; seed fixed before reads.
  nulls=[r for r in calls if r['kind']=='null'];sample=random.Random(1100010000).sample(nulls,40);selected={r['call']['label'] for r in sample}
  for i,row in enumerate(calls):
   c=row['call'];ip=ROOT/c['input']['path'];op=ROOT/c['output']['path'];assert sha(ip)==c['input']['sha256'] and sha(op)==c['output']['sha256'];d=read(ip);m=d['recipe'];ct=d['ciphertext'];T=physical(m,ct);domains=unary(m,ct,T);old=read(op)['initial_domains'];same={str(y):sorted(v) for y,v in domains.items()}==old;empty=any(not v for v in domains.values());ok=same and empty and c['status']=='COMPLETE' and c['classes']==0

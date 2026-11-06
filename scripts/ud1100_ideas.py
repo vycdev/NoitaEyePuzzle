@@ -1,0 +1,21 @@
+"""Three untested next designs with constructive synthetic F witnesses only."""
+from ud1100_common import *
+def main():
+ # Fixed public 3/4 bank, not an Eye-derived bank or fitted naming.
+ gaps=[4 if a in [3,19] else 3 for a in range(27)];B=[sum(gaps[:a]) for a in range(27)];S=lambda t:{(x+t)%83 for x in B}
+ rows=[]
+ # Body4 changes phase after its required shared-opening forks; all one/two
+ # clock increments remain below the minimum bank gap3.
+ rows.append(dict(id='PHASE_AFTER_FORK',rule='Body4 adds one public clock tick from24onward; other bodies retain q=t. Keep E1/W1commonthrough49 and set any other branch switch after its required openingfork.',F_witness=dict(body4clock30_site=(B[0]+31)%83,body2clock31_site=(B[0]+31)%83,source_rank_both=0),proof='At30body4usesB+31, exactly the set body2uses at31. Every within-body tick is1or2; mincyclicgap3 proves no adjacent double for arbitrary source. This does not yet prove all36forks,flatness or copied-tail counts.',decode_test='Freeze a <=256member phase catalogue, then1054scalar facts+exactFadmission+1085transport; independent tiny complete-census oracles and full-key/fault controls; exposedpricepilot; new4plant/4strictnull member-hidden SELECTOR1076 gate>=1007/1027in3/4 plus equivalence and exactreplay before any Eye freeze.',status='IDEA_ONLY_F_ADMISSION_PROVED'))
+ fixed=S(24);x=next(x for x in sorted(S(30)-fixed) if S(31)-fixed-{x});z=min(S(31)-fixed-{x});p=list(range(83));p[x],p[z]=p[z],p[x];assert all(p[v]==v for v in fixed);assert z in {p[v] for v in S(30)}&S(31)
+ rows.append(dict(id='EARLY_FIXED_BOUNDARY_SWAP',rule='At24body4starts a fixed site transposition outside B+24. The chart fixes the entire switch bank; E1/W1keepcommonchartuntil49. Other body switches occur only after their last shared opening fork.',F_witness=dict(switch=24,swapped_sites=[x,z],shared_site=z,body4_rank=B.index((x-30)%83),body2_rank=B.index((z-31)%83)),proof='A transposition sends occupiedxat30tooccupiedzat31inbody2. Both swapped sites lie outside the fixed switch bank. Chart bijectivity preserves disjoint adjacent sets afterswitch; fixingB+24 preserves the switchboundary proof. No full-source/transport/recovery result claimed.',decode_test='Enumerate a small frozen catalogue of early boundary-fixing body charts; require1054facts,UNARY_SCREEN1100admission and1085transport before exact-census controls, pricepilot, fresh4plant/4strictnull full-family SELECTOR1076gate, then oneEyeonlyifauthorized.',status='IDEA_ONLY_F_ADMISSION_PROVED'))
+ # In a source-feedback tick model, update AFTER emitting the current source.
+ # Start both rows with rank1. Only body4 has rank0 at10; all other ranks1.
+ q2=q4=0
+ for t in range(31):q4+=1+int(t==10);q2+=1
+ assert q4==32 and q2==31
+ # At body4time30 its q BEFORE update is31; body2time31 q is31.
+ shared=(B[1]+31)%83
+ rows.append(dict(id='LETTER_TICK',rule='Emit sigma(B[a]+q); then q +=1+[a==0]. Each body resetsq=0. A fixed27rank bank has cyclicminimumgap3. Clock is now source-dependent.',F_witness=dict(source='Rank1at every position except body4rank0at10; before30body4has31ticks, before31body2has31ticks. Both emit rank1 at those positions.',shared_site=shared),proof='Displayed source histories emit F with any sharedbijective naming. Every tick is1or2, so arbitrarysource stillcannotproducewithinbodydoubles. Equalcopiedsourcewindows have the same perletter ticks and thus constant clockdifference inside them. Full openings/83coverage and recovery cost remain untested.',decode_test='First implement and exhaust a reduced exact decoder carrying the source-dependent clock; validate full-size supplied-key inverse/reencryption, all1054facts+Fadmission+1085transport. Only then price an unknownnaming/member search and pass a separately frozen4plant/4strictnull ownergate before Eye.',status='IDEA_ONLY_F_ADMISSION_PROVED'))
+ write(R/'NEW_IDEAS1100.json',dict(rows=rows,ideas=3,no_new_Eye_input=True,no_gate_or_pilot_started=True,recommended='EARLY_FIXED_BOUNDARY_SWAP',scope='Constructive site witnesses only; not sampled natural messages, actual key fits, extra recovery gates, or claims to satisfy every Eye property. General body charts and source-feedback clocks are historical; these are scoped repairs of the diagnosed premise.'))
+if __name__=='__main__':main()
