@@ -1,0 +1,132 @@
+{
+  "Eye_null_seeds": [
+    1141300000,
+    1141300001,
+    1141300002,
+    1141300003
+  ],
+  "calibration": {
+    "bytes": 21995,
+    "path": "results/marathon96_1141_20261106/HORIZON_CALIBRATION1141.json",
+    "sha256": "519e66e33b0a540ff62ce327156d6471eb8dbf23726aa4fc52aa1b858f70c1be"
+  },
+  "call_cap_seconds": 10,
+  "calls": "Exactlyoneparentand4strictEyeparentnullcallsperroute. Gateddesigns1027cells; exclusion-onlydesignsuptofrozenHstar. No rule, bank, key prior, selector, phaseorigin or budget tuning.",
+  "compute_cap_seconds": 2700,
+  "fallback": "SUTURE_FOLDfailedownerrecoverygate, so no decode. It independently satisfiedthepredeclaredEXCLUSION_POWEREDpredicateinthepilot; onlyitsfrozenHstarlegalityisused, under taskotherwiseexacthorizonpermission. No gatecredittransferred.",
+  "framed_packet_sha256": "92163ee334b3dc0d2becc9c2cf2c6b6261235b475ce31744ffa7c3132d64d94f",
+  "freshness": {
+    "bytes": 901,
+    "path": "results/marathon96_1141_20261106/FRESH_HASH_AUDIT1141.json",
+    "sha256": "d6866371453c1a07c6824000a3ff67c4920f026aaff9e5a01bcf5be2c8ed6860"
+  },
+  "gate": {
+    "bytes": 33864,
+    "path": "results/marathon96_1141_20261106/OWNER_GATE1141.json",
+    "sha256": "30cf76aa086b3079c8dd08ea3a6e1783646b5c12f73a9204b74bf25fc2425086"
+  },
+  "owner_rule_sha256": "3057ecfdfd2ef54a85611f1ff2595ef0d7c22d7540e40ec2be8d1c5d196d7984",
+  "parent_rule": "UNSATrequiresindependentall83offsetexhaustionandcheckeddeletion-minimalcore. ExclusionSATisleadonlywithfrozenrandomsurvivalrate; no plaintextscore/readout. GatedSATissealedbeforeA27v3report.",
+  "power": {
+    "bytes": 31631,
+    "path": "results/marathon96_1141_20261106/POWER1141.json",
+    "sha256": "33de2eeb2015c79a4a9de0a934d0c0476931b19aa7db907ffc0cd807bd431745"
+  },
+  "prediction": "Unexamined: whether anylegalkeyexistsforfrozengatedfullpacketorforHstarofexclusionmembers. No Eye glyph payload read or reconstructed before this freeze.",
+  "prior": "All933framingandpublishedcopygeometryknown. Publicphasealignmentafter49andnonlinearbodychartsarestrongmodelassumptions. Exactexclusionappliesonlytothesecomplete83^Pkeyspaces.",
+  "protocol": {
+    "bytes": 5441,
+    "path": "results/marathon96_1141_20261106/POWER_PROTOCOL1141.json",
+    "sha256": "02e5098a7801940b274b48b9a1447d637c554134650dc769bd0203cf874ca118"
+  },
+  "routes": [
+    {
+      "Hstar": 1027,
+      "design": "DENSITY_QUAD",
+      "exclusion_power_predicate": true,
+      "gate_failed_fallback": false,
+      "owner_gate": "GATE_PASS",
+      "pilot_verdict": "FULL_POWERED",
+      "route": "GATED_DECODE"
+    },
+    {
+      "Hstar": 1027,
+      "design": "DENSITY_MIRROR",
+      "exclusion_power_predicate": true,
+      "gate_failed_fallback": false,
+      "owner_gate": "GATE_PASS",
+      "pilot_verdict": "FULL_POWERED",
+      "route": "GATED_DECODE"
+    },
+    {
+      "Hstar": 235,
+      "design": "SUTURE_CUBE",
+      "exclusion_power_predicate": true,
+      "gate_failed_fallback": false,
+      "owner_gate": "NOT_RUN_EXCLUSION_ONLY",
+      "pilot_verdict": "EXCLUSION_POWERED",
+      "route": "EXACT_HORIZON_LEGALITY"
+    },
+    {
+      "Hstar": 1027,
+      "design": "SUTURE_EUCLID",
+      "exclusion_power_predicate": true,
+      "gate_failed_fallback": false,
+      "owner_gate": "GATE_PASS",
+      "pilot_verdict": "FULL_POWERED",
+      "route": "GATED_DECODE"
+    },
+    {
+      "Hstar": 234,
+      "design": "SUTURE_FOLD",
+      "exclusion_power_predicate": true,
+      "gate_failed_fallback": true,
+      "owner_gate": "GATE_FAIL",
+      "pilot_verdict": "FULL_POWERED",
+      "route": "EXACT_HORIZON_LEGALITY"
+    },
+    {
+      "Hstar": 233,
+      "design": "NODE_BEAT",
+      "exclusion_power_predicate": true,
+      "gate_failed_fallback": false,
+      "owner_gate": "NOT_RUN_EXCLUSION_ONLY",
+      "pilot_verdict": "EXCLUSION_POWERED",
+      "route": "EXACT_HORIZON_LEGALITY"
+    }
+  ],
+  "runtime": [
+    {
+      "bytes": 6334,
+      "path": "scripts/m96_1141_models.py",
+      "sha256": "34d4838477bc4365d44628583662ddfe7efd35f984098dd7e7d6ae75dc3327fb"
+    },
+    {
+      "bytes": 653,
+      "path": "scripts/m96_1141_consumer.py",
+      "sha256": "b91dfc91bf7952450ac97babbbc19e9b406c976c8536ed19ee6860d45b7364a5"
+    },
+    {
+      "bytes": 1178,
+      "path": "scripts/m96_1141_nulls.py",
+      "sha256": "d93af0ee1aecc0fdd0ea27a2a71724a8472b51e10082622132740e00fe935055"
+    },
+    {
+      "bytes": 11666,
+      "path": "scripts/m96_1141_eye.py",
+      "sha256": "98873878d3d28ca5c01deeeebf4874ad75e6c76797a46e7939ad118bc9b29b1d"
+    },
+    {
+      "bytes": 1125,
+      "path": "scripts/m96_1141_readability.py",
+      "sha256": "c29e2dd7be3d42b2d7c6e2813a3acf76664f0ba23b80576fb251cdeb6e233df4"
+    },
+    {
+      "bytes": 3888,
+      "path": "scripts/m96_1141_common.py",
+      "sha256": "fd5f59b361dd45a2d31b2a8df4d94765866a3a94e768192b305d1a2fb53b0297"
+    }
+  ],
+  "source": "data/derived/messages.json, once only; rawSHA b91075cf058a619c1278b83fce58ecc104e37f1cc1649cf203ef0e2f767c7a08;933openerstripping.",
+  "status": "FROZEN_BEFORE_SINGLE_EYE_IMPORT"
+}
