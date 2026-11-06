@@ -1,0 +1,49 @@
+{
+  "Eye_input_hashes_reused_from": {
+    "bytes": 2237,
+    "path": "results/lettertick_1105_20261106/EYE_NULL_INPUT_SEAL1105.json",
+    "sha256": "cb5413595508c5a425581bd6b35619c2af92c50ff7e3d998b8d0eaa265094528"
+  },
+  "Eye_input_reopened_or_rehashed_in_Stage6": false,
+  "all_bulk_ignored": true,
+  "bytes": 8351390,
+  "closeout_command": "/Users/vycdev/eyeloop/venv/bin/python -B scripts/lt1105_close.py",
+  "dependencies": {
+    "compiler": "systemclang++",
+    "numpy": "2.5.4",
+    "ortools": "9.15.6755",
+    "python": "3.12.15 (main, Sep 30 2026, 22:04:19) [Clang 21.1.8 ]",
+    "z3": "5.3.2"
+  },
+  "file_count": 103,
+  "future_entry": "scripts/lt1105_job_entry.py --run-frozen-draft creates local directories then verifies and executes the unsubmitted frozen job; it refuses NOT_READY status.",
+  "historical_execution_sequence": "Historical original sequence: stage0;model;controls;legality_controls;stage1;stage2;corecontrols;stage3freeze/run;stages45;close. Absolute task-clock and one-shot guards protect the actual Eye run. See safe_synthetic_regeneration_command for exact input replay.",
+  "parts": [
+    {
+      "bytes": 18903,
+      "path": "results/lettertick_1105_20261106/MANIFEST1105_PART000.json",
+      "sha256": "815997ef7702b815aa2b8b3857bc31582d66bf60fb84edbb3e9e0f7531d33537"
+    }
+  ],
+  "replay_scope": "Synthetic input packets and catalogue regenerate without changing original receipts or resetting a task clock. Four full-size input hashes match exactly. Timed search receipts are historical, not byte-deterministic. The historical execution sequence has absolute-clock and one-shot guards; do not invoke it to repeat Eye access.",
+  "safe_synthetic_regeneration_command": "/Users/vycdev/eyeloop/venv/bin/python -B scripts/lt1105_replay.py --synthetic",
+  "seeds": {
+    "control": 1105010000,
+    "exposed": 1105020000,
+    "eye_null": [
+      1105030000,
+      1105030001,
+      1105030002,
+      1105030003
+    ],
+    "gate": 1105040000,
+    "gate_null": [
+      1105041000,
+      1105041001,
+      1105041002,
+      1105041003
+    ]
+  },
+  "setup_command": "mkdir -p generated/lt1105/{tmp,cache,inputs,outputs,answers,controls,books,longjob} results/lettertick_1105_20261106 notes/pending",
+  "status": "SEALED"
+}

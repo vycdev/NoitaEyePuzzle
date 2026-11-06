@@ -89,6 +89,7 @@ def clean_report(audit):
  lines+=['NEXT: '+nxt];(ROOT/'notes/LETTERTICK_20261106.md').write_text('\n'.join(lines)+'\n')
  summary=f'LETTER_TICK passed exact reduced and supplied-key controls, with 341 of 702 members surviving the fixed synthetic screens. The unknown-naming pilot was PRICE_OVER, and Eye legality remained {e["Eye_open"]} open / {e["Eye_dead"]} dead / {e["Eye_unresolved"]} unresolved, with no readable text or recovery-gate credit.'
  pending=['# Step 1105 Tier 1 handoff','',summary,'','| Hypothesis | Expected observation | Test | Result | Numerical line |','|---|---|---|---|---|',f'| new1695 LETTER_TICK (new1702 merged) repairs static F/F2 obstructions | A complete hidden tick schedule fits unary facts, followed by a fresh recovery gate | Frozen catalogue; exhaustive controls; 1054/F/F2/1085; price; pushed Eye/null legality inversion | {"NOTHING" if e["verdict"]=="EYE_TICK_DEAD" else "UNCLEAR"} | 702 → 341 → 341 → 341; 32 price calls; {p["projected_stage5_seconds"]:.1f}s forecast; Eye {e["Eye_open"]}/{e["Eye_dead"]}/{e["Eye_unresolved"]} OPEN/DEAD/UNRESOLVED; 0 fresh gate attempts |','','Report: [LETTERTICK_20261106.md](../LETTERTICK_20261106.md). Shared ledger/map files were not edited.','']
+ (ROOT/'notes/pending').mkdir(parents=True,exist_ok=True)
  (ROOT/'notes/pending/step1105_IDEAS_ROWS.md').write_text('\n'.join(pending))
 
 
@@ -98,6 +99,11 @@ def main():
  regenerate();joint_rule_witness();queue();audit=packet_audit();e=read(R/'EYE_LEGALITY1105.json');draft=read(R/'REQUEST_DRAFT_1105_READY.json')
  if not e['Eye_open']:draft['not_ready_reason']='No full Eye unary OPEN member was certified within the pushed Stage3call/total budgets.'
  draft['required_ignored_inputs'].append(read(R/'EYE_NULL_INPUT_SEAL1105.json')['parent']);draft['command']=[PY,'-B','scripts/lt1105_job_entry.py','--run-frozen-draft'];write(R/'REQUEST_DRAFT_1105_READY.json',draft);q=read(R/'JOBQUEUE1105.json');q['items'][2]['request']=pin(R/'REQUEST_DRAFT_1105_READY.json')
+ finalize(audit)
+
+
+def finalize(audit):
+ e=read(R/'EYE_LEGALITY1105.json');draft=read(R/'REQUEST_DRAFT_1105_READY.json');draft['execution_pins']=[pin(p) for p in sorted((ROOT/'scripts').glob('lt1105_*.py'))];write(R/'REQUEST_DRAFT_1105_READY.json',draft);q=read(R/'JOBQUEUE1105.json');q['items'][2]['request']=pin(R/'REQUEST_DRAFT_1105_READY.json')
  status=subprocess.run(['/Users/vycdev/eyeloop/longjob_runner.sh','status'],capture_output=True,text=True);write(R/'RUNNER_STATUS_FINAL1105.json',dict(command=['/Users/vycdev/eyeloop/longjob_runner.sh','status'],returncode=status.returncode,stdout=status.stdout,stderr=status.stderr,job_copy_or_results_read=False));q['items'][0].update(state='STATUS_ONLY_NO_COLLECTION',status_receipt=pin(R/'RUNNER_STATUS_FINAL1105.json'));write(R/'JOBQUEUE1105.json',q);clean_report(audit);safe_manifest()
  write(R/'TICK1105.json',dict(model=pin(ROOT/'scripts/lt1105_model.py'),legality_inverter=pin(ROOT/'scripts/lt1105_legality.py'),state=['body','position','integer clock','cumulative hidden ticks','shared physical glyph domains'],initial_soundness=pin(R/'SOUNDNESS1105.md'),proof_lineage=pin(R/'PROOF_LINEAGE1105.json'),controls=pin(R/'CONTROLS1105.json'),frozen_legality=pin(R/'EYE_LEGALITY_FREEZE1105.json'),census_cap_seconds=30,class_cap=65536,Eye_naming_searches=0,Eye_selectors=0,actual_verdict=e['verdict'],compatible_tick_schedule_count=e['family_tick_schedule_count'] if e['family_tick_schedule_count_exact'] else None,actual_Eye_sweeps=0))
  mf=read(R/'GENERATED_MANIFEST1105.json');mf['historical_execution_sequence']=mf.pop('regeneration');mf['setup_command']='mkdir -p generated/lt1105/{tmp,cache,inputs,outputs,answers,controls,books,longjob} results/lettertick_1105_20261106 notes/pending';mf['safe_synthetic_regeneration_command']=PY+' -B scripts/lt1105_replay.py --synthetic';mf['closeout_command']=PY+' -B scripts/lt1105_close.py';mf['replay_scope']='Synthetic input packets and catalogue regenerate without changing original receipts or resetting a task clock. Four full-size input hashes match exactly. Timed search receipts are historical, not byte-deterministic. The historical execution sequence has absolute-clock and one-shot guards; do not invoke it to repeat Eye access.';mf['future_entry']='scripts/lt1105_job_entry.py --run-frozen-draft creates local directories then verifies and executes the unsubmitted frozen job; it refuses NOT_READY status.';write(R/'GENERATED_MANIFEST1105.json',mf)
@@ -106,4 +112,7 @@ def main():
  for p in (ROOT/'scripts').glob('lt1105_*.py'):compile(p.read_text(),str(p),'exec')
  write(R/'FINAL_VALIDATION1105.json',dict(status='PASS',frozen_execution_code_unchanged=checks,receipt_recount=pin(R/'RECOUNT1105.json'),coverage=pin(R/'COVERAGE_AUDIT1105.json'),postfreeze_helper='lt1105_close.py only reads receipts and synthetic rules; not part of the Eye solver; no Eye packet access.',syntax='All owned Python compiles',artifact_check='Run by checkpoint on staged owned files',owner_gate_unchanged=True))
  clock('stage6_complete');checkpoint('stage6 recount exact coverage seed replay joint rule proof manifest queue and lane1 handoff')
-if __name__=='__main__':main()
+if __name__=='__main__':
+ if sys.argv[1:]==['--finalize-receipts']:finalize(packet_audit())
+ elif not sys.argv[1:]:main()
+ else:raise SystemExit('Use no arguments or --finalize-receipts; no Eye replay.')
