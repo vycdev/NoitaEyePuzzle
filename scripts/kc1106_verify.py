@@ -54,6 +54,10 @@ def main():
     clock('stage6_verify_before');calls=[json.loads(s) for s in (G/'calls.jsonl').read_text().splitlines()];chars=witnesses=0;rows=[]
     for c in calls:
         ip=ROOT/c['input']['path'];op=ROOT/c['output']['path']
+        resolved=None
+        if sha(ip)!=c['input']['sha256']:
+            resolved=next(z for z in read(R/'PATH_CORRECTION1106.json')['rows'] if z['logical_input']==c['input'])
+            assert sha(ip)==resolved['restored_frozen_packet']['sha256'];ip=ROOT/resolved['preserved_wrapper']['path']
         assert sha(ip)==c['input']['sha256'] and sha(op)==c['output']['sha256']
         x=read(ip);o=read(op)
         for w in o['witnesses']:chars+=physical(x['ciphertext'],x['model'],w);witnesses+=1
@@ -61,10 +65,10 @@ def main():
             cert=o['certificate'];b=cert['body'];t=cert['offset'];assert x['ciphertext'][b][t]==x['ciphertext'][b][t+1]
             assert all(a!=U[b] for U in x['model']['actions'] for a in x['model']['bank'] for b in x['model']['bank'])
         assert not (o['status']=='UNSAT' and o['last_cp_status'] not in ['INFEASIBLE','EXACT_ADJACENT_RANGE_CERTIFICATE'])
-        rows.append(dict(label=c['label'],status=o['status'],input_hash=True,output_hash=True,witnesses=len(o['witnesses'])))
+        rows.append(dict(label=c['label'],status=o['status'],input_hash=True,output_hash=True,resolved_input=pin(ip) if resolved else None,witnesses=len(o['witnesses'])))
     from kc1106_sources import source_join,make_null,build_detectors
     from kc1106_model import recipe,literal_encode
-    build_detectors();replays=[];nulls=0;control_seeds=[]
+    build_detectors();replays=[];nulls=0;control_seeds=[];failed_source_replays=[]
     for i in range(12):
         x=read(G/f'controls/reduced{i}.json');m=x['model'];rng=random.Random(x['seed']);sig=list(range(m['n']));rng.shuffle(sig);h=[rng.randrange(m['K']) for _ in range(m['A'])]
         text=[[rng.randrange(m['A']) for _ in range(14+b)] for b in range(3)];ct=literal_encode(m,text,sig,h)
@@ -80,6 +84,7 @@ def main():
         seal=R/f'POWER_INPUT_SEAL_K{K}_1106.json'
         if not seal.exists():continue
         sr=read(seal)['rows']
+        for item in sr:assert sha(ROOT/item['input']['path'])==item['input']['sha256']
         for row in sr:
             if row['kind']!='plant':continue
             ans=read(ROOT/row['answer']['path']);seed=ans['seed'];rng=random.Random(seed);h=[rng.randrange(K) for _ in range(27)];sig=list(range(83));random.Random(seed+3000).shuffle(sig)
@@ -89,9 +94,17 @@ def main():
             for nr in [v for v in sr if v['recipe']==row['recipe'] and v['kind']=='null' and v['parent_case']==row['case']]:
                 child,cert=make_null(m,ct,nr['seed'],truth=None);assert child==read(ROOT/nr['input']['path'])['ciphertext'] and canon(cert)==canon(read(ROOT/nr['certificate']['path']));nulls+=1
             replays.append(dict(recipe=row['recipe'],K=K,case=row['case'],seed=seed,exact=True))
-    write(R/'RECOUNT1106.json',dict(status='PASS',calls=len(calls),witnesses=witnesses,characters=chars,call_rows=rows,control_seed_replays=control_seeds,plant_seed_replays=replays,null_seed_replays=nulls,independent='Literal physical83card arrays reconstructed independently of sparse circuit. Every input/output seal checked. UNKNOWN retained. No Eye rerun.'))
+        for failure in read(seal)['source_failures']:
+            if failure['kind']!='plant':continue
+            seed=failure['seed'];rng=random.Random(seed);h=[rng.randrange(K) for _ in range(27)]
+            b=read(R/'SOURCES1106_slot0.json')['books'][failure['case']];corpus=(ROOT/b['normalized']['path']).read_text()
+            try:source_join(recipe(failure['recipe'],K),seed,corpus,h)
+            except RuntimeError as e:assert str(e)==failure['error']
+            else:raise AssertionError('Frozen failed source unexpectedly generated a packet')
+            failed_source_replays.append(dict(**failure,exact=True))
+    write(R/'RECOUNT1106.json',dict(status='PASS',calls=len(calls),witnesses=witnesses,characters=chars,call_rows=rows,control_seed_replays=control_seeds,plant_seed_replays=replays,null_seed_replays=nulls,failed_source_seed_replays=failed_source_replays,independent='Literal physical83card arrays reconstructed independently of sparse circuit. Every input/output seal checked. UNKNOWN retained. No Eye rerun.'))
     clock('stage6_verify_complete',calls=len(calls),witnesses=witnesses,characters=chars,plants=len(replays),nulls=nulls)
 def manifest():
     paths=[p for p in G.rglob('*') if p.is_file() and '/tmp/' not in str(p) and '/cache/' not in str(p)]
-    write(R/'GENERATED_MANIFEST1106.json',dict(files=[pin(p) for p in sorted(paths)],dependencies=dict(python=sys.version,numpy=__import__('numpy').__version__,ortools=__import__('ortools').__version__),regeneration=['/Users/vycdev/eyeloop/venv/bin/python -B scripts/kc1106_controls.py','/Users/vycdev/eyeloop/venv/bin/python -B scripts/kc1106_power.py','/Users/vycdev/eyeloop/venv/bin/python -B scripts/kc1106_verify.py fixed_nulls','/Users/vycdev/eyeloop/venv/bin/python -B scripts/kc1106_verify.py main'],note='Task-owned generated only. Reproduction must use a clean isolated checkout and retain frozen public book and seed descriptors; never overwrite historical artifacts. Logs/time/performance need not byte-reproduce. Scientific source/input artifacts do.'))
+    write(R/'GENERATED_MANIFEST1106.json',dict(files=[pin(p) for p in sorted(paths)],dependencies=dict(python=sys.version,numpy=__import__('numpy').__version__,ortools=__import__('ortools').__version__),local_ignore='/generated/kc1106/ is in this clone .git/info/exclude; configure the same exclusion in an isolated replay checkout before generating bulk.',regeneration_command='/Users/vycdev/eyeloop/venv/bin/python -B scripts/kc1106_regenerate.py',regeneration_receipt=pin(R/'FROZEN_REGENERATION1106.json'),original_execution_commands=['/Users/vycdev/eyeloop/venv/bin/python -B scripts/kc1106_stage0.py','/Users/vycdev/eyeloop/venv/bin/python -B scripts/kc1106_model.py','/Users/vycdev/eyeloop/venv/bin/python -B scripts/kc1106_controls.py','/Users/vycdev/eyeloop/venv/bin/python -B scripts/kc1106_power.py','/Users/vycdev/eyeloop/venv/bin/python -B scripts/kc1106_reconcile.py','/Users/vycdev/eyeloop/venv/bin/python -B scripts/kc1106_verify.py fixed_nulls','/Users/vycdev/eyeloop/venv/bin/python -B scripts/kc1106_verify.py main'],note='Task-owned generated only. Frozen-input regeneration never redraws freshness or runs a solver and writes only generated/kc1106/rebuild. Original execution commands document the completed research, not permission to regrade it. Logs/time/performance and machine-specific binaries are documentary. Every scientific fresh input/answer/null certificate is byte-regenerated.'))
 if __name__=='__main__':globals()[sys.argv[1] if len(sys.argv)>1 else 'main']()
