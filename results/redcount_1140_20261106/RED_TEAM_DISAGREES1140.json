@@ -1,20 +1,12 @@
 {
-  "designs": [
+  "historical_prefix_freeze": {
+    "bytes": 1009,
+    "path": "results/redcount_1140_20261106/REDTEAM_PREFIX_LEADS1140.json",
+    "sha256": "92a25d3dbfe5c1e7e7336162d8231f2c5cf39f523faea75f7c537d97b5ef5c6f"
+  },
+  "quarantined_prefix_only_leads": [
     {
-      "agreement": false,
-      "cells": [
-        66,
-        5,
-        48,
-        62,
-        13,
-        75,
-        29,
-        24,
-        61
-      ],
-      "cls": "DECK",
-      "group": "CORESCREEN2_DECK",
+      "full_chain_survivors": 0,
       "id": "DECK_206f",
       "keys": [
         [
@@ -23,27 +15,22 @@
           77
         ]
       ],
-      "model": 8303,
-      "nodes": 10104,
-      "returned_keys": 1,
-      "seconds": 0.007974292035214603,
-      "status": "RED_TEAM_DISAGREES"
+      "rejecting_facts": [
+        {
+          "all_facts": [
+            4
+          ],
+          "first_fact": 4,
+          "key": [
+            0,
+            74,
+            77
+          ]
+        }
+      ]
     },
     {
-      "agreement": false,
-      "cells": [
-        66,
-        5,
-        48,
-        62,
-        13,
-        75,
-        29,
-        24,
-        61
-      ],
-      "cls": "DECK",
-      "group": "CORESCREEN2_DECK",
+      "full_chain_survivors": 0,
       "id": "DECK_200e",
       "keys": [
         [
@@ -52,12 +39,22 @@
           77
         ]
       ],
-      "model": 8206,
-      "nodes": 10107,
-      "returned_keys": 1,
-      "seconds": 0.00839941605227068,
-      "status": "RED_TEAM_DISAGREES"
+      "rejecting_facts": [
+        {
+          "all_facts": [
+            4
+          ],
+          "first_fact": 4,
+          "key": [
+            0,
+            74,
+            77
+          ]
+        }
+      ]
     }
   ],
-  "report_first": true
+  "re_admitted": [],
+  "reason": "Both prefix-only keys[0,74,77]fail envelopefact4=[5,11,0,6]. Preserve the earlier provisional checkpoints; do not credit them as full-chain disagreements. Conservatively carry both designs into Stage3where the full chain decides them again.",
+  "status": "NO_FULL_CHAIN_DISAGREEMENT"
 }

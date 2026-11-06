@@ -1,0 +1,112 @@
+{
+  "conservative_Stage3_carry": [
+    {
+      "family": "DECK",
+      "id": "DECK_206f",
+      "mask": 8303
+    },
+    {
+      "family": "DECK",
+      "id": "DECK_200e",
+      "mask": 8206
+    }
+  ],
+  "controls": {
+    "bytes": 3748,
+    "path": "results/redcount_1140_20261106/REDTEAM_CONTROLS1140.json",
+    "sha256": "7808548de27350236ab74c8f720777e187c62defc32776571e05b9e731273378"
+  },
+  "details": {
+    "bytes": 162645,
+    "path": "generated/rc1140/redteam_full_chain_rows.jsonl",
+    "sha256": "20755f22542f02f3ed653929e7b9cca053ec75b7f3fa2b973b487d644b643ce7"
+  },
+  "envelope": {
+    "rejecting_facts": {
+      "0": 83,
+      "4": 83
+    },
+    "surviving": 6640,
+    "total": 6806
+  },
+  "fresh_chain_controls": {
+    "bytes": 2448,
+    "path": "results/redcount_1140_20261106/CHAIN_REPAIR_CONTROLS1140.json",
+    "sha256": "e4f6d76912dc5dd981aa2cbfa38bb4c51892ccaaf4fb8768b9c83f430fea6cc1"
+  },
+  "groups": {
+    "CORESCREEN2_DECK": {
+      "agreed": 200,
+      "disagreed": 0,
+      "tested": 200
+    },
+    "CORESCREEN2_FINITE": {
+      "agreed": 200,
+      "disagreed": 0,
+      "tested": 200
+    },
+    "Eye_DEAD_1137": {
+      "agreed": 7,
+      "disagreed": 0,
+      "tested": 7
+    },
+    "Eye_DEAD_DECK": {
+      "agreed": 100,
+      "disagreed": 0,
+      "tested": 100
+    }
+  },
+  "new_Eye_imports": 0,
+  "provisional_leads": [
+    {
+      "full_chain_survivors": 0,
+      "id": "DECK_206f",
+      "keys": [
+        [
+          0,
+          74,
+          77
+        ]
+      ],
+      "rejecting_facts": [
+        {
+          "all_facts": [
+            4
+          ],
+          "first_fact": 4,
+          "key": [
+            0,
+            74,
+            77
+          ]
+        }
+      ]
+    },
+    {
+      "full_chain_survivors": 0,
+      "id": "DECK_200e",
+      "keys": [
+        [
+          0,
+          74,
+          77
+        ]
+      ],
+      "rejecting_facts": [
+        {
+          "all_facts": [
+            4
+          ],
+          "first_fact": 4,
+          "key": [
+            0,
+            74,
+            77
+          ]
+        }
+      ]
+    }
+  ],
+  "re_admitted": [],
+  "status": "AGREES"
+}

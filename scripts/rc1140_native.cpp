@@ -5,6 +5,8 @@
 #include <vector>
 #include <functional>
 #include <cstdint>
+#include <unordered_set>
+#include <string>
 using namespace std;
 int md(int x,int n){x%=n;return x<0?x+n:x;}
 struct State {array<int,83> deck;array<int,27> rot,order;int q=0,b=-1,c=-1,tag=0,w=0,vow=0,ch=0,h=0,v0=0,v1=0,j=0,dir=1,g1=0,g2=0,run=0,sheet=0,align=0;State(){iota(deck.begin(),deck.end(),0);rot.fill(0);iota(order.begin(),order.end(),0);}};
@@ -93,9 +95,13 @@ extern "C" int rc_dfs(int family,int n,int A,const int*act,const int*ct,int H,in
 extern "C" int rc_partial(int kind,int model,int n,int A,int K,const int*acts,const int*sz,const int*ctx,const int*ct,int H,double cap,int*out,int64_t*info){
  auto began=chrono::steady_clock::now();int64_t nodes=0;int count=0;bool capped=false;
  for(int k=0;k<K;k++)for(int u=1;u<n;u++)if(gcd(u,n)==1)for(int v=0;v<n;v++){
-  const int*act=acts+k*(kind==0||kind==1?2:A)*n;State start;if(kind==3)start.q=n-1;
+  const int*act=acts+k*(kind==0||kind==1?2:A)*n;State start;if(kind==3)start.q=n-1;unordered_set<string>failed;
   function<bool(int,State)>visit=[&](int t,State s){nodes++;if((nodes&4095)==0&&chrono::duration<double>(chrono::steady_clock::now()-began).count()>cap){capped=true;return false;}if(t==H)return true;
-   for(int a=0;a<A;a++){int z=site(kind,model,k,s,a,t,n,A,act,sz,ctx);int g=md(u*z+v,n);if(ct[t]>=0&&g!=ct[t])continue;State ns=s;update(kind,model,k,ns,a,z,g,t,n,A,act,sz);if(visit(t+1,ns))return true;if(capped)return false;}return false;};
+   // Plain forward DFS still considers every source letter. Cache only an
+   // already exhausted, byte-identical physical state for this exact key.
+   // FINITE/DECK have no source-history register beyond q/the current deck.
+   string signature;if(kind<2){signature.push_back(char(t));if(kind==0)signature.push_back(char(s.q));else for(int j=0;j<n;j++)signature.push_back(char(s.deck[j]));if(failed.count(signature))return false;}
+   for(int a=0;a<A;a++){int z=site(kind,model,k,s,a,t,n,A,act,sz,ctx);int g=md(u*z+v,n);if(ct[t]>=0&&g!=ct[t])continue;State ns=s;update(kind,model,k,ns,a,z,g,t,n,A,act,sz);if(visit(t+1,ns))return true;if(capped)return false;}if(kind<2)failed.insert(signature);return false;};
   if(visit(0,start)){out[3*count]=k;out[3*count+1]=u;out[3*count+2]=v;count++;}if(capped){info[0]=nodes;info[1]=count;return -1;}
  }info[0]=nodes;info[1]=count;return 0;
 }
@@ -106,9 +112,10 @@ extern "C" int rc_mask(int model,int n,int A,const int*sz,const int*ctx,double c
   int lim=t<24?1:A;for(int a=0;a<lim;a++){int z=site(3,model,0,s,a,t,n,A,&dummy,sz,ctx);for(int b=0;b<lim;b++){int zz=site(3,model,0,r,b,t,n,A,&dummy,sz,ctx);if((z==zz)!=eq)continue;State ns=s,nr=r;update(3,model,0,ns,a,z,z,t,n,A,&dummy,sz);update(3,model,0,nr,b,zz,zz,t,n,A,&dummy,sz);aout[t]=a;bout[t]=b;if(dfs(t+1,ns,nr))return true;if(capped)return false;}}return false;};
  if(dfs(0,x,y)){copy(aout.begin(),aout.end(),out);copy(bout.begin(),bout.end(),out+49);return 1;}return capped?-1:0;
 }
-extern "C" int rc_packet(int model,int n,int A,const int*ctx,const int*charts,const int*lens,int B,const int*ct,int*out,int*textout){
- int count=0,dummy=0;array<int,27>sz{};int total=accumulate(lens,lens+B,0);vector<int>text(total);
+extern "C" int rc_packet(int model,int n,int A,const int*ctx,const int*charts,const int*lens,int B,const int*ct,double cap,int*out,int*textout,int*info){
+ auto began=chrono::steady_clock::now();int tested=0;int count=0,dummy=0;array<int,27>sz{};int total=accumulate(lens,lens+B,0);vector<int>text(total);
  for(int k=0;k<4;k++)for(int u=1;u<n;u++)if(gcd(u,n)==1)for(int v=0;v<n;v++){
+  if((tested&127)==0&&chrono::duration<double>(chrono::steady_clock::now()-began).count()>cap){info[0]=tested;info[1]=count;return -1;}tested++;
   bool good=true;int at=0;for(int body=0;body<B&&good;body++){State s;s.q=n-1;const int*C=charts+(k*B+body)*n;
    for(int t=0;t<lens[body];t++,at++){
     int chosen=-1,raw=-1,phys=-1;for(int a=0;a<A;a++){int z=site(3,model,k,s,a,t,n,A,&dummy,sz.data(),ctx);int p=z;
@@ -118,5 +125,5 @@ extern "C" int rc_packet(int model,int n,int A,const int*ctx,const int*charts,co
     update(3,model,k,s,chosen,model>=16?raw:phys,ct[at],t,n,A,&dummy,sz.data());if(model>=16&&t==48)s.align=md(phys-C[raw],n);
    }
   }if(good){out[3*count]=k;out[3*count+1]=u;out[3*count+2]=v;copy(text.begin(),text.end(),textout+count*total);count++;}
- }return count;
+ }info[0]=tested;info[1]=count;return 0;
 }
