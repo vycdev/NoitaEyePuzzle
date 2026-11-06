@@ -1,0 +1,788 @@
+{
+  "Eye_payload_imports": 0,
+  "Trifid_exact_consequence": "For every key and every block the five digit counts of output exactly equal the counts in the chosen table coordinates of that plaintext block. Unknown injection has no fixed zero minimum. This is tested at each complete reduced key/source pair.",
+  "rows": [
+    {
+      "cells": {
+        "83_OF_125_AND_DIGITS": {
+          "digits": [
+            762,
+            753,
+            712,
+            475,
+            379
+          ],
+          "receipt": {
+            "bytes": 20676,
+            "path": "generated/fv1148/controls/support_QTRIFID125_3.json",
+            "sha256": "d1b17ac4aec933ac5f0216577980f3d836c18ffc1137ab0bacc758c30283f8c2"
+          },
+          "status": "WITNESS"
+        },
+        "F1100": {
+          "receipt": {
+            "bytes": 20572,
+            "path": "generated/fv1148/controls/opening_QTRIFID125_3.json",
+            "sha256": "033ac22c5583c6b2a571d5751a729b137da0cd32d5a6241425d993d7adda9201"
+          },
+          "status": "WITNESS"
+        },
+        "FLATNESS_1054": {
+          "max_count": 17,
+          "pearson": 4.317429406037001,
+          "receipt": {
+            "bytes": 20676,
+            "path": "generated/fv1148/controls/support_QTRIFID125_3.json",
+            "sha256": "d1b17ac4aec933ac5f0216577980f3d836c18ffc1137ab0bacc758c30283f8c2"
+          },
+          "status": "WITNESS"
+        },
+        "NO_ADJACENT_DOUBLES": {
+          "receipt": {
+            "bytes": 20676,
+            "path": "generated/fv1148/controls/support_QTRIFID125_3.json",
+            "sha256": "d1b17ac4aec933ac5f0216577980f3d836c18ffc1137ab0bacc758c30283f8c2"
+          },
+          "status": "WITNESS"
+        },
+        "OFFSET_ISOMORPHS_1054": {
+          "reason": "No full-size class certificate for this joint fact. Reduced census is not lifted to full1054counts.",
+          "status": "UNKNOWN"
+        },
+        "OPENING_TREE_AND_MASK": {
+          "receipt": {
+            "bytes": 20572,
+            "path": "generated/fv1148/controls/opening_QTRIFID125_3.json",
+            "sha256": "033ac22c5583c6b2a571d5751a729b137da0cd32d5a6241425d993d7adda9201"
+          },
+          "status": "WITNESS"
+        }
+      },
+      "k": null,
+      "model": "QTRIFID125",
+      "opening_witness": {
+        "artifact": {
+          "bytes": 20572,
+          "path": "generated/fv1148/controls/opening_QTRIFID125_3.json",
+          "sha256": "033ac22c5583c6b2a571d5751a729b137da0cd32d5a6241425d993d7adda9201"
+        },
+        "facts": {
+          "F": true,
+          "digit_histogram": [
+            362,
+            13,
+            674,
+            1358,
+            674
+          ],
+          "forks": 36,
+          "labels": 17,
+          "mask49": true,
+          "max_count": 334,
+          "no_doubles": true,
+          "pearson": 25288.04089581305,
+          "range83": true
+        },
+        "key_seed": 1148030003,
+        "reencrypts": true,
+        "seconds": 9.85867,
+        "status": "OPTIMAL"
+      },
+      "reduced_instances": [
+        {
+          "A": 2,
+          "SAT": 88,
+          "base": 2,
+          "case": 0,
+          "ciphertext_domain": 256,
+          "dimensions": 2,
+          "disagreements": 0,
+          "key_source_calls": 192,
+          "keys": 12,
+          "orientation": [
+            0,
+            1
+          ],
+          "period": 1,
+          "source_sequences": 16,
+          "verifies": [
+            "Unknown injection iff inverse support<=A",
+            "Block digit multiset preservation",
+            "Inverse and literal output orientation",
+            "RESET=FINAL_TABLE"
+          ]
+        },
+        {
+          "A": 2,
+          "SAT": 400,
+          "base": 2,
+          "case": 1,
+          "ciphertext_domain": 4096,
+          "dimensions": 3,
+          "disagreements": 0,
+          "key_source_calls": 896,
+          "keys": 56,
+          "orientation": [
+            0,
+            1,
+            2
+          ],
+          "period": 2,
+          "source_sequences": 16,
+          "verifies": [
+            "Unknown injection iff inverse support<=A",
+            "Block digit multiset preservation",
+            "Inverse and literal output orientation",
+            "RESET=FINAL_TABLE"
+          ]
+        },
+        {
+          "A": 2,
+          "SAT": 88,
+          "base": 2,
+          "case": 2,
+          "ciphertext_domain": 256,
+          "dimensions": 2,
+          "disagreements": 0,
+          "key_source_calls": 192,
+          "keys": 12,
+          "orientation": [
+            0,
+            1
+          ],
+          "period": 0,
+          "source_sequences": 16,
+          "verifies": [
+            "Unknown injection iff inverse support<=A",
+            "Block digit multiset preservation",
+            "Inverse and literal output orientation",
+            "RESET=FINAL_TABLE"
+          ]
+        },
+        {
+          "A": 2,
+          "SAT": 400,
+          "base": 2,
+          "case": 3,
+          "ciphertext_domain": 4096,
+          "dimensions": 3,
+          "disagreements": 0,
+          "key_source_calls": 896,
+          "keys": 56,
+          "orientation": [
+            2,
+            1,
+            0
+          ],
+          "period": 1,
+          "source_sequences": 16,
+          "verifies": [
+            "Unknown injection iff inverse support<=A",
+            "Block digit multiset preservation",
+            "Inverse and literal output orientation",
+            "RESET=FINAL_TABLE"
+          ]
+        },
+        {
+          "A": 2,
+          "SAT": 88,
+          "base": 2,
+          "case": 4,
+          "ciphertext_domain": 256,
+          "dimensions": 2,
+          "disagreements": 0,
+          "key_source_calls": 192,
+          "keys": 12,
+          "orientation": [
+            1,
+            0
+          ],
+          "period": 2,
+          "source_sequences": 16,
+          "verifies": [
+            "Unknown injection iff inverse support<=A",
+            "Block digit multiset preservation",
+            "Inverse and literal output orientation",
+            "RESET=FINAL_TABLE"
+          ]
+        },
+        {
+          "A": 2,
+          "SAT": 400,
+          "base": 2,
+          "case": 5,
+          "ciphertext_domain": 4096,
+          "dimensions": 3,
+          "disagreements": 0,
+          "key_source_calls": 896,
+          "keys": 56,
+          "orientation": [
+            2,
+            1,
+            0
+          ],
+          "period": 0,
+          "source_sequences": 16,
+          "verifies": [
+            "Unknown injection iff inverse support<=A",
+            "Block digit multiset preservation",
+            "Inverse and literal output orientation",
+            "RESET=FINAL_TABLE"
+          ]
+        }
+      ],
+      "support_witness": {
+        "all_source_blocks": 19683,
+        "artifact": {
+          "bytes": 20676,
+          "path": "generated/fv1148/controls/support_QTRIFID125_3.json",
+          "sha256": "d1b17ac4aec933ac5f0216577980f3d836c18ffc1137ab0bacc758c30283f8c2"
+        },
+        "facts": {
+          "F": true,
+          "digit_histogram": [
+            762,
+            753,
+            712,
+            475,
+            379
+          ],
+          "forks": 0,
+          "labels": 83,
+          "mask49": false,
+          "max_count": 17,
+          "no_doubles": true,
+          "pearson": 4.317429406037001,
+          "range83": true
+        },
+        "reencrypts": true,
+        "status": "WITNESS",
+        "support_blocks": 5159
+      },
+      "verdict": "UNKNOWN"
+    },
+    {
+      "cells": {
+        "83_OF_125_AND_DIGITS": {
+          "digits": [
+            777,
+            736,
+            704,
+            482,
+            382
+          ],
+          "receipt": {
+            "bytes": 20929,
+            "path": "generated/fv1148/controls/support_HILL5_2.json",
+            "sha256": "75bf56e18295ad1956dc82ead213136512d1679c30680812acb1397c3bcde384"
+          },
+          "status": "WITNESS"
+        },
+        "F1100": {
+          "reason": "No full-size class certificate for this joint fact. Reduced census is not lifted to full1054counts.",
+          "status": "UNKNOWN"
+        },
+        "FLATNESS_1054": {
+          "max_count": 17,
+          "pearson": 3.185978578383642,
+          "receipt": {
+            "bytes": 20929,
+            "path": "generated/fv1148/controls/support_HILL5_2.json",
+            "sha256": "75bf56e18295ad1956dc82ead213136512d1679c30680812acb1397c3bcde384"
+          },
+          "status": "WITNESS"
+        },
+        "NO_ADJACENT_DOUBLES": {
+          "receipt": {
+            "bytes": 20929,
+            "path": "generated/fv1148/controls/support_HILL5_2.json",
+            "sha256": "75bf56e18295ad1956dc82ead213136512d1679c30680812acb1397c3bcde384"
+          },
+          "status": "WITNESS"
+        },
+        "OFFSET_ISOMORPHS_1054": {
+          "reason": "No full-size class certificate for this joint fact. Reduced census is not lifted to full1054counts.",
+          "status": "UNKNOWN"
+        },
+        "OPENING_TREE_AND_MASK": {
+          "reason": "No full-size class certificate for this joint fact. Reduced census is not lifted to full1054counts.",
+          "status": "UNKNOWN"
+        }
+      },
+      "k": 2,
+      "model": "HILL5",
+      "opening_witness": {
+        "key_seed": 1148030002,
+        "seconds": 25.049675,
+        "status": "UNKNOWN"
+      },
+      "reduced_instances": [
+        {
+          "A": 6,
+          "SAT": 64,
+          "blocks": 2,
+          "case": 0,
+          "ciphertext_domain": 64,
+          "disagreements": 0,
+          "field": 2,
+          "k": 1,
+          "key_source_calls": 6048,
+          "keys": 168,
+          "n": 3,
+          "scope": "Complete digit-space analogue with every key and source. HILL5 reduces field to2 and letter embedding to0..5 in3digits; HILL83 reduces field to3,A2,two-cell blocks. Not a claim that tiny finite support is a full-size fact witness."
+        },
+        {
+          "A": 6,
+          "SAT": 512,
+          "blocks": 3,
+          "case": 1,
+          "ciphertext_domain": 512,
+          "disagreements": 0,
+          "field": 2,
+          "k": 1,
+          "key_source_calls": 36288,
+          "keys": 168,
+          "n": 3,
+          "scope": "Complete digit-space analogue with every key and source. HILL5 reduces field to2 and letter embedding to0..5 in3digits; HILL83 reduces field to3,A2,two-cell blocks. Not a claim that tiny finite support is a full-size fact witness."
+        },
+        {
+          "A": 6,
+          "SAT": 64,
+          "blocks": 2,
+          "case": 2,
+          "ciphertext_domain": 64,
+          "disagreements": 0,
+          "field": 2,
+          "k": 1,
+          "key_source_calls": 6048,
+          "keys": 168,
+          "n": 3,
+          "scope": "Complete digit-space analogue with every key and source. HILL5 reduces field to2 and letter embedding to0..5 in3digits; HILL83 reduces field to3,A2,two-cell blocks. Not a claim that tiny finite support is a full-size fact witness."
+        },
+        {
+          "A": 6,
+          "SAT": 512,
+          "blocks": 3,
+          "case": 3,
+          "ciphertext_domain": 512,
+          "disagreements": 0,
+          "field": 2,
+          "k": 1,
+          "key_source_calls": 36288,
+          "keys": 168,
+          "n": 3,
+          "scope": "Complete digit-space analogue with every key and source. HILL5 reduces field to2 and letter embedding to0..5 in3digits; HILL83 reduces field to3,A2,two-cell blocks. Not a claim that tiny finite support is a full-size fact witness."
+        },
+        {
+          "A": 6,
+          "SAT": 64,
+          "blocks": 2,
+          "case": 4,
+          "ciphertext_domain": 64,
+          "disagreements": 0,
+          "field": 2,
+          "k": 1,
+          "key_source_calls": 6048,
+          "keys": 168,
+          "n": 3,
+          "scope": "Complete digit-space analogue with every key and source. HILL5 reduces field to2 and letter embedding to0..5 in3digits; HILL83 reduces field to3,A2,two-cell blocks. Not a claim that tiny finite support is a full-size fact witness."
+        },
+        {
+          "A": 6,
+          "SAT": 512,
+          "blocks": 3,
+          "case": 5,
+          "ciphertext_domain": 512,
+          "disagreements": 0,
+          "field": 2,
+          "k": 1,
+          "key_source_calls": 36288,
+          "keys": 168,
+          "n": 3,
+          "scope": "Complete digit-space analogue with every key and source. HILL5 reduces field to2 and letter embedding to0..5 in3digits; HILL83 reduces field to3,A2,two-cell blocks. Not a claim that tiny finite support is a full-size fact witness."
+        }
+      ],
+      "support_witness": {
+        "all_source_blocks": 729,
+        "artifact": {
+          "bytes": 20929,
+          "path": "generated/fv1148/controls/support_HILL5_2.json",
+          "sha256": "75bf56e18295ad1956dc82ead213136512d1679c30680812acb1397c3bcde384"
+        },
+        "facts": {
+          "F": true,
+          "digit_histogram": [
+            777,
+            736,
+            704,
+            482,
+            382
+          ],
+          "forks": 0,
+          "labels": 83,
+          "mask49": false,
+          "max_count": 17,
+          "no_doubles": true,
+          "pearson": 3.185978578383642,
+          "range83": true
+        },
+        "reencrypts": true,
+        "status": "WITNESS",
+        "support_blocks": 317
+      },
+      "verdict": "UNKNOWN"
+    },
+    {
+      "cells": {
+        "83_OF_125_AND_DIGITS": {
+          "digits": [
+            786,
+            738,
+            700,
+            479,
+            378
+          ],
+          "receipt": {
+            "bytes": 21520,
+            "path": "generated/fv1148/controls/support_HILL5_3.json",
+            "sha256": "8052b72c78e35ec477b709ff28786b15e0f3062f541fb8edfb4ac83317ed80a2"
+          },
+          "status": "WITNESS"
+        },
+        "F1100": {
+          "reason": "No full-size class certificate for this joint fact. Reduced census is not lifted to full1054counts.",
+          "status": "UNKNOWN"
+        },
+        "FLATNESS_1054": {
+          "max_count": 18,
+          "pearson": 4.963972736124635,
+          "receipt": {
+            "bytes": 21520,
+            "path": "generated/fv1148/controls/support_HILL5_3.json",
+            "sha256": "8052b72c78e35ec477b709ff28786b15e0f3062f541fb8edfb4ac83317ed80a2"
+          },
+          "status": "WITNESS"
+        },
+        "NO_ADJACENT_DOUBLES": {
+          "receipt": {
+            "bytes": 21520,
+            "path": "generated/fv1148/controls/support_HILL5_3.json",
+            "sha256": "8052b72c78e35ec477b709ff28786b15e0f3062f541fb8edfb4ac83317ed80a2"
+          },
+          "status": "WITNESS"
+        },
+        "OFFSET_ISOMORPHS_1054": {
+          "reason": "No full-size class certificate for this joint fact. Reduced census is not lifted to full1054counts.",
+          "status": "UNKNOWN"
+        },
+        "OPENING_TREE_AND_MASK": {
+          "reason": "No full-size class certificate for this joint fact. Reduced census is not lifted to full1054counts.",
+          "status": "UNKNOWN"
+        }
+      },
+      "k": 3,
+      "model": "HILL5",
+      "opening_witness": {
+        "key_seed": 1148030003,
+        "seconds": 25.023244000000002,
+        "status": "UNKNOWN"
+      },
+      "reduced_instances": [
+        {
+          "A": 6,
+          "SAT": 64,
+          "blocks": 2,
+          "case": 0,
+          "ciphertext_domain": 64,
+          "disagreements": 0,
+          "field": 2,
+          "k": 1,
+          "key_source_calls": 6048,
+          "keys": 168,
+          "n": 3,
+          "scope": "Complete digit-space analogue with every key and source. HILL5 reduces field to2 and letter embedding to0..5 in3digits; HILL83 reduces field to3,A2,two-cell blocks. Not a claim that tiny finite support is a full-size fact witness."
+        },
+        {
+          "A": 6,
+          "SAT": 512,
+          "blocks": 3,
+          "case": 1,
+          "ciphertext_domain": 512,
+          "disagreements": 0,
+          "field": 2,
+          "k": 1,
+          "key_source_calls": 36288,
+          "keys": 168,
+          "n": 3,
+          "scope": "Complete digit-space analogue with every key and source. HILL5 reduces field to2 and letter embedding to0..5 in3digits; HILL83 reduces field to3,A2,two-cell blocks. Not a claim that tiny finite support is a full-size fact witness."
+        },
+        {
+          "A": 6,
+          "SAT": 64,
+          "blocks": 2,
+          "case": 2,
+          "ciphertext_domain": 64,
+          "disagreements": 0,
+          "field": 2,
+          "k": 1,
+          "key_source_calls": 6048,
+          "keys": 168,
+          "n": 3,
+          "scope": "Complete digit-space analogue with every key and source. HILL5 reduces field to2 and letter embedding to0..5 in3digits; HILL83 reduces field to3,A2,two-cell blocks. Not a claim that tiny finite support is a full-size fact witness."
+        },
+        {
+          "A": 6,
+          "SAT": 512,
+          "blocks": 3,
+          "case": 3,
+          "ciphertext_domain": 512,
+          "disagreements": 0,
+          "field": 2,
+          "k": 1,
+          "key_source_calls": 36288,
+          "keys": 168,
+          "n": 3,
+          "scope": "Complete digit-space analogue with every key and source. HILL5 reduces field to2 and letter embedding to0..5 in3digits; HILL83 reduces field to3,A2,two-cell blocks. Not a claim that tiny finite support is a full-size fact witness."
+        },
+        {
+          "A": 6,
+          "SAT": 64,
+          "blocks": 2,
+          "case": 4,
+          "ciphertext_domain": 64,
+          "disagreements": 0,
+          "field": 2,
+          "k": 1,
+          "key_source_calls": 6048,
+          "keys": 168,
+          "n": 3,
+          "scope": "Complete digit-space analogue with every key and source. HILL5 reduces field to2 and letter embedding to0..5 in3digits; HILL83 reduces field to3,A2,two-cell blocks. Not a claim that tiny finite support is a full-size fact witness."
+        },
+        {
+          "A": 6,
+          "SAT": 512,
+          "blocks": 3,
+          "case": 5,
+          "ciphertext_domain": 512,
+          "disagreements": 0,
+          "field": 2,
+          "k": 1,
+          "key_source_calls": 36288,
+          "keys": 168,
+          "n": 3,
+          "scope": "Complete digit-space analogue with every key and source. HILL5 reduces field to2 and letter embedding to0..5 in3digits; HILL83 reduces field to3,A2,two-cell blocks. Not a claim that tiny finite support is a full-size fact witness."
+        }
+      ],
+      "support_witness": {
+        "all_source_blocks": 19683,
+        "artifact": {
+          "bytes": 21520,
+          "path": "generated/fv1148/controls/support_HILL5_3.json",
+          "sha256": "8052b72c78e35ec477b709ff28786b15e0f3062f541fb8edfb4ac83317ed80a2"
+        },
+        "facts": {
+          "F": true,
+          "digit_histogram": [
+            786,
+            738,
+            700,
+            479,
+            378
+          ],
+          "forks": 0,
+          "labels": 83,
+          "mask49": false,
+          "max_count": 18,
+          "no_doubles": true,
+          "pearson": 4.963972736124635,
+          "range83": true
+        },
+        "reencrypts": true,
+        "status": "WITNESS",
+        "support_blocks": 5626
+      },
+      "verdict": "UNKNOWN"
+    },
+    {
+      "cells": {
+        "83_OF_125_AND_DIGITS": {
+          "digits": [
+            780,
+            739,
+            700,
+            478,
+            384
+          ],
+          "receipt": {
+            "bytes": 20565,
+            "path": "generated/fv1148/controls/support_HILL83_2.json",
+            "sha256": "c27c7283b4dfbb6dc6ba8384e02534e91444751df74e07a6e040a5c68927e77e"
+          },
+          "status": "WITNESS"
+        },
+        "F1100": {
+          "reason": "No full-size class certificate for this joint fact. Reduced census is not lifted to full1054counts.",
+          "status": "UNKNOWN"
+        },
+        "FLATNESS_1054": {
+          "max_count": 18,
+          "pearson": 3.994157740993184,
+          "receipt": {
+            "bytes": 20565,
+            "path": "generated/fv1148/controls/support_HILL83_2.json",
+            "sha256": "c27c7283b4dfbb6dc6ba8384e02534e91444751df74e07a6e040a5c68927e77e"
+          },
+          "status": "WITNESS"
+        },
+        "NO_ADJACENT_DOUBLES": {
+          "receipt": {
+            "bytes": 20565,
+            "path": "generated/fv1148/controls/support_HILL83_2.json",
+            "sha256": "c27c7283b4dfbb6dc6ba8384e02534e91444751df74e07a6e040a5c68927e77e"
+          },
+          "status": "WITNESS"
+        },
+        "OFFSET_ISOMORPHS_1054": {
+          "reason": "No full-size class certificate for this joint fact. Reduced census is not lifted to full1054counts.",
+          "status": "UNKNOWN"
+        },
+        "OPENING_TREE_AND_MASK": {
+          "reason": "No full-size class certificate for this joint fact. Reduced census is not lifted to full1054counts.",
+          "status": "UNKNOWN"
+        }
+      },
+      "k": 2,
+      "model": "HILL83",
+      "opening_witness": {
+        "key_seed": 1148030002,
+        "seconds": 25.007174000000003,
+        "status": "UNKNOWN"
+      },
+      "reduced_instances": [
+        {
+          "A": 2,
+          "SAT": 73,
+          "blocks": 2,
+          "case": 0,
+          "ciphertext_domain": 81,
+          "disagreements": 0,
+          "field": 3,
+          "k": 2,
+          "key_source_calls": 768,
+          "keys": 48,
+          "n": 2,
+          "scope": "Complete digit-space analogue with every key and source. HILL5 reduces field to2 and letter embedding to0..5 in3digits; HILL83 reduces field to3,A2,two-cell blocks. Not a claim that tiny finite support is a full-size fact witness."
+        },
+        {
+          "A": 2,
+          "SAT": 489,
+          "blocks": 3,
+          "case": 1,
+          "ciphertext_domain": 729,
+          "disagreements": 0,
+          "field": 3,
+          "k": 2,
+          "key_source_calls": 3072,
+          "keys": 48,
+          "n": 2,
+          "scope": "Complete digit-space analogue with every key and source. HILL5 reduces field to2 and letter embedding to0..5 in3digits; HILL83 reduces field to3,A2,two-cell blocks. Not a claim that tiny finite support is a full-size fact witness."
+        },
+        {
+          "A": 2,
+          "SAT": 73,
+          "blocks": 2,
+          "case": 2,
+          "ciphertext_domain": 81,
+          "disagreements": 0,
+          "field": 3,
+          "k": 2,
+          "key_source_calls": 768,
+          "keys": 48,
+          "n": 2,
+          "scope": "Complete digit-space analogue with every key and source. HILL5 reduces field to2 and letter embedding to0..5 in3digits; HILL83 reduces field to3,A2,two-cell blocks. Not a claim that tiny finite support is a full-size fact witness."
+        },
+        {
+          "A": 2,
+          "SAT": 489,
+          "blocks": 3,
+          "case": 3,
+          "ciphertext_domain": 729,
+          "disagreements": 0,
+          "field": 3,
+          "k": 2,
+          "key_source_calls": 3072,
+          "keys": 48,
+          "n": 2,
+          "scope": "Complete digit-space analogue with every key and source. HILL5 reduces field to2 and letter embedding to0..5 in3digits; HILL83 reduces field to3,A2,two-cell blocks. Not a claim that tiny finite support is a full-size fact witness."
+        },
+        {
+          "A": 2,
+          "SAT": 73,
+          "blocks": 2,
+          "case": 4,
+          "ciphertext_domain": 81,
+          "disagreements": 0,
+          "field": 3,
+          "k": 2,
+          "key_source_calls": 768,
+          "keys": 48,
+          "n": 2,
+          "scope": "Complete digit-space analogue with every key and source. HILL5 reduces field to2 and letter embedding to0..5 in3digits; HILL83 reduces field to3,A2,two-cell blocks. Not a claim that tiny finite support is a full-size fact witness."
+        },
+        {
+          "A": 2,
+          "SAT": 489,
+          "blocks": 3,
+          "case": 5,
+          "ciphertext_domain": 729,
+          "disagreements": 0,
+          "field": 3,
+          "k": 2,
+          "key_source_calls": 3072,
+          "keys": 48,
+          "n": 2,
+          "scope": "Complete digit-space analogue with every key and source. HILL5 reduces field to2 and letter embedding to0..5 in3digits; HILL83 reduces field to3,A2,two-cell blocks. Not a claim that tiny finite support is a full-size fact witness."
+        }
+      ],
+      "support_witness": {
+        "all_source_blocks": 729,
+        "artifact": {
+          "bytes": 20565,
+          "path": "generated/fv1148/controls/support_HILL83_2.json",
+          "sha256": "c27c7283b4dfbb6dc6ba8384e02534e91444751df74e07a6e040a5c68927e77e"
+        },
+        "facts": {
+          "F": true,
+          "digit_histogram": [
+            780,
+            739,
+            700,
+            478,
+            384
+          ],
+          "forks": 0,
+          "labels": 83,
+          "mask49": false,
+          "max_count": 18,
+          "no_doubles": true,
+          "pearson": 3.994157740993184,
+          "range83": true
+        },
+        "reencrypts": true,
+        "status": "WITNESS",
+        "support_blocks": 720
+      },
+      "verdict": "UNKNOWN"
+    },
+    {
+      "bound": 27,
+      "decisive": "k1has no incomplete character block. FixedGL3(F5)mapsA27 to at most27glyphs, less than83.",
+      "k": 1,
+      "model": "HILL5",
+      "verdict": "REFUTED"
+    }
+  ],
+  "scope": "Witnesses for individual facts are distinct synthetic packets, not a jointsource law or plaintext recovery. Uncertified1054offset-count cells stayUNKNOWN, neverADMITTEDorREFUTED.",
+  "status": "COMPLETE_WITH_EXPLICIT_UNKNOWN_CELLS",
+  "transport": "1054partial noncommutation is not universal continuation equivariance; no unjustified affine/global-map exclusion."
+}

@@ -55,6 +55,30 @@ def full_facts(ct):
  xs=flatten(ct);C=collections.Counter(xs);N=len(xs)
  return dict(range83=all(0<=g<83 for g in xs),labels=len(C),no_doubles=all(a!=b for r in ct for a,b in zip(r,r[1:])),pearson=sum((C[g]-N/83)**2/(N/83) for g in range(83)),max_count=max(C.values()),forks=sum(lcp(ct[i],ct[j])==f for i,j,f in TREE),mask49=[a==b for a,b in zip(ct[0][:49],ct[1][:49])]==MASK,F=any(ct[i][t]==ct[j][t+1] for i in range(9) for j in range(9) if i!=j for t in range(48)),digit_histogram=[sum(d==z for g in xs for d in digits(g)) for z in range(5)])
 
+def iso_witness(model,setting,seed):
+ import ctypes
+ rng=random.Random(seed);base=[rng.randrange(27) for _ in range(33)];pt=[[rng.randrange(27) for _ in range(n)] for n in L]
+ if model=='QTRIFID125':
+  table=[value(d) for d in itertools.product(range(3),repeat=3)];index={x:i for i,x in enumerate(table)};perms=list(itertools.permutations(range(3)))
+  names=[[index[value([perms[b%6][d] for d in digits(x)])] for x in table] for b in range(9)]
+  key=dict(table=table)
+ else:
+  names=[]
+  for b in range(9):
+   z=list(range(27));rng.shuffle(z);names.append(z)
+  n=3*setting['k'] if model=='HILL5' else setting['k'];key=dict(matrix=[[int(i==j) for j in range(n)] for i in range(n)])
+ for b in range(9):pt[b][54+3*b:54+3*b+33]=[names[b][x] for x in base]
+ ct=encrypt(model,key,pt,setting);assert ct==independent_encrypt(model,key,pt,setting)
+ lib=G/'metrics.dylib'
+ if not lib.exists():
+  src=ROOT/'scripts/fv1148_metrics.cpp';src.write_text((ROOT/'scripts/m96_1141_metrics.cpp').read_text());subprocess.run(['clang++','-O2','-std=c++17','-dynamiclib',str(src),'-o',str(lib)],check=True)
+ def arr(x):return (ctypes.c_int*len(x))(*x)
+ out=(ctypes.c_int*(8+len(COPIES)))();fn=ctypes.CDLL(str(lib)).cy_metrics;fn.argtypes=[ctypes.c_void_p]*3+[ctypes.c_int,ctypes.c_void_p]
+ assert fn(arr(flatten(ct)),arr(L),arr(sum(map(list,COPIES),[])),len(COPIES),out)==0
+ metrics=dict(zip(['detected','non_identity','merged','closures','raw_closures','noncommuting','defined_comparisons','copies_found'],map(int,out[:8])))
+ p=G/f'controls/iso_{model}_{setting.get("k",3)}.json';write(p,dict(model=model,setting=setting,key=key,plaintext=pt,ciphertext=ct,metrics=metrics))
+ return dict(artifact=pin(p),metrics=metrics,reencrypts=True,scope='Individual full-framing isomorph-count existence witness using a legal special key. Not a joint83-label/flatness/prose witness.')
+
 def support_witness(model,setting,seed):
  """Finite exhaustive block menu; synthetic arbitrary A27, never prose power."""
  k=3 if model=='QTRIFID125' else setting['k'];key=draw_key(model,seed,setting);allowed=[]
@@ -152,7 +176,7 @@ def run():
   toy=[reduced_q(i) if model=='QTRIFID125' else reduced_hill(i,model) for i in range(6)]
   print('CENSUS',model,sum(r['key_source_calls'] for r in toy),flush=True)
   for k in ([2,3] if model=='HILL5' else [2] if model=='HILL83' else [3]):
-   st=dict(period=3,orientation=[0,1,2],k=k,mode='RESET');sup=support_witness(model,st,1148020000+k);op=opening_witness(model,st,1148030000+k)
+   st=dict(period=3,orientation=[0,1,2],k=k,mode='RESET');sup=support_witness(model,st,1148020000+k);op=opening_witness(model,st,1148030000+k);iso=iso_witness(model,st,1148040000+k)
    cells={f:dict(status='UNKNOWN',reason='No full-size class certificate for this joint fact. Reduced census is not lifted to full1054counts.') for f in FACTS}
    if sup['status']=='WITNESS':
     f=sup['facts']
@@ -162,7 +186,9 @@ def run():
    if op.get('reencrypts'):
     f=op['facts'];assert f['forks']==36 and f['mask49'] and f['F'] and f['no_doubles']
     cells['OPENING_TREE_AND_MASK']=dict(status='WITNESS',receipt=op['artifact']);cells['F1100']=dict(status='WITNESS',receipt=op['artifact'])
-   rows.append(dict(model=model,k=k if model!='QTRIFID125' else None,verdict='UNKNOWN',cells=cells,reduced_instances=toy,support_witness=sup,opening_witness=op))
+   im=iso['metrics']
+   if im['non_identity']>=18 and im['detected']>=18 and im['merged']>=12 and im['closures']>=7 and im['noncommuting']>=119:cells['OFFSET_ISOMORPHS_1054']=dict(status='WITNESS',receipt=iso['artifact'],metrics=im)
+   rows.append(dict(model=model,k=k if model!='QTRIFID125' else None,verdict='UNKNOWN',cells=cells,reduced_instances=toy,support_witness=sup,opening_witness=op,isomorph_witness=iso))
  write(R/'EXHAUSTIVE1148.json',dict(status='PASS',instances=18,rows=[dict(model=m,instances=next(r for r in rows if r['model']==m)['reduced_instances']) for m in ['QTRIFID125','HILL5','HILL83']],full_size_lift=False))
  write(R/'FAULTS1148.json',faults())
  rows.append(dict(model='HILL5',k=1,verdict='REFUTED',decisive='A fixed3x3matrix maps27inputranks into at most27printedglyphs;83distinct labels are impossible. Identity tails add only source27ranks already among that same fixed substitution only when the fixed tail is identical; with mixed transformed/body-tail outputs the union can be54, still<83.',bound=54))

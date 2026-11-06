@@ -1,0 +1,79 @@
+{
+  "proved_faults": 6,
+  "rows": [
+    {
+      "invalid_key_rejected": true,
+      "model": "QTRIFID125",
+      "proved_faults": 2,
+      "solver_mutant_rejected": {
+        "A": 1,
+        "correct": "UNSAT",
+        "mutant_accepts": true,
+        "packet": [
+          [
+            0
+          ],
+          [
+            124
+          ]
+        ],
+        "reason": "Common table must cover union across bodies."
+      }
+    },
+    {
+      "invalid_key_rejected": true,
+      "model": "HILL5",
+      "proved_faults": 2,
+      "solver_mutant_rejected": {
+        "correct": {
+          "bad_tails": [
+            [
+              0,
+              2,
+              82
+            ]
+          ],
+          "certificate": "IDENTITY_TAIL_OUTSIDE_A27",
+          "seconds": 2.5833025574684143e-05,
+          "status": "UNSAT"
+        },
+        "mutant": "Omitting final identity-tail membership accepts an illegal plaintext rank82.",
+        "packet": [
+          [
+            0,
+            0,
+            82
+          ]
+        ]
+      }
+    },
+    {
+      "invalid_key_rejected": true,
+      "model": "HILL83",
+      "proved_faults": 2,
+      "solver_mutant_rejected": {
+        "correct": {
+          "bad_tails": [
+            [
+              0,
+              2,
+              82
+            ]
+          ],
+          "certificate": "IDENTITY_TAIL_OUTSIDE_A27",
+          "seconds": 1.2208009138703346e-05,
+          "status": "UNSAT"
+        },
+        "mutant": "Omitting final identity-tail membership accepts an illegal plaintext rank82.",
+        "packet": [
+          [
+            0,
+            0,
+            82
+          ]
+        ]
+      }
+    }
+  ],
+  "status": "PASS"
+}
