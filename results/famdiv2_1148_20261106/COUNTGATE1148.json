@@ -10,7 +10,7 @@
     "path": "scripts/fd1145_count.py",
     "sha256": "f79fbf5f0cd2ca77052cf94ab494f942dd7f998ed75cb19e868b3ad6c305edf7"
   },
-  "qualification": "Certified bounds establish both predicates forQTRIFID125andHILL5k3. HILL5k2stopsasUNRESOLVED, not admitted. HILL83k2failsE49evenunderanupperbound. Bounds are not reported as exact numerical expectations.",
+  "qualification": "Certified bounds admit QTRIFID125andHILL5k3. Exact finite upper bounds prove E49failure forHILL5k2andHILL83k2. No averaged conditional reach or key independence approximation.",
   "rows": [
     {
       "admitted": true,
@@ -359,7 +359,7 @@
       "exact_expectation": "83^-H sum_M |projection_H E_M(A27^1027) intersect{0..82}^H|. At full H the map is injective; for complete blocks this is a product of exact block intersection cardinalities R_M, with shared M summed outside the product. No product of averaged R_M is used.",
       "expected_aliases1027_upper_log10": -475.83868425053834,
       "expected_keys49_lower_log10": -7.0040007759058796,
-      "expected_keys49_upper_log10": 2.5772925099313113,
+      "expected_keys49_upper_log10": -1.854146416665543,
       "horizon_qualification": "64iid packets. COUNT1141numeric fixed_cells is empty, so conditioned replay is byte-identical by definition. Reported horizon is a proved complete-body UNSAT horizon, not the earliest partial-block death. Exact1027SATrates and separately opening-conditioned controls follow inStage5.",
       "horizons": [
         {
@@ -689,6 +689,7 @@
       "naming_bits": 0,
       "paid_mechanical_count": 11064475422000000000000000,
       "paid_naming_count": 1,
+      "prior_loose_E49_upper_log10": 2.5772925099313113,
       "proof1027": "Injective length-preserving blocks plus identity residuals give at most27^1027legal83range packets per matrix. Sum over allGLmatrices.",
       "proof49": {
         "completed_prefix": 50,
@@ -698,8 +699,13 @@
         "unseen_output_cells": 1,
         "upper": "Any key has at most27^hpossible prefixes from its hinputletters. Some may be outside83; ignoring that only raises the upper bound."
       },
-      "reason": "The certified E49 interval straddles1. This is neither a passed gate nor a proved E49failure; exact nonconstant-reach sum is unresolved, and the arm stops.",
-      "status": "UNRESOLVED_E49_STOP"
+      "reason": "Even the exact finite row-pair upper bound is below1.",
+      "status": "COUNTGATE_REJECT_E49_CERTIFIED_ROW_PAIR_SUM",
+      "stronger_count_certificate": {
+        "bytes": 5770,
+        "path": "results/famdiv2_1148_20261106/HILL5_K2_COUNT_CERT1148.json",
+        "sha256": "3031d1e72b0897185e3754d5664ce859e9922976de64ef966c3b5113c6b3ee2b"
+      }
     },
     {
       "admitted": true,
@@ -1391,5 +1397,5 @@
     }
   ],
   "rule": "UnchangedCOUNTGATE1141:E[paidkeys after49]>=1AND E[all-textaliasclassesafter1027]<=1e-6.",
-  "status": "COMPLETE_WITH_UNRESOLVED_K2_INTERVAL"
+  "status": "COMPLETE"
 }
