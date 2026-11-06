@@ -4,6 +4,24 @@ import ctypes, numpy as np
 defs(ROOT/'scripts/rt1065_screen.py',{'independent_detect','frozen_detect','closure','merged','getmaps','commutation'},globals())
 defs(ROOT/'scripts/ct1085_measure.py',{'measures'},globals())
 defs(ROOT/'scripts/m94_1131_source.py',{'offset_order','base_source'},globals())
+_placeholder_source=base_source
+def base_source(corpus,seed):
+    pt,prov=_placeholder_source(corpus,seed)
+    # The historical layout leaves two W1 placeholders equal to E1 until its
+    # cipher-specific bridge constructor runs. Here source preparation is
+    # independent of the cipher: replace both by actual natural windows and
+    # enforce every source fork BEFORE any model or detector is called.
+    for start in [24,32]:
+        for pos in offset_order(len(corpus)-4,seed+113700003+start):
+            word=[ALPH.index(c) for c in corpus[pos:pos+5]]
+            if start==24 and word[0] in [pt[0][24],pt[2][24]]:continue
+            pt[1][start:start+5]=word;prov['windows'].append(dict(body=1,start=start,length=5,offset=pos,bridge=True));break
+        else:raise RuntimeError('SOURCE_FORK_DOMAIN_EMPTY')
+    assert all(lcp(pt[i],pt[j])==f for i,j,f in TREE),'SOURCE_FORK_PRECHECK'
+    assert all(pt[i][s:s+n]==pt[j][t:t+n] for i,s,j,t,n in COPIES),'SOURCE_COPY_PRECHECK'
+    assert all(pt[w['body']][w['start']:w['start']+w['length']]==list(map(ALPH.index,corpus[w['offset']:w['offset']+w['length']])) for w in prov['windows']),'SOURCE_PROSE_PRECHECK'
+    prov['prechecks']=dict(source_forks=36,source_copies=18,all_windows_natural=True)
+    return pt,prov
 def build_detectors():
     for src,name in [('rt1065_native.cpp','independent.dylib'),('m61_core751.cpp','frozen751.dylib')]:
         subprocess.run(['clang++','-O2','-std=c++17','-dynamiclib',str(ROOT/'scripts'/src),'-o',str(G/name)],check=True)
@@ -114,10 +132,10 @@ def screen_round(rows,roundno):
         if not any(r['status']=='SAT' for r in F):rec.update(status='CAPPED_UNARY',killing_screen=None);results.append(rec);continue
         rec['stages'].append('UNARY_SAT');cases=[]
         for case,corpus in enumerate(corpora):
-            seed=1137010000+100*row['index']+case;pt,source=base_source(corpus,seed)
+            seed=1137020000+100*row['index']+case;pt,source=base_source(corpus,seed)
             key=[case%4,1,0];ct=encode(model,key,pt);assert ct==literal(model,key,pt)
             ms,hits=measures(ct,COPIES);checks=inv_checks(ms)
-            path=G/f'answers/development_{model}_{case}.json';write(path,dict(model=model,seed=seed,key=key,plaintext=pt,ciphertext=ct,provenance=source,metrics=ms,hits=hits))
+            path=G/f'answers/development_Q_{model}_{case}.json';write(path,dict(model=model,seed=seed,key=key,plaintext=pt,ciphertext=ct,provenance=source,metrics=ms,hits=hits))
             cases.append(dict(case=case,seed=seed,key=key,metrics=ms,checks=checks,failed=[a for a,b in checks.items() if not b],artifact=pin(path)))
         rec['invariant_cases']=cases
         if any(c['failed'] for c in cases):
@@ -131,7 +149,7 @@ def screen_round(rows,roundno):
         print('ADMISSION',model,rec['status'],rec.get('killing_facts',[]),flush=True)
     return results
 def main():
-    clock('stage2_before');build_detectors();rows=read(R/'PROPOSALS1137.json')['rows'];results=screen_round(rows,1)
+    clock('stage2_before');build_detectors();rows=read(R/'PROPOSALS1137.json')['rows'];results=screen_round(rows,'1Q')
     write(R/'ADMISSION1137.json',dict(rows=results,admitted=[r['id'] for r in results if r['status']=='ADMITTED'],round2_required=all(r['status']=='KILLED_SOURCE_CONTRACT' for r in results),Eye_reads=0))
     clock('stage2_round1_complete');checkpoint('stage2 round1 ordered synthetic admission and exact kernel controls')
 if __name__=='__main__':main()
