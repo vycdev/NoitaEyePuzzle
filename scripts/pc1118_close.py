@@ -1,6 +1,7 @@
 """Independent literal replay, seeded recount and guarded PASSCORE closeout."""
 from pc1118_builder import *
 from pc1118_controls import literal,literal_inverse
+import pc1118_readability as cards
 
 def guards():
  p=read(R/'PILOT1118.json');assert p['status']=='PASSCORE_WALL'
@@ -19,7 +20,7 @@ def scalar_core(pt,h,rule):
  return False
 
 def replay():
- clock('stage6_before');assert read(R/'CONTROLS1118.json')['status']=='PASS';rule=read(R/'CORERULE1118.json')['rule'];members={m['name']:m for m in read(R/'MEMBERS1118.json')};phase_recounts=[];literal_characters=0;source_replays=[];null_replays=[];output_witnesses=0
+ clock('stage6_before');assert read(R/'CONTROLS1118.json')['status']=='PASS';cards.prepare();rule=read(R/'CORERULE1118.json')['rule'];members={m['name']:m for m in read(R/'MEMBERS1118.json')};phase_recounts=[];literal_characters=0;source_replays=[];null_replays=[];output_witnesses=0;readable=[]
  for c in read(R/'CONTROLS1118.json')['full']:
   x=read(ROOT/c['artifact']['path']);assert literal(x['member'],x['plaintext'],x['naming'])==x['ciphertext']and literal_inverse(x['member'],x['ciphertext'],x['naming'])==x['plaintext'];literal_characters+=sum(L)
  for phase in ['calibration','pilot']:
@@ -35,6 +36,7 @@ def replay():
    assert sha(ROOT/row['output']['path'])==row['output']['sha256'];out=read(ROOT/row['output']['path']);assert out['key_count']==row['key_count']==len(out['witnesses'])and out['count_exact']==row['count_exact'];ct=read(ROOT/row['input']['path'])['ciphertext'];hits=independent_detect(ct)
    for w in out['witnesses']:
     assert literal(members[row['member']],w['text'],w['naming'])==ct and literal_inverse(members[row['member']],ct,w['naming'])==w['text'];assert sum(scalar_core(w['text'],h,rule)for h in hits)>=max(1,math.ceil(rule['floor_fraction']*len(hits)));literal_characters+=sum(L);output_witnesses+=1
+    if cards.features(w['text'])['accepted_v3']:readable.append(dict(phase=phase,case=row['case'],kind=row['kind'],output=row['output'],text=[''.join(ABC[a]for a in body)for body in w['text']]))
    recounts.append(out['key_count'])
   assert len(rows)==(252 if phase=='calibration'else 168)
   phase_recounts.append(dict(phase=phase,calls=len(rows),key_count=sum(recounts),complete=sum(r['count_exact']for r in rows),statuses=dict(collections.Counter(r['status']for r in rows))))
@@ -45,18 +47,25 @@ def replay():
    x=read(ROOT/c['answer']['path']);o=read(p)
    for w in o['witnesses']:
     assert literal(x['member'],w['text'],w['naming'])==x['ciphertext']and literal_inverse(x['member'],x['ciphertext'],w['naming'])==w['text'];literal_characters+=sum(L)
- write(R/'VALIDATION1118.json',dict(status='PASS',literal_characters=literal_characters,unknown_search_witnesses=output_witnesses,source_seed_replays=source_replays,null_seed_replays=null_replays,recounts=phase_recounts,reported_keys_all_literal_reencrypted=True,independent_core_predicate=True,Eye_reads=0))
+ timing=read(R/'TIMING1118.json');calcases=read(R/'BUILDER1118_calibration.json')['cases']
+ for row in timing['rows']:
+  assert sha(ROOT/row['output']['path'])==row['output']['sha256'];out=read(ROOT/row['output']['path']);c=calcases[row['case']];ct=read(ROOT/c['input'if row['kind']=='plant'else'null']['path'])['ciphertext'];hits=independent_detect(ct);assert len(out['witnesses'])==row['key_count']
+  for w in out['witnesses']:
+   assert literal(members[row['member']],w['text'],w['naming'])==ct and literal_inverse(members[row['member']],ct,w['naming'])==w['text'];assert sum(scalar_core(w['text'],h,rule)for h in hits)>=max(1,math.ceil(rule['floor_fraction']*len(hits)));literal_characters+=sum(L);output_witnesses+=1
+   if cards.features(w['text'])['accepted_v3']:readable.append(dict(phase='training_timing',case=row['case'],kind=row['kind'],output=row['output'],text=[''.join(ABC[a]for a in body)for body in w['text']]))
+ if readable:write(R/'READABLE_SYNTHETIC1118.json',dict(status='SYNTHETIC_ONLY_NOT_EYE',outputs=readable))
+ write(R/'VALIDATION1118.json',dict(status='PASS',literal_characters=literal_characters,unknown_search_witnesses=output_witnesses,readable_unknown_outputs=len(readable),timing_probe_recounts=len(timing['rows']),source_seed_replays=source_replays,null_seed_replays=null_replays,recounts=phase_recounts,reported_keys_all_literal_reencrypted=True,independent_core_predicate=True,Eye_reads=0))
  manifest=[]
  for p in sorted(G.rglob('*')):
-  if p.is_file():manifest.append(pin(p))
- write(R/'GENERATED_MANIFEST1118.json',dict(root=str(G.relative_to(ROOT)),files=manifest,bytes=sum(x['bytes']for x in manifest),regeneration=['python scripts/pc1118_stage0.py','python scripts/pc1118_builder.py','python scripts/pc1118_experiment.py calibrate','python scripts/pc1118_readability.py','python scripts/pc1118_controls.py','python scripts/pc1118_experiment.py calibration','python scripts/pc1118_timing.py','python scripts/pc1118_experiment.py seal','python scripts/pc1118_experiment.py run','python scripts/pc1118_close.py'],qualification='Network catalogue versions and reserved cohort IDs are pinned in receipts; exact regeneration uses those saved IDs. All bulk, caches and temporary files repository-local. No Eye input in generated tree.',dependencies=dict(python=sys.version,max_workers=2,CP_SAT_workers_per_process=1),seeds=read(R/'RESERVATIONS1118.json')['seeds']))
+  if p.is_file()and p.name!='close.log':manifest.append(pin(p))
+ write(R/'GENERATED_MANIFEST1118.json',dict(root=str(G.relative_to(ROOT)),excluded_live_logs=['generated/pc1118/close.log'],files=manifest,bytes=sum(x['bytes']for x in manifest),regeneration=[PY+' scripts/pc1118_stage0.py',PY+' scripts/pc1118_builder.py',PY+' scripts/pc1118_experiment.py calibrate',PY+' scripts/pc1118_readability.py',PY+' scripts/pc1118_controls.py',PY+' scripts/pc1118_experiment.py calibration',PY+' scripts/pc1118_timing.py',PY+' scripts/pc1118_experiment.py seal',PY+' scripts/pc1118_experiment.py run',PY+' scripts/pc1118_close.py'],qualification='Network catalogue versions and reserved cohort IDs are pinned in receipts; exact regeneration uses those saved IDs. All bulk, caches and temporary files repository-local. No Eye input in generated tree.',dependencies=dict(python=sys.version,max_workers=2,CP_SAT_workers_per_process=1),seeds=read(R/'RESERVATIONS1118.json')['seeds']))
  clock('stage6_validation_complete',literal_characters=literal_characters,plant_replays=len(source_replays),null_replays=len(null_replays));return phase_recounts
 
 def report():
- pilot=read(R/'PILOT1118.json');cal=read(R/'CALIBRATION1118.json');rule=read(R/'CORERULE1118.json');control=read(R/'CONTROLS1118.json');valid=read(R/'VALIDATION1118.json');builder=read(R/'BUILDER1118_calibration.json');pb=read(R/'BUILDER1118_pilot.json');res=read(R/'RESERVATIONS1118.json');r=rule['rule'];a=rule['calibration'];pl=pilot['plants'];nu=pilot['nulls']
+ pilot=read(R/'PILOT1118.json');cal=read(R/'CALIBRATION1118.json');rule=read(R/'CORERULE1118.json');control=read(R/'CONTROLS1118.json');valid=read(R/'VALIDATION1118.json');builder=read(R/'BUILDER1118_calibration.json');pb=read(R/'BUILDER1118_pilot.json');res=read(R/'RESERVATIONS1118.json');timing=read(R/'TIMING1118.json');r=rule['rule'];a=rule['calibration'];pl=pilot['plants'];nu=pilot['nulls'];readability_sentence='No readable unknown-solver text appeared.'if not valid['readable_unknown_outputs']else f"{valid['readable_unknown_outputs']} A27-readable synthetic outputs appeared; exact text is in READABLE_SYNTHETIC1118.json. No actual Eye text was accessed."
  text=f'''# PASSCORE — step 1118, lane 2
 
-**{pilot['status']}**. No readable unknown-solver text appeared. No Eye packet was read or hashed, no Eye census or fresh owner gate ran, and all341 LETTER_TICK members remain unresolved. This fourth LETTER_TICK step walls under its frozen recovery budget; the failure is not a family exclusion.
+**{pilot['status']}**. {readability_sentence} No Eye packet was read or hashed, no Eye census or fresh owner gate ran, and all341 LETTER_TICK members remain unresolved. This fourth LETTER_TICK step walls under its frozen recovery budget; the failure is not a family exclusion.
 
 Start **2026-11-06T09:32:40Z**; limit12,600 measured awake seconds. UTC elapsed is charged conservatively on this nonsleeping Mac. CLOCK1118 records each stage and checkpoint. Numerical work uses at most two processes, one solver/library worker each; scorer preparation completed before the two-worker replay pool. Each stage was checkpointed and pushed. Only owned files and this task's pending handoff were edited.
 
@@ -82,6 +91,8 @@ SOUNDNESS1118 was written before controls. **12/12reducedpackets** match indepen
 
 Calibration unknown search: **{cal['calls']}calls**, true member plus20others for8plants/4strictnulls,6seconds/call. Statuses {cal['status_counts']}; observed keys{cal['key_count']}; allcountsexact={cal['counts_are_exact']}. Counts from capped calls are lower bounds. Seven supplied-key witnesses establish existence even if unknown search emits none.
 
+The baseline calls consumed their budgets before branching. Sixteen additional training-only20second probes compare presolve off with one presolve iteration on the first4plants/4nulls. Results: {timing['stats']}. Frozen pilot mode: **{timing['chosen']}**. Equations and core rule do not change. All12reduced,4supplied and4faultcontrols pass again under that scheduling mode; the unmodified all-cores mutant retains its168verified counts. The pilot's20secondcallbudget replaces the earlier10secondplanning placeholder before any fresh pilot generation. TIMING1118andconfiguredcontrols were pushed first.
+
 ## Sealed pilot and price
 
 Four fresh plants, seeds1118200000–3, and four1084strict nulls, seeds1118250000–3, were sealed and pushed before calls. Each was tested under its hidden true member plus20others,20seconds/call,256keycap,two workers. Solver workers read ciphertext/member/rule only; source answers are held in separate evaluator files. This is procedural source/search separation, not a claim of cryptographic answer isolation. All168outputs were sealed and pushed before answer grading. Selection uses SELECTOR1076 only on complete candidate unions; A27v3 is report-only. Caps receive neither recovery nor silent-null credit.
@@ -99,9 +110,9 @@ The tested core-floor grid improves true-key retention but does not establish se
 
 ## Guards and replay
 
-Stage4: NOTRUN; noFREEZE1118, no Eye read/hash/census, noEye-parentnulls, zeroOPEN/DEAD and341unresolvedmembers. Stage5: NOTRUN; zero freshgatecases, zero gatecredit and zeroEye decodes. The fresh gate-cohort reservation remains unused. No readable solver output or cipher SIGNAL was produced.
+Stage4: NOTRUN; noFREEZE1118, no Eye read/hash/census, noEye-parentnulls, zeroOPEN/DEAD and341unresolvedmembers. Stage5: NOTRUN; zero freshgatecases, zero gatecredit and zeroEye decodes. The fresh gate-cohort reservation remains unused. {readability_sentence} No cipher SIGNAL was produced.
 
-Independent literal replay verifies **{valid['literal_characters']:,}characters**, every reported control/planted/solver/supplied-diagnostic key,12plantseeds and8strictnullseeds. Independent scalar checks confirm null lengths,histograms,openingforks,first49mask,lockedspanborders,no doubles,nonrenaming equality change and at least30changedcells. All420unknown calls and168mutantcounts recount. GENERATED_MANIFEST1118 records bulk hashes,sizes,seeds,dependencies and regeneration commands; all task,temp,cache and bulk writes are repository-local. No helper remains after closeout. No game,save,Steam,login,contact,external research post,global install,other-process intervention,system/power setting or event log was used. Artifact budget and staged whitespace checks pass before delivery. Shared ledgers,README,AGENTS,research map and other pending files were not edited by this task.
+Independent literal replay verifies **{valid['literal_characters']:,}characters**, every reported control/planted/solver/supplied-diagnostic key,12plantseeds and8strictnullseeds. Independent scalar checks confirm null lengths,histograms,openingforks,first49mask,lockedspanborders,no doubles,nonrenaming equality change and at least30changedcells. All420primaryunknowncalls,16trainingprobes and168mutantcounts recount. GENERATED_MANIFEST1118 records bulk hashes,sizes,seeds,dependencies and regeneration commands; all task,temp,cache and bulk writes are repository-local. No helper remains after closeout. No game,save,Steam,login,contact,external research post,global install,other-process intervention,system/power setting or event log was used. Artifact budget and staged whitespace checks pass before delivery. Shared ledgers,README,AGENTS,research map and other pending files were not edited by this task.
 
 NEXT: Measure whether supplied passage offsets and core choices make the retained LETTER_TICK plant keys easy to recover, before another unknown-core recovery attempt.
 '''
@@ -115,7 +126,7 @@ PASSCORE built8calibration and4pilot packets matching all36Eye opening forks and
 |1|BUILDER1118 reusable gate-cohort builder with disclosed natural-prose joins|Ciphertext-only lengths,no doubles,36forks,first49mask; report detector ranges separately|UNCLEAR: framing works; source and detected-span priors conditional|{builder['qualified']}/8calibration,{pb['qualified']}/4pilot qualify; Eye18spans25–34; counts/ranges in BUILDER receipts|
 |1|PASSCORE optional passage-core hypotheses for341LETTER_TICK members|Trim<=4eachend,min24,onebreak,ceil55%floor; exactCP+SELECTOR1076; fresh4plant/4strictnull pilot|UNCLEAR/{pilot['status']}; no family exclusion or recovery-gate credit|7/8trainingkeysretained;12exhaustive+4supplied+4faultcontrols;168historicalcounts; pilot{sum(p['success']for p in pl)}/4recovery,{sum(n['success']for n in nu)}/4nullsuccess; statuses{pilot['status_counts']}|
 
-No readable unknown-solver text; zeroEye reads/calls/deaths,341unresolved. Report:notes/PASSCORE_20261106.md; receipts:results/passcore_1118_20261106/; bulk:generated/pc1118/.
+{readability_sentence} ZeroEye reads/calls/deaths,341unresolved. Report:notes/PASSCORE_20261106.md; receipts:results/passcore_1118_20261106/; bulk:generated/pc1118/.
 
 NEXT: Measure whether supplied passage offsets and core choices make the retained LETTER_TICK plant keys easy to recover, before another unknown-core recovery attempt.
 ''')
