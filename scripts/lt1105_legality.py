@@ -66,8 +66,15 @@ def check_schedule(m,ct,schedule,facts=None):
    q+=1+bit
  return domains
 
-def invert(m,ct,cap=10,facts=None,core=False,injective=False):
- start=time.monotonic();model,pos,bits,counts,guards=build(m,ct,facts,assumptions=core,injective=injective);s=solver(max(.01,cap-(time.monotonic()-start)));st=s.solve(model);status=s.status_name(st)
+def invert(m,ct,cap=10,facts=None,core=False,injective=False,hint=None):
+ start=time.monotonic();model,pos,bits,counts,guards=build(m,ct,facts,assumptions=core,injective=injective)
+ if hint is not None:
+  for b,row in enumerate(hint.get('schedule',[])):
+   for t,v in enumerate(row):
+    if t<len(bits[b]):model.add_hint(bits[b][t],v)
+  for y,domain in hint.get('domains',{}).items():
+   if int(y) in pos and domain:model.add_hint(pos[int(y)],min(domain))
+ s=solver(max(.01,cap-(time.monotonic()-start)));st=s.solve(model);status=s.status_name(st)
  out=dict(status='DEAD' if st==cp_model.INFEASIBLE else 'OPEN' if st in [cp_model.OPTIMAL,cp_model.FEASIBLE] else 'UNRESOLVED',solver_status=status,seconds=time.monotonic()-start,branches=s.num_branches,conflicts=s.num_conflicts,unary_only=not injective)
  if out['status']=='OPEN':
   schedule=[[s.value(z) for z in row] for row in bits];dd=check_schedule(m,ct,schedule,facts);assert all(dd.values());out.update(schedule=schedule,domains={str(y):sorted(v) for y,v in dd.items()})
