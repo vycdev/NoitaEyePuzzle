@@ -11,15 +11,15 @@ Next, the agent should make the search learn more useful rules from failed guess
 <!-- BEGIN_STEP1119 -->
 ## Step 1119 — Incremental shared-map search and exact windows
 
-| Date / Tier1 / ID | Hypothesis, expected observation and test | Result and scope |
+| Date / Tier 1 / ID | Hypothesis, expected observation and test | Result and scope |
 |---|---|---|
-|2026-11-06 / Tier1 /1119-CONTROL|A reversible dependency queue and explained nogoods preserve every shared-map puzzle key.|PASS:12 exact exhaustive key sets and learning-off node counts;12 exact windows;16 inherited complete sets;4 supplied-key plants;4 independently proved faults. [Report](KSHARE2_20261106.md).|
-|2026-11-06 / Tier1 /1119-ENGINEERING|Avoid full circuit copies and reuse conflicts on all48 formerly capped calls at30 seconds.|0/48 complete; median per-node speedup1.223 x;730973 nogoods/0 hits. Exposed diagnostics only.|
-|2026-11-06 / Tier1 /1119-SOURCE|Fresh reserved natural-prose fragments with disclosed joins match the49 mask and reset framing.|4/4 mask-qualified joined parents;36 forks/no doubles/lengths; strict 1084 nulls.8 trial members/case in each arm are not new source draws;256 outputs sealed before answers.|
-|2026-11-06 / Tier1 /1119-K|Count full common-map keys and retain all four hidden planted keys;reject>=3/4 nulls per member.|UNCLEAR / KSHARE2_WALL:POWERED_K=False;54/64 capped;true complete retained0/4. Caps UNKNOWN.|
-|2026-11-06 / Tier1 /1119-W|Exact all-body prefixes at24/49/98 must retain true plants and kill>=3/4 nulls on>=4 members.|Smallest poweredW=None; power/pricing receipts retain SAT/EMPTY/CAPPED separately. Window SAT is not a full key.|
-|2026-11-06 / Tier1 /1119-EYE-GATE|Only a powered/priced pilot releases Eye census; only fresh owner-gate pass releases one decode.|Conditional skip:zero Eye reads/hashes/calls, owner-gate cases or decodes. No readable text or actual member exclusions. NO_JUSTIFIED_UNDER40 H_REQUEST, draft only if present.|
-|2026-11-06 / Tier1 /1119-REPLAY|Independently reencrypt all keys and replay source/null seeds and exact counts.|PASS:328 literal keys/25736 characters;4 plant+4 null histories exact; unchanged historical pins/gate.|
+|2026-11-06 / Tier 1 / 1119-CONTROL|A reversible dependency queue and explained nogoods preserve every shared-map puzzle key.|PASS: 12 exact exhaustive key sets and learning-off node counts;12 exact windows;16 inherited complete sets;4 supplied-key plants;4 independently proved faults. [Report](KSHARE2_20261106.md).|
+|2026-11-06 / Tier 1 / 1119-ENGINEERING|Avoid full circuit copies and reuse conflicts on all 48 formerly capped calls at 30 seconds.|0/48 complete; median per-node speedup 1.223 x;730973 nogoods/0 hits. Exposed diagnostics only.|
+|2026-11-06 / Tier 1 / 1119-SOURCE|Fresh reserved natural-prose fragments with disclosed joins match the 49-cell mask and reset framing.|4/4 mask-qualified joined parents;36 forks/no doubles/lengths; strict 1084 nulls. 8 trial members/case in each arm are not new source draws;256 outputs sealed before answers.|
+|2026-11-06 / Tier 1 / 1119-K|Count full common-map keys and retain all four hidden planted keys;reject>=3/4 nulls per member.|UNCLEAR / KSHARE2_WALL:POWERED_K=False;54/64 capped;true complete retained 0/4. Caps UNKNOWN.|
+|2026-11-06 / Tier 1 / 1119-W|Exact all-body prefixes at 24/49/98 must retain true plants and kill>=3/4 nulls on>=4 members.|Smallest powered W: none; power/pricing receipts retain SAT/EMPTY/CAPPED separately. Window SAT is not a full key.|
+|2026-11-06 / Tier 1 / 1119-EYE-GATE|Only a powered/priced pilot releases Eye census; only fresh owner-gate pass releases one decode.|Conditional skip: zero Eye reads/hashes/calls, owner-gate cases or decodes. No readable text or actual member exclusions. NO_JUSTIFIED_UNDER40H_REQUEST, draft only if present.|
+|2026-11-06 / Tier 1 / 1119-REPLAY|Independently reencrypt all keys and replay source/null seeds and exact counts.|PASS: 328 literal key checks/25,736 characters;4 plant+4 null histories exact; unchanged historical pins/gate.|
 
 NEXT: Implement per-value explanations with nogood propagation and backjumping, then repeat the synthetic shared-map power pilot.
 <!-- END_STEP1119 -->
