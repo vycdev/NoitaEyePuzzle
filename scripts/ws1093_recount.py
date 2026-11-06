@@ -74,13 +74,21 @@ def replay():
    b=next(b for b in books if b['book']==row['book']);ans=read(ROOT/row['answer']['path']);pt,prov,copies=source_join(row['seed'],(ROOT/b['normalized']['path']).read_text());sig=list(range(83));random.Random(row['seed']+3000).shuffle(sig)
    assert pt==ans['plaintext'] and canon(prov)==canon(ans['provenance']) and sig==ans['naming'];ct=encode(m,pt,sig);assert ct==read(ROOT/row['plant']['path'])['ciphertext'];child,cert=make_null(m,ct,row['seed']+1000,truth=pt);assert child==read(ROOT/row['null']['path'])['ciphertext'] and canon(cert)==canon(read(ROOT/row['certificate']['path']));plants+=1;checks+=6
    assert all(collections.Counter(x)==collections.Counter(y) for x,y in zip(ct,child));assert all(ct[b][t]==child[b][t] for b,ts in enumerate(cert['fixed_positions']) for t in ts);assert cert['parent_plaintext_all_namings_excluded']
- write(R/'SEED_REPLAY1093.json',dict(status='PASS',new_plants=plants,deterministic_artifact_checks=checks,synthetic_null_certificates_verified=plants,eye_solver_not_rerun=True))
- clock('stage4_seed_replay_complete',new_plants=plants,checks=checks)
+ eye_nulls=0
+ if (R/'EYE_SUMMARY1093.json').exists():
+  for eye in read(R/'EYE_SUMMARY1093.json')['rows']:
+   name=eye['recipe'];seal=read(R/f'{name}_EYE_NULL_INPUT_SEAL1093.json');parent=read(ROOT/seal['parent']['path'])['ciphertext']
+   for row in seal['rows']:
+    child,cert=make_null(recipe(name),parent,row['seed']);assert child==read(ROOT/row['input']['path'])['ciphertext'] and canon(cert)==canon(read(ROOT/row['certificate']['path']));eye_nulls+=1;checks+=2
+ write(R/'SEED_REPLAY1093.json',dict(status='PASS',new_plants=plants,deterministic_artifact_checks=checks,synthetic_null_certificates_verified=plants,eye_parent_nulls_replayed=eye_nulls,eye_solver_not_rerun=True))
+ clock('stage4_seed_replay_complete',new_plants=plants,checks=checks,eye_parent_nulls=eye_nulls)
 def manifest():
  files=[pin(p) for p in sorted(G.rglob('*')) if p.is_file() and not any(x in ['tmp','cache'] for x in p.relative_to(G).parts)]
  write(R/'GENERATED_MANIFEST1093.json',dict(files=files,retained_bytes=sum(x['bytes'] for x in files),seeds=read(R/'SELECT_FREEZE1093.json')['gate_seeds'],dependencies=dict(python=sys.version,platform=sys.platform,compiler='clang++ -O3 -std=c++17; detector -dynamiclib',threads=1),synthetic_replay='/Users/vycdev/eyeloop/venv/bin/python -B scripts/ws1093_recount.py replay',selection_recount='/Users/vycdev/eyeloop/venv/bin/python -B scripts/ws1093_recount.py recount',regeneration='Frozen book URLs and normalization in each SOURCE1093; INPUT_SEAL1093 records seeds; prepare uses unchanged source_join, Random(seed+3000) naming and strict null Random(seed+1000). census cap120/classcap65536; SELECTOR1076table and prior1091bulk read-only. Recount/replay do not run another Eye census.',external_readonly_table=pin(ROOT/'generated/fs1076/selector27.bin')))
  preserved=[]
  for p in read(R/'PINS1093.json')['files']:
+  assert sha(ROOT/p['path'])==p['sha256'],p['path'];preserved.append(p)
+ for p in read(R/'EXECUTION_PINS1093.json')['wrappers']+[read(R/'EXECUTION_PINS1093.json')['A27_v3_equations']]:
   assert sha(ROOT/p['path'])==p['sha256'],p['path'];preserved.append(p)
  write(R/'PRESERVATION1093.json',dict(status='PASS',files=preserved,no_writes_to_m87_or_prohibited_namespaces=True,owner_gate_unchanged=True))
 if __name__=='__main__':globals()[sys.argv[1]]()
