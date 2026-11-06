@@ -3,6 +3,16 @@ from kc1106_model import *
 from ortools.sat.python import cp_model
 def solve(m,ct,label,cap=120,supplied=None,fixed_h=None,enumerate_text=False,limit=65536):
     tick=time.monotonic();n=m['n'];A=m['A'];K=m['K']
+    # Necessary action-local invariant, independent of any hidden map/naming.
+    # An adjacent double would require bank[a] == U_h[a](bank[b]).
+    B=set(m['bank']);disjoint=all(not B&{U[x] for x in B} for U in m['actions'])
+    double=next(((b,t) for b,row in enumerate(ct) for t in range(len(row)-1) if row[t]==row[t+1]),None)
+    if disjoint and double is not None:
+        out=dict(status='COMPLETE' if enumerate_text else 'UNSAT',last_cp_status='EXACT_ADJACENT_RANGE_CERTIFICATE',seconds=time.monotonic()-tick,cap_seconds=cap,witnesses=[],certificate=dict(body=double[0],offset=double[1],glyph=ct[double[0]][double[1]],bank=m['bank'],images=[[U[x] for x in m['bank']] for U in m['actions']]))
+        ip=G/f'inputs/{label}.json';op=G/f'outputs/{label}.json';write(ip,dict(model=m,ciphertext=ct,supplied_naming=supplied,fixed_h=fixed_h));write(op,out)
+        call={k:v for k,v in out.items() if k not in ['witnesses','certificate']};call.update(label=label,recipe=m['name'],K=K,input=pin(ip),output=pin(op),witnesses=0)
+        with (G/'calls.jsonl').open('a') as f:f.write(canon(call)+'\n')
+        return out,call
     model=cp_model.CpModel();initial=[model.NewIntVar(0,n-1,f'D{x}') for x in range(n)];model.AddAllDifferent(initial)
     if supplied is not None:
         for x,y in enumerate(supplied):model.Add(initial[x]==y)
