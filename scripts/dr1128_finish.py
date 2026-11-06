@@ -34,7 +34,22 @@ def seed_replay():
             except RuntimeError as e:nul=None;cert=dict(status='NULL_BUILD_ATTEMPT_CAP',seed=1128250000+c['case'],error=str(e),no_redraw=True)
             assert nul==read(ROOT/c['null']['path'])['ciphertext'];assert cert==read(R/f'NULLCERT_pilot{c["case"]}_1128.json')
             pilot.append(dict(seed=c['seed'],null_seed=1128250000+c['case'],exact_source_key_null_replay=True))
-    write(R/'SEED_REPLAY1128.json',dict(status='PASS',full=rows,reduced=reduced,pilot=pilot))
+    lever=[]
+    for case in range(12):
+        n=3 if case<4 else 5;A=1 if n==3 else 2;rng=random.Random(1128003000+case)
+        D=rng.sample(range(1,n),A);P=permutation(D,n);sigma=rng.sample(range(n),n);q=rng.randrange(n);ct=encode(D,P,q,[[rng.randrange(A) for _ in range(5)] for _ in range(2)],sigma,2)
+        if case%3==1:ct[0][1]=ct[0][0]
+        fs=physical_facts(ct,n,2)
+        if case%3==2:fs=fs[::3]
+        for rung in ['G1','G2']:
+            x=read(G/f'inputs/lever_control{case}_{rung}_cp.json');assert x['facts']==fs and x['pin_P']==P and x['n']==n and x['A']==A
+        lever.append(dict(seed=1128003000+case,exact_replay=True))
+    count=[]
+    for case in range(6):
+        rng=random.Random(1128005000+case);D=rng.sample(range(1,5),2);P=permutation(D,5);q=rng.randrange(5);sigma=rng.sample(range(5),5);ct=encode(D,P,q,[[rng.randrange(2) for _ in range(8)] for _ in range(2)],sigma,2)
+        for mode in ['full','count']:assert (G/f'inputs/count_control{case}_{mode}.txt').read_text()==fixed_packet(P,D,ct,5,2,2)
+        count.append(dict(seed=1128005000+case,exact_replay=True))
+    write(R/'SEED_REPLAY1128.json',dict(status='PASS',full=rows,reduced=reduced,lever=lever,count_only=count,pilot=pilot))
 
 def verify():
     streams=[];keys=chars=checked=0
@@ -64,6 +79,25 @@ def verify():
                 w=dict(w,text=pt)
             assert literal_reencrypt(P,D,ct,w);keys+=1;chars+=sum(map(len,w['text']));count+=1
         streams.append(dict(stream=pin(path),keys=count))
+    count_records=count_chars=0;count_streams=[]
+    for case in range(6):
+        rng=random.Random(1128005000+case);D=rng.sample(range(1,5),2);P=permutation(D,5);q=rng.randrange(5);sigma=rng.sample(range(5),5);ct=encode(D,P,q,[[rng.randrange(2) for _ in range(8)] for _ in range(2)],sigma,2)
+        ph=charts(P,2)
+        for mode in ['full','count']:
+            path=G/f'outputs/count_control{case}_{mode}.keys.jsonl';nrecords=0
+            for line in path.read_text().splitlines():
+                w=json.loads(line)
+                if 'text' not in w:
+                    pos={g:i for i,g in enumerate(w['naming'])};pt=[]
+                    for b,row in enumerate(ct):
+                        x=w['key'];text=[]
+                        for t,g in enumerate(row):
+                            y=pos[g] if t<2 else ph[b].index(pos[g]);d=(y-x)%5;assert d in D;text.append(D.index(d));x=y
+                        pt.append(text)
+                    w=dict(w,text=pt)
+                assert literal_reencrypt(P,D,ct,w,switch=2);count_records+=1;count_chars+=sum(map(len,w['text']));nrecords+=1
+            count_streams.append(dict(stream=pin(path),keys=nrecords))
+    write(R/'COUNT_REENCRYPTION1128.json',dict(status='PASS',key_records=count_records,characters=count_chars,streams=count_streams,scope='Both original full-text and count-only streams checked by independent forward unit-step simulation; partial/reduced master witnesses are checked separately.'))
     calls=[]
     for p in sorted((G/'outputs').glob('*.child.json')):
         rec=read(p);obj=rec.get('result') or {};calls.append(dict(label=rec['label'],status=rec['status'],cap=rec['cap'],seconds=rec['seconds'],hard_killed=rec.get('hard_killed')))
@@ -92,7 +126,7 @@ def main():
     lines=['# DERIVE2 — unknown puzzle codebook with derived charts, step1128','', 'No readable Eye text appeared.' if not disposition['readable_Eye_text'] else 'Readable Eye text appeared; see the gate receipt.', '',f'Start **{START.isoformat()}**, lane2; hard limit12,600 measured awake seconds. Verification at {elapsed:.3f} seconds. At most two numerical workers, one thread each; no subagents. Stage checkpoints and UTC clocks are in [CLOCK1128](../results/derive2_1128_20261106/CLOCK1128.jsonl). Shared ledgers, maps, AGENTS.md and other pending files were untouched.','', 'The unknown permutation fixes0 and begins with the27 distinct nonzero letter steps. G1 orders the complement tail; G2 leaves it free. Before49 charts are identity; afterwards body b uses P^b. Physical edge facts impose inverse-coordinate step membership with one injective glyph naming and a separate common reset. No language, assumed-copy or plaintext equation enters the symbolic master.','', 'The corrected premise audit matches TRIANGLE, SYMMETRIC, RECIPROCAL and FIBONACCI to the frozen1120derived-chart source at all747 chart points per recipe. GRAY_JUMP uses inherited charts in1120 and is a positive105fact transfer control here; SQUARE_RANK was unpowered and is not a replay. No full packet is reconstructed from prior cores. [Premise audit](../results/derive2_1128_20261106/PREMISE_MATCH1128.json).','',f'Controls: {controls.get("reduced_instances",0)} reduced instances ×2 rungs, {controls.get("full_supplied_key_cases",0)} supplied-codebook plants, {controls.get("proven_premise_faults",0)} independently proved faults. Qualification: **{controls.get("status","INCOMPLETE")}**. Every returned coordinate witness is independently checked. Each of the four full-size controls has a complete census retaining its true key and exact forward re-encryption. These are development controls, not owner-gate credit.','', '|Replay|Master status|Master outer seconds|Literal status|','|---|---|---|---|']
     for r in initial:lines.append(f'|{r["model"]}|{r["cp_status"]}|{r["master_seconds"]:.3f}|{r["literal_status"]}|')
     if (R/'SPEED_LEVER1128.json').exists():
-        lines+=['','One speed lever was disclosed before the single retry: fixed-P pair relations are intersected per core before exact table encoding. The same-pair intersections are conjunctions of the existing facts; no new premise is added. Twelve fresh fixed-P reduced instances ×2rungs match exhaustive verdicts.']
+        lines+=['','One speed lever was disclosed before the single retry: fixed-P pair relations are intersected per core before exact table encoding. The same-pair intersections are conjunctions of the existing facts; no new premise is added. Twelve fresh fixed-P reduced instances ×2rungs match exhaustive verdicts.', '']
         for r in replayrows:lines.append(f'- Retry {r["model"]}: {r["cp_status"]}, {r["master_seconds"]:.3f} master seconds; literal {r["literal_status"]} in {r["literal_seconds"]:.3f}s.')
     else:lines+=['','The per-core speed lever was prepared and checked on24 reduced fixed-P verdicts but was not activated because no matching replay capped.']
     lines+=['', 'SYMMETRIC retry anatomy: 0.960s construction, 299.051s search, 300.011s internal total and 301.700s outer time; 1,876,220 branches and779,662 conflicts. Its separate literal proof takes11.829s. The initial hard-killed support-SAT call has no returned inner timing; its310.185s outer total includes setup and search. [All replay timing](../results/derive2_1128_20261106/REPLAY_ANATOMY1128.json).', '', 'The Stage0 plan declared one worker; auxiliary reduced-lever and count-only checks used a second serial child alongside the primary call, within the owner limit of two. [Resource receipt](../results/derive2_1128_20261106/RESOURCE1128.json). The1124 harness contract is ported to owned process groups: cap+10 hard kills, build/import time charged, late results capped, receipts persisted before assertions. Its deliberate overdue-child check passes. Six count-only comparisons preserve complete synthetic key sets and emit no plaintext or selected candidate.','', 'The positive GRAY_JUMP transfer passes: two independent SAT witnesses are checked against all105 facts under derived charts. This is a core-only compatibility result. The core union contains **241 distinct physical facts from26 committed certificates** in1117,1120,1121. Old impossibility verdicts are not transferred to the new codebook class.']
@@ -103,7 +137,7 @@ def main():
     lines+=['',f'Eye source imports: **{imports}**; frozen Eye loops: {len(eye["rows"])} arms; Eye-parent null packets run: {eye.get("null_packets",0)}. G1/G2 Eye verdicts and key counts are NOT_RUN, not zero-key censuses. Gate: **{gate.get("verdict","NOT_RUN")}**; zero gate passes; Eye decodes {gate.get("Eye_decodes",0)}.']
     for r in eye['rows']:lines.append(f'- Eye {r["rung"]}: {r["verdict"]}; keys {r.get("keys")}; nulls {r.get("null_verdicts")}.')
     if disposition.get('precise_blocker'):lines+=['',disposition['precise_blocker']]
-    lines+=['', 'Four own Python import caches briefly landed under scripts/__pycache__ and were moved by exact name into generated/dr1128/cache/bootstrap; entry-point bytecode suppression now precedes imports. The reservation audit covers1004 and1006–1128 through exact administrative paths asserted before content access. It explicitly records prior-used/reserved IDs, current reservations and used books. Freshness is conditional on accessible metadata; protected or missing descriptors give no assurance. An initial alias omission read only active1126/1127 administrative reservation descriptors. Those aliases were then denied and the audit rebuilt without them; no clean whole-run input-scope qualification is claimed. No active puzzle output was opened. [Input-scope exception](../results/derive2_1128_20261106/INPUT_SCOPE1128.json).','', f'Closeout independently re-encrypts {keys} reported full keys/{chars:,} characters and checks {checked:,} partial coordinate witnesses. All generated control, source, key and strict-null draws are seed-replayed where run. The owner98%plus-proven-equivalence rule, historical solver/source receipts, SELECTOR1076 and A27v3 pins are unchanged. Bulk stays ignored under generated/dr1128; the manifest lists hashes and regeneration. No private fixture, historical Eye answer, active protected puzzle output, game/Steam/save/login, external research post/contact, package/global installation, unrelated-process intervention, power/event-log or settings access occurred. Only owned children were stopped.','', 'NEXT: '+('Build a proof-producing literal core solver that exports independently checked coordinate nogoods to the unknown-codebook master.' if blocked in ['DERIVE2_WALL','DERIVE2_MASTER_WALL','INCOMPLETE_TIME_LIMIT'] else 'Use the certified core-union result to choose the next structurally distinct puzzle chart class.')]
+    lines+=['', 'Four own Python import caches briefly landed under scripts/__pycache__ and were moved by exact name into generated/dr1128/cache/bootstrap; entry-point bytecode suppression now precedes imports. The reservation audit covers1004 and1006–1128 through exact administrative paths asserted before content access. It explicitly records prior-used/reserved IDs, current reservations and used books. Freshness is conditional on accessible metadata; protected or missing descriptors give no assurance. An initial alias omission read only active1126/1127 administrative reservation descriptors. Those aliases were then denied and the audit rebuilt without them; no clean whole-run input-scope qualification is claimed. No active puzzle output was opened. [Input-scope exception](../results/derive2_1128_20261106/INPUT_SCOPE1128.json).','', f'Closeout independently re-encrypts {keys} reported full keys/{chars:,} characters and checks {checked:,} partial coordinate witnesses. All34 generated control seeds are replayed:4full-size,12original reduced,12lever reduced and6count-only. Both streams in each count-only comparison are independently re-encrypted, with a separate receipt. The owner98%plus-proven-equivalence rule, historical solver/source receipts, SELECTOR1076 and A27v3 pins are unchanged. Bulk stays ignored under generated/dr1128; the manifest lists hashes and regeneration. No private fixture, historical Eye answer, active protected puzzle output, game/Steam/save/login, external research post/contact, package/global installation, unrelated-process intervention, power/event-log or settings access occurred. Only owned children were stopped.','', 'NEXT: '+('Build a proof-producing literal core solver that exports independently checked coordinate nogoods to the unknown-codebook master.' if blocked in ['DERIVE2_WALL','DERIVE2_MASTER_WALL','INCOMPLETE_TIME_LIMIT'] else 'Use the certified core-union result to choose the next structurally distinct puzzle chart class.')]
     (ROOT/'notes/DERIVE2_20261106.md').write_text('\n'.join(lines)+'\n')
     (ROOT/'notes/pending/step1128_IDEAS_ROWS.md').write_text(f'''# Step1128 lane2 handoff
 
