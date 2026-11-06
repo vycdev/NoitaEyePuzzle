@@ -1,0 +1,24 @@
+{
+  "accidental_files": [
+    {
+      "bytes": 1269,
+      "path": "results/marathon96_1141_20261106/GRAMMAR1135.json",
+      "sha256": "746f865b2ac4ec5cbc816bbeeb012627ced1b9dc1d0628d70376acdaa6cc28f0"
+    },
+    {
+      "bytes": 6134,
+      "path": "results/marathon96_1141_20261106/GRAMMAR1135.md",
+      "sha256": "93f46299cfb4fec596dc82e79a0dc77135231a3c18ceab370aba8e81aeae024e"
+    },
+    {
+      "bytes": 4137,
+      "path": "results/marathon96_1141_20261106/NOVELTY1135.json",
+      "sha256": "c7871815c01dde79f6c9a2d0f0bed640bb78e5f4cf8633df97d629167a88af19"
+    }
+  ],
+  "affected_commit": "dbb7522c7",
+  "cause": "Definition loader inherited __name__=__main__, so cy1135_grammar command guard executed freeze in the owned m96 namespace. No Eye input/answer read and no old or shared file changed.",
+  "disposition": "Preserved byte-for-byte under ignored m96 quarantine and in git history. No32767design, source, novelty or gate credit.",
+  "repair": "Set a non-main namespace for every read-only AST definition module. No recovery controls regraded.",
+  "status": "CORRECTED_NO_CREDIT"
+}

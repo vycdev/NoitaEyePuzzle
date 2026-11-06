@@ -3,7 +3,7 @@ from m96_1141_common import *
 import ctypes as C
 M95=ROOT.with_name('NoitaEyePuzzle')
 def module(path):
-    ns=dict(globals());nodes=[n for n in ast.parse(Path(path).read_text()).body if not isinstance(n,(ast.Import,ast.ImportFrom))]
+    ns=dict(globals(),__name__='m96_1141_readonly_definition');nodes=[n for n in ast.parse(Path(path).read_text()).body if not isinstance(n,(ast.Import,ast.ImportFrom))]
     nodes=[n for n in nodes if not(isinstance(n,ast.For) and any(isinstance(x,ast.Call) and isinstance(x.func,ast.Name) and x.func.id=='setattr' for x in ast.walk(n)))]
     exec(compile(ast.Module(body=nodes,type_ignores=[]),str(path),'exec'),ns);return ns
 OLD=module(ROOT/'scripts/cy1135_models.py')
