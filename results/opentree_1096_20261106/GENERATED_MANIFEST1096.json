@@ -1,0 +1,71 @@
+{
+  "by_top": {
+    ".gitignore": 1,
+    "RECOUNT_DETAILS1096.json": 1,
+    "anatomy0.json": 1,
+    "anatomy0.log": 1,
+    "anatomy1.json": 1,
+    "anatomy1.log": 1,
+    "anatomy_freeze.log": 1,
+    "answers": 2,
+    "books": 13,
+    "calls.jsonl": 1,
+    "controls": 2,
+    "foreign_union1096.json": 1,
+    "freeze.log": 1,
+    "freshness_1096_inventory.json": 1,
+    "frozen751.dylib": 1,
+    "full.log": 1,
+    "full_repaired.log": 1,
+    "independent.dylib": 1,
+    "inputs": 2172,
+    "outputs": 1084,
+    "pilot0.log": 1,
+    "pilot1.log": 1,
+    "pilot_grade.log": 1,
+    "pilot_prepare.log": 1,
+    "reduced.log": 1,
+    "regenerated": 4,
+    "repair": 1,
+    "stage0.log": 1,
+    "trees": 6
+  },
+  "bytes": 18492623,
+  "dependencies": {
+    "library_threads": 1,
+    "new_packages_installed": false,
+    "ortools": "9.15.6755",
+    "python": "3.12.15 (main, Sep 30 2026, 22:04:19) [Clang 21.1.8 ]"
+  },
+  "files": 3305,
+  "index": {
+    "bytes": 527744,
+    "path": "generated/ot1096/GENERATED_INDEX1096.jsonl",
+    "sha256": "36086161d4880b5adde3fa35c222b662ffc73ad2a1b7234040ba1fc01d975d5d"
+  },
+  "original_campaign_commands": [
+    "scripts/ot1096_stage0.py",
+    "scripts/ot1096_controls.py reduced",
+    "scripts/ot1096_controls.py full",
+    "scripts/ot1096_controls.py freeze",
+    "scripts/ot1096_pilot.py prepare",
+    "scripts/ot1096_pilot.py run 0",
+    "scripts/ot1096_pilot.py run 1",
+    "scripts/ot1096_anatomy.py freeze",
+    "scripts/ot1096_anatomy.py run 0",
+    "scripts/ot1096_anatomy.py run 1",
+    "scripts/ot1096_pilot.py grade",
+    "scripts/ot1096_recount.py recount",
+    "scripts/ot1096_recount.py seed_replay",
+    "scripts/ot1096_recount.py manifest"
+  ],
+  "regenerate_frozen_packets": "/Users/vycdev/eyeloop/venv/bin/python scripts/ot1096_regenerate.py",
+  "replay_limit": "Keep frozen committed metadata; do not re-audit freshness or overwrite historical receipts to regenerate inputs. Regenerate.py rebuilds packets and exposed answers under owned paths, verifies packet bytes against frozen seals, and restores missing owned inputs. Timing-bearing output hashes are execution receipts, not deterministic promises. Tree run reuses owned state by default; remove/move only owned generated state to restart. The one-off control-fixture repair and its original byte-exact output archive are separately preserved.",
+  "reproduce_tree_calls": [
+    "/Users/vycdev/eyeloop/venv/bin/python scripts/ot1096_controls.py reduced",
+    "/Users/vycdev/eyeloop/venv/bin/python scripts/ot1096_controls.py full",
+    "/Users/vycdev/eyeloop/venv/bin/python scripts/ot1096_pilot.py run 0",
+    "/Users/vycdev/eyeloop/venv/bin/python scripts/ot1096_pilot.py run 1"
+  ],
+  "root": "generated/ot1096"
+}
