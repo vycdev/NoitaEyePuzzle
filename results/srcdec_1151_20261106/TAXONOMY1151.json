@@ -1,0 +1,830 @@
+{
+  "Eye_imports": 0,
+  "T_LINEAR_negative_control_rejected": {
+    "pinned_case": {
+      "bytes": 29457,
+      "path": "generated/m97_1149/development/T_LINEAR_1.json",
+      "sha256": "352925f358cfb7a5a8f89dc0462d118636967566867aaafc1cbddd3e453f752e"
+    },
+    "reason": "The pinned second T_LINEAR packet passes every unchanged1054check, including noncommuting. A T_LINEAR impossibility claim would contradict a retained exact witness."
+  },
+  "commutation_qualification": "The maps sigma chart_j T_d chart_i^-1 sigma^-1 have different left/right charts. They need not commute; translations commute only under a common conjugation. No commuting-copy exclusion is claimed for the15.",
+  "exclusions": [
+    {
+      "argument": "For A27, a_t-a_(t-1) lies in[-26,26]. Reduction mod83 gives exactly53possible residues. A fixed bijective sigma preserves cardinality; there are no body charts in this model. Therefore all83is impossible for every key and every A27source, regardless of copy structure.",
+      "classification": "CIPHER_INTRINSIC",
+      "grammars": [
+        "G_FREE",
+        "G_NAT"
+      ],
+      "id": "D_DIFFERENCE",
+      "negative_control": true,
+      "whole_design_exclusion": true
+    },
+    {
+      "argument": "The source classes make body0/1 first letters identical. DENSITY_QUAD starts both with the same k0 and injective bank; LENGTH_CUT adds98mod83=15 to body1. Equality at clock0 would imply15=0mod83. Thus the frozen copy-source contract is impossible. This design was already rejected before the ten compatible dial pairs; no new exclusion is charged to them.",
+      "classification": "CIPHER_INTRINSIC_UNDER_REQUIRED_SOURCE_CLASSES",
+      "id": "CK_LENGTH_CUT",
+      "whole_design_exclusion": true
+    }
+  ],
+  "primary": [
+    {
+      "facts": [
+        {
+          "argument": "Empirical histogram depends on the selected source and key; nonlinear body charts do not remove that dependence.",
+          "classification": "SOURCE_CONDITIONED",
+          "fact": "flat"
+        },
+        {
+          "argument": "Exhaustion at one fixed greedy prefix/key/book is not exhaustion of alternative prefixes, keys or books.",
+          "classification": "SOURCE_CONDITIONED",
+          "fact": "source_window"
+        }
+      ],
+      "id": "H_CYCLE",
+      "intrinsic_exclusion": false,
+      "scope": "Marathon97 primary",
+      "status": "SOURCE_CONDITIONED_UNRESOLVED"
+    },
+    {
+      "facts": [
+        {
+          "argument": "Exhaustion at one fixed greedy prefix/key/book is not exhaustion of alternative prefixes, keys or books.",
+          "classification": "SOURCE_CONDITIONED",
+          "fact": "source_window"
+        }
+      ],
+      "id": "H_IID",
+      "intrinsic_exclusion": false,
+      "scope": "Marathon97 primary",
+      "status": "SOURCE_CONDITIONED_UNRESOLVED"
+    },
+    {
+      "facts": [
+        {
+          "argument": "Observed support depends on the source and state; an83-site mechanism upper bound is not an attained-support guarantee.",
+          "classification": "SOURCE_CONDITIONED",
+          "fact": "all83"
+        },
+        {
+          "argument": "Empirical histogram depends on the selected source and key; nonlinear body charts do not remove that dependence.",
+          "classification": "SOURCE_CONDITIONED",
+          "fact": "flat"
+        },
+        {
+          "argument": "Measured partial transport domains depend on selected repeated source letters; public body charts are not a common conjugation of translations.",
+          "classification": "SOURCE_CONDITIONED",
+          "fact": "noncommuting"
+        }
+      ],
+      "id": "H_CONTEXT",
+      "intrinsic_exclusion": false,
+      "scope": "Marathon97 primary",
+      "status": "SOURCE_CONDITIONED_UNRESOLVED"
+    },
+    {
+      "facts": [
+        {
+          "argument": "Observed support depends on the source and state; an83-site mechanism upper bound is not an attained-support guarantee.",
+          "classification": "SOURCE_CONDITIONED",
+          "fact": "all83"
+        },
+        {
+          "argument": "Empirical histogram depends on the selected source and key; nonlinear body charts do not remove that dependence.",
+          "classification": "SOURCE_CONDITIONED",
+          "fact": "flat"
+        },
+        {
+          "argument": "Measured partial transport domains depend on selected repeated source letters; public body charts are not a common conjugation of translations.",
+          "classification": "SOURCE_CONDITIONED",
+          "fact": "noncommuting"
+        }
+      ],
+      "id": "N_WORD",
+      "intrinsic_exclusion": false,
+      "scope": "Marathon97 primary",
+      "status": "SOURCE_CONDITIONED_UNRESOLVED"
+    },
+    {
+      "facts": [
+        {
+          "argument": "Empirical histogram depends on the selected source and key; nonlinear body charts do not remove that dependence.",
+          "classification": "SOURCE_CONDITIONED",
+          "fact": "flat"
+        }
+      ],
+      "id": "N_BIGRAM",
+      "intrinsic_exclusion": false,
+      "scope": "Marathon97 primary",
+      "status": "SOURCE_CONDITIONED_UNRESOLVED"
+    },
+    {
+      "facts": [
+        {
+          "argument": "Measured partial transport domains depend on selected repeated source letters; public body charts are not a common conjugation of translations.",
+          "classification": "SOURCE_CONDITIONED",
+          "fact": "noncommuting"
+        }
+      ],
+      "id": "T_LINEAR",
+      "intrinsic_exclusion": false,
+      "scope": "Marathon97 primary",
+      "status": "SOURCE_CONDITIONED_UNRESOLVED"
+    },
+    {
+      "facts": [
+        {
+          "argument": "The finite detector statistic is evaluated on one selected key/source pair; no universal lower/upper bound was proved.",
+          "classification": "SOURCE_CONDITIONED",
+          "fact": "closures"
+        },
+        {
+          "argument": "The finite detector statistic is evaluated on one selected key/source pair; no universal lower/upper bound was proved.",
+          "classification": "SOURCE_CONDITIONED",
+          "fact": "copies"
+        },
+        {
+          "argument": "The finite detector statistic is evaluated on one selected key/source pair; no universal lower/upper bound was proved.",
+          "classification": "SOURCE_CONDITIONED",
+          "fact": "detected"
+        },
+        {
+          "argument": "The finite detector statistic is evaluated on one selected key/source pair; no universal lower/upper bound was proved.",
+          "classification": "SOURCE_CONDITIONED",
+          "fact": "merged"
+        },
+        {
+          "argument": "The finite detector statistic is evaluated on one selected key/source pair; no universal lower/upper bound was proved.",
+          "classification": "SOURCE_CONDITIONED",
+          "fact": "non_identity"
+        },
+        {
+          "argument": "Measured partial transport domains depend on selected repeated source letters; public body charts are not a common conjugation of translations.",
+          "classification": "SOURCE_CONDITIONED",
+          "fact": "noncommuting"
+        },
+        {
+          "argument": "Exhaustion at one fixed greedy prefix/key/book is not exhaustion of alternative prefixes, keys or books.",
+          "classification": "SOURCE_CONDITIONED",
+          "fact": "source_window"
+        }
+      ],
+      "id": "T_POLY",
+      "intrinsic_exclusion": false,
+      "scope": "Marathon97 primary",
+      "status": "SOURCE_CONDITIONED_UNRESOLVED"
+    },
+    {
+      "facts": [
+        {
+          "argument": "Exhaustion at one fixed greedy prefix/key/book is not exhaustion of alternative prefixes, keys or books.",
+          "classification": "SOURCE_CONDITIONED",
+          "fact": "source_window"
+        }
+      ],
+      "id": "F2",
+      "intrinsic_exclusion": false,
+      "scope": "Marathon97 primary",
+      "status": "SOURCE_CONDITIONED_UNRESOLVED"
+    },
+    {
+      "facts": [
+        {
+          "argument": "Exhaustion at one fixed greedy prefix/key/book is not exhaustion of alternative prefixes, keys or books.",
+          "classification": "SOURCE_CONDITIONED",
+          "fact": "source_window"
+        }
+      ],
+      "id": "F3",
+      "intrinsic_exclusion": false,
+      "scope": "Marathon97 primary",
+      "status": "SOURCE_CONDITIONED_UNRESOLVED"
+    },
+    {
+      "facts": [
+        {
+          "argument": "Exhaustion at one fixed greedy prefix/key/book is not exhaustion of alternative prefixes, keys or books.",
+          "classification": "SOURCE_CONDITIONED",
+          "fact": "source_window"
+        }
+      ],
+      "id": "F_WIDE",
+      "intrinsic_exclusion": false,
+      "scope": "Marathon97 primary",
+      "status": "SOURCE_CONDITIONED_UNRESOLVED"
+    },
+    {
+      "facts": [
+        {
+          "argument": "Exhaustion at one fixed greedy prefix/key/book is not exhaustion of alternative prefixes, keys or books.",
+          "classification": "SOURCE_CONDITIONED",
+          "fact": "source_window"
+        }
+      ],
+      "id": "CA_LINEAR",
+      "intrinsic_exclusion": false,
+      "scope": "Marathon97 primary",
+      "status": "SOURCE_CONDITIONED_UNRESOLVED"
+    },
+    {
+      "facts": [
+        {
+          "argument": "Exhaustion at one fixed greedy prefix/key/book is not exhaustion of alternative prefixes, keys or books.",
+          "classification": "SOURCE_CONDITIONED",
+          "fact": "source_window"
+        }
+      ],
+      "id": "CA_REV",
+      "intrinsic_exclusion": false,
+      "scope": "Marathon97 primary",
+      "status": "SOURCE_CONDITIONED_UNRESOLVED"
+    },
+    {
+      "facts": [
+        {
+          "argument": "Exhaustion at one fixed greedy prefix/key/book is not exhaustion of alternative prefixes, keys or books.",
+          "classification": "SOURCE_CONDITIONED",
+          "fact": "source_window"
+        }
+      ],
+      "id": "CA_RULE30",
+      "intrinsic_exclusion": false,
+      "scope": "Marathon97 primary",
+      "status": "SOURCE_CONDITIONED_UNRESOLVED"
+    },
+    {
+      "facts": [
+        {
+          "argument": "Exhaustion at one fixed greedy prefix/key/book is not exhaustion of alternative prefixes, keys or books.",
+          "classification": "SOURCE_CONDITIONED",
+          "fact": "source_window"
+        }
+      ],
+      "id": "B_RUNNING",
+      "intrinsic_exclusion": false,
+      "scope": "Marathon97 primary",
+      "status": "SOURCE_CONDITIONED_UNRESOLVED"
+    },
+    {
+      "facts": [
+        {
+          "argument": "Empirical histogram depends on the selected source and key; nonlinear body charts do not remove that dependence.",
+          "classification": "SOURCE_CONDITIONED",
+          "fact": "flat"
+        },
+        {
+          "argument": "Exhaustion at one fixed greedy prefix/key/book is not exhaustion of alternative prefixes, keys or books.",
+          "classification": "SOURCE_CONDITIONED",
+          "fact": "source_window"
+        }
+      ],
+      "id": "B_ADDRESS",
+      "intrinsic_exclusion": false,
+      "scope": "Marathon97 primary",
+      "status": "SOURCE_CONDITIONED_UNRESOLVED"
+    }
+  ],
+  "primary_counts": {
+    "cipher_intrinsic_proved": 0,
+    "designs": 15,
+    "source_conditioned": 15
+  },
+  "proved_faults": [
+    {
+      "id": "FAULT_SUPPORT_DISABLED",
+      "mutant": "accepts all n labels after omitting support requirement",
+      "production": "EXACT_UNSAT: 2A-1<n",
+      "proof": "The exhaustive packet lists every ordered A-letter difference; the omitted label is unreachable for every legal permutation key."
+    },
+    {
+      "id": "FAULT_CUT_OMITTED",
+      "mutant": "accepts A*n first-cell witnesses after dropping +1 cut",
+      "production": "EXACT_UNSAT: shared first source + common dial + nonzero cut",
+      "proof": "Cancellation in Z_n forces1=0. All A*n assignments are enumerated in each of six packets."
+    }
+  ],
+  "reduced_exhaustive_packets": [
+    {
+      "A": 2,
+      "difference_reachable": 3,
+      "difference_support": [
+        0,
+        1,
+        4
+      ],
+      "length_cut_shared_first_pairs": 10,
+      "n": 5,
+      "opening_witnesses": 0,
+      "required": 5
+    },
+    {
+      "A": 3,
+      "difference_reachable": 5,
+      "difference_support": [
+        0,
+        1,
+        2,
+        5,
+        6
+      ],
+      "length_cut_shared_first_pairs": 21,
+      "n": 7,
+      "opening_witnesses": 0,
+      "required": 7
+    },
+    {
+      "A": 4,
+      "difference_reachable": 7,
+      "difference_support": [
+        0,
+        1,
+        2,
+        3,
+        8,
+        9,
+        10
+      ],
+      "length_cut_shared_first_pairs": 44,
+      "n": 11,
+      "opening_witnesses": 0,
+      "required": 11
+    },
+    {
+      "A": 5,
+      "difference_reachable": 9,
+      "difference_support": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        9,
+        10,
+        11,
+        12
+      ],
+      "length_cut_shared_first_pairs": 65,
+      "n": 13,
+      "opening_witnesses": 0,
+      "required": 13
+    },
+    {
+      "A": 6,
+      "difference_reachable": 11,
+      "difference_support": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "length_cut_shared_first_pairs": 102,
+      "n": 17,
+      "opening_witnesses": 0,
+      "required": 17
+    },
+    {
+      "A": 7,
+      "difference_reachable": 13,
+      "difference_support": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ],
+      "length_cut_shared_first_pairs": 133,
+      "n": 19,
+      "opening_witnesses": 0,
+      "required": 19
+    }
+  ],
+  "secondary": [
+    {
+      "facts": [
+        {
+          "argument": "Existing source was conditioned on reset-host legality, not the chained rule; joint key/source choice remains to be decided.",
+          "classification": "SOURCE_CONDITIONED",
+          "fact": "forks"
+        },
+        {
+          "argument": "Existing source was conditioned on reset-host legality, not the chained rule; joint key/source choice remains to be decided.",
+          "classification": "SOURCE_CONDITIONED",
+          "fact": "mask49"
+        }
+      ],
+      "id": "CK_CT_LAST",
+      "intrinsic_exclusion": false,
+      "scope": "1144 ten compatible rejected dial pairs"
+    },
+    {
+      "facts": [
+        {
+          "argument": "Existing source was conditioned on reset-host legality, not the chained rule; joint key/source choice remains to be decided.",
+          "classification": "SOURCE_CONDITIONED",
+          "fact": "forks"
+        },
+        {
+          "argument": "Existing source was conditioned on reset-host legality, not the chained rule; joint key/source choice remains to be decided.",
+          "classification": "SOURCE_CONDITIONED",
+          "fact": "mask49"
+        }
+      ],
+      "id": "CK_CT_TAIL4",
+      "intrinsic_exclusion": false,
+      "scope": "1144 ten compatible rejected dial pairs"
+    },
+    {
+      "facts": [
+        {
+          "argument": "Existing source was conditioned on reset-host legality, not the chained rule; joint key/source choice remains to be decided.",
+          "classification": "SOURCE_CONDITIONED",
+          "fact": "forks"
+        },
+        {
+          "argument": "Existing source was conditioned on reset-host legality, not the chained rule; joint key/source choice remains to be decided.",
+          "classification": "SOURCE_CONDITIONED",
+          "fact": "mask49"
+        }
+      ],
+      "id": "CK_CT_SUM",
+      "intrinsic_exclusion": false,
+      "scope": "1144 ten compatible rejected dial pairs"
+    },
+    {
+      "facts": [
+        {
+          "argument": "Existing source was conditioned on reset-host legality, not the chained rule; joint key/source choice remains to be decided.",
+          "classification": "SOURCE_CONDITIONED",
+          "fact": "forks"
+        },
+        {
+          "argument": "Existing source was conditioned on reset-host legality, not the chained rule; joint key/source choice remains to be decided.",
+          "classification": "SOURCE_CONDITIONED",
+          "fact": "mask49"
+        }
+      ],
+      "id": "CK_CT_FIRST",
+      "intrinsic_exclusion": false,
+      "scope": "1144 ten compatible rejected dial pairs"
+    },
+    {
+      "facts": [
+        {
+          "argument": "Existing source was conditioned on reset-host legality, not the chained rule; joint key/source choice remains to be decided.",
+          "classification": "SOURCE_CONDITIONED",
+          "fact": "forks"
+        },
+        {
+          "argument": "Existing source was conditioned on reset-host legality, not the chained rule; joint key/source choice remains to be decided.",
+          "classification": "SOURCE_CONDITIONED",
+          "fact": "mask49"
+        }
+      ],
+      "id": "CK_PT_LAST",
+      "intrinsic_exclusion": false,
+      "scope": "1144 ten compatible rejected dial pairs"
+    },
+    {
+      "facts": [
+        {
+          "argument": "Existing source was conditioned on reset-host legality, not the chained rule; joint key/source choice remains to be decided.",
+          "classification": "SOURCE_CONDITIONED",
+          "fact": "forks"
+        },
+        {
+          "argument": "Existing source was conditioned on reset-host legality, not the chained rule; joint key/source choice remains to be decided.",
+          "classification": "SOURCE_CONDITIONED",
+          "fact": "mask49"
+        }
+      ],
+      "id": "CK_PT_TAIL4",
+      "intrinsic_exclusion": false,
+      "scope": "1144 ten compatible rejected dial pairs"
+    },
+    {
+      "facts": [
+        {
+          "argument": "Existing source was conditioned on reset-host legality, not the chained rule; joint key/source choice remains to be decided.",
+          "classification": "SOURCE_CONDITIONED",
+          "fact": "forks"
+        },
+        {
+          "argument": "Existing source was conditioned on reset-host legality, not the chained rule; joint key/source choice remains to be decided.",
+          "classification": "SOURCE_CONDITIONED",
+          "fact": "mask49"
+        }
+      ],
+      "id": "CK_PT_SUM",
+      "intrinsic_exclusion": false,
+      "scope": "1144 ten compatible rejected dial pairs"
+    },
+    {
+      "facts": [
+        {
+          "argument": "Existing source was conditioned on reset-host legality, not the chained rule; joint key/source choice remains to be decided.",
+          "classification": "SOURCE_CONDITIONED",
+          "fact": "closures"
+        },
+        {
+          "argument": "Existing source was conditioned on reset-host legality, not the chained rule; joint key/source choice remains to be decided.",
+          "classification": "SOURCE_CONDITIONED",
+          "fact": "copies"
+        },
+        {
+          "argument": "Existing source was conditioned on reset-host legality, not the chained rule; joint key/source choice remains to be decided.",
+          "classification": "SOURCE_CONDITIONED",
+          "fact": "detected"
+        },
+        {
+          "argument": "Existing source was conditioned on reset-host legality, not the chained rule; joint key/source choice remains to be decided.",
+          "classification": "SOURCE_CONDITIONED",
+          "fact": "forks"
+        },
+        {
+          "argument": "Existing source was conditioned on reset-host legality, not the chained rule; joint key/source choice remains to be decided.",
+          "classification": "SOURCE_CONDITIONED",
+          "fact": "merged"
+        },
+        {
+          "argument": "Existing source was conditioned on reset-host legality, not the chained rule; joint key/source choice remains to be decided.",
+          "classification": "SOURCE_CONDITIONED",
+          "fact": "no_doubles"
+        },
+        {
+          "argument": "Existing source was conditioned on reset-host legality, not the chained rule; joint key/source choice remains to be decided.",
+          "classification": "SOURCE_CONDITIONED",
+          "fact": "non_identity"
+        },
+        {
+          "argument": "Existing source was conditioned on reset-host legality, not the chained rule; joint key/source choice remains to be decided.",
+          "classification": "SOURCE_CONDITIONED",
+          "fact": "noncommuting"
+        }
+      ],
+      "id": "CK_ROTATE_LENGTH",
+      "intrinsic_exclusion": false,
+      "scope": "1144 ten compatible rejected dial pairs"
+    },
+    {
+      "facts": [
+        {
+          "argument": "Existing source was conditioned on reset-host legality, not the chained rule; joint key/source choice remains to be decided.",
+          "classification": "SOURCE_CONDITIONED",
+          "fact": "closures"
+        },
+        {
+          "argument": "Existing source was conditioned on reset-host legality, not the chained rule; joint key/source choice remains to be decided.",
+          "classification": "SOURCE_CONDITIONED",
+          "fact": "copies"
+        },
+        {
+          "argument": "Existing source was conditioned on reset-host legality, not the chained rule; joint key/source choice remains to be decided.",
+          "classification": "SOURCE_CONDITIONED",
+          "fact": "detected"
+        },
+        {
+          "argument": "Existing source was conditioned on reset-host legality, not the chained rule; joint key/source choice remains to be decided.",
+          "classification": "SOURCE_CONDITIONED",
+          "fact": "forks"
+        },
+        {
+          "argument": "Existing source was conditioned on reset-host legality, not the chained rule; joint key/source choice remains to be decided.",
+          "classification": "SOURCE_CONDITIONED",
+          "fact": "merged"
+        },
+        {
+          "argument": "Existing source was conditioned on reset-host legality, not the chained rule; joint key/source choice remains to be decided.",
+          "classification": "SOURCE_CONDITIONED",
+          "fact": "no_doubles"
+        },
+        {
+          "argument": "Existing source was conditioned on reset-host legality, not the chained rule; joint key/source choice remains to be decided.",
+          "classification": "SOURCE_CONDITIONED",
+          "fact": "non_identity"
+        },
+        {
+          "argument": "Existing source was conditioned on reset-host legality, not the chained rule; joint key/source choice remains to be decided.",
+          "classification": "SOURCE_CONDITIONED",
+          "fact": "noncommuting"
+        }
+      ],
+      "id": "CK_PT_REPLAY",
+      "intrinsic_exclusion": false,
+      "scope": "1144 ten compatible rejected dial pairs"
+    },
+    {
+      "facts": [
+        {
+          "argument": "Existing source was conditioned on reset-host legality, not the chained rule; joint key/source choice remains to be decided.",
+          "classification": "SOURCE_CONDITIONED",
+          "fact": "detected"
+        },
+        {
+          "argument": "Existing source was conditioned on reset-host legality, not the chained rule; joint key/source choice remains to be decided.",
+          "classification": "SOURCE_CONDITIONED",
+          "fact": "forks"
+        },
+        {
+          "argument": "Existing source was conditioned on reset-host legality, not the chained rule; joint key/source choice remains to be decided.",
+          "classification": "SOURCE_CONDITIONED",
+          "fact": "mask49"
+        },
+        {
+          "argument": "Existing source was conditioned on reset-host legality, not the chained rule; joint key/source choice remains to be decided.",
+          "classification": "SOURCE_CONDITIONED",
+          "fact": "no_doubles"
+        },
+        {
+          "argument": "Existing source was conditioned on reset-host legality, not the chained rule; joint key/source choice remains to be decided.",
+          "classification": "SOURCE_CONDITIONED",
+          "fact": "non_identity"
+        }
+      ],
+      "id": "CK_CT_REPLAY_ONE",
+      "intrinsic_exclusion": false,
+      "scope": "1144 ten compatible rejected dial pairs"
+    },
+    {
+      "facts": [
+        {
+          "argument": "The noecho source freezes feedback. Under no adjacent emitted doubles, ADJ/RUN/PAIR feedback also freezes by induction, but this does not prove failure of flatness or partial-map noncommutation. ECHO may trigger on lag2 repeats.",
+          "classification": "SOURCE_CONDITIONED",
+          "fact": "all83"
+        },
+        {
+          "argument": "The noecho source freezes feedback. Under no adjacent emitted doubles, ADJ/RUN/PAIR feedback also freezes by induction, but this does not prove failure of flatness or partial-map noncommutation. ECHO may trigger on lag2 repeats.",
+          "classification": "SOURCE_CONDITIONED",
+          "fact": "flat"
+        },
+        {
+          "argument": "The noecho source freezes feedback. Under no adjacent emitted doubles, ADJ/RUN/PAIR feedback also freezes by induction, but this does not prove failure of flatness or partial-map noncommutation. ECHO may trigger on lag2 repeats.",
+          "classification": "SOURCE_CONDITIONED",
+          "fact": "noncommuting"
+        }
+      ],
+      "id": "C_ADJ",
+      "intrinsic_exclusion": false,
+      "scope": "1143 eight C/E clocks"
+    },
+    {
+      "facts": [
+        {
+          "argument": "The noecho source freezes feedback. Under no adjacent emitted doubles, ADJ/RUN/PAIR feedback also freezes by induction, but this does not prove failure of flatness or partial-map noncommutation. ECHO may trigger on lag2 repeats.",
+          "classification": "SOURCE_CONDITIONED",
+          "fact": "all83"
+        },
+        {
+          "argument": "The noecho source freezes feedback. Under no adjacent emitted doubles, ADJ/RUN/PAIR feedback also freezes by induction, but this does not prove failure of flatness or partial-map noncommutation. ECHO may trigger on lag2 repeats.",
+          "classification": "SOURCE_CONDITIONED",
+          "fact": "flat"
+        },
+        {
+          "argument": "The noecho source freezes feedback. Under no adjacent emitted doubles, ADJ/RUN/PAIR feedback also freezes by induction, but this does not prove failure of flatness or partial-map noncommutation. ECHO may trigger on lag2 repeats.",
+          "classification": "SOURCE_CONDITIONED",
+          "fact": "noncommuting"
+        }
+      ],
+      "id": "E_ADJ",
+      "intrinsic_exclusion": false,
+      "scope": "1143 eight C/E clocks"
+    },
+    {
+      "facts": [
+        {
+          "argument": "The noecho source freezes feedback. Under no adjacent emitted doubles, ADJ/RUN/PAIR feedback also freezes by induction, but this does not prove failure of flatness or partial-map noncommutation. ECHO may trigger on lag2 repeats.",
+          "classification": "SOURCE_CONDITIONED",
+          "fact": "all83"
+        },
+        {
+          "argument": "The noecho source freezes feedback. Under no adjacent emitted doubles, ADJ/RUN/PAIR feedback also freezes by induction, but this does not prove failure of flatness or partial-map noncommutation. ECHO may trigger on lag2 repeats.",
+          "classification": "SOURCE_CONDITIONED",
+          "fact": "flat"
+        },
+        {
+          "argument": "The noecho source freezes feedback. Under no adjacent emitted doubles, ADJ/RUN/PAIR feedback also freezes by induction, but this does not prove failure of flatness or partial-map noncommutation. ECHO may trigger on lag2 repeats.",
+          "classification": "SOURCE_CONDITIONED",
+          "fact": "noncommuting"
+        }
+      ],
+      "id": "C_ECHO",
+      "intrinsic_exclusion": false,
+      "scope": "1143 eight C/E clocks"
+    },
+    {
+      "facts": [
+        {
+          "argument": "The noecho source freezes feedback. Under no adjacent emitted doubles, ADJ/RUN/PAIR feedback also freezes by induction, but this does not prove failure of flatness or partial-map noncommutation. ECHO may trigger on lag2 repeats.",
+          "classification": "SOURCE_CONDITIONED",
+          "fact": "all83"
+        },
+        {
+          "argument": "The noecho source freezes feedback. Under no adjacent emitted doubles, ADJ/RUN/PAIR feedback also freezes by induction, but this does not prove failure of flatness or partial-map noncommutation. ECHO may trigger on lag2 repeats.",
+          "classification": "SOURCE_CONDITIONED",
+          "fact": "flat"
+        },
+        {
+          "argument": "The noecho source freezes feedback. Under no adjacent emitted doubles, ADJ/RUN/PAIR feedback also freezes by induction, but this does not prove failure of flatness or partial-map noncommutation. ECHO may trigger on lag2 repeats.",
+          "classification": "SOURCE_CONDITIONED",
+          "fact": "noncommuting"
+        }
+      ],
+      "id": "E_ECHO",
+      "intrinsic_exclusion": false,
+      "scope": "1143 eight C/E clocks"
+    },
+    {
+      "facts": [
+        {
+          "argument": "The noecho source freezes feedback. Under no adjacent emitted doubles, ADJ/RUN/PAIR feedback also freezes by induction, but this does not prove failure of flatness or partial-map noncommutation. ECHO may trigger on lag2 repeats.",
+          "classification": "SOURCE_CONDITIONED",
+          "fact": "flat"
+        },
+        {
+          "argument": "The noecho source freezes feedback. Under no adjacent emitted doubles, ADJ/RUN/PAIR feedback also freezes by induction, but this does not prove failure of flatness or partial-map noncommutation. ECHO may trigger on lag2 repeats.",
+          "classification": "SOURCE_CONDITIONED",
+          "fact": "noncommuting"
+        }
+      ],
+      "id": "C_RUN",
+      "intrinsic_exclusion": false,
+      "scope": "1143 eight C/E clocks"
+    },
+    {
+      "facts": [
+        {
+          "argument": "The noecho source freezes feedback. Under no adjacent emitted doubles, ADJ/RUN/PAIR feedback also freezes by induction, but this does not prove failure of flatness or partial-map noncommutation. ECHO may trigger on lag2 repeats.",
+          "classification": "SOURCE_CONDITIONED",
+          "fact": "all83"
+        },
+        {
+          "argument": "The noecho source freezes feedback. Under no adjacent emitted doubles, ADJ/RUN/PAIR feedback also freezes by induction, but this does not prove failure of flatness or partial-map noncommutation. ECHO may trigger on lag2 repeats.",
+          "classification": "SOURCE_CONDITIONED",
+          "fact": "flat"
+        },
+        {
+          "argument": "The noecho source freezes feedback. Under no adjacent emitted doubles, ADJ/RUN/PAIR feedback also freezes by induction, but this does not prove failure of flatness or partial-map noncommutation. ECHO may trigger on lag2 repeats.",
+          "classification": "SOURCE_CONDITIONED",
+          "fact": "noncommuting"
+        }
+      ],
+      "id": "E_RUN",
+      "intrinsic_exclusion": false,
+      "scope": "1143 eight C/E clocks"
+    },
+    {
+      "facts": [
+        {
+          "argument": "The noecho source freezes feedback. Under no adjacent emitted doubles, ADJ/RUN/PAIR feedback also freezes by induction, but this does not prove failure of flatness or partial-map noncommutation. ECHO may trigger on lag2 repeats.",
+          "classification": "SOURCE_CONDITIONED",
+          "fact": "flat"
+        },
+        {
+          "argument": "The noecho source freezes feedback. Under no adjacent emitted doubles, ADJ/RUN/PAIR feedback also freezes by induction, but this does not prove failure of flatness or partial-map noncommutation. ECHO may trigger on lag2 repeats.",
+          "classification": "SOURCE_CONDITIONED",
+          "fact": "noncommuting"
+        }
+      ],
+      "id": "C_PAIR",
+      "intrinsic_exclusion": false,
+      "scope": "1143 eight C/E clocks"
+    },
+    {
+      "facts": [
+        {
+          "argument": "The noecho source freezes feedback. Under no adjacent emitted doubles, ADJ/RUN/PAIR feedback also freezes by induction, but this does not prove failure of flatness or partial-map noncommutation. ECHO may trigger on lag2 repeats.",
+          "classification": "SOURCE_CONDITIONED",
+          "fact": "flat"
+        },
+        {
+          "argument": "The noecho source freezes feedback. Under no adjacent emitted doubles, ADJ/RUN/PAIR feedback also freezes by induction, but this does not prove failure of flatness or partial-map noncommutation. ECHO may trigger on lag2 repeats.",
+          "classification": "SOURCE_CONDITIONED",
+          "fact": "noncommuting"
+        }
+      ],
+      "id": "E_PAIR",
+      "intrinsic_exclusion": false,
+      "scope": "1143 eight C/E clocks"
+    }
+  ],
+  "secondary_counts": {
+    "dial_pairs": 10,
+    "text_clocks": 8
+  },
+  "status": "COMPLETE"
+}
