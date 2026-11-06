@@ -66,7 +66,7 @@ Tier-A call counts: `{canon(arm['tier_A_counts'])}`. Final counts: `{canon(arm['
 |---|---:|---:|---:|
 {chr(10).join(table)}
 
-The broad count intervals and almost unrestricted naming domains leave many local alternatives. Matching does not make those alternatives into a joint witness. Shared relaxation openness therefore offers no null discrimination. Exact per-call domains and saturation summaries remain in ignored bulk, with compact summaries in POWER1111.
+The broad count intervals and almost unrestricted naming domains leave many local alternatives. Matching does not make those alternatives into a joint witness. Shared relaxation openness therefore offers no null discrimination. Per-call domain sizes, clock interval widths and saturation summaries remain in ignored bulk, with compact summaries in POWER1111; exact domain sets can be regenerated from the frozen checker and inputs.
 
 Mean end-to-end call time is **{arm['mean_seconds']:.6f} seconds**. The five-packet full-family legality forecast, including 25% allowance, is **{arm['full_forecast_seconds']:.3f} seconds ({arm['full_forecast_seconds']/60:.2f} minutes)**. The frozen price rule would retain **{arm['subset_count_by_frozen_rule']} members** if power passed; price grants no access by itself. No decoder or gate price is attempted without an eligible Eye-open powered member.
 
