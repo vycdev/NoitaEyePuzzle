@@ -1,0 +1,80 @@
+{
+  "classes": {
+    "C0": {
+      "bank": "Any cyclic independent 27-subset. Choose an occupied anchor as coordinate0; all shared static chart freedom is absorbed into the injective glyph sites.",
+      "bank_size": 27,
+      "clock": "q=t+p_b*1[t>=s_b] mod83; independent body reset. s_b ranges from [49,49,25,6,10,6,21,21,21] through49; p_b in0..82; B intersect(B+1+p_b) empty ensures the insertion boundary has no doubles.",
+      "early_chart": "Identity.",
+      "late_chart": "At49, fix B+49+p_b pointwise. Order its complement by ((x*x+(b+1)*x)%83,x); rotate by a free k_b in0..55, with k_0=0. This strictly extends the1094 fixed7b+1 rotation and includes all gated REED16/ROTOR4/OFFSET4 rotations. One common static chart before these public late charts.",
+      "name": "PHASE_BANK",
+      "ring": 83
+    },
+    "C1": {
+      "coupling": "Every body uses the SAME glyph site X_g. Its preimage through E_b and the late chart must lie in B+q. Because the bank, phases, shared prefix, fixed boundary sites and late rule remain coupled, this does not reduce to independent per-body Hall tests.",
+      "early_chart": "At s_b, compose a free static site permutation E_b after the late chart if active. E_b fixes B+s_b+p_b pointwise. This contains the1102boundary-fixing swaps and strictly more.",
+      "extends": "C0",
+      "name": "BODY_CHART"
+    }
+  },
+  "containment": "All351gated1094bankmembers and all48gated1098REED16/ROTOR4/OFFSET4members specialize C0. All3538phase and1778early-swap1102members specialize C0/C1 respectively. Literal specialization431members is checked, including32sampled1102.",
+  "controls": [
+    {
+      "bytes": 7502,
+      "path": "results/marathon89_1103_20261106/REDUCED1103.json",
+      "sha256": "b5d1bfa33bf2eb0966a010b46381f0bb13652b007b1657ff8949f141cff66853"
+    },
+    {
+      "bytes": 530,
+      "path": "results/marathon89_1103_20261106/SETTLED_CONTROLS1103.json",
+      "sha256": "de23453304c8721c1345480001bcb527e94a8751dd724b607f022c2a7891066a"
+    },
+    {
+      "bytes": 165569,
+      "path": "results/marathon89_1103_20261106/FRESH_CONTROLS1103.json",
+      "sha256": "13362eef328655eaf1903bde172d1e2ad36527fbee30a44159088d68b99ba646"
+    },
+    {
+      "bytes": 106695,
+      "path": "results/marathon89_1103_20261106/FAULTS1103.json",
+      "sha256": "c54d308f1d9098f3495053c3d745d0154545b041592efe9b339a359c4a3ec3bc"
+    }
+  ],
+  "enumeration": "Block complete design parameter tuples, not naming. Deduplicate full ordered table signatures before class counts. Stop at2^20distinct designs,600seconds/call; caps UNKNOWN. Unused raw parameter aliases are not distinct designs.",
+  "files": [
+    {
+      "bytes": 7416,
+      "path": "scripts/m89_1103_inversion.py",
+      "sha256": "c6c8abda559e4a2e8c38f1c6cd639b7bb0d09d2304d321a3caec14da8abb21b2"
+    },
+    {
+      "bytes": 2845,
+      "path": "scripts/m89_1103_science.py",
+      "sha256": "dc98190d7eea4b7dca87691d73341342745963e08994557222e09a2067097d49"
+    },
+    {
+      "bytes": 6642,
+      "path": "scripts/m89_1103_controls.py",
+      "sha256": "7f9a7c4c684cdfa8fefec2220d1b4d04457ce7bcd8dd90123a95eeab0934739a"
+    },
+    {
+      "bytes": 6242,
+      "path": "scripts/m89_1103_stage1.py",
+      "sha256": "cb389c2840a3d91fd71fc64300137ea80408b6a13ce0a52c02eda6ac54f049eb"
+    }
+  ],
+  "framing": "933 independent body clocks; conventional header events retained; no Eye access yet.",
+  "gauge": "Common physical chart absorbed into X. Bank anchor normalized to0. Extra source-order rotations are not silently quotiented; exact full output-table signatures deduplicate any enumeration.",
+  "injectivity": "One distinct site X_g per observed glyph; all83labels therefore form a full bijection. No plaintext letters, source naming or selector.",
+  "opening": "Switches are strictly after each required fork; E1/W1 charts/clocks coincide through48, preserving the49mask. True source forks remain at2/5/9/20/24.",
+  "price_plan": {
+    "calls_per_class": [
+      "fresh first plant",
+      "fresh second plant",
+      "strict first-plant parent null"
+    ],
+    "cap_seconds": 90,
+    "pass_rule": "Every first-decision call must resolve SAT/UNSAT; two-solution price measured when SAT; measured calls must support a <600second Eye-call forecast. Any UNKNOWN first decision yields INVERSION_FAIL; Eye inversion forbidden then. No claim that finding two solutions completes enumeration.",
+    "solution_limit": 2
+  },
+  "status": "FROZEN_BEFORE_PRICE_AND_EYE"
+}
