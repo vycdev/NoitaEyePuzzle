@@ -12,7 +12,7 @@
     "run": false,
     "verdict": "NOT_RUN"
   },
-  "precise_blocker": "Stage1 mandatory stop after a master replay remains capped on its single allowed retry, or a wrong control value. Timeouts do not exclude any class.",
+  "precise_blocker": "Stage1 explicitly requires a stop if a matching master replay still caps after the single speed-lever retry. SYMMETRIC_RANK capped in that retry; no wrong value or uncaught fault occurred. This is the rule forbidding dependent stages, rather than a missing helper. Timeouts do not exclude any class.",
   "readable_Eye_text": false,
   "status": "DERIVE2_MASTER_WALL"
 }
