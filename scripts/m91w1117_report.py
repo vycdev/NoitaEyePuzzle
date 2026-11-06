@@ -1,0 +1,57 @@
+"""Write the owned report and lane-one handoff from compact receipts."""
+from m91w1117_common import *
+def links(name):return f'[{name}](../results/m91whole_1117_20261106/{name})'
+def main():
+ p=read(R/'POWER1117.json');c=read(R/'EYE_CENSUS1117.json');v=read(R/'REENCRYPTION1117.json');s=read(R/'SEED_REPLAY1117.json');pres=read(R/'PRESERVATION1117.json');res=read(R/'RESERVATIONS1117.json');clocks=[json.loads(z) for z in (R/'CLOCK1117.jsonl').read_text().splitlines()];eyes={r['model']:r for r in c['rows']}
+ assert not c['OPEN'] and not c['CAPPED']
+ table=[]
+ for row in p['models']:
+  m=row['model'];e=eyes.get(m);core=e['core'] if e else None
+  table.append('|'+ '|'.join([m,','.join(map(str,row['plant_keys'])),','.join(map(str,row['correct'])),','.join('—' if n is None else str(n) for n in row['null_keys']),row['verdict'],e['verdict']+'; 0 keys' if e else 'SKIPPED: unpowered',f'{e["null_OPEN"]}/{e["null_constructible"]}' if e else '—',str(core['facts']) if core else '—'])+'|')
+ text=f'''# M91WHOLE — whole-ciphertext census, step 1117
+
+No readable Eye text appeared. **All {len(c['DEAD'])} authorized POWERED recipes are DEAD under the frozen 933 framing**, each with zero complete legal keys and an independently verified deletion-minimal physical core. GRAY_JUMP was unpowered and was not tested on the Eye packet. No fresh owner gate, Eye decode or long-job request ran because no Eye-OPEN or capped recipe exists.
+
+Start **2026-11-06T09:26:13Z**, lane 3, hard limit **12,600 measured awake seconds**. All wall time on this nonsleeping Mac is charged; final validation reached {clocks[-1]['awake_seconds']:.3f} seconds. {links('CLOCK1117.jsonl')} records the UTC checks. One numerical worker/thread ran at a time; no subagents were used. Every stage was committed and pushed, with ordinary rebases when other lanes advanced main. Shared ledgers, maps, AGENTS.md and other pending files were untouched.
+
+The fixed model is the sixteen admitted public 1114 cumulative-ring recipes: A27 steps, an 83-site ring, unknown common reset q, arbitrary shared glyph naming sigma, and public nonlinear body charts after clock 49. QUINTIC and CUBIC_SORT remain outside the catalogue. **Passage equations are off throughout.** These are invented recipes whose public charts and step codebooks are not fitted. This work concerns whole-packet physical compatibility, not isomorph inversion or a discovered Eye law.
+
+{links('PINS1117.json')} pins PROPOSALS1114, the repaired native switch-edge predicate, CP reference, strict null kernel, SELECTOR1076, A27 v3 and the unchanged owner **98% plus proven equivalence** rule. {links('SOUNDNESS1117.md')} preceded controls. Every observed physical edge is enforced under its actual chart context, including unary same-glyph switch edges; exact injectivity, all observed-name assignments, every unobserved naming completion and every reset are enumerated. A complete set has at most 2^20 full keys. Every accepted key is streamed, rather than retaining only the first eight display witnesses. SELECTOR1076 ranks only complete sets, with no language pruning. A27 v3 is report-only.
+
+{links('CONTROLS1117.json')} passes **13 whole reduced full-key comparisons** against exhaustive n! naming/reset enumeration and CP-SAT, **13 full-size supplied-key plants** with true keys retained, **four independently proved same-chart nonzero-step faults**, and **12 frozen 1114 census replays at 27 keys each**. {links('CORE_CONTROLS1117.json')} adds **26 reduced native/literal/exhaustive SAT or UNSAT checks** and **three legal chart-switch double positives**. The initial comparison harness raised a NameError before comparing any sets; the native and CP calls both counted one key. {links('BUILD_REPAIR1117.json')} preserves the build failure and repair. The entire suite then passed; no scientific control mismatch was bypassed.
+
+Book freshness uses the repaired fail-closed filter and **exact paths from the earlier administrative inventory**, asserted before content access. It reads {res['audit']['observations']:,} administrative records over 1004 and 1006–1117, excluding running 1115/1116 namespaces, every 1066 alias, long jobs and other protected namespaces before access. {links('RESERVATIONS1117.json')} lists all missing/protected coverage and reservations; freshness is conditional on accessible committed metadata, not an audit of protected content. Fresh pilot books are **19001, All Aboard: A Story for Girls**, and **19002, Alice's Adventures Under Ground**; candidate 19000 failed the frozen size preflight. The inherited 1054/1076 builder uses verbatim prose windows with real copies and disclosed artificial joins, including two five-character bridges selected only for the fixed first-49 output mask. No key/book/null seed was redrawn from recovery outcomes.
+
+{links('PILOT1117.json')} and input hashes were pushed before calls; {links('OUTPUT_SEAL1117.json')} and every selection were pushed before answer grading. This is same-executor procedural separation, not independent-human or OS-enforced blindness. New seeds use the recipe index in PINS1117's admitted order: plants 1117200000+100*r+case; strict nulls 1117250000+100*r+case. The prior three JUMP recipes keep their frozen 1114 whole-physical pilot without new credit. All **26 new plants complete**, retain their true full keys and select at least **1,018/1,027 characters (99.12%)**; every selected alternative and planted text independently re-encrypt exactly. Three selections are exact. All **26 new strict nulls exhaust empty**. TERNARY_REVERSE's new plant counts are 27 and108; QUADRATIC_SORT's are27 and54; the other new counts are27 each. The nine usual residuals are body-first characters under another legal common reset, with joint constructive ciphertext-equivalence certificates.
+
+|Recipe|Pilot keys per plant|Correct /1,027|Pilot null keys|Pilot verdict|Eye census|Eye null OPEN|Core facts|
+|---|---|---|---|---|---|---|---|
+{chr(10).join(table)}
+
+The three prior recipes have four historical plants apiece; the thirteen new recipes have two apiece. **GRAY_JUMP remains UNPOWERED**: its fourth frozen 1114 null is NULL_LAW_INFEASIBLE because two locked chart-switch cells are equal while the null law requires no doubles. It was not replaced, credited as an empty null, or read against Eye data. This is not an exclusion of GRAY_JUMP. {links('POWER1117.json')} has the complete per-call power anatomy and timings.
+
+Before any grading, {links('PRICING_AMENDMENT1117.json')} prospectively sets a uniform **20-second native /25-second outer Eye-call budget** so even all16recipes' five-call batches fit2,000seconds. The fifteen POWERED recipes cost at most **1,875 seconds** for their75census calls, inside the35minute price. The fresh pilot itself retains its original30second call cap. This is a disclosed budget change before Eye access, not a recipe or recovery-outcome adjustment. The first attempt to push that amendment met an unstaged own clock append from the still-running pilot; the subsequent sequential output-seal checkpoint committed the clock and pushed both commits before grading.
+
+{links('FREEZE1117.json')} was pushed before the **single Eye source-packet import**. {links('EYE_INPUT_RECEIPT1117.json')} verifies the exact 92163ee3…933/959packet hash, c0 removal, nine lengths,83labels,36opening forks, first49mask and no doubles. The protocol discloses prior whole-nine labelling-invariant facts and makes no held-out or fresh-structure claim. Four strict Eye-parent null packets, seeds1117300000–1117300003, were sealed before census calls and shared across recipes. There are60null census calls on four shared packets, not60independent null draws.
+
+{links('EYE_CENSUS1117.json')} records **15 DEAD,0OPEN,0CAPPED**, each null OPEN rate **0/4**. Each zero is a complete physical census, not a search failure. Every core is deletion-minimal relative to the fixed public steps/charts and glyph bijection: independent literal finite enumeration proves the whole core UNSAT, and a separately checked coordinate witness makes every single-fact deletion SAT. These exclude only their respective fixed recipes and framing. The strict null law can retain the same contradictory core facts, so empty matched nulls are not independent evidence that Eye ciphertext is exceptional. No readable language threshold is inferred from these zeros.
+
+{links('STAGE4_DISPOSITION1117.json')} closes the false Eye-OPEN condition: **zero fresh gates,zero gate passes,zero Eye decodes**, and no REQUEST_DRAFT_1117_READY. The two-plant power pilots and prior1114diagnostics are not promoted into owner-gate credit.
+
+{links('REENCRYPTION1117.json')} independently re-encrypts **every {v['full_key_records']:,} emitted native full-key record**, covering {v['characters']:,} characters, recounts all {v['native_calls']} native key streams and checks all {v['CP_key_records']} CP keys. Counts across distinct packets are records, not a claim of that many distinct global keys. {links('SEED_REPLAY1117.json')} replays all26natural source/key/null draws and13reduced/full uniform control draws, plus all four shared Eye nulls. {links('NULL_PLAINTEXT_EXCLUSIONS1117.json')} independently excludes each parent plaintext at every83reset for all26new nulls ({26*83:,}reset contradictions), without outcome-conditioned redraw. {links('PRESERVATION1117.json')} confirms reference/owner/language pins and literal deletion witnesses. {links('GENERATED_MANIFEST1117.json')} records ignored bulk sizes/hashes and regeneration; `scripts/m91w1117_regenerate.py --synthetic` reconstructs synthetic science in a new ignored directory without Git or Eye access. No private fixture, historical answer, concurrent protected output, game/Steam/save/login, contact/post, global install, unrelated-process intervention, settings change, power/event-log access or other-clone write occurred.
+
+NEXT: Build a public step-codebook and chart compatibility screen from the certified physical cycle and opposed-edge cores, then test fresh synthetic recipes that pass it before any further Eye census.
+'''
+ (ROOT/'notes/M91WHOLE_20261106.md').write_text(text)
+ (ROOT/'notes/pending/step1117_IDEAS_ROWS.md').write_text('''# Step 1117 lane 3 handoff
+
+All fifteen POWERED Marathon91whole-ciphertext recipes exhaust to zero Eye keys under933framing, with deletion-minimal independently literal-verified physical cores and matched null OPEN rates0/4. The thirteen new two-plant pilots all recover at least1,018/1,027characters with certified equivalence and26/26empty strictnulls; GRAY_JUMP is unpowered because its prior fourth null law is infeasible, so no Eye test, fresh gate or Eye decode runs for it.
+
+|Tier|Candidate|Result|Scope and receipt|
+|---|---|---|---|
+|1|M91WHOLE1117: physical census, passage equations off|NOTHING for15fixed recipes under933; GRAY_JUMP untested|13reduced exhaustive/CP comparisons,13full controls,4proven faults,12historical27-key replays;26new plants>=99.12%,26nulls empty;15EyeDEAD,60nullcalls empty,all cores deletion-minimal; no gate/decode/readable Eye text. notes/M91WHOLE_20261106.md; results/m91whole_1117_20261106/.|
+
+NEXT: Build a public step-codebook and chart compatibility screen from the certified physical cycle and opposed-edge cores, then test fresh synthetic recipes that pass it before any further Eye census.
+''')
+ clock('report_complete');checkpoint('final whole-ciphertext exclusions report and lane-one handoff')
+if __name__=='__main__':main()
