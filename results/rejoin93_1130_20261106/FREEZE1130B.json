@@ -1,0 +1,80 @@
+{
+  "Eye_parent_null_seeds": [
+    1130300000,
+    1130300001,
+    1130300002,
+    1130300003
+  ],
+  "all4mechanical_settings": true,
+  "all83factorialnamings": true,
+  "before_Eye_arm": true,
+  "cap_seconds": 600,
+  "files": [
+    {
+      "bytes": 6901,
+      "path": "scripts/rj1130_free_sat.py",
+      "sha256": "83d2f005623b27d57592ff789d5fc5433752d1c10115776fadf84a69f55c8dee"
+    },
+    {
+      "bytes": 1731,
+      "path": "scripts/rj1130_free_oracle.cpp",
+      "sha256": "dde23594e791e62aa24f5c7f5f81e2b3ba91ede6bdebea0be01849705c20d37d"
+    },
+    {
+      "bytes": 9437,
+      "path": "scripts/rj1130_stage4.py",
+      "sha256": "ffb0cee472b47cc3d85cedfaf6ddff101af746a2e85cadc750d71c3f8c3d90db"
+    },
+    {
+      "bytes": 1494,
+      "path": "scripts/rj1130_free_check.cpp",
+      "sha256": "db6f65c1c0c9333fadbc9e3cb26e2f001707db7531dd174db6b5049d0180c444"
+    },
+    {
+      "bytes": 4336,
+      "path": "scripts/rj1130_free_certificate.py",
+      "sha256": "b0b44908ae574ee4531aa5d0d337e766e31ee55da7cdeed5f66a707e2f36fce0"
+    }
+  ],
+  "independent_checks": {
+    "bytes": 5957,
+    "path": "results/rejoin93_1130_20261106/FREE_CERTIFICATES1130.json",
+    "sha256": "1fc749ef893179fe401617bc8fa568f77de997e756d0f01ae3bc5f604d3c2eea"
+  },
+  "input_reuse": "Reuse only step1130 single authenticated import; no new raw access.",
+  "language_rule": "Legality oracle alone; do not print or score fitted Eye decodes before a fresh owner gate passes.",
+  "operators": [
+    "STABLE_EXTRACT"
+  ],
+  "parent_freeze": {
+    "bytes": 4771,
+    "path": "results/rejoin93_1130_20261106/FREEZE1130.json",
+    "sha256": "2d09b876a531ec67618e856cbc46ad779c3915d8527c5c14c11bc53fd61ecf35"
+  },
+  "pilot": {
+    "bytes": 5738,
+    "path": "results/rejoin93_1130_20261106/FREE_PILOT1130.json",
+    "sha256": "ce5d01cd9f0e9b2129c53ec1f591a1d0593461b8b3b78335f83e3245f9501db7"
+  },
+  "pilot_freeze": {
+    "bytes": 2117,
+    "path": "results/rejoin93_1130_20261106/PILOT_FREEZE1130.json",
+    "sha256": "be1d3992a83c6985f816b88ca02f3bcf536c39a9948f2a782c3df90d7072d62c"
+  },
+  "presentation_change": {
+    "bytes": 1134,
+    "path": "results/rejoin93_1130_20261106/PRESENTATION_CHANGE1130.json",
+    "sha256": "e5462002e5668f1650f5024cbe316d0f5cb839fea9e14a467edf73bc0d63a925"
+  },
+  "presentation_recheck": {
+    "bytes": 1021,
+    "path": "results/rejoin93_1130_20261106/FREE_RECHECK1130.json",
+    "sha256": "681d382d74fd01bc313fff1c70f146fcd51ea73220ca80261c80e22bbb5fdcab"
+  },
+  "verdicts": {
+    "CAPPED": "Any setting incomplete, even if no legalkey found. Counts are lowerbounds only.",
+    "DEAD": "EverymechanicalSATmodel exhausts, no naming survives; independent nogood replay and UNSATcheck required before certified exclusion.",
+    "OPEN": "Complete positive key count; allkeys independently reencrypt.",
+    "REQUEST_DRAFT_1130_READY": "Only powered capped runs with measured supported completion estimate <=40h; never submit."
+  }
+}

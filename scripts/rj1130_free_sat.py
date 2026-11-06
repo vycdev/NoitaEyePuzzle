@@ -34,6 +34,23 @@ def literal_free(m,k,naming,ct,n=83,A=27):
         out.append(text)
     return out
 
+def literal_free_legal(m,k,naming,ct,n=83,A=27):
+    """Physical legality only; never collect or emit an Eye plaintext."""
+    pos0=[0]*n
+    for origin,g in enumerate(naming):pos0[g]=origin
+    push=[]
+    for u in actions(m,k,n,A):
+        q=[0]*n
+        for dest,src in enumerate(u):q[src]=dest
+        push.append(q)
+    for row in ct:
+        pos=list(pos0)
+        for g in row:
+            a=pos[g]
+            if a>=A:return False
+            pos=[push[a][x]for x in pos]
+    return True
+
 def literal_nogood(m,k,ct,body,depth,fixed,n=83,A=27,node_cap=100000):
     # Independent direct glyph-at-site branch enumeration for clause controls.
     U=actions(m,k,n,A);origin_of=dict(fixed);used=set(origin_of.values());nodes=0
@@ -72,8 +89,13 @@ def enumerate_free(m,ct,label,cap=600,n=83,A=27,verify_clauses=False):
                 if not bad:
                     naming=[0]*n
                     for g,s in enumerate(mapping):naming[s]=g
-                    text=literal_free(m,k,naming,ct,n,A);assert text is not None
-                    witnesses.append(dict(mechanical=k,naming=naming,text=text));sat.add_clause([-(g*n+mapping[g]+1)for g in range(n)])
+                    if label.startswith('free_Eye'):
+                        assert literal_free_legal(m,k,naming,ct,n,A)
+                        witnesses.append(dict(mechanical=k,naming=naming))
+                    else:
+                        text=literal_free(m,k,naming,ct,n,A);assert text is not None
+                        witnesses.append(dict(mechanical=k,naming=naming,text=text))
+                    sat.add_clause([-(g*n+mapping[g]+1)for g in range(n)])
                 else:
                     for b in range(N):
                         if depth[b]==len(ct[b]):continue

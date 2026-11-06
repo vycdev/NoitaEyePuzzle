@@ -12,7 +12,7 @@ def run(m,packet,label,cap=CAP):
         try:subprocess.run([sys.executable,str(ROOT/'scripts/rj1130_free_sat.py'),m,str(ip),label,str(cap)],stdout=out,stderr=err,check=True,timeout=cap+15)
         except subprocess.TimeoutExpired:timed=True
     obj=read(G/f'outputs/{label}.json')if not timed else dict(status='CAPPED',reason='own_child_watchdog',keys=0,witnesses=[],settings=[])
-    for w in obj['witnesses']:assert literal_free(m,w['mechanical'],w['naming'],packet)is not None
+    for w in obj['witnesses']:assert literal_free_legal(m,w['mechanical'],w['naming'],packet)
     rec=dict(label=label,cap=cap,seconds=time.monotonic()-start,input=pin(ip),stdout=pin(op),stderr=pin(ep),output=pin(G/f'outputs/{label}.json')if not timed else None)
     return obj,rec
 
@@ -62,7 +62,9 @@ def pilot():
 def eye():
     clock('stage4_freezeB_before')
     assert read(R/'FREE_CONTROLS1130.json')['status']=='PASS'
-    write(R/'FREEZE1130B.json',dict(before_Eye_arm=True,parent_freeze=pin(R/'FREEZE1130.json'),pilot_freeze=pin(R/'PILOT_FREEZE1130.json'),pilot=pin(R/'FREE_PILOT1130.json'),operators=CHOSEN,all4mechanical_settings=True,all83factorialnamings=True,cap_seconds=CAP,Eye_parent_null_seeds=list(range(1130300000,1130300004)),input_reuse='Reuse only step1130 single authenticated import; no new raw access.',verdicts=dict(DEAD='EverymechanicalSATmodel exhausts, no naming survives; independent nogood replay and UNSATcheck required before certified exclusion.',OPEN='Complete positive key count; allkeys independently reencrypt.',CAPPED='Any setting incomplete, even if no legalkey found. Counts are lowerbounds only.',REQUEST_DRAFT_1130_READY='Only powered capped runs with measured supported completion estimate <=40h; never submit.'),language_rule='Legality oracle alone; do not print or score fitted Eye decodes before a fresh owner gate passes.',files=[pin(ROOT/'scripts'/s)for s in ['rj1130_free_sat.py','rj1130_free_oracle.cpp','rj1130_stage4.py']]))
+    assert read(R/'FREE_CERTIFICATES1130.json')['status']=='PASS'
+    assert read(R/'FREE_RECHECK1130.json')['status']=='PASS'
+    write(R/'FREEZE1130B.json',dict(before_Eye_arm=True,parent_freeze=pin(R/'FREEZE1130.json'),pilot_freeze=pin(R/'PILOT_FREEZE1130.json'),pilot=pin(R/'FREE_PILOT1130.json'),operators=CHOSEN,all4mechanical_settings=True,all83factorialnamings=True,cap_seconds=CAP,Eye_parent_null_seeds=list(range(1130300000,1130300004)),presentation_change=pin(R/'PRESENTATION_CHANGE1130.json'),independent_checks=pin(R/'FREE_CERTIFICATES1130.json'),presentation_recheck=pin(R/'FREE_RECHECK1130.json'),input_reuse='Reuse only step1130 single authenticated import; no new raw access.',verdicts=dict(DEAD='EverymechanicalSATmodel exhausts, no naming survives; independent nogood replay and UNSATcheck required before certified exclusion.',OPEN='Complete positive key count; allkeys independently reencrypt.',CAPPED='Any setting incomplete, even if no legalkey found. Counts are lowerbounds only.',REQUEST_DRAFT_1130_READY='Only powered capped runs with measured supported completion estimate <=40h; never submit.'),language_rule='Legality oracle alone; do not print or score fitted Eye decodes before a fresh owner gate passes.',files=[pin(ROOT/'scripts'/s)for s in ['rj1130_free_sat.py','rj1130_free_oracle.cpp','rj1130_stage4.py','rj1130_free_check.cpp','rj1130_free_certificate.py']]))
     checkpoint('FREEZE1130B free naming Eye arm after sealed pilot')
     rel=str((R/'FREEZE1130B.json').relative_to(ROOT));assert subprocess.check_output(['git','show','origin/main:'+rel])==(R/'FREEZE1130B.json').read_bytes()
     ct=read(G/'inputs/EYE_INPUT.json')['ciphertext'];nulls=read(R/'EYE_NULLS1130.json')['rows'];rows=[]
