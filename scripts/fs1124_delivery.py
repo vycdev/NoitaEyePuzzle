@@ -98,6 +98,17 @@ NEXT: {NEXT}
 '''
  (ROOT/'notes/pending/step1124_IDEAS_ROWS.md').write_text(pending)
 
+def canonical_seed_replay():
+ # JSON is the committed comparison domain: tuples serialize as arrays.
+ # Only this post-seal verifier is wrapped; frozen generation/solving is untouched.
+ import fs1124_close as close
+ original_source,original_null=close.source_join_d,close.strict_null
+ def source(*args,**kwargs):return json.loads(json.dumps(original_source(*args,**kwargs)))
+ def null(*args,**kwargs):return json.loads(json.dumps(original_null(*args,**kwargs)))
+ try:
+  close.source_join_d=source;close.strict_null=null;close.replay_seeds()
+ finally:close.source_join_d=original_source;close.strict_null=original_null
+
 def main():
- clock('stage5_before');assert read(R/'PILOT_VERDICTS1124.json')['verdict']=='FREESTEP_WALL';reencrypt();replay_seeds();preservation();report();anatomy();clock('stage5_scientific_checks_complete');readable_report();clock('stage5_complete');manifest();checkpoint('stage5 literal replay seed recount wall anatomy manifest and final report')
+ clock('stage5_before');assert read(R/'PILOT_VERDICTS1124.json')['verdict']=='FREESTEP_WALL';reencrypt();canonical_seed_replay();preservation();report();anatomy();clock('stage5_scientific_checks_complete');readable_report();clock('stage5_complete');manifest();checkpoint('stage5 literal replay seed recount wall anatomy manifest and final report')
 if __name__=='__main__':main()
