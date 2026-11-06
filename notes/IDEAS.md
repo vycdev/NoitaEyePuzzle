@@ -1,6 +1,6 @@
 ## November 6, 2026 — CRIBBATCH step 1127
 
-We are testing a faster way to try supplied opening text against forty puzzle decks. The new program must first agree with earlier synthetic results and pass fresh planted puzzles. Its menu contains 5,520 opening guesses, of which the earlier run tried 25. No new Eye input has been opened at this checkpoint. Completed parallel research is being folded into this shared record while running tasks remain deferred.
+An independent batch program passed small exhaustive checks and four known-key puzzle controls. It matched the long-opening synthetic results but ran out of time on one shorter-opening replay that the earlier program completed. The required stop rule kept the fresh recovery gate and all Eye tests unrun. No readable Eye text appeared, and only the earlier 25 of 5,520 opening guesses remain tried. The next task is to fix the slow short-opening case and timer checks before repeating synthetic validation.
 
 <!-- BEGIN_DAILY_STEP1122 -->
 ## Daily summary — November 6, 2026, step 1122
@@ -25213,3 +25213,19 @@ No readable Eye text appeared while testing five hidden-step families on the 15 
 |1|WIDEN1121 controls and independent replay|12 exhaustive reduced comparisons; four full-size true-key controls; four faults; four zero-bit replays; 2,756 literal key records|results/widen_1121_20261106/CONTROLS1121.json; REENCRYPTION1121.json|
 
 NEXT: Port cached edge supports into the full key census, then run a fresh 56-offset BITREVERSE/GRAY power pilot before any broader Eye census.
+
+
+FREESTEP1123 built a symbolic codebook census and matched12reduced exhaustive key sets, but the first full-size independent SAT assertion failed. The mandatory FAILED_CONTROL rule stopped all pilot/Eye/gate work; no readable text or Eye access occurred.
+
+|Tier1 row|Hypothesis/test|Result|
+|---|---|---|
+|1123/symbolic hidden codebook|Joint CP-SAT q,sigma,D; R0–R4; exact reduced exhaustive comparison|UNCLEAR:12/12reduced sets equal;1full primary SAT/1key; independent SAT assertion failed with status not retained. FAILED_CONTROL stops progression; no EXCLUDES/POWERED/Eye verdict.|
+|1123/FREE source-label quotient|Sort distinct D and lift source permutations|PASS as finite control:4reduced R4cases exactly lift through3!or4! to every ordered codebook solution; no coordinate quotient.|
+|1123/1081 applicability|Repeated-edge parent rank contradiction|NOTHING as universal ciphertext certificate: it requires prescribed source ranks; no Eye read or core.|
+
+Detailed report: [FREESTEP](../FREESTEP_20261106.md). No new cipher SIGNAL or Tier2 promotion.
+
+
+| Tier | Idea / scope | Result | Evidence |
+|---|---|---|---|
+|1|new1770 / CRIBBATCH1127: independent batched crib engine and exact CRIBSHARE1122 replay before full151menu|UNCLEAR / FAILED_CONTROL:12reduced packets,36exhaustive+36shuffle comparisons,4supplied plants,4faults pass;992distinct151calls agree; one completed18call becomesCAPPED; no fresh gate or Eye calls|[CRIBBATCH note](CRIBBATCH_20261106.md); results/cribbatch_1127_20261106/REPLAY1127.json|

@@ -1,0 +1,76 @@
+{
+  "binary": {
+    "bytes": 99320,
+    "path": "generated/cb1127/batch",
+    "sha256": "c16dfdba592ba310f2ef54dae7ae6437e19dcca89ccf1b94ff50cb0a569558cb"
+  },
+  "bytes": 54922290,
+  "commands_are_documentation_not_authorization": true,
+  "dependencies": {
+    "compiler": "Apple clang version 21.0.0 (clang-2100.3.34.2)",
+    "python": "3.12.15 (main, Sep 30 2026, 22:04:19) [Clang 21.1.8 ]"
+  },
+  "files": 24,
+  "index": {
+    "bytes": 4163,
+    "path": "generated/cb1127/generated_manifest.json",
+    "sha256": "56c04838f9fbf4244fda326ba2f44c27e80d687351afa4c01e5c15bbd47d881e"
+  },
+  "owned_scripts": [
+    {
+      "bytes": 19711,
+      "path": "scripts/cb1127_close.py",
+      "sha256": "5f934715338f8a37ec5d336dbb186190896cb8a419593bfde0a4ee08ff4138db"
+    },
+    {
+      "bytes": 3414,
+      "path": "scripts/cb1127_common.py",
+      "sha256": "0e912314664f7cece832a632d6037cf40fe4af736daaf0526a6da62c76076493"
+    },
+    {
+      "bytes": 6251,
+      "path": "scripts/cb1127_controls.py",
+      "sha256": "ece767a8876223c78cbf02c4a54478ab413577eaa5fade97c7559365029c5f4d"
+    },
+    {
+      "bytes": 11142,
+      "path": "scripts/cb1127_native.cpp",
+      "sha256": "206604f598c4ffdb27d8b1c16b068c94576d1382376f9537f2dbb4111ab7af14"
+    },
+    {
+      "bytes": 2814,
+      "path": "scripts/cb1127_runner.py",
+      "sha256": "621f7d0498a5e7db93ba0165ccc7297e22a10792037e37bcd7013481830e7b20"
+    },
+    {
+      "bytes": 7379,
+      "path": "scripts/cb1127_stage0.py",
+      "sha256": "914128850d7573597d5c130906bec3db659824f06e52f50e1c9b7f31b982fc6c"
+    }
+  ],
+  "regeneration": [
+    "/Users/vycdev/eyeloop/venv/bin/python -B scripts/cb1127_stage0.py",
+    "/Users/vycdev/eyeloop/venv/bin/python -B scripts/cb1127_controls.py controls",
+    "/Users/vycdev/eyeloop/venv/bin/python -B scripts/cb1127_controls.py replay # expected FAILED_CONTROL; never proceed to Eye",
+    "/Users/vycdev/eyeloop/venv/bin/python -B scripts/cb1127_close.py"
+  ],
+  "seeds": {
+    "control_shuffle": [
+      11271000,
+      11271001,
+      11271002,
+      11271003,
+      11271004,
+      11271005,
+      11271006,
+      11271007,
+      11271008,
+      11271009,
+      11271010,
+      11271011
+    ],
+    "fresh_gate_nulls": "UNGENERATED",
+    "fresh_gate_plants": "UNGENERATED"
+  },
+  "sources": "No source content fetched; inherited administrative pins and immutable synthetic fixtures only."
+}

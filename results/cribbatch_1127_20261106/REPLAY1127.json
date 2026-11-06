@@ -1,0 +1,74 @@
+{
+  "calls_materialized": 3422,
+  "continued_search_after_detection": 0,
+  "disagreements": [
+    {
+      "historical_label": "pilot_r18_wrong2_c6_u253",
+      "label": "replay2993",
+      "new": "CAPPED",
+      "nodes": 1024,
+      "old": "EMPTY",
+      "rung": 18,
+      "seconds": 12.531572625,
+      "uid": 253
+    }
+  ],
+  "distinct_calls": 2005,
+  "duplicate_calls": 1417,
+  "duplicate_cause": "Adapter concatenated the initial1530row seal with the full2016row completion seal; completion already contains the initial rows. Repeated outputs are not new coverage. Original adapter and raw files preserved without retry.",
+  "input": {
+    "bytes": 12093408,
+    "path": "generated/cb1127/runs/replay1122_synthetic.txt",
+    "sha256": "56e1a2eea9a4c8fa85ca9a04ad22ca069b4f7c1f67e80a445d8135ac6e6a4c9f"
+  },
+  "output": {
+    "bytes": 439807,
+    "path": "generated/cb1127/runs/replay1122_synthetic.jsonl",
+    "sha256": "466d9fec504e763036ae39f435170f41ba52abbc02ec039c9e84cfb16c20ce69"
+  },
+  "prefix_comparisons_before_first_disagreement": 1574,
+  "speed": {
+    "null": {
+      "batch_native_max": 2.8541e-05,
+      "batch_native_median": 9.58e-07,
+      "batch_native_total": 0.000409906,
+      "calls": 288,
+      "comparison": "Native call time excludes reused topology setup and input/output; historical wall includes launch/setup. Descriptive only, not a completed wall-time benchmark or price.",
+      "historical_subprocess_wall_median": 0.05965795798692852,
+      "historical_subprocess_wall_total": 17.032148455560673
+    },
+    "true": {
+      "batch_native_max": 0.116547375,
+      "batch_native_median": 4.229e-06,
+      "batch_native_total": 0.378656716,
+      "calls": 192,
+      "comparison": "Native call time excludes reused topology setup and input/output; historical wall includes launch/setup. Descriptive only, not a completed wall-time benchmark or price.",
+      "historical_subprocess_wall_median": 0.059964771004160866,
+      "historical_subprocess_wall_total": 12.17239846038865
+    },
+    "wrong": {
+      "batch_native_max": 2.7333e-05,
+      "batch_native_median": 9.17e-07,
+      "batch_native_total": 0.000728412,
+      "calls": 512,
+      "comparison": "Native call time excludes reused topology setup and input/output; historical wall includes launch/setup. Descriptive only, not a completed wall-time benchmark or price.",
+      "historical_subprocess_wall_median": 0.0574822079797741,
+      "historical_subprocess_wall_total": 32.58787182706874
+    }
+  },
+  "static_closeout_recount": true,
+  "status": "FAILED_CONTROL",
+  "subsequent_outputs": "Batch had finished before Python comparison; static closeout compares existing bytes only, never resumes the stopped run.",
+  "timing_fields_excluded": true,
+  "unique_agreement": {
+    "(151, True)": 992,
+    "(18, False)": 1,
+    "(18, True)": 349,
+    "(52, True)": 663
+  },
+  "unique_by_rung": {
+    "151": 992,
+    "18": 350,
+    "52": 663
+  }
+}
