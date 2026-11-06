@@ -1,0 +1,237 @@
+{
+  "faults": [
+    {
+      "independent_key_count": 0,
+      "kind": "reset_initial_bank_pigeonhole",
+      "model": {
+        "A": 2,
+        "K": 3,
+        "arm": "U",
+        "bank": [
+          0,
+          1
+        ],
+        "edges": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ]
+        ],
+        "m": 1,
+        "n": 4,
+        "name": "custom",
+        "s": 0
+      },
+      "packet": [
+        [
+          0
+        ],
+        [
+          1
+        ],
+        [
+          2
+        ]
+      ],
+      "premise": "Three different reset glyphs require three distinct initial bank sites, but the bank has two."
+    },
+    {
+      "attempt": 0,
+      "independent_key_count": 0,
+      "kind": "different_body_maps_only",
+      "model": {
+        "A": 2,
+        "K": 3,
+        "arm": "U",
+        "bank": [
+          0,
+          1
+        ],
+        "edges": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ]
+        ],
+        "m": 1,
+        "n": 4,
+        "name": "custom",
+        "s": 0
+      },
+      "packet": [
+        [
+          2,
+          2,
+          2,
+          0,
+          0,
+          3,
+          2,
+          2,
+          0
+        ],
+        [
+          2,
+          0,
+          2,
+          0,
+          2,
+          2,
+          0,
+          1,
+          3
+        ]
+      ],
+      "per_body_witness": {
+        "h": [
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            2
+          ]
+        ],
+        "naming": [
+          0,
+          2,
+          1,
+          3
+        ],
+        "plaintext": [
+          [
+            1,
+            0,
+            0,
+            1,
+            0,
+            1,
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            1,
+            0,
+            0,
+            1,
+            1
+          ]
+        ]
+      },
+      "premise": "A common naming and two different maps physically reencrypt both bodies; exhaustive enumeration proves no common naming/map exists."
+    },
+    {
+      "attempt": 0,
+      "independent_key_count": 0,
+      "kind": "exhaustively_impossible_packet",
+      "model": {
+        "A": 2,
+        "K": 3,
+        "arm": "U",
+        "bank": [
+          0,
+          1
+        ],
+        "edges": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ]
+        ],
+        "m": 1,
+        "n": 4,
+        "name": "custom",
+        "s": 0
+      },
+      "packet": [
+        [
+          1,
+          1,
+          0,
+          1,
+          0,
+          0,
+          2
+        ],
+        [
+          2,
+          1,
+          2,
+          3,
+          2,
+          2,
+          2
+        ]
+      ],
+      "premise": "Every naming and common map fails independent deterministic physical decoding."
+    },
+    {
+      "attempt": 0,
+      "independent_key_count": 0,
+      "kind": "exhaustively_impossible_packet",
+      "model": {
+        "A": 2,
+        "K": 3,
+        "arm": "U",
+        "bank": [
+          1,
+          2
+        ],
+        "edges": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ]
+        ],
+        "m": 1,
+        "n": 5,
+        "name": "custom",
+        "s": 1
+      },
+      "packet": [
+        [
+          2,
+          1,
+          2,
+          4,
+          3,
+          4,
+          3
+        ],
+        [
+          3,
+          0,
+          2,
+          0,
+          1,
+          0,
+          1
+        ]
+      ],
+      "premise": "Every naming and common map fails independent deterministic physical decoding."
+    }
+  ],
+  "proved_before_solver_calls": true
+}
