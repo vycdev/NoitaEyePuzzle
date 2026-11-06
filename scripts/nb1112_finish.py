@@ -25,7 +25,7 @@ def replay():
  clock('stage5_seed_replay_before');seal=read(R/'PILOT_INPUT_SEAL1112.json');rows=[];prepare_nulls()
  for c in seal['rows']:
   x=read(ROOT/c['answer']['path']);fresh=natural(x['model'],c['seed'],c['book']);assert fresh==x
-  child,cert=make_null(None,x['ciphertext'],c['null_seed'],truth=None);assert child==read(ROOT/c['null']['path'])['ciphertext']and cert==read(ROOT/c['null_certificate']['path'])
+  child,cert=make_null(None,x['ciphertext'],c['null_seed'],truth=None);assert child==read(ROOT/c['null']['path'])['ciphertext']and json.loads(json.dumps(cert))==read(ROOT/c['null_certificate']['path'])
   rows.append(dict(case=c['case'],source_seed=c['seed'],null_seed=c['null_seed'],plaintext_naming_ciphertext_source_exact=True,null_and_rejection_history_exact=True,strict_checks=cert['checks']))
  # Verify exposed truth telemetry cannot change solver output, using the widest
  # four pilot calls and replaying without the comparison-only truth map.
@@ -37,6 +37,7 @@ def replay():
  write(R/'SEED_REPLAY1112.json',dict(status='PASS',plants=len(rows),strict_nulls=len(rows),rows=rows,truth_telemetry_off=telemetry,no_output_conditioned_resampling=True,source_book_raw_and_normalized_pins_rechecked=all(pin(b[k]['path'])==b[k]for b in read(R/'SOURCES1112.json')['books']for k in ['raw','normalized'])))
 def disposition():
  p=read(R/'PILOT1112.json');assert p['status']=='NAMEBEAM_WALL','Passing pilot requires Stage3, do not finish early'
+ if(R/'GATE_EYE_DISPOSITION1112.json').exists():pushed(R/'GATE_EYE_DISPOSITION1112.json');return
  write(R/'GATE_EYE_DISPOSITION1112.json',dict(pilot='NAMEBEAM_WALL',stage3='SKIPPED_BY_EXPLICIT_TASK_BRANCH',fresh_owner_gate_cases=0,FREEZE1112='NOT_ISSUED',stage4='SKIPPED_GATE_NOT_AUTHORIZED',Eye_sweeps=0,Eye_parent_nulls=0,Eye_raw_reads=0,Eye_cached_reads=0,REQUEST_DRAFT_1112_READY=False,gate_books_generated=0,reason='No tested width recovers at least3of4plants, even with the true member supplied. Pruned empty beams are heuristic failures, not proofs of family impossibility or null discrimination. Owner gate unchanged.',owner_rule_sha256=hashlib.sha256((ROOT/'AGENTS.md').read_text().split('# Superseded:')[0].encode()).hexdigest()))
  clock('stage3_and_stage4_skipped',reason='NAMEBEAM_WALL');checkpoint('stage3 and stage4 disposition no recovery gate or Eye access')
 def survival():
@@ -81,7 +82,7 @@ The original eight longer controls passed. Supplemental shallow control8 exposed
 
 ## Fresh source and strict-null pilot
 
-The corrected fail-closed freshness audit checks **{audit['observations']} accessible allowlisted administrative metadata observations** over1004 and1006–1112. The filename allowlist is asserted before every content batch/read; protected aliases and input/output/generated/truth namespaces are excluded. books and used_ids are parsed. Missing/excluded descriptors: {','.join(map(str,audit['missing_steps']))}. The own1112 descriptor was not yet committed at audit time. Coverage is conditional on accessible metadata, not a claim about protected contents.
+The corrected fail-closed freshness audit checks **{audit['observations']} accessible allowlisted administrative metadata observations** over1004 and1006–1112. The filename allowlist is asserted before every content batch/read; protected aliases and input/output/generated/truth namespaces are excluded. books and used_ids are parsed. Missing/excluded descriptors: {','.join(map(str,audit['missing_steps']))}. The own1112 descriptor was not yet committed at audit time. Coverage is conditional on accessible metadata, not a claim about protected contents. The initial Git filename inventory covered tracked results paths before top-level/tag filtering; only asserted allowlisted administrative blobs were read. The regeneration script tightens filename enumeration to top-level JSON pathspecs with protected aliases excluded before listing.
 
 177 candidate book IDs were reserved before source reads. Four prospectively title-approved prose books supply one plant each:224 A pair of blue eyes;767 Agnes Grey;1093 The Beast in the Jungle;1164 The iron heel. Source law is the established1054/1076 verbatim-window builder with no copy overlays, disclosed artificial framing joins and member-conditioned four-character windows for the fixed first49mask. All36 reset forks, lengths and first49mask hold; no random letter edits are used. Three of four planted truth texts pass A27v3; the first misses the word-cost criterion despite its four-gram score passing. This source limitation is disclosed and no plant is redrawn.
 
