@@ -15,18 +15,28 @@ def polished(text):
   'readabletext':'readable text','publicprose':'public prose',
   'parentnulls':'parent nulls','gatecredit':'gate credit',
   'class-fact':'class/fact',
+  'Nzeros':'`N` zeros',
+  'the`':'the `',
+  'SHA`':'SHA `',
+  'zero_digits>=N':'`zero_digits >= N`',
+  'distinct labels exceeds':'distinct labels exceed',
+  'PG72490,72495,72499and72500':'PG72490, PG72495, PG72499 and PG72500',
+  'The small reset/continuous controls do not masquerade as a full class/carry cross-product test.':'The small controls cover reset and continuous toy state. Full carry ports remain UNKNOWN.',
  }
  for a,b in replacements.items():text=text.replace(a,b)
  text=re.sub(r'1\.396872017456698[0-9]+E-27','`1.396872017456699e-27`',text)
- pieces=re.split(r'(`[^`]*`|\]\([^)]+\))',text)
+ pieces=re.split(r'(`[^`]*`|\]\([^)]+\)|\d{4}-\d{2}-\d{2}T[0-9:.+Z-]+)',text)
  for i,p in enumerate(pieces):
-  if p.startswith('`') or p.startswith(']('):continue
+  if p.startswith('`') or p.startswith('](') or re.match(r'\d{4}-\d{2}-\d{2}T',p):continue
   p=re.sub(r'(?<=[a-z])(?=\d)',' ',p)
   p=re.sub(r'(?<=\d)(?=[A-Za-z])',' ',p)
   p=re.sub(r'(?<=[a-z])(?=[A-Z])',' ',p)
   p=re.sub(r'(?<=[A-Z]{2})(?=[a-z])',' ',p)
   p=re.sub(r'\b(SAT|UNSAT|EMPTY|WALL)(?=\d)',r'\1 ',p)
   p=re.sub(r'!(?=[a-z])','! ',p)
+  p=re.sub(r',(?=[A-Za-z])',', ',p)
+  p=re.sub(r'(?<=[A-Za-z]),(?=\d)',', ',p)
+  p=re.sub(r';(?=[A-Za-z0-9])','; ',p)
   p=p.replace('v 3','v3').replace('/REFUTED','/ REFUTED').replace('/UNKNOWN','/ UNKNOWN')
   pieces[i]=p
  return ''.join(pieces)
