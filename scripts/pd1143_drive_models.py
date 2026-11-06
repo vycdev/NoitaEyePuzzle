@@ -25,7 +25,7 @@ def driven_phase(d,b,t,history):
         if m==1:return 2*int(len(v)>=3 and v[-1]==v[-3])
         if m==2:return 3*int(len(v)>=3 and v[-1]==v[-2]==v[-3])
         return int(len(v)>=2 and v[-1]==v[-2])+2*int(len(v)>=3 and v[-2]==v[-3])
-    if d['source']=='E':return sum(trigger(h[:i]) for i in range(1,len(h)+1))%P
+    if d['source']=='E':return sum(trigger(h[max(0,i-3):i]) for i in range(1,len(h)+1))%P
     return trigger(h)%P
 
 def encode(d,key,pt,n=83,A=27):
@@ -69,9 +69,12 @@ def constraints(d,ct,n=83,A=27):
     assert d['source']!='P'
     rows=[];D=offset_domains(d['bank_recipe'],n,A)
     for b,row in enumerate(ct):
-        history=[]
+        history=[];counter=0
         for t,g in enumerate(row):
-            p=driven_phase(d,b,t,history);z=raw(g,b,t,n,start);rows.append((p,D[z],dict(body=b,clock=t,glyph=g)));history.append(z)
+            if d['source']=='E' and t>=start:
+                counter=(counter+driven_phase(d|dict(source='C'),b,t,history))%d['period'];p=counter
+            else:p=driven_phase(d,b,t,history)
+            z=raw(g,b,t,n,start);rows.append((p,D[z],dict(body=b,clock=t,glyph=g)));history.append(z)
     return rows
 
 def solve(d,ct,n=83,A=27,seconds=10,all_keys=False):
@@ -182,10 +185,12 @@ def shortest_death(d,ct):
             if H<=0:break
             out.append(row[:H]);H-=len(out[-1])
         return out
-    lo,hi=0,sum(map(len,ct))
-    if solve(d,ct)['status']!='UNSAT':return None
+    started=time.monotonic();lo,hi=0,sum(map(len,ct))
+    if solve(d,ct,seconds=9)['status']!='UNSAT':return None
     while hi-lo>1:
-        mid=(hi+lo)//2;o=solve(d,prefix(mid))
+        remain=10-(time.monotonic()-started)
+        if remain<=0:return None
+        mid=(hi+lo)//2;o=solve(d,prefix(mid),seconds=min(9,remain))
         if not o['complete']:return None
         if o['status']=='UNSAT':hi=mid
         else:lo=mid

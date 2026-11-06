@@ -4,6 +4,7 @@ import pd1143_eye as old
 import pd1143_drive_campaign as drive
 import pd1143_drive_models as dm
 import pd1143_drive_core as dc
+from pd1143_power_solver import solve_power,shortest_death_power
 
 def design(route):
     module=old if route['family']=='DEFERRED' else dm
@@ -24,7 +25,7 @@ def freeze():
             for i in range(64):
                 seed=1143280000+1000*d['index']+i;seeds.append(seed)
                 for cond,dest in [(False,iid),(True,conditioned)]:
-                    ct=old.prefix(old.random_packet(seed,cond),H);tick=time.monotonic();o=module.solve(d,ct);dest.append(dict(status=o['status'],seconds=time.monotonic()-tick))
+                    ct=old.prefix(old.random_packet(seed,cond),H);tick=time.monotonic();o=(module.solve(d,ct) if family=='DEFERRED' else solve_power(d,ct));dest.append(dict(status=o['status'],seconds=time.monotonic()-tick))
             def counts(rows):return dict(collections.Counter(x['status'] for x in rows))
             cal.append(dict(design=d['id'],family=family,Hstar=H,seeds=seeds,iid_counts=counts(iid),conditioned_counts=counts(conditioned),iid=iid,conditioned=conditioned,conditional_law='Sequential known fork prefixes and E1/W1first49mask only; no claim of uniform conditional sampling. WALL is separate from SAT/UNSAT.'))
             routes.append(route)
@@ -57,7 +58,7 @@ def run():
                 cp=G/f'outputs/final_{d["id"]}_{kind}{case}_core.json';write(cp,cert)
                 if cert['status']=='CHECKED_DELETION_MINIMAL':
                     check=old.check_core(d,ct,cert) if route['family']=='DEFERRED' else dict(core_size=cert['core_size'],all_deletion_keys_literal_checked=True,sparse_omissions_existential=True)
-                    rec.update(core=pin(cp),core_check=check,first_death=module.shortest_death(d,ct),certified=True)
+                    rec.update(core=pin(cp),core_check=check,first_death=(module.shortest_death(d,ct) if route['family']=='DEFERRED' else shortest_death_power(d,ct)),certified=True)
                     minimal.append(dict(design=d['id'],kind=kind,case=case,family=route['family'],atoms=cert['atoms'],check=check,certificate=pin(cp)))
                 else:rec.update(core=pin(cp),certified=False,certificate_status=cert['status']);remaining.append(dict(**route,kind=kind,case=case,reason='UNSAT certificate wall; no checked-exclusion credit'))
             elif o['status']=='SAT':

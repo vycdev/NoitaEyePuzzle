@@ -4,6 +4,7 @@ import pd1143_models as old
 import pd1143_source as osource
 import pd1143_nulls as onull
 import pd1143_drive_models as dm
+from pd1143_power_solver import solve_power
 import pd1143_drive_source as dsource
 import pd1143_drive_nulls as dnull
 
@@ -18,7 +19,7 @@ def replay():
         assert pin(ROOT/b['normalized']['path'])['sha256']==b['normalized']['sha256']
         assert pin(ROOT/b['raw']['path'])['sha256']==b['raw']['sha256']
     for family,module,source,null,suffix in [('DEFERRED',old,osource,onull,''),('DRIVE',dm,dsource,dnull,'_DRIVE')]:
-        table=read(R/f'KILL_TABLE{suffix}1143.json')
+        table=read(R/('KILL_TABLE1143.json' if family=='DEFERRED' else 'KILL_TABLE_AUTO_DRIVE1143.json'))
         for row in table['rows']:
             d=next(x for x in module.DESIGNS if x['id']==row['id'])
             for case,bid in enumerate([11,84]):
@@ -62,14 +63,14 @@ def replay():
                         counts['strict_nulls_differ_inside_tested_horizon']+=1
     # COUNTGATE random strings, without Eye access. Exactly settled deaths are
     # independently rechecked; WALL samples receive input replay, no death credit.
-    report=read(R/'COUNTGATE_DRIVE1143.json')['reports']
+    report=read(R/'COUNTGATE_AUTO_DRIVE1143.json')['reports']
     for r in report:
         d=next(x for x in dm.DESIGNS if x['id']==r['label'])
         for rr in r['horizons']:
             rng=random.Random(rr['seed']);packet=[rng.randrange(83) for _ in range(1027)];assert rr['unconditioned']==rr['conditioned'];h=rr['unconditioned']
             if d['source']!='P':assert dm.first_death(d,packet)==h;counts['exact_horizon_replays']+=1
             elif h is not None:
-                a=dm.solve(d,[packet[:h-1]],seconds=10);b=dm.solve(d,[packet[:h]],seconds=10);assert a['status']=='SAT' and b['status']=='UNSAT';verify(dm,d,a['key'],a['plaintext'],[packet[:h-1]],'P_random_lastSAT');counts['exact_horizon_replays']+=1
+                a=solve_power(d,[packet[:h-1]],seconds=10);b=solve_power(d,[packet[:h]],seconds=10);assert a['status']=='SAT' and b['status']=='UNSAT';verify(dm,d,a['key'],a['plaintext'],[packet[:h-1]],'P_random_lastSAT');counts['exact_horizon_replays']+=1
             else:counts['wall_input_seed_replays_only']+=1
             counts['COUNTGATE_seed_inputs']+=1
     write(R/'SEED_REPLAY1143.json',dict(status='PASS',counts=dict(counts),original_Eye_reads=0,old_answer_reads=0,regeneration='Run python -B scripts/pd1143_finish.py replay with the pinned six public normalizations and TRAIN11/84. The six URLs and raw/normalized hashes are in SOURCES1143.json; seeds and code frozen in stage receipts.',independence='Independent wheel emission and separately coded clock for all returned representatives. Fresh inputs regenerated from public corpus and seeds before comparison; no old answers opened.'))

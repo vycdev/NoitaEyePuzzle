@@ -1,5 +1,6 @@
 """Complete reduced key/source-set checks, including active feedback clocks."""
 from pd1143_drive_models import *
+from pd1143_power_solver import solve_power as solve
 
 def enumerate_keys(d,ct,n,A):
     kept=[]
@@ -11,7 +12,7 @@ def enumerate_keys(d,ct,n,A):
     return kept
 
 def run():
-    clock('stage3_drive_controls_before');selected=read(R/'KILL_TABLE_DRIVE1143.json')['selected'] if (R/'KILL_TABLE_DRIVE1143.json').exists() else [d['id'] for d in DESIGNS];rows=[]
+    clock('stage3_drive_controls_before');selected=read(R/'KILL_TABLE_AUTO_DRIVE1143.json')['selected'] if (R/'KILL_TABLE_AUTO_DRIVE1143.json').exists() else [d['id'] for d in DESIGNS];rows=[]
     for d in [x for x in DESIGNS if x['id'] in selected]:
         cases=[]
         for i in range(12):
