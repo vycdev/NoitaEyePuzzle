@@ -11,6 +11,12 @@
       "missing": "Placement of delayed ciphertext-last cut before or after chart not specified algebraically.",
       "permitted_read": "scripts/ck1144_models.py delayed-cut encrypter lines only.",
       "actual_read": "AST-selected functions cut(32-42), phase(51-53), starts(54-66), encode(68-82) in scripts/ck1144_models.py; function names/line bounds were inspected first."
+    },
+    {
+      "id": "G3",
+      "missing": "Exact structural copy spans and source join schedule are referenced but not listed in1141/1144 JSON specs.",
+      "permitted_read": "AST-selected top-level literal assignments in scripts/m96_1141_source.py only; no constructor/solver code.",
+      "actual_read": "scripts/m96_1141_source.py lines1-70 (source constructor, no fetcher); scripts/m96_1141_common.py AST-selected assignments L(17), ALPH(18), MASK(19), TREE(22), COPIES(23). Needed exact union/copy geometry, window boundaries and seeded coprime traversal missing from prose/specs. This source constructor is a disclosed shared recipe; it is not an independent language model."
     }
   ],
   "never_read": "Original solvers,counting,source implementation and generated bulk during rebuild; no Eye payload before Stage4.",
@@ -18,5 +24,11 @@
     "read": "scripts/m96_1141_models.py lines1-139 (entire file via requested1-152)",
     "reason": "Range overrun while settling G1 also exposed offset_domains,constraints,solve,first_death,core.",
     "impact": "Untouched clean-room claim withdrawn. Rebuilt forward mechanics and different Boolean SAT formulation independently validated against exhaustive literal enumeration; no historical solver invoked."
-  }
+  },
+  "other_public_reads": [
+    "scripts/m86_1084_nulls.py entire strict-null law",
+    "scripts/rt1065_screen.py AST-selected independent_detect wrapper",
+    "scripts/rt1065_native.cpp detector lines1-30 and adjacent word1065 function displayed by range1-110; no runtime execution",
+    "scripts/m81_1054_common.py bookkeeping/no raw input"
+  ]
 }
