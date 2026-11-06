@@ -6,7 +6,7 @@ unrelated ancestry; receipt content and Git history retain the freeze).
 
 - The initial extracted static oracle lacked CAP/LIMIT default globals and raised
   NameError before comparison. INITIAL_HARNESS_ERROR1105 retains the exception.
-  Binding its unchanged30s/65536defaults fixed the harness. All12class-set
+  Binding the missing globals fixed the harness; its calls retained their explicit10s/65536limits. All12class-set
   comparisons then passed; there was no scientific control disagreement.
 - The first report-only arc timing serializer supplied the `domains` keyword
   twice. Its12support-oracle tests had already passed; the serializer was fixed
