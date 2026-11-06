@@ -96,11 +96,18 @@ def controls(models):
     return rows
 def main():
     clock('stage2_exact_core_before');old=read(R/'ADMISSION_COMPLETE1137.json');models=old['admitted'];ctrl=controls(models)
-    write(R/'EXACT_CORE_REDUCED1137.json',dict(rows=ctrl,disagreements=0,before_full_core_calls=True))
+    suffix='_FINAL' if (R/'EXACT_CORESCREEN1137.json').exists() else ''
+    ctrlpath=R/f'EXACT_CORE_REDUCED{suffix}1137.json'
+    write(ctrlpath,dict(rows=ctrl,disagreements=0,before_full_core_calls=True))
     facts=read(ROOT/'results/derive_1125_20261106/CORE_INPUTS1125.json')['union_facts'];kk=np.array(list(keys()),dtype=np.int16)
     pos=np.array([[(pow(int(u),-1,83)*(g-int(v)))%83 for g in range(83)] for k,u,v in kk],dtype=np.int16);rows=[]
     for model in models:
         clock('stage2_exact_core_design_before',model=model);rels=[];certs=[]
+        unary_F=[f_support(model,k) for k in range(4)];assert all(x['status']=='SAT' for x in unary_F)
+        admission=next(r for r in old['rows'] if r['id']==model);invariant_replay=[]
+        for c in admission['invariant_cases']:
+            obj=read(ROOT/c['artifact']['path']);ms,_=measures(obj['ciphertext'],COPIES);assert ms==obj['metrics'] and all(inv_checks(ms).values())
+            invariant_replay.append(dict(case=c['case'],unchanged=True,pass_1054=True))
         for k in range(4):m,c=exact_relations(model,k);rels.append(m);certs.append(c)
         ok=np.ones(len(kk),dtype=bool);after=[]
         # The unary projection and every binary fact are solved jointly over
@@ -112,8 +119,14 @@ def main():
                 ix=kk[:,0]==k;mat=rels[k][c,d];allowed[ix]=mat[pos[ix,g],pos[ix,h]];ua[ix]=mat.any(axis=1)[pos[ix,g]]&mat.any(axis=0)[pos[ix,h]]
             unary&=ua;ok&=allowed;after.append(int(ok.sum()))
         kp=G/f'{model}_exact_core_keys.json';write(kp,kk[ok].astype(int).tolist())
-        rows.append(dict(model=model,status='DEAD_241_CORE' if not ok.any() else 'OPEN_EXACT_EDGE_SCREEN',facts=241,unary_endpoint_facts=482,unary_survivors=int(unary.sum()),domain=27224,survivors=int(ok.sum()),after_each_fact=after,certificates=certs,keys=pin(kp),exact_individual_reachability=True,joint_whole_packet_feasibility=False))
-    write(R/'EXACT_CORESCREEN1137.json',dict(rows=rows,controls=pin(R/'EXACT_CORE_REDUCED1137.json'),Eye_reads=0,scope='Exact per-edge reachability and joint parameter intersection across all241facts; no common-source trajectory assumed. The later whole-packet census is still necessary.'))
+        mask_replay=[]
+        if ok.any():
+            for witness in admission.get('completion_mask',admission['mask']):
+                assert witness['status']=='SAT'
+                cy=literal(model,[witness['k'],1,0],witness['plaintext'],switch=99);assert cy==witness['ciphertext'] and [x==y for x,y in zip(*cy)]==MASK
+                mask_replay.append(dict(k=witness['k'],literal49mask=True))
+        rows.append(dict(model=model,status='DEAD_241_CORE' if not ok.any() else 'OPEN_EXACT_EDGE_SCREEN',facts=241,unary_endpoint_facts=482,unary_survivors=int(unary.sum()),domain=27224,survivors=int(ok.sum()),after_each_fact=after,certificates=certs,keys=pin(kp),exact_individual_reachability=True,joint_whole_packet_feasibility=False,final_order=['UNARY_F','1054','EXACT_CORESCREEN241','LITERAL_MASKSAT49'],F=unary_F,invariant_replay=invariant_replay,mask_replay=mask_replay))
+    write(R/f'EXACT_CORESCREEN{suffix}1137.json',dict(rows=rows,controls=pin(ctrlpath),Eye_reads=0,scope='Exact per-edge reachability and joint parameter intersection across all241facts; no common-source trajectory assumed. The later whole-packet census is still necessary.'))
     write(R/'CENSUS_DESIGNS1137.json',dict(models=[r['model'] for r in rows if r['survivors']],core_dead=[r['model'] for r in rows if not r['survivors']],all_admission=old['admitted'],key_domain_per_census=27224))
     clock('stage2_exact_core_complete');checkpoint('stage2 exact reachable physical relations and joint241fact class inversion')
 if __name__=='__main__':main()

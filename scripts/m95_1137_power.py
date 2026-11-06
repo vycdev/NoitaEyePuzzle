@@ -98,7 +98,7 @@ def run_phase(phase,models):
         grades.append(dict(model=model,status='GATE_PASS' if phase=='gate' and passed else 'POWERED' if passed else 'UNPOWERED',plants=plants,nulls=nullrows,pass_count=sum(x['passed'] for x in plants),source_draws=[r for r in draws if r['model']==model]))
     write(R/f'{phase.upper()}_GRADE1137.json',dict(rows=grades,outputs_sealed_before_answers=True));clock('stage3_phase_complete',phase=phase);checkpoint(f'stage3 {phase} owner-rule grades and strict null results');return grades
 def main():
-    clock('stage3_power_before');models=read(R/'CONTROLS1137.json')['passed'];grades=run_phase('pilot',models) if models else []
+    clock('stage3_power_before');allowed=set(read(R/'CENSUS_DESIGNS1137.json')['models']);models=[m for m in read(R/'CONTROLS1137.json')['passed'] if m in allowed];grades=run_phase('pilot',models) if models else []
     write(R/'POWER1137.json',dict(rows=grades,powered=[r['model'] for r in grades if r['status']=='POWERED'],all_admitted=read(R/'ADMISSION_COMPLETE1137.json')['admitted']))
     clock('stage3_complete');checkpoint('stage3 complete controls source and sealed power pilot')
 if __name__=='__main__':main()
