@@ -28,6 +28,6 @@ def main():
     if '--replay' in sys.argv:
         import m97_1149_common as common
         common.START=dt.datetime.now(dt.timezone.utc)
-        from m97_1149_verify import controls,replay
-        controls();replay()
+        from m97_1149_verify import controls,replay,f_witnesses
+        controls();f_witnesses();replay()
 if __name__=='__main__':main()

@@ -131,6 +131,21 @@ def replay():
     pins=read(R/'PINS1149.json')['files'];assert all(pin(x['path'])==x for x in pins)
     write(R/'PRESERVATION1149.json',dict(status='PASS',checked_pins=len(pins),all_historical_pins_unchanged=True,owner_rule_unchanged=True,Eye_imports=0,forbidden_path_reads=0,other_clone_writes=0,running_pending_writes=0))
     clock('stage6_replay_complete',complete=successful,empty=len(rows)-successful,units=characters)
+
+def f_witnesses():
+    rows=[]
+    for r in read(R/'KILL_TABLE1149.json')['rows']:
+        if 'F1100' not in r:continue
+        w=r['F1100'];key=draw(r['id'],1149010000);pt=[[] for _ in L]
+        for b,prefix in zip(w['bodies'],w['source_prefixes']):pt[b]=prefix
+        pt=[row+[0]*(L[b]-len(row)) for b,row in enumerate(pt)]
+        ct=encode(r['id'],key,pt);assert reference(r['id'],key,pt)==ct
+        i,j=w['bodies'];s,t=w['clocks'];assert ct[i][s]==ct[j][t]==w['glyph'],r['id']
+        rows.append(dict(id=r['id'],bodies=[i,j],clocks=[s,t],synthetic_glyph=w['glyph'],source_prefixes=w['source_prefixes'],completion='Append zero source ranks to each full public body length; all other bodies zero.',full_body_lengths=L,independent_forward_equal=True))
+    assert len(rows)==15
+    write(R/'F_WITNESS_REPLAY1149.json',dict(status='PASS',witnesses=len(rows),rows=rows,qualification='F is existential and does not assume prose or a legal opening tree. Stored prefix spellings are partial assignments; they are completed to full-length source messages before independent physical replay. The wide Feistel fallback needs this zero completion to avoid treating an incomplete block as an identity residual.',Eye_imports=0))
+    print('PASS: independent complete-message F witnesses',len(rows))
 if __name__=='__main__':
     if sys.argv[1]=='controls':controls()
+    elif sys.argv[1]=='F':f_witnesses()
     else:replay()

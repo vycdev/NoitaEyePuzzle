@@ -2,6 +2,7 @@
 from m97_1149_common import *
 def main():
     clock('stage6_close_before');kill=read(R/'KILL_TABLE1149.json');replay=read(R/'SEED_REPLAY1149.json');assert replay['status']=='PASS'
+    assert read(R/'F_WITNESS_REPLAY1149.json')['witnesses']==15
     numerical=read(R/'NUMERICAL_PINS1149.json');assert all(pin(p['path'])==p for p in numerical['files'])
     rows=kill['rows'];assert len(rows)==16 and not kill['admitted']
     manifest=[pin(p) for p in sorted(G.rglob('*')) if p.is_file()]
@@ -44,7 +45,7 @@ The supplementary count diagnostics give nominal key bits, honest all-text alias
 
 ## Verification and disclosures
 
-All **96 complete fixed-key source packets / 6,144 encodings** agree with separate forward and supplied-key inverse implementations. Two noncanonical token-split faults expose the disabled canonicality check. Exhausting 729 source pairs independently verifies the 53 difference residues. These validate encoders, not unknown-key recovery.
+All **96 complete fixed-key source packets / 6,144 encodings** agree with separate forward and supplied-key inverse implementations. Two noncanonical token-split faults expose the disabled canonicality check. Exhausting 729 source pairs independently verifies the 53 difference residues. These validate encoders, not unknown-key recovery. All 15 unary F witnesses are independently replayed as full-length synthetic messages; the wide Feistel fallback needs its unstated zero-filled suffix, now made explicit in the checked proof receipt. This repairs a witness serialization gap without changing a model, glyph value or verdict.
 
 Seed replay rebuilds all 30 development attempts, including the 19 finite failures. It verifies **{replay['reencrypted_units']:,} source/cipher units** across the 11 complete packets by independent forward and inverse replay. The independent and frozen passage detectors agree on **{replay['independently_compared_detector_hits']} ordered hits and transport maps**. Eleven global glyph renamings leave every source-screen metric unchanged. All 15 historical pins, the owner gate and frozen numerical code pins remain unchanged. No owner-gate plants or strict recovery nulls were generated, and there are no returned recovery keys or readable-null claims.
 
