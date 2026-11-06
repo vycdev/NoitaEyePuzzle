@@ -1,6 +1,6 @@
 ## November 6, 2026 — CRIBNAME2 step 1139
 
-We are testing a stronger exact search for the frozen Marathon puzzle rules. The search will use supplied opening guesses and follow possible card origins in both directions. Small exhaustive puzzles and the earlier completed calls must agree before fresh tests begin. Artificial prose packets will measure whether recovery or exact guess screening is practical. The real Eye packet remains closed until the required verdict and a published settings checkpoint authorize access.
+We built an exact puzzle search that follows possible card origins in both directions. It passed exhaustive small-puzzle comparisons and matched every completed call from the earlier search. Fresh artificial prose tests measured recovery separately from the ability to reject wrong opening guesses. The real Eye run tested only the frozen member and opening-guess pairs, with unfinished work kept unknown. No readable Eye text appeared, and no complete puzzle family was excluded.
 
 ## November 6, 2026 — MARATHON95 step 1137
 
@@ -25458,3 +25458,118 @@ This run screened 32,767 small puzzle designs, admitted 3,275, and completed 3,2
 Detailed report: [CORESYNTH](../CORESYNTH_20261106.md). No ALERT or new cipher SIGNAL.
 
 NEXT: Generate nonconjugate reader-bank and source-action partitions and screen them against the accumulated ordered cores.
+
+
+# Step 1140 REDCOUNT — lane 2 handoff
+
+An independent full-chain rebuild agrees on 507 sampled exclusions/deaths, and all 787 newly admitted source-contract designs die in complete Eye censuses with no readable text. Counting and selection-conditioned random tails explain the short horizons without identifying a state-update mechanism separately from its small affine naming prior.
+
+| Tier | Result | Hypothesis / expected observation / test | Numerical finding and scope | Evidence |
+|---|---|---|---|---|
+| 1 | UNCLEAR | Constant 27 reader reach makes small naming censuses die on arbitrary text; independently count paid keys on random, wrong-design, strict-null and cached Eye prefixes. |336 designs/2688 uniform seeds;predictedhorizon 7.859 or 9.093;COUNT=MIXEDonlytwoDECKhorizons 12 exceedrandom 95% band 4–11;all 336 own-design controls survive. No mechanism-family exclusion. |notes/REDCOUNT_20261106.md;results/redcount _1140_20261106/COUNT1140.json|
+| 1 | NOTHING | Independently rebuild the 241 fact plus ordered-prefix admission conjunction with all paid keys and all source forward DFS. |200/200 FINITE, 200/200 DECK, 100/100 DECKEye-deaths, 7/7 contextEye-deaths agree. Two prefix-only leads fail fact 4 and are quarantined, not re-admitted. |results/redcount _1140_20261106/REDTEAM1140.json|
+| 1 | NOTHING | Census every 1054 source-contract failure after independent admission and softwarepower; restore complete naming domains at Eye calls. |6664 old 1135 failures+17 old 1137 failures+2 conservativeleads:5896 core screen exclusions, 787 full-mask survivors;787/787 EyeDEAD, 3148/3148 locked parent-null DEAD, 0 OPEN/UNKNOWN/remainder;198.791 s. |results/redcount _1140_20261106/ADMISSION1140.json;results/redcount _1140_20261106/EYE_CENSUS1140.json|
+| 1 | NOTHING | Verify full batch power and literal key replay before interpreting affine exclusions. |2/2 natural prose plants 1027/1027;4 strict nullsempty;24 full context controls;7494 key/witness replays/176208 characters;0 owner gates and 0 selectedEye decodes. |results/redcount _1140_20261106/POWER1140.json;results/redcount _1140_20261106/REENCRYPTION1140.json|
+| 1 | UNCLEAR | Audit every actualsmall-keyEye death since 1130 and correct admission selection. |3295 actualdesigns;1135 atlas reachesclock 14, not 10. All 3275 admitted 1135 Eye horizons average 10.510534 versus 10.510840 forrandom tails with nine cells fixed. Supplemental diagnostic, no COUNTregrade or new independent evidence. |results/redcount _1140_20261106/ALL_COMMITTED_HORIZONS1140.json|
+| 1 | UNCLEAR | ADMISSIONBRIEF: reportN, r, aliases, and 49-cell random-survivor budget before another mechanism marathon. |At r=27 needN>=7.906824 e 23(79.387445 bits)foroneexpectedrandomsurvivor after 49. N6806/27224 need 66.654853/64.654853 extra bits, or realreach 70/68. Larger naming/mechanical domains or genuinefan-out can reach it; unchanged N, r cannot. Label low-budget menus narrow affine-slice tests; wider recovery still needs the owner gate. |results/redcount _1140_20261106/ADMISSION_BRIEF1140.json|
+
+NEXT: Build a reusable 49-cell key-budget and conditional-random-horizon admission check for the next marathon.
+
+
+# Step 1141 Marathon 96
+
+A new counting check admits only designs with enough paid key freedom to survive the opening and enough full-message information to constrain the key. Sixteen new complete rules produced thirteen admissions, three passed recovery gates, and all six frozen Eye checks were impossible under their declared rules, with no readable text.
+
+| Date / Tier 1 / ID | Hypothesis and test | Result / numbers |
+|---|---|---|
+|2026-11-06 /Tier 1 /1141-COUNTGATE|Standing admission: report paid mechanical/naming bits, exact reach/aliases, E49>=1 and Eclasses 1027<=1e-6, 64 seeded unconditioned/conditional horizons and powered consumer.|PASS; 4 historical classes/256 fresh strings; 16 designs 64/64 survive 49; 312.377–408.003 paid bits,r=27. Necessary, not a guarantee. [Report](../MARATHON96_20261106.md).|
+|2026-11-06 /Tier 1 /1141-DENSITY_QUAD|NEW complete public bank/phase palette; P=49 independent 83 position dials; ordered COUNTGATE/F/1054/exact 49/MASKSAT.|FULL_POWERED; pilot [1007, 1027]; gate 3/4; Eye UNSAT whole 83^49; minimal core 4; first death 154; 0 readable. [Receipts](../../results/marathon96_1141_20261106/KILL_TABLE1141.json).|
+|2026-11-06 /Tier 1 /1141-DENSITY_CARRY|NEW complete public bank/phase palette; P=50 independent 83 position dials; ordered COUNTGATE/F/1054/exact 49/MASKSAT.|1054 fixed-source contract fails: closures,copies,detected,merged,non_identity,noncommuting. [Receipts](../../results/marathon96_1141_20261106/KILL_TABLE1141.json).|
+|2026-11-06 /Tier 1 /1141-DENSITY_MIRROR|NEW complete public bank/phase palette; P=51 independent 83 position dials; ordered COUNTGATE/F/1054/exact 49/MASKSAT.|FULL_POWERED; pilot [1009, 1027]; gate 3/4; Eye UNSAT whole 83^51; minimal core 3; first death 150; 0 readable. [Receipts](../../results/marathon96_1141_20261106/KILL_TABLE1141.json).|
+|2026-11-06 /Tier 1 /1141-SUTURE_CUBE|NEW complete public bank/phase palette; P=52 independent 83 position dials; ordered COUNTGATE/F/1054/exact 49/MASKSAT.|EXCLUSION_POWERED; no owner gate; Eye UNSAT whole 83^52; minimal core 3; first death 171; 0 readable. [Receipts](../../results/marathon96_1141_20261106/KILL_TABLE1141.json).|
+|2026-11-06 /Tier 1 /1141-SUTURE_EUCLID|NEW complete public bank/phase palette; P=53 independent 83 position dials; ordered COUNTGATE/F/1054/exact 49/MASKSAT.|FULL_POWERED; pilot [1027, 1007]; gate 3/4; Eye UNSAT whole 83^53; minimal core 3; first death 133; 0 readable. [Receipts](../../results/marathon96_1141_20261106/KILL_TABLE1141.json).|
+|2026-11-06 /Tier 1 /1141-SUTURE_FOLD|NEW complete public bank/phase palette; P=54 independent 83 position dials; ordered COUNTGATE/F/1054/exact 49/MASKSAT.|FULL_POWERED; pilot [1027, 1027]; gate 2/4; Eye UNSAT whole 83^54; minimal core 3; first death 166; 0 readable. [Receipts](../../results/marathon96_1141_20261106/KILL_TABLE1141.json).|
+|2026-11-06 /Tier 1 /1141-NODE_BEAT|NEW complete public bank/phase palette; P=55 independent 83 position dials; ordered COUNTGATE/F/1054/exact 49/MASKSAT.|EXCLUSION_POWERED; no owner gate; Eye UNSAT whole 83^55; minimal core 4; first death 151; 0 readable. [Receipts](../../results/marathon96_1141_20261106/KILL_TABLE1141.json).|
+|2026-11-06 /Tier 1 /1141-NODE_CHIRP|NEW complete public bank/phase palette; P=56 independent 83 position dials; ordered COUNTGATE/F/1054/exact 49/MASKSAT.|1054 fixed-source contract fails: flat. [Receipts](../../results/marathon96_1141_20261106/KILL_TABLE1141.json).|
+|2026-11-06 /Tier 1 /1141-NODE_RETURN|NEW complete public bank/phase palette; P=57 independent 83 position dials; ordered COUNTGATE/F/1054/exact 49/MASKSAT.|ADMITTED; ranked deferral under 6 pilot cap. [Receipts](../../results/marathon96_1141_20261106/KILL_TABLE1141.json).|
+|2026-11-06 /Tier 1 /1141-XYLEM_BRANCH|NEW complete public bank/phase palette; P=58 independent 83 position dials; ordered COUNTGATE/F/1054/exact 49/MASKSAT.|ADMITTED; ranked deferral under 6 pilot cap. [Receipts](../../results/marathon96_1141_20261106/KILL_TABLE1141.json).|
+|2026-11-06 /Tier 1 /1141-XYLEM_INTERLEAVE|NEW complete public bank/phase palette; P=59 independent 83 position dials; ordered COUNTGATE/F/1054/exact 49/MASKSAT.|ADMITTED; ranked deferral under 6 pilot cap. [Receipts](../../results/marathon96_1141_20261106/KILL_TABLE1141.json).|
+|2026-11-06 /Tier 1 /1141-XYLEM_RECOVER|NEW complete public bank/phase palette; P=60 independent 83 position dials; ordered COUNTGATE/F/1054/exact 49/MASKSAT.|ADMITTED; ranked deferral under 6 pilot cap. [Receipts](../../results/marathon96_1141_20261106/KILL_TABLE1141.json).|
+|2026-11-06 /Tier 1 /1141-EXINE_DIVISOR|NEW complete public bank/phase palette; P=61 independent 83 position dials; ordered COUNTGATE/F/1054/exact 49/MASKSAT.|ADMITTED; ranked deferral under 6 pilot cap. [Receipts](../../results/marathon96_1141_20261106/KILL_TABLE1141.json).|
+|2026-11-06 /Tier 1 /1141-EXINE_LACUNA|NEW complete public bank/phase palette; P=62 independent 83 position dials; ordered COUNTGATE/F/1054/exact 49/MASKSAT.|1054 fixed-source contract fails: closures,copies,detected,merged,non_identity,noncommuting. [Receipts](../../results/marathon96_1141_20261106/KILL_TABLE1141.json).|
+|2026-11-06 /Tier 1 /1141-EXINE_APERTURE|NEW complete public bank/phase palette; P=63 independent 83 position dials; ordered COUNTGATE/F/1054/exact 49/MASKSAT.|ADMITTED; ranked deferral under 6 pilot cap. [Receipts](../../results/marathon96_1141_20261106/KILL_TABLE1141.json).|
+|2026-11-06 /Tier 1 /1141-EXINE_RETURN|NEW complete public bank/phase palette; P=64 independent 83 position dials; ordered COUNTGATE/F/1054/exact 49/MASKSAT.|ADMITTED; ranked deferral under 6 pilot cap. [Receipts](../../results/marathon96_1141_20261106/KILL_TABLE1141.json).|
+
+NEXT: Develop a source-driven phase palette that preserves copied-passage transport without fixed copy coordinates, requiring COUNTGATE and full-size unknown-key power before any Eye proposal.
+
+
+# Step1142 CRIBFREE — lane3 handoff
+
+Supplied openings were checked under every glyph naming for 4,081 deterministic designs. The full frozen Eye menu returned 0 real and 0 decoy legal entries, with no readable Eye text; recovery power was 0/4 and the owner gate was not run because power failed.
+
+|Tier|Hypothesis|Expected observation / test|Verdict and numbers|
+|---|---|---|---|
+|1|A plaintext-determined path turns free naming into exact partial-injection equations.|Compare complete tiny key/text sets and prove two faults.|NOTHING for a cipher signal;372/372exact sets,62full plants,2/2faults,mutant catches injectivity.|
+|1|Uniform and encoded-decoy crib survival follow different exact laws.|Count24/52/151rungs; iid(83)_d/83^kvs equality-partition equivalence.|NOTHING; all31groups/rung exact lists agree; seeCOUNTCRIB1142.|
+|1|151supplied openings allow near-complete free-naming prose recovery.|Four frozen plants and strictnulls; seal outputs then grade.|UNCLEAR/UNKNOWN solver wall;0/4recovery passes,3/4nullsEMPTY; no recovery-gate credit.|
+|1|DECK1135with arbitrary83!glyph names and frozen union opening menu.|All3275settings×9360real/equaldecoys; exactliteralcribcheck.|NOTHING scoped design/setting/crib exclusions;0/30654000real,0/30654000decoy; lockednullaliases only.|
+|1|DECK1140with arbitrary83!glyph names and frozen union opening menu.|All777settings×9360real/equaldecoys; exactliteralcribcheck.|NOTHING scoped design/setting/crib exclusions;0/7272720real,0/7272720decoy; lockednullaliases only.|
+|1|M93with arbitrary83!glyph names and frozen union opening menu.|All44settings×9360real/equaldecoys; exactliteralcribcheck.|NOTHING scoped design/setting/crib exclusions;0/411840real,0/411840decoy; lockednullaliases only.|
+|1|M94with arbitrary83!glyph names and frozen union opening menu.|All8settings×9360real/equaldecoys; exactliteralcribcheck.|NOTHING scoped design/setting/crib exclusions;0/74880real,0/74880decoy; lockednullaliases only.|
+|1|M95_CONTRACTwith arbitrary83!glyph names and frozen union opening menu.|All36settings×9360real/equaldecoys; exactliteralcribcheck.|NOTHING scoped design/setting/crib exclusions;0/336960real,0/336960decoy; lockednullaliases only.|
+|1|M95_SURVIVORSwith arbitrary83!glyph names and frozen union opening menu.|All28settings×9360real/equaldecoys; exactliteralcribcheck.|NOTHING scoped design/setting/crib exclusions;0/262080real,0/262080decoy; lockednullaliases only.|
+
+Detailed report: [CRIBFREE](../CRIBFREE_20261106.md). Compact receipts: results/cribfree_1142_20261106/. No shared ledger or map was edited.
+
+
+# Step 1144 CHAINKEY
+
+Chaining can preserve the shared beginnings, but most proposed rules either repeat a reset design or fail the fixed text and key tests. The one design that passed fresh recovery tests cannot produce the Eye messages, and no readable Eye text appeared.
+
+| Tier 1 row | Host | Carry rule | Expected observation and test | Result and numerical scope |
+|---|---|---|---|---|
+| CHAINKEY1144-01 | DENSITY_QUAD | FINAL_STATE | Reproduce the published opening tree; exact proof, 8 complete reduced enumerations, then ordered COUNT/F/1054/49 admission. | NOTHING: exact all-text DENSITY_QUAD reset alias. |
+| CHAINKEY1144-02 | DENSITY_QUAD | CT_LAST | Reproduce the published opening tree; exact proof, 8 complete reduced enumerations, then ordered COUNT/F/1054/49 admission. | NOTHING for frozen source contract; mechanism UNCLEAR. Failures: forks, mask 49. |
+| CHAINKEY1144-03 | DENSITY_QUAD | CT_TAIL4 | Reproduce the published opening tree; exact proof, 8 complete reduced enumerations, then ordered COUNT/F/1054/49 admission. | NOTHING for frozen source contract; mechanism UNCLEAR. Failures: forks, mask 49. |
+| CHAINKEY1144-04 | DENSITY_QUAD | CT_SUM | Reproduce the published opening tree; exact proof, 8 complete reduced enumerations, then ordered COUNT/F/1054/49 admission. | NOTHING for frozen source contract; mechanism UNCLEAR. Failures: forks, mask 49. |
+| CHAINKEY1144-05 | DENSITY_QUAD | CT_FIRST | Reproduce the published opening tree; exact proof, 8 complete reduced enumerations, then ordered COUNT/F/1054/49 admission. | NOTHING for frozen source contract; mechanism UNCLEAR. Failures: forks, mask 49. |
+| CHAINKEY1144-06 | DENSITY_QUAD | PT_LAST | Reproduce the published opening tree; exact proof, 8 complete reduced enumerations, then ordered COUNT/F/1054/49 admission. | NOTHING for frozen source contract; mechanism UNCLEAR. Failures: forks, mask 49. |
+| CHAINKEY1144-07 | DENSITY_QUAD | PT_TAIL4 | Reproduce the published opening tree; exact proof, 8 complete reduced enumerations, then ordered COUNT/F/1054/49 admission. | NOTHING for frozen source contract; mechanism UNCLEAR. Failures: forks, mask 49. |
+| CHAINKEY1144-08 | DENSITY_QUAD | PT_SUM | Reproduce the published opening tree; exact proof, 8 complete reduced enumerations, then ordered COUNT/F/1054/49 admission. | NOTHING for frozen source contract; mechanism UNCLEAR. Failures: forks, mask 49. |
+| CHAINKEY1144-09 | DENSITY_QUAD | LENGTH_CUT | Reproduce the published opening tree; exact proof, 8 complete reduced enumerations, then ordered COUNT/F/1054/49 admission. | NOTHING: exact first-glyph impossibility, every key/source. |
+| CHAINKEY1144-10 | DENSITY_QUAD | ROTATE_LENGTH | Reproduce the published opening tree; exact proof, 8 complete reduced enumerations, then ordered COUNT/F/1054/49 admission. | NOTHING for frozen source contract; mechanism UNCLEAR. Failures: closures, copies, detected, forks, merged, no_doubles, non_identity, noncommuting. |
+| CHAINKEY1144-11 | DENSITY_QUAD | TRIPLE_FINAL | Reproduce the published opening tree; exact proof, 8 complete reduced enumerations, then ordered COUNT/F/1054/49 admission. | NOTHING: exact all-text DENSITY_QUAD reset alias. |
+| CHAINKEY1144-12 | DENSITY_QUAD | DELAY49_FINAL | Reproduce the published opening tree; exact proof, 8 complete reduced enumerations, then ordered COUNT/F/1054/49 admission. | NOTHING: exact all-text DENSITY_QUAD reset alias. |
+| CHAINKEY1144-13 | DENSITY_QUAD | DELAY49_CT_LAST | Reproduce the published opening tree; exact proof, 8 complete reduced enumerations, then ordered COUNT/F/1054/49 admission. | NOTHING: pilot 4/4, gate 3/4; Eye 1027 UNSAT, firstdeath 150, iid/tree-mask 0/64 each; resetarm 4/4 separates. |
+| CHAINKEY1144-14 | DENSITY_QUAD | PT_REPLAY | Reproduce the published opening tree; exact proof, 8 complete reduced enumerations, then ordered COUNT/F/1054/49 admission. | NOTHING for frozen source contract; mechanism UNCLEAR. Failures: closures, copies, detected, forks, merged, no_doubles, non_identity, noncommuting. |
+| CHAINKEY1144-15 | DENSITY_QUAD | CT_REPLAY_ONE | Reproduce the published opening tree; exact proof, 8 complete reduced enumerations, then ordered COUNT/F/1054/49 admission. | NOTHING for frozen source contract; mechanism UNCLEAR. Failures: detected, forks, mask 49, no_doubles, non_identity. |
+| CHAINKEY1144-16 | READER_EXCHANGE_K0 | FINAL_STATE | Reproduce the published opening tree; exact proof, 8 complete reduced enumerations, then ordered COUNT/F/1054/49 admission. | UNCLEAR mechanism: narrow 6806 key menu fails E49; missing 66.655 paid bits. |
+| CHAINKEY1144-17 | READER_EXCHANGE_K0 | CT_LAST | Reproduce the published opening tree; exact proof, 8 complete reduced enumerations, then ordered COUNT/F/1054/49 admission. | UNCLEAR mechanism: narrow 6806 key menu fails E49; missing 66.655 paid bits. |
+| CHAINKEY1144-18 | READER_EXCHANGE_K0 | CT_TAIL4 | Reproduce the published opening tree; exact proof, 8 complete reduced enumerations, then ordered COUNT/F/1054/49 admission. | UNCLEAR mechanism: narrow 6806 key menu fails E49; missing 66.655 paid bits. |
+| CHAINKEY1144-19 | READER_EXCHANGE_K0 | CT_SUM | Reproduce the published opening tree; exact proof, 8 complete reduced enumerations, then ordered COUNT/F/1054/49 admission. | UNCLEAR mechanism: narrow 6806 key menu fails E49; missing 66.655 paid bits. |
+| CHAINKEY1144-20 | READER_EXCHANGE_K0 | CT_FIRST | Reproduce the published opening tree; exact proof, 8 complete reduced enumerations, then ordered COUNT/F/1054/49 admission. | UNCLEAR mechanism: narrow 6806 key menu fails E49; missing 66.655 paid bits. |
+| CHAINKEY1144-21 | READER_EXCHANGE_K0 | PT_LAST | Reproduce the published opening tree; exact proof, 8 complete reduced enumerations, then ordered COUNT/F/1054/49 admission. | UNCLEAR mechanism: narrow 6806 key menu fails E49; missing 66.655 paid bits. |
+| CHAINKEY1144-22 | READER_EXCHANGE_K0 | PT_TAIL4 | Reproduce the published opening tree; exact proof, 8 complete reduced enumerations, then ordered COUNT/F/1054/49 admission. | UNCLEAR mechanism: narrow 6806 key menu fails E49; missing 66.655 paid bits. |
+| CHAINKEY1144-23 | READER_EXCHANGE_K0 | PT_SUM | Reproduce the published opening tree; exact proof, 8 complete reduced enumerations, then ordered COUNT/F/1054/49 admission. | UNCLEAR mechanism: narrow 6806 key menu fails E49; missing 66.655 paid bits. |
+| CHAINKEY1144-24 | READER_EXCHANGE_K0 | LENGTH_CUT | Reproduce the published opening tree; exact proof, 8 complete reduced enumerations, then ordered COUNT/F/1054/49 admission. | NOTHING: exact first-glyph impossibility, every key/source. |
+| CHAINKEY1144-25 | READER_EXCHANGE_K0 | ROTATE_LENGTH | Reproduce the published opening tree; exact proof, 8 complete reduced enumerations, then ordered COUNT/F/1054/49 admission. | NOTHING: exact first-glyph impossibility, every key/source. |
+| CHAINKEY1144-26 | READER_EXCHANGE_K0 | TRIPLE_FINAL | Reproduce the published opening tree; exact proof, 8 complete reduced enumerations, then ordered COUNT/F/1054/49 admission. | UNCLEAR mechanism: narrow 6806 key menu fails E49; missing 66.655 paid bits. |
+| CHAINKEY1144-27 | READER_EXCHANGE_K0 | DELAY49_FINAL | Reproduce the published opening tree; exact proof, 8 complete reduced enumerations, then ordered COUNT/F/1054/49 admission. | UNCLEAR mechanism: narrow 6806 key menu fails E49; missing 66.655 paid bits. |
+| CHAINKEY1144-28 | READER_EXCHANGE_K0 | DELAY49_CT_LAST | Reproduce the published opening tree; exact proof, 8 complete reduced enumerations, then ordered COUNT/F/1054/49 admission. | UNCLEAR mechanism: narrow 6806 key menu fails E49; missing 66.655 paid bits. |
+| CHAINKEY1144-29 | READER_EXCHANGE_K0 | PT_REPLAY | Reproduce the published opening tree; exact proof, 8 complete reduced enumerations, then ordered COUNT/F/1054/49 admission. | UNCLEAR mechanism: narrow 6806 key menu fails E49; missing 66.655 paid bits. |
+| CHAINKEY1144-30 | READER_EXCHANGE_K0 | CT_REPLAY_ONE | Reproduce the published opening tree; exact proof, 8 complete reduced enumerations, then ordered COUNT/F/1054/49 admission. | NOTHING: exact first-glyph impossibility, every key/source. |
+
+No new cipher SIGNAL or Tier 2 promotion. Two reset controls, four proved wrong-rule faults, 256 reduced packets, 211968 complete key/source tuples; all checks pass.
+
+NEXT: Build a COUNTGATE-cleared final-deck carry host with a source law that produces the opening tree, then establish fresh synthetic recovery power.
+
+<!-- BEGIN_STEP1139 -->
+|Tier|ID|Hypothesis / expected observation / test|Result and numerical scope|
+|---|---|---|---|
+|1|1139-ORIGIN|Fixed rank-parity origin sets propagate soundly forward/backward; compare complete naming sets and historical calls.|PASS 192 sets/96 reduced packets, 192 shuffled repeats, 4 full supplied keys, 4 proved faults, 8 node mutants; 1,085 completed1134calls match. [Report](CRIBNAME2_20261106.md).|
+|1|1139-POWER151|Fresh supplied openings recover true naming sets or power exact wrong-guess screening.|UNCLEAR for recovery; SCREEN_POWERED; true found0/4, complete0/4; wrongEMPTY512/512, nullEMPTY128/128; truecaps4/4,wrongcaps0,nullcaps0. CapsUNKNOWN.|
+|1|1139-EYE|Frozen real/decoy guesses and strict nulls permit exact pair exclusions only after screening power and pushedfreeze.|NOTHING readable in tested pairs; COMPLETE_FROZEN_MENU; realcalls74880,EMPTY74880,decoycalls74880,EMPTY74880,nullcalls1511040,EMPTY1511040;witnesses0,caps0;no readableEye text. No member exclusion.|
+|1|1139-VERIFY|Literal independent key replay, exact seed and seal recount preserve finite puzzle claims.|PASS 7547keyreferences/61551characters; manifests, owner rule, historical pins, ledger/map and artifact checks.|
+|1|1139-CAP-REPLAY|Finish previously unrun1134cap retries with unchanged10xtime/nodecaps in remaining task budget.|24/24distinct10xattempts, additional{'CAPPED': 9, 'EMPTY': 6},unrun0;allcapsUNKNOWN,0newgatecredit.|
+|1|1139-REPLAY-FINAL|Complete the Stage1-interrupted prescribed10xcall and preserve its abort.|PASS all24fullconfigured10xcalls;{'CAPPED': 16, 'COMPLETE': 1, 'EMPTY': 7};1085completedhistoricalmatches;0disagreements;0newgatecredit.|
+<!-- END_STEP1139 -->

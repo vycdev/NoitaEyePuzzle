@@ -1,9 +1,17 @@
 {
+  "actual_coverage": {
+    "bytes": 170712,
+    "path": "results/cribname2_1139_20261106/EYE1139.json",
+    "sha256": "9780377b8dddec131c7aad4ddb91a9a695cb65cf5274886331cc21c169c638b5"
+  },
+  "already_completed_extra_null_calls": 912000,
   "consumer": {
     "bytes": 17931,
     "path": "scripts/cn1139_native.cpp",
     "sha256": "627fcf61e225bde2dc4530b142722ac9f0967bd9f2d5c1626b15e8ab6fee50d2"
   },
+  "deduplication": "Only alreadycompleted exact nullsamplecalls are removed. All remaining real/decoyguesses and their order stay unchanged. No submission or queue mutation.",
+  "gross_remaining_calls_before_null_reuse": 10670400,
   "members": {
     "bytes": 299067,
     "path": "results/cribname2_1139_20261106/MEMBERS1139.json",
@@ -15,6 +23,11 @@
     "sha256": "a11da24e0f630e2e240a2f32e1a416d39953e5da671ef01d2203cf29798c520a"
   },
   "mode": "SCREEN",
+  "original_remainder": {
+    "bytes": 9745,
+    "path": "generated/cn1139/price/remainder.json",
+    "sha256": "efaa0fdb9f44d0f1c91515b8125c380250fd5c092476b0c649914622f6e723e6"
+  },
   "price": {
     "bytes": 1431,
     "path": "results/cribname2_1139_20261106/PRICE1139.json",
@@ -22,12 +35,13 @@
   },
   "queue": "Lane3request draft only. No long-job, queue namespace, scheduler or other process was touched.",
   "remaining": {
-    "bytes": 9745,
-    "path": "generated/cn1139/price/remainder.json",
-    "sha256": "efaa0fdb9f44d0f1c91515b8125c380250fd5c092476b0c649914622f6e723e6"
+    "bytes": 86846,
+    "path": "generated/cn1139/price/remainder_after_nulls.json",
+    "sha256": "f2d61c5446ebba2be1ff6120eeffc4102151a3f77c5c623051bc8fb908db8416"
   },
-  "remaining_calls": 10670400,
+  "remaining_calls": 9758400,
   "remaining_member_entry_pairs_each": 1067040,
+  "remaining_untried_calls": 9758400,
   "rung": 151,
   "runner": {
     "bytes": 3097,

@@ -1,0 +1,149 @@
+{
+  "Eye_null_seeds": [
+    1122300000,
+    1122300001,
+    1122300002,
+    1122300003
+  ],
+  "binary": {
+    "bytes": 117112,
+    "path": "generated/cn1139/batch",
+    "sha256": "984886e5ae57ec8669677adc3b79d589c0064e3ce470a59e6b210f764d855b5f"
+  },
+  "bytes": 2653849149,
+  "dependencies": {
+    "clang": "Apple clang version 21.0.0 (clang-2100.3.34.2)",
+    "numpy": "2.5.4",
+    "python": "3.12.15 (main, Sep 30 2026, 22:04:19) [Clang 21.1.8 ]"
+  },
+  "files": 7234,
+  "gate_null_seeds": [
+    1139450000,
+    1139450001,
+    1139450002,
+    1139450003
+  ],
+  "gate_seeds": [
+    1139400000,
+    1139400001,
+    1139400002,
+    1139400003
+  ],
+  "index": {
+    "bytes": 1414962,
+    "path": "generated/cn1139/generated_manifest.json",
+    "sha256": "f55f044537f5ee2ce0490308718254978dd03bc7cf4eb5cc239384ff11f3ac50"
+  },
+  "null_seeds": [
+    1139150000,
+    1139150001,
+    1139150002,
+    1139150003
+  ],
+  "qualification": "Provenance recipe under a new authorized namespace. Never overwrite historic runs or reopen the Eye packet. Reservation/catalogue/timing observations are preserved with source bytes. The current source plan must be honored; blocked stages are not regeneration permission.",
+  "regeneration": [
+    "python -B scripts/cn1139_stage0.py",
+    "python -B scripts/cn1139_controls.py",
+    "python -B scripts/cn1139_replay.py",
+    "python -B scripts/cn1139_sources.py",
+    "python -B scripts/cn1139_pilot.py freeze",
+    "python -B scripts/cn1139_pilot.py inputs",
+    "python -B scripts/cn1139_pilot.py calls",
+    "python -B scripts/cn1139_pilot.py select",
+    "python -B scripts/cn1139_pilot.py grade",
+    "python -B scripts/cn1139_price.py",
+    "IfFULL_POWERED:cn1139_gate.py freeze/inputs/calls/select/grade",
+    "OnlyafterauthorizedpushedFREEZE1139:cn1139_eye.py freeze/run",
+    "python -B scripts/cn1139_finish_replay.py",
+    "python -B scripts/cn1139_interrupted_replay.py",
+    "python -B scripts/cn1139_close.py"
+  ],
+  "scripts": [
+    {
+      "bytes": 37400,
+      "path": "scripts/cn1139_close.py",
+      "sha256": "8a14ea0855dd1a02d52a7edb9738808e399f10f9eb79d6242a37036529aa49c3"
+    },
+    {
+      "bytes": 3949,
+      "path": "scripts/cn1139_common.py",
+      "sha256": "103ad10ef9f6bab1cca2b54d527e473caf8bd81ad80e35c2492cd3da163c2ba5"
+    },
+    {
+      "bytes": 5494,
+      "path": "scripts/cn1139_controls.py",
+      "sha256": "c5ad639349fc2f5d7872fd57605afbc7c51bd9c3e453fe9cfe7870e7b8e3176d"
+    },
+    {
+      "bytes": 2647,
+      "path": "scripts/cn1139_driver.py",
+      "sha256": "d3facecdb29f0a2e3ba89096c549f24eeb3af0ee9fc9f2b94e843e6aee7d5c28"
+    },
+    {
+      "bytes": 15069,
+      "path": "scripts/cn1139_eye.py",
+      "sha256": "d934bcf8af3722550d0fc2c03f986f56ab891f0dcb78fccd7953d0e3c6c1573d"
+    },
+    {
+      "bytes": 5457,
+      "path": "scripts/cn1139_finish_replay.py",
+      "sha256": "1e9b486473fa4a6fdd825067917a4e8bc9d5f10f0c95b99cd090537e5feb7300"
+    },
+    {
+      "bytes": 7184,
+      "path": "scripts/cn1139_gate.py",
+      "sha256": "a6b433bb4f24b9ffd496a882b3cd1b68f77955c73a6cbe48805db292a1e5607d"
+    },
+    {
+      "bytes": 4311,
+      "path": "scripts/cn1139_interrupted_replay.py",
+      "sha256": "3ee290430aacbfff0916534b321e996ec95313a9093726738ecad5a87a3b8bec"
+    },
+    {
+      "bytes": 2717,
+      "path": "scripts/cn1139_language.py",
+      "sha256": "21e56538020e32c87318900b3106c10c05e83956656a0277222ef7a24e0ba416"
+    },
+    {
+      "bytes": 17931,
+      "path": "scripts/cn1139_native.cpp",
+      "sha256": "627fcf61e225bde2dc4530b142722ac9f0967bd9f2d5c1626b15e8ab6fee50d2"
+    },
+    {
+      "bytes": 11996,
+      "path": "scripts/cn1139_pilot.py",
+      "sha256": "c1910eda3782ff34acd9ba9c9eab004e2a2187a1044d44fcb9dbaa4f557ddf89"
+    },
+    {
+      "bytes": 7972,
+      "path": "scripts/cn1139_price.py",
+      "sha256": "62f7dd37357cc6641f7e5f677984266db1b566e206e2b5e3774d9a8ad00a4554"
+    },
+    {
+      "bytes": 6399,
+      "path": "scripts/cn1139_replay.py",
+      "sha256": "6c21e08606dbf69f89800faaac725d233b5c970acb3ef2bfd52af8e322b04053"
+    },
+    {
+      "bytes": 3097,
+      "path": "scripts/cn1139_runner.py",
+      "sha256": "e7012e90f9e756690638df0a9774bebec9950f2a85a6ac22e92836b130d7901b"
+    },
+    {
+      "bytes": 6614,
+      "path": "scripts/cn1139_sources.py",
+      "sha256": "98aaeedda8a778b62e2e28151953b2c59202af68010d52825187e89351ae2794"
+    },
+    {
+      "bytes": 10561,
+      "path": "scripts/cn1139_stage0.py",
+      "sha256": "adabea40ed935888ee8e41b5d8e752f3c563cdfa324284f8e5ba5d0a0fb854df"
+    }
+  ],
+  "source_seeds": [
+    1139100000,
+    1139100001,
+    1139100002,
+    1139100003
+  ]
+}
