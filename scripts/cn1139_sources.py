@@ -25,6 +25,10 @@ def qualify():
 node=next(n for n in ast.parse((ROOT/'scripts/cf1132_runtime.py').read_text()).body if isinstance(n,ast.FunctionDef) and n.name=='fetch')
 src=ast.unparse(node).replace('SOURCE_PLAN1132','SOURCE_PLAN1139').replace('RESERVATIONS1132','RESERVATIONS1139');exec(compile(src,'pinned_fetch1139','exec'),globals())
 
+_pinned_fetch=fetch
+def fetch(book):
+ result=_pinned_fetch(book);p=G/'source_hash_history.json';seen=read(p) if p.exists() else {};other={h for b,hs in seen.items() if b!=str(book) for h in hs};assert not other.intersection(result['source_hashes']),'SOURCE_HASH_REUSE_WITHIN1139';seen[str(book)]=result['source_hashes'];write(p,seen);return result
+
 def fragmented(m,seed,books):
  """1119fragment geometry; deterministic rank-parity support as1109synthetic."""
  rng=random.Random(seed);deck=list(range(83));rng.shuffle(deck);U=m['actions'];book=rng.choice(books);s=(G/f'books/A27_{book}.txt').read_text();windows=[];rejections=[];ct=[[] for _ in L];pt=[[] for _ in L];D=[deck[:] for _ in L]
