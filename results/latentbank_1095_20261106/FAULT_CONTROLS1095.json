@@ -1,0 +1,113 @@
+{
+  "caught": 3,
+  "isolated_watched_guard_audit": "NOT_COMPLETED; no sensitive-guard credit claimed",
+  "passed": false,
+  "reason": "Glyph negative control was legally satisfiable. No promotion from the partial control suite.",
+  "required_sensitive_faults": 4,
+  "rows": [
+    {
+      "call": {
+        "cap_seconds": 90,
+        "input": {
+          "bytes": 62633,
+          "path": "generated/lb1095/control/fault_latent_letter_forcing.input.json",
+          "sha256": "76f2a15c667cf5ffebaa23904726e1c226e0863ca64cfe63fcc6551195a596d4"
+        },
+        "kind": "control",
+        "name": "fault_latent_letter_forcing",
+        "output": {
+          "bytes": 1318,
+          "path": "generated/lb1095/control/fault_latent_letter_forcing.output.json",
+          "sha256": "f5930afcc4055a6c5f34d4ab79f906b88694061679e941538c1b485e1b22a08d"
+        },
+        "sealed_utc": "2026-11-06T02:08:46.028351+00:00",
+        "seconds": 1.9855206249922048
+      },
+      "expected": "UNSAT",
+      "interpretation": null,
+      "name": "fault_latent_letter_forcing",
+      "observed": "UNSAT",
+      "passed": true,
+      "proof": null,
+      "seconds": 1.9855206249922048
+    },
+    {
+      "call": {
+        "cap_seconds": 90,
+        "input": {
+          "bytes": 62634,
+          "path": "generated/lb1095/control/fault_copy_alignment.input.json",
+          "sha256": "03a906d605c126ac76c5c7426da3c6ac3124f5786617a685f64c9be3876cad37"
+        },
+        "kind": "control",
+        "name": "fault_copy_alignment",
+        "output": {
+          "bytes": 249,
+          "path": "generated/lb1095/control/fault_copy_alignment.output.json",
+          "sha256": "cd046f9a82ed3c0ccacf37fd574475c1157e41913aeb68aca3bb36f227d3df15"
+        },
+        "sealed_utc": "2026-11-06T02:08:46.353299+00:00",
+        "seconds": 0.3084640000015497
+      },
+      "expected": "UNSAT",
+      "interpretation": "Alignment mismatch was rejected by named-class consistency before numerical search.",
+      "name": "fault_copy_alignment",
+      "observed": "UNSAT",
+      "passed": true,
+      "proof": "conflicting named class",
+      "seconds": 0.3084640000015497
+    },
+    {
+      "call": {
+        "cap_seconds": 90,
+        "input": {
+          "bytes": 62634,
+          "path": "generated/lb1095/control/fault_guard.input.json",
+          "sha256": "cce09a6952699ed26a077da2085b428f09454f12bfdb70e2d5ffc256c7f2ab2b"
+        },
+        "kind": "control",
+        "name": "fault_guard",
+        "output": {
+          "bytes": 1318,
+          "path": "generated/lb1095/control/fault_guard.output.json",
+          "sha256": "48fd77bcaf5d3c5542fce86a5d7d6f91807f833e5cb4c20c8295cc8edefbc98d"
+        },
+        "sealed_utc": "2026-11-06T02:08:48.105594+00:00",
+        "seconds": 1.7386916670075152
+      },
+      "expected": "UNSAT",
+      "interpretation": "No isolated guard mutation proof; the perturbed copied-span output was refuted.",
+      "name": "fault_guard",
+      "observed": "UNSAT",
+      "passed": true,
+      "proof": null,
+      "seconds": 1.7386916670075152
+    },
+    {
+      "call": {
+        "cap_seconds": 90,
+        "input": {
+          "bytes": 62634,
+          "path": "generated/lb1095/control/fault_glyph.input.json",
+          "sha256": "fae2fe7f57ae72da549a18b806a1dd9f1a87741d5b15ca801f96d4092841503f"
+        },
+        "kind": "control",
+        "name": "fault_glyph",
+        "output": {
+          "bytes": 20549,
+          "path": "generated/lb1095/control/fault_glyph.output.json",
+          "sha256": "f1e3bdb501f0d76ef1d9a223626586697f96eaeb45a726c4be9b03fe61c663ec"
+        },
+        "sealed_utc": "2026-11-06T02:08:50.148800+00:00",
+        "seconds": 2.0297522080072667
+      },
+      "expected": "UNSAT",
+      "interpretation": null,
+      "name": "fault_glyph",
+      "observed": "SAT",
+      "passed": false,
+      "proof": null,
+      "seconds": 2.0297522080072667
+    }
+  ]
+}

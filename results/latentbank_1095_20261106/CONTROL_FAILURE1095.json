@@ -1,0 +1,17 @@
+{
+  "action": "Apply explicit one-repair stop rule; no repair or benchmark after the final failure.",
+  "cause": "The test perturbed the uncribbed final glyph of body0. With all key components supplied, the native solver legally changed that latent plaintext letter and exactly re-encrypted the perturbed ciphertext. The test had no guaranteed UNSAT premise.",
+  "complete_development_failure": {
+    "bytes": 7068,
+    "path": "generated/lb1095/control_failure_complete.json",
+    "sha256": "94949efee60623d119f396d762b500b5b72c82423690e693b5c2b5ff648ae653"
+  },
+  "earlier_logged_repair": {
+    "bytes": 324,
+    "path": "results/latentbank_1095_20261106/REPAIR1095.json",
+    "sha256": "0597961491a2f6dbb79bc91e20f7b5e11d1995c7b3db506fa24eeb7885c58f9d"
+  },
+  "failed": "glyph sensitivity",
+  "solver_unsoundness_demonstrated": false,
+  "status": "FAILED_CONTROL"
+}

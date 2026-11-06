@@ -1,0 +1,6 @@
+Native latent-class propagation now has exact reduced-class agreement on four synthetic packets, two unchanged full-text regressions, and two supplied-key P4 witness passes. The campaign stopped as FAILED_CONTROL because its uncribbed-final-glyph negative test legally admitted a one-character source variant, so no pilot, fresh ladder, owner gate or Eye run occurred.
+
+|Tier|Step|Idea / test|Outcome|Evidence / limit|
+|---|---|---|---|---|
+|1|1095|Native BANKFIRST propagation over shared latent plaintext classes, conditional action edges, rolling reader constraints and watched transport guards|FAILED_CONTROL; not benchmark-qualified|4/4 reduced class sets match exhaustive1088/1092 law, 30.77% classes latent;2/2 full-text regressions preserve key/text/search;2/2 supplied-key P4 witnesses exact. Four sensitive-fault controls not established; no isolated guard credit. notes/LATENTBANK_20261106.md; results/latentbank_1095_20261106/|
+|1|1095|Glyph sensitivity with a fixed legal key and latent final letter|Invalid negative-control premise; SAT independently verified|Only body0 position97 changes d→r and re-encrypts the modified ciphertext. Not original-ciphertext equivalence, not owner-gate credit.29 sealed calls/5,135 SAT characters independently checked;0 pilot/ladder/wrong-crib/wrong-origin calls;M69 first,1059 tail next;no draft or price.|

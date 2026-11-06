@@ -1,0 +1,111 @@
+{
+  "before_any_benchmark": true,
+  "binary": {
+    "bytes": 142264,
+    "path": "generated/lb1095/solver",
+    "sha256": "c5ae11a2e240e5b8ed55920c4f5a6554302b89f309ef0a24864e46cdb9311e9e"
+  },
+  "build": {
+    "bytes": 879,
+    "path": "results/latentbank_1095_20261106/BUILD1095.json",
+    "sha256": "cf8deec3afed818e6a081a4c9b31b97fd26ce25d6b262cafc5ccfdabb6d0cea4"
+  },
+  "fulltext_copy_byte_identical": true,
+  "intended_budgets": {
+    "exposed_P4": 450,
+    "fresh_per_call": 600,
+    "weak_report_only": 1200
+  },
+  "intended_ladder": [
+    "P4",
+    "P2",
+    "P1"
+  ],
+  "intended_order": "BANKFIRST naming, bank memberships, readers, queried action coordinates, then unresolved plaintext classes",
+  "ladder_stop": "first rung below3/4",
+  "latent_model": "Shared class domains, residue-sum/read element constraints, conditional action edges, native watched passage-transport guards and fork inequalities; physical replay at leaves",
+  "owners_rule": "No Eye authorization without a separate mechanically passing fresh frozen owner-rule gate",
+  "pilot_pass": "at least2/4 exact or98%plus certified same-ciphertext equivalence",
+  "preservation_snapshot_only": true,
+  "promotion": false,
+  "qualified_freeze": false,
+  "sources": [
+    {
+      "bytes": 6689,
+      "path": "scripts/lb1095_build.py",
+      "sha256": "37d14300f60c207c80b828a173b521c4da9a7aab2c3692d93283d3aa6127c21d"
+    },
+    {
+      "bytes": 2238,
+      "path": "scripts/lb1095_calls.py",
+      "sha256": "c34f9a03aa27d0a764bbb9b71245b73470c8fb378b4f327b0ff54f6a797caf80"
+    },
+    {
+      "bytes": 3009,
+      "path": "scripts/lb1095_common.py",
+      "sha256": "2bc442558dc2d69719f092d95f5abf73d98464b5b5a4c5532e8ac64c16db884e"
+    },
+    {
+      "bytes": 5644,
+      "path": "scripts/lb1095_controls.py",
+      "sha256": "c80e067d60b74b05b453e7824af5f9c7ba7daf734944b1e2d3984ee36e0d1dc4"
+    },
+    {
+      "bytes": 6987,
+      "path": "scripts/lb1095_finish.py",
+      "sha256": "e53b7184ba0bae0363e743844dd309898f4400a23d21bb095e827228f4a4ef40"
+    },
+    {
+      "bytes": 22577,
+      "path": "scripts/lb1095_full.cpp",
+      "sha256": "94e5b02381ff38dc3898f636a2802f8a32024d64007d1aa2d083deb02aebe7df"
+    },
+    {
+      "bytes": 2849,
+      "path": "scripts/lb1095_geometry.py",
+      "sha256": "f206f89453bc3854f36f0f0450e6789c4ed0393947d153423a755196e1d78530"
+    },
+    {
+      "bytes": 1340,
+      "path": "scripts/lb1095_main.inc",
+      "sha256": "819dabae40221b84b0e7632a43ce8ba7cf14cd2015c5053ad64fd339ac639faf"
+    },
+    {
+      "bytes": 8659,
+      "path": "scripts/lb1095_native.inc",
+      "sha256": "1ec3c7fbe7d1e95884f3f578a729815e4dcf77798713c45944bf18aaf33aa9c0"
+    },
+    {
+      "bytes": 1902,
+      "path": "scripts/lb1095_physical.py",
+      "sha256": "f8d8e6950d58bcf231c522f3419047aa6b01dca2c8863edeac3bce92e99d73df"
+    },
+    {
+      "bytes": 8461,
+      "path": "scripts/lb1095_recount.py",
+      "sha256": "aee0598e1ed369487c42046b60d71efb8e6bb864839eac86477209b42a30af90"
+    },
+    {
+      "bytes": 2425,
+      "path": "scripts/lb1095_replay.py",
+      "sha256": "834a1b1ca6162a9edd453e99dd766425c5cc595c102efc74f1ed5c48eec853e1"
+    },
+    {
+      "bytes": 5641,
+      "path": "scripts/lb1095_run.py",
+      "sha256": "0f2c07c250f95f4c6beb76feab4b8a4026d90fd1ed332e6acf6f31ec037a7c91"
+    },
+    {
+      "bytes": 29758,
+      "path": "scripts/lb1095_solver.cpp",
+      "sha256": "e6d34fe854ce024f86aad0ec88af9da0a340487f16accaa8d119a7cda1916118"
+    },
+    {
+      "bytes": 4001,
+      "path": "scripts/lb1095_stage0.py",
+      "sha256": "75e7e0e96de54ad374002ef9f7d8fc627a0bf4484fd58c47fb301f3bcab9ba93"
+    }
+  ],
+  "status": "FAILED_CONTROL",
+  "utc": "2026-11-06T02:12:10.240892+00:00"
+}
