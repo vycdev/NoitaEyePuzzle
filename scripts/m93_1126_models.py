@@ -8,7 +8,7 @@ from functools import lru_cache
 ALPH='abcdefghijklmnopqrstuvwxyz '
 PERSONAS=['glycan biosynthesis pathway curator','volcanic tephra shard classifier','nematode cell-lineage tracer','foraminifera chamber morphometrist']
 MODELS=['EUCLID_SPLICE','BITONIC_ROUTE','TREE_ZIPPER','CHIP_AVALANCHE','INTERVAL_BRAID','STABLE_EXTRACT','PALINDROMIC_DUPLEX','MATCH_EJECT','PREFIX_FOLD','TRIPLE_RACK','READER_EXCHANGE','RESERVE_REVERSE']
-NEW=set(MODELS[:7])
+NEW=set(MODELS[:6])  # Six scoped new complete rules; reflection words are extensions.
 MASK=[True]*24+[False]*4+[True]*4+[False]*4+[True]*13
 TREE=[(i,j,24 if j<3 else 2 if i<3 else 20 if i>=6 else 9 if i in [4,6,7,8] and j in [4,6,7,8] else 5)for i in range(9)for j in range(i+1,9)]
 def lcp(a,b):return next((i for i,(x,y)in enumerate(zip(a,b))if x!=y),min(len(a),len(b)))
