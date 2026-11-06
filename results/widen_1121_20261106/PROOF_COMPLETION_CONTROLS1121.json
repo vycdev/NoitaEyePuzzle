@@ -1,0 +1,131 @@
+{
+  "result": {
+    "checks": [
+      {
+        "cap": 3,
+        "deleted_id": 0,
+        "nodes": 12,
+        "seconds": 4.8542e-05,
+        "snapshot_facts": 4,
+        "status": "UNSAT"
+      },
+      {
+        "cap": 3,
+        "deleted_id": 1,
+        "nodes": 2,
+        "seconds": 2.9042e-05,
+        "snapshot_facts": 4,
+        "status": "SAT"
+      },
+      {
+        "cap": 3,
+        "deleted_id": 2,
+        "nodes": 2,
+        "seconds": 1.6875e-05,
+        "snapshot_facts": 3,
+        "status": "SAT"
+      },
+      {
+        "cap": 3,
+        "deleted_id": 3,
+        "nodes": 2,
+        "seconds": 3.6041e-05,
+        "snapshot_facts": 3,
+        "status": "SAT"
+      }
+    ],
+    "facts": [
+      {
+        "edge": [
+          1,
+          2,
+          0,
+          0
+        ],
+        "id": 1,
+        "occurrences": []
+      },
+      {
+        "edge": [
+          2,
+          0,
+          0,
+          0
+        ],
+        "id": 2,
+        "occurrences": []
+      },
+      {
+        "edge": [
+          0,
+          1,
+          0,
+          0
+        ],
+        "id": 3,
+        "occurrences": []
+      }
+    ],
+    "minimality_certified": true,
+    "necessity": [
+      {
+        "assignment": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            4
+          ]
+        ],
+        "deleted_id": 1,
+        "hidden": 0
+      },
+      {
+        "assignment": [
+          [
+            0,
+            4
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            1
+          ]
+        ],
+        "deleted_id": 2,
+        "hidden": 0
+      },
+      {
+        "assignment": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            0
+          ]
+        ],
+        "deleted_id": 3,
+        "hidden": 0
+      }
+    ],
+    "passes": 1,
+    "seconds": 0.029952124983537942
+  },
+  "status": "PASS",
+  "test": "Twohidden-single-step5-site triangle with a redundantedge; exactgreedyparallelproof returns3facts, everydeletionhasdirectSATwitness and both independentliteralcalls areUNSAT."
+}

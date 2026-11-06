@@ -1,0 +1,16 @@
+{
+  "status": "PROSPECTIVE_PROOF_EXTENSION_ONLY",
+  "starting_receipt": "CORE_ADD_GRAY_1121.json",
+  "starting_core_facts": 71,
+  "starting_independent_UNSAT_hidden_values": 16,
+  "reason": "The initial480second chunk-deletion pass established an independently verifiedUNSATcore but did not reach the single-fact minimality pass. Complete the requested certificate within the remaining Stage4time; this is not a new model or census.",
+  "model_and_Eye_census_unchanged": true,
+  "method": "Two exact cached relation oracles test at mosttwo single deletions concurrently. SATwitnesses survive later deletions and are directly replayed. A staleUNSATresult from a larger snapshot is never used to delete another fact. Skip already certified necessary facts, retry unresolved queries with3/10/30/90/300secondcaps, then independently enumerate the final core forward under every hidden value.",
+  "native_total_seconds": 3000,
+  "independent_total_seconds": 900,
+  "Stage4_deadline_awake_seconds": 10800,
+  "max_workers": 2,
+  "additional_Eye_censuses": 0,
+  "Eye_decodes": 0,
+  "owner_gate_unchanged": true
+}
