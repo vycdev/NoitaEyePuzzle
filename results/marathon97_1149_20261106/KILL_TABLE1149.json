@@ -1,0 +1,1627 @@
+{
+  "Eye_imports": 0,
+  "Eye_routes": 0,
+  "admitted": [],
+  "gated": [],
+  "needs_exact_chain": [],
+  "owner_gate_attempts": 0,
+  "pilot_attempts": 0,
+  "powered": [],
+  "proposed": 16,
+  "rejection_scope": "A1054or finite greedy-window failure rejects only this frozen source/design contract. It is not an83site family exclusion. Later screens after first failure are NOT_REACHED.",
+  "rows": [
+    {
+      "F1100": {
+        "bodies": [
+          0,
+          1
+        ],
+        "clocks": [
+          0,
+          1
+        ],
+        "glyph": 27,
+        "source_prefixes": [
+          [
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "status": "EXACT_WITNESS"
+      },
+      "cases": [
+        {
+          "artifact": {
+            "bytes": 4166,
+            "path": "generated/m97_1149/development/H_CYCLE_0.json",
+            "sha256": "50d7400f910217193933389ce723e222035e44256fe6623d289a122cbcb93caa"
+          },
+          "case": 0,
+          "failure": {
+            "body": 1,
+            "clock": 32,
+            "domain": 11997,
+            "draws": 12007,
+            "length": 4
+          },
+          "status": "FINITE_GREEDY_WINDOW_DOMAIN_EMPTY"
+        },
+        {
+          "artifact": {
+            "bytes": 29520,
+            "path": "generated/m97_1149/development/H_CYCLE_1.json",
+            "sha256": "4779d29b43901725777538264aa34e012071ebc4b32c671ae48fd9d60ca8a8a9"
+          },
+          "case": 1,
+          "checks": {
+            "all83": true,
+            "closures": true,
+            "copies": true,
+            "detected": true,
+            "flat": false,
+            "forks": true,
+            "lengths": true,
+            "mask49": true,
+            "merged": true,
+            "no_doubles": true,
+            "non_identity": true,
+            "noncommuting": true
+          },
+          "metrics": {
+            "closures": 198,
+            "copies_found": 18,
+            "defined_comparisons": 537,
+            "detected": 22,
+            "doubles": 0,
+            "forks": 36,
+            "labels": 83,
+            "lengths": true,
+            "mask49": true,
+            "max_count": 40,
+            "merged": 18,
+            "non_identity": 22,
+            "noncommuting": 495,
+            "pearson": 331.9532619279455,
+            "raw_closures": 444
+          },
+          "status": "WITNESS"
+        }
+      ],
+      "id": "H_CYCLE",
+      "kill": [
+        "flat",
+        "source_window"
+      ],
+      "novelty": "EXTENSION",
+      "order": [
+        "83label",
+        "F1100",
+        "1054",
+        "CORESCREEN2",
+        "MASKSAT",
+        "opening_tree",
+        "COUNTGATE"
+      ],
+      "ordered_screen_status": {
+        "1054": "1054_SOURCE_CONTRACT_REJECT",
+        "83label": "PASS",
+        "CORESCREEN2": "NOT_REACHED_AFTER_FIRST_REJECTION",
+        "COUNTGATE1141": "NOT_REACHED_AFTER_FIRST_REJECTION",
+        "F1100": "EXACT_WITNESS",
+        "MASKSAT1133": "NOT_REACHED_AFTER_FIRST_REJECTION",
+        "committed_opening_tree": "NOT_REACHED_AFTER_FIRST_REJECTION"
+      },
+      "output_bound": {
+        "maximum": 83,
+        "proof": "Mechanism has an83site output alphabet; this upper bound alone is not a witness of all83labels.",
+        "status": "PASS"
+      },
+      "verdict": "1054_SOURCE_CONTRACT_REJECT"
+    },
+    {
+      "F1100": {
+        "bodies": [
+          0,
+          1
+        ],
+        "clocks": [
+          2,
+          3
+        ],
+        "glyph": 72,
+        "source_prefixes": [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "status": "EXACT_WITNESS"
+      },
+      "cases": [
+        {
+          "artifact": {
+            "bytes": 10661,
+            "path": "generated/m97_1149/development/H_IID_0.json",
+            "sha256": "d466c7fe4e3adb5cf7b18587c283c2ff88e323140b6689955c1dd094d29df4c6"
+          },
+          "case": 0,
+          "failure": {
+            "body": 0,
+            "clock": 0,
+            "domain": 11999,
+            "draws": 11999,
+            "length": 2
+          },
+          "status": "FINITE_GREEDY_WINDOW_DOMAIN_EMPTY"
+        },
+        {
+          "artifact": {
+            "bytes": 10663,
+            "path": "generated/m97_1149/development/H_IID_1.json",
+            "sha256": "89fea99b3a3c45cb39681c2d9724538b89671245035f46b23d568c88ecf9fbfc"
+          },
+          "case": 1,
+          "failure": {
+            "body": 0,
+            "clock": 0,
+            "domain": 11999,
+            "draws": 11999,
+            "length": 2
+          },
+          "status": "FINITE_GREEDY_WINDOW_DOMAIN_EMPTY"
+        }
+      ],
+      "id": "H_IID",
+      "kill": [
+        "source_window"
+      ],
+      "novelty": "EXTENSION",
+      "order": [
+        "83label",
+        "F1100",
+        "1054",
+        "CORESCREEN2",
+        "MASKSAT",
+        "opening_tree",
+        "COUNTGATE"
+      ],
+      "ordered_screen_status": {
+        "1054": "1054_SOURCE_CONTRACT_REJECT",
+        "83label": "PASS",
+        "CORESCREEN2": "NOT_REACHED_AFTER_FIRST_REJECTION",
+        "COUNTGATE1141": "NOT_REACHED_AFTER_FIRST_REJECTION",
+        "F1100": "EXACT_WITNESS",
+        "MASKSAT1133": "NOT_REACHED_AFTER_FIRST_REJECTION",
+        "committed_opening_tree": "NOT_REACHED_AFTER_FIRST_REJECTION"
+      },
+      "output_bound": {
+        "maximum": 83,
+        "proof": "Mechanism has an83site output alphabet; this upper bound alone is not a witness of all83labels.",
+        "status": "PASS"
+      },
+      "verdict": "1054_SOURCE_CONTRACT_REJECT"
+    },
+    {
+      "F1100": {
+        "bodies": [
+          0,
+          1
+        ],
+        "clocks": [
+          0,
+          1
+        ],
+        "glyph": 27,
+        "source_prefixes": [
+          [
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "status": "EXACT_WITNESS"
+      },
+      "cases": [
+        {
+          "artifact": {
+            "bytes": 29497,
+            "path": "generated/m97_1149/development/H_CONTEXT_0.json",
+            "sha256": "ec4536c5a54fcc61827e20de36d5c4bdfcf1d1d33442cd7f24d706681c0b4db2"
+          },
+          "case": 0,
+          "checks": {
+            "all83": false,
+            "closures": true,
+            "copies": true,
+            "detected": true,
+            "flat": false,
+            "forks": true,
+            "lengths": true,
+            "mask49": true,
+            "merged": true,
+            "no_doubles": true,
+            "non_identity": true,
+            "noncommuting": true
+          },
+          "metrics": {
+            "closures": 198,
+            "copies_found": 18,
+            "defined_comparisons": 240,
+            "detected": 22,
+            "doubles": 0,
+            "forks": 36,
+            "labels": 81,
+            "lengths": true,
+            "mask49": true,
+            "max_count": 41,
+            "merged": 18,
+            "non_identity": 22,
+            "noncommuting": 222,
+            "pearson": 472.7380720545278,
+            "raw_closures": 604
+          },
+          "status": "WITNESS"
+        },
+        {
+          "artifact": {
+            "bytes": 29517,
+            "path": "generated/m97_1149/development/H_CONTEXT_1.json",
+            "sha256": "3274c4d94295b54d16e05e9a51d9d55e577ce7450ddbaf78e480a1af9ac50e5a"
+          },
+          "case": 1,
+          "checks": {
+            "all83": true,
+            "closures": true,
+            "copies": true,
+            "detected": true,
+            "flat": false,
+            "forks": true,
+            "lengths": true,
+            "mask49": true,
+            "merged": true,
+            "no_doubles": true,
+            "non_identity": true,
+            "noncommuting": false
+          },
+          "metrics": {
+            "closures": 198,
+            "copies_found": 18,
+            "defined_comparisons": 123,
+            "detected": 20,
+            "doubles": 0,
+            "forks": 36,
+            "labels": 83,
+            "lengths": true,
+            "mask49": true,
+            "max_count": 50,
+            "merged": 18,
+            "non_identity": 20,
+            "noncommuting": 107,
+            "pearson": 457.38266796494645,
+            "raw_closures": 203
+          },
+          "status": "WITNESS"
+        }
+      ],
+      "id": "H_CONTEXT",
+      "kill": [
+        "all83",
+        "flat",
+        "noncommuting"
+      ],
+      "novelty": "EXTENSION",
+      "order": [
+        "83label",
+        "F1100",
+        "1054",
+        "CORESCREEN2",
+        "MASKSAT",
+        "opening_tree",
+        "COUNTGATE"
+      ],
+      "ordered_screen_status": {
+        "1054": "1054_SOURCE_CONTRACT_REJECT",
+        "83label": "PASS",
+        "CORESCREEN2": "NOT_REACHED_AFTER_FIRST_REJECTION",
+        "COUNTGATE1141": "NOT_REACHED_AFTER_FIRST_REJECTION",
+        "F1100": "EXACT_WITNESS",
+        "MASKSAT1133": "NOT_REACHED_AFTER_FIRST_REJECTION",
+        "committed_opening_tree": "NOT_REACHED_AFTER_FIRST_REJECTION"
+      },
+      "output_bound": {
+        "maximum": 83,
+        "proof": "Mechanism has an83site output alphabet; this upper bound alone is not a witness of all83labels.",
+        "status": "PASS"
+      },
+      "verdict": "1054_SOURCE_CONTRACT_REJECT"
+    },
+    {
+      "F1100": {
+        "bodies": [
+          0,
+          1
+        ],
+        "clocks": [
+          0,
+          1
+        ],
+        "glyph": 8,
+        "source_prefixes": [
+          [
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "status": "EXACT_WITNESS"
+      },
+      "cases": [
+        {
+          "artifact": {
+            "bytes": 29559,
+            "path": "generated/m97_1149/development/N_WORD_0.json",
+            "sha256": "3866bcca62341ee1af5b44cc183e663fe46ef6483a91de6ac13e4be941730d0d"
+          },
+          "case": 0,
+          "checks": {
+            "all83": false,
+            "closures": true,
+            "copies": true,
+            "detected": true,
+            "flat": false,
+            "forks": true,
+            "lengths": true,
+            "mask49": true,
+            "merged": true,
+            "no_doubles": true,
+            "non_identity": true,
+            "noncommuting": true
+          },
+          "metrics": {
+            "closures": 1173,
+            "copies_found": 18,
+            "defined_comparisons": 159,
+            "detected": 25,
+            "doubles": 0,
+            "forks": 36,
+            "labels": 82,
+            "lengths": true,
+            "mask49": true,
+            "max_count": 64,
+            "merged": 24,
+            "non_identity": 25,
+            "noncommuting": 154,
+            "pearson": 757.5404089581306,
+            "raw_closures": 1499
+          },
+          "status": "WITNESS"
+        },
+        {
+          "artifact": {
+            "bytes": 29526,
+            "path": "generated/m97_1149/development/N_WORD_1.json",
+            "sha256": "4bc7746a4912c619623603ae1c743abbde0a5cb43b850377c73a139e3162e886"
+          },
+          "case": 1,
+          "checks": {
+            "all83": false,
+            "closures": true,
+            "copies": true,
+            "detected": true,
+            "flat": false,
+            "forks": true,
+            "lengths": true,
+            "mask49": true,
+            "merged": true,
+            "no_doubles": true,
+            "non_identity": true,
+            "noncommuting": false
+          },
+          "metrics": {
+            "closures": 198,
+            "copies_found": 18,
+            "defined_comparisons": 68,
+            "detected": 19,
+            "doubles": 0,
+            "forks": 36,
+            "labels": 78,
+            "lengths": true,
+            "mask49": true,
+            "max_count": 66,
+            "merged": 19,
+            "non_identity": 19,
+            "noncommuting": 68,
+            "pearson": 961.6864654333009,
+            "raw_closures": 198
+          },
+          "status": "WITNESS"
+        }
+      ],
+      "id": "N_WORD",
+      "kill": [
+        "all83",
+        "flat",
+        "noncommuting"
+      ],
+      "novelty": "NEW",
+      "order": [
+        "83label",
+        "F1100",
+        "1054",
+        "CORESCREEN2",
+        "MASKSAT",
+        "opening_tree",
+        "COUNTGATE"
+      ],
+      "ordered_screen_status": {
+        "1054": "1054_SOURCE_CONTRACT_REJECT",
+        "83label": "PASS",
+        "CORESCREEN2": "NOT_REACHED_AFTER_FIRST_REJECTION",
+        "COUNTGATE1141": "NOT_REACHED_AFTER_FIRST_REJECTION",
+        "F1100": "EXACT_WITNESS",
+        "MASKSAT1133": "NOT_REACHED_AFTER_FIRST_REJECTION",
+        "committed_opening_tree": "NOT_REACHED_AFTER_FIRST_REJECTION"
+      },
+      "output_bound": {
+        "maximum": 83,
+        "proof": "Mechanism has an83site output alphabet; this upper bound alone is not a witness of all83labels.",
+        "status": "PASS"
+      },
+      "verdict": "1054_SOURCE_CONTRACT_REJECT"
+    },
+    {
+      "F1100": {
+        "bodies": [
+          0,
+          1
+        ],
+        "clocks": [
+          0,
+          1
+        ],
+        "glyph": 8,
+        "source_prefixes": [
+          [
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "status": "EXACT_WITNESS"
+      },
+      "cases": [
+        {
+          "artifact": {
+            "bytes": 29747,
+            "path": "generated/m97_1149/development/N_BIGRAM_0.json",
+            "sha256": "05fb46c6951830709857665066d73e5354116321fe5a8ee61cc1b96b590bda21"
+          },
+          "case": 0,
+          "checks": {
+            "all83": true,
+            "closures": true,
+            "copies": true,
+            "detected": true,
+            "flat": false,
+            "forks": true,
+            "lengths": true,
+            "mask49": true,
+            "merged": true,
+            "no_doubles": true,
+            "non_identity": true,
+            "noncommuting": true
+          },
+          "metrics": {
+            "closures": 198,
+            "copies_found": 18,
+            "defined_comparisons": 952,
+            "detected": 34,
+            "doubles": 0,
+            "forks": 36,
+            "labels": 83,
+            "lengths": true,
+            "mask49": true,
+            "max_count": 27,
+            "merged": 18,
+            "non_identity": 34,
+            "noncommuting": 810,
+            "pearson": 223.98052580331063,
+            "raw_closures": 3910
+          },
+          "status": "WITNESS"
+        },
+        {
+          "artifact": {
+            "bytes": 29716,
+            "path": "generated/m97_1149/development/N_BIGRAM_1.json",
+            "sha256": "49cb503675476bb9f3c72c055b2871cdaf57b1b8cf89ce645e92f701886e774a"
+          },
+          "case": 1,
+          "checks": {
+            "all83": true,
+            "closures": true,
+            "copies": true,
+            "detected": true,
+            "flat": false,
+            "forks": true,
+            "lengths": true,
+            "mask49": true,
+            "merged": true,
+            "no_doubles": true,
+            "non_identity": true,
+            "noncommuting": true
+          },
+          "metrics": {
+            "closures": 198,
+            "copies_found": 18,
+            "defined_comparisons": 606,
+            "detected": 25,
+            "doubles": 0,
+            "forks": 36,
+            "labels": 83,
+            "lengths": true,
+            "mask49": true,
+            "max_count": 32,
+            "merged": 18,
+            "non_identity": 25,
+            "noncommuting": 542,
+            "pearson": 237.07302823758522,
+            "raw_closures": 1210
+          },
+          "status": "WITNESS"
+        }
+      ],
+      "id": "N_BIGRAM",
+      "kill": [
+        "flat"
+      ],
+      "novelty": "NEW",
+      "order": [
+        "83label",
+        "F1100",
+        "1054",
+        "CORESCREEN2",
+        "MASKSAT",
+        "opening_tree",
+        "COUNTGATE"
+      ],
+      "ordered_screen_status": {
+        "1054": "1054_SOURCE_CONTRACT_REJECT",
+        "83label": "PASS",
+        "CORESCREEN2": "NOT_REACHED_AFTER_FIRST_REJECTION",
+        "COUNTGATE1141": "NOT_REACHED_AFTER_FIRST_REJECTION",
+        "F1100": "EXACT_WITNESS",
+        "MASKSAT1133": "NOT_REACHED_AFTER_FIRST_REJECTION",
+        "committed_opening_tree": "NOT_REACHED_AFTER_FIRST_REJECTION"
+      },
+      "output_bound": {
+        "maximum": 83,
+        "proof": "Mechanism has an83site output alphabet; this upper bound alone is not a witness of all83labels.",
+        "status": "PASS"
+      },
+      "verdict": "1054_SOURCE_CONTRACT_REJECT"
+    },
+    {
+      "F1100": {
+        "bodies": [
+          0,
+          1
+        ],
+        "clocks": [
+          0,
+          1
+        ],
+        "glyph": 39,
+        "source_prefixes": [
+          [
+            1
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "status": "EXACT_WITNESS"
+      },
+      "cases": [
+        {
+          "artifact": {
+            "bytes": 29496,
+            "path": "generated/m97_1149/development/T_LINEAR_0.json",
+            "sha256": "17e8805b4060dad72be2b75f93949f203d7446c2554209bfbf1e40f58a0c146f"
+          },
+          "case": 0,
+          "checks": {
+            "all83": true,
+            "closures": true,
+            "copies": true,
+            "detected": true,
+            "flat": true,
+            "forks": true,
+            "lengths": true,
+            "mask49": true,
+            "merged": true,
+            "no_doubles": true,
+            "non_identity": true,
+            "noncommuting": false
+          },
+          "metrics": {
+            "closures": 198,
+            "copies_found": 18,
+            "defined_comparisons": 78,
+            "detected": 18,
+            "doubles": 0,
+            "forks": 36,
+            "labels": 83,
+            "lengths": true,
+            "mask49": true,
+            "max_count": 25,
+            "merged": 18,
+            "non_identity": 18,
+            "noncommuting": 78,
+            "pearson": 148.49659201557935,
+            "raw_closures": 198
+          },
+          "status": "WITNESS"
+        },
+        {
+          "artifact": {
+            "bytes": 29457,
+            "path": "generated/m97_1149/development/T_LINEAR_1.json",
+            "sha256": "352925f358cfb7a5a8f89dc0462d118636967566867aaafc1cbddd3e453f752e"
+          },
+          "case": 1,
+          "checks": {
+            "all83": true,
+            "closures": true,
+            "copies": true,
+            "detected": true,
+            "flat": true,
+            "forks": true,
+            "lengths": true,
+            "mask49": true,
+            "merged": true,
+            "no_doubles": true,
+            "non_identity": true,
+            "noncommuting": true
+          },
+          "metrics": {
+            "closures": 198,
+            "copies_found": 18,
+            "defined_comparisons": 370,
+            "detected": 25,
+            "doubles": 0,
+            "forks": 36,
+            "labels": 83,
+            "lengths": true,
+            "mask49": true,
+            "max_count": 25,
+            "merged": 19,
+            "non_identity": 25,
+            "noncommuting": 342,
+            "pearson": 140.41480038948396,
+            "raw_closures": 927
+          },
+          "status": "WITNESS"
+        }
+      ],
+      "id": "T_LINEAR",
+      "kill": [
+        "noncommuting"
+      ],
+      "novelty": "EXTENSION",
+      "order": [
+        "83label",
+        "F1100",
+        "1054",
+        "CORESCREEN2",
+        "MASKSAT",
+        "opening_tree",
+        "COUNTGATE"
+      ],
+      "ordered_screen_status": {
+        "1054": "1054_SOURCE_CONTRACT_REJECT",
+        "83label": "PASS",
+        "CORESCREEN2": "NOT_REACHED_AFTER_FIRST_REJECTION",
+        "COUNTGATE1141": "NOT_REACHED_AFTER_FIRST_REJECTION",
+        "F1100": "EXACT_WITNESS",
+        "MASKSAT1133": "NOT_REACHED_AFTER_FIRST_REJECTION",
+        "committed_opening_tree": "NOT_REACHED_AFTER_FIRST_REJECTION"
+      },
+      "output_bound": {
+        "maximum": 83,
+        "proof": "Mechanism has an83site output alphabet; this upper bound alone is not a witness of all83labels.",
+        "status": "PASS"
+      },
+      "verdict": "1054_SOURCE_CONTRACT_REJECT"
+    },
+    {
+      "F1100": {
+        "bodies": [
+          0,
+          1
+        ],
+        "clocks": [
+          0,
+          1
+        ],
+        "glyph": 28,
+        "source_prefixes": [
+          [
+            7
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "status": "EXACT_WITNESS"
+      },
+      "cases": [
+        {
+          "artifact": {
+            "bytes": 4593,
+            "path": "generated/m97_1149/development/T_POLY_0.json",
+            "sha256": "99eaf46c48bbeaabd7a38288fcf135234aa95dbae5d5f900ce9e7be9af34205e"
+          },
+          "case": 0,
+          "failure": {
+            "body": 2,
+            "clock": 24,
+            "domain": 11965,
+            "draws": 11982,
+            "length": 36
+          },
+          "status": "FINITE_GREEDY_WINDOW_DOMAIN_EMPTY"
+        },
+        {
+          "artifact": {
+            "bytes": 29553,
+            "path": "generated/m97_1149/development/T_POLY_1.json",
+            "sha256": "bcdca70e4278d0c7a6e8a97fb393d6a4af4690819cc3a2d38cde2f981ea6fd93"
+          },
+          "case": 1,
+          "checks": {
+            "all83": true,
+            "closures": false,
+            "copies": false,
+            "detected": false,
+            "flat": true,
+            "forks": true,
+            "lengths": true,
+            "mask49": true,
+            "merged": false,
+            "no_doubles": true,
+            "non_identity": false,
+            "noncommuting": false
+          },
+          "metrics": {
+            "closures": 0,
+            "copies_found": 0,
+            "defined_comparisons": 0,
+            "detected": 0,
+            "doubles": 0,
+            "forks": 36,
+            "labels": 83,
+            "lengths": true,
+            "mask49": true,
+            "max_count": 22,
+            "merged": 0,
+            "non_identity": 0,
+            "noncommuting": 0,
+            "pearson": 106.63291139240506,
+            "raw_closures": 0
+          },
+          "status": "WITNESS"
+        }
+      ],
+      "id": "T_POLY",
+      "kill": [
+        "closures",
+        "copies",
+        "detected",
+        "merged",
+        "non_identity",
+        "noncommuting",
+        "source_window"
+      ],
+      "novelty": "EXTENSION",
+      "order": [
+        "83label",
+        "F1100",
+        "1054",
+        "CORESCREEN2",
+        "MASKSAT",
+        "opening_tree",
+        "COUNTGATE"
+      ],
+      "ordered_screen_status": {
+        "1054": "1054_SOURCE_CONTRACT_REJECT",
+        "83label": "PASS",
+        "CORESCREEN2": "NOT_REACHED_AFTER_FIRST_REJECTION",
+        "COUNTGATE1141": "NOT_REACHED_AFTER_FIRST_REJECTION",
+        "F1100": "EXACT_WITNESS",
+        "MASKSAT1133": "NOT_REACHED_AFTER_FIRST_REJECTION",
+        "committed_opening_tree": "NOT_REACHED_AFTER_FIRST_REJECTION"
+      },
+      "output_bound": {
+        "maximum": 83,
+        "proof": "Mechanism has an83site output alphabet; this upper bound alone is not a witness of all83labels.",
+        "status": "PASS"
+      },
+      "verdict": "1054_SOURCE_CONTRACT_REJECT"
+    },
+    {
+      "F1100": {
+        "bodies": [
+          0,
+          1
+        ],
+        "clocks": [
+          0,
+          1
+        ],
+        "glyph": 20,
+        "source_prefixes": [
+          [
+            2,
+            0,
+            0
+          ],
+          [
+            0,
+            26,
+            0,
+            0
+          ]
+        ],
+        "status": "EXACT_WITNESS"
+      },
+      "cases": [
+        {
+          "artifact": {
+            "bytes": 5471,
+            "path": "generated/m97_1149/development/F2_0.json",
+            "sha256": "d3b9da61d7d37651a6f2cf21d6a8b399c7ab459a2bb92b88e12e7e72e144a4d8"
+          },
+          "case": 0,
+          "failure": {
+            "body": 1,
+            "clock": 49,
+            "domain": 11993,
+            "draws": 12004,
+            "length": 8
+          },
+          "status": "FINITE_GREEDY_WINDOW_DOMAIN_EMPTY"
+        },
+        {
+          "artifact": {
+            "bytes": 5471,
+            "path": "generated/m97_1149/development/F2_1.json",
+            "sha256": "766ee1144fb1b26bd11611a9bb65e9afa79f3cb0c227fd07584d70967615380c"
+          },
+          "case": 1,
+          "failure": {
+            "body": 1,
+            "clock": 49,
+            "domain": 11993,
+            "draws": 12007,
+            "length": 8
+          },
+          "status": "FINITE_GREEDY_WINDOW_DOMAIN_EMPTY"
+        }
+      ],
+      "id": "F2",
+      "kill": [
+        "source_window"
+      ],
+      "novelty": "NEW",
+      "order": [
+        "83label",
+        "F1100",
+        "1054",
+        "CORESCREEN2",
+        "MASKSAT",
+        "opening_tree",
+        "COUNTGATE"
+      ],
+      "ordered_screen_status": {
+        "1054": "1054_SOURCE_CONTRACT_REJECT",
+        "83label": "PASS",
+        "CORESCREEN2": "NOT_REACHED_AFTER_FIRST_REJECTION",
+        "COUNTGATE1141": "NOT_REACHED_AFTER_FIRST_REJECTION",
+        "F1100": "EXACT_WITNESS",
+        "MASKSAT1133": "NOT_REACHED_AFTER_FIRST_REJECTION",
+        "committed_opening_tree": "NOT_REACHED_AFTER_FIRST_REJECTION"
+      },
+      "output_bound": {
+        "maximum": 83,
+        "proof": "Mechanism has an83site output alphabet; this upper bound alone is not a witness of all83labels.",
+        "status": "PASS"
+      },
+      "verdict": "1054_SOURCE_CONTRACT_REJECT"
+    },
+    {
+      "F1100": {
+        "bodies": [
+          0,
+          1
+        ],
+        "clocks": [
+          0,
+          1
+        ],
+        "glyph": 37,
+        "source_prefixes": [
+          [
+            5,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            0
+          ]
+        ],
+        "status": "EXACT_WITNESS"
+      },
+      "cases": [
+        {
+          "artifact": {
+            "bytes": 6469,
+            "path": "generated/m97_1149/development/F3_0.json",
+            "sha256": "245c8e75e5260e1ff9913eac04dce4982a21281e4f6b4c5a10bfaef666f60fe8"
+          },
+          "case": 0,
+          "failure": {
+            "body": 1,
+            "clock": 49,
+            "domain": 11993,
+            "draws": 12004,
+            "length": 8
+          },
+          "status": "FINITE_GREEDY_WINDOW_DOMAIN_EMPTY"
+        },
+        {
+          "artifact": {
+            "bytes": 8675,
+            "path": "generated/m97_1149/development/F3_1.json",
+            "sha256": "ce8dd96bb187449d3512ca444e62b5eb82529524b871b6402300456a41c8e4db"
+          },
+          "case": 1,
+          "failure": {
+            "body": 4,
+            "clock": 5,
+            "domain": 11997,
+            "draws": 12070,
+            "length": 4
+          },
+          "status": "FINITE_GREEDY_WINDOW_DOMAIN_EMPTY"
+        }
+      ],
+      "id": "F3",
+      "kill": [
+        "source_window"
+      ],
+      "novelty": "NEW",
+      "order": [
+        "83label",
+        "F1100",
+        "1054",
+        "CORESCREEN2",
+        "MASKSAT",
+        "opening_tree",
+        "COUNTGATE"
+      ],
+      "ordered_screen_status": {
+        "1054": "1054_SOURCE_CONTRACT_REJECT",
+        "83label": "PASS",
+        "CORESCREEN2": "NOT_REACHED_AFTER_FIRST_REJECTION",
+        "COUNTGATE1141": "NOT_REACHED_AFTER_FIRST_REJECTION",
+        "F1100": "EXACT_WITNESS",
+        "MASKSAT1133": "NOT_REACHED_AFTER_FIRST_REJECTION",
+        "committed_opening_tree": "NOT_REACHED_AFTER_FIRST_REJECTION"
+      },
+      "output_bound": {
+        "maximum": 83,
+        "proof": "Mechanism has an83site output alphabet; this upper bound alone is not a witness of all83labels.",
+        "status": "PASS"
+      },
+      "verdict": "1054_SOURCE_CONTRACT_REJECT"
+    },
+    {
+      "F1100": {
+        "bodies": [
+          0,
+          1
+        ],
+        "clocks": [
+          1,
+          2
+        ],
+        "glyph": 62,
+        "source_prefixes": [
+          [
+            0,
+            14
+          ],
+          [
+            0,
+            0,
+            1
+          ]
+        ],
+        "status": "EXACT_WITNESS"
+      },
+      "cases": [
+        {
+          "artifact": {
+            "bytes": 194470,
+            "path": "generated/m97_1149/development/F_WIDE_0.json",
+            "sha256": "11d894e64a1de87066f5d435659a9c4728b02978cbe8ca41e3008fcc3547df4d"
+          },
+          "case": 0,
+          "failure": {
+            "body": 2,
+            "clock": 24,
+            "domain": 11965,
+            "draws": 11993,
+            "length": 36
+          },
+          "status": "FINITE_GREEDY_WINDOW_DOMAIN_EMPTY"
+        },
+        {
+          "artifact": {
+            "bytes": 194143,
+            "path": "generated/m97_1149/development/F_WIDE_1.json",
+            "sha256": "1908e52129e0af8620292b1b7875dfd87645f18c28e8d22bca04528b45547566"
+          },
+          "case": 1,
+          "failure": {
+            "body": 1,
+            "clock": 49,
+            "domain": 11993,
+            "draws": 12007,
+            "length": 8
+          },
+          "status": "FINITE_GREEDY_WINDOW_DOMAIN_EMPTY"
+        }
+      ],
+      "id": "F_WIDE",
+      "kill": [
+        "source_window"
+      ],
+      "novelty": "NEW",
+      "order": [
+        "83label",
+        "F1100",
+        "1054",
+        "CORESCREEN2",
+        "MASKSAT",
+        "opening_tree",
+        "COUNTGATE"
+      ],
+      "ordered_screen_status": {
+        "1054": "1054_SOURCE_CONTRACT_REJECT",
+        "83label": "PASS",
+        "CORESCREEN2": "NOT_REACHED_AFTER_FIRST_REJECTION",
+        "COUNTGATE1141": "NOT_REACHED_AFTER_FIRST_REJECTION",
+        "F1100": "EXACT_WITNESS",
+        "MASKSAT1133": "NOT_REACHED_AFTER_FIRST_REJECTION",
+        "committed_opening_tree": "NOT_REACHED_AFTER_FIRST_REJECTION"
+      },
+      "output_bound": {
+        "maximum": 83,
+        "proof": "Mechanism has an83site output alphabet; this upper bound alone is not a witness of all83labels.",
+        "status": "PASS"
+      },
+      "verdict": "1054_SOURCE_CONTRACT_REJECT"
+    },
+    {
+      "F1100": {
+        "bodies": [
+          0,
+          1
+        ],
+        "clocks": [
+          0,
+          1
+        ],
+        "glyph": 44,
+        "source_prefixes": [
+          [
+            26
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "status": "EXACT_WITNESS"
+      },
+      "cases": [
+        {
+          "artifact": {
+            "bytes": 6976,
+            "path": "generated/m97_1149/development/CA_LINEAR_0.json",
+            "sha256": "ed324df9836a09b49f5ca2777b9db4bef11c312436b5176a3a81b83c3f5332cf"
+          },
+          "case": 0,
+          "failure": {
+            "body": 4,
+            "clock": 9,
+            "domain": 11958,
+            "draws": 11980,
+            "length": 43
+          },
+          "status": "FINITE_GREEDY_WINDOW_DOMAIN_EMPTY"
+        },
+        {
+          "artifact": {
+            "bytes": 7220,
+            "path": "generated/m97_1149/development/CA_LINEAR_1.json",
+            "sha256": "69711517ce444ecf76cccdf0958eaa470145c47958568ad9245125fe5f0c21e6"
+          },
+          "case": 1,
+          "failure": {
+            "body": 5,
+            "clock": 5,
+            "domain": 11952,
+            "draws": 11982,
+            "length": 49
+          },
+          "status": "FINITE_GREEDY_WINDOW_DOMAIN_EMPTY"
+        }
+      ],
+      "id": "CA_LINEAR",
+      "kill": [
+        "source_window"
+      ],
+      "novelty": "NEW",
+      "order": [
+        "83label",
+        "F1100",
+        "1054",
+        "CORESCREEN2",
+        "MASKSAT",
+        "opening_tree",
+        "COUNTGATE"
+      ],
+      "ordered_screen_status": {
+        "1054": "1054_SOURCE_CONTRACT_REJECT",
+        "83label": "PASS",
+        "CORESCREEN2": "NOT_REACHED_AFTER_FIRST_REJECTION",
+        "COUNTGATE1141": "NOT_REACHED_AFTER_FIRST_REJECTION",
+        "F1100": "EXACT_WITNESS",
+        "MASKSAT1133": "NOT_REACHED_AFTER_FIRST_REJECTION",
+        "committed_opening_tree": "NOT_REACHED_AFTER_FIRST_REJECTION"
+      },
+      "output_bound": {
+        "maximum": 83,
+        "proof": "Mechanism has an83site output alphabet; this upper bound alone is not a witness of all83labels.",
+        "status": "PASS"
+      },
+      "verdict": "1054_SOURCE_CONTRACT_REJECT"
+    },
+    {
+      "F1100": {
+        "bodies": [
+          0,
+          1
+        ],
+        "clocks": [
+          0,
+          1
+        ],
+        "glyph": 6,
+        "source_prefixes": [
+          [
+            0
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "status": "EXACT_WITNESS"
+      },
+      "cases": [
+        {
+          "artifact": {
+            "bytes": 6964,
+            "path": "generated/m97_1149/development/CA_REV_0.json",
+            "sha256": "d183411333aa8bee1afec27d79f3b9e1e0af767024d7d8978f1a0f5643b49dee"
+          },
+          "case": 0,
+          "failure": {
+            "body": 4,
+            "clock": 9,
+            "domain": 11958,
+            "draws": 11982,
+            "length": 43
+          },
+          "status": "FINITE_GREEDY_WINDOW_DOMAIN_EMPTY"
+        },
+        {
+          "artifact": {
+            "bytes": 6955,
+            "path": "generated/m97_1149/development/CA_REV_1.json",
+            "sha256": "27135a3324f2ded37358e5ec812fc5eca50843bf1f16ca03aa644eed5f42e253"
+          },
+          "case": 1,
+          "failure": {
+            "body": 4,
+            "clock": 9,
+            "domain": 11958,
+            "draws": 11981,
+            "length": 43
+          },
+          "status": "FINITE_GREEDY_WINDOW_DOMAIN_EMPTY"
+        }
+      ],
+      "id": "CA_REV",
+      "kill": [
+        "source_window"
+      ],
+      "novelty": "NEW",
+      "order": [
+        "83label",
+        "F1100",
+        "1054",
+        "CORESCREEN2",
+        "MASKSAT",
+        "opening_tree",
+        "COUNTGATE"
+      ],
+      "ordered_screen_status": {
+        "1054": "1054_SOURCE_CONTRACT_REJECT",
+        "83label": "PASS",
+        "CORESCREEN2": "NOT_REACHED_AFTER_FIRST_REJECTION",
+        "COUNTGATE1141": "NOT_REACHED_AFTER_FIRST_REJECTION",
+        "F1100": "EXACT_WITNESS",
+        "MASKSAT1133": "NOT_REACHED_AFTER_FIRST_REJECTION",
+        "committed_opening_tree": "NOT_REACHED_AFTER_FIRST_REJECTION"
+      },
+      "output_bound": {
+        "maximum": 83,
+        "proof": "Mechanism has an83site output alphabet; this upper bound alone is not a witness of all83labels.",
+        "status": "PASS"
+      },
+      "verdict": "1054_SOURCE_CONTRACT_REJECT"
+    },
+    {
+      "F1100": {
+        "bodies": [
+          0,
+          1
+        ],
+        "clocks": [
+          0,
+          1
+        ],
+        "glyph": 33,
+        "source_prefixes": [
+          [
+            10
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "status": "EXACT_WITNESS"
+      },
+      "cases": [
+        {
+          "artifact": {
+            "bytes": 4217,
+            "path": "generated/m97_1149/development/CA_RULE30_0.json",
+            "sha256": "aee0a3ec6688cf230b2f2b19ff9d2a0443e5a54c3c4bf3afc67b22999d5b81a8"
+          },
+          "case": 0,
+          "failure": {
+            "body": 1,
+            "clock": 49,
+            "domain": 11993,
+            "draws": 12005,
+            "length": 8
+          },
+          "status": "FINITE_GREEDY_WINDOW_DOMAIN_EMPTY"
+        },
+        {
+          "artifact": {
+            "bytes": 4467,
+            "path": "generated/m97_1149/development/CA_RULE30_1.json",
+            "sha256": "be8dd8c1801d561a0e339481bb3378acbf96d8ed189b3460e4b601cb53cfbf99"
+          },
+          "case": 1,
+          "failure": {
+            "body": 2,
+            "clock": 24,
+            "domain": 11965,
+            "draws": 11979,
+            "length": 36
+          },
+          "status": "FINITE_GREEDY_WINDOW_DOMAIN_EMPTY"
+        }
+      ],
+      "id": "CA_RULE30",
+      "kill": [
+        "source_window"
+      ],
+      "novelty": "NEW",
+      "order": [
+        "83label",
+        "F1100",
+        "1054",
+        "CORESCREEN2",
+        "MASKSAT",
+        "opening_tree",
+        "COUNTGATE"
+      ],
+      "ordered_screen_status": {
+        "1054": "1054_SOURCE_CONTRACT_REJECT",
+        "83label": "PASS",
+        "CORESCREEN2": "NOT_REACHED_AFTER_FIRST_REJECTION",
+        "COUNTGATE1141": "NOT_REACHED_AFTER_FIRST_REJECTION",
+        "F1100": "EXACT_WITNESS",
+        "MASKSAT1133": "NOT_REACHED_AFTER_FIRST_REJECTION",
+        "committed_opening_tree": "NOT_REACHED_AFTER_FIRST_REJECTION"
+      },
+      "output_bound": {
+        "maximum": 83,
+        "proof": "Mechanism has an83site output alphabet; this upper bound alone is not a witness of all83labels.",
+        "status": "PASS"
+      },
+      "verdict": "1054_SOURCE_CONTRACT_REJECT"
+    },
+    {
+      "F1100": {
+        "bodies": [
+          0,
+          1
+        ],
+        "clocks": [
+          0,
+          1
+        ],
+        "glyph": 39,
+        "source_prefixes": [
+          [
+            0
+          ],
+          [
+            0,
+            22
+          ]
+        ],
+        "status": "EXACT_WITNESS"
+      },
+      "cases": [
+        {
+          "artifact": {
+            "bytes": 4578,
+            "path": "generated/m97_1149/development/B_RUNNING_0.json",
+            "sha256": "88ae45cfeb6dcdf1e4100382cb7e83183ed225bc00bbc0ceb1f2777e45e616fd"
+          },
+          "case": 0,
+          "failure": {
+            "body": 2,
+            "clock": 24,
+            "domain": 11965,
+            "draws": 11981,
+            "length": 36
+          },
+          "status": "FINITE_GREEDY_WINDOW_DOMAIN_EMPTY"
+        },
+        {
+          "artifact": {
+            "bytes": 7258,
+            "path": "generated/m97_1149/development/B_RUNNING_1.json",
+            "sha256": "571d41e0f0fabec75671b40fb2e56c7f83f803fcb28d35399aa777671bb99c2f"
+          },
+          "case": 1,
+          "failure": {
+            "body": 5,
+            "clock": 5,
+            "domain": 11952,
+            "draws": 11985,
+            "length": 49
+          },
+          "status": "FINITE_GREEDY_WINDOW_DOMAIN_EMPTY"
+        }
+      ],
+      "id": "B_RUNNING",
+      "kill": [
+        "source_window"
+      ],
+      "novelty": "NEW",
+      "order": [
+        "83label",
+        "F1100",
+        "1054",
+        "CORESCREEN2",
+        "MASKSAT",
+        "opening_tree",
+        "COUNTGATE"
+      ],
+      "ordered_screen_status": {
+        "1054": "1054_SOURCE_CONTRACT_REJECT",
+        "83label": "PASS",
+        "CORESCREEN2": "NOT_REACHED_AFTER_FIRST_REJECTION",
+        "COUNTGATE1141": "NOT_REACHED_AFTER_FIRST_REJECTION",
+        "F1100": "EXACT_WITNESS",
+        "MASKSAT1133": "NOT_REACHED_AFTER_FIRST_REJECTION",
+        "committed_opening_tree": "NOT_REACHED_AFTER_FIRST_REJECTION"
+      },
+      "output_bound": {
+        "maximum": 83,
+        "proof": "Mechanism has an83site output alphabet; this upper bound alone is not a witness of all83labels.",
+        "status": "PASS"
+      },
+      "verdict": "1054_SOURCE_CONTRACT_REJECT"
+    },
+    {
+      "F1100": {
+        "bodies": [
+          0,
+          1
+        ],
+        "clocks": [
+          0,
+          1
+        ],
+        "glyph": 2,
+        "source_prefixes": [
+          [
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "status": "EXACT_WITNESS"
+      },
+      "cases": [
+        {
+          "artifact": {
+            "bytes": 3373,
+            "path": "generated/m97_1149/development/B_ADDRESS_0.json",
+            "sha256": "816128a9ecc0753a475ce30c3eef2458860b25794f4b36f76c1c20b8ff446f3e"
+          },
+          "case": 0,
+          "failure": {
+            "body": 1,
+            "clock": 32,
+            "domain": 11997,
+            "draws": 12007,
+            "length": 4
+          },
+          "status": "FINITE_GREEDY_WINDOW_DOMAIN_EMPTY"
+        },
+        {
+          "artifact": {
+            "bytes": 28658,
+            "path": "generated/m97_1149/development/B_ADDRESS_1.json",
+            "sha256": "7eb6aa13f3233fb1dfc589798fd75a9c66984628062d4e6dacd0f5dc23c7fe17"
+          },
+          "case": 1,
+          "checks": {
+            "all83": true,
+            "closures": true,
+            "copies": true,
+            "detected": true,
+            "flat": false,
+            "forks": true,
+            "lengths": true,
+            "mask49": true,
+            "merged": true,
+            "no_doubles": true,
+            "non_identity": true,
+            "noncommuting": true
+          },
+          "metrics": {
+            "closures": 198,
+            "copies_found": 18,
+            "defined_comparisons": 525,
+            "detected": 22,
+            "doubles": 0,
+            "forks": 36,
+            "labels": 83,
+            "lengths": true,
+            "mask49": true,
+            "max_count": 41,
+            "merged": 18,
+            "non_identity": 22,
+            "noncommuting": 473,
+            "pearson": 359.59298928919185,
+            "raw_closures": 444
+          },
+          "status": "WITNESS"
+        }
+      ],
+      "id": "B_ADDRESS",
+      "kill": [
+        "flat",
+        "source_window"
+      ],
+      "novelty": "EXTENSION",
+      "order": [
+        "83label",
+        "F1100",
+        "1054",
+        "CORESCREEN2",
+        "MASKSAT",
+        "opening_tree",
+        "COUNTGATE"
+      ],
+      "ordered_screen_status": {
+        "1054": "1054_SOURCE_CONTRACT_REJECT",
+        "83label": "PASS",
+        "CORESCREEN2": "NOT_REACHED_AFTER_FIRST_REJECTION",
+        "COUNTGATE1141": "NOT_REACHED_AFTER_FIRST_REJECTION",
+        "F1100": "EXACT_WITNESS",
+        "MASKSAT1133": "NOT_REACHED_AFTER_FIRST_REJECTION",
+        "committed_opening_tree": "NOT_REACHED_AFTER_FIRST_REJECTION"
+      },
+      "output_bound": {
+        "maximum": 83,
+        "proof": "Mechanism has an83site output alphabet; this upper bound alone is not a witness of all83labels.",
+        "status": "PASS"
+      },
+      "verdict": "1054_SOURCE_CONTRACT_REJECT"
+    },
+    {
+      "cases": [],
+      "id": "D_DIFFERENCE",
+      "kill": [
+        "83distinct impossible"
+      ],
+      "novelty": "EXTENSION",
+      "order": [
+        "83label",
+        "F1100",
+        "1054",
+        "CORESCREEN2",
+        "MASKSAT",
+        "opening_tree",
+        "COUNTGATE"
+      ],
+      "ordered_screen_status": {
+        "1054": "NOT_REACHED",
+        "83label": "REFUTED",
+        "CORESCREEN2": "NOT_REACHED_AFTER_FIRST_REJECTION",
+        "COUNTGATE1141": "NOT_REACHED_AFTER_FIRST_REJECTION",
+        "F1100": "NOT_REACHED",
+        "MASKSAT1133": "NOT_REACHED_AFTER_FIRST_REJECTION",
+        "committed_opening_tree": "NOT_REACHED_AFTER_FIRST_REJECTION"
+      },
+      "output_bound": {
+        "maximum": 53,
+        "proof": "A27differences lie in[-26,26], exactly53residues. Any fixed sigma preserves support size.",
+        "status": "REFUTED"
+      },
+      "verdict": "83_LABEL_BOUND_REJECT"
+    }
+  ],
+  "status": "COMPLETE_ZERO_ADMITTED"
+}
