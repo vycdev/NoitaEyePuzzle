@@ -1,6 +1,7 @@
 """Exact committed metadata audit and stage clock for REDGATE1146."""
 import hashlib
 import json
+import os
 import re
 import subprocess
 from datetime import datetime, timezone
@@ -10,6 +11,12 @@ ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT/'results/redgate_1146_20261106'
 BULK = ROOT/'generated/rg1146'
 START = '2026-11-06T21:14:52+00:00'
+for name in ('tmp','cache'):
+    (BULK/name).mkdir(parents=True,exist_ok=True)
+os.environ.update(TMPDIR=str(BULK/'tmp'),TMP=str(BULK/'tmp'),TEMP=str(BULK/'tmp'),
+                  XDG_CACHE_HOME=str(BULK/'cache'),PYTHONDONTWRITEBYTECODE='1')
+for name in ('OMP_NUM_THREADS','OPENBLAS_NUM_THREADS','MKL_NUM_THREADS','VECLIB_MAXIMUM_THREADS','NUMEXPR_NUM_THREADS','BLIS_NUM_THREADS'):
+    os.environ[name]='1'
 
 
 def dump(path, obj):

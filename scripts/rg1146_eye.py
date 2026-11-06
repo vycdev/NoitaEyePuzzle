@@ -94,10 +94,18 @@ def run():
         for seed,packet in [(None,parent)]+[(x['seed'],json.loads((ROOT/x['path']).read_text())) for x in seal['nulls']]:
             elapsed=(datetime.now(timezone.utc)-start).total_seconds()
             if elapsed>=1800:raise RuntimeError('STAGE4_30_MINUTE_CAP')
-            begin=time.monotonic()
-            result=solve(d,packet,horizon=route['horizon'],readout=route['route']=='GATED_DECODE')
-            if time.monotonic()-begin>10:raise RuntimeError('FROZEN_EYE_CALL_EXCEEDED_10_SECONDS')
-            label='parent' if seed is None else str(seed);path=BULK/f'eye/output_{design}_{label}.json';dump(path,result)
+            label='parent' if seed is None else str(seed)
+            ip=BULK/f'eye/input_{design}_{label}.json';path=BULK/f'eye/output_{design}_{label}.json'
+            dump(ip,dict(design=design,ciphertext=packet))
+            # Ciphertext-only child is bounded and reaped. A legal witness on
+            # an ungated route remains UNGATED, with no recovery credit.
+            try:
+                proc=subprocess.run(['/Users/vycdev/eyeloop/venv/bin/python','-B','scripts/rg1146_sat.py',str(ip),str(path)],
+                                    cwd=ROOT,timeout=10,capture_output=True,text=True)
+                if proc.returncode:dump(path,dict(status='ERROR',stderr=proc.stderr,first_death=None))
+            except subprocess.TimeoutExpired:
+                dump(path,dict(status='UNKNOWN',reason='FROZEN_10_SECOND_LIMIT',first_death=None))
+            result=json.loads(path.read_text())
             record=dict(parent=label,status=result['status'],first_death=result['first_death'],output_sha256=sha(path))
             if result['status']=='SAT' and 'key' in result:
                 assert literal_encode(d,result['key'],result['plaintext'])==packet
@@ -108,7 +116,8 @@ def run():
                  random_SAT_at_horizon=sum(x['death'] is None or x['death']>route['horizon'] for x in band['trials']),random_n=64,
                  old_first_death=old.get(design),agrees_with_historical=(results[0]['status']=='UNSAT' and results[0]['first_death']==old[design]) if design in old else None)
         rows.append(row);print('EYE',design,route['route'],results[0]['status'],results[0]['first_death'],'random',row['random_band'],flush=True)
-    dump(OUT/'EYE_VERDICTS1146.json',dict(rows=rows,raw_imports=1,full_packet_calls=85,readable_full_packet=False,
+    any_sat=any(v['status']=='SAT' for row in rows for v in row['results'])
+    dump(OUT/'EYE_VERDICTS1146.json',dict(rows=rows,raw_imports=1,full_packet_calls=85,readable_full_packet=None if any_sat else False,
          scope='Exact frozen model legality; only fresh-gate passes are recovery attempts. No broader cipher-family exclusion.'))
     clock('Stage4 frozen calls complete')
 

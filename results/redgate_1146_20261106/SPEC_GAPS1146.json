@@ -17,6 +17,11 @@
       "missing": "Exact structural copy spans and source join schedule are referenced but not listed in1141/1144 JSON specs.",
       "permitted_read": "AST-selected top-level literal assignments in scripts/m96_1141_source.py only; no constructor/solver code.",
       "actual_read": "scripts/m96_1141_source.py lines1-70 (source constructor, no fetcher); scripts/m96_1141_common.py AST-selected assignments L(17), ALPH(18), MASK(19), TREE(22), COPIES(23). Needed exact union/copy geometry, window boundaries and seeded coprime traversal missing from prose/specs. This source constructor is a disclosed shared recipe; it is not an independent language model."
+    },
+    {
+      "id": "G4",
+      "missing": "Uniform-string seed replay specifies seeds but not RNG engine/draw expression in frozen count JSON.",
+      "permitted_read": "Only AST-selected Random/randrange/choices calls in scripts/m96_1141_countgate.py; no counting or solver implementation displayed."
     }
   ],
   "never_read": "Original solvers,counting,source implementation and generated bulk during rebuild; no Eye payload before Stage4.",
