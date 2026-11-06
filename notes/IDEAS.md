@@ -1,3 +1,7 @@
+## November 6, 2026 — CRIBNAME step 1134
+
+We are testing whether supplied opening guesses make the Marathon deck puzzles solvable. The search will keep every legal naming and check its answer by replaying the puzzle. New artificial messages and comparison packets will measure both long and short openings. A fresh recovery gate must pass before the real Eye packet is opened. The opening guesses are the unchanged union of two earlier frozen menus.
+
 ## November 6, 2026 — CRIBFORM step 1132
 
 We built new opening guesses as forms with blanks, including Finnish and Latin versions and three new writing perspectives. All three thousand eight hundred and forty guesses matched the required pattern and had matching comparison guesses from fresh books. The longer supplied openings passed a fresh artificial-puzzle recovery gate, while the shorter-opening pilot remained limited by its capped searches. The frozen real-message run produced no readable Eye text, and its exact finite counts are recorded below. The next task is to strengthen short-opening propagation and test it on new artificial puzzles before requesting another real-message run.
@@ -25345,3 +25349,33 @@ NEXT: Build an exact projected-output first-49 constructor for EDGE_ROTORS witho
 |1|1132-EYE-MUSIC|Guessed musicform headers yield legal readable keys more often than equal decoys.|NOTHING;640entries;real/decoy/nullcalls25600/25600/204800;witnesses0;caps0;readable0. No member exclusion.|
 |1|1132-VERIFY|Independent card replay, seeds, raw counts and frozen pins preserve the finite screen.|PASS1053keyreferences/1081431characters;8source-keycases,12strictnulls,3840decoyseeds;manifest and exact recount.|
 <!-- END_STEP1132 -->
+
+
+# Step 1130 lane 3 handoff
+
+Exact deck-pair witnesses show that all 44 Marathon 93 operator/settings pairs can reproduce the first-49 E1/W1 mask. All eleven affine Eye domains have zero survivors with independently checked minimal glyph cores; the free-naming arm remains capped and unpowered, with no readable text or gate run.
+
+| Tier | Hypothesis / expected observation | Test | Verdict | Numbers |
+|---|---|---|---|---|
+| 1 | Old bridge failures may reflect a weak builder | Exact deck-pair search and literal replay | NOTHING for a rejoin exclusion; feasible witnesses | Strong 44/44 and weak 44/44 feasible; zero infeasible/capped; 12 reduced checks; two plants and two faults pass |
+| 1 | Paid affine deck namings may decode the Eye packet | Complete finite census and minimal physical cores | NOTHING; finite affine exclusion | Eleven DEAD; 0/299,464 Eye tuples; 0/1,197,856 null tuples; 44 cores of 7–11 glyphs; 44/44 plant tuples retained; 44/44 synthetic nulls dead |
+| 1 | Arbitrary naming may survive where affine naming cannot | STABLE_EXTRACT exact lazy SAT, sealed pilots, frozen Eye arm | UNCLEAR; capped, no exclusion or recovery credit | True naming 0/2; Eye and four Eye-parent nulls CAPPED; six exhaustive reduced checks and two proven faults pass; zero readable outputs; no gate |
+
+Source-preflight documentation and two reconstructed null-provenance objects are qualified in the report. Eye-parent affine nulls inherit the locked opening contradiction and give no independent statistical confirmation.
+
+NEXT: Build a direct SAT transition circuit for the seven-action STABLE_EXTRACT deck and validate unknown-naming recovery on fresh synthetic packets before any further Eye run.
+
+
+# Step 1133 lane 2 handoff
+
+The new admission tools eliminated 17 Marathon 94 designs before Eye access and admitted EDGE_ROTORS after exact mask and fresh-plant checks. EDGE_ROTORS then had no legal key on the complete Eye census, and its four nulls failed on the same nine cells, so no readable Eye text or independent calibration appeared.
+
+| Tier | Item | Hypothesis / expected observation | Test and result | Numerical line |
+|---|---|---|---|---|
+| 1 | CORESCREEN1133 admission tool | Committed physical edge facts with chart tags can reject finite consumers before any Eye read. | NOTHING for 17 designs; EDGE remains per-edge OPEN. Generic forward adapter, sound recurrence envelopes, exact two-rotor completion, independent affine certificate. | EDGE 7 / 27,224; every other one of 18 designs 0; 241 facts / 26 old certificates; six full plants retained; 12+12+12 reduced comparisons; two proved faults. |
+| 1 | MASKSAT1133 admission tool | Emitted equality masks may exist without a full-state natural rejoin. | EDGE FEASIBLE; no arbitrary-plaintext exclusion inferred from a source-domain failure. WORD_ERASE / SINGLETON_WORD stop as CORE_EXCLUDED. | Exact first-49 mask and 36 forks; 12 exhaustive reduced checks, 31 / 31 old witness paths, two proved faults; one of eight frozen natural book/setting cases joins. |
+| 1 | EDGE_ROTORS1133 complete finite census | A powered source-transparent rotor design may decode the eyes under its 27,224 tuples. | NOTHING: Eye DEAD after pushed freeze and one import; independently checked deletion-minimal core. Null deaths are not independent calibration. | Pilot 2 / 2 exact 1,027-char plants; 4 / 4 strict nulls empty. Eye 0 / 27,224; nine E1 cells 0–8; Eye nulls 4 / 4 DEAD on those same cells; owner gates 0. |
+
+Register CORESCREEN1133 and MASKSAT1133 as reusable admission tools. Dynamic envelope OPEN is not whole-packet feasibility; raw CP-SAT UNSAT needs an independently checked certificate before exclusion credit. Read the ordering/discovery corrections before citing validation order. Full report: notes/EDGEMASK_20261106.md; compact receipts: results/edgemask_1133_20261106/; bulk: generated/em1133/.
+
+NEXT: Extend CORESCREEN to committed ordered physical-cell/prefix cores so the nine-cell EDGE contradiction is caught before Eye access.
