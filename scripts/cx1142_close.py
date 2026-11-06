@@ -5,7 +5,7 @@ def replay():
  for stage in ['power','gate']:
   if not (R/f'{stage.upper()}_INPUT_SEAL1142.json').exists():continue
   for i in range(4):
-   old=read(G/f'answers/{stage}_{i}.json');new=make_plant(i,old['seed'],books[i+(0 if stage=='power' else 4)],ds,menu);assert old==new,'PLANT_SEED_REPLAY';inp=read(G/f'inputs/{stage}_null{i}.json');child,cert=strict_null(new['ciphertext'],(1142150000 if stage=='power' else 1142450000)+i);assert child==inp['ciphertext'] and cert==inp['certificate'],'NULL_SEED_REPLAY';cases.append(dict(stage=stage,case=i,seed=old['seed'],plant=True,strict_null=True))
+   old=read(G/f'answers/{stage}_{i}.json');new=make_plant(i,old['seed'],books[i+(0 if stage=='power' else 4)],ds,menu);assert old==new,'PLANT_SEED_REPLAY';inp=read(G/f'inputs/{stage}_null{i}.json');child,cert=strict_null(new['ciphertext'],(1142150000 if stage=='power' else 1142450000)+i);assert child==inp['ciphertext'] and json.loads(json.dumps(cert))==inp['certificate'],'NULL_SEED_REPLAY';cases.append(dict(stage=stage,case=i,seed=old['seed'],plant=True,strict_null=True))
    for null in [False,True]:
     p=read(G/f'inputs/{stage}_{"null" if null else ""}{i}.json');m=Machine(p['design'],p['mechanical'])
     for rung in [52,151]:
@@ -24,7 +24,7 @@ def replay():
  if (R/'EYE_INPUT_SEAL1142.json').exists():
   ct=read(G/'eye/parent.json')['ciphertext']
   for i,seed in enumerate(range(1142300000,1142300004)):
-   c,cert=strict_null(ct,seed);old=read(G/f'eye/null{i}.json');assert c==old['ciphertext'] and cert==old['certificate'];eyes.append(dict(seed=seed,replayed_from_cache=True,original_imports=0))
+   c,cert=strict_null(ct,seed);old=read(G/f'eye/null{i}.json');assert c==old['ciphertext'] and json.loads(json.dumps(cert))==old['certificate'];eyes.append(dict(seed=seed,replayed_from_cache=True,original_imports=0))
  write(R/'SEED_REPLAY1142.json',dict(status='PASS',natural_cases=cases,reduced_cases=reduced,Eye_parent_nulls=eyes,original_Eye_imports=0))
  write(R/'REENCRYPTION1142.json',dict(status='PASS',returned_key_records=reencrypted,characters=chars,full_size_software_controls=controls['full_size'],all_returned_keys_checked=True,method='Independent original-card PUSH for M93/DECK, original public model encrypters for context/rotor rules. Every emitted free naming is a full permutation; exact ciphertext comparison includes every body and suffix.'))
  clock('stage5_replay_complete',records=reencrypted,characters=chars)
@@ -71,10 +71,11 @@ def report():
  for name,g in eye['per_family'].items():s+=f"|{name}|{g['designs']} / {g['settings']}|{g['real']} / {g['real_trials']}|{g['decoy']} / {g['decoy_trials']}|{g['null_real']+g['null_decoy']} / {g['null_trials']}|\n"
  s+='\n'+f"Unrun settings: **{eye['unrun_settings']}**. Per-design counts and explicit null rates are pinned in PER_DESIGN_REPORT1142; surviving entry indices are pinned ignored bulk in EYE1142. Each per-design row links its representative COUNTCRIB1142 calibration, without extrapolating an empirical rate to every grammar mask. "+('A resumable REQUEST_DRAFT_1142_READY records the measured remainder for lane3ranking against the1059tail.' if eye['unrun_settings'] else 'No request draft or long-job remainder is needed.')+' Without a gate, legal entries are leads only and no post-crib Eye decoder or A27v3selection runs. An EMPTY result excludes only its frozen design/setting/crib pair; the operators and other plaintexts remain open.\n\n'
  s+=f"Closeout replays372reduced seed packets, all generated prose plants and matched strict nulls, and four Eye-parent nulls from the cache with no second original import. Independent re-encryption checks **{reen['returned_key_records']} returned key records / {reen['characters']} characters**, in addition to the62full-size controls. Historical pins and the owner-rule prefix are checked unchanged. GENERATED_MANIFEST1142 hashes all retained own bulk with replay commands. All task/temp/cache writes remain under this repository's cx1142 paths; no package install, private fixture/historical answer, game/Steam/login/save, other-clone write, external research post/contact, global software, settings, power/event logs or unrelated-process intervention occurred.\n\n"
+ s+='A first closeout assertion compared Python tuple run descriptors directly with lists restored from JSON. The child packets were identical in all four checks, and canonical structured certificates also agreed. REPLAY_COMPARISON1142 records the representation correction; no seed, packet, frozen solver, selection or grade was changed.\n\n'
  s+='NEXT: '+('Rank the surviving free-naming crib leads against equal decoys, preserving the failed recovery gate and testing longer independent supplied prefixes on fresh synthetic plants.' if eye['legal_real'] else 'Derive a minimal additional crib length that makes free-naming post-crib recovery powered on fresh STABLE_EXTRACT and DECK plants, before expanding Eye opening guesses.')+'\n'
  (ROOT/'notes/CRIBFREE_20261106.md').write_text(s)
  pending='# Step1142 CRIBFREE — lane3 handoff\n\n'
- pending+=f"Supplied openings were checked under every glyph naming for4,081deterministic designs. The full frozen Eye menu returned{eye['legal_real']}real and{eye['legal_decoy']}decoy legal entries, with no readable Eye text; recovery power was{power['plant_passes']}/4and the owner gate{'passed' if gate and gate['passed'] else 'did not pass'}.\n\n"
+ pending+=f"Supplied openings were checked under every glyph naming for 4,081 deterministic designs. The full frozen Eye menu returned {eye['legal_real']} real and {eye['legal_decoy']} decoy legal entries, with no readable Eye text; recovery power was {power['plant_passes']}/4 and the owner gate {'passed' if gate and gate['passed'] else 'was not run because power failed'}.\n\n"
  pending+='|Tier|Hypothesis|Expected observation / test|Verdict and numbers|\n|---|---|---|---|\n'
  pending+='|1|A plaintext-determined path turns free naming into exact partial-injection equations.|Compare complete tiny key/text sets and prove two faults.|NOTHING for a cipher signal;372/372exact sets,62full plants,2/2faults,mutant catches injectivity.|\n'
  pending+='|1|Uniform and encoded-decoy crib survival follow different exact laws.|Count24/52/151rungs; iid(83)_d/83^kvs equality-partition equivalence.|NOTHING; all31groups/rung exact lists agree; seeCOUNTCRIB1142.|\n'
@@ -90,3 +91,4 @@ def report():
 if __name__=='__main__':
  if sys.argv[1]=='replay':prepare_nulls();replay()
  elif sys.argv[1]=='finish':prepare_nulls();replay();report()
+ elif sys.argv[1]=='manifest':manifest()
