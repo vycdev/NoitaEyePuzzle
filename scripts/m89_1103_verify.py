@@ -125,7 +125,7 @@ def controls():
   sig=list(range(83));random.Random(d['seed']+100).shuffle(sig);assert sig==d['naming']
   # Replay joined public-prose windows using the separately pinned old source law.
   ns=dict(globals());defs(ROOT/'scripts/m87_1091_source.py',{'base_source','source_join'},ns)
-  corpus=(G/f'books/A27_{d["book"]}.txt').read_text();pt,prov,_=ns['source_join'](d['seed'],corpus);assert pt==d['plaintext'] and prov==d['provenance']
+  corpus=(G/f'books/A27_{d["book"]}.txt').read_text();pt,prov,_=ns['source_join'](d['seed'],corpus);assert pt==d['plaintext'] and canon(prov)==canon(d['provenance'])
  for f in read(R/'FAULTS1103.json')['cases']:
   T=physical(f['fixed_parameters'],L);sets=[set(T[b][t]) for b,t in f['coordinates']];assert not sets[0]&sets[1];assert all(len(v)==27 for v in sets)
  fullchart=0
@@ -167,5 +167,21 @@ def eye():
    X={int(g):s for g,s in c['glyph_sites'].items()};assert len(set(X.values()))==len(X);assert all(X[g] in v for g,v in d.items())
  write(R/'RECOUNT1103.json',dict(status='PASS',table_replays=len(saved),occurrence_calls=len(rows),certificate_types=dict(types),occurrence_facts=facts,single_deletion_witnesses=removals,counts=dict(counts),strict_Eye_null_seed_replays=4,production_1103_encoder_imported=False,scope='Independent formula reconstruction and direct literal UNSAT/Hall/SAT checking. No new Eye inversion, naming search, selector or text.'))
 
+def screen_recount():
+ screen=read(G/'controls/marathon_screen.json');sources=[read(ROOT/p['path']) for p in screen['exposed']];copies=[(i,54+3*i,j,54+3*j,34) for i,j in itertools.combinations(range(3),2)]+[(i,50+2*(i-3),j,50+2*(j-3),34) for i,j in itertools.combinations(range(3,9),2)];counts=collections.Counter()
+ for row in screen['rows']:
+  T=marathon_table(row['member']);assert all(len(set(r))==27 for body in T for r in body);assert all(not set(a)&set(b) for body in T for a,b in zip(body,body[1:]));passed=[]
+  for c,old in zip(sources,row['invariants']):
+   ct=[[c['naming'][T[b][t][a]] for t,a in enumerate(body)] for b,body in enumerate(c['plaintext'])];hist=collections.Counter(sum(ct,[]));chi=sum((hist[g]-1027/83)**2/(1027/83) for g in range(83));cp=sum(pattern(ct[i][s:s+n])==pattern(ct[j][t:t+n]) for i,s,j,t,n in copies);forks=sum(lcp(ct[i],ct[j])==k for i,j,k in TREE);mask=[a==b for a,b in zip(ct[0][:49],ct[1][:49])]
+   assert len(hist)==old['labels'] and abs(chi-old['pearson'])<1e-10 and max(hist.values())==old['max_count'] and cp==old['copies'] and forks==old['opening_forks'] and mask==old['mask']
+   ok=len(hist)==83 and chi<=180 and max(hist.values())<=35 and cp==18 and forks==36 and mask==MASK and not any(a==b for body in ct for a,b in zip(body,body[1:]));assert ok==old['pass'];passed.append(ok)
+  if row['status']=='1054_REJECT':assert not all(passed)
+  else:
+   assert all(passed);a=set(T[4][30])&set(T[2][31]);b=set(T[4][66])&set(T[4][126]);assert sorted(a)==row['facts']['F_sites'] and sorted(b)==row['facts']['F2_sites'];joint=any(x!=y for x in a for y in b);assert joint==row['facts']['pass_']
+   assert joint==(row['status']!='F_F2_REJECT')
+  counts[row['status']]+=1
+ assert dict(counts)==read(R/'MARATHON_FREEZE1103.json')['counts']
+ write(R/'SCREEN_RECOUNT1103.json',dict(status='PASS',members=len(screen['rows']),source_metric_cells=2*len(screen['rows']),counts=dict(counts),qualification='Separate literal tables and invariant/F/F2 calculations. Transport thresholds and counts recounted from the dual-detector measurements; direct Eye certificates checked separately.'))
+
 if __name__=='__main__':
- controls();eye();clock('stage5_independent_complete')
+ controls();eye();screen_recount();clock('stage5_independent_complete')

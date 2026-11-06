@@ -1,9 +1,9 @@
 # Noita Eye Messages
 
-**Step 1102: No readable Eye text appeared.**
+**Step 1103: No readable Eye text appeared.**
 
-The frozen fork-respecting catalogues contain 3,538 phase settings and 1,778 early body-chart settings. None has a legal unary domain on the Eye Messages or any of four strict scrambled controls. A single repeated glyph sixty positions apart certifies every failure; fresh recovery gates and Eye decoding sweeps were skipped.
+Exact public-clock design inversion passed its controls, but all nine unknown-design price calls were unresolved. Neither large class was run on the eyes. Eight finite proposals left 16 settings after synthetic screens; every setting was unary-illegal on the Eye Messages and four strict scrambled controls. No recovery gate or Eye text sweep ran.
 
-[Report](notes/PHASEFORK_20261106.md) · [Unary census](results/phasefork_1102_20261106/EYE_UNARY1102.json) · [Ledger](notes/IDEAS.md) · [Research map](research-map.html)
+[Report](notes/MARATHON89_20261106.md) · [Finite census](results/marathon89_1103_20261106/MARATHON_EYE1103.json) · [Ledger](notes/IDEAS.md) · [Research map](research-map.html)
 
-NEXT: Freeze a small phase/chart catalogue using 1094 banks whose two four-site gaps have cyclic index distance 1–6, and screen both F and F2 before any Eye access.
+NEXT: Derive a chart-eliminated exact shared-bank model, prove its equivalence on small cases, and price it on fresh synthetic plants.

@@ -19,12 +19,22 @@ def main():
  freeze=read(R/'MARATHON_FREEZE1103.json');assert sha(ROOT/freeze['script']['path'])==freeze['script']['sha256']
  folds=fold();price=read(R/'INVERSION_PRICE1103.json');finalprice=read(R/'C1_FINAL_PRICE1103.json');prices=price['rows']+finalprice['rows'];unknown=sum(r['verdict']=='UNKNOWN' for r in prices);reduced=read(R/'REDUCED1103.json');fullchart=read(R/'C1_FULLCHART_CONTROLS1103.json');screen=freeze['by_family'];retained=freeze['retained'];summaries=eye.get('rows',[])
  corrections=[dict(issue='HistoricalOFFSET4phaseinsertionat49initiallyspecializedatearlierpostforkstart',resolution='Switch position became a design variable; historicalall351+48specializations and24reducedchecks passed before initial inversion freeze.',scientific_Eye_impact='None; Eye unopened.'),dict(issue='1102pricecallmetadatahasnoinputfield',resolution='Reconstruct the exact exposed ciphertext from the alreadyrevealedprose,namingandtruemember.32specializations agree with recorded completed verdicts.',scientific_Eye_impact='None; Eye unopened.'),dict(issue='InitialC1fixedfirstbankpointwise, narrower than requestedfreechart',resolution='Preservedoriginalfreezeandsixpricecalls. Added separatelysealedfullboundary-compatibleC1encoder,12exhaustivecases,4full-sizecontrolsand3newpricecalls. C0failurestillforbidswholeclassEyeinversion.',scientific_Eye_impact='None; noEyeclasscallauthorizedorperformed.')]
- write(R/'CORRECTIONS1103.json',dict(corrections=corrections,all_pre_Eye=True))
+ corrections.append(dict(issue='Independent prose provenance replay compares Python tuples with JSON lists',resolution='Canonical JSON equality replaces Python container-type equality. Plaintext, source offsets, design and naming draws match exactly. No scientific output or model changed.',scientific_Eye_impact='None; post-run checker adapter only.'))
+ write(R/'CORRECTIONS1103.json',dict(corrections=corrections,model_corrections_pre_Eye=True))
+ anatomy=[];names=['E1','W1','E2','W2','E3','W3','E4','W4','E5']
+ if 'certificates' in eye:
+  raw=read(ROOT/eye['certificates']['path'])['rows'];groups=collections.defaultdict(list)
+  for row in raw:
+   c=row['certificate']
+   if c['type']=='EMPTY_GLYPH_DOMAIN':groups[(row['packet'],c['glyph'],tuple(tuple(z) for z in c['facts']))].append(row['member']['name'])
+  for (packet,glyph,coords),members in sorted(groups.items()):anatomy.append(dict(packet=packet,glyph=glyph,facts=[dict(body=b,name=names[b],offset=t) for b,t in coords],members=members,count=len(members),explanation='One fixed glyph needs one common site, but these occupied sets are disjoint for each listed frozen member. Each single-fact deletion has a legal site witness.'))
+ write(R/'CORE_ANATOMY1103.json',dict(rows=anatomy,scope='Finite retained members only. No C0/C1Eyeclasscore or broader bank exclusion claimed.'))
  manifest=[pin(p) for p in sorted(G.rglob('*')) if p.is_file()]
  write(R/'GENERATED_MANIFEST1103.json',dict(files=manifest,regeneration=dict(python=PY,dependencies=['Python3.12','numpy','ortools','python-sat','clang++','node'],commands=['python -B scripts/m89_1103_stage0.py','python -B scripts/m89_1103_controls.py reduced','python -B scripts/m89_1103_controls.py historical','python -B scripts/m89_1103_controls.py plants','python -B scripts/m89_1103_stage1.py','python -B scripts/m89_1103_amend.py','python -B scripts/m89_1103_marathon.py','python -B scripts/m89_1103_eye.py','python -B scripts/m89_1103_verify.py','python -B scripts/m89_1103_close.py'],qualification='Reconstruct only in a disposable copy or a new owned output directory; preserve all frozen receipts. Initial stage0metadata audit is time-specific. Synthetic seeds and exact source downloads are recorded in controls/SOURCES. One-shot Eye guard must not be removed for a new scientific run.'),source_urls=[b['url'] for b in read(R/'SOURCES1103.json')['books']],workers=1,threads=1))
  table='\n'.join(f"|{fam}|16|{d.get('1054_REJECT',0)}|{d.get('F_F2_REJECT',0)}|{d.get('1085_REJECT',0)}|{d.get('DUPLICATE',0)}|{d.get('RETAINED',0)}|" for fam,d in screen.items())
  packettable='\n'.join(f"|{r['packet']}|{r['SAT']}|{r['UNSAT']}|{r['UNKNOWN']}|" for r in summaries)
  coretypes=recount.get('certificate_types',{});casecount=len(reduced['cases'])+len(fullchart['reduced']);res=read(R/'RESERVATIONS1103.json');settled=read(R/'SETTLED_CONTROLS1103.json')
+ coretable='\n'.join('|'+str(r['glyph'])+'|'+' = '.join(f"{q['name']}[{q['offset']}]" for q in r['facts'])+'|'+str(r['count'])+'|' for r in anatomy if r['packet']=='Eye')
  note=f'''No readable Eye text appeared.
 
 # Marathon 89: exact public-clock design inversion and finite designs — step 1103
@@ -39,7 +49,7 @@ C0 PHASE_BANK has any 27-site cyclic independent bank on the 83-site ring, a sha
 
 C1 BODY_CHART adds any static body permutation after the fork switch whose first occupied bank avoids the preceding occupied bank. It need not fix that bank point by point. The same glyph site is shared across bodies; common bank, prefix and late-chart constraints remain coupled, so this full problem does not reduce to independent per-body Hall tests. All 36 opening forks and the E1/W1 mask remain structural constraints of the source/framing. The CP-SAT model imposes every unary occurrence and global injectivity, never plaintext, source-copy equality or a language objective.
 
-The initial C1 implementation unnecessarily fixed the switch bank pointwise. Its original definition and six price calls are preserved in INVERSION1103/INVERSION_PRICE1103. INVERSION_FINAL1103 is the corrected free-chart definition, with a new frozen encoder, new controls and three separately sealed price calls. C0 is unchanged. No C0 retuning, extra Eye permission or regrading follows from that correction. CORRECTIONS1103 also records two earlier metadata/phase adapters fixed before the first freeze.
+The initial C1 implementation unnecessarily fixed the switch bank pointwise. Its original definition and six price calls are preserved in INVERSION1103/INVERSION_PRICE1103. INVERSION_FINAL1103 is the corrected free-chart definition, with a new frozen encoder, new controls and three separately sealed price calls. C0 is unchanged. No C0 retuning, extra Eye permission or regrading follows from that correction. CORRECTIONS1103 also records two earlier metadata/phase adapters fixed before the first freeze and a post-run provenance checker adapter for Python tuples versus JSON lists.
 
 ## Controls and price
 
@@ -67,13 +77,19 @@ All eight families have 16 frozen members, **128 proposals/settings total**. The
 
 The **{retained} synthetic-screen survivors have zero Eye-open members**, so zero families are kept for recovery. The independent-reset opener-stripped 933 packet is pinned to `{PACKET_SHA}` in E1/W1/E2/W2/E3/W3/E4/W4/E5 order. All conventional header events remain included. Every observed occurrence supplies an occupied-site constraint. Fixed-table SAT uses only the injective site assignment allowed by the unary permission; there is no plaintext construction, naming enumeration, selector or language score. Every finite UNSAT result has a direct checked empty-domain or Hall certificate; the certificate-type counts are `{canon(coretypes)}`. Empty-domain cores have explicit single-deletion site witnesses.
 
+The selected Eye cores use four distinct two-occurrence facts. Each is deletion-minimal and minimum-cardinality for its listed frozen members: a single occurrence always has27legal sites. They are not asserted to exclude C0 or C1. CORE_ANATOMY1103 lists all strict-null motifs too.
+
+|Glyph|Equal occurrence facts, zero-based|Members killed by selected core|
+|---:|---|---:|
+{coretable}
+
 The four new strict Eye-parent null seeds are 1103050000–1103050003. The unchanged 1084 law preserves body histograms, lengths, forks, mask, no doubles, and all original detected spans plus borders, while changing at least30cells and the global equality pattern. Nulls carry the same kinds of facts as the eyes. These are legality results, not p-values, independent evidence for a cipher, or a broad public-clock exclusion.
 
 **Stage 4: zero fresh gates, zero owner-gate grades, zero Eye naming/selector sweeps.** This is the required no-open-family branch, not an unfinished gate. There is no legal Eye class to rank, top-five text, A27 v3 score or readable output. No Tier2 promotion or solve claim is made. The owner 98% plus proven-equivalence rule remains unchanged.
 
 ## Independent verification, inputs and delivery
 
-The independent checker imports no 1103 production encoder or proposal implementation. It reconstructs public tables by separate literal formulas, recounts the 399 old fixed-member controls, replays all eight fresh design/naming/prose draws, re-encrypts 8,216 original fresh characters and 4,108 corrected C1 characters, checks all eight algebraic faults, and replays the three strict synthetic-null seeds. RECOUNT1103 verifies every finite Eye/null domain, certificate and deletion witness, every retained serialized table, and four strict Eye-null seeds. The check uses direct literal certificates, not another capped inference run. All original pins and frozen execution instruments are preserved.
+The independent checker imports no 1103 production encoder or proposal implementation. It reconstructs public tables by separate literal formulas, recounts all431old fixed-member controls, replays all eight fresh design/naming/prose draws, re-encrypts 8,216 original fresh characters and 4,108 corrected C1 characters, checks all eight algebraic faults, and replays the three strict synthetic-null seeds. RECOUNT1103 verifies every finite Eye/null domain, certificate and deletion witness, every retained serialized table, and four strict Eye-null seeds. The check uses direct literal certificates, not another capped inference run. All original pins and frozen execution instruments are preserved.
 
 The safe committed-metadata audit covers requested steps1004 and1006–1103, explicitly parses used_ids and books, and rejects tolerant/protected aliases before content reads. It records **{res['audit']['observations']} observations**, reserves320IDs and uses eight books. Missing descriptors at audit time are `{res['audit']['missing_steps']}`; protected absences and the own not-yet-committed reservation are disclosed. Freshness is conditional on accessible metadata. Only exact public source URLs were downloaded. No private fixture, scratch search, historical Eye answer, protected op1099/ls1101/long-job science, other-clone write, game/Steam/save/login, contact/external research post, unrelated-process intervention, global install, system/power change or event-log access occurred.
 

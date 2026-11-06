@@ -1,3 +1,33 @@
+<!-- BEGIN_DAILY_STEP1103 -->
+## Daily summary — November 6, 2026, step 1103
+
+We built two exact ways to test whether public-clock puzzle designs can assign a legal site to every repeated symbol.
+Small checks and planted messages passed, but every unknown-design price test ran out of its fixed time.
+We therefore kept both large classes unresolved and did not run them on the real messages.
+Eight smaller proposals produced 16 fully checked settings, and none could encode the Eye Messages or any of four scrambled controls.
+No readable Eye text appeared, and the next useful task is to remove redundant chart choices from the exact design model.
+<!-- END_DAILY_STEP1103 -->
+
+<!-- BEGIN_STEP1103 -->
+## Step 1103 — Marathon 89 exact design inversion and finite unary census
+
+|Date / Tier1 / ID|Hypothesis, expected observation and exact test|Result and numerical scope|
+|---|---|---|
+|2026-11-06 / Tier1 /1103-C0|Any independent27-site bank, postfork phase/start, shared naming and generalized1094late complement rotation should permit exact design inversion; price two exposed prose plants and one strict null.|UNCLEAR / INVERSION_FAIL: 3/3 UNKNOWN at90solver seconds, zero witnesses found, solution count unknown. Eye/null class calls NOT_RUN; no core or exclusion. [Report](MARATHON89_20261106.md).|
+|2026-11-06 / Tier1 /1103-C1|Add any boundary-compatible static body chart; sharedbank/prefix/naming still coupled. Correct narrower fixed-bank draft before final price.|UNCLEAR / INVERSION_FAIL: 3oldrestricted+3correctedfull-chart price calls UNKNOWN; no justified wholeclass forecast; Eye/null class calls NOT_RUN.36total reduced cases,431settled specializations,8fresh+4chart controls,8faults pass.|
+|2026-11-06 /Tier1 /1103-MIRROR49 /NEW|bathymetric contour engraver: Reflect the running public clock at49: q=t before49 and q=98-t afterward; add the post-fork phase. Static quadratic-complement cycles follow. Expected all unary facts and transport; ordered1054,F/F2,1085then frozenEye/nullcensus.|NOTHING for finite menu:16candidates,4screen survivors; allEye/nullsurvivors0. No gate, selector or readable text. [Freeze](../results/marathon89_1103_20261106/MARATHON_FREEZE1103.json).|
+|2026-11-06 /Tier1 /1103-MINUS2 /EXTENSION|bathymetric contour engraver: Insert zero or minus two ticks after the fork. The insertion step is+1 or-1; a minimum-gap3bank forbids adjacent doubles. Otherwise1094latechart. Expected all unary facts and transport; ordered1054,F/F2,1085then frozenEye/nullcensus.|NOTHING for finite menu:16candidates,2screen survivors; allEye/nullsurvivors0. No gate, selector or readable text. [Freeze](../results/marathon89_1103_20261106/MARATHON_FREEZE1103.json).|
+|2026-11-06 /Tier1 /1103-COMPLEMENT_REFLECT /NEW|microfiche indexing clerk: At49fix the occupied bank; map complement rank r to (7*b+key-r)mod56 in the quadratic order. This is an involution rather than a complement rotation. Expected all unary facts and transport; ordered1054,F/F2,1085then frozenEye/nullcensus.|NOTHING for finite menu:16candidates,2screen survivors; allEye/nullsurvivors0. No gate, selector or readable text. [Freeze](../results/marathon89_1103_20261106/MARATHON_FREEZE1103.json).|
+|2026-11-06 /Tier1 /1103-CUBIC_ROUTE /EXTENSION|microfiche indexing clerk: Replace the quadratic complement sort by ((x^3+(b+1)*x)mod83,x), then rotate7*b+1. Other clocks and phases as binarypostfork. Expected all unary facts and transport; ordered1054,F/F2,1085then frozenEye/nullcensus.|NOTHING for finite menu:16candidates,2screen survivors; allEye/nullsurvivors0. No gate, selector or readable text. [Freeze](../results/marathon89_1103_20261106/MARATHON_FREEZE1103.json).|
+|2026-11-06 /Tier1 /1103-RANK_FEISTEL /NEW|pneumatic pipe-organ voicer: On the56complement ranks write r=8L+R with L<7,R<8. Do two rounds L=(L+R^2+b+key)mod7, R=(R+L^2+b+1)mod8. Fix occupied sites. This is a bijective unequal-radix shear chart. Expected all unary facts and transport; ordered1054,F/F2,1085then frozenEye/nullcensus.|NOTHING for finite menu:16candidates,2screen survivors; allEye/nullsurvivors0. No gate, selector or readable text. [Freeze](../results/marathon89_1103_20261106/MARATHON_FREEZE1103.json).|
+|2026-11-06 /Tier1 /1103-CLOSEGAP /EXTENSION|pneumatic pipe-organ voicer: Use one of the162lag60-admitting 3/4gap banks with binarypostfork phases and the ordinary1094tailchart. Expected all unary facts and transport; ordered1054,F/F2,1085then frozenEye/nullcensus.|NOTHING for finite menu:16candidates,2screen survivors; allEye/nullsurvivors0. No gate, selector or readable text. [Freeze](../results/marathon89_1103_20261106/MARATHON_FREEZE1103.json).|
+|2026-11-06 /Tier1 /1103-STRIP_TRANSPOSE /NEW|ice-core thin-section preparator: On complement ranks use the rectangular transposition r -> 8*(r mod7)+floor(r/7), composed1+b mod5times; fix occupied sites. Binarypostfork clocks. Expected all unary facts and transport; ordered1054,F/F2,1085then frozenEye/nullcensus.|NOTHING for finite menu:16candidates,2screen survivors; allEye/nullsurvivors0. No gate, selector or readable text. [Freeze](../results/marathon89_1103_20261106/MARATHON_FREEZE1103.json).|
+|2026-11-06 /Tier1 /1103-WRAP83_TWIST /EXTENSION|ice-core thin-section preparator: Ordinary postfork clock and latechart; at83compose a second quadratic complement cycle fixing the occupied bank at83. This changes the public chart after one full ring turn. Expected all unary facts and transport; ordered1054,F/F2,1085then frozenEye/nullcensus.|NOTHING for finite menu:16candidates,0screen survivors; allEye/nullsurvivors0. No gate, selector or readable text. [Freeze](../results/marathon89_1103_20261106/MARATHON_FREEZE1103.json).|
+|2026-11-06 /Tier1 /1103-VERIFY|Separate literal formulas, exact site/Hall certificates, public-prose/design seeds and strict null replay should reproduce all legalities.|PASS: 16tables,80Eye/nullmember calls,160corefacts,160removalwitnesses;7strictnullseeds. No new class-level exclusion or owner credit.|
+
+NEXT: Derive a chart-eliminated exact shared-bank model, prove its equivalence on small cases, and price it on fresh synthetic plants.
+<!-- END_STEP1103 -->
+
 <!-- BEGIN_DAILY_STEP1102 -->
 ## Daily summary — November 6, 2026, step 1102
 
@@ -24798,3 +24828,24 @@ The crib-free PORT10 opening tree is correct on reduced exhaustive controls but 
 |1097|1|Premise-first native latent-class controls and isolated watched-guard audit; exposed P4 pilot|Four10,800-key fault proofs pass; isolated production0/43,200 vs mutant43,200/43,200; positive class sets unchanged. Exposed P4 1/4; LATENT_WEAK; no gate credit or Eye read.|notes/LATENTBANK2_20261106.md;results/latentbank_1097_20261106/|
 
 All four corrected negative controls and the isolated guard mutation audit passed on the unchanged native candidate. The exposed P4 pilot recovered 1/4; the mandated time test did not qualify a fresh ladder or long-job draft, and M69 remains first with the1059 tail next.
+
+
+# Step 1099 — lane 2 handoff
+
+The frozen two-letter PORT10 pilot ended PAIR_WALL: the sample emitted no legal class or readable puzzle text, and the extrapolated five-tree price missed 75 minutes. The sound opening-local fallback was validated and priced, but it supplies no fresh gate or Eye authorization; no Eye input was read.
+
+|Tier|ID|Test|Result|Evidence|
+|---|---|---|---|---|
+|1|OP1099-PAIR|729 two-letter hypotheses, frozen random180 plus true leaf on two exposed plants/two strictnulls; unchanged circuit and SELECTOR1076|PAIR_WALL; 724 leaves, 12 EMPTY, 712 capped, 0 classes; top1/gaps unresolved; price 157.297min; gate/Eye notrun|notes/OPENPAIR_20261106.md; results/openpair_1099_20261106/PILOT1099.json|
+|1|OP1099-LOCAL|Sound full-circuit opening projection plus8lookahead, parity-first and exact prefix-origin conflicts; 7!/8! oracle controls; exact first2levels and128uniformpaths/rung/case|Validated necessary feasibility only; nine/five-letter path rejection306/512and96/512across4cases; filter-alone estimate 247056years; historical full-leaf envelope 7.50046e+07years; 48h draft criterion False; no family exclusion or recovery credit|results/openpair_1099_20261106/LOCAL_CONTROLS1099.json; PRICE1099.json|
+
+NEXT: Implement a PORT10 local solver over observed glyph-position domains, with exact matching completion and the same physical-oracle controls.
+
+
+Shared repeated-class probes preserve the complete reduced oracle sets and prune 475 of 1,137 doomed partial states without removing a legal key. The exposed P4 pilot recovers 1 of four in arm A and 1 of four in arm B (LATENT_WEAK2), with no Eye input or owner-gate credit.
+
+|Tier|Hypothesis|Expected observation|Test|Result|Numbers|
+|---|---|---|---|---|---|
+|1|Shared class-conditioned action paths and reader-bank sums cut individually feasible but jointly impossible choices|Same exhaustive classes, extra safe action pruning, improved P4 recovery|12 class-diverse+4 positive packets, 2560 partial-state draws, A/B 450s exposed pilot|UNCLEAR|reduced prune 475/1137; pilot{'A': 1, 'B': 1};LATENT_WEAK2; [report](../LATENTSUPPORT_20261106.md)|
+
+NEXT: Test an exact modular-sum join across repeated latent-class observations on synthetic packets with the bank and readers supplied.
