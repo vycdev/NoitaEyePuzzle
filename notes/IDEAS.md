@@ -1,3 +1,7 @@
+## November 6, 2026 — CRIBNAME2 step 1139
+
+We are testing a stronger exact search for the frozen Marathon puzzle rules. The search will use supplied opening guesses and follow possible card origins in both directions. Small exhaustive puzzles and the earlier completed calls must agree before fresh tests begin. Artificial prose packets will measure whether recovery or exact guess screening is practical. The real Eye packet remains closed until the required verdict and a published settings checkpoint authorize access.
+
 ## November 6, 2026 — MARATHON95 step 1137
 
 We tested twenty-four small puzzle designs using five new reasoning perspectives. Seventeen failed the fixed artificial-message checks, while seven passed all admission tests and recovered both fresh planted messages exactly. Each surviving design then exhausted every declared key on the Eye packet and returned no legal message. Independent checks proved that nine to eleven opening cells already contradict each surviving design, so no readable Eye text appeared and no recovery gate was run. The next task is to turn those opening contradictions into a reusable admission screen before another marathon.
