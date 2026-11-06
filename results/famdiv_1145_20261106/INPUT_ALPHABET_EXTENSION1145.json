@@ -1,0 +1,75 @@
+{
+  "boundaries": "For A24the singleton target24=044 has a zero but no source rank24; for A32rank31=111has nozero. Do not extrapolate to either.",
+  "proof": "All ranks0..30contain0: the first zero-free rank is31=111base5. Every alphabet with A>=25includes0..24, which represents every pair of free low digits with a high0. Thus zero_count>=N remains necessary and sufficient for arbitrary digit transposition for all25<=A<=31. Arbitrary named source alphabets or unknown125-entry input codebooks are outside this result.",
+  "small_complete_instances": [
+    {
+      "A": 9,
+      "N": 1,
+      "SAT": 19,
+      "UNSAT": 8,
+      "base": 3,
+      "case": 0,
+      "complete_sources": 9,
+      "complete_targets": 27,
+      "zero_count_matches_complete_source_digit_multisets": true
+    },
+    {
+      "A": 10,
+      "N": 2,
+      "SAT": 473,
+      "UNSAT": 256,
+      "base": 3,
+      "case": 1,
+      "complete_sources": 100,
+      "complete_targets": 729,
+      "zero_count_matches_complete_source_digit_multisets": true
+    },
+    {
+      "A": 11,
+      "N": 1,
+      "SAT": 19,
+      "UNSAT": 8,
+      "base": 3,
+      "case": 2,
+      "complete_sources": 11,
+      "complete_targets": 27,
+      "zero_count_matches_complete_source_digit_multisets": true
+    },
+    {
+      "A": 12,
+      "N": 2,
+      "SAT": 473,
+      "UNSAT": 256,
+      "base": 3,
+      "case": 3,
+      "complete_sources": 144,
+      "complete_targets": 729,
+      "zero_count_matches_complete_source_digit_multisets": true
+    },
+    {
+      "A": 13,
+      "N": 1,
+      "SAT": 19,
+      "UNSAT": 8,
+      "base": 3,
+      "case": 4,
+      "complete_sources": 13,
+      "complete_targets": 27,
+      "zero_count_matches_complete_source_digit_multisets": true
+    },
+    {
+      "A": 13,
+      "N": 2,
+      "SAT": 473,
+      "UNSAT": 256,
+      "base": 3,
+      "case": 5,
+      "complete_sources": 169,
+      "complete_targets": 729,
+      "zero_count_matches_complete_source_digit_multisets": true
+    }
+  ],
+  "source_alphabets": "Every consecutive rank alphabet A=25..31, including EnglishA27andFinnishA30, under the same canonical base5 rank embedding.",
+  "source_private_fixture_reads": 0,
+  "status": "PROVED_BEFORE_EYE"
+}
