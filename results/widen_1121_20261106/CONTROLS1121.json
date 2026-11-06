@@ -1,0 +1,867 @@
+{
+  "Eye_reads": 0,
+  "build_repairs": [
+    "Shell python alias absent; all scripts invoked with the suppliedvenvabsolute path. No scientific result changed."
+  ],
+  "faults": [
+    {
+      "artifact": {
+        "bytes": 10498,
+        "path": "generated/wd1121/controls/fault0.json",
+        "sha256": "4a09a5f11581f79212ccbb155f1bfeaf5943d8bdb0b48ea1a19c9a48abf19f65"
+      },
+      "call": {
+        "accepted_keys": 0,
+        "all_keys": {
+          "bytes": 0,
+          "path": "generated/wd1121/outputs/fault0.wide.keys.jsonl",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "completed_hidden": 16,
+        "count": 16,
+        "family": "ADD",
+        "label": "fault0",
+        "model": "CUBIC",
+        "output": {
+          "bytes": 19477,
+          "path": "generated/wd1121/outputs/fault0.wide.json",
+          "sha256": "fbee3728b3f362200940b7c8614726ca1666f8379e137e857a9efb1214d46798"
+        },
+        "seconds": 14.913556958024856,
+        "status": "COMPLETE"
+      },
+      "i": 0,
+      "premise": {
+        "all_hidden_nonzero": true,
+        "body": 0,
+        "clocks": [
+          7,
+          8
+        ],
+        "injective_naming": true,
+        "same_identity_chart": true
+      },
+      "status": "PASS"
+    },
+    {
+      "artifact": {
+        "bytes": 10511,
+        "path": "generated/wd1121/controls/fault1.json",
+        "sha256": "3ad1b60250916ba898615cd515b36bc50633726783ec1b98f7583cd32f91bfcc"
+      },
+      "call": {
+        "accepted_keys": 0,
+        "all_keys": {
+          "bytes": 0,
+          "path": "generated/wd1121/outputs/fault1.wide.keys.jsonl",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "completed_hidden": 16,
+        "count": 16,
+        "family": "AFFINE",
+        "label": "fault1",
+        "model": "BITREVERSE",
+        "output": {
+          "bytes": 19518,
+          "path": "generated/wd1121/outputs/fault1.wide.json",
+          "sha256": "313b26d505eb1b2168d52a8f30334332d52b5f106f65e6955b34784e7e83e267"
+        },
+        "seconds": 15.158038583002053,
+        "status": "COMPLETE"
+      },
+      "i": 1,
+      "premise": {
+        "all_hidden_nonzero": true,
+        "body": 1,
+        "clocks": [
+          8,
+          9
+        ],
+        "injective_naming": true,
+        "same_identity_chart": true
+      },
+      "status": "PASS"
+    },
+    {
+      "artifact": {
+        "bytes": 10510,
+        "path": "generated/wd1121/controls/fault2.json",
+        "sha256": "acbd93a7cfddae3abd711947c405f55d23ffff5dc0cfce27d26156df7ff1dd29"
+      },
+      "call": {
+        "accepted_keys": 0,
+        "all_keys": {
+          "bytes": 0,
+          "path": "generated/wd1121/outputs/fault2.wide.keys.jsonl",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "completed_hidden": 16,
+        "count": 16,
+        "family": "BANK",
+        "label": "fault2",
+        "model": "CUBIC_JUMP",
+        "output": {
+          "bytes": 19515,
+          "path": "generated/wd1121/outputs/fault2.wide.json",
+          "sha256": "53628d1d3edf7d740f438dede0bce2c78fb59826c1a0d5f3a47b1e260157821d"
+        },
+        "seconds": 15.263044917024672,
+        "status": "COMPLETE"
+      },
+      "i": 2,
+      "premise": {
+        "all_hidden_nonzero": true,
+        "body": 2,
+        "clocks": [
+          9,
+          10
+        ],
+        "injective_naming": true,
+        "same_identity_chart": true
+      },
+      "status": "PASS"
+    },
+    {
+      "artifact": {
+        "bytes": 10506,
+        "path": "generated/wd1121/controls/fault3.json",
+        "sha256": "e48813646aae8e4528f53157813b0cd23561c52e9aec59bd875ab63f3bf35535"
+      },
+      "call": {
+        "accepted_keys": 0,
+        "all_keys": {
+          "bytes": 0,
+          "path": "generated/wd1121/outputs/fault3.wide.keys.jsonl",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "completed_hidden": 16,
+        "count": 16,
+        "family": "SCALE",
+        "label": "fault3",
+        "model": "BITREVERSE_JUMP",
+        "output": {
+          "bytes": 19605,
+          "path": "generated/wd1121/outputs/fault3.wide.json",
+          "sha256": "d78f50c27b162168a3875f10d3c11b7d3f0325d2bfd52f4b7d50b963f3565d1e"
+        },
+        "seconds": 14.20883695903467,
+        "status": "COMPLETE"
+      },
+      "i": 3,
+      "premise": {
+        "all_hidden_nonzero": true,
+        "body": 3,
+        "clocks": [
+          10,
+          11
+        ],
+        "injective_naming": true,
+        "same_identity_chart": true
+      },
+      "status": "PASS"
+    }
+  ],
+  "full": [
+    {
+      "artifact": {
+        "bytes": 21319,
+        "path": "generated/wd1121/controls/full0.json",
+        "sha256": "bd411d0b8cc3ab137c7da7dc232e7ed9a6a8f4740ecdc02d22de3ad80b862e54"
+      },
+      "call": {
+        "accepted_keys": 2,
+        "all_keys": {
+          "bytes": 6218,
+          "path": "generated/wd1121/outputs/full0.wide.keys.jsonl",
+          "sha256": "5956e9848de274ffc5bb54bc8012e43b20014205e4b20120d942581db0358151"
+        },
+        "completed_hidden": 16,
+        "count": 16,
+        "family": "ADD",
+        "label": "full0",
+        "model": "CUBIC",
+        "output": {
+          "bytes": 32703,
+          "path": "generated/wd1121/outputs/full0.wide.json",
+          "sha256": "aa8d0bc7cb2f1b981ee8c6686b700bac4bf391fc75de887f79cf901b121a47c6"
+        },
+        "seconds": 17.113120791967958,
+        "status": "COMPLETE"
+      },
+      "characters": 1027,
+      "family": "ADD",
+      "i": 0,
+      "model": "CUBIC",
+      "status": "PASS",
+      "supplied_key_exact": true,
+      "true_key_retained": true
+    },
+    {
+      "artifact": {
+        "bytes": 21307,
+        "path": "generated/wd1121/controls/full1.json",
+        "sha256": "c317a2be7fc63c9a0f498c15d7a31a67c39eac8c5639d362dec2c7f95894c147"
+      },
+      "call": {
+        "accepted_keys": 4,
+        "all_keys": {
+          "bytes": 12333,
+          "path": "generated/wd1121/outputs/full1.wide.keys.jsonl",
+          "sha256": "9bc148a0b4d2bd5d96c3d70bc11dcbea2cba70561e3e02f01464339a601d46fc"
+        },
+        "completed_hidden": 16,
+        "count": 16,
+        "family": "AFFINE",
+        "label": "full1",
+        "model": "BITREVERSE",
+        "output": {
+          "bytes": 32723,
+          "path": "generated/wd1121/outputs/full1.wide.json",
+          "sha256": "133e2b76227b96cbea457f5c32aa3e3aa56ec0550d8bb970ac4ab705e77b28c7"
+        },
+        "seconds": 15.701117458986118,
+        "status": "COMPLETE"
+      },
+      "characters": 1027,
+      "family": "AFFINE",
+      "i": 1,
+      "model": "BITREVERSE",
+      "status": "PASS",
+      "supplied_key_exact": true,
+      "true_key_retained": true
+    },
+    {
+      "artifact": {
+        "bytes": 21316,
+        "path": "generated/wd1121/controls/full2.json",
+        "sha256": "9d16ed4afc0f60a81b7f7005a542c7910eb2b46fac9818a1710d9e17ab474be9"
+      },
+      "call": {
+        "accepted_keys": 1,
+        "all_keys": {
+          "bytes": 3094,
+          "path": "generated/wd1121/outputs/full2.wide.keys.jsonl",
+          "sha256": "ae15d7534d107418109a203f37cdf9203841f83c325717e14891f00c80101e7b"
+        },
+        "completed_hidden": 16,
+        "count": 16,
+        "family": "BANK",
+        "label": "full2",
+        "model": "CUBIC_JUMP",
+        "output": {
+          "bytes": 32727,
+          "path": "generated/wd1121/outputs/full2.wide.json",
+          "sha256": "cb76cc025dfd3b8add9de785b4c69938971566d05477ba05057d23046870a009"
+        },
+        "seconds": 16.935992082988378,
+        "status": "COMPLETE"
+      },
+      "characters": 1027,
+      "family": "BANK",
+      "i": 2,
+      "model": "CUBIC_JUMP",
+      "status": "PASS",
+      "supplied_key_exact": true,
+      "true_key_retained": true
+    },
+    {
+      "artifact": {
+        "bytes": 21303,
+        "path": "generated/wd1121/controls/full3.json",
+        "sha256": "6dc787c0e3c8b3f8dd1abb8cb8c0377844a7827e57e0b56a912d9e532815a8a2"
+      },
+      "call": {
+        "accepted_keys": 1,
+        "all_keys": {
+          "bytes": 3088,
+          "path": "generated/wd1121/outputs/full3.wide.keys.jsonl",
+          "sha256": "727a496be2cd5fc9bfc8fe7a34fef5763cc55107519f983fd47a4e27806041cc"
+        },
+        "completed_hidden": 16,
+        "count": 16,
+        "family": "SCALE",
+        "label": "full3",
+        "model": "BITREVERSE_JUMP",
+        "output": {
+          "bytes": 32817,
+          "path": "generated/wd1121/outputs/full3.wide.json",
+          "sha256": "dc045ec4e06707fec937ce708e126ed0427499d5b046b9952ecf517ecaf45322"
+        },
+        "seconds": 17.71781366702635,
+        "status": "COMPLETE"
+      },
+      "characters": 1027,
+      "family": "SCALE",
+      "i": 3,
+      "model": "BITREVERSE_JUMP",
+      "status": "PASS",
+      "supplied_key_exact": true,
+      "true_key_retained": true
+    }
+  ],
+  "full_supplied_key": 4,
+  "proven_faults": 4,
+  "reduced_comparisons": 12,
+  "replays": [
+    {
+      "actual": 7,
+      "artifact": {
+        "bytes": 21004,
+        "path": "generated/wd1121/controls/replay1117_0.json",
+        "sha256": "e14dbb233efa1cc303e5a86a64885287d653cfcbeb509bf9b1aac60fe623a80b"
+      },
+      "call": {
+        "accepted_keys": 7,
+        "all_keys": {
+          "bytes": 21377,
+          "path": "generated/wd1121/outputs/zero_replay0.wide.keys.jsonl",
+          "sha256": "c41280f99be0e549b2dc090e73e93774041df719255322a9479b72b402c61d2c"
+        },
+        "completed_hidden": 1,
+        "count": 1,
+        "family": "ADD",
+        "label": "zero_replay0",
+        "model": "CUBIC",
+        "output": {
+          "bytes": 14841,
+          "path": "generated/wd1121/outputs/zero_replay0.wide.json",
+          "sha256": "f5254acb45b5b51d83f2923e01b080cf84cf3ed1081eebcc4de5a77a435eeac8"
+        },
+        "seconds": 0.997714500001166,
+        "status": "COMPLETE"
+      },
+      "expected": 7,
+      "i": 0,
+      "model": "CUBIC"
+    },
+    {
+      "actual": 6,
+      "artifact": {
+        "bytes": 21018,
+        "path": "generated/wd1121/controls/replay1117_1.json",
+        "sha256": "636be3a5e15ff642982c24968211445a5c7616202b794cb5bff6039eac83ec93"
+      },
+      "call": {
+        "accepted_keys": 6,
+        "all_keys": {
+          "bytes": 18445,
+          "path": "generated/wd1121/outputs/zero_replay1.wide.keys.jsonl",
+          "sha256": "ba00e5a18e55c4201b873e155d9921ea62f78b84c467dae0a38f8a1e83e783e2"
+        },
+        "completed_hidden": 1,
+        "count": 1,
+        "family": "ADD",
+        "label": "zero_replay1",
+        "model": "SEPTIC",
+        "output": {
+          "bytes": 14864,
+          "path": "generated/wd1121/outputs/zero_replay1.wide.json",
+          "sha256": "759dfa548b817ebf8d7d3f849220e092e1047787ca55f73f7630cf2004d0a042"
+        },
+        "seconds": 0.9563862499780953,
+        "status": "COMPLETE"
+      },
+      "expected": 6,
+      "i": 1,
+      "model": "SEPTIC"
+    },
+    {
+      "actual": 3,
+      "artifact": {
+        "bytes": 21040,
+        "path": "generated/wd1121/controls/replay1117_2.json",
+        "sha256": "d7581570760ed00bb2511473c2b1fd2695c3fedd6c3b88fd66074a0d6ce40ce5"
+      },
+      "call": {
+        "accepted_keys": 3,
+        "all_keys": {
+          "bytes": 9291,
+          "path": "generated/wd1121/outputs/zero_replay2.wide.keys.jsonl",
+          "sha256": "74943542aa0d52e9d4f34e43dbaf93cefe15de99d8c2ac8b1666573a539ee634"
+        },
+        "completed_hidden": 1,
+        "count": 1,
+        "family": "ADD",
+        "label": "zero_replay2",
+        "model": "RECIPROCAL",
+        "output": {
+          "bytes": 14887,
+          "path": "generated/wd1121/outputs/zero_replay2.wide.json",
+          "sha256": "52d1e66203f964b713a8a8620167f4a282f5057a35d452e6a67bf6119996be96"
+        },
+        "seconds": 0.957863666000776,
+        "status": "COMPLETE"
+      },
+      "expected": 3,
+      "i": 2,
+      "model": "RECIPROCAL"
+    },
+    {
+      "actual": 4,
+      "artifact": {
+        "bytes": 21033,
+        "path": "generated/wd1121/controls/replay1117_3.json",
+        "sha256": "9753b841f9221e85214879b3ec7db952d63184ecda82a5b014832bf8e4d24cd8"
+      },
+      "call": {
+        "accepted_keys": 4,
+        "all_keys": {
+          "bytes": 12369,
+          "path": "generated/wd1121/outputs/zero_replay3.wide.keys.jsonl",
+          "sha256": "dbc08f2b7b7dd57aff1d10edd90ec3ae9ff170bf69a408bcd13c5773764004b2"
+        },
+        "completed_hidden": 1,
+        "count": 1,
+        "family": "ADD",
+        "label": "zero_replay3",
+        "model": "POWER_LADDER",
+        "output": {
+          "bytes": 14889,
+          "path": "generated/wd1121/outputs/zero_replay3.wide.json",
+          "sha256": "d40b31cef34cbfd98856e1ab5b9cf74ba57be09cea9231c6aaae8cb86ec673f7"
+        },
+        "seconds": 0.9514496670453809,
+        "status": "COMPLETE"
+      },
+      "expected": 4,
+      "i": 3,
+      "model": "POWER_LADDER"
+    }
+  ],
+  "rows": [
+    {
+      "all_permutations": 120,
+      "all_resets": 5,
+      "artifact": {
+        "bytes": 846,
+        "path": "generated/wd1121/controls/reduced0.json",
+        "sha256": "d8374e9628a4f713da285577a9b533fcdbadb9a5ea70d6e5ad8553be85e43147"
+      },
+      "call": {
+        "accepted_keys": 1,
+        "all_keys": {
+          "bytes": 127,
+          "path": "generated/wd1121/outputs/reduced0.wide.keys.jsonl",
+          "sha256": "910614c7e3ec7a2ff3bd97fcc372b5bae1054901419d24f1dc4e0a247ead0bef"
+        },
+        "completed_hidden": 3,
+        "count": 3,
+        "family": "ADD",
+        "label": "reduced0",
+        "model": "CUBIC",
+        "output": {
+          "bytes": 3606,
+          "path": "generated/wd1121/outputs/reduced0.wide.json",
+          "sha256": "fdb33a96c303f358153c5206b31e564b84c157193b2a812336455f15dc1754be"
+        },
+        "seconds": 0.5751189169823192,
+        "status": "COMPLETE"
+      },
+      "count": 3,
+      "family": "ADD",
+      "i": 0,
+      "keys": 1,
+      "model": "CUBIC",
+      "sets_equal": true,
+      "status": "PASS"
+    },
+    {
+      "all_permutations": 120,
+      "all_resets": 5,
+      "artifact": {
+        "bytes": 852,
+        "path": "generated/wd1121/controls/reduced1.json",
+        "sha256": "94f31b7024b2263f686fd1ed87148e6e897332b1b8afd6685e01904e9f797c05"
+      },
+      "call": {
+        "accepted_keys": 2,
+        "all_keys": {
+          "bytes": 255,
+          "path": "generated/wd1121/outputs/reduced1.wide.keys.jsonl",
+          "sha256": "015d4518aa221051d80db2c839674a3514fd3e6cc01d74a430ff8963f8d459c0"
+        },
+        "completed_hidden": 12,
+        "count": 12,
+        "family": "AFFINE",
+        "label": "reduced1",
+        "model": "SEPTIC",
+        "output": {
+          "bytes": 11691,
+          "path": "generated/wd1121/outputs/reduced1.wide.json",
+          "sha256": "1df37c3f6647cf58a334dc783a4a86456c1baf706d7c85deef359cc481104ba2"
+        },
+        "seconds": 0.17833524994784966,
+        "status": "COMPLETE"
+      },
+      "count": 12,
+      "family": "AFFINE",
+      "i": 1,
+      "keys": 2,
+      "model": "SEPTIC",
+      "sets_equal": true,
+      "status": "PASS"
+    },
+    {
+      "all_permutations": 120,
+      "all_resets": 5,
+      "artifact": {
+        "bytes": 853,
+        "path": "generated/wd1121/controls/reduced2.json",
+        "sha256": "afe14a597ea1df7acf5aae012cea3aa76a13e00f03fa9dc438979083236bafb9"
+      },
+      "call": {
+        "accepted_keys": 4,
+        "all_keys": {
+          "bytes": 508,
+          "path": "generated/wd1121/outputs/reduced2.wide.keys.jsonl",
+          "sha256": "2c563f3935084a86922346e12ceb7521249b404a6c4c31e7f7ec29911224abb6"
+        },
+        "completed_hidden": 12,
+        "count": 12,
+        "family": "BANK",
+        "label": "reduced2",
+        "model": "RECIPROCAL",
+        "output": {
+          "bytes": 11740,
+          "path": "generated/wd1121/outputs/reduced2.wide.json",
+          "sha256": "fe2b486de1d26483a46355dc611f42129b49f648fd08ece2fddf8b5b2657c5e5"
+        },
+        "seconds": 0.16528737504268065,
+        "status": "COMPLETE"
+      },
+      "count": 12,
+      "family": "BANK",
+      "i": 2,
+      "keys": 4,
+      "model": "RECIPROCAL",
+      "sets_equal": true,
+      "status": "PASS"
+    },
+    {
+      "all_permutations": 120,
+      "all_resets": 5,
+      "artifact": {
+        "bytes": 857,
+        "path": "generated/wd1121/controls/reduced3.json",
+        "sha256": "44232d06995cf7ce4f584653ea5c5630435cd0fbe3c057fec9484a84ec4f2308"
+      },
+      "call": {
+        "accepted_keys": 4,
+        "all_keys": {
+          "bytes": 508,
+          "path": "generated/wd1121/outputs/reduced3.wide.keys.jsonl",
+          "sha256": "699832b3525c102d57ae7df0b4d6e773af8c62cb5c6352db608844709f8df2af"
+        },
+        "completed_hidden": 2,
+        "count": 2,
+        "family": "PERMUTE",
+        "label": "reduced3",
+        "model": "POWER_LADDER",
+        "output": {
+          "bytes": 2728,
+          "path": "generated/wd1121/outputs/reduced3.wide.json",
+          "sha256": "5b2e15d02a36d314d95333e65a10490e98a88abc5eeca7da37b2a90b864291ca"
+        },
+        "seconds": 0.023196000023745,
+        "status": "COMPLETE"
+      },
+      "count": 2,
+      "family": "PERMUTE",
+      "i": 3,
+      "keys": 4,
+      "model": "POWER_LADDER",
+      "sets_equal": true,
+      "status": "PASS"
+    },
+    {
+      "all_permutations": 120,
+      "all_resets": 5,
+      "artifact": {
+        "bytes": 859,
+        "path": "generated/wd1121/controls/reduced4.json",
+        "sha256": "6e85490096d4eac32a4deffe126246f30fdfc24f8039859b5eccb72985432943"
+      },
+      "call": {
+        "accepted_keys": 2,
+        "all_keys": {
+          "bytes": 254,
+          "path": "generated/wd1121/outputs/reduced4.wide.keys.jsonl",
+          "sha256": "b136ec4cd9a955a502524ea2b9e02b22bd1df2d6d5c7aed9804d4c3ee45f5417"
+        },
+        "completed_hidden": 4,
+        "count": 4,
+        "family": "SCALE",
+        "label": "reduced4",
+        "model": "RECIPROCAL_SHIFT",
+        "output": {
+          "bytes": 4548,
+          "path": "generated/wd1121/outputs/reduced4.wide.json",
+          "sha256": "615f000d5b153e5cf0658e28a4d49939710687f1445f63bd64980d8474a8ebc6"
+        },
+        "seconds": 0.0457298340043053,
+        "status": "COMPLETE"
+      },
+      "count": 4,
+      "family": "SCALE",
+      "i": 4,
+      "keys": 2,
+      "model": "RECIPROCAL_SHIFT",
+      "sets_equal": true,
+      "status": "PASS"
+    },
+    {
+      "all_permutations": 120,
+      "all_resets": 5,
+      "artifact": {
+        "bytes": 851,
+        "path": "generated/wd1121/controls/reduced5.json",
+        "sha256": "0cca802c63cbb34615ebc7440b269aed85b3d4f7ab72ff02655456402343f6b8"
+      },
+      "call": {
+        "accepted_keys": 2,
+        "all_keys": {
+          "bytes": 254,
+          "path": "generated/wd1121/outputs/reduced5.wide.keys.jsonl",
+          "sha256": "ff8ab0f232afe1ff0bef6cd1a077cb22767c1445d939cf5fae2ce9bed8919c75"
+        },
+        "completed_hidden": 3,
+        "count": 3,
+        "family": "ADD",
+        "label": "reduced5",
+        "model": "BITREVERSE",
+        "output": {
+          "bytes": 3624,
+          "path": "generated/wd1121/outputs/reduced5.wide.json",
+          "sha256": "3291b99480ad30e87d70021ff704d560d366278ce63b412a27d86674912aad05"
+        },
+        "seconds": 0.04787041601957753,
+        "status": "COMPLETE"
+      },
+      "count": 3,
+      "family": "ADD",
+      "i": 5,
+      "keys": 2,
+      "model": "BITREVERSE",
+      "sets_equal": true,
+      "status": "PASS"
+    },
+    {
+      "all_permutations": 120,
+      "all_resets": 5,
+      "artifact": {
+        "bytes": 860,
+        "path": "generated/wd1121/controls/reduced6.json",
+        "sha256": "7698a30d0a17573cb13a2807ed926c963513e3cb46ae4481a65dbb9351ff8c9b"
+      },
+      "call": {
+        "accepted_keys": 2,
+        "all_keys": {
+          "bytes": 254,
+          "path": "generated/wd1121/outputs/reduced6.wide.keys.jsonl",
+          "sha256": "6cdf19e8e2ac9c206a7816f0211c6b754283dc5c296baf48ca6192057317553e"
+        },
+        "completed_hidden": 12,
+        "count": 12,
+        "family": "AFFINE",
+        "label": "reduced6",
+        "model": "TERNARY_REVERSE",
+        "output": {
+          "bytes": 11798,
+          "path": "generated/wd1121/outputs/reduced6.wide.json",
+          "sha256": "80c10cab5829bc1d15bddd0d2d733462f8ef54f7fbaf25ac41002fc8c1558a7e"
+        },
+        "seconds": 0.24965975002851337,
+        "status": "COMPLETE"
+      },
+      "count": 12,
+      "family": "AFFINE",
+      "i": 6,
+      "keys": 2,
+      "model": "TERNARY_REVERSE",
+      "sets_equal": true,
+      "status": "PASS"
+    },
+    {
+      "all_permutations": 120,
+      "all_resets": 5,
+      "artifact": {
+        "bytes": 847,
+        "path": "generated/wd1121/controls/reduced7.json",
+        "sha256": "3a91115849b3580dec70f7ab743821da12ae5d12a2722b3f2850ad95ad1ff768"
+      },
+      "call": {
+        "accepted_keys": 2,
+        "all_keys": {
+          "bytes": 254,
+          "path": "generated/wd1121/outputs/reduced7.wide.keys.jsonl",
+          "sha256": "14bf45f39c9a1048220b1d38f5489c7aa1ffd86c0a1828a615561b8ff2dca020"
+        },
+        "completed_hidden": 12,
+        "count": 12,
+        "family": "BANK",
+        "label": "reduced7",
+        "model": "FARO",
+        "output": {
+          "bytes": 11670,
+          "path": "generated/wd1121/outputs/reduced7.wide.json",
+          "sha256": "f222e39a4529cf2d652a1e108f451799d0682c2468e1d53b3b93dd6c966784e3"
+        },
+        "seconds": 0.1684710830450058,
+        "status": "COMPLETE"
+      },
+      "count": 12,
+      "family": "BANK",
+      "i": 7,
+      "keys": 2,
+      "model": "FARO",
+      "sets_equal": true,
+      "status": "PASS"
+    },
+    {
+      "all_permutations": 120,
+      "all_resets": 5,
+      "artifact": {
+        "bytes": 859,
+        "path": "generated/wd1121/controls/reduced8.json",
+        "sha256": "4b9667f715ac309389c6b72f87b4951ef5c52f7e3cc977e7959295f759789690"
+      },
+      "call": {
+        "accepted_keys": 4,
+        "all_keys": {
+          "bytes": 508,
+          "path": "generated/wd1121/outputs/reduced8.wide.keys.jsonl",
+          "sha256": "4d6c548f29dd7ccc2b04a64f4e4021ed3478ccfa8c6bc5f84c9bf1228aadbbb7"
+        },
+        "completed_hidden": 2,
+        "count": 2,
+        "family": "PERMUTE",
+        "label": "reduced8",
+        "model": "QUADRATIC_SORT",
+        "output": {
+          "bytes": 2730,
+          "path": "generated/wd1121/outputs/reduced8.wide.json",
+          "sha256": "312783c2d55239c30b909434dc9d30e36f42a08c6b15c062fb361ebf60bcbe0c"
+        },
+        "seconds": 0.035185417043976486,
+        "status": "COMPLETE"
+      },
+      "count": 2,
+      "family": "PERMUTE",
+      "i": 8,
+      "keys": 4,
+      "model": "QUADRATIC_SORT",
+      "sets_equal": true,
+      "status": "PASS"
+    },
+    {
+      "all_permutations": 120,
+      "all_resets": 5,
+      "artifact": {
+        "bytes": 847,
+        "path": "generated/wd1121/controls/reduced9.json",
+        "sha256": "ee74dd048f7d6ae20ed31fa2ad9f53167d788972d6dad0584e540413a90367db"
+      },
+      "call": {
+        "accepted_keys": 2,
+        "all_keys": {
+          "bytes": 254,
+          "path": "generated/wd1121/outputs/reduced9.wide.keys.jsonl",
+          "sha256": "52723f0ad5f6e851e3d9df017914d0ca1e31c6c660e148a9329c76ad53fe08cb"
+        },
+        "completed_hidden": 4,
+        "count": 4,
+        "family": "SCALE",
+        "label": "reduced9",
+        "model": "GRAY",
+        "output": {
+          "bytes": 4500,
+          "path": "generated/wd1121/outputs/reduced9.wide.json",
+          "sha256": "edb9482972f13124be5f1d7aaa73e8aa2b58191bc248ce277f92f1f3b45b8181"
+        },
+        "seconds": 0.06122162495739758,
+        "status": "COMPLETE"
+      },
+      "count": 4,
+      "family": "SCALE",
+      "i": 9,
+      "keys": 2,
+      "model": "GRAY",
+      "sets_equal": true,
+      "status": "PASS"
+    },
+    {
+      "all_permutations": 120,
+      "all_resets": 5,
+      "artifact": {
+        "bytes": 851,
+        "path": "generated/wd1121/controls/reduced10.json",
+        "sha256": "f862b1b0de2031f943f790b3d951e16f3c4ecf44d64cf82773972560e63fdfd3"
+      },
+      "call": {
+        "accepted_keys": 1,
+        "all_keys": {
+          "bytes": 127,
+          "path": "generated/wd1121/outputs/reduced10.wide.keys.jsonl",
+          "sha256": "f9661f18c46630c7156b16e6fade9b48e941e051f9c426f4078635b68979a8c9"
+        },
+        "completed_hidden": 3,
+        "count": 3,
+        "family": "ADD",
+        "label": "reduced10",
+        "model": "CUBIC_JUMP",
+        "output": {
+          "bytes": 3637,
+          "path": "generated/wd1121/outputs/reduced10.wide.json",
+          "sha256": "51bd78ea13747c809ff2d79a738fcedbe563dd88da7306f6840a11ad605bed14"
+        },
+        "seconds": 0.048552374995779246,
+        "status": "COMPLETE"
+      },
+      "count": 3,
+      "family": "ADD",
+      "i": 10,
+      "keys": 1,
+      "model": "CUBIC_JUMP",
+      "sets_equal": true,
+      "status": "PASS"
+    },
+    {
+      "all_permutations": 120,
+      "all_resets": 5,
+      "artifact": {
+        "bytes": 862,
+        "path": "generated/wd1121/controls/reduced11.json",
+        "sha256": "27e2fbd9f7a025bd6e8b7e7efa4c389532c66b35f8b15244fa45c35fe74355df"
+      },
+      "call": {
+        "accepted_keys": 2,
+        "all_keys": {
+          "bytes": 254,
+          "path": "generated/wd1121/outputs/reduced11.wide.keys.jsonl",
+          "sha256": "58920c4e803b6b207183b66cdf6722d091fda154f45b873d49a6644adc88d409"
+        },
+        "completed_hidden": 12,
+        "count": 12,
+        "family": "AFFINE",
+        "label": "reduced11",
+        "model": "POWER_LADDER_JUMP",
+        "output": {
+          "bytes": 11873,
+          "path": "generated/wd1121/outputs/reduced11.wide.json",
+          "sha256": "9d4d234233bbf32eae084f79012df35e60383cbdb407d4b73524b927dc83ec51"
+        },
+        "seconds": 0.19181433296762407,
+        "status": "COMPLETE"
+      },
+      "count": 12,
+      "family": "AFFINE",
+      "i": 11,
+      "keys": 2,
+      "model": "POWER_LADDER_JUMP",
+      "sets_equal": true,
+      "status": "PASS"
+    }
+  ],
+  "status": "PASS",
+  "zero_bit_replays": 4
+}
