@@ -1,3 +1,13 @@
+<!-- BEGIN_DAILY_STEP1149 -->
+## Daily summary — November 6, 2026, step 1149
+
+We are testing cipher families that have received little attention in earlier runs.
+The earlier text driven and classic cipher surveys are now included in the shared record.
+An independent audit found the earlier numerical results agreed, but all four original recovery designs failed its fresh test.
+No readable Eye text has appeared in this run, and the real messages remain unopened.
+The next step is to check new proposals against the source, structure and counting requirements.
+<!-- END_DAILY_STEP1149 -->
+
 ## November 6, 2026 — REDGATE step 1146
 
 We rebuilt the counting and wheel puzzle programs and reproduced every earlier planted ciphertext with a committed packet. The new search matched exhaustive small puzzles, but the four previously gated designs each passed only two of the four new recovery cases. Every tested Eye design rejected the complete message packet, and no readable Eye text appeared. All earlier certificates passed within their stated scope, including the extra carry observations needed by the chained design. A disclosed read of the earlier solver limits the clean-room claim, so the next task is an unexposed review from the complete exported specifications.
@@ -25620,3 +25630,67 @@ Paid letter-bank controls and counting are in progress. Eye inputs remain closed
 # Step 1148 FAMDIV
 
 Chained puzzle keys are being compared with independent resets in placement order. No Eye payload has been imported.
+
+<!-- BEGIN_STEP1143 -->
+Step 1143 tested 12 new text-driven rules and all 7 deferred designs, admitting 4 new rules and powering 11 pilots (4 FULL_POWERED, 7 EXCLUSION_POWERED). 2 of 4 owner gates passed; all 11 Eye routes were excluded, and no readable text appeared.
+
+| Tier | Rule / family | Outcome | Evidence |
+|---|---|---|---|
+| 1 | PHASEDRIVE1143 C_ADJ | 1054_SOURCE_CONTRACT_REJECT; not piloted; no owner gate; no Eye route | [Note](PHASEDRIVE_20261106.md) |
+| 1 | PHASEDRIVE1143 P_ADJ | ADMITTED; EXCLUSION_POWERED; no owner gate; EXACT_EXCLUSION | [Note](PHASEDRIVE_20261106.md) |
+| 1 | PHASEDRIVE1143 E_ADJ | 1054_SOURCE_CONTRACT_REJECT; not piloted; no owner gate; no Eye route | [Note](PHASEDRIVE_20261106.md) |
+| 1 | PHASEDRIVE1143 C_ECHO | 1054_SOURCE_CONTRACT_REJECT; not piloted; no owner gate; no Eye route | [Note](PHASEDRIVE_20261106.md) |
+| 1 | PHASEDRIVE1143 P_ECHO | ADMITTED; FULL_POWERED; GATE_PASS; EXACT_EXCLUSION | [Note](PHASEDRIVE_20261106.md) |
+| 1 | PHASEDRIVE1143 E_ECHO | 1054_SOURCE_CONTRACT_REJECT; not piloted; no owner gate; no Eye route | [Note](PHASEDRIVE_20261106.md) |
+| 1 | PHASEDRIVE1143 C_RUN | 1054_SOURCE_CONTRACT_REJECT; not piloted; no owner gate; no Eye route | [Note](PHASEDRIVE_20261106.md) |
+| 1 | PHASEDRIVE1143 P_RUN | ADMITTED; EXCLUSION_POWERED; no owner gate; EXACT_EXCLUSION | [Note](PHASEDRIVE_20261106.md) |
+| 1 | PHASEDRIVE1143 E_RUN | 1054_SOURCE_CONTRACT_REJECT; not piloted; no owner gate; no Eye route | [Note](PHASEDRIVE_20261106.md) |
+| 1 | PHASEDRIVE1143 C_PAIR | 1054_SOURCE_CONTRACT_REJECT; not piloted; no owner gate; no Eye route | [Note](PHASEDRIVE_20261106.md) |
+| 1 | PHASEDRIVE1143 P_PAIR | ADMITTED; FULL_POWERED; GATE_PASS; EXACT_EXCLUSION | [Note](PHASEDRIVE_20261106.md) |
+| 1 | PHASEDRIVE1143 E_PAIR | 1054_SOURCE_CONTRACT_REJECT; not piloted; no owner gate; no Eye route | [Note](PHASEDRIVE_20261106.md) |
+| 1 | 1141 deferred /1143 NODE_RETURN | EXCLUSION_POWERED; no owner gate; EXACT_EXCLUSION | [Note](PHASEDRIVE_20261106.md) |
+| 1 | 1141 deferred /1143 XYLEM_BRANCH | EXCLUSION_POWERED; no owner gate; EXACT_EXCLUSION | [Note](PHASEDRIVE_20261106.md) |
+| 1 | 1141 deferred /1143 XYLEM_INTERLEAVE | FULL_POWERED; GATE_FAIL; EXACT_EXCLUSION | [Note](PHASEDRIVE_20261106.md) |
+| 1 | 1141 deferred /1143 XYLEM_RECOVER | FULL_POWERED; GATE_FAIL; EXACT_EXCLUSION | [Note](PHASEDRIVE_20261106.md) |
+| 1 | 1141 deferred /1143 EXINE_DIVISOR | EXCLUSION_POWERED; no owner gate; EXACT_EXCLUSION | [Note](PHASEDRIVE_20261106.md) |
+| 1 | 1141 deferred /1143 EXINE_APERTURE | EXCLUSION_POWERED; no owner gate; EXACT_EXCLUSION | [Note](PHASEDRIVE_20261106.md) |
+| 1 | 1141 deferred /1143 EXINE_RETURN | EXCLUSION_POWERED; no owner gate; EXACT_EXCLUSION | [Note](PHASEDRIVE_20261106.md) |
+
+<!-- END_STEP1143 -->
+
+<!-- BEGIN_STEP1145 -->
+# Step 1145 FAMDIV
+
+FAMDIV surveyed 27 cipher class rows, 25 barely touched, and found 12 exact scoped exclusions; three broad key survivors admitted the Eye packet but produced no readable plaintext. Raw digit transposition has 768 zeros versus 1,027 required, its extension over all 83! glyph namings is legal at 1,032 zeros, and all three diagnostic pilots fail recovery and null power.
+
+|Tier / ID|Hypothesis and prior review|Result and numerical evidence|Status / receipt|
+|---|---|---|---|
+|1 /1145-BIFID25|Bifid on a 5 by 5 square; BARELY_TOUCHED.|6 complete reduced instances; output alphabet<=25 cannot contain 83 labels.|NOTHING / REFUTED; [FAMDIV](FAMDIV_20261106.md), [kill table](../results/famdiv_1145_20261106/KILL_TABLE1145.json).|
+|1 /1145-TRIFID27|Trifid on a 3 by 3 by 3 cube; BARELY_TOUCHED.|6 complete reduced instances; output alphabet<=27 cannot contain 83 labels.|NOTHING / REFUTED; [FAMDIV](FAMDIV_20261106.md), [kill table](../results/famdiv_1145_20261106/KILL_TABLE1145.json).|
+|1 /1145-QTRIFID125|Quinary Trifid-style coordinate regrouping; BARELY_TOUCHED.|6 complete reduced instances; full 83-site class remains UNKNOWN; no extrapolation from toy nonexistence, no Eye fit.|UNCLEAR / UNKNOWN; [FAMDIV](FAMDIV_20261106.md), [kill table](../results/famdiv_1145_20261106/KILL_TABLE1145.json).|
+|1 /1145-DIGIT_TRANS|Arbitrary base-5 digit transposition, A27 ranks 0..26; BARELY_TOUCHED.|6 complete reduced instances; canonical raw UNSAT 768/1027 zeros; full 83! naming SAT 1032/1027; pilot 0/4>=98%, null 4/4 SAT; Eye+4 nulls SAT.|UNCLEAR /ADMITTED; [FAMDIV](FAMDIV_20261106.md), [kill table](../results/famdiv_1145_20261106/KILL_TABLE1145.json).|
+|1 /1145-DIGIT_ADD|Digitwise additive quinary tape, then retrigram; BARELY_TOUCHED.|6 complete reduced instances; pilot 0/4>=98%, null 4/4 SAT; Eye+4 nulls SAT; exact random SAT 1; no readable text.|UNCLEAR /ADMITTED; [FAMDIV](FAMDIV_20261106.md), [kill table](../results/famdiv_1145_20261106/KILL_TABLE1145.json).|
+|1 /1145-PLAYFAIR25|Unpacked Playfair on a 5 by 5 square; BARELY_TOUCHED.|6 complete reduced instances; output alphabet<=25 cannot contain 83 labels.|NOTHING / REFUTED; [FAMDIV](FAMDIV_20261106.md), [kill table](../results/famdiv_1145_20261106/KILL_TABLE1145.json).|
+|1 /1145-HILL83|Invertible Hill blocks over Z/83 with A27 input embedding; BARELY_TOUCHED.|6 complete reduced instances; full 83-site class remains UNKNOWN; no extrapolation from toy nonexistence, no Eye fit.|UNCLEAR / UNKNOWN; [FAMDIV](FAMDIV_20261106.md), [kill table](../results/famdiv_1145_20261106/KILL_TABLE1145.json).|
+|1 /1145-HILL5|Invertible Hill blocks over F5 digits; BARELY_TOUCHED.|6 complete reduced instances; full 83-site class remains UNKNOWN; no extrapolation from toy nonexistence, no Eye fit.|UNCLEAR / UNKNOWN; [FAMDIV](FAMDIV_20261106.md), [kill table](../results/famdiv_1145_20261106/KILL_TABLE1145.json).|
+|1 /1145-TRANS_SUB|Columnar/route/rail plus one A27 monoalphabetic substitution, no packing; TOUCHED.|6 complete reduced instances; output alphabet<=27 cannot contain 83 labels.|NOTHING / REFUTED; [FAMDIV](FAMDIV_20261106.md), [kill table](../results/famdiv_1145_20261106/KILL_TABLE1145.json).|
+|1 /1145-GRILLE|Turning grille on A27 cells plus one fixed glyph substitution; BARELY_TOUCHED.|6 complete reduced instances; output alphabet<=27 cannot contain 83 labels.|NOTHING / REFUTED; [FAMDIV](FAMDIV_20261106.md), [kill table](../results/famdiv_1145_20261106/KILL_TABLE1145.json).|
+|1 /1145-RUNKEY27|Running-key addition modulo 27, one output glyph per residue; BARELY_TOUCHED.|6 complete reduced instances; output alphabet<=27 cannot contain 83 labels.|NOTHING / REFUTED; [FAMDIV](FAMDIV_20261106.md), [kill table](../results/famdiv_1145_20261106/KILL_TABLE1145.json).|
+|1 /1145-BOOK|Book address / public-text keystream with an explicit but unrestricted numeric address vocabulary; BARELY_TOUCHED.|6 complete reduced instances; full 83-site class remains UNKNOWN; no extrapolation from toy nonexistence, no Eye fit.|UNCLEAR / UNKNOWN; [FAMDIV](FAMDIV_20261106.md), [kill table](../results/famdiv_1145_20261106/KILL_TABLE1145.json).|
+|1 /1145-HOMOPHONE|Disjoint stochastic homophonic substitution A27 to 83; TOUCHED.|6 complete reduced instances; full 83-site class remains UNKNOWN; no extrapolation from toy nonexistence, no Eye fit.|UNCLEAR / UNKNOWN; [FAMDIV](FAMDIV_20261106.md), [kill table](../results/famdiv_1145_20261106/KILL_TABLE1145.json).|
+|1 /1145-NOMENCLATOR|Word nomenclator plus character fallback / homophones; BARELY_TOUCHED.|6 complete reduced instances; full 83-site class remains UNKNOWN; no extrapolation from toy nonexistence, no Eye fit.|UNCLEAR / UNKNOWN; [FAMDIV](FAMDIV_20261106.md), [kill table](../results/famdiv_1145_20261106/KILL_TABLE1145.json).|
+|1 /1145-ALBERTI26|26-output Alberti substitution devices, no packing; BARELY_TOUCHED.|6 complete reduced instances; output alphabet<=26 cannot contain 83 labels.|NOTHING / REFUTED; [FAMDIV](FAMDIV_20261106.md), [kill table](../results/famdiv_1145_20261106/KILL_TABLE1145.json).|
+|1 /1145-TRITHEMIUS83|83-symbol progressive alphabets with unspecified schedule; BARELY_TOUCHED.|6 complete reduced instances; full 83-site class remains UNKNOWN; no extrapolation from toy nonexistence, no Eye fit.|UNCLEAR / UNKNOWN; [FAMDIV](FAMDIV_20261106.md), [kill table](../results/famdiv_1145_20261106/KILL_TABLE1145.json).|
+|1 /1145-CYLINDER26|26-letter Jefferson/Bazeries cylinder, no packing; BARELY_TOUCHED.|6 complete reduced instances; output alphabet<=26 cannot contain 83 labels.|NOTHING / REFUTED; [FAMDIV](FAMDIV_20261106.md), [kill table](../results/famdiv_1145_20261106/KILL_TABLE1145.json).|
+|1 /1145-M209|26-letter pin-and-lug M-209 output, no packing; BARELY_TOUCHED.|6 complete reduced instances; output alphabet<=26 cannot contain 83 labels.|NOTHING / REFUTED; [FAMDIV](FAMDIV_20261106.md), [kill table](../results/famdiv_1145_20261106/KILL_TABLE1145.json).|
+|1 /1145-ENIGMA26|26-letter reflector rotor, no packing; BARELY_TOUCHED.|6 complete reduced instances; output alphabet<=26 cannot contain 83 labels.|NOTHING / REFUTED; [FAMDIV](FAMDIV_20261106.md), [kill table](../results/famdiv_1145_20261106/KILL_TABLE1145.json).|
+|1 /1145-ENIGMA83|Fixed-point-free involutory reflector on exactly 83 sites; BARELY_TOUCHED.|6 complete reduced instances; odd 83 cannot support a fixed-point-free involution.|NOTHING / REFUTED; [FAMDIV](FAMDIV_20261106.md), [kill table](../results/famdiv_1145_20261106/KILL_TABLE1145.json).|
+|1 /1145-HUFFMAN|Huffman compression followed by unspecified invertible encryption/framing; BARELY_TOUCHED.|6 complete reduced instances; full 83-site class remains UNKNOWN; no extrapolation from toy nonexistence, no Eye fit.|UNCLEAR / UNKNOWN; [FAMDIV](FAMDIV_20261106.md), [kill table](../results/famdiv_1145_20261106/KILL_TABLE1145.json).|
+|1 /1145-LZ|LZ phrase compression followed by unspecified invertible encryption/framing; BARELY_TOUCHED.|6 complete reduced instances; full 83-site class remains UNKNOWN; no extrapolation from toy nonexistence, no Eye fit.|UNCLEAR / UNKNOWN; [FAMDIV](FAMDIV_20261106.md), [kill table](../results/famdiv_1145_20261106/KILL_TABLE1145.json).|
+|1 /1145-OTP83|One-time additive pads on F83, independent packet positions; BARELY_TOUCHED.|6 complete reduced instances; pilot 0/4>=98%, null 4/4 SAT; Eye+4 nulls SAT; exact random SAT 1; no readable text.|UNCLEAR /ADMITTED; [FAMDIV](FAMDIV_20261106.md), [kill table](../results/famdiv_1145_20261106/KILL_TABLE1145.json).|
+|1 /1145-FEISTEL83|Invertible format-preserving Feistel / block permutation on 83-ary blocks; BARELY_TOUCHED.|6 complete reduced instances; full 83-site class remains UNKNOWN; no extrapolation from toy nonexistence, no Eye fit.|UNCLEAR / UNKNOWN; [FAMDIV](FAMDIV_20261106.md), [kill table](../results/famdiv_1145_20261106/KILL_TABLE1145.json).|
+|1 /1145-CA_STREAM|Cellular-automaton generated additive stream; BARELY_TOUCHED.|6 complete reduced instances; full 83-site class remains UNKNOWN; no extrapolation from toy nonexistence, no Eye fit.|UNCLEAR / UNKNOWN; [FAMDIV](FAMDIV_20261106.md), [kill table](../results/famdiv_1145_20261106/KILL_TABLE1145.json).|
+|1 /1145-ARITHMETIC|Arithmetic/range coding before an unspecified invertible encryption; BARELY_TOUCHED.|6 complete reduced instances; full 83-site class remains UNKNOWN; no extrapolation from toy nonexistence, no Eye fit.|UNCLEAR / UNKNOWN; [FAMDIV](FAMDIV_20261106.md), [kill table](../results/famdiv_1145_20261106/KILL_TABLE1145.json).|
+|1 /1145-ADFGVX|Unpacked ADFGX/ADFGVX coordinate letters plus transposition; BARELY_TOUCHED.|6 complete reduced instances; output alphabet<=6 cannot contain 83 labels.|NOTHING / REFUTED; [FAMDIV](FAMDIV_20261106.md), [kill table](../results/famdiv_1145_20261106/KILL_TABLE1145.json).|
+
+<!-- END_STEP1145 -->
