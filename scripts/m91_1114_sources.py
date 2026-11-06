@@ -41,5 +41,12 @@ def model():
  return _READ
 defs(ROOT/'scripts/m74g_1014_v3.py',{'features','independent_features'},globals())
 def strict_null(parent,seed):
+ hits=independent_detect(parent)
+ fixed=[set(range(max(fork(min(i,j),max(i,j)) for j in range(9) if i!=j)+1)) for i in range(9)]
+ for b in [0,1]:fixed[b].update(range(49))
+ for h in hits:
+  for b,t in [(h['i'],h['s']),(h['j'],h['u'])]:fixed[b].update(range(max(0,t-1),min(len(parent[b]),t+h['n']+1)))
+ locked=[dict(body=b,clocks=[t,t+1],glyph=a) for b,row in enumerate(parent) for t,(a,c) in enumerate(zip(row,row[1:])) if a==c and {t,t+1}<=fixed[b]]
+ if locked:raise ValueError(json.dumps(dict(status='NULL_LAW_INFEASIBLE',seed=seed,locked_double_witnesses=locked,proof='The unchanged1084law locks both cells literally but also requires no adjacent equal glyphs. Both requirements cannot hold. No source/key/seed redraw.')))
  ns=dict(globals());defs(ROOT/'scripts/m86_1084_nulls.py',{'make_null'},ns)
  return ns['make_null'](None,parent,seed,truth=None)
