@@ -5,10 +5,9 @@ FACTS=['83_LABELS_AND_0_82_TRIGRAM_RANGE','NO_ADJACENT_DOUBLES','OFFSET_ISOMORPH
 
 def metrics(ct):
  # Literal1054detector on actual emitted lengths, not an assumed source clock.
- lib=G/'metrics125.dylib'
+ lib=G/'screen_metrics.dylib'
  if not lib.exists():
-  from fd3_1150_nulls import prepare
-  prepare()
+  subprocess.run(['clang++','-O2','-std=c++17','-dynamiclib',str(ROOT/'scripts/fd3_1150_screen_metrics.cpp'),'-o',str(lib)],check=True)
  def arr(xs):return (ctypes.c_int*len(xs))(*xs)
  out=(ctypes.c_int*(8+len(COPIES)))();fn=ctypes.CDLL(str(lib)).cy_metrics;fn.argtypes=[ctypes.c_void_p]*3+[ctypes.c_int,ctypes.c_void_p]
  assert fn(arr(flat(ct)),arr(list(map(len,ct))),arr(sum(map(list,COPIES),[])),len(COPIES),out)==0
