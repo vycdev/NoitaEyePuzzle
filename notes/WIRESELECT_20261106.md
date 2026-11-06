@@ -64,7 +64,7 @@ WIRELOOP: **PASS, 3/4**, 0 null failures.
 
 SCRIM: **PASS, 4/4**, 0 null failures.
 
-WIRELOOP case 3 hit the 120 second cap after emitting 11,343 classes. The partial set was never ranked; its zero in the recovery table means no chosen plaintext, not a measured zero-letter match. It counts as the fourth gate failure and remains UNRESOLVED.
+WIRELOOP case 3 hit the 120 second cap after emitting 11,343 classes. The partial set was never ranked; its zero in the recovery table means no chosen plaintext, not a measured zero-letter match. It is the one gate failure and remains UNRESOLVED.
 
 SELECT_FREEZE1093 preceded every fresh plant. All four inputs and nulls were committed and pushed before solving each recipe; all eight outputs and selections were committed and pushed before a separate grading process opened answers. RECOUNT1093 verifies distinct input/output/grade commits and their ancestor order. This is procedural separation by one executor, with no independent-human or operating-system isolation claim.
 
