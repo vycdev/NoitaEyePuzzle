@@ -1,6 +1,7 @@
 """Reserved public prose and the1119 joined-prose source, parity specialized."""
 from cn1134_common import *
 import ctypes
+import numpy as np
 import xml.etree.ElementTree as ET
 BOUNDS=[0,2,5,9,20,24,28,32,36,49]
 def qualify():
