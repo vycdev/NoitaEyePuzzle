@@ -62,7 +62,14 @@ def import_once():
     forms={}
     for key,serialized in [('compact',json.dumps(packet,separators=(',',':'))),('default',json.dumps(packet)),('pretty',json.dumps(packet,sort_keys=True,indent=2)+'\n')]:
         forms[key]=hashlib.sha256(serialized.encode()).hexdigest()
+    forms['933_packet_object']=hashlib.sha256((json.dumps(dict(ciphertext=packet),sort_keys=True,indent=2,allow_nan=False)+'\n').encode()).hexdigest()
     assert contract['expected_framed_sha256'] in forms.values(),forms
+    from rg1146_source import structure,lcp
+    tree,_,mask=structure()
+    assert len(set(sum(packet,[])))==83
+    assert not any(a==b for row in packet for a,b in zip(row,row[1:]))
+    assert all(lcp(packet[i],packet[j])==f for i,j,f in tree)
+    assert [a==b for a,b in zip(packet[0][:49],packet[1][:49])]==mask
     dump(BULK/'eye/packet.json',packet)
     nulls=[]
     for seed in contract['strict_eye_null_seeds']:
