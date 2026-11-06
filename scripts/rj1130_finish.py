@@ -41,18 +41,18 @@ def replay():
         check_affine('STABLE_EXTRACT',[j,1,0],plain,cy,f'rejoin_planted_{j}')
     for m in ACTIVE:
         for c in range(4):
-            p=read(G/f'answers/control_{m}_{c}.json');q=plant(m,c,1130100000+c);assert p==q
+            p=read(G/f'answers/control_{m}_{c}.json');q=plant(m,c,1130100000+c);assert p==json.loads(json.dumps(q))
             check_affine(m,p['key'],p['plaintext'],p['ciphertext'],f'plant_{c}')
             o=read(G/f'outputs/control_{m}_{c}.json')
             for j,w in enumerate(o['witnesses']):check_affine(m,w['key'],w['text'],p['ciphertext'],f'consumer_{c}_{j}')
-            old=read(G/f'inputs/control_null_{m}_{c}.json');nc,prov=strict_null(p['ciphertext'],1130150000+c);assert nc==old['ciphertext']and prov==old['provenance'];nulls+=1
+            old=read(G/f'inputs/control_null_{m}_{c}.json');nc,prov=strict_null(p['ciphertext'],1130150000+c);assert nc==old['ciphertext']and json.loads(json.dumps(prov))==old['provenance'];nulls+=1
         # Every reported reduced affine key/text.
         d=ACTIVE.index(m);rng=random.Random(1130110000+d);pt=[[rng.randrange(2)for _ in range(7)],[rng.randrange(2)for _ in range(8)]];ct=encode(m,[d%4,2,1],pt,5,2)
         for j,w in enumerate(read(G/f'outputs/affine_reduced_{m}.json')['witnesses']):check_affine(m,w['key'],w['text'],ct,f'affine_reduced_{j}',5,2)
     # Reuse the already imported packet, with no raw-file access.
     ct=read(G/'inputs/EYE_INPUT.json')['ciphertext'];assert sha(G/'inputs/EYE_INPUT.json')==PACKET_SHA
     for c in range(4):
-        old=read(G/f'inputs/EYE_NULL_{c}.json');nc,prov=strict_null(ct,1130300000+c);assert nc==old['ciphertext']and prov==old['provenance'];nulls+=1
+        old=read(G/f'inputs/EYE_NULL_{c}.json');nc,prov=strict_null(ct,1130300000+c);assert nc==old['ciphertext']and json.loads(json.dumps(prov))==old['provenance'];nulls+=1
     for row in read(R/'KILLING_CORES1130.json')['rows']:
         assert row['status']=='DELETION_MINIMAL'and row['minimality_checked']
         for w in row['deletion_witnesses']:
@@ -62,11 +62,11 @@ def replay():
     chosen=read(R/'PILOT_FREEZE1130.json')['selected']
     for m in chosen:
         for c in range(2):
-            p=read(G/f'answers/free_pilot_{m}_{c}.json');q=plant(m,c,1130200000+100*MODELS.index(m)+c,free=True);assert p==q
+            p=read(G/f'answers/free_pilot_{m}_{c}.json');q=plant(m,c,1130200000+100*MODELS.index(m)+c,free=True);assert p==json.loads(json.dumps(q))
             assert literal_free_encode(m,p['key']['mechanical'],p['key']['naming'],p['plaintext'])==p['ciphertext'];keys+=1;chars+=sum(map(len,p['plaintext']))
             for w in read(G/f'outputs/free_pilot_{m}_{c}.json')['witnesses']:
                 pt=literal_free(m,w['mechanical'],w['naming'],p['ciphertext']);assert literal_free_encode(m,w['mechanical'],w['naming'],pt)==p['ciphertext'];keys+=1;chars+=sum(map(len,pt))
-            old=read(G/f'inputs/free_pilot_null_{m}_{c}.json');nc,prov=strict_null(p['ciphertext'],1130250000+100*MODELS.index(m)+c);assert nc==old['ciphertext']and prov==old['provenance'];nulls+=1
+            old=read(G/f'inputs/free_pilot_null_{m}_{c}.json');nc,prov=strict_null(p['ciphertext'],1130250000+100*MODELS.index(m)+c);assert nc==old['ciphertext']and all(prov['checks'].values());write(G/f'outputs/replayed_free_pilot_null_{m}_{c}.provenance.json',dict(provenance=prov,original_call_ciphertext_equal=True,qualification='The original runner retained the exact ciphertext input but replaced the pre-call provenance object. This sidecar reconstructs provenance from the frozen parent and seed; it is not represented as a byte replay of missing metadata.'));nulls+=1
     for i in range(6):
         m=chosen[0];rng=random.Random(1130120000+i);nm=list(range(5));rng.shuffle(nm);k=i%4;pt=[[rng.randrange(2)for _ in range(6+i%3)],[rng.randrange(2)for _ in range(5+i%2)]];base=encode(m,[k,1,0],pt,5,2);cy=[[nm[g]for g in r]for r in base]
         for prefix in ['free_reduced','free_Eye_presentation_reduced']:
@@ -77,7 +77,7 @@ def replay():
                 assert [[w['naming'][origin]for origin in row]for row in origins]==cy
                 keys+=1;chars+=sum(map(len,plain))
     write(R/'REENCRYPTION1130.json',dict(status='PASS',reported_key_records=keys,characters=chars,records=records,physical_method='Independently invert every pull to a PUSH of each glyph position. Core deletion witnesses check every retained observation at original clocks. No raw Eye re-import.'))
-    write(R/'SEED_REPLAY1130.json',dict(status='PASS',affine_plants=44,free_plants=2*len(chosen),strict_nulls=nulls,all_json_equal=True,seeds='Exact frozen seeds and original reserved prose; no source, key or seed redraw.',rejoin_masks=44,Eye_raw_reads=1,regeneration='python scripts/rj1130_regenerate.py --synthetic-only'))
+    write(R/'SEED_REPLAY1130.json',dict(status='PASS',affine_plants=44,free_plants=2*len(chosen),strict_nulls=nulls,all_original_input_packets_equal=True,null_provenance_equal=48,free_pilot_null_provenance_reconstructed=2,seeds='Exact frozen seeds and original reserved prose; no source, key or seed redraw.',rejoin_masks=44,Eye_raw_reads=1,regeneration='python scripts/rj1130_regenerate.py --synthetic-only'))
     # Inherited and local pin preservation: no raw packet or forbidden paths.
     pins=read(R/'PINS1130.json');changed=[r for r in pins['files']if sha(ROOT/r['path'])!=r['sha256']];assert not changed
     owner=(ROOT/'AGENTS.md').read_text().split('# Superseded:')[0];assert hashlib.sha256(owner.encode()).hexdigest()==pins['owner_rule_sha256']
@@ -119,7 +119,7 @@ The two unknown uniform-naming plants and two strict pilot nulls each had a600s 
 
 No operator meets the OPEN-plus-most-nulls-DEAD condition, so Stage5's fresh98%plus-proven-equivalence gate and any fitted Eye language decode are not triggered. A27v3 received no affine Eye text because the legal sets are empty. The owner rule remains unchanged; no new cipher SIGNAL or Tier2promotion.
 
-Closeout independently physically re-encrypts**{rr['reported_key_records']}reported key records/{rr['characters']}characters**, replays all46full-size planted inputs and50strict nulls from the exact frozen seeds, and preserves historical source pins. [REENCRYPTION1130](../results/rejoin93_1130_20261106/REENCRYPTION1130.json), [SEED_REPLAY1130](../results/rejoin93_1130_20261106/SEED_REPLAY1130.json), [GENERATED_MANIFEST1130](../results/rejoin93_1130_20261106/GENERATED_MANIFEST1130.json). Bulk packets, answers, proof traces and binaries remain ignored under generated/rj1130. All task/temp/cache writes are repository-local. No private fixture, historical answer, prohibited output, other-clone write, game/Steam/login/save access, contact/external research post, other-process intervention, global installation or system/power changes.
+Closeout independently physically re-encrypts**{rr['reported_key_records']}reported key records/{rr['characters']}characters**, replays all46full-size planted inputs and50strict nulls from the exact frozen seeds, and preserves historical source pins. [REENCRYPTION1130](../results/rejoin93_1130_20261106/REENCRYPTION1130.json), [SEED_REPLAY1130](../results/rejoin93_1130_20261106/SEED_REPLAY1130.json), [GENERATED_MANIFEST1130](../results/rejoin93_1130_20261106/GENERATED_MANIFEST1130.json). Bulk packets, answers, proof traces and binaries remain ignored under generated/rj1130. The two free-pilot-null provenance objects were replaced by the runner's ciphertext-only input; exact call ciphertexts replay, and seed-derived provenance is reconstructed in sidecars rather than claimed as a replay of absent metadata. All task/temp/cache writes are repository-local. No private fixture, historical answer, prohibited output, other-clone write, game/Steam/login/save access, contact/external research post, other-process intervention, global installation or system/power changes.
 
 NEXT: Build a direct SAT transition circuit for the seven-action STABLE_EXTRACT deck and validate unknown-naming recovery on fresh synthetic packets before any further Eye run.
 '''
