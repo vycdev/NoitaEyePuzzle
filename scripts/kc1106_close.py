@@ -19,6 +19,12 @@ def main():
         checks.append(pin(ROOT/p))
     for p in read(R/'PINS1106.json')['files']:assert sha(ROOT/p['path'])==p['sha256']
     write(R/'FROZEN_SOURCE_CHECK1106.json',dict(status='PASS',preplant_commit=first,files=checks,all_initial_pins_unchanged=True,scope='Closeout check against the actual pushed preplant source commit; no post-answer solver or source-law changes.'))
+    inventory=read(G/'freshness_1106_inventory.json');protected=[]
+    for row in inventory['files']:
+        p=row['path'];assert not any(v in p.lower() for v in ['tolerant','m69_queue_1082','joint_long','longjob','long_job','long-job','jl964','lj1050'])
+        if re.search(r'(?<!\d)(1104|1105)(?!\d)',p):
+            assert re.fullmatch(r'RESERVATIONS\d+\.json',Path(p).name);protected.append(dict(path=p,lane=row['lane'],sha256=row['sha256']))
+    write(R/'SAFE_METADATA_CHECK1106.json',dict(status='PASS',observations=len(inventory['files']),protected_steps_reservations_only=protected,private_fixture_or_scientific_content_read=False,ledger_handoffs='Final delivered payloads are separately authorized and recorded in LEDGER_FOLD1106.'))
     from kc1106_stage0 import fold
     subprocess.run(['git','-c','pack.threads=1','fetch','origin','main'],check=True)
     folded=fold()
@@ -38,7 +44,9 @@ def main():
     matrix=['|Public action set|Actions|Plants SAT /2|Nulls UNSAT /4|Unknown calls|Pilot verdict|Eye verdict|','|---|---:|---:|---:|---:|---|---|']
     for r in powers:
         name=r['recipe']+('/H27' if r['recipe']=='TOPDECK' else '')
-        matrix.append(f"|{name}|{r['K']}|{r['plants_SAT']}|{r['nulls_UNSAT']}|{r['UNKNOWN']}|{r['verdict']}|NOT RUN: power failed|")
+        pricewall=r['UNKNOWN']>len(r['calls'])/2
+        verdict=r['verdict']+('; PRICE_WALL on executed calls' if pricewall and r['verdict']!='PRICE_WALL' else '')
+        matrix.append(f"|{name}|{r['K']}|{r['plants_SAT']}|{r['nulls_UNSAT']}|{r['UNKNOWN']}|{verdict}|NOT RUN: power failed|")
     summary=[
         'We tested five deck designs in which each letter secretly chooses one of a few public shuffles.',
         'The exact checker passed exhaustive small examples and full-length structural controls.',
