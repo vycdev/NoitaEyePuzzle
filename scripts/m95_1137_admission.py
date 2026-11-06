@@ -101,21 +101,22 @@ def bridge_witness(model,k,n=83,A=27):
     # SAT witness search only. Its absence gives CAPPED, not UNSAT. The
     # quotient includes every history component the round2rule actually uses.
     if model not in ROUND2:return dict(status='CAPPED',reason='Complete49-clock two-trajectory solver not yet completed within bridge kernel domain; no exclusion.')
-    prefix=[0]*24;_,tr=encode(model,[k,1,0],[prefix],n,A,99,True);entry=tr[0][-1]
-    groups=collections.defaultdict(list);tested=0;winner=None
-    for head in itertools.product(range(A),repeat=3):
-        word=(*head,0,1);s=entry;out=[]
-        for t,a in enumerate(word,24):
-            p,z=emit(model,k,s,a,t,0,n,A);out.append(p);s=advance(model,k,s,a,p,z,p,t,0,n,A)
-        signature=(s[0],s[1],s[2],min(4,s[11]) if model=='RUN_EDGE' else 0)
-        for other,cy in groups[signature]:
-            if all(x!=y for x,y in zip(out[:4],cy[:4])) and out[4]==cy[4]:winner=(list(other),list(word));break
-        tested+=1
-        if winner:break
-        groups[signature].append((word,out))
-    if winner is None:return dict(status='CAPPED',tested=tested,reason='No witness in fixed27^3subdomain; arbitrary49-clock sources not excluded.')
-    pair=[]
-    for branch in range(2):pair.append(prefix+winner[branch]+[0]*3+winner[branch]+[0]*12)
+    pair=[[0]*24,[0]*24];tested=0
+    for start,continuation in [(24,3),(32,12)]:
+        _,tr=encode(model,[k,1,0],[pair[0]],n,A,99,True);entry=tr[0][-1]
+        groups=collections.defaultdict(list);winner=None
+        for head in itertools.product(range(A),repeat=3):
+            word=(*head,0,1);s=entry;out=[]
+            for t,a in enumerate(word,start):
+                p,z=emit(model,k,s,a,t,0,n,A);out.append(p);s=advance(model,k,s,a,p,z,p,t,0,n,A)
+            signature=(s[0],s[1],s[2],min(4,s[11]) if model=='RUN_EDGE' else 0)
+            for other,cy in groups[signature]:
+                if all(x!=y for x,y in zip(out[:4],cy[:4])) and out[4]==cy[4]:winner=(list(other),list(word));break
+            tested+=1
+            if winner:break
+            groups[signature].append((word,out))
+        if winner is None:return dict(status='CAPPED',tested=tested,reason='No witness in fixed27^3subdomain; arbitrary49-clock sources not excluded.')
+        for branch in range(2):pair[branch]+=winner[branch]+[0]*continuation
     cy=literal(model,[k,1,0],pair,n,A,99)
     assert len(pair[0])==49 and [x==y for x,y in zip(*cy)]==MASK
     assert encode(model,[k,1,0],pair,n,A,99)==cy
