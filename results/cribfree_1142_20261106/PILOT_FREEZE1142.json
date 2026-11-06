@@ -1,0 +1,144 @@
+{
+  "Eye_reads": 0,
+  "adapter": {
+    "bytes": 2037,
+    "path": "scripts/cx1142_engine.py",
+    "sha256": "9fd0e812695d1db6451f9fcfc14e9a6d03271ee0b4fd6729d078ac956b62e6e2"
+  },
+  "binary": {
+    "bytes": 60632,
+    "path": "generated/cx1142/native",
+    "sha256": "4e6c009913e9cb772f6060ded9337d9b354af268224fabf16673e4e755990cf3"
+  },
+  "budget": {
+    "max_outputs": 64,
+    "nodes": 200000,
+    "seconds": 20
+  },
+  "decoder": {
+    "bytes": 9004,
+    "path": "scripts/cx1142_native.cpp",
+    "sha256": "f628b53276a196be76061cf31ecba3374559e1658e0fb975bf8d1fabbe04df21"
+  },
+  "inventory": {
+    "bytes": 599120,
+    "path": "results/cribfree_1142_20261106/DETERMINISM1142.json",
+    "sha256": "0df43fcd9e68d69fcbdc26c5d6085488c1424f22a8a50101af7cefee626a4293"
+  },
+  "kind": "software power",
+  "menu": {
+    "bytes": 1632,
+    "path": "results/cribfree_1142_20261106/MENUS1142.json",
+    "sha256": "43a3338ae08a39c5a2daa986573576a271f3f87e9daf7483422cb4c862179ed1"
+  },
+  "models": "Alternating STABLE_EXTRACT and first committed admitted1135DECK, k=case%4 forM93,0forDECK.",
+  "null_law": {
+    "bytes": 3219,
+    "path": "scripts/m86_1084_nulls.py",
+    "sha256": "cd3fa5cb7ce350dd3a94ab058f8c28f8cc2afa3a0b9f2bcea17dbc5edd78aa58"
+  },
+  "null_seeds": [
+    1142150000,
+    1142150001,
+    1142150002,
+    1142150003
+  ],
+  "owner_rule": "# Owner decision: recovery gate amended to 98% plus proven equivalence (October 27, 2026)\n\nAfter notes/RING_PLAINTEXT_IDENTIFIABILITY_20261027.md showed that ring-type near-class ciphers\nadmit thousands of ciphertext-equivalent plaintexts differing in 1-17 of 1,027 characters (so exact\nplaintext is unrecoverable in principle), the owner, asked directly by the orchestrator (Claude),\nchose \"98% + provably equivalent\". This replaces the exact-plaintext gate below. A fitted\nunknown-key recovery method passes when, in at least 3 of 4 fresh planted cases within a frozen\nbudget: at least 98% of plaintext characters are recovered correctly; every remaining difference\nfrom the planted text is certified to lie in the model's ciphertext-equivalence class (the\nalternative re-encrypts to exactly the same ciphertext under a legal key); the recovered key\nre-encrypts every message exactly; and matched null controls produce no readable text. Freeze the\nmodel, framing, solver, budget, inputs, nulls and success rule before generating the planted cases;\nseal outputs before revealing answers. Passing authorizes one actual-input run on the eyes under\nthe same frozen settings. Models whose plaintext is unique still need exact recovery to count the\nequivalence class as trivial. All other rules, including the standing owner authorization, apply.\n\n",
+  "plant_seeds": [
+    1142100000,
+    1142100001,
+    1142100002,
+    1142100003
+  ],
+  "rungs": [
+    52,
+    151
+  ],
+  "runtime": [
+    {
+      "bytes": 3984,
+      "path": "scripts/cx1142_common.py",
+      "sha256": "9b31142a1a6748f4785aaeec9901e19da33b0eca2d958d0903ed917807736eac"
+    },
+    {
+      "bytes": 6069,
+      "path": "scripts/cx1142_models.py",
+      "sha256": "d852c5038029bbc35cef05df2112803253146e391c61052581bdbfa8d7a62705"
+    },
+    {
+      "bytes": 2037,
+      "path": "scripts/cx1142_engine.py",
+      "sha256": "9fd0e812695d1db6451f9fcfc14e9a6d03271ee0b4fd6729d078ac956b62e6e2"
+    },
+    {
+      "bytes": 4404,
+      "path": "scripts/cx1142_sources.py",
+      "sha256": "c3db635c70b2ad82827ad2a7b932ddccb706ede0e9ee19af74d77823be84c1bb"
+    },
+    {
+      "bytes": 470,
+      "path": "scripts/cx1142_language.py",
+      "sha256": "bca5dcc85da5b6d2ec8241a340f059ddbcb0184595f96ac0334d61453aa5a73d"
+    },
+    {
+      "bytes": 8281,
+      "path": "scripts/cx1142_pilot.py",
+      "sha256": "b3313d0875af517e8700fb8a08a8924f7b949d821534c4fd90735d3b3baf1e97"
+    },
+    {
+      "bytes": 6596,
+      "path": "scripts/m93_1126_models.py",
+      "sha256": "2186dd9b87ffdce2c53bd8eae7774b7e4ec283d5dc2813cb25382faaabe9368c"
+    },
+    {
+      "bytes": 12397,
+      "path": "scripts/cy1135_grammar.py",
+      "sha256": "7e57f811acba03ec32bde2bc55e1ee127954c355c6c32643bec016b2ee4ac1da"
+    },
+    {
+      "bytes": 6208,
+      "path": "scripts/m95_1137_models.py",
+      "sha256": "3c9b6d33e770b00e0fd2001d3911c9c9982254f24b6fcb1e8a60d765da6f857c"
+    },
+    {
+      "bytes": 7026,
+      "path": "scripts/m94_1131_models.py",
+      "sha256": "9818585a8f86f5f675e5a23742a7c32c0d064fe1fb5597ee16eb572beb0dcdbb"
+    },
+    {
+      "bytes": 3598,
+      "path": "scripts/m94_1131_round2_models.py",
+      "sha256": "b46f1c69f63599f079cfc1cd1d84cb0294e7bb44c3c935d485b9be679d434827"
+    },
+    {
+      "bytes": 2938,
+      "path": "scripts/cf1132_language.py",
+      "sha256": "a14b0ee54afbc1a34ded3daeb7d0119f09dc0f36ee5fc6d9f70df10e45fa0aa4"
+    },
+    {
+      "bytes": 4550,
+      "path": "scripts/m74g_1014_v3.py",
+      "sha256": "04cc3e5a984e9a794178cfe67ced0d935f789912bf209a266d413e88de7b9696"
+    }
+  ],
+  "scorer": {
+    "bytes": 1210,
+    "path": "results/free_select_1076_20261105/SCORER1076.json",
+    "sha256": "6531fce12d1eb0ef323441152926eb4666627eef6041a27fb0027bacf34e0bbd"
+  },
+  "selection": "Among the first64native DFS completions select highest pinnedSELECTOR1076score; deterministic plaintext/key tie-break. CAPPED outputs are recorded but receive no recovery credit. Selections seal and push before answer files are graded.",
+  "selector": {
+    "bytes": 4169,
+    "path": "results/free_select_1076_20261105/SELECTOR1076.json",
+    "sha256": "0e7a8b82e3df12d0aff5aab86c7a477668f16acef64ff9bf0e4f2857d333cb56"
+  },
+  "source_law": "First four fresh qualified reserved English prose books for power; next four for gate. Exact frozen real-menu headers (seeded index) plus sampled verbatim A27 prose tails;10000source-only framing/no-double draws perbody; no output-based selection. Uniform naming drawn once after source.",
+  "source_rule": {
+    "bytes": 4404,
+    "path": "scripts/cx1142_sources.py",
+    "sha256": "c3db635c70b2ad82827ad2a7b932ddccb706ede0e9ee19af74d77823be84c1bb"
+  },
+  "status": "FROZEN_BEFORE_GENERATION",
+  "success": "Every true crib legal; at least3/4>=98%correct with every residual certified by exact fullciphertext reencryption under a legal naming; recovered key reencryption allmessages; >=99%wrongcribs EMPTY and all four matchednull fulldecoder calls EMPTY at151. Models with unique plaintext require exact recovery. A null passing A27v3fails readable criterion regardless of crib legality. Capped/incomplete outputs fail.",
+  "wrong_cribs": "First512frozen decoy entries, no output selection, all four plants, bothrungs."
+}
