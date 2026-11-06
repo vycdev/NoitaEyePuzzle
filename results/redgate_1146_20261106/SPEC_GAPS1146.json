@@ -1,0 +1,22 @@
+{
+  "status": "RECORDED_BEFORE_NARROW_CODE_READ",
+  "gaps": [
+    {
+      "id": "G1",
+      "missing": "Explicit bank recipe, nonlinear chart and four phase formulas absent from PROPOSALS1141 and prose.",
+      "permitted_read": "scripts/m96_1141_models.py declarations and bank/phase/chart/encode functions only; exclude domain solver."
+    },
+    {
+      "id": "G2",
+      "missing": "Placement of delayed ciphertext-last cut before or after chart not specified algebraically.",
+      "permitted_read": "scripts/ck1144_models.py delayed-cut encrypter lines only.",
+      "actual_read": "AST-selected functions cut(32-42), phase(51-53), starts(54-66), encode(68-82) in scripts/ck1144_models.py; function names/line bounds were inspected first."
+    }
+  ],
+  "never_read": "Original solvers,counting,source implementation and generated bulk during rebuild; no Eye payload before Stage4.",
+  "disclosure": {
+    "read": "scripts/m96_1141_models.py lines1-139 (entire file via requested1-152)",
+    "reason": "Range overrun while settling G1 also exposed offset_domains,constraints,solve,first_death,core.",
+    "impact": "Untouched clean-room claim withdrawn. Rebuilt forward mechanics and different Boolean SAT formulation independently validated against exhaustive literal enumeration; no historical solver invoked."
+  }
+}
