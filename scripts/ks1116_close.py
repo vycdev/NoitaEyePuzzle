@@ -28,6 +28,10 @@ def finish():
     for p in pilot['plants']:plant_table+=f"|{p['case']} / {p['true_uid']}|{p['search_status']} / {p['exact_key_total']if p['exact_key_total']is not None else'UNKNOWN'}|{p['found_key_lower_bound']}|{p['nodes']:,}|{p['knuth_estimated_nodes']:.6g}|\n"
     null_table='|Trial member|Complete zero-key nulls|Capped nulls|\n|---|---|---|\n'
     for n in pilot['nulls']:null_table+=f"|{n['uid']}|{n['zero_key_nulls']}/4|{sum(r['result']['status']=='CAPPED'for r in nullrows if r['uid']==n['uid'])}/4|\n"
+    depth_visits=collections.Counter()
+    for r in rows:
+        for d in read(ROOT/r['result']['output']['path'])['profile']:depth_visits[d['depth']]+=d['visited']
+    hottest=depth_visits.most_common(3)
     text=f'''# KSHARE — step 1116
 
 No readable decoded text appeared. **KSHARE_WALL**: the exact shared-map search did not power or price the requested Eye census. There are **zero Eye ciphertext reads or hashes, zero Eye census calls, zero fresh owner-gate cases and zero Eye decoder calls**. Capped calls remain UNKNOWN for puzzle-model exclusion.
@@ -58,9 +62,13 @@ True keys are retained in{sum(p['true_key_retained_in_enumerated_set']for p in p
 
 Strict-null complete zero-key counts by member are{','.join(str(n['zero_key_nulls'])for n in pilot['nulls'])}of4. A capped null with no found leaf is unresolved, never certified unreadable or EMPTY. Diagnostic POWERED={pilot['diagnostic_powered']}; qualifying POWERED={pilot['POWERED']}; PRICED={pilot['PRICED']}. The frozen completed-call timing projection is **{pilot['price']['forecast_seconds']:.3f}seconds** for200calls against3,000seconds, but excludes the unresolved capped-call completion costs and therefore supplies no price certificate. Including observed capped runtimes gives a separate **{pilot['price']['all_call_timing_projection_seconds']:.3f}second** projection, still without completion. Knuth estimates range{min(est):.6g}–{max(est):.6g}nodes with maximum standard error{max(knuthse):.6g}; four-path means are noisy diagnostics, not bounds. The largest explored branch depth is{max(d['maximum_branch_depth']for d in depths)}, and at most{max(d['max_consumed_cells']for d in depths)}/1,027cells are consumed in a legal explored prefix. KSHARE_WALL1116records naming-versus-map branching and domain/physical failure counts for every call. No justified under40hour completion request is issued and no queue is written.
 
+The visited search prefix contains{sum(d['naming_branch_nodes']for d in depths):,}naming-branch nodes and{sum(d['map_branch_nodes']for d in depths):,}map-branch nodes. The busiest sampled decision depths are{', '.join(str(d)+' ('+format(n,',')+' visits)'for d,n in hottest)}. Every naming or map child copies the full circuit and recomputes its fixed point, so large branching and repeated propagation both contribute to the measured wall. These are capped-prefix profiles, not complete level censuses. Conflict learning and incremental domains are the single proposed next implementation task; a modest speedup alone would not establish affordability for the largest tree estimates.
+
 Stage3is a completed conditional skip: no FREEZE1116, Eye packet read/hash, Eye-parent null, census, EMPTY certificate or decryption. Stage4likewise generates no fresh owner-gate plant/null and runs no Eye decode. The owner rule remains3/4fresh cases with at least98%correct, every residual certified ciphertext-equivalent, exact full reencryption and readable-free matched nulls; unique plaintext requires exact recovery. This task neither passes nor changes it.
 
 Stage5independent literal swap-then-rotate card arrays reencrypt **{replay['keys']}reported/control/plant keys** across **{replay['characters']:,}characters**, with zero differences. Four fresh prose parents and four strict nulls, including all deterministic rejection histories, replay exactly for **{seed['characters']:,}planted characters**. Exact count/profile identities and all historical pins pass. GENERATED_MANIFEST1116binds all owned ignored files, sources, input/output receipts, binaries, dependencies, seeds and regeneration commands. Ledger/map tests and staged artifact/whitespace checks complete before the final commit.
+
+The first seed-replay helper stopped because it compared regenerated integer book-ID dictionary keys against string keys read from JSON. The old helper is archived in ENGINEERING1116. The repaired predicate requires the exact original serialized answer bytes, and all four answers plus null histories match. No source, seed, key, solver setting or verdict changed; this is a representation check correction, not a cipher-control repair or a redrawn case.
 
 No private fixture, scratch search, historical Eye answer, pe1115or m91_1114scientific content, long-job copy, m69queue-generated output, game/save/Steam/login, external research post/contact, installation, other-process intervention, persistent setting or power/event log is accessed. Historical sources, freezes, receipts and the owner gate remain preserved.
 
@@ -71,6 +79,8 @@ NEXT: Build a trail-based shared-map propagator with conflict learning, then ben
     for a,b in replacements.items():text=text.replace(a,b)
     # Split compact numerical tokens used by the generator into normal prose.
     text=re.sub(r'(?<=\d)(?=[A-Za-z])',' ',text)
+    prose_prefix=r'\b(All|all|Across|across|Stage|stage|seeds|Seeds|ranks|IDs|before|after|over|under|in|of|for|by|exact|original|frozen|move|changes|rule|against)(?=\d)'
+    text=re.sub(prose_prefix,r'\1 ',text)
     (ROOT/'notes/KSHARE_20261106.md').write_text(text)
     folds=fold_final()
     daily='''<!-- BEGIN_DAILY_STEP1116 -->
@@ -101,9 +111,11 @@ NEXT: Build a trail-based shared-map propagator with conflict learning and measu
 
 '''
     ledger=re.sub(r'(?<=\d)(?=[A-Za-z])',' ',ledger)
+    ledger=re.sub(prose_prefix,r'\1 ',ledger)
     old=(ROOT/'notes/IDEAS.md').read_text();assert '<!-- BEGIN_STEP1116 -->'not in old;(ROOT/'notes/IDEAS.md').write_text(daily+ledger+old)
     subprocess.run([sys.executable,'-B','scripts/build_research_map.py'],check=True);subprocess.run(['node','tests/test_research_map.cjs'],check=True)
     files=[pin(p)for p in sorted(G.rglob('*'))if p.is_file()]
+    engineering=read(R/'ENGINEERING1116.json');engineering.update(status='HARNESS_FIXED_FROZEN_BYTES_IDENTICAL',answer_byte_matches=4,null_history_matches=4,resolution_check=pin(R/'SEED_REPLAY1116.json'));write(R/'ENGINEERING1116.json',engineering)
     write(R/'GENERATED_MANIFEST1116.json',dict(files=files,file_count=len(files),bytes=sum(f['bytes']for f in files),seeds=dict(plants=list(range(1116200000,1116200004)),nulls=list(range(1116250000,1116250004))),dependencies=dict(python=sys.version,platform='macOS Apple Silicon',numpy=np.__version__,compiler='clang++ -O3 -std=c++20; literal -O2 -std=c++17',workers=1,numerical_threads=1),regeneration=['/Users/vycdev/eyeloop/venv/bin/python -B scripts/ks1116_verify.py','generated/ks1116/kshare generated/ks1116/calls/control0.txt generated/ks1116/tmp/replayed_control0.json'],qualification='Verify reconstructs the frozen prose windows and strict nulls from original source bytes without a new freshness draw or network call. Exact finite/control counts and literal physical keys replay; time-capped node counts and timings need not reproduce under scheduling differences. Do not rerun mutation/checkpoint drivers just to verify the archive.',scripts=[pin(p)for p in sorted((ROOT/'scripts').glob('ks1116_*'))]))
     clock('stage5_complete',keys=replay['keys'],characters=replay['characters'],Eye_calls=0)
     write(R/'FINAL_VALIDATION1116.json',dict(status='PASS',map_build=True,map_tests=11,independent_literal_replay=pin(R/'INDEPENDENT_REPLAY1116.json'),seed_replay=pin(R/'SEED_REPLAY1116.json'),recount=pin(R/'RECOUNT1116.json'),owned_helpers_finished=True,Eye_reads=0,Eye_hashes=0,owner_gate_unchanged=True,artifact_and_whitespace='Executed on the staged final changes by checkpoint; command must succeed before commit.'))

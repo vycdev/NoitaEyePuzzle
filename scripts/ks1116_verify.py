@@ -43,7 +43,11 @@ def verify():
         for k in ['raw','normalized']:assert sha(ROOT/q[k]['path'])==q[k]['sha256']
     seeds=[]
     for case,packet in enumerate(seal['cases']):
-        clock('stage5_seed_replay_before',case=case);original=read(ROOT/packet['answer']['path']);rebuild=natural_pool(original['model'],original['seed'],books);rebuild['member_uid']=original['member_uid'];rebuild['catalogue_rank']=original['catalogue_rank'];assert rebuild==original
+        clock('stage5_seed_replay_before',case=case);original=read(ROOT/packet['answer']['path']);rebuild=natural_pool(original['model'],original['seed'],books);rebuild['member_uid']=original['member_uid'];rebuild['catalogue_rank']=original['catalogue_rank']
+        # JSON objects stringify book-ID keys. Compare the exact frozen bytes,
+        # including their original serialization order, instead of Python types.
+        serialized=(json.dumps(rebuild,indent=2,sort_keys=True)+'\n').encode()
+        assert serialized==(ROOT/packet['answer']['path']).read_bytes(),'Regenerated planted answer bytes differ'
         parent=read(ROOT/packet['packet']['path'])['ciphertext'];assert parent==rebuild['ciphertext'];null,cert=strict_null(parent,1116250000+case);old=read(ROOT/seal['nulls'][case]['packet']['path']);assert null==old['ciphertext']and json.dumps(cert,sort_keys=True)==json.dumps(old['certificate'],sort_keys=True)
         seeds.append(dict(case=case,plant_seed=original['seed'],null_seed=1116250000+case,plant_exact=True,null_exact=True,rejection_history_exact=True,characters=sum(L),null_changes=cert['changes']))
     write(R/'SEED_REPLAY1116.json',dict(status='PASS',rows=seeds,source_hashes_exact=True,plants=4,nulls=4,characters=4*sum(L),new_draws=0))

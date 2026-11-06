@@ -1,3 +1,28 @@
+<!-- BEGIN_DAILY_STEP1116 -->
+## Daily summary — November 6, 2026, step 1116
+
+We built an exact search that forces every message to use the same secret letter map and starting deck.
+All small exhaustive comparisons, supplied-key tests and deliberately impossible examples passed.
+Fresh continuous prose plants and carefully scrambled controls exposed a search tree that did not meet the required recovery and cost conditions.
+No readable decoded text appeared, and the real messages stayed closed because the pilot did not qualify.
+The next useful task is to reduce repeated propagation work and learn from conflicts before testing this search again on synthetic messages.
+<!-- END_DAILY_STEP1116 -->
+
+<!-- BEGIN_STEP1116 -->
+## Step 1116 — Exact shared-letter-map puzzle-key search
+
+|Date / Tier 1 / ID|Hypothesis, expected observation and test|Result and numerical scope|
+|---|---|---|
+|2026-11-06 / Tier 1 / 1116-CONTROL|A shared map, naming and physical multi-body search must preserve exactly every tiny legal key.|PASS: 12 all-map/all-naming exhaustive sets, four full supplied-key plants, four independently proved faults including a different-body-map witness; 12 original unshared adapter comparisons plus16 new-lookahead map-unshared mutant comparisons; zero repairs. [Report](KSHARE_20261106.md).|
+|2026-11-06 / Tier 1 / 1116-SOURCE|Use full continuous natural-prose windows with exact resets and strict nulls.|15 fresh accessible-metadata-audited prose texts; preplant source-pool/start amendments preserved. Four exact 36 fork/no-double parents; 0/4 historical49 mask matches, diagnostic only and zero gate credit. Null changes 790/791/776/763.|
+|2026-11-06 / Tier 1 / 1116-POWER|Eight spread catalogue members on four hidden-member plants and four strict1084 nulls; seal64 outputs before answers.|UNCLEAR / KSHARE_WALL: 16 complete, 48 capped, 749,125 nodes; true-member returned-key retention 0/4. POWERED false; capped zero-leaf outputs remain UNKNOWN.|
+|2026-11-06 / Tier 1 / 1116-PRICE|A complete40 member Eye+four-null census must fit50 minutes on one worker.|PRICED false: completed-only timing 3580.262 s/200 calls excludes unresolved costs; all-call timing 9003.213 s still lacks completion. Knuth estimates 1–1.73259 e+25 nodes are noisy diagnostics, not bounds; no justified under 40 h request.|
+|2026-11-06 / Tier 1 / 1116-EYE-GATE|Only powered/priced qualified settings may read the Eye packet, then a fresh owner gate may release one decode.|Conditional stages closed: zero FREEZE1116, Eye reads/hashes/census/parent-null/decoder calls, zero gate plants/nulls; no readable text or model exclusion. Owner98%plus certified-equivalence rule unchanged.|
+|2026-11-06 / Tier 1 / 1116-REPLAY|Every emitted key must physically reencrypt, and source/null seeds and exact totals must reproduce.|PASS: 136 literal keys / 9,694 characters; four prose parents / four strict nulls and histories replay, 4,108 planted characters. Exact integer multiplicities, profile identities and historical pins preserved.|
+
+NEXT: Build a trail-based shared-map propagator with conflict learning and measure complete synthetic key counts on continuous prose.
+<!-- END_STEP1116 -->
+
 <!-- BEGIN_DAILY_STEP1110 -->
 ## Daily summary — November 6, 2026, step 1110
 
@@ -25042,3 +25067,15 @@ All18copy-disrupting transport nulls have0passages; all18recipes admitF/F2and th
 Input-scope qualification is unavailable: the opening filename-only inventory exceeded the exact-path rule; protected contents were not opened. Full report and receipts: [MARATHON91](../MARATHON91_20261106.md), [POWER1114](../../results/marathon91_1114_20261106/POWER1114.json), [SEMANTIC_CONTROLS1114](../../results/marathon91_1114_20261106/SEMANTIC_CONTROLS1114.json).
 
 NEXT: Freeze and run a fresh owner gate for CUBIC_JUMP's whole-ciphertext decoder without passage equations, using new reserved prose and strict nulls.
+
+
+# Step 1115 lane 2 Tier 1 handoff
+
+PASSEQ passed exact conditional-model controls but failed recovery because detected ciphertext isomorphisms do not guarantee identical source letters. The 168-call pilot supplies no Eye access or member exclusion; all 341 LETTER_TICK members remain unresolved, and no readable solver text appeared.
+
+| Tier | Idea | Scope and result | Evidence |
+|---|---|---|---|
+| 1 | new1739 PASSEQ passage-equation inversion | 12 reduced / 4 full / 4 fault controls pass; four natural-text plants and four strict nulls under 21 members each; PASSEQ_WALL; 0/4 true-key recovery. 132/234 detector spans have false source-copy premises. No unrestricted family death or readable output. | notes/PASSEQ_20261106.md; results/passeq_1115_20261106/PILOT1115.json; PREMISE_ANATOMY1115.json |
+| 1 | PASSEQ soundness boundary | Position 49 uses per-position charts; reset clocks remain separate; exhaustive small sets match. Ciphertext isomorphism alone cannot justify source/tick equality. | results/passeq_1115_20261106/SOUNDNESS1115.md; CONTROLS1115.json; VALIDATION1115.json |
+
+NEXT: Develop optional passage-core hypotheses that preserve planted LETTER_TICK witnesses, then rerun a fresh ciphertext-only power/null pilot before any Eye access.
