@@ -1,0 +1,90 @@
+{
+  "bytes": 2549614494,
+  "files": 10688,
+  "owned_root": "generated/ph1102",
+  "parts": [
+    {
+      "bytes": 161778,
+      "path": "results/phasefork_1102_20261106/GENERATED_MANIFEST1102_PART00.json",
+      "sha256": "62af9414781e742a0c7604b1038ad671a50e73456999cb7b2f285d3de1c2b169"
+    },
+    {
+      "bytes": 161648,
+      "path": "results/phasefork_1102_20261106/GENERATED_MANIFEST1102_PART01.json",
+      "sha256": "30ca75f88c9d26ecadfb7c9754ece3a09a2fed7464c64afa0fafdfdc0462febb"
+    },
+    {
+      "bytes": 162128,
+      "path": "results/phasefork_1102_20261106/GENERATED_MANIFEST1102_PART02.json",
+      "sha256": "aa0dd63626fcd9f21f371ff72412678a123285be9e8cd4d5d6cb9be2f2e7f311"
+    },
+    {
+      "bytes": 161814,
+      "path": "results/phasefork_1102_20261106/GENERATED_MANIFEST1102_PART03.json",
+      "sha256": "764270673b412bf616e6842c4396d6b32f877c373e00c78f4d1e120d5dc23338"
+    },
+    {
+      "bytes": 158326,
+      "path": "results/phasefork_1102_20261106/GENERATED_MANIFEST1102_PART04.json",
+      "sha256": "44a9e1c11c1b962f9c75541f4064eeebd42192ad9e5b81bbeeaea0b3c8f27ffb"
+    },
+    {
+      "bytes": 155131,
+      "path": "results/phasefork_1102_20261106/GENERATED_MANIFEST1102_PART05.json",
+      "sha256": "8ac384330e1e62ad0c78a0541bb0bf7d436c2b9409759ca72f8db70a1e6bb545"
+    },
+    {
+      "bytes": 155132,
+      "path": "results/phasefork_1102_20261106/GENERATED_MANIFEST1102_PART06.json",
+      "sha256": "4820b4b7c5353338863643c6145a4a054134164b76568bca968236fcd898ff16"
+    },
+    {
+      "bytes": 155131,
+      "path": "results/phasefork_1102_20261106/GENERATED_MANIFEST1102_PART07.json",
+      "sha256": "18d0b3622f6a5692eac76529774b1b9a03dc2464f8a95496ecab3d700fcaad73"
+    },
+    {
+      "bytes": 154435,
+      "path": "results/phasefork_1102_20261106/GENERATED_MANIFEST1102_PART08.json",
+      "sha256": "7aa4c2a40f4bb990894e37889f0631325ef4eb86834b133dc45e8aef39ed8f3d"
+    },
+    {
+      "bytes": 155135,
+      "path": "results/phasefork_1102_20261106/GENERATED_MANIFEST1102_PART09.json",
+      "sha256": "68fc029ff8384d206d9af2734d3b1848c0899e5016045760d82a7c06aeca32ef"
+    },
+    {
+      "bytes": 155131,
+      "path": "results/phasefork_1102_20261106/GENERATED_MANIFEST1102_PART10.json",
+      "sha256": "0daa3656161d34bd9ae5574aa70cc75e81cefe0ca1f378ec7681ac68e097ed39"
+    },
+    {
+      "bytes": 155130,
+      "path": "results/phasefork_1102_20261106/GENERATED_MANIFEST1102_PART11.json",
+      "sha256": "b345eae571d4e11ab9edda97f48176549ecfcdc818120be82ebdcfb5fb9a7cea"
+    },
+    {
+      "bytes": 154698,
+      "path": "results/phasefork_1102_20261106/GENERATED_MANIFEST1102_PART12.json",
+      "sha256": "d4ef05a45de93d10107ec45931650c5f445625cbba984e2d302d9153d4aee7c9"
+    },
+    {
+      "bytes": 55479,
+      "path": "results/phasefork_1102_20261106/GENERATED_MANIFEST1102_PART13.json",
+      "sha256": "e54607a58180b84520f0db59daeed0016bd99a56fddd40a7ed4b2de713bdc426"
+    }
+  ],
+  "qualification": "Stages have one-shot access guards and historical committed metadata. Commands document dependency order; do not overwrite frozen results or rerun Eye searches. DependenciesPython3.12,numpy,clang++,git,z3onlyforF2existencewitness. All seeds in compact protocols; bulk ignored locally.",
+  "raw_source_downloads": 0,
+  "regenerate": [
+    "/Users/vycdev/eyeloop/venv/bin/python -B scripts/ph1102_stage0.py",
+    "/Users/vycdev/eyeloop/venv/bin/python -B scripts/ph1102_selector.py",
+    "/Users/vycdev/eyeloop/venv/bin/python -B scripts/ph1102_catalogue.py",
+    "/Users/vycdev/eyeloop/venv/bin/python -B scripts/ph1102_resume.py",
+    "/Users/vycdev/eyeloop/venv/bin/python -B scripts/ph1102_seal.py",
+    "/Users/vycdev/eyeloop/venv/bin/python -B scripts/ph1102_unary.py",
+    "/Users/vycdev/eyeloop/venv/bin/python -B scripts/ph1102_verify.py",
+    "/Users/vycdev/eyeloop/venv/bin/python -B scripts/ph1102_theory.py",
+    "/Users/vycdev/eyeloop/venv/bin/python -B scripts/ph1102_finish.py"
+  ]
+}

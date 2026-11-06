@@ -1,3 +1,28 @@
+<!-- BEGIN_DAILY_STEP1102 -->
+## Daily summary — November 6, 2026, step 1102
+
+We tested two ways to change each message's public clock after its shared beginning.
+Synthetic checks admitted 5,316 settings, but none could encode the real messages or any of four scrambled controls.
+One repeated symbol sixty positions apart explains every failure in this frozen catalogue.
+Independent checks verified the rule tables, symbol constraints, planted examples and scrambled-control seeds.
+No readable Eye text appeared, and the next task is to test banks whose larger gaps sit closer together.
+<!-- END_DAILY_STEP1102 -->
+
+<!-- BEGIN_STEP1102 -->
+## Step 1102 — Fork-respecting phases and early boundary-fixing charts
+
+|Date / Tier 1 / ID|Hypothesis and exact test|Verdict and numerical scope|
+|---|---|---|
+|2026-11-06 / Tier 1 / 1102-PHASE|Seven gated banks, all nine binary per-body phases after their required forks; 1054 invariants, exact F admission, then 1085 transport on two fixed exposed plants.|NOTHING for the frozen catalogue: 3,584 candidates, 3,538 retained; 18 invariant failures, 28 F failures; Eye open 0/3,538 and every strict null 0/3,538. No naming run. [Report](PHASEFORK_20261106.md).|
+|2026-11-06 / Tier 1 / 1102-EARLY-SWAP|Same seven banks, eight independent optional early transpositions outside each switch bank, followed by the fixed late chart; same ordered synthetic screens.|NOTHING for the frozen catalogue: 1,792 candidates, 1,778 retained; 14 F failures. Eye open 0/1,778; each strict null 0/1,778. Early changes admit F but not F2. [Catalogue](../results/phasefork_1102_20261106/CATALOGUE1102.json).|
+|2026-11-06 / Tier 1 / 1102-PRICE|Price complete member-hidden naming censuses plus unchanged SELECTOR1076 on two exposed plants per family; caps remain unresolved.|UNCLEAR for recovery: phase unions 1 and 36 classes, complete; swap first 17,088 complete, second 22,560 partial classes with 2 time caps including true member. No fresh owner gate credit; partial union not ranked. All 10,632 cached unary dictionaries match census output. [Prices](../results/phasefork_1102_20261106/PRICE_PILOT1102.json).|
+|2026-11-06 / Tier 1 / 1102-F2|Extract deletion-minimal cores for every dead Eye member and seek one fact covering at least 90%; certify the bank difference algebra independently.|NOTHING for all 5,316 members: E3[66]=E3[126]=1, lag 60, kills 100%. Fixed post-fork phase and static chart preserve the disjoint banks. All four strict nulls also have zero open members; F counts 52/33/45/41 versus Eye 37, legality only. [Theory](../results/phasefork_1102_20261106/F2_THEORY1102.json).|
+|2026-11-06 / Tier 1 / 1102-REPLAY|Independent literal rule reconstruction, domain/matching recount, planted seed replay and strict-null seed replay.|PASS: 5,316 tables; 26,580 Eye/null dictionaries; 5,316 cores and 10,632 removal witnesses; 39,685 canonical exposed witnesses re-encrypt. Twenty reduced cases, four full-size controls and four null seeds replay. [Recount](../results/phasefork_1102_20261106/RECOUNT1102.json).|
+|2026-11-06 / Tier 1 / 1102-NEXT-BANK|Move the two four-site gaps closer: a 23-site arc, complementary to 60, needs seven gaps containing both long gaps.|UNCLEAR / IDEA ONLY: 162/351 existing bank geometries admit lag60; 189 forbid it. No new natural plants, model pilot, gate or Eye call on the 162. A separate synthetic public schedule certifies F and F2 can coexist. [Theory](../results/phasefork_1102_20261106/F2_THEORY1102.json).|
+
+NEXT: Freeze a small phase/chart catalogue using 1094 banks whose two four-site gaps have cyclic index distance 1–6, and screen both F and F2 before any Eye access.
+<!-- END_STEP1102 -->
+
 <!-- BEGIN_DAILY_STEP1100 -->
 ## Daily summary — November 6, 2026, step 1100
 

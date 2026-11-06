@@ -1,6 +1,7 @@
 """Independent scalar recount, deterministic seed replay and preservation."""
 from ph1102_common import *
 from ph1102_independent import physical,brute
+from ph1102_stream import header,witnesses as stream_witnesses
 # Pure checker and independent matching counter; no production model/census import.
 defs(ROOT/'scripts/m87_1091_recount.py',{'replay_witness','independent_count'},globals())
 def candidate(m,ct,T):
@@ -39,7 +40,7 @@ def recount():
  for p in pilot['cases']:
   c=screen['exposed'][p['case']];true=next(e['member'] for e in members if e['member']['name']==p['true_member']);tt=physical(true,c['plaintext']);pilot_cts[p['family'],p['case']]=[[c['naming'][tt[b][t][a]] for t,a in enumerate(row)] for b,row in enumerate(c['plaintext'])]
   for r in read(ROOT/p['result']['member_calls']['path']):calls[r['member']['name']].append((p,r))
- witness_chars=0;witnesses=0;domains=0;core_count=0;removals=0;matched=0;table_count=0;open_counts=collections.Counter()
+ witness_chars=0;witnesses=0;domains=0;core_count=0;removals=0;matched=0;table_count=0;open_counts=collections.Counter();raw_emitted_classes=0
  for j,ent in enumerate(members):
   m=ent['member'];T=physical(m,[[0]*n for n in L]);assert hashlib.sha256(canon(T).encode()).hexdigest()==ent['table_sha256'];table_count+=1
   assert all(not set(a)&set(b) for body in T for a,b in zip(body,body[1:]))
@@ -54,13 +55,19 @@ def recount():
   for p,r in calls[m['name']]:
    if 'output' not in r:continue
    # Pilot ciphertext regenerated only from exposed synthetic source + member.
-   ct=pilot_cts[p['family'],p['case']];o=read(ROOT/r['output']['path']);ds=candidate(m,ct,T);assert {str(y):sorted(v) for y,v in ds.items()}==o['initial_domains']
-   for w in o['witnesses']:witness_chars+=replay_witness(m,ct,w,T);witnesses+=1
+   ct=pilot_cts[p['family'],p['case']];o=header(ROOT/r['output']['path']);raw_emitted_classes+=o['classes'];ds=candidate(m,ct,T);assert {str(y):sorted(v) for y,v in ds.items()}==o['initial_domains']
    count=independent_count(m,ct,T,cap=5) if all(ds.values()) else dict(status='EXACT',classes=0)
    if r['status']=='COMPLETE' and count['status']=='EXACT':assert count['classes']==o['classes'];matched+=1
   if j%256==0:print('RECOUNT',j,len(members),flush=True)
+ @lru_cache(maxsize=32)
+ def union_table(m_json):return physical(json.loads(m_json),[[0]*n for n in L])
+ for p in pilot['cases']:
+  ct=pilot_cts[p['family'],p['case']];count=0
+  for w in stream_witnesses(ROOT/p['result']['union']['path']):
+   m=w['member'];T=union_table(canon(m));witness_chars+=replay_witness(m,ct,w,T);witnesses+=1;count+=1
+  assert count==p['result']['legal_classes'];print('UNION_REPLAY',p['family'],p['case'],count,flush=True)
  if packets:assert all(open_counts[r['packet']]==r['open'] for r in ur['results'])
- write(R/'RECOUNT1102.json',dict(status='PASS',candidate_rows=len(screen['rows']),candidate_counts=dict(counts),complete_tables=table_count,Eye_null_domain_dictionaries=domains,open_counts=dict(open_counts),deletion_minimal_cores=core_count,scalar_removal_witnesses=removals,pilot_witnesses=witnesses,pilot_reencrypted_characters=witness_chars,pilot_independent_matching_counts=matched,production_decoder_not_imported=True,Eye_naming_searches=0))
+ write(R/'RECOUNT1102.json',dict(status='PASS',candidate_rows=len(screen['rows']),candidate_counts=dict(counts),complete_tables=table_count,Eye_null_domain_dictionaries=domains,open_counts=dict(open_counts),deletion_minimal_cores=core_count,scalar_removal_witnesses=removals,pilot_canonical_union_witnesses=witnesses,pilot_raw_member_emitted_classes=raw_emitted_classes,pilot_reencrypted_characters=witness_chars,pilot_independent_matching_counts=matched,production_decoder_not_imported=True,Eye_naming_searches=0))
  clock('stage5_recount_complete',tables=table_count,domains=domains,cores=core_count,witnesses=witnesses)
 
 def preserve():
@@ -76,6 +83,6 @@ def manifest():
  parts=[]
  for i in range(0,len(files),800):
   q=R/f'GENERATED_MANIFEST1102_PART{i//800:02d}.json';write(q,dict(files=files[i:i+800]));parts.append(pin(q))
- write(R/'GENERATED_MANIFEST1102.json',dict(parts=parts,files=len(files),bytes=sum(p['bytes'] for p in files),owned_root=str(G.relative_to(ROOT)),regenerate=['python -B scripts/ph1102_stage0.py','python -B scripts/ph1102_selector.py','python -B scripts/ph1102_catalogue.py','python -B scripts/ph1102_unary.py','python -B scripts/ph1102_verify.py'],qualification='Stages have one-shot access guards and historical committed metadata. Commands document dependency order; do not overwrite frozen results or rerun Eye searches. DependenciesPython3.12,numpy,clang++,git,z3onlyforF2existencewitness. All seeds in compact protocols; bulk ignored locally.',raw_source_downloads=0 if not (G/'books').exists() else len(list((G/'books').glob('PG*.raw.txt')))))
+ write(R/'GENERATED_MANIFEST1102.json',dict(parts=parts,files=len(files),bytes=sum(p['bytes'] for p in files),owned_root=str(G.relative_to(ROOT)),regenerate=['/Users/vycdev/eyeloop/venv/bin/python -B scripts/ph1102_stage0.py','/Users/vycdev/eyeloop/venv/bin/python -B scripts/ph1102_selector.py','/Users/vycdev/eyeloop/venv/bin/python -B scripts/ph1102_catalogue.py','/Users/vycdev/eyeloop/venv/bin/python -B scripts/ph1102_resume.py','/Users/vycdev/eyeloop/venv/bin/python -B scripts/ph1102_seal.py','/Users/vycdev/eyeloop/venv/bin/python -B scripts/ph1102_unary.py','/Users/vycdev/eyeloop/venv/bin/python -B scripts/ph1102_verify.py','/Users/vycdev/eyeloop/venv/bin/python -B scripts/ph1102_theory.py','/Users/vycdev/eyeloop/venv/bin/python -B scripts/ph1102_finish.py'],qualification='Stages have one-shot access guards and historical committed metadata. Commands document dependency order; do not overwrite frozen results or rerun Eye searches. DependenciesPython3.12,numpy,clang++,git,z3onlyforF2existencewitness. All seeds in compact protocols; bulk ignored locally.',raw_source_downloads=0 if not (G/'books').exists() else len(list((G/'books').glob('PG*.raw.txt')))))
 if __name__=='__main__':
  replay();recount();preserve();manifest()
