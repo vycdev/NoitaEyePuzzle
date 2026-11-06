@@ -1,0 +1,185 @@
+{
+  "A27_v3_sha256": "cc6867808a675554dfbcc516044727363b94fe4041ea63567a3fab7da863dd69",
+  "admitted": [
+    "CUBIC",
+    "SEPTIC",
+    "RECIPROCAL",
+    "POWER_LADDER",
+    "RECIPROCAL_SHIFT",
+    "BITREVERSE",
+    "TERNARY_REVERSE",
+    "FARO",
+    "QUADRATIC_SORT",
+    "GRAY",
+    "CUBIC_JUMP",
+    "POWER_LADDER_JUMP",
+    "BITREVERSE_JUMP",
+    "QUADRATIC_SORT_JUMP",
+    "CUBIC_SORT_JUMP",
+    "GRAY_JUMP"
+  ],
+  "files": [
+    {
+      "bytes": 4186,
+      "path": "scripts/m91_1114_models.py",
+      "sha256": "4b37486a210151f944ff81bd5833b736761f58f7588475275a7d53d0635242cc"
+    },
+    {
+      "bytes": 8682,
+      "path": "scripts/m91_1114_census.cpp",
+      "sha256": "7f58fcc462c30a915ce34f949dff9e9d58e983a4985b4a3c9a627acb33c93b60"
+    },
+    {
+      "bytes": 5794,
+      "path": "scripts/m91_1114_isoinv.py",
+      "sha256": "e2d86e548b5d6615d005cc47663a3e70cbbea8f5f08e9810b5e43cb9abb37af4"
+    },
+    {
+      "bytes": 4123,
+      "path": "scripts/m91_1114_sources.py",
+      "sha256": "76c4d7921e15d1d17c12ea0ab2e5d263bb057fd18975a14fa1e64ad68b02e973"
+    },
+    {
+      "bytes": 3219,
+      "path": "scripts/m86_1084_nulls.py",
+      "sha256": "cd3fa5cb7ce350dd3a94ab058f8c28f8cc2afa3a0b9f2bcea17dbc5edd78aa58"
+    },
+    {
+      "bytes": 4484,
+      "path": "scripts/m85_1079_nulls.py",
+      "sha256": "d73f8c5e33e5f07de01bc148321befd4864cdf31b9f5d69cdc8130cf9c07b3bf"
+    },
+    {
+      "bytes": 1812,
+      "path": "scripts/m86_1084_source.py",
+      "sha256": "8b02b7559150679d334b23024d12b67beca74b4201f4047a875b54be8efae764"
+    },
+    {
+      "bytes": 13639,
+      "path": "scripts/rt1065_controls.py",
+      "sha256": "63de191542f64c42f9c5c5ab8ad00cf77e329b47cf584f4ce069fcff85e21241"
+    },
+    {
+      "bytes": 2698,
+      "path": "scripts/c1k1_eye_frame933.py",
+      "sha256": "3d1409fa35964c3317c9ccd1ca314f438b6d0436f590154db4a6b80e060bfea0"
+    },
+    {
+      "bytes": 4327,
+      "path": "scripts/fs1076_selector.py",
+      "sha256": "1ae7019e8d24994fd9a5343d449efe89ebeab8bed2330de8b5e27ee9a547d4aa"
+    },
+    {
+      "bytes": 2150,
+      "path": "scripts/fs1076_readability.py",
+      "sha256": "00d66307eba842b27849dad85e87804375ab30a263c45361f31f7f29c3dabaec"
+    },
+    {
+      "bytes": 4550,
+      "path": "scripts/m74g_1014_v3.py",
+      "sha256": "04cc3e5a984e9a794178cfe67ced0d935f789912bf209a266d413e88de7b9696"
+    },
+    {
+      "bytes": 4169,
+      "path": "results/free_select_1076_20261105/SELECTOR1076.json",
+      "sha256": "0e7a8b82e3df12d0aff5aab86c7a477668f16acef64ff9bf0e4f2857d333cb56"
+    },
+    {
+      "bytes": 1210,
+      "path": "results/free_select_1076_20261105/SCORER1076.json",
+      "sha256": "6531fce12d1eb0ef323441152926eb4666627eef6041a27fb0027bacf34e0bbd"
+    },
+    {
+      "bytes": 138336,
+      "path": "results/marathon91_1114_20261106/PROPOSALS1114.json",
+      "sha256": "95f594e5dd074eba915bbe8138308a0822138410b6c926ef4a441c64b9d023c2"
+    },
+    {
+      "bytes": 2326,
+      "path": "results/marathon91_1114_20261106/ADAPTER_REPAIR1114.json",
+      "sha256": "b500d817ce8ace200004c446eb1d42b58111c6067a1e581897c873d3216463d6"
+    },
+    {
+      "bytes": 26953,
+      "path": "results/marathon91_1114_20261106/PILOT1114.json",
+      "sha256": "64fe5e6b1d5c0c09bf3f7df5d34a9b8fe14fcf6a0c88306da39aafa8030a81ba"
+    },
+    {
+      "bytes": 38543,
+      "path": "results/marathon91_1114_20261106/POWER1114.json",
+      "sha256": "9d6ef021636f8068e43a4d0872569503933bdba9c36dc711927e2b3899ff538d"
+    }
+  ],
+  "framed_packet_sha256": "92163ee334b3dc0d2becc9c2cf2c6b6261235b475ce31744ffa7c3132d64d94f",
+  "hard_limit_seconds": 12600,
+  "max_workers": 1,
+  "owned": [
+    "scripts/m91w1117_*",
+    "generated/m91w1117/",
+    "results/m91whole_1117_20261106/",
+    "notes/M91WHOLE_20261106.md",
+    "notes/pending/step1117_IDEAS_ROWS.md"
+  ],
+  "owner_rule": "# Owner decision: recovery gate amended to 98% plus proven equivalence (October 27, 2026)\n\nAfter notes/RING_PLAINTEXT_IDENTIFIABILITY_20261027.md showed that ring-type near-class ciphers\nadmit thousands of ciphertext-equivalent plaintexts differing in 1-17 of 1,027 characters (so exact\nplaintext is unrecoverable in principle), the owner, asked directly by the orchestrator (Claude),\nchose \"98% + provably equivalent\". This replaces the exact-plaintext gate below. A fitted\nunknown-key recovery method passes when, in at least 3 of 4 fresh planted cases within a frozen\nbudget: at least 98% of plaintext characters are recovered correctly; every remaining difference\nfrom the planted text is certified to lie in the model's ciphertext-equivalence class (the\nalternative re-encrypts to exactly the same ciphertext under a legal key); the recovered key\nre-encrypts every message exactly; and matched null controls produce no readable text. Freeze the\nmodel, framing, solver, budget, inputs, nulls and success rule before generating the planted cases;\nseal outputs before revealing answers. Passing authorizes one actual-input run on the eyes under\nthe same frozen settings. Models whose plaintext is unique still need exact recovery to count the\nequivalence class as trivial. All other rules, including the standing owner authorization, apply.\n\n",
+  "owner_rule_sha256": "3057ecfdfd2ef54a85611f1ff2595ef0d7c22d7540e40ec2be8d1c5d196d7984",
+  "packet_access": "Metadata pins only; no Eye payload read/hash before pushed FREEZE1117. 933/959framing.",
+  "prior_pilots": [
+    "CUBIC_JUMP",
+    "BITREVERSE_JUMP",
+    "GRAY_JUMP"
+  ],
+  "prohibited_namespaces": [
+    "joint_long",
+    "jl964",
+    "longjob",
+    "long_job",
+    "long-job",
+    "lj1050",
+    "1045",
+    "1050",
+    "tt1015",
+    "tolerant",
+    "cl_census_anneal_1035",
+    "sp1083",
+    "starprop",
+    "jq1082",
+    "queue_run",
+    "m69_queue",
+    "er1087",
+    "embed_rebuild",
+    "jp1088",
+    "joint_passage",
+    "lb1097",
+    "latentbank_1097",
+    "ls1101",
+    "kc1106",
+    "kclass",
+    "lt1105",
+    "lettertick",
+    "kt1110",
+    "nt1113",
+    "nametree",
+    "ktier",
+    "tt1111",
+    "pe1115",
+    "ks1116",
+    "1115",
+    "1116",
+    "1066",
+    "/generated/",
+    "/raw/",
+    "/truth/",
+    "/answers/"
+  ],
+  "selector_table_sha256": "5d1340fbcfc43f6406136809f4f3dd4edbe33a2b9d649a3ba95ffe1dfb55426a",
+  "stage_deadlines": [
+    900,
+    3600,
+    6300,
+    8700,
+    11100,
+    12600
+  ],
+  "start_utc": "2026-11-06T09:26:13+00:00",
+  "threads": 1
+}
