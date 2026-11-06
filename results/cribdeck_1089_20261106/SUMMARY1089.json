@@ -1,0 +1,491 @@
+{
+  "elapsed_seconds": 8942.364067,
+  "eye": {
+    "calls": 23790,
+    "capped": 0,
+    "decoy": 2379,
+    "empty": 23790,
+    "legal": 0,
+    "legal_class_counts_are_lower_bounds": true,
+    "null": 19032,
+    "readable": 0,
+    "real": 2379,
+    "recipes": [
+      {
+        "Lstar": [
+          24,
+          24,
+          24,
+          5,
+          9,
+          5,
+          20,
+          20,
+          20
+        ],
+        "calls": 8290,
+        "charged_seconds": 2084.3457178229874,
+        "details": {
+          "bytes": 1409,
+          "path": "results/cribdeck_1089_20261106/EYE_TOPDECK1089.json",
+          "sha256": "044a5c367648f79b1928d87d13f25768937917d1a0b568926d774ac623c01135"
+        },
+        "menus": {
+          "decoy": 5520,
+          "frozen_prefix_each": 829,
+          "real": 5520
+        },
+        "recipe": "TOPDECK",
+        "stop": "FROZEN_PREFIX_COMPLETE",
+        "summary": {
+          "decoy": {
+            "calls": 829,
+            "capped": 0,
+            "empty": 829,
+            "legal": 0
+          },
+          "null": {
+            "calls": 6632,
+            "capped": 0,
+            "empty": 6632,
+            "legal": 0
+          },
+          "real": {
+            "calls": 829,
+            "capped": 0,
+            "empty": 829,
+            "legal": 0
+          }
+        },
+        "worker_seconds": 2177.8518548749853
+      },
+      {
+        "Lstar": [
+          2,
+          2,
+          2,
+          5,
+          9,
+          5,
+          9,
+          9,
+          9
+        ],
+        "calls": 110,
+        "charged_seconds": 25.071137702820124,
+        "details": {
+          "bytes": 1383,
+          "path": "results/cribdeck_1089_20261106/EYE_PORT101089.json",
+          "sha256": "91e74ecac3e30ec9ef4b45023418b9c63ad0311c7aa022c8e785209b510caddc"
+        },
+        "menus": {
+          "decoy": 11,
+          "frozen_prefix_each": 11,
+          "real": 11
+        },
+        "recipe": "PORT10",
+        "stop": "FROZEN_PREFIX_COMPLETE",
+        "summary": {
+          "decoy": {
+            "calls": 11,
+            "capped": 0,
+            "empty": 11,
+            "legal": 0
+          },
+          "null": {
+            "calls": 88,
+            "capped": 0,
+            "empty": 88,
+            "legal": 0
+          },
+          "real": {
+            "calls": 11,
+            "capped": 0,
+            "empty": 11,
+            "legal": 0
+          }
+        },
+        "worker_seconds": 25.904031582991593
+      },
+      {
+        "Lstar": [
+          24,
+          24,
+          24,
+          5,
+          9,
+          5,
+          20,
+          20,
+          20
+        ],
+        "calls": 8460,
+        "charged_seconds": 2123.2934202288743,
+        "details": {
+          "bytes": 1405,
+          "path": "results/cribdeck_1089_20261106/EYE_BANK21089.json",
+          "sha256": "ca65e713bd50855a843f0e8df40d7a44ad835e3f48ce470b589bfb8babcd66f7"
+        },
+        "menus": {
+          "decoy": 5520,
+          "frozen_prefix_each": 846,
+          "real": 5520
+        },
+        "recipe": "BANK2",
+        "stop": "FROZEN_PREFIX_COMPLETE",
+        "summary": {
+          "decoy": {
+            "calls": 846,
+            "capped": 0,
+            "empty": 846,
+            "legal": 0
+          },
+          "null": {
+            "calls": 6768,
+            "capped": 0,
+            "empty": 6768,
+            "legal": 0
+          },
+          "real": {
+            "calls": 846,
+            "capped": 0,
+            "empty": 846,
+            "legal": 0
+          }
+        },
+        "worker_seconds": 2220.4947905419976
+      },
+      {
+        "Lstar": [
+          24,
+          24,
+          24,
+          5,
+          9,
+          5,
+          20,
+          20,
+          20
+        ],
+        "calls": 6930,
+        "charged_seconds": 1772.7723696254543,
+        "details": {
+          "bytes": 1401,
+          "path": "results/cribdeck_1089_20261106/EYE_H271089.json",
+          "sha256": "68e8c9405be6917552fb4dab90265e021da3c55c83ec3d74dff92494ad97e602"
+        },
+        "menus": {
+          "decoy": 5520,
+          "frozen_prefix_each": 693,
+          "real": 5520
+        },
+        "recipe": "H27",
+        "stop": "FROZEN_PREFIX_COMPLETE",
+        "summary": {
+          "decoy": {
+            "calls": 693,
+            "capped": 0,
+            "empty": 693,
+            "legal": 0
+          },
+          "null": {
+            "calls": 5544,
+            "capped": 0,
+            "empty": 5544,
+            "legal": 0
+          },
+          "real": {
+            "calls": 693,
+            "capped": 0,
+            "empty": 693,
+            "legal": 0
+          }
+        },
+        "worker_seconds": 1838.0092655000044
+      }
+    ],
+    "verdict": "FROZEN_PREFIX_NO_LEGAL_WITNESS"
+  },
+  "next_task": "Build and validate an exact opening-only feasibility filter for the unsubmitted frozen crib menus.",
+  "pending": {
+    "bytes": 2615,
+    "path": "notes/pending/step1089_IDEAS_ROWS.md",
+    "sha256": "f624764a5731e1f2ae1c43e7a4c4f2a154f40e3e26a3c4283056a978e8075801"
+  },
+  "recipes": [
+    {
+      "Lstar": [
+        24,
+        24,
+        24,
+        5,
+        9,
+        5,
+        20,
+        20,
+        20
+      ],
+      "eye_calls": 0,
+      "gate": {
+        "bytes": 32362,
+        "path": "results/cribdeck_1089_20261106/TOPDECK_freshgate0_GRADE1089.json",
+        "sha256": "bb1730a126ad77d275a2e3ab301fe47b9ee158921cff5d52e32fa3950b73bcc6"
+      },
+      "gate_null_empty": 8,
+      "gate_phase": "freshgate",
+      "gate_successes": 4,
+      "gated": true,
+      "pilots": [
+        {
+          "grade": {
+            "bytes": 17100,
+            "path": "results/cribdeck_1089_20261106/TOPDECK_pilot0_GRADE1089.json",
+            "sha256": "7d8462f2ef80f0405081fae9b5f0de747fef742b7a573daa510c28dfacc84a42"
+          },
+          "rung": 0,
+          "successes": 3
+        },
+        {
+          "grade": {
+            "bytes": 20131,
+            "path": "results/cribdeck_1089_20261106/TOPDECK_pilot1_GRADE1089.json",
+            "sha256": "2bccebfb6057e38397c663a627c82d074440db290b522f0dc3cf956c115f4314"
+          },
+          "rung": 1,
+          "successes": 2
+        }
+      ],
+      "prior_nonfresh_gate": {
+        "bytes": 779,
+        "path": "results/cribdeck_1089_20261106/STATUS_TOPDECK_NONFRESH1089.json",
+        "sha256": "fc672f77e2cff06b2d0961e0a93bcfdd50fc26c86b8ea8d592a5edefa8d5f37c"
+      },
+      "recipe": "TOPDECK",
+      "rung": 0,
+      "verdict": "GATED"
+    },
+    {
+      "Lstar": null,
+      "eye_calls": 0,
+      "gate_null_empty": null,
+      "gate_successes": null,
+      "gated": false,
+      "pilots": [
+        {
+          "grade": {
+            "bytes": 24410,
+            "path": "results/cribdeck_1089_20261106/PORT7_pilot0_GRADE1089.json",
+            "sha256": "6ecd81f11dd1829183c9da7c26aef9066f9c164d06c80d99ccd58b030d57c122"
+          },
+          "rung": 0,
+          "successes": 1
+        }
+      ],
+      "recipe": "PORT7",
+      "rung": null,
+      "verdict": "CRIB_WALL"
+    },
+    {
+      "Lstar": [
+        2,
+        2,
+        2,
+        5,
+        9,
+        5,
+        9,
+        9,
+        9
+      ],
+      "eye_calls": 0,
+      "gate": {
+        "bytes": 26120,
+        "path": "results/cribdeck_1089_20261106/PORT10_freshgate1_GRADE1089.json",
+        "sha256": "9e011bd8ea600d2f562c2d1fdcbb8631c9ff9ee4c7cd357a1ff61843c4f5486c"
+      },
+      "gate_null_empty": 8,
+      "gate_phase": "freshgate",
+      "gate_successes": 4,
+      "gated": true,
+      "pilots": [
+        {
+          "grade": {
+            "bytes": 21183,
+            "path": "results/cribdeck_1089_20261106/PORT10_pilot0_GRADE1089.json",
+            "sha256": "a90001a56cb07312e017ccb9e1a5ba1f12c994dc2613200943d031624c4708d8"
+          },
+          "rung": 0,
+          "successes": 3
+        },
+        {
+          "grade": {
+            "bytes": 16981,
+            "path": "results/cribdeck_1089_20261106/PORT10_pilot1_GRADE1089.json",
+            "sha256": "835f2baff8a2d18bd763a66e4f807bb22f790eaeb2cffe6658578ae889a2a036"
+          },
+          "rung": 1,
+          "successes": 4
+        },
+        {
+          "grade": {
+            "bytes": 13542,
+            "path": "results/cribdeck_1089_20261106/PORT10_pilot2_GRADE1089.json",
+            "sha256": "af9f20a6b86a35745f4fc5463cedcf4071422861ca16828ae2b42e496f38d403"
+          },
+          "rung": 2,
+          "successes": 1
+        }
+      ],
+      "prior_nonfresh_gate": {
+        "bytes": 1035,
+        "path": "results/cribdeck_1089_20261106/STATUS_PORT10_NONFRESH1089.json",
+        "sha256": "8df87e5d6d491f30970aa7d6c461d4176ebcfb1be92045f9eaddd53cf1d7e5cd"
+      },
+      "recipe": "PORT10",
+      "rung": 1,
+      "verdict": "GATED"
+    },
+    {
+      "Lstar": null,
+      "eye_calls": 0,
+      "gate_null_empty": null,
+      "gate_successes": null,
+      "gated": false,
+      "pilots": [
+        {
+          "grade": {
+            "bytes": 22570,
+            "path": "results/cribdeck_1089_20261106/BANK1_pilot0_GRADE1089.json",
+            "sha256": "81881a7688d6ba9e25ab0d251bad10a4c26865a8d8a6d04d47e3dc22f3b2d6ac"
+          },
+          "rung": 0,
+          "successes": 2
+        }
+      ],
+      "recipe": "BANK1",
+      "rung": null,
+      "verdict": "CRIB_WALL"
+    },
+    {
+      "Lstar": [
+        24,
+        24,
+        24,
+        5,
+        9,
+        5,
+        20,
+        20,
+        20
+      ],
+      "eye_calls": 0,
+      "gate": {
+        "bytes": 31794,
+        "path": "results/cribdeck_1089_20261106/BANK2_freshgate0_GRADE1089.json",
+        "sha256": "831f1056aee67089ea1dc4a40126f9d9293ee37f9fcfeefb1a43dc545534798b"
+      },
+      "gate_null_empty": 8,
+      "gate_phase": "freshgate",
+      "gate_successes": 3,
+      "gated": true,
+      "pilots": [
+        {
+          "grade": {
+            "bytes": 24369,
+            "path": "results/cribdeck_1089_20261106/BANK2_pilot0_GRADE1089.json",
+            "sha256": "520ebb90e0e54051aaf451f56db03947cd5008653001ce7bf35964dbfd4f6645"
+          },
+          "rung": 0,
+          "successes": 3
+        },
+        {
+          "grade": {
+            "bytes": 24708,
+            "path": "results/cribdeck_1089_20261106/BANK2_pilot1_GRADE1089.json",
+            "sha256": "e970bcd42ea01ae58386b9c944b6a83b68f4e60e6d20a54484954b3643603461"
+          },
+          "rung": 1,
+          "successes": 2
+        }
+      ],
+      "prior_nonfresh_gate": {
+        "bytes": 773,
+        "path": "results/cribdeck_1089_20261106/STATUS_BANK2_NONFRESH1089.json",
+        "sha256": "b831f1770fa1f52fd351e4fbc4bd3e324c0124ac47b76dd7d1cf3e9d2f5da01a"
+      },
+      "recipe": "BANK2",
+      "rung": 0,
+      "verdict": "GATED"
+    },
+    {
+      "Lstar": [
+        24,
+        24,
+        24,
+        5,
+        9,
+        5,
+        20,
+        20,
+        20
+      ],
+      "eye_calls": 0,
+      "gate": {
+        "bytes": 29189,
+        "path": "results/cribdeck_1089_20261106/H27_freshgate0_GRADE1089.json",
+        "sha256": "6f819a7137e0321ee24badd29ab6a5c110420faa5ef41f55bb76f89cd5b4dfb1"
+      },
+      "gate_null_empty": 8,
+      "gate_phase": "freshgate",
+      "gate_successes": 4,
+      "gated": true,
+      "pilots": [
+        {
+          "grade": {
+            "bytes": 19238,
+            "path": "results/cribdeck_1089_20261106/H27_pilot0_GRADE1089.json",
+            "sha256": "1336988b787188025c252cf1eb1ee6931139f96fd732ce1002ccebd2ef600c4e"
+          },
+          "rung": 0,
+          "successes": 4
+        },
+        {
+          "grade": {
+            "bytes": 13377,
+            "path": "results/cribdeck_1089_20261106/H27_pilot1_GRADE1089.json",
+            "sha256": "3c1ba5ff2c5c41b1e0630267d8bbed54b063ab52f01055757e0cddcbde60e7b9"
+          },
+          "rung": 1,
+          "successes": 0
+        }
+      ],
+      "prior_nonfresh_gate": {
+        "bytes": 767,
+        "path": "results/cribdeck_1089_20261106/STATUS_H27_NONFRESH1089.json",
+        "sha256": "b5efee90a4a319b7e9b39b7e0a178fa1ea76920302ad9cb1353d21fd007964e5"
+      },
+      "recipe": "H27",
+      "rung": 0,
+      "verdict": "GATED"
+    }
+  ],
+  "recount": {
+    "calls": 24438,
+    "characters": 81553,
+    "details": {
+      "bytes": 7141690,
+      "path": "generated/cd1089/RECOUNT_DETAILS1089.json",
+      "sha256": "625a03a000e2b22b3453407f1ec0497caa87bd85c26bd6ff259a0af7f9beca2f"
+    },
+    "method": "Independent literal83card arrays, rank lookup and right-composition update from serialized public action tables. Every emitted text decoded literally, every crib checked, every full key reencrypts all bodies. EMPTY/cap counts recounted from sealed records; full-size EMPTY proofs are not independently re-solved.",
+    "reduced_complete_sets": 12,
+    "status": "PASS",
+    "witnesses": 107
+  },
+  "report": {
+    "bytes": 8442,
+    "path": "notes/CRIBDECK_20261106.md",
+    "sha256": "b8c5b766a8425fe1db7f3df8a29b600e7c4ef972a29ffc49f6e53f45c1a77e44"
+  },
+  "source_replays": 88
+}

@@ -1,0 +1,26 @@
+{
+  "bytes": 359677894,
+  "count": 73748,
+  "dependencies": "Python3.12,numpy,OR-Tools,clang++ for the two pinned detector libraries; one OR-Tools worker/thread per call, max2simultaneous. No installation.",
+  "index": {
+    "bytes": 11640357,
+    "path": "generated/cd1089/GENERATED_INDEX1089.jsonl",
+    "sha256": "d1f3d3e00a9938292abd703eba98143afe06a5741f2236eab740804e88f474fd"
+  },
+  "pipeline": [
+    "cd1089_stage0.py",
+    "cd1089_controls.py",
+    "cd1089_stage1.py prepare",
+    "cd1089_driver.py stage1",
+    "cd1089_tree_controls.py",
+    "cd1089_driver.py stage2",
+    "cd1089_freshgate.py freeze",
+    "cd1089_freshgate.py serial TOPDECK PORT10 BANK2 H27",
+    "cd1089_freshgate.py reconcile"
+  ],
+  "preservation": "Do not rerun Stage0 freshness or overwrite sealed scientific outputs for a replay. Frozen book identities/seeds are authoritative. Runtime logs and capped CP executions are authenticated archives; another wall-clock run is not claimed byte-identical.",
+  "regeneration": [
+    "/Users/vycdev/eyeloop/venv/bin/python scripts/cd1089_regenerate.py --offline",
+    "/Users/vycdev/eyeloop/venv/bin/python scripts/cd1089_recount.py --offline"
+  ]
+}

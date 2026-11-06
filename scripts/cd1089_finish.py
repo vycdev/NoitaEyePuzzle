@@ -22,7 +22,7 @@ def report():
  '|Recipe|Wrong-crib median / p95, seconds|Longest pilot /4|Further pilots /4|L*|Fresh gate /4|Gate nulls EMPTY|Verdict|','|---|---:|---:|---|---|---:|---:|---|']
  pending=[]
  for state in ladder['recipes']:
-  name=state['recipe'];price=next(z for z in refute['rows']if z['recipe']==name);pilots=state['pilots'];long=pilots[0]['successes']if pilots else'not run';further=', '.join(str(z['rung'])+': '+str(z['successes'])for z in pilots[1:])or'not run';ls='none'if state['Lstar']is None else str(state['Lstar']);gate='not run'if state['gate_successes']is None else str(state['gate_successes']);nulls='not run'if state['gate_null_empty']is None else str(state['gate_null_empty'])+'/8'
+  name=state['recipe'];price=next(z for z in refute['rows']if z['recipe']==name);pilots=state['pilots'];long=pilots[0]['successes']if pilots else'not run';further=', '.join(str(z['rung'])+': '+str(z['successes'])for z in pilots[1:])or'not run';ls='none'if state['Lstar']is None else str(sum(state['Lstar']));gate='not run'if state['gate_successes']is None else str(state['gate_successes']);nulls='not run'if state['gate_null_empty']is None else str(state['gate_null_empty'])+'/8'
   text.append(f'|{name}|{price["median_seconds"]:.3f} / {price["p95_seconds"]:.3f}|{long}|{further}|{ls}|{gate}|{nulls}|{state["verdict"]}|')
   pending.append(f'| CD1089-{name} | Opening-tree cribs identify enough naming and action history for owner-rule recovery. | Fresh joined-prose ladder; unchanged circuit plus hard source letters; 300 seconds per call; independent fresh gate after pilot. | UNCLEAR | Longest {long}/4; L* {ls}; gate {gate}/4; {state["verdict"]}. Caps and wrong first witnesses do not exclude the recipe. | [report](../CRIBDECK_20261106.md) |')
  text+=['',
