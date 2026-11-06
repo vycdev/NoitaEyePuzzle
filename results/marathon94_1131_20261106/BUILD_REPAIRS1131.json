@@ -15,6 +15,12 @@
       "change": "Normalize provenance through JSON before comparison; no model, input or scientific output change",
       "evidence": "Both plaintext/ciphertext pairs and JSON-normalized provenance are identical in both cases",
       "stage": "admission_requalification"
+    },
+    {
+      "cause": "Strict-null replay compared in-memory tuple runs to their persisted JSON list form",
+      "change": "Normalize certificate before comparison; resume completed optional controls unchanged.",
+      "evidence": "Both child packets and JSON-normalized certificates are exactly identical for both fixed seeds",
+      "stage": "closeout"
     }
   ]
 }
