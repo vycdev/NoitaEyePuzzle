@@ -26,7 +26,10 @@ def fixed_nulls():
     from kc1106_model import recipe
     from kc1106_sources import make_null,build_detectors
     import kc1106_sources as source_ns
-    defs(ROOT/'scripts/pd1086_source.py',{'exclusion'},source_ns.__dict__)
+    legacy_ns=source_ns.legacy()
+    defs(ROOT/'scripts/pd1086_models.py',{'encode'},legacy_ns)
+    defs(ROOT/'scripts/pd1086_source.py',{'exclusion'},legacy_ns)
+    source_ns.exclusion=legacy_ns['exclusion']
     clock('stage1_supplement_fixed_recipe_nulls_before');build_detectors();rows=[]
     old=read(ROOT/'results/paritydeck_1086_20261105/POWER_CP_INPUT_SEAL1086.json')['rows']
     for i,name in enumerate(['TOPDECK','PORT7','PORT10','BANK1','BANK2']):
@@ -58,7 +61,18 @@ def main():
         rows.append(dict(label=c['label'],status=o['status'],input_hash=True,output_hash=True,witnesses=len(o['witnesses'])))
     from kc1106_sources import source_join,make_null,build_detectors
     from kc1106_model import recipe,literal_encode
-    build_detectors();replays=[];nulls=0
+    build_detectors();replays=[];nulls=0;control_seeds=[]
+    for i in range(12):
+        x=read(G/f'controls/reduced{i}.json');m=x['model'];rng=random.Random(x['seed']);sig=list(range(m['n']));rng.shuffle(sig);h=[rng.randrange(m['K']) for _ in range(m['A'])]
+        text=[[rng.randrange(m['A']) for _ in range(14+b)] for b in range(3)];ct=literal_encode(m,text,sig,h)
+        if i in [4,9]:ct[1][-1]=ct[1][-2]
+        assert ct==x['ciphertext'];control_seeds.append(dict(kind='reduced',case=i,seed=x['seed'],exact=True))
+    for i in range(4):
+        x=read(G/f'controls/full{i}.json');m=x['model'];rng=random.Random(x['seed']);sig=list(range(83));rng.shuffle(sig);h=[rng.randrange(2) for _ in range(27)];h[i]=0
+        text=[[rng.randrange(27) for _ in range(n)] for n in L]
+        assert sig==x['naming'] and h==x['h'] and text==x['plaintext'] and literal_encode(m,text,sig,h)==x['ciphertext']
+        constant=literal_encode(m,[[i]*n for n in L],sig,h);assert constant==read(G/f'inputs/full_hidden{i}.json')['ciphertext']
+        control_seeds.append(dict(kind='full',case=i,seed=x['seed'],exact=True))
     for K in [2,3]:
         seal=R/f'POWER_INPUT_SEAL_K{K}_1106.json'
         if not seal.exists():continue
@@ -72,7 +86,7 @@ def main():
             for nr in [v for v in sr if v['recipe']==row['recipe'] and v['kind']=='null' and v['parent_case']==row['case']]:
                 child,cert=make_null(m,ct,nr['seed'],truth=None);assert child==read(ROOT/nr['input']['path'])['ciphertext'] and canon(cert)==canon(read(ROOT/nr['certificate']['path']));nulls+=1
             replays.append(dict(recipe=row['recipe'],K=K,case=row['case'],seed=seed,exact=True))
-    write(R/'RECOUNT1106.json',dict(status='PASS',calls=len(calls),witnesses=witnesses,characters=chars,call_rows=rows,plant_seed_replays=replays,null_seed_replays=nulls,independent='Literal physical83card arrays reconstructed independently of sparse circuit. Every input/output seal checked. UNKNOWN retained. No Eye rerun.'))
+    write(R/'RECOUNT1106.json',dict(status='PASS',calls=len(calls),witnesses=witnesses,characters=chars,call_rows=rows,control_seed_replays=control_seeds,plant_seed_replays=replays,null_seed_replays=nulls,independent='Literal physical83card arrays reconstructed independently of sparse circuit. Every input/output seal checked. UNKNOWN retained. No Eye rerun.'))
     clock('stage6_verify_complete',calls=len(calls),witnesses=witnesses,characters=chars,plants=len(replays),nulls=nulls)
 def manifest():
     paths=[p for p in G.rglob('*') if p.is_file() and '/tmp/' not in str(p) and '/cache/' not in str(p)]

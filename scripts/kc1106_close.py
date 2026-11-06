@@ -59,10 +59,14 @@ def main():
         block+=f"|2026-11-06 / Tier1 / 1106-{r['recipe']}-K{r['K']}|Hide all 27 letter-action assignments and shared glyph naming; exact legality on two fresh prose plants and four strict locked-passage nulls at 120 seconds per call. Expect both plants SAT and at least three nulls UNSAT.|UNCLEAR / {r['verdict']}: plants {r['plants_SAT']}/2 SAT; nulls {r['nulls_UNSAT']}/4 UNSAT; {r['UNKNOWN']} UNKNOWN. Eye NOT_RUN_POWER_FAILED; no family exclusion, naming/selector call or gate credit.|\n"
     block+='|2026-11-06 / Tier1 / 1106-CLOSE|Only powered models may receive Eye legality inversion, then a fresh frozen owner gate and one authorized decode sweep; independently replay every seal and synthetic seed.|Conditional stages closed without Eye access: 0 Eye/null calls, 0 owner gates, 0 sweeps, 0 readable Eye text. Caps remain UNKNOWN. Recount and generated manifest retained.|\n\nNEXT: Derive short ciphertext-only contradictions for hidden letter-class decks and validate them on fresh synthetic plants and strict nulls.\n<!-- END_STEP1106 -->\n\n'
     ledger.write_text(daily+block+raw)
+    (ROOT/'README.md').write_text('# Noita Eye Messages\n\n**Step 1106: No readable Eye text appeared.**\n\n'
+        +f'Exact hidden letter-to-action map inversion passed its controls. Across {len(powers)} frozen recipe/action-count pairs, fresh prose plants gave {plant_sat}/{2*len(powers)} SAT and strict scrambled controls gave {null_unsat}/{4*len(powers)} UNSAT; {unknown} calls were unresolved. No model met the synthetic power requirement, so no Eye input was read, owner gate attempted or decode sweep run. Capped search leaves these classes unresolved.\n\n'
+        +'[Report](notes/KCLASS_20261106.md) · [Power summary](results/kclass_1106_20261106/SUMMARY1106.json) · [Ledger](notes/IDEAS.md) · [Research map](research-map.html)\n\n'
+        +'NEXT: Derive short ciphertext-only contradictions for hidden letter-class decks and validate them on fresh synthetic plants and strict nulls.\n')
     subprocess.run([PY,'-B','scripts/build_research_map.py'],check=True);subprocess.run(['node','tests/test_research_map.cjs'],check=True)
     write(R/'SUMMARY1106.json',dict(status='COMPLETE_WITH_CONDITIONAL_SKIPS',control='PASS',recipe_K_pairs=len(powers),plants_SAT=plant_sat,plant_calls=2*len(powers),nulls_UNSAT=null_unsat,null_calls=4*len(powers),UNKNOWN=unknown,Eye_read=False,Eye_calls=0,gates=0,sweeps=0,readable_Eye_text=False,elapsed_seconds=elapsed,powers=[{k:v for k,v in r.items() if k!='calls'} for r in powers],next='Derive short ciphertext-only contradictions for hidden letter-class decks; validate on fresh plants and strict nulls.'))
     clock('stage6_delivery_checks_complete')
     from kc1106_verify import manifest
     manifest()
-    checkpoint('stage6 verified recount manifest report ledger and map closeout',extra=['notes/IDEAS.md','research-map.html',*[r['path'] for r in folded]])
+    checkpoint('stage6 verified recount manifest report ledger and map closeout',extra=['notes/IDEAS.md','README.md','research-map.html',*[r['path'] for r in folded]])
 if __name__=='__main__':main()
