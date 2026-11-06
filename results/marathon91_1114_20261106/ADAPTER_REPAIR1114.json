@@ -1,0 +1,58 @@
+{
+  "fault": "The inherited1085graph unconditionally rejected every adjacent same glyph. Nonlocal new charts can legally repeat a glyph across clock48/49. Both affected engineering counts of0are adapter failures, not model deaths.",
+  "original_outputs_preserved": true,
+  "original_source_commit": "5483f40c6",
+  "repair": "Intersect a unary self-edge predicate at the switch; retain exact impossibility of doubles within a constant chart. Add3deliberately legal full-size switch-double controls and complete reduced-set comparisons.",
+  "replays": [
+    {
+      "A": 27,
+      "accepted_keys": 27,
+      "cap": 30,
+      "eqmode": 0,
+      "hits": 0,
+      "input": {
+        "bytes": 11574,
+        "path": "generated/m91_1114/inputs/corrected_development_QUINTIC.txt",
+        "sha256": "09f14ccd83f944b8eb28188163b7d4f003d747b58254957a4f3ff9f09bc39bf7"
+      },
+      "key_cap": 1048576,
+      "label": "corrected_development_QUINTIC",
+      "model": "QUINTIC",
+      "n": 83,
+      "output": {
+        "bytes": 27536,
+        "path": "generated/m91_1114/outputs/corrected_development_QUINTIC.json",
+        "sha256": "c99c9f21c2a97a69172294a8efacc4edc7249759aac63cb4e18ab0c9b9416845"
+      },
+      "seconds": 0.8675998329999857,
+      "status": "COMPLETE",
+      "switch": 49
+    },
+    {
+      "A": 27,
+      "accepted_keys": 27,
+      "cap": 30,
+      "eqmode": 0,
+      "hits": 0,
+      "input": {
+        "bytes": 11615,
+        "path": "generated/m91_1114/inputs/corrected_development_CUBIC_SORT.txt",
+        "sha256": "49284a08c048b243c153c8b6ef2e34a6b8b1bef88edb08cb5f4b4b51c23ceea7"
+      },
+      "key_cap": 1048576,
+      "label": "corrected_development_CUBIC_SORT",
+      "model": "CUBIC_SORT",
+      "n": 83,
+      "output": {
+        "bytes": 27513,
+        "path": "generated/m91_1114/outputs/corrected_development_CUBIC_SORT.json",
+        "sha256": "6f4b35d2b4a4bc138e8ba3136309412ec145fcc2d7878f0b2428f063c436dbf8"
+      },
+      "seconds": 0.9036627080058679,
+      "status": "COMPLETE",
+      "switch": 49
+    }
+  ],
+  "scientific_disposition": "QUINTIC andCUBIC_SORT still fail the declared no-double design admission on their original draws; their true physical keys are legal. The source-copy equation counterexamples and no-Eye disposition are unchanged.",
+  "status": "FIXED_AND_REVALIDATED"
+}
