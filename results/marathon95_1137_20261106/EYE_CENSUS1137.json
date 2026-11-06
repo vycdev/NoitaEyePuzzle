@@ -2999,6 +2999,853 @@
       ],
       "readable_text_selected": false,
       "status": "DEAD"
+    },
+    {
+      "census": {
+        "cap": 60,
+        "keys": 0,
+        "label": "EYE_COCHAIN_TRIANGLE",
+        "model": "COCHAIN_TRIANGLE",
+        "output": {
+          "bytes": 96,
+          "path": "generated/m95_1137/outputs/EYE_COCHAIN_TRIANGLE.json",
+          "sha256": "8d895db9bdc85c01775f13e58d7218d2a03e9a9c47d5bacab13de9a71bc10e6e"
+        },
+        "seconds": 0.6063560000038706,
+        "status": "COMPLETE",
+        "tested": 27224
+      },
+      "core": {
+        "atoms": [
+          [
+            0,
+            0,
+            66
+          ],
+          [
+            0,
+            1,
+            5
+          ],
+          [
+            0,
+            2,
+            48
+          ],
+          [
+            0,
+            3,
+            62
+          ],
+          [
+            0,
+            4,
+            13
+          ],
+          [
+            0,
+            5,
+            75
+          ],
+          [
+            0,
+            6,
+            29
+          ],
+          [
+            0,
+            7,
+            24
+          ],
+          [
+            0,
+            8,
+            61
+          ],
+          [
+            0,
+            9,
+            42
+          ],
+          [
+            0,
+            10,
+            70
+          ]
+        ],
+        "core": [
+          [
+            66,
+            5,
+            48,
+            62,
+            13,
+            75,
+            29,
+            24,
+            61,
+            42,
+            70
+          ]
+        ],
+        "final_artifacts": {
+          "input": {
+            "bytes": 48,
+            "path": "generated/m95_1137/inputs/COCHAIN_TRIANGLE_final_core.core.txt",
+            "sha256": "2afd20ee98d66de19251cf0b098832fdc5d4ba752aa0cedbc5e58729e7e95571"
+          },
+          "output": {
+            "bytes": 95,
+            "path": "generated/m95_1137/outputs/COCHAIN_TRIANGLE_final_core.core.json",
+            "sha256": "c6654683bc70f9cca9594ad9a67607605144198935993b8c769298c45ce695bf"
+          }
+        },
+        "full_key_domain": 27224,
+        "initialcalls": [
+          {
+            "H": 7,
+            "artifacts": {
+              "input": {
+                "bytes": 35,
+                "path": "generated/m95_1137/inputs/COCHAIN_TRIANGLE_prefix7.core.txt",
+                "sha256": "366791bdb71675e36eebc79a8cb31a36a49c2c9377448aea4df4efc108157833"
+              },
+              "output": {
+                "bytes": 229,
+                "path": "generated/m95_1137/outputs/COCHAIN_TRIANGLE_prefix7.core.json",
+                "sha256": "32a181e056c5987a9317b94a56d8cff5bed9eb1ccf355f31d3506cb3241e720b"
+              }
+            },
+            "status": "SAT"
+          },
+          {
+            "H": 8,
+            "artifacts": {
+              "input": {
+                "bytes": 38,
+                "path": "generated/m95_1137/inputs/COCHAIN_TRIANGLE_prefix8.core.txt",
+                "sha256": "ad427051237dbce1191658c0a41877f56540acc55022d92650299b49d44db505"
+              },
+              "output": {
+                "bytes": 238,
+                "path": "generated/m95_1137/outputs/COCHAIN_TRIANGLE_prefix8.core.json",
+                "sha256": "232086a183733452882e16139cc2b346973b36332cd6af43733aecf742acae82"
+              }
+            },
+            "status": "SAT"
+          },
+          {
+            "H": 9,
+            "artifacts": {
+              "input": {
+                "bytes": 41,
+                "path": "generated/m95_1137/inputs/COCHAIN_TRIANGLE_prefix9.core.txt",
+                "sha256": "8e576197a3fcfab6e74d90029f0c81f94291f7f6eb795e8aa3f5435f8e4e6aaa"
+              },
+              "output": {
+                "bytes": 247,
+                "path": "generated/m95_1137/outputs/COCHAIN_TRIANGLE_prefix9.core.json",
+                "sha256": "143eb88796c70e2a4d0dad015e609e50e34b25d61aa5bb8e7ee2087f6d35fcf3"
+              }
+            },
+            "status": "SAT"
+          },
+          {
+            "H": 10,
+            "artifacts": {
+              "input": {
+                "bytes": 45,
+                "path": "generated/m95_1137/inputs/COCHAIN_TRIANGLE_prefix10.core.txt",
+                "sha256": "30b28fbd9e8742526ed7f10104179c320c5bff962b032703b44cd1dc838fbb43"
+              },
+              "output": {
+                "bytes": 256,
+                "path": "generated/m95_1137/outputs/COCHAIN_TRIANGLE_prefix10.core.json",
+                "sha256": "8cb410cdfe3f3dac4eb90a57a2725890d7aa39b1fed34406e218f5dfc757e08e"
+              }
+            },
+            "status": "SAT"
+          },
+          {
+            "H": 11,
+            "artifacts": {
+              "input": {
+                "bytes": 48,
+                "path": "generated/m95_1137/inputs/COCHAIN_TRIANGLE_prefix11.core.txt",
+                "sha256": "2afd20ee98d66de19251cf0b098832fdc5d4ba752aa0cedbc5e58729e7e95571"
+              },
+              "output": {
+                "bytes": 96,
+                "path": "generated/m95_1137/outputs/COCHAIN_TRIANGLE_prefix11.core.json",
+                "sha256": "bebee00bb7043d8467c19a7d37df7f58cff19ae76126bab5a789afac5a11bc55"
+              }
+            },
+            "status": "UNSAT"
+          }
+        ],
+        "inverse_UNSAT": {
+          "nodes": 13331,
+          "seconds": 0.8375872499891557,
+          "status": "UNSAT",
+          "tested": 27224
+        },
+        "model": "COCHAIN_TRIANGLE",
+        "native_UNSAT": {
+          "nodes": 40555,
+          "seconds": 0.05266391602344811,
+          "status": "UNSAT",
+          "tested": 27224
+        },
+        "one_cell_deletion_witnesses": [
+          {
+            "artifacts": {
+              "input": {
+                "bytes": 48,
+                "path": "generated/m95_1137/inputs/COCHAIN_TRIANGLE_minimality0.core.txt",
+                "sha256": "886f8deace42bfff780e3d0317b766b8ad7fade3d00edf9a32d76c37c4093669"
+              },
+              "output": {
+                "bytes": 271,
+                "path": "generated/m95_1137/outputs/COCHAIN_TRIANGLE_minimality0.core.json",
+                "sha256": "c929a3b65075ad5e97c66314133d42226ce59ef0e6cd0908456768d1ddfe313d"
+              }
+            },
+            "deleted": 0,
+            "key": [
+              2,
+              32,
+              2
+            ],
+            "plaintext": [
+              [
+                7,
+                9,
+                17,
+                18,
+                16,
+                13,
+                24,
+                20,
+                16,
+                18,
+                17
+              ]
+            ]
+          },
+          {
+            "artifacts": {
+              "input": {
+                "bytes": 49,
+                "path": "generated/m95_1137/inputs/COCHAIN_TRIANGLE_minimality1.core.txt",
+                "sha256": "96c81c6097a7054b41631e474efaa364693f6c9c53e0c5385e27f3d00e543789"
+              },
+              "output": {
+                "bytes": 272,
+                "path": "generated/m95_1137/outputs/COCHAIN_TRIANGLE_minimality1.core.json",
+                "sha256": "55e3ab874d53ddb64cd365c4661623503e6527f3b9e99f2d20b95374940abf83"
+              }
+            },
+            "deleted": 1,
+            "key": [
+              2,
+              32,
+              6
+            ],
+            "plaintext": [
+              [
+                23,
+                4,
+                17,
+                18,
+                16,
+                13,
+                24,
+                20,
+                16,
+                18,
+                17
+              ]
+            ]
+          },
+          {
+            "artifacts": {
+              "input": {
+                "bytes": 48,
+                "path": "generated/m95_1137/inputs/COCHAIN_TRIANGLE_minimality2.core.txt",
+                "sha256": "834cb06ce7bd39b3e1724be06fa3f17eb3d761e166fe2ae59e19a2986eb899f8"
+              },
+              "output": {
+                "bytes": 269,
+                "path": "generated/m95_1137/outputs/COCHAIN_TRIANGLE_minimality2.core.json",
+                "sha256": "2f66dc9a8c397861c31f11bb477d0b446f30403faefc07f80a0270f90444c7c4"
+              }
+            },
+            "deleted": 2,
+            "key": [
+              2,
+              32,
+              55
+            ],
+            "plaintext": [
+              [
+                12,
+                5,
+                5,
+                18,
+                16,
+                13,
+                24,
+                20,
+                16,
+                18,
+                17
+              ]
+            ]
+          },
+          {
+            "artifacts": {
+              "input": {
+                "bytes": 48,
+                "path": "generated/m95_1137/inputs/COCHAIN_TRIANGLE_minimality3.core.txt",
+                "sha256": "89ad1cb6c069873bd446430b3e8e7650f3912125c3aff07c28f7886beee76740"
+              },
+              "output": {
+                "bytes": 268,
+                "path": "generated/m95_1137/outputs/COCHAIN_TRIANGLE_minimality3.core.json",
+                "sha256": "6f0b74a3cb0b81f25a4cc56331168e3ece25d436fa0dca0db201f9103ca6a931"
+              }
+            },
+            "deleted": 3,
+            "key": [
+              1,
+              10,
+              75
+            ],
+            "plaintext": [
+              [
+                8,
+                2,
+                24,
+                1,
+                10,
+                23,
+                13,
+                5,
+                24,
+                8,
+                24
+              ]
+            ]
+          },
+          {
+            "artifacts": {
+              "input": {
+                "bytes": 48,
+                "path": "generated/m95_1137/inputs/COCHAIN_TRIANGLE_minimality4.core.txt",
+                "sha256": "2eacc0277117cf89575bd51b1530108834b3ee07e92f9aa512e7862ded95b5a4"
+              },
+              "output": {
+                "bytes": 267,
+                "path": "generated/m95_1137/outputs/COCHAIN_TRIANGLE_minimality4.core.json",
+                "sha256": "a106a6940b45e85f2ec5fa68e54e1e2ddc7b637684242d0a3f8bed8606336f5b"
+              }
+            },
+            "deleted": 4,
+            "key": [
+              1,
+              29,
+              69
+            ],
+            "plaintext": [
+              [
+                20,
+                24,
+                18,
+                8,
+                6,
+                20,
+                7,
+                20,
+                7,
+                3,
+                3
+              ]
+            ]
+          },
+          {
+            "artifacts": {
+              "input": {
+                "bytes": 48,
+                "path": "generated/m95_1137/inputs/COCHAIN_TRIANGLE_minimality5.core.txt",
+                "sha256": "15ea4d849d59987df8658b8de0337b037c4925ce0edf8c05855262703ca9ea03"
+              },
+              "output": {
+                "bytes": 269,
+                "path": "generated/m95_1137/outputs/COCHAIN_TRIANGLE_minimality5.core.json",
+                "sha256": "6735a900cb598db21d4b6096433dd2984b40ccfe384b6182cff73fdd28090c58"
+              }
+            },
+            "deleted": 5,
+            "key": [
+              0,
+              46,
+              3
+            ],
+            "plaintext": [
+              [
+                14,
+                12,
+                18,
+                13,
+                2,
+                2,
+                6,
+                16,
+                10,
+                20,
+                12
+              ]
+            ]
+          },
+          {
+            "artifacts": {
+              "input": {
+                "bytes": 48,
+                "path": "generated/m95_1137/inputs/COCHAIN_TRIANGLE_minimality6.core.txt",
+                "sha256": "b7df7a9ff1fde30fdea93f14ac96c55c365f28dace5f8c0db57e850cd5703cad"
+              },
+              "output": {
+                "bytes": 266,
+                "path": "generated/m95_1137/outputs/COCHAIN_TRIANGLE_minimality6.core.json",
+                "sha256": "df2485f62406b0e1baa44923f20d7512c61d8e01277f0e59ba40ad269cedfad2"
+              }
+            },
+            "deleted": 6,
+            "key": [
+              0,
+              66,
+              40
+            ],
+            "plaintext": [
+              [
+                18,
+                1,
+                13,
+                24,
+                1,
+                7,
+                5,
+                22,
+                1,
+                2,
+                6
+              ]
+            ]
+          },
+          {
+            "artifacts": {
+              "input": {
+                "bytes": 48,
+                "path": "generated/m95_1137/inputs/COCHAIN_TRIANGLE_minimality7.core.txt",
+                "sha256": "0621780220c992f96437d9bb4ac994755ee38d24ac12c77796cd073b44d21bad"
+              },
+              "output": {
+                "bytes": 269,
+                "path": "generated/m95_1137/outputs/COCHAIN_TRIANGLE_minimality7.core.json",
+                "sha256": "49616fdf121f1317338976dfa74862218656a2a5efc627500fbb0a4431e0a89c"
+              }
+            },
+            "deleted": 7,
+            "key": [
+              0,
+              46,
+              3
+            ],
+            "plaintext": [
+              [
+                14,
+                12,
+                18,
+                13,
+                2,
+                16,
+                10,
+                7,
+                16,
+                15,
+                25
+              ]
+            ]
+          },
+          {
+            "artifacts": {
+              "input": {
+                "bytes": 48,
+                "path": "generated/m95_1137/inputs/COCHAIN_TRIANGLE_minimality8.core.txt",
+                "sha256": "db98af868aadbc3d12de7326557f7810c9d4da5f6a0412e300860637a2d2792b"
+              },
+              "output": {
+                "bytes": 268,
+                "path": "generated/m95_1137/outputs/COCHAIN_TRIANGLE_minimality8.core.json",
+                "sha256": "ef9b7d70869c0d75c0875c43f95d7cff299f0dfb589d4daff465c3f5dcf0c490"
+              }
+            },
+            "deleted": 8,
+            "key": [
+              0,
+              4,
+              14
+            ],
+            "plaintext": [
+              [
+                13,
+                23,
+                18,
+                18,
+                23,
+                2,
+                23,
+                6,
+                16,
+                11,
+                10
+              ]
+            ]
+          },
+          {
+            "artifacts": {
+              "input": {
+                "bytes": 48,
+                "path": "generated/m95_1137/inputs/COCHAIN_TRIANGLE_minimality9.core.txt",
+                "sha256": "759a50864f03b315014d60d8c88b9b18b3ddd1662ef2b34fc0999659b06951dd"
+              },
+              "output": {
+                "bytes": 266,
+                "path": "generated/m95_1137/outputs/COCHAIN_TRIANGLE_minimality9.core.json",
+                "sha256": "60cf0cea80ed8a34c517b5648d8c4544d074b55cfbd308706cee6937fb2c9139"
+              }
+            },
+            "deleted": 9,
+            "key": [
+              0,
+              4,
+              14
+            ],
+            "plaintext": [
+              [
+                13,
+                23,
+                18,
+                18,
+                23,
+                2,
+                23,
+                6,
+                1,
+                0,
+                17
+              ]
+            ]
+          },
+          {
+            "artifacts": {
+              "input": {
+                "bytes": 48,
+                "path": "generated/m95_1137/inputs/COCHAIN_TRIANGLE_minimality10.core.txt",
+                "sha256": "c02e1049541fb536c462b4b92b15059237f845b816f827cd6207d6f629a3fa5b"
+              },
+              "output": {
+                "bytes": 265,
+                "path": "generated/m95_1137/outputs/COCHAIN_TRIANGLE_minimality10.core.json",
+                "sha256": "4c3feb7dfd99d920445a3ccda9d350778c1b418ba9074cb0f1f17ffa0b171ec1"
+              }
+            },
+            "deleted": 10,
+            "key": [
+              0,
+              4,
+              14
+            ],
+            "plaintext": [
+              [
+                13,
+                23,
+                18,
+                18,
+                23,
+                2,
+                23,
+                6,
+                1,
+                12,
+                0
+              ]
+            ]
+          }
+        ],
+        "scope": "All four mechanical values and6806affine names; unknown removed cells branch over all27source letters. No crib, language, copied-source or observed-history assumption.",
+        "size": 11,
+        "status": "DELETION_MINIMAL_INDEPENDENTLY_CHECKED",
+        "trials": [
+          {
+            "artifacts": {
+              "input": {
+                "bytes": 48,
+                "path": "generated/m95_1137/inputs/COCHAIN_TRIANGLE_delete10.core.txt",
+                "sha256": "c02e1049541fb536c462b4b92b15059237f845b816f827cd6207d6f629a3fa5b"
+              },
+              "output": {
+                "bytes": 265,
+                "path": "generated/m95_1137/outputs/COCHAIN_TRIANGLE_delete10.core.json",
+                "sha256": "6d82df2b543238df5b84ceb8aee7a4cf73dd0c425831fce79b810ca607061370"
+              }
+            },
+            "deleted": 10,
+            "status": "SAT"
+          },
+          {
+            "artifacts": {
+              "input": {
+                "bytes": 48,
+                "path": "generated/m95_1137/inputs/COCHAIN_TRIANGLE_delete9.core.txt",
+                "sha256": "759a50864f03b315014d60d8c88b9b18b3ddd1662ef2b34fc0999659b06951dd"
+              },
+              "output": {
+                "bytes": 266,
+                "path": "generated/m95_1137/outputs/COCHAIN_TRIANGLE_delete9.core.json",
+                "sha256": "5b6e58054f080bd45611154d14be4033203218fbcfc9aeeda4adaa5945bc7465"
+              }
+            },
+            "deleted": 9,
+            "status": "SAT"
+          },
+          {
+            "artifacts": {
+              "input": {
+                "bytes": 48,
+                "path": "generated/m95_1137/inputs/COCHAIN_TRIANGLE_delete8.core.txt",
+                "sha256": "db98af868aadbc3d12de7326557f7810c9d4da5f6a0412e300860637a2d2792b"
+              },
+              "output": {
+                "bytes": 268,
+                "path": "generated/m95_1137/outputs/COCHAIN_TRIANGLE_delete8.core.json",
+                "sha256": "b6c0c06a1f41c39124976faf2746a0fb29b27e1bac86046e00b1592d3ef45611"
+              }
+            },
+            "deleted": 8,
+            "status": "SAT"
+          },
+          {
+            "artifacts": {
+              "input": {
+                "bytes": 48,
+                "path": "generated/m95_1137/inputs/COCHAIN_TRIANGLE_delete7.core.txt",
+                "sha256": "0621780220c992f96437d9bb4ac994755ee38d24ac12c77796cd073b44d21bad"
+              },
+              "output": {
+                "bytes": 270,
+                "path": "generated/m95_1137/outputs/COCHAIN_TRIANGLE_delete7.core.json",
+                "sha256": "de180bfe6e18e23b295b55ff0da8ac010045fb1590b65005fc991b45b23fe380"
+              }
+            },
+            "deleted": 7,
+            "status": "SAT"
+          },
+          {
+            "artifacts": {
+              "input": {
+                "bytes": 48,
+                "path": "generated/m95_1137/inputs/COCHAIN_TRIANGLE_delete6.core.txt",
+                "sha256": "b7df7a9ff1fde30fdea93f14ac96c55c365f28dace5f8c0db57e850cd5703cad"
+              },
+              "output": {
+                "bytes": 265,
+                "path": "generated/m95_1137/outputs/COCHAIN_TRIANGLE_delete6.core.json",
+                "sha256": "d678be5037a6cc67e3b8eab98ad38ed32f23fe0f3cf60da2ad634e297f580fc0"
+              }
+            },
+            "deleted": 6,
+            "status": "SAT"
+          },
+          {
+            "artifacts": {
+              "input": {
+                "bytes": 48,
+                "path": "generated/m95_1137/inputs/COCHAIN_TRIANGLE_delete5.core.txt",
+                "sha256": "15ea4d849d59987df8658b8de0337b037c4925ce0edf8c05855262703ca9ea03"
+              },
+              "output": {
+                "bytes": 269,
+                "path": "generated/m95_1137/outputs/COCHAIN_TRIANGLE_delete5.core.json",
+                "sha256": "c7f5b0f2340433aa8a881eb594518fb8b358bf54da9d28b4c8246533c8126fdb"
+              }
+            },
+            "deleted": 5,
+            "status": "SAT"
+          },
+          {
+            "artifacts": {
+              "input": {
+                "bytes": 48,
+                "path": "generated/m95_1137/inputs/COCHAIN_TRIANGLE_delete4.core.txt",
+                "sha256": "2eacc0277117cf89575bd51b1530108834b3ee07e92f9aa512e7862ded95b5a4"
+              },
+              "output": {
+                "bytes": 267,
+                "path": "generated/m95_1137/outputs/COCHAIN_TRIANGLE_delete4.core.json",
+                "sha256": "2e0f9b0920e5e0b5b2cfb8b3ee856a5ddd0a580996e2c8abcfd7fc5979a16c22"
+              }
+            },
+            "deleted": 4,
+            "status": "SAT"
+          },
+          {
+            "artifacts": {
+              "input": {
+                "bytes": 48,
+                "path": "generated/m95_1137/inputs/COCHAIN_TRIANGLE_delete3.core.txt",
+                "sha256": "89ad1cb6c069873bd446430b3e8e7650f3912125c3aff07c28f7886beee76740"
+              },
+              "output": {
+                "bytes": 269,
+                "path": "generated/m95_1137/outputs/COCHAIN_TRIANGLE_delete3.core.json",
+                "sha256": "9e982c01732f55f549004c6af7cdd62aca3469ea7926aa13a514662cd66a1523"
+              }
+            },
+            "deleted": 3,
+            "status": "SAT"
+          },
+          {
+            "artifacts": {
+              "input": {
+                "bytes": 48,
+                "path": "generated/m95_1137/inputs/COCHAIN_TRIANGLE_delete2.core.txt",
+                "sha256": "834cb06ce7bd39b3e1724be06fa3f17eb3d761e166fe2ae59e19a2986eb899f8"
+              },
+              "output": {
+                "bytes": 272,
+                "path": "generated/m95_1137/outputs/COCHAIN_TRIANGLE_delete2.core.json",
+                "sha256": "8f81813fda9cfb7ebd3810f9c55672fe19a06cdb921db7df1517d781412e5219"
+              }
+            },
+            "deleted": 2,
+            "status": "SAT"
+          },
+          {
+            "artifacts": {
+              "input": {
+                "bytes": 49,
+                "path": "generated/m95_1137/inputs/COCHAIN_TRIANGLE_delete1.core.txt",
+                "sha256": "96c81c6097a7054b41631e474efaa364693f6c9c53e0c5385e27f3d00e543789"
+              },
+              "output": {
+                "bytes": 271,
+                "path": "generated/m95_1137/outputs/COCHAIN_TRIANGLE_delete1.core.json",
+                "sha256": "c367872160b8d9fb1793cc67a860bdc16b8cc2cf70fc838c0888f2df93ec175b"
+              }
+            },
+            "deleted": 1,
+            "status": "SAT"
+          },
+          {
+            "artifacts": {
+              "input": {
+                "bytes": 48,
+                "path": "generated/m95_1137/inputs/COCHAIN_TRIANGLE_delete0.core.txt",
+                "sha256": "886f8deace42bfff780e3d0317b766b8ad7fade3d00edf9a32d76c37c4093669"
+              },
+              "output": {
+                "bytes": 271,
+                "path": "generated/m95_1137/outputs/COCHAIN_TRIANGLE_delete0.core.json",
+                "sha256": "13644f71dbd5c47b956f315ad7b8f73a41013e6c42a0eb8c216068555e47b474"
+              }
+            },
+            "deleted": 0,
+            "status": "SAT"
+          }
+        ]
+      },
+      "model": "COCHAIN_TRIANGLE",
+      "nulls": [
+        {
+          "call": {
+            "cap": 60,
+            "keys": 0,
+            "label": "EYE_COCHAIN_TRIANGLE_null0",
+            "model": "COCHAIN_TRIANGLE",
+            "output": {
+              "bytes": 96,
+              "path": "generated/m95_1137/outputs/EYE_COCHAIN_TRIANGLE_null0.json",
+              "sha256": "8d895db9bdc85c01775f13e58d7218d2a03e9a9c47d5bacab13de9a71bc10e6e"
+            },
+            "seconds": 0.6175213750102557,
+            "status": "COMPLETE",
+            "tested": 27224
+          },
+          "case": 0,
+          "seed": 1137300000,
+          "status": "DEAD"
+        },
+        {
+          "call": {
+            "cap": 60,
+            "keys": 0,
+            "label": "EYE_COCHAIN_TRIANGLE_null1",
+            "model": "COCHAIN_TRIANGLE",
+            "output": {
+              "bytes": 96,
+              "path": "generated/m95_1137/outputs/EYE_COCHAIN_TRIANGLE_null1.json",
+              "sha256": "8d895db9bdc85c01775f13e58d7218d2a03e9a9c47d5bacab13de9a71bc10e6e"
+            },
+            "seconds": 0.5979641670128331,
+            "status": "COMPLETE",
+            "tested": 27224
+          },
+          "case": 1,
+          "seed": 1137300001,
+          "status": "DEAD"
+        },
+        {
+          "call": {
+            "cap": 60,
+            "keys": 0,
+            "label": "EYE_COCHAIN_TRIANGLE_null2",
+            "model": "COCHAIN_TRIANGLE",
+            "output": {
+              "bytes": 96,
+              "path": "generated/m95_1137/outputs/EYE_COCHAIN_TRIANGLE_null2.json",
+              "sha256": "8d895db9bdc85c01775f13e58d7218d2a03e9a9c47d5bacab13de9a71bc10e6e"
+            },
+            "seconds": 0.6099084579618648,
+            "status": "COMPLETE",
+            "tested": 27224
+          },
+          "case": 2,
+          "seed": 1137300002,
+          "status": "DEAD"
+        },
+        {
+          "call": {
+            "cap": 60,
+            "keys": 0,
+            "label": "EYE_COCHAIN_TRIANGLE_null3",
+            "model": "COCHAIN_TRIANGLE",
+            "output": {
+              "bytes": 96,
+              "path": "generated/m95_1137/outputs/EYE_COCHAIN_TRIANGLE_null3.json",
+              "sha256": "8d895db9bdc85c01775f13e58d7218d2a03e9a9c47d5bacab13de9a71bc10e6e"
+            },
+            "seconds": 0.6239471250446513,
+            "status": "COMPLETE",
+            "tested": 27224
+          },
+          "case": 3,
+          "seed": 1137300003,
+          "status": "DEAD"
+        }
+      ],
+      "readable_text_selected": false,
+      "status": "DEAD"
     }
   ],
   "selected_Eye_decodes": 0
