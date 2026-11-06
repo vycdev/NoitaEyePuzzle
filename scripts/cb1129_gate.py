@@ -50,7 +50,7 @@ def select():
  write(R/'GATE_SELECTION_SEAL1129.json',dict(selections=selections,before_answer_access=True,outputs=pin(R/'GATE_OUTPUT_SEAL1129.json'),selector=pin(ROOT/'results/free_select_1076_20261105/SELECTOR1076.json')));clock('stage3_selection_sealed');checkpoint('stage3 seal fixed-selector choices before answer reveal')
 
 def grade():
- clock('stage3_grade_before');f=read(R/'GATE_FREEZE1129.json');assert all(sha(ROOT[p['path'])==p['sha256'] for p in f['runtime']);assert sha(ROOT/f['binary']['path'])==f['binary']['sha256'];seal=read(R/'GATE_INPUT_SEAL1129.json');sel=read(R/'GATE_SELECTION_SEAL1129.json');members={r['uid']:r['model'] for r in read(R/'MEMBERS1129.json')};plants=[]
+ clock('stage3_grade_before');f=read(R/'GATE_FREEZE1129.json');assert all(sha(ROOT/p['path'])==p['sha256'] for p in f['runtime']);assert sha(ROOT/f['binary']['path'])==f['binary']['sha256'];seal=read(R/'GATE_INPUT_SEAL1129.json');sel=read(R/'GATE_SELECTION_SEAL1129.json');members={r['uid']:r['model'] for r in read(R/'MEMBERS1129.json')};plants=[]
  for i,p in enumerate(seal['cases']):
   a=read(ROOT/p['answer']['path']);choice=next(s for s in sel['selections'] if s['kind']=='true' and s['case']==i);selected=read(ROOT/choice['selected']['path'])['selected'];correct=0;valid=False;residual=[]
   assert encrypt(a['model'],a['plaintext'],a['naming'],a['h'])==a['ciphertext']
