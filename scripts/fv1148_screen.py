@@ -14,7 +14,10 @@ def reduced_q(case):
  keys=list(itertools.permutations(range(q**d),A));images=set();calls=0
  for table in keys:
   for x in itertools.product(range(A),repeat=N):
-   ct=qtrifid_encode(reshape(list(x),lengths),dict(table=table),p,orientation,q=q,d=d);images.add(tuple(flatten(ct)));calls+=1
+   pp=reshape(list(x),lengths);ct=qtrifid_encode(pp,dict(table=table),p,orientation,q=q,d=d);images.add(tuple(flatten(ct)));calls+=1
+   for a,b in zip(pp,ct):
+    step=p or len(a)
+    for t in range(0,len(a),step):assert collections.Counter(v for z in a[t:t+step] for v in digits(table[z],q,d))==collections.Counter(v for z in b[t:t+step] for v in digits(z,q,d))
  predicted=set()
  for y in itertools.product(range(q**d),repeat=N):
   cells=qtrifid_cells(reshape(list(y),lengths),p,orientation,q=q,d=d)
@@ -149,6 +152,36 @@ def opening_witness(model,setting,seed,cap=25):
   assert encrypt(model,key,pt,setting)==ct==independent_encrypt(model,key,pt,setting)
   p=G/f'controls/opening_{model}_{setting.get("k",3)}.json';write(p,dict(model=model,setting=setting,key=key,plaintext=pt,ciphertext=ct));r.update(artifact=pin(p),facts=full_facts(ct),reencrypts=True)
  return r
+
+def identity_opening_witness(model,setting,seed):
+ # Independent, constructive full-size certificate, no solver cap. The
+ # identity matrix is a legal member of both Hill classes. Its existence
+ # suffices for opening compatibility; it is not the later random key prior.
+ N=sum(L);off=[sum(L[:b]) for b in range(9)];parent=list(range(N))
+ def root(x):
+  while parent[x]!=x:parent[x]=parent[parent[x]];x=parent[x]
+  return x
+ def join(a,b):parent[root(b)]=root(a)
+ for i,j,f in TREE:
+  for t in range(f):join(off[i]+t,off[j]+t)
+ for t,eq in enumerate(MASK):
+  if eq:join(t,off[1]+t)
+ join(5,off[3]+6)
+ edges=collections.defaultdict(set)
+ def neq(a,b):
+  a,b=root(a),root(b);assert a!=b;edges[a].add(b);edges[b].add(a)
+ for b,n in enumerate(L):
+  for t in range(n-1):neq(off[b]+t,off[b]+t+1)
+ for i,j,f in TREE:neq(off[i]+f,off[j]+f)
+ for t,eq in enumerate(MASK):
+  if not eq:neq(t,off[1]+t)
+ rng=random.Random(seed);colors={}
+ for v in sorted({root(i) for i in range(N)},key=lambda v:(-len(edges[v]),v)):
+  colors[v]=rng.choice([a for a in range(27) if a not in {colors[w] for w in edges[v] if w in colors}])
+ pt=[[colors[root(off[b]+t)] for t in range(n)] for b,n in enumerate(L)];n=3*setting['k'] if model=='HILL5' else setting['k'];key=dict(matrix=[[int(i==j) for j in range(n)] for i in range(n)]);ct=encrypt(model,key,pt,setting)
+ assert pt==ct==independent_encrypt(model,key,pt,setting);f=full_facts(ct);assert f['forks']==36 and f['mask49'] and f['no_doubles'] and f['F']
+ path=G/f'controls/identity_opening_{model}_{setting["k"]}.json';write(path,dict(model=model,setting=setting,key=key,plaintext=pt,ciphertext=ct))
+ return dict(status='CONSTRUCTIVE_WITNESS',artifact=pin(path),facts=f,reencrypts=True)
 
 def faults():
  rows=[]
