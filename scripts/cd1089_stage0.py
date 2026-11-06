@@ -1,7 +1,7 @@
 """Pin prior puzzle recipes and audit safe committed book reservations."""
 from cd1089_common import *
 STEPS={1004,*range(1006,1090)}
-DENY=['joint_long','jl964','longjob','long_job','long-job','lj1050','1045','1050','tt1015','tolerant_windows_1015','cl_census_anneal_1035','sp1083','starprop','jq1082','queue_run','m69_queue','er1087','embed_rebuild','jp1088','joint_passage','/generated/','/raw/','/truth/','/answers/']
+DENY=['joint_long','jl964','longjob','long_job','long-job','lj1050','1045','1050','tt1015','tolerant','cl_census_anneal_1035','sp1083','starprop','jq1082','queue_run','m69_queue','er1087','embed_rebuild','jp1088','joint_passage','/generated/','/raw/','/truth/','/answers/']
 
 def main():
  clock('stage0_before')

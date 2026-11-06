@@ -16,15 +16,15 @@ def frozen_nulls():
  return dict(nulls=rows,law=kernel,commitment='Four fresh1089seeded strict1084nulls are frozen as deterministic constructions of the fixed933packet SHA. Parent hash, source/binary hashes and seed uniquely determine each child or a frozen generation failure. No Eye or null packet bytes are accessed here. Child byte hashes are sealed after parent materialization and before any fitted call; no outcome conditioning or replacement is allowed.')
 
 def prepare():
- clock('stage3_freeze_before');ladder=read(R/'LADDER1089.json');gated=ladder['gated'];assert gated
+ clock('stage3_freeze_before');ladder=read(R/'LADDER1089.json');gated=ladder['gated'];assert gated and ladder.get('gate_phase')=='freshgate','Original gates are nonfresh diagnostics, not authorization'
  assert not(R/'EYE_ACCESS1089.json').exists()
  nullmeta=frozen_nulls();books=sources(5,'decoy');projections=read(R/'MENU_PROJECTIONS1089.json')['rows'];rows=[]
  remaining=max(0,10800-(dt.datetime.now(dt.timezone.utc)-START).total_seconds()-180)
  budget=min(3600,remaining*2/max(1,len(gated)))
  for name in gated:
-  state=read(R/f'STATUS_{name}1089.json');rung=state['rung'];menu=projections[rung];dp=decoys(SHAPES[rung],menu['entries'],books,f'rung{rung}');price=read(R/f'REFUTATION_{name}1089.json')['p95_seconds']
+  state=read(R/f'STATUS_{name}1089.json');assert state.get('gate_phase')=='freshgate';rung=state['rung'];menu=projections[rung];dp=decoys(SHAPES[rung],menu['entries'],books,f'rung{rung}');price=read(R/f'REFUTATION_{name}1089.json')['p95_seconds']
   prefix=min(menu['entries'],max(1,int(max(0,budget-300)/(10*price))))
-  rows.append(dict(recipe=name,rung=rung,shape=SHAPES[rung],real=menu['menu'],decoy=dp,menu_entries=menu['entries'],prefix_entries=prefix,unsubmitted_remainder=menu['entries']-prefix,p95_seconds=price,calls_per_entry=10,worker_seconds_budget=budget,gate=pin(R/f'{name}_gate{rung}_GRADE1089.json')))
+  rows.append(dict(recipe=name,rung=rung,shape=SHAPES[rung],real=menu['menu'],decoy=dp,menu_entries=menu['entries'],prefix_entries=prefix,unsubmitted_remainder=menu['entries']-prefix,p95_seconds=price,calls_per_entry=10,worker_seconds_budget=budget,gate=state['gate']))
  freeze=dict(before_Eye_or_null_packet_access=True,recipes=rows,nulls=nullmeta,scorer=pin(R/'SCORER1089.json'),decoder=pin(R/'DECODER_QUALIFICATION1089.json'),packet_sha256=PACKET_SHA,cap_seconds=300,workers=2,threads_per_worker=1,order='Entry index ascending. For each entry: four real-menu null calls, four decoy-menu null calls, real parent, decoy parent. Full legal witness texts are printed and sealed before continuation. A task-owned STOP_REVIEW marker makes all workers finish their current call and stop before another; only a same-menu resume after full-text review is allowed. No menu or settings are changed after access.',prefix='Frozen first-occurrence order from MENU_PROJECTIONS1089. Remaining entries are REQUEST_DRAFT_1089_READY, unsubmitted. Each recipe stops at its worker-seconds budget or Stage3 deadline; any interrupted prefix is reported literally.',A27_v3='report-only; no language objective or legality pruning; any substantive readable Eye continuation stops every search.',known_information='All nine published lengths, opening tree/mask and relabelled passages are already public; no fresh held-out structural prediction is claimed.')
  write(R/'EYE_FREEZE1089.json',freeze);clock('stage3_freeze_complete',gated=gated);checkpoint('freeze Eye menus four deterministic fresh nulls decoys order and caps before access')
 

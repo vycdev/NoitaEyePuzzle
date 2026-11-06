@@ -43,8 +43,32 @@ def recipe_run(name):
 def serial(names):
  for name in names:recipe_run(name)
 
+def audit_keys():
+ old={};fresh={};old_duplicate_pairs=[];fresh_count=0
+ for seal in sorted(R.glob('*_INPUT_SEAL1089.json')):
+  x=read(seal)
+  if x.get('phase')not in ['pilot','gate','freshgate']:continue
+  output=R/seal.name.replace('_INPUT_SEAL','_OUTPUT_SEAL');assert output.exists(),('Answers remain closed until cohort sealed',seal.name)
+  for c in x['cases']:
+   if not c['source_pass']:continue
+   ans=read(ROOT/c['answer']['path']);key=hashlib.sha256(canon(dict(recipe=x['recipe'],naming=ans['naming'],classmap=ans['classmap'])).encode()).hexdigest();label=seal.stem+':'+str(c['i'])
+   if x['phase']=='freshgate':
+    assert key not in fresh;fresh[key]=label;fresh_count+=1
+   else:
+    if key in old:old_duplicate_pairs.append([old[key],label])
+    old[key]=label
+ assert not(set(old)&set(fresh))
+ newbooks=read(R/'SOURCE_freshgate1089.json')['books'];prior=[]
+ for source in R.glob('SOURCE_*1089.json'):
+  if source.name!='SOURCE_freshgate1089.json':prior+=read(source)['books']
+ def fingerprints(b):return{b['raw']['sha256'],b['normalized']['sha256'],b['collapsed_sha256'],b['normalized_newline_sha256']}
+ oldhash=set().union(*(fingerprints(b)for b in prior));seen=set()
+ for b in newbooks:
+  hh=fingerprints(b);assert not hh&oldhash and not hh&seen;seen|=hh
+ write(R/'KEY_FRESHNESS1089.json',dict(status='PASS',fresh_successfully_generated_cases=fresh_count,all_corrected_keys_distinct_from_old_and_each_other=True,fresh_keys=fresh,old_duplicate_key_pairs=old_duplicate_pairs,corrected_books_disjoint_by_ID_and_all_four_hash_views=True,new_books=[b['book']for b in newbooks],scope='Post-seal literal key identity audit; disjoint seed identities and new book slot were already frozen before every corrected draw. Original repeated-key gates receive zero authorization credit.'))
+
 def reconcile():
- clock('corrected_stage2_reconcile_before');rows=[read(R/f'STATUS_{n}1089.json')for n in ADMITTED]
+ clock('corrected_stage2_reconcile_before');audit_keys();rows=[read(R/f'STATUS_{n}1089.json')for n in ADMITTED]
  for r in rows:
   if r['rung']is not None:assert r.get('gate_phase')=='freshgate',(r['recipe'],'missing valid fresh gate')
  old=R/'LADDER1089.json'
