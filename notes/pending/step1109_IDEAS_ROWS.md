@@ -8,4 +8,4 @@ MULTICARD implements exact common-word origin pairs and triples across each full
 |1|Finite tuple refinement is implemented soundly|Reduced parity-word/origin and full naming enumeration; full hidden plants/faults; coupling-off mutant|UNCLEAR for cipher evidence; controls pass|48 packets, 840 exact tuple tables, 16/16 plants, 16/16 faults, 122/122 legacy synthetic OPEN calls|
 |1|A higher product order is an economical next discrimination test|Synthetic one-template dense k4 common-word reachability price|UNCLEAR for power; rapid marginal saturation remains|83^4 = 47,458,321 states; one template 20.002 s, saturation clock 13; full k3 window already exhausted|
 
-NEXT: Build a shared-parity-history constraint checker on fresh synthetic Marathon90 packets, joining tuple witnesses before testing strict-null power.
+NEXT: Build a shared-parity-history constraint checker on fresh synthetic Marathon 90 packets, joining tuple witnesses before testing strict-null power.

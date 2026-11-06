@@ -145,7 +145,7 @@ All writes, caches, temporary files and bulk outputs are repository-local under 
 
 Compact receipts: [model freeze](../results/multicard_1109_20261106/MODEL_FREEZE1109.json), [controls](../results/multicard_1109_20261106/CONTROLS1109.json), [pilot seal](../results/multicard_1109_20261106/PILOT_INPUT_SEAL1109.json), [power](../results/multicard_1109_20261106/POWER1109.json), [independent recheck](../results/multicard_1109_20261106/INDEPENDENT_RECHECK1109.json), [seed replay](../results/multicard_1109_20261106/SEED_REPLAY1109.json), [product-order price](../results/multicard_1109_20261106/K4_PRICE1109.json), and [manifest](../results/multicard_1109_20261106/GENERATED_MANIFEST1109.json).
 
-NEXT: Build a shared-parity-history constraint checker on fresh synthetic Marathon90 packets, joining tuple witnesses before testing strict-null power.
+NEXT: Build a shared-parity-history constraint checker on fresh synthetic Marathon 90 packets, joining tuple witnesses before testing strict-null power.
 '''%(elapsed,'\n'.join(table),power['calls'],power['opens'],power['deaths'],summary['checker_k2_seconds'],summary['checker_k3_seconds'],summary['native_table_build_seconds'],summary['max_pair_saturation'],summary['max_triple_saturation'],k4['total_seconds'],k4['saturation'],format(math_comb(136,4),','),replay['independent_physical_reencryption_characters'],replay['synthetic_parents_regenerated'],audit['observations'],','.join(map(str,audit['missing_steps'])))
  for a,b in {
  'all **122/122 retained members**':'all **122/122 retained members**',
@@ -166,6 +166,15 @@ NEXT: Build a shared-parity-history constraint checker on fresh synthetic Marath
  'over1004and1006–1109':'over 1004 and 1006–1109','own1109descriptor':'own 1109 descriptor',
  'All160reserved':'All 160 reserved','ownedmc1109paths':'owned mc1109 paths',
  'Marathon90':'Marathon 90','136-clock body':'136-clock body',
+ 'body2 clocks100,102,104':'body 2 clocks 100, 102, 104',
+ 'all16 local':'all 16 local','and78,732':'and 78,732',
+ 'independently records zero members':'records zero members in its supplementary count',
+ 'totals5.340s':'totals 5.340 s','totals1731.567s':'totals 1731.567 s',
+ 'totals267.735s':'totals 267.735 s','clock**13**for':'clock **13** for',
+ '**four-clock':'** four-clock','in a136-clock':'in a 136-clock',
+ 'across56':'across 56','Historical1108family':'Historical 1108 family',
+ 'descriptors:1006':'descriptors: 1006',
+
  }.items():text=text.replace(a,b)
  (ROOT/'notes/MULTICARD_20261106.md').write_text(text)
  pending='''# Step1109 lane2 handoff
@@ -178,7 +187,7 @@ MULTICARD implements exact common-word origin pairs and triples across each full
 |1|Finite tuple refinement is implemented soundly|Reduced parity-word/origin and full naming enumeration; full hidden plants/faults; coupling-off mutant|UNCLEAR for cipher evidence; controls pass|48 packets, 840 exact tuple tables, 16/16 plants, 16/16 faults, 122/122 legacy synthetic OPEN calls|
 |1|A higher product order is an economical next discrimination test|Synthetic one-template dense k4 common-word reachability price|UNCLEAR for power; rapid marginal saturation remains|83^4 = 47,458,321 states; one template %.3f s, saturation clock %s; full k3 window already exhausted|
 
-NEXT: Build a shared-parity-history constraint checker on fresh synthetic Marathon90 packets, joining tuple witnesses before testing strict-null power.
+NEXT: Build a shared-parity-history constraint checker on fresh synthetic Marathon 90 packets, joining tuple witnesses before testing strict-null power.
 '''%(k4['total_seconds'],k4['saturation'])
  (ROOT/'notes/pending/step1109_IDEAS_ROWS.md').write_text(pending)
  clock('stage5_report_complete',awake_seconds_at_report=elapsed);checkpoint('stage5 POWER_WALL report manifest and owned ledger handoff')
