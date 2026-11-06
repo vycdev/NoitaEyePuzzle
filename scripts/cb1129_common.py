@@ -43,3 +43,6 @@ def sealed1122(name):
  if 'output' in x and 'rows' not in x:
   q=x['output'];assert sha(ROOT/q['path'])==q['sha256'];return read(ROOT/q['path'])
  return x
+
+def pattern(x):
+ seen={};return [seen.setdefault(v,len(seen)) for v in x]
