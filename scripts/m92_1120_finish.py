@@ -43,6 +43,7 @@ def all_keys():
  calls=[json.loads(z) for z in (G/'calls.jsonl').read_text().splitlines()];rows=[];keys=chars=cpkeys=0
  for row in calls:
   obj=read(ROOT/row['output']['path']);ct=parse_call(row);seen=set();cnt=0
+  if row['label'].startswith('EYE_'):assert row.get('count_only') and not obj.get('selected') and not obj.get('witnesses')
   for line in (ROOT/row['all_keys']['path']).read_text().splitlines():
    w=json.loads(line);assert sorted(w['naming'])==list(range(row['n'])) and 0<=w['key']<row['n'];k=(w['key'],tuple(w['naming']));assert k not in seen;seen.add(k)
    if 'text' in w:assert physical_literal(row['model'],w['key'],w['text'],w['naming'],row['n'],row['A'],row['switch'])==ct
@@ -85,6 +86,8 @@ def replay():
 def preservation():
  p=read(R/'PINS1120.json');assert all(sha(ROOT/f['path'])==f['sha256'] for f in p['files']);owner=(ROOT/'AGENTS.md').read_text().split('# Superseded:')[0];assert hashlib.sha256(owner.encode()).hexdigest()==p['owner_rule_sha256'];assert sha(G/'selector27.bin')==TABLE_SHA
  corechecks=[]
+ if (R/'CORE_COMPLETION_PROTOCOL1120.json').exists():
+  q=read(R/'CORE_COMPLETION_PROTOCOL1120.json')['source'];assert sha(ROOT/q['path'])==q['sha256'];assert read(R/'CORE_COMPLETION_CONTROLS1120.json')['status']=='PASS'
  if (R/'FREEZE1120.json').exists():
   fr=read(R/'FREEZE1120.json');assert all(sha(ROOT/f['path'])==f['sha256'] for f in fr['pins']+fr['binaries'])
   for r in read(R/'EYE_CENSUS1120.json')['rows']:
@@ -94,8 +97,12 @@ def preservation():
     assert literal_witness(r['model'],[f for f in x['facts'] if f['id']!=v['deleted_id']],v['assignment'])
     assert not literal_witness(r['model'],x['facts'],v['assignment'])
    corechecks.append(dict(model=r['model'],facts=len(x['facts']),minimal=x['status']=='DELETION_MINIMAL_CERTIFIED',necessity=len(x['necessity']),independent_literal=x['independent_literal']['status']))
+ dev=[]
+ for row in read(R/'PROPOSALS1120.json')['rows']:
+  for r in row['member_screens']:
+   x=read(ROOT/r['artifact']['path']);assert physical_literal(r['model'],x['q'],x['plaintext'],x['naming'])==x['ciphertext'];dev.append(r['model'])
  train=(G/'books/TRAIN11.txt').read_text();off=[sum(L[:i]) for i in range(9)];pt=[[ABC.index(c) for c in train[1000+o:1000+o+k]] for o,k in zip(off,L)];a=features(pt);b=independent_features(pt);old=read(ROOT/'results/free_select_1076_20261105/SCORER1076.json');assert all(abs(a[k]-b[k])<1e-7 and abs(a[k]-old['control'][k])<1e-7 for k in a)
- write(R/'PRESERVATION1120.json',dict(status='PASS',reference_pins=len(p['files']),owner_rule_unchanged=True,selector_and_v3_unchanged=True,v3_control=a,frozen_solver_pins_unchanged=True,core_checks=corechecks,source_packet_imports=1 if (R/'EYE_INPUT_RECEIPT1120.json').exists() else 0,shared_files_written=[],numerical_workers=1,prohibited_namespaces_unread=True,input_scope_exception=pin(R/'INPUT_SCOPE1120.json'),build_repair=pin(R/'BUILD_REPAIR1120.json') if (R/'BUILD_REPAIR1120.json').exists() else None))
+ write(R/'PRESERVATION1120.json',dict(status='PASS',reference_pins=len(p['files']),owner_rule_unchanged=True,selector_and_v3_unchanged=True,v3_control=a,frozen_solver_pins_unchanged=True,core_checks=corechecks,development_key_checks=dev,source_packet_imports=1 if (R/'EYE_INPUT_RECEIPT1120.json').exists() else 0,shared_files_written=[],numerical_workers=1,prohibited_namespaces_unread=True,input_scope_exception=pin(R/'INPUT_SCOPE1120.json'),build_repair=pin(R/'BUILD_REPAIR1120.json') if (R/'BUILD_REPAIR1120.json').exists() else None))
 def manifest():
  files=[pin(p) for p in sorted(G.rglob('*')) if p.is_file() and not any(v in p.relative_to(G).parts for v in ['cache','tmp']) and p.name!='.gitignore']
  write(R/'GENERATED_MANIFEST1120.json',dict(files=files,count=len(files),bytes=sum(x['bytes'] for x in files),excluded=['cache','tmp'],dependencies='Python3.12,numpy,ortools,clang++C++17; all numerical thread environment variables1; no installation.',regeneration='scripts/m92_1120_regenerate.py reconstructs synthetic pilot/control inputs and censuses in a fresh ignored directory, with no Git mutation and no Eye access. Public source URLs/hashes in PILOT_SOURCES1120, all seeds in PILOT1120/CONTROLS1120. Eye automatic regeneration is prohibited to preserve the single-import/gate rule.'))
