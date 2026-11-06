@@ -9,3 +9,5 @@ This excludes only the frozen numeric BLOCK3 naming with A4, while broader A4, C
 [Report and full counting table](notes/K0COUNT_20261106.md) · [Eye verdict](results/k0count_1152_20261106/EYE_VERDICT1152.json) · [Ledger](notes/IDEAS.md) · [Research map](research-map.html)
 
 NEXT: Test supplied-plaintext TC4 action recovery with the fixed frame and readers supplied.
+
+Step 1154 is building the TC4 decoder on synthetic packets. Step 1150 is folded: numeric reset Trifid periods 3–136 are exactly excluded; compression remains incomplete after its recorded execution-control incident. [TC4 work](notes/TCDEC_20261106.md) · [Step 1150](notes/FAMDIV3_20261106.md).
