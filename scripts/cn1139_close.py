@@ -46,8 +46,44 @@ def parse_run(path):
   assert not f.read().strip()
  return mode,blocks
 
+def recount_start():
+ from cn1139_eye import bucket
+ if not (R/'EYE1139.json').exists():return None
+ eye=read(R/'EYE1139.json');return dict(reported=eye,aggregate=bucket(),per_member={m['name']:dict(family=m['family'],**bucket()) for m in read(R/'MEMBERS1139.json')},per_family={f:bucket() for f in FAMILIES},per_source={s:bucket() for s in eye['per_source']},menu=read(G/'menus/real151.json'),bits={},calls=0)
+
+def recount_one(x,label,r,factor):
+ if x is None or not label.startswith('eye_'):return
+ match=re.fullmatch(r'eye_(.+)_p([0-4])_(real|decoy)(\d+)',label);assert match;uid,pi,kind,ci=match[1],int(match[2]),match[3],int(match[4]);e=x['menu'][ci];source=('1089:'+e['origin']) if e['menu_step']==1089 else '1132:'+e['source'];family=x['per_member'][uid]['family'];mask=1<<ci;bk=(uid,pi,kind);old=x['bits'].get(bk,0);assert not old&mask,'DUPLICATE_EYE_PAIR';x['bits'][bk]=old|mask
+ if r['status']=='CAPPED' and not r.get('controller_only'):x['bits'][(uid,pi,kind+'_cap')]=x['bits'].get((uid,pi,kind+'_cap'),0)|mask
+ if r.get('controller_only'):x['bits'][(uid,pi,kind+'_controller')]=x['bits'].get((uid,pi,kind+'_controller'),0)|mask
+ for target in [x['aggregate'],x['per_member'][uid],x['per_family'][family],x['per_source'][source]]:
+  for k in [kind] if pi==0 else ['null','null_'+kind]:
+   a=target[k];a['calls']+=1;a['empty']+=r['status']=='EMPTY';a['legal_calls']+=len(r['keys'])>0;a['witnesses']+=len(r['keys']);a['complete_sets']+=r['status']=='COMPLETE';a['complete_keys']+=factor*len(r['keys']) if r['status']!='CAPPED' else 0;a['caps']+=r['status']=='CAPPED'
+ x['calls']+=1
+
+def recount_finish(x):
+ if x is None:return
+ eye=x['reported'];receipts=read(ROOT/eye['receipts']['path'])
+ for rec in receipts:
+  if 'controller_interrupted_call' in rec:recount_one(x,rec['controller_interrupted_call']['label'],dict(status='CAPPED',keys=[],controller_only=True),1)
+ assert x['calls']==eye['calls']
+ fields=['calls','empty','legal_calls','witnesses','complete_sets','complete_keys','caps']
+ for group in ['aggregate','per_member','per_family','per_source']:
+  actual=x[group];reported=eye[group]
+  if group=='aggregate':actual={'ALL':actual};reported={'ALL':reported}
+  assert set(actual)==set(reported)
+  for name in actual:
+   for kind in ['real','decoy','null','null_real','null_decoy']:
+    for field in fields:assert actual[name][kind][field]==reported[name][kind][field],(group,name,kind,field)
+ paired=rc=dc=0
+ for uid in x['per_member']:
+  real=x['bits'].get((uid,0,'real'),0)&~x['bits'].get((uid,0,'real_controller'),0);decoy=x['bits'].get((uid,0,'decoy'),0)&~x['bits'].get((uid,0,'decoy_controller'),0);both=real&decoy;paired+=both.bit_count();rc+=(both&x['bits'].get((uid,0,'real_cap'),0)).bit_count();dc+=(both&x['bits'].get((uid,0,'decoy_cap'),0)).bit_count()
+ table=[[rc,paired-rc],[dc,paired-dc]];assert table==eye['Fisher']['table'];from scipy.stats import fisher_exact
+ assert abs(float(fisher_exact(table,alternative='greater').pvalue)-eye['Fisher']['pvalue'])<1e-14
+ write(R/'RECOUNT1139.json',dict(status='PASS',calls=x['calls'],duplicate_pairs=0,fields=fields,groupings=['aggregate','all122members','all8families','all16sources'],Fisher_table=table,Fisher_pvalue=eye['Fisher']['pvalue'],method='Independent serialized-input/raw-output recount; controller-interruptedattempts explicitlyseparate. Unique member/parent/menu/index bitsets independently rebuild paired Fisher exposures. No original Eye import.'))
+
 def literal_runs():
- clock('stage5_literal_before');receipts=[];calls=keys=characters=0;maxover=0.;status=collections.Counter()
+ clock('stage5_literal_before');receipts=[];calls=keys=characters=0;maxover=0.;status=collections.Counter();eye_recount=recount_start()
  for inp in sorted((G/'runs').rglob('*.txt')):
   out=inp.with_suffix('.jsonl');assert out.exists();mode,blocks=parse_run(inp);parsed=inp.with_name(inp.stem+'_parsed.json');saved=read(parsed) if parsed.exists() else [];one_calls=one_keys=one_chars=0
   with out.open() as o:
@@ -65,10 +101,10 @@ def literal_runs():
      for k in r['keys']:
       if mode:assert k['h']==[a%2 for a in range(m['A'])]
       pt=physical(m,ct,k);assert literal_encrypt(m,pt,k)==ct;assert all(all(c<0 or c==a for c,a in zip(cr,row)) for cr,row in zip(j['crib'],pt));assert literal_decrypt(m,ct,k['inverse_naming'])==pt;one_keys+=1;one_chars+=sum(map(len,pt))
-     one_calls+=1;status[r['status']]+=1
+     recount_one(eye_recount,r['label'],r,factor);one_calls+=1;status[r['status']]+=1
    assert not o.read().strip()
   assert len(saved)==one_calls or not saved;calls+=one_calls;keys+=one_keys;characters+=one_chars;receipts.append(dict(input=pin(inp),output=pin(out),calls=one_calls,key_references=one_keys,characters=one_chars))
- choice_checks=[];membermap={m['name']:m for m in read(R/'MEMBERS1139.json')}
+ recount_finish(eye_recount);choice_checks=[];membermap={m['name']:m for m in read(R/'MEMBERS1139.json')}
  for phase in ['PILOT','GATE']:
   sp=R/f'{phase}_SELECTION_SEAL1139.json'
   if not sp.exists():continue
@@ -154,7 +190,7 @@ def ledger_map(power,eye,lit):
  write(mp,data)
 
 def main():
- clock('stage5_before');literal_runs();seed_replay();checkpoint('stage5 independent literal reencryption and seed seal recount');subprocess.run(['git','-c','pack.threads=1','fetch','origin','main'],check=True);folded=fold('closing');power,eye,lit=report();ledger_map(power,eye,lit);pins=read(R/'PINS1139.json');assert all(sha(ROOT/p['path'])==p['sha256'] for p in pins['files']);assert hashlib.sha256((ROOT/'AGENTS.md').read_text().split('# Superseded:')[0].encode()).hexdigest()==pins['owner_gate_sha256']
+ clock('stage5_before');literal_runs();seed_replay();checkpoint('stage5 independent literal reencryption and seed seal recount');subprocess.run(['git','-c','pack.threads=1','fetch','origin','main'],check=True);subprocess.run(['git','-c','pack.threads=1','pull','--rebase','origin','main'],check=True);folded=fold('closing');power,eye,lit=report();ledger_map(power,eye,lit);pins=read(R/'PINS1139.json');assert all(sha(ROOT/p['path'])==p['sha256'] for p in pins['files']);assert hashlib.sha256((ROOT/'AGENTS.md').read_text().split('# Superseded:')[0].encode()).hexdigest()==pins['owner_gate_sha256']
  if (R/'FREEZE1139.json').exists():
   f=read(R/'FREEZE1139.json')
   for k in ['consumer','runner','binary','controller','soundness','controls','replay','power','price','menu','prefix','actual_null_sample','models','null_law','null_detector','selector','scorer']:

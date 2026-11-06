@@ -45,10 +45,9 @@ def audit():
 
 def fold(label):
  raw=(ROOT/'notes/IDEAS.md').read_bytes();rows=[];deferred=[]
- # The task permits only final1135/1138handoffs.1137already folded1135.
- for step in [1135,1138]:
-  p=ROOT/f'notes/pending/step{step}_IDEAS_ROWS.md';rel=str(p.relative_to(ROOT))
-  if not p.exists():continue
+ # Only finalorigin/mainhandoffs are read;1137already folded1135.
+ for p in sorted((ROOT/'notes/pending').glob('*_IDEAS_ROWS.md')):
+  step=int(re.search(r'step(\d+)',p.name)[1]);rel=str(p.relative_to(ROOT))
   log=subprocess.check_output(['git','log','origin/main','--format=%H %s','--grep='+str(step)],text=True)
   closes=[s for s in log.splitlines() if re.search(r'final.*(close|deliver|report|audit|verification)|closeout|handoff|closing',s,re.I)]
   if not closes:deferred.append(dict(path=rel,reason='No final close on origin/main; handoff unread'));continue
