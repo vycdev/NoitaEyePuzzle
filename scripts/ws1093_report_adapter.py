@@ -25,6 +25,12 @@ def qualify():
  expected=read(ROOT/'results/exact_census2_1075_20261105/A27_V3_PIN1075.json')['local_table']['sha256'];assert sha(G/'readability27.npy')==expected
  write(R/'A27_REPORT_QUALIFICATION1093.json',dict(status='PASS',report_only=True,table=pin(G/'readability27.npy'),same_pinned1075_table=True,training=[pin(G/f'books/A27_{b}.txt') for b in [11,84]],sources=sources,equations=pin(ROOT/'scripts/ec1075_readability.py'),initial_cache_precheck=initial,correction='The1076cache uses a different normalization and regenerated80e170ca, not frozen1075table2b01ef8c. The asserted precheck stopped before anyEyeaccess. PublicPG11/84 fetched and normalized by unchanged1075fetch to reproduce the exact pinnedtable. Original adapterreceipt preserved; no solver,selector,gate orEyeclass changed.'))
  clock('A27_report_table_qualified');checkpoint('qualify report-only A27 table from available public cache')
+def final_pin():
+ assert not list(R.glob('*_EYE_ACCESS1093.json'))
+ q=read(R/'A27_REPORT_QUALIFICATION1093.json');assert q['status']=='PASS'
+ write(R/'A27_REPORT_CORRECTION1093.json',dict(before_any_eye_access=True,initial_adapter=pin(R/'A27_REPORT_ADAPTER1093.json'),qualification=pin(R/'A27_REPORT_QUALIFICATION1093.json'),final_wrapper=pin(ROOT/'scripts/ws1093_eye.py'),correction='Initial report-cache equivalence assertion was wrong; hash precheck caught80e170ca versus pinned2b01ef8c before anyEyeaccess. Exact1075normalization regenerated pinnedtable from publicPG11/84. Final wrapper requires those qualified source hashes; report equations/thresholds unchanged. No selection/census/budget/grade change, no solver orEye replay.'))
+ clock('A27_report_correction_sealed');checkpoint('seal exact report-table correction before any Eye access')
 if __name__=='__main__':
- if len(sys.argv)>1:qualify()
+ if len(sys.argv)>1 and sys.argv[1]=='final_pin':final_pin()
+ elif len(sys.argv)>1:qualify()
  else:main()
