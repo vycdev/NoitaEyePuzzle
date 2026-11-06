@@ -1,0 +1,1009 @@
+{
+  "Eye_parent_nulls": 4,
+  "Eye_reads": 0,
+  "POWERED": [
+    "TRIANGLE_RANK",
+    "SYMMETRIC_RANK",
+    "RECIPROCAL_RANK",
+    "FIBONACCI_RANK",
+    "GRAY_JUMP"
+  ],
+  "PRICED": true,
+  "conservative_price_seconds": 1125,
+  "external_call_timeout": 45,
+  "models": [
+    {
+      "POWERED": false,
+      "anatomy": [
+        {
+          "case": 0,
+          "null_ok": false,
+          "null_status": "NULL_BUILD_ATTEMPT_CAP",
+          "plant_status": "COMPLETE",
+          "plant_success": true,
+          "true_key_retained": true
+        },
+        {
+          "case": 1,
+          "null_ok": true,
+          "null_status": "COMPLETE",
+          "plant_status": "COMPLETE",
+          "plant_success": true,
+          "true_key_retained": true
+        }
+      ],
+      "correct": [
+        1018,
+        1018
+      ],
+      "model": "SQUARE_RANK",
+      "null_keys": [
+        null,
+        0
+      ],
+      "null_status": [
+        "NULL_BUILD_ATTEMPT_CAP",
+        "COMPLETE"
+      ],
+      "plant_keys": [
+        27,
+        27
+      ],
+      "verdict": "UNPOWERED"
+    },
+    {
+      "POWERED": true,
+      "anatomy": [
+        {
+          "case": 0,
+          "null_ok": true,
+          "null_status": "COMPLETE",
+          "plant_status": "COMPLETE",
+          "plant_success": true,
+          "true_key_retained": true
+        },
+        {
+          "case": 1,
+          "null_ok": true,
+          "null_status": "COMPLETE",
+          "plant_status": "COMPLETE",
+          "plant_success": true,
+          "true_key_retained": true
+        }
+      ],
+      "correct": [
+        1018,
+        1018
+      ],
+      "model": "TRIANGLE_RANK",
+      "null_keys": [
+        0,
+        0
+      ],
+      "null_status": [
+        "COMPLETE",
+        "COMPLETE"
+      ],
+      "plant_keys": [
+        27,
+        27
+      ],
+      "verdict": "POWERED"
+    },
+    {
+      "POWERED": true,
+      "anatomy": [
+        {
+          "case": 0,
+          "null_ok": true,
+          "null_status": "COMPLETE",
+          "plant_status": "COMPLETE",
+          "plant_success": true,
+          "true_key_retained": true
+        },
+        {
+          "case": 1,
+          "null_ok": true,
+          "null_status": "COMPLETE",
+          "plant_status": "COMPLETE",
+          "plant_success": true,
+          "true_key_retained": true
+        }
+      ],
+      "correct": [
+        1018,
+        1018
+      ],
+      "model": "SYMMETRIC_RANK",
+      "null_keys": [
+        0,
+        0
+      ],
+      "null_status": [
+        "COMPLETE",
+        "COMPLETE"
+      ],
+      "plant_keys": [
+        108,
+        27
+      ],
+      "verdict": "POWERED"
+    },
+    {
+      "POWERED": true,
+      "anatomy": [
+        {
+          "case": 0,
+          "null_ok": true,
+          "null_status": "COMPLETE",
+          "plant_status": "COMPLETE",
+          "plant_success": true,
+          "true_key_retained": true
+        },
+        {
+          "case": 1,
+          "null_ok": true,
+          "null_status": "COMPLETE",
+          "plant_status": "COMPLETE",
+          "plant_success": true,
+          "true_key_retained": true
+        }
+      ],
+      "correct": [
+        1027,
+        1018
+      ],
+      "model": "RECIPROCAL_RANK",
+      "null_keys": [
+        0,
+        0
+      ],
+      "null_status": [
+        "COMPLETE",
+        "COMPLETE"
+      ],
+      "plant_keys": [
+        27,
+        27
+      ],
+      "verdict": "POWERED"
+    },
+    {
+      "POWERED": true,
+      "anatomy": [
+        {
+          "case": 0,
+          "null_ok": true,
+          "null_status": "COMPLETE",
+          "plant_status": "COMPLETE",
+          "plant_success": true,
+          "true_key_retained": true
+        },
+        {
+          "case": 1,
+          "null_ok": true,
+          "null_status": "COMPLETE",
+          "plant_status": "COMPLETE",
+          "plant_success": true,
+          "true_key_retained": true
+        }
+      ],
+      "correct": [
+        1018,
+        1018
+      ],
+      "model": "FIBONACCI_RANK",
+      "null_keys": [
+        0,
+        0
+      ],
+      "null_status": [
+        "COMPLETE",
+        "COMPLETE"
+      ],
+      "plant_keys": [
+        27,
+        27
+      ],
+      "verdict": "POWERED"
+    },
+    {
+      "POWERED": true,
+      "anatomy": [
+        {
+          "case": 0,
+          "null_ok": true,
+          "null_status": "COMPLETE",
+          "plant_status": "COMPLETE",
+          "plant_success": true,
+          "true_key_retained": true
+        },
+        {
+          "case": 1,
+          "null_ok": true,
+          "null_status": "COMPLETE",
+          "plant_status": "COMPLETE",
+          "plant_success": true,
+          "true_key_retained": true
+        }
+      ],
+      "correct": [
+        1018,
+        1018
+      ],
+      "model": "GRAY_JUMP",
+      "null_keys": [
+        0,
+        0
+      ],
+      "null_status": [
+        "COMPLETE",
+        "COMPLETE"
+      ],
+      "plant_keys": [
+        27,
+        27
+      ],
+      "verdict": "POWERED"
+    }
+  ],
+  "owner_gate_credit": 0,
+  "per_call_cap": 40,
+  "rows": [
+    {
+      "A27_v3": {
+        "accepted_v3": false,
+        "ascending_pair_fraction": 0.5151515151515151,
+        "llr": -2.3003155852714365,
+        "oov_chars": 358,
+        "pair_count": 165,
+        "repeat_trigram_fraction": 0.0,
+        "score": -2459.548210841964,
+        "unigram_cost": 1491.3567039650204
+      },
+      "case": 0,
+      "correct": 1018,
+      "model": "SQUARE_RANK",
+      "null_keys": null,
+      "null_ok": false,
+      "null_readable": false,
+      "null_seconds": 0,
+      "null_status": "NULL_BUILD_ATTEMPT_CAP",
+      "plant_keys": 27,
+      "plant_status": "COMPLETE",
+      "plant_success": true,
+      "residual_coordinates": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          4,
+          0
+        ],
+        [
+          5,
+          0
+        ],
+        [
+          6,
+          0
+        ],
+        [
+          7,
+          0
+        ],
+        [
+          8,
+          0
+        ]
+      ],
+      "residuals_certified": true,
+      "seconds": 2.47034875000827,
+      "selected_reencrypts": true,
+      "total": 1027,
+      "true_key_retained": true
+    },
+    {
+      "A27_v3": {
+        "accepted_v3": false,
+        "ascending_pair_fraction": 0.4785276073619632,
+        "llr": -1.7779631367642728,
+        "oov_chars": 397,
+        "pair_count": 163,
+        "repeat_trigram_fraction": 0.0,
+        "score": -2315.206263807543,
+        "unigram_cost": 1473.9167040724071
+      },
+      "case": 1,
+      "correct": 1018,
+      "model": "SQUARE_RANK",
+      "null_keys": 0,
+      "null_ok": true,
+      "null_readable": false,
+      "null_seconds": 1.5605598330148496,
+      "null_status": "COMPLETE",
+      "plant_keys": 27,
+      "plant_status": "COMPLETE",
+      "plant_success": true,
+      "residual_coordinates": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          4,
+          0
+        ],
+        [
+          5,
+          0
+        ],
+        [
+          6,
+          0
+        ],
+        [
+          7,
+          0
+        ],
+        [
+          8,
+          0
+        ]
+      ],
+      "residuals_certified": true,
+      "seconds": 3.168322709039785,
+      "selected_reencrypts": true,
+      "total": 1027,
+      "true_key_retained": true
+    },
+    {
+      "A27_v3": {
+        "accepted_v3": false,
+        "ascending_pair_fraction": 0.38666666666666666,
+        "llr": -2.203651284726695,
+        "oov_chars": 308,
+        "pair_count": 150,
+        "repeat_trigram_fraction": 0.0,
+        "score": -2275.6564615553175,
+        "unigram_cost": 1377.3683666464876
+      },
+      "case": 0,
+      "correct": 1018,
+      "model": "TRIANGLE_RANK",
+      "null_keys": 0,
+      "null_ok": true,
+      "null_readable": false,
+      "null_seconds": 1.6999965840368532,
+      "null_status": "COMPLETE",
+      "plant_keys": 27,
+      "plant_status": "COMPLETE",
+      "plant_success": true,
+      "residual_coordinates": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          4,
+          0
+        ],
+        [
+          5,
+          0
+        ],
+        [
+          6,
+          0
+        ],
+        [
+          7,
+          0
+        ],
+        [
+          8,
+          0
+        ]
+      ],
+      "residuals_certified": true,
+      "seconds": 1.8288176670321263,
+      "selected_reencrypts": true,
+      "total": 1027,
+      "true_key_retained": true
+    },
+    {
+      "A27_v3": {
+        "accepted_v3": false,
+        "ascending_pair_fraction": 0.47619047619047616,
+        "llr": -1.5996524998539345,
+        "oov_chars": 330,
+        "pair_count": 168,
+        "repeat_trigram_fraction": 0.0,
+        "score": -2120.447308962118,
+        "unigram_cost": 1559.3821041991632
+      },
+      "case": 1,
+      "correct": 1018,
+      "model": "TRIANGLE_RANK",
+      "null_keys": 0,
+      "null_ok": true,
+      "null_readable": false,
+      "null_seconds": 1.776576208008919,
+      "null_status": "COMPLETE",
+      "plant_keys": 27,
+      "plant_status": "COMPLETE",
+      "plant_success": true,
+      "residual_coordinates": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          4,
+          0
+        ],
+        [
+          5,
+          0
+        ],
+        [
+          6,
+          0
+        ],
+        [
+          7,
+          0
+        ],
+        [
+          8,
+          0
+        ]
+      ],
+      "residuals_certified": true,
+      "seconds": 1.7667318750172853,
+      "selected_reencrypts": true,
+      "total": 1027,
+      "true_key_retained": true
+    },
+    {
+      "A27_v3": {
+        "accepted_v3": true,
+        "ascending_pair_fraction": 0.5235294117647059,
+        "llr": -1.6440954806546328,
+        "oov_chars": 294,
+        "pair_count": 170,
+        "repeat_trigram_fraction": 0.0,
+        "score": -1973.938213112906,
+        "unigram_cost": 1431.8899133766072
+      },
+      "case": 0,
+      "correct": 1018,
+      "model": "SYMMETRIC_RANK",
+      "null_keys": 0,
+      "null_ok": true,
+      "null_readable": false,
+      "null_seconds": 1.6290306670125574,
+      "null_status": "COMPLETE",
+      "plant_keys": 108,
+      "plant_status": "COMPLETE",
+      "plant_success": true,
+      "residual_coordinates": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          4,
+          0
+        ],
+        [
+          5,
+          0
+        ],
+        [
+          6,
+          0
+        ],
+        [
+          7,
+          0
+        ],
+        [
+          8,
+          0
+        ]
+      ],
+      "residuals_certified": true,
+      "seconds": 2.103817750001326,
+      "selected_reencrypts": true,
+      "total": 1027,
+      "true_key_retained": true
+    },
+    {
+      "A27_v3": {
+        "accepted_v3": false,
+        "ascending_pair_fraction": 0.49693251533742333,
+        "llr": -1.8585230232846017,
+        "oov_chars": 233,
+        "pair_count": 163,
+        "repeat_trigram_fraction": 0.0,
+        "score": -2191.2289774762967,
+        "unigram_cost": 1372.0482495922615
+      },
+      "case": 1,
+      "correct": 1018,
+      "model": "SYMMETRIC_RANK",
+      "null_keys": 0,
+      "null_ok": true,
+      "null_readable": false,
+      "null_seconds": 2.0157209589960985,
+      "null_status": "COMPLETE",
+      "plant_keys": 27,
+      "plant_status": "COMPLETE",
+      "plant_success": true,
+      "residual_coordinates": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          4,
+          0
+        ],
+        [
+          5,
+          0
+        ],
+        [
+          6,
+          0
+        ],
+        [
+          7,
+          0
+        ],
+        [
+          8,
+          0
+        ]
+      ],
+      "residuals_certified": true,
+      "seconds": 3.2127804580377415,
+      "selected_reencrypts": true,
+      "total": 1027,
+      "true_key_retained": true
+    },
+    {
+      "A27_v3": {
+        "accepted_v3": false,
+        "ascending_pair_fraction": 0.5165562913907285,
+        "llr": -1.975671767896301,
+        "oov_chars": 382,
+        "pair_count": 151,
+        "repeat_trigram_fraction": 0.0,
+        "score": -2294.7845423730128,
+        "unigram_cost": 1326.1738885468005
+      },
+      "case": 0,
+      "correct": 1027,
+      "model": "RECIPROCAL_RANK",
+      "null_keys": 0,
+      "null_ok": true,
+      "null_readable": false,
+      "null_seconds": 1.904572792002,
+      "null_status": "COMPLETE",
+      "plant_keys": 27,
+      "plant_status": "COMPLETE",
+      "plant_success": true,
+      "residual_coordinates": [],
+      "residuals_certified": true,
+      "seconds": 2.371769499965012,
+      "selected_reencrypts": true,
+      "total": 1027,
+      "true_key_retained": true
+    },
+    {
+      "A27_v3": {
+        "accepted_v3": false,
+        "ascending_pair_fraction": 0.49390243902439024,
+        "llr": -1.0042130354862744,
+        "oov_chars": 313,
+        "pair_count": 164,
+        "repeat_trigram_fraction": 0.0,
+        "score": -2406.9739871648603,
+        "unigram_cost": 1502.3661108928543
+      },
+      "case": 1,
+      "correct": 1018,
+      "model": "RECIPROCAL_RANK",
+      "null_keys": 0,
+      "null_ok": true,
+      "null_readable": false,
+      "null_seconds": 1.7561269580037333,
+      "null_status": "COMPLETE",
+      "plant_keys": 27,
+      "plant_status": "COMPLETE",
+      "plant_success": true,
+      "residual_coordinates": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          4,
+          0
+        ],
+        [
+          5,
+          0
+        ],
+        [
+          6,
+          0
+        ],
+        [
+          7,
+          0
+        ],
+        [
+          8,
+          0
+        ]
+      ],
+      "residuals_certified": true,
+      "seconds": 2.153204292000737,
+      "selected_reencrypts": true,
+      "total": 1027,
+      "true_key_retained": true
+    },
+    {
+      "A27_v3": {
+        "accepted_v3": false,
+        "ascending_pair_fraction": 0.49079754601226994,
+        "llr": -1.6767140022743061,
+        "oov_chars": 341,
+        "pair_count": 163,
+        "repeat_trigram_fraction": 0.0,
+        "score": -2242.172104200035,
+        "unigram_cost": 1403.5005461796034
+      },
+      "case": 0,
+      "correct": 1018,
+      "model": "FIBONACCI_RANK",
+      "null_keys": 0,
+      "null_ok": true,
+      "null_readable": false,
+      "null_seconds": 2.569233875023201,
+      "null_status": "COMPLETE",
+      "plant_keys": 27,
+      "plant_status": "COMPLETE",
+      "plant_success": true,
+      "residual_coordinates": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          4,
+          0
+        ],
+        [
+          5,
+          0
+        ],
+        [
+          6,
+          0
+        ],
+        [
+          7,
+          0
+        ],
+        [
+          8,
+          0
+        ]
+      ],
+      "residuals_certified": true,
+      "seconds": 1.5405691659543663,
+      "selected_reencrypts": true,
+      "total": 1027,
+      "true_key_retained": true
+    },
+    {
+      "A27_v3": {
+        "accepted_v3": false,
+        "ascending_pair_fraction": 0.5374149659863946,
+        "llr": -1.3408513048396833,
+        "oov_chars": 337,
+        "pair_count": 147,
+        "repeat_trigram_fraction": 0.0,
+        "score": -2302.404656702672,
+        "unigram_cost": 1349.2163892094488
+      },
+      "case": 1,
+      "correct": 1018,
+      "model": "FIBONACCI_RANK",
+      "null_keys": 0,
+      "null_ok": true,
+      "null_readable": false,
+      "null_seconds": 1.8651318330084905,
+      "null_status": "COMPLETE",
+      "plant_keys": 27,
+      "plant_status": "COMPLETE",
+      "plant_success": true,
+      "residual_coordinates": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          4,
+          0
+        ],
+        [
+          5,
+          0
+        ],
+        [
+          6,
+          0
+        ],
+        [
+          7,
+          0
+        ],
+        [
+          8,
+          0
+        ]
+      ],
+      "residuals_certified": true,
+      "seconds": 1.7523071669857018,
+      "selected_reencrypts": true,
+      "total": 1027,
+      "true_key_retained": true
+    },
+    {
+      "A27_v3": {
+        "accepted_v3": false,
+        "ascending_pair_fraction": 0.48148148148148145,
+        "llr": -0.8671479323920404,
+        "oov_chars": 389,
+        "pair_count": 135,
+        "repeat_trigram_fraction": 0.0,
+        "score": -2196.9480267847366,
+        "unigram_cost": 1356.2877827406148
+      },
+      "case": 0,
+      "correct": 1018,
+      "model": "GRAY_JUMP",
+      "null_keys": 0,
+      "null_ok": true,
+      "null_readable": false,
+      "null_seconds": 1.8621452920488082,
+      "null_status": "COMPLETE",
+      "plant_keys": 27,
+      "plant_status": "COMPLETE",
+      "plant_success": true,
+      "residual_coordinates": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          4,
+          0
+        ],
+        [
+          5,
+          0
+        ],
+        [
+          6,
+          0
+        ],
+        [
+          7,
+          0
+        ],
+        [
+          8,
+          0
+        ]
+      ],
+      "residuals_certified": true,
+      "seconds": 1.5915257079759613,
+      "selected_reencrypts": true,
+      "total": 1027,
+      "true_key_retained": true
+    },
+    {
+      "A27_v3": {
+        "accepted_v3": false,
+        "ascending_pair_fraction": 0.5333333333333333,
+        "llr": -1.7560775677592477,
+        "oov_chars": 357,
+        "pair_count": 165,
+        "repeat_trigram_fraction": 0.0,
+        "score": -2427.203040401776,
+        "unigram_cost": 1519.8375240606388
+      },
+      "case": 1,
+      "correct": 1018,
+      "model": "GRAY_JUMP",
+      "null_keys": 0,
+      "null_ok": true,
+      "null_readable": false,
+      "null_seconds": 1.5460227910079993,
+      "null_status": "COMPLETE",
+      "plant_keys": 27,
+      "plant_status": "COMPLETE",
+      "plant_success": true,
+      "residual_coordinates": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          4,
+          0
+        ],
+        [
+          5,
+          0
+        ],
+        [
+          6,
+          0
+        ],
+        [
+          7,
+          0
+        ],
+        [
+          8,
+          0
+        ]
+      ],
+      "residuals_certified": true,
+      "seconds": 2.2953875830280595,
+      "selected_reencrypts": true,
+      "total": 1027,
+      "true_key_retained": true
+    }
+  ]
+}
