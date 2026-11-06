@@ -46,7 +46,7 @@ def grade_plants(seal,rows,members,rung):
     return out
 
 def evaluate():
-    clock('stage2_answer_evaluation_before');seal=read(R/'PILOT_INPUT_SEAL1122.json');outputs=output_seal('PILOT_OUTPUT_SEAL1122.json');rows=outputs['rows'];members={m['uid']:m['model'] for m in read(R/'MEMBERS1122.json') if m['uid'] in IDS};freeze=read(R/'PILOT_FREEZE1122.json')
+    clock('stage2_answer_evaluation_before');seal=read(R/'PILOT_INPUT_SEAL1122.json');outputs=output_seal('COMPLETION_OUTPUT_SEAL1122.json' if (R/'COMPLETION_OUTPUT_SEAL1122.json').exists() else 'PILOT_OUTPUT_SEAL1122.json');rows=outputs['rows'];members={m['uid']:m['model'] for m in read(R/'MEMBERS1122.json') if m['uid'] in IDS};freeze=read(R/'PILOT_FREEZE1122.json')
     # The source, native solver and selector commitments cannot change after the
     # input freeze. The administrative sampler amendment is separately preserved.
     for k in ['solver','binary','source_law','selector','scorer','menus']:assert sha(ROOT/freeze[k]['path'])==freeze[k]['sha256'],k
@@ -75,7 +75,7 @@ def evaluate():
         prices.append(dict(rung=rung,full_real_entries=entries,full_equal_decoy_entries=entries,parents=5,all_trial_members=40,forecast_seconds=entries*perentry,largest_ranked_subset_each=fit,subset_forecast_seconds=fit*perentry,remaining_each=entries-fit,all672calls_decisive=decisive,complete_price_certificate=decisive and fit>=1,PRICED=decisive and fit>=1,cost_rule='1.5*maximum measured wall per call *40members*2menus*5parents. Every frozen crib is run on Eye and4nulls. Includes launch/circuit setup. Caps cannot price complete key census.'))
     eligible=[p['rung'] for p in ladder if p['powered'] and next(v['PRICED'] for v in prices if v['rung']==p['rung'])];selected=min(eligible) if eligible else None
     verdict='POWERED_AND_PRICED' if selected else 'CRIBSHARE_WALL' if not any(p['powered'] for p in ladder) else 'POWERED_UNPRICED'
-    write(R/'PILOT1122.json',dict(status=verdict,rungs=ladder,prices=prices,selected_rung=selected,Eye_reads=0,owner_gate_credit=0,gate_authorized=selected is not None,total_calls=len(rows),total_skips=len(outputs['skips']),total_nodes=sum(r['result']['nodes'] for r in rows),total_search_seconds=sum(r['result']['seconds'] for r in rows),total_wall_seconds=sum(r['result']['wall_seconds'] for r in rows)))
+    write(R/'PILOT1122.json',dict(status=verdict,rungs=ladder,prices=prices,selected_rung=selected,Eye_reads=0,owner_gate_credit=0,scheduling_completion=pin(R/'COMPLETION_OUTPUT_SEAL1122.json') if (R/'COMPLETION_OUTPUT_SEAL1122.json').exists() else None,gate_authorized=selected is not None,total_calls=len(rows),total_skips=len(outputs['skips']),total_nodes=sum(r['result']['nodes'] for r in rows),total_search_seconds=sum(r['result']['seconds'] for r in rows),total_wall_seconds=sum(r['result']['wall_seconds'] for r in rows)))
     write(G/'anatomy.json',dict(status=verdict,calls=anatomy,interpretation='Caps remain UNKNOWN. Full crib constraints fix shared map/naming jointly; short cribs may leave many letter actions and glyph origins free. Prefix depth and consumed cells are visited profiles, not complete tree counts.'))
     write(R/'CRIBSHARE_ANATOMY1122.json',dict(status=verdict,output=pin(G/'anatomy.json'),calls=len(anatomy),capped_calls=sum(r['status']=='CAPPED' for r in anatomy),qualification='Full per-call profiles remain in ignored bulk, bound by exact SHA256/size; capsUNKNOWN.'))
     remainder=[p for p in prices if p['remaining_each']]

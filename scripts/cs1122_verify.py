@@ -29,7 +29,7 @@ def verify():
     for phase,seedbase in [('pilot',1122250000),('gate',1122450000)]:
         sealname=f'{phase.upper()}_INPUT_SEAL1122.json'
         if not (R/sealname).exists():continue
-        seal=read(R/sealname);outs=output_seal(f'{phase.upper()}_OUTPUT_SEAL1122.json')
+        seal=read(R/sealname);outs=output_seal('COMPLETION_OUTPUT_SEAL1122.json' if phase=='pilot' and (R/'COMPLETION_OUTPUT_SEAL1122.json').exists() else f'{phase.upper()}_OUTPUT_SEAL1122.json')
         for row in outs['rows']:
             m=members[row['uid']];r=read(ROOT/row['result']['output']['path']);ct=read(ROOT/seal['nulls' if row['kind']=='null' else 'cases'][row['case']]['packet']['path'])['ciphertext']
             for k in ['input','output']:assert sha(ROOT/row['result'][k]['path'])==row['result'][k]['sha256']
