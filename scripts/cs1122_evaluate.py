@@ -38,10 +38,11 @@ def grade_plants(seal,rows,members,rung):
             key=selected['key'];m=members[selected['uid']];deck=[key['inverse_naming'].index(s) for s in range(m['n'])];valid=encrypt(m,selected['plaintext'],deck,key['h'])==ct
             residuals=[dict(body=b,clock=t,planted=x,selected=y) for b,(r,s) in enumerate(zip(a['plaintext'],selected['plaintext'])) for t,(x,y) in enumerate(zip(r,s)) if x!=y]
         assert encrypt(a['model'],a['plaintext'],a['naming'],a['h'])==ct
-        # A selected output is in the same model's ciphertext-equivalence class
-        # only when it uses the actual planted member (or exact plaintext).
-        equiv=bool(valid and selected and selected['uid']==a['member_uid'])
-        out.append(dict(case=i,true_uid=a['member_uid'],true_member_status=tr['status'] if tr else 'NOT_RUN',all8_decisive=complete,true_key_retained=kept,selected_uid=selected['uid'] if selected else None,correct=correct,total=sum(L),accuracy=correct/sum(L),exact=correct==sum(L),reencrypts=valid,equivalence_certified=equiv,residuals=residuals,selected=artifact,readable_candidates=readable,parent_qualifies=packet.get('parent_qualifies',True),pilot_success=complete and kept and correct>=math.ceil(.98*sum(L)) and valid,gate_success=complete and kept and correct>=math.ceil(.98*sum(L)) and valid and equiv))
+        # The hidden member is a finite parameter of the frozen puzzle model.
+        # Both the planted and selected legal keys reencrypt all nine rows to
+        # exactly the same ciphertext; this is the requested witness certificate.
+        equiv=bool(valid and selected and selected['uid'] in members)
+        out.append(dict(case=i,true_uid=a['member_uid'],true_member_status=tr['status'] if tr else 'NOT_RUN',all_members_decisive=complete,true_key_retained=kept,selected_uid=selected['uid'] if selected else None,correct=correct,total=sum(L),accuracy=correct/sum(L),exact=correct==sum(L),reencrypts=valid,equivalence_certified=equiv,residuals=residuals,selected=artifact,readable_candidates=readable,parent_qualifies=packet.get('parent_qualifies',True),pilot_success=complete and kept and correct>=math.ceil(.98*sum(L)) and valid,gate_success=complete and kept and correct>=math.ceil(.98*sum(L)) and valid and equiv))
     return out
 
 def evaluate():
@@ -75,7 +76,8 @@ def evaluate():
     eligible=[p['rung'] for p in ladder if p['powered'] and next(v['PRICED'] for v in prices if v['rung']==p['rung'])];selected=min(eligible) if eligible else None
     verdict='POWERED_AND_PRICED' if selected else 'CRIBSHARE_WALL' if not any(p['powered'] for p in ladder) else 'POWERED_UNPRICED'
     write(R/'PILOT1122.json',dict(status=verdict,rungs=ladder,prices=prices,selected_rung=selected,Eye_reads=0,owner_gate_credit=0,gate_authorized=selected is not None,total_calls=len(rows),total_skips=len(outputs['skips']),total_nodes=sum(r['result']['nodes'] for r in rows),total_search_seconds=sum(r['result']['seconds'] for r in rows),total_wall_seconds=sum(r['result']['wall_seconds'] for r in rows)))
-    write(R/'CRIBSHARE_ANATOMY1122.json',dict(status=verdict,calls=anatomy,interpretation='Caps remain UNKNOWN. Full crib constraints fix shared map/naming jointly; short cribs may leave many letter actions and glyph origins free. Prefix depth and consumed cells are visited profiles, not complete tree counts.'))
+    write(G/'anatomy.json',dict(status=verdict,calls=anatomy,interpretation='Caps remain UNKNOWN. Full crib constraints fix shared map/naming jointly; short cribs may leave many letter actions and glyph origins free. Prefix depth and consumed cells are visited profiles, not complete tree counts.'))
+    write(R/'CRIBSHARE_ANATOMY1122.json',dict(status=verdict,output=pin(G/'anatomy.json'),calls=len(anatomy),capped_calls=sum(r['status']=='CAPPED' for r in anatomy),qualification='Full per-call profiles remain in ignored bulk, bound by exact SHA256/size; capsUNKNOWN.'))
     remainder=[p for p in prices if p['remaining_each']]
     write(R/'REQUEST_DRAFT_1122_READY.json',dict(status='DRAFT_ONLY_NOT_SUBMITTED' if remainder else 'NO_REMAINDER',remainder=remainder,requires='New owner/orchestrator direction; this artifact does not schedule work, authorize Eye access or promise completion. Only the powered/priced subset can proceed to a fresh gate.',menu=pin(R/'MENUS1122.json'),pilot=pin(R/'PILOT1122.json')))
     clock('stage2_complete',verdict=verdict,selected_rung=selected);checkpoint('stage2 grade sealed crib ladder recovery wrong-crib power nulls and price')

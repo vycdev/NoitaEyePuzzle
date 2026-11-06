@@ -1,0 +1,30 @@
+{
+  "Eye_reads": 0,
+  "absolute_cutoff_seconds": 6600,
+  "allowed": "Only original wrong/null tasks that were TIME_LIMIT and have no output. Never rerun a completed/capped call. No true-crib retries. All added outputs must be pushed before any answer opening. Original partial seals stay byte-for-byte intact.",
+  "answers_opened": false,
+  "binary": {
+    "bytes": 117864,
+    "path": "generated/cs1122/cribshare",
+    "sha256": "b6d8a911640252bcbcb48d5cf9123a34a0564500fc2fdbafdf8ae718c3fc394d"
+  },
+  "node_cap": 10000000,
+  "old_protocol": {
+    "bytes": 4793,
+    "path": "results/cribshare_1122_20261106/PILOT_FREEZE1122.json",
+    "sha256": "4448045553683cdcb9ab2940de07a84976c7f53b07654f64c45d4d038373c9cf"
+  },
+  "per_call_seconds": 10,
+  "reason": "The task authorizes Stage2through6600awake seconds and requires all planned wrong-crib/null calls. The initial2000second per-rung scheduling allowance is retained as the original result. Use otherwise unspent Stage2time to finish unstarted original calls; no new crib, source, seed, model, search budget or positive recovery attempt. This supplements control coverage and cannot improve the already-capped true-crib recovery score at18characters.",
+  "solver": {
+    "bytes": 15231,
+    "path": "scripts/cs1122_native.cpp",
+    "sha256": "70366799293a216a654c6c1508690487fa4ae3e1a1387db7be23d11639e8382b"
+  },
+  "source_law": {
+    "bytes": 5896,
+    "path": "scripts/cs1122_sources.py",
+    "sha256": "83b22fa6b4706797a0094ea1745379bc1cfece2e1ecaf9b9ac0ce3c8861bd2c7"
+  },
+  "status": "FROZEN_PRE_ANSWER_SCHEDULING_SUPPLEMENT"
+}

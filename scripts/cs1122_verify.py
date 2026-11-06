@@ -48,7 +48,7 @@ def verify():
                 for w in sorted((w for w in a['source']['windows'] if w['body']==b),key=lambda w:w['body_start']):
                     assert w['body_start']==pos and w['book']==book;chars+=source[w['offset']:w['offset']+w['length']];pos+=w['length']
                 assert pos==L[b] and chars==''.join(ABC[x] for x in a['plaintext'][b])
-            rebuild=fragmented(a['model'],a['seed'],[book]);rebuild['member_uid']=random.Random(a['seed']).choice(IDS);assert (json.dumps(rebuild,indent=2,sort_keys=True)+'\n').encode()==(ROOT/packet['answer']['path']).read_bytes()
+            rebuild=fragmented(a['model'],a['seed'],[book]);rebuild['member_uid']=random.Random(a['seed']).choice(IDS if phase=='pilot' else read(R/'GATE_FREEZE1122.json')['members']);assert (json.dumps(rebuild,indent=2,sort_keys=True)+'\n').encode()==(ROOT/packet['answer']['path']).read_bytes()
             ct,cert=strict_null(rebuild['ciphertext'],seedbase+i);null=read(ROOT/seal['nulls'][i]['packet']['path']);assert ct==null['ciphertext'] and json.dumps(cert,sort_keys=True)==json.dumps(null['certificate'],sort_keys=True)
             records.append((a['model'],a['ciphertext'],dict(inverse_naming=inverse(a['naming']),h=a['h'])));seeds.append(dict(phase=phase,case=i,plant_exact=True,null_exact=True,history_exact=True,characters=sum(L)))
     if (R/'EYE_OUTPUT_SEAL1122.json').exists():
