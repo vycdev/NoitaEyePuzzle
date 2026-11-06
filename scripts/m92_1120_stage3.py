@@ -30,7 +30,6 @@ Controls compare complete reduced full-key sets against exhaustive naming/reset 
    assert physical_literal(m,q,pt,sig)==ct and literal_decode(m,q,ct,sig)==pt
    supplied=[(g,sig.index(g)) for g in range(83)]+[(83,q)];fs=physical_facts(ct);ss=[]
    for engine in ['cert','literal']:
-    raw=subprocess.check_output([str(G/engine),'10','supplied'],input=core_packet(m,fs)+'83\n'+'\n'.join(f'{g} {x}' for g,x in supplied[:-1])+'\n1\n',text=True,timeout=13) if False else None
     data=core_packet(m,fs)+str(len(supplied))+'\n'+'\n'.join(f'{g} {x}' for g,x in supplied)+'\n'
     out=json.loads(subprocess.check_output([str(G/engine),'10','supplied'],input=data,text=True,timeout=13));assert out['status']=='SAT' and literal_witness(m,fs,out['assignment']);ss.append(dict(engine=engine,status=out['status'],nodes=out['nodes']))
    fp=G/f'controls/full_{m}.json';write(fp,dict(model=m,seed=seed2,q=q,naming=sig,plaintext=pt,ciphertext=ct))
