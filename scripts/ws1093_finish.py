@@ -1,6 +1,6 @@
 """Compact report, shared-ledger housekeeping and final delivery."""
 from ws1093_common import *
-NEXT='Test an independently new public-clock bank geometry that preserves copy transport, then apply the same frozen English selector to fresh synthetic legal classes before any Eye run.'
+NEXT='Run a fresh disjoint RESIST owner gate with the unchanged English selector, then one Eye census only if that gate passes.'
 def main():
  clock('stage4_close_before');retro=read(R/'RETRO1093.json')['rows'];advance=read(R/'ADVANCE1093.json');gates=read(R/'GATES1093.json') if (R/'GATES1093.json').exists() else dict(rows=[],gated=[]);eyes=read(R/'EYE_SUMMARY1093.json')['rows'] if (R/'EYE_SUMMARY1093.json').exists() else [];pairs=read(R/'AMBIGUITY_SCORES1093.json')['rows'];recount=read(R/'RECOUNT1093.json');replay=read(R/'SEED_REPLAY1093.json');pins=read(R/'PINS1093.json');res=read(R/'RESERVATIONS1093.json')
  eye_readouts={e['recipe']:read(ROOT/e['readout']['path'])['top5'] for e in eyes if e.get('readout')};readable=[(n,c) for n,cs in eye_readouts.items() for c in cs if c['A27_v3']['accepted_v3']]
@@ -26,7 +26,7 @@ def main():
  for s in [json.loads(x) for x in (R/'CLOCK1093.jsonl').read_text().splitlines()]:
   if s['stage'] in ['stage0_complete','stage0_direct1092_complete','stage1_complete','stage2_complete','stage3_complete','stage4_recount_complete','stage4_seed_replay_complete','stage4_close_before']:lines.append(f'- {s["stage"]}: {s["utc"]}, {s["awake_seconds"]:.3f} awake seconds.')
  lines+=['','NEXT: '+NEXT,''];(ROOT/'notes/WIRESELECT_20261106.md').write_text('\n'.join(lines))
- summary=['We used a fixed English model to choose among the legal readings of three invented symbol machines.','It chose the exact planted text in all twelve earlier examples.','The two machines allowed forward by the plan then faced fresh puzzles and matched scrambled controls.',f'The fresh recovery results were '+', '.join(g['recipe']+' '+str(g['successes'])+' out of four' for g in gates['rows'])+'.', 'No readable Eye text appeared, and the next task is to test a new public movement rule before applying it to the puzzle.']
+ summary=['We used a fixed English model to choose among the legal readings of three invented symbol machines.','It chose the exact planted text in all twelve earlier examples.','The two machines allowed forward by the plan then faced fresh puzzles and matched scrambled controls.',f'The fresh recovery results were '+', '.join(g['recipe']+' '+str(g['successes'])+' out of four' for g in gates['rows'])+'.', 'No readable Eye text appeared, and the next task is to test the remaining machine on fresh invented puzzles before applying it to the real puzzle.']
  daily='<!-- BEGIN_DAILY_STEP1093 -->\n## Daily summary — November 6, 2026, step 1093\n\n'+'\n'.join(summary)+'\n<!-- END_DAILY_STEP1093 -->\n\n'
  ledger=['<!-- BEGIN_STEP1093 -->','## Step 1093 — English selection over Marathon 87 free-naming sets','','|Date /Tier 1 /ID|Hypothesis, expected observation and test|Verdict and numerical scope|','|---|---|---|']
  for name in ORDERED:
