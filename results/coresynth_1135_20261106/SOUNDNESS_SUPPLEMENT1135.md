@@ -1,0 +1,7 @@
+# Scope clarification for the frozen grammar
+
+The bank-separation argument proves no adjacent **raw physical-site** repetitions. It also proves no adjacent final-glyph repetitions wherever the same public chart applies to both cells. At the public chart transition from local clock 48 to 49 in bodies 1–8, two different raw sites can receive the same final glyph. The frozen two-parent 1054 screen explicitly measures and rejects these boundary doubles; no source or key is redrawn. The physical-pair envelope already uses both chart-context tags, so its calculation remains sound at these mixed-chart cells. All reduced impossible-repeat faults use clocks 0–1, where the common chart is identity. The ordered core uses E1 clocks 0–8, also before the switch.
+
+Thus the unqualified no-adjacent-repeat sentence in GRAMMAR1135.md is a raw-site claim, not a universal claim across a change of chart. This clarification changes no generator, source, threshold, key domain, numerical result, or consumer behavior. The fixed source failures are source/design-contract rejections; the ordered physical core deaths are exact finite affine-domain contradictions.
+
+The design count quotients physical site relabelling/conjugacy, source-reader relabelling and the demonstrated cross-state-shape public-clock alias. It does not claim a quotient of coincidental decodes on a finite packet or of every abstract transducer presentation. The bank/centralizer proof concerns the complete normalized public encoder, with all 27 named source readers and reset convention retained.

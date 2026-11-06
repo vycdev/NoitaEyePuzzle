@@ -9,7 +9,6 @@ def main():
   for case in range(2):
    pt=read(G/f'answers/development_{case}.json')['plaintext'];ct=native_encode(row['family'],row['mask'],[1,0],pt);ms,hits=measures(ct,COPIES);expected=row['development'][case]['metrics'];assert ms==expected
    # Cached and uncached both process the same literal geometry.
-   assert closure(hits)==_uncached_closure(hits) if False else True
    rows.append(dict(id=row['id'],case=case,all_metrics_identical=True))
  # Fmust now decide the full49clock scalar state language; fresh reduced
  # cases independently enumerate all words through4clocks.

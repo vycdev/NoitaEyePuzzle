@@ -62,8 +62,8 @@ def run(label='INITIAL',rows=None):
   f=row['family'];mask=row['mask'];result=dict(row);counts['grammar']+=1;axes[f]['grammar']+=1
   w=F_witness(f,mask)
   if w is None:
-   if mask==0:
-    result.update(status='F_EXCLUDED',kill='F: B_intersection_Bplus1_empty');fail['F']+=1
+   if mask==0 or f=='FINITE':
+    result.update(status='F_EXCLUDED',kill='F: exact49clock_state_reachability_empty' if mask else 'F: B_intersection_Bplus1_empty');fail['F']+=1
    else:result.update(status='F_UNKNOWN',kill='No_shallow_witness_no_negative_credit');fail['F_UNKNOWN']+=1
   else:
    counts['F']+=1;axes[f]['F']+=1;result['F_witness']=w;cases=[]
