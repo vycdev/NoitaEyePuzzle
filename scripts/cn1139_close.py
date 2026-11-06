@@ -80,7 +80,12 @@ def literal_runs():
  detail=G/'verification/literal_runs.json';write(detail,receipts);write(R/'LITERAL_REPLAY1139.json',dict(status='PASS',calls=calls,key_references=keys,characters=characters,max_cap_overshoot_seconds=maxover,by_status=dict(status),sealed_choice_checks=choice_checks,receipts=pin(detail),method='Every serialized key, including partial capped witnesses, is independently decoded and literally re-encrypted by glyph-position scatter through inverse action permutations. Exact crib equality, parsed output, integer unused-name factorial, node/time caps and status recount agree. Full-size EMPTY calls are seal recounts, not independently re-solved.',raw_Eye_rereads=0));clock('stage5_literal_complete',calls=calls,keys=keys,characters=characters)
 
 def seed_replay():
- clock('stage5_seed_before');sources=[];nulls=[];characters=0;used=[]
+ clock('stage5_seed_before');sources=[];nulls=[];characters=0;used=[];control_seeds=[]
+ mode,blocks=parse_run(G/'runs/controls.txt')
+ for case,(m,ct,jobs) in enumerate(blocks):
+  fi,j=divmod(case,12);mm=model(FAMILIES[fi],j%4,n=7,A=3);x=synthetic(mm,1139110000+case,lengths=[7,6,5] if j<6 else [2,2,2],copies=False);assert x['ciphertext']==ct and mm['actions']==m['actions'];assert jobs[1]['crib']==[r[:min(len(r),2+j%3)] for r in x['plaintext']];control_seeds.append(dict(kind='reduced',case=case,seed=x['seed'],exact=True))
+ for i in range(4):
+  a=read(G/f'controls/full{i}.json');fresh=synthetic(a['model'],a['seed']);assert a==fresh;key=dict(inverse_naming=inverse(a['naming']));assert physical(a['model'],a['ciphertext'],key)==a['plaintext'] and literal_encrypt(a['model'],a['plaintext'],key)==a['ciphertext'];control_seeds.append(dict(kind='full_supplied',case=i,seed=a['seed'],exact=True))
  if not (G/'independent.dylib').exists():prepare_nulls()
  for phase in ['PILOT','GATE']:
   sp=R/f'{phase}_INPUT_SEAL1139.json'
@@ -97,7 +102,7 @@ def seed_replay():
  for row in read(R/'MENU1139.json')['rows']:
   assert sha(ROOT/row['union']['path'])==row['union']['sha256'];assert read(ROOT/row['union']['path'])==read(ROOT/row['inherited_union']['path']);assert all(sha(ROOT/p['path'])==p['sha256'] for p in row['input_pins'])
  res=read(R/'RESERVATIONS1139.json');res['used_ids']=sorted(set(used));write(R/'RESERVATIONS1139.json',res);write(R/'SOURCE_USAGE1139.json',dict(used_ids=sorted(set(used)),reserved_ids=res['reserved_ids'],source_key_cases=sources))
- write(R/'SEED_REPLAY1139.json',dict(status='PASS',source_key_cases=sources,strict_null_cases=nulls,original_characters=characters,used_ids=sorted(set(used)),unchanged_union_entries_each=9360,comparison='Exact seed/source/naming/offset/rejection/mask/fork and null-certificate reconstruction. Original Eye buffer is not read again; the task-owned parsed parent is used only for null replay.'))
+ write(R/'SEED_REPLAY1139.json',dict(status='PASS',source_key_cases=sources,control_seed_cases=control_seeds,strict_null_cases=nulls,original_characters=characters,used_ids=sorted(set(used)),unchanged_union_entries_each=9360,comparison='Exact seed/source/naming/offset/rejection/mask/fork and null-certificate reconstruction. Original Eye buffer is not read again; the task-owned parsed parent is used only for null replay.'))
  clock('stage5_seed_complete',sources=len(sources),nulls=len(nulls),characters=characters)
 
 def eye_not_run(reason):
