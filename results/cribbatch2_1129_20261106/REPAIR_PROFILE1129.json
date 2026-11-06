@@ -1,0 +1,111 @@
+{
+  "levers": 2,
+  "max_cap_overshoot": 3.087499999999965e-05,
+  "receipt": {
+    "calls": 8,
+    "input": {
+      "bytes": 28884,
+      "path": "generated/cb1129/runs/repaired_diagnosis.txt",
+      "sha256": "d985e21b7318514f796a5e4695e1ba5382157d1f39cf5fbd9bfe48e9c4c0ae0a"
+    },
+    "native_seconds": 10.173742125,
+    "output": {
+      "bytes": 1010,
+      "path": "generated/cb1129/runs/repaired_diagnosis.jsonl",
+      "sha256": "903a8cf6cc43bbbee01ce9c7c28e531db1b8aae4b955d3ff8342d533874a601d"
+    },
+    "wall_seconds": 10.65685804199893
+  },
+  "rows": [
+    {
+      "canonical_leaves": 0,
+      "complete_key_count": 0,
+      "events": 7260301,
+      "keys": [],
+      "label": "repaired_isolated",
+      "nodes": 2439,
+      "seconds": 4.293067625,
+      "status": "EMPTY"
+    },
+    {
+      "canonical_leaves": 0,
+      "complete_key_count": 0,
+      "events": 7260301,
+      "keys": [],
+      "label": "repaired_10x",
+      "nodes": 2439,
+      "seconds": 4.219526667,
+      "status": "EMPTY"
+    },
+    {
+      "canonical_leaves": 0,
+      "complete_key_count": 0,
+      "events": 999,
+      "keys": [],
+      "label": "cap0.001",
+      "nodes": 1,
+      "seconds": 0.001025,
+      "status": "CAPPED"
+    },
+    {
+      "canonical_leaves": 0,
+      "complete_key_count": 0,
+      "events": 16288,
+      "keys": [],
+      "label": "cap0.01",
+      "nodes": 4,
+      "seconds": 0.01001725,
+      "status": "CAPPED"
+    },
+    {
+      "canonical_leaves": 0,
+      "complete_key_count": 0,
+      "events": 88160,
+      "keys": [],
+      "label": "cap0.05",
+      "nodes": 27,
+      "seconds": 0.050026667,
+      "status": "CAPPED"
+    },
+    {
+      "canonical_leaves": 0,
+      "complete_key_count": 0,
+      "events": 170656,
+      "keys": [],
+      "label": "cap0.1",
+      "nodes": 54,
+      "seconds": 0.100030875,
+      "status": "CAPPED"
+    },
+    {
+      "canonical_leaves": 0,
+      "complete_key_count": 0,
+      "events": 849696,
+      "keys": [],
+      "label": "cap0.5",
+      "nodes": 285,
+      "seconds": 0.500023458,
+      "status": "CAPPED"
+    },
+    {
+      "canonical_leaves": 0,
+      "complete_key_count": 0,
+      "events": 1727680,
+      "keys": [],
+      "label": "cap1",
+      "nodes": 580,
+      "seconds": 1.000024583,
+      "status": "CAPPED"
+    }
+  ],
+  "soundness": {
+    "bytes": 2279,
+    "path": "results/cribbatch2_1129_20261106/SOUNDNESS1129.md",
+    "sha256": "61ae8a7f81f4f512a2cf1da07815d9d5011e3ab827aaeddbfe18380b62eaef0d"
+  },
+  "source": {
+    "bytes": 11668,
+    "path": "scripts/cb1129_native.cpp",
+    "sha256": "7c71b98a554f3d2a837aefd18c5fc23e0c8a47bdafe70709b4780bda8b79ab10"
+  }
+}

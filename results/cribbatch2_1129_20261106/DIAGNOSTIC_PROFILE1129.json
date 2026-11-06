@@ -1,0 +1,95 @@
+{
+  "Eye_reads": 0,
+  "baseline": {
+    "output": {
+      "bytes": 135,
+      "path": "generated/cb1129/diagnosis/baseline.jsonl",
+      "sha256": "bccf1f0cb66ef0c66e7100bd8cc9b1b06c4fb507676833695f24d60fff87f7a6"
+    },
+    "result": {
+      "canonical_leaves": 0,
+      "events": 3057447,
+      "keys": [],
+      "label": "discrepant_old",
+      "nodes": 1024,
+      "seconds": 11.930874125,
+      "status": "CAPPED"
+    },
+    "wall_seconds": 12.185840249992907
+  },
+  "call": "pilot_r18_wrong2_c6_u253",
+  "columns": [
+    "source",
+    "shared_map",
+    "gate",
+    "matching",
+    "undo"
+  ],
+  "historical": {
+    "canonical_leaves": 0,
+    "circuit_copies_per_child": 0,
+    "complete_key_count": 0,
+    "constraint_executions": 7228112,
+    "domain_changes": 1470052,
+    "domain_failures": 1809,
+    "input": {
+      "bytes": 6132,
+      "path": "generated/cs1122/calls/pilot_r18_wrong2_c6_u253.txt",
+      "sha256": "f43bc6e442c183a44b66bdf88bb5e96c2fd70dcdf4700acd7af107c035892c9e"
+    },
+    "knuth_depths": [],
+    "knuth_estimated_nodes": 0,
+    "knuth_estimates": [],
+    "knuth_leaf_hits": 0,
+    "knuth_probes": 0,
+    "knuth_standard_error": 0,
+    "knuth_truncated_paths": 0,
+    "label": "pilot_r18_wrong2_c6_u253",
+    "learned_nogoods": 1809,
+    "learning": 1,
+    "max_consumed_cells": 21,
+    "max_nogood_length": 5,
+    "nodes": 2439,
+    "nogood_hits": 0,
+    "nogood_literals": 8723,
+    "output": {
+      "bytes": 1121,
+      "path": "generated/cs1122/calls/pilot_r18_wrong2_c6_u253.json",
+      "sha256": "7ba615ed40cfd6e5ca04757b20755bfa45e78d8c5388beefb508a2f22f256fd3"
+    },
+    "physical_failures": 0,
+    "probe_seconds": 0.003750584,
+    "seconds": 6.602019291,
+    "status": "EMPTY",
+    "trail_undos": 1468006,
+    "wall_seconds": 6.680135208007414
+  },
+  "instrumented": {
+    "output": {
+      "bytes": 129,
+      "path": "generated/cb1129/diagnosis/profile.jsonl",
+      "sha256": "4dcd5dfe2aeec0e9d66f0abc58fee06995c12df5aeebab108672fe1cad4fafb1"
+    },
+    "result": {
+      "canonical_leaves": 0,
+      "events": 3057447,
+      "keys": [],
+      "label": "discrepant_old",
+      "nodes": 1024,
+      "seconds": 12.297540041,
+      "status": "CAPPED"
+    },
+    "source": {
+      "bytes": 11470,
+      "path": "generated/cb1129/diagnosis/profile.cpp",
+      "sha256": "beff696a0a041673674589678bbe343db8d8391188d55f66f03de785a27f4db2"
+    },
+    "timings": "PROFILE 1.16446 0.703326 0.434781 9.77451 0.00265019\n",
+    "wall_seconds": 12.52874833298847
+  },
+  "old_source": {
+    "bytes": 11142,
+    "path": "scripts/cb1127_native.cpp",
+    "sha256": "206604f598c4ffdb27d8b1c16b068c94576d1382376f9537f2dbb4111ab7af14"
+  }
+}
