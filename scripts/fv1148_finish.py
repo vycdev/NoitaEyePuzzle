@@ -80,7 +80,7 @@ def manifest():
 
 def readable_prose(text):
  # Keep Markdown destinations intact while separating compact receipt terms.
- pieces=re.split(r'(\[[^\]]+\]\([^)]+\))',text)
+ pieces=re.split(r'(\[[^\]]+\]\([^)]+\)|(?:scripts|results|notes|generated)/\S+|\b[0-9a-f]{8,64}\b|\b[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9:.]+(?:Z|[+-][0-9:]+))',text)
  replacements={'systempython':'system Python','sourcecontract':'source contract','fullcontract':'full contract','plaintextrecovery':'plaintext recovery','keyspace':'key space','sourceprior':'source prior','long-jobcopy':'long-job copy','globalinstall':'global install','other-processintervention':'other-process intervention','externalresearchpost':'external research post','gateunused':'gate unused','owner gate resulted':'owner gate resulted','all-keylegality':'all-key legality','runtime':'runtime','actualforks':'actual forks','mask49':'mask 49','wholebody':'whole body','whole-body':'whole-body','83-range':'83-range'}
  for i in range(0,len(pieces),2):
   t=pieces[i]
@@ -88,6 +88,10 @@ def readable_prose(text):
   t=re.sub(r'([a-z])([A-Z])',r'\1 \2',t)
   t=re.sub(r'([A-Z]{2,})([a-z])',r'\1 \2',t)
   for a,b in replacements.items():t=t.replace(a,b)
+  extra={'openingforks':'opening forks','paidkeys':'paid keys','all-textaliasclasses':'all-text alias classes','failed-contractparents':'failed-contract parents','Eyeimport':'Eye import','detectedspans':'detected spans','mapswere':'maps were','Fullmechanicalmenu':'Full mechanical menu','appliesonlytoparent':'applies only to parent','noindividualperiodpowerclaim':'no individual period power claim','celltable':'cell table','canonicalembedding':'canonical embedding','Eyeand':'Eye and','parentnulls':'parent nulls','iidand':'iid and','COUNTFAIL':'COUNT FAIL','COUNTPASS':'COUNT PASS','pilotstopped':'pilot stopped','noownergate':'no owner gate','Atmost':'At most','printedglyphsforeveryfixedinvertible':'printed glyphs for every fixed invertible','digitmatrix':'digit matrix','pendingblockorclockcarried':'pending block or clock carried','sameall-key':'same all-key','WALL0':'WALL 0','!table':'! table','into{':'into {','(F83)on':'(F83) on','in{0,1}on':'in {0,1} on','A27 v 3':'A27 v3','k 1':'k=1','k 2':'k=2','k 3':'k=3'}
+  for a,b in extra.items():t=t.replace(a,b)
+  t=re.sub(r'([;:])(?=[A-Za-z0-9])',r'\1 ',t)
+  t=re.sub(r'\.(?=[A-Z])','. ',t)
   pieces[i]=t
  return ''.join(pieces)
 
