@@ -1,6 +1,32 @@
 """Compact stage dispositions, research handoff and generated-data manifest."""
 from nf1136_common import *
 
+def readable_spacing(s):
+    pairs={
+        'the12600second':'the 12,600-second','is27readers,83cards':'is 27 readers, 83 cards','all4mechanical':'all 4 mechanical',
+        'The933/959packet hash92163ee3':'The 933/959 packet hash `92163ee3`','Tier2':'Tier 2','14reduced':'14 reduced','6720':'6,720',
+        'including8fresh':'including 8 fresh','the6historical1130packets':'the 6 historical 1130 packets','all480tuples':'all 480 tuples',
+        'negative1130settings':'negative 1130 settings',']seconds':'] seconds','checked38/35/39/36observation':'checked 38/35/39/36-observation',
+        'and28distinct':'and 28 distinct','occupy27readers':'occupy 27 readers','reduced5card/2reader':'reduced 5-card/2-reader',
+        'supplemental83card/27reader':'supplemental 83-card/27-reader','The1130lazy':'The 1130 lazy','depths11–13':'depths 11–13',
+        'consumer,600second':'consumer, 600-second','strict1084null law,1076selector':'strict 1084 null law, 1076 selector',
+        'Sources36000and36003':'Sources 36000 and 36003',';36001is':' ; 36001 is','and36002fails':'and 36002 fails',
+        'fiction:36003is':'fiction: 36003 is','synthetic1130first49witnesses':'synthetic 1130 first-49 witnesses',
+        'seeds1136100000–1':'seeds 1136100000–1','seeds1136150000–1':'seeds 1136150000–1',']legal':'] legal',
+        'constraints,60seconds':'constraints, 60 seconds','has918trie':'has 918 trie','setting0':'setting 0','through16clocks':'through 16 clocks',
+        'is24clocks':'is 24 clocks','log10size':'log10 size ','within40hours':'within 40 hours','JOBQUEUE1105jobs':'JOBQUEUE1105 jobs',
+        'Stage3gate':'Stage 3 gate','Stage4explicitly':'Stage 4 explicitly','onPOWERED':'on POWERED','A27Eye':'A27 Eye',
+        'replays2plants and2strict':'replays 2 plants and 2 strict','plus14reduced':'plus 14 reduced','checks40returned':'checks 40 returned',
+        'across1224characters':'across 1,224 characters','the2full':'the 2 full','across2054characters':'across 2,054 characters',
+        'all44operator':'all 44 operator','pinned1126implementation':'pinned 1126 implementation','for1004and1006–1136':'for 1004 and 1006–1136',
+        'running1134/1135':'running 1134/1135','are36000and36003':'are 36000 and 36003','all160candidate':'all 160 candidate',
+        'Step1136':'Step 1136','all6,720small-case':'all 6,720 small-case','/6,720tuples':'/6,720 tuples',';4historical':'; 4 historical',
+        ';2proved':'; 2 proved',';2fresh':'; 2 fresh','+2strict':'+ 2 strict','at600seconds':'at 600 seconds',"statuses['":"statuses ['",
+        'keys0/2':'keys 0/2','and11operator':'and 11-operator','40hour':'40-hour',
+    }
+    for a,b in pairs.items():s=s.replace(a,b)
+    return s
+
 def main():
     from nf1136_models import actions,MODELS
     clock('stage5_close_before');pilot=read(R/'PILOT1136.json');assert not pilot['POWERED']
@@ -51,8 +77,8 @@ The exact-path freshness audit covers accessible administrative records for1004a
 
 NEXT: Factor the globally shared reset prefix into an exact finite backward compatibility table, then test quotient recovery on fresh synthetic STABLE_EXTRACT packets.
 '''
-    (ROOT/'notes/NAMEFREE_20261106.md').write_text(report)
-    (ROOT/'notes/pending/step1136_IDEAS_ROWS.md').write_text(f'''# Step1136 lane3 handoff
+    (ROOT/'notes/NAMEFREE_20261106.md').write_text(readable_spacing(report))
+    (ROOT/'notes/pending/step1136_IDEAS_ROWS.md').write_text(readable_spacing(f'''# Step1136 lane3 handoff
 
 A direct circuit now tests whether the puzzle deck can reproduce a message's glyph-equality pattern under any naming, and all6720small-case naming/settings comparisons agree with exhaustive enumeration. The fresh full-size pilot remained unpowered, so no owner gate or Eye run followed and no readable text or new exclusion was obtained.
 
@@ -61,6 +87,6 @@ A direct circuit now tests whether the puzzle deck can reproduce a message's gly
 | new1796 |1| Quotienting unknown glyph naming into exact emitted-card equality makes the seven-action STABLE_EXTRACT puzzle tractable. | Complete full-size legal key sets retain fresh planted keys and reject readable nulls. |14reduced packets/6720tuples;4historical negative settings;2proved faults and mutant;2fresh prose plants+2strict nulls at600seconds; crossed truncated ladder. | UNCLEAR: soundness PASS; plant statuses{[r['status']for r in pr]}, true keys{sum(r['true_key_member']for r in pr)}/2; null statuses{[r['status']for r in nr]}; POWERED=False. Gate and11operator Eye census NOT_TRIGGERED. No supported40hour request; no SIGNAL/ALERT. |
 
 Report: [NAMEFREE](../NAMEFREE_20261106.md). Single next task: an exact finite backward compatibility table that absorbs the globally shared reset prefix, validated on synthetic truncations before another fresh pilot. All owner rules and historical results remain unchanged.
-''')
+'''))
     clock('stage5_complete',generated_files=len(files),generated_bytes=sum(x['bytes']for x in files));checkpoint('stage5 replay, manifest, dispositions and final report')
 if __name__=='__main__':main()
