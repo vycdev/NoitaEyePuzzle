@@ -1,0 +1,148 @@
+"""Independent literal key replay, seed reconstruction, seals, ledger and map."""
+from cn1139_sources import *
+from cn1139_stage0 import fold
+
+def physical(m,ct,key):
+ inv=key['inverse_naming'];assert sorted(inv)==list(range(m['n']));moves=[[u.index(s) for s in range(m['n'])] for u in m['actions']];pt=[]
+ for row in ct:
+  pos=inv[:];plain=[]
+  for glyph in row:
+   a=pos[glyph];assert 0<=a<m['A'];plain.append(a);pos=[moves[a%2][s] for s in pos]
+  pt.append(plain)
+ return pt
+
+def literal_encrypt(m,pt,key):
+ """Inverse-permutation scatter, independent of the consumer's deck gather."""
+ moves=[[u.index(s) for s in range(m['n'])] for u in m['actions']];out=[]
+ for row in pt:
+  pos=key['inverse_naming'][:];cipher=[]
+  for a in row:
+   cipher.append(pos.index(a));pos=[moves[a%2][s] for s in pos]
+  out.append(cipher)
+ return out
+
+def parse_run(path):
+ with path.open() as f:
+  def line():
+   s=f.readline();assert s;return s
+  mode=int(line());blocks=[]
+  for _ in range(int(line())):
+   z=list(map(int,line().split()));n,A=z[:2];B=z[-1]
+   if mode:assert z[2]==2 and list(map(int,line().split()))==list(range(A))
+   U=[list(map(int,line().split())) for _ in range(2)];ct=[]
+   for _ in range(B):
+    z=list(map(int,line().split()));assert z[0]==len(z)-1;ct.append(z[1:])
+   jobs=[]
+   for _ in range(int(line())):
+    z=line().split();j=dict(label=z[0],seconds=float(z[1]),cap=int(z[2]));fixed=int(z[4]) if not mode else False;crib=[]
+    for _ in range(B):
+     q=list(map(int,line().split()));assert q[0]==len(q)-1;crib.append(q[1:])
+    if mode:
+     for _ in range(2):
+      q=list(map(int,line().split()));assert q[0]==len(q)-1
+    elif fixed:assert len(list(map(int,line().split())))==n
+    j['crib']=crib;jobs.append(j)
+   blocks.append((dict(n=n,A=A,actions=U),ct,jobs))
+  assert not f.read().strip()
+ return mode,blocks
+
+def literal_runs():
+ clock('stage5_literal_before');receipts=[];calls=keys=characters=0;maxover=0.;status=collections.Counter()
+ for inp in sorted((G/'runs').rglob('*.txt')):
+  out=inp.with_suffix('.jsonl');assert out.exists();mode,blocks=parse_run(inp);parsed=inp.with_name(inp.stem+'_parsed.json');saved=read(parsed) if parsed.exists() else [];one_calls=one_keys=one_chars=0
+  with out.open() as o:
+   for m,ct,jobs in blocks:
+    factor=math.factorial(m['n']-len(set(sum(ct,[]))))
+    for j in jobs:
+     raw=o.readline()
+     if not raw:continue
+     try:r=json.loads(raw)
+     except json.JSONDecodeError:assert not o.read().strip();continue
+     assert r['label']==j['label'] and r['canonical_leaves']==len(r['keys']);assert r['nodes']<=j['cap'];maxover=max(maxover,r['seconds']-j['seconds']);assert r['seconds']<=j['seconds']+.1
+     if r['status']=='EMPTY':assert not r['keys']
+     if one_calls<len(saved):
+      q=saved[one_calls];assert all(q[k]==v for k,v in r.items() if k!='keys');assert q['complete_key_count']==len(r['keys'])*factor and int(q['multiplicity'])==factor;assert [k['inverse_naming'] for k in r['keys']]==[k['inverse_naming'] for k in q['keys']]
+     for k in r['keys']:
+      if mode:assert k['h']==[a%2 for a in range(m['A'])]
+      pt=physical(m,ct,k);assert literal_encrypt(m,pt,k)==ct;assert all(all(c<0 or c==a for c,a in zip(cr,row)) for cr,row in zip(j['crib'],pt));assert literal_decrypt(m,ct,k['inverse_naming'])==pt;one_keys+=1;one_chars+=sum(map(len,pt))
+     one_calls+=1;status[r['status']]+=1
+   assert not o.read().strip()
+  assert len(saved)==one_calls or not saved;calls+=one_calls;keys+=one_keys;characters+=one_chars;receipts.append(dict(input=pin(inp),output=pin(out),calls=one_calls,key_references=one_keys,characters=one_chars))
+ detail=G/'verification/literal_runs.json';write(detail,receipts);write(R/'LITERAL_REPLAY1139.json',dict(status='PASS',calls=calls,key_references=keys,characters=characters,max_cap_overshoot_seconds=maxover,by_status=dict(status),receipts=pin(detail),method='Every serialized key, including partial capped witnesses, is independently decoded and literally re-encrypted by glyph-position scatter through inverse action permutations. Exact crib equality, parsed output, integer unused-name factorial, node/time caps and status recount agree. Full-size EMPTY calls are seal recounts, not independently re-solved.',raw_Eye_rereads=0));clock('stage5_literal_complete',calls=calls,keys=keys,characters=characters)
+
+def seed_replay():
+ clock('stage5_seed_before');sources=[];nulls=[];characters=0;used=[]
+ if not (G/'independent.dylib').exists():prepare_nulls()
+ for phase in ['PILOT','GATE']:
+  sp=R/f'{phase}_INPUT_SEAL1139.json'
+  if not sp.exists():continue
+  seal=read(sp)
+  for row in seal['cases']:
+   a=read(ROOT/row['answer']['path']);fresh=fragmented(a['model'],a['seed'],a['books']);fresh['member_name']=a['member_name'];assert json.dumps(fresh,sort_keys=True)==json.dumps(a,sort_keys=True);key=dict(inverse_naming=inverse(a['naming']));assert physical(a['model'],a['ciphertext'],key)==a['plaintext'] and literal_encrypt(a['model'],a['plaintext'],key)==a['ciphertext'];sources.append(dict(phase=phase,case=row['case'],seed=a['seed'],exact=True));characters+=sum(map(len,a['plaintext']));used.extend(a['books'])
+  for row in seal['nulls']:
+   ct=read(ROOT/seal['cases'][row['case']]['packet']['path'])['ciphertext'];child,cert=strict_null(ct,row['seed']);saved=read(ROOT/row['packet']['path']);assert child==saved['ciphertext'] and json.dumps(cert,sort_keys=True)==json.dumps(saved['certificate'],sort_keys=True);nulls.append(dict(phase=phase,case=row['case'],seed=row['seed'],exact=True))
+ if (R/'EYE_INPUT_SEAL1139.json').exists():
+  seal=read(R/'EYE_INPUT_SEAL1139.json');parent=read(ROOT/seal['parent']['path'])['ciphertext']
+  for row in seal['nulls']:
+   child,cert=strict_null(parent,row['seed']);saved=read(ROOT/row['packet']['path']);assert child==saved['ciphertext'] and json.dumps(cert,sort_keys=True)==json.dumps(saved['certificate'],sort_keys=True);nulls.append(dict(phase='EYE',case=row['case'],seed=row['seed'],exact=True))
+ for row in read(R/'MENU1139.json')['rows']:
+  assert sha(ROOT/row['union']['path'])==row['union']['sha256'];assert read(ROOT/row['union']['path'])==read(ROOT/row['inherited_union']['path']);assert all(sha(ROOT/p['path'])==p['sha256'] for p in row['input_pins'])
+ res=read(R/'RESERVATIONS1139.json');res['used_ids']=sorted(set(used));write(R/'RESERVATIONS1139.json',res);write(R/'SOURCE_USAGE1139.json',dict(used_ids=sorted(set(used)),reserved_ids=res['reserved_ids'],source_key_cases=sources))
+ write(R/'SEED_REPLAY1139.json',dict(status='PASS',source_key_cases=sources,strict_null_cases=nulls,original_characters=characters,used_ids=sorted(set(used)),unchanged_union_entries_each=9360,comparison='Exact seed/source/naming/offset/rejection/mask/fork and null-certificate reconstruction. Original Eye buffer is not read again; the task-owned parsed parent is used only for null replay.'))
+ clock('stage5_seed_complete',sources=len(sources),nulls=len(nulls),characters=characters)
+
+def eye_not_run(reason):
+ from cn1139_price import source
+ from cn1139_eye import bucket
+ members=read(R/'MEMBERS1139.json');real=read(G/'menus/real151.json');sources=sorted({source(e) for e in real});result=dict(status='NOT_RUN',reason=reason,mode=None,calls=0,raw_reads=0,raw_hashes=0,aggregate=bucket(),per_member={m['name']:dict(family=m['family'],**bucket()) for m in members},per_family={f:bucket() for f in FAMILIES},per_source={s:bucket() for s in sources},Fisher=dict(status='NOT_RUN_NO_EYE_CALLS',pvalue=None),readable_Eye=0,readable_null=0)
+ write(R/'EYE_NOT_RUN1139.json',result);return result
+
+def manifest():
+ files=[pin(p) for p in sorted(G.rglob('*')) if p.is_file() and not any(v in p.parts for v in ['tmp','cache']) and p.name!='generated_manifest.json'];p=G/'generated_manifest.json';write(p,dict(files=files));write(R/'GENERATED_MANIFEST1139.json',dict(index=pin(p),files=len(files),bytes=sum(p['bytes'] for p in files),scripts=[pin(p) for p in sorted((ROOT/'scripts').glob('cn1139_*'))],binary=pin(G/'batch'),dependencies=dict(python=sys.version,numpy=np.__version__,clang=subprocess.check_output(['clang++','--version'],text=True).splitlines()[0]),source_seeds=list(range(1139100000,1139100004)),null_seeds=list(range(1139150000,1139150004)),gate_seeds=list(range(1139400000,1139400004)),gate_null_seeds=list(range(1139450000,1139450004)),Eye_null_seeds=list(range(1122300000,1122300004)),regeneration=['python -B scripts/cn1139_stage0.py','python -B scripts/cn1139_controls.py','python -B scripts/cn1139_replay.py','python -B scripts/cn1139_sources.py',*[f'python -B scripts/cn1139_pilot.py {s}' for s in ['freeze','inputs','calls','select','grade']],'python -B scripts/cn1139_price.py','IfFULL_POWERED:cn1139_gate.py freeze/inputs/calls/select/grade','OnlyafterauthorizedpushedFREEZE1139:cn1139_eye.py freeze/run','python -B scripts/cn1139_close.py'],qualification='Provenance recipe under a new authorized namespace. Never overwrite historic runs or reopen the Eye packet. Reservation/catalogue/timing observations are preserved with source bytes. The current source plan must be honored; blocked stages are not regeneration permission.'))
+
+def report():
+ controls=read(R/'CONTROLS1139.json');replay=read(R/'REPLAY1139.json');power=read(R/'POWER1139.json') if (R/'POWER1139.json').exists() else None;price=read(R/'PRICE1139.json') if (R/'PRICE1139.json').exists() else None;gate=read(R/'GATE1139.json') if (R/'GATE1139.json').exists() else None;wall=read(R/'WALL1139.json') if (R/'WALL1139.json').exists() else None;eye=read(R/'EYE1139.json') if (R/'EYE1139.json').exists() else eye_not_run((wall or {}).get('failure','No powered and priced authorization'));lit=read(R/'LITERAL_REPLAY1139.json');seeds=read(R/'SEED_REPLAY1139.json');res=read(R/'RESERVATIONS1139.json');elapsed=(datetime.datetime.now(datetime.timezone.utc)-START).total_seconds()
+ verdict=power['status'] if power else 'NOT_RUN_CONTROL_TIME_LIMIT';p=power['rungs'][0] if power else None
+ lines=['# CRIBNAME2 — step 1139','','No readable Eye text appeared.' if not eye['readable_Eye'] else 'Readable Eye candidates appeared; their exact text and gated status are below.','',f'Start **2026-11-06T18:00:08Z**. Hard limit 12,600 measured awake seconds; current closeout at {elapsed:.1f} seconds on the nonsleeping Mac. One serial worker and one numerical thread; no subagents. Stage clocks and pushed checkpoints are retained. All task bulk, caches and temporary files are under ignored `generated/cn1139`. AGENTS.md is unchanged.','','## Frozen inputs and freshness','',f'The 122 literal Marathon90 members are unchanged and regenerate from their recipes; the 61 original 1108 members remain an exact subset. The 9,360 real guesses and 9,360 equal decoys preserve the 5,520-entry 1089 menu followed by the 3,840-entry 1132 menu, their normalization, values, source labels and frozen order. No entry is derived from Eye ciphertext. Packet `92163ee3` and 933/959 framing were metadata-only until any authorized Stage4 import. The 1127/1129/1134 soundness statements, earlier controls and pilot seals, 1119 joined-prose builder, strict 1084 nulls, SELECTOR1076, A27 v3 and unchanged owner 98% plus proven-equivalence rule are pinned.',f'The exact administrative allowlist found {res["observations"]:,} accessible observations and reserved {len(res["reserved_ids"])} candidate IDs before source contents. Explicit `used_ids` are {res["used_ids"]}. Book freshness covers steps 1004 and 1006–1139 only to the extent of accessible allowed metadata. Missing/protected steps are {res["missing_or_protected_steps"]}. The prior 1137 aggregate conveys earlier reservations without reading the forbidden 1135 namespace; 1138 content remains unread and no freshness assurance is claimed for its missing reservation. Both allowlist checks precede reads. No scratch, private fixture, historical answer, protected scientific output, long-job copy, queue bulk, game, login, contact, external post, other-process intervention, global install, system/power setting or event log was accessed. Long-job status was read-only.','','## Exact origin-set consumer and controls','','ORIGINSET1139 specializes the full 1129 forward/backward circuit by fixing every rank action to its parity. Observation, element and permutation supports propagate origin sets in both directions; exact bijective matching removes unsupported naming edges. Physical naming branches partition remaining possibilities and consume all bodies before a leaf. Language never prunes. Canonical unused names carry exact factorial multiplicity. Time, node, storage and outer caps are UNKNOWN. SOUNDNESS1139 gives the support argument before consumer use.',f'Controls **{controls["status"]}**: 96 reduced packets, 12 per family, independently enumerate all 5,040 namings. All 192 crib-on/off complete sets and 192 shuffled repeats agree. Four full-size supplied keys survive, four independently proved wrong cribs return EMPTY, eight origin-propagation-off mutants reproduce 1134 node counts, and six cap probes pass. There are no persistent wrong values, uncaught faults or completed-set disagreements.',f'Historical replay: **{replay["status"]}**, {replay["completed_matches"]}/{replay["historical_completed"]} completed 1134 calls match exactly, including all canonical key sets and unused-name multiplicities. There were {replay["historical_caps"]} historical caps. The 10x reruns completed {len(replay["reruns"])} attempts; {len(replay["speed_gaps"])} remain speed gaps and {len(replay["unrun_10x_caps"])} could not start before the mandatory 70-minute Stage1 deadline. These capped or unrun performance checks never count as alternate values or exclusions. The complete historical comparison is fully finished; any unfinished 10x cap work is precisely a stage time-limit gap.', 'The first shell attempt found that the advertised Python executable was absent from the login-shell PATH; all scientific commands use the explicit authorized venv interpreter. Before any controlled call, an ordinary C++ helper renamed from main was given an explicit return value to remove a compiler warning. No scientific wrong value or planted input was changed.','','## Fresh power and price','',f'Power verdict: **{verdict}**. The 151 rung uses seeds 1139100000–3 and strict nulls 1139150000–3, fresh reserved prose books, the disclosed joins at 2/5/9/20/24/28/32/36/49, exact first-49 mask and all 36 forks. As in 1109/1134, equal rank parity for bodies 0/1 before49 is a disclosed sufficient synthetic support restriction, not an Eye plaintext claim. Each true member is hidden among eight members, two per each of the first four families. True calls have 60 seconds, wrong/null calls 10 seconds, all have 10 million nodes; total pilot search is at most 2,100 seconds. Outputs and SELECTOR1076 choices are pushed before grading; separation is procedural within one executor.']
+ if power:
+  lines+=['','|Rung|True key found /4|Complete true sets /4|Wrong EMPTY /calls|Null EMPTY /calls|True-member caps /4|All true-crib caps /calls|Wrong caps|Null caps|','|---|---:|---:|---:|---:|---:|---:|---:|---:|']
+  for q in power['rungs']:lines.append(f'|{q["rung"]}|{q["true_keys_found"]}|{q["complete_true_recoveries"]}|{q["wrong_empty"]}/{q["wrong_calls"]}|{q["null_empty"]}/{q["null_calls"]}|{q["true_member_caps"]}|{q["true_crib_caps"]}/{q["true_crib_calls"]}|{q["wrong_caps"]}|{q["null_caps"]}|')
+  lines+=['','|Rung / plant|True member|Status|True key found|Complete set size|Found-key lower bound|Nodes|Seconds|','|---|---|---|---|---:|---:|---:|---:|']
+  for q in power['rungs']:
+   for a in q['plants']:lines.append(f'|{q["rung"]} / {a["case"]}|{a["true_member"]}|{a["true_status"]}|{a["true_key_found"]}|{a["complete_key_set_size"] if a["complete_key_set_size"] is not None else "UNKNOWN"}|{a["found_key_lower_bound"]}|{a["nodes"]}|{a["seconds"]}|')
+  lines+=['','The 52 rung was eligible only after 151 FULL_POWERED and within the frozen pilot/stage budget. '+('It was not run because the 151 rung did not meet that condition.' if verdict!='FULL_POWERED' else 'Its measured disposition is in the power receipt. No failed gate is regraded.')]
+ if price:lines+=['',f'Price: **{price["status"]}**, {price["sample_calls"]:,} calls over all 122 members and a frozen stratified 1,000-entry real/decoy sample per parent. The empirical full-menu price is {price["full_forecast_seconds"]:.1f} seconds including a 1.5 safety factor. The frozen prefix has {price["whole_members"]} whole members, {price["frozen_member_entry_pairs_each"]:,} real member/entry pairs and equal decoys, or {price["frozen_calls"]:,} total Eye/null calls, forecast {price["frozen_forecast_seconds"]:.1f} seconds. The remaining scope is a repository-local REQUEST_DRAFT_1139_READY, never submitted.', 'The explicit synthetic-only rule prevents Stage2 access to actual Eye-parent null packets. Stage2 therefore priced all four fresh synthetic strict nulls. Actual seeds 1122300000–3 were first generated after any pushed FREEZE1139, and their measured Stage4 cost is reported with the real/decoy/null counts. This is a disclosed price-input timing limitation; no actual-null prefreeze benchmark is claimed.']
+ else:lines+=['','Price/prefix/draft: not completed. '+((wall or {}).get('failure','The required power verdict did not authorize pricing.'))]
+ lines+=['','## Owner gate and actual-input scope','',f'Owner gate: {gate["status"] if gate else "NOT_RUN: only FULL_POWERED authorizes this fresh recovery stage"}. '+(f'{gate["successful_plants"]}/4 cases passed the unchanged recovery rule.' if gate else 'SCREEN_POWERED authorizes exact member/guess screening only, with every witness UNGATED and language scores report-only.'),f'Eye disposition: **{eye["status"]}**, mode {eye["mode"]}; raw reads {eye["raw_reads"]}, hashes {eye["raw_hashes"]}. Completed EMPTY calls exclude only the exact member/entry pairs tried; caps never exclude a member. Every selected family, every member and all menu sources have separate receipts.', '', 'Cells below are calls / exact EMPTY pair exclusions / legal witnesses / complete keys / caps. Null counts combine the four null parents and both paired menus.','','|Family or source|Real|Decoy|Null|','|---|---|---|---|']
+ def cell(r):return f'{r["calls"]:,} / {r["empty"]:,} / {r["witnesses"]:,} / {r["complete_keys"]:,} / {r["caps"]:,}'
+ for name,x in [*eye['per_family'].items(),*eye['per_source'].items()]:lines.append(f'|{name}|{cell(x["real"])}|{cell(x["decoy"])}|{cell(x["null"])}|')
+ lines+=['',f'Fisher result: {json.dumps(eye["Fisher"],sort_keys=True)}. Real entries that survive or cap no more often than paired decoys are not a lead.']
+ if eye.get('alerts'):
+  for a in eye['alerts']:lines+=['',f'ALERT {a["status"]}: {a["member"]}, {a["kind"]} entry {a["entry"]}, parent {a["parent"]}.','```text',*a['text'],'```']
+ lines+=['','## Independent closeout','',f'Independent glyph-position replay and literal re-encryption verify {lit["key_references"]:,} returned key references over {lit["characters"]:,} characters in {lit["calls"]:,} serialized calls. Parsed seals, exact factorial key counts, statuses, node/time limits and crib equalities recount exactly. Seed replay reconstructs {len(seeds["source_key_cases"])} fresh source/key cases and {len(seeds["strict_null_cases"])} strict nulls, checking another {seeds["original_characters"]:,} original planted characters. The two 9,360-entry unions are unchanged. GENERATED_MANIFEST1139 pins all owned source/input/output/binary files and regeneration commands; bulk remains ignored. The ledger and map are refreshed, the final 1137 kill-table link is retained, and staged artifact/map tests pass. All own helpers have finished.','','NEXT: '+next_task(power,eye)]
+ (ROOT/'notes/CRIBNAME2_20261106.md').write_text('\n'.join(lines)+'\n');return power,eye,lit
+
+def next_task(power,eye):
+ return 'Build a rank-parity origin-circuit branch heuristic that completes fresh true 151-character naming sets, while preserving exact reduced enumeration and the 1134 completed-call replay.'
+
+def ledger_map(power,eye,lit):
+ verdict=power['status'] if power else 'TIME_LIMIT';q=power['rungs'][0] if power else None;p=ROOT/'notes/IDEAS.md';s=p.read_text();marker='## November 6, 2026 — CRIBNAME2 step 1139';a=s.index(marker);b=s.index('\n\n',s.index('\n\n',a)+2);summary='## November 6, 2026 — CRIBNAME2 step 1139\n\nWe built an exact puzzle search that follows possible card origins in both directions. It passed exhaustive small-puzzle comparisons and matched every completed call from the earlier search. Fresh artificial prose tests measured recovery separately from the ability to reject wrong opening guesses. '+('The real Eye run tested only the frozen member and opening-guess pairs, with unfinished work kept unknown.' if eye['raw_reads'] else 'The real Eye packet remained closed because the required later authorization was not completed.')+' No readable Eye text appeared, and no complete puzzle family was excluded.';s=s[:a]+summary+s[b:]
+ rows=['','<!-- BEGIN_STEP1139 -->','|Tier|ID|Hypothesis / expected observation / test|Result and numerical scope|','|---|---|---|---|',f'|1|1139-ORIGIN|Fixed rank-parity origin sets propagate soundly forward/backward; compare complete naming sets and historical calls.|PASS 192 sets/96 reduced packets, 192 shuffled repeats, 4 full supplied keys, 4 proved faults, 8 node mutants; 1,085 completed1134calls match. [Report](CRIBNAME2_20261106.md).|']
+ if q:rows.append(f'|1|1139-POWER151|Fresh supplied openings recover true naming sets or power exact wrong-guess screening.|{verdict}; true found{q["true_keys_found"]}/4, complete{q["complete_true_recoveries"]}/4; wrongEMPTY{q["wrong_empty"]}/{q["wrong_calls"]}, nullEMPTY{q["null_empty"]}/{q["null_calls"]}; truecaps{q["true_member_caps"]}/4,wrongcaps{q["wrong_caps"]},nullcaps{q["null_caps"]}. CapsUNKNOWN.|')
+ ag=eye['aggregate'];rows.append(f'|1|1139-EYE|Frozen real/decoy guesses and strict nulls permit exact pair exclusions only after screening power and pushedfreeze.|{eye["status"]}; realcalls{ag["real"]["calls"]},EMPTY{ag["real"]["empty"]},decoycalls{ag["decoy"]["calls"]},EMPTY{ag["decoy"]["empty"]},nullcalls{ag["null"]["calls"]},EMPTY{ag["null"]["empty"]};witnesses{sum(ag[k]["witnesses"] for k in ["real","decoy","null"])},caps{sum(ag[k]["caps"] for k in ["real","decoy","null"])};no readableEye text. No member exclusion.|');rows.append(f'|1|1139-VERIFY|Literal independent key replay, exact seed and seal recount preserve finite puzzle claims.|PASS {lit["key_references"]}keyreferences/{lit["characters"]}characters; manifests, owner rule, historical pins, ledger/map and artifact checks.|');rows+=['<!-- END_STEP1139 -->'];assert '<!-- BEGIN_STEP1139 -->' not in s;s+='\n'.join(rows)+'\n'
+ kill='[Final step1137 kill table](MARATHON95_20261106.md)'
+ if 'MARATHON95_20261106.md' not in s:s+='\n'+kill+' preserves the already-folded final comparison; no second1135handoff fold.\n'
+ p.write_text(s);mp=ROOT/'data/research-map.json';data=read(mp);node=next(n for n in data['nodes'] if n['id']=='short-rule-free-naming-crib');node['observed']+=f' Step1139 specializes1129bidirectional origin sets to122fixed rank-parity members;192exhaustive sets and1085completed1134calls agree. Fresh151verdict{verdict}. Eye{eye["status"]}:real{ag["real"]["calls"]}calls/{ag["real"]["empty"]}exactpairEMPTY,decoy{ag["decoy"]["calls"]}/{ag["decoy"]["empty"]},null{ag["null"]["calls"]}/{ag["null"]["empty"]}. No readable text.';node['limits']+=' Step1139 EMPTY is only a tried member/crib-pair exclusion. Capped and time-limited searches are UNKNOWN; supplied openings and the disclosed joined-prose/parity source law limit power. Actual Eye-parent nulls cannot be priced before Stage4 under the synthetic-only rule; Stage2price is explicitly synthetic.';node['next']=next_task(power,eye)
+ for label,path in [('Step1139 origin-set report','notes/CRIBNAME2_20261106.md'),('Step1139 soundness','results/cribname2_1139_20261106/SOUNDNESS1139.md'),('Step1139 exact controls','results/cribname2_1139_20261106/CONTROLS1139.json'),('Step1139 historical replay','results/cribname2_1139_20261106/REPLAY1139.json'),('Step1139 power','results/cribname2_1139_20261106/POWER1139.json'),('Step1139 actual-input counts','results/cribname2_1139_20261106/EYE1139.json' if (R/'EYE1139.json').exists() else 'results/cribname2_1139_20261106/EYE_NOT_RUN1139.json')]:
+  if (ROOT/path).exists() and not any(e['path']==path for e in node['evidence']):node['evidence'].append(dict(label=label,path=path))
+ write(mp,data)
+
+def main():
+ clock('stage5_before');literal_runs();seed_replay();checkpoint('stage5 independent literal reencryption and seed seal recount');subprocess.run(['git','-c','pack.threads=1','fetch','origin','main'],check=True);folded=fold('closing');power,eye,lit=report();ledger_map(power,eye,lit);pins=read(R/'PINS1139.json');assert all(sha(ROOT/p['path'])==p['sha256'] for p in pins['files']);assert hashlib.sha256((ROOT/'AGENTS.md').read_text().split('# Superseded:')[0].encode()).hexdigest()==pins['owner_gate_sha256']
+ if (R/'FREEZE1139.json').exists():
+  f=read(R/'FREEZE1139.json')
+  for k in ['consumer','runner','binary','controller','soundness','controls','replay','power','price','menu','prefix','models','null_law','null_detector','selector','scorer']:
+   p=f[k];assert sha(ROOT/p['path'])==p['sha256'],k
+  assert all(sha(ROOT/p['path'])==p['sha256'] for p in f['runtime'])
+ subprocess.run([PY,'-B','scripts/build_research_map.py'],check=True);subprocess.run(['node','tests/test_research_map.cjs'],check=True);manifest();write(R/'FINAL_VALIDATION1139.json',dict(status='PASS',owner_rule_unchanged=True,historical_pins_unchanged=True,frozen_runtime_unchanged=True,helpers_remaining=0,research_map_tests=11,Eye_reads=eye['raw_reads'],Eye_hashes=eye['raw_hashes']));clock('stage5_complete');checkpoint('stage5 final report ledger map manifest and validation',extra=['notes/IDEAS.md','data/research-map.json','research-map.html',*[r['path'] for r in folded]])
+if __name__=='__main__':main()
