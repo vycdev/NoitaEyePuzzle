@@ -12,7 +12,7 @@ def independent_unsat(k,x,y,lo,hi):
   states=nxt
  return dict(k=k,x=x,y=y,lo=lo,hi=hi,layers=sizes_seen,exact_quotient=True)
 def main():
- clock('edge_exact_before');facts=read(ROOT/'results/derive_1125_20261106/CORE_INPUTS1125.json')['union_facts'];keys=read(G/'EDGE_ROTORS_core_keys.json');accepted=[];wits=[];rejects=[]
+ clock('edge_exact_before');facts=read(ROOT/'results/derive_1125_20261106/CORE_INPUTS1125.json')['union_facts'];keys=read(G/'EDGE_ROTORS_upper_keys.json');accepted=[];wits=[];rejects=[]
  for key in keys:
   k,u,v=key;p=pow(u,-1,83);todo=[];refs=[]
   for fi,f in enumerate(facts):
