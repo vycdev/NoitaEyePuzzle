@@ -32,7 +32,7 @@ def synthetic_replay():
   x=read(G/f'answers/pilot{i}.json');m=x['recipe'];seed=x.get('seed',1089010200+i);book=x.get('book');corpus=G/f'books/A27_{book}.txt'
   if not corpus.exists():corpus=ROOT/f'generated/op1099/books/A27_{book}.txt'
   assert corpus.exists();h=hmap(m,seed);sigma=list(range(83));random.Random(seed+3000).shuffle(sigma);pt,prov,copies=source_join(m,seed,corpus.read_text(),h)
-  assert pt==x['plaintext']and sigma==x['naming']and h==x['classmap'];assert prov==x['provenance']and copies==x['copies'];ct=physical_encode(m,pt,sigma,h);assert ct==x['ciphertext'];assert ct==read(G/f'inputs/pilot{i}_plant.json')['ciphertext'];chars+=sum(map(len,pt))
+  assert pt==x['plaintext']and sigma==x['naming']and h==x['classmap'];assert canon(prov)==canon(x['provenance'])and canon(copies)==canon(x['copies']);ct=physical_encode(m,pt,sigma,h);assert ct==x['ciphertext'];assert ct==read(G/f'inputs/pilot{i}_plant.json')['ciphertext'];chars+=sum(map(len,pt))
   child,cert=make_null(m,ct,seed+1000,truth=None);assert child==read(G/f'inputs/pilot{i}_null.json')['ciphertext']
   if i>=2:assert canon(cert)==canon(read(G/f'inputs/pilot{i}_null_certificate.json'))
   rows.append(dict(kind='exposed_source_and_strict_null',case=i,recipe=m['name'],seed=seed,exact=True,source_book=book,source_replay='unchanged pinned source assembly; independent physical encryption'))
