@@ -11,9 +11,12 @@ AllDifferent(X) enforces the naming bijection; AllDifferent(D) makes every edge
 symbol unique. Thus any solution decodes uniquely and reencryption is exact.
 Conversely every legal key satisfies these equations. Repeated identical edges
 can be deduplicated because their equations are identical. Auxiliary element
-indices are functionally determined by distinct D, but enumeration explicitly
-blocks (X,q,D), so auxiliary variables cannot inflate counts. Only final UNSAT
-with every preceding key blocked completes a census. A cap is always UNKNOWN.
+indices are functionally determined by distinct D. The implemented CP-SAT
+all-solution callback deduplicates (X,q,D); solver exhaustion completes a census.
+This differs from the requested explicit key-nogood implementation and is
+recorded as an unmet implementation requirement after the mandatory stop.
+A future continuation must add the explicit nogood exhaustion check before
+claiming the requested census implementation complete. A cap is always UNKNOWN.
 No language score constrains this key set.
 
 R0 is the1117ordered codebook. R1 is the full1121ADD list (56 entries). R2 is
