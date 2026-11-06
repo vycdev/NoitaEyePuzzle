@@ -1,0 +1,41 @@
+{
+  "bytes": 242832262,
+  "commands": [
+    "op1099_stage0.py",
+    "op1099_leaf.py",
+    "op1099_controls.py reduced",
+    "op1099_controls.py full",
+    "op1099_selectcheck.py",
+    "op1099_measure.py prepare",
+    "op1099_measure.py measure",
+    "op1099_pilot.py freeze",
+    "op1099_pilot.py run 0",
+    "op1099_pilot.py run 1",
+    "op1099_pilot.py grade",
+    "op1099_local_controls.py",
+    "op1099_local_pilot.py freeze",
+    "op1099_local_pilot.py run 0",
+    "op1099_local_pilot.py run 1",
+    "op1099_local_pilot.py grade",
+    "op1099_regenerate.py",
+    "op1099_recount.py local_recount",
+    "op1099_recount.py recount"
+  ],
+  "dependencies": {
+    "installed_packages": false,
+    "numpy": "2.5.4",
+    "ortools": "9.15.6755",
+    "python": "3.12.15 (main, Sep 30 2026, 22:04:19) [Clang 21.1.8 ]",
+    "threads_per_worker": 1,
+    "workers_max": 2
+  },
+  "files": 39349,
+  "index": {
+    "bytes": 6172996,
+    "path": "generated/op1099/GENERATED_INDEX1099.jsonl",
+    "sha256": "0cddf75b63cdc4b455ed59edcba24d5d6cf5c946daf17b8aa22e662232d28339"
+  },
+  "regenerate_inputs": "/Users/vycdev/eyeloop/venv/bin/python scripts/op1099_regenerate.py --offline; verifies exact four frozen synthetic input hashes, fetches only pinned public books if missing, generates no gate plants, never reads Eye.",
+  "replay_limits": "Do not rerun freshness or source reservations when reproducing prior plants. Exact ciphertext/source/null bytes replay; timing-bearing solver output hashes are execution seals, not deterministic timing predictions. All task writes and caches remain under this repository.",
+  "root": "generated/op1099"
+}
