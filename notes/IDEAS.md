@@ -1,3 +1,36 @@
+<!-- BEGIN_DAILY_STEP1098 -->
+## Daily summary — November6,2026,step1098
+
+Four new craft perspectives supplied twelve symbol-machine proposals with small hidden keys.
+Two proposals lost the copied passages and one needed too many key choices for this run.
+Three fully enumerated key families each recovered every character of four fresh invented puzzles.
+Every matched scrambled control gave an empty set of legal readings.
+The real Eye Messages had no legal reading in any of the48gated settings, and no readable text appeared.
+<!-- END_DAILY_STEP1098 -->
+
+<!-- BEGIN_STEP1098 -->
+## Step1098 — Marathon88small-key public clocks
+
+|Date /Tier1 /ID|Hypothesis, expected observation and exact test|Verdict and numerical scope|
+|---|---|---|
+|2026-11-06 /Tier1 /1098-REED16|A four-bit keyword chooses one of16 irregular sparse banks with cyclic gaps seven2, eleven3, nine4; constant public clock and body charts give copied tails a fixed nonidentity conjugated translation. Whole-key1094census+frozenEnglishselector onlyafter1054invariants and1085transport;fresh3/4owner gatebeforeEye.|UNCLEAR; NEW;16members/4.000000bits;invariants4/4;transport4/4;PASS.ControlsPASS;pilot64complete,0caps,truefound;13packetprice8.729s.Fresh gate4/4exact;all64nullmembercallsempty;EyeEYE_EMPTY,16empty/0nonempty/0unresolved,oneparent sweep. No readable Eye text. [Report](MARATHON88_20261106.md).|
+|2026-11-06 /Tier1 /1098-ROTOR4|Four recurring hidden bits choose one extra complement-cycle turn in each of eight body charts (body b uses bit(b-1)mod4); constant clock transports copied tails through the two selected body charts. Whole-key1094census+frozenEnglishselector onlyafter1054invariants and1085transport;fresh3/4owner gatebeforeEye.|UNCLEAR; NEW;16members/4.000000bits;invariants4/4;transport4/4;PASS.ControlsPASS;pilot64complete,0caps,truefound;13packetprice7.182s.Fresh gate4/4exact;all64nullmembercallsempty;EyeEYE_EMPTY,16empty/0nonempty/0unresolved,oneparent sweep. No readable Eye text. [Report](MARATHON88_20261106.md).|
+|2026-11-06 /Tier1 /1098-OFFSET4|Four recurring hidden bits choose body-tail clock offset0or1, with minimum3bank and a distinct fixed chart shift; copied tails differ by a constant offset and hence one nonidentity relabelling. Whole-key1094census+frozenEnglishselector onlyafter1054invariants and1085transport;fresh3/4owner gatebeforeEye.|UNCLEAR; NEW;16members/4.000000bits;invariants4/4;transport4/4;PASS.ControlsPASS;pilot64complete,0caps,truefound;13packetprice7.451s.Fresh gate4/4exact;all64nullmembercallsempty;EyeEYE_EMPTY,16empty/0nonempty/0unresolved,oneparent sweep. No readable Eye text. [Report](MARATHON88_20261106.md).|
+|2026-11-06 /Tier1 /1098-SWITCH8|Three hidden bits choose common chart switch50through57; copied portions wholly after both switches transport by fixed body charts and their constant clock difference. Whole-key1094census+frozenEnglishselector onlyafter1054invariants and1085transport;fresh3/4owner gatebeforeEye.|UNCLEAR; NEW;8members/3.000000bits;invariants4/4;transport4/4;PASS.ControlsPASS;pilot32complete,0caps,truefound;13packetprice4.520s. Gate deferred by3familylimit;noEye. No readable Eye text. [Report](MARATHON88_20261106.md).|
+|2026-11-06 /Tier1 /1098-ROUTE16|Four hidden bits choose the quadratic coefficient ordering the complement in every body; copied tails transport through those chosen fixed body charts. Whole-key1094census+frozenEnglishselector onlyafter1054invariants and1085transport;fresh3/4owner gatebeforeEye.|UNCLEAR; NEW;16members/4.000000bits;invariants4/4;transport4/4;PASS.ControlsPASS;pilot64complete,0caps,truefound;13packetprice7.220s. Gate deferred by3familylimit;noEye. No readable Eye text. [Report](MARATHON88_20261106.md).|
+|2026-11-06 /Tier1 /1098-ORDER24|A24value keyword permutes source ranks1through4 of a fixed irregular bank; a common rank permutation preserves copied words, whose clock/body transport remains a fixed relabelling. Whole-key1094census+frozenEnglishselector onlyafter1054invariants and1085transport;fresh3/4owner gatebeforeEye.|UNCLEAR; NEW;24members/4.584963bits;invariants4/4;transport4/4;PASS. No readable Eye text. [Report](MARATHON88_20261106.md).|
+|2026-11-06 /Tier1 /1098-GAP5|A27value key chooses the rank of a single gap5 among26gaps3; its tail charts and public constant clock give copied words fixed body-to-body relabelling. Whole-key1094census+frozenEnglishselector onlyafter1054invariants and1085transport;fresh3/4owner gatebeforeEye.|UNCLEAR; NEW;27members/4.754888bits;invariants4/4;transport4/4;PASS. No readable Eye text. [Report](MARATHON88_20261106.md).|
+|2026-11-06 /Tier1 /1098-GAP26|A702value key places one gap2 and one gap6 among25gaps3; a constant public clock transports copies through its fixed body charts. Whole-key1094census+frozenEnglishselector onlyafter1054invariants and1085transport;fresh3/4owner gatebeforeEye.|UNCLEAR; EXTENSION;702members/9.455327bits;invariants4/4;transport4/4;PASS. No readable Eye text. [Report](MARATHON88_20261106.md).|
+|2026-11-06 /Tier1 /1098-PULSE4|Four hidden periodic step bits append a public1or2 increment after49; copied tails transport only where their resulting clock difference is constant, to be tested. Whole-key1094census+frozenEnglishselector onlyafter1054invariants and1085transport;fresh3/4owner gatebeforeEye.|UNCLEAR; EXTENSION;16members/4.000000bits;invariants4/4;transport3/4;PASS. Two known1094baseline draws earn0newcoverage; no gate. No readable Eye text. [Report](MARATHON88_20261106.md).|
+|2026-11-06 /Tier1 /1098-PHASE7|A7value phase chooses when the extra tick in a seven-character tail clock occurs; copied tails require compatible phases to admit one relabelling. Whole-key1094census+frozenEnglishselector onlyafter1054invariants and1085transport;fresh3/4owner gatebeforeEye.|UNCLEAR; EXTENSION;7members/2.807355bits;invariants4/4;transport0/4;TRANSPORT_SCREEN. No readable Eye text. [Report](MARATHON88_20261106.md).|
+|2026-11-06 /Tier1 /1098-RATE8|Eight hidden bits select tail clock speed1or2 separately for bodies1through8; same-speed copied tails have constant offsets, unlike opposite-speed copies. Whole-key1094census+frozenEnglishselector onlyafter1054invariants and1085transport;fresh3/4owner gatebeforeEye.|UNCLEAR; EXTENSION;256members/8.000000bits;invariants4/4;transport0/4;TRANSPORT_SCREEN. Knownkey0baseline excluded fromnewcoverage. No readable Eye text. [Report](MARATHON88_20261106.md).|
+|2026-11-06 /Tier1 /1098-OCTAVE24|Three hidden bits independently choose one of eight complement rotations in each nonzero body; fixed clock/body charts transport copies, but the whole key space has24bits. Whole-key1094census+frozenEnglishselector onlyafter1054invariants and1085transport;fresh3/4owner gatebeforeEye.|UNCLEAR; EXTENSION;16777216members/24.000000bits;invariants4/4;transport4/4;KEYSPACE_SCREEN. No readable Eye text. [Report](MARATHON88_20261106.md).|
+
+Independent912completecalls/34witnesses/34918reencryptedcharacters;48gatedrulesdistinctfrom351oldmembers;60seed-replayedplants. Exactfrozenfamilynegativeonly;no broadpublicclockexclusion ornewcipherSIGNAL.
+
+NEXT: Gate all256 independent one-bit body-chart schedules on fresh synthetic plants and strict nulls with the exact census and frozen English selector; permit one Eye sweep only after the new owner gate passes.
+<!-- END_STEP1098 -->
+
 <!-- BEGIN_DAILY_STEP1094 -->
 ## Daily summary — November 6, 2026, step 1094
 
@@ -24685,3 +24718,12 @@ Native latent-class propagation now has exact reduced-class agreement on four sy
 |---|---|---|---|---|
 |1|1095|Native BANKFIRST propagation over shared latent plaintext classes, conditional action edges, rolling reader constraints and watched transport guards|FAILED_CONTROL; not benchmark-qualified|4/4 reduced class sets match exhaustive1088/1092 law, 30.77% classes latent;2/2 full-text regressions preserve key/text/search;2/2 supplied-key P4 witnesses exact. Four sensitive-fault controls not established; no isolated guard credit. notes/LATENTBANK_20261106.md; results/latentbank_1095_20261106/|
 |1|1095|Glyph sensitivity with a fixed legal key and latent final letter|Invalid negative-control premise; SAT independently verified|Only body0 position97 changes d→r and re-encrypts the modified ciphertext. Not original-ciphertext equivalence, not owner-gate credit.29 sealed calls/5,135 SAT characters independently checked;0 pilot/ladder/wrong-crib/wrong-origin calls;M69 first,1059 tail next;no draft or price.|
+
+
+The crib-free PORT10 opening tree is correct on reduced exhaustive controls but did not finish any full-size pilot tree; no Eye input was read and no readable Eye text appeared. Exact leaf refutation starts too late in the sampled tree, so a fresh owner gate was not run and 141,920 unsubmitted 1089 menu calls remain untouched.
+
+|Date / Tier / step|Idea and test|Result and limits|
+|---|---|---|
+|2026-11-06 / Tier1 /1096-SPACE|Exhaust the nine nested opening positions under fixed PORT10, using exact prefix EMPTY pruning.|H=quotient=7,625,597,484,987; equality/parity quotient refuted by complete7!/8! physical oracles; two supplied-key full positives and four faults pass after one fixture repair. [Report](../OPENTREE_20261106.md).|
+|2026-11-06 / Tier1 /1096-TREE|Two exposed joined-prose parents and two strict1084nulls, frozen3s-prefix/300s-leaf exact opening tree.|508calls:458EMPTY/50capped/0legal leaves; all4trees partial,0/2true leaves reached. No supported70minute price; OPENTREE_WALL, fresh gate and Eye not run, Eye coverage0. Caps/unfinished tree UNKNOWN for PORT10 exclusion.|
+|2026-11-06 / Tier1 /1096-ANATOMY|Separately frozen supplied-true-prefix child probes, report-only.|Literal per-depth counts in ANATOMY0/1_1096; truth-conditioned diagnostics earn0no-crib gate credit. Actual menu continuation blocked by Stage4-only Eye-input rule;0new filtered calls,141920remain in original draft. No long-job submission.|

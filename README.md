@@ -1,9 +1,9 @@
 # Noita Eye Messages
 
-**Step 1094: No readable Eye text appeared.**
+**Step1098: No readable Eye text appeared.**
 
-RESIST fresh gate 4/4 exact; Eye 0 classes. The full normalized geometry family has 351 members after the 83-fold coordinate gauge. Family gate 4/4 exact; the Eye sweep found 351 empty members, none nonempty or unresolved. Empty sets settle only this exact family; capped searches stay unresolved.
+Marathon88tested twelve small-key proposals from four new craft perspectives. REED16,ROTOR4andOFFSET4each enumerate16keys and passed4/4fresh puzzles with exact text recovery. Their sole Eye sweeps found48empty members and0unresolved calls; all192Eye-parent-null member calls were empty. Independent recount verified912complete calls and reencrypted every witness.
 
-[Report](notes/BANKSWEEP_20261106.md) · [Independent recount](results/banksweep_1094_20261106/RECOUNT1094.json) · [Ledger](notes/IDEAS.md) · [Research map](research-map.html)
+[Report](notes/MARATHON88_20261106.md) · [Recount](results/marathon88_1098_20261106/RECOUNT1098.json) · [Ledger](notes/IDEAS.md) · [Research map](research-map.html)
 
-NEXT: Test a public clock advancing two sites per character across the same 351 bank geometries on fresh synthetic plants and strict nulls before seeking a new Eye gate.
+NEXT: Gate all256 independent one-bit body-chart schedules on fresh synthetic plants and strict nulls with the exact census and frozen English selector; permit one Eye sweep only after the new owner gate passes.

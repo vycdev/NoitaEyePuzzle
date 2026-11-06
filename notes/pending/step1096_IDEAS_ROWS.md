@@ -1,7 +1,0 @@
-The crib-free PORT10 opening tree is correct on reduced exhaustive controls but did not finish any full-size pilot tree; no Eye input was read and no readable Eye text appeared. Exact leaf refutation starts too late in the sampled tree, so a fresh owner gate was not run and 141,920 unsubmitted 1089 menu calls remain untouched.
-
-|Date / Tier / step|Idea and test|Result and limits|
-|---|---|---|
-|2026-11-06 / Tier1 /1096-SPACE|Exhaust the nine nested opening positions under fixed PORT10, using exact prefix EMPTY pruning.|H=quotient=7,625,597,484,987; equality/parity quotient refuted by complete7!/8! physical oracles; two supplied-key full positives and four faults pass after one fixture repair. [Report](../OPENTREE_20261106.md).|
-|2026-11-06 / Tier1 /1096-TREE|Two exposed joined-prose parents and two strict1084nulls, frozen3s-prefix/300s-leaf exact opening tree.|508calls:458EMPTY/50capped/0legal leaves; all4trees partial,0/2true leaves reached. No supported70minute price; OPENTREE_WALL, fresh gate and Eye not run, Eye coverage0. Caps/unfinished tree UNKNOWN for PORT10 exclusion.|
-|2026-11-06 / Tier1 /1096-ANATOMY|Separately frozen supplied-true-prefix child probes, report-only.|Literal per-depth counts in ANATOMY0/1_1096; truth-conditioned diagnostics earn0no-crib gate credit. Actual menu continuation blocked by Stage4-only Eye-input rule;0new filtered calls,141920remain in original draft. No long-job submission.|
