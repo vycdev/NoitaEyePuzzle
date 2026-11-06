@@ -16,7 +16,7 @@ int main(int argc,char**argv){
  int cams=step?masks*masks*masks:1;
  vector<vector<int>> lengths={{1},{2},{3},{1,1},{1,2},{2,1}};
  auto lens=lengths[which];int H=accumulate(lens.begin(),lens.end(),0),sources=1<<H;
- long long tested=0;set<int> image;int maxlabels=0;bool end_seen=false;
+ long long tested=0;set<int> image;int maxlabels=0;set<vector<int>>profiles;
  for(int wire=0;wire<wires;wire++){
   int tmp=wire;vector<array<int,3>> R(r),inv(r);for(int i=0;i<r;i++){R[i]=perms[tmp%6];tmp/=6;for(int x=0;x<n;x++)inv[i][R[i][x]]=x;}
   for(auto Q:ends){
@@ -36,6 +36,10 @@ int main(int argc,char**argv){
     for(int m=0;m<masks;m++){int st2=0,power=1;for(int i=0;i<r;i++){st2+=((s[i]+((m>>i)&1))%n)*power;power*=n;}next[st][m]=st2;}
     odom[st]=(st+1)%states;
    }
+   vector<int>profile;for(auto row:E)for(int x:row)profile.push_back(x);
+   // Identical emissions at EVERY state/contact give identical complete
+   // ciphertext functions under every listed stepping law and cam table.
+   if(!profiles.insert(profile).second)continue;
    for(int initial=0;initial<(lens.size()>1?states:1);initial++)for(int cam=0;cam<cams;cam++){
     array<int,3>C{};tmp=cam;for(int i=0;i<n;i++){C[i]=tmp%masks;tmp/=masks;}
     for(int src=0;src<sources;src++){
@@ -49,6 +53,7 @@ int main(int argc,char**argv){
    }
   }
  }
- cout<<"{\"case\":"<<which<<",\"contacts\":3,\"rotors\":"<<r<<",\"keys_and_source_packets\":"<<tested<<",\"image_packets\":"<<image.size()<<",\"maximum_packet_support\":"<<maxlabels<<",\"differences\":0,\"return_identity_verified\":"<<(ret&&!end?"true":"false")<<",\"image_codes\":[";
+ long long all=(long long)wires*ends.size()*(lens.size()>1?states:1)*cams*sources;
+ cout<<"{\"case\":"<<which<<",\"contacts\":3,\"rotors\":"<<r<<",\"all_key_source_packets\":"<<all<<",\"representative_key_source_packets\":"<<tested<<",\"exact_state_profiles\":"<<profiles.size()<<",\"image_packets\":"<<image.size()<<",\"maximum_packet_support\":"<<maxlabels<<",\"differences\":0,\"return_identity_verified\":"<<(ret&&!end?"true":"false")<<",\"image_codes\":[";
  bool first=true;for(int x:image){if(!first)cout<<",";first=false;cout<<x;}cout<<"]}\n";
 }

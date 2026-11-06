@@ -102,6 +102,11 @@ def exact(cl,ct,cap=.1,n=83,A=27,slice_naming=False):
     if status==cp_model.INFEASIBLE:return dict(status='UNSAT',seconds=time.monotonic()-started)
     if status not in [cp_model.OPTIMAL,cp_model.FEASIBLE]:return dict(status='UNKNOWN',execution_status='CAPPED',seconds=time.monotonic()-started,solver_status=solver.status_name(status))
     v=solver.value;key=dict(bank=[v(x) for x in bank],rotors=[[v(x) for x in row] for row in RR],end=[v(x) for x in Q],output=inverse([v(x) for x in Oinv]),initials=[[v(x) for x in row] for row in initials],cam=[sum(v(x)<<i for i,x in enumerate(row)) for row in cam] if cam else [])
+    if cl['path']=='FORWARD' and cl['end']=='NONINVOLUTIVE' and not slice_naming:
+        canonical=list(range(n));canonical[:3]=[1,2,0]
+        key['end']=canonical;key['output']=compose(key['output'],inverse(canonical))
+    if cl['end']=='NONINVOLUTIVE':assert compose(key['end'],key['end'])!=list(range(n))
+    if n==83:key['initials'] += [[0]*r for _ in range(9-len(key['initials']))]
     pt=[[v(x) for x in row] for row in plain];assert literal(cl,key,pt,n)==ct
     return dict(status='SAT',key=key,plaintext=pt,literal_reencrypts=True,seconds=time.monotonic()-started)
 

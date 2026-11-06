@@ -7,7 +7,7 @@ def classes():
 
 def definition():
     before('B1_definition_before')
-    write(R/'ROTOR83_CLASSDEF1153.json',dict(status='FROZEN_BEFORE_SYNTHETIC_ENUMERATION',classes=classes(),contacts=83,source='A27namedletters embedded by one unknown injection B into83contacts. One fixed output permutation O names the83contacts; both explicitly paid in B2.',rotors='r=1..3 arbitrary permutations R_i. Physical orientation S_i(s)(x)=R_i((x+s)mod83)-s mod83, on BOTH sides. F_s=S_r(s_r)...S_1(s_1).',paths=dict(FORWARD='c=O(Q(F_s(B[a]))), with Q=identity or one shared arbitrary noninvolution.',RETURN='c=O(F_s^-1(Q(F_s(B[a])))), with Q=identity or one shared arbitrary noninvolution. Return/identity is an explicitly degenerate companion, not a refutation of forward machines.'),stepping=dict(ODOMETER='Emit first, then add1 to the base83 r-digit state, rotor1fastest, including carry.',CAM='Emit first, then add keyed83entry cam[tmod83] advance mask to state, each selected rotor+1. Camclockresets perbody. Zero masks allowed; no unpriced rotor rewiring.',CIPHERTEXT='Emit first, then add keyed advance mask H[c] selected by this printed ciphertext label. No plaintext input selects an update.'),body_initials='Independent initial dial vectors, shared wirings/end/bank/output/cam. Quotient exact ring-origin gauge by setting firstbody dials0;8rrelative dials remain paid.',excluded='Every plaintext-driven clock, letter-selected action and input-dependent hidden update belongs to1152and is excluded. No protected lane data read.',known_invariants='Exposed83labels,nonzero-offsetpartial relabellings,>=119defined noncommuting comparisons,>=7geometryclosurecycles; no Eye glyph, partial-map arrow table or Eye payload opened in B.',scope='Exact universal implications and counterexamples. A surviving invariant screen is not a proof that all actual Eye partial maps or all1027glyphs fit. Finite partial isomorphs do not establish a universal offset-independent transport law.',reduced='Six complete3contact A2packet image enumerations per class: bodylengths[1],[2],[3],[1,1],[1,2],[2,1]; all3!^rwirings, allinitialstates, allnoninvolutive endpermutations if present, all3entrycam tables, everyA2source. Bidentity and Oidentity reduced slice; full support proof quantifies arbitrary injections/naming.',runtime=[pin(ROOT/'scripts/fd3b_1153_rotor.py'),pin(ROOT/'scripts/fd3b_1153_rotor.cpp')]))
+    write(R/'ROTOR83_CLASSDEF1153.json',dict(status='FROZEN_BEFORE_SYNTHETIC_ENUMERATION',classes=classes(),contacts=83,source='A27namedletters embedded by one unknown injection B into83contacts. One fixed output permutation O names the83contacts; both explicitly paid in B2.',rotors='r=1..3 arbitrary permutations R_i. Physical orientation S_i(s)(x)=R_i((x+s)mod83)-s mod83, on BOTH sides. F_s=S_r(s_r)...S_1(s_1).',paths=dict(FORWARD='c=O(Q(F_s(B[a]))), with Q=identity or one shared arbitrary noninvolution.',RETURN='c=O(F_s^-1(Q(F_s(B[a])))), with Q=identity or one shared arbitrary noninvolution. Return/identity is an explicitly degenerate companion, not a refutation of forward machines.'),stepping=dict(ODOMETER='Emit first, then add1 to the base83 r-digit state, rotor1fastest, including carry.',CAM='Emit first, then add keyed83entry cam[tmod83] advance mask to state, each selected rotor+1. Camclockresets perbody. Zero masks allowed; no unpriced rotor rewiring.',CIPHERTEXT='Emit first, then add keyed advance mask H[c] selected by this printed ciphertext label. No plaintext input selects an update.'),body_initials='Independent initial dial vectors, shared wirings/end/bank/output/cam. Quotient exact ring-origin gauge by setting firstbody dials0;8rrelative dials remain paid.',excluded='Every plaintext-driven clock, letter-selected action and input-dependent hidden update belongs to1152and is excluded. No protected lane data read.',known_invariants='Exposed83labels,nonzero-offsetpartial relabellings,>=119defined noncommuting comparisons,>=7geometryclosurecycles; no Eye glyph, partial-map arrow table or Eye payload opened in B.',scope='Exact universal implications and counterexamples. A surviving invariant screen is not a proof that all actual Eye partial maps or all1027glyphs fit. Finite partial isomorphs do not establish a universal offset-independent transport law.',reduced='Six complete3contact A2packet image enumerations per class: bodylengths[1],[2],[3],[1,1],[1,2],[2,1]; all3!^rwirings, allrelative bodyinitialstates after firstbody origin0, allnoninvolutive endpermutations if present, all3entrycam tables, everyA2source. Identical all-state/contact emission profiles are quotiented exactly before cam/source enumeration. Bidentity and Oidentity reduced slice; full support proof quantifies arbitrary injections/naming.',runtime=[pin(ROOT/'scripts/fd3b_1153_rotor.py'),pin(ROOT/'scripts/fd3b_1153_rotor.cpp')]))
     checkpoint('B1 freeze physical rotor paths and nonplaintext stepping classes')
 
 def compose(a,b):return [a[b[x]] for x in range(len(a))]
@@ -24,12 +24,21 @@ def algebra():
     for ret in [False,True]:
         rng=random.Random(1153830000+ret);w=rng.sample(range(83),83);Q=rng.sample(range(83),83)
         assert compose(Q,Q)!=list(range(83))
-        E=[circuit(w,s,Q,ret) for s in range(18)]
+        allstates=[circuit(w,s,Q,ret) for s in range(83)]
+        E=allstates[:18]
         maps=[compose(E[s],inverse(E[0])) for s in range(1,18)]
         defined=0;noncommuting=0
         for a,b in itertools.combinations(maps,2):
             ab=compose(a,b);ba=compose(b,a);defined+=83;noncommuting+=sum(x!=y for x,y in zip(ab,ba))
         assert noncommuting>=119
+        domain={E[0][a] for a in range(27)};partial_defined=0;partial_noncommuting=0
+        for a,b in itertools.combinations(maps,2):
+            for x in domain:
+                if a[x] in domain and b[x] in domain:
+                    partial_defined+=1;partial_noncommuting+=a[b[x]]!=b[a[x]]
+        assert partial_noncommuting>=119
+        observed_support={p[a] for p in allstates for a in range(27)}
+        assert len(observed_support)==83
         closures=[]
         for i,j in itertools.combinations(range(1,9),2):
             ij=compose(E[j],inverse(E[i]));j0=compose(E[0],inverse(E[j]));zeroi=compose(E[i],inverse(E[0]))
@@ -42,7 +51,7 @@ def algebra():
             S=[w[(x+s)%83] for x in range(83)]
             wrong.append(compose(inverse(S),compose(Q,S)) if ret else compose(Q,S))
         assert wrong!=E
-        rows.append(dict(path='RETURN' if ret else 'FORWARD',wiring=w,end=Q,states=list(range(18)),defined_comparisons=defined,noncommuting=noncommuting,zero_net_offset_closures=closures,offset1_transport_depends_on_clock=True,faults=dict(omitting_exit_contact_shift_changes_model=True,treating_partial_copy_maps_as_universal_offset_maps_refuted=True),qualification='Exact state-map algebra counterexample, not a34character printed copy witness. It forbids the false commutation exclusion; it does not certify actual Eye legality. Additional rotors may be identity and CAM/H may use constant fast-rotor advance, so the counterexample embeds in every nondegenerate listed class.'))
+        rows.append(dict(path='RETURN' if ret else 'FORWARD',wiring=w,end=Q,states=list(range(18)),defined_comparisons=defined,noncommuting=noncommuting,A27_domain_partial_defined=partial_defined,A27_domain_partial_noncommuting=partial_noncommuting,A27_allstate_output_support=len(observed_support),zero_net_offset_closures=closures,offset1_transport_depends_on_clock=True,faults=dict(omitting_exit_contact_shift_changes_model=True,treating_partial_copy_maps_as_universal_offset_maps_refuted=True),qualification='Exact state-map algebra counterexample, not a34character printed copy witness. It forbids the false commutation exclusion; it does not certify actual Eye legality. Additional rotors may be identity and CAM/H may use constant fast-rotor advance, so the counterexample embeds in every nondegenerate listed class.'))
     # Two independent implementation faults in the degenerate identity path:
     # omit its return path, or substitute forward for inverse wiring.
     R2=[2*x%83 for x in range(83)];correct=[0]*83
