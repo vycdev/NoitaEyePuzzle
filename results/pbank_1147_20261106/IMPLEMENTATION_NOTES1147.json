@@ -1,13 +1,17 @@
 {
+  "preservation": "No other-clone writes, historical scientific-file edits, private fixture access, or system/power setting changes. Original partial CP walls and pre-import freeze amendments are preserved separately.",
+  "replay_checker_correction": {
+    "correction": "Compare canonical JSON structure and verify the exact regenerated certificate SHA256; no source, null law, solver, model, seed, frozen budget or scientific verdict changed.",
+    "description": "The first Stage6 comparison treated regenerated tuple-valued runs as unequal to their saved JSON lists. The input and canonical JSON certificate were identical."
+  },
+  "runtime_path": "The shell did not provide python on PATH; all actual runs use /Users/vycdev/eyeloop/venv/bin/python explicitly.",
   "temporary_cache_deviation": {
+    "correction": "Both files were moved to generated/pb1147/tmp. Subsequent syntax checks use compile() without writing bytecode. No shared cache file was removed or changed.",
     "description": "An explicit py_compile invocation created two owned cache files under scripts/__pycache__, inside this repository but outside the required generated area.",
     "files": [
       "scripts/__pycache__/pb1147_model.cpython-312.pyc",
       "scripts/__pycache__/pb1147_count.cpython-312.pyc"
     ],
-    "correction": "Both files were moved to generated/pb1147/tmp. Subsequent syntax checks use compile() without writing bytecode. No shared cache file was removed or changed.",
     "scientific_effect": "None; before fresh pilot generation. No Eye payload was accessed."
-  },
-  "runtime_path": "The shell did not provide python on PATH; all actual runs use /Users/vycdev/eyeloop/venv/bin/python explicitly.",
-  "preservation": "No other-clone writes, historical scientific-file edits, private fixture access, or system/power setting changes. Original partial CP walls and pre-import freeze amendments are preserved separately."
+  }
 }

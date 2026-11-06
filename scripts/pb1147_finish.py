@@ -27,11 +27,15 @@ def replay():
     for stage in ['pilot','gate']:
         sp=R/f'{stage.upper()}_INPUT_SEAL1147.json'
         if not sp.exists():continue
-        frozen(R/f'{stage.upper()}_OUTPUT_SEAL1147.json');seal=read(sp);books={b['book']:b for b in read(R/'SOURCES1147.json')['books']};parents={}
+        frozen(R/f'{stage.upper()}_OUTPUT_SEAL1147.json');seal=read(sp)
+        for entry in seal['entries']:
+            for kind in ['input','answer','certificate']:
+                if kind in entry:assert pin(ROOT/entry[kind]['path'])==entry[kind]
+        books={b['book']:b for b in read(R/'SOURCES1147.json')['books']};parents={}
         for ent in [e for e in seal['entries'] if e['kind']=='plant']:
             d=next(d for d in DESIGNS if d['id']==ent['host']);b=books[ent['book']];assert pin(ROOT/b['normalized']['path'])==b['normalized'];key=draw(d,ent['rung'],ent['seed']);pt,prov=source(d,key,(ROOT/b['normalized']['path']).read_text(),ent['seed']);ct=literal(d,key,pt);inp=read(ROOT/ent['input']['path'])['ciphertext'];ans=read(ROOT/ent['answer']['path']);assert ct==inp and ans==dict(key=key,plaintext=pt,seed=ent['seed'],book=ent['book'],provenance=prov);parents[(ent['host'],ent['rung'],ent['case'])]=(ct,pt);plants.append(dict(stage=stage,host=ent['host'],rung=ent['rung'],case=ent['case'],seed=ent['seed'],replayed=True));reencrypt.append(dict(kind='planted',stage=stage,host=ent['host'],rung=ent['rung'],characters=1027,legal=True,literal=True))
         for ent in [e for e in seal['entries'] if e['kind']=='null']:
-            d=next(d for d in DESIGNS if d['id']==ent['host']);ct,pt=parents[(ent['host'],ent['rung'],ent['parent_case'])];child,cert=strict_null(d,ct,ent['seed'],truth=pt);assert read(ROOT/ent['input']['path'])==dict(ciphertext=child) and read(ROOT/ent['certificate']['path'])==cert;assert inconsistent_certificate(cert['parent_plaintext_exclusion']['atoms']);changed=sum(x!=y for r,s in zip(ct,child) for x,y in zip(r,s));assert changed>=30 and changed==cert['changes'];nulls.append(dict(stage=stage,host=ent['host'],rung=ent['rung'],case=ent['case'],seed=ent['seed'],changed_cells=changed,independent_modular_cycle_proof=True,law_differs_inside_1027=True,replayed=True))
+            d=next(d for d in DESIGNS if d['id']==ent['host']);ct,pt=parents[(ent['host'],ent['rung'],ent['parent_case'])];child,cert=strict_null(d,ct,ent['seed'],truth=pt);assert read(ROOT/ent['input']['path'])==dict(ciphertext=child) and read(ROOT/ent['certificate']['path'])==json.loads(json.dumps(cert));assert inconsistent_certificate(cert['parent_plaintext_exclusion']['atoms']);assert hashlib.sha256((json.dumps(cert,indent=2,sort_keys=True,allow_nan=False)+'\n').encode()).hexdigest()==ent['certificate']['sha256'];changed=sum(x!=y for r,s in zip(ct,child) for x,y in zip(r,s));assert changed>=30 and changed==cert['changes'];nulls.append(dict(stage=stage,host=ent['host'],rung=ent['rung'],case=ent['case'],seed=ent['seed'],changed_cells=changed,independent_modular_cycle_proof=True,law_differs_inside_1027=True,replayed=True))
         outseal=read(R/f'{stage.upper()}_OUTPUT_SEAL1147.json')
         for row in outseal['rows']:
             c=row['call']
