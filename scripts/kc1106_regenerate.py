@@ -2,8 +2,13 @@
 from kc1106_common import *
 from kc1106_model import recipe,literal_encode
 import kc1106_sources as source
+REBUILD_TICK=time.monotonic()
+def rebuild_clock(stage,**kw):
+    # This portable input-only helper also runs long after the research window.
+    # It does not reset or extend the original research clock or run any solver.
+    print(canon(dict(stage=stage,utc=dt.datetime.now(dt.timezone.utc).isoformat(),helper_seconds=time.monotonic()-REBUILD_TICK,workers=1,**kw)),flush=True)
 def main():
-    clock('stage6_frozen_regeneration_before');dest=G/'rebuild';dest.mkdir(exist_ok=True)
+    rebuild_clock('frozen_regeneration_before');dest=G/'rebuild';dest.mkdir(exist_ok=True)
     source.G=dest;source.build_detectors();books=read(R/'SOURCES1106_slot0.json')['books'];corpora={};checks=[]
     for b in books:
         raw=dest/f"books/PG{b['book']}.raw.txt";raw.parent.mkdir(parents=True,exist_ok=True)
@@ -36,5 +41,5 @@ def main():
             else:raise AssertionError('Frozen failed draw unexpectedly succeeded')
             failures.append(dict(**f,exact_replay=True))
     write(R/'FROZEN_REGENERATION1106.json',dict(status='PASS',scientific_artifacts=len(checks),rows=checks,failed_draws=failures,destination=str(dest.relative_to(ROOT)),no_freshness_draw=True,no_solver_calls=True,command='/Users/vycdev/eyeloop/venv/bin/python -B scripts/kc1106_regenerate.py',scope='Reconstruct every sealed fresh plant/null packet, answer and null certificate byte-exactly from frozen public URLs and seeds. Existing historical scientific inputs/outputs are never overwritten. Runtime logs and machine-specific executables are documentary, not byte-regeneration claims.'))
-    clock('stage6_frozen_regeneration_complete',artifacts=len(checks),failed_draws=len(failures))
+    rebuild_clock('frozen_regeneration_complete',artifacts=len(checks),failed_draws=len(failures))
 if __name__=='__main__':main()

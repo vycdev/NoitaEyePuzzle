@@ -17,10 +17,10 @@ def fold():
     return rows
 def main():
     clock('stage0_before')
-    node=next(n for n in ast.parse((ROOT/'scripts/an1063_stage0.py').read_text()).body if isinstance(n,ast.FunctionDef) and n.name=='audit')
-    src=ast.unparse(node).replace("'-e', '\"reserved_or_used_book_ids\"'","'-e', '\"reserved_or_used_book_ids\"', '-e', '\"books\"'")
-    src=src.replace('if any(v in p.lower() for v in DENY) or len(Path(p).parts) != 3:',"if (any(v in p.lower() for v in DENY) or len(Path(p).parts) != 3 or (re.search(r'(?<!\\d)(1104|1105)(?!\\d)',p) and not re.fullmatch(r'RESERVATIONS\\d+\\.json',Path(p).name))):")
-    exec(compile(src,'strict1066audit1106','exec'),globals());inv=audit('1106')
+    # Original silent text patch failed in this run; use the checked structural
+    # builder for future invocations. The original commit/incident are retained.
+    from kc1106_freshness_safe import build_safe_audit
+    inv=build_safe_audit()('1106')
     training={22408,26734,25780,45723,21415,5803};used=set(inv['ids'])|training;chosen=[i for i in range(60000,77000) if i not in used][:160]
     write(R/'RESERVATIONS1106.json',dict(before_any_plant=True,reserved_ids=chosen,used_ids=[],books=[dict(book=v,slot=i//40) for i,v in enumerate(chosen)],required_steps=sorted(STEPS),training_ids=sorted(training),audit={k:v for k,v in inv.items() if k not in ['ids','hashes']},scope='Strict1066 alias filter; 1104/1105 reservation descriptors only. No scientific outputs from these steps. Accessible metadata only.'))
     write(G/'foreign_union1106.json',dict(ids=inv['ids'],hashes=inv['hashes']))
