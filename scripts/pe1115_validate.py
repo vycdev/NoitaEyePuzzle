@@ -9,7 +9,7 @@ def validate():
  for c in fr['cases']:
   ans=read(ROOT/c['answer']['path']);reg=plant(ans['member'],c['seed'],c['book']);assert reg==ans,'PLANT_SEED_REPLAY'
   packet=ans['ciphertext'];assert literal(ans['member'],ans['plaintext'],ans['naming'])==packet and literal_inverse(ans['member'],packet,ans['naming'])==ans['plaintext'];keys.append(dict(role='planted_answer',case=c['case'],characters=sum(L)))
-  child,cert=strict_null(packet,c['null_seed']);oldchild=read(ROOT/c['null']['path'])['ciphertext'];oldcert=read(ROOT/c['null_certificate']['path']);assert child==oldchild and cert==oldcert,'NULL_SEED_REPLAY'
+  child,cert=strict_null(packet,c['null_seed']);oldchild=read(ROOT/c['null']['path'])['ciphertext'];oldcert=read(ROOT/c['null_certificate']['path']);assert child==oldchild and json.loads(json.dumps(cert))==oldcert,'NULL_SEED_REPLAY'
   hits=independent_detect(packet);actualtree=[(i,j,lcp(packet[i],packet[j]))for i in range(9)for j in range(i+1,9)]
   fixed=[set(range(max(lcp(packet[i],packet[j])for j in range(9)if i!=j)+1))for i in range(9)]
   for b in [0,1]:fixed[b].update(range(49))
@@ -35,6 +35,8 @@ def validate():
   pt=[[rng.randrange(27)for _ in range(length)]for length in L];pt[1][55:85]=pt[0][40:70];pt[3][60:88]=pt[2][65:93];sig=list(range(83));rng.shuffle(sig);orig=read(G/f'controls/full{i}.json');assert orig['plaintext']==pt and orig['naming']==sig and literal(m,pt,sig)==orig['ciphertext'] and literal_inverse(m,orig['ciphertext'],sig)==pt;keys.append(dict(role='control',case=i,characters=sum(L)))
  stats=dict(calls=len(rows),statuses=dict(collections.Counter(r['status']for r in rows)),exact_empty=sum(r['count_exact']and r['key_count']==0 for r in rows),capped=sum(not r['count_exact']for r in rows),witnesses=sum(r['key_count']for r in rows),branches=sum(r['branches']for r in rows),conflicts=sum(r['conflicts']for r in rows),presolve_only=sum(r['branches']==0 for r in rows),mean_seconds=sum(r['seconds']for r in rows)/len(rows),max_seconds=max(r['seconds']for r in rows))
  assert stats['statuses']==p['status_counts'];write(R/'RECOUNT1115.json',stats)
+ anatomy=read(R/'PREMISE_ANATOMY1115.json');errors=[h for row in anatomy['cases']for h in row['errors']]
+ write(R/'ANATOMY_RECOUNT1115.json',dict(detected=sum(row['detected']for row in anatomy['cases']),genuine=sum(row['genuine']for row in anatomy['cases']),false_full_spans=len(errors),false_spans_with_exact_copy_core_at_least24=sum(h['longest_exact_copy_core']>=24 for h in errors),false_spans_with_one_source_difference=sum(len(h['different_source_positions'])==1 for h in errors),qualification='Post-seal source audit only; these truth-known cores were never passed to any pilot solver. A new detector-only boundary hypothesis needs fresh controls and plants.'))
  write(R/'VALIDATION1115.json',dict(status='PASS',plant_null_seed_replay=replay,supplied_premise_audit=supplied_audit,literal_reencryption=keys,literal_characters=sum(k['characters']for k in keys),reduced_exhaustive_controls=pin(R/'CONTROLS1115.json'),generated_answer_hashes_match=True,Eye_packet_opened_or_hashed=False,Stage3='NOT_RUN; freeze prerequisite failed',Stage4='NOT_RUN; no census subset or passed fresh gate',all_helpers_joined=True))
  clock('stage5_validation_complete',calls=stats['calls'],literal_characters=sum(k['characters']for k in keys));return stats
 
