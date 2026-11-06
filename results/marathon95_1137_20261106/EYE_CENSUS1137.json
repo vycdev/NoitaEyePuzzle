@@ -1,0 +1,914 @@
+{
+  "independent_null_calibration": false,
+  "null_inputs": [
+    {
+      "case": 0,
+      "certificate": {
+        "bytes": 9136,
+        "path": "results/marathon95_1137_20261106/EYE_NULLCERT0_1137.json",
+        "sha256": "970ff8e886bce7ed6a1f549be740cad63ba1c301400715982da740f3b4058e23"
+      },
+      "input": {
+        "bytes": 10277,
+        "path": "generated/m95_1137/inputs/EYE_NULL0_1137.json",
+        "sha256": "16abb8c0e74fa7c011b2d65d21fedcdabcab44ed47ac05da0f63a8fa5d8d84d8"
+      },
+      "seed": 1137300000
+    },
+    {
+      "case": 1,
+      "certificate": {
+        "bytes": 9473,
+        "path": "results/marathon95_1137_20261106/EYE_NULLCERT1_1137.json",
+        "sha256": "e9dfe55808271cbbde65f80887bf9bfd48aa8c76414928b031d4cd3b1e05191a"
+      },
+      "input": {
+        "bytes": 10277,
+        "path": "generated/m95_1137/inputs/EYE_NULL1_1137.json",
+        "sha256": "a16ca10b5990962d400a6fcdd43779c3cc5cbc0343bc5c7c7f07f0219eb1abf8"
+      },
+      "seed": 1137300001
+    },
+    {
+      "case": 2,
+      "certificate": {
+        "bytes": 9136,
+        "path": "results/marathon95_1137_20261106/EYE_NULLCERT2_1137.json",
+        "sha256": "e7058d0b75164558ce20eb35496abacd6faf9dc45d7703a00bc9f0819c0ab87f"
+      },
+      "input": {
+        "bytes": 10277,
+        "path": "generated/m95_1137/inputs/EYE_NULL2_1137.json",
+        "sha256": "9142864fee9e9a10ed58826f8a73cf59dda65ad6454a58bac3f4519bd78982fe"
+      },
+      "seed": 1137300002
+    },
+    {
+      "case": 3,
+      "certificate": {
+        "bytes": 9136,
+        "path": "results/marathon95_1137_20261106/EYE_NULLCERT3_1137.json",
+        "sha256": "2a44dbedc7306f0fce668be0666443c6320e6930835059ca49c6963d70a5c26b"
+      },
+      "input": {
+        "bytes": 10277,
+        "path": "generated/m95_1137/inputs/EYE_NULL3_1137.json",
+        "sha256": "7605bf31af00f6e048f795b8cd08c95c917b2df937d3c595b1f135e12d7609e4"
+      },
+      "seed": 1137300003
+    }
+  ],
+  "null_qualification": "Four shared Eye-parent strict block nulls, not28independent packets. Prefix cores are locked literally by this null law; if the same core kills them their0OPENrate is not independent calibration.",
+  "per_design_full_domain": 27224,
+  "raw_imports": 1,
+  "rows": [
+    {
+      "census": {
+        "cap": 60,
+        "keys": 0,
+        "label": "EYE_PAIR_INVOLUTION",
+        "model": "PAIR_INVOLUTION",
+        "output": {
+          "bytes": 95,
+          "path": "generated/m95_1137/outputs/EYE_PAIR_INVOLUTION.json",
+          "sha256": "ef899a014bfc96c05ce054f4a74322fe40efbac123e9693d46ecc35b7cde973f"
+        },
+        "seconds": 0.8956536669866182,
+        "status": "COMPLETE",
+        "tested": 27224
+      },
+      "core": {
+        "atoms": [
+          [
+            0,
+            0,
+            66
+          ],
+          [
+            0,
+            1,
+            5
+          ],
+          [
+            0,
+            2,
+            48
+          ],
+          [
+            0,
+            3,
+            62
+          ],
+          [
+            0,
+            4,
+            13
+          ],
+          [
+            0,
+            5,
+            75
+          ],
+          [
+            0,
+            6,
+            29
+          ],
+          [
+            0,
+            7,
+            24
+          ],
+          [
+            0,
+            8,
+            61
+          ],
+          [
+            0,
+            9,
+            42
+          ],
+          [
+            0,
+            10,
+            70
+          ]
+        ],
+        "core": [
+          [
+            66,
+            5,
+            48,
+            62,
+            13,
+            75,
+            29,
+            24,
+            61,
+            42,
+            70
+          ]
+        ],
+        "final_artifacts": {
+          "input": {
+            "bytes": 48,
+            "path": "generated/m95_1137/inputs/PAIR_INVOLUTION_final_core.core.txt",
+            "sha256": "c04a1584b5e4fd600ed6b01ff5215c49a9e99d1e6d947a3540aaf5c234f4a51c"
+          },
+          "output": {
+            "bytes": 95,
+            "path": "generated/m95_1137/outputs/PAIR_INVOLUTION_final_core.core.json",
+            "sha256": "70633871e8b6c8a92c459e88509785cfb82b16c1b468d43be423314a44460892"
+          }
+        },
+        "full_key_domain": 27224,
+        "initialcalls": [
+          {
+            "H": 7,
+            "artifacts": {
+              "input": {
+                "bytes": 35,
+                "path": "generated/m95_1137/inputs/PAIR_INVOLUTION_prefix7.core.txt",
+                "sha256": "848cf27876ccf1fe6dcbd827145f073ca4b51a9b56b17681514d4c686028e376"
+              },
+              "output": {
+                "bytes": 227,
+                "path": "generated/m95_1137/outputs/PAIR_INVOLUTION_prefix7.core.json",
+                "sha256": "7a79c92e21c21881b24357d6fc8d1009c6a1f98ed00fb36f274d31c4ccae4ed7"
+              }
+            },
+            "status": "SAT"
+          },
+          {
+            "H": 8,
+            "artifacts": {
+              "input": {
+                "bytes": 38,
+                "path": "generated/m95_1137/inputs/PAIR_INVOLUTION_prefix8.core.txt",
+                "sha256": "5940696c85a021a41571ccfd35c111d3ff5adbf4e45104afe640df57e46dc797"
+              },
+              "output": {
+                "bytes": 238,
+                "path": "generated/m95_1137/outputs/PAIR_INVOLUTION_prefix8.core.json",
+                "sha256": "4c2afd8a6d7f242dbfb8ae96ee04f6c359005aa4e246fb3595f2b5cfd24bfbb7"
+              }
+            },
+            "status": "SAT"
+          },
+          {
+            "H": 9,
+            "artifacts": {
+              "input": {
+                "bytes": 41,
+                "path": "generated/m95_1137/inputs/PAIR_INVOLUTION_prefix9.core.txt",
+                "sha256": "358ef56f1abeeb49b0a700fc2ac41c65bbeaeb75a8554c0d41fb847b03424e8d"
+              },
+              "output": {
+                "bytes": 247,
+                "path": "generated/m95_1137/outputs/PAIR_INVOLUTION_prefix9.core.json",
+                "sha256": "e92f7881c52668ac84e2324aedecef4c9b1aac93d015a3745dbc5b348d23e0fa"
+              }
+            },
+            "status": "SAT"
+          },
+          {
+            "H": 10,
+            "artifacts": {
+              "input": {
+                "bytes": 45,
+                "path": "generated/m95_1137/inputs/PAIR_INVOLUTION_prefix10.core.txt",
+                "sha256": "04921fe5eeb7e828594f5f785557cde91b960b583605c99cdf1fd4c0acaedaa9"
+              },
+              "output": {
+                "bytes": 256,
+                "path": "generated/m95_1137/outputs/PAIR_INVOLUTION_prefix10.core.json",
+                "sha256": "2db8a117e8bbbf6fdd6679b61ad28cbe7b6cb61ba545a209adf0d111c5cc14f0"
+              }
+            },
+            "status": "SAT"
+          },
+          {
+            "H": 11,
+            "artifacts": {
+              "input": {
+                "bytes": 48,
+                "path": "generated/m95_1137/inputs/PAIR_INVOLUTION_prefix11.core.txt",
+                "sha256": "c04a1584b5e4fd600ed6b01ff5215c49a9e99d1e6d947a3540aaf5c234f4a51c"
+              },
+              "output": {
+                "bytes": 95,
+                "path": "generated/m95_1137/outputs/PAIR_INVOLUTION_prefix11.core.json",
+                "sha256": "06bc9d46922a8eb38f19e775432eaf16c3c6924f647abbceb12097b5759788cb"
+              }
+            },
+            "status": "UNSAT"
+          }
+        ],
+        "inverse_UNSAT": {
+          "nodes": 13262,
+          "seconds": 0.9842571669723839,
+          "status": "UNSAT",
+          "tested": 27224
+        },
+        "model": "PAIR_INVOLUTION",
+        "native_UNSAT": {
+          "nodes": 40486,
+          "seconds": 0.08247179200407118,
+          "status": "UNSAT",
+          "tested": 27224
+        },
+        "one_cell_deletion_witnesses": [
+          {
+            "artifacts": {
+              "input": {
+                "bytes": 48,
+                "path": "generated/m95_1137/inputs/PAIR_INVOLUTION_minimality0.core.txt",
+                "sha256": "b5f1e63fd5252b0881e16d3dfa96a5d96a434f9eb384b35143668a7d1dece108"
+              },
+              "output": {
+                "bytes": 270,
+                "path": "generated/m95_1137/outputs/PAIR_INVOLUTION_minimality0.core.json",
+                "sha256": "560bac87f16e3985e51a0c1ee8db6d4f5f3d344f76c68f2b319a6416ebcfd4c1"
+              }
+            },
+            "deleted": 0,
+            "key": [
+              1,
+              67,
+              16
+            ],
+            "plaintext": [
+              [
+                24,
+                5,
+                20,
+                10,
+                7,
+                19,
+                4,
+                19,
+                3,
+                0,
+                16
+              ]
+            ]
+          },
+          {
+            "artifacts": {
+              "input": {
+                "bytes": 49,
+                "path": "generated/m95_1137/inputs/PAIR_INVOLUTION_minimality1.core.txt",
+                "sha256": "ea25f5f74aa72c3477184fc5320d3af35a9b5fd0fbd4f52a03d4a3708bbed9da"
+              },
+              "output": {
+                "bytes": 270,
+                "path": "generated/m95_1137/outputs/PAIR_INVOLUTION_minimality1.core.json",
+                "sha256": "696531e23562b2ba08db25875fb55e56e46e9a9f606f3f1d18e2e7523cccaa97"
+              }
+            },
+            "deleted": 1,
+            "key": [
+              0,
+              48,
+              38
+            ],
+            "plaintext": [
+              [
+                11,
+                6,
+                20,
+                26,
+                20,
+                2,
+                15,
+                10,
+                19,
+                23,
+                7
+              ]
+            ]
+          },
+          {
+            "artifacts": {
+              "input": {
+                "bytes": 48,
+                "path": "generated/m95_1137/inputs/PAIR_INVOLUTION_minimality2.core.txt",
+                "sha256": "15081a8022b17705ce8fe14e7c60bb7b1d12e786d83ef95a3a69ae0c5094a1f2"
+              },
+              "output": {
+                "bytes": 270,
+                "path": "generated/m95_1137/outputs/PAIR_INVOLUTION_minimality2.core.json",
+                "sha256": "408048a50711ba44cc96bc74bbd9132d8d9b3541f367c711f87a98cb85e0675a"
+              }
+            },
+            "deleted": 2,
+            "key": [
+              0,
+              48,
+              22
+            ],
+            "plaintext": [
+              [
+                25,
+                16,
+                20,
+                26,
+                20,
+                2,
+                15,
+                10,
+                19,
+                23,
+                7
+              ]
+            ]
+          },
+          {
+            "artifacts": {
+              "input": {
+                "bytes": 48,
+                "path": "generated/m95_1137/inputs/PAIR_INVOLUTION_minimality3.core.txt",
+                "sha256": "7565d14d0030e7f4c6e00e2d33921be00579029fcac0fe8780be8ca0cb400c71"
+              },
+              "output": {
+                "bytes": 270,
+                "path": "generated/m95_1137/outputs/PAIR_INVOLUTION_minimality3.core.json",
+                "sha256": "cb6756cd21c5dd78003ee7f4b9bb8cf88f6e13ac138408cadcc6256599d951f7"
+              }
+            },
+            "deleted": 3,
+            "key": [
+              0,
+              52,
+              11
+            ],
+            "plaintext": [
+              [
+                14,
+                1,
+                26,
+                20,
+                16,
+                10,
+                1,
+                23,
+                19,
+                0,
+                18
+              ]
+            ]
+          },
+          {
+            "artifacts": {
+              "input": {
+                "bytes": 48,
+                "path": "generated/m95_1137/inputs/PAIR_INVOLUTION_minimality4.core.txt",
+                "sha256": "8467ab51ee07ca047b05273c984e2a90d8710b14c338cd7eb542af66aa3ef98d"
+              },
+              "output": {
+                "bytes": 267,
+                "path": "generated/m95_1137/outputs/PAIR_INVOLUTION_minimality4.core.json",
+                "sha256": "8708702b204a980ce90709e9b2fee586bc2269599aa941d196a2f1265f329781"
+              }
+            },
+            "deleted": 4,
+            "key": [
+              0,
+              8,
+              12
+            ],
+            "plaintext": [
+              [
+                3,
+                2,
+                22,
+                5,
+                14,
+                16,
+                12,
+                11,
+                24,
+                25,
+                14
+              ]
+            ]
+          },
+          {
+            "artifacts": {
+              "input": {
+                "bytes": 48,
+                "path": "generated/m95_1137/inputs/PAIR_INVOLUTION_minimality5.core.txt",
+                "sha256": "d3d2aeb00ed8790427d34d4f4a156710abe909419e7f010670c37a91b2734599"
+              },
+              "output": {
+                "bytes": 264,
+                "path": "generated/m95_1137/outputs/PAIR_INVOLUTION_minimality5.core.json",
+                "sha256": "28c41436d971d84ebeec173b59bc09c47f9220adc6b0486c87bf989e8c79f367"
+              }
+            },
+            "deleted": 5,
+            "key": [
+              0,
+              9,
+              4
+            ],
+            "plaintext": [
+              [
+                13,
+                26,
+                7,
+                6,
+                13,
+                16,
+                4,
+                23,
+                13,
+                7,
+                9
+              ]
+            ]
+          },
+          {
+            "artifacts": {
+              "input": {
+                "bytes": 48,
+                "path": "generated/m95_1137/inputs/PAIR_INVOLUTION_minimality6.core.txt",
+                "sha256": "69d961ce1dfdbd47ae6b5e11b6b53acdd5371b603469847bc7748359e6b6066d"
+              },
+              "output": {
+                "bytes": 268,
+                "path": "generated/m95_1137/outputs/PAIR_INVOLUTION_minimality6.core.json",
+                "sha256": "5829067e3f5fd0f484a2c20ac4b86da67c0a8b163413f96dd94c05808da37864"
+              }
+            },
+            "deleted": 6,
+            "key": [
+              0,
+              51,
+              66
+            ],
+            "plaintext": [
+              [
+                0,
+                4,
+                19,
+                23,
+                15,
+                15,
+                23,
+                20,
+                6,
+                26,
+                9
+              ]
+            ]
+          },
+          {
+            "artifacts": {
+              "input": {
+                "bytes": 48,
+                "path": "generated/m95_1137/inputs/PAIR_INVOLUTION_minimality7.core.txt",
+                "sha256": "c394146cf7fa591671595214de6c3c698466bfe22f17000e36bd229f681cf5f6"
+              },
+              "output": {
+                "bytes": 268,
+                "path": "generated/m95_1137/outputs/PAIR_INVOLUTION_minimality7.core.json",
+                "sha256": "d6f7ea1c8d0ae1b2733b275d3550295efe278a29748c81200fabc0877b50b54f"
+              }
+            },
+            "deleted": 7,
+            "key": [
+              0,
+              59,
+              80
+            ],
+            "plaintext": [
+              [
+                11,
+                19,
+                17,
+                26,
+                8,
+                7,
+                1,
+                20,
+                15,
+                26,
+                1
+              ]
+            ]
+          },
+          {
+            "artifacts": {
+              "input": {
+                "bytes": 48,
+                "path": "generated/m95_1137/inputs/PAIR_INVOLUTION_minimality8.core.txt",
+                "sha256": "e415b3d84b781443efac5a1590cb4ddcde8901954470bff2386a8d3aa7626d28"
+              },
+              "output": {
+                "bytes": 267,
+                "path": "generated/m95_1137/outputs/PAIR_INVOLUTION_minimality8.core.json",
+                "sha256": "1893ae531597bd885569dbfa93d04a7d3a2377e3eb92b8199a25a2fc4f9ae67a"
+              }
+            },
+            "deleted": 8,
+            "key": [
+              0,
+              33,
+              6
+            ],
+            "plaintext": [
+              [
+                10,
+                12,
+                18,
+                1,
+                8,
+                13,
+                8,
+                22,
+                10,
+                24,
+                7
+              ]
+            ]
+          },
+          {
+            "artifacts": {
+              "input": {
+                "bytes": 48,
+                "path": "generated/m95_1137/inputs/PAIR_INVOLUTION_minimality9.core.txt",
+                "sha256": "09fc780e5191f15978763bfd90f40153d96f27e50717a1a8a484929acee8c3bd"
+              },
+              "output": {
+                "bytes": 266,
+                "path": "generated/m95_1137/outputs/PAIR_INVOLUTION_minimality9.core.json",
+                "sha256": "6d449aea3c16bf632988c4df16e48444d2f8fc245b3cde37a2595ded3b21a6bf"
+              }
+            },
+            "deleted": 9,
+            "key": [
+              0,
+              33,
+              6
+            ],
+            "plaintext": [
+              [
+                10,
+                12,
+                18,
+                1,
+                8,
+                13,
+                8,
+                22,
+                5,
+                2,
+                13
+              ]
+            ]
+          },
+          {
+            "artifacts": {
+              "input": {
+                "bytes": 48,
+                "path": "generated/m95_1137/inputs/PAIR_INVOLUTION_minimality10.core.txt",
+                "sha256": "d9385e3f0cc888f73d575785fd73e4053a03df0d0b3b5cff261c1e2f86ba61f2"
+              },
+              "output": {
+                "bytes": 264,
+                "path": "generated/m95_1137/outputs/PAIR_INVOLUTION_minimality10.core.json",
+                "sha256": "dba9cff74c7eabc0ad9417caeac7ff5639151ba743fac7a54eadb7cfd2a5cb08"
+              }
+            },
+            "deleted": 10,
+            "key": [
+              0,
+              33,
+              6
+            ],
+            "plaintext": [
+              [
+                10,
+                12,
+                18,
+                1,
+                8,
+                13,
+                8,
+                22,
+                5,
+                9,
+                0
+              ]
+            ]
+          }
+        ],
+        "scope": "All four mechanical values and6806affine names; unknown removed cells branch over all27source letters. No crib, language, copied-source or observed-history assumption.",
+        "size": 11,
+        "status": "DELETION_MINIMAL_INDEPENDENTLY_CHECKED",
+        "trials": [
+          {
+            "artifacts": {
+              "input": {
+                "bytes": 48,
+                "path": "generated/m95_1137/inputs/PAIR_INVOLUTION_delete10.core.txt",
+                "sha256": "d9385e3f0cc888f73d575785fd73e4053a03df0d0b3b5cff261c1e2f86ba61f2"
+              },
+              "output": {
+                "bytes": 265,
+                "path": "generated/m95_1137/outputs/PAIR_INVOLUTION_delete10.core.json",
+                "sha256": "055cecf9ec30b2e99da61542bb06a108d570377c7b9946bee6629816d605cc98"
+              }
+            },
+            "deleted": 10,
+            "status": "SAT"
+          },
+          {
+            "artifacts": {
+              "input": {
+                "bytes": 48,
+                "path": "generated/m95_1137/inputs/PAIR_INVOLUTION_delete9.core.txt",
+                "sha256": "09fc780e5191f15978763bfd90f40153d96f27e50717a1a8a484929acee8c3bd"
+              },
+              "output": {
+                "bytes": 266,
+                "path": "generated/m95_1137/outputs/PAIR_INVOLUTION_delete9.core.json",
+                "sha256": "d3603bb1923692d5b8238a3a49609132e6ad1cdfde3b0e6b42a1367b6c415c95"
+              }
+            },
+            "deleted": 9,
+            "status": "SAT"
+          },
+          {
+            "artifacts": {
+              "input": {
+                "bytes": 48,
+                "path": "generated/m95_1137/inputs/PAIR_INVOLUTION_delete8.core.txt",
+                "sha256": "e415b3d84b781443efac5a1590cb4ddcde8901954470bff2386a8d3aa7626d28"
+              },
+              "output": {
+                "bytes": 267,
+                "path": "generated/m95_1137/outputs/PAIR_INVOLUTION_delete8.core.json",
+                "sha256": "87346773cb785d92ab066ece4daefee3125e04a2860b742fa30e813bf5c04de1"
+              }
+            },
+            "deleted": 8,
+            "status": "SAT"
+          },
+          {
+            "artifacts": {
+              "input": {
+                "bytes": 48,
+                "path": "generated/m95_1137/inputs/PAIR_INVOLUTION_delete7.core.txt",
+                "sha256": "c394146cf7fa591671595214de6c3c698466bfe22f17000e36bd229f681cf5f6"
+              },
+              "output": {
+                "bytes": 268,
+                "path": "generated/m95_1137/outputs/PAIR_INVOLUTION_delete7.core.json",
+                "sha256": "5bbbc0a15672903dc80b4f55c2cfb949d11486b0f6fa0314d2ac6a200368f028"
+              }
+            },
+            "deleted": 7,
+            "status": "SAT"
+          },
+          {
+            "artifacts": {
+              "input": {
+                "bytes": 48,
+                "path": "generated/m95_1137/inputs/PAIR_INVOLUTION_delete6.core.txt",
+                "sha256": "69d961ce1dfdbd47ae6b5e11b6b53acdd5371b603469847bc7748359e6b6066d"
+              },
+              "output": {
+                "bytes": 268,
+                "path": "generated/m95_1137/outputs/PAIR_INVOLUTION_delete6.core.json",
+                "sha256": "b07adadc839b019601094bdd982904391332a98ed2a469909dcc04ad2b339637"
+              }
+            },
+            "deleted": 6,
+            "status": "SAT"
+          },
+          {
+            "artifacts": {
+              "input": {
+                "bytes": 48,
+                "path": "generated/m95_1137/inputs/PAIR_INVOLUTION_delete5.core.txt",
+                "sha256": "d3d2aeb00ed8790427d34d4f4a156710abe909419e7f010670c37a91b2734599"
+              },
+              "output": {
+                "bytes": 264,
+                "path": "generated/m95_1137/outputs/PAIR_INVOLUTION_delete5.core.json",
+                "sha256": "dc9d389c5fc67d660904c19fc6bf2dcf64d2ee4f1624f139ec8920cc42b3fd8b"
+              }
+            },
+            "deleted": 5,
+            "status": "SAT"
+          },
+          {
+            "artifacts": {
+              "input": {
+                "bytes": 48,
+                "path": "generated/m95_1137/inputs/PAIR_INVOLUTION_delete4.core.txt",
+                "sha256": "8467ab51ee07ca047b05273c984e2a90d8710b14c338cd7eb542af66aa3ef98d"
+              },
+              "output": {
+                "bytes": 267,
+                "path": "generated/m95_1137/outputs/PAIR_INVOLUTION_delete4.core.json",
+                "sha256": "fa29ad974ae657249ed62db2ef96738e7ed94d9035491bcd951c9cfba2da83f8"
+              }
+            },
+            "deleted": 4,
+            "status": "SAT"
+          },
+          {
+            "artifacts": {
+              "input": {
+                "bytes": 48,
+                "path": "generated/m95_1137/inputs/PAIR_INVOLUTION_delete3.core.txt",
+                "sha256": "7565d14d0030e7f4c6e00e2d33921be00579029fcac0fe8780be8ca0cb400c71"
+              },
+              "output": {
+                "bytes": 270,
+                "path": "generated/m95_1137/outputs/PAIR_INVOLUTION_delete3.core.json",
+                "sha256": "f8f4390c1c8a55e03a9f398fae0a6a4a5c276d06467462fd36dc879e2dbd9b19"
+              }
+            },
+            "deleted": 3,
+            "status": "SAT"
+          },
+          {
+            "artifacts": {
+              "input": {
+                "bytes": 48,
+                "path": "generated/m95_1137/inputs/PAIR_INVOLUTION_delete2.core.txt",
+                "sha256": "15081a8022b17705ce8fe14e7c60bb7b1d12e786d83ef95a3a69ae0c5094a1f2"
+              },
+              "output": {
+                "bytes": 270,
+                "path": "generated/m95_1137/outputs/PAIR_INVOLUTION_delete2.core.json",
+                "sha256": "6862a7c76265d5fa8a31090132ae034a9f6e3737fd1a18a9509a86b8f65a0a6b"
+              }
+            },
+            "deleted": 2,
+            "status": "SAT"
+          },
+          {
+            "artifacts": {
+              "input": {
+                "bytes": 49,
+                "path": "generated/m95_1137/inputs/PAIR_INVOLUTION_delete1.core.txt",
+                "sha256": "ea25f5f74aa72c3477184fc5320d3af35a9b5fd0fbd4f52a03d4a3708bbed9da"
+              },
+              "output": {
+                "bytes": 270,
+                "path": "generated/m95_1137/outputs/PAIR_INVOLUTION_delete1.core.json",
+                "sha256": "ddcc5683d4131ae37cd21d18ad7aebe4496fc52c28111a40ddfa48751630fb05"
+              }
+            },
+            "deleted": 1,
+            "status": "SAT"
+          },
+          {
+            "artifacts": {
+              "input": {
+                "bytes": 48,
+                "path": "generated/m95_1137/inputs/PAIR_INVOLUTION_delete0.core.txt",
+                "sha256": "b5f1e63fd5252b0881e16d3dfa96a5d96a434f9eb384b35143668a7d1dece108"
+              },
+              "output": {
+                "bytes": 270,
+                "path": "generated/m95_1137/outputs/PAIR_INVOLUTION_delete0.core.json",
+                "sha256": "2726c8c8d674a18f10af4a3c63dc710ed9e8ed488d8754999d09de2888beed43"
+              }
+            },
+            "deleted": 0,
+            "status": "SAT"
+          }
+        ]
+      },
+      "model": "PAIR_INVOLUTION",
+      "nulls": [
+        {
+          "call": {
+            "cap": 60,
+            "keys": 0,
+            "label": "EYE_PAIR_INVOLUTION_null0",
+            "model": "PAIR_INVOLUTION",
+            "output": {
+              "bytes": 95,
+              "path": "generated/m95_1137/outputs/EYE_PAIR_INVOLUTION_null0.json",
+              "sha256": "ef899a014bfc96c05ce054f4a74322fe40efbac123e9693d46ecc35b7cde973f"
+            },
+            "seconds": 0.6443285419954918,
+            "status": "COMPLETE",
+            "tested": 27224
+          },
+          "case": 0,
+          "seed": 1137300000,
+          "status": "DEAD"
+        },
+        {
+          "call": {
+            "cap": 60,
+            "keys": 0,
+            "label": "EYE_PAIR_INVOLUTION_null1",
+            "model": "PAIR_INVOLUTION",
+            "output": {
+              "bytes": 95,
+              "path": "generated/m95_1137/outputs/EYE_PAIR_INVOLUTION_null1.json",
+              "sha256": "ef899a014bfc96c05ce054f4a74322fe40efbac123e9693d46ecc35b7cde973f"
+            },
+            "seconds": 0.6314173329737969,
+            "status": "COMPLETE",
+            "tested": 27224
+          },
+          "case": 1,
+          "seed": 1137300001,
+          "status": "DEAD"
+        },
+        {
+          "call": {
+            "cap": 60,
+            "keys": 0,
+            "label": "EYE_PAIR_INVOLUTION_null2",
+            "model": "PAIR_INVOLUTION",
+            "output": {
+              "bytes": 95,
+              "path": "generated/m95_1137/outputs/EYE_PAIR_INVOLUTION_null2.json",
+              "sha256": "ef899a014bfc96c05ce054f4a74322fe40efbac123e9693d46ecc35b7cde973f"
+            },
+            "seconds": 0.6534500420093536,
+            "status": "COMPLETE",
+            "tested": 27224
+          },
+          "case": 2,
+          "seed": 1137300002,
+          "status": "DEAD"
+        },
+        {
+          "call": {
+            "cap": 60,
+            "keys": 0,
+            "label": "EYE_PAIR_INVOLUTION_null3",
+            "model": "PAIR_INVOLUTION",
+            "output": {
+              "bytes": 95,
+              "path": "generated/m95_1137/outputs/EYE_PAIR_INVOLUTION_null3.json",
+              "sha256": "ef899a014bfc96c05ce054f4a74322fe40efbac123e9693d46ecc35b7cde973f"
+            },
+            "seconds": 0.38851745903957635,
+            "status": "COMPLETE",
+            "tested": 27224
+          },
+          "case": 3,
+          "seed": 1137300003,
+          "status": "DEAD"
+        }
+      ],
+      "readable_text_selected": false,
+      "status": "DEAD"
+    }
+  ],
+  "selected_Eye_decodes": 0
+}
