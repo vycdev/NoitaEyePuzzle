@@ -1,0 +1,532 @@
+{
+  "gate_kind": "opening crib supplied; not unknown-plaintext recovery",
+  "null_empty": 3,
+  "owner_rule": "# Owner decision: recovery gate amended to 98% plus proven equivalence (October 27, 2026)\n\nAfter notes/RING_PLAINTEXT_IDENTIFIABILITY_20261027.md showed that ring-type near-class ciphers\nadmit thousands of ciphertext-equivalent plaintexts differing in 1-17 of 1,027 characters (so exact\nplaintext is unrecoverable in principle), the owner, asked directly by the orchestrator (Claude),\nchose \"98% + provably equivalent\". This replaces the exact-plaintext gate below. A fitted\nunknown-key recovery method passes when, in at least 3 of 4 fresh planted cases within a frozen\nbudget: at least 98% of plaintext characters are recovered correctly; every remaining difference\nfrom the planted text is certified to lie in the model's ciphertext-equivalence class (the\nalternative re-encrypts to exactly the same ciphertext under a legal key); the recovered key\nre-encrypts every message exactly; and matched null controls produce no readable text. Freeze the\nmodel, framing, solver, budget, inputs, nulls and success rule before generating the planted cases;\nseal outputs before revealing answers. Passing authorizes one actual-input run on the eyes under\nthe same frozen settings. Models whose plaintext is unique still need exact recovery to count the\nequivalence class as trivial. All other rules, including the standing owner authorization, apply.\n\n",
+  "passed": false,
+  "plant_passes": 0,
+  "rows": [
+    {
+      "case": 0,
+      "correct": 0,
+      "equivalent": false,
+      "exact": false,
+      "nodes": 200001,
+      "null": false,
+      "output": {
+        "bytes": 149,
+        "path": "generated/cx1142/outputs/power_0_False_52.json",
+        "sha256": "ea7ee5ea44f514a83b9cb6093e1c9792bd88130d31d01fc15b2a53e2ab6c4750"
+      },
+      "passed": false,
+      "readable": false,
+      "receipt": {
+        "input": {
+          "bytes": 11917,
+          "path": "generated/cx1142/calls/power_0_False_52.txt",
+          "sha256": "c7024e2792587452891e64e23eba48af0cb6229ff91b7c6c867757e03a41f964"
+        },
+        "output": {
+          "bytes": 80,
+          "path": "generated/cx1142/calls/power_0_False_52.json",
+          "sha256": "c55c19ff9f4055d40cdca86f487ef6b4247a0630e0388edc5b1705fbd12a16ec"
+        },
+        "wall_seconds": 1.4949824580107816
+      },
+      "residual_positions": [],
+      "rung": 52,
+      "seconds": 1.45644,
+      "solutions": 0,
+      "status": "CAPPED",
+      "total": 1027,
+      "true_crib_legal": true,
+      "wrong_cribs": 512,
+      "wrong_legal": 372
+    },
+    {
+      "case": 0,
+      "correct": 0,
+      "equivalent": false,
+      "exact": false,
+      "nodes": 200001,
+      "null": false,
+      "output": {
+        "bytes": 149,
+        "path": "generated/cx1142/outputs/power_0_False_151.json",
+        "sha256": "92d658bc5af63187ac673cbaabc0cca8e82aa6f9a1eefc99eafd107b6a539046"
+      },
+      "passed": false,
+      "readable": false,
+      "receipt": {
+        "input": {
+          "bytes": 12187,
+          "path": "generated/cx1142/calls/power_0_False_151.txt",
+          "sha256": "d306ae4e202ea5c56c97dff94f50a198f6907588b76e6386c3c1932556d12336"
+        },
+        "output": {
+          "bytes": 80,
+          "path": "generated/cx1142/calls/power_0_False_151.json",
+          "sha256": "46d34195f5b666c80aa1bd7f8f291193fd3030a3be20f38b306949452c6fefc2"
+        },
+        "wall_seconds": 1.8607011249987409
+      },
+      "residual_positions": [],
+      "rung": 151,
+      "seconds": 1.82128,
+      "solutions": 0,
+      "status": "CAPPED",
+      "total": 1027,
+      "true_crib_legal": true,
+      "wrong_cribs": 512,
+      "wrong_legal": 0
+    },
+    {
+      "case": 0,
+      "nodes": 200001,
+      "null": true,
+      "output": {
+        "bytes": 149,
+        "path": "generated/cx1142/outputs/power_0_True_52.json",
+        "sha256": "fb1182f2427c5f18c443a64d9cf02e436bbab9d46d6ed3a9eab1548f9c0d6bfe"
+      },
+      "readable": false,
+      "receipt": {
+        "input": {
+          "bytes": 11917,
+          "path": "generated/cx1142/calls/power_0_True_52.txt",
+          "sha256": "a36459a10c8dc9d33ae4af91112cbb4ae46a556bb802b755b66016a35745b449"
+        },
+        "output": {
+          "bytes": 80,
+          "path": "generated/cx1142/calls/power_0_True_52.json",
+          "sha256": "4edeb5a05ceb7c26d63f7f402c88f8e72a7b6e0c9c6d2e5cf088cd60b4182d2f"
+        },
+        "wall_seconds": 1.7200495410361327
+      },
+      "rung": 52,
+      "seconds": 1.67235,
+      "solutions": 0,
+      "status": "CAPPED"
+    },
+    {
+      "case": 0,
+      "nodes": 1,
+      "null": true,
+      "output": {
+        "bytes": 147,
+        "path": "generated/cx1142/outputs/power_0_True_151.json",
+        "sha256": "7db20c037a851e4379f6942b799ea09b824e083fe297c1d23f7af6f1fd5bb81b"
+      },
+      "readable": false,
+      "receipt": {
+        "input": {
+          "bytes": 12187,
+          "path": "generated/cx1142/calls/power_0_True_151.txt",
+          "sha256": "7c366dfb714ce028fbaeee0874ee94a42a247301277e19e1fa5af3c2e74e1acb"
+        },
+        "output": {
+          "bytes": 78,
+          "path": "generated/cx1142/calls/power_0_True_151.json",
+          "sha256": "5fe031ab854835d0f1a0e93eb36ce83482132f9657c96c47bf9720d5afa2ec1c"
+        },
+        "wall_seconds": 0.040879542008042336
+      },
+      "rung": 151,
+      "seconds": 0.000255041,
+      "solutions": 0,
+      "status": "EMPTY"
+    },
+    {
+      "case": 1,
+      "correct": 0,
+      "equivalent": false,
+      "exact": false,
+      "nodes": 200001,
+      "null": false,
+      "output": {
+        "bytes": 149,
+        "path": "generated/cx1142/outputs/power_1_False_52.json",
+        "sha256": "b24f8e6d1c66e5f1a6596a56e32deff9d078af5acf2ed27be4cdfca4d97ca1d2"
+      },
+      "passed": false,
+      "readable": false,
+      "receipt": {
+        "input": {
+          "bytes": 5975,
+          "path": "generated/cx1142/calls/power_1_False_52.txt",
+          "sha256": "a3c959423ba85939700c3cb30a1e15cf6d712cc4ab29223294071af787dc419c"
+        },
+        "output": {
+          "bytes": 80,
+          "path": "generated/cx1142/calls/power_1_False_52.json",
+          "sha256": "532649ed892969d65c620e8a99fb22ada238050f82763638ef1269a8889e87d5"
+        },
+        "wall_seconds": 1.8474104590131901
+      },
+      "residual_positions": [],
+      "rung": 52,
+      "seconds": 1.76236,
+      "solutions": 0,
+      "status": "CAPPED",
+      "total": 1027,
+      "true_crib_legal": true,
+      "wrong_cribs": 512,
+      "wrong_legal": 376
+    },
+    {
+      "case": 1,
+      "correct": 0,
+      "equivalent": false,
+      "exact": false,
+      "nodes": 200001,
+      "null": false,
+      "output": {
+        "bytes": 149,
+        "path": "generated/cx1142/outputs/power_1_False_151.json",
+        "sha256": "88e026c28055bf12e20ea9bc6d2c7d95732a862a4098c1ef28e72e4b1d059ad6"
+      },
+      "passed": false,
+      "readable": false,
+      "receipt": {
+        "input": {
+          "bytes": 6251,
+          "path": "generated/cx1142/calls/power_1_False_151.txt",
+          "sha256": "c10cf7d4deab0c6d02800920e5a90e467039386f26a49b0ae110812e7c540381"
+        },
+        "output": {
+          "bytes": 80,
+          "path": "generated/cx1142/calls/power_1_False_151.json",
+          "sha256": "6a1beddd878f79b65ca28571088e1fc904cfac28baa172e94a8a1e61c307e31f"
+        },
+        "wall_seconds": 1.6243154580006376
+      },
+      "residual_positions": [],
+      "rung": 151,
+      "seconds": 1.58928,
+      "solutions": 0,
+      "status": "CAPPED",
+      "total": 1027,
+      "true_crib_legal": true,
+      "wrong_cribs": 512,
+      "wrong_legal": 0
+    },
+    {
+      "case": 1,
+      "nodes": 200001,
+      "null": true,
+      "output": {
+        "bytes": 149,
+        "path": "generated/cx1142/outputs/power_1_True_52.json",
+        "sha256": "f665d4921d48f452a9c6e877263a61a2f966a9e6a52d53fbfc7228466fa64890"
+      },
+      "readable": false,
+      "receipt": {
+        "input": {
+          "bytes": 5975,
+          "path": "generated/cx1142/calls/power_1_True_52.txt",
+          "sha256": "0c0d0693323271815d6b210f16430793fd3f9e3df4f97ab22bab8197639285cb"
+        },
+        "output": {
+          "bytes": 80,
+          "path": "generated/cx1142/calls/power_1_True_52.json",
+          "sha256": "bfbe3a17429e8b29800eb32857592e0b9eaff2b88cec21afee16a975d4cd25b7"
+        },
+        "wall_seconds": 1.2948002920020372
+      },
+      "rung": 52,
+      "seconds": 1.22412,
+      "solutions": 0,
+      "status": "CAPPED"
+    },
+    {
+      "case": 1,
+      "nodes": 1,
+      "null": true,
+      "output": {
+        "bytes": 147,
+        "path": "generated/cx1142/outputs/power_1_True_151.json",
+        "sha256": "911d3a349146623523860f79ca554dca7f253f1ec90503d5f76659015440a089"
+      },
+      "readable": false,
+      "receipt": {
+        "input": {
+          "bytes": 6251,
+          "path": "generated/cx1142/calls/power_1_True_151.txt",
+          "sha256": "043f184b0d0763c4a7aa9aee6364603b521bbaea3cc1910d6a27654371ea068d"
+        },
+        "output": {
+          "bytes": 78,
+          "path": "generated/cx1142/calls/power_1_True_151.json",
+          "sha256": "55d1b877204f4848946dec0e5460b7a3137f384fe51d8a5d8ee39b1641c0ed7c"
+        },
+        "wall_seconds": 0.030923667014576495
+      },
+      "rung": 151,
+      "seconds": 0.000138667,
+      "solutions": 0,
+      "status": "EMPTY"
+    },
+    {
+      "case": 2,
+      "correct": 0,
+      "equivalent": false,
+      "exact": false,
+      "nodes": 200001,
+      "null": false,
+      "output": {
+        "bytes": 149,
+        "path": "generated/cx1142/outputs/power_2_False_52.json",
+        "sha256": "9e056a009d9e48df44f34691d08fafa24db788a985c2200409243818a4d5ef74"
+      },
+      "passed": false,
+      "readable": false,
+      "receipt": {
+        "input": {
+          "bytes": 11933,
+          "path": "generated/cx1142/calls/power_2_False_52.txt",
+          "sha256": "e4303917ce856491b3e2cd351ea40e666237beffadeb9f732ac253da14820975"
+        },
+        "output": {
+          "bytes": 80,
+          "path": "generated/cx1142/calls/power_2_False_52.json",
+          "sha256": "6da02990f60460a3087dfa0ba0bc3680a027706eadf7808e339fa4f969922125"
+        },
+        "wall_seconds": 1.568553042015992
+      },
+      "residual_positions": [],
+      "rung": 52,
+      "seconds": 1.53197,
+      "solutions": 0,
+      "status": "CAPPED",
+      "total": 1027,
+      "true_crib_legal": true,
+      "wrong_cribs": 512,
+      "wrong_legal": 333
+    },
+    {
+      "case": 2,
+      "correct": 0,
+      "equivalent": false,
+      "exact": false,
+      "nodes": 200001,
+      "null": false,
+      "output": {
+        "bytes": 149,
+        "path": "generated/cx1142/outputs/power_2_False_151.json",
+        "sha256": "be83834cce4916438581079dfe841ff3732304fd7b1edd4be87e0754b25db308"
+      },
+      "passed": false,
+      "readable": false,
+      "receipt": {
+        "input": {
+          "bytes": 12212,
+          "path": "generated/cx1142/calls/power_2_False_151.txt",
+          "sha256": "8ceda185c687ab0728c4ad88a1dcf74f0c57bdb9721814a274a3a4d040c0ff6b"
+        },
+        "output": {
+          "bytes": 80,
+          "path": "generated/cx1142/calls/power_2_False_151.json",
+          "sha256": "7fec815fe73f3d5c42ae265c9f4119a9757ee8d00678e820b515081e3dc88e4d"
+        },
+        "wall_seconds": 1.4978863330325112
+      },
+      "residual_positions": [],
+      "rung": 151,
+      "seconds": 1.41407,
+      "solutions": 0,
+      "status": "CAPPED",
+      "total": 1027,
+      "true_crib_legal": true,
+      "wrong_cribs": 512,
+      "wrong_legal": 0
+    },
+    {
+      "case": 2,
+      "nodes": 200001,
+      "null": true,
+      "output": {
+        "bytes": 149,
+        "path": "generated/cx1142/outputs/power_2_True_52.json",
+        "sha256": "0af06543efe34f070eef87fe88b6f4a6b9897144f52c1ff1ad6e8ed3c0a9e8f8"
+      },
+      "readable": false,
+      "receipt": {
+        "input": {
+          "bytes": 11933,
+          "path": "generated/cx1142/calls/power_2_True_52.txt",
+          "sha256": "8ff10a224a68e2ad48fedf1c54a3f8b46dcdc02c6facd705b18d6180b2fcc519"
+        },
+        "output": {
+          "bytes": 80,
+          "path": "generated/cx1142/calls/power_2_True_52.json",
+          "sha256": "1722cb28a9a58c4b69a9c45d75e181438ef31704dca1f8a2d637744af96bd0e9"
+        },
+        "wall_seconds": 1.080398999969475
+      },
+      "rung": 52,
+      "seconds": 1.01363,
+      "solutions": 0,
+      "status": "CAPPED"
+    },
+    {
+      "case": 2,
+      "nodes": 200001,
+      "null": true,
+      "output": {
+        "bytes": 148,
+        "path": "generated/cx1142/outputs/power_2_True_151.json",
+        "sha256": "9ec7e46f2b709f86142554fdfec69fc8a3f6d9a1132a344a229e23554d764863"
+      },
+      "readable": false,
+      "receipt": {
+        "input": {
+          "bytes": 12212,
+          "path": "generated/cx1142/calls/power_2_True_151.txt",
+          "sha256": "ec71832b6e9e56a43161fb79364a779f0a9d12a9d98fe30428bbc7fd4350a0d4"
+        },
+        "output": {
+          "bytes": 79,
+          "path": "generated/cx1142/calls/power_2_True_151.json",
+          "sha256": "b1ae214e9bce9dd3dcadbe726fafa2bb873f1340f73b533ea45ce1b428b7f18d"
+        },
+        "wall_seconds": 1.5910697499639355
+      },
+      "rung": 151,
+      "seconds": 1.5024,
+      "solutions": 0,
+      "status": "CAPPED"
+    },
+    {
+      "case": 3,
+      "correct": 0,
+      "equivalent": false,
+      "exact": false,
+      "nodes": 200001,
+      "null": false,
+      "output": {
+        "bytes": 150,
+        "path": "generated/cx1142/outputs/power_3_False_52.json",
+        "sha256": "827a411c840f9736e833be8c096fc56d29bc3cb0b6215348c5f9727b23ca6d68"
+      },
+      "passed": false,
+      "readable": false,
+      "receipt": {
+        "input": {
+          "bytes": 5973,
+          "path": "generated/cx1142/calls/power_3_False_52.txt",
+          "sha256": "4b9eb611d00e0288e5f62a5fe168fb0afb328c85ba0d0e29ec6b2b8ad3e0cce7"
+        },
+        "output": {
+          "bytes": 81,
+          "path": "generated/cx1142/calls/power_3_False_52.json",
+          "sha256": "095a62911ff17fabd30c99bf40a111bd843a42bd50ecdb22fffee24e2dadb962"
+        },
+        "wall_seconds": 0.649672792002093
+      },
+      "residual_positions": [],
+      "rung": 52,
+      "seconds": 0.623674,
+      "solutions": 0,
+      "status": "CAPPED",
+      "total": 1027,
+      "true_crib_legal": true,
+      "wrong_cribs": 512,
+      "wrong_legal": 376
+    },
+    {
+      "case": 3,
+      "correct": 0,
+      "equivalent": false,
+      "exact": false,
+      "nodes": 200001,
+      "null": false,
+      "output": {
+        "bytes": 149,
+        "path": "generated/cx1142/outputs/power_3_False_151.json",
+        "sha256": "cb222a39a810e786940af858f92587373d7108f95581d75196c67ad95c52a58b"
+      },
+      "passed": false,
+      "readable": false,
+      "receipt": {
+        "input": {
+          "bytes": 6249,
+          "path": "generated/cx1142/calls/power_3_False_151.txt",
+          "sha256": "1390d278686f276e333981d7efb6e1e48200129e66354a4d8e6d5b405dbc2a9c"
+        },
+        "output": {
+          "bytes": 80,
+          "path": "generated/cx1142/calls/power_3_False_151.json",
+          "sha256": "fc124050ad5d15bf720265ae0abe35bf31f90fd72bac8edf5545418a08eebf6c"
+        },
+        "wall_seconds": 1.1992215829668567
+      },
+      "residual_positions": [],
+      "rung": 151,
+      "seconds": 1.16737,
+      "solutions": 0,
+      "status": "CAPPED",
+      "total": 1027,
+      "true_crib_legal": true,
+      "wrong_cribs": 512,
+      "wrong_legal": 0
+    },
+    {
+      "case": 3,
+      "nodes": 200001,
+      "null": true,
+      "output": {
+        "bytes": 150,
+        "path": "generated/cx1142/outputs/power_3_True_52.json",
+        "sha256": "04a330c8b256b73f2887950ce57221a28c2118d3acc24c19680e86f37a683730"
+      },
+      "readable": false,
+      "receipt": {
+        "input": {
+          "bytes": 5973,
+          "path": "generated/cx1142/calls/power_3_True_52.txt",
+          "sha256": "4a442c6d8fa5ff9f7f3061f1ce0e5a03259fa8d46febe311cb46b0ede3b8e316"
+        },
+        "output": {
+          "bytes": 81,
+          "path": "generated/cx1142/calls/power_3_True_52.json",
+          "sha256": "acae219c2099821322d699c4eb44900ef2cd374ace1ea067658d0aa87cc8c56b"
+        },
+        "wall_seconds": 0.5641965409740806
+      },
+      "rung": 52,
+      "seconds": 0.536465,
+      "solutions": 0,
+      "status": "CAPPED"
+    },
+    {
+      "case": 3,
+      "nodes": 1,
+      "null": true,
+      "output": {
+        "bytes": 147,
+        "path": "generated/cx1142/outputs/power_3_True_151.json",
+        "sha256": "ffe9a782814b4fef0796a7f24242a9ac65fa9686053f712d29afee1483d39935"
+      },
+      "readable": false,
+      "receipt": {
+        "input": {
+          "bytes": 6249,
+          "path": "generated/cx1142/calls/power_3_True_151.txt",
+          "sha256": "b4f39c53e75f71aca58b54718d3ab9cdcc65175061b7aeaf6e2b60ae1b40d9a2"
+        },
+        "output": {
+          "bytes": 78,
+          "path": "generated/cx1142/calls/power_3_True_151.json",
+          "sha256": "dcf5dfffaa4dc30fbc44aca18d118dec94bdc367bae47aebb5ef27c18d0746c8"
+        },
+        "wall_seconds": 0.0722446659929119
+      },
+      "rung": 151,
+      "seconds": 0.000138375,
+      "solutions": 0,
+      "status": "EMPTY"
+    }
+  ],
+  "status": "WALL",
+  "wrong_legal": 0,
+  "wrong_trials": 2048
+}
