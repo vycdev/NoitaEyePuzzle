@@ -9,6 +9,7 @@
 #include <cstdint>
 #include <functional>
 #include <iostream>
+#include <iomanip>
 #include <fstream>
 #include <cmath>
 #include <map>
@@ -28,7 +29,7 @@ int main(int argc,char**argv){string model=argv[1],mode=argv[2];double cap=atof(
  int switchClock;cin>>switchClock;vector<vector<int>> inv(B,vector<int>(N));for(int b=0;b<B;b++)for(int x=0;x<N;x++){int y;cin>>y;if(y<0||y>=N)return 2;inv[b][y]=x;}
  int eqmode,H;cin>>eqmode>>H;vector<array<int,5>>hits(H);for(auto&h:hits)for(int&v:h)cin>>v;
  auto site=[&](int b,int t,int x){return t<switchClock?x:inv[b][x];};
- auto start=chrono::steady_clock::now();bool timed=false,overflow=false;uint64_t nodes=0,mappings=0,duplicate=0,resetTrials=0,eqReject=0,accepted=0;vector<string>solutions;vector<double>lp;string table=argc>7?argv[7]:"";if(!table.empty()){ifstream f(table,ios::binary);double v;while(f.read((char*)&v,8))lp.push_back(v);} double bestScore=-1e300;string best;
+ auto start=chrono::steady_clock::now();bool timed=false,overflow=false;uint64_t nodes=0,mappings=0,duplicate=0,resetTrials=0,eqReject=0,accepted=0;vector<string>solutions;vector<double>lp;string table=argc>7?argv[7]:"";if(!table.empty()){ifstream f(table,ios::binary);double v;while(f.read((char*)&v,8))lp.push_back(v);} double bestScore=-1e300;string best;vector<int>bestFlat,bestSigma;int bestQ=-1;
  auto expired=[&](){if(chrono::duration<double>(chrono::steady_clock::now()-start).count()>=cap)timed=true;return timed||overflow;};
  auto equationOK=[&](const vector<int>&pos){if(!eqmode)return true;
   for(auto h:hits){int delta=-1;int trim=eqmode==2?4:0;for(int k=trim;k<h[4]-trim;k++){
@@ -39,7 +40,7 @@ int main(int argc,char**argv){string model=argv[1],mode=argv[2];double cap=atof(
   if(accepted>=(uint64_t)limit){overflow=true;return;} accepted++;
   vector<int>sigma(N,-1);for(int y=0;y<N;y++)if(pos[y]>=0)sigma[pos[y]]=y;vector<int>unused;for(int y=0;y<N;y++)if(pos[y]<0)unused.push_back(y);int j=0;for(int x=0;x<N;x++)if(sigma[x]<0)sigma[x]=unused[j++];
   string out="{\"key\":"+to_string(q)+",\"naming\":[";for(int x=0;x<N;x++){if(x)out+=",";out+=to_string(sigma[x]);}out+="]";if(mode=="affine")out+=",\"affine\":["+to_string(aa)+","+to_string(bb)+"]";out+=",\"text\":[";for(int b=0;b<B;b++){if(b)out+=",";out+="[";for(int t=0;t<(int)pt[b].size();t++){if(t)out+=",";out+=to_string(pt[b][t]);}out+="]";}out+="]}";double score=0;if(!lp.empty()){vector<uint64_t>offset(6);for(int k=2;k<=5;k++)offset[k]=offset[k-1]+(uint64_t)pow(A,k-1);for(const auto&r:pt)for(int t=0;t<(int)r.size();t++){int k=min(5,t+1);uint64_t ix=0;for(int j=t-k+1;j<=t;j++)ix=ix*A+r[j];score+=lp[offset[k]+ix];}}
-  if(best.empty()||score>bestScore){bestScore=score;best=out;}if(N<=8||solutions.size()<8)solutions.push_back(move(out));
+  if(best.empty()||score>bestScore||(score==bestScore&&(flat<bestFlat||(flat==bestFlat&&(q<bestQ||(q==bestQ&&sigma<bestSigma)))))){bestScore=score;best=out;bestFlat=flat;bestSigma=sigma;bestQ=q;}if(N<=8||solutions.size()<8)solutions.push_back(move(out));
  };
  if(mode=="affine"){
   for(int aa=1;aa<N&&!expired();aa++)if(gcd(aa,N)==1)for(int bb=0;bb<N&&!expired();bb++){vector<int>pos(N);int ai=invmod(aa);for(int y=0;y<N;y++)pos[y]=(ai*(y-bb+N))%N;mappings++;if(!equationOK(pos)){eqReject++;continue;}for(int q=0;q<N&&!overflow;q++)save(pos,q,aa,bb);}
@@ -50,7 +51,8 @@ int main(int argc,char**argv){string model=argv[1],mode=argv[2];double cap=atof(
   struct Arc{int u,v;vector<Bits>support;};vector<Arc>arcs;vector<vector<int>>incoming(M);vector<int>degree(M);
   for(int i=0;i<M;i++)for(int j=0;j<M;j++)if(i!=j&&(edge[i][j]||edge[j][i])){Arc ar{i,j,vector<Bits>(N)};for(int x=0;x<N;x++)for(int y=0;y<N;y++)if(x!=y){bool ok=true;for(auto [p,c]:contexts[{i,j}])if(decoder[inv[p][x]][inv[c][y]]<0)ok=false;for(auto [p,c]:contexts[{j,i}])if(decoder[inv[p][y]][inv[c][x]]<0)ok=false;if(ok)ar.support[x]|=Bits(1)<<y;}incoming[j].push_back(arcs.size());degree[i]++;arcs.push_back(move(ar));}
   vector<Bits>initial(M,(Bits(1)<<N)-1);bool possible=true;
-  for(int i=0;i<M;i++)if(edge[i][i])possible=false;
+  // Self-edges at the chart switch have a unary predicate; constant-chart doubles remain impossible.
+  for(int i=0;i<M;i++)if(edge[i][i]){Bits allowed=0;for(int x=0;x<N;x++){bool ok=true;for(auto [p,c]:contexts[{i,i}])if(decoder[inv[p][x]][inv[c][x]]<0)ok=false;if(ok)allowed|=Bits(1)<<x;}initial[i]&=allowed;if(!initial[i])possible=false;}
   auto pop=[](Bits b){return __builtin_popcountll((uint64_t)b)+__builtin_popcountll((uint64_t)(b>>64));};
   auto low=[](Bits b){uint64_t a=b;return a?__builtin_ctzll(a):64+__builtin_ctzll((uint64_t)(b>>64));};
   auto matching=[&](const vector<Bits>&d){vector<int>owner(N,-1),order(M);iota(order.begin(),order.end(),0);sort(order.begin(),order.end(),[&](int a,int b){return pop(d[a])<pop(d[b]);});function<bool(int,vector<bool>&)>aug=[&](int u,vector<bool>&v){for(Bits z=d[u];z;z&=z-1){int x=low(z);if(v[x])continue;v[x]=true;if(owner[x]<0||aug(owner[x],v)){owner[x]=u;return true;}}return false;};for(int u:order){vector<bool>v(N);if(!aug(u,v))return false;}return true;};
@@ -64,5 +66,5 @@ int main(int argc,char**argv){string model=argv[1],mode=argv[2];double cap=atof(
   };
   if(possible)dfs(initial,0);
  }
- cout<<"{\"status\":\""<<(timed?"UNRESOLVED_TIME":overflow?"UNRESOLVED_STORAGE":"COMPLETE")<<"\",\"nodes\":"<<nodes<<",\"mappings\":"<<mappings<<",\"reset_trials\":"<<resetTrials<<",\"duplicate_plaintext_keys\":"<<duplicate<<",\"accepted_keys\":"<<accepted<<",\"equation_rejected_mappings\":"<<eqReject<<",\"best_score\":"<<bestScore<<",\"selected\":"<<(best.empty()?"null":best)<<",\"enumeration\":\"observed naming and reset keys; unobserved naming canonical; all candidates scored, first8 witnesses retained\",\"witnesses\":[";for(size_t i=0;i<solutions.size();i++){if(i)cout<<',';cout<<solutions[i];}cout<<"]}\n";
+ cout<<setprecision(17)<<"{\"status\":\""<<(timed?"UNRESOLVED_TIME":overflow?"UNRESOLVED_STORAGE":"COMPLETE")<<"\",\"nodes\":"<<nodes<<",\"mappings\":"<<mappings<<",\"reset_trials\":"<<resetTrials<<",\"duplicate_plaintext_keys\":"<<duplicate<<",\"accepted_keys\":"<<accepted<<",\"equation_rejected_mappings\":"<<eqReject<<",\"best_score\":"<<bestScore<<",\"selected\":"<<(best.empty()?"null":best)<<",\"enumeration\":\"observed naming and reset keys; unobserved naming canonical; all candidates scored, first8 witnesses retained\",\"witnesses\":[";for(size_t i=0;i<solutions.size();i++){if(i)cout<<',';cout<<solutions[i];}cout<<"]}\n";
 }
