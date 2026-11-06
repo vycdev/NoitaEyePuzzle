@@ -122,7 +122,7 @@ Verdict **{pilot['status']}**: true keys found{pilot['true_keys_found']}/4, comp
 
 The new151gate hid the member among all40, with seeds1132400000–3and1132450000–3and four separate fresh reserved books. Frozen60s true/10s null/10million-node caps; every output and unchangedSELECTOR1076choice was sealed and pushed before revealing answers. Gate **{gate['status']}**, {gate['successes']}/4at the98%plusprovenequivalence rule; correct characters{[p['correct'] for p in gate['plants']]}/1027. Selected legal keys exactly re-encrypt every body, and every residual is certified by that constructive equivalence witness. Matched strict nulls are readable-free in{sum(p['readable_free'] for p in gate['nulls'])}/4cases, with all40decisive required. This is the explicitly weaker supplied-opening gate, not unknown-plaintext recovery.
 
-Eye status **{eye['status']}**; calls **{eye['calls']:,}**, run wall time **{eye.get('wall_seconds',0):.3f}s**. FREEZE1132was pushed before the sole raw packet read/hash from one buffer, following gatePASS. Four strict Eye-parent nulls use the frozen1122300000–3seeds, without outcome conditioning. Frozen order is member, parent, real/decoy, source round-robin entry. Fifteen-minute progress checkpoints preserve receipts. Every emitted key is sent to SELECTOR1076and A27v3and exact re-encryption; caps remainUNKNOWN. Source cells below are calls / legal witnesses / complete keys / caps.
+Eye status **{eye['status']}**; calls **{eye['calls']:,}**, run wall time **{eye.get('wall_seconds',0):.3f}s**. FREEZE1132was pushed before the sole raw packet read/hash from one buffer, following gatePASS. Four strict Eye-parent nulls use the frozen1122300000–3seeds, without outcome conditioning. Frozen order is member, parent, real/decoy, source round-robin entry. The controller checks for a pushed progress checkpoint at fifteen-minute intervals; a run that finishes sooner uses its final checkpoint. Every emitted key is sent to SELECTOR1076and A27v3and exact re-encryption; caps remainUNKNOWN. Source cells below are calls / legal witnesses / complete keys / caps.
 
 |Source|New entries|Real Eye|Decoy Eye|Strict parent nulls|
 |---|---:|---|---|---|
@@ -136,7 +136,7 @@ Real entries that survive no more often than decoys supply no lead. EMPTY exclud
 
 ## Independent closeout
 
-Literal card-array replay verifies **{lit['representatives']:,}key references /{lit['characters']:,}characters across{lit['calls']:,}outputs**, independently of the circuit decoder. Cribs, exact integer unused-key multiplicities, action tables, source labels, all Eye entry adapters and per-member/per-source counts agree. Fresh source/key/window/rejection histories replay for{len(seeds['source_key_cases'])}cases; strict null seeds/certificates replay for{len(seeds['strict_null_cases'])}cases; all3840real scaffolds and3840decoy seeds replay. Generated manifest binds source bytes, inputs/outputs, binary, scripts, dependencies and regeneration commands. Historical/frozen bytes and owner rule remain unchanged. Ledger/map tests, whitespace and staged artifact budget are checked before final push; own helpers finish at zero.
+Literal card-array replay verifies **{lit['representatives']:,}key references /{lit['characters']:,}characters across{lit['calls']:,}outputs**, independently of the circuit decoder. Cribs, exact integer unused-key multiplicities, action tables, source labels, all Eye entry adapters and per-member/per-source counts agree. Full-size EMPTY verdicts are recounted from the native seals, not independently re-solved. Fresh source/key/window/rejection histories replay for{len(seeds['source_key_cases'])}cases; strict null seeds/certificates replay for{len(seeds['strict_null_cases'])}cases; all3840real scaffolds and3840decoy seeds replay. Generated manifest binds source bytes, inputs/outputs, binary, scripts, dependencies and regeneration commands. Historical/frozen bytes and owner rule remain unchanged. Ledger/map tests, whitespace and staged artifact budget are checked before final push; own helpers finish at zero.
 
 NEXT: {next_task}
 '''
@@ -152,7 +152,7 @@ NEXT: {next_task}
     rows += [f"|1|1132-VERIFY|Independent card replay, seeds, raw counts and frozen pins preserve the finite screen.|PASS{lit['representatives']}keyreferences/{lit['characters']}characters;8source-keycases,12strictnulls,3840decoyseeds;manifest and exact recount.|",'<!-- END_STEP1132 -->'];ledger.write_text(s+'\n'.join(rows)+'\n')
 
 def main():
-    clock('stage5_before');literal_runs();seed_replay();folded=fold('closing');report()
+    clock('stage5_before');literal_runs();seed_replay();checkpoint('stage5 independent literal replay all source null and menu seeds');subprocess.run(['git','-c','pack.threads=1','fetch','origin','main'],check=True);folded=fold('closing');report()
     pins=read(R/'PINS1132.json');assert all(sha(ROOT/p['path'])==p['sha256'] for p in pins['files']);assert hashlib.sha256((ROOT/'AGENTS.md').read_text().split('# Superseded:')[0].encode()).hexdigest()==pins['owner_gate_sha256']
     for name in ['PILOT_FREEZE1132.json','GATE_FREEZE1132.json','FREEZE1132.json']:
         if not (R/name).exists():continue
