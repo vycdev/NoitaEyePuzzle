@@ -147,7 +147,7 @@ All eight outputs fail the83-range/83-label/no-double/opening/1054source contrac
 
 ## One Eye import and exact certificates
 
-Pushed FREEZE1148authorizes exact legality only, at the common full1027cell horizon. The933/959packet matches92163ee3. Four true Eye-parent nulls1148300000..3preserve **the Eye's** exact per-body glyph/digit histograms, first49,36forks,no-doubles,all original1054detectedspans and their borders; every child changes>=30cells and the global equality partition. This actual matching is performed after import, not by opening Eye data during synthetic stages. {link('FREEZE1148')}, {link('EYE_INPUT_SEAL1148')}.
+Pushed FREEZE1148authorizes exact legality only, at the common full1027cell horizon. The933/959packet matches 92163ee3. Four true Eye-parent nulls1148300000..3preserve **the Eye's** exact per-body glyph/digit histograms, first49,36forks,no-doubles,all original1054detectedspans and their borders; every child changes>=30cells and the global equality partition. This actual matching is performed after import, not by opening Eye data during synthetic stages. {link('FREEZE1148')}, {link('EYE_INPUT_SEAL1148')}.
 
 | Arm | Eye | Four strict parent nulls | iid / opening-conditioned SAT |
 |---|---|---|---|
