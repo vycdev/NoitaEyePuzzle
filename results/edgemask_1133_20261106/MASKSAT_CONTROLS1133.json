@@ -1,0 +1,345 @@
+{
+  "Eye_reads": 0,
+  "proven_faults": [
+    {
+      "premise": {
+        "A": 1,
+        "mask": [
+          false
+        ],
+        "model": "EDGE_ROTORS",
+        "n": 5,
+        "proof": "With one source symbol there is one possible string; identical reset machines give identical outputs at every clock, so any unequal mask cell is impossible."
+      },
+      "status": "INFEASIBLE"
+    },
+    {
+      "premise": {
+        "A": 1,
+        "mask": [
+          true,
+          false
+        ],
+        "model": "EDGE_ROTORS",
+        "n": 5,
+        "proof": "With one source symbol there is one possible string; identical reset machines give identical outputs at every clock, so any unequal mask cell is impossible."
+      },
+      "status": "INFEASIBLE"
+    }
+  ],
+  "reduced": 12,
+  "status": "PASS",
+  "witness_count": 31,
+  "witnesses": [
+    {
+      "case": 0,
+      "input": {
+        "bytes": 62683,
+        "path": "generated/m94_1131/answers/development_WORD_PRISM_0.json",
+        "sha256": "ff57ab5ebf841b10ee8d8e8070353f761dc7dfa6c9d23e4eff1699669d861d99"
+      },
+      "model": "WORD_PRISM",
+      "status": "FEASIBLE"
+    },
+    {
+      "case": 1,
+      "input": {
+        "bytes": 68374,
+        "path": "generated/m94_1131/answers/development_WORD_PRISM_1.json",
+        "sha256": "23c5dc15a2f493ea10e20ed0078eb65157c688be92de3c3743a2ab51f80f3b13"
+      },
+      "model": "WORD_PRISM",
+      "status": "FEASIBLE"
+    },
+    {
+      "case": 0,
+      "input": {
+        "bytes": 67956,
+        "path": "generated/m94_1131/answers/development_VOWEL_PRISM_0.json",
+        "sha256": "47b6cb1e53f76cdf7e7ce30420c40aa8ee92cd071747c099a74edfdf7d93a68e"
+      },
+      "model": "VOWEL_PRISM",
+      "status": "FEASIBLE"
+    },
+    {
+      "case": 1,
+      "input": {
+        "bytes": 82378,
+        "path": "generated/m94_1131/answers/development_VOWEL_PRISM_1.json",
+        "sha256": "190e1a04899a7e75811b74a6f528f2d66e0e93b0c77d6ff2bdde604945ea6712"
+      },
+      "model": "VOWEL_PRISM",
+      "status": "FEASIBLE"
+    },
+    {
+      "case": 0,
+      "input": {
+        "bytes": 63647,
+        "path": "generated/m94_1131/answers/development_CHANGE_PRISM_0.json",
+        "sha256": "e19db1a465b1178ff6a198b9b5dd39e87307bcdeca8d4f9a6df137c8765fd2d7"
+      },
+      "model": "CHANGE_PRISM",
+      "status": "FEASIBLE"
+    },
+    {
+      "case": 1,
+      "input": {
+        "bytes": 59032,
+        "path": "generated/m94_1131/answers/development_CHANGE_PRISM_1.json",
+        "sha256": "f4d36cc7e029c7db411560638c6f1110b1ff45460ba9ff643a2a64a2988886f1"
+      },
+      "model": "CHANGE_PRISM",
+      "status": "FEASIBLE"
+    },
+    {
+      "case": 0,
+      "input": {
+        "bytes": 66658,
+        "path": "generated/m94_1131/answers/development_PAIR_SPECTRUM_0.json",
+        "sha256": "aa46d4ef9f5354f52cac6d163ee8494eb8da854c071573ee50da14f6b3d07f01"
+      },
+      "model": "PAIR_SPECTRUM",
+      "status": "FEASIBLE"
+    },
+    {
+      "case": 1,
+      "input": {
+        "bytes": 58638,
+        "path": "generated/m94_1131/answers/development_PAIR_SPECTRUM_1.json",
+        "sha256": "00848e67ce0b60b5a9153b0b457f34df2410b49fc88659e99ee0d97f7f7e16fa"
+      },
+      "model": "PAIR_SPECTRUM",
+      "status": "FEASIBLE"
+    },
+    {
+      "case": 0,
+      "input": {
+        "bytes": 28591,
+        "path": "generated/m94_1131/answers/development_MATCH_TC_0.json",
+        "sha256": "6d214eb38a11e282c4741662cff8ac82066ff4ad441374a5e03a2038e2a53d6b"
+      },
+      "model": "MATCH_TC",
+      "status": "FEASIBLE"
+    },
+    {
+      "case": 1,
+      "input": {
+        "bytes": 28574,
+        "path": "generated/m94_1131/answers/development_MATCH_TC_1.json",
+        "sha256": "6d51aac0cdc51b710cae9bcea021f76c64c9badd0715954010e1b74b0c53bd0b"
+      },
+      "model": "MATCH_TC",
+      "status": "FEASIBLE"
+    },
+    {
+      "case": 0,
+      "input": {
+        "bytes": 28646,
+        "path": "generated/m94_1131/answers/development_LAG_MATCH_TC_0.json",
+        "sha256": "79fe4eae47f008e9fcae3272082d9360d0e55fae72751816a653d55862d1cb7f"
+      },
+      "model": "LAG_MATCH_TC",
+      "status": "FEASIBLE"
+    },
+    {
+      "case": 1,
+      "input": {
+        "bytes": 28633,
+        "path": "generated/m94_1131/answers/development_LAG_MATCH_TC_1.json",
+        "sha256": "201d736d9c3405fc1281660b5b3aec859b84aaf4d04286e5a9a949f6806dabff"
+      },
+      "model": "LAG_MATCH_TC",
+      "status": "FEASIBLE"
+    },
+    {
+      "case": 0,
+      "input": {
+        "bytes": 76295,
+        "path": "generated/m94_1131/answers/development_CLOCK_TRIADS_0.json",
+        "sha256": "085b7d12c7c34448f7629bd83ac87631c688cca878a5fb2dbaa385cb7f52ad5f"
+      },
+      "model": "CLOCK_TRIADS",
+      "status": "FEASIBLE"
+    },
+    {
+      "case": 1,
+      "input": {
+        "bytes": 74720,
+        "path": "generated/m94_1131/answers/development_CLOCK_TRIADS_1.json",
+        "sha256": "3274b98c793fa1cef5853980fac89d238f1cfe525ee96976faef31290ac45808"
+      },
+      "model": "CLOCK_TRIADS",
+      "status": "FEASIBLE"
+    },
+    {
+      "case": 0,
+      "input": {
+        "bytes": 79174,
+        "path": "generated/m94_1131/answers/development_FREQ_CLOCK_0.json",
+        "sha256": "3b975bce7cde189253586e5eeb2df24244aa43db8980681a0296763e803a7cb2"
+      },
+      "model": "FREQ_CLOCK",
+      "status": "FEASIBLE"
+    },
+    {
+      "case": 1,
+      "input": {
+        "bytes": 86379,
+        "path": "generated/m94_1131/answers/development_FREQ_CLOCK_1.json",
+        "sha256": "e4c016579ae2ad990c3857fe75887b6468e168be38cc0b99edaad41c8c8e6aa1"
+      },
+      "model": "FREQ_CLOCK",
+      "status": "FEASIBLE"
+    },
+    {
+      "case": 0,
+      "input": {
+        "bytes": 58800,
+        "path": "generated/m94_1131/answers/development_SQRT_CLOCK_0.json",
+        "sha256": "4ca11620243e43a99255df25fa9d021ec5779880c16f0c8ec8255571242a78f3"
+      },
+      "model": "SQRT_CLOCK",
+      "status": "FEASIBLE"
+    },
+    {
+      "case": 1,
+      "input": {
+        "bytes": 61011,
+        "path": "generated/m94_1131/answers/development_SQRT_CLOCK_1.json",
+        "sha256": "eb2ddd3a23827ebaf093ce249d8b0e4840d66e939c860dfa3c2612b78b7b6310"
+      },
+      "model": "SQRT_CLOCK",
+      "status": "FEASIBLE"
+    },
+    {
+      "case": 0,
+      "input": {
+        "bytes": 58459,
+        "path": "generated/m94_1131/answers/development_RUN_CYCLE_0.json",
+        "sha256": "e9d3fbb1def2ca218396754c9998994072d20dba0a707cac196322ba1d3137ae"
+      },
+      "model": "RUN_CYCLE",
+      "status": "FEASIBLE"
+    },
+    {
+      "case": 1,
+      "input": {
+        "bytes": 68868,
+        "path": "generated/m94_1131/answers/development_RUN_CYCLE_1.json",
+        "sha256": "723205de3788042c20561d1a95eb2f15f720580c56daa29d7463c5eb7ffd8a9b"
+      },
+      "model": "RUN_CYCLE",
+      "status": "FEASIBLE"
+    },
+    {
+      "case": 0,
+      "input": {
+        "bytes": 53114,
+        "path": "generated/m94_1131/answers/development_CONTEXT_CUT_0.json",
+        "sha256": "91b4cbee838d9b7d96dca0d036a83841b21c987ad6dc32d4f04db7e7ee51edcd"
+      },
+      "model": "CONTEXT_CUT",
+      "status": "FEASIBLE"
+    },
+    {
+      "case": 1,
+      "input": {
+        "bytes": 63561,
+        "path": "generated/m94_1131/answers/development_CONTEXT_CUT_1.json",
+        "sha256": "3e55ff8fcd20cea9176823ffc2305dcf14e5c543bd8fee63653a1bed27dfa873"
+      },
+      "model": "CONTEXT_CUT",
+      "status": "FEASIBLE"
+    },
+    {
+      "case": 0,
+      "input": {
+        "bytes": 33463,
+        "path": "generated/m94_1131/answers/development_POSITION_BEND_0.json",
+        "sha256": "8351bdfdde5b13c17303c243a1d8041097e308128615344bfdfe04b04134a6b3"
+      },
+      "model": "POSITION_BEND",
+      "status": "FEASIBLE"
+    },
+    {
+      "case": 1,
+      "input": {
+        "bytes": 33447,
+        "path": "generated/m94_1131/answers/development_POSITION_BEND_1.json",
+        "sha256": "22b2a0992f7ccbb07aa2acc87782c9d0c77d119c2fb86d7895513c4ef4911444"
+      },
+      "model": "POSITION_BEND",
+      "status": "FEASIBLE"
+    },
+    {
+      "case": 0,
+      "input": {
+        "bytes": 28628,
+        "path": "generated/m94_1131/answers/development_LIFT_TC166_0.json",
+        "sha256": "bc08a7e33be2135486aea30f1f58bbccc5c1e8f0b4c625234ac5c83d78c12bdf"
+      },
+      "model": "LIFT_TC166",
+      "status": "FEASIBLE"
+    },
+    {
+      "case": 1,
+      "input": {
+        "bytes": 28659,
+        "path": "generated/m94_1131/answers/development_LIFT_TC166_1.json",
+        "sha256": "765b9153af2ae41838a2498bf888a0afb3f69e00e74bc480d1214d31b0b87443"
+      },
+      "model": "LIFT_TC166",
+      "status": "FEASIBLE"
+    },
+    {
+      "case": 0,
+      "input": {
+        "bytes": 99985,
+        "path": "generated/m94_1131/answers/development_SINGLETON_CLOCK_0.json",
+        "sha256": "d2ec5080b4fd66cb9a4b8bc8753f2683bc8b8b66a765906734e5fe7a785d5a2d"
+      },
+      "model": "SINGLETON_CLOCK",
+      "status": "FEASIBLE"
+    },
+    {
+      "case": 1,
+      "input": {
+        "bytes": 73352,
+        "path": "generated/m94_1131/answers/development_SINGLETON_CLOCK_1.json",
+        "sha256": "e0e28c2fc54b138c45e8bc2417defb13b5f8a5896b6553ef0015978d20640d88"
+      },
+      "model": "SINGLETON_CLOCK",
+      "status": "FEASIBLE"
+    },
+    {
+      "case": 0,
+      "input": {
+        "bytes": 77991,
+        "path": "generated/m94_1131/answers/development_SINGLETON_WORD_0.json",
+        "sha256": "5e66b673bf80f44aef1ba8551b6cb63ace0859ea3451188e2aaa33519b885649"
+      },
+      "model": "SINGLETON_WORD",
+      "status": "FEASIBLE"
+    },
+    {
+      "case": 0,
+      "input": {
+        "bytes": 66617,
+        "path": "generated/m94_1131/answers/development_SINGLETON_VOWEL_0.json",
+        "sha256": "248d86d2c0c25486687b08dc838843f8e193dac8bb5e6e38505a102df487f143"
+      },
+      "model": "SINGLETON_VOWEL",
+      "status": "FEASIBLE"
+    },
+    {
+      "case": 1,
+      "input": {
+        "bytes": 70131,
+        "path": "generated/m94_1131/answers/development_SINGLETON_VOWEL_1.json",
+        "sha256": "0d3ea1262fd1ab00c4f4f112c10d8581f1c3f7168564ed17869722ecb1518079"
+      },
+      "model": "SINGLETON_VOWEL",
+      "status": "FEASIBLE"
+    }
+  ]
+}
