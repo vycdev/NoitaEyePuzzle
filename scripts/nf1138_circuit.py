@@ -69,6 +69,7 @@ def build(kind,k,ct,n=83,A=27,disable_equality=False,table_on=True,passages=()):
     return model,origins,nodes,paths,dict(build_seconds=time.monotonic()-start,trie_nodes=len(nodes)-1,deck_elements=transitions,distinct_actions=len(unique),variables=len(model.proto.variables),constraints=len(model.proto.constraints),observed_glyphs=len(used),table_blocks=blocks,ordinary_steps=plain,table_on=table_on,passage_cells=sum(x[-1]for x in passages))
 
 def solve(kind,k,ct,label,cap=60,n=83,A=27,table_on=True,first=True,passages=(),disable_equality=False):
+    write(G/f'inputs/{label}.json',dict(ciphertext=ct))
     start=time.monotonic();model,origins,nodes,paths,info=build(kind,k,ct,n,A,disable_equality,table_on,passages)
     remaining=cap-(time.monotonic()-start)
     if remaining<=0:return dict(status='CAPPED',reason='build_budget',keys=[],seconds=time.monotonic()-start,conflicts=0,branches=0,**info)
