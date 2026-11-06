@@ -1,0 +1,205 @@
+{
+  "before_any_pilot_plant": true,
+  "k4": "Only activate if full a+b forecast<1800s, as frozen in KTIER1110.",
+  "per_topology_price_cap_seconds": 1800,
+  "rule": "Every subfamily has exactlyceil(1%)systematic sample with frozen random phase. Price Uonly using common firstA_TOPDECK_Uplant. P is a specialization; forecast charges a factor2for both arms,5for Eye plus all4nulls,and1.5contingency. Per-arm power uses2freshmemberplants and4strict1084nulls from the two corresponding synthetic parents. No target input.",
+  "subfamilies": [
+    {
+      "arms": [
+        "P",
+        "U"
+      ],
+      "geometry_seed": 1110220000,
+      "members": 1,
+      "name": "A_TOPDECK",
+      "null_seeds": [
+        1110210000,
+        1110210001,
+        1110210002,
+        1110210003,
+        1110210010,
+        1110210011,
+        1110210012,
+        1110210013
+      ],
+      "plant_seeds": [
+        1110200000,
+        1110200001,
+        1110200010,
+        1110200011
+      ],
+      "sample_count": 1,
+      "sample_phase": 0,
+      "sample_seed": 1110209000
+    },
+    {
+      "arms": [
+        "P",
+        "U"
+      ],
+      "geometry_seed": 1110220001,
+      "members": 1,
+      "name": "A_PORT7",
+      "null_seeds": [
+        1110210100,
+        1110210101,
+        1110210102,
+        1110210103,
+        1110210110,
+        1110210111,
+        1110210112,
+        1110210113
+      ],
+      "plant_seeds": [
+        1110200100,
+        1110200101,
+        1110200110,
+        1110200111
+      ],
+      "sample_count": 1,
+      "sample_phase": 0,
+      "sample_seed": 1110209001
+    },
+    {
+      "arms": [
+        "P",
+        "U"
+      ],
+      "geometry_seed": 1110220002,
+      "members": 1,
+      "name": "A_PORT10",
+      "null_seeds": [
+        1110210200,
+        1110210201,
+        1110210202,
+        1110210203,
+        1110210210,
+        1110210211,
+        1110210212,
+        1110210213
+      ],
+      "plant_seeds": [
+        1110200200,
+        1110200201,
+        1110200210,
+        1110200211
+      ],
+      "sample_count": 1,
+      "sample_phase": 0,
+      "sample_seed": 1110209002
+    },
+    {
+      "arms": [
+        "P",
+        "U"
+      ],
+      "geometry_seed": 1110220003,
+      "members": 1,
+      "name": "A_BANK1",
+      "null_seeds": [
+        1110210300,
+        1110210301,
+        1110210302,
+        1110210303,
+        1110210310,
+        1110210311,
+        1110210312,
+        1110210313
+      ],
+      "plant_seeds": [
+        1110200300,
+        1110200301,
+        1110200310,
+        1110200311
+      ],
+      "sample_count": 1,
+      "sample_phase": 0,
+      "sample_seed": 1110209003
+    },
+    {
+      "arms": [
+        "P",
+        "U"
+      ],
+      "geometry_seed": 1110220004,
+      "members": 1,
+      "name": "A_BANK2",
+      "null_seeds": [
+        1110210400,
+        1110210401,
+        1110210402,
+        1110210403,
+        1110210410,
+        1110210411,
+        1110210412,
+        1110210413
+      ],
+      "plant_seeds": [
+        1110200400,
+        1110200401,
+        1110200410,
+        1110200411
+      ],
+      "sample_count": 1,
+      "sample_phase": 0,
+      "sample_seed": 1110209004
+    },
+    {
+      "arms": [
+        "P",
+        "U"
+      ],
+      "geometry_seed": 1110220005,
+      "members": 22602726,
+      "name": "B_shared",
+      "null_seeds": [
+        1110210500,
+        1110210501,
+        1110210502,
+        1110210503,
+        1110210510,
+        1110210511,
+        1110210512,
+        1110210513
+      ],
+      "plant_seeds": [
+        1110200500,
+        1110200501,
+        1110200510,
+        1110200511
+      ],
+      "sample_count": 226028,
+      "sample_phase": 13092885,
+      "sample_seed": 1110209005
+    },
+    {
+      "arms": [
+        "P",
+        "U"
+      ],
+      "geometry_seed": 1110220006,
+      "members": 452054520,
+      "name": "B_disjoint",
+      "null_seeds": [
+        1110210600,
+        1110210601,
+        1110210602,
+        1110210603,
+        1110210610,
+        1110210611,
+        1110210612,
+        1110210613
+      ],
+      "plant_seeds": [
+        1110200600,
+        1110200601,
+        1110200610,
+        1110200611
+      ],
+      "sample_count": 4520546,
+      "sample_phase": 95598471,
+      "sample_seed": 1110209006
+    }
+  ],
+  "subfamily_power": "All2plants survive and >=3of4nulls die, independently per arm. No plant or null redraw based on checker output."
+}
