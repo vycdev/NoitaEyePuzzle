@@ -18,6 +18,8 @@ def count(nkeys,mechanical_bits,naming_bits):
         e1027=Decimal(nkeys)*q**1027
         return dict(N=nkeys,alias_classes=nkeys,aliases_per_class=1,exact_reach=27,
                     mechanical_bits=mechanical_bits,naming_bits=naming_bits,
+                    mechanical_count=1 if mechanical_bits==0 else nkeys,
+                    naming_count=nkeys if naming_bits else 1,
                     log10_E49=float(e49.log10()),log10_Eclasses1027=float(e1027.log10()),
                     E49=str(e49),Eclasses1027=str(e1027),admitted=e49>=1 and e1027<=Decimal('1e-6'))
 
@@ -36,6 +38,9 @@ def counting():
         for x in prior:
             same=(row['N']==x['N'] and row['alias_classes']==x['alias_classes'] and
                   row['exact_reach']==x['exact_reach'] and row['admitted']==x['admitted'] and
+                  row['aliases_per_class']==x['aliases_per_class'] and
+                  row['mechanical_count']==x['mechanical_count'] and row['naming_count']==x['naming_count'] and
+                  abs(row['mechanical_bits']-x['mechanical_bits'])<1e-10 and abs(row['naming_bits']-x['naming_bits'])<1e-10 and
                   abs(row['log10_E49']-x['expected_random_survivors49']['log10'])<1e-10 and
                   abs(row['log10_Eclasses1027']-x['expected_random_alias_classes1027']['log10'])<1e-10)
             comparisons.append(dict(variant=x.get('label',x.get('id')),agrees=same))
