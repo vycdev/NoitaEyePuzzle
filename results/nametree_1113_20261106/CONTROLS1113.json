@@ -1,0 +1,664 @@
+{
+  "disagreements": 0,
+  "estimator_validation": "20000 uniform Knuth probes each; exact nodes and canonical leaves within max(6 standard errors,5%) in all16. Leaf estimates are not certifications.",
+  "fixes": 0,
+  "full_size_supplied": [
+    {
+      "case": 0,
+      "characters": 1027,
+      "exact": true,
+      "member": "LACED_SHUTTLE_00",
+      "output": {
+        "bytes": 10421,
+        "path": "generated/nt1113/outputs/supplied0.json",
+        "sha256": "3e9d4129b02d884bcc9c619490da8855ef7457620b96997a384e3e4718d52717"
+      }
+    },
+    {
+      "case": 1,
+      "characters": 1027,
+      "exact": true,
+      "member": "CROSSING_WEFT_15",
+      "output": {
+        "bytes": 10430,
+        "path": "generated/nt1113/outputs/supplied1.json",
+        "sha256": "cb26258403a3a92f6ec6101dbf6509da83597f16409581f97fa6d6a1cdc10fd4"
+      }
+    },
+    {
+      "case": 2,
+      "characters": 1027,
+      "exact": true,
+      "member": "COUNTERMATRIX_13",
+      "output": {
+        "bytes": 10502,
+        "path": "generated/nt1113/outputs/supplied2.json",
+        "sha256": "f518b7b173bbeb12f04d908aafcf5537a2cf6492812ef2c623fb89904986734a"
+      }
+    },
+    {
+      "case": 3,
+      "characters": 1027,
+      "exact": true,
+      "member": "FIRN_FOLD_10",
+      "output": {
+        "bytes": 10433,
+        "path": "generated/nt1113/outputs/supplied3.json",
+        "sha256": "ad3c078653c034db3a55ae59952ab71ece4e8c517d8a51e0e2c96381f6ae9f74"
+      }
+    }
+  ],
+  "proven_faults": [
+    {
+      "case": 0,
+      "member": "LACED_SHUTTLE_00",
+      "nodes": 28,
+      "output": {
+        "bytes": 7433,
+        "path": "generated/nt1113/outputs/fault0.json",
+        "sha256": "34c42ab7685262efdc49c884024716adc7c2647822ab0c60c609bb38f729b492"
+      },
+      "premise_before_call": {
+        "bytes": 941,
+        "path": "generated/nt1113/fault0_proof_before_call.json",
+        "sha256": "daaf5bcdad5d986022f0425c58ac10b0df3b0aed8631c3aecc610244404c7cd9"
+      },
+      "zero_legal_namings": true
+    },
+    {
+      "case": 1,
+      "member": "CROSSING_WEFT_15",
+      "nodes": 28,
+      "output": {
+        "bytes": 7418,
+        "path": "generated/nt1113/outputs/fault1.json",
+        "sha256": "919cbc05c6441c530a77bbf222d3d4a3841d5049c28ffdf577c65f357afc4fc4"
+      },
+      "premise_before_call": {
+        "bytes": 941,
+        "path": "generated/nt1113/fault1_proof_before_call.json",
+        "sha256": "7281ae5b150c8b3fbe3378c5226f0b0ce68b48fe59cb702fc68d72bd64e81f7c"
+      },
+      "zero_legal_namings": true
+    },
+    {
+      "case": 2,
+      "member": "COUNTERMATRIX_13",
+      "nodes": 28,
+      "output": {
+        "bytes": 7433,
+        "path": "generated/nt1113/outputs/fault2.json",
+        "sha256": "939499dd045829fe79ec020dfaa639c18b140e4ad99da99b1cb0fb4e70cad073"
+      },
+      "premise_before_call": {
+        "bytes": 941,
+        "path": "generated/nt1113/fault2_proof_before_call.json",
+        "sha256": "629b019c02039cdfe1befdac0c3463dd5e7033f0e694b646412fb87fba31eeac"
+      },
+      "zero_legal_namings": true
+    },
+    {
+      "case": 3,
+      "member": "FIRN_FOLD_10",
+      "nodes": 28,
+      "output": {
+        "bytes": 7411,
+        "path": "generated/nt1113/outputs/fault3.json",
+        "sha256": "95d141d0b44fd693d96f8e9a27aca38edf26eb32cde32942c1d161dc15e7b05b"
+      },
+      "premise_before_call": {
+        "bytes": 941,
+        "path": "generated/nt1113/fault3_proof_before_call.json",
+        "sha256": "7f00f47d45cf937f64bec53dc832ba706689eaccb351cdde758eb4e936abcfb8"
+      },
+      "zero_legal_namings": true
+    }
+  ],
+  "reduced": [
+    {
+      "canonical_legal_namings": 1,
+      "case": 0,
+      "enumerated": 5040,
+      "estimator": {
+        "estimated_leaves": {
+          "estimate": 1.053,
+          "exact": 1,
+          "standard_error": 0.042895822087676894
+        },
+        "estimated_nodes": {
+          "estimate": 45.3466,
+          "exact": 45,
+          "standard_error": 0.1848174810375492
+        }
+      },
+      "exact_set_match": true,
+      "full_legal_namings": 1,
+      "mutant": {
+        "bytes": 1068,
+        "path": "generated/nt1113/outputs/mutant0.json",
+        "sha256": "f479aa46345a8a8aeae4dc0abe9ed5eeab7c2ea5e3c72f5667a96fc7ec2909eb"
+      },
+      "mutant_1112_match": true,
+      "mutant_nodes": 137,
+      "nodes": 45,
+      "output": {
+        "bytes": 1324,
+        "path": "generated/nt1113/outputs/control0.json",
+        "sha256": "a2a000eb437c817b6eaa7cf8de8aebb69396f6ca9ff34d8e3aa8907d5051b307"
+      },
+      "probes": 20000,
+      "truth_retained": true
+    },
+    {
+      "canonical_legal_namings": 2,
+      "case": 1,
+      "enumerated": 5040,
+      "estimator": {
+        "estimated_leaves": {
+          "estimate": 2.0268,
+          "exact": 2,
+          "standard_error": 0.05867722078295751
+        },
+        "estimated_nodes": {
+          "estimate": 32.0536,
+          "exact": 32,
+          "standard_error": 0.11735444156591503
+        }
+      },
+      "exact_set_match": true,
+      "full_legal_namings": 2,
+      "mutant": {
+        "bytes": 1005,
+        "path": "generated/nt1113/outputs/mutant1.json",
+        "sha256": "a95687f4c46d26272a8b1cacfd22f582dccc8dc8c66c887d7cace6dbf67bf565"
+      },
+      "mutant_1112_match": true,
+      "mutant_nodes": 72,
+      "nodes": 32,
+      "output": {
+        "bytes": 1380,
+        "path": "generated/nt1113/outputs/control1.json",
+        "sha256": "0c0fb45fb2643aefed58fe2857aa4dc54008190151fcf56375d93462e14b04cc"
+      },
+      "probes": 20000,
+      "truth_retained": true
+    },
+    {
+      "canonical_legal_namings": 2,
+      "case": 2,
+      "enumerated": 5040,
+      "estimator": {
+        "estimated_leaves": {
+          "estimate": 1.9296,
+          "exact": 2,
+          "standard_error": 0.08222365978543783
+        },
+        "estimated_nodes": {
+          "estimate": 34.9129,
+          "exact": 35,
+          "standard_error": 0.1901905604964797
+        }
+      },
+      "exact_set_match": true,
+      "full_legal_namings": 2,
+      "mutant": {
+        "bytes": 1005,
+        "path": "generated/nt1113/outputs/mutant2.json",
+        "sha256": "a93206eb31f94f6616c8d55d68206c55823916284b3ff7de873be5d36027ecbe"
+      },
+      "mutant_1112_match": true,
+      "mutant_nodes": 61,
+      "nodes": 35,
+      "output": {
+        "bytes": 1359,
+        "path": "generated/nt1113/outputs/control2.json",
+        "sha256": "fad41bcfbfa7cc34f1f7b5de3fe28d6c9aecff446bd520bd4c9be9c225ce1679"
+      },
+      "probes": 20000,
+      "truth_retained": true
+    },
+    {
+      "canonical_legal_namings": 1,
+      "case": 3,
+      "enumerated": 5040,
+      "estimator": {
+        "estimated_leaves": {
+          "estimate": 1.0422,
+          "exact": 1,
+          "standard_error": 0.02389643299690351
+        },
+        "estimated_nodes": {
+          "estimate": 31.1266,
+          "exact": 31,
+          "standard_error": 0.07168929899071055
+        }
+      },
+      "exact_set_match": true,
+      "full_legal_namings": 1,
+      "mutant": {
+        "bytes": 1069,
+        "path": "generated/nt1113/outputs/mutant3.json",
+        "sha256": "eefd1112cc5153a05b367018ae6d11e0cbf23c38a5d3ff55365bda65eebe1a2c"
+      },
+      "mutant_1112_match": true,
+      "mutant_nodes": 47,
+      "nodes": 31,
+      "output": {
+        "bytes": 1255,
+        "path": "generated/nt1113/outputs/control3.json",
+        "sha256": "cc14f23f223e10d9d3cee4b9a386fc5dd653b1c6a9df477a67613ac0b9d19207"
+      },
+      "probes": 20000,
+      "truth_retained": true
+    },
+    {
+      "canonical_legal_namings": 2,
+      "case": 4,
+      "enumerated": 5040,
+      "estimator": {
+        "estimated_leaves": {
+          "estimate": 1.9797,
+          "exact": 2,
+          "standard_error": 0.019949167751179452
+        },
+        "estimated_nodes": {
+          "estimate": 27.9661,
+          "exact": 28,
+          "standard_error": 0.09159831904627182
+        }
+      },
+      "exact_set_match": true,
+      "full_legal_namings": 2,
+      "mutant": {
+        "bytes": 1074,
+        "path": "generated/nt1113/outputs/mutant4.json",
+        "sha256": "cf3c4efdbcb02971d8a29c5f179b7c11fe1beca108f0c50a2142629a266033bc"
+      },
+      "mutant_1112_match": true,
+      "mutant_nodes": 48,
+      "nodes": 28,
+      "output": {
+        "bytes": 1426,
+        "path": "generated/nt1113/outputs/control4.json",
+        "sha256": "a52618a7d10463b91457dfca9defbecd49f4fa5cbf46c22837f42c6a8df7b0d4"
+      },
+      "probes": 20000,
+      "truth_retained": true
+    },
+    {
+      "canonical_legal_namings": 2,
+      "case": 5,
+      "enumerated": 5040,
+      "estimator": {
+        "estimated_leaves": {
+          "estimate": 1.9434,
+          "exact": 2,
+          "standard_error": 0.05216489126600418
+        },
+        "estimated_nodes": {
+          "estimate": 33.8014,
+          "exact": 34,
+          "standard_error": 0.1659570576662814
+        }
+      },
+      "exact_set_match": true,
+      "full_legal_namings": 2,
+      "mutant": {
+        "bytes": 1008,
+        "path": "generated/nt1113/outputs/mutant5.json",
+        "sha256": "07f45f774cd38b58dfd3df8b5927e152fedac9a83f3dbe777b67a3becd6265fd"
+      },
+      "mutant_1112_match": true,
+      "mutant_nodes": 84,
+      "nodes": 34,
+      "output": {
+        "bytes": 1322,
+        "path": "generated/nt1113/outputs/control5.json",
+        "sha256": "cfb346877ce73a1576748538f007b0f401662f085e88c7e084e6561b77018b8b"
+      },
+      "probes": 20000,
+      "truth_retained": true
+    },
+    {
+      "canonical_legal_namings": 2,
+      "case": 6,
+      "enumerated": 5040,
+      "estimator": {
+        "estimated_leaves": {
+          "estimate": 1.9647,
+          "exact": 2,
+          "standard_error": 0.06495597477856038
+        },
+        "estimated_nodes": {
+          "estimate": 39.7222,
+          "exact": 40,
+          "standard_error": 0.13750856987235166
+        }
+      },
+      "exact_set_match": true,
+      "full_legal_namings": 2,
+      "mutant": {
+        "bytes": 1002,
+        "path": "generated/nt1113/outputs/mutant6.json",
+        "sha256": "3e28aeb9dacfe74133754358d89c071b345020fbbe89f26f72ef2c820da122a0"
+      },
+      "mutant_1112_match": true,
+      "mutant_nodes": 47,
+      "nodes": 40,
+      "output": {
+        "bytes": 1353,
+        "path": "generated/nt1113/outputs/control6.json",
+        "sha256": "4d1a905ffaaf8d92b4a579f7737c154a1180d1efb665cbd866a31764b67cf89d"
+      },
+      "probes": 20000,
+      "truth_retained": true
+    },
+    {
+      "canonical_legal_namings": 5,
+      "case": 7,
+      "enumerated": 5040,
+      "estimator": {
+        "estimated_leaves": {
+          "estimate": 5.1174,
+          "exact": 5,
+          "standard_error": 0.07795187417076216
+        },
+        "estimated_nodes": {
+          "estimate": 62.4235,
+          "exact": 62,
+          "standard_error": 0.2918962359437475
+        }
+      },
+      "exact_set_match": true,
+      "full_legal_namings": 5,
+      "mutant": {
+        "bytes": 1045,
+        "path": "generated/nt1113/outputs/mutant7.json",
+        "sha256": "9a147ca1ccd86167c1973d00b801f021a53493c5033167ac0da2607fbd1d7654"
+      },
+      "mutant_1112_match": true,
+      "mutant_nodes": 70,
+      "nodes": 62,
+      "output": {
+        "bytes": 1764,
+        "path": "generated/nt1113/outputs/control7.json",
+        "sha256": "9aa3968ebb80bd2b02df7598a89645f3d89e231323519f1d4e5a1af3b59730a9"
+      },
+      "probes": 20000,
+      "truth_retained": true
+    },
+    {
+      "canonical_legal_namings": 36,
+      "case": 8,
+      "enumerated": 5040,
+      "estimator": {
+        "estimated_leaves": {
+          "estimate": 36,
+          "exact": 36,
+          "standard_error": 0
+        },
+        "estimated_nodes": {
+          "estimate": 70,
+          "exact": 70,
+          "standard_error": 0
+        }
+      },
+      "exact_set_match": true,
+      "full_legal_namings": 72,
+      "mutant": {
+        "bytes": 1459,
+        "path": "generated/nt1113/outputs/mutant8.json",
+        "sha256": "b040b1dbc3d5b2c12fbc4d5ab9a648e87a6b1891462cca21f8ecf7132f6b207c"
+      },
+      "mutant_1112_match": true,
+      "mutant_nodes": 70,
+      "nodes": 70,
+      "output": {
+        "bytes": 1947,
+        "path": "generated/nt1113/outputs/control8.json",
+        "sha256": "3e9f0fe32c0ecec51cb48edfb0bb7fc2afc19838c4aa3931ca8fca9507c81ffe"
+      },
+      "probes": 20000,
+      "truth_retained": true
+    },
+    {
+      "canonical_legal_namings": 18,
+      "case": 9,
+      "enumerated": 5040,
+      "estimator": {
+        "estimated_leaves": {
+          "estimate": 18,
+          "exact": 18,
+          "standard_error": 0
+        },
+        "estimated_nodes": {
+          "estimate": 31,
+          "exact": 31,
+          "standard_error": 0
+        }
+      },
+      "exact_set_match": true,
+      "full_legal_namings": 432,
+      "mutant": {
+        "bytes": 1015,
+        "path": "generated/nt1113/outputs/mutant9.json",
+        "sha256": "9e814ea57e3f0da3087db904e839238d72a5000c66ed2a84751cbbb01b293cfa"
+      },
+      "mutant_1112_match": true,
+      "mutant_nodes": 31,
+      "nodes": 31,
+      "output": {
+        "bytes": 1494,
+        "path": "generated/nt1113/outputs/control9.json",
+        "sha256": "62a6f0a9ab9772897d71d561e9c94fe7b14cc36edbe6d50eb5f0db470fd65cc0"
+      },
+      "probes": 20000,
+      "truth_retained": true
+    },
+    {
+      "canonical_legal_namings": 28,
+      "case": 10,
+      "enumerated": 5040,
+      "estimator": {
+        "estimated_leaves": {
+          "estimate": 28.0152,
+          "exact": 28,
+          "standard_error": 0.04003883868733173
+        },
+        "estimated_nodes": {
+          "estimate": 52.0228,
+          "exact": 52,
+          "standard_error": 0.06005825803099766
+        }
+      },
+      "exact_set_match": true,
+      "full_legal_namings": 168,
+      "mutant": {
+        "bytes": 1260,
+        "path": "generated/nt1113/outputs/mutant10.json",
+        "sha256": "04a4e9586a50d82f8837998ca8278d4ebfe9e900adc95ca36971286099cb5d22"
+      },
+      "mutant_1112_match": true,
+      "mutant_nodes": 56,
+      "nodes": 52,
+      "output": {
+        "bytes": 1799,
+        "path": "generated/nt1113/outputs/control10.json",
+        "sha256": "c8066f2b22785f990f6df68f8b61ce980a87a0885e2231ccb99f5ca0076680d7"
+      },
+      "probes": 20000,
+      "truth_retained": true
+    },
+    {
+      "canonical_legal_namings": 52,
+      "case": 11,
+      "enumerated": 5040,
+      "estimator": {
+        "estimated_leaves": {
+          "estimate": 52.0218,
+          "exact": 52,
+          "standard_error": 0.15235772668901337
+        },
+        "estimated_nodes": {
+          "estimate": 119.9854,
+          "exact": 120,
+          "standard_error": 0.18428865254641402
+        }
+      },
+      "exact_set_match": true,
+      "full_legal_namings": 104,
+      "mutant": {
+        "bytes": 1720,
+        "path": "generated/nt1113/outputs/mutant11.json",
+        "sha256": "7ea43d137aba393e437bbc441fcd1b69c9d373d88e35e30553ecfd43ab95f5fd"
+      },
+      "mutant_1112_match": true,
+      "mutant_nodes": 120,
+      "nodes": 120,
+      "output": {
+        "bytes": 2290,
+        "path": "generated/nt1113/outputs/control11.json",
+        "sha256": "f09afa429ed26e08feadb3fb205f334181de0e555f3ae93c5059c00ecb396956"
+      },
+      "probes": 20000,
+      "truth_retained": true
+    },
+    {
+      "canonical_legal_namings": 40,
+      "case": 12,
+      "enumerated": 5040,
+      "estimator": {
+        "estimated_leaves": {
+          "estimate": 39.9582,
+          "exact": 40,
+          "standard_error": 0.05271765923843525
+        },
+        "estimated_nodes": {
+          "estimate": 67.9582,
+          "exact": 68,
+          "standard_error": 0.05271765923843516
+        }
+      },
+      "exact_set_match": true,
+      "full_legal_namings": 240,
+      "mutant": {
+        "bytes": 1441,
+        "path": "generated/nt1113/outputs/mutant12.json",
+        "sha256": "1ff671560ad0e07fe47da4b45f8b61a1af228ada38c908001d958ac689b7bb2b"
+      },
+      "mutant_1112_match": true,
+      "mutant_nodes": 68,
+      "nodes": 68,
+      "output": {
+        "bytes": 2001,
+        "path": "generated/nt1113/outputs/control12.json",
+        "sha256": "254b6ef5cc98145192c8ba6f9faec5f7887fc7db7c07070c05e5839bd06d6678"
+      },
+      "probes": 20000,
+      "truth_retained": true
+    },
+    {
+      "canonical_legal_namings": 18,
+      "case": 13,
+      "enumerated": 5040,
+      "estimator": {
+        "estimated_leaves": {
+          "estimate": 18,
+          "exact": 18,
+          "standard_error": 0
+        },
+        "estimated_nodes": {
+          "estimate": 31,
+          "exact": 31,
+          "standard_error": 0
+        }
+      },
+      "exact_set_match": true,
+      "full_legal_namings": 432,
+      "mutant": {
+        "bytes": 1004,
+        "path": "generated/nt1113/outputs/mutant13.json",
+        "sha256": "90ce362a35c159d34fc624f2dbfd5ef75f78a1b44b8a46958dded6a31281de9b"
+      },
+      "mutant_1112_match": true,
+      "mutant_nodes": 31,
+      "nodes": 31,
+      "output": {
+        "bytes": 1494,
+        "path": "generated/nt1113/outputs/control13.json",
+        "sha256": "16bf2544e938f61fbb3188cd2612a7692ba93b1232b252f3333019835e4654ac"
+      },
+      "probes": 20000,
+      "truth_retained": true
+    },
+    {
+      "canonical_legal_namings": 18,
+      "case": 14,
+      "enumerated": 5040,
+      "estimator": {
+        "estimated_leaves": {
+          "estimate": 18,
+          "exact": 18,
+          "standard_error": 0
+        },
+        "estimated_nodes": {
+          "estimate": 31,
+          "exact": 31,
+          "standard_error": 0
+        }
+      },
+      "exact_set_match": true,
+      "full_legal_namings": 432,
+      "mutant": {
+        "bytes": 1015,
+        "path": "generated/nt1113/outputs/mutant14.json",
+        "sha256": "2631b62edc66dce84c907b44a1d7c9daefee39bb9538f0e3eddc98847e1308a1"
+      },
+      "mutant_1112_match": true,
+      "mutant_nodes": 31,
+      "nodes": 31,
+      "output": {
+        "bytes": 1486,
+        "path": "generated/nt1113/outputs/control14.json",
+        "sha256": "551618a0c8bfd52c2f71b212e1d5952e3249fac6d37174bfe47283b7628357bb"
+      },
+      "probes": 20000,
+      "truth_retained": true
+    },
+    {
+      "canonical_legal_namings": 36,
+      "case": 15,
+      "enumerated": 5040,
+      "estimator": {
+        "estimated_leaves": {
+          "estimate": 36,
+          "exact": 36,
+          "standard_error": 0
+        },
+        "estimated_nodes": {
+          "estimate": 64,
+          "exact": 64,
+          "standard_error": 0
+        }
+      },
+      "exact_set_match": true,
+      "full_legal_namings": 216,
+      "mutant": {
+        "bytes": 1377,
+        "path": "generated/nt1113/outputs/mutant15.json",
+        "sha256": "a61566f9a1543291848dbf95c902d40eea8d8c3ed8055c3be94e9fedfef53964"
+      },
+      "mutant_1112_match": true,
+      "mutant_nodes": 64,
+      "nodes": 64,
+      "output": {
+        "bytes": 1858,
+        "path": "generated/nt1113/outputs/control15.json",
+        "sha256": "a4f62075d538e3ccf7862c18bd9bd3bac94a11543edd08e0c35f0f0a0fbf6b21"
+      },
+      "probes": 20000,
+      "truth_retained": true
+    }
+  ],
+  "status": "PASS"
+}

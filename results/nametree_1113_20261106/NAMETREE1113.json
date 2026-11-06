@@ -1,0 +1,37 @@
+{
+  "Eye_reads": 0,
+  "branching": "First unresolved glyph at minimum local clock then body; assign each domain site exactly once. All bodies advance jointly. Language orders children only; no score pruning. Full leaves ranked by literal body-order SELECTOR1076 with plaintext/naming tie break.",
+  "cap": 2000000,
+  "implementation": [
+    {
+      "bytes": 8482,
+      "path": "scripts/nt1113_native.cpp",
+      "sha256": "13d2deff3a7ec9307d37568fcb008807409fcca17a42325ef953888c504512e1"
+    },
+    {
+      "bytes": 3127,
+      "path": "scripts/nt1113_model.py",
+      "sha256": "185d3f1e2896bd52b4ba987fa4c2a157eb65712c0438a9d5b18d4969fde340d3"
+    },
+    {
+      "bytes": 1053,
+      "path": "scripts/nt1113_readability.py",
+      "sha256": "c6f8be9701daae70f1fabf6a6c2acaab097df6e64d84ecc081c39b34497306fc"
+    }
+  ],
+  "lookahead": "Intersect domains at every occurrence having determined deck, including future positions beyond an unresolved glyph when all its remaining legal ranks have one parity. Iterate to fixed point; stop a body only at an unresolved action parity. Hall matching covers all unassigned glyphs, including unseen. Reject empty domain or matching deficit.",
+  "native": {
+    "bytes": 81208,
+    "path": "generated/nt1113/nametree",
+    "sha256": "0666da86d379e0410dd3dccc4e147baf5cdbfcda49b947042bafb6ff1dc333d4"
+  },
+  "probes": 2000,
+  "selector_table": {
+    "bytes": 119206296,
+    "path": "generated/nt1113/tables/selector27.bin",
+    "sha256": "5d1340fbcfc43f6406136809f4f3dd4edbe33a2b9d649a3ba95ffe1dfb55426a"
+  },
+  "status": "CONTROLLED_BEFORE_PILOT",
+  "threads": 1,
+  "workers": 1
+}

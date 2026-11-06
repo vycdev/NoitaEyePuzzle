@@ -33,3 +33,18 @@ def beam(m,packet,width,label,language=True,supplied=None,truth=None,topk=5,time
   p=literal_decrypt(m,packet,r['inverse_naming']);assert p==r['plaintext'],'INDEPENDENT_DECRYPT_DISAGREEMENT'
   assert encrypt(m,p,inverse(r['inverse_naming']))==packet,'INDEPENDENT_REENCRYPT_DISAGREEMENT'
  return result
+
+def tree(m,packet,label,cap=1000000,look=True,language=True,probes=0,seed=1,supplied=None,truth=None,topk=5,allnames=False,timeout=600):
+ inp=G/f'inputs/{label}.txt';out=G/f'outputs/{label}.json'
+ with inp.open('w')as f:
+  f.write(' '.join(map(str,[m['n'],m['A'],len(packet),cap,int(look),int(language),topk,int(allnames),probes,seed,int(supplied is not None),int(truth is not None)]))+'\n')
+  for u in m['actions']:f.write(' '.join(map(str,u))+'\n')
+  for row in packet:f.write(str(len(row))+' '+' '.join(map(str,row))+'\n')
+  for inv in [supplied,truth]:
+   if inv is not None:f.write(' '.join(map(str,inv))+'\n')
+ subprocess.run([str(G/'nametree'),str(inp),str(out),str(G/'tables/selector27.bin')],check=True,timeout=timeout)
+ result=read(out);result.update(output=pin(out),input=pin(inp))
+ for r in result['top']:
+  assert literal_decrypt(m,packet,r['inverse_naming'])==r['plaintext']
+  assert encrypt(m,r['plaintext'],inverse(r['inverse_naming']))==packet
+ return result
