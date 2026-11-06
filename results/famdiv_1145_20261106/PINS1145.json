@@ -1,0 +1,121 @@
+{
+  "Eye_imports": 0,
+  "files": [
+    {
+      "bytes": 6334,
+      "path": "scripts/m96_1141_models.py",
+      "sha256": "34d4838477bc4365d44628583662ddfe7efd35f984098dd7e7d6ae75dc3327fb"
+    },
+    {
+      "bytes": 4760,
+      "path": "scripts/m96_1141_countgate.py",
+      "sha256": "b4a409dd941aea91a08a1c7cf8b3069a0dcc2a736f69f76869028b09ad21bb03"
+    },
+    {
+      "bytes": 6404,
+      "path": "scripts/m96_1141_source.py",
+      "sha256": "7f6d5bbf193f276947934127b14dd9bdcf02673d71fb51b2c854d2ba243592b0"
+    },
+    {
+      "bytes": 5457,
+      "path": "scripts/m96_1141_metrics.cpp",
+      "sha256": "696c83bd444c97d453d47bd80a20ac1bb9cd47aa57418d3b94f2f381641e56e2"
+    },
+    {
+      "bytes": 12397,
+      "path": "scripts/cy1135_grammar.py",
+      "sha256": "7e57f811acba03ec32bde2bc55e1ee127954c355c6c32643bec016b2ee4ac1da"
+    },
+    {
+      "bytes": 6596,
+      "path": "scripts/m93_1126_models.py",
+      "sha256": "2186dd9b87ffdce2c53bd8eae7774b7e4ec283d5dc2813cb25382faaabe9368c"
+    },
+    {
+      "bytes": 6069,
+      "path": "scripts/cx1142_models.py",
+      "sha256": "d852c5038029bbc35cef05df2112803253146e391c61052581bdbfa8d7a62705"
+    },
+    {
+      "bytes": 2037,
+      "path": "scripts/cx1142_engine.py",
+      "sha256": "9fd0e812695d1db6451f9fcfc14e9a6d03271ee0b4fd6729d078ac956b62e6e2"
+    },
+    {
+      "bytes": 2718,
+      "path": "scripts/cy1135_measure.py",
+      "sha256": "9344d10d36b4e5fe794c0d620c6ec3b5b6f77854dc03e70c1b867446460f67bb"
+    },
+    {
+      "bytes": 3219,
+      "path": "scripts/m86_1084_nulls.py",
+      "sha256": "cd3fa5cb7ce350dd3a94ab058f8c28f8cc2afa3a0b9f2bcea17dbc5edd78aa58"
+    },
+    {
+      "bytes": 4550,
+      "path": "scripts/m74g_1014_v3.py",
+      "sha256": "04cc3e5a984e9a794178cfe67ced0d935f789912bf209a266d413e88de7b9696"
+    },
+    {
+      "bytes": 2027,
+      "path": "results/redcount_1140_20261106/ADMISSION_BRIEF1140.json",
+      "sha256": "28e3a1ffb9d80b330892a2d61cd5473ed9224fd3b972ffbbf6d8dd407d42fbff"
+    },
+    {
+      "bytes": 4502,
+      "path": "results/chainkey_1144_20261106/OPENINGTREE1144.json",
+      "sha256": "4d29d8e56c1af8c404b167c62739629d35a00692eb7875907f99ac400f241a4c"
+    },
+    {
+      "bytes": 6797,
+      "path": "scripts/ud1100_screen.py",
+      "sha256": "948175280e9c09dbed9a8c74480e394ee00eec53cace17c408f015d90eabcc60"
+    },
+    {
+      "bytes": 3288,
+      "path": "scripts/ct1085_stage1.py",
+      "sha256": "381507d83284c1d00c5e927c2f729a2a180de4f1717b024d118548884cd0e3e9"
+    },
+    {
+      "bytes": 12215,
+      "path": "notes/REDCOUNT_20261106.md",
+      "sha256": "3e433d868a67b1d5dd0a90bd5174b324770ae54ad02407c0f0ae477e05ec0d1e"
+    },
+    {
+      "bytes": 15351,
+      "path": "notes/MARATHON96_20261106.md",
+      "sha256": "c192b5cca5316464a49379ff7a512b78ac345464ac8d4a95aeae98436575586e"
+    },
+    {
+      "bytes": 17056,
+      "path": "notes/CHAINKEY_20261106.md",
+      "sha256": "306e8b633fecbd1d0b514bbe3011e120c99f2dc3fb8b7ac4b51577efe3be94f8"
+    },
+    {
+      "bytes": 674,
+      "path": "results/c1k1_eye_run_20261102/INPUT_RECEIPT.json",
+      "sha256": "ae41d97d80ff81f3038f914cf2a4b94fb8c9cfd2591ba1e0dbcbb4a361c09a83"
+    }
+  ],
+  "hard_awake_seconds": 12600,
+  "owned": [
+    "scripts/fd1145_*",
+    "generated/fd1145/",
+    "results/famdiv_1145_20261106/",
+    "notes/FAMDIV_20261106.md",
+    "notes/pending/step1145_IDEAS_ROWS.md"
+  ],
+  "owner_rule": "# Owner decision: recovery gate amended to 98% plus proven equivalence (October 27, 2026)\n\nAfter notes/RING_PLAINTEXT_IDENTIFIABILITY_20261027.md showed that ring-type near-class ciphers\nadmit thousands of ciphertext-equivalent plaintexts differing in 1-17 of 1,027 characters (so exact\nplaintext is unrecoverable in principle), the owner, asked directly by the orchestrator (Claude),\nchose \"98% + provably equivalent\". This replaces the exact-plaintext gate below. A fitted\nunknown-key recovery method passes when, in at least 3 of 4 fresh planted cases within a frozen\nbudget: at least 98% of plaintext characters are recovered correctly; every remaining difference\nfrom the planted text is certified to lie in the model's ciphertext-equivalence class (the\nalternative re-encrypts to exactly the same ciphertext under a legal key); the recovered key\nre-encrypts every message exactly; and matched null controls produce no readable text. Freeze the\nmodel, framing, solver, budget, inputs, nulls and success rule before generating the planted cases;\nseal outputs before revealing answers. Passing authorizes one actual-input run on the eyes under\nthe same frozen settings. Models whose plaintext is unique still need exact recovery to count the\nequivalence class as trivial. All other rules, including the standing owner authorization, apply.\n\n",
+  "owner_rule_sha256": "3057ecfdfd2ef54a85611f1ff2595ef0d7c22d7540e40ec2be8d1c5d196d7984",
+  "packet_metadata_sha256": "92163ee334b3dc0d2becc9c2cf2c6b6261235b475ce31744ffa7c3132d64d94f",
+  "stage_deadlines": [
+    900,
+    3000,
+    6300,
+    9000,
+    10200,
+    11700,
+    12600
+  ],
+  "start_utc": "2026-11-06T21:00:37+00:00"
+}
