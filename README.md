@@ -1,11 +1,11 @@
 # Noita Eye Messages
 
-**Step 1152: counting audit complete; synthetic decoder pilot pending.**
+**Step 1152: no readable Eye text. The frozen structured A4 model is exactly UNSAT.**
 
-Free-naming A4 passes the counting window (E49 = 10^103.561; Eclasses1027 = 10^-373.424). A fixed-frame eight-swap endpoint submodel is PAD_LIKE (10^232.616 surviving classes). The new BLOCK3 naming route passes both existential pattern screens and is frozen for a fresh pilot. No Eye file has been read or hashed in this run.
+Counting separates small keyword models from the larger swap models. Free-naming A4 and CL pass; in a declared fixed-frame endpoint menu, TC4 passes and TC6 fails. The A4/BLOCK3 decoder recovered 1,027/1,027 characters in all four pilot and all four fresh gate packets, with all eight matched nulls UNSAT. Its one authorized Eye run returned no witness in 0.400 seconds; four Eye-parent nulls were also UNSAT. Random controls returned iid 0 SAT / 63 UNSAT / 1 UNKNOWN and opening-conditioned 0 / 64 / 0.
 
-The completed steps 1147 and 1148 are folded into the ledger and map; their scoped exclusions and capped searches retain their original limits.
+This excludes only the frozen numeric BLOCK3 naming with A4, while broader A4, CL and TC families remain open. The report separates 20 exact submodel counts, four conservative bounds, and unfinished full-sampler/alias work under the 45-minute restart allowance. Steps 1147 and 1148 are folded into the ledger and map.
 
-[Current report](notes/K0COUNT_20261106.md) · [Counts](results/k0count_1152_20261106/COUNT1152.json) · [Ledger](notes/IDEAS.md) · [Research map](research-map.html)
+[Report and full counting table](notes/K0COUNT_20261106.md) · [Eye verdict](results/k0count_1152_20261106/EYE_VERDICT1152.json) · [Ledger](notes/IDEAS.md) · [Research map](research-map.html)
 
-NEXT: Run the frozen structured-naming A4 pilot before any recovery gate.
+NEXT: Test supplied-plaintext TC4 action recovery with the fixed frame and readers supplied.

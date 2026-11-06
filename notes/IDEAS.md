@@ -1,11 +1,11 @@
 <!-- BEGIN_DAILY_STEP1152 -->
 ## Daily summary — November 6, 2026, step 1152
 
-We counted several letter-dependent puzzle models and built an exact search with restricted glyph names.
-The small keyword models pass the counting test, while a much larger eight-swap model does not.
-Exhaustive small examples checked the counting method and search, including two deliberately impossible puzzles.
-Fresh artificial-message testing is next, and the real Eye messages remain unopened at this checkpoint.
-The completed bank and digit-block studies were folded into the shared record.
+We counted how many distinct puzzle rules remain in several versions of the leading family.
+The small keyword models and a four-swap version fit the counting window, while larger swap models do not.
+A new search recovered every character in all four practice packets and all four separate recovery-test packets.
+Its single frozen test of the real Eye messages found no legal text, and the random comparisons included one unfinished search.
+The next task is to test recovery of the four-swap model's unknown letter actions with the frame and reader positions supplied.
 <!-- END_DAILY_STEP1152 -->
 
 <!-- BEGIN_DAILY_STEP1149 -->
@@ -25783,3 +25783,22 @@ Three literal digit/block puzzle decoders were built and checked against exhaust
 Report: [FAMDIV2_20261106.md](FAMDIV2_20261106.md). Receipts: results/famdiv2_1148_20261106/. These are numeric-model exclusions, not wider-family, statistical-anomaly or plaintext claims.
 
 NEXT: Close all remaining canonical quinary Trifid periods under a fresh all-period freeze using inverse support.
+
+
+<!-- BEGIN_STEP1152 -->
+## Step1152 — Counting identifiability and structured-naming A4 recovery
+
+| Date / Tier1 / ID | Hypothesis, expected observation and test | Result and scope |
+|---|---|---|
+|2026-11-06 / Tier1 /1152-COUNT|Apply unchanged COUNTGATE1141 arithmetic to declared exact named-map spaces, including four restricted naming subgroups.|20exact submodels;12IDENTIFIABLE,7PAD_LIKE,1DIES_ON_ANY_TEXT. FreeA4 E49=10^103.561/Eclasses1027=10^-373.424; CLall=10^106.424/10^-370.561. Count clearance does not prove unique plaintext. [Report](K0COUNT_20261106.md).|
+|2026-11-06 / Tier1 /1152-TC|Find a counting-admitted nested swap endpoint model, with exact endpoint and alias counts.|Fixedframe,T0identity: TC4paid1510.002bits/E1027=10^-46.327; TC6failsat10^97.059; TC8failsat10^232.616. Largest in declared2/4/6/8menu only, not a global family maximum or PRNGimage count.|
+|2026-11-06 / Tier1 /1152-SCREEN|Demand noncommuting context-induced copy maps and before49cross-body adjacent-clock recurrence.|All exact declared members except commutingG1/K1 pass existential capability screens. B2/H3/L1/T1 also pass with certified counting upper bounds; full exact aliases unfinished. No complete observed-mask/source-distribution replication claimed.|
+|2026-11-06 / Tier1 /1152-CONTROL|Exact SAT naming master and chronological puzzle search agree with enumeration and reject proved faults.|6reduced complete solver-key sets;50328historical action rows/4177224cells;48endpoint radius packets/46230permutations;2solverfaults and2endpointfaults; disabled-mechanism mutants supply positive contrasts. All final controls PASS.|
+|2026-11-06 / Tier1 /1152-PILOT|Unknown A4word and BLOCK3naming should recover fresh planted source and reject matched strict nulls.|FULL_POWERED:4/4exact,each1027/1027;4/4nullsUNSAT. Paid80.303763bits,E49=1.887292,Eclasses1027=10^-476.709. No scorer or supplied keyword/naming.|
+|2026-11-06 / Tier1 /1152-GATE|A separate frozen cohort must pass the unchanged owner98%plusprovenequivalence rule.|PASS:4/4exact,each1027/1027;4/4strictnullsUNSAT;all8gate outputs sealed before grading; physical re-encryption exact. Procedural single-executor sealing, not OS-enforced blinding.|
+|2026-11-06 / Tier1 /1152-EYE|One frozen actual-input decode over729A4words and6^27*2numericBLOCK3namings, plus fixed random/null calibration.|NOTHING / scoped UNSAT:7611nodes,0.400364s,0witnesses/readable texts. Eyeparentnulls4/4UNSAT. iidSAT/UNSAT/UNKNOWN=0/63/1of64; conditioned=0/64/0of64. No second Eye call, broad family exclusion or Eye-specific anomaly claim.|
+|2026-11-06 / Tier1 /1152-REPLAY|Source/key seeds, exact physical replay and a fresh owned-directory reconstruction preserve selected results.|PASS:8216source chars,16432physical replay chars,12strictnull audits,128random input seeds; reconstruction8identicalinputs/8identicalselectedtexts and8UNSATnulls. Reused cases earn no new gate credit.|
+|2026-11-06 / Tier1 /1152-LIMIT|Close out within the45minute restart allowance while preserving exact scopes.|I_ARC/fullhistoricalsamplerimages and exactshort-rulealiases NOT_COMPLETED in this restart;4short-rule certified E1027upper bounds instead. No firstplantWALL so no longjobdraft/cribfallback; Qslice optimistic target15independentknowncells/70namingbits is not a certified copied-opening crib. No family weights/Tier2/SIGNAL change.|
+
+NEXT: Test supplied-plaintext recovery of TC4's unknown per-letter actions on fresh synthetic packets with its fixed frame and readers supplied.
+<!-- END_STEP1152 -->
