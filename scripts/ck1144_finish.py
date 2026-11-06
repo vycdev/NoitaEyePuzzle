@@ -2,17 +2,18 @@
 from ck1144_common import *
 
 def readable_prose(text):
- replacements={'Python3':'Python 3','Tier2':'Tier 2','m69queue':'`m69_queue_1082`','paidbits':'paid bits','namingbits':'naming bits','mechanicalbits':'mechanical bits','keymenu':'key menu','flatness':'flatness','allnullschangeinsidetheirtestedhorizons':'all nulls change inside their tested horizons','andbody':'and body','full1027cell':'full 1027 cell','generated/ck1144and':'`generated/ck1144/` and','No no-double':'No no-double','all83keyclasses':'all 83 key classes','all-textalias':'all-text alias','all-textaffine':'all-text affine','a3emission core':'a core of three emissions','previous-last-glyph dependencies':'carry-source glyph dependencies','all4same-key/source':'all 4 packets with the same key and source','all23pairs':'all 23 pairs'}
+ replacements={'andu':'and u','Python3':'Python 3','Tier2':'Tier 2','Tier1':'Tier 1','m69queue':'`m69_queue_1082`','paidbits':'paid bits','namingbits':'naming bits','mechanicalbits':'mechanical bits','keymenu':'key menu','allnullschangeinsidetheirtestedhorizons':'all nulls change inside their tested horizons','andbody':'and body','generated/ck1144and':'`generated/ck1144/` and','a3emission core':'a core of three emissions','previous-last-glyph dependencies':'carry-source glyph dependencies','Originalc0':'Original c0','originalc1':'original c1','originalc0':'original c0','settingK0':'setting K0','RXmultipliers':'RX multipliers','RXfirst-source':'RX first-source','RXpairs':'RX pairs','RXcarry-family':'RX carry-family','Fwith':'F with','all four reset packets encrypted with the same keys and sources':'all four reset packets encrypted with the same keys and sources'}
  for a,b in replacements.items():text=text.replace(a,b)
  lines=[]
+ protected=r'(`[^`]*`|\[[^]]*\]\([^)]*\)|\b[0-9a-f]{64}\b|\d{4}-\d{2}-\d{2}T[\d:.+Z-]+|\b\d+(?:\.\d+)?[eE][+-]\d+\b|\b[A-Z][A-Z0-9_]*\b|\b[caktuv]\d+\b)'
  for line in text.splitlines():
-  parts=re.split(r'(`[^`]*`|\[[^]]*\]\([^)]*\)|\d{4}-\d{2}-\d{2}T[\d:.+Z-]+|\b[A-Z][A-Z0-9_]*\b)',line)
+  parts=re.split(protected,line)
   for i in range(0,len(parts),2):
    q=parts[i]
-   q=re.sub(r'\b([a-z]{2,})(\d)',lambda m:m[0] if m[1] in ['log','ck'] else m[1]+' '+m[2],q)
    q=re.sub(r'(\d)([a-zA-Z])',r'\1 \2',q)
+   q=re.sub(r'\b([A-Za-z]+)(\d)',lambda m:m[0] if m[1] in ['log','ck'] or m[1].isupper() else m[1]+' '+m[2],q)
    q=re.sub(r',(?=\w)',', ',q)
-   q=q.replace('andbody','and body').replace('no-doublebehavior','no-double behavior')
+   q=q.replace('andbody','and body').replace('83 ary','83-symbol').replace('c 0','c0').replace('c 1','c1')
    parts[i]=q
   lines.append(''.join(parts))
  return '\n'.join(lines)+'\n'
@@ -93,7 +94,7 @@ At most6admitted pairs were allowed; exactly1qualified, with no outcome refill. 
 
 Pilot correct characters are **1008,1007,1027,1027 of1027: 4/4pass**. Both planted and selected legal keys independently re-encrypt every character; every residual therefore belongs to the exact model ciphertext-equivalence class. Four strict nulls are complete EMPTY; their shortest flattened deaths are195,194,240and159. H*=240is the frozen exclusion fallback and allnullschangeinsidetheirtestedhorizons. [Power](../results/chainkey_1144_20261106/POWER1144.json).
 
-The ciphertext-only reset arm separates **4/4paired cases**: all4chain packets are SAT under chain and UNSAT under reset; all4same-key/source reset packets are SAT under reset and UNSAT under chain. This is a result for these four packets, not universal model identifiability.
+The ciphertext-only reset arm separates **4/4paired cases**: all4chain packets are SAT under chain and UNSAT under reset; all four reset packets encrypted with the same keys and sources are SAT under reset and UNSAT under chain. This is a result for these four packets, not universal model identifiability.
 
 Separate owner plants1144400000–3 recover **1027,1004,1027,1027characters**: **3/4pass**, with the1004case correctly failed. Strict nulls1144450000–3are4/4EMPTY. Unique plaintexts require exact recovery; all successful residuals pass literal equivalence. The unchanged98%-plus-proven-equivalence gate therefore authorizes one full Eye run. [Owner gate](../results/chainkey_1144_20261106/OWNER_GATE1144.json). All inputs and outputs were separately sealed and pushed before answer grading; this is procedural single-executor separation, not OS secrecy or independent-human blinding.
 
@@ -116,5 +117,6 @@ NEXT: {next_task}
  (ROOT/'notes/CHAINKEY_20261106.md').write_text(readable_prose(note))
  rows=[pin(p) for p in sorted(G.rglob('*')) if p.is_file()]
  write(R/'GENERATED_MANIFEST1144.json',dict(status='COMPLETE',root=str(G.relative_to(ROOT)),files=rows,count=len(rows),bytes=sum(r['bytes'] for r in rows),dependencies=dict(python=sys.version,numpy='installed venv; A27v3 table hash pinned',z3='installed venv; single solver thread',ortools='installed venv; one worker for any CP fallback',compiler='clang++ -O3 -std=c++17 -dynamiclib',numerical_workers=1,threads=1),source_seeds=read(R/'RESERVATIONS1144.json')['seeds'],commands=['/Users/vycdev/eyeloop/venv/bin/python -B scripts/ck1144_stage0.py','/Users/vycdev/eyeloop/venv/bin/python -B scripts/ck1144_stage1.py freeze','/Users/vycdev/eyeloop/venv/bin/python -B scripts/ck1144_stage1.py prove','/Users/vycdev/eyeloop/venv/bin/python -B scripts/ck1144_controls.py','/Users/vycdev/eyeloop/venv/bin/python -B scripts/ck1144_sources.py fetch','/Users/vycdev/eyeloop/venv/bin/python -B scripts/ck1144_sources.py development','/Users/vycdev/eyeloop/venv/bin/python -B scripts/ck1144_count.py','/Users/vycdev/eyeloop/venv/bin/python -B scripts/ck1144_admission.py','/Users/vycdev/eyeloop/venv/bin/python -B scripts/ck1144_campaign.py protocol','/Users/vycdev/eyeloop/venv/bin/python -B scripts/ck1144_campaign.py generate pilot','/Users/vycdev/eyeloop/venv/bin/python -B scripts/ck1144_campaign.py run pilot','/Users/vycdev/eyeloop/venv/bin/python -B scripts/ck1144_campaign.py grade pilot','/Users/vycdev/eyeloop/venv/bin/python -B scripts/ck1144_campaign.py generate gate','/Users/vycdev/eyeloop/venv/bin/python -B scripts/ck1144_campaign.py run gate','/Users/vycdev/eyeloop/venv/bin/python -B scripts/ck1144_campaign.py grade gate','/Users/vycdev/eyeloop/venv/bin/python -B scripts/ck1144_eye.py freeze','/Users/vycdev/eyeloop/venv/bin/python -B scripts/ck1144_eye.py import_once','/Users/vycdev/eyeloop/venv/bin/python -B scripts/ck1144_eye.py run','/Users/vycdev/eyeloop/venv/bin/python -B scripts/ck1144_eye.py grade','/Users/vycdev/eyeloop/venv/bin/python -B scripts/ck1144_replay.py','/Users/vycdev/eyeloop/venv/bin/python -B scripts/ck1144_solver_controls.py'],reproduction='Commands are the exact ordered original run in a fresh task checkout. Do not rerun import_once in the already-imported task. Replay uses retained cached parent, never original Eye source. Reservation inventory is pinned to its recorded clone commit snapshots; use those administrative Git blobs to reconstruct it, not current reservations. Public book URLs/hashes are fixed in SOURCES1144; training files are pinned in SOURCE_CONTRACT1144. No requirement to copy another lane ignored scientific bulk.'))
- clock('stage6_complete',generated_files=len(rows),generated_bytes=sum(r['bytes'] for r in rows));checkpoint('stage6 replay manifest final report and pending Tier1 handoff')
+ clock('stage6_complete',generated_files=len(rows),generated_bytes=sum(r['bytes'] for r in rows))
+ if '--render-only' not in sys.argv:checkpoint('stage6 replay manifest final report and pending Tier1 handoff')
 if __name__=='__main__':run()
