@@ -1,0 +1,17 @@
+{
+  "fault": "A menu pin check used Path subscripting instead of path joining and stopped with TypeError after all1109literal outputs and four source/null seeds had verified.",
+  "new": {
+    "bytes": 21932,
+    "path": "scripts/cn1134_close.py",
+    "sha256": "cad13435ef06ca986980b35eabf3f0a0efc6270dc77dc0dce585f7089f8954c9"
+  },
+  "old": {
+    "bytes": 21184,
+    "path": "scripts/cn1134_close.py",
+    "sha256": "d2521b0035dbdb41bd997015bd05a6c122c51a67ac4191eddcee6882424e0f26"
+  },
+  "regrading": false,
+  "repair": "Use ROOT / pinned path in verification checks.",
+  "scientific_values_changed": false,
+  "scope": "Verification adapter only, after pilot grade; consumer and frozen runtime unchanged."
+}
