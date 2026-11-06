@@ -1,0 +1,1871 @@
+{
+  "Eye_reads": 0,
+  "formula": "For fixed origin path O with k cells and d distinct origins, P(legal iid uniform glyphs)=(83)_d/83^k. For ciphertext of a different fixed path under random naming, probability is 0 or 1 according to equality-partition isomorphism, not that iid formula.",
+  "qualification": "The 83!*(27/83)^k expression is a first moment for uniform independent observations; shared paths and locked prefix nulls invalidate an independence claim. Crib removals test exact design/entry pairs.",
+  "rows": [
+    {
+      "binomial_p": 1.0,
+      "cells": 24,
+      "distinct_origins": 19,
+      "expected": 1.1147398322105745e-07,
+      "family": "EUCLID_SPLICE",
+      "measured_survivors": 0,
+      "rung": 24,
+      "trials": 4096,
+      "uniform_probability": 2.721532793482848e-11
+    },
+    {
+      "binomial_p": 1.0,
+      "cells": 52,
+      "distinct_origins": 9,
+      "expected": 7.885938210313747e-80,
+      "family": "EUCLID_SPLICE",
+      "measured_survivors": 0,
+      "rung": 52,
+      "trials": 4096,
+      "uniform_probability": 1.9252778833773797e-83
+    },
+    {
+      "binomial_p": 1.0,
+      "cells": 151,
+      "distinct_origins": 30,
+      "expected": 6.262509872443125e-232,
+      "family": "EUCLID_SPLICE",
+      "measured_survivors": 0,
+      "rung": 151,
+      "trials": 4096,
+      "uniform_probability": 1.5289330743269349e-235
+    },
+    {
+      "exact_predicted_survivors": 1,
+      "family": "EUCLID_SPLICE",
+      "law": "fixed decoy0 plaintext; uniform random bijection cannot change either equality partition",
+      "measured_survivors": 1,
+      "rung": 24,
+      "trials": 9360,
+      "true_entry_included": true
+    },
+    {
+      "exact_predicted_survivors": 5419,
+      "family": "EUCLID_SPLICE",
+      "law": "fixed decoy0 plaintext; uniform random bijection cannot change either equality partition",
+      "measured_survivors": 5419,
+      "rung": 52,
+      "trials": 9360,
+      "true_entry_included": true
+    },
+    {
+      "exact_predicted_survivors": 1,
+      "family": "EUCLID_SPLICE",
+      "law": "fixed decoy0 plaintext; uniform random bijection cannot change either equality partition",
+      "measured_survivors": 1,
+      "rung": 151,
+      "trials": 9360,
+      "true_entry_included": true
+    },
+    {
+      "binomial_p": 1.0,
+      "cells": 24,
+      "distinct_origins": 19,
+      "expected": 1.1147398322105745e-07,
+      "family": "BITONIC_ROUTE",
+      "measured_survivors": 0,
+      "rung": 24,
+      "trials": 4096,
+      "uniform_probability": 2.721532793482848e-11
+    },
+    {
+      "binomial_p": 1.0,
+      "cells": 52,
+      "distinct_origins": 8,
+      "expected": 1.0514584280418295e-81,
+      "family": "BITONIC_ROUTE",
+      "measured_survivors": 0,
+      "rung": 52,
+      "trials": 4096,
+      "uniform_probability": 2.567037177836498e-85
+    },
+    {
+      "binomial_p": 1.0,
+      "cells": 151,
+      "distinct_origins": 32,
+      "expected": 1.725947720845335e-228,
+      "family": "BITONIC_ROUTE",
+      "measured_survivors": 0,
+      "rung": 151,
+      "trials": 4096,
+      "uniform_probability": 4.213739552845056e-232
+    },
+    {
+      "exact_predicted_survivors": 235,
+      "family": "BITONIC_ROUTE",
+      "law": "fixed decoy0 plaintext; uniform random bijection cannot change either equality partition",
+      "measured_survivors": 235,
+      "rung": 24,
+      "trials": 9360,
+      "true_entry_included": true
+    },
+    {
+      "exact_predicted_survivors": 6594,
+      "family": "BITONIC_ROUTE",
+      "law": "fixed decoy0 plaintext; uniform random bijection cannot change either equality partition",
+      "measured_survivors": 6594,
+      "rung": 52,
+      "trials": 9360,
+      "true_entry_included": true
+    },
+    {
+      "exact_predicted_survivors": 1,
+      "family": "BITONIC_ROUTE",
+      "law": "fixed decoy0 plaintext; uniform random bijection cannot change either equality partition",
+      "measured_survivors": 1,
+      "rung": 151,
+      "trials": 9360,
+      "true_entry_included": true
+    },
+    {
+      "binomial_p": 0.4253688035744423,
+      "cells": 24,
+      "distinct_origins": 23,
+      "expected": 1.699869445513517,
+      "family": "TREE_ZIPPER",
+      "measured_survivors": 0,
+      "rung": 24,
+      "trials": 4096,
+      "uniform_probability": 0.0004150071888460735
+    },
+    {
+      "binomial_p": 1.0,
+      "cells": 52,
+      "distinct_origins": 9,
+      "expected": 7.885938210313747e-80,
+      "family": "TREE_ZIPPER",
+      "measured_survivors": 0,
+      "rung": 52,
+      "trials": 4096,
+      "uniform_probability": 1.9252778833773797e-83
+    },
+    {
+      "binomial_p": 1.0,
+      "cells": 151,
+      "distinct_origins": 36,
+      "expected": 1.035154405054142e-221,
+      "family": "TREE_ZIPPER",
+      "measured_survivors": 0,
+      "rung": 151,
+      "trials": 4096,
+      "uniform_probability": 2.5272324342142137e-225
+    },
+    {
+      "exact_predicted_survivors": 1,
+      "family": "TREE_ZIPPER",
+      "law": "fixed decoy0 plaintext; uniform random bijection cannot change either equality partition",
+      "measured_survivors": 1,
+      "rung": 24,
+      "trials": 9360,
+      "true_entry_included": true
+    },
+    {
+      "exact_predicted_survivors": 6594,
+      "family": "TREE_ZIPPER",
+      "law": "fixed decoy0 plaintext; uniform random bijection cannot change either equality partition",
+      "measured_survivors": 6594,
+      "rung": 52,
+      "trials": 9360,
+      "true_entry_included": true
+    },
+    {
+      "exact_predicted_survivors": 1,
+      "family": "TREE_ZIPPER",
+      "law": "fixed decoy0 plaintext; uniform random bijection cannot change either equality partition",
+      "measured_survivors": 1,
+      "rung": 151,
+      "trials": 9360,
+      "true_entry_included": true
+    },
+    {
+      "binomial_p": 1.0,
+      "cells": 24,
+      "distinct_origins": 19,
+      "expected": 1.1147398322105745e-07,
+      "family": "CHIP_AVALANCHE",
+      "measured_survivors": 0,
+      "rung": 24,
+      "trials": 4096,
+      "uniform_probability": 2.721532793482848e-11
+    },
+    {
+      "binomial_p": 1.0,
+      "cells": 52,
+      "distinct_origins": 8,
+      "expected": 1.0514584280418295e-81,
+      "family": "CHIP_AVALANCHE",
+      "measured_survivors": 0,
+      "rung": 52,
+      "trials": 4096,
+      "uniform_probability": 2.567037177836498e-85
+    },
+    {
+      "binomial_p": 1.0,
+      "cells": 151,
+      "distinct_origins": 29,
+      "expected": 1.1597240504524367e-233,
+      "family": "CHIP_AVALANCHE",
+      "measured_survivors": 0,
+      "rung": 151,
+      "trials": 4096,
+      "uniform_probability": 2.831357545049894e-237
+    },
+    {
+      "exact_predicted_survivors": 1,
+      "family": "CHIP_AVALANCHE",
+      "law": "fixed decoy0 plaintext; uniform random bijection cannot change either equality partition",
+      "measured_survivors": 1,
+      "rung": 24,
+      "trials": 9360,
+      "true_entry_included": true
+    },
+    {
+      "exact_predicted_survivors": 6119,
+      "family": "CHIP_AVALANCHE",
+      "law": "fixed decoy0 plaintext; uniform random bijection cannot change either equality partition",
+      "measured_survivors": 6119,
+      "rung": 52,
+      "trials": 9360,
+      "true_entry_included": true
+    },
+    {
+      "exact_predicted_survivors": 1,
+      "family": "CHIP_AVALANCHE",
+      "law": "fixed decoy0 plaintext; uniform random bijection cannot change either equality partition",
+      "measured_survivors": 1,
+      "rung": 151,
+      "trials": 9360,
+      "true_entry_included": true
+    },
+    {
+      "binomial_p": 1.0,
+      "cells": 24,
+      "distinct_origins": 21,
+      "expected": 0.00044946310034730424,
+      "family": "INTERVAL_BRAID",
+      "measured_survivors": 0,
+      "rung": 24,
+      "trials": 4096,
+      "uniform_probability": 1.0973220223322857e-07
+    },
+    {
+      "binomial_p": 1.0,
+      "cells": 52,
+      "distinct_origins": 9,
+      "expected": 7.885938210313747e-80,
+      "family": "INTERVAL_BRAID",
+      "measured_survivors": 0,
+      "rung": 52,
+      "trials": 4096,
+      "uniform_probability": 1.9252778833773797e-83
+    },
+    {
+      "binomial_p": 1.0,
+      "cells": 151,
+      "distinct_origins": 33,
+      "expected": 8.802333376311211e-227,
+      "family": "INTERVAL_BRAID",
+      "measured_survivors": 0,
+      "rung": 151,
+      "trials": 4096,
+      "uniform_probability": 2.1490071719509792e-230
+    },
+    {
+      "exact_predicted_survivors": 1,
+      "family": "INTERVAL_BRAID",
+      "law": "fixed decoy0 plaintext; uniform random bijection cannot change either equality partition",
+      "measured_survivors": 1,
+      "rung": 24,
+      "trials": 9360,
+      "true_entry_included": true
+    },
+    {
+      "exact_predicted_survivors": 6482,
+      "family": "INTERVAL_BRAID",
+      "law": "fixed decoy0 plaintext; uniform random bijection cannot change either equality partition",
+      "measured_survivors": 6482,
+      "rung": 52,
+      "trials": 9360,
+      "true_entry_included": true
+    },
+    {
+      "exact_predicted_survivors": 1,
+      "family": "INTERVAL_BRAID",
+      "law": "fixed decoy0 plaintext; uniform random bijection cannot change either equality partition",
+      "measured_survivors": 1,
+      "rung": 151,
+      "trials": 9360,
+      "true_entry_included": true
+    },
+    {
+      "binomial_p": 1.0,
+      "cells": 24,
+      "distinct_origins": 20,
+      "expected": 7.134334926147656e-06,
+      "family": "STABLE_EXTRACT",
+      "measured_survivors": 0,
+      "rung": 24,
+      "trials": 4096,
+      "uniform_probability": 1.7417809878290176e-09
+    },
+    {
+      "binomial_p": 1.0,
+      "cells": 52,
+      "distinct_origins": 9,
+      "expected": 7.885938210313747e-80,
+      "family": "STABLE_EXTRACT",
+      "measured_survivors": 0,
+      "rung": 52,
+      "trials": 4096,
+      "uniform_probability": 1.9252778833773797e-83
+    },
+    {
+      "binomial_p": 1.0,
+      "cells": 151,
+      "distinct_origins": 31,
+      "expected": 3.319130232394982e-230,
+      "family": "STABLE_EXTRACT",
+      "measured_survivors": 0,
+      "rung": 151,
+      "trials": 4096,
+      "uniform_probability": 8.103345293933062e-234
+    },
+    {
+      "exact_predicted_survivors": 2,
+      "family": "STABLE_EXTRACT",
+      "law": "fixed decoy0 plaintext; uniform random bijection cannot change either equality partition",
+      "measured_survivors": 2,
+      "rung": 24,
+      "trials": 9360,
+      "true_entry_included": true
+    },
+    {
+      "exact_predicted_survivors": 6620,
+      "family": "STABLE_EXTRACT",
+      "law": "fixed decoy0 plaintext; uniform random bijection cannot change either equality partition",
+      "measured_survivors": 6620,
+      "rung": 52,
+      "trials": 9360,
+      "true_entry_included": true
+    },
+    {
+      "exact_predicted_survivors": 1,
+      "family": "STABLE_EXTRACT",
+      "law": "fixed decoy0 plaintext; uniform random bijection cannot change either equality partition",
+      "measured_survivors": 1,
+      "rung": 151,
+      "trials": 9360,
+      "true_entry_included": true
+    },
+    {
+      "binomial_p": 1.0,
+      "cells": 24,
+      "distinct_origins": 20,
+      "expected": 7.134334926147656e-06,
+      "family": "PALINDROMIC_DUPLEX",
+      "measured_survivors": 0,
+      "rung": 24,
+      "trials": 4096,
+      "uniform_probability": 1.7417809878290176e-09
+    },
+    {
+      "binomial_p": 1.0,
+      "cells": 52,
+      "distinct_origins": 9,
+      "expected": 7.885938210313747e-80,
+      "family": "PALINDROMIC_DUPLEX",
+      "measured_survivors": 0,
+      "rung": 52,
+      "trials": 4096,
+      "uniform_probability": 1.9252778833773797e-83
+    },
+    {
+      "binomial_p": 1.0,
+      "cells": 151,
+      "distinct_origins": 33,
+      "expected": 8.802333376311211e-227,
+      "family": "PALINDROMIC_DUPLEX",
+      "measured_survivors": 0,
+      "rung": 151,
+      "trials": 4096,
+      "uniform_probability": 2.1490071719509792e-230
+    },
+    {
+      "exact_predicted_survivors": 9,
+      "family": "PALINDROMIC_DUPLEX",
+      "law": "fixed decoy0 plaintext; uniform random bijection cannot change either equality partition",
+      "measured_survivors": 9,
+      "rung": 24,
+      "trials": 9360,
+      "true_entry_included": true
+    },
+    {
+      "exact_predicted_survivors": 6434,
+      "family": "PALINDROMIC_DUPLEX",
+      "law": "fixed decoy0 plaintext; uniform random bijection cannot change either equality partition",
+      "measured_survivors": 6434,
+      "rung": 52,
+      "trials": 9360,
+      "true_entry_included": true
+    },
+    {
+      "exact_predicted_survivors": 1,
+      "family": "PALINDROMIC_DUPLEX",
+      "law": "fixed decoy0 plaintext; uniform random bijection cannot change either equality partition",
+      "measured_survivors": 1,
+      "rung": 151,
+      "trials": 9360,
+      "true_entry_included": true
+    },
+    {
+      "binomial_p": 1.0,
+      "cells": 24,
+      "distinct_origins": 21,
+      "expected": 0.00044946310034730424,
+      "family": "MATCH_EJECT",
+      "measured_survivors": 0,
+      "rung": 24,
+      "trials": 4096,
+      "uniform_probability": 1.0973220223322857e-07
+    },
+    {
+      "binomial_p": 1.0,
+      "cells": 52,
+      "distinct_origins": 9,
+      "expected": 7.885938210313747e-80,
+      "family": "MATCH_EJECT",
+      "measured_survivors": 0,
+      "rung": 52,
+      "trials": 4096,
+      "uniform_probability": 1.9252778833773797e-83
+    },
+    {
+      "binomial_p": 1.0,
+      "cells": 151,
+      "distinct_origins": 37,
+      "expected": 4.865225703754626e-220,
+      "family": "MATCH_EJECT",
+      "measured_survivors": 0,
+      "rung": 151,
+      "trials": 4096,
+      "uniform_probability": 1.1877992440807193e-223
+    },
+    {
+      "exact_predicted_survivors": 1,
+      "family": "MATCH_EJECT",
+      "law": "fixed decoy0 plaintext; uniform random bijection cannot change either equality partition",
+      "measured_survivors": 1,
+      "rung": 24,
+      "trials": 9360,
+      "true_entry_included": true
+    },
+    {
+      "exact_predicted_survivors": 46,
+      "family": "MATCH_EJECT",
+      "law": "fixed decoy0 plaintext; uniform random bijection cannot change either equality partition",
+      "measured_survivors": 46,
+      "rung": 52,
+      "trials": 9360,
+      "true_entry_included": true
+    },
+    {
+      "exact_predicted_survivors": 1,
+      "family": "MATCH_EJECT",
+      "law": "fixed decoy0 plaintext; uniform random bijection cannot change either equality partition",
+      "measured_survivors": 1,
+      "rung": 151,
+      "trials": 9360,
+      "true_entry_included": true
+    },
+    {
+      "binomial_p": 1.0,
+      "cells": 24,
+      "distinct_origins": 20,
+      "expected": 7.134334926147656e-06,
+      "family": "TRIPLE_RACK",
+      "measured_survivors": 0,
+      "rung": 24,
+      "trials": 4096,
+      "uniform_probability": 1.7417809878290176e-09
+    },
+    {
+      "binomial_p": 1.0,
+      "cells": 52,
+      "distinct_origins": 9,
+      "expected": 7.885938210313747e-80,
+      "family": "TRIPLE_RACK",
+      "measured_survivors": 0,
+      "rung": 52,
+      "trials": 4096,
+      "uniform_probability": 1.9252778833773797e-83
+    },
+    {
+      "binomial_p": 1.0,
+      "cells": 151,
+      "distinct_origins": 33,
+      "expected": 8.802333376311211e-227,
+      "family": "TRIPLE_RACK",
+      "measured_survivors": 0,
+      "rung": 151,
+      "trials": 4096,
+      "uniform_probability": 2.1490071719509792e-230
+    },
+    {
+      "exact_predicted_survivors": 1,
+      "family": "TRIPLE_RACK",
+      "law": "fixed decoy0 plaintext; uniform random bijection cannot change either equality partition",
+      "measured_survivors": 1,
+      "rung": 24,
+      "trials": 9360,
+      "true_entry_included": true
+    },
+    {
+      "exact_predicted_survivors": 6719,
+      "family": "TRIPLE_RACK",
+      "law": "fixed decoy0 plaintext; uniform random bijection cannot change either equality partition",
+      "measured_survivors": 6719,
+      "rung": 52,
+      "trials": 9360,
+      "true_entry_included": true
+    },
+    {
+      "exact_predicted_survivors": 1,
+      "family": "TRIPLE_RACK",
+      "law": "fixed decoy0 plaintext; uniform random bijection cannot change either equality partition",
+      "measured_survivors": 1,
+      "rung": 151,
+      "trials": 9360,
+      "true_entry_included": true
+    },
+    {
+      "binomial_p": 1.0,
+      "cells": 24,
+      "distinct_origins": 17,
+      "expected": 2.598461147344024e-11,
+      "family": "READER_EXCHANGE",
+      "measured_survivors": 0,
+      "rung": 24,
+      "trials": 4096,
+      "uniform_probability": 6.343899285507871e-15
+    },
+    {
+      "binomial_p": 1.0,
+      "cells": 52,
+      "distinct_origins": 8,
+      "expected": 1.0514584280418295e-81,
+      "family": "READER_EXCHANGE",
+      "measured_survivors": 0,
+      "rung": 52,
+      "trials": 4096,
+      "uniform_probability": 2.567037177836498e-85
+    },
+    {
+      "binomial_p": 1.0,
+      "cells": 151,
+      "distinct_origins": 29,
+      "expected": 1.1597240504524367e-233,
+      "family": "READER_EXCHANGE",
+      "measured_survivors": 0,
+      "rung": 151,
+      "trials": 4096,
+      "uniform_probability": 2.831357545049894e-237
+    },
+    {
+      "exact_predicted_survivors": 1,
+      "family": "READER_EXCHANGE",
+      "law": "fixed decoy0 plaintext; uniform random bijection cannot change either equality partition",
+      "measured_survivors": 1,
+      "rung": 24,
+      "trials": 9360,
+      "true_entry_included": true
+    },
+    {
+      "exact_predicted_survivors": 4308,
+      "family": "READER_EXCHANGE",
+      "law": "fixed decoy0 plaintext; uniform random bijection cannot change either equality partition",
+      "measured_survivors": 4308,
+      "rung": 52,
+      "trials": 9360,
+      "true_entry_included": true
+    },
+    {
+      "exact_predicted_survivors": 1,
+      "family": "READER_EXCHANGE",
+      "law": "fixed decoy0 plaintext; uniform random bijection cannot change either equality partition",
+      "measured_survivors": 1,
+      "rung": 151,
+      "trials": 9360,
+      "true_entry_included": true
+    },
+    {
+      "binomial_p": 1.0,
+      "cells": 24,
+      "distinct_origins": 19,
+      "expected": 1.1147398322105745e-07,
+      "family": "RESERVE_REVERSE",
+      "measured_survivors": 0,
+      "rung": 24,
+      "trials": 4096,
+      "uniform_probability": 2.721532793482848e-11
+    },
+    {
+      "binomial_p": 1.0,
+      "cells": 52,
+      "distinct_origins": 8,
+      "expected": 1.0514584280418295e-81,
+      "family": "RESERVE_REVERSE",
+      "measured_survivors": 0,
+      "rung": 52,
+      "trials": 4096,
+      "uniform_probability": 2.567037177836498e-85
+    },
+    {
+      "binomial_p": 1.0,
+      "cells": 151,
+      "distinct_origins": 27,
+      "expected": 3.765337826144068e-237,
+      "family": "RESERVE_REVERSE",
+      "measured_survivors": 0,
+      "rung": 151,
+      "trials": 4096,
+      "uniform_probability": 9.192719302109541e-241
+    },
+    {
+      "exact_predicted_survivors": 1,
+      "family": "RESERVE_REVERSE",
+      "law": "fixed decoy0 plaintext; uniform random bijection cannot change either equality partition",
+      "measured_survivors": 1,
+      "rung": 24,
+      "trials": 9360,
+      "true_entry_included": true
+    },
+    {
+      "exact_predicted_survivors": 3707,
+      "family": "RESERVE_REVERSE",
+      "law": "fixed decoy0 plaintext; uniform random bijection cannot change either equality partition",
+      "measured_survivors": 3707,
+      "rung": 52,
+      "trials": 9360,
+      "true_entry_included": true
+    },
+    {
+      "exact_predicted_survivors": 1,
+      "family": "RESERVE_REVERSE",
+      "law": "fixed decoy0 plaintext; uniform random bijection cannot change either equality partition",
+      "measured_survivors": 1,
+      "rung": 151,
+      "trials": 9360,
+      "true_entry_included": true
+    },
+    {
+      "binomial_p": 1.0,
+      "cells": 24,
+      "distinct_origins": 22,
+      "expected": 0.02786671222153299,
+      "family": "DECK",
+      "measured_survivors": 0,
+      "rung": 24,
+      "trials": 4096,
+      "uniform_probability": 6.803396538460203e-06
+    },
+    {
+      "binomial_p": 1.0,
+      "cells": 52,
+      "distinct_origins": 9,
+      "expected": 7.885938210313747e-80,
+      "family": "DECK",
+      "measured_survivors": 0,
+      "rung": 52,
+      "trials": 4096,
+      "uniform_probability": 1.9252778833773797e-83
+    },
+    {
+      "binomial_p": 1.0,
+      "cells": 151,
+      "distinct_origins": 35,
+      "expected": 2.1565716771962406e-223,
+      "family": "DECK",
+      "measured_survivors": 0,
+      "rung": 151,
+      "trials": 4096,
+      "uniform_probability": 5.265067571279884e-227
+    },
+    {
+      "exact_predicted_survivors": 1,
+      "family": "DECK",
+      "law": "fixed decoy0 plaintext; uniform random bijection cannot change either equality partition",
+      "measured_survivors": 1,
+      "rung": 24,
+      "trials": 9360,
+      "true_entry_included": true
+    },
+    {
+      "exact_predicted_survivors": 7051,
+      "family": "DECK",
+      "law": "fixed decoy0 plaintext; uniform random bijection cannot change either equality partition",
+      "measured_survivors": 7051,
+      "rung": 52,
+      "trials": 9360,
+      "true_entry_included": true
+    },
+    {
+      "exact_predicted_survivors": 1,
+      "family": "DECK",
+      "law": "fixed decoy0 plaintext; uniform random bijection cannot change either equality partition",
+      "measured_survivors": 1,
+      "rung": 151,
+      "trials": 9360,
+      "true_entry_included": true
+    },
+    {
+      "binomial_p": 1.0,
+      "cells": 24,
+      "distinct_origins": 21,
+      "expected": 0.00044946310034730424,
+      "family": "DECK1140",
+      "measured_survivors": 0,
+      "rung": 24,
+      "trials": 4096,
+      "uniform_probability": 1.0973220223322857e-07
+    },
+    {
+      "binomial_p": 1.0,
+      "cells": 52,
+      "distinct_origins": 9,
+      "expected": 7.885938210313747e-80,
+      "family": "DECK1140",
+      "measured_survivors": 0,
+      "rung": 52,
+      "trials": 4096,
+      "uniform_probability": 1.9252778833773797e-83
+    },
+    {
+      "binomial_p": 1.0,
+      "cells": 151,
+      "distinct_origins": 33,
+      "expected": 8.802333376311211e-227,
+      "family": "DECK1140",
+      "measured_survivors": 0,
+      "rung": 151,
+      "trials": 4096,
+      "uniform_probability": 2.1490071719509792e-230
+    },
+    {
+      "exact_predicted_survivors": 1,
+      "family": "DECK1140",
+      "law": "fixed decoy0 plaintext; uniform random bijection cannot change either equality partition",
+      "measured_survivors": 1,
+      "rung": 24,
+      "trials": 9360,
+      "true_entry_included": true
+    },
+    {
+      "exact_predicted_survivors": 7035,
+      "family": "DECK1140",
+      "law": "fixed decoy0 plaintext; uniform random bijection cannot change either equality partition",
+      "measured_survivors": 7035,
+      "rung": 52,
+      "trials": 9360,
+      "true_entry_included": true
+    },
+    {
+      "exact_predicted_survivors": 1,
+      "family": "DECK1140",
+      "law": "fixed decoy0 plaintext; uniform random bijection cannot change either equality partition",
+      "measured_survivors": 1,
+      "rung": 151,
+      "trials": 9360,
+      "true_entry_included": true
+    },
+    {
+      "binomial_p": 1.0,
+      "cells": 24,
+      "distinct_origins": 19,
+      "expected": 1.1147398322105745e-07,
+      "family": "PAIR_INVOLUTION",
+      "measured_survivors": 0,
+      "rung": 24,
+      "trials": 4096,
+      "uniform_probability": 2.721532793482848e-11
+    },
+    {
+      "binomial_p": 1.0,
+      "cells": 52,
+      "distinct_origins": 9,
+      "expected": 7.885938210313747e-80,
+      "family": "PAIR_INVOLUTION",
+      "measured_survivors": 0,
+      "rung": 52,
+      "trials": 4096,
+      "uniform_probability": 1.9252778833773797e-83
+    },
+    {
+      "binomial_p": 1.0,
+      "cells": 151,
+      "distinct_origins": 31,
+      "expected": 3.319130232394982e-230,
+      "family": "PAIR_INVOLUTION",
+      "measured_survivors": 0,
+      "rung": 151,
+      "trials": 4096,
+      "uniform_probability": 8.103345293933062e-234
+    },
+    {
+      "exact_predicted_survivors": 1,
+      "family": "PAIR_INVOLUTION",
+      "law": "fixed decoy0 plaintext; uniform random bijection cannot change either equality partition",
+      "measured_survivors": 1,
+      "rung": 24,
+      "trials": 9360,
+      "true_entry_included": true
+    },
+    {
+      "exact_predicted_survivors": 6596,
+      "family": "PAIR_INVOLUTION",
+      "law": "fixed decoy0 plaintext; uniform random bijection cannot change either equality partition",
+      "measured_survivors": 6596,
+      "rung": 52,
+      "trials": 9360,
+      "true_entry_included": true
+    },
+    {
+      "exact_predicted_survivors": 1,
+      "family": "PAIR_INVOLUTION",
+      "law": "fixed decoy0 plaintext; uniform random bijection cannot change either equality partition",
+      "measured_survivors": 1,
+      "rung": 151,
+      "trials": 9360,
+      "true_entry_included": true
+    },
+    {
+      "binomial_p": 0.09312954036152468,
+      "cells": 24,
+      "distinct_origins": 23,
+      "expected": 1.699869445513517,
+      "family": "EUCLID_READER",
+      "measured_survivors": 4,
+      "rung": 24,
+      "trials": 4096,
+      "uniform_probability": 0.0004150071888460735
+    },
+    {
+      "binomial_p": 1.0,
+      "cells": 52,
+      "distinct_origins": 9,
+      "expected": 7.885938210313747e-80,
+      "family": "EUCLID_READER",
+      "measured_survivors": 0,
+      "rung": 52,
+      "trials": 4096,
+      "uniform_probability": 1.9252778833773797e-83
+    },
+    {
+      "binomial_p": 1.0,
+      "cells": 151,
+      "distinct_origins": 35,
+      "expected": 2.1565716771962406e-223,
+      "family": "EUCLID_READER",
+      "measured_survivors": 0,
+      "rung": 151,
+      "trials": 4096,
+      "uniform_probability": 5.265067571279884e-227
+    },
+    {
+      "exact_predicted_survivors": 1,
+      "family": "EUCLID_READER",
+      "law": "fixed decoy0 plaintext; uniform random bijection cannot change either equality partition",
+      "measured_survivors": 1,
+      "rung": 24,
+      "trials": 9360,
+      "true_entry_included": true
+    },
+    {
+      "exact_predicted_survivors": 6595,
+      "family": "EUCLID_READER",
+      "law": "fixed decoy0 plaintext; uniform random bijection cannot change either equality partition",
+      "measured_survivors": 6595,
+      "rung": 52,
+      "trials": 9360,
+      "true_entry_included": true
+    },
+    {
+      "exact_predicted_survivors": 1,
+      "family": "EUCLID_READER",
+      "law": "fixed decoy0 plaintext; uniform random bijection cannot change either equality partition",
+      "measured_survivors": 1,
+      "rung": 151,
+      "trials": 9360,
+      "true_entry_included": true
+    },
+    {
+      "binomial_p": 1.0,
+      "cells": 24,
+      "distinct_origins": 21,
+      "expected": 0.00044946310034730424,
+      "family": "CONTEXT_SLOPE",
+      "measured_survivors": 0,
+      "rung": 24,
+      "trials": 4096,
+      "uniform_probability": 1.0973220223322857e-07
+    },
+    {
+      "binomial_p": 1.0,
+      "cells": 52,
+      "distinct_origins": 9,
+      "expected": 7.885938210313747e-80,
+      "family": "CONTEXT_SLOPE",
+      "measured_survivors": 0,
+      "rung": 52,
+      "trials": 4096,
+      "uniform_probability": 1.9252778833773797e-83
+    },
+    {
+      "binomial_p": 1.0,
+      "cells": 151,
+      "distinct_origins": 35,
+      "expected": 2.1565716771962406e-223,
+      "family": "CONTEXT_SLOPE",
+      "measured_survivors": 0,
+      "rung": 151,
+      "trials": 4096,
+      "uniform_probability": 5.265067571279884e-227
+    },
+    {
+      "exact_predicted_survivors": 7,
+      "family": "CONTEXT_SLOPE",
+      "law": "fixed decoy0 plaintext; uniform random bijection cannot change either equality partition",
+      "measured_survivors": 7,
+      "rung": 24,
+      "trials": 9360,
+      "true_entry_included": true
+    },
+    {
+      "exact_predicted_survivors": 6567,
+      "family": "CONTEXT_SLOPE",
+      "law": "fixed decoy0 plaintext; uniform random bijection cannot change either equality partition",
+      "measured_survivors": 6567,
+      "rung": 52,
+      "trials": 9360,
+      "true_entry_included": true
+    },
+    {
+      "exact_predicted_survivors": 1,
+      "family": "CONTEXT_SLOPE",
+      "law": "fixed decoy0 plaintext; uniform random bijection cannot change either equality partition",
+      "measured_survivors": 1,
+      "rung": 151,
+      "trials": 9360,
+      "true_entry_included": true
+    },
+    {
+      "binomial_p": 1.0,
+      "cells": 24,
+      "distinct_origins": 21,
+      "expected": 0.00044946310034730424,
+      "family": "COCHAIN_POLY",
+      "measured_survivors": 0,
+      "rung": 24,
+      "trials": 4096,
+      "uniform_probability": 1.0973220223322857e-07
+    },
+    {
+      "binomial_p": 1.0,
+      "cells": 52,
+      "distinct_origins": 9,
+      "expected": 7.885938210313747e-80,
+      "family": "COCHAIN_POLY",
+      "measured_survivors": 0,
+      "rung": 52,
+      "trials": 4096,
+      "uniform_probability": 1.9252778833773797e-83
+    },
+    {
+      "binomial_p": 1.0,
+      "cells": 151,
+      "distinct_origins": 37,
+      "expected": 4.865225703754626e-220,
+      "family": "COCHAIN_POLY",
+      "measured_survivors": 0,
+      "rung": 151,
+      "trials": 4096,
+      "uniform_probability": 1.1877992440807193e-223
+    },
+    {
+      "exact_predicted_survivors": 1,
+      "family": "COCHAIN_POLY",
+      "law": "fixed decoy0 plaintext; uniform random bijection cannot change either equality partition",
+      "measured_survivors": 1,
+      "rung": 24,
+      "trials": 9360,
+      "true_entry_included": true
+    },
+    {
+      "exact_predicted_survivors": 87,
+      "family": "COCHAIN_POLY",
+      "law": "fixed decoy0 plaintext; uniform random bijection cannot change either equality partition",
+      "measured_survivors": 87,
+      "rung": 52,
+      "trials": 9360,
+      "true_entry_included": true
+    },
+    {
+      "exact_predicted_survivors": 1,
+      "family": "COCHAIN_POLY",
+      "law": "fixed decoy0 plaintext; uniform random bijection cannot change either equality partition",
+      "measured_survivors": 1,
+      "rung": 151,
+      "trials": 9360,
+      "true_entry_included": true
+    },
+    {
+      "binomial_p": 0.4253688035744423,
+      "cells": 24,
+      "distinct_origins": 23,
+      "expected": 1.699869445513517,
+      "family": "COCHAIN_TRIANGLE",
+      "measured_survivors": 0,
+      "rung": 24,
+      "trials": 4096,
+      "uniform_probability": 0.0004150071888460735
+    },
+    {
+      "binomial_p": 1.0,
+      "cells": 52,
+      "distinct_origins": 9,
+      "expected": 7.885938210313747e-80,
+      "family": "COCHAIN_TRIANGLE",
+      "measured_survivors": 0,
+      "rung": 52,
+      "trials": 4096,
+      "uniform_probability": 1.9252778833773797e-83
+    },
+    {
+      "binomial_p": 1.0,
+      "cells": 151,
+      "distinct_origins": 37,
+      "expected": 4.865225703754626e-220,
+      "family": "COCHAIN_TRIANGLE",
+      "measured_survivors": 0,
+      "rung": 151,
+      "trials": 4096,
+      "uniform_probability": 1.1877992440807193e-223
+    },
+    {
+      "exact_predicted_survivors": 1,
+      "family": "COCHAIN_TRIANGLE",
+      "law": "fixed decoy0 plaintext; uniform random bijection cannot change either equality partition",
+      "measured_survivors": 1,
+      "rung": 24,
+      "trials": 9360,
+      "true_entry_included": true
+    },
+    {
+      "exact_predicted_survivors": 1,
+      "family": "COCHAIN_TRIANGLE",
+      "law": "fixed decoy0 plaintext; uniform random bijection cannot change either equality partition",
+      "measured_survivors": 1,
+      "rung": 52,
+      "trials": 9360,
+      "true_entry_included": true
+    },
+    {
+      "exact_predicted_survivors": 1,
+      "family": "COCHAIN_TRIANGLE",
+      "law": "fixed decoy0 plaintext; uniform random bijection cannot change either equality partition",
+      "measured_survivors": 1,
+      "rung": 151,
+      "trials": 9360,
+      "true_entry_included": true
+    },
+    {
+      "binomial_p": 1.0,
+      "cells": 24,
+      "distinct_origins": 21,
+      "expected": 0.00044946310034730424,
+      "family": "LAG_DIFFERENCE",
+      "measured_survivors": 0,
+      "rung": 24,
+      "trials": 4096,
+      "uniform_probability": 1.0973220223322857e-07
+    },
+    {
+      "binomial_p": 1.0,
+      "cells": 52,
+      "distinct_origins": 9,
+      "expected": 7.885938210313747e-80,
+      "family": "LAG_DIFFERENCE",
+      "measured_survivors": 0,
+      "rung": 52,
+      "trials": 4096,
+      "uniform_probability": 1.9252778833773797e-83
+    },
+    {
+      "binomial_p": 1.0,
+      "cells": 151,
+      "distinct_origins": 34,
+      "expected": 4.401166688155263e-225,
+      "family": "LAG_DIFFERENCE",
+      "measured_survivors": 0,
+      "rung": 151,
+      "trials": 4096,
+      "uniform_probability": 1.074503585975406e-228
+    },
+    {
+      "exact_predicted_survivors": 1,
+      "family": "LAG_DIFFERENCE",
+      "law": "fixed decoy0 plaintext; uniform random bijection cannot change either equality partition",
+      "measured_survivors": 1,
+      "rung": 24,
+      "trials": 9360,
+      "true_entry_included": true
+    },
+    {
+      "exact_predicted_survivors": 6849,
+      "family": "LAG_DIFFERENCE",
+      "law": "fixed decoy0 plaintext; uniform random bijection cannot change either equality partition",
+      "measured_survivors": 6849,
+      "rung": 52,
+      "trials": 9360,
+      "true_entry_included": true
+    },
+    {
+      "exact_predicted_survivors": 1,
+      "family": "LAG_DIFFERENCE",
+      "law": "fixed decoy0 plaintext; uniform random bijection cannot change either equality partition",
+      "measured_survivors": 1,
+      "rung": 151,
+      "trials": 9360,
+      "true_entry_included": true
+    },
+    {
+      "binomial_p": 0.24272588046969265,
+      "cells": 24,
+      "distinct_origins": 23,
+      "expected": 1.699869445513517,
+      "family": "RUN_EDGE",
+      "measured_survivors": 3,
+      "rung": 24,
+      "trials": 4096,
+      "uniform_probability": 0.0004150071888460735
+    },
+    {
+      "binomial_p": 1.0,
+      "cells": 52,
+      "distinct_origins": 9,
+      "expected": 7.885938210313747e-80,
+      "family": "RUN_EDGE",
+      "measured_survivors": 0,
+      "rung": 52,
+      "trials": 4096,
+      "uniform_probability": 1.9252778833773797e-83
+    },
+    {
+      "binomial_p": 1.0,
+      "cells": 151,
+      "distinct_origins": 35,
+      "expected": 2.1565716771962406e-223,
+      "family": "RUN_EDGE",
+      "measured_survivors": 0,
+      "rung": 151,
+      "trials": 4096,
+      "uniform_probability": 5.265067571279884e-227
+    },
+    {
+      "exact_predicted_survivors": 10,
+      "family": "RUN_EDGE",
+      "law": "fixed decoy0 plaintext; uniform random bijection cannot change either equality partition",
+      "measured_survivors": 10,
+      "rung": 24,
+      "trials": 9360,
+      "true_entry_included": true
+    },
+    {
+      "exact_predicted_survivors": 6513,
+      "family": "RUN_EDGE",
+      "law": "fixed decoy0 plaintext; uniform random bijection cannot change either equality partition",
+      "measured_survivors": 6513,
+      "rung": 52,
+      "trials": 9360,
+      "true_entry_included": true
+    },
+    {
+      "exact_predicted_survivors": 1,
+      "family": "RUN_EDGE",
+      "law": "fixed decoy0 plaintext; uniform random bijection cannot change either equality partition",
+      "measured_survivors": 1,
+      "rung": 151,
+      "trials": 9360,
+      "true_entry_included": true
+    },
+    {
+      "binomial_p": 1.0,
+      "cells": 24,
+      "distinct_origins": 20,
+      "expected": 7.134334926147656e-06,
+      "family": "VOICE_SERVICE",
+      "measured_survivors": 0,
+      "rung": 24,
+      "trials": 4096,
+      "uniform_probability": 1.7417809878290176e-09
+    },
+    {
+      "binomial_p": 1.0,
+      "cells": 52,
+      "distinct_origins": 9,
+      "expected": 7.885938210313747e-80,
+      "family": "VOICE_SERVICE",
+      "measured_survivors": 0,
+      "rung": 52,
+      "trials": 4096,
+      "uniform_probability": 1.9252778833773797e-83
+    },
+    {
+      "binomial_p": 1.0,
+      "cells": 151,
+      "distinct_origins": 35,
+      "expected": 2.1565716771962406e-223,
+      "family": "VOICE_SERVICE",
+      "measured_survivors": 0,
+      "rung": 151,
+      "trials": 4096,
+      "uniform_probability": 5.265067571279884e-227
+    },
+    {
+      "exact_predicted_survivors": 8,
+      "family": "VOICE_SERVICE",
+      "law": "fixed decoy0 plaintext; uniform random bijection cannot change either equality partition",
+      "measured_survivors": 8,
+      "rung": 24,
+      "trials": 9360,
+      "true_entry_included": true
+    },
+    {
+      "exact_predicted_survivors": 6425,
+      "family": "VOICE_SERVICE",
+      "law": "fixed decoy0 plaintext; uniform random bijection cannot change either equality partition",
+      "measured_survivors": 6425,
+      "rung": 52,
+      "trials": 9360,
+      "true_entry_included": true
+    },
+    {
+      "exact_predicted_survivors": 1,
+      "family": "VOICE_SERVICE",
+      "law": "fixed decoy0 plaintext; uniform random bijection cannot change either equality partition",
+      "measured_survivors": 1,
+      "rung": 151,
+      "trials": 9360,
+      "true_entry_included": true
+    },
+    {
+      "binomial_p": 1.0,
+      "cells": 24,
+      "distinct_origins": 21,
+      "expected": 0.00044946310034730424,
+      "family": "TRIGRAM_COMPASS",
+      "measured_survivors": 0,
+      "rung": 24,
+      "trials": 4096,
+      "uniform_probability": 1.0973220223322857e-07
+    },
+    {
+      "binomial_p": 1.0,
+      "cells": 52,
+      "distinct_origins": 9,
+      "expected": 7.885938210313747e-80,
+      "family": "TRIGRAM_COMPASS",
+      "measured_survivors": 0,
+      "rung": 52,
+      "trials": 4096,
+      "uniform_probability": 1.9252778833773797e-83
+    },
+    {
+      "binomial_p": 1.0,
+      "cells": 151,
+      "distinct_origins": 31,
+      "expected": 3.319130232394982e-230,
+      "family": "TRIGRAM_COMPASS",
+      "measured_survivors": 0,
+      "rung": 151,
+      "trials": 4096,
+      "uniform_probability": 8.103345293933062e-234
+    },
+    {
+      "exact_predicted_survivors": 1,
+      "family": "TRIGRAM_COMPASS",
+      "law": "fixed decoy0 plaintext; uniform random bijection cannot change either equality partition",
+      "measured_survivors": 1,
+      "rung": 24,
+      "trials": 9360,
+      "true_entry_included": true
+    },
+    {
+      "exact_predicted_survivors": 6396,
+      "family": "TRIGRAM_COMPASS",
+      "law": "fixed decoy0 plaintext; uniform random bijection cannot change either equality partition",
+      "measured_survivors": 6396,
+      "rung": 52,
+      "trials": 9360,
+      "true_entry_included": true
+    },
+    {
+      "exact_predicted_survivors": 1,
+      "family": "TRIGRAM_COMPASS",
+      "law": "fixed decoy0 plaintext; uniform random bijection cannot change either equality partition",
+      "measured_survivors": 1,
+      "rung": 151,
+      "trials": 9360,
+      "true_entry_included": true
+    },
+    {
+      "binomial_p": 1.0,
+      "cells": 24,
+      "distinct_origins": 21,
+      "expected": 0.00044946310034730424,
+      "family": "WALK_REFRACT",
+      "measured_survivors": 0,
+      "rung": 24,
+      "trials": 4096,
+      "uniform_probability": 1.0973220223322857e-07
+    },
+    {
+      "binomial_p": 1.0,
+      "cells": 52,
+      "distinct_origins": 9,
+      "expected": 7.885938210313747e-80,
+      "family": "WALK_REFRACT",
+      "measured_survivors": 0,
+      "rung": 52,
+      "trials": 4096,
+      "uniform_probability": 1.9252778833773797e-83
+    },
+    {
+      "binomial_p": 1.0,
+      "cells": 151,
+      "distinct_origins": 32,
+      "expected": 1.725947720845335e-228,
+      "family": "WALK_REFRACT",
+      "measured_survivors": 0,
+      "rung": 151,
+      "trials": 4096,
+      "uniform_probability": 4.213739552845056e-232
+    },
+    {
+      "exact_predicted_survivors": 1,
+      "family": "WALK_REFRACT",
+      "law": "fixed decoy0 plaintext; uniform random bijection cannot change either equality partition",
+      "measured_survivors": 1,
+      "rung": 24,
+      "trials": 9360,
+      "true_entry_included": true
+    },
+    {
+      "exact_predicted_survivors": 6640,
+      "family": "WALK_REFRACT",
+      "law": "fixed decoy0 plaintext; uniform random bijection cannot change either equality partition",
+      "measured_survivors": 6640,
+      "rung": 52,
+      "trials": 9360,
+      "true_entry_included": true
+    },
+    {
+      "exact_predicted_survivors": 1,
+      "family": "WALK_REFRACT",
+      "law": "fixed decoy0 plaintext; uniform random bijection cannot change either equality partition",
+      "measured_survivors": 1,
+      "rung": 151,
+      "trials": 9360,
+      "true_entry_included": true
+    },
+    {
+      "binomial_p": 1.0,
+      "cells": 24,
+      "distinct_origins": 20,
+      "expected": 7.134334926147656e-06,
+      "family": "PAIR_POLY",
+      "measured_survivors": 0,
+      "rung": 24,
+      "trials": 4096,
+      "uniform_probability": 1.7417809878290176e-09
+    },
+    {
+      "binomial_p": 1.0,
+      "cells": 52,
+      "distinct_origins": 9,
+      "expected": 7.885938210313747e-80,
+      "family": "PAIR_POLY",
+      "measured_survivors": 0,
+      "rung": 52,
+      "trials": 4096,
+      "uniform_probability": 1.9252778833773797e-83
+    },
+    {
+      "binomial_p": 1.0,
+      "cells": 151,
+      "distinct_origins": 33,
+      "expected": 8.802333376311211e-227,
+      "family": "PAIR_POLY",
+      "measured_survivors": 0,
+      "rung": 151,
+      "trials": 4096,
+      "uniform_probability": 2.1490071719509792e-230
+    },
+    {
+      "exact_predicted_survivors": 1,
+      "family": "PAIR_POLY",
+      "law": "fixed decoy0 plaintext; uniform random bijection cannot change either equality partition",
+      "measured_survivors": 1,
+      "rung": 24,
+      "trials": 9360,
+      "true_entry_included": true
+    },
+    {
+      "exact_predicted_survivors": 6034,
+      "family": "PAIR_POLY",
+      "law": "fixed decoy0 plaintext; uniform random bijection cannot change either equality partition",
+      "measured_survivors": 6034,
+      "rung": 52,
+      "trials": 9360,
+      "true_entry_included": true
+    },
+    {
+      "exact_predicted_survivors": 1,
+      "family": "PAIR_POLY",
+      "law": "fixed decoy0 plaintext; uniform random bijection cannot change either equality partition",
+      "measured_survivors": 1,
+      "rung": 151,
+      "trials": 9360,
+      "true_entry_included": true
+    },
+    {
+      "binomial_p": 1.0,
+      "cells": 24,
+      "distinct_origins": 20,
+      "expected": 7.134334926147656e-06,
+      "family": "PAIR_TRIANGLE",
+      "measured_survivors": 0,
+      "rung": 24,
+      "trials": 4096,
+      "uniform_probability": 1.7417809878290176e-09
+    },
+    {
+      "binomial_p": 1.0,
+      "cells": 52,
+      "distinct_origins": 9,
+      "expected": 7.885938210313747e-80,
+      "family": "PAIR_TRIANGLE",
+      "measured_survivors": 0,
+      "rung": 52,
+      "trials": 4096,
+      "uniform_probability": 1.9252778833773797e-83
+    },
+    {
+      "binomial_p": 1.0,
+      "cells": 151,
+      "distinct_origins": 30,
+      "expected": 6.262509872443125e-232,
+      "family": "PAIR_TRIANGLE",
+      "measured_survivors": 0,
+      "rung": 151,
+      "trials": 4096,
+      "uniform_probability": 1.5289330743269349e-235
+    },
+    {
+      "exact_predicted_survivors": 1,
+      "family": "PAIR_TRIANGLE",
+      "law": "fixed decoy0 plaintext; uniform random bijection cannot change either equality partition",
+      "measured_survivors": 1,
+      "rung": 24,
+      "trials": 9360,
+      "true_entry_included": true
+    },
+    {
+      "exact_predicted_survivors": 95,
+      "family": "PAIR_TRIANGLE",
+      "law": "fixed decoy0 plaintext; uniform random bijection cannot change either equality partition",
+      "measured_survivors": 95,
+      "rung": 52,
+      "trials": 9360,
+      "true_entry_included": true
+    },
+    {
+      "exact_predicted_survivors": 1,
+      "family": "PAIR_TRIANGLE",
+      "law": "fixed decoy0 plaintext; uniform random bijection cannot change either equality partition",
+      "measured_survivors": 1,
+      "rung": 151,
+      "trials": 9360,
+      "true_entry_included": true
+    },
+    {
+      "binomial_p": 1.0,
+      "cells": 24,
+      "distinct_origins": 19,
+      "expected": 1.1147398322105745e-07,
+      "family": "ALT_VOICES",
+      "measured_survivors": 0,
+      "rung": 24,
+      "trials": 4096,
+      "uniform_probability": 2.721532793482848e-11
+    },
+    {
+      "binomial_p": 1.0,
+      "cells": 52,
+      "distinct_origins": 8,
+      "expected": 1.0514584280418295e-81,
+      "family": "ALT_VOICES",
+      "measured_survivors": 0,
+      "rung": 52,
+      "trials": 4096,
+      "uniform_probability": 2.567037177836498e-85
+    },
+    {
+      "binomial_p": 1.0,
+      "cells": 151,
+      "distinct_origins": 32,
+      "expected": 1.725947720845335e-228,
+      "family": "ALT_VOICES",
+      "measured_survivors": 0,
+      "rung": 151,
+      "trials": 4096,
+      "uniform_probability": 4.213739552845056e-232
+    },
+    {
+      "exact_predicted_survivors": 1,
+      "family": "ALT_VOICES",
+      "law": "fixed decoy0 plaintext; uniform random bijection cannot change either equality partition",
+      "measured_survivors": 1,
+      "rung": 24,
+      "trials": 9360,
+      "true_entry_included": true
+    },
+    {
+      "exact_predicted_survivors": 6362,
+      "family": "ALT_VOICES",
+      "law": "fixed decoy0 plaintext; uniform random bijection cannot change either equality partition",
+      "measured_survivors": 6362,
+      "rung": 52,
+      "trials": 9360,
+      "true_entry_included": true
+    },
+    {
+      "exact_predicted_survivors": 1,
+      "family": "ALT_VOICES",
+      "law": "fixed decoy0 plaintext; uniform random bijection cannot change either equality partition",
+      "measured_survivors": 1,
+      "rung": 151,
+      "trials": 9360,
+      "true_entry_included": true
+    },
+    {
+      "binomial_p": 1.0,
+      "cells": 24,
+      "distinct_origins": 20,
+      "expected": 7.134334926147656e-06,
+      "family": "TWO_STEP",
+      "measured_survivors": 0,
+      "rung": 24,
+      "trials": 4096,
+      "uniform_probability": 1.7417809878290176e-09
+    },
+    {
+      "binomial_p": 1.0,
+      "cells": 52,
+      "distinct_origins": 9,
+      "expected": 7.885938210313747e-80,
+      "family": "TWO_STEP",
+      "measured_survivors": 0,
+      "rung": 52,
+      "trials": 4096,
+      "uniform_probability": 1.9252778833773797e-83
+    },
+    {
+      "binomial_p": 1.0,
+      "cells": 151,
+      "distinct_origins": 30,
+      "expected": 6.262509872443125e-232,
+      "family": "TWO_STEP",
+      "measured_survivors": 0,
+      "rung": 151,
+      "trials": 4096,
+      "uniform_probability": 1.5289330743269349e-235
+    },
+    {
+      "exact_predicted_survivors": 1,
+      "family": "TWO_STEP",
+      "law": "fixed decoy0 plaintext; uniform random bijection cannot change either equality partition",
+      "measured_survivors": 1,
+      "rung": 24,
+      "trials": 9360,
+      "true_entry_included": true
+    },
+    {
+      "exact_predicted_survivors": 113,
+      "family": "TWO_STEP",
+      "law": "fixed decoy0 plaintext; uniform random bijection cannot change either equality partition",
+      "measured_survivors": 113,
+      "rung": 52,
+      "trials": 9360,
+      "true_entry_included": true
+    },
+    {
+      "exact_predicted_survivors": 1,
+      "family": "TWO_STEP",
+      "law": "fixed decoy0 plaintext; uniform random bijection cannot change either equality partition",
+      "measured_survivors": 1,
+      "rung": 151,
+      "trials": 9360,
+      "true_entry_included": true
+    },
+    {
+      "binomial_p": 1.0,
+      "cells": 24,
+      "distinct_origins": 17,
+      "expected": 2.598461147344024e-11,
+      "family": "RANK_RECENCY",
+      "measured_survivors": 0,
+      "rung": 24,
+      "trials": 4096,
+      "uniform_probability": 6.343899285507871e-15
+    },
+    {
+      "binomial_p": 1.0,
+      "cells": 52,
+      "distinct_origins": 9,
+      "expected": 7.885938210313747e-80,
+      "family": "RANK_RECENCY",
+      "measured_survivors": 0,
+      "rung": 52,
+      "trials": 4096,
+      "uniform_probability": 1.9252778833773797e-83
+    },
+    {
+      "binomial_p": 1.0,
+      "cells": 151,
+      "distinct_origins": 29,
+      "expected": 1.1597240504524367e-233,
+      "family": "RANK_RECENCY",
+      "measured_survivors": 0,
+      "rung": 151,
+      "trials": 4096,
+      "uniform_probability": 2.831357545049894e-237
+    },
+    {
+      "exact_predicted_survivors": 1,
+      "family": "RANK_RECENCY",
+      "law": "fixed decoy0 plaintext; uniform random bijection cannot change either equality partition",
+      "measured_survivors": 1,
+      "rung": 24,
+      "trials": 9360,
+      "true_entry_included": true
+    },
+    {
+      "exact_predicted_survivors": 103,
+      "family": "RANK_RECENCY",
+      "law": "fixed decoy0 plaintext; uniform random bijection cannot change either equality partition",
+      "measured_survivors": 103,
+      "rung": 52,
+      "trials": 9360,
+      "true_entry_included": true
+    },
+    {
+      "exact_predicted_survivors": 1,
+      "family": "RANK_RECENCY",
+      "law": "fixed decoy0 plaintext; uniform random bijection cannot change either equality partition",
+      "measured_survivors": 1,
+      "rung": 151,
+      "trials": 9360,
+      "true_entry_included": true
+    },
+    {
+      "binomial_p": 1.0,
+      "cells": 24,
+      "distinct_origins": 20,
+      "expected": 7.134334926147656e-06,
+      "family": "DIGRAPH_WEAVE",
+      "measured_survivors": 0,
+      "rung": 24,
+      "trials": 4096,
+      "uniform_probability": 1.7417809878290176e-09
+    },
+    {
+      "binomial_p": 1.0,
+      "cells": 52,
+      "distinct_origins": 9,
+      "expected": 7.885938210313747e-80,
+      "family": "DIGRAPH_WEAVE",
+      "measured_survivors": 0,
+      "rung": 52,
+      "trials": 4096,
+      "uniform_probability": 1.9252778833773797e-83
+    },
+    {
+      "binomial_p": 1.0,
+      "cells": 151,
+      "distinct_origins": 31,
+      "expected": 3.319130232394982e-230,
+      "family": "DIGRAPH_WEAVE",
+      "measured_survivors": 0,
+      "rung": 151,
+      "trials": 4096,
+      "uniform_probability": 8.103345293933062e-234
+    },
+    {
+      "exact_predicted_survivors": 1,
+      "family": "DIGRAPH_WEAVE",
+      "law": "fixed decoy0 plaintext; uniform random bijection cannot change either equality partition",
+      "measured_survivors": 1,
+      "rung": 24,
+      "trials": 9360,
+      "true_entry_included": true
+    },
+    {
+      "exact_predicted_survivors": 6586,
+      "family": "DIGRAPH_WEAVE",
+      "law": "fixed decoy0 plaintext; uniform random bijection cannot change either equality partition",
+      "measured_survivors": 6586,
+      "rung": 52,
+      "trials": 9360,
+      "true_entry_included": true
+    },
+    {
+      "exact_predicted_survivors": 1,
+      "family": "DIGRAPH_WEAVE",
+      "law": "fixed decoy0 plaintext; uniform random bijection cannot change either equality partition",
+      "measured_survivors": 1,
+      "rung": 151,
+      "trials": 9360,
+      "true_entry_included": true
+    },
+    {
+      "binomial_p": 1.0,
+      "cells": 24,
+      "distinct_origins": 19,
+      "expected": 1.1147398322105745e-07,
+      "family": "EDGE_ROTORS",
+      "measured_survivors": 0,
+      "rung": 24,
+      "trials": 4096,
+      "uniform_probability": 2.721532793482848e-11
+    },
+    {
+      "binomial_p": 1.0,
+      "cells": 52,
+      "distinct_origins": 8,
+      "expected": 1.0514584280418295e-81,
+      "family": "EDGE_ROTORS",
+      "measured_survivors": 0,
+      "rung": 52,
+      "trials": 4096,
+      "uniform_probability": 2.567037177836498e-85
+    },
+    {
+      "binomial_p": 1.0,
+      "cells": 151,
+      "distinct_origins": 29,
+      "expected": 1.1597240504524367e-233,
+      "family": "EDGE_ROTORS",
+      "measured_survivors": 0,
+      "rung": 151,
+      "trials": 4096,
+      "uniform_probability": 2.831357545049894e-237
+    },
+    {
+      "exact_predicted_survivors": 1,
+      "family": "EDGE_ROTORS",
+      "law": "fixed decoy0 plaintext; uniform random bijection cannot change either equality partition",
+      "measured_survivors": 1,
+      "rung": 24,
+      "trials": 9360,
+      "true_entry_included": true
+    },
+    {
+      "exact_predicted_survivors": 6478,
+      "family": "EDGE_ROTORS",
+      "law": "fixed decoy0 plaintext; uniform random bijection cannot change either equality partition",
+      "measured_survivors": 6478,
+      "rung": 52,
+      "trials": 9360,
+      "true_entry_included": true
+    },
+    {
+      "exact_predicted_survivors": 1,
+      "family": "EDGE_ROTORS",
+      "law": "fixed decoy0 plaintext; uniform random bijection cannot change either equality partition",
+      "measured_survivors": 1,
+      "rung": 151,
+      "trials": 9360,
+      "true_entry_included": true
+    },
+    {
+      "binomial_p": 1.0,
+      "cells": 24,
+      "distinct_origins": 22,
+      "expected": 0.02786671222153299,
+      "family": "SINGLETON_CLOCK",
+      "measured_survivors": 0,
+      "rung": 24,
+      "trials": 4096,
+      "uniform_probability": 6.803396538460203e-06
+    },
+    {
+      "binomial_p": 1.0,
+      "cells": 52,
+      "distinct_origins": 8,
+      "expected": 1.0514584280418295e-81,
+      "family": "SINGLETON_CLOCK",
+      "measured_survivors": 0,
+      "rung": 52,
+      "trials": 4096,
+      "uniform_probability": 2.567037177836498e-85
+    },
+    {
+      "binomial_p": 1.0,
+      "cells": 151,
+      "distinct_origins": 35,
+      "expected": 2.1565716771962406e-223,
+      "family": "SINGLETON_CLOCK",
+      "measured_survivors": 0,
+      "rung": 151,
+      "trials": 4096,
+      "uniform_probability": 5.265067571279884e-227
+    },
+    {
+      "exact_predicted_survivors": 1,
+      "family": "SINGLETON_CLOCK",
+      "law": "fixed decoy0 plaintext; uniform random bijection cannot change either equality partition",
+      "measured_survivors": 1,
+      "rung": 24,
+      "trials": 9360,
+      "true_entry_included": true
+    },
+    {
+      "exact_predicted_survivors": 7319,
+      "family": "SINGLETON_CLOCK",
+      "law": "fixed decoy0 plaintext; uniform random bijection cannot change either equality partition",
+      "measured_survivors": 7319,
+      "rung": 52,
+      "trials": 9360,
+      "true_entry_included": true
+    },
+    {
+      "exact_predicted_survivors": 1,
+      "family": "SINGLETON_CLOCK",
+      "law": "fixed decoy0 plaintext; uniform random bijection cannot change either equality partition",
+      "measured_survivors": 1,
+      "rung": 151,
+      "trials": 9360,
+      "true_entry_included": true
+    }
+  ],
+  "status": "PASS",
+  "threshold": 1e-08,
+  "uncribbed_first_moment_horizon": 255.46943667129466,
+  "uniform_trials": 4096
+}
