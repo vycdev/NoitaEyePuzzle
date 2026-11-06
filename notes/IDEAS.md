@@ -1,11 +1,11 @@
 <!-- BEGIN_DAILY_STEP1149 -->
 ## Daily summary — November 6, 2026, step 1149
 
-We are testing cipher families that have received little attention in earlier runs.
-The earlier text driven and classic cipher surveys are now included in the shared record.
-An independent audit found the earlier numerical results agreed, but all four original recovery designs failed its fresh test.
-No readable Eye text has appeared in this run, and the real messages remain unopened.
-The next step is to check new proposals against the source, structure and counting requirements.
+We tested sixteen proposals from several cipher families that earlier runs had barely explored.
+Fifteen failed the fixed prose and pattern checks, while the difference code could produce only fifty-three of the required eighty-three symbols.
+None qualified for recovery tests or a run on the real messages.
+The encoder checks passed, the two pending surveys were folded into the shared record, and no readable Eye text appeared.
+The next task is to construct prose tests that respect the opening boundaries of the two-round block cipher.
 <!-- END_DAILY_STEP1149 -->
 
 ## November 6, 2026 — REDGATE step 1146
@@ -25694,3 +25694,30 @@ FAMDIV surveyed 27 cipher class rows, 25 barely touched, and found 12 exact scop
 |1 /1145-ADFGVX|Unpacked ADFGX/ADFGVX coordinate letters plus transposition; BARELY_TOUCHED.|6 complete reduced instances; output alphabet<=6 cannot contain 83 labels.|NOTHING / REFUTED; [FAMDIV](FAMDIV_20261106.md), [kill table](../results/famdiv_1145_20261106/KILL_TABLE1145.json).|
 
 <!-- END_STEP1145 -->
+
+<!-- BEGIN_STEP1149 -->
+## Step 1149 — Marathon 97, barely touched cipher families
+
+|Tier / ID|Hypothesis and exact test|Result and scope|
+|---|---|---|
+|1 / 1149-H_CYCLE|Frozen mechanism from the reviewed 16-proposal catalogue; label bound, literal F witness, then unchanged source and passage screen.|UNCLEAR / fixed source contract rejected; 1/2 complete development packets; stopping reasons: flat, source_window. Later screens not reached. [Report](MARATHON97_20261106.md).|
+|1 / 1149-H_IID|Frozen mechanism from the reviewed 16-proposal catalogue; label bound, literal F witness, then unchanged source and passage screen.|UNCLEAR / fixed source contract rejected; 0/2 complete development packets; stopping reasons: source_window. Later screens not reached. [Report](MARATHON97_20261106.md).|
+|1 / 1149-H_CONTEXT|Frozen mechanism from the reviewed 16-proposal catalogue; label bound, literal F witness, then unchanged source and passage screen.|UNCLEAR / fixed source contract rejected; 2/2 complete development packets; stopping reasons: all83, flat, noncommuting. Later screens not reached. [Report](MARATHON97_20261106.md).|
+|1 / 1149-N_WORD|Frozen mechanism from the reviewed 16-proposal catalogue; label bound, literal F witness, then unchanged source and passage screen.|UNCLEAR / fixed source contract rejected; 2/2 complete development packets; stopping reasons: all83, flat, noncommuting. Later screens not reached. [Report](MARATHON97_20261106.md).|
+|1 / 1149-N_BIGRAM|Frozen mechanism from the reviewed 16-proposal catalogue; label bound, literal F witness, then unchanged source and passage screen.|UNCLEAR / fixed source contract rejected; 2/2 complete development packets; stopping reasons: flat. Later screens not reached. [Report](MARATHON97_20261106.md).|
+|1 / 1149-T_LINEAR|Frozen mechanism from the reviewed 16-proposal catalogue; label bound, literal F witness, then unchanged source and passage screen.|UNCLEAR / fixed source contract rejected; 2/2 complete development packets; stopping reasons: noncommuting. Later screens not reached. [Report](MARATHON97_20261106.md).|
+|1 / 1149-T_POLY|Frozen mechanism from the reviewed 16-proposal catalogue; label bound, literal F witness, then unchanged source and passage screen.|UNCLEAR / fixed source contract rejected; 1/2 complete development packets; stopping reasons: closures, copies, detected, merged, non_identity, noncommuting, source_window. Later screens not reached. [Report](MARATHON97_20261106.md).|
+|1 / 1149-F2|Frozen mechanism from the reviewed 16-proposal catalogue; label bound, literal F witness, then unchanged source and passage screen.|UNCLEAR / fixed source contract rejected; 0/2 complete development packets; stopping reasons: source_window. Later screens not reached. [Report](MARATHON97_20261106.md).|
+|1 / 1149-F3|Frozen mechanism from the reviewed 16-proposal catalogue; label bound, literal F witness, then unchanged source and passage screen.|UNCLEAR / fixed source contract rejected; 0/2 complete development packets; stopping reasons: source_window. Later screens not reached. [Report](MARATHON97_20261106.md).|
+|1 / 1149-F_WIDE|Frozen mechanism from the reviewed 16-proposal catalogue; label bound, literal F witness, then unchanged source and passage screen.|UNCLEAR / fixed source contract rejected; 0/2 complete development packets; stopping reasons: source_window. Later screens not reached. [Report](MARATHON97_20261106.md).|
+|1 / 1149-CA_LINEAR|Frozen mechanism from the reviewed 16-proposal catalogue; label bound, literal F witness, then unchanged source and passage screen.|UNCLEAR / fixed source contract rejected; 0/2 complete development packets; stopping reasons: source_window. Later screens not reached. [Report](MARATHON97_20261106.md).|
+|1 / 1149-CA_REV|Frozen mechanism from the reviewed 16-proposal catalogue; label bound, literal F witness, then unchanged source and passage screen.|UNCLEAR / fixed source contract rejected; 0/2 complete development packets; stopping reasons: source_window. Later screens not reached. [Report](MARATHON97_20261106.md).|
+|1 / 1149-CA_RULE30|Frozen mechanism from the reviewed 16-proposal catalogue; label bound, literal F witness, then unchanged source and passage screen.|UNCLEAR / fixed source contract rejected; 0/2 complete development packets; stopping reasons: source_window. Later screens not reached. [Report](MARATHON97_20261106.md).|
+|1 / 1149-B_RUNNING|Frozen mechanism from the reviewed 16-proposal catalogue; label bound, literal F witness, then unchanged source and passage screen.|UNCLEAR / fixed source contract rejected; 0/2 complete development packets; stopping reasons: source_window. Later screens not reached. [Report](MARATHON97_20261106.md).|
+|1 / 1149-B_ADDRESS|Frozen mechanism from the reviewed 16-proposal catalogue; label bound, literal F witness, then unchanged source and passage screen.|UNCLEAR / fixed source contract rejected; 1/2 complete development packets; stopping reasons: flat, source_window. Later screens not reached. [Report](MARATHON97_20261106.md).|
+|1 / 1149-D_DIFFERENCE|Frozen mechanism from the reviewed 16-proposal catalogue; label bound, literal F witness, then unchanged source and passage screen.|NOTHING / scoped support refutation; 0/0 complete development packets; stopping reasons: 83distinct impossible. Later screens not reached. [Report](MARATHON97_20261106.md).|
+|1 / 1149-CONTROLS|Check every encoder independently and replay all fixed source draws without redrawing keys.|PASS: 96 complete fixed-key packets / 6,144 encodings; 30 source replays, 11 complete / 19 finite greedy failures; 11,297 reencrypted units and 232 exact detector-hit comparisons. No unknown-key or gate credit.|
+|1 / 1149-CLOSE|Require admission before pilots, owner gates or a pushed Eye freeze.|0 admitted / 0 powered / 0 gated / 0 Eye routes or first deaths. Stages 3–5 skipped by the explicit Stage 2 rule; no readable Eye text. Two harness defects corrected; brief two-helper setup overlap stopped, quarantined and disclosed.|
+
+NEXT: Derive opening-boundary constraints and a block-aware public-prose constructor for the frozen two-round Feistel design, using synthetic data only.
+<!-- END_STEP1149 -->
