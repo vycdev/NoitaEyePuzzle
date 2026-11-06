@@ -86,7 +86,10 @@ Independent literal replay passes **{rep['keys']}key representatives/{rep['chara
 NEXT: {NEXT}
 '''
     # Improve identifier-adjacent prose without changing frozen identifiers.
+    protected={'2026-11-06T12:12:00Z':'@@UTC_START@@','92163ee3':'@@PACKET_PREFIX@@'}
+    for original,token in protected.items():text=text.replace(original,token)
     text=re.sub(r'(?<=\d)(?=[A-Za-z])',' ',text)
+    for original,token in protected.items():text=text.replace(token,original)
     (ROOT/'notes/CRIBSHARE_20261106.md').write_text(text)
     daily=f'''<!-- BEGIN_DAILY_STEP1122 -->
 ## Daily summary — November 6, 2026, step 1122
