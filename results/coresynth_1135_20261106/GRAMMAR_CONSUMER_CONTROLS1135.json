@@ -1,0 +1,409 @@
+{
+  "Eye_reads": 0,
+  "Fchecks": [
+    {
+      "exact4clock_F": false,
+      "family": "FINITE",
+      "mask": 0,
+      "witness": null
+    },
+    {
+      "exact4clock_F": true,
+      "family": "FINITE",
+      "mask": 1,
+      "witness": {
+        "clock": 1,
+        "site": 1,
+        "source_words": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            1,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "exact4clock_F": false,
+      "family": "FINITE",
+      "mask": 2,
+      "witness": null
+    },
+    {
+      "exact4clock_F": true,
+      "family": "FINITE",
+      "mask": 3,
+      "witness": {
+        "clock": 1,
+        "site": 1,
+        "source_words": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            1,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "exact4clock_F": false,
+      "family": "DECK",
+      "mask": 0,
+      "witness": null
+    },
+    {
+      "exact4clock_F": true,
+      "family": "DECK",
+      "mask": 1,
+      "witness": {
+        "clock": 1,
+        "site": 1,
+        "source_words": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            1,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "exact4clock_F": true,
+      "family": "DECK",
+      "mask": 2,
+      "witness": {
+        "clock": 1,
+        "site": 4,
+        "source_words": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            1,
+            1
+          ]
+        ]
+      }
+    },
+    {
+      "exact4clock_F": true,
+      "family": "DECK",
+      "mask": 3,
+      "witness": {
+        "clock": 1,
+        "site": 1,
+        "source_words": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            1,
+            0
+          ]
+        ]
+      }
+    }
+  ],
+  "disagreements": 0,
+  "faults": [
+    {
+      "independent_all_key_word_exhaustion": true,
+      "native_empty": true,
+      "premise": {
+        "A": 2,
+        "family": "FINITE",
+        "mask": 3,
+        "n": 7,
+        "proof": "B={0,3}. EachRorTRTimage ofB lies outsideB(DECK); scalaradvancesare+1,+2or-1andtranslateBdisjointly(FINITE). Thus injective naming forbids an adjacent identical glyph."
+      }
+    },
+    {
+      "independent_all_key_word_exhaustion": true,
+      "native_empty": true,
+      "premise": {
+        "A": 2,
+        "family": "DECK",
+        "mask": 3,
+        "n": 7,
+        "proof": "B={0,3}. EachRorTRTimage ofB lies outsideB(DECK); scalaradvancesare+1,+2or-1andtranslateBdisjointly(FINITE). Thus injective naming forbids an adjacent identical glyph."
+      }
+    }
+  ],
+  "full": [
+    {
+      "call": {
+        "family": "FINITE",
+        "keys": 1,
+        "mask": 1560,
+        "output": {
+          "bytes": 14365,
+          "path": "generated/cy1135/outputs/control_full_0.json",
+          "sha256": "50bed1115f8a6d87b7e467cc2b96d9536b158a828fb89baa2ed56fe1247b74c6"
+        },
+        "seconds": 6.7022527499939315,
+        "status": "COMPLETE",
+        "tested": 6806
+      },
+      "characters": 1027,
+      "family": "FINITE",
+      "independent_reencryption": true,
+      "mask": 1560,
+      "returned_keys": 1,
+      "seed": 1135021000,
+      "true_key_retained": true
+    },
+    {
+      "call": {
+        "family": "DECK",
+        "keys": 1,
+        "mask": 2769,
+        "output": {
+          "bytes": 14376,
+          "path": "generated/cy1135/outputs/control_full_1.json",
+          "sha256": "fc147e92c9dcdd0faeff4a00bcbe3cfb1dfdae02bacfa25ffc2da85d76e8493d"
+        },
+        "seconds": 6.826454000023659,
+        "status": "COMPLETE",
+        "tested": 6806
+      },
+      "characters": 1027,
+      "family": "DECK",
+      "independent_reencryption": true,
+      "mask": 2769,
+      "returned_keys": 1,
+      "seed": 1135021001,
+      "true_key_retained": true
+    },
+    {
+      "call": {
+        "family": "FINITE",
+        "keys": 1,
+        "mask": 3504,
+        "output": {
+          "bytes": 14347,
+          "path": "generated/cy1135/outputs/control_full_2.json",
+          "sha256": "74a5fbb10aac12a9a6bf75108301851850441c978281a3dddaa76060a8d97ba7"
+        },
+        "seconds": 6.864329624979291,
+        "status": "COMPLETE",
+        "tested": 6806
+      },
+      "characters": 1027,
+      "family": "FINITE",
+      "independent_reencryption": true,
+      "mask": 3504,
+      "returned_keys": 1,
+      "seed": 1135021002,
+      "true_key_retained": true
+    },
+    {
+      "call": {
+        "family": "DECK",
+        "keys": 1,
+        "mask": 9651,
+        "output": {
+          "bytes": 14374,
+          "path": "generated/cy1135/outputs/control_full_3.json",
+          "sha256": "03a8b84d606af4b0c126cae15e3f379d91cd91bdab3323c57fdc23c5c4d5d335"
+        },
+        "seconds": 6.839361707970966,
+        "status": "COMPLETE",
+        "tested": 6806
+      },
+      "characters": 1027,
+      "family": "DECK",
+      "independent_reencryption": true,
+      "mask": 9651,
+      "returned_keys": 1,
+      "seed": 1135021003,
+      "true_key_retained": true
+    }
+  ],
+  "reduced": [
+    {
+      "A": 2,
+      "case": 0,
+      "complete_key_set_agrees": true,
+      "ct": [
+        -1,
+        2,
+        3
+      ],
+      "family": "FINITE",
+      "keys": 4,
+      "mask": 0,
+      "n": 7
+    },
+    {
+      "A": 2,
+      "case": 1,
+      "complete_key_set_agrees": true,
+      "ct": [
+        5,
+        6,
+        3
+      ],
+      "family": "DECK",
+      "keys": 3,
+      "mask": 1,
+      "n": 7
+    },
+    {
+      "A": 2,
+      "case": 2,
+      "complete_key_set_agrees": true,
+      "ct": [
+        1,
+        2,
+        0
+      ],
+      "family": "FINITE",
+      "keys": 2,
+      "mask": 2,
+      "n": 7
+    },
+    {
+      "A": 2,
+      "case": 3,
+      "complete_key_set_agrees": true,
+      "ct": [
+        -1,
+        1,
+        2
+      ],
+      "family": "DECK",
+      "keys": 8,
+      "mask": 3,
+      "n": 7
+    },
+    {
+      "A": 2,
+      "case": 4,
+      "complete_key_set_agrees": true,
+      "ct": [
+        5,
+        4,
+        6
+      ],
+      "family": "FINITE",
+      "keys": 2,
+      "mask": 0,
+      "n": 7
+    },
+    {
+      "A": 2,
+      "case": 5,
+      "complete_key_set_agrees": true,
+      "ct": [
+        2,
+        3,
+        2
+      ],
+      "family": "DECK",
+      "keys": 1,
+      "mask": 1,
+      "n": 7
+    },
+    {
+      "A": 2,
+      "case": 6,
+      "complete_key_set_agrees": true,
+      "ct": [
+        -1,
+        6,
+        0
+      ],
+      "family": "FINITE",
+      "keys": 4,
+      "mask": 2,
+      "n": 7
+    },
+    {
+      "A": 2,
+      "case": 7,
+      "complete_key_set_agrees": true,
+      "ct": [
+        0,
+        5,
+        6
+      ],
+      "family": "DECK",
+      "keys": 2,
+      "mask": 3,
+      "n": 7
+    },
+    {
+      "A": 2,
+      "case": 8,
+      "complete_key_set_agrees": true,
+      "ct": [
+        5,
+        0,
+        3
+      ],
+      "family": "FINITE",
+      "keys": 2,
+      "mask": 0,
+      "n": 7
+    },
+    {
+      "A": 2,
+      "case": 9,
+      "complete_key_set_agrees": true,
+      "ct": [
+        -1,
+        6,
+        4
+      ],
+      "family": "DECK",
+      "keys": 7,
+      "mask": 1,
+      "n": 7
+    },
+    {
+      "A": 2,
+      "case": 10,
+      "complete_key_set_agrees": true,
+      "ct": [
+        5,
+        6,
+        4
+      ],
+      "family": "FINITE",
+      "keys": 2,
+      "mask": 2,
+      "n": 7
+    },
+    {
+      "A": 2,
+      "case": 11,
+      "complete_key_set_agrees": true,
+      "ct": [
+        3,
+        2,
+        6
+      ],
+      "family": "DECK",
+      "keys": 2,
+      "mask": 3,
+      "n": 7
+    }
+  ],
+  "status": "PASS"
+}
