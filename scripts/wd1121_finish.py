@@ -64,6 +64,8 @@ def control_seed_replay():
   a=read(ROOT/row['artifact']['path']);base=read(ROOT/controls['full'][i]['artifact']['path']);ct=copy.deepcopy(base['ciphertext']);ct[i][8+i]=ct[i][7+i];assert ct==a['ciphertext'];rows.append(dict(section='fault',i=i,replayed=True))
  write(R/'CONTROL_SEED_REPLAY1121.json',dict(status='PASS',rows=rows,cases=len(rows)))
 
+def canonical_sha(x):return hashlib.sha256((json.dumps(x,sort_keys=True,indent=2,allow_nan=False)+'\n').encode()).hexdigest()
+
 def seed_replay():
  clock('stage6_seed_replay_before');cases=[]
  for j in range(5):
@@ -80,7 +82,7 @@ def seed_replay():
   try:child,cert=strict_null(ct,row['nullseed'])
   except ValueError as e:child=None;cert=json.loads(str(e))
   except RuntimeError as e:child=None;cert=dict(status='NULL_BUILD_ATTEMPT_CAP',seed=row['nullseed'],error=str(e),no_redraw=True)
-  assert child==ni['ciphertext'] and cert==read(ROOT/row['null_certificate']['path'])
+  assert child==ni['ciphertext'] and canonical_sha(cert)==row['null_certificate']['sha256'] and sha(ROOT/row['null_certificate']['path'])==row['null_certificate']['sha256']
   ex=None
   if child is not None:
    ex=excludes_parent(m,pt,child,catalogue(m,fam)[:cnt]);assert ex is not None,'Strictnullparentplaintextnotexcluded';bp=G/f'outputs/PARENT_EXCLUSION_{label(row)}_{row["phase"]}_{row["i"]}.json';write(bp,dict(contradictions=ex));exclusions.append(dict(model=m,family=fam,count=cnt,seed=row['nullseed'],all_hidden_reset_pairs=cnt*83,certificate=pin(bp)))
@@ -93,7 +95,7 @@ def seed_replay():
    try:child,cert=strict_null(ct,row['seed'])
    except ValueError as e:child=None;cert=json.loads(str(e))
    except RuntimeError as e:child=None;cert=dict(status='NULL_BUILD_ATTEMPT_CAP',seed=row['seed'],error=str(e),no_redraw=True)
-   assert child==read(ROOT/row['input']['path'])['ciphertext'] and cert==read(ROOT/row['certificate']['path']);nr.append(dict(seed=row['seed'],replayed=True))
+   assert child==read(ROOT/row['input']['path'])['ciphertext'] and canonical_sha(cert)==row['certificate']['sha256'] and sha(ROOT/row['certificate']['path'])==row['certificate']['sha256'];nr.append(dict(seed=row['seed'],replayed=True))
   write(R/'EYE_NULL_REPLAY1121.json',dict(status='PASS',rows=nr,source_packet_reimports=0))
  clock('stage6_seed_replay_complete',cases=len(rows),parent_exclusions=len(exclusions))
 

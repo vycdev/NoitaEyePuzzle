@@ -1,0 +1,17 @@
+{
+  "cause": "The replay harness compared in-memory run tuples to JSON-decoded lists. Child ciphertext is identical and canonicalJSONcertificate is identical; the separate104-case regenerationhashcheck had alreadypassed.",
+  "diagnostic": {
+    "canonical_certificate_equal": true,
+    "child_equal": true,
+    "raw_certificate_equal": false
+  },
+  "failure": {
+    "bytes": 1608,
+    "path": "generated/wd1121/stage6_initial_replay_failure.log",
+    "sha256": "ff0885576d8824717680875c98968a201966664fb04df2896e3e9c87e9643481"
+  },
+  "model_or_budget_changes": 0,
+  "repair": "Compare the canonicalJSONSHA256using the exactfrozenwriterformat;retain allsource/key/nullinputs and solveroutputsunchanged. Applythe samefix to Eye-nullcertificate replay.",
+  "scientific_control_mismatches": 0,
+  "status": "HARNESS_REPAIRED_BEFORE_FINAL_CREDIT"
+}
