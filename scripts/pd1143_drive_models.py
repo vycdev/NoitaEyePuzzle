@@ -132,7 +132,9 @@ def cp_model(d,ct,n=83,A=27,observed=None):
                 selected=model.NewIntVar(0,n-1,f'sel{b}_{t}');model.AddElement(p,keys,selected)
             if observed is None:
                 z=raw(g,b,t,n,start);model.AddAllowedAssignments([aa[t],selected],[(a,(z-B[a])%n) for a in range(A)])
-            else:model.AddAllowedAssignments([aa[t],selected,zz[t]],[(a,k,(B[a]+k)%n) for a in range(A) for k in range(n)])
+            else:
+                base=model.NewIntVar(0,n-1,f'base{b}_{t}');model.AddElement(aa[t],list(B),base)
+                model.AddModuloEquality(zz[t],base+selected,n)
         sources.append(aa);glyphs.append(gg)
     model.AddDecisionStrategy(keys,cp.CHOOSE_FIRST,cp.SELECT_MIN_VALUE)
     return model,keys,sources,glyphs,positions

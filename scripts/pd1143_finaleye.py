@@ -32,7 +32,17 @@ def freeze():
     write(R/'FREEZE1143.json',dict(status='FROZEN_BEFORE_SINGLE_EYE_IMPORT',routes=routes,power=[pin(R/x) for x in ['POWER1143.json','POWER_DRIVE1143.json']],gates=[pin(R/x) for x in ['OWNER_GATE1143.json','OWNER_GATE_DRIVE1143.json']],calibration=pin(R/'HORIZON_CALIBRATION1143.json'),source='Exactly data/derived/messages.json once, drop published opener per933;9bodies1027cells',framed_packet_sha256=old.PACKET_SHA,Eye_null_seeds=list(range(1143300000,1143300004)),Eye_compute_cap_seconds=2400,call_cap_seconds=10,core_call_cap_seconds=10,runtime=[pin(p) for p in sorted((ROOT/'scripts').glob('pd1143_*.py'))],owner_rule_sha256=read(R/'PINS1143.json')['owner_rule_sha256'],prediction='Unexamined legal-key existence at earned frozen horizons/fullpacket. No Eye payload has been read or reconstructed in this step. Published933framing, forks, mask, shifted copies, flatness and nodoubles already exposed; no heldout Eye claim.',routes_rule='A passed fresh owner gate earns one1027decode; otherwise only a previously settled exclusion-power horizon. Failed gates remain failed, WALLs not queried. SAT on an exclusion route is only a lead with its synthetic rates.',certificates='Deferred: exhaustive83offset sparse domain core and literal deletion witnesses. Drive: sparse exact physical CP model, omitted glyphs/source existential; deletionminimal core and literal complete-key witnesses. Any unresolved certificate earns no checked exclusion.',no_fit='No changes to bank, key prior, phase, source, horizon, score, solver, budget or route after this push. A27v3 report only on gated legal text.'))
     checkpoint('stage5 FREEZE1143 consolidated routes and synthetic rates before one Eye import')
 
-def import_once():old.import_once()
+def import_once():
+    old.import_once()
+    clock('stage5_Eye_null_seed_replay_before')
+    seal=read(R/'EYE_INPUT_SEAL1143.json');parent=read(ROOT/seal['packet']['path'])['ciphertext'];rows=[]
+    for r in seal['nulls']:
+        child,cert=old.strict_null(old.DESIGNS[0],parent,r['seed'])
+        p=G/f'outputs/Eye_null_seed_replay_{r["case"]}.json';c=G/f'outputs/Eye_null_seed_replay_cert_{r["case"]}.json';write(p,dict(ciphertext=child));write(c,cert)
+        assert pin(p)['sha256']==r['input']['sha256'] and pin(c)['sha256']==r['certificate']['sha256']
+        rows.append(dict(case=r['case'],seed=r['seed'],input=pin(p),certificate=pin(c)))
+    write(R/'EYE_NULL_SEED_REPLAY1143.json',dict(status='PASS',rows=rows,original_raw_reads_added=0,stage='Stage5 only, beforeStage6'))
+    checkpoint('stage5 strict Eye-parent null seed replay within the allowed Eye stage')
 
 def run():
     clock('stage5_frozen_calls_before');old.frozen(R/'FREEZE1143.json');old.frozen(R/'EYE_INPUT_SEAL1143.json');inp=read(R/'EYE_INPUT_SEAL1143.json');tick=time.monotonic();rows=[];remaining=[];minimal=[]
