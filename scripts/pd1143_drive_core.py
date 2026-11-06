@@ -6,9 +6,28 @@ computed from removed ciphertext as an unconditional core premise.
 """
 from pd1143_drive_models import *
 
-def core(d,ct,seconds=10):
+def core(d,ct,seconds=10,deadline=None):
+    # Opening clocks are independent paid dials for every feedback rule.
+    # A contradiction using only these cells needs no assumed later phase.
+    import pd1143_models as opening
+    trimmed=[row[:49] for row in ct]
+    if opening.solve(d,trimmed)['status']=='UNSAT':
+        cert=opening.core(d,trimmed);cert.update(direct_opening_core=True,core_size=len(cert['atoms']))
+        for deletion in cert['deletions']:
+            key=[0]*d['period'];key[cert['phase']]=deletion['phase_offset']
+            pt=[[0]*len(row) for row in ct]
+            for atom in deletion['witness_atoms']:pt[atom['body']][atom['clock']]=atom['source_rank']
+            completed=literal(d,key,pt)
+            assert all(completed[a['body']][a['clock']]==a['glyph'] for a in deletion['witness_atoms'])
+            deletion.update(complete_key=key,complete_plaintext=pt,complete_ciphertext=completed,literal_full_extension_checked=True)
+        return cert
     observed={(b,t) for b,row in enumerate(ct) for t in range(len(row))}
-    physical=d|dict(direct_observed=True)
+    physical=d|dict(direct_observed=True,sparse_automatic=True)
+    def ask(observed,assumptions=False):
+        remaining=seconds if deadline is None else min(seconds,deadline-time.monotonic()-2)
+        if remaining<=0:return dict(status='UNKNOWN_TIME',complete=False,reason='Stage5shareddeadline')
+        adapter=d|dict(sparse_automatic=True) if assumptions else physical
+        return cp_solve(adapter,ct,seconds=remaining,observed=observed)
     if d['source']!='P':
         by=collections.defaultdict(list)
         for phase,allowed,atom in constraints(d,ct):by[phase].append((set(allowed),atom))
@@ -32,21 +51,31 @@ def core(d,ct,seconds=10):
             start=49 if d['source']=='E' else max(49,t-3)
             kept.update((b,u) for u in range(start,t))
     else:
-        initial=cp_solve(d,ct,seconds=seconds,observed=observed)
+        initial=ask(observed,assumptions=True)
         kept={(b,t) for b,t,g in initial.get('assumption_core',[])} if initial['status']=='UNSAT' else observed
     removals=[]
-    check=cp_solve(physical,ct,seconds=seconds,observed=kept)
+    check=ask(kept)
     if check['status']!='UNSAT':return dict(status='CORE_WALL',initial_core=sorted(kept),check=check)
+    if len(kept)>16:
+        width=max(1,len(kept)//2)
+        while width>=1 and len(kept)>16:
+            changed=False;ordered=sorted(kept)
+            for first in range(0,len(ordered),width):
+                chunk=set(ordered[first:first+width]);trial=kept-chunk
+                if not trial:continue
+                o=ask(trial)
+                if o['status']=='UNSAT':kept=trial;changed=True
+            if not changed:width//=2
     for atom in sorted(kept):
-        trial=kept-{atom};o=cp_solve(physical,ct,seconds=seconds,observed=trial)
+        trial=kept-{atom};o=ask(trial)
         if o['status']=='UNSAT':kept=trial;removals.append(dict(atom=atom,removed=True))
         elif o['status']=='SAT':removals.append(dict(atom=atom,removed=False))
         else:return dict(status='CORE_WALL',initial_core=sorted(kept),during_deletion=atom,removals=removals)
-    final=cp_solve(physical,ct,seconds=seconds,observed=kept)
+    final=ask(kept)
     assert final['status']=='UNSAT'
     deletions=[]
     for atom in sorted(kept):
-        o=cp_solve(physical,ct,seconds=seconds,observed=kept-{atom})
+        o=ask(kept-{atom})
         if o['status']!='SAT':return dict(status='CORE_WALL',during_final_deletion=atom)
         completed=o['completed_ciphertext'];assert literal(d,o['key'],o['plaintext'])==completed
         assert all(completed[b][t]==ct[b][t] for b,t in kept-{atom})

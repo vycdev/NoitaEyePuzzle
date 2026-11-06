@@ -7,6 +7,11 @@ language scores, cribs or supplied keys. Development controls earn no credit.
 from pd1143_drive_models import *
 def solve_power(d,ct,n=83,A=27,seconds=9,all_keys=False):
     if d['source']!='P':return solve(d,ct,n,A,seconds=seconds,all_keys=all_keys)
+    # Necessary exact opening constraint, independent of later text clocks.
+    import pd1143_models as opening
+    prefix=[row[:d.get('opening',49)] for row in ct]
+    if opening.solve(d,prefix,n,A)['status']=='UNSAT':
+        return dict(status='UNSAT',complete=True,key_count=0,seconds=0.0,proof='Independent paid opening dial intersection empty; later feedback cannot repair an earlier emission.')
     from ortools.sat.python import cp_model as cp
     tick=time.monotonic();m,keys,aa,gg,pos=cp_model(d,ct,n,A);s=cp.CpSolver();s.parameters.num_search_workers=1;s.parameters.max_time_in_seconds=seconds;s.parameters.random_seed=1143;s.parameters.search_branching=cp.AUTOMATIC_SEARCH
     found=[]

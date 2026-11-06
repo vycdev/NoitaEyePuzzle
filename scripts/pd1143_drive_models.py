@@ -145,7 +145,7 @@ def cp_model(d,ct,n=83,A=27,observed=None):
 def cp_solve(d,ct,n=83,A=27,seconds=10,all_keys=False,observed=None):
     from ortools.sat.python import cp_model as cp
     tick=time.monotonic();m,keys,aa,gg,pos=cp_model(d,ct,n,A,observed);s=cp.CpSolver();s.parameters.num_search_workers=1;s.parameters.max_time_in_seconds=seconds;s.parameters.random_seed=1143
-    s.parameters.search_branching=cp.FIXED_SEARCH
+    s.parameters.search_branching=cp.AUTOMATIC_SEARCH if d.get('sparse_automatic',False) else cp.FIXED_SEARCH
     found=[]
     class Capture(cp.CpSolverSolutionCallback):
         def on_solution_callback(self):found.append([self.Value(k) for k in keys])

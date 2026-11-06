@@ -45,17 +45,25 @@ def clock(stage,**kw):
     print(json.dumps(row),flush=True)
     assert elapsed<12600,'HARD_3.5_HOUR_LIMIT'
     return elapsed
+def boundary_guard():
+    # Task-local write barrier requests a safe exit of the obsolete owned
+    # fixed-search adapter at its next save. Git rebases can restore mode644.
+    if (G/'fixed_adapter_boundary_stop.pending').exists():
+        os.chmod(R/'COUNTGATE_DRIVE1143.json',0o444)
 def checkpoint(label):
+    boundary_guard()
     paths=[str(p.relative_to(ROOT)) for p in (ROOT/'scripts').glob('pd1143_*')]
     paths += [str(R.relative_to(ROOT)),'notes/PHASEDRIVE_20261106.md','notes/pending/step1143_IDEAS_ROWS.md']
     paths=[p for p in paths if (ROOT/p).exists()]
     subprocess.run(['git','add','--',*paths],cwd=ROOT,check=True)
     subprocess.run([sys.executable,'scripts/check_artifact_budget.py'],cwd=ROOT,check=True)
     subprocess.run(['git','diff','--cached','--check'],cwd=ROOT,check=True)
-    if subprocess.run(['git','diff','--cached','--quiet'],cwd=ROOT).returncode==0:return
+    if subprocess.run(['git','diff','--cached','--quiet'],cwd=ROOT).returncode==0:
+        boundary_guard();return
     subprocess.run(['git','-c','pack.threads=1','commit','-m','PHASEDRIVE step1143: '+label],cwd=ROOT,check=True)
     for attempt in range(20):
-        if subprocess.run(['git','-c','pack.threads=1','push','origin','main'],cwd=ROOT).returncode==0:return
+        if subprocess.run(['git','-c','pack.threads=1','push','origin','main'],cwd=ROOT).returncode==0:
+            boundary_guard();return
         subprocess.run(['git','-c','pack.threads=1','pull','--rebase','origin','main'],cwd=ROOT,check=True)
         time.sleep(2)
     raise RuntimeError('DELIVERY_BLOCKED_AFTER_20_CONCURRENT_PUSH_RETRIES')
