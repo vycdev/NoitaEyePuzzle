@@ -10,7 +10,7 @@
     "path": "generated/cn1139/batch",
     "sha256": "984886e5ae57ec8669677adc3b79d589c0064e3ce470a59e6b210f764d855b5f"
   },
-  "bytes": 2653849149,
+  "bytes": 2653850822,
   "dependencies": {
     "clang": "Apple clang version 21.0.0 (clang-2100.3.34.2)",
     "numpy": "2.5.4",
@@ -32,7 +32,7 @@
   "index": {
     "bytes": 1414962,
     "path": "generated/cn1139/generated_manifest.json",
-    "sha256": "f55f044537f5ee2ce0490308718254978dd03bc7cf4eb5cc239384ff11f3ac50"
+    "sha256": "5db45ff839b1a47488d1b05a438483b0e9656788c151d20dc0139eec70a2876a"
   },
   "null_seeds": [
     1139150000,
@@ -56,13 +56,14 @@
     "OnlyafterauthorizedpushedFREEZE1139:cn1139_eye.py freeze/run",
     "python -B scripts/cn1139_finish_replay.py",
     "python -B scripts/cn1139_interrupted_replay.py",
-    "python -B scripts/cn1139_close.py"
+    "python -B scripts/cn1139_close.py",
+    "python -B scripts/cn1139_manifest_final.py (after producer console logs close; do not redirect its stdout to generated storage)"
   ],
   "scripts": [
     {
-      "bytes": 37400,
+      "bytes": 37559,
       "path": "scripts/cn1139_close.py",
-      "sha256": "8a14ea0855dd1a02d52a7edb9738808e399f10f9eb79d6242a37036529aa49c3"
+      "sha256": "01041678ee809c6c5af258cc6d1a13d9b897d7c3c1e987c0fa76ff4df99fb932"
     },
     {
       "bytes": 3949,
@@ -103,6 +104,11 @@
       "bytes": 2717,
       "path": "scripts/cn1139_language.py",
       "sha256": "21e56538020e32c87318900b3106c10c05e83956656a0277222ef7a24e0ba416"
+    },
+    {
+      "bytes": 2360,
+      "path": "scripts/cn1139_manifest_final.py",
+      "sha256": "59c1e44acb7a918172e8c59e9b4c5ffc89b01771ae229f77368edb11d38964bc"
     },
     {
       "bytes": 17931,
