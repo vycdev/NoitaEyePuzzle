@@ -37,8 +37,22 @@ def algebra():
             closures.append([0,i,j,0])
         assert len(closures)>=7
         H0=compose(E[1],inverse(E[0]));H1=compose(E[2],inverse(E[1]));assert H0!=H1
+        wrong=[]
+        for s in range(18):
+            S=[w[(x+s)%83] for x in range(83)]
+            wrong.append(compose(inverse(S),compose(Q,S)) if ret else compose(Q,S))
+        assert wrong!=E
         rows.append(dict(path='RETURN' if ret else 'FORWARD',wiring=w,end=Q,states=list(range(18)),defined_comparisons=defined,noncommuting=noncommuting,zero_net_offset_closures=closures,offset1_transport_depends_on_clock=True,faults=dict(omitting_exit_contact_shift_changes_model=True,treating_partial_copy_maps_as_universal_offset_maps_refuted=True),qualification='Exact state-map algebra counterexample, not a34character printed copy witness. It forbids the false commutation exclusion; it does not certify actual Eye legality. Additional rotors may be identity and CAM/H may use constant fast-rotor advance, so the counterexample embeds in every nondegenerate listed class.'))
-    write(R/'ROTOR_ALGEBRA1153.json',dict(status='PASS',rows=rows,identity_return='F^-1 I F=I for every state and every wiring; after arbitrary B and O there are at most27labels over the entire packet. This exactly contradicts83labels for all9return/identity classes.'))
+    # Two independent implementation faults in the degenerate identity path:
+    # omit its return path, or substitute forward for inverse wiring.
+    R2=[2*x%83 for x in range(83)];correct=[0]*83
+    omitted=[circuit(R2,s,list(range(83)),False)[0] for s in range(83)]
+    wrong_inverse=[]
+    for s in range(83):
+        S=circuit(R2,s,list(range(83)),False);wrong_inverse.append(S[S[0]])
+    assert len(set(omitted))==83 and len(set(wrong_inverse))==83
+    assert all(circuit(R2,s,list(range(83)),True)[0]==0 for s in range(83))
+    write(R/'ROTOR_ALGEBRA1153.json',dict(status='PASS',rows=rows,identity_return_faults=dict(omitted_return_path_support=83,forward_instead_of_inverse_support=83,correct_support=1),identity_return='F^-1 I F=I for every state and every wiring; after arbitrary B and O there are at most27labels over the entire packet. This exactly contradicts83labels for all9return/identity classes.'))
 
 def enumeration(cid,case):
     cl=next(c for c in classes() if c['id']==cid);exe=G/'rotor_enum'

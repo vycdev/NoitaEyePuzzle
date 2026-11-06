@@ -1,6 +1,7 @@
 """Priced exact rotor decoder draft; reduced enumeration and iid diagnostics only."""
 from fd3b_1153_rotor import *
 from fd3b_1153_count import random_packet
+from fd3b_1153_models import digs
 
 def invcount(n):
     a,b=1,1
@@ -97,6 +98,7 @@ def exact(cl,ct,cap=.1,n=83,A=27,slice_naming=False):
         plain.append(aa)
     solver=cp_model.CpSolver();solver.parameters.num_search_workers=1;solver.parameters.max_time_in_seconds=cap;solver.parameters.random_seed=1153
     status=solver.solve(m)
+    assert status!=cp_model.MODEL_INVALID,solver.response_stats()
     if status==cp_model.INFEASIBLE:return dict(status='UNSAT',seconds=time.monotonic()-started)
     if status not in [cp_model.OPTIMAL,cp_model.FEASIBLE]:return dict(status='UNKNOWN',execution_status='CAPPED',seconds=time.monotonic()-started,solver_status=solver.status_name(status))
     v=solver.value;key=dict(bank=[v(x) for x in bank],rotors=[[v(x) for x in row] for row in RR],end=[v(x) for x in Q],output=inverse([v(x) for x in Oinv]),initials=[[v(x) for x in row] for row in initials],cam=[sum(v(x)<<i for i,x in enumerate(row)) for row in cam] if cam else [])
