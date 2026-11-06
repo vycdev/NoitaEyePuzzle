@@ -3,6 +3,14 @@ from pc1118_builder import *
 from pc1118_controls import literal,literal_inverse
 import pc1118_readability as cards
 
+def prose(text):
+ """Expand compact receipt notation in the human-readable report only."""
+ changes={'exactfullreencryption':'exact full re-encryption','pluscertifiedequivalence':' plus certified equivalence','fullreencryption':'full re-encryption','gatecredit':'gate credit','gatecases':'gate cases','gatecohort':'gate cohort','plantseeds':'plant seeds','nullseeds':'null seeds','strictnull':'strict null','truekeysretained':'true keys retained','truekeys':'true keys','sourcewords':'source words','keycap':'key cap','countsexact':'counts exact','callsrecount':'calls recount','first49':'first 49','openingforks':'opening forks','lockedspanborders':'locked span borders','nonrenaming':'non-renaming','Eye-parentnulls':'Eye-parent nulls','Eyeparentnulls':'Eye-parent nulls','Eye-parentnull':'Eye-parent null','Eyemembers':'Eye members','primaryunknowncalls':'primary unknown calls','corefloor':'core floor','NOTRUN':'NOT RUN','noFREEZE':'no FREEZE','bookcohorts':' book cohorts','full_source':'full_source','reducedpackets':'reduced packets','supplied-keypackets':'supplied-key packets','provenfaults':'proven faults','historicalcounts':'historical counts','gateplants':'gate plants','gatecases':'gate cases','source-copy':'source-copy','*numberofspans':' × number of spans','countsexact':'counts exact','full_source_copies':'full_source_copies','bodyseeds':'body seeds','per-call':'per-call'}
+ for a,b in changes.items():text=text.replace(a,b)
+ text=re.sub(r'(\d)(?=(?:seconds|minutes|hours|characters|character|plants|plant|keys|key|fresh|true|training|source|strict|other|workers|worker|retained|members|member|calls|call|spans|span|reduced|supplied|fault|historical|independent|opening|gate|Eye|primary|unknown|nulls|null|cores|core|bodies|body|quotes|quote|changed|proven|detected|word|case|parent|glyph|ranks|rank|deletion|leave|verification|LETTER|observations|grid|iterations|iteration|framing|full|merged|closure))',r'\1 ',text)
+ text=re.sub(r'\b(all|limit|steps|per|every|zero|of|on)(?=\d)',r'\1 ',text)
+ return text
+
 def guards():
  p=read(R/'PILOT1118.json');assert p['status']=='PASSCORE_WALL'
  clock('stage4_before',prerequisite=p['status']);write(R/'STAGE4_GUARD1118.json',dict(status='NOT_RUN',reason='Stage3 did not end POWERED_AND_PRICED; actual packet access forbidden by task',Eye_reads=0,census_calls=0,unresolved_members=341,OPEN=0,DEAD=0,Eye_parent_nulls=0,FREEZE1118_issued=False));checkpoint('stage4 access guard remains closed')
@@ -58,7 +66,7 @@ def replay():
  manifest=[]
  for p in sorted(G.rglob('*')):
   if p.is_file()and p.name!='close.log':manifest.append(pin(p))
- write(R/'GENERATED_MANIFEST1118.json',dict(root=str(G.relative_to(ROOT)),excluded_live_logs=['generated/pc1118/close.log'],files=manifest,bytes=sum(x['bytes']for x in manifest),regeneration=[PY+' scripts/pc1118_stage0.py',PY+' scripts/pc1118_builder.py',PY+' scripts/pc1118_experiment.py calibrate',PY+' scripts/pc1118_readability.py',PY+' scripts/pc1118_controls.py',PY+' scripts/pc1118_experiment.py calibration',PY+' scripts/pc1118_timing.py',PY+' scripts/pc1118_experiment.py seal',PY+' scripts/pc1118_experiment.py run',PY+' scripts/pc1118_close.py'],qualification='Network catalogue versions and reserved cohort IDs are pinned in receipts; exact regeneration uses those saved IDs. All bulk, caches and temporary files repository-local. No Eye input in generated tree.',dependencies=dict(python=sys.version,max_workers=2,CP_SAT_workers_per_process=1),seeds=read(R/'RESERVATIONS1118.json')['seeds']))
+ write(R/'GENERATED_MANIFEST1118.json',dict(root=str(G.relative_to(ROOT)),excluded_live_logs=['generated/pc1118/close.log'],files=manifest,bytes=sum(x['bytes']for x in manifest),regeneration=[PY+' scripts/pc1118_stage0.py',PY+' scripts/pc1118_builder.py',PY+' scripts/pc1118_experiment.py calibrate',PY+' scripts/pc1118_readability.py',PY+' scripts/pc1118_controls.py',PY+' scripts/pc1118_experiment.py calibration',PY+' scripts/pc1118_timing.py',PY+' scripts/pc1118_experiment.py seal',PY+' scripts/pc1118_experiment.py run',PY+' scripts/pc1118_close.py'],launch_environment=dict(PYTHONDONTWRITEBYTECODE='1'),qualification='Network catalogue versions and reserved cohort IDs are pinned in receipts; exact regeneration uses those saved IDs. All bulk, caches and temporary files repository-local. No Eye input in generated tree.',dependencies=dict(python=sys.version,max_workers=2,CP_SAT_workers_per_process=1),seeds=read(R/'RESERVATIONS1118.json')['seeds']))
  clock('stage6_validation_complete',literal_characters=literal_characters,plant_replays=len(source_replays),null_replays=len(null_replays));return phase_recounts
 
 def report():
@@ -116,17 +124,17 @@ Independent literal replay verifies **{valid['literal_characters']:,}characters*
 
 NEXT: Measure whether supplied passage offsets and core choices make the retained LETTER_TICK plant keys easy to recover, before another unknown-core recovery attempt.
 '''
- (ROOT/'notes/PASSCORE_20261106.md').write_text(text)
- (ROOT/'notes/pending/step1118_IDEAS_ROWS.md').write_text(f'''# Step1118 lane2 handoff
+ (ROOT/'notes/PASSCORE_20261106.md').write_text(prose(text))
+ (ROOT/'notes/pending/step1118_IDEAS_ROWS.md').write_text(f'''# Step 1118 lane 2 handoff
 
-PASSCORE built8calibration and4pilot packets matching all36Eye opening forks and the first49mask, with every natural-prose fragment and seam disclosed. Its optional24character/trim4/one-break/55%core rule retained7/8trainingkeys, but the sealed pilot ended{pilot['status']}; no Eye input or owner gate was accessed.
+PASSCORE built eight calibration plants and four pilot plants matching all 36 Eye opening forks and the first-49 mask, with every prose fragment and join recorded. Its frozen optional-core rule retained 7/8 training keys, but the fresh pilot ended {pilot['status']}; no Eye input, gate or decode was run.
 
 | Tier | Idea | Expected observation / test | Result | Numerical receipt |
 |---|---|---|---|---|
-|1|BUILDER1118 reusable gate-cohort builder with disclosed natural-prose joins|Ciphertext-only lengths,no doubles,36forks,first49mask; report detector ranges separately|UNCLEAR: framing works; source and detected-span priors conditional|{builder['qualified']}/8calibration,{pb['qualified']}/4pilot qualify; Eye18spans25–34; counts/ranges in BUILDER receipts|
-|1|PASSCORE optional passage-core hypotheses for341LETTER_TICK members|Trim<=4eachend,min24,onebreak,ceil55%floor; exactCP+SELECTOR1076; fresh4plant/4strictnull pilot|UNCLEAR/{pilot['status']}; no family exclusion or recovery-gate credit|7/8trainingkeysretained;12exhaustive+4supplied+4faultcontrols;168historicalcounts; pilot{sum(p['success']for p in pl)}/4recovery,{sum(n['success']for n in nu)}/4nullsuccess; statuses{pilot['status_counts']}|
+|1|BUILDER1118 reusable gate-cohort builder with disclosed prose joins|Ciphertext-only lengths, no doubles, 36 forks, first-49 mask; report detector ranges separately|UNCLEAR: framing works; source and detected-span priors remain conditional|{builder['qualified']}/8 calibration, {pb['qualified']}/4 pilot qualify; Eye comparator: 18 spans, 25–34 characters; distributions in BUILDER receipts|
+|1|PASSCORE optional passage cores for 341 LETTER_TICK members|Trim at most 4 each end, minimum 24, one differing letter, 55% floor; exact CP and SELECTOR1076; fresh 4-plant/4-null pilot|UNCLEAR / {pilot['status']}; no family exclusion or recovery-gate credit|7/8 training keys retained; 12 exhaustive + 4 supplied + 4 fault controls, repeated under chosen presolve mode; 168 historical counts reproduced; pilot {sum(p['success']for p in pl)}/4 recovery, {sum(n['success']for n in nu)}/4 null success; statuses {pilot['status_counts']}|
 
-{readability_sentence} ZeroEye reads/calls/deaths,341unresolved. Report:notes/PASSCORE_20261106.md; receipts:results/passcore_1118_20261106/; bulk:generated/pc1118/.
+{readability_sentence} Zero Eye reads, calls or deaths; 341 unresolved members. Report: notes/PASSCORE_20261106.md; receipts: results/passcore_1118_20261106/; bulk: generated/pc1118/.
 
 NEXT: Measure whether supplied passage offsets and core choices make the retained LETTER_TICK plant keys easy to recover, before another unknown-core recovery attempt.
 ''')
