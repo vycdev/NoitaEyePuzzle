@@ -1,0 +1,47 @@
+{
+  "completion": "Unused glyphs assigned unoccupied initial sites in ascending glyph/site order; never affects ciphertext.",
+  "final_selection": "Unchanged SELECTOR1076 sum of all nine body log probabilities, highest wins. Ties flattened plaintext lexicographic then completed glyph->site naming. Report top5. A27v3 report only.",
+  "implementation": [
+    {
+      "bytes": 7754,
+      "path": "scripts/nb1112_native.cpp",
+      "sha256": "741c224ac7e87182a63975f833665bec838771b98c901be16beaabb1dfca6a5e"
+    },
+    {
+      "bytes": 2150,
+      "path": "scripts/nb1112_model.py",
+      "sha256": "5f49bca281d87f615c237bad2ff48a04d206c9eb66bd0239348a9a6f8699fc53"
+    },
+    {
+      "bytes": 1053,
+      "path": "scripts/nb1112_readability.py",
+      "sha256": "7552f880d0164ccc7b26e03e7b25b321a1d5a49bb617609c09463a365a40ee49"
+    }
+  ],
+  "native": {
+    "bytes": 92472,
+    "path": "generated/nb1112/namebeam",
+    "sha256": "d6c70e931bc8eb2794ceaf690df07114197b4c9d1670a516c704aa13fdb6bc1b"
+  },
+  "pilot_pass": "One width: >=3/4plants top-selected >=98% plus certified ciphertext equivalence; no readable top null; 122member sweep forecast <=2700s with2workers. Otherwise NAMEBEAM_WALL.",
+  "pruning": "Process occurrences in (local clock,body) order. Branch only on first observed glyph, over every unoccupied initial site currently in ranks0..26; reject out-of-bank every occurrence. Keep W highest trie-prefix log-likelihoods. Shared identical ciphertext-prefix edges score once. Partial ties: prior beam order then rank. No oracle injection.",
+  "selector_reference": {
+    "bytes": 4169,
+    "path": "results/free_select_1076_20261105/SELECTOR1076.json",
+    "sha256": "0e7a8b82e3df12d0aff5aab86c7a477668f16acef64ff9bf0e4f2857d333cb56"
+  },
+  "selector_table": {
+    "bytes": 119206296,
+    "path": "generated/nb1112/tables/selector27.bin",
+    "sha256": "5d1340fbcfc43f6406136809f4f3dd4edbe33a2b9d649a3ba95ffe1dfb55426a"
+  },
+  "stage2_widths": [
+    256,
+    4096,
+    65536
+  ],
+  "status": "ENGINEERING_FROZEN_BEFORE_PILOT",
+  "telemetry": "Optional exposed-development truth map only tags and counts candidates. It never affects scores, sorting, pruning, completion or selection.",
+  "threads": 1,
+  "workers": 1
+}

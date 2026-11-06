@@ -1,0 +1,277 @@
+{
+  "disagreements": 0,
+  "exhaustive_top5": true,
+  "fixes": 0,
+  "full_size_supplied": [
+    {
+      "case": 0,
+      "characters": 1027,
+      "exact": true,
+      "member": "LACED_SHUTTLE_00",
+      "output": {
+        "bytes": 3230,
+        "path": "generated/nb1112/outputs/supplied0.json",
+        "sha256": "e8ae3180dba57eef9ea5cf960f07d0d3555d249d5457e92a56a8f637bb8ed191"
+      }
+    },
+    {
+      "case": 1,
+      "characters": 1027,
+      "exact": true,
+      "member": "CROSSING_WEFT_15",
+      "output": {
+        "bytes": 3243,
+        "path": "generated/nb1112/outputs/supplied1.json",
+        "sha256": "100d51066c1875ce56deb76e150d2e467ad5b0dc5cbdb49e00655d2cbe5ccb21"
+      }
+    },
+    {
+      "case": 2,
+      "characters": 1027,
+      "exact": true,
+      "member": "COUNTERMATRIX_13",
+      "output": {
+        "bytes": 3240,
+        "path": "generated/nb1112/outputs/supplied2.json",
+        "sha256": "69b0fbf51be191f1add228b4ede6460c43cba992a9a22f86f4ba4f4878b13203"
+      }
+    },
+    {
+      "case": 3,
+      "characters": 1027,
+      "exact": true,
+      "member": "FIRN_FOLD_10",
+      "output": {
+        "bytes": 3248,
+        "path": "generated/nb1112/outputs/supplied3.json",
+        "sha256": "ab41335e797e59f8eb8a5d1b357a36d8a0324c9155882b18cd51df3816ad2037"
+      }
+    }
+  ],
+  "language_off": true,
+  "proven_faults": [
+    {
+      "case": 0,
+      "member": "LACED_SHUTTLE_00",
+      "no_legal_naming": true,
+      "output": {
+        "bytes": 169,
+        "path": "generated/nb1112/outputs/fault0.json",
+        "sha256": "6702598dbd4043b04c887191c1afacdc467cc0881de5bca441813f59da6659c8"
+      },
+      "proof": {
+        "bytes": 937,
+        "path": "generated/nb1112/fault0_proof_before_call.json",
+        "sha256": "01944818077e11e5ac008b8b4202a93ee428b99fef9002c03022751b2307b1e8"
+      }
+    },
+    {
+      "case": 1,
+      "member": "CROSSING_WEFT_15",
+      "no_legal_naming": true,
+      "output": {
+        "bytes": 178,
+        "path": "generated/nb1112/outputs/fault1.json",
+        "sha256": "4c430c0c9a1a5b88934ded902ba09f9b60ac0413e74462576084c5f48a9c16ab"
+      },
+      "proof": {
+        "bytes": 937,
+        "path": "generated/nb1112/fault1_proof_before_call.json",
+        "sha256": "7eb7051612b9bb2c5e3e18c59109b935535fccdc512c80eac6aba4e6fae49b34"
+      }
+    },
+    {
+      "case": 2,
+      "member": "COUNTERMATRIX_13",
+      "no_legal_naming": true,
+      "output": {
+        "bytes": 178,
+        "path": "generated/nb1112/outputs/fault2.json",
+        "sha256": "f2b0ab63d7072720df196a84cad2d958c4e8789861abb3bb7160edafceafcc1b"
+      },
+      "proof": {
+        "bytes": 937,
+        "path": "generated/nb1112/fault2_proof_before_call.json",
+        "sha256": "8e463d4f1c0502c030be51b33d2238aa100cc88164253f38400fab1c9a924546"
+      }
+    },
+    {
+      "case": 3,
+      "member": "FIRN_FOLD_10",
+      "no_legal_naming": true,
+      "output": {
+        "bytes": 170,
+        "path": "generated/nb1112/outputs/fault3.json",
+        "sha256": "32f02c761725172d236244acfc7a3498d5dad48d24791f59566e7dad3129689d"
+      },
+      "proof": {
+        "bytes": 937,
+        "path": "generated/nb1112/fault3_proof_before_call.json",
+        "sha256": "bc20c2a4461a4b93e5a3a128d104c2f2b2ee76cd260e298a3aa4d8eac29d6c69"
+      }
+    }
+  ],
+  "reduced": [
+    {
+      "A": 3,
+      "case": 0,
+      "enumerated": 5040,
+      "full_legal_namings": 1,
+      "language_off_counts_match": true,
+      "mutant": {
+        "bytes": 173,
+        "path": "generated/nb1112/outputs/mutant0.json",
+        "sha256": "1fa09ea66bcaff883e56dbc65fa38c30902d2abe96d587c57e0609114160d3b2"
+      },
+      "n": 7,
+      "observed_prefixes": 1,
+      "output": {
+        "bytes": 324,
+        "path": "generated/nb1112/outputs/control0.json",
+        "sha256": "2607b3778fcb2a68092c8d02a94293a47d31491176b384f320f0368891082815"
+      },
+      "top5_match": true
+    },
+    {
+      "A": 3,
+      "case": 1,
+      "enumerated": 5040,
+      "full_legal_namings": 2,
+      "language_off_counts_match": true,
+      "mutant": {
+        "bytes": 183,
+        "path": "generated/nb1112/outputs/mutant1.json",
+        "sha256": "d472155fcee0e3e11b418d0279a4e7279aa7da6bda3e57af759345de8a978fab"
+      },
+      "n": 7,
+      "observed_prefixes": 2,
+      "output": {
+        "bytes": 473,
+        "path": "generated/nb1112/outputs/control1.json",
+        "sha256": "d47327757b9d00eabe9a6e9316f8e2e83340dcd399e3517571ed33d559c1ca5e"
+      },
+      "top5_match": true
+    },
+    {
+      "A": 3,
+      "case": 2,
+      "enumerated": 5040,
+      "full_legal_namings": 2,
+      "language_off_counts_match": true,
+      "mutant": {
+        "bytes": 183,
+        "path": "generated/nb1112/outputs/mutant2.json",
+        "sha256": "d738e8221c4077f6bde0da045c262b4492f3ad44308e9e2e83afd09d4c36f6af"
+      },
+      "n": 7,
+      "observed_prefixes": 2,
+      "output": {
+        "bytes": 484,
+        "path": "generated/nb1112/outputs/control2.json",
+        "sha256": "6a908d7a8c5d02d9575bf07487c5b8e3e38a6e2fa7670f12408f396ee0f11880"
+      },
+      "top5_match": true
+    },
+    {
+      "A": 3,
+      "case": 3,
+      "enumerated": 5040,
+      "full_legal_namings": 1,
+      "language_off_counts_match": true,
+      "mutant": {
+        "bytes": 172,
+        "path": "generated/nb1112/outputs/mutant3.json",
+        "sha256": "4ec4fe10c8d5256dfd3b9f73558e0dcbf0b4e1926855be7cbd33e3858a114c87"
+      },
+      "n": 7,
+      "observed_prefixes": 1,
+      "output": {
+        "bytes": 323,
+        "path": "generated/nb1112/outputs/control3.json",
+        "sha256": "2fc8f10ba62af0802ede13fbcad3184ec9f7e1066f3dd2b67c8f7cb6f9fad289"
+      },
+      "top5_match": true
+    },
+    {
+      "A": 3,
+      "case": 4,
+      "enumerated": 5040,
+      "full_legal_namings": 2,
+      "language_off_counts_match": true,
+      "mutant": {
+        "bytes": 183,
+        "path": "generated/nb1112/outputs/mutant4.json",
+        "sha256": "1bae155fc6871adeead676901e0c27e31d21209adc729decd4eeb5b9a9e38bb3"
+      },
+      "n": 7,
+      "observed_prefixes": 2,
+      "output": {
+        "bytes": 471,
+        "path": "generated/nb1112/outputs/control4.json",
+        "sha256": "53ff104489bb9e61330cc1a992cfbd07d7243bbe806059e29c89199f0123d356"
+      },
+      "top5_match": true
+    },
+    {
+      "A": 3,
+      "case": 5,
+      "enumerated": 5040,
+      "full_legal_namings": 2,
+      "language_off_counts_match": true,
+      "mutant": {
+        "bytes": 184,
+        "path": "generated/nb1112/outputs/mutant5.json",
+        "sha256": "a048b7b1245dfca4764e694eb5faa39dbaf4233ec936da080101de011eabd4fd"
+      },
+      "n": 7,
+      "observed_prefixes": 2,
+      "output": {
+        "bytes": 485,
+        "path": "generated/nb1112/outputs/control5.json",
+        "sha256": "1c74c9cd8c02719e9cbef58a21c544fa9f8c48f92fec8f544ec99534ca6e570e"
+      },
+      "top5_match": true
+    },
+    {
+      "A": 3,
+      "case": 6,
+      "enumerated": 5040,
+      "full_legal_namings": 2,
+      "language_off_counts_match": true,
+      "mutant": {
+        "bytes": 183,
+        "path": "generated/nb1112/outputs/mutant6.json",
+        "sha256": "16ed8b15a5f8de11b545f3d83448e9ec6553c6d0602c4fe3ed7f68d010773b90"
+      },
+      "n": 7,
+      "observed_prefixes": 2,
+      "output": {
+        "bytes": 483,
+        "path": "generated/nb1112/outputs/control6.json",
+        "sha256": "df6210b694bcf0d49068624b0b829973516dc306f4534db8acc87a3dcf7573b9"
+      },
+      "top5_match": true
+    },
+    {
+      "A": 3,
+      "case": 7,
+      "enumerated": 5040,
+      "full_legal_namings": 5,
+      "language_off_counts_match": true,
+      "mutant": {
+        "bytes": 183,
+        "path": "generated/nb1112/outputs/mutant7.json",
+        "sha256": "9af4eb2a6ab18be0865cfa089c2c4f81c6c8ec7f0a2273e518c0160186feca16"
+      },
+      "n": 7,
+      "observed_prefixes": 5,
+      "output": {
+        "bytes": 929,
+        "path": "generated/nb1112/outputs/control7.json",
+        "sha256": "685a05bd49e5b9bbc6730d2381c06b910c4ac62aef48f7b9759c04252782a795"
+      },
+      "top5_match": true
+    }
+  ],
+  "status": "PASS"
+}
