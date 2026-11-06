@@ -1,11 +1,9 @@
 # Noita Eye Messages
 
-**Step1086: no readable Eye text appeared.**
+**Step1090: no readable Eye text appeared.**
 
-Six of eight recipes pass the frozen development screen. The exact swap circuit emits 3 legal development witnesses; 12/12 strict nulls exhaust empty. Fresh pilot results: BANK1: 0/4. Pilot cohorts 1, fresh gates 0, actual Eye calls 0. Caps never establish emptiness, exact class totals, or plaintext unidentifiability.
+Two language-guided parity-deck searches passed reduced and supplied-key checks, but failed the exposed BANK1 recovery test. LR-A recovered 0/4 at98%, LR-B recovered 0/4 at98%. Both rejected two strict nulls. Fresh pilots, owner gates and Eye runs were not authorized. Caps leave the cipher family open.
 
-The public parity-port deck search includes TOPDECK and seven fixed relatives. H27 contains TOPDECK; screens rank recipes, and only a gated exact finite Eye census can exclude one.
+[Report](notes/LANGDECK_20261106.md) · [Power](results/langdeck_1090_20261106/POWER1090.json) · [Recount](results/langdeck_1090_20261106/RECOUNT1090.json) · [Ledger](notes/IDEAS.md) · [Research map](research-map.html)
 
-[Report](notes/PARITYDECK_20261105.md) · [Exact controls](results/paritydeck_1086_20261105/CONTROLS_CP1086.json) · [Recount](results/paritydeck_1086_20261105/RECOUNT1086.json) · [Ledger](notes/IDEAS.md) · [Research map](research-map.html)
-
-NEXT: Implement a language-ranked joint naming/action search for the parity-deck model and validate it on fresh plants.
+NEXT: Derive a tighter language bound that shares glyph-naming constraints across bodies, then validate it against reduced exhaustive oracles before another BANK1 power check.

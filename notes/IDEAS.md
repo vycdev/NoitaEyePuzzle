@@ -1,3 +1,26 @@
+<!-- BEGIN_DAILY_STEP1090 -->
+## Daily summary — November 6, 2026, step1090
+
+We built two searches that use English patterns to solve invented deck puzzles.
+Checks on small puzzles and known answers confirmed that both programs followed the deck rule.
+The programs did not pass the required recovery test on four earlier invented messages.
+Both programs rejected two matched scrambled controls, which still does not demonstrate a working decoder.
+No Eye Messages were opened, and the next task is to make the English ranking more informative.
+<!-- END_DAILY_STEP1090 -->
+
+<!-- BEGIN_STEP1090 -->
+## Step1090 — language-ranked parity deck
+
+| Date / Tier1 / ID | Hypothesis, expected observation and test | Verdict and numeric limit |
+|---|---|---|
+|2026-11-06 / Tier1 /1090-LR-A|Admissible language-ranked source-letter best-first on the unchanged1086swap circuit. Expect planted text in the top5 and >=98% selected; four exposed joined-prose BANK1 parents and two strict1084nulls,600seconds/call.|UNCLEAR / FAILED_CONTROL; exact planted class 0/4,98%selected 0/4, 2/2nulls exact EMPTY; no fresh gate or Eye access, caps UNKNOWN. [Report](LANGDECK_20261106.md).|
+|2026-11-06 / Tier1 /1090-LR-B|Width32 language-ranked action-history beam with exact supplied-action naming completion. Expect planted text in the top5 and >=98% selected; four exposed joined-prose BANK1 parents and two strict1084nulls,600seconds/call.|UNCLEAR / FAILED_CONTROL; exact planted class 0/4,98%selected 0/4, 2/2nulls exact EMPTY; no fresh gate or Eye access, caps UNKNOWN. [Report](LANGDECK_20261106.md).|
+
+Recipe order BANK1, PORT7, TOPDECK, PORT10, BANK2, H27: every fresh pilot/gate NOT RUN and every Eye run NOT AUTHORIZED after the mandatory control/power stop. Zero fresh plants and zero Eye reads/hashes/fits. Four reduced top5 checks, eight full-key joined-prose checks, four faults and16bound checks pass; exposed recovery is not fresh gate credit.
+
+NEXT: Derive a tighter language bound that shares glyph-naming constraints across bodies, then validate it against reduced exhaustive oracles before another BANK1 power check.
+<!-- END_STEP1090 -->
+
 <!-- BEGIN_DAILY_STEP1086 -->
 ## Daily summary — November 5, 2026, step1086
 

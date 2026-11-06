@@ -159,7 +159,8 @@ def replay():
         body=unicodedata.normalize('NFKD',raw[start.end():end.start()].lower()).encode('ascii','ignore').decode();norm=re.sub('[^a-z]+',' ',body).strip();assert hashlib.sha256(norm.encode()).hexdigest()==b['normalized']['sha256']
         m=x['recipe'];seed=x['seed'];h=[random.Random(seed+77+a).randrange(2)if m['rule']=='unknown'else a%2 for a in range(m['A'])];naming=list(range(83));random.Random(seed+3000).shuffle(naming)
         pt,prov,copies=ns['source_join'](m,seed,norm,h);ct=physical(m,pt,naming,h)
-        assert pt==x['plaintext']and prov==x['provenance']and copies==[tuple(v)for v in x['copies']]and ct==x['ciphertext']and naming==x['naming']and h==x['classmap']
+        checks=dict(plaintext=pt==x['plaintext'],provenance=json.dumps(prov,sort_keys=True)==json.dumps(x['provenance'],sort_keys=True),copies=copies==[tuple(v)for v in x['copies']],ciphertext=ct==x['ciphertext'],naming=naming==x['naming'],classmap=h==x['classmap'])
+        assert all(checks.values()),(m['name'],seed,checks)
         packet=dest/(f'BANK1_exposed_plant{i}.json'if i<4 else f'qualification_{m["name"]}.json');write(packet,dict(recipe=m,ciphertext=ct))
         if i<4:
             expected=G/f'inputs/BANK1_exposed_plant{i}.json';assert sha(packet)==sha(expected)

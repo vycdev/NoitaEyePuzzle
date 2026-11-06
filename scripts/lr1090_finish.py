@@ -27,7 +27,7 @@ def generate():
             an=p['anatomy'];f=an['true_prefix_on_saved_frontier'];lost=an['first_true_beam_elimination']
             anatomy.append('| LR-'+a['arm']+' / '+str(p['case'])+' | '+str(an['search_depth'])+'/'+str(an['search_variables'])+' | '+str(an['longest_expanded_true_prefix'])+' | '+('depth '+str(lost['depth'])+', rank '+str(lost['rank'])if lost else'not observed')+' | '+(', '.join('depth '+str(z['depth'])+', rank '+str(z['rank'])for z in f)if f else'none saved')+' | '+(f"{an['planted_minus_best_emitted_legal']:.6f}"if an['planted_minus_best_emitted_legal']is not None else'UNAVAILABLE')+' |')
     reserved=read(R/'RESERVATIONS1090.json');foldrows=read(R/'LEDGER_FOLD1090.json')['rows']
-    next_task='Build reversible incremental source-prefix propagation for LR-A, then requalify it on the same exposed BANK1 joined-prose controls before any fresh plant.'
+    next_task='Derive a tighter language bound that shares glyph-naming constraints across bodies, then validate it against reduced exhaustive oracles before another BANK1 power check.'
     note=f'''# Language-ranked parity-port deck — step 1090, lane 1
 
 No readable Eye text appeared. No Eye input was read, hashed or fitted. **{power['status']}** is the required stop: no fresh pilot, owner gate, Eye-parent null or Eye call is authorized.
@@ -68,6 +68,8 @@ Unemitted text has unavailable accuracy, not measured zero character accuracy. C
 
 [POWER1090](../results/langdeck_1090_20261106/POWER1090.json) retains the full visited circuit-surviving prefix counts by depth, frontier ranks, true/best scores and bound gaps. Those counts are visited necessary-prefix survivors, not exhaustive numbers of globally extendable legal prefixes. A true branch remaining on the frontier is censored by the cap, not lost by the bound. A missing best legal candidate has no numeric selector gap. Anatomy is post-answer diagnosis and never changes selection, the solver or a grade.
 
+LR-A leaves the true prefixes queued at depths2/1/2/2 and ranks12/15/263/51; its best-frontier upper bounds exceed planted scores by1957.896–2351.816log units. LR-B drops the true history at depth7 with ranks37/37/41 in the first three cases, and depth9 with rank46 in the fourth. These are concrete bound/order failures under the frozen width32, rather than an argument for simply enlarging a cap or beam. No best emitted legal score exists in these eight calls.
+
 ## Recipes, owner gate and Eye access
 
 | Recipe, in frozen order | Fresh pilot | Fresh owner gate | Eye run / legal classes / Eye-parent nulls |
@@ -98,7 +100,7 @@ We built two searches that use English patterns to solve invented deck puzzles.
 Checks on small puzzles and known answers confirmed that both programs followed the deck rule.
 The programs did not pass the required recovery test on four earlier invented messages.
 Both programs rejected two matched scrambled controls, which still does not demonstrate a working decoder.
-No Eye Messages were opened, and the next task is to avoid repeating the same solver work.
+No Eye Messages were opened, and the next task is to make the English ranking more informative.
 <!-- END_DAILY_STEP1090 -->
 
 '''
