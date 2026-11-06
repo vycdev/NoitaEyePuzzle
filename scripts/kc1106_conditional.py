@@ -20,5 +20,5 @@ def main():
     clock('stage4_complete',gates=0);checkpoint('stage4 close unreleased fresh owner gate')
     clock('stage5_before')
     write(R/'EYE_SWEEP1106.json',dict(status='NOT_RUN_CONDITIONAL_RULE',Eye_sweeps=0,null_sweeps=0,selector_calls=0,readable_Eye_text=False,reason='No recipe passed3/4fresh owner gate; no Eye read, naming census, selector or decode sweep.'))
-    clock('stage5_complete',Eye_sweeps=0);checkpoint('stage5 close unlicensed Eye decode sweep without input access')
+    clock('stage5_complete',Eye_sweeps=0);checkpoint('stage5 close unreleased Eye decode sweep without input access')
 if __name__=='__main__':main()
