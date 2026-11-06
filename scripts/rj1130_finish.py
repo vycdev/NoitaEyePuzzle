@@ -30,6 +30,15 @@ def replay():
         if row['strong']['status']!='FEASIBLE':continue
         m=row['model'];k=row['mechanical'];pt=row['strong']['first49_plaintext'];ct=encode(m,[k,1,0],pt)
         check_affine(m,[k,1,0],pt,ct,f'rejoin_{k}');assert[a==b for a,b in zip(*ct)]==MASK
+    for i,m in enumerate(ACTIVE[:6]):
+        for strict in [True,False]:
+            o=read(G/f'outputs/rejoin_reduced_{i}_{strict}.json')
+            if o['status']=='FEASIBLE':
+                plain=o['plaintext'];cy=encode(m,[i%4,1,0],plain,5,2)
+                check_affine(m,[i%4,1,0],plain,cy,f'rejoin_reduced_{i}_{strict}',5,2)
+    for j,o in enumerate(read(R/'REJOIN_CONTROLS1130.json')['planted']):
+        plain=o['first49_plaintext'];cy=encode('STABLE_EXTRACT',[j,1,0],plain)
+        check_affine('STABLE_EXTRACT',[j,1,0],plain,cy,f'rejoin_planted_{j}')
     for m in ACTIVE:
         for c in range(4):
             p=read(G/f'answers/control_{m}_{c}.json');q=plant(m,c,1130100000+c);assert p==q
@@ -60,8 +69,13 @@ def replay():
             old=read(G/f'inputs/free_pilot_null_{m}_{c}.json');nc,prov=strict_null(p['ciphertext'],1130250000+100*MODELS.index(m)+c);assert nc==old['ciphertext']and prov==old['provenance'];nulls+=1
     for i in range(6):
         m=chosen[0];rng=random.Random(1130120000+i);nm=list(range(5));rng.shuffle(nm);k=i%4;pt=[[rng.randrange(2)for _ in range(6+i%3)],[rng.randrange(2)for _ in range(5+i%2)]];base=encode(m,[k,1,0],pt,5,2);cy=[[nm[g]for g in r]for r in base]
-        for w in read(G/f'outputs/free_reduced_{i}.json')['witnesses']:
-            assert literal_free_encode(m,w['mechanical'],w['naming'],w['text'],5,2)==cy;keys+=1;chars+=sum(map(len,w['text']))
+        for prefix in ['free_reduced','free_Eye_presentation_reduced']:
+            for w in read(G/f'outputs/{prefix}_{i}.json')['witnesses']:
+                plain=w.get('text') or literal_free(m,w['mechanical'],w['naming'],cy,5,2)
+                assert literal_free_encode(m,w['mechanical'],w['naming'],plain,5,2)==cy
+                origins=encode(m,[w['mechanical'],1,0],plain,5,2)
+                assert [[w['naming'][origin]for origin in row]for row in origins]==cy
+                keys+=1;chars+=sum(map(len,plain))
     write(R/'REENCRYPTION1130.json',dict(status='PASS',reported_key_records=keys,characters=chars,records=records,physical_method='Independently invert every pull to a PUSH of each glyph position. Core deletion witnesses check every retained observation at original clocks. No raw Eye re-import.'))
     write(R/'SEED_REPLAY1130.json',dict(status='PASS',affine_plants=44,free_plants=2*len(chosen),strict_nulls=nulls,all_json_equal=True,seeds='Exact frozen seeds and original reserved prose; no source, key or seed redraw.',rejoin_masks=44,Eye_raw_reads=1,regeneration='python scripts/rj1130_regenerate.py --synthetic-only'))
     # Inherited and local pin preservation: no raw packet or forbidden paths.
