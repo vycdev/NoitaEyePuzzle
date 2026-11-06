@@ -1,0 +1,153 @@
+{
+  "OPEN_rule": "Every OPEN independently checked on Eye and all4parentnulls. OnlyOPENwith>=3nullDEADmayreach60scensusprice andfreshmember-hiddenowner gate; at most2.",
+  "adapter": {
+    "bytes": 11751,
+    "path": "scripts/kt1110_sweep.py",
+    "sha256": "9729e5d39dc461fff64dc115e74a4e39e7cb0b71682f31dd6f71de9c9f9d23cd"
+  },
+  "arm_calls": 993,
+  "certificate_policy": "Sample up to1000 distinctEye-deathcertificates; if fewer exist supplement distinctmember/nullpacketdeaths to reach1000whereavailable. AllOPEN independentlychecked.",
+  "certificate_sample": 1000,
+  "certificate_seed": 1110301000,
+  "forecast_seconds": 2422.5687464806556,
+  "independent": {
+    "bytes": 8783,
+    "path": "scripts/kt1110_independent.py",
+    "sha256": "ac8d6589c2d90f3d235e045dc7bf21befdb1c47ea1b096ef928b0553a264c26a"
+  },
+  "independent_fullplant_seconds": [
+    0.2412767909700051,
+    0.324335333018098
+  ],
+  "independent_unit_seconds": 0.48650299952714704,
+  "members": {
+    "bytes": 690507,
+    "path": "generated/kt1110/sweep_members.json",
+    "sha256": "3b051bd88e6a811f0a49b6412a2042e100fb972666b6dbb160f15316362494f3"
+  },
+  "native": [
+    {
+      "bytes": 59752,
+      "path": "generated/kt1110/native",
+      "sha256": "a07cd66d38d039d6049f6ef94f26cffcc9760dab9d903258aa2611cc17d0a09f"
+    },
+    {
+      "bytes": 59696,
+      "path": "generated/kt1110/native.dylib",
+      "sha256": "9f2f5653002c282136c26b1b084acdcd58616b546c90d540f901ff20257ed00b"
+    },
+    {
+      "bytes": 8096,
+      "path": "scripts/kt1110_native.cpp",
+      "sha256": "ae777869564843f85dbaa12a8064aabff7634aff22fb0f76f8b4077f45334f35"
+    }
+  ],
+  "native_member_file": {
+    "bytes": 22959,
+    "path": "generated/kt1110/sweep_members.txt",
+    "sha256": "689f1ef082e7bbaf6073e0257cedcffb23f8067e05ed8dae24bf419c25153d07"
+  },
+  "null_adapter": {
+    "bytes": 3680,
+    "path": "scripts/kt1110_synthetic.py",
+    "sha256": "1f4ab2eb7ccfc03b38dd76a0b2d01a2b094950fc2fc6054d285005910e449c86"
+  },
+  "null_policy": "All4parentnulls run on every selected member, enabling direct whole-subset comparisons. Independently check every OPEN on every packet, not only EyeOPEN.",
+  "null_rule": {
+    "bytes": 3219,
+    "path": "scripts/m86_1084_nulls.py",
+    "sha256": "cd3fa5cb7ce350dd3a94ab058f8c28f8cc2afa3a0b9f2bcea17dbc5edd78aa58"
+  },
+  "null_seeds": [
+    1110300000,
+    1110300001,
+    1110300002,
+    1110300003
+  ],
+  "owner_gate": "3057ecfdfd2ef54a85611f1ff2595ef0d7c22d7540e40ec2be8d1c5d196d7984",
+  "packet_sha256": "92163ee334b3dc0d2becc9c2cf2c6b6261235b475ce31744ffa7c3132d64d94f",
+  "permission": "This committed and pushed freeze plus completed controls/power/price permits exactly one fresh raw legality packet read; no Eye recovery selection yet.",
+  "powered_subfamilies": [
+    {
+      "arms": [
+        "P",
+        "U"
+      ],
+      "forecast_seconds": 4.924324995372444,
+      "full_members": 1,
+      "name": "A_TOPDECK",
+      "selected_arm_calls": 2,
+      "selected_geometries": 1
+    },
+    {
+      "arms": [
+        "P",
+        "U"
+      ],
+      "forecast_seconds": 4.904293755535036,
+      "full_members": 1,
+      "name": "A_PORT7",
+      "selected_arm_calls": 2,
+      "selected_geometries": 1
+    },
+    {
+      "arms": [
+        "P",
+        "U"
+      ],
+      "forecast_seconds": 4.903816860169172,
+      "full_members": 1,
+      "name": "A_PORT10",
+      "selected_arm_calls": 2,
+      "selected_geometries": 1
+    },
+    {
+      "arms": [
+        "P",
+        "U"
+      ],
+      "forecast_seconds": 4.908478755096439,
+      "full_members": 1,
+      "name": "A_BANK1",
+      "selected_arm_calls": 2,
+      "selected_geometries": 1
+    },
+    {
+      "arms": [
+        "P",
+        "U"
+      ],
+      "forecast_seconds": 4.905006869521458,
+      "full_members": 1,
+      "name": "A_BANK2",
+      "selected_arm_calls": 2,
+      "selected_geometries": 1
+    },
+    {
+      "arms": [
+        "P",
+        "U"
+      ],
+      "forecast_seconds": 1199.5559161861368,
+      "full_members": 22602726,
+      "name": "B_shared",
+      "selected_arm_calls": 492,
+      "selected_geometries": 246
+    },
+    {
+      "arms": [
+        "P"
+      ],
+      "forecast_seconds": 1198.4669090588243,
+      "full_members": 452054520,
+      "name": "B_disjoint",
+      "selected_arm_calls": 491,
+      "selected_geometries": 491
+    }
+  ],
+  "prediction": "All selected powered members are tested for exact necessary legality; DEAD/OPEN/UNKNOWN reported. Prior all-nine information includes933forks/mask/no-doubles,1104/1107cores and family comparisons. This is not a held-out ninth-message test.",
+  "raw_sha256": "b91075cf058a619c1278b83fce58ecc104e37f1cc1649cf203ef0e2f767c7a08",
+  "raw_source": "data/derived/messages.json",
+  "status": "FROZEN_BEFORE_RAW_EYE_ACCESS",
+  "subset_rule": "Timing-only sample. Reserve2400sfor allEye+4nullcalls plus every-OPEN independent fullfixedpoint audits. Equal budget per qualified broad topology. Per-call cost=5*powered_arm_count*(1.5native_sample_mean+1.5max_independent_fullplant_time). Count=floor(share/cost). If a complete bank stratum per edge cannot fit, uniformly spread countedge/bankranks by floor(j*N/count). No legality results or Eye values choose the subset."
+}
