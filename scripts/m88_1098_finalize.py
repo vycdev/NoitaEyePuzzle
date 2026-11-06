@@ -41,7 +41,7 @@ def main():
  folded=fold();payloads=read(R/'LEDGER_FOLD1098.json')['rows']
  for row in payloads:
   b=(G/'ledger_fold_payloads'/Path(row['path']).name).read_bytes();assert hashlib.sha256(b).hexdigest()==row['sha256'] and b in ledger.read_bytes()
- if folded:mapcheck()
+ mapcheck()
  summary=read(R/'SUMMARY1098.json');summary['next']=nxt;summary['final_awake_minutes_before_delivery']=elapsed/60;write(R/'SUMMARY1098.json',summary)
  commits=[]
  for line in subprocess.check_output(['git','log','--format=%H\t%aI\t%s','--grep=^Step1098:'],cwd=ROOT,text=True).splitlines():
@@ -53,6 +53,6 @@ def main():
   assert pin(ROOT/part['path'])==part;files+=read(ROOT/part['path'])['files']
  assert len(files)==m['file_count']
  for q in files:assert pin(ROOT/q['path'])==q,q['path']
- write(R/'FINAL_VALIDATION1098.json',dict(status='PASS',awake_seconds_before_delivery=elapsed,all_production_calls=912,all_complete=True,all_independent_counts_exact=True,all39family_packets_verified=True,all240eye_and_null_unary_empty_certificates_verified=True,all_frozen_execution_pins_preserved=True,historical_pins_preserved=True,owner_gate_unchanged=True,manifest_files=len(files),manifest_hashes_verified=True,pending_handoffs_folded=len(payloads),folded_payload_bytes_exact=True,no_new_eye_solver_run=True,source_files=[pin(p) for p in sorted((ROOT/'scripts').glob('m88_1098*.py'))]))
+ write(R/'FINAL_VALIDATION1098.json',dict(status='PASS',awake_seconds_before_delivery=elapsed,all_production_calls=912,all_complete=True,all_independent_counts_exact=True,all39family_packets_verified=True,all240eye_and_null_unary_empty_certificates_verified=True,all_frozen_execution_pins_preserved=True,map_build_and_11_tests_passed=True,historical_pins_preserved=True,owner_gate_unchanged=True,manifest_files=len(files),manifest_hashes_verified=True,pending_handoffs_folded=len(payloads),folded_payload_bytes_exact=True,no_new_eye_solver_run=True,source_files=[pin(p) for p in sorted((ROOT/'scripts').glob('m88_1098*.py'))]))
  clock('final_validation_complete',calls=912,manifest_files=len(files),pending_folded=len(payloads));checkpoint('validate frozen protocol, publish bulk manifest and deliver final receipts',extra=['notes/MARATHON88_20261106.md','notes/IDEAS.md','README.md','research-map.html',*[r['path'] for r in folded]])
 if __name__=='__main__':main()
