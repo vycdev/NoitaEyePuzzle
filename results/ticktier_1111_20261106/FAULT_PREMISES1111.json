@@ -1,0 +1,47 @@
+{
+  "F": {
+    "free_naming_and_ticks": true,
+    "intersection": [],
+    "position1_reachable_size": 54,
+    "reset_bank_size": 27
+  },
+  "F2": {
+    "earlier": [
+      4,
+      66
+    ],
+    "inserted": [
+      4,
+      126
+    ],
+    "lag": 60,
+    "literal_first_failure": {
+      "body": 4,
+      "forced_clock": 130,
+      "physical": 21,
+      "position": 126
+    },
+    "supplied_naming_premise": true,
+    "unchanged_prefix_forces_clock": true
+  },
+  "Hall": {
+    "distinct_reset_glyphs": 28,
+    "physical_reset_sites": 27,
+    "pigeonhole": true
+  },
+  "independence": "Literal bank subtraction, independently rebuilt charts and deterministic rank/clock replay. No production sites, inverse, TickTier, fact automaton or matching imported.",
+  "original_full_key_literal_inverse": true,
+  "source_prefix": {
+    "premise": "Same supplied source rank at two reset positions emits the same physical bank site; two different glyphs would violate a bijection."
+  },
+  "status": "PASS",
+  "wrong_R": {
+    "literal_first_failure": {
+      "body": 0,
+      "forced_clock": 23,
+      "physical": 4,
+      "position": 22
+    },
+    "supplied_naming_premise": true
+  }
+}
