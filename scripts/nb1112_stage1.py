@@ -29,8 +29,8 @@ def canonical(inv,observed):
  return tuple(inv[g]if g in observed else next(free)for g in range(len(inv)))
 def controls():
  clock('stage1_controls_before');rows=[]
- for case in range(8):
-  m=model(FAMILIES[case],case%4,n=7,A=3);x=synthetic(m,1112100000+case,lengths=[7,6,5],copies=False);packet=x['ciphertext'];observed=set(sum(packet,[]));legal={};fullcount=0
+ for case in range(16):
+  m=model(FAMILIES[case%8],case%4,n=7,A=3);x=synthetic(m,1112100000+case,lengths=[7,6,5]if case<8 else[2,2,2],copies=False);packet=x['ciphertext'];observed=set(sum(packet,[]));legal={};fullcount=0
   # Full enumeration, independent physical cards, before beam invocation.
   for inv in itertools.permutations(range(7)):
    pt=literal_decrypt(m,packet,list(inv))
@@ -42,6 +42,7 @@ def controls():
   mutant=beam(m,packet,math.factorial(7),f'mutant{case}',language=False,topk=0)
   assert out['retained_prefixes']==len(legal)and out['full_naming_count_if_unpruned']==fullcount
   assert mutant['retained_prefixes']==len(legal)and mutant['full_naming_count_if_unpruned']==fullcount
+  if case>=8:assert len(legal)>=5,'TOP5_CONTROL_NEEDS_FIVE_ALTERNATIVES'
   for a,b in zip(out['top'],ranked[:5]):assert a['inverse_naming']==b['inverse_naming']and a['plaintext']==b['plaintext']and abs(a['score']-b['score'])<1e-9
   rows.append(dict(case=case,n=7,A=3,enumerated=5040,full_legal_namings=fullcount,observed_prefixes=len(legal),top5_match=True,language_off_counts_match=True,output=out['output'],mutant=mutant['output']))
   print('finite control',case,'full legal',fullcount,flush=True)
@@ -56,6 +57,6 @@ def controls():
   write(G/f'fault{case}_proof_before_call.json',proof)
   fail=beam(m,bad,4096,f'fault{case}',topk=0);assert fail['status']=='BEAM_EMPTY'
   faults.append(dict(case=case,member=m['name'],proof=pin(G/f'fault{case}_proof_before_call.json'),no_legal_naming=True,output=fail['output']))
- write(R/'CONTROLS1112.json',dict(status='PASS',reduced=rows,full_size_supplied=full,proven_faults=faults,disagreements=0,fixes=0,exhaustive_top5=True,language_off=True))
+ write(R/'CONTROLS1112.json',dict(status='PASS',reduced=rows,full_size_supplied=full,proven_faults=faults,disagreements_after_fix=0,fixes=1,correction='Supplemental shallow control8 caught near-tie rank reversal from local-clock versus SELECTOR1076 body-order double accumulation. Final complete candidates now scored in literal SELECTOR1076 order; language tables, pruning and control inputs unchanged. One repair before any pilot plant generation.',exhaustive_top5=True,eight_cases_with_at_least_five_legal_alternatives=True,language_off=True))
  clock('stage1_complete');checkpoint('stage1 C++ naming beam and all exact controls pass')
 if __name__=='__main__':prepare();controls()

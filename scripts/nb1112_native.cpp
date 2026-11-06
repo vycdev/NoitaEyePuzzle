@@ -50,6 +50,13 @@ static array<uint8_t,N> complete(array<uint8_t,N> a){
  int s=0;for(int g=0;g<n;g++)if(a[g]==255){while(occupied[s])s++;a[g]=s;occupied[s]=true;}
  return a;
 }
+static double selector_score(const vector<vector<int>>&p){
+ // Match SELECTOR1076's literal body-order accumulation, including roundoff.
+ double score=0.;if(!lang)return score;
+ for(const auto&row:p){uint32_t ctx=0;for(int t=0;t<int(row.size());t++){
+  score+=lm[off[min(t+1,5)]+ctx*27+row[t]];ctx=(ctx*27+row[t])%531441;
+ }}return score;
+}
 int main(int argc,char**argv){
  try{
  if(argc!=5)throw runtime_error("usage native input output model trace");
@@ -117,7 +124,7 @@ int main(int argc,char**argv){
   event++;
  }
  struct Result{array<uint8_t,N> name;vector<vector<int>>pt;double score,trie;};vector<Result>res;
- for(auto&x:beam){auto a=complete(x.name);res.push_back({a,decode(a),x.full,x.score});}
+ for(auto&x:beam){auto a=complete(x.name);auto p=decode(a);double score=selector_score(p);res.push_back({a,std::move(p),score,x.score});}
  sort(res.begin(),res.end(),[](const Result&x,const Result&y){if(x.score!=y.score)return x.score>y.score;if(x.pt!=y.pt)return x.pt<y.pt;return x.name<y.name;});
  long double multiplier=1;int observed=count(seen,seen+n,true);for(int k=2;k<=n-observed;k++)multiplier*=k;
  ofstream out(argv[2]);out<<setprecision(17)<<"{\"status\":\""<<(res.empty()?"BEAM_EMPTY":"COMPLETE_BEAM")<<"\",\"seconds\":"<<chrono::duration<double>(chrono::steady_clock::now()-start).count()<<",\"observed_glyphs\":"<<observed<<",\"retained_prefixes\":"<<res.size()<<",\"full_naming_count_if_unpruned\":"<<double(res.size()*multiplier)<<",\"expansions\":"<<expansions<<",\"truth_drop_depth\":"<<drop<<",\"top\":[";
