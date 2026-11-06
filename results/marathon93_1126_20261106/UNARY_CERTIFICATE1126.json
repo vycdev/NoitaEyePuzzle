@@ -1,0 +1,121 @@
+{
+  "false_premise_faults": 4,
+  "independent_set_proof": [
+    {
+      "all27actions_exchange_B_R_and_fix_outside": true,
+      "key": 0
+    },
+    {
+      "all27actions_exchange_B_R_and_fix_outside": true,
+      "key": 1
+    },
+    {
+      "all27actions_exchange_B_R_and_fix_outside": true,
+      "key": 2
+    },
+    {
+      "all27actions_exchange_B_R_and_fix_outside": true,
+      "key": 3
+    }
+  ],
+  "model": "PREFIX_FOLD",
+  "observed_property_source": {
+    "bytes": 11699,
+    "path": "results/unarydeath_1100_20261106/UNARY_SCREEN1100.json",
+    "sha256": "061a7096c889679877bd24ff4969ab1ac56c67f131680354e7a475ec38ba046b"
+  },
+  "partition": {
+    "B": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26
+    ],
+    "R": [
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53
+    ],
+    "fixed_outside": [
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70,
+      71,
+      72,
+      73,
+      74,
+      75,
+      76,
+      77,
+      78,
+      79,
+      80,
+      81,
+      82
+    ]
+  },
+  "proof": "Every action interchanges the two active banks. At clockt every output originates in B for event or R for oddt, independent of the source word. Adjacent clock banks are disjoint. Bodies at neighbouring clocks cannot share a glyph, contradicting committed F. Also only54of83origins can ever be read. No Eye packet import.",
+  "quantifiers": "All4mechanical keys, allA27source strings, anysharedinjectiveglyphnaming, per-body reset and clock0in933framing.",
+  "status": "CERTIFIED_EXCLUSION"
+}
