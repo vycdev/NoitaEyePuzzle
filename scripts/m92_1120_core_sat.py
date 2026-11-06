@@ -6,7 +6,10 @@ from m92_1120_stage1 import check
 def sa(m,fs,cap=1,seed=1120992000,hint=None,n=83,A=27,B=9):
  data=core_packet(m,fs,n,A,B)
  if hint:
-  pos=dict(hint);data+=str(n+1)+'\n'+' '.join(str(pos.get(g,0)) for g in range(n+1))+'\n'
+  pos=dict(hint);free=iter(sorted(set(range(n))-{pos[g] for g in range(n) if g in pos}))
+  for g in range(n):
+   if g not in pos:pos[g]=next(free)
+  data+=str(n+1)+'\n'+' '.join(str(pos.get(g,0)) for g in range(n+1))+'\n'
  o=json.loads(subprocess.check_output([str(G/'core_witness'),str(cap),str(seed)],input=data,text=True,timeout=cap+5));o['seed']=seed
  if o['status']=='SAT':assert literal_witness(m,fs,o['best_assignment'],n,A)
  for v in o['deletion_witnesses']:
@@ -20,6 +23,7 @@ def controls():
   for kind,cy in [('plant',ct),('fault',bad),('subset',ct)]:
    fs=physical_facts(cy,3,5);fs=fs[::3] if kind=='subset' else fs;o=sa(r['model'],fs,n=5,A=2,B=3);ind=check(r['model'],fs,'literal',cap=10,n=5,A=2,B=3);assert o['status']==ind['status'];rows.append(dict(model=r['model'],kind=kind,status=o['status'],exact_small_enumeration=True))
   x=read(ROOT/r['full']['artifact']['path']);fs=physical_facts(x['ciphertext']);hint=[(g,x['naming'].index(g)) for g in range(83)]+[(83,x['q'])];o=sa(r['model'],fs,cap=.05,hint=hint);assert o['status']=='SAT' and o['best_energy']==0;rows.append(dict(model=r['model'],kind='full_supplied_coordinate',status='SAT'))
+  o=sa(r['model'],fs,cap=.05,hint=[z for z in hint if z[0]!=0]);assert o['status']=='SAT' and o['best_energy']==0;rows.append(dict(model=r['model'],kind='partial_hint_completion',status='SAT'))
  write(R/'CORE_CONSTRUCTIVE_CONTROLS1120.json',dict(status='PASS',rows=rows,checks=len(rows),sources=[pin('scripts/m92_1120_core_witness.cpp'),pin('scripts/m92_1120_core_sat.py')]))
  write(R/'CORE_CONSTRUCTIVE_PROTOCOL1120.json',dict(status='PROOF_COMPLETION_ONLY',algorithm='Bounded coordinate-swap search supplies SAT witnesses only; every witness is literally checked. Small instances enumerate all permutations/reset coordinates. UNSAT deletions still require the unchanged exact native cert oracle, and final UNSAT requires independent forward-chart literal enumeration.',sources=[pin('scripts/m92_1120_core_witness.cpp'),pin('scripts/m92_1120_core_sat.py')],deadline_awake=11100,no_Eye_census_or_decode=True,binary=pin(G/'core_witness')))
  clock('stage5_constructive_controls_complete',checks=len(rows));checkpoint('stage5 qualify constructive deletion witnesses with exact reduced controls')
