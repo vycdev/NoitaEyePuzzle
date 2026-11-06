@@ -3,10 +3,12 @@
   "Eye_payload_reads": 0,
   "Eye_pin_source": "EYE_GENERATED_PINS1147allhashesrecordedinStage5",
   "bytes": 15483613,
+  "compiler": "Apple clang version 21.0.0 (clang-2100.3.34.2)\nTarget: arm64-apple-darwin27.0.0\nThread model: posix\nInstalledDir: /Library/Developer/CommandLineTools/usr/bin",
   "dependencies": {
     "numpy": "2.5.4",
     "ortools": "9.15.6755"
   },
+  "detector_compile_command": "clang++ -std=c++17 -O2 -dynamiclib scripts/pb1147_detector.cpp -o generated/pb1147/independent.dylib",
   "files": [
     {
       "bytes": 2,
@@ -981,6 +983,7 @@
       "sha256": "1b4f0ffdcb177acc6e8f4becb1cd4ed324646ecb70d92369ca9bdb82f6c47bd8"
     }
   ],
+  "native_compile_command": "clang++ -std=c++17 -O3 scripts/pb1147_r0_native.cpp -o generated/pb1147/r0_native",
   "preservation": "Historicalinputsandanswersunchanged. ExactfreshplantsseedsandbookURLsinthecommittedseals. Allnewbulk/temp/cacheownedunderG. NoEyehash/replayafterStage5.",
   "python": "3.12.15 (main, Sep 30 2026, 22:04:19) [Clang 21.1.8 ]",
   "regeneration": [
