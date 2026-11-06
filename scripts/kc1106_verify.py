@@ -30,7 +30,7 @@ def fixed_nulls():
     defs(ROOT/'scripts/pd1086_models.py',{'encode'},legacy_ns)
     defs(ROOT/'scripts/pd1086_source.py',{'exclusion'},legacy_ns)
     source_ns.exclusion=legacy_ns['exclusion']
-    clock('stage1_supplement_fixed_recipe_nulls_before');build_detectors();rows=[]
+    clock('stage6_fixed_recipe_nulls_before');build_detectors();rows=[]
     old=read(ROOT/'results/paritydeck_1086_20261105/POWER_CP_INPUT_SEAL1086.json')['rows']
     for i,name in enumerate(['TOPDECK','PORT7','PORT10','BANK1','BANK2']):
         row=next(r for r in old if r['recipe']==name and r['case']==0)
@@ -46,7 +46,7 @@ def fixed_nulls():
         assert out['status']=='UNSAT',(name,out['status'])
         rows.append(dict(recipe=name,exact_historical_input=True,call=call,verdict_reproduced='UNSAT'))
     write(R/'FIXED_RECIPE_NULLS1106.json',dict(status='PASS',rows=rows,scope='Five h-fixed specializations reproduce committed1086 strict-null EMPTY verdicts on byte-identical synthetic inputs. No historical cap is regraded.'))
-    clock('stage1_supplement_fixed_recipe_nulls_complete');checkpoint('verify h-fixed mutant reproduces committed fixed-recipe null verdicts')
+    clock('stage6_fixed_recipe_nulls_complete');checkpoint('verify h-fixed mutant reproduces committed fixed-recipe null verdicts')
 def main():
     clock('stage6_verify_before');calls=[json.loads(s) for s in (G/'calls.jsonl').read_text().splitlines()];chars=witnesses=0;rows=[]
     for c in calls:
