@@ -82,6 +82,28 @@ def report():
             piece=re.sub(r'([A-Z_]{3,})([a-z])',r'\1 \2',piece)
             for token,value in protected.items():piece=piece.replace(token,value)
             for old,new in [('infa','in fa'),('key/bookseed','key/book seed'),('wholepacket','whole packet'),('publicbank','public bank'),('publicphase','public phase'),('source/design','source/design'),('phasepalette','phase palette'),('noownergate','no owner gate'),('rankeddeferralunder','ranked deferral under'),('pilotcap','pilot cap'),('sourcecontractfails','source contract fails'),('minimalcore','minimal core'),('firstdeath','first death'),('readabletext','readable text')]:piece=piece.replace(old,new)
+            fixes={
+              '2026-11-06 T 19:12:28 Z':'2026-11-06T19:12:28Z',
+              'in fa 23 f 3 f 36':'in `fa23f3f36`',
+              '92163 ee 3':'`92163ee3`',
+              'COUNTGATE 1141':'COUNTGATE1141','SELECTOR 1076':'SELECTOR1076',
+              'FREEZE 1141':'FREEZE1141','CORESCREEN 2':'CORESCREEN2',
+              'A 27 v 3':'A27 v3','A 27':'A27','E 1':'E1','W 1':'W1',
+              'E 49':'E49','1 e-6':'1e-6','95%coverage':'95% coverage',
+              '83^Pindependent':'83^P independent','83^Pkey':'83^P key',
+              'inherited__name__=__main__executed':"an inherited `__name__ == '__main__'` executed",
+              'ownedm 96':'owned m96','unqualifiedpython':'unqualified `python`',
+              'parsesused_ids':'parses `used_ids`','are[':'are [',
+              'completepublic bank':'complete public bank','positiondials':'position dials',
+              'freshstrings':'fresh strings','paidbits':'paid bits','r 27':'r=27',
+              'in[':'in [','bits,0':'bits, 0','designs:1024':'designs: 1024',
+              'PG 68336,68337,68338,68340,68341,68343':'PG68336, PG68337, PG68338, PG68340, PG68341, PG68343',
+              'packets,12':'packets, 12','plants,16':'plants, 16',
+              'explicit.1054':'explicit. 1054','pilot[':'pilot [',
+              '1e-6,64':'1e-6, 64',';4':'; 4',';16':'; 16',
+            }
+            for old,new in fixes.items():piece=piece.replace(old,new)
+            piece=re.sub(r';(?=\S)','; ',piece)
             pieces[i]=piece
         return ''.join(pieces)
     (ROOT/'notes/MARATHON96_20261106.md').write_text(readable_spacing('\n'.join(lines)))
