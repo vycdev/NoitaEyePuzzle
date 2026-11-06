@@ -4653,6 +4653,689 @@
       ],
       "readable_text_selected": false,
       "status": "DEAD"
+    },
+    {
+      "census": {
+        "cap": 60,
+        "keys": 0,
+        "label": "EYE_RUN_EDGE",
+        "model": "RUN_EDGE",
+        "output": {
+          "bytes": 88,
+          "path": "generated/m95_1137/outputs/EYE_RUN_EDGE.json",
+          "sha256": "1efb6d77c0d0faecc8449df70b6631b03703a19dfc3778f4f00373ec658993e9"
+        },
+        "seconds": 0.5958678749739192,
+        "status": "COMPLETE",
+        "tested": 27224
+      },
+      "core": {
+        "atoms": [
+          [
+            0,
+            0,
+            66
+          ],
+          [
+            0,
+            1,
+            5
+          ],
+          [
+            0,
+            2,
+            48
+          ],
+          [
+            0,
+            3,
+            62
+          ],
+          [
+            0,
+            4,
+            13
+          ],
+          [
+            0,
+            5,
+            75
+          ],
+          [
+            0,
+            6,
+            29
+          ],
+          [
+            0,
+            7,
+            24
+          ],
+          [
+            0,
+            8,
+            61
+          ]
+        ],
+        "core": [
+          [
+            66,
+            5,
+            48,
+            62,
+            13,
+            75,
+            29,
+            24,
+            61
+          ]
+        ],
+        "final_artifacts": {
+          "input": {
+            "bytes": 41,
+            "path": "generated/m95_1137/inputs/RUN_EDGE_final_core.core.txt",
+            "sha256": "e07b9054014f9b77749c180d4aa3639ecc18a56b4bec5f04c88645c34eacbed9"
+          },
+          "output": {
+            "bytes": 92,
+            "path": "generated/m95_1137/outputs/RUN_EDGE_final_core.core.json",
+            "sha256": "33168f2057c56da496985d5effed55c8a759e359731fcf83e880a086349e257d"
+          }
+        },
+        "full_key_domain": 27224,
+        "initialcalls": [
+          {
+            "H": 7,
+            "artifacts": {
+              "input": {
+                "bytes": 35,
+                "path": "generated/m95_1137/inputs/RUN_EDGE_prefix7.core.txt",
+                "sha256": "b6a99b7feab14043fab99ee3598697566881b93b7dee47f840d31e40d7c0c8c5"
+              },
+              "output": {
+                "bytes": 230,
+                "path": "generated/m95_1137/outputs/RUN_EDGE_prefix7.core.json",
+                "sha256": "1e05fca9eada006a2ceedac4f497886c0fd939bc208cc55132af41e70bc48f96"
+              }
+            },
+            "status": "SAT"
+          },
+          {
+            "H": 8,
+            "artifacts": {
+              "input": {
+                "bytes": 38,
+                "path": "generated/m95_1137/inputs/RUN_EDGE_prefix8.core.txt",
+                "sha256": "3449390d218e1c5a932ce70868bc967c178ac25d91cca668a525fe2278824a6c"
+              },
+              "output": {
+                "bytes": 243,
+                "path": "generated/m95_1137/outputs/RUN_EDGE_prefix8.core.json",
+                "sha256": "62cb382c4eadd882c1c99fde55a2620b00f4de2d731b6b3c35e71f2c6621ccd8"
+              }
+            },
+            "status": "SAT"
+          },
+          {
+            "H": 9,
+            "artifacts": {
+              "input": {
+                "bytes": 41,
+                "path": "generated/m95_1137/inputs/RUN_EDGE_prefix9.core.txt",
+                "sha256": "e07b9054014f9b77749c180d4aa3639ecc18a56b4bec5f04c88645c34eacbed9"
+              },
+              "output": {
+                "bytes": 95,
+                "path": "generated/m95_1137/outputs/RUN_EDGE_prefix9.core.json",
+                "sha256": "656e2d2e84f7b5214567c431a8fccddb84e991ad2413764e67e726589c31a222"
+              }
+            },
+            "status": "UNSAT"
+          }
+        ],
+        "inverse_UNSAT": {
+          "nodes": 13212,
+          "seconds": 0.9116542920237407,
+          "status": "UNSAT",
+          "tested": 27224
+        },
+        "model": "RUN_EDGE",
+        "native_UNSAT": {
+          "nodes": 40436,
+          "seconds": 0.06285162497079,
+          "status": "UNSAT",
+          "tested": 27224
+        },
+        "one_cell_deletion_witnesses": [
+          {
+            "artifacts": {
+              "input": {
+                "bytes": 41,
+                "path": "generated/m95_1137/inputs/RUN_EDGE_minimality0.core.txt",
+                "sha256": "d01b50cc94ec2e254b95ecf76e151c71dfc970ae3120aec22648e4e64bb53534"
+              },
+              "output": {
+                "bytes": 253,
+                "path": "generated/m95_1137/outputs/RUN_EDGE_minimality0.core.json",
+                "sha256": "ef6e4e20cf03d57821e257e5366dc9495942241da58db314e00d91599a7d41df"
+              }
+            },
+            "deleted": 0,
+            "key": [
+              1,
+              13,
+              9
+            ],
+            "plaintext": [
+              [
+                25,
+                25,
+                17,
+                26,
+                12,
+                16,
+                23,
+                13,
+                25
+              ]
+            ]
+          },
+          {
+            "artifacts": {
+              "input": {
+                "bytes": 42,
+                "path": "generated/m95_1137/inputs/RUN_EDGE_minimality1.core.txt",
+                "sha256": "e6cfc95172bbd0926ef3d2f91e486e4ca2c1c697d5dd1d37cc67970bbf0ee42a"
+              },
+              "output": {
+                "bytes": 249,
+                "path": "generated/m95_1137/outputs/RUN_EDGE_minimality1.core.json",
+                "sha256": "abd212cd68b902da5a4dddfe017bcdaa7ca54c1ea930380874e8bb15b3662bc1"
+              }
+            },
+            "deleted": 1,
+            "key": [
+              0,
+              16,
+              21
+            ],
+            "plaintext": [
+              [
+                8,
+                2,
+                2,
+                22,
+                7,
+                18,
+                10,
+                13,
+                20
+              ]
+            ]
+          },
+          {
+            "artifacts": {
+              "input": {
+                "bytes": 41,
+                "path": "generated/m95_1137/inputs/RUN_EDGE_minimality2.core.txt",
+                "sha256": "1c327987f8a7f5b5dba1237c65df3a4edac38e6e6eafbb2b7af5f4caf598dfaa"
+              },
+              "output": {
+                "bytes": 245,
+                "path": "generated/m95_1137/outputs/RUN_EDGE_minimality2.core.json",
+                "sha256": "1415aa325e295e09e4ca5a1b5c821f6cc423b3029618c23e869a8d182a66cc5b"
+              }
+            },
+            "deleted": 2,
+            "key": [
+              0,
+              2,
+              60
+            ],
+            "plaintext": [
+              [
+                3,
+                2,
+                18,
+                6,
+                2,
+                24,
+                9,
+                18,
+                21
+              ]
+            ]
+          },
+          {
+            "artifacts": {
+              "input": {
+                "bytes": 41,
+                "path": "generated/m95_1137/inputs/RUN_EDGE_minimality3.core.txt",
+                "sha256": "46a432a7014066b59f9408bd395358b6688429e7351c243b1e3bd697056a564c"
+              },
+              "output": {
+                "bytes": 246,
+                "path": "generated/m95_1137/outputs/RUN_EDGE_minimality3.core.json",
+                "sha256": "3c837c1e5711d0bef991a49dd180578fede3f0118cd817a0b22024ca0452d2e4"
+              }
+            },
+            "deleted": 3,
+            "key": [
+              0,
+              4,
+              30
+            ],
+            "plaintext": [
+              [
+                9,
+                26,
+                18,
+                9,
+                26,
+                2,
+                23,
+                12,
+                3
+              ]
+            ]
+          },
+          {
+            "artifacts": {
+              "input": {
+                "bytes": 41,
+                "path": "generated/m95_1137/inputs/RUN_EDGE_minimality4.core.txt",
+                "sha256": "4251346672948e49bbada8d55a3cb866351135687c19725b68609d3a34455555"
+              },
+              "output": {
+                "bytes": 246,
+                "path": "generated/m95_1137/outputs/RUN_EDGE_minimality4.core.json",
+                "sha256": "1360c98c6f4e1fea86df8d61b742d813b435223e44ff1055c997c5d2ce5402b6"
+              }
+            },
+            "deleted": 4,
+            "key": [
+              0,
+              3,
+              30
+            ],
+            "plaintext": [
+              [
+                12,
+                8,
+                23,
+                11,
+                24,
+                15,
+                7,
+                9,
+                19
+              ]
+            ]
+          },
+          {
+            "artifacts": {
+              "input": {
+                "bytes": 41,
+                "path": "generated/m95_1137/inputs/RUN_EDGE_minimality5.core.txt",
+                "sha256": "8395686afa5378d8e885d58bd28ee4381ea4bddd8e244c2e1be995a7b64f2df0"
+              },
+              "output": {
+                "bytes": 246,
+                "path": "generated/m95_1137/outputs/RUN_EDGE_minimality5.core.json",
+                "sha256": "349171f97f24a8cc2036771b39250ffdc6b6573de3a3c0cf5243927bdeeb9aa8"
+              }
+            },
+            "deleted": 5,
+            "key": [
+              0,
+              3,
+              30
+            ],
+            "plaintext": [
+              [
+                12,
+                8,
+                23,
+                11,
+                14,
+                25,
+                7,
+                9,
+                19
+              ]
+            ]
+          },
+          {
+            "artifacts": {
+              "input": {
+                "bytes": 41,
+                "path": "generated/m95_1137/inputs/RUN_EDGE_minimality6.core.txt",
+                "sha256": "14b1448242ebfa0835c6542db81959a7c2f612d231b837a399843c5dde03e706"
+              },
+              "output": {
+                "bytes": 244,
+                "path": "generated/m95_1137/outputs/RUN_EDGE_minimality6.core.json",
+                "sha256": "c69c94f02cb071d1717a57b330dc22186d4087af7ef4fb774557079b3eed5071"
+              }
+            },
+            "deleted": 6,
+            "key": [
+              0,
+              1,
+              66
+            ],
+            "plaintext": [
+              [
+                0,
+                19,
+                2,
+                7,
+                17,
+                25,
+                14,
+                17,
+                0
+              ]
+            ]
+          },
+          {
+            "artifacts": {
+              "input": {
+                "bytes": 41,
+                "path": "generated/m95_1137/inputs/RUN_EDGE_minimality7.core.txt",
+                "sha256": "db58a6e049221444beac28611d1ea0934574b9cb0792a32b18fd5e3a45e70e81"
+              },
+              "output": {
+                "bytes": 250,
+                "path": "generated/m95_1137/outputs/RUN_EDGE_minimality7.core.json",
+                "sha256": "975c6306f153c392f50910b261c63a1d84bd048ef5ee320efc9f3962aa8f7752"
+              }
+            },
+            "deleted": 7,
+            "key": [
+              0,
+              28,
+              30
+            ],
+            "plaintext": [
+              [
+                25,
+                13,
+                17,
+                5,
+                6,
+                5,
+                15,
+                12,
+                24
+              ]
+            ]
+          },
+          {
+            "artifacts": {
+              "input": {
+                "bytes": 41,
+                "path": "generated/m95_1137/inputs/RUN_EDGE_minimality8.core.txt",
+                "sha256": "71514a644cfb43ca067162b3903c333b46e75d5801147b0faf628f643d5dab4a"
+              },
+              "output": {
+                "bytes": 253,
+                "path": "generated/m95_1137/outputs/RUN_EDGE_minimality8.core.json",
+                "sha256": "d23c3fe1e87d49106fd82ea3b9e4009627f5d447263f7d739d854ae420cf3040"
+              }
+            },
+            "deleted": 8,
+            "key": [
+              2,
+              42,
+              18
+            ],
+            "plaintext": [
+              [
+                19,
+                17,
+                26,
+                11,
+                25,
+                14,
+                25,
+                4,
+                0
+              ]
+            ]
+          }
+        ],
+        "scope": "All four mechanical values and6806affine names; unknown removed cells branch over all27source letters. No crib, language, copied-source or observed-history assumption.",
+        "size": 9,
+        "status": "DELETION_MINIMAL_INDEPENDENTLY_CHECKED",
+        "trials": [
+          {
+            "artifacts": {
+              "input": {
+                "bytes": 41,
+                "path": "generated/m95_1137/inputs/RUN_EDGE_delete8.core.txt",
+                "sha256": "71514a644cfb43ca067162b3903c333b46e75d5801147b0faf628f643d5dab4a"
+              },
+              "output": {
+                "bytes": 252,
+                "path": "generated/m95_1137/outputs/RUN_EDGE_delete8.core.json",
+                "sha256": "e8b55012879e63c322d83ea745fc5e689d37fabe1944476bde9275be06058563"
+              }
+            },
+            "deleted": 8,
+            "status": "SAT"
+          },
+          {
+            "artifacts": {
+              "input": {
+                "bytes": 41,
+                "path": "generated/m95_1137/inputs/RUN_EDGE_delete7.core.txt",
+                "sha256": "db58a6e049221444beac28611d1ea0934574b9cb0792a32b18fd5e3a45e70e81"
+              },
+              "output": {
+                "bytes": 250,
+                "path": "generated/m95_1137/outputs/RUN_EDGE_delete7.core.json",
+                "sha256": "da97ece8294285cfb72770b0d4e0fcfd567a29ccf7865f343ef18fe9a05c4497"
+              }
+            },
+            "deleted": 7,
+            "status": "SAT"
+          },
+          {
+            "artifacts": {
+              "input": {
+                "bytes": 41,
+                "path": "generated/m95_1137/inputs/RUN_EDGE_delete6.core.txt",
+                "sha256": "14b1448242ebfa0835c6542db81959a7c2f612d231b837a399843c5dde03e706"
+              },
+              "output": {
+                "bytes": 245,
+                "path": "generated/m95_1137/outputs/RUN_EDGE_delete6.core.json",
+                "sha256": "a41f8eb29797236828ae967d65b5b082cd849ca5e54a13c676deed553e698029"
+              }
+            },
+            "deleted": 6,
+            "status": "SAT"
+          },
+          {
+            "artifacts": {
+              "input": {
+                "bytes": 41,
+                "path": "generated/m95_1137/inputs/RUN_EDGE_delete5.core.txt",
+                "sha256": "8395686afa5378d8e885d58bd28ee4381ea4bddd8e244c2e1be995a7b64f2df0"
+              },
+              "output": {
+                "bytes": 247,
+                "path": "generated/m95_1137/outputs/RUN_EDGE_delete5.core.json",
+                "sha256": "d0b1b385a3db9e1a6a49b9e5061cb32c11ddba0080887b43633bca0c4d88192c"
+              }
+            },
+            "deleted": 5,
+            "status": "SAT"
+          },
+          {
+            "artifacts": {
+              "input": {
+                "bytes": 41,
+                "path": "generated/m95_1137/inputs/RUN_EDGE_delete4.core.txt",
+                "sha256": "4251346672948e49bbada8d55a3cb866351135687c19725b68609d3a34455555"
+              },
+              "output": {
+                "bytes": 247,
+                "path": "generated/m95_1137/outputs/RUN_EDGE_delete4.core.json",
+                "sha256": "ad272e35cc087a92c62248f1f963382b9c1da30b03d602bd475e8c065ccec698"
+              }
+            },
+            "deleted": 4,
+            "status": "SAT"
+          },
+          {
+            "artifacts": {
+              "input": {
+                "bytes": 41,
+                "path": "generated/m95_1137/inputs/RUN_EDGE_delete3.core.txt",
+                "sha256": "46a432a7014066b59f9408bd395358b6688429e7351c243b1e3bd697056a564c"
+              },
+              "output": {
+                "bytes": 247,
+                "path": "generated/m95_1137/outputs/RUN_EDGE_delete3.core.json",
+                "sha256": "db77aef9eac255d4e497d2acf4ef83c52866ef147831fd218bc33e0de0d945bd"
+              }
+            },
+            "deleted": 3,
+            "status": "SAT"
+          },
+          {
+            "artifacts": {
+              "input": {
+                "bytes": 41,
+                "path": "generated/m95_1137/inputs/RUN_EDGE_delete2.core.txt",
+                "sha256": "1c327987f8a7f5b5dba1237c65df3a4edac38e6e6eafbb2b7af5f4caf598dfaa"
+              },
+              "output": {
+                "bytes": 245,
+                "path": "generated/m95_1137/outputs/RUN_EDGE_delete2.core.json",
+                "sha256": "52fc922170f34163c30231da83d95f31fa2d69821124622c8e7b8527a7ac4bf7"
+              }
+            },
+            "deleted": 2,
+            "status": "SAT"
+          },
+          {
+            "artifacts": {
+              "input": {
+                "bytes": 42,
+                "path": "generated/m95_1137/inputs/RUN_EDGE_delete1.core.txt",
+                "sha256": "e6cfc95172bbd0926ef3d2f91e486e4ca2c1c697d5dd1d37cc67970bbf0ee42a"
+              },
+              "output": {
+                "bytes": 249,
+                "path": "generated/m95_1137/outputs/RUN_EDGE_delete1.core.json",
+                "sha256": "02b8137b9f075a7187989fe4e9bbdeb2db0a13b13da669b52d0036985622ae2f"
+              }
+            },
+            "deleted": 1,
+            "status": "SAT"
+          },
+          {
+            "artifacts": {
+              "input": {
+                "bytes": 41,
+                "path": "generated/m95_1137/inputs/RUN_EDGE_delete0.core.txt",
+                "sha256": "d01b50cc94ec2e254b95ecf76e151c71dfc970ae3120aec22648e4e64bb53534"
+              },
+              "output": {
+                "bytes": 252,
+                "path": "generated/m95_1137/outputs/RUN_EDGE_delete0.core.json",
+                "sha256": "21472af5ebbcce60843af66eac0cc75043ce0153f146e7f2726bc7a8690c11cf"
+              }
+            },
+            "deleted": 0,
+            "status": "SAT"
+          }
+        ]
+      },
+      "model": "RUN_EDGE",
+      "nulls": [
+        {
+          "call": {
+            "cap": 60,
+            "keys": 0,
+            "label": "EYE_RUN_EDGE_null0",
+            "model": "RUN_EDGE",
+            "output": {
+              "bytes": 88,
+              "path": "generated/m95_1137/outputs/EYE_RUN_EDGE_null0.json",
+              "sha256": "1efb6d77c0d0faecc8449df70b6631b03703a19dfc3778f4f00373ec658993e9"
+            },
+            "seconds": 0.6286278329789639,
+            "status": "COMPLETE",
+            "tested": 27224
+          },
+          "case": 0,
+          "seed": 1137300000,
+          "status": "DEAD"
+        },
+        {
+          "call": {
+            "cap": 60,
+            "keys": 0,
+            "label": "EYE_RUN_EDGE_null1",
+            "model": "RUN_EDGE",
+            "output": {
+              "bytes": 88,
+              "path": "generated/m95_1137/outputs/EYE_RUN_EDGE_null1.json",
+              "sha256": "1efb6d77c0d0faecc8449df70b6631b03703a19dfc3778f4f00373ec658993e9"
+            },
+            "seconds": 0.6798250419669785,
+            "status": "COMPLETE",
+            "tested": 27224
+          },
+          "case": 1,
+          "seed": 1137300001,
+          "status": "DEAD"
+        },
+        {
+          "call": {
+            "cap": 60,
+            "keys": 0,
+            "label": "EYE_RUN_EDGE_null2",
+            "model": "RUN_EDGE",
+            "output": {
+              "bytes": 88,
+              "path": "generated/m95_1137/outputs/EYE_RUN_EDGE_null2.json",
+              "sha256": "1efb6d77c0d0faecc8449df70b6631b03703a19dfc3778f4f00373ec658993e9"
+            },
+            "seconds": 0.7186820420320146,
+            "status": "COMPLETE",
+            "tested": 27224
+          },
+          "case": 2,
+          "seed": 1137300002,
+          "status": "DEAD"
+        },
+        {
+          "call": {
+            "cap": 60,
+            "keys": 0,
+            "label": "EYE_RUN_EDGE_null3",
+            "model": "RUN_EDGE",
+            "output": {
+              "bytes": 88,
+              "path": "generated/m95_1137/outputs/EYE_RUN_EDGE_null3.json",
+              "sha256": "1efb6d77c0d0faecc8449df70b6631b03703a19dfc3778f4f00373ec658993e9"
+            },
+            "seconds": 0.6738120829686522,
+            "status": "COMPLETE",
+            "tested": 27224
+          },
+          "case": 3,
+          "seed": 1137300003,
+          "status": "DEAD"
+        }
+      ],
+      "readable_text_selected": false,
+      "status": "DEAD"
     }
   ],
   "selected_Eye_decodes": 0
