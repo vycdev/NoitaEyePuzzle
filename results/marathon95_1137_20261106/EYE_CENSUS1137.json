@@ -2274,6 +2274,731 @@
       ],
       "readable_text_selected": false,
       "status": "DEAD"
+    },
+    {
+      "census": {
+        "cap": 60,
+        "keys": 0,
+        "label": "EYE_COCHAIN_POLY",
+        "model": "COCHAIN_POLY",
+        "output": {
+          "bytes": 92,
+          "path": "generated/m95_1137/outputs/EYE_COCHAIN_POLY.json",
+          "sha256": "8067c40b541f9b8db574318f69791e87621b6f98835f0ac660ad3bc3b1b451a4"
+        },
+        "seconds": 0.6709740830119699,
+        "status": "COMPLETE",
+        "tested": 27224
+      },
+      "core": {
+        "atoms": [
+          [
+            0,
+            1,
+            5
+          ],
+          [
+            0,
+            2,
+            48
+          ],
+          [
+            0,
+            3,
+            62
+          ],
+          [
+            0,
+            4,
+            13
+          ],
+          [
+            0,
+            5,
+            75
+          ],
+          [
+            0,
+            6,
+            29
+          ],
+          [
+            0,
+            7,
+            24
+          ],
+          [
+            0,
+            8,
+            61
+          ],
+          [
+            0,
+            9,
+            42
+          ]
+        ],
+        "core": [
+          [
+            null,
+            5,
+            48,
+            62,
+            13,
+            75,
+            29,
+            24,
+            61,
+            42
+          ]
+        ],
+        "final_artifacts": {
+          "input": {
+            "bytes": 45,
+            "path": "generated/m95_1137/inputs/COCHAIN_POLY_final_core.core.txt",
+            "sha256": "2a27deca42e62c20dabfae85d2fbb6ad4638a2a1ca346ba8e8bc8bdd71b3643a"
+          },
+          "output": {
+            "bytes": 96,
+            "path": "generated/m95_1137/outputs/COCHAIN_POLY_final_core.core.json",
+            "sha256": "6c8fcd25beab99e3600d09163e64f1bbd7d2ebb6230745d1c585e78096fa99be"
+          }
+        },
+        "full_key_domain": 27224,
+        "initialcalls": [
+          {
+            "H": 7,
+            "artifacts": {
+              "input": {
+                "bytes": 35,
+                "path": "generated/m95_1137/inputs/COCHAIN_POLY_prefix7.core.txt",
+                "sha256": "c4e1d93c84c09942e46476fe44ba5f4ee8afbc6abb906808e1c00362110719bc"
+              },
+              "output": {
+                "bytes": 227,
+                "path": "generated/m95_1137/outputs/COCHAIN_POLY_prefix7.core.json",
+                "sha256": "76080297723f11fc627631632d2e6f6b5a5087d64682fb8526251a14a4948fbf"
+              }
+            },
+            "status": "SAT"
+          },
+          {
+            "H": 8,
+            "artifacts": {
+              "input": {
+                "bytes": 38,
+                "path": "generated/m95_1137/inputs/COCHAIN_POLY_prefix8.core.txt",
+                "sha256": "00cf1c69b1c86c7b6f3ae9979e9529af7c84685431b7b319e50500707deb404b"
+              },
+              "output": {
+                "bytes": 239,
+                "path": "generated/m95_1137/outputs/COCHAIN_POLY_prefix8.core.json",
+                "sha256": "069da37ea19acbd45f0cdb908b3eb6fa146a28a66d201b8bc725f602b142e3e7"
+              }
+            },
+            "status": "SAT"
+          },
+          {
+            "H": 9,
+            "artifacts": {
+              "input": {
+                "bytes": 41,
+                "path": "generated/m95_1137/inputs/COCHAIN_POLY_prefix9.core.txt",
+                "sha256": "a7e9b175ea690f27d2214fdc813c32359487bcce5dae6e895801ae73773e3e6f"
+              },
+              "output": {
+                "bytes": 250,
+                "path": "generated/m95_1137/outputs/COCHAIN_POLY_prefix9.core.json",
+                "sha256": "2c98943d354d22db1c94806f621d22ef4c6527d2240a02eaaa2c7220aba9edf1"
+              }
+            },
+            "status": "SAT"
+          },
+          {
+            "H": 10,
+            "artifacts": {
+              "input": {
+                "bytes": 45,
+                "path": "generated/m95_1137/inputs/COCHAIN_POLY_prefix10.core.txt",
+                "sha256": "234c70228433288dbfde687aef885d186d112a10e17d54025d0161543c1a99f3"
+              },
+              "output": {
+                "bytes": 96,
+                "path": "generated/m95_1137/outputs/COCHAIN_POLY_prefix10.core.json",
+                "sha256": "3a989680afce3339f1993876e18e131d3d80d3dd0267627a72a2b3da86ad8845"
+              }
+            },
+            "status": "UNSAT"
+          }
+        ],
+        "inverse_UNSAT": {
+          "nodes": 1072935,
+          "seconds": 37.18084058299428,
+          "status": "UNSAT",
+          "tested": 27224
+        },
+        "model": "COCHAIN_POLY",
+        "native_UNSAT": {
+          "nodes": 1119401,
+          "seconds": 0.6344392499886453,
+          "status": "UNSAT",
+          "tested": 27224
+        },
+        "one_cell_deletion_witnesses": [
+          {
+            "artifacts": {
+              "input": {
+                "bytes": 46,
+                "path": "generated/m95_1137/inputs/COCHAIN_POLY_minimality1.core.txt",
+                "sha256": "26e76f8f1486d637193422e925778aa8e00ce62754b09ab2c5b761cda5f3205a"
+              },
+              "output": {
+                "bytes": 260,
+                "path": "generated/m95_1137/outputs/COCHAIN_POLY_minimality1.core.json",
+                "sha256": "99f5ad3339b857142d0984771113b8bc14b4c97b22d20621b91ff4720aed8cdc"
+              }
+            },
+            "deleted": 1,
+            "key": [
+              0,
+              76,
+              0
+            ],
+            "plaintext": [
+              [
+                14,
+                14,
+                19,
+                8,
+                7,
+                20,
+                22,
+                22,
+                16,
+                18
+              ]
+            ]
+          },
+          {
+            "artifacts": {
+              "input": {
+                "bytes": 45,
+                "path": "generated/m95_1137/inputs/COCHAIN_POLY_minimality2.core.txt",
+                "sha256": "c43aa4c4c80955d4382bce94e13e5e1f94cde9e052cc61ed94035d6d000cb49f"
+              },
+              "output": {
+                "bytes": 260,
+                "path": "generated/m95_1137/outputs/COCHAIN_POLY_minimality2.core.json",
+                "sha256": "60b0596eeca62a8e415694dd796589fbfb0763a00dffd81bc34590bc9dca1c51"
+              }
+            },
+            "deleted": 2,
+            "key": [
+              0,
+              76,
+              0
+            ],
+            "plaintext": [
+              [
+                12,
+                5,
+                12,
+                8,
+                7,
+                20,
+                22,
+                22,
+                16,
+                18
+              ]
+            ]
+          },
+          {
+            "artifacts": {
+              "input": {
+                "bytes": 45,
+                "path": "generated/m95_1137/inputs/COCHAIN_POLY_minimality3.core.txt",
+                "sha256": "7d5a98ba09653700a1c3d8492a773bf4fcc1e7a630978e09d0ec6d3d8efcaa78"
+              },
+              "output": {
+                "bytes": 255,
+                "path": "generated/m95_1137/outputs/COCHAIN_POLY_minimality3.core.json",
+                "sha256": "768549236914cf8d91509c6623181e951f5ecc6a928f5841a6223fad05d5bdf4"
+              }
+            },
+            "deleted": 3,
+            "key": [
+              0,
+              6,
+              4
+            ],
+            "plaintext": [
+              [
+                17,
+                1,
+                16,
+                5,
+                5,
+                1,
+                15,
+                2,
+                10,
+                26
+              ]
+            ]
+          },
+          {
+            "artifacts": {
+              "input": {
+                "bytes": 45,
+                "path": "generated/m95_1137/inputs/COCHAIN_POLY_minimality4.core.txt",
+                "sha256": "f4d66a69173959836e13462b74cf88623e1058854e448bc61e8fef61966da2f9"
+              },
+              "output": {
+                "bytes": 251,
+                "path": "generated/m95_1137/outputs/COCHAIN_POLY_minimality4.core.json",
+                "sha256": "6e32523ef86cd9399ffc5317b13ee3bbb1b0014d51ca79f46d765b4bf03a0ff7"
+              }
+            },
+            "deleted": 4,
+            "key": [
+              0,
+              1,
+              8
+            ],
+            "plaintext": [
+              [
+                14,
+                4,
+                17,
+                17,
+                0,
+                15,
+                26,
+                4,
+                11,
+                1
+              ]
+            ]
+          },
+          {
+            "artifacts": {
+              "input": {
+                "bytes": 45,
+                "path": "generated/m95_1137/inputs/COCHAIN_POLY_minimality5.core.txt",
+                "sha256": "1db1462a8ee2b4932322e15ea7016a03916eff3e7a2d3dfc4fe2bc76e31c22cb"
+              },
+              "output": {
+                "bytes": 254,
+                "path": "generated/m95_1137/outputs/COCHAIN_POLY_minimality5.core.json",
+                "sha256": "3d0cb55c3ba656913618829f8656bb975e50e603d165e5bffad52f5a367989a4"
+              }
+            },
+            "deleted": 5,
+            "key": [
+              0,
+              5,
+              1
+            ],
+            "plaintext": [
+              [
+                3,
+                14,
+                13,
+                3,
+                23,
+                5,
+                8,
+                0,
+                22,
+                8
+              ]
+            ]
+          },
+          {
+            "artifacts": {
+              "input": {
+                "bytes": 45,
+                "path": "generated/m95_1137/inputs/COCHAIN_POLY_minimality6.core.txt",
+                "sha256": "35560bc3b5b86188ff915077b0299661e04111ef1c399fd834769401053dcffd"
+              },
+              "output": {
+                "bytes": 257,
+                "path": "generated/m95_1137/outputs/COCHAIN_POLY_minimality6.core.json",
+                "sha256": "6cc52d8bf83d421f3f822bf48fa0896771e28373e2f902f5d2898cd33317f0fe"
+              }
+            },
+            "deleted": 6,
+            "key": [
+              0,
+              5,
+              1
+            ],
+            "plaintext": [
+              [
+                3,
+                14,
+                13,
+                3,
+                23,
+                26,
+                3,
+                12,
+                18,
+                12
+              ]
+            ]
+          },
+          {
+            "artifacts": {
+              "input": {
+                "bytes": 45,
+                "path": "generated/m95_1137/inputs/COCHAIN_POLY_minimality7.core.txt",
+                "sha256": "e46a47c7d41dc874029191b9df3fc8016d30eb44755370a87f0327996ee4c124"
+              },
+              "output": {
+                "bytes": 256,
+                "path": "generated/m95_1137/outputs/COCHAIN_POLY_minimality7.core.json",
+                "sha256": "f2276ea202e2d7a15482c042d4c39e6872e1393bb209b7696936d560c3b6895a"
+              }
+            },
+            "deleted": 7,
+            "key": [
+              0,
+              2,
+              0
+            ],
+            "plaintext": [
+              [
+                3,
+                24,
+                11,
+                26,
+                25,
+                10,
+                20,
+                5,
+                25,
+                11
+              ]
+            ]
+          },
+          {
+            "artifacts": {
+              "input": {
+                "bytes": 45,
+                "path": "generated/m95_1137/inputs/COCHAIN_POLY_minimality8.core.txt",
+                "sha256": "d52e8e02522da88cd7e143d4c1449591d5a01ac41906c46448b324437d957ee4"
+              },
+              "output": {
+                "bytes": 256,
+                "path": "generated/m95_1137/outputs/COCHAIN_POLY_minimality8.core.json",
+                "sha256": "d039253f8c2fb33cff22bad358da2a77a7d95dcf24b2fc8cdc42af4e3ee8520c"
+              }
+            },
+            "deleted": 8,
+            "key": [
+              0,
+              2,
+              0
+            ],
+            "plaintext": [
+              [
+                3,
+                24,
+                11,
+                26,
+                25,
+                10,
+                20,
+                7,
+                0,
+                25
+              ]
+            ]
+          },
+          {
+            "artifacts": {
+              "input": {
+                "bytes": 45,
+                "path": "generated/m95_1137/inputs/COCHAIN_POLY_minimality9.core.txt",
+                "sha256": "dbd7a00b64c938cc97e30753b00b0f05e4848f469a4b285cadaee570876b2b4e"
+              },
+              "output": {
+                "bytes": 257,
+                "path": "generated/m95_1137/outputs/COCHAIN_POLY_minimality9.core.json",
+                "sha256": "03950370e27981166ea9f6dd10106559c4281c93589eb4a0f4f362f0bc9a7bc4"
+              }
+            },
+            "deleted": 9,
+            "key": [
+              0,
+              13,
+              13
+            ],
+            "plaintext": [
+              [
+                16,
+                16,
+                4,
+                7,
+                26,
+                1,
+                17,
+                9,
+                3,
+                0
+              ]
+            ]
+          }
+        ],
+        "scope": "All four mechanical values and6806affine names; unknown removed cells branch over all27source letters. No crib, language, copied-source or observed-history assumption.",
+        "size": 9,
+        "status": "DELETION_MINIMAL_INDEPENDENTLY_CHECKED",
+        "trials": [
+          {
+            "artifacts": {
+              "input": {
+                "bytes": 45,
+                "path": "generated/m95_1137/inputs/COCHAIN_POLY_delete9.core.txt",
+                "sha256": "386f399cdc31d95cc8fbc34e639e8cf91019773ef2d4b50f32dc56f6df52688d"
+              },
+              "output": {
+                "bytes": 260,
+                "path": "generated/m95_1137/outputs/COCHAIN_POLY_delete9.core.json",
+                "sha256": "5fef9e8f3676ca21e8aef24e4ba62b08acd64117810af39d879858c255829402"
+              }
+            },
+            "deleted": 9,
+            "status": "SAT"
+          },
+          {
+            "artifacts": {
+              "input": {
+                "bytes": 45,
+                "path": "generated/m95_1137/inputs/COCHAIN_POLY_delete8.core.txt",
+                "sha256": "316885d20ceb267bc6b57b4dd87799e9095ffac4e9a7fd7c6ec865377ed97ee8"
+              },
+              "output": {
+                "bytes": 256,
+                "path": "generated/m95_1137/outputs/COCHAIN_POLY_delete8.core.json",
+                "sha256": "48899f1066d27f9fc5fb7ebfa884079441a24e005082c8077e9e78402327d42f"
+              }
+            },
+            "deleted": 8,
+            "status": "SAT"
+          },
+          {
+            "artifacts": {
+              "input": {
+                "bytes": 45,
+                "path": "generated/m95_1137/inputs/COCHAIN_POLY_delete7.core.txt",
+                "sha256": "0cde4cb745672cd68959f7708e4d2ba9c5a6d600ca522f4cccea536a0887e631"
+              },
+              "output": {
+                "bytes": 256,
+                "path": "generated/m95_1137/outputs/COCHAIN_POLY_delete7.core.json",
+                "sha256": "c46b8cf37d7d0404e72fdc1d39ef54d9d34d5240d09ee80ad1a22e6f820a5a6a"
+              }
+            },
+            "deleted": 7,
+            "status": "SAT"
+          },
+          {
+            "artifacts": {
+              "input": {
+                "bytes": 45,
+                "path": "generated/m95_1137/inputs/COCHAIN_POLY_delete6.core.txt",
+                "sha256": "aee0f91fcc4e91faf5da7bb65eb7d8a99c62fbc050a4ae98fe504730480c1193"
+              },
+              "output": {
+                "bytes": 259,
+                "path": "generated/m95_1137/outputs/COCHAIN_POLY_delete6.core.json",
+                "sha256": "451af6343806659f91a75c685f7af3fe343be3d993439b74281e42822ff47fc5"
+              }
+            },
+            "deleted": 6,
+            "status": "SAT"
+          },
+          {
+            "artifacts": {
+              "input": {
+                "bytes": 45,
+                "path": "generated/m95_1137/inputs/COCHAIN_POLY_delete5.core.txt",
+                "sha256": "898dbcd8526d2fdbe21e5e3d1f18139e4ba57d96fe541b3047a1421c3b481a45"
+              },
+              "output": {
+                "bytes": 259,
+                "path": "generated/m95_1137/outputs/COCHAIN_POLY_delete5.core.json",
+                "sha256": "8ef9f8f276d9b6cfe7198d3d5679174fab35c81e6116dbc31a6161357329047d"
+              }
+            },
+            "deleted": 5,
+            "status": "SAT"
+          },
+          {
+            "artifacts": {
+              "input": {
+                "bytes": 45,
+                "path": "generated/m95_1137/inputs/COCHAIN_POLY_delete4.core.txt",
+                "sha256": "502cca69f4c9e50b96cf2eac46c9653233cb0fd170db5ce6ddbd6015a5c78237"
+              },
+              "output": {
+                "bytes": 253,
+                "path": "generated/m95_1137/outputs/COCHAIN_POLY_delete4.core.json",
+                "sha256": "f171d6a080aaebd74bf3b5777be75b1bb3779968483a167bc5c6a795bf3dffc0"
+              }
+            },
+            "deleted": 4,
+            "status": "SAT"
+          },
+          {
+            "artifacts": {
+              "input": {
+                "bytes": 45,
+                "path": "generated/m95_1137/inputs/COCHAIN_POLY_delete3.core.txt",
+                "sha256": "0e7d0ff4589b57eceaa4796dae0a83613749544861f5032b68b892290bc3283e"
+              },
+              "output": {
+                "bytes": 254,
+                "path": "generated/m95_1137/outputs/COCHAIN_POLY_delete3.core.json",
+                "sha256": "bbf876458de9220c5c98f8a5a69d520b0d4348ab7f6d3acc823b150104855bdf"
+              }
+            },
+            "deleted": 3,
+            "status": "SAT"
+          },
+          {
+            "artifacts": {
+              "input": {
+                "bytes": 45,
+                "path": "generated/m95_1137/inputs/COCHAIN_POLY_delete2.core.txt",
+                "sha256": "3c135794fa3ec94f36a600ab7f5b8ea504ceef127520138c6256dc92f1408968"
+              },
+              "output": {
+                "bytes": 259,
+                "path": "generated/m95_1137/outputs/COCHAIN_POLY_delete2.core.json",
+                "sha256": "a771b61cedf1b2b84b08666de8f0a6c2397c5f77a71222a6fed33bc02055e499"
+              }
+            },
+            "deleted": 2,
+            "status": "SAT"
+          },
+          {
+            "artifacts": {
+              "input": {
+                "bytes": 46,
+                "path": "generated/m95_1137/inputs/COCHAIN_POLY_delete1.core.txt",
+                "sha256": "6cbf1d4ed582216fcd306bc2e50e44c83ea06b07890e7732f4b51d7c2324f423"
+              },
+              "output": {
+                "bytes": 259,
+                "path": "generated/m95_1137/outputs/COCHAIN_POLY_delete1.core.json",
+                "sha256": "8ad7e3b73e4cd6d166e4e64830e7ca7e625af4cef287dac029a55f2f4531da33"
+              }
+            },
+            "deleted": 1,
+            "status": "SAT"
+          },
+          {
+            "artifacts": {
+              "input": {
+                "bytes": 45,
+                "path": "generated/m95_1137/inputs/COCHAIN_POLY_delete0.core.txt",
+                "sha256": "2a27deca42e62c20dabfae85d2fbb6ad4638a2a1ca346ba8e8bc8bdd71b3643a"
+              },
+              "output": {
+                "bytes": 95,
+                "path": "generated/m95_1137/outputs/COCHAIN_POLY_delete0.core.json",
+                "sha256": "3080299d56f759b0531b8d6d42778d789eeb97f016625691b2278c08a22702df"
+              }
+            },
+            "deleted": 0,
+            "status": "UNSAT"
+          }
+        ]
+      },
+      "model": "COCHAIN_POLY",
+      "nulls": [
+        {
+          "call": {
+            "cap": 60,
+            "keys": 0,
+            "label": "EYE_COCHAIN_POLY_null0",
+            "model": "COCHAIN_POLY",
+            "output": {
+              "bytes": 92,
+              "path": "generated/m95_1137/outputs/EYE_COCHAIN_POLY_null0.json",
+              "sha256": "8067c40b541f9b8db574318f69791e87621b6f98835f0ac660ad3bc3b1b451a4"
+            },
+            "seconds": 0.6357599580078386,
+            "status": "COMPLETE",
+            "tested": 27224
+          },
+          "case": 0,
+          "seed": 1137300000,
+          "status": "DEAD"
+        },
+        {
+          "call": {
+            "cap": 60,
+            "keys": 0,
+            "label": "EYE_COCHAIN_POLY_null1",
+            "model": "COCHAIN_POLY",
+            "output": {
+              "bytes": 92,
+              "path": "generated/m95_1137/outputs/EYE_COCHAIN_POLY_null1.json",
+              "sha256": "8067c40b541f9b8db574318f69791e87621b6f98835f0ac660ad3bc3b1b451a4"
+            },
+            "seconds": 0.5616070410469547,
+            "status": "COMPLETE",
+            "tested": 27224
+          },
+          "case": 1,
+          "seed": 1137300001,
+          "status": "DEAD"
+        },
+        {
+          "call": {
+            "cap": 60,
+            "keys": 0,
+            "label": "EYE_COCHAIN_POLY_null2",
+            "model": "COCHAIN_POLY",
+            "output": {
+              "bytes": 92,
+              "path": "generated/m95_1137/outputs/EYE_COCHAIN_POLY_null2.json",
+              "sha256": "8067c40b541f9b8db574318f69791e87621b6f98835f0ac660ad3bc3b1b451a4"
+            },
+            "seconds": 0.6305779159883969,
+            "status": "COMPLETE",
+            "tested": 27224
+          },
+          "case": 2,
+          "seed": 1137300002,
+          "status": "DEAD"
+        },
+        {
+          "call": {
+            "cap": 60,
+            "keys": 0,
+            "label": "EYE_COCHAIN_POLY_null3",
+            "model": "COCHAIN_POLY",
+            "output": {
+              "bytes": 92,
+              "path": "generated/m95_1137/outputs/EYE_COCHAIN_POLY_null3.json",
+              "sha256": "8067c40b541f9b8db574318f69791e87621b6f98835f0ac660ad3bc3b1b451a4"
+            },
+            "seconds": 0.5853768749511801,
+            "status": "COMPLETE",
+            "tested": 27224
+          },
+          "case": 3,
+          "seed": 1137300003,
+          "status": "DEAD"
+        }
+      ],
+      "readable_text_selected": false,
+      "status": "DEAD"
     }
   ],
   "selected_Eye_decodes": 0
