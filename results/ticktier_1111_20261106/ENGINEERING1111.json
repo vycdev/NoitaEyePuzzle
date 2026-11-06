@@ -7,5 +7,11 @@
   },
   "initial_controls": "24reduced,4full,5faults,12static,128matching PASS",
   "optimization": "Transpose exact adjacent endpoint relation: union site bitsets at each integer tick count, with exact singleton inequality handling. Same mathematical relation and frozen model.",
-  "scientific_disagreements": 0
+  "scientific_disagreements": 0,
+  "source_bridge_failure": {
+    "cause": "Equal per-position tick classes and pointwise inequality are contradictory whenever a singleton-class source letter a occurs in the bridge.",
+    "repair": "Equal total bridge ticks plus exact literal MASK check; new parents1111220000+ and nulls1111230000+; old freeze preserved; no accepted input or solver output regraded.",
+    "seed": 1111200000,
+    "status": "NO_ACCEPTED_PARENT"
+  }
 }

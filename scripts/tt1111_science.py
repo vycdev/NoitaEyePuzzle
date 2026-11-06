@@ -31,7 +31,7 @@ def fresh_books(count=8):
     return books
 
 def source_parent(m,seed,corpus):
-    """Natural windows; source bridges synchronize rank-class histories exactly."""
+    """Natural bridges match total ticks and the literal exposed mask."""
     for draw in range(1000):
         ss=seed+10000*draw;pt,prov=plaintext(ss,corpus);rng=random.Random(ss+5000);joins=[]
         pt[1][28:32]=pt[0][28:32];pt[1][36:49]=pt[0][36:49]
@@ -39,8 +39,12 @@ def source_parent(m,seed,corpus):
             ref=pt[0][start:start+4]
             for attempt in range(100000):
                 off=rng.randrange(len(corpus)-4);part=[ABC.index(c)for c in corpus[off:off+4]]
-                if all(a!=b and (a in m['R'])==(b in m['R'])for a,b in zip(ref,part))and(start!=24 or part[0]!=pt[2][24]):
-                    pt[1][start:start+4]=part;joins.append(dict(start=start,offset=off,attempts=attempt+1));break
+                if sum(a in m['R']for a in ref)!=sum(a in m['R']for a in part):continue
+                if start==24 and part[0]in [ref[0],pt[2][24]]:continue
+                pt[1][start:start+4]=part
+                pair=encode(m,[pt[0][:start+4],pt[1][:start+4]],list(range(83)))
+                if [a==b for a,b in zip(pair[0],pair[1])]!=MASK[:start+4]:continue
+                joins.append(dict(start=start,offset=off,attempts=attempt+1,ticks=sum(a in m['R']for a in part)));break
             else:raise RuntimeError('Frozen100000rank-class synchronized bridge cap')
         assert all(lcp(pt[i],pt[j])==f for i,j,f in TREE)
         sig=list(range(83));random.Random(seed+3000).shuffle(sig);ct=encode(m,pt,sig)
@@ -51,7 +55,7 @@ def source_parent(m,seed,corpus):
         doubles=[(b,t)for b,row in enumerate(ct)for t in range(len(row)-1)if row[t]==row[t+1]]
         if doubles:continue
         literal,tr=physical(m,pt,sig);assert literal==ct
-        return dict(ciphertext=ct),dict(member=m,plaintext=pt,naming=sig,ticks=tr,seed=seed,draw=draw,source_windows=prov,bridges=joins,condition='pointwise-different source bridge windows with identical tick-class patterns; first source draw without actual chart-switch doubles, max1000')
+        return dict(ciphertext=ct),dict(member=m,plaintext=pt,naming=sig,ticks=tr,seed=seed,draw=draw,source_windows=prov,bridges=joins,condition='Natural4character bridge windows, equal total rank-class ticks and literal pre49MASK; first source draw without actual chart-switch doubles, max1000')
     raise RuntimeError('Frozen1000source-draw no-double conditioning cap')
 
 def screen_words():
