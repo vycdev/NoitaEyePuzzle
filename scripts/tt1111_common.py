@@ -1,0 +1,59 @@
+"""Step 1111: one serial puzzle worker, task-local outputs and caches."""
+import os, sys
+sys.dont_write_bytecode = True
+from pathlib import Path
+ROOT = Path(__file__).resolve().parents[1]
+G = ROOT/'generated/tt1111'
+R = ROOT/'results/ticktier_1111_20261106'
+for k in ['OMP_NUM_THREADS','OPENBLAS_NUM_THREADS','MKL_NUM_THREADS','VECLIB_MAXIMUM_THREADS','NUMEXPR_NUM_THREADS','BLIS_NUM_THREADS','UV_THREADPOOL_SIZE']:
+    os.environ[k] = '1'
+os.environ.update(TMPDIR=str(G/'tmp'), TMP=str(G/'tmp'), TEMP=str(G/'tmp'), XDG_CACHE_HOME=str(G/'cache'), CLANG_MODULE_CACHE_PATH=str(G/'cache/clang'), PYTHONDONTWRITEBYTECODE='1')
+import ast, collections, copy, datetime as dt, hashlib, itertools, json, math, random, re, subprocess, time
+from functools import lru_cache
+START = dt.datetime.fromisoformat('2026-11-06T07:18:56+00:00')
+PY = '/Users/vycdev/eyeloop/venv/bin/python'
+ABC = 'abcdefghijklmnopqrstuvwxyz '
+L = [98,102,117,101,136,123,118,119,113]
+MASK = [True]*24+[False]*4+[True]*4+[False]*4+[True]*13
+OLD = ROOT/'results/lettertick_1105_20261106'
+PACKET_SHA = '92163ee334b3dc0d2becc9c2cf2c6b6261235b475ce31744ffa7c3132d64d94f'
+def read(p): return json.loads(Path(p).read_text(encoding='utf-8-sig'))
+def canon(x): return json.dumps(x,sort_keys=True,separators=(',',':'),allow_nan=False)
+def write(p,x):
+    p=Path(p);p.parent.mkdir(parents=True,exist_ok=True)
+    p.write_text(json.dumps(x,sort_keys=True,indent=2,allow_nan=False)+'\n')
+def sha(p): return hashlib.sha256(Path(p).read_bytes()).hexdigest()
+def pin(p):
+    p=Path(p)
+    return dict(path=str(p.relative_to(ROOT)) if p.is_relative_to(ROOT) else str(p),bytes=p.stat().st_size,sha256=sha(p))
+def defs(path,names,ns):
+    nodes=[n for n in ast.parse(Path(path).read_text()).body if isinstance(n,(ast.FunctionDef,ast.ClassDef)) and n.name in names]
+    assert {n.name for n in nodes}==set(names)
+    exec(compile(ast.Module(body=nodes,type_ignores=[]),str(path),'exec'),ns)
+def clock(stage,**kw):
+    now=dt.datetime.now(dt.timezone.utc);elapsed=(now-START).total_seconds()
+    v=dict(stage=stage,utc=now.isoformat(),awake_seconds=elapsed,workers=1,threads=1,**kw)
+    with (R/'CLOCK1111.jsonl').open('a') as f:f.write(canon(v)+'\n')
+    print(canon(v),flush=True);assert elapsed<12600
+    return elapsed
+def checkpoint(message):
+    paths=[str(p.relative_to(ROOT)) for p in (ROOT/'scripts').glob('tt1111_*')]+[str(R.relative_to(ROOT))]
+    paths += [p for p in ['notes/TICKTIER_20261106.md','notes/pending/step1111_IDEAS_ROWS.md'] if (ROOT/p).exists()]
+    subprocess.run(['git','add','--',*paths],check=True)
+    subprocess.run([PY,'-B','scripts/check_artifact_budget.py'],check=True)
+    subprocess.run(['git','diff','--cached','--check'],check=True)
+    if subprocess.run(['git','diff','--cached','--quiet']).returncode:
+        subprocess.run(['git','-c','pack.threads=1','commit','-m','Step1111: '+message],check=True)
+    for _ in range(20):
+        if subprocess.run(['git','-c','pack.threads=1','push','origin','main']).returncode==0:
+            return subprocess.check_output(['git','rev-parse','HEAD'],text=True).strip()
+        subprocess.run(['git','-c','pack.threads=1','pull','--rebase','origin','main'],check=True)
+    raise RuntimeError('Git delivery failed after twenty attempts')
+def pushed(p):
+    data=subprocess.check_output(['git','show','origin/main:'+str(Path(p).relative_to(ROOT))])
+    assert hashlib.sha256(data).hexdigest()==sha(p)
+def fork(i,j): return 24 if j<3 else 2 if i<3 else 20 if i>=6 else 9 if i in [4,6,7,8] and j in [4,6,7,8] else 5
+TREE=[(i,j,fork(i,j)) for i in range(9) for j in range(i+1,9)]
+def lcp(a,b): return next((i for i,(x,y) in enumerate(zip(a,b)) if x!=y),min(len(a),len(b)))
+def pattern(x):
+    d={};return [d.setdefault(v,len(d)) for v in x]
