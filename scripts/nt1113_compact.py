@@ -1,8 +1,10 @@
 """Keep tree receipts compact; all full profiles remain in pinned ignored storage."""
 from nt1113_common import *
+from nt1113_readability import features
 def compact(checkpoint_now=True):
  p=read(R/'PILOT1113.json');plant_profiles=[]
  for row in p['plants']+[q for r in p['nulls']for q in r['calls']]:
+  out=read(ROOT/row['output']['path']);coverage=out['status']!='CAPPED'and out['complete_leaves']==len(out['top']);row['all_leaves_readability_checked']=coverage;row['all_legal_namings_unreadable']=coverage and not any(features(v['plaintext'])['accepted_v3']for v in out['top'])
   profile=row.pop('depth_profile',None)
   if profile is None:continue
   out=read(ROOT/row['output']['path']);row['full_naming_count_is_exact']=out['status']!='CAPPED';row['total_legal_namings']=out['full_naming_count']if out['status']!='CAPPED'else None;row['known_legal_naming_lower_bound']=max(out['full_naming_count'],int('beam4096'in row));row['zero_probe_leaves_certifies_empty']=False;loss=[d for d in profile if d['visited']>d['legal']]

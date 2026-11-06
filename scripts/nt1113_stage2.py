@@ -29,9 +29,11 @@ def seal():
 def summary(out,x=None):
  best=out['top'][0]if out['top']else None;correct=sum(a==b for a,b in zip(sum(best['plaintext'],[]),sum(x['plaintext'],[])))if best and x else 0
  card=features(best['plaintext'])if best else None
+ all_cards=[features(r['plaintext'])for r in out['top']]
+ coverage=out['status']!='CAPPED'and out['complete_leaves']==len(out['top'])
  if card:
   ind=independent_features(best['plaintext']);assert all(abs(card[k]-ind[k])<1e-7 for k in card)
- return dict(status=out['status'],nodes=out['nodes'],complete_leaves=out['complete_leaves'],full_naming_count=out['full_naming_count'],seconds=out['seconds'],probe_seconds=out['probe_seconds'],estimated_nodes=out['estimated_nodes'],estimated_nodes_se=out['estimated_nodes_se'],estimated_leaves=out['estimated_leaves'],estimated_leaves_se=out['estimated_leaves_se'],probe_leaf_hits=out['probe_leaf_hits'],truth_seen=out['truth_seen'],correct=correct,fraction=correct/sum(L),readability=card,readable=bool(card and card['accepted_v3']),certified_equivalent=best is not None,accuracy_pass=bool(best and x and correct>=math.ceil(.98*sum(L))),depth_profile=out['depth_profile'],output=out['output'])
+ return dict(status=out['status'],nodes=out['nodes'],complete_leaves=out['complete_leaves'],full_naming_count=out['full_naming_count'],seconds=out['seconds'],probe_seconds=out['probe_seconds'],estimated_nodes=out['estimated_nodes'],estimated_nodes_se=out['estimated_nodes_se'],estimated_leaves=out['estimated_leaves'],estimated_leaves_se=out['estimated_leaves_se'],probe_leaf_hits=out['probe_leaf_hits'],truth_seen=out['truth_seen'],correct=correct,fraction=correct/sum(L),readability=card,readable=bool(card and card['accepted_v3']),all_leaves_readability_checked=coverage,all_legal_namings_unreadable=coverage and not any(v['accepted_v3']for v in all_cards),certified_equivalent=best is not None,accuracy_pass=bool(best and x and correct>=math.ceil(.98*sum(L))),depth_profile=out['depth_profile'],output=out['output'])
 
 def run():
  clock('stage2_pilot_before');pushed(R/'PILOT_INPUT_SEAL1113.json');seal=read(R/'PILOT_INPUT_SEAL1113.json');members=read(ROOT/'results/multicard_1109_20261106/MEMBERS1109.json');rows=[]
@@ -64,7 +66,7 @@ def run():
 def finalize(rows,seal,incomplete=None):
  plants=[r for r in rows if r['kind']=='plant'];nulls=[r for r in rows if r['kind']=='null'];calls=plants+[q for r in nulls for q in r['calls']]
  forecasts=[r['estimated_nodes']*r['seconds']/max(1,r['nodes'])for r in calls];forecast=122*max(forecasts,default=0)/2
- completeplants=sum(r['status']=='COMPLETE'and r['truth_seen']and r['accuracy_pass']for r in plants);nullpass=sum(all(q['status']!='CAPPED'for q in r['calls'])and not r['readable']for r in nulls)
+ completeplants=sum(r['status']=='COMPLETE'and r['truth_seen']and r['accuracy_pass']for r in plants);nullpass=sum(all(q.get('all_legal_namings_unreadable',False)for q in r['calls'])for r in nulls)
  powered=completeplants>=3 and nullpass>=3 and seal['qualifying_framing']and incomplete is None;priced=bool(calls)and forecast<=2400 and incomplete is None and seal['qualifying_framing']
  status='POWERED_AND_PRICED'if powered and priced else'POWERED_NOT_PRICED'if powered else'NAMETREE_WALL'
  write(G/'pilot_all_rows.json',rows);write(R/'PILOT1113.json',dict(status=status,POWERED=powered,PRICED=priced,qualifying_framing=seal['qualifying_framing'],plants_success=completeplants,nulls_pass=nullpass,plants=plants,nulls=nulls,forecast_122_members_2_workers_seconds=forecast,forecast_basis='Maximum observed Knuth mean-node estimate times measured capped DFS seconds per visited node, times122/2. Estimates have reported Monte Carlo errors; zero observed probe leaves is not an emptiness certificate. Runtime excludes one-time compilation; probes charged separately.',incomplete=incomplete,detail=pin(G/'pilot_all_rows.json'),Eye_reads=0))
