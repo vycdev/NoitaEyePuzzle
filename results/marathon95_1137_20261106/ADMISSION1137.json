@@ -1,0 +1,3705 @@
+{
+  "Eye_reads": 0,
+  "admitted": [],
+  "round2_required": true,
+  "rows": [
+    {
+      "id": "CT_CHORD",
+      "invariant_cases": [
+        {
+          "artifact": {
+            "bytes": 27248,
+            "path": "generated/m95_1137/answers/development_CT_CHORD_0.json",
+            "sha256": "273dbdf313794133774e3164591fc1806e36877c140b03291b0e6b10d577a252"
+          },
+          "case": 0,
+          "checks": {
+            "all83": true,
+            "closures": false,
+            "copies": false,
+            "detected": false,
+            "flat": true,
+            "forks": false,
+            "lengths": true,
+            "max_count": true,
+            "merged": false,
+            "no_doubles": true,
+            "non_identity": false,
+            "noncommuting": false
+          },
+          "failed": [
+            "forks",
+            "copies",
+            "detected",
+            "non_identity",
+            "merged",
+            "closures",
+            "noncommuting"
+          ],
+          "key": [
+            0,
+            1,
+            0
+          ],
+          "metrics": {
+            "closures": 0,
+            "copies_found": 0,
+            "defined_comparisons": 0,
+            "detected": 0,
+            "doubles": 0,
+            "forks": 35,
+            "labels": 83,
+            "lengths": true,
+            "mask49": false,
+            "max_count": 23,
+            "merged": 0,
+            "non_identity": 0,
+            "noncommuting": 0,
+            "pearson": 114.8763388510224,
+            "per_copy_found": [
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false
+            ],
+            "raw_closures": 0
+          },
+          "seed": 1137010000
+        },
+        {
+          "artifact": {
+            "bytes": 27233,
+            "path": "generated/m95_1137/answers/development_CT_CHORD_1.json",
+            "sha256": "54010612add86ef5630025059d0929d6975cd11fcd715cd3ac7eee85f76011e5"
+          },
+          "case": 1,
+          "checks": {
+            "all83": true,
+            "closures": false,
+            "copies": false,
+            "detected": false,
+            "flat": true,
+            "forks": false,
+            "lengths": true,
+            "max_count": true,
+            "merged": false,
+            "no_doubles": true,
+            "non_identity": false,
+            "noncommuting": false
+          },
+          "failed": [
+            "forks",
+            "copies",
+            "detected",
+            "non_identity",
+            "merged",
+            "closures",
+            "noncommuting"
+          ],
+          "key": [
+            1,
+            1,
+            0
+          ],
+          "metrics": {
+            "closures": 0,
+            "copies_found": 0,
+            "defined_comparisons": 0,
+            "detected": 0,
+            "doubles": 0,
+            "forks": 35,
+            "labels": 83,
+            "lengths": true,
+            "mask49": false,
+            "max_count": 24,
+            "merged": 0,
+            "non_identity": 0,
+            "noncommuting": 0,
+            "pearson": 89.17624148003895,
+            "per_copy_found": [
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false
+            ],
+            "raw_closures": 0
+          },
+          "seed": 1137010001
+        }
+      ],
+      "killing_facts": [
+        "closures",
+        "copies",
+        "detected",
+        "forks",
+        "merged",
+        "non_identity",
+        "noncommuting"
+      ],
+      "killing_screen": "1054",
+      "round": 1,
+      "scope": "Two fixed natural-window source draws, no parameter/source redraw; not a general cipher exclusion.",
+      "stages": [
+        "UNARY_SAT"
+      ],
+      "status": "KILLED_SOURCE_CONTRACT",
+      "unary": {
+        "members": [
+          {
+            "clock": 0,
+            "proof": "Exact reset paths in two bodies at neighbouring clocks; no within-body double premise violated.",
+            "site": 0,
+            "status": "SAT",
+            "words": [
+              [
+                0
+              ],
+              [
+                11,
+                16
+              ]
+            ]
+          },
+          {
+            "clock": 0,
+            "proof": "Exact reset paths in two bodies at neighbouring clocks; no within-body double premise violated.",
+            "site": 0,
+            "status": "SAT",
+            "words": [
+              [
+                0
+              ],
+              [
+                1,
+                25
+              ]
+            ]
+          },
+          {
+            "clock": 0,
+            "proof": "Exact reset paths in two bodies at neighbouring clocks; no within-body double premise violated.",
+            "site": 0,
+            "status": "SAT",
+            "words": [
+              [
+                0
+              ],
+              [
+                1,
+                13
+              ]
+            ]
+          },
+          {
+            "clock": 0,
+            "proof": "Exact reset paths in two bodies at neighbouring clocks; no within-body double premise violated.",
+            "site": 0,
+            "status": "SAT",
+            "words": [
+              [
+                0
+              ],
+              [
+                1,
+                19
+              ]
+            ]
+          }
+        ],
+        "status": "SAT"
+      }
+    },
+    {
+      "id": "CT_CARRY",
+      "invariant_cases": [
+        {
+          "artifact": {
+            "bytes": 27168,
+            "path": "generated/m95_1137/answers/development_CT_CARRY_0.json",
+            "sha256": "9198f4bb581f23e492f71920487db53389bb24c81622b3055d0cdb7987550e79"
+          },
+          "case": 0,
+          "checks": {
+            "all83": true,
+            "closures": false,
+            "copies": false,
+            "detected": false,
+            "flat": true,
+            "forks": false,
+            "lengths": true,
+            "max_count": true,
+            "merged": false,
+            "no_doubles": true,
+            "non_identity": false,
+            "noncommuting": false
+          },
+          "failed": [
+            "forks",
+            "copies",
+            "detected",
+            "non_identity",
+            "merged",
+            "closures",
+            "noncommuting"
+          ],
+          "key": [
+            0,
+            1,
+            0
+          ],
+          "metrics": {
+            "closures": 0,
+            "copies_found": 0,
+            "defined_comparisons": 0,
+            "detected": 0,
+            "doubles": 0,
+            "forks": 35,
+            "labels": 83,
+            "lengths": true,
+            "mask49": false,
+            "max_count": 23,
+            "merged": 0,
+            "non_identity": 0,
+            "noncommuting": 0,
+            "pearson": 118.10905550146057,
+            "per_copy_found": [
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false
+            ],
+            "raw_closures": 0
+          },
+          "seed": 1137010100
+        },
+        {
+          "artifact": {
+            "bytes": 27260,
+            "path": "generated/m95_1137/answers/development_CT_CARRY_1.json",
+            "sha256": "d3f78ccd2187d3bf09e40d10a8339ef9a42d8bc69fcb2f4caa4fdb4343bec147"
+          },
+          "case": 1,
+          "checks": {
+            "all83": true,
+            "closures": false,
+            "copies": false,
+            "detected": false,
+            "flat": true,
+            "forks": false,
+            "lengths": true,
+            "max_count": true,
+            "merged": false,
+            "no_doubles": true,
+            "non_identity": false,
+            "noncommuting": false
+          },
+          "failed": [
+            "forks",
+            "copies",
+            "detected",
+            "non_identity",
+            "merged",
+            "closures",
+            "noncommuting"
+          ],
+          "key": [
+            1,
+            1,
+            0
+          ],
+          "metrics": {
+            "closures": 0,
+            "copies_found": 0,
+            "defined_comparisons": 0,
+            "detected": 0,
+            "doubles": 0,
+            "forks": 35,
+            "labels": 83,
+            "lengths": true,
+            "mask49": false,
+            "max_count": 26,
+            "merged": 0,
+            "non_identity": 0,
+            "noncommuting": 0,
+            "pearson": 122.14995131450829,
+            "per_copy_found": [
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false
+            ],
+            "raw_closures": 0
+          },
+          "seed": 1137010101
+        }
+      ],
+      "killing_facts": [
+        "closures",
+        "copies",
+        "detected",
+        "forks",
+        "merged",
+        "non_identity",
+        "noncommuting"
+      ],
+      "killing_screen": "1054",
+      "round": 1,
+      "scope": "Two fixed natural-window source draws, no parameter/source redraw; not a general cipher exclusion.",
+      "stages": [
+        "UNARY_SAT"
+      ],
+      "status": "KILLED_SOURCE_CONTRACT",
+      "unary": {
+        "members": [
+          {
+            "clock": 0,
+            "proof": "Exact reset paths in two bodies at neighbouring clocks; no within-body double premise violated.",
+            "site": 2,
+            "status": "SAT",
+            "words": [
+              [
+                2
+              ],
+              [
+                0,
+                0
+              ]
+            ]
+          },
+          {
+            "clock": 0,
+            "proof": "Exact reset paths in two bodies at neighbouring clocks; no within-body double premise violated.",
+            "site": 0,
+            "status": "SAT",
+            "words": [
+              [
+                0
+              ],
+              [
+                1,
+                26
+              ]
+            ]
+          },
+          {
+            "clock": 0,
+            "proof": "Exact reset paths in two bodies at neighbouring clocks; no within-body double premise violated.",
+            "site": 0,
+            "status": "SAT",
+            "words": [
+              [
+                0
+              ],
+              [
+                23,
+                26
+              ]
+            ]
+          },
+          {
+            "clock": 0,
+            "proof": "Exact reset paths in two bodies at neighbouring clocks; no within-body double premise violated.",
+            "site": 0,
+            "status": "SAT",
+            "words": [
+              [
+                0
+              ],
+              [
+                9,
+                26
+              ]
+            ]
+          }
+        ],
+        "status": "SAT"
+      }
+    },
+    {
+      "id": "CT_RUNSTACK",
+      "invariant_cases": [
+        {
+          "artifact": {
+            "bytes": 27250,
+            "path": "generated/m95_1137/answers/development_CT_RUNSTACK_0.json",
+            "sha256": "8136839eae345f601330034aa566910a4f782ac5a5eaf6dc9f94c85e772a0a25"
+          },
+          "case": 0,
+          "checks": {
+            "all83": true,
+            "closures": false,
+            "copies": false,
+            "detected": false,
+            "flat": true,
+            "forks": false,
+            "lengths": true,
+            "max_count": true,
+            "merged": false,
+            "no_doubles": true,
+            "non_identity": false,
+            "noncommuting": false
+          },
+          "failed": [
+            "forks",
+            "copies",
+            "detected",
+            "non_identity",
+            "merged",
+            "closures",
+            "noncommuting"
+          ],
+          "key": [
+            0,
+            1,
+            0
+          ],
+          "metrics": {
+            "closures": 0,
+            "copies_found": 0,
+            "defined_comparisons": 0,
+            "detected": 0,
+            "doubles": 0,
+            "forks": 35,
+            "labels": 83,
+            "lengths": true,
+            "mask49": false,
+            "max_count": 21,
+            "merged": 0,
+            "non_identity": 0,
+            "noncommuting": 0,
+            "pearson": 102.26874391431353,
+            "per_copy_found": [
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false
+            ],
+            "raw_closures": 0
+          },
+          "seed": 1137010200
+        },
+        {
+          "artifact": {
+            "bytes": 27231,
+            "path": "generated/m95_1137/answers/development_CT_RUNSTACK_1.json",
+            "sha256": "fbf69e35cd7efd04bccd3ed6daa5833e9b4efad35cfb0d12f02c24dbebf52b47"
+          },
+          "case": 1,
+          "checks": {
+            "all83": true,
+            "closures": false,
+            "copies": false,
+            "detected": false,
+            "flat": true,
+            "forks": false,
+            "lengths": true,
+            "max_count": true,
+            "merged": false,
+            "no_doubles": true,
+            "non_identity": false,
+            "noncommuting": false
+          },
+          "failed": [
+            "forks",
+            "copies",
+            "detected",
+            "non_identity",
+            "merged",
+            "closures",
+            "noncommuting"
+          ],
+          "key": [
+            1,
+            1,
+            0
+          ],
+          "metrics": {
+            "closures": 0,
+            "copies_found": 0,
+            "defined_comparisons": 0,
+            "detected": 0,
+            "doubles": 0,
+            "forks": 35,
+            "labels": 83,
+            "lengths": true,
+            "mask49": false,
+            "max_count": 25,
+            "merged": 0,
+            "non_identity": 0,
+            "noncommuting": 0,
+            "pearson": 111.64362220058423,
+            "per_copy_found": [
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false
+            ],
+            "raw_closures": 0
+          },
+          "seed": 1137010201
+        }
+      ],
+      "killing_facts": [
+        "closures",
+        "copies",
+        "detected",
+        "forks",
+        "merged",
+        "non_identity",
+        "noncommuting"
+      ],
+      "killing_screen": "1054",
+      "round": 1,
+      "scope": "Two fixed natural-window source draws, no parameter/source redraw; not a general cipher exclusion.",
+      "stages": [
+        "UNARY_SAT"
+      ],
+      "status": "KILLED_SOURCE_CONTRACT",
+      "unary": {
+        "members": [
+          {
+            "clock": 0,
+            "proof": "Exact reset paths in two bodies at neighbouring clocks; no within-body double premise violated.",
+            "site": 0,
+            "status": "SAT",
+            "words": [
+              [
+                1
+              ],
+              [
+                8,
+                25
+              ]
+            ]
+          },
+          {
+            "clock": 0,
+            "proof": "Exact reset paths in two bodies at neighbouring clocks; no within-body double premise violated.",
+            "site": 2,
+            "status": "SAT",
+            "words": [
+              [
+                1
+              ],
+              [
+                0,
+                0
+              ]
+            ]
+          },
+          {
+            "clock": 0,
+            "proof": "Exact reset paths in two bodies at neighbouring clocks; no within-body double premise violated.",
+            "site": 2,
+            "status": "SAT",
+            "words": [
+              [
+                17
+              ],
+              [
+                3,
+                7
+              ]
+            ]
+          },
+          {
+            "clock": 0,
+            "proof": "Exact reset paths in two bodies at neighbouring clocks; no within-body double premise violated.",
+            "site": 1,
+            "status": "SAT",
+            "words": [
+              [
+                12
+              ],
+              [
+                0,
+                23
+              ]
+            ]
+          }
+        ],
+        "status": "SAT"
+      }
+    },
+    {
+      "id": "VOICE_LATCH",
+      "invariant_cases": [
+        {
+          "artifact": {
+            "bytes": 29950,
+            "path": "generated/m95_1137/answers/development_VOICE_LATCH_0.json",
+            "sha256": "1a59b4d1e074598d58a27ec00cc6df6ae0d4a1103bf1df8556c4a8bd8f771025"
+          },
+          "case": 0,
+          "checks": {
+            "all83": true,
+            "closures": false,
+            "copies": false,
+            "detected": false,
+            "flat": true,
+            "forks": false,
+            "lengths": true,
+            "max_count": true,
+            "merged": false,
+            "no_doubles": true,
+            "non_identity": false,
+            "noncommuting": false
+          },
+          "failed": [
+            "forks",
+            "copies",
+            "detected",
+            "non_identity",
+            "merged",
+            "closures",
+            "noncommuting"
+          ],
+          "key": [
+            0,
+            1,
+            0
+          ],
+          "metrics": {
+            "closures": 0,
+            "copies_found": 2,
+            "defined_comparisons": 0,
+            "detected": 2,
+            "doubles": 0,
+            "forks": 35,
+            "labels": 83,
+            "lengths": true,
+            "mask49": false,
+            "max_count": 27,
+            "merged": 2,
+            "non_identity": 2,
+            "noncommuting": 0,
+            "pearson": 150.7594936708861,
+            "per_copy_found": [
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              true,
+              false,
+              false,
+              false,
+              false,
+              true,
+              false,
+              false,
+              false
+            ],
+            "raw_closures": 0
+          },
+          "seed": 1137010300
+        },
+        {
+          "artifact": {
+            "bytes": 27276,
+            "path": "generated/m95_1137/answers/development_VOICE_LATCH_1.json",
+            "sha256": "8537ce95ac4a2b84325471e3995257d9750d4ab896bc7207b1c543faaed5ba8a"
+          },
+          "case": 1,
+          "checks": {
+            "all83": true,
+            "closures": false,
+            "copies": false,
+            "detected": false,
+            "flat": true,
+            "forks": false,
+            "lengths": true,
+            "max_count": true,
+            "merged": false,
+            "no_doubles": true,
+            "non_identity": false,
+            "noncommuting": false
+          },
+          "failed": [
+            "forks",
+            "copies",
+            "detected",
+            "non_identity",
+            "merged",
+            "closures",
+            "noncommuting"
+          ],
+          "key": [
+            1,
+            1,
+            0
+          ],
+          "metrics": {
+            "closures": 0,
+            "copies_found": 0,
+            "defined_comparisons": 0,
+            "detected": 0,
+            "doubles": 0,
+            "forks": 35,
+            "labels": 83,
+            "lengths": true,
+            "mask49": false,
+            "max_count": 26,
+            "merged": 0,
+            "non_identity": 0,
+            "noncommuting": 0,
+            "pearson": 125.70593962999027,
+            "per_copy_found": [
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false
+            ],
+            "raw_closures": 0
+          },
+          "seed": 1137010301
+        }
+      ],
+      "killing_facts": [
+        "closures",
+        "copies",
+        "detected",
+        "forks",
+        "merged",
+        "non_identity",
+        "noncommuting"
+      ],
+      "killing_screen": "1054",
+      "round": 1,
+      "scope": "Two fixed natural-window source draws, no parameter/source redraw; not a general cipher exclusion.",
+      "stages": [
+        "UNARY_SAT"
+      ],
+      "status": "KILLED_SOURCE_CONTRACT",
+      "unary": {
+        "members": [
+          {
+            "clock": 0,
+            "proof": "Exact reset paths in two bodies at neighbouring clocks; no within-body double premise violated.",
+            "site": 0,
+            "status": "SAT",
+            "words": [
+              [
+                0
+              ],
+              [
+                7,
+                17
+              ]
+            ]
+          },
+          {
+            "clock": 0,
+            "proof": "Exact reset paths in two bodies at neighbouring clocks; no within-body double premise violated.",
+            "site": 0,
+            "status": "SAT",
+            "words": [
+              [
+                0
+              ],
+              [
+                2,
+                24
+              ]
+            ]
+          },
+          {
+            "clock": 0,
+            "proof": "Exact reset paths in two bodies at neighbouring clocks; no within-body double premise violated.",
+            "site": 0,
+            "status": "SAT",
+            "words": [
+              [
+                0
+              ],
+              [
+                3,
+                13
+              ]
+            ]
+          },
+          {
+            "clock": 0,
+            "proof": "Exact reset paths in two bodies at neighbouring clocks; no within-body double premise violated.",
+            "site": 0,
+            "status": "SAT",
+            "words": [
+              [
+                0
+              ],
+              [
+                1,
+                11
+              ]
+            ]
+          }
+        ],
+        "status": "SAT"
+      }
+    },
+    {
+      "id": "VOICE_SERVICE",
+      "invariant_cases": [
+        {
+          "artifact": {
+            "bytes": 27245,
+            "path": "generated/m95_1137/answers/development_VOICE_SERVICE_0.json",
+            "sha256": "4f14947bd56870276978abe4bc847b6bd68bfbf55391f97c62a3d156f052e344"
+          },
+          "case": 0,
+          "checks": {
+            "all83": true,
+            "closures": false,
+            "copies": false,
+            "detected": false,
+            "flat": true,
+            "forks": false,
+            "lengths": true,
+            "max_count": true,
+            "merged": false,
+            "no_doubles": true,
+            "non_identity": false,
+            "noncommuting": false
+          },
+          "failed": [
+            "forks",
+            "copies",
+            "detected",
+            "non_identity",
+            "merged",
+            "closures",
+            "noncommuting"
+          ],
+          "key": [
+            0,
+            1,
+            0
+          ],
+          "metrics": {
+            "closures": 0,
+            "copies_found": 0,
+            "defined_comparisons": 0,
+            "detected": 0,
+            "doubles": 0,
+            "forks": 35,
+            "labels": 83,
+            "lengths": true,
+            "mask49": false,
+            "max_count": 22,
+            "merged": 0,
+            "non_identity": 0,
+            "noncommuting": 0,
+            "pearson": 107.92599805258034,
+            "per_copy_found": [
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false
+            ],
+            "raw_closures": 0
+          },
+          "seed": 1137010400
+        },
+        {
+          "artifact": {
+            "bytes": 27251,
+            "path": "generated/m95_1137/answers/development_VOICE_SERVICE_1.json",
+            "sha256": "f489dd4cc393100b2e44f1843e4bd752f4c710e58aa454170a32b9a454405448"
+          },
+          "case": 1,
+          "checks": {
+            "all83": true,
+            "closures": false,
+            "copies": false,
+            "detected": false,
+            "flat": true,
+            "forks": false,
+            "lengths": true,
+            "max_count": true,
+            "merged": false,
+            "no_doubles": true,
+            "non_identity": false,
+            "noncommuting": false
+          },
+          "failed": [
+            "forks",
+            "copies",
+            "detected",
+            "non_identity",
+            "merged",
+            "closures",
+            "noncommuting"
+          ],
+          "key": [
+            1,
+            1,
+            0
+          ],
+          "metrics": {
+            "closures": 0,
+            "copies_found": 0,
+            "defined_comparisons": 0,
+            "detected": 0,
+            "doubles": 0,
+            "forks": 35,
+            "labels": 83,
+            "lengths": true,
+            "mask49": false,
+            "max_count": 26,
+            "merged": 0,
+            "non_identity": 0,
+            "noncommuting": 0,
+            "pearson": 154.31548198636807,
+            "per_copy_found": [
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false
+            ],
+            "raw_closures": 0
+          },
+          "seed": 1137010401
+        }
+      ],
+      "killing_facts": [
+        "closures",
+        "copies",
+        "detected",
+        "forks",
+        "merged",
+        "non_identity",
+        "noncommuting"
+      ],
+      "killing_screen": "1054",
+      "round": 1,
+      "scope": "Two fixed natural-window source draws, no parameter/source redraw; not a general cipher exclusion.",
+      "stages": [
+        "UNARY_SAT"
+      ],
+      "status": "KILLED_SOURCE_CONTRACT",
+      "unary": {
+        "members": [
+          {
+            "clock": 0,
+            "proof": "Exact reset paths in two bodies at neighbouring clocks; no within-body double premise violated.",
+            "site": 0,
+            "status": "SAT",
+            "words": [
+              [
+                0
+              ],
+              [
+                1,
+                0
+              ]
+            ]
+          },
+          {
+            "clock": 0,
+            "proof": "Exact reset paths in two bodies at neighbouring clocks; no within-body double premise violated.",
+            "site": 0,
+            "status": "SAT",
+            "words": [
+              [
+                0
+              ],
+              [
+                1,
+                0
+              ]
+            ]
+          },
+          {
+            "clock": 0,
+            "proof": "Exact reset paths in two bodies at neighbouring clocks; no within-body double premise violated.",
+            "site": 0,
+            "status": "SAT",
+            "words": [
+              [
+                0
+              ],
+              [
+                1,
+                0
+              ]
+            ]
+          },
+          {
+            "clock": 0,
+            "proof": "Exact reset paths in two bodies at neighbouring clocks; no within-body double premise violated.",
+            "site": 0,
+            "status": "SAT",
+            "words": [
+              [
+                0
+              ],
+              [
+                1,
+                0
+              ]
+            ]
+          }
+        ],
+        "status": "SAT"
+      }
+    },
+    {
+      "id": "TRIGRAM_COMPASS",
+      "invariant_cases": [
+        {
+          "artifact": {
+            "bytes": 42536,
+            "path": "generated/m95_1137/answers/development_TRIGRAM_COMPASS_0.json",
+            "sha256": "3707841b867a56289a279d5d4d6efe34cb6f1ce8100027e51516cba237e3577e"
+          },
+          "case": 0,
+          "checks": {
+            "all83": true,
+            "closures": true,
+            "copies": false,
+            "detected": false,
+            "flat": true,
+            "forks": false,
+            "lengths": true,
+            "max_count": true,
+            "merged": false,
+            "no_doubles": true,
+            "non_identity": false,
+            "noncommuting": false
+          },
+          "failed": [
+            "forks",
+            "copies",
+            "detected",
+            "non_identity",
+            "merged",
+            "noncommuting"
+          ],
+          "key": [
+            0,
+            1,
+            0
+          ],
+          "metrics": {
+            "closures": 7,
+            "copies_found": 8,
+            "defined_comparisons": 64,
+            "detected": 11,
+            "doubles": 0,
+            "forks": 35,
+            "labels": 83,
+            "lengths": true,
+            "mask49": false,
+            "max_count": 24,
+            "merged": 8,
+            "non_identity": 11,
+            "noncommuting": 50,
+            "pearson": 113.58325219084713,
+            "per_copy_found": [
+              false,
+              true,
+              false,
+              true,
+              true,
+              true,
+              false,
+              false,
+              true,
+              true,
+              false,
+              false,
+              true,
+              false,
+              false,
+              false,
+              false,
+              true
+            ],
+            "raw_closures": 29
+          },
+          "seed": 1137010500
+        },
+        {
+          "artifact": {
+            "bytes": 53388,
+            "path": "generated/m95_1137/answers/development_TRIGRAM_COMPASS_1.json",
+            "sha256": "070f2ab40f4b6cff428a873d91e44a646309e956414a59df6c91f695abf0fe66"
+          },
+          "case": 1,
+          "checks": {
+            "all83": true,
+            "closures": true,
+            "copies": true,
+            "detected": true,
+            "flat": true,
+            "forks": false,
+            "lengths": true,
+            "max_count": true,
+            "merged": true,
+            "no_doubles": true,
+            "non_identity": true,
+            "noncommuting": true
+          },
+          "failed": [
+            "forks"
+          ],
+          "key": [
+            1,
+            1,
+            0
+          ],
+          "metrics": {
+            "closures": 31,
+            "copies_found": 14,
+            "defined_comparisons": 148,
+            "detected": 19,
+            "doubles": 0,
+            "forks": 35,
+            "labels": 83,
+            "lengths": true,
+            "mask49": false,
+            "max_count": 22,
+            "merged": 14,
+            "non_identity": 19,
+            "noncommuting": 129,
+            "pearson": 87.55988315481987,
+            "per_copy_found": [
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              false,
+              false,
+              true,
+              true,
+              false,
+              false,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true
+            ],
+            "raw_closures": 65
+          },
+          "seed": 1137010501
+        }
+      ],
+      "killing_facts": [
+        "copies",
+        "detected",
+        "forks",
+        "merged",
+        "non_identity",
+        "noncommuting"
+      ],
+      "killing_screen": "1054",
+      "round": 1,
+      "scope": "Two fixed natural-window source draws, no parameter/source redraw; not a general cipher exclusion.",
+      "stages": [
+        "UNARY_SAT"
+      ],
+      "status": "KILLED_SOURCE_CONTRACT",
+      "unary": {
+        "members": [
+          {
+            "clock": 0,
+            "proof": "Exact reset paths in two bodies at neighbouring clocks; no within-body double premise violated.",
+            "site": 0,
+            "status": "SAT",
+            "words": [
+              [
+                0
+              ],
+              [
+                7,
+                17
+              ]
+            ]
+          },
+          {
+            "clock": 0,
+            "proof": "Exact reset paths in two bodies at neighbouring clocks; no within-body double premise violated.",
+            "site": 0,
+            "status": "SAT",
+            "words": [
+              [
+                0
+              ],
+              [
+                2,
+                24
+              ]
+            ]
+          },
+          {
+            "clock": 0,
+            "proof": "Exact reset paths in two bodies at neighbouring clocks; no within-body double premise violated.",
+            "site": 0,
+            "status": "SAT",
+            "words": [
+              [
+                0
+              ],
+              [
+                3,
+                13
+              ]
+            ]
+          },
+          {
+            "clock": 0,
+            "proof": "Exact reset paths in two bodies at neighbouring clocks; no within-body double premise violated.",
+            "site": 0,
+            "status": "SAT",
+            "words": [
+              [
+                0
+              ],
+              [
+                1,
+                11
+              ]
+            ]
+          }
+        ],
+        "status": "SAT"
+      }
+    },
+    {
+      "id": "WALK_REFRACT",
+      "invariant_cases": [
+        {
+          "artifact": {
+            "bytes": 36089,
+            "path": "generated/m95_1137/answers/development_WALK_REFRACT_0.json",
+            "sha256": "0041cfd338714a32b895a8daab0e96e918f2eaa9809b59e5455c9cb998971a4f"
+          },
+          "case": 0,
+          "checks": {
+            "all83": true,
+            "closures": false,
+            "copies": false,
+            "detected": false,
+            "flat": true,
+            "forks": false,
+            "lengths": true,
+            "max_count": true,
+            "merged": false,
+            "no_doubles": true,
+            "non_identity": false,
+            "noncommuting": false
+          },
+          "failed": [
+            "forks",
+            "copies",
+            "detected",
+            "non_identity",
+            "merged",
+            "closures",
+            "noncommuting"
+          ],
+          "key": [
+            0,
+            1,
+            0
+          ],
+          "metrics": {
+            "closures": 0,
+            "copies_found": 2,
+            "defined_comparisons": 30,
+            "detected": 6,
+            "doubles": 0,
+            "forks": 35,
+            "labels": 83,
+            "lengths": true,
+            "mask49": false,
+            "max_count": 26,
+            "merged": 3,
+            "non_identity": 6,
+            "noncommuting": 5,
+            "pearson": 124.57448880233692,
+            "per_copy_found": [
+              false,
+              false,
+              false,
+              false,
+              false,
+              true,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              true,
+              false,
+              false,
+              false,
+              false
+            ],
+            "raw_closures": 4
+          },
+          "seed": 1137010600
+        },
+        {
+          "artifact": {
+            "bytes": 31859,
+            "path": "generated/m95_1137/answers/development_WALK_REFRACT_1.json",
+            "sha256": "a36a68f0859ffdc51f7d56fcdaf72b6913ad05cc31c9d083606e30de4b1d9764"
+          },
+          "case": 1,
+          "checks": {
+            "all83": true,
+            "closures": false,
+            "copies": false,
+            "detected": false,
+            "flat": true,
+            "forks": false,
+            "lengths": true,
+            "max_count": true,
+            "merged": false,
+            "no_doubles": true,
+            "non_identity": false,
+            "noncommuting": false
+          },
+          "failed": [
+            "forks",
+            "copies",
+            "detected",
+            "non_identity",
+            "merged",
+            "closures",
+            "noncommuting"
+          ],
+          "key": [
+            1,
+            1,
+            0
+          ],
+          "metrics": {
+            "closures": 0,
+            "copies_found": 2,
+            "defined_comparisons": 11,
+            "detected": 3,
+            "doubles": 0,
+            "forks": 35,
+            "labels": 83,
+            "lengths": true,
+            "mask49": false,
+            "max_count": 26,
+            "merged": 2,
+            "non_identity": 3,
+            "noncommuting": 6,
+            "pearson": 120.5335929892892,
+            "per_copy_found": [
+              true,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              true,
+              false,
+              false
+            ],
+            "raw_closures": 1
+          },
+          "seed": 1137010601
+        }
+      ],
+      "killing_facts": [
+        "closures",
+        "copies",
+        "detected",
+        "forks",
+        "merged",
+        "non_identity",
+        "noncommuting"
+      ],
+      "killing_screen": "1054",
+      "round": 1,
+      "scope": "Two fixed natural-window source draws, no parameter/source redraw; not a general cipher exclusion.",
+      "stages": [
+        "UNARY_SAT"
+      ],
+      "status": "KILLED_SOURCE_CONTRACT",
+      "unary": {
+        "members": [
+          {
+            "clock": 0,
+            "proof": "Exact reset paths in two bodies at neighbouring clocks; no within-body double premise violated.",
+            "site": 0,
+            "status": "SAT",
+            "words": [
+              [
+                0
+              ],
+              [
+                7,
+                17
+              ]
+            ]
+          },
+          {
+            "clock": 0,
+            "proof": "Exact reset paths in two bodies at neighbouring clocks; no within-body double premise violated.",
+            "site": 0,
+            "status": "SAT",
+            "words": [
+              [
+                0
+              ],
+              [
+                2,
+                24
+              ]
+            ]
+          },
+          {
+            "clock": 0,
+            "proof": "Exact reset paths in two bodies at neighbouring clocks; no within-body double premise violated.",
+            "site": 0,
+            "status": "SAT",
+            "words": [
+              [
+                0
+              ],
+              [
+                3,
+                13
+              ]
+            ]
+          },
+          {
+            "clock": 0,
+            "proof": "Exact reset paths in two bodies at neighbouring clocks; no within-body double premise violated.",
+            "site": 0,
+            "status": "SAT",
+            "words": [
+              [
+                0
+              ],
+              [
+                1,
+                11
+              ]
+            ]
+          }
+        ],
+        "status": "SAT"
+      }
+    },
+    {
+      "id": "WALK_REVERSAL",
+      "invariant_cases": [
+        {
+          "artifact": {
+            "bytes": 34253,
+            "path": "generated/m95_1137/answers/development_WALK_REVERSAL_0.json",
+            "sha256": "d623ad4f0054cf19a61e361ee21dde6367b24a62c97ad0869dae0d690f27f900"
+          },
+          "case": 0,
+          "checks": {
+            "all83": true,
+            "closures": false,
+            "copies": false,
+            "detected": false,
+            "flat": true,
+            "forks": false,
+            "lengths": true,
+            "max_count": true,
+            "merged": false,
+            "no_doubles": true,
+            "non_identity": false,
+            "noncommuting": false
+          },
+          "failed": [
+            "forks",
+            "copies",
+            "detected",
+            "non_identity",
+            "merged",
+            "closures",
+            "noncommuting"
+          ],
+          "key": [
+            0,
+            1,
+            0
+          ],
+          "metrics": {
+            "closures": 1,
+            "copies_found": 4,
+            "defined_comparisons": 40,
+            "detected": 5,
+            "doubles": 0,
+            "forks": 35,
+            "labels": 83,
+            "lengths": true,
+            "mask49": false,
+            "max_count": 27,
+            "merged": 4,
+            "non_identity": 5,
+            "noncommuting": 28,
+            "pearson": 140.57643622200584,
+            "per_copy_found": [
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              true,
+              false,
+              false,
+              true,
+              true,
+              false,
+              true,
+              false,
+              false,
+              false
+            ],
+            "raw_closures": 3
+          },
+          "seed": 1137010700
+        },
+        {
+          "artifact": {
+            "bytes": 29880,
+            "path": "generated/m95_1137/answers/development_WALK_REVERSAL_1.json",
+            "sha256": "a2e57603cd99bf69b76882d65b640f34c245e5e5b7a3b2b11b688cdf08af0f08"
+          },
+          "case": 1,
+          "checks": {
+            "all83": true,
+            "closures": false,
+            "copies": false,
+            "detected": false,
+            "flat": true,
+            "forks": false,
+            "lengths": true,
+            "max_count": true,
+            "merged": false,
+            "no_doubles": true,
+            "non_identity": false,
+            "noncommuting": false
+          },
+          "failed": [
+            "forks",
+            "copies",
+            "detected",
+            "non_identity",
+            "merged",
+            "closures",
+            "noncommuting"
+          ],
+          "key": [
+            1,
+            1,
+            0
+          ],
+          "metrics": {
+            "closures": 0,
+            "copies_found": 2,
+            "defined_comparisons": 2,
+            "detected": 2,
+            "doubles": 0,
+            "forks": 35,
+            "labels": 83,
+            "lengths": true,
+            "mask49": false,
+            "max_count": 21,
+            "merged": 2,
+            "non_identity": 2,
+            "noncommuting": 2,
+            "pearson": 121.01850048685492,
+            "per_copy_found": [
+              true,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              true,
+              false
+            ],
+            "raw_closures": 0
+          },
+          "seed": 1137010701
+        }
+      ],
+      "killing_facts": [
+        "closures",
+        "copies",
+        "detected",
+        "forks",
+        "merged",
+        "non_identity",
+        "noncommuting"
+      ],
+      "killing_screen": "1054",
+      "round": 1,
+      "scope": "Two fixed natural-window source draws, no parameter/source redraw; not a general cipher exclusion.",
+      "stages": [
+        "UNARY_SAT"
+      ],
+      "status": "KILLED_SOURCE_CONTRACT",
+      "unary": {
+        "members": [
+          {
+            "clock": 0,
+            "proof": "Exact reset paths in two bodies at neighbouring clocks; no within-body double premise violated.",
+            "site": 2,
+            "status": "SAT",
+            "words": [
+              [
+                2
+              ],
+              [
+                0,
+                0
+              ]
+            ]
+          },
+          {
+            "clock": 0,
+            "proof": "Exact reset paths in two bodies at neighbouring clocks; no within-body double premise violated.",
+            "site": 0,
+            "status": "SAT",
+            "words": [
+              [
+                0
+              ],
+              [
+                3,
+                26
+              ]
+            ]
+          },
+          {
+            "clock": 0,
+            "proof": "Exact reset paths in two bodies at neighbouring clocks; no within-body double premise violated.",
+            "site": 0,
+            "status": "SAT",
+            "words": [
+              [
+                0
+              ],
+              [
+                1,
+                16
+              ]
+            ]
+          },
+          {
+            "clock": 0,
+            "proof": "Exact reset paths in two bodies at neighbouring clocks; no within-body double premise violated.",
+            "site": 0,
+            "status": "SAT",
+            "words": [
+              [
+                0
+              ],
+              [
+                2,
+                23
+              ]
+            ]
+          }
+        ],
+        "status": "SAT"
+      }
+    },
+    {
+      "id": "DELETED_CLOCK",
+      "invariant_cases": [
+        {
+          "artifact": {
+            "bytes": 42365,
+            "path": "generated/m95_1137/answers/development_DELETED_CLOCK_0.json",
+            "sha256": "57d67378cf332bf69595046f1e11972bcba8f449fa7ce44ee2d9bbd945a5d340"
+          },
+          "case": 0,
+          "checks": {
+            "all83": true,
+            "closures": false,
+            "copies": false,
+            "detected": false,
+            "flat": true,
+            "forks": false,
+            "lengths": true,
+            "max_count": true,
+            "merged": false,
+            "no_doubles": true,
+            "non_identity": false,
+            "noncommuting": false
+          },
+          "failed": [
+            "forks",
+            "copies",
+            "detected",
+            "non_identity",
+            "merged",
+            "closures",
+            "noncommuting"
+          ],
+          "key": [
+            0,
+            1,
+            0
+          ],
+          "metrics": {
+            "closures": 5,
+            "copies_found": 7,
+            "defined_comparisons": 36,
+            "detected": 12,
+            "doubles": 0,
+            "forks": 35,
+            "labels": 83,
+            "lengths": true,
+            "mask49": false,
+            "max_count": 23,
+            "merged": 11,
+            "non_identity": 12,
+            "noncommuting": 35,
+            "pearson": 130.87828627069135,
+            "per_copy_found": [
+              true,
+              false,
+              false,
+              true,
+              true,
+              false,
+              false,
+              false,
+              true,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              true,
+              true,
+              true
+            ],
+            "raw_closures": 7
+          },
+          "seed": 1137010800
+        },
+        {
+          "artifact": {
+            "bytes": 44342,
+            "path": "generated/m95_1137/answers/development_DELETED_CLOCK_1.json",
+            "sha256": "0f98ac45ed16be92711b3fcb7487d56956fcbb8ef05f2e3cdd98532edd54c905"
+          },
+          "case": 1,
+          "checks": {
+            "all83": true,
+            "closures": true,
+            "copies": false,
+            "detected": false,
+            "flat": true,
+            "forks": false,
+            "lengths": true,
+            "max_count": true,
+            "merged": false,
+            "no_doubles": true,
+            "non_identity": false,
+            "noncommuting": false
+          },
+          "failed": [
+            "forks",
+            "copies",
+            "detected",
+            "non_identity",
+            "merged",
+            "noncommuting"
+          ],
+          "key": [
+            1,
+            1,
+            0
+          ],
+          "metrics": {
+            "closures": 8,
+            "copies_found": 9,
+            "defined_comparisons": 85,
+            "detected": 11,
+            "doubles": 0,
+            "forks": 35,
+            "labels": 83,
+            "lengths": true,
+            "mask49": false,
+            "max_count": 25,
+            "merged": 9,
+            "non_identity": 11,
+            "noncommuting": 70,
+            "pearson": 111.32035053554041,
+            "per_copy_found": [
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              false,
+              false,
+              true,
+              true,
+              false,
+              false,
+              true,
+              false,
+              false,
+              false,
+              false,
+              false
+            ],
+            "raw_closures": 20
+          },
+          "seed": 1137010801
+        }
+      ],
+      "killing_facts": [
+        "closures",
+        "copies",
+        "detected",
+        "forks",
+        "merged",
+        "non_identity",
+        "noncommuting"
+      ],
+      "killing_screen": "1054",
+      "round": 1,
+      "scope": "Two fixed natural-window source draws, no parameter/source redraw; not a general cipher exclusion.",
+      "stages": [
+        "UNARY_SAT"
+      ],
+      "status": "KILLED_SOURCE_CONTRACT",
+      "unary": {
+        "members": [
+          {
+            "clock": 0,
+            "proof": "Exact reset paths in two bodies at neighbouring clocks; no within-body double premise violated.",
+            "site": 1,
+            "status": "SAT",
+            "words": [
+              [
+                1
+              ],
+              [
+                2,
+                0
+              ]
+            ]
+          },
+          {
+            "clock": 1,
+            "proof": "Exact reset paths in two bodies at neighbouring clocks; no within-body double premise violated.",
+            "site": 2,
+            "status": "SAT",
+            "words": [
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                1,
+                0
+              ]
+            ]
+          },
+          {
+            "clock": 0,
+            "proof": "Exact reset paths in two bodies at neighbouring clocks; no within-body double premise violated.",
+            "site": 5,
+            "status": "SAT",
+            "words": [
+              [
+                1
+              ],
+              [
+                0,
+                17
+              ]
+            ]
+          },
+          {
+            "clock": 0,
+            "proof": "Exact reset paths in two bodies at neighbouring clocks; no within-body double premise violated.",
+            "site": 2,
+            "status": "SAT",
+            "words": [
+              [
+                12
+              ],
+              [
+                0,
+                0
+              ]
+            ]
+          }
+        ],
+        "status": "SAT"
+      }
+    },
+    {
+      "id": "DELETED_TRIANGLE",
+      "invariant_cases": [
+        {
+          "artifact": {
+            "bytes": 27237,
+            "path": "generated/m95_1137/answers/development_DELETED_TRIANGLE_0.json",
+            "sha256": "20e6d944187c24b2ff7eb30a948768512b9a1df2d5124d0eba36718ad232a9ef"
+          },
+          "case": 0,
+          "checks": {
+            "all83": true,
+            "closures": false,
+            "copies": false,
+            "detected": false,
+            "flat": true,
+            "forks": false,
+            "lengths": true,
+            "max_count": true,
+            "merged": false,
+            "no_doubles": true,
+            "non_identity": false,
+            "noncommuting": false
+          },
+          "failed": [
+            "forks",
+            "copies",
+            "detected",
+            "non_identity",
+            "merged",
+            "closures",
+            "noncommuting"
+          ],
+          "key": [
+            0,
+            1,
+            0
+          ],
+          "metrics": {
+            "closures": 0,
+            "copies_found": 0,
+            "defined_comparisons": 0,
+            "detected": 0,
+            "doubles": 0,
+            "forks": 35,
+            "labels": 83,
+            "lengths": true,
+            "mask49": false,
+            "max_count": 27,
+            "merged": 0,
+            "non_identity": 0,
+            "noncommuting": 0,
+            "pearson": 152.05258033106136,
+            "per_copy_found": [
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false
+            ],
+            "raw_closures": 0
+          },
+          "seed": 1137010900
+        },
+        {
+          "artifact": {
+            "bytes": 27239,
+            "path": "generated/m95_1137/answers/development_DELETED_TRIANGLE_1.json",
+            "sha256": "86a49b3701e993e6da0a7c00246c4f1e21c3f46f0fce50767c859b3079964be6"
+          },
+          "case": 1,
+          "checks": {
+            "all83": true,
+            "closures": false,
+            "copies": false,
+            "detected": false,
+            "flat": true,
+            "forks": false,
+            "lengths": true,
+            "max_count": true,
+            "merged": false,
+            "no_doubles": true,
+            "non_identity": false,
+            "noncommuting": false
+          },
+          "failed": [
+            "forks",
+            "copies",
+            "detected",
+            "non_identity",
+            "merged",
+            "closures",
+            "noncommuting"
+          ],
+          "key": [
+            1,
+            1,
+            0
+          ],
+          "metrics": {
+            "closures": 0,
+            "copies_found": 0,
+            "defined_comparisons": 0,
+            "detected": 0,
+            "doubles": 0,
+            "forks": 35,
+            "labels": 83,
+            "lengths": true,
+            "mask49": false,
+            "max_count": 27,
+            "merged": 0,
+            "non_identity": 0,
+            "noncommuting": 0,
+            "pearson": 159.48782862706915,
+            "per_copy_found": [
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false
+            ],
+            "raw_closures": 0
+          },
+          "seed": 1137010901
+        }
+      ],
+      "killing_facts": [
+        "closures",
+        "copies",
+        "detected",
+        "forks",
+        "merged",
+        "non_identity",
+        "noncommuting"
+      ],
+      "killing_screen": "1054",
+      "round": 1,
+      "scope": "Two fixed natural-window source draws, no parameter/source redraw; not a general cipher exclusion.",
+      "stages": [
+        "UNARY_SAT"
+      ],
+      "status": "KILLED_SOURCE_CONTRACT",
+      "unary": {
+        "members": [
+          {
+            "clock": 0,
+            "proof": "Exact reset paths in two bodies at neighbouring clocks; no within-body double premise violated.",
+            "site": 1,
+            "status": "SAT",
+            "words": [
+              [
+                1
+              ],
+              [
+                2,
+                0
+              ]
+            ]
+          },
+          {
+            "clock": 1,
+            "proof": "Exact reset paths in two bodies at neighbouring clocks; no within-body double premise violated.",
+            "site": 4,
+            "status": "SAT",
+            "words": [
+              [
+                2,
+                1
+              ],
+              [
+                0,
+                0,
+                0
+              ]
+            ]
+          },
+          {
+            "clock": 0,
+            "proof": "Exact reset paths in two bodies at neighbouring clocks; no within-body double premise violated.",
+            "site": 5,
+            "status": "SAT",
+            "words": [
+              [
+                1
+              ],
+              [
+                0,
+                17
+              ]
+            ]
+          },
+          {
+            "clock": 0,
+            "proof": "Exact reset paths in two bodies at neighbouring clocks; no within-body double premise violated.",
+            "site": 2,
+            "status": "SAT",
+            "words": [
+              [
+                12
+              ],
+              [
+                0,
+                0
+              ]
+            ]
+          }
+        ],
+        "status": "SAT"
+      }
+    },
+    {
+      "id": "PAIR_POLY",
+      "invariant_cases": [
+        {
+          "artifact": {
+            "bytes": 60359,
+            "path": "generated/m95_1137/answers/development_PAIR_POLY_0.json",
+            "sha256": "ea64c6879f4e4527fb1352fe062e61f38391ece98a7fd8ecc25d8aa4d9b77f94"
+          },
+          "case": 0,
+          "checks": {
+            "all83": true,
+            "closures": true,
+            "copies": true,
+            "detected": true,
+            "flat": false,
+            "forks": false,
+            "lengths": true,
+            "max_count": false,
+            "merged": true,
+            "no_doubles": true,
+            "non_identity": true,
+            "noncommuting": true
+          },
+          "failed": [
+            "forks",
+            "flat",
+            "max_count"
+          ],
+          "key": [
+            0,
+            1,
+            0
+          ],
+          "metrics": {
+            "closures": 198,
+            "copies_found": 18,
+            "defined_comparisons": 325,
+            "detected": 24,
+            "doubles": 0,
+            "forks": 35,
+            "labels": 83,
+            "lengths": true,
+            "mask49": false,
+            "max_count": 36,
+            "merged": 18,
+            "non_identity": 24,
+            "noncommuting": 283,
+            "pearson": 285.24050632911394,
+            "per_copy_found": [
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true
+            ],
+            "raw_closures": 685
+          },
+          "seed": 1137011000
+        },
+        {
+          "artifact": {
+            "bytes": 59914,
+            "path": "generated/m95_1137/answers/development_PAIR_POLY_1.json",
+            "sha256": "a225b889c233e4d1869748f0268418a3f722f7ed850026115bfe86251eb44192"
+          },
+          "case": 1,
+          "checks": {
+            "all83": true,
+            "closures": true,
+            "copies": true,
+            "detected": true,
+            "flat": false,
+            "forks": false,
+            "lengths": true,
+            "max_count": true,
+            "merged": true,
+            "no_doubles": true,
+            "non_identity": true,
+            "noncommuting": true
+          },
+          "failed": [
+            "forks",
+            "flat"
+          ],
+          "key": [
+            1,
+            1,
+            0
+          ],
+          "metrics": {
+            "closures": 198,
+            "copies_found": 18,
+            "defined_comparisons": 454,
+            "detected": 21,
+            "doubles": 0,
+            "forks": 35,
+            "labels": 83,
+            "lengths": true,
+            "mask49": false,
+            "max_count": 26,
+            "merged": 18,
+            "non_identity": 21,
+            "noncommuting": 417,
+            "pearson": 266.9756572541383,
+            "per_copy_found": [
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true
+            ],
+            "raw_closures": 441
+          },
+          "seed": 1137011001
+        }
+      ],
+      "killing_facts": [
+        "flat",
+        "forks",
+        "max_count"
+      ],
+      "killing_screen": "1054",
+      "round": 1,
+      "scope": "Two fixed natural-window source draws, no parameter/source redraw; not a general cipher exclusion.",
+      "stages": [
+        "UNARY_SAT"
+      ],
+      "status": "KILLED_SOURCE_CONTRACT",
+      "unary": {
+        "members": [
+          {
+            "clock": 0,
+            "proof": "Exact reset paths in two bodies at neighbouring clocks; no within-body double premise violated.",
+            "site": 0,
+            "status": "SAT",
+            "words": [
+              [
+                0
+              ],
+              [
+                7,
+                18
+              ]
+            ]
+          },
+          {
+            "clock": 0,
+            "proof": "Exact reset paths in two bodies at neighbouring clocks; no within-body double premise violated.",
+            "site": 0,
+            "status": "SAT",
+            "words": [
+              [
+                0
+              ],
+              [
+                9,
+                18
+              ]
+            ]
+          },
+          {
+            "clock": 0,
+            "proof": "Exact reset paths in two bodies at neighbouring clocks; no within-body double premise violated.",
+            "site": 0,
+            "status": "SAT",
+            "words": [
+              [
+                0
+              ],
+              [
+                8,
+                13
+              ]
+            ]
+          },
+          {
+            "clock": 0,
+            "proof": "Exact reset paths in two bodies at neighbouring clocks; no within-body double premise violated.",
+            "site": 0,
+            "status": "SAT",
+            "words": [
+              [
+                0
+              ],
+              [
+                1,
+                22
+              ]
+            ]
+          }
+        ],
+        "status": "SAT"
+      }
+    },
+    {
+      "id": "PAIR_TRIANGLE",
+      "invariant_cases": [
+        {
+          "artifact": {
+            "bytes": 58538,
+            "path": "generated/m95_1137/answers/development_PAIR_TRIANGLE_0.json",
+            "sha256": "c9feab10b9bf63b2bc0bf45fff7f0675fd5cb5894c872a84501595de92d677eb"
+          },
+          "case": 0,
+          "checks": {
+            "all83": true,
+            "closures": true,
+            "copies": true,
+            "detected": true,
+            "flat": false,
+            "forks": false,
+            "lengths": true,
+            "max_count": true,
+            "merged": true,
+            "no_doubles": true,
+            "non_identity": true,
+            "noncommuting": true
+          },
+          "failed": [
+            "forks",
+            "flat"
+          ],
+          "key": [
+            0,
+            1,
+            0
+          ],
+          "metrics": {
+            "closures": 198,
+            "copies_found": 18,
+            "defined_comparisons": 332,
+            "detected": 23,
+            "doubles": 0,
+            "forks": 35,
+            "labels": 83,
+            "lengths": true,
+            "mask49": false,
+            "max_count": 30,
+            "merged": 18,
+            "non_identity": 23,
+            "noncommuting": 294,
+            "pearson": 237.71957156767283,
+            "per_copy_found": [
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true
+            ],
+            "raw_closures": 589
+          },
+          "seed": 1137011100
+        },
+        {
+          "artifact": {
+            "bytes": 63777,
+            "path": "generated/m95_1137/answers/development_PAIR_TRIANGLE_1.json",
+            "sha256": "df80b79c713ad4927b17d9a62118fceef29f09a946f2ad9ea8d86d38be8e4b98"
+          },
+          "case": 1,
+          "checks": {
+            "all83": true,
+            "closures": true,
+            "copies": true,
+            "detected": true,
+            "flat": false,
+            "forks": false,
+            "lengths": true,
+            "max_count": true,
+            "merged": true,
+            "no_doubles": true,
+            "non_identity": true,
+            "noncommuting": true
+          },
+          "failed": [
+            "forks",
+            "flat"
+          ],
+          "key": [
+            1,
+            1,
+            0
+          ],
+          "metrics": {
+            "closures": 198,
+            "copies_found": 18,
+            "defined_comparisons": 483,
+            "detected": 24,
+            "doubles": 0,
+            "forks": 35,
+            "labels": 83,
+            "lengths": true,
+            "mask49": false,
+            "max_count": 26,
+            "merged": 18,
+            "non_identity": 24,
+            "noncommuting": 438,
+            "pearson": 227.05160662122688,
+            "per_copy_found": [
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true
+            ],
+            "raw_closures": 587
+          },
+          "seed": 1137011101
+        }
+      ],
+      "killing_facts": [
+        "flat",
+        "forks"
+      ],
+      "killing_screen": "1054",
+      "round": 1,
+      "scope": "Two fixed natural-window source draws, no parameter/source redraw; not a general cipher exclusion.",
+      "stages": [
+        "UNARY_SAT"
+      ],
+      "status": "KILLED_SOURCE_CONTRACT",
+      "unary": {
+        "members": [
+          {
+            "clock": 0,
+            "proof": "Exact reset paths in two bodies at neighbouring clocks; no within-body double premise violated.",
+            "site": 0,
+            "status": "SAT",
+            "words": [
+              [
+                0
+              ],
+              [
+                10,
+                16
+              ]
+            ]
+          },
+          {
+            "clock": 0,
+            "proof": "Exact reset paths in two bodies at neighbouring clocks; no within-body double premise violated.",
+            "site": 0,
+            "status": "SAT",
+            "words": [
+              [
+                0
+              ],
+              [
+                12,
+                24
+              ]
+            ]
+          },
+          {
+            "clock": 0,
+            "proof": "Exact reset paths in two bodies at neighbouring clocks; no within-body double premise violated.",
+            "site": 0,
+            "status": "SAT",
+            "words": [
+              [
+                0
+              ],
+              [
+                1,
+                15
+              ]
+            ]
+          },
+          {
+            "clock": 0,
+            "proof": "Exact reset paths in two bodies at neighbouring clocks; no within-body double premise violated.",
+            "site": 0,
+            "status": "SAT",
+            "words": [
+              [
+                0
+              ],
+              [
+                6,
+                19
+              ]
+            ]
+          }
+        ],
+        "status": "SAT"
+      }
+    },
+    {
+      "id": "ALT_VOICES",
+      "invariant_cases": [
+        {
+          "artifact": {
+            "bytes": 29642,
+            "path": "generated/m95_1137/answers/development_ALT_VOICES_0.json",
+            "sha256": "d3e34f189c72001ebf27d6187c3026beaa7b0298935bdf134bb88c21f463fa8d"
+          },
+          "case": 0,
+          "checks": {
+            "all83": true,
+            "closures": false,
+            "copies": false,
+            "detected": false,
+            "flat": true,
+            "forks": false,
+            "lengths": true,
+            "max_count": true,
+            "merged": false,
+            "no_doubles": true,
+            "non_identity": false,
+            "noncommuting": false
+          },
+          "failed": [
+            "forks",
+            "copies",
+            "detected",
+            "non_identity",
+            "merged",
+            "closures",
+            "noncommuting"
+          ],
+          "key": [
+            0,
+            1,
+            0
+          ],
+          "metrics": {
+            "closures": 0,
+            "copies_found": 1,
+            "defined_comparisons": 0,
+            "detected": 2,
+            "doubles": 0,
+            "forks": 35,
+            "labels": 83,
+            "lengths": true,
+            "mask49": false,
+            "max_count": 26,
+            "merged": 2,
+            "non_identity": 2,
+            "noncommuting": 0,
+            "pearson": 145.587147030185,
+            "per_copy_found": [
+              true,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false
+            ],
+            "raw_closures": 0
+          },
+          "seed": 1137011200
+        },
+        {
+          "artifact": {
+            "bytes": 27283,
+            "path": "generated/m95_1137/answers/development_ALT_VOICES_1.json",
+            "sha256": "2fbb1e248b91558258183f35d4d394c545d2f009bc11cf61da3922b4ea8cddfa"
+          },
+          "case": 1,
+          "checks": {
+            "all83": true,
+            "closures": false,
+            "copies": false,
+            "detected": false,
+            "flat": true,
+            "forks": false,
+            "lengths": true,
+            "max_count": true,
+            "merged": false,
+            "no_doubles": true,
+            "non_identity": false,
+            "noncommuting": false
+          },
+          "failed": [
+            "forks",
+            "copies",
+            "detected",
+            "non_identity",
+            "merged",
+            "closures",
+            "noncommuting"
+          ],
+          "key": [
+            1,
+            1,
+            0
+          ],
+          "metrics": {
+            "closures": 0,
+            "copies_found": 0,
+            "defined_comparisons": 0,
+            "detected": 0,
+            "doubles": 0,
+            "forks": 35,
+            "labels": 83,
+            "lengths": true,
+            "mask49": false,
+            "max_count": 25,
+            "merged": 0,
+            "non_identity": 0,
+            "noncommuting": 0,
+            "pearson": 129.26192794547225,
+            "per_copy_found": [
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false
+            ],
+            "raw_closures": 0
+          },
+          "seed": 1137011201
+        }
+      ],
+      "killing_facts": [
+        "closures",
+        "copies",
+        "detected",
+        "forks",
+        "merged",
+        "non_identity",
+        "noncommuting"
+      ],
+      "killing_screen": "1054",
+      "round": 1,
+      "scope": "Two fixed natural-window source draws, no parameter/source redraw; not a general cipher exclusion.",
+      "stages": [
+        "UNARY_SAT"
+      ],
+      "status": "KILLED_SOURCE_CONTRACT",
+      "unary": {
+        "members": [
+          {
+            "clock": 0,
+            "proof": "Exact reset paths in two bodies at neighbouring clocks; no within-body double premise violated.",
+            "site": 0,
+            "status": "SAT",
+            "words": [
+              [
+                0
+              ],
+              [
+                1,
+                0
+              ]
+            ]
+          },
+          {
+            "clock": 0,
+            "proof": "Exact reset paths in two bodies at neighbouring clocks; no within-body double premise violated.",
+            "site": 0,
+            "status": "SAT",
+            "words": [
+              [
+                0
+              ],
+              [
+                1,
+                0
+              ]
+            ]
+          },
+          {
+            "clock": 0,
+            "proof": "Exact reset paths in two bodies at neighbouring clocks; no within-body double premise violated.",
+            "site": 0,
+            "status": "SAT",
+            "words": [
+              [
+                0
+              ],
+              [
+                1,
+                0
+              ]
+            ]
+          },
+          {
+            "clock": 0,
+            "proof": "Exact reset paths in two bodies at neighbouring clocks; no within-body double premise violated.",
+            "site": 0,
+            "status": "SAT",
+            "words": [
+              [
+                0
+              ],
+              [
+                1,
+                0
+              ]
+            ]
+          }
+        ],
+        "status": "SAT"
+      }
+    },
+    {
+      "id": "WORD_VOICE",
+      "invariant_cases": [
+        {
+          "artifact": {
+            "bytes": 36468,
+            "path": "generated/m95_1137/answers/development_WORD_VOICE_0.json",
+            "sha256": "4643138aed04f4d49172cafe60746dbcecb71fd1cf105cfa67f621305e9b35c6"
+          },
+          "case": 0,
+          "checks": {
+            "all83": true,
+            "closures": true,
+            "copies": false,
+            "detected": false,
+            "flat": true,
+            "forks": false,
+            "lengths": true,
+            "max_count": true,
+            "merged": false,
+            "no_doubles": true,
+            "non_identity": false,
+            "noncommuting": false
+          },
+          "failed": [
+            "forks",
+            "copies",
+            "detected",
+            "non_identity",
+            "merged",
+            "noncommuting"
+          ],
+          "key": [
+            0,
+            1,
+            0
+          ],
+          "metrics": {
+            "closures": 7,
+            "copies_found": 6,
+            "defined_comparisons": 38,
+            "detected": 6,
+            "doubles": 0,
+            "forks": 35,
+            "labels": 83,
+            "lengths": true,
+            "mask49": false,
+            "max_count": 22,
+            "merged": 6,
+            "non_identity": 6,
+            "noncommuting": 38,
+            "pearson": 115.52288218111003,
+            "per_copy_found": [
+              false,
+              false,
+              false,
+              true,
+              false,
+              true,
+              false,
+              true,
+              false,
+              true,
+              false,
+              true,
+              false,
+              false,
+              false,
+              false,
+              true,
+              false
+            ],
+            "raw_closures": 7
+          },
+          "seed": 1137011300
+        },
+        {
+          "artifact": {
+            "bytes": 28546,
+            "path": "generated/m95_1137/answers/development_WORD_VOICE_1.json",
+            "sha256": "a5ee48b4b10888729d7463f1613f1126f4d071108f40d02544c2f3509b14d8d5"
+          },
+          "case": 1,
+          "checks": {
+            "all83": true,
+            "closures": false,
+            "copies": false,
+            "detected": false,
+            "flat": true,
+            "forks": false,
+            "lengths": true,
+            "max_count": true,
+            "merged": false,
+            "no_doubles": true,
+            "non_identity": false,
+            "noncommuting": false
+          },
+          "failed": [
+            "forks",
+            "copies",
+            "detected",
+            "non_identity",
+            "merged",
+            "closures",
+            "noncommuting"
+          ],
+          "key": [
+            1,
+            1,
+            0
+          ],
+          "metrics": {
+            "closures": 0,
+            "copies_found": 1,
+            "defined_comparisons": 0,
+            "detected": 1,
+            "doubles": 0,
+            "forks": 35,
+            "labels": 83,
+            "lengths": true,
+            "mask49": false,
+            "max_count": 26,
+            "merged": 1,
+            "non_identity": 1,
+            "noncommuting": 0,
+            "pearson": 132.3330087633885,
+            "per_copy_found": [
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              true,
+              false,
+              false,
+              false,
+              false
+            ],
+            "raw_closures": 0
+          },
+          "seed": 1137011301
+        }
+      ],
+      "killing_facts": [
+        "closures",
+        "copies",
+        "detected",
+        "forks",
+        "merged",
+        "non_identity",
+        "noncommuting"
+      ],
+      "killing_screen": "1054",
+      "round": 1,
+      "scope": "Two fixed natural-window source draws, no parameter/source redraw; not a general cipher exclusion.",
+      "stages": [
+        "UNARY_SAT"
+      ],
+      "status": "KILLED_SOURCE_CONTRACT",
+      "unary": {
+        "members": [
+          {
+            "clock": 0,
+            "proof": "Exact reset paths in two bodies at neighbouring clocks; no within-body double premise violated.",
+            "site": 0,
+            "status": "SAT",
+            "words": [
+              [
+                0
+              ],
+              [
+                7,
+                17
+              ]
+            ]
+          },
+          {
+            "clock": 0,
+            "proof": "Exact reset paths in two bodies at neighbouring clocks; no within-body double premise violated.",
+            "site": 0,
+            "status": "SAT",
+            "words": [
+              [
+                0
+              ],
+              [
+                2,
+                24
+              ]
+            ]
+          },
+          {
+            "clock": 0,
+            "proof": "Exact reset paths in two bodies at neighbouring clocks; no within-body double premise violated.",
+            "site": 0,
+            "status": "SAT",
+            "words": [
+              [
+                0
+              ],
+              [
+                3,
+                13
+              ]
+            ]
+          },
+          {
+            "clock": 0,
+            "proof": "Exact reset paths in two bodies at neighbouring clocks; no within-body double premise violated.",
+            "site": 0,
+            "status": "SAT",
+            "words": [
+              [
+                0
+              ],
+              [
+                1,
+                11
+              ]
+            ]
+          }
+        ],
+        "status": "SAT"
+      }
+    },
+    {
+      "id": "TWO_STEP",
+      "invariant_cases": [
+        {
+          "artifact": {
+            "bytes": 60394,
+            "path": "generated/m95_1137/answers/development_TWO_STEP_0.json",
+            "sha256": "e8a102ba3d7c82a4bba8654598f79baca850bea92bcc35a0a695013a82820df5"
+          },
+          "case": 0,
+          "checks": {
+            "all83": true,
+            "closures": true,
+            "copies": true,
+            "detected": true,
+            "flat": false,
+            "forks": false,
+            "lengths": true,
+            "max_count": false,
+            "merged": true,
+            "no_doubles": true,
+            "non_identity": true,
+            "noncommuting": true
+          },
+          "failed": [
+            "forks",
+            "flat",
+            "max_count"
+          ],
+          "key": [
+            0,
+            1,
+            0
+          ],
+          "metrics": {
+            "closures": 198,
+            "copies_found": 18,
+            "defined_comparisons": 241,
+            "detected": 26,
+            "doubles": 0,
+            "forks": 35,
+            "labels": 83,
+            "lengths": true,
+            "mask49": false,
+            "max_count": 47,
+            "merged": 18,
+            "non_identity": 26,
+            "noncommuting": 195,
+            "pearson": 471.7682570593963,
+            "per_copy_found": [
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true
+            ],
+            "raw_closures": 738
+          },
+          "seed": 1137011400
+        },
+        {
+          "artifact": {
+            "bytes": 74059,
+            "path": "generated/m95_1137/answers/development_TWO_STEP_1.json",
+            "sha256": "f24123b00f29b7a32e5b8bc4030f127858c0c7a9458e7ba910d90526cd7c004e"
+          },
+          "case": 1,
+          "checks": {
+            "all83": true,
+            "closures": true,
+            "copies": true,
+            "detected": true,
+            "flat": true,
+            "forks": false,
+            "lengths": true,
+            "max_count": true,
+            "merged": true,
+            "no_doubles": true,
+            "non_identity": true,
+            "noncommuting": true
+          },
+          "failed": [
+            "forks"
+          ],
+          "key": [
+            1,
+            1,
+            0
+          ],
+          "metrics": {
+            "closures": 198,
+            "copies_found": 18,
+            "defined_comparisons": 842,
+            "detected": 33,
+            "doubles": 0,
+            "forks": 35,
+            "labels": 83,
+            "lengths": true,
+            "mask49": false,
+            "max_count": 28,
+            "merged": 18,
+            "non_identity": 33,
+            "noncommuting": 700,
+            "pearson": 157.22492697176241,
+            "per_copy_found": [
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true
+            ],
+            "raw_closures": 6354
+          },
+          "seed": 1137011401
+        }
+      ],
+      "killing_facts": [
+        "flat",
+        "forks",
+        "max_count"
+      ],
+      "killing_screen": "1054",
+      "round": 1,
+      "scope": "Two fixed natural-window source draws, no parameter/source redraw; not a general cipher exclusion.",
+      "stages": [
+        "UNARY_SAT"
+      ],
+      "status": "KILLED_SOURCE_CONTRACT",
+      "unary": {
+        "members": [
+          {
+            "clock": 0,
+            "proof": "Exact reset paths in two bodies at neighbouring clocks; no within-body double premise violated.",
+            "site": 2,
+            "status": "SAT",
+            "words": [
+              [
+                2
+              ],
+              [
+                0,
+                0
+              ]
+            ]
+          },
+          {
+            "clock": 0,
+            "proof": "Exact reset paths in two bodies at neighbouring clocks; no within-body double premise violated.",
+            "site": 0,
+            "status": "SAT",
+            "words": [
+              [
+                0
+              ],
+              [
+                3,
+                26
+              ]
+            ]
+          },
+          {
+            "clock": 0,
+            "proof": "Exact reset paths in two bodies at neighbouring clocks; no within-body double premise violated.",
+            "site": 0,
+            "status": "SAT",
+            "words": [
+              [
+                0
+              ],
+              [
+                1,
+                16
+              ]
+            ]
+          },
+          {
+            "clock": 0,
+            "proof": "Exact reset paths in two bodies at neighbouring clocks; no within-body double premise violated.",
+            "site": 0,
+            "status": "SAT",
+            "words": [
+              [
+                0
+              ],
+              [
+                2,
+                23
+              ]
+            ]
+          }
+        ],
+        "status": "SAT"
+      }
+    },
+    {
+      "id": "RANK_RECENCY",
+      "invariant_cases": [
+        {
+          "artifact": {
+            "bytes": 27253,
+            "path": "generated/m95_1137/answers/development_RANK_RECENCY_0.json",
+            "sha256": "45b69768d32f0390ce95f0ed9cc69789a2ae1321dc4e7539f5ad3c6e9c1d6a2f"
+          },
+          "case": 0,
+          "checks": {
+            "all83": true,
+            "closures": false,
+            "copies": false,
+            "detected": false,
+            "flat": false,
+            "forks": false,
+            "lengths": true,
+            "max_count": true,
+            "merged": false,
+            "no_doubles": true,
+            "non_identity": false,
+            "noncommuting": false
+          },
+          "failed": [
+            "forks",
+            "flat",
+            "copies",
+            "detected",
+            "non_identity",
+            "merged",
+            "closures",
+            "noncommuting"
+          ],
+          "key": [
+            0,
+            1,
+            0
+          ],
+          "metrics": {
+            "closures": 0,
+            "copies_found": 0,
+            "defined_comparisons": 0,
+            "detected": 0,
+            "doubles": 0,
+            "forks": 35,
+            "labels": 83,
+            "lengths": true,
+            "mask49": false,
+            "max_count": 29,
+            "merged": 0,
+            "non_identity": 0,
+            "noncommuting": 0,
+            "pearson": 212.50438169425513,
+            "per_copy_found": [
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false
+            ],
+            "raw_closures": 0
+          },
+          "seed": 1137011500
+        },
+        {
+          "artifact": {
+            "bytes": 28470,
+            "path": "generated/m95_1137/answers/development_RANK_RECENCY_1.json",
+            "sha256": "c572cd0be4e213ecf6211a1297c8c3616d1b8e4fb21d5666de1a3fa526cd1f7b"
+          },
+          "case": 1,
+          "checks": {
+            "all83": true,
+            "closures": false,
+            "copies": false,
+            "detected": false,
+            "flat": true,
+            "forks": false,
+            "lengths": true,
+            "max_count": true,
+            "merged": false,
+            "no_doubles": true,
+            "non_identity": false,
+            "noncommuting": false
+          },
+          "failed": [
+            "forks",
+            "copies",
+            "detected",
+            "non_identity",
+            "merged",
+            "closures",
+            "noncommuting"
+          ],
+          "key": [
+            1,
+            1,
+            0
+          ],
+          "metrics": {
+            "closures": 0,
+            "copies_found": 0,
+            "defined_comparisons": 0,
+            "detected": 1,
+            "doubles": 0,
+            "forks": 35,
+            "labels": 83,
+            "lengths": true,
+            "mask49": false,
+            "max_count": 24,
+            "merged": 1,
+            "non_identity": 1,
+            "noncommuting": 0,
+            "pearson": 143.4858812074002,
+            "per_copy_found": [
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false
+            ],
+            "raw_closures": 0
+          },
+          "seed": 1137011501
+        }
+      ],
+      "killing_facts": [
+        "closures",
+        "copies",
+        "detected",
+        "flat",
+        "forks",
+        "merged",
+        "non_identity",
+        "noncommuting"
+      ],
+      "killing_screen": "1054",
+      "round": 1,
+      "scope": "Two fixed natural-window source draws, no parameter/source redraw; not a general cipher exclusion.",
+      "stages": [
+        "UNARY_SAT"
+      ],
+      "status": "KILLED_SOURCE_CONTRACT",
+      "unary": {
+        "members": [
+          {
+            "clock": 0,
+            "proof": "Exact reset paths in two bodies at neighbouring clocks; no within-body double premise violated.",
+            "site": 0,
+            "status": "SAT",
+            "words": [
+              [
+                0
+              ],
+              [
+                6,
+                26
+              ]
+            ]
+          },
+          {
+            "clock": 0,
+            "proof": "Exact reset paths in two bodies at neighbouring clocks; no within-body double premise violated.",
+            "site": 0,
+            "status": "SAT",
+            "words": [
+              [
+                0
+              ],
+              [
+                9,
+                18
+              ]
+            ]
+          },
+          {
+            "clock": 0,
+            "proof": "Exact reset paths in two bodies at neighbouring clocks; no within-body double premise violated.",
+            "site": 0,
+            "status": "SAT",
+            "words": [
+              [
+                0
+              ],
+              [
+                2,
+                14
+              ]
+            ]
+          },
+          {
+            "clock": 0,
+            "proof": "Exact reset paths in two bodies at neighbouring clocks; no within-body double premise violated.",
+            "site": 0,
+            "status": "SAT",
+            "words": [
+              [
+                0
+              ],
+              [
+                2,
+                10
+              ]
+            ]
+          }
+        ],
+        "status": "SAT"
+      }
+    }
+  ]
+}
