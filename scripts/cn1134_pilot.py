@@ -17,7 +17,7 @@ def inputs():
    for ki,kind in enumerate(['real','decoy']):
     unique={}
     for e in menus[kind]:
-     c=[r[:n] for r,n in zip(e['crib'],shape)];unique.setdefault(tuple(map(tuple,c)),dict(crib=c,source=e['source'],menu_step=e['menu_step'],i=e['i']))
+     c=[r[:n] for r,n in zip(e['crib'],shape)];unique.setdefault(tuple(map(tuple,c)),dict(crib=c,source=e.get('source',e.get('origin','1089_DECOY')),menu_step=e['menu_step'],i=e['i']))
     pool=[e for e in unique.values() if e['crib']!=crib];assert len(pool)>=8
     wrong.extend(dict(kind=kind,**e) for e in random.Random(1134160000+i+1000*ki+10000*rung).sample(pool,8));null.extend(dict(kind=kind,**e) for e in random.Random(1134170000+i+1000*ki+10000*rung).sample(list(unique.values()),2))
    payload['wrong'][str(rung)]=wrong;payload['null'][str(rung)]=null
