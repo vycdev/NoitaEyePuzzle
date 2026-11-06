@@ -82,8 +82,18 @@ def recount_finish(x):
  assert abs(float(fisher_exact(table,alternative='greater').pvalue)-eye['Fisher']['pvalue'])<1e-14
  write(R/'RECOUNT1139.json',dict(status='PASS',calls=x['calls'],duplicate_pairs=0,fields=fields,groupings=['aggregate','all122members','all8families','all16sources'],Fisher_table=table,Fisher_pvalue=eye['Fisher']['pvalue'],method='Independent serialized-input/raw-output recount; controller-interruptedattempts explicitlyseparate. Unique member/parent/menu/index bitsets independently rebuild paired Fisher exposures. No original Eye import.'))
 
+def historical_true_complete_check(label,m,ct,r):
+ match=re.fullmatch(r'(?:late_)?x(\d+)',label)
+ if not match or r['status']=='CAPPED':return None
+ refs=read(G/'replay/references.json');ref=refs[int(match[1])];oldmatch=re.fullmatch(r'true_(\d+)_(.+)_0',ref['old_label'])
+ if not oldmatch:return None
+ rung=151 if 'pilot151' in ref['file'] else 52;case=int(oldmatch[1]);power=read(ROOT/'results/cribname_1134_20261106/POWER1134.json');true=next(q for q in power['rungs'] if q['rung']==rung)['plants'][case]['true_member']
+ if oldmatch[2]!=true:return None
+ seal=read(ROOT/'results/cribname_1134_20261106/PILOT_INPUT_SEAL1134.json');ap=seal['cases'][case]['answer'];assert sha(ROOT/ap['path'])==ap['sha256'];a=read(ROOT/ap['path']);key=dict(inverse_naming=inverse(a['naming']));assert a['ciphertext']==ct;assert physical(m,ct,key)==a['plaintext'] and literal_encrypt(m,a['plaintext'],key)==ct;assert r['status']=='COMPLETE','FAILED_CONTROL_HISTORICAL_TRUE_EMPTY';seen=set(sum(ct,[]));assert any(all(k['inverse_naming'][g]==key['inverse_naming'][g] for g in seen) for k in r['keys']),'FAILED_CONTROL_HISTORICAL_TRUE_KEY_LOST'
+ return dict(label=label,old_case=case,rung=rung,true_key_retained=True,original_key_literal_reencryption=True)
+
 def literal_runs():
- clock('stage5_literal_before');receipts=[];calls=keys=characters=0;maxover=0.;status=collections.Counter();eye_recount=recount_start()
+ clock('stage5_literal_before');receipts=[];calls=keys=characters=0;maxover=0.;status=collections.Counter();historical_true_checks=[];eye_recount=recount_start()
  for inp in sorted((G/'runs').rglob('*.txt')):
   out=inp.with_suffix('.jsonl');assert out.exists();mode,blocks=parse_run(inp);parsed=inp.with_name(inp.stem+'_parsed.json');saved=read(parsed) if parsed.exists() else [];one_calls=one_keys=one_chars=0
   with out.open() as o:
@@ -101,6 +111,8 @@ def literal_runs():
      for k in r['keys']:
       if mode:assert k['h']==[a%2 for a in range(m['A'])]
       pt=physical(m,ct,k);assert literal_encrypt(m,pt,k)==ct;assert all(all(c<0 or c==a for c,a in zip(cr,row)) for cr,row in zip(j['crib'],pt));assert literal_decrypt(m,ct,k['inverse_naming'])==pt;one_keys+=1;one_chars+=sum(map(len,pt))
+     truecheck=historical_true_complete_check(r['label'],m,ct,r)
+     if truecheck:historical_true_checks.append(truecheck)
      recount_one(eye_recount,r['label'],r,factor);one_calls+=1;status[r['status']]+=1
    assert not o.read().strip()
   assert len(saved)==one_calls or not saved;calls+=one_calls;keys+=one_keys;characters+=one_chars;receipts.append(dict(input=pin(inp),output=pin(out),calls=one_calls,key_references=one_keys,characters=one_chars))
@@ -113,7 +125,7 @@ def literal_runs():
    ref=choice['selected'] if phase=='PILOT' else choice['choice'];selected=read(ROOT/ref['path'])['selected']
    if not selected:continue
    c=seal['nulls' if choice.get('kind')=='null' else 'cases'][choice['case']];ct=read(ROOT/c['packet']['path'])['ciphertext'];m=membermap[selected['member']];pt=physical(m,ct,selected['key']);assert pt==selected['plaintext'] and literal_encrypt(m,pt,selected['key'])==ct;choice_checks.append(dict(phase=phase,case=choice['case'],kind=choice.get('kind','true'),exact=True));keys+=1;characters+=sum(map(len,pt))
- detail=G/'verification/literal_runs.json';write(detail,receipts);write(R/'LITERAL_REPLAY1139.json',dict(status='PASS',calls=calls,key_references=keys,characters=characters,max_cap_overshoot_seconds=maxover,by_status=dict(status),sealed_choice_checks=choice_checks,receipts=pin(detail),method='Every serialized key, including partial capped witnesses, is independently decoded and literally re-encrypted by glyph-position scatter through inverse action permutations. Exact crib equality, parsed output, integer unused-name factorial, node/time caps and status recount agree. Full-size EMPTY calls are seal recounts, not independently re-solved.',raw_Eye_rereads=0));clock('stage5_literal_complete',calls=calls,keys=keys,characters=characters)
+ detail=G/'verification/literal_runs.json';write(detail,receipts);write(R/'LITERAL_REPLAY1139.json',dict(status='PASS',calls=calls,key_references=keys,characters=characters,max_cap_overshoot_seconds=maxover,by_status=dict(status),sealed_choice_checks=choice_checks,historical_true_complete_checks=historical_true_checks,receipts=pin(detail),method='Every serialized key, including partial capped witnesses, is independently decoded and literally re-encrypted by glyph-position scatter through inverse action permutations. Exact crib equality, parsed output, integer unused-name factorial, node/time caps and status recount agree. Full-size EMPTY calls are seal recounts, not independently re-solved.',raw_Eye_rereads=0));clock('stage5_literal_complete',calls=calls,keys=keys,characters=characters)
 
 def seed_replay():
  clock('stage5_seed_before');sources=[];nulls=[];characters=0;used=[];control_seeds=[]
@@ -146,6 +158,16 @@ def eye_not_run(reason):
  from cn1139_eye import bucket
  members=read(R/'MEMBERS1139.json');real=read(G/'menus/real151.json');sources=sorted({source(e) for e in real});result=dict(status='NOT_RUN',reason=reason,mode=None,calls=0,raw_reads=0,raw_hashes=0,aggregate=bucket(),per_member={m['name']:dict(family=m['family'],**bucket()) for m in members},per_family={f:bucket() for f in FAMILIES},per_source={s:bucket() for s in sources},Fisher=dict(status='NOT_RUN_NO_EYE_CALLS',pvalue=None),readable_Eye=0,readable_null=0)
  write(R/'EYE_NOT_RUN1139.json',result);return result
+
+def finalize_draft():
+ dp=R/'REQUEST_DRAFT_1139_READY.json'
+ if not dp.exists() or not (R/'EYE1139.json').exists():return
+ draft=read(dp);eye=read(R/'EYE1139.json')
+ if 'already_completed_extra_null_calls' in draft:return
+ assert read(R/'RECOUNT1139.json')['status']=='PASS'
+ receipts=read(ROOT/eye['receipts']['path']);extra=sum(r['receipt']['calls'] for r in receipts if r.get('phase')=='ACTUAL_NULL_PRICE');gross=draft['remaining_calls'];original=draft['remaining'];rp=G/'price/remainder_after_nulls.json';sample=read(ROOT/read(R/'PRICE1139.json')['sample']['path']);remaining=read(ROOT/original['path'])
+ write(rp,dict(original_remainder=original,members=remaining,real_and_decoy_rule='All remaining original indices in unchanged frozen order.',null_rule='Reuse the alreadycompleted exact strictnull samplepairs; skip these indices for each remaining member, bothmenu kinds and all4null parents. No outcome-basedrankingornewcrib.',null_skip_indices=sample['indices'],nulls=read(R/'EYE_INPUT_SEAL1139.json')['nulls'],coverage=pin(R/'EYE1139.json'),recount=pin(R/'RECOUNT1139.json')))
+ draft.update(original_remainder=original,remaining=pin(rp),gross_remaining_calls_before_null_reuse=gross,already_completed_extra_null_calls=extra,remaining_calls=gross-extra,remaining_untried_calls=gross-extra,actual_coverage=pin(R/'EYE1139.json'),deduplication='Only alreadycompleted exact nullsamplecalls are removed. All remaining real/decoyguesses and their order stay unchanged. No submission or queue mutation.');write(dp,draft)
 
 def manifest():
  files=[pin(p) for p in sorted(G.rglob('*')) if p.is_file() and not any(v in p.parts for v in ['tmp','cache']) and p.name!='generated_manifest.json'];p=G/'generated_manifest.json';write(p,dict(files=files));write(R/'GENERATED_MANIFEST1139.json',dict(index=pin(p),files=len(files),bytes=sum(p['bytes'] for p in files),scripts=[pin(p) for p in sorted((ROOT/'scripts').glob('cn1139_*'))],binary=pin(G/'batch'),dependencies=dict(python=sys.version,numpy=np.__version__,clang=subprocess.check_output(['clang++','--version'],text=True).splitlines()[0]),source_seeds=list(range(1139100000,1139100004)),null_seeds=list(range(1139150000,1139150004)),gate_seeds=list(range(1139400000,1139400004)),gate_null_seeds=list(range(1139450000,1139450004)),Eye_null_seeds=list(range(1122300000,1122300004)),regeneration=['python -B scripts/cn1139_stage0.py','python -B scripts/cn1139_controls.py','python -B scripts/cn1139_replay.py','python -B scripts/cn1139_sources.py',*[f'python -B scripts/cn1139_pilot.py {s}' for s in ['freeze','inputs','calls','select','grade']],'python -B scripts/cn1139_price.py','IfFULL_POWERED:cn1139_gate.py freeze/inputs/calls/select/grade','OnlyafterauthorizedpushedFREEZE1139:cn1139_eye.py freeze/run','python -B scripts/cn1139_finish_replay.py','python -B scripts/cn1139_close.py'],qualification='Provenance recipe under a new authorized namespace. Never overwrite historic runs or reopen the Eye packet. Reservation/catalogue/timing observations are preserved with source bytes. The current source plan must be honored; blocked stages are not regeneration permission.'))
@@ -195,7 +217,7 @@ def ledger_map(power,eye,lit):
  write(mp,data)
 
 def main():
- clock('stage5_before');literal_runs();seed_replay();checkpoint('stage5 independent literal reencryption and seed seal recount');subprocess.run(['git','-c','pack.threads=1','fetch','origin','main'],check=True);subprocess.run(['git','-c','pack.threads=1','pull','--rebase','origin','main'],check=True);folded=fold('closing');power,eye,lit=report();ledger_map(power,eye,lit);pins=read(R/'PINS1139.json');assert all(sha(ROOT/p['path'])==p['sha256'] for p in pins['files']);assert hashlib.sha256((ROOT/'AGENTS.md').read_text().split('# Superseded:')[0].encode()).hexdigest()==pins['owner_gate_sha256']
+ clock('stage5_before');literal_runs();seed_replay();checkpoint('stage5 independent literal reencryption and seed seal recount');subprocess.run(['git','-c','pack.threads=1','fetch','origin','main'],check=True);subprocess.run(['git','-c','pack.threads=1','pull','--rebase','origin','main'],check=True);folded=fold('closing');finalize_draft();power,eye,lit=report();ledger_map(power,eye,lit);pins=read(R/'PINS1139.json');assert all(sha(ROOT/p['path'])==p['sha256'] for p in pins['files']);assert hashlib.sha256((ROOT/'AGENTS.md').read_text().split('# Superseded:')[0].encode()).hexdigest()==pins['owner_gate_sha256']
  if (R/'FREEZE1139.json').exists():
   f=read(R/'FREEZE1139.json')
   for k in ['consumer','runner','binary','controller','soundness','controls','replay','power','price','menu','prefix','actual_null_sample','models','null_law','null_detector','selector','scorer']:
