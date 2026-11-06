@@ -1,0 +1,118 @@
+{
+  "rows": [
+    {
+      "F1100": {
+        "admits_F": true,
+        "clocks": [
+          0,
+          1
+        ],
+        "independent_dials": [
+          0,
+          1
+        ],
+        "same_glyph": 0,
+        "source_rank": 0
+      },
+      "cases": [
+        {
+          "artifact": {
+            "bytes": 29474,
+            "path": "generated/pd1143/answers/drive_development_C_ADJ_0.json",
+            "sha256": "86270d78617021bc5f0032e6be72ea123b794cc7f5580095f2a73f1cf89464cb"
+          },
+          "case": 0,
+          "checks": {
+            "all83": true,
+            "closures": true,
+            "copies": true,
+            "detected": true,
+            "flat": false,
+            "forks": true,
+            "lengths": true,
+            "mask49": true,
+            "merged": true,
+            "no_doubles": true,
+            "non_identity": true,
+            "noncommuting": false
+          },
+          "metrics": {
+            "closures": 198,
+            "copies_found": 18,
+            "defined_comparisons": 68,
+            "detected": 20,
+            "doubles": 0,
+            "forks": 36,
+            "labels": 83,
+            "lengths": true,
+            "mask49": true,
+            "max_count": 44,
+            "merged": 18,
+            "non_identity": 20,
+            "noncommuting": 61,
+            "pearson": 333.08471275559884,
+            "raw_closures": 344
+          },
+          "nonzero_phase_visits": 0,
+          "post49_distinct_phases": [
+            0
+          ],
+          "status": "WITNESS"
+        },
+        {
+          "artifact": {
+            "bytes": 29496,
+            "path": "generated/pd1143/answers/drive_development_C_ADJ_1.json",
+            "sha256": "b2235468f044c4670d46c76ef81c2a77584f24dce55497060f9cbfca16bf61f5"
+          },
+          "case": 1,
+          "checks": {
+            "all83": false,
+            "closures": true,
+            "copies": true,
+            "detected": true,
+            "flat": false,
+            "forks": true,
+            "lengths": true,
+            "mask49": true,
+            "merged": true,
+            "no_doubles": true,
+            "non_identity": true,
+            "noncommuting": false
+          },
+          "metrics": {
+            "closures": 198,
+            "copies_found": 18,
+            "defined_comparisons": 32,
+            "detected": 19,
+            "doubles": 0,
+            "forks": 36,
+            "labels": 82,
+            "lengths": true,
+            "mask49": true,
+            "max_count": 33,
+            "merged": 19,
+            "non_identity": 19,
+            "noncommuting": 29,
+            "pearson": 274.24926971762414,
+            "raw_closures": 198
+          },
+          "nonzero_phase_visits": 0,
+          "post49_distinct_phases": [
+            0
+          ],
+          "status": "WITNESS"
+        }
+      ],
+      "countgate": true,
+      "id": "C_ADJ",
+      "kill": [
+        "all83",
+        "flat",
+        "noncommuting"
+      ],
+      "source": "C",
+      "verdict": "1054_SOURCE_CONTRACT_REJECT"
+    }
+  ]
+}

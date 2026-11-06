@@ -1,0 +1,16 @@
+{
+  "corrections": [
+    {
+      "issue": "A generated literal-clock branch was accidentally inserted before the intended CP-SAT P branch. CP model construction raised NotImplementedError before P_ADJ produced a result.",
+      "repair": "Removed the duplicate branch; retained declared P mathematical rule. No P pilot or gate input had been generated. C_ADJ completed admission is preserved, not regraded.",
+      "stage": "stage2_pre_admission"
+    },
+    {
+      "issue": "Admission process launched during checkpoint rebase; its script temporarily absent, so process failed before executing.",
+      "repair": "Waited for rebase/push completion, then launched; no experiment output from failed launch.",
+      "stage": "stage2_delivery"
+    }
+  ],
+  "no_Eye_reads": true,
+  "reduced_adapter": "Optionalopening2addedforfinitecontrols;fulldesignsretainopening49. No bank, phase rule, source, seed or success threshold changed. Updated runtime pinned before pilots."
+}

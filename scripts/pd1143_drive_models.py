@@ -10,12 +10,13 @@ from pd1143_common import *
 NAMES=['C_ADJ','P_ADJ','E_ADJ','C_ECHO','P_ECHO','E_ECHO','C_RUN','P_RUN','E_RUN','C_PAIR','P_PAIR','E_PAIR']
 DESIGNS=[dict(id=name,index=20+i,period=49,bank_recipe=16+i,source=name[0],mode=i//3,new_complete_rule=True) for i,name in enumerate(NAMES)]
 
-def raw(g,b,t,n=83):
-    return g if t<49 else chart(b,n).index(g)
+def raw(g,b,t,n=83,start=49):
+    return g if t<start else chart(b,n).index(g)
 
 def driven_phase(d,b,t,history):
-    if t<49:return t%d['period']
-    h=history[49:t];m=d['mode'];P=d['period']
+    start=d.get('opening',49)
+    if t<start:return t%d['period']
+    h=history[start:t];m=d['mode'];P=d['period']
     if d['source']=='P':
         if m in [0,2]:return (h[-1] if m==0 else 3*h[-1]+1)%P if h else 0
         return ((h[-1]+2*h[-2]) if m==1 else (h[-1]^h[-2]))%P if len(h)>=2 else 0
@@ -28,24 +29,26 @@ def driven_phase(d,b,t,history):
     return trigger(h)%P
 
 def encode(d,key,pt,n=83,A=27):
+    start=d.get('opening',49)
     B=bank(d['bank_recipe'],n,A);out=[]
     for b,row in enumerate(pt):
         history=[];cy=[]
         for t,a in enumerate(row):
             p=driven_phase(d,b,t,row if d['source']=='P' else history)
-            z=(B[a]+key[p])%n;cy.append(z if t<49 else chart(b,n)[z]);history.append(z)
+            z=(B[a]+key[p])%n;cy.append(z if t<start else chart(b,n)[z]);history.append(z)
         out.append(cy)
     return out
 
 def literal(d,key,pt,n=83,A=27):
+    start=d.get('opening',49)
     """Separate forward wheel implementation and explicit finite clock state."""
     out=[];B=list(bank(d['bank_recipe'],n,A))
     for b,row in enumerate(pt):
         letters=[];raws=[];cy=[];counter=0
         for t,a in enumerate(row):
-            if t<49:p=t%d['period']
+            if t<start:p=t%d['period']
             else:
-                hs=(letters if d['source']=='P' else raws)[49:]
+                hs=(letters if d['source']=='P' else raws)[start:]
                 m=d['mode'];v=0
                 if d['source']=='P':
                     if m in [0,2]:v=(hs[-1] if m==0 else 3*hs[-1]+1)%d['period'] if hs else 0
@@ -57,20 +60,22 @@ def literal(d,key,pt,n=83,A=27):
                 if d['source']=='E':counter=(counter+v)%d['period'];p=counter
                 else:p=v%d['period']
             wheel=list(range(n));wheel=wheel[key[p]:]+wheel[:key[p]];z=wheel[B[a]]
-            cy.append(z if t<49 else chart(b,n)[z]);raws.append(z);letters.append(a)
+            cy.append(z if t<start else chart(b,n)[z]);raws.append(z);letters.append(a)
         out.append(cy)
     return out
 
 def constraints(d,ct,n=83,A=27):
+    start=d.get('opening',49)
     assert d['source']!='P'
     rows=[];D=offset_domains(d['bank_recipe'],n,A)
     for b,row in enumerate(ct):
         history=[]
         for t,g in enumerate(row):
-            p=driven_phase(d,b,t,history);z=raw(g,b,t,n);rows.append((p,D[z],dict(body=b,clock=t,glyph=g)));history.append(z)
+            p=driven_phase(d,b,t,history);z=raw(g,b,t,n,start);rows.append((p,D[z],dict(body=b,clock=t,glyph=g)));history.append(z)
     return rows
 
 def solve(d,ct,n=83,A=27,seconds=10,all_keys=False):
+    start=d.get('opening',49)
     if d['source']=='P':return cp_solve(d,ct,n,A,seconds=seconds,all_keys=all_keys)
     dom=[set(range(n)) for _ in range(d['period'])]
     for p,D,cell in constraints(d,ct,n,A):
@@ -80,13 +85,14 @@ def solve(d,ct,n=83,A=27,seconds=10,all_keys=False):
     for b,row in enumerate(ct):
         hist=[];out=[]
         for t,g in enumerate(row):
-            p=driven_phase(d,b,t,hist);z=raw(g,b,t,n);out.append(lookup[(z-key[p])%n]);hist.append(z)
+            p=driven_phase(d,b,t,hist);z=raw(g,b,t,n,start);out.append(lookup[(z-key[p])%n]);hist.append(z)
         pt.append(out)
     ans=dict(status='SAT',complete=True,key_count=math.prod(map(len,dom)),key=key,plaintext=pt,domains=[sorted(x) for x in dom],unique=all(len(x)==1 for x in dom))
     if all_keys:ans['keys']=[list(k) for k in itertools.product(*ans['domains'])]
     return ans
 
 def cp_model(d,ct,n=83,A=27,observed=None):
+    start=d.get('opening',49)
     from ortools.sat.python import cp_model as cp
     model=cp.CpModel();keys=[model.NewIntVar(0,n-1,f'k{j}') for j in range(d['period'])];B=bank(d['bank_recipe'],n,A);sources=[];glyphs=[];ass=[];positions={}
     def eq(x,y,name):
@@ -97,28 +103,25 @@ def cp_model(d,ct,n=83,A=27,observed=None):
         aa=[model.NewIntVar(0,A-1,f'a{b}_{t}') for t in range(len(row))];zz=[model.NewIntVar(0,n-1,f'z{b}_{t}') for t in range(len(row))];gg=[];counters=[]
         for t,g in enumerate(row):
             gv=model.NewIntVar(0,n-1,f'g{b}_{t}');gg.append(gv)
-            if t<49:model.Add(gv==zz[t])
+            if t<start:model.Add(gv==zz[t])
             else:model.AddAllowedAssignments([zz[t],gv],list(enumerate(chart(b,n))))
             if observed is None:model.Add(gv==g)
             elif (b,t) in observed:
                 q=model.NewBoolVar(f'obs{b}_{t}');model.Add(gv==g).OnlyEnforceIf(q);model.AddAssumption(q);ass.append(q);positions[q.Index()]=(b,t,g)
-            if t<49:p=t%d['period']
+            if t<start:p=t%d['period']
             else:
                 hs=aa if d['source']=='P' else zz;m=d['mode'];v=0
                 if d['source']=='P':
-                    if m in [0,2]:v=(hs[-1] if m==0 else 3*hs[-1]+1)%d['period'] if hs else 0
-                    else:v=((hs[-1]+2*hs[-2]) if m==1 else (hs[-1]^hs[-2]))%d['period'] if len(hs)>=2 else 0
-                elif d['source']=='P':
-                    if m in [0,2] and t>=50:
+                    if m in [0,2] and t>=(start+1):
                         pv=model.NewIntVar(0,d['period']-1,f'pa{b}_{t}');model.AddModuloEquality(pv,(aa[t-1] if m==0 else 3*aa[t-1]+1),d['period']);v=pv
-                    elif m in [1,3] and t>=51:
+                    elif m in [1,3] and t>=(start+2):
                         pv=model.NewIntVar(0,d['period']-1,f'pb{b}_{t}')
                         model.AddAllowedAssignments([aa[t-1],aa[t-2],pv],[(x,y,((x+2*y) if m==1 else (x^y))%d['period']) for x in range(A) for y in range(A)]);v=pv
-                elif m==0 and t>=51:v=eq(hs[t-1],hs[t-2],f'adj{b}_{t}')
-                elif m==1 and t>=52:v=2*eq(hs[t-1],hs[t-3],f'echo{b}_{t}')
-                elif m==2 and t>=52:v=3*both(eq(hs[t-1],hs[t-2],f'x{b}_{t}'),eq(hs[t-2],hs[t-3],f'y{b}_{t}'),f'run{b}_{t}')
+                elif m==0 and t>=(start+2):v=eq(hs[t-1],hs[t-2],f'adj{b}_{t}')
+                elif m==1 and t>=(start+3):v=2*eq(hs[t-1],hs[t-3],f'echo{b}_{t}')
+                elif m==2 and t>=(start+3):v=3*both(eq(hs[t-1],hs[t-2],f'x{b}_{t}'),eq(hs[t-2],hs[t-3],f'y{b}_{t}'),f'run{b}_{t}')
                 elif m==3:
-                    v=(eq(hs[t-1],hs[t-2],f'pairx{b}_{t}') if t>=51 else 0)+ (2*eq(hs[t-2],hs[t-3],f'pairy{b}_{t}') if t>=52 else 0)
+                    v=(eq(hs[t-1],hs[t-2],f'pairx{b}_{t}') if t>=(start+2) else 0)+ (2*eq(hs[t-2],hs[t-3],f'pairy{b}_{t}') if t>=(start+3) else 0)
                 if d['source']=='E':
                     pvar=model.NewIntVar(0,d['period']-1,f'p{b}_{t}');model.AddModuloEquality(pvar,(counters[-1] if counters else 0)+v,d['period']);counters.append(pvar);p=pvar
                 else:p=v
@@ -126,7 +129,7 @@ def cp_model(d,ct,n=83,A=27,observed=None):
             else:
                 selected=model.NewIntVar(0,n-1,f'sel{b}_{t}');model.AddElement(p,keys,selected)
             if observed is None:
-                z=raw(g,b,t,n);model.AddAllowedAssignments([aa[t],selected],[(a,(z-B[a])%n) for a in range(A)])
+                z=raw(g,b,t,n,start);model.AddAllowedAssignments([aa[t],selected],[(a,(z-B[a])%n) for a in range(A)])
             else:model.AddAllowedAssignments([aa[t],selected,zz[t]],[(a,k,(B[a]+k)%n) for a in range(A) for k in range(n)])
         sources.append(aa);glyphs.append(gg)
     model.AddDecisionStrategy(keys,cp.CHOOSE_FIRST,cp.SELECT_MIN_VALUE)

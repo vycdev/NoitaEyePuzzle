@@ -47,8 +47,9 @@ def horizon(d,row,audit):
     return hi if hi-lo==1 else None
 
 def run():
-    clock('stage2_admission_before');metrics_prepare();reports=[];rows=[]
+    clock('stage2_admission_before');metrics_prepare();reports=read(R/'COUNTGATE_DRIVE1143.json')['reports'] if (R/'COUNTGATE_DRIVE1143.json').exists() else [];rows=read(R/'ADMISSION_PROGRESS_DRIVE1143.json')['rows'] if (R/'ADMISSION_PROGRESS_DRIVE1143.json').exists() else []
     for d in DESIGNS:
+        if any(x['id']==d['id'] for x in rows):continue
         clock('stage2_design_before',design=d['id']);audit=[];P=d['period']
         reaches=[len({chart(b)[(bank(d['bank_recipe'])[a]+k)%83] for a in range(27)}) for b in range(9) for k in range(83)]
         r=admission_report(label=d['id'],mechanical_count=83**P,naming_count=1,alias_classes=83**P,reach=reaches,first_death=lambda x:horizon(d,x,audit),seed_base=1143200000+1000*d['index'],proof=dict(paid='All49 independent dials each reached at openingclockj; no unused padding.',reach='For fixed key and every reachable history, the current phase is decided from earlier data; translation and body chart bijections give27 distinct output images.',aliases='Different dialj changes fixed source rank0 at openingclockj. Thus all-text key alias classes are singletons.',expectation='Every fixed key accepts the next iid uniform glyph with probability27/83 conditional on its legal prefix; sum over keys. Does not require independent keys.'))
