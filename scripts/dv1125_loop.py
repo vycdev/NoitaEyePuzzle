@@ -1,6 +1,7 @@
 """Core-guided codebook proposals, complete fixed-codebook census and learning."""
 from dv1125_solver import *
 def run_loop(ct,label,rung='G1',budget=360,seed_facts=None,score=True):
+    assert read(R/'CONTROLS1125.json')['status']=='PASS','FAILED_CONTROL_STOP: loop is unqualified'
     began=time.monotonic();learned={tuple(f['edge']):dict(f) for f in seed_facts or []};iterations=[];seen=set();sums=dict(master=0.,census=0.,extractor=0.);verdict='CAPPED';target=None
     def left():return max(0.,budget-(time.monotonic()-began))
     while left()>2:
