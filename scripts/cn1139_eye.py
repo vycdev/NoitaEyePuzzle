@@ -29,9 +29,9 @@ def run():
  for i,seed in enumerate(f['null_seeds']):
   child,cert=strict_null(parent,seed);p=G/f'eye/null{i}.json';write(p,dict(ciphertext=child,certificate=cert));parents.append(child);nulls.append(dict(case=i,seed=seed,packet=pin(p),certificate=cert))
  write(R/'EYE_INPUT_SEAL1139.json',dict(raw_reads=1,raw_hashes=1,packet_sha256=h,parent=pin(G/'eye/parent.json'),nulls=nulls,before_calls=True));checkpoint('stage4 sole Eye buffer and strict null input seal')
- menus={r['kind']:read(ROOT/r['union']['path']) for r in read(R/'MENU1139.json')['rows']};models=read(R/'MEMBERS1139.json');members={m['name']:m for m in models};prefix=read(ROOT/f['prefix']['path']);sources=sorted({source(e) for e in menus['real']});per_member={m['name']:dict(family=m['family'],**bucket()) for m in models};per_source={s:bucket() for s in sources};per_family={fam:bucket() for fam in FAMILIES};aggregate=bucket();receipts=[];alerts=[];pairs={};started=last=time.perf_counter();elapsed=clock('stage4_calls_before');deadline=time.perf_counter()+min(3600,11400-elapsed);stop=False;calls=0;pairedfile=G/'eye/paired_status.json'
+ menus={r['kind']:read(ROOT/r['union']['path']) for r in read(R/'MENU1139.json')['rows']};models=read(R/'MEMBERS1139.json');members={m['name']:m for m in models};prefix=read(ROOT/f['prefix']['path']);sources=sorted({source(e) for e in menus['real']});per_member={m['name']:dict(family=m['family'],**bucket()) for m in models};per_source={s:bucket() for s in sources};per_family={fam:bucket() for fam in FAMILIES};aggregate=bucket();receipts=[];alerts=[];pairs={};paired_counts=dict(calls_each=0,real_caps=0,decoy_caps=0,per_member={});started=last=time.perf_counter();elapsed=clock('stage4_calls_before');deadline=time.perf_counter()+min(3600,11400-elapsed);stop=False;calls=0;pairedfile=G/'eye/paired_status.json'
  for pref in prefix:
-  uid=pref['member'];m=members[uid];count=pref['entries_each']
+  uid=pref['member'];m=members[uid];count=pref['entries_each'];pairs={};paired_counts['per_member'][uid]=dict(calls_each=0,real_caps=0,decoy_caps=0)
   for pi,ct in enumerate(parents):
    for kind in ['real','decoy']:
     for lo in range(0,count,1000):
@@ -47,9 +47,12 @@ def run():
         alert=dict(member=uid,parent=pi,kind=kind,entry=ci,source=s,status=item['status'],text=[''.join(ABC[a] for a in row) for row in pt],artifact=pin(kp));alerts.append(alert);write(R/'ALERT1139.json',dict(candidates=alerts));print('ALERT1139',json.dumps(alert),flush=True)
       for target in [aggregate,per_member[uid],per_source[s],per_family[m['family']]]:
        for k in [kind] if pi==0 else ['null','null_'+kind]:add(target[k],r,readable)
-      if pi==0:pairs.setdefault(uid+':'+str(ci),dict(source=s,family=m['family']))[kind]=r['status']
+      if pi==0:
+       if kind=='real':pairs[ci]=r['status']
+       elif ci in pairs:
+        for target in [paired_counts,paired_counts['per_member'][uid]]:target['calls_each']+=1;target['real_caps']+=pairs[ci]=='CAPPED';target['decoy_caps']+=r['status']=='CAPPED'
       calls+=1
-     write(G/'eye/progress.json',dict(calls=calls,aggregate=aggregate,per_member=per_member,per_source=per_source,per_family=per_family,receipts=receipts,alerts=alerts));write(pairedfile,pairs)
+     with (G/'eye/chunks.jsonl').open('a') as chunklog:chunklog.write(json.dumps(receipts[-1],sort_keys=True)+'\n')
      if rec['interrupted']:
       # A checkpoint may shorten one unfinished call; mark it explicitlyUNKNOWN.
       if len(rr)<len(jobs):
@@ -59,12 +62,13 @@ def run():
        calls+=1;receipts[-1]['controller_interrupted_call']=dict(label=j['label'],status='CAPPED',reason='OUTER_TIME_LIMIT',no_native_result=True)
       stop=True;break
      print('EYE_CHUNK',uid,pi,kind,lo,len(rr),round(time.perf_counter()-started,3),flush=True)
-     if time.perf_counter()-last>=880:clock('stage4_15minute_checkpoint',calls=calls);checkpoint('stage4 fifteen-minute exact pair-screen progress');last=time.perf_counter()
+     if time.perf_counter()-last>=880:
+      write(G/'eye/progress.json',dict(calls=calls,aggregate=aggregate,per_member=per_member,per_source=per_source,per_family=per_family,receipts=receipts,paired_counts=paired_counts,alerts=alerts));write(R/'EYE_PROGRESS1139.json',dict(calls=calls,planned_calls=f['planned_calls'],aggregate=aggregate,per_family=per_family,per_source=per_source,progress=pin(G/'eye/progress.json')));clock('stage4_15minute_checkpoint',calls=calls);checkpoint('stage4 fifteen-minute exact pair-screen progress');last=time.perf_counter()
     if stop:break
    if stop:break
   if stop:break
  from scipy.stats import fisher_exact
- paired=[p for p in pairs.values() if 'real' in p and 'decoy' in p];rc=sum(p['real']=='CAPPED' for p in paired);dc=sum(p['decoy']=='CAPPED' for p in paired);table=[[rc,len(paired)-rc],[dc,len(paired)-dc]];test=fisher_exact(table,alternative='greater');fisher=dict(table=table,paired_calls_each=len(paired),odds_ratio=float(test.statistic) if math.isfinite(test.statistic) else None,pvalue=float(test.pvalue),alternative='greater',lead=rc>dc and test.pvalue<.05,interpretation='No lead unless real entries cap more often than paired decoys; caps remainUNKNOWN. This is a comparison of frozen guesses, never an entire-member exclusion.')
- result=dict(status='COMPLETE_FROZEN_MENU' if calls==f['planned_calls'] and not stop else 'TIME_LIMIT_PARTIAL_FROZEN_MENU',mode=f['mode'],calls=calls,planned_calls=f['planned_calls'],unrun=f['planned_calls']-calls,aggregate=aggregate,per_member=per_member,per_family=per_family,per_source=per_source,receipts=receipts,Fisher=fisher,paired_status=pin(pairedfile),alerts=alerts,readable_Eye=sum(a['parent']==0 for a in alerts),readable_null=sum(a['parent']>0 for a in alerts),raw_reads=1,raw_hashes=1,wall_seconds=time.perf_counter()-started,exact_scope='CompletedEMPTYmember/entrypairs only. No whole-member exclusion, and no decoding claim forUNGATEDscreenwitnesses. Actual fourEye-parentnulls first accessed afterfreeze.')
+ write(pairedfile,paired_counts);npair=paired_counts['calls_each'];rc=paired_counts['real_caps'];dc=paired_counts['decoy_caps'];table=[[rc,npair-rc],[dc,npair-dc]];test=fisher_exact(table,alternative='greater');fisher=dict(table=table,paired_calls_each=npair,odds_ratio=float(test.statistic) if math.isfinite(test.statistic) else None,pvalue=float(test.pvalue),alternative='greater',lead=rc>dc and test.pvalue<.05,interpretation='No lead unless real entries cap more often than paired decoys; caps remainUNKNOWN. This is a comparison of frozen guesses, never an entire-member exclusion.')
+ rp=G/'eye/receipts.json';write(rp,receipts);result=dict(status='COMPLETE_FROZEN_MENU' if calls==f['planned_calls'] and not stop else 'TIME_LIMIT_PARTIAL_FROZEN_MENU',mode=f['mode'],calls=calls,planned_calls=f['planned_calls'],unrun=f['planned_calls']-calls,aggregate=aggregate,per_member=per_member,per_family=per_family,per_source=per_source,receipts=pin(rp),Fisher=fisher,paired_status=pin(pairedfile),alerts=alerts,readable_Eye=sum(a['parent']==0 for a in alerts),readable_null=sum(a['parent']>0 for a in alerts),raw_reads=1,raw_hashes=1,wall_seconds=time.perf_counter()-started,exact_scope='CompletedEMPTYmember/entrypairs only. No whole-member exclusion, and no decoding claim forUNGATEDscreenwitnesses. Actual fourEye-parentnulls first accessed afterfreeze.')
  write(R/'EYE1139.json',result);clock('stage4_complete',calls=calls,status=result['status'],readable=result['readable_Eye'],Fisher=fisher);checkpoint('stage4 exact Eye real decoy null results and Fisher comparison')
 if __name__=='__main__':dict(freeze=freeze,run=run)[sys.argv[1]]()
