@@ -1,0 +1,190 @@
+{
+  "context_controls": [
+    {
+      "A": 2,
+      "complete_keys_equal": true,
+      "keys": 12,
+      "model": "PAIR_INVOLUTION",
+      "n": 5
+    },
+    {
+      "A": 2,
+      "complete_keys_equal": true,
+      "keys": 13,
+      "model": "EUCLID_READER",
+      "n": 5
+    },
+    {
+      "A": 2,
+      "complete_keys_equal": true,
+      "keys": 14,
+      "model": "CONTEXT_SLOPE",
+      "n": 5
+    },
+    {
+      "A": 2,
+      "complete_keys_equal": true,
+      "keys": 5,
+      "model": "COCHAIN_POLY",
+      "n": 5
+    },
+    {
+      "A": 2,
+      "complete_keys_equal": true,
+      "keys": 20,
+      "model": "COCHAIN_TRIANGLE",
+      "n": 5
+    },
+    {
+      "A": 2,
+      "complete_keys_equal": true,
+      "keys": 16,
+      "model": "LAG_DIFFERENCE",
+      "n": 5
+    },
+    {
+      "A": 2,
+      "complete_keys_equal": true,
+      "keys": 14,
+      "model": "RUN_EDGE",
+      "n": 5
+    }
+  ],
+  "imports_1135_checker": false,
+  "independently_proved_faults": [
+    {
+      "cls": "FINITE",
+      "complete_empty": true,
+      "proof": "FINITE: each advance lies in{1,2,-1}; translating the bank{0,3,...,78}by each advance is disjoint."
+    },
+    {
+      "cls": "DECK",
+      "complete_empty": true,
+      "proof": "DECK: T fixes every bank site; T*R*T sends the bank outside itself. After emit then update the just-read card cannot occupy any reader."
+    }
+  ],
+  "method": "Independent literal encrypter plus plain forward DFS; at every omitted cell enumerate all27source choices, no parity trie, inverse decode, language pruning or imported1135checker.",
+  "reduced": [
+    {
+      "A": 2,
+      "all_source_words": 16,
+      "case": 0,
+      "cls": "FINITE",
+      "complete_keys_equal": true,
+      "keys": 2,
+      "mask": 0,
+      "n": 5
+    },
+    {
+      "A": 2,
+      "all_source_words": 16,
+      "case": 1,
+      "cls": "DECK",
+      "complete_keys_equal": true,
+      "keys": 3,
+      "mask": 1,
+      "n": 7
+    },
+    {
+      "A": 2,
+      "all_source_words": 16,
+      "case": 2,
+      "cls": "FINITE",
+      "complete_keys_equal": true,
+      "keys": 2,
+      "mask": 0,
+      "n": 5
+    },
+    {
+      "A": 2,
+      "all_source_words": 16,
+      "case": 3,
+      "cls": "DECK",
+      "complete_keys_equal": true,
+      "keys": 2,
+      "mask": 1,
+      "n": 7
+    },
+    {
+      "A": 2,
+      "all_source_words": 16,
+      "case": 4,
+      "cls": "FINITE",
+      "complete_keys_equal": true,
+      "keys": 2,
+      "mask": 0,
+      "n": 5
+    },
+    {
+      "A": 2,
+      "all_source_words": 16,
+      "case": 5,
+      "cls": "DECK",
+      "complete_keys_equal": true,
+      "keys": 2,
+      "mask": 1,
+      "n": 7
+    },
+    {
+      "A": 2,
+      "all_source_words": 16,
+      "case": 6,
+      "cls": "FINITE",
+      "complete_keys_equal": true,
+      "keys": 2,
+      "mask": 0,
+      "n": 5
+    },
+    {
+      "A": 2,
+      "all_source_words": 16,
+      "case": 7,
+      "cls": "DECK",
+      "complete_keys_equal": true,
+      "keys": 2,
+      "mask": 1,
+      "n": 7
+    },
+    {
+      "A": 2,
+      "all_source_words": 16,
+      "case": 8,
+      "cls": "FINITE",
+      "complete_keys_equal": true,
+      "keys": 2,
+      "mask": 0,
+      "n": 5
+    },
+    {
+      "A": 2,
+      "all_source_words": 16,
+      "case": 9,
+      "cls": "DECK",
+      "complete_keys_equal": true,
+      "keys": 2,
+      "mask": 1,
+      "n": 7
+    },
+    {
+      "A": 2,
+      "all_source_words": 16,
+      "case": 10,
+      "cls": "FINITE",
+      "complete_keys_equal": true,
+      "keys": 2,
+      "mask": 0,
+      "n": 5
+    },
+    {
+      "A": 2,
+      "all_source_words": 16,
+      "case": 11,
+      "cls": "DECK",
+      "complete_keys_equal": true,
+      "keys": 3,
+      "mask": 1,
+      "n": 7
+    }
+  ],
+  "status": "PASS"
+}
