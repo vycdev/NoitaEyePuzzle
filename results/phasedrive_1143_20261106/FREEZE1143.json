@@ -1,0 +1,238 @@
+{
+  "Eye_compute_cap_seconds": 2400,
+  "Eye_null_seeds": [
+    1143300000,
+    1143300001,
+    1143300002,
+    1143300003
+  ],
+  "calibration": {
+    "bytes": 151431,
+    "path": "results/phasedrive_1143_20261106/HORIZON_CALIBRATION1143.json",
+    "sha256": "08f12327df42854fa539f9379cb030f55615f7dd384f2acddb7188df07a0512c"
+  },
+  "call_cap_seconds": 10,
+  "certificates": "Deferred: exhaustive83offset sparse domain core and literal deletion witnesses. Drive: sparse exact physical CP model, omitted glyphs/source existential; deletionminimal core and literal complete-key witnesses. Any unresolved certificate earns no checked exclusion.",
+  "core_call_cap_seconds": 10,
+  "framed_packet_sha256": "92163ee334b3dc0d2becc9c2cf2c6b6261235b475ce31744ffa7c3132d64d94f",
+  "gates": [
+    {
+      "bytes": 32289,
+      "path": "results/phasedrive_1143_20261106/OWNER_GATE1143.json",
+      "sha256": "bf5c80556aaa1325214338bab3d47d198532eb56acb80c9c9c7f01a705be09d0"
+    },
+    {
+      "bytes": 9117,
+      "path": "results/phasedrive_1143_20261106/OWNER_GATE_DRIVE1143.json",
+      "sha256": "aacf22ff681a4ff0dbdb68a2803d4435c5f597619ed978649231310d13a20f26"
+    }
+  ],
+  "new_P_random_calibration_cap_seconds": 1,
+  "no_fit": "No changes to bank, key prior, phase, source, horizon, score, solver, budget or route after this push. A27v3 report only on gated legal text.",
+  "owner_rule_sha256": "3057ecfdfd2ef54a85611f1ff2595ef0d7c22d7540e40ec2be8d1c5d196d7984",
+  "power": [
+    {
+      "bytes": 55971,
+      "path": "results/phasedrive_1143_20261106/POWER1143.json",
+      "sha256": "3dc90b3d50d08836059e69682ab4b37866484ff85a500c01c72aa832f25fd87a"
+    },
+    {
+      "bytes": 19847,
+      "path": "results/phasedrive_1143_20261106/POWER_DRIVE1143.json",
+      "sha256": "d2b8dea474235bbed3fc76d1a1b42ab7b9fc935571b78c2b8feeacdf9a5029ab"
+    }
+  ],
+  "prediction": "Unexamined legal-key existence at earned frozen horizons/fullpacket. No Eye payload has been read or reconstructed in this step. Published933framing, forks, mask, shifted copies, flatness and nodoubles already exposed; no heldout Eye claim.",
+  "routes": [
+    {
+      "Hstar": 228,
+      "design": "NODE_RETURN",
+      "exclusion_predicate": true,
+      "family": "DEFERRED",
+      "gate_failed_fallback": false,
+      "owner_gate": "NOT_FULL_POWERED",
+      "pilot_verdict": "EXCLUSION_POWERED",
+      "route": "EXACT_HORIZON_LEGALITY"
+    },
+    {
+      "Hstar": 236,
+      "design": "XYLEM_BRANCH",
+      "exclusion_predicate": true,
+      "family": "DEFERRED",
+      "gate_failed_fallback": false,
+      "owner_gate": "NOT_FULL_POWERED",
+      "pilot_verdict": "EXCLUSION_POWERED",
+      "route": "EXACT_HORIZON_LEGALITY"
+    },
+    {
+      "Hstar": 199,
+      "design": "XYLEM_INTERLEAVE",
+      "exclusion_predicate": true,
+      "family": "DEFERRED",
+      "gate_failed_fallback": true,
+      "owner_gate": "GATE_FAIL",
+      "pilot_verdict": "FULL_POWERED",
+      "route": "EXACT_HORIZON_LEGALITY"
+    },
+    {
+      "Hstar": 241,
+      "design": "XYLEM_RECOVER",
+      "exclusion_predicate": true,
+      "family": "DEFERRED",
+      "gate_failed_fallback": true,
+      "owner_gate": "GATE_FAIL",
+      "pilot_verdict": "FULL_POWERED",
+      "route": "EXACT_HORIZON_LEGALITY"
+    },
+    {
+      "Hstar": 228,
+      "design": "EXINE_DIVISOR",
+      "exclusion_predicate": true,
+      "family": "DEFERRED",
+      "gate_failed_fallback": false,
+      "owner_gate": "NOT_FULL_POWERED",
+      "pilot_verdict": "EXCLUSION_POWERED",
+      "route": "EXACT_HORIZON_LEGALITY"
+    },
+    {
+      "Hstar": 238,
+      "design": "EXINE_APERTURE",
+      "exclusion_predicate": true,
+      "family": "DEFERRED",
+      "gate_failed_fallback": false,
+      "owner_gate": "NOT_FULL_POWERED",
+      "pilot_verdict": "EXCLUSION_POWERED",
+      "route": "EXACT_HORIZON_LEGALITY"
+    },
+    {
+      "Hstar": 239,
+      "design": "EXINE_RETURN",
+      "exclusion_predicate": true,
+      "family": "DEFERRED",
+      "gate_failed_fallback": false,
+      "owner_gate": "NOT_FULL_POWERED",
+      "pilot_verdict": "EXCLUSION_POWERED",
+      "route": "EXACT_HORIZON_LEGALITY"
+    },
+    {
+      "Hstar": 1027,
+      "design": "P_ADJ",
+      "exclusion_predicate": true,
+      "family": "DRIVE",
+      "gate_failed_fallback": false,
+      "owner_gate": "NOT_FULL_POWERED",
+      "pilot_verdict": "EXCLUSION_POWERED",
+      "route": "EXACT_HORIZON_LEGALITY"
+    },
+    {
+      "Hstar": 1027,
+      "design": "P_ECHO",
+      "exclusion_predicate": true,
+      "family": "DRIVE",
+      "gate_failed_fallback": false,
+      "owner_gate": "GATE_PASS",
+      "pilot_verdict": "FULL_POWERED",
+      "route": "GATED_DECODE"
+    },
+    {
+      "Hstar": 1027,
+      "design": "P_RUN",
+      "exclusion_predicate": true,
+      "family": "DRIVE",
+      "gate_failed_fallback": false,
+      "owner_gate": "NOT_FULL_POWERED",
+      "pilot_verdict": "EXCLUSION_POWERED",
+      "route": "EXACT_HORIZON_LEGALITY"
+    },
+    {
+      "Hstar": 1027,
+      "design": "P_PAIR",
+      "exclusion_predicate": true,
+      "family": "DRIVE",
+      "gate_failed_fallback": false,
+      "owner_gate": "GATE_PASS",
+      "pilot_verdict": "FULL_POWERED",
+      "route": "GATED_DECODE"
+    }
+  ],
+  "routes_rule": "A passed fresh owner gate earns one1027decode; otherwise only a previously settled exclusion-power horizon. Failed gates remain failed, WALLs not queried. SAT on an exclusion route is only a lead with its synthetic rates.",
+  "runtime": [
+    {
+      "bytes": 4247,
+      "path": "scripts/pd1143_common.py",
+      "sha256": "a82cd58fc92b8b1c4e79f927fba51f2441a1b9c036be668e469a2e321b1f9a2f"
+    },
+    {
+      "bytes": 6343,
+      "path": "scripts/pd1143_models.py",
+      "sha256": "291c3b060d0e6ff1501231553c608bd3a2b2ae8d0714767e3f567921ddf8d9d7"
+    },
+    {
+      "bytes": 6402,
+      "path": "scripts/pd1143_source.py",
+      "sha256": "ac4703094255310fb1c7f0d6a24e2bf95e461c5565320695e94822a40e297c0f"
+    },
+    {
+      "bytes": 1176,
+      "path": "scripts/pd1143_nulls.py",
+      "sha256": "1250622e4aecb11b7b453fb53cdb2a94a4c04bdbc8ba98245e3ca61fb61f2e19"
+    },
+    {
+      "bytes": 651,
+      "path": "scripts/pd1143_consumer.py",
+      "sha256": "e750c65015a38b4d15241e33ebfd5edaa24724b62f82fc39a6c2b197f2152ed3"
+    },
+    {
+      "bytes": 9098,
+      "path": "scripts/pd1143_campaign.py",
+      "sha256": "d01d70edc7fdd45d2c99f0fcfafba92fa425a521c2e8deb89af1afb3221b78c3"
+    },
+    {
+      "bytes": 1123,
+      "path": "scripts/pd1143_readability.py",
+      "sha256": "2274e430ff8a176f4b7753b382a1539e3053a4d5a1a56c4c80a6cbee2956e541"
+    },
+    {
+      "bytes": 10866,
+      "path": "scripts/pd1143_drive_models.py",
+      "sha256": "10497d589937e27ab5df8a8c31073a96d8d47f0a29616cdff87b1b7b1b9b5f8d"
+    },
+    {
+      "bytes": 5571,
+      "path": "scripts/pd1143_drive_source.py",
+      "sha256": "7067ebf769b620ee531415d88b21dbee7f0ba13672adf7c9aa7d40c4d63e251b"
+    },
+    {
+      "bytes": 1242,
+      "path": "scripts/pd1143_drive_nulls.py",
+      "sha256": "322540bd6e015eca4c0de290d1736c6cab06409edea110a91fd48214f0d4b82f"
+    },
+    {
+      "bytes": 583,
+      "path": "scripts/pd1143_drive_consumer.py",
+      "sha256": "305c1407ebf195616d51f51046da2cfe9c0478bd0610cfc466d9f9b615d1a9fa"
+    },
+    {
+      "bytes": 10712,
+      "path": "scripts/pd1143_drive_campaign.py",
+      "sha256": "d44bcf1dc836ad702515a404cb4ff3b7c6943478b6c8776512cd786ca4734ac7"
+    },
+    {
+      "bytes": 5997,
+      "path": "scripts/pd1143_drive_core.py",
+      "sha256": "1421762fc1ec32ca9ebcb45d5969b3f25b74fcb5b96a91df6b16bedae9c973c6"
+    },
+    {
+      "bytes": 4124,
+      "path": "scripts/pd1143_power_solver.py",
+      "sha256": "e9240cfd7f8bdc81379ef5b8efd41ddd3f2dc274af0ae486cf55e8e1716b3aa5"
+    },
+    {
+      "bytes": 11639,
+      "path": "scripts/pd1143_finaleye.py",
+      "sha256": "b34bd086a5f895f404349d3156cec5db6af729d1071d5ccf1861f9733340b7f9"
+    }
+  ],
+  "source": "Exactly data/derived/messages.json once, drop published opener per933;9bodies1027cells",
+  "status": "FROZEN_BEFORE_SINGLE_EYE_IMPORT"
+}
