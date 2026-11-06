@@ -949,6 +949,697 @@
       ],
       "source": "C",
       "verdict": "1054_SOURCE_CONTRACT_REJECT"
+    },
+    {
+      "F1100": {
+        "admits_F": true,
+        "clocks": [
+          0,
+          1
+        ],
+        "independent_dials": [
+          0,
+          1
+        ],
+        "same_glyph": 0,
+        "source_rank": 0
+      },
+      "cases": [
+        {
+          "artifact": {
+            "bytes": 29436,
+            "path": "generated/pd1143/answers/drive_development_P_RUN_0.json",
+            "sha256": "fb1f33f3f41e1730eb39b0ac82cc473c4120532fec4b4ebfd734b1642d0eec3f"
+          },
+          "case": 0,
+          "checks": {
+            "all83": true,
+            "closures": true,
+            "copies": true,
+            "detected": true,
+            "flat": true,
+            "forks": true,
+            "lengths": true,
+            "mask49": true,
+            "merged": true,
+            "no_doubles": true,
+            "non_identity": true,
+            "noncommuting": true
+          },
+          "metrics": {
+            "closures": 198,
+            "copies_found": 18,
+            "defined_comparisons": 371,
+            "detected": 26,
+            "doubles": 0,
+            "forks": 36,
+            "labels": 83,
+            "lengths": true,
+            "mask49": true,
+            "max_count": 30,
+            "merged": 18,
+            "non_identity": 26,
+            "noncommuting": 329,
+            "pearson": 168.0545277507303,
+            "raw_closures": 678
+          },
+          "nonzero_phase_visits": 577,
+          "post49_distinct_phases": [
+            0,
+            1,
+            3,
+            4,
+            6,
+            7,
+            9,
+            10,
+            12,
+            13,
+            16,
+            18,
+            19,
+            22,
+            24,
+            25,
+            30,
+            31,
+            34,
+            37,
+            40,
+            43,
+            46
+          ],
+          "status": "WITNESS"
+        },
+        {
+          "artifact": {
+            "bytes": 29413,
+            "path": "generated/pd1143/answers/drive_development_P_RUN_1.json",
+            "sha256": "ad58db7644c6e3cc3e0a4f49bace67481c99bc6f0860555ae953ea5069893d96"
+          },
+          "case": 1,
+          "checks": {
+            "all83": true,
+            "closures": true,
+            "copies": true,
+            "detected": true,
+            "flat": true,
+            "forks": true,
+            "lengths": true,
+            "mask49": true,
+            "merged": true,
+            "no_doubles": true,
+            "non_identity": true,
+            "noncommuting": true
+          },
+          "metrics": {
+            "closures": 198,
+            "copies_found": 18,
+            "defined_comparisons": 477,
+            "detected": 26,
+            "doubles": 0,
+            "forks": 36,
+            "labels": 83,
+            "lengths": true,
+            "mask49": true,
+            "max_count": 22,
+            "merged": 18,
+            "non_identity": 26,
+            "noncommuting": 422,
+            "pearson": 128.93865628042843,
+            "raw_closures": 1137
+          },
+          "nonzero_phase_visits": 577,
+          "post49_distinct_phases": [
+            0,
+            1,
+            3,
+            4,
+            6,
+            7,
+            9,
+            10,
+            12,
+            13,
+            15,
+            16,
+            18,
+            19,
+            22,
+            24,
+            25,
+            27,
+            30,
+            31,
+            34,
+            37,
+            40,
+            43,
+            46
+          ],
+          "status": "WITNESS"
+        }
+      ],
+      "countgate": true,
+      "id": "P_RUN",
+      "kill": [],
+      "masksat": {
+        "status": "SAT",
+        "witness": {
+          "bytes": 2224,
+          "path": "generated/pd1143/outputs/drive_mask_P_RUN.json",
+          "sha256": "ad96166849ae348a6216372ca8533b5fa8dd86e36d5e5dab217caffacedfc7b9"
+        }
+      },
+      "own_exact49": {
+        "construction": "Set dialt=ct[t]-B[0] for t0..48; each free. No Eye glyph needed.",
+        "status": "UNIVERSALLY_SAT"
+      },
+      "source": "P",
+      "verdict": "ADMITTED"
+    },
+    {
+      "F1100": {
+        "admits_F": true,
+        "clocks": [
+          0,
+          1
+        ],
+        "independent_dials": [
+          0,
+          1
+        ],
+        "same_glyph": 0,
+        "source_rank": 0
+      },
+      "cases": [
+        {
+          "artifact": {
+            "bytes": 29484,
+            "path": "generated/pd1143/answers/drive_development_E_RUN_0.json",
+            "sha256": "158efbd1535cf838dd7422fc5c0f9dfb7614d433fc1bcf3157c8ba6534986fc0"
+          },
+          "case": 0,
+          "checks": {
+            "all83": false,
+            "closures": true,
+            "copies": true,
+            "detected": true,
+            "flat": false,
+            "forks": true,
+            "lengths": true,
+            "mask49": true,
+            "merged": true,
+            "no_doubles": true,
+            "non_identity": true,
+            "noncommuting": false
+          },
+          "metrics": {
+            "closures": 198,
+            "copies_found": 18,
+            "defined_comparisons": 69,
+            "detected": 20,
+            "doubles": 0,
+            "forks": 36,
+            "labels": 82,
+            "lengths": true,
+            "mask49": true,
+            "max_count": 40,
+            "merged": 18,
+            "non_identity": 20,
+            "noncommuting": 62,
+            "pearson": 331.6299902629017,
+            "raw_closures": 344
+          },
+          "nonzero_phase_visits": 0,
+          "post49_distinct_phases": [
+            0
+          ],
+          "status": "WITNESS"
+        },
+        {
+          "artifact": {
+            "bytes": 29443,
+            "path": "generated/pd1143/answers/drive_development_E_RUN_1.json",
+            "sha256": "c1323548b88c7614a10dcc7e55df45688a17e3ad960ee81bbaee46f20655b33f"
+          },
+          "case": 1,
+          "checks": {
+            "all83": true,
+            "closures": true,
+            "copies": true,
+            "detected": true,
+            "flat": false,
+            "forks": true,
+            "lengths": true,
+            "mask49": true,
+            "merged": true,
+            "no_doubles": true,
+            "non_identity": true,
+            "noncommuting": false
+          },
+          "metrics": {
+            "closures": 198,
+            "copies_found": 18,
+            "defined_comparisons": 34,
+            "detected": 21,
+            "doubles": 0,
+            "forks": 36,
+            "labels": 83,
+            "lengths": true,
+            "mask49": true,
+            "max_count": 29,
+            "merged": 18,
+            "non_identity": 21,
+            "noncommuting": 28,
+            "pearson": 274.57254138266796,
+            "raw_closures": 442
+          },
+          "nonzero_phase_visits": 0,
+          "post49_distinct_phases": [
+            0
+          ],
+          "status": "WITNESS"
+        }
+      ],
+      "countgate": true,
+      "id": "E_RUN",
+      "kill": [
+        "all83",
+        "flat",
+        "noncommuting"
+      ],
+      "source": "E",
+      "verdict": "1054_SOURCE_CONTRACT_REJECT"
+    },
+    {
+      "F1100": {
+        "admits_F": true,
+        "clocks": [
+          0,
+          1
+        ],
+        "independent_dials": [
+          0,
+          1
+        ],
+        "same_glyph": 0,
+        "source_rank": 0
+      },
+      "cases": [
+        {
+          "artifact": {
+            "bytes": 29453,
+            "path": "generated/pd1143/answers/drive_development_C_PAIR_0.json",
+            "sha256": "62e293e4393c9d730d05c0c208bbf15a4f7e2db00954d233a6ed94f3c09cd91b"
+          },
+          "case": 0,
+          "checks": {
+            "all83": true,
+            "closures": true,
+            "copies": true,
+            "detected": true,
+            "flat": false,
+            "forks": true,
+            "lengths": true,
+            "mask49": true,
+            "merged": true,
+            "no_doubles": true,
+            "non_identity": true,
+            "noncommuting": false
+          },
+          "metrics": {
+            "closures": 198,
+            "copies_found": 18,
+            "defined_comparisons": 89,
+            "detected": 19,
+            "doubles": 0,
+            "forks": 36,
+            "labels": 83,
+            "lengths": true,
+            "mask49": true,
+            "max_count": 43,
+            "merged": 18,
+            "non_identity": 19,
+            "noncommuting": 84,
+            "pearson": 353.2891918208374,
+            "raw_closures": 263
+          },
+          "nonzero_phase_visits": 0,
+          "post49_distinct_phases": [
+            0
+          ],
+          "status": "WITNESS"
+        },
+        {
+          "artifact": {
+            "bytes": 29500,
+            "path": "generated/pd1143/answers/drive_development_C_PAIR_1.json",
+            "sha256": "4c6f476d30907f94dee7cca8bd7c6f76112c9281da78af9a5b15b3bc94fe64f2"
+          },
+          "case": 1,
+          "checks": {
+            "all83": true,
+            "closures": true,
+            "copies": true,
+            "detected": true,
+            "flat": false,
+            "forks": true,
+            "lengths": true,
+            "mask49": true,
+            "merged": true,
+            "no_doubles": true,
+            "non_identity": true,
+            "noncommuting": false
+          },
+          "metrics": {
+            "closures": 358,
+            "copies_found": 18,
+            "defined_comparisons": 58,
+            "detected": 24,
+            "doubles": 0,
+            "forks": 36,
+            "labels": 83,
+            "lengths": true,
+            "mask49": true,
+            "max_count": 29,
+            "merged": 23,
+            "non_identity": 24,
+            "noncommuting": 40,
+            "pearson": 276.8354430379747,
+            "raw_closures": 472
+          },
+          "nonzero_phase_visits": 0,
+          "post49_distinct_phases": [
+            0
+          ],
+          "status": "WITNESS"
+        }
+      ],
+      "countgate": true,
+      "id": "C_PAIR",
+      "kill": [
+        "flat",
+        "noncommuting"
+      ],
+      "source": "C",
+      "verdict": "1054_SOURCE_CONTRACT_REJECT"
+    },
+    {
+      "F1100": {
+        "admits_F": true,
+        "clocks": [
+          0,
+          1
+        ],
+        "independent_dials": [
+          0,
+          1
+        ],
+        "same_glyph": 0,
+        "source_rank": 0
+      },
+      "cases": [
+        {
+          "artifact": {
+            "bytes": 29465,
+            "path": "generated/pd1143/answers/drive_development_P_PAIR_0.json",
+            "sha256": "d86d1a228d7b5ec402270b322e78f24c0a68585fdc2673b8affb49c4d9828a81"
+          },
+          "case": 0,
+          "checks": {
+            "all83": true,
+            "closures": true,
+            "copies": true,
+            "detected": true,
+            "flat": true,
+            "forks": true,
+            "lengths": true,
+            "mask49": true,
+            "merged": true,
+            "no_doubles": true,
+            "non_identity": true,
+            "noncommuting": true
+          },
+          "metrics": {
+            "closures": 198,
+            "copies_found": 18,
+            "defined_comparisons": 560,
+            "detected": 24,
+            "doubles": 0,
+            "forks": 36,
+            "labels": 83,
+            "lengths": true,
+            "mask49": true,
+            "max_count": 23,
+            "merged": 18,
+            "non_identity": 24,
+            "noncommuting": 496,
+            "pearson": 132.3330087633885,
+            "raw_closures": 468
+          },
+          "nonzero_phase_visits": 560,
+          "post49_distinct_phases": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30,
+            31
+          ],
+          "status": "WITNESS"
+        },
+        {
+          "artifact": {
+            "bytes": 29451,
+            "path": "generated/pd1143/answers/drive_development_P_PAIR_1.json",
+            "sha256": "afe435bf58bda6296b92e752c37e8e3a6bd1e3bc828f0c60d35bc8ecf883757f"
+          },
+          "case": 1,
+          "checks": {
+            "all83": true,
+            "closures": true,
+            "copies": true,
+            "detected": true,
+            "flat": true,
+            "forks": true,
+            "lengths": true,
+            "mask49": true,
+            "merged": true,
+            "no_doubles": true,
+            "non_identity": true,
+            "noncommuting": true
+          },
+          "metrics": {
+            "closures": 198,
+            "copies_found": 18,
+            "defined_comparisons": 981,
+            "detected": 39,
+            "doubles": 0,
+            "forks": 36,
+            "labels": 83,
+            "lengths": true,
+            "mask49": true,
+            "max_count": 28,
+            "merged": 18,
+            "non_identity": 39,
+            "noncommuting": 808,
+            "pearson": 127.16066212268746,
+            "raw_closures": 11548
+          },
+          "nonzero_phase_visits": 560,
+          "post49_distinct_phases": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30,
+            31
+          ],
+          "status": "WITNESS"
+        }
+      ],
+      "countgate": true,
+      "id": "P_PAIR",
+      "kill": [],
+      "masksat": {
+        "status": "SAT",
+        "witness": {
+          "bytes": 2224,
+          "path": "generated/pd1143/outputs/drive_mask_P_PAIR.json",
+          "sha256": "c78863d4d42ea7f6cfc97cc8471c992ab11dbf2aba2216e264c2b44ca9e7001c"
+        }
+      },
+      "own_exact49": {
+        "construction": "Set dialt=ct[t]-B[0] for t0..48; each free. No Eye glyph needed.",
+        "status": "UNIVERSALLY_SAT"
+      },
+      "source": "P",
+      "verdict": "ADMITTED"
+    },
+    {
+      "F1100": {
+        "admits_F": true,
+        "clocks": [
+          0,
+          1
+        ],
+        "independent_dials": [
+          0,
+          1
+        ],
+        "same_glyph": 0,
+        "source_rank": 0
+      },
+      "cases": [
+        {
+          "artifact": {
+            "bytes": 29434,
+            "path": "generated/pd1143/answers/drive_development_E_PAIR_0.json",
+            "sha256": "4d48976f13050bda24bd5763696ff47b9f9ea139021e5b090e5a43ca4945bf04"
+          },
+          "case": 0,
+          "checks": {
+            "all83": true,
+            "closures": true,
+            "copies": true,
+            "detected": true,
+            "flat": false,
+            "forks": true,
+            "lengths": true,
+            "mask49": true,
+            "merged": true,
+            "no_doubles": true,
+            "non_identity": true,
+            "noncommuting": false
+          },
+          "metrics": {
+            "closures": 198,
+            "copies_found": 18,
+            "defined_comparisons": 109,
+            "detected": 27,
+            "doubles": 0,
+            "forks": 36,
+            "labels": 83,
+            "lengths": true,
+            "mask49": true,
+            "max_count": 30,
+            "merged": 18,
+            "non_identity": 27,
+            "noncommuting": 79,
+            "pearson": 294.4537487828627,
+            "raw_closures": 1957
+          },
+          "nonzero_phase_visits": 0,
+          "post49_distinct_phases": [
+            0
+          ],
+          "status": "WITNESS"
+        },
+        {
+          "artifact": {
+            "bytes": 29548,
+            "path": "generated/pd1143/answers/drive_development_E_PAIR_1.json",
+            "sha256": "d37925ad073c8fc8a043bb492d9cc45fbac17e67db64a3cf66fc87992d788519"
+          },
+          "case": 1,
+          "checks": {
+            "all83": true,
+            "closures": true,
+            "copies": true,
+            "detected": true,
+            "flat": false,
+            "forks": true,
+            "lengths": true,
+            "mask49": true,
+            "merged": true,
+            "no_doubles": true,
+            "non_identity": true,
+            "noncommuting": false
+          },
+          "metrics": {
+            "closures": 198,
+            "copies_found": 18,
+            "defined_comparisons": 47,
+            "detected": 21,
+            "doubles": 0,
+            "forks": 36,
+            "labels": 83,
+            "lengths": true,
+            "mask49": true,
+            "max_count": 34,
+            "merged": 18,
+            "non_identity": 21,
+            "noncommuting": 44,
+            "pearson": 264.8743914313535,
+            "raw_closures": 441
+          },
+          "nonzero_phase_visits": 0,
+          "post49_distinct_phases": [
+            0
+          ],
+          "status": "WITNESS"
+        }
+      ],
+      "countgate": true,
+      "id": "E_PAIR",
+      "kill": [
+        "flat",
+        "noncommuting"
+      ],
+      "source": "E",
+      "verdict": "1054_SOURCE_CONTRACT_REJECT"
     }
   ]
 }
