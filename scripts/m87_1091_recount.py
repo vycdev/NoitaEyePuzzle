@@ -88,6 +88,11 @@ def recount():
    ct=read(ROOT/row['plant']['path'])['ciphertext'];ans=read(ROOT/row['answer']['path']);m=read(ROOT/next(c for c in read(outs)['calls'] if c['kind']=='plant' and c['i']==row['i'])['call']['input']['path'])['recipe'];T=physical(m,ct);truthchars+=replay_witness(m,ct,dict(text=ans['plaintext'],naming=ans['naming']),T)
    pc=next(c for c in read(outs)['calls'] if c['kind']=='plant' and c['i']==row['i']);obj=read(ROOT/pc['call']['output']['path']);selection=read(ROOT/pc['selection']['path'])['selected'];expect=min(obj['witnesses'],key=lambda w:(w['text'],w['naming'])) if obj['status']=='COMPLETE' and obj['witnesses'] else None;assert selection==expect
    correct=sum(a==b for x,y in zip(ans['plaintext'],selection['text']) for a,b in zip(x,y)) if selection else 0;assert correct==grade['correct']
+   true_present=tuple(map(tuple,ans['plaintext'])) in {tuple(map(tuple,w['text'])) for w in obj['witnesses']}
+   nc=next(c for c in read(outs)['calls'] if c['kind']=='null' and c['i']==row['i']);no=read(ROOT/nc['call']['output']['path']);silent=no['status']=='COMPLETE' and not no['witnesses'];assert bool(silent)==grade['null_silent']
+   certified=obj['status']=='COMPLETE' and true_present and selection is not None
+   success=certified and correct>=1007 and (len(obj['witnesses'])!=1 or correct==1027) and row['facts_pass']
+   assert bool(success)==grade['success'] and bool(certified)==grade['residuals_certified']
    if selection:
     replay_witness(m,ct,selection,T);rs=[dict(body=b,offset=t,truth=a,selected=z) for b,(x,y) in enumerate(zip(ans['plaintext'],selection['text'])) for t,(a,z) in enumerate(zip(x,y)) if a!=z]
     if grade['residuals_certified']:assert rs==grade['residuals'];residuals+=len(rs)
