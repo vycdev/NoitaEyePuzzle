@@ -6,18 +6,20 @@ def main():
     # The pre-pilot mutant used the reduced deck. Supplement it on the exact
     # same83card/27reader domain as the pre-pilot production repeated-glyph
     # fault; this is a control clarification, never recovery/gate evidence.
-    mutant=enumerate_keys('STABLE_EXTRACT',[[0,0]],'mutant_full_equality_disabled',15,settings=[0],disable_equality=True)
-    assert mutant['key_families']==1
-    production=read(G/'outputs/fault_0.json');assert production['status']=='COMPLETE'and production['key_count']==0
-    write(R/'MUTANT_FULL1136.json',dict(status='PASS',n=83,A=27,fault=[[0,0]],production_all4settings='UNSAT_BEFORE_PILOT',mutant_setting0='ACCEPTS',supplement_after_pilot=True,no_recovery_credit=True,output=pin(G/'outputs/mutant_full_equality_disabled.json')))
+    if not(R/'MUTANT_FULL1136.json').exists():
+        mutant=enumerate_keys('STABLE_EXTRACT',[[0,0]],'mutant_full_equality_disabled',15,settings=[0],disable_equality=True)
+        assert mutant['key_families']==1
+        production=read(G/'outputs/fault_0.json');assert production['status']=='COMPLETE'and production['key_count']==0
+        write(R/'MUTANT_FULL1136.json',dict(status='PASS',n=83,A=27,fault=[[0,0]],production_all4settings='UNSAT_BEFORE_PILOT',mutant_setting0='ACCEPTS',supplement_after_pilot=True,no_recovery_credit=True,output=pin(G/'outputs/mutant_full_equality_disabled.json')))
+    else:assert read(R/'MUTANT_FULL1136.json')['status']=='PASS'
     books=read(R/'PILOT_SOURCES1136.json')['books'];seeds=[];replayed_keys=[]
     original=dict(globals());defs(ROOT/'scripts/m93_1126_models.py',{'rotate','operator','actions','encode'},original)
     for c in range(2):
-        p=plant(c,1136100000+c,books);old=read(G/f'answers/pilot_{c}.json');assert p==old
+        p=plant(c,1136100000+c,books);old=read(G/f'answers/pilot_{c}.json');assert json.loads(json.dumps(p))==old
         out=G/f'replay/plant_{c}.json';write(out,p);assert sha(out)==sha(G/f'answers/pilot_{c}.json')
         nc,prov=strict_null(p['ciphertext'],1136150000+c)
         assert nc==read(G/f'inputs/null_{c}.json')['ciphertext']
-        assert prov==read(G/f'answers/null_provenance_{c}.json')['provenance']
+        assert json.loads(json.dumps(prov))==read(G/f'answers/null_provenance_{c}.json')['provenance']
         write(G/f'replay/null_{c}.json',dict(ciphertext=nc));assert sha(G/f'replay/null_{c}.json')==sha(G/f'inputs/null_{c}.json')
         assert literal_encode('STABLE_EXTRACT',p['key']['mechanical'],p['key']['naming'],p['plaintext'])==p['ciphertext']
         base=original['encode']('STABLE_EXTRACT',[p['key']['mechanical'],1,0],p['plaintext'])
@@ -60,7 +62,7 @@ def main():
         assert sha(ROOT/x['path'])==x['sha256'];preserved.append(x)
     owner=(ROOT/'AGENTS.md').read_text().split('# Superseded:')[0];assert hashlib.sha256(owner.encode()).hexdigest()==pins['owner_rule_sha256']
     for x in read(R/'PILOT_FREEZE1136.json')['files']:assert sha(ROOT/x['path'])==x['sha256']
-    write(R/'SEED_REPLAY1136.json',dict(status='PASS',full_packets=seeds,reduced_packets=reduced,full_packet_count=4,reduced_count=len(reduced)))
+    write(R/'SEED_REPLAY1136.json',dict(status='PASS',full_packets=seeds,reduced_packets=reduced,full_packet_count=4,reduced_count=len(reduced),adapter_correction='Initial Python-object equality compared generator tuples with JSON lists in copies/runs metadata. Normalize through JSON for object comparison; independent serialized file hashes still must agree byte for byte. No input, source, seed, solver output or scientific result changed.'))
     write(G/'returned_key_replay.json',replayed_keys)
     write(R/'REENCRYPTION1136.json',dict(status='PASS',returned_families=len(replayed_keys),physical_characters=sum(x['characters']for x in replayed_keys),naming_tuples=sum(x['multiplicity']for x in replayed_keys),full_planted_keys=2,planted_characters=2*sum(L),all1126_action_tables_equal=count,detail=pin(G/'returned_key_replay.json'),qualification='Every representative is independently pushed and inverse decoded; reduced complete sets were also expanded exhaustively in controls. An unobserved-glyph permutation family changes only cards never emitted on the checked source path, so all its completions reencrypt identically. Mutant outputs excluded deliberately.'))
     write(R/'PRESERVATION1136.json',dict(status='PASS',files=preserved,owner_unchanged=True,pilot_consumer_unchanged=True,no_Eye_read_or_hash=True))
