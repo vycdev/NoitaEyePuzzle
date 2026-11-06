@@ -1,0 +1,112 @@
+{
+  "blinding": "Procedural one-executor separation only: inputseal pushed before standalone ciphertext-only calls; outputseal pushed before evaluator opens answers. No OS secrecy or independent-human claim.",
+  "books": [
+    {
+      "book": 74413,
+      "characters": 132386,
+      "normalized": "generated/rg1146/books/A27_74413.txt",
+      "normalized_sha256": "e9885c9dba8f8d8e67ad830704358ccd6f187907c4ea0f029091fa6f72a26915",
+      "raw": "generated/rg1146/books/PG74413.txt",
+      "raw_sha256": "04b4c8c5353acea6720de91b541714f71454a96bbbb2bfe7892cf6d09c2cd928",
+      "title": "Cape Cod is a number of things",
+      "url": "https://www.gutenberg.org/ebooks/74413.txt.utf-8"
+    },
+    {
+      "book": 74416,
+      "characters": 57272,
+      "normalized": "generated/rg1146/books/A27_74416.txt",
+      "normalized_sha256": "6057db00391307a72a3a65e0ddbc2ddd06118d299de36abdcc9df1df559921f5",
+      "raw": "generated/rg1146/books/PG74416.txt",
+      "raw_sha256": "4cd836b3a340877ebe41d3058471bdb7a37a2ecd66ceba854c307cefaee4cba8",
+      "title": "Proteus",
+      "url": "https://www.gutenberg.org/ebooks/74416.txt.utf-8"
+    }
+  ],
+  "budget": {
+    "seconds_per_call": 10,
+    "worker_threads": 1
+  },
+  "designs": [
+    "DENSITY_QUAD",
+    "DENSITY_CARRY",
+    "DENSITY_MIRROR",
+    "SUTURE_CUBE",
+    "SUTURE_EUCLID",
+    "SUTURE_FOLD",
+    "NODE_BEAT",
+    "NODE_CHIRP",
+    "NODE_RETURN",
+    "XYLEM_BRANCH",
+    "XYLEM_INTERLEAVE",
+    "XYLEM_RECOVER",
+    "EXINE_DIVISOR",
+    "EXINE_LACUNA",
+    "EXINE_APERTURE",
+    "EXINE_RETURN",
+    "CHAIN_DENSITY_QUAD"
+  ],
+  "framing": {
+    "c0": "dropped",
+    "clock": "local0",
+    "lengths": [
+      98,
+      102,
+      117,
+      101,
+      136,
+      123,
+      118,
+      119,
+      113
+    ],
+    "order": "E1 W1 E2 W2 E3 W3 E4 W4 E5"
+  },
+  "gate": "At least3/4 with>=98% correct, every residual certified ciphertext-equivalent by literal legal-key re-encryption of both outputs; unique plaintext requires exact. All4 strict nullsUNSAT (stronger than no readable null).",
+  "gate_null_seeds": [
+    1146450000,
+    1146450001,
+    1146450002,
+    1146450003
+  ],
+  "gate_seeds": [
+    1146400000,
+    1146400001,
+    1146400002,
+    1146400003
+  ],
+  "historical_comparison": "Fresh source books and seeds, no reuse or regrading of historical gates. Source/code read limitation in SPEC_GAPS remains.",
+  "owner_rule_sha256": "3057ecfdfd2ef54a85611f1ff2595ef0d7c22d7540e40ec2be8d1c5d196d7984",
+  "pilot_null_seeds": "1146150000+100*catalogueindex+case(0,1)",
+  "pilot_seeds": "1146100000+100*catalogueindex+case(0,1)",
+  "power": "Both plants>=98% plus exact two-way re-encryption and both strict nullsUNSAT ->FULL_POWERED. Both plantsSAT and both nullsUNSAT ->EXCLUSION_POWERED. Else WALL. No WALL gate.",
+  "runtime": [
+    {
+      "path": "scripts/rg1146_model.py",
+      "sha256": "9d3dda29810de3f77019c473c890f19607b86b37dcfb02d30fb1bb7760658499"
+    },
+    {
+      "path": "scripts/rg1146_sat.py",
+      "sha256": "e89cdbb9a2fc02d4e7700ed4e002f053354aa6743e31f6a5040ba8e6ab66e0d6"
+    },
+    {
+      "path": "scripts/rg1146_source.py",
+      "sha256": "bae3ceecc17b89731c47af7a029f41e66eb1865224d2bf74e76a17a939b33372"
+    },
+    {
+      "path": "scripts/rg1146_nulls.py",
+      "sha256": "5667ca9bbdffb4f6ce8ec0bbe84837b21bdacf10d6785153b86bd0b80834a79a"
+    },
+    {
+      "path": "scripts/rg1146_detect.cpp",
+      "sha256": "b9540fc440bc512ccf82d5f41fe71559791f5718f72f2f228d22736e76b0cf1a"
+    },
+    {
+      "path": "scripts/rg1146_campaign.py",
+      "sha256": "fd79d9fdd4290d06f3d4bcb8ee55a0a05b99d2fa8bb84107e9ed249a8e8ae23b"
+    }
+  ],
+  "solver": "One-hot forward-emission Boolean SAT with Glucose4; lexicographically least full wheel vector; no language or source constraints.",
+  "source": "rg1146_source.source, one book/key draw, union-consistent verbatim windows, exact fork/copy/mask and reset no-double conditioning only. No recovery redraw.",
+  "stage": "pilot",
+  "status": "FROZEN_BEFORE_CASE_GENERATION"
+}
