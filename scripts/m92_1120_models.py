@@ -88,7 +88,7 @@ def structural(ct):
  return dict(lengths=list(map(len,ct))==L,forks=sum(lcp(ct[i],ct[j])==k for i,j,k in TREE),mask49=[a==b for a,b in zip(ct[0][:49],ct[1][:49])]==MASK,doubles=sum(a==b for row in ct for a,b in zip(row,row[1:])),labels=len(freq),pearson=sum((freq[i]-total/83)**2/(total/83) for i in range(83)))
 
 # Step1120 codebooks are fixed before synthetic draws and core calls.
-NEW_MODELS=['ODD_RANK','SQUARE_RANK','TRIANGLE_RANK','GOLDEN_RANK','BITRANK_H0','BITRANK_H1']
+NEW_MODELS=['ODD_RANK','SQUARE_RANK','TRIANGLE_RANK','GOLDEN_RANK','BITRANK_H0','BITRANK_H1','SYMMETRIC_RANK','RECIPROCAL_RANK','FIBONACCI_RANK']
 @lru_cache(None)
 def steps(model,n=83,A=27):
  if model not in NEW_MODELS:return inherited_steps(model,n,A)
@@ -96,6 +96,9 @@ def steps(model,n=83,A=27):
  if model=='ODD_RANK':values=list(range(1,2*A,2))
  elif model=='SQUARE_RANK':values=[(a*a)%n for a in range(1,n)]
  elif model=='TRIANGLE_RANK':values=[(a*(a+1)//2)%n for a in range(1,n)]
+ elif model=='SYMMETRIC_RANK':values=[x for a in range(1,14) for x in [a,n-a]]+[14]
+ elif model=='RECIPROCAL_RANK':values=[pow(a,-1,n) for a in range(1,n)]
+ elif model=='FIBONACCI_RANK':values=[1]+sorted(range(2,n),key=lambda d:((d*d+34*d)%n,d))
  elif model=='GOLDEN_RANK':values=[1]+sorted(range(2,n),key=lambda d:((51*d)%n,d))
  else:values=[1]+sorted(range(2,n),key=lambda d:(d^(d>>1),d))
  out=[]
