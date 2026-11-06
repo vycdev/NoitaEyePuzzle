@@ -1,0 +1,18 @@
+{
+  "correction": "Rebind only make_null from init_metrics return namespace; reuse the already sealed cached933packet; no second raw read.",
+  "failure": "NameError: make_null was rebound in stage2 module but not copied into already-imported stage3 globals. Error preceded every null or family call.",
+  "family_calls_before_failure": 0,
+  "null_calls_before_failure": 0,
+  "original": {
+    "bytes": 3930,
+    "path": "scripts/m90_1108_stage3.py",
+    "sha256": "454f8f14642b3042e148d0cb9a414357837aafb848fefd4c59f5dbbe549088a3"
+  },
+  "raw_reads_so_far": 1,
+  "resume": {
+    "bytes": 1612,
+    "path": "scripts/m90_1108_resume.py",
+    "sha256": "08ddbfba991ccfdbe25a33bcd4e2dba3b30a72536fe012ce0eb8aad2c6ad7419"
+  },
+  "rules_seeds_members_checker_unchanged": true
+}
