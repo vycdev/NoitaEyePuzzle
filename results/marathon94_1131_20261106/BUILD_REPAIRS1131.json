@@ -9,6 +9,12 @@
       "cause": "Pre-control inspection: round2 hidden-sheet model missing from generic decoder graph branch",
       "change": "Include LIFT_TC166 in graph inverse branch; no admission outputs altered; fixed before any consumer control.",
       "stage": 2
+    },
+    {
+      "cause": "Harness compared in-memory tuple fields to their persisted JSON lists",
+      "change": "Normalize provenance through JSON before comparison; no model, input or scientific output change",
+      "evidence": "Both plaintext/ciphertext pairs and JSON-normalized provenance are identical in both cases",
+      "stage": "admission_requalification"
     }
   ]
 }
