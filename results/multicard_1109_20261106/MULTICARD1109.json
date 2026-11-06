@@ -1,0 +1,56 @@
+{
+  "controls": {
+    "bytes": 92736,
+    "path": "results/multicard_1109_20261106/CONTROLS1109.json",
+    "sha256": "be15d2d4d54ed50003ca32ddb2ed953f52612964401805be8dd3262eb48a2994"
+  },
+  "implementation": [
+    {
+      "bytes": 6233,
+      "path": "scripts/mc1109_native.cpp",
+      "sha256": "ab32d688ae8f8e80905998459568bea0175372f290902d643947eb6fba9016d2"
+    },
+    {
+      "bytes": 5161,
+      "path": "scripts/mc1109_tuple.inc",
+      "sha256": "ae8e936ca63b47a8d4bf6550352c0e7b5954b68cc296847fc7e3ed32badc678a"
+    },
+    {
+      "bytes": 1941,
+      "path": "scripts/mc1109_checker.py",
+      "sha256": "18ad774aeebcf460901ab9d75d0ff2ed20e177f94375cfd344467bed8cb946d5"
+    },
+    {
+      "bytes": 5379,
+      "path": "scripts/mc1109_models.py",
+      "sha256": "6924eef84e1e9a59dde1df8ebf9370abae1ac63d69caaa0f618ae1dfd34a9ebe"
+    },
+    {
+      "bytes": 7862,
+      "path": "scripts/mc1109_stage1.py",
+      "sha256": "fc5bc9e2377d173776ff46cc1b9d02c347139b13f7e5bb688af01306a7549be4"
+    }
+  ],
+  "members": {
+    "bytes": 299067,
+    "path": "results/multicard_1109_20261106/MEMBERS1109.json",
+    "sha256": "6b67a6a136690062d779d179e9add39be89dedef4272993ad47fe6e52f990a33"
+  },
+  "model_freeze": {
+    "bytes": 1637,
+    "path": "results/multicard_1109_20261106/MODEL_FREEZE1109.json",
+    "sha256": "e929aa3cf51393a5809fcf34cd06de4f9f5d037d450c4af45278f60cf7fe8247"
+  },
+  "native": {
+    "bytes": 76864,
+    "path": "generated/mc1109/multicard.dylib",
+    "sha256": "cb0870ae87bf679f783d3e2b74c58a112d9a2fa6bb7cd42b0c7a5b5dbb98a915"
+  },
+  "orders": [
+    2,
+    3
+  ],
+  "soundness": "Every exact common-word tuple relation retained; only unsupported naming edges deleted; tierB and exact matching alternate. OPEN remains a necessary relaxation.",
+  "status": "QUALIFIED_NECESSARY_REFINEMENT",
+  "window": 136
+}

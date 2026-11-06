@@ -1,12 +1,19 @@
 // Exact tuple relations under common action words; packet-level GAC is necessary.
 struct Relation {
- int n,k,full=0,present=0; vector<Bits> rows;
+ int n,k,full=0,present=0,factored=0; Bits marg[5][3]{}; vector<Bits> rows;
  Relation(int nn=0,int kk=2):n(nn),k(kk),rows(kk==2?nn:nn*nn,0){}
  int pattern(int x,int y,int z=-1) const {if(k==2)return x==y?0:1;if(x==y)return y==z?0:1;if(x==z)return 2;if(y==z)return 3;return 4;}
  void add(int x,int y,int z=-1){if(k==2)rows[x]|=Bits(1)<<y;else rows[x*n+y]|=Bits(1)<<z;}
  bool has(int x,int y,int z=-1) const{return k==2?bool(rows[x]&(Bits(1)<<y)):bool(rows[x*n+y]&(Bits(1)<<z));}
- void flags(){long long count[5]={},need[5]={};for(int x=0;x<n;x++)for(int y=0;y<n;y++){if(k==2){int p=pattern(x,y);need[p]++;if(has(x,y))count[p]++;}else for(int z=0;z<n;z++){int p=pattern(x,y,z);need[p]++;if(has(x,y,z))count[p]++;}}
- full=present=0;for(int p=0;p<(k==2?2:5);p++){if(count[p])present|=1<<p;if(count[p]==need[p]&&need[p])full|=1<<p;}}
+ void flags(){long long count[5]={};for(int p=0;p<5;p++)for(int j=0;j<3;j++)marg[p][j]=0;
+ for(int x=0;x<n;x++)for(int y=0;y<n;y++){if(k==2){int p=pattern(x,y);if(has(x,y)){count[p]++;marg[p][0]|=Bits(1)<<x;marg[p][1]|=Bits(1)<<y;}}else{Bits zs=rows[x*n+y];while(zs){int z=first(zs);zs&=zs-1;int p=pattern(x,y,z);count[p]++;marg[p][0]|=Bits(1)<<x;marg[p][1]|=Bits(1)<<y;marg[p][2]|=Bits(1)<<z;}}}
+ full=present=factored=0;for(int p=0;p<(k==2?2:5);p++){
+ long long a=pop(marg[p][0]),b=pop(marg[p][1]),c=pop(marg[p][2]);long long ab=pop(marg[p][0]&marg[p][1]),ac=pop(marg[p][0]&marg[p][2]),bc=pop(marg[p][1]&marg[p][2]),abc=pop(marg[p][0]&marg[p][1]&marg[p][2]);
+ long long need=k==2?(p==0?n:1LL*n*(n-1)):(p==0?n:p<4?1LL*n*(n-1):1LL*n*(n-1)*(n-2));
+ long long product=k==2?(p==0?ab:a*b-ab):(p==0?abc:p==1?ab*c-abc:p==2?ac*b-abc:p==3?bc*a-abc:a*b*c-ab*c-ac*b-bc*a+2*abc);
+ if(count[p])present|=1<<p;if(count[p]==need&&need)full|=1<<p;if(count[p]==product)factored|=1<<p;
+ }}
+
  bool saturated()const{return full==present;}
  Relation advance(const Model&m)const{Relation q(n,k);for(int p=0;p<2;p++)for(int x=0;x<n;x++)for(int y=0;y<(k==2?1:n);y++){
  Bits b=rows[k==2?x:x*n+y];int xx=m.U[p][x],yy=m.U[p][y];while(b){int z=first(b);b&=b-1;if(k==2)q.add(xx,m.U[p][z]);else q.add(xx,yy,m.U[p][z]);}}
@@ -45,6 +52,8 @@ static bool tuple_propagate(const Multi&mc,const vector<vector<int>>&packet,vect
  if(r.full&(1<<pat))continue;calls++;
  auto die=[&](){res.tier=5;res.g=g;res.b=b;res.t=t;return false;};
  if(!(r.present&(1<<pat)))return die();
+ int gs[]={g,h,j};for(int u=0;u<c.k;u++){Bits keep=names[gs[u]]&r.marg[pat][u];if(!keep)return die();if(keep!=names[gs[u]]){names[gs[u]]=keep;changed=true;}}
+ if(r.factored&(1<<pat))continue;
  Bits d0=names[g],d1=names[h],d2=j<0?0:names[j],s0=0,s1=0,s2=0;
  Bits bx=d0;while(bx){int x=first(bx);bx&=bx-1;
  if(c.k==2){Bits ys=r.rows[x]&d1;ys&=g==h?(Bits(1)<<x):~(Bits(1)<<x);if(ys){s0|=Bits(1)<<x;s1|=ys;}}
