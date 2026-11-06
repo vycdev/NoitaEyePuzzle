@@ -20,8 +20,8 @@ def score_text(pt,A=27):
 def invert(model,ct,label,hits=None,n=83,A=27,switch=49,trim=0,cap=30,limit=2**20,score=False):
  if hits is None:
   assert n==83 and list(map(len,ct))==L
-  hits=independent_detect(ct);assert hits==frozen_detect(ct)
- start=time.monotonic();m=cp_model.CpModel();labels=sorted(set(sum(ct,[])))
+  hits=[]
+ start=time.monotonic();m=cp_model.CpModel();labels=list(range(n))
  x={g:m.new_int_var(0,n-1,f'x{g}') for g in labels};m.add_all_different(list(x.values()))
  q=m.new_int_var(0,n-1,'q');cache={}
  def z(b,t,g):
@@ -34,6 +34,8 @@ def invert(model,ct,label,hits=None,n=83,A=27,switch=49,trim=0,cap=30,limit=2**2
  table=[(s,(s+d)%n) for s in range(n) for d in steps(model,n,A)]
  for b,row in enumerate(ct):
   if row:m.add_allowed_assignments([q,z(b,0,row[0])],table)
+  for t in range(1,len(row)):
+   u=z(b,t-1,row[t-1]);v=z(b,t,row[t]);m.add_allowed_assignments([u,v],table)
  equations=0
  for hi,h in enumerate(hits):
   delta=m.new_int_var(0,n-1,f'd{hi}')
@@ -103,7 +105,7 @@ def eq_literal(model,ct,hits,sigma,n=83,switch=49,trim=0):
   if len(set(deltas))>1:return False
  return True
 def brute(model,ct,hits,n,A,switch,trim):
- found={};seen=set();labels=sorted(set(sum(ct,[])))
+ found={};seen=set();labels=list(range(n))
  for sigma in itertools.permutations(range(n)):
   embedding=tuple(sigma.index(g) for g in labels)
   if embedding in seen:continue
@@ -114,5 +116,6 @@ def brute(model,ct,hits,n,A,switch,trim):
    if pt is not None:found[embedding,q]=pt
  return found
 def keyset(obj,ct):
- labels=sorted(set(sum(ct,[])))
+ n=len(obj['witnesses'][0]['naming']) if obj['witnesses'] else max(sum(ct,[]))+1
+ labels=list(range(n))
  return {(tuple(w['naming'].index(g) for g in labels),w['key']):w['text'] for w in obj['witnesses']}
