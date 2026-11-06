@@ -28,7 +28,9 @@ def readout(name):
  if order:
   ns=dict(globals(),ALPH=ABC,_MODEL=None);defs(ROOT/'scripts/ec1075_readability.py',{'model','features'},ns)
   for bid in [11,84]:
-   src=ROOT/f'generated/ec1075/books/A27_{bid}.txt';assert src.exists(),'A27report source unavailable';(G/f'books/A27_{bid}.txt').write_bytes(src.read_bytes())
+   src=ROOT/f'generated/ec1075/books/A27_{bid}.txt'
+   if not src.exists():src=ROOT/f'generated/fs1076/books/TRAIN{bid}.txt'
+   assert src.exists(),'A27report source unavailable';(G/f'books/A27_{bid}.txt').write_bytes(src.read_bytes())
   for i in order[:5]:
    w=obj['witnesses'][i];replay_witness(m,ct,w,T);texts=[''.join(ABC[a] for a in row) for row in w['text']];card=ns['features'](w['text']);cards.append(dict(plaintext=texts,naming=w['naming'],score=next(r['score'] for r in read(ROOT/sel['ranks']['path']) if r['index']==i),A27_v3=card,exact9body_reencryption=True));print('EYE TOP',name,canon(texts),canon(card),flush=True)
  verdict='EYE_EMPTY' if obj['status']=='COMPLETE' and not obj['witnesses'] else 'EYE_CLASSES' if obj['status']=='COMPLETE' else 'UNRESOLVED'

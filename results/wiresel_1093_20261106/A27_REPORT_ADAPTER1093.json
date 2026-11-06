@@ -1,0 +1,28 @@
+{
+  "A27_v3_report_only": true,
+  "before_any_eye_access": true,
+  "new_wrapper": {
+    "bytes": 5999,
+    "path": "scripts/ws1093_eye.py",
+    "sha256": "0983dd2031b8d27875108d2b212f831f7bf4d4c2db2905751afd2a20ea549678"
+  },
+  "old_wrapper": {
+    "bytes": 5923,
+    "path": "scripts/ws1093_eye.py",
+    "sha256": "9ef88f2d1665a7d4bc42555c8ba74422381042e7bf3f9263a6aab7330714a75c"
+  },
+  "patch": "diff --git a/scripts/ws1093_eye.py b/scripts/ws1093_eye.py\nindex bfc7dbdca..d124f12b3 100644\n--- a/scripts/ws1093_eye.py\n+++ b/scripts/ws1093_eye.py\n@@ -28,7 +28,9 @@ def readout(name):\n  if order:\n   ns=dict(globals(),ALPH=ABC,_MODEL=None);defs(ROOT/'scripts/ec1075_readability.py',{'model','features'},ns)\n   for bid in [11,84]:\n-   src=ROOT/f'generated/ec1075/books/A27_{bid}.txt';assert src.exists(),'A27report source unavailable';(G/f'books/A27_{bid}.txt').write_bytes(src.read_bytes())\n+   src=ROOT/f'generated/ec1075/books/A27_{bid}.txt'\n+   if not src.exists():src=ROOT/f'generated/fs1076/books/TRAIN{bid}.txt'\n+   assert src.exists(),'A27report source unavailable';(G/f'books/A27_{bid}.txt').write_bytes(src.read_bytes())\n   for i in order[:5]:\n    w=obj['witnesses'][i];replay_witness(m,ct,w,T);texts=[''.join(ABC[a] for a in row) for row in w['text']];card=ns['features'](w['text']);cards.append(dict(plaintext=texts,naming=w['naming'],score=next(r['score'] for r in read(ROOT/sel['ranks']['path']) if r['index']==i),A27_v3=card,exact9body_reencryption=True));print('EYE TOP',name,canon(texts),canon(card),flush=True)\n  verdict='EYE_EMPTY' if obj['status']=='COMPLETE' and not obj['witnesses'] else 'EYE_CLASSES' if obj['status']=='COMPLETE' else 'UNRESOLVED'\n",
+  "reason": "Original1075cache absent; identical declared public PG11/84 inputs available in1076cache. Add fallback path exactly as1091reportadapter; unchanged equations, threshold, selector, census, budget and gate. No Eye class has been opened.",
+  "source_pins": [
+    {
+      "bytes": 135508,
+      "path": "generated/fs1076/books/TRAIN11.txt",
+      "sha256": "c7172a25460df6168670a3ac6c778482feb23546fabf24d05ba9d19dbb9256c8"
+    },
+    {
+      "bytes": 407719,
+      "path": "generated/fs1076/books/TRAIN84.txt",
+      "sha256": "be90ec7c7437871c4440f4a40f56e89665876053089719d049c35dfa8637779f"
+    }
+  ]
+}
