@@ -1,7 +1,0 @@
-The reformulated puzzle solver closed seven of eight formerly capped origin cubes and recovered one supplied whole text with the original affine-deck prior, but recovered no unknown text in the passage-only or two-times-opening screens. The independent M69collector passes eleven synthetic fixtures and is ready for use only after the named job terminates; no long-job draft or Eye run was made.
-
-|Task ID / reference|Tier|Hypothesis or tool|Result and scope|Receipts / next|
-|---|---|---|---|---|
-|JP1088_COLLECT / JOBQUEUE1082|1|Independent terminal-only M69 collector|READY; 11/11 synthetic fixtures, exact partial two-half remainder, seals/key-chunk recovery; actual running tree untouched|COLLECT1088_READY; collect only after named terminal status|
-|JP1088_TRANSPORT / new1623 / new1596|1|Entering-state output-relabelling constraints, bijective graph folding, exact side-matching and joint bank-rank propagation|PARTIAL K/KL: 7/8 old UNKNOWN cubes close; only 1/2 true affine cases recovered, 33.537 s for 1,027 supplied characters. Free and affine P2/P0 recover 0/2 each; no draft/price/gate/Eye credit|JOINT_PASSAGE_20261106; RECOUNT1088; next frozen bank-first branching on fresh synthetics|
-|JP1088_SOFT_FAULT / new1596|1|A fresh reserved PG58001 plant plus one explicitly soft false passage|Ranking-only isolation holds; full-text unrestricted recovery caps. This does not classify false actual Eye copies or validate CORES_WEAK windows|FRESH1088; SOURCE_USE1088; no new source-copy claim|
