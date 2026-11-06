@@ -1,0 +1,189 @@
+{
+  "faults": [
+    {
+      "caught": true,
+      "ciphertext": [
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "correct_all_key_text_set_size": 75,
+      "descriptor": {
+        "A": 2,
+        "P": 1,
+        "bank_recipe": 0,
+        "host": "DENSITY_QUAD",
+        "mode": 0,
+        "n": 5,
+        "period": 1,
+        "switch": 2
+      },
+      "host": "DENSITY_QUAD",
+      "mislabelled_rule": "CT_LAST",
+      "opposite_exhaustive_memberships": 0,
+      "opposite_symbolic": "unsat",
+      "true_rule": "RESET",
+      "witness": {
+        "key": [
+          0
+        ],
+        "plaintext": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            0
+          ]
+        ]
+      },
+      "wrong_all_key_text_set_size": 75
+    },
+    {
+      "caught": true,
+      "ciphertext": [
+        [
+          0,
+          2
+        ],
+        [
+          2,
+          4
+        ]
+      ],
+      "correct_all_key_text_set_size": 75,
+      "descriptor": {
+        "A": 2,
+        "P": 1,
+        "bank_recipe": 0,
+        "host": "DENSITY_QUAD",
+        "mode": 0,
+        "n": 5,
+        "period": 1,
+        "switch": 2
+      },
+      "host": "DENSITY_QUAD",
+      "mislabelled_rule": "RESET",
+      "opposite_exhaustive_memberships": 0,
+      "opposite_symbolic": "unsat",
+      "true_rule": "CT_LAST",
+      "witness": {
+        "key": [
+          0
+        ],
+        "plaintext": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      },
+      "wrong_all_key_text_set_size": 75
+    },
+    {
+      "caught": true,
+      "ciphertext": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "correct_all_key_text_set_size": 220,
+      "descriptor": {
+        "A": 2,
+        "P": 1,
+        "bank_recipe": 0,
+        "host": "READER_EXCHANGE_K0",
+        "mode": 0,
+        "n": 5,
+        "period": 1,
+        "switch": 2
+      },
+      "host": "READER_EXCHANGE_K0",
+      "mislabelled_rule": "CT_LAST",
+      "opposite_exhaustive_memberships": 0,
+      "opposite_symbolic": "unsat",
+      "true_rule": "RESET",
+      "witness": {
+        "key": [
+          1,
+          4
+        ],
+        "plaintext": [
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            0
+          ]
+        ]
+      },
+      "wrong_all_key_text_set_size": 220
+    },
+    {
+      "caught": true,
+      "ciphertext": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "correct_all_key_text_set_size": 220,
+      "descriptor": {
+        "A": 2,
+        "P": 1,
+        "bank_recipe": 0,
+        "host": "READER_EXCHANGE_K0",
+        "mode": 0,
+        "n": 5,
+        "period": 1,
+        "switch": 2
+      },
+      "host": "READER_EXCHANGE_K0",
+      "mislabelled_rule": "RESET",
+      "opposite_exhaustive_memberships": 0,
+      "opposite_symbolic": "unsat",
+      "true_rule": "CT_LAST",
+      "witness": {
+        "key": [
+          2,
+          0
+        ],
+        "plaintext": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            0
+          ]
+        ]
+      },
+      "wrong_all_key_text_set_size": 220
+    }
+  ],
+  "proved_faults": 4,
+  "scope": "A reset packet mislabelled chained and the reverse for each host. Complete opposite key/source set is empty, stronger than merely rejecting the supplied key.",
+  "status": "PASS"
+}

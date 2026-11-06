@@ -1,0 +1,788 @@
+{
+  "counts": {
+    "COMPATIBLE": 23,
+    "DEGENERATE_TO_RESET": 3,
+    "REFUTED_BY_OPENINGS": 4,
+    "RESET_CONTROL": 2
+  },
+  "rows": [
+    {
+      "host": "DENSITY_QUAD",
+      "literal_verified_cells": 1027,
+      "reason": "Pinned reset host, independently replayed; not counted as a new carry pair.",
+      "source": "control",
+      "status": "RESET_CONTROL",
+      "variant": "RESET",
+      "witness": {
+        "bytes": 31173,
+        "path": "generated/ck1144/controls/witness_DENSITY_QUAD_RESET.json",
+        "sha256": "2319fefafd59883e91f0d2d9d5d76a1ea8f15106251ba27742891cbad5813015"
+      }
+    },
+    {
+      "host": "DENSITY_QUAD",
+      "literal_verified_cells": 1027,
+      "reason": "The paid dial vector is read-only: every final vector equals the common initial key. Carrying or installing it, including at49 or at triple boundaries, leaves every output identical to the already tested DENSITY_QUAD reset host. Local clocks reset by definition; no cursor is carried in this variant.",
+      "reset_alias": "DENSITY_QUAD",
+      "source": "final state",
+      "status": "DEGENERATE_TO_RESET",
+      "variant": "FINAL_STATE",
+      "witness": {
+        "bytes": 31179,
+        "path": "generated/ck1144/controls/witness_DENSITY_QUAD_FINAL_STATE.json",
+        "sha256": "710d7f47f81838dd76759e307ac879a9b0bc03608af810d5c28bbe20774e77dd"
+      }
+    },
+    {
+      "host": "DENSITY_QUAD",
+      "literal_verified_cells": 1027,
+      "reason": "An explicit complete1027cell A27 witness has all36exactforks and the49mask; the independent card-push implementation agrees. The certificate closes each body with primer residue0, a sufficient source/key condition rather than a condition inferred from ciphertext equality.",
+      "source": "ciphertext primer",
+      "status": "COMPATIBLE",
+      "variant": "CT_LAST",
+      "witness": {
+        "bytes": 32201,
+        "path": "generated/ck1144/controls/witness_DENSITY_QUAD_CT_LAST.json",
+        "sha256": "14047a5c1a766303805b07cb03e033459daeaaeaa5888a142e6f2b38f22255c1"
+      }
+    },
+    {
+      "host": "DENSITY_QUAD",
+      "literal_verified_cells": 1027,
+      "reason": "An explicit complete1027cell A27 witness has all36exactforks and the49mask; the independent card-push implementation agrees. The certificate closes each body with primer residue0, a sufficient source/key condition rather than a condition inferred from ciphertext equality.",
+      "source": "ciphertext primer",
+      "status": "COMPATIBLE",
+      "variant": "CT_TAIL4",
+      "witness": {
+        "bytes": 32194,
+        "path": "generated/ck1144/controls/witness_DENSITY_QUAD_CT_TAIL4.json",
+        "sha256": "198e894e1a4b054509d90354b78be5f4a7c121df13ba6354a5d1cdc886c1d8c5"
+      }
+    },
+    {
+      "host": "DENSITY_QUAD",
+      "literal_verified_cells": 1027,
+      "reason": "An explicit complete1027cell A27 witness has all36exactforks and the49mask; the independent card-push implementation agrees. The certificate closes each body with primer residue0, a sufficient source/key condition rather than a condition inferred from ciphertext equality.",
+      "source": "ciphertext primer",
+      "status": "COMPATIBLE",
+      "variant": "CT_SUM",
+      "witness": {
+        "bytes": 32176,
+        "path": "generated/ck1144/controls/witness_DENSITY_QUAD_CT_SUM.json",
+        "sha256": "83c2c99317f39ec59fbee9351d794e6014f0786fa372a3f1c0a98554792292e6"
+      }
+    },
+    {
+      "host": "DENSITY_QUAD",
+      "literal_verified_cells": 1027,
+      "reason": "An explicit complete1027cell A27 witness has all36exactforks and the49mask; the independent card-push implementation agrees. The common first emitted glyph is0, so all downstream first-glyph primers vanish.",
+      "source": "ciphertext primer",
+      "status": "COMPATIBLE",
+      "variant": "CT_FIRST",
+      "witness": {
+        "bytes": 31167,
+        "path": "generated/ck1144/controls/witness_DENSITY_QUAD_CT_FIRST.json",
+        "sha256": "bb760e8a3da0185e36b4fb28f6ecf9c29d36d2bb7e632ca769de6fc84202efa3"
+      }
+    },
+    {
+      "host": "DENSITY_QUAD",
+      "literal_verified_cells": 1027,
+      "reason": "An explicit complete1027cell A27 witness has all36exactforks and the49mask; the independent card-push implementation agrees. The certificate closes each body with primer residue0, a sufficient source/key condition rather than a condition inferred from ciphertext equality.",
+      "source": "plaintext primer",
+      "status": "COMPATIBLE",
+      "variant": "PT_LAST",
+      "witness": {
+        "bytes": 32163,
+        "path": "generated/ck1144/controls/witness_DENSITY_QUAD_PT_LAST.json",
+        "sha256": "d00970ccd020b804d58850501c784e0666b2cdddfe127ab5da58a6d85109a214"
+      }
+    },
+    {
+      "host": "DENSITY_QUAD",
+      "literal_verified_cells": 1027,
+      "reason": "An explicit complete1027cell A27 witness has all36exactforks and the49mask; the independent card-push implementation agrees. The certificate closes each body with primer residue0, a sufficient source/key condition rather than a condition inferred from ciphertext equality.",
+      "source": "plaintext primer",
+      "status": "COMPATIBLE",
+      "variant": "PT_TAIL4",
+      "witness": {
+        "bytes": 32169,
+        "path": "generated/ck1144/controls/witness_DENSITY_QUAD_PT_TAIL4.json",
+        "sha256": "697d2d7198371de3bde94e3b5f4d6a2a1f7a1ef80bf36eb0b8a539ea4b780e46"
+      }
+    },
+    {
+      "host": "DENSITY_QUAD",
+      "literal_verified_cells": 1027,
+      "reason": "An explicit complete1027cell A27 witness has all36exactforks and the49mask; the independent card-push implementation agrees. The certificate closes each body with primer residue0, a sufficient source/key condition rather than a condition inferred from ciphertext equality.",
+      "source": "plaintext primer",
+      "status": "COMPATIBLE",
+      "variant": "PT_SUM",
+      "witness": {
+        "bytes": 32180,
+        "path": "generated/ck1144/controls/witness_DENSITY_QUAD_PT_SUM.json",
+        "sha256": "422c0f8833a67f9ce26b951cce94f700b8b2fb1ce317921c97d880a76921d052"
+      }
+    },
+    {
+      "first_cell_certificate": {
+        "all_multiplier_intersections": [
+          {
+            "intersection": [],
+            "multiplier": 1
+          }
+        ],
+        "offsets": [
+          0,
+          15,
+          19,
+          34,
+          18,
+          53,
+          40,
+          35,
+          36
+        ]
+      },
+      "host": "DENSITY_QUAD",
+      "reason": "Even the common first glyph is impossible. Intersect all nine first-reader sets shifted by previous body length. For the dial host the common dial is a translation and cancels; for RX all82 legal multipliers are exhausted. Every intersection is empty.",
+      "source": "length cut",
+      "status": "REFUTED_BY_OPENINGS",
+      "variant": "LENGTH_CUT"
+    },
+    {
+      "host": "DENSITY_QUAD",
+      "literal_verified_cells": 1027,
+      "reason": "An explicit complete1027cell A27 witness has all36exactforks and the49mask; the independent card-push implementation agrees. Equal paid dials make phase rotations invisible in this existence witness; the whole variant is not thereby equivalent to reset.",
+      "source": "length cut",
+      "status": "COMPATIBLE",
+      "variant": "ROTATE_LENGTH",
+      "witness": {
+        "bytes": 31181,
+        "path": "generated/ck1144/controls/witness_DENSITY_QUAD_ROTATE_LENGTH.json",
+        "sha256": "dc36f17cc8010a4971a82adfa631b328381cce725d2a8c541d6dc8c468a5e252"
+      }
+    },
+    {
+      "host": "DENSITY_QUAD",
+      "literal_verified_cells": 1027,
+      "reason": "The paid dial vector is read-only: every final vector equals the common initial key. Carrying or installing it, including at49 or at triple boundaries, leaves every output identical to the already tested DENSITY_QUAD reset host. Local clocks reset by definition; no cursor is carried in this variant.",
+      "reset_alias": "DENSITY_QUAD",
+      "source": "triple carry",
+      "status": "DEGENERATE_TO_RESET",
+      "variant": "TRIPLE_FINAL",
+      "witness": {
+        "bytes": 31180,
+        "path": "generated/ck1144/controls/witness_DENSITY_QUAD_TRIPLE_FINAL.json",
+        "sha256": "ca1d694654683a6e38de600eaf2f6ac878a2ff6c703ae950e2316ef9a3113f36"
+      }
+    },
+    {
+      "host": "DENSITY_QUAD",
+      "literal_verified_cells": 1027,
+      "reason": "The paid dial vector is read-only: every final vector equals the common initial key. Carrying or installing it, including at49 or at triple boundaries, leaves every output identical to the already tested DENSITY_QUAD reset host. Local clocks reset by definition; no cursor is carried in this variant.",
+      "reset_alias": "DENSITY_QUAD",
+      "source": "delayed carry",
+      "status": "DEGENERATE_TO_RESET",
+      "variant": "DELAY49_FINAL",
+      "witness": {
+        "bytes": 31181,
+        "path": "generated/ck1144/controls/witness_DENSITY_QUAD_DELAY49_FINAL.json",
+        "sha256": "73a12e37fc95a523e267c95b24b446c023bf3e04ba8e622f62aa0146d06f575d"
+      }
+    },
+    {
+      "host": "DENSITY_QUAD",
+      "literal_verified_cells": 1027,
+      "reason": "An explicit complete1027cell A27 witness has all36exactforks and the49mask; the independent card-push implementation agrees. Carry starts after49, beyond every asserted opening fork and the full mask, so any reset opening witness extends.",
+      "source": "delayed carry",
+      "status": "COMPATIBLE",
+      "variant": "DELAY49_CT_LAST",
+      "witness": {
+        "bytes": 31138,
+        "path": "generated/ck1144/controls/witness_DENSITY_QUAD_DELAY49_CT_LAST.json",
+        "sha256": "09d48739bde795e041f1b4dcdbe648582dd0feb6a8bb28fc81cc4b87e0b3cd5a"
+      }
+    },
+    {
+      "host": "DENSITY_QUAD",
+      "literal_verified_cells": 1027,
+      "reason": "An explicit complete1027cell A27 witness has all36exactforks and the49mask; the independent card-push implementation agrees. Equal paid dials make phase rotations invisible in this existence witness; the whole variant is not thereby equivalent to reset.",
+      "source": "plaintext primer",
+      "status": "COMPATIBLE",
+      "variant": "PT_REPLAY",
+      "witness": {
+        "bytes": 31182,
+        "path": "generated/ck1144/controls/witness_DENSITY_QUAD_PT_REPLAY.json",
+        "sha256": "8cd52edc03f133e5ec0dfadec95333f29e0a4117db6896b86fee5c5c736e6047"
+      }
+    },
+    {
+      "host": "DENSITY_QUAD",
+      "literal_verified_cells": 1027,
+      "reason": "An explicit complete1027cell A27 witness has all36exactforks and the49mask; the independent card-push implementation agrees. Equal paid dials make phase rotations invisible in this existence witness; the whole variant is not thereby equivalent to reset.",
+      "source": "ciphertext primer",
+      "status": "COMPATIBLE",
+      "variant": "CT_REPLAY_ONE",
+      "witness": {
+        "bytes": 31181,
+        "path": "generated/ck1144/controls/witness_DENSITY_QUAD_CT_REPLAY_ONE.json",
+        "sha256": "00cdbdea31091f3fa9f339ba75f9342db87c13d1d6307afeb727fc685093510f"
+      }
+    },
+    {
+      "host": "READER_EXCHANGE_K0",
+      "literal_verified_cells": 1027,
+      "reason": "Pinned reset host, independently replayed; not counted as a new carry pair.",
+      "source": "control",
+      "status": "RESET_CONTROL",
+      "variant": "RESET",
+      "witness": {
+        "bytes": 38457,
+        "path": "generated/ck1144/controls/witness_READER_EXCHANGE_K0_RESET.json",
+        "sha256": "c834aa80b8ee3e045867a0c2a32910cc62d25696d8fdeb624e4cc5843e87d03c"
+      }
+    },
+    {
+      "host": "READER_EXCHANGE_K0",
+      "literal_verified_cells": 1027,
+      "reason": "An explicit complete1027cell A27 witness has all36exactforks and the49mask; the independent card-push implementation agrees. Positive identity words close every full body at the identity deck; equal endings are sufficient, not forced by equal openings. RX identity loops have lengths4,30and57.",
+      "source": "final state",
+      "status": "COMPATIBLE",
+      "variant": "FINAL_STATE",
+      "witness": {
+        "bytes": 38943,
+        "path": "generated/ck1144/controls/witness_READER_EXCHANGE_K0_FINAL_STATE.json",
+        "sha256": "51096513f22894e17001ded9d4275f600fa8f03198184233a06de4646bc4c38c"
+      }
+    },
+    {
+      "host": "READER_EXCHANGE_K0",
+      "literal_verified_cells": 1027,
+      "reason": "An explicit complete1027cell A27 witness has all36exactforks and the49mask; the independent card-push implementation agrees. The certificate closes each body with primer residue0, a sufficient source/key condition rather than a condition inferred from ciphertext equality.",
+      "source": "ciphertext primer",
+      "status": "COMPATIBLE",
+      "variant": "CT_LAST",
+      "witness": {
+        "bytes": 39734,
+        "path": "generated/ck1144/controls/witness_READER_EXCHANGE_K0_CT_LAST.json",
+        "sha256": "0b7897a621caf61437fedeeae58da7d390104d4389ca1a6d2686750beb727bb2"
+      }
+    },
+    {
+      "host": "READER_EXCHANGE_K0",
+      "literal_verified_cells": 1027,
+      "reason": "An explicit complete1027cell A27 witness has all36exactforks and the49mask; the independent card-push implementation agrees. The certificate closes each body with primer residue0, a sufficient source/key condition rather than a condition inferred from ciphertext equality.",
+      "source": "ciphertext primer",
+      "status": "COMPATIBLE",
+      "variant": "CT_TAIL4",
+      "witness": {
+        "bytes": 39744,
+        "path": "generated/ck1144/controls/witness_READER_EXCHANGE_K0_CT_TAIL4.json",
+        "sha256": "d6907f06ca721986bcb6bf866af75aa7cb5da502507a05c97d8456bc3ac8846d"
+      }
+    },
+    {
+      "host": "READER_EXCHANGE_K0",
+      "literal_verified_cells": 1027,
+      "reason": "An explicit complete1027cell A27 witness has all36exactforks and the49mask; the independent card-push implementation agrees. The certificate closes each body with primer residue0, a sufficient source/key condition rather than a condition inferred from ciphertext equality.",
+      "source": "ciphertext primer",
+      "status": "COMPATIBLE",
+      "variant": "CT_SUM",
+      "witness": {
+        "bytes": 39751,
+        "path": "generated/ck1144/controls/witness_READER_EXCHANGE_K0_CT_SUM.json",
+        "sha256": "f959e86aba4c1fe5a30dd2bcd02a114c649b1044af2af5a2cdc79eb6f8e8f46f"
+      }
+    },
+    {
+      "host": "READER_EXCHANGE_K0",
+      "literal_verified_cells": 1027,
+      "reason": "An explicit complete1027cell A27 witness has all36exactforks and the49mask; the independent card-push implementation agrees. The common first emitted glyph is0, so all downstream first-glyph primers vanish.",
+      "source": "ciphertext primer",
+      "status": "COMPATIBLE",
+      "variant": "CT_FIRST",
+      "witness": {
+        "bytes": 38453,
+        "path": "generated/ck1144/controls/witness_READER_EXCHANGE_K0_CT_FIRST.json",
+        "sha256": "e91e68909e69d1adcd7dd0dbcf41158abdc3045f49fd45da9da5f22e0a920c97"
+      }
+    },
+    {
+      "host": "READER_EXCHANGE_K0",
+      "literal_verified_cells": 1027,
+      "reason": "An explicit complete1027cell A27 witness has all36exactforks and the49mask; the independent card-push implementation agrees. The certificate closes each body with primer residue0, a sufficient source/key condition rather than a condition inferred from ciphertext equality.",
+      "source": "plaintext primer",
+      "status": "COMPATIBLE",
+      "variant": "PT_LAST",
+      "witness": {
+        "bytes": 39702,
+        "path": "generated/ck1144/controls/witness_READER_EXCHANGE_K0_PT_LAST.json",
+        "sha256": "205bdfa435ab2be4bcfab06ce98b701eb342ac82fe1ff16458effa363f745266"
+      }
+    },
+    {
+      "host": "READER_EXCHANGE_K0",
+      "literal_verified_cells": 1027,
+      "reason": "An explicit complete1027cell A27 witness has all36exactforks and the49mask; the independent card-push implementation agrees. The certificate closes each body with primer residue0, a sufficient source/key condition rather than a condition inferred from ciphertext equality.",
+      "source": "plaintext primer",
+      "status": "COMPATIBLE",
+      "variant": "PT_TAIL4",
+      "witness": {
+        "bytes": 39747,
+        "path": "generated/ck1144/controls/witness_READER_EXCHANGE_K0_PT_TAIL4.json",
+        "sha256": "1a956304509f1c4d0c68d3a467c6729c88927631b82233ea2b61fccd21cd2a0a"
+      }
+    },
+    {
+      "host": "READER_EXCHANGE_K0",
+      "literal_verified_cells": 1027,
+      "reason": "An explicit complete1027cell A27 witness has all36exactforks and the49mask; the independent card-push implementation agrees. The certificate closes each body with primer residue0, a sufficient source/key condition rather than a condition inferred from ciphertext equality.",
+      "source": "plaintext primer",
+      "status": "COMPATIBLE",
+      "variant": "PT_SUM",
+      "witness": {
+        "bytes": 39757,
+        "path": "generated/ck1144/controls/witness_READER_EXCHANGE_K0_PT_SUM.json",
+        "sha256": "216c633d51b21bbb6d34723d536f9aa34d4c2e4554c1b8054a7db20409241348"
+      }
+    },
+    {
+      "first_cell_certificate": {
+        "all_multiplier_intersections": [
+          {
+            "intersection": [],
+            "multiplier": 1
+          },
+          {
+            "intersection": [],
+            "multiplier": 2
+          },
+          {
+            "intersection": [],
+            "multiplier": 3
+          },
+          {
+            "intersection": [],
+            "multiplier": 4
+          },
+          {
+            "intersection": [],
+            "multiplier": 5
+          },
+          {
+            "intersection": [],
+            "multiplier": 6
+          },
+          {
+            "intersection": [],
+            "multiplier": 7
+          },
+          {
+            "intersection": [],
+            "multiplier": 8
+          },
+          {
+            "intersection": [],
+            "multiplier": 9
+          },
+          {
+            "intersection": [],
+            "multiplier": 10
+          },
+          {
+            "intersection": [],
+            "multiplier": 11
+          },
+          {
+            "intersection": [],
+            "multiplier": 12
+          },
+          {
+            "intersection": [],
+            "multiplier": 13
+          },
+          {
+            "intersection": [],
+            "multiplier": 14
+          },
+          {
+            "intersection": [],
+            "multiplier": 15
+          },
+          {
+            "intersection": [],
+            "multiplier": 16
+          },
+          {
+            "intersection": [],
+            "multiplier": 17
+          },
+          {
+            "intersection": [],
+            "multiplier": 18
+          },
+          {
+            "intersection": [],
+            "multiplier": 19
+          },
+          {
+            "intersection": [],
+            "multiplier": 20
+          },
+          {
+            "intersection": [],
+            "multiplier": 21
+          },
+          {
+            "intersection": [],
+            "multiplier": 22
+          },
+          {
+            "intersection": [],
+            "multiplier": 23
+          },
+          {
+            "intersection": [],
+            "multiplier": 24
+          },
+          {
+            "intersection": [],
+            "multiplier": 25
+          },
+          {
+            "intersection": [],
+            "multiplier": 26
+          },
+          {
+            "intersection": [],
+            "multiplier": 27
+          },
+          {
+            "intersection": [],
+            "multiplier": 28
+          },
+          {
+            "intersection": [],
+            "multiplier": 29
+          },
+          {
+            "intersection": [],
+            "multiplier": 30
+          },
+          {
+            "intersection": [],
+            "multiplier": 31
+          },
+          {
+            "intersection": [],
+            "multiplier": 32
+          },
+          {
+            "intersection": [],
+            "multiplier": 33
+          },
+          {
+            "intersection": [],
+            "multiplier": 34
+          },
+          {
+            "intersection": [],
+            "multiplier": 35
+          },
+          {
+            "intersection": [],
+            "multiplier": 36
+          },
+          {
+            "intersection": [],
+            "multiplier": 37
+          },
+          {
+            "intersection": [],
+            "multiplier": 38
+          },
+          {
+            "intersection": [],
+            "multiplier": 39
+          },
+          {
+            "intersection": [],
+            "multiplier": 40
+          },
+          {
+            "intersection": [],
+            "multiplier": 41
+          },
+          {
+            "intersection": [],
+            "multiplier": 42
+          },
+          {
+            "intersection": [],
+            "multiplier": 43
+          },
+          {
+            "intersection": [],
+            "multiplier": 44
+          },
+          {
+            "intersection": [],
+            "multiplier": 45
+          },
+          {
+            "intersection": [],
+            "multiplier": 46
+          },
+          {
+            "intersection": [],
+            "multiplier": 47
+          },
+          {
+            "intersection": [],
+            "multiplier": 48
+          },
+          {
+            "intersection": [],
+            "multiplier": 49
+          },
+          {
+            "intersection": [],
+            "multiplier": 50
+          },
+          {
+            "intersection": [],
+            "multiplier": 51
+          },
+          {
+            "intersection": [],
+            "multiplier": 52
+          },
+          {
+            "intersection": [],
+            "multiplier": 53
+          },
+          {
+            "intersection": [],
+            "multiplier": 54
+          },
+          {
+            "intersection": [],
+            "multiplier": 55
+          },
+          {
+            "intersection": [],
+            "multiplier": 56
+          },
+          {
+            "intersection": [],
+            "multiplier": 57
+          },
+          {
+            "intersection": [],
+            "multiplier": 58
+          },
+          {
+            "intersection": [],
+            "multiplier": 59
+          },
+          {
+            "intersection": [],
+            "multiplier": 60
+          },
+          {
+            "intersection": [],
+            "multiplier": 61
+          },
+          {
+            "intersection": [],
+            "multiplier": 62
+          },
+          {
+            "intersection": [],
+            "multiplier": 63
+          },
+          {
+            "intersection": [],
+            "multiplier": 64
+          },
+          {
+            "intersection": [],
+            "multiplier": 65
+          },
+          {
+            "intersection": [],
+            "multiplier": 66
+          },
+          {
+            "intersection": [],
+            "multiplier": 67
+          },
+          {
+            "intersection": [],
+            "multiplier": 68
+          },
+          {
+            "intersection": [],
+            "multiplier": 69
+          },
+          {
+            "intersection": [],
+            "multiplier": 70
+          },
+          {
+            "intersection": [],
+            "multiplier": 71
+          },
+          {
+            "intersection": [],
+            "multiplier": 72
+          },
+          {
+            "intersection": [],
+            "multiplier": 73
+          },
+          {
+            "intersection": [],
+            "multiplier": 74
+          },
+          {
+            "intersection": [],
+            "multiplier": 75
+          },
+          {
+            "intersection": [],
+            "multiplier": 76
+          },
+          {
+            "intersection": [],
+            "multiplier": 77
+          },
+          {
+            "intersection": [],
+            "multiplier": 78
+          },
+          {
+            "intersection": [],
+            "multiplier": 79
+          },
+          {
+            "intersection": [],
+            "multiplier": 80
+          },
+          {
+            "intersection": [],
+            "multiplier": 81
+          },
+          {
+            "intersection": [],
+            "multiplier": 82
+          }
+        ],
+        "offsets": [
+          0,
+          15,
+          19,
+          34,
+          18,
+          53,
+          40,
+          35,
+          36
+        ]
+      },
+      "host": "READER_EXCHANGE_K0",
+      "reason": "Even the common first glyph is impossible. Intersect all nine first-reader sets shifted by previous body length. For the dial host the common dial is a translation and cancels; for RX all82 legal multipliers are exhausted. Every intersection is empty.",
+      "source": "length cut",
+      "status": "REFUTED_BY_OPENINGS",
+      "variant": "LENGTH_CUT"
+    },
+    {
+      "first_cell_certificate": {
+        "intersection": [],
+        "offsets": [
+          0,
+          15,
+          34,
+          68,
+          3,
+          56,
+          13,
+          48,
+          1
+        ]
+      },
+      "host": "READER_EXCHANGE_K0",
+      "reason": "Cumulative length cuts put the first readers at B+sum(previous lengths) mod83. Their nine-way intersection is empty; any shared affine naming is injective and cannot repair it.",
+      "source": "length cut",
+      "status": "REFUTED_BY_OPENINGS",
+      "variant": "ROTATE_LENGTH"
+    },
+    {
+      "host": "READER_EXCHANGE_K0",
+      "literal_verified_cells": 1027,
+      "reason": "An explicit complete1027cell A27 witness has all36exactforks and the49mask; the independent card-push implementation agrees. Positive identity words close every full body at the identity deck; equal endings are sufficient, not forced by equal openings. RX identity loops have lengths4,30and57.",
+      "source": "triple carry",
+      "status": "COMPATIBLE",
+      "variant": "TRIPLE_FINAL",
+      "witness": {
+        "bytes": 38944,
+        "path": "generated/ck1144/controls/witness_READER_EXCHANGE_K0_TRIPLE_FINAL.json",
+        "sha256": "8adc02b2669deb3bc0c243f05f8f504a318ecbdcf77ced0c233a4ca01f613712"
+      }
+    },
+    {
+      "host": "READER_EXCHANGE_K0",
+      "literal_verified_cells": 1027,
+      "reason": "An explicit complete1027cell A27 witness has all36exactforks and the49mask; the independent card-push implementation agrees. Carry starts after49, beyond every asserted opening fork and the full mask, so any reset opening witness extends.",
+      "source": "delayed carry",
+      "status": "COMPATIBLE",
+      "variant": "DELAY49_FINAL",
+      "witness": {
+        "bytes": 38463,
+        "path": "generated/ck1144/controls/witness_READER_EXCHANGE_K0_DELAY49_FINAL.json",
+        "sha256": "a9fc69be6628652000e4901a89f99f6f3b7b092b58f433b5cbc14c156a329cc3"
+      }
+    },
+    {
+      "host": "READER_EXCHANGE_K0",
+      "literal_verified_cells": 1027,
+      "reason": "An explicit complete1027cell A27 witness has all36exactforks and the49mask; the independent card-push implementation agrees. Carry starts after49, beyond every asserted opening fork and the full mask, so any reset opening witness extends.",
+      "source": "delayed carry",
+      "status": "COMPATIBLE",
+      "variant": "DELAY49_CT_LAST",
+      "witness": {
+        "bytes": 38637,
+        "path": "generated/ck1144/controls/witness_READER_EXCHANGE_K0_DELAY49_CT_LAST.json",
+        "sha256": "fc97892d6d2bddd50e55de39310d2237755add3bfc496e18410d4be8342d4a09"
+      }
+    },
+    {
+      "host": "READER_EXCHANGE_K0",
+      "literal_verified_cells": 1027,
+      "reason": "An explicit complete1027cell A27 witness has all36exactforks and the49mask; the independent card-push implementation agrees. Positive identity words close every full body at the identity deck; equal endings are sufficient, not forced by equal openings. RX identity loops have lengths4,30and57.",
+      "source": "plaintext primer",
+      "status": "COMPATIBLE",
+      "variant": "PT_REPLAY",
+      "witness": {
+        "bytes": 38941,
+        "path": "generated/ck1144/controls/witness_READER_EXCHANGE_K0_PT_REPLAY.json",
+        "sha256": "b43126dc4c40948453943ee6c1caf464e2c1cd71cf57b50a4e3684686ccd7f31"
+      }
+    },
+    {
+      "first_cell_certificate": {
+        "actions": 27,
+        "empty_bank_intersections": 27
+      },
+      "host": "READER_EXCHANGE_K0",
+      "reason": "For every possible replay rank, U[a](B) is disjoint from B by the reserve wrapper. Body0 and body1 cannot share their first glyph under any common affine naming.",
+      "source": "ciphertext primer",
+      "status": "REFUTED_BY_OPENINGS",
+      "variant": "CT_REPLAY_ONE"
+    }
+  ],
+  "scope": "Opening compatibility only; no claim of reset equivalence from the special closing witness.",
+  "status": "PASS",
+  "synthetic_only": true
+}
