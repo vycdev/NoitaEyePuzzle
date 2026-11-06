@@ -107,7 +107,9 @@ def cp_model(d,ct,n=83,A=27,observed=None):
             else:model.AddAllowedAssignments([zz[t],gv],list(enumerate(chart(b,n))))
             if observed is None:model.Add(gv==g)
             elif (b,t) in observed:
-                q=model.NewBoolVar(f'obs{b}_{t}');model.Add(gv==g).OnlyEnforceIf(q);model.AddAssumption(q);ass.append(q);positions[q.Index()]=(b,t,g)
+                if d.get('direct_observed',False):model.Add(gv==g)
+                else:
+                    q=model.NewBoolVar(f'obs{b}_{t}');model.Add(gv==g).OnlyEnforceIf(q);model.AddAssumption(q);ass.append(q);positions[q.Index()]=(b,t,g)
             if t<start:p=t%d['period']
             else:
                 hs=aa if d['source']=='P' else zz;m=d['mode'];v=0
