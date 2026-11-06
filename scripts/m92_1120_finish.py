@@ -86,9 +86,9 @@ def replay():
 def preservation():
  p=read(R/'PINS1120.json');assert all(sha(ROOT/f['path'])==f['sha256'] for f in p['files']);owner=(ROOT/'AGENTS.md').read_text().split('# Superseded:')[0];assert hashlib.sha256(owner.encode()).hexdigest()==p['owner_rule_sha256'];assert sha(G/'selector27.bin')==TABLE_SHA
  corechecks=[]
- for name in ['CORE_COMPLETION_PROTOCOL1120.json','CORE_COMPLETION_V2_PROTOCOL1120.json','CORE_CONSTRUCTIVE_PROTOCOL1120.json','CORE_ARITHMETIC_PROTOCOL1120.json','CORE_BOOLEAN_PROTOCOL1120.json','CORE_RANDOM_PROTOCOL1120.json','CORE_ROTATION_PROTOCOL1120.json','CORE_WAVE_PROTOCOL1120.json','CORE_PAIR_WAVE_PROTOCOL1120.json','CORE_FOCUS_PROTOCOL1120.json']:
+ for name in ['CORE_COMPLETION_PROTOCOL1120.json','CORE_COMPLETION_V2_PROTOCOL1120.json','CORE_CONSTRUCTIVE_PROTOCOL1120.json','CORE_ARITHMETIC_PROTOCOL1120.json','CORE_BOOLEAN_PROTOCOL1120.json','CORE_RANDOM_PROTOCOL1120.json','CORE_ROTATION_PROTOCOL1120.json','CORE_WAVE_PROTOCOL1120.json','CORE_PAIR_WAVE_PROTOCOL1120.json','CORE_FOCUS_PROTOCOL1120.json','CORE_PC_PROTOCOL1120.json','CORE_PC_FULL_PROTOCOL1120.json','CORE_FOLD_PROTOCOL1120.json','CORE_DEADLINE_PROTOCOL1120.json']:
   if not (R/name).exists():continue
-  proto=read(R/name);pins=proto.get('sources',[])+([proto['source']] if 'source' in proto else [])+([proto['binary']] if 'binary' in proto else [])
+  proto=read(R/name);pins=proto.get('sources',[])+[proto[k] for k in ['source','binary','oracle','controlled_by'] if k in proto]
   for q in pins:assert sha(ROOT/q['path'])==q['sha256'],('PROOF_SOURCE_DRIFT',name,q['path'])
  if (R/'FREEZE1120.json').exists():
   fr=read(R/'FREEZE1120.json');assert all(sha(ROOT/f['path'])==f['sha256'] for f in fr['pins']+fr['binaries'])
