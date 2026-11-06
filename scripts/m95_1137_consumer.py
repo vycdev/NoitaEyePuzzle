@@ -71,7 +71,7 @@ def control_design(model,index):
         faults.append(dict(case=case,premise=pin(prem),call=rec,independently_proved_UNSAT=True))
     return dict(model=model,status='PASS',reduced=rows,full_size=full,faults=faults)
 def main():
-    clock('stage3_before');models=read(R/'ADMISSION_FINAL1137.json')['admitted']
+    clock('stage3_before');models=read(R/'ADMISSION_COMPLETE1137.json')['admitted']
     (R/'SOUNDNESS1137.md').write_text('''# Exact consumer soundness, before controls
 
 For each source context the27readouts are distinct. Round2uses an ordered permutation of82increments or a unit affine rank map, followed by addition of1in F83. Undo the output affine name, the fixed tail-chart translation and permutation, and subtract the previous raw state. The difference must be1..82. Undo the82rank permutation/unit, and accept exactly source ranks0..26. Update only that recovered source history. This inverse is equivalent to forward enumeration of all27source columns; all27224mechanical/naming tuples are enumerated without language pruning. Caps are UNKNOWN. Every reported full key independently re-encrypts all messages. The source alphabet is fixed A27; this checker never claims unrestricted83!naming.

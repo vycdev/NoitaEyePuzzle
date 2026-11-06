@@ -1,0 +1,16 @@
+{
+  "before_calls": true,
+  "calls": "All four k, no selected mechanical value; full literal49mask verifies every SATwitness.",
+  "models": [
+    "COCHAIN_POLY",
+    "COCHAIN_TRIANGLE"
+  ],
+  "new_domain": "For one-predecessor charts vary four source letters and share only the fifth; retain exactly q,b (plus capped run length where used). Other charts keep the two-predecessor quotient.",
+  "original": {
+    "bytes": 246925,
+    "path": "results/marathon95_1137_20261106/ADMISSION_FINAL1137.json",
+    "sha256": "bc8cf96a0d62d270ff9cbb03d906e28d2e56571a2775488543aba593ffa8cf25"
+  },
+  "reason": "The original fixed witness subdomain used three varying source letters and two equal tails. For a one-predecessor increment chart, equality at the second equal tail forces equality one clock too early. The cap is preserved as UNKNOWN, never regraded as an exclusion or failed recovery.",
+  "recovery_or_gate_runs": 0
+}
