@@ -94,4 +94,4 @@ def grade():
     write(R/'EYE_VERDICTS1143.json',dict(rows=rows,readable_text=anyread,one_original_import=1,original_selected_decodes_authorized=sum(r['route']=='GATED_DECODE' for r in rows),exclusion_only_routes=sum(r['route']=='EXACT_HORIZON_LEGALITY' for r in rows),scope='Exactwhole83^Pkeyspaceexclusionsapplyonlytofrozennamedbank,phase,publiccopyalignmentandbodychartprior. 1054sourcefailuresandungatedSATdonotexcludeotherciphers. Strictparentnullslockknownprefixes; emptinessisnotindependentfalsepositivecalibration.'))
     clock('stage5_complete',readable=anyread,verdicts=dict(collections.Counter(r['verdict'] for r in rows)))
     checkpoint('stage5 final frozen Eye verdicts and earned readout disposition')
-if __name__=='__main__':globals()[sys.argv[1]]()
+if __name__=='__main__':raise SystemExit('Internal deferred-route helpers; use pd1143_finaleye.py.')

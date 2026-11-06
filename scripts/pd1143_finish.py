@@ -73,6 +73,8 @@ def replay():
                 a=solve_power(d,[packet[:h-1]],seconds=10);b=solve_power(d,[packet[:h]],seconds=10);assert a['status']=='SAT' and b['status']=='UNSAT';verify(dm,d,a['key'],a['plaintext'],[packet[:h-1]],'P_random_lastSAT');counts['exact_horizon_replays']+=1
             else:counts['wall_input_seed_replays_only']+=1
             counts['COUNTGATE_seed_inputs']+=1
+    from pd1143_transport import run as transport_replay
+    transport_pin=pin(R/'VARIABLE_COPY_TRANSPORT1143.json');transport_replay();assert pin(R/'VARIABLE_COPY_TRANSPORT1143.json')['sha256']==transport_pin['sha256'];counts['variable_copy_transport_packets']=96
     write(R/'SEED_REPLAY1143.json',dict(status='PASS',counts=dict(counts),original_Eye_reads=0,old_answer_reads=0,regeneration='Run python -B scripts/pd1143_finish.py replay with the pinned six public normalizations and TRAIN11/84. The six URLs and raw/normalized hashes are in SOURCES1143.json; seeds and code frozen in stage receipts.',independence='Independent wheel emission and separately coded clock for all returned representatives. Fresh inputs regenerated from public corpus and seeds before comparison; no old answers opened.'))
     write(R/'REENCRYPTION1143.json',dict(status='PASS',records=len(checks),characters=sum(x['characters'] for x in checks),by_role=dict(collections.Counter(x['role'] for x in checks)),checks=checks))
     clock('stage6_seed_replay_complete',counts=dict(counts),literal_key_records=len(checks),literal_characters=sum(x['characters'] for x in checks))
