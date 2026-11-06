@@ -26,11 +26,11 @@ def retained(a,r):
     names=inverse(a['naming']);observed=set(sum(a['ciphertext'],[]));used=set(sum(a['plaintext'],[]))
     return any(all(k['inverse_naming'][g]==names[g] for g in observed) and all(k['h'][v]==a['h'][v] for v in used) for k in r['keys'])
 
-def grade_plants(seal,rows,members,rung):
+def grade_plants(seal,rows,members,rung,phase='pilot'):
     out=[]
     for i,packet in enumerate(seal['cases']):
         a=read(ROOT/packet['answer']['path']);ct=a['ciphertext'];rr=[r for r in rows if r['kind']=='true' and r['case']==i and r['rung']==rung]
-        selected,readable,artifact=group_select(members,ct,rr,f'plant_r{rung}_{i}');true=next((r for r in rr if r['uid']==a['member_uid']),None);tr=read(ROOT/true['result']['output']['path']) if true else None
+        choice=next(v for v in read(R/f'{phase.upper()}_SELECTION_SEAL1122.json')['plants'] if v['rung']==rung and v['case']==i);artifact=choice['selection'];assert sha(ROOT/artifact['path'])==artifact['sha256'];selected_data=read(ROOT/artifact['path']);selected=selected_data['selected'];readable=selected_data['readable_candidates'];true=next((r for r in rr if r['uid']==a['member_uid']),None);tr=read(ROOT/true['result']['output']['path']) if true else None
         complete=len(rr)==len(members) and all(r['result']['status'] in ['COMPLETE','EMPTY'] for r in rr)
         kept=bool(tr and retained(a,tr));correct=sum(x==y for row,other in zip(a['plaintext'],selected['plaintext']) for x,y in zip(row,other)) if selected else 0
         valid=False;residuals=[]
@@ -70,7 +70,9 @@ def evaluate():
         empty=sum(r['result']['status']=='EMPTY' for r in wrong);wrong_power=len(wrong)==512 and empty/512>=.9;powered=sum(p['pilot_success'] for p in plants)>=3 and wrong_power and all(n['zero_key_parents']>=3 for n in nulls) and seal['qualifying49mask']
         def timing(kind):
             vals=[r['result']['wall_seconds'] for r in rr if r['kind']==kind];return dict(calls=len(vals),total=sum(vals),median=sorted(vals)[len(vals)//2] if vals else None,maximum=max(vals,default=0))
-        row=dict(rung=rung,shape=SHAPES[ri],plants=plants,recovered=sum(p['pilot_success'] for p in plants),exact=sum(p['exact'] for p in plants),wrong_calls=len(wrong),wrong_empty=empty,wrong_empty_fraction=empty/512,wrong_capped=sum(r['result']['status']=='CAPPED' for r in wrong),nulls=nulls,powered=powered,skips=sum(r['rung']==rung for r in outputs['skips']),timing={k:timing(k) for k in ['true','wrong','null']},calls=len(rr),total_nodes=sum(r['result']['nodes'] for r in rr));ladder.append(row)
+        distinct_nodes=sum(not any(t<min(SHAPES[ri][j],fork(j,b)) for j in range(b)) for b,n in enumerate(SHAPES[ri]) for t in range(n))
+        assert distinct_nodes==[42,9,2][ri]
+        row=dict(rung=rung,shape=SHAPES[ri],distinct_opening_positions=distinct_nodes,plants=plants,recovered=sum(p['pilot_success'] for p in plants),exact=sum(p['exact'] for p in plants),wrong_calls=len(wrong),wrong_empty=empty,wrong_empty_fraction=empty/512,wrong_capped=sum(r['result']['status']=='CAPPED' for r in wrong),nulls=nulls,powered=powered,skips=sum(r['rung']==rung for r in outputs['skips']),timing={k:timing(k) for k in ['true','wrong','null']},calls=len(rr),total_nodes=sum(r['result']['nodes'] for r in rr));ladder.append(row)
         maxwall=max((r['result']['wall_seconds'] for r in rr),default=60);decisive=len(rr)==672 and all(r['result']['status'] in ['COMPLETE','EMPTY'] for r in rr);entries=menu['rows'][ri]['entries'];perentry=1.5*maxwall*40*2*5;fit=min(entries,math.floor(3600/perentry)) if perentry else 0
         prices.append(dict(rung=rung,full_real_entries=entries,full_equal_decoy_entries=entries,parents=5,all_trial_members=40,forecast_seconds=entries*perentry,largest_ranked_subset_each=fit,subset_forecast_seconds=fit*perentry,remaining_each=entries-fit,all672calls_decisive=decisive,complete_price_certificate=decisive and fit>=1,PRICED=decisive and fit>=1,cost_rule='1.5*maximum measured wall per call *40members*2menus*5parents. Every frozen crib is run on Eye and4nulls. Includes launch/circuit setup. Caps cannot price complete key census.'))
     eligible=[p['rung'] for p in ladder if p['powered'] and next(v['PRICED'] for v in prices if v['rung']==p['rung'])];selected=min(eligible) if eligible else None
