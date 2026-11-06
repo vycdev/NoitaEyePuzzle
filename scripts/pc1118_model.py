@@ -110,7 +110,7 @@ def build_optional(m,ct,hits,rule,supplied=None,crib=None):
  # Full body clock/rank constraints are kept. No coordinate union may depend
  # on an optional premise; source equality is reified at individual sites.
  model,pos,aa,ks,_=build_base(m,ct,[],supplied,True,crib)
- model.proto.ClearField('search_strategy')
+ model.proto.search_strategy.clear()
  selected=[];variants=[];eqcache={}
  for j,h in enumerate(normalize_hits(hits,ct)):
   on=model.new_bool_var(f'core{j}');selected.append(on);vs=[]
