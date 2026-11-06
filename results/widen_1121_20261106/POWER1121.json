@@ -1,0 +1,2584 @@
+{
+  "Eye_parent_nulls_per_pair": 4,
+  "Eye_reads": 0,
+  "POWERED": 2,
+  "PRICED": true,
+  "budget_seconds": 2100,
+  "chosen": [
+    {
+      "POWERED": true,
+      "bits": 4.0,
+      "correct": [
+        1018,
+        1018
+      ],
+      "count": 16,
+      "family": "ADD",
+      "model": "GRAY",
+      "null_keys": [
+        0,
+        0
+      ],
+      "null_seconds": [
+        24.563831124978606,
+        23.511963708035182
+      ],
+      "null_status": [
+        "COMPLETE",
+        "COMPLETE"
+      ],
+      "pair_index": 9,
+      "plant_keys": [
+        108,
+        54
+      ],
+      "plant_status": [
+        "COMPLETE",
+        "COMPLETE"
+      ],
+      "reason": "POWERED",
+      "rung_index": 0,
+      "seconds": [
+        24.96768762503052,
+        23.56175854097819
+      ],
+      "true_key_retained": [
+        true,
+        true
+      ]
+    },
+    {
+      "POWERED": true,
+      "bits": 4.0,
+      "correct": [
+        1018,
+        1018
+      ],
+      "count": 16,
+      "family": "ADD",
+      "model": "BITREVERSE",
+      "null_keys": [
+        0,
+        0
+      ],
+      "null_seconds": [
+        29.09778725000797,
+        28.606714333989657
+      ],
+      "null_status": [
+        "COMPLETE",
+        "COMPLETE"
+      ],
+      "pair_index": 5,
+      "plant_keys": [
+        27,
+        27
+      ],
+      "plant_status": [
+        "COMPLETE",
+        "COMPLETE"
+      ],
+      "reason": "POWERED",
+      "rung_index": 0,
+      "seconds": [
+        28.740562083024997,
+        29.066459165944252
+      ],
+      "true_key_retained": [
+        true,
+        true
+      ]
+    }
+  ],
+  "conservative_two_worker_price_seconds": 150,
+  "deferred": [],
+  "owner_gate_credit": 0,
+  "per_call_cap": 30,
+  "status": "COMPLETE",
+  "verdict": "POWERED_PRICED",
+  "widest": [
+    {
+      "family": "ADD",
+      "first_unpowered": {
+        "POWERED": false,
+        "bits": 4.0,
+        "correct": [
+          1018,
+          0
+        ],
+        "count": 16,
+        "family": "ADD",
+        "model": "CUBIC",
+        "null_keys": [
+          0,
+          0
+        ],
+        "null_seconds": [
+          29.69437633297639,
+          30.122992457996588
+        ],
+        "null_status": [
+          "COMPLETE",
+          "UNRESOLVED_TIME"
+        ],
+        "pair_index": 0,
+        "plant_keys": [
+          27,
+          27
+        ],
+        "plant_status": [
+          "COMPLETE",
+          "UNRESOLVED_TIME"
+        ],
+        "reason": "First unpowered rung: completion, retention,98%equivalence or strictnull requirement failed.",
+        "rung_index": 0,
+        "seconds": [
+          29.611818334029522,
+          30.17263450002065
+        ],
+        "true_key_retained": [
+          true,
+          true
+        ]
+      },
+      "model": "CUBIC",
+      "pair_index": 0,
+      "widest": null
+    },
+    {
+      "family": "ADD",
+      "first_unpowered": {
+        "POWERED": false,
+        "bits": 4.0,
+        "correct": [
+          1027,
+          1018
+        ],
+        "count": 16,
+        "family": "ADD",
+        "model": "SEPTIC",
+        "null_keys": [
+          null,
+          0
+        ],
+        "null_seconds": [
+          0,
+          28.898178417002782
+        ],
+        "null_status": [
+          "NULL_LAW_INFEASIBLE",
+          "COMPLETE"
+        ],
+        "pair_index": 1,
+        "plant_keys": [
+          27,
+          27
+        ],
+        "plant_status": [
+          "COMPLETE",
+          "COMPLETE"
+        ],
+        "reason": "First unpowered rung: completion, retention,98%equivalence or strictnull requirement failed.",
+        "rung_index": 0,
+        "seconds": [
+          27.880271249974612,
+          28.550703832996078
+        ],
+        "true_key_retained": [
+          true,
+          true
+        ]
+      },
+      "model": "SEPTIC",
+      "pair_index": 1,
+      "widest": null
+    },
+    {
+      "family": "ADD",
+      "first_unpowered": {
+        "POWERED": false,
+        "bits": 4.0,
+        "correct": [
+          1018,
+          0
+        ],
+        "count": 16,
+        "family": "ADD",
+        "model": "RECIPROCAL",
+        "null_keys": [
+          0,
+          0
+        ],
+        "null_seconds": [
+          30.12557516701054,
+          29.985467084043194
+        ],
+        "null_status": [
+          "UNRESOLVED_TIME",
+          "COMPLETE"
+        ],
+        "pair_index": 2,
+        "plant_keys": [
+          27,
+          27
+        ],
+        "plant_status": [
+          "COMPLETE",
+          "UNRESOLVED_TIME"
+        ],
+        "reason": "First unpowered rung: completion, retention,98%equivalence or strictnull requirement failed.",
+        "rung_index": 0,
+        "seconds": [
+          28.484877875016537,
+          30.75945033301832
+        ],
+        "true_key_retained": [
+          true,
+          true
+        ]
+      },
+      "model": "RECIPROCAL",
+      "pair_index": 2,
+      "widest": null
+    },
+    {
+      "family": "ADD",
+      "first_unpowered": {
+        "POWERED": false,
+        "bits": 4.0,
+        "correct": [
+          0,
+          0
+        ],
+        "count": 16,
+        "family": "ADD",
+        "model": "POWER_LADDER",
+        "null_keys": [
+          0,
+          0
+        ],
+        "null_seconds": [
+          30.446885957964696,
+          30.214759333990514
+        ],
+        "null_status": [
+          "UNRESOLVED_TIME",
+          "UNRESOLVED_TIME"
+        ],
+        "pair_index": 3,
+        "plant_keys": [
+          27,
+          0
+        ],
+        "plant_status": [
+          "UNRESOLVED_TIME",
+          "UNRESOLVED_TIME"
+        ],
+        "reason": "First unpowered rung: completion, retention,98%equivalence or strictnull requirement failed.",
+        "rung_index": 0,
+        "seconds": [
+          30.422131625004113,
+          30.32520779100014
+        ],
+        "true_key_retained": [
+          true,
+          false
+        ]
+      },
+      "model": "POWER_LADDER",
+      "pair_index": 3,
+      "widest": null
+    },
+    {
+      "family": "ADD",
+      "first_unpowered": {
+        "POWERED": false,
+        "bits": 4.0,
+        "correct": [
+          1018,
+          1018
+        ],
+        "count": 16,
+        "family": "ADD",
+        "model": "RECIPROCAL_SHIFT",
+        "null_keys": [
+          0,
+          null
+        ],
+        "null_seconds": [
+          29.242373332963325,
+          0
+        ],
+        "null_status": [
+          "COMPLETE",
+          "NULL_LAW_INFEASIBLE"
+        ],
+        "pair_index": 4,
+        "plant_keys": [
+          27,
+          27
+        ],
+        "plant_status": [
+          "COMPLETE",
+          "COMPLETE"
+        ],
+        "reason": "First unpowered rung: completion, retention,98%equivalence or strictnull requirement failed.",
+        "rung_index": 0,
+        "seconds": [
+          29.474300707981456,
+          28.961267291975673
+        ],
+        "true_key_retained": [
+          true,
+          true
+        ]
+      },
+      "model": "RECIPROCAL_SHIFT",
+      "pair_index": 4,
+      "widest": null
+    },
+    {
+      "family": "ADD",
+      "first_unpowered": {
+        "POWERED": false,
+        "bits": 5.807354922057604,
+        "correct": [
+          0,
+          0
+        ],
+        "count": 56,
+        "family": "ADD",
+        "model": "BITREVERSE",
+        "null_keys": [
+          0,
+          0
+        ],
+        "null_seconds": [
+          30.829473666031845,
+          30.992463624977972
+        ],
+        "null_status": [
+          "UNRESOLVED_TIME",
+          "UNRESOLVED_TIME"
+        ],
+        "pair_index": 5,
+        "plant_keys": [
+          0,
+          27
+        ],
+        "plant_status": [
+          "UNRESOLVED_TIME",
+          "UNRESOLVED_TIME"
+        ],
+        "reason": "First unpowered rung: completion, retention,98%equivalence or strictnull requirement failed.",
+        "rung_index": 1,
+        "seconds": [
+          30.664223375031725,
+          31.10134116699919
+        ],
+        "true_key_retained": [
+          false,
+          true
+        ]
+      },
+      "model": "BITREVERSE",
+      "pair_index": 5,
+      "widest": {
+        "POWERED": true,
+        "bits": 4.0,
+        "correct": [
+          1018,
+          1018
+        ],
+        "count": 16,
+        "family": "ADD",
+        "model": "BITREVERSE",
+        "null_keys": [
+          0,
+          0
+        ],
+        "null_seconds": [
+          29.09778725000797,
+          28.606714333989657
+        ],
+        "null_status": [
+          "COMPLETE",
+          "COMPLETE"
+        ],
+        "pair_index": 5,
+        "plant_keys": [
+          27,
+          27
+        ],
+        "plant_status": [
+          "COMPLETE",
+          "COMPLETE"
+        ],
+        "reason": "POWERED",
+        "rung_index": 0,
+        "seconds": [
+          28.740562083024997,
+          29.066459165944252
+        ],
+        "true_key_retained": [
+          true,
+          true
+        ]
+      }
+    },
+    {
+      "family": "ADD",
+      "first_unpowered": {
+        "POWERED": false,
+        "bits": 4.0,
+        "correct": [
+          1018,
+          1018
+        ],
+        "count": 16,
+        "family": "ADD",
+        "model": "TERNARY_REVERSE",
+        "null_keys": [
+          null,
+          0
+        ],
+        "null_seconds": [
+          0,
+          27.24614241695963
+        ],
+        "null_status": [
+          "NULL_BUILD_ATTEMPT_CAP",
+          "COMPLETE"
+        ],
+        "pair_index": 6,
+        "plant_keys": [
+          54,
+          27
+        ],
+        "plant_status": [
+          "COMPLETE",
+          "COMPLETE"
+        ],
+        "reason": "First unpowered rung: completion, retention,98%equivalence or strictnull requirement failed.",
+        "rung_index": 0,
+        "seconds": [
+          27.941866374982055,
+          26.500531291996595
+        ],
+        "true_key_retained": [
+          true,
+          true
+        ]
+      },
+      "model": "TERNARY_REVERSE",
+      "pair_index": 6,
+      "widest": null
+    },
+    {
+      "family": "ADD",
+      "first_unpowered": {
+        "POWERED": false,
+        "bits": 4.0,
+        "correct": [
+          0,
+          1018
+        ],
+        "count": 16,
+        "family": "ADD",
+        "model": "FARO",
+        "null_keys": [
+          0,
+          0
+        ],
+        "null_seconds": [
+          29.695671583991498,
+          29.8375834999606
+        ],
+        "null_status": [
+          "COMPLETE",
+          "COMPLETE"
+        ],
+        "pair_index": 7,
+        "plant_keys": [
+          27,
+          27
+        ],
+        "plant_status": [
+          "UNRESOLVED_TIME",
+          "COMPLETE"
+        ],
+        "reason": "First unpowered rung: completion, retention,98%equivalence or strictnull requirement failed.",
+        "rung_index": 0,
+        "seconds": [
+          30.040939958009403,
+          29.896893125027418
+        ],
+        "true_key_retained": [
+          true,
+          true
+        ]
+      },
+      "model": "FARO",
+      "pair_index": 7,
+      "widest": null
+    },
+    {
+      "family": "ADD",
+      "first_unpowered": {
+        "POWERED": false,
+        "bits": 4.0,
+        "correct": [
+          0,
+          0
+        ],
+        "count": 16,
+        "family": "ADD",
+        "model": "QUADRATIC_SORT",
+        "null_keys": [
+          0,
+          0
+        ],
+        "null_seconds": [
+          30.4002940839855,
+          26.94898833404295
+        ],
+        "null_status": [
+          "UNRESOLVED_TIME",
+          "COMPLETE"
+        ],
+        "pair_index": 8,
+        "plant_keys": [
+          27,
+          27
+        ],
+        "plant_status": [
+          "UNRESOLVED_TIME",
+          "UNRESOLVED_TIME"
+        ],
+        "reason": "First unpowered rung: completion, retention,98%equivalence or strictnull requirement failed.",
+        "rung_index": 0,
+        "seconds": [
+          31.70590058300877,
+          30.59197775000939
+        ],
+        "true_key_retained": [
+          true,
+          true
+        ]
+      },
+      "model": "QUADRATIC_SORT",
+      "pair_index": 8,
+      "widest": null
+    },
+    {
+      "family": "ADD",
+      "first_unpowered": {
+        "POWERED": false,
+        "bits": 5.807354922057604,
+        "correct": [
+          0,
+          0
+        ],
+        "count": 56,
+        "family": "ADD",
+        "model": "GRAY",
+        "null_keys": [
+          0,
+          0
+        ],
+        "null_seconds": [
+          30.53482341702329,
+          31.38652512500994
+        ],
+        "null_status": [
+          "UNRESOLVED_TIME",
+          "UNRESOLVED_TIME"
+        ],
+        "pair_index": 9,
+        "plant_keys": [
+          54,
+          0
+        ],
+        "plant_status": [
+          "UNRESOLVED_TIME",
+          "UNRESOLVED_TIME"
+        ],
+        "reason": "First unpowered rung: completion, retention,98%equivalence or strictnull requirement failed.",
+        "rung_index": 1,
+        "seconds": [
+          30.0795777500025,
+          30.264390625001397
+        ],
+        "true_key_retained": [
+          true,
+          false
+        ]
+      },
+      "model": "GRAY",
+      "pair_index": 9,
+      "widest": {
+        "POWERED": true,
+        "bits": 4.0,
+        "correct": [
+          1018,
+          1018
+        ],
+        "count": 16,
+        "family": "ADD",
+        "model": "GRAY",
+        "null_keys": [
+          0,
+          0
+        ],
+        "null_seconds": [
+          24.563831124978606,
+          23.511963708035182
+        ],
+        "null_status": [
+          "COMPLETE",
+          "COMPLETE"
+        ],
+        "pair_index": 9,
+        "plant_keys": [
+          108,
+          54
+        ],
+        "plant_status": [
+          "COMPLETE",
+          "COMPLETE"
+        ],
+        "reason": "POWERED",
+        "rung_index": 0,
+        "seconds": [
+          24.96768762503052,
+          23.56175854097819
+        ],
+        "true_key_retained": [
+          true,
+          true
+        ]
+      }
+    },
+    {
+      "family": "ADD",
+      "first_unpowered": {
+        "POWERED": false,
+        "bits": 4.0,
+        "correct": [
+          0,
+          1018
+        ],
+        "count": 16,
+        "family": "ADD",
+        "model": "CUBIC_JUMP",
+        "null_keys": [
+          0,
+          0
+        ],
+        "null_seconds": [
+          29.14374145801412,
+          30.066567625035532
+        ],
+        "null_status": [
+          "COMPLETE",
+          "UNRESOLVED_TIME"
+        ],
+        "pair_index": 10,
+        "plant_keys": [
+          27,
+          27
+        ],
+        "plant_status": [
+          "UNRESOLVED_TIME",
+          "COMPLETE"
+        ],
+        "reason": "First unpowered rung: completion, retention,98%equivalence or strictnull requirement failed.",
+        "rung_index": 0,
+        "seconds": [
+          30.949124875012785,
+          26.048552832973655
+        ],
+        "true_key_retained": [
+          true,
+          true
+        ]
+      },
+      "model": "CUBIC_JUMP",
+      "pair_index": 10,
+      "widest": null
+    },
+    {
+      "family": "ADD",
+      "first_unpowered": {
+        "POWERED": false,
+        "bits": 4.0,
+        "correct": [
+          0,
+          0
+        ],
+        "count": 16,
+        "family": "ADD",
+        "model": "POWER_LADDER_JUMP",
+        "null_keys": [
+          0,
+          0
+        ],
+        "null_seconds": [
+          30.08847933402285,
+          28.932175499969162
+        ],
+        "null_status": [
+          "UNRESOLVED_TIME",
+          "COMPLETE"
+        ],
+        "pair_index": 11,
+        "plant_keys": [
+          27,
+          27
+        ],
+        "plant_status": [
+          "UNRESOLVED_TIME",
+          "UNRESOLVED_TIME"
+        ],
+        "reason": "First unpowered rung: completion, retention,98%equivalence or strictnull requirement failed.",
+        "rung_index": 0,
+        "seconds": [
+          30.18223441700684,
+          30.845046041009482
+        ],
+        "true_key_retained": [
+          true,
+          true
+        ]
+      },
+      "model": "POWER_LADDER_JUMP",
+      "pair_index": 11,
+      "widest": null
+    },
+    {
+      "family": "ADD",
+      "first_unpowered": {
+        "POWERED": false,
+        "bits": 4.0,
+        "correct": [
+          1018,
+          0
+        ],
+        "count": 16,
+        "family": "ADD",
+        "model": "BITREVERSE_JUMP",
+        "null_keys": [
+          0,
+          0
+        ],
+        "null_seconds": [
+          30.14898658398306,
+          30.073015959002078
+        ],
+        "null_status": [
+          "UNRESOLVED_TIME",
+          "UNRESOLVED_TIME"
+        ],
+        "pair_index": 12,
+        "plant_keys": [
+          27,
+          0
+        ],
+        "plant_status": [
+          "COMPLETE",
+          "UNRESOLVED_TIME"
+        ],
+        "reason": "First unpowered rung: completion, retention,98%equivalence or strictnull requirement failed.",
+        "rung_index": 0,
+        "seconds": [
+          28.47417320800014,
+          31.076212790969294
+        ],
+        "true_key_retained": [
+          true,
+          false
+        ]
+      },
+      "model": "BITREVERSE_JUMP",
+      "pair_index": 12,
+      "widest": null
+    },
+    {
+      "family": "ADD",
+      "first_unpowered": {
+        "POWERED": false,
+        "bits": 4.0,
+        "correct": [
+          1018,
+          0
+        ],
+        "count": 16,
+        "family": "ADD",
+        "model": "QUADRATIC_SORT_JUMP",
+        "null_keys": [
+          0,
+          null
+        ],
+        "null_seconds": [
+          28.351317042019218,
+          0
+        ],
+        "null_status": [
+          "COMPLETE",
+          "NULL_BUILD_ATTEMPT_CAP"
+        ],
+        "pair_index": 13,
+        "plant_keys": [
+          27,
+          0
+        ],
+        "plant_status": [
+          "COMPLETE",
+          "UNRESOLVED_TIME"
+        ],
+        "reason": "First unpowered rung: completion, retention,98%equivalence or strictnull requirement failed.",
+        "rung_index": 0,
+        "seconds": [
+          28.540910291019827,
+          30.054192666953895
+        ],
+        "true_key_retained": [
+          true,
+          false
+        ]
+      },
+      "model": "QUADRATIC_SORT_JUMP",
+      "pair_index": 13,
+      "widest": null
+    },
+    {
+      "family": "ADD",
+      "first_unpowered": {
+        "POWERED": false,
+        "bits": 4.0,
+        "correct": [
+          0,
+          0
+        ],
+        "count": 16,
+        "family": "ADD",
+        "model": "CUBIC_SORT_JUMP",
+        "null_keys": [
+          0,
+          0
+        ],
+        "null_seconds": [
+          31.198446874972433,
+          32.06433783296961
+        ],
+        "null_status": [
+          "UNRESOLVED_TIME",
+          "UNRESOLVED_TIME"
+        ],
+        "pair_index": 14,
+        "plant_keys": [
+          27,
+          27
+        ],
+        "plant_status": [
+          "UNRESOLVED_TIME",
+          "UNRESOLVED_TIME"
+        ],
+        "reason": "First unpowered rung: completion, retention,98%equivalence or strictnull requirement failed.",
+        "rung_index": 0,
+        "seconds": [
+          31.126688958029263,
+          30.604633207956795
+        ],
+        "true_key_retained": [
+          true,
+          true
+        ]
+      },
+      "model": "CUBIC_SORT_JUMP",
+      "pair_index": 14,
+      "widest": null
+    },
+    {
+      "family": "AFFINE",
+      "first_unpowered": {
+        "POWERED": false,
+        "bits": 4.0,
+        "correct": [
+          0,
+          0
+        ],
+        "count": 16,
+        "family": "AFFINE",
+        "model": "CUBIC",
+        "null_keys": [
+          0,
+          0
+        ],
+        "null_seconds": [
+          30.786946750013158,
+          30.307878666033503
+        ],
+        "null_status": [
+          "UNRESOLVED_TIME",
+          "UNRESOLVED_TIME"
+        ],
+        "pair_index": 15,
+        "plant_keys": [
+          27,
+          27
+        ],
+        "plant_status": [
+          "UNRESOLVED_TIME",
+          "UNRESOLVED_TIME"
+        ],
+        "reason": "First unpowered rung: completion, retention,98%equivalence or strictnull requirement failed.",
+        "rung_index": 0,
+        "seconds": [
+          30.311461250006687,
+          30.245708832982928
+        ],
+        "true_key_retained": [
+          true,
+          true
+        ]
+      },
+      "model": "CUBIC",
+      "pair_index": 15,
+      "widest": null
+    },
+    {
+      "family": "AFFINE",
+      "first_unpowered": {
+        "POWERED": false,
+        "bits": 4.0,
+        "correct": [
+          0,
+          0
+        ],
+        "count": 16,
+        "family": "AFFINE",
+        "model": "SEPTIC",
+        "null_keys": [
+          0,
+          0
+        ],
+        "null_seconds": [
+          31.389136541984044,
+          31.59458212502068
+        ],
+        "null_status": [
+          "UNRESOLVED_TIME",
+          "UNRESOLVED_TIME"
+        ],
+        "pair_index": 16,
+        "plant_keys": [
+          27,
+          27
+        ],
+        "plant_status": [
+          "UNRESOLVED_TIME",
+          "UNRESOLVED_TIME"
+        ],
+        "reason": "First unpowered rung: completion, retention,98%equivalence or strictnull requirement failed.",
+        "rung_index": 0,
+        "seconds": [
+          30.56707925000228,
+          31.522489790979307
+        ],
+        "true_key_retained": [
+          true,
+          true
+        ]
+      },
+      "model": "SEPTIC",
+      "pair_index": 16,
+      "widest": null
+    },
+    {
+      "family": "AFFINE",
+      "first_unpowered": {
+        "POWERED": false,
+        "bits": 4.0,
+        "correct": [
+          0,
+          0
+        ],
+        "count": 16,
+        "family": "AFFINE",
+        "model": "RECIPROCAL",
+        "null_keys": [
+          0,
+          0
+        ],
+        "null_seconds": [
+          30.999500999983866,
+          32.07263929100009
+        ],
+        "null_status": [
+          "UNRESOLVED_TIME",
+          "UNRESOLVED_TIME"
+        ],
+        "pair_index": 17,
+        "plant_keys": [
+          27,
+          27
+        ],
+        "plant_status": [
+          "UNRESOLVED_TIME",
+          "UNRESOLVED_TIME"
+        ],
+        "reason": "First unpowered rung: completion, retention,98%equivalence or strictnull requirement failed.",
+        "rung_index": 0,
+        "seconds": [
+          31.7375675420044,
+          30.110565625014715
+        ],
+        "true_key_retained": [
+          true,
+          true
+        ]
+      },
+      "model": "RECIPROCAL",
+      "pair_index": 17,
+      "widest": null
+    },
+    {
+      "family": "AFFINE",
+      "first_unpowered": {
+        "POWERED": false,
+        "bits": 4.0,
+        "correct": [
+          0,
+          0
+        ],
+        "count": 16,
+        "family": "AFFINE",
+        "model": "POWER_LADDER",
+        "null_keys": [
+          0,
+          0
+        ],
+        "null_seconds": [
+          32.03548474999843,
+          31.268159832980018
+        ],
+        "null_status": [
+          "UNRESOLVED_TIME",
+          "UNRESOLVED_TIME"
+        ],
+        "pair_index": 18,
+        "plant_keys": [
+          27,
+          27
+        ],
+        "plant_status": [
+          "UNRESOLVED_TIME",
+          "UNRESOLVED_TIME"
+        ],
+        "reason": "First unpowered rung: completion, retention,98%equivalence or strictnull requirement failed.",
+        "rung_index": 0,
+        "seconds": [
+          30.462035375006963,
+          31.540614291036036
+        ],
+        "true_key_retained": [
+          true,
+          true
+        ]
+      },
+      "model": "POWER_LADDER",
+      "pair_index": 18,
+      "widest": null
+    },
+    {
+      "family": "AFFINE",
+      "first_unpowered": {
+        "POWERED": false,
+        "bits": 4.0,
+        "correct": [
+          0,
+          0
+        ],
+        "count": 16,
+        "family": "AFFINE",
+        "model": "RECIPROCAL_SHIFT",
+        "null_keys": [
+          0,
+          0
+        ],
+        "null_seconds": [
+          31.374808375025168,
+          30.119140374998096
+        ],
+        "null_status": [
+          "UNRESOLVED_TIME",
+          "UNRESOLVED_TIME"
+        ],
+        "pair_index": 19,
+        "plant_keys": [
+          0,
+          27
+        ],
+        "plant_status": [
+          "UNRESOLVED_TIME",
+          "UNRESOLVED_TIME"
+        ],
+        "reason": "First unpowered rung: completion, retention,98%equivalence or strictnull requirement failed.",
+        "rung_index": 0,
+        "seconds": [
+          31.14914520800812,
+          30.918803833948914
+        ],
+        "true_key_retained": [
+          false,
+          true
+        ]
+      },
+      "model": "RECIPROCAL_SHIFT",
+      "pair_index": 19,
+      "widest": null
+    },
+    {
+      "family": "AFFINE",
+      "first_unpowered": {
+        "POWERED": false,
+        "bits": 4.0,
+        "correct": [
+          0,
+          0
+        ],
+        "count": 16,
+        "family": "AFFINE",
+        "model": "BITREVERSE",
+        "null_keys": [
+          0,
+          0
+        ],
+        "null_seconds": [
+          30.891056874999776,
+          31.07762716698926
+        ],
+        "null_status": [
+          "UNRESOLVED_TIME",
+          "UNRESOLVED_TIME"
+        ],
+        "pair_index": 20,
+        "plant_keys": [
+          27,
+          0
+        ],
+        "plant_status": [
+          "UNRESOLVED_TIME",
+          "UNRESOLVED_TIME"
+        ],
+        "reason": "First unpowered rung: completion, retention,98%equivalence or strictnull requirement failed.",
+        "rung_index": 0,
+        "seconds": [
+          31.560407250013668,
+          30.990649832994677
+        ],
+        "true_key_retained": [
+          true,
+          false
+        ]
+      },
+      "model": "BITREVERSE",
+      "pair_index": 20,
+      "widest": null
+    },
+    {
+      "family": "AFFINE",
+      "first_unpowered": {
+        "POWERED": false,
+        "bits": 4.0,
+        "correct": [
+          0,
+          1018
+        ],
+        "count": 16,
+        "family": "AFFINE",
+        "model": "TERNARY_REVERSE",
+        "null_keys": [
+          0,
+          0
+        ],
+        "null_seconds": [
+          29.309923125023488,
+          29.155457166954875
+        ],
+        "null_status": [
+          "COMPLETE",
+          "COMPLETE"
+        ],
+        "pair_index": 21,
+        "plant_keys": [
+          162,
+          108
+        ],
+        "plant_status": [
+          "UNRESOLVED_TIME",
+          "COMPLETE"
+        ],
+        "reason": "First unpowered rung: completion, retention,98%equivalence or strictnull requirement failed.",
+        "rung_index": 0,
+        "seconds": [
+          30.490272583032493,
+          29.134684332995676
+        ],
+        "true_key_retained": [
+          true,
+          true
+        ]
+      },
+      "model": "TERNARY_REVERSE",
+      "pair_index": 21,
+      "widest": null
+    },
+    {
+      "family": "AFFINE",
+      "first_unpowered": {
+        "POWERED": false,
+        "bits": 4.0,
+        "correct": [
+          0,
+          0
+        ],
+        "count": 16,
+        "family": "AFFINE",
+        "model": "FARO",
+        "null_keys": [
+          0,
+          0
+        ],
+        "null_seconds": [
+          30.698775249999017,
+          30.820758084009867
+        ],
+        "null_status": [
+          "UNRESOLVED_TIME",
+          "UNRESOLVED_TIME"
+        ],
+        "pair_index": 22,
+        "plant_keys": [
+          27,
+          27
+        ],
+        "plant_status": [
+          "UNRESOLVED_TIME",
+          "UNRESOLVED_TIME"
+        ],
+        "reason": "First unpowered rung: completion, retention,98%equivalence or strictnull requirement failed.",
+        "rung_index": 0,
+        "seconds": [
+          30.607090958976187,
+          30.714378042030148
+        ],
+        "true_key_retained": [
+          true,
+          true
+        ]
+      },
+      "model": "FARO",
+      "pair_index": 22,
+      "widest": null
+    },
+    {
+      "family": "AFFINE",
+      "first_unpowered": {
+        "POWERED": false,
+        "bits": 4.0,
+        "correct": [
+          0,
+          0
+        ],
+        "count": 16,
+        "family": "AFFINE",
+        "model": "QUADRATIC_SORT",
+        "null_keys": [
+          0,
+          0
+        ],
+        "null_seconds": [
+          31.085472666018177,
+          31.540390041016508
+        ],
+        "null_status": [
+          "UNRESOLVED_TIME",
+          "UNRESOLVED_TIME"
+        ],
+        "pair_index": 23,
+        "plant_keys": [
+          27,
+          27
+        ],
+        "plant_status": [
+          "UNRESOLVED_TIME",
+          "UNRESOLVED_TIME"
+        ],
+        "reason": "First unpowered rung: completion, retention,98%equivalence or strictnull requirement failed.",
+        "rung_index": 0,
+        "seconds": [
+          31.778551666007843,
+          31.811066999973264
+        ],
+        "true_key_retained": [
+          true,
+          true
+        ]
+      },
+      "model": "QUADRATIC_SORT",
+      "pair_index": 23,
+      "widest": null
+    },
+    {
+      "family": "AFFINE",
+      "first_unpowered": {
+        "POWERED": false,
+        "bits": 4.0,
+        "correct": [
+          0,
+          0
+        ],
+        "count": 16,
+        "family": "AFFINE",
+        "model": "GRAY",
+        "null_keys": [
+          0,
+          0
+        ],
+        "null_seconds": [
+          30.17641483299667,
+          32.22041812498355
+        ],
+        "null_status": [
+          "UNRESOLVED_TIME",
+          "UNRESOLVED_TIME"
+        ],
+        "pair_index": 24,
+        "plant_keys": [
+          0,
+          27
+        ],
+        "plant_status": [
+          "UNRESOLVED_TIME",
+          "UNRESOLVED_TIME"
+        ],
+        "reason": "First unpowered rung: completion, retention,98%equivalence or strictnull requirement failed.",
+        "rung_index": 0,
+        "seconds": [
+          31.789240499958396,
+          30.00054962496506
+        ],
+        "true_key_retained": [
+          false,
+          true
+        ]
+      },
+      "model": "GRAY",
+      "pair_index": 24,
+      "widest": null
+    },
+    {
+      "family": "AFFINE",
+      "first_unpowered": {
+        "POWERED": false,
+        "bits": 4.0,
+        "correct": [
+          0,
+          0
+        ],
+        "count": 16,
+        "family": "AFFINE",
+        "model": "CUBIC_JUMP",
+        "null_keys": [
+          0,
+          0
+        ],
+        "null_seconds": [
+          30.84205066697905,
+          31.5774098749971
+        ],
+        "null_status": [
+          "UNRESOLVED_TIME",
+          "UNRESOLVED_TIME"
+        ],
+        "pair_index": 25,
+        "plant_keys": [
+          27,
+          27
+        ],
+        "plant_status": [
+          "UNRESOLVED_TIME",
+          "UNRESOLVED_TIME"
+        ],
+        "reason": "First unpowered rung: completion, retention,98%equivalence or strictnull requirement failed.",
+        "rung_index": 0,
+        "seconds": [
+          32.276443583949,
+          30.65573141700588
+        ],
+        "true_key_retained": [
+          true,
+          true
+        ]
+      },
+      "model": "CUBIC_JUMP",
+      "pair_index": 25,
+      "widest": null
+    },
+    {
+      "family": "AFFINE",
+      "first_unpowered": {
+        "POWERED": false,
+        "bits": 4.0,
+        "correct": [
+          0,
+          0
+        ],
+        "count": 16,
+        "family": "AFFINE",
+        "model": "POWER_LADDER_JUMP",
+        "null_keys": [
+          0,
+          0
+        ],
+        "null_seconds": [
+          31.326521040988155,
+          30.353585042001214
+        ],
+        "null_status": [
+          "UNRESOLVED_TIME",
+          "UNRESOLVED_TIME"
+        ],
+        "pair_index": 26,
+        "plant_keys": [
+          27,
+          27
+        ],
+        "plant_status": [
+          "UNRESOLVED_TIME",
+          "UNRESOLVED_TIME"
+        ],
+        "reason": "First unpowered rung: completion, retention,98%equivalence or strictnull requirement failed.",
+        "rung_index": 0,
+        "seconds": [
+          30.204603332967963,
+          30.196486999979243
+        ],
+        "true_key_retained": [
+          true,
+          true
+        ]
+      },
+      "model": "POWER_LADDER_JUMP",
+      "pair_index": 26,
+      "widest": null
+    },
+    {
+      "family": "AFFINE",
+      "first_unpowered": {
+        "POWERED": false,
+        "bits": 4.0,
+        "correct": [
+          0,
+          0
+        ],
+        "count": 16,
+        "family": "AFFINE",
+        "model": "BITREVERSE_JUMP",
+        "null_keys": [
+          0,
+          0
+        ],
+        "null_seconds": [
+          31.391153333010152,
+          30.08324554201681
+        ],
+        "null_status": [
+          "UNRESOLVED_TIME",
+          "UNRESOLVED_TIME"
+        ],
+        "pair_index": 27,
+        "plant_keys": [
+          0,
+          27
+        ],
+        "plant_status": [
+          "UNRESOLVED_TIME",
+          "UNRESOLVED_TIME"
+        ],
+        "reason": "First unpowered rung: completion, retention,98%equivalence or strictnull requirement failed.",
+        "rung_index": 0,
+        "seconds": [
+          30.092717583000194,
+          31.64500608301023
+        ],
+        "true_key_retained": [
+          false,
+          true
+        ]
+      },
+      "model": "BITREVERSE_JUMP",
+      "pair_index": 27,
+      "widest": null
+    },
+    {
+      "family": "AFFINE",
+      "first_unpowered": {
+        "POWERED": false,
+        "bits": 4.0,
+        "correct": [
+          0,
+          0
+        ],
+        "count": 16,
+        "family": "AFFINE",
+        "model": "QUADRATIC_SORT_JUMP",
+        "null_keys": [
+          null,
+          0
+        ],
+        "null_seconds": [
+          0,
+          30.165169916988816
+        ],
+        "null_status": [
+          "NULL_LAW_INFEASIBLE",
+          "UNRESOLVED_TIME"
+        ],
+        "pair_index": 28,
+        "plant_keys": [
+          27,
+          27
+        ],
+        "plant_status": [
+          "UNRESOLVED_TIME",
+          "UNRESOLVED_TIME"
+        ],
+        "reason": "First unpowered rung: completion, retention,98%equivalence or strictnull requirement failed.",
+        "rung_index": 0,
+        "seconds": [
+          30.103562417032663,
+          31.433233999996446
+        ],
+        "true_key_retained": [
+          true,
+          true
+        ]
+      },
+      "model": "QUADRATIC_SORT_JUMP",
+      "pair_index": 28,
+      "widest": null
+    },
+    {
+      "family": "AFFINE",
+      "first_unpowered": {
+        "POWERED": false,
+        "bits": 4.0,
+        "correct": [
+          0,
+          0
+        ],
+        "count": 16,
+        "family": "AFFINE",
+        "model": "CUBIC_SORT_JUMP",
+        "null_keys": [
+          null,
+          0
+        ],
+        "null_seconds": [
+          0,
+          31.299179833964445
+        ],
+        "null_status": [
+          "NULL_LAW_INFEASIBLE",
+          "UNRESOLVED_TIME"
+        ],
+        "pair_index": 29,
+        "plant_keys": [
+          27,
+          27
+        ],
+        "plant_status": [
+          "UNRESOLVED_TIME",
+          "UNRESOLVED_TIME"
+        ],
+        "reason": "First unpowered rung: completion, retention,98%equivalence or strictnull requirement failed.",
+        "rung_index": 0,
+        "seconds": [
+          30.149431583005935,
+          31.726753333001398
+        ],
+        "true_key_retained": [
+          true,
+          true
+        ]
+      },
+      "model": "CUBIC_SORT_JUMP",
+      "pair_index": 29,
+      "widest": null
+    },
+    {
+      "family": "BANK",
+      "first_unpowered": {
+        "POWERED": false,
+        "bits": 4.0,
+        "correct": [
+          0,
+          0
+        ],
+        "count": 16,
+        "family": "BANK",
+        "model": "CUBIC",
+        "null_keys": [
+          0,
+          0
+        ],
+        "null_seconds": [
+          30.71233458298957,
+          31.026051125023514
+        ],
+        "null_status": [
+          "UNRESOLVED_TIME",
+          "UNRESOLVED_TIME"
+        ],
+        "pair_index": 30,
+        "plant_keys": [
+          27,
+          27
+        ],
+        "plant_status": [
+          "UNRESOLVED_TIME",
+          "UNRESOLVED_TIME"
+        ],
+        "reason": "First unpowered rung: completion, retention,98%equivalence or strictnull requirement failed.",
+        "rung_index": 0,
+        "seconds": [
+          31.20673708303366,
+          31.106672333029564
+        ],
+        "true_key_retained": [
+          true,
+          true
+        ]
+      },
+      "model": "CUBIC",
+      "pair_index": 30,
+      "widest": null
+    },
+    {
+      "family": "BANK",
+      "first_unpowered": {
+        "POWERED": false,
+        "bits": 4.0,
+        "correct": [
+          0,
+          0
+        ],
+        "count": 16,
+        "family": "BANK",
+        "model": "SEPTIC",
+        "null_keys": [
+          null,
+          0
+        ],
+        "null_seconds": [
+          0,
+          31.599581666989252
+        ],
+        "null_status": [
+          "NULL_LAW_INFEASIBLE",
+          "UNRESOLVED_TIME"
+        ],
+        "pair_index": 31,
+        "plant_keys": [
+          27,
+          27
+        ],
+        "plant_status": [
+          "UNRESOLVED_TIME",
+          "UNRESOLVED_TIME"
+        ],
+        "reason": "First unpowered rung: completion, retention,98%equivalence or strictnull requirement failed.",
+        "rung_index": 0,
+        "seconds": [
+          32.04608470801031,
+          30.130574457987677
+        ],
+        "true_key_retained": [
+          true,
+          true
+        ]
+      },
+      "model": "SEPTIC",
+      "pair_index": 31,
+      "widest": null
+    },
+    {
+      "family": "BANK",
+      "first_unpowered": {
+        "POWERED": false,
+        "bits": 4.0,
+        "correct": [
+          0,
+          0
+        ],
+        "count": 16,
+        "family": "BANK",
+        "model": "RECIPROCAL",
+        "null_keys": [
+          0,
+          0
+        ],
+        "null_seconds": [
+          30.42191295902012,
+          30.905594249954447
+        ],
+        "null_status": [
+          "UNRESOLVED_TIME",
+          "UNRESOLVED_TIME"
+        ],
+        "pair_index": 32,
+        "plant_keys": [
+          0,
+          27
+        ],
+        "plant_status": [
+          "UNRESOLVED_TIME",
+          "UNRESOLVED_TIME"
+        ],
+        "reason": "First unpowered rung: completion, retention,98%equivalence or strictnull requirement failed.",
+        "rung_index": 0,
+        "seconds": [
+          32.03107758297119,
+          31.988362165982835
+        ],
+        "true_key_retained": [
+          false,
+          true
+        ]
+      },
+      "model": "RECIPROCAL",
+      "pair_index": 32,
+      "widest": null
+    },
+    {
+      "family": "BANK",
+      "first_unpowered": {
+        "POWERED": false,
+        "bits": 4.0,
+        "correct": [
+          0,
+          0
+        ],
+        "count": 16,
+        "family": "BANK",
+        "model": "POWER_LADDER",
+        "null_keys": [
+          0,
+          0
+        ],
+        "null_seconds": [
+          30.049397375027183,
+          31.43943870899966
+        ],
+        "null_status": [
+          "UNRESOLVED_TIME",
+          "UNRESOLVED_TIME"
+        ],
+        "pair_index": 33,
+        "plant_keys": [
+          0,
+          27
+        ],
+        "plant_status": [
+          "UNRESOLVED_TIME",
+          "UNRESOLVED_TIME"
+        ],
+        "reason": "First unpowered rung: completion, retention,98%equivalence or strictnull requirement failed.",
+        "rung_index": 0,
+        "seconds": [
+          30.756688000052236,
+          32.07207508303691
+        ],
+        "true_key_retained": [
+          false,
+          true
+        ]
+      },
+      "model": "POWER_LADDER",
+      "pair_index": 33,
+      "widest": null
+    },
+    {
+      "family": "BANK",
+      "first_unpowered": {
+        "POWERED": false,
+        "bits": 4.0,
+        "correct": [
+          0,
+          0
+        ],
+        "count": 16,
+        "family": "BANK",
+        "model": "RECIPROCAL_SHIFT",
+        "null_keys": [
+          0,
+          0
+        ],
+        "null_seconds": [
+          31.01353504200233,
+          31.40940895798849
+        ],
+        "null_status": [
+          "UNRESOLVED_TIME",
+          "UNRESOLVED_TIME"
+        ],
+        "pair_index": 34,
+        "plant_keys": [
+          27,
+          27
+        ],
+        "plant_status": [
+          "UNRESOLVED_TIME",
+          "UNRESOLVED_TIME"
+        ],
+        "reason": "First unpowered rung: completion, retention,98%equivalence or strictnull requirement failed.",
+        "rung_index": 0,
+        "seconds": [
+          31.77847845898941,
+          30.41237329202704
+        ],
+        "true_key_retained": [
+          true,
+          true
+        ]
+      },
+      "model": "RECIPROCAL_SHIFT",
+      "pair_index": 34,
+      "widest": null
+    },
+    {
+      "family": "BANK",
+      "first_unpowered": {
+        "POWERED": false,
+        "bits": 4.0,
+        "correct": [
+          0,
+          0
+        ],
+        "count": 16,
+        "family": "BANK",
+        "model": "BITREVERSE",
+        "null_keys": [
+          0,
+          0
+        ],
+        "null_seconds": [
+          30.632410165970214,
+          30.07371249998687
+        ],
+        "null_status": [
+          "UNRESOLVED_TIME",
+          "UNRESOLVED_TIME"
+        ],
+        "pair_index": 35,
+        "plant_keys": [
+          0,
+          27
+        ],
+        "plant_status": [
+          "UNRESOLVED_TIME",
+          "UNRESOLVED_TIME"
+        ],
+        "reason": "First unpowered rung: completion, retention,98%equivalence or strictnull requirement failed.",
+        "rung_index": 0,
+        "seconds": [
+          31.407259083003737,
+          30.13410704099806
+        ],
+        "true_key_retained": [
+          false,
+          true
+        ]
+      },
+      "model": "BITREVERSE",
+      "pair_index": 35,
+      "widest": null
+    },
+    {
+      "family": "BANK",
+      "first_unpowered": {
+        "POWERED": false,
+        "bits": 4.0,
+        "correct": [
+          0,
+          0
+        ],
+        "count": 16,
+        "family": "BANK",
+        "model": "TERNARY_REVERSE",
+        "null_keys": [
+          0,
+          0
+        ],
+        "null_seconds": [
+          31.744248916045763,
+          31.407954791968223
+        ],
+        "null_status": [
+          "UNRESOLVED_TIME",
+          "UNRESOLVED_TIME"
+        ],
+        "pair_index": 36,
+        "plant_keys": [
+          0,
+          0
+        ],
+        "plant_status": [
+          "UNRESOLVED_TIME",
+          "UNRESOLVED_TIME"
+        ],
+        "reason": "First unpowered rung: completion, retention,98%equivalence or strictnull requirement failed.",
+        "rung_index": 0,
+        "seconds": [
+          30.101179625024088,
+          31.79943683295278
+        ],
+        "true_key_retained": [
+          false,
+          false
+        ]
+      },
+      "model": "TERNARY_REVERSE",
+      "pair_index": 36,
+      "widest": null
+    },
+    {
+      "family": "BANK",
+      "first_unpowered": {
+        "POWERED": false,
+        "bits": 4.0,
+        "correct": [
+          0,
+          0
+        ],
+        "count": 16,
+        "family": "BANK",
+        "model": "FARO",
+        "null_keys": [
+          0,
+          0
+        ],
+        "null_seconds": [
+          30.219801958010066,
+          31.056887292012107
+        ],
+        "null_status": [
+          "UNRESOLVED_TIME",
+          "UNRESOLVED_TIME"
+        ],
+        "pair_index": 37,
+        "plant_keys": [
+          27,
+          27
+        ],
+        "plant_status": [
+          "UNRESOLVED_TIME",
+          "UNRESOLVED_TIME"
+        ],
+        "reason": "First unpowered rung: completion, retention,98%equivalence or strictnull requirement failed.",
+        "rung_index": 0,
+        "seconds": [
+          30.974201833014376,
+          30.598450874967966
+        ],
+        "true_key_retained": [
+          true,
+          true
+        ]
+      },
+      "model": "FARO",
+      "pair_index": 37,
+      "widest": null
+    },
+    {
+      "family": "BANK",
+      "first_unpowered": {
+        "POWERED": false,
+        "bits": 4.0,
+        "correct": [
+          0,
+          0
+        ],
+        "count": 16,
+        "family": "BANK",
+        "model": "QUADRATIC_SORT",
+        "null_keys": [
+          0,
+          0
+        ],
+        "null_seconds": [
+          31.371734916989226,
+          30.78708799998276
+        ],
+        "null_status": [
+          "UNRESOLVED_TIME",
+          "UNRESOLVED_TIME"
+        ],
+        "pair_index": 38,
+        "plant_keys": [
+          0,
+          27
+        ],
+        "plant_status": [
+          "UNRESOLVED_TIME",
+          "UNRESOLVED_TIME"
+        ],
+        "reason": "First unpowered rung: completion, retention,98%equivalence or strictnull requirement failed.",
+        "rung_index": 0,
+        "seconds": [
+          30.657029000052717,
+          31.341077250021044
+        ],
+        "true_key_retained": [
+          false,
+          true
+        ]
+      },
+      "model": "QUADRATIC_SORT",
+      "pair_index": 38,
+      "widest": null
+    },
+    {
+      "family": "BANK",
+      "first_unpowered": {
+        "POWERED": false,
+        "bits": 4.0,
+        "correct": [
+          0,
+          0
+        ],
+        "count": 16,
+        "family": "BANK",
+        "model": "GRAY",
+        "null_keys": [
+          0,
+          0
+        ],
+        "null_seconds": [
+          31.019665500032715,
+          30.373551958007738
+        ],
+        "null_status": [
+          "UNRESOLVED_TIME",
+          "UNRESOLVED_TIME"
+        ],
+        "pair_index": 39,
+        "plant_keys": [
+          27,
+          27
+        ],
+        "plant_status": [
+          "UNRESOLVED_TIME",
+          "UNRESOLVED_TIME"
+        ],
+        "reason": "First unpowered rung: completion, retention,98%equivalence or strictnull requirement failed.",
+        "rung_index": 0,
+        "seconds": [
+          31.103332333033904,
+          30.42933745897608
+        ],
+        "true_key_retained": [
+          true,
+          true
+        ]
+      },
+      "model": "GRAY",
+      "pair_index": 39,
+      "widest": null
+    },
+    {
+      "family": "BANK",
+      "first_unpowered": {
+        "POWERED": false,
+        "bits": 4.0,
+        "correct": [
+          0,
+          0
+        ],
+        "count": 16,
+        "family": "BANK",
+        "model": "CUBIC_JUMP",
+        "null_keys": [
+          0,
+          0
+        ],
+        "null_seconds": [
+          31.060702999995556,
+          30.349196666968055
+        ],
+        "null_status": [
+          "UNRESOLVED_TIME",
+          "UNRESOLVED_TIME"
+        ],
+        "pair_index": 40,
+        "plant_keys": [
+          27,
+          27
+        ],
+        "plant_status": [
+          "UNRESOLVED_TIME",
+          "UNRESOLVED_TIME"
+        ],
+        "reason": "First unpowered rung: completion, retention,98%equivalence or strictnull requirement failed.",
+        "rung_index": 0,
+        "seconds": [
+          31.693582792009693,
+          32.006201957992744
+        ],
+        "true_key_retained": [
+          true,
+          true
+        ]
+      },
+      "model": "CUBIC_JUMP",
+      "pair_index": 40,
+      "widest": null
+    },
+    {
+      "family": "BANK",
+      "first_unpowered": {
+        "POWERED": false,
+        "bits": 4.0,
+        "correct": [
+          0,
+          0
+        ],
+        "count": 16,
+        "family": "BANK",
+        "model": "POWER_LADDER_JUMP",
+        "null_keys": [
+          0,
+          0
+        ],
+        "null_seconds": [
+          30.91448187502101,
+          30.865179417014588
+        ],
+        "null_status": [
+          "UNRESOLVED_TIME",
+          "UNRESOLVED_TIME"
+        ],
+        "pair_index": 41,
+        "plant_keys": [
+          27,
+          27
+        ],
+        "plant_status": [
+          "UNRESOLVED_TIME",
+          "UNRESOLVED_TIME"
+        ],
+        "reason": "First unpowered rung: completion, retention,98%equivalence or strictnull requirement failed.",
+        "rung_index": 0,
+        "seconds": [
+          31.71900787501363,
+          30.210839957988355
+        ],
+        "true_key_retained": [
+          true,
+          true
+        ]
+      },
+      "model": "POWER_LADDER_JUMP",
+      "pair_index": 41,
+      "widest": null
+    },
+    {
+      "family": "BANK",
+      "first_unpowered": {
+        "POWERED": false,
+        "bits": 4.0,
+        "correct": [
+          0,
+          0
+        ],
+        "count": 16,
+        "family": "BANK",
+        "model": "BITREVERSE_JUMP",
+        "null_keys": [
+          0,
+          0
+        ],
+        "null_seconds": [
+          31.615052707958966,
+          30.492597666976508
+        ],
+        "null_status": [
+          "UNRESOLVED_TIME",
+          "UNRESOLVED_TIME"
+        ],
+        "pair_index": 42,
+        "plant_keys": [
+          0,
+          0
+        ],
+        "plant_status": [
+          "UNRESOLVED_TIME",
+          "UNRESOLVED_TIME"
+        ],
+        "reason": "First unpowered rung: completion, retention,98%equivalence or strictnull requirement failed.",
+        "rung_index": 0,
+        "seconds": [
+          31.201080917031504,
+          30.186308250005823
+        ],
+        "true_key_retained": [
+          false,
+          false
+        ]
+      },
+      "model": "BITREVERSE_JUMP",
+      "pair_index": 42,
+      "widest": null
+    },
+    {
+      "family": "BANK",
+      "first_unpowered": {
+        "POWERED": false,
+        "bits": 4.0,
+        "correct": [
+          0,
+          0
+        ],
+        "count": 16,
+        "family": "BANK",
+        "model": "QUADRATIC_SORT_JUMP",
+        "null_keys": [
+          0,
+          null
+        ],
+        "null_seconds": [
+          32.22764350002399,
+          0
+        ],
+        "null_status": [
+          "UNRESOLVED_TIME",
+          "NULL_LAW_INFEASIBLE"
+        ],
+        "pair_index": 43,
+        "plant_keys": [
+          0,
+          0
+        ],
+        "plant_status": [
+          "UNRESOLVED_TIME",
+          "UNRESOLVED_TIME"
+        ],
+        "reason": "First unpowered rung: completion, retention,98%equivalence or strictnull requirement failed.",
+        "rung_index": 0,
+        "seconds": [
+          31.10534208297031,
+          31.465738916944247
+        ],
+        "true_key_retained": [
+          false,
+          false
+        ]
+      },
+      "model": "QUADRATIC_SORT_JUMP",
+      "pair_index": 43,
+      "widest": null
+    },
+    {
+      "family": "BANK",
+      "first_unpowered": {
+        "POWERED": false,
+        "bits": 4.0,
+        "correct": [
+          0,
+          0
+        ],
+        "count": 16,
+        "family": "BANK",
+        "model": "CUBIC_SORT_JUMP",
+        "null_keys": [
+          0,
+          0
+        ],
+        "null_seconds": [
+          31.336393625009805,
+          31.20334070897661
+        ],
+        "null_status": [
+          "UNRESOLVED_TIME",
+          "UNRESOLVED_TIME"
+        ],
+        "pair_index": 44,
+        "plant_keys": [
+          27,
+          27
+        ],
+        "plant_status": [
+          "UNRESOLVED_TIME",
+          "UNRESOLVED_TIME"
+        ],
+        "reason": "First unpowered rung: completion, retention,98%equivalence or strictnull requirement failed.",
+        "rung_index": 0,
+        "seconds": [
+          30.08174545899965,
+          30.289617915987037
+        ],
+        "true_key_retained": [
+          true,
+          true
+        ]
+      },
+      "model": "CUBIC_SORT_JUMP",
+      "pair_index": 44,
+      "widest": null
+    },
+    {
+      "family": "SCALE",
+      "first_unpowered": {
+        "POWERED": false,
+        "bits": 4.0,
+        "correct": [
+          0,
+          0
+        ],
+        "count": 16,
+        "family": "SCALE",
+        "model": "CUBIC_JUMP",
+        "null_keys": [
+          0,
+          0
+        ],
+        "null_seconds": [
+          30.64682070899289,
+          31.125006457965355
+        ],
+        "null_status": [
+          "UNRESOLVED_TIME",
+          "UNRESOLVED_TIME"
+        ],
+        "pair_index": 45,
+        "plant_keys": [
+          0,
+          27
+        ],
+        "plant_status": [
+          "UNRESOLVED_TIME",
+          "UNRESOLVED_TIME"
+        ],
+        "reason": "First unpowered rung: completion, retention,98%equivalence or strictnull requirement failed.",
+        "rung_index": 0,
+        "seconds": [
+          30.238503792032134,
+          31.678299040999264
+        ],
+        "true_key_retained": [
+          false,
+          true
+        ]
+      },
+      "model": "CUBIC_JUMP",
+      "pair_index": 45,
+      "widest": null
+    },
+    {
+      "family": "SCALE",
+      "first_unpowered": {
+        "POWERED": false,
+        "bits": 4.0,
+        "correct": [
+          0,
+          1018
+        ],
+        "count": 16,
+        "family": "SCALE",
+        "model": "POWER_LADDER_JUMP",
+        "null_keys": [
+          0,
+          null
+        ],
+        "null_seconds": [
+          31.152263208001386,
+          0
+        ],
+        "null_status": [
+          "UNRESOLVED_TIME",
+          "NULL_LAW_INFEASIBLE"
+        ],
+        "pair_index": 46,
+        "plant_keys": [
+          27,
+          27
+        ],
+        "plant_status": [
+          "UNRESOLVED_TIME",
+          "COMPLETE"
+        ],
+        "reason": "First unpowered rung: completion, retention,98%equivalence or strictnull requirement failed.",
+        "rung_index": 0,
+        "seconds": [
+          30.525353665987495,
+          29.90027033298975
+        ],
+        "true_key_retained": [
+          true,
+          true
+        ]
+      },
+      "model": "POWER_LADDER_JUMP",
+      "pair_index": 46,
+      "widest": null
+    },
+    {
+      "family": "SCALE",
+      "first_unpowered": {
+        "POWERED": false,
+        "bits": 4.0,
+        "correct": [
+          0,
+          0
+        ],
+        "count": 16,
+        "family": "SCALE",
+        "model": "BITREVERSE_JUMP",
+        "null_keys": [
+          0,
+          0
+        ],
+        "null_seconds": [
+          29.821964374976233,
+          31.600240333005786
+        ],
+        "null_status": [
+          "COMPLETE",
+          "UNRESOLVED_TIME"
+        ],
+        "pair_index": 47,
+        "plant_keys": [
+          27,
+          0
+        ],
+        "plant_status": [
+          "UNRESOLVED_TIME",
+          "UNRESOLVED_TIME"
+        ],
+        "reason": "First unpowered rung: completion, retention,98%equivalence or strictnull requirement failed.",
+        "rung_index": 0,
+        "seconds": [
+          30.07095104199834,
+          30.135527332953643
+        ],
+        "true_key_retained": [
+          true,
+          false
+        ]
+      },
+      "model": "BITREVERSE_JUMP",
+      "pair_index": 47,
+      "widest": null
+    },
+    {
+      "family": "SCALE",
+      "first_unpowered": {
+        "POWERED": false,
+        "bits": 4.0,
+        "correct": [
+          0,
+          0
+        ],
+        "count": 16,
+        "family": "SCALE",
+        "model": "QUADRATIC_SORT_JUMP",
+        "null_keys": [
+          null,
+          null
+        ],
+        "null_seconds": [
+          0,
+          0
+        ],
+        "null_status": [
+          "NULL_LAW_INFEASIBLE",
+          "NULL_LAW_INFEASIBLE"
+        ],
+        "pair_index": 48,
+        "plant_keys": [
+          27,
+          27
+        ],
+        "plant_status": [
+          "UNRESOLVED_TIME",
+          "UNRESOLVED_TIME"
+        ],
+        "reason": "First unpowered rung: completion, retention,98%equivalence or strictnull requirement failed.",
+        "rung_index": 0,
+        "seconds": [
+          30.37545404100092,
+          30.123372290981933
+        ],
+        "true_key_retained": [
+          true,
+          true
+        ]
+      },
+      "model": "QUADRATIC_SORT_JUMP",
+      "pair_index": 48,
+      "widest": null
+    },
+    {
+      "family": "SCALE",
+      "first_unpowered": {
+        "POWERED": false,
+        "bits": 4.0,
+        "correct": [
+          0,
+          0
+        ],
+        "count": 16,
+        "family": "SCALE",
+        "model": "CUBIC_SORT_JUMP",
+        "null_keys": [
+          0,
+          0
+        ],
+        "null_seconds": [
+          31.128656167013105,
+          28.240763791953214
+        ],
+        "null_status": [
+          "UNRESOLVED_TIME",
+          "COMPLETE"
+        ],
+        "pair_index": 49,
+        "plant_keys": [
+          27,
+          27
+        ],
+        "plant_status": [
+          "UNRESOLVED_TIME",
+          "UNRESOLVED_TIME"
+        ],
+        "reason": "First unpowered rung: completion, retention,98%equivalence or strictnull requirement failed.",
+        "rung_index": 0,
+        "seconds": [
+          30.851853459025733,
+          30.172246416972484
+        ],
+        "true_key_retained": [
+          true,
+          true
+        ]
+      },
+      "model": "CUBIC_SORT_JUMP",
+      "pair_index": 49,
+      "widest": null
+    }
+  ],
+  "workers": 2
+}
