@@ -1,6 +1,6 @@
-## November 6, 2026 — REDGATE step 1146 (in progress)
+## November 6, 2026 — REDGATE step 1146
 
-We are checking the earlier paid-wheel puzzle tests with a separately written program. The new program builds its legality checks from forward wheel emissions. The source audit records the exact public books and earlier reservations that were accessible. One overly broad specification read exposed the old solver, so this review cannot claim an untouched clean room. The next step is to compare counts and synthetic ciphertexts before opening the Eye packet.
+We rebuilt the counting and wheel puzzle programs and reproduced every earlier planted ciphertext with a committed packet. The new search matched exhaustive small puzzles, but the four previously gated designs each passed only two of the four new recovery cases. Every tested Eye design rejected the complete message packet, and no readable Eye text appeared. All earlier certificates passed within their stated scope, including the extra carry observations needed by the chained design. A disclosed read of the earlier solver limits the clean-room claim, so the next task is an unexposed review from the complete exported specifications.
 
 ## November 6, 2026 — CRIBNAME2 step 1139
 
@@ -25592,3 +25592,31 @@ An exact shared-prefix table agrees with all 20 reduced packets and 9,600 exhaus
 NEXT: Compare an exact inverse-position circuit against the forward table circuit on the same sealed synthetic horizon packets, retaining all bijective namings.
 
 <!-- END_STEP1138 -->
+
+<!-- BEGIN_STEP1146 -->
+## REDGATE step 1146 — rebuild, fresh gates and exact legality
+
+|Tier|ID|Hypothesis and test|Result and scope|
+|---|---|---|---|
+|1|1146-COUNT|Paid key counts, reach and aliases reproduce admission.|AGREES: 18 records, 39 comparisons, 1,088 historical horizons, 27,200 finite tuples; zero numerical disagreements. [Report](REDGATE_20261106.md).|
+|1|1146-ENC|Rebuilt forward wheels reproduce committed plants.|AGREES: 68 packets and 69,836 glyphs byte-identical; no original runtime invoked. [Report](REDGATE_20261106.md).|
+|1|1146-SAT|Forward Boolean clauses preserve complete reduced puzzle sets.|102 sets agree; 34 proved faults reject and 34 mutants accept. Clean-room assurance is PARTIAL after disclosed solver exposure. [Report](REDGATE_20261106.md).|
+|1|1146-POWER|Fresh hidden paid keys recover while strict nulls reject.|11 FULL_POWERED, 6 EXCLUSION_POWERED, zero WALL; 34 plants SAT and 34 nulls UNSAT. [Report](REDGATE_20261106.md).|
+|1|1146-GATE|Fresh frozen owner gates replicate recovery accuracy.|4/11 gates pass; three original Marathon targets and the chain each FAIL at 2/4. All 44 strict nulls UNSAT; no redraw. [Report](REDGATE_20261106.md).|
+|1|1146-EYE|One frozen call per paid design decides exact legality.|NOTHING readable: 17 parent and 68 strict-null calls UNSAT; 4 gated and 13 UNGATED. Seven historical deaths agree; first deaths 132–181; iid rate 0/64 each. [Report](REDGATE_20261106.md).|
+|1|1146-CORE|Historical sparse certificates have valid deletion witnesses.|35 scope agreements; 100 reset and 16 conditional deletions SAT. Expanded chain cores have 5/5/5/6/5 physical cells, with 26 deletions SAT. [Report](REDGATE_20261106.md).|
+|1|1146-REPLAY|Fresh seeds, selected keys and original pins reproduce.|78 plants and 78 nulls replay; 156 literal keys over 160,212 characters; 68 historical packets separate; pins unchanged. [Report](REDGATE_20261106.md).|
+
+NEXT: Run an unexposed executor against the complete exported model and source specifications to finish the clean-room audit.
+<!-- END_STEP1146 -->
+
+<!-- FOLDED_step1147_IDEAS_ROWS -->
+# Step1147 PBANK
+
+Paid letter-bank controls and counting are in progress. Eye inputs remain closed.
+
+
+<!-- FOLDED_step1148_IDEAS_ROWS -->
+# Step 1148 FAMDIV
+
+Chained puzzle keys are being compared with independent resets in placement order. No Eye payload has been imported.
