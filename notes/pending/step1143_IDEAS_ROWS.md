@@ -1,4 +1,4 @@
-Step 1143 tested 12 new text-driven rules and the 7 unchanged deferred designs, with 4 new admissions and {'EXCLUSION_POWERED': 7, 'FULL_POWERED': 4} across the unknown-key pilots. 2/4 fresh owner gates passed; Eye results were {'EXACT_EXCLUSION': 11}, with no readable Eye text.
+Step 1143 tested 12 new text-driven rules and all 7 deferred designs, admitting 4 new rules and powering 11 pilots (4 FULL_POWERED, 7 EXCLUSION_POWERED). 2 of 4 owner gates passed; all 11 Eye routes were excluded, and no readable text appeared.
 
 | Tier | Rule / family | Outcome | Evidence |
 |---|---|---|---|

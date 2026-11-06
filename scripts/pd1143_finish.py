@@ -97,8 +97,26 @@ def preserve():
     shared=['notes/IDEAS.md','README.md','AGENTS.md','data/research-map.json','research-map.html']
     ownchanges=subprocess.check_output(['git','diff','--name-only','a80f9cfe9','HEAD','--','scripts/pd1143_*','results/phasedrive_1143_20261106','notes/PHASEDRIVE_20261106.md','notes/pending/step1143_IDEAS_ROWS.md'],cwd=ROOT,text=True).splitlines()
     write(R/'PRESERVATION1143.json',dict(status='PASS',historical_pins=checks,frozen_runtime=runtime,owner_rule_unchanged=True,countgate_functions_AST_identical=True,shared_files_not_edited_by_task=shared,owned_changed_paths=ownchanges,scope='Concurrent remote lane updates are not task edits. This task writes only owned pd1143 paths and its pending row file. No other-clone write, no private fixture, no cn1139/cx1142/long-job scientific content or generated queue input.'))
-    files=[pin(p) for p in sorted(G.rglob('*')) if p.is_file() and p!=G/'manifest.json'];manifest=G/'manifest.json';write(manifest,dict(files=files,generated_only=True,command='python -B scripts/pd1143_finish.py replay; for originalEye outputs use only the already frozenStage5records, no second original import.'))
-    write(R/'GENERATED_MANIFEST1143.json',dict(files=len(files),bytes=sum(p['bytes'] for p in files),manifest=pin(manifest),books=pin(R/'SOURCES1143.json'),command='python -B scripts/pd1143_finish.py replay',bulk_location='generated/pd1143 ignored; no binaries or plaintext bulk committed.'))
+    eye_pins={}
+    def collect_pins(value):
+        if isinstance(value,dict):
+            if {'path','bytes','sha256'}<=value.keys():eye_pins[value['path']]=value
+            for child in value.values():collect_pins(child)
+        elif isinstance(value,list):
+            for child in value:collect_pins(child)
+    for name in ['EYE_INPUT_SEAL1143.json','EYE_OUTPUT_SEAL1143.json','EYE_NULL_SEED_REPLAY1143.json']:
+        collect_pins(read(R/name))
+    files=[];reused=0
+    for p in sorted(G.rglob('*')):
+        if not p.is_file() or p==G/'manifest.json':continue
+        relative=str(p.relative_to(ROOT))
+        if relative in eye_pins:
+            record=eye_pins[relative];assert p.stat().st_size==record['bytes'];files.append(record);reused+=1
+        else:
+            assert not (p.name.startswith(('EYE_','Eye_null_','final_'))),'MISSING_STAGE5_PIN:'+relative
+            files.append(pin(p))
+    manifest=G/'manifest.json';write(manifest,dict(files=files,Eye_hash_policy='Reuse Stage5recordedhashes and currentstat sizes; noStage6Eye-derivedbyte reads.',Eye_pins_reused=reused,generated_only=True,command='python -B scripts/pd1143_finish.py replay; for originalEye outputs use only the already frozenStage5records, no second original import.'))
+    write(R/'GENERATED_MANIFEST1143.json',dict(files=len(files),bytes=sum(p['bytes'] for p in files),manifest=pin(manifest),books=pin(R/'SOURCES1143.json'),command='python -B scripts/pd1143_finish.py replay',Eye_hash_policy='Eye-derivedfilesreuseStage5recordedpinsandstat sizes only; originalStage6rehashdeviationdisclosedinIMPLEMENTATION_CORRECTIONS1143.',Eye_pins_reused=reused,bulk_location='generated/pd1143 ignored; no binaries or plaintext bulk committed.'))
     clock('stage6_preservation_complete')
 
 if __name__=='__main__':globals()[sys.argv[1]]()
