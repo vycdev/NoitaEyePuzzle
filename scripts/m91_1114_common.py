@@ -7,6 +7,7 @@ G = ROOT / 'generated/m91_1114'
 R = ROOT / 'results/marathon91_1114_20261106'
 for p in [G, R, G/'tmp', G/'cache', G/'inputs', G/'answers', G/'outputs', G/'books']:
     p.mkdir(parents=True, exist_ok=True)
+(G/'.gitignore').write_text('*\n')
 for k in ['OMP_NUM_THREADS','OPENBLAS_NUM_THREADS','MKL_NUM_THREADS','VECLIB_MAXIMUM_THREADS','NUMEXPR_NUM_THREADS','BLIS_NUM_THREADS','UV_THREADPOOL_SIZE']:
     os.environ[k] = '1'
 os.environ.update(TMPDIR=str(G/'tmp'), TMP=str(G/'tmp'), TEMP=str(G/'tmp'), XDG_CACHE_HOME=str(G/'cache'), CLANG_MODULE_CACHE_PATH=str(G/'cache/clang'), PYTHONDONTWRITEBYTECODE='1')
