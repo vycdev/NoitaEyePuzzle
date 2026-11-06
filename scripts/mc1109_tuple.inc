@@ -1,0 +1,57 @@
+// Exact tuple relations under common action words; packet-level GAC is necessary.
+struct Relation {
+ int n,k,full=0,present=0; vector<Bits> rows;
+ Relation(int nn=0,int kk=2):n(nn),k(kk),rows(kk==2?nn:nn*nn,0){}
+ int pattern(int x,int y,int z=-1) const {if(k==2)return x==y?0:1;if(x==y)return y==z?0:1;if(x==z)return 2;if(y==z)return 3;return 4;}
+ void add(int x,int y,int z=-1){if(k==2)rows[x]|=Bits(1)<<y;else rows[x*n+y]|=Bits(1)<<z;}
+ bool has(int x,int y,int z=-1) const{return k==2?bool(rows[x]&(Bits(1)<<y)):bool(rows[x*n+y]&(Bits(1)<<z));}
+ void flags(){long long count[5]={},need[5]={};for(int x=0;x<n;x++)for(int y=0;y<n;y++){if(k==2){int p=pattern(x,y);need[p]++;if(has(x,y))count[p]++;}else for(int z=0;z<n;z++){int p=pattern(x,y,z);need[p]++;if(has(x,y,z))count[p]++;}}
+ full=present=0;for(int p=0;p<(k==2?2:5);p++){if(count[p])present|=1<<p;if(count[p]==need[p]&&need[p])full|=1<<p;}}
+ bool saturated()const{return full==present;}
+ Relation advance(const Model&m)const{Relation q(n,k);for(int p=0;p<2;p++)for(int x=0;x<n;x++)for(int y=0;y<(k==2?1:n);y++){
+ Bits b=rows[k==2?x:x*n+y];int xx=m.U[p][x],yy=m.U[p][y];while(b){int z=first(b);b&=b-1;if(k==2)q.add(xx,m.U[p][z]);else q.add(xx,yy,m.U[p][z]);}}
+ q.flags();return q;}
+};
+struct Chain{int d1,d2,k,saturation=-1;vector<Relation>at;};
+struct Multi{
+ Model m;int T,W;vector<Chain>chains;vector<vector<Bits>>unary;
+ Multi(const Model&mm,int tt,int ww):m(mm),T(tt),W(ww){
+ vector<Bits>path(m.n);for(int s=0;s<m.n;s++)path[s]=Bits(1)<<s;
+ for(int t=0;t<T;t++){unary.push_back(path);vector<Bits>q(m.n);for(int s=0;s<m.n;s++)q[s]=path[m.U[0][s]]|path[m.U[1][s]];path=q;}
+ for(int d=1;d<T;d++){
+ Relation r(m.n,2);Bits suffix=0;for(int s:m.B)suffix|=unary[d-1][s];for(int a=0;a<m.A;a++){Bits b=suffix;while(b){int x=first(b);b&=b-1;r.add(m.B[a],m.U[a%2][x]);}}r.flags();add_chain(d,0,2,r);
+ }
+ for(int span=2;span<W;span++)for(int d1=1;d1<span;d1++){
+ Relation r(m.n,3);
+ // The suffix pair has d1-1 common actions before its first observation.
+ // Action zero is tied to the rank of the first observed card.
+ const Relation&suffix=get(chains[span-d1-1],d1-1);
+ for(int a=0;a<m.A;a++)for(int x=0;x<m.n;x++){
+ Bits ys=suffix.rows[x];while(ys){int y=first(ys);ys&=ys-1;r.add(m.B[a],m.U[a%2][x],m.U[a%2][y]);}
+ }
+ r.flags();add_chain(d1,span,3,r);
+ }
+ }
+ void add_chain(int d1,int d2,int k,Relation r){Chain c{d1,d2,k};int limit=T-(k==2?d1:d2);
+ for(int s=0;s<limit;s++){c.at.push_back(r);if(r.saturated()){c.saturation=s;break;}if(s+1<limit)r=r.advance(m);}chains.push_back(std::move(c));}
+ const Relation&get(const Chain&c,int t)const{return c.at[min(t,(int)c.at.size()-1)];}
+};
+static bool tuple_propagate(const Multi&mc,const vector<vector<int>>&packet,vector<Bits>&names,int order,bool&changed,Result&res,long long&calls){
+ for(auto&c:mc.chains){if(c.k>order)continue;int span=c.k==2?c.d1:c.d2;
+ for(int b=0;b<(int)packet.size();b++)for(int t=0;t+span<(int)packet[b].size();t++){
+ const Relation&r=mc.get(c,t);int g=packet[b][t],h=packet[b][t+c.d1],j=c.k==2?-1:packet[b][t+c.d2];int pat=r.pattern(g,h,j);
+ if(r.full&(1<<pat))continue;calls++;
+ auto die=[&](){res.tier=5;res.g=g;res.b=b;res.t=t;return false;};
+ if(!(r.present&(1<<pat)))return die();
+ Bits d0=names[g],d1=names[h],d2=j<0?0:names[j],s0=0,s1=0,s2=0;
+ Bits bx=d0;while(bx){int x=first(bx);bx&=bx-1;
+ if(c.k==2){Bits ys=r.rows[x]&d1;ys&=g==h?(Bits(1)<<x):~(Bits(1)<<x);if(ys){s0|=Bits(1)<<x;s1|=ys;}}
+ else{Bits by=d1;by&=g==h?(Bits(1)<<x):~(Bits(1)<<x);while(by){int y=first(by);by&=by-1;Bits zs=r.rows[x*r.n+y]&d2;zs&=g==j?(Bits(1)<<x):~(Bits(1)<<x);zs&=h==j?(Bits(1)<<y):~(Bits(1)<<y);if(zs){s0|=Bits(1)<<x;s1|=Bits(1)<<y;s2|=zs;}}}
+ }
+ if(!s0||!s1||(j>=0&&!s2))return die();
+ for(auto q:vector<pair<int,Bits>>{{g,s0},{h,s1}}){Bits v=names[q.first]&q.second;if(v!=names[q.first]){changed=true;names[q.first]=v;}}
+ if(j>=0){Bits v=names[j]&s2;if(v!=names[j]){changed=true;names[j]=v;}}
+ }
+ }
+ return true;
+}
