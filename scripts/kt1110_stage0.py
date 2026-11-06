@@ -21,13 +21,14 @@ def fold():
         rel=str(p.relative_to(ROOT));match=re.search(r'step(\d+)',p.name)
         step=match[1] if match else None
         log=subprocess.check_output(['git','log','origin/main','--format=%H %s','--',rel],text=True)
-        closed=bool(log and re.search(r'(?im)^\w+ .*'+(step or '(?!)')+r'.*(close|finish|final|handoff|stage ?[56])',log))
+        closed=bool(log and re.search(r'(?im)^\w+ .*'+(step or '(?!)')+r'.*(closeout|finish|final.*(close|deliver|report|audit)|handoff|closing)',log))
         if not closed:deferred.append(dict(path=rel,reason='No final close commit for this pending payload is on origin/main'));continue
         payload=p.read_bytes();save=G/'ledger_fold'/p.name;save.parent.mkdir(parents=True,exist_ok=True);save.write_bytes(payload)
         if payload not in raw:raw+=b'\n\n'+payload
         rows.append(dict(path=rel,sha256=hashlib.sha256(payload).hexdigest(),bytes=len(payload),on_origin_main=True));p.unlink()
     if rows:(ROOT/'notes/IDEAS.md').write_bytes(raw)
-    write(R/'LEDGER_FOLD1110.json',dict(rows=rows,deferred=deferred,rule='Only step-final-close committed on origin/main; 1109 content remains forbidden until its final close. No pending payload duplicated.'))
+    old=read(R/'LEDGER_FOLD1110.json') if (R/'LEDGER_FOLD1110.json').exists() else dict(rows=[])
+    write(R/'LEDGER_FOLD1110.json',dict(rows=old['rows']+rows,deferred=deferred,rule='Only step-final-close committed on origin/main; 1109 content remains forbidden until its final close. No pending payload duplicated.'))
     return rows
 
 def main():
