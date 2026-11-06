@@ -1,0 +1,18 @@
+{
+  "status": "BRIEF_SETUP_OVERLAP_DISCLOSED",
+  "description": "The null-library build and one development source/key packet construction were launched while reduced solver control5 was still running. Compilation is setup work; source/key construction overlapped the numerical solver, contrary to the one-numerical-worker instruction. No second solver overlapped. All later numerical tasks are serial and every solver child is reaped.",
+  "own_artifact_times": [
+    {
+      "path": "generated/tc1154/null995.dylib",
+      "modified_utc": "2026-11-06T23:41:44.645330+00:00"
+    },
+    {
+      "path": "generated/tc1154/inputs/development_unknownkey.json",
+      "modified_utc": "2026-11-06T23:41:45.050258+00:00"
+    },
+    {
+      "path": "generated/tc1154/outputs/control5.json",
+      "modified_utc": "2026-11-06T23:41:58.117075+00:00"
+    }
+  ]
+}
