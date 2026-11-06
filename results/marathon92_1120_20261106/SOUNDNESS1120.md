@@ -1,0 +1,7 @@
+# SOUNDNESS1120 — before controls
+
+Each fixed design supplies an83-by27 deterministic transition table with distinct nonself successors in every row, and a bijective body chart. The only unknowns are the common reset q and shared naming sigma. The five admitted charts are derived from the fixed codebook; GRAY_JUMP uses its unchanged1114chart. There is no unknown letter-to-action map and no passage equation.
+
+Every physical transition is a binary constraint on the inverse naming. Each constraint uses its actual before/after chart, so a chart-switch double is not treated as an identity-chart self edge. Native bitset propagation only removes assignments with no legal support or no injective matching; complete backtracking enumerates all surviving observed coordinates, all unobserved naming completions, and every legal reset. Every leaf is literally decrypted and re-encrypted before being counted. A time or2^20key cap is UNKNOWN, never an empty census. SELECTOR1076 sees the entire key stream only after a COMPLETE census; it does not prune search. Its inherited score and tie order are unchanged.
+
+Controls compare complete reduced full-key sets against exhaustive naming/reset enumeration and a separately encoded CP-SAT reference, and independently walk ring cards for full-size supplied keys. Four nonzero-step same-chart double faults establish their premises before calls. A frozen1117physical census count must replay. No Eye packet is used in this stage.
