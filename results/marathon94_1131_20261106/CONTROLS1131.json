@@ -1,0 +1,300 @@
+{
+  "admitted_designs": [
+    "SINGLETON_CLOCK"
+  ],
+  "full_size_supplied_key": 1,
+  "no_Eye_read": true,
+  "proven_faults": [
+    {
+      "artifact": {
+        "bytes": 10651,
+        "path": "generated/m94_1131/inputs/fault_0.json",
+        "sha256": "9e3bcb13705fb2085cfac1c61ee74a6f7d38ef8507c0c0d92b054718183ef70f"
+      },
+      "fault": 0,
+      "independent_certificate": {
+        "bytes": 1851,
+        "path": "results/marathon94_1131_20261106/FAULT_0_CERT1131.json",
+        "sha256": "5191dd0d0ecebe678cd6822bce7a0b158a88aa3a0fba2067bb1e68858a30a961"
+      },
+      "native": {
+        "cap": 30,
+        "input": {
+          "bytes": 322168,
+          "path": "generated/m94_1131/inputs/fault_0.native.txt",
+          "sha256": "a03b1181597760ae68d4ee307f38085bf4ae9afc5262ae6e7df6a7cc0cf17ecf"
+        },
+        "keys": 0,
+        "label": "fault_0",
+        "model": "SINGLETON_CLOCK",
+        "native_seconds": 0.00497379,
+        "output": {
+          "bytes": 82,
+          "path": "generated/m94_1131/outputs/fault_0.json",
+          "sha256": "e9a02f2bc73494dead514c9ffd6cff62fbb26dcccfabc4aeb9c2b61a431d9f46"
+        },
+        "owned_child_only": true,
+        "seconds": 0.6709765829727985,
+        "status": "COMPLETE",
+        "stderr": {
+          "bytes": 0,
+          "path": "generated/m94_1131/outputs/fault_0.stderr",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "tested": 27224,
+        "watchdog": 40
+      },
+      "premise": {
+        "all4k48neighbour_banks_checked": 192,
+        "argument": "Distinct repeated glyphs require distinct singleton sites; there are S+1glyphs and only Ssites.",
+        "available_singleton_sites": 5,
+        "before_native": true,
+        "body": 0,
+        "distinct_adjacent_repeat_glyphs": 6,
+        "type": "singleton_pigeonhole",
+        "unrestricted_naming_contradiction": true
+      },
+      "seed": 1131120000,
+      "status": "PASS"
+    },
+    {
+      "artifact": {
+        "bytes": 10648,
+        "path": "generated/m94_1131/inputs/fault_1.json",
+        "sha256": "0fe758789f5de508113d51fe42b9677df888da9b198134469c344c182a068bfc"
+      },
+      "fault": 1,
+      "independent_certificate": {
+        "bytes": 2306,
+        "path": "results/marathon94_1131_20261106/FAULT_1_CERT1131.json",
+        "sha256": "eb1492da543908708eaf08eaf9d26dc17d3dc49d0221fce86061d9cdb52d9c30"
+      },
+      "native": {
+        "cap": 30,
+        "input": {
+          "bytes": 322165,
+          "path": "generated/m94_1131/inputs/fault_1.native.txt",
+          "sha256": "0c1e9349778d13034a841d6a4b8eb94a2bc1384588314a2f5064e0589a39bb12"
+        },
+        "keys": 0,
+        "label": "fault_1",
+        "model": "SINGLETON_CLOCK",
+        "native_seconds": 0.00507379,
+        "output": {
+          "bytes": 82,
+          "path": "generated/m94_1131/outputs/fault_1.json",
+          "sha256": "050bf055c3865be043ddcefa317ade1eb93562a4b8a55c3b3c962da49e0dcd4e"
+        },
+        "owned_child_only": true,
+        "seconds": 0.7616816250374541,
+        "status": "COMPLETE",
+        "stderr": {
+          "bytes": 0,
+          "path": "generated/m94_1131/outputs/fault_1.stderr",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "tested": 27224,
+        "watchdog": 40
+      },
+      "premise": {
+        "all4k48neighbour_banks_checked": 192,
+        "argument": "Distinct repeated glyphs require distinct singleton sites; there are S+1glyphs and only Ssites.",
+        "available_singleton_sites": 5,
+        "before_native": true,
+        "body": 1,
+        "distinct_adjacent_repeat_glyphs": 6,
+        "type": "singleton_pigeonhole",
+        "unrestricted_naming_contradiction": true
+      },
+      "seed": 1131120001,
+      "status": "PASS"
+    },
+    {
+      "artifact": {
+        "bytes": 10652,
+        "path": "generated/m94_1131/inputs/fault_2.json",
+        "sha256": "b15eef4174b9dbb15b06d9f8a466675b999088ab47e73eae14ea666a2f1644d8"
+      },
+      "fault": 2,
+      "independent_certificate": {
+        "bytes": 2321,
+        "path": "results/marathon94_1131_20261106/FAULT_2_CERT1131.json",
+        "sha256": "459d53f412bb0d8e53ea38965bffbfe2e0fc3dde551a2f7aabb951c085c91a76"
+      },
+      "native": {
+        "cap": 30,
+        "input": {
+          "bytes": 322169,
+          "path": "generated/m94_1131/inputs/fault_2.native.txt",
+          "sha256": "1b207491c930140f41c92661da606a0c457d511e3c2c4814a03c01a3ff6cb57f"
+        },
+        "keys": 0,
+        "label": "fault_2",
+        "model": "SINGLETON_CLOCK",
+        "native_seconds": 0.00523438,
+        "output": {
+          "bytes": 82,
+          "path": "generated/m94_1131/outputs/fault_2.json",
+          "sha256": "c2a16ea2433cf89c62552eff0fab9d06171b44836708261f15d733647fc87d07"
+        },
+        "owned_child_only": true,
+        "seconds": 0.6490047499537468,
+        "status": "COMPLETE",
+        "stderr": {
+          "bytes": 0,
+          "path": "generated/m94_1131/outputs/fault_2.stderr",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "tested": 27224,
+        "watchdog": 40
+      },
+      "premise": {
+        "all4k48neighbour_banks_checked": 192,
+        "argument": "Distinct repeated glyphs require distinct singleton sites; there are S+1glyphs and only Ssites.",
+        "available_singleton_sites": 5,
+        "before_native": true,
+        "body": 2,
+        "distinct_adjacent_repeat_glyphs": 6,
+        "type": "singleton_pigeonhole",
+        "unrestricted_naming_contradiction": true
+      },
+      "seed": 1131120002,
+      "status": "PASS"
+    },
+    {
+      "artifact": {
+        "bytes": 10650,
+        "path": "generated/m94_1131/inputs/fault_3.json",
+        "sha256": "960f8edff1133c2329388ed934b0c684334bb686704da1d2059092b6635c72c2"
+      },
+      "fault": 3,
+      "independent_certificate": {
+        "bytes": 2559,
+        "path": "results/marathon94_1131_20261106/FAULT_3_CERT1131.json",
+        "sha256": "fe07c9527a56a1d3a07a5e603396b497b14fbb67c13a4626d88e5a9000d479ab"
+      },
+      "native": {
+        "cap": 30,
+        "input": {
+          "bytes": 322167,
+          "path": "generated/m94_1131/inputs/fault_3.native.txt",
+          "sha256": "2f35af6fe67f55fce606fd06de099bbb156cfb68289a7db3fdea6e3fb45456bc"
+        },
+        "keys": 0,
+        "label": "fault_3",
+        "model": "SINGLETON_CLOCK",
+        "native_seconds": 0.00509425,
+        "output": {
+          "bytes": 82,
+          "path": "generated/m94_1131/outputs/fault_3.json",
+          "sha256": "42292e7167aefe5c5756499ed7bf463d48539b1c920bc50efc808f14596fa042"
+        },
+        "owned_child_only": true,
+        "seconds": 0.7580868750228547,
+        "status": "COMPLETE",
+        "stderr": {
+          "bytes": 0,
+          "path": "generated/m94_1131/outputs/fault_3.stderr",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "tested": 27224,
+        "watchdog": 40
+      },
+      "premise": {
+        "all4k48neighbour_banks_checked": 192,
+        "argument": "Distinct repeated glyphs require distinct singleton sites; there are S+1glyphs and only Ssites.",
+        "available_singleton_sites": 5,
+        "before_native": true,
+        "body": 3,
+        "distinct_adjacent_repeat_glyphs": 6,
+        "type": "singleton_pigeonhole",
+        "unrestricted_naming_contradiction": true
+      },
+      "seed": 1131120003,
+      "status": "PASS"
+    }
+  ],
+  "reduced": 1,
+  "rows": [
+    {
+      "full": {
+        "all_keys_literal_reencrypt": true,
+        "artifact": {
+          "bytes": 20368,
+          "path": "generated/m94_1131/answers/control_full.json",
+          "sha256": "2c9cc05d86a014044d5e504ef11a4aec697822eb55308fcfa099f6292a71c82f"
+        },
+        "characters": 1027,
+        "native": {
+          "cap": 30,
+          "input": {
+            "bytes": 322168,
+            "path": "generated/m94_1131/inputs/control_full.native.txt",
+            "sha256": "6717b94d820b3f15bae87034b7a05a0c4d0c831d7bee66382d70aaaddecf45aa"
+          },
+          "keys": 1,
+          "label": "control_full",
+          "model": "SINGLETON_CLOCK",
+          "native_seconds": 0.00559996,
+          "output": {
+            "bytes": 2820,
+            "path": "generated/m94_1131/outputs/control_full.json",
+            "sha256": "c197846a467396aa172a855bce8ce78957b7e59e7a8c6b938ef33e3ff432d08c"
+          },
+          "owned_child_only": true,
+          "seconds": 0.6646415829891339,
+          "status": "COMPLETE",
+          "stderr": {
+            "bytes": 0,
+            "path": "generated/m94_1131/outputs/control_full.stderr",
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          },
+          "tested": 27224,
+          "watchdog": 40
+        },
+        "seed": 1131110000,
+        "supplied_key_exact": true,
+        "true_key_kept": true
+      },
+      "model": "SINGLETON_CLOCK",
+      "reduced": {
+        "A": 2,
+        "all_key_text_sets_equal": true,
+        "all_keys": 80,
+        "expected_keys": 1,
+        "forward_count": 1,
+        "n": 5,
+        "native": {
+          "cap": 30,
+          "input": {
+            "bytes": 285,
+            "path": "generated/m94_1131/inputs/control_reduced.native.txt",
+            "sha256": "6dbb2f364cc6f26d77012b3b8e1efaef02ab9441c4c2a1ac59b8c7b9416ea67f"
+          },
+          "keys": 1,
+          "label": "control_reduced",
+          "model": "SINGLETON_CLOCK",
+          "native_seconds": 6.925e-05,
+          "output": {
+            "bytes": 141,
+            "path": "generated/m94_1131/outputs/control_reduced.json",
+            "sha256": "9f6e94e67132eb8365a93194874bcafe2627f7b09dd189899df49d79396c6e9f"
+          },
+          "owned_child_only": true,
+          "seconds": 0.6249376250198111,
+          "status": "COMPLETE",
+          "stderr": {
+            "bytes": 0,
+            "path": "generated/m94_1131/outputs/control_reduced.stderr",
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          },
+          "tested": 80,
+          "watchdog": 40
+        },
+        "seed": 1131100000
+      },
+      "status": "PASS"
+    }
+  ],
+  "status": "PASS"
+}
