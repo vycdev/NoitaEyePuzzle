@@ -1,4 +1,4 @@
-"""Owned FAMDIV puzzle bookkeeping; no Eye access on import."""
+"""Owned FAMDIV2 puzzle bookkeeping; no Eye access on import."""
 import os,sys
 sys.dont_write_bytecode=True
 from pathlib import Path
