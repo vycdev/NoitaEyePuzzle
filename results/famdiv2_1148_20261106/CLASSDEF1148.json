@@ -1,0 +1,148 @@
+{
+  "Eye_payload_imports": 0,
+  "HILL5": {
+    "carry": "Read-only matrix final-state carry is exactly RESET.",
+    "k": [
+      2,
+      3
+    ],
+    "k1": "Refuted: a fixed invertible3digit matrix maps27source ranks to at most27whole glyphs.",
+    "matrix": "One common GL(3k,F5)matrix, column vectors of3kconsecutive source digits, body clock0reset.",
+    "modes": [
+      "RESET",
+      "FINAL_TABLE"
+    ],
+    "tail": "Final incomplete character block is copied unchanged. This is a strict explicit unpadded subclass; no zero padding, truncation or ciphertext stealing."
+  },
+  "HILL83": {
+    "carry": "Read-only matrix final-state carry is exactly RESET.",
+    "k": [
+      2
+    ],
+    "matrix": "One common GL(2,F83)matrix, column vectors of two consecutive A27 ranks.",
+    "modes": [
+      "RESET",
+      "FINAL_TABLE"
+    ],
+    "tail": "Odd final character is copied unchanged."
+  },
+  "QTRIFID125": {
+    "carry": "1144FINAL_STATE port: only state is read-only table, carried unchanged; completed/final-short blocks are flushed at every body. Exact reset alias, not a claim about continuous unflushed blocks.",
+    "input_axis_and_digit_relabelling": {
+      "alias_proof": "Each is a bijection on125cells; composing an arbitrary injection with it gives exactly the same set of injections. These48syntactic keys add zero distinct all-text functions and are represented canonically by the composed table.",
+      "menu": "All6axis permutations and8independent per-axis identity/reflection choices before writing coordinate rows."
+    },
+    "legality": "Inverse fractionation is fixed; common table exists iff at most27distinct inverse cells across all bodies. Output histogram is a permutation of coordinate digits per block for identity orientation; any orientation also permutes digits, so total five-digit histogram is exactly preserved blockwise. Unlike consecutive A27 ranks, unknown cells need not contain a0:768<1027 cannot exclude it.",
+    "modes": [
+      "RESET",
+      "FINAL_TABLE"
+    ],
+    "orientations": [
+      [
+        0,
+        1,
+        2
+      ],
+      [
+        0,
+        2,
+        1
+      ],
+      [
+        1,
+        0,
+        2
+      ],
+      [
+        1,
+        2,
+        0
+      ],
+      [
+        2,
+        0,
+        1
+      ],
+      [
+        2,
+        1,
+        0
+      ]
+    ],
+    "period0": "Whole current body",
+    "periods": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      0
+    ],
+    "table": "Any injection of27named letters into125cells:125!/(125-27)!keys. Three coordinate rows, concatenate rows over each block, retrigram, permute output digit positions by a public orientation."
+  },
+  "budgets": {
+    "pilot_language_seconds": 45,
+    "pilot_per_case_seconds": 90,
+    "screen_seconds": 2400,
+    "solver_per_call_seconds": 30,
+    "stage5_seconds": 1200
+  },
+  "mechanical_menu_count": {
+    "HILL5": 2,
+    "HILL83": 1,
+    "QTRIFID125": 114
+  },
+  "output": "Canonical numeric0..124 trigrams for digit models; observations restricted to0..82. HILL83 outputs0..82. No free glyph naming.",
+  "selected_third": "HILL83",
+  "source_alphabet": "A27 ranks0..25=a..z,26=space; each Hill5 rank has its literal three base5digits. A30 deferred, not tested.",
+  "source_contract": "One fresh public-prose source and one uniform legal key draw, no redraw based on recovery or output histogram. Check83distinct,range0..82,no-doubles,fullopeningtree/mask and1054 on emitted ciphertext; preserve any failure and give it no power/gate credit.",
+  "status": "FROZEN_BEFORE_SCIENTIFIC_TESTS",
+  "third_class_ranking": [
+    {
+      "cheapness": 1.0,
+      "id": "HILL83",
+      "plausibility": 0.3,
+      "product": 0.3,
+      "rank": 1,
+      "reason": "Two inverse rows can be exhaustively filtered in83^2-1steps; linear polygraphy enlarges the27-output alphabet without a deck."
+    },
+    {
+      "cheapness": 0.8,
+      "id": "TRITHEMIUS83",
+      "plausibility": 0.2,
+      "product": 0.16,
+      "rank": 2,
+      "reason": "Cheap only after selecting a schedule; broad unspecified schedule is unidentifiable, and dial variants are heavily explored."
+    },
+    {
+      "cheapness": 0.05,
+      "id": "FEISTEL83",
+      "plausibility": 0.25,
+      "product": 0.0125,
+      "rank": 3,
+      "reason": "Unknown round functions require a substantially larger search; no cheap complete inverse-row decision."
+    },
+    {
+      "cheapness": 0.02,
+      "id": "NOMENCLATOR",
+      "plausibility": 0.2,
+      "product": 0.004,
+      "rank": 4,
+      "reason": "Variable-length word segmentation and an unspecified dictionary multiply framing and source priors."
+    }
+  ],
+  "transport": "1085 finite-path relabelling iff equality partitions agree; universal maps must commute with transitions. Partial noncommuting detected maps alone exclude none of these polygraphic classes."
+}
