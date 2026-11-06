@@ -1591,6 +1591,689 @@
       ],
       "readable_text_selected": false,
       "status": "DEAD"
+    },
+    {
+      "census": {
+        "cap": 60,
+        "keys": 0,
+        "label": "EYE_CONTEXT_SLOPE",
+        "model": "CONTEXT_SLOPE",
+        "output": {
+          "bytes": 93,
+          "path": "generated/m95_1137/outputs/EYE_CONTEXT_SLOPE.json",
+          "sha256": "2f0d69e517e65b975b7d7038a8919c6d38d4098c56e8639aea3f81dba28f87ab"
+        },
+        "seconds": 1.2586177080520429,
+        "status": "COMPLETE",
+        "tested": 27224
+      },
+      "core": {
+        "atoms": [
+          [
+            0,
+            0,
+            66
+          ],
+          [
+            0,
+            1,
+            5
+          ],
+          [
+            0,
+            2,
+            48
+          ],
+          [
+            0,
+            3,
+            62
+          ],
+          [
+            0,
+            4,
+            13
+          ],
+          [
+            0,
+            5,
+            75
+          ],
+          [
+            0,
+            6,
+            29
+          ],
+          [
+            0,
+            7,
+            24
+          ],
+          [
+            0,
+            8,
+            61
+          ]
+        ],
+        "core": [
+          [
+            66,
+            5,
+            48,
+            62,
+            13,
+            75,
+            29,
+            24,
+            61
+          ]
+        ],
+        "final_artifacts": {
+          "input": {
+            "bytes": 41,
+            "path": "generated/m95_1137/inputs/CONTEXT_SLOPE_final_core.core.txt",
+            "sha256": "ebab03929300a2068e45edb530769eef5cb5df43556477e65dbf35aa0f4097b7"
+          },
+          "output": {
+            "bytes": 95,
+            "path": "generated/m95_1137/outputs/CONTEXT_SLOPE_final_core.core.json",
+            "sha256": "2a85758002ba699b3f7281d0376f4f8121fd42d2c52eca723eca3c0ce34eca8c"
+          }
+        },
+        "full_key_domain": 27224,
+        "initialcalls": [
+          {
+            "H": 7,
+            "artifacts": {
+              "input": {
+                "bytes": 35,
+                "path": "generated/m95_1137/inputs/CONTEXT_SLOPE_prefix7.core.txt",
+                "sha256": "0a4021159b62868b197628c0e5128e28baaad66274a98052617ea2f1e5b8173f"
+              },
+              "output": {
+                "bytes": 226,
+                "path": "generated/m95_1137/outputs/CONTEXT_SLOPE_prefix7.core.json",
+                "sha256": "c913a477ae6e7d53ac218a87d04c43db1bb010701ce7e4bf8da25638899d5fd3"
+              }
+            },
+            "status": "SAT"
+          },
+          {
+            "H": 8,
+            "artifacts": {
+              "input": {
+                "bytes": 38,
+                "path": "generated/m95_1137/inputs/CONTEXT_SLOPE_prefix8.core.txt",
+                "sha256": "dcd10d6ee29c75bd9c91e3e9a3363c529871411dd4373d0bb9cd75ec5ffc1d90"
+              },
+              "output": {
+                "bytes": 241,
+                "path": "generated/m95_1137/outputs/CONTEXT_SLOPE_prefix8.core.json",
+                "sha256": "2037579b281053b5fa503834670ff1086e02919e56e1ed11661824d114eed86d"
+              }
+            },
+            "status": "SAT"
+          },
+          {
+            "H": 9,
+            "artifacts": {
+              "input": {
+                "bytes": 41,
+                "path": "generated/m95_1137/inputs/CONTEXT_SLOPE_prefix9.core.txt",
+                "sha256": "ebab03929300a2068e45edb530769eef5cb5df43556477e65dbf35aa0f4097b7"
+              },
+              "output": {
+                "bytes": 93,
+                "path": "generated/m95_1137/outputs/CONTEXT_SLOPE_prefix9.core.json",
+                "sha256": "5a88e8274813a6d02e4a7029d71bd26ff0552ba887420a26c43b21bb0668df83"
+              }
+            },
+            "status": "UNSAT"
+          }
+        ],
+        "inverse_UNSAT": {
+          "nodes": 13269,
+          "seconds": 1.6296854999964125,
+          "status": "UNSAT",
+          "tested": 27224
+        },
+        "model": "CONTEXT_SLOPE",
+        "native_UNSAT": {
+          "nodes": 40493,
+          "seconds": 0.10750208399258554,
+          "status": "UNSAT",
+          "tested": 27224
+        },
+        "one_cell_deletion_witnesses": [
+          {
+            "artifacts": {
+              "input": {
+                "bytes": 41,
+                "path": "generated/m95_1137/inputs/CONTEXT_SLOPE_minimality0.core.txt",
+                "sha256": "d726286fbacefc02930c6e37394b89a44c7cfaa0fb5329483e53582a04cdd56c"
+              },
+              "output": {
+                "bytes": 247,
+                "path": "generated/m95_1137/outputs/CONTEXT_SLOPE_minimality0.core.json",
+                "sha256": "56e7420da9ae05c431e5c72b4c8c6941f6e82520125c6663dbdfebdc90933fe0"
+              }
+            },
+            "deleted": 0,
+            "key": [
+              0,
+              3,
+              69
+            ],
+            "plaintext": [
+              [
+                15,
+                2,
+                22,
+                7,
+                10,
+                20,
+                11,
+                7,
+                17
+              ]
+            ]
+          },
+          {
+            "artifacts": {
+              "input": {
+                "bytes": 42,
+                "path": "generated/m95_1137/inputs/CONTEXT_SLOPE_minimality1.core.txt",
+                "sha256": "e182a96e2f5d64fca5991ac99a35b1625fe73f82e8062a029f281240ee584bdc"
+              },
+              "output": {
+                "bytes": 247,
+                "path": "generated/m95_1137/outputs/CONTEXT_SLOPE_minimality1.core.json",
+                "sha256": "e9effc62966dbd6424f4fa0051e44d18025ea82a4f5cde50aaa6a344ae6c2929"
+              }
+            },
+            "deleted": 1,
+            "key": [
+              0,
+              3,
+              9
+            ],
+            "plaintext": [
+              [
+                19,
+                2,
+                22,
+                7,
+                10,
+                20,
+                11,
+                7,
+                17
+              ]
+            ]
+          },
+          {
+            "artifacts": {
+              "input": {
+                "bytes": 41,
+                "path": "generated/m95_1137/inputs/CONTEXT_SLOPE_minimality2.core.txt",
+                "sha256": "525ad557e5afa46e8fea3a3f57e915a6d26277e3f7e4e1ef870bdc465fed70d6"
+              },
+              "output": {
+                "bytes": 247,
+                "path": "generated/m95_1137/outputs/CONTEXT_SLOPE_minimality2.core.json",
+                "sha256": "166b7f1ef1f2523f9ee34bd9a1727a22fca33cd43454d0952611dcd227b4249a"
+              }
+            },
+            "deleted": 2,
+            "key": [
+              0,
+              1,
+              46
+            ],
+            "plaintext": [
+              [
+                20,
+                0,
+                24,
+                25,
+                19,
+                13,
+                14,
+                14,
+                6
+              ]
+            ]
+          },
+          {
+            "artifacts": {
+              "input": {
+                "bytes": 41,
+                "path": "generated/m95_1137/inputs/CONTEXT_SLOPE_minimality3.core.txt",
+                "sha256": "8f2dafafc10a1c8e8d030c4be2454c6b8411d4638f384830f262a9aa3851c721"
+              },
+              "output": {
+                "bytes": 247,
+                "path": "generated/m95_1137/outputs/CONTEXT_SLOPE_minimality3.core.json",
+                "sha256": "b709c83276db6537c9763f6a0b31c4f6caa1a299f42e4fbe923391c6d9605c17"
+              }
+            },
+            "deleted": 3,
+            "key": [
+              0,
+              3,
+              33
+            ],
+            "plaintext": [
+              [
+                11,
+                22,
+                10,
+                11,
+                21,
+                7,
+                19,
+                9,
+                15
+              ]
+            ]
+          },
+          {
+            "artifacts": {
+              "input": {
+                "bytes": 41,
+                "path": "generated/m95_1137/inputs/CONTEXT_SLOPE_minimality4.core.txt",
+                "sha256": "51bda171e1dfa3f699991e07b26e892f8afc8ba3455f55077669fd6c671de106"
+              },
+              "output": {
+                "bytes": 243,
+                "path": "generated/m95_1137/outputs/CONTEXT_SLOPE_minimality4.core.json",
+                "sha256": "e9ac615f02dd1ec90e330ded489231604382feac5b0fa8cf4c3fb8a9f09dd815"
+              }
+            },
+            "deleted": 4,
+            "key": [
+              0,
+              4,
+              46
+            ],
+            "plaintext": [
+              [
+                5,
+                8,
+                3,
+                4,
+                7,
+                11,
+                3,
+                8,
+                22
+              ]
+            ]
+          },
+          {
+            "artifacts": {
+              "input": {
+                "bytes": 41,
+                "path": "generated/m95_1137/inputs/CONTEXT_SLOPE_minimality5.core.txt",
+                "sha256": "320f35444bd8a5986b1d30a6f04b99bd4b77d8166c59f46d4cdc48da6d54affb"
+              },
+              "output": {
+                "bytes": 243,
+                "path": "generated/m95_1137/outputs/CONTEXT_SLOPE_minimality5.core.json",
+                "sha256": "5b6b643d8423029b69fa60f31e546e63c5bdb181afd64d9c03f41a0f32a85d23"
+              }
+            },
+            "deleted": 5,
+            "key": [
+              0,
+              4,
+              46
+            ],
+            "plaintext": [
+              [
+                5,
+                8,
+                3,
+                4,
+                8,
+                2,
+                11,
+                12,
+                8
+              ]
+            ]
+          },
+          {
+            "artifacts": {
+              "input": {
+                "bytes": 41,
+                "path": "generated/m95_1137/inputs/CONTEXT_SLOPE_minimality6.core.txt",
+                "sha256": "fbd0918e06ffe46c157b1c9cddedd10935fc04ba9530a42e3858d291e2def2ad"
+              },
+              "output": {
+                "bytes": 245,
+                "path": "generated/m95_1137/outputs/CONTEXT_SLOPE_minimality6.core.json",
+                "sha256": "eeac581d941efd11754917b11cd449420b06ddd3fd60a0526baf3245843857ac"
+              }
+            },
+            "deleted": 6,
+            "key": [
+              0,
+              6,
+              17
+            ],
+            "plaintext": [
+              [
+                22,
+                5,
+                8,
+                16,
+                18,
+                15,
+                1,
+                1,
+                19
+              ]
+            ]
+          },
+          {
+            "artifacts": {
+              "input": {
+                "bytes": 41,
+                "path": "generated/m95_1137/inputs/CONTEXT_SLOPE_minimality7.core.txt",
+                "sha256": "aa42bd4acbaadf048a769253d3e3bf052839e50b6254fe9d46fc31478773e58d"
+              },
+              "output": {
+                "bytes": 245,
+                "path": "generated/m95_1137/outputs/CONTEXT_SLOPE_minimality7.core.json",
+                "sha256": "6b5fe676e983f9c21e74f89a90ad96ee1337ed8583b9549caeda95ddabc79979"
+              }
+            },
+            "deleted": 7,
+            "key": [
+              0,
+              7,
+              23
+            ],
+            "plaintext": [
+              [
+                18,
+                11,
+                23,
+                17,
+                7,
+                9,
+                4,
+                0,
+                24
+              ]
+            ]
+          },
+          {
+            "artifacts": {
+              "input": {
+                "bytes": 41,
+                "path": "generated/m95_1137/inputs/CONTEXT_SLOPE_minimality8.core.txt",
+                "sha256": "060cc8ecdf071242741a9f15a0d53fdb85aa1ed3eb2f0b4c9c0ea5295fae0d51"
+              },
+              "output": {
+                "bytes": 249,
+                "path": "generated/m95_1137/outputs/CONTEXT_SLOPE_minimality8.core.json",
+                "sha256": "9a8a8d0c99a5025b17ca1c87fb698fdc9cdb98b3ab48ea95262c79a4e49df5e9"
+              }
+            },
+            "deleted": 8,
+            "key": [
+              2,
+              4,
+              60
+            ],
+            "plaintext": [
+              [
+                25,
+                20,
+                23,
+                18,
+                22,
+                2,
+                13,
+                4,
+                0
+              ]
+            ]
+          }
+        ],
+        "scope": "All four mechanical values and6806affine names; unknown removed cells branch over all27source letters. No crib, language, copied-source or observed-history assumption.",
+        "size": 9,
+        "status": "DELETION_MINIMAL_INDEPENDENTLY_CHECKED",
+        "trials": [
+          {
+            "artifacts": {
+              "input": {
+                "bytes": 41,
+                "path": "generated/m95_1137/inputs/CONTEXT_SLOPE_delete8.core.txt",
+                "sha256": "060cc8ecdf071242741a9f15a0d53fdb85aa1ed3eb2f0b4c9c0ea5295fae0d51"
+              },
+              "output": {
+                "bytes": 250,
+                "path": "generated/m95_1137/outputs/CONTEXT_SLOPE_delete8.core.json",
+                "sha256": "91392a3aa26d1634a870a4231d241d5898b89cc473601c15ff795bce79a686ac"
+              }
+            },
+            "deleted": 8,
+            "status": "SAT"
+          },
+          {
+            "artifacts": {
+              "input": {
+                "bytes": 41,
+                "path": "generated/m95_1137/inputs/CONTEXT_SLOPE_delete7.core.txt",
+                "sha256": "aa42bd4acbaadf048a769253d3e3bf052839e50b6254fe9d46fc31478773e58d"
+              },
+              "output": {
+                "bytes": 246,
+                "path": "generated/m95_1137/outputs/CONTEXT_SLOPE_delete7.core.json",
+                "sha256": "b8e5df0915eb3df4283985e0a05b82e6c920c3cc2a10074eeb9140632e369fdf"
+              }
+            },
+            "deleted": 7,
+            "status": "SAT"
+          },
+          {
+            "artifacts": {
+              "input": {
+                "bytes": 41,
+                "path": "generated/m95_1137/inputs/CONTEXT_SLOPE_delete6.core.txt",
+                "sha256": "fbd0918e06ffe46c157b1c9cddedd10935fc04ba9530a42e3858d291e2def2ad"
+              },
+              "output": {
+                "bytes": 246,
+                "path": "generated/m95_1137/outputs/CONTEXT_SLOPE_delete6.core.json",
+                "sha256": "c6f9083040577d0e71edf082be0d9cf3456d87147b5808005334b04a374c54b0"
+              }
+            },
+            "deleted": 6,
+            "status": "SAT"
+          },
+          {
+            "artifacts": {
+              "input": {
+                "bytes": 41,
+                "path": "generated/m95_1137/inputs/CONTEXT_SLOPE_delete5.core.txt",
+                "sha256": "320f35444bd8a5986b1d30a6f04b99bd4b77d8166c59f46d4cdc48da6d54affb"
+              },
+              "output": {
+                "bytes": 243,
+                "path": "generated/m95_1137/outputs/CONTEXT_SLOPE_delete5.core.json",
+                "sha256": "1aaebadf77ef8fc08da2906c36a91e4187a00cb461002fd9c93243fa02bc9692"
+              }
+            },
+            "deleted": 5,
+            "status": "SAT"
+          },
+          {
+            "artifacts": {
+              "input": {
+                "bytes": 41,
+                "path": "generated/m95_1137/inputs/CONTEXT_SLOPE_delete4.core.txt",
+                "sha256": "51bda171e1dfa3f699991e07b26e892f8afc8ba3455f55077669fd6c671de106"
+              },
+              "output": {
+                "bytes": 242,
+                "path": "generated/m95_1137/outputs/CONTEXT_SLOPE_delete4.core.json",
+                "sha256": "d0792be0b0e34cb722ce75c077938a5b1511d184b5be2199c068bfa83cb341f1"
+              }
+            },
+            "deleted": 4,
+            "status": "SAT"
+          },
+          {
+            "artifacts": {
+              "input": {
+                "bytes": 41,
+                "path": "generated/m95_1137/inputs/CONTEXT_SLOPE_delete3.core.txt",
+                "sha256": "8f2dafafc10a1c8e8d030c4be2454c6b8411d4638f384830f262a9aa3851c721"
+              },
+              "output": {
+                "bytes": 248,
+                "path": "generated/m95_1137/outputs/CONTEXT_SLOPE_delete3.core.json",
+                "sha256": "7bb6c05bad73fc0c273c89cddde995f84f7cd7c89793639cd5adab2f04280d16"
+              }
+            },
+            "deleted": 3,
+            "status": "SAT"
+          },
+          {
+            "artifacts": {
+              "input": {
+                "bytes": 41,
+                "path": "generated/m95_1137/inputs/CONTEXT_SLOPE_delete2.core.txt",
+                "sha256": "525ad557e5afa46e8fea3a3f57e915a6d26277e3f7e4e1ef870bdc465fed70d6"
+              },
+              "output": {
+                "bytes": 247,
+                "path": "generated/m95_1137/outputs/CONTEXT_SLOPE_delete2.core.json",
+                "sha256": "71e3906a43ac8b84c8e2b30e30a55cec9ed33df0ec6cd15c34fd0ed6f637322f"
+              }
+            },
+            "deleted": 2,
+            "status": "SAT"
+          },
+          {
+            "artifacts": {
+              "input": {
+                "bytes": 42,
+                "path": "generated/m95_1137/inputs/CONTEXT_SLOPE_delete1.core.txt",
+                "sha256": "e182a96e2f5d64fca5991ac99a35b1625fe73f82e8062a029f281240ee584bdc"
+              },
+              "output": {
+                "bytes": 247,
+                "path": "generated/m95_1137/outputs/CONTEXT_SLOPE_delete1.core.json",
+                "sha256": "ef73c5f9c48e333b04a9207cee82402f406842254b2150011ba364c3d241a2f2"
+              }
+            },
+            "deleted": 1,
+            "status": "SAT"
+          },
+          {
+            "artifacts": {
+              "input": {
+                "bytes": 41,
+                "path": "generated/m95_1137/inputs/CONTEXT_SLOPE_delete0.core.txt",
+                "sha256": "d726286fbacefc02930c6e37394b89a44c7cfaa0fb5329483e53582a04cdd56c"
+              },
+              "output": {
+                "bytes": 247,
+                "path": "generated/m95_1137/outputs/CONTEXT_SLOPE_delete0.core.json",
+                "sha256": "cf1f5d28a88b903ba9218fe35126dfe7511317e7a86a11f744f8c905d4bafdd7"
+              }
+            },
+            "deleted": 0,
+            "status": "SAT"
+          }
+        ]
+      },
+      "model": "CONTEXT_SLOPE",
+      "nulls": [
+        {
+          "call": {
+            "cap": 60,
+            "keys": 0,
+            "label": "EYE_CONTEXT_SLOPE_null0",
+            "model": "CONTEXT_SLOPE",
+            "output": {
+              "bytes": 93,
+              "path": "generated/m95_1137/outputs/EYE_CONTEXT_SLOPE_null0.json",
+              "sha256": "2f0d69e517e65b975b7d7038a8919c6d38d4098c56e8639aea3f81dba28f87ab"
+            },
+            "seconds": 1.3742114580236375,
+            "status": "COMPLETE",
+            "tested": 27224
+          },
+          "case": 0,
+          "seed": 1137300000,
+          "status": "DEAD"
+        },
+        {
+          "call": {
+            "cap": 60,
+            "keys": 0,
+            "label": "EYE_CONTEXT_SLOPE_null1",
+            "model": "CONTEXT_SLOPE",
+            "output": {
+              "bytes": 93,
+              "path": "generated/m95_1137/outputs/EYE_CONTEXT_SLOPE_null1.json",
+              "sha256": "2f0d69e517e65b975b7d7038a8919c6d38d4098c56e8639aea3f81dba28f87ab"
+            },
+            "seconds": 1.3845377919496968,
+            "status": "COMPLETE",
+            "tested": 27224
+          },
+          "case": 1,
+          "seed": 1137300001,
+          "status": "DEAD"
+        },
+        {
+          "call": {
+            "cap": 60,
+            "keys": 0,
+            "label": "EYE_CONTEXT_SLOPE_null2",
+            "model": "CONTEXT_SLOPE",
+            "output": {
+              "bytes": 93,
+              "path": "generated/m95_1137/outputs/EYE_CONTEXT_SLOPE_null2.json",
+              "sha256": "2f0d69e517e65b975b7d7038a8919c6d38d4098c56e8639aea3f81dba28f87ab"
+            },
+            "seconds": 1.33791912504239,
+            "status": "COMPLETE",
+            "tested": 27224
+          },
+          "case": 2,
+          "seed": 1137300002,
+          "status": "DEAD"
+        },
+        {
+          "call": {
+            "cap": 60,
+            "keys": 0,
+            "label": "EYE_CONTEXT_SLOPE_null3",
+            "model": "CONTEXT_SLOPE",
+            "output": {
+              "bytes": 93,
+              "path": "generated/m95_1137/outputs/EYE_CONTEXT_SLOPE_null3.json",
+              "sha256": "2f0d69e517e65b975b7d7038a8919c6d38d4098c56e8639aea3f81dba28f87ab"
+            },
+            "seconds": 1.423709625029005,
+            "status": "COMPLETE",
+            "tested": 27224
+          },
+          "case": 3,
+          "seed": 1137300003,
+          "status": "DEAD"
+        }
+      ],
+      "readable_text_selected": false,
+      "status": "DEAD"
     }
   ],
   "selected_Eye_decodes": 0
