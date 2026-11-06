@@ -1,5 +1,11 @@
 {
   "eye_calls": 0,
+  "freshness_correction": {
+    "bytes": 1636,
+    "path": "results/cribdeck_1089_20261106/GATE_FRESHNESS_CORRECTION1089.json",
+    "sha256": "e8178126df564107ab0e5b22e9032b94a3acb7e0f07b9fcf4c9638ea9c75b80b"
+  },
+  "gate_phase": "freshgate",
   "gated": [
     "TOPDECK",
     "PORT10",
@@ -224,7 +230,13 @@
         20
       ],
       "eye_calls": 0,
+      "gate": {
+        "bytes": 29189,
+        "path": "results/cribdeck_1089_20261106/H27_freshgate0_GRADE1089.json",
+        "sha256": "6f819a7137e0321ee24badd29ab6a5c110420faa5ef41f55bb76f89cd5b4dfb1"
+      },
       "gate_null_empty": 8,
+      "gate_phase": "freshgate",
       "gate_successes": 4,
       "gated": true,
       "pilots": [
@@ -247,6 +259,11 @@
           "successes": 0
         }
       ],
+      "prior_nonfresh_gate": {
+        "bytes": 767,
+        "path": "results/cribdeck_1089_20261106/STATUS_H27_NONFRESH1089.json",
+        "sha256": "b5efee90a4a319b7e9b39b7e0a178fa1ea76920302ad9cb1353d21fd007964e5"
+      },
       "recipe": "H27",
       "rung": 0,
       "verdict": "GATED"
