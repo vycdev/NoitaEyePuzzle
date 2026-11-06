@@ -82,7 +82,7 @@ def grade():
   else:
    powered=len(rr)==2 and all(r['plant_success'] and r['null_ok'] for r in rr)
    summary.append(dict(model=m,POWERED=powered,verdict='POWERED' if powered else 'UNPOWERED',plant_keys=[r['plant_keys'] for r in rr],correct=[r['correct'] for r in rr],null_keys=[r['null_keys'] for r in rr],null_status=[r['null_status'] for r in rr],anatomy=[{k:r[k] for k in ['i','plant_status','true_key_retained','plant_success','null_ok','null_status']} for r in rr]))
- powered=[r['model'] for r in summary if r['POWERED']];price=5*30*len(powered)
- write(R/'POWER1117.json',dict(models=summary,rows=rows,POWERED=powered,PRICED=price<=2100,conservative_census_price_seconds=price,Eye_parent_nulls_per_recipe=4,per_call_cap=30,budget_seconds=2100,rule='Five capped calls per POWERED recipe; summed worst-case numerical census allowance<=35minutes at one worker. No Eye access if not PRICED. Core extraction has a separate bounded allowance under the Stage3deadline.',Eye_reads=0,owner_gate_credit=0))
+ powered=[r['model'] for r in summary if r['POWERED']];price=5*25*len(powered)
+ write(R/'POWER1117.json',dict(models=summary,rows=rows,POWERED=powered,PRICED=price<=2100,conservative_census_price_seconds=price,Eye_parent_nulls_per_recipe=4,per_call_cap=20,external_call_timeout=25,budget_seconds=2100,rule='Prospective PRICING_AMENDMENT1117: five calls per POWERED recipe,20seconds native plus5seconds external allowance each; even all16recipes fit2000seconds. No Eye access if not PRICED. Core extraction has a separate bounded allowance under the Stage3deadline.',Eye_reads=0,owner_gate_credit=0))
  clock('stage2_complete',POWERED=powered,PRICED=price<=2100,seconds_price=price);checkpoint('stage2 grade power and one-worker Eye census price')
 if __name__=='__main__':globals()[sys.argv[1]]()

@@ -13,7 +13,7 @@ def solve(model,ct,label,hits=None,n=83,A=27,switch=49,eqmode=0,cap=30,limit=2**
  ip.write_text(packet(model,ct,n=n,A=A,switch=switch));args=[str(G/'census'),model,'free',str(cap),str(limit),str(n),str(A),str(G/'selector27.bin') if score else '',str(kp)]
  start=time.monotonic()
  try:
-  with op.open('w') as f:p=subprocess.run(args,input=ip.read_text(),text=True,stdout=f,stderr=subprocess.PIPE,timeout=cap+10)
+  with op.open('w') as f:p=subprocess.run(args,input=ip.read_text(),text=True,stdout=f,stderr=subprocess.PIPE,timeout=cap+5)
   assert p.returncode==0,p.stderr;obj=read(op)
  except subprocess.TimeoutExpired:
   obj=dict(status='UNRESOLVED_EXTERNAL_CAP',accepted_keys=0,witnesses=[],selected=None);write(op,obj)
