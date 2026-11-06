@@ -6,6 +6,7 @@ from datetime import datetime,timezone
 from rg1146_admin import ROOT,OUT,BULK,dump,clock
 from rg1146_model import NAMES,CHAIN,LENGTHS,spec,slot,bank,chart,literal_encode
 from rg1146_sparse import sparse
+from rg1146_nulls import strict_null
 
 
 def wheel_cell(d,k,atom):
@@ -50,7 +51,8 @@ def extract(obj,default=None,path='',context=None):
             return
         for key,value in obj.items():
             if key not in ('deletions','witnesses','witness_atoms','domains'):
-                yield from extract(value,default,path+'/'+str(key),context)
+                child_context=context|({'design':key} if key in NAMES else {})
+                yield from extract(value,default,path+'/'+str(key),child_context)
     elif isinstance(obj,list):
         for i,value in enumerate(obj):yield from extract(value,default,path+'/'+str(i),context)
 
@@ -62,6 +64,15 @@ def check():
     sources=[('results/marathon96_1141_20261106/MINIMAL_CORES1141.json',None),
              ('results/chainkey_1144_20261106/EYE_VERDICTS1144.json',CHAIN)]
     records=[];disagreements=[]
+    parent=json.loads((BULK/'eye/packet.json').read_text())
+    candidates={'Eye':parent}
+    origins=[]
+    for seed in list(range(1141300000,1141300004))+list(range(1144300000,1144300004)):
+        packet,meta=strict_null(parent,seed);candidates[str(seed)]=packet
+        origins.append(dict(seed=seed,changes=meta['changes'],all_checks=True,
+                            packet_sha256=hashlib.sha256(json.dumps(packet,separators=(',',':')).encode()).hexdigest()))
+    dump(OUT/'HISTORICAL_NULL_REPLAY1146.json',dict(rows=origins,raw_imports=0,
+         purpose='Independently regenerate all8 old Eye-parent nulls solely to validate the origins of committed sparse certificates.'))
     for path,default in sources:
         obj=json.loads((ROOT/path).read_text())
         items=list(extract(obj,default))
@@ -80,9 +91,10 @@ def check():
                 wp=BULK/f'cores/{item["design"]}_{index}_delete{removed}.json';dump(wp,witness)
                 deletions.append(dict(deleted=removed,status=witness['status'],witness_sha256=hashlib.sha256(wp.read_bytes()).hexdigest(),
                                       literal_match=witness['status']=='SAT'))
-            minimal=parent['status']=='UNSAT' and all(x['status']=='SAT' for x in deletions)
+            source_matches=[name for name,packet in candidates.items() if all(packet[a['body']][a['clock']]==a['glyph'] for a in atoms)]
+            minimal=parent['status']=='UNSAT' and all(x['status']=='SAT' for x in deletions) and bool(source_matches)
             row=dict(source=path,path=item['path'],design=item['design'],context=item['context'],size=len(atoms),
-                     parent_status=parent['status'],deletions=deletions,deletion_minimal=minimal,
+                     parent_status=parent['status'],deletions=deletions,deletion_minimal=minimal,source_packet_matches=source_matches,
                      method='Operational Z3 with endogenous unknown primers' if d['chained'] else 'All83 literal wheel offsets; independent source choices')
             if not minimal:
                 dp=BULK/f'cores/{item["design"]}_{index}_parent.json';dump(dp,parent)

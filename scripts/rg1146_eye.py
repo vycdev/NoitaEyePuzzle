@@ -119,6 +119,14 @@ def run():
     any_sat=any(v['status']=='SAT' for row in rows for v in row['results'])
     dump(OUT/'EYE_VERDICTS1146.json',dict(rows=rows,raw_imports=1,full_packet_calls=85,readable_full_packet=None if any_sat else False,
          scope='Exact frozen model legality; only fresh-gate passes are recovery attempts. No broader cipher-family exclusion.'))
+    replay=[]
+    for item in seal['nulls']:
+        child,meta=strict_null(parent,item['seed'])
+        assert child==json.loads((ROOT/item['path']).read_text())
+        assert meta==json.loads((BULK/f'eye/nullmeta{item["seed"]}.json').read_text())
+        replay.append(dict(seed=item['seed'],byte_packet_equal=True,metadata_equal=True))
+    dump(OUT/'EYE_NULL_SEED_REPLAY1146.json',dict(rows=replay,agreements=4,raw_rereads=0,
+         stage='4 only; uses already imported sealed parent, no additional raw import.'))
     clock('Stage4 frozen calls complete')
 
 

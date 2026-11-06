@@ -21,7 +21,8 @@
     {
       "id": "G4",
       "missing": "Uniform-string seed replay specifies seeds but not RNG engine/draw expression in frozen count JSON.",
-      "permitted_read": "Only AST-selected Random/randrange/choices calls in scripts/m96_1141_countgate.py; no counting or solver implementation displayed."
+      "permitted_read": "Only AST-selected Random/randrange/choices calls in scripts/m96_1141_countgate.py; no counting or solver implementation displayed.",
+      "actual_read": "scripts/m96_1141_countgate.py line23, AST call expressions random.Random(seed) and rr.randrange(n) only. No original counting function executed or counting formula implementation displayed."
     }
   ],
   "never_read": "Original solvers,counting,source implementation and generated bulk during rebuild; no Eye payload before Stage4.",
@@ -34,6 +35,8 @@
     "scripts/m86_1084_nulls.py entire strict-null law",
     "scripts/rt1065_screen.py AST-selected independent_detect wrapper",
     "scripts/rt1065_native.cpp detector lines1-30 and adjacent word1065 function displayed by range1-110; no runtime execution",
-    "scripts/m81_1054_common.py bookkeeping/no raw input"
-  ]
+    "scripts/m81_1054_common.py bookkeeping/no raw input",
+    "scripts/c1k1_eye_frame933.py lines1-44 and common933 grep hits for public file schema/serialization; no raw glyph packet read."
+  ],
+  "temporary_storage_limitation": "Initial null-detector compiler invocation did not force its internal temporary directory. Its named output was repository-local; internal temporary storage was not audited. Later helper temp/cache environment is explicitly generated/rg1146/{tmp,cache}."
 }
