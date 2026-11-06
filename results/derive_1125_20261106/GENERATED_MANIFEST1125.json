@@ -8,6 +8,7 @@
     "python-sat",
     "clang++17"
   ],
+  "excluded_volatile_logs": "*.log may still receive checkpoint output; persisted child receipts carry scientific status and result.",
   "files": [
     {
       "bytes": 2,
@@ -43,11 +44,6 @@
       "bytes": 61896,
       "path": "generated/dv1125/core",
       "sha256": "d4f4c790b096ff3c5ad8f31f71d64a15dd6de2e5d3166bcef5e88197c9c7a894"
-    },
-    {
-      "bytes": 322,
-      "path": "generated/dv1125/finish.log",
-      "sha256": "a05579e162d9c949e09e766c7513bccbb64e2fa7c2b0d8037a8e55a9102ce7df"
     },
     {
       "bytes": 5125124,
@@ -2080,16 +2076,91 @@
       "sha256": "c3938527996cc7a261e7cb88812f0739faa37774f44aee9ab6a1fe2db92e2c46"
     },
     {
-      "bytes": 824,
-      "path": "generated/dv1125/stage1.log",
-      "sha256": "057ce0f5fdd74ada676fa19cf9bdbf4f4fe426896bac2bd5275ab3ad17ea03f8"
+      "bytes": 21897,
+      "path": "generated/dv1125/regenerated/control0.json",
+      "sha256": "d05582f9428a118b320c8fb9e4ecd8a084980f667e14f8bb13fa1c0e327ce1b4"
     },
     {
-      "bytes": 2390,
-      "path": "generated/dv1125/stage1_repair1.log",
-      "sha256": "8b1da629a4c86750b0f0dcb1b4e7a2c343144ebe9194788c352b15ec3e4314e7"
+      "bytes": 21868,
+      "path": "generated/dv1125/regenerated/control1.json",
+      "sha256": "173cc61c21c1852524c1db2f68c37a16f9a5600a51539cb20a800a58eaeb0bdb"
+    },
+    {
+      "bytes": 21899,
+      "path": "generated/dv1125/regenerated/control2.json",
+      "sha256": "c8fc39c1cd8d140c346541dda533b50ddae4e51a3d8cd34984dad0b3b2a0aed5"
+    },
+    {
+      "bytes": 21920,
+      "path": "generated/dv1125/regenerated/control3.json",
+      "sha256": "e41c3c4dd890daa68b2d4eca538b72e6a1bc365517e9f2bab927719b50b1e30a"
+    },
+    {
+      "bytes": 2971,
+      "path": "generated/dv1125/regenerated/manifest.json",
+      "sha256": "74b75731c266e3e49e51ad189ccfe76a03a1b9bf0af5354ddaa8b170e2c30c3f"
+    },
+    {
+      "bytes": 1508,
+      "path": "generated/dv1125/regenerated/reduced0.json",
+      "sha256": "1d43a5fb0375179fe0f5e04e23d488f8369b914cd0efe87e3686dd5bddd29b7d"
+    },
+    {
+      "bytes": 1634,
+      "path": "generated/dv1125/regenerated/reduced1.json",
+      "sha256": "16ce02a5118a1e912e88be114670d9b81343b9e0954b54971fb20c6df96af671"
+    },
+    {
+      "bytes": 1760,
+      "path": "generated/dv1125/regenerated/reduced10.json",
+      "sha256": "bd8d018e42aa3cd5d77f1adddbc9fa3eb9162872bc796486a138712731e22318"
+    },
+    {
+      "bytes": 676,
+      "path": "generated/dv1125/regenerated/reduced11.json",
+      "sha256": "bfe6ab21df3c60a908ce897250c80a9c9f8f25a35f479423aa7056a1abcc77c5"
+    },
+    {
+      "bytes": 650,
+      "path": "generated/dv1125/regenerated/reduced2.json",
+      "sha256": "4e7146af652687fde8b2f391e4079001fb17d4ab883a18c4425ffedd19ddaa0a"
+    },
+    {
+      "bytes": 1508,
+      "path": "generated/dv1125/regenerated/reduced3.json",
+      "sha256": "8949675a9b3a823bfed67f17613fffefcfae97fd4f9cd473cb7388154b1710fe"
+    },
+    {
+      "bytes": 1634,
+      "path": "generated/dv1125/regenerated/reduced4.json",
+      "sha256": "eed70e9b3a3a56813b2133c65ee6b4af5787e77f6503fbd987b92f25f2a06efa"
+    },
+    {
+      "bytes": 789,
+      "path": "generated/dv1125/regenerated/reduced5.json",
+      "sha256": "fecc482b8e934c8b6c36b781d176b16969ec42a36e769cae5c9eb0f62259ccc4"
+    },
+    {
+      "bytes": 1886,
+      "path": "generated/dv1125/regenerated/reduced6.json",
+      "sha256": "bf4d98a3f2f848304ccf0cc6121acc26d762fa0658c9356bd2741784c16ca6ab"
+    },
+    {
+      "bytes": 1634,
+      "path": "generated/dv1125/regenerated/reduced7.json",
+      "sha256": "95befd064075d9fbd6de609043031535a6d0b5c7736cccb328e5a2d42c3f6670"
+    },
+    {
+      "bytes": 617,
+      "path": "generated/dv1125/regenerated/reduced8.json",
+      "sha256": "5fa2245f3aff1a013a6fb75a778511763a487cfa2f5d1c7d3e24fff94174b34f"
+    },
+    {
+      "bytes": 1760,
+      "path": "generated/dv1125/regenerated/reduced9.json",
+      "sha256": "0ff52401d472ddc4c071a4ae2be453463ea38dd68eb17c061ef21be77bc32808"
     }
   ],
-  "regeneration": "Run scripts/dv1125_regenerate.py --synthetic in this clone. It reproduces the seeded supplied-key/reduced packet facts and checks saved receipts without fetching books, reading Eye data or launching solvers. Full original development calls: scripts/dv1125_controls.py (stops with FAILED_CONTROL). Do not run dependent stage scripts under the failed-control stop.",
-  "total_bytes": 12843812
+  "regeneration": "scripts/dv1125_regenerate.py --synthetic: four full-size and12reduced seeded controls, no solver, books or Eye access. scripts/dv1125_controls.py preserves the original development call sequence and ends FAILED_CONTROL. Dependent stages are forbidden by that stop.",
+  "total_bytes": 12946887
 }
