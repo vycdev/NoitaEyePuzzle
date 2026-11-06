@@ -1,9 +1,9 @@
 # Noita Eye Messages
 
-**Step 1103: No readable Eye text appeared.**
+**Step 1106: No readable Eye text appeared.**
 
-Exact public-clock design inversion passed its controls, but all nine unknown-design price calls were unresolved. Neither large class was run on the eyes. Eight finite proposals left 16 settings after synthetic screens; every setting was unary-illegal on the Eye Messages and four strict scrambled controls. No recovery gate or Eye text sweep ran.
+The run closes KCLASS_CONTROL_FAIL because its initial metadata filter processed six forbidden descriptors; numerical solver controls pass and the filter is repaired. Uncredited synthetic diagnostics across 10 recipe/action-count pairs gave 0/18 plants SAT and 21/36 strict nulls UNSAT; 33 calls were unresolved and 2 source draws failed. A logging path collision was also repaired with all original bytes preserved. No Eye input was read, owner gate attempted or decode sweep run.
 
-[Report](notes/MARATHON89_20261106.md) · [Finite census](results/marathon89_1103_20261106/MARATHON_EYE1103.json) · [Ledger](notes/IDEAS.md) · [Research map](research-map.html)
+[Report](notes/KCLASS_20261106.md) · [Power summary](results/kclass_1106_20261106/SUMMARY1106.json) · [Ledger](notes/IDEAS.md) · [Research map](research-map.html)
 
-NEXT: Derive a chart-eliminated exact shared-bank model, prove its equivalence on small cases, and price it on fresh synthetic plants.
+NEXT: Derive short ciphertext-only contradictions for hidden letter-class decks and validate them on fresh synthetic plants and strict nulls.

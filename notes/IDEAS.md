@@ -1,3 +1,36 @@
+<!-- BEGIN_DAILY_STEP1106 -->
+## Daily summary — November 6, 2026, step 1106
+
+We tested five deck designs in which each letter secretly chooses one of a few public shuffles.
+The checker passed its numerical tests, but the final audit found that a metadata filter had read files outside its allowed list.
+Fresh prose trials produced 0 complete legal fits, while 21 scrambled controls were rejected.
+No design met the frozen requirement for testing the real messages, so the real messages were never opened.
+No readable Eye text appeared, and the next task is to derive short contradictions that can be checked without recovering the hidden map.
+<!-- END_DAILY_STEP1106 -->
+
+<!-- BEGIN_STEP1106 -->
+## Step 1106 — Hidden letter-to-action deck maps
+
+|Date / Tier 1 / ID|Hypothesis, expected observation and exact test|Result and numerical scope|
+|---|---|---|
+|2026-11-06 / Tier1 / 1106-CONTROL|A shared unknown map from 27 letters into a small public action set should admit exact whole-packet legality via the sparse swap circuit; compare every small naming/map and full-size/reset/fault specializations.|PASS: 12 exact exhaustive class sets, four ciphertext-only structural plants, four balanced supplied-name hidden-map plants, four one-cell UNSAT certificates; 32 historical development verdicts and five fixed-map null verdicts reproduce. [Report](KCLASS_20261106.md).|
+|2026-11-06 / Tier1 / 1106-SCOPE|A metadata allowlist must exclude protected non-reservation descriptors before every content read.|KCLASS_CONTROL_FAIL: the initial text patch silently missed and six protected metadata paths were automatically processed. Corrected structural guard passes 16 path tests and a corrected audit; no retroactive qualification. Numerical diagnostics retained, zero Eye/gate credit. [Incident](../results/kclass_1106_20261106/INPUT_SCOPE_INCIDENT1106.json).|
+|2026-11-06 / Tier1 / 1106-TOPDECK-K2|Hide all 27 letter-action assignments and shared glyph naming; exact legality on two fresh prose plants and four strict locked-passage nulls at 120 seconds per call. Expect both plants SAT and at least three nulls UNSAT.|UNCLEAR / PLANT_FAIL: plants 0/2 SAT; nulls 4/4 UNSAT; 2 UNKNOWN. Eye NOT_RUN_POWER_FAILED; no family exclusion, naming/selector call or gate credit.|
+|2026-11-06 / Tier1 / 1106-PORT7-K2|Hide all 27 letter-action assignments and shared glyph naming; exact legality on two fresh prose plants and four strict locked-passage nulls at 120 seconds per call. Expect both plants SAT and at least three nulls UNSAT.|UNCLEAR / PLANT_FAIL: plants 0/2 SAT; nulls 4/4 UNSAT; 2 UNKNOWN. Eye NOT_RUN_POWER_FAILED; no family exclusion, naming/selector call or gate credit.|
+|2026-11-06 / Tier1 / 1106-PORT10-K2|Hide all 27 letter-action assignments and shared glyph naming; exact legality on two fresh prose plants and four strict locked-passage nulls at 120 seconds per call. Expect both plants SAT and at least three nulls UNSAT.|UNCLEAR / PLANT_FAIL: plants 0/2 SAT; nulls 4/4 UNSAT; 2 UNKNOWN. Eye NOT_RUN_POWER_FAILED; no family exclusion, naming/selector call or gate credit.|
+|2026-11-06 / Tier1 / 1106-BANK1-K2|Hide all 27 letter-action assignments and shared glyph naming; exact legality on two fresh prose plants and four strict locked-passage nulls at 120 seconds per call. Expect both plants SAT and at least three nulls UNSAT.|UNCLEAR / PLANT_FAIL: plants 0/2 SAT; nulls 4/4 UNSAT; 2 UNKNOWN. Eye NOT_RUN_POWER_FAILED; no family exclusion, naming/selector call or gate credit.|
+|2026-11-06 / Tier1 / 1106-BANK2-K2|Hide all 27 letter-action assignments and shared glyph naming; exact legality on two fresh prose plants and four strict locked-passage nulls at 120 seconds per call. Expect both plants SAT and at least three nulls UNSAT.|UNCLEAR / PLANT_FAIL: plants 0/2 SAT; nulls 4/4 UNSAT; 2 UNKNOWN. Eye NOT_RUN_POWER_FAILED; no family exclusion, naming/selector call or gate credit.|
+|2026-11-06 / Tier1 / 1106-TOPDECK-K3|Hide all 27 letter-action assignments and shared glyph naming; exact legality on two fresh prose plants and four strict locked-passage nulls at 120 seconds per call. Expect both plants SAT and at least three nulls UNSAT.|UNCLEAR / PRICE_WALL: plants 0/2 SAT; nulls 0/4 UNSAT; 6 UNKNOWN. Eye NOT_RUN_POWER_FAILED; no family exclusion, naming/selector call or gate credit.|
+|2026-11-06 / Tier1 / 1106-PORT7-K3|Hide all 27 letter-action assignments and shared glyph naming; exact legality on two fresh prose plants and four strict locked-passage nulls at 120 seconds per call. Expect both plants SAT and at least three nulls UNSAT.|UNCLEAR / FROZEN_SOURCE_OR_NULL_DRAW_FAILED: plants 0/2 SAT; nulls 0/4 UNSAT; 3 UNKNOWN. Eye NOT_RUN_POWER_FAILED; no family exclusion, naming/selector call or gate credit.|
+|2026-11-06 / Tier1 / 1106-PORT10-K3|Hide all 27 letter-action assignments and shared glyph naming; exact legality on two fresh prose plants and four strict locked-passage nulls at 120 seconds per call. Expect both plants SAT and at least three nulls UNSAT.|UNCLEAR / FROZEN_SOURCE_OR_NULL_DRAW_FAILED: plants 0/2 SAT; nulls 0/4 UNSAT; 3 UNKNOWN. Eye NOT_RUN_POWER_FAILED; no family exclusion, naming/selector call or gate credit.|
+|2026-11-06 / Tier1 / 1106-BANK1-K3|Hide all 27 letter-action assignments and shared glyph naming; exact legality on two fresh prose plants and four strict locked-passage nulls at 120 seconds per call. Expect both plants SAT and at least three nulls UNSAT.|UNCLEAR / PRICE_WALL: plants 0/2 SAT; nulls 1/4 UNSAT; 5 UNKNOWN. Eye NOT_RUN_POWER_FAILED; no family exclusion, naming/selector call or gate credit.|
+|2026-11-06 / Tier1 / 1106-BANK2-K3|Hide all 27 letter-action assignments and shared glyph naming; exact legality on two fresh prose plants and four strict locked-passage nulls at 120 seconds per call. Expect both plants SAT and at least three nulls UNSAT.|UNCLEAR / PRICE_WALL: plants 0/2 SAT; nulls 0/4 UNSAT; 6 UNKNOWN. Eye NOT_RUN_POWER_FAILED; no family exclusion, naming/selector call or gate credit.|
+|2026-11-06 / Tier1 / 1106-CLOSE|Only powered models may receive Eye legality inversion, then a fresh frozen owner gate and one authorized decode sweep; independently replay every seal and synthetic seed.|Conditional stages closed without Eye access: 0 Eye/null calls, 0 owner gates, 0 sweeps, 0 readable Eye text. Caps remain UNKNOWN. Recount and generated manifest retained.|
+|2026-11-06 / Tier1 / 1106-PATH|Call logging should preserve the frozen ciphertext-only packet paths; compare every pre-call seal, journal and archived wrapper.|CORRECTED: 54 wrapper/packet path collisions. Every wrapper preserved and original packet SHA256 restored; ciphertexts and all decisions unchanged. Original receipts preserved with an explicit path/hash resolver. [Correction](../results/kclass_1106_20261106/PATH_CORRECTION1106.json).|
+
+NEXT: Derive short ciphertext-only contradictions for hidden letter-class decks and validate them on fresh synthetic plants and strict nulls.
+<!-- END_STEP1106 -->
+
 <!-- BEGIN_DAILY_STEP1103 -->
 ## Daily summary — November 6, 2026, step 1103
 
@@ -24869,3 +24902,28 @@ All six admitted deck recipes are impossible on the eyes under the fixed reset f
 Report: [DECKDOMAIN_20261106.md](../DECKDOMAIN_20261106.md). Receipts: results/deckdomain_1104_20261106/. Owner98%+equivalence rule unchanged; no Tier2promotion or cipher SIGNAL. Null deaths are shared legality,not evidence.
 
 NEXT: Construct a new bank/action deck recipe that admits F,F2and bothF3cores before source and recovery pilots.
+
+
+|Tier|Idea / scope|Outcome|Evidence|Next|
+|---|---|---|---|---|
+|1|1107 independent red-team of 1104 deck-domain deaths|REDTEAM_AGREES: 6/6 Eye and 24/24 strict-null deaths; 12 fresh reduced complete naming censuses, 4 hidden-naming full plants survive, 4 proven faults die, 128 matching graphs pass.|notes/DECKFAMILY_20261106.md;results/deckfamily_1107_20261106/REDTEAM1107.json|Keep 1104 deaths; no recovery credit.|
+|1|1107 complete arithmetic-bank one-transposition deck family, common reset, 933 framing|279,046 translation representatives per arm; 558,092 calls. Each P/U: 237,870 tier-A deaths + 41,176 tier-B deaths; 0 OPEN, 0 POWERED. U excludes all fixed 27-bit maps; every death has an independent pair, intersection or Hall certificate.|results/deckfamily_1107_20261106/SWEEP1107.json;CORE_ATLAS1107.json;EXPLICIT_CERTIFICATES1107.json|Two-transposition synthetic legality qualification before a new frozen Eye sweep.|
+|1|1107 conditional owner recovery gate|Not triggered: no Eye-OPEN and POWERED P member. 0 fresh gate plants, 0 Eye/null decode trees; owner 98% plus certified equivalence unchanged; no readable text.|results/deckfamily_1107_20261106/GATE_DISPOSITION1107.json|No decode authorization for excluded members.|
+
+The independent rebuild confirms all six 1104 Eye deaths and all 24 matched null deaths. The full one-transposition arithmetic-bank family then dies in both arms, with no readable text and no member eligible for a recovery gate.
+
+
+# Step 1108 lane 2 handoff
+
+The atlas and exact necessary spread curves cover all seven settled steps, while four finite full-permutation families leave 61 Eye members and the same 61 members on each strict null open, with zero POWERED members. No gate, Eye decoder, readable text, new cipher SIGNAL or Tier 2 promotion occurred; the four-persona novelty target was missed because two craft roles had precedents.
+
+|Date / Tier / ID|Rule and test|Result and scope|
+|---|---|---|
+|2026-11-06 / Tier 1 / 1108-ATLAS|Sealed Eye cores from 1094/1098/1100/1102/1103/1104/1107, normalized glyph/body/clock and family counts; 71 certificate controls.|PASS: 20,136 primary groups plus five overlapping F/F2 rows, 1,027 occurrences, zero disagreements. Step 1107 exclusive totals cover 558,092 arm calls. No independent SIGNAL.|
+|2026-11-06 / Tier 1 / 1717-EARLY_MIX1108|Necessary origin intersections and Hall naming; exact lexicographic widths 27..83 and minimum integer linear rate v.|PASS: Eye arc/random rates 2/1; four strict nulls 2/2 each; fresh plants 2/1, 2/2, 2/1, 2/1. All 18 curves independently certified. Profile-specific marginal relaxation, not physical SAT.|
+|2026-11-06 / Tier 1 / 1108-MARATHON90|Eight finite recipes / 128 members; 1054, containing-envelope spread, rank-copy transport, then frozen whole-message domain census.|UNCLEAR / NO_POWER: ordered rejects 0/0/6, 122 retained, four families / 61 frozen. LACED_SHUTTLE 15, CROSSING_WEFT 15, MATRIX_EJECT 15, COUNTERMATRIX 16 Eye OPEN; identical on each null, zero POWERED. All 305 OPEN calls independently agree. No gate or decode; two persona craft aliases disclosed.|
+
+
+# Step 1109 lane 2 handoff
+
+MULTICARD tests shared-action tuple legality on the unchanged 122 Marathon 90 members. No Eye input or decoder has been accessed.

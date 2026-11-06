@@ -1,0 +1,164 @@
+{
+  "Eye_calls": 0,
+  "Eye_read": false,
+  "UNKNOWN": 33,
+  "control": "KCLASS_CONTROL_FAIL",
+  "diagnostics_uncredited": true,
+  "elapsed_seconds": 5562.767317,
+  "gates": 0,
+  "next": "Derive short ciphertext-only contradictions for hidden letter-class decks; validate on fresh plants and strict nulls.",
+  "null_calls": 36,
+  "nulls_UNSAT": 21,
+  "numerical_controls": "PASS",
+  "planned_null_slots": 40,
+  "planned_plant_slots": 20,
+  "plant_calls": 18,
+  "plants_SAT": 0,
+  "powers": [
+    {
+      "K": 2,
+      "UNKNOWN": 2,
+      "nulls_UNSAT": 4,
+      "plants_SAT": 0,
+      "powered": false,
+      "recipe": "TOPDECK",
+      "source_failures": [],
+      "verdict": "PLANT_FAIL"
+    },
+    {
+      "K": 2,
+      "UNKNOWN": 2,
+      "nulls_UNSAT": 4,
+      "plants_SAT": 0,
+      "powered": false,
+      "recipe": "PORT7",
+      "source_failures": [],
+      "verdict": "PLANT_FAIL"
+    },
+    {
+      "K": 2,
+      "UNKNOWN": 2,
+      "nulls_UNSAT": 4,
+      "plants_SAT": 0,
+      "powered": false,
+      "recipe": "PORT10",
+      "source_failures": [],
+      "verdict": "PLANT_FAIL"
+    },
+    {
+      "K": 2,
+      "UNKNOWN": 2,
+      "nulls_UNSAT": 4,
+      "plants_SAT": 0,
+      "powered": false,
+      "recipe": "BANK1",
+      "source_failures": [],
+      "verdict": "PLANT_FAIL"
+    },
+    {
+      "K": 2,
+      "UNKNOWN": 2,
+      "nulls_UNSAT": 4,
+      "plants_SAT": 0,
+      "powered": false,
+      "recipe": "BANK2",
+      "source_failures": [],
+      "verdict": "PLANT_FAIL"
+    },
+    {
+      "K": 3,
+      "UNKNOWN": 6,
+      "nulls_UNSAT": 0,
+      "plants_SAT": 0,
+      "powered": false,
+      "recipe": "TOPDECK",
+      "source_failures": [],
+      "verdict": "PRICE_WALL"
+    },
+    {
+      "K": 3,
+      "UNKNOWN": 3,
+      "nulls_UNSAT": 0,
+      "plants_SAT": 0,
+      "powered": false,
+      "recipe": "PORT7",
+      "source_failures": [
+        {
+          "K": 3,
+          "case": 1,
+          "error": "Frozen100000class-preserving bridge attempts exhausted",
+          "kind": "plant",
+          "recipe": "PORT7",
+          "seed": 1107210001,
+          "verdict": "FROZEN_SOURCE_DRAW_FAILED"
+        }
+      ],
+      "verdict": "FROZEN_SOURCE_OR_NULL_DRAW_FAILED"
+    },
+    {
+      "K": 3,
+      "UNKNOWN": 3,
+      "nulls_UNSAT": 0,
+      "plants_SAT": 0,
+      "powered": false,
+      "recipe": "PORT10",
+      "source_failures": [
+        {
+          "K": 3,
+          "case": 0,
+          "error": "Frozen100000class-preserving bridge attempts exhausted",
+          "kind": "plant",
+          "recipe": "PORT10",
+          "seed": 1107220000,
+          "verdict": "FROZEN_SOURCE_DRAW_FAILED"
+        }
+      ],
+      "verdict": "FROZEN_SOURCE_OR_NULL_DRAW_FAILED"
+    },
+    {
+      "K": 3,
+      "UNKNOWN": 5,
+      "nulls_UNSAT": 1,
+      "plants_SAT": 0,
+      "powered": false,
+      "recipe": "BANK1",
+      "source_failures": [],
+      "verdict": "PRICE_WALL"
+    },
+    {
+      "K": 3,
+      "UNKNOWN": 6,
+      "nulls_UNSAT": 0,
+      "plants_SAT": 0,
+      "powered": false,
+      "recipe": "BANK2",
+      "source_failures": [],
+      "verdict": "PRICE_WALL"
+    }
+  ],
+  "readable_Eye_text": false,
+  "recipe_K_pairs": 10,
+  "scope_control": "FAIL",
+  "source_failures": [
+    {
+      "K": 3,
+      "case": 1,
+      "error": "Frozen100000class-preserving bridge attempts exhausted",
+      "kind": "plant",
+      "recipe": "PORT7",
+      "seed": 1107210001,
+      "verdict": "FROZEN_SOURCE_DRAW_FAILED"
+    },
+    {
+      "K": 3,
+      "case": 0,
+      "error": "Frozen100000class-preserving bridge attempts exhausted",
+      "kind": "plant",
+      "recipe": "PORT10",
+      "seed": 1107220000,
+      "verdict": "FROZEN_SOURCE_DRAW_FAILED"
+    }
+  ],
+  "status": "CLOSED_KCLASS_CONTROL_FAIL",
+  "sweeps": 0
+}
