@@ -7,6 +7,7 @@ defs(ROOT/'scripts/m87_1091_source.py',{'base_source','source_join','structural'
 transport_facts=facts
 defs(ROOT/'scripts/m81_1054_model.py',{'facts'},globals())
 invariant_facts=facts
+target_lcp=fork
 ns=dict(globals());tree=ast.parse((ROOT/'scripts/m81_1054_model.py').read_text());nodes=[n for n in tree.body if isinstance(n,ast.Assign) and any(isinstance(t,ast.Name) and t.id=='COPIES' for t in n.targets)];exec(compile(ast.Module(body=nodes,type_ignores=[]),'copies1054','exec'),ns);COPIES=ns['COPIES']
 defs(ROOT/'scripts/ct1085_sources.py',{'fetch'},globals())
 defs(ROOT/'scripts/m87_1091_campaign.py',{'exclusion'},globals())
