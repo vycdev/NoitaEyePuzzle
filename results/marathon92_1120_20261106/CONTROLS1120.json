@@ -1,0 +1,656 @@
+{
+  "Eye_reads": 0,
+  "full_supplied_keys": 6,
+  "proven_faults": [
+    {
+      "artifact": {
+        "bytes": 10608,
+        "path": "generated/m92_1120/controls/fault0.json",
+        "sha256": "1e129afa7d3b7d119a5648eb1da3efb26145ead19ee3e9dc9cfd65f16709b73f"
+      },
+      "call": {
+        "A": 27,
+        "accepted_keys": 0,
+        "all_keys": {
+          "bytes": 0,
+          "path": "generated/m92_1120/outputs/fault0.keys.jsonl",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "cap": 20,
+        "eqmode": 0,
+        "input": {
+          "bytes": 11598,
+          "path": "generated/m92_1120/inputs/fault0.txt",
+          "sha256": "1815f5e12ab83e8d249e6ebb714ef3e1bbbba0288bc01cbe6b56732c005ca25e"
+        },
+        "key_cap": 1048576,
+        "label": "fault0",
+        "model": "SQUARE_RANK",
+        "n": 83,
+        "output": {
+          "bytes": 371,
+          "path": "generated/m92_1120/outputs/fault0.json",
+          "sha256": "e0c066c74c77633d1b180f866f7a45b0cb20bddeb179bf66ab6418b320cfbd83"
+        },
+        "seconds": 0.9379037910257466,
+        "status": "COMPLETE",
+        "switch": 49
+      },
+      "literal": {
+        "assignment": [],
+        "complete_assignments": 0,
+        "nodes": 1,
+        "seconds": 1.1921966249938123,
+        "status": "UNSAT"
+      },
+      "model": "SQUARE_RANK",
+      "premise": {
+        "all_steps_nonzero": true,
+        "argument": "Two equal glyphs in the same bijective chart require a zero increment, absent from this codebook.",
+        "before_solver": true,
+        "body": 0,
+        "clocks": [
+          4,
+          5
+        ],
+        "injective_naming": true,
+        "same_identity_chart": true
+      }
+    },
+    {
+      "artifact": {
+        "bytes": 10609,
+        "path": "generated/m92_1120/controls/fault1.json",
+        "sha256": "2b05642cef5c0a7743ecdb3ea0f519921bcad75cc333a61b1b3ebbcaa9d5459f"
+      },
+      "call": {
+        "A": 27,
+        "accepted_keys": 0,
+        "all_keys": {
+          "bytes": 0,
+          "path": "generated/m92_1120/outputs/fault1.keys.jsonl",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "cap": 20,
+        "eqmode": 0,
+        "input": {
+          "bytes": 11597,
+          "path": "generated/m92_1120/inputs/fault1.txt",
+          "sha256": "30653a15998479acee54ccc11e43582ae66d6ab5b2e9dd39ebdf9d8998e295be"
+        },
+        "key_cap": 1048576,
+        "label": "fault1",
+        "model": "TRIANGLE_RANK",
+        "n": 83,
+        "output": {
+          "bytes": 371,
+          "path": "generated/m92_1120/outputs/fault1.json",
+          "sha256": "e0c066c74c77633d1b180f866f7a45b0cb20bddeb179bf66ab6418b320cfbd83"
+        },
+        "seconds": 0.9073078340152279,
+        "status": "COMPLETE",
+        "switch": 49
+      },
+      "literal": {
+        "assignment": [],
+        "complete_assignments": 0,
+        "nodes": 1,
+        "seconds": 1.0096746249473654,
+        "status": "UNSAT"
+      },
+      "model": "TRIANGLE_RANK",
+      "premise": {
+        "all_steps_nonzero": true,
+        "argument": "Two equal glyphs in the same bijective chart require a zero increment, absent from this codebook.",
+        "before_solver": true,
+        "body": 1,
+        "clocks": [
+          5,
+          6
+        ],
+        "injective_naming": true,
+        "same_identity_chart": true
+      }
+    },
+    {
+      "artifact": {
+        "bytes": 10628,
+        "path": "generated/m92_1120/controls/fault2.json",
+        "sha256": "2bbde1a20d6050dad8b88653a153edcf7ad31fd6e08fe2e7e5eb1dcaa735fcbc"
+      },
+      "call": {
+        "A": 27,
+        "accepted_keys": 0,
+        "all_keys": {
+          "bytes": 0,
+          "path": "generated/m92_1120/outputs/fault2.keys.jsonl",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "cap": 20,
+        "eqmode": 0,
+        "input": {
+          "bytes": 11615,
+          "path": "generated/m92_1120/inputs/fault2.txt",
+          "sha256": "d1669d1ab41dd1db138348d39950779e393ed166a4bfa8eea7b2dd11264d0ed4"
+        },
+        "key_cap": 1048576,
+        "label": "fault2",
+        "model": "SYMMETRIC_RANK",
+        "n": 83,
+        "output": {
+          "bytes": 371,
+          "path": "generated/m92_1120/outputs/fault2.json",
+          "sha256": "e0c066c74c77633d1b180f866f7a45b0cb20bddeb179bf66ab6418b320cfbd83"
+        },
+        "seconds": 0.7928011249750853,
+        "status": "COMPLETE",
+        "switch": 49
+      },
+      "literal": {
+        "assignment": [],
+        "complete_assignments": 0,
+        "nodes": 1,
+        "seconds": 1.2938044579932466,
+        "status": "UNSAT"
+      },
+      "model": "SYMMETRIC_RANK",
+      "premise": {
+        "all_steps_nonzero": true,
+        "argument": "Two equal glyphs in the same bijective chart require a zero increment, absent from this codebook.",
+        "before_solver": true,
+        "body": 2,
+        "clocks": [
+          6,
+          7
+        ],
+        "injective_naming": true,
+        "same_identity_chart": true
+      }
+    },
+    {
+      "artifact": {
+        "bytes": 10636,
+        "path": "generated/m92_1120/controls/fault3.json",
+        "sha256": "db97db998de13a057de1b8f88fffec1ab29fbd62b855a032e9f8a7e62144919f"
+      },
+      "call": {
+        "A": 27,
+        "accepted_keys": 0,
+        "all_keys": {
+          "bytes": 0,
+          "path": "generated/m92_1120/outputs/fault3.keys.jsonl",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "cap": 20,
+        "eqmode": 0,
+        "input": {
+          "bytes": 11622,
+          "path": "generated/m92_1120/inputs/fault3.txt",
+          "sha256": "caf5bf45c58a29eae617cf533ba2acffd9bc4605177ca07b3a14a9f900305227"
+        },
+        "key_cap": 1048576,
+        "label": "fault3",
+        "model": "RECIPROCAL_RANK",
+        "n": 83,
+        "output": {
+          "bytes": 371,
+          "path": "generated/m92_1120/outputs/fault3.json",
+          "sha256": "e0c066c74c77633d1b180f866f7a45b0cb20bddeb179bf66ab6418b320cfbd83"
+        },
+        "seconds": 0.9411027500173077,
+        "status": "COMPLETE",
+        "switch": 49
+      },
+      "literal": {
+        "assignment": [],
+        "complete_assignments": 0,
+        "nodes": 1,
+        "seconds": 1.0197645840235054,
+        "status": "UNSAT"
+      },
+      "model": "RECIPROCAL_RANK",
+      "premise": {
+        "all_steps_nonzero": true,
+        "argument": "Two equal glyphs in the same bijective chart require a zero increment, absent from this codebook.",
+        "before_solver": true,
+        "body": 3,
+        "clocks": [
+          7,
+          8
+        ],
+        "injective_naming": true,
+        "same_identity_chart": true
+      }
+    }
+  ],
+  "reduced_comparisons": 6,
+  "replay1117": {
+    "call": {
+      "A": 27,
+      "accepted_keys": 7,
+      "all_keys": {
+        "bytes": 20754,
+        "path": "generated/m92_1120/outputs/replay1117_CUBIC.keys.jsonl",
+        "sha256": "df2a4774588af43690fe9fd1932634b57d57703d86dfec103afbb4fc6ceab962"
+      },
+      "cap": 30,
+      "eqmode": 0,
+      "input": {
+        "bytes": 11609,
+        "path": "generated/m92_1120/inputs/replay1117_CUBIC.txt",
+        "sha256": "2df4118b64ca769a20044214dcda064e1cb4405adc8aeca47c7a4cb530ef4a7d"
+      },
+      "key_cap": 1048576,
+      "label": "replay1117_CUBIC",
+      "model": "CUBIC",
+      "n": 83,
+      "output": {
+        "bytes": 24061,
+        "path": "generated/m92_1120/outputs/replay1117_CUBIC.json",
+        "sha256": "94845cc79ae6e78ce512896d299a00938ba1d4d26ed2209caf1f8be5f2bb1f84"
+      },
+      "seconds": 1.06424308399437,
+      "status": "COMPLETE",
+      "switch": 49
+    },
+    "expected": 7,
+    "source": {
+      "bytes": 56198,
+      "path": "results/m91whole_1117_20261106/CONTROLS1117.json",
+      "sha256": "c7380c7aad51bbec912e439f090d92d908b9cb88dfaf22f1d64f5973a7217b86"
+    }
+  },
+  "rows": [
+    {
+      "full": {
+        "artifact": {
+          "bytes": 21012,
+          "path": "generated/m92_1120/controls/full_SQUARE_RANK.json",
+          "sha256": "9ae5dfb925a1537993d26d29f81fd17f5238c3a2c240b8ef87494954cbe9d447"
+        },
+        "characters": 1027,
+        "literal_encode_decode_exact": true,
+        "supplied_key_engines": [
+          {
+            "engine": "cert",
+            "nodes": 1,
+            "status": "SAT"
+          },
+          {
+            "engine": "literal",
+            "nodes": 1,
+            "status": "SAT"
+          }
+        ]
+      },
+      "model": "SQUARE_RANK",
+      "reduced": {
+        "CP_keys": 5,
+        "artifact": {
+          "bytes": 912,
+          "path": "generated/m92_1120/controls/reduced_SQUARE_RANK.json",
+          "sha256": "922d5a7364e7b0a5a7d7d478896f65f9b32745dfe413294da79d5bc32d542bbf"
+        },
+        "keys": 5,
+        "native": {
+          "A": 2,
+          "accepted_keys": 5,
+          "all_keys": {
+            "bytes": 590,
+            "path": "generated/m92_1120/outputs/reduced_SQUARE_RANK.keys.jsonl",
+            "sha256": "31ad79e8b8077b04d30465977d3ac70ce71ee0600708786fbee1b622bab4095b"
+          },
+          "cap": 30,
+          "eqmode": 0,
+          "input": {
+            "bytes": 139,
+            "path": "generated/m92_1120/inputs/reduced_SQUARE_RANK.txt",
+            "sha256": "32030a46c52ad91c921571dc0557f97041532363fcd00ac2ebb4b83e1a6bee4d"
+          },
+          "key_cap": 1048576,
+          "label": "reduced_SQUARE_RANK",
+          "model": "SQUARE_RANK",
+          "n": 5,
+          "output": {
+            "bytes": 1051,
+            "path": "generated/m92_1120/outputs/reduced_SQUARE_RANK.json",
+            "sha256": "8151e5d35c5b36cd2840c9ade552972490e51697610792abf8007fca6149ec78"
+          },
+          "seconds": 0.483283500012476,
+          "status": "COMPLETE",
+          "switch": 3
+        },
+        "permutations": 120,
+        "resets": 5,
+        "sets_equal": true
+      },
+      "status": "PASS"
+    },
+    {
+      "full": {
+        "artifact": {
+          "bytes": 21024,
+          "path": "generated/m92_1120/controls/full_TRIANGLE_RANK.json",
+          "sha256": "4bc2f7a6e3f2a649f8c4ccafb26ab3478b6cbf12d14d27fd6f20094e9519b6ea"
+        },
+        "characters": 1027,
+        "literal_encode_decode_exact": true,
+        "supplied_key_engines": [
+          {
+            "engine": "cert",
+            "nodes": 1,
+            "status": "SAT"
+          },
+          {
+            "engine": "literal",
+            "nodes": 1,
+            "status": "SAT"
+          }
+        ]
+      },
+      "model": "TRIANGLE_RANK",
+      "reduced": {
+        "CP_keys": 5,
+        "artifact": {
+          "bytes": 914,
+          "path": "generated/m92_1120/controls/reduced_TRIANGLE_RANK.json",
+          "sha256": "47f5ab9ea5ca71574bbc5c74a177da2b5bd2eafc15b924fec6ccb4d3f7688727"
+        },
+        "keys": 5,
+        "native": {
+          "A": 2,
+          "accepted_keys": 5,
+          "all_keys": {
+            "bytes": 590,
+            "path": "generated/m92_1120/outputs/reduced_TRIANGLE_RANK.keys.jsonl",
+            "sha256": "c036111de6f19109cb523d87ab19eb79d372ad10a893dd05058415b336db63e0"
+          },
+          "cap": 30,
+          "eqmode": 0,
+          "input": {
+            "bytes": 139,
+            "path": "generated/m92_1120/inputs/reduced_TRIANGLE_RANK.txt",
+            "sha256": "603a0297e8bf28f3a87c038893ce50d3426f71ee2817f7e4e6661f3a0b1066c0"
+          },
+          "key_cap": 1048576,
+          "label": "reduced_TRIANGLE_RANK",
+          "model": "TRIANGLE_RANK",
+          "n": 5,
+          "output": {
+            "bytes": 1051,
+            "path": "generated/m92_1120/outputs/reduced_TRIANGLE_RANK.json",
+            "sha256": "ae5a55002e6d2f850bab87d619eb5fc9e903b0595615a8a20ef1dd47f36c3d79"
+          },
+          "seconds": 0.01668154203798622,
+          "status": "COMPLETE",
+          "switch": 3
+        },
+        "permutations": 120,
+        "resets": 5,
+        "sets_equal": true
+      },
+      "status": "PASS"
+    },
+    {
+      "full": {
+        "artifact": {
+          "bytes": 21030,
+          "path": "generated/m92_1120/controls/full_SYMMETRIC_RANK.json",
+          "sha256": "94329c2e67281361952346cefa9454671a372e84bdb756f4f882d40078a062e9"
+        },
+        "characters": 1027,
+        "literal_encode_decode_exact": true,
+        "supplied_key_engines": [
+          {
+            "engine": "cert",
+            "nodes": 1,
+            "status": "SAT"
+          },
+          {
+            "engine": "literal",
+            "nodes": 1,
+            "status": "SAT"
+          }
+        ]
+      },
+      "model": "SYMMETRIC_RANK",
+      "reduced": {
+        "CP_keys": 10,
+        "artifact": {
+          "bytes": 915,
+          "path": "generated/m92_1120/controls/reduced_SYMMETRIC_RANK.json",
+          "sha256": "82f6e1112bdf55ac7ee96c5a46dc170ee46fab8b8cfdfd76c6c90b2a985bda20"
+        },
+        "keys": 10,
+        "native": {
+          "A": 2,
+          "accepted_keys": 10,
+          "all_keys": {
+            "bytes": 1180,
+            "path": "generated/m92_1120/outputs/reduced_SYMMETRIC_RANK.keys.jsonl",
+            "sha256": "db63553d931dcb94c9b1845244f0978fcc5c099e5e261c3501efb143f2949b48"
+          },
+          "cap": 30,
+          "eqmode": 0,
+          "input": {
+            "bytes": 139,
+            "path": "generated/m92_1120/inputs/reduced_SYMMETRIC_RANK.txt",
+            "sha256": "ab66f281d29dd249deb8fb557f5ed2fedf93f55e1b8021be1b2b7dac80c79eda"
+          },
+          "key_cap": 1048576,
+          "label": "reduced_SYMMETRIC_RANK",
+          "model": "SYMMETRIC_RANK",
+          "n": 5,
+          "output": {
+            "bytes": 1642,
+            "path": "generated/m92_1120/outputs/reduced_SYMMETRIC_RANK.json",
+            "sha256": "1e67e2948cd4f7b335e6a7cce2b022b6eb4a8050469b21169bd867560600169c"
+          },
+          "seconds": 0.018625040946062654,
+          "status": "COMPLETE",
+          "switch": 3
+        },
+        "permutations": 120,
+        "resets": 5,
+        "sets_equal": true
+      },
+      "status": "PASS"
+    },
+    {
+      "full": {
+        "artifact": {
+          "bytes": 21037,
+          "path": "generated/m92_1120/controls/full_RECIPROCAL_RANK.json",
+          "sha256": "5a9526584f69320653d319815803ca7d11e12a34ac4f3553980cc53202cde5c4"
+        },
+        "characters": 1027,
+        "literal_encode_decode_exact": true,
+        "supplied_key_engines": [
+          {
+            "engine": "cert",
+            "nodes": 1,
+            "status": "SAT"
+          },
+          {
+            "engine": "literal",
+            "nodes": 1,
+            "status": "SAT"
+          }
+        ]
+      },
+      "model": "RECIPROCAL_RANK",
+      "reduced": {
+        "CP_keys": 5,
+        "artifact": {
+          "bytes": 916,
+          "path": "generated/m92_1120/controls/reduced_RECIPROCAL_RANK.json",
+          "sha256": "fe06acf581518554cf79e26c7827e6accc0309f404db850fefbed47a9906b9fd"
+        },
+        "keys": 5,
+        "native": {
+          "A": 2,
+          "accepted_keys": 5,
+          "all_keys": {
+            "bytes": 590,
+            "path": "generated/m92_1120/outputs/reduced_RECIPROCAL_RANK.keys.jsonl",
+            "sha256": "81e0e0f74464d609c70fb623eba98f3afe7eb46db05fa581e86cd00824e3c289"
+          },
+          "cap": 30,
+          "eqmode": 0,
+          "input": {
+            "bytes": 139,
+            "path": "generated/m92_1120/inputs/reduced_RECIPROCAL_RANK.txt",
+            "sha256": "7fe9c89c8912ca296eb9a5cdd0fe23cde74fde53a16b11f239e4887e4851cde0"
+          },
+          "key_cap": 1048576,
+          "label": "reduced_RECIPROCAL_RANK",
+          "model": "RECIPROCAL_RANK",
+          "n": 5,
+          "output": {
+            "bytes": 1051,
+            "path": "generated/m92_1120/outputs/reduced_RECIPROCAL_RANK.json",
+            "sha256": "725d65eeab5541fe6f438d57612f59fa07b1995b6093cc4922d90b51d230d215"
+          },
+          "seconds": 0.018674291030038148,
+          "status": "COMPLETE",
+          "switch": 3
+        },
+        "permutations": 120,
+        "resets": 5,
+        "sets_equal": true
+      },
+      "status": "PASS"
+    },
+    {
+      "full": {
+        "artifact": {
+          "bytes": 21061,
+          "path": "generated/m92_1120/controls/full_FIBONACCI_RANK.json",
+          "sha256": "a62be391a16eba0752c77db4105f2220efe865d73f6fc0f27faa9a141371a044"
+        },
+        "characters": 1027,
+        "literal_encode_decode_exact": true,
+        "supplied_key_engines": [
+          {
+            "engine": "cert",
+            "nodes": 1,
+            "status": "SAT"
+          },
+          {
+            "engine": "literal",
+            "nodes": 1,
+            "status": "SAT"
+          }
+        ]
+      },
+      "model": "FIBONACCI_RANK",
+      "reduced": {
+        "CP_keys": 10,
+        "artifact": {
+          "bytes": 915,
+          "path": "generated/m92_1120/controls/reduced_FIBONACCI_RANK.json",
+          "sha256": "8f773ad4a79820626d5f6711f5ae36c5fb1af3e56ef47bd5ac0ca7291494759f"
+        },
+        "keys": 10,
+        "native": {
+          "A": 2,
+          "accepted_keys": 10,
+          "all_keys": {
+            "bytes": 1180,
+            "path": "generated/m92_1120/outputs/reduced_FIBONACCI_RANK.keys.jsonl",
+            "sha256": "61a45cc6495582f57b4a0b97bd023260547bd87ffe2436316175caca2ecf1476"
+          },
+          "cap": 30,
+          "eqmode": 0,
+          "input": {
+            "bytes": 139,
+            "path": "generated/m92_1120/inputs/reduced_FIBONACCI_RANK.txt",
+            "sha256": "b75f7521035643411dd7ee3b42f5ed6db41e90f62acf6adbd2a93235ce31987c"
+          },
+          "key_cap": 1048576,
+          "label": "reduced_FIBONACCI_RANK",
+          "model": "FIBONACCI_RANK",
+          "n": 5,
+          "output": {
+            "bytes": 1642,
+            "path": "generated/m92_1120/outputs/reduced_FIBONACCI_RANK.json",
+            "sha256": "d7a2cfdf8ced1795f340885c5165d84c41f4c275aebddc9da9fcc3d0ccf18a4f"
+          },
+          "seconds": 0.018410833028610796,
+          "status": "COMPLETE",
+          "switch": 3
+        },
+        "permutations": 120,
+        "resets": 5,
+        "sets_equal": true
+      },
+      "status": "PASS"
+    },
+    {
+      "full": {
+        "artifact": {
+          "bytes": 21023,
+          "path": "generated/m92_1120/controls/full_GRAY_JUMP.json",
+          "sha256": "33abd0c87d8e435a5f835dc5d3d09f38f11986fb5fee8f226bd7098761cc6cd2"
+        },
+        "characters": 1027,
+        "literal_encode_decode_exact": true,
+        "supplied_key_engines": [
+          {
+            "engine": "cert",
+            "nodes": 1,
+            "status": "SAT"
+          },
+          {
+            "engine": "literal",
+            "nodes": 1,
+            "status": "SAT"
+          }
+        ]
+      },
+      "model": "GRAY_JUMP",
+      "reduced": {
+        "CP_keys": 2,
+        "artifact": {
+          "bytes": 910,
+          "path": "generated/m92_1120/controls/reduced_GRAY_JUMP.json",
+          "sha256": "b45bb57fd0ce435f2372e7ad8c1774cb03ee50544bbccf72fad203b4bc74b756"
+        },
+        "keys": 2,
+        "native": {
+          "A": 2,
+          "accepted_keys": 2,
+          "all_keys": {
+            "bytes": 236,
+            "path": "generated/m92_1120/outputs/reduced_GRAY_JUMP.keys.jsonl",
+            "sha256": "e4f88ae268adc0227de5a5b64e110f3a7beac5368bfdf26d23785582d9640a9c"
+          },
+          "cap": 30,
+          "eqmode": 0,
+          "input": {
+            "bytes": 139,
+            "path": "generated/m92_1120/inputs/reduced_GRAY_JUMP.txt",
+            "sha256": "f277c66e3696e9a1fd2692e463835f62a10606c04b6a080a40ed1a1dbc2ff24f"
+          },
+          "key_cap": 1048576,
+          "label": "reduced_GRAY_JUMP",
+          "model": "GRAY_JUMP",
+          "n": 5,
+          "output": {
+            "bytes": 696,
+            "path": "generated/m92_1120/outputs/reduced_GRAY_JUMP.json",
+            "sha256": "0a07cd0f567b1f8c4e6575eda4944c1fbb60450ea3819558070282c986497fd9"
+          },
+          "seconds": 0.07626924995565787,
+          "status": "COMPLETE",
+          "switch": 3
+        },
+        "permutations": 120,
+        "resets": 5,
+        "sets_equal": true
+      },
+      "status": "PASS"
+    }
+  ],
+  "status": "PASS"
+}
