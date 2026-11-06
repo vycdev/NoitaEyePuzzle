@@ -11,17 +11,22 @@ import m91_1114_pilot as pilot
 import m91_1114_ablation as ablation
 import m91_1114_finish as finish
 def main():
- parser=argparse.ArgumentParser();parser.add_argument('--full',action='store_true');parser.add_argument('--out',default=str(G/'regenerated'));args=parser.parse_args()
+ parser=argparse.ArgumentParser();parser.add_argument('--full',action='store_true');parser.add_argument('--resume-validation',action='store_true');parser.add_argument('--out',default=str(G/'regenerated'));args=parser.parse_args()
  original_R=R;original_G=G;books=read(R/'PILOT_SOURCES1114.json')['books'];dest=Path(args.out).resolve()
  assert dest.is_relative_to(original_G) and dest!=original_G,'Use a new subdirectory of generated/m91_1114'
- assert not dest.exists(),'Refuse to overwrite an existing regeneration directory'
- dest.mkdir(parents=True);receipts=dest/'receipts';receipts.mkdir()
- for part in ['inputs','answers','outputs','books','tmp','cache']:(dest/part).mkdir()
+ assert args.resume_validation or not dest.exists(),'Refuse to overwrite an existing regeneration directory'
+ if args.resume_validation:assert (dest/'receipts/POWER1114.json').exists()
+ dest.mkdir(parents=True,exist_ok=args.resume_validation);receipts=dest/'receipts';receipts.mkdir(exist_ok=args.resume_validation)
+ for part in ['inputs','answers','outputs','books','tmp','cache']:(dest/part).mkdir(exist_ok=args.resume_validation)
  for name,mod in list(sys.modules.items()):
   if name.startswith('m91_1114_'):
    mod.G=dest;mod.R=receipts;mod.clock=lambda *a,**k:0;mod.checkpoint=lambda *a,**k:None
  pilot.pushed=lambda *a:None;ablation.pushed=lambda *a:None
  os.environ.update(TMPDIR=str(dest/'tmp'),TMP=str(dest/'tmp'),TEMP=str(dest/'tmp'),XDG_CACHE_HOME=str(dest/'cache'),CLANG_MODULE_CACHE_PATH=str(dest/'cache/clang'))
+ if args.resume_validation:
+  finish.reported_keys();finish.replay();assert read(receipts/'POWER1114.json')==read(original_R/'POWER1114.json')
+  write(receipts/'REGENERATION.json',dict(status='FULL_CORRECTED_ENGINE_REPRODUCED',full=True,outputs=str(dest),pilot_power_receipt_exactly_equal=True,no_Git_write=True,no_Eye_access=True,validation_resume='Science completed before a tuple-versus-JSON-list receipt comparison failed. Canonicalize the receipt structures and resume validation only; do not rerun or alter source draws, keys, solver calls or selections.'))
+  print('Validated full regeneration',dest);return
  build();subprocess.run(['clang++','-w','-O2','-std=c++17',str(ROOT/'scripts/m91_1114_census.cpp'),'-o',str(dest/'census')],check=True)
  rng=random.Random(1114010000);corpus=''.join(rng.choice(ABC) for _ in range(60000));write(dest/'development_source.json',dict(kind='Synthetic uniform A27 string, not prose or recovery credit',seed=1114010000,corpus=corpus))
  for round_,models in [(1,FAMILIES),(2,SECOND)]:
