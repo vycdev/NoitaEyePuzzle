@@ -18,7 +18,7 @@ def single_action_invariant(P):
     return tuple(hits)
 def main():
     clock('stage2_analytic_supplement_before')
-    write(R/'SUPPLEMENT_DECLARATIONS1152.json',dict(utc=dt.datetime.now(dt.timezone.utc).isoformat(),before_Eye=True,models=['CL_ALL_FREE','TC_m8_m12_m16_m20_m24_FIXEDFRAME_T0ID_FREE','K0Q_FIXEDFRAME_W14_13_T0ID_FREE'],CL='All27^4keyword words, free83!names; prove independent keyword-slot identification with single-action reader-orbit invariants before claiming exact classes.',finite_m='S(p)=p+1mod83, readers3a,T0=id; every otherT is even distance<=m with exact no-double legality. This is a legal endpoint-language slice of the committed m-transposition encrypter, not its correlated32bitPRNGseed image.',Q='Same S/readers, F=R plus the14smallest R+1 sites; WF first14Fsites on the S cycle from0, WN first13complementFsites. Every T acts inside W=WF union WN with even distance<=8; T0=id. Q short-arc P condition checked exactly. Same frame also witnesses the corresponding P support law.'))
+    write(R/'SUPPLEMENT_DECLARATIONS1152.json',dict(utc=dt.datetime.now(dt.timezone.utc).isoformat(),before_Eye=True,models=['CL_ALL_FREE','TC_m2_m4_m6_m8_m12_m16_m20_m24_FIXEDFRAME_T0ID_FREE','K0Q_FIXEDFRAME_W14_13_T0ID_FREE'],CL='All27^4keyword words, free83!names; prove independent keyword-slot identification with single-action reader-orbit invariants and full orbit under the seven slot0actions before claiming exact classes.',finite_m='S(p)=p+1mod83, readers3a,T0=id; every otherT is even distance<=m with exact no-double legality. This is a legal endpoint-language slice of the committed m-transposition encrypter, not its correlated32bitPRNGseed image. The largest admitted member of the declared nested2/4/6/8radius menu is reported; no claim of a global largest possible artificial subset.',Q='Same S/readers, F=R plus the14smallest R+1 sites; WF first14Fsites on the S cycle from0, WN first13complementFsites. Every T acts inside W=WF union WN with even distance<=8; T0=id. Q short-arc P condition checked exactly. Same frame also witnesses the corresponding P support law.'))
     rows=[];Q=math.factorial(83)
     # Four slots are independently visible through a single repeated source
     # letter, if these reader-orbit signatures distinguish all27values.
@@ -40,13 +40,21 @@ def main():
         P=actions('CL',(v,0,0,0))[0];seen={0};p=P[0]
         while p not in seen:seen.add(p);p=P[p]
         orbit_sizes.append(len(seen))
-    if all(slot_witnesses) and min(orbit_sizes)==83:
-        r=report('CL_ALL_FREE',27**4,Q,dict(paid='27^4 independent source-keyword slots and83!initialnamings.',aliases='Each keyword slot is uniquely determined by its documented single-action reader-orbit invariant, so conjugacies fixing named readers cannot change any slot. For each word, action0 is an83cycle, so pure0probes determine all glyph names. All named maps distinct.',reach='27 distinct readers at every legal prefix.'))
-        r.update(slot_witnesses=slot_witnesses,action0_root_orbits=orbit_sizes,screens=screen(actions('CL',(0,0,0,0))))
+    group_orbit_sizes=[]
+    for v in range(27):
+        act=actions('CL',(v,0,0,0));order=[0];seen={0}
+        for p in order:
+            for a in range(0,27,4):
+                q=act[a][p]
+                if q not in seen:seen.add(q);order.append(q)
+        group_orbit_sizes.append(len(seen))
+    if all(slot_witnesses) and min(group_orbit_sizes)==83:
+        r=report('CL_ALL_FREE',27**4,Q,dict(paid='27^4 independent source-keyword slots and83!initialnamings.',aliases='Each keyword slot is uniquely determined by its documented single-action reader-orbit invariant, so conjugacies fixing named readers cannot change any slot. The seven slot0actions reach all83sites for every possible slot0value, independent of the other slots, so all glyph names are observable. All named maps distinct.',reach='27 distinct readers at every legal prefix.'))
+        r.update(slot_witnesses=slot_witnesses,action0_root_orbits=orbit_sizes,slot0_group_root_orbits=group_orbit_sizes,screens=screen(actions('CL',(0,0,0,0))))
     else:
         r=dict(label='CL_ALL_FREE',classification='NOT_MEASURED',slot_witnesses=slot_witnesses,action0_root_orbits=orbit_sizes,paid_upper_bits=math.log2(Q)+4*math.log2(27),E49_log10_paid=math.log10(Q*27**4)+49*math.log10(27/83),Eclasses1027_log10_upper=math.log10(Q*27**4)+1027*math.log10(27/83),scope='Safe upper bound proves the1027inequality, but a complete exact alias certificate is not supplied by this sufficient invariant. Do not pass nominal count as exact classes.')
     rows.append(r)
-    for m in [8,12,16,20,24]:
+    for m in [2,4,6,8,12,16,20,24]:
         per=allowed(83,27,m);r=report(f'TC_m{m}_FIXEDFRAME_T0ID_FREE',per**26,Q,dict(paid='26independent legal per-letter even distance<=m endpoints; T0identity, fixed83cycleframe/readers; no tape multiplicity.',aliases='Pure0probes and a then0probes determine all names and action entries; all named maps distinct.',reach='27distinctreaders in a permutation deck.',endpoint='Unsigned Stirling coefficients by transposition distance; exact even m supported by inverse-pair padding. Positive support of the m-swap word language, not the finite seeded/capped joint image.'))
         r['allowed_endpoints_per_letter']=per;rows.append(r)
     rs=set(banks());F=rs|set(sorted({r+1 for r in rs})[:14]);N=set(range(83))-F
