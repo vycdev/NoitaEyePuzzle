@@ -1,3 +1,26 @@
+<!-- BEGIN_DAILY_STEP1094 -->
+## Daily summary — November 6, 2026, step 1094
+
+We tested a third fixed symbol machine on four fresh invented puzzles, and it recovered every character in all four.
+Its one allowed test on the real Eye Messages found no legal reading.
+We also counted all 351 ways to place the two longer gaps in this particular family of machines.
+The wider family recovered four of four fresh puzzles, and the real Eye test found 351 empty members.
+No readable Eye text appeared, and the next task is to test a clock that advances two sites at each letter on invented puzzles.
+<!-- END_DAILY_STEP1094 -->
+
+<!-- BEGIN_STEP1094 -->
+## Step 1094 — RESIST and public-clock bank-geometry sweep
+
+|Date /Tier1 /ID|Hypothesis and expected observation|Verdict and numerical scope|
+|---|---|---|
+|2026-11-06 /Tier1 /1094-RESIST|Unchanged1093exact naming census plus SELECTOR1076; expect fresh3/4>=98percentpluslegal equivalence. Fourplants/fourstrict1084nulls;120s/65536classes;oneEyeaftergate.|UNCLEAR; fresh4/4exact, allnullsempty; EyeEYE_EMPTY/0classes, fourEyeparentnullsempty. No readable Eye text. [Report](BANKSWEEP_20261106.md).|
+|2026-11-06 /Tier1 /1094-FAMILY|Sweep every orderedtwo-long-gap bank geometry; exact free-naming quotient, costpilot, freshmember-hidden gate, same-settingsEyeonlyaftergate.|UNCLEAR;351normalizedmembers,83fold coordinate translation gaugeandno furtherquotient;184pilotcalls,0wrongcaps,truefoundTrue;projected1216.731s. Scope351/351;family gate4/4;Eye {'EMPTY': 351, 'NONEMPTY': 0, 'UNRESOLVED': 0}. No readable Eye text; exact scope only. [Report](BANKSWEEP_20261106.md).|
+
+Independent checks:18364ranked classes,54431reencryptedcharacters,8seed-replayedplants; preserved owner gate. No broad public-clock exclusion or new cipher signal.
+
+NEXT: Test a public clock advancing two sites per character across the same 351 bank geometries on fresh synthetic plants and strict nulls before seeking a new Eye gate.
+<!-- END_STEP1094 -->
+
 <!-- BEGIN_DAILY_STEP1093 -->
 ## Daily summary — November 6, 2026, step 1093
 
@@ -24634,3 +24657,23 @@ The reformulated puzzle solver closed seven of eight formerly capped origin cube
 |JP1088_COLLECT / JOBQUEUE1082|1|Independent terminal-only M69 collector|READY; 11/11 synthetic fixtures, exact partial two-half remainder, seals/key-chunk recovery; actual running tree untouched|COLLECT1088_READY; collect only after named terminal status|
 |JP1088_TRANSPORT / new1623 / new1596|1|Entering-state output-relabelling constraints, bijective graph folding, exact side-matching and joint bank-rank propagation|PARTIAL K/KL: 7/8 old UNKNOWN cubes close; only 1/2 true affine cases recovered, 33.537 s for 1,027 supplied characters. Free and affine P2/P0 recover 0/2 each; no draft/price/gate/Eye credit|JOINT_PASSAGE_20261106; RECOUNT1088; next frozen bank-first branching on fresh synthetics|
 |JP1088_SOFT_FAULT / new1596|1|A fresh reserved PG58001 plant plus one explicitly soft false passage|Ranking-only isolation holds; full-text unrestricted recovery caps. This does not classify false actual Eye copies or validate CORES_WEAK windows|FRESH1088; SOURCE_USE1088; no new source-copy claim|
+
+
+Four deck recipes passed fresh recovery gates with known opening text after a seed collision was fixed before Eye access. All 23,790 frozen Eye calls proved empty; no readable text appeared, and the metadata-filter gap is documented.
+
+|ID|Hypothesis|Test|Tier 1 result|Numbers and limits|Evidence|
+|---|---|---|---|---|---|
+| CD1089-TOPDECK | Opening-tree cribs identify enough naming and action history for owner-rule recovery. | Fresh joined-prose ladder; unchanged circuit plus hard source letters; 300 seconds per call; independent fresh gate after pilot. | UNCLEAR | Longest 3/4; L* 151; gate 4/4; GATED. Eye real 829, decoy 829, null 6632; 0 legal, 0 caps. Caps and wrong first witnesses do not exclude the recipe. | [report](../CRIBDECK_20261106.md) |
+| CD1089-PORT7 | Opening-tree cribs identify enough naming and action history for owner-rule recovery. | Fresh joined-prose ladder; unchanged circuit plus hard source letters; 300 seconds per call; independent fresh gate after pilot. | UNCLEAR | Longest 1/4; L* none; gate not run; CRIB_WALL. Eye not run: pilot prerequisite failed. Caps and wrong first witnesses do not exclude the recipe. | [report](../CRIBDECK_20261106.md) |
+| CD1089-PORT10 | Opening-tree cribs identify enough naming and action history for owner-rule recovery. | Fresh joined-prose ladder; unchanged circuit plus hard source letters; 300 seconds per call; independent fresh gate after pilot. | UNCLEAR | Longest 3/4; L* 52; gate 4/4; GATED. Eye real 11, decoy 11, null 88; 0 legal, 0 caps. Caps and wrong first witnesses do not exclude the recipe. | [report](../CRIBDECK_20261106.md) |
+| CD1089-BANK1 | Opening-tree cribs identify enough naming and action history for owner-rule recovery. | Fresh joined-prose ladder; unchanged circuit plus hard source letters; 300 seconds per call; independent fresh gate after pilot. | UNCLEAR | Longest 2/4; L* none; gate not run; CRIB_WALL. Eye not run: pilot prerequisite failed. Caps and wrong first witnesses do not exclude the recipe. | [report](../CRIBDECK_20261106.md) |
+| CD1089-BANK2 | Opening-tree cribs identify enough naming and action history for owner-rule recovery. | Fresh joined-prose ladder; unchanged circuit plus hard source letters; 300 seconds per call; independent fresh gate after pilot. | UNCLEAR | Longest 3/4; L* 151; gate 3/4; GATED. Eye real 846, decoy 846, null 6768; 0 legal, 0 caps. Caps and wrong first witnesses do not exclude the recipe. | [report](../CRIBDECK_20261106.md) |
+| CD1089-H27 | Opening-tree cribs identify enough naming and action history for owner-rule recovery. | Fresh joined-prose ladder; unchanged circuit plus hard source letters; 300 seconds per call; independent fresh gate after pilot. | UNCLEAR | Longest 4/4; L* 151; gate 4/4; GATED. Eye real 693, decoy 693, null 5544; 0 legal, 0 caps. Caps and wrong first witnesses do not exclude the recipe. | [report](../CRIBDECK_20261106.md) |
+
+
+Bank-first branching finds legal exact-reencryption keys for all four fresh whole-text plants in 3.44–8.82 seconds, with four selected wrong-origin refutations and both historical affine pilot recoveries. The partial-crib ladder reaches P4 and recovers 0 texts; no unknown or Eye plaintext appears and no long-job draft or slot submission is made.
+
+|Task ID / reference|Tier|Hypothesis or tool|Result and scope|Receipts / next|
+|---|---|---|---|---|
+|BF1092_BANK / JP1088_TRANSPORT|1|Bank-role membership before readers/actions after naming fixes|FULLTEXT_RELIABLE: 4/4 fresh KL exact,3.44–8.82s; 4/4 selected wrong origins UNSAT; K 0/4 at 240 s. Pilot KL1 closes in 15.905 s, KL0 regression in 12.022 s, K0 caps. Four class sets, 48 matching, 96 bank cases, 2 witnesses, 4 faults pass; no owner gate or Eye credit|BANKFIRST_20261106;BANKFIRST1092;FULLTEXT1092;RECOUNT1092|
+|BF1092_CRIB / JP1088_TRANSPORT|1|Frozen KL crib ladder with passages and no language prior|{'P4': 0}; lowest demonstrated FULLTEXT. No qualifying short-crib long-job price/draft; M69 first, 1059 tail next. Latent backend retains inherited SMT search, not native bank-first propagation|LADDER1092;ANATOMY1092;JOBQUEUE1092;NEXT: Extend the native bank-first propagator to latent plaintext classes and test it first on fresh P4 synthetic plants, with exact reduced-model controls.|

@@ -1,6 +1,0 @@
-Bank-first branching finds legal exact-reencryption keys for all four fresh whole-text plants in 3.44–8.82 seconds, with four selected wrong-origin refutations and both historical affine pilot recoveries. The partial-crib ladder reaches P4 and recovers 0 texts; no unknown or Eye plaintext appears and no long-job draft or slot submission is made.
-
-|Task ID / reference|Tier|Hypothesis or tool|Result and scope|Receipts / next|
-|---|---|---|---|---|
-|BF1092_BANK / JP1088_TRANSPORT|1|Bank-role membership before readers/actions after naming fixes|FULLTEXT_RELIABLE: 4/4 fresh KL exact,3.44–8.82s; 4/4 selected wrong origins UNSAT; K 0/4 at 240 s. Pilot KL1 closes in 15.905 s, KL0 regression in 12.022 s, K0 caps. Four class sets, 48 matching, 96 bank cases, 2 witnesses, 4 faults pass; no owner gate or Eye credit|BANKFIRST_20261106;BANKFIRST1092;FULLTEXT1092;RECOUNT1092|
-|BF1092_CRIB / JP1088_TRANSPORT|1|Frozen KL crib ladder with passages and no language prior|{'P4': 0}; lowest demonstrated FULLTEXT. No qualifying short-crib long-job price/draft; M69 first, 1059 tail next. Latent backend retains inherited SMT search, not native bank-first propagation|LADDER1092;ANATOMY1092;JOBQUEUE1092;NEXT: Extend the native bank-first propagator to latent plaintext classes and test it first on fresh P4 synthetic plants, with exact reduced-model controls.|
