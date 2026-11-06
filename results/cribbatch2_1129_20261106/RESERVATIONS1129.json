@@ -1,0 +1,885 @@
+{
+  "asserted_guards": 2,
+  "audit": {
+    "allowlist_tags": [
+      "RESERV",
+      "SOURCE",
+      "BOOK",
+      "CORPUS",
+      "USAGE",
+      "SELECTION",
+      "FRESHNESS",
+      "MODELS",
+      "FREEZE",
+      "PROTOCOL",
+      "PINS",
+      "SELECTOR",
+      "SCORER"
+    ],
+    "coverage": [
+      1004,
+      1007,
+      1008,
+      1009,
+      1010,
+      1012,
+      1013,
+      1014,
+      1017,
+      1018,
+      1019,
+      1020,
+      1021,
+      1022,
+      1023,
+      1024,
+      1025,
+      1026,
+      1027,
+      1028,
+      1029,
+      1030,
+      1031,
+      1032,
+      1033,
+      1034,
+      1035,
+      1036,
+      1037,
+      1038,
+      1039,
+      1040,
+      1041,
+      1042,
+      1043,
+      1044,
+      1046,
+      1047,
+      1048,
+      1049,
+      1051,
+      1052,
+      1053,
+      1054,
+      1055,
+      1056,
+      1057,
+      1058,
+      1059,
+      1060,
+      1061,
+      1062,
+      1063,
+      1064,
+      1065,
+      1066,
+      1067,
+      1068,
+      1069,
+      1070,
+      1071,
+      1072,
+      1073,
+      1074,
+      1075,
+      1076,
+      1077,
+      1078,
+      1079,
+      1080,
+      1081,
+      1084,
+      1085,
+      1086,
+      1089,
+      1090,
+      1091,
+      1092,
+      1093,
+      1094,
+      1095,
+      1096,
+      1098,
+      1099,
+      1100,
+      1101,
+      1102,
+      1103,
+      1104,
+      1105,
+      1106,
+      1107,
+      1108,
+      1109,
+      1110,
+      1111,
+      1112,
+      1113,
+      1114,
+      1115,
+      1116,
+      1117,
+      1118,
+      1119,
+      1120,
+      1121,
+      1122,
+      1123,
+      1125,
+      1127
+    ],
+    "filter": [
+      "joint_long",
+      "jl964",
+      "longjob",
+      "long_job",
+      "long-job",
+      "lj1050",
+      "1045",
+      "1050",
+      "tt1015",
+      "tolerant",
+      "cl_census_anneal_1035",
+      "sp1083",
+      "starprop",
+      "jq1082",
+      "queue_run",
+      "m69_queue",
+      "er1087",
+      "embed_rebuild",
+      "jp1088",
+      "joint_passage",
+      "lb1097",
+      "latentbank_1097",
+      "ls1101",
+      "fs1124",
+      "free_select_1124",
+      "dr1128",
+      "derive2_1128",
+      "m93_1126",
+      "marathon93",
+      "/generated/",
+      "/raw/",
+      "/truth/",
+      "/answers/"
+    ],
+    "heads": [
+      {
+        "head": "52b5ff347debb29206d022705830680629a47e48",
+        "lane": 1,
+        "ref": "HEAD"
+      },
+      {
+        "head": "52b5ff347debb29206d022705830680629a47e48",
+        "lane": 1,
+        "ref": "origin/main"
+      },
+      {
+        "head": "52b5ff347debb29206d022705830680629a47e48",
+        "lane": 2,
+        "ref": "HEAD"
+      },
+      {
+        "head": "52b5ff347debb29206d022705830680629a47e48",
+        "lane": 2,
+        "ref": "origin/main"
+      },
+      {
+        "head": "52b5ff347debb29206d022705830680629a47e48",
+        "lane": 3,
+        "ref": "HEAD"
+      },
+      {
+        "head": "e37c2653a249a87147de848566841f14863bbba2",
+        "lane": 4,
+        "ref": "HEAD"
+      },
+      {
+        "head": "cc94bfb1439b23e7a7b16c94dd56b56a4e32b99d",
+        "lane": 5,
+        "ref": "HEAD"
+      },
+      {
+        "head": "74b2a85ca54aa246b6f135e471a6d6415bc2b83e",
+        "lane": 6,
+        "ref": "HEAD"
+      },
+      {
+        "head": "ac3d3c0f35c20a034ae3bb352174e9131111851f",
+        "lane": 7,
+        "ref": "HEAD"
+      },
+      {
+        "head": "08a5594c73e35d14a857e8c5feba3643610c85a3",
+        "lane": 8,
+        "ref": "HEAD"
+      },
+      {
+        "head": "22dd99f2c8a89c328c7acc7d1f5ede4009b14df6",
+        "lane": 9,
+        "ref": "HEAD"
+      },
+      {
+        "head": "f0e9f89db1cb7670a63673ccc8e50602a4da1c46",
+        "lane": 10,
+        "ref": "HEAD"
+      },
+      {
+        "head": "bc7f9135720b1d6d68eaec8442774965518f1b3e",
+        "lane": 11,
+        "ref": "HEAD"
+      },
+      {
+        "head": "b96a59433ad8054a216be2bf9a2b929501191dd9",
+        "lane": 12,
+        "ref": "HEAD"
+      },
+      {
+        "head": "35a90ea2ca404778439448c0484e74144541610f",
+        "lane": 13,
+        "ref": "HEAD"
+      },
+      {
+        "head": "fbe5ea015a009e06e0989eb9c9468aeb7ae5958d",
+        "lane": 14,
+        "ref": "HEAD"
+      },
+      {
+        "head": "c65286b7220652ccc291e0bfa4c2f15f6e8b7b3e",
+        "lane": 15,
+        "ref": "HEAD"
+      }
+    ],
+    "inventory": {
+      "bytes": 2838016,
+      "path": "generated/cb1129/freshness_inventory.json",
+      "sha256": "88cfd540863321b0a7c6ad6af0b4b743f5448606a41c394ec8886972a12bb2b5"
+    },
+    "missing_steps": [
+      1006,
+      1011,
+      1015,
+      1016,
+      1045,
+      1050,
+      1082,
+      1083,
+      1087,
+      1088,
+      1097,
+      1124,
+      1126,
+      1128,
+      1129
+    ],
+    "observations": 4425,
+    "qualification": "Only filename-allowlisted administrative metadata; books and used_ids parsed. Excluded/missing descriptors are not audited. No grep of unallowlisted contents.",
+    "unique_blobs": 883
+  },
+  "books": [
+    {
+      "book": 213,
+      "role": "fresh_gate_candidate"
+    },
+    {
+      "book": 677,
+      "role": "fresh_gate_candidate"
+    },
+    {
+      "book": 697,
+      "role": "fresh_gate_candidate"
+    },
+    {
+      "book": 774,
+      "role": "fresh_gate_candidate"
+    },
+    {
+      "book": 1059,
+      "role": "fresh_gate_candidate"
+    },
+    {
+      "book": 1171,
+      "role": "fresh_gate_candidate"
+    },
+    {
+      "book": 1441,
+      "role": "fresh_gate_candidate"
+    },
+    {
+      "book": 2373,
+      "role": "fresh_gate_candidate"
+    },
+    {
+      "book": 2992,
+      "role": "fresh_gate_candidate"
+    },
+    {
+      "book": 3031,
+      "role": "fresh_gate_candidate"
+    },
+    {
+      "book": 4028,
+      "role": "fresh_gate_candidate"
+    },
+    {
+      "book": 4763,
+      "role": "fresh_gate_candidate"
+    },
+    {
+      "book": 5429,
+      "role": "fresh_gate_candidate"
+    },
+    {
+      "book": 7753,
+      "role": "fresh_gate_candidate"
+    },
+    {
+      "book": 8816,
+      "role": "fresh_gate_candidate"
+    },
+    {
+      "book": 8909,
+      "role": "fresh_gate_candidate"
+    },
+    {
+      "book": 9700,
+      "role": "fresh_gate_candidate"
+    },
+    {
+      "book": 10766,
+      "role": "fresh_gate_candidate"
+    },
+    {
+      "book": 12629,
+      "role": "fresh_gate_candidate"
+    },
+    {
+      "book": 12815,
+      "role": "fresh_gate_candidate"
+    },
+    {
+      "book": 14020,
+      "role": "fresh_gate_candidate"
+    },
+    {
+      "book": 14880,
+      "role": "fresh_gate_candidate"
+    },
+    {
+      "book": 14981,
+      "role": "fresh_gate_candidate"
+    },
+    {
+      "book": 15143,
+      "role": "fresh_gate_candidate"
+    },
+    {
+      "book": 15665,
+      "role": "fresh_gate_candidate"
+    },
+    {
+      "book": 16917,
+      "role": "fresh_gate_candidate"
+    },
+    {
+      "book": 17195,
+      "role": "fresh_gate_candidate"
+    },
+    {
+      "book": 18477,
+      "role": "fresh_gate_candidate"
+    },
+    {
+      "book": 18592,
+      "role": "fresh_gate_candidate"
+    },
+    {
+      "book": 19800,
+      "role": "fresh_gate_candidate"
+    },
+    {
+      "book": 19926,
+      "role": "fresh_gate_candidate"
+    },
+    {
+      "book": 20927,
+      "role": "fresh_gate_candidate"
+    },
+    {
+      "book": 21344,
+      "role": "fresh_gate_candidate"
+    },
+    {
+      "book": 22008,
+      "role": "fresh_gate_candidate"
+    },
+    {
+      "book": 22038,
+      "role": "fresh_gate_candidate"
+    },
+    {
+      "book": 22062,
+      "role": "fresh_gate_candidate"
+    },
+    {
+      "book": 22535,
+      "role": "fresh_gate_candidate"
+    },
+    {
+      "book": 22550,
+      "role": "fresh_gate_candidate"
+    },
+    {
+      "book": 22666,
+      "role": "fresh_gate_candidate"
+    },
+    {
+      "book": 23155,
+      "role": "fresh_gate_candidate"
+    },
+    {
+      "book": 23293,
+      "role": "fresh_gate_candidate"
+    },
+    {
+      "book": 23593,
+      "role": "fresh_gate_candidate"
+    },
+    {
+      "book": 23856,
+      "role": "fresh_gate_candidate"
+    },
+    {
+      "book": 24874,
+      "role": "fresh_gate_candidate"
+    },
+    {
+      "book": 25418,
+      "role": "fresh_gate_candidate"
+    },
+    {
+      "book": 25466,
+      "role": "fresh_gate_candidate"
+    },
+    {
+      "book": 25617,
+      "role": "fresh_gate_candidate"
+    },
+    {
+      "book": 25759,
+      "role": "fresh_gate_candidate"
+    },
+    {
+      "book": 26048,
+      "role": "fresh_gate_candidate"
+    },
+    {
+      "book": 26234,
+      "role": "fresh_gate_candidate"
+    },
+    {
+      "book": 26386,
+      "role": "fresh_gate_candidate"
+    },
+    {
+      "book": 26421,
+      "role": "fresh_gate_candidate"
+    },
+    {
+      "book": 26462,
+      "role": "fresh_gate_candidate"
+    },
+    {
+      "book": 26481,
+      "role": "fresh_gate_candidate"
+    },
+    {
+      "book": 26992,
+      "role": "fresh_gate_candidate"
+    },
+    {
+      "book": 27027,
+      "role": "fresh_gate_candidate"
+    },
+    {
+      "book": 27068,
+      "role": "fresh_gate_candidate"
+    },
+    {
+      "book": 28326,
+      "role": "fresh_gate_candidate"
+    },
+    {
+      "book": 28340,
+      "role": "fresh_gate_candidate"
+    },
+    {
+      "book": 28684,
+      "role": "fresh_gate_candidate"
+    },
+    {
+      "book": 32699,
+      "role": "fresh_gate_candidate"
+    },
+    {
+      "book": 33170,
+      "role": "fresh_gate_candidate"
+    },
+    {
+      "book": 34655,
+      "role": "fresh_gate_candidate"
+    },
+    {
+      "book": 35041,
+      "role": "fresh_gate_candidate"
+    },
+    {
+      "book": 35171,
+      "role": "fresh_gate_candidate"
+    },
+    {
+      "book": 41538,
+      "role": "fresh_gate_candidate"
+    },
+    {
+      "book": 42243,
+      "role": "fresh_gate_candidate"
+    },
+    {
+      "book": 44028,
+      "role": "fresh_gate_candidate"
+    },
+    {
+      "book": 44621,
+      "role": "fresh_gate_candidate"
+    },
+    {
+      "book": 45159,
+      "role": "fresh_gate_candidate"
+    },
+    {
+      "book": 45264,
+      "role": "fresh_gate_candidate"
+    },
+    {
+      "book": 47025,
+      "role": "fresh_gate_candidate"
+    },
+    {
+      "book": 56167,
+      "role": "fresh_gate_candidate"
+    },
+    {
+      "book": 56795,
+      "role": "fresh_gate_candidate"
+    },
+    {
+      "book": 57359,
+      "role": "fresh_gate_candidate"
+    },
+    {
+      "book": 59755,
+      "role": "fresh_gate_candidate"
+    },
+    {
+      "book": 68611,
+      "role": "fresh_gate_candidate"
+    },
+    {
+      "book": 70841,
+      "role": "fresh_gate_candidate"
+    },
+    {
+      "book": 71797,
+      "role": "fresh_gate_candidate"
+    },
+    {
+      "book": 72815,
+      "role": "fresh_gate_candidate"
+    },
+    {
+      "book": 76808,
+      "role": "fresh_gate_candidate"
+    },
+    {
+      "book": 78220,
+      "role": "fresh_gate_candidate"
+    },
+    {
+      "book": 79744,
+      "role": "fresh_gate_candidate"
+    },
+    {
+      "book": 79866,
+      "role": "fresh_gate_candidate"
+    }
+  ],
+  "catalogues": [
+    {
+      "pin": {
+        "bytes": 19916,
+        "path": "generated/cb1129/catalogue_2601.html",
+        "sha256": "1c5a78fce6ab5d29ab4b2cfcb40fa6ee3b85b3294aaa28284f682c06f054697d"
+      },
+      "url": "https://www.gutenberg.org/ebooks/search/?query=l.english&sort_order=downloads&start_index=2601"
+    },
+    {
+      "pin": {
+        "bytes": 19923,
+        "path": "generated/cb1129/catalogue_2626.html",
+        "sha256": "2cd568c1e119b2e1a1ae4ffcf1a439c101ae2780333312f74b5485291ec1192a"
+      },
+      "url": "https://www.gutenberg.org/ebooks/search/?query=l.english&sort_order=downloads&start_index=2626"
+    },
+    {
+      "pin": {
+        "bytes": 19721,
+        "path": "generated/cb1129/catalogue_2651.html",
+        "sha256": "9d00b476ae3d3057e550f1bb8fc7703a3b61aadebeb8107d0ce5376789223a0f"
+      },
+      "url": "https://www.gutenberg.org/ebooks/search/?query=l.english&sort_order=downloads&start_index=2651"
+    },
+    {
+      "pin": {
+        "bytes": 19711,
+        "path": "generated/cb1129/catalogue_2676.html",
+        "sha256": "69ededaa08de584ea89e008849c362cd4d88894035d97cebb1528f7af93fbf78"
+      },
+      "url": "https://www.gutenberg.org/ebooks/search/?query=l.english&sort_order=downloads&start_index=2676"
+    }
+  ],
+  "excluded_running_steps": [
+    1128,
+    1126
+  ],
+  "filter_tests": {
+    "results/cribshare_1122_20261106/RESERVATIONS1122.json": true,
+    "results/derive2_1128_20261106/RESERVATIONS1128.json": false,
+    "results/foo/BOOKS1129.json": true,
+    "results/foo/RESERVATIONS1124.json": false,
+    "results/foo/generated/BOOKS1100.json": false,
+    "results/marathon93_1126_20261106/PINS1126.json": false,
+    "results/tolerant_bound_1006/RESERVATIONS1006.json": false
+  },
+  "protected_namespaces_unread": [
+    "fs1124",
+    "m93_1126",
+    "dr1128"
+  ],
+  "qualification": "Fresh against accessible allowed administrative descriptors; missing/excluded reservations limit the claim. No source content yet.",
+  "required_steps": [
+    1004,
+    1006,
+    1007,
+    1008,
+    1009,
+    1010,
+    1011,
+    1012,
+    1013,
+    1014,
+    1015,
+    1016,
+    1017,
+    1018,
+    1019,
+    1020,
+    1021,
+    1022,
+    1023,
+    1024,
+    1025,
+    1026,
+    1027,
+    1028,
+    1029,
+    1030,
+    1031,
+    1032,
+    1033,
+    1034,
+    1035,
+    1036,
+    1037,
+    1038,
+    1039,
+    1040,
+    1041,
+    1042,
+    1043,
+    1044,
+    1045,
+    1046,
+    1047,
+    1048,
+    1049,
+    1050,
+    1051,
+    1052,
+    1053,
+    1054,
+    1055,
+    1056,
+    1057,
+    1058,
+    1059,
+    1060,
+    1061,
+    1062,
+    1063,
+    1064,
+    1065,
+    1066,
+    1067,
+    1068,
+    1069,
+    1070,
+    1071,
+    1072,
+    1073,
+    1074,
+    1075,
+    1076,
+    1077,
+    1078,
+    1079,
+    1080,
+    1081,
+    1082,
+    1083,
+    1084,
+    1085,
+    1086,
+    1087,
+    1088,
+    1089,
+    1090,
+    1091,
+    1092,
+    1093,
+    1094,
+    1095,
+    1096,
+    1097,
+    1098,
+    1099,
+    1100,
+    1101,
+    1102,
+    1103,
+    1104,
+    1105,
+    1106,
+    1107,
+    1108,
+    1109,
+    1110,
+    1111,
+    1112,
+    1113,
+    1114,
+    1115,
+    1116,
+    1117,
+    1118,
+    1119,
+    1120,
+    1121,
+    1122,
+    1123,
+    1124,
+    1125,
+    1126,
+    1127,
+    1128,
+    1129
+  ],
+  "reserved_ids": [
+    213,
+    677,
+    697,
+    774,
+    1059,
+    1171,
+    1441,
+    2373,
+    2992,
+    3031,
+    4028,
+    4763,
+    5429,
+    7753,
+    8816,
+    8909,
+    9700,
+    10766,
+    12629,
+    12815,
+    14020,
+    14880,
+    14981,
+    15143,
+    15665,
+    16917,
+    17195,
+    18477,
+    18592,
+    19800,
+    19926,
+    20927,
+    21344,
+    22008,
+    22038,
+    22062,
+    22535,
+    22550,
+    22666,
+    23155,
+    23293,
+    23593,
+    23856,
+    24874,
+    25418,
+    25466,
+    25617,
+    25759,
+    26048,
+    26234,
+    26386,
+    26421,
+    26462,
+    26481,
+    26992,
+    27027,
+    27068,
+    28326,
+    28340,
+    28684,
+    32699,
+    33170,
+    34655,
+    35041,
+    35171,
+    41538,
+    42243,
+    44028,
+    44621,
+    45159,
+    45264,
+    47025,
+    56167,
+    56795,
+    57359,
+    59755,
+    68611,
+    70841,
+    71797,
+    72815,
+    76808,
+    78220,
+    79744,
+    79866
+  ],
+  "status": "RESERVED_BEFORE_SOURCE_CONTENT",
+  "used_ids": []
+}

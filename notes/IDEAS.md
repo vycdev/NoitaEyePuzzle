@@ -1,3 +1,7 @@
+## November 6, 2026 — CRIBBATCH2 step 1129
+
+We are repairing the timing and short-opening cost of a batch puzzle search. The new replay contract separates unfinished searches from contradictory answers. Synthetic checks and a fresh recovery gate must pass before any Eye input is opened. The frozen menu contains 5,520 opening guesses, with 25 already tried. Finished parallel reports are being folded into this shared record while the running task remains deferred.
+
 ## November 6, 2026 — CRIBBATCH step 1127
 
 An independent batch program passed small exhaustive checks and four known-key puzzle controls. It matched the long-opening synthetic results but ran out of time on one shorter-opening replay that the earlier program completed. The required stop rule kept the fresh recovery gate and all Eye tests unrun. No readable Eye text appeared, and only the earlier 25 of 5,520 opening guesses remain tried. The next task is to fix the slow short-opening case and timer checks before repeating synthetic validation.
@@ -25229,3 +25233,36 @@ Detailed report: [FREESTEP](../FREESTEP_20261106.md). No new cipher SIGNAL or Ti
 | Tier | Idea / scope | Result | Evidence |
 |---|---|---|---|
 |1|new1770 / CRIBBATCH1127: independent batched crib engine and exact CRIBSHARE1122 replay before full151menu|UNCLEAR / FAILED_CONTROL:12reduced packets,36exhaustive+36shuffle comparisons,4supplied plants,4faults pass;992distinct151calls agree; one completed18call becomesCAPPED; no fresh gate or Eye calls|[CRIBBATCH note](CRIBBATCH_20261106.md); results/cribbatch_1127_20261106/REPLAY1127.json|
+
+
+FREESTEP2 diagnosed the 1123 failure as a lost Z3 timeout result and repaired fixed-key confirmation, persisted receipts, hard watchdogs and explicit key-nogood exhaustion. All required controls pass, but all 64 fresh symbolic pilot calls cap, yielding zero excluding or powered rungs and no Eye import or readable Eye text.
+
+| Step | Hypothesis | Expected observation | Test | Result | Numbers |
+|---|---|---|---|---|---|
+| 1124 | Repaired symbolic step-codebook census controls preserve exact puzzle keys | Exhaustive sets agree and independent encodings confirm legal keys and faults | Fresh reduced packets, supplied-key plants, proven faults, 1117/1121 replays | NOTHING: controls pass | 12/12 exhaustive sets; 4/4 plants; 4/4 faults; R0 keys 7/6/3/4; four R1-at-16 pairs reproduced |
+| 1124 | Symbolic unknown codebooks retain null exclusion and prose recovery at 60 seconds | Both strict nulls complete empty; both plants at least 98% with certified residuals | Four recipes × R1–R4 × two plants/two nulls | UNCLEAR: FREESTEP_WALL | 64/64 capped; 0 keys found; EXCLUDES 0/16; POWERED 0/16; 0 Eye imports/gates/decodes |
+
+NEXT: Test an exact Boolean step-set encoding against exhaustive tiny packets and full-size synthetic nulls.
+
+
+# Step1126 lane3 handoff
+
+Marathon93 tested twelve small letter-dependent permutation-deck designs from four unused persona domains, with six scoped new complete action rules and no admission. Eleven exhausted the fixed natural-prose opening-bridge construction; PREFIX_FOLD has an independently certified neighbouring-clock equality obstruction, so no Eye input, power pilot or owner gate ran.
+
+|Tier|ID|Hypothesis/test|Result|
+|---|---|---|---|
+|1|1126-EUCLID_SPLICE|NEW; exact27224-key whole-deck consumer,1054/Fadmission|joined_source; mask49; 0Eyeimports. [Report](../MARATHON93_20261106.md).|
+|1|1126-BITONIC_ROUTE|NEW; exact27224-key whole-deck consumer,1054/Fadmission|joined_source; mask49; 0Eyeimports. [Report](../MARATHON93_20261106.md).|
+|1|1126-TREE_ZIPPER|NEW; exact27224-key whole-deck consumer,1054/Fadmission|joined_source; mask49; 0Eyeimports. [Report](../MARATHON93_20261106.md).|
+|1|1126-CHIP_AVALANCHE|NEW; exact27224-key whole-deck consumer,1054/Fadmission|joined_source; mask49; 0Eyeimports. [Report](../MARATHON93_20261106.md).|
+|1|1126-INTERVAL_BRAID|NEW; exact27224-key whole-deck consumer,1054/Fadmission|joined_source; mask49; 0Eyeimports. [Report](../MARATHON93_20261106.md).|
+|1|1126-STABLE_EXTRACT|NEW; exact27224-key whole-deck consumer,1054/Fadmission|closures; detected; joined_source; mask49; merged; non_identity; noncommuting; true_copy_recovery; 0Eyeimports. [Report](../MARATHON93_20261106.md).|
+|1|1126-PALINDROMIC_DUPLEX|EXTENSION; exact27224-key whole-deck consumer,1054/Fadmission|joined_source; mask49; 0Eyeimports. [Report](../MARATHON93_20261106.md).|
+|1|1126-MATCH_EJECT|EXTENSION; exact27224-key whole-deck consumer,1054/Fadmission|joined_source; mask49; 0Eyeimports. [Report](../MARATHON93_20261106.md).|
+|1|1126-PREFIX_FOLD|EXTENSION; exact27224-key whole-deck consumer,1054/Fadmission|UNARY_SCREEN1100:F impossible for every mechanical key; 0Eyeimports. [Report](../MARATHON93_20261106.md).|
+|1|1126-TRIPLE_RACK|EXTENSION; exact27224-key whole-deck consumer,1054/Fadmission|joined_source; mask49; 0Eyeimports. [Report](../MARATHON93_20261106.md).|
+|1|1126-READER_EXCHANGE|EXTENSION; exact27224-key whole-deck consumer,1054/Fadmission|flat; joined_source; labels; mask49; 0Eyeimports. [Report](../MARATHON93_20261106.md).|
+|1|1126-RESERVE_REVERSE|EXTENSION; exact27224-key whole-deck consumer,1054/Fadmission|flat; joined_source; mask49; 0Eyeimports. [Report](../MARATHON93_20261106.md).|
+|1|1126-CONTROLS|Independent push simulation, exact reduced sets and proven faults|PASS:12reduced,12full,48unary,8faults;0gatecredit.|
+
+NEXT: Prove or refute first-49 rejoin feasibility for the six new deck operators using an exact synthetic constraint solver with exhaustive reduced controls.
