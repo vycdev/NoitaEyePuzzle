@@ -1,5 +1,5 @@
 {
-  "bytes": 164110239,
+  "bytes": 164111593,
   "bytes_by_group": {
     ".gitignore": 14,
     "anatomy.json": 850547,
@@ -21,6 +21,7 @@
     "gate": 304280,
     "independent.dylib": 37136,
     "language_resource_pins.json": 619,
+    "ledger_fold_closing": 1354,
     "literal": 38888,
     "literal_replay.txt": 426089,
     "menus": 40187829,
@@ -35,7 +36,7 @@
     "python": "3.12.15 (main, Sep 30 2026, 22:04:19) [Clang 21.1.8 ]",
     "worker_threads": 1
   },
-  "file_count": 24845,
+  "file_count": 24846,
   "groups": {
     ".gitignore": 1,
     "anatomy.json": 1,
@@ -57,6 +58,7 @@
     "gate": 12,
     "independent.dylib": 1,
     "language_resource_pins.json": 1,
+    "ledger_fold_closing": 1,
     "literal": 1,
     "literal_replay.txt": 1,
     "menus": 6,
@@ -65,9 +67,9 @@
     "seals": 2
   },
   "index": {
-    "bytes": 3647923,
+    "bytes": 3648083,
     "path": "generated/cs1122/generated_manifest.jsonl",
-    "sha256": "0a3996d82195a33342005f95597110b024ae356fcd6e23e7eec7229503afa2f2"
+    "sha256": "107cc02e46f36c9598d41e5a48f455671f37a43d4fde77242fe80f10380d2d88"
   },
   "qualification": "The compact committed index pin binds SHA256and size for every owned bulk file. Full index is ignored to meet artifact budget. Verify replays preserved source/null seeds and every reported key without new books or another raw Eye import. Time-capped node counts depend on scheduling; do not rerun mutating stage drivers to audit the archive.",
   "regeneration": [
@@ -114,6 +116,11 @@
       "bytes": 2938,
       "path": "scripts/cs1122_language.py",
       "sha256": "6c08a7d586febf4e27e8921091b25e119d759a9a3cb34c8fd902474aa5f5c32e"
+    },
+    {
+      "bytes": 1283,
+      "path": "scripts/cs1122_ledger.py",
+      "sha256": "57c806aa35b295732f66d75dc473a06ecdb84815cd0d96ec8f823ccc0f033c92"
     },
     {
       "bytes": 1885,
