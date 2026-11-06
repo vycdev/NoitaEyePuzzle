@@ -1,0 +1,78 @@
+{
+  "odd_reflector_exhaustion": [
+    {
+      "all_permutations": 1,
+      "fixed_free_involutions": 0,
+      "formula": 0,
+      "n": 1
+    },
+    {
+      "all_permutations": 6,
+      "fixed_free_involutions": 0,
+      "formula": 0,
+      "n": 3
+    },
+    {
+      "all_permutations": 120,
+      "fixed_free_involutions": 0,
+      "formula": 0,
+      "n": 5
+    },
+    {
+      "all_permutations": 2,
+      "fixed_free_involutions": 1,
+      "formula": 1,
+      "n": 2
+    },
+    {
+      "all_permutations": 24,
+      "fixed_free_involutions": 3,
+      "formula": 3,
+      "n": 4
+    },
+    {
+      "all_permutations": 720,
+      "fixed_free_involutions": 15,
+      "formula": 15,
+      "n": 6
+    }
+  ],
+  "rejected_false_refutation": {
+    "accepted": false,
+    "ciphertext": [
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        1
+      ]
+    ],
+    "claim": "No-self-encryption forbids adjacent ciphertext doubles",
+    "plaintext": [
+      0,
+      2,
+      0,
+      2,
+      0,
+      2
+    ],
+    "reflector": [
+      1,
+      0,
+      3,
+      2
+    ]
+  },
+  "rejected_false_witness": {
+    "accepted": false,
+    "model": "DIGIT_TRANS",
+    "reason": "Duplicated source-digit index is not a permutation, even when repeated values hide it."
+  },
+  "status": "PASS"
+}
