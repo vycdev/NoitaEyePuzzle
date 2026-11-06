@@ -96,12 +96,12 @@ def seed_replay():
  for p in gs['cases']:
   a=read(ROOT/p['answer']['path']);b=fragmented(a['model'],a['seed'],a['books']);b['member_uid']=a['member_uid'];assert b==a;gate.append(dict(seed=a['seed'],book=a['books'],exact=True))
  for p in gs['nulls']:
-  parent=read(ROOT/gs['cases'][p['case']]['packet']['path'])['ciphertext'];ct,cert=strict_null(parent,p['seed']);old=read(ROOT/p['packet']['path']);assert ct==old['ciphertext'] and cert==old['certificate']
+  parent=read(ROOT/gs['cases'][p['case']]['packet']['path'])['ciphertext'];ct,cert=strict_null(parent,p['seed']);old=read(ROOT/p['packet']['path']);assert ct==old['ciphertext'] and json.loads(json.dumps(cert))==old['certificate']
  eye=0
  if (R/'EYE_INPUT_SEAL1129.json').exists():
   s=read(R/'EYE_INPUT_SEAL1129.json');parent=read(ROOT/s['parent']['path'])['ciphertext'];oldseal=read(ROOT/'results/cribshare_1122_20261106/EYE_INPUT_SEAL1122.json')
   for p in s['nulls']:
-   ct,cert=strict_null(parent,p['seed']);old=read(ROOT/p['packet']['path']);assert ct==old['ciphertext'] and cert==old['certificate'];hist=next(v for v in oldseal['nulls'] if v['seed']==p['seed']);assert ct==read(ROOT/hist['packet']['path'])['ciphertext'];eye+=1
+   ct,cert=strict_null(parent,p['seed']);old=read(ROOT/p['packet']['path']);assert ct==old['ciphertext'] and json.loads(json.dumps(cert))==old['certificate'];hist=next(v for v in oldseal['nulls'] if v['seed']==p['seed']);assert ct==read(ROOT/hist['packet']['path'])['ciphertext'];eye+=1
  write(R/'SEED_REPLAY1129.json',dict(status='PASS',reduced=12,shuffle_orders=orders,supplied=4,gate_plants=gate,gate_nulls=4,Eye_nulls=eye,Eye_nulls_equal1122=eye,separation='Post-selection and post-answer grading only; original Eye source not reread.'))
  clock('stage5_seed_replay_complete',gate=4,nulls=4,Eye_nulls=eye)
 
@@ -252,7 +252,10 @@ No cipher SIGNAL or general recovery claim follows. Caps would remain UNKNOWN.
 Stage5 independent literal card replay checks {lit['representatives']:,} emitted
 key references /{lit['characters']:,}characters across {lit['calls']:,}outputs,
 including repeated synthetic timing jobs. Exact integer key multiplicities,
-all fresh source/key/shuffle/null seeds and entry/count totals pass. The final
+all fresh source/key/shuffle/null seeds and entry/count totals pass. The seed
+verifier compares canonical JSON certificates because saved tuple-valued runs
+become JSON arrays; ciphertexts already matched before that format correction.
+SEED_REPLAY_COMPARISON_FIX1129 records allfour exact matches. The final
 manifest binds ignored bulk, binaries, scripts, dependencies and regeneration
 commands. Inherited1127pins and the owner rule are unchanged. Ledger/map tests,
 whitespace and staged artifact budget are checked before the final push.
@@ -281,7 +284,14 @@ def manifest():
  rows=[pin(p) for p in sorted(G.rglob('*')) if p.is_file() and not any(k in p.parts for k in ['cache','tmp']) and p.name!='generated_manifest.json'];p=G/'generated_manifest.json';write(p,dict(files=rows));write(R/'GENERATED_MANIFEST1129.json',dict(index=pin(p),files=len(rows),bytes=sum(r['bytes'] for r in rows),excluded=['cache/','tmp/','generated_manifest.json self-reference'],scripts=[pin(p) for p in sorted((ROOT/'scripts').glob('cb1129_*')) if p.is_file()],binary=pin(G/'batch'),dependencies=dict(python=sys.version,clang=subprocess.check_output(['clang++','--version'],text=True).splitlines()[0]),seeds=dict(reduced=list(range(1129110000,1129110012)),shuffle=list(range(1129120000,1129120012)),supplied=list(range(1129100000,1129100004)),gate=list(range(1129400000,1129400004)),gate_nulls=list(range(1129450000,1129450004)),Eye_nulls=list(range(1122300000,1122300004))),regeneration=['python -B scripts/cb1129_stage0.py','python -B scripts/cb1129_diagnose.py','python -B scripts/cb1129_controls.py','python -B scripts/cb1129_replay.py','python -B scripts/cb1129_price.py','python -B scripts/cb1129_gate.py freeze','python -B scripts/cb1129_gate.py inputs','python -B scripts/cb1129_gate.py calls','python -B scripts/cb1129_gate.py select','python -B scripts/cb1129_gate.py grade','python -B scripts/cb1129_eye.py freeze','python -B scripts/cb1129_eye.py run','python -B scripts/cb1129_close.py'],commands_are_documentation_not_authorization=True,python_executable='/Users/vycdev/eyeloop/venv/bin/python',regeneration_scope='Reuse frozen reservations, final source IDs and pinned sources. Timings and external catalogue snapshots are not byte-deterministic. Never overwrite a prior run directory; copy code/receipts into a new authorized task namespace. Eye one-read guard forbids repeating actual-input commands here.',source_amendment=pin(R/'SOURCE_AMENDMENT1129.json')))
 
 def main():
- clock('stage5_before');literal_all();seed_replay();x=recount();folded=fold_pending();report(x)
+ clock('stage5_before')
+ if '--resume-after-literal' in sys.argv:
+  lit=read(R/'LITERAL_REPLAY1129.json');assert lit['status']=='PASS' and lit['Eye_adapter_and_raw_counts_verified']
+  for row in lit['runs']:
+   for k in ['input','output']:assert sha(ROOT/row[k]['path'])==row[k]['sha256']
+  clock('stage5_literal_seal_reverified',calls=lit['calls'],representatives=lit['representatives'])
+ else:literal_all()
+ seed_replay();x=recount();folded=fold_pending();report(x)
  f=read(R/'FREEZE1129.json')
  for k in ['runner','adapter','controller','binary','entries','models','gate','price','null_rule','selector','scorer','levers','decoy_law']:assert sha(ROOT/f[k]['path'])==f[k]['sha256'],k
  for row in f['runtime']:assert sha(ROOT/row['path'])==row['sha256']

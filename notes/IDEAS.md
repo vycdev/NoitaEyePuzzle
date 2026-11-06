@@ -1,6 +1,6 @@
 ## November 6, 2026 — CRIBBATCH2 step 1129
 
-We are repairing the timing and short-opening cost of a batch puzzle search. The new replay contract separates unfinished searches from contradictory answers. Synthetic checks and a fresh recovery gate must pass before any Eye input is opened. The frozen menu contains 5,520 opening guesses, with 25 already tried. Finished parallel reports are being folded into this shared record while the running task remains deferred.
+We repaired the batch puzzle search and all two thousand and five earlier synthetic results agreed. Fresh artificial puzzles passed the supplied-opening recovery gate, with every character recovered and no readable output from the comparison nulls. The full remaining menu of five thousand four hundred and ninety-five opening guesses fit the measured budget and was tested across forty puzzle decks. Every real guess, decoy guess and matched random comparison finished empty, so no readable Eye text appeared and all five thousand five hundred and twenty guesses have now been tried. The next task is to qualify a search that needs a shorter opening, since empty long guesses do not rule out the deck models.
 
 ## November 6, 2026 — CRIBBATCH step 1127
 
@@ -25266,3 +25266,15 @@ Marathon93 tested twelve small letter-dependent permutation-deck designs from fo
 |1|1126-CONTROLS|Independent push simulation, exact reduced sets and proven faults|PASS:12reduced,12full,48unary,8faults;0gatecredit.|
 
 NEXT: Prove or refute first-49 rejoin feasibility for the six new deck operators using an exact synthetic constraint solver with exhaustive reduced controls.
+
+
+<!-- BEGIN_STEP1129 -->
+| Tier | ID | Hypothesis / expected observation / test | Result and numerical scope |
+|---|---|---|---|
+|1|1129-REPAIR|Matching allocations and timer cadence cause the short-crib cap; repair without changing legal key sets.|NOTHING for a contradiction: formerly capped call EMPTY in4.293s/2439nodes;<=0.000031s cap-probe overshoot;36exhaustive+36shuffle+4plants+4faults PASS. [Report](CRIBBATCH2_20261106.md).|
+|1|1129-REPLAY|Correct cap-aware seal replay agrees on all required completed1122calls.|PASS2005/2005;151/52/18=992/663/350;0duplicates,0SPEED_GAPs,0failures.|
+|1|1129-PRICE|End-to-end batch cost admits the complete remaining151menu within85minutes.|PRICED:245760synthetic calls;1.442ms/call with1.5margin;53.064minute forecast;5495real+5495decoy,5parents,40members plus10000replay.|
+|1|1129-GATE|Fresh supplied-opening98%pluscertified-equivalence gate with hidden member among40rejects null readability.|PASS4/4exact1027characters;4/4strictnulls readable-free;320decisive calls. Initial verse-source set withdrawn before search; corrected source freeze and original artifacts preserved.|
+|1|1129-EYE|Remaining1089opening guesses yield legal readable keys more often than matched decoys.|NOTHING:10000replayEMPTY;219800real+219800decoy+1758400nullnew calls allEMPTY;0keys/0caps/0readable.5520/5520entriestried;membersnotexcluded.|
+|1|1129-VERIFY|Literal card replay and independent recount preserve every key, seed and owner rule.|PASS; exact counts, physical reencryption and source/nullseed replay; compact receipts and manifest.|
+<!-- END_STEP1129 -->

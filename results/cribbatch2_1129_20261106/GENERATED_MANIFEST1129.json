@@ -1,0 +1,167 @@
+{
+  "binary": {
+    "bytes": 96488,
+    "path": "generated/cb1129/batch",
+    "sha256": "a424acf13189dff3839208f1adf27419318dc4a52bb84c3f38b4c70625791498"
+  },
+  "bytes": 1559552826,
+  "commands_are_documentation_not_authorization": true,
+  "dependencies": {
+    "clang": "Apple clang version 21.0.0 (clang-2100.3.34.2)",
+    "python": "3.12.15 (main, Sep 30 2026, 22:04:19) [Clang 21.1.8 ]"
+  },
+  "excluded": [
+    "cache/",
+    "tmp/",
+    "generated_manifest.json self-reference"
+  ],
+  "files": 261,
+  "index": {
+    "bytes": 46042,
+    "path": "generated/cb1129/generated_manifest.json",
+    "sha256": "a5e6a5637190a6532fd03cf6968ab994f803c16371a17e1b82168aaa348d8ad6"
+  },
+  "python_executable": "/Users/vycdev/eyeloop/venv/bin/python",
+  "regeneration": [
+    "python -B scripts/cb1129_stage0.py",
+    "python -B scripts/cb1129_diagnose.py",
+    "python -B scripts/cb1129_controls.py",
+    "python -B scripts/cb1129_replay.py",
+    "python -B scripts/cb1129_price.py",
+    "python -B scripts/cb1129_gate.py freeze",
+    "python -B scripts/cb1129_gate.py inputs",
+    "python -B scripts/cb1129_gate.py calls",
+    "python -B scripts/cb1129_gate.py select",
+    "python -B scripts/cb1129_gate.py grade",
+    "python -B scripts/cb1129_eye.py freeze",
+    "python -B scripts/cb1129_eye.py run",
+    "python -B scripts/cb1129_close.py"
+  ],
+  "regeneration_scope": "Reuse frozen reservations, final source IDs and pinned sources. Timings and external catalogue snapshots are not byte-deterministic. Never overwrite a prior run directory; copy code/receipts into a new authorized task namespace. Eye one-read guard forbids repeating actual-input commands here.",
+  "scripts": [
+    {
+      "bytes": 26241,
+      "path": "scripts/cb1129_close.py",
+      "sha256": "bc7851e7140ab401c4a49da4c64d249fc31b5654c0ceb01a09785479457c2539"
+    },
+    {
+      "bytes": 3493,
+      "path": "scripts/cb1129_common.py",
+      "sha256": "a8b9a36401adef2449c0d3bbdce9245772fc2c6989ac0c1ff34b48efa0183e46"
+    },
+    {
+      "bytes": 3734,
+      "path": "scripts/cb1129_controls.py",
+      "sha256": "74aac37e32f84a2ba4f3061c320c2d2a8816ecb731ff5c61de2d178c03025d8d"
+    },
+    {
+      "bytes": 4365,
+      "path": "scripts/cb1129_diagnose.py",
+      "sha256": "5fa69420ad3b94c41a002b8887cbd1af666768896fb04dba52dbdce606eaab62"
+    },
+    {
+      "bytes": 9265,
+      "path": "scripts/cb1129_eye.py",
+      "sha256": "ccdf54c8836199a2e73bae4a7503f58344df21b3677cb178b3b4cab15af6a57a"
+    },
+    {
+      "bytes": 8878,
+      "path": "scripts/cb1129_gate.py",
+      "sha256": "8b09469bcd3b7c10f6b5bb2d72d46df37ed2054ad3457c78a2887c873c8f66e5"
+    },
+    {
+      "bytes": 2938,
+      "path": "scripts/cb1129_language.py",
+      "sha256": "38ee2e2217c369b4f7de38262114e5c2b39f2be7814c47c77f20d56e7bcc19ff"
+    },
+    {
+      "bytes": 11668,
+      "path": "scripts/cb1129_native.cpp",
+      "sha256": "7c71b98a554f3d2a837aefd18c5fc23e0c8a47bdafe70709b4780bda8b79ab10"
+    },
+    {
+      "bytes": 3992,
+      "path": "scripts/cb1129_price.py",
+      "sha256": "23b8bc74ee119d3b4031bde6c66e7e757fc5e1aa0818876ffdac647bdc9c8df2"
+    },
+    {
+      "bytes": 4453,
+      "path": "scripts/cb1129_replay.py",
+      "sha256": "2098ac48a2ca8d51a19cf4f17f600f007208faf58b8cf04de6c41311306f0275"
+    },
+    {
+      "bytes": 3331,
+      "path": "scripts/cb1129_runner.py",
+      "sha256": "aa5f409f5889722f570fe9874cf64b03945212c99cd0ecaf3e25c66e889aafc9"
+    },
+    {
+      "bytes": 5890,
+      "path": "scripts/cb1129_sources.py",
+      "sha256": "a6e57f09dc2df1f739dcf4b6cbb8f64d4f6f423d563a4f6be9d9559b88d9b4b5"
+    },
+    {
+      "bytes": 7967,
+      "path": "scripts/cb1129_stage0.py",
+      "sha256": "26713567a1272e77f45825b22cbc774189504fa3bf60507c79b547297edc6f8c"
+    }
+  ],
+  "seeds": {
+    "Eye_nulls": [
+      1122300000,
+      1122300001,
+      1122300002,
+      1122300003
+    ],
+    "gate": [
+      1129400000,
+      1129400001,
+      1129400002,
+      1129400003
+    ],
+    "gate_nulls": [
+      1129450000,
+      1129450001,
+      1129450002,
+      1129450003
+    ],
+    "reduced": [
+      1129110000,
+      1129110001,
+      1129110002,
+      1129110003,
+      1129110004,
+      1129110005,
+      1129110006,
+      1129110007,
+      1129110008,
+      1129110009,
+      1129110010,
+      1129110011
+    ],
+    "shuffle": [
+      1129120000,
+      1129120001,
+      1129120002,
+      1129120003,
+      1129120004,
+      1129120005,
+      1129120006,
+      1129120007,
+      1129120008,
+      1129120009,
+      1129120010,
+      1129120011
+    ],
+    "supplied": [
+      1129100000,
+      1129100001,
+      1129100002,
+      1129100003
+    ]
+  },
+  "source_amendment": {
+    "bytes": 2950,
+    "path": "results/cribbatch2_1129_20261106/SOURCE_AMENDMENT1129.json",
+    "sha256": "f230353b65a283a4261ffd9d2f36900fccab10f93b70b71a0192d6b87921c9cf"
+  }
+}
