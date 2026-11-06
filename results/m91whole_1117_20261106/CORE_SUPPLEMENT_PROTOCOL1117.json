@@ -1,0 +1,33 @@
+{
+  "algorithm": "Start at the previously proved UNSAT subset. Standard one-pass deletion: UNSAT drops a fact; SAT retains it with its literal witness. SAT under deletion is monotone, so earlier witnesses remain valid after further fact removal. Retry capped checks with more proof time. Check final UNSAT using separately written forward-step literal C++enumeration and all necessity witnesses literally in Python.",
+  "max_seconds_per_recipe": 1100,
+  "no_Eye_decode": true,
+  "no_extra_Eye_census": true,
+  "no_new_recovery_or_gate_credit": true,
+  "original_bounded_receipts_preserved": true,
+  "overall_stage3_awake_deadline": 8700,
+  "per_check_caps": [
+    10,
+    45,
+    120
+  ],
+  "reason": "Frozen initial180secondminimizer plus60secondPythonreference cap produced incomplete explanatory cores for some DEAD JUMP recipes. Their full Eye key censuses already completed zero; no model/key/decoder/language budget is retuned.",
+  "sources": [
+    {
+      "bytes": 4477,
+      "path": "scripts/m91w1117_cert.cpp",
+      "sha256": "2881d2cdd1442d4644f752259fefbe47edf867e23d27e310e3557921499dfdf8"
+    },
+    {
+      "bytes": 4793,
+      "path": "scripts/m91w1117_literal.cpp",
+      "sha256": "701d127eee822bc58bf8bcab30af92d1ad0f32372baf0018810c8883979ecf29"
+    },
+    {
+      "bytes": 7462,
+      "path": "scripts/m91w1117_certify.py",
+      "sha256": "12b3f3ea2cc5ced5fc71158f86ff5a308efa4179130a11bd4454cdda7f625c52"
+    }
+  ],
+  "status": "PROOF_COMPLETION_ONLY_BEFORE_SUPPLEMENT_CALLS"
+}
