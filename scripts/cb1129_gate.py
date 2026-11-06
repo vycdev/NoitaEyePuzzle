@@ -33,7 +33,7 @@ def calls():
   for i,p in enumerate(seal[key]):
    x=read(ROOT/p['packet']['path'])
    for row in sorted(members,key=lambda r:r['uid']):blocks.append((row['model'],x['ciphertext'],[dict(label=f'{kind}_{i}_{row["uid"]}',crib=x['crib'],seconds=60 if kind=='true' else 10)]))
- rows,rec=run_blocks(blocks,'fresh_gate');write(R/'GATE_OUTPUT_SEAL1129.json',dict(output=rec['output'],receipt=rec,calls=len(rows),before_answers=True));clock('stage3_outputs_sealed',calls=len(rows));checkpoint('stage3 seal all 320 gate outputs before answer access')
+ rows,rec=run_blocks(blocks,'fresh_gate',deadline=time.perf_counter()+read(R/'GATE_FREEZE1129.json')['budget_seconds'],allow_partial=True);write(R/'GATE_OUTPUT_SEAL1129.json',dict(output=rec['output'],receipt=rec,calls=len(rows),before_answers=True));clock('stage3_outputs_sealed',calls=len(rows));checkpoint('stage3 seal all 320 gate outputs before answer access')
 
 def select():
  clock('stage3_select_before_answers');seal=read(R/'GATE_INPUT_SEAL1129.json');raw=read(R/'GATE_OUTPUT_SEAL1129.json');rows=[json.loads(s) for s in (ROOT/raw['output']['path']).read_text().splitlines()];members={r['uid']:r['model'] for r in read(R/'MEMBERS1129.json')};selections=[]

@@ -11,16 +11,31 @@ def serialize_block(f,m,ct,jobs):
   for row in job.get('crib',[[] for _ in ct]):f.write(str(len(row))+' '+' '.join(map(str,row))+'\n')
   for key in ['naming','h']:
    v=job.get(key,[]);f.write(str(len(v))+' '+' '.join(map(str,v))+'\n')
-def run_blocks(blocks,label):
+def run_blocks(blocks,label,deadline=None,allow_partial=False):
  p=G/f'runs/{label}.txt';p.parent.mkdir(parents=True,exist_ok=True);out=p.with_suffix('.jsonl')
  with p.open('w') as f:
   f.write(str(len(blocks))+'\n')
   for m,ct,jobs in blocks:serialize_block(f,m,ct,jobs)
  before=time.perf_counter()
- with p.open() as f,out.open('w') as o:subprocess.run([str(G/'batch')],stdin=f,stdout=o,check=True)
- wall=time.perf_counter()-before;rows=[json.loads(s) for s in out.read_text().splitlines()];assert len(rows)==sum(len(j) for m,ct,j in blocks)
+ interrupted=False
+ with p.open() as f,out.open('w') as o:
+  remaining=None if deadline is None else max(.001,deadline-time.perf_counter())
+  try:subprocess.run([str(G/'batch')],stdin=f,stdout=o,check=True,timeout=remaining)
+  except subprocess.TimeoutExpired:
+   if not allow_partial:raise
+   interrupted=True
+
+ wall=time.perf_counter()-before;rows=[]
+ lines=out.read_text().splitlines()
+ for i,s in enumerate(lines):
+  try:rows.append(json.loads(s))
+  except json.JSONDecodeError:
+   assert interrupted and i==len(lines)-1,'Only last interrupted output may be truncated'
+ expected=sum(len(j) for m,ct,j in blocks)
+ assert len(rows)==expected or allow_partial and interrupted
+
  for r in rows:r['complete_key_count']=sum(int(k['multiplicity']) for k in r['keys'])
- return rows,dict(input=pin(p),output=pin(out),wall_seconds=wall,calls=len(rows),native_seconds=sum(r['seconds'] for r in rows))
+ return rows,dict(input=pin(p),output=pin(out),wall_seconds=wall,calls=len(rows),native_seconds=sum(r['seconds'] for r in rows),expected_calls=expected,interrupted=interrupted)
 def expand(m,ct,r):
  out=set();seen=set(sum(ct,[]))
  for key in r['keys']:

@@ -1,5 +1,10 @@
 {
   "before_benchmark": true,
+  "binary": {
+    "bytes": 96488,
+    "path": "generated/cb1129/batch",
+    "sha256": "a424acf13189dff3839208f1adf27419318dc4a52bb84c3f38b4c70625791498"
+  },
   "caps": {
     "nodes": 10000000,
     "true": 60,
@@ -11,6 +16,11 @@
   "price_rule": "1.5 times largest measured end-to-end per-call mean across true, wrong, null. Apply to2198000remaining +10000replay calls. Fit85minutes; otherwise largest remaining prefix with equal decoys. Empirical forecast, not a worst-case runtime guarantee. Caps remain UNKNOWN; total runtime enforced separately.",
   "repeats_true": 512,
   "rung": 151,
+  "runner": {
+    "bytes": 3331,
+    "path": "scripts/cb1129_runner.py",
+    "sha256": "aa5f409f5889722f570fe9874cf64b03945212c99cd0ecaf3e25c66e889aafc9"
+  },
   "workers": 1,
   "wrong_menus": "first256real+first256decoy in unchanged1089order"
 }
