@@ -1,0 +1,104 @@
+{
+  "Eye_null_seeds": [
+    1141300000,
+    1141300001,
+    1141300002,
+    1141300003
+  ],
+  "Eye_payload_reads": 0,
+  "Hstar": "Largest observed shortest flattened-prefix death among the four pilotnulls, if >=2settledUNSAT. Atmost1027, frozen beforeEye. A cap is never UNSAT.",
+  "call_cap_seconds": 10,
+  "code": [
+    {
+      "bytes": 6404,
+      "path": "scripts/m96_1141_source.py",
+      "sha256": "7f6d5bbf193f276947934127b14dd9bdcf02673d71fb51b2c854d2ba243592b0"
+    },
+    {
+      "bytes": 1178,
+      "path": "scripts/m96_1141_nulls.py",
+      "sha256": "d93af0ee1aecc0fdd0ea27a2a71724a8472b51e10082622132740e00fe935055"
+    },
+    {
+      "bytes": 9288,
+      "path": "scripts/m96_1141_admission.py",
+      "sha256": "68d5688080c6668912f17dd5a1f356fb617d2e63a2fcf2339e5d47d5b7f2189d"
+    },
+    {
+      "bytes": 9112,
+      "path": "scripts/m96_1141_campaign.py",
+      "sha256": "e4cf6e62ede72c28a967398c254419d06f23a3e66f9dfc1d43a2d72c2f5f3f47"
+    },
+    {
+      "bytes": 3888,
+      "path": "scripts/m96_1141_common.py",
+      "sha256": "fd5f59b361dd45a2d31b2a8df4d94765866a3a94e768192b305d1a2fb53b0297"
+    },
+    {
+      "bytes": 3518,
+      "path": "scripts/m96_1141_history.py",
+      "sha256": "4e3c84b13d78596457a5939dbb510e142b0bebb69c9913116b7fe39dca4ae6a7"
+    },
+    {
+      "bytes": 653,
+      "path": "scripts/m96_1141_consumer.py",
+      "sha256": "b91dfc91bf7952450ac97babbbc19e9b406c976c8536ed19ee6860d45b7364a5"
+    },
+    {
+      "bytes": 4760,
+      "path": "scripts/m96_1141_countgate.py",
+      "sha256": "b4a409dd941aea91a08a1c7cf8b3069a0dcc2a736f69f76869028b09ad21bb03"
+    },
+    {
+      "bytes": 1125,
+      "path": "scripts/m96_1141_readability.py",
+      "sha256": "c29e2dd7be3d42b2d7c6e2813a3acf76664f0ba23b80576fb251cdeb6e233df4"
+    },
+    {
+      "bytes": 6334,
+      "path": "scripts/m96_1141_models.py",
+      "sha256": "34d4838477bc4365d44628583662ddfe7efd35f984098dd7e7d6ae75dc3327fb"
+    },
+    {
+      "bytes": 6056,
+      "path": "scripts/m96_1141_stage0.py",
+      "sha256": "20e52fd3d4a6b747328b6bd12a3bfe88fc3047226ec61216c02df156ded726f0"
+    },
+    {
+      "bytes": 4311,
+      "path": "scripts/m96_1141_controls.py",
+      "sha256": "7497c6300450fd0b846f8c00c5cc26c4d8725c9834f9451a06fd5d0f8e3f9435"
+    }
+  ],
+  "gate_null_seeds": [
+    1141450000,
+    1141450001,
+    1141450002,
+    1141450003
+  ],
+  "gate_seeds": [
+    1141400000,
+    1141400001,
+    1141400002,
+    1141400003
+  ],
+  "owner_gate": "ForFULL_POWEREDonly,4freshplantsand4strictnulls; >=3/4same98percentpluscertifiedequivalencepasses, exactforuniqueplaintext; no readable selectednull.",
+  "owner_rule": "# Owner decision: recovery gate amended to 98% plus proven equivalence (October 27, 2026)\n\nAfter notes/RING_PLAINTEXT_IDENTIFIABILITY_20261027.md showed that ring-type near-class ciphers\nadmit thousands of ciphertext-equivalent plaintexts differing in 1-17 of 1,027 characters (so exact\nplaintext is unrecoverable in principle), the owner, asked directly by the orchestrator (Claude),\nchose \"98% + provably equivalent\". This replaces the exact-plaintext gate below. A fitted\nunknown-key recovery method passes when, in at least 3 of 4 fresh planted cases within a frozen\nbudget: at least 98% of plaintext characters are recovered correctly; every remaining difference\nfrom the planted text is certified to lie in the model's ciphertext-equivalence class (the\nalternative re-encrypts to exactly the same ciphertext under a legal key); the recovered key\nre-encrypts every message exactly; and matched null controls produce no readable text. Freeze the\nmodel, framing, solver, budget, inputs, nulls and success rule before generating the planted cases;\nseal outputs before revealing answers. Passing authorizes one actual-input run on the eyes under\nthe same frozen settings. Models whose plaintext is unique still need exact recovery to count the\nequivalence class as trivial. All other rules, including the standing owner authorization, apply.\n\n",
+  "pilot_null_seeds": "1141150000+100*catalogueindex+case(0..3)",
+  "pilot_seeds": "1141100000+100*catalogueindex+case(0,1)",
+  "power_rule": "FULL_POWEREDifbothplants>=98percentwithliteralcertifiedequivalentresidualsandall4selectednulloutputsnotA27v3readable; exactifplaintextunique. EXCLUSION_POWEREDifbothplantsSATand>=2/4nullsUNSATatsettledHstar<=1027;otherwiseWALL.",
+  "seal": "Inputcommit/pushbeforestandalonesolve. Every outputcommit/pushbeforea separate grade invocation opens answers. One executor procedural separation, no OSisolation or independenthuman claim.",
+  "selected": [
+    "DENSITY_QUAD",
+    "DENSITY_MIRROR",
+    "SUTURE_CUBE",
+    "SUTURE_EUCLID",
+    "SUTURE_FOLD",
+    "NODE_BEAT"
+  ],
+  "selection": "Lexicographically smallest complete mechanical key, even if an alternative scores better. SELECTOR1076pinnedbutunused.",
+  "solver": "Complete per-phase domain intersections, exact SAT/UNSAT, lexicographically smallest full key. Standalone process receives ciphertext and design ID only, no answers. No language pruning or naming fit.",
+  "source": "Exactlym96_1141_source.py; one book/keyseed, verbatimwindowsconditionedonlyonpublishedopening/copygeometryandnoadjacentdouble. No whole-source/key redraw or recovery-dependent eligibility.",
+  "source_allocation": "SOURCES1141 books0/1pilot,2..5freshgate; cases are paired across designs, not independent book cohorts.",
+  "status": "FROZEN_BEFORE_FRESH_PLANTS"
+}
