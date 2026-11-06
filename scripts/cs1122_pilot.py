@@ -15,7 +15,7 @@ def freeze():
 def sample_menus(ri,i,truecrib=None,count=8):
     rng=random.Random(1122260000+100*ri+i if count==8 else 1122270000+100*ri+i);out=[]
     for kind in ['real','decoy']:
-        entries=read(G/f'menus/{ri}_{kind}.json');valid=[e for e in entries if e['crib']!=truecrib];chosen=rng.sample(valid,count)
+        entries=read(G/f'menus/{ri}_{kind}.json');seen={tuple(map(tuple,e['crib'])) for e in out};valid=[e for e in entries if e['crib']!=truecrib and tuple(map(tuple,e['crib'])) not in seen];chosen=rng.sample(valid,count)
         out += [dict(kind=kind,index=e['i'],id=e.get('id'),crib=e['crib']) for e in chosen]
     assert len({tuple(map(tuple,e['crib'])) for e in out})==2*count
     return out
