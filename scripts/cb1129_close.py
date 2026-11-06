@@ -23,10 +23,16 @@ def literal(m,ct,key):
  return out
 
 def literal_all():
- clock('stage5_literal_before');keys=chars=calls=0;receipts=[];maxover=0.;coverage=collections.Counter()
+ clock('stage5_literal_before');keys=chars=calls=0;receipts=[];maxover=0.;coverage=collections.Counter();eye_counts={};seen_labels=set()
+ frozen=read(R/'FREEZE1129.json');em=read(ROOT/frozen['entries']['path']);members={r['uid']:r['model'] for r in read(R/'MEMBERS1129.json')};es=read(R/'EYE_INPUT_SEAL1129.json');parents=[read(ROOT/es['parent']['path'])['ciphertext']]+[read(ROOT/p['packet']['path'])['ciphertext'] for p in es['nulls']]
+ expected={k:[[str(len(r))+' '+' '.join(map(str,r))+'\n' for r in e['crib']] for e in v] for k,v in em.items()}
  # Enumerate only owned native run pairs, never unrelated research directories.
  for path in sorted((G/'runs').rglob('*.txt')):
-  out=path.with_suffix('.jsonl');assert out.is_file();kc=cc=nc=0
+  out=path.with_suffix('.jsonl');assert out.is_file();kc=cc=nc=0;seen_labels=set()
+  eye=re.fullmatch(r'(new|replay)_u(\d+)',path.stem)
+  if eye:
+   phase,uid=eye[1],int(eye[2]);eye_counts[(phase,uid)]={k:collections.Counter() for k in ['real','decoy','nulls']}
+
   with path.open() as f,out.open() as o:
    def take():
     s=f.readline();assert s,'Truncated native input';return s
@@ -39,21 +45,43 @@ def literal_all():
     assert U[0]==[(s+1)%n for s in range(n)]
     for u in U[1:]:
      T=[u[(s-1)%n] for s in range(n)];p=[s for s in range(n) if T[s]!=s];assert len(p)==2 and T[p[0]]==p[1] and T[p[1]]==p[0];edges.append(p)
-    m=dict(n=n,A=A,K=K,bank=bank,edges=edges)
+    m=dict(n=n,A=A,K=K,bank=bank,edges=edges);block_pi=None
+    if eye:
+     mm=members[uid];assert (n,A,K,bank,U)==(mm['n'],mm['A'],mm['K'],mm['bank'],actions(mm))
     for _ in range(int(take())):
-     line=take().split();label=line[0];sec=float(line[1]);crib=[take() for _ in range(B)];take();take();raw=o.readline()
+     line=take().split();label=line[0];sec=float(line[1]);crib=[take() for _ in range(B)];fixedn=take();fixedh=take()
+     if eye:
+      match=re.fullmatch(r'(new|replay)_u(\d+)_p(\d+)_(real|decoy)(\d+)',label);assert match
+      ph,u,pi,kind,ci=match.groups();u,pi,ci=int(u),int(pi),int(ci);assert (ph,u)==(phase,uid) and 0<=pi<5
+      assert label not in seen_labels;seen_labels.add(label)
+      if block_pi is None:assert ct==parents[pi];block_pi=pi
+      else:assert pi==block_pi
+      assert sec==(60 if pi==0 and kind=='real' else 10) and int(line[2])==10000000;assert fixedn.strip()==fixedh.strip()=='0'
+      assert crib==expected[('replay_' if phase=='replay' else '')+kind][ci],('CRIB_ADAPTER',label)
+     raw=o.readline()
      if not raw:continue # A time-limited run may have an unstarted suffix.
      try:r=json.loads(raw)
      except json.JSONDecodeError:continue # Only interrupted final line; runner has certified this.
      assert r['label']==label,(path,label,r['label']);nc+=1;maxover=max(maxover,r['seconds']-sec);coverage[r['status']]+=1
+     if eye:
+      ec=eye_counts[(phase,uid)]['nulls' if pi else kind];ec['calls']+=1;ec['empty']+=r['status']=='EMPTY';ec['complete']+=r['status']=='COMPLETE';ec['caps']+=r['status']=='CAPPED';ec['legal_witnesses']+=len(r['keys']);value=sum(int(k['multiplicity']) for k in r['keys']);ec['complete_keys']+=value if r['status']!='CAPPED' else 0;ec['found_key_lower_bound']+=value
+
      for k in r['keys']:
+      fn=list(map(int,fixedn.split()));fh=list(map(int,fixedh.split()));assert fn[0]==len(fn)-1 and fh[0]==len(fh)-1
+      assert all(v<0 or k['inverse_naming'][g]==v for g,v in enumerate(fn[1:]));assert all(v<0 or k['h'][a]==v for a,v in enumerate(fh[1:]))
       pt=literal(m,ct,k);cribv=[list(map(int,s.split()))[1:] for s in crib];assert all(all(a<0 or a==p for a,p in zip(c,row)) for c,row in zip(cribv,pt));mult=math.factorial(n-len(set(sum(ct,[]))))*K**(A-len(set(sum(pt,[]))));assert int(k['multiplicity'])==mult;kc+=1;cc+=sum(map(len,pt))
      if r['status']=='EMPTY':assert not r['keys']
      if r['status']=='COMPLETE':assert r['keys']
    assert not f.read().strip();assert not o.read().strip()
   keys+=kc;chars+=cc;calls+=nc;receipts.append(dict(input=pin(path),output=pin(out),calls=nc,representatives=kc,characters=cc))
  assert maxover<=.1,('TIMER_OVERSHOOT',maxover)
- write(R/'LITERAL_REPLAY1129.json',dict(status='PASS',representatives=keys,characters=chars,calls=calls,status_counts=dict(coverage),maximum_search_cap_overshoot=maxover,method='Independently infer physical swaps from supplied literal action permutations; literal card decode and reencrypt every emitted representative, exact crib checks and Python integer multiplicities. Every output reference counted, including repeated timing jobs.',runs=receipts));clock('stage5_literal_complete',keys=keys,characters=chars,calls=calls)
+ for phase,filename in [('new','EYE1129.json'),('replay','EYE_REPLAY1129.json')]:
+  for one in read(R/filename)['per_member']:
+   for k in ['real','decoy','nulls']:
+    for field in ['calls','empty','complete','caps','legal_witnesses','complete_keys','found_key_lower_bound']:
+     assert eye_counts[(phase,one['uid'])][k][field]==one[k][field],('INDEPENDENT_EYE_RECOUNT',phase,one['uid'],k,field)
+
+ write(R/'LITERAL_REPLAY1129.json',dict(status='PASS',representatives=keys,characters=chars,calls=calls,status_counts=dict(coverage),Eye_adapter_and_raw_counts_verified=True,maximum_search_cap_overshoot=maxover,method='Independently infer physical swaps from supplied literal action permutations; literal card decode and reencrypt every emitted representative, exact crib checks and Python integer multiplicities. Every output reference counted, including repeated timing jobs.',runs=receipts));clock('stage5_literal_complete',keys=keys,characters=chars,calls=calls)
 
 def seed_replay():
  clock('stage5_seed_replay_before');from cb1129_controls import plant
@@ -143,7 +171,7 @@ cadence caused a1.930874s isolated overshoot (historically2.531573s).
 About81%of instrumented constraint time was perfect matching; undo was negligible.
 The old isolated cost was {1000*d['baseline']['result']['seconds']/d['baseline']['result']['nodes']:.3f}ms/node.
 
-SOUNDNESS1129 was written before two speed levers:allocation-free exact matching
+SOUNDNESS1129 was written before two speed levers:fixed-array exact matching
 with the same alternating-cycle support rule, and allocation-free local bit
 iteration plus immutable precomputed gate inputs. No language pruning, branch
 order change or state crossing cribs. The repaired isolated call is EMPTY at
@@ -154,6 +182,8 @@ loading and I/O enter pricing. Checks occur at every DFS entry and within
 propagation/matching. Six cap probes overshoot by at most
 {rep['max_cap_overshoot']:.9f}s; all emitted run timings independently pass<=0.1s.
 The outer timeout can terminate only this controller's own child at total budget.
+CLARIFICATIONS1129 notes that standard stable_sort may retain a small workspace;
+the allocation reduction concerns domain storage and recursive bit iteration.
 
 Fresh controls pass36/36conditioned/unconditioned/wrong-crib exhaustive sets on
 12reduced packets,36/36shuffled repeats,4/4supplied-key plants at1129100000–3,
@@ -248,10 +278,14 @@ recovery and strict-null controls before pricing its frozen menu.
  ledger.write_text(s)
 
 def manifest():
- rows=[pin(p) for p in sorted(G.rglob('*')) if p.is_file() and not any(k in p.parts for k in ['cache','tmp']) and p.name!='generated_manifest.json'];p=G/'generated_manifest.json';write(p,dict(files=rows));write(R/'GENERATED_MANIFEST1129.json',dict(index=pin(p),files=len(rows),bytes=sum(r['bytes'] for r in rows),excluded=['cache/','tmp/','generated_manifest.json self-reference'],scripts=[pin(p) for p in sorted((ROOT/'scripts').glob('cb1129_*')) if p.is_file()],binary=pin(G/'batch'),dependencies=dict(python=sys.version,clang=subprocess.check_output(['clang++','--version'],text=True).splitlines()[0]),seeds=dict(reduced=list(range(1129110000,1129110012)),shuffle=list(range(1129120000,1129120012)),supplied=list(range(1129100000,1129100004)),gate=list(range(1129400000,1129400004)),gate_nulls=list(range(1129450000,1129450004)),Eye_nulls=list(range(1122300000,1122300004))),regeneration=['python -B scripts/cb1129_stage0.py','python -B scripts/cb1129_diagnose.py','python -B scripts/cb1129_controls.py','python -B scripts/cb1129_replay.py','python -B scripts/cb1129_price.py','python -B scripts/cb1129_gate.py freeze / inputs / calls / select / grade (separate sequential commands; source amendment1129selects prose candidates)','python -B scripts/cb1129_eye.py freeze','python -B scripts/cb1129_eye.py run (only under new authorization; one-read guard forbids repeat in this run)','python -B scripts/cb1129_close.py'],commands_are_documentation_not_authorization=True,source_amendment=pin(R/'SOURCE_AMENDMENT1129.json')))
+ rows=[pin(p) for p in sorted(G.rglob('*')) if p.is_file() and not any(k in p.parts for k in ['cache','tmp']) and p.name!='generated_manifest.json'];p=G/'generated_manifest.json';write(p,dict(files=rows));write(R/'GENERATED_MANIFEST1129.json',dict(index=pin(p),files=len(rows),bytes=sum(r['bytes'] for r in rows),excluded=['cache/','tmp/','generated_manifest.json self-reference'],scripts=[pin(p) for p in sorted((ROOT/'scripts').glob('cb1129_*')) if p.is_file()],binary=pin(G/'batch'),dependencies=dict(python=sys.version,clang=subprocess.check_output(['clang++','--version'],text=True).splitlines()[0]),seeds=dict(reduced=list(range(1129110000,1129110012)),shuffle=list(range(1129120000,1129120012)),supplied=list(range(1129100000,1129100004)),gate=list(range(1129400000,1129400004)),gate_nulls=list(range(1129450000,1129450004)),Eye_nulls=list(range(1122300000,1122300004))),regeneration=['python -B scripts/cb1129_stage0.py','python -B scripts/cb1129_diagnose.py','python -B scripts/cb1129_controls.py','python -B scripts/cb1129_replay.py','python -B scripts/cb1129_price.py','python -B scripts/cb1129_gate.py freeze','python -B scripts/cb1129_gate.py inputs','python -B scripts/cb1129_gate.py calls','python -B scripts/cb1129_gate.py select','python -B scripts/cb1129_gate.py grade','python -B scripts/cb1129_eye.py freeze','python -B scripts/cb1129_eye.py run','python -B scripts/cb1129_close.py'],commands_are_documentation_not_authorization=True,python_executable='/Users/vycdev/eyeloop/venv/bin/python',regeneration_scope='Reuse frozen reservations, final source IDs and pinned sources. Timings and external catalogue snapshots are not byte-deterministic. Never overwrite a prior run directory; copy code/receipts into a new authorized task namespace. Eye one-read guard forbids repeating actual-input commands here.',source_amendment=pin(R/'SOURCE_AMENDMENT1129.json')))
 
 def main():
  clock('stage5_before');literal_all();seed_replay();x=recount();folded=fold_pending();report(x)
+ f=read(R/'FREEZE1129.json')
+ for k in ['runner','adapter','controller','binary','entries','models','gate','price','null_rule','selector','scorer','levers','decoy_law']:assert sha(ROOT/f[k]['path'])==f[k]['sha256'],k
+ for row in f['runtime']:assert sha(ROOT/row['path'])==row['sha256']
+ gf=read(R/'GATE_FREEZE1129.json');assert all(sha(ROOT/row['path'])==row['sha256'] for row in gf['runtime'])
  p=read(R/'PINS1129.json');assert all(sha(ROOT/f['path'])==f['sha256'] for f in p['files']);assert hashlib.sha256((ROOT/'AGENTS.md').read_text().split('# Superseded:')[0].encode()).hexdigest()==p['owner_gate_sha256']
- subprocess.run([sys.executable,'-B','scripts/build_research_map.py'],check=True);subprocess.run(['node','tests/test_research_map.cjs'],check=True);manifest();write(R/'FINAL_VALIDATION1129.json',dict(status='PASS',historical_pins_unchanged=True,owner_rule_unchanged=True,research_map_tests=11,literal=pin(R/'LITERAL_REPLAY1129.json'),seed=pin(R/'SEED_REPLAY1129.json'),recount=pin(R/'RECOUNT1129.json'),manifest=pin(R/'GENERATED_MANIFEST1129.json'),helpers_remaining=0,Eye_raw_reads=1));clock('stage5_complete');checkpoint('stage5 literal replay seeds recount manifest report ledger and map',extra=['notes/IDEAS.md','research-map.html',*folded])
+ subprocess.run([sys.executable,'-B','scripts/build_research_map.py'],check=True);subprocess.run(['node','tests/test_research_map.cjs'],check=True);manifest();write(R/'FINAL_VALIDATION1129.json',dict(status='PASS',frozen_runtime_pins_unchanged=True,intermediate_bulk_preservation_lapse='First benchmark timing streams reused; final byte pins verified; seeCLARIFICATIONS1129.',historical_pins_unchanged=True,owner_rule_unchanged=True,research_map_tests=11,literal=pin(R/'LITERAL_REPLAY1129.json'),seed=pin(R/'SEED_REPLAY1129.json'),recount=pin(R/'RECOUNT1129.json'),manifest=pin(R/'GENERATED_MANIFEST1129.json'),helpers_remaining=0,Eye_raw_reads=1));clock('stage5_complete');checkpoint('stage5 literal replay seeds recount manifest report ledger and map',extra=['notes/IDEAS.md','research-map.html',*folded])
 if __name__=='__main__':main()
