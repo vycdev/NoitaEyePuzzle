@@ -53,13 +53,21 @@ def controls(models):
         for case,n in enumerate([5,7]):
             A=2;rng=random.Random(1137050000+100*i+case);pt=[[rng.randrange(A) for _ in range(5)]];key=[case%4,1,case];ct=literal(model,key,pt,n,A,99)
             partial=[[g if t!=2 else None for t,g in enumerate(ct[0])]]
-            expected=any(any(all(g is None or cy[t]==g for t,g in enumerate(partial[0])) for word in itertools.product(range(A),repeat=5) for cy in [literal(model,kk,[list(word)],n,A,99)[0]]) for kk in keys(n))
+            exhaustive_keys=[]
+            for kk in keys(n):
+                options=[literal(model,kk,[list(word)],n,A,99)[0] for word in itertools.product(range(A),repeat=5)]
+                if any(all(g is None or cy[t]==g for t,g in enumerate(partial[0])) for cy in options):exhaustive_keys.append(kk)
+            expected=bool(exhaustive_keys)
             out,pins=native_partial(model,partial,f'core_control_{model}_{case}',n,A,15);inv=inverse_partial(model,partial,n,A,30)
             assert out['status']==inv['status']==('SAT' if expected else 'UNSAT')
             bad=[[ct[0][0],ct[0][0]]];fault,pf=native_partial(model,bad,f'core_fault_{model}_{case}',n,A,15)
-            exhaustive=all(all(x!=y for x,y in zip((cy:=literal(model,kk,[list(word)],n,A,99)[0]),cy[1:])) for kk in keys(n) for word in itertools.product(range(A),repeat=2))
+            exhaustive=True
+            for kk in keys(n):
+                for word in itertools.product(range(A),repeat=2):
+                    cy=literal(model,kk,[list(word)],n,A,99)[0]
+                    exhaustive &= all(x!=y for x,y in zip(cy,cy[1:]))
             assert exhaustive and fault['status']=='UNSAT'
-            rows.append(dict(model=model,case=case,n=n,A=A,all_keys=4*n*(n-1),complete_literal_source_words=2**5,partial_exists=expected,native=out,inverse=inv,fault=fault,artifacts=[pins,pf]))
+            rows.append(dict(model=model,case=case,n=n,A=A,all_keys=4*n*(n-1),complete_literal_source_words=2**5,partial_exists=expected,exhaustive_key_count=len(exhaustive_keys),native=out,inverse=inv,fault=fault,artifacts=[pins,pf]))
     write(R/'CORE_CHECKER_CONTROLS1137.json',dict(status='PASS',rows=rows,code=pin('scripts/m95_1137_core.cpp'),binary=pin(G/'core_check')))
 def minimal_core(model,ct):
     clock('stage4_core_before',model=model);prefix=None;initialcalls=[]

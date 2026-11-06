@@ -1,0 +1,1163 @@
+{
+  "binary": {
+    "bytes": 76568,
+    "path": "generated/m95_1137/core_check",
+    "sha256": "86015e7cb9242d5ced586d794c8dda890416515b019a58d39afec207d61e7a4a"
+  },
+  "code": {
+    "bytes": 3411,
+    "path": "scripts/m95_1137_core.cpp",
+    "sha256": "90b2a7a89034af9e56a8aa213e3654e5281aed6449fa53c32e03858dee25852a"
+  },
+  "rows": [
+    {
+      "A": 2,
+      "all_keys": 80,
+      "artifacts": [
+        {
+          "input": {
+            "bytes": 24,
+            "path": "generated/m95_1137/inputs/core_control_PAIR_INVOLUTION_0.core.txt",
+            "sha256": "4a75222b66a1dd005c39a47abfdcb370d5785e0fb4b6888124f5c5b904e25856"
+          },
+          "output": {
+            "bytes": 197,
+            "path": "generated/m95_1137/outputs/core_control_PAIR_INVOLUTION_0.core.json",
+            "sha256": "f830e0a74193f50fd3fb26903f1c7b85af86bd3bbff1ac7ce0f5de14fa14db31"
+          }
+        },
+        {
+          "input": {
+            "bytes": 17,
+            "path": "generated/m95_1137/inputs/core_fault_PAIR_INVOLUTION_0.core.txt",
+            "sha256": "bfaac6be2d7b34778877b366261f8f18413d294cab90ff4f27033523123510d6"
+          },
+          "output": {
+            "bytes": 91,
+            "path": "generated/m95_1137/outputs/core_fault_PAIR_INVOLUTION_0.core.json",
+            "sha256": "476a4b30162bbe053dbace1c2db032d67502c3734b4f83d0ac85565689fbcf0e"
+          }
+        }
+      ],
+      "case": 0,
+      "complete_literal_source_words": 32,
+      "exhaustive_key_count": 9,
+      "fault": {
+        "nodes": 112,
+        "seconds": 0.011473708029370755,
+        "status": "UNSAT",
+        "tested": 80
+      },
+      "inverse": {
+        "key": [
+          0,
+          1,
+          0
+        ],
+        "nodes": 6,
+        "plaintext": [
+          [
+            0,
+            1,
+            0,
+            1,
+            0
+          ]
+        ],
+        "seconds": 0.0001210839836858213,
+        "status": "SAT",
+        "tested": 1
+      },
+      "model": "PAIR_INVOLUTION",
+      "n": 5,
+      "native": {
+        "key": [
+          0,
+          1,
+          0
+        ],
+        "nodes": 6,
+        "plaintext": [
+          [
+            0,
+            1,
+            0,
+            1,
+            0
+          ]
+        ],
+        "seconds": 0.608876499987673,
+        "status": "SAT",
+        "tested": 1
+      },
+      "partial_exists": true
+    },
+    {
+      "A": 2,
+      "all_keys": 168,
+      "artifacts": [
+        {
+          "input": {
+            "bytes": 24,
+            "path": "generated/m95_1137/inputs/core_control_PAIR_INVOLUTION_1.core.txt",
+            "sha256": "254fd8cc800c03e9d7951e6c7d18652c83b5266ba5d0df835a354d52fb192baf"
+          },
+          "output": {
+            "bytes": 202,
+            "path": "generated/m95_1137/outputs/core_control_PAIR_INVOLUTION_1.core.json",
+            "sha256": "1c93c7fe546c097db315835f22e9f1221aec134c72c6ec639a4d10fc1c70b7ab"
+          }
+        },
+        {
+          "input": {
+            "bytes": 17,
+            "path": "generated/m95_1137/inputs/core_fault_PAIR_INVOLUTION_1.core.txt",
+            "sha256": "ed30ad6556f9117553e36b385c6159bddbaed9aa29e16ff6892a630f36c71396"
+          },
+          "output": {
+            "bytes": 92,
+            "path": "generated/m95_1137/outputs/core_fault_PAIR_INVOLUTION_1.core.json",
+            "sha256": "3a0a1accbaf3084333c73fee2c73f3d5e12fd9e026346be87c9798ddfc38515a"
+          }
+        }
+      ],
+      "case": 1,
+      "complete_literal_source_words": 32,
+      "exhaustive_key_count": 3,
+      "fault": {
+        "nodes": 216,
+        "seconds": 0.012648750038351864,
+        "status": "UNSAT",
+        "tested": 168
+      },
+      "inverse": {
+        "key": [
+          0,
+          6,
+          6
+        ],
+        "nodes": 27,
+        "plaintext": [
+          [
+            1,
+            0,
+            1,
+            0,
+            0
+          ]
+        ],
+        "seconds": 0.0006104999920353293,
+        "status": "SAT",
+        "tested": 42
+      },
+      "model": "PAIR_INVOLUTION",
+      "n": 7,
+      "native": {
+        "key": [
+          0,
+          6,
+          6
+        ],
+        "nodes": 69,
+        "plaintext": [
+          [
+            1,
+            0,
+            1,
+            0,
+            0
+          ]
+        ],
+        "seconds": 0.014392915996722877,
+        "status": "SAT",
+        "tested": 42
+      },
+      "partial_exists": true
+    },
+    {
+      "A": 2,
+      "all_keys": 80,
+      "artifacts": [
+        {
+          "input": {
+            "bytes": 24,
+            "path": "generated/m95_1137/inputs/core_control_EUCLID_READER_0.core.txt",
+            "sha256": "d92f892c391fdbb0f83aaa7274deda79193fabfc0755f8ffde4509dab09f77b4"
+          },
+          "output": {
+            "bytes": 200,
+            "path": "generated/m95_1137/outputs/core_control_EUCLID_READER_0.core.json",
+            "sha256": "730b1f1ffacd4ebccedb085cac35a4f56e18f097eaf0572793721fce78afb44f"
+          }
+        },
+        {
+          "input": {
+            "bytes": 17,
+            "path": "generated/m95_1137/inputs/core_fault_EUCLID_READER_0.core.txt",
+            "sha256": "eed43e724c1fa108e1ff237bf4b2fcec39fd87f9ec6c957cc29cd1a0808902b2"
+          },
+          "output": {
+            "bytes": 91,
+            "path": "generated/m95_1137/outputs/core_fault_EUCLID_READER_0.core.json",
+            "sha256": "bdf1d4987b1ad607ae1dce764eb947cb1978b2cdc7de72134228cd46de73b5a0"
+          }
+        }
+      ],
+      "case": 0,
+      "complete_literal_source_words": 32,
+      "exhaustive_key_count": 3,
+      "fault": {
+        "nodes": 112,
+        "seconds": 0.012972166005056351,
+        "status": "UNSAT",
+        "tested": 80
+      },
+      "inverse": {
+        "key": [
+          0,
+          1,
+          0
+        ],
+        "nodes": 6,
+        "plaintext": [
+          [
+            0,
+            1,
+            1,
+            0,
+            0
+          ]
+        ],
+        "seconds": 0.00017566699534654617,
+        "status": "SAT",
+        "tested": 1
+      },
+      "model": "EUCLID_READER",
+      "n": 5,
+      "native": {
+        "key": [
+          0,
+          1,
+          0
+        ],
+        "nodes": 7,
+        "plaintext": [
+          [
+            0,
+            1,
+            1,
+            0,
+            0
+          ]
+        ],
+        "seconds": 0.014604959054850042,
+        "status": "SAT",
+        "tested": 1
+      },
+      "partial_exists": true
+    },
+    {
+      "A": 2,
+      "all_keys": 168,
+      "artifacts": [
+        {
+          "input": {
+            "bytes": 24,
+            "path": "generated/m95_1137/inputs/core_control_EUCLID_READER_1.core.txt",
+            "sha256": "422f273378f0c520106b838aa9dafec5f7c0c8384ff4c35b3c3be79c64245ccd"
+          },
+          "output": {
+            "bytes": 201,
+            "path": "generated/m95_1137/outputs/core_control_EUCLID_READER_1.core.json",
+            "sha256": "518e5338a10fb135b363076d8ebd07a540f5fe6b3ef0e4741f80ca0080d8cb7b"
+          }
+        },
+        {
+          "input": {
+            "bytes": 17,
+            "path": "generated/m95_1137/inputs/core_fault_EUCLID_READER_1.core.txt",
+            "sha256": "013694fbd6fcbf5e1fb2b0523ec59b1c25531635dea1f5a45338fbdddc4e889d"
+          },
+          "output": {
+            "bytes": 91,
+            "path": "generated/m95_1137/outputs/core_fault_EUCLID_READER_1.core.json",
+            "sha256": "622560536a041da438a3f63bd5e00ad9b4b08b4ea9ea59dd7b6809663b639f2e"
+          }
+        }
+      ],
+      "case": 1,
+      "complete_literal_source_words": 32,
+      "exhaustive_key_count": 3,
+      "fault": {
+        "nodes": 216,
+        "seconds": 0.01190599997062236,
+        "status": "UNSAT",
+        "tested": 168
+      },
+      "inverse": {
+        "key": [
+          1,
+          1,
+          1
+        ],
+        "nodes": 31,
+        "plaintext": [
+          [
+            0,
+            1,
+            1,
+            1,
+            1
+          ]
+        ],
+        "seconds": 0.000636290991678834,
+        "status": "SAT",
+        "tested": 44
+      },
+      "model": "EUCLID_READER",
+      "n": 7,
+      "native": {
+        "key": [
+          1,
+          1,
+          1
+        ],
+        "nodes": 75,
+        "plaintext": [
+          [
+            0,
+            1,
+            1,
+            1,
+            1
+          ]
+        ],
+        "seconds": 0.01438141701510176,
+        "status": "SAT",
+        "tested": 44
+      },
+      "partial_exists": true
+    },
+    {
+      "A": 2,
+      "all_keys": 80,
+      "artifacts": [
+        {
+          "input": {
+            "bytes": 24,
+            "path": "generated/m95_1137/inputs/core_control_CONTEXT_SLOPE_0.core.txt",
+            "sha256": "d64a9db5c9c2281260aa561e08257a66c50ce09d95a2d1fa41d49e57634c3a62"
+          },
+          "output": {
+            "bytes": 199,
+            "path": "generated/m95_1137/outputs/core_control_CONTEXT_SLOPE_0.core.json",
+            "sha256": "5a414bf397ddb5c03261961765f3ec43d0074588a875dff535417bf17d4a3978"
+          }
+        },
+        {
+          "input": {
+            "bytes": 17,
+            "path": "generated/m95_1137/inputs/core_fault_CONTEXT_SLOPE_0.core.txt",
+            "sha256": "c00b4cea3d2203693b5bee6bb5541d3d34ad1108b49f824e3b4b28b12bdd30d0"
+          },
+          "output": {
+            "bytes": 91,
+            "path": "generated/m95_1137/outputs/core_fault_CONTEXT_SLOPE_0.core.json",
+            "sha256": "4cb958b94bae2cb3d17a5af06e106819fecd7d5255721187ec9ea32aea0f60d7"
+          }
+        }
+      ],
+      "case": 0,
+      "complete_literal_source_words": 32,
+      "exhaustive_key_count": 6,
+      "fault": {
+        "nodes": 112,
+        "seconds": 0.013936500006821007,
+        "status": "UNSAT",
+        "tested": 80
+      },
+      "inverse": {
+        "key": [
+          0,
+          1,
+          0
+        ],
+        "nodes": 7,
+        "plaintext": [
+          [
+            1,
+            1,
+            1,
+            0,
+            0
+          ]
+        ],
+        "seconds": 0.00017904199194163084,
+        "status": "SAT",
+        "tested": 1
+      },
+      "model": "CONTEXT_SLOPE",
+      "n": 5,
+      "native": {
+        "key": [
+          0,
+          1,
+          0
+        ],
+        "nodes": 8,
+        "plaintext": [
+          [
+            1,
+            1,
+            1,
+            0,
+            0
+          ]
+        ],
+        "seconds": 0.01430120796430856,
+        "status": "SAT",
+        "tested": 1
+      },
+      "partial_exists": true
+    },
+    {
+      "A": 2,
+      "all_keys": 168,
+      "artifacts": [
+        {
+          "input": {
+            "bytes": 24,
+            "path": "generated/m95_1137/inputs/core_control_CONTEXT_SLOPE_1.core.txt",
+            "sha256": "caa864611c7328b9229c374cf2dd54860189991be3dc17c0730adbec749f8003"
+          },
+          "output": {
+            "bytes": 200,
+            "path": "generated/m95_1137/outputs/core_control_CONTEXT_SLOPE_1.core.json",
+            "sha256": "149a640e8ec0ed64b34315d19e478f6a7988d88eaf1386d1b47b01f0e77e1af9"
+          }
+        },
+        {
+          "input": {
+            "bytes": 17,
+            "path": "generated/m95_1137/inputs/core_fault_CONTEXT_SLOPE_1.core.txt",
+            "sha256": "dba7d7452b80aa76daf0288f55dc7a4efdcd8cf83acf67f6ca2157476447596b"
+          },
+          "output": {
+            "bytes": 91,
+            "path": "generated/m95_1137/outputs/core_fault_CONTEXT_SLOPE_1.core.json",
+            "sha256": "f282149480d1eb41aa5510cc191af18bf8d1eddd6f4f0faa59180b0e5883a8a7"
+          }
+        }
+      ],
+      "case": 1,
+      "complete_literal_source_words": 32,
+      "exhaustive_key_count": 8,
+      "fault": {
+        "nodes": 216,
+        "seconds": 0.01888679200783372,
+        "status": "UNSAT",
+        "tested": 168
+      },
+      "inverse": {
+        "key": [
+          0,
+          2,
+          1
+        ],
+        "nodes": 12,
+        "plaintext": [
+          [
+            0,
+            1,
+            1,
+            1,
+            1
+          ]
+        ],
+        "seconds": 0.0003085409989580512,
+        "status": "SAT",
+        "tested": 9
+      },
+      "model": "CONTEXT_SLOPE",
+      "n": 7,
+      "native": {
+        "key": [
+          0,
+          2,
+          1
+        ],
+        "nodes": 21,
+        "plaintext": [
+          [
+            0,
+            1,
+            1,
+            1,
+            1
+          ]
+        ],
+        "seconds": 0.01646662497660145,
+        "status": "SAT",
+        "tested": 9
+      },
+      "partial_exists": true
+    },
+    {
+      "A": 2,
+      "all_keys": 80,
+      "artifacts": [
+        {
+          "input": {
+            "bytes": 24,
+            "path": "generated/m95_1137/inputs/core_control_COCHAIN_POLY_0.core.txt",
+            "sha256": "d3c0d11bda4b8b1c7eada6e8ddbf7ea2da6e23ace80b9028f9d73b92c6422e80"
+          },
+          "output": {
+            "bytes": 199,
+            "path": "generated/m95_1137/outputs/core_control_COCHAIN_POLY_0.core.json",
+            "sha256": "3f874bc35e358d2322146928a053e6865936171bb792723ee8f7d3e30de02bcf"
+          }
+        },
+        {
+          "input": {
+            "bytes": 17,
+            "path": "generated/m95_1137/inputs/core_fault_COCHAIN_POLY_0.core.txt",
+            "sha256": "0886f1917ee9fafbdd7846fc98da626a8a160f5f454f221463c3909a17ac714d"
+          },
+          "output": {
+            "bytes": 91,
+            "path": "generated/m95_1137/outputs/core_fault_COCHAIN_POLY_0.core.json",
+            "sha256": "f4296180ef5dd3e3feb8caf98c8aed9913ec71b5cb4ae3b0831785c2092506d2"
+          }
+        }
+      ],
+      "case": 0,
+      "complete_literal_source_words": 32,
+      "exhaustive_key_count": 10,
+      "fault": {
+        "nodes": 112,
+        "seconds": 0.013412542000878602,
+        "status": "UNSAT",
+        "tested": 80
+      },
+      "inverse": {
+        "key": [
+          0,
+          1,
+          0
+        ],
+        "nodes": 7,
+        "plaintext": [
+          [
+            0,
+            0,
+            0,
+            0,
+            1
+          ]
+        ],
+        "seconds": 9.275000775232911e-05,
+        "status": "SAT",
+        "tested": 1
+      },
+      "model": "COCHAIN_POLY",
+      "n": 5,
+      "native": {
+        "key": [
+          0,
+          1,
+          0
+        ],
+        "nodes": 6,
+        "plaintext": [
+          [
+            0,
+            0,
+            0,
+            0,
+            1
+          ]
+        ],
+        "seconds": 0.06298412499018013,
+        "status": "SAT",
+        "tested": 1
+      },
+      "partial_exists": true
+    },
+    {
+      "A": 2,
+      "all_keys": 168,
+      "artifacts": [
+        {
+          "input": {
+            "bytes": 24,
+            "path": "generated/m95_1137/inputs/core_control_COCHAIN_POLY_1.core.txt",
+            "sha256": "a91065c5477152160305c1dd662929056192fb4e42641a7806de2eb0c4bdcf14"
+          },
+          "output": {
+            "bytes": 202,
+            "path": "generated/m95_1137/outputs/core_control_COCHAIN_POLY_1.core.json",
+            "sha256": "aa131e12dc5142d61dced1dfa4c6792db5bf2e725641fed7897892205a8897e3"
+          }
+        },
+        {
+          "input": {
+            "bytes": 17,
+            "path": "generated/m95_1137/inputs/core_fault_COCHAIN_POLY_1.core.txt",
+            "sha256": "e141bdd5bf93a347cdf7b0a57b8f2500e0b50dee3350c15079a34ec757f30031"
+          },
+          "output": {
+            "bytes": 92,
+            "path": "generated/m95_1137/outputs/core_fault_COCHAIN_POLY_1.core.json",
+            "sha256": "55d0190e06b617a3bac6b73b3e2116ab5ab037e1b39799e51786751c06bcb563"
+          }
+        }
+      ],
+      "case": 1,
+      "complete_literal_source_words": 32,
+      "exhaustive_key_count": 3,
+      "fault": {
+        "nodes": 216,
+        "seconds": 0.058033416979014874,
+        "status": "UNSAT",
+        "tested": 168
+      },
+      "inverse": {
+        "key": [
+          0,
+          2,
+          6
+        ],
+        "nodes": 12,
+        "plaintext": [
+          [
+            1,
+            0,
+            0,
+            1,
+            0
+          ]
+        ],
+        "seconds": 0.000256249972153455,
+        "status": "SAT",
+        "tested": 14
+      },
+      "model": "COCHAIN_POLY",
+      "n": 7,
+      "native": {
+        "key": [
+          0,
+          2,
+          6
+        ],
+        "nodes": 25,
+        "plaintext": [
+          [
+            1,
+            0,
+            0,
+            1,
+            0
+          ]
+        ],
+        "seconds": 0.020833582966588438,
+        "status": "SAT",
+        "tested": 14
+      },
+      "partial_exists": true
+    },
+    {
+      "A": 2,
+      "all_keys": 80,
+      "artifacts": [
+        {
+          "input": {
+            "bytes": 24,
+            "path": "generated/m95_1137/inputs/core_control_COCHAIN_TRIANGLE_0.core.txt",
+            "sha256": "fe779783716acfa4eb9dd7b88549368f111e43bb33492d29e5d457c2d7ce9214"
+          },
+          "output": {
+            "bytes": 200,
+            "path": "generated/m95_1137/outputs/core_control_COCHAIN_TRIANGLE_0.core.json",
+            "sha256": "695cab2e360c98b3427c135f313fb84237e84b0fd226c83f8ce94cae5cac461e"
+          }
+        },
+        {
+          "input": {
+            "bytes": 17,
+            "path": "generated/m95_1137/inputs/core_fault_COCHAIN_TRIANGLE_0.core.txt",
+            "sha256": "73d9ec3e2fb1834a15221b32113757068262fd394887536837f79da17aafe6c4"
+          },
+          "output": {
+            "bytes": 91,
+            "path": "generated/m95_1137/outputs/core_fault_COCHAIN_TRIANGLE_0.core.json",
+            "sha256": "26f68ad14d2d3d8ec78dc7962a00e6f922ee15a7f5c86b3bbfc3a7e2a62a7f40"
+          }
+        }
+      ],
+      "case": 0,
+      "complete_literal_source_words": 32,
+      "exhaustive_key_count": 3,
+      "fault": {
+        "nodes": 112,
+        "seconds": 0.011082834040280432,
+        "status": "UNSAT",
+        "tested": 80
+      },
+      "inverse": {
+        "key": [
+          0,
+          1,
+          0
+        ],
+        "nodes": 7,
+        "plaintext": [
+          [
+            0,
+            1,
+            0,
+            1,
+            0
+          ]
+        ],
+        "seconds": 0.00013745797332376242,
+        "status": "SAT",
+        "tested": 1
+      },
+      "model": "COCHAIN_TRIANGLE",
+      "n": 5,
+      "native": {
+        "key": [
+          0,
+          1,
+          0
+        ],
+        "nodes": 6,
+        "plaintext": [
+          [
+            0,
+            1,
+            0,
+            1,
+            0
+          ]
+        ],
+        "seconds": 0.017106249986682087,
+        "status": "SAT",
+        "tested": 1
+      },
+      "partial_exists": true
+    },
+    {
+      "A": 2,
+      "all_keys": 168,
+      "artifacts": [
+        {
+          "input": {
+            "bytes": 24,
+            "path": "generated/m95_1137/inputs/core_control_COCHAIN_TRIANGLE_1.core.txt",
+            "sha256": "c2a3a2d3da60cf8fe484ceab93c7b4208a6ff2c4ca02e548a9b20c7599458270"
+          },
+          "output": {
+            "bytes": 201,
+            "path": "generated/m95_1137/outputs/core_control_COCHAIN_TRIANGLE_1.core.json",
+            "sha256": "8a81aa8d4bc12da999cb3415225d820509fb9cc4d58ec1ad5ef27ee98e36a149"
+          }
+        },
+        {
+          "input": {
+            "bytes": 17,
+            "path": "generated/m95_1137/inputs/core_fault_COCHAIN_TRIANGLE_1.core.txt",
+            "sha256": "8bd1e5cc2e31aca61ff8b62cd494e8baf76ae33d4a5e92d84231fb63c52677ca"
+          },
+          "output": {
+            "bytes": 92,
+            "path": "generated/m95_1137/outputs/core_fault_COCHAIN_TRIANGLE_1.core.json",
+            "sha256": "440e24cb6e9c6a44589a7aeeec3495f68affcdfde5fb056413bcde23f0b14f42"
+          }
+        }
+      ],
+      "case": 1,
+      "complete_literal_source_words": 32,
+      "exhaustive_key_count": 4,
+      "fault": {
+        "nodes": 216,
+        "seconds": 0.012227083032485098,
+        "status": "UNSAT",
+        "tested": 168
+      },
+      "inverse": {
+        "key": [
+          1,
+          1,
+          1
+        ],
+        "nodes": 32,
+        "plaintext": [
+          [
+            0,
+            1,
+            0,
+            0,
+            0
+          ]
+        ],
+        "seconds": 0.00019337504636496305,
+        "status": "SAT",
+        "tested": 44
+      },
+      "model": "COCHAIN_TRIANGLE",
+      "n": 7,
+      "native": {
+        "key": [
+          1,
+          1,
+          1
+        ],
+        "nodes": 75,
+        "plaintext": [
+          [
+            0,
+            1,
+            0,
+            0,
+            0
+          ]
+        ],
+        "seconds": 0.01007120800204575,
+        "status": "SAT",
+        "tested": 44
+      },
+      "partial_exists": true
+    },
+    {
+      "A": 2,
+      "all_keys": 80,
+      "artifacts": [
+        {
+          "input": {
+            "bytes": 24,
+            "path": "generated/m95_1137/inputs/core_control_LAG_DIFFERENCE_0.core.txt",
+            "sha256": "c49197376d4ca920d87f21f8a67e035bedd4996b1fc8bcbfbb172b7c221a3155"
+          },
+          "output": {
+            "bytes": 199,
+            "path": "generated/m95_1137/outputs/core_control_LAG_DIFFERENCE_0.core.json",
+            "sha256": "0bb5f3cefaec7286278bba7fe691c166facbb40d4049e5df154d2c2541344090"
+          }
+        },
+        {
+          "input": {
+            "bytes": 17,
+            "path": "generated/m95_1137/inputs/core_fault_LAG_DIFFERENCE_0.core.txt",
+            "sha256": "2cd16660439350533ab56a9369380a2718a7796ab8aaa857a589618a3fcf05d9"
+          },
+          "output": {
+            "bytes": 91,
+            "path": "generated/m95_1137/outputs/core_fault_LAG_DIFFERENCE_0.core.json",
+            "sha256": "e8ab83cd9e17db9342f203971ade619ea69ef47212a161e2c3036cbb8b0641c2"
+          }
+        }
+      ],
+      "case": 0,
+      "complete_literal_source_words": 32,
+      "exhaustive_key_count": 8,
+      "fault": {
+        "nodes": 112,
+        "seconds": 0.012913999962620437,
+        "status": "UNSAT",
+        "tested": 80
+      },
+      "inverse": {
+        "key": [
+          0,
+          1,
+          0
+        ],
+        "nodes": 6,
+        "plaintext": [
+          [
+            0,
+            0,
+            1,
+            1,
+            0
+          ]
+        ],
+        "seconds": 0.00013008294627070427,
+        "status": "SAT",
+        "tested": 1
+      },
+      "model": "LAG_DIFFERENCE",
+      "n": 5,
+      "native": {
+        "key": [
+          0,
+          1,
+          0
+        ],
+        "nodes": 7,
+        "plaintext": [
+          [
+            0,
+            0,
+            1,
+            1,
+            0
+          ]
+        ],
+        "seconds": 0.01500083296559751,
+        "status": "SAT",
+        "tested": 1
+      },
+      "partial_exists": true
+    },
+    {
+      "A": 2,
+      "all_keys": 168,
+      "artifacts": [
+        {
+          "input": {
+            "bytes": 24,
+            "path": "generated/m95_1137/inputs/core_control_LAG_DIFFERENCE_1.core.txt",
+            "sha256": "4f655003783a1fdb15e4bd1a05b74ead3049fc0d655474310455f0a7e9dc9230"
+          },
+          "output": {
+            "bytes": 202,
+            "path": "generated/m95_1137/outputs/core_control_LAG_DIFFERENCE_1.core.json",
+            "sha256": "a3ecafaa7dc770cccd6dca0a7d7a5ddc1ff71fd7e77cae83f270db3be7c0e1f5"
+          }
+        },
+        {
+          "input": {
+            "bytes": 17,
+            "path": "generated/m95_1137/inputs/core_fault_LAG_DIFFERENCE_1.core.txt",
+            "sha256": "de85ef56de280ffe9615a25cd187f9d9c7eb37624d6c5d5e0aff8c89e08cf83c"
+          },
+          "output": {
+            "bytes": 92,
+            "path": "generated/m95_1137/outputs/core_fault_LAG_DIFFERENCE_1.core.json",
+            "sha256": "746cc411f25126da7d58b807df922719f37307fe83eb63c06ef6eba2e810c1e9"
+          }
+        }
+      ],
+      "case": 1,
+      "complete_literal_source_words": 32,
+      "exhaustive_key_count": 2,
+      "fault": {
+        "nodes": 216,
+        "seconds": 0.012384625035338104,
+        "status": "UNSAT",
+        "tested": 168
+      },
+      "inverse": {
+        "key": [
+          1,
+          1,
+          1
+        ],
+        "nodes": 33,
+        "plaintext": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "seconds": 0.0005702499765902758,
+        "status": "SAT",
+        "tested": 44
+      },
+      "model": "LAG_DIFFERENCE",
+      "n": 7,
+      "native": {
+        "key": [
+          1,
+          1,
+          1
+        ],
+        "nodes": 76,
+        "plaintext": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "seconds": 0.014981749991420656,
+        "status": "SAT",
+        "tested": 44
+      },
+      "partial_exists": true
+    },
+    {
+      "A": 2,
+      "all_keys": 80,
+      "artifacts": [
+        {
+          "input": {
+            "bytes": 24,
+            "path": "generated/m95_1137/inputs/core_control_RUN_EDGE_0.core.txt",
+            "sha256": "dadddf0d97ba565bf6c0cbf1d4241871e6027923f3d0741ff54e921cd28d2bbb"
+          },
+          "output": {
+            "bytes": 200,
+            "path": "generated/m95_1137/outputs/core_control_RUN_EDGE_0.core.json",
+            "sha256": "e12ed8099157d63aaeabb5aa9c4bdeb0881dd5c9ac98f32926f00c33e15f9257"
+          }
+        },
+        {
+          "input": {
+            "bytes": 17,
+            "path": "generated/m95_1137/inputs/core_fault_RUN_EDGE_0.core.txt",
+            "sha256": "834674d0ab6cc9b77c7750ce40e00ed765597da83d201cc9b8743da15d4f86ef"
+          },
+          "output": {
+            "bytes": 91,
+            "path": "generated/m95_1137/outputs/core_fault_RUN_EDGE_0.core.json",
+            "sha256": "ce564e0c3470ea5ed2318eac46304d8bd13ed32ee0d8e2b168c18e2566bddfe8"
+          }
+        }
+      ],
+      "case": 0,
+      "complete_literal_source_words": 32,
+      "exhaustive_key_count": 10,
+      "fault": {
+        "nodes": 112,
+        "seconds": 0.012276833993382752,
+        "status": "UNSAT",
+        "tested": 80
+      },
+      "inverse": {
+        "key": [
+          0,
+          1,
+          0
+        ],
+        "nodes": 6,
+        "plaintext": [
+          [
+            1,
+            1,
+            0,
+            1,
+            0
+          ]
+        ],
+        "seconds": 0.00015858298866078258,
+        "status": "SAT",
+        "tested": 1
+      },
+      "model": "RUN_EDGE",
+      "n": 5,
+      "native": {
+        "key": [
+          0,
+          1,
+          0
+        ],
+        "nodes": 6,
+        "plaintext": [
+          [
+            1,
+            1,
+            0,
+            1,
+            0
+          ]
+        ],
+        "seconds": 0.015785249997861683,
+        "status": "SAT",
+        "tested": 1
+      },
+      "partial_exists": true
+    },
+    {
+      "A": 2,
+      "all_keys": 168,
+      "artifacts": [
+        {
+          "input": {
+            "bytes": 24,
+            "path": "generated/m95_1137/inputs/core_control_RUN_EDGE_1.core.txt",
+            "sha256": "dd62a03831b24b6316239089bd51e57a4e6d3620c7e0ac644be7da64ec790f45"
+          },
+          "output": {
+            "bytes": 202,
+            "path": "generated/m95_1137/outputs/core_control_RUN_EDGE_1.core.json",
+            "sha256": "8c4b3ef148cd4d6459b6d443fb9c16c83007443ea056dacfe71821dc97795e90"
+          }
+        },
+        {
+          "input": {
+            "bytes": 17,
+            "path": "generated/m95_1137/inputs/core_fault_RUN_EDGE_1.core.txt",
+            "sha256": "ddcfa29610f938640971e030855416b790d5944aad4527172c283d37ea0e51c3"
+          },
+          "output": {
+            "bytes": 92,
+            "path": "generated/m95_1137/outputs/core_fault_RUN_EDGE_1.core.json",
+            "sha256": "da5ba5867dd1a87431a0790d6723ae7f6e884fd1fec97f22720907f40a639ea7"
+          }
+        }
+      ],
+      "case": 1,
+      "complete_literal_source_words": 32,
+      "exhaustive_key_count": 6,
+      "fault": {
+        "nodes": 216,
+        "seconds": 0.014948584022931755,
+        "status": "UNSAT",
+        "tested": 168
+      },
+      "inverse": {
+        "key": [
+          0,
+          3,
+          6
+        ],
+        "nodes": 18,
+        "plaintext": [
+          [
+            0,
+            1,
+            1,
+            0,
+            0
+          ]
+        ],
+        "seconds": 0.00037395802792161703,
+        "status": "SAT",
+        "tested": 21
+      },
+      "model": "RUN_EDGE",
+      "n": 7,
+      "native": {
+        "key": [
+          0,
+          3,
+          6
+        ],
+        "nodes": 39,
+        "plaintext": [
+          [
+            0,
+            1,
+            1,
+            0,
+            0
+          ]
+        ],
+        "seconds": 0.014192959002684802,
+        "status": "SAT",
+        "tested": 21
+      },
+      "partial_exists": true
+    }
+  ],
+  "status": "PASS"
+}
