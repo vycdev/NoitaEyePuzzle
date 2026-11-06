@@ -86,3 +86,22 @@ int cy_F(int family,int n,int A,const int*p,const int*bank,int*result){
  return 0;
 }
 }
+extern "C" int cy_F_finite(int n,int A,const int*p,const int*bank,int horizon,int*out){
+ vector<vector<int>> words(n),previous(n);vector<bool>reachable(n,false),prevhas(n,false);reachable[0]=true;
+ for(int t=0;t<horizon;t++){
+  vector<vector<int>> layer(n);vector<bool>has(n,false);
+  for(int q=0;q<n;q++)if(reachable[q])for(int a=0;a<A;a++){
+   int z=(q+bank[a])%n;if(!has[z]){has[z]=true;layer[z]=words[q];layer[z].push_back(a);}
+  }
+  if(t)for(int z=0;z<n;z++)if(has[z]&&prevhas[z]){
+   out[0]=t-1;out[1]=z;out[2]=previous[z].size();out[3]=layer[z].size();
+   int j=4;for(int a:previous[z])out[j++]=a;for(int a:layer[z])out[j++]=a;return 1;
+  }
+  previous=layer;prevhas=has;vector<vector<int>>nw(n);vector<bool>nr(n,false);
+  for(int q=0;q<n;q++)if(reachable[q])for(int a=0;a<min(2,A);a++){
+   int z=p[a*n+q];if(!nr[z]){nr[z]=true;nw[z]=words[q];nw[z].push_back(a);}
+  }
+  words.swap(nw);reachable.swap(nr);
+ }
+ return 0;
+}

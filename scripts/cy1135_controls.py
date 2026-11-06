@@ -46,7 +46,7 @@ At each clock DECKhas distinct emissions D[B[a]]andFINITEhas distinct q+B[a]. Th
    for word in itertools.product(range(2),repeat=4):
     cy=literal(family,mask,[1,0],[word],7,2)[0]
     for t,g in enumerate(cy):banks[t].add(g)
-   exists=any(a&b for a,b in zip(banks,banks[1:]));w=F_witness(family,mask,7,2);assert bool(w)==exists
+   exists=any(a&b for a,b in zip(banks,banks[1:]));w=F_witness(family,mask,7,2,horizon=4);assert bool(w)==exists
    fs.append(dict(family=family,mask=mask,exact4clock_F=exists,witness=w))
  write(R/'GRAMMAR_CONSUMER_CONTROLS1135.json',dict(status='PASS',reduced=rows,disagreements=0,faults=faults,full=full,Fchecks=fs,Eye_reads=0))
  write(R/'DISCLOSURES1135.json',dict(items=[dict(stage='nativebuildsmoke',issue='One direct9cellprefixsmokecallwasmadeaftergrammarfreeze,butbeforethenativeconsumer-specificreducedqualification.Itreturnedemptyandreceivednoadmissionornegativecoveragecredit.',repair='Thisfresh12caseexhaustivequalificationandtwoprovedfaultsprecedeallproductiongrammarscreening.Productionrepeatsallcallsfromthefrozenmemberinventory.')],Eye_imports=0))

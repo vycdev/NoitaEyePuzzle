@@ -12,6 +12,7 @@ def build():
  LIB.cy_decode.argtypes=LIB.cy_encode.argtypes
  LIB.cy_prefix_keys.argtypes=[C.c_int]*3+[C.c_void_p]*3+[C.c_int]+[C.c_void_p]*3
  LIB.cy_F.argtypes=[C.c_int]*3+[C.c_void_p]*3
+ LIB.cy_F_finite.argtypes=[C.c_int,C.c_int,C.c_void_p,C.c_void_p,C.c_int,C.c_void_p]
 
 def native_encode(family,mask,key,pt,n=83,A=27,switch=49):
  lens=list(map(len,pt));out=arr([0]*sum(lens));LIB.cy_encode(int(family=='DECK'),n,A,arr(sum(map(list,actions(mask,n)),[])),arr([3*a for a in range(A)]),arr(lens),len(pt),arr(sum(map(list,charts(n)[:len(pt)]),[])),switch,*key,arr(sum(map(list,pt),[])),out);res=[];at=0
@@ -30,7 +31,12 @@ def prefix_keys(family,mask,ct,n=83,A=27,allowed=None):
  rc=LIB.cy_prefix_keys(int(family=='DECK'),n,A,arr(sum(map(list,actions(mask,n)),[])),arr([3*a for a in range(A)]),arr(ct),len(ct),None if allowed is None else arr(allowed),out,depth)
  return [list(out[2*i:2*i+2]) for i in range(rc)],list(depth)
 
-def F_witness(family,mask,n=83,A=27):
+def F_witness(family,mask,n=83,A=27,horizon=49):
+ if family=='FINITE':
+  ans=arr([0]*(2*horizon+8));rc=LIB.cy_F_finite(n,A,arr(sum(map(list,actions(mask,n)),[])),arr([3*a for a in range(A)]),horizon,ans)
+  if not rc:return None
+  t,x,h,j=list(ans[:4]);w=[list(ans[4:4+h]),list(ans[4+h:4+h+j])];cy=literal(family,mask,[1,0],w,n,A);assert cy[0][-1]==cy[1][-1]==x
+  return dict(clock=t,site=x,source_words=w)
  ans=arr([0]*6);rc=LIB.cy_F(int(family=='DECK'),n,A,arr(sum(map(list,actions(mask,n)),[])),arr([3*a for a in range(A)]),ans)
  if not rc:return None
  t,x,h,a,hh,aa=list(ans)
