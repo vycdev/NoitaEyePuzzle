@@ -908,6 +908,689 @@
       ],
       "readable_text_selected": false,
       "status": "DEAD"
+    },
+    {
+      "census": {
+        "cap": 60,
+        "keys": 0,
+        "label": "EYE_EUCLID_READER",
+        "model": "EUCLID_READER",
+        "output": {
+          "bytes": 93,
+          "path": "generated/m95_1137/outputs/EYE_EUCLID_READER.json",
+          "sha256": "d08c1a9f031419d3f133d237e8bf3cb012a3cfe3d6aaba363e202627031b7b56"
+        },
+        "seconds": 0.7587934160255827,
+        "status": "COMPLETE",
+        "tested": 27224
+      },
+      "core": {
+        "atoms": [
+          [
+            0,
+            0,
+            66
+          ],
+          [
+            0,
+            1,
+            5
+          ],
+          [
+            0,
+            2,
+            48
+          ],
+          [
+            0,
+            3,
+            62
+          ],
+          [
+            0,
+            4,
+            13
+          ],
+          [
+            0,
+            5,
+            75
+          ],
+          [
+            0,
+            6,
+            29
+          ],
+          [
+            0,
+            7,
+            24
+          ],
+          [
+            0,
+            8,
+            61
+          ]
+        ],
+        "core": [
+          [
+            66,
+            5,
+            48,
+            62,
+            13,
+            75,
+            29,
+            24,
+            61
+          ]
+        ],
+        "final_artifacts": {
+          "input": {
+            "bytes": 41,
+            "path": "generated/m95_1137/inputs/EUCLID_READER_final_core.core.txt",
+            "sha256": "a8c4b9ef1aea059e44eb183a8aa8000de8359ff7fe7d046a87f55b906b39feee"
+          },
+          "output": {
+            "bytes": 95,
+            "path": "generated/m95_1137/outputs/EUCLID_READER_final_core.core.json",
+            "sha256": "594733e9ac189d296f993788819d5e86ef14f89a2db20ffeb6466798002a3fb2"
+          }
+        },
+        "full_key_domain": 27224,
+        "initialcalls": [
+          {
+            "H": 7,
+            "artifacts": {
+              "input": {
+                "bytes": 35,
+                "path": "generated/m95_1137/inputs/EUCLID_READER_prefix7.core.txt",
+                "sha256": "bd34fa6de6aa9b1f777fb8c39ff04f566aa64d50b6a1169057e37e4282b68df7"
+              },
+              "output": {
+                "bytes": 225,
+                "path": "generated/m95_1137/outputs/EUCLID_READER_prefix7.core.json",
+                "sha256": "6cdb862d58454ddbd583a5bcdb714927fee08f5a2d1d36132675010937fbbb99"
+              }
+            },
+            "status": "SAT"
+          },
+          {
+            "H": 8,
+            "artifacts": {
+              "input": {
+                "bytes": 38,
+                "path": "generated/m95_1137/inputs/EUCLID_READER_prefix8.core.txt",
+                "sha256": "1efbda5d539568983ff4ba478393e709a115db5163a2829615d5098139c05b43"
+              },
+              "output": {
+                "bytes": 243,
+                "path": "generated/m95_1137/outputs/EUCLID_READER_prefix8.core.json",
+                "sha256": "7305248d9c890f8a8b117ea55642ea6d6dcfbb6e8a55297d9744f30e1e4855b1"
+              }
+            },
+            "status": "SAT"
+          },
+          {
+            "H": 9,
+            "artifacts": {
+              "input": {
+                "bytes": 41,
+                "path": "generated/m95_1137/inputs/EUCLID_READER_prefix9.core.txt",
+                "sha256": "a8c4b9ef1aea059e44eb183a8aa8000de8359ff7fe7d046a87f55b906b39feee"
+              },
+              "output": {
+                "bytes": 95,
+                "path": "generated/m95_1137/outputs/EUCLID_READER_prefix9.core.json",
+                "sha256": "9b598f28122bc190abb062a19ff3e1aeb85a790577c896360cefb4690b21a5ce"
+              }
+            },
+            "status": "UNSAT"
+          }
+        ],
+        "inverse_UNSAT": {
+          "nodes": 13206,
+          "seconds": 1.0126703749992885,
+          "status": "UNSAT",
+          "tested": 27224
+        },
+        "model": "EUCLID_READER",
+        "native_UNSAT": {
+          "nodes": 40430,
+          "seconds": 0.05764054204337299,
+          "status": "UNSAT",
+          "tested": 27224
+        },
+        "one_cell_deletion_witnesses": [
+          {
+            "artifacts": {
+              "input": {
+                "bytes": 41,
+                "path": "generated/m95_1137/inputs/EUCLID_READER_minimality0.core.txt",
+                "sha256": "e7f746fcbcb14f01b7f678639852e9a34c190f7ab87ac558bbc19f1c5cb45d65"
+              },
+              "output": {
+                "bytes": 248,
+                "path": "generated/m95_1137/outputs/EUCLID_READER_minimality0.core.json",
+                "sha256": "9e7fa5ef2f868b18f0435a2cf91260b31a427645479cd85466c7f90e6cf8ee4e"
+              }
+            },
+            "deleted": 0,
+            "key": [
+              0,
+              2,
+              16
+            ],
+            "plaintext": [
+              [
+                19,
+                19,
+                26,
+                21,
+                2,
+                17,
+                23,
+                6,
+                3
+              ]
+            ]
+          },
+          {
+            "artifacts": {
+              "input": {
+                "bytes": 42,
+                "path": "generated/m95_1137/inputs/EUCLID_READER_minimality1.core.txt",
+                "sha256": "fcb4ddc3078ac3fb10d90d2e9719c18136ae8335149d237c5c1b0feb9db4766d"
+              },
+              "output": {
+                "bytes": 247,
+                "path": "generated/m95_1137/outputs/EUCLID_READER_minimality1.core.json",
+                "sha256": "8aa6add76281686f4987bbd0c7e3660afc44c52a9b991d6d520731b123918106"
+              }
+            },
+            "deleted": 1,
+            "key": [
+              0,
+              2,
+              55
+            ],
+            "plaintext": [
+              [
+                23,
+                19,
+                26,
+                21,
+                2,
+                17,
+                23,
+                6,
+                3
+              ]
+            ]
+          },
+          {
+            "artifacts": {
+              "input": {
+                "bytes": 41,
+                "path": "generated/m95_1137/inputs/EUCLID_READER_minimality2.core.txt",
+                "sha256": "3c8cc09fd18dcfc1806b6eb3ba6c95c4d17428175ea87f86fed68c3e84a6c5d1"
+              },
+              "output": {
+                "bytes": 249,
+                "path": "generated/m95_1137/outputs/EUCLID_READER_minimality2.core.json",
+                "sha256": "6067d012f98abfd71fb4ef15eac5da57a0d01d336a3dce2a58f418cc5ecd5cdc"
+              }
+            },
+            "deleted": 2,
+            "key": [
+              0,
+              5,
+              24
+            ],
+            "plaintext": [
+              [
+                12,
+                20,
+                9,
+                18,
+                18,
+                14,
+                17,
+                17,
+                11
+              ]
+            ]
+          },
+          {
+            "artifacts": {
+              "input": {
+                "bytes": 41,
+                "path": "generated/m95_1137/inputs/EUCLID_READER_minimality3.core.txt",
+                "sha256": "4b31e99a3b0b764f2a46f747def1834898552bbf776f2413db020c812ee411d7"
+              },
+              "output": {
+                "bytes": 249,
+                "path": "generated/m95_1137/outputs/EUCLID_READER_minimality3.core.json",
+                "sha256": "ceb9718c14d0c3697627be75cb8703f1e8036dfba69a52fabae567ee7fefe965"
+              }
+            },
+            "deleted": 3,
+            "key": [
+              0,
+              10,
+              54
+            ],
+            "plaintext": [
+              [
+                25,
+                19,
+                15,
+                7,
+                9,
+                3,
+                13,
+                11,
+                20
+              ]
+            ]
+          },
+          {
+            "artifacts": {
+              "input": {
+                "bytes": 41,
+                "path": "generated/m95_1137/inputs/EUCLID_READER_minimality4.core.txt",
+                "sha256": "6e9b05b8c70c632ab346549fb2d7042b6e52a2fa8b4aea31d73f654d474085aa"
+              },
+              "output": {
+                "bytes": 246,
+                "path": "generated/m95_1137/outputs/EUCLID_READER_minimality4.core.json",
+                "sha256": "f14ff2a459092915abf0d6ae0b4e532f111d1e3785d91588edba072f2fad70ec"
+              }
+            },
+            "deleted": 4,
+            "key": [
+              0,
+              1,
+              49
+            ],
+            "plaintext": [
+              [
+                8,
+                1,
+                26,
+                15,
+                13,
+                1,
+                24,
+                13,
+                26
+              ]
+            ]
+          },
+          {
+            "artifacts": {
+              "input": {
+                "bytes": 41,
+                "path": "generated/m95_1137/inputs/EUCLID_READER_minimality5.core.txt",
+                "sha256": "c67e53cc10ee3d0ba5566c52c1ac517c4a84c5d391084ec0516238d898371e80"
+              },
+              "output": {
+                "bytes": 242,
+                "path": "generated/m95_1137/outputs/EUCLID_READER_minimality5.core.json",
+                "sha256": "bf2312710e650f8246c99ce36f1b1e111a58acd8bb0f31d8e7b8806db7a631a5"
+              }
+            },
+            "deleted": 5,
+            "key": [
+              0,
+              3,
+              73
+            ],
+            "plaintext": [
+              [
+                26,
+                3,
+                26,
+                9,
+                0,
+                1,
+                3,
+                3,
+                5
+              ]
+            ]
+          },
+          {
+            "artifacts": {
+              "input": {
+                "bytes": 41,
+                "path": "generated/m95_1137/inputs/EUCLID_READER_minimality6.core.txt",
+                "sha256": "30f82eb332bbc4c5b6e87772b951dfd11b19e6c892ecbac643b564fc0ff5ce30"
+              },
+              "output": {
+                "bytes": 246,
+                "path": "generated/m95_1137/outputs/EUCLID_READER_minimality6.core.json",
+                "sha256": "e073a0e4a4916ec7be23d4d4c5a37e8d1e57784a8367115bd6e44381f5293bcf"
+              }
+            },
+            "deleted": 6,
+            "key": [
+              0,
+              3,
+              73
+            ],
+            "plaintext": [
+              [
+                26,
+                3,
+                26,
+                9,
+                0,
+                21,
+                13,
+                26,
+                22
+              ]
+            ]
+          },
+          {
+            "artifacts": {
+              "input": {
+                "bytes": 41,
+                "path": "generated/m95_1137/inputs/EUCLID_READER_minimality7.core.txt",
+                "sha256": "f451530dcc4deba194113e0f069846a043a5a7ded01c954d08465289d8b0a0a8"
+              },
+              "output": {
+                "bytes": 244,
+                "path": "generated/m95_1137/outputs/EUCLID_READER_minimality7.core.json",
+                "sha256": "b24f433d6713b817b6a8b9b58eac9020698fcc2b7cc6991cf33197e4221d8c8d"
+              }
+            },
+            "deleted": 7,
+            "key": [
+              0,
+              3,
+              73
+            ],
+            "plaintext": [
+              [
+                26,
+                3,
+                26,
+                9,
+                0,
+                21,
+                4,
+                5,
+                18
+              ]
+            ]
+          },
+          {
+            "artifacts": {
+              "input": {
+                "bytes": 41,
+                "path": "generated/m95_1137/inputs/EUCLID_READER_minimality8.core.txt",
+                "sha256": "b49f481a730e5b2ede04af50460d11910dc2f58c5fd6782bc181df52d85bc3fa"
+              },
+              "output": {
+                "bytes": 252,
+                "path": "generated/m95_1137/outputs/EUCLID_READER_minimality8.core.json",
+                "sha256": "365cca0c3cb71a9a30b70c1ad0e671532ba502243d1742e5f14d7533f1f435e7"
+              }
+            },
+            "deleted": 8,
+            "key": [
+              1,
+              14,
+              15
+            ],
+            "plaintext": [
+              [
+                23,
+                13,
+                12,
+                20,
+                14,
+                10,
+                23,
+                14,
+                0
+              ]
+            ]
+          }
+        ],
+        "scope": "All four mechanical values and6806affine names; unknown removed cells branch over all27source letters. No crib, language, copied-source or observed-history assumption.",
+        "size": 9,
+        "status": "DELETION_MINIMAL_INDEPENDENTLY_CHECKED",
+        "trials": [
+          {
+            "artifacts": {
+              "input": {
+                "bytes": 41,
+                "path": "generated/m95_1137/inputs/EUCLID_READER_delete8.core.txt",
+                "sha256": "b49f481a730e5b2ede04af50460d11910dc2f58c5fd6782bc181df52d85bc3fa"
+              },
+              "output": {
+                "bytes": 253,
+                "path": "generated/m95_1137/outputs/EUCLID_READER_delete8.core.json",
+                "sha256": "d12c74350b3b55d3bd075a33b961febe3cfdc99f4b8705111c0e8b9ccfbf41c7"
+              }
+            },
+            "deleted": 8,
+            "status": "SAT"
+          },
+          {
+            "artifacts": {
+              "input": {
+                "bytes": 41,
+                "path": "generated/m95_1137/inputs/EUCLID_READER_delete7.core.txt",
+                "sha256": "f451530dcc4deba194113e0f069846a043a5a7ded01c954d08465289d8b0a0a8"
+              },
+              "output": {
+                "bytes": 244,
+                "path": "generated/m95_1137/outputs/EUCLID_READER_delete7.core.json",
+                "sha256": "c4f629c8a5fd7c4553e941d1e5aff3e8ec9850485a17e86612a5fb794b032841"
+              }
+            },
+            "deleted": 7,
+            "status": "SAT"
+          },
+          {
+            "artifacts": {
+              "input": {
+                "bytes": 41,
+                "path": "generated/m95_1137/inputs/EUCLID_READER_delete6.core.txt",
+                "sha256": "30f82eb332bbc4c5b6e87772b951dfd11b19e6c892ecbac643b564fc0ff5ce30"
+              },
+              "output": {
+                "bytes": 246,
+                "path": "generated/m95_1137/outputs/EUCLID_READER_delete6.core.json",
+                "sha256": "a0deff5376f11a2ed9db606cd13c3010db4ec161fd6a7bfb3322db6a7c1d9288"
+              }
+            },
+            "deleted": 6,
+            "status": "SAT"
+          },
+          {
+            "artifacts": {
+              "input": {
+                "bytes": 41,
+                "path": "generated/m95_1137/inputs/EUCLID_READER_delete5.core.txt",
+                "sha256": "c67e53cc10ee3d0ba5566c52c1ac517c4a84c5d391084ec0516238d898371e80"
+              },
+              "output": {
+                "bytes": 242,
+                "path": "generated/m95_1137/outputs/EUCLID_READER_delete5.core.json",
+                "sha256": "bac7b7dbc89d02120d4847ac6af0da264cc2df7184731d53af7aab10099601d3"
+              }
+            },
+            "deleted": 5,
+            "status": "SAT"
+          },
+          {
+            "artifacts": {
+              "input": {
+                "bytes": 41,
+                "path": "generated/m95_1137/inputs/EUCLID_READER_delete4.core.txt",
+                "sha256": "6e9b05b8c70c632ab346549fb2d7042b6e52a2fa8b4aea31d73f654d474085aa"
+              },
+              "output": {
+                "bytes": 246,
+                "path": "generated/m95_1137/outputs/EUCLID_READER_delete4.core.json",
+                "sha256": "0fc8048a64b6a579e3ad234cb15bd95ee9a0439d32c7f6baab738b73bd8ede5c"
+              }
+            },
+            "deleted": 4,
+            "status": "SAT"
+          },
+          {
+            "artifacts": {
+              "input": {
+                "bytes": 41,
+                "path": "generated/m95_1137/inputs/EUCLID_READER_delete3.core.txt",
+                "sha256": "4b31e99a3b0b764f2a46f747def1834898552bbf776f2413db020c812ee411d7"
+              },
+              "output": {
+                "bytes": 246,
+                "path": "generated/m95_1137/outputs/EUCLID_READER_delete3.core.json",
+                "sha256": "9e2ef861d5fef1bcefa1e2d027a1157174aca6880d4f152f6f8438bcb3957763"
+              }
+            },
+            "deleted": 3,
+            "status": "SAT"
+          },
+          {
+            "artifacts": {
+              "input": {
+                "bytes": 41,
+                "path": "generated/m95_1137/inputs/EUCLID_READER_delete2.core.txt",
+                "sha256": "3c8cc09fd18dcfc1806b6eb3ba6c95c4d17428175ea87f86fed68c3e84a6c5d1"
+              },
+              "output": {
+                "bytes": 249,
+                "path": "generated/m95_1137/outputs/EUCLID_READER_delete2.core.json",
+                "sha256": "12dc3144736152094fbb674cc0b4bb4a159eca51f67b02bb917e1d8cc878cc86"
+              }
+            },
+            "deleted": 2,
+            "status": "SAT"
+          },
+          {
+            "artifacts": {
+              "input": {
+                "bytes": 42,
+                "path": "generated/m95_1137/inputs/EUCLID_READER_delete1.core.txt",
+                "sha256": "fcb4ddc3078ac3fb10d90d2e9719c18136ae8335149d237c5c1b0feb9db4766d"
+              },
+              "output": {
+                "bytes": 247,
+                "path": "generated/m95_1137/outputs/EUCLID_READER_delete1.core.json",
+                "sha256": "4dd664f9bb67b211a05fb822da9298f3776f4111ec21ffaf1567079eba530198"
+              }
+            },
+            "deleted": 1,
+            "status": "SAT"
+          },
+          {
+            "artifacts": {
+              "input": {
+                "bytes": 41,
+                "path": "generated/m95_1137/inputs/EUCLID_READER_delete0.core.txt",
+                "sha256": "e7f746fcbcb14f01b7f678639852e9a34c190f7ab87ac558bbc19f1c5cb45d65"
+              },
+              "output": {
+                "bytes": 247,
+                "path": "generated/m95_1137/outputs/EUCLID_READER_delete0.core.json",
+                "sha256": "cfa2980220db05ff182ff7c0ff3d40b3269503556cd80fb9ef4c0b589e578d5b"
+              }
+            },
+            "deleted": 0,
+            "status": "SAT"
+          }
+        ]
+      },
+      "model": "EUCLID_READER",
+      "nulls": [
+        {
+          "call": {
+            "cap": 60,
+            "keys": 0,
+            "label": "EYE_EUCLID_READER_null0",
+            "model": "EUCLID_READER",
+            "output": {
+              "bytes": 93,
+              "path": "generated/m95_1137/outputs/EYE_EUCLID_READER_null0.json",
+              "sha256": "d08c1a9f031419d3f133d237e8bf3cb012a3cfe3d6aaba363e202627031b7b56"
+            },
+            "seconds": 0.6636858329875395,
+            "status": "COMPLETE",
+            "tested": 27224
+          },
+          "case": 0,
+          "seed": 1137300000,
+          "status": "DEAD"
+        },
+        {
+          "call": {
+            "cap": 60,
+            "keys": 0,
+            "label": "EYE_EUCLID_READER_null1",
+            "model": "EUCLID_READER",
+            "output": {
+              "bytes": 93,
+              "path": "generated/m95_1137/outputs/EYE_EUCLID_READER_null1.json",
+              "sha256": "d08c1a9f031419d3f133d237e8bf3cb012a3cfe3d6aaba363e202627031b7b56"
+            },
+            "seconds": 0.6325837500044145,
+            "status": "COMPLETE",
+            "tested": 27224
+          },
+          "case": 1,
+          "seed": 1137300001,
+          "status": "DEAD"
+        },
+        {
+          "call": {
+            "cap": 60,
+            "keys": 0,
+            "label": "EYE_EUCLID_READER_null2",
+            "model": "EUCLID_READER",
+            "output": {
+              "bytes": 93,
+              "path": "generated/m95_1137/outputs/EYE_EUCLID_READER_null2.json",
+              "sha256": "d08c1a9f031419d3f133d237e8bf3cb012a3cfe3d6aaba363e202627031b7b56"
+            },
+            "seconds": 0.6248456669854932,
+            "status": "COMPLETE",
+            "tested": 27224
+          },
+          "case": 2,
+          "seed": 1137300002,
+          "status": "DEAD"
+        },
+        {
+          "call": {
+            "cap": 60,
+            "keys": 0,
+            "label": "EYE_EUCLID_READER_null3",
+            "model": "EUCLID_READER",
+            "output": {
+              "bytes": 93,
+              "path": "generated/m95_1137/outputs/EYE_EUCLID_READER_null3.json",
+              "sha256": "d08c1a9f031419d3f133d237e8bf3cb012a3cfe3d6aaba363e202627031b7b56"
+            },
+            "seconds": 0.6333694999921136,
+            "status": "COMPLETE",
+            "tested": 27224
+          },
+          "case": 3,
+          "seed": 1137300003,
+          "status": "DEAD"
+        }
+      ],
+      "readable_text_selected": false,
+      "status": "DEAD"
     }
   ],
   "selected_Eye_decodes": 0
