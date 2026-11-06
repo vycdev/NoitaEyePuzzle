@@ -1,5 +1,6 @@
 """Compact final receipts, owned-path report, manifest and lane1handoff."""
 from rc1140_common import *
+from rc1140_readable import readable
 NEXT='Build a reusable49-cell key-budget and conditional-random-horizon admission check for the next marathon.'
 def main():
  elapsed=clock('stage4_closeout_before');pins=read(R/'PINS1140.json');freeze=read(R/'FREEZE1140.json');checked=[]
@@ -104,7 +105,7 @@ The incomplete-prefix-chain correction, own-query caps/cache, wiring/allocation 
 
 NEXT: Build a reusable49-cell key-budget and conditional-random-horizon admission check for the next marathon.
 '''
- (ROOT/'notes/REDCOUNT_20261106.md').write_text(report)
+ (ROOT/'notes/REDCOUNT_20261106.md').write_text(readable(report))
  pending='''# Step1140 REDCOUNT — lane2handoff
 
 An independent full-chain rebuild agrees on507sampled exclusions/deaths, and all787newly admitted source-contract designs die in complete Eye censuses with no readable text. Counting and selection-conditioned random tails explain the short horizons without identifying a state-update mechanism separately from its small affine naming prior.
@@ -120,7 +121,7 @@ An independent full-chain rebuild agrees on507sampled exclusions/deaths, and all
 
 NEXT: Build a reusable49-cell key-budget and conditional-random-horizon admission check for the next marathon.
 '''
- (ROOT/'notes/pending/step1140_IDEAS_ROWS.md').write_text(pending)
+ (ROOT/'notes/pending/step1140_IDEAS_ROWS.md').write_text(readable(pending))
  write(R/'CLOSEOUT1140.json',dict(status='COMPLETE',start_utc=START.isoformat(),closeout_utc=dt.datetime.now(dt.timezone.utc).isoformat(),awake_seconds=elapsed,hard_limit_seconds=12600,COUNT='MIXED',red_team_groups=red['groups'],contract_inventory=admit['counts'],Eye=eye['counts'],nulls=eye['null_counts'],gate_runs=0,readable_Eye=False,ALERT=False,manifest=pin(R/'GENERATED_MANIFEST1140.json'),report=pin(ROOT/'notes/REDCOUNT_20261106.md'),pending=pin(ROOT/'notes/pending/step1140_IDEAS_ROWS.md'),helpers_finished=True,NEXT=NEXT))
  clock('stage4_complete',Eye_DEAD=787,original_imports=1,readable_Eye=False);checkpoint('stage4 final REDCOUNT report admission brief manifest preservation and lane1handoff')
 if __name__=='__main__':main()
