@@ -1,4 +1,4 @@
-The crib-free PORT10 opening tree is correct on reduced exhaustive controls but did not finish any full-size pilot tree; no Eye input was read and no readable Eye text appeared. Exact leaf refutation starts too late in the sampled tree, so a fresh owner gate was not run and141,920unsubmitted1089menu calls remain untouched.
+The crib-free PORT10 opening tree is correct on reduced exhaustive controls but did not finish any full-size pilot tree; no Eye input was read and no readable Eye text appeared. Exact leaf refutation starts too late in the sampled tree, so a fresh owner gate was not run and 141,920 unsubmitted 1089 menu calls remain untouched.
 
 |Date / Tier / step|Idea and test|Result and limits|
 |---|---|---|

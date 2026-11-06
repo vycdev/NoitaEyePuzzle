@@ -1,6 +1,19 @@
 """Close the bounded opening-tree puzzle study and pending lane handoff."""
 from ot1096_common import *
 
+def prose(lines):
+ # Keep artifact identifiers and paths exact while spacing ordinary prose.
+ out=[]
+ for line in lines:
+  line=line.replace('notes/pending/step1096_IDEAS_ROWS.md','`notes/pending/step1096_IDEAS_ROWS.md`').replace('every27child','all27children').replace('BANK2orH27','BANK2 or H27')
+  if not line.startswith('|'):
+   parts=re.split(r'(`[^`]*`)',line)
+   for i in range(0,len(parts),2):
+    parts[i]=re.sub(r'(?<=[a-z])(?=\d)|(?<=\d)(?=[a-z])',' ',parts[i]);parts[i]=re.sub(r';(?=\S)','; ',parts[i])
+   line=''.join(parts)
+  out.append(line)
+ return '\n'.join(out)
+
 def main():
  clock('stage5_close_before')
  pilot=read(R/'PILOT1096.json');red=read(R/'REDUCED_CONTROLS1096.json');rec=read(R/'RECOUNT1096.json');res=read(R/'RESERVATIONS1096.json');anatomy=[read(R/f'ANATOMY{i}_1096.json')for i in range(2)]
@@ -52,13 +65,13 @@ def main():
  f'Independent literal physical replay passes **{rec["counts"]["calls"]} journal calls, {rec["counts"]["witnesses"]} emitted witnesses and {rec["counts"]["reencrypted_characters"]:,} re-encrypted characters**, with every crib checked. Full-size EMPTY statuses are recounted from sealed outputs, not independently re-solved. Seed replay reproduces the two exposed joined-prose plants and both planted deck namings; PACKET_REPLAY1096 independently regenerates both strict nulls and parent input packets under task-owned paths. GENERATED_MANIFEST1096 commits the ignored bulk index/hash and exact commands.','',
  'Initial filename-only discovery was broader than the exact-allowlist convention; no protected fixture or running-job file content was opened or hashed. Subsequent scientific reads use the named inherited files and owned outputs. No scratch recursion, private fixture, historical Eye answer, game/save/Steam/login, external research post/contact, package installation, other-process intervention, system/power change or power/event-log access occurs. Shared ledger/map/README/AGENTS and the1094/1095scientific paths are untouched by this task. Lane1receives only notes/pending/step1096_IDEAS_ROWS.md.','',
  'NEXT: Build a parity-first exact opening feasibility engine on fresh synthetic PORT10 cases before another crib-free gate.','']
- (ROOT/'notes/OPENTREE_20261106.md').write_text('\n'.join(text))
+ (ROOT/'notes/OPENTREE_20261106.md').write_text(prose(text))
  pending=['The crib-free PORT10 opening tree is correct on reduced exhaustive controls but did not finish any full-size pilot tree; no Eye input was read and no readable Eye text appeared. Exact leaf refutation starts too late in the sampled tree, so a fresh owner gate was not run and141,920unsubmitted1089menu calls remain untouched.','',
  '|Date / Tier / step|Idea and test|Result and limits|','|---|---|---|',
  f'|2026-11-06 / Tier1 /1096-SPACE|Exhaust the nine nested opening positions under fixed PORT10, using exact prefix EMPTY pruning.|H=quotient={H:,}; equality/parity quotient refuted by complete7!/8! physical oracles; two supplied-key full positives and four faults pass after one fixture repair. [Report](../OPENTREE_20261106.md).|',
  f'|2026-11-06 / Tier1 /1096-TREE|Two exposed joined-prose parents and two strict1084nulls, frozen3s-prefix/300s-leaf exact opening tree.|508calls:458EMPTY/50capped/0legal leaves; all4trees partial,0/2true leaves reached. No supported70minute price; OPENTREE_WALL, fresh gate and Eye not run, Eye coverage0. Caps/unfinished tree UNKNOWN for PORT10 exclusion.|',
  '|2026-11-06 / Tier1 /1096-ANATOMY|Separately frozen supplied-true-prefix child probes, report-only.|Literal per-depth counts in ANATOMY0/1_1096; truth-conditioned diagnostics earn0no-crib gate credit. Actual menu continuation blocked by Stage4-only Eye-input rule;0new filtered calls,141920remain in original draft. No long-job submission.|','']
- handoff=ROOT/'notes/pending/step1096_IDEAS_ROWS.md';handoff.parent.mkdir(parents=True,exist_ok=True);handoff.write_text('\n'.join(pending))
+ handoff=ROOT/'notes/pending/step1096_IDEAS_ROWS.md';handoff.parent.mkdir(parents=True,exist_ok=True);handoff.write_text(prose(pending))
  clock('stage5_report_complete',awake_minutes=elapsed/60)
  checkpoint('close OPENTREE wall report audit and side-lane handoff',extra=['notes/OPENTREE_20261106.md','notes/pending/step1096_IDEAS_ROWS.md'])
 if __name__=='__main__':main()
