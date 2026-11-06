@@ -11,6 +11,8 @@ os.environ.update(TMPDIR=str(G/'tmp'),TMP=str(G/'tmp'),TEMP=str(G/'tmp'),XDG_CAC
 import ast,collections,copy,datetime as dt,hashlib,itertools,json,math,random,re,subprocess,time
 START=dt.datetime.fromisoformat('2026-11-06T15:46:25+00:00')
 L=[98,102,117,101,136,123,118,119,113]
+TABLE_SHA='5d1340fbcfc43f6406136809f4f3dd4edbe33a2b9d649a3ba95ffe1dfb55426a'
+V3_SHA='cc6867808a675554dfbcc516044727363b94fe4041ea63567a3fab7da863dd69'
 PACKET_SHA='92163ee334b3dc0d2becc9c2cf2c6b6261235b475ce31744ffa7c3132d64d94f'
 def read(p):return json.loads(Path(p).read_text())
 def write(p,x):
