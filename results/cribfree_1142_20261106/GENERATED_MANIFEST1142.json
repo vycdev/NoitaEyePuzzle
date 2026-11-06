@@ -1,5 +1,5 @@
 {
-  "bytes": 466824295,
+  "bytes": 466826165,
   "dependencies": "Python3.12,numpy,scipy,Appleclang++17; all numerical libraries one thread; no package installation.",
   "files": [
     {
@@ -13078,9 +13078,9 @@
       "sha256": "17ba7d704f3749cf8ca214c739cd005b2809d7e61f5e3745e06fb2a755cba1b0"
     },
     {
-      "bytes": 443,
+      "bytes": 2313,
       "path": "generated/cx1142/closeout.log",
-      "sha256": "a9ee8c030cc30776169c8a5c48f61aeeb618cc60b94e6cd8a902eef3a8246137"
+      "sha256": "979e1c71cdea3387d3dc25c36c52ce2b85c04839fd291f3eff4495343b1f688e"
     },
     {
       "bytes": 3677202,
@@ -13758,12 +13758,11 @@
       "sha256": "2fba198e6db436822146f02a14a106f0f11f45b57cae792272345d255bcf074c"
     }
   ],
-  "qualification": "Regeneration uses committed reservations, source pins and fixed menu files. Generation/solve commands write task-owned synthetic files; retain the pushed freezes/seals before rerunning. Eye consumer is intentionally excluded from automatic regeneration: this task permits one original import only. Manifest covers retained generated files including partial engineering prefixes and build outputs; no bulk or executable is committed.",
-  "replay_command": "/Users/vycdev/eyeloop/venv/bin/python -B scripts/cx1142_close.py replay",
-  "synthetic_regeneration": [
+  "historical_synthetic_generation_commands": [
     "/Users/vycdev/eyeloop/venv/bin/python -B scripts/cx1142_stage1.py",
     "/Users/vycdev/eyeloop/venv/bin/python -B scripts/cx1142_pilot.py generate power",
-    "/Users/vycdev/eyeloop/venv/bin/python -B scripts/cx1142_pilot.py solve power",
-    "/Users/vycdev/eyeloop/venv/bin/python -B scripts/cx1142_close.py replay"
-  ]
+    "/Users/vycdev/eyeloop/venv/bin/python -B scripts/cx1142_pilot.py solve power"
+  ],
+  "qualification": "Replay regenerates plants in memory and compares the preserved input/answer records; it does not rerun the frozen pilot or Eye census. Historical generation commands document the original construction and are for a separate reproduction checkout with preserved protocol receipts, not overwriting frozen evidence here. Public source URLs/hashes, exact inherited menu pins, model descriptors, seeds and budgets accompany the manifest. Eye consumer is intentionally excluded from automatic regeneration: this task permits one original import only. Manifest covers retained generated files including partial engineering prefixes and build outputs; no bulk or executable is committed.",
+  "replay_command": "/Users/vycdev/eyeloop/venv/bin/python -B scripts/cx1142_close.py replay"
 }
