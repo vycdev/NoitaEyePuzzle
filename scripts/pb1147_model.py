@@ -34,7 +34,7 @@ def literal(d,key,pt,n=83,A=27):
 
 def legal_key(d,rung,key,n=83,A=27,injective=True):
     B=key['bank'];K=key['dials']
-    return len(B)==A and len(K)==d['period'] and all(0<=v<n for v in B+K) and (not injective or len(set(B))==A) and (rung=='R2' or (set(B)==set(bank(d['bank_recipe'],n,A)) if rung=='R1' else B==list(bank(d['bank_recipe'],n,A))))
+    return len(B)==A and len(K)==d['period'] and all(0<=v<n for v in B+K) and (not injective or len(set(B))==A) and (rung=='R2' or ((set(B)==set(bank(d['bank_recipe'],n,A)) if injective else set(B)<=set(bank(d['bank_recipe'],n,A))) if rung=='R1' else B==list(bank(d['bank_recipe'],n,A))))
 
 def build(d,rung,ct,n=83,A=27,injective=True,fixed_key=None,fixed_pt=None,all_keys=False):
     from ortools.sat.python import cp_model as cp
@@ -86,6 +86,9 @@ def solve(d,rung,ct,n=83,A=27,seconds=30,injective=True,fixed_key=None,fixed_pt=
         o=solve_power(d,ct,n,A,seconds=seconds)
         if o['status']=='SAT':o['key']=dict(dials=o['key'],bank=list(bank(d['bank_recipe'],n,A)))
         return o
+    if rung in ['R0','R1'] and fixed_key is None:
+        from pb1147_r0 import opening_unsat
+        if opening_unsat(d,[r[:d.get('opening',49)] for r in ct],n,A):return dict(status='UNSAT',complete=True,seconds=time.monotonic()-tick,proof='Knownsite-setopeningintersectionempty;independentofletterorder.')
     from ortools.sat.python import cp_model as cp
     m,K,B,AA=build(d,rung,ct,n,A,injective,fixed_key,fixed_pt,all_keys);s=cp.CpSolver();s.parameters.num_search_workers=1;s.parameters.max_time_in_seconds=seconds;s.parameters.random_seed=1147;s.parameters.search_branching=cp.AUTOMATIC_SEARCH
     found={}
