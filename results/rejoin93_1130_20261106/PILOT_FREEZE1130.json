@@ -1,0 +1,55 @@
+{
+  "before_fresh_plants": true,
+  "cap_seconds": 600,
+  "domain": "All83!shared bijective initial namings and4mechanical settings; no source/copy/language constraints.",
+  "feasible_settings": {
+    "BITONIC_ROUTE": 4,
+    "CHIP_AVALANCHE": 4,
+    "EUCLID_SPLICE": 4,
+    "INTERVAL_BRAID": 4,
+    "MATCH_EJECT": 4,
+    "PALINDROMIC_DUPLEX": 4,
+    "READER_EXCHANGE": 4,
+    "RESERVE_REVERSE": 4,
+    "STABLE_EXTRACT": 4,
+    "TREE_ZIPPER": 4,
+    "TRIPLE_RACK": 4
+  },
+  "files": [
+    {
+      "bytes": 6152,
+      "path": "scripts/rj1130_free_sat.py",
+      "sha256": "d82f2487361d8fd96fb520149a724f4df94dc5e65e50d7f22ed4dc0c45c6e599"
+    },
+    {
+      "bytes": 1731,
+      "path": "scripts/rj1130_free_oracle.cpp",
+      "sha256": "dde23594e791e62aa24f5c7f5f81e2b3ba91ede6bdebea0be01849705c20d37d"
+    },
+    {
+      "bytes": 9097,
+      "path": "scripts/rj1130_stage4.py",
+      "sha256": "d698918d9266fcea04997dac5d4f2a0e061bb2318e6dff17a42393a95b06d960"
+    }
+  ],
+  "null_law": {
+    "bytes": 3219,
+    "path": "scripts/m86_1084_nulls.py",
+    "sha256": "cd3fa5cb7ce350dd3a94ab058f8c28f8cc2afa3a0b9f2bcea17dbc5edd78aa58"
+  },
+  "null_seeds": [
+    1130250500,
+    1130250501
+  ],
+  "per_setting_budget": "Equal quarters of600s including solver construction; one thread.",
+  "plant_seeds": [
+    1130200500,
+    1130200501
+  ],
+  "power_rule": "Both blind plants return true full naming among physically legal solutions. Capped calls without truth found fail power; invariant membership is not recovery. No input/seed/key redraw.",
+  "sealing": "Generate input and answers in distinct owned directories. Solver subprocess receives only ciphertext path and does not read answers. Seal entire solver output before evaluator loads answer for grading. Controller and author know model/generator; no process-ACL isolation claim.",
+  "selected": [
+    "STABLE_EXTRACT"
+  ],
+  "selection": "All11tie at4feasible settings. Select one (at most3permitted): STABLE_EXTRACT has only7distinct action tables, reducing decoder-theory work. One complete9packet arm at600s fits remaining stage budget; no outcome selection."
+}
