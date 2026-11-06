@@ -1,0 +1,660 @@
+{
+  "classification": {
+    "cross_body_common_prefix": 406,
+    "cross_body_tail_or_boundary": 2,
+    "within_body_common_prefix": 26,
+    "within_body_tail_or_boundary": 5
+  },
+  "motifs": [
+    {
+      "count": 313,
+      "relative_clocks": [
+        0,
+        11
+      ]
+    },
+    {
+      "count": 32,
+      "relative_clocks": [
+        0,
+        1
+      ]
+    },
+    {
+      "count": 27,
+      "relative_clocks": [
+        0,
+        8
+      ]
+    },
+    {
+      "count": 26,
+      "relative_clocks": [
+        0,
+        5
+      ]
+    },
+    {
+      "count": 1,
+      "relative_clocks": [
+        0,
+        81
+      ]
+    }
+  ],
+  "note": "Each stored occurrence is one unary fact. Certificates prove UNSAT and give a legal site for every one-fact deletion. No naming search or source-language assumption.",
+  "smallest": [
+    {
+      "core": {
+        "classification": "within_body_common_prefix",
+        "deletion_minimal": true,
+        "facts": [
+          {
+            "body": 4,
+            "constraint": "fixed_glyph_site_in_occupied_bank",
+            "glyph": 2,
+            "offset": 35,
+            "sites": [
+              2,
+              5,
+              8,
+              11,
+              14,
+              17,
+              20,
+              23,
+              26,
+              29,
+              32,
+              35,
+              39,
+              43,
+              46,
+              49,
+              52,
+              55,
+              58,
+              61,
+              64,
+              67,
+              70,
+              73,
+              76,
+              79,
+              82
+            ]
+          },
+          {
+            "body": 4,
+            "constraint": "fixed_glyph_site_in_occupied_bank",
+            "glyph": 2,
+            "offset": 40,
+            "sites": [
+              1,
+              4,
+              7,
+              10,
+              13,
+              16,
+              19,
+              22,
+              25,
+              28,
+              31,
+              34,
+              37,
+              40,
+              44,
+              48,
+              51,
+              54,
+              57,
+              60,
+              63,
+              66,
+              69,
+              72,
+              75,
+              78,
+              81
+            ]
+          }
+        ],
+        "glyph": 2,
+        "relative_clocks": [
+          0,
+          5
+        ],
+        "removal_witnesses": [
+          {
+            "removed": [
+              4,
+              35
+            ],
+            "sat_site": 1
+          },
+          {
+            "removed": [
+              4,
+              40
+            ],
+            "sat_site": 2
+          }
+        ],
+        "size": 2,
+        "unsat": true
+      },
+      "label": "FAMILY_eye_parent_BANK_00_01"
+    },
+    {
+      "core": {
+        "classification": "cross_body_common_prefix",
+        "deletion_minimal": true,
+        "facts": [
+          {
+            "body": 0,
+            "constraint": "fixed_glyph_site_in_occupied_bank",
+            "glyph": 1,
+            "offset": 23,
+            "sites": [
+              2,
+              5,
+              8,
+              11,
+              14,
+              17,
+              20,
+              23,
+              27,
+              30,
+              34,
+              37,
+              40,
+              43,
+              46,
+              49,
+              52,
+              55,
+              58,
+              61,
+              64,
+              67,
+              70,
+              73,
+              76,
+              79,
+              82
+            ]
+          },
+          {
+            "body": 7,
+            "constraint": "fixed_glyph_site_in_occupied_bank",
+            "glyph": 1,
+            "offset": 31,
+            "sites": [
+              1,
+              4,
+              7,
+              10,
+              13,
+              16,
+              19,
+              22,
+              25,
+              28,
+              31,
+              35,
+              38,
+              42,
+              45,
+              48,
+              51,
+              54,
+              57,
+              60,
+              63,
+              66,
+              69,
+              72,
+              75,
+              78,
+              81
+            ]
+          }
+        ],
+        "glyph": 1,
+        "relative_clocks": [
+          0,
+          8
+        ],
+        "removal_witnesses": [
+          {
+            "removed": [
+              0,
+              23
+            ],
+            "sat_site": 1
+          },
+          {
+            "removed": [
+              7,
+              31
+            ],
+            "sat_site": 2
+          }
+        ],
+        "size": 2,
+        "unsat": true
+      },
+      "label": "FAMILY_eye_parent_BANK_00_02"
+    },
+    {
+      "core": {
+        "classification": "cross_body_common_prefix",
+        "deletion_minimal": true,
+        "facts": [
+          {
+            "body": 0,
+            "constraint": "fixed_glyph_site_in_occupied_bank",
+            "glyph": 0,
+            "offset": 31,
+            "sites": [
+              1,
+              4,
+              7,
+              10,
+              13,
+              16,
+              19,
+              22,
+              25,
+              28,
+              31,
+              35,
+              38,
+              41,
+              45,
+              48,
+              51,
+              54,
+              57,
+              60,
+              63,
+              66,
+              69,
+              72,
+              75,
+              78,
+              81
+            ]
+          },
+          {
+            "body": 7,
+            "constraint": "fixed_glyph_site_in_occupied_bank",
+            "glyph": 0,
+            "offset": 42,
+            "sites": [
+              0,
+              3,
+              6,
+              9,
+              12,
+              15,
+              18,
+              21,
+              24,
+              27,
+              30,
+              33,
+              36,
+              39,
+              42,
+              46,
+              49,
+              52,
+              56,
+              59,
+              62,
+              65,
+              68,
+              71,
+              74,
+              77,
+              80
+            ]
+          }
+        ],
+        "glyph": 0,
+        "relative_clocks": [
+          0,
+          11
+        ],
+        "removal_witnesses": [
+          {
+            "removed": [
+              0,
+              31
+            ],
+            "sat_site": 0
+          },
+          {
+            "removed": [
+              7,
+              42
+            ],
+            "sat_site": 1
+          }
+        ],
+        "size": 2,
+        "unsat": true
+      },
+      "label": "FAMILY_eye_parent_BANK_00_03"
+    },
+    {
+      "core": {
+        "classification": "cross_body_common_prefix",
+        "deletion_minimal": true,
+        "facts": [
+          {
+            "body": 0,
+            "constraint": "fixed_glyph_site_in_occupied_bank",
+            "glyph": 0,
+            "offset": 31,
+            "sites": [
+              1,
+              4,
+              7,
+              10,
+              13,
+              16,
+              19,
+              22,
+              25,
+              28,
+              31,
+              35,
+              38,
+              41,
+              44,
+              48,
+              51,
+              54,
+              57,
+              60,
+              63,
+              66,
+              69,
+              72,
+              75,
+              78,
+              81
+            ]
+          },
+          {
+            "body": 7,
+            "constraint": "fixed_glyph_site_in_occupied_bank",
+            "glyph": 0,
+            "offset": 42,
+            "sites": [
+              0,
+              3,
+              6,
+              9,
+              12,
+              15,
+              18,
+              21,
+              24,
+              27,
+              30,
+              33,
+              36,
+              39,
+              42,
+              46,
+              49,
+              52,
+              55,
+              59,
+              62,
+              65,
+              68,
+              71,
+              74,
+              77,
+              80
+            ]
+          }
+        ],
+        "glyph": 0,
+        "relative_clocks": [
+          0,
+          11
+        ],
+        "removal_witnesses": [
+          {
+            "removed": [
+              0,
+              31
+            ],
+            "sat_site": 0
+          },
+          {
+            "removed": [
+              7,
+              42
+            ],
+            "sat_site": 1
+          }
+        ],
+        "size": 2,
+        "unsat": true
+      },
+      "label": "FAMILY_eye_parent_BANK_00_04"
+    },
+    {
+      "core": {
+        "classification": "cross_body_common_prefix",
+        "deletion_minimal": true,
+        "facts": [
+          {
+            "body": 0,
+            "constraint": "fixed_glyph_site_in_occupied_bank",
+            "glyph": 0,
+            "offset": 31,
+            "sites": [
+              1,
+              4,
+              7,
+              10,
+              13,
+              16,
+              19,
+              22,
+              25,
+              28,
+              31,
+              35,
+              38,
+              41,
+              44,
+              47,
+              51,
+              54,
+              57,
+              60,
+              63,
+              66,
+              69,
+              72,
+              75,
+              78,
+              81
+            ]
+          },
+          {
+            "body": 7,
+            "constraint": "fixed_glyph_site_in_occupied_bank",
+            "glyph": 0,
+            "offset": 42,
+            "sites": [
+              0,
+              3,
+              6,
+              9,
+              12,
+              15,
+              18,
+              21,
+              24,
+              27,
+              30,
+              33,
+              36,
+              39,
+              42,
+              46,
+              49,
+              52,
+              55,
+              58,
+              62,
+              65,
+              68,
+              71,
+              74,
+              77,
+              80
+            ]
+          }
+        ],
+        "glyph": 0,
+        "relative_clocks": [
+          0,
+          11
+        ],
+        "removal_witnesses": [
+          {
+            "removed": [
+              0,
+              31
+            ],
+            "sat_site": 0
+          },
+          {
+            "removed": [
+              7,
+              42
+            ],
+            "sat_site": 1
+          }
+        ],
+        "size": 2,
+        "unsat": true
+      },
+      "label": "FAMILY_eye_parent_BANK_00_05"
+    },
+    {
+      "core": {
+        "classification": "cross_body_common_prefix",
+        "deletion_minimal": true,
+        "facts": [
+          {
+            "body": 0,
+            "constraint": "fixed_glyph_site_in_occupied_bank",
+            "glyph": 0,
+            "offset": 31,
+            "sites": [
+              1,
+              4,
+              7,
+              10,
+              13,
+              16,
+              19,
+              22,
+              25,
+              28,
+              31,
+              35,
+              38,
+              41,
+              44,
+              47,
+              50,
+              54,
+              57,
+              60,
+              63,
+              66,
+              69,
+              72,
+              75,
+              78,
+              81
+            ]
+          },
+          {
+            "body": 7,
+            "constraint": "fixed_glyph_site_in_occupied_bank",
+            "glyph": 0,
+            "offset": 42,
+            "sites": [
+              0,
+              3,
+              6,
+              9,
+              12,
+              15,
+              18,
+              21,
+              24,
+              27,
+              30,
+              33,
+              36,
+              39,
+              42,
+              46,
+              49,
+              52,
+              55,
+              58,
+              61,
+              65,
+              68,
+              71,
+              74,
+              77,
+              80
+            ]
+          }
+        ],
+        "glyph": 0,
+        "relative_clocks": [
+          0,
+          11
+        ],
+        "removal_witnesses": [
+          {
+            "removed": [
+              0,
+              31
+            ],
+            "sat_site": 0
+          },
+          {
+            "removed": [
+              7,
+              42
+            ],
+            "sat_site": 1
+          }
+        ],
+        "size": 2,
+        "unsat": true
+      },
+      "label": "FAMILY_eye_parent_BANK_00_06"
+    }
+  ]
+}
