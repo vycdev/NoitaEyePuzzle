@@ -7,11 +7,11 @@ def prose(s):
  for i in range(0,len(parts),2):
   t=parts[i]
   t=re.sub(r'(?<=\d)(?=[A-Za-z])',' ',t)
-  words='all|All|only|Only|least|body|Body|rank|Rank|switch|step|Step|through|exact|of|for|from|with|under|stage|Stage|the|The|at|At|Every|every|first|key|keys|Key|gap|gaps|minimum|maximum|before|after|than|Chapter|November|lane|slot|case|cases|Case|mask|Marathon|recovered|passed|found|verified|reencrypted|enumerate|and|or|No'
+  words='all|All|only|Only|least|body|Body|rank|Rank|switch|step|Step|through|exact|of|for|from|with|under|stage|Stage|the|The|at|At|Every|every|first|key|keys|Key|gap|gaps|minimum|maximum|before|after|than|Chapter|November|lane|slot|case|cases|Case|mask|Marathon|recovered|passed|found|verified|reencrypted|enumerate|and|or|No|in|limit|injective|earn'
   t=re.sub(r'\b('+words+r')(?=\d)',r'\1 ',t)
   t=re.sub(r'\b(and|or|for|from|under|of|is|with|before|after|to|in|by|the)(?=[A-Z][A-Z0-9])',r'\1 ',t)
   t=re.sub(r',(?=[A-Za-z])',', ',t)
-  t=t.replace('READMEand','README and').replace('REEDanalogue','REED analogue').replace('FAMILY_FREEZE/INPUT_SEAL','FAMILY_FREEZE/INPUT_SEAL')
+  t=t.replace('newcoverage','new coverage').replace('=mask','= mask').replace('READMEand','README and').replace('REEDanalogue','REED analogue').replace('FAMILY_FREEZE/INPUT_SEAL','FAMILY_FREEZE/INPUT_SEAL')
   parts[i]=t
  return ''.join(parts)
 def main():
@@ -26,11 +26,15 @@ def main():
   assert read(R/f'{name}_EYE_ACCESS1098.json')['status']=='SEALED'
  assert sha(ROOT/'generated/fs1076/selector27.bin')==TABLE_SHA
  # Only own prose is spaced; historical ledger text and folded payload bytes stay exact.
- p=ROOT/'notes/MARATHON88_20261106.md';text=prose(p.read_text());text=text.replace('Marathon 88 — small-key public clocks, step 1098 lane 1','Marathon 88 — small keys and public clocks, step 1098, lane 1');p.write_text(text)
+ p=ROOT/'notes/MARATHON88_20261106.md';text=prose(p.read_text());text=text.replace('Marathon 88 — small-key public clocks, step 1098 lane 1','Marathon 88 — small keys and public clocks, step 1098, lane 1');
+ text=re.sub(r'UTC start \*\*.*?\*\*', 'UTC start **'+START.isoformat()+'**', text, count=1)
+ for name in read(R/'PROPOSALS1098.json')['kept']:
+  text=re.sub(r'(\|'+name+r'\|[^\n]*\|)Not selected by frozen five-survivor limit(\|)',r'\1FROZEN_SURVIVOR\2',text)
+ p.write_text(text)
  ledger=ROOT/'notes/IDEAS.md';raw=ledger.read_text()
  for marker in ['DAILY_STEP1098','STEP1098']:
   a=raw.index('<!-- BEGIN_'+marker+' -->');b=raw.index('<!-- END_'+marker+' -->',a)+len('<!-- END_'+marker+' -->');raw=raw[:a]+prose(raw[a:b])+raw[b:]
- raw=raw.replace('Daily summary — November 6,2026,step 1098','Daily summary — November 6, 2026, step 1098');ledger.write_text(raw)
+ raw=raw.replace('Daily summary — November 6,2026,step 1098','Daily summary — November 6, 2026, step 1098').replace('Daily summary — November 6,2026, step 1098','Daily summary — November 6, 2026, step 1098');ledger.write_text(raw)
  nxt='Gate all 256 independent one-bit body-chart schedules on fresh synthetic plants and strict nulls with the exact census and frozen English selector; permit one Eye sweep only after the new owner gate passes.'
  (ROOT/'README.md').write_text('# Noita Eye Messages\n\n**Step 1098: No readable Eye text appeared.**\n\nMarathon 88 tested twelve small-key proposals from four new craft perspectives. REED16, ROTOR4 and OFFSET4 each enumerate 16 keys and recovered every character in all four fresh puzzles. Their sole Eye sweeps found 48 empty members and no unresolved calls. All 192 Eye-parent-null member calls were empty.\n\nIndependent recount verified 912 complete calls and re-encrypted every saved witness. Empty results apply to these exact rules.\n\n[Report](notes/MARATHON88_20261106.md) · [Recount](results/marathon88_1098_20261106/RECOUNT1098.json) · [Ledger](notes/IDEAS.md) · [Research map](research-map.html)\n\nNEXT: '+nxt+'\n')
  # Final delivered handoffs only; no waiting for an undelivered payload.
