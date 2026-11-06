@@ -102,6 +102,9 @@ def main():
         if z.get('backend')=='native':native_count+=1;native_caps+=z['status']=='UNKNOWN'
         elif z.get('proof','').startswith('illegal fully supplied'):precheck+=1
     rows=bench['rows'];assert len(rows)==len({r['id'] for r in rows})
+    plans=rd(R/'BENCHMARK_PLAN1088.json')['rows']
+    if (R/'LATENT_AFFINE_PLAN1088.json').exists():plans+=rd(R/'LATENT_AFFINE_PLAN1088.json')['rows']
+    plan_by_id={r['id']:r for r in plans}
     historical=rd(R/'HISTORICAL_CUBES1088.json');pincheck(historical['collector'])
     old={r['id']:r for r in rd(ROOT/historical['collector']['path'])['rows']}
     indexed={r['id']:r for r in rows};certificate_count=0;recovered=[]
@@ -109,7 +112,8 @@ def main():
         assert row['call']==byname[row['id']]
         seal=row['call'];p=rd(ROOT/seal['input']['path']);z=rd(ROOT/seal['output']['path'])
         if z['status']=='SAT':
-            truth=rd(ROOT/next(x['answer'] for x in rd(R/'BENCHMARK_PLAN1088.json')['rows'] if x['id']==row['id'])) if row['rung'] not in ('P2','P0') else rd(ROOT/f'results/joint_long_964_20261103/generated/answers/plant{row["arm"][-1]}.json')
+            ap=plan_by_id[row['id']]['answer'] if row['id'] in plan_by_id else f'results/joint_long_964_20261103/generated/answers/plant{row["arm"][-1]}.json'
+            truth=rd(ROOT/ap)
             correct=sum(a==b for a,b in zip(sum(truth['source']['pt'],[]),sum(z['plaintext'],[])))
             assert correct==row['certificate']['correct']
             assert (z['plaintext']==truth['source']['pt'])==row['certificate']['exact_plaintext']
@@ -129,7 +133,8 @@ def main():
                        ('KL',[r for r in rows if r['arm'].startswith('KL_plant')]),
                        ('NULL_L',[r for r in rows if r['arm']=='NULL_L']),
                        ('K_FRESH',[r for r in rows if r['rung']=='K_FRESH']),
-                       ('P2',[r for r in rows if r['rung']=='P2']),('P0',[r for r in rows if r['rung']=='P0'])]:
+                       ('P2',[r for r in rows if r['rung']=='P2']),('P0',[r for r in rows if r['rung']=='P0']),
+                       ('P2_KL',[r for r in rows if r['rung']=='P2_KL']),('P0_KL',[r for r in rows if r['rung']=='P0_KL'])]:
         oldrows=[r for r in subset if r['historical_status']=='UNKNOWN']
         closed=[r for r in oldrows if r['status'] in ('RECOVERED','SAT_ALTERNATE','UNSAT')]
         groups[tag]=dict(calls=len(subset),statuses=dict(collections.Counter(r['status'] for r in subset)),

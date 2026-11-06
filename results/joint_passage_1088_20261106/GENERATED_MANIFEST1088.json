@@ -1,0 +1,37 @@
+{
+  "bytes": 6699111,
+  "dependencies": "Python3.12 stdlib, z3, ortools, Apple clang++C++17; no package installation.",
+  "files": 656,
+  "full_manifest": {
+    "bytes": 132233,
+    "path": "generated/jp1088/GENERATED_MANIFEST_FULL1088.json",
+    "sha256": "3eb520f002b232f2673885547e28e4ab677309182d1e6806e2ad0feb9dca41bc"
+  },
+  "preservation": "Read-only historical/foreign inputs. All newbulk/tmp/cachewrites repository-local. No liveM69orEyeinput access. Completed formal calls are never overwritten/repeated.",
+  "reproduction": [
+    "Compile only if the ignored binary is absent: clang++ -O2 -std=c++17 scripts/jp1088_solver.cpp -o generated/jp1088/solver",
+    "/Users/vycdev/eyeloop/venv/bin/python -B scripts/jp1088_replay.py --output generated/jp1088/new_seed_replay",
+    "/Users/vycdev/eyeloop/venv/bin/python -B scripts/jp1088_recount.py"
+  ],
+  "seeds": {
+    "historical": [
+      964101000,
+      964101001,
+      964171000
+    ],
+    "historical_naming": [
+      964111000,
+      964111001,
+      964181000
+    ],
+    "key": 1088201000,
+    "matching": 1088001000,
+    "naming": 1088111000,
+    "reduced_classes": 1088002000,
+    "small_latent": 1088003000,
+    "solver": 1088123345,
+    "source": 1088101000
+  },
+  "single_cube_example": "/Users/vycdev/eyeloop/venv/bin/python -B scripts/jp1088_run.py generated/jp1088/new_seed_replay/benchmark_inputs/K_01_KL_plant0_36.json generated/jp1088/new_seed_replay/new_KL0_output.json --cap 240",
+  "status": "SEALED"
+}

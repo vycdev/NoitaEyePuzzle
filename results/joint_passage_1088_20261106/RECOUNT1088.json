@@ -1,0 +1,190 @@
+{
+  "benchmark_calls": 21,
+  "benchmark_certificates": 1,
+  "collector": {
+    "fixtures": 11,
+    "key_chunk_recovery": true,
+    "nonterminal_refusal": true,
+    "partial_remainder_per_machine": [
+      [
+        12,
+        32
+      ],
+      [
+        44,
+        64
+      ]
+    ],
+    "total_partial_remainder": 120
+  },
+  "controlled_calls": 31,
+  "controlled_statuses": {
+    "benchmark:SAT": 1,
+    "benchmark:UNKNOWN": 14,
+    "benchmark:UNSAT": 6,
+    "control:SAT": 4,
+    "control:UNSAT": 6
+  },
+  "direct_latent_controls": 2,
+  "exact_matching_support_cases": 48,
+  "fresh": {
+    "book": 58001,
+    "context3_projection": true,
+    "false_candidate_soft_only": true,
+    "key_seed": 1088201000,
+    "physical_reencryption": true,
+    "public_windows": true,
+    "seed": 1088101000
+  },
+  "frozen_source_pins_preserved": true,
+  "generation_packet_characters": 4108,
+  "groups": {
+    "K": {
+      "calls": 5,
+      "formerly_UNKNOWN": 4,
+      "formerly_UNKNOWN_closed": 3,
+      "formerly_UNKNOWN_seconds": 251.61604437502683,
+      "historical_seconds": 4801.514025540982,
+      "max_seconds": 240.48303899998427,
+      "min_seconds": 2.235480875009671,
+      "statuses": {
+        "UNKNOWN": 2,
+        "UNSAT": 3
+      },
+      "wall_seconds": 492.0990833750111
+    },
+    "KL": {
+      "calls": 5,
+      "formerly_UNKNOWN": 4,
+      "formerly_UNKNOWN_closed": 4,
+      "formerly_UNKNOWN_seconds": 50.32617287398898,
+      "historical_seconds": 4802.136175166979,
+      "max_seconds": 239.65724216698436,
+      "min_seconds": 2.0444782499980647,
+      "statuses": {
+        "RECOVERED": 1,
+        "UNKNOWN": 1,
+        "UNSAT": 3
+      },
+      "wall_seconds": 289.98341504097334
+    },
+    "K_FRESH": {
+      "calls": 1,
+      "formerly_UNKNOWN": 0,
+      "formerly_UNKNOWN_closed": 0,
+      "formerly_UNKNOWN_seconds": 0,
+      "historical_seconds": 0,
+      "max_seconds": 239.33836962498026,
+      "min_seconds": 239.33836962498026,
+      "statuses": {
+        "UNKNOWN": 1
+      },
+      "wall_seconds": 239.33836962498026
+    },
+    "NULL_L": {
+      "calls": 2,
+      "formerly_UNKNOWN": 2,
+      "formerly_UNKNOWN_closed": 0,
+      "formerly_UNKNOWN_seconds": 480.31141858303454,
+      "historical_seconds": 2400.4716139170014,
+      "max_seconds": 240.16485816601198,
+      "min_seconds": 240.14656041702256,
+      "statuses": {
+        "UNKNOWN": 2
+      },
+      "wall_seconds": 480.31141858303454
+    },
+    "P0": {
+      "calls": 2,
+      "formerly_UNKNOWN": 0,
+      "formerly_UNKNOWN_closed": 0,
+      "formerly_UNKNOWN_seconds": 0,
+      "historical_seconds": 0,
+      "max_seconds": 240.334575166984,
+      "min_seconds": 240.19559220797964,
+      "statuses": {
+        "UNKNOWN": 2
+      },
+      "wall_seconds": 480.53016737496364
+    },
+    "P0_KL": {
+      "calls": 2,
+      "formerly_UNKNOWN": 0,
+      "formerly_UNKNOWN_closed": 0,
+      "formerly_UNKNOWN_seconds": 0,
+      "historical_seconds": 0,
+      "max_seconds": 1200.412212583993,
+      "min_seconds": 1200.1798774579947,
+      "statuses": {
+        "UNKNOWN": 2
+      },
+      "wall_seconds": 2400.592090041988
+    },
+    "P2": {
+      "calls": 2,
+      "formerly_UNKNOWN": 0,
+      "formerly_UNKNOWN_closed": 0,
+      "formerly_UNKNOWN_seconds": 0,
+      "historical_seconds": 0,
+      "max_seconds": 240.2836476660159,
+      "min_seconds": 240.1666219170147,
+      "statuses": {
+        "UNKNOWN": 2
+      },
+      "wall_seconds": 480.4502695830306
+    },
+    "P2_KL": {
+      "calls": 2,
+      "formerly_UNKNOWN": 0,
+      "formerly_UNKNOWN_closed": 0,
+      "formerly_UNKNOWN_seconds": 0,
+      "historical_seconds": 0,
+      "max_seconds": 1200.2910312919994,
+      "min_seconds": 1200.2683333749883,
+      "statuses": {
+        "UNKNOWN": 2
+      },
+      "wall_seconds": 2400.5593646669877
+    }
+  },
+  "historical_packets": [
+    {
+      "book": 30160,
+      "characters": 1027,
+      "id": "plant0",
+      "key_seed": true,
+      "physical": true,
+      "seed": 964101000
+    },
+    {
+      "book": 30162,
+      "characters": 1027,
+      "id": "plant1",
+      "key_seed": true,
+      "physical": true,
+      "seed": 964101001
+    },
+    {
+      "book": 209,
+      "characters": 1027,
+      "id": "null",
+      "key_seed": true,
+      "physical": true,
+      "seed": 964171000
+    }
+  ],
+  "independent_SAT_characters": 5135,
+  "independent_SAT_witnesses": 5,
+  "limits": "UNSAT counts independently recount solver outcomes, not external proof traces. SAT certificates are independently physically replayed. UNKNOWN is never a model refutation. No Eye data or live M69 tree opened.",
+  "native_calls": 18,
+  "native_caps": 3,
+  "old_partition_preserved": true,
+  "oracle_CP_solve_calls": 14,
+  "oracle_class_enumerations": 8,
+  "passed": true,
+  "precheck_rejections": 2,
+  "recovered_benchmark_ids": [
+    "K_01_KL_plant0_36"
+  ],
+  "reduced_legal_keys_enumerated": 43200
+}
