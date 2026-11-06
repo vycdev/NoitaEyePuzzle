@@ -7,12 +7,12 @@ def controls():
  for fi,fam in enumerate(FAMILIES):
   reduced=[];full=[];faults=[];rng=random.Random(1102020000+fi)
   for k in range(10):
-   m=member(fam,0,k%8,7,2);pt=[[rng.randrange(2) for _ in range(12+b)] for b in range(3)];sig=list(range(7));rng.shuffle(sig)
+   rn=7+k//4;m=member(fam,0,k%4,rn,2);pt=[[rng.randrange(2) for _ in range(12+b)] for b in range(3)];sig=list(range(rn));rng.shuffle(sig)
    T=physical(m,pt);assert table(m,list(map(len,pt)))==[tuple(map(tuple,b)) for b in T]
    ct=[[sig[T[b][t][a]] for t,a in enumerate(row)] for b,row in enumerate(pt)];assert encode(m,pt,sig)==ct
    expected,keys=brute(m,ct);o=census(m,ct,5,65536);assert o['status']=='COMPLETE';actual={tuple(map(tuple,w['text'])) for w in o['witnesses']};assert expected==actual
    for w in o['witnesses']:replay_witness(m,ct,w,T)
-   reduced.append(dict(case=k,key=m['key'],n=7,A=2,all_namings=5040,classes=len(actual),legal_keys=keys,exact=True))
+   reduced.append(dict(case=k,key=m['key'],n=rn,A=2,all_namings=math.factorial(rn),classes=len(actual),legal_keys=keys,exact=True))
   for k in range(2):
    m=member(fam,k,rng.randrange(512 if fi==0 else 256));pt=[[rng.randrange(27) for _ in range(n)] for n in L];sig=list(range(83));rng.shuffle(sig)
    T=physical(m,pt);assert table(m)==[tuple(map(tuple,b)) for b in T];ct=[[sig[T[b][t][a]] for t,a in enumerate(row)] for b,row in enumerate(pt)];assert encode(m,pt,sig)==ct and inverse(m,ct,sig)==pt
