@@ -6,6 +6,7 @@
 #include <fstream>
 #include <iostream>
 #include <map>
+#include <memory>
 #include <numeric>
 #include <vector>
 using namespace std;
@@ -47,5 +48,5 @@ extern "C" int m90_check(const int*flat,const int*lens,int bodies,int n,int A,co
 extern "C" void* mc_create(int n,int A,const int*bank,const int*actions,int T,int W){Model m;m.n=n;m.A=A;m.B.assign(bank,bank+A);m.U[0].assign(actions,actions+n);m.U[1].assign(actions+n,actions+2*n);return new Multi(m,T,W);}
 extern "C" void mc_destroy(void*p){delete (Multi*)p;}
 extern "C" int mc_check(void*p,const int*flat,const int*lens,int bodies,int order,long long*out){auto&mc=*(Multi*)p;vector<vector<int>>packet;int off=0;for(int b=0;b<bodies;b++){packet.emplace_back(flat+off,flat+off+lens[b]);off+=lens[b];}long long count=0;auto r=check(mc.m,packet,2,&mc,order,&count);long long vals[]={r.tier,r.g,r.b,r.t,r.rounds,r.sum,count};copy(vals,vals+7,out);return r.tier;}
-extern "C" int mc_info(void*p,int*buf){auto&mc=*(Multi*)p;int i=0;for(auto&c:mc.chains){buf[i++]=c.k;buf[i++]=c.d1;buf[i++]=c.d2;buf[i++]=c.saturation;buf[i++]=c.at.size();}return mc.chains.size();}
+extern "C" int mc_info(void*p,int*buf){auto&mc=*(Multi*)p;int i=0;for(auto&c:mc.chains){buf[i++]=c.k;buf[i++]=c.d1;buf[i++]=c.d2;buf[i++]=c.saturation;buf[i++]=c.at->size();}return mc.chains.size();}
 extern "C" int mc_has(void*p,int k,int d1,int d2,int t,int x,int y,int z){auto&mc=*(Multi*)p;for(auto&c:mc.chains)if(c.k==k&&c.d1==d1&&c.d2==d2)return mc.get(c,t).has(x,y,z);return -1;}

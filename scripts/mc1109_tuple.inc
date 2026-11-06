@@ -12,29 +12,31 @@ struct Relation {
  Bits b=rows[k==2?x:x*n+y];int xx=m.U[p][x],yy=m.U[p][y];while(b){int z=first(b);b&=b-1;if(k==2)q.add(xx,m.U[p][z]);else q.add(xx,yy,m.U[p][z]);}}
  q.flags();return q;}
 };
-struct Chain{int d1,d2,k,saturation=-1;vector<Relation>at;};
+struct Chain{int d1,d2,k,saturation=-1;shared_ptr<vector<Relation>>at;};
 struct Multi{
- Model m;int T,W;vector<Chain>chains;vector<vector<Bits>>unary;
+ Model m;int T,W;vector<Chain>chains;vector<vector<Bits>>unary;map<vector<Bits>,Chain>pairMemo,tripleMemo;
  Multi(const Model&mm,int tt,int ww):m(mm),T(tt),W(ww){
  vector<Bits>path(m.n);for(int s=0;s<m.n;s++)path[s]=Bits(1)<<s;
  for(int t=0;t<T;t++){unary.push_back(path);vector<Bits>q(m.n);for(int s=0;s<m.n;s++)q[s]=path[m.U[0][s]]|path[m.U[1][s]];path=q;}
  for(int d=1;d<T;d++){
- Relation r(m.n,2);Bits suffix=0;for(int s:m.B)suffix|=unary[d-1][s];for(int a=0;a<m.A;a++){Bits b=suffix;while(b){int x=first(b);b&=b-1;r.add(m.B[a],m.U[a%2][x]);}}r.flags();add_chain(d,0,2,r);
+ Relation r(m.n,2);Bits suffix=0;for(int s:m.B)suffix|=unary[d-1][s];for(int a=0;a<m.A;a++){Bits b=suffix;while(b){int x=first(b);b&=b-1;r.add(m.B[a],m.U[a%2][x]);}}r.flags();auto it=pairMemo.find(r.rows);if(it!=pairMemo.end()){Chain c=it->second;c.d1=d;chains.push_back(c);}else{add_chain(d,0,2,r);pairMemo[r.rows]=chains.back();}
  }
  for(int span=2;span<W;span++)for(int d1=1;d1<span;d1++){
- Relation r(m.n,3);
  // The suffix pair has d1-1 common actions before its first observation.
  // Action zero is tied to the rank of the first observed card.
  const Relation&suffix=get(chains[span-d1-1],d1-1);
+ auto cached=tripleMemo.find(suffix.rows);if(cached!=tripleMemo.end()){Chain c=cached->second;c.d1=d1;c.d2=span;chains.push_back(c);continue;}
+ Relation r(m.n,3);
  for(int a=0;a<m.A;a++)for(int x=0;x<m.n;x++){
  Bits ys=suffix.rows[x];while(ys){int y=first(ys);ys&=ys-1;r.add(m.B[a],m.U[a%2][x],m.U[a%2][y]);}
  }
- r.flags();add_chain(d1,span,3,r);
+ r.flags();add_chain(d1,span,3,r);tripleMemo[suffix.rows]=chains.back();
  }
  }
- void add_chain(int d1,int d2,int k,Relation r){Chain c{d1,d2,k};int limit=T-(k==2?d1:d2);
- for(int s=0;s<limit;s++){c.at.push_back(r);if(r.saturated()){c.saturation=s;break;}if(s+1<limit)r=r.advance(m);}chains.push_back(std::move(c));}
- const Relation&get(const Chain&c,int t)const{return c.at[min(t,(int)c.at.size()-1)];}
+ void add_chain(int d1,int d2,int k,Relation r){Chain c{d1,d2,k,-1,make_shared<vector<Relation>>()};
+ for(int s=0;s<T;s++){c.at->push_back(r);if(r.saturated()){c.saturation=s;break;}if(s+1<T)r=r.advance(m);}chains.push_back(std::move(c));}
+ const Relation&get(const Chain&c,int t)const{return (*c.at)[min(t,(int)c.at->size()-1)];}
+
 };
 static bool tuple_propagate(const Multi&mc,const vector<vector<int>>&packet,vector<Bits>&names,int order,bool&changed,Result&res,long long&calls){
  for(auto&c:mc.chains){if(c.k>order)continue;int span=c.k==2?c.d1:c.d2;
