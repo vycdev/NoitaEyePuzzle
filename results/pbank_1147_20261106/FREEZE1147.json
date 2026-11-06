@@ -12,9 +12,9 @@
   ],
   "R0_null_legality_call_cap_seconds": 20,
   "R0_parent_death_call_cap_seconds": 180,
-  "R0_parent_death_total_cap_seconds": 750,
+  "R0_parent_death_total_cap_seconds": 1500,
   "R0_route": "Exactflattenedfirstdeathwithfiniteknownbankfrontiersearch. NoR0namingfit. Existing1143gatesreproducedexactly;thisstageuseshorizonarmonly.",
-  "R0_search": "Full1027first,thenmidpointofprovedSAT/UNSATbracket. Acappedprefixisblockedwithnoendpointupdateandgoestopricedrequest;closestuntestedprefixisqueriednext(preferhigheronties),withinunchanged750secondparentbudget. ExactdeathstillrequiresactualSAT(d-1)andUNSAT(d). Noassumptionfromthecappedcall.",
+  "R0_search": "Full1027first,thenmidpointofprovedSAT/UNSATbracket. Acappedprefixisblockedwithnoendpointupdateandgoestopricedrequest;closestuntestedprefixisqueriednext(preferhigheronties),within1500secondperhostbudget,twoindependenthostworkers. ExactdeathstillrequiresactualSAT(d-1)andUNSAT(d). Noassumptionfromthecappedcall.",
   "bank_model": {
     "bytes": 9059,
     "path": "results/pbank_1147_20261106/BANKMODEL1147.json",
@@ -33,7 +33,7 @@
   },
   "legality": "ExactCP-SATforunknownbanks;nativefiniteenumerationforR0. EverySAToutputindependentlyliteralre-encryptedandlegalbankchecked. ExactdeathrequiressettledSAT(d-1)andUNSAT(d),withSATendpointwitnesssealed. Noassumptionsfromomittedobservations.",
   "no_tuning_after_import": true,
-  "ordering": "Unknownpoweredroutes,R2gatedfirst;thenR0parentsandR0parentnulls. Shared1800secondstagedeadlinecapsanyremainingcalls;capstoREQUEST_DRAFTwithnocredit.",
+  "ordering": "Unknownpoweredroutes,R2gatedfirst;then2parallelR0parentworkersandserialR0parentnulls. Shared1800secondstagedeadlinecapsanyremainingcalls;capstoREQUEST_DRAFTwithnocredit.",
   "original_Eye_imports": 0,
   "owner_rule_sha256": "3057ecfdfd2ef54a85611f1ff2595ef0d7c22d7540e40ec2be8d1c5d196d7984",
   "pins": [
@@ -58,9 +58,14 @@
       "sha256": "18efea8a8ed020cd999d8064c42d9c253f50b8f61c9e246cee1fb052c609ed13"
     },
     {
-      "bytes": 12808,
+      "bytes": 2627,
+      "path": "scripts/pb1147_eye_worker.py",
+      "sha256": "664d31cf4cd91862397f9ef9234ab839f9d9b69c10f3c07d802f93f09c9461a7"
+    },
+    {
+      "bytes": 12716,
       "path": "scripts/pb1147_eye.py",
-      "sha256": "ef6e1929cfd4b43725c2f89257c7f167bdabc7cb6d8281ed6abeecc3163ae21a"
+      "sha256": "be62b7cd356ef65ffc7ff54f54d59c0a6d79542ae1ff327ac33a4b5533b44520"
     },
     {
       "bytes": 530,

@@ -16,7 +16,7 @@ def freeze():
         c=next(r for r in counts if r['host']==d['id'] and r['rung']=='R0');detail=read(ROOT/c['detail']['path']);report=next(r for r in detail['rows'] if r['label']==d['id']+'_R0');measured=report['measured'];exacts=[v['first_death'] for v in measured if v['first_death'] is not None];finite_upper=all(v['upper_UNSAT'] is not None for v in measured)
         envelope=[min(v['lower_SAT']+1 for v in measured),max(v['upper_UNSAT'] for v in measured)] if finite_upper else None
         bands.append(dict(host=d['id'],trials=64,exact_count=len(exacts),settled_minmax=[min(exacts),max(exacts)] if exacts else None,settled_band95=report['random_unconditioned']['band95'],status_counts=report['status_counts'],certified_censor_envelope=envelope,all_random_deaths_bounded=finite_upper,seed_base=report['horizons'][0]['seed']))
-    write(R/'FREEZE1147.json',dict(status='FROZEN_BEFORE_SINGLE_EYE_IMPORT',routes=routes,R0_hosts=[d['id'] for d in DESIGNS],R0_route='Exactflattenedfirstdeathwithfiniteknownbankfrontiersearch. NoR0namingfit. Existing1143gatesreproducedexactly;thisstageuseshorizonarmonly.',random_bands=bands,random_rates=counts,random_comparison_rule='ProspectiveEyecomparison:reportsettledmin/maxand95percentilesplusallWALLintervals. EYE_SPECIFIConlyifEyeexactfirstdeathliesstrictlyoutsidethecertifiedenvelopecoveringALL64truefirstdeaths;all64musthavefiniteupperUNSAT. OtherwiseNO_EYE_SPECIFIC_CLAIM. Thisexplicitcensor-awareamendmentreplacestheBANKMODELall64exactcondition;madeafterrandomcalibrationandbeforeanyEyeimport. ItneverturnsaWALLintoapointdeathorpvalue.',source='data/derived/messages.jsonexactlyonce;dropfirstopenerfromeast1,west1,east2,west2,east3,west3,east4,west4,east5;933fixedframing',raw_sha256='b91075cf058a619c1278b83fce58ecc104e37f1cc1649cf203ef0e2f767c7a08',framed_sha256=PACKET_SHA,Eye_null_seeds=list(range(1147300000,1147300004)),Eye_null_law='Unchangedstrict1084kernelwithouttruthconditioning;detectedspans/borders,first49E1/W1,forks,histograms,nodoubleslocked;>=30changedcells/globalpatternchanged. Correlatedparentcontrols,nopvalueorindependentFPR.',stage_seconds=1800,unknown_solver_seconds=60,unknown_call_cap_seconds=75,R0_parent_death_call_cap_seconds=180,R0_parent_death_total_cap_seconds=750,R0_null_legality_call_cap_seconds=20,R0_search='Full1027first,thenmidpointofprovedSAT/UNSATbracket. Acappedprefixisblockedwithnoendpointupdateandgoestopricedrequest;closestuntestedprefixisqueriednext(preferhigheronties),withinunchanged750secondparentbudget. ExactdeathstillrequiresactualSAT(d-1)andUNSAT(d). Noassumptionfromthecappedcall.',ordering='Unknownpoweredroutes,R2gatedfirst;thenR0parentsandR0parentnulls. Shared1800secondstagedeadlinecapsanyremainingcalls;capstoREQUEST_DRAFTwithnocredit.',legality='ExactCP-SATforunknownbanks;nativefiniteenumerationforR0. EverySAToutputindependentlyliteralre-encryptedandlegalbankchecked. ExactdeathrequiressettledSAT(d-1)andUNSAT(d),withSATendpointwitnesssealed. Noassumptionsfromomittedobservations.',readability='ForanyfulllegalEyepacketreturnfullkeyandreportA27v3only. NoLMselection,tuningorscoringpartialprefixwitnesses. ReadablelanguageisTier2alert.',no_tuning_after_import=True,owner_rule_sha256=read(R/'PINS1147.json')['owner_rule_sha256'],pins=[pin(ROOT/'scripts'/n) for n in ['pb1147_model.py','pb1147_r0.py','pb1147_native.py','pb1147_r0_native.cpp','pb1147_eye.py','pb1147_consumer.py','pb1147_campaign.py','pb1147_nulls.py','pb1147_detector.cpp','pb1147_readability.py']],power=pin(R/'POWER1147.json'),gates=pin(R/'OWNER_GATE1147.json'),bank_model=pin(R/'BANKMODEL1147.json'),count=pin(R/'COUNT1147.json'),original_Eye_imports=0))
+    write(R/'FREEZE1147.json',dict(status='FROZEN_BEFORE_SINGLE_EYE_IMPORT',routes=routes,R0_hosts=[d['id'] for d in DESIGNS],R0_route='Exactflattenedfirstdeathwithfiniteknownbankfrontiersearch. NoR0namingfit. Existing1143gatesreproducedexactly;thisstageuseshorizonarmonly.',random_bands=bands,random_rates=counts,random_comparison_rule='ProspectiveEyecomparison:reportsettledmin/maxand95percentilesplusallWALLintervals. EYE_SPECIFIConlyifEyeexactfirstdeathliesstrictlyoutsidethecertifiedenvelopecoveringALL64truefirstdeaths;all64musthavefiniteupperUNSAT. OtherwiseNO_EYE_SPECIFIC_CLAIM. Thisexplicitcensor-awareamendmentreplacestheBANKMODELall64exactcondition;madeafterrandomcalibrationandbeforeanyEyeimport. ItneverturnsaWALLintoapointdeathorpvalue.',source='data/derived/messages.jsonexactlyonce;dropfirstopenerfromeast1,west1,east2,west2,east3,west3,east4,west4,east5;933fixedframing',raw_sha256='b91075cf058a619c1278b83fce58ecc104e37f1cc1649cf203ef0e2f767c7a08',framed_sha256=PACKET_SHA,Eye_null_seeds=list(range(1147300000,1147300004)),Eye_null_law='Unchangedstrict1084kernelwithouttruthconditioning;detectedspans/borders,first49E1/W1,forks,histograms,nodoubleslocked;>=30changedcells/globalpatternchanged. Correlatedparentcontrols,nopvalueorindependentFPR.',stage_seconds=1800,unknown_solver_seconds=60,unknown_call_cap_seconds=75,R0_parent_death_call_cap_seconds=180,R0_parent_death_total_cap_seconds=1500,R0_null_legality_call_cap_seconds=20,R0_search='Full1027first,thenmidpointofprovedSAT/UNSATbracket. Acappedprefixisblockedwithnoendpointupdateandgoestopricedrequest;closestuntestedprefixisqueriednext(preferhigheronties),within1500secondperhostbudget,twoindependenthostworkers. ExactdeathstillrequiresactualSAT(d-1)andUNSAT(d). Noassumptionfromthecappedcall.',ordering='Unknownpoweredroutes,R2gatedfirst;then2parallelR0parentworkersandserialR0parentnulls. Shared1800secondstagedeadlinecapsanyremainingcalls;capstoREQUEST_DRAFTwithnocredit.',legality='ExactCP-SATforunknownbanks;nativefiniteenumerationforR0. EverySAToutputindependentlyliteralre-encryptedandlegalbankchecked. ExactdeathrequiressettledSAT(d-1)andUNSAT(d),withSATendpointwitnesssealed. Noassumptionsfromomittedobservations.',readability='ForanyfulllegalEyepacketreturnfullkeyandreportA27v3only. NoLMselection,tuningorscoringpartialprefixwitnesses. ReadablelanguageisTier2alert.',no_tuning_after_import=True,owner_rule_sha256=read(R/'PINS1147.json')['owner_rule_sha256'],pins=[pin(ROOT/'scripts'/n) for n in ['pb1147_model.py','pb1147_r0.py','pb1147_native.py','pb1147_r0_native.cpp','pb1147_eye_worker.py','pb1147_eye.py','pb1147_consumer.py','pb1147_campaign.py','pb1147_nulls.py','pb1147_detector.cpp','pb1147_readability.py']],power=pin(R/'POWER1147.json'),gates=pin(R/'OWNER_GATE1147.json'),bank_model=pin(R/'BANKMODEL1147.json'),count=pin(R/'COUNT1147.json'),original_Eye_imports=0))
     checkpoint('stage5 FREEZE1147 powered routes and censored random bands before one Eye import')
 
 def request(reason,**details):
@@ -47,28 +47,31 @@ def run():
             elif o['status']!='UNSAT':request('FrozenunknownbankEyecallWALL',route=route,kind=kind,case=case,priced_replay_seconds=600,old_call_seconds=c['seconds'])
             calls.append(rec)
         rows.append(dict(**route,calls=calls))
-    R0=[]
-    for d in DESIGNS:
-        start=time.monotonic();total_deadline=min(deadline,start+750);lo=0;hi=1028;H=1027;calls=[];sat_endpoint=None;unsat_endpoint=None;wall=False;blocked=set()
-        while True:
-            remain=total_deadline-time.monotonic()
-            if remain<=.1:wall=True;break
-            o=native(d,prefix(ct,H),seconds=min(180,max(.01,remain-.1)));op=EG/f'{d["id"]}_R0_prefix{H}.json';write(op,o);rec=dict(H=H,status=o['status'],output=pin(op),seconds=o['seconds'],nodes=o.get('nodes'));calls.append(rec);print('EYE_R0_PREFIX',d['id'],H,o['status'],round(o['seconds'],3),o.get('nodes'),flush=True)
-            if o['status']=='SAT':
-                assert literal(d,o['key'],o['plaintext'])==prefix(ct,H);lo=max(lo,H);sat_endpoint=rec
-                if H==1027:
-                    rec.update(score_full(d,'R0',o,ct));readable|=rec['readable'];break
-            elif o['status']=='UNSAT':hi=min(hi,H);unsat_endpoint=rec
-            else:
-                wall=True;blocked.add(H);request('R0prefixcallWALL',host=d['id'],H=H,priced_call_seconds=600,no_credit_for_this_call=True)
-            if hi-lo==1:break
-            candidates=[h for h in range(lo+1,min(hi,1028)) if h not in blocked]
-            if not candidates:break
-            mid=(lo+hi)//2;H=min(candidates,key=lambda h:(abs(h-mid),-h))
-        first=hi if hi-lo==1 and hi<=1027 else None;band=next(b for b in fz['random_bands'] if b['host']==d['id']);env=band['certified_censor_envelope'];specific=first is not None and env is not None and (first<env[0] or first>env[1]);status='EXACT_FIRST_DEATH' if first is not None else 'LEGAL_FULL_KEY' if lo==1027 else 'WALL'
-        if first is None and lo!=1027:request('R0firstdeathWALL',host=d['id'],lower_SAT=lo,upper_UNSAT=hi if hi<=1027 else None,priced_replay_call_seconds=600,priced_total_seconds=1800)
-        R0.append(dict(host=d['id'],rung='R0',route='FIRST_DEATH_ONLY',status=status,first_death=first,lower_SAT=lo,upper_UNSAT=hi if hi<=1027 else None,sat_endpoint=sat_endpoint,unsat_endpoint=unsat_endpoint,calls=calls,had_capped_calls=wall,blocked_prefixes=sorted(blocked),random_band=band,comparison='EYE_SPECIFIC' if specific else 'NO_EYE_SPECIFIC_CLAIM',seconds=time.monotonic()-start,null_calls=[]))
-        endpoint_rows.append(dict(host=d['id'],exact=first is not None,SAT_lower=lo,UNSAT_upper=hi if hi<=1027 else None,native_source=pin(ROOT/'scripts/pb1147_r0_native.cpp')))
+    # Two independent host workers, each with one native numerical child.
+    # The parent controller waits; unknown-bank routes above are already reaped.
+    import concurrent.futures,signal
+    remaining=deadline-time.monotonic();worker_budget=min(1500,max(.01,remaining-180))
+    def run_worker(d):
+        op=EG/f'{d["id"]}_R0_worker_verdict.json';lp=EG/f'{d["id"]}_R0_worker.log'
+        cmd=[sys.executable,'-B',str(ROOT/'scripts/pb1147_eye_worker.py'),'--host',d['id'],'--input',str(ip),'--output',str(op),'--total-seconds',str(worker_budget),'--call-seconds','180']
+        with lp.open('w') as log:
+            proc=subprocess.Popen(cmd,stdout=log,stderr=subprocess.STDOUT,cwd=ROOT,start_new_session=True)
+            try:status=proc.wait(timeout=worker_budget+15)
+            except subprocess.TimeoutExpired:
+                os.killpg(proc.pid,signal.SIGTERM);proc.wait();status=-1
+        if op.exists():r=read(op)
+        else:r=dict(host=d['id'],rung='R0',route='FIRST_DEATH_ONLY',status='WALL',first_death=None,lower_SAT=0,upper_UNSAT=None,sat_endpoint=None,unsat_endpoint=None,calls=[],seconds=worker_budget,null_calls=[],requests=[])
+        if status!=0:
+            r['status']='WALL';r['first_death']=None;r['requests'].append(dict(reason='OwnedR0workerwatchdogorerror',host=d['id'],worker_status=status,priced_total_seconds=1800))
+        return r
+    with concurrent.futures.ThreadPoolExecutor(max_workers=2) as pool:
+        R0=list(pool.map(run_worker,DESIGNS))
+    for r in R0:
+        d=next(d for d in DESIGNS if d['id']==r['host']);band=next(b for b in fz['random_bands'] if b['host']==d['id']);env=band['certified_censor_envelope'];first=r['first_death'];specific=first is not None and env is not None and (first<env[0] or first>env[1]);r['random_band']=band;r['comparison']='EYE_SPECIFIC' if specific else 'NO_EYE_SPECIFIC_CLAIM'
+        for q in r.pop('requests',[]):reason=q.pop('reason');request(reason,**q)
+        if r['lower_SAT']==1027:
+            o=read(ROOT/r['sat_endpoint']['output']['path']);r.update(score_full(d,'R0',o,ct));readable|=r['readable']
+        endpoint_rows.append(dict(host=d['id'],exact=first is not None,SAT_lower=r['lower_SAT'],UNSAT_upper=r['upper_UNSAT'],native_source=pin(ROOT/'scripts/pb1147_r0_native.cpp')))
     for r in R0:
         d=next(d for d in DESIGNS if d['id']==r['host'])
         for n_ in nulls:
