@@ -37,8 +37,8 @@ def replay():
    x=read(ROOT/c['answer']['path']);assert literal(x['member'],x['plaintext'],x['naming'])==x['ciphertext']and literal_inverse(x['member'],x['ciphertext'],x['naming'])==x['plaintext'];literal_characters+=sum(L);again=plant(x['member'],x['seed'],x['book']);assert again==x
    source_replays.append(dict(phase=phase,case=c['case'],seed=x['seed'],exact_replay=True,qualified=x['qualification']['qualified']))
    if 'null'in c:
-    child,cert=strict_null(x['ciphertext'],c['null_seed']);old=read(ROOT/c['null']['path'])['ciphertext'];assert child==old and cert==read(ROOT/c['null_certificate']['path']);original=x['ciphertext'];checks=dict(lengths=list(map(len,child))==L,histograms=all(collections.Counter(a)==collections.Counter(b)for a,b in zip(original,child)),first49_mask=[a==b for a,b in zip(child[0][:49],child[1][:49])]==MASK,opening_tree=all(lcp(child[i],child[j])==k for i,j,k in TREE),no_doubles=not any(a==b for row in child for a,b in zip(row,row[1:])),locked_cells=all(child[b][t]==original[b][t]for b,ts in enumerate(cert['fixed_positions'])for t in ts),changed_pattern=pattern(sum(child,[]))!=pattern(sum(original,[])),changed_cells=sum(a!=b for a,b in zip(sum(original,[]),sum(child,[])))>=30)
-    assert all(checks.values());null_replays.append(dict(phase=phase,case=c['case'],seed=c['null_seed'],exact_replay=True,changes=cert['changes'],checks=checks))
+    child,cert=strict_null(x['ciphertext'],c['null_seed']);old=read(ROOT/c['null']['path'])['ciphertext'];assert child==old and json.loads(json.dumps(cert))==read(ROOT/c['null_certificate']['path']);original=x['ciphertext'];checks=dict(lengths=list(map(len,child))==L,histograms=all(collections.Counter(a)==collections.Counter(b)for a,b in zip(original,child)),first49_mask=[a==b for a,b in zip(child[0][:49],child[1][:49])]==MASK,opening_tree=all(lcp(child[i],child[j])==k for i,j,k in TREE),no_doubles=not any(a==b for row in child for a,b in zip(row,row[1:])),locked_cells=all(child[b][t]==original[b][t]for b,ts in enumerate(cert['fixed_positions'])for t in ts),changed_pattern=pattern(sum(child,[]))!=pattern(sum(original,[])),changed_cells=sum(a!=b for a,b in zip(sum(original,[]),sum(child,[])))>=30)
+    assert sum(a!=b for a,b in zip(sum(original,[]),sum(child,[])))==cert['changes']and all(checks.values());null_replays.append(dict(phase=phase,case=c['case'],seed=c['null_seed'],exact_replay=True,changes=cert['changes'],checks=checks))
   rows=read(R/('CALIBRATION1118.json'if phase=='calibration'else'PILOT_OUTPUT_SEAL1118.json'))['rows'];recounts=[]
   for row in rows:
    assert sha(ROOT/row['output']['path'])==row['output']['sha256'];out=read(ROOT/row['output']['path']);assert out['key_count']==row['key_count']==len(out['witnesses'])and out['count_exact']==row['count_exact'];ct=read(ROOT/row['input']['path'])['ciphertext'];hits=independent_detect(ct)
@@ -122,7 +122,7 @@ Stage4: NOTRUN; noFREEZE1118, no Eye read/hash/census, noEye-parentnulls, zeroOP
 
 Independent literal replay verifies **{valid['literal_characters']:,}characters**, every reported control/planted/solver/supplied-diagnostic key,12plantseeds and8strictnullseeds. Independent scalar checks confirm null lengths,histograms,openingforks,first49mask,lockedspanborders,no doubles,nonrenaming equality change and at least30changedcells. All420primaryunknowncalls,16trainingprobes and168mutantcounts recount. GENERATED_MANIFEST1118 records bulk hashes,sizes,seeds,dependencies and regeneration commands; all task,temp,cache and bulk writes are repository-local. No helper remains after closeout. No game,save,Steam,login,contact,external research post,global install,other-process intervention,system/power setting or event log was used. Artifact budget and staged whitespace checks pass before delivery. Shared ledgers,README,AGENTS,research map and other pending files were not edited by this task.
 
-NEXT: Measure whether supplied passage offsets and core choices make the retained LETTER_TICK plant keys easy to recover, before another unknown-core recovery attempt.
+NEXT: Derive and test a LETTER_TICK invariant from repeated ciphertext labels and reset clocks, without source-copy assumptions.
 '''
  (ROOT/'notes/PASSCORE_20261106.md').write_text(prose(text))
  (ROOT/'notes/pending/step1118_IDEAS_ROWS.md').write_text(f'''# Step 1118 lane 2 handoff
@@ -136,7 +136,7 @@ PASSCORE built eight calibration plants and four pilot plants matching all 36 Ey
 
 {readability_sentence} Zero Eye reads, calls or deaths; 341 unresolved members. Report: notes/PASSCORE_20261106.md; receipts: results/passcore_1118_20261106/; bulk: generated/pc1118/.
 
-NEXT: Measure whether supplied passage offsets and core choices make the retained LETTER_TICK plant keys easy to recover, before another unknown-core recovery attempt.
+NEXT: Derive and test a LETTER_TICK invariant from repeated ciphertext labels and reset clocks, without source-copy assumptions.
 ''')
  clock('stage6_report_complete');checkpoint('stage6 independent replay manifest and PASSCORE wall closeout')
 
