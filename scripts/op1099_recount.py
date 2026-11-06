@@ -45,21 +45,6 @@ def recount():
  write(R/'RECOUNT1099.json',dict(status='PASS',counts=dict(stats),reduced729_leaf_union_rechecks=2,details=pin(detail),method='Separate literal card arrays decode by bank membership and simultaneously move all cards from serialized actions; verify naming permutation, classmap, all supplied-key constraints, every crib, every emitted plaintext and exact ciphertext. Full-size EMPTY proof statuses recounted, not independently resolved.'))
  clock('stage5_recount_complete',**dict(stats))
 
-def seed_replay():
- clock('stage5_seed_replay_before')
- from op1099_source import source_join,make_null,build_detectors
- from op1099_models import recipe,classes,encode
- build_detectors();books=read(ROOT/'results/cribdeck_1089_20261106/SOURCE_development1089.json')['books'];rows=[]
- for i in range(2):
-  a=read(G/f'answers/pilot{i}.json');b=next(b for b in books if b['book']==a['book']);p=ROOT/b['normalized']['path'];assert sha(p)==b['normalized']['sha256']
-  m=recipe('PORT10');seed=a['seed'];h=classes(m,seed);sigma=list(range(83));random.Random(seed+3000).shuffle(sigma);pt,prov,copies=source_join(m,seed,p.read_text(),h)
-  assert pt==a['plaintext']and sigma==a['naming']and h==a['classmap']and canon(prov)==canon(a['provenance'])and canon(copies)==canon(a['copies'])
-  ct=encode(m,pt,sigma,h);assert ct==a['ciphertext']and ct==read(G/f'inputs/pilot{i}_plant.json')['ciphertext']
-  child,cert=make_null(m,ct,seed+1000,truth=None);assert child==read(G/f'inputs/pilot{i}_null.json')['ciphertext']
-  cp=G/f'replay/nullcert{i}.json';write(cp,cert);physical(dict(text=pt,naming=sigma,classmap=h),83,27,2,0,m['bank'],h,m['actions'],ct,None,None)
-  rows.append(dict(case=i,book=b['book'],seed=seed,plant_source_key_ciphertext_replay=True,strict1084_null_seed_replay=True,null_certificate=pin(cp),parent_source=pin(p)))
- write(R/'SEED_REPLAY1099.json',dict(status='PASS',rows=rows,fresh_gate_plants_generated=0));clock('stage5_seed_replay_complete',packets=4)
-
 def compact_clock():
  # Preserve all original timing bytes; keep only stage checkpoints in compact receipts.
  p=R/'CLOCK1099.jsonl';lines=p.read_text().splitlines();dest=G/f'CLOCK_ARCHIVE_{len(list(G.glob("CLOCK_ARCHIVE_*.jsonl"))):02d}.jsonl';dest.write_text(''.join(s+'\n'for s in lines));stages=[s for s in lines if json.loads(s)['stage']not in ['call_before','call_after']];p.write_text(''.join(s+'\n'for s in stages))
@@ -91,6 +76,6 @@ def manifest():
  clock('stage5_manifest_before');idx=G/'GENERATED_INDEX1099.jsonl';rows=[pin(p)for p in sorted(G.rglob('*'))if p.is_file()and p!=idx]
  idx.write_text(''.join(canon(r)+'\n'for r in rows))
  import importlib.metadata
- write(R/'GENERATED_MANIFEST1099.json',dict(root=str(G.relative_to(ROOT)),files=len(rows),bytes=sum(r['bytes']for r in rows),index=pin(idx),dependencies=dict(python=sys.version,ortools=importlib.metadata.version('ortools'),threads_per_worker=1,workers_max=2,installed_packages=False),regenerate_inputs='Run op1099_recount.py seed_replay using pinned exposed1089source bytes and normalized hashes; task-owned pilot inputs are exact copies bound by PILOT_INPUT_SEAL1099. No Eye packet required.',commands=['op1099_stage0.py','op1099_leaf.py','op1099_controls.py reduced','op1099_controls.py full','op1099_selectcheck.py','op1099_measure.py prepare','op1099_measure.py measure','op1099_pilot.py freeze','op1099_pilot.py run 0','op1099_pilot.py run 1','op1099_pilot.py grade','op1099_recount.py recount','op1099_recount.py seed_replay'],replay_limits='Do not rerun freshness or source reservations when reproducing prior plants. Exact ciphertext/source/null bytes replay; timing-bearing solver output hashes are execution seals, not deterministic timing predictions. All task writes and caches remain under this repository.'))
+ write(R/'GENERATED_MANIFEST1099.json',dict(root=str(G.relative_to(ROOT)),files=len(rows),bytes=sum(r['bytes']for r in rows),index=pin(idx),dependencies=dict(python=sys.version,ortools=importlib.metadata.version('ortools'),threads_per_worker=1,workers_max=2,installed_packages=False),regenerate_inputs='/Users/vycdev/eyeloop/venv/bin/python scripts/op1099_regenerate.py --offline; verifies exact four frozen synthetic input hashes, fetches only pinned public books if missing, generates no gate plants, never reads Eye.',commands=['op1099_stage0.py','op1099_leaf.py','op1099_controls.py reduced','op1099_controls.py full','op1099_selectcheck.py','op1099_measure.py prepare','op1099_measure.py measure','op1099_pilot.py freeze','op1099_pilot.py run 0','op1099_pilot.py run 1','op1099_pilot.py grade','op1099_local_controls.py','op1099_local_pilot.py freeze','op1099_local_pilot.py run 0','op1099_local_pilot.py run 1','op1099_local_pilot.py grade','op1099_regenerate.py','op1099_recount.py local_recount','op1099_recount.py recount'],replay_limits='Do not rerun freshness or source reservations when reproducing prior plants. Exact ciphertext/source/null bytes replay; timing-bearing solver output hashes are execution seals, not deterministic timing predictions. All task writes and caches remain under this repository.'))
  clock('stage5_manifest_complete',files=len(rows))
 if __name__=='__main__':globals()[sys.argv[1]]()
