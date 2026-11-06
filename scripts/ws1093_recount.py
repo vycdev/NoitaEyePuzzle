@@ -26,7 +26,17 @@ def audit_selection(obj,selection,table):
  return dict(status='PASS',classes=len(vals),all_ranks_agree=True,max_score_error=error)
 def seal_commit(p):return subprocess.check_output(['git','log','--diff-filter=A','--format=%H','-1','--',str(p.relative_to(ROOT))],cwd=ROOT,text=True).strip()
 def recount():
- clock('stage4_recount_before');table=table_load();rows=[];chars=0;ranked_classes=0
+ clock('stage4_recount_before');table=table_load();rows=[];chars=0;ranked_classes=0;checked={}
+ def pins_check(x):
+  if isinstance(x,dict):
+   if {'path','sha256','bytes'}<=set(x):
+    if x['path'] not in checked:
+     p=ROOT/x['path'];assert p.stat().st_size==x['bytes'] and sha(p)==x['sha256'],x['path'];checked[x['path']]=x['sha256']
+    else:assert checked[x['path']]==x['sha256']
+   for v in x.values():pins_check(v)
+  elif isinstance(x,list):
+   for v in x:pins_check(v)
+ for p in [R/'RETRO1093.json',R/'AMBIGUITY_SCORES1093.json',*R.glob('*_INPUT_SEAL1093.json'),*R.glob('*_OUTPUT_SEAL1093.json'),*R.glob('*_EYE_CLASS_SEAL1093.json')]:pins_check(read(p))
  for r in read(R/'RETRO1093.json')['rows']:
   obj=read(ROOT/r['output']['path']);a=audit_selection(obj,r['selection'],table);ct=read(ROOT/r['input']['path'])['ciphertext'];T=physical(recipe(r['recipe']),ct);chosen=read(ROOT/r['selection']['selected']['path']);ans=read(ROOT/r['answer']['path'])
   for w in chosen['top5']:chars+=replay_witness(recipe(r['recipe']),ct,w,T)
@@ -63,7 +73,7 @@ def recount():
      ct=read(ROOT/c['call']['input']['path'])['ciphertext'];T=physical(recipe(name),ct)
      for w in read(ROOT/c['selection']['selected']['path'])['top5']:chars+=replay_witness(recipe(name),ct,w,T)
     rows.append(dict(label=c['call']['label'],**a));ranked_classes+=a.get('classes',0)
- write(R/'RECOUNT1093.json',dict(status='PASS',independent_scorer='Separate Python scalar suffix-index implementation from frozen little-endian doubles; no production scorer import.',ranked_classes=ranked_classes,selections_and_empty_calls=len(rows),ambiguity_pairs=15,reencrypted_characters=chars,cohorts=cohorts,rows=rows,eye_solver_not_rerun=True))
+ write(R/'RECOUNT1093.json',dict(status='PASS',independent_scorer='Separate Python scalar suffix-index implementation from frozen little-endian doubles; no production scorer import.',ranked_classes=ranked_classes,selections_and_empty_calls=len(rows),ambiguity_pairs=15,reencrypted_characters=chars,sealed_file_pins_verified=len(checked),cohorts=cohorts,rows=rows,eye_solver_not_rerun=True))
  clock('stage4_recount_complete',ranked_classes=ranked_classes,reencrypted_characters=chars)
 def replay():
  from ws1093_campaign import source_join,make_null,build_detectors
