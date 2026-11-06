@@ -39,7 +39,11 @@ def run_tasks(tasks,phase):
  rows.sort(key=lambda r:(r['case'],r['kind'],not r['true_member'],r['member']));return rows
 
 def calibration_calls():
- clock('stage2_calibration_calls_before');assert read(R/'CONTROLS1118.json')['status']=='PASS';cases=read(R/'BUILDER1118_calibration.json')['cases'];rows=run_tasks(tasks_for('calibration',cases,6),'calibration');write(R/'CALIBRATION1118.json',dict(status='COMPLETE_FROZEN_BUDGET',rows=rows,calls=len(rows),status_counts=dict(collections.Counter(r['status']for r in rows)),key_count=sum(r['key_count']for r in rows),counts_are_exact=all(r['count_exact']for r in rows),truth_retention=read(R/'CORERULE1118.json')['calibration']));clock('stage2_complete',calls=len(rows));checkpoint('stage2 controls and calibration key counts')
+ clock('stage2_calibration_calls_before');assert read(R/'CONTROLS1118.json')['status']=='PASS';cases=read(R/'BUILDER1118_calibration.json')['cases'];rule=read(R/'CORERULE1118.json')['rule'];supplied=[]
+ for c in cases:
+  x=read(ROOT/c['answer']['path']);hits=independent_detect(x['ciphertext']);out=solve(x['member'],x['ciphertext'],hits,rule,supplied=x['naming'],cap=20);holds=rule_holds(x['plaintext'],hits,rule);assert out['count_exact']and out['key_count']==int(holds)
+  p=G/f"outputs/calibration_supplied{c['case']}.json";write(p,out);supplied.append(dict(case=c['case'],retained=holds,key_count=out['key_count'],count_exact=True,output=pin(p),not_recovery=True))
+ rows=run_tasks(tasks_for('calibration',cases,6),'calibration');write(R/'CALIBRATION1118.json',dict(status='COMPLETE_FROZEN_BUDGET',rows=rows,calls=len(rows),status_counts=dict(collections.Counter(r['status']for r in rows)),key_count=sum(r['key_count']for r in rows),counts_are_exact=all(r['count_exact']for r in rows),truth_retention=read(R/'CORERULE1118.json')['calibration'],supplied_key_checks=supplied,certified_minimum_plant_keys=sum(x['key_count']for x in supplied)));clock('stage2_complete',calls=len(rows));checkpoint('stage2 controls and calibration key counts')
 
 def pilot_seal():
  clock('stage3_before');assert read(R/'CONTROLS1118.json')['status']=='PASS';pushed(R/'CORERULE1118.json');cases=build_cohort('pilot',4,1118200000,1118250000);assert len(cases)==4
@@ -52,7 +56,7 @@ def pilot_run():
 def pilot_grade():
  pushed(R/'PILOT_OUTPUT_SEAL1118.json');fr=read(R/'PILOT_FREEZE1118.json');rows=read(R/'PILOT_OUTPUT_SEAL1118.json')['rows'];cards.prepare();rule=read(R/'CORERULE1118.json')['rule'];members={m['name']:m for m in read(R/'MEMBERS1118.json')};plants=[];nulls=[];anatomy=[]
  for c in fr['cases']:
-  ans=read(ROOT/c['answer']['path']);hits=independent_detect(ans['ciphertext']);sat=[j for j,h in enumerate(hits)if core_holds(ans['plaintext'],h,rule)];anatomy.append(dict(case=c['case'],detected=len(hits),core_satisfied=len(sat),required=floor_count(hits,rule),true_key_retained=rule_holds(ans['plaintext'],hits,rule),satisfied_indices=sat))
+  ans=read(ROOT/c['answer']['path']);hits=independent_detect(ans['ciphertext']);sat=[j for j,h in enumerate(hits)if core_holds(ans['plaintext'],h,rule)];diag=solve(ans['member'],ans['ciphertext'],hits,rule,supplied=ans['naming'],cap=20);retained=rule_holds(ans['plaintext'],hits,rule);assert diag['count_exact']and diag['key_count']==int(retained);dp=G/f"outputs/pilot_supplied{c['case']}.json";write(dp,diag);anatomy.append(dict(case=c['case'],detected=len(hits),core_satisfied=len(sat),required=floor_count(hits,rule),true_key_retained=retained,satisfied_indices=sat,post_seal_supplied_key_diagnostic=dict(output=pin(dp),not_recovery=True,key_count=diag['key_count'])))
   for kind in ['plant','null']:
    calls=[r for r in rows if r['case']==c['case']and r['kind']==kind];complete=all(r['count_exact']for r in calls);union=[];truth_found=False
    ct=read(ROOT/c['input'if kind=='plant'else'null']['path'])['ciphertext']

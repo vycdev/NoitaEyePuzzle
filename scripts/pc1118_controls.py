@@ -1,4 +1,5 @@
 from pc1118_model import *
+import numpy as np
 # Independent literal physical replay only, no production inverse dependency.
 def literal(m,pt,naming):
  out=[]
@@ -87,7 +88,7 @@ def small_and_full():
  return dict(status='PASS',soundness=pin(R/'SOUNDNESS1118.md'),reduced=reduced,full=full,faults=faults,disagreements=0,exact_full_characters=4*sum(L),exhaustive_namings=sum(x['oracle']['namings']for x in reduced),source_words=sum(x['oracle']['source_words']for x in reduced))
 
 def mutant_call(row):
- fr=read(ROOT/'results/passeq_1115_20261106/PILOT_FREEZE1115.json');c=fr['cases'][row['case']];ct=read(ROOT/c['input'if row['kind']=='plant'else'null']['path'])['ciphertext'];defs(ROOT/'scripts/rt1065_screen.py',{'independent_detect'},globals());hits=independent_detect(ct);m=next(m for m in read(R/'MEMBERS1118.json')if m['name']==row['member']);o=solve_all(m,ct,hits,cap=20,limit=256)
+ fr=read(ROOT/'results/passeq_1115_20261106/PILOT_FREEZE1115.json');c=fr['cases'][row['case']];ct=read(ROOT/c['input'if row['kind']=='plant'else'null']['path'])['ciphertext'];defs(ROOT/'scripts/rt1065_screen.py',{'independent_detect'},globals());hits=independent_detect(ct);m=next(m for m in read(R/'MEMBERS1118.json')if m['name']==row['member']);o=solve_all(m,ct,hits,cap=60,limit=256)
  assert o['count_exact']and o['key_count']==row['key_count'],('ALL_CORE_MUTANT_MISMATCH',row['case'],row['kind'],row['member'],o['status'])
  return dict(case=row['case'],kind=row['kind'],member=row['member'],key_count=o['key_count'],count_exact=True,seconds=o['seconds'],historical_key_count=row['key_count'])
 
