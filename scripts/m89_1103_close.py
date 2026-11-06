@@ -2,11 +2,14 @@
 from m89_1103_common import *
 NEXT='Derive a chart-eliminated exact shared-bank model, prove its equivalence on small cases, and price it on fresh synthetic plants.'
 
-def main():
- elapsed=clock('stage4_branch_before');eye=read(R/'MARATHON_EYE1103.json');assert eye.get('open_member_count',0)==0,'Open finite families need their price/gate stage before closeout'
+def skip_gate():
+ clock('stage4_branch_before');eye=read(R/'MARATHON_EYE1103.json');assert eye.get('open_member_count',0)==0,'Open finite families need their price/gate stage before closeout'
  write(R/'GATES_AND_SWEEPS1103.json',dict(status='NO_OPEN_FINITE_FAMILY',fresh_gates=0,owner_gate_grade='NOT_RUN',Eye_naming_sweeps=0,Eye_selector_calls=0,top_five=[],A27_v3_scores=[],reason='Whole-class inversion failed its pre-Eye price prerequisite. The frozen finite Marathon89census has zeroEye-openmembers. Therefore there is no eligiblefamily to gate or decode.',owner_rule_unchanged=True))
  checkpoint('stage4 exact no-open-family gate and decode branch')
- clock('stage5_close_before');assert read(R/'INDEPENDENT_CONTROLS1103.json')['status']=='PASS';recount=read(R/'RECOUNT1103.json');assert recount['status']=='PASS'
+
+def main():
+ if not (R/'GATES_AND_SWEEPS1103.json').exists():skip_gate()
+ elapsed=clock('stage5_close_before');eye=read(R/'MARATHON_EYE1103.json');assert read(R/'INDEPENDENT_CONTROLS1103.json')['status']=='PASS';recount=read(R/'RECOUNT1103.json');assert recount['status']=='PASS'
  pincheck=[]
  for q in read(R/'PINS1103.json')['files']:
   assert sha(ROOT/q['path'])==q['sha256'],q['path'];pincheck.append(q)
@@ -126,4 +129,6 @@ NEXT: {NEXT}
  write(R/'FINAL_VALIDATION1103.json',dict(status='PASS',utc=dt.datetime.now(dt.timezone.utc).isoformat(),awake_seconds=(dt.datetime.now(dt.timezone.utc)-START).total_seconds(),pins_preserved=len(pincheck),generated_manifest=pin(R/'GENERATED_MANIFEST1103.json'),independent=pin(R/'RECOUNT1103.json'),owner_gate_unchanged=True,AGENTS_unchanged=True,workers=1,threads=1,helpers='All research calls completed; no persistent helper.',map_tests=11,stage_commits=subprocess.check_output(['git','log','--format=%h %s','--grep=Step1103'],text=True).splitlines()))
  checkpoint('stage5 verified certificates manifests ledger map and closeout',extra=['notes/MARATHON89_20261106.md','notes/IDEAS.md','README.md','data/research-map.json','research-map.html',*[x['path'] for x in folds]])
 
-if __name__=='__main__':main()
+if __name__=='__main__':
+ if len(sys.argv)>1 and sys.argv[1]=='skip_gate':skip_gate()
+ else:main()
