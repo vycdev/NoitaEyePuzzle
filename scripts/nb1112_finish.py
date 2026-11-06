@@ -39,6 +39,17 @@ def disposition():
  p=read(R/'PILOT1112.json');assert p['status']=='NAMEBEAM_WALL','Passing pilot requires Stage3, do not finish early'
  write(R/'GATE_EYE_DISPOSITION1112.json',dict(pilot='NAMEBEAM_WALL',stage3='SKIPPED_BY_EXPLICIT_TASK_BRANCH',fresh_owner_gate_cases=0,FREEZE1112='NOT_ISSUED',stage4='SKIPPED_GATE_NOT_AUTHORIZED',Eye_sweeps=0,Eye_parent_nulls=0,Eye_raw_reads=0,Eye_cached_reads=0,REQUEST_DRAFT_1112_READY=False,gate_books_generated=0,reason='No tested width recovers at least3of4plants, even with the true member supplied. Pruned empty beams are heuristic failures, not proofs of family impossibility or null discrimination. Owner gate unchanged.',owner_rule_sha256=hashlib.sha256((ROOT/'AGENTS.md').read_text().split('# Superseded:')[0].encode()).hexdigest()))
  clock('stage3_and_stage4_skipped',reason='NAMEBEAM_WALL');checkpoint('stage3 and stage4 disposition no recovery gate or Eye access')
+def survival():
+ p=read(R/'PILOT1112.json');rows=[]
+ for r in p['plants']:
+  trace=[json.loads(line)for line in(ROOT/r['trace']['path']).read_text().splitlines()]
+  depths=[]
+  for d in trace:
+   if d['new_glyph']:
+    depths.append(dict(depth=d['depth'],body=d['body'],clock=d['clock'],glyph=d['glyph'],pool_rank=d['true_rank_in_pool'],survives=d['true_alive'],true_score=d['true_score'],cutoff_score=d['cutoff_score'],score_gap=d['true_score']-d['cutoff_score'],best_score=d['best_score'],retained=d['beam_after']))
+  rows.append(dict(width=r['width'],case=r['case'],member=r['member'],drop=r['drop'],depths=depths))
+ write(R/'TRUTH_SURVIVAL1112.json',dict(rows=rows,rank_scope='Exact rank among that step candidate pool while the true predecessor survives. -1 is censored after predecessor loss; no global exhaustive rank is asserted.',all_pilot_calls=12,all122_members_preserved=True))
+ write(R/'CONTROL_REPAIR1112.json',dict(repairs=1,when='Before any pilot generation, supplemental reduced control8',seed=1112100008,n=7,A=3,lengths=[2,2,2],cause='Joint-clock floating-point addition is not bit-identical to SELECTOR1076 body-order addition and reverses two near-tied first places.',body_order_first_score=-19.043349463810134,body_order_second_score=-19.043349463810138,joint_clock_second_score=-19.04334946381013,repair='Recompute complete candidates in literal frozen selector body order before final rank; unchanged table and pruning.',all16_controls_pass_after=True,original_eight_passed_before=True,implementation=pin(ROOT/'scripts/nb1112_native.cpp')))
 def manifest():
  files=[pin(p)for p in sorted(G.rglob('*'))if p.is_file()and 'cache'not in p.relative_to(G).parts and 'tmp'not in p.relative_to(G).parts]
  write(R/'GENERATED_MANIFEST1112.json',dict(files=files,total_bytes=sum(q['bytes']for q in files),regeneration=['/Users/vycdev/eyeloop/venv/bin/python scripts/nb1112_stage0.py','/Users/vycdev/eyeloop/venv/bin/python scripts/nb1112_stage1.py','/Users/vycdev/eyeloop/venv/bin/python scripts/nb1112_stage2.py seal','/Users/vycdev/eyeloop/venv/bin/python scripts/nb1112_stage2.py run','/Users/vycdev/eyeloop/venv/bin/python scripts/nb1112_finish.py'],qualification='Administrative audit snapshots and UTC/seconds vary; source, seeds, literal actions, ranking table and scientific outputs are pinned. Rebuilding a Mach-O binary may change platform metadata. No Eye packet needed.',dependencies=dict(python=sys.version,numpy=__import__('numpy').__version__,compiler=subprocess.check_output(['clang++','--version'],text=True).splitlines()[0],numerical_workers=1,max_worker_threads=2)))
@@ -120,5 +131,5 @@ NEXT: Build a delayed-pruning naming decoder with exact multi-body continuation 
  (ROOT/'notes/pending/step1112_IDEAS_ROWS.md').write_text(pending)
  write(R/'PRESERVATION1112.json',dict(shared_files_edited=[],Eye_reads=0,Eye_hashes=0,private_fixture_access=False,other_clone_writes=False,external_posts=False,unrelated_process_intervention=False,persistent_settings_changed=False,all_bulk_temp_cache_under='generated/nb1112',gate_rule_unchanged=True,stage5_awake_seconds=elapsed))
 def main():
- disposition();replay();namings,characters=independent();report(namings,characters);manifest();clock('stage5_complete');checkpoint('stage5 independent replay manifests and final NAMEBEAM_WALL handoff')
+ disposition();replay();namings,characters=independent();survival();report(namings,characters);manifest();clock('stage5_complete');checkpoint('stage5 independent replay manifests and final NAMEBEAM_WALL handoff')
 if __name__=='__main__':main()

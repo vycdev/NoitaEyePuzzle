@@ -23,8 +23,9 @@ def audit():
   for ref in (['HEAD','origin/main']if lane in[1,2]else['HEAD']):
    head=subprocess.check_output(['git','rev-parse',ref],cwd=root,text=True).strip();heads.append(dict(lane=lane,ref=ref,head=head))
    excludes=[':(exclude,icase)results/*'+v+'*'for v in DENY if '/'not in v]
-   paths=subprocess.check_output(['git','ls-tree','-r','--name-only',head,'--', 'results'],cwd=root,text=True).splitlines()
-   safe=sorted(p for p in paths if allowed(p))
+   paths=subprocess.check_output(['git','ls-files','--',':(glob)results/*/*.json',*excludes],cwd=root,text=True).splitlines()
+   if ref=='origin/main':paths+=subprocess.check_output(['git','diff','--name-only','HEAD',ref,'--',':(glob)results/*/*.json',*excludes],cwd=root,text=True).splitlines()
+   safe=sorted(set(p for p in paths if allowed(p)))
    assert all(allowed(p)for p in safe),'FAIL_CLOSED_ALLOWLIST_BEFORE_CONTENT'
    raw=subprocess.check_output(['git','cat-file','--batch'],cwd=root,input=''.join(head+':'+p+'\n'for p in safe).encode());pos=0
    for p in safe:
