@@ -96,8 +96,18 @@ def replay_null(parent,child,cert):
 def controls():
  clock('stage5_controls_before');fixed=read(ROOT/read(R/'SETTLED_CONTROLS1103.json')['receipt']['path'])['rows'];historical=0
  for row in fixed:
-  if row['step']==1102:continue
-  d=read(ROOT/row['input']['path']);T=physical(row['parameters'],list(map(len,d['ciphertext'])));assert matching(domains(T,d['ciphertext']))==(row['verdict']=='SAT');historical+=1
+  if row['step']==1102:
+   ex=read(ROOT/'generated/ph1102/catalogue_screen.json')['exposed'][row['exposed_case']];price=next(x for x in read(ROOT/'results/phasefork_1102_20261106/PRICE_PILOT1102.json')['cases'] if x['case']==row['exposed_case']);cat=read(ROOT/'results/phasefork_1102_20261106/CATALOGUE1102.json');members=read(ROOT/cat['members']['path']);true=next(e['member'] for e in members if e['member']['name']==price['true_member'])
+   p=dict(n=83,bank=true['bank'],starts=true['switches'],late=49,phases=[(true['key']>>b)&1 if true['family']=='PHASE_AFTER_FORK' else 0 for b in range(9)],tail=[0]+[(7*b+1)%56 for b in range(1,9)],early=[list(range(83)) for _ in range(9)])
+   if true['family']=='EARLY_FIXED_BOUNDARY_SWAP':
+    for b in range(1,9):
+     if (true['key']>>(b-1))&1:
+      B=true['bank'];start=true['switches'][b];fixedsites={(x+start)%83 for x in B};t=max(start+1,30);xs=sorted({(x+t)%83 for x in B}-fixedsites);zs=sorted({(x+t+1)%83 for x in B}-fixedsites);pairs=[(x,z) for x in xs for z in zs if x!=z]
+      if not pairs:pairs=list(itertools.combinations(sorted(set(range(83))-fixedsites),2))
+      a,z=pairs[(b-1)%len(pairs)];p['early'][b][a],p['early'][b][z]=z,a
+   TT=physical(p,L);ct=[[ex['naming'][TT[b][t][a]] for t,a in enumerate(body)] for b,body in enumerate(ex['plaintext'])]
+  else:ct=read(ROOT/row['input']['path'])['ciphertext']
+  T=physical(row['parameters'],list(map(len,ct)));assert matching(domains(T,ct))==(row['verdict']=='SAT');historical+=1
  fresh=read(R/'FRESH_CONTROLS1103.json')['rows'];chars=0
  for row in fresh:
   d=read(ROOT/row['artifact']['path']);T=physical(d['parameters'],L);ct=[[d['naming'][T[b][t][a]] for t,a in enumerate(body)] for b,body in enumerate(d['plaintext'])];assert ct==d['ciphertext'];chars+=sum(L)
@@ -118,10 +128,18 @@ def controls():
   corpus=(G/f'books/A27_{d["book"]}.txt').read_text();pt,prov,_=ns['source_join'](d['seed'],corpus);assert pt==d['plaintext'] and prov==d['provenance']
  for f in read(R/'FAULTS1103.json')['cases']:
   T=physical(f['fixed_parameters'],L);sets=[set(T[b][t]) for b,t in f['coordinates']];assert not sets[0]&sets[1];assert all(len(v)==27 for v in sets)
+ fullchart=0
+ if (R/'C1_FULLCHART_CONTROLS1103.json').exists():
+  for row in read(R/'C1_FULLCHART_CONTROLS1103.json')['full']:
+   d=read(ROOT/row['artifact']['path']);p=d['parameters'];T=physical(p,L)
+   assert [[d['naming'][T[b][t][a]] for t,a in enumerate(body)] for b,body in enumerate(d['plaintext'])]==d['ciphertext']
+   assert all(not set(x)&set(y) for body in T for x,y in zip(body,body[1:]));assert all(sorted(E)==list(range(83)) for E in p['early']);fullchart+=1
  nulls=0
  for kind,i in [('C0',0),('C1',4)]:
   parent=read(G/f'controls/fresh{i}.json')['ciphertext'];child=read(G/f'controls/price_null_{kind}.json')['ciphertext'];replay_null(parent,child,read(R/f'PRICE_NULLCERT_{kind}_1103.json'));nulls+=1
- write(R/'INDEPENDENT_CONTROLS1103.json',dict(status='PASS',historical_matching_recounts=historical,fresh_seed_replays=len(fresh),fresh_reencrypted_characters=chars,faults=8,strict_price_null_seed_replays=nulls,production_1103_encoder_imported=False,source='Pinned historical source law independently reexecuted, new design/naming draws independently reconstructed.'))
+ if (R/'C1_FINAL_PRICE_NULLCERT1103.json').exists():
+  parent=read(G/'controls/C1_fullchart6.json')['ciphertext'];child=read(G/'controls/price_C1_final_null.json')['ciphertext'];replay_null(parent,child,read(R/'C1_FINAL_PRICE_NULLCERT1103.json'));nulls+=1
+ write(R/'INDEPENDENT_CONTROLS1103.json',dict(status='PASS',historical_matching_recounts=historical,fresh_seed_replays=len(fresh),fresh_reencrypted_characters=chars,additional_free_C1chart_controls=fullchart,additional_C1characters=fullchart*sum(L),faults=8,strict_price_null_seed_replays=nulls,production_1103_encoder_imported=False,source='Pinned historical source law independently reexecuted, new design/naming draws independently reconstructed.'))
 
 def eye():
  clock('stage5_Eye_certificate_check_before');f=read(R/'MARATHON_FREEZE1103.json');saved={}
