@@ -60,7 +60,6 @@ def natural_pool(m,seed,books):
     for book,s in texts.items():
         seq=np.fromiter((ABC.index(c)for c in s),np.int16);badat=bad[seq[:-1],seq[1:]];prefix=np.concatenate(([0],np.cumsum(badat,dtype=np.int64)));count=0
         for p in range(len(s)-max(L)):
-            if p and s[p-1]!=' ':continue
             if prefix[p+min(L)-1]!=prefix[p]:continue
             key=(book,p);longest[key]=max(ln for ln in set(L)if prefix[p+ln-1]==prefix[p]);count+=1
             for k in by:by[k][s[p:p+k]].append(key)
@@ -99,5 +98,5 @@ def natural_pool(m,seed,books):
             assert all(lcp(ct[i],ct[j])==f for i,j,f in TREE)
             assert not any(a==b for row in ct for a,b in zip(row,row[1:]))
             actual=[a==b for a,b in zip(ct[0][:49],ct[1][:49])]
-            return dict(seed=seed,model=m,books=sorted({b for b,p in windows}),naming=deck,h=h,plaintext=pt,ciphertext=ct,source=dict(law='Each entire body is one continuous window from the prospectively fixed fresh prose pool. No joins or overlays. Exact36reset forks and no doubles; eligibility uses each actual body length.',windows=[dict(book=book,offset=p,length=ln,body=b)for b,((book,p),ln)in enumerate(zip(windows,L))],eligible_positions=eligibility,roots24=len(r24),roots20=len(r20),mask49=actual,mask49_matches_frozen=actual==MASK,qualification='Any49maskdeparture gives zero owner-gate credit and cannot release Eye access.'))
+            return dict(seed=seed,model=m,books=sorted({b for b,p in windows}),naming=deck,h=h,plaintext=pt,ciphertext=ct,source=dict(law='Each entire body is one continuous window from the prospectively fixed fresh prose pool. No joins or overlays. Exact36reset forks and no doubles; eligibility uses each actual body length. Starts may be inside a word; this explicit source-framing departure is diagnostic only.',windows=[dict(book=book,offset=p,length=ln,body=b,starts_inside_word=(p>0 and texts[book][p-1]!=' '))for b,((book,p),ln)in enumerate(zip(windows,L))],eligible_positions=eligibility,roots24=len(r24),roots20=len(r20),mask49=actual,mask49_matches_frozen=actual==MASK,qualification='Any49maskdeparture gives zero owner-gate credit and cannot release Eye access. This cohort is diagnostic because the source preflight changed the window-start prior.'))
     return dict(status='SOURCE_POOL_NO_FULL_FORK_TREE',seed=seed,eligible_positions=eligibility,roots24=len(r24),roots20=len(r20))
