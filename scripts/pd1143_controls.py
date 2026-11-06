@@ -21,7 +21,7 @@ def run():
     for d in DESIGNS:
         tests=[]
         for i in range(12):
-            n=5 if i%2==0 else 7;A=2;small=d|dict(period=2+i%2);rng=random.Random(1143030000+100*d['index']+i);pt=[[rng.randrange(A) for _ in range(2+i%2)] for _ in range(2)];key=[rng.randrange(n) for _ in range(small['period'])];ct=literal(small,key,pt,n,A)
+            n=5 if i%2==0 else 7;A=2;small=d|dict(period=2+i%2);rng=random.Random(1143230000+100*d['index']+i);pt=[[rng.randrange(A) for _ in range(2+i%2)] for _ in range(2)];key=[rng.randrange(n) for _ in range(small['period'])];ct=literal(small,key,pt,n,A)
             if i%3==2:ct[1][-1]=rng.randrange(n)
             expected=enumerate_keys(small,ct,n,A);out=solve(small,ct,n,A);actual=[] if out['status']=='UNSAT' else [list(k) for k in itertools.product(*out['domains'])]
             assert actual==expected,(d['id'],i,expected,actual)
@@ -45,7 +45,7 @@ def run():
             o=solve(d,ans['ciphertext']);assert o['status']=='SAT';assert literal(d,o['key'],o['plaintext'])==ans['ciphertext']
             correct=sum(a==b for r,s in zip(ans['plaintext'],o['plaintext']) for a,b in zip(r,s));full.append(dict(case=i,status='SAT',key_count=o['key_count'],correct=correct,of=1027,all_returned_keys_reencrypt=True))
         rows.append(dict(design=d['id'],selected=d['id'] in selected,reduced=tests,proved_faults=[proof1,proof2],fullsize_unknown_key_software_controls=full))
-    write(R/'CONTROLS1143.json',dict(status='PASS',designs=16,reduced_packets=192,independently_proved_faults=32,rows=rows,software_only=True,Eye_reads=0,independence='Separate exhaustive forward word/key enumeration and direct wheel simulation within one executor; not independent researchers.'))
-    clock('stage3_controls_complete',reduced=192,faults=32)
+    write(R/'CONTROLS1143.json',dict(status='PASS',designs=len(DESIGNS),reduced_packets=12*len(DESIGNS),independently_proved_faults=2*len(DESIGNS),rows=rows,software_only=True,Eye_reads=0,independence='Separate exhaustive forward word/key enumeration and direct wheel simulation within one executor; not independent researchers.'))
+    clock('stage3_controls_complete',reduced=12*len(DESIGNS),faults=2*len(DESIGNS))
     checkpoint('stage3 exhaustive consumer controls and two proved faults per design')
 if __name__=='__main__':run()

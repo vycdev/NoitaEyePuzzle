@@ -1,0 +1,1250 @@
+{
+  "Eye_reads": 0,
+  "designs": 7,
+  "independence": "Separate exhaustive forward word/key enumeration and direct wheel simulation within one executor; not independent researchers.",
+  "independently_proved_faults": 14,
+  "reduced_packets": 84,
+  "rows": [
+    {
+      "design": "NODE_RETURN",
+      "fullsize_unknown_key_software_controls": [
+        {
+          "all_returned_keys_reencrypt": true,
+          "case": 0,
+          "correct": 1008,
+          "key_count": 3,
+          "of": 1027,
+          "status": "SAT"
+        },
+        {
+          "all_returned_keys_reencrypt": true,
+          "case": 1,
+          "correct": 1027,
+          "key_count": 1,
+          "of": 1027,
+          "status": "SAT"
+        }
+      ],
+      "proved_faults": [
+        {
+          "bank": [
+            0,
+            1
+          ],
+          "kind": "MISSING_BANK_DIFFERENCE",
+          "missing": 2,
+          "positions": [
+            {
+              "body": 0,
+              "clock": 0,
+              "glyph": 0
+            },
+            {
+              "body": 0,
+              "clock": 2,
+              "glyph": 2
+            }
+          ],
+          "proof": "Both clocks use dial0; subtracting emissions would require missing to lie in B-B, independently enumerated absent."
+        },
+        {
+          "glyphs": [
+            0,
+            1,
+            2
+          ],
+          "kind": "RESET_PIGEONHOLE",
+          "proof": "All three reset clock0cells share one paid dial and at most2outputs. Three distinct glyphs are impossible for every legal dial.",
+          "source_bank_size": 2
+        }
+      ],
+      "reduced": [
+        {
+          "A": 2,
+          "accepted_keys": 2,
+          "all_keys": 25,
+          "all_words_per_body": 4,
+          "case": 0,
+          "exact_sets_equal": true,
+          "n": 5,
+          "period": 2
+        },
+        {
+          "A": 2,
+          "accepted_keys": 1,
+          "all_keys": 343,
+          "all_words_per_body": 8,
+          "case": 1,
+          "exact_sets_equal": true,
+          "n": 7,
+          "period": 3
+        },
+        {
+          "A": 2,
+          "accepted_keys": 1,
+          "all_keys": 25,
+          "all_words_per_body": 4,
+          "case": 2,
+          "exact_sets_equal": true,
+          "n": 5,
+          "period": 2
+        },
+        {
+          "A": 2,
+          "accepted_keys": 2,
+          "all_keys": 343,
+          "all_words_per_body": 8,
+          "case": 3,
+          "exact_sets_equal": true,
+          "n": 7,
+          "period": 3
+        },
+        {
+          "A": 2,
+          "accepted_keys": 4,
+          "all_keys": 25,
+          "all_words_per_body": 4,
+          "case": 4,
+          "exact_sets_equal": true,
+          "n": 5,
+          "period": 2
+        },
+        {
+          "A": 2,
+          "accepted_keys": 0,
+          "all_keys": 343,
+          "all_words_per_body": 8,
+          "case": 5,
+          "exact_sets_equal": true,
+          "n": 7,
+          "period": 3
+        },
+        {
+          "A": 2,
+          "accepted_keys": 2,
+          "all_keys": 25,
+          "all_words_per_body": 4,
+          "case": 6,
+          "exact_sets_equal": true,
+          "n": 5,
+          "period": 2
+        },
+        {
+          "A": 2,
+          "accepted_keys": 4,
+          "all_keys": 343,
+          "all_words_per_body": 8,
+          "case": 7,
+          "exact_sets_equal": true,
+          "n": 7,
+          "period": 3
+        },
+        {
+          "A": 2,
+          "accepted_keys": 1,
+          "all_keys": 25,
+          "all_words_per_body": 4,
+          "case": 8,
+          "exact_sets_equal": true,
+          "n": 5,
+          "period": 2
+        },
+        {
+          "A": 2,
+          "accepted_keys": 4,
+          "all_keys": 343,
+          "all_words_per_body": 8,
+          "case": 9,
+          "exact_sets_equal": true,
+          "n": 7,
+          "period": 3
+        },
+        {
+          "A": 2,
+          "accepted_keys": 2,
+          "all_keys": 25,
+          "all_words_per_body": 4,
+          "case": 10,
+          "exact_sets_equal": true,
+          "n": 5,
+          "period": 2
+        },
+        {
+          "A": 2,
+          "accepted_keys": 0,
+          "all_keys": 343,
+          "all_words_per_body": 8,
+          "case": 11,
+          "exact_sets_equal": true,
+          "n": 7,
+          "period": 3
+        }
+      ],
+      "selected": true
+    },
+    {
+      "design": "XYLEM_BRANCH",
+      "fullsize_unknown_key_software_controls": [
+        {
+          "all_returned_keys_reencrypt": true,
+          "case": 0,
+          "correct": 983,
+          "key_count": 20,
+          "of": 1027,
+          "status": "SAT"
+        },
+        {
+          "all_returned_keys_reencrypt": true,
+          "case": 1,
+          "correct": 990,
+          "key_count": 24,
+          "of": 1027,
+          "status": "SAT"
+        }
+      ],
+      "proved_faults": [
+        {
+          "bank": [
+            0,
+            1
+          ],
+          "kind": "MISSING_BANK_DIFFERENCE",
+          "missing": 2,
+          "positions": [
+            {
+              "body": 0,
+              "clock": 0,
+              "glyph": 0
+            },
+            {
+              "body": 0,
+              "clock": 2,
+              "glyph": 2
+            }
+          ],
+          "proof": "Both clocks use dial0; subtracting emissions would require missing to lie in B-B, independently enumerated absent."
+        },
+        {
+          "glyphs": [
+            0,
+            1,
+            2
+          ],
+          "kind": "RESET_PIGEONHOLE",
+          "proof": "All three reset clock0cells share one paid dial and at most2outputs. Three distinct glyphs are impossible for every legal dial.",
+          "source_bank_size": 2
+        }
+      ],
+      "reduced": [
+        {
+          "A": 2,
+          "accepted_keys": 1,
+          "all_keys": 25,
+          "all_words_per_body": 4,
+          "case": 0,
+          "exact_sets_equal": true,
+          "n": 5,
+          "period": 2
+        },
+        {
+          "A": 2,
+          "accepted_keys": 2,
+          "all_keys": 343,
+          "all_words_per_body": 8,
+          "case": 1,
+          "exact_sets_equal": true,
+          "n": 7,
+          "period": 3
+        },
+        {
+          "A": 2,
+          "accepted_keys": 1,
+          "all_keys": 25,
+          "all_words_per_body": 4,
+          "case": 2,
+          "exact_sets_equal": true,
+          "n": 5,
+          "period": 2
+        },
+        {
+          "A": 2,
+          "accepted_keys": 4,
+          "all_keys": 343,
+          "all_words_per_body": 8,
+          "case": 3,
+          "exact_sets_equal": true,
+          "n": 7,
+          "period": 3
+        },
+        {
+          "A": 2,
+          "accepted_keys": 2,
+          "all_keys": 25,
+          "all_words_per_body": 4,
+          "case": 4,
+          "exact_sets_equal": true,
+          "n": 5,
+          "period": 2
+        },
+        {
+          "A": 2,
+          "accepted_keys": 8,
+          "all_keys": 343,
+          "all_words_per_body": 8,
+          "case": 5,
+          "exact_sets_equal": true,
+          "n": 7,
+          "period": 3
+        },
+        {
+          "A": 2,
+          "accepted_keys": 1,
+          "all_keys": 25,
+          "all_words_per_body": 4,
+          "case": 6,
+          "exact_sets_equal": true,
+          "n": 5,
+          "period": 2
+        },
+        {
+          "A": 2,
+          "accepted_keys": 2,
+          "all_keys": 343,
+          "all_words_per_body": 8,
+          "case": 7,
+          "exact_sets_equal": true,
+          "n": 7,
+          "period": 3
+        },
+        {
+          "A": 2,
+          "accepted_keys": 0,
+          "all_keys": 25,
+          "all_words_per_body": 4,
+          "case": 8,
+          "exact_sets_equal": true,
+          "n": 5,
+          "period": 2
+        },
+        {
+          "A": 2,
+          "accepted_keys": 2,
+          "all_keys": 343,
+          "all_words_per_body": 8,
+          "case": 9,
+          "exact_sets_equal": true,
+          "n": 7,
+          "period": 3
+        },
+        {
+          "A": 2,
+          "accepted_keys": 1,
+          "all_keys": 25,
+          "all_words_per_body": 4,
+          "case": 10,
+          "exact_sets_equal": true,
+          "n": 5,
+          "period": 2
+        },
+        {
+          "A": 2,
+          "accepted_keys": 2,
+          "all_keys": 343,
+          "all_words_per_body": 8,
+          "case": 11,
+          "exact_sets_equal": true,
+          "n": 7,
+          "period": 3
+        }
+      ],
+      "selected": true
+    },
+    {
+      "design": "XYLEM_INTERLEAVE",
+      "fullsize_unknown_key_software_controls": [
+        {
+          "all_returned_keys_reencrypt": true,
+          "case": 0,
+          "correct": 1027,
+          "key_count": 16,
+          "of": 1027,
+          "status": "SAT"
+        },
+        {
+          "all_returned_keys_reencrypt": true,
+          "case": 1,
+          "correct": 1019,
+          "key_count": 4,
+          "of": 1027,
+          "status": "SAT"
+        }
+      ],
+      "proved_faults": [
+        {
+          "bank": [
+            0,
+            2
+          ],
+          "kind": "MISSING_BANK_DIFFERENCE",
+          "missing": 1,
+          "positions": [
+            {
+              "body": 0,
+              "clock": 0,
+              "glyph": 0
+            },
+            {
+              "body": 0,
+              "clock": 2,
+              "glyph": 1
+            }
+          ],
+          "proof": "Both clocks use dial0; subtracting emissions would require missing to lie in B-B, independently enumerated absent."
+        },
+        {
+          "glyphs": [
+            0,
+            1,
+            2
+          ],
+          "kind": "RESET_PIGEONHOLE",
+          "proof": "All three reset clock0cells share one paid dial and at most2outputs. Three distinct glyphs are impossible for every legal dial.",
+          "source_bank_size": 2
+        }
+      ],
+      "reduced": [
+        {
+          "A": 2,
+          "accepted_keys": 2,
+          "all_keys": 25,
+          "all_words_per_body": 4,
+          "case": 0,
+          "exact_sets_equal": true,
+          "n": 5,
+          "period": 2
+        },
+        {
+          "A": 2,
+          "accepted_keys": 8,
+          "all_keys": 343,
+          "all_words_per_body": 8,
+          "case": 1,
+          "exact_sets_equal": true,
+          "n": 7,
+          "period": 3
+        },
+        {
+          "A": 2,
+          "accepted_keys": 2,
+          "all_keys": 25,
+          "all_words_per_body": 4,
+          "case": 2,
+          "exact_sets_equal": true,
+          "n": 5,
+          "period": 2
+        },
+        {
+          "A": 2,
+          "accepted_keys": 4,
+          "all_keys": 343,
+          "all_words_per_body": 8,
+          "case": 3,
+          "exact_sets_equal": true,
+          "n": 7,
+          "period": 3
+        },
+        {
+          "A": 2,
+          "accepted_keys": 4,
+          "all_keys": 25,
+          "all_words_per_body": 4,
+          "case": 4,
+          "exact_sets_equal": true,
+          "n": 5,
+          "period": 2
+        },
+        {
+          "A": 2,
+          "accepted_keys": 1,
+          "all_keys": 343,
+          "all_words_per_body": 8,
+          "case": 5,
+          "exact_sets_equal": true,
+          "n": 7,
+          "period": 3
+        },
+        {
+          "A": 2,
+          "accepted_keys": 2,
+          "all_keys": 25,
+          "all_words_per_body": 4,
+          "case": 6,
+          "exact_sets_equal": true,
+          "n": 5,
+          "period": 2
+        },
+        {
+          "A": 2,
+          "accepted_keys": 4,
+          "all_keys": 343,
+          "all_words_per_body": 8,
+          "case": 7,
+          "exact_sets_equal": true,
+          "n": 7,
+          "period": 3
+        },
+        {
+          "A": 2,
+          "accepted_keys": 0,
+          "all_keys": 25,
+          "all_words_per_body": 4,
+          "case": 8,
+          "exact_sets_equal": true,
+          "n": 5,
+          "period": 2
+        },
+        {
+          "A": 2,
+          "accepted_keys": 1,
+          "all_keys": 343,
+          "all_words_per_body": 8,
+          "case": 9,
+          "exact_sets_equal": true,
+          "n": 7,
+          "period": 3
+        },
+        {
+          "A": 2,
+          "accepted_keys": 4,
+          "all_keys": 25,
+          "all_words_per_body": 4,
+          "case": 10,
+          "exact_sets_equal": true,
+          "n": 5,
+          "period": 2
+        },
+        {
+          "A": 2,
+          "accepted_keys": 0,
+          "all_keys": 343,
+          "all_words_per_body": 8,
+          "case": 11,
+          "exact_sets_equal": true,
+          "n": 7,
+          "period": 3
+        }
+      ],
+      "selected": true
+    },
+    {
+      "design": "XYLEM_RECOVER",
+      "fullsize_unknown_key_software_controls": [
+        {
+          "all_returned_keys_reencrypt": true,
+          "case": 0,
+          "correct": 941,
+          "key_count": 128,
+          "of": 1027,
+          "status": "SAT"
+        },
+        {
+          "all_returned_keys_reencrypt": true,
+          "case": 1,
+          "correct": 1000,
+          "key_count": 6,
+          "of": 1027,
+          "status": "SAT"
+        }
+      ],
+      "proved_faults": [
+        {
+          "bank": [
+            0,
+            4
+          ],
+          "kind": "MISSING_BANK_DIFFERENCE",
+          "missing": 2,
+          "positions": [
+            {
+              "body": 0,
+              "clock": 0,
+              "glyph": 0
+            },
+            {
+              "body": 0,
+              "clock": 2,
+              "glyph": 2
+            }
+          ],
+          "proof": "Both clocks use dial0; subtracting emissions would require missing to lie in B-B, independently enumerated absent."
+        },
+        {
+          "glyphs": [
+            0,
+            1,
+            2
+          ],
+          "kind": "RESET_PIGEONHOLE",
+          "proof": "All three reset clock0cells share one paid dial and at most2outputs. Three distinct glyphs are impossible for every legal dial.",
+          "source_bank_size": 2
+        }
+      ],
+      "reduced": [
+        {
+          "A": 2,
+          "accepted_keys": 1,
+          "all_keys": 25,
+          "all_words_per_body": 4,
+          "case": 0,
+          "exact_sets_equal": true,
+          "n": 5,
+          "period": 2
+        },
+        {
+          "A": 2,
+          "accepted_keys": 4,
+          "all_keys": 343,
+          "all_words_per_body": 8,
+          "case": 1,
+          "exact_sets_equal": true,
+          "n": 7,
+          "period": 3
+        },
+        {
+          "A": 2,
+          "accepted_keys": 2,
+          "all_keys": 25,
+          "all_words_per_body": 4,
+          "case": 2,
+          "exact_sets_equal": true,
+          "n": 5,
+          "period": 2
+        },
+        {
+          "A": 2,
+          "accepted_keys": 2,
+          "all_keys": 343,
+          "all_words_per_body": 8,
+          "case": 3,
+          "exact_sets_equal": true,
+          "n": 7,
+          "period": 3
+        },
+        {
+          "A": 2,
+          "accepted_keys": 4,
+          "all_keys": 25,
+          "all_words_per_body": 4,
+          "case": 4,
+          "exact_sets_equal": true,
+          "n": 5,
+          "period": 2
+        },
+        {
+          "A": 2,
+          "accepted_keys": 1,
+          "all_keys": 343,
+          "all_words_per_body": 8,
+          "case": 5,
+          "exact_sets_equal": true,
+          "n": 7,
+          "period": 3
+        },
+        {
+          "A": 2,
+          "accepted_keys": 2,
+          "all_keys": 25,
+          "all_words_per_body": 4,
+          "case": 6,
+          "exact_sets_equal": true,
+          "n": 5,
+          "period": 2
+        },
+        {
+          "A": 2,
+          "accepted_keys": 4,
+          "all_keys": 343,
+          "all_words_per_body": 8,
+          "case": 7,
+          "exact_sets_equal": true,
+          "n": 7,
+          "period": 3
+        },
+        {
+          "A": 2,
+          "accepted_keys": 2,
+          "all_keys": 25,
+          "all_words_per_body": 4,
+          "case": 8,
+          "exact_sets_equal": true,
+          "n": 5,
+          "period": 2
+        },
+        {
+          "A": 2,
+          "accepted_keys": 2,
+          "all_keys": 343,
+          "all_words_per_body": 8,
+          "case": 9,
+          "exact_sets_equal": true,
+          "n": 7,
+          "period": 3
+        },
+        {
+          "A": 2,
+          "accepted_keys": 1,
+          "all_keys": 25,
+          "all_words_per_body": 4,
+          "case": 10,
+          "exact_sets_equal": true,
+          "n": 5,
+          "period": 2
+        },
+        {
+          "A": 2,
+          "accepted_keys": 2,
+          "all_keys": 343,
+          "all_words_per_body": 8,
+          "case": 11,
+          "exact_sets_equal": true,
+          "n": 7,
+          "period": 3
+        }
+      ],
+      "selected": true
+    },
+    {
+      "design": "EXINE_DIVISOR",
+      "fullsize_unknown_key_software_controls": [
+        {
+          "all_returned_keys_reencrypt": true,
+          "case": 0,
+          "correct": 1008,
+          "key_count": 128,
+          "of": 1027,
+          "status": "SAT"
+        },
+        {
+          "all_returned_keys_reencrypt": true,
+          "case": 1,
+          "correct": 1027,
+          "key_count": 2,
+          "of": 1027,
+          "status": "SAT"
+        }
+      ],
+      "proved_faults": [
+        {
+          "bank": [
+            0,
+            1
+          ],
+          "kind": "MISSING_BANK_DIFFERENCE",
+          "missing": 2,
+          "positions": [
+            {
+              "body": 0,
+              "clock": 0,
+              "glyph": 0
+            },
+            {
+              "body": 0,
+              "clock": 2,
+              "glyph": 2
+            }
+          ],
+          "proof": "Both clocks use dial0; subtracting emissions would require missing to lie in B-B, independently enumerated absent."
+        },
+        {
+          "glyphs": [
+            0,
+            1,
+            2
+          ],
+          "kind": "RESET_PIGEONHOLE",
+          "proof": "All three reset clock0cells share one paid dial and at most2outputs. Three distinct glyphs are impossible for every legal dial.",
+          "source_bank_size": 2
+        }
+      ],
+      "reduced": [
+        {
+          "A": 2,
+          "accepted_keys": 4,
+          "all_keys": 25,
+          "all_words_per_body": 4,
+          "case": 0,
+          "exact_sets_equal": true,
+          "n": 5,
+          "period": 2
+        },
+        {
+          "A": 2,
+          "accepted_keys": 4,
+          "all_keys": 343,
+          "all_words_per_body": 8,
+          "case": 1,
+          "exact_sets_equal": true,
+          "n": 7,
+          "period": 3
+        },
+        {
+          "A": 2,
+          "accepted_keys": 2,
+          "all_keys": 25,
+          "all_words_per_body": 4,
+          "case": 2,
+          "exact_sets_equal": true,
+          "n": 5,
+          "period": 2
+        },
+        {
+          "A": 2,
+          "accepted_keys": 4,
+          "all_keys": 343,
+          "all_words_per_body": 8,
+          "case": 3,
+          "exact_sets_equal": true,
+          "n": 7,
+          "period": 3
+        },
+        {
+          "A": 2,
+          "accepted_keys": 4,
+          "all_keys": 25,
+          "all_words_per_body": 4,
+          "case": 4,
+          "exact_sets_equal": true,
+          "n": 5,
+          "period": 2
+        },
+        {
+          "A": 2,
+          "accepted_keys": 0,
+          "all_keys": 343,
+          "all_words_per_body": 8,
+          "case": 5,
+          "exact_sets_equal": true,
+          "n": 7,
+          "period": 3
+        },
+        {
+          "A": 2,
+          "accepted_keys": 1,
+          "all_keys": 25,
+          "all_words_per_body": 4,
+          "case": 6,
+          "exact_sets_equal": true,
+          "n": 5,
+          "period": 2
+        },
+        {
+          "A": 2,
+          "accepted_keys": 4,
+          "all_keys": 343,
+          "all_words_per_body": 8,
+          "case": 7,
+          "exact_sets_equal": true,
+          "n": 7,
+          "period": 3
+        },
+        {
+          "A": 2,
+          "accepted_keys": 0,
+          "all_keys": 25,
+          "all_words_per_body": 4,
+          "case": 8,
+          "exact_sets_equal": true,
+          "n": 5,
+          "period": 2
+        },
+        {
+          "A": 2,
+          "accepted_keys": 2,
+          "all_keys": 343,
+          "all_words_per_body": 8,
+          "case": 9,
+          "exact_sets_equal": true,
+          "n": 7,
+          "period": 3
+        },
+        {
+          "A": 2,
+          "accepted_keys": 2,
+          "all_keys": 25,
+          "all_words_per_body": 4,
+          "case": 10,
+          "exact_sets_equal": true,
+          "n": 5,
+          "period": 2
+        },
+        {
+          "A": 2,
+          "accepted_keys": 0,
+          "all_keys": 343,
+          "all_words_per_body": 8,
+          "case": 11,
+          "exact_sets_equal": true,
+          "n": 7,
+          "period": 3
+        }
+      ],
+      "selected": true
+    },
+    {
+      "design": "EXINE_APERTURE",
+      "fullsize_unknown_key_software_controls": [
+        {
+          "all_returned_keys_reencrypt": true,
+          "case": 0,
+          "correct": 991,
+          "key_count": 192,
+          "of": 1027,
+          "status": "SAT"
+        },
+        {
+          "all_returned_keys_reencrypt": true,
+          "case": 1,
+          "correct": 1027,
+          "key_count": 4,
+          "of": 1027,
+          "status": "SAT"
+        }
+      ],
+      "proved_faults": [
+        {
+          "bank": [
+            0,
+            1
+          ],
+          "kind": "MISSING_BANK_DIFFERENCE",
+          "missing": 2,
+          "positions": [
+            {
+              "body": 0,
+              "clock": 0,
+              "glyph": 0
+            },
+            {
+              "body": 0,
+              "clock": 2,
+              "glyph": 2
+            }
+          ],
+          "proof": "Both clocks use dial0; subtracting emissions would require missing to lie in B-B, independently enumerated absent."
+        },
+        {
+          "glyphs": [
+            0,
+            1,
+            2
+          ],
+          "kind": "RESET_PIGEONHOLE",
+          "proof": "All three reset clock0cells share one paid dial and at most2outputs. Three distinct glyphs are impossible for every legal dial.",
+          "source_bank_size": 2
+        }
+      ],
+      "reduced": [
+        {
+          "A": 2,
+          "accepted_keys": 1,
+          "all_keys": 25,
+          "all_words_per_body": 4,
+          "case": 0,
+          "exact_sets_equal": true,
+          "n": 5,
+          "period": 2
+        },
+        {
+          "A": 2,
+          "accepted_keys": 4,
+          "all_keys": 343,
+          "all_words_per_body": 8,
+          "case": 1,
+          "exact_sets_equal": true,
+          "n": 7,
+          "period": 3
+        },
+        {
+          "A": 2,
+          "accepted_keys": 0,
+          "all_keys": 25,
+          "all_words_per_body": 4,
+          "case": 2,
+          "exact_sets_equal": true,
+          "n": 5,
+          "period": 2
+        },
+        {
+          "A": 2,
+          "accepted_keys": 4,
+          "all_keys": 343,
+          "all_words_per_body": 8,
+          "case": 3,
+          "exact_sets_equal": true,
+          "n": 7,
+          "period": 3
+        },
+        {
+          "A": 2,
+          "accepted_keys": 2,
+          "all_keys": 25,
+          "all_words_per_body": 4,
+          "case": 4,
+          "exact_sets_equal": true,
+          "n": 5,
+          "period": 2
+        },
+        {
+          "A": 2,
+          "accepted_keys": 0,
+          "all_keys": 343,
+          "all_words_per_body": 8,
+          "case": 5,
+          "exact_sets_equal": true,
+          "n": 7,
+          "period": 3
+        },
+        {
+          "A": 2,
+          "accepted_keys": 1,
+          "all_keys": 25,
+          "all_words_per_body": 4,
+          "case": 6,
+          "exact_sets_equal": true,
+          "n": 5,
+          "period": 2
+        },
+        {
+          "A": 2,
+          "accepted_keys": 8,
+          "all_keys": 343,
+          "all_words_per_body": 8,
+          "case": 7,
+          "exact_sets_equal": true,
+          "n": 7,
+          "period": 3
+        },
+        {
+          "A": 2,
+          "accepted_keys": 2,
+          "all_keys": 25,
+          "all_words_per_body": 4,
+          "case": 8,
+          "exact_sets_equal": true,
+          "n": 5,
+          "period": 2
+        },
+        {
+          "A": 2,
+          "accepted_keys": 1,
+          "all_keys": 343,
+          "all_words_per_body": 8,
+          "case": 9,
+          "exact_sets_equal": true,
+          "n": 7,
+          "period": 3
+        },
+        {
+          "A": 2,
+          "accepted_keys": 2,
+          "all_keys": 25,
+          "all_words_per_body": 4,
+          "case": 10,
+          "exact_sets_equal": true,
+          "n": 5,
+          "period": 2
+        },
+        {
+          "A": 2,
+          "accepted_keys": 0,
+          "all_keys": 343,
+          "all_words_per_body": 8,
+          "case": 11,
+          "exact_sets_equal": true,
+          "n": 7,
+          "period": 3
+        }
+      ],
+      "selected": true
+    },
+    {
+      "design": "EXINE_RETURN",
+      "fullsize_unknown_key_software_controls": [
+        {
+          "all_returned_keys_reencrypt": true,
+          "case": 0,
+          "correct": 972,
+          "key_count": 32,
+          "of": 1027,
+          "status": "SAT"
+        },
+        {
+          "all_returned_keys_reencrypt": true,
+          "case": 1,
+          "correct": 982,
+          "key_count": 96,
+          "of": 1027,
+          "status": "SAT"
+        }
+      ],
+      "proved_faults": [
+        {
+          "bank": [
+            0,
+            2
+          ],
+          "kind": "MISSING_BANK_DIFFERENCE",
+          "missing": 1,
+          "positions": [
+            {
+              "body": 0,
+              "clock": 0,
+              "glyph": 0
+            },
+            {
+              "body": 0,
+              "clock": 2,
+              "glyph": 1
+            }
+          ],
+          "proof": "Both clocks use dial0; subtracting emissions would require missing to lie in B-B, independently enumerated absent."
+        },
+        {
+          "glyphs": [
+            0,
+            1,
+            2
+          ],
+          "kind": "RESET_PIGEONHOLE",
+          "proof": "All three reset clock0cells share one paid dial and at most2outputs. Three distinct glyphs are impossible for every legal dial.",
+          "source_bank_size": 2
+        }
+      ],
+      "reduced": [
+        {
+          "A": 2,
+          "accepted_keys": 2,
+          "all_keys": 25,
+          "all_words_per_body": 4,
+          "case": 0,
+          "exact_sets_equal": true,
+          "n": 5,
+          "period": 2
+        },
+        {
+          "A": 2,
+          "accepted_keys": 1,
+          "all_keys": 343,
+          "all_words_per_body": 8,
+          "case": 1,
+          "exact_sets_equal": true,
+          "n": 7,
+          "period": 3
+        },
+        {
+          "A": 2,
+          "accepted_keys": 0,
+          "all_keys": 25,
+          "all_words_per_body": 4,
+          "case": 2,
+          "exact_sets_equal": true,
+          "n": 5,
+          "period": 2
+        },
+        {
+          "A": 2,
+          "accepted_keys": 1,
+          "all_keys": 343,
+          "all_words_per_body": 8,
+          "case": 3,
+          "exact_sets_equal": true,
+          "n": 7,
+          "period": 3
+        },
+        {
+          "A": 2,
+          "accepted_keys": 2,
+          "all_keys": 25,
+          "all_words_per_body": 4,
+          "case": 4,
+          "exact_sets_equal": true,
+          "n": 5,
+          "period": 2
+        },
+        {
+          "A": 2,
+          "accepted_keys": 2,
+          "all_keys": 343,
+          "all_words_per_body": 8,
+          "case": 5,
+          "exact_sets_equal": true,
+          "n": 7,
+          "period": 3
+        },
+        {
+          "A": 2,
+          "accepted_keys": 2,
+          "all_keys": 25,
+          "all_words_per_body": 4,
+          "case": 6,
+          "exact_sets_equal": true,
+          "n": 5,
+          "period": 2
+        },
+        {
+          "A": 2,
+          "accepted_keys": 4,
+          "all_keys": 343,
+          "all_words_per_body": 8,
+          "case": 7,
+          "exact_sets_equal": true,
+          "n": 7,
+          "period": 3
+        },
+        {
+          "A": 2,
+          "accepted_keys": 2,
+          "all_keys": 25,
+          "all_words_per_body": 4,
+          "case": 8,
+          "exact_sets_equal": true,
+          "n": 5,
+          "period": 2
+        },
+        {
+          "A": 2,
+          "accepted_keys": 1,
+          "all_keys": 343,
+          "all_words_per_body": 8,
+          "case": 9,
+          "exact_sets_equal": true,
+          "n": 7,
+          "period": 3
+        },
+        {
+          "A": 2,
+          "accepted_keys": 4,
+          "all_keys": 25,
+          "all_words_per_body": 4,
+          "case": 10,
+          "exact_sets_equal": true,
+          "n": 5,
+          "period": 2
+        },
+        {
+          "A": 2,
+          "accepted_keys": 0,
+          "all_keys": 343,
+          "all_words_per_body": 8,
+          "case": 11,
+          "exact_sets_equal": true,
+          "n": 7,
+          "period": 3
+        }
+      ],
+      "selected": true
+    }
+  ],
+  "software_only": true,
+  "status": "PASS"
+}
