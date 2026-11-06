@@ -92,8 +92,8 @@ def main():
             matching_rows.append(dict(case=i,n=n,legal_matchings=len(perms),edges=sum(x.bit_count()for x in dom),pass_=True))
         write(R/'CONTROLS1111.json',dict(status='PASS',reduced=reduced,reduced_packets=len(reduced),namings_examined=sum(r['namings_examined']for r in reduced),source_words=sum(r['source_words']for r in reduced),slack_by_arm={arm:sum(r['slack']for r in reduced if r['arm']==arm)for arm in ['L','W']},full=full,full_characters=sum(x['characters']for x in full),faults=faults,mutants=mutants,matching=matching_rows))
         clock('stage1_controls_complete',status='PASS',reduced=len(reduced),full=len(full),faults=len(faults))
-        checkpoint('stage 1 exhaustive tick and naming controls pass')
     except Exception as e:
         write(R/'CONTROLS1111.json',dict(status='TICKTIER_CONTROL_FAIL',error=repr(e),reduced=reduced,full=full,faults=faults,mutants=mutants,matching=matching_rows))
         raise
+    checkpoint('stage 1 exhaustive tick and naming controls pass')
 if __name__=='__main__':main()

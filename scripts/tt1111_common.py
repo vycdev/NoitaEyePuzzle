@@ -38,7 +38,7 @@ def clock(stage,**kw):
     return elapsed
 def checkpoint(message):
     paths=[str(p.relative_to(ROOT)) for p in (ROOT/'scripts').glob('tt1111_*')]+[str(R.relative_to(ROOT))]
-    paths += [p for p in ['notes/TICKTIER_20261106.md','notes/pending/step1111_IDEAS_ROWS.md'] if (ROOT/p).exists()]
+    paths += [p for p in ['generated/tt1111/.gitignore','notes/TICKTIER_20261106.md','notes/pending/step1111_IDEAS_ROWS.md'] if (ROOT/p).exists()]
     subprocess.run(['git','add','--',*paths],check=True)
     subprocess.run([PY,'-B','scripts/check_artifact_budget.py'],check=True)
     subprocess.run(['git','diff','--cached','--check'],check=True)

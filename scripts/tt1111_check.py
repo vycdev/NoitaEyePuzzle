@@ -27,6 +27,25 @@ def matching(dom,n,prune=True):
             if reach[g]&(1<<k):reach[g]|=reach[k]
     return [sum(1<<x for x in indices(dom[g])if reach[owner[x]]&(1<<g))for g in range(n)]
 
+@lru_cache(4)
+def adjacent_tables(model,lengths):
+    """Transpose endpoint supports once; bitsets replace a quadratic site loop."""
+    m=json.loads(model);out=[]
+    for b,h in enumerate(lengths):
+        p=charts(m['n'],tuple(m['bank']),m['switch'],b);body=[]
+        for t in range(h):
+            row=[]
+            for k in range(t+1):
+                z=o=0
+                for a,v in enumerate(m['bank']):
+                    x=(v+t+k)%m['n'];x=p[x]if t>=m['switch']else x
+                    if a in m['R']:o|=1<<x
+                    else:z|=1<<x
+                row.append((z,o))
+            body.append(row)
+        out.append(body)
+    return out
+
 class TickTier:
     def __init__(self,m,ct,facts=None,naming=None,prefix=None,cap=15):
         self.start=time.monotonic();self.cap=cap;self.m=m;self.ct=ct;self.n=m['n']
@@ -93,14 +112,16 @@ class TickTier:
     def adjacent(self,b,t):
         """Exact adjacent distinct-glyph endpoint supports; other history free."""
         g=self.ct[b][t];h=self.ct[b][t+1];d0=self.D[g];d1=self.D[h];keep0=keep1=0
-        # For each possible physical first site and rank-class, the next clock
-        # has exactly one value. The second rank may be anything compatible.
-        for x in indices(d0):
-            z0,z1=self.M[b][t][x];nextk=((z0&self.Q[b][t])|((z1&self.Q[b][t])<<1))&self.Q[b][t+1]
-            if not nextk:continue
-            for y in indices(d1&~(1<<x)):
-                w0,w1=self.M[b][t+1][y]
-                if nextk&(w0|w1):keep0|=1<<x;keep1|=1<<y
+        if not hasattr(self,'H'):self.H=adjacent_tables(canon(self.m),tuple(self.h))
+        for k in indices(self.Q[b][t]):
+            for bit,first in enumerate(self.H[b][t][k]):
+                nk=k+bit
+                if not self.Q[b][t+1]&(1<<nk):continue
+                second=self.H[b][t+1][nk][0]|self.H[b][t+1][nk][1]
+                first&=d0;second&=d1
+                if not first or not second:continue
+                keep0|=first if second&(second-1)else first&~second
+                keep1|=second if first&(first-1)else second&~first
         return keep0,keep1
 
     def tier_a(self):
