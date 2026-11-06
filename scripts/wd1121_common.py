@@ -3,7 +3,8 @@ import os,sys
 sys.dont_write_bytecode=True
 from pathlib import Path
 ROOT=Path(__file__).resolve().parents[1]
-G=ROOT/'generated/wd1121';R=ROOT/'results/widen_1121_20261106'
+G=Path(os.environ.get('WD1121_GENERATED',str(ROOT/'generated/wd1121'))).resolve();R=ROOT/'results/widen_1121_20261106'
+assert G.is_relative_to(ROOT/'generated'),'Allbulkandcachewritesmustberepositorygeneratedlocal'
 for p in [G,R,G/'tmp',G/'cache',G/'inputs',G/'answers',G/'outputs',G/'books']:p.mkdir(parents=True,exist_ok=True)
 (G/'.gitignore').write_text('*\n')
 for k in ['OMP_NUM_THREADS','OPENBLAS_NUM_THREADS','MKL_NUM_THREADS','VECLIB_MAXIMUM_THREADS','NUMEXPR_NUM_THREADS','BLIS_NUM_THREADS','UV_THREADPOOL_SIZE']:os.environ[k]='1'

@@ -1,0 +1,12 @@
+{
+  "status": "PROSPECTIVE_BEFORE_PILOT_OUTPUT_SEALS_AND_GRADING",
+  "pilot_cap_seconds_unchanged": 30,
+  "Eye_cap_seconds": 30,
+  "external_worker_slot_seconds": 35,
+  "serial_reserve_seconds": 60,
+  "workers": 2,
+  "Eye_census_budget_seconds": 2100,
+  "maximum_chosen_pairs": 23,
+  "rule": "Sort widest powered pairs by maximum measured pilot call time, then candidate count/family/model. Five calls per pair. ceil(5*pairs/2)*35+60 must fit2100seconds. Remaining powered pairs get an unsubmitted40hourdraft. Recount pricing after the ladder; no pilot model, call cap, output or success rule changes.",
+  "reason": "Conservatively include subprocess timeout and orchestration allowance in the35minuteEye price. This tightens the initial30secondnative-only price before any pilot grading or Eye access."
+}

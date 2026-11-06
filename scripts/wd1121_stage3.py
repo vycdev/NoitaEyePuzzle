@@ -61,7 +61,7 @@ def grade_case(row,pc,nc):
      z=json.loads(line)
      if z['hidden']==ans['hidden'] and z['key']==ans['q'] and z['naming']==ans['naming'] and z['text']==ans['plaintext']:retained=True
  if w:
-  correct=sum(a==b for a,b in zip(sum(ans['plaintext'],[]),sum(w['text'],[])));re=physical_literal_d(row['model'],w['key'],w['text'],w['naming'],w['D'])==ct;assert re
+  correct=sum(a==b for a,b in zip(sum(ans['plaintext'],[]),sum(w['text'],[])));legal=sorted(w['naming'])==list(range(83)) and 0<=w['key']<83 and 0<=w['hidden']<row['count'] and w['D']==list(catalogue(row['model'],row['family'])[w['hidden']]);re=legal and physical_literal_d(row['model'],w['key'],w['text'],w['naming'],w['D'])==ct;assert re
   res=[(b,t) for b,(a,c) in enumerate(zip(ans['plaintext'],w['text'])) for t,(x,y) in enumerate(zip(a,c)) if x!=y]
   vf=features(w['text']);vi=independent_features(w['text']);assert all(abs(vf[k]-vi[k])<1e-7 for k in vf)
  else:vf=None
@@ -99,8 +99,8 @@ def finish():
  # This cap is identical in the subsequent gate and frozen Eye decode.
  good=[dict(x['widest'],pair_index=x['pair_index']) for x in widest if x['widest']]
  good.sort(key=lambda x:(max(x['seconds']+x['null_seconds']),x['count'],x['family'],x['model']))
- maxpairs=2*2100//(5*PILOT_CAP);chosen=good[:maxpairs];deferred=good[maxpairs:];price=math.ceil(5*len(chosen)/2)*PILOT_CAP
- write(R/'POWER1121.json',dict(status='COMPLETE',widest=widest,chosen=chosen,deferred=deferred,POWERED=len(good),PRICED=price<=2100,conservative_two_worker_price_seconds=price,per_call_cap=PILOT_CAP,Eye_parent_nulls_per_pair=4,workers=2,budget_seconds=2100,owner_gate_credit=0,Eye_reads=0,verdict='POWERED_PRICED' if chosen else 'WIDEN_WALL'))
+ maxpairs=2*(2100-60)//(5*(PILOT_CAP+5));chosen=good[:maxpairs];deferred=good[maxpairs:];price=math.ceil(5*len(chosen)/2)*(PILOT_CAP+5)+60 if chosen else 0
+ write(R/'POWER1121.json',dict(status='COMPLETE',widest=widest,chosen=chosen,deferred=deferred,POWERED=len(good),PRICED=price<=2100,conservative_two_worker_price_seconds=price,per_call_cap=PILOT_CAP,external_slot_seconds=PILOT_CAP+5,serial_reserve_seconds=60,Eye_parent_nulls_per_pair=4,workers=2,budget_seconds=2100,owner_gate_credit=0,Eye_reads=0,verdict='POWERED_PRICED' if chosen else 'WIDEN_WALL'))
  if deferred:
   write(R/'REQUEST_DRAFT_1121_READY.json',dict(status='DRAFT_NOT_SUBMITTED',pairs=deferred,conservative_two_worker_seconds=math.ceil(5*len(deferred)/2)*PILOT_CAP,fits40hours=math.ceil(5*len(deferred)/2)*PILOT_CAP<=144000,no_queue_mutation=True,no_Eye_inputs_attached=True))
  clock('stage3_complete',powered=len(good),chosen=len(chosen),deferred=len(deferred),price_seconds=price);checkpoint('stage3 widest powered rungs walls and two-worker Eye pricing')
