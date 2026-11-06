@@ -1,5 +1,42 @@
 {
-  "deferred": [],
-  "rows": [],
-  "rule": "Only step-final-close committed on origin/main; 1109 content remains forbidden until its final close. No pending payload duplicated."
+  "deferred": [
+    {
+      "path": "notes/pending/step1114_IDEAS_ROWS.md",
+      "reason": "No final close commit for this pending payload is on origin/main"
+    }
+  ],
+  "origin_main_snapshot": "de1469a0813821d2ee98c8d85475b396be720e51",
+  "rows": [
+    {
+      "bytes": 887,
+      "on_origin_main": true,
+      "path": "notes/pending/step1105_IDEAS_ROWS.md",
+      "sha256": "5c10245ea0f13eacd1b404c2da7bdff30a6d5bd98b0395adb8f8c02ff8cedb52"
+    },
+    {
+      "bytes": 1542,
+      "on_origin_main": true,
+      "path": "notes/pending/step1109_IDEAS_ROWS.md",
+      "sha256": "0eec81d93f936853f71a825266931f03cdfb40ad29f7bb7b44a7658d67c90f8c"
+    },
+    {
+      "bytes": 1059,
+      "on_origin_main": true,
+      "path": "notes/pending/step1111_IDEAS_ROWS.md",
+      "sha256": "710cbfa7b9aa5dfdbc986155793a218c47df4d943fa5c1556857c0aded81cfdb"
+    },
+    {
+      "bytes": 1424,
+      "on_origin_main": true,
+      "path": "notes/pending/step1112_IDEAS_ROWS.md",
+      "sha256": "670cfffb6c9badd81923edf27f4e57b70a491bae211b31e42736d11f472a7ccf"
+    },
+    {
+      "bytes": 976,
+      "on_origin_main": true,
+      "path": "notes/pending/step1113_IDEAS_ROWS.md",
+      "sha256": "8a89769173656a33029bf093cfdef491ea307bba6e1aae47fe1862092801cc08"
+    }
+  ],
+  "rule": "Only step-final-close committed on origin/main; 1109 content remains forbidden until its final close. Commit metadata may establish a close without requiring a second edit of the pending file. No pending payload duplicated."
 }

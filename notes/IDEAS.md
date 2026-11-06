@@ -1,3 +1,30 @@
+<!-- BEGIN_DAILY_STEP1110 -->
+## Daily summary — November 6, 2026, step 1110
+
+We built and checked a way to test decks with three or four possible moves without guessing the secret letter map.
+All 36 small exhaustive tests and 12 full-size planted messages passed, and 12 deliberately damaged messages were rejected.
+Five named three-move designs and the shared-endpoint family passed the synthetic power test, while the disjoint hidden-map family rejected only two of four scrambled controls.
+The frozen Eye test ruled out 953 of 993 settings and left 40 unresolved survivors, but none rejected enough scrambled controls to permit a recovery attempt.
+We certified 13 new types of minimal contradiction, found no readable Eye text, and will next test whether one shared letter map can improve the checker.
+<!-- END_DAILY_STEP1110 -->
+
+<!-- BEGIN_STEP1110 -->
+## Step 1110 — Sparse public actions and hidden letter maps
+
+|Date / Tier 1 / ID|Hypothesis, expected observation and test|Result and numerical scope|
+|---|---|---|
+|2026-11-06 / Tier 1 / 1110-CONTROL|Generalize exact necessary origin/action/naming constraints to K=3/4; no physical witness may be deleted.|PASS: 36 exhaustive reduced packets, 12 full plants, 12 proved one-cell faults; 1,000 k2 geometries / 4,000 reference calls; all 30 inherited 1104 cores and 43 distinct 1107 pair types replay. Relaxation slack 1/12 per K. [Report](KTIER_20261106.md).|
+|2026-11-06 / Tier 1 / 1110-CLASS|Enumerate every pair of sparse transpositions with arithmetic27 banks, reducing only proved symmetries.|69,741 translation orbits / 474,657,246 nominal geometries. Reflection reverses C and is retained. KCLASS1106 named extensions agree exactly. K4 controls pass but optional activation prices out.|
+|2026-11-06 / Tier 1 / 1110-POWER|Two fresh member plants and four strict1084 nulls per arm must retain plants and kill at least three nulls.|28/28 plants survive; 54/56 nulls die. U named five and shared-endpoint each 4/4 null DEAD; disjoint U 2/4 NO_POWER. All seven P arms 4/4, each an inherited two-action specialization.|
+|2026-11-06 / Tier 1 / 1110-PRICE|Frozen 1% sample, one worker, with a certificate-equivalent cache and preserved baseline prices.|COMPLETE: 226,028 shared + 4,520,546 disjoint calls, plus five singleton calls. 1,000 cache comparisons exact. Timing-only freeze selects 993 arm calls; forecast 2,422.569 s. Remainder draft only, not submitted.|
+|2026-11-06 / Tier 1 / 1110-EYE|Commit and push FREEZE1110 before one raw legality read; test every selected member and all four parent nulls.|953 DEAD: tier A 328 / tier B 625; 40 OPEN, 0 UNKNOWN. Null OPEN 65/63/52/40; powered Eye OPEN 0. 1,000 certificates and all 625 tier-B deaths independently checked; every OPEN checked. No readable text or independent SIGNAL.|
+|2026-11-06 / Tier 1 / 1110-CORE|A minimal single-glyph contradiction must have a full legal physical witness after every single deletion.|19 member cores / 13 distinct higher-order types certified with 71 independently replayed deletion witnesses; 12 reduced DP oracles pass. Three candidate minimalities unproved and excluded. Zero new pair types; no recovery credit.|
+|2026-11-06 / Tier 1 / 1110-GATE|Only an Eye OPEN member killing at least 3/4 parent nulls may reach census pricing, a fresh owner gate and one decode sweep.|Conditional branch closed: zero eligible members, census calls, recovery gates, selector calls or Eye decode sweeps. Owner 98% plus equivalence gate unchanged.|
+|2026-11-06 / Tier 1 / 1110-REPLAY|Verify sealed seeds, observed verdicts, original prefixes and physical proof witnesses before delivery.|PASS: 40 full plants / 41,080 characters, 36 reduced packets, 60 exact null packets/history, all price ranks, 71 proof witnesses. JSON tuple/list harness comparison repaired with byte-identical evidence; frozen data and verdicts unchanged.|
+
+NEXT: Qualify an exact single-card legality solver with one shared letter-to-action map across resets on fresh three-action plants and strict nulls.
+<!-- END_STEP1110 -->
+
 <!-- BEGIN_DAILY_STEP1106 -->
 ## Daily summary — November 6, 2026, step 1106
 
@@ -24927,3 +24954,57 @@ The atlas and exact necessary spread curves cover all seven settled steps, while
 # Step 1109 lane 2 handoff
 
 MULTICARD tests shared-action tuple legality on the unchanged 122 Marathon 90 members. No Eye input or decoder has been accessed.
+
+
+# Step 1105 Tier 1 handoff
+
+LETTER_TICK passed exact reduced and supplied-key controls, with 341 of 702 members surviving the fixed synthetic screens. The unknown-naming pilot was PRICE_OVER, and Eye legality remained 0 open / 0 dead / 341 unresolved, with no readable text or recovery-gate credit.
+
+| Hypothesis | Expected observation | Test | Result | Numerical line |
+|---|---|---|---|---|
+| new1695 LETTER_TICK (new1702 merged) repairs static F/F2 obstructions | A complete hidden tick schedule fits unary facts, followed by a fresh recovery gate | Frozen catalogue; exhaustive controls; 1054/F/F2/1085; price; pushed Eye/null legality inversion | UNCLEAR | 702 → 341 → 341 → 341; 32 price calls; 51271.1s forecast; Eye 0/0/341 OPEN/DEAD/UNRESOLVED; 0 fresh gate attempts |
+
+Report: [LETTERTICK_20261106.md](../LETTERTICK_20261106.md). Shared ledger/map files were not edited.
+
+
+# Step1109 lane2 handoff
+
+MULTICARD implements exact common-word origin pairs and triples across each full body for all 122 unchanged Marathon 90 members, joined with shared naming and tier B. All eight families leave 4/4 strict synthetic-parent nulls OPEN at both orders while 2/2 true-member plants survive, so POWER_WALL stops Eye access, gates and decoding; no readable text appeared.
+
+|Tier|Hypothesis|Expected observation/test|Result|Numerical receipt|
+|---|---|---|---|---|
+|1|Shared-action origin tuples can discriminate fast-mixing reset decks|Freeze 122 members; exact all-body k2/k3 tuples plus naming and tier B, 16 plants/32 strict nulls|NOTHING for null power; whole-family legality remains UNKNOWN|Each family: 0/4 null kills, 2/2 plants at k2 and k3; [report](../MULTICARD_20261106.md)|
+|1|Finite tuple refinement is implemented soundly|Reduced parity-word/origin and full naming enumeration; full hidden plants/faults; coupling-off mutant|UNCLEAR for cipher evidence; controls pass|48 packets, 840 exact tuple tables, 16/16 plants, 16/16 faults, 122/122 legacy synthetic OPEN calls|
+|1|A higher product order is an economical next discrimination test|Synthetic one-template dense k4 common-word reachability price|UNCLEAR for power; rapid marginal saturation remains|83^4 = 47,458,321 states; one template 20.002 s, saturation clock 13; full k3 window already exhausted|
+
+NEXT: Build a shared-parity-history constraint checker on fresh synthetic Marathon 90 packets, joining tuple witnesses before testing strict-null power.
+
+
+Step 1111's tick and naming relaxation passes the required synthetic controls, but all four strict null unions survive, so power fails and no Eye packet is accessed. The optional word-boundary arm admits 0/702 members under the inherited finite source screen; all 341 LETTER_TICK Eye cases remain unresolved, with no recovery gate or decode run.
+
+| Tier | Step | Proposal | Status | Evidence |
+|---|---|---|---|---|
+| 1 | 1111 | TICKTIER exact endpoint relations and tick/naming fixed point; 35/341 sample, four fresh parents and four strict nulls | TICKTIER_POWER_WALL; plants 4/4 survive, nulls 0/4 die; zero Eye access | notes/TICKTIER_20261106.md; results/ticktier_1111_20261106/POWER1111.json |
+| 1 | 1111 / new1708 | Word-boundary ticks on 351 banks and two rank sets; inherited 1054/F/F2/1085 admission | 0/702 admitted; finite source-prior screen, no universal exclusion | results/ticktier_1111_20261106/W_SCREEN1111.json |
+
+NEXT: Qualify a two-glyph clock-path relaxation on fresh synthetic LETTER_TICK plants and strict nulls before any Eye access.
+
+
+# Step 1112 Tier 1 handoff
+
+NAMEBEAM tests language-guided naming for the 122 unchanged Marathon 90 members using a pinned five-gram model. All tested widths lose every true prefix, so no fresh gate or Eye decode is authorized and no readable decoded text appears.
+
+|Tier|Idea / scope|Result|Evidence|
+|---|---|---|---|
+|1|NAMEBEAM1112 exact reduced naming controls, SELECTOR1076 and A27v3 unchanged|16/16 exhaustive full-width/top5 and language-off controls; 4/4 supplied full-size decrypts; 4/4 proved faults rejected. One pre-plant floating-addition-order repair.|notes/NAMEBEAM_20261106.md; results/namebeam_1112_20261106/CONTROLS1112.json|
+|1|Exposed true-member naming-beam width pilot on 2 cheapest Marathon 90 families, 4 fresh prose plants and 4 strict synthetic-parent nulls|NAMEBEAM_WALL; widths256/4096/65536 each0/4 recovery; no returned naming, no readable null. Per-depth truth loss and price in pilot; no family exclusion or cipher SIGNAL.|results/namebeam_1112_20261106/PILOT1112.json|
+|1|Fresh owner gate and frozen Eye sweep|Skipped by required failure branch;0 gate cases,0 FREEZE1112,0 Eye reads/hashes/fits/sweeps. Owner 98%+equivalence rule unchanged.|results/namebeam_1112_20261106/GATE_EYE_DISPOSITION1112.json|
+
+NEXT: Build a delayed-pruning naming decoder with exact multi-body continuation lookahead before language truncation, then measure true-history survival on fresh synthetic prose plants.
+
+
+All sixteen small tests matched a separate exhaustive search, but every full packet reached its search cap without yielding a complete naming. The earlier opening joins were real, the replacement prose missed the required opening pattern, and no Eye text was accessed or recovered.
+
+|Tier|Hypothesis|Expected observation|Test|Result|Numerical evidence|
+|---|---|---|---|---|---|
+|1|Exact joint naming constraints may make the legal tree small enough to enumerate.|Natural plants complete while strict nulls are empty or unreadable.|Complete DFS, determined-action multi-body domains, Hall matching; language orders and selects only.|UNCLEAR: NAMETREE_WALL; no readable output or family exclusion.|16/16 exact legal sets; 4/4 supplied witnesses; 4/4 proved EMPTY faults; 4 plants and 62 null-member calls capped at 2,000,000 nodes each, zero observed complete leaves, 2,000 probes per call; nonqualifying first-49 framing; zero Eye/gate calls. See notes/NAMETREE_20261106.md.|

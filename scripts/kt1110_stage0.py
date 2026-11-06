@@ -24,6 +24,10 @@ def fold():
         if step and log:
             log+='\n'+subprocess.check_output(['git','log','origin/main','--format=%H %s','--grep='+step],text=True)
         closed=bool(log and re.search(r'(?im)^\w+ .*'+(step or '(?!)')+r'.*(closeout|finish|final.*(close|deliver|report|audit)|handoff|closing)',log))
+        if not closed and step:
+            # Some lanes publish the report at stage5, then a terminal validation
+            # commit without editing the pending payload a second time.
+            closed=bool(re.search(r'(?im)^\w+ .*'+step+r'.*stage ?5.*(report|manifest)',log) and re.search(r'(?im)^\w+ .*'+step+r'.*final validation',log))
         if not closed:deferred.append(dict(path=rel,reason='No final close commit for this pending payload is on origin/main'));continue
         payload=p.read_bytes();save=G/'ledger_fold'/p.name;save.parent.mkdir(parents=True,exist_ok=True);save.write_bytes(payload)
         if payload not in raw:raw+=b'\n\n'+payload
