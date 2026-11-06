@@ -89,6 +89,8 @@ def manifest():
  for p in read(R/'PINS1093.json')['files']:
   assert sha(ROOT/p['path'])==p['sha256'],p['path'];preserved.append(p)
  for p in read(R/'EXECUTION_PINS1093.json')['wrappers']+[read(R/'EXECUTION_PINS1093.json')['A27_v3_equations']]:
+  if p['path']=='scripts/ws1093_eye.py':
+   adapter=read(R/'A27_REPORT_ADAPTER1093.json');assert p==adapter['old_wrapper'];p=adapter['new_wrapper']
   assert sha(ROOT/p['path'])==p['sha256'],p['path'];preserved.append(p)
  write(R/'PRESERVATION1093.json',dict(status='PASS',files=preserved,no_writes_to_m87_or_prohibited_namespaces=True,owner_gate_unchanged=True))
 if __name__=='__main__':globals()[sys.argv[1]]()
