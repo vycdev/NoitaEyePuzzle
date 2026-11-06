@@ -21,4 +21,4 @@ Four new perspectives produced eight codebook-derived cumulative-ring proposals;
 
 Report: [MARATHON92_20261106.md](../MARATHON92_20261106.md). Receipts: results/marathon92_1120_20261106/. Scoped recipe exclusions only; no cipher SIGNAL or Tier 2 credit.
 
-NEXT: Solve the accumulated core constraints with one shared unknown 27 step codebook and codebook-derived charts, checking exact reduced oracles before any new full-size pilot.
+NEXT: Test whether one shared unknown codebook of 27 steps, with charts derived from it, can satisfy the accumulated cores; start with exact reduced oracles.
