@@ -1,6 +1,6 @@
 """Compact research delivery, lane1 ledger fold, manifest and checks."""
 from m87_1091_common import *
-NEXT='Build an irregular nonadjacent read bank, then measure its exact free-naming class count on fresh public-clock plants before another recovery gate.'
+NEXT="Test the frozen English selector on WIRELOOP's complete legal classes using a fresh disjoint planted cohort and matched nulls."
 def legible(text):
  parts=re.split(r'(\[[^\]]*\]\([^)]*\))',text)
  replacements={'publicclock':'public clock','sparsebank':'sparse bank','free-namingpilots':'free-naming pilots','hiddenbits':'hidden bits','sourcefacts':'source facts','fullfact':'full fact','bodycharts':'body charts','allnine':'all nine','withheld':'withheld','reportonly':'report only','parentnulls':'parent nulls','sameexecutor':'same executor','same-ciphertext':'same ciphertext','noOSisolationclaim':'no OS isolation claim','nomixing':'no mixing','sensitivefaults':'sensitive faults','readbank':'read bank','strictnulls':'strict nulls','!naming':'! naming','publicupdates':'public updates','posthoc':'post hoc','clockbanks':'clock banks','sparse-bank':'sparse bank','nine-body':'nine body','Noita puzzle':'Noita puzzle'}
@@ -28,7 +28,7 @@ We tested twelve invented symbol machines from four new craft viewpoints.
 Six kept copied passages intact, while six lost too many of those patterns.
 The movements were fully public, but the unrestricted symbol names still allowed many different readings.
 None passed the required recovery pilot, so the real Eye Messages were not opened and no readable Eye text appeared.
-Next we should test a less regular reading bank to see whether it identifies the writing more sharply.
+Next we should test whether a fixed English model can choose correctly among the smallest complete sets of legal readings.
 <!-- END_DAILY_STEP1091 -->
 
 <!-- BEGIN_STEP1091 -->
