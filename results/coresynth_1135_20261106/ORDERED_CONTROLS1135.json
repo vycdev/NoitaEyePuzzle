@@ -1,0 +1,384 @@
+{
+  "Eye_reads": 0,
+  "disagreements": 0,
+  "independently_proved_faults": [
+    {
+      "empty": true,
+      "literal_exhaustion": true,
+      "premise": {
+        "A": 2,
+        "model": "CLOCK_TRIADS",
+        "n": 5,
+        "proof": "Injective naming forces the same block and source letter. Its own rotor or public clock advances1 modulo a block of size>=2, so the next physical slot differs."
+      }
+    },
+    {
+      "empty": true,
+      "literal_exhaustion": true,
+      "premise": {
+        "A": 2,
+        "model": "EDGE_ROTORS",
+        "n": 7,
+        "proof": "Injective naming forces the same block and source letter. Its own rotor or public clock advances1 modulo a block of size>=2, so the next physical slot differs."
+      }
+    }
+  ],
+  "reduced": [
+    {
+      "A": 2,
+      "case": 0,
+      "cells": [
+        {
+          "body": 0,
+          "clock": 2,
+          "glyph": 1
+        },
+        {
+          "body": 1,
+          "clock": 0,
+          "glyph": 2
+        },
+        {
+          "body": 1,
+          "clock": 1,
+          "glyph": 1
+        }
+      ],
+      "exact_all_key_set_agreement": true,
+      "model": "WORD_PRISM",
+      "n": 5,
+      "survivors": 8
+    },
+    {
+      "A": 2,
+      "case": 1,
+      "cells": [
+        {
+          "body": 0,
+          "clock": 0,
+          "glyph": 1
+        },
+        {
+          "body": 1,
+          "clock": 0,
+          "glyph": 2
+        },
+        {
+          "body": 1,
+          "clock": 1,
+          "glyph": 3
+        },
+        {
+          "body": 1,
+          "clock": 2,
+          "glyph": 4
+        }
+      ],
+      "exact_all_key_set_agreement": true,
+      "model": "VOWEL_PRISM",
+      "n": 7,
+      "survivors": 0
+    },
+    {
+      "A": 2,
+      "case": 2,
+      "cells": [
+        {
+          "body": 0,
+          "clock": 0,
+          "glyph": 1
+        },
+        {
+          "body": 1,
+          "clock": 0,
+          "glyph": 3
+        },
+        {
+          "body": 1,
+          "clock": 1,
+          "glyph": 2
+        },
+        {
+          "body": 1,
+          "clock": 2,
+          "glyph": 4
+        }
+      ],
+      "exact_all_key_set_agreement": true,
+      "model": "CHANGE_PRISM",
+      "n": 5,
+      "survivors": 2
+    },
+    {
+      "A": 2,
+      "case": 3,
+      "cells": [
+        {
+          "body": 0,
+          "clock": 1,
+          "glyph": 4
+        },
+        {
+          "body": 1,
+          "clock": 0,
+          "glyph": 1
+        },
+        {
+          "body": 1,
+          "clock": 2,
+          "glyph": 5
+        }
+      ],
+      "exact_all_key_set_agreement": true,
+      "model": "PAIR_SPECTRUM",
+      "n": 7,
+      "survivors": 6
+    },
+    {
+      "A": 2,
+      "case": 4,
+      "cells": [
+        {
+          "body": 0,
+          "clock": 0,
+          "glyph": 4
+        },
+        {
+          "body": 0,
+          "clock": 1,
+          "glyph": 3
+        },
+        {
+          "body": 0,
+          "clock": 2,
+          "glyph": 4
+        },
+        {
+          "body": 1,
+          "clock": 0,
+          "glyph": 2
+        },
+        {
+          "body": 1,
+          "clock": 2,
+          "glyph": 0
+        }
+      ],
+      "exact_all_key_set_agreement": true,
+      "model": "MATCH_TC",
+      "n": 5,
+      "survivors": 2
+    },
+    {
+      "A": 2,
+      "case": 5,
+      "cells": [
+        {
+          "body": 0,
+          "clock": 0,
+          "glyph": 5
+        },
+        {
+          "body": 0,
+          "clock": 1,
+          "glyph": 2
+        },
+        {
+          "body": 1,
+          "clock": 1,
+          "glyph": 5
+        }
+      ],
+      "exact_all_key_set_agreement": true,
+      "model": "LAG_MATCH_TC",
+      "n": 7,
+      "survivors": 2
+    },
+    {
+      "A": 2,
+      "case": 6,
+      "cells": [
+        {
+          "body": 0,
+          "clock": 2,
+          "glyph": 4
+        },
+        {
+          "body": 1,
+          "clock": 0,
+          "glyph": 3
+        },
+        {
+          "body": 1,
+          "clock": 1,
+          "glyph": 2
+        },
+        {
+          "body": 1,
+          "clock": 2,
+          "glyph": 1
+        }
+      ],
+      "exact_all_key_set_agreement": true,
+      "model": "CLOCK_TRIADS",
+      "n": 5,
+      "survivors": 2
+    },
+    {
+      "A": 2,
+      "case": 7,
+      "cells": [
+        {
+          "body": 1,
+          "clock": 0,
+          "glyph": 6
+        },
+        {
+          "body": 1,
+          "clock": 1,
+          "glyph": 0
+        }
+      ],
+      "exact_all_key_set_agreement": true,
+      "model": "FREQ_CLOCK",
+      "n": 7,
+      "survivors": 16
+    },
+    {
+      "A": 2,
+      "case": 8,
+      "cells": [
+        {
+          "body": 0,
+          "clock": 0,
+          "glyph": 0
+        },
+        {
+          "body": 0,
+          "clock": 2,
+          "glyph": 2
+        },
+        {
+          "body": 1,
+          "clock": 1,
+          "glyph": 4
+        },
+        {
+          "body": 1,
+          "clock": 2,
+          "glyph": 1
+        }
+      ],
+      "exact_all_key_set_agreement": true,
+      "model": "SQRT_CLOCK",
+      "n": 5,
+      "survivors": 2
+    },
+    {
+      "A": 2,
+      "case": 9,
+      "cells": [
+        {
+          "body": 0,
+          "clock": 1,
+          "glyph": 5
+        },
+        {
+          "body": 0,
+          "clock": 2,
+          "glyph": 5
+        },
+        {
+          "body": 1,
+          "clock": 0,
+          "glyph": 3
+        },
+        {
+          "body": 1,
+          "clock": 1,
+          "glyph": 3
+        },
+        {
+          "body": 1,
+          "clock": 2,
+          "glyph": 0
+        }
+      ],
+      "exact_all_key_set_agreement": true,
+      "model": "RUN_CYCLE",
+      "n": 7,
+      "survivors": 0
+    },
+    {
+      "A": 2,
+      "case": 10,
+      "cells": [
+        {
+          "body": 0,
+          "clock": 0,
+          "glyph": 0
+        },
+        {
+          "body": 0,
+          "clock": 1,
+          "glyph": 0
+        },
+        {
+          "body": 0,
+          "clock": 2,
+          "glyph": 0
+        },
+        {
+          "body": 1,
+          "clock": 0,
+          "glyph": 4
+        },
+        {
+          "body": 1,
+          "clock": 1,
+          "glyph": 3
+        }
+      ],
+      "exact_all_key_set_agreement": true,
+      "model": "CONTEXT_CUT",
+      "n": 5,
+      "survivors": 0
+    },
+    {
+      "A": 2,
+      "case": 11,
+      "cells": [
+        {
+          "body": 0,
+          "clock": 0,
+          "glyph": 2
+        },
+        {
+          "body": 0,
+          "clock": 1,
+          "glyph": 1
+        },
+        {
+          "body": 0,
+          "clock": 2,
+          "glyph": 2
+        },
+        {
+          "body": 1,
+          "clock": 0,
+          "glyph": 0
+        },
+        {
+          "body": 1,
+          "clock": 1,
+          "glyph": 5
+        }
+      ],
+      "exact_all_key_set_agreement": true,
+      "model": "POSITION_BEND",
+      "n": 7,
+      "survivors": 0
+    }
+  ],
+  "status": "PASS"
+}
