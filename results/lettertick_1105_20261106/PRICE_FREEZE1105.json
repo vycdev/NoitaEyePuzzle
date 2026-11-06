@@ -1,0 +1,34 @@
+{
+  "before_calls": true,
+  "calls": 32,
+  "cap_seconds": 30,
+  "class_cap": 65536,
+  "full_stage5_calls": 1705,
+  "legality_price_calls": 4,
+  "member_sample": [
+    "LT_06_17_R0",
+    "LT_16_20_R0",
+    "LT_09_14_R0",
+    "LT_07_09_R0",
+    "LT_05_16_R0",
+    "LT_04_11_R0",
+    "LT_04_09_R0",
+    "LT_07_16_R0"
+  ],
+  "null_seeds": [
+    1105021000,
+    1105021001
+  ],
+  "plant_members": [
+    "LT_06_17_R0",
+    "LT_07_16_R0"
+  ],
+  "price_rule": "5*retained_count*mean_end_to_end_call_seconds+4*max_true_call_seconds; cap remains30s/65536classes; PRICE_OVER if forecast>2700s. Complete class unions only; true member/truth survival reported separately. Unknown member and naming are not supplied to census.",
+  "report_only": true,
+  "source": {
+    "bytes": 26396,
+    "path": "generated/lt1105/exposed_sources.json",
+    "sha256": "1662b39aa277b5bc0964e349245a58a59168e730bf61c9f2e8494871afe0dca6"
+  },
+  "workers": 1
+}
