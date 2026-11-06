@@ -1,0 +1,202 @@
+{
+  "Eye_naming_searches": 0,
+  "F2": {
+    "classification": "within_body_tail_or_boundary",
+    "deletion_minimal": true,
+    "description": "F2: one fixed glyph occurs at these coordinates, but their occupied site sets have empty intersection for the stated fraction of this frozen catalogue. This is a unary existence constraint, independent of language or plaintext names.",
+    "facts": [
+      {
+        "body": 4,
+        "constraint": "fixed_glyph_site_in_occupied_bank",
+        "glyph": 1,
+        "offset": 66,
+        "sites": [
+          1,
+          4,
+          5,
+          8,
+          10,
+          13,
+          14,
+          17,
+          20,
+          22,
+          26,
+          27,
+          29,
+          37,
+          38,
+          45,
+          48,
+          50,
+          51,
+          53,
+          59,
+          60,
+          65,
+          68,
+          71,
+          79,
+          82
+        ]
+      },
+      {
+        "body": 4,
+        "constraint": "fixed_glyph_site_in_occupied_bank",
+        "glyph": 1,
+        "offset": 126,
+        "sites": [
+          0,
+          2,
+          3,
+          6,
+          9,
+          12,
+          15,
+          23,
+          25,
+          28,
+          31,
+          34,
+          40,
+          43,
+          46,
+          49,
+          52,
+          55,
+          57,
+          58,
+          61,
+          64,
+          74,
+          75,
+          77,
+          78,
+          80
+        ]
+      }
+    ],
+    "fraction": 1.0,
+    "glyph": 1,
+    "members_killed": 5316,
+    "relative_clocks": [
+      0,
+      60
+    ],
+    "removal_witnesses": [
+      {
+        "removed": [
+          4,
+          66
+        ],
+        "sat_site": 0
+      },
+      {
+        "removed": [
+          4,
+          126
+        ],
+        "sat_site": 1
+      }
+    ],
+    "size": 2,
+    "unsat": true
+  },
+  "dead_cores": {
+    "bytes": 14597713,
+    "path": "generated/ph1102/outputs/dead_Eye_cores.json",
+    "sha256": "4bf02abc95a1c315fc23665346cddc3adaaad577a4e2ea16e0f6b4309db0b3b0"
+  },
+  "dead_members": 5316,
+  "null_qualification": "Every null carries F too. Open rates are legality only, not evidence for a cipher or language.",
+  "open_member_counts": {},
+  "open_members": {
+    "bytes": 3,
+    "path": "generated/ph1102/open_members.json",
+    "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+  },
+  "results": [
+    {
+      "F_witnesses": 37,
+      "counts": {
+        "EARLY_FIXED_BOUNDARY_SWAP:DEAD": 1778,
+        "PHASE_AFTER_FORK:DEAD": 3538
+      },
+      "domains": {
+        "bytes": 9829927,
+        "path": "generated/ph1102/outputs/unary_Eye.json",
+        "sha256": "f75b29d5c12b6f1530e5c9de30de8ad70f0a67c04adbdae5816983bf17da4a47"
+      },
+      "members": 5316,
+      "open": 0,
+      "packet": "Eye",
+      "seconds": 23.025372333009727
+    },
+    {
+      "F_witnesses": 52,
+      "counts": {
+        "EARLY_FIXED_BOUNDARY_SWAP:DEAD": 1778,
+        "PHASE_AFTER_FORK:DEAD": 3538
+      },
+      "domains": {
+        "bytes": 9833181,
+        "path": "generated/ph1102/outputs/unary_null0.json",
+        "sha256": "e43b476455f9ab180efdeb26bbfe9779a1573b0828ca45e48a615a8b5c2d51cb"
+      },
+      "members": 5316,
+      "open": 0,
+      "packet": "null0",
+      "seconds": 5.434169957996346
+    },
+    {
+      "F_witnesses": 33,
+      "counts": {
+        "EARLY_FIXED_BOUNDARY_SWAP:DEAD": 1778,
+        "PHASE_AFTER_FORK:DEAD": 3538
+      },
+      "domains": {
+        "bytes": 9840803,
+        "path": "generated/ph1102/outputs/unary_null1.json",
+        "sha256": "8b0f5e5419cfef31def5dc69ebed4f3867a52ea1f16fe5d12670d0b4dc1f0cf2"
+      },
+      "members": 5316,
+      "open": 0,
+      "packet": "null1",
+      "seconds": 5.41454608400818
+    },
+    {
+      "F_witnesses": 45,
+      "counts": {
+        "EARLY_FIXED_BOUNDARY_SWAP:DEAD": 1778,
+        "PHASE_AFTER_FORK:DEAD": 3538
+      },
+      "domains": {
+        "bytes": 9829503,
+        "path": "generated/ph1102/outputs/unary_null2.json",
+        "sha256": "3051f727e02bfd36a53590f049cb48fbf8ea1f9ee695f35efcbd0c6c4bbb2fab"
+      },
+      "members": 5316,
+      "open": 0,
+      "packet": "null2",
+      "seconds": 5.282661917037331
+    },
+    {
+      "F_witnesses": 41,
+      "counts": {
+        "EARLY_FIXED_BOUNDARY_SWAP:DEAD": 1778,
+        "PHASE_AFTER_FORK:DEAD": 3538
+      },
+      "domains": {
+        "bytes": 9838484,
+        "path": "generated/ph1102/outputs/unary_null3.json",
+        "sha256": "cf849ec1e9370427f4b333c2146b96012b624a1ac42e6fb71ca8d694dbb93106"
+      },
+      "members": 5316,
+      "open": 0,
+      "packet": "null3",
+      "seconds": 5.420754584018141
+    }
+  ],
+  "selectors_run_on_Eye": 0,
+  "verdict": "EYE_UNARY_DEAD"
+}

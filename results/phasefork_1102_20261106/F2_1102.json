@@ -1,0 +1,246 @@
+{
+  "F2": {
+    "classification": "within_body_tail_or_boundary",
+    "deletion_minimal": true,
+    "description": "F2: one fixed glyph occurs at these coordinates, but their occupied site sets have empty intersection for the stated fraction of this frozen catalogue. This is a unary existence constraint, independent of language or plaintext names.",
+    "facts": [
+      {
+        "body": 4,
+        "constraint": "fixed_glyph_site_in_occupied_bank",
+        "glyph": 1,
+        "offset": 66,
+        "sites": [
+          1,
+          4,
+          5,
+          8,
+          10,
+          13,
+          14,
+          17,
+          20,
+          22,
+          26,
+          27,
+          29,
+          37,
+          38,
+          45,
+          48,
+          50,
+          51,
+          53,
+          59,
+          60,
+          65,
+          68,
+          71,
+          79,
+          82
+        ]
+      },
+      {
+        "body": 4,
+        "constraint": "fixed_glyph_site_in_occupied_bank",
+        "glyph": 1,
+        "offset": 126,
+        "sites": [
+          0,
+          2,
+          3,
+          6,
+          9,
+          12,
+          15,
+          23,
+          25,
+          28,
+          31,
+          34,
+          40,
+          43,
+          46,
+          49,
+          52,
+          55,
+          57,
+          58,
+          61,
+          64,
+          74,
+          75,
+          77,
+          78,
+          80
+        ]
+      }
+    ],
+    "fraction": 1.0,
+    "glyph": 1,
+    "members_killed": 5316,
+    "relative_clocks": [
+      0,
+      60
+    ],
+    "removal_witnesses": [
+      {
+        "removed": [
+          4,
+          66
+        ],
+        "sat_site": 0
+      },
+      {
+        "removed": [
+          4,
+          126
+        ],
+        "sat_site": 1
+      }
+    ],
+    "size": 2,
+    "unsat": true
+  },
+  "coverage": [
+    {
+      "coords": [
+        [
+          0,
+          31
+        ],
+        [
+          7,
+          42
+        ]
+      ],
+      "core_size": 2,
+      "fraction": 0.4962377727614748,
+      "glyph": 0,
+      "members_killed": 2638
+    },
+    {
+      "coords": [
+        [
+          0,
+          23
+        ],
+        [
+          4,
+          43
+        ]
+      ],
+      "core_size": 2,
+      "fraction": 0.617757712565839,
+      "glyph": 1,
+      "members_killed": 3284
+    },
+    {
+      "coords": [
+        [
+          0,
+          23
+        ],
+        [
+          3,
+          8
+        ]
+      ],
+      "core_size": 2,
+      "fraction": 0.335966892400301,
+      "glyph": 1,
+      "members_killed": 1786
+    },
+    {
+      "coords": [
+        [
+          4,
+          127
+        ],
+        [
+          7,
+          42
+        ]
+      ],
+      "core_size": 2,
+      "fraction": 0.04815650865312265,
+      "glyph": 0,
+      "members_killed": 256
+    },
+    {
+      "coords": [
+        [
+          0,
+          23
+        ],
+        [
+          7,
+          23
+        ]
+      ],
+      "core_size": 2,
+      "fraction": 0.33521444695259595,
+      "glyph": 1,
+      "members_killed": 1782
+    },
+    {
+      "coords": [
+        [
+          0,
+          23
+        ],
+        [
+          6,
+          23
+        ]
+      ],
+      "core_size": 2,
+      "fraction": 0.3338976674191121,
+      "glyph": 1,
+      "members_killed": 1775
+    },
+    {
+      "coords": [
+        [
+          3,
+          8
+        ],
+        [
+          4,
+          43
+        ]
+      ],
+      "core_size": 2,
+      "fraction": 0.43905191873589167,
+      "glyph": 1,
+      "members_killed": 2334
+    },
+    {
+      "coords": [
+        [
+          4,
+          66
+        ],
+        [
+          4,
+          126
+        ]
+      ],
+      "core_size": 2,
+      "fraction": 1.0,
+      "glyph": 1,
+      "members_killed": 5316
+    }
+  ],
+  "design": {
+    "admits_F": true,
+    "admits_F2": true,
+    "artifact": {
+      "bytes": 356324,
+      "path": "generated/ph1102/next_design_F_F2.json",
+      "sha256": "baf90d49e1ba8686d2a623a7839e6973a6ebccfdcfe323f56af5e0e0e62c1bd4"
+    },
+    "id": "THREE_BANK_SPARE_SITE_PUBLIC_CLOCK",
+    "proof": "Public q(b,t) takes0,27,54,56. Three distinct adjacent color classes give disjoint27sitebanks; the single q56visit replaces a color2 q54visit and has color0/1neighbours, so boundaries remain disjoint. The union of occupied sites is all83. Required shared source-prefix positions have equal colors. F witnesses use site0 and rank0; F2 uses site0 if the same glyph, otherwise site27, rank0. Any legal bijection sending these distinct sites to the fact glyphs supplies a witness. This is a synthetic existence design from the two fact coordinate patterns only; no full Eye naming, plaintext, scoring or recovery run. It admits all83sites, but does not claim an all83output natural packet or the complete Eye flatness/transport facts. Requires a new direction and new all-fact/gate tests."
+  },
+  "scope": "First qualifying extracted deletionminimalcore in deterministic frequency order. A common core need not be globally minimum cardinality; every saved per-member core has scalar removal witnesses."
+}
