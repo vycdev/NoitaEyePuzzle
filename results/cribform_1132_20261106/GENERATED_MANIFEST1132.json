@@ -1,0 +1,136 @@
+{
+  "binary": {
+    "bytes": 96488,
+    "path": "generated/cf1132/batch",
+    "sha256": "a424acf13189dff3839208f1adf27419318dc4a52bb84c3f38b4c70625791498"
+  },
+  "bytes": 1046630047,
+  "dependencies": {
+    "clang": "Apple clang version 21.0.0 (clang-2100.3.34.2)",
+    "numpy": "2.5.4",
+    "python": "3.12.15 (main, Sep 30 2026, 22:04:19) [Clang 21.1.8 ]"
+  },
+  "excluded": [
+    "cache/",
+    "tmp/",
+    "generated_manifest.json self-reference"
+  ],
+  "files": 221,
+  "index": {
+    "bytes": 38280,
+    "path": "generated/cf1132/generated_manifest.json",
+    "sha256": "cd8f47076de7513ba3fa89ed837e54cf66ca7cf67b44fe7b61516ac79f0b49a2"
+  },
+  "python_executable": "/Users/vycdev/eyeloop/venv/bin/python",
+  "regeneration": [
+    "python -B scripts/cf1132_stage0.py",
+    "python -B scripts/cf1132_sources.py",
+    "python -B scripts/cf1132_menu.py freeze",
+    "python -B scripts/cf1132_menu.py expand",
+    "python -B scripts/cf1132_price.py",
+    "python -B scripts/cf1132_pilot.py freeze",
+    "python -B scripts/cf1132_pilot.py inputs",
+    "python -B scripts/cf1132_pilot.py calls",
+    "python -B scripts/cf1132_pilot.py select",
+    "python -B scripts/cf1132_pilot.py grade",
+    "python -B scripts/cf1132_gate.py freeze",
+    "python -B scripts/cf1132_gate.py inputs",
+    "python -B scripts/cf1132_gate.py calls",
+    "python -B scripts/cf1132_gate.py select",
+    "python -B scripts/cf1132_gate.py grade",
+    "python -B scripts/cf1132_eye.py freeze",
+    "python -B scripts/cf1132_eye.py run",
+    "python -B scripts/cf1132_close.py"
+  ],
+  "scope": "Commands document provenance, not permission to rerun Eye. Reuse final frozen source plan, metadata snapshots, reservations and books in a fresh authorized namespace; never overwrite original artifacts. Catalogue/timing observations are not byte-reproducible. The one-read guard prevents another raw Eye run here.",
+  "scripts": [
+    {
+      "bytes": 26589,
+      "path": "scripts/cf1132_close.py",
+      "sha256": "20dd048fe2420336bb8ed69a02ce1a6291870c7bee4369a3d2086460be8981b4"
+    },
+    {
+      "bytes": 3485,
+      "path": "scripts/cf1132_common.py",
+      "sha256": "0ec5287ceba19d37c54717f9a5d89af86b5ab6b78540fb124c1bb8e6a6235917"
+    },
+    {
+      "bytes": 9234,
+      "path": "scripts/cf1132_eye.py",
+      "sha256": "6054dc0ad41878464591f9d74ecbe3bae55334ee35fd318a9808953772c84c7c"
+    },
+    {
+      "bytes": 8812,
+      "path": "scripts/cf1132_gate.py",
+      "sha256": "255a92df26cecc9aab2a75c58e3686d66f457d92332b565cb8c00acbef32cb68"
+    },
+    {
+      "bytes": 2938,
+      "path": "scripts/cf1132_language.py",
+      "sha256": "a14b0ee54afbc1a34ded3daeb7d0119f09dc0f36ee5fc6d9f70df10e45fa0aa4"
+    },
+    {
+      "bytes": 10491,
+      "path": "scripts/cf1132_menu.py",
+      "sha256": "691de03c0bd2d0ad1bdda13b50268ed35ec19c18569ac8fbfed9c76c9617fa95"
+    },
+    {
+      "bytes": 11223,
+      "path": "scripts/cf1132_pilot.py",
+      "sha256": "0564d79dec6c9d59be8e7f4e6db399bb1123fa590f94c3385d7f5d23dceb36f6"
+    },
+    {
+      "bytes": 3822,
+      "path": "scripts/cf1132_price.py",
+      "sha256": "4a8d60e6dc5739557907d811a246acd97cb631a281ae7ca66ab2ee907a551202"
+    },
+    {
+      "bytes": 2864,
+      "path": "scripts/cf1132_runtime.py",
+      "sha256": "ac1383c31e6de8d40272ab3d4ff4b8c60294e58fd49c16a57916fb3d70910359"
+    },
+    {
+      "bytes": 2594,
+      "path": "scripts/cf1132_sources.py",
+      "sha256": "823e6dc00e86734922cdd0ff5b2943e23af4afa1cd3d0dfaefe1241e64ce609f"
+    },
+    {
+      "bytes": 8330,
+      "path": "scripts/cf1132_stage0.py",
+      "sha256": "7ed3d27d08f9df1e1c8a0c1d8810fb900298f21019feb721871178677d3ddf0b"
+    }
+  ],
+  "seeds": {
+    "Eye_null": [
+      1122300000,
+      1122300001,
+      1122300002,
+      1122300003
+    ],
+    "decoy": "1132300000+attempt, actual accepted seeds in menu",
+    "gate": [
+      1132400000,
+      1132400001,
+      1132400002,
+      1132400003
+    ],
+    "gate_null": [
+      1132450000,
+      1132450001,
+      1132450002,
+      1132450003
+    ],
+    "pilot": [
+      1132100000,
+      1132100001,
+      1132100002,
+      1132100003
+    ],
+    "pilot_null": [
+      1132150000,
+      1132150001,
+      1132150002,
+      1132150003
+    ]
+  }
+}
