@@ -1,0 +1,1552 @@
+{
+  "complete_words": 13824,
+  "disagreements": 0,
+  "no_doubles_disabled_mutant": {
+    "mutant": "CpSolverStatus.OPTIMAL",
+    "plaintext": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "production": "CpSolverStatus.INFEASIBLE",
+    "proof": "Every difference is0, so each body emits the same sigma[0]at every clock. Production rejects consecutive equality; disabling exactly that check accepts the legal physical key/source. Reduced contract intentionally omits full-size support/flatness."
+  },
+  "packets": 216,
+  "proved_faults": [
+    {
+      "id": "FAULT_SUPPORT_DISABLED",
+      "mutant": "accepts all n labels after omitting support requirement",
+      "production": "EXACT_UNSAT: 2A-1<n",
+      "proof": "The exhaustive packet lists every ordered A-letter difference; the omitted label is unreachable for every legal permutation key."
+    },
+    {
+      "id": "FAULT_CUT_OMITTED",
+      "mutant": "accepts A*n first-cell witnesses after dropping +1 cut",
+      "production": "EXACT_UNSAT: shared first source + common dial + nonzero cut",
+      "proof": "Cancellation in Z_n forces1=0. All A*n assignments are enumerated in each of six packets."
+    }
+  ],
+  "qualification": "Complete fixed-key source-domain controls, not an exhaustive count of the full unknown key space. Every CP result is literally forward checked; six separate full-key draws per design. Joint unknown-key witnesses are checked separately.",
+  "rows": [
+    {
+      "cases": [
+        {
+          "exact": true,
+          "exhaustive_words": 64,
+          "legal": 64,
+          "seed": 1151020000
+        },
+        {
+          "exact": true,
+          "exhaustive_words": 64,
+          "legal": 64,
+          "seed": 1151020001
+        },
+        {
+          "exact": true,
+          "exhaustive_words": 64,
+          "legal": 64,
+          "seed": 1151020002
+        },
+        {
+          "exact": true,
+          "exhaustive_words": 64,
+          "legal": 64,
+          "seed": 1151020003
+        },
+        {
+          "exact": true,
+          "exhaustive_words": 64,
+          "legal": 64,
+          "seed": 1151020004
+        },
+        {
+          "exact": true,
+          "exhaustive_words": 64,
+          "legal": 64,
+          "seed": 1151020005
+        }
+      ],
+      "id": "H_CYCLE",
+      "packets": 6
+    },
+    {
+      "cases": [
+        {
+          "exact": true,
+          "exhaustive_words": 64,
+          "legal": 32,
+          "seed": 1151020000
+        },
+        {
+          "exact": true,
+          "exhaustive_words": 64,
+          "legal": 16,
+          "seed": 1151020001
+        },
+        {
+          "exact": true,
+          "exhaustive_words": 64,
+          "legal": 64,
+          "seed": 1151020002
+        },
+        {
+          "exact": true,
+          "exhaustive_words": 64,
+          "legal": 32,
+          "seed": 1151020003
+        },
+        {
+          "exact": true,
+          "exhaustive_words": 64,
+          "legal": 64,
+          "seed": 1151020004
+        },
+        {
+          "exact": true,
+          "exhaustive_words": 64,
+          "legal": 32,
+          "seed": 1151020005
+        }
+      ],
+      "id": "H_IID",
+      "packets": 6
+    },
+    {
+      "cases": [
+        {
+          "exact": true,
+          "exhaustive_words": 64,
+          "legal": 64,
+          "seed": 1151020000
+        },
+        {
+          "exact": true,
+          "exhaustive_words": 64,
+          "legal": 64,
+          "seed": 1151020001
+        },
+        {
+          "exact": true,
+          "exhaustive_words": 64,
+          "legal": 64,
+          "seed": 1151020002
+        },
+        {
+          "exact": true,
+          "exhaustive_words": 64,
+          "legal": 64,
+          "seed": 1151020003
+        },
+        {
+          "exact": true,
+          "exhaustive_words": 64,
+          "legal": 64,
+          "seed": 1151020004
+        },
+        {
+          "exact": true,
+          "exhaustive_words": 64,
+          "legal": 64,
+          "seed": 1151020005
+        }
+      ],
+      "id": "H_CONTEXT",
+      "packets": 6
+    },
+    {
+      "cases": [
+        {
+          "exact": true,
+          "exhaustive_words": 64,
+          "legal": 4,
+          "seed": 1151020000
+        },
+        {
+          "exact": true,
+          "exhaustive_words": 64,
+          "legal": 4,
+          "seed": 1151020001
+        },
+        {
+          "exact": true,
+          "exhaustive_words": 64,
+          "legal": 4,
+          "seed": 1151020002
+        },
+        {
+          "exact": true,
+          "exhaustive_words": 64,
+          "legal": 4,
+          "seed": 1151020003
+        },
+        {
+          "exact": true,
+          "exhaustive_words": 64,
+          "legal": 4,
+          "seed": 1151020004
+        },
+        {
+          "exact": true,
+          "exhaustive_words": 64,
+          "legal": 4,
+          "seed": 1151020005
+        }
+      ],
+      "id": "N_WORD",
+      "packets": 6
+    },
+    {
+      "cases": [
+        {
+          "exact": true,
+          "exhaustive_words": 64,
+          "legal": 4,
+          "seed": 1151020000
+        },
+        {
+          "exact": true,
+          "exhaustive_words": 64,
+          "legal": 4,
+          "seed": 1151020001
+        },
+        {
+          "exact": true,
+          "exhaustive_words": 64,
+          "legal": 4,
+          "seed": 1151020002
+        },
+        {
+          "exact": true,
+          "exhaustive_words": 64,
+          "legal": 4,
+          "seed": 1151020003
+        },
+        {
+          "exact": true,
+          "exhaustive_words": 64,
+          "legal": 4,
+          "seed": 1151020004
+        },
+        {
+          "exact": true,
+          "exhaustive_words": 64,
+          "legal": 4,
+          "seed": 1151020005
+        }
+      ],
+      "id": "N_BIGRAM",
+      "packets": 6
+    },
+    {
+      "cases": [
+        {
+          "exact": true,
+          "exhaustive_words": 64,
+          "legal": 15,
+          "seed": 1151020000
+        },
+        {
+          "exact": true,
+          "exhaustive_words": 64,
+          "legal": 15,
+          "seed": 1151020001
+        },
+        {
+          "exact": true,
+          "exhaustive_words": 64,
+          "legal": 15,
+          "seed": 1151020002
+        },
+        {
+          "exact": true,
+          "exhaustive_words": 64,
+          "legal": 15,
+          "seed": 1151020003
+        },
+        {
+          "exact": true,
+          "exhaustive_words": 64,
+          "legal": 15,
+          "seed": 1151020004
+        },
+        {
+          "exact": true,
+          "exhaustive_words": 64,
+          "legal": 15,
+          "seed": 1151020005
+        }
+      ],
+      "id": "T_LINEAR",
+      "packets": 6
+    },
+    {
+      "cases": [
+        {
+          "exact": true,
+          "exhaustive_words": 64,
+          "legal": 64,
+          "seed": 1151020000
+        },
+        {
+          "exact": true,
+          "exhaustive_words": 64,
+          "legal": 64,
+          "seed": 1151020001
+        },
+        {
+          "exact": true,
+          "exhaustive_words": 64,
+          "legal": 64,
+          "seed": 1151020002
+        },
+        {
+          "exact": true,
+          "exhaustive_words": 64,
+          "legal": 64,
+          "seed": 1151020003
+        },
+        {
+          "exact": true,
+          "exhaustive_words": 64,
+          "legal": 64,
+          "seed": 1151020004
+        },
+        {
+          "exact": true,
+          "exhaustive_words": 64,
+          "legal": 64,
+          "seed": 1151020005
+        }
+      ],
+      "id": "T_POLY",
+      "packets": 6
+    },
+    {
+      "cases": [
+        {
+          "exact": true,
+          "exhaustive_words": 64,
+          "legal": 64,
+          "seed": 1151020000
+        },
+        {
+          "exact": true,
+          "exhaustive_words": 64,
+          "legal": 64,
+          "seed": 1151020001
+        },
+        {
+          "exact": true,
+          "exhaustive_words": 64,
+          "legal": 64,
+          "seed": 1151020002
+        },
+        {
+          "exact": true,
+          "exhaustive_words": 64,
+          "legal": 64,
+          "seed": 1151020003
+        },
+        {
+          "exact": true,
+          "exhaustive_words": 64,
+          "legal": 60,
+          "seed": 1151020004
+        },
+        {
+          "exact": true,
+          "exhaustive_words": 64,
+          "legal": 64,
+          "seed": 1151020005
+        }
+      ],
+      "id": "F2",
+      "packets": 6
+    },
+    {
+      "cases": [
+        {
+          "exact": true,
+          "exhaustive_words": 64,
+          "legal": 64,
+          "seed": 1151020000
+        },
+        {
+          "exact": true,
+          "exhaustive_words": 64,
+          "legal": 64,
+          "seed": 1151020001
+        },
+        {
+          "exact": true,
+          "exhaustive_words": 64,
+          "legal": 64,
+          "seed": 1151020002
+        },
+        {
+          "exact": true,
+          "exhaustive_words": 64,
+          "legal": 27,
+          "seed": 1151020003
+        },
+        {
+          "exact": true,
+          "exhaustive_words": 64,
+          "legal": 64,
+          "seed": 1151020004
+        },
+        {
+          "exact": true,
+          "exhaustive_words": 64,
+          "legal": 60,
+          "seed": 1151020005
+        }
+      ],
+      "id": "F3",
+      "packets": 6
+    },
+    {
+      "cases": [
+        {
+          "exact": true,
+          "exhaustive_words": 64,
+          "legal": 32,
+          "seed": 1151020000
+        },
+        {
+          "exact": true,
+          "exhaustive_words": 64,
+          "legal": 32,
+          "seed": 1151020001
+        },
+        {
+          "exact": true,
+          "exhaustive_words": 64,
+          "legal": 30,
+          "seed": 1151020002
+        },
+        {
+          "exact": true,
+          "exhaustive_words": 64,
+          "legal": 32,
+          "seed": 1151020003
+        },
+        {
+          "exact": true,
+          "exhaustive_words": 64,
+          "legal": 28,
+          "seed": 1151020004
+        },
+        {
+          "exact": true,
+          "exhaustive_words": 64,
+          "legal": 32,
+          "seed": 1151020005
+        }
+      ],
+      "id": "F_WIDE",
+      "packets": 6
+    },
+    {
+      "cases": [
+        {
+          "exact": true,
+          "exhaustive_words": 64,
+          "legal": 64,
+          "seed": 1151020000
+        },
+        {
+          "exact": true,
+          "exhaustive_words": 64,
+          "legal": 64,
+          "seed": 1151020001
+        },
+        {
+          "exact": true,
+          "exhaustive_words": 64,
+          "legal": 64,
+          "seed": 1151020002
+        },
+        {
+          "exact": true,
+          "exhaustive_words": 64,
+          "legal": 64,
+          "seed": 1151020003
+        },
+        {
+          "exact": true,
+          "exhaustive_words": 64,
+          "legal": 64,
+          "seed": 1151020004
+        },
+        {
+          "exact": true,
+          "exhaustive_words": 64,
+          "legal": 64,
+          "seed": 1151020005
+        }
+      ],
+      "id": "CA_LINEAR",
+      "packets": 6
+    },
+    {
+      "cases": [
+        {
+          "exact": true,
+          "exhaustive_words": 64,
+          "legal": 64,
+          "seed": 1151020000
+        },
+        {
+          "exact": true,
+          "exhaustive_words": 64,
+          "legal": 64,
+          "seed": 1151020001
+        },
+        {
+          "exact": true,
+          "exhaustive_words": 64,
+          "legal": 64,
+          "seed": 1151020002
+        },
+        {
+          "exact": true,
+          "exhaustive_words": 64,
+          "legal": 64,
+          "seed": 1151020003
+        },
+        {
+          "exact": true,
+          "exhaustive_words": 64,
+          "legal": 64,
+          "seed": 1151020004
+        },
+        {
+          "exact": true,
+          "exhaustive_words": 64,
+          "legal": 64,
+          "seed": 1151020005
+        }
+      ],
+      "id": "CA_REV",
+      "packets": 6
+    },
+    {
+      "cases": [
+        {
+          "exact": true,
+          "exhaustive_words": 64,
+          "legal": 64,
+          "seed": 1151020000
+        },
+        {
+          "exact": true,
+          "exhaustive_words": 64,
+          "legal": 64,
+          "seed": 1151020001
+        },
+        {
+          "exact": true,
+          "exhaustive_words": 64,
+          "legal": 64,
+          "seed": 1151020002
+        },
+        {
+          "exact": true,
+          "exhaustive_words": 64,
+          "legal": 64,
+          "seed": 1151020003
+        },
+        {
+          "exact": true,
+          "exhaustive_words": 64,
+          "legal": 64,
+          "seed": 1151020004
+        },
+        {
+          "exact": true,
+          "exhaustive_words": 64,
+          "legal": 64,
+          "seed": 1151020005
+        }
+      ],
+      "id": "CA_RULE30",
+      "packets": 6
+    },
+    {
+      "cases": [
+        {
+          "exact": true,
+          "exhaustive_words": 64,
+          "legal": 64,
+          "seed": 1151020000
+        },
+        {
+          "exact": true,
+          "exhaustive_words": 64,
+          "legal": 64,
+          "seed": 1151020001
+        },
+        {
+          "exact": true,
+          "exhaustive_words": 64,
+          "legal": 64,
+          "seed": 1151020002
+        },
+        {
+          "exact": true,
+          "exhaustive_words": 64,
+          "legal": 64,
+          "seed": 1151020003
+        },
+        {
+          "exact": true,
+          "exhaustive_words": 64,
+          "legal": 64,
+          "seed": 1151020004
+        },
+        {
+          "exact": true,
+          "exhaustive_words": 64,
+          "legal": 64,
+          "seed": 1151020005
+        }
+      ],
+      "id": "B_RUNNING",
+      "packets": 6
+    },
+    {
+      "cases": [
+        {
+          "exact": true,
+          "exhaustive_words": 64,
+          "legal": 64,
+          "seed": 1151020000
+        },
+        {
+          "exact": true,
+          "exhaustive_words": 64,
+          "legal": 64,
+          "seed": 1151020001
+        },
+        {
+          "exact": true,
+          "exhaustive_words": 64,
+          "legal": 64,
+          "seed": 1151020002
+        },
+        {
+          "exact": true,
+          "exhaustive_words": 64,
+          "legal": 64,
+          "seed": 1151020003
+        },
+        {
+          "exact": true,
+          "exhaustive_words": 64,
+          "legal": 64,
+          "seed": 1151020004
+        },
+        {
+          "exact": true,
+          "exhaustive_words": 64,
+          "legal": 64,
+          "seed": 1151020005
+        }
+      ],
+      "id": "B_ADDRESS",
+      "packets": 6
+    },
+    {
+      "cases": [
+        {
+          "exact": true,
+          "exhaustive_words": 64,
+          "legal": 64,
+          "seed": 1151020000
+        },
+        {
+          "exact": true,
+          "exhaustive_words": 64,
+          "legal": 64,
+          "seed": 1151020001
+        },
+        {
+          "exact": true,
+          "exhaustive_words": 64,
+          "legal": 64,
+          "seed": 1151020002
+        },
+        {
+          "exact": true,
+          "exhaustive_words": 64,
+          "legal": 64,
+          "seed": 1151020003
+        },
+        {
+          "exact": true,
+          "exhaustive_words": 64,
+          "legal": 64,
+          "seed": 1151020004
+        },
+        {
+          "exact": true,
+          "exhaustive_words": 64,
+          "legal": 64,
+          "seed": 1151020005
+        }
+      ],
+      "id": "QROW",
+      "packets": 6
+    },
+    {
+      "cases": [
+        {
+          "exact": true,
+          "exhaustive_words": 64,
+          "legal": 64,
+          "seed": 1151020000
+        },
+        {
+          "exact": true,
+          "exhaustive_words": 64,
+          "legal": 64,
+          "seed": 1151020001
+        },
+        {
+          "exact": true,
+          "exhaustive_words": 64,
+          "legal": 64,
+          "seed": 1151020002
+        },
+        {
+          "exact": true,
+          "exhaustive_words": 64,
+          "legal": 64,
+          "seed": 1151020003
+        },
+        {
+          "exact": true,
+          "exhaustive_words": 64,
+          "legal": 64,
+          "seed": 1151020004
+        },
+        {
+          "exact": true,
+          "exhaustive_words": 64,
+          "legal": 64,
+          "seed": 1151020005
+        }
+      ],
+      "id": "TRIROW",
+      "packets": 6
+    },
+    {
+      "cases": [
+        {
+          "exact": true,
+          "exhaustive_words": 64,
+          "legal": 64,
+          "seed": 1151020000
+        },
+        {
+          "exact": true,
+          "exhaustive_words": 64,
+          "legal": 64,
+          "seed": 1151020001
+        },
+        {
+          "exact": true,
+          "exhaustive_words": 64,
+          "legal": 64,
+          "seed": 1151020002
+        },
+        {
+          "exact": true,
+          "exhaustive_words": 64,
+          "legal": 64,
+          "seed": 1151020003
+        },
+        {
+          "exact": true,
+          "exhaustive_words": 64,
+          "legal": 64,
+          "seed": 1151020004
+        },
+        {
+          "exact": true,
+          "exhaustive_words": 64,
+          "legal": 64,
+          "seed": 1151020005
+        }
+      ],
+      "id": "P_ECHO",
+      "packets": 6
+    },
+    {
+      "cases": [
+        {
+          "exact": true,
+          "exhaustive_words": 64,
+          "legal": 64,
+          "seed": 1151020000
+        },
+        {
+          "exact": true,
+          "exhaustive_words": 64,
+          "legal": 64,
+          "seed": 1151020001
+        },
+        {
+          "exact": true,
+          "exhaustive_words": 64,
+          "legal": 64,
+          "seed": 1151020002
+        },
+        {
+          "exact": true,
+          "exhaustive_words": 64,
+          "legal": 64,
+          "seed": 1151020003
+        },
+        {
+          "exact": true,
+          "exhaustive_words": 64,
+          "legal": 64,
+          "seed": 1151020004
+        },
+        {
+          "exact": true,
+          "exhaustive_words": 64,
+          "legal": 64,
+          "seed": 1151020005
+        }
+      ],
+      "id": "CK_CT_LAST",
+      "packets": 6
+    },
+    {
+      "cases": [
+        {
+          "exact": true,
+          "exhaustive_words": 64,
+          "legal": 64,
+          "seed": 1151020000
+        },
+        {
+          "exact": true,
+          "exhaustive_words": 64,
+          "legal": 64,
+          "seed": 1151020001
+        },
+        {
+          "exact": true,
+          "exhaustive_words": 64,
+          "legal": 64,
+          "seed": 1151020002
+        },
+        {
+          "exact": true,
+          "exhaustive_words": 64,
+          "legal": 64,
+          "seed": 1151020003
+        },
+        {
+          "exact": true,
+          "exhaustive_words": 64,
+          "legal": 64,
+          "seed": 1151020004
+        },
+        {
+          "exact": true,
+          "exhaustive_words": 64,
+          "legal": 64,
+          "seed": 1151020005
+        }
+      ],
+      "id": "CK_CT_TAIL4",
+      "packets": 6
+    },
+    {
+      "cases": [
+        {
+          "exact": true,
+          "exhaustive_words": 64,
+          "legal": 64,
+          "seed": 1151020000
+        },
+        {
+          "exact": true,
+          "exhaustive_words": 64,
+          "legal": 64,
+          "seed": 1151020001
+        },
+        {
+          "exact": true,
+          "exhaustive_words": 64,
+          "legal": 64,
+          "seed": 1151020002
+        },
+        {
+          "exact": true,
+          "exhaustive_words": 64,
+          "legal": 64,
+          "seed": 1151020003
+        },
+        {
+          "exact": true,
+          "exhaustive_words": 64,
+          "legal": 64,
+          "seed": 1151020004
+        },
+        {
+          "exact": true,
+          "exhaustive_words": 64,
+          "legal": 64,
+          "seed": 1151020005
+        }
+      ],
+      "id": "CK_CT_SUM",
+      "packets": 6
+    },
+    {
+      "cases": [
+        {
+          "exact": true,
+          "exhaustive_words": 64,
+          "legal": 64,
+          "seed": 1151020000
+        },
+        {
+          "exact": true,
+          "exhaustive_words": 64,
+          "legal": 64,
+          "seed": 1151020001
+        },
+        {
+          "exact": true,
+          "exhaustive_words": 64,
+          "legal": 64,
+          "seed": 1151020002
+        },
+        {
+          "exact": true,
+          "exhaustive_words": 64,
+          "legal": 64,
+          "seed": 1151020003
+        },
+        {
+          "exact": true,
+          "exhaustive_words": 64,
+          "legal": 64,
+          "seed": 1151020004
+        },
+        {
+          "exact": true,
+          "exhaustive_words": 64,
+          "legal": 64,
+          "seed": 1151020005
+        }
+      ],
+      "id": "CK_CT_FIRST",
+      "packets": 6
+    },
+    {
+      "cases": [
+        {
+          "exact": true,
+          "exhaustive_words": 64,
+          "legal": 64,
+          "seed": 1151020000
+        },
+        {
+          "exact": true,
+          "exhaustive_words": 64,
+          "legal": 64,
+          "seed": 1151020001
+        },
+        {
+          "exact": true,
+          "exhaustive_words": 64,
+          "legal": 64,
+          "seed": 1151020002
+        },
+        {
+          "exact": true,
+          "exhaustive_words": 64,
+          "legal": 64,
+          "seed": 1151020003
+        },
+        {
+          "exact": true,
+          "exhaustive_words": 64,
+          "legal": 64,
+          "seed": 1151020004
+        },
+        {
+          "exact": true,
+          "exhaustive_words": 64,
+          "legal": 64,
+          "seed": 1151020005
+        }
+      ],
+      "id": "CK_PT_LAST",
+      "packets": 6
+    },
+    {
+      "cases": [
+        {
+          "exact": true,
+          "exhaustive_words": 64,
+          "legal": 64,
+          "seed": 1151020000
+        },
+        {
+          "exact": true,
+          "exhaustive_words": 64,
+          "legal": 64,
+          "seed": 1151020001
+        },
+        {
+          "exact": true,
+          "exhaustive_words": 64,
+          "legal": 64,
+          "seed": 1151020002
+        },
+        {
+          "exact": true,
+          "exhaustive_words": 64,
+          "legal": 64,
+          "seed": 1151020003
+        },
+        {
+          "exact": true,
+          "exhaustive_words": 64,
+          "legal": 64,
+          "seed": 1151020004
+        },
+        {
+          "exact": true,
+          "exhaustive_words": 64,
+          "legal": 64,
+          "seed": 1151020005
+        }
+      ],
+      "id": "CK_PT_TAIL4",
+      "packets": 6
+    },
+    {
+      "cases": [
+        {
+          "exact": true,
+          "exhaustive_words": 64,
+          "legal": 64,
+          "seed": 1151020000
+        },
+        {
+          "exact": true,
+          "exhaustive_words": 64,
+          "legal": 64,
+          "seed": 1151020001
+        },
+        {
+          "exact": true,
+          "exhaustive_words": 64,
+          "legal": 64,
+          "seed": 1151020002
+        },
+        {
+          "exact": true,
+          "exhaustive_words": 64,
+          "legal": 64,
+          "seed": 1151020003
+        },
+        {
+          "exact": true,
+          "exhaustive_words": 64,
+          "legal": 64,
+          "seed": 1151020004
+        },
+        {
+          "exact": true,
+          "exhaustive_words": 64,
+          "legal": 64,
+          "seed": 1151020005
+        }
+      ],
+      "id": "CK_PT_SUM",
+      "packets": 6
+    },
+    {
+      "cases": [
+        {
+          "exact": true,
+          "exhaustive_words": 64,
+          "legal": 64,
+          "seed": 1151020000
+        },
+        {
+          "exact": true,
+          "exhaustive_words": 64,
+          "legal": 64,
+          "seed": 1151020001
+        },
+        {
+          "exact": true,
+          "exhaustive_words": 64,
+          "legal": 64,
+          "seed": 1151020002
+        },
+        {
+          "exact": true,
+          "exhaustive_words": 64,
+          "legal": 64,
+          "seed": 1151020003
+        },
+        {
+          "exact": true,
+          "exhaustive_words": 64,
+          "legal": 64,
+          "seed": 1151020004
+        },
+        {
+          "exact": true,
+          "exhaustive_words": 64,
+          "legal": 64,
+          "seed": 1151020005
+        }
+      ],
+      "id": "CK_ROTATE_LENGTH",
+      "packets": 6
+    },
+    {
+      "cases": [
+        {
+          "exact": true,
+          "exhaustive_words": 64,
+          "legal": 64,
+          "seed": 1151020000
+        },
+        {
+          "exact": true,
+          "exhaustive_words": 64,
+          "legal": 64,
+          "seed": 1151020001
+        },
+        {
+          "exact": true,
+          "exhaustive_words": 64,
+          "legal": 64,
+          "seed": 1151020002
+        },
+        {
+          "exact": true,
+          "exhaustive_words": 64,
+          "legal": 64,
+          "seed": 1151020003
+        },
+        {
+          "exact": true,
+          "exhaustive_words": 64,
+          "legal": 64,
+          "seed": 1151020004
+        },
+        {
+          "exact": true,
+          "exhaustive_words": 64,
+          "legal": 64,
+          "seed": 1151020005
+        }
+      ],
+      "id": "CK_PT_REPLAY",
+      "packets": 6
+    },
+    {
+      "cases": [
+        {
+          "exact": true,
+          "exhaustive_words": 64,
+          "legal": 64,
+          "seed": 1151020000
+        },
+        {
+          "exact": true,
+          "exhaustive_words": 64,
+          "legal": 64,
+          "seed": 1151020001
+        },
+        {
+          "exact": true,
+          "exhaustive_words": 64,
+          "legal": 64,
+          "seed": 1151020002
+        },
+        {
+          "exact": true,
+          "exhaustive_words": 64,
+          "legal": 64,
+          "seed": 1151020003
+        },
+        {
+          "exact": true,
+          "exhaustive_words": 64,
+          "legal": 64,
+          "seed": 1151020004
+        },
+        {
+          "exact": true,
+          "exhaustive_words": 64,
+          "legal": 64,
+          "seed": 1151020005
+        }
+      ],
+      "id": "CK_CT_REPLAY_ONE",
+      "packets": 6
+    },
+    {
+      "cases": [
+        {
+          "exact": true,
+          "exhaustive_words": 64,
+          "legal": 64,
+          "seed": 1151020000
+        },
+        {
+          "exact": true,
+          "exhaustive_words": 64,
+          "legal": 36,
+          "seed": 1151020001
+        },
+        {
+          "exact": true,
+          "exhaustive_words": 64,
+          "legal": 48,
+          "seed": 1151020002
+        },
+        {
+          "exact": true,
+          "exhaustive_words": 64,
+          "legal": 64,
+          "seed": 1151020003
+        },
+        {
+          "exact": true,
+          "exhaustive_words": 64,
+          "legal": 64,
+          "seed": 1151020004
+        },
+        {
+          "exact": true,
+          "exhaustive_words": 64,
+          "legal": 64,
+          "seed": 1151020005
+        }
+      ],
+      "id": "C_ADJ",
+      "packets": 6
+    },
+    {
+      "cases": [
+        {
+          "exact": true,
+          "exhaustive_words": 64,
+          "legal": 64,
+          "seed": 1151020000
+        },
+        {
+          "exact": true,
+          "exhaustive_words": 64,
+          "legal": 64,
+          "seed": 1151020001
+        },
+        {
+          "exact": true,
+          "exhaustive_words": 64,
+          "legal": 64,
+          "seed": 1151020002
+        },
+        {
+          "exact": true,
+          "exhaustive_words": 64,
+          "legal": 48,
+          "seed": 1151020003
+        },
+        {
+          "exact": true,
+          "exhaustive_words": 64,
+          "legal": 64,
+          "seed": 1151020004
+        },
+        {
+          "exact": true,
+          "exhaustive_words": 64,
+          "legal": 64,
+          "seed": 1151020005
+        }
+      ],
+      "id": "E_ADJ",
+      "packets": 6
+    },
+    {
+      "cases": [
+        {
+          "exact": true,
+          "exhaustive_words": 64,
+          "legal": 64,
+          "seed": 1151020000
+        },
+        {
+          "exact": true,
+          "exhaustive_words": 64,
+          "legal": 64,
+          "seed": 1151020001
+        },
+        {
+          "exact": true,
+          "exhaustive_words": 64,
+          "legal": 64,
+          "seed": 1151020002
+        },
+        {
+          "exact": true,
+          "exhaustive_words": 64,
+          "legal": 64,
+          "seed": 1151020003
+        },
+        {
+          "exact": true,
+          "exhaustive_words": 64,
+          "legal": 64,
+          "seed": 1151020004
+        },
+        {
+          "exact": true,
+          "exhaustive_words": 64,
+          "legal": 64,
+          "seed": 1151020005
+        }
+      ],
+      "id": "C_ECHO",
+      "packets": 6
+    },
+    {
+      "cases": [
+        {
+          "exact": true,
+          "exhaustive_words": 64,
+          "legal": 48,
+          "seed": 1151020000
+        },
+        {
+          "exact": true,
+          "exhaustive_words": 64,
+          "legal": 48,
+          "seed": 1151020001
+        },
+        {
+          "exact": true,
+          "exhaustive_words": 64,
+          "legal": 64,
+          "seed": 1151020002
+        },
+        {
+          "exact": true,
+          "exhaustive_words": 64,
+          "legal": 64,
+          "seed": 1151020003
+        },
+        {
+          "exact": true,
+          "exhaustive_words": 64,
+          "legal": 64,
+          "seed": 1151020004
+        },
+        {
+          "exact": true,
+          "exhaustive_words": 64,
+          "legal": 64,
+          "seed": 1151020005
+        }
+      ],
+      "id": "E_ECHO",
+      "packets": 6
+    },
+    {
+      "cases": [
+        {
+          "exact": true,
+          "exhaustive_words": 64,
+          "legal": 64,
+          "seed": 1151020000
+        },
+        {
+          "exact": true,
+          "exhaustive_words": 64,
+          "legal": 64,
+          "seed": 1151020001
+        },
+        {
+          "exact": true,
+          "exhaustive_words": 64,
+          "legal": 64,
+          "seed": 1151020002
+        },
+        {
+          "exact": true,
+          "exhaustive_words": 64,
+          "legal": 64,
+          "seed": 1151020003
+        },
+        {
+          "exact": true,
+          "exhaustive_words": 64,
+          "legal": 64,
+          "seed": 1151020004
+        },
+        {
+          "exact": true,
+          "exhaustive_words": 64,
+          "legal": 64,
+          "seed": 1151020005
+        }
+      ],
+      "id": "C_RUN",
+      "packets": 6
+    },
+    {
+      "cases": [
+        {
+          "exact": true,
+          "exhaustive_words": 64,
+          "legal": 64,
+          "seed": 1151020000
+        },
+        {
+          "exact": true,
+          "exhaustive_words": 64,
+          "legal": 64,
+          "seed": 1151020001
+        },
+        {
+          "exact": true,
+          "exhaustive_words": 64,
+          "legal": 64,
+          "seed": 1151020002
+        },
+        {
+          "exact": true,
+          "exhaustive_words": 64,
+          "legal": 64,
+          "seed": 1151020003
+        },
+        {
+          "exact": true,
+          "exhaustive_words": 64,
+          "legal": 64,
+          "seed": 1151020004
+        },
+        {
+          "exact": true,
+          "exhaustive_words": 64,
+          "legal": 64,
+          "seed": 1151020005
+        }
+      ],
+      "id": "E_RUN",
+      "packets": 6
+    },
+    {
+      "cases": [
+        {
+          "exact": true,
+          "exhaustive_words": 64,
+          "legal": 64,
+          "seed": 1151020000
+        },
+        {
+          "exact": true,
+          "exhaustive_words": 64,
+          "legal": 64,
+          "seed": 1151020001
+        },
+        {
+          "exact": true,
+          "exhaustive_words": 64,
+          "legal": 64,
+          "seed": 1151020002
+        },
+        {
+          "exact": true,
+          "exhaustive_words": 64,
+          "legal": 64,
+          "seed": 1151020003
+        },
+        {
+          "exact": true,
+          "exhaustive_words": 64,
+          "legal": 64,
+          "seed": 1151020004
+        },
+        {
+          "exact": true,
+          "exhaustive_words": 64,
+          "legal": 64,
+          "seed": 1151020005
+        }
+      ],
+      "id": "C_PAIR",
+      "packets": 6
+    },
+    {
+      "cases": [
+        {
+          "exact": true,
+          "exhaustive_words": 64,
+          "legal": 64,
+          "seed": 1151020000
+        },
+        {
+          "exact": true,
+          "exhaustive_words": 64,
+          "legal": 64,
+          "seed": 1151020001
+        },
+        {
+          "exact": true,
+          "exhaustive_words": 64,
+          "legal": 64,
+          "seed": 1151020002
+        },
+        {
+          "exact": true,
+          "exhaustive_words": 64,
+          "legal": 64,
+          "seed": 1151020003
+        },
+        {
+          "exact": true,
+          "exhaustive_words": 64,
+          "legal": 64,
+          "seed": 1151020004
+        },
+        {
+          "exact": true,
+          "exhaustive_words": 64,
+          "legal": 64,
+          "seed": 1151020005
+        }
+      ],
+      "id": "E_PAIR",
+      "packets": 6
+    }
+  ],
+  "status": "PASS"
+}
