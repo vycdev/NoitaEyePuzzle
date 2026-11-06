@@ -3,7 +3,10 @@ from dr1128_sources import *
 def pushed(p):
     b=subprocess.check_output(['git','show','origin/main:'+str(p.relative_to(ROOT))],cwd=ROOT);assert hashlib.sha256(b).hexdigest()==sha(p),'NOT_PUSHED'
 def inputs():
-    clock('stage3_inputs_before');assert read(R/'CONTROLS1128.json')['status']=='PASS';native_detector_build();language();books=fresh_sources();rows=[]
+    clock('stage3_inputs_before');assert read(R/'CONTROLS1128.json')['status']=='PASS'
+    write(R/'PILOT_PROTOCOL1128.json',dict(status='FROZEN_BEFORE_PLANTS',framed_packet_sha256=PACKET_SHA,rung='G1',packet_budget=360,master_cap=120,census_cap=25,extractor_cap=60,key_cap=2**20,seeds=list(range(1128200000,1128200004)),null_seeds=list(range(1128250000,1128250004)),power='At least3/4plants retain true full key and recover>=98%characters, every residual certified by legal exact reencryption;at least3/4strictnulls independently UNSAT or no A27v3readable key in their complete census. Infeasible/capped nulls fail. No source/key/null outcome redraw.',source_law='First four eligible reserved fresh English prose books; verbatim joined1054/1076builder, fixedfirst49mask.',files=[pin(p) for p in sorted((ROOT/'scripts').glob('dr1128_*')) if p.suffix in ['.py','.cpp']]))
+    checkpoint('stage3 freeze pilot method budgets sources and success rule before plants')
+    native_detector_build();language();books=fresh_sources();rows=[]
     union=read(R/'CORE_UNION1128.json')['rows'];seedrow=next((r for r in union if r['rung']=='G1' and r['verdict']=='SAT'),None) or next((r for r in union if r['verdict']=='SAT'),None)
     seedP=permutation(seedrow['master']['witnesses'][0]['P'][1:28]) if seedrow else None
     for case,b in enumerate(books):
