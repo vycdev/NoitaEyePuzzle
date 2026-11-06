@@ -1,0 +1,47 @@
+{
+  "cases": [
+    {
+      "branches": 44630,
+      "conflicts": 0,
+      "i": 0,
+      "kind": "plant",
+      "seconds": 5.024448124982882,
+      "status": "UNRESOLVED"
+    },
+    {
+      "branches": 44570,
+      "conflicts": 2,
+      "i": 0,
+      "kind": "null",
+      "seconds": 5.021250499994494,
+      "status": "UNRESOLVED"
+    },
+    {
+      "branches": 45646,
+      "conflicts": 0,
+      "i": 1,
+      "kind": "plant",
+      "seconds": 5.02018945798045,
+      "status": "UNRESOLVED"
+    },
+    {
+      "branches": 42930,
+      "conflicts": 1,
+      "i": 1,
+      "kind": "null",
+      "seconds": 5.020783999993,
+      "status": "UNRESOLVED"
+    }
+  ],
+  "details": {
+    "bytes": 941,
+    "path": "generated/lt1105/outputs/compact_legality_pilot.json",
+    "sha256": "b2b9aaad26df9184bb35b51ec5871f9cb12254278ba77cfd356c71f39e404c8b"
+  },
+  "initial_build": {
+    "bytes": 4978,
+    "path": "generated/lt1105/controls/INITIAL_LEGALITY_BUILD.py",
+    "sha256": "6e80d0f714e0734e450894e148c5b359267831e2700ae4b1be0c1267d9b23bfe"
+  },
+  "reason": "Initial probes spent all15seconds before any search branch; use shared physical one-hot coordinates instead of duplicated late chart elements, singleton tick reification instead of27tuple expansion, and disable expensive generic probing/symmetry. Same exact constraints, separately reduced-oracle checked, before Eye."
+}

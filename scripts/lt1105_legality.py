@@ -34,10 +34,25 @@ def build(m,ct,facts=None,assumptions=False,supplied=None,injective=False):
    if assumptions:
     guard=model.new_bool_var(f'fact_{b}_{t}');con.only_enforce_if(guard);model.add_assumption(guard);guards[guard.index]=(b,t)
   counters.append(ks);bits.append(bb)
+
+ # Identical observed prefixes under the common early chart force identical
+ # ticks. Guard the derived equality by every premise during core extraction.
+ prefix={};bycoord={coord:model.get_bool_var_from_proto_index(idx) for idx,coord in guards.items()}
+ for b,row in enumerate(ct):
+  for t in range(min(len(bits[b]),m['switch'])):
+   if any((b,u) not in factset for u in range(t+1)):break
+   key=tuple(row[:t+1])
+   if key in prefix:
+    c,tt=prefix[key];con=model.add(bits[b][t]==bits[c][tt])
+    if assumptions:con.only_enforce_if([bycoord[b,u] for u in range(t+1)]+[bycoord[c,u] for u in range(t+1)])
+   else:prefix[key]=(b,t)
+ ordered=[bits[b][t] for t in range(max(map(len,bits),default=0)) for b in range(len(bits)) if t<len(bits[b])]
+ model.add_decision_strategy(ordered,cp_model.CHOOSE_FIRST,cp_model.SELECT_MIN_VALUE)
+ model.add_decision_strategy(list(positions.values()),cp_model.CHOOSE_MIN_DOMAIN_SIZE,cp_model.SELECT_MIN_VALUE)
  return model,positions,bits,counters,guards
 
 def solver(cap):
- s=cp_model.CpSolver();s.parameters.num_search_workers=1;s.parameters.max_time_in_seconds=cap;s.parameters.random_seed=1105;s.parameters.log_search_progress=False;s.parameters.cp_model_probing_level=0;s.parameters.symmetry_level=0;s.parameters.linearization_level=0;return s
+ s=cp_model.CpSolver();s.parameters.num_search_workers=1;s.parameters.max_time_in_seconds=cap;s.parameters.random_seed=1105;s.parameters.log_search_progress=False;s.parameters.cp_model_probing_level=0;s.parameters.symmetry_level=0;s.parameters.linearization_level=0;s.parameters.search_branching=cp_model.FIXED_SEARCH;return s
 
 def check_schedule(m,ct,schedule,facts=None):
  # Compute exactly the unary domains of a supplied binary tick schedule.
