@@ -1,0 +1,138 @@
+{
+  "rows": [
+    {
+      "actual_pipeline_undetermined": false,
+      "artifact": {
+        "bytes": 25957,
+        "path": "generated/m91_1114/controls/ablation_CUBIC_JUMP.json",
+        "sha256": "a2ee6ecda268f3c7e3469a602cfbf6f4ee77388eb0cc6e91821a2dcdf1112d62"
+      },
+      "detected": 0,
+      "exact_raw_passage_keys": 1065291471824577835821231721863256485428785592006373049431057653265983292200908992041748982382801813514485760000000000000000000,
+      "labels": 83,
+      "model": "CUBIC_JUMP",
+      "physical": {
+        "A": 27,
+        "accepted_keys": 27,
+        "cap": 30,
+        "eqmode": 0,
+        "hits": 0,
+        "input": {
+          "bytes": 11605,
+          "path": "generated/m91_1114/inputs/ablation_physical_CUBIC_JUMP.txt",
+          "sha256": "5b0f46922bdd39aaf531ca8fb809daad3778b96d021e26776ddda1624c5d7865"
+        },
+        "key_cap": 1048576,
+        "label": "ablation_physical_CUBIC_JUMP",
+        "model": "CUBIC_JUMP",
+        "n": 83,
+        "output": {
+          "bytes": 27113,
+          "path": "generated/m91_1114/outputs/ablation_physical_CUBIC_JUMP.json",
+          "sha256": "23a930e2b4f78378222a0b0b620825c1ed314499d428cb55705da7b76de06768"
+        },
+        "seconds": 1.624856041977182,
+        "status": "COMPLETE",
+        "switch": 49
+      },
+      "pure": {
+        "cap_seconds": 3,
+        "equation_candidates_enumerated": 285,
+        "legal_keys_found": 0,
+        "status": "UNRESOLVED_TIME"
+      },
+      "raw_log2": 418.65418817257233,
+      "seed": 1114260000
+    },
+    {
+      "actual_pipeline_undetermined": false,
+      "artifact": {
+        "bytes": 27457,
+        "path": "generated/m91_1114/controls/ablation_BITREVERSE_JUMP.json",
+        "sha256": "68ae260f1a4d7b5b9cc359406db7ca53b8a2b258ebe0fbf7b542e24cc476a541"
+      },
+      "detected": 1,
+      "exact_raw_passage_keys": null,
+      "labels": 83,
+      "model": "BITREVERSE_JUMP",
+      "physical": {
+        "A": 27,
+        "accepted_keys": 27,
+        "cap": 30,
+        "eqmode": 0,
+        "hits": 1,
+        "input": {
+          "bytes": 11602,
+          "path": "generated/m91_1114/inputs/ablation_physical_BITREVERSE_JUMP.txt",
+          "sha256": "81e58636328c1f168a7a7786bbfd92a87c95ecc1e5d2b407a2e02b552248ddc1"
+        },
+        "key_cap": 1048576,
+        "label": "ablation_physical_BITREVERSE_JUMP",
+        "model": "BITREVERSE_JUMP",
+        "n": 83,
+        "output": {
+          "bytes": 27269,
+          "path": "generated/m91_1114/outputs/ablation_physical_BITREVERSE_JUMP.json",
+          "sha256": "8f1279ea9bd26ff00298fe3ae8bddd5f4eb9b0568076ff68574ccc8725c238a4"
+        },
+        "seconds": 1.8308452909695916,
+        "status": "COMPLETE",
+        "switch": 49
+      },
+      "pure": {
+        "cap_seconds": 3,
+        "equation_candidates_enumerated": 11,
+        "legal_keys_found": 0,
+        "status": "UNRESOLVED_TIME"
+      },
+      "raw_log2": null,
+      "seed": 1114260001
+    },
+    {
+      "actual_pipeline_undetermined": false,
+      "artifact": {
+        "bytes": 25969,
+        "path": "generated/m91_1114/controls/ablation_GRAY_JUMP.json",
+        "sha256": "42a11b15fd569c1dd1bc3cc72b30bcc8e681be793cbf4b8370cf0e8b0513324c"
+      },
+      "detected": 0,
+      "exact_raw_passage_keys": 1065291471824577835821231721863256485428785592006373049431057653265983292200908992041748982382801813514485760000000000000000000,
+      "labels": 83,
+      "model": "GRAY_JUMP",
+      "physical": {
+        "A": 27,
+        "accepted_keys": 27,
+        "cap": 30,
+        "eqmode": 0,
+        "hits": 0,
+        "input": {
+          "bytes": 11594,
+          "path": "generated/m91_1114/inputs/ablation_physical_GRAY_JUMP.txt",
+          "sha256": "4fcecb370e724e70b030b31b445c7f75b7f3c71e9988a624978ca02387d0bd4c"
+        },
+        "key_cap": 1048576,
+        "label": "ablation_physical_GRAY_JUMP",
+        "model": "GRAY_JUMP",
+        "n": 83,
+        "output": {
+          "bytes": 27378,
+          "path": "generated/m91_1114/outputs/ablation_physical_GRAY_JUMP.json",
+          "sha256": "fc12ef79ae007b459bf7cd0c2bb45fce3533311ae6c43b7ce70891058d54d047"
+        },
+        "seconds": 1.6083625000319444,
+        "status": "COMPLETE",
+        "switch": 49
+      },
+      "pure": {
+        "cap_seconds": 3,
+        "equation_candidates_enumerated": 315,
+        "legal_keys_found": 0,
+        "status": "UNRESOLVED_TIME"
+      },
+      "raw_log2": 418.65418817257233,
+      "seed": 1114260002
+    }
+  ],
+  "scope": "Pure passage candidate counts and physical key counts are different sets. The ablation is not a gate or actual-input measurement.",
+  "verdict": "PASSAGES_NOT_REQUIRED_BY_SMALL_WHOLECIPHERTEXT_CENSUS"
+}
