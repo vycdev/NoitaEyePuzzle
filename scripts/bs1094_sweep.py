@@ -11,14 +11,22 @@ def union_from(rows):
    v=dict(w,member_pair=row['pair'],member_name=row['call']['recipe']);key=tuple(map(tuple,w['text']))
    if key not in ws or (v['naming'],v['member_name'])<(ws[key]['naming'],ws[key]['member_name']):ws[key]=v
  return dict(status='COMPLETE',witnesses=sorted(ws.values(),key=lambda w:(w['text'],w['naming'],w['member_name'])),classes=len(ws),meaning='UnionofCOMPLETEcalls;individualUNRESOLVEDcallsremainunresolved,notassertedexhaustiveunion.')
+def sweep_rows(sw):return read(ROOT/sw['member_calls']['path'])
+def family_solve(m,ct,label):
+ now=dt.datetime.now(dt.timezone.utc);assert (now-START).total_seconds()<12600
+ ip=G/f'inputs/{label}_call.json';op=G/f'outputs/{label}.json';write(ip,dict(recipe=m,ciphertext=ct))
+ obj=census(m,ct,120,65536);write(op,obj)
+ call=dict(label=label,recipe=m['name'],status=obj['status'],classes=obj['classes'],seconds=obj['seconds'],cap_seconds=120,class_cap=65536,input=pin(ip),output=pin(op),utc_before=now.isoformat())
+ with (G/'calls1094.jsonl').open('a') as f:f.write(canon(call)+'\n')
+ print('CALL',label,obj['status'],obj['classes'],round(obj['seconds'],6),flush=True);return obj,call
 def sweep(ct,label):
- rows=[]
+ clock('family_packet_before',label=label);rows=[]
  for pair in read(R/'FAMILY_FREEZE1094.json')['member_pairs']:
-  clock('sweep_member_before',label=label,pair=pair)
-  m=member(pair);obj,call=solve(m,ct,f'{label}_{m["name"]}');rows.append(dict(pair=pair,call=call))
+  m=member(pair);obj,call=family_solve(m,ct,f'{label}_{m["name"]}');rows.append(dict(pair=pair,call=call))
   write(G/f'outputs/{label}.progress.json',dict(rows=rows))
  obj=union_from(rows);up=G/f'outputs/{label}.union.json';write(up,obj);sel,_=ranked(obj,label+'_union')
- return dict(label=label,rows=rows,status_counts=dict(collections.Counter('UNRESOLVED' if r['call']['status']!='COMPLETE' else 'EMPTY' if not r['call']['classes'] else 'NONEMPTY' for r in rows)),union=pin(up),selection=sel)
+ receipt=G/f'outputs/{label}.members.json';write(receipt,rows)
+ return dict(label=label,member_calls=pin(receipt),status_counts=dict(collections.Counter('UNRESOLVED' if r['call']['status']!='COMPLETE' else 'EMPTY' if not r['call']['classes'] else 'NONEMPTY' for r in rows)),union=pin(up),selection=sel)
 def prepare():
  clock('stage3_prepare_before');p=R/'FAMILY_FREEZE1094.json';pushed(p);f=read(p);books=sources('FAMILY');build_detectors();cases=[]
  for k,(b,pair) in enumerate(zip(books,f['plant_pairs'])):
@@ -38,12 +46,12 @@ def run():
 def grade():
  clock('stage3_grade_before');p=R/'FAMILY_OUTPUT_SEAL1094.json';pushed(p);outs=read(p)['calls'];rows=[]
  for case in read(R/'FAMILY_INPUT_SEAL1094.json')['cases']:
-  k=case['i'];plant=next(c['sweep'] for c in outs if c['i']==k and c['kind']=='plant');null=next(c['sweep'] for c in outs if c['i']==k and c['kind']=='null');ans=read(ROOT/case['answer']['path']);ct=read(ROOT/case['plant']['path'])['ciphertext'];truth=ans['plaintext'];m=member(ans['member_pair']);replay_witness(m,ct,dict(text=truth,naming=ans['naming']),physical(m,ct));truecall=next(r['call'] for r in plant['rows'] if r['pair']==ans['member_pair']);obj=read(ROOT/plant['union']['path']);sel=plant['selection'];w=read(ROOT/sel['selected']['path'])['selected'] if sel['status']=='SELECTED' else None
+  k=case['i'];plant=next(c['sweep'] for c in outs if c['i']==k and c['kind']=='plant');null=next(c['sweep'] for c in outs if c['i']==k and c['kind']=='null');ans=read(ROOT/case['answer']['path']);ct=read(ROOT/case['plant']['path'])['ciphertext'];truth=ans['plaintext'];m=member(ans['member_pair']);replay_witness(m,ct,dict(text=truth,naming=ans['naming']),physical(m,ct));truecall=next(r['call'] for r in sweep_rows(plant) if r['pair']==ans['member_pair']);obj=read(ROOT/plant['union']['path']);sel=plant['selection'];w=read(ROOT/sel['selected']['path'])['selected'] if sel['status']=='SELECTED' else None
   correct=sum(a==b for x,y in zip(truth,w['text']) for a,b in zip(x,y)) if w else 0
   present=any(v['text']==truth for v in obj['witnesses']);certified=w is not None and present and truecall['status']=='COMPLETE'
   if w:
    wm=member(w['member_pair']);replay_witness(wm,ct,w,physical(wm,ct))
-  silent=all(r['call']['status']=='COMPLETE' and r['call']['classes']==0 for r in null['rows']);success=certified and correct>=1007 and (obj['classes']!=1 or correct==1027) and case['facts_pass']
+  silent=all(r['call']['status']=='COMPLETE' and r['call']['classes']==0 for r in sweep_rows(null));success=certified and correct>=1007 and (obj['classes']!=1 or correct==1027) and case['facts_pass']
   rank=None
   if present:
    idx=next(i for i,v in enumerate(obj['witnesses']) if v['text']==truth);rank=next(r['rank'] for r in read(ROOT/sel['ranks']['path']) if r['index']==idx)
@@ -63,18 +71,18 @@ def eye():
  results=[]
  for row in nulls:results.append(dict(i=row['i'],sweep=sweep(read(ROOT/row['input']['path'])['ciphertext'],f'FAMILY_eye_null{row["i"]}')))
  write(R/'FAMILY_EYE_NULL_OUTPUT_SEAL1094.json',dict(rows=results,before_parent=True));checkpoint('seal four complete family Eye-parent null sweeps before parent')
- silent=all(all(r['call']['status']=='COMPLETE' and r['call']['classes']==0 for r in q['sweep']['rows']) for q in results)
+ silent=all(all(r['call']['status']=='COMPLETE' and r['call']['classes']==0 for r in sweep_rows(q['sweep'])) for q in results)
  if not silent:
   write(guard,dict(status='BLOCKED_BY_NULL',parent_sweeps=0));write(R/'FAMILY_EYE1094.json',dict(verdict='UNRESOLVED_NULL',parent_sweeps=0));checkpoint('record family Eye null blockage');return
  write(guard,dict(status='PARENT_SWEEP_STARTED',parent_sweeps=1,source=source));out=sweep(ct,'FAMILY_eye_parent');write(R/'FAMILY_EYE_CLASS_SEAL1094.json',dict(sweep=out,before_readout=True));write(guard,dict(status='SEALED',parent_sweeps=1,source=source));checkpoint('seal sole family Eye sweep before per-member readout')
 def readout():
  clock('stage4_readout_before');p=R/'FAMILY_EYE_CLASS_SEAL1094.json';pushed(p);out=read(p)['sweep'];cards=[];ns=dict(globals(),ALPH=ABC,_MODEL=None);defs(ROOT/'scripts/ec1075_readability.py',{'model','features'},ns)
- for row in out['rows']:
+ for row in sweep_rows(out):
   if row['call']['status']!='COMPLETE' or not row['call']['classes']:continue
   obj=read(ROOT/row['call']['output']['path']);sel,order=ranked(obj,'FAMILY_eye_member_'+row['call']['recipe']);ct=read(ROOT/row['call']['input']['path'])['ciphertext'];m=member(row['pair']);ranks=read(ROOT/sel['ranks']['path']);top=[]
   for i in order[:5]:
    w=obj['witnesses'][i];replay_witness(m,ct,w,physical(m,ct));card=ns['features'](w['text']);texts=[''.join(ABC[a] for a in body) for body in w['text']];top.append(dict(plaintext=texts,naming=w['naming'],score=next(v['score'] for v in ranks if v['index']==i),A27_v3=card,exact9body_reencryption=True));print('EYE_TOP',row['pair'],canon(texts),canon(card),flush=True)
   cards.append(dict(pair=row['pair'],selection=sel,top5=top))
- rp=G/'outputs/FAMILY_eye_readout.json';write(rp,dict(rows=cards));write(R/'FAMILY_EYE1094.json',dict(parent_sweeps=1,status_counts=out['status_counts'],verdict='EYE_EMPTY' if out['status_counts'].get('EMPTY')==len(out['rows']) else 'EYE_CLASSES_OR_UNRESOLVED',members=len(out['rows']),readout=pin(rp),report_only_v3_passes=sum(c['A27_v3']['accepted_v3'] for q in cards for c in q['top5']),sweep=out))
+ rp=G/'outputs/FAMILY_eye_readout.json';write(rp,dict(rows=cards));write(R/'FAMILY_EYE1094.json',dict(parent_sweeps=1,status_counts=out['status_counts'],verdict='EYE_EMPTY' if out['status_counts'].get('EMPTY')==len(sweep_rows(out)) else 'EYE_CLASSES_OR_UNRESOLVED',members=len(sweep_rows(out)),readout=pin(rp),report_only_v3_passes=sum(c['A27_v3']['accepted_v3'] for q in cards for c in q['top5']),sweep=out))
  clock('stage4_complete',status_counts=out['status_counts']);checkpoint('report sole family Eye sweep member statuses and complete-class readouts')
 if __name__=='__main__':globals()[sys.argv[1]]()
