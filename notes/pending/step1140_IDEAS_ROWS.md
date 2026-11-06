@@ -1,3 +1,14 @@
-# Step 1140 REDCOUNT
+# Step1140 REDCOUNT — lane2handoff
 
-Counting horizons and independent admission rebuild in progress. No readable text or new Eye import.
+An independent full-chain rebuild agrees on507sampled exclusions/deaths, and all787newly admitted source-contract designs die in complete Eye censuses with no readable text. Counting and selection-conditioned random tails explain the short horizons without identifying a state-update mechanism separately from its small affine naming prior.
+
+| Tier | Result | Hypothesis / expected observation / test | Numerical finding and scope | Evidence |
+|---|---|---|---|---|
+| 1 | UNCLEAR | Constant27reader reach makes small naming censuses die on arbitrary text; independently count paid keys on random, wrong-design, strict-null and cached Eye prefixes. |336designs/2688uniform seeds;predictedhorizon7.859or9.093;COUNT=MIXEDonlytwoDECKhorizons12exceedrandom95%band4–11;all336own-design controls survive. No mechanism-family exclusion. |notes/REDCOUNT_20261106.md;results/redcount_1140_20261106/COUNT1140.json|
+| 1 | NOTHING | Independently rebuild the241fact plus ordered-prefix admission conjunction with all paid keys and allsource forwardDFS. |200/200FINITE,200/200DECK,100/100DECKEye-deaths,7/7contextEye-deaths agree. Two prefix-only leads fail fact4and are quarantined, not re-admitted. |results/redcount_1140_20261106/REDTEAM1140.json|
+| 1 | NOTHING | Census every1054source-contract failure after independent admission and softwarepower; restore complete naming domains at Eye calls. |6664old1135failures+17old1137failures+2conservativeleads:5896core-screen exclusions,787full-mask survivors;787/787EyeDEAD,3148/3148locked-parentnullDEAD,0OPEN/UNKNOWN/remainder;198.791s. |results/redcount_1140_20261106/ADMISSION1140.json;results/redcount_1140_20261106/EYE_CENSUS1140.json|
+| 1 | NOTHING | Verify full batch power and literal key replay before interpreting affine exclusions. |2/2naturalprose plants1027/1027;4strictnullsempty;24fullcontextcontrols;7494key/witnessreplays/176208characters;0owner gates and0selectedEye decodes. |results/redcount_1140_20261106/POWER1140.json;results/redcount_1140_20261106/REENCRYPTION1140.json|
+| 1 | UNCLEAR | Audit every actualsmall-keyEye death since1130and correct admission selection. |3295actualdesigns;1135atlas reachesclock14, not10. All3275admitted1135Eye horizons average10.510534versus10.510840forfixed-nine-cell random tails. Supplemental diagnostic, no COUNTregrade or new independent evidence. |results/redcount_1140_20261106/ALL_COMMITTED_HORIZONS1140.json|
+| 1 | UNCLEAR | ADMISSIONBRIEF: reportN,r,aliases,and49cellrandom-survivor budget before another mechanism marathon. |At r27needN>=7.906824e23(79.387445bits)foroneexpectedrandomsurvivor after49. N6806/27224need66.654853/64.654853extra bits, or realreach70/68. Larger naming/mechanical domains or genuinefan-out can reach it; unchangedN,r cannot. Label low-budget menus narrow affine-slice tests; wider recovery still needs the owner gate. |results/redcount_1140_20261106/ADMISSION_BRIEF1140.json|
+
+NEXT: Build a reusable49-cell key-budget and conditional-random-horizon admission check for the next marathon.
