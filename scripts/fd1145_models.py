@@ -81,3 +81,27 @@ def main():
  if sys.argv[1]=='solve':
   model,ip,op=sys.argv[2:];write(op,solve(model,read(ip)['ciphertext']))
 if __name__=='__main__':main()
+
+# A broader member of DIGIT_TRANS: all83! whole-glyph bijections after the
+# digit permutation. Extend the bijection by identity on83..124 so each key
+# defines a total125-output function; only the observed packet is range83.
+def named_encrypt(key,pt):
+ numeric=encrypt('DIGIT_TRANS',key['permutation'],pt);S=key['sigma']
+ assert sorted(S)==list(range(83))
+ return [[S[g] if g<83 else g for g in row] for row in numeric]
+def named_literal(key,pt):
+ out=literal('DIGIT_TRANS',key['permutation'],pt);S=key['sigma'];return [[S[x] if x<len(S) else x for x in row] for row in out]
+def named_solve(ct):
+ N=sum(map(len,ct));freq=collections.Counter(flatten(ct));z=[digits(g).count(0) for g in range(83)]
+ labels=sorted(range(83),key=lambda g:(-freq[g],g));values=sorted(range(83),key=lambda g:(-z[g],g));S=[None]*83
+ for v,g in zip(values,labels):S[v]=g
+ inv={g:v for v,g in enumerate(S)};numeric=[[inv[g] for g in row] for row in ct];maximum=sum(freq[g]*z[inv[g]] for g in range(83))
+ # Rearrangement inequality is exact: the sorted pairing maximizes the
+ # number of zero digits over every83! possible glyph bijection.
+ if maximum<N:return dict(status='UNSAT',N=N,maximum_zero_digits_any83bijection=maximum,required=N,proof='Rearrangement inequality plus exact zero-count criterion; all83!glyph bijections and all(3N)!digit permutations excluded.',sorted_frequencies=sorted((freq[g] for g in range(83)),reverse=True),sorted_zero_weights=sorted(z,reverse=True))
+ o=solve('DIGIT_TRANS',numeric);assert o['status']=='SAT';key=dict(sigma=S,permutation=o['key']);assert named_encrypt(key,o['plaintext'])==ct
+ return o|dict(key=key,maximum_zero_digits_any83bijection=maximum,selection='Frequency-sorted assignment is an exact legality maximizer, not language scoring or plaintext recovery.')
+
+def dispatch_solve(model,ct):return named_solve(ct) if model=='DIGIT_TRANS_NAMED' else solve(model,ct)
+def dispatch_encrypt(model,key,pt):return named_encrypt(key,pt) if model=='DIGIT_TRANS_NAMED' else encrypt(model,key,pt)
+def dispatch_literal(model,key,pt):return named_literal(key,pt) if model=='DIGIT_TRANS_NAMED' else literal(model,key,pt)

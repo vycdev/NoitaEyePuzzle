@@ -1,0 +1,83 @@
+{
+  "Eye_reads": 0,
+  "all_text_aliases": "Canonical fixed-sigma digit permutations have distinct total125-output functions: independently varying each source character distinguishes the high/middle/low digit functions and every position. Adding glyph namings cannot merge previously distinct functions, so at least(3N)!alias classes. Exact total alias count is not assumed.",
+  "concrete_member": "DIGIT_TRANS_NAMED",
+  "criterion": "max_sigma zero_digits(sigma^-1(ciphertext))>=N; maximum is dot(sorted histogram,sorted zero weights).",
+  "flatness_bound": {
+    "mean_zero_digits": 0.7469879518072289,
+    "necessary_Pearson_for_any_naming": 124.90540540540546,
+    "scope": "Cauchy-Schwarz necessary bound only; sorted-count criterion is exact and sharper. Both are frozen before Eye.",
+    "variance_zero_digits": 0.5263463492524314
+  },
+  "full_witness": {
+    "bytes": 57258,
+    "path": "generated/fd1145/outputs/full_witness_DIGIT_TRANS_NAMED.json",
+    "sha256": "e82623bf6e10b670676b5157a6bbd366fc6f83daa6aa0171239696e936b0a1aa"
+  },
+  "key": "All(3N)!digit permutations plus all83!glyph bijections; identity extension on83..124. No fitted alphabet recipe or seed menu.",
+  "parent_class": "DIGIT_TRANS",
+  "proof": "Necessity: every A27 rank0..26 has at least one0 in base5. Sufficiency: reserve N zero digits for the high positions and pair all remaining2Ndigits to form N ranks0..24. A literal permutation maps them to the target. The rearrangement inequality exactly maximizes zeros over all83!glyph assignments.",
+  "reduced": [
+    {
+      "N": 2,
+      "SAT": 16,
+      "UNSAT": 0,
+      "all_bijections": 24,
+      "all_ciphertexts": 16,
+      "bijection_ciphertext_checks": 384,
+      "case": 0,
+      "disagreements": 0
+    },
+    {
+      "N": 3,
+      "SAT": 64,
+      "UNSAT": 0,
+      "all_bijections": 24,
+      "all_ciphertexts": 64,
+      "bijection_ciphertext_checks": 1536,
+      "case": 1,
+      "disagreements": 0
+    },
+    {
+      "N": 4,
+      "SAT": 256,
+      "UNSAT": 0,
+      "all_bijections": 24,
+      "all_ciphertexts": 256,
+      "bijection_ciphertext_checks": 6144,
+      "case": 2,
+      "disagreements": 0
+    },
+    {
+      "N": 2,
+      "SAT": 16,
+      "UNSAT": 0,
+      "all_bijections": 24,
+      "all_ciphertexts": 16,
+      "bijection_ciphertext_checks": 384,
+      "case": 3,
+      "disagreements": 0
+    },
+    {
+      "N": 3,
+      "SAT": 64,
+      "UNSAT": 0,
+      "all_bijections": 24,
+      "all_ciphertexts": 64,
+      "bijection_ciphertext_checks": 1536,
+      "case": 4,
+      "disagreements": 0
+    },
+    {
+      "N": 4,
+      "SAT": 256,
+      "UNSAT": 0,
+      "all_bijections": 24,
+      "all_ciphertexts": 256,
+      "bijection_ciphertext_checks": 6144,
+      "case": 5,
+      "disagreements": 0
+    }
+  ],
+  "status": "PASS"
+}

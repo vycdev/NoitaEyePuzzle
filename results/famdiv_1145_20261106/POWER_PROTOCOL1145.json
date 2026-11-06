@@ -1,0 +1,201 @@
+{
+  "Eye_reads": 0,
+  "Hstar": 1027,
+  "books": [
+    {
+      "book": 72490,
+      "characters": 235737,
+      "longline_fraction": 0.9145850120870266,
+      "normalized": {
+        "bytes": 235737,
+        "path": "generated/fd1145/books/A27_72490.txt",
+        "sha256": "7020b31dede92149755a4283b565a3c6569f86d70c534550eb6ebb5fef6b4dda"
+      },
+      "raw": {
+        "bytes": 272195,
+        "path": "generated/fd1145/books/PG72490.txt",
+        "sha256": "4fe67c2bd714b54f6004eeb0a2ef2ea9b590b4d45324e59a649125eda79176d5"
+      },
+      "title": "Points of friction",
+      "url": "https://www.gutenberg.org/ebooks/72490.txt.utf-8"
+    },
+    {
+      "book": 72495,
+      "characters": 589596,
+      "longline_fraction": 0.738143978164449,
+      "normalized": {
+        "bytes": 589596,
+        "path": "generated/fd1145/books/A27_72495.txt",
+        "sha256": "a0a416e1b72d0f42b6b0ab37899b1514329c00b72bd71f2ac2761d8999166f5f"
+      },
+      "raw": {
+        "bytes": 719688,
+        "path": "generated/fd1145/books/PG72495.txt",
+        "sha256": "04b420589b5f7df829187cf143cc4e6679ff3fbb8a1e330575b5a21a9f4bab90"
+      },
+      "title": "A brief course in the teaching process",
+      "url": "https://www.gutenberg.org/ebooks/72495.txt.utf-8"
+    },
+    {
+      "book": 72499,
+      "characters": 653535,
+      "longline_fraction": 0.8465157567687528,
+      "normalized": {
+        "bytes": 653535,
+        "path": "generated/fd1145/books/A27_72499.txt",
+        "sha256": "1ea31a03b19e061452c54be31e6a676e621851c9d15f3a7c51719447ad3b6d9f"
+      },
+      "raw": {
+        "bytes": 746736,
+        "path": "generated/fd1145/books/PG72499.txt",
+        "sha256": "3f80dc5b79981044809cf25f593114cd851ccdbee072cec18d48998c3daa9ac3"
+      },
+      "title": "History of the United States of America, Volume 2 (of 9)",
+      "url": "https://www.gutenberg.org/ebooks/72499.txt.utf-8"
+    },
+    {
+      "book": 72500,
+      "characters": 450598,
+      "longline_fraction": 0.8318736730360934,
+      "normalized": {
+        "bytes": 450598,
+        "path": "generated/fd1145/books/A27_72500.txt",
+        "sha256": "fa983f4bc47d38731f7f3197086deba33ef2a1d2d2e6b9403943f88817f74b41"
+      },
+      "raw": {
+        "bytes": 527791,
+        "path": "generated/fd1145/books/PG72500.txt",
+        "sha256": "4d82e775c981d30b59a5d37a69a0d12be7350646c2c7d0828ed78a277e163647"
+      },
+      "title": "Stepping stones to manhood",
+      "url": "https://www.gutenberg.org/ebooks/72500.txt.utf-8"
+    }
+  ],
+  "countgate": {
+    "bytes": 46355,
+    "path": "results/famdiv_1145_20261106/COUNTGATE1145.json",
+    "sha256": "528001bff9f2d1eef3e325341e8263f7f75c9c2170d5faee7becf6775065a96b"
+  },
+  "countgate_status": "All3fail. Pilot is diagnostic to establish the WALL; never a route around COUNT. Only the task explicit otherwise-exact-legality permission can be used in Stage5.",
+  "families": [
+    "DIGIT_TRANS_NAMED",
+    "DIGIT_ADD",
+    "OTP83"
+  ],
+  "framing": {
+    "c0": "Dropped and never used",
+    "lengths": [
+      98,
+      102,
+      117,
+      101,
+      136,
+      123,
+      118,
+      119,
+      113
+    ],
+    "opening_tree": {
+      "bytes": 4502,
+      "path": "results/famdiv_1145_20261106/OPENINGTREE1145.json",
+      "sha256": "4d29d8e56c1af8c404b167c62739629d35a00692eb7875907f99ac400f241a4c"
+    }
+  },
+  "models": {
+    "DIGIT_ADD": "Independent mod5pad at all3*1027digit positions, retrigram, range83observed.",
+    "DIGIT_TRANS_NAMED": "fd1145_models.py: named_encrypt/named_solve; arbitrary global digit permutation then arbitrary83glyphbijection, identity extension83..124.",
+    "OTP83": "Independent F83pad at all1027positions. Every key field used; body offsets index disjoint master-key slices."
+  },
+  "nulls": "Pinned1084strict block null: identical histograms,36forks,49mask, no doubles, detected spans/borders fixed, >=30changedcells and changed global equality. At Hstar1027every null differs within the horizon. truth=None explicitly: these broad families may admit the planted plaintext under another key; null rejection power is precisely what is being tested.",
+  "owner_gate": "Only FULL_POWEREDandCOUNT-admittedfamilies may draw fresh4gatebooks and run1145400000-3/1145450000-3 under unchanged98%plusprovenequivalence rule. No outcome-based family refill.",
+  "pilot_rule": "FULL_POWEREDiff>=3/4plants at>=98%correct and legal ciphertext-equivalent residuals, exact if plaintext unique, all selected keys reencrypteverymessage, and all4strictnullsEMPTY. EXCLUSION_POWEREDiffall4plantsSAT and all4nullsEMPTY atHstar. OtherwiseWALL. Any capWALL/UNKNOWN.",
+  "plant_factory": {
+    "DIGIT_TRANS_NAMED": "Single source draw, protected opening digits, one shuffle, exact zero-leading/no-double repairs as transposition_plant; uniform random83bijection seed+3000. This source law is not promised to pass83/flat1054facts; all failures retained.",
+    "pads": "Ciphertext-only synthetic target(seed+2000,False), optimized to the published invariant envelope; derive the unique pad for the one chosen prose source. This is conditioning on ciphertext facts; it is not a uniform independent pad/source prior. OTP83andDIGIT_ADDshare each target, so are not independent source cohorts."
+  },
+  "ranking": [
+    {
+      "cheapness": 1,
+      "family": "DIGIT_TRANS_NAMED",
+      "product": 0.2,
+      "reason": "Exact count/sort theorem, no search, covers all83!names and all(3N)!digit orders; the most discriminating survivor.",
+      "subjective_plausibility": 0.2
+    },
+    {
+      "cheapness": 1,
+      "family": "DIGIT_ADD",
+      "product": 0.05,
+      "reason": "Direct digit equations address the83of125range loophole; independent tape makes recovery implausible.",
+      "subjective_plausibility": 0.05
+    },
+    {
+      "cheapness": 1,
+      "family": "OTP83",
+      "product": 0.01,
+      "reason": "Negative identifiability control for a fully supported non-deck family; no expected decipherment.",
+      "subjective_plausibility": 0.01
+    }
+  ],
+  "runtime": [
+    {
+      "bytes": 4125,
+      "path": "scripts/fd1145_common.py",
+      "sha256": "b1846c8ac992d6a2a24bf041d3a8998f725284fc7d2193c496311a689579bf93"
+    },
+    {
+      "bytes": 5953,
+      "path": "scripts/fd1145_models.py",
+      "sha256": "4e4b9f6ff336571fc9e18ecc6c118cea50ad2a94c10a6e9d2be854096859032d"
+    },
+    {
+      "bytes": 213,
+      "path": "scripts/fd1145_solve.py",
+      "sha256": "5501c6a4668e31bb8814b0a4855487f67d87ca78d7e33180b373555b2d1f24ff"
+    },
+    {
+      "bytes": 10389,
+      "path": "scripts/fd1145_sources.py",
+      "sha256": "b22152b26b71f54ad57593f6bcb45196534ae7f69021a17baef80f36defc6f32"
+    },
+    {
+      "bytes": 11143,
+      "path": "scripts/fd1145_campaign.py",
+      "sha256": "f8ddda4c8c687ccfe545bcbde84931752081491cd74343ff94e02beca74da20d"
+    },
+    {
+      "bytes": 6023,
+      "path": "scripts/fd1145_count.py",
+      "sha256": "f79fbf5f0cd2ca77052cf94ab494f942dd7f998ed75cb19e868b3ad6c305edf7"
+    }
+  ],
+  "seeds": {
+    "gate_nulls": [
+      1145450000,
+      1145450001,
+      1145450002,
+      1145450003
+    ],
+    "gates": [
+      1145400000,
+      1145400001,
+      1145400002,
+      1145400003
+    ],
+    "nulls": [
+      1145150000,
+      1145150001,
+      1145150002,
+      1145150003
+    ],
+    "plants": [
+      1145100000,
+      1145100001,
+      1145100002,
+      1145100003
+    ]
+  },
+  "selection": "Zero source ranks for pads; frequency-sorted83naming plus stable residual digit pairing for transposition. Fixed tie breaks, no recovery conditioning or tuning.",
+  "solver": "Separate process receives ciphertext and model only; no books, answers, scoring or source constraints. Exact closed-form legality,10second hard percall cap. Selected output is a legality witness, no language search.",
+  "source": "One public prose book per case, first50000normalizedcharacters, same pinned1141verbatim-window constructor adapted to identity emissions; all36forks,49mask and18sourcecopies, no adjacent repeated source glyphs. Key/source construction is explicitly conditioned on this geometry, not claimed uniform over keys or natural continuous prose.",
+  "status": "FROZEN_BEFORE_PLANTS"
+}
