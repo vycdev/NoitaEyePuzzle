@@ -1,0 +1,247 @@
+{
+  "before_grading_answers": true,
+  "inputs": {
+    "bytes": 4077,
+    "path": "results/coresynth_1135_20261106/POWER_INPUTS1135.json",
+    "sha256": "9ccbaa6e818dc7491ac537d54012aa5cc29a5fd0d607776e1c32cd555ce8edfc"
+  },
+  "outputs": [
+    {
+      "call": {
+        "family": "FINITE",
+        "keys": 1,
+        "mask": 5400,
+        "output": {
+          "bytes": 14372,
+          "path": "generated/cy1135/outputs/power_plant_0.json",
+          "sha256": "4c65801aec21e53aa89088cda08048fed81e380918ba84e900e26b6efc08dd1f"
+        },
+        "seconds": 7.2834040830493905,
+        "status": "COMPLETE",
+        "tested": 6806
+      },
+      "case": 0,
+      "kind": "plant",
+      "member": {
+        "family": "FINITE",
+        "id": "FINITE_1518",
+        "mask": 5400,
+        "mechanical_keys": 1,
+        "new_complete_rule": true
+      },
+      "selected": {
+        "bytes": 12762,
+        "path": "generated/cy1135/outputs/power_plant_0.selected.json",
+        "sha256": "be813fa5820666675d3c687ca57dce817d96fd4d8b08168940f66ef57c56a137"
+      },
+      "selection": {
+        "A27_v3": {
+          "accepted_v3": false,
+          "ascending_pair_fraction": 0.5085714285714286,
+          "llr": -1.8903249842943988,
+          "oov_chars": 278,
+          "pair_count": 175,
+          "repeat_trigram_fraction": 0.0,
+          "score": -2128.6521459703017,
+          "unigram_cost": 1511.15303472175
+        },
+        "candidates": 1,
+        "readable": false,
+        "score1076": -2158.0097536105736,
+        "selected_key": [
+          81,
+          39
+        ],
+        "selected_plaintext_sha256": "747a572ab4d6bb6f417f4b5b37ea95399d107e734d8035cd667da55abdb41ccd",
+        "status": "SELECTED"
+      }
+    },
+    {
+      "call": {
+        "family": "FINITE",
+        "keys": 1,
+        "mask": 4934,
+        "output": {
+          "bytes": 14366,
+          "path": "generated/cy1135/outputs/power_plant_1.json",
+          "sha256": "a7e092345409f541e0df71fd9e60fc18dac7b6f86e2f1f06a191d5f5e20e04cf"
+        },
+        "seconds": 7.079377375019249,
+        "status": "COMPLETE",
+        "tested": 6806
+      },
+      "case": 1,
+      "kind": "plant",
+      "member": {
+        "family": "FINITE",
+        "id": "FINITE_1346",
+        "mask": 4934,
+        "mechanical_keys": 1,
+        "new_complete_rule": true
+      },
+      "selected": {
+        "bytes": 12754,
+        "path": "generated/cy1135/outputs/power_plant_1.selected.json",
+        "sha256": "5a3a2ee0628c2080c79dcd5ec98b27811f888b30dc4d247b27d6a1aff82fc574"
+      },
+      "selection": {
+        "A27_v3": {
+          "accepted_v3": false,
+          "ascending_pair_fraction": 0.5026455026455027,
+          "llr": -0.567577917215526,
+          "oov_chars": 207,
+          "pair_count": 189,
+          "repeat_trigram_fraction": 0.0,
+          "score": -2038.1996857315303,
+          "unigram_cost": 1502.72230256557
+        },
+        "candidates": 1,
+        "readable": false,
+        "score1076": -2006.461517556451,
+        "selected_key": [
+          78,
+          35
+        ],
+        "selected_plaintext_sha256": "88ffc3bcc79b70270087df3a95089735ce45968f866db20fdfa4f8e5a6eef6ff",
+        "status": "SELECTED"
+      }
+    },
+    {
+      "call": {
+        "family": "FINITE",
+        "keys": 0,
+        "mask": 5400,
+        "output": {
+          "bytes": 96,
+          "path": "generated/cy1135/outputs/power_null_0.json",
+          "sha256": "cffb79b59f91522d3dfc92b358f4277d83b446147f41d3a8661e695635224adf"
+        },
+        "seconds": 7.08620045799762,
+        "status": "COMPLETE",
+        "tested": 6806
+      },
+      "case": 0,
+      "kind": "null",
+      "member": {
+        "family": "FINITE",
+        "id": "FINITE_1518",
+        "mask": 5400,
+        "mechanical_keys": 1,
+        "new_complete_rule": true
+      },
+      "selected": {
+        "bytes": 113,
+        "path": "generated/cy1135/outputs/power_null_0.selected.json",
+        "sha256": "ba72fcd70d12d752ee4ae21e3f359e4249ab01a76e35fe6a7c4a6b02e762d2e6"
+      },
+      "selection": {
+        "readable": false,
+        "selected": null,
+        "status": "EMPTY"
+      }
+    },
+    {
+      "call": {
+        "family": "FINITE",
+        "keys": 0,
+        "mask": 4934,
+        "output": {
+          "bytes": 95,
+          "path": "generated/cy1135/outputs/power_null_1.json",
+          "sha256": "b10ee016ed155e5ed6ad38209fe5bb54e1f5d8729dc4cfb09eb4ed8316e4a7f1"
+        },
+        "seconds": 7.18751787499059,
+        "status": "COMPLETE",
+        "tested": 6806
+      },
+      "case": 1,
+      "kind": "null",
+      "member": {
+        "family": "FINITE",
+        "id": "FINITE_1346",
+        "mask": 4934,
+        "mechanical_keys": 1,
+        "new_complete_rule": true
+      },
+      "selected": {
+        "bytes": 113,
+        "path": "generated/cy1135/outputs/power_null_1.selected.json",
+        "sha256": "ba72fcd70d12d752ee4ae21e3f359e4249ab01a76e35fe6a7c4a6b02e762d2e6"
+      },
+      "selection": {
+        "readable": false,
+        "selected": null,
+        "status": "EMPTY"
+      }
+    },
+    {
+      "call": {
+        "family": "FINITE",
+        "keys": 0,
+        "mask": 5400,
+        "output": {
+          "bytes": 96,
+          "path": "generated/cy1135/outputs/power_null_2.json",
+          "sha256": "29d2a28bceab4b80716e08016ad9724208f6946a747ee7e2e60c65a5e8fd0fc7"
+        },
+        "seconds": 7.0723071249667555,
+        "status": "COMPLETE",
+        "tested": 6806
+      },
+      "case": 2,
+      "kind": "null",
+      "member": {
+        "family": "FINITE",
+        "id": "FINITE_1518",
+        "mask": 5400,
+        "mechanical_keys": 1,
+        "new_complete_rule": true
+      },
+      "selected": {
+        "bytes": 113,
+        "path": "generated/cy1135/outputs/power_null_2.selected.json",
+        "sha256": "ba72fcd70d12d752ee4ae21e3f359e4249ab01a76e35fe6a7c4a6b02e762d2e6"
+      },
+      "selection": {
+        "readable": false,
+        "selected": null,
+        "status": "EMPTY"
+      }
+    },
+    {
+      "call": {
+        "family": "FINITE",
+        "keys": 0,
+        "mask": 4934,
+        "output": {
+          "bytes": 96,
+          "path": "generated/cy1135/outputs/power_null_3.json",
+          "sha256": "de4d3da85951122d1fcb433358236dfe6305d27c81139242b5aaaa6b32fa6c6e"
+        },
+        "seconds": 7.248136084002908,
+        "status": "COMPLETE",
+        "tested": 6806
+      },
+      "case": 3,
+      "kind": "null",
+      "member": {
+        "family": "FINITE",
+        "id": "FINITE_1346",
+        "mask": 4934,
+        "mechanical_keys": 1,
+        "new_complete_rule": true
+      },
+      "selected": {
+        "bytes": 113,
+        "path": "generated/cy1135/outputs/power_null_3.selected.json",
+        "sha256": "ba72fcd70d12d752ee4ae21e3f359e4249ab01a76e35fe6a7c4a6b02e762d2e6"
+      },
+      "selection": {
+        "readable": false,
+        "selected": null,
+        "status": "EMPTY"
+      }
+    }
+  ],
+  "qualification": "Procedural same-executor sealing; no claim of OS isolation. Native consumer receives only ciphertext and public tables."
+}
