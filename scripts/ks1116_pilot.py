@@ -8,20 +8,30 @@ def freeze():
     checkpoint('stage2 freeze hidden-member pilot sources nulls budgets and verdict rules',extra=['.gitignore'])
 def make_inputs():
     clock('stage2_source_generation_before');members=[read(R/'MEMBERS1116.json')[i]for i in PILOT_INDEX];cases=[];sources=[];attempts=[];used=[]
+    pooled=(R/'SOURCE_PREFLIGHT_AMENDMENT1116.json').exists()
+    if pooled:
+        for b in PILOT_BOOKS+FALLBACK_BOOKS:
+            try:sources.append(fetch(b))
+            except Exception as ex:attempts.append(dict(book=b,error=repr(ex)))
+        write(G/'source_progress.json',dict(books=sources,attempts=attempts))
     for i,book in enumerate(PILOT_BOOKS):
         seed=1116200000+i;member=random.Random(seed).choice(members);answer=None
-        for b in [book]+FALLBACK_BOOKS:
+        for b in ([]if pooled else[book]+FALLBACK_BOOKS):
             if b in used:continue
             try:
                 rec=fetch(b);sources.append(rec);candidate=natural(member['model'],seed,b)
             except Exception as ex:attempts.append(dict(case=i,book=b,error=repr(ex)));continue
             if 'ciphertext'not in candidate:attempts.append(dict(case=i,**candidate));continue
             answer=candidate;used.append(b);break
+        if pooled:
+            candidate=natural_pool(member['model'],seed,[r['book']for r in sources])
+            write(G/f'source_pool_case{i}.json',candidate if 'ciphertext'not in candidate else dict(status='SUPPORT_FOUND',source=candidate['source']))
+            if 'ciphertext'in candidate:answer=candidate
         assert answer is not None,('SOURCE_SUPPORT_EXHAUSTED',i)
         answer['member_uid']=member['uid'];answer['catalogue_rank']=PILOT_INDEX[members.index(member)]
         path=G/f'pilot/answer{i}.json';write(path,answer);pkt=G/f'pilot/plant{i}.json';write(pkt,dict(ciphertext=answer['ciphertext'],seed=seed))
-        cases.append(dict(case=i,seed=seed,packet=pin(pkt),answer=pin(path),book=answer['book'],mask49_matches_frozen=answer['source']['mask49_matches_frozen']))
-        print('PLANT_SOURCE_READY',i,answer['book'],answer['source']['mask49_matches_frozen'],flush=True)
+        cases.append(dict(case=i,seed=seed,packet=pin(pkt),answer=pin(path),books=answer.get('books',[answer.get('book')]),mask49_matches_frozen=answer['source']['mask49_matches_frozen']))
+        print('PLANT_SOURCE_READY',i,cases[-1]['books'],answer['source']['mask49_matches_frozen'],flush=True)
     prepare_nulls();nulls=[]
     for i in range(4):
         parent=read(ROOT/cases[i]['packet']['path'])['ciphertext'];ct,cert=strict_null(parent,1116250000+i);p=G/f'pilot/null{i}.json';write(p,dict(ciphertext=ct,certificate=cert));nulls.append(dict(case=i,seed=1116250000+i,packet=pin(p),changes=cert['changes'],certificate=cert))

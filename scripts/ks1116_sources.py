@@ -51,3 +51,53 @@ def strict_null(parent,seed):
     defs(ROOT/'scripts/rt1065_screen.py',{'independent_detect'},ns);defs(ROOT/'scripts/m86_1084_nulls.py',{'make_null'},ns)
     child,cert=ns['make_null'](None,parent,seed,truth=None);cert['parent_mask49']=ns['MASK'];cert['historical_mask49']=MASK;cert['matches_historical_mask49']=ns['MASK']==MASK
     return child,cert
+
+def natural_pool(m,seed,books):
+    """Continuous windows with body-specific eligibility from a fixed fresh pool."""
+    rng=random.Random(seed);deck=list(range(83));rng.shuffle(deck);h=[a%3 for a in range(27)];rng.shuffle(h);U=actions(m)
+    bad=np.asarray([[m['bank'][a]==U[h[a]][m['bank'][b]]for b in range(27)]for a in range(27)])
+    texts={b:(G/f'books/A27_{b}.txt').read_text()for b in books};by={k:collections.defaultdict(list)for k in [2,5,9,20,24]};longest={};eligibility={}
+    for book,s in texts.items():
+        seq=np.fromiter((ABC.index(c)for c in s),np.int16);badat=bad[seq[:-1],seq[1:]];prefix=np.concatenate(([0],np.cumsum(badat,dtype=np.int64)));count=0
+        for p in range(len(s)-max(L)):
+            if p and s[p-1]!=' ':continue
+            if prefix[p+min(L)-1]!=prefix[p]:continue
+            key=(book,p);longest[key]=max(ln for ln in set(L)if prefix[p+ln-1]==prefix[p]);count+=1
+            for k in by:by[k][s[p:p+k]].append(key)
+        eligibility[book]=count
+    def char(v,k):return texts[v[0]][v[1]+k]
+    def groups(vs,k,ln=0):
+        d=collections.defaultdict(list)
+        for v in vs:
+            if longest[v]>=ln:d[char(v,k)].append(v)
+        return d
+    def triple(vs,k,bodyids):
+        chosen=[];taken=set()
+        for b in sorted(bodyids,key=lambda b:-L[b]):
+            opts=[(c,ps)for c,ps in groups(vs,k,L[b]).items()if c not in taken]
+            if not opts:return None
+            c,ps=rng.choice(opts);chosen.append((b,rng.choice(ps)));taken.add(c)
+        return dict(chosen)
+    r24=[(u,vs)for u,vs in by[24].items()if len(groups(vs,24))>=3];r20=[(v,vs)for v,vs in by[20].items()if len(groups(vs,20))>=3];rng.shuffle(r20);rng.shuffle(r24)
+    for v,vs in r20:
+        p678=triple(vs,20,[6,7,8])
+        if p678 is None:continue
+        opts9=[p for p in by[9][v[:9]]if char(p,9)!=v[9]and longest[p]>=L[4]]
+        if not opts9:continue
+        c5=groups(by[5][v[:5]],5);other5=[c for c in c5 if c!=v[5]]
+        if len(other5)<2:continue
+        choices35=[]
+        for c3,c5v in itertools.permutations(other5,2):
+            a=[p for p in c5[c3]if longest[p]>=L[3]];b=[p for p in c5[c5v]if longest[p]>=L[5]]
+            if a and b:choices35.append((a,b))
+        if not choices35:continue
+        for u,qs in r24:
+            if u[:2]!=v[:2]or u[2]==v[2]:continue
+            p012=triple(qs,24,[0,1,2])
+            if p012 is None:continue
+            aa,bb=rng.choice(choices35);where={**p012,**p678,3:rng.choice(aa),4:rng.choice(opts9),5:rng.choice(bb)};windows=[where[b]for b in range(9)];pt=[[ABC.index(c)for c in texts[book][p:p+ln]]for (book,p),ln in zip(windows,L)];ct=encrypt(m,pt,deck,h)
+            assert all(lcp(ct[i],ct[j])==f for i,j,f in TREE)
+            assert not any(a==b for row in ct for a,b in zip(row,row[1:]))
+            actual=[a==b for a,b in zip(ct[0][:49],ct[1][:49])]
+            return dict(seed=seed,model=m,books=sorted({b for b,p in windows}),naming=deck,h=h,plaintext=pt,ciphertext=ct,source=dict(law='Each entire body is one continuous window from the prospectively fixed fresh prose pool. No joins or overlays. Exact36reset forks and no doubles; eligibility uses each actual body length.',windows=[dict(book=book,offset=p,length=ln,body=b)for b,((book,p),ln)in enumerate(zip(windows,L))],eligible_positions=eligibility,roots24=len(r24),roots20=len(r20),mask49=actual,mask49_matches_frozen=actual==MASK,qualification='Any49maskdeparture gives zero owner-gate credit and cannot release Eye access.'))
+    return dict(status='SOURCE_POOL_NO_FULL_FORK_TREE',seed=seed,eligible_positions=eligibility,roots24=len(r24),roots20=len(r20))
