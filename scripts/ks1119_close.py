@@ -74,6 +74,8 @@ NEXT: {NEXT}
 '''
     # Keep prose legible; identifiers and code paths intentionally stay literal.
     for a,b in [('completed1116','completed 1116'),('capped1116','capped 1116'),('final1117','final 1117'),("matches1116","matches 1116"),('IDs31','IDs 31'),('seeds1119','seeds 1119'),('and1119','and 1119'),('balanced9','balanced 9'),('first49','first 49'),('all36','all 36'),('strict1084','strict 1084'),('all256','all 256'),('at60','at 60'),('with16','with 16'),('at2','at 2'),('has5','has 5'),('across64','across 64'),('is1.5','is 1.5'),('times200','times 200'),('for40','for 40'),('a3,000','a 3,000'),('Stage2','Stage 2'),('Stage5','Stage 5'),('and4','and 4'),('clocks2','clocks 2'),('nulls; uniform','nulls; uniform')]:text=text.replace(a,b)
+    text=re.sub(r'(?<=\d)(?=[A-Za-z])',' ',text)
+    text=re.sub(r'(\d{4}-\d{2}-\d{2}) T(\d{2}:\d{2}:\d{2}) Z',r'\1T\2Z',text)
     (ROOT/'notes/KSHARE2_20261106.md').write_text(text)
     folds=fold_final()
     daily='''<!-- BEGIN_DAILY_STEP1119 -->
@@ -104,6 +106,7 @@ NEXT: {NEXT}
 <!-- END_STEP1119 -->
 
 '''
+    ledger=re.sub(r'(?<=\d)(?=[A-Za-z])',' ',ledger)
     path=ROOT/'notes/IDEAS.md';path.write_text(daily+ledger+path.read_text())
     data=read(ROOT/'data/research-map.json');node=next(n for n in data['nodes']if n['id']=='deck-shuffles')
     node['observed']+=f" Step1119 incremental shared-map search:12 exhaustive sets/node counts,12 exact windows,16 inherited complete sets,4 supplied keys and4 proved faults pass. Engineering formerly capped calls complete{eng['now_complete']}/48;median node-rate speedup{eng['speedup_per_node']['median']:.3f}x. Fresh mask-qualified joined-prose pilot256calls remains KSHARE2_WALL;zero Eye reads/gates/decodes or readable text."

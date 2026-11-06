@@ -1,3 +1,29 @@
+<!-- BEGIN_DAILY_STEP1119 -->
+## Daily summary — November 6, 2026, step 1119
+
+We built a search that can undo its steps while keeping one secret letter map and starting deck for every message.
+We checked every possible key in small examples, verified known keys, and rejected deliberately impossible messages.
+We made four test messages with the required opening pattern, but the searches were too slow or too permissive to justify testing the real messages.
+No readable recovered puzzle text appeared, and the real messages stayed unopened.
+Next, the agent should make the search learn more useful rules from failed guesses and test it again on new artificial messages.
+<!-- END_DAILY_STEP1119 -->
+
+<!-- BEGIN_STEP1119 -->
+## Step 1119 — Incremental shared-map search and exact windows
+
+| Date / Tier1 / ID | Hypothesis, expected observation and test | Result and scope |
+|---|---|---|
+|2026-11-06 / Tier1 /1119-CONTROL|A reversible dependency queue and explained nogoods preserve every shared-map puzzle key.|PASS:12 exact exhaustive key sets and learning-off node counts;12 exact windows;16 inherited complete sets;4 supplied-key plants;4 independently proved faults. [Report](KSHARE2_20261106.md).|
+|2026-11-06 / Tier1 /1119-ENGINEERING|Avoid full circuit copies and reuse conflicts on all48 formerly capped calls at30 seconds.|0/48 complete; median per-node speedup1.223 x;730973 nogoods/0 hits. Exposed diagnostics only.|
+|2026-11-06 / Tier1 /1119-SOURCE|Fresh reserved natural-prose fragments with disclosed joins match the49 mask and reset framing.|4/4 mask-qualified joined parents;36 forks/no doubles/lengths; strict 1084 nulls.8 trial members/case in each arm are not new source draws;256 outputs sealed before answers.|
+|2026-11-06 / Tier1 /1119-K|Count full common-map keys and retain all four hidden planted keys;reject>=3/4 nulls per member.|UNCLEAR / KSHARE2_WALL:POWERED_K=False;54/64 capped;true complete retained0/4. Caps UNKNOWN.|
+|2026-11-06 / Tier1 /1119-W|Exact all-body prefixes at24/49/98 must retain true plants and kill>=3/4 nulls on>=4 members.|Smallest poweredW=None; power/pricing receipts retain SAT/EMPTY/CAPPED separately. Window SAT is not a full key.|
+|2026-11-06 / Tier1 /1119-EYE-GATE|Only a powered/priced pilot releases Eye census; only fresh owner-gate pass releases one decode.|Conditional skip:zero Eye reads/hashes/calls, owner-gate cases or decodes. No readable text or actual member exclusions. NO_JUSTIFIED_UNDER40 H_REQUEST, draft only if present.|
+|2026-11-06 / Tier1 /1119-REPLAY|Independently reencrypt all keys and replay source/null seeds and exact counts.|PASS:328 literal keys/25736 characters;4 plant+4 null histories exact; unchanged historical pins/gate.|
+
+NEXT: Implement per-value explanations with nogood propagation and backjumping, then repeat the synthetic shared-map power pilot.
+<!-- END_STEP1119 -->
+
 <!-- BEGIN_DAILY_STEP1116 -->
 ## Daily summary — November 6, 2026, step 1116
 
@@ -25090,3 +25116,19 @@ All fifteen POWERED Marathon 91 whole-ciphertext recipes exhaust to zero Eye key
 |1|M91WHOLE1117: physical census, passage equations off|NOTHING for15fixed recipes under933; GRAY_JUMP untested|13 reduced exhaustive/CP comparisons,13 full controls,4 proven faults,12 historical 27-key replays;26 new plants>=99.12%,26 nulls empty;15 Eye DEAD,60 null calls empty,all cores deletion-minimal; no gate/decode/readable Eye text. notes/M91WHOLE_20261106.md; results/m91whole_1117_20261106/.|
 
 NEXT: Freeze a fresh GRAY_JUMP whole-ciphertext power pilot on new reserved prose, counting infeasible strict nulls as failures, before any Eye census.
+
+
+# Step 1118 lane 2 handoff
+
+PASSCORE built eight calibration plants and four pilot plants matching all 36 Eye opening forks and the first-49 mask, with every prose fragment and join recorded. Its frozen optional-core rule retained 7/8 training keys but only 2/4 fresh planted keys, and the pilot ended PASSCORE_WALL with no Eye input, gate or decode run.
+
+| Tier | Idea | Expected observation / test | Result | Numerical receipt |
+|---|---|---|---|---|
+| 1 | BUILDER1118 reusable gate-cohort builder with disclosed prose joins | Ciphertext-only lengths, no doubles, 36 forks, first-49 mask; report detector ranges separately | UNCLEAR: framing works; source and span distributions remain conditional | 8/8 calibration, 4/4 pilot pass framing; pilot spans 15,1,20,18 versus Eye 18; complete source/join receipts |
+| 1 | PASSCORE optional passage cores for 341 LETTER_TICK members | Trim at most 4 each end, minimum 24, one differing letter, 55% floor; exact CP and SELECTOR1076; fresh four-plant/four-null pilot | UNCLEAR / PASSCORE_WALL; no family exclusion or gate credit | True-key retention 7/8 calibration, 2/4 pilot; 12 exhaustive + 4 supplied + 4 fault controls pass; 168 historical counts reproduced; 168 fresh calls time out with zero keys; recovery 0/4, null success 0/4 |
+
+No readable unknown-solver text appeared. Zero Eye reads, calls or deaths; 341 unresolved members. Primary throughput arithmetic is 285.82 minutes at two workers, exceeding 75 minutes; capped calls prevent completion pricing. All 12 plant/eight null seeds and 25,675 literal characters replay.
+
+Report: notes/PASSCORE_20261106.md; receipts: results/passcore_1118_20261106/; bulk: generated/pc1118/.
+
+NEXT: Derive and test a LETTER_TICK invariant from repeated ciphertext labels and reset clocks, without source-copy assumptions.
