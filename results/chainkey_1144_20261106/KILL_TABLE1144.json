@@ -1,0 +1,1860 @@
+{
+  "admitted": [
+    "DELAY49_CT_LAST"
+  ],
+  "counts": {
+    "1054_SOURCE_CONTRACT_REJECT": 10,
+    "ADMITTED": 1,
+    "COUNTGATE_REJECT": 12,
+    "DEGENERATE_TO_RESET": 3,
+    "REFUTED_BY_OPENINGS": 4,
+    "RESET_CONTROL": 2
+  },
+  "reset_controls": [
+    {
+      "case": 0,
+      "checks": {
+        "all83": true,
+        "closures": true,
+        "copies": true,
+        "detected": true,
+        "flat": true,
+        "forks": true,
+        "lengths": true,
+        "mask49": true,
+        "merged": true,
+        "no_doubles": true,
+        "non_identity": true,
+        "noncommuting": true
+      },
+      "metrics": {
+        "closures": 198,
+        "copies_found": 18,
+        "defined_comparisons": 947,
+        "detected": 31,
+        "doubles": 0,
+        "forks": 36,
+        "labels": 83,
+        "lengths": true,
+        "mask49": true,
+        "max_count": 27,
+        "merged": 18,
+        "non_identity": 31,
+        "noncommuting": 834,
+        "pearson": 157.0632911392405,
+        "raw_closures": 2344
+      }
+    },
+    {
+      "case": 1,
+      "checks": {
+        "all83": true,
+        "closures": true,
+        "copies": true,
+        "detected": true,
+        "flat": true,
+        "forks": true,
+        "lengths": true,
+        "mask49": true,
+        "merged": true,
+        "no_doubles": true,
+        "non_identity": true,
+        "noncommuting": true
+      },
+      "metrics": {
+        "closures": 198,
+        "copies_found": 18,
+        "defined_comparisons": 686,
+        "detected": 27,
+        "doubles": 0,
+        "forks": 36,
+        "labels": 83,
+        "lengths": true,
+        "mask49": true,
+        "max_count": 28,
+        "merged": 18,
+        "non_identity": 27,
+        "noncommuting": 605,
+        "pearson": 138.31353456669913,
+        "raw_closures": 1570
+      }
+    }
+  ],
+  "rows": [
+    {
+      "host": "DENSITY_QUAD",
+      "kill": [
+        "opening_proof_or_reset_alias"
+      ],
+      "opening_status": "RESET_CONTROL",
+      "variant": "RESET",
+      "verdict": "RESET_CONTROL"
+    },
+    {
+      "host": "DENSITY_QUAD",
+      "kill": [
+        "opening_proof_or_reset_alias"
+      ],
+      "opening_status": "DEGENERATE_TO_RESET",
+      "variant": "FINAL_STATE",
+      "verdict": "DEGENERATE_TO_RESET"
+    },
+    {
+      "N": 10834940392481172487474853280778460564408613401596542408009169350358957795611391282616785274003,
+      "UNARY_SCREEN1100_F": {
+        "admits_F": true,
+        "complete_physical_packet": {
+          "bytes": 32201,
+          "path": "generated/ck1144/controls/witness_DENSITY_QUAD_CT_LAST.json",
+          "sha256": "14047a5c1a766303805b07cb03e033459daeaaeaa5888a142e6f2b38f22255c1"
+        },
+        "scope": "Positive existential witness, not a marginal reach relaxation; no key fitted to Eye facts.",
+        "witness": {
+          "body": 0,
+          "clock": 0,
+          "glyph": 28,
+          "other_body": 1,
+          "other_clock": 1,
+          "source_ranks": [
+            2,
+            2
+          ]
+        }
+      },
+      "cases": [
+        {
+          "artifact": {
+            "bytes": 10926,
+            "path": "generated/ck1144/outputs/admission_CT_LAST_0.json",
+            "sha256": "c530362d490b0b11e688fa659976f0d8a7142382b48002bda25065e13e942d17"
+          },
+          "case": 0,
+          "checks": {
+            "all83": true,
+            "closures": true,
+            "copies": true,
+            "detected": true,
+            "flat": true,
+            "forks": false,
+            "lengths": true,
+            "mask49": false,
+            "merged": true,
+            "no_doubles": true,
+            "non_identity": true,
+            "noncommuting": true
+          },
+          "metrics": {
+            "closures": 200,
+            "copies_found": 18,
+            "defined_comparisons": 869,
+            "detected": 37,
+            "doubles": 0,
+            "forks": 0,
+            "labels": 83,
+            "lengths": true,
+            "mask49": false,
+            "max_count": 23,
+            "merged": 24,
+            "non_identity": 37,
+            "noncommuting": 761,
+            "pearson": 84.65043816942551,
+            "raw_closures": 2346
+          }
+        },
+        {
+          "artifact": {
+            "bytes": 10925,
+            "path": "generated/ck1144/outputs/admission_CT_LAST_1.json",
+            "sha256": "086980e71f1d6da8e05d487f1e1a37c77a9c7b5f233fb10076c28b37a813f87d"
+          },
+          "case": 1,
+          "checks": {
+            "all83": true,
+            "closures": true,
+            "copies": true,
+            "detected": true,
+            "flat": true,
+            "forks": false,
+            "lengths": true,
+            "mask49": false,
+            "merged": true,
+            "no_doubles": true,
+            "non_identity": true,
+            "noncommuting": true
+          },
+          "metrics": {
+            "closures": 198,
+            "copies_found": 18,
+            "defined_comparisons": 601,
+            "detected": 27,
+            "doubles": 0,
+            "forks": 0,
+            "labels": 83,
+            "lengths": true,
+            "mask49": false,
+            "max_count": 20,
+            "merged": 18,
+            "non_identity": 27,
+            "noncommuting": 535,
+            "pearson": 74.62901655306719,
+            "raw_closures": 1570
+          }
+        }
+      ],
+      "countgate": true,
+      "expected1027": {
+        "expression": "10834940392481172487474853280778460564408613401596542408009169350358957795611391282616785274003*(27/83)^1027",
+        "log10": -406.84778855252034,
+        "value": null
+      },
+      "expected49": {
+        "expression": "10834940392481172487474853280778460564408613401596542408009169350358957795611391282616785274003*(27/83)^49",
+        "log10": 70.13682444379037,
+        "value": 1.3703277223523088e+70
+      },
+      "extra_bits_to_1140": -232.98948760600996,
+      "host": "DENSITY_QUAD",
+      "kill": [
+        "forks",
+        "mask49"
+      ],
+      "mechanical_bits": 312.3769321359993,
+      "naming_bits": 0.0,
+      "opening_status": "COMPATIBLE",
+      "variant": "CT_LAST",
+      "verdict": "1054_SOURCE_CONTRACT_REJECT"
+    },
+    {
+      "N": 10834940392481172487474853280778460564408613401596542408009169350358957795611391282616785274003,
+      "UNARY_SCREEN1100_F": {
+        "admits_F": true,
+        "complete_physical_packet": {
+          "bytes": 32194,
+          "path": "generated/ck1144/controls/witness_DENSITY_QUAD_CT_TAIL4.json",
+          "sha256": "198e894e1a4b054509d90354b78be5f4a7c121df13ba6354a5d1cdc886c1d8c5"
+        },
+        "scope": "Positive existential witness, not a marginal reach relaxation; no key fitted to Eye facts.",
+        "witness": {
+          "body": 0,
+          "clock": 0,
+          "glyph": 28,
+          "other_body": 1,
+          "other_clock": 1,
+          "source_ranks": [
+            2,
+            2
+          ]
+        }
+      },
+      "cases": [
+        {
+          "artifact": {
+            "bytes": 10911,
+            "path": "generated/ck1144/outputs/admission_CT_TAIL4_0.json",
+            "sha256": "5730df4d95fefc279d2394b622cdc7ea826db19fe4c5d30a6e9953d8ebbdf4ff"
+          },
+          "case": 0,
+          "checks": {
+            "all83": true,
+            "closures": true,
+            "copies": true,
+            "detected": true,
+            "flat": true,
+            "forks": false,
+            "lengths": true,
+            "mask49": false,
+            "merged": true,
+            "no_doubles": true,
+            "non_identity": true,
+            "noncommuting": true
+          },
+          "metrics": {
+            "closures": 199,
+            "copies_found": 18,
+            "defined_comparisons": 792,
+            "detected": 35,
+            "doubles": 0,
+            "forks": 1,
+            "labels": 83,
+            "lengths": true,
+            "mask49": false,
+            "max_count": 23,
+            "merged": 22,
+            "non_identity": 35,
+            "noncommuting": 704,
+            "pearson": 88.85296981499513,
+            "raw_closures": 2345
+          }
+        },
+        {
+          "artifact": {
+            "bytes": 10927,
+            "path": "generated/ck1144/outputs/admission_CT_TAIL4_1.json",
+            "sha256": "6dcde07f236068301cca749ffd1039b4733a12121ef7cbb054c6aae38a6653ae"
+          },
+          "case": 1,
+          "checks": {
+            "all83": true,
+            "closures": true,
+            "copies": true,
+            "detected": true,
+            "flat": true,
+            "forks": false,
+            "lengths": true,
+            "mask49": false,
+            "merged": true,
+            "no_doubles": true,
+            "non_identity": true,
+            "noncommuting": true
+          },
+          "metrics": {
+            "closures": 198,
+            "copies_found": 18,
+            "defined_comparisons": 610,
+            "detected": 27,
+            "doubles": 0,
+            "forks": 0,
+            "labels": 83,
+            "lengths": true,
+            "mask49": false,
+            "max_count": 22,
+            "merged": 18,
+            "non_identity": 27,
+            "noncommuting": 528,
+            "pearson": 79.47809152872445,
+            "raw_closures": 1570
+          }
+        }
+      ],
+      "countgate": true,
+      "expected1027": {
+        "expression": "10834940392481172487474853280778460564408613401596542408009169350358957795611391282616785274003*(27/83)^1027",
+        "log10": -406.84778855252034,
+        "value": null
+      },
+      "expected49": {
+        "expression": "10834940392481172487474853280778460564408613401596542408009169350358957795611391282616785274003*(27/83)^49",
+        "log10": 70.13682444379037,
+        "value": 1.3703277223523088e+70
+      },
+      "extra_bits_to_1140": -232.98948760600996,
+      "host": "DENSITY_QUAD",
+      "kill": [
+        "forks",
+        "mask49"
+      ],
+      "mechanical_bits": 312.3769321359993,
+      "naming_bits": 0.0,
+      "opening_status": "COMPATIBLE",
+      "variant": "CT_TAIL4",
+      "verdict": "1054_SOURCE_CONTRACT_REJECT"
+    },
+    {
+      "N": 10834940392481172487474853280778460564408613401596542408009169350358957795611391282616785274003,
+      "UNARY_SCREEN1100_F": {
+        "admits_F": true,
+        "complete_physical_packet": {
+          "bytes": 32176,
+          "path": "generated/ck1144/controls/witness_DENSITY_QUAD_CT_SUM.json",
+          "sha256": "83c2c99317f39ec59fbee9351d794e6014f0786fa372a3f1c0a98554792292e6"
+        },
+        "scope": "Positive existential witness, not a marginal reach relaxation; no key fitted to Eye facts.",
+        "witness": {
+          "body": 0,
+          "clock": 0,
+          "glyph": 28,
+          "other_body": 1,
+          "other_clock": 1,
+          "source_ranks": [
+            2,
+            2
+          ]
+        }
+      },
+      "cases": [
+        {
+          "artifact": {
+            "bytes": 10919,
+            "path": "generated/ck1144/outputs/admission_CT_SUM_0.json",
+            "sha256": "06bd12752815ac928cb464bc6e6b0ada8c868584fd43ae45f7e52a4b4055f661"
+          },
+          "case": 0,
+          "checks": {
+            "all83": true,
+            "closures": true,
+            "copies": true,
+            "detected": true,
+            "flat": true,
+            "forks": false,
+            "lengths": true,
+            "mask49": false,
+            "merged": true,
+            "no_doubles": true,
+            "non_identity": true,
+            "noncommuting": true
+          },
+          "metrics": {
+            "closures": 199,
+            "copies_found": 18,
+            "defined_comparisons": 976,
+            "detected": 35,
+            "doubles": 0,
+            "forks": 1,
+            "labels": 83,
+            "lengths": true,
+            "mask49": false,
+            "max_count": 20,
+            "merged": 22,
+            "non_identity": 35,
+            "noncommuting": 862,
+            "pearson": 79.15481986368063,
+            "raw_closures": 2345
+          }
+        },
+        {
+          "artifact": {
+            "bytes": 10911,
+            "path": "generated/ck1144/outputs/admission_CT_SUM_1.json",
+            "sha256": "edc577d6973d46945d12fa7c2cfe0512c108460e992b13fb4ff050f5e1c8f9a4"
+          },
+          "case": 1,
+          "checks": {
+            "all83": true,
+            "closures": true,
+            "copies": true,
+            "detected": true,
+            "flat": true,
+            "forks": false,
+            "lengths": true,
+            "mask49": false,
+            "merged": true,
+            "no_doubles": true,
+            "non_identity": true,
+            "noncommuting": true
+          },
+          "metrics": {
+            "closures": 198,
+            "copies_found": 18,
+            "defined_comparisons": 719,
+            "detected": 27,
+            "doubles": 0,
+            "forks": 1,
+            "labels": 83,
+            "lengths": true,
+            "mask49": false,
+            "max_count": 22,
+            "merged": 18,
+            "non_identity": 27,
+            "noncommuting": 649,
+            "pearson": 70.9113924050633,
+            "raw_closures": 1570
+          }
+        }
+      ],
+      "countgate": true,
+      "expected1027": {
+        "expression": "10834940392481172487474853280778460564408613401596542408009169350358957795611391282616785274003*(27/83)^1027",
+        "log10": -406.84778855252034,
+        "value": null
+      },
+      "expected49": {
+        "expression": "10834940392481172487474853280778460564408613401596542408009169350358957795611391282616785274003*(27/83)^49",
+        "log10": 70.13682444379037,
+        "value": 1.3703277223523088e+70
+      },
+      "extra_bits_to_1140": -232.98948760600996,
+      "host": "DENSITY_QUAD",
+      "kill": [
+        "forks",
+        "mask49"
+      ],
+      "mechanical_bits": 312.3769321359993,
+      "naming_bits": 0.0,
+      "opening_status": "COMPATIBLE",
+      "variant": "CT_SUM",
+      "verdict": "1054_SOURCE_CONTRACT_REJECT"
+    },
+    {
+      "N": 10834940392481172487474853280778460564408613401596542408009169350358957795611391282616785274003,
+      "UNARY_SCREEN1100_F": {
+        "admits_F": true,
+        "complete_physical_packet": {
+          "bytes": 31167,
+          "path": "generated/ck1144/controls/witness_DENSITY_QUAD_CT_FIRST.json",
+          "sha256": "bb760e8a3da0185e36b4fb28f6ecf9c29d36d2bb7e632ca769de6fc84202efa3"
+        },
+        "scope": "Positive existential witness, not a marginal reach relaxation; no key fitted to Eye facts.",
+        "witness": {
+          "body": 0,
+          "clock": 1,
+          "glyph": 28,
+          "other_body": 1,
+          "other_clock": 2,
+          "source_ranks": [
+            2,
+            2
+          ]
+        }
+      },
+      "cases": [
+        {
+          "artifact": {
+            "bytes": 10906,
+            "path": "generated/ck1144/outputs/admission_CT_FIRST_0.json",
+            "sha256": "13b33ff46a9b80193f278a608773d1471bc16e01805f13c0f63d3e65a15a4d4e"
+          },
+          "case": 0,
+          "checks": {
+            "all83": true,
+            "closures": true,
+            "copies": true,
+            "detected": true,
+            "flat": true,
+            "forks": false,
+            "lengths": true,
+            "mask49": false,
+            "merged": true,
+            "no_doubles": true,
+            "non_identity": true,
+            "noncommuting": true
+          },
+          "metrics": {
+            "closures": 200,
+            "copies_found": 18,
+            "defined_comparisons": 880,
+            "detected": 37,
+            "doubles": 0,
+            "forks": 0,
+            "labels": 83,
+            "lengths": true,
+            "mask49": false,
+            "max_count": 22,
+            "merged": 24,
+            "non_identity": 37,
+            "noncommuting": 766,
+            "pearson": 86.4284323271665,
+            "raw_closures": 2346
+          }
+        },
+        {
+          "artifact": {
+            "bytes": 10906,
+            "path": "generated/ck1144/outputs/admission_CT_FIRST_1.json",
+            "sha256": "2c9d4b9f5802051d8eda8f9c21a5fadafd7ba8bfc3ce59e49466a24affe3848e"
+          },
+          "case": 1,
+          "checks": {
+            "all83": true,
+            "closures": true,
+            "copies": true,
+            "detected": true,
+            "flat": true,
+            "forks": false,
+            "lengths": true,
+            "mask49": false,
+            "merged": true,
+            "no_doubles": true,
+            "non_identity": true,
+            "noncommuting": true
+          },
+          "metrics": {
+            "closures": 198,
+            "copies_found": 18,
+            "defined_comparisons": 620,
+            "detected": 27,
+            "doubles": 0,
+            "forks": 0,
+            "labels": 83,
+            "lengths": true,
+            "mask49": false,
+            "max_count": 21,
+            "merged": 18,
+            "non_identity": 27,
+            "noncommuting": 548,
+            "pearson": 85.62025316455697,
+            "raw_closures": 1570
+          }
+        }
+      ],
+      "countgate": true,
+      "expected1027": {
+        "expression": "10834940392481172487474853280778460564408613401596542408009169350358957795611391282616785274003*(27/83)^1027",
+        "log10": -406.84778855252034,
+        "value": null
+      },
+      "expected49": {
+        "expression": "10834940392481172487474853280778460564408613401596542408009169350358957795611391282616785274003*(27/83)^49",
+        "log10": 70.13682444379037,
+        "value": 1.3703277223523088e+70
+      },
+      "extra_bits_to_1140": -232.98948760600996,
+      "host": "DENSITY_QUAD",
+      "kill": [
+        "forks",
+        "mask49"
+      ],
+      "mechanical_bits": 312.3769321359993,
+      "naming_bits": 0.0,
+      "opening_status": "COMPATIBLE",
+      "variant": "CT_FIRST",
+      "verdict": "1054_SOURCE_CONTRACT_REJECT"
+    },
+    {
+      "N": 10834940392481172487474853280778460564408613401596542408009169350358957795611391282616785274003,
+      "UNARY_SCREEN1100_F": {
+        "admits_F": true,
+        "complete_physical_packet": {
+          "bytes": 32163,
+          "path": "generated/ck1144/controls/witness_DENSITY_QUAD_PT_LAST.json",
+          "sha256": "d00970ccd020b804d58850501c784e0666b2cdddfe127ab5da58a6d85109a214"
+        },
+        "scope": "Positive existential witness, not a marginal reach relaxation; no key fitted to Eye facts.",
+        "witness": {
+          "body": 0,
+          "clock": 0,
+          "glyph": 28,
+          "other_body": 1,
+          "other_clock": 1,
+          "source_ranks": [
+            2,
+            2
+          ]
+        }
+      },
+      "cases": [
+        {
+          "artifact": {
+            "bytes": 10923,
+            "path": "generated/ck1144/outputs/admission_PT_LAST_0.json",
+            "sha256": "c047f28647ef645080c917daf5d95217f3fef9425450dfd0639f5469102d674e"
+          },
+          "case": 0,
+          "checks": {
+            "all83": true,
+            "closures": true,
+            "copies": true,
+            "detected": true,
+            "flat": true,
+            "forks": false,
+            "lengths": true,
+            "mask49": false,
+            "merged": true,
+            "no_doubles": true,
+            "non_identity": true,
+            "noncommuting": true
+          },
+          "metrics": {
+            "closures": 199,
+            "copies_found": 18,
+            "defined_comparisons": 904,
+            "detected": 34,
+            "doubles": 0,
+            "forks": 3,
+            "labels": 83,
+            "lengths": true,
+            "mask49": false,
+            "max_count": 23,
+            "merged": 21,
+            "non_identity": 34,
+            "noncommuting": 777,
+            "pearson": 93.21713729308667,
+            "raw_closures": 2345
+          }
+        },
+        {
+          "artifact": {
+            "bytes": 10915,
+            "path": "generated/ck1144/outputs/admission_PT_LAST_1.json",
+            "sha256": "257b7cc11754ffbed57dd0160e3828d5889ac47332d1eb74469da3e051e3f5e1"
+          },
+          "case": 1,
+          "checks": {
+            "all83": true,
+            "closures": true,
+            "copies": true,
+            "detected": true,
+            "flat": true,
+            "forks": false,
+            "lengths": true,
+            "mask49": false,
+            "merged": true,
+            "no_doubles": true,
+            "non_identity": true,
+            "noncommuting": true
+          },
+          "metrics": {
+            "closures": 198,
+            "copies_found": 18,
+            "defined_comparisons": 623,
+            "detected": 27,
+            "doubles": 0,
+            "forks": 2,
+            "labels": 83,
+            "lengths": true,
+            "mask49": false,
+            "max_count": 21,
+            "merged": 18,
+            "non_identity": 27,
+            "noncommuting": 565,
+            "pearson": 67.84031158714703,
+            "raw_closures": 1570
+          }
+        }
+      ],
+      "countgate": true,
+      "expected1027": {
+        "expression": "10834940392481172487474853280778460564408613401596542408009169350358957795611391282616785274003*(27/83)^1027",
+        "log10": -406.84778855252034,
+        "value": null
+      },
+      "expected49": {
+        "expression": "10834940392481172487474853280778460564408613401596542408009169350358957795611391282616785274003*(27/83)^49",
+        "log10": 70.13682444379037,
+        "value": 1.3703277223523088e+70
+      },
+      "extra_bits_to_1140": -232.98948760600996,
+      "host": "DENSITY_QUAD",
+      "kill": [
+        "forks",
+        "mask49"
+      ],
+      "mechanical_bits": 312.3769321359993,
+      "naming_bits": 0.0,
+      "opening_status": "COMPATIBLE",
+      "variant": "PT_LAST",
+      "verdict": "1054_SOURCE_CONTRACT_REJECT"
+    },
+    {
+      "N": 10834940392481172487474853280778460564408613401596542408009169350358957795611391282616785274003,
+      "UNARY_SCREEN1100_F": {
+        "admits_F": true,
+        "complete_physical_packet": {
+          "bytes": 32169,
+          "path": "generated/ck1144/controls/witness_DENSITY_QUAD_PT_TAIL4.json",
+          "sha256": "697d2d7198371de3bde94e3b5f4d6a2a1f7a1ef80bf36eb0b8a539ea4b780e46"
+        },
+        "scope": "Positive existential witness, not a marginal reach relaxation; no key fitted to Eye facts.",
+        "witness": {
+          "body": 0,
+          "clock": 0,
+          "glyph": 28,
+          "other_body": 1,
+          "other_clock": 1,
+          "source_ranks": [
+            2,
+            2
+          ]
+        }
+      },
+      "cases": [
+        {
+          "artifact": {
+            "bytes": 10901,
+            "path": "generated/ck1144/outputs/admission_PT_TAIL4_0.json",
+            "sha256": "49cc8d1866a8a05164b8e18e01698abe7f02c81eaf0768b3832371397a11254c"
+          },
+          "case": 0,
+          "checks": {
+            "all83": true,
+            "closures": true,
+            "copies": true,
+            "detected": true,
+            "flat": true,
+            "forks": false,
+            "lengths": true,
+            "mask49": false,
+            "merged": true,
+            "no_doubles": true,
+            "non_identity": true,
+            "noncommuting": true
+          },
+          "metrics": {
+            "closures": 200,
+            "copies_found": 18,
+            "defined_comparisons": 933,
+            "detected": 37,
+            "doubles": 0,
+            "forks": 1,
+            "labels": 83,
+            "lengths": true,
+            "mask49": false,
+            "max_count": 20,
+            "merged": 24,
+            "non_identity": 37,
+            "noncommuting": 834,
+            "pearson": 64.93086660175268,
+            "raw_closures": 2346
+          }
+        },
+        {
+          "artifact": {
+            "bytes": 10929,
+            "path": "generated/ck1144/outputs/admission_PT_TAIL4_1.json",
+            "sha256": "a1d50eda749c182bc30d6123913a893ca08a2cd08afb28c08918d8ea048e7e49"
+          },
+          "case": 1,
+          "checks": {
+            "all83": true,
+            "closures": true,
+            "copies": true,
+            "detected": true,
+            "flat": true,
+            "forks": false,
+            "lengths": true,
+            "mask49": false,
+            "merged": true,
+            "no_doubles": true,
+            "non_identity": true,
+            "noncommuting": true
+          },
+          "metrics": {
+            "closures": 198,
+            "copies_found": 18,
+            "defined_comparisons": 778,
+            "detected": 27,
+            "doubles": 0,
+            "forks": 1,
+            "labels": 83,
+            "lengths": true,
+            "mask49": false,
+            "max_count": 24,
+            "merged": 18,
+            "non_identity": 27,
+            "noncommuting": 697,
+            "pearson": 76.56864654333009,
+            "raw_closures": 1570
+          }
+        }
+      ],
+      "countgate": true,
+      "expected1027": {
+        "expression": "10834940392481172487474853280778460564408613401596542408009169350358957795611391282616785274003*(27/83)^1027",
+        "log10": -406.84778855252034,
+        "value": null
+      },
+      "expected49": {
+        "expression": "10834940392481172487474853280778460564408613401596542408009169350358957795611391282616785274003*(27/83)^49",
+        "log10": 70.13682444379037,
+        "value": 1.3703277223523088e+70
+      },
+      "extra_bits_to_1140": -232.98948760600996,
+      "host": "DENSITY_QUAD",
+      "kill": [
+        "forks",
+        "mask49"
+      ],
+      "mechanical_bits": 312.3769321359993,
+      "naming_bits": 0.0,
+      "opening_status": "COMPATIBLE",
+      "variant": "PT_TAIL4",
+      "verdict": "1054_SOURCE_CONTRACT_REJECT"
+    },
+    {
+      "N": 10834940392481172487474853280778460564408613401596542408009169350358957795611391282616785274003,
+      "UNARY_SCREEN1100_F": {
+        "admits_F": true,
+        "complete_physical_packet": {
+          "bytes": 32180,
+          "path": "generated/ck1144/controls/witness_DENSITY_QUAD_PT_SUM.json",
+          "sha256": "422c0f8833a67f9ce26b951cce94f700b8b2fb1ce317921c97d880a76921d052"
+        },
+        "scope": "Positive existential witness, not a marginal reach relaxation; no key fitted to Eye facts.",
+        "witness": {
+          "body": 0,
+          "clock": 0,
+          "glyph": 28,
+          "other_body": 1,
+          "other_clock": 1,
+          "source_ranks": [
+            2,
+            2
+          ]
+        }
+      },
+      "cases": [
+        {
+          "artifact": {
+            "bytes": 10904,
+            "path": "generated/ck1144/outputs/admission_PT_SUM_0.json",
+            "sha256": "ddafca75799415c3d4bfeb45c6e5103f2858402f5cab82dd02b4e4f4a554f60d"
+          },
+          "case": 0,
+          "checks": {
+            "all83": true,
+            "closures": true,
+            "copies": true,
+            "detected": true,
+            "flat": true,
+            "forks": false,
+            "lengths": true,
+            "mask49": false,
+            "merged": true,
+            "no_doubles": true,
+            "non_identity": true,
+            "noncommuting": true
+          },
+          "metrics": {
+            "closures": 200,
+            "copies_found": 18,
+            "defined_comparisons": 928,
+            "detected": 37,
+            "doubles": 0,
+            "forks": 0,
+            "labels": 83,
+            "lengths": true,
+            "mask49": false,
+            "max_count": 20,
+            "merged": 24,
+            "non_identity": 37,
+            "noncommuting": 803,
+            "pearson": 81.41772151898735,
+            "raw_closures": 2346
+          }
+        },
+        {
+          "artifact": {
+            "bytes": 10914,
+            "path": "generated/ck1144/outputs/admission_PT_SUM_1.json",
+            "sha256": "d97eb26728c1f00ce2f9c07ef987511e825450bd13cb286875c87edeef9a005b"
+          },
+          "case": 1,
+          "checks": {
+            "all83": true,
+            "closures": true,
+            "copies": true,
+            "detected": true,
+            "flat": true,
+            "forks": false,
+            "lengths": true,
+            "mask49": false,
+            "merged": true,
+            "no_doubles": true,
+            "non_identity": true,
+            "noncommuting": true
+          },
+          "metrics": {
+            "closures": 198,
+            "copies_found": 18,
+            "defined_comparisons": 688,
+            "detected": 27,
+            "doubles": 0,
+            "forks": 1,
+            "labels": 83,
+            "lengths": true,
+            "mask49": false,
+            "max_count": 20,
+            "merged": 18,
+            "non_identity": 27,
+            "noncommuting": 608,
+            "pearson": 60.56669912366115,
+            "raw_closures": 1570
+          }
+        }
+      ],
+      "countgate": true,
+      "expected1027": {
+        "expression": "10834940392481172487474853280778460564408613401596542408009169350358957795611391282616785274003*(27/83)^1027",
+        "log10": -406.84778855252034,
+        "value": null
+      },
+      "expected49": {
+        "expression": "10834940392481172487474853280778460564408613401596542408009169350358957795611391282616785274003*(27/83)^49",
+        "log10": 70.13682444379037,
+        "value": 1.3703277223523088e+70
+      },
+      "extra_bits_to_1140": -232.98948760600996,
+      "host": "DENSITY_QUAD",
+      "kill": [
+        "forks",
+        "mask49"
+      ],
+      "mechanical_bits": 312.3769321359993,
+      "naming_bits": 0.0,
+      "opening_status": "COMPATIBLE",
+      "variant": "PT_SUM",
+      "verdict": "1054_SOURCE_CONTRACT_REJECT"
+    },
+    {
+      "host": "DENSITY_QUAD",
+      "kill": [
+        "opening_proof_or_reset_alias"
+      ],
+      "opening_status": "REFUTED_BY_OPENINGS",
+      "variant": "LENGTH_CUT",
+      "verdict": "REFUTED_BY_OPENINGS"
+    },
+    {
+      "N": 10834940392481172487474853280778460564408613401596542408009169350358957795611391282616785274003,
+      "UNARY_SCREEN1100_F": {
+        "admits_F": true,
+        "complete_physical_packet": {
+          "bytes": 31181,
+          "path": "generated/ck1144/controls/witness_DENSITY_QUAD_ROTATE_LENGTH.json",
+          "sha256": "dc36f17cc8010a4971a82adfa631b328381cce725d2a8c541d6dc8c468a5e252"
+        },
+        "scope": "Positive existential witness, not a marginal reach relaxation; no key fitted to Eye facts.",
+        "witness": {
+          "body": 0,
+          "clock": 0,
+          "glyph": 28,
+          "other_body": 1,
+          "other_clock": 1,
+          "source_ranks": [
+            2,
+            2
+          ]
+        }
+      },
+      "cases": [
+        {
+          "artifact": {
+            "bytes": 10919,
+            "path": "generated/ck1144/outputs/admission_ROTATE_LENGTH_0.json",
+            "sha256": "c538141578ee8ac9e235a254c3a28ee670099b38009ad84e02491ebb17133a70"
+          },
+          "case": 0,
+          "checks": {
+            "all83": true,
+            "closures": false,
+            "copies": false,
+            "detected": false,
+            "flat": true,
+            "forks": false,
+            "lengths": true,
+            "mask49": true,
+            "merged": false,
+            "no_doubles": false,
+            "non_identity": false,
+            "noncommuting": false
+          },
+          "metrics": {
+            "closures": 0,
+            "copies_found": 1,
+            "defined_comparisons": 10,
+            "detected": 2,
+            "doubles": 12,
+            "forks": 1,
+            "labels": 83,
+            "lengths": true,
+            "mask49": true,
+            "max_count": 20,
+            "merged": 1,
+            "non_identity": 2,
+            "noncommuting": 0,
+            "pearson": 88.20642648490751,
+            "raw_closures": 1
+          }
+        },
+        {
+          "artifact": {
+            "bytes": 10907,
+            "path": "generated/ck1144/outputs/admission_ROTATE_LENGTH_1.json",
+            "sha256": "ba83dfcabde1f90eaf8d7baf708037320f9331763ac9a474629ef8eacad8be88"
+          },
+          "case": 1,
+          "checks": {
+            "all83": true,
+            "closures": false,
+            "copies": false,
+            "detected": false,
+            "flat": true,
+            "forks": false,
+            "lengths": true,
+            "mask49": true,
+            "merged": false,
+            "no_doubles": false,
+            "non_identity": false,
+            "noncommuting": false
+          },
+          "metrics": {
+            "closures": 0,
+            "copies_found": 1,
+            "defined_comparisons": 4,
+            "detected": 2,
+            "doubles": 8,
+            "forks": 1,
+            "labels": 83,
+            "lengths": true,
+            "mask49": true,
+            "max_count": 26,
+            "merged": 1,
+            "non_identity": 2,
+            "noncommuting": 1,
+            "pearson": 110.9970788704966,
+            "raw_closures": 1
+          }
+        }
+      ],
+      "countgate": true,
+      "expected1027": {
+        "expression": "10834940392481172487474853280778460564408613401596542408009169350358957795611391282616785274003*(27/83)^1027",
+        "log10": -406.84778855252034,
+        "value": null
+      },
+      "expected49": {
+        "expression": "10834940392481172487474853280778460564408613401596542408009169350358957795611391282616785274003*(27/83)^49",
+        "log10": 70.13682444379037,
+        "value": 1.3703277223523088e+70
+      },
+      "extra_bits_to_1140": -232.98948760600996,
+      "host": "DENSITY_QUAD",
+      "kill": [
+        "closures",
+        "copies",
+        "detected",
+        "forks",
+        "merged",
+        "no_doubles",
+        "non_identity",
+        "noncommuting"
+      ],
+      "mechanical_bits": 312.3769321359993,
+      "naming_bits": 0.0,
+      "opening_status": "COMPATIBLE",
+      "variant": "ROTATE_LENGTH",
+      "verdict": "1054_SOURCE_CONTRACT_REJECT"
+    },
+    {
+      "host": "DENSITY_QUAD",
+      "kill": [
+        "opening_proof_or_reset_alias"
+      ],
+      "opening_status": "DEGENERATE_TO_RESET",
+      "variant": "TRIPLE_FINAL",
+      "verdict": "DEGENERATE_TO_RESET"
+    },
+    {
+      "host": "DENSITY_QUAD",
+      "kill": [
+        "opening_proof_or_reset_alias"
+      ],
+      "opening_status": "DEGENERATE_TO_RESET",
+      "variant": "DELAY49_FINAL",
+      "verdict": "DEGENERATE_TO_RESET"
+    },
+    {
+      "MASKSAT": {
+        "complete_chained_witness": {
+          "bytes": 31138,
+          "path": "generated/ck1144/controls/witness_DENSITY_QUAD_DELAY49_CT_LAST.json",
+          "sha256": "09d48739bde795e041f1b4dcdbe648582dd0feb6a8bb28fc81cc4b87e0b3cd5a"
+        },
+        "full49_mask": true,
+        "status": "SAT"
+      },
+      "N": 10834940392481172487474853280778460564408613401596542408009169350358957795611391282616785274003,
+      "UNARY_SCREEN1100_F": {
+        "admits_F": true,
+        "complete_physical_packet": {
+          "bytes": 31138,
+          "path": "generated/ck1144/controls/witness_DENSITY_QUAD_DELAY49_CT_LAST.json",
+          "sha256": "09d48739bde795e041f1b4dcdbe648582dd0feb6a8bb28fc81cc4b87e0b3cd5a"
+        },
+        "scope": "Positive existential witness, not a marginal reach relaxation; no key fitted to Eye facts.",
+        "witness": {
+          "body": 0,
+          "clock": 0,
+          "glyph": 28,
+          "other_body": 1,
+          "other_clock": 1,
+          "source_ranks": [
+            2,
+            2
+          ]
+        }
+      },
+      "cases": [
+        {
+          "artifact": {
+            "bytes": 10928,
+            "path": "generated/ck1144/outputs/admission_DELAY49_CT_LAST_0.json",
+            "sha256": "781004ad49d3cdf3b4b7749517e4ec9fba1f0d2ecd4da19130ce89d694d35476"
+          },
+          "case": 0,
+          "checks": {
+            "all83": true,
+            "closures": true,
+            "copies": true,
+            "detected": true,
+            "flat": true,
+            "forks": true,
+            "lengths": true,
+            "mask49": true,
+            "merged": true,
+            "no_doubles": true,
+            "non_identity": true,
+            "noncommuting": true
+          },
+          "metrics": {
+            "closures": 198,
+            "copies_found": 18,
+            "defined_comparisons": 744,
+            "detected": 31,
+            "doubles": 0,
+            "forks": 36,
+            "labels": 83,
+            "lengths": true,
+            "mask49": true,
+            "max_count": 24,
+            "merged": 18,
+            "non_identity": 31,
+            "noncommuting": 640,
+            "pearson": 140.25316455696202,
+            "raw_closures": 2344
+          }
+        },
+        {
+          "artifact": {
+            "bytes": 10912,
+            "path": "generated/ck1144/outputs/admission_DELAY49_CT_LAST_1.json",
+            "sha256": "f5fba98bff587f3415c2a897828653618b14feebfdddf0028a42af297bb5b995"
+          },
+          "case": 1,
+          "checks": {
+            "all83": true,
+            "closures": true,
+            "copies": true,
+            "detected": true,
+            "flat": true,
+            "forks": true,
+            "lengths": true,
+            "mask49": true,
+            "merged": true,
+            "no_doubles": true,
+            "non_identity": true,
+            "noncommuting": true
+          },
+          "metrics": {
+            "closures": 198,
+            "copies_found": 18,
+            "defined_comparisons": 601,
+            "detected": 27,
+            "doubles": 0,
+            "forks": 36,
+            "labels": 83,
+            "lengths": true,
+            "mask49": true,
+            "max_count": 26,
+            "merged": 18,
+            "non_identity": 27,
+            "noncommuting": 535,
+            "pearson": 162.5589094449854,
+            "raw_closures": 1570
+          }
+        }
+      ],
+      "countgate": true,
+      "expected1027": {
+        "expression": "10834940392481172487474853280778460564408613401596542408009169350358957795611391282616785274003*(27/83)^1027",
+        "log10": -406.84778855252034,
+        "value": null
+      },
+      "expected49": {
+        "expression": "10834940392481172487474853280778460564408613401596542408009169350358957795611391282616785274003*(27/83)^49",
+        "log10": 70.13682444379037,
+        "value": 1.3703277223523088e+70
+      },
+      "extra_bits_to_1140": -232.98948760600996,
+      "host": "DENSITY_QUAD",
+      "kill": [],
+      "mechanical_bits": 312.3769321359993,
+      "naming_bits": 0.0,
+      "opening_status": "COMPATIBLE",
+      "own_first49": {
+        "proof": "All variants reset the first body. Its first49phases are distinct0..48. Fixsource0 and assignk_t=g_t-B[0]mod83. No priorbody exists; alllater sources remain existential. This is an exact constructive decision, without any Eye glyph reconstruction.",
+        "status": "SAT_FOR_EVERY83ARY49STRING"
+      },
+      "variant": "DELAY49_CT_LAST",
+      "verdict": "ADMITTED"
+    },
+    {
+      "N": 10834940392481172487474853280778460564408613401596542408009169350358957795611391282616785274003,
+      "UNARY_SCREEN1100_F": {
+        "admits_F": true,
+        "complete_physical_packet": {
+          "bytes": 31182,
+          "path": "generated/ck1144/controls/witness_DENSITY_QUAD_PT_REPLAY.json",
+          "sha256": "8cd52edc03f133e5ec0dfadec95333f29e0a4117db6896b86fee5c5c736e6047"
+        },
+        "scope": "Positive existential witness, not a marginal reach relaxation; no key fitted to Eye facts.",
+        "witness": {
+          "body": 0,
+          "clock": 0,
+          "glyph": 28,
+          "other_body": 1,
+          "other_clock": 1,
+          "source_ranks": [
+            2,
+            2
+          ]
+        }
+      },
+      "cases": [
+        {
+          "artifact": {
+            "bytes": 10912,
+            "path": "generated/ck1144/outputs/admission_PT_REPLAY_0.json",
+            "sha256": "104ac21c81a7da367a98b69662de649e4a64f8d93fc3794aa1d5109d8941571b"
+          },
+          "case": 0,
+          "checks": {
+            "all83": true,
+            "closures": false,
+            "copies": false,
+            "detected": false,
+            "flat": true,
+            "forks": false,
+            "lengths": true,
+            "mask49": true,
+            "merged": false,
+            "no_doubles": false,
+            "non_identity": false,
+            "noncommuting": false
+          },
+          "metrics": {
+            "closures": 0,
+            "copies_found": 1,
+            "defined_comparisons": 10,
+            "detected": 2,
+            "doubles": 6,
+            "forks": 1,
+            "labels": 83,
+            "lengths": true,
+            "mask49": true,
+            "max_count": 23,
+            "merged": 1,
+            "non_identity": 2,
+            "noncommuting": 0,
+            "pearson": 103.88510223953263,
+            "raw_closures": 1
+          }
+        },
+        {
+          "artifact": {
+            "bytes": 10920,
+            "path": "generated/ck1144/outputs/admission_PT_REPLAY_1.json",
+            "sha256": "6ef5181d8e44295620c16f77bc66b489dde457cd114cef58e5fb63e7d4056408"
+          },
+          "case": 1,
+          "checks": {
+            "all83": true,
+            "closures": false,
+            "copies": false,
+            "detected": false,
+            "flat": true,
+            "forks": false,
+            "lengths": true,
+            "mask49": true,
+            "merged": false,
+            "no_doubles": false,
+            "non_identity": false,
+            "noncommuting": false
+          },
+          "metrics": {
+            "closures": 0,
+            "copies_found": 1,
+            "defined_comparisons": 4,
+            "detected": 2,
+            "doubles": 10,
+            "forks": 1,
+            "labels": 83,
+            "lengths": true,
+            "mask49": true,
+            "max_count": 25,
+            "merged": 1,
+            "non_identity": 2,
+            "noncommuting": 1,
+            "pearson": 81.57935735150926,
+            "raw_closures": 1
+          }
+        }
+      ],
+      "countgate": true,
+      "expected1027": {
+        "expression": "10834940392481172487474853280778460564408613401596542408009169350358957795611391282616785274003*(27/83)^1027",
+        "log10": -406.84778855252034,
+        "value": null
+      },
+      "expected49": {
+        "expression": "10834940392481172487474853280778460564408613401596542408009169350358957795611391282616785274003*(27/83)^49",
+        "log10": 70.13682444379037,
+        "value": 1.3703277223523088e+70
+      },
+      "extra_bits_to_1140": -232.98948760600996,
+      "host": "DENSITY_QUAD",
+      "kill": [
+        "closures",
+        "copies",
+        "detected",
+        "forks",
+        "merged",
+        "no_doubles",
+        "non_identity",
+        "noncommuting"
+      ],
+      "mechanical_bits": 312.3769321359993,
+      "naming_bits": 0.0,
+      "opening_status": "COMPATIBLE",
+      "variant": "PT_REPLAY",
+      "verdict": "1054_SOURCE_CONTRACT_REJECT"
+    },
+    {
+      "N": 10834940392481172487474853280778460564408613401596542408009169350358957795611391282616785274003,
+      "UNARY_SCREEN1100_F": {
+        "admits_F": true,
+        "complete_physical_packet": {
+          "bytes": 31181,
+          "path": "generated/ck1144/controls/witness_DENSITY_QUAD_CT_REPLAY_ONE.json",
+          "sha256": "00cdbdea31091f3fa9f339ba75f9342db87c13d1d6307afeb727fc685093510f"
+        },
+        "scope": "Positive existential witness, not a marginal reach relaxation; no key fitted to Eye facts.",
+        "witness": {
+          "body": 0,
+          "clock": 0,
+          "glyph": 28,
+          "other_body": 1,
+          "other_clock": 1,
+          "source_ranks": [
+            2,
+            2
+          ]
+        }
+      },
+      "cases": [
+        {
+          "artifact": {
+            "bytes": 10929,
+            "path": "generated/ck1144/outputs/admission_CT_REPLAY_ONE_0.json",
+            "sha256": "031462aea3aaee701292d620a0ca6321f414fd916b2786bf9ec5689dad815c0a"
+          },
+          "case": 0,
+          "checks": {
+            "all83": true,
+            "closures": true,
+            "copies": true,
+            "detected": true,
+            "flat": true,
+            "forks": false,
+            "lengths": true,
+            "mask49": false,
+            "merged": true,
+            "no_doubles": false,
+            "non_identity": true,
+            "noncommuting": true
+          },
+          "metrics": {
+            "closures": 197,
+            "copies_found": 16,
+            "defined_comparisons": 338,
+            "detected": 19,
+            "doubles": 10,
+            "forks": 28,
+            "labels": 83,
+            "lengths": true,
+            "mask49": false,
+            "max_count": 22,
+            "merged": 16,
+            "non_identity": 19,
+            "noncommuting": 314,
+            "pearson": 131.84810126582278,
+            "raw_closures": 350
+          }
+        },
+        {
+          "artifact": {
+            "bytes": 10930,
+            "path": "generated/ck1144/outputs/admission_CT_REPLAY_ONE_1.json",
+            "sha256": "d318b938711899cd8e1d1b89b95868a5555cffcf07e954702a659b229ec3c269"
+          },
+          "case": 1,
+          "checks": {
+            "all83": true,
+            "closures": true,
+            "copies": true,
+            "detected": false,
+            "flat": true,
+            "forks": false,
+            "lengths": true,
+            "mask49": false,
+            "merged": true,
+            "no_doubles": false,
+            "non_identity": false,
+            "noncommuting": true
+          },
+          "metrics": {
+            "closures": 197,
+            "copies_found": 16,
+            "defined_comparisons": 290,
+            "detected": 16,
+            "doubles": 12,
+            "forks": 28,
+            "labels": 83,
+            "lengths": true,
+            "mask49": false,
+            "max_count": 23,
+            "merged": 16,
+            "non_identity": 16,
+            "noncommuting": 287,
+            "pearson": 127.64556962025317,
+            "raw_closures": 197
+          }
+        }
+      ],
+      "countgate": true,
+      "expected1027": {
+        "expression": "10834940392481172487474853280778460564408613401596542408009169350358957795611391282616785274003*(27/83)^1027",
+        "log10": -406.84778855252034,
+        "value": null
+      },
+      "expected49": {
+        "expression": "10834940392481172487474853280778460564408613401596542408009169350358957795611391282616785274003*(27/83)^49",
+        "log10": 70.13682444379037,
+        "value": 1.3703277223523088e+70
+      },
+      "extra_bits_to_1140": -232.98948760600996,
+      "host": "DENSITY_QUAD",
+      "kill": [
+        "detected",
+        "forks",
+        "mask49",
+        "no_doubles",
+        "non_identity"
+      ],
+      "mechanical_bits": 312.3769321359993,
+      "naming_bits": 0.0,
+      "opening_status": "COMPATIBLE",
+      "variant": "CT_REPLAY_ONE",
+      "verdict": "1054_SOURCE_CONTRACT_REJECT"
+    },
+    {
+      "host": "READER_EXCHANGE_K0",
+      "kill": [
+        "opening_proof_or_reset_alias"
+      ],
+      "opening_status": "RESET_CONTROL",
+      "variant": "RESET",
+      "verdict": "RESET_CONTROL"
+    },
+    {
+      "N": 6806,
+      "countgate": false,
+      "expected1027": {
+        "expression": "6806*(27/83)^1027",
+        "log10": -497.0497231341881,
+        "value": null
+      },
+      "expected49": {
+        "expression": "6806*(27/83)^49",
+        "log10": -20.065110137877454,
+        "value": 8.607754302738841e-21
+      },
+      "extra_bits_to_1140": 66.65485309402435,
+      "host": "READER_EXCHANGE_K0",
+      "kill": [
+        "E49_below_one"
+      ],
+      "mechanical_bits": 0.0,
+      "naming_bits": 12.73259143596501,
+      "opening_status": "COMPATIBLE",
+      "variant": "FINAL_STATE",
+      "verdict": "COUNTGATE_REJECT"
+    },
+    {
+      "N": 6806,
+      "countgate": false,
+      "expected1027": {
+        "expression": "6806*(27/83)^1027",
+        "log10": -497.0497231341881,
+        "value": null
+      },
+      "expected49": {
+        "expression": "6806*(27/83)^49",
+        "log10": -20.065110137877454,
+        "value": 8.607754302738841e-21
+      },
+      "extra_bits_to_1140": 66.65485309402435,
+      "host": "READER_EXCHANGE_K0",
+      "kill": [
+        "E49_below_one"
+      ],
+      "mechanical_bits": 0.0,
+      "naming_bits": 12.73259143596501,
+      "opening_status": "COMPATIBLE",
+      "variant": "CT_LAST",
+      "verdict": "COUNTGATE_REJECT"
+    },
+    {
+      "N": 6806,
+      "countgate": false,
+      "expected1027": {
+        "expression": "6806*(27/83)^1027",
+        "log10": -497.0497231341881,
+        "value": null
+      },
+      "expected49": {
+        "expression": "6806*(27/83)^49",
+        "log10": -20.065110137877454,
+        "value": 8.607754302738841e-21
+      },
+      "extra_bits_to_1140": 66.65485309402435,
+      "host": "READER_EXCHANGE_K0",
+      "kill": [
+        "E49_below_one"
+      ],
+      "mechanical_bits": 0.0,
+      "naming_bits": 12.73259143596501,
+      "opening_status": "COMPATIBLE",
+      "variant": "CT_TAIL4",
+      "verdict": "COUNTGATE_REJECT"
+    },
+    {
+      "N": 6806,
+      "countgate": false,
+      "expected1027": {
+        "expression": "6806*(27/83)^1027",
+        "log10": -497.0497231341881,
+        "value": null
+      },
+      "expected49": {
+        "expression": "6806*(27/83)^49",
+        "log10": -20.065110137877454,
+        "value": 8.607754302738841e-21
+      },
+      "extra_bits_to_1140": 66.65485309402435,
+      "host": "READER_EXCHANGE_K0",
+      "kill": [
+        "E49_below_one"
+      ],
+      "mechanical_bits": 0.0,
+      "naming_bits": 12.73259143596501,
+      "opening_status": "COMPATIBLE",
+      "variant": "CT_SUM",
+      "verdict": "COUNTGATE_REJECT"
+    },
+    {
+      "N": 6806,
+      "countgate": false,
+      "expected1027": {
+        "expression": "6806*(27/83)^1027",
+        "log10": -497.0497231341881,
+        "value": null
+      },
+      "expected49": {
+        "expression": "6806*(27/83)^49",
+        "log10": -20.065110137877454,
+        "value": 8.607754302738841e-21
+      },
+      "extra_bits_to_1140": 66.65485309402435,
+      "host": "READER_EXCHANGE_K0",
+      "kill": [
+        "E49_below_one"
+      ],
+      "mechanical_bits": 0.0,
+      "naming_bits": 12.73259143596501,
+      "opening_status": "COMPATIBLE",
+      "variant": "CT_FIRST",
+      "verdict": "COUNTGATE_REJECT"
+    },
+    {
+      "N": 6806,
+      "countgate": false,
+      "expected1027": {
+        "expression": "6806*(27/83)^1027",
+        "log10": -497.0497231341881,
+        "value": null
+      },
+      "expected49": {
+        "expression": "6806*(27/83)^49",
+        "log10": -20.065110137877454,
+        "value": 8.607754302738841e-21
+      },
+      "extra_bits_to_1140": 66.65485309402435,
+      "host": "READER_EXCHANGE_K0",
+      "kill": [
+        "E49_below_one"
+      ],
+      "mechanical_bits": 0.0,
+      "naming_bits": 12.73259143596501,
+      "opening_status": "COMPATIBLE",
+      "variant": "PT_LAST",
+      "verdict": "COUNTGATE_REJECT"
+    },
+    {
+      "N": 6806,
+      "countgate": false,
+      "expected1027": {
+        "expression": "6806*(27/83)^1027",
+        "log10": -497.0497231341881,
+        "value": null
+      },
+      "expected49": {
+        "expression": "6806*(27/83)^49",
+        "log10": -20.065110137877454,
+        "value": 8.607754302738841e-21
+      },
+      "extra_bits_to_1140": 66.65485309402435,
+      "host": "READER_EXCHANGE_K0",
+      "kill": [
+        "E49_below_one"
+      ],
+      "mechanical_bits": 0.0,
+      "naming_bits": 12.73259143596501,
+      "opening_status": "COMPATIBLE",
+      "variant": "PT_TAIL4",
+      "verdict": "COUNTGATE_REJECT"
+    },
+    {
+      "N": 6806,
+      "countgate": false,
+      "expected1027": {
+        "expression": "6806*(27/83)^1027",
+        "log10": -497.0497231341881,
+        "value": null
+      },
+      "expected49": {
+        "expression": "6806*(27/83)^49",
+        "log10": -20.065110137877454,
+        "value": 8.607754302738841e-21
+      },
+      "extra_bits_to_1140": 66.65485309402435,
+      "host": "READER_EXCHANGE_K0",
+      "kill": [
+        "E49_below_one"
+      ],
+      "mechanical_bits": 0.0,
+      "naming_bits": 12.73259143596501,
+      "opening_status": "COMPATIBLE",
+      "variant": "PT_SUM",
+      "verdict": "COUNTGATE_REJECT"
+    },
+    {
+      "host": "READER_EXCHANGE_K0",
+      "kill": [
+        "opening_proof_or_reset_alias"
+      ],
+      "opening_status": "REFUTED_BY_OPENINGS",
+      "variant": "LENGTH_CUT",
+      "verdict": "REFUTED_BY_OPENINGS"
+    },
+    {
+      "host": "READER_EXCHANGE_K0",
+      "kill": [
+        "opening_proof_or_reset_alias"
+      ],
+      "opening_status": "REFUTED_BY_OPENINGS",
+      "variant": "ROTATE_LENGTH",
+      "verdict": "REFUTED_BY_OPENINGS"
+    },
+    {
+      "N": 6806,
+      "countgate": false,
+      "expected1027": {
+        "expression": "6806*(27/83)^1027",
+        "log10": -497.0497231341881,
+        "value": null
+      },
+      "expected49": {
+        "expression": "6806*(27/83)^49",
+        "log10": -20.065110137877454,
+        "value": 8.607754302738841e-21
+      },
+      "extra_bits_to_1140": 66.65485309402435,
+      "host": "READER_EXCHANGE_K0",
+      "kill": [
+        "E49_below_one"
+      ],
+      "mechanical_bits": 0.0,
+      "naming_bits": 12.73259143596501,
+      "opening_status": "COMPATIBLE",
+      "variant": "TRIPLE_FINAL",
+      "verdict": "COUNTGATE_REJECT"
+    },
+    {
+      "N": 6806,
+      "countgate": false,
+      "expected1027": {
+        "expression": "6806*(27/83)^1027",
+        "log10": -497.0497231341881,
+        "value": null
+      },
+      "expected49": {
+        "expression": "6806*(27/83)^49",
+        "log10": -20.065110137877454,
+        "value": 8.607754302738841e-21
+      },
+      "extra_bits_to_1140": 66.65485309402435,
+      "host": "READER_EXCHANGE_K0",
+      "kill": [
+        "E49_below_one"
+      ],
+      "mechanical_bits": 0.0,
+      "naming_bits": 12.73259143596501,
+      "opening_status": "COMPATIBLE",
+      "variant": "DELAY49_FINAL",
+      "verdict": "COUNTGATE_REJECT"
+    },
+    {
+      "N": 6806,
+      "countgate": false,
+      "expected1027": {
+        "expression": "6806*(27/83)^1027",
+        "log10": -497.0497231341881,
+        "value": null
+      },
+      "expected49": {
+        "expression": "6806*(27/83)^49",
+        "log10": -20.065110137877454,
+        "value": 8.607754302738841e-21
+      },
+      "extra_bits_to_1140": 66.65485309402435,
+      "host": "READER_EXCHANGE_K0",
+      "kill": [
+        "E49_below_one"
+      ],
+      "mechanical_bits": 0.0,
+      "naming_bits": 12.73259143596501,
+      "opening_status": "COMPATIBLE",
+      "variant": "DELAY49_CT_LAST",
+      "verdict": "COUNTGATE_REJECT"
+    },
+    {
+      "N": 6806,
+      "countgate": false,
+      "expected1027": {
+        "expression": "6806*(27/83)^1027",
+        "log10": -497.0497231341881,
+        "value": null
+      },
+      "expected49": {
+        "expression": "6806*(27/83)^49",
+        "log10": -20.065110137877454,
+        "value": 8.607754302738841e-21
+      },
+      "extra_bits_to_1140": 66.65485309402435,
+      "host": "READER_EXCHANGE_K0",
+      "kill": [
+        "E49_below_one"
+      ],
+      "mechanical_bits": 0.0,
+      "naming_bits": 12.73259143596501,
+      "opening_status": "COMPATIBLE",
+      "variant": "PT_REPLAY",
+      "verdict": "COUNTGATE_REJECT"
+    },
+    {
+      "host": "READER_EXCHANGE_K0",
+      "kill": [
+        "opening_proof_or_reset_alias"
+      ],
+      "opening_status": "REFUTED_BY_OPENINGS",
+      "variant": "CT_REPLAY_ONE",
+      "verdict": "REFUTED_BY_OPENINGS"
+    }
+  ],
+  "scope": "1054 rejects the fixed verbatim-window source/design contract, not the abstract carry mechanism. COUNTGATE rejects the narrow paid key menu, not all larger namings. No cap is an exclusion.",
+  "selected": [
+    "DELAY49_CT_LAST"
+  ],
+  "status": "COMPLETE",
+  "synthetic_only": true
+}
