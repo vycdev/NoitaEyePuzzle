@@ -4,7 +4,7 @@ def mask(model,cap=10):
  if rc!=1:return dict(status='UNKNOWN_POSITIVE_SEARCH_CAP' if rc<0 else 'UNKNOWN_FIXED_PREFIX_EMPTY')
  pt=[list(out[:49]),list(out[49:])];ct=NEW['encode'](model,[0,1,0],pt);assert [a==b for a,b in zip(*ct)]==MASK;return dict(status='FEASIBLE',plaintext=pt,ciphertext=ct,key=[0,1,0])
 def census_context(model,ct,cap=30):
- kind,mid,K,acts,sz,ctx=spec('1137',model);B=len(ct);n=83;total=sum(map(len,ct));charts=arr([x for k in range(4) for b in range(B) for x in NEW['chart'](b,k)]);lib=__import__('rc1140_engine').LIB;fn=lib.rc_packet;fn.argtypes=[C.c_int]*3+[C.c_void_p]*3+[C.c_int,C.c_void_p,C.c_double]+[C.c_void_p]*3;out=arr([0]*(3*27224));text=arr([0]*(27224*total));info=arr([0,0]);rc=fn(mid,n,27,ctx,charts,arr(list(map(len,ct))),B,arr(sum(ct,[])),cap,out,text,info);solutions=[]
+ kind,mid,K,acts,sz,ctx=spec('1137',model);B=len(ct);n=83;total=sum(map(len,ct));charts=arr([x for k in range(4) for b in range(B) for x in NEW['chart'](b,k)]);lib=__import__('rc1140_engine').LIB;fn=lib.rc_packet;fn.argtypes=[C.c_int]*3+[C.c_void_p]*3+[C.c_int,C.c_void_p,C.c_double]+[C.c_void_p]*3;out=arr([0]*(3*27224));text=(C.c_int*(27224*total))();info=arr([0,0]);rc=fn(mid,n,27,ctx,charts,arr(list(map(len,ct))),B,arr(sum(ct,[])),cap,out,text,info);solutions=[]
  for i in range(info[1]):
   key=list(out[3*i:3*i+3]);flat=list(text[i*total:(i+1)*total]);pt=[];at=0
   for row in ct:pt.append(flat[at:at+len(row)]);at+=len(row)

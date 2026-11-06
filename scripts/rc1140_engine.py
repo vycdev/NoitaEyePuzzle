@@ -13,7 +13,10 @@ MODELS=OLD['MODELS']+OLD['ROUND2'];NEW_MODELS=NEW['MODELS']+NEW['ROUND2']
 def arr(x):return (C.c_int*len(x))(*x)
 def build():
  global LIB
- subprocess.run(['clang++','-O3','-std=c++17','-dynamiclib',str(ROOT/'scripts/rc1140_native.cpp'),'-o',str(G/'literal_cached.dylib')],check=True);LIB=C.CDLL(str(G/'literal_cached.dylib'))
+ source=ROOT/'scripts/rc1140_native.cpp';binary=G/'literal_cached.dylib';marker=G/'cache/literal_source.sha256';digest=hashlib.sha256(source.read_bytes()).hexdigest()
+ if not binary.exists() or not marker.exists() or marker.read_text().strip()!=digest:
+  subprocess.run(['clang++','-O3','-std=c++17','-dynamiclib',str(source),'-o',str(binary)],check=True);marker.write_text(digest+'\n')
+ LIB=C.CDLL(str(binary))
  LIB.rc_hist.argtypes=[C.c_int]*5+[C.c_void_p]*4+[C.c_int]+[C.c_void_p]*2
  LIB.rc_dfs.argtypes=[C.c_int]*3+[C.c_void_p]*2+[C.c_int,C.c_void_p]
 @lru_cache(None)

@@ -1,5 +1,6 @@
 from rc1140_batch import *
 from rc1140_context import census_context
+from rc1140_redteam import inventories,partial
 
 def select(solutions):
  if not solutions:return None

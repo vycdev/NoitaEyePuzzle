@@ -6,7 +6,9 @@ def build_batch():
  for src,dst in [('cy1135_native.cpp','rc1140_batch_base.cpp'),('cy1135_eye_native.cpp','rc1140_batch_native.cpp')]:
   p=ROOT/'scripts'/dst
   if not p.exists():p.write_text((ROOT/'scripts'/src).read_text().replace('"cy1135_native.cpp"','"rc1140_batch_base.cpp"'))
- subprocess.run(['clang++','-O3','-std=c++17','-dynamiclib',str(ROOT/'scripts/rc1140_batch_native.cpp'),'-o',str(G/'batch.dylib')],check=True)
+ digest=hashlib.sha256((ROOT/'scripts/rc1140_batch_native.cpp').read_bytes()+(ROOT/'scripts/rc1140_batch_base.cpp').read_bytes()).hexdigest();marker=G/'cache/batch_sources.sha256'
+ if not (G/'batch.dylib').exists() or not marker.exists() or marker.read_text().strip()!=digest:
+  subprocess.run(['clang++','-O3','-std=c++17','-dynamiclib',str(ROOT/'scripts/rc1140_batch_native.cpp'),'-o',str(G/'batch.dylib')],check=True);marker.write_text(digest+'\n')
  global BATCH
  BATCH=C.CDLL(str(G/'batch.dylib'));BATCH.cy_batch.argtypes=[C.c_int]*3+[C.c_void_p]*3+[C.c_int,C.c_void_p,C.c_int,C.c_void_p,C.c_double,C.c_void_p,C.c_void_p];BATCH.cy_decode.argtypes=[C.c_int]*3+[C.c_void_p]*3+[C.c_int,C.c_void_p,C.c_int,C.c_int,C.c_int,C.c_void_p,C.c_void_p];BATCH.cy_partial.argtypes=[C.c_int]*3+[C.c_void_p]*3+[C.c_int,C.c_double,C.c_void_p,C.c_void_p]
 
