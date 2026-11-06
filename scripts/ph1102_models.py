@@ -58,8 +58,12 @@ defs(ROOT/'scripts/m87_1091_census.py',{'census'},globals())
 defs(ROOT/'scripts/ud1100_screen.py',{'unary_screen'},globals())
 defs(ROOT/'scripts/ud1100_checker.py',{'intersection','scalar_candidates','minimal_core','certify'},globals())
 defs(ROOT/'scripts/m87_1091_recount.py',{'replay_witness'},globals())
+@lru_cache(None)
+def body_masks(family,bank,n,A,b,start,late,bit,length):
+ return tuple(sum(1<<x for x in row) for row in table_part(family,bank,n,A,b,start,late,bit,length))
 def unary(m,ct,T=None):
- T=T or table(m,list(map(len,ct)));d={y:(1<<m['n'])-1 for row in ct for y in row}
+ d={y:(1<<m['n'])-1 for row in ct for y in row}
  for b,row in enumerate(ct):
-  for t,y in enumerate(row):d[y]&=sum(1<<x for x in T[b][t])
+  masks=tuple(sum(1<<x for x in r) for r in T[b]) if T is not None else body_masks(m['family'],tuple(m['bank']),m['n'],m['A'],b,m['switches'][b],m['late'],bit_for(m,b),len(row))
+  for t,y in enumerate(row):d[y]&=masks[t]
  return d

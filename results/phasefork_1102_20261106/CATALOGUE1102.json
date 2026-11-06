@@ -1,15 +1,16 @@
 {
   "before_eye_access": true,
   "complete_tables": {
-    "bytes": 0,
+    "bytes": 437341811,
     "path": "generated/ph1102/catalogue_tables.jsonl",
-    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    "sha256": "4581bed86d6e803250e849e8b55ba09d6cdb977ad590ec51324d038177834798"
   },
   "controls": {
     "bytes": 7622,
     "path": "results/phasefork_1102_20261106/CONTROLS1102.json",
     "sha256": "4f008de9be4bf7d3453b57258514ff730fda58d8c91965a4ce7ea8a81343a4cc"
   },
+  "criterion": "Exact reduced/supplied-key/fault controls PASS; every retained member passes1054thenFthen1085; measuredwhole-familyunary<45minutes. Exposed naming-price caps are recorded, not counted as recovery passes.",
   "decoder_pin": {
     "bytes": 3824,
     "path": "scripts/m87_1091_census.py",
@@ -17,9 +18,9 @@
   },
   "execution_pins": [
     {
-      "bytes": 11103,
+      "bytes": 11120,
       "path": "scripts/ph1102_catalogue.py",
-      "sha256": "bc863f57fc4b9c38661b55e5e4cd5ce459cebcb905b007a1af516a802974a50d"
+      "sha256": "19d51d06552a0d6b7f6eeb7aa85b053059e4bc33400d0f683ba5d27b7a38ef1c"
     },
     {
       "bytes": 4888,
@@ -27,19 +28,39 @@
       "sha256": "e9fee0f7b0e6461ac31b4f88bf8518b4941252b9b90450cdfc03d3f6251f7ff4"
     },
     {
+      "bytes": 3942,
+      "path": "scripts/ph1102_eye.py",
+      "sha256": "183d499c85ba2c6b7cca12c58cd3b8659180afc69632595f561487d9aba313be"
+    },
+    {
+      "bytes": 7750,
+      "path": "scripts/ph1102_gate.py",
+      "sha256": "5c3cc22d4751b9223b5156f0d448eaef26abd76d852c358eda1c81e03aa66c64"
+    },
+    {
       "bytes": 1724,
       "path": "scripts/ph1102_independent.py",
       "sha256": "a42328feaec694bed3e049b974bf4a690d3d6576a304f27017d7bf14ecc17e34"
     },
     {
-      "bytes": 3229,
+      "bytes": 3530,
       "path": "scripts/ph1102_models.py",
-      "sha256": "613dd84683c544e9755a2c6b6af5dd71d706ce25c2761b8705ebfe3b70ee23c8"
+      "sha256": "70e6a61ec7907dfb7c1fdb178bd0ddb1ebc9afaba5555865f83ae372ac865ec1"
     },
     {
-      "bytes": 1540,
+      "bytes": 4693,
+      "path": "scripts/ph1102_resume.py",
+      "sha256": "12b24c32e123dd523a83549b63d66bf20435594ad8b333a1f0e910f3766bf4d8"
+    },
+    {
+      "bytes": 1633,
       "path": "scripts/ph1102_science.py",
-      "sha256": "d070ac9cba2e4b2ad45cee73d97471d5f4e81231dc18c26b5725771558f27893"
+      "sha256": "1458265cf2c3b02ac6944a210319b72ff4c1acf13b6874ed5e5a55d38f691228"
+    },
+    {
+      "bytes": 2457,
+      "path": "scripts/ph1102_seal.py",
+      "sha256": "84bef4e32bf7cbdda420b504f24fec1ac5aed3152eb4578e8cbe58c073d5306a"
     },
     {
       "bytes": 1740,
@@ -50,13 +71,31 @@
       "bytes": 4559,
       "path": "scripts/ph1102_stage0.py",
       "sha256": "ba1013e35b711e4b3e22118668a4aa44a798698b392ac24e8a2b73201b59bcec"
+    },
+    {
+      "bytes": 875,
+      "path": "scripts/ph1102_stream.py",
+      "sha256": "9996f41658c0a5534149b875ad987ade2ae2f73408bce8aa204a7d86ec835a43"
+    },
+    {
+      "bytes": 8224,
+      "path": "scripts/ph1102_unary.py",
+      "sha256": "87aec50846b8149441f277405095d09710475a0ff1845c6bb2f426a4cbd8b84b"
+    },
+    {
+      "bytes": 7950,
+      "path": "scripts/ph1102_verify.py",
+      "sha256": "6af657c9113f80237f3e637066d7c6e9192c6f7a80c3ed29331f9cdd9b0ca71e"
     }
   ],
-  "member_counts": {},
+  "member_counts": {
+    "EARLY_FIXED_BOUNDARY_SWAP": 1778,
+    "PHASE_AFTER_FORK": 3538
+  },
   "members": {
-    "bytes": 3,
+    "bytes": 4183181,
     "path": "generated/ph1102/catalogue_members.json",
-    "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    "sha256": "eca433bf7b4bcd0efb247cebd0f17585278523a058da22c8149de731d2af0663"
   },
   "null_law": {
     "bytes": 3219,
@@ -64,30 +103,31 @@
     "sha256": "cd3fa5cb7ce350dd3a94ab058f8c28f8cc2afa3a0b9f2bcea17dbc5edd78aa58"
   },
   "pilot": {
-    "bytes": 274,
+    "bytes": 6268,
     "path": "results/phasefork_1102_20261106/PRICE_PILOT1102.json",
-    "sha256": "4581c70e603d54143250bd6020a19f57277b9423a17cfd3d4bdc1fa556ef4ea2"
+    "sha256": "b702ccf552b822602bc1c44c6daf6818a1b99695929a2bc73aa75db5ae228676"
   },
   "plan": {
     "bytes": 2383,
     "path": "results/phasefork_1102_20261106/CATALOGUE_PLAN1102.json",
     "sha256": "774ce0b932a2b1cb5ae3eb4df9cbaa12b07349b7003723bedf6faa187409b975"
   },
+  "price_caps": "Two exposed swap calls UNRESOLVED_TIME; no fresh gate or Eye naming credit.",
   "quotient": {
-    "bytes": 1392,
+    "bytes": 1409,
     "path": "results/phasefork_1102_20261106/KEY_QUOTIENT1102.json",
-    "sha256": "142bc88916cc5ee360e41b87778d207fe0a5e53c18ee14c09589c8469839b911"
+    "sha256": "d901da222ad4d7c53e7658d6638c59564587427b0d12da874e077ab2f2afc5bd"
   },
   "screen": {
-    "bytes": 351,
+    "bytes": 461,
     "path": "results/phasefork_1102_20261106/SCREEN1102.json",
-    "sha256": "a9b9975313ec742b7d46c48786df126a8d582b03155e1c828c38230506fd091e"
+    "sha256": "bb60b80648297a0a148fa9d4e15326d2176977c3c5a4e9acd8f99cff676898f2"
   },
   "selector_pin": {
     "bytes": 1405,
     "path": "scripts/bs1094_select.py",
     "sha256": "eaebddc26a2ec46e256375ce744f068c276ecf787af7708eae70e60813e33daf"
   },
-  "status": "CATALOGUE_FAIL",
-  "unary_forecast_seconds": 0
+  "status": "FROZEN",
+  "unary_forecast_seconds": 4.77576870797202
 }
