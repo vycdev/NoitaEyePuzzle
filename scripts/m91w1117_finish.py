@@ -58,14 +58,22 @@ def preservation():
  assert sha(G/'selector27.bin')==TABLE_SHA and read(ROOT/'results/free_select_1076_20261105/SCORER1076.json')['rule_sha256']==V3_SHA
  train=(G/'books/TRAIN11.txt').read_text();off=[sum(L[:i]) for i in range(9)];pt=[[ABC.index(c) for c in train[1000+o:1000+o+k]] for o,k in zip(off,L)];a=features(pt);b=independent_features(pt);old=read(ROOT/'results/free_select_1076_20261105/SCORER1076.json')
  assert all(abs(a[k]-b[k])<1e-7 and abs(a[k]-old['control'][k])<1e-7 for k in a)
+ frozen_commit=subprocess.check_output(['git','log','-1','--diff-filter=A','--format=%H','--',str((R/'FREEZE1117.json').relative_to(ROOT))],text=True).strip()
+ frozen_scripts=['common.py','measure.py','isoinv.py','models.py','sources.py','solver.py','core.py','core.cpp','census.cpp','stage3.py']
+ for binary_pin in read(R/'FREEZE1117.json')['binaries']:assert sha(ROOT/binary_pin['path'])==binary_pin['sha256']
+ for suffix in frozen_scripts:
+  rel='scripts/m91w1117_'+suffix;before=subprocess.check_output(['git','show',f'{frozen_commit}:{rel}']);assert hashlib.sha256(before).hexdigest()==sha(ROOT/rel),('FROZEN_SOLVER_DRIFT',rel)
+ for source_pin in read(R/'CORE_SUPPLEMENT_PROTOCOL1117.json')['sources']:assert sha(ROOT/source_pin['path'])==source_pin['sha256']
  core_checks=[]
  if (R/'EYE_CENSUS1117.json').exists():
   for row in read(R/'EYE_CENSUS1117.json')['rows']:
    if row.get('core'):
     x=read(ROOT/row['core']['receipt']['path']);assert x['independent_literal']['status']=='UNSAT'
-    for nec in x['necessity']:assert literal_witness(row['model'],[f for f in x['facts'] if f['id']!=nec['deleted_id']],nec['assignment'])
+    for nec in x['necessity']:
+     assert literal_witness(row['model'],[f for f in x['facts'] if f['id']!=nec['deleted_id']],nec['assignment'])
+     assert not literal_witness(row['model'],x['facts'],nec['assignment'])
     core_checks.append(dict(model=row['model'],status=x['status'],facts=len(x['facts']),literal_unsat=x['independent_literal']['status'],literal_necessity_witnesses=len(x['necessity'])))
- write(R/'PRESERVATION1117.json',dict(status='PASS',reference_pins=len(p['files']),historical_sources_and_receipts_unchanged=True,owner_gate_unchanged=True,selector_and_v3_pins=True,v3_control=a,core_checks=core_checks,shared_files_written_by_task=[],no_protected_content_access=True,single_numerical_worker=True,temporary_cache_bulk_paths='generated/m91w1117only',source_packet_imports=1 if (R/'EYE_INPUT_RECEIPT1117.json').exists() else 0))
+ write(R/'PRESERVATION1117.json',dict(status='PASS',reference_pins=len(p['files']),historical_sources_and_receipts_unchanged=True,owner_gate_unchanged=True,selector_and_v3_pins=True,v3_control=a,core_checks=core_checks,unchanged_solver_scripts=frozen_scripts,freeze_commit=frozen_commit,proof_supplement_sources_unchanged=True,shared_files_written_by_task=[],no_protected_content_access=True,single_numerical_worker=True,temporary_cache_bulk_paths='generated/m91w1117only',source_packet_imports=1 if (R/'EYE_INPUT_RECEIPT1117.json').exists() else 0))
 def manifest():
  files=[]
  for p in sorted(G.rglob('*')):
