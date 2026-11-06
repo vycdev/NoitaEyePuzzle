@@ -1,0 +1,62 @@
+{
+  "backend": "The frozen1088 architecture uses native graph propagation for full supplied text and guarded-transport SMT for latent text. BANKFIRST changes the native full-text order. The already-frozen owned SMT copy retains its original search; no unvalidated partial-text native model is substituted.",
+  "before_any_latent_call": true,
+  "freeze": {
+    "bytes": 7281,
+    "path": "results/bankfirst_1092_20261106/BANKFIRST1092.json",
+    "sha256": "08e030e6b6ebe110934eac06742f5c2634b1c3144ad7fd6a8ee3ad6e66c47ec7"
+  },
+  "no_language_prior": true,
+  "plants": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "rungs": {
+    "cap_seconds": 450,
+    "lengths": {
+      "P1": [
+        24,
+        24,
+        24,
+        5,
+        9,
+        5,
+        20,
+        20,
+        20
+      ],
+      "P2": [
+        48,
+        48,
+        48,
+        10,
+        18,
+        10,
+        40,
+        40,
+        40
+      ],
+      "P4": [
+        96,
+        96,
+        96,
+        20,
+        36,
+        20,
+        80,
+        80,
+        80
+      ]
+    },
+    "rungs": [
+      "P4",
+      "P2",
+      "P1"
+    ],
+    "stop": "first rung with0recoveries",
+    "wrong_crib": "one other-book call at each reached rung; no key that re-encrypts crib"
+  },
+  "wrong_crib": "Plant with lowest recovered index uses same-rung literal prefix from the next fresh book; all target ciphertext, passages, origin and affine prior retained."
+}

@@ -1,0 +1,32 @@
+{
+  "base": {
+    "bytes": 20658,
+    "path": "scripts/jp1088_solver.cpp",
+    "sha256": "1244aa6605b6629bc8600ed8695572ef608e09e1efed8e16d4a7cd2bb7c2a167"
+  },
+  "binary": {
+    "bytes": 82408,
+    "path": "generated/bf1092/solver",
+    "sha256": "b6c8cd04e05711a9be8b341cefccca8f4e681e3cb9f9f0cf2511cf6d86698413"
+  },
+  "branching": "naming MRV; bank X/Y membership scored by constrained-edge site use (present before absent); reader MRV; original queried-action MRV. No bank lookahead added.",
+  "command": [
+    "clang++",
+    "-O2",
+    "-std=c++17",
+    "/Users/vycdev/code/NoitaEyePuzzle-lane3/scripts/bf1092_solver.cpp",
+    "-o",
+    "/Users/vycdev/code/NoitaEyePuzzle-lane3/generated/bf1092/solver"
+  ],
+  "constraints": "Identical1088 graph, transport, reader DP, affine table, reciprocal/count/exact action matching and physical leaf verification. AX/AY are exhaustive Boolean membership splits of existing legal bank layouts only.",
+  "generator": {
+    "bytes": 5471,
+    "path": "scripts/bf1092_build.py",
+    "sha256": "40fac127c4e55473265e4e33ac5c52f59cf8abac13ba936f39f07fa937127eb5"
+  },
+  "source": {
+    "bytes": 22577,
+    "path": "scripts/bf1092_solver.cpp",
+    "sha256": "94e5b02381ff38dc3898f636a2802f8a32024d64007d1aa2d083deb02aebe7df"
+  }
+}

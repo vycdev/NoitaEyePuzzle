@@ -1,0 +1,246 @@
+{
+  "bank_lookahead": false,
+  "before_any_benchmark": true,
+  "binary": {
+    "bytes": 82408,
+    "path": "generated/bf1092/solver",
+    "sha256": "b6c8cd04e05711a9be8b341cefccca8f4e681e3cb9f9f0cf2511cf6d86698413"
+  },
+  "branching": "initial naming MRV, X/Y bank membership by constrained-edge site use, readers MRV, then queried action images",
+  "build": {
+    "bytes": 1269,
+    "path": "results/bankfirst_1092_20261106/BUILD1092.json",
+    "sha256": "4439f39168095858723d71bec2463d75c1217cd35e70b47e4b33f2e05687abfe"
+  },
+  "controls": [
+    {
+      "bytes": 2954,
+      "path": "results/bankfirst_1092_20261106/ORACLES1092.json",
+      "sha256": "ed1f81ed56f8a055a209752114a3119d4de6a605cd936299432764a90d933d80"
+    },
+    {
+      "bytes": 4865,
+      "path": "results/bankfirst_1092_20261106/FULL_CONTROLS1092.json",
+      "sha256": "62bb4b4400583ff6b1cabb1506bd17e2b6dea65ea2e907e97472201f11d6652c"
+    },
+    {
+      "bytes": 319,
+      "path": "results/bankfirst_1092_20261106/CONTROL_COMPARISON1092.json",
+      "sha256": "4d495b727b0e7ce6787bcd30967d7c2252945f72a641d9a3cf410b20a961bc58"
+    },
+    {
+      "bytes": 793,
+      "path": "results/bankfirst_1092_20261106/BANK_PARTITION_CONTROLS1092.json",
+      "sha256": "405fdba495db503accf06a19042af0142003a06caba07f232f0bd2f5a7e267ff"
+    }
+  ],
+  "files": [
+    {
+      "bytes": 910,
+      "path": "scripts/bf1092_bank_oracle.cpp",
+      "sha256": "6516f11519c0ab5e8da480eaf61739425335b53584ff2c08afce04ad4632517b"
+    },
+    {
+      "bytes": 4283,
+      "path": "scripts/bf1092_bank_oracle.py",
+      "sha256": "cfd465664c32adb04277dddfb2efea978edc7a8284ce8764f057a2ea44458f19"
+    },
+    {
+      "bytes": 5471,
+      "path": "scripts/bf1092_build.py",
+      "sha256": "40fac127c4e55473265e4e33ac5c52f59cf8abac13ba936f39f07fa937127eb5"
+    },
+    {
+      "bytes": 2238,
+      "path": "scripts/bf1092_calls.py",
+      "sha256": "44e844b181965ea58ad71c45c03394774cd0fd81ccf9cd2919b4071e930c777d"
+    },
+    {
+      "bytes": 3008,
+      "path": "scripts/bf1092_common.py",
+      "sha256": "713096000afc4ec1a357c03313c74aa86e0918cb9be2d0c9fa35bc69ff3abf9f"
+    },
+    {
+      "bytes": 2645,
+      "path": "scripts/bf1092_controls.py",
+      "sha256": "425b974406d4fbfe7007837602d36c9ca245e5a06a8ed5c66ab4a66f51cc6f53"
+    },
+    {
+      "bytes": 1452,
+      "path": "scripts/bf1092_cube.py",
+      "sha256": "1df4498cb2c34ff8e2e92fb1af8a92919d7fc07361a19645507f800c237605e9"
+    },
+    {
+      "bytes": 2849,
+      "path": "scripts/bf1092_geometry.py",
+      "sha256": "a19571e48f50a61195ba029532d2beac96ba41a5e6e17347413660c11aa1f1cf"
+    },
+    {
+      "bytes": 591,
+      "path": "scripts/bf1092_match_oracle.cpp",
+      "sha256": "11b32a463ec494df0146bf8a72d2825ecb3685d1a1c73cb991454b1a30f6151c"
+    },
+    {
+      "bytes": 8665,
+      "path": "scripts/bf1092_oracles.py",
+      "sha256": "d5ece4fbf391e51ee344a2749b8a1e6a762c81469a8fdc6aadaa07c3b0fef50b"
+    },
+    {
+      "bytes": 1902,
+      "path": "scripts/bf1092_physical.py",
+      "sha256": "f8d8e6950d58bcf231c522f3419047aa6b01dca2c8863edeac3bce92e99d73df"
+    },
+    {
+      "bytes": 4709,
+      "path": "scripts/bf1092_pilot.py",
+      "sha256": "d3343e378d5532be4f7d881217decc9e03eb8071459e545d99b17aa6d5b68d26"
+    },
+    {
+      "bytes": 4215,
+      "path": "scripts/bf1092_run.py",
+      "sha256": "052b206979f2f68e3135cdf1871eb95ede2dab3b2db4e55b65003248796abde2"
+    },
+    {
+      "bytes": 15434,
+      "path": "scripts/bf1092_smt.py",
+      "sha256": "9b87ea74e8a1964c82c73bba796bb5732071fb0ce64647fe53043e6b15bf47a0"
+    },
+    {
+      "bytes": 22577,
+      "path": "scripts/bf1092_solver.cpp",
+      "sha256": "94e5b02381ff38dc3898f636a2802f8a32024d64007d1aa2d083deb02aebe7df"
+    },
+    {
+      "bytes": 3487,
+      "path": "scripts/bf1092_stage0.py",
+      "sha256": "524903587b742f8335783ca17e10b62813b28d776e82439fa269f891ec19a037"
+    },
+    {
+      "bytes": 5008,
+      "path": "scripts/bf1092_stage2.py",
+      "sha256": "b66a2813fd3b3de2ef6dafd3fc3db0278951efe01dc86971ebdcd074ac2a6626"
+    }
+  ],
+  "ladder": {
+    "cap_seconds": 450,
+    "lengths": {
+      "P1": [
+        24,
+        24,
+        24,
+        5,
+        9,
+        5,
+        20,
+        20,
+        20
+      ],
+      "P2": [
+        48,
+        48,
+        48,
+        10,
+        18,
+        10,
+        40,
+        40,
+        40
+      ],
+      "P4": [
+        96,
+        96,
+        96,
+        20,
+        36,
+        20,
+        80,
+        80,
+        80
+      ]
+    },
+    "rungs": [
+      "P4",
+      "P2",
+      "P1"
+    ],
+    "stop": "first rung with0recoveries",
+    "wrong_crib": "one other-book call at each reached rung; no key that re-encrypts crib"
+  },
+  "library_threads": 1,
+  "model": "Frozen1088 TRANSPORT_MATCH, unchanged constraints and root origin cubes; BANKFIRST changes order only; membership decisions exhaustively split the same legal bank layouts.",
+  "pilot": [
+    {
+      "answer": "results/joint_long_964_20261103/generated/answers/plant1.json",
+      "cap_seconds": 240,
+      "input": {
+        "bytes": 25025,
+        "path": "generated/bf1092/pilot_inputs/KL_plant1.json",
+        "sha256": "3aed94b0aeeeffb3a4c721dc40bd50638bfbe8e67481e165604ee37f30e6d1ec"
+      },
+      "name": "pilot_KL_plant1",
+      "role": "failing"
+    },
+    {
+      "answer": "results/joint_long_964_20261103/generated/answers/plant0.json",
+      "cap_seconds": 240,
+      "input": {
+        "bytes": 24996,
+        "path": "generated/bf1092/pilot_inputs/K_plant0.json",
+        "sha256": "21d0b64a3ec22331b82389542933f5c41e19281da927c6ce12ac57dfac393478"
+      },
+      "name": "pilot_K_plant0",
+      "role": "failing"
+    },
+    {
+      "answer": "results/joint_long_964_20261103/generated/answers/plant0.json",
+      "cap_seconds": 240,
+      "input": {
+        "bytes": 25021,
+        "path": "generated/bf1092/pilot_inputs/KL_plant0.json",
+        "sha256": "636bfdac4373f13ff2798282c36b90492d398e0de5830950371af5b157593da1"
+      },
+      "name": "pilot_KL_plant0",
+      "role": "regression"
+    }
+  ],
+  "pilot_pass": "At least1/2 failing cubes recovers with exact re-encryption AND KL_plant0 regression recovers.",
+  "pins": {
+    "bytes": 7963,
+    "path": "results/bankfirst_1092_20261106/PINS1092.json",
+    "sha256": "1f962f8d2a1a14588154aff653d82153d5238dd1fd2fb6946db866d8837aa1b9"
+  },
+  "reservations": {
+    "bytes": 5289,
+    "path": "results/bankfirst_1092_20261106/RESERVATIONS1092.json",
+    "sha256": "4a892dba86e6a5d16619e905755d4a79c3337bd8444848b5b8a13dd05c2cd0db"
+  },
+  "scope": "Synthetic only, no owner gate credit or Eye access. No live M69 tree access or slot submission.",
+  "stage2": {
+    "KL_true_cap": 480,
+    "KL_wrong_cap": 180,
+    "K_true_cap": 240,
+    "key_seeds": [
+      1092201000,
+      1092201001,
+      1092201002,
+      1092201003
+    ],
+    "law": "964 public word-window/context3 repaired source,867 key sampler, affine naming",
+    "naming_seeds": [
+      1092111000,
+      1092111001,
+      1092111002,
+      1092111003
+    ],
+    "pass_rule": ">=3/4 exact or98%+equivalent true cubes and>=3/4 wrong-origin UNSAT",
+    "plants": 4,
+    "seeds": [
+      1092101000,
+      1092101001,
+      1092101002,
+      1092101003
+    ]
+  },
+  "utc": "2026-11-06T01:05:24.277029+00:00",
+  "workers": 1
+}
