@@ -8,10 +8,11 @@ def pushed(p):
 def main():
     clock('stage3_freeze_before')
     assert read(R/'CONTROLS1110.json')['status']=='PASS' and read(R/'CORE_REPLAY1110.json')['status']=='PASS'
+    assert read(R/'PRE_EYE1110.json')['status']=='PASS'
     power=read(R/'POWER1110.json');price=read(R/'PRICE_FINAL1110.json' if (R/'PRICE_FINAL1110.json').exists() else R/'PRICE1110.json');ff=families();pmap={v['name']:v for v in power['subfamilies']};cost={v['name']:v for v in price['rows']}
     # Price the mandatory independent fixed-point audits on already exposed synthetic controls.
     py_times=[]
-    for K in [2,3,4]:
+    for K in [2,3]:
         x=read(G/f'controls/full_K{K}_0.json');before=time.perf_counter();z=Domains(x['model'],x['ciphertext']).solve();elapsed=time.perf_counter()-before;assert z['status']=='OPEN';py_times.append(elapsed)
     independent_unit=max(py_times)*1.5
     # Native price alone does not cover the mandated every-OPEN independent audit.

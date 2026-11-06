@@ -40,6 +40,12 @@ def independent_certificate(M,packet,row):
         for t,g in enumerate(body):dom[g]&=B[t]
     h=hall(dom)
     if h:return dict(kind='unary_Hall',certificate=h)
+    if M['arm']=='P' and len(M['edges'])>1:
+        smaller=copy.deepcopy(M);smaller['edges']=smaller['edges'][:1];smaller['K']=2;smaller['arm']='U';B2=unary(smaller,max(map(len,packet)));d2=[ALL]*n
+        for body in packet:
+            for t,g in enumerate(body):d2[g]&=B2[t]
+        h2=hall(d2)
+        if h2:return dict(kind='parity_specialization_unary_Hall',model=smaller,certificate=h2,relation='Public parity uses only actions0and1; the unrestricted smaller model contains every physical P witness.')
     d=Domains(M,packet);z=d.solve();assert z['status']=='DEAD';return dict(kind='full_fixedpoint',independent=z,implementation=pin(ROOT/'scripts/kt1110_independent.py'))
 def main():
     clock('stage3_before');freeze=read(R/'FREEZE1110.json');pushed(R/'FREEZE1110.json')
@@ -95,12 +101,17 @@ def main():
         for i,row in extra:
             spec=byid[row['id']];cert=independent_certificate(spec['model'],nulls[i],row);checks.append(dict(packet=f'null{i}',id=row['id'],subfamily=spec['subfamily'],arm=spec['model']['arm'],certificate=cert))
     write(G/'sweep/certificate_checks.json',checks)
+    explicit_b=[]
+    for row in rows:
+        if row['tier'] not in [3,4]:continue
+        spec=byid[row['id']];cert=independent_certificate(spec['model'],packet,row);explicit_b.append(dict(id=row['id'],subfamily=spec['subfamily'],arm=spec['model']['arm'],certificate=cert))
+    write(G/'sweep/explicit_tierB_certificates.json',explicit_b)
     # All pair proofs are directly minimal. Record new types against both old atlases.
     prior=set()
     old=read(ROOT/'results/deckdomain_1104_20261106/EYE_DOMAIN1104.json')
     for r in old['rows']:
         fs=r['core']['facts'];prior.add(tuple(sorted((v['body_index'],v['position'],v['glyph']) for v in fs)))
-    path=Path('/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/df1107/core_atlas.json');oldatlas=read(path)
+    path=Path('/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/df1107/core_atlas.json');assert sha(path)==read(ROOT/'results/deckfamily_1107_20261106/CORE_ATLAS1107.json')['artifact']['sha256'];oldatlas=read(path)
     for r in oldatlas['U']:prior.add(tuple(sorted((v['body_index'],v['position'],r['glyph']) for v in r['facts'])))
     atlas={};counts=collections.defaultdict(collections.Counter)
     for row in rows:
@@ -110,7 +121,8 @@ def main():
         if key in prior:continue
         if key not in atlas:atlas[key]=dict(facts=[list(v) for v in key],count=0,first_member=spec,certificate=independent_certificate(spec['model'],packet,row))
         atlas[key]['count']+=1
-    write(R/'CORE_ATLAS1110.json',dict(new_deletion_minimal_pair_types=len(atlas),cores=list(atlas.values()),prior_pair_types=len(prior),scope='All new first-killing pair types in this frozen selected sweep. Everypair is physically deletion-minimal, with explicit single-fact pure-C witnesses. Intersection/Hall audit proofs are separately recorded; no exhaustive physical minimal-core claim for them.'))
-    write(R/'SWEEP1110.json',dict(status='COMPLETE',selected_arm_calls=len(rows),by_subfamily={k:{str(t):v for t,v in counts.items()} for k,counts in counts.items()},tier_counts={str(t):sum(r['tier']==t for r in rows) for t in range(5)},DEAD=len(deaths),OPEN=len(opens),UNKNOWN=0,powered_OPEN=sum(v['powered'] for v in open_checks),native_timing=timing,null_timings=nt,null_calls=sum(len(rr) for rr in null_rows.values()),null_tier_counts={str(i):{str(t):sum(r['tier']==t for r in rr) for t in range(5)} for i,rr in null_rows.items()},null_only_OPEN_details=pin(G/'sweep/null_only_OPEN_checks.json'),OPEN_details=pin(G/'sweep/OPEN_checks.json'),independent_certificates=len(checks),certificate_checks=pin(G/'sweep/certificate_checks.json'),every_OPEN_independently_verified=True,new_minimal_pair_cores=len(atlas),raw_reads=1,source_text_output=False,interpretation='DEADisexactimpossibilityfortheselectedmodel. OPENisanecessaryrelaxation,notaphysicalkey. Eyesbehavelikethenullswhenbothdie;survivaldifferencesarenotplaintextorsignificance.'))
+    write(G/'sweep/core_atlas.json',list(atlas.values()))
+    write(R/'CORE_ATLAS1110.json',dict(new_deletion_minimal_pair_types=len(atlas),cores=list(atlas.values())[:20],complete_atlas=pin(G/'sweep/core_atlas.json'),prior_pair_types=len(prior),scope='All new first-killing pair types are retained in the pinned ignored atlas; this compact receipt shows at most20. Everypair is physically deletion-minimal, with explicit single-fact pure-C witnesses. Intersection/Hall audit proofs are separately recorded; no exhaustive physical minimal-core claim for them.'))
+    write(R/'SWEEP1110.json',dict(status='COMPLETE',selected_arm_calls=len(rows),by_subfamily={k:{str(t):v for t,v in counts.items()} for k,counts in counts.items()},tier_counts={str(t):sum(r['tier']==t for r in rows) for t in range(5)},DEAD=len(deaths),OPEN=len(opens),UNKNOWN=0,powered_OPEN=sum(v['powered'] for v in open_checks),native_timing=timing,null_timings=nt,null_calls=sum(len(rr) for rr in null_rows.values()),null_tier_counts={str(i):{str(t):sum(r['tier']==t for r in rr) for t in range(5)} for i,rr in null_rows.items()},null_only_OPEN_details=pin(G/'sweep/null_only_OPEN_checks.json'),OPEN_details=pin(G/'sweep/OPEN_checks.json'),independent_certificates=len(checks),certificate_checks=pin(G/'sweep/certificate_checks.json'),all_tierB_independent_certificates=pin(G/'sweep/explicit_tierB_certificates.json'),tierB_proof_count=len(explicit_b),every_OPEN_independently_verified=True,new_minimal_pair_cores=len(atlas),raw_reads=1,source_text_output=False,interpretation='DEADisexactimpossibilityfortheselectedmodel. OPENisanecessaryrelaxation,notaphysicalkey. Eyesbehavelikethenullswhenbothdie;survivaldifferencesarenotplaintextorsignificance.'))
     clock('stage3_complete',DEAD=len(deaths),OPEN=len(opens),powered_OPEN=sum(v['powered'] for v in open_checks),certificates=len(checks),new_cores=len(atlas));checkpoint('stage3 frozen Eye legality sweep null controls independent certificates and core atlas')
 if __name__=='__main__':main()
