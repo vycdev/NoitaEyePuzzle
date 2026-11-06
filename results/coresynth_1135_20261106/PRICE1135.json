@@ -1,0 +1,173 @@
+{
+  "Eye_reads": 0,
+  "certificates": [
+    {
+      "case": 0,
+      "certificate": {
+        "bytes": 4240,
+        "path": "generated/cy1135/price_core_0.json",
+        "sha256": "55784e5c40eb8a77e88b320ed83b4e68d1c3cbbdc70c457d4175f01a4926d8f8"
+      },
+      "id": "DECK_0009",
+      "seconds": 0.4699109580251388
+    },
+    {
+      "case": 1,
+      "certificate": {
+        "bytes": 3920,
+        "path": "generated/cy1135/price_core_1.json",
+        "sha256": "24ae3fadb9f15495fcdaa2c99454df304ab6ab324b3a78639206879a9011a30a"
+      },
+      "id": "DECK_000d",
+      "seconds": 0.13472991704475135
+    }
+  ],
+  "compute_ceiling": 3600,
+  "conservative_seconds_per_design": 1.1556269160937518,
+  "formula": "2*(5*maxobservedcensusseconds+maxobservedfullcoreseconds)",
+  "records": [
+    {
+      "all_returned_keys_literal": true,
+      "call": {
+        "family": "DECK",
+        "keys": 1,
+        "mask": 9,
+        "output": {
+          "bytes": 14374,
+          "path": "generated/cy1135/outputs/price_plant_0.json",
+          "sha256": "1f4b8b868f8e90fc8dc3eefdd07f6aad5bd4211ed79b16ff54d01501cc3159d4"
+        },
+        "seconds": 0.021580500004347414,
+        "status": "COMPLETE",
+        "tested": 6806
+      },
+      "case": 0,
+      "id": "DECK_0009",
+      "input": {
+        "bytes": 10293,
+        "path": "generated/cy1135/inputs/price_plant_0.json",
+        "sha256": "af7639ec26f12ada0fd40ca3990dfa231bf345fb56f9bc52b5a5246eb63ba474"
+      },
+      "kind": "plant",
+      "true_key_retained": true
+    },
+    {
+      "all_returned_keys_literal": true,
+      "call": {
+        "family": "DECK",
+        "keys": 1,
+        "mask": 13,
+        "output": {
+          "bytes": 14369,
+          "path": "generated/cy1135/outputs/price_plant_1.json",
+          "sha256": "0e3b5338622bbf7003300b62b3d63c5aab2855f404f31f4e382702ba090fe7f1"
+        },
+        "seconds": 0.021411584049928933,
+        "status": "COMPLETE",
+        "tested": 6806
+      },
+      "case": 1,
+      "id": "DECK_000d",
+      "input": {
+        "bytes": 10278,
+        "path": "generated/cy1135/inputs/price_plant_1.json",
+        "sha256": "c96c53aa3f0805a9b067e948ca9c65b428a04d9ed943a1bf1abcda659bc55dfa"
+      },
+      "kind": "plant",
+      "true_key_retained": true
+    },
+    {
+      "call": {
+        "family": "DECK",
+        "keys": 0,
+        "mask": 9,
+        "output": {
+          "bytes": 98,
+          "path": "generated/cy1135/outputs/price_null_0.json",
+          "sha256": "422fe338291fc9b16a5b41b4734581956b2fd547d513d52241cf1744d57aa2b8"
+        },
+        "seconds": 0.01889812498120591,
+        "status": "COMPLETE",
+        "tested": 6806
+      },
+      "case": 0,
+      "id": "DECK_0009",
+      "input": {
+        "bytes": 10293,
+        "path": "generated/cy1135/inputs/price_null_0.json",
+        "sha256": "5b0c14b9870b1b93d8628d2748e6f4e05fbc9740424b1be9405236621e5555f9"
+      },
+      "kind": "null"
+    },
+    {
+      "call": {
+        "family": "DECK",
+        "keys": 0,
+        "mask": 13,
+        "output": {
+          "bytes": 98,
+          "path": "generated/cy1135/outputs/price_null_1.json",
+          "sha256": "e5df79d55f1170381499b3fa16c75dd900e2e5b5501b25270d4acfe2fe036c24"
+        },
+        "seconds": 0.01884320902172476,
+        "status": "COMPLETE",
+        "tested": 6806
+      },
+      "case": 1,
+      "id": "DECK_000d",
+      "input": {
+        "bytes": 10278,
+        "path": "generated/cy1135/inputs/price_null_1.json",
+        "sha256": "44d420adf3b9fd1c09fd810ad97ec12f55795f024ca64b67c970683bb24c64f3"
+      },
+      "kind": "null"
+    },
+    {
+      "call": {
+        "family": "DECK",
+        "keys": 0,
+        "mask": 9,
+        "output": {
+          "bytes": 99,
+          "path": "generated/cy1135/outputs/price_null_2.json",
+          "sha256": "3324fa2183a04fd70ec27fbd88d8d756e2f188b04696666ca5c99fdab83229ab"
+        },
+        "seconds": 0.019494750013109297,
+        "status": "COMPLETE",
+        "tested": 6806
+      },
+      "case": 2,
+      "id": "DECK_0009",
+      "input": {
+        "bytes": 10293,
+        "path": "generated/cy1135/inputs/price_null_2.json",
+        "sha256": "6d73f5fa926a466669524aa640f5d94ee432909a2e2382d48e8e7d746c9ad14a"
+      },
+      "kind": "null"
+    },
+    {
+      "call": {
+        "family": "DECK",
+        "keys": 0,
+        "mask": 13,
+        "output": {
+          "bytes": 99,
+          "path": "generated/cy1135/outputs/price_null_3.json",
+          "sha256": "b98cafee7ac10d01723cd8eece213c9b636fa0ae8260533f0fb5437844b70cd3"
+        },
+        "seconds": 0.01905629102839157,
+        "status": "COMPLETE",
+        "tested": 6806
+      },
+      "case": 3,
+      "id": "DECK_000d",
+      "input": {
+        "bytes": 10278,
+        "path": "generated/cy1135/inputs/price_null_3.json",
+        "sha256": "11df30a1e68c01318188cebe8616d88b4a245008b796b7f6bebc1bc953b42a1a"
+      },
+      "kind": "null"
+    }
+  ],
+  "status": "COMPLETE"
+}
