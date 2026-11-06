@@ -25,7 +25,7 @@ def clock(stage,**kw):
  print(canon(v),flush=True);assert s<12600;return s
 def checkpoint(message):
  paths=[str(p.relative_to(ROOT)) for p in (ROOT/'scripts').glob('lt1105_*')]+[str(R.relative_to(ROOT))]
- paths += [p for p in ['notes/LETTERTICK_20261106.md','notes/pending/step1105_IDEAS_ROWS.md'] if (ROOT/p).exists()]
+ paths += [p for p in ['generated/lt1105/.gitignore','notes/LETTERTICK_20261106.md','notes/pending/step1105_IDEAS_ROWS.md'] if (ROOT/p).exists()]
  subprocess.run(['git','add','--',*paths],check=True);subprocess.run([PY,'-B','scripts/check_artifact_budget.py'],check=True);subprocess.run(['git','diff','--cached','--check'],check=True)
  if subprocess.run(['git','diff','--cached','--quiet']).returncode:subprocess.run(['git','-c','pack.threads=1','commit','-m','Step1105: '+message],check=True)
  for _ in range(30):

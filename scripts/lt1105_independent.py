@@ -98,6 +98,8 @@ def scalar_fact_domain(m,coords):
    for t in range(max(req)+1):
     nxt=set()
     for q in states:
+     if t not in req:
+      nxt.update([q+1,q+2]);continue
      for a,v in enumerate(m['bank']):
       x=(v+q)%m['n'];x=p[x] if t>=m['switch'] else x
       if t not in req or x==site:nxt.add(q+1+int(a in m['R']))
@@ -105,3 +107,28 @@ def scalar_fact_domain(m,coords):
    if not states:okay=False;break
   if okay:result.append(site)
  return result
+
+def exact_fact_check(m,ct,facts,cap=10):
+ """Independent Z3 reconstruction from literal rank/clock equations only."""
+ import z3
+ start=time.monotonic();s=z3.Solver();s.set(timeout=max(1,int(cap*1000)),random_seed=1105);n=m['n'];by=collections.defaultdict(list)
+ for b,t in facts:by[b].append(t)
+ labels={ct[b][t] for b,t in facts};xx={y:z3.Int(f'physical_{y}') for y in labels}
+ for x in xx.values():s.add(x>=0,x<n)
+ def arr(vals):
+  a=z3.K(z3.IntSort(),z3.IntVal(0))
+  for i,v in enumerate(vals):a=z3.Store(a,i,int(v))
+  return a
+ bank=arr(m['bank'])
+ for b,ts in by.items():
+  h=max(ts)+1;q=[z3.Int(f'clock_{b}_{t}') for t in range(h+1)];s.add(q[0]==0);req=set(ts);perm=list(range(n));fixed={(x+m['switch'])%n for x in m['bank']};rr=sorted(set(range(n))-fixed,key=lambda v:((v*v+(b+1)*v)%n,v))
+  if b:
+   for j,v in enumerate(rr):perm[v]=rr[(j+7*b+1)%len(rr)]
+  chart=arr(perm)
+  for t in range(h):
+   a=z3.Int(f'rank_{b}_{t}');s.add(a>=0,a<m['A']);tick=z3.If(z3.Or([a==r for r in m['R']]),1,0);s.add(q[t+1]==q[t]+1+tick)
+   if t in req:
+    v=(z3.Select(bank,a)+q[t])%n
+    if t>=m['switch']:v=z3.Select(chart,v)
+    s.add(xx[ct[b][t]]==v)
+ st=s.check();return dict(status='DEAD' if st==z3.unsat else 'OPEN' if st==z3.sat else 'UNRESOLVED',solver=str(st),seconds=time.monotonic()-start,implementation='independent literal rank/clock/chart Z3; no production model or decoder import')

@@ -1,6 +1,6 @@
 """Exact fact-subproblem tick automata: one repeated glyph, free other emissions."""
 from lt1105_model import *
-@lru_cache(None)
+@lru_cache(1024)
 def tick_masks(n,bank,Rset,limit):
  out=[]
  for z in range(n):
@@ -22,7 +22,7 @@ def fact_domain(m,coords,witness=False):
  """Exact common-site domain for stated occurrences of ONE glyph."""
  by=collections.defaultdict(list)
  for b,t in coords:by[b].append(t)
- n=m['n'];maxt=max((t for b,t in coords),default=0);masks=tick_masks(n,tuple(m['bank']),tuple(m['R']),maxt+1);domain=[]
+ n=m['n'];maxt=max((t for b,t in coords),default=0);masks=tick_masks(n,tuple(m['bank']),tuple(m['R']),max(136,maxt+1));domain=[]
  for x in range(n):
   okay=True
   for b,times in by.items():

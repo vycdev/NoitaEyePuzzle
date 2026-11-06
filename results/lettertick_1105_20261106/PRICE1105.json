@@ -1,0 +1,158 @@
+{
+  "call_details": {
+    "bytes": 14828,
+    "path": "generated/lt1105/pilot_progress.json",
+    "sha256": "82cfedcdddd18faffd30cb3ceaaba11dc4a0316f6e963138987e8b25ba2db3f3"
+  },
+  "calls": 32,
+  "complete_class_unions": [
+    {
+      "case": 0,
+      "complete_union_classes": 0,
+      "kind": "plant",
+      "reason": "Price only; incomplete family unions never ranked.",
+      "selector_run": false,
+      "truth_in_complete_union": false,
+      "union": {
+        "bytes": 3,
+        "path": "generated/lt1105/outputs/pilot_0_plant_union.json",
+        "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+      },
+      "unresolved": 8
+    },
+    {
+      "case": 0,
+      "complete_union_classes": 0,
+      "kind": "null",
+      "reason": "Price only; incomplete family unions never ranked.",
+      "selector_run": false,
+      "truth_in_complete_union": null,
+      "union": {
+        "bytes": 3,
+        "path": "generated/lt1105/outputs/pilot_0_null_union.json",
+        "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+      },
+      "unresolved": 8
+    },
+    {
+      "case": 1,
+      "complete_union_classes": 0,
+      "kind": "plant",
+      "reason": "Price only; incomplete family unions never ranked.",
+      "selector_run": false,
+      "truth_in_complete_union": false,
+      "union": {
+        "bytes": 3,
+        "path": "generated/lt1105/outputs/pilot_1_plant_union.json",
+        "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+      },
+      "unresolved": 8
+    },
+    {
+      "case": 1,
+      "complete_union_classes": 0,
+      "kind": "null",
+      "reason": "Price only; incomplete family unions never ranked.",
+      "selector_run": false,
+      "truth_in_complete_union": null,
+      "union": {
+        "bytes": 3,
+        "path": "generated/lt1105/outputs/pilot_1_null_union.json",
+        "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+      },
+      "unresolved": 8
+    }
+  ],
+  "exposed_only": true,
+  "family_members": 341,
+  "gate_credit": 0,
+  "legality_pilot": [
+    {
+      "case": 0,
+      "kind": "plant",
+      "output": {
+        "bytes": 149,
+        "path": "generated/lt1105/outputs/legality_pilot_0_plant.json",
+        "sha256": "84f64512cf24c030b3ec21eacfca6a1407d8a6f1799289001b3d5abcd8f9c263"
+      },
+      "seconds": 15.402147708984558,
+      "status": "UNRESOLVED"
+    },
+    {
+      "case": 0,
+      "kind": "null",
+      "output": {
+        "bytes": 149,
+        "path": "generated/lt1105/outputs/legality_pilot_0_null.json",
+        "sha256": "7a141e350278ddc9d4d2aa57096beb63c02aaa8b7446ba04cb9c5d3fbafb0e3b"
+      },
+      "seconds": 15.396941416955087,
+      "status": "UNRESOLVED"
+    },
+    {
+      "case": 1,
+      "kind": "plant",
+      "output": {
+        "bytes": 149,
+        "path": "generated/lt1105/outputs/legality_pilot_1_plant.json",
+        "sha256": "da14821906751e9a15d304ffbcda78e96fe8eb6501333a9b795bf2ebc8d3c2a2"
+      },
+      "seconds": 15.359035833040252,
+      "status": "UNRESOLVED"
+    },
+    {
+      "case": 1,
+      "kind": "null",
+      "output": {
+        "bytes": 149,
+        "path": "generated/lt1105/outputs/legality_pilot_1_null.json",
+        "sha256": "05fb22c1093adf6fefd670620ff0f1b2faba63dff058e689ae4516c89c9fe92d"
+      },
+      "seconds": 15.353907332988456,
+      "status": "UNRESOLVED"
+    }
+  ],
+  "limit_seconds": 2700,
+  "max_seconds": 30.000977999996394,
+  "mean_seconds": 30.000653748786135,
+  "projected_stage5_seconds": 51271.11759918041,
+  "sample_members": 8,
+  "status": "PRICE_OVER",
+  "status_counts": {
+    "UNRESOLVED_TIME": 32
+  },
+  "true_members": [
+    {
+      "case": 0,
+      "classes": 0,
+      "kind": "plant",
+      "member": "LT_06_17_R0",
+      "nodes": 857785,
+      "output": {
+        "bytes": 174,
+        "path": "generated/lt1105/outputs/pilot_0_plant_LT_06_17_R0.json",
+        "sha256": "7cf5ff2675c9bbbfdd41a50e1f6f7dd96ed3a4c162dd02f63b968ddf712a0143"
+      },
+      "seconds": 30.000739375012927,
+      "status": "UNRESOLVED_TIME",
+      "true_member": true,
+      "truth_emitted": false
+    },
+    {
+      "case": 1,
+      "classes": 0,
+      "kind": "plant",
+      "member": "LT_07_16_R0",
+      "nodes": 786440,
+      "output": {
+        "bytes": 174,
+        "path": "generated/lt1105/outputs/pilot_1_plant_LT_07_16_R0.json",
+        "sha256": "c6af1c2521cf3594412689d1a9f733bfc927c2efb6a443f8562fa6051e9a843d"
+      },
+      "seconds": 30.000651541980915,
+      "status": "UNRESOLVED_TIME",
+      "true_member": true,
+      "truth_emitted": false
+    }
+  ]
+}
