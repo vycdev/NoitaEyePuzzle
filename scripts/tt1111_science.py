@@ -2,6 +2,7 @@
 from tt1111_check import *
 import ctypes, urllib.request, unicodedata
 import numpy as np
+target_lcp=fork
 defs(ROOT/'scripts/rt1065_screen.py',{'independent_detect','frozen_detect','closure','merged','getmaps','commutation'},globals())
 defs(ROOT/'scripts/m87_1091_source.py',{'structural','measures','facts','build_detectors'},globals())
 transport_facts=facts

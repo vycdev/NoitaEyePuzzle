@@ -1,0 +1,101 @@
+{
+  "W_price_permission": "Wscreen completes before plant generation; execute Wpilot only if current awake+1.25*(8*Wsample_count*observed_L_mean)<6600seconds. If no admittedWmembers the conditional pilot is empty, no powered Wclaim.",
+  "before_any_fresh_plant": true,
+  "checker": {
+    "bytes": 10151,
+    "path": "scripts/tt1111_check.py",
+    "sha256": "0341f394d73265897c4b340b7dfb4082424cd579c878ebbaa43946993cc44c81"
+  },
+  "null_kernel": {
+    "bytes": 3219,
+    "path": "scripts/m86_1084_nulls.py",
+    "sha256": "cd3fa5cb7ce350dd3a94ab058f8c28f8cc2afa3a0b9f2bcea17dbc5edd78aa58"
+  },
+  "order": "Member outer, eight blinded packet inputs inner; fixed catalogue order, no early union stopping",
+  "per_call_cap_seconds": 30,
+  "power_rule": "Four hidden true members uniformly sampled without replacement from the10percent sample. Every plant union must be OPEN_RELAXATION and every true member must survive. At least3/4strict null unions must be DEAD. UnionDEAD requires every sampled member DEAD; UNKNOWN never contributes a death or plant survival.",
+  "sample": {
+    "bytes": 18979,
+    "path": "generated/tt1111/power_samples.json",
+    "sha256": "56bd0f0c0057c15eedffb21fbd5d1e117c6a203df228562536b9db43f1fa1aba"
+  },
+  "sample_counts": {
+    "L": 35,
+    "W": 0
+  },
+  "sample_members": {
+    "L": [
+      "LT_05_19_R0",
+      "LT_08_17_R0",
+      "LT_11_22_R0",
+      "LT_02_20_R0",
+      "LT_05_26_R0",
+      "LT_17_18_R0",
+      "LT_04_19_R0",
+      "LT_07_09_R0",
+      "LT_04_20_R0",
+      "LT_04_05_R0",
+      "LT_16_19_R0",
+      "LT_16_25_R0",
+      "LT_07_12_R0",
+      "LT_13_16_R0",
+      "LT_00_18_R0",
+      "LT_12_25_R0",
+      "LT_01_21_R0",
+      "LT_11_21_R0",
+      "LT_02_03_R0",
+      "LT_10_14_R0",
+      "LT_05_10_R0",
+      "LT_03_15_R0",
+      "LT_11_16_R0",
+      "LT_05_18_R0",
+      "LT_22_25_R0",
+      "LT_20_22_R0",
+      "LT_01_26_R0",
+      "LT_10_19_R0",
+      "LT_04_23_R0",
+      "LT_08_19_R0",
+      "LT_04_24_R0",
+      "LT_07_11_R0",
+      "LT_01_13_R0",
+      "LT_15_18_R0",
+      "LT_14_26_R0"
+    ],
+    "W": []
+  },
+  "seeds": {
+    "members": 1111201999,
+    "nulls": [
+      1111210000,
+      1111210001,
+      1111210002,
+      1111210003,
+      1111210004,
+      1111210005,
+      1111210006,
+      1111210007
+    ],
+    "parents": [
+      1111200000,
+      1111200001,
+      1111200002,
+      1111200003,
+      1111200004,
+      1111200005,
+      1111200006,
+      1111200007
+    ]
+  },
+  "source": {
+    "bytes": 3818,
+    "path": "results/ticktier_1111_20261106/POWER_SOURCE1111.json",
+    "sha256": "d8e12b97a1b2560c889b221668a2a5bf5f2d69225262cdf5ddfe2d5655624f51"
+  },
+  "source_generator": {
+    "bytes": 5483,
+    "path": "scripts/tt1111_science.py",
+    "sha256": "7880098c0e1c83ee98b93a5b94238f39f5cbe8d03e62b03090d17c0eff5bd65d"
+  },
+  "source_law": "Inherited natural window joins and18shifted copies; bridges use pointwise unequal letters with exactly matched rank-class bits. First no-double source draw, max1000; no checker, language score, detector or null conditioning.",
+  "subset_price_rule": "For powered arms forecast5*N*1.25*mean_end_to_end_call_seconds; full sweep if<=2700s. Otherwise first floor(2700/(5*1.25*mean))members in frozen catalogue order; remainder untouched."
+}
