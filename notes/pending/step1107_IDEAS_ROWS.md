@@ -1,0 +1,7 @@
+|Tier|Idea / scope|Outcome|Evidence|Next|
+|---|---|---|---|---|
+|1|1107 independent red-team of 1104 deck-domain deaths|REDTEAM_AGREES: 6/6 Eye and 24/24 strict-null deaths; 12 fresh reduced complete naming censuses, 4 hidden-naming full plants survive, 4 proven faults die, 128 matching graphs pass.|notes/DECKFAMILY_20261106.md;results/deckfamily_1107_20261106/REDTEAM1107.json|Keep 1104 deaths; no recovery credit.|
+|1|1107 complete arithmetic-bank one-transposition deck family, common reset, 933 framing|279,046 translation representatives per arm; 558,092 calls. Each P/U: 237,870 tier-A deaths + 41,176 tier-B deaths; 0 OPEN, 0 POWERED. U excludes all fixed 27-bit maps; every death has an independent pair, intersection or Hall certificate.|results/deckfamily_1107_20261106/SWEEP1107.json;CORE_ATLAS1107.json;EXPLICIT_CERTIFICATES1107.json|Two-transposition synthetic legality qualification before a new frozen Eye sweep.|
+|1|1107 conditional owner recovery gate|Not triggered: no Eye-OPEN and POWERED P member. 0 fresh gate plants, 0 Eye/null decode trees; owner 98% plus certified equivalence unchanged; no readable text.|results/deckfamily_1107_20261106/GATE_DISPOSITION1107.json|No decode authorization for excluded members.|
+
+The independent rebuild confirms all six 1104 Eye deaths and all 24 matched null deaths. The full one-transposition arithmetic-bank family then dies in both arms, with no readable text and no member eligible for a recovery gate.
