@@ -1,0 +1,1016 @@
+{
+  "eye_authorized": false,
+  "null_readability_review_pending": false,
+  "nulls": [],
+  "passed": false,
+  "phase": "pilot",
+  "recipe": "BANK1",
+  "rows": [
+    {
+      "all_classes": null,
+      "anatomy": {
+        "conflicts": 1646,
+        "crib_lengths": [
+          24,
+          24,
+          24,
+          5,
+          9,
+          5,
+          20,
+          20,
+          20
+        ],
+        "last_cp_status": "OPTIMAL",
+        "nodes": 148983,
+        "source_variables": 918,
+        "swap_variables": 1818,
+        "tightened_domain_histograms": {
+          "initial": {
+            "1": 58,
+            "11": 1,
+            "13": 1,
+            "14": 5,
+            "15": 2,
+            "16": 2,
+            "17": 8,
+            "2": 2,
+            "6": 2,
+            "8": 1,
+            "9": 1
+          },
+          "letters": {
+            "1": 102,
+            "10": 23,
+            "11": 31,
+            "12": 35,
+            "13": 49,
+            "14": 42,
+            "15": 32,
+            "16": 43,
+            "17": 33,
+            "18": 37,
+            "19": 33,
+            "2": 17,
+            "20": 32,
+            "21": 42,
+            "22": 34,
+            "23": 42,
+            "24": 26,
+            "25": 26,
+            "26": 23,
+            "27": 65,
+            "3": 17,
+            "4": 16,
+            "5": 23,
+            "6": 18,
+            "7": 26,
+            "8": 20,
+            "9": 31
+          },
+          "swap": {
+            "1": 947,
+            "12": 1,
+            "15": 4,
+            "18": 4,
+            "19": 2,
+            "2": 534,
+            "20": 14,
+            "21": 33,
+            "22": 20,
+            "23": 4,
+            "24": 13,
+            "25": 17,
+            "28": 25,
+            "29": 4,
+            "3": 4,
+            "31": 5,
+            "32": 12,
+            "34": 11,
+            "35": 18,
+            "38": 7,
+            "39": 6,
+            "4": 11,
+            "40": 15,
+            "41": 7,
+            "43": 7,
+            "45": 4,
+            "47": 1,
+            "48": 25,
+            "49": 63,
+            "5": 2,
+            "50": 26,
+            "51": 4,
+            "52": 10,
+            "53": 2,
+            "54": 22,
+            "56": 44,
+            "57": 19,
+            "58": 1,
+            "59": 84,
+            "6": 2,
+            "60": 49,
+            "61": 6,
+            "62": 11,
+            "63": 60,
+            "65": 15,
+            "66": 9,
+            "67": 38,
+            "68": 43,
+            "69": 11,
+            "70": 8,
+            "71": 20,
+            "72": 4,
+            "73": 13,
+            "74": 105,
+            "75": 1,
+            "77": 55,
+            "78": 32,
+            "79": 1,
+            "80": 170,
+            "82": 6,
+            "83": 34,
+            "9": 2
+          }
+        },
+        "trie_nodes": 918
+      },
+      "book": 62259,
+      "call": {
+        "A": 27,
+        "cap_seconds": 300,
+        "class_cap": 65536,
+        "classes": 1,
+        "crib": {
+          "bytes": 4061,
+          "path": "generated/cd1089/inputs/crib_BANK1_pilot0_0_plant.json",
+          "sha256": "640c1ec5960acd9bb971ef73ddba8694f7a227244d9a86a89db7d957e7db7679"
+        },
+        "engine": "exact_swap_circuit",
+        "input": {
+          "bytes": 3610,
+          "path": "generated/cd1089/inputs/call_BANK1_pilot0_0_plant.txt",
+          "sha256": "3ce2a48bbd81f7b70519fd8c5a2c3ab681243427c712887c98ac6f528c8381cf"
+        },
+        "label": "BANK1_pilot0_0_plant",
+        "n": 83,
+        "nodes": 148983,
+        "output": {
+          "bytes": 17928,
+          "path": "generated/cd1089/outputs/call_BANK1_pilot0_0_plant.json",
+          "sha256": "375f5d9bbf1127682f896d75079aaf04249e25d8584a37de99d8be19f64d5846"
+        },
+        "recipe": "BANK1",
+        "seconds": 9.789864958002,
+        "source": {
+          "bytes": 5675,
+          "path": "scripts/cd1089_solver.py",
+          "sha256": "66976e457b60630df220d6b1ce79add9ebe180a3b9ec0bcd8e6c5bc01eece1e9"
+        },
+        "status": "SAT",
+        "supplied_naming": false
+      },
+      "classes_emitted": 1,
+      "correct": 995,
+      "equivalence_certified": true,
+      "exact": false,
+      "i": 0,
+      "planted_reencrypts": true,
+      "residuals": [
+        {
+          "body": 0,
+          "offset": 35,
+          "planted": 13,
+          "selected": 11
+        },
+        {
+          "body": 0,
+          "offset": 50,
+          "planted": 8,
+          "selected": 6
+        },
+        {
+          "body": 1,
+          "offset": 59,
+          "planted": 19,
+          "selected": 22
+        },
+        {
+          "body": 1,
+          "offset": 62,
+          "planted": 18,
+          "selected": 21
+        },
+        {
+          "body": 1,
+          "offset": 68,
+          "planted": 19,
+          "selected": 16
+        },
+        {
+          "body": 1,
+          "offset": 70,
+          "planted": 24,
+          "selected": 26
+        },
+        {
+          "body": 1,
+          "offset": 91,
+          "planted": 21,
+          "selected": 22
+        },
+        {
+          "body": 1,
+          "offset": 94,
+          "planted": 18,
+          "selected": 17
+        },
+        {
+          "body": 1,
+          "offset": 101,
+          "planted": 8,
+          "selected": 5
+        },
+        {
+          "body": 2,
+          "offset": 62,
+          "planted": 19,
+          "selected": 21
+        },
+        {
+          "body": 2,
+          "offset": 65,
+          "planted": 18,
+          "selected": 20
+        },
+        {
+          "body": 2,
+          "offset": 112,
+          "planted": 13,
+          "selected": 14
+        },
+        {
+          "body": 3,
+          "offset": 26,
+          "planted": 14,
+          "selected": 16
+        },
+        {
+          "body": 3,
+          "offset": 32,
+          "planted": 14,
+          "selected": 12
+        },
+        {
+          "body": 3,
+          "offset": 68,
+          "planted": 17,
+          "selected": 19
+        },
+        {
+          "body": 3,
+          "offset": 100,
+          "planted": 18,
+          "selected": 19
+        },
+        {
+          "body": 4,
+          "offset": 24,
+          "planted": 4,
+          "selected": 6
+        },
+        {
+          "body": 4,
+          "offset": 35,
+          "planted": 11,
+          "selected": 13
+        },
+        {
+          "body": 4,
+          "offset": 53,
+          "planted": 26,
+          "selected": 22
+        },
+        {
+          "body": 4,
+          "offset": 130,
+          "planted": 6,
+          "selected": 9
+        },
+        {
+          "body": 5,
+          "offset": 80,
+          "planted": 13,
+          "selected": 15
+        },
+        {
+          "body": 5,
+          "offset": 94,
+          "planted": 19,
+          "selected": 21
+        },
+        {
+          "body": 5,
+          "offset": 110,
+          "planted": 5,
+          "selected": 3
+        },
+        {
+          "body": 5,
+          "offset": 118,
+          "planted": 13,
+          "selected": 11
+        },
+        {
+          "body": 6,
+          "offset": 26,
+          "planted": 14,
+          "selected": 16
+        },
+        {
+          "body": 6,
+          "offset": 53,
+          "planted": 5,
+          "selected": 7
+        },
+        {
+          "body": 6,
+          "offset": 56,
+          "planted": 4,
+          "selected": 6
+        },
+        {
+          "body": 7,
+          "offset": 20,
+          "planted": 18,
+          "selected": 16
+        },
+        {
+          "body": 7,
+          "offset": 30,
+          "planted": 4,
+          "selected": 2
+        },
+        {
+          "body": 7,
+          "offset": 39,
+          "planted": 0,
+          "selected": 1
+        },
+        {
+          "body": 8,
+          "offset": 32,
+          "planted": 12,
+          "selected": 14
+        },
+        {
+          "body": 8,
+          "offset": 44,
+          "planted": 26,
+          "selected": 25
+        }
+      ],
+      "selected_reencrypts": true,
+      "status": "SAT",
+      "success": false,
+      "total": 1027
+    },
+    {
+      "all_classes": null,
+      "anatomy": {
+        "conflicts": 0,
+        "crib_lengths": [
+          24,
+          24,
+          24,
+          5,
+          9,
+          5,
+          20,
+          20,
+          20
+        ],
+        "last_cp_status": "OPTIMAL",
+        "nodes": 0,
+        "source_variables": 918,
+        "swap_variables": 1818,
+        "tightened_domain_histograms": {
+          "initial": {
+            "1": 83
+          },
+          "letters": {
+            "1": 164,
+            "10": 37,
+            "11": 44,
+            "12": 37,
+            "13": 35,
+            "14": 38,
+            "15": 35,
+            "16": 32,
+            "17": 32,
+            "18": 20,
+            "19": 26,
+            "2": 61,
+            "20": 32,
+            "21": 26,
+            "22": 18,
+            "23": 13,
+            "24": 12,
+            "25": 12,
+            "26": 17,
+            "27": 16,
+            "3": 37,
+            "4": 33,
+            "5": 29,
+            "6": 33,
+            "7": 22,
+            "8": 31,
+            "9": 26
+          },
+          "swap": {
+            "1": 2405,
+            "11": 2,
+            "12": 4,
+            "13": 11,
+            "14": 12,
+            "15": 20,
+            "16": 26,
+            "17": 6,
+            "18": 7,
+            "2": 77,
+            "30": 2,
+            "31": 1,
+            "36": 1,
+            "37": 4,
+            "39": 2,
+            "4": 1,
+            "42": 1,
+            "47": 35,
+            "49": 1,
+            "5": 1,
+            "50": 3,
+            "51": 1,
+            "53": 1,
+            "54": 1,
+            "55": 1,
+            "57": 1,
+            "6": 1,
+            "62": 1,
+            "63": 1,
+            "68": 2,
+            "69": 1,
+            "70": 1,
+            "71": 2,
+            "74": 1,
+            "75": 1,
+            "77": 6,
+            "79": 1,
+            "80": 9,
+            "82": 7,
+            "83": 64,
+            "9": 2
+          }
+        },
+        "trie_nodes": 918
+      },
+      "book": 62260,
+      "call": {
+        "A": 27,
+        "cap_seconds": 300,
+        "class_cap": 65536,
+        "classes": 1,
+        "crib": {
+          "bytes": 4096,
+          "path": "generated/cd1089/inputs/crib_BANK1_pilot0_1_plant.json",
+          "sha256": "53ec92ade4336d646b485c922c9bca0f1a54eba4491203cd3ce16908aa8fe4ce"
+        },
+        "engine": "exact_swap_circuit",
+        "input": {
+          "bytes": 3633,
+          "path": "generated/cd1089/inputs/call_BANK1_pilot0_1_plant.txt",
+          "sha256": "e52d4f7d6b1e86f1797c7284990f4ed75b65c0b896ff8dbbef595cc428f1133c"
+        },
+        "label": "BANK1_pilot0_1_plant",
+        "n": 83,
+        "nodes": 0,
+        "output": {
+          "bytes": 17489,
+          "path": "generated/cd1089/outputs/call_BANK1_pilot0_1_plant.json",
+          "sha256": "98b1353788d511f2e6f2090d12aa4307a663a39f6764d5533567e7892d8e3db1"
+        },
+        "recipe": "BANK1",
+        "seconds": 4.7179606659919955,
+        "source": {
+          "bytes": 5675,
+          "path": "scripts/cd1089_solver.py",
+          "sha256": "66976e457b60630df220d6b1ce79add9ebe180a3b9ec0bcd8e6c5bc01eece1e9"
+        },
+        "status": "SAT",
+        "supplied_naming": false
+      },
+      "classes_emitted": 1,
+      "correct": 1027,
+      "equivalence_certified": true,
+      "exact": true,
+      "i": 1,
+      "planted_reencrypts": true,
+      "residuals": [],
+      "selected_reencrypts": true,
+      "status": "SAT",
+      "success": true,
+      "total": 1027
+    },
+    {
+      "all_classes": null,
+      "anatomy": {
+        "conflicts": 1027,
+        "crib_lengths": [
+          24,
+          24,
+          24,
+          5,
+          9,
+          5,
+          20,
+          20,
+          20
+        ],
+        "last_cp_status": "OPTIMAL",
+        "nodes": 35703,
+        "source_variables": 918,
+        "swap_variables": 1818,
+        "tightened_domain_histograms": {
+          "initial": {
+            "1": 83
+          },
+          "letters": {
+            "1": 102,
+            "10": 15,
+            "11": 25,
+            "12": 29,
+            "13": 36,
+            "14": 41,
+            "15": 35,
+            "16": 28,
+            "17": 36,
+            "18": 36,
+            "19": 59,
+            "2": 31,
+            "20": 41,
+            "21": 35,
+            "22": 42,
+            "23": 27,
+            "24": 40,
+            "25": 29,
+            "26": 28,
+            "27": 68,
+            "3": 23,
+            "4": 17,
+            "5": 15,
+            "6": 21,
+            "7": 16,
+            "8": 14,
+            "9": 29
+          },
+          "swap": {
+            "1": 2423,
+            "11": 1,
+            "12": 9,
+            "14": 7,
+            "15": 7,
+            "16": 9,
+            "17": 4,
+            "18": 5,
+            "19": 1,
+            "2": 71,
+            "20": 4,
+            "21": 1,
+            "22": 4,
+            "23": 8,
+            "24": 13,
+            "25": 3,
+            "26": 9,
+            "27": 6,
+            "28": 1,
+            "3": 2,
+            "33": 1,
+            "35": 1,
+            "4": 4,
+            "40": 1,
+            "45": 1,
+            "49": 34,
+            "57": 1,
+            "58": 1,
+            "65": 2,
+            "70": 1,
+            "71": 1,
+            "72": 1,
+            "74": 1,
+            "75": 3,
+            "76": 2,
+            "77": 3,
+            "78": 2,
+            "79": 2,
+            "81": 11,
+            "82": 7,
+            "83": 53,
+            "9": 6
+          }
+        },
+        "trie_nodes": 918
+      },
+      "book": 62261,
+      "call": {
+        "A": 27,
+        "cap_seconds": 300,
+        "class_cap": 65536,
+        "classes": 1,
+        "crib": {
+          "bytes": 4076,
+          "path": "generated/cd1089/inputs/crib_BANK1_pilot0_2_plant.json",
+          "sha256": "108b059a2edfd6a4c4ff59c0d41d9ac606e9373f92dd948068f19f36f1f4dddf"
+        },
+        "engine": "exact_swap_circuit",
+        "input": {
+          "bytes": 3632,
+          "path": "generated/cd1089/inputs/call_BANK1_pilot0_2_plant.txt",
+          "sha256": "7c7265b0de5b419f33c069621d175b74be09c6e3cb20ab9687904a6e27e9fac3"
+        },
+        "label": "BANK1_pilot0_2_plant",
+        "n": 83,
+        "nodes": 35703,
+        "output": {
+          "bytes": 17429,
+          "path": "generated/cd1089/outputs/call_BANK1_pilot0_2_plant.json",
+          "sha256": "0cccb4bcc6e3a204623a9bbf6952faea1c3201f6a276819391d23da536d2381b"
+        },
+        "recipe": "BANK1",
+        "seconds": 8.163439708005171,
+        "source": {
+          "bytes": 5675,
+          "path": "scripts/cd1089_solver.py",
+          "sha256": "66976e457b60630df220d6b1ce79add9ebe180a3b9ec0bcd8e6c5bc01eece1e9"
+        },
+        "status": "SAT",
+        "supplied_naming": false
+      },
+      "classes_emitted": 1,
+      "correct": 1027,
+      "equivalence_certified": true,
+      "exact": true,
+      "i": 2,
+      "planted_reencrypts": true,
+      "residuals": [],
+      "selected_reencrypts": true,
+      "status": "SAT",
+      "success": true,
+      "total": 1027
+    },
+    {
+      "all_classes": null,
+      "anatomy": {
+        "conflicts": 2805,
+        "crib_lengths": [
+          24,
+          24,
+          24,
+          5,
+          9,
+          5,
+          20,
+          20,
+          20
+        ],
+        "last_cp_status": "OPTIMAL",
+        "nodes": 157588,
+        "source_variables": 918,
+        "swap_variables": 1818,
+        "tightened_domain_histograms": {
+          "initial": {
+            "1": 51,
+            "10": 2,
+            "13": 3,
+            "16": 4,
+            "17": 4,
+            "18": 3,
+            "19": 2,
+            "20": 5,
+            "21": 3,
+            "24": 1,
+            "26": 3,
+            "27": 1,
+            "5": 1
+          },
+          "letters": {
+            "1": 116,
+            "10": 29,
+            "11": 29,
+            "12": 34,
+            "13": 41,
+            "14": 37,
+            "15": 35,
+            "16": 37,
+            "17": 46,
+            "18": 42,
+            "19": 46,
+            "2": 30,
+            "20": 38,
+            "21": 34,
+            "22": 20,
+            "23": 36,
+            "24": 28,
+            "25": 30,
+            "26": 27,
+            "27": 46,
+            "3": 23,
+            "4": 22,
+            "5": 14,
+            "6": 19,
+            "7": 24,
+            "8": 20,
+            "9": 15
+          },
+          "swap": {
+            "1": 640,
+            "10": 5,
+            "11": 2,
+            "14": 7,
+            "15": 1,
+            "16": 11,
+            "18": 4,
+            "19": 5,
+            "2": 625,
+            "20": 8,
+            "21": 11,
+            "22": 27,
+            "23": 3,
+            "24": 15,
+            "25": 4,
+            "26": 9,
+            "27": 6,
+            "28": 14,
+            "29": 12,
+            "3": 14,
+            "30": 3,
+            "31": 3,
+            "32": 3,
+            "33": 3,
+            "34": 22,
+            "35": 1,
+            "36": 3,
+            "37": 6,
+            "38": 11,
+            "39": 2,
+            "4": 3,
+            "40": 3,
+            "41": 4,
+            "42": 1,
+            "43": 2,
+            "44": 14,
+            "45": 37,
+            "46": 4,
+            "47": 37,
+            "48": 96,
+            "49": 1,
+            "50": 5,
+            "51": 10,
+            "52": 4,
+            "53": 5,
+            "54": 32,
+            "55": 19,
+            "56": 2,
+            "57": 78,
+            "58": 30,
+            "59": 30,
+            "6": 3,
+            "60": 41,
+            "61": 3,
+            "62": 9,
+            "63": 20,
+            "64": 15,
+            "65": 1,
+            "66": 53,
+            "67": 15,
+            "68": 31,
+            "69": 15,
+            "7": 4,
+            "70": 34,
+            "71": 148,
+            "72": 62,
+            "73": 47,
+            "74": 98,
+            "75": 46,
+            "76": 18,
+            "77": 29,
+            "78": 2,
+            "79": 59,
+            "80": 2,
+            "81": 10,
+            "82": 5,
+            "83": 59,
+            "9": 1
+          }
+        },
+        "trie_nodes": 918
+      },
+      "book": 62263,
+      "call": {
+        "A": 27,
+        "cap_seconds": 300,
+        "class_cap": 65536,
+        "classes": 1,
+        "crib": {
+          "bytes": 4085,
+          "path": "generated/cd1089/inputs/crib_BANK1_pilot0_3_plant.json",
+          "sha256": "2ec8263202f4b924246c5c1f7bc9feb33c6f094a3dd2b73f9e22636e3ebc7488"
+        },
+        "engine": "exact_swap_circuit",
+        "input": {
+          "bytes": 3610,
+          "path": "generated/cd1089/inputs/call_BANK1_pilot0_3_plant.txt",
+          "sha256": "9811e4f8fac046e9452597f507d9dee5eb39eacb9289d738c8706d04aae2fd6a"
+        },
+        "label": "BANK1_pilot0_3_plant",
+        "n": 83,
+        "nodes": 157588,
+        "output": {
+          "bytes": 18261,
+          "path": "generated/cd1089/outputs/call_BANK1_pilot0_3_plant.json",
+          "sha256": "3b40636e57ff9d65bd4ac0e504f197978e8d441d76a74c259606426dfbfcbb8a"
+        },
+        "recipe": "BANK1",
+        "seconds": 12.258842374983942,
+        "source": {
+          "bytes": 5675,
+          "path": "scripts/cd1089_solver.py",
+          "sha256": "66976e457b60630df220d6b1ce79add9ebe180a3b9ec0bcd8e6c5bc01eece1e9"
+        },
+        "status": "SAT",
+        "supplied_naming": false
+      },
+      "classes_emitted": 1,
+      "correct": 1004,
+      "equivalence_certified": true,
+      "exact": false,
+      "i": 3,
+      "planted_reencrypts": true,
+      "residuals": [
+        {
+          "body": 0,
+          "offset": 60,
+          "planted": 4,
+          "selected": 6
+        },
+        {
+          "body": 1,
+          "offset": 57,
+          "planted": 7,
+          "selected": 5
+        },
+        {
+          "body": 1,
+          "offset": 101,
+          "planted": 20,
+          "selected": 18
+        },
+        {
+          "body": 2,
+          "offset": 63,
+          "planted": 3,
+          "selected": 5
+        },
+        {
+          "body": 2,
+          "offset": 66,
+          "planted": 4,
+          "selected": 2
+        },
+        {
+          "body": 2,
+          "offset": 98,
+          "planted": 19,
+          "selected": 21
+        },
+        {
+          "body": 2,
+          "offset": 101,
+          "planted": 18,
+          "selected": 20
+        },
+        {
+          "body": 2,
+          "offset": 104,
+          "planted": 17,
+          "selected": 19
+        },
+        {
+          "body": 3,
+          "offset": 48,
+          "planted": 8,
+          "selected": 10
+        },
+        {
+          "body": 3,
+          "offset": 63,
+          "planted": 5,
+          "selected": 3
+        },
+        {
+          "body": 3,
+          "offset": 80,
+          "planted": 26,
+          "selected": 24
+        },
+        {
+          "body": 4,
+          "offset": 39,
+          "planted": 11,
+          "selected": 13
+        },
+        {
+          "body": 4,
+          "offset": 63,
+          "planted": 3,
+          "selected": 5
+        },
+        {
+          "body": 5,
+          "offset": 9,
+          "planted": 21,
+          "selected": 23
+        },
+        {
+          "body": 5,
+          "offset": 12,
+          "planted": 20,
+          "selected": 22
+        },
+        {
+          "body": 5,
+          "offset": 18,
+          "planted": 20,
+          "selected": 18
+        },
+        {
+          "body": 5,
+          "offset": 107,
+          "planted": 17,
+          "selected": 18
+        },
+        {
+          "body": 6,
+          "offset": 101,
+          "planted": 19,
+          "selected": 17
+        },
+        {
+          "body": 6,
+          "offset": 113,
+          "planted": 13,
+          "selected": 15
+        },
+        {
+          "body": 7,
+          "offset": 69,
+          "planted": 3,
+          "selected": 1
+        },
+        {
+          "body": 7,
+          "offset": 110,
+          "planted": 17,
+          "selected": 14
+        },
+        {
+          "body": 8,
+          "offset": 39,
+          "planted": 11,
+          "selected": 13
+        },
+        {
+          "body": 8,
+          "offset": 42,
+          "planted": 10,
+          "selected": 12
+        }
+      ],
+      "selected_reencrypts": true,
+      "status": "SAT",
+      "success": false,
+      "total": 1027
+    }
+  ],
+  "rung": 0,
+  "shape": [
+    24,
+    24,
+    24,
+    5,
+    9,
+    5,
+    20,
+    20,
+    20
+  ],
+  "successes": 2
+}

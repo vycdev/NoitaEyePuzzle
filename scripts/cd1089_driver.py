@@ -2,13 +2,19 @@
 from cd1089_common import *
 
 def waves(jobs):
- for start in range(0,len(jobs),2):
-  live=[]
-  for label,args in jobs[start:start+2]:
-   log=(G/f'{label}.log').open('w');p=subprocess.Popen([PY,*args],stdout=log,stderr=subprocess.STDOUT);live.append((label,p,log))
-  for label,p,log in live:
-   code=p.wait();log.close()
-   assert code==0,(label,code)
+ pending=iter(jobs);live={};failed=[]
+ def launch(job):
+  label,args=job;log=(G/f'{label}.log').open('w');child=subprocess.Popen([PY,*args],stdout=log,stderr=subprocess.STDOUT);live[child.pid]=(label,child,log)
+ for _ in range(min(2,len(jobs))):launch(next(pending))
+ while live:
+  # A blocking wait for our own children; no polling or other-process access.
+  pid,status=os.wait();assert pid in live
+  label,child,log=live.pop(pid);child.returncode=os.waitstatus_to_exitcode(status);log.close()
+  if child.returncode:failed.append((label,child.returncode))
+  if not failed and not(G/'STOP_REVIEW1089.json').exists():
+   job=next(pending,None)
+   if job is not None:launch(job)
+ assert not failed,failed
 
 def stage1():
  waves([(f'refutation_{n}',['scripts/cd1089_stage1.py','recipe',n])for n in ['TOPDECK','PORT7','PORT10','BANK1','BANK2','H27']])

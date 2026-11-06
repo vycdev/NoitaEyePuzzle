@@ -90,14 +90,27 @@ def compile_menu(shape,label):
  return dict(shape=shape,entries=len(rows),menu=pin(p),aliases=pin(ap),excluded=dict(excluded),order='B2sixgrams then kept B2template witnesses;980A27 then980A30;1001fallback transformations in pinned order;30new guesses. First occurrence wins after exact A27 positional projection.',normalization='Alphabet abcdefghijklmnopqrstuvwxyz SPACE. Source menu strings are already normalized; positional spaces preserved exactly. Only pinned1001global substitutions are applied, each separately. Out-of-alphabet projections rejected. No new case folding or whitespace changes.')
 
 def decoys(shape,count,books,label):
+ existing=G/f'menus/{label}_decoy.json'
+ if existing.exists():
+  saved=read(existing);assert len(saved)==count and all(list(map(len,r['crib']))==shape and valid(r['crib'])for r in saved);return pin(existing)
  rows=[];seen=set()
- for i in range(count):
-  seed=1089300000+100000*SHAPES.index(shape)+i;book=books[i%len(books)];corpus=(ROOT/book['normalized']['path']).read_text();(pt,prov),_=base_source(seed,corpus);crib=crib_of(pt,shape)
+ for attempt in range(max(10000,count*100)):
+  i=len(rows)
+  if i==count:break
+  seed=1089300000+100000*SHAPES.index(shape)+attempt;book=books[attempt%len(books)];corpus=(ROOT/book['normalized']['path']).read_text();(pt,prov),_=base_source(seed,corpus);crib=crib_of(pt,shape)
   assert valid(crib)
+  key=tuple(map(tuple,crib))
+  if key in seen:continue
+  seen.add(key)
   # Sampling is source-only, before any Eye access; no legality/outcome conditioning.
   rows.append(dict(i=i,seed=seed,book=book['book'],crib=crib,prefixes=[''.join(ABC[a]for a in r)for r in crib],source_windows=prov))
+ assert len(rows)==count,'Frozen source-only decoy uniqueness cap exhausted'
  p=G/f'menus/{label}_decoy.json';write(p,rows);return pin(p)
 
 def freeze_new_guesses():
  write(R/'NEW_OPENINGS1089.json',dict(before_any_Eye_access=True,entries=new_entries(),personas=list(PERSONAS),count=30,roles='Three reasoning perspectives of one executor, no subagents. Guesses of shared openings, not inferred Eye text.'))
-if __name__=='__main__':freeze_new_guesses()
+def prepare_decoys():
+ clock('decoy_preparation_before_synthetic_only');books=sources(5,'decoy');rows=[]
+ for i,m in enumerate(read(R/'MENU_PROJECTIONS1089.json')['rows']):rows.append(dict(rung=i,entries=m['entries'],menu=decoys(SHAPES[i],m['entries'],books,f'rung{i}')))
+ write(R/'DECOY_PREPARATION1089.json',dict(before_any_Eye_access=True,rows=rows,generator=pin(Path(__file__)),source=pin(R/'SOURCE_decoy1089.json')));clock('decoy_preparation_complete')
+if __name__=='__main__':prepare_decoys()if '--decoys'in sys.argv else freeze_new_guesses()

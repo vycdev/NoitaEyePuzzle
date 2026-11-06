@@ -1,5 +1,8 @@
 """Independent physical-card decoder; no circuit/model/solver import."""
 from cd1089_common import *
+if '--offline'in sys.argv:
+ def clock(stage,**kw):
+  print(canon(dict(stage=stage,offline_replay=True,**kw)),flush=True);return 0
 
 def parse_packet(path):
  vals=iter(map(int,Path(path).read_text().split()));n,A,K,unknown=[next(vals)for _ in range(4)];bank=[next(vals)for _ in range(A)];hm=[next(vals)for _ in range(A)];actions=[[next(vals)for _ in range(n)]for _ in range(K)];ct=[[next(vals)for _ in range(next(vals))]for _ in range(next(vals))];supplied=next(vals);positions=[next(vals)for _ in range(n)]if supplied else None
@@ -23,6 +26,16 @@ def physical(w,n,A,K,unknown,bank,hm,actions,ct,positions,crib):
  assert decoded==w['text']and reencrypted==ct
  return sum(map(len,ct))
 
+def qualify():
+ clock('independent_decoder_qualification_before');rows=[];characters=0;witnesses=0
+ for c in [json.loads(s)for s in(G/'calls.jsonl').read_text().splitlines()]:
+  if not c['label'].startswith(('control_','full_','tree_')):continue
+  vals=parse_packet(ROOT/c['input']['path']);meta=read(ROOT/c['crib']['path']);o=read(ROOT/c['output']['path'])
+  for w in o['witnesses']:characters+=physical(w,*vals,meta['crib']);witnesses+=1
+  rows.append(dict(label=c['label'],witnesses=len(o['witnesses'])))
+ write(R/'DECODER_QUALIFICATION1089.json',dict(status='PASS',calls=len(rows),witnesses=witnesses,characters=characters,rows=rows,source=pin(Path(__file__))))
+ clock('independent_decoder_qualification_complete',calls=len(rows),witnesses=witnesses)
+
 def main():
  clock('stage5_recount_before');calls=[json.loads(s)for s in(G/'calls.jsonl').read_text().splitlines()];rows=[];total=0;witnesses=0
  for c in calls:
@@ -36,6 +49,7 @@ def main():
  reduced=read(R/'CONTROLS1089.json')['reduced']
  for r in reduced:
   x=read(ROOT/r['artifact']['path']);o=read(ROOT/r['call']['output']['path']);assert o['status']=='COMPLETE'and {tuple(map(tuple,w['text']))for w in o['witnesses']}=={tuple(map(tuple,p))for p in x['expected']}
- write(R/'RECOUNT1089.json',dict(status='PASS',calls=len(rows),witnesses=witnesses,characters=total,reduced_complete_sets=len(reduced),rows=rows,method='Independent literal83card arrays, rank lookup and right-composition update from serialized public action tables. Every emitted text decoded literally, every crib checked, every full key reencrypts all bodies. EMPTY/cap counts recounted from sealed records; full-size EMPTY proofs are not independently re-solved.'))
+ detail=G/'RECOUNT_DETAILS1089.json';write(detail,rows)
+ write(R/'RECOUNT1089.json',dict(status='PASS',calls=len(rows),witnesses=witnesses,characters=total,reduced_complete_sets=len(reduced),details=pin(detail),method='Independent literal83card arrays, rank lookup and right-composition update from serialized public action tables. Every emitted text decoded literally, every crib checked, every full key reencrypts all bodies. EMPTY/cap counts recounted from sealed records; full-size EMPTY proofs are not independently re-solved.'))
  clock('stage5_recount_complete',calls=len(rows),witnesses=witnesses,characters=total)
-if __name__=='__main__':main()
+if __name__=='__main__':qualify()if '--qualify'in sys.argv else main()
