@@ -1,0 +1,81 @@
+{
+  "A": 27,
+  "Eye_null_seeds": [
+    1107300000,
+    1107300001,
+    1107300002,
+    1107300003
+  ],
+  "actions": "C and(0 k)composedC",
+  "armP": "source-rank parity",
+  "armU": "Either action independently at every step; relaxation of every fixed27bit map.",
+  "arm_member_calls": 558092,
+  "arms": [
+    "P",
+    "U"
+  ],
+  "bank": "(m*a+s)mod83",
+  "controls": {
+    "bytes": 30482,
+    "path": "results/deckfamily_1107_20261106/FAMILY_CONTROLS1107.json",
+    "sha256": "ac6c52b1b3b7e513a25d33f8e84af8105d09ebcb7a2b11325f8050f0a696220b"
+  },
+  "death_sample_seed": 1107301000,
+  "death_sample_size": 500,
+  "family_count": 279046,
+  "gate": "OnlyarmPEyeOPENandPOWERED: rankfewestopeningpairs,atmost2members; firstmemberexposedtrueleafcap60s,ownerfresh4casegatebeforeoneEye tree. UOPENalonecannottriggergate.",
+  "implementation": [
+    {
+      "bytes": 7638,
+      "path": "scripts/df1107_independent.py",
+      "sha256": "b9b92b1dfb4460615d85703d9cb00871f4069868eb27f0f74a5278cb97e67199"
+    },
+    {
+      "bytes": 6899,
+      "path": "scripts/df1107_native.cpp",
+      "sha256": "49ddf0be9f8ea8391e830640da2cf0973710e5bdbd7583d7b4e74311e273dd30"
+    },
+    {
+      "bytes": 75464,
+      "path": "generated/df1107/native",
+      "sha256": "cb520350a36e3c9dab5b0aeb0cefc2d24b057da37497135289ed9c10bc4f1054"
+    },
+    {
+      "bytes": 75408,
+      "path": "generated/df1107/native.dylib",
+      "sha256": "d6cfa73a9c01731f810d452755443e231eea3682cda335cb0b8af86fd52b71be"
+    }
+  ],
+  "independent_rechecks": "AllEyeOPENfullfixedpoints and500uniformlysampleddeaths,plus direct independent replayofeverytierAcertificate.",
+  "k_range": [
+    1,
+    41
+  ],
+  "m_range": [
+    1,
+    82
+  ],
+  "member_list": {
+    "bytes": 4228125,
+    "path": "generated/df1107/members.txt",
+    "sha256": "643c5411e1429ee597f772bf9fc8c77f1b9a378b0bdf296ae7a1bfa6558c5a10"
+  },
+  "n": 83,
+  "null_rule": "POWEREDiffatleast3of4strict1084nullsdie. Nullsdyingalikeislegalitysharedwithnull law,not evidence.",
+  "owner_rule": "3057ecfdfd2ef54a85611f1ff2595ef0d7c22d7540e40ec2be8d1c5d196d7984",
+  "price": {
+    "bytes": 2268,
+    "path": "results/deckfamily_1107_20261106/PRICE1107.json",
+    "sha256": "a5f70352125ff66141c132316dd93f0bcb14005523e840f3de064d7bc601ae5d"
+  },
+  "quotient": "Translations conjugate CtoC. Normalize unordered endpoints by p->0, then choose k in1..41using the alternative endpoint:q->0 maps(m,s,k)to(m,s-k,83-k). This is endpoint choice under translation, not a reflection quotient. No source relabelling quotient used.",
+  "s_range": [
+    0,
+    82
+  ],
+  "selected_members": 279046,
+  "selection_rule": "ALL279046geometrymembers",
+  "status": "FROZEN_BEFORE_FRESH_EYE_READ",
+  "tierA": "Forward exact unary origin reachability, disjoint sameglyph pairs or empty sameglyph intersection; observation orderbody-major. Equalopening nodes counted once by tierBtrie.",
+  "tierB": "Full origin/source/action/naming local fixed point with exact allmatchingedge support; EMPTY proves impossibility, OPEN is a necessary relaxation only."
+}
