@@ -14,4 +14,18 @@ def main():
  write(G/'freshness_1093_inventory.json',dict(files=initial['files']+supp['files'],ids=ids,hashes=hashes));write(R/'RESERVATIONS1093.json',res)
  write(R/'FRESHNESS_SUPPLEMENT1093.json',dict(before_any_new_plant=True,reason='Initial1091-derived namespace denylist unnecessarily omitted read-only1088/1089/1092descriptors. Remove only these write-prohibited namespace tokens; all long-job/privacy filters remain.',audit=res['supplement'],collisions_removed=collisions,final_inventory=pin(G/'freshness_1093_inventory.json'),reserved=chosen,used_ids=[],books=res['books']))
  clock('stage0_freshness_supplement_complete',observations=extra['observations'],missing=extra['missing_steps'],collisions_removed=collisions);checkpoint('complete neighboring-lane source freshness before fresh plants')
-if __name__=='__main__':main()
+def direct1092():
+ clock('stage0_direct1092_before')
+ p=Path('/Users/vycdev/code/NoitaEyePuzzle-lane3/results/bankfirst_1092_20261106/RESERVATIONS1092.json')
+ assert not any(v in str(p).lower() for v in DENY if v not in ['bf1092'])
+ raw=p.read_bytes();d=json.loads(raw);ids=set(d['reserved_ids'])|set(d['used_ids'])|{b['book'] for b in d['books']}
+ dest=G/'source_metadata/RESERVATIONS1092_snapshot.json';dest.parent.mkdir(parents=True,exist_ok=True);dest.write_bytes(raw)
+ inv=read(G/'freshness_1093_inventory.json');inv['ids']=sorted(set(inv['ids'])|ids);inv['files'].append(dict(lane=3,ref='working-tree exact safe reservation descriptor',path=str(p),sha256=hashlib.sha256(raw).hexdigest(),bytes=len(raw)));write(G/'freshness_1093_inventory.json',inv)
+ res=read(R/'RESERVATIONS1093.json');assert not res['used_ids'];assert not ids&set(res['reserved_ids'])
+ res['direct1092']=dict(source=pin(p),retained_snapshot=pin(dest),used_ids=d['used_ids'],books=d['books'],reserved_ids=d['reserved_ids'],disjoint=True,before_any_new_plant=True);write(R/'RESERVATIONS1093.json',res)
+ write(R/'DIRECT_RESERVATION1092_1093.json',res['direct1092'])
+ write(R/'EXECUTION_PINS1093.json',dict(before_any_new_plant=True,wrappers=[pin(ROOT/'scripts'/s) for s in ['ws1093_common.py','ws1093_select.py','ws1093_campaign.py','ws1093_eye.py']],A27_v3_equations=pin(ROOT/'scripts/ec1075_readability.py'),frozen_model_unchanged=True))
+ clock('stage0_direct1092_complete',explicit1092_ids=sorted(ids),collisions=0);checkpoint('pin live1092 reservation disjointness before fresh plants')
+if __name__=='__main__':
+ if len(sys.argv)>1:direct1092()
+ else:main()
