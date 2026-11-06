@@ -1,0 +1,81 @@
+{
+  "rows": [
+    {
+      "allzero_missing_sentinel_rejected": true,
+      "codec": "HUFF_2_ENGLISH",
+      "mutant": "Treating a leftover code prefix or unbounded padding as a complete source falsely accepts these rawpackets.",
+      "proved_faults": 2,
+      "unflushed_prefix_rejected": true
+    },
+    {
+      "allzero_missing_sentinel_rejected": true,
+      "codec": "HUFF_2_UNIFORM",
+      "mutant": "Treating a leftover code prefix or unbounded padding as a complete source falsely accepts these rawpackets.",
+      "proved_faults": 2,
+      "unflushed_prefix_rejected": true
+    },
+    {
+      "allzero_missing_sentinel_rejected": true,
+      "codec": "HUFF_5_ENGLISH",
+      "mutant": "Treating a leftover code prefix or unbounded padding as a complete source falsely accepts these rawpackets.",
+      "proved_faults": 2,
+      "unflushed_prefix_rejected": true
+    },
+    {
+      "allzero_missing_sentinel_rejected": true,
+      "codec": "HUFF_5_UNIFORM",
+      "mutant": "Treating a leftover code prefix or unbounded padding as a complete source falsely accepts these rawpackets.",
+      "proved_faults": 2,
+      "unflushed_prefix_rejected": true
+    },
+    {
+      "codec": "LZ78",
+      "exact_solver_status": "UNSAT",
+      "illegal_forward_reference_rejected": true,
+      "mutant": "Ignoring dictionary bounds or mandatory complete framing accepts this invalid token stream; complete unknown-shift solver rejects the stated packet.",
+      "mutant_packet": [
+        [
+          0
+        ],
+        [
+          1
+        ]
+      ],
+      "proved_faults": 2
+    },
+    {
+      "codec": "LZ77",
+      "exact_solver_status": "UNSAT",
+      "illegal_forward_reference_rejected": true,
+      "mutant": "Ignoring dictionary bounds or mandatory complete framing accepts this invalid token stream; complete unknown-shift solver rejects the stated packet.",
+      "mutant_packet": [
+        [
+          0
+        ],
+        [
+          1
+        ]
+      ],
+      "proved_faults": 2
+    },
+    {
+      "codec": "LZW",
+      "exact_solver_status": "UNSAT",
+      "illegal_forward_reference_rejected": true,
+      "mutant": "Ignoring dictionary bounds or mandatory complete framing accepts this invalid token stream; complete unknown-shift solver rejects the stated packet.",
+      "mutant_packet": [
+        [
+          0
+        ]
+      ],
+      "proved_faults": 2
+    },
+    {
+      "codec": "ARITH",
+      "length4096_rejected": true,
+      "missing_header_mutant_exact_solver": "UNSAT",
+      "proved_faults": 2
+    }
+  ],
+  "status": "PASS"
+}

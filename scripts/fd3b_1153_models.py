@@ -218,7 +218,8 @@ def draw_key(layer,seed):
  if layer=='SUB':return r.sample(range(83),83)
  return [r.randrange(83) for _ in range(int(layer[-1]) if layer.startswith('ADD') else 1)]
 
-def huff_dfa(name,A=27):
+@lru_cache(None)
+def huff_dfa(name,A=27,domain=83):
  s=spec(name);q=s['q'];w=6 if q==2 else 3;codes=tree(q,s['tree'],A);prefix=sorted({c[:j] for c in codes.values() for j in range(len(c))},key=lambda z:(len(z),z));idx={p:i for i,p in enumerate(prefix)};leaves=set(codes.values());root=idx[()]
  def digit_step(state,d):
   nxt=set()
@@ -235,7 +236,7 @@ def huff_dfa(name,A=27):
  states=[frozenset([root])];sid={states[0]:0};trans=[];accept=[];i=0
  while i<len(states):
   st=states[i];accept.append(any(v>=len(prefix) for v in st));row=[]
-  for x in range(83):
+  for x in range(domain):
    z=st
    if x>=q**w:z=frozenset()
    else:

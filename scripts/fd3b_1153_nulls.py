@@ -1,10 +1,12 @@
 """Strict parent-matched block-swap nulls; no Eye access on import."""
-from fd3b_1153_trifid import *
+from fd3b_1153_common import *
+flatten=lambda rows:[x for r in rows for x in r]
+digits=lambda g:[g//25,g//5%5,g%5]
 import ctypes
 import numpy as np
 
 def prepare():
- src=ROOT/'scripts/fd3b_1153_metrics125.cpp';src.write_text((ROOT/'scripts/m96_1141_metrics.cpp').read_text().replace('83','125'))
+ src=ROOT/'scripts/fd3b_1153_screen_metrics.cpp'
  subprocess.run(['clang++','-O2','-std=c++17','-dynamiclib',str(src),'-o',str(G/'metrics125.dylib')],check=True)
 
 def detect(ct):

@@ -21,7 +21,7 @@ def pin(p):
  p=Path(p);p=p if p.is_absolute() else ROOT/p
  return dict(path=str(p.relative_to(ROOT)) if p.is_relative_to(ROOT) else str(p),bytes=p.stat().st_size,sha256=sha(p))
 def clock(stage,**kw):
- now=dt.datetime.now(dt.timezone.utc);s=(now-START).total_seconds();row=dict(stage=stage,utc=now.isoformat(),awake_seconds=s,measurement='Conservative elapsed time on nonsleeping Mac',numerical_workers=1,threads=1,**kw)
+ now=dt.datetime.now(dt.timezone.utc);s=(now-START).total_seconds();row=dict(stage=stage,utc=now.isoformat(),awake_seconds=s,measurement='Conservative elapsed time on nonsleeping Mac',numerical_worker_limit=1,threads_per_worker=1,**kw)
  with (R/'CLOCK1153.jsonl').open('a') as f:f.write(json.dumps(row,sort_keys=True)+'\n')
  print(json.dumps(row),flush=True);assert s<10800,'HARD_TIME_LIMIT';return s
 def checkpoint(label):
