@@ -1,3 +1,30 @@
+<!-- BEGIN_DAILY_STEP1122 -->
+## Daily summary — November 6, 2026, step 1122
+
+We tested whether supplying guessed opening words makes the shared-deck puzzle search finish.
+The small checks passed, and the longest opening crib recovered 4 of four artificial messages while shorter openings left harder searches.
+The fresh gate passed, and the final record separates guessed text from recovered information.
+The real-message menu produced no readable text.
+Next, the agent should reuse the prepared search across many opening guesses and test the remaining menu on new artificial messages.
+<!-- END_DAILY_STEP1122 -->
+
+<!-- BEGIN_STEP1122 -->
+## Step1122 — Opening cribs for the forty shared-map deck members
+
+| Date / Tier1 / ID | Hypothesis, expected observation and test | Result and scope |
+|---|---|---|
+|2026-11-06 / Tier1 /1122-CONTROL|Fixing source letters constrains one map and naming while preserving agreeing keys.|PASS:12 exhaustive key sets;12 identical crib-off1119 node counts;4 supplied keys;4 independently impossible faults. [Report](CRIBSHARE_20261106.md).|
+|2026-11-06 / Tier1 /1122-R151|A frozen opening crib completes hidden-member search and rejects wrong guesses and strict nulls.|4/4 recovered;wrong EMPTY512/512;wrong caps0;calls672;time skips0;POWERED=True. CapsUNKNOWN.|
+|2026-11-06 / Tier1 /1122-R52|A frozen opening crib completes hidden-member search and rejects wrong guesses and strict nulls.|0/4 recovered;wrong EMPTY510/512;wrong caps2;calls672;time skips0;POWERED=False. CapsUNKNOWN.|
+|2026-11-06 / Tier1 /1122-R18|A frozen opening crib completes hidden-member search and rejects wrong guesses and strict nulls.|0/4 recovered;wrong EMPTY254/512;wrong caps258;calls672;time skips0;POWERED=False. CapsUNKNOWN.|
+|2026-11-06 / Tier1 /1122-PRICE|The ranked menu plus equal decoys and four strict parent nulls fits sixty minutes over forty members.|Selected rung 151; measured conservative price and remaining-menu draft in the report. Draft only, never submitted.|
+|2026-11-06 / Tier1 /1122-GATE|Fresh crib-conditioned98%plusprovenequivalence owner gate before one actual-input run.|PASS;successes4/4. Weaker crib-conditioned scope; no unknown-plaintext recovery claim.|
+|2026-11-06 / Tier1 /1122-EYE|One ranked real menu, equal decoys and4 strict parent nulls across40 members only after gate/freezepush.|NOTHING for a key-free finite menu, otherwise refer to the exact witness receipts: COMPLETE_FROZEN_MENU;real/decoy/null calls1000/1000/8000;readableEye0. Empty guesses do not exclude members.|
+|2026-11-06 / Tier1 /1122-REPLAY|Literal card replay, source/nullseed replay, exact counts and frozen-pin audit.|PASS:236 keys/71772 characters;12 case histories;no owner-rule change.|
+
+NEXT: Build a native batch runner that reuses packet circuits across cribs, then price the 5,495 untried long-crib entries on fresh synthetic controls.
+<!-- END_STEP1122 -->
+
 <!-- BEGIN_DAILY_STEP1119 -->
 ## Daily summary — November 6, 2026, step 1119
 

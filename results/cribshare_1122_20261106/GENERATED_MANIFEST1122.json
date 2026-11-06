@@ -1,0 +1,283 @@
+{
+  "bytes": 164110239,
+  "bytes_by_group": {
+    ".gitignore": 14,
+    "anatomy.json": 850547,
+    "books": 10192986,
+    "calls": 83470819,
+    "catalogue_2301.html": 19744,
+    "catalogue_2326.html": 19871,
+    "catalogue_2351.html": 19909,
+    "catalogue_2376.html": 19788,
+    "catalogue_2401.html": 19891,
+    "catalogue_2426.html": 19815,
+    "catalogue_2451.html": 19783,
+    "catalogue_2476.html": 19942,
+    "cribshare": 117864,
+    "evaluation": 111711,
+    "eye": 14795077,
+    "final_recounts.json": 526871,
+    "freshness_inventory.json": 2747920,
+    "gate": 304280,
+    "independent.dylib": 37136,
+    "language_resource_pins.json": 619,
+    "literal": 38888,
+    "literal_replay.txt": 426089,
+    "menus": 40187829,
+    "pilot": 3628810,
+    "pregate": 286435,
+    "seals": 6227601
+  },
+  "dependencies": {
+    "compiler": "Apple clang version 21.0.0 (clang-2100.3.34.2)",
+    "numpy": "2.5.4",
+    "platform": "macOSAppleSilicon",
+    "python": "3.12.15 (main, Sep 30 2026, 22:04:19) [Clang 21.1.8 ]",
+    "worker_threads": 1
+  },
+  "file_count": 24845,
+  "groups": {
+    ".gitignore": 1,
+    "anatomy.json": 1,
+    "books": 16,
+    "calls": 24736,
+    "catalogue_2301.html": 1,
+    "catalogue_2326.html": 1,
+    "catalogue_2351.html": 1,
+    "catalogue_2376.html": 1,
+    "catalogue_2401.html": 1,
+    "catalogue_2426.html": 1,
+    "catalogue_2451.html": 1,
+    "catalogue_2476.html": 1,
+    "cribshare": 1,
+    "evaluation": 20,
+    "eye": 8,
+    "final_recounts.json": 1,
+    "freshness_inventory.json": 1,
+    "gate": 12,
+    "independent.dylib": 1,
+    "language_resource_pins.json": 1,
+    "literal": 1,
+    "literal_replay.txt": 1,
+    "menus": 6,
+    "pilot": 26,
+    "pregate": 2,
+    "seals": 2
+  },
+  "index": {
+    "bytes": 3647923,
+    "path": "generated/cs1122/generated_manifest.jsonl",
+    "sha256": "0a3996d82195a33342005f95597110b024ae356fcd6e23e7eec7229503afa2f2"
+  },
+  "qualification": "The compact committed index pin binds SHA256and size for every owned bulk file. Full index is ignored to meet artifact budget. Verify replays preserved source/null seeds and every reported key without new books or another raw Eye import. Time-capped node counts depend on scheduling; do not rerun mutating stage drivers to audit the archive.",
+  "regeneration": [
+    "/Users/vycdev/eyeloop/venv/bin/python -B scripts/cs1122_verify.py",
+    "generated/cs1122/cribshare generated/cs1122/calls/control0.txt generated/cs1122/tmp/control0_replay.json 1 0"
+  ],
+  "scripts": [
+    {
+      "bytes": 21421,
+      "path": "scripts/cs1122_close.py",
+      "sha256": "41d4bd1d84b794513395aead9239fdbcdc000c5beb79f580b826e3e2bbbbe432"
+    },
+    {
+      "bytes": 3600,
+      "path": "scripts/cs1122_common.py",
+      "sha256": "3014113927e6ceabac54042254023628c128901dc76763fde9e25ebe04b0662b"
+    },
+    {
+      "bytes": 3763,
+      "path": "scripts/cs1122_complete.py",
+      "sha256": "28d6edb6ed4a237709681bc7597f05dcb3746cedd3afa42af96e6518b9135e2c"
+    },
+    {
+      "bytes": 4286,
+      "path": "scripts/cs1122_controls.py",
+      "sha256": "2961b5b145500bc5cc288d6f770d5c74668258480e37ea14377d487dff11dd8d"
+    },
+    {
+      "bytes": 10996,
+      "path": "scripts/cs1122_evaluate.py",
+      "sha256": "322fb419bab16aebcdcb6ce1fafa0a5fdf01fadc56df68299cd4a92b9601d32d"
+    },
+    {
+      "bytes": 9176,
+      "path": "scripts/cs1122_eye.py",
+      "sha256": "d90aa8b9282028c7af68e0504f78eac1f48581c1a0fa01e86c621b8a119247d9"
+    },
+    {
+      "bytes": 7838,
+      "path": "scripts/cs1122_gate.py",
+      "sha256": "1028aba14c2671ecaa322fb28abb9646d9c587395e4c071bb0bde2506dce4c8e"
+    },
+    {
+      "bytes": 2938,
+      "path": "scripts/cs1122_language.py",
+      "sha256": "6c08a7d586febf4e27e8921091b25e119d759a9a3cb34c8fd902474aa5f5c32e"
+    },
+    {
+      "bytes": 1885,
+      "path": "scripts/cs1122_literal.cpp",
+      "sha256": "b0601cbfe9d964739e853f4f278b104a2f8ac3449dfab48170498692a32871bc"
+    },
+    {
+      "bytes": 15231,
+      "path": "scripts/cs1122_native.cpp",
+      "sha256": "70366799293a216a654c6c1508690487fa4ae3e1a1387db7be23d11639e8382b"
+    },
+    {
+      "bytes": 9584,
+      "path": "scripts/cs1122_pilot.py",
+      "sha256": "1d45d85b49eaae80461221c642cc6ae1be68b7da0ffdc43c8760d30ecc6db46f"
+    },
+    {
+      "bytes": 2391,
+      "path": "scripts/cs1122_pregate.py",
+      "sha256": "b548a11a32f05d09f15136f7a5f55214136da9c11766b72d6ebfe0b8e0543904"
+    },
+    {
+      "bytes": 1206,
+      "path": "scripts/cs1122_seals.py",
+      "sha256": "318f6f9523e703e8b419caad08433aea7da807512bfd772a501486b8c33faa3b"
+    },
+    {
+      "bytes": 3155,
+      "path": "scripts/cs1122_select.py",
+      "sha256": "3bd07e0d8bd462c6b1278ddc2326f4cf4a67d85c89c98bb5f3ad37fd74d3ebac"
+    },
+    {
+      "bytes": 2518,
+      "path": "scripts/cs1122_solver.py",
+      "sha256": "4e623a255a960b31c436ac28a2610e51e526d5e031d1242a036da51408543616"
+    },
+    {
+      "bytes": 5896,
+      "path": "scripts/cs1122_sources.py",
+      "sha256": "83b22fa6b4706797a0094ea1745379bc1cfece2e1ecaf9b9ac0ce3c8861bd2c7"
+    },
+    {
+      "bytes": 8041,
+      "path": "scripts/cs1122_stage0.py",
+      "sha256": "a89457e48a458bb8c48cfecd32e42d58aaf1ce8dff9e788cdf8da5e5a1783f3f"
+    },
+    {
+      "bytes": 9172,
+      "path": "scripts/cs1122_verify.py",
+      "sha256": "a3001ee4b28168d07a8859bcc435ef7226d37e049ece97f0de25dc2a85b78259"
+    }
+  ],
+  "seeds": {
+    "Eye_null": [
+      1122300000,
+      1122300001,
+      1122300002,
+      1122300003
+    ],
+    "gate": [
+      1122400000,
+      1122400001,
+      1122400002,
+      1122400003
+    ],
+    "gate_null": [
+      1122450000,
+      1122450001,
+      1122450002,
+      1122450003
+    ],
+    "pilot": [
+      1122200000,
+      1122200001,
+      1122200002,
+      1122200003
+    ],
+    "pilot_null": [
+      1122250000,
+      1122250001,
+      1122250002,
+      1122250003
+    ]
+  },
+  "sources": [
+    {
+      "bytes": 705885,
+      "path": "generated/cs1122/books/A27_177.txt",
+      "sha256": "2a2fd4a3bbfbab7a6070e9cd1cd031abdb7ad5c2b932746c17c1f416097cd2af"
+    },
+    {
+      "bytes": 199822,
+      "path": "generated/cs1122/books/A27_211.txt",
+      "sha256": "81f49052087a4fc7f0ab798fe4a39f641347ff47a08f40763199a5e9313660fd"
+    },
+    {
+      "bytes": 525347,
+      "path": "generated/cs1122/books/A27_23186.txt",
+      "sha256": "5bbf289bfe750579fe19a98376a5a07db863432a0696b7e9f371b5e1178a9c7a"
+    },
+    {
+      "bytes": 241336,
+      "path": "generated/cs1122/books/A27_23224.txt",
+      "sha256": "3144cb7676aa3c8fe39d179d9fba5c4ac8757968281a1b798dda8fe7c94c8392"
+    },
+    {
+      "bytes": 483149,
+      "path": "generated/cs1122/books/A27_23487.txt",
+      "sha256": "14535881c0a382f63cb900e457a4a13721f80e34d077a9e378e7134fe4598796"
+    },
+    {
+      "bytes": 692252,
+      "path": "generated/cs1122/books/A27_23580.txt",
+      "sha256": "1e6ed5adbe4d7b6dc4951feac755efc722483b46dcc51c7c2ac97d730b90ef87"
+    },
+    {
+      "bytes": 1071027,
+      "path": "generated/cs1122/books/A27_268.txt",
+      "sha256": "ee1e6533d231b786b34e1a48c30af1890bdcc695c0fac73e00660a2c2c5efd2e"
+    },
+    {
+      "bytes": 879820,
+      "path": "generated/cs1122/books/A27_360.txt",
+      "sha256": "db55ce8dd97c33b03d6b2d0de0c5df93174ff9df7e23f724894f55899f2b2de7"
+    },
+    {
+      "bytes": 794211,
+      "path": "generated/cs1122/books/PG177.raw.txt",
+      "sha256": "bd38b7a6a7ecd9cb915cba5a625204549c67b6e65db389274816f674ca67360c"
+    },
+    {
+      "bytes": 234592,
+      "path": "generated/cs1122/books/PG211.raw.txt",
+      "sha256": "4cc241cc406c4f4ab3b17a1a5c9e331939469366dceb3c92bae3fa3956fc6f72"
+    },
+    {
+      "bytes": 646964,
+      "path": "generated/cs1122/books/PG23186.raw.txt",
+      "sha256": "514e3e0b84f6c3f74cc33f6b3bbf066a43f0e3ba215264e75ea874b08e8eba81"
+    },
+    {
+      "bytes": 292172,
+      "path": "generated/cs1122/books/PG23224.raw.txt",
+      "sha256": "5ade8e2afd00755bbaf85b806e5512ee9a70a9533c3d3026ae9575ea93f25364"
+    },
+    {
+      "bytes": 531573,
+      "path": "generated/cs1122/books/PG23487.raw.txt",
+      "sha256": "ee8d0d69babcf66bbbde616252d2e870bbe04448b47d233b23bc9fd2b7554337"
+    },
+    {
+      "bytes": 774069,
+      "path": "generated/cs1122/books/PG23580.raw.txt",
+      "sha256": "5c6c02798d1ec568482100c17f6ad91847bcecfbd8b9f5d4f40dcfd60c5894fa"
+    },
+    {
+      "bytes": 1170555,
+      "path": "generated/cs1122/books/PG268.raw.txt",
+      "sha256": "cb7bc07fcc690d8019dda93134e4a18cb74c1043985024dc430e5d5b52d77c45"
+    },
+    {
+      "bytes": 950212,
+      "path": "generated/cs1122/books/PG360.raw.txt",
+      "sha256": "2b29b0bc7411ac4044187e9fb2a27934efde21bd720ee1e8b2705e42c20e67b7"
+    }
+  ]
+}
