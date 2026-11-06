@@ -1,0 +1,78 @@
+"""Independent literal physical replay, seeds, fixed-recipe nulls and manifest."""
+from kc1106_common import *
+def physical(ct,m,w):
+    # Deliberately no circuit/model import: rebuild the two public permutations.
+    n=m['n'];K=m['K'];end=m['endpoint'];C=[(x+1)%n for x in range(n)]
+    edges=[None,(1,end)]
+    if K==3:edges.append(next((u,v) for u in range(1,n) for v in range(u+1,n) if not {u,v}&{1,end}))
+    actions=[]
+    for edge in edges:
+        tau=list(range(n))
+        if edge:tau[edge[0]],tau[edge[1]]=tau[edge[1]],tau[edge[0]]
+        actions.append([tau[C[x]] for x in range(n)])
+    assert actions==m['actions'];assert sorted(w['naming'])==list(range(n));assert len(w['h'])==m['A']
+    assert all(0<=c<K for c in w['h']);assert len(w['text'])==len(ct)
+    chars=0
+    for body,(plain,cipher) in enumerate(zip(w['text'],ct)):
+        assert len(plain)==len(cipher);deck=w['naming'][:]
+        for t,(a,g) in enumerate(zip(plain,cipher)):
+            assert 0<=a<m['A'] and deck[m['bank'][a]]==g,(body,t)
+            old=deck[:]
+            for x in range(n):deck[x]=old[actions[w['h'][a]][x]]
+            chars+=1
+    return chars
+def fixed_nulls():
+    from kc1106_solver import solve
+    from kc1106_model import recipe
+    from kc1106_sources import make_null,build_detectors
+    clock('stage1_supplement_fixed_recipe_nulls_before');build_detectors();rows=[]
+    old=read(ROOT/'results/paritydeck_1086_20261105/POWER_CP_INPUT_SEAL1086.json')['rows']
+    for i,name in enumerate(['TOPDECK','PORT7','PORT10','BANK1','BANK2']):
+        row=next(r for r in old if r['recipe']==name and r['case']==0)
+        x=read(G/f'controls/legacy_{name}0.json');m=recipe(name);h=[a%2 for a in range(27)]
+        seed=1086030000+100*(['TOPDECK','PORT7','PORT10','BANK1','BANK2','BANK6','MOD3','H27'].index(name))
+        child,cert=make_null(m,x['ciphertext'],seed,truth=None)
+        # Historical null draw used parent-text exclusion. Check its committed
+        # selected attempt directly, rather than assuming that conditioning inert.
+        oldcert=read(ROOT/row['certificate']['path'])
+        assert cert['attempt']==oldcert['attempt']
+        p=G/f'controls/fixed_legacy_null_{name}.json';write(p,dict(ciphertext=child));assert sha(p)==row['null']['sha256']
+        out,call=solve(m,child,f'fixed_legacy_null_{name}',cap=120,fixed_h=h)
+        assert out['status']=='UNSAT',(name,out['status'])
+        rows.append(dict(recipe=name,exact_historical_input=True,call=call,verdict_reproduced='UNSAT'))
+    write(R/'FIXED_RECIPE_NULLS1106.json',dict(status='PASS',rows=rows,scope='Five h-fixed specializations reproduce committed1086 strict-null EMPTY verdicts on byte-identical synthetic inputs. No historical cap is regraded.'))
+    clock('stage1_supplement_fixed_recipe_nulls_complete');checkpoint('verify h-fixed mutant reproduces committed fixed-recipe null verdicts')
+def main():
+    clock('stage6_verify_before');calls=[json.loads(s) for s in (G/'calls.jsonl').read_text().splitlines()];chars=witnesses=0;rows=[]
+    for c in calls:
+        ip=ROOT/c['input']['path'];op=ROOT/c['output']['path']
+        assert sha(ip)==c['input']['sha256'] and sha(op)==c['output']['sha256']
+        x=read(ip);o=read(op)
+        for w in o['witnesses']:chars+=physical(x['ciphertext'],x['model'],w);witnesses+=1
+        if 'certificate' in o:
+            cert=o['certificate'];b=cert['body'];t=cert['offset'];assert x['ciphertext'][b][t]==x['ciphertext'][b][t+1]
+            assert all(a!=U[b] for U in x['model']['actions'] for a in x['model']['bank'] for b in x['model']['bank'])
+        assert not (o['status']=='UNSAT' and o['last_cp_status'] not in ['INFEASIBLE','EXACT_ADJACENT_RANGE_CERTIFICATE'])
+        rows.append(dict(label=c['label'],status=o['status'],input_hash=True,output_hash=True,witnesses=len(o['witnesses'])))
+    from kc1106_sources import source_join,make_null,build_detectors
+    from kc1106_model import recipe,literal_encode
+    build_detectors();replays=[];nulls=0
+    for K in [2,3]:
+        seal=R/f'POWER_INPUT_SEAL_K{K}_1106.json'
+        if not seal.exists():continue
+        sr=read(seal)['rows']
+        for row in sr:
+            if row['kind']!='plant':continue
+            ans=read(ROOT/row['answer']['path']);seed=ans['seed'];rng=random.Random(seed);h=[rng.randrange(K) for _ in range(27)];sig=list(range(83));random.Random(seed+3000).shuffle(sig)
+            corpus=(G/f"books/A27_{ans['book']}.txt").read_text();m=recipe(row['recipe'],K);pt,prov,copies=source_join(m,seed,corpus,h)
+            assert h==ans['h'] and sig==ans['naming'] and pt==ans['plaintext'] and canon(prov)==canon(ans['provenance']) and copies==[tuple(z) for z in ans['copies']]
+            ct=literal_encode(m,pt,sig,h);assert ct==read(ROOT/row['input']['path'])['ciphertext']
+            for nr in [v for v in sr if v['recipe']==row['recipe'] and v['kind']=='null' and v['parent_case']==row['case']]:
+                child,cert=make_null(m,ct,nr['seed'],truth=None);assert child==read(ROOT/nr['input']['path'])['ciphertext'] and canon(cert)==canon(read(ROOT/nr['certificate']['path']));nulls+=1
+            replays.append(dict(recipe=row['recipe'],K=K,case=row['case'],seed=seed,exact=True))
+    write(R/'RECOUNT1106.json',dict(status='PASS',calls=len(calls),witnesses=witnesses,characters=chars,call_rows=rows,plant_seed_replays=replays,null_seed_replays=nulls,independent='Literal physical83card arrays reconstructed independently of sparse circuit. Every input/output seal checked. UNKNOWN retained. No Eye rerun.'))
+    clock('stage6_verify_complete',calls=len(calls),witnesses=witnesses,characters=chars,plants=len(replays),nulls=nulls)
+def manifest():
+    paths=[p for p in G.rglob('*') if p.is_file() and '/tmp/' not in str(p) and '/cache/' not in str(p)]
+    write(R/'GENERATED_MANIFEST1106.json',dict(files=[pin(p) for p in sorted(paths)],dependencies=dict(python=sys.version,numpy=__import__('numpy').__version__,ortools=__import__('ortools').__version__),regeneration=['/Users/vycdev/eyeloop/venv/bin/python -B scripts/kc1106_controls.py','/Users/vycdev/eyeloop/venv/bin/python -B scripts/kc1106_power.py','/Users/vycdev/eyeloop/venv/bin/python -B scripts/kc1106_verify.py fixed_nulls','/Users/vycdev/eyeloop/venv/bin/python -B scripts/kc1106_verify.py main'],note='Task-owned generated only. Reproduction must use a clean isolated checkout and retain frozen public book and seed descriptors; never overwrite historical artifacts. Logs/time/performance need not byte-reproduce. Scientific source/input artifacts do.'))
+if __name__=='__main__':globals()[sys.argv[1] if len(sys.argv)>1 else 'main']()
