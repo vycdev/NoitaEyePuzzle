@@ -1,0 +1,190 @@
+{
+  "admission_order": [
+    "COUNTGATE1141 unchanged",
+    "1100F existential witness",
+    "1054 unchanged two development packets",
+    "own exact first49 universal decision",
+    "projected full49mask witness"
+  ],
+  "code": [
+    {
+      "bytes": 10300,
+      "path": "scripts/pd1143_drive_models.py",
+      "sha256": "6d80e61ff3a17a61be1e7d534120ea6436b29447dd4aa9b34f21f967878bdb13"
+    },
+    {
+      "bytes": 5571,
+      "path": "scripts/pd1143_drive_source.py",
+      "sha256": "7067ebf769b620ee531415d88b21dbee7f0ba13672adf7c9aa7d40c4d63e251b"
+    },
+    {
+      "bytes": 10099,
+      "path": "scripts/pd1143_drive_admission.py",
+      "sha256": "a31d1ac9a84181de106671ec1be205dbc8bb0f1776081db668eb114e4acc3089"
+    },
+    {
+      "bytes": 4758,
+      "path": "scripts/pd1143_countgate.py",
+      "sha256": "63c6c94682b146f29e4279c3683202f296b1093b58dec7b648b1809bdc32bcc9"
+    }
+  ],
+  "designs": [
+    {
+      "bank_recipe": 16,
+      "id": "C_ADJ",
+      "index": 20,
+      "mode": 0,
+      "new_complete_rule": true,
+      "opening_prior": "Clock t for0..48, post49 finite text clock. No54/57/60or50/52/...copy origin in this encoder. Known source copy geometry remains in source constructor.",
+      "period": 49,
+      "phase_rule": "last earlier normalized glyph pair equality; lag2 equality; triple run; weighted adjacent-pair equalities",
+      "source": "C",
+      "transport": "Equal source suffixes give identical phase after1/2 source characters for P, then identical raw output and fixed chart transport. C/E noecho source makes every feedback trigger0 by induction, giving fixed post49 substitution transport at every copied position."
+    },
+    {
+      "bank_recipe": 17,
+      "id": "P_ADJ",
+      "index": 21,
+      "mode": 0,
+      "new_complete_rule": true,
+      "opening_prior": "Clock t for0..48, post49 finite text clock. No54/57/60or50/52/...copy origin in this encoder. Known source copy geometry remains in source constructor.",
+      "period": 49,
+      "phase_rule": "previous source rank; previous+2*second previous;3*previous+1; previous XOR second previous",
+      "source": "P",
+      "transport": "Equal source suffixes give identical phase after1/2 source characters for P, then identical raw output and fixed chart transport. C/E noecho source makes every feedback trigger0 by induction, giving fixed post49 substitution transport at every copied position."
+    },
+    {
+      "bank_recipe": 18,
+      "id": "E_ADJ",
+      "index": 22,
+      "mode": 0,
+      "new_complete_rule": true,
+      "opening_prior": "Clock t for0..48, post49 finite text clock. No54/57/60or50/52/...copy origin in this encoder. Known source copy geometry remains in source constructor.",
+      "period": 49,
+      "phase_rule": "cumulative sum of the four corresponding repeat triggers modulo49",
+      "source": "E",
+      "transport": "Equal source suffixes give identical phase after1/2 source characters for P, then identical raw output and fixed chart transport. C/E noecho source makes every feedback trigger0 by induction, giving fixed post49 substitution transport at every copied position."
+    },
+    {
+      "bank_recipe": 19,
+      "id": "C_ECHO",
+      "index": 23,
+      "mode": 1,
+      "new_complete_rule": true,
+      "opening_prior": "Clock t for0..48, post49 finite text clock. No54/57/60or50/52/...copy origin in this encoder. Known source copy geometry remains in source constructor.",
+      "period": 49,
+      "phase_rule": "last earlier normalized glyph pair equality; lag2 equality; triple run; weighted adjacent-pair equalities",
+      "source": "C",
+      "transport": "Equal source suffixes give identical phase after1/2 source characters for P, then identical raw output and fixed chart transport. C/E noecho source makes every feedback trigger0 by induction, giving fixed post49 substitution transport at every copied position."
+    },
+    {
+      "bank_recipe": 20,
+      "id": "P_ECHO",
+      "index": 24,
+      "mode": 1,
+      "new_complete_rule": true,
+      "opening_prior": "Clock t for0..48, post49 finite text clock. No54/57/60or50/52/...copy origin in this encoder. Known source copy geometry remains in source constructor.",
+      "period": 49,
+      "phase_rule": "previous source rank; previous+2*second previous;3*previous+1; previous XOR second previous",
+      "source": "P",
+      "transport": "Equal source suffixes give identical phase after1/2 source characters for P, then identical raw output and fixed chart transport. C/E noecho source makes every feedback trigger0 by induction, giving fixed post49 substitution transport at every copied position."
+    },
+    {
+      "bank_recipe": 21,
+      "id": "E_ECHO",
+      "index": 25,
+      "mode": 1,
+      "new_complete_rule": true,
+      "opening_prior": "Clock t for0..48, post49 finite text clock. No54/57/60or50/52/...copy origin in this encoder. Known source copy geometry remains in source constructor.",
+      "period": 49,
+      "phase_rule": "cumulative sum of the four corresponding repeat triggers modulo49",
+      "source": "E",
+      "transport": "Equal source suffixes give identical phase after1/2 source characters for P, then identical raw output and fixed chart transport. C/E noecho source makes every feedback trigger0 by induction, giving fixed post49 substitution transport at every copied position."
+    },
+    {
+      "bank_recipe": 22,
+      "id": "C_RUN",
+      "index": 26,
+      "mode": 2,
+      "new_complete_rule": true,
+      "opening_prior": "Clock t for0..48, post49 finite text clock. No54/57/60or50/52/...copy origin in this encoder. Known source copy geometry remains in source constructor.",
+      "period": 49,
+      "phase_rule": "last earlier normalized glyph pair equality; lag2 equality; triple run; weighted adjacent-pair equalities",
+      "source": "C",
+      "transport": "Equal source suffixes give identical phase after1/2 source characters for P, then identical raw output and fixed chart transport. C/E noecho source makes every feedback trigger0 by induction, giving fixed post49 substitution transport at every copied position."
+    },
+    {
+      "bank_recipe": 23,
+      "id": "P_RUN",
+      "index": 27,
+      "mode": 2,
+      "new_complete_rule": true,
+      "opening_prior": "Clock t for0..48, post49 finite text clock. No54/57/60or50/52/...copy origin in this encoder. Known source copy geometry remains in source constructor.",
+      "period": 49,
+      "phase_rule": "previous source rank; previous+2*second previous;3*previous+1; previous XOR second previous",
+      "source": "P",
+      "transport": "Equal source suffixes give identical phase after1/2 source characters for P, then identical raw output and fixed chart transport. C/E noecho source makes every feedback trigger0 by induction, giving fixed post49 substitution transport at every copied position."
+    },
+    {
+      "bank_recipe": 24,
+      "id": "E_RUN",
+      "index": 28,
+      "mode": 2,
+      "new_complete_rule": true,
+      "opening_prior": "Clock t for0..48, post49 finite text clock. No54/57/60or50/52/...copy origin in this encoder. Known source copy geometry remains in source constructor.",
+      "period": 49,
+      "phase_rule": "cumulative sum of the four corresponding repeat triggers modulo49",
+      "source": "E",
+      "transport": "Equal source suffixes give identical phase after1/2 source characters for P, then identical raw output and fixed chart transport. C/E noecho source makes every feedback trigger0 by induction, giving fixed post49 substitution transport at every copied position."
+    },
+    {
+      "bank_recipe": 25,
+      "id": "C_PAIR",
+      "index": 29,
+      "mode": 3,
+      "new_complete_rule": true,
+      "opening_prior": "Clock t for0..48, post49 finite text clock. No54/57/60or50/52/...copy origin in this encoder. Known source copy geometry remains in source constructor.",
+      "period": 49,
+      "phase_rule": "last earlier normalized glyph pair equality; lag2 equality; triple run; weighted adjacent-pair equalities",
+      "source": "C",
+      "transport": "Equal source suffixes give identical phase after1/2 source characters for P, then identical raw output and fixed chart transport. C/E noecho source makes every feedback trigger0 by induction, giving fixed post49 substitution transport at every copied position."
+    },
+    {
+      "bank_recipe": 26,
+      "id": "P_PAIR",
+      "index": 30,
+      "mode": 3,
+      "new_complete_rule": true,
+      "opening_prior": "Clock t for0..48, post49 finite text clock. No54/57/60or50/52/...copy origin in this encoder. Known source copy geometry remains in source constructor.",
+      "period": 49,
+      "phase_rule": "previous source rank; previous+2*second previous;3*previous+1; previous XOR second previous",
+      "source": "P",
+      "transport": "Equal source suffixes give identical phase after1/2 source characters for P, then identical raw output and fixed chart transport. C/E noecho source makes every feedback trigger0 by induction, giving fixed post49 substitution transport at every copied position."
+    },
+    {
+      "bank_recipe": 27,
+      "id": "E_PAIR",
+      "index": 31,
+      "mode": 3,
+      "new_complete_rule": true,
+      "opening_prior": "Clock t for0..48, post49 finite text clock. No54/57/60or50/52/...copy origin in this encoder. Known source copy geometry remains in source constructor.",
+      "period": 49,
+      "phase_rule": "cumulative sum of the four corresponding repeat triggers modulo49",
+      "source": "E",
+      "transport": "Equal source suffixes give identical phase after1/2 source characters for P, then identical raw output and fixed chart transport. C/E noecho source makes every feedback trigger0 by induction, giving fixed post49 substitution transport at every copied position."
+    }
+  ],
+  "development_seeds": "1143240000+100*index+case0/1; knownTRAIN11/84, not owner gate books",
+  "owner_gate": "Every FULL_POWERED gets4new cases1143400000..3 plus1143450000..3; inputs sealed before solve; outputs sealed before separate grading. >=3/4 at98% plus literal equivalence, exact re-encryption; no readable matchednull.",
+  "paid_keys": "Exactly49independentF83dials, all reached in the opening49. Namingfixed. Every output alphabet has exactly27images.",
+  "phase_sources": [
+    "earlier normalized ciphertext",
+    "earlier plaintext autokey",
+    "repeat-event cumulative clock"
+  ],
+  "pilot": "2 fully unknown plants1143100000+100*index+case;4strictnulls1143150000+100*index+case;10seconds/call, CP-SAT one thread. Nulls must actually differ within testedH.",
+  "random_horizon_budget": "64 paired seeded strings/design, at most30wall seconds/string for P,10seconds per CP call; exact death only if bracket closes; unknown is disclosed and never UNSAT.",
+  "ranking": "First8 admitted in the frozen interleaved C,P,E catalogue order; no refill after power results.",
+  "source": "pd1143_drive_source.py: one book/key draw, seeded permutation of verbatim windows. Preserve known openings/copy source equality. P clocks active; C/E require no source lag1/2 repeats after49 and thus freeze. Accept only source inequalities and no emitted adjacent doubles, never flatness/recovery/domain scores.",
+  "status": "FROZEN_BEFORE_DEVELOPMENT"
+}
