@@ -1,0 +1,76 @@
+{
+  "blinding": "Procedural single-executor sealing, not OS secrecy or independent-human validation.",
+  "rows": [
+    {
+      "after": "PILOT_INPUT_SEAL1144.json",
+      "after_commit": "a6e0cf8949647f101ce416af5ec9d5ec36a99a44",
+      "before": "POWER_PROTOCOL1144.json",
+      "before_commit": "83a3b9e1e67d79c1603b8c51171d970934627e5a",
+      "strict_ancestor": true
+    },
+    {
+      "after": "PILOT_OUTPUT_SEAL1144.json",
+      "after_commit": "e54c14f64dcc7e49799cafde7cf64a03d7937cc2",
+      "before": "PILOT_INPUT_SEAL1144.json",
+      "before_commit": "a6e0cf8949647f101ce416af5ec9d5ec36a99a44",
+      "strict_ancestor": true
+    },
+    {
+      "after": "POWER1144.json",
+      "after_commit": "e92bedc1f1bdd771e65ec61fcab841b4c1e83ba7",
+      "before": "PILOT_OUTPUT_SEAL1144.json",
+      "before_commit": "e54c14f64dcc7e49799cafde7cf64a03d7937cc2",
+      "strict_ancestor": true
+    },
+    {
+      "after": "GATE_INPUT_SEAL1144.json",
+      "after_commit": "6b820f423cb0230100fb1ecafe12ba86dfa80045",
+      "before": "POWER1144.json",
+      "before_commit": "e92bedc1f1bdd771e65ec61fcab841b4c1e83ba7",
+      "strict_ancestor": true
+    },
+    {
+      "after": "GATE_OUTPUT_SEAL1144.json",
+      "after_commit": "964c97cd036a91d9b66da545a02f7dadbb0c3b2f",
+      "before": "GATE_INPUT_SEAL1144.json",
+      "before_commit": "6b820f423cb0230100fb1ecafe12ba86dfa80045",
+      "strict_ancestor": true
+    },
+    {
+      "after": "OWNER_GATE1144.json",
+      "after_commit": "a4ac35e57759e5a3c038c871be273bcb080baef8",
+      "before": "GATE_OUTPUT_SEAL1144.json",
+      "before_commit": "964c97cd036a91d9b66da545a02f7dadbb0c3b2f",
+      "strict_ancestor": true
+    },
+    {
+      "after": "FREEZE1144.json",
+      "after_commit": "ef3788bf16aa01e7788b98639918da79cea6a3f8",
+      "before": "OWNER_GATE1144.json",
+      "before_commit": "a4ac35e57759e5a3c038c871be273bcb080baef8",
+      "strict_ancestor": true
+    },
+    {
+      "after": "EYE_IMPORT_STARTED1144.json",
+      "after_commit": "c4a993a992424fcf0999fd57349299ed08b53dc3",
+      "before": "FREEZE1144.json",
+      "before_commit": "ef3788bf16aa01e7788b98639918da79cea6a3f8",
+      "strict_ancestor": true
+    },
+    {
+      "after": "EYE_OUTPUT_SEAL1144.json",
+      "after_commit": "471e541374a7a58d64b0ffc1d132e74efa1f4906",
+      "before": "EYE_INPUT_SEAL1144.json",
+      "before_commit": "c4a993a992424fcf0999fd57349299ed08b53dc3",
+      "strict_ancestor": true
+    },
+    {
+      "after": "EYE_VERDICTS1144.json",
+      "after_commit": "e3e70564c2fa8f561312be8e98dc6fe4391af589",
+      "before": "EYE_OUTPUT_SEAL1144.json",
+      "before_commit": "471e541374a7a58d64b0ffc1d132e74efa1f4906",
+      "strict_ancestor": true
+    }
+  ],
+  "status": "PASS"
+}
