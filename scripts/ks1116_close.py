@@ -1,5 +1,11 @@
 """Conditional stage closeouts, compact archive and lane1 research ledger."""
 from ks1116_evaluate import *
+def tidy_visible(text):
+    prefixes=r'\b(full|reserves|with|Running|and|The|unshared|cover|return|the|first|strict|has|at|complete|are|range|error|is|most|contains|remains|least)(?=\d)'
+    text=re.sub(prefixes,r'\1 ',text)
+    text=re.sub(r'(\d{4}-\d{2}-\d{2}) T(\d{2}:\d{2}:\d{2}) Z',r'\1T\2Z',text)
+    text=re.sub(r'(?<=\d) e(?=[+-]\d)', 'e',text)
+    return text.replace('Urelaxation','U relaxation').replace('%correct','% correct')
 def conditional(stage):
     clock(f'stage{stage}_before');p=read(R/'PILOT1116.json');assert not(p['POWERED']and p['PRICED']),'Powered branch needs its frozen census implementation'
     if stage==3:
@@ -81,6 +87,7 @@ NEXT: Build a trail-based shared-map propagator with conflict learning, then ben
     text=re.sub(r'(?<=\d)(?=[A-Za-z])',' ',text)
     prose_prefix=r'\b(All|all|Across|across|Stage|stage|seeds|Seeds|ranks|IDs|before|after|over|under|in|of|for|by|exact|original|frozen|move|changes|rule|against)(?=\d)'
     text=re.sub(prose_prefix,r'\1 ',text)
+    text=tidy_visible(text)
     (ROOT/'notes/KSHARE_20261106.md').write_text(text)
     folds=fold_final()
     daily='''<!-- BEGIN_DAILY_STEP1116 -->
@@ -112,6 +119,7 @@ NEXT: Build a trail-based shared-map propagator with conflict learning and measu
 '''
     ledger=re.sub(r'(?<=\d)(?=[A-Za-z])',' ',ledger)
     ledger=re.sub(prose_prefix,r'\1 ',ledger)
+    ledger=tidy_visible(ledger)
     old=(ROOT/'notes/IDEAS.md').read_text();assert '<!-- BEGIN_STEP1116 -->'not in old;(ROOT/'notes/IDEAS.md').write_text(daily+ledger+old)
     subprocess.run([sys.executable,'-B','scripts/build_research_map.py'],check=True);subprocess.run(['node','tests/test_research_map.cjs'],check=True)
     files=[pin(p)for p in sorted(G.rglob('*'))if p.is_file()]
@@ -122,4 +130,12 @@ NEXT: Build a trail-based shared-map propagator with conflict learning and measu
     checkpoint('stage5 final report literal replay seed recount manifest ledger and map checks',extra=['notes/IDEAS.md','research-map.html',*[r['path']for r in folds]])
 if __name__=='__main__':
     if sys.argv[1]=='finish':finish()
+    elif sys.argv[1]=='polish':
+        clock('stage5_report_polish_before')
+        p=ROOT/'notes/KSHARE_20261106.md';p.write_text(tidy_visible(p.read_text()))
+        p=ROOT/'notes/IDEAS.md';s=p.read_text();end=s.index('<!-- END_STEP1116 -->')+len('<!-- END_STEP1116 -->');p.write_text(tidy_visible(s[:end])+s[end:])
+        subprocess.run([sys.executable,'-B','scripts/build_research_map.py'],check=True);subprocess.run(['node','tests/test_research_map.cjs'],check=True)
+        m=read(R/'GENERATED_MANIFEST1116.json');m['scripts']=[pin(p)for p in sorted((ROOT/'scripts').glob('ks1116_*'))];write(R/'GENERATED_MANIFEST1116.json',m)
+        clock('stage5_report_polish_complete',scientific_results_unchanged=True)
+        checkpoint('polish final report spacing with unchanged frozen results and passing map checks',extra=['notes/IDEAS.md','research-map.html'])
     else:conditional(int(sys.argv[1]))
