@@ -14,6 +14,12 @@ def literal_encrypt(m,text,naming):
  return rows
 
 def literal_null(parent,seed,cert):
+ fixed=[set(range(max(fork(min(i,j),max(i,j))for j in range(9)if j!=i)+1))for i in range(9)]
+ for i in [0,1]:fixed[i].update(range(49))
+ for h in cert['detected_blocks']:
+  assert pattern(parent[h['i']][h['s']:h['t']])==pattern(parent[h['j']][h['u']:h['v']])
+  for body,start in [(h['i'],h['s']),(h['j'],h['u'])]:fixed[body].update(range(max(0,start-1),min(len(parent[body]),start+h['n']+1)))
+ assert [sorted(v)for v in fixed]==cert['fixed_positions']
  rng=random.Random(seed);rejected=[]
  for attempt in range(cert['attempt']+1):
   child=[list(r)for r in parent]
@@ -27,6 +33,7 @@ def literal_null(parent,seed,cert):
  assert all(child[b][t]==parent[b][t]for b,positions in enumerate(cert['fixed_positions'])for t in positions)
  assert all(lcp(child[i],child[j])==f for i,j,f in TREE)
  assert[a==b for a,b in zip(child[0][:49],child[1][:49])]==MASK
+ for h in cert['detected_blocks']:assert pattern(child[h['i']][h['s']:h['t']])==pattern(child[h['j']][h['u']:h['v']])
  assert all(v for v in cert['checks'].values())
  assert sum(a!=b for a,b in zip(sum(parent,[]),sum(child,[])))==cert['changes']
  return child
