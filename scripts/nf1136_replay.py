@@ -3,6 +3,13 @@ from nf1136_sources import *
 
 def main():
     clock('stage5_replay_before');pilot=read(R/'PILOT1136.json');assert not pilot['POWERED'],'Powered branch requires its gate/Eye closeout'
+    # The pre-pilot mutant used the reduced deck. Supplement it on the exact
+    # same83card/27reader domain as the pre-pilot production repeated-glyph
+    # fault; this is a control clarification, never recovery/gate evidence.
+    mutant=enumerate_keys('STABLE_EXTRACT',[[0,0]],'mutant_full_equality_disabled',15,settings=[0],disable_equality=True)
+    assert mutant['key_families']==1
+    production=read(G/'outputs/fault_0.json');assert production['status']=='COMPLETE'and production['key_count']==0
+    write(R/'MUTANT_FULL1136.json',dict(status='PASS',n=83,A=27,fault=[[0,0]],production_all4settings='UNSAT_BEFORE_PILOT',mutant_setting0='ACCEPTS',supplement_after_pilot=True,no_recovery_credit=True,output=pin(G/'outputs/mutant_full_equality_disabled.json')))
     books=read(R/'PILOT_SOURCES1136.json')['books'];seeds=[];replayed_keys=[]
     original=dict(globals());defs(ROOT/'scripts/m93_1126_models.py',{'rotate','operator','actions','encode'},original)
     for c in range(2):
