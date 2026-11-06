@@ -1,0 +1,270 @@
+{
+  "faults": [
+    {
+      "call": {
+        "A": 27,
+        "cap_seconds": 30,
+        "class_cap": 65536,
+        "classes": 0,
+        "crib": {
+          "bytes": 3947,
+          "path": "generated/ot1096/inputs/crib_fault_wrong_parity.json",
+          "sha256": "acbe0811ddb07803bf601e29844ecd298160b8436428aff7abb8fcf6ff7e841e"
+        },
+        "engine": "exact_swap_circuit",
+        "input": {
+          "bytes": 3840,
+          "path": "generated/ot1096/inputs/call_fault_wrong_parity.txt",
+          "sha256": "b6886ec93bb914f76b7f92e02ae12102d531dbffb0302ee85fb485769991cc98"
+        },
+        "label": "fault_wrong_parity",
+        "n": 83,
+        "nodes": 0,
+        "output": {
+          "bytes": 802,
+          "path": "generated/ot1096/outputs/call_fault_wrong_parity.json",
+          "sha256": "093592c6dedcceb849b1207220d16ef88b06da4eb367c0af40d4dc590e7d0e36"
+        },
+        "recipe": "PORT10",
+        "seconds": 0.21141670798533596,
+        "source": {
+          "bytes": 5675,
+          "path": "scripts/ot1096_solver.py",
+          "sha256": "1271e9b0a0f63f55d3165ee9b404767b4072ea0dead97c8e28437f772b414d08"
+        },
+        "status": "COMPLETE",
+        "supplied_naming": true
+      },
+      "caught": true,
+      "fault": "wrong_parity"
+    },
+    {
+      "call": {
+        "A": 27,
+        "cap_seconds": 30,
+        "class_cap": 65536,
+        "classes": 0,
+        "crib": {
+          "bytes": 3758,
+          "path": "generated/ot1096/inputs/crib_fault_wrong_bank_site.json",
+          "sha256": "55ebf8c3fb8393b9ea5ad3778de4e3bb942e8387106a7e0c7c1c14819f25c7c2"
+        },
+        "engine": "exact_swap_circuit",
+        "input": {
+          "bytes": 3840,
+          "path": "generated/ot1096/inputs/call_fault_wrong_bank_site.txt",
+          "sha256": "6a435d8c2b26fde41c99a045d2eae902e269138e1b720af14732322a35da69ef"
+        },
+        "label": "fault_wrong_bank_site",
+        "n": 83,
+        "nodes": 0,
+        "output": {
+          "bytes": 802,
+          "path": "generated/ot1096/outputs/call_fault_wrong_bank_site.json",
+          "sha256": "a5efd867d5fb40610d09edbfafafc6a6a7be3f4f1111eba23f2013c4bcb3d59c"
+        },
+        "recipe": "PORT10",
+        "seconds": 0.20887183301965706,
+        "source": {
+          "bytes": 5675,
+          "path": "scripts/ot1096_solver.py",
+          "sha256": "1271e9b0a0f63f55d3165ee9b404767b4072ea0dead97c8e28437f772b414d08"
+        },
+        "status": "COMPLETE",
+        "supplied_naming": true
+      },
+      "caught": true,
+      "fault": "wrong_bank_site"
+    },
+    {
+      "caught": true,
+      "fault": "dropped_body",
+      "mechanism": "input body-count invariant"
+    },
+    {
+      "call": {
+        "A": 27,
+        "cap_seconds": 30,
+        "class_cap": 65536,
+        "classes": 0,
+        "crib": {
+          "bytes": 3758,
+          "path": "generated/ot1096/inputs/crib_fault_mismatched_shared_position.json",
+          "sha256": "fdb04b0d024bcfdcbe70a5e8aa27ff950e18e071bebc36830147bffbb5ba686f"
+        },
+        "engine": "exact_swap_circuit",
+        "input": {
+          "bytes": 3840,
+          "path": "generated/ot1096/inputs/call_fault_mismatched_shared_position.txt",
+          "sha256": "0d10d27c912a4f33cda71224333641bfbd9b43ceab3aa0e32cc4fff754ee24e8"
+        },
+        "label": "fault_mismatched_shared_position",
+        "n": 83,
+        "nodes": 0,
+        "output": {
+          "bytes": 802,
+          "path": "generated/ot1096/outputs/call_fault_mismatched_shared_position.json",
+          "sha256": "ae6e05e3afd91895ccaaffc80437a3a488247261b83ad1cf39e0398a4c24c749"
+        },
+        "recipe": "PORT10",
+        "seconds": 0.18225562502630055,
+        "source": {
+          "bytes": 5675,
+          "path": "scripts/ot1096_solver.py",
+          "sha256": "1271e9b0a0f63f55d3165ee9b404767b4072ea0dead97c8e28437f772b414d08"
+        },
+        "status": "COMPLETE",
+        "supplied_naming": true
+      },
+      "caught": true,
+      "fault": "mismatched_shared_position"
+    }
+  ],
+  "rows": [
+    {
+      "case": 0,
+      "exact_bank_dependence": true,
+      "positive": {
+        "A": 27,
+        "cap_seconds": 30,
+        "class_cap": 65536,
+        "classes": 1,
+        "crib": {
+          "bytes": 3758,
+          "path": "generated/ot1096/inputs/crib_full0.json",
+          "sha256": "4c3d794fcb21ef040a1252d6f0b4974269cfac85289645d6ebccf9f6ebff4c93"
+        },
+        "engine": "exact_swap_circuit",
+        "input": {
+          "bytes": 3840,
+          "path": "generated/ot1096/inputs/call_full0.txt",
+          "sha256": "0d10d27c912a4f33cda71224333641bfbd9b43ceab3aa0e32cc4fff754ee24e8"
+        },
+        "label": "full0",
+        "n": 83,
+        "nodes": 0,
+        "output": {
+          "bytes": 16489,
+          "path": "generated/ot1096/outputs/call_full0.json",
+          "sha256": "66cce33d4e23671322ad8be098fd14c695057ebb34dae4e69bc219c2afbe9829"
+        },
+        "recipe": "PORT10",
+        "seconds": 0.47053045898792334,
+        "source": {
+          "bytes": 5675,
+          "path": "scripts/ot1096_solver.py",
+          "sha256": "1271e9b0a0f63f55d3165ee9b404767b4072ea0dead97c8e28437f772b414d08"
+        },
+        "status": "SAT",
+        "supplied_naming": true
+      },
+      "same_equality_parity_wrong_bank": {
+        "A": 27,
+        "cap_seconds": 30,
+        "class_cap": 65536,
+        "classes": 0,
+        "crib": {
+          "bytes": 3776,
+          "path": "generated/ot1096/inputs/crib_full_bankdependence0.json",
+          "sha256": "7bded9a044a9318589a48b04f9f8f6f1c19edb3710b981b926cea3eb5ed5870f"
+        },
+        "engine": "exact_swap_circuit",
+        "input": {
+          "bytes": 3840,
+          "path": "generated/ot1096/inputs/call_full_bankdependence0.txt",
+          "sha256": "0d10d27c912a4f33cda71224333641bfbd9b43ceab3aa0e32cc4fff754ee24e8"
+        },
+        "label": "full_bankdependence0",
+        "n": 83,
+        "nodes": 0,
+        "output": {
+          "bytes": 801,
+          "path": "generated/ot1096/outputs/call_full_bankdependence0.json",
+          "sha256": "f26750b9735d55685b70d57d3025897b6c5ffc44e008893c5314078eacbfc552"
+        },
+        "recipe": "PORT10",
+        "seconds": 0.2091909580049105,
+        "source": {
+          "bytes": 5675,
+          "path": "scripts/ot1096_solver.py",
+          "sha256": "1271e9b0a0f63f55d3165ee9b404767b4072ea0dead97c8e28437f772b414d08"
+        },
+        "status": "COMPLETE",
+        "supplied_naming": true
+      }
+    },
+    {
+      "case": 1,
+      "exact_bank_dependence": true,
+      "positive": {
+        "A": 27,
+        "cap_seconds": 30,
+        "class_cap": 65536,
+        "classes": 1,
+        "crib": {
+          "bytes": 3758,
+          "path": "generated/ot1096/inputs/crib_full1.json",
+          "sha256": "4c89aa137b2b350b9a471466a2a742a86dc3e47527067c66909e6c5ad330baf6"
+        },
+        "engine": "exact_swap_circuit",
+        "input": {
+          "bytes": 3866,
+          "path": "generated/ot1096/inputs/call_full1.txt",
+          "sha256": "8786ea0acdd1efe63717bfbff6725d92e477f54a0b4ffab9ad320f818f66aef4"
+        },
+        "label": "full1",
+        "n": 83,
+        "nodes": 0,
+        "output": {
+          "bytes": 16493,
+          "path": "generated/ot1096/outputs/call_full1.json",
+          "sha256": "c1f669824e67c228a5b53d6cfcf099ff87a0567085466a166d5ac6c4a8c79cb2"
+        },
+        "recipe": "PORT10",
+        "seconds": 0.46713604201795533,
+        "source": {
+          "bytes": 5675,
+          "path": "scripts/ot1096_solver.py",
+          "sha256": "1271e9b0a0f63f55d3165ee9b404767b4072ea0dead97c8e28437f772b414d08"
+        },
+        "status": "SAT",
+        "supplied_naming": true
+      },
+      "same_equality_parity_wrong_bank": {
+        "A": 27,
+        "cap_seconds": 30,
+        "class_cap": 65536,
+        "classes": 0,
+        "crib": {
+          "bytes": 3776,
+          "path": "generated/ot1096/inputs/crib_full_bankdependence1.json",
+          "sha256": "6a70a583200b959829b069d71d7d03e9ef3fe3cc67fd6e112a090c910bdfc8f1"
+        },
+        "engine": "exact_swap_circuit",
+        "input": {
+          "bytes": 3866,
+          "path": "generated/ot1096/inputs/call_full_bankdependence1.txt",
+          "sha256": "8786ea0acdd1efe63717bfbff6725d92e477f54a0b4ffab9ad320f818f66aef4"
+        },
+        "label": "full_bankdependence1",
+        "n": 83,
+        "nodes": 0,
+        "output": {
+          "bytes": 802,
+          "path": "generated/ot1096/outputs/call_full_bankdependence1.json",
+          "sha256": "05845d2f24b92f7d8349d1079a7c77bf23f2b6fc11a894a6ad671b92f2e72d0a"
+        },
+        "recipe": "PORT10",
+        "seconds": 0.21648058301070705,
+        "source": {
+          "bytes": 5675,
+          "path": "scripts/ot1096_solver.py",
+          "sha256": "1271e9b0a0f63f55d3165ee9b404767b4072ea0dead97c8e28437f772b414d08"
+        },
+        "status": "COMPLETE",
+        "supplied_naming": true
+      }
+    }
+  ],
+  "status": "PASS"
+}
