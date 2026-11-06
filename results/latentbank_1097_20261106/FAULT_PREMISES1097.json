@@ -1,0 +1,90 @@
+{
+  "before_negative_native_calls": true,
+  "passed": true,
+  "proofs": [
+    {
+      "class_count": 0,
+      "compatible_keys": 0,
+      "detail": {
+        "position": [
+          0,
+          0
+        ],
+        "premise": "All compatible legal keys force the opposite value at this originally latent position."
+      },
+      "examined_legal_keys": 10800,
+      "input": {
+        "bytes": 807,
+        "path": "generated/lb1097/premises/wrong_forced_latent_letter.json",
+        "sha256": "3cf62faa97b520d59ca47fe2c01812c60a7fa8dcd55668d6db4a1cb5b96796d6"
+      },
+      "name": "wrong_forced_latent_letter",
+      "named_class_precheck_passes": true
+    },
+    {
+      "class_count": 0,
+      "compatible_keys": 0,
+      "detail": {
+        "base_packet": 0,
+        "changed_passage": {
+          "i": 0,
+          "j": 1,
+          "length": 5,
+          "other_start": 3,
+          "start": 3
+        },
+        "premise": "Zero compatible legal keys after new copy alignment; named equality precheck passes."
+      },
+      "examined_legal_keys": 10800,
+      "input": {
+        "bytes": 819,
+        "path": "generated/lb1097/premises/copy_misalignment.json",
+        "sha256": "6ae9a5eb6fd6c494256dd5d85d8d07a6f2c1c2bc03b94ef5c7ae9c929472297c"
+      },
+      "name": "copy_misalignment",
+      "named_class_precheck_passes": true
+    },
+    {
+      "class_count": 0,
+      "compatible_keys": 0,
+      "detail": {
+        "base_packet": 0,
+        "named_value": 1,
+        "position": [
+          0,
+          1
+        ],
+        "premise": "Zero legal keys for changed glyph at a named plaintext position."
+      },
+      "examined_legal_keys": 10800,
+      "input": {
+        "bytes": 808,
+        "path": "generated/lb1097/premises/named_glyph.json",
+        "sha256": "30d30c455ad3d3dbea593cf61f93363d3daef304f8d09823b64b084412e51048"
+      },
+      "name": "named_glyph",
+      "named_class_precheck_passes": true
+    },
+    {
+      "class_count": 0,
+      "compatible_keys": 0,
+      "detail": {
+        "base_packet": 0,
+        "position": [
+          1,
+          5
+        ],
+        "premise": "Equal three-letter contexts and copied span, changed output; exhaustive legal-key refutation."
+      },
+      "examined_legal_keys": 10800,
+      "input": {
+        "bytes": 909,
+        "path": "generated/lb1097/premises/transport_fault.json",
+        "sha256": "3dd61e4b4834dd3c001681ed3b6417c1719401a3959c86eac551d65d1347be9d"
+      },
+      "name": "transport_fault",
+      "named_class_precheck_passes": true
+    }
+  ],
+  "utc": "2026-11-06T02:30:32.781905+00:00"
+}

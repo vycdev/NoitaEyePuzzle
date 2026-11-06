@@ -1,0 +1,57 @@
+{
+  "binary": {
+    "bytes": 142264,
+    "path": "generated/lb1097/solver",
+    "sha256": "c5ae11a2e240e5b8ed55920c4f5a6554302b89f309ef0a24864e46cdb9311e9e"
+  },
+  "builds_waited_to_completion": true,
+  "commands": [
+    [
+      "clang++",
+      "-O2",
+      "-std=c++17",
+      "/Users/vycdev/code/NoitaEyePuzzle-lane3/scripts/lb1097_mutant.cpp",
+      "-o",
+      "/Users/vycdev/code/NoitaEyePuzzle-lane3/generated/lb1097/solver_mutant"
+    ],
+    [
+      "clang++",
+      "-O2",
+      "-std=c++17",
+      "/Users/vycdev/code/NoitaEyePuzzle-lane3/scripts/lb1097_guard_unit.cpp",
+      "-o",
+      "/Users/vycdev/code/NoitaEyePuzzle-lane3/generated/lb1097/guard_unit"
+    ],
+    [
+      "clang++",
+      "-O2",
+      "-std=c++17",
+      "/Users/vycdev/code/NoitaEyePuzzle-lane3/scripts/lb1097_guard_unit_mutant.cpp",
+      "-o",
+      "/Users/vycdev/code/NoitaEyePuzzle-lane3/generated/lb1097/guard_unit_mutant"
+    ]
+  ],
+  "guard_unit": {
+    "bytes": 143480,
+    "path": "generated/lb1097/guard_unit",
+    "sha256": "3832c704169ba7c7fac9fc8b0c2b154396e74b312e1a151fb31c2c9a2bfa2e6b"
+  },
+  "guard_unit_mutant": {
+    "bytes": 143408,
+    "path": "generated/lb1097/guard_unit_mutant",
+    "sha256": "12861bc46f44bae45fd9081e096f20ad102c5df1c088a487d51be9afbfaac084"
+  },
+  "mutant": {
+    "bytes": 142192,
+    "path": "generated/lb1097/solver_mutant",
+    "sha256": "9c3b5a3f3fab6a41b4bbdb410e5baf7e12bded52fc442b813ef87f60f278dd38"
+  },
+  "passed": true,
+  "prior_binary": {
+    "bytes": 142264,
+    "path": "generated/lb1095/solver",
+    "sha256": "c5ae11a2e240e5b8ed55920c4f5a6554302b89f309ef0a24864e46cdb9311e9e"
+  },
+  "production_guard_source_unchanged": true,
+  "production_mode": "byte-identical copy of completed preserved1095 binary; no production repair"
+}

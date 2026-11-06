@@ -1,0 +1,243 @@
+{
+  "KL": "affine naming true; true-origin cube; no language prior; all passages and forks retained",
+  "before_any_benchmark": true,
+  "binary": {
+    "bytes": 142264,
+    "path": "generated/lb1097/solver",
+    "sha256": "c5ae11a2e240e5b8ed55920c4f5a6554302b89f309ef0a24864e46cdb9311e9e"
+  },
+  "budgets": {
+    "exposed_P4_seconds": 450,
+    "fresh_per_call_seconds": 600,
+    "weak_report_only_seconds": 1200
+  },
+  "controls": [
+    {
+      "bytes": 2591,
+      "path": "results/latentbank_1097_20261106/FAULT_PREMISES1097.json",
+      "sha256": "d8b7a23ed90c8d3424d1f790b4857c08d8c8244104a49e839de1a612897f42ef"
+    },
+    {
+      "bytes": 17762,
+      "path": "results/latentbank_1097_20261106/FAULT_CONTROLS1097.json",
+      "sha256": "8283feefff8de0e860822edd3d6f667fb51ecc4470b93ff7528b1e827e22c779"
+    },
+    {
+      "bytes": 2391,
+      "path": "results/latentbank_1097_20261106/GUARD_PREMISES1097.json",
+      "sha256": "3d4228e0b95bb1189bbddcf9ab54bcdf07a9d8defa1dd00a808dc05a245c20fd"
+    },
+    {
+      "bytes": 31076,
+      "path": "results/latentbank_1097_20261106/GUARD_AUDIT1097.json",
+      "sha256": "34e8c81b97c79b026a750b4d1f70c88255115ea04553307012474ecd996d49f9"
+    },
+    {
+      "bytes": 15198,
+      "path": "results/latentbank_1097_20261106/REDUCED_CONTROLS1097.json",
+      "sha256": "be672fce0b16be25cadc5eab260ab2a366798cca9c9ac4af3154537bf2745130"
+    },
+    {
+      "bytes": 3066,
+      "path": "results/latentbank_1097_20261106/FULL_CONTROLS1097.json",
+      "sha256": "b9c1cb471b049906e976dca90a7ea2ee25fe2f1eea60e870bd408667a3a3af6f"
+    }
+  ],
+  "eye_input_read": false,
+  "fresh": {
+    "books": [
+      59004,
+      59005,
+      59006,
+      59007,
+      59008
+    ],
+    "key_seeds": [
+      1097201000,
+      1097201001,
+      1097201002,
+      1097201003
+    ],
+    "law": "Unchanged964 word-window/context3 repaired source;867 key law and affine naming",
+    "naming_seeds": [
+      1097111000,
+      1097111001,
+      1097111002,
+      1097111003
+    ],
+    "solver_seeds": [
+      1097123000,
+      1097123001,
+      1097123002,
+      1097123003
+    ],
+    "source_seeds": [
+      1097101000,
+      1097101001,
+      1097101002,
+      1097101003,
+      1097101004
+    ]
+  },
+  "ladder": {
+    "lengths": {
+      "P1": [
+        24,
+        24,
+        24,
+        5,
+        9,
+        5,
+        20,
+        20,
+        20
+      ],
+      "P2": [
+        48,
+        48,
+        48,
+        10,
+        18,
+        10,
+        40,
+        40,
+        40
+      ],
+      "P4": [
+        96,
+        96,
+        96,
+        20,
+        36,
+        20,
+        80,
+        80,
+        80
+      ]
+    },
+    "order": [
+      "P4",
+      "P2",
+      "P1"
+    ],
+    "stop": "first rung below3/4",
+    "wrong_crib": "one next-extra-book prefix at each reached rung; must not return a key re-encrypting crib",
+    "wrong_origin": "one origin+1 mod83 at each reached rung"
+  },
+  "owner_gate_credit": 0,
+  "pilot_pass": ">=2/4 exact or >=98% plus certified ciphertext-equivalence and exact all-nine-body re-encryption",
+  "preserved_binary_sha256": "c5ae11a2e240e5b8ed55920c4f5a6554302b89f309ef0a24864e46cdb9311e9e",
+  "production_repairs": 0,
+  "qualified_freeze": true,
+  "scope": "Development synthetic pilot/ladder, not an owner-rule gate. Guard isolation is an explicit watched-domain unit, not a claim of extra whole-physical solutions under a redundant-propagator deletion.",
+  "sources": [
+    {
+      "bytes": 5576,
+      "path": "scripts/lb1097_benchmark.py",
+      "sha256": "35c0f12b23a4605d8b40297a5309131b8cae9278426550aee06dcfda08841912"
+    },
+    {
+      "bytes": 1859,
+      "path": "scripts/lb1097_build.py",
+      "sha256": "d724ccf1a5b23cc3c58d773b1c5f65fa6fe2a3bbdc2869eaec0e1260e67889a1"
+    },
+    {
+      "bytes": 2504,
+      "path": "scripts/lb1097_calls.py",
+      "sha256": "9db0e7d04812439ea21fed0258ebc3da43c68f1b2e60427721885a135c5bbbea"
+    },
+    {
+      "bytes": 3056,
+      "path": "scripts/lb1097_common.py",
+      "sha256": "e01f2ee29475cb24fdb331305f63a45aea8fd4ea17f5685a4661be57a6f6036d"
+    },
+    {
+      "bytes": 11729,
+      "path": "scripts/lb1097_controls.py",
+      "sha256": "72edf262ace1a841eb7777c6f1168bf8c7f7a8cb598b16665931a5d2306ccb7d"
+    },
+    {
+      "bytes": 22577,
+      "path": "scripts/lb1097_full.cpp",
+      "sha256": "94e5b02381ff38dc3898f636a2802f8a32024d64007d1aa2d083deb02aebe7df"
+    },
+    {
+      "bytes": 2849,
+      "path": "scripts/lb1097_geometry.py",
+      "sha256": "0f2b40a2a5645d0ea192d129cd7cb09f75419c4d64c5cddb9d1ec2ccd3ec66b1"
+    },
+    {
+      "bytes": 28417,
+      "path": "scripts/lb1097_guard_impl.inc",
+      "sha256": "66a28978b8b7d8ae756d7040315368de1a676e410dc313fde5fbd2c9afeb214d"
+    },
+    {
+      "bytes": 27757,
+      "path": "scripts/lb1097_guard_mutant_impl.inc",
+      "sha256": "ff4a2927629446fa388bc266e081a23dc387e533a1eeda5a70bbe5c3e76847fc"
+    },
+    {
+      "bytes": 3197,
+      "path": "scripts/lb1097_guard_unit.cpp",
+      "sha256": "da5c242204623e75243d8f65c5d1ae27f1c284d747919287c13d83d19e64daa9"
+    },
+    {
+      "bytes": 3204,
+      "path": "scripts/lb1097_guard_unit_mutant.cpp",
+      "sha256": "a6d338c14102e18b3caa38768e320c23017dba4002a77dd75057aeb1fe484e23"
+    },
+    {
+      "bytes": 5159,
+      "path": "scripts/lb1097_independent.py",
+      "sha256": "3acd6dcae5a2a58b24a91d6f35bfd0a6e86ab07f9723ddaeea7bb0cc5a1dee86"
+    },
+    {
+      "bytes": 5447,
+      "path": "scripts/lb1097_ladder.py",
+      "sha256": "573ef426b89fd01fb9a4bb6046c017760e98004da92090c827d3114d4f8715b3"
+    },
+    {
+      "bytes": 29098,
+      "path": "scripts/lb1097_mutant.cpp",
+      "sha256": "1c730953560d946ae9717d965836711cbe44a36e979072c8ac8c24f2fc85cecf"
+    },
+    {
+      "bytes": 1902,
+      "path": "scripts/lb1097_physical.py",
+      "sha256": "f8d8e6950d58bcf231c522f3419047aa6b01dca2c8863edeac3bce92e99d73df"
+    },
+    {
+      "bytes": 2766,
+      "path": "scripts/lb1097_recount.py",
+      "sha256": "acf8abd8ded3dec5ef8ab9e9f6a5da2802636da07df313210f06b9ccc0a509d1"
+    },
+    {
+      "bytes": 1359,
+      "path": "scripts/lb1097_reduced.py",
+      "sha256": "eecad6930c469e6a48a038ff3fad66fff24ee3a9ea0f0602de4631217b8b0687"
+    },
+    {
+      "bytes": 2679,
+      "path": "scripts/lb1097_replay.py",
+      "sha256": "5528f4c4fd61e14a2a8d8e0df396aecc0669041365b68f2873623608e871a15c"
+    },
+    {
+      "bytes": 5689,
+      "path": "scripts/lb1097_run.py",
+      "sha256": "6f166a325dfe8cf316055689cc7089b2b941813483e9542dcc5fd56137a010f6"
+    },
+    {
+      "bytes": 29758,
+      "path": "scripts/lb1097_solver.cpp",
+      "sha256": "d96604362e6bfda38549e4412fcd8c4840901548628f2318457a02b2edd5f78a"
+    },
+    {
+      "bytes": 3562,
+      "path": "scripts/lb1097_stage0.py",
+      "sha256": "b0a68c1a3953deebde0dba651e4309945b96e380393cd54764be5db076a96a28"
+    }
+  ],
+  "utc": "2026-11-06T02:32:16.227709+00:00",
+  "weak_selection": "largest max_depth, then fewest deepest_open_latent_classes, then smallest plant index",
+  "workers": 1
+}

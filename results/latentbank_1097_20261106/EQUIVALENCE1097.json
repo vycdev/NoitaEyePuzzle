@@ -1,0 +1,71 @@
+{
+  "certificates": [
+    {
+      "both_keys_legal_and_all_nine_bodies_reencrypt": true,
+      "ciphertext": {
+        "bytes": 25162,
+        "path": "generated/lb1097/pilot/pilot_P4_plant3.input.json",
+        "sha256": "cb50bf320ca17f7c117168c9e32bd74231d6e33fcfbb794946d35704ad492f84"
+      },
+      "correct": 1020,
+      "differences": [
+        {
+          "body": 4,
+          "planted": 13,
+          "position": 130,
+          "returned": 17
+        },
+        {
+          "body": 4,
+          "planted": 26,
+          "position": 131,
+          "returned": 22
+        },
+        {
+          "body": 4,
+          "planted": 7,
+          "position": 133,
+          "returned": 1
+        },
+        {
+          "body": 4,
+          "planted": 8,
+          "position": 134,
+          "returned": 5
+        },
+        {
+          "body": 4,
+          "planted": 18,
+          "position": 135,
+          "returned": 0
+        },
+        {
+          "body": 7,
+          "planted": 3,
+          "position": 117,
+          "returned": 4
+        },
+        {
+          "body": 7,
+          "planted": 14,
+          "position": 118,
+          "returned": 13
+        }
+      ],
+      "name": "pilot_P4_plant3",
+      "planted": {
+        "bytes": 67634,
+        "path": "generated/bf1092/fresh_answers/plant3.json",
+        "sha256": "5d5bde28fc2f52c4b3a022ab478325afbeba593defd6db132ece348aa3751b9d"
+      },
+      "returned": {
+        "bytes": 20619,
+        "path": "generated/lb1097/pilot/pilot_P4_plant3.output.json",
+        "sha256": "4826db47f59f8805d29bc9495d374d00c57bcb9a22c02922b867e4381f20602a"
+      },
+      "total": 1027
+    }
+  ],
+  "passed": true,
+  "rule": "Each complete returned plaintext has a legal model key and exactly the planted ciphertext. This certifies all listed residual differences jointly."
+}

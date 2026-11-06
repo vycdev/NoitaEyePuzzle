@@ -1,0 +1,58 @@
+{
+  "counterfactual": "u=read[0], v=(read[0]+1+packet%4) mod5; equal latent contexts; all10800 legal carrier keys. Only guard implication omitted in mutant.",
+  "exact_clause": "AND of production-built latent context equalities => equality of transported path nodes",
+  "passed": true,
+  "reason": "Guard transport is a consequence of exact deck transitions plus equal context/copy. A complete physical leaf check cannot admit an invalid class when this redundant propagator is removed. Isolation is at the production-built watched-domain interface.",
+  "rows": [
+    {
+      "input": {
+        "bytes": 256,
+        "path": "generated/lb1097/guard_packet0.native.txt",
+        "sha256": "440efa66d63b40a5d04f3b012823d6f929f9dcc0095cf2c096da385305457fbf"
+      },
+      "legal_carriers": 10800,
+      "packet": 0,
+      "scope": "production-built watched guard, isolated node/class state constraints; other physical transitions omitted",
+      "with_guard": 0,
+      "without_guard": 10800
+    },
+    {
+      "input": {
+        "bytes": 268,
+        "path": "generated/lb1097/guard_packet1.native.txt",
+        "sha256": "73fcddac71ed9c5f6299cbb6b6ab9d6dd91a7cc6a0a848aec89a6369c358be9d"
+      },
+      "legal_carriers": 10800,
+      "packet": 1,
+      "scope": "production-built watched guard, isolated node/class state constraints; other physical transitions omitted",
+      "with_guard": 0,
+      "without_guard": 10800
+    },
+    {
+      "input": {
+        "bytes": 268,
+        "path": "generated/lb1097/guard_packet2.native.txt",
+        "sha256": "dbe0e290a061d828dfab22f462c50484f8f7f574058abe529c6b541345269d2b"
+      },
+      "legal_carriers": 10800,
+      "packet": 2,
+      "scope": "production-built watched guard, isolated node/class state constraints; other physical transitions omitted",
+      "with_guard": 0,
+      "without_guard": 10800
+    },
+    {
+      "input": {
+        "bytes": 260,
+        "path": "generated/lb1097/guard_packet3.native.txt",
+        "sha256": "d997c7c1772217ae4c9ba514de127c775d11e991d72947585192c8e76dbe7712"
+      },
+      "legal_carriers": 10800,
+      "packet": 3,
+      "scope": "production-built watched guard, isolated node/class state constraints; other physical transitions omitted",
+      "with_guard": 0,
+      "without_guard": 10800
+    }
+  ],
+  "utc": "2026-11-06T02:30:40.111941+00:00",
+  "whole_packet_mutant_SAT_required": false
+}

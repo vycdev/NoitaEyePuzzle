@@ -1,0 +1,917 @@
+{
+  "calls": 99,
+  "calls_by_kind": {
+    "control": 94,
+    "pilot": 4,
+    "time_test": 1
+  },
+  "counts": {
+    "ENUMERATED": 90,
+    "SAT": 5,
+    "UNKNOWN": 4
+  },
+  "eye_input_read": false,
+  "fault_premises": [
+    {
+      "class_count": 0,
+      "compatible_keys": 0,
+      "fault": "wrong_forced_latent_letter",
+      "legal_keys_enumerated": 10800
+    },
+    {
+      "class_count": 0,
+      "compatible_keys": 0,
+      "fault": "copy_misalignment",
+      "legal_keys_enumerated": 10800
+    },
+    {
+      "class_count": 0,
+      "compatible_keys": 0,
+      "fault": "named_glyph",
+      "legal_keys_enumerated": 10800
+    },
+    {
+      "class_count": 0,
+      "compatible_keys": 0,
+      "fault": "transport_fault",
+      "legal_keys_enumerated": 10800
+    }
+  ],
+  "guard": {
+    "mutant_sat": 43200,
+    "packets": 4,
+    "production_sat": 0,
+    "scope": "isolated production-built watched-domain projection, not physical whole-deck decodes"
+  },
+  "owner_gate_credit": 0,
+  "passed": true,
+  "reduced_controls": [
+    {
+      "class_count": 1,
+      "class_set_sha256": "21f8fb4b76e45bb9a3879d24852f6e52a3dc41a065347e16ba937be0d4d03e3f",
+      "keys": 5,
+      "name": "regression_reduced0"
+    },
+    {
+      "class_count": 1,
+      "class_set_sha256": "edba2c8f5ea00d7cdc4496f0a8924d60158705d03b2908f183e8e06aa9baba0d",
+      "keys": 5,
+      "name": "regression_reduced1"
+    },
+    {
+      "class_count": 1,
+      "class_set_sha256": "eab833a90d1d81bcd6f3a60d507f15d24c279cc1086653e3a9194d6991c849c3",
+      "keys": 5,
+      "name": "regression_reduced2"
+    },
+    {
+      "class_count": 0,
+      "class_set_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "keys": 0,
+      "name": "regression_reduced3"
+    },
+    {
+      "class_count": 1,
+      "class_set_sha256": "21f8fb4b76e45bb9a3879d24852f6e52a3dc41a065347e16ba937be0d4d03e3f",
+      "keys": 5,
+      "name": "guard_positive0_production"
+    },
+    {
+      "class_count": 1,
+      "class_set_sha256": "21f8fb4b76e45bb9a3879d24852f6e52a3dc41a065347e16ba937be0d4d03e3f",
+      "keys": 5,
+      "name": "guard_positive0_mutant"
+    },
+    {
+      "class_count": 1,
+      "class_set_sha256": "edba2c8f5ea00d7cdc4496f0a8924d60158705d03b2908f183e8e06aa9baba0d",
+      "keys": 5,
+      "name": "guard_positive1_production"
+    },
+    {
+      "class_count": 1,
+      "class_set_sha256": "edba2c8f5ea00d7cdc4496f0a8924d60158705d03b2908f183e8e06aa9baba0d",
+      "keys": 5,
+      "name": "guard_positive1_mutant"
+    },
+    {
+      "class_count": 1,
+      "class_set_sha256": "eab833a90d1d81bcd6f3a60d507f15d24c279cc1086653e3a9194d6991c849c3",
+      "keys": 5,
+      "name": "guard_positive2_production"
+    },
+    {
+      "class_count": 1,
+      "class_set_sha256": "eab833a90d1d81bcd6f3a60d507f15d24c279cc1086653e3a9194d6991c849c3",
+      "keys": 5,
+      "name": "guard_positive2_mutant"
+    },
+    {
+      "class_count": 1,
+      "class_set_sha256": "b7f5d9c0585e54bedff667c63f17bcb629cb161a72bd94707267010b51372813",
+      "keys": 5,
+      "name": "guard_positive3_production"
+    },
+    {
+      "class_count": 1,
+      "class_set_sha256": "b7f5d9c0585e54bedff667c63f17bcb629cb161a72bd94707267010b51372813",
+      "keys": 5,
+      "name": "guard_positive3_mutant"
+    }
+  ],
+  "rows": [
+    {
+      "depth": 0,
+      "kind": "control",
+      "name": "fault_wrong_forced_latent_letter_origin0",
+      "open_latent": 0,
+      "seconds": 0.6363527500070632,
+      "status": "ENUMERATED"
+    },
+    {
+      "depth": 0,
+      "kind": "control",
+      "name": "fault_wrong_forced_latent_letter_origin1",
+      "open_latent": 0,
+      "seconds": 0.32298729100148194,
+      "status": "ENUMERATED"
+    },
+    {
+      "depth": 0,
+      "kind": "control",
+      "name": "fault_wrong_forced_latent_letter_origin2",
+      "open_latent": 0,
+      "seconds": 0.4118142499937676,
+      "status": "ENUMERATED"
+    },
+    {
+      "depth": 0,
+      "kind": "control",
+      "name": "fault_wrong_forced_latent_letter_origin3",
+      "open_latent": 0,
+      "seconds": 0.33118108299095184,
+      "status": "ENUMERATED"
+    },
+    {
+      "depth": 0,
+      "kind": "control",
+      "name": "fault_wrong_forced_latent_letter_origin4",
+      "open_latent": 0,
+      "seconds": 0.4617410830105655,
+      "status": "ENUMERATED"
+    },
+    {
+      "depth": 0,
+      "kind": "control",
+      "name": "fault_wrong_forced_latent_letter_origin0_r1",
+      "open_latent": 0,
+      "seconds": 0.3799616670003161,
+      "status": "ENUMERATED"
+    },
+    {
+      "depth": 0,
+      "kind": "control",
+      "name": "fault_wrong_forced_latent_letter_origin1_r1",
+      "open_latent": 0,
+      "seconds": 0.33967549999943003,
+      "status": "ENUMERATED"
+    },
+    {
+      "depth": 0,
+      "kind": "control",
+      "name": "fault_wrong_forced_latent_letter_origin2_r1",
+      "open_latent": 0,
+      "seconds": 0.41418595801224,
+      "status": "ENUMERATED"
+    },
+    {
+      "depth": 0,
+      "kind": "control",
+      "name": "fault_wrong_forced_latent_letter_origin3_r1",
+      "open_latent": 0,
+      "seconds": 0.4540008339972701,
+      "status": "ENUMERATED"
+    },
+    {
+      "depth": 0,
+      "kind": "control",
+      "name": "fault_wrong_forced_latent_letter_origin4_r1",
+      "open_latent": 0,
+      "seconds": 0.2997692500066478,
+      "status": "ENUMERATED"
+    },
+    {
+      "depth": 0,
+      "kind": "control",
+      "name": "fault_wrong_forced_latent_letter_origin0_r2",
+      "open_latent": 0,
+      "seconds": 0.363689166988479,
+      "status": "ENUMERATED"
+    },
+    {
+      "depth": 0,
+      "kind": "control",
+      "name": "fault_wrong_forced_latent_letter_origin1_r2",
+      "open_latent": 0,
+      "seconds": 0.2071773750067223,
+      "status": "ENUMERATED"
+    },
+    {
+      "depth": 0,
+      "kind": "control",
+      "name": "fault_wrong_forced_latent_letter_origin2_r2",
+      "open_latent": 0,
+      "seconds": 0.4584072500001639,
+      "status": "ENUMERATED"
+    },
+    {
+      "depth": 0,
+      "kind": "control",
+      "name": "fault_wrong_forced_latent_letter_origin3_r2",
+      "open_latent": 0,
+      "seconds": 0.3745677499973681,
+      "status": "ENUMERATED"
+    },
+    {
+      "depth": 0,
+      "kind": "control",
+      "name": "fault_wrong_forced_latent_letter_origin4_r2",
+      "open_latent": 0,
+      "seconds": 0.2560081249976065,
+      "status": "ENUMERATED"
+    },
+    {
+      "depth": 0,
+      "kind": "control",
+      "name": "fault_copy_misalignment_origin0_r2",
+      "open_latent": 9,
+      "seconds": 0.33357591700041667,
+      "status": "ENUMERATED"
+    },
+    {
+      "depth": 0,
+      "kind": "control",
+      "name": "fault_copy_misalignment_origin1_r2",
+      "open_latent": 9,
+      "seconds": 0.3931985000090208,
+      "status": "ENUMERATED"
+    },
+    {
+      "depth": 0,
+      "kind": "control",
+      "name": "fault_copy_misalignment_origin2_r2",
+      "open_latent": 9,
+      "seconds": 0.3308205000066664,
+      "status": "ENUMERATED"
+    },
+    {
+      "depth": 0,
+      "kind": "control",
+      "name": "fault_copy_misalignment_origin3_r2",
+      "open_latent": 9,
+      "seconds": 0.4293521670042537,
+      "status": "ENUMERATED"
+    },
+    {
+      "depth": 0,
+      "kind": "control",
+      "name": "fault_copy_misalignment_origin4_r2",
+      "open_latent": 9,
+      "seconds": 0.3836426250054501,
+      "status": "ENUMERATED"
+    },
+    {
+      "depth": 0,
+      "kind": "control",
+      "name": "fault_named_glyph_origin0_r2",
+      "open_latent": 0,
+      "seconds": 0.4425091659941245,
+      "status": "ENUMERATED"
+    },
+    {
+      "depth": 0,
+      "kind": "control",
+      "name": "fault_named_glyph_origin1_r2",
+      "open_latent": 0,
+      "seconds": 0.33160312499967404,
+      "status": "ENUMERATED"
+    },
+    {
+      "depth": 0,
+      "kind": "control",
+      "name": "fault_named_glyph_origin2_r2",
+      "open_latent": 0,
+      "seconds": 0.4248106250015553,
+      "status": "ENUMERATED"
+    },
+    {
+      "depth": 0,
+      "kind": "control",
+      "name": "fault_named_glyph_origin3_r2",
+      "open_latent": 0,
+      "seconds": 0.35628779101534747,
+      "status": "ENUMERATED"
+    },
+    {
+      "depth": 0,
+      "kind": "control",
+      "name": "fault_named_glyph_origin4_r2",
+      "open_latent": 0,
+      "seconds": 0.3145492500043474,
+      "status": "ENUMERATED"
+    },
+    {
+      "depth": 0,
+      "kind": "control",
+      "name": "fault_transport_fault_origin0_r2",
+      "open_latent": 0,
+      "seconds": 0.443902375001926,
+      "status": "ENUMERATED"
+    },
+    {
+      "depth": 0,
+      "kind": "control",
+      "name": "fault_transport_fault_origin1_r2",
+      "open_latent": 0,
+      "seconds": 0.30248304197448306,
+      "status": "ENUMERATED"
+    },
+    {
+      "depth": 0,
+      "kind": "control",
+      "name": "fault_transport_fault_origin2_r2",
+      "open_latent": 0,
+      "seconds": 0.3477439579728525,
+      "status": "ENUMERATED"
+    },
+    {
+      "depth": 0,
+      "kind": "control",
+      "name": "fault_transport_fault_origin3_r2",
+      "open_latent": 0,
+      "seconds": 0.26215379100176506,
+      "status": "ENUMERATED"
+    },
+    {
+      "depth": 0,
+      "kind": "control",
+      "name": "fault_transport_fault_origin4_r2",
+      "open_latent": 0,
+      "seconds": 0.42542933399090543,
+      "status": "ENUMERATED"
+    },
+    {
+      "depth": 0,
+      "kind": "control",
+      "name": "guard_positive0_production_origin0_r2",
+      "open_latent": 0,
+      "seconds": 0.36645050000515766,
+      "status": "ENUMERATED"
+    },
+    {
+      "depth": 0,
+      "kind": "control",
+      "name": "guard_positive0_production_origin1_r2",
+      "open_latent": 0,
+      "seconds": 0.3600918749871198,
+      "status": "ENUMERATED"
+    },
+    {
+      "depth": 0,
+      "kind": "control",
+      "name": "guard_positive0_production_origin2_r2",
+      "open_latent": 0,
+      "seconds": 0.3681851660076063,
+      "status": "ENUMERATED"
+    },
+    {
+      "depth": 0,
+      "kind": "control",
+      "name": "guard_positive0_production_origin3_r2",
+      "open_latent": 0,
+      "seconds": 0.304365958989365,
+      "status": "ENUMERATED"
+    },
+    {
+      "depth": 0,
+      "kind": "control",
+      "name": "guard_positive0_production_origin4_r2",
+      "open_latent": 0,
+      "seconds": 0.3396992080088239,
+      "status": "ENUMERATED"
+    },
+    {
+      "depth": 0,
+      "kind": "control",
+      "name": "guard_positive0_mutant_origin0_r2",
+      "open_latent": 0,
+      "seconds": 0.7623295419907663,
+      "status": "ENUMERATED"
+    },
+    {
+      "depth": 0,
+      "kind": "control",
+      "name": "guard_positive0_mutant_origin1_r2",
+      "open_latent": 0,
+      "seconds": 0.3651614580012392,
+      "status": "ENUMERATED"
+    },
+    {
+      "depth": 0,
+      "kind": "control",
+      "name": "guard_positive0_mutant_origin2_r2",
+      "open_latent": 0,
+      "seconds": 0.2901611670095008,
+      "status": "ENUMERATED"
+    },
+    {
+      "depth": 0,
+      "kind": "control",
+      "name": "guard_positive0_mutant_origin3_r2",
+      "open_latent": 0,
+      "seconds": 0.2843689580040518,
+      "status": "ENUMERATED"
+    },
+    {
+      "depth": 0,
+      "kind": "control",
+      "name": "guard_positive0_mutant_origin4_r2",
+      "open_latent": 0,
+      "seconds": 0.4795187500130851,
+      "status": "ENUMERATED"
+    },
+    {
+      "depth": 0,
+      "kind": "control",
+      "name": "guard_positive1_production_origin0_r2",
+      "open_latent": 0,
+      "seconds": 0.3478757920092903,
+      "status": "ENUMERATED"
+    },
+    {
+      "depth": 0,
+      "kind": "control",
+      "name": "guard_positive1_production_origin1_r2",
+      "open_latent": 0,
+      "seconds": 0.3276521250081714,
+      "status": "ENUMERATED"
+    },
+    {
+      "depth": 0,
+      "kind": "control",
+      "name": "guard_positive1_production_origin2_r2",
+      "open_latent": 0,
+      "seconds": 0.27340508298948407,
+      "status": "ENUMERATED"
+    },
+    {
+      "depth": 0,
+      "kind": "control",
+      "name": "guard_positive1_production_origin3_r2",
+      "open_latent": 0,
+      "seconds": 0.34073954200721346,
+      "status": "ENUMERATED"
+    },
+    {
+      "depth": 0,
+      "kind": "control",
+      "name": "guard_positive1_production_origin4_r2",
+      "open_latent": 0,
+      "seconds": 0.3230875000008382,
+      "status": "ENUMERATED"
+    },
+    {
+      "depth": 0,
+      "kind": "control",
+      "name": "guard_positive1_mutant_origin0_r2",
+      "open_latent": 0,
+      "seconds": 0.3821579999930691,
+      "status": "ENUMERATED"
+    },
+    {
+      "depth": 0,
+      "kind": "control",
+      "name": "guard_positive1_mutant_origin1_r2",
+      "open_latent": 0,
+      "seconds": 0.39958608301822096,
+      "status": "ENUMERATED"
+    },
+    {
+      "depth": 0,
+      "kind": "control",
+      "name": "guard_positive1_mutant_origin2_r2",
+      "open_latent": 0,
+      "seconds": 0.3281541249889415,
+      "status": "ENUMERATED"
+    },
+    {
+      "depth": 0,
+      "kind": "control",
+      "name": "guard_positive1_mutant_origin3_r2",
+      "open_latent": 0,
+      "seconds": 0.3795985000033397,
+      "status": "ENUMERATED"
+    },
+    {
+      "depth": 0,
+      "kind": "control",
+      "name": "guard_positive1_mutant_origin4_r2",
+      "open_latent": 0,
+      "seconds": 0.37687633399036713,
+      "status": "ENUMERATED"
+    },
+    {
+      "depth": 0,
+      "kind": "control",
+      "name": "guard_positive2_production_origin0_r2",
+      "open_latent": 0,
+      "seconds": 0.3719949579972308,
+      "status": "ENUMERATED"
+    },
+    {
+      "depth": 0,
+      "kind": "control",
+      "name": "guard_positive2_production_origin1_r2",
+      "open_latent": 0,
+      "seconds": 0.3651732500002254,
+      "status": "ENUMERATED"
+    },
+    {
+      "depth": 0,
+      "kind": "control",
+      "name": "guard_positive2_production_origin2_r2",
+      "open_latent": 0,
+      "seconds": 0.2863427909906022,
+      "status": "ENUMERATED"
+    },
+    {
+      "depth": 0,
+      "kind": "control",
+      "name": "guard_positive2_production_origin3_r2",
+      "open_latent": 0,
+      "seconds": 0.4018330409890041,
+      "status": "ENUMERATED"
+    },
+    {
+      "depth": 0,
+      "kind": "control",
+      "name": "guard_positive2_production_origin4_r2",
+      "open_latent": 0,
+      "seconds": 0.29978525001206435,
+      "status": "ENUMERATED"
+    },
+    {
+      "depth": 0,
+      "kind": "control",
+      "name": "guard_positive2_mutant_origin0_r2",
+      "open_latent": 0,
+      "seconds": 0.3254268750024494,
+      "status": "ENUMERATED"
+    },
+    {
+      "depth": 0,
+      "kind": "control",
+      "name": "guard_positive2_mutant_origin1_r2",
+      "open_latent": 0,
+      "seconds": 0.4837449160113465,
+      "status": "ENUMERATED"
+    },
+    {
+      "depth": 0,
+      "kind": "control",
+      "name": "guard_positive2_mutant_origin2_r2",
+      "open_latent": 0,
+      "seconds": 0.3255665000178851,
+      "status": "ENUMERATED"
+    },
+    {
+      "depth": 0,
+      "kind": "control",
+      "name": "guard_positive2_mutant_origin3_r2",
+      "open_latent": 0,
+      "seconds": 0.3117392080021091,
+      "status": "ENUMERATED"
+    },
+    {
+      "depth": 0,
+      "kind": "control",
+      "name": "guard_positive2_mutant_origin4_r2",
+      "open_latent": 0,
+      "seconds": 0.31343170898617245,
+      "status": "ENUMERATED"
+    },
+    {
+      "depth": 0,
+      "kind": "control",
+      "name": "guard_positive3_production_origin0_r2",
+      "open_latent": 0,
+      "seconds": 0.31918699998641387,
+      "status": "ENUMERATED"
+    },
+    {
+      "depth": 0,
+      "kind": "control",
+      "name": "guard_positive3_production_origin1_r2",
+      "open_latent": 0,
+      "seconds": 0.40347808401566,
+      "status": "ENUMERATED"
+    },
+    {
+      "depth": 0,
+      "kind": "control",
+      "name": "guard_positive3_production_origin2_r2",
+      "open_latent": 0,
+      "seconds": 0.34806458398816176,
+      "status": "ENUMERATED"
+    },
+    {
+      "depth": 0,
+      "kind": "control",
+      "name": "guard_positive3_production_origin3_r2",
+      "open_latent": 0,
+      "seconds": 0.2900413750030566,
+      "status": "ENUMERATED"
+    },
+    {
+      "depth": 0,
+      "kind": "control",
+      "name": "guard_positive3_production_origin4_r2",
+      "open_latent": 0,
+      "seconds": 0.48321025000768714,
+      "status": "ENUMERATED"
+    },
+    {
+      "depth": 0,
+      "kind": "control",
+      "name": "guard_positive3_mutant_origin0_r2",
+      "open_latent": 0,
+      "seconds": 0.42946633300743997,
+      "status": "ENUMERATED"
+    },
+    {
+      "depth": 0,
+      "kind": "control",
+      "name": "guard_positive3_mutant_origin1_r2",
+      "open_latent": 0,
+      "seconds": 0.3652388750051614,
+      "status": "ENUMERATED"
+    },
+    {
+      "depth": 0,
+      "kind": "control",
+      "name": "guard_positive3_mutant_origin2_r2",
+      "open_latent": 0,
+      "seconds": 0.37503462500171736,
+      "status": "ENUMERATED"
+    },
+    {
+      "depth": 0,
+      "kind": "control",
+      "name": "guard_positive3_mutant_origin3_r2",
+      "open_latent": 0,
+      "seconds": 0.37045083299744874,
+      "status": "ENUMERATED"
+    },
+    {
+      "depth": 0,
+      "kind": "control",
+      "name": "guard_positive3_mutant_origin4_r2",
+      "open_latent": 0,
+      "seconds": 0.30783254202106036,
+      "status": "ENUMERATED"
+    },
+    {
+      "depth": 0,
+      "kind": "control",
+      "name": "regression_reduced0_origin0_r2",
+      "open_latent": 0,
+      "seconds": 0.5344268340268172,
+      "status": "ENUMERATED"
+    },
+    {
+      "depth": 0,
+      "kind": "control",
+      "name": "regression_reduced0_origin1_r2",
+      "open_latent": 0,
+      "seconds": 0.3417470419954043,
+      "status": "ENUMERATED"
+    },
+    {
+      "depth": 0,
+      "kind": "control",
+      "name": "regression_reduced0_origin2_r2",
+      "open_latent": 0,
+      "seconds": 0.46221429100842215,
+      "status": "ENUMERATED"
+    },
+    {
+      "depth": 0,
+      "kind": "control",
+      "name": "regression_reduced0_origin3_r2",
+      "open_latent": 0,
+      "seconds": 0.37680050000199117,
+      "status": "ENUMERATED"
+    },
+    {
+      "depth": 0,
+      "kind": "control",
+      "name": "regression_reduced0_origin4_r2",
+      "open_latent": 0,
+      "seconds": 0.3648639160091989,
+      "status": "ENUMERATED"
+    },
+    {
+      "depth": 0,
+      "kind": "control",
+      "name": "regression_reduced1_origin0_r2",
+      "open_latent": 0,
+      "seconds": 0.39943533297628164,
+      "status": "ENUMERATED"
+    },
+    {
+      "depth": 0,
+      "kind": "control",
+      "name": "regression_reduced1_origin1_r2",
+      "open_latent": 0,
+      "seconds": 0.3840224170126021,
+      "status": "ENUMERATED"
+    },
+    {
+      "depth": 0,
+      "kind": "control",
+      "name": "regression_reduced1_origin2_r2",
+      "open_latent": 0,
+      "seconds": 0.3365766660135705,
+      "status": "ENUMERATED"
+    },
+    {
+      "depth": 0,
+      "kind": "control",
+      "name": "regression_reduced1_origin3_r2",
+      "open_latent": 0,
+      "seconds": 0.4543137089931406,
+      "status": "ENUMERATED"
+    },
+    {
+      "depth": 0,
+      "kind": "control",
+      "name": "regression_reduced1_origin4_r2",
+      "open_latent": 0,
+      "seconds": 0.5343229580030311,
+      "status": "ENUMERATED"
+    },
+    {
+      "depth": 0,
+      "kind": "control",
+      "name": "regression_reduced2_origin0_r2",
+      "open_latent": 0,
+      "seconds": 0.31272304098820314,
+      "status": "ENUMERATED"
+    },
+    {
+      "depth": 0,
+      "kind": "control",
+      "name": "regression_reduced2_origin1_r2",
+      "open_latent": 0,
+      "seconds": 0.3174494160048198,
+      "status": "ENUMERATED"
+    },
+    {
+      "depth": 0,
+      "kind": "control",
+      "name": "regression_reduced2_origin2_r2",
+      "open_latent": 0,
+      "seconds": 0.38878504201420583,
+      "status": "ENUMERATED"
+    },
+    {
+      "depth": 0,
+      "kind": "control",
+      "name": "regression_reduced2_origin3_r2",
+      "open_latent": 0,
+      "seconds": 0.40933850000146776,
+      "status": "ENUMERATED"
+    },
+    {
+      "depth": 0,
+      "kind": "control",
+      "name": "regression_reduced2_origin4_r2",
+      "open_latent": 0,
+      "seconds": 0.35251445800531656,
+      "status": "ENUMERATED"
+    },
+    {
+      "depth": 0,
+      "kind": "control",
+      "name": "regression_reduced3_origin0_r2",
+      "open_latent": 0,
+      "seconds": 0.5488276249961928,
+      "status": "ENUMERATED"
+    },
+    {
+      "depth": 0,
+      "kind": "control",
+      "name": "regression_reduced3_origin1_r2",
+      "open_latent": 0,
+      "seconds": 0.34738441702211276,
+      "status": "ENUMERATED"
+    },
+    {
+      "depth": 0,
+      "kind": "control",
+      "name": "regression_reduced3_origin2_r2",
+      "open_latent": 0,
+      "seconds": 0.4621582079853397,
+      "status": "ENUMERATED"
+    },
+    {
+      "depth": 0,
+      "kind": "control",
+      "name": "regression_reduced3_origin3_r2",
+      "open_latent": 0,
+      "seconds": 0.3376289169827942,
+      "status": "ENUMERATED"
+    },
+    {
+      "depth": 0,
+      "kind": "control",
+      "name": "regression_reduced3_origin4_r2",
+      "open_latent": 0,
+      "seconds": 0.32797691601444967,
+      "status": "ENUMERATED"
+    },
+    {
+      "depth": 29,
+      "kind": "control",
+      "name": "fulltext_regression0_r2",
+      "open_latent": null,
+      "seconds": 9.460977959010052,
+      "status": "SAT"
+    },
+    {
+      "depth": 16,
+      "kind": "control",
+      "name": "fulltext_regression1_r2",
+      "open_latent": null,
+      "seconds": 5.323461332998704,
+      "status": "SAT"
+    },
+    {
+      "depth": 0,
+      "kind": "control",
+      "name": "latent_witness0_r2",
+      "open_latent": 0,
+      "seconds": 2.471767540992005,
+      "status": "SAT"
+    },
+    {
+      "depth": 0,
+      "kind": "control",
+      "name": "latent_witness1_r2",
+      "open_latent": 0,
+      "seconds": 2.4582886249991134,
+      "status": "SAT"
+    },
+    {
+      "depth": 38,
+      "kind": "pilot",
+      "name": "pilot_P4_plant0",
+      "open_latent": 344,
+      "seconds": 448.95110737503273,
+      "status": "UNKNOWN"
+    },
+    {
+      "depth": 25,
+      "kind": "pilot",
+      "name": "pilot_P4_plant1",
+      "open_latent": 341,
+      "seconds": 449.09734579198994,
+      "status": "UNKNOWN"
+    },
+    {
+      "depth": 34,
+      "kind": "pilot",
+      "name": "pilot_P4_plant2",
+      "open_latent": 343,
+      "seconds": 449.0648023330141,
+      "status": "UNKNOWN"
+    },
+    {
+      "depth": 33,
+      "kind": "pilot",
+      "name": "pilot_P4_plant3",
+      "open_latent": 0,
+      "seconds": 100.1316912920447,
+      "status": "SAT"
+    },
+    {
+      "depth": 58,
+      "kind": "time_test",
+      "name": "weak_P4_plant0_1200",
+      "open_latent": 344,
+      "seconds": 1198.7658293749555,
+      "status": "UNKNOWN"
+    }
+  ],
+  "sat_characters": 5135
+}
