@@ -125,7 +125,7 @@ A family null dies only if every retained member dies. A family is POWERED only 
 |---|---:|---:|---:|---:|---:|
 %s
 
-There are **%d member/packet/order calls: %d OPEN, %d EMPTY**. Both plants also survive the family union. k2 checker time totals%.3fs; k3 totals%.3fs; tuple-table construction totals%.3fs. These finite timings are not worst-case bounds. Open on the nulls alike supplies **no cipher evidence, no family exclusion, no readable output and no owner-gate credit**.
+There are **%d member/packet/order calls: %d OPEN, %d EMPTY**. Both plants also survive the family union. Pairs account for 18 deaths and triples for 19; the one additional triple death is LACED_SHUTTLE_05 on null0. Its synthetic core has the same glyph at body2 clocks100,102,104: literal enumeration of all16 local parity words and78,732 compatible rank tuples admits no all-equal origin triple. MEMBER_POWER1109 independently records zero members that preserve both family plants while killing at least3of4nulls. k2 checker time totals%.3fs; k3 totals%.3fs; tuple-table construction totals%.3fs. These finite timings are not worst-case bounds. Open on the nulls alike supplies **no cipher evidence, no family exclusion, no readable output and no owner-gate credit**.
 
 ## Why the Eye branch stops
 
