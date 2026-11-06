@@ -1,0 +1,23 @@
+{
+  "child_returncode": 0,
+  "child_total_seconds": 0.1908271670108661,
+  "hard_killed": false,
+  "keys": [],
+  "log": {
+    "bytes": 0,
+    "path": "generated/fs1124/outputs/diagnosis_1123_full0.log",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "outer_cap": 40,
+  "outer_seconds": 0.42168983398005366,
+  "reason": "FileNotFoundError(2, 'No such file or directory')",
+  "request": {
+    "bytes": 166,
+    "path": "generated/fs1124/inputs/diagnosis_1123_full0.request.json",
+    "sha256": "f708b08bb1052cad2c1909c247cb4895d13eee3a5354d0cc47b3c02f59170735"
+  },
+  "requested_cap": 30,
+  "seconds": 0.1908271670108661,
+  "status": "ERROR",
+  "traceback": "Traceback (most recent call last):\n  File \"/Users/vycdev/code/NoitaEyePuzzle-lane2/scripts/fs1124_worker.py\", line 8, in main\n    data=read(ROOT/p.pop('packet'));sup=dict(q=data['q'],X=[data['naming'].index(g) for g in range(83)],D=data['D'])\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/vycdev/code/NoitaEyePuzzle-lane2/scripts/fs1124_common.py\", line 18, in read\n    def read(p):return json.loads(Path(p).read_text())\n                                  ^^^^^^^^^^^^^^^^^^^\n  File \"/Users/vycdev/eyeloop/py/lib/python3.12/pathlib.py\", line 1027, in read_text\n    with self.open(mode='r', encoding=encoding, errors=errors) as f:\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/vycdev/eyeloop/py/lib/python3.12/pathlib.py\", line 1013, in open\n    return io.open(self, mode, buffering, encoding, errors, newline)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nFileNotFoundError: [Errno 2] No such file or directory: '/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/fs1123/controls/full0.json'\n"
+}
