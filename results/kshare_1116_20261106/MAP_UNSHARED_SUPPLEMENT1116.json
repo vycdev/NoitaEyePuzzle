@@ -1,0 +1,137 @@
+{
+  "comparisons": 16,
+  "different_body_map_fault_unshared_OPEN": true,
+  "mutant_binary": {
+    "bytes": 97480,
+    "path": "generated/ks1116/unshared_new_lookahead",
+    "sha256": "58a256b8b5ef478b37df8baafcf22360a76fc2bd72c9e498fdb136879452693a"
+  },
+  "mutant_source": {
+    "bytes": 9915,
+    "path": "generated/ks1116/unshared_new_lookahead.cpp",
+    "sha256": "7a0fc6154e80462316dbbddc648193fdc8da00c8799665bbac556348972f38c2"
+  },
+  "original_control_limitation": "The12originalmutant comparisons call the literal1110circuit and primarily verify the reduced adapter. This16case supplement actually removes the global map loop from Shared.propagate; no production search or frozen verdict changes. No repair or new source/solver selection.",
+  "production_source": {
+    "bytes": 9979,
+    "path": "scripts/ks1116_native.cpp",
+    "sha256": "db0761113f84d034cac8d7a5ccdabb1b62d4cba03cf86a900a4330b3755f8232"
+  },
+  "removed_loop": "for(auto&o:d.obs){uint32_t keep=0;int acts=0;for(int a=0;a<M.A;a++)if((o.letters&(1u<<a))&&(h[a]&o.acts)){keep|=1u<<a;acts|=h[a]&o.acts;}if(!keep||!acts)return false;if(keep!=o.letters){o.letters=keep;changed=true;}if(acts!=o.acts){o.acts=acts;changed=true;}if((keep&(keep-1))==0){int a=__builtin_ctz(keep),hh=h[a]&acts;if(hh!=h[a]){h[a]=hh;changed=true;}if(!hh)return false;}}",
+  "rows": [
+    {
+      "case": 0,
+      "exact": true,
+      "kind": "original_reduced",
+      "new_unshared_OPEN": true,
+      "reference_OPEN": true
+    },
+    {
+      "case": 1,
+      "exact": true,
+      "kind": "original_reduced",
+      "new_unshared_OPEN": true,
+      "reference_OPEN": true
+    },
+    {
+      "case": 2,
+      "exact": true,
+      "kind": "original_reduced",
+      "new_unshared_OPEN": true,
+      "reference_OPEN": true
+    },
+    {
+      "case": 3,
+      "exact": true,
+      "kind": "original_reduced",
+      "new_unshared_OPEN": true,
+      "reference_OPEN": true
+    },
+    {
+      "case": 4,
+      "exact": true,
+      "kind": "original_reduced",
+      "new_unshared_OPEN": true,
+      "reference_OPEN": true
+    },
+    {
+      "case": 5,
+      "exact": true,
+      "kind": "original_reduced",
+      "new_unshared_OPEN": true,
+      "reference_OPEN": true
+    },
+    {
+      "case": 6,
+      "exact": true,
+      "kind": "original_reduced",
+      "new_unshared_OPEN": true,
+      "reference_OPEN": true
+    },
+    {
+      "case": 7,
+      "exact": true,
+      "kind": "original_reduced",
+      "new_unshared_OPEN": true,
+      "reference_OPEN": true
+    },
+    {
+      "case": 8,
+      "exact": true,
+      "kind": "original_reduced",
+      "new_unshared_OPEN": true,
+      "reference_OPEN": true
+    },
+    {
+      "case": 9,
+      "exact": true,
+      "kind": "original_reduced",
+      "new_unshared_OPEN": true,
+      "reference_OPEN": true
+    },
+    {
+      "case": 10,
+      "exact": true,
+      "kind": "original_reduced",
+      "new_unshared_OPEN": true,
+      "reference_OPEN": true
+    },
+    {
+      "case": 11,
+      "exact": true,
+      "kind": "original_reduced",
+      "new_unshared_OPEN": true,
+      "reference_OPEN": true
+    },
+    {
+      "case": 0,
+      "exact": true,
+      "kind": "reset_initial_bank_pigeonhole",
+      "new_unshared_OPEN": false,
+      "reference_OPEN": false
+    },
+    {
+      "case": 1,
+      "exact": true,
+      "kind": "different_body_maps_only",
+      "new_unshared_OPEN": true,
+      "reference_OPEN": true
+    },
+    {
+      "case": 2,
+      "exact": true,
+      "kind": "exhaustively_impossible_packet",
+      "new_unshared_OPEN": true,
+      "reference_OPEN": true
+    },
+    {
+      "case": 3,
+      "exact": true,
+      "kind": "exhaustively_impossible_packet",
+      "new_unshared_OPEN": false,
+      "reference_OPEN": false
+    }
+  ],
+  "scope": "Per-body different maps need not satisfy the1110prefix-trie shared-node actions. Only identical OPEN/DEAD verdicts with the frozen1110Urelaxation are asserted.",
+  "status": "PASS"
+}
