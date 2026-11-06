@@ -1,0 +1,120 @@
+{
+  "Eye_null_seeds": [
+    1143300000,
+    1143300001,
+    1143300002,
+    1143300003
+  ],
+  "Eye_payload_reads": 0,
+  "Hstar": "Largest observed shortest flattened-prefix death among the four pilotnulls, if >=2settledUNSAT. Atmost1027, frozen beforeEye. A cap is never UNSAT.",
+  "call_cap_seconds": 10,
+  "code": [
+    {
+      "bytes": 1176,
+      "path": "scripts/pd1143_nulls.py",
+      "sha256": "1250622e4aecb11b7b453fb53cdb2a94a4c04bdbc8ba98245e3ca61fb61f2e19"
+    },
+    {
+      "bytes": 1123,
+      "path": "scripts/pd1143_readability.py",
+      "sha256": "2274e430ff8a176f4b7753b382a1539e3053a4d5a1a56c4c80a6cbee2956e541"
+    },
+    {
+      "bytes": 699,
+      "path": "scripts/pd1143_stage1.py",
+      "sha256": "e1bc473ee3530e96e9ef8f26ca9396dda8484648b58dfd74d76ce0ad5fb497a7"
+    },
+    {
+      "bytes": 6343,
+      "path": "scripts/pd1143_models.py",
+      "sha256": "291c3b060d0e6ff1501231553c608bd3a2b2ae8d0714767e3f567921ddf8d9d7"
+    },
+    {
+      "bytes": 4367,
+      "path": "scripts/pd1143_controls.py",
+      "sha256": "2119274e56424d66ce9fcbf2ee230f26e29a16f76b1f57700a5a712fe4ad9c25"
+    },
+    {
+      "bytes": 11650,
+      "path": "scripts/pd1143_eye.py",
+      "sha256": "e736f026308031c7f6507db290ff7eb643bf400836c6648d0bbba0e88554e16f"
+    },
+    {
+      "bytes": 6261,
+      "path": "scripts/pd1143_stage0.py",
+      "sha256": "463e1ba6ca86790981bc959b59accd6d2984cd9d7183952a1895600d5e64aeaa"
+    },
+    {
+      "bytes": 9274,
+      "path": "scripts/pd1143_admission.py",
+      "sha256": "13df07ea2bcc987e30fde16bf10bf24c81fb8437088219c66eb9b2ba76f5f5ae"
+    },
+    {
+      "bytes": 6402,
+      "path": "scripts/pd1143_source.py",
+      "sha256": "ac4703094255310fb1c7f0d6a24e2bf95e461c5565320695e94822a40e297c0f"
+    },
+    {
+      "bytes": 1881,
+      "path": "scripts/pd1143_freshness.py",
+      "sha256": "e03083c3c9c9de557f7c851ec2099178cb59c964f6a0f81bde65915f26010df5"
+    },
+    {
+      "bytes": 9098,
+      "path": "scripts/pd1143_campaign.py",
+      "sha256": "d01d70edc7fdd45d2c99f0fcfafba92fa425a521c2e8deb89af1afb3221b78c3"
+    },
+    {
+      "bytes": 651,
+      "path": "scripts/pd1143_consumer.py",
+      "sha256": "e750c65015a38b4d15241e33ebfd5edaa24724b62f82fc39a6c2b197f2152ed3"
+    },
+    {
+      "bytes": 2030,
+      "path": "scripts/pd1143_deferred.py",
+      "sha256": "8e28a8e9e0e8eed3112e9f5f77bbcb3cffc59c949723d1d512f8039a1a220bb1"
+    },
+    {
+      "bytes": 8385,
+      "path": "scripts/pd1143_replay.py",
+      "sha256": "01676830365b8b48d183f374696ddffbcc644c1e7eb4823e0c9230728bac0a4f"
+    },
+    {
+      "bytes": 3884,
+      "path": "scripts/pd1143_common.py",
+      "sha256": "8fa7642dca470bfe574b8d8e4c573d0495b5143e24fd69aa949c16715b22c29c"
+    }
+  ],
+  "gate_null_seeds": [
+    1143450000,
+    1143450001,
+    1143450002,
+    1143450003
+  ],
+  "gate_seeds": [
+    1143400000,
+    1143400001,
+    1143400002,
+    1143400003
+  ],
+  "owner_gate": "ForFULL_POWEREDonly,4freshplantsand4strictnulls; >=3/4same98percentpluscertifiedequivalencepasses, exactforuniqueplaintext; no readable selectednull.",
+  "owner_rule": "# Owner decision: recovery gate amended to 98% plus proven equivalence (October 27, 2026)\n\nAfter notes/RING_PLAINTEXT_IDENTIFIABILITY_20261027.md showed that ring-type near-class ciphers\nadmit thousands of ciphertext-equivalent plaintexts differing in 1-17 of 1,027 characters (so exact\nplaintext is unrecoverable in principle), the owner, asked directly by the orchestrator (Claude),\nchose \"98% + provably equivalent\". This replaces the exact-plaintext gate below. A fitted\nunknown-key recovery method passes when, in at least 3 of 4 fresh planted cases within a frozen\nbudget: at least 98% of plaintext characters are recovered correctly; every remaining difference\nfrom the planted text is certified to lie in the model's ciphertext-equivalence class (the\nalternative re-encrypts to exactly the same ciphertext under a legal key); the recovered key\nre-encrypts every message exactly; and matched null controls produce no readable text. Freeze the\nmodel, framing, solver, budget, inputs, nulls and success rule before generating the planted cases;\nseal outputs before revealing answers. Passing authorizes one actual-input run on the eyes under\nthe same frozen settings. Models whose plaintext is unique still need exact recovery to count the\nequivalence class as trivial. All other rules, including the standing owner authorization, apply.\n\n",
+  "pilot_null_seeds": "1143150000+100*catalogueindex+case(0..3)",
+  "pilot_seeds": "1143100000+100*catalogueindex+case(0,1)",
+  "power_rule": "FULL_POWEREDifbothplants>=98percentwithliteralcertifiedequivalentresidualsandall4selectednulloutputsnotA27v3readable; exactifplaintextunique. EXCLUSION_POWEREDifbothplantsSATand>=2/4nullsUNSATatsettledHstar<=1027;otherwiseWALL.",
+  "seal": "Inputcommit/pushbeforestandalonesolve. Every outputcommit/pushbeforea separate grade invocation opens answers. One executor procedural separation, no OSisolation or independenthuman claim.",
+  "selected": [
+    "NODE_RETURN",
+    "XYLEM_BRANCH",
+    "XYLEM_INTERLEAVE",
+    "XYLEM_RECOVER",
+    "EXINE_DIVISOR",
+    "EXINE_APERTURE",
+    "EXINE_RETURN"
+  ],
+  "selection": "Lexicographically smallest complete mechanical key, even if an alternative scores better. SELECTOR1076pinnedbutunused.",
+  "solver": "Complete per-phase domain intersections, exact SAT/UNSAT, lexicographically smallest full key. Standalone process receives ciphertext and design ID only, no answers. No language pruning or naming fit.",
+  "source": "Exactlypd1143_source.py; one book/keyseed, verbatimwindowsconditionedonlyonpublishedopening/copygeometryandnoadjacentdouble. No whole-source/key redraw or recovery-dependent eligibility.",
+  "source_allocation": "SOURCES1143 books0/1pilot,2..5freshgate; cases are paired across designs, not independent book cohorts.",
+  "status": "FROZEN_BEFORE_FRESH_PLANTS"
+}
