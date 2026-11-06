@@ -1,0 +1,111 @@
+{
+  "Eye_reads": 0,
+  "files": [
+    {
+      "bytes": 111007,
+      "path": "AGENTS.md",
+      "sha256": "7bad2388d3810306e9f0f691baea4176a77abc6e54a3a65b7742ada0e7202fe0"
+    },
+    {
+      "bytes": 4760,
+      "path": "scripts/m96_1141_countgate.py",
+      "sha256": "b4a409dd941aea91a08a1c7cf8b3069a0dcc2a736f69f76869028b09ad21bb03"
+    },
+    {
+      "bytes": 10866,
+      "path": "scripts/pd1143_drive_models.py",
+      "sha256": "10497d589937e27ab5df8a8c31073a96d8d47f0a29616cdff87b1b7b1b9b5f8d"
+    },
+    {
+      "bytes": 6343,
+      "path": "scripts/pd1143_models.py",
+      "sha256": "291c3b060d0e6ff1501231553c608bd3a2b2ae8d0714767e3f567921ddf8d9d7"
+    },
+    {
+      "bytes": 4124,
+      "path": "scripts/pd1143_power_solver.py",
+      "sha256": "e9240cfd7f8bdc81379ef5b8efd41ddd3f2dc274af0ae486cf55e8e1716b3aa5"
+    },
+    {
+      "bytes": 5571,
+      "path": "scripts/pd1143_drive_source.py",
+      "sha256": "7067ebf769b620ee531415d88b21dbee7f0ba13672adf7c9aa7d40c4d63e251b"
+    },
+    {
+      "bytes": 1242,
+      "path": "scripts/pd1143_drive_nulls.py",
+      "sha256": "322540bd6e015eca4c0de290d1736c6cab06409edea110a91fd48214f0d4b82f"
+    },
+    {
+      "bytes": 3219,
+      "path": "scripts/m86_1084_nulls.py",
+      "sha256": "cd3fa5cb7ce350dd3a94ab058f8c28f8cc2afa3a0b9f2bcea17dbc5edd78aa58"
+    },
+    {
+      "bytes": 1176,
+      "path": "scripts/pd1143_nulls.py",
+      "sha256": "1250622e4aecb11b7b453fb53cdb2a94a4c04bdbc8ba98245e3ca61fb61f2e19"
+    },
+    {
+      "bytes": 1123,
+      "path": "scripts/pd1143_readability.py",
+      "sha256": "2274e430ff8a176f4b7753b382a1539e3053a4d5a1a56c4c80a6cbee2956e541"
+    },
+    {
+      "bytes": 2150,
+      "path": "scripts/fs1076_readability.py",
+      "sha256": "00d66307eba842b27849dad85e87804375ab30a263c45361f31f7f29c3dabaec"
+    },
+    {
+      "bytes": 4550,
+      "path": "scripts/m74g_1014_v3.py",
+      "sha256": "04cc3e5a984e9a794178cfe67ced0d935f789912bf209a266d413e88de7b9696"
+    },
+    {
+      "bytes": 8058,
+      "path": "results/phasedrive_1143_20261106/FREEZE1143.json",
+      "sha256": "fcb38fc496154c55ad6b72c46a8f2c8f65155403998267f8140f68218232e80c"
+    },
+    {
+      "bytes": 11253,
+      "path": "results/phasedrive_1143_20261106/PROPOSALS_DRIVE1143.json",
+      "sha256": "794429b4060ebd6bffb6b829df78ff427b855237ccd3ea58ab2d3afd5f9b3160"
+    },
+    {
+      "bytes": 8892,
+      "path": "results/phasedrive_1143_20261106/GATE_INPUT_SEAL_DRIVE1143.json",
+      "sha256": "743c2f408d68ffec2767b08f54f47ea5d3596ca4f5964808301aaf6878bb838f"
+    },
+    {
+      "bytes": 9117,
+      "path": "results/phasedrive_1143_20261106/OWNER_GATE_DRIVE1143.json",
+      "sha256": "aacf22ff681a4ff0dbdb68a2803d4435c5f597619ed978649231310d13a20f26"
+    },
+    {
+      "bytes": 4299,
+      "path": "results/phasedrive_1143_20261106/SOURCES1143.json",
+      "sha256": "11620674b6e0287a0db391fb1e62c0e6108904d4ddaf457f01dfdc38ccae9c8f"
+    }
+  ],
+  "hard_awake_seconds": 12600,
+  "input_allowlist": "Exact pinned1143publicmodel/source/gate synthetic inputs; new public Gutenberg sources; committed administrative reservations. data/derived/messages.json only once in Stage5 after pushedFREEZE1147. No oldEye payload or private/historical puzzle answer.",
+  "owned_paths": [
+    "scripts/pb1147_*",
+    "results/pbank_1147_20261106/",
+    "generated/pb1147/",
+    "notes/PBANK_20261106.md",
+    "notes/pending/step1147_IDEAS_ROWS.md"
+  ],
+  "owner_rule": "# Owner decision: recovery gate amended to 98% plus proven equivalence (October 27, 2026)\n\nAfter notes/RING_PLAINTEXT_IDENTIFIABILITY_20261027.md showed that ring-type near-class ciphers\nadmit thousands of ciphertext-equivalent plaintexts differing in 1-17 of 1,027 characters (so exact\nplaintext is unrecoverable in principle), the owner, asked directly by the orchestrator (Claude),\nchose \"98% + provably equivalent\". This replaces the exact-plaintext gate below. A fitted\nunknown-key recovery method passes when, in at least 3 of 4 fresh planted cases within a frozen\nbudget: at least 98% of plaintext characters are recovered correctly; every remaining difference\nfrom the planted text is certified to lie in the model's ciphertext-equivalence class (the\nalternative re-encrypts to exactly the same ciphertext under a legal key); the recovered key\nre-encrypts every message exactly; and matched null controls produce no readable text. Freeze the\nmodel, framing, solver, budget, inputs, nulls and success rule before generating the planted cases;\nseal outputs before revealing answers. Passing authorizes one actual-input run on the eyes under\nthe same frozen settings. Models whose plaintext is unique still need exact recovery to count the\nequivalence class as trivial. All other rules, including the standing owner authorization, apply.\n\n",
+  "owner_rule_sha256": "3057ecfdfd2ef54a85611f1ff2595ef0d7c22d7540e40ec2be8d1c5d196d7984",
+  "stage_deadlines_seconds": [
+    900,
+    3000,
+    5700,
+    8100,
+    9900,
+    11700,
+    12600
+  ],
+  "start_utc": "2026-11-06T21:28:32+00:00"
+}
