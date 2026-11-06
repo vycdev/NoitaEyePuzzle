@@ -36,7 +36,7 @@ def checkpoint(label):
  subprocess.run(['git','-c','pack.threads=1','commit','-m','CORESYNTH step1135: '+label],cwd=ROOT,check=True)
  for attempt in range(20):
   if subprocess.run(['git','-c','pack.threads=1','push','origin','main'],cwd=ROOT).returncode==0:return
-  subprocess.run(['git','-c','pack.threads=1','pull','--rebase','origin','main'],cwd=ROOT,check=True)
+  subprocess.run(['git','-c','pack.threads=1','pull','--rebase','--autostash','origin','main'],cwd=ROOT,check=True)
   time.sleep(min(2+attempt,5))
  raise RuntimeError('PUSH_RETRIES_EXHAUSTED')
 def defs(path,names,ns):
