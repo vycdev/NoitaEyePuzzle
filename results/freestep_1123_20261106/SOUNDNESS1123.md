@@ -11,12 +11,9 @@ AllDifferent(X) enforces the naming bijection; AllDifferent(D) makes every edge
 symbol unique. Thus any solution decodes uniquely and reencryption is exact.
 Conversely every legal key satisfies these equations. Repeated identical edges
 can be deduplicated because their equations are identical. Auxiliary element
-indices are functionally determined by distinct D. The implemented CP-SAT
-all-solution callback deduplicates (X,q,D); solver exhaustion completes a census.
-This differs from the requested explicit key-nogood implementation and is
-recorded as an unmet implementation requirement after the mandatory stop.
-A future continuation must add the explicit nogood exhaustion check before
-claiming the requested census implementation complete. A cap is always UNKNOWN.
+indices are functionally determined by distinct D, but enumeration explicitly
+blocks (X,q,D), so auxiliary variables cannot inflate counts. Only final UNSAT
+with every preceding key blocked completes a census. A cap is always UNKNOWN.
 No language score constrains this key set.
 
 R0 is the1117ordered codebook. R1 is the full1121ADD list (56 entries). R2 is
@@ -44,3 +41,14 @@ need a legal literal witness after each single-fact deletion. If either solver
 caps, no certified exclusion or core is claimed. Independent exhaustive reduced
 enumeration and literal full-key walks are required controls. FAILED_CONTROL
 stops scientific stages; implementation repairs must be recorded.
+
+## Post-stop implementation audit
+
+The pre-control text above describes the intended explicit key-nogood census.
+The implementation was changed during development to a CP-SAT all-solution
+callback with key deduplication. That is exact finite enumeration when the
+solver exhausts, but differs from the task's requested explicit key-nogood
+implementation. The original soundness paragraph was not updated before the
+controls. This is another unmet requirement; no pilot/Eye verdict relies on it.
+A future continuation must implement explicit key-nogood exhaustion and update
+the prospective soundness document before fresh controls.

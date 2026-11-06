@@ -1,5 +1,6 @@
 """One CP-SAT puzzle model with a symbolic shared step codebook.
-No passage constraints or language pruning. Explicit nogoods enumerate only keys.
+No passage constraints or language pruning. CP callbacks deduplicate full keys.
+The task-required explicit key-nogood exhaustion check remains unimplemented.
 """
 from fs1123_catalogue import *
 from ortools.sat.python import cp_model

@@ -7,6 +7,11 @@
     "pilot": "Not called: FAILED_CONTROL rule forbids progression"
   },
   "failure": "The first full-size supplied-key conjunction asserted independent status SAT. Primary COMPLETE/1 is recorded, so the failed conjunct was the independent Z3 SAT check. Its returned status/reason were not serialized before assertion; UNSAT versus UNKNOWN is therefore not distinguished in the retained receipt. No retry after the mandatory stop.",
+  "post_stop_audit": {
+    "controls_partial": "12reduced pass;1primary supplied-key SAT; mandatory stop before the independent full result was recorded.",
+    "development_R1_at16": "CAPPED/UNKNOWN,0keys;requested180s,actual269.054s,build40.817s. No hard outer watchdog was implemented.",
+    "explicit_key_nogood_exhaustion": "Unimplemented; CP all-solution callbacks deduplicate keys. No later stage relies on an unvalidated census."
+  },
   "primary_full0": {
     "cp_status": "OPTIMAL",
     "keys": 1,
