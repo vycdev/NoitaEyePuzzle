@@ -3846,6 +3846,813 @@
       ],
       "readable_text_selected": false,
       "status": "DEAD"
+    },
+    {
+      "census": {
+        "cap": 60,
+        "keys": 0,
+        "label": "EYE_LAG_DIFFERENCE",
+        "model": "LAG_DIFFERENCE",
+        "output": {
+          "bytes": 94,
+          "path": "generated/m95_1137/outputs/EYE_LAG_DIFFERENCE.json",
+          "sha256": "313fb88ba1aeb58aa11df27ca877e9eb63fc84a0ad566f77a4c8d256d1aa6e44"
+        },
+        "seconds": 0.6280054579838179,
+        "status": "COMPLETE",
+        "tested": 27224
+      },
+      "core": {
+        "atoms": [
+          [
+            0,
+            0,
+            66
+          ],
+          [
+            0,
+            2,
+            48
+          ],
+          [
+            0,
+            3,
+            62
+          ],
+          [
+            0,
+            4,
+            13
+          ],
+          [
+            0,
+            5,
+            75
+          ],
+          [
+            0,
+            6,
+            29
+          ],
+          [
+            0,
+            7,
+            24
+          ],
+          [
+            0,
+            8,
+            61
+          ],
+          [
+            0,
+            9,
+            42
+          ],
+          [
+            0,
+            10,
+            70
+          ]
+        ],
+        "core": [
+          [
+            66,
+            null,
+            48,
+            62,
+            13,
+            75,
+            29,
+            24,
+            61,
+            42,
+            70
+          ]
+        ],
+        "final_artifacts": {
+          "input": {
+            "bytes": 49,
+            "path": "generated/m95_1137/inputs/LAG_DIFFERENCE_final_core.core.txt",
+            "sha256": "0744b741239a4b5f73745c05f392457d310c3bc88453ac1723a136e5e585d4ee"
+          },
+          "output": {
+            "bytes": 95,
+            "path": "generated/m95_1137/outputs/LAG_DIFFERENCE_final_core.core.json",
+            "sha256": "5840361e12b240b1b3ee270bb0b1b14ff6602c1ce08f76162f3f1a31eacc9c53"
+          }
+        },
+        "full_key_domain": 27224,
+        "initialcalls": [
+          {
+            "H": 7,
+            "artifacts": {
+              "input": {
+                "bytes": 35,
+                "path": "generated/m95_1137/inputs/LAG_DIFFERENCE_prefix7.core.txt",
+                "sha256": "de7df5f9d2cfde5888c0852d2073dcfa7eddf34b7e822299a1c19ee692e42e7b"
+              },
+              "output": {
+                "bytes": 228,
+                "path": "generated/m95_1137/outputs/LAG_DIFFERENCE_prefix7.core.json",
+                "sha256": "91387c521f744810f377ba9d59a1426a600aeb8db79b0f745f95cf3b73c21145"
+              }
+            },
+            "status": "SAT"
+          },
+          {
+            "H": 8,
+            "artifacts": {
+              "input": {
+                "bytes": 38,
+                "path": "generated/m95_1137/inputs/LAG_DIFFERENCE_prefix8.core.txt",
+                "sha256": "005848ce95bfc327ee598690c90a0f7002234277627be8ddd0ac8f25aac01781"
+              },
+              "output": {
+                "bytes": 237,
+                "path": "generated/m95_1137/outputs/LAG_DIFFERENCE_prefix8.core.json",
+                "sha256": "dc791fb22890b52de5c6203179559cf39ac8ddbb5c30cbfbcd2baefe9c44a0c4"
+              }
+            },
+            "status": "SAT"
+          },
+          {
+            "H": 9,
+            "artifacts": {
+              "input": {
+                "bytes": 41,
+                "path": "generated/m95_1137/inputs/LAG_DIFFERENCE_prefix9.core.txt",
+                "sha256": "b099f01da43f839adfac0aa5c92ec108642aa3ba48bf069a7dc356ee5b9dfac5"
+              },
+              "output": {
+                "bytes": 251,
+                "path": "generated/m95_1137/outputs/LAG_DIFFERENCE_prefix9.core.json",
+                "sha256": "ca796aa9818d7d5cc51029dfdede1e19e87de39be759fc14b0fec55e37d960a3"
+              }
+            },
+            "status": "SAT"
+          },
+          {
+            "H": 10,
+            "artifacts": {
+              "input": {
+                "bytes": 45,
+                "path": "generated/m95_1137/inputs/LAG_DIFFERENCE_prefix10.core.txt",
+                "sha256": "fe67cd4dfd17cfbd664c89db0bf00e32e0ce30770eb0d87ba2dc04918ec016d8"
+              },
+              "output": {
+                "bytes": 260,
+                "path": "generated/m95_1137/outputs/LAG_DIFFERENCE_prefix10.core.json",
+                "sha256": "6ea02f4dae41cc3e44796be9d7755c2712c4c4b0d49cb7fcd6c42f315d7975eb"
+              }
+            },
+            "status": "SAT"
+          },
+          {
+            "H": 11,
+            "artifacts": {
+              "input": {
+                "bytes": 48,
+                "path": "generated/m95_1137/inputs/LAG_DIFFERENCE_prefix11.core.txt",
+                "sha256": "4b7e529bcf4718fa87425d5b215dbfdc5075ba202dfa4d4e608bb1ca607078c9"
+              },
+              "output": {
+                "bytes": 95,
+                "path": "generated/m95_1137/outputs/LAG_DIFFERENCE_prefix11.core.json",
+                "sha256": "5546ce41afacea76fca52cb9e1898af97cca6513250aa770dbfec25815e47581"
+              }
+            },
+            "status": "UNSAT"
+          }
+        ],
+        "inverse_UNSAT": {
+          "nodes": 362728,
+          "seconds": 14.58360370900482,
+          "status": "UNSAT",
+          "tested": 27224
+        },
+        "model": "LAG_DIFFERENCE",
+        "native_UNSAT": {
+          "nodes": 389952,
+          "seconds": 0.2790886249858886,
+          "status": "UNSAT",
+          "tested": 27224
+        },
+        "one_cell_deletion_witnesses": [
+          {
+            "artifacts": {
+              "input": {
+                "bytes": 49,
+                "path": "generated/m95_1137/inputs/LAG_DIFFERENCE_minimality0.core.txt",
+                "sha256": "4911cce6122a2c5e254d5e5cb4a6e98593fed2b2823b5e5beff00ea957d24a35"
+              },
+              "output": {
+                "bytes": 268,
+                "path": "generated/m95_1137/outputs/LAG_DIFFERENCE_minimality0.core.json",
+                "sha256": "83646127c3945bada99fe06cdcb92633cbba41fac37bcd0f24c2f5e21c6afbf9"
+              }
+            },
+            "deleted": 0,
+            "key": [
+              2,
+              11,
+              0
+            ],
+            "plaintext": [
+              [
+                10,
+                19,
+                22,
+                21,
+                15,
+                19,
+                1,
+                0,
+                6,
+                1,
+                4
+              ]
+            ]
+          },
+          {
+            "artifacts": {
+              "input": {
+                "bytes": 49,
+                "path": "generated/m95_1137/inputs/LAG_DIFFERENCE_minimality2.core.txt",
+                "sha256": "15b44ec72f6489cb2e4278291ef17bcf7e58cb8c0b4b2126d8df8c9916bf71ad"
+              },
+              "output": {
+                "bytes": 267,
+                "path": "generated/m95_1137/outputs/LAG_DIFFERENCE_minimality2.core.json",
+                "sha256": "7dcdff8773f79e6e18185da5156d1d7e01d2e73d5c1ae17d4b3b46884f1204db"
+              }
+            },
+            "deleted": 2,
+            "key": [
+              0,
+              40,
+              1
+            ],
+            "plaintext": [
+              [
+                12,
+                7,
+                20,
+                7,
+                17,
+                3,
+                16,
+                17,
+                1,
+                1,
+                8
+              ]
+            ]
+          },
+          {
+            "artifacts": {
+              "input": {
+                "bytes": 49,
+                "path": "generated/m95_1137/inputs/LAG_DIFFERENCE_minimality3.core.txt",
+                "sha256": "1d4a77ea8276907565cee40d345b41895361e3dd5144294e93ffbde8ab4f4425"
+              },
+              "output": {
+                "bytes": 268,
+                "path": "generated/m95_1137/outputs/LAG_DIFFERENCE_minimality3.core.json",
+                "sha256": "6c98c2d8796eba3c24e0950e9ca7ae0c0c106e8412019cae119429d364c1b908"
+              }
+            },
+            "deleted": 3,
+            "key": [
+              0,
+              26,
+              3
+            ],
+            "plaintext": [
+              [
+                12,
+                8,
+                25,
+                13,
+                2,
+                7,
+                5,
+                4,
+                11,
+                20,
+                23
+              ]
+            ]
+          },
+          {
+            "artifacts": {
+              "input": {
+                "bytes": 49,
+                "path": "generated/m95_1137/inputs/LAG_DIFFERENCE_minimality4.core.txt",
+                "sha256": "acbad62080e3ec7309b4dceffae3d547eaa1f9e06b54ee657fe34f9eb7468c55"
+              },
+              "output": {
+                "bytes": 267,
+                "path": "generated/m95_1137/outputs/LAG_DIFFERENCE_minimality4.core.json",
+                "sha256": "69958a0241d916691bff53da376c9ed655b854fa07213a5ac331ec97aa31fea9"
+              }
+            },
+            "deleted": 4,
+            "key": [
+              0,
+              22,
+              0
+            ],
+            "plaintext": [
+              [
+                3,
+                24,
+                1,
+                1,
+                5,
+                16,
+                1,
+                11,
+                2,
+                26,
+                14
+              ]
+            ]
+          },
+          {
+            "artifacts": {
+              "input": {
+                "bytes": 49,
+                "path": "generated/m95_1137/inputs/LAG_DIFFERENCE_minimality5.core.txt",
+                "sha256": "43ad50da48a7e353b6719d6b0abdc84d1ecb70afe94920e9a506d5d570dc8f1a"
+              },
+              "output": {
+                "bytes": 266,
+                "path": "generated/m95_1137/outputs/LAG_DIFFERENCE_minimality5.core.json",
+                "sha256": "fb77bd5e6e5e67967f3f0f88ad961ad7424c41ad841b0dbe32dfb4f2efb3897f"
+              }
+            },
+            "deleted": 5,
+            "key": [
+              0,
+              7,
+              3
+            ],
+            "plaintext": [
+              [
+                9,
+                10,
+                10,
+                1,
+                2,
+                6,
+                13,
+                15,
+                26,
+                9,
+                20
+              ]
+            ]
+          },
+          {
+            "artifacts": {
+              "input": {
+                "bytes": 49,
+                "path": "generated/m95_1137/inputs/LAG_DIFFERENCE_minimality6.core.txt",
+                "sha256": "f948813b9f5b6a71544904ac76ce150aad20ab908cb93e3b2dc9ded6e3fa43cf"
+              },
+              "output": {
+                "bytes": 268,
+                "path": "generated/m95_1137/outputs/LAG_DIFFERENCE_minimality6.core.json",
+                "sha256": "632c0c7fc9844e296c5d7a86ffef3c43bc8251eaf107b9b4542fc8d5e7ee667c"
+              }
+            },
+            "deleted": 6,
+            "key": [
+              0,
+              28,
+              2
+            ],
+            "plaintext": [
+              [
+                26,
+                2,
+                23,
+                20,
+                21,
+                18,
+                9,
+                14,
+                22,
+                17,
+                5
+              ]
+            ]
+          },
+          {
+            "artifacts": {
+              "input": {
+                "bytes": 49,
+                "path": "generated/m95_1137/inputs/LAG_DIFFERENCE_minimality7.core.txt",
+                "sha256": "aea5cc88a197d7d0acb30ae9321b3991da3e0888fe89ad5a9b5cf018b5f11b65"
+              },
+              "output": {
+                "bytes": 269,
+                "path": "generated/m95_1137/outputs/LAG_DIFFERENCE_minimality7.core.json",
+                "sha256": "8f0010228c091b03a8879cfa105801ca317e46e6e77f8d93142974df111271ea"
+              }
+            },
+            "deleted": 7,
+            "key": [
+              0,
+              28,
+              2
+            ],
+            "plaintext": [
+              [
+                26,
+                3,
+                21,
+                23,
+                16,
+                26,
+                17,
+                6,
+                26,
+                5,
+                21
+              ]
+            ]
+          },
+          {
+            "artifacts": {
+              "input": {
+                "bytes": 49,
+                "path": "generated/m95_1137/inputs/LAG_DIFFERENCE_minimality8.core.txt",
+                "sha256": "a36ca3c367fae65be59aae4adbd0f8e980295c7489ef3e4bbddcf8602c286ea1"
+              },
+              "output": {
+                "bytes": 270,
+                "path": "generated/m95_1137/outputs/LAG_DIFFERENCE_minimality8.core.json",
+                "sha256": "210460ad07677b7ea810901d7e6c73a8079c71514deede696c246ddd9fa971c8"
+              }
+            },
+            "deleted": 8,
+            "key": [
+              0,
+              36,
+              2
+            ],
+            "plaintext": [
+              [
+                11,
+                15,
+                8,
+                11,
+                20,
+                24,
+                26,
+                13,
+                20,
+                26,
+                3
+              ]
+            ]
+          },
+          {
+            "artifacts": {
+              "input": {
+                "bytes": 49,
+                "path": "generated/m95_1137/inputs/LAG_DIFFERENCE_minimality9.core.txt",
+                "sha256": "323ad92fc0d4b45324394d00dd1497e8890b998f7ef05dd51a7ce6d8b36997f5"
+              },
+              "output": {
+                "bytes": 269,
+                "path": "generated/m95_1137/outputs/LAG_DIFFERENCE_minimality9.core.json",
+                "sha256": "4db1387d3ade933349a6553819f8a1c4205544e5840f94285a880dcfe377a3ee"
+              }
+            },
+            "deleted": 9,
+            "key": [
+              1,
+              33,
+              8
+            ],
+            "plaintext": [
+              [
+                14,
+                14,
+                0,
+                18,
+                8,
+                17,
+                12,
+                13,
+                20,
+                0,
+                25
+              ]
+            ]
+          },
+          {
+            "artifacts": {
+              "input": {
+                "bytes": 49,
+                "path": "generated/m95_1137/inputs/LAG_DIFFERENCE_minimality10.core.txt",
+                "sha256": "1c3a81d1aeaa414041ac1ef54a9e177afc4e47bfffcfa5649c8983544fb4c377"
+              },
+              "output": {
+                "bytes": 270,
+                "path": "generated/m95_1137/outputs/LAG_DIFFERENCE_minimality10.core.json",
+                "sha256": "1421b04868337b0831fa770f13e4f32ac94e7861d74e9d078dbd873bbcabcc52"
+              }
+            },
+            "deleted": 10,
+            "key": [
+              1,
+              33,
+              8
+            ],
+            "plaintext": [
+              [
+                14,
+                14,
+                0,
+                18,
+                8,
+                17,
+                12,
+                13,
+                20,
+                24,
+                0
+              ]
+            ]
+          }
+        ],
+        "scope": "All four mechanical values and6806affine names; unknown removed cells branch over all27source letters. No crib, language, copied-source or observed-history assumption.",
+        "size": 10,
+        "status": "DELETION_MINIMAL_INDEPENDENTLY_CHECKED",
+        "trials": [
+          {
+            "artifacts": {
+              "input": {
+                "bytes": 48,
+                "path": "generated/m95_1137/inputs/LAG_DIFFERENCE_delete10.core.txt",
+                "sha256": "6cdfab1d27a256100150ed01913a4e23503f625c9383a1b2defaa3cf5e45c347"
+              },
+              "output": {
+                "bytes": 270,
+                "path": "generated/m95_1137/outputs/LAG_DIFFERENCE_delete10.core.json",
+                "sha256": "c4ece6ae3d6cec1213603d891a1ed8a17af0d3183d075003f16713aa17985ac4"
+              }
+            },
+            "deleted": 10,
+            "status": "SAT"
+          },
+          {
+            "artifacts": {
+              "input": {
+                "bytes": 48,
+                "path": "generated/m95_1137/inputs/LAG_DIFFERENCE_delete9.core.txt",
+                "sha256": "7a93a651e8e0b0a3de72cd608feac3d0a9a585562a14af4a1b93c932858925e0"
+              },
+              "output": {
+                "bytes": 271,
+                "path": "generated/m95_1137/outputs/LAG_DIFFERENCE_delete9.core.json",
+                "sha256": "60ff6ade07bf4f39e37053ab513e32445e96d4295d84554599ee9f4228bf07e7"
+              }
+            },
+            "deleted": 9,
+            "status": "SAT"
+          },
+          {
+            "artifacts": {
+              "input": {
+                "bytes": 48,
+                "path": "generated/m95_1137/inputs/LAG_DIFFERENCE_delete8.core.txt",
+                "sha256": "20f1f063a110428e66cb0e7c13bc98ac91eead60f94c33fb9b673d8ad12e4a69"
+              },
+              "output": {
+                "bytes": 270,
+                "path": "generated/m95_1137/outputs/LAG_DIFFERENCE_delete8.core.json",
+                "sha256": "b862baf78d5d89f9a9d64e9bac10957985b6d624d5de6b435e640a6409fafe42"
+              }
+            },
+            "deleted": 8,
+            "status": "SAT"
+          },
+          {
+            "artifacts": {
+              "input": {
+                "bytes": 48,
+                "path": "generated/m95_1137/inputs/LAG_DIFFERENCE_delete7.core.txt",
+                "sha256": "16b041a22f14c845f5da2544f81d524f6c1c0031ca175fe553696c652c1e507f"
+              },
+              "output": {
+                "bytes": 271,
+                "path": "generated/m95_1137/outputs/LAG_DIFFERENCE_delete7.core.json",
+                "sha256": "b54989713db6299f1f87d4e67ebf1c888ac1d0825ad556a935f10153eda75445"
+              }
+            },
+            "deleted": 7,
+            "status": "SAT"
+          },
+          {
+            "artifacts": {
+              "input": {
+                "bytes": 48,
+                "path": "generated/m95_1137/inputs/LAG_DIFFERENCE_delete6.core.txt",
+                "sha256": "2839659a4ee434902492454c7a2bb49e378eb5d4bf22bf9f18d099e52b344e41"
+              },
+              "output": {
+                "bytes": 268,
+                "path": "generated/m95_1137/outputs/LAG_DIFFERENCE_delete6.core.json",
+                "sha256": "ab0aebba9500dab1b6044872759d974ca597fa51b188c2149750842e8f0fe45b"
+              }
+            },
+            "deleted": 6,
+            "status": "SAT"
+          },
+          {
+            "artifacts": {
+              "input": {
+                "bytes": 48,
+                "path": "generated/m95_1137/inputs/LAG_DIFFERENCE_delete5.core.txt",
+                "sha256": "9bc2d7b7d870f246a4a12ec83cbe276bd27d5ac961cf44cb64340cfb7ee11485"
+              },
+              "output": {
+                "bytes": 265,
+                "path": "generated/m95_1137/outputs/LAG_DIFFERENCE_delete5.core.json",
+                "sha256": "1ab1f8fc44f5982cbd09654fdfd502ea5f5c635144a515e0082556201d1ee207"
+              }
+            },
+            "deleted": 5,
+            "status": "SAT"
+          },
+          {
+            "artifacts": {
+              "input": {
+                "bytes": 48,
+                "path": "generated/m95_1137/inputs/LAG_DIFFERENCE_delete4.core.txt",
+                "sha256": "9e36cd3d8edf23ca6cffd7ef3f46dd5ff40d3848b280d41226e8b936321f28af"
+              },
+              "output": {
+                "bytes": 268,
+                "path": "generated/m95_1137/outputs/LAG_DIFFERENCE_delete4.core.json",
+                "sha256": "cf39ba0c6b76ab13ea69e20b4cb8d19ece0b5d42c523a553d9aba0b8042289f4"
+              }
+            },
+            "deleted": 4,
+            "status": "SAT"
+          },
+          {
+            "artifacts": {
+              "input": {
+                "bytes": 48,
+                "path": "generated/m95_1137/inputs/LAG_DIFFERENCE_delete3.core.txt",
+                "sha256": "38be0514d82a5a8a7298c26774f866b36cfff6071a336ad545b811f378e61788"
+              },
+              "output": {
+                "bytes": 266,
+                "path": "generated/m95_1137/outputs/LAG_DIFFERENCE_delete3.core.json",
+                "sha256": "9358e8182567e7bca8511202732b87c79686f88207b61f06a3b1ae0359c2fc4a"
+              }
+            },
+            "deleted": 3,
+            "status": "SAT"
+          },
+          {
+            "artifacts": {
+              "input": {
+                "bytes": 48,
+                "path": "generated/m95_1137/inputs/LAG_DIFFERENCE_delete2.core.txt",
+                "sha256": "582c6481260538ae84fb5f5c5d216b504deedab89ae21f771988d63820145785"
+              },
+              "output": {
+                "bytes": 267,
+                "path": "generated/m95_1137/outputs/LAG_DIFFERENCE_delete2.core.json",
+                "sha256": "303dea6000b742042eaf7c90e1a74443ee785877c6028347c902a38da8e20609"
+              }
+            },
+            "deleted": 2,
+            "status": "SAT"
+          },
+          {
+            "artifacts": {
+              "input": {
+                "bytes": 49,
+                "path": "generated/m95_1137/inputs/LAG_DIFFERENCE_delete1.core.txt",
+                "sha256": "0744b741239a4b5f73745c05f392457d310c3bc88453ac1723a136e5e585d4ee"
+              },
+              "output": {
+                "bytes": 95,
+                "path": "generated/m95_1137/outputs/LAG_DIFFERENCE_delete1.core.json",
+                "sha256": "8380177ce8e27029b58a8174b25e022fc1a58a48d343caf3d25d517b3bedde8a"
+              }
+            },
+            "deleted": 1,
+            "status": "UNSAT"
+          },
+          {
+            "artifacts": {
+              "input": {
+                "bytes": 49,
+                "path": "generated/m95_1137/inputs/LAG_DIFFERENCE_delete0.core.txt",
+                "sha256": "4911cce6122a2c5e254d5e5cb4a6e98593fed2b2823b5e5beff00ea957d24a35"
+              },
+              "output": {
+                "bytes": 269,
+                "path": "generated/m95_1137/outputs/LAG_DIFFERENCE_delete0.core.json",
+                "sha256": "f0c54aa1c2cbdc7f518da0c6b39b85ea95cef0e42f87705bf56a7520d947116a"
+              }
+            },
+            "deleted": 0,
+            "status": "SAT"
+          }
+        ]
+      },
+      "model": "LAG_DIFFERENCE",
+      "nulls": [
+        {
+          "call": {
+            "cap": 60,
+            "keys": 0,
+            "label": "EYE_LAG_DIFFERENCE_null0",
+            "model": "LAG_DIFFERENCE",
+            "output": {
+              "bytes": 94,
+              "path": "generated/m95_1137/outputs/EYE_LAG_DIFFERENCE_null0.json",
+              "sha256": "313fb88ba1aeb58aa11df27ca877e9eb63fc84a0ad566f77a4c8d256d1aa6e44"
+            },
+            "seconds": 0.6442376669729128,
+            "status": "COMPLETE",
+            "tested": 27224
+          },
+          "case": 0,
+          "seed": 1137300000,
+          "status": "DEAD"
+        },
+        {
+          "call": {
+            "cap": 60,
+            "keys": 0,
+            "label": "EYE_LAG_DIFFERENCE_null1",
+            "model": "LAG_DIFFERENCE",
+            "output": {
+              "bytes": 94,
+              "path": "generated/m95_1137/outputs/EYE_LAG_DIFFERENCE_null1.json",
+              "sha256": "313fb88ba1aeb58aa11df27ca877e9eb63fc84a0ad566f77a4c8d256d1aa6e44"
+            },
+            "seconds": 0.6672648749663495,
+            "status": "COMPLETE",
+            "tested": 27224
+          },
+          "case": 1,
+          "seed": 1137300001,
+          "status": "DEAD"
+        },
+        {
+          "call": {
+            "cap": 60,
+            "keys": 0,
+            "label": "EYE_LAG_DIFFERENCE_null2",
+            "model": "LAG_DIFFERENCE",
+            "output": {
+              "bytes": 94,
+              "path": "generated/m95_1137/outputs/EYE_LAG_DIFFERENCE_null2.json",
+              "sha256": "313fb88ba1aeb58aa11df27ca877e9eb63fc84a0ad566f77a4c8d256d1aa6e44"
+            },
+            "seconds": 0.6298835409688763,
+            "status": "COMPLETE",
+            "tested": 27224
+          },
+          "case": 2,
+          "seed": 1137300002,
+          "status": "DEAD"
+        },
+        {
+          "call": {
+            "cap": 60,
+            "keys": 0,
+            "label": "EYE_LAG_DIFFERENCE_null3",
+            "model": "LAG_DIFFERENCE",
+            "output": {
+              "bytes": 94,
+              "path": "generated/m95_1137/outputs/EYE_LAG_DIFFERENCE_null3.json",
+              "sha256": "313fb88ba1aeb58aa11df27ca877e9eb63fc84a0ad566f77a4c8d256d1aa6e44"
+            },
+            "seconds": 0.6354008750058711,
+            "status": "COMPLETE",
+            "tested": 27224
+          },
+          "case": 3,
+          "seed": 1137300003,
+          "status": "DEAD"
+        }
+      ],
+      "readable_text_selected": false,
+      "status": "DEAD"
     }
   ],
   "selected_Eye_decodes": 0
