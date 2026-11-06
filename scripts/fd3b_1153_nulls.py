@@ -7,7 +7,7 @@ import numpy as np
 
 def prepare():
  src=ROOT/'scripts/fd3b_1153_screen_metrics.cpp'
- subprocess.run(['clang++','-O2','-std=c++17','-dynamiclib',str(src),'-o',str(G/'metrics125.dylib')],check=True)
+ subprocess.run(['clang++','-O2','-std=c++17','-dynamiclib',str(src),'-o',str(G/'metrics125.dylib')],check=True,timeout=10)
 
 def detect(ct):
  assert all(0<=g<125 for g in flatten(ct))

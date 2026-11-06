@@ -7,7 +7,7 @@ def native_metrics(ct):
  # Literal1054detector on actual emitted lengths, not an assumed source clock.
  lib=G/'screen_metrics.dylib'
  if not lib.exists():
-  subprocess.run(['clang++','-O2','-std=c++17','-dynamiclib',str(ROOT/'scripts/fd3b_1153_screen_metrics.cpp'),'-o',str(lib)],check=True)
+  subprocess.run(['clang++','-O2','-std=c++17','-dynamiclib',str(ROOT/'scripts/fd3b_1153_screen_metrics.cpp'),'-o',str(lib)],check=True,timeout=10)
  def arr(xs):return (ctypes.c_int*len(xs))(*xs)
  out=(ctypes.c_int*(8+len(COPIES)))();fn=ctypes.CDLL(str(lib)).cy_metrics;fn.argtypes=[ctypes.c_void_p]*3+[ctypes.c_int,ctypes.c_void_p]
  assert fn(arr(flat(ct)),arr(list(map(len,ct))),arr(sum(map(list,COPIES),[])),len(COPIES),out)==0

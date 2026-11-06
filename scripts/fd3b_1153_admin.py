@@ -32,6 +32,8 @@ def before(stage):
     assert not row['unavailable_numerical_candidates'],row
     # Current controller/ancestors may be waiting; no other previous-stage worker.
     assert not [r for r in row['own_jobs'] if any('fd3_1150_' in a for a in r['args'])],row
+    assert not [r for r in row['own_jobs'] if r['pid']!=os.getpid()],('ANOTHER_OWNED_FOREGROUND_WORKER',row)
+    row['active_numerical_children_before_launch']=0
     with (R/'PROCESS1153.jsonl').open('a') as f:f.write(json.dumps(row|dict(stage=stage))+'\n')
     return clock(stage)
 

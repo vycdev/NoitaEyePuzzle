@@ -1,7 +1,7 @@
 """Exact joint keyed-layer and literal compression parsing; no Eye import."""
 from fd3b_1153_models import *
 
-def build():subprocess.run(['clang++','-O3','-std=c++17',str(ROOT/'scripts/fd3b_1153_huff.cpp'),'-o',str(G/'huffsolve')],check=True)
+def build():subprocess.run(['clang++','-O3','-std=c++17',str(ROOT/'scripts/fd3b_1153_huff.cpp'),'-o',str(G/'huffsolve')],check=True,timeout=10)
 def binary_keys(ct,layer):
  # Necessary complete intersection of each phase's six-bit raw alphabet.
  if layer.startswith('ADD'):
