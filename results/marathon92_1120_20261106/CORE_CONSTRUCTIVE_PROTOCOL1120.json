@@ -1,0 +1,23 @@
+{
+  "algorithm": "Bounded coordinate-swap search supplies SAT witnesses only; every witness is literally checked. Small instances enumerate all permutations/reset coordinates. UNSAT deletions still require the unchanged exact native cert oracle, and final UNSAT requires independent forward-chart literal enumeration.",
+  "binary": {
+    "bytes": 38240,
+    "path": "generated/m92_1120/core_witness",
+    "sha256": "ed799af37aca6d631596de64c9e8773c6ab83c086ecbabe4d24f78d6d2a02932"
+  },
+  "deadline_awake": 11100,
+  "no_Eye_census_or_decode": true,
+  "sources": [
+    {
+      "bytes": 3642,
+      "path": "scripts/m92_1120_core_witness.cpp",
+      "sha256": "4d138505761136e9ee6ef0c115969c46d57bcbe9b6fe5dc51154b3f194abf070"
+    },
+    {
+      "bytes": 6162,
+      "path": "scripts/m92_1120_core_sat.py",
+      "sha256": "c11c9dce9b9bbefb62f8d8d898f96d27a1d56c0bc20ed2b18b183de88f30e976"
+    }
+  ],
+  "status": "PROOF_COMPLETION_ONLY"
+}
