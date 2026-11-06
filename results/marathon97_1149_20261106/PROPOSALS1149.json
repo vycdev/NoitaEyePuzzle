@@ -1,0 +1,331 @@
+{
+  "Eye_imports": 0,
+  "admission_order": [
+    "83label bound",
+    "UNARY_SCREEN1100 F",
+    "1054labelling invariant with1085transport",
+    "CORESCREEN2 ordered applicable cores",
+    "MASKSAT1133",
+    "committed opening tree",
+    "COUNTGATE1141"
+  ],
+  "chart_formula": "For b=0identity. Otherwise e=first odd integer>=2b+1 coprime82; chart_b(x)=((x+3b)^e+b^2)mod83. Unknown output sigma is outside this chart where specified.",
+  "designs": [
+    {
+      "copy_transport_1086": "Copied text rotates each letter class by its entry-count difference; a fixed per-copy bijection exists. Public body charts can make transports noncommuting.",
+      "decode_consumer": "Exact shared permutation plus per-letter occurrence-counter SAT; no unknown P_ECHO/P_PAIR bank.",
+      "development_seeds": [
+        1149010000,
+        1149010001
+      ],
+      "family": "homophonic",
+      "id": "H_CYCLE",
+      "index": 0,
+      "mechanism": "An arbitrary83glyph permutation labels27disjoint letter classes of sizes4,4,3,...,3. Each letter has its own initially zero cyclic occurrence counter; emit its current homophone then increment that counter.",
+      "novelty": "EXTENSION",
+      "paid_key_bits": "log2(83!)",
+      "paid_key_count": "83!",
+      "persona": "phyllotaxis botanist",
+      "rank": 1,
+      "source_contract": "One fixed public-prose development book and one key draw per seed. Use literal normalized windows under the committed opening/copy source joins; offset selection may test declared forks, mask and no adjacent equal ciphertexts, but never1054flatness/detector scores, recovery or key-domain sizes. If its finite window domain fails, preserve the failure and reject this source contract. Nomenclators tokenize the public book before joining windows and report token and expanded-character framing separately."
+    },
+    {
+      "copy_transport_1086": "For a copy, arbitrary independent choices need not preserve equality patterns; this is the stochastic counterproposal, tested rather than assumed.",
+      "decode_consumer": "Exact homophonic legality; explicitly price the whole choice tape and quotient its global12fold gauge.",
+      "development_seeds": [
+        1149010000,
+        1149010001
+      ],
+      "family": "homophonic",
+      "id": "H_IID",
+      "index": 1,
+      "mechanism": "Same disjoint classes, but a genuinely paid independent choice inZ12 at every flattened output selects choice mod class size. No PRNG expansion.",
+      "novelty": "EXTENSION",
+      "paid_key_bits": "log2(83!*12^1027)",
+      "paid_key_count": "83!*12^1027",
+      "persona": "phyllotaxis botanist",
+      "rank": 2,
+      "source_contract": "One fixed public-prose development book and one key draw per seed. Use literal normalized windows under the committed opening/copy source joins; offset selection may test declared forks, mask and no adjacent equal ciphertexts, but never1054flatness/detector scores, recovery or key-domain sizes. If its finite window domain fails, preserve the failure and reject this source contract. Nomenclators tokenize the public book before joining windows and report token and expanded-character framing separately."
+    },
+    {
+      "copy_transport_1086": "Repeated source has deterministic local increments. A copy shifts each per-letter entry counter, producing a classwise bijection; body charts supply nonidentity transport.",
+      "decode_consumer": "Exact shared permutation plus context/counter SAT.",
+      "development_seeds": [
+        1149010000,
+        1149010001
+      ],
+      "family": "homophonic",
+      "id": "H_CONTEXT",
+      "index": 2,
+      "mechanism": "Disjoint letter classes; emit counter then advance that letter by1+previous source rank, modulo its class size. Previous rank initially0 and reset each body.",
+      "novelty": "EXTENSION",
+      "paid_key_bits": "log2(83!)",
+      "paid_key_count": "83!",
+      "persona": "phyllotaxis botanist",
+      "rank": 3,
+      "source_contract": "One fixed public-prose development book and one key draw per seed. Use literal normalized windows under the committed opening/copy source joins; offset selection may test declared forks, mask and no adjacent equal ciphertexts, but never1054flatness/detector scores, recovery or key-domain sizes. If its finite window domain fails, preserve the failure and reject this source contract. Nomenclators tokenize the public book before joining windows and report token and expanded-character framing separately."
+    },
+    {
+      "copy_transport_1086": "Identical token passages yield identical raw glyphs. The public body charts transport them by one nonidentity bijection; character copies crossing token boundaries are a declared risk.",
+      "decode_consumer": "Exact dictionary token decoder and unknown glyph-token assignment; output unit is a token, with expanded A27 text length reported separately.",
+      "development_seeds": [
+        1149010000,
+        1149010001
+      ],
+      "family": "nomenclator",
+      "id": "N_WORD",
+      "index": 3,
+      "mechanism": "27literal characters plus56most frequent whole-word-with-trailing-space tokens in the pinned training text. Greedy longest tokenization; arbitrary83glyph token permutation.",
+      "novelty": "NEW",
+      "paid_key_bits": "log2(83!)",
+      "paid_key_count": "83!",
+      "persona": "cuneiform ration-tablet accountant",
+      "rank": 4,
+      "source_contract": "One fixed public-prose development book and one key draw per seed. Use literal normalized windows under the committed opening/copy source joins; offset selection may test declared forks, mask and no adjacent equal ciphertexts, but never1054flatness/detector scores, recovery or key-domain sizes. If its finite window domain fails, preserve the failure and reject this source contract. Nomenclators tokenize the public book before joining windows and report token and expanded-character framing separately."
+    },
+    {
+      "copy_transport_1086": "Matched greedy boundaries give identical raw token passages and fixed chart transport. A shifted character start can change segmentation and is explicitly tested.",
+      "decode_consumer": "Exact variable-length token segmentation/assignment consumer, never a27output alphabet claim.",
+      "development_seeds": [
+        1149010000,
+        1149010001
+      ],
+      "family": "nomenclator",
+      "id": "N_BIGRAM",
+      "index": 4,
+      "mechanism": "27literal characters plus56most frequent ordered two-character tokens in pinned prose; greedily take a listed bigram, otherwise one literal. Arbitrary83glyph token permutation.",
+      "novelty": "NEW",
+      "paid_key_bits": "log2(83!)",
+      "paid_key_count": "83!",
+      "persona": "phonotactic syllabification researcher",
+      "rank": 5,
+      "source_contract": "One fixed public-prose development book and one key draw per seed. Use literal normalized windows under the committed opening/copy source joins; offset selection may test declared forks, mask and no adjacent equal ciphertexts, but never1054flatness/detector scores, recovery or key-domain sizes. If its finite window domain fails, preserve the failure and reject this source contract. Nomenclators tokenize the public book before joining windows and report token and expanded-character framing separately."
+    },
+    {
+      "copy_transport_1086": "Copied source at offset d translates sites by d. Its complete transport is sigma chart_j T_d chart_i^-1 sigma^-1; these maps need not commute.",
+      "decode_consumer": "Exact arbitrary83!naming legality by intersecting each glyph initial-site domain then bipartite matching; recover all plaintext with a frozen selection rule.",
+      "development_seeds": [
+        1149010000,
+        1149010001
+      ],
+      "family": "Trithemius83",
+      "id": "T_LINEAR",
+      "index": 5,
+      "mechanism": "Source rank a emits sigma[chart_b,t((a+t)mod83)]; chart identity before49 and the fixed public nonlinear body chart afterward. Reset t=0 each body.",
+      "novelty": "EXTENSION",
+      "paid_key_bits": "log2(83!)",
+      "paid_key_count": "83!",
+      "persona": "quasar microlensing analyst",
+      "rank": 6,
+      "source_contract": "One fixed public-prose development book and one key draw per seed. Use literal normalized windows under the committed opening/copy source joins; offset selection may test declared forks, mask and no adjacent equal ciphertexts, but never1054flatness/detector scores, recovery or key-domain sizes. If its finite window domain fails, preserve the failure and reject this source contract. Nomenclators tokenize the public book before joining windows and report token and expanded-character framing separately."
+    },
+    {
+      "copy_transport_1086": "A time-dependent offset generally breaks copied equality patterns. Nonidentity transport exists only if the realized repeated-letter constraints admit it; no general transport is asserted.",
+      "decode_consumer": "Exact outer coefficient enumeration with the same arbitrary-permutation matching consumer.",
+      "development_seeds": [
+        1149010000,
+        1149010001
+      ],
+      "family": "Trithemius83",
+      "id": "T_POLY",
+      "index": 6,
+      "mechanism": "Unknown slope1..82 and two coefficients0..82: schedule h(t)=u*t+v*t^2+w*t^3 mod83. No constant term (absorbed by sigma). Same public body charts.",
+      "novelty": "EXTENSION",
+      "paid_key_bits": "log2(83!*82*83^2)",
+      "paid_key_count": "83!*82*83^2",
+      "persona": "quasar microlensing analyst",
+      "rank": 7,
+      "source_contract": "One fixed public-prose development book and one key draw per seed. Use literal normalized windows under the committed opening/copy source joins; offset selection may test declared forks, mask and no adjacent equal ciphertexts, but never1054flatness/detector scores, recovery or key-domain sizes. If its finite window domain fails, preserve the failure and reject this source contract. Nomenclators tokenize the public book before joining windows and report token and expanded-character framing separately."
+    },
+    {
+      "copy_transport_1086": "Same-parity copied pairs encrypt identically before charts, hence componentwise fixed chart transport. Opposite-parity copies and odd opening forks are genuine obstacles to be measured.",
+      "decode_consumer": "Exact shared-round-function SAT; both functions are unknown, not small seeds or supplied tables.",
+      "development_seeds": [
+        1149010000,
+        1149010001
+      ],
+      "family": "Feistel83",
+      "id": "F2",
+      "index": 7,
+      "mechanism": "Two additive Feistel rounds on pairs inF83^2, each with a fully paid arbitrary83entry round function. Round(x,y)=(y,x+f(y)). Odd final source rank is copied. Apply the fixed per-site body chart then common unknown-free numeric labels.",
+      "novelty": "NEW",
+      "paid_key_bits": "log2(83^166)",
+      "paid_key_count": "83^166",
+      "persona": "reversible logic circuit synthesist",
+      "rank": 8,
+      "source_contract": "One fixed public-prose development book and one key draw per seed. Use literal normalized windows under the committed opening/copy source joins; offset selection may test declared forks, mask and no adjacent equal ciphertexts, but never1054flatness/detector scores, recovery or key-domain sizes. If its finite window domain fails, preserve the failure and reject this source contract. Nomenclators tokenize the public book before joining windows and report token and expanded-character framing separately."
+    },
+    {
+      "copy_transport_1086": "Aligned blocks have exact chart transport; odd shifted copies and prefix influence are explicit risks.",
+      "decode_consumer": "Exact shared three-round-table SAT and physical inverse replay.",
+      "development_seeds": [
+        1149010000,
+        1149010001
+      ],
+      "family": "Feistel83",
+      "id": "F3",
+      "index": 8,
+      "mechanism": "Three additive Feistel rounds on pairs; three independent arbitrary83entry round functions; identity odd residual and public body charts.",
+      "novelty": "NEW",
+      "paid_key_bits": "log2(83^249)",
+      "paid_key_count": "83^249",
+      "persona": "reversible logic circuit synthesist",
+      "rank": 9,
+      "source_contract": "One fixed public-prose development book and one key draw per seed. Use literal normalized windows under the committed opening/copy source joins; offset selection may test declared forks, mask and no adjacent equal ciphertexts, but never1054flatness/detector scores, recovery or key-domain sizes. If its finite window domain fails, preserve the failure and reject this source contract. Nomenclators tokenize the public book before joining windows and report token and expanded-character framing separately."
+    },
+    {
+      "copy_transport_1086": "Four-cell aligned copies have componentwise chart transport; partial blocks and shifted starts may destroy it.",
+      "decode_consumer": "Exact shared vector-round-table SAT; unused key entries are quantified rather than guessed.",
+      "development_seeds": [
+        1149010000,
+        1149010001
+      ],
+      "family": "Feistel83",
+      "id": "F_WIDE",
+      "index": 9,
+      "mechanism": "Two Feistel rounds on two-cell halves in(F83^2)^2; arbitrary vector functions on all83^2half-blocks. Final short block copied. Public body charts act per cell.",
+      "novelty": "NEW",
+      "paid_key_bits": "log2((83^2)^(2*83^2))",
+      "paid_key_count": "(83^2)^(2*83^2)",
+      "persona": "reversible logic circuit synthesist",
+      "rank": 10,
+      "source_contract": "One fixed public-prose development book and one key draw per seed. Use literal normalized windows under the committed opening/copy source joins; offset selection may test declared forks, mask and no adjacent equal ciphertexts, but never1054flatness/detector scores, recovery or key-domain sizes. If its finite window domain fails, preserve the failure and reject this source contract. Nomenclators tokenize the public book before joining windows and report token and expanded-character framing separately."
+    },
+    {
+      "copy_transport_1086": "Copy transport requires entry-clock stream differences to be constant on repeated source sites. This is a measured requirement, not a consequence of invertibility.",
+      "decode_consumer": "Exact linear seed constraints plus arbitrary A27 source membership; prove observable-state rank and use exact modular SAT.",
+      "development_seeds": [
+        1149010000,
+        1149010001
+      ],
+      "family": "cellular stream",
+      "id": "CA_LINEAR",
+      "index": 10,
+      "mechanism": "83cell ring overF83 with a fully paid initial field value at every cell. Emit source+cell0, then simultaneous update x_j=x_(j-1)+2*x_j+3*x_(j+1). Reset seed each body; public body charts.",
+      "novelty": "NEW",
+      "paid_key_bits": "log2(83^83)",
+      "paid_key_count": "83^83",
+      "persona": "quasar microlensing analyst",
+      "rank": 11,
+      "source_contract": "One fixed public-prose development book and one key draw per seed. Use literal normalized windows under the committed opening/copy source joins; offset selection may test declared forks, mask and no adjacent equal ciphertexts, but never1054flatness/detector scores, recovery or key-domain sizes. If its finite window domain fails, preserve the failure and reject this source contract. Nomenclators tokenize the public book before joining windows and report token and expanded-character framing separately."
+    },
+    {
+      "copy_transport_1086": "The reversible state alone does not transport output labels. The copied-passage equality-partition test decides the proposed additive stream contract.",
+      "decode_consumer": "Exact bounded nonlinear field-state SAT; reverse update is algebraically explicit.",
+      "development_seeds": [
+        1149010000,
+        1149010001
+      ],
+      "family": "cellular stream",
+      "id": "CA_REV",
+      "index": 11,
+      "mechanism": "Second-order reversible41cell ring overF83: next_j=old_j+current_(j-1)+current_j^2+3*current_(j+1). Fully paid pair of initial41cell states. Emit source+current0; then simultaneous shift(old,current)=(current,next); public charts.",
+      "novelty": "NEW",
+      "paid_key_bits": "log2(83^82)",
+      "paid_key_count": "83^82",
+      "persona": "reversible logic circuit synthesist",
+      "rank": 12,
+      "source_contract": "One fixed public-prose development book and one key draw per seed. Use literal normalized windows under the committed opening/copy source joins; offset selection may test declared forks, mask and no adjacent equal ciphertexts, but never1054flatness/detector scores, recovery or key-domain sizes. If its finite window domain fails, preserve the failure and reject this source contract. Nomenclators tokenize the public book before joining windows and report token and expanded-character framing separately."
+    },
+    {
+      "copy_transport_1086": "A copied block sees a time-dependent stream; preservation of each repeated-letter relation is tested. Seven-bit reduction can be biased and is not claimed uniform.",
+      "decode_consumer": "Exact Boolean rule30 circuit plus A27 membership, never a seven-label alphabet shortcut.",
+      "development_seeds": [
+        1149010000,
+        1149010001
+      ],
+      "family": "cellular stream",
+      "id": "CA_RULE30",
+      "index": 12,
+      "mechanism": "Elementary binary rule30 on an83cell ring, all83initial bits paid. Read seven cells as an integer modulo83, add to source rank mod83, chart, update all bits and reset per body.",
+      "novelty": "NEW",
+      "paid_key_bits": "log2(2^83)",
+      "paid_key_count": "2^83",
+      "persona": "quasar microlensing analyst",
+      "rank": 13,
+      "source_contract": "One fixed public-prose development book and one key draw per seed. Use literal normalized windows under the committed opening/copy source joins; offset selection may test declared forks, mask and no adjacent equal ciphertexts, but never1054flatness/detector scores, recovery or key-domain sizes. If its finite window domain fails, preserve the failure and reject this source contract. Nomenclators tokenize the public book before joining windows and report token and expanded-character framing separately."
+    },
+    {
+      "copy_transport_1086": "Copies need compatible stream differences on repeats; public book address and source copy are separate assumptions, checked explicitly.",
+      "decode_consumer": "Exact finite start/stride enumeration with permutation matching; every address is a paid dial-free book parameter.",
+      "development_seeds": [
+        1149010000,
+        1149010001
+      ],
+      "family": "book stream",
+      "id": "B_RUNNING",
+      "index": 13,
+      "mechanism": "Pin one public book. Hash each normalized word by h=27*h+(letter+1)mod83. A paid start and coprime stride select a circular word stream; add its residue to source and apply fixed body chart then unknown83glyph sigma.",
+      "novelty": "NEW",
+      "paid_key_bits": "log2(M*phi(M)*83!)",
+      "paid_key_count": "M*phi(M)*83!",
+      "persona": "cuneiform ration-tablet accountant",
+      "rank": 14,
+      "source_contract": "One fixed public-prose development book and one key draw per seed. Use literal normalized windows under the committed opening/copy source joins; offset selection may test declared forks, mask and no adjacent equal ciphertexts, but never1054flatness/detector scores, recovery or key-domain sizes. If its finite window domain fails, preserve the failure and reject this source contract. Nomenclators tokenize the public book before joining windows and report token and expanded-character framing separately."
+    },
+    {
+      "copy_transport_1086": "Each letter cycles through its book addresses; identical copies admit a classwise rotation, subsequently transported by fixed charts.",
+      "decode_consumer": "Exact finite public-offset and affine-address enumeration, followed by physical per-letter address replay.",
+      "development_seeds": [
+        1149010000,
+        1149010001
+      ],
+      "family": "book address",
+      "id": "B_ADDRESS",
+      "index": 14,
+      "mechanism": "For each paid public-text character offset build83addresses by taking the first3occurrences of everyA27letter, then the next occurrence of a and b. Select addresses by per-letter occurrence count. A paid affine address renaming has82*83choices; public body charts.",
+      "novelty": "EXTENSION",
+      "paid_key_bits": "log2(M*6806)",
+      "paid_key_count": "M*6806",
+      "persona": "cuneiform ration-tablet accountant",
+      "rank": 15,
+      "source_contract": "One fixed public-prose development book and one key draw per seed. Use literal normalized windows under the committed opening/copy source joins; offset selection may test declared forks, mask and no adjacent equal ciphertexts, but never1054flatness/detector scores, recovery or key-domain sizes. If its finite window domain fails, preserve the failure and reject this source contract. Nomenclators tokenize the public book before joining windows and report token and expanded-character framing separately."
+    },
+    {
+      "copy_transport_1086": "Copied source differences repeat after the first cell, but cannot give a universal nonidentity relabelling under the fixed output substitution.",
+      "decode_consumer": "Exact difference-domain chain and global permutation solver; test its output bound before building a recovery arm.",
+      "development_seeds": [
+        1149010000,
+        1149010001
+      ],
+      "family": "difference code",
+      "id": "D_DIFFERENCE",
+      "index": 15,
+      "mechanism": "Emit sigma[(a_t-a_(t-1))mod83], previous rank0 at reset, with no packing or time-varying output chart.",
+      "novelty": "EXTENSION",
+      "paid_key_bits": "log2(83!)",
+      "paid_key_count": "83!",
+      "persona": "phonotactic syllabification researcher",
+      "rank": 16,
+      "source_contract": "One fixed public-prose development book and one key draw per seed. Use literal normalized windows under the committed opening/copy source joins; offset selection may test declared forks, mask and no adjacent equal ciphertexts, but never1054flatness/detector scores, recovery or key-domain sizes. If its finite window domain fails, preserve the failure and reject this source contract. Nomenclators tokenize the public book before joining windows and report token and expanded-character framing separately."
+    }
+  ],
+  "development_note": "Training books reused openly for admission, not fresh pilot/gate books or recovery credit.",
+  "framing": "Nine opener-stripped bodies of lengths98,102,117,101,136,123,118,119,113; clock0reset; c0not read. Public charts are inherited non-affine bijections, identity before49, with no fitted bank, copy clock or new phase dial.",
+  "owner_rule": "At least3of4fresh plants>=98%; all residuals legal ciphertext alternatives and exact reencryption; all matched nulls unreadable. Unique plaintext requires exact recovery.",
+  "post_admission_requirements": "Per admitted design: exact full consumer,>=6reduced exhaustive packets,2independently proved UNSAT faults,disabled-mechanism mutant,64iid and64separate opening-conditioned bands. No Eye access until FREEZE1149 is pushed.",
+  "ranking": "Catalogue order is provisional cheapness/plausibility. Rank admitted complete consumers prospectively before up to6pilots. No outcome-based refill.",
+  "reserved_families": [
+    "QTRIFID125",
+    "HILL5",
+    "HILL83",
+    "unknown-bankP_ECHO/P_PAIR",
+    "Huffman",
+    "LZ",
+    "arithmetic coding"
+  ],
+  "source_alphabet": "A27 lowercase a-z plus space. Nomenclator tokens expand to literalA27strings, variable-length character framing explicitly separate.",
+  "source_books": [
+    {
+      "bytes": 135508,
+      "path": "generated/m97_1149/books/TRAIN11.txt",
+      "sha256": "c7172a25460df6168670a3ac6c778482feb23546fabf24d05ba9d19dbb9256c8"
+    },
+    {
+      "bytes": 407719,
+      "path": "generated/m97_1149/books/TRAIN84.txt",
+      "sha256": "be90ec7c7437871c4440f4a40f56e89665876053089719d049c35dfa8637779f"
+    }
+  ],
+  "status": "FROZEN_BEFORE_DEVELOPMENT"
+}

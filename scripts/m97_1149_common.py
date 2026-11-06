@@ -7,6 +7,7 @@ G = ROOT/'generated/m97_1149'
 R = ROOT/'results/marathon97_1149_20261106'
 for p in (G,R,G/'tmp',G/'cache',G/'development',G/'books'):
     p.mkdir(parents=True, exist_ok=True)
+(G/'.gitignore').write_text('*\n')
 for k in ('OMP_NUM_THREADS','OPENBLAS_NUM_THREADS','MKL_NUM_THREADS','VECLIB_MAXIMUM_THREADS','NUMEXPR_NUM_THREADS','BLIS_NUM_THREADS','UV_THREADPOOL_SIZE','RAYON_NUM_THREADS'):
     os.environ[k] = '1'
 os.environ.update(TMPDIR=str(G/'tmp'),TMP=str(G/'tmp'),TEMP=str(G/'tmp'),XDG_CACHE_HOME=str(G/'cache'),CLANG_MODULE_CACHE_PATH=str(G/'cache/clang'),PYTHONDONTWRITEBYTECODE='1')
@@ -41,7 +42,8 @@ def checkpoint(label,ledger=False):
     if ledger:
         subprocess.run([sys.executable,'scripts/build_research_map.py'],cwd=ROOT,check=True)
         subprocess.run(['node','tests/test_research_map.cjs'],cwd=ROOT,check=True)
-        paths+=['notes/IDEAS.md','README.md','data/research-map.json','research-map.html','notes/pending/step1143_IDEAS_ROWS.md','notes/pending/step1145_IDEAS_ROWS.md']
+        paths+=['notes/IDEAS.md','README.md','data/research-map.json','research-map.html']
+        paths += [p for p in ('notes/pending/step1143_IDEAS_ROWS.md','notes/pending/step1145_IDEAS_ROWS.md') if (ROOT/p).exists() or subprocess.check_output(['git','ls-files','--',p],cwd=ROOT).strip()]
     subprocess.run(['git','add','-A','--',*paths],cwd=ROOT,check=True)
     subprocess.run([sys.executable,'scripts/check_artifact_budget.py'],cwd=ROOT,check=True)
     subprocess.run(['git','diff','--cached','--check'],cwd=ROOT,check=True)
