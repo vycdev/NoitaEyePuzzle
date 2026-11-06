@@ -8,7 +8,7 @@ from lt1105_facts import *
 from ortools.sat.python import cp_model
 
 def build(m,ct,facts=None,assumptions=False,supplied=None,injective=False):
- facts=[(b,t) for b,row in enumerate(ct) for t in range(len(row))] if facts is None else list(facts);factset=set(facts);n=m['n'];model=cp_model.CpModel();ys=sorted({ct[b][t] for b,t in facts});positions={y:model.new_int_var(0,n-1,f'site_{y}') for y in ys};counters=[];bits=[];guards={};observed_bybody=collections.defaultdict(list)
+ facts=[(b,t) for b,row in enumerate(ct) for t in range(len(row))] if facts is None else list(facts);factset=set(facts);n=m['n'];model=cp_model.CpModel();ys=sorted({ct[b][t] for b,t in facts});positions={y:model.new_int_var(0,n-1,f'site_{y}') for y in ys};counters=[];bits=[];guards={};onehot={};observed_bybody=collections.defaultdict(list)
  for b,t in facts:observed_bybody[b].append(t)
  if injective:model.add_all_different(list(positions.values()))
  if supplied is not None:
@@ -16,12 +16,19 @@ def build(m,ct,facts=None,assumptions=False,supplied=None,injective=False):
  for b in range(len(ct)):
   h=max(observed_bybody[b],default=-1)+1;ks=[model.new_int_var(0,t,f'k_{b}_{t}') for t in range(h+1)];model.add(ks[0]==0);bb=[];p=charts(n,tuple(m['bank']),m['switch'],b);iv=[p.index(x) for x in range(n)];inverse_vars={}
   for t in range(h):
-   bit=model.new_bool_var(f'tick_{b}_{t}');z=model.new_int_var_from_domain(cp_model.Domain.from_values(m['bank']),f'offset_{b}_{t}');model.add_allowed_assignments([z,bit],[(x,int(a in m['R'])) for a,x in enumerate(m['bank'])]);model.add(ks[t+1]==ks[t]+bit);bb.append(bit)
+   bit=model.new_bool_var(f'tick_{b}_{t}');z=model.new_int_var_from_domain(cp_model.Domain.from_values(m['bank']),f'offset_{b}_{t}');
+   if len(m['R'])==1:
+    target=m['bank'][m['R'][0]];model.add(z==target).only_enforce_if(bit);model.add(z!=target).only_enforce_if(bit.Not())
+   else:model.add_allowed_assignments([z,bit],[(x,int(a in m['R'])) for a,x in enumerate(m['bank'])])
+   model.add(ks[t+1]==ks[t]+bit);bb.append(bit)
    if (b,t) not in factset:continue
    y=ct[b][t];u=positions[y]
    if t>=m['switch'] and b:
     if y not in inverse_vars:
-     uvar=model.new_int_var(0,n-1,f'inverse_{b}_{y}');model.add_element(positions[y],iv,uvar);inverse_vars[y]=uvar
+
+     if y not in onehot:
+      flags=[model.new_bool_var(f'at_{y}_{x}') for x in range(n)];model.add_map_domain(positions[y],flags);onehot[y]=flags
+     uvar=model.new_int_var(0,n-1,f'inverse_{b}_{y}');model.add(uvar==sum(iv[x]*flag for x,flag in enumerate(onehot[y])));inverse_vars[y]=uvar
     u=inverse_vars[y]
    wrap=model.new_int_var(-2*len(ct[b])//n-2,2,f'wrap_{b}_{t}');con=model.add(u-t-ks[t]==z+n*wrap)
    if assumptions:
@@ -30,7 +37,7 @@ def build(m,ct,facts=None,assumptions=False,supplied=None,injective=False):
  return model,positions,bits,counters,guards
 
 def solver(cap):
- s=cp_model.CpSolver();s.parameters.num_search_workers=1;s.parameters.max_time_in_seconds=cap;s.parameters.random_seed=1105;s.parameters.log_search_progress=False;return s
+ s=cp_model.CpSolver();s.parameters.num_search_workers=1;s.parameters.max_time_in_seconds=cap;s.parameters.random_seed=1105;s.parameters.log_search_progress=False;s.parameters.cp_model_probing_level=0;s.parameters.symmetry_level=0;s.parameters.linearization_level=0;return s
 
 def check_schedule(m,ct,schedule,facts=None):
  # Compute exactly the unary domains of a supplied binary tick schedule.
