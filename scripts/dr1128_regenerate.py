@@ -1,4 +1,6 @@
 """Synthetic-only seed replay; no Eye input, source fetch, solver or Git mutation."""
+import sys
+sys.dont_write_bytecode = True
 from dr1128_common import *
 from dr1128_model import permutation,encode,physical_facts
 def main():

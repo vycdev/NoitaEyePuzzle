@@ -11,6 +11,114 @@
     {
       "error": "Stage1 disclosure checkpoint push met remote progress and an own stage3 protocol edit prevented rebase.",
       "repair": "Committed the own protocol edit, rebased and pushed the disclosure before any retry; resume uses existing cases and results without rerunning or redrawing them."
+    },
+    {
+      "error": "Four own import bytecode caches were created under scripts/__pycache__ before the common module suppressed bytecode.",
+      "files": [
+        {
+          "moved_to": "generated/dr1128/cache/bootstrap/dr1128_common.cpython-312.pyc",
+          "original": "scripts/__pycache__/dr1128_common.cpython-312.pyc"
+        },
+        {
+          "moved_to": "generated/dr1128/cache/bootstrap/dr1128_controls.cpython-312.pyc",
+          "original": "scripts/__pycache__/dr1128_controls.cpython-312.pyc"
+        },
+        {
+          "moved_to": "generated/dr1128/cache/bootstrap/dr1128_model.cpython-312.pyc",
+          "original": "scripts/__pycache__/dr1128_model.cpython-312.pyc"
+        },
+        {
+          "moved_to": "generated/dr1128/cache/bootstrap/dr1128_solver.cpython-312.pyc",
+          "original": "scripts/__pycache__/dr1128_solver.cpython-312.pyc"
+        }
+      ],
+      "repair": "Moved only those exact own caches into generated/dr1128/cache/bootstrap; every owned Python entry point now suppresses bytecode before imports; all following commands also set PYTHONDONTWRITEBYTECODE=1."
+    }
+  ],
+  "post_control_bootstrap_only_changes": [
+    {
+      "after": "bbfe09c298b196d32427792eca842ed549c7b2472687ec121b8995159507549a",
+      "before": "8b26e287f5e443f22dae936f2f80b995c493dee229aba4486d9bd33b5072f82e",
+      "change": "Operational entry-point bytecode suppression only; puzzle constraints unchanged.",
+      "path": "scripts/dr1128_common.py"
+    },
+    {
+      "after": "9483bb3de8ef6f700529d2b6c7bd61e3aa09c34cb450a2e3a25361193b319004",
+      "before": "ff670a8c1a5a4030883fc0ba0017fc526d0f6382ff3d771a8372805c0214447a",
+      "change": "Operational entry-point bytecode suppression only; puzzle constraints unchanged.",
+      "path": "scripts/dr1128_controls.py"
+    },
+    {
+      "after": "43afc360577ac8ec1bda43b12634e35460e8076ee2394ae2aa5a7128f7863eb6",
+      "before": "b4a6d47a7b1f8dc080d41823dc659487dab8025bf8c7615535e53bb0b29f94b3",
+      "change": "Operational entry-point bytecode suppression only; puzzle constraints unchanged.",
+      "path": "scripts/dr1128_count_controls.py"
+    },
+    {
+      "after": "21cf8303405bcd432cf3948bd867df12b6fd75ddc4f47b1f1ae7f934aec1e71f",
+      "before": "15fd492f6ee739dc1579c6d23413257b42641fa079f5c4af7035b6e0a5c478ef",
+      "change": "Operational entry-point bytecode suppression only; puzzle constraints unchanged.",
+      "path": "scripts/dr1128_finish.py"
+    },
+    {
+      "after": "dff75f593b16fad32d8c2bfc02ffdaeefe7e9de09c34449d765eed5afd6e2a81",
+      "before": "59d5724a499214698464f4f39e3ebf33446a4ed13843097b25f290d205bf59a9",
+      "change": "Operational entry-point bytecode suppression only; puzzle constraints unchanged.",
+      "path": "scripts/dr1128_lever_controls.py"
+    },
+    {
+      "after": "6a9281fabb68a24f213a2a6abc94bb630b03acd0a9b5e4b15917cb4347f6ac33",
+      "before": "796b3a9a131dcaadca0058ae0c6f8f7efaab1558aa9d3d72915308b28c63469f",
+      "change": "Operational entry-point bytecode suppression only; puzzle constraints unchanged.",
+      "path": "scripts/dr1128_loop.py"
+    },
+    {
+      "after": "6e812c5fc44a79657b0f06d7fd8a33b83fcc1475e8927437ffff053a8d876ad0",
+      "before": "7aa4b1b27e1271b7d7d46a82ef929639f4de741acb3156b2978ad1c35c30f5b4",
+      "change": "Operational entry-point bytecode suppression only; puzzle constraints unchanged.",
+      "path": "scripts/dr1128_model.py"
+    },
+    {
+      "after": "334760f587bd08055573791767474a01438b1c92b7768e2790a67ea3ece5554a",
+      "before": "c846b866935d0262ed7552f45f908d50449c10145a7ad9c130bbdc6b9d3ba4c2",
+      "change": "Operational entry-point bytecode suppression only; puzzle constraints unchanged.",
+      "path": "scripts/dr1128_regenerate.py"
+    },
+    {
+      "after": "342ef90a00933f14566e611fd726a27a73027e1aff1cf07645be06cb2c493dfe",
+      "before": "fe53defb82dd8aaff5e4432638a5dfc6d3419df40d2348b9e90a4356553809fd",
+      "change": "Operational entry-point bytecode suppression only; puzzle constraints unchanged.",
+      "path": "scripts/dr1128_resume.py"
+    },
+    {
+      "after": "26518d1778a9d8d67a86a900346d917ca8ecab2b4c42828e0c1400196e79b263",
+      "before": "03a5a1f9b4fb0f36186308407e44c07fce1545a9441f08bd03f1179e88394022",
+      "change": "Operational entry-point bytecode suppression only; puzzle constraints unchanged.",
+      "path": "scripts/dr1128_solver.py"
+    },
+    {
+      "after": "c9916e02b4fb41a03469c772a16d4d927ec5a565e354b87e3082a401ed01153e",
+      "before": "1203b6903663f4912d14ddeb36e955a31087bb14220f628385c435982f190fb4",
+      "change": "Operational entry-point bytecode suppression only; puzzle constraints unchanged.",
+      "path": "scripts/dr1128_sources.py"
+    },
+    {
+      "after": "a34ab2648b790d350deb34a63ed9dddfb6b81d4f1666b917a7ca77b69966459e",
+      "before": "7e72bbf50cb16e7a061b07021508df3132fb8d29ddd78df0fb3a3c32df711159",
+      "change": "Operational entry-point bytecode suppression only; puzzle constraints unchanged.",
+      "path": "scripts/dr1128_stage0.py"
+    },
+    {
+      "after": "a76cbf6045659fbfb9ffb448253ef24ae627f928acd83f9bb45da492653304c2",
+      "before": "262905e62b496ac868c4333399f8e4c559ebf15ae0924ca3e4b0c7ab1e8ce9ef",
+      "change": "Operational entry-point bytecode suppression only; puzzle constraints unchanged.",
+      "path": "scripts/dr1128_stage2.py"
+    },
+    {
+      "after": "e0afd5909885cc9c2f3273bb2929a0495d2aaf655c699097c86ad542267b859c",
+      "before": "9afca975013592033b99239618ea1e1e425a2a84a91a4753d43029a72d1de67f",
+      "change": "Operational entry-point bytecode suppression only; puzzle constraints unchanged.",
+      "path": "scripts/dr1128_stage3.py"
     }
   ],
   "scientific_value_mismatch": false,

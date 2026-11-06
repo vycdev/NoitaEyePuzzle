@@ -1,4 +1,6 @@
 """Resume Stage1 after the recorded push/rebase interruption, without redraw."""
+import sys
+sys.dont_write_bytecode = True
 from dr1128_controls import *
 def main():
     clock('stage1_retry_resume')

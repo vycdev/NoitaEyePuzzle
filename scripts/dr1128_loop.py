@@ -1,4 +1,6 @@
 """Core-guided puzzle-codebook loop with independently checked fact learning."""
+import sys
+sys.dont_write_bytecode = True
 from dr1128_solver import *
 def run_loop(ct,label,rung='G1',budget=360,seed_facts=None,score=True,witness_P=None):
     assert read(R/'CONTROLS1128.json')['status']=='PASS','FAILED_CONTROL_STOP'

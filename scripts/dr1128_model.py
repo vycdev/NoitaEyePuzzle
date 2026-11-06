@@ -1,4 +1,6 @@
 """Exact unknown-codebook puzzle models; no language or assumed passage equations."""
+import sys
+sys.dont_write_bytecode = True
 from dr1128_common import *
 def permutation(D,n=83):
     return [0]+list(D)+[x for x in range(1,n) if x not in D]

@@ -1,4 +1,6 @@
 """Exact reduced survivor oracles and fresh full-size puzzle controls."""
+import sys
+sys.dont_write_bytecode = True
 from dr1128_solver import *
 def loadcores():
     rows=[]

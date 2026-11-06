@@ -1,4 +1,6 @@
 """Committed certified core union only; no full Eye packet access."""
+import sys
+sys.dont_write_bytecode = True
 from dr1128_controls import loadcores
 from dr1128_solver import *
 def main():

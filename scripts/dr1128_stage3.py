@@ -1,4 +1,6 @@
 """Fresh sealed natural-prose pilot of the whole unknown-codebook loop."""
+import sys
+sys.dont_write_bytecode = True
 from dr1128_sources import *
 def pushed(p):
     b=subprocess.check_output(['git','show','origin/main:'+str(p.relative_to(ROOT))],cwd=ROOT);assert hashlib.sha256(b).hexdigest()==sha(p),'NOT_PUSHED'

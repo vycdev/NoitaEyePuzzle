@@ -1,4 +1,6 @@
 """Reduced fixed-P validation of the single allowed per-core speed lever."""
+import sys
+sys.dont_write_bytecode = True
 from dr1128_solver import *
 def main():
     clock('lever_controls_before');rows=[]

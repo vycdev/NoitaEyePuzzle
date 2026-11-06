@@ -1,4 +1,6 @@
 """Inherited1054/1076 prose builder and strict null law in owned paths."""
+import sys
+sys.dont_write_bytecode = True
 from dr1128_solver import *
 import urllib.request,unicodedata,shutil,ctypes
 import numpy as np

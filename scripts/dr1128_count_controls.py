@@ -1,4 +1,6 @@
 """Prove owned count-only adapter preserves complete synthetic key sets."""
+import sys
+sys.dont_write_bytecode = True
 from dr1128_solver import *
 def main():
     clock('count_controls_before')

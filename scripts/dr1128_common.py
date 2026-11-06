@@ -1,4 +1,6 @@
 """Owned step1128 puzzle-research paths, clocks, and persisted child watchdogs."""
+import sys
+sys.dont_write_bytecode = True
 import os, sys
 sys.dont_write_bytecode = True
 from pathlib import Path

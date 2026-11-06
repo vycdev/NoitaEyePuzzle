@@ -1,4 +1,6 @@
 """Watchdogged adapters and certified fixed-codebook puzzle refutations."""
+import sys
+sys.dont_write_bytecode = True
 from dr1128_model import *
 def master(spec,label,cap=30,engine='cp'):
     path=G/f'inputs/{label}.json';write(path,spec)
