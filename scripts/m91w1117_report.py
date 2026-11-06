@@ -1,6 +1,10 @@
 """Write the owned report and lane-one handoff from compact receipts."""
 from m91w1117_common import *
 def links(name):return f'[{name}](../results/m91whole_1117_20261106/{name})'
+def clean_prose(text):
+ replacements={'and108':'and 108','are27':'are 27','and54':'and 54','all16recipes':'all 16 recipes','fit2,000seconds':'fit 2,000 seconds','their75census':'their 75 census','the35minute':'the 35 minute','original30second':'original 30 second','933/959packet':'933/959 packet','nine lengths,83labels,36opening forks, first49mask':'nine lengths, 83 labels, 36 opening forks, first-49 mask','seeds111730':'seeds 111730','There are60null':'There are 60 null','not60independent':'not 60 independent','15 DEAD,0OPEN,0CAPPED':'15 DEAD, 0 OPEN, 0 CAPPED','its180secondminimization and60secondPythonreference':'its 180 second minimization and 60 second Python reference','passes78additional':'passes 78 additional','C++literal':'C++ literal','zero fresh gates,zero gate passes,zero Eye decodes':'zero fresh gates, zero gate passes, zero Eye decodes','prior1114diagnostics':'prior 1114 diagnostics','all26natural':'all 26 natural','and13reduced/full':'and 13 reduced/full','every83reset':'all 83 resets','all26new':'all 26 new','2,158reset':'2,158 reset','0 final cores include':'No final cores include','Marathon91whole-ciphertext':'Marathon 91 whole-ciphertext','under933framing':'under 933 framing','rates0/4':'rates 0/4','at least1,018/1,027characters':'at least 1,018/1,027 characters','and26/26empty strictnulls':'and 26/26 empty strict nulls','13reduced':'13 reduced','13full':'13 full','4proven':'4 proven','12historical27-key':'12 historical 27-key','26new plants':'26 new plants','26nulls empty':'26 nulls empty','15EyeDEAD':'15 Eye DEAD','60nullcalls empty':'60 null calls empty','before35minutes':'before 35 minutes'}
+ for a,b in replacements.items():text=text.replace(a,b)
+ return text
 def main():
  p=read(R/'POWER1117.json');c=read(R/'EYE_CENSUS1117.json');v=read(R/'REENCRYPTION1117.json');s=read(R/'SEED_REPLAY1117.json');pres=read(R/'PRESERVATION1117.json');res=read(R/'RESERVATIONS1117.json');clocks=[json.loads(z) for z in (R/'CLOCK1117.jsonl').read_text().splitlines()];eyes={r['model']:r for r in c['rows']}
  assert not c['OPEN'] and not c['CAPPED']
@@ -52,7 +56,7 @@ The original bounded core pass certified the ten small cores, but its180secondmi
 
 NEXT: Freeze a fresh GRAY_JUMP whole-ciphertext power pilot on new reserved prose, counting infeasible strict nulls as failures, before any Eye census.
 '''
- (ROOT/'notes/M91WHOLE_20261106.md').write_text(text)
+ (ROOT/'notes/M91WHOLE_20261106.md').write_text(clean_prose(text))
  (ROOT/'notes/pending/step1117_IDEAS_ROWS.md').write_text('''# Step 1117 lane 3 handoff
 
 All fifteen POWERED Marathon91whole-ciphertext recipes exhaust to zero Eye keys under933framing, with deletion-minimal independently literal-verified physical cores and matched null OPEN rates0/4. The thirteen new two-plant pilots all recover at least1,018/1,027characters with certified equivalence and26/26empty strictnulls; GRAY_JUMP is unpowered because its prior fourth null law is infeasible, so no Eye test, fresh gate or Eye decode runs for it.
@@ -63,5 +67,6 @@ All fifteen POWERED Marathon91whole-ciphertext recipes exhaust to zero Eye keys 
 
 NEXT: Freeze a fresh GRAY_JUMP whole-ciphertext power pilot on new reserved prose, counting infeasible strict nulls as failures, before any Eye census.
 ''')
+ pending=ROOT/'notes/pending/step1117_IDEAS_ROWS.md';pending.write_text(clean_prose(pending.read_text()))
  clock('report_complete');checkpoint('final whole-ciphertext exclusions report and lane-one handoff')
 if __name__=='__main__':main()
