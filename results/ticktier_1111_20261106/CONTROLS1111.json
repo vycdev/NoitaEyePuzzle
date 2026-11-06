@@ -1,0 +1,2278 @@
+{
+  "faults": [
+    {
+      "kind": "F_free_naming",
+      "premise": "B disjoint from B+1 and B+2 at reset; min gap3",
+      "result": {
+        "adjacencies": 0,
+        "failure": {
+          "coordinates": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "glyph": 77,
+          "kind": "same_glyph_pair"
+        },
+        "naming_sum": 6224,
+        "pairs": 5935,
+        "q_initial": 60738,
+        "q_values": 60738,
+        "rounds": 0,
+        "seconds": 5.649742333975155,
+        "status": "DEAD",
+        "tier": "A"
+      }
+    },
+    {
+      "coordinates": [
+        [
+          4,
+          66
+        ],
+        [
+          4,
+          126
+        ]
+      ],
+      "kind": "F2_lag60_supplied_key",
+      "premise": "Supplied naming and all unchanged earlier emissions force clock; independent scalar replay first fails at126",
+      "result": {
+        "adjacencies": 1018,
+        "failure": {
+          "body": 4,
+          "kind": "no_tick_path",
+          "position": 126
+        },
+        "naming_sum": 83,
+        "pairs": 6306,
+        "q_initial": 60738,
+        "q_values": 38580,
+        "rounds": 1,
+        "seconds": 5.083877541997936,
+        "status": "DEAD",
+        "tier": "B"
+      }
+    },
+    {
+      "kind": "wrong_R_supplied_key",
+      "premise": "Independent deterministic inverse fails under wrong rank set",
+      "result": {
+        "adjacencies": 82,
+        "failure": {
+          "coordinates": [
+            [
+              0,
+              81
+            ],
+            [
+              0,
+              82
+            ]
+          ],
+          "kind": "adjacent_distinct"
+        },
+        "naming_sum": 81,
+        "pairs": 6311,
+        "q_initial": 60738,
+        "q_values": 60738,
+        "rounds": 0,
+        "seconds": 5.033845458005089,
+        "status": "DEAD",
+        "tier": "A"
+      }
+    },
+    {
+      "kind": "broken_supplied_prefix",
+      "premise": "Supplied equal first source ranks and reset force one identical physical site, two distinct glyphs violate naming injection",
+      "result": {
+        "adjacencies": 1018,
+        "failure": {
+          "kind": "Hall"
+        },
+        "naming_sum": 2974,
+        "pairs": 6305,
+        "q_initial": 60736,
+        "q_values": 26778,
+        "rounds": 1,
+        "seconds": 10.394876167003531,
+        "status": "DEAD",
+        "tier": "B"
+      }
+    },
+    {
+      "kind": "reset_Hall",
+      "premise": "28distinct reset glyphs into27bank sites",
+      "result": {
+        "adjacencies": 0,
+        "failure": {
+          "kind": "Hall"
+        },
+        "naming_sum": 5321,
+        "pairs": 0,
+        "q_initial": 84,
+        "q_values": 84,
+        "rounds": 1,
+        "seconds": 0.2602266250178218,
+        "status": "DEAD",
+        "tier": "B"
+      }
+    }
+  ],
+  "full": [
+    {
+      "all_planted_values_survive": true,
+      "case": 0,
+      "characters": 1027,
+      "input": {
+        "bytes": 30784,
+        "path": "generated/lt1105/controls/full0.json",
+        "sha256": "cae8485e3d6fecfbc8b02f4f081b37b3c0e787299e864ca01c65bfa7b2af758e"
+      },
+      "naming_hidden": true,
+      "result": {
+        "adjacencies": 1018,
+        "failure": null,
+        "naming_sum": 5558,
+        "pairs": 6311,
+        "q_initial": 60738,
+        "q_values": 47523,
+        "rounds": 4,
+        "seconds": 29.553266041970346,
+        "status": "OPEN_RELAXATION",
+        "tier": "B"
+      }
+    },
+    {
+      "all_planted_values_survive": true,
+      "case": 1,
+      "characters": 1027,
+      "input": {
+        "bytes": 30867,
+        "path": "generated/lt1105/controls/full1.json",
+        "sha256": "46957dff671e6f427cbb78c64d3738f33d7bea209fe34e11dd777786f33d156e"
+      },
+      "naming_hidden": true,
+      "result": {
+        "adjacencies": 1018,
+        "failure": null,
+        "naming_sum": 5717,
+        "pairs": 6298,
+        "q_initial": 60738,
+        "q_values": 50491,
+        "rounds": 3,
+        "seconds": 26.14187541702995,
+        "status": "OPEN_RELAXATION",
+        "tier": "B"
+      }
+    },
+    {
+      "all_planted_values_survive": true,
+      "case": 2,
+      "characters": 1027,
+      "input": {
+        "bytes": 30814,
+        "path": "generated/lt1105/controls/full2.json",
+        "sha256": "2818f42b8e52a1c2b99a5d18457def389c5e771c06d014aaf8d370dad17ccc86"
+      },
+      "naming_hidden": true,
+      "result": {
+        "adjacencies": 1018,
+        "failure": null,
+        "naming_sum": 89,
+        "pairs": 6280,
+        "q_initial": 60738,
+        "q_values": 1036,
+        "rounds": 5,
+        "seconds": 16.15442829200765,
+        "status": "OPEN_RELAXATION",
+        "tier": "B"
+      }
+    },
+    {
+      "all_planted_values_survive": true,
+      "case": 3,
+      "characters": 1027,
+      "input": {
+        "bytes": 30898,
+        "path": "generated/lt1105/controls/full3.json",
+        "sha256": "2903403bf620b0b5b14ea3d81902cfac60c60bb921c03cea24189b432cebb198"
+      },
+      "naming_hidden": true,
+      "result": {
+        "adjacencies": 1018,
+        "failure": null,
+        "naming_sum": 94,
+        "pairs": 6299,
+        "q_initial": 60738,
+        "q_values": 1037,
+        "rounds": 4,
+        "seconds": 11.234330500010401,
+        "status": "OPEN_RELAXATION",
+        "tier": "B"
+      }
+    }
+  ],
+  "full_characters": 4108,
+  "matching": [
+    {
+      "case": 0,
+      "edges": 4,
+      "legal_matchings": 0,
+      "n": 3,
+      "pass_": true
+    },
+    {
+      "case": 1,
+      "edges": 10,
+      "legal_matchings": 2,
+      "n": 4,
+      "pass_": true
+    },
+    {
+      "case": 2,
+      "edges": 15,
+      "legal_matchings": 4,
+      "n": 5,
+      "pass_": true
+    },
+    {
+      "case": 3,
+      "edges": 24,
+      "legal_matchings": 56,
+      "n": 6,
+      "pass_": true
+    },
+    {
+      "case": 4,
+      "edges": 23,
+      "legal_matchings": 34,
+      "n": 7,
+      "pass_": true
+    },
+    {
+      "case": 5,
+      "edges": 4,
+      "legal_matchings": 0,
+      "n": 3,
+      "pass_": true
+    },
+    {
+      "case": 6,
+      "edges": 11,
+      "legal_matchings": 2,
+      "n": 4,
+      "pass_": true
+    },
+    {
+      "case": 7,
+      "edges": 9,
+      "legal_matchings": 2,
+      "n": 5,
+      "pass_": true
+    },
+    {
+      "case": 8,
+      "edges": 19,
+      "legal_matchings": 9,
+      "n": 6,
+      "pass_": true
+    },
+    {
+      "case": 9,
+      "edges": 21,
+      "legal_matchings": 14,
+      "n": 7,
+      "pass_": true
+    },
+    {
+      "case": 10,
+      "edges": 5,
+      "legal_matchings": 1,
+      "n": 3,
+      "pass_": true
+    },
+    {
+      "case": 11,
+      "edges": 7,
+      "legal_matchings": 1,
+      "n": 4,
+      "pass_": true
+    },
+    {
+      "case": 12,
+      "edges": 11,
+      "legal_matchings": 0,
+      "n": 5,
+      "pass_": true
+    },
+    {
+      "case": 13,
+      "edges": 15,
+      "legal_matchings": 1,
+      "n": 6,
+      "pass_": true
+    },
+    {
+      "case": 14,
+      "edges": 27,
+      "legal_matchings": 78,
+      "n": 7,
+      "pass_": true
+    },
+    {
+      "case": 15,
+      "edges": 7,
+      "legal_matchings": 2,
+      "n": 3,
+      "pass_": true
+    },
+    {
+      "case": 16,
+      "edges": 7,
+      "legal_matchings": 0,
+      "n": 4,
+      "pass_": true
+    },
+    {
+      "case": 17,
+      "edges": 11,
+      "legal_matchings": 1,
+      "n": 5,
+      "pass_": true
+    },
+    {
+      "case": 18,
+      "edges": 16,
+      "legal_matchings": 6,
+      "n": 6,
+      "pass_": true
+    },
+    {
+      "case": 19,
+      "edges": 27,
+      "legal_matchings": 0,
+      "n": 7,
+      "pass_": true
+    },
+    {
+      "case": 20,
+      "edges": 4,
+      "legal_matchings": 1,
+      "n": 3,
+      "pass_": true
+    },
+    {
+      "case": 21,
+      "edges": 7,
+      "legal_matchings": 1,
+      "n": 4,
+      "pass_": true
+    },
+    {
+      "case": 22,
+      "edges": 11,
+      "legal_matchings": 0,
+      "n": 5,
+      "pass_": true
+    },
+    {
+      "case": 23,
+      "edges": 16,
+      "legal_matchings": 2,
+      "n": 6,
+      "pass_": true
+    },
+    {
+      "case": 24,
+      "edges": 20,
+      "legal_matchings": 1,
+      "n": 7,
+      "pass_": true
+    },
+    {
+      "case": 25,
+      "edges": 5,
+      "legal_matchings": 0,
+      "n": 3,
+      "pass_": true
+    },
+    {
+      "case": 26,
+      "edges": 9,
+      "legal_matchings": 2,
+      "n": 4,
+      "pass_": true
+    },
+    {
+      "case": 27,
+      "edges": 12,
+      "legal_matchings": 1,
+      "n": 5,
+      "pass_": true
+    },
+    {
+      "case": 28,
+      "edges": 19,
+      "legal_matchings": 20,
+      "n": 6,
+      "pass_": true
+    },
+    {
+      "case": 29,
+      "edges": 26,
+      "legal_matchings": 72,
+      "n": 7,
+      "pass_": true
+    },
+    {
+      "case": 30,
+      "edges": 4,
+      "legal_matchings": 1,
+      "n": 3,
+      "pass_": true
+    },
+    {
+      "case": 31,
+      "edges": 10,
+      "legal_matchings": 3,
+      "n": 4,
+      "pass_": true
+    },
+    {
+      "case": 32,
+      "edges": 10,
+      "legal_matchings": 0,
+      "n": 5,
+      "pass_": true
+    },
+    {
+      "case": 33,
+      "edges": 22,
+      "legal_matchings": 25,
+      "n": 6,
+      "pass_": true
+    },
+    {
+      "case": 34,
+      "edges": 25,
+      "legal_matchings": 8,
+      "n": 7,
+      "pass_": true
+    },
+    {
+      "case": 35,
+      "edges": 6,
+      "legal_matchings": 1,
+      "n": 3,
+      "pass_": true
+    },
+    {
+      "case": 36,
+      "edges": 8,
+      "legal_matchings": 1,
+      "n": 4,
+      "pass_": true
+    },
+    {
+      "case": 37,
+      "edges": 13,
+      "legal_matchings": 4,
+      "n": 5,
+      "pass_": true
+    },
+    {
+      "case": 38,
+      "edges": 13,
+      "legal_matchings": 2,
+      "n": 6,
+      "pass_": true
+    },
+    {
+      "case": 39,
+      "edges": 28,
+      "legal_matchings": 70,
+      "n": 7,
+      "pass_": true
+    },
+    {
+      "case": 40,
+      "edges": 6,
+      "legal_matchings": 2,
+      "n": 3,
+      "pass_": true
+    },
+    {
+      "case": 41,
+      "edges": 8,
+      "legal_matchings": 1,
+      "n": 4,
+      "pass_": true
+    },
+    {
+      "case": 42,
+      "edges": 16,
+      "legal_matchings": 13,
+      "n": 5,
+      "pass_": true
+    },
+    {
+      "case": 43,
+      "edges": 17,
+      "legal_matchings": 6,
+      "n": 6,
+      "pass_": true
+    },
+    {
+      "case": 44,
+      "edges": 22,
+      "legal_matchings": 8,
+      "n": 7,
+      "pass_": true
+    },
+    {
+      "case": 45,
+      "edges": 6,
+      "legal_matchings": 1,
+      "n": 3,
+      "pass_": true
+    },
+    {
+      "case": 46,
+      "edges": 5,
+      "legal_matchings": 0,
+      "n": 4,
+      "pass_": true
+    },
+    {
+      "case": 47,
+      "edges": 14,
+      "legal_matchings": 6,
+      "n": 5,
+      "pass_": true
+    },
+    {
+      "case": 48,
+      "edges": 19,
+      "legal_matchings": 5,
+      "n": 6,
+      "pass_": true
+    },
+    {
+      "case": 49,
+      "edges": 21,
+      "legal_matchings": 12,
+      "n": 7,
+      "pass_": true
+    },
+    {
+      "case": 50,
+      "edges": 4,
+      "legal_matchings": 0,
+      "n": 3,
+      "pass_": true
+    },
+    {
+      "case": 51,
+      "edges": 12,
+      "legal_matchings": 7,
+      "n": 4,
+      "pass_": true
+    },
+    {
+      "case": 52,
+      "edges": 16,
+      "legal_matchings": 14,
+      "n": 5,
+      "pass_": true
+    },
+    {
+      "case": 53,
+      "edges": 21,
+      "legal_matchings": 34,
+      "n": 6,
+      "pass_": true
+    },
+    {
+      "case": 54,
+      "edges": 19,
+      "legal_matchings": 4,
+      "n": 7,
+      "pass_": true
+    },
+    {
+      "case": 55,
+      "edges": 6,
+      "legal_matchings": 2,
+      "n": 3,
+      "pass_": true
+    },
+    {
+      "case": 56,
+      "edges": 6,
+      "legal_matchings": 0,
+      "n": 4,
+      "pass_": true
+    },
+    {
+      "case": 57,
+      "edges": 12,
+      "legal_matchings": 4,
+      "n": 5,
+      "pass_": true
+    },
+    {
+      "case": 58,
+      "edges": 20,
+      "legal_matchings": 4,
+      "n": 6,
+      "pass_": true
+    },
+    {
+      "case": 59,
+      "edges": 24,
+      "legal_matchings": 30,
+      "n": 7,
+      "pass_": true
+    },
+    {
+      "case": 60,
+      "edges": 5,
+      "legal_matchings": 0,
+      "n": 3,
+      "pass_": true
+    },
+    {
+      "case": 61,
+      "edges": 9,
+      "legal_matchings": 0,
+      "n": 4,
+      "pass_": true
+    },
+    {
+      "case": 62,
+      "edges": 11,
+      "legal_matchings": 4,
+      "n": 5,
+      "pass_": true
+    },
+    {
+      "case": 63,
+      "edges": 21,
+      "legal_matchings": 32,
+      "n": 6,
+      "pass_": true
+    },
+    {
+      "case": 64,
+      "edges": 25,
+      "legal_matchings": 39,
+      "n": 7,
+      "pass_": true
+    },
+    {
+      "case": 65,
+      "edges": 5,
+      "legal_matchings": 1,
+      "n": 3,
+      "pass_": true
+    },
+    {
+      "case": 66,
+      "edges": 7,
+      "legal_matchings": 0,
+      "n": 4,
+      "pass_": true
+    },
+    {
+      "case": 67,
+      "edges": 11,
+      "legal_matchings": 1,
+      "n": 5,
+      "pass_": true
+    },
+    {
+      "case": 68,
+      "edges": 18,
+      "legal_matchings": 10,
+      "n": 6,
+      "pass_": true
+    },
+    {
+      "case": 69,
+      "edges": 20,
+      "legal_matchings": 0,
+      "n": 7,
+      "pass_": true
+    },
+    {
+      "case": 70,
+      "edges": 4,
+      "legal_matchings": 1,
+      "n": 3,
+      "pass_": true
+    },
+    {
+      "case": 71,
+      "edges": 9,
+      "legal_matchings": 0,
+      "n": 4,
+      "pass_": true
+    },
+    {
+      "case": 72,
+      "edges": 14,
+      "legal_matchings": 6,
+      "n": 5,
+      "pass_": true
+    },
+    {
+      "case": 73,
+      "edges": 19,
+      "legal_matchings": 14,
+      "n": 6,
+      "pass_": true
+    },
+    {
+      "case": 74,
+      "edges": 26,
+      "legal_matchings": 69,
+      "n": 7,
+      "pass_": true
+    },
+    {
+      "case": 75,
+      "edges": 5,
+      "legal_matchings": 1,
+      "n": 3,
+      "pass_": true
+    },
+    {
+      "case": 76,
+      "edges": 6,
+      "legal_matchings": 0,
+      "n": 4,
+      "pass_": true
+    },
+    {
+      "case": 77,
+      "edges": 10,
+      "legal_matchings": 1,
+      "n": 5,
+      "pass_": true
+    },
+    {
+      "case": 78,
+      "edges": 19,
+      "legal_matchings": 6,
+      "n": 6,
+      "pass_": true
+    },
+    {
+      "case": 79,
+      "edges": 24,
+      "legal_matchings": 10,
+      "n": 7,
+      "pass_": true
+    },
+    {
+      "case": 80,
+      "edges": 6,
+      "legal_matchings": 2,
+      "n": 3,
+      "pass_": true
+    },
+    {
+      "case": 81,
+      "edges": 8,
+      "legal_matchings": 1,
+      "n": 4,
+      "pass_": true
+    },
+    {
+      "case": 82,
+      "edges": 15,
+      "legal_matchings": 5,
+      "n": 5,
+      "pass_": true
+    },
+    {
+      "case": 83,
+      "edges": 16,
+      "legal_matchings": 2,
+      "n": 6,
+      "pass_": true
+    },
+    {
+      "case": 84,
+      "edges": 23,
+      "legal_matchings": 16,
+      "n": 7,
+      "pass_": true
+    },
+    {
+      "case": 85,
+      "edges": 5,
+      "legal_matchings": 0,
+      "n": 3,
+      "pass_": true
+    },
+    {
+      "case": 86,
+      "edges": 7,
+      "legal_matchings": 1,
+      "n": 4,
+      "pass_": true
+    },
+    {
+      "case": 87,
+      "edges": 12,
+      "legal_matchings": 3,
+      "n": 5,
+      "pass_": true
+    },
+    {
+      "case": 88,
+      "edges": 18,
+      "legal_matchings": 9,
+      "n": 6,
+      "pass_": true
+    },
+    {
+      "case": 89,
+      "edges": 28,
+      "legal_matchings": 56,
+      "n": 7,
+      "pass_": true
+    },
+    {
+      "case": 90,
+      "edges": 4,
+      "legal_matchings": 0,
+      "n": 3,
+      "pass_": true
+    },
+    {
+      "case": 91,
+      "edges": 10,
+      "legal_matchings": 4,
+      "n": 4,
+      "pass_": true
+    },
+    {
+      "case": 92,
+      "edges": 12,
+      "legal_matchings": 4,
+      "n": 5,
+      "pass_": true
+    },
+    {
+      "case": 93,
+      "edges": 20,
+      "legal_matchings": 5,
+      "n": 6,
+      "pass_": true
+    },
+    {
+      "case": 94,
+      "edges": 26,
+      "legal_matchings": 56,
+      "n": 7,
+      "pass_": true
+    },
+    {
+      "case": 95,
+      "edges": 3,
+      "legal_matchings": 1,
+      "n": 3,
+      "pass_": true
+    },
+    {
+      "case": 96,
+      "edges": 9,
+      "legal_matchings": 1,
+      "n": 4,
+      "pass_": true
+    },
+    {
+      "case": 97,
+      "edges": 15,
+      "legal_matchings": 7,
+      "n": 5,
+      "pass_": true
+    },
+    {
+      "case": 98,
+      "edges": 20,
+      "legal_matchings": 10,
+      "n": 6,
+      "pass_": true
+    },
+    {
+      "case": 99,
+      "edges": 27,
+      "legal_matchings": 48,
+      "n": 7,
+      "pass_": true
+    },
+    {
+      "case": 100,
+      "edges": 6,
+      "legal_matchings": 1,
+      "n": 3,
+      "pass_": true
+    },
+    {
+      "case": 101,
+      "edges": 11,
+      "legal_matchings": 5,
+      "n": 4,
+      "pass_": true
+    },
+    {
+      "case": 102,
+      "edges": 15,
+      "legal_matchings": 7,
+      "n": 5,
+      "pass_": true
+    },
+    {
+      "case": 103,
+      "edges": 15,
+      "legal_matchings": 3,
+      "n": 6,
+      "pass_": true
+    },
+    {
+      "case": 104,
+      "edges": 31,
+      "legal_matchings": 49,
+      "n": 7,
+      "pass_": true
+    },
+    {
+      "case": 105,
+      "edges": 4,
+      "legal_matchings": 1,
+      "n": 3,
+      "pass_": true
+    },
+    {
+      "case": 106,
+      "edges": 9,
+      "legal_matchings": 2,
+      "n": 4,
+      "pass_": true
+    },
+    {
+      "case": 107,
+      "edges": 14,
+      "legal_matchings": 5,
+      "n": 5,
+      "pass_": true
+    },
+    {
+      "case": 108,
+      "edges": 15,
+      "legal_matchings": 0,
+      "n": 6,
+      "pass_": true
+    },
+    {
+      "case": 109,
+      "edges": 24,
+      "legal_matchings": 36,
+      "n": 7,
+      "pass_": true
+    },
+    {
+      "case": 110,
+      "edges": 5,
+      "legal_matchings": 0,
+      "n": 3,
+      "pass_": true
+    },
+    {
+      "case": 111,
+      "edges": 9,
+      "legal_matchings": 0,
+      "n": 4,
+      "pass_": true
+    },
+    {
+      "case": 112,
+      "edges": 14,
+      "legal_matchings": 3,
+      "n": 5,
+      "pass_": true
+    },
+    {
+      "case": 113,
+      "edges": 20,
+      "legal_matchings": 22,
+      "n": 6,
+      "pass_": true
+    },
+    {
+      "case": 114,
+      "edges": 22,
+      "legal_matchings": 24,
+      "n": 7,
+      "pass_": true
+    },
+    {
+      "case": 115,
+      "edges": 3,
+      "legal_matchings": 0,
+      "n": 3,
+      "pass_": true
+    },
+    {
+      "case": 116,
+      "edges": 9,
+      "legal_matchings": 2,
+      "n": 4,
+      "pass_": true
+    },
+    {
+      "case": 117,
+      "edges": 13,
+      "legal_matchings": 1,
+      "n": 5,
+      "pass_": true
+    },
+    {
+      "case": 118,
+      "edges": 19,
+      "legal_matchings": 7,
+      "n": 6,
+      "pass_": true
+    },
+    {
+      "case": 119,
+      "edges": 25,
+      "legal_matchings": 24,
+      "n": 7,
+      "pass_": true
+    },
+    {
+      "case": 120,
+      "edges": 5,
+      "legal_matchings": 1,
+      "n": 3,
+      "pass_": true
+    },
+    {
+      "case": 121,
+      "edges": 6,
+      "legal_matchings": 0,
+      "n": 4,
+      "pass_": true
+    },
+    {
+      "case": 122,
+      "edges": 14,
+      "legal_matchings": 4,
+      "n": 5,
+      "pass_": true
+    },
+    {
+      "case": 123,
+      "edges": 15,
+      "legal_matchings": 2,
+      "n": 6,
+      "pass_": true
+    },
+    {
+      "case": 124,
+      "edges": 24,
+      "legal_matchings": 0,
+      "n": 7,
+      "pass_": true
+    },
+    {
+      "case": 125,
+      "edges": 5,
+      "legal_matchings": 1,
+      "n": 3,
+      "pass_": true
+    },
+    {
+      "case": 126,
+      "edges": 8,
+      "legal_matchings": 0,
+      "n": 4,
+      "pass_": true
+    },
+    {
+      "case": 127,
+      "edges": 18,
+      "legal_matchings": 22,
+      "n": 5,
+      "pass_": true
+    }
+  ],
+  "mutants": [
+    {
+      "agree": true,
+      "case": 0,
+      "result": {
+        "adjacencies": 0,
+        "failure": {
+          "coordinates": [
+            [
+              0,
+              3
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "glyph": 5,
+          "kind": "same_glyph_pair"
+        },
+        "naming_sum": 42,
+        "pairs": 1,
+        "q_initial": 10,
+        "q_values": 10,
+        "rounds": 0,
+        "seconds": 0.00026358303148299456,
+        "status": "DEAD",
+        "tier": "A"
+      },
+      "static_OPEN": false,
+      "static_legal_namings": 0
+    },
+    {
+      "agree": true,
+      "case": 1,
+      "result": {
+        "adjacencies": 0,
+        "failure": {
+          "coordinates": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              3
+            ]
+          ],
+          "glyph": 2,
+          "kind": "same_glyph_pair"
+        },
+        "naming_sum": 42,
+        "pairs": 1,
+        "q_initial": 10,
+        "q_values": 10,
+        "rounds": 0,
+        "seconds": 0.00011825002729892731,
+        "status": "DEAD",
+        "tier": "A"
+      },
+      "static_OPEN": false,
+      "static_legal_namings": 0
+    },
+    {
+      "agree": true,
+      "case": 2,
+      "result": {
+        "adjacencies": 0,
+        "failure": {
+          "coordinates": [
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              2
+            ]
+          ],
+          "glyph": 1,
+          "kind": "same_glyph_pair"
+        },
+        "naming_sum": 42,
+        "pairs": 1,
+        "q_initial": 10,
+        "q_values": 10,
+        "rounds": 0,
+        "seconds": 0.0001241669524461031,
+        "status": "DEAD",
+        "tier": "A"
+      },
+      "static_OPEN": false,
+      "static_legal_namings": 0
+    },
+    {
+      "agree": true,
+      "case": 3,
+      "result": {
+        "adjacencies": 0,
+        "failure": {
+          "coordinates": [
+            [
+              0,
+              3
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "glyph": 3,
+          "kind": "same_glyph_pair"
+        },
+        "naming_sum": 42,
+        "pairs": 1,
+        "q_initial": 10,
+        "q_values": 10,
+        "rounds": 0,
+        "seconds": 0.00011262495536357164,
+        "status": "DEAD",
+        "tier": "A"
+      },
+      "static_OPEN": false,
+      "static_legal_namings": 0
+    },
+    {
+      "agree": true,
+      "case": 4,
+      "result": {
+        "adjacencies": 6,
+        "failure": null,
+        "naming_sum": 14,
+        "pairs": 4,
+        "q_initial": 10,
+        "q_values": 10,
+        "rounds": 2,
+        "seconds": 0.0004950829898007214,
+        "status": "OPEN_RELAXATION",
+        "tier": "B"
+      },
+      "static_OPEN": true,
+      "static_legal_namings": 8
+    },
+    {
+      "agree": true,
+      "case": 5,
+      "result": {
+        "adjacencies": 0,
+        "failure": {
+          "coordinates": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          "glyph": 1,
+          "kind": "same_glyph_pair"
+        },
+        "naming_sum": 42,
+        "pairs": 1,
+        "q_initial": 10,
+        "q_values": 10,
+        "rounds": 0,
+        "seconds": 0.00011729198740795255,
+        "status": "DEAD",
+        "tier": "A"
+      },
+      "static_OPEN": false,
+      "static_legal_namings": 0
+    },
+    {
+      "agree": true,
+      "case": 6,
+      "result": {
+        "adjacencies": 0,
+        "failure": {
+          "coordinates": [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              3
+            ]
+          ],
+          "glyph": 2,
+          "kind": "same_glyph_pair"
+        },
+        "naming_sum": 37,
+        "pairs": 2,
+        "q_initial": 10,
+        "q_values": 10,
+        "rounds": 0,
+        "seconds": 0.00011866603745147586,
+        "status": "DEAD",
+        "tier": "A"
+      },
+      "static_OPEN": false,
+      "static_legal_namings": 0
+    },
+    {
+      "agree": true,
+      "case": 7,
+      "result": {
+        "adjacencies": 0,
+        "failure": {
+          "coordinates": [
+            [
+              0,
+              2
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "glyph": 6,
+          "kind": "same_glyph_pair"
+        },
+        "naming_sum": 36,
+        "pairs": 2,
+        "q_initial": 10,
+        "q_values": 10,
+        "rounds": 0,
+        "seconds": 0.0001395419822074473,
+        "status": "DEAD",
+        "tier": "A"
+      },
+      "static_OPEN": false,
+      "static_legal_namings": 0
+    },
+    {
+      "agree": true,
+      "case": 8,
+      "result": {
+        "adjacencies": 0,
+        "failure": {
+          "coordinates": [
+            [
+              0,
+              2
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "glyph": 1,
+          "kind": "same_glyph_pair"
+        },
+        "naming_sum": 42,
+        "pairs": 1,
+        "q_initial": 10,
+        "q_values": 10,
+        "rounds": 0,
+        "seconds": 0.00010741699952632189,
+        "status": "DEAD",
+        "tier": "A"
+      },
+      "static_OPEN": false,
+      "static_legal_namings": 0
+    },
+    {
+      "agree": true,
+      "case": 9,
+      "result": {
+        "adjacencies": 0,
+        "failure": {
+          "coordinates": [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              3
+            ]
+          ],
+          "glyph": 3,
+          "kind": "same_glyph_pair"
+        },
+        "naming_sum": 36,
+        "pairs": 2,
+        "q_initial": 10,
+        "q_values": 10,
+        "rounds": 0,
+        "seconds": 0.00014883303083479404,
+        "status": "DEAD",
+        "tier": "A"
+      },
+      "static_OPEN": false,
+      "static_legal_namings": 0
+    },
+    {
+      "agree": true,
+      "case": 10,
+      "result": {
+        "adjacencies": 6,
+        "failure": null,
+        "naming_sum": 17,
+        "pairs": 2,
+        "q_initial": 10,
+        "q_values": 10,
+        "rounds": 2,
+        "seconds": 0.0005097090033814311,
+        "status": "OPEN_RELAXATION",
+        "tier": "B"
+      },
+      "static_OPEN": true,
+      "static_legal_namings": 10
+    },
+    {
+      "agree": true,
+      "case": 11,
+      "result": {
+        "adjacencies": 0,
+        "failure": {
+          "coordinates": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          "glyph": 5,
+          "kind": "same_glyph_pair"
+        },
+        "naming_sum": 42,
+        "pairs": 1,
+        "q_initial": 10,
+        "q_values": 10,
+        "rounds": 0,
+        "seconds": 0.0001222090213559568,
+        "status": "DEAD",
+        "tier": "A"
+      },
+      "static_OPEN": false,
+      "static_legal_namings": 0
+    }
+  ],
+  "namings_examined": 120960,
+  "reduced": [
+    {
+      "all_legal_values_retained": true,
+      "arm": "L",
+      "binary_tick_words": 256,
+      "case": 0,
+      "exact_legal": true,
+      "input": {
+        "bytes": 800,
+        "path": "generated/tt1111/controls/L0.json",
+        "sha256": "7ea32fe5015e3942e321b3964d297757765d5804c8beac364be95b00d57869fc"
+      },
+      "legal_namings": 2,
+      "namings_examined": 5040,
+      "result": {
+        "adjacencies": 6,
+        "failure": null,
+        "naming_sum": 9,
+        "pairs": 4,
+        "q_initial": 30,
+        "q_values": 10,
+        "rounds": 3,
+        "seconds": 0.0011919160024262965,
+        "status": "OPEN_RELAXATION",
+        "tier": "B"
+      },
+      "seed": 1111100000,
+      "slack": false,
+      "source_words": 256
+    },
+    {
+      "all_legal_values_retained": true,
+      "arm": "L",
+      "binary_tick_words": 256,
+      "case": 1,
+      "exact_legal": true,
+      "input": {
+        "bytes": 801,
+        "path": "generated/tt1111/controls/L1.json",
+        "sha256": "6568a53aa041b7f624b82332dda48299eaede57d99c05f8470d090c33ebef830"
+      },
+      "legal_namings": 2,
+      "namings_examined": 5040,
+      "result": {
+        "adjacencies": 6,
+        "failure": null,
+        "naming_sum": 19,
+        "pairs": 2,
+        "q_initial": 30,
+        "q_values": 19,
+        "rounds": 3,
+        "seconds": 0.0010972909512929618,
+        "status": "OPEN_RELAXATION",
+        "tier": "B"
+      },
+      "seed": 1111100001,
+      "slack": false,
+      "source_words": 256
+    },
+    {
+      "all_legal_values_retained": true,
+      "arm": "L",
+      "binary_tick_words": 256,
+      "case": 2,
+      "exact_legal": false,
+      "input": {
+        "bytes": 966,
+        "path": "generated/tt1111/controls/L2.json",
+        "sha256": "4606ecf8d596b76e0b4ad8897f988d8a779ce55b3a281a271da79a3df8991e0d"
+      },
+      "legal_namings": 0,
+      "namings_examined": 5040,
+      "result": {
+        "adjacencies": 0,
+        "failure": {
+          "coordinates": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          "glyph": 2,
+          "kind": "same_glyph_pair"
+        },
+        "naming_sum": 31,
+        "pairs": 2,
+        "q_initial": 30,
+        "q_values": 30,
+        "rounds": 0,
+        "seconds": 0.0002601669984869659,
+        "status": "DEAD",
+        "tier": "A"
+      },
+      "seed": 1111100002,
+      "slack": false,
+      "source_words": 256
+    },
+    {
+      "all_legal_values_retained": true,
+      "arm": "L",
+      "binary_tick_words": 256,
+      "case": 3,
+      "exact_legal": true,
+      "input": {
+        "bytes": 800,
+        "path": "generated/tt1111/controls/L3.json",
+        "sha256": "2508dfc44c0bfef6ca911fd7abc360c8245d5a09152081fe36279d57627624b0"
+      },
+      "legal_namings": 2,
+      "namings_examined": 5040,
+      "result": {
+        "adjacencies": 6,
+        "failure": null,
+        "naming_sum": 9,
+        "pairs": 4,
+        "q_initial": 30,
+        "q_values": 10,
+        "rounds": 2,
+        "seconds": 0.0007986670243553817,
+        "status": "OPEN_RELAXATION",
+        "tier": "B"
+      },
+      "seed": 1111100003,
+      "slack": false,
+      "source_words": 256
+    },
+    {
+      "all_legal_values_retained": true,
+      "arm": "L",
+      "binary_tick_words": 256,
+      "case": 4,
+      "exact_legal": true,
+      "input": {
+        "bytes": 801,
+        "path": "generated/tt1111/controls/L4.json",
+        "sha256": "d1a94ae8d4efd1bbd94fcebf816a99bd8fef424b381e23ce2bc806bae32d55a9"
+      },
+      "legal_namings": 8,
+      "namings_examined": 5040,
+      "result": {
+        "adjacencies": 6,
+        "failure": null,
+        "naming_sum": 37,
+        "pairs": 4,
+        "q_initial": 30,
+        "q_values": 26,
+        "rounds": 2,
+        "seconds": 0.0010339590371586382,
+        "status": "OPEN_RELAXATION",
+        "tier": "B"
+      },
+      "seed": 1111100004,
+      "slack": false,
+      "source_words": 256
+    },
+    {
+      "all_legal_values_retained": true,
+      "arm": "L",
+      "binary_tick_words": 256,
+      "case": 5,
+      "exact_legal": false,
+      "input": {
+        "bytes": 966,
+        "path": "generated/tt1111/controls/L5.json",
+        "sha256": "3a62d598821b8bcc3baf8c2480da66194f083a102dcf12bc31a9f9d1f3e048e3"
+      },
+      "legal_namings": 0,
+      "namings_examined": 5040,
+      "result": {
+        "adjacencies": 0,
+        "failure": {
+          "coordinates": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          "glyph": 1,
+          "kind": "same_glyph_pair"
+        },
+        "naming_sum": 41,
+        "pairs": 1,
+        "q_initial": 30,
+        "q_values": 30,
+        "rounds": 0,
+        "seconds": 0.0001937909983098507,
+        "status": "DEAD",
+        "tier": "A"
+      },
+      "seed": 1111100005,
+      "slack": false,
+      "source_words": 256
+    },
+    {
+      "all_legal_values_retained": true,
+      "arm": "L",
+      "binary_tick_words": 256,
+      "case": 6,
+      "exact_legal": true,
+      "input": {
+        "bytes": 801,
+        "path": "generated/tt1111/controls/L6.json",
+        "sha256": "f350bdd1604862b063d1ee178c3ba9bd614b8f6225249c4f4285f41a5b77cf67"
+      },
+      "legal_namings": 4,
+      "namings_examined": 5040,
+      "result": {
+        "adjacencies": 6,
+        "failure": null,
+        "naming_sum": 30,
+        "pairs": 3,
+        "q_initial": 30,
+        "q_values": 21,
+        "rounds": 2,
+        "seconds": 0.0008721659542061388,
+        "status": "OPEN_RELAXATION",
+        "tier": "B"
+      },
+      "seed": 1111100006,
+      "slack": false,
+      "source_words": 256
+    },
+    {
+      "all_legal_values_retained": true,
+      "arm": "L",
+      "binary_tick_words": 256,
+      "case": 7,
+      "exact_legal": true,
+      "input": {
+        "bytes": 800,
+        "path": "generated/tt1111/controls/L7.json",
+        "sha256": "c9a1bcc826bd83204175f6c0bec814ec409c2a0dfc86a383c1722b7616f6e429"
+      },
+      "legal_namings": 1,
+      "namings_examined": 5040,
+      "result": {
+        "adjacencies": 6,
+        "failure": null,
+        "naming_sum": 7,
+        "pairs": 2,
+        "q_initial": 30,
+        "q_values": 10,
+        "rounds": 3,
+        "seconds": 0.0011301670456305146,
+        "status": "OPEN_RELAXATION",
+        "tier": "B"
+      },
+      "seed": 1111100007,
+      "slack": false,
+      "source_words": 256
+    },
+    {
+      "all_legal_values_retained": true,
+      "arm": "L",
+      "binary_tick_words": 256,
+      "case": 8,
+      "exact_legal": false,
+      "input": {
+        "bytes": 966,
+        "path": "generated/tt1111/controls/L8.json",
+        "sha256": "c8e107fe5b4a20a8689b54c2c1ec77cc86e014a309d4faf2a329628a278dd436"
+      },
+      "legal_namings": 0,
+      "namings_examined": 5040,
+      "result": {
+        "adjacencies": 0,
+        "failure": {
+          "coordinates": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          "glyph": 6,
+          "kind": "same_glyph_pair"
+        },
+        "naming_sum": 33,
+        "pairs": 2,
+        "q_initial": 30,
+        "q_values": 30,
+        "rounds": 0,
+        "seconds": 0.0003487920039333403,
+        "status": "DEAD",
+        "tier": "A"
+      },
+      "seed": 1111100008,
+      "slack": false,
+      "source_words": 256
+    },
+    {
+      "all_legal_values_retained": true,
+      "arm": "L",
+      "binary_tick_words": 256,
+      "case": 9,
+      "exact_legal": true,
+      "input": {
+        "bytes": 801,
+        "path": "generated/tt1111/controls/L9.json",
+        "sha256": "095393a0bc7aae909d54d830d1a56bdff9456273e01e2c0c1f0538e575ddf6d7"
+      },
+      "legal_namings": 6,
+      "namings_examined": 5040,
+      "result": {
+        "adjacencies": 6,
+        "failure": null,
+        "naming_sum": 13,
+        "pairs": 5,
+        "q_initial": 30,
+        "q_values": 10,
+        "rounds": 2,
+        "seconds": 0.0007272499497048557,
+        "status": "OPEN_RELAXATION",
+        "tier": "B"
+      },
+      "seed": 1111100009,
+      "slack": false,
+      "source_words": 256
+    },
+    {
+      "all_legal_values_retained": true,
+      "arm": "L",
+      "binary_tick_words": 256,
+      "case": 10,
+      "exact_legal": true,
+      "input": {
+        "bytes": 801,
+        "path": "generated/tt1111/controls/L10.json",
+        "sha256": "ba3249effb71f6d5c8e0586a46ef2d3714a773017cae9d37454c6279cdf804b4"
+      },
+      "legal_namings": 5,
+      "namings_examined": 5040,
+      "result": {
+        "adjacencies": 6,
+        "failure": null,
+        "naming_sum": 39,
+        "pairs": 2,
+        "q_initial": 30,
+        "q_values": 30,
+        "rounds": 1,
+        "seconds": 0.0007964999531395733,
+        "status": "OPEN_RELAXATION",
+        "tier": "B"
+      },
+      "seed": 1111100010,
+      "slack": false,
+      "source_words": 256
+    },
+    {
+      "all_legal_values_retained": true,
+      "arm": "L",
+      "binary_tick_words": 256,
+      "case": 11,
+      "exact_legal": false,
+      "input": {
+        "bytes": 967,
+        "path": "generated/tt1111/controls/L11.json",
+        "sha256": "cd6063cb4f7803301934db37cb17adddc08364006b8d709681be878c152ea5c0"
+      },
+      "legal_namings": 0,
+      "namings_examined": 5040,
+      "result": {
+        "adjacencies": 0,
+        "failure": {
+          "coordinates": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          "glyph": 5,
+          "kind": "same_glyph_pair"
+        },
+        "naming_sum": 38,
+        "pairs": 1,
+        "q_initial": 30,
+        "q_values": 30,
+        "rounds": 0,
+        "seconds": 0.00023108301684260368,
+        "status": "DEAD",
+        "tier": "A"
+      },
+      "seed": 1111100011,
+      "slack": false,
+      "source_words": 256
+    },
+    {
+      "all_legal_values_retained": true,
+      "arm": "W",
+      "binary_tick_words": 256,
+      "case": 0,
+      "exact_legal": true,
+      "input": {
+        "bytes": 801,
+        "path": "generated/tt1111/controls/W0.json",
+        "sha256": "b8002f6cc86b442449d4af54144799d73c8f4394aa9670e8a44de87c87829129"
+      },
+      "legal_namings": 4,
+      "namings_examined": 5040,
+      "result": {
+        "adjacencies": 6,
+        "failure": null,
+        "naming_sum": 38,
+        "pairs": 4,
+        "q_initial": 30,
+        "q_values": 26,
+        "rounds": 2,
+        "seconds": 0.0012107910006307065,
+        "status": "OPEN_RELAXATION",
+        "tier": "B"
+      },
+      "seed": 1111100100,
+      "slack": false,
+      "source_words": 256
+    },
+    {
+      "all_legal_values_retained": true,
+      "arm": "W",
+      "binary_tick_words": 1,
+      "case": 1,
+      "exact_legal": true,
+      "input": {
+        "bytes": 812,
+        "path": "generated/tt1111/controls/W1.json",
+        "sha256": "34f60fe1f04de2575e4394186f32750f2815f96376e8a4caf9917016de106e8d"
+      },
+      "legal_namings": 12,
+      "namings_examined": 5040,
+      "result": {
+        "adjacencies": 5,
+        "failure": null,
+        "naming_sum": 17,
+        "pairs": 5,
+        "q_initial": 10,
+        "q_values": 10,
+        "rounds": 2,
+        "seconds": 0.0007156659848988056,
+        "status": "OPEN_RELAXATION",
+        "tier": "B"
+      },
+      "seed": 1111100101,
+      "slack": false,
+      "source_words": 256
+    },
+    {
+      "all_legal_values_retained": true,
+      "arm": "W",
+      "binary_tick_words": 256,
+      "case": 2,
+      "exact_legal": false,
+      "input": {
+        "bytes": 966,
+        "path": "generated/tt1111/controls/W2.json",
+        "sha256": "1e6193d8fad862032c9351f347dad8ee7c6095bede1cba12f9160e6dc4ea7ad1"
+      },
+      "legal_namings": 0,
+      "namings_examined": 5040,
+      "result": {
+        "adjacencies": 0,
+        "failure": {
+          "coordinates": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          "glyph": 0,
+          "kind": "same_glyph_pair"
+        },
+        "naming_sum": 42,
+        "pairs": 1,
+        "q_initial": 30,
+        "q_values": 30,
+        "rounds": 0,
+        "seconds": 0.0001492080045863986,
+        "status": "DEAD",
+        "tier": "A"
+      },
+      "seed": 1111100102,
+      "slack": false,
+      "source_words": 256
+    },
+    {
+      "all_legal_values_retained": true,
+      "arm": "W",
+      "binary_tick_words": 1,
+      "case": 3,
+      "exact_legal": true,
+      "input": {
+        "bytes": 812,
+        "path": "generated/tt1111/controls/W3.json",
+        "sha256": "f7a092ee30d81af1112af9f179dd382ba5f6f4ac3b228c67a6c03c97366d8d5a"
+      },
+      "legal_namings": 12,
+      "namings_examined": 5040,
+      "result": {
+        "adjacencies": 6,
+        "failure": null,
+        "naming_sum": 17,
+        "pairs": 3,
+        "q_initial": 10,
+        "q_values": 10,
+        "rounds": 2,
+        "seconds": 0.0006208749837242067,
+        "status": "OPEN_RELAXATION",
+        "tier": "B"
+      },
+      "seed": 1111100103,
+      "slack": false,
+      "source_words": 256
+    },
+    {
+      "all_legal_values_retained": true,
+      "arm": "W",
+      "binary_tick_words": 256,
+      "case": 4,
+      "exact_legal": true,
+      "input": {
+        "bytes": 800,
+        "path": "generated/tt1111/controls/W4.json",
+        "sha256": "ef4c0aa7acbe96cab404e42cee2f46a7ccf48635233819966b91876f21c80d5b"
+      },
+      "legal_namings": 2,
+      "namings_examined": 5040,
+      "result": {
+        "adjacencies": 6,
+        "failure": null,
+        "naming_sum": 9,
+        "pairs": 3,
+        "q_initial": 30,
+        "q_values": 10,
+        "rounds": 3,
+        "seconds": 0.0009116249857470393,
+        "status": "OPEN_RELAXATION",
+        "tier": "B"
+      },
+      "seed": 1111100104,
+      "slack": false,
+      "source_words": 256
+    },
+    {
+      "all_legal_values_retained": true,
+      "arm": "W",
+      "binary_tick_words": 1,
+      "case": 5,
+      "exact_legal": false,
+      "input": {
+        "bytes": 976,
+        "path": "generated/tt1111/controls/W5.json",
+        "sha256": "345697617df84fe8a8046e4d10dcceb07bdef549180f0873e314329567ad441a"
+      },
+      "legal_namings": 0,
+      "namings_examined": 5040,
+      "result": {
+        "adjacencies": 0,
+        "failure": {
+          "coordinates": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          "glyph": 6,
+          "kind": "same_glyph_pair"
+        },
+        "naming_sum": 30,
+        "pairs": 3,
+        "q_initial": 10,
+        "q_values": 10,
+        "rounds": 0,
+        "seconds": 0.0001561250537633896,
+        "status": "DEAD",
+        "tier": "A"
+      },
+      "seed": 1111100105,
+      "slack": false,
+      "source_words": 256
+    },
+    {
+      "all_legal_values_retained": true,
+      "arm": "W",
+      "binary_tick_words": 256,
+      "case": 6,
+      "exact_legal": true,
+      "input": {
+        "bytes": 801,
+        "path": "generated/tt1111/controls/W6.json",
+        "sha256": "4781c34d9efa40984085e84afed9095145f498c41655d27f486929440fd61398"
+      },
+      "legal_namings": 4,
+      "namings_examined": 5040,
+      "result": {
+        "adjacencies": 6,
+        "failure": null,
+        "naming_sum": 39,
+        "pairs": 2,
+        "q_initial": 30,
+        "q_values": 30,
+        "rounds": 1,
+        "seconds": 0.0008435000199824572,
+        "status": "OPEN_RELAXATION",
+        "tier": "B"
+      },
+      "seed": 1111100106,
+      "slack": false,
+      "source_words": 256
+    },
+    {
+      "all_legal_values_retained": true,
+      "arm": "W",
+      "binary_tick_words": 1,
+      "case": 7,
+      "exact_legal": true,
+      "input": {
+        "bytes": 811,
+        "path": "generated/tt1111/controls/W7.json",
+        "sha256": "3055e7bd9d1e41774b3bdd928edec2aa4c866d197abcf5da6ef3a49ca862d8a7"
+      },
+      "legal_namings": 6,
+      "namings_examined": 5040,
+      "result": {
+        "adjacencies": 6,
+        "failure": null,
+        "naming_sum": 15,
+        "pairs": 3,
+        "q_initial": 10,
+        "q_values": 10,
+        "rounds": 2,
+        "seconds": 0.0005194590194150805,
+        "status": "OPEN_RELAXATION",
+        "tier": "B"
+      },
+      "seed": 1111100107,
+      "slack": false,
+      "source_words": 256
+    },
+    {
+      "all_legal_values_retained": true,
+      "arm": "W",
+      "binary_tick_words": 256,
+      "case": 8,
+      "exact_legal": false,
+      "input": {
+        "bytes": 967,
+        "path": "generated/tt1111/controls/W8.json",
+        "sha256": "68b0151dfc946bd23d1afdb1d69d5a9e7d61977823512864fd7e6434f9db3249"
+      },
+      "legal_namings": 0,
+      "namings_examined": 5040,
+      "result": {
+        "adjacencies": 0,
+        "failure": {
+          "coordinates": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          "glyph": 1,
+          "kind": "same_glyph_pair"
+        },
+        "naming_sum": 42,
+        "pairs": 1,
+        "q_initial": 30,
+        "q_values": 30,
+        "rounds": 0,
+        "seconds": 0.00015145796351134777,
+        "status": "DEAD",
+        "tier": "A"
+      },
+      "seed": 1111100108,
+      "slack": false,
+      "source_words": 256
+    },
+    {
+      "all_legal_values_retained": true,
+      "arm": "W",
+      "binary_tick_words": 1,
+      "case": 9,
+      "exact_legal": true,
+      "input": {
+        "bytes": 811,
+        "path": "generated/tt1111/controls/W9.json",
+        "sha256": "463c8448271d9ea36d62f23aca4af485c0dd2cb5375b6c9477139d6f322bfdf4"
+      },
+      "legal_namings": 4,
+      "namings_examined": 5040,
+      "result": {
+        "adjacencies": 6,
+        "failure": null,
+        "naming_sum": 12,
+        "pairs": 3,
+        "q_initial": 10,
+        "q_values": 10,
+        "rounds": 2,
+        "seconds": 0.0005089999758638442,
+        "status": "OPEN_RELAXATION",
+        "tier": "B"
+      },
+      "seed": 1111100109,
+      "slack": false,
+      "source_words": 256
+    },
+    {
+      "all_legal_values_retained": true,
+      "arm": "W",
+      "binary_tick_words": 256,
+      "case": 10,
+      "exact_legal": true,
+      "input": {
+        "bytes": 801,
+        "path": "generated/tt1111/controls/W10.json",
+        "sha256": "e8144a9abd1e25fca9e51e7cd863037c5a6dd8cdb9b92080161f6ecbd02aeec6"
+      },
+      "legal_namings": 2,
+      "namings_examined": 5040,
+      "result": {
+        "adjacencies": 6,
+        "failure": null,
+        "naming_sum": 31,
+        "pairs": 3,
+        "q_initial": 30,
+        "q_values": 23,
+        "rounds": 2,
+        "seconds": 0.0009569169487804174,
+        "status": "OPEN_RELAXATION",
+        "tier": "B"
+      },
+      "seed": 1111100110,
+      "slack": false,
+      "source_words": 256
+    },
+    {
+      "all_legal_values_retained": true,
+      "arm": "W",
+      "binary_tick_words": 1,
+      "case": 11,
+      "exact_legal": false,
+      "input": {
+        "bytes": 977,
+        "path": "generated/tt1111/controls/W11.json",
+        "sha256": "6d7e98b19eab00e97e3562210206229ad64ca5dde256b20a77907ed9f69c025b"
+      },
+      "legal_namings": 0,
+      "namings_examined": 5040,
+      "result": {
+        "adjacencies": 0,
+        "failure": {
+          "coordinates": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          "glyph": 0,
+          "kind": "same_glyph_pair"
+        },
+        "naming_sum": 42,
+        "pairs": 1,
+        "q_initial": 10,
+        "q_values": 10,
+        "rounds": 0,
+        "seconds": 0.00013262499123811722,
+        "status": "DEAD",
+        "tier": "A"
+      },
+      "seed": 1111100111,
+      "slack": false,
+      "source_words": 256
+    }
+  ],
+  "reduced_packets": 24,
+  "slack_by_arm": {
+    "L": 0,
+    "W": 0
+  },
+  "source_words": 6144,
+  "status": "PASS"
+}
