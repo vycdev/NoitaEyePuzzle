@@ -1,0 +1,359 @@
+{
+  "hosts": [
+    {
+      "committed_encrypter": {
+        "bytes": 6334,
+        "path": "scripts/m96_1141_models.py",
+        "sha256": "34d4838477bc4365d44628583662ddfe7efd35f984098dd7e7d6ae75dc3327fb"
+      },
+      "exact_solver": "Original per-dial domain intersections; chaining adapters add deterministic or constrained cuts.",
+      "id": "DENSITY_QUAD",
+      "key": "49 independent83ary dials; original DENSITY_QUAD bank/phase/body charts"
+    },
+    {
+      "committed_encrypter": {
+        "bytes": 6596,
+        "path": "scripts/m93_1126_models.py",
+        "sha256": "2186dd9b87ffdce2c53bd8eae7774b7e4ec283d5dc2813cb25382faaabe9368c"
+      },
+      "exact_solver": "Exhaust all6806 affine keys; inverse at every cell is deterministic. K0 is a named slice of the previously tested four-setting host.",
+      "id": "READER_EXCHANGE_K0",
+      "key": "RX K0 common affine naming u in1..82,v in0..82; no free initial deck"
+    }
+  ],
+  "opening_prior": {
+    "bytes": 4502,
+    "path": "results/chainkey_1144_20261106/OPENINGTREE1144.json",
+    "sha256": "4d29d8e56c1af8c404b167c62739629d35a00692eb7875907f99ac400f241a4c"
+  },
+  "order": [
+    "E1",
+    "W1",
+    "E2",
+    "W2",
+    "E3",
+    "W3",
+    "E4",
+    "W4",
+    "E5"
+  ],
+  "pairs": [
+    {
+      "host": "DENSITY_QUAD",
+      "reason": "Pinned reset host, independently replayed; not counted as a new carry pair.",
+      "source": "control",
+      "status": "RESET_CONTROL",
+      "variant": "RESET"
+    },
+    {
+      "host": "DENSITY_QUAD",
+      "reason": "The paid dial vector is read-only: every final vector equals the common initial key. Carrying or installing it, including at49 or at triple boundaries, leaves every output identical to the already tested DENSITY_QUAD reset host. Local clocks reset by definition; no cursor is carried in this variant.",
+      "source": "final state",
+      "status": "DEGENERATE_TO_RESET",
+      "variant": "FINAL_STATE"
+    },
+    {
+      "host": "DENSITY_QUAD",
+      "reason": "An explicit complete1027cell A27 witness has all36exactforks and the49mask; the independent card-push implementation agrees. The certificate closes each body with primer residue0, a sufficient source/key condition rather than a condition inferred from ciphertext equality.",
+      "source": "ciphertext primer",
+      "status": "COMPATIBLE",
+      "variant": "CT_LAST"
+    },
+    {
+      "host": "DENSITY_QUAD",
+      "reason": "An explicit complete1027cell A27 witness has all36exactforks and the49mask; the independent card-push implementation agrees. The certificate closes each body with primer residue0, a sufficient source/key condition rather than a condition inferred from ciphertext equality.",
+      "source": "ciphertext primer",
+      "status": "COMPATIBLE",
+      "variant": "CT_TAIL4"
+    },
+    {
+      "host": "DENSITY_QUAD",
+      "reason": "An explicit complete1027cell A27 witness has all36exactforks and the49mask; the independent card-push implementation agrees. The certificate closes each body with primer residue0, a sufficient source/key condition rather than a condition inferred from ciphertext equality.",
+      "source": "ciphertext primer",
+      "status": "COMPATIBLE",
+      "variant": "CT_SUM"
+    },
+    {
+      "host": "DENSITY_QUAD",
+      "reason": "An explicit complete1027cell A27 witness has all36exactforks and the49mask; the independent card-push implementation agrees. The common first emitted glyph is0, so all downstream first-glyph primers vanish.",
+      "source": "ciphertext primer",
+      "status": "COMPATIBLE",
+      "variant": "CT_FIRST"
+    },
+    {
+      "host": "DENSITY_QUAD",
+      "reason": "An explicit complete1027cell A27 witness has all36exactforks and the49mask; the independent card-push implementation agrees. The certificate closes each body with primer residue0, a sufficient source/key condition rather than a condition inferred from ciphertext equality.",
+      "source": "plaintext primer",
+      "status": "COMPATIBLE",
+      "variant": "PT_LAST"
+    },
+    {
+      "host": "DENSITY_QUAD",
+      "reason": "An explicit complete1027cell A27 witness has all36exactforks and the49mask; the independent card-push implementation agrees. The certificate closes each body with primer residue0, a sufficient source/key condition rather than a condition inferred from ciphertext equality.",
+      "source": "plaintext primer",
+      "status": "COMPATIBLE",
+      "variant": "PT_TAIL4"
+    },
+    {
+      "host": "DENSITY_QUAD",
+      "reason": "An explicit complete1027cell A27 witness has all36exactforks and the49mask; the independent card-push implementation agrees. The certificate closes each body with primer residue0, a sufficient source/key condition rather than a condition inferred from ciphertext equality.",
+      "source": "plaintext primer",
+      "status": "COMPATIBLE",
+      "variant": "PT_SUM"
+    },
+    {
+      "host": "DENSITY_QUAD",
+      "reason": "Even the common first glyph is impossible. Intersect all nine first-reader sets shifted by previous body length. For the dial host the common dial is a translation and cancels; for RX all82 legal multipliers are exhausted. Every intersection is empty.",
+      "source": "length cut",
+      "status": "REFUTED_BY_OPENINGS",
+      "variant": "LENGTH_CUT"
+    },
+    {
+      "host": "DENSITY_QUAD",
+      "reason": "An explicit complete1027cell A27 witness has all36exactforks and the49mask; the independent card-push implementation agrees. Equal paid dials make phase rotations invisible in this existence witness; the whole variant is not thereby equivalent to reset.",
+      "source": "length cut",
+      "status": "COMPATIBLE",
+      "variant": "ROTATE_LENGTH"
+    },
+    {
+      "host": "DENSITY_QUAD",
+      "reason": "The paid dial vector is read-only: every final vector equals the common initial key. Carrying or installing it, including at49 or at triple boundaries, leaves every output identical to the already tested DENSITY_QUAD reset host. Local clocks reset by definition; no cursor is carried in this variant.",
+      "source": "triple carry",
+      "status": "DEGENERATE_TO_RESET",
+      "variant": "TRIPLE_FINAL"
+    },
+    {
+      "host": "DENSITY_QUAD",
+      "reason": "The paid dial vector is read-only: every final vector equals the common initial key. Carrying or installing it, including at49 or at triple boundaries, leaves every output identical to the already tested DENSITY_QUAD reset host. Local clocks reset by definition; no cursor is carried in this variant.",
+      "source": "delayed carry",
+      "status": "DEGENERATE_TO_RESET",
+      "variant": "DELAY49_FINAL"
+    },
+    {
+      "host": "DENSITY_QUAD",
+      "reason": "An explicit complete1027cell A27 witness has all36exactforks and the49mask; the independent card-push implementation agrees. Carry starts after49, beyond every asserted opening fork and the full mask, so any reset opening witness extends.",
+      "source": "delayed carry",
+      "status": "COMPATIBLE",
+      "variant": "DELAY49_CT_LAST"
+    },
+    {
+      "host": "DENSITY_QUAD",
+      "reason": "An explicit complete1027cell A27 witness has all36exactforks and the49mask; the independent card-push implementation agrees. Equal paid dials make phase rotations invisible in this existence witness; the whole variant is not thereby equivalent to reset.",
+      "source": "plaintext primer",
+      "status": "COMPATIBLE",
+      "variant": "PT_REPLAY"
+    },
+    {
+      "host": "DENSITY_QUAD",
+      "reason": "An explicit complete1027cell A27 witness has all36exactforks and the49mask; the independent card-push implementation agrees. Equal paid dials make phase rotations invisible in this existence witness; the whole variant is not thereby equivalent to reset.",
+      "source": "ciphertext primer",
+      "status": "COMPATIBLE",
+      "variant": "CT_REPLAY_ONE"
+    },
+    {
+      "host": "READER_EXCHANGE_K0",
+      "reason": "Pinned reset host, independently replayed; not counted as a new carry pair.",
+      "source": "control",
+      "status": "RESET_CONTROL",
+      "variant": "RESET"
+    },
+    {
+      "host": "READER_EXCHANGE_K0",
+      "reason": "An explicit complete1027cell A27 witness has all36exactforks and the49mask; the independent card-push implementation agrees. Positive identity words close every full body at the identity deck; equal endings are sufficient, not forced by equal openings. RX identity loops have lengths4,30and57.",
+      "source": "final state",
+      "status": "COMPATIBLE",
+      "variant": "FINAL_STATE"
+    },
+    {
+      "host": "READER_EXCHANGE_K0",
+      "reason": "An explicit complete1027cell A27 witness has all36exactforks and the49mask; the independent card-push implementation agrees. The certificate closes each body with primer residue0, a sufficient source/key condition rather than a condition inferred from ciphertext equality.",
+      "source": "ciphertext primer",
+      "status": "COMPATIBLE",
+      "variant": "CT_LAST"
+    },
+    {
+      "host": "READER_EXCHANGE_K0",
+      "reason": "An explicit complete1027cell A27 witness has all36exactforks and the49mask; the independent card-push implementation agrees. The certificate closes each body with primer residue0, a sufficient source/key condition rather than a condition inferred from ciphertext equality.",
+      "source": "ciphertext primer",
+      "status": "COMPATIBLE",
+      "variant": "CT_TAIL4"
+    },
+    {
+      "host": "READER_EXCHANGE_K0",
+      "reason": "An explicit complete1027cell A27 witness has all36exactforks and the49mask; the independent card-push implementation agrees. The certificate closes each body with primer residue0, a sufficient source/key condition rather than a condition inferred from ciphertext equality.",
+      "source": "ciphertext primer",
+      "status": "COMPATIBLE",
+      "variant": "CT_SUM"
+    },
+    {
+      "host": "READER_EXCHANGE_K0",
+      "reason": "An explicit complete1027cell A27 witness has all36exactforks and the49mask; the independent card-push implementation agrees. The common first emitted glyph is0, so all downstream first-glyph primers vanish.",
+      "source": "ciphertext primer",
+      "status": "COMPATIBLE",
+      "variant": "CT_FIRST"
+    },
+    {
+      "host": "READER_EXCHANGE_K0",
+      "reason": "An explicit complete1027cell A27 witness has all36exactforks and the49mask; the independent card-push implementation agrees. The certificate closes each body with primer residue0, a sufficient source/key condition rather than a condition inferred from ciphertext equality.",
+      "source": "plaintext primer",
+      "status": "COMPATIBLE",
+      "variant": "PT_LAST"
+    },
+    {
+      "host": "READER_EXCHANGE_K0",
+      "reason": "An explicit complete1027cell A27 witness has all36exactforks and the49mask; the independent card-push implementation agrees. The certificate closes each body with primer residue0, a sufficient source/key condition rather than a condition inferred from ciphertext equality.",
+      "source": "plaintext primer",
+      "status": "COMPATIBLE",
+      "variant": "PT_TAIL4"
+    },
+    {
+      "host": "READER_EXCHANGE_K0",
+      "reason": "An explicit complete1027cell A27 witness has all36exactforks and the49mask; the independent card-push implementation agrees. The certificate closes each body with primer residue0, a sufficient source/key condition rather than a condition inferred from ciphertext equality.",
+      "source": "plaintext primer",
+      "status": "COMPATIBLE",
+      "variant": "PT_SUM"
+    },
+    {
+      "host": "READER_EXCHANGE_K0",
+      "reason": "Even the common first glyph is impossible. Intersect all nine first-reader sets shifted by previous body length. For the dial host the common dial is a translation and cancels; for RX all82 legal multipliers are exhausted. Every intersection is empty.",
+      "source": "length cut",
+      "status": "REFUTED_BY_OPENINGS",
+      "variant": "LENGTH_CUT"
+    },
+    {
+      "host": "READER_EXCHANGE_K0",
+      "reason": "Cumulative length cuts put the first readers at B+sum(previous lengths) mod83. Their nine-way intersection is empty; any shared affine naming is injective and cannot repair it.",
+      "source": "length cut",
+      "status": "REFUTED_BY_OPENINGS",
+      "variant": "ROTATE_LENGTH"
+    },
+    {
+      "host": "READER_EXCHANGE_K0",
+      "reason": "An explicit complete1027cell A27 witness has all36exactforks and the49mask; the independent card-push implementation agrees. Positive identity words close every full body at the identity deck; equal endings are sufficient, not forced by equal openings. RX identity loops have lengths4,30and57.",
+      "source": "triple carry",
+      "status": "COMPATIBLE",
+      "variant": "TRIPLE_FINAL"
+    },
+    {
+      "host": "READER_EXCHANGE_K0",
+      "reason": "An explicit complete1027cell A27 witness has all36exactforks and the49mask; the independent card-push implementation agrees. Carry starts after49, beyond every asserted opening fork and the full mask, so any reset opening witness extends.",
+      "source": "delayed carry",
+      "status": "COMPATIBLE",
+      "variant": "DELAY49_FINAL"
+    },
+    {
+      "host": "READER_EXCHANGE_K0",
+      "reason": "An explicit complete1027cell A27 witness has all36exactforks and the49mask; the independent card-push implementation agrees. Carry starts after49, beyond every asserted opening fork and the full mask, so any reset opening witness extends.",
+      "source": "delayed carry",
+      "status": "COMPATIBLE",
+      "variant": "DELAY49_CT_LAST"
+    },
+    {
+      "host": "READER_EXCHANGE_K0",
+      "reason": "An explicit complete1027cell A27 witness has all36exactforks and the49mask; the independent card-push implementation agrees. Positive identity words close every full body at the identity deck; equal endings are sufficient, not forced by equal openings. RX identity loops have lengths4,30and57.",
+      "source": "plaintext primer",
+      "status": "COMPATIBLE",
+      "variant": "PT_REPLAY"
+    },
+    {
+      "host": "READER_EXCHANGE_K0",
+      "reason": "For every possible replay rank, U[a](B) is disjoint from B by the reserve wrapper. Body0 and body1 cannot share their first glyph under any common affine naming.",
+      "source": "ciphertext primer",
+      "status": "REFUTED_BY_OPENINGS",
+      "variant": "CT_REPLAY_ONE"
+    }
+  ],
+  "primer_convention": "Ciphertext/ plaintext modular primers are additive output-key cuts using a stated reduction. PT_REPLAY and CT_REPLAY_ONE replay host actions. Previous bodies are complete and in placement order. Original dropped c0 is neither read nor used; CT_FIRST is first retained cell. No unspecified carry mechanism is claimed excluded.",
+  "quantifiers": "All keys and all A27 plaintexts for refutations. COMPATIBLE means existential exact tree/mask compatibility, not natural-language plausibility or probable starts. The converse equal-ciphertext=>equal-plaintext/state is never assumed.",
+  "scripts": [
+    {
+      "bytes": 11122,
+      "path": "scripts/ck1144_models.py",
+      "sha256": "f4bb6be53da5d8ccf25cc606138b7527297ffc4cc740bbde2b885a321a7ee86a"
+    }
+  ],
+  "status": "FROZEN_BEFORE_COMPLETE_PROOF_CHECKS",
+  "synthetic_only": true,
+  "variants": [
+    {
+      "id": "RESET",
+      "rule": "Independent host reset.",
+      "source": "control"
+    },
+    {
+      "id": "FINAL_STATE",
+      "rule": "Previous final full dial vector/deck becomes next initial vector/deck; local clock resets.",
+      "source": "final state"
+    },
+    {
+      "id": "CT_LAST",
+      "rule": "Previous last framed ciphertext glyph is an additive output-key primer/cut, modulo n.",
+      "source": "ciphertext primer"
+    },
+    {
+      "id": "CT_TAIL4",
+      "rule": "Sum of previous last four framed ciphertext glyphs is an additive output-key primer, modulo n.",
+      "source": "ciphertext primer"
+    },
+    {
+      "id": "CT_SUM",
+      "rule": "Sum of the whole previous framed ciphertext body is an additive output-key primer, modulo n.",
+      "source": "ciphertext primer"
+    },
+    {
+      "id": "CT_FIRST",
+      "rule": "Previous first framed ciphertext glyph is an additive output-key primer, modulo n; this is original c1, not dropped original c0.",
+      "source": "ciphertext primer"
+    },
+    {
+      "id": "PT_LAST",
+      "rule": "Previous last A27 source rank is an additive output-key primer, modulo n.",
+      "source": "plaintext primer"
+    },
+    {
+      "id": "PT_TAIL4",
+      "rule": "Sum of previous last four A27 source ranks is an additive output-key primer, modulo n.",
+      "source": "plaintext primer"
+    },
+    {
+      "id": "PT_SUM",
+      "rule": "Sum of the whole previous A27 source body is an additive output-key primer, modulo n.",
+      "source": "plaintext primer"
+    },
+    {
+      "id": "LENGTH_CUT",
+      "rule": "Previous full framed body length modulo n is an additive output-key cut.",
+      "source": "length cut"
+    },
+    {
+      "id": "ROTATE_LENGTH",
+      "rule": "Rotate previous starting dial vector/deck by previous full body length; accumulate rotations. Discard final deck updates for this rule.",
+      "source": "length cut"
+    },
+    {
+      "id": "TRIPLE_FINAL",
+      "rule": "Each consecutive triple uses one common start, reset for each body inside it; next triple starts at the final state of the preceding triple last body.",
+      "source": "triple carry"
+    },
+    {
+      "id": "DELAY49_FINAL",
+      "rule": "Reset through local cells0..48. At49 overwrite the host state with previous body final state. Local chart/phase clock is unchanged.",
+      "source": "delayed carry"
+    },
+    {
+      "id": "DELAY49_CT_LAST",
+      "rule": "Previous last ciphertext glyph cuts the output key only at local t>=49.",
+      "source": "delayed carry"
+    },
+    {
+      "id": "PT_REPLAY",
+      "rule": "Reset host then replay all previous body source actions, discarding emissions; continue from that state. In dial host advance initial phase by previous length.",
+      "source": "plaintext primer"
+    },
+    {
+      "id": "CT_REPLAY_ONE",
+      "rule": "Reset host then replay one source action of rank previous last ciphertext modulo A, discarding emission. Dial host advances initial phase by one.",
+      "source": "ciphertext primer"
+    }
+  ]
+}
