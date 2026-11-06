@@ -2,8 +2,38 @@
 from fd1145_common import *
 from fd1145_survey import CATALOGUE
 
+def polished(text):
+ # Human-readable artifacts only. Preserve code spans and every link target;
+ # the compact scientific JSON receipts and frozen runtimes are untouched.
+ replacements={
+  '3Nbase5digits':'`3N` base-5 digits',
+  'remaining2Ndigits':'remaining `2N` digits',
+  'base5':'base-5','Base5':'Base-5',
+  'E49>=1and Ealias1027<=1e-6':'`E49 >= 1` and `E_alias(1027) <= 1e-6`',
+  'includingused_ids':'including `used_ids`',
+  're-encrypting-looking digit witness':'digit witness that appears to re-encrypt',
+  'readabletext':'readable text','publicprose':'public prose',
+  'parentnulls':'parent nulls','gatecredit':'gate credit',
+  'class-fact':'class/fact',
+ }
+ for a,b in replacements.items():text=text.replace(a,b)
+ text=re.sub(r'1\.396872017456698[0-9]+E-27','`1.396872017456699e-27`',text)
+ pieces=re.split(r'(`[^`]*`|\]\([^)]+\))',text)
+ for i,p in enumerate(pieces):
+  if p.startswith('`') or p.startswith(']('):continue
+  p=re.sub(r'(?<=[a-z])(?=\d)',' ',p)
+  p=re.sub(r'(?<=\d)(?=[A-Za-z])',' ',p)
+  p=re.sub(r'(?<=[a-z])(?=[A-Z])',' ',p)
+  p=re.sub(r'(?<=[A-Z]{2})(?=[a-z])',' ',p)
+  p=re.sub(r'\b(SAT|UNSAT|EMPTY|WALL)(?=\d)',r'\1 ',p)
+  p=re.sub(r'!(?=[a-z])','! ',p)
+  p=p.replace('v 3','v3').replace('/REFUTED','/ REFUTED').replace('/UNKNOWN','/ UNKNOWN')
+  pieces[i]=p
+ return ''.join(pieces)
+
 def classification():
  p=R/'FAMILY_SURVEY1145.json';s=read(p);before=pin(p)
+ if s.get('barely_touched')==25 and (R/'CLASSIFICATION_AUDIT1145.json').exists():return s
  for r in s['classes']:
   c=next(x for x in CATALOGUE if x[0]==r['id']);r['prior_status']=c[3];r['actual_prior_review']=c[6]
  s['barely_touched']=sum(r['prior_status']=='BARELY_TOUCHED' for r in s['classes']);s['touched']=len(s['classes'])-s['barely_touched'];s['classification_revision']='Stage6 corrects NOMENCLATOR toBARELY_TOUCHED: character-homophone encoders with that name do not establish a nonempty word-dictionary cipher test. Initial24/3 classification is retained in Git and CLOCK; final25/2. No numerical rerun/regrade, every class already had6controls.';write(p,s)
@@ -62,8 +92,8 @@ def report(s,rows):
  lines+=['','Seeds are1145100000–3and1145150000–3. Every selected key independently re-encrypts every message, so residual equivalence is certified; none reaches98%. Digit-transposition prose plants also fail the83/flat/copy source contract, and those failures are retained. The original1084negative constructor exhausts10000boundary-double rejections in each of the four transposition cases. A separately frozen, diagnostic-only persistent4cellblock-swap supplement produces strict nulls with the same matching invariants, but a different sampling law. It earns zero fresh-gate credit. The original failures remain WALL. No solver cap is hidden as an exclusion.','', 'All24pilot selections are sealed/pushed before answer grading. All12strict nulls are legal, so no family can be FULL_POWEREDorEXCLUSION_POWERED. The owner98%plusproven-equivalence rule remains unchanged;1145400000–3and1145450000–3remain unused, with zero gate plants/nulls generated. [Power protocol](../results/famdiv_1145_20261106/POWER_PROTOCOL1145.json), [power result](../results/famdiv_1145_20261106/POWER1145.json), [failed constructor](../results/famdiv_1145_20261106/NULL_BUILD_DIAGNOSTIC1145.json), [supplement freeze](../results/famdiv_1145_20261106/NULL_SUPPLEMENT_FREEZE1145.json), [gate decision](../results/famdiv_1145_20261106/OWNER_GATE1145.json).','', '## Frozen Eye legality','', 'The task explicitly authorizes an exact horizon check when no recovery family gates. FREEZE1145therefore authorizes legality only atH*=1027, no readable recovery, no language fitting and no source-copy premise. The one original import matches the933/959packet SHA`92163ee334b3dc0d2becc9c2cf2c6b6261235b475ce31744ffa7c3132d64d94f`. Originalc0is dropped and unused. Eye-parent null seeds are1145300000–3.','', '| Family | Eye | Four strict parent nulls | iid random SAT /64 | opening/mask-conditioned SAT /64 |','|---|---|---|---:|---:|']
  for r in cal['rows']:lines.append(f'|{r["model"]}|SAT|4/4SAT|{r["iid_SAT"]}|{r["conditioned_SAT"]}|')
  lines+=['','The pad SATprobability is exactly1at every horizon. Named-transposition rates are empirical and distinct from the exact canonical polynomial probability. The same64seeds are paired across models. Opening-conditioned strings are generated sequentially, not sampled uniformly from a conditional distribution. Strict parent nulls lock all original detected spans and histograms; their matching legality is dependent, not an independent p-value.','', 'All15complete legality witnesses re-encrypt literally and all15fail the unchanged A27v3rule. The named-transposition parent4gram score is−8369.974535; pad witnesses score−10053.800900. There is no recovered Eye text, ALERT, new cipher SIGNAL, Tier2promotion, unresolved Eye call or REQUEST_DRAFT_1145_READY. The SATtexts are arbitrary constructive witnesses, not proposed decodes. [FREEZE](../results/famdiv_1145_20261106/FREEZE1145.json), [calibration](../results/famdiv_1145_20261106/HORIZON_CALIBRATION1145.json), [Eye verdicts](../results/famdiv_1145_20261106/EYE_VERDICTS1145.json).','', '## Freshness, replay and delivery','', f'Stage0reads **{fresh["records"]} administrative records /{fresh["unique_blobs"]}unique blobs**, explicitly includingused_ids, for1004and1006–1145. Initial coverage is136/141; own1145reservation then supplies itself. Missing/protected1045,1050,1139and1143remain unassured. PG72490,72495,72499and72500are disjoint from accessible priorused/reserved IDs and raw/normalized hashes. No protected scientific output, ignored long-job copy or private fixture is read. [Reservations](../results/famdiv_1145_20261106/RESERVATIONS1145.json), [sources](../results/famdiv_1145_20261106/SOURCES1145.json).','', f'Seed replay reconstructs all12plants and12strict synthetic nulls from four source cohorts, the full synthetic joint witness, four cached Eye-parent nulls,384calibration calls and128COUNTprefix horizons. **{reen["full_size_keys"]}full-size keys /{reen["full_size_characters"]}characters** independently re-encrypt, including every returned key; another{reen["toy_witness_keys"]}reduced witness keys forward-replay. Six exact polynomial controls pass. Historical scientific pins, own frozen runtime and the owner rule match. The original Eye file is never reopened for replay. [Replay](../results/famdiv_1145_20261106/SEED_REPLAY1145.json), [re-encryption](../results/famdiv_1145_20261106/REENCRYPTION1145.json), [preservation](../results/famdiv_1145_20261106/PRESERVATION1145.json).','', 'All writes, temporary files, caches, corpora, binaries and bulk remain inside owned repository paths; generated artifacts are ignored and hashed. Shared IDEAS,README,AGENTS,research maps and other pending files are untouched by these commits. The final classification correction changes no frozen numerical source, source law, solver or verdict. Artifact budget, whitespace and owned-script ASTchecks pass. [Generated manifest](../results/famdiv_1145_20261106/GENERATED_MANIFEST1145.json), [final kill table](../results/famdiv_1145_20261106/KILL_TABLE1145.json), [27pending rows](pending/step1145_IDEAS_ROWS.md).','', 'No game, Steam/login/save, private fixture, historical puzzle answer, forbidden running task, other-clone write, unrelated-process intervention, global install, external research post/contact, system/power change or event-log access occurs. Public source/document reads and authorized Git delivery are the only network use. No further research task starts here.','', 'NEXT: Build an exact unknown-coordinate-table quinary Trifid solver on fresh public-prose plants, using full-family digit constraints and COUNTGATE before any recovery gate.','']
- (ROOT/'notes/FAMDIV_20261106.md').write_text('\n'.join(lines))
- summary='FAMDIV surveyed27cipher-class rows,25barely touched, and found12exact scoped exclusions; three broad-key survivors admitted the Eye packet but produced no readable plaintext. Raw digit transposition fails768versus1027required zero digits, its all83!naming extension is legal at1032zeros, and all three diagnostic pilots fail recovery/null power.'
+ (ROOT/'notes/FAMDIV_20261106.md').write_text(polished('\n'.join(lines)))
+ summary='FAMDIV surveyed 27 cipher class rows, 25 barely touched, and found 12 exact scoped exclusions; three broad key survivors admitted the Eye packet but produced no readable plaintext. Raw digit transposition has 768 zeros versus 1,027 required, its extension over all 83! glyph namings is legal at 1,032 zeros, and all three diagnostic pilots fail recovery and null power.'
  pending=['# Step1145 FAMDIV','',summary,'','|Tier / ID|Hypothesis and prior review|Result and numerical evidence|Status / receipt|','|---|---|---|---|']
  for r in rows:
   c=next(x for x in CATALOGUE if x[0]==r['id']);evidence='6complete reduced instances; '
@@ -73,7 +103,7 @@ def report(s,rows):
   elif r['id'] in ['DIGIT_ADD','OTP83']:evidence+='pilot0/4>=98%,null4/4SAT; Eye+4nullsSAT; exact randomSAT1; no readabletext.'
   else:evidence+='full83-site class remainsUNKNOWN; no extrapolation from toy nonexistence, no Eye fit.'
   pending.append(f'|1 /1145-{r["id"]}|{r["name"]}; {r["prior_status"]}.|{evidence}|'+('NOTHING /REFUTED' if r['verdict']=='REFUTED' else 'UNCLEAR /'+r['verdict'])+'; [FAMDIV](../FAMDIV_20261106.md), [kill table](../../results/famdiv_1145_20261106/KILL_TABLE1145.json).|')
- (ROOT/'notes/pending/step1145_IDEAS_ROWS.md').write_text('\n'.join(pending)+'\n')
+ (ROOT/'notes/pending/step1145_IDEAS_ROWS.md').write_text(polished('\n'.join(pending)+'\n'))
 
 def main():
  clock('stage6_closeout_before');s=classification();rows=kill_table(s);carry_scope();seal_order()
