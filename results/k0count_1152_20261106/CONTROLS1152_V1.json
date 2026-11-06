@@ -1,0 +1,77 @@
+{
+  "countgate": {
+    "bytes": 4760,
+    "path": "scripts/m96_1141_countgate.py",
+    "sha256": "b4a409dd941aea91a08a1c7cf8b3069a0dcc2a736f69f76869028b09ad21bb03"
+  },
+  "countgate_invocation": "Unchanged AST definitions; task-owned namespace avoids historical IO and clock side effects.",
+  "faults": [
+    {
+      "mechanism_disabled_mutant": "UNSAT",
+      "premise": "Two reset bodies start with source0 but have different first glyphs.",
+      "production": "UNSAT"
+    },
+    {
+      "mechanism_disabled_mutant": "SAT",
+      "premise": "For every A4 action, pull_a(reader_b) differs from reader_a for all a,b.",
+      "production": "UNSAT"
+    }
+  ],
+  "reduced": [
+    {
+      "canonical_classes": 6,
+      "constant_reach": 3,
+      "direct_map_classes": 30240,
+      "keys": 75,
+      "length3_ciphertexts": 27,
+      "naming": "FREE",
+      "seed": 1152010000
+    },
+    {
+      "canonical_classes": 6,
+      "constant_reach": 3,
+      "direct_map_classes": 216,
+      "keys": 2,
+      "length3_ciphertexts": 27,
+      "naming": "BLOCK3",
+      "seed": 1152010001
+    },
+    {
+      "canonical_classes": 6,
+      "constant_reach": 3,
+      "direct_map_classes": 30240,
+      "keys": 15,
+      "length3_ciphertexts": 27,
+      "naming": "FREE",
+      "seed": 1152010002
+    },
+    {
+      "canonical_classes": 6,
+      "constant_reach": 3,
+      "direct_map_classes": 216,
+      "keys": 1,
+      "length3_ciphertexts": 27,
+      "naming": "BLOCK3",
+      "seed": 1152010003
+    },
+    {
+      "canonical_classes": 6,
+      "constant_reach": 3,
+      "direct_map_classes": 30240,
+      "keys": 18,
+      "length3_ciphertexts": 27,
+      "naming": "FREE",
+      "seed": 1152010004
+    },
+    {
+      "canonical_classes": 6,
+      "constant_reach": 3,
+      "direct_map_classes": 216,
+      "keys": 2,
+      "length3_ciphertexts": 27,
+      "naming": "BLOCK3",
+      "seed": 1152010005
+    }
+  ],
+  "status": "PASS"
+}

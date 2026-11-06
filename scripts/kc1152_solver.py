@@ -3,11 +3,22 @@ from kc1152_models import *
 sys.setrecursionlimit(6000)
 class Wall(Exception): pass
 def solve(ct, words, model='A4', rule='BLOCK10', n=83,a=27,cap=30, enumerate_all=False, mutant=False, crib=None):
-    start=time.monotonic();deadline=start+cap;nodes=0;keys=[];rs=banks(n,a)
+    from pysat.solvers import Solver
+    start=time.monotonic();deadline=start+cap;nodes=0;keys=[];rs=banks(n,a);sat_calls=0
+    literals={};clauses=[]
+    for y in range(n):
+        for p in range(n):
+            if color(rule,y,n)==color(rule,p,n):literals[y,p]=len(literals)+1
+    for groups in ([ [v for (y,p),v in literals.items() if y==i] for i in range(n)],
+                   [ [v for (y,p),v in literals.items() if p==i] for i in range(n)]):
+        for group in groups:
+            clauses.append(group)
+            clauses.extend([-x,-y] for x,y in itertools.combinations(group,2))
+    sat=Solver(name='g4',bootstrap_with=clauses);assumptions=[]
     assigned=[-1]*n;used=[False]*n;plain=[[] for _ in ct]
     crib=crib or [[] for _ in ct]
     def visit(b,t,S,acts,w):
-        nonlocal nodes
+        nonlocal nodes,sat_calls
         nodes+=1
         if nodes%128==1 and time.monotonic()>deadline:raise Wall()
         if b==len(ct):
@@ -37,13 +48,19 @@ def solve(ct, words, model='A4', rule='BLOCK10', n=83,a=27,cap=30, enumerate_all
             new=assigned[y]<0
             if new:
                 if used[p] or color(rule,y,n)!=color(rule,p,n):continue
+                # Exact SAT master for the complete structured naming. The
+                # chronological transducer is the branching/propagation layer,
+                # not an approximation of the mechanical puzzle rules.
+                sat_calls+=1
+                if not sat.solve(assumptions=assumptions+[literals[y,p]]):continue
+                assumptions.append(literals[y,p])
                 assigned[y]=p;used[p]=True
             elif assigned[y]!=p and not mutant:continue
             plain[b].append(x)
             T=[S[z] for z in acts[x]]
             found=visit(b,t+1,T,acts,w)
             plain[b].pop()
-            if new:assigned[y]=-1;used[p]=False
+            if new:assigned[y]=-1;used[p]=False;assumptions.pop()
             if found:return True
         return False
     status='UNSAT'
@@ -55,7 +72,8 @@ def solve(ct, words, model='A4', rule='BLOCK10', n=83,a=27,cap=30, enumerate_all
         else:
             if keys:status='SAT_EXHAUSTIVE'
     except Wall:status='UNKNOWN'
-    return dict(status=status,nodes=nodes,seconds=time.monotonic()-start,keys=keys)
+    finally:sat.delete()
+    return dict(status=status,nodes=nodes,sat_calls=sat_calls,seconds=time.monotonic()-start,keys=keys,backend='Glucose4 naming SAT master plus exact chronological pull propagation')
 def first_death(raw,route,cap=.03):
     # Ascending prefixes: a settled UNSAT after settled SAT certifies first death.
     last=0
