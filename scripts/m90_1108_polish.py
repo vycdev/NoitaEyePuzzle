@@ -4,11 +4,12 @@ from m90_1108_common import *
 def polish(line):
  if line.startswith('|'):return line
  replacements={'zeroearly-mixrejects':'zero early-mix rejects','sixtransportrejects':'six transport rejects','certificate-onlycontrols':'certificate-only controls','anddd1104/df1107were':'and dd1104/df1107 were','all-if-fewer-than500death requirement checks all zero':'requirement to check every death when fewer than 500 exist checks the empty set','minimumlinear':'minimum linear','parsesused_ids':'parses used_ids','readsite':'read site','A27v3scores':'A27 v3 scores','lexicographic27':'lexicographic 27'}
+ replacements.update({'2026-11-06 T05:55:22 Z':'2026-11-06T05:55:22Z','m 69 queue':'m69 queue'})
  for a,b in replacements.items():line=line.replace(a,b)
  protected={}
  def hold(m):
   token='QQPROTECTED'+chr(65+len(protected)//26)+chr(65+len(protected)%26)+'QQ';protected[token]=m.group();return token
- line=re.sub(r'\b(?:[A-Z][A-Z_]*\d+[A-Z_0-9]*|dd1104|df1107|kc1106|lt1105|v3)\b',hold,line)
+ line=re.sub(r'\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}Z|\b(?:[A-Z][A-Z_]*\d+[A-Z_0-9]*|dd1104|df1107|kc1106|lt1105|m69|v3)\b',hold,line)
  line=re.sub(r'(?<=[a-z])(?=\d)|(?<=\d)(?=[A-Za-z])',' ',line)
  line=line.replace('!glyph','! glyph').replace('C^27 and','C^27 and')
  for token,value in protected.items():line=line.replace(token,value)
@@ -19,7 +20,8 @@ def main():
  p=ROOT/'notes/MARATHON90_20261106.md';lines=[polish(line)for line in p.read_text().splitlines()]
  idx=next(i for i,line in enumerate(lines)if line.startswith('NEXT:'))
  receipts='Compact receipts: [atlas](../results/marathon90_1108_20261106/ATLAS1108.json), [exact curves](../results/marathon90_1108_20261106/EARLY_MIX1108.json), [census](../results/marathon90_1108_20261106/SWEEP1108.json), [independent recheck](../results/marathon90_1108_20261106/INDEPENDENT_RECHECK1108.json), [persona qualification](../results/marathon90_1108_20261106/PERSONA_NOVELTY_QUALIFICATION1108.json), and [generated manifest](../results/marathon90_1108_20261106/GENERATED_MANIFEST1108.json).'
- lines[idx:idx]=[receipts,''];p.write_text('\n'.join(lines)+'\n')
+ if not any(line.startswith('Compact receipts:')for line in lines):lines[idx:idx]=[receipts,'']
+ p.write_text('\n'.join(lines)+'\n')
  (ROOT/'notes/pending/step1108_IDEAS_ROWS.md').write_text('''# Step 1108 lane 2 handoff
 
 The atlas and exact necessary spread curves cover all seven settled steps, while four finite full-permutation families leave 61 Eye members and the same 61 members on each strict null open, with zero POWERED members. No gate, Eye decoder, readable text, new cipher SIGNAL or Tier 2 promotion occurred; the four-persona novelty target was missed because two craft roles had precedents.
