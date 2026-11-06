@@ -1,0 +1,7 @@
+# Independent check diagnosis
+
+The exact 1123 full0 Z3 check returns **UNKNOWN, reason timeout**, at 30.311442 seconds (30.674272 including the child boundary). It does not return UNSAT. Its seed is 1123110000; the original full0 packet was never written because the assertion preceded that write. We regenerated it and checked the entire q/naming/D/plaintext tuple against the preserved primary first witness before the replay. No 1123 artifact was modified.
+
+The failure combined an unpowered generic independent search with a harness that discarded its result before asserting SAT. There is no demonstrated violated constraint group. Fixed-key confirmation now substitutes all supplied key values when building the independent forward-chart encoding; the unchanged domain, injectivity, rung and transition requirements remain. This returns SAT in 3.312840 seconds. A preliminary late-substitution attempt hit the new outer watchdog and is retained as a build repair, not control credit.
+
+The independent unknown-key chart relation now uses an exact finite forward array instead of 83 implications per site. No inverse Element or production CP relation builder is shared. Every solver request has a child boundary and a cap+10-second hard process-group watchdog; imports and construction count. Results are serialized before assertions, including UNKNOWN, reasons, times and key streams. Explicit CP key nogoods block X,q,D and repeat until INFEASIBLE; callback equality is checked separately.

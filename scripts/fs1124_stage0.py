@@ -1,6 +1,6 @@
 """Exact-path, fail-closed administrative audit before any Eye payload access."""
 from fs1124_common import *
-STEPS={1004,*range(1006,1124)}
+STEPS={1004,*range(1006,1125)}
 DENY=['joint_long','jl964','longjob','long_job','long-job','lj1050','1045','1050','tt1015','tolerant','cl_census_anneal_1035','sp1083','starprop','jq1082','queue_run','m69_queue','er1087','embed_rebuild','jp1088','joint_passage','lb1097','latentbank_1097','ls1101','kc1106','kclass','lt1105','lettertick','kt1110','nt1113','nametree','ktier','tt1111','ks1119','m92_1120','1119','1120','cs1122','1122','1066','/generated/','/raw/','/truth/','/answers/']
 TAGS=['RESERV','SOURCE','BOOK','CORPUS','USAGE','SELECTION','FRESHNESS','MODELS','FREEZE','PROTOCOL','PINS','SELECTOR','SCORER']
 def allowed(p):

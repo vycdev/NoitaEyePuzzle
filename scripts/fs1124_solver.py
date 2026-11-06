@@ -1,6 +1,6 @@
 """One CP-SAT puzzle model with a symbolic shared step codebook.
 No passage constraints or language pruning. CP callbacks deduplicate full keys.
-The task-required explicit key-nogood exhaustion check remains unimplemented.
+Explicit key-nogood exhaustion runs as a second census arm.
 """
 from fs1124_catalogue import *
 from ortools.sat.python import cp_model
@@ -28,6 +28,7 @@ def inverse_charts(model,B,n):
   out.append(inv)
  return out
 def model_cp(model,rung,ct,n=83,A=27,switch=49,facts=None,supplied=None):
+ trace('build_domains_and_codebook')
  m=cp_model.CpModel();X=[m.new_int_var(0,n-1,f'X{g}') for g in range(n)];m.add_all_different(X);q=m.new_int_var(0,n-1,'q')
  books=books_for(model,rung,n,A);D=[m.new_int_var(1,n-1,f'D{a}') for a in range(A)];m.add_all_different(D)
  # R4 quotient: a source-name permutation acts freely on the distinct D entries.
@@ -47,6 +48,7 @@ def model_cp(model,rung,ct,n=83,A=27,switch=49,facts=None,supplied=None):
  else:
   # Table constrains all ordered codebooks jointly; no external enumeration.
   m.add_allowed_assignments(D,books)
+ trace('build_pair_supports',constraints=len(m.Proto().constraints),variables=len(m.Proto().variables))
  inv=inverse_charts(model,len(ct),n);cache={}
  def coordinate(g,b):
   if g==n:return q
@@ -76,6 +78,7 @@ def model_cp(model,rung,ct,n=83,A=27,switch=49,facts=None,supplied=None):
     if u==v:rows.extend((int(xx[i]),hi) for i in inds)
     else:rows.extend((int(xx[i]),int(yy[i]),hi) for i in inds)
    m.add_allowed_assignments([X[u],h] if u==v else [X[u],X[v],h],rows)
+ trace('build_edge_membership',constraints=len(m.Proto().constraints),variables=len(m.Proto().variables))
  # All clocks imposing the same directed chart edge are one identical fact.
  facts=physical_facts(ct,switch,n) if facts is None else facts
  for f in facts:
@@ -88,8 +91,13 @@ def model_cp(model,rung,ct,n=83,A=27,switch=49,facts=None,supplied=None):
   for g,x in enumerate(supplied['X']):m.add(X[g]==x)
   m.add(q==supplied['q'])
   for a,d in enumerate(supplied['D']):m.add(D[a]==d)
+ trace('build_complete',constraints=len(m.Proto().constraints),variables=len(m.Proto().variables))
  return m,X,q,D
 _LP=None
+_TRACE=None
+_TRACE_START=0
+def trace(phase,**kw):
+ if _TRACE is not None:write(_TRACE,dict(phase=phase,elapsed=time.monotonic()-_TRACE_START,**kw))
 def score_text(pt,A=27):
  global _LP
  if _LP is None:_LP=np.memmap(G/'selector27.bin',dtype='<f8',mode='r')
@@ -100,8 +108,11 @@ def score_text(pt,A=27):
    for a in row[t-k+1:t+1]:ix=A*ix+a
    total+=float(_LP[sum(A**j for j in range(1,k))+ix])
  return total
-def solve(model,rung,ct,label,n=83,A=27,switch=49,cap=60,limit=2**20,score=False,facts=None,supplied=None,first=False):
+def solve(model,rung,ct,label,n=83,A=27,switch=49,cap=60,limit=2**20,score=False,facts=None,supplied=None,first=False,method="callback"):
+ global _TRACE,_TRACE_START
+ _TRACE=G/f'outputs/{label}.progress.json';_TRACE_START=time.monotonic()
  start=time.monotonic();m,X,q,D=model_cp(model,rung,ct,n,A,switch,facts,supplied);build=time.monotonic()-start
+ trace('search',build_seconds=build,constraints=len(m.Proto().constraints),variables=len(m.Proto().variables))
  solver=cp_model.CpSolver();solver.parameters.num_search_workers=1;solver.parameters.random_seed=1124000000
  solver.parameters.enumerate_all_solutions=True;solver.parameters.max_time_in_seconds=max(.001,cap-build)
  kp=G/f'outputs/{label}.keys.jsonl';op=G/f'outputs/{label}.json'
@@ -125,8 +136,27 @@ def solve(model,rung,ct,label,n=83,A=27,switch=49,cap=60,limit=2**20,score=False
     if self.order is None or cand<self.order:self.order=cand;self.best=dict(w,log_likelihood=val)
    if first:self.stop_search()
  with kp.open('w') as f:
-  cb=Keys(f);st=solver.solve(m,cb)
- status='SAT' if first and cb.count else 'COMPLETE' if st in [cp_model.OPTIMAL,cp_model.INFEASIBLE] and not cb.capped else 'CAPPED'
- obj=dict(status=status,cp_status=solver.status_name(st),accepted_keys=cb.count,build_seconds=build,seconds=time.monotonic()-start,selected=cb.best if status=='COMPLETE' else None,first_witness=cb.firstw,all_keys=pin(kp),rung=rung,quotient='source-name permutations; sorted D' if rung=='R4' else 'none',key_cap=limit,cap=cap,substitution_selector='R4 physical census only; substitution selection unresolved unless independently completed')
- write(op,obj);call=dict(model=model,rung=rung,label=label,status=status,accepted_keys=cb.count,seconds=obj['seconds'],build_seconds=build,output=pin(op),all_keys=pin(kp))
+  cb=Keys(f);terminal=[]
+  if method=='callback':st=solver.solve(m,cb)
+  elif method=='nogood':
+   solver.parameters.enumerate_all_solutions=False
+   while time.monotonic()-start<cap:
+    solver.parameters.max_time_in_seconds=max(.001,cap-(time.monotonic()-start))
+    st=solver.solve(m);terminal.append(solver.status_name(st))
+    if st==cp_model.INFEASIBLE:break
+    if st not in [cp_model.OPTIMAL,cp_model.FEASIBLE]:break
+    xx=[solver.value(x) for x in X];dd=[solver.value(d) for d in D];reset=solver.value(q)
+    sig=[0]*n
+    for g,x in enumerate(xx):sig[x]=g
+    pt=decode_d(model,reset,ct,sig,dd,n,switch)
+    w=dict(key=reset,naming=sig,D=dd,text=pt)
+    f.write(json.dumps(w,separators=(',',':'))+'\n');f.flush();cb.count+=1
+    if cb.firstw is None:cb.firstw=w
+    m.add_forbidden_assignments(X+[q]+D,[xx+[reset]+dd])
+    if cb.count>=limit:cb.capped=True;break
+   else:st=cp_model.UNKNOWN
+  else:raise ValueError(method)
+ status='SAT' if first and cb.count else 'COMPLETE' if (st in [cp_model.OPTIMAL,cp_model.INFEASIBLE] if method=='callback' else st==cp_model.INFEASIBLE) and not cb.capped else 'CAPPED'
+ obj=dict(method=method,terminal_checks=terminal if method=='nogood' else [solver.status_name(st)],explicit_key_nogoods=cb.count if method=='nogood' else 0,reason=None,status=status,cp_status=solver.status_name(st),accepted_keys=cb.count,build_seconds=build,seconds=time.monotonic()-start,selected=cb.best if status=='COMPLETE' else None,first_witness=cb.firstw,all_keys=pin(kp),rung=rung,quotient='source-name permutations; sorted D' if rung=='R4' else 'none',key_cap=limit,cap=cap,substitution_selector='R4 physical census only; substitution selection unresolved unless independently completed')
+ trace('finished',status=status,keys=cb.count,build_seconds=build,search_seconds=time.monotonic()-start-build);write(op,obj);call=dict(model=model,rung=rung,label=label,status=status,accepted_keys=cb.count,seconds=obj['seconds'],build_seconds=build,output=pin(op),all_keys=pin(kp))
  print('SYMBOLIC',label,status,cb.count,round(obj['seconds'],3),flush=True);return obj,call
