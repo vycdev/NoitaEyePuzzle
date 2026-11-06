@@ -35,11 +35,14 @@ def summary(out,x=None):
 
 def run():
  clock('stage2_pilot_before');pushed(R/'PILOT_INPUT_SEAL1113.json');seal=read(R/'PILOT_INPUT_SEAL1113.json');members=read(ROOT/'results/multicard_1109_20261106/MEMBERS1109.json');rows=[]
- shutil.copyfile(ROOT/'generated/nb1112/namebeam',G/'namebeam')
+ shutil.copy2(ROOT/'generated/nb1112/namebeam',G/'namebeam')
  # The unchanged1112 binary runs only in owned1113 storage; truth is telemetry only.
  for c in seal['rows']:
   x=read(ROOT/c['answer']['path']);m=x['model'];packet=x['ciphertext'];clock('stage2_plant_before',case=c['case'])
-  out=tree(m,packet,f'pilot{c["case"]}',cap=seal['search']['cap'],probes=2000,truth=inverse(x['naming']),seed=1113260000+c['case'],timeout=1200)
+  existing=G/f'outputs/pilot{c["case"]}.json'
+  if existing.exists():
+   out=read(existing);out.update(output=pin(existing),input=pin(G/f'inputs/pilot{c["case"]}.txt'))
+  else:out=tree(m,packet,f'pilot{c["case"]}',cap=seal['search']['cap'],probes=2000,truth=inverse(x['naming']),seed=1113260000+c['case'],timeout=1200)
   row=dict(kind='plant',case=c['case'],family=c['family'],member=m['name'],**summary(out,x));row['planted_readability']=features(x['plaintext']);rows.append(row);write(G/'pilot_progress.json',rows)
   bout=beam(m,packet,4096,f'nt1113_comparison{c["case"]}',truth=inverse(x['naming']))
   trace=[json.loads(s)for s in(ROOT/bout['trace']['path']).read_text().splitlines()];row['beam4096']=dict(output=bout['output'],trace=bout['trace'],drop=next((r for r in trace if not r['true_alive']),None),truth_drop_depth=bout['truth_drop_depth'])
@@ -62,7 +65,7 @@ def finalize(rows,seal,incomplete=None):
  plants=[r for r in rows if r['kind']=='plant'];nulls=[r for r in rows if r['kind']=='null'];calls=plants+[q for r in nulls for q in r['calls']]
  forecasts=[r['estimated_nodes']*r['seconds']/max(1,r['nodes'])for r in calls];forecast=122*max(forecasts,default=0)/2
  completeplants=sum(r['status']=='COMPLETE'and r['truth_seen']and r['accuracy_pass']for r in plants);nullpass=sum(all(q['status']!='CAPPED'for q in r['calls'])and not r['readable']for r in nulls)
- powered=completeplants>=3 and nullpass>=3 and seal['qualifying_framing']and incomplete is None;priced=bool(calls)and forecast<=2400 and incomplete is None
+ powered=completeplants>=3 and nullpass>=3 and seal['qualifying_framing']and incomplete is None;priced=bool(calls)and forecast<=2400 and incomplete is None and seal['qualifying_framing']
  status='POWERED_AND_PRICED'if powered and priced else'POWERED_NOT_PRICED'if powered else'NAMETREE_WALL'
  write(G/'pilot_all_rows.json',rows);write(R/'PILOT1113.json',dict(status=status,POWERED=powered,PRICED=priced,qualifying_framing=seal['qualifying_framing'],plants_success=completeplants,nulls_pass=nullpass,plants=plants,nulls=nulls,forecast_122_members_2_workers_seconds=forecast,forecast_basis='Maximum observed Knuth mean-node estimate times measured capped DFS seconds per visited node, times122/2. Estimates have reported Monte Carlo errors; zero observed probe leaves is not an emptiness certificate. Runtime excludes one-time compilation; probes charged separately.',incomplete=incomplete,detail=pin(G/'pilot_all_rows.json'),Eye_reads=0))
  clock('stage2_complete',status=status);checkpoint('stage2 '+status+' exact counts tree estimates and beam comparison')
