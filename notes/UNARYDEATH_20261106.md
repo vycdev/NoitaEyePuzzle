@@ -95,6 +95,12 @@ All new writes are owned `generated/ud1100`, `results/unarydeath_1100_20261106`,
 
 ## Final validation
 
-Independent recount, seed replay, artifact budget, map tests, checkpoint commits and final measured time are appended at closeout.
+Independent recount passes **2,833 certificate records, 5,666 occurrence facts and 5,666 one-fact deletion witnesses**, plus all **1,995** full domain dictionaries. It uses the original independent physical rule reconstruction as a second implementation, not either naming census. It also rechecks **1,360 finite proposal members plus one OCTAVE24 representative**; the remaining OCTAVE24 keys are covered by the prefix-independence proof.
+
+Independent seed replay regenerates **240 reduced members, eight full-size synthetic controls (8,216 characters), and four minimal edits**, with **784 deterministic checks**, without calling the production screen generators. All scientific generated artifacts pass their SHA256/size manifest. The original historical pins and owner rule pass preservation checks. The map build and all **11 tests** pass; staged artifact-budget checks pass at every checkpoint.
+
+Checkpoint commits: Stage 0 `bcbec0a36`; final Stage 1 `139278ccf`; Stage 2 `28fe324f8`; Stage 3 `f3aff01fc`; first Stage 4 delivery `9f421f9a4`. Its first push was rejected by a concurrent lane delivery; clean rebase changed the original Stage 4 commit `afc15c777` to `9f421f9a4` without changing scientific results. A late step1097 handoff arrived through that rebase, is folded verbatim here, and its scientific data remain unopened. The initial audit's missing1097descriptor statement is historical to its timestamp.
+
+Final validation begins at **1473.320 measured awake seconds (24.56 minutes)**, comfortably within the 210-minute hard limit. The final compact receipt records the completion clock and delivery ancestry; final Git delivery adds only closeout time. All research helpers have exited. No readable text, new recovery gate or new Eye sweep occurred.
 
 NEXT: Gate a small fork-respecting early boundary-fixing body-chart family on fresh synthetic plants and strict nulls, requiring exact F admission before transport and recovery tests.

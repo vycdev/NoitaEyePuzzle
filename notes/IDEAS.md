@@ -1,7 +1,7 @@
 <!-- BEGIN_DAILY_STEP1100 -->
 ## Daily summary — November 6, 2026, step 1100
 
-We found a two-symbol contradiction that explains every earlier failure of these public-clock designs.
+We found a contradiction involving two occurrences of one symbol that explains every earlier failure of these public-clock designs.
 The real messages repeat a symbol in different messages at neighbouring clock positions, which all thirteen designs forbid.
 An independent check agreed on all 399 real-message settings and 1,596 scrambled-control settings, while all twenty original invented puzzles remained legal.
 The exact screen passed 240 small exhaustive checks and eight full-size controls, so all six queued families were skipped without new recovery gates or real-message sweeps.
@@ -24766,3 +24766,10 @@ The crib-free PORT10 opening tree is correct on reduced exhaustive controls but 
 |2026-11-06 / Tier1 /1096-SPACE|Exhaust the nine nested opening positions under fixed PORT10, using exact prefix EMPTY pruning.|H=quotient=7,625,597,484,987; equality/parity quotient refuted by complete7!/8! physical oracles; two supplied-key full positives and four faults pass after one fixture repair. [Report](../OPENTREE_20261106.md).|
 |2026-11-06 / Tier1 /1096-TREE|Two exposed joined-prose parents and two strict1084nulls, frozen3s-prefix/300s-leaf exact opening tree.|508calls:458EMPTY/50capped/0legal leaves; all4trees partial,0/2true leaves reached. No supported70minute price; OPENTREE_WALL, fresh gate and Eye not run, Eye coverage0. Caps/unfinished tree UNKNOWN for PORT10 exclusion.|
 |2026-11-06 / Tier1 /1096-ANATOMY|Separately frozen supplied-true-prefix child probes, report-only.|Literal per-depth counts in ANATOMY0/1_1096; truth-conditioned diagnostics earn0no-crib gate credit. Actual menu continuation blocked by Stage4-only Eye-input rule;0new filtered calls,141920remain in original draft. No long-job submission.|
+
+
+|Step|Tier|Proposal/test|Result|Evidence|
+|---|---|---|---|---|
+|1097|1|Premise-first native latent-class controls and isolated watched-guard audit; exposed P4 pilot|Four10,800-key fault proofs pass; isolated production0/43,200 vs mutant43,200/43,200; positive class sets unchanged. Exposed P4 1/4; LATENT_WEAK; no gate credit or Eye read.|notes/LATENTBANK2_20261106.md;results/latentbank_1097_20261106/|
+
+All four corrected negative controls and the isolated guard mutation audit passed on the unchanged native candidate. The exposed P4 pilot recovered 1/4; the mandated time test did not qualify a fresh ladder or long-job draft, and M69 remains first with the1059 tail next.
