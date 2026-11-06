@@ -44,3 +44,5 @@ def fork(i,j):return 24 if j<3 else 2 if i<3 else 20 if i>=6 else 9 if i in [4,6
 TREE=[(i,j,fork(i,j)) for i in range(9) for j in range(i+1,9)]
 COPIES=[(i,54+3*i,j,54+3*j,34) for i,j in itertools.combinations(range(3),2)]+[(i,50+2*(i-3),j,50+2*(j-3),34) for i,j in itertools.combinations(range(3,9),2)]
 def frozen(p):assert subprocess.check_output(['git','show','HEAD:'+str(p.relative_to(ROOT))],cwd=ROOT)==p.read_bytes(),'UNCOMMITTED_FREEZE'
+def pattern(xs):
+ d={};return [d.setdefault(x,len(d)) for x in xs]
