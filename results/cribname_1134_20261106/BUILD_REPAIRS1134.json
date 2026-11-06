@@ -1,0 +1,29 @@
+{
+  "input_redraws": false,
+  "repairs": [
+    {
+      "evidence": "The stage0 first attempt stopped before menu pins or checkpoint; the corrected union hashes are inMENU1134.",
+      "fault": "Union writer supplied origin twice for1089entries.",
+      "repair": "Preserve inherited origin and add separate menu_step field.",
+      "stage": 0
+    },
+    {
+      "receipt": {
+        "bytes": 760,
+        "path": "results/cribname_1134_20261106/PILOT_ADAPTER_CORRECTION1134.json",
+        "sha256": "eab6a01ca66529e25d46db958ea6bd160c8dd94f7bdcd283b8cd5b229f5bc747"
+      },
+      "stage": 2
+    },
+    {
+      "receipt": {
+        "bytes": 735,
+        "path": "results/cribname_1134_20261106/NULL_ADAPTER_CORRECTION1134.json",
+        "sha256": "006dab929619e9d8d5dc14e44288a71175361b5e94fb467d2bdbf2036f988219"
+      },
+      "stage": 2
+    }
+  ],
+  "scientific_changes": false,
+  "scope": "Administrative/generator adapters only; all before any pilot consumer call. Zero solver-control discrepancies."
+}
