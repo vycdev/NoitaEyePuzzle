@@ -8,7 +8,13 @@ def exact_keys(m,ct,result):
         total+=factor*m['K']**(m['A']-len(set(sum(pt,[]))))
     return total
 def evaluate():
-    clock('stage2_answer_evaluation_before');seal=read(R/'PILOT_INPUT_SEAL1119.json');outseal=read(R/'PILOT_OUTPUT_SEAL1119.json');rows=outseal['rows'];members={m['uid']:m['model']for m in read(R/'MEMBERS1119.json')};answers=[read(ROOT/p['answer']['path'])for p in seal['cases']]
+    clock('stage2_answer_evaluation_before');seal=read(R/'PILOT_INPUT_SEAL1119.json');outseal=read(R/'PILOT_OUTPUT_SEAL1119.json');rows=outseal['rows'];members={m['uid']:m['model']for m in read(R/'MEMBERS1119.json')}
+    frozen=read(R/'PILOT_FREEZE1119.json')
+    for key in ['solver','binary','source_law']:assert sha(ROOT/frozen[key]['path'])==frozen[key]['sha256']
+    for packet in seal['cases']+seal['nulls']:assert sha(ROOT/packet['packet']['path'])==packet['packet']['sha256']
+    for row in rows:
+        for key in ['input','output']:assert sha(ROOT/row['result'][key]['path'])==row['result'][key]['sha256']
+    answers=[read(ROOT/p['answer']['path'])for p in seal['cases']]
     for row in rows:
         r=read(ROOT/row['result']['output']['path']);assert sha(ROOT/row['result']['output']['path'])==row['result']['output']['sha256']
         ct=read(ROOT/seal['cases'if row['kind']=='plant'else'nulls'][row['case']]['packet']['path'])['ciphertext'];ct=[r[:row['W']]for r in ct]if row['W']else ct

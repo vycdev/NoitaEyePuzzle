@@ -52,9 +52,16 @@ def verify():
         for k in ['raw','normalized']:assert sha(ROOT/source[k]['path'])==source[k]['sha256']
     seeds=[]
     for i,packet in enumerate(seal['cases']):
-        clock('stage5_seed_replay_before',case=i);a=read(ROOT/packet['answer']['path']);rebuild=fragmented(a['model'],a['seed'],books);rebuild['member_uid']=random.Random(a['seed']).choice(IDS)
+        clock('stage5_seed_replay_before',case=i);a=read(ROOT/packet['answer']['path'])
+        # Independent source provenance: concatenate the disclosed intervals.
+        for b in range(9):
+            pos=0;chars=''
+            for w in sorted((w for w in a['source']['windows']if w['body']==b),key=lambda w:w['body_start']):
+                assert w['body_start']==pos;source=(G/f"books/A27_{w['book']}.txt").read_text();chars+=source[w['offset']:w['offset']+w['length']];pos+=w['length']
+            assert pos==L[b]and chars==''.join(ABC[v]for v in a['plaintext'][b])
+        rebuild=fragmented(a['model'],a['seed'],books);rebuild['member_uid']=random.Random(a['seed']).choice(IDS)
         assert (json.dumps(rebuild,indent=2,sort_keys=True)+'\n').encode()==(ROOT/packet['answer']['path']).read_bytes(),'Planted answer bytes differ'
-        child,cert=strict_null(rebuild['ciphertext'],1119250000+i);oldnull=read(ROOT/seal['nulls'][i]['packet']['path']);assert child==oldnull['ciphertext']and json.dumps(cert,sort_keys=True)==json.dumps(oldnull['certificate'],sort_keys=True)
+        child,cert=strict_null(rebuild['ciphertext'],1119250000+i);oldnull=read(ROOT/seal['nulls'][i]['packet']['path']);assert list(map(len,child))==L and all(collections.Counter(x)==collections.Counter(y)for x,y in zip(rebuild['ciphertext'],child));assert all(lcp(child[x],child[y])==k for x,y,k in TREE)and [x==y for x,y in zip(child[0][:49],child[1][:49])]==MASK;assert not any(x==y for row in child for x,y in zip(row,row[1:]));assert child==oldnull['ciphertext']and json.dumps(cert,sort_keys=True)==json.dumps(oldnull['certificate'],sort_keys=True)
         seeds.append(dict(case=i,plant_exact=True,null_exact=True,history_exact=True,changes=cert['changes'],characters=sum(L)))
     write(R/'SEED_REPLAY1119.json',dict(status='PASS',plants=4,nulls=4,characters=4*sum(L),rows=seeds,source_hashes_exact=True,new_draws=0))
     clock('stage5_verify_complete',keys=replay['keys'],characters=replay['characters'],seed_plants=4,seed_nulls=4)
