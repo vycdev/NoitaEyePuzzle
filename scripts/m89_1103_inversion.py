@@ -34,8 +34,10 @@ def build(ct,kind,n=83,A=27,starts=None,late=None,fixed=None,facts=None):
  A phase is inserted once at the specified post-fork start. C1 additionally
  has an arbitrary static body permutation fixing that first occupied bank.
  """
- assert kind in ['C0','C1'];starts=starts or SWITCH[:len(ct)];late=49 if late is None else late
- m=cp.CpModel();B=[m.new_bool_var(f'B{x}') for x in range(n)]
+ assert kind in ['C0','C1'];late=49 if late is None else late
+ m=cp.CpModel()
+ starts=[m.new_int_var(x,x,f'start{b}') for b,x in enumerate(starts)] if starts is not None else [m.new_int_var(SWITCH[b],late,f'start{b}') for b in range(len(ct))]
+ B=[m.new_bool_var(f'B{x}') for x in range(n)]
  m.add(sum(B)==A);m.add(B[0]==1)
  for x in range(n):m.add(B[x]+B[(x+1)%n]<=1)
  glyphs=sorted({y for row in ct for y in row});X={y:m.new_int_var(0,n-1,f'X{y}') for y in glyphs}
@@ -78,14 +80,15 @@ def build(ct,kind,n=83,A=27,starts=None,late=None,fixed=None,facts=None):
    w=m.new_int_var(0,n-1,f'invP{b}_{y}');m.add_element(w,P,z);invP[y]=w
   for t,y in enumerate(row):
    if facts is not None and (b,t) not in facts:continue
-   site=X[y] if t<starts[b] else invE[y]
-   if t>=late:site=invP[y]
-   idx=mod(site-t-(p if t>=starts[b] else 0)+3*n,f'occidx{b}_{t}')
+   active=m.new_bool_var(f'active{b}_{t}');m.add(starts[b]<=t).only_enforce_if(active);m.add(starts[b]>t).only_enforce_if(active.Not())
+   offset=m.new_int_var(0,n-1,f'offset{b}_{t}');m.add(offset==p).only_enforce_if(active);m.add(offset==0).only_enforce_if(active.Not())
+   site=m.new_int_var(0,n-1,f'preimage{b}_{t}');m.add(site==X[y]).only_enforce_if(active.Not());m.add(site==(invP[y] if t>=late else invE[y])).only_enforce_if(active)
+   idx=mod(site-t-offset+3*n,f'occidx{b}_{t}')
    v=lookup(B,idx,f'occB{b}_{t}',0,1);m.add(v==1)
  if fixed:
   for x in range(n):m.add(B[x]==int(x in fixed['bank']))
   for b in range(len(ct)):
-   m.add(ph[b]==fixed['phases'][b]);m.add(tails[b]==fixed['tail'][b])
+   m.add(starts[b]==fixed['starts'][b]);m.add(ph[b]==fixed['phases'][b]);m.add(tails[b]==fixed['tail'][b])
    for x in range(n):m.add(Es[b][x]==fixed['early'][b][x])
  return m,dict(B=B,X=X,ph=ph,tails=tails,Es=Es,starts=starts,late=late,n=n,A=A)
 
@@ -98,12 +101,12 @@ def solve(ct,kind,cap=60,n=83,A=27,starts=None,late=None,fixed=None,facts=None,c
   solver.parameters.max_time_in_seconds=max(.001,cap-(time.monotonic()-tick));s=solver.solve(m)
   status=solver.status_name(s)
   if s not in [cp.FEASIBLE,cp.OPTIMAL]:break
-  params=dict(n=n,bank=[x for x in range(n) if solver.value(v['B'][x])],phases=[solver.value(x) for x in v['ph']],tail=[solver.value(x) for x in v['tails']],early=[[solver.value(x) for x in row] for row in v['Es']],starts=v['starts'],late=v['late'])
+  params=dict(n=n,bank=[x for x in range(n) if solver.value(v['B'][x])],phases=[solver.value(x) for x in v['ph']],tail=[solver.value(x) for x in v['tails']],early=[[solver.value(x) for x in row] for row in v['Es']],starts=[solver.value(x) for x in v['starts']],late=v['late'])
   naming={y:solver.value(x) for y,x in v['X'].items()};T=literal(params,list(map(len,ct)))
   assert len(set(naming.values()))==len(naming)
   assert all(naming[y] in T[b][t] for b,row in enumerate(ct) for t,y in enumerate(row) if facts is None or (b,t) in facts)
   rows.append(dict(parameters=params,glyph_sites=naming))
-  designvars=v['B']+v['ph']+v['tails']+[z for row in v['Es'] for z in row]
+  designvars=v['B']+v['ph']+v['tails']+v['starts']+[z for row in v['Es'] for z in row]
   vals=[solver.value(x) for x in designvars];m.add_forbidden_assignments(designvars,[vals])
  result='SAT' if rows else 'UNSAT' if status=='INFEASIBLE' else 'UNKNOWN'
  return dict(verdict=result,solver_status=status,seconds=time.monotonic()-tick,solutions=rows,count_lower_bound=len(rows),count_complete=status=='INFEASIBLE',cap=cap,model_variables=len(m.proto.variables),model_constraints=len(m.proto.constraints))
