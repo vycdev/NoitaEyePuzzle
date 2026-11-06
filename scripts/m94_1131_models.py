@@ -109,7 +109,7 @@ def decode(model,key,ct,n=83,A=27,switch=49):
   state=initial(model,k,n,A);pt=[];iv={y:x for x,y in enumerate(chart(b,k,n))}
   for t,y in enumerate(row):
    site=(ui*(y-v))%n;z=site if t<switch else iv[site]
-   if model not in ['MATCH_TC','LAG_MATCH_TC']:
+   if model not in ['MATCH_TC','LAG_MATCH_TC','LIFT_TC166']:
     ss=sizes(model,n,A);a=0
     while a<A and z>=sum(ss[:a+1]):a+=1
     if a==A:return None
