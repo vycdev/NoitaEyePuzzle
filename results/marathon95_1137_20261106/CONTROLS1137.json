@@ -1,0 +1,2225 @@
+{
+  "passed": [
+    "PAIR_INVOLUTION",
+    "EUCLID_READER",
+    "CONTEXT_SLOPE",
+    "COCHAIN_POLY",
+    "COCHAIN_TRIANGLE",
+    "LAG_DIFFERENCE",
+    "RUN_EDGE"
+  ],
+  "rows": [
+    {
+      "faults": [
+        {
+          "call": {
+            "cap": 60,
+            "keys": 0,
+            "label": "fault_PAIR_INVOLUTION_0",
+            "model": "PAIR_INVOLUTION",
+            "output": {
+              "bytes": 95,
+              "path": "generated/m95_1137/outputs/fault_PAIR_INVOLUTION_0.json",
+              "sha256": "ef899a014bfc96c05ce054f4a74322fe40efbac123e9693d46ecc35b7cde973f"
+            },
+            "seconds": 0.5493899160064757,
+            "status": "COMPLETE",
+            "tested": 27224
+          },
+          "case": 0,
+          "independently_proved_UNSAT": true,
+          "premise": {
+            "bytes": 438,
+            "path": "results/marathon95_1137_20261106/FAULT_PREMISE_PAIR_INVOLUTION_0_1137.json",
+            "sha256": "0e18c51c3774c4ea4b0fa8c55ed3789efad83476b340aedbb01cea2456404e8c"
+          }
+        },
+        {
+          "call": {
+            "cap": 60,
+            "keys": 0,
+            "label": "fault_PAIR_INVOLUTION_1",
+            "model": "PAIR_INVOLUTION",
+            "output": {
+              "bytes": 95,
+              "path": "generated/m95_1137/outputs/fault_PAIR_INVOLUTION_1.json",
+              "sha256": "ef899a014bfc96c05ce054f4a74322fe40efbac123e9693d46ecc35b7cde973f"
+            },
+            "seconds": 0.5970157500123605,
+            "status": "COMPLETE",
+            "tested": 27224
+          },
+          "case": 1,
+          "independently_proved_UNSAT": true,
+          "premise": {
+            "bytes": 440,
+            "path": "results/marathon95_1137_20261106/FAULT_PREMISE_PAIR_INVOLUTION_1_1137.json",
+            "sha256": "d5fada5c4243b5fdc8e66228671da40891886d2a7b2385dd20bc1095f8ce1ddb"
+          }
+        }
+      ],
+      "full_size": [
+        {
+          "all_keys_reencrypt": true,
+          "artifact": {
+            "bytes": 20401,
+            "path": "generated/m95_1137/answers/full_PAIR_INVOLUTION_0.json",
+            "sha256": "c2767463b71349b81124633cfba29a0109044c2aaac18938ed89baf2bcc65528"
+          },
+          "call": {
+            "cap": 60,
+            "keys": 1,
+            "label": "full_PAIR_INVOLUTION_0",
+            "model": "PAIR_INVOLUTION",
+            "output": {
+              "bytes": 14366,
+              "path": "generated/m95_1137/outputs/full_PAIR_INVOLUTION_0.json",
+              "sha256": "efcccd8a6534240adce250b31c49bd7b925fe6105e07fcd8b2862c3edba61ceb"
+            },
+            "seconds": 0.8478101670043543,
+            "status": "COMPLETE",
+            "tested": 27224
+          },
+          "case": 0,
+          "characters": 1027,
+          "seed": 1137040000,
+          "true_key_retained": true
+        },
+        {
+          "all_keys_reencrypt": true,
+          "artifact": {
+            "bytes": 20420,
+            "path": "generated/m95_1137/answers/full_PAIR_INVOLUTION_1.json",
+            "sha256": "38137cbcb7d6f95b5065145dd0d224a91e3fa4b10baec9470995d07947a5c909"
+          },
+          "call": {
+            "cap": 60,
+            "keys": 1,
+            "label": "full_PAIR_INVOLUTION_1",
+            "model": "PAIR_INVOLUTION",
+            "output": {
+              "bytes": 14387,
+              "path": "generated/m95_1137/outputs/full_PAIR_INVOLUTION_1.json",
+              "sha256": "12a17c685281a4f478fead661b34825ca7d58542a13c77a3c8fdfcff6886e194"
+            },
+            "seconds": 0.6042479999596253,
+            "status": "COMPLETE",
+            "tested": 27224
+          },
+          "case": 1,
+          "characters": 1027,
+          "seed": 1137040001,
+          "true_key_retained": true
+        }
+      ],
+      "model": "PAIR_INVOLUTION",
+      "reduced": [
+        {
+          "all_keys": 80,
+          "artifact": {
+            "bytes": 361,
+            "path": "generated/m95_1137/answers/control_PAIR_INVOLUTION_0.json",
+            "sha256": "e3125cb80d7a8e1aa95b4b0fc74459a5b7bbd606b2f4efb7c00893ca22e87cca"
+          },
+          "call": {
+            "cap": 60,
+            "keys": 1,
+            "label": "control_PAIR_INVOLUTION_0",
+            "model": "PAIR_INVOLUTION",
+            "output": {
+              "bytes": 335,
+              "path": "generated/m95_1137/outputs/control_PAIR_INVOLUTION_0.json",
+              "sha256": "e7ca6d7d4ba99b4b8137032b65eb7ce667b8b3e8638f093cd007537aeafbc509"
+            },
+            "seconds": 0.0012991249677725136,
+            "status": "COMPLETE",
+            "tested": 80
+          },
+          "case": 0,
+          "exact_sets_equal": true,
+          "legal_keys": 1,
+          "seed": 1137030000
+        },
+        {
+          "all_keys": 168,
+          "artifact": {
+            "bytes": 397,
+            "path": "generated/m95_1137/answers/control_PAIR_INVOLUTION_1.json",
+            "sha256": "9b0a17451a9ced6cb3ff0e01c4873f892107dab03fab4b005b7cefbe662d49be"
+          },
+          "call": {
+            "cap": 60,
+            "keys": 1,
+            "label": "control_PAIR_INVOLUTION_1",
+            "model": "PAIR_INVOLUTION",
+            "output": {
+              "bytes": 362,
+              "path": "generated/m95_1137/outputs/control_PAIR_INVOLUTION_1.json",
+              "sha256": "921638933b45ebab91d57ccd33d9c909fc290fae7e90beb9b21f46ab1f4821d3"
+            },
+            "seconds": 0.002043832966592163,
+            "status": "COMPLETE",
+            "tested": 168
+          },
+          "case": 1,
+          "exact_sets_equal": true,
+          "legal_keys": 1,
+          "seed": 1137030001
+        },
+        {
+          "all_keys": 80,
+          "artifact": {
+            "bytes": 361,
+            "path": "generated/m95_1137/answers/control_PAIR_INVOLUTION_2.json",
+            "sha256": "a0847682add2cf1a2acce56717492dfe4b05548d7c5ed3e6a0f29443e54868f8"
+          },
+          "call": {
+            "cap": 60,
+            "keys": 1,
+            "label": "control_PAIR_INVOLUTION_2",
+            "model": "PAIR_INVOLUTION",
+            "output": {
+              "bytes": 335,
+              "path": "generated/m95_1137/outputs/control_PAIR_INVOLUTION_2.json",
+              "sha256": "395f681990c7b5e30822fe155f6056fdf3271f88456537243839ec24c998cd14"
+            },
+            "seconds": 0.0009995420114137232,
+            "status": "COMPLETE",
+            "tested": 80
+          },
+          "case": 2,
+          "exact_sets_equal": true,
+          "legal_keys": 1,
+          "seed": 1137030002
+        },
+        {
+          "all_keys": 168,
+          "artifact": {
+            "bytes": 397,
+            "path": "generated/m95_1137/answers/control_PAIR_INVOLUTION_3.json",
+            "sha256": "56bc6f37c6778eb17105eb116e0ea2de3c242ade4f4ec6bbbd7096166ebc7e92"
+          },
+          "call": {
+            "cap": 60,
+            "keys": 1,
+            "label": "control_PAIR_INVOLUTION_3",
+            "model": "PAIR_INVOLUTION",
+            "output": {
+              "bytes": 362,
+              "path": "generated/m95_1137/outputs/control_PAIR_INVOLUTION_3.json",
+              "sha256": "bf2d83a92d6af91e87dd3b7b102d7c66cb09c4e007b85541df67c9b179324cc1"
+            },
+            "seconds": 0.0015377089730463922,
+            "status": "COMPLETE",
+            "tested": 168
+          },
+          "case": 3,
+          "exact_sets_equal": true,
+          "legal_keys": 1,
+          "seed": 1137030003
+        },
+        {
+          "all_keys": 80,
+          "artifact": {
+            "bytes": 361,
+            "path": "generated/m95_1137/answers/control_PAIR_INVOLUTION_4.json",
+            "sha256": "d39de9cec95bce0d958bfe2233e7994e0062a64969aa1c62cf4eb1d2a6319118"
+          },
+          "call": {
+            "cap": 60,
+            "keys": 1,
+            "label": "control_PAIR_INVOLUTION_4",
+            "model": "PAIR_INVOLUTION",
+            "output": {
+              "bytes": 335,
+              "path": "generated/m95_1137/outputs/control_PAIR_INVOLUTION_4.json",
+              "sha256": "f880b3f8b54be069bfc8193bf23b65a0e84ea4904a75298e94505e0b125e0d7b"
+            },
+            "seconds": 0.0013832920230925083,
+            "status": "COMPLETE",
+            "tested": 80
+          },
+          "case": 4,
+          "exact_sets_equal": true,
+          "legal_keys": 1,
+          "seed": 1137030004
+        },
+        {
+          "all_keys": 168,
+          "artifact": {
+            "bytes": 397,
+            "path": "generated/m95_1137/answers/control_PAIR_INVOLUTION_5.json",
+            "sha256": "3073cd14db8618c078c57bc1b9122b275e2372669d56242d274233c0c7ebf6a2"
+          },
+          "call": {
+            "cap": 60,
+            "keys": 1,
+            "label": "control_PAIR_INVOLUTION_5",
+            "model": "PAIR_INVOLUTION",
+            "output": {
+              "bytes": 362,
+              "path": "generated/m95_1137/outputs/control_PAIR_INVOLUTION_5.json",
+              "sha256": "d3d4aef60a76f539f79ae6b0a1b43841427e6b43a69a00323b2f899b89c03148"
+            },
+            "seconds": 0.0015968329971656203,
+            "status": "COMPLETE",
+            "tested": 168
+          },
+          "case": 5,
+          "exact_sets_equal": true,
+          "legal_keys": 1,
+          "seed": 1137030005
+        },
+        {
+          "all_keys": 80,
+          "artifact": {
+            "bytes": 361,
+            "path": "generated/m95_1137/answers/control_PAIR_INVOLUTION_6.json",
+            "sha256": "accd28bb30b11bf2a71ec963d5e7cb75d9cd052693d70ff70d8d57547d54ff6f"
+          },
+          "call": {
+            "cap": 60,
+            "keys": 1,
+            "label": "control_PAIR_INVOLUTION_6",
+            "model": "PAIR_INVOLUTION",
+            "output": {
+              "bytes": 335,
+              "path": "generated/m95_1137/outputs/control_PAIR_INVOLUTION_6.json",
+              "sha256": "c23e6e950109d672be4dae1467f29542a88782c132b2e9c7ae579194e7093276"
+            },
+            "seconds": 0.0009379170369356871,
+            "status": "COMPLETE",
+            "tested": 80
+          },
+          "case": 6,
+          "exact_sets_equal": true,
+          "legal_keys": 1,
+          "seed": 1137030006
+        },
+        {
+          "all_keys": 168,
+          "artifact": {
+            "bytes": 397,
+            "path": "generated/m95_1137/answers/control_PAIR_INVOLUTION_7.json",
+            "sha256": "772933a05203123fc0e35aa8ba74a73539d988ec9966bd9e745f8915d4dd25a1"
+          },
+          "call": {
+            "cap": 60,
+            "keys": 1,
+            "label": "control_PAIR_INVOLUTION_7",
+            "model": "PAIR_INVOLUTION",
+            "output": {
+              "bytes": 362,
+              "path": "generated/m95_1137/outputs/control_PAIR_INVOLUTION_7.json",
+              "sha256": "1d19dec2d862d57db5c5e1cdd92c1586431e5eba9fc565262c6a58b22e67a939"
+            },
+            "seconds": 0.0031943749636411667,
+            "status": "COMPLETE",
+            "tested": 168
+          },
+          "case": 7,
+          "exact_sets_equal": true,
+          "legal_keys": 1,
+          "seed": 1137030007
+        }
+      ],
+      "status": "PASS"
+    },
+    {
+      "faults": [
+        {
+          "call": {
+            "cap": 60,
+            "keys": 0,
+            "label": "fault_EUCLID_READER_0",
+            "model": "EUCLID_READER",
+            "output": {
+              "bytes": 93,
+              "path": "generated/m95_1137/outputs/fault_EUCLID_READER_0.json",
+              "sha256": "d08c1a9f031419d3f133d237e8bf3cb012a3cfe3d6aaba363e202627031b7b56"
+            },
+            "seconds": 0.5470733749680221,
+            "status": "COMPLETE",
+            "tested": 27224
+          },
+          "case": 0,
+          "independently_proved_UNSAT": true,
+          "premise": {
+            "bytes": 436,
+            "path": "results/marathon95_1137_20261106/FAULT_PREMISE_EUCLID_READER_0_1137.json",
+            "sha256": "ee9bafd1db1bbd591488ca4156652a6a22746a906fbd8a152ea5600590ccf249"
+          }
+        },
+        {
+          "call": {
+            "cap": 60,
+            "keys": 0,
+            "label": "fault_EUCLID_READER_1",
+            "model": "EUCLID_READER",
+            "output": {
+              "bytes": 93,
+              "path": "generated/m95_1137/outputs/fault_EUCLID_READER_1.json",
+              "sha256": "d08c1a9f031419d3f133d237e8bf3cb012a3cfe3d6aaba363e202627031b7b56"
+            },
+            "seconds": 0.6040861249784939,
+            "status": "COMPLETE",
+            "tested": 27224
+          },
+          "case": 1,
+          "independently_proved_UNSAT": true,
+          "premise": {
+            "bytes": 438,
+            "path": "results/marathon95_1137_20261106/FAULT_PREMISE_EUCLID_READER_1_1137.json",
+            "sha256": "cf6e2e759540ed4eac130c89a4b686941d997c6845105640c58c78fe905d8dcc"
+          }
+        }
+      ],
+      "full_size": [
+        {
+          "all_keys_reencrypt": true,
+          "artifact": {
+            "bytes": 20384,
+            "path": "generated/m95_1137/answers/full_EUCLID_READER_0.json",
+            "sha256": "67a8df11b71107bd74f55c03366534c7e0bcd8ab1e7f85006502b80364f6e898"
+          },
+          "call": {
+            "cap": 60,
+            "keys": 1,
+            "label": "full_EUCLID_READER_0",
+            "model": "EUCLID_READER",
+            "output": {
+              "bytes": 14393,
+              "path": "generated/m95_1137/outputs/full_EUCLID_READER_0.json",
+              "sha256": "75e6aa0f5659b9e1c693385544934ff77561801814ec84865fc8197f48eab1bd"
+            },
+            "seconds": 0.6958058750024065,
+            "status": "COMPLETE",
+            "tested": 27224
+          },
+          "case": 0,
+          "characters": 1027,
+          "seed": 1137040100,
+          "true_key_retained": true
+        },
+        {
+          "all_keys_reencrypt": true,
+          "artifact": {
+            "bytes": 20394,
+            "path": "generated/m95_1137/answers/full_EUCLID_READER_1.json",
+            "sha256": "deb3f6eafaaa3a7227294f8e71c643d5a0e2ea6c43a8d603760e05b7bc90dac8"
+          },
+          "call": {
+            "cap": 60,
+            "keys": 1,
+            "label": "full_EUCLID_READER_1",
+            "model": "EUCLID_READER",
+            "output": {
+              "bytes": 14364,
+              "path": "generated/m95_1137/outputs/full_EUCLID_READER_1.json",
+              "sha256": "a4abe09276a6e7baa61b5377078fbdd7e05f1a95821fb77dd51823f5a90a1165"
+            },
+            "seconds": 0.6467671670252457,
+            "status": "COMPLETE",
+            "tested": 27224
+          },
+          "case": 1,
+          "characters": 1027,
+          "seed": 1137040101,
+          "true_key_retained": true
+        }
+      ],
+      "model": "EUCLID_READER",
+      "reduced": [
+        {
+          "all_keys": 80,
+          "artifact": {
+            "bytes": 359,
+            "path": "generated/m95_1137/answers/control_EUCLID_READER_0.json",
+            "sha256": "f7ed23b600428469f834519cfa03bf07426007923f0246b536dfb3bfbd212c84"
+          },
+          "call": {
+            "cap": 60,
+            "keys": 1,
+            "label": "control_EUCLID_READER_0",
+            "model": "EUCLID_READER",
+            "output": {
+              "bytes": 333,
+              "path": "generated/m95_1137/outputs/control_EUCLID_READER_0.json",
+              "sha256": "83bd5450ee0f85b212ef78fe520800682d262eaf39000f71ab964f33522fc2da"
+            },
+            "seconds": 0.001163374981842935,
+            "status": "COMPLETE",
+            "tested": 80
+          },
+          "case": 0,
+          "exact_sets_equal": true,
+          "legal_keys": 1,
+          "seed": 1137030100
+        },
+        {
+          "all_keys": 168,
+          "artifact": {
+            "bytes": 395,
+            "path": "generated/m95_1137/answers/control_EUCLID_READER_1.json",
+            "sha256": "7bda76917f072c96e1583991b009ce6d7acf844af82ead453c7b696438b1e989"
+          },
+          "call": {
+            "cap": 60,
+            "keys": 1,
+            "label": "control_EUCLID_READER_1",
+            "model": "EUCLID_READER",
+            "output": {
+              "bytes": 360,
+              "path": "generated/m95_1137/outputs/control_EUCLID_READER_1.json",
+              "sha256": "09a70c3f0aca1e9796dc3a0e683555078e151112f8e5e64cfc952bc0fb76e81f"
+            },
+            "seconds": 0.001832542009651661,
+            "status": "COMPLETE",
+            "tested": 168
+          },
+          "case": 1,
+          "exact_sets_equal": true,
+          "legal_keys": 1,
+          "seed": 1137030101
+        },
+        {
+          "all_keys": 80,
+          "artifact": {
+            "bytes": 359,
+            "path": "generated/m95_1137/answers/control_EUCLID_READER_2.json",
+            "sha256": "229ac540150e9e17d18bdb812d9f073a2de9446bf7ebc21b4e5ad4ccd138ab5e"
+          },
+          "call": {
+            "cap": 60,
+            "keys": 1,
+            "label": "control_EUCLID_READER_2",
+            "model": "EUCLID_READER",
+            "output": {
+              "bytes": 333,
+              "path": "generated/m95_1137/outputs/control_EUCLID_READER_2.json",
+              "sha256": "3eb04f6ddb0fc43b8fc68700fa8728e1688d84d8629b5f2179510ccc1bf2cde0"
+            },
+            "seconds": 0.0009530839743092656,
+            "status": "COMPLETE",
+            "tested": 80
+          },
+          "case": 2,
+          "exact_sets_equal": true,
+          "legal_keys": 1,
+          "seed": 1137030102
+        },
+        {
+          "all_keys": 168,
+          "artifact": {
+            "bytes": 395,
+            "path": "generated/m95_1137/answers/control_EUCLID_READER_3.json",
+            "sha256": "2ca8013477ee3f3a1e5869aced682885ab4ddb096b18ac25a756a9c812858675"
+          },
+          "call": {
+            "cap": 60,
+            "keys": 1,
+            "label": "control_EUCLID_READER_3",
+            "model": "EUCLID_READER",
+            "output": {
+              "bytes": 360,
+              "path": "generated/m95_1137/outputs/control_EUCLID_READER_3.json",
+              "sha256": "07b12bc9acf317b7ec5b65b1e49e0f72c8d1a1073dc1ffd855d5a6e9e029b6cc"
+            },
+            "seconds": 0.0014835000038146973,
+            "status": "COMPLETE",
+            "tested": 168
+          },
+          "case": 3,
+          "exact_sets_equal": true,
+          "legal_keys": 1,
+          "seed": 1137030103
+        },
+        {
+          "all_keys": 80,
+          "artifact": {
+            "bytes": 359,
+            "path": "generated/m95_1137/answers/control_EUCLID_READER_4.json",
+            "sha256": "c0d366f74464e22bfd46db48cbc1584a294786d8f09d1e3164cb60f50d6aaa6c"
+          },
+          "call": {
+            "cap": 60,
+            "keys": 3,
+            "label": "control_EUCLID_READER_4",
+            "model": "EUCLID_READER",
+            "output": {
+              "bytes": 815,
+              "path": "generated/m95_1137/outputs/control_EUCLID_READER_4.json",
+              "sha256": "596d0e0e4b2fa1df7d733af8be2e519b6538a70a6f0936ee4f2748f447c2a436"
+            },
+            "seconds": 0.0013191659818403423,
+            "status": "COMPLETE",
+            "tested": 80
+          },
+          "case": 4,
+          "exact_sets_equal": true,
+          "legal_keys": 3,
+          "seed": 1137030104
+        },
+        {
+          "all_keys": 168,
+          "artifact": {
+            "bytes": 395,
+            "path": "generated/m95_1137/answers/control_EUCLID_READER_5.json",
+            "sha256": "a244ce72f5c18c8dcf51c9a68b211cd13c736acc6b7d43890434113b20315310"
+          },
+          "call": {
+            "cap": 60,
+            "keys": 1,
+            "label": "control_EUCLID_READER_5",
+            "model": "EUCLID_READER",
+            "output": {
+              "bytes": 360,
+              "path": "generated/m95_1137/outputs/control_EUCLID_READER_5.json",
+              "sha256": "ebf8b3f49b138bf60fda30e260a98f01c42b03138a4d8a7765c95609c841f755"
+            },
+            "seconds": 0.001572999986819923,
+            "status": "COMPLETE",
+            "tested": 168
+          },
+          "case": 5,
+          "exact_sets_equal": true,
+          "legal_keys": 1,
+          "seed": 1137030105
+        },
+        {
+          "all_keys": 80,
+          "artifact": {
+            "bytes": 359,
+            "path": "generated/m95_1137/answers/control_EUCLID_READER_6.json",
+            "sha256": "d22de41391accf892753e485f75d6b32f6b0f724dfff69fd7cb2cef9c486712f"
+          },
+          "call": {
+            "cap": 60,
+            "keys": 1,
+            "label": "control_EUCLID_READER_6",
+            "model": "EUCLID_READER",
+            "output": {
+              "bytes": 333,
+              "path": "generated/m95_1137/outputs/control_EUCLID_READER_6.json",
+              "sha256": "5f87fec13450c221f8f95e7cced768b86fc2d300ba698027831090318728b2dc"
+            },
+            "seconds": 0.0010521250078454614,
+            "status": "COMPLETE",
+            "tested": 80
+          },
+          "case": 6,
+          "exact_sets_equal": true,
+          "legal_keys": 1,
+          "seed": 1137030106
+        },
+        {
+          "all_keys": 168,
+          "artifact": {
+            "bytes": 395,
+            "path": "generated/m95_1137/answers/control_EUCLID_READER_7.json",
+            "sha256": "71cc2eab08b13b2ceec7f766be4f0c76b90146d0b40cca6d440affaf05eb928a"
+          },
+          "call": {
+            "cap": 60,
+            "keys": 1,
+            "label": "control_EUCLID_READER_7",
+            "model": "EUCLID_READER",
+            "output": {
+              "bytes": 360,
+              "path": "generated/m95_1137/outputs/control_EUCLID_READER_7.json",
+              "sha256": "6012f80147d7c153d021362e8f315fe9745916efb1b93136dc764497e28ae255"
+            },
+            "seconds": 0.0016707920003682375,
+            "status": "COMPLETE",
+            "tested": 168
+          },
+          "case": 7,
+          "exact_sets_equal": true,
+          "legal_keys": 1,
+          "seed": 1137030107
+        }
+      ],
+      "status": "PASS"
+    },
+    {
+      "faults": [
+        {
+          "call": {
+            "cap": 60,
+            "keys": 0,
+            "label": "fault_CONTEXT_SLOPE_0",
+            "model": "CONTEXT_SLOPE",
+            "output": {
+              "bytes": 93,
+              "path": "generated/m95_1137/outputs/fault_CONTEXT_SLOPE_0.json",
+              "sha256": "2f0d69e517e65b975b7d7038a8919c6d38d4098c56e8639aea3f81dba28f87ab"
+            },
+            "seconds": 0.9763205829658546,
+            "status": "COMPLETE",
+            "tested": 27224
+          },
+          "case": 0,
+          "independently_proved_UNSAT": true,
+          "premise": {
+            "bytes": 436,
+            "path": "results/marathon95_1137_20261106/FAULT_PREMISE_CONTEXT_SLOPE_0_1137.json",
+            "sha256": "7f34db991e020c167a836c64a7d7dfaff99695167120fb61afda9af51068e4af"
+          }
+        },
+        {
+          "call": {
+            "cap": 60,
+            "keys": 0,
+            "label": "fault_CONTEXT_SLOPE_1",
+            "model": "CONTEXT_SLOPE",
+            "output": {
+              "bytes": 93,
+              "path": "generated/m95_1137/outputs/fault_CONTEXT_SLOPE_1.json",
+              "sha256": "2f0d69e517e65b975b7d7038a8919c6d38d4098c56e8639aea3f81dba28f87ab"
+            },
+            "seconds": 1.1774775419617072,
+            "status": "COMPLETE",
+            "tested": 27224
+          },
+          "case": 1,
+          "independently_proved_UNSAT": true,
+          "premise": {
+            "bytes": 438,
+            "path": "results/marathon95_1137_20261106/FAULT_PREMISE_CONTEXT_SLOPE_1_1137.json",
+            "sha256": "05b6d4a5abcbb07a3b06809841a8a555c170aaba500314a33a1e0a67659d14a5"
+          }
+        }
+      ],
+      "full_size": [
+        {
+          "all_keys_reencrypt": true,
+          "artifact": {
+            "bytes": 20382,
+            "path": "generated/m95_1137/answers/full_CONTEXT_SLOPE_0.json",
+            "sha256": "fa639f5dd1087ae7565cf78063062bb43b70d827f9ba2de845dbdeefb013764d"
+          },
+          "call": {
+            "cap": 60,
+            "keys": 1,
+            "label": "full_CONTEXT_SLOPE_0",
+            "model": "CONTEXT_SLOPE",
+            "output": {
+              "bytes": 14366,
+              "path": "generated/m95_1137/outputs/full_CONTEXT_SLOPE_0.json",
+              "sha256": "d42b79f6dcb22639f0ceb28308f48740c37b47fb61f4ee688df4776882fe08c9"
+            },
+            "seconds": 1.180201000010129,
+            "status": "COMPLETE",
+            "tested": 27224
+          },
+          "case": 0,
+          "characters": 1027,
+          "seed": 1137040200,
+          "true_key_retained": true
+        },
+        {
+          "all_keys_reencrypt": true,
+          "artifact": {
+            "bytes": 20375,
+            "path": "generated/m95_1137/answers/full_CONTEXT_SLOPE_1.json",
+            "sha256": "27d026f4d957cffc08b1ade5457a1084cb3ddee1175f5c501b37fc74ba527694"
+          },
+          "call": {
+            "cap": 60,
+            "keys": 1,
+            "label": "full_CONTEXT_SLOPE_1",
+            "model": "CONTEXT_SLOPE",
+            "output": {
+              "bytes": 14372,
+              "path": "generated/m95_1137/outputs/full_CONTEXT_SLOPE_1.json",
+              "sha256": "2fba1553fa1248c0211a57e8e43de4def9bba4db1195a28a839c369d3904edc1"
+            },
+            "seconds": 1.201800666982308,
+            "status": "COMPLETE",
+            "tested": 27224
+          },
+          "case": 1,
+          "characters": 1027,
+          "seed": 1137040201,
+          "true_key_retained": true
+        }
+      ],
+      "model": "CONTEXT_SLOPE",
+      "reduced": [
+        {
+          "all_keys": 80,
+          "artifact": {
+            "bytes": 359,
+            "path": "generated/m95_1137/answers/control_CONTEXT_SLOPE_0.json",
+            "sha256": "71a7d71222d9724058deeb739dac57da1cfd69ab42137febd45a40de5ce3648b"
+          },
+          "call": {
+            "cap": 60,
+            "keys": 2,
+            "label": "control_CONTEXT_SLOPE_0",
+            "model": "CONTEXT_SLOPE",
+            "output": {
+              "bytes": 574,
+              "path": "generated/m95_1137/outputs/control_CONTEXT_SLOPE_0.json",
+              "sha256": "f52c6e675cdf2ad95f697d29a645e6dc2c5cb803c238e843c01eda0025aa4307"
+            },
+            "seconds": 0.0020669159712269902,
+            "status": "COMPLETE",
+            "tested": 80
+          },
+          "case": 0,
+          "exact_sets_equal": true,
+          "legal_keys": 2,
+          "seed": 1137030200
+        },
+        {
+          "all_keys": 168,
+          "artifact": {
+            "bytes": 395,
+            "path": "generated/m95_1137/answers/control_CONTEXT_SLOPE_1.json",
+            "sha256": "a94e7f54d177dea90bb3378621d319c55645056c1b06fed109d63bd424b100d2"
+          },
+          "call": {
+            "cap": 60,
+            "keys": 1,
+            "label": "control_CONTEXT_SLOPE_1",
+            "model": "CONTEXT_SLOPE",
+            "output": {
+              "bytes": 360,
+              "path": "generated/m95_1137/outputs/control_CONTEXT_SLOPE_1.json",
+              "sha256": "0c14d0467c42c12659c552a48b02b28b70404e5af8bf7ce48833911435a8bea4"
+            },
+            "seconds": 0.002771749976091087,
+            "status": "COMPLETE",
+            "tested": 168
+          },
+          "case": 1,
+          "exact_sets_equal": true,
+          "legal_keys": 1,
+          "seed": 1137030201
+        },
+        {
+          "all_keys": 80,
+          "artifact": {
+            "bytes": 359,
+            "path": "generated/m95_1137/answers/control_CONTEXT_SLOPE_2.json",
+            "sha256": "5167b9b0dc98735b45d0153786759f98460d8a35f05833f7e9fe98bf6441529d"
+          },
+          "call": {
+            "cap": 60,
+            "keys": 2,
+            "label": "control_CONTEXT_SLOPE_2",
+            "model": "CONTEXT_SLOPE",
+            "output": {
+              "bytes": 574,
+              "path": "generated/m95_1137/outputs/control_CONTEXT_SLOPE_2.json",
+              "sha256": "676db972b738c7e5ee75904014077e8de9ffbb7408c252c8847dd17d05a90e63"
+            },
+            "seconds": 0.0016659160028211772,
+            "status": "COMPLETE",
+            "tested": 80
+          },
+          "case": 2,
+          "exact_sets_equal": true,
+          "legal_keys": 2,
+          "seed": 1137030202
+        },
+        {
+          "all_keys": 168,
+          "artifact": {
+            "bytes": 395,
+            "path": "generated/m95_1137/answers/control_CONTEXT_SLOPE_3.json",
+            "sha256": "255c49d3ef44bdb556547b7ba4a87a3f8568825d765441fcca7dfef9a7fab348"
+          },
+          "call": {
+            "cap": 60,
+            "keys": 1,
+            "label": "control_CONTEXT_SLOPE_3",
+            "model": "CONTEXT_SLOPE",
+            "output": {
+              "bytes": 360,
+              "path": "generated/m95_1137/outputs/control_CONTEXT_SLOPE_3.json",
+              "sha256": "56ddd488dc4c590ed322d5e783efc49487211af9e171c265e361e4881d62194f"
+            },
+            "seconds": 0.0017980000120587647,
+            "status": "COMPLETE",
+            "tested": 168
+          },
+          "case": 3,
+          "exact_sets_equal": true,
+          "legal_keys": 1,
+          "seed": 1137030203
+        },
+        {
+          "all_keys": 80,
+          "artifact": {
+            "bytes": 359,
+            "path": "generated/m95_1137/answers/control_CONTEXT_SLOPE_4.json",
+            "sha256": "470170d8cb141150dfb80f04053fee2b5397abc487c781186f85db1b1be71c8d"
+          },
+          "call": {
+            "cap": 60,
+            "keys": 1,
+            "label": "control_CONTEXT_SLOPE_4",
+            "model": "CONTEXT_SLOPE",
+            "output": {
+              "bytes": 333,
+              "path": "generated/m95_1137/outputs/control_CONTEXT_SLOPE_4.json",
+              "sha256": "94d45e83775b449a8333ee9c246f8e9dcf67d4bd96329ee985b5d71c3e3ccded"
+            },
+            "seconds": 0.001211916038300842,
+            "status": "COMPLETE",
+            "tested": 80
+          },
+          "case": 4,
+          "exact_sets_equal": true,
+          "legal_keys": 1,
+          "seed": 1137030204
+        },
+        {
+          "all_keys": 168,
+          "artifact": {
+            "bytes": 395,
+            "path": "generated/m95_1137/answers/control_CONTEXT_SLOPE_5.json",
+            "sha256": "ea20a0d2331685972f20a30367e2798e893f2eb232871c00256048fead9d619d"
+          },
+          "call": {
+            "cap": 60,
+            "keys": 1,
+            "label": "control_CONTEXT_SLOPE_5",
+            "model": "CONTEXT_SLOPE",
+            "output": {
+              "bytes": 360,
+              "path": "generated/m95_1137/outputs/control_CONTEXT_SLOPE_5.json",
+              "sha256": "fa08fe4a3796b246c6de0136d401db738fcb88f07ef9485b73dad8e133d1a7e7"
+            },
+            "seconds": 0.0017412499873898923,
+            "status": "COMPLETE",
+            "tested": 168
+          },
+          "case": 5,
+          "exact_sets_equal": true,
+          "legal_keys": 1,
+          "seed": 1137030205
+        },
+        {
+          "all_keys": 80,
+          "artifact": {
+            "bytes": 359,
+            "path": "generated/m95_1137/answers/control_CONTEXT_SLOPE_6.json",
+            "sha256": "97658e3f5848b87f8e5957921a009ab2700e9c4ef5c729d1bfea90d358472344"
+          },
+          "call": {
+            "cap": 60,
+            "keys": 1,
+            "label": "control_CONTEXT_SLOPE_6",
+            "model": "CONTEXT_SLOPE",
+            "output": {
+              "bytes": 333,
+              "path": "generated/m95_1137/outputs/control_CONTEXT_SLOPE_6.json",
+              "sha256": "d5d9122ff9c54d2ce4c09c31faa67edfa42d3cd7d5b6a4d53007453bcaf07d12"
+            },
+            "seconds": 0.0012823750148527324,
+            "status": "COMPLETE",
+            "tested": 80
+          },
+          "case": 6,
+          "exact_sets_equal": true,
+          "legal_keys": 1,
+          "seed": 1137030206
+        },
+        {
+          "all_keys": 168,
+          "artifact": {
+            "bytes": 395,
+            "path": "generated/m95_1137/answers/control_CONTEXT_SLOPE_7.json",
+            "sha256": "63467eeb22d685484880cffea19c114acb7260551104658f509544712a9bbd05"
+          },
+          "call": {
+            "cap": 60,
+            "keys": 1,
+            "label": "control_CONTEXT_SLOPE_7",
+            "model": "CONTEXT_SLOPE",
+            "output": {
+              "bytes": 360,
+              "path": "generated/m95_1137/outputs/control_CONTEXT_SLOPE_7.json",
+              "sha256": "ab48643c7e9b63577c5f0637b9d059e2f4253104682e512e0363890a3b9a30cb"
+            },
+            "seconds": 0.0030969580402597785,
+            "status": "COMPLETE",
+            "tested": 168
+          },
+          "case": 7,
+          "exact_sets_equal": true,
+          "legal_keys": 1,
+          "seed": 1137030207
+        }
+      ],
+      "status": "PASS"
+    },
+    {
+      "faults": [
+        {
+          "call": {
+            "cap": 60,
+            "keys": 0,
+            "label": "fault_COCHAIN_POLY_0",
+            "model": "COCHAIN_POLY",
+            "output": {
+              "bytes": 92,
+              "path": "generated/m95_1137/outputs/fault_COCHAIN_POLY_0.json",
+              "sha256": "8067c40b541f9b8db574318f69791e87621b6f98835f0ac660ad3bc3b1b451a4"
+            },
+            "seconds": 0.5391345829702914,
+            "status": "COMPLETE",
+            "tested": 27224
+          },
+          "case": 0,
+          "independently_proved_UNSAT": true,
+          "premise": {
+            "bytes": 435,
+            "path": "results/marathon95_1137_20261106/FAULT_PREMISE_COCHAIN_POLY_0_1137.json",
+            "sha256": "2e0b57aa4bc24ce47a810e74879e428c03b998a981e4a622e363addf3167437c"
+          }
+        },
+        {
+          "call": {
+            "cap": 60,
+            "keys": 0,
+            "label": "fault_COCHAIN_POLY_1",
+            "model": "COCHAIN_POLY",
+            "output": {
+              "bytes": 92,
+              "path": "generated/m95_1137/outputs/fault_COCHAIN_POLY_1.json",
+              "sha256": "8067c40b541f9b8db574318f69791e87621b6f98835f0ac660ad3bc3b1b451a4"
+            },
+            "seconds": 0.5268684579641558,
+            "status": "COMPLETE",
+            "tested": 27224
+          },
+          "case": 1,
+          "independently_proved_UNSAT": true,
+          "premise": {
+            "bytes": 437,
+            "path": "results/marathon95_1137_20261106/FAULT_PREMISE_COCHAIN_POLY_1_1137.json",
+            "sha256": "e1799149bc56839fe714be090ced5917938e7cf96e262360d3d56f00b2f28e8a"
+          }
+        }
+      ],
+      "full_size": [
+        {
+          "all_keys_reencrypt": true,
+          "artifact": {
+            "bytes": 20383,
+            "path": "generated/m95_1137/answers/full_COCHAIN_POLY_0.json",
+            "sha256": "aa84209a2a445db85b5f9f7743da3215ce29390a10faf1a81179e178699e2680"
+          },
+          "call": {
+            "cap": 60,
+            "keys": 1,
+            "label": "full_COCHAIN_POLY_0",
+            "model": "COCHAIN_POLY",
+            "output": {
+              "bytes": 14366,
+              "path": "generated/m95_1137/outputs/full_COCHAIN_POLY_0.json",
+              "sha256": "12e0e521b91eef38a7a69d1666ad4eab92ce66af6a3984d4934b839b2896398a"
+            },
+            "seconds": 0.5854241250199266,
+            "status": "COMPLETE",
+            "tested": 27224
+          },
+          "case": 0,
+          "characters": 1027,
+          "seed": 1137040300,
+          "true_key_retained": true
+        },
+        {
+          "all_keys_reencrypt": true,
+          "artifact": {
+            "bytes": 20376,
+            "path": "generated/m95_1137/answers/full_COCHAIN_POLY_1.json",
+            "sha256": "d596fba5e8689651bb33b30ade24bd1612efc784a6ce2096b9d744a4b3ebae87"
+          },
+          "call": {
+            "cap": 60,
+            "keys": 1,
+            "label": "full_COCHAIN_POLY_1",
+            "model": "COCHAIN_POLY",
+            "output": {
+              "bytes": 14352,
+              "path": "generated/m95_1137/outputs/full_COCHAIN_POLY_1.json",
+              "sha256": "ce27c9b75a88a501d19ff62fbb492b59732f5b77e3fa38970a3656ca827477c3"
+            },
+            "seconds": 0.5904945419752039,
+            "status": "COMPLETE",
+            "tested": 27224
+          },
+          "case": 1,
+          "characters": 1027,
+          "seed": 1137040301,
+          "true_key_retained": true
+        }
+      ],
+      "model": "COCHAIN_POLY",
+      "reduced": [
+        {
+          "all_keys": 80,
+          "artifact": {
+            "bytes": 358,
+            "path": "generated/m95_1137/answers/control_COCHAIN_POLY_0.json",
+            "sha256": "b2ea133c9328ad8c13dabe102de20bb2227ae0c0d521bbf54b591fc2381dfd06"
+          },
+          "call": {
+            "cap": 60,
+            "keys": 3,
+            "label": "control_COCHAIN_POLY_0",
+            "model": "COCHAIN_POLY",
+            "output": {
+              "bytes": 814,
+              "path": "generated/m95_1137/outputs/control_COCHAIN_POLY_0.json",
+              "sha256": "8fa6264fb5f030adda690476a629bc8da38592ca1d6aecdd1ae340cb81fe8913"
+            },
+            "seconds": 0.0011378750205039978,
+            "status": "COMPLETE",
+            "tested": 80
+          },
+          "case": 0,
+          "exact_sets_equal": true,
+          "legal_keys": 3,
+          "seed": 1137030300
+        },
+        {
+          "all_keys": 168,
+          "artifact": {
+            "bytes": 394,
+            "path": "generated/m95_1137/answers/control_COCHAIN_POLY_1.json",
+            "sha256": "4cc3d95cdb444da87e9043153dab1b482af847258e0a4c5d7f673c85612d65ec"
+          },
+          "call": {
+            "cap": 60,
+            "keys": 1,
+            "label": "control_COCHAIN_POLY_1",
+            "model": "COCHAIN_POLY",
+            "output": {
+              "bytes": 359,
+              "path": "generated/m95_1137/outputs/control_COCHAIN_POLY_1.json",
+              "sha256": "24db39cfd910feb55598336dba5dff8b3e93aa66f4babe052a78f2e7bbd7321a"
+            },
+            "seconds": 0.001570250024087727,
+            "status": "COMPLETE",
+            "tested": 168
+          },
+          "case": 1,
+          "exact_sets_equal": true,
+          "legal_keys": 1,
+          "seed": 1137030301
+        },
+        {
+          "all_keys": 80,
+          "artifact": {
+            "bytes": 358,
+            "path": "generated/m95_1137/answers/control_COCHAIN_POLY_2.json",
+            "sha256": "0d541f576255cf9e52f09b454d15d4144a876fb136a09fee3ba0afad29a78700"
+          },
+          "call": {
+            "cap": 60,
+            "keys": 3,
+            "label": "control_COCHAIN_POLY_2",
+            "model": "COCHAIN_POLY",
+            "output": {
+              "bytes": 814,
+              "path": "generated/m95_1137/outputs/control_COCHAIN_POLY_2.json",
+              "sha256": "d38c43c8ff86f4f628eb5193b8f83edd440b25de1224908600fe5143c6d764f6"
+            },
+            "seconds": 0.0010833750129677355,
+            "status": "COMPLETE",
+            "tested": 80
+          },
+          "case": 2,
+          "exact_sets_equal": true,
+          "legal_keys": 3,
+          "seed": 1137030302
+        },
+        {
+          "all_keys": 168,
+          "artifact": {
+            "bytes": 394,
+            "path": "generated/m95_1137/answers/control_COCHAIN_POLY_3.json",
+            "sha256": "9a52e4168cb549eb1d826ea0357093b61eee06997ef8c9db3c1aa565f5e0b15b"
+          },
+          "call": {
+            "cap": 60,
+            "keys": 1,
+            "label": "control_COCHAIN_POLY_3",
+            "model": "COCHAIN_POLY",
+            "output": {
+              "bytes": 359,
+              "path": "generated/m95_1137/outputs/control_COCHAIN_POLY_3.json",
+              "sha256": "c2888079ffa825170dae6a28cd9a87294e0694f3cab0ff9dd8bfbabe8092a479"
+            },
+            "seconds": 0.0016887499950826168,
+            "status": "COMPLETE",
+            "tested": 168
+          },
+          "case": 3,
+          "exact_sets_equal": true,
+          "legal_keys": 1,
+          "seed": 1137030303
+        },
+        {
+          "all_keys": 80,
+          "artifact": {
+            "bytes": 358,
+            "path": "generated/m95_1137/answers/control_COCHAIN_POLY_4.json",
+            "sha256": "eda6dc30ac1bf3a03e67c3e4b1c11fafe8dd7fdc661f2eb3cb89d6d63d4ba40a"
+          },
+          "call": {
+            "cap": 60,
+            "keys": 2,
+            "label": "control_COCHAIN_POLY_4",
+            "model": "COCHAIN_POLY",
+            "output": {
+              "bytes": 573,
+              "path": "generated/m95_1137/outputs/control_COCHAIN_POLY_4.json",
+              "sha256": "14e4501e446a9cb53d152ce82e494b358f289c1314471bfe5863eb8466ae154f"
+            },
+            "seconds": 0.001182416977826506,
+            "status": "COMPLETE",
+            "tested": 80
+          },
+          "case": 4,
+          "exact_sets_equal": true,
+          "legal_keys": 2,
+          "seed": 1137030304
+        },
+        {
+          "all_keys": 168,
+          "artifact": {
+            "bytes": 394,
+            "path": "generated/m95_1137/answers/control_COCHAIN_POLY_5.json",
+            "sha256": "07c23401aaae91c3dcf8705f95411b5232a4f5fd0140242e1d235669a0dc2d58"
+          },
+          "call": {
+            "cap": 60,
+            "keys": 1,
+            "label": "control_COCHAIN_POLY_5",
+            "model": "COCHAIN_POLY",
+            "output": {
+              "bytes": 359,
+              "path": "generated/m95_1137/outputs/control_COCHAIN_POLY_5.json",
+              "sha256": "d57565cc40d1454d648c39ca045f336a811f6b2c20f9231f58d089a264352b7b"
+            },
+            "seconds": 0.0015042080194689333,
+            "status": "COMPLETE",
+            "tested": 168
+          },
+          "case": 5,
+          "exact_sets_equal": true,
+          "legal_keys": 1,
+          "seed": 1137030305
+        },
+        {
+          "all_keys": 80,
+          "artifact": {
+            "bytes": 358,
+            "path": "generated/m95_1137/answers/control_COCHAIN_POLY_6.json",
+            "sha256": "e9bba80c3d4f8c342bd12b60672d7fe017ab0406fa75436df854ee7a2fc4de79"
+          },
+          "call": {
+            "cap": 60,
+            "keys": 3,
+            "label": "control_COCHAIN_POLY_6",
+            "model": "COCHAIN_POLY",
+            "output": {
+              "bytes": 814,
+              "path": "generated/m95_1137/outputs/control_COCHAIN_POLY_6.json",
+              "sha256": "06613bdbdcd3b98bc4992a21a1c072454bfc7d021b36b41a9b7ffa1eed976428"
+            },
+            "seconds": 0.0011344589875079691,
+            "status": "COMPLETE",
+            "tested": 80
+          },
+          "case": 6,
+          "exact_sets_equal": true,
+          "legal_keys": 3,
+          "seed": 1137030306
+        },
+        {
+          "all_keys": 168,
+          "artifact": {
+            "bytes": 394,
+            "path": "generated/m95_1137/answers/control_COCHAIN_POLY_7.json",
+            "sha256": "95a54eed3c6a4bc1ebbbae90d78b7812b5a57e201c20b28a5797887a4aaa386d"
+          },
+          "call": {
+            "cap": 60,
+            "keys": 1,
+            "label": "control_COCHAIN_POLY_7",
+            "model": "COCHAIN_POLY",
+            "output": {
+              "bytes": 359,
+              "path": "generated/m95_1137/outputs/control_COCHAIN_POLY_7.json",
+              "sha256": "d5e62eeccebb84822fda1ebaede1bc68b9d4a87b936e7b91be721ab30659f33b"
+            },
+            "seconds": 0.0023427499691024423,
+            "status": "COMPLETE",
+            "tested": 168
+          },
+          "case": 7,
+          "exact_sets_equal": true,
+          "legal_keys": 1,
+          "seed": 1137030307
+        }
+      ],
+      "status": "PASS"
+    },
+    {
+      "faults": [
+        {
+          "call": {
+            "cap": 60,
+            "keys": 0,
+            "label": "fault_COCHAIN_TRIANGLE_0",
+            "model": "COCHAIN_TRIANGLE",
+            "output": {
+              "bytes": 96,
+              "path": "generated/m95_1137/outputs/fault_COCHAIN_TRIANGLE_0.json",
+              "sha256": "8d895db9bdc85c01775f13e58d7218d2a03e9a9c47d5bacab13de9a71bc10e6e"
+            },
+            "seconds": 0.5661037499667145,
+            "status": "COMPLETE",
+            "tested": 27224
+          },
+          "case": 0,
+          "independently_proved_UNSAT": true,
+          "premise": {
+            "bytes": 439,
+            "path": "results/marathon95_1137_20261106/FAULT_PREMISE_COCHAIN_TRIANGLE_0_1137.json",
+            "sha256": "deb0e0727681f63f9179fbf88b82920d37991ffa7a91eb5f533615bd9c0f37b1"
+          }
+        },
+        {
+          "call": {
+            "cap": 60,
+            "keys": 0,
+            "label": "fault_COCHAIN_TRIANGLE_1",
+            "model": "COCHAIN_TRIANGLE",
+            "output": {
+              "bytes": 96,
+              "path": "generated/m95_1137/outputs/fault_COCHAIN_TRIANGLE_1.json",
+              "sha256": "8d895db9bdc85c01775f13e58d7218d2a03e9a9c47d5bacab13de9a71bc10e6e"
+            },
+            "seconds": 0.5945688330102712,
+            "status": "COMPLETE",
+            "tested": 27224
+          },
+          "case": 1,
+          "independently_proved_UNSAT": true,
+          "premise": {
+            "bytes": 441,
+            "path": "results/marathon95_1137_20261106/FAULT_PREMISE_COCHAIN_TRIANGLE_1_1137.json",
+            "sha256": "21ff8ae37c80187efd57416377eb298cb24a59c6ef7520cc9d8949e6649878a8"
+          }
+        }
+      ],
+      "full_size": [
+        {
+          "all_keys_reencrypt": true,
+          "artifact": {
+            "bytes": 20394,
+            "path": "generated/m95_1137/answers/full_COCHAIN_TRIANGLE_0.json",
+            "sha256": "b60ee8ebde50b978600d5a92bf3bd00d3d18c084d715a590db304204d4a71a56"
+          },
+          "call": {
+            "cap": 60,
+            "keys": 1,
+            "label": "full_COCHAIN_TRIANGLE_0",
+            "model": "COCHAIN_TRIANGLE",
+            "output": {
+              "bytes": 14381,
+              "path": "generated/m95_1137/outputs/full_COCHAIN_TRIANGLE_0.json",
+              "sha256": "7cc8f58aea1b1912f93e63ff7c13bd98e5bf6e0081cd9913569db3708eba984f"
+            },
+            "seconds": 0.6144978330121376,
+            "status": "COMPLETE",
+            "tested": 27224
+          },
+          "case": 0,
+          "characters": 1027,
+          "seed": 1137040400,
+          "true_key_retained": true
+        },
+        {
+          "all_keys_reencrypt": true,
+          "artifact": {
+            "bytes": 20386,
+            "path": "generated/m95_1137/answers/full_COCHAIN_TRIANGLE_1.json",
+            "sha256": "4379aa800637d298c0286cb6ce1c954a49de8d765b8a76fdabd41fc973d27737"
+          },
+          "call": {
+            "cap": 60,
+            "keys": 1,
+            "label": "full_COCHAIN_TRIANGLE_1",
+            "model": "COCHAIN_TRIANGLE",
+            "output": {
+              "bytes": 14367,
+              "path": "generated/m95_1137/outputs/full_COCHAIN_TRIANGLE_1.json",
+              "sha256": "401c658b3457e975efae56115823996c65f4f1093bf7383f99d079d2634915ac"
+            },
+            "seconds": 0.6027023329515941,
+            "status": "COMPLETE",
+            "tested": 27224
+          },
+          "case": 1,
+          "characters": 1027,
+          "seed": 1137040401,
+          "true_key_retained": true
+        }
+      ],
+      "model": "COCHAIN_TRIANGLE",
+      "reduced": [
+        {
+          "all_keys": 80,
+          "artifact": {
+            "bytes": 362,
+            "path": "generated/m95_1137/answers/control_COCHAIN_TRIANGLE_0.json",
+            "sha256": "eb2def6a5d19cc390acb7172ecad77d9e7a0b136dcc70cda3164375811baf80c"
+          },
+          "call": {
+            "cap": 60,
+            "keys": 1,
+            "label": "control_COCHAIN_TRIANGLE_0",
+            "model": "COCHAIN_TRIANGLE",
+            "output": {
+              "bytes": 336,
+              "path": "generated/m95_1137/outputs/control_COCHAIN_TRIANGLE_0.json",
+              "sha256": "87d89f46d9e6196569fa21bd6a1a06bb83cc26b1a02248e4d5110660858d6938"
+            },
+            "seconds": 0.0012006249744445086,
+            "status": "COMPLETE",
+            "tested": 80
+          },
+          "case": 0,
+          "exact_sets_equal": true,
+          "legal_keys": 1,
+          "seed": 1137030400
+        },
+        {
+          "all_keys": 168,
+          "artifact": {
+            "bytes": 398,
+            "path": "generated/m95_1137/answers/control_COCHAIN_TRIANGLE_1.json",
+            "sha256": "d202cb508b47828dbe9355c3cc9c5c2dd3395fca99b09ef50f5c64a505ecaf4c"
+          },
+          "call": {
+            "cap": 60,
+            "keys": 1,
+            "label": "control_COCHAIN_TRIANGLE_1",
+            "model": "COCHAIN_TRIANGLE",
+            "output": {
+              "bytes": 363,
+              "path": "generated/m95_1137/outputs/control_COCHAIN_TRIANGLE_1.json",
+              "sha256": "0c58b90b72016b7eea46c7ce3136889522f7aa930d40d5db9ffa1f1a097574df"
+            },
+            "seconds": 0.001536124967969954,
+            "status": "COMPLETE",
+            "tested": 168
+          },
+          "case": 1,
+          "exact_sets_equal": true,
+          "legal_keys": 1,
+          "seed": 1137030401
+        },
+        {
+          "all_keys": 80,
+          "artifact": {
+            "bytes": 362,
+            "path": "generated/m95_1137/answers/control_COCHAIN_TRIANGLE_2.json",
+            "sha256": "68e315643aebcf8b242b7f9cd68173eebf18b02bf840c092b4bc99d0bb4e5265"
+          },
+          "call": {
+            "cap": 60,
+            "keys": 4,
+            "label": "control_COCHAIN_TRIANGLE_2",
+            "model": "COCHAIN_TRIANGLE",
+            "output": {
+              "bytes": 1059,
+              "path": "generated/m95_1137/outputs/control_COCHAIN_TRIANGLE_2.json",
+              "sha256": "7b08a1639d9bc88ae121f9bfce4eaba0cebe1adc05a1551cb2b32dd25774411f"
+            },
+            "seconds": 0.001358833978883922,
+            "status": "COMPLETE",
+            "tested": 80
+          },
+          "case": 2,
+          "exact_sets_equal": true,
+          "legal_keys": 4,
+          "seed": 1137030402
+        },
+        {
+          "all_keys": 168,
+          "artifact": {
+            "bytes": 398,
+            "path": "generated/m95_1137/answers/control_COCHAIN_TRIANGLE_3.json",
+            "sha256": "a72f76a780a5f85a02bfa1d0e8787a776b893bda4aabd6471caa6661b9c57051"
+          },
+          "call": {
+            "cap": 60,
+            "keys": 1,
+            "label": "control_COCHAIN_TRIANGLE_3",
+            "model": "COCHAIN_TRIANGLE",
+            "output": {
+              "bytes": 363,
+              "path": "generated/m95_1137/outputs/control_COCHAIN_TRIANGLE_3.json",
+              "sha256": "dbba92962a6931a8aec1cbd52e26f8c0224462f1ec3b1f3b2e59fe865d64295f"
+            },
+            "seconds": 0.0014704999630339444,
+            "status": "COMPLETE",
+            "tested": 168
+          },
+          "case": 3,
+          "exact_sets_equal": true,
+          "legal_keys": 1,
+          "seed": 1137030403
+        },
+        {
+          "all_keys": 80,
+          "artifact": {
+            "bytes": 362,
+            "path": "generated/m95_1137/answers/control_COCHAIN_TRIANGLE_4.json",
+            "sha256": "a929edb1d9386e664fef64bb18fc8cd6098e6da9b9e2bf146c116466ac0c39fa"
+          },
+          "call": {
+            "cap": 60,
+            "keys": 6,
+            "label": "control_COCHAIN_TRIANGLE_4",
+            "model": "COCHAIN_TRIANGLE",
+            "output": {
+              "bytes": 1541,
+              "path": "generated/m95_1137/outputs/control_COCHAIN_TRIANGLE_4.json",
+              "sha256": "767b0f0f5eb69369c21d3f63f7c890e18b08baadf690b3ae87ecee982cae3587"
+            },
+            "seconds": 0.0013124579563736916,
+            "status": "COMPLETE",
+            "tested": 80
+          },
+          "case": 4,
+          "exact_sets_equal": true,
+          "legal_keys": 6,
+          "seed": 1137030404
+        },
+        {
+          "all_keys": 168,
+          "artifact": {
+            "bytes": 398,
+            "path": "generated/m95_1137/answers/control_COCHAIN_TRIANGLE_5.json",
+            "sha256": "2120e2574962e6b7387ce35e1c8ef77d911dfde5f3a1522ec17488bebbeb7991"
+          },
+          "call": {
+            "cap": 60,
+            "keys": 1,
+            "label": "control_COCHAIN_TRIANGLE_5",
+            "model": "COCHAIN_TRIANGLE",
+            "output": {
+              "bytes": 363,
+              "path": "generated/m95_1137/outputs/control_COCHAIN_TRIANGLE_5.json",
+              "sha256": "e883eff33b15bc65ba63e965854a1f46e6c96d7e929db70888113b417161e545"
+            },
+            "seconds": 0.0015851249918341637,
+            "status": "COMPLETE",
+            "tested": 168
+          },
+          "case": 5,
+          "exact_sets_equal": true,
+          "legal_keys": 1,
+          "seed": 1137030405
+        },
+        {
+          "all_keys": 80,
+          "artifact": {
+            "bytes": 362,
+            "path": "generated/m95_1137/answers/control_COCHAIN_TRIANGLE_6.json",
+            "sha256": "ed1371aee6e96606e9750e9b319a533254e06b7d5050aff688c12863838e2705"
+          },
+          "call": {
+            "cap": 60,
+            "keys": 4,
+            "label": "control_COCHAIN_TRIANGLE_6",
+            "model": "COCHAIN_TRIANGLE",
+            "output": {
+              "bytes": 1059,
+              "path": "generated/m95_1137/outputs/control_COCHAIN_TRIANGLE_6.json",
+              "sha256": "8f4ca02b1de24bd5766f3ee7851740c41981e5d4f5bd415199b39fa0ef84a8ad"
+            },
+            "seconds": 0.0012022919836454093,
+            "status": "COMPLETE",
+            "tested": 80
+          },
+          "case": 6,
+          "exact_sets_equal": true,
+          "legal_keys": 4,
+          "seed": 1137030406
+        },
+        {
+          "all_keys": 168,
+          "artifact": {
+            "bytes": 398,
+            "path": "generated/m95_1137/answers/control_COCHAIN_TRIANGLE_7.json",
+            "sha256": "b96c3461f9b8ce7d3b63e7a33bf11b332f029a76c7ce9547a6d172f0c1327766"
+          },
+          "call": {
+            "cap": 60,
+            "keys": 1,
+            "label": "control_COCHAIN_TRIANGLE_7",
+            "model": "COCHAIN_TRIANGLE",
+            "output": {
+              "bytes": 363,
+              "path": "generated/m95_1137/outputs/control_COCHAIN_TRIANGLE_7.json",
+              "sha256": "2c90b16114892a5ecb559af4683d4fff974ace6e2617ed86b88ee8c2ef0fc45a"
+            },
+            "seconds": 0.0020041249808855355,
+            "status": "COMPLETE",
+            "tested": 168
+          },
+          "case": 7,
+          "exact_sets_equal": true,
+          "legal_keys": 1,
+          "seed": 1137030407
+        }
+      ],
+      "status": "PASS"
+    },
+    {
+      "faults": [
+        {
+          "call": {
+            "cap": 60,
+            "keys": 0,
+            "label": "fault_LAG_DIFFERENCE_0",
+            "model": "LAG_DIFFERENCE",
+            "output": {
+              "bytes": 94,
+              "path": "generated/m95_1137/outputs/fault_LAG_DIFFERENCE_0.json",
+              "sha256": "313fb88ba1aeb58aa11df27ca877e9eb63fc84a0ad566f77a4c8d256d1aa6e44"
+            },
+            "seconds": 0.5843552500009537,
+            "status": "COMPLETE",
+            "tested": 27224
+          },
+          "case": 0,
+          "independently_proved_UNSAT": true,
+          "premise": {
+            "bytes": 437,
+            "path": "results/marathon95_1137_20261106/FAULT_PREMISE_LAG_DIFFERENCE_0_1137.json",
+            "sha256": "52fb4d719fe0477108dfefb7a41c69cda98d743ab0fa59ab1d690657dcdd6e97"
+          }
+        },
+        {
+          "call": {
+            "cap": 60,
+            "keys": 0,
+            "label": "fault_LAG_DIFFERENCE_1",
+            "model": "LAG_DIFFERENCE",
+            "output": {
+              "bytes": 94,
+              "path": "generated/m95_1137/outputs/fault_LAG_DIFFERENCE_1.json",
+              "sha256": "313fb88ba1aeb58aa11df27ca877e9eb63fc84a0ad566f77a4c8d256d1aa6e44"
+            },
+            "seconds": 0.5711626250413246,
+            "status": "COMPLETE",
+            "tested": 27224
+          },
+          "case": 1,
+          "independently_proved_UNSAT": true,
+          "premise": {
+            "bytes": 439,
+            "path": "results/marathon95_1137_20261106/FAULT_PREMISE_LAG_DIFFERENCE_1_1137.json",
+            "sha256": "add24fe40c1890af68fdec77f7cf12b3c4f02108f95d6f8210b315a1da3e593c"
+          }
+        }
+      ],
+      "full_size": [
+        {
+          "all_keys_reencrypt": true,
+          "artifact": {
+            "bytes": 20374,
+            "path": "generated/m95_1137/answers/full_LAG_DIFFERENCE_0.json",
+            "sha256": "8934d3d3bfc1b501b5d8f592320b24426e3c98621bb12cb6e5498d8b408967d7"
+          },
+          "call": {
+            "cap": 60,
+            "keys": 1,
+            "label": "full_LAG_DIFFERENCE_0",
+            "model": "LAG_DIFFERENCE",
+            "output": {
+              "bytes": 14357,
+              "path": "generated/m95_1137/outputs/full_LAG_DIFFERENCE_0.json",
+              "sha256": "6e305e76e6926417e003f95db428456805a4c41466ef5f3b788da639f3fd2a90"
+            },
+            "seconds": 0.5693690000334755,
+            "status": "COMPLETE",
+            "tested": 27224
+          },
+          "case": 0,
+          "characters": 1027,
+          "seed": 1137040500,
+          "true_key_retained": true
+        },
+        {
+          "all_keys_reencrypt": true,
+          "artifact": {
+            "bytes": 20404,
+            "path": "generated/m95_1137/answers/full_LAG_DIFFERENCE_1.json",
+            "sha256": "f2284e9f2b49827930d5a82a0cf4bca6142d953195010a38a030a51158a3363f"
+          },
+          "call": {
+            "cap": 60,
+            "keys": 1,
+            "label": "full_LAG_DIFFERENCE_1",
+            "model": "LAG_DIFFERENCE",
+            "output": {
+              "bytes": 14379,
+              "path": "generated/m95_1137/outputs/full_LAG_DIFFERENCE_1.json",
+              "sha256": "872b5fdfb9ae423886192247a855c003acd73191f3b03180068bbc495920cfe5"
+            },
+            "seconds": 0.6012572910403833,
+            "status": "COMPLETE",
+            "tested": 27224
+          },
+          "case": 1,
+          "characters": 1027,
+          "seed": 1137040501,
+          "true_key_retained": true
+        }
+      ],
+      "model": "LAG_DIFFERENCE",
+      "reduced": [
+        {
+          "all_keys": 80,
+          "artifact": {
+            "bytes": 360,
+            "path": "generated/m95_1137/answers/control_LAG_DIFFERENCE_0.json",
+            "sha256": "3a80a15a2bb1d4ce7b225be7977e18d1364351c7e632e41717dc048595789a04"
+          },
+          "call": {
+            "cap": 60,
+            "keys": 2,
+            "label": "control_LAG_DIFFERENCE_0",
+            "model": "LAG_DIFFERENCE",
+            "output": {
+              "bytes": 575,
+              "path": "generated/m95_1137/outputs/control_LAG_DIFFERENCE_0.json",
+              "sha256": "e8b6f574be48501e8bcc0f50965cca0463f70f8618060ab7e9b47d0e0ef105ae"
+            },
+            "seconds": 0.0010920839849859476,
+            "status": "COMPLETE",
+            "tested": 80
+          },
+          "case": 0,
+          "exact_sets_equal": true,
+          "legal_keys": 2,
+          "seed": 1137030500
+        },
+        {
+          "all_keys": 168,
+          "artifact": {
+            "bytes": 396,
+            "path": "generated/m95_1137/answers/control_LAG_DIFFERENCE_1.json",
+            "sha256": "a5d3472ccfa12b59f523cf603935b494f1b8923c07d4c7df9c3a41ed25527740"
+          },
+          "call": {
+            "cap": 60,
+            "keys": 1,
+            "label": "control_LAG_DIFFERENCE_1",
+            "model": "LAG_DIFFERENCE",
+            "output": {
+              "bytes": 361,
+              "path": "generated/m95_1137/outputs/control_LAG_DIFFERENCE_1.json",
+              "sha256": "de57d381efedfce49266aba44a6c6586e78715f72c3ae6c0817fe64d43b1bbcc"
+            },
+            "seconds": 0.0011154160019941628,
+            "status": "COMPLETE",
+            "tested": 168
+          },
+          "case": 1,
+          "exact_sets_equal": true,
+          "legal_keys": 1,
+          "seed": 1137030501
+        },
+        {
+          "all_keys": 80,
+          "artifact": {
+            "bytes": 360,
+            "path": "generated/m95_1137/answers/control_LAG_DIFFERENCE_2.json",
+            "sha256": "268b881e47420e4e1d082543b81e194cfbce2f2b8e66d17b2881842eb2cac238"
+          },
+          "call": {
+            "cap": 60,
+            "keys": 2,
+            "label": "control_LAG_DIFFERENCE_2",
+            "model": "LAG_DIFFERENCE",
+            "output": {
+              "bytes": 575,
+              "path": "generated/m95_1137/outputs/control_LAG_DIFFERENCE_2.json",
+              "sha256": "763a11e461447e832d3f032becc0dfd1ccf5ce411cc0beecdb9487f5b93bb179"
+            },
+            "seconds": 0.0005307919927872717,
+            "status": "COMPLETE",
+            "tested": 80
+          },
+          "case": 2,
+          "exact_sets_equal": true,
+          "legal_keys": 2,
+          "seed": 1137030502
+        },
+        {
+          "all_keys": 168,
+          "artifact": {
+            "bytes": 396,
+            "path": "generated/m95_1137/answers/control_LAG_DIFFERENCE_3.json",
+            "sha256": "a79b2becc91c11317592997294885adb706c7c94695a0f8ebf257bbe71566763"
+          },
+          "call": {
+            "cap": 60,
+            "keys": 1,
+            "label": "control_LAG_DIFFERENCE_3",
+            "model": "LAG_DIFFERENCE",
+            "output": {
+              "bytes": 361,
+              "path": "generated/m95_1137/outputs/control_LAG_DIFFERENCE_3.json",
+              "sha256": "700e3385e16d8969b3849236bc76f404308164683324ff39028dc23eef7f3cbf"
+            },
+            "seconds": 0.0007136670174077153,
+            "status": "COMPLETE",
+            "tested": 168
+          },
+          "case": 3,
+          "exact_sets_equal": true,
+          "legal_keys": 1,
+          "seed": 1137030503
+        },
+        {
+          "all_keys": 80,
+          "artifact": {
+            "bytes": 360,
+            "path": "generated/m95_1137/answers/control_LAG_DIFFERENCE_4.json",
+            "sha256": "c6d4e4b13015ab7d792dbeb7bb24a62ee6ab31a549cb10bad509df39ee7f0ed8"
+          },
+          "call": {
+            "cap": 60,
+            "keys": 1,
+            "label": "control_LAG_DIFFERENCE_4",
+            "model": "LAG_DIFFERENCE",
+            "output": {
+              "bytes": 334,
+              "path": "generated/m95_1137/outputs/control_LAG_DIFFERENCE_4.json",
+              "sha256": "1e9c2f81ebe32e16f8e92f0229cf14417325d5cb3f7571dbe05b8bb4659c8b95"
+            },
+            "seconds": 0.000420625030528754,
+            "status": "COMPLETE",
+            "tested": 80
+          },
+          "case": 4,
+          "exact_sets_equal": true,
+          "legal_keys": 1,
+          "seed": 1137030504
+        },
+        {
+          "all_keys": 168,
+          "artifact": {
+            "bytes": 396,
+            "path": "generated/m95_1137/answers/control_LAG_DIFFERENCE_5.json",
+            "sha256": "a14987b5ac7ebb9542c8592312bb8a20fc687ec991129ded95c7771eb04e11e4"
+          },
+          "call": {
+            "cap": 60,
+            "keys": 1,
+            "label": "control_LAG_DIFFERENCE_5",
+            "model": "LAG_DIFFERENCE",
+            "output": {
+              "bytes": 361,
+              "path": "generated/m95_1137/outputs/control_LAG_DIFFERENCE_5.json",
+              "sha256": "5c777ab5e21d0244a0cf74ad7a77192ad10451230baa2c8d887c0a9d38ac937b"
+            },
+            "seconds": 0.0007658330141566694,
+            "status": "COMPLETE",
+            "tested": 168
+          },
+          "case": 5,
+          "exact_sets_equal": true,
+          "legal_keys": 1,
+          "seed": 1137030505
+        },
+        {
+          "all_keys": 80,
+          "artifact": {
+            "bytes": 360,
+            "path": "generated/m95_1137/answers/control_LAG_DIFFERENCE_6.json",
+            "sha256": "9933cb4ecfbb1a1ad024168709492b0f18b804d54480fadcde7b28b0f84d7554"
+          },
+          "call": {
+            "cap": 60,
+            "keys": 1,
+            "label": "control_LAG_DIFFERENCE_6",
+            "model": "LAG_DIFFERENCE",
+            "output": {
+              "bytes": 334,
+              "path": "generated/m95_1137/outputs/control_LAG_DIFFERENCE_6.json",
+              "sha256": "ca55abf3b7b6c453920db273f3c7f56316040c4eec56e5a90e995b0bb6dd7a49"
+            },
+            "seconds": 0.0004815829452127218,
+            "status": "COMPLETE",
+            "tested": 80
+          },
+          "case": 6,
+          "exact_sets_equal": true,
+          "legal_keys": 1,
+          "seed": 1137030506
+        },
+        {
+          "all_keys": 168,
+          "artifact": {
+            "bytes": 396,
+            "path": "generated/m95_1137/answers/control_LAG_DIFFERENCE_7.json",
+            "sha256": "d5d6665473b31542200e87f97731b661ff352b6569800a4ba66473776bc0870b"
+          },
+          "call": {
+            "cap": 60,
+            "keys": 1,
+            "label": "control_LAG_DIFFERENCE_7",
+            "model": "LAG_DIFFERENCE",
+            "output": {
+              "bytes": 361,
+              "path": "generated/m95_1137/outputs/control_LAG_DIFFERENCE_7.json",
+              "sha256": "703516b64a485ff5f70a2f9f873aee313c610d1226d9bd89e94e2c2c1feeb622"
+            },
+            "seconds": 0.0016288749757222831,
+            "status": "COMPLETE",
+            "tested": 168
+          },
+          "case": 7,
+          "exact_sets_equal": true,
+          "legal_keys": 1,
+          "seed": 1137030507
+        }
+      ],
+      "status": "PASS"
+    },
+    {
+      "faults": [
+        {
+          "call": {
+            "cap": 60,
+            "keys": 0,
+            "label": "fault_RUN_EDGE_0",
+            "model": "RUN_EDGE",
+            "output": {
+              "bytes": 88,
+              "path": "generated/m95_1137/outputs/fault_RUN_EDGE_0.json",
+              "sha256": "1efb6d77c0d0faecc8449df70b6631b03703a19dfc3778f4f00373ec658993e9"
+            },
+            "seconds": 0.5746555830119178,
+            "status": "COMPLETE",
+            "tested": 27224
+          },
+          "case": 0,
+          "independently_proved_UNSAT": true,
+          "premise": {
+            "bytes": 431,
+            "path": "results/marathon95_1137_20261106/FAULT_PREMISE_RUN_EDGE_0_1137.json",
+            "sha256": "45a4c5b45b95dd44174ee18245f80942281102ef94d5fb0504484f8cef1d5cdf"
+          }
+        },
+        {
+          "call": {
+            "cap": 60,
+            "keys": 0,
+            "label": "fault_RUN_EDGE_1",
+            "model": "RUN_EDGE",
+            "output": {
+              "bytes": 88,
+              "path": "generated/m95_1137/outputs/fault_RUN_EDGE_1.json",
+              "sha256": "1efb6d77c0d0faecc8449df70b6631b03703a19dfc3778f4f00373ec658993e9"
+            },
+            "seconds": 0.5917548330035061,
+            "status": "COMPLETE",
+            "tested": 27224
+          },
+          "case": 1,
+          "independently_proved_UNSAT": true,
+          "premise": {
+            "bytes": 433,
+            "path": "results/marathon95_1137_20261106/FAULT_PREMISE_RUN_EDGE_1_1137.json",
+            "sha256": "cd8dee0214f14c426caa09c32a3917f2869770673e78c88f0989ff4c2faa4c55"
+          }
+        }
+      ],
+      "full_size": [
+        {
+          "all_keys_reencrypt": true,
+          "artifact": {
+            "bytes": 20408,
+            "path": "generated/m95_1137/answers/full_RUN_EDGE_0.json",
+            "sha256": "a3c5adf029e8bb33b4d9ca5f2c778eacd604a01f739d29608cb5afa103dcff33"
+          },
+          "call": {
+            "cap": 60,
+            "keys": 1,
+            "label": "full_RUN_EDGE_0",
+            "model": "RUN_EDGE",
+            "output": {
+              "bytes": 14391,
+              "path": "generated/m95_1137/outputs/full_RUN_EDGE_0.json",
+              "sha256": "a94c86f9acd3f34534aa79494a6685264b94d28a525a91cd91f096ab0718b085"
+            },
+            "seconds": 0.6185005420120433,
+            "status": "COMPLETE",
+            "tested": 27224
+          },
+          "case": 0,
+          "characters": 1027,
+          "seed": 1137040600,
+          "true_key_retained": true
+        },
+        {
+          "all_keys_reencrypt": true,
+          "artifact": {
+            "bytes": 20390,
+            "path": "generated/m95_1137/answers/full_RUN_EDGE_1.json",
+            "sha256": "f89253b7ad3eefda48e2055cd60c5f8dfb7a8fd3947dc755f2099cc3a683d2bc"
+          },
+          "call": {
+            "cap": 60,
+            "keys": 1,
+            "label": "full_RUN_EDGE_1",
+            "model": "RUN_EDGE",
+            "output": {
+              "bytes": 14356,
+              "path": "generated/m95_1137/outputs/full_RUN_EDGE_1.json",
+              "sha256": "be363efa6be5d1017722652cd9854f9966215b1c48ba0a65e9294c9514840676"
+            },
+            "seconds": 0.5815453749964945,
+            "status": "COMPLETE",
+            "tested": 27224
+          },
+          "case": 1,
+          "characters": 1027,
+          "seed": 1137040601,
+          "true_key_retained": true
+        }
+      ],
+      "model": "RUN_EDGE",
+      "reduced": [
+        {
+          "all_keys": 80,
+          "artifact": {
+            "bytes": 354,
+            "path": "generated/m95_1137/answers/control_RUN_EDGE_0.json",
+            "sha256": "ec114bd4ec8555c13e94d913793f5a297afd8aa02bfec0438775949fd07e40d0"
+          },
+          "call": {
+            "cap": 60,
+            "keys": 1,
+            "label": "control_RUN_EDGE_0",
+            "model": "RUN_EDGE",
+            "output": {
+              "bytes": 328,
+              "path": "generated/m95_1137/outputs/control_RUN_EDGE_0.json",
+              "sha256": "476e7cd6c2571788691f71aaf2f7787f69b36b2c7049f444106af9b2429fabff"
+            },
+            "seconds": 0.0012227919651195407,
+            "status": "COMPLETE",
+            "tested": 80
+          },
+          "case": 0,
+          "exact_sets_equal": true,
+          "legal_keys": 1,
+          "seed": 1137030600
+        },
+        {
+          "all_keys": 168,
+          "artifact": {
+            "bytes": 390,
+            "path": "generated/m95_1137/answers/control_RUN_EDGE_1.json",
+            "sha256": "c61a07e3b36d7b2e2e3bcd40919228666b00104ceba7eefa222aa29d64308e40"
+          },
+          "call": {
+            "cap": 60,
+            "keys": 1,
+            "label": "control_RUN_EDGE_1",
+            "model": "RUN_EDGE",
+            "output": {
+              "bytes": 355,
+              "path": "generated/m95_1137/outputs/control_RUN_EDGE_1.json",
+              "sha256": "5e41e205c8ca0b78211b314a2b2f81838f7fb5626410a3b13df86617b6a8d3e2"
+            },
+            "seconds": 0.0018136660219170153,
+            "status": "COMPLETE",
+            "tested": 168
+          },
+          "case": 1,
+          "exact_sets_equal": true,
+          "legal_keys": 1,
+          "seed": 1137030601
+        },
+        {
+          "all_keys": 80,
+          "artifact": {
+            "bytes": 354,
+            "path": "generated/m95_1137/answers/control_RUN_EDGE_2.json",
+            "sha256": "9e680c9396c5f05762f8f45f85acff0d1f0f67da80f4be2d3b1f18869d2ab1b5"
+          },
+          "call": {
+            "cap": 60,
+            "keys": 6,
+            "label": "control_RUN_EDGE_2",
+            "model": "RUN_EDGE",
+            "output": {
+              "bytes": 1533,
+              "path": "generated/m95_1137/outputs/control_RUN_EDGE_2.json",
+              "sha256": "2f21d14939771b162c83382c97e8af00a2513101b8166253cd0c8ff041f636bc"
+            },
+            "seconds": 0.0013864999637007713,
+            "status": "COMPLETE",
+            "tested": 80
+          },
+          "case": 2,
+          "exact_sets_equal": true,
+          "legal_keys": 6,
+          "seed": 1137030602
+        },
+        {
+          "all_keys": 168,
+          "artifact": {
+            "bytes": 390,
+            "path": "generated/m95_1137/answers/control_RUN_EDGE_3.json",
+            "sha256": "f58fca1d3180e947da855c86f52d7d5920a6faf9bcb3f8286e988d75c57839ad"
+          },
+          "call": {
+            "cap": 60,
+            "keys": 1,
+            "label": "control_RUN_EDGE_3",
+            "model": "RUN_EDGE",
+            "output": {
+              "bytes": 355,
+              "path": "generated/m95_1137/outputs/control_RUN_EDGE_3.json",
+              "sha256": "406b94696a89c6b05c09d3b5c2ff34a51976babbef07e8d52bb076cc8ac467cd"
+            },
+            "seconds": 0.0015947080100886524,
+            "status": "COMPLETE",
+            "tested": 168
+          },
+          "case": 3,
+          "exact_sets_equal": true,
+          "legal_keys": 1,
+          "seed": 1137030603
+        },
+        {
+          "all_keys": 80,
+          "artifact": {
+            "bytes": 354,
+            "path": "generated/m95_1137/answers/control_RUN_EDGE_4.json",
+            "sha256": "e33f08ccce001881f6407340f544351808ade99e014ba105dd5dd4d23dd965bc"
+          },
+          "call": {
+            "cap": 60,
+            "keys": 6,
+            "label": "control_RUN_EDGE_4",
+            "model": "RUN_EDGE",
+            "output": {
+              "bytes": 1533,
+              "path": "generated/m95_1137/outputs/control_RUN_EDGE_4.json",
+              "sha256": "301ca9d45ae696469eb576c9266f9506dd4c1812e53d79b4daad61ed7744cb48"
+            },
+            "seconds": 0.001338500005658716,
+            "status": "COMPLETE",
+            "tested": 80
+          },
+          "case": 4,
+          "exact_sets_equal": true,
+          "legal_keys": 6,
+          "seed": 1137030604
+        },
+        {
+          "all_keys": 168,
+          "artifact": {
+            "bytes": 390,
+            "path": "generated/m95_1137/answers/control_RUN_EDGE_5.json",
+            "sha256": "e043a4d8368932003bf5b88641a569c0be8ae645096176625933664ad412fa77"
+          },
+          "call": {
+            "cap": 60,
+            "keys": 2,
+            "label": "control_RUN_EDGE_5",
+            "model": "RUN_EDGE",
+            "output": {
+              "bytes": 622,
+              "path": "generated/m95_1137/outputs/control_RUN_EDGE_5.json",
+              "sha256": "cc67aafba19e9d0fd8ff3c6f32a0cb4f3d58171e799af0d689f4481ec178bdc9"
+            },
+            "seconds": 0.001520542020443827,
+            "status": "COMPLETE",
+            "tested": 168
+          },
+          "case": 5,
+          "exact_sets_equal": true,
+          "legal_keys": 2,
+          "seed": 1137030605
+        },
+        {
+          "all_keys": 80,
+          "artifact": {
+            "bytes": 354,
+            "path": "generated/m95_1137/answers/control_RUN_EDGE_6.json",
+            "sha256": "a6fef494ac33aabfd7a2d8b55a754d57eb196be1f7006b03ceb82b803058fad8"
+          },
+          "call": {
+            "cap": 60,
+            "keys": 1,
+            "label": "control_RUN_EDGE_6",
+            "model": "RUN_EDGE",
+            "output": {
+              "bytes": 328,
+              "path": "generated/m95_1137/outputs/control_RUN_EDGE_6.json",
+              "sha256": "5bff70fcd85fa103c1231e998505cde6142f9cc659b94b5ea842a6bc32ee4305"
+            },
+            "seconds": 0.001113375008571893,
+            "status": "COMPLETE",
+            "tested": 80
+          },
+          "case": 6,
+          "exact_sets_equal": true,
+          "legal_keys": 1,
+          "seed": 1137030606
+        },
+        {
+          "all_keys": 168,
+          "artifact": {
+            "bytes": 390,
+            "path": "generated/m95_1137/answers/control_RUN_EDGE_7.json",
+            "sha256": "96b2705f3241e953d54d952a0f49b7b510e9818d34ce1e7936eea297a07c7e00"
+          },
+          "call": {
+            "cap": 60,
+            "keys": 2,
+            "label": "control_RUN_EDGE_7",
+            "model": "RUN_EDGE",
+            "output": {
+              "bytes": 622,
+              "path": "generated/m95_1137/outputs/control_RUN_EDGE_7.json",
+              "sha256": "62c29d7bde2fa87f843e73c72e4e13ca9556763acb59c42dadd5b927db495940"
+            },
+            "seconds": 0.0020096669904887676,
+            "status": "COMPLETE",
+            "tested": 168
+          },
+          "case": 7,
+          "exact_sets_equal": true,
+          "legal_keys": 2,
+          "seed": 1137030607
+        }
+      ],
+      "status": "PASS"
+    }
+  ]
+}
