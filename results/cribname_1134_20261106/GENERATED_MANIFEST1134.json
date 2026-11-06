@@ -1,0 +1,90 @@
+{
+  "binary": {
+    "bytes": 59256,
+    "path": "generated/cn1134/batch",
+    "sha256": "03e415016a9e758112c3456e46f2e660ecc0ab5fb91ec808efd7a6951466778e"
+  },
+  "bytes": 79470763,
+  "dependencies": {
+    "clang": "Apple clang version 21.0.0 (clang-2100.3.34.2)",
+    "numpy": "2.5.4",
+    "python": "3.12.15 (main, Sep 30 2026, 22:04:19) [Clang 21.1.8 ]"
+  },
+  "files": 154,
+  "index": {
+    "bytes": 26500,
+    "path": "generated/cn1134/generated_manifest.json",
+    "sha256": "46886c786042ae92af0a15015f15ee151cdbc0bc60b77ccd58c2d1914830acb6"
+  },
+  "null_seeds": [
+    1134150000,
+    1134150001,
+    1134150002,
+    1134150003
+  ],
+  "qualification": "Provenance commands, not permission to overwrite historical runs or reuse Eye. Source catalogue/timings are observations. Regenerate under a new authorized namespace using the frozen reservation and source plan; files preserve all accepted source bytes, keys and seeds.",
+  "regeneration": [
+    "python -B scripts/cn1134_stage0.py",
+    "python -B scripts/cn1134_controls.py",
+    "python -B scripts/cn1134_sources.py",
+    "python -B scripts/cn1134_pilot.py freeze",
+    "python -B scripts/cn1134_pilot.py inputs",
+    "python -B scripts/cn1134_pilot.py calls",
+    "python -B scripts/cn1134_pilot.py select",
+    "python -B scripts/cn1134_pilot.py grade",
+    "python -B scripts/cn1134_close.py"
+  ],
+  "scripts": [
+    {
+      "bytes": 21932,
+      "path": "scripts/cn1134_close.py",
+      "sha256": "cad13435ef06ca986980b35eabf3f0a0efc6270dc77dc0dce585f7089f8954c9"
+    },
+    {
+      "bytes": 3945,
+      "path": "scripts/cn1134_common.py",
+      "sha256": "ac1c34cbbf8a00bda1c89ddb99cd5264dc50e12f819b8484b96b03c9c7c8de34"
+    },
+    {
+      "bytes": 5463,
+      "path": "scripts/cn1134_controls.py",
+      "sha256": "fc77e2f9d5d7609d011984721a145cfcb27d68650e99ae57354ba5fed7eb864e"
+    },
+    {
+      "bytes": 2717,
+      "path": "scripts/cn1134_language.py",
+      "sha256": "9699bbaa25557d0dbf54d7993644da0c71b97b13ee066b4117fa1fd489e9e882"
+    },
+    {
+      "bytes": 5945,
+      "path": "scripts/cn1134_native.cpp",
+      "sha256": "90ea3d9802a58b51fa08769b6994dafc5142690010ff7c4105b3a3464429513f"
+    },
+    {
+      "bytes": 10614,
+      "path": "scripts/cn1134_pilot.py",
+      "sha256": "2e40a499129dc44d817fe1e00b8893f5323766887dd60665543d54d8c6854b7b"
+    },
+    {
+      "bytes": 2647,
+      "path": "scripts/cn1134_runner.py",
+      "sha256": "72dcce110cfc3e254bfb3ddf531fb7167b030a039721cb89d80992a48dd32b47"
+    },
+    {
+      "bytes": 6265,
+      "path": "scripts/cn1134_sources.py",
+      "sha256": "d4e425bc8be5605527e8864b93402df4780a54e13ff221679c23a5e8ae4fe881"
+    },
+    {
+      "bytes": 10830,
+      "path": "scripts/cn1134_stage0.py",
+      "sha256": "dfa38f902ec3097bde864e52a4c25e4e81fa6b3d00e098fcf8198689bd5547de"
+    }
+  ],
+  "source_seeds": [
+    1134100000,
+    1134100001,
+    1134100002,
+    1134100003
+  ]
+}

@@ -1,6 +1,6 @@
 ## November 6, 2026 — CRIBNAME step 1134
 
-We are testing whether supplied opening guesses make the Marathon deck puzzles solvable. The search will keep every legal naming and check its answer by replaying the puzzle. New artificial messages and comparison packets will measure both long and short openings. A fresh recovery gate must pass before the real Eye packet is opened. The opening guesses are the unchanged union of two earlier frozen menus.
+We built a complete puzzle search that uses supplied opening letters to fix glyph names. It passed comparisons against every naming on ninety-six small puzzles and retained four known full-size solutions. The fresh trial tested both requested opening lengths while keeping all unfinished searches marked unknown. Neither opening length met the required power rule, so the fresh recovery gate and real Eye run were stopped before any Eye access. No readable Eye text appeared, and the frozen menus do not exclude any puzzle family.
 
 ## November 6, 2026 — CRIBFORM step 1132
 
@@ -25379,3 +25379,13 @@ The new admission tools eliminated 17 Marathon 94 designs before Eye access and 
 Register CORESCREEN1133 and MASKSAT1133 as reusable admission tools. Dynamic envelope OPEN is not whole-packet feasibility; raw CP-SAT UNSAT needs an independently checked certificate before exclusion credit. Read the ordering/discovery corrections before citing validation order. Full report: notes/EDGEMASK_20261106.md; compact receipts: results/edgemask_1133_20261106/; bulk: generated/em1133/.
 
 NEXT: Extend CORESCREEN to committed ordered physical-cell/prefix cores so the nine-cell EDGE contradiction is caught before Eye access.
+
+<!-- BEGIN_STEP1134 -->
+|Tier|ID|Hypothesis / expected observation / test|Result and numerical scope|
+|---|---|---|---|
+|1|1134-CONTROL|Supplied opening ranks soundly pin the122Marathon90naming trees; compare every small naming and replay known keys.|PASS192keysets/96packets/8families,192shuffled repeats,4full keys,4provedwrongcribs,8historical-node mutants,6cap checks. [Report](CRIBNAME_20261106.md).|
+|1|1134-POWER151|A151character supplied opening permits exact hidden-member naming-set completion, with wrong-crib and strict-null controls.|NOT_POWERED;truefound0/4,complete0/4;wrongEMPTY512/512;nullEMPTY128/128;caps4;time-limit0. CapsUNKNOWN.|
+|1|1134-POWER52|A52character supplied opening permits exact hidden-member naming-set completion, with wrong-crib and strict-null controls.|NOT_POWERED;truefound0/4,complete0/4;wrongEMPTY0/512;nullEMPTY0/128;caps14;time-limit641. CapsUNKNOWN.|
+|1|1134-EYE|Frozen1089plus1132guesses could yield readable keys after power, price and fresh gate.|NOT_RUN_UNPOWERED;0real/decoy/nullcalls,0witnesses/keys/caps,0Eye reads or hashes. No member/entry exclusion or recovery credit.|
+|1|1134-VERIFY|Independent literal replay and seed/seal recount preserve reported puzzle results.|PASS3835keyreferences/30202characters,4source-keycases,4strictnulls;unchanged9360entry unions;manifest and staged checks.|
+<!-- END_STEP1134 -->
