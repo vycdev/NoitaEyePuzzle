@@ -1,0 +1,37 @@
+{
+  "Eye_reads": 0,
+  "before_restarted_production": true,
+  "code": [
+    {
+      "bytes": 2777,
+      "path": "scripts/cy1135_metrics.cpp",
+      "sha256": "881cbe6c7207f0a54e3dd6896a8f3eed5e70584dbdee2eee87f8d4a2826d290d"
+    },
+    {
+      "bytes": 2718,
+      "path": "scripts/cy1135_measure.py",
+      "sha256": "9344d10d36b4e5fe794c0d620c6ec3b5b6f77854dc03e70c1b867446460f67bb"
+    },
+    {
+      "bytes": 2735,
+      "path": "scripts/cy1135_fast.py",
+      "sha256": "2da500ed5169cf105bdd921d58e9b2a8d1fee7779bdd4d469baa3fb69d4ef899"
+    },
+    {
+      "bytes": 2708,
+      "path": "scripts/rt1065_native.cpp",
+      "sha256": "29e8274e024695fb864fe263bcb939b6fc5ea1a7d2c768db2b397c97a25b7681"
+    }
+  ],
+  "controls": {
+    "bytes": 4438,
+    "path": "results/coresynth_1135_20261106/NATIVE_METRICS_CONTROLS1135.json",
+    "sha256": "307d842b506db3d356574f96001bc83924d58dc5e0caa9b6df89ebee7218786b"
+  },
+  "original_freeze": {
+    "bytes": 1823,
+    "path": "results/coresynth_1135_20261106/ADMISSION_FREEZE1135.json",
+    "sha256": "5c11157781936dba6b807db2135a0175e508fed7aba548d0188680aa44b9263b"
+  },
+  "reason": "Geometry memoization preserved semantics but not the required throughput on the observed variety. Native exact port replaces Python loops before production restart; both partial outputs remain preserved with zero whole-grammar exclusion claim."
+}

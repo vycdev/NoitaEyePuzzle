@@ -21,3 +21,14 @@ def _geometry_closure(key):
  return _uncached_closure([dict(zip(['i','j','s','t','u','v','d'],row)) for row in key])
 def closure(hits):
  return _geometry_closure(tuple(tuple(h[k] for k in ['i','j','s','t','u','v','d']) for h in hits))
+
+_METRICS=None
+_python_measures=measures
+def build_fast_metrics():
+ global _METRICS
+ subprocess.run(['clang++','-O3','-std=c++17','-dynamiclib',str(ROOT/'scripts/cy1135_metrics.cpp'),'-o',str(G/'metrics.dylib')],check=True)
+ _METRICS=ctypes.CDLL(str(G/'metrics.dylib'));_METRICS.cy_metrics.argtypes=[ctypes.c_void_p]*3+[ctypes.c_int,ctypes.c_void_p]
+def measures(ct,copies=None):
+ if _METRICS is None:return _python_measures(ct,copies)
+ cp_=COPIES if copies is None else copies;out=(ctypes.c_int*(8+len(cp_)))();rc=_METRICS.cy_metrics(arr(sum(ct,[])),arr(list(map(len,ct))),arr(sum(map(list,cp_),[])),len(cp_),out);assert rc==0
+ keys=['detected','non_identity','merged','closures','raw_closures','noncommuting','defined_comparisons','copies_found'];ms=structural(ct)|dict(zip(keys,map(int,out[:8])));ms['per_copy_found']=list(map(bool,out[8:]));return ms,None
