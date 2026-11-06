@@ -16,7 +16,7 @@ FAMILIES=['CUBIC','QUINTIC','SEPTIC','RECIPROCAL','POWER_LADDER','RECIPROCAL_SHI
 SECOND=['CUBIC_JUMP','POWER_LADDER_JUMP','BITREVERSE_JUMP','QUADRATIC_SORT_JUMP','CUBIC_SORT_JUMP','GRAY_JUMP']
 PERSONAS=['lichenometry chronologist','holographic interferometer calibrator','tessellated pavement setter','bobbin-lace pricking archivist']
 @lru_cache(None)
-def steps(model,n=83,A=27):
+def inherited_steps(model,n=83,A=27):
  if not model.endswith('_JUMP') or n!=83: return tuple(range(1,A+1))
  # New cubic ranking; the irregular-step principle is credited to1085.
  candidates=range(2,n)
@@ -45,7 +45,7 @@ def walkperm(n,kind):
   p.append(y)
  assert sorted(p)==list(range(n));return p
 @lru_cache(None)
-def chart(model,b,n=83):
+def inherited_chart(model,b,n=83):
  if b==0:return tuple(range(n))
  kind=model.removesuffix('_JUMP')
  if kind in ['CUBIC','QUINTIC','SEPTIC','RECIPROCAL','POWER_LADDER','RECIPROCAL_SHIFT']:
@@ -86,3 +86,34 @@ def decode(model,q,ct,naming,n=83,A=27,switch=49):
 def structural(ct):
  freq=collections.Counter(sum(ct,[]));total=sum(map(len,ct))
  return dict(lengths=list(map(len,ct))==L,forks=sum(lcp(ct[i],ct[j])==k for i,j,k in TREE),mask49=[a==b for a,b in zip(ct[0][:49],ct[1][:49])]==MASK,doubles=sum(a==b for row in ct for a,b in zip(row,row[1:])),labels=len(freq),pearson=sum((freq[i]-total/83)**2/(total/83) for i in range(83)))
+
+# Step1120 codebooks are fixed before synthetic draws and core calls.
+NEW_MODELS=['ODD_RANK','SQUARE_RANK','TRIANGLE_RANK','GOLDEN_RANK','BITRANK_H0','BITRANK_H1']
+@lru_cache(None)
+def steps(model,n=83,A=27):
+ if model not in NEW_MODELS:return inherited_steps(model,n,A)
+ if n!=83:return tuple(range(1,A+1))
+ if model=='ODD_RANK':values=list(range(1,2*A,2))
+ elif model=='SQUARE_RANK':values=[(a*a)%n for a in range(1,n)]
+ elif model=='TRIANGLE_RANK':values=[(a*(a+1)//2)%n for a in range(1,n)]
+ elif model=='GOLDEN_RANK':values=[1]+sorted(range(2,n),key=lambda d:((51*d)%n,d))
+ else:values=[1]+sorted(range(2,n),key=lambda d:(d^(d>>1),d))
+ out=[]
+ for v in values:
+  if v and v not in out:out.append(v)
+  if len(out)==A:break
+ assert len(out)==A and len(set(out))==A and 0 not in out
+ return tuple(out)
+@lru_cache(None)
+def chart(model,b,n=83):
+ if model not in NEW_MODELS:return inherited_chart(model,b,n)
+ if b==0:return tuple(range(n))
+ A=27 if n==83 else 2;D=list(steps(model,n,A));tail=[x for x in range(1,n) if x not in D]
+ # The codebook itself supplies the complete permutation: read its A action
+ # sites, then all other nonzero sites in ascending order. Zero stays fixed.
+ base=[0]+D+tail
+ if model=='BITRANK_H1':base=[base.index(x) for x in range(n)]
+ assert sorted(base)==list(range(n))
+ out=list(range(n))
+ for _ in range(b):out=[base[x] for x in out]
+ return tuple(out)

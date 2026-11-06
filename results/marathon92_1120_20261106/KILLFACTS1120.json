@@ -1,0 +1,379 @@
+{
+  "Eye_packet_reads": 0,
+  "candidate": "ODD_RANK",
+  "candidate_avoids_every_1117_core": false,
+  "conclusion": "No universal public-chart cumulative-ring exclusion follows. The exact parameter-dependent core criterion is stronger than bounded-step or opposed-edge tests. ODD_RANK is the predeclared test witness; SAT of each known core is not SAT of their conjunction or the whole packet.",
+  "conditions": [
+    {
+      "id": "TRIANGLE",
+      "necessary": "For each directed three-edge cycle contained in one identity chart, 0 must belong to D+D+D modulo83. A positive interval1..m with3m<83 cannot work.",
+      "scope": "Independent of public body charts used elsewhere; injective sites are automatic for a nonzero-step3cycle."
+    },
+    {
+      "id": "OPPOSED",
+      "necessary": "For an identity edge u->v and a chart-b reversed edge v->u, some distinct x,y must satisfy y-x in D and phi_b^-1(x)-phi_b^-1(y) in D.",
+      "scope": "Exact existential condition for this two-fact core only."
+    },
+    {
+      "id": "JOINT",
+      "necessary": "Every edge/chart support in each certified core must have one common injective coordinate assignment. Pairwise support alone is insufficient.",
+      "scope": "Finite constraint criterion over codebook and charts; a different chart cannot be rejected by a core without evaluating its actual predicates."
+    },
+    {
+      "id": "UNARY",
+      "necessary": "All repeated-glyph marginal reachability intersections and their Hall subsets must admit one shared injective naming; F requires nonempty neighboring-clock output-range intersection.",
+      "scope": "Necessary relaxation; cumulative reachability quickly fills the ring."
+    },
+    {
+      "id": "RESET",
+      "necessary": "None of the1117cores uses a common reset fact; freeing reset alone cannot repair them.",
+      "scope": "Certified core inventory only."
+    }
+  ],
+  "owner_gate_credit": 0,
+  "reduced": {
+    "all_exact": true,
+    "artifact": {
+      "bytes": 23162,
+      "path": "generated/m92_1120/reduced_killfacts.json",
+      "sha256": "318690243af9f03678fa6a1b9a9bb9a6680b29de3e90778cbfd0711345567d8f"
+    },
+    "bijection_instances": 1,
+    "opposed_instances": 720,
+    "triangle_instances": 230
+  },
+  "rows": [
+    {
+      "core_model": "CUBIC",
+      "receipt": {
+        "bytes": 8148,
+        "path": "results/m91whole_1117_20261106/CORE_CUBIC_1117.json",
+        "sha256": "3e3a5b610a07099d0badda1d12a143cbf6ca7343d583033d0944073b1c814c3e"
+      },
+      "result": {
+        "assignment": [
+          [
+            67,
+            0
+          ],
+          [
+            75,
+            30
+          ],
+          [
+            79,
+            1
+          ]
+        ],
+        "nodes": 4,
+        "seconds": 0.45089804101735353,
+        "status": "SAT"
+      }
+    },
+    {
+      "core_model": "SEPTIC",
+      "receipt": {
+        "bytes": 8149,
+        "path": "results/m91whole_1117_20261106/CORE_SEPTIC_1117.json",
+        "sha256": "416437e3862bed3bd84831a0cfeb7ed746b00267dc920a6a510c84fcc904e5c5"
+      },
+      "result": {
+        "assignment": [
+          [
+            67,
+            0
+          ],
+          [
+            75,
+            30
+          ],
+          [
+            79,
+            1
+          ]
+        ],
+        "nodes": 4,
+        "seconds": 0.014138291997369379,
+        "status": "SAT"
+      }
+    },
+    {
+      "core_model": "RECIPROCAL",
+      "receipt": {
+        "bytes": 8150,
+        "path": "results/m91whole_1117_20261106/CORE_RECIPROCAL_1117.json",
+        "sha256": "ee3b1476877173c095a3a12a6fe18184dd63e246b5a1af915c2efd84b3e06791"
+      },
+      "result": {
+        "assignment": [
+          [
+            67,
+            0
+          ],
+          [
+            75,
+            30
+          ],
+          [
+            79,
+            1
+          ]
+        ],
+        "nodes": 4,
+        "seconds": 0.013692332955542952,
+        "status": "SAT"
+      }
+    },
+    {
+      "core_model": "POWER_LADDER",
+      "receipt": {
+        "bytes": 8148,
+        "path": "results/m91whole_1117_20261106/CORE_POWER_LADDER_1117.json",
+        "sha256": "3a8fcbaef54ca6e351d6b0a77fe77ed9915fa24a7fdb841101a8b997fa617848"
+      },
+      "result": {
+        "assignment": [
+          [
+            67,
+            0
+          ],
+          [
+            75,
+            30
+          ],
+          [
+            79,
+            1
+          ]
+        ],
+        "nodes": 4,
+        "seconds": 0.013364667014684528,
+        "status": "SAT"
+      }
+    },
+    {
+      "core_model": "RECIPROCAL_SHIFT",
+      "receipt": {
+        "bytes": 8148,
+        "path": "results/m91whole_1117_20261106/CORE_RECIPROCAL_SHIFT_1117.json",
+        "sha256": "84eccfc829c07b94f8dac6924644a23f686f5b717fefbde6af3a6fd252515eb2"
+      },
+      "result": {
+        "assignment": [
+          [
+            67,
+            0
+          ],
+          [
+            75,
+            30
+          ],
+          [
+            79,
+            1
+          ]
+        ],
+        "nodes": 4,
+        "seconds": 0.01381320902146399,
+        "status": "SAT"
+      }
+    },
+    {
+      "core_model": "BITREVERSE",
+      "receipt": {
+        "bytes": 5108,
+        "path": "results/m91whole_1117_20261106/CORE_BITREVERSE_1117.json",
+        "sha256": "1d25bfbbdcffd2c9908a380af87be8ee9560b50dfef156918b001ca1dfe89a07"
+      },
+      "result": {
+        "assignment": [
+          [
+            66,
+            0
+          ],
+          [
+            80,
+            15
+          ]
+        ],
+        "nodes": 3,
+        "seconds": 0.012735333002638072,
+        "status": "SAT"
+      }
+    },
+    {
+      "core_model": "TERNARY_REVERSE",
+      "receipt": {
+        "bytes": 5109,
+        "path": "results/m91whole_1117_20261106/CORE_TERNARY_REVERSE_1117.json",
+        "sha256": "a8cc5171b0679a85a4e57ff503b50d7d76e5b81ff0ac15f0d130c055422b94af"
+      },
+      "result": {
+        "assignment": [
+          [
+            66,
+            0
+          ],
+          [
+            80,
+            15
+          ]
+        ],
+        "nodes": 3,
+        "seconds": 0.012864415999501944,
+        "status": "SAT"
+      }
+    },
+    {
+      "core_model": "FARO",
+      "receipt": {
+        "bytes": 7995,
+        "path": "results/m91whole_1117_20261106/CORE_FARO_1117.json",
+        "sha256": "aec7c874bced9a59efc38a7e39db5b222e732a224d4507131403861d6e151a3e"
+      },
+      "result": {
+        "assignment": [
+          [
+            67,
+            0
+          ],
+          [
+            75,
+            30
+          ],
+          [
+            79,
+            1
+          ]
+        ],
+        "nodes": 4,
+        "seconds": 0.013891750015318394,
+        "status": "SAT"
+      }
+    },
+    {
+      "core_model": "QUADRATIC_SORT",
+      "receipt": {
+        "bytes": 8147,
+        "path": "results/m91whole_1117_20261106/CORE_QUADRATIC_SORT_1117.json",
+        "sha256": "449090efe25401c3b150688030122a3943fa8ff3a36f9bb4cfa0cfa3ca8c6981"
+      },
+      "result": {
+        "assignment": [
+          [
+            67,
+            0
+          ],
+          [
+            75,
+            30
+          ],
+          [
+            79,
+            1
+          ]
+        ],
+        "nodes": 4,
+        "seconds": 0.013711959007196128,
+        "status": "SAT"
+      }
+    },
+    {
+      "core_model": "GRAY",
+      "receipt": {
+        "bytes": 8283,
+        "path": "results/m91whole_1117_20261106/CORE_GRAY_1117.json",
+        "sha256": "551e6d716e426bf58eb6eb61c343d4e2ac27744f2decbc781b26c27a08d53aed"
+      },
+      "result": {
+        "assignment": [
+          [
+            67,
+            0
+          ],
+          [
+            75,
+            30
+          ],
+          [
+            79,
+            1
+          ]
+        ],
+        "nodes": 4,
+        "seconds": 0.013531041971873492,
+        "status": "SAT"
+      }
+    },
+    {
+      "core_model": "CUBIC_JUMP",
+      "receipt": {
+        "bytes": 288179,
+        "path": "results/m91whole_1117_20261106/CORE_FINAL_CUBIC_JUMP_1117.json",
+        "sha256": "f9bea5b2ade13b6b0df07ab462d3d74245cedecb80a5986b2f39322baf1a0d6f"
+      },
+      "result": {
+        "assignment": [],
+        "nodes": 78,
+        "seconds": 0.12512716598575935,
+        "status": "UNSAT"
+      }
+    },
+    {
+      "core_model": "POWER_LADDER_JUMP",
+      "receipt": {
+        "bytes": 303825,
+        "path": "results/m91whole_1117_20261106/CORE_FINAL_POWER_LADDER_JUMP_1117.json",
+        "sha256": "f28470ef698bd5f3080f2d404df52a2d8dd304293baf519690fe6e111eac42f6"
+      },
+      "result": {
+        "assignment": [],
+        "nodes": 376,
+        "seconds": 0.14345699996920303,
+        "status": "UNSAT"
+      }
+    },
+    {
+      "core_model": "BITREVERSE_JUMP",
+      "receipt": {
+        "bytes": 417947,
+        "path": "results/m91whole_1117_20261106/CORE_FINAL_BITREVERSE_JUMP_1117.json",
+        "sha256": "ccf2b968f16d35fa5caaf46ac63b69f8d9dfb5305f7f9c94b7dd86a578c6e7db"
+      },
+      "result": {
+        "assignment": [],
+        "nodes": 1616,
+        "seconds": 0.39490037504583597,
+        "status": "UNSAT"
+      }
+    },
+    {
+      "core_model": "QUADRATIC_SORT_JUMP",
+      "receipt": {
+        "bytes": 318011,
+        "path": "results/m91whole_1117_20261106/CORE_FINAL_QUADRATIC_SORT_JUMP_1117.json",
+        "sha256": "e33d5f2ac13f09b736729abff0fa40baf75a79254c4e46cfc01fda2a4679a55a"
+      },
+      "result": {
+        "assignment": [],
+        "nodes": 78,
+        "seconds": 0.1367745419847779,
+        "status": "UNSAT"
+      }
+    },
+    {
+      "core_model": "CUBIC_SORT_JUMP",
+      "receipt": {
+        "bytes": 349332,
+        "path": "results/m91whole_1117_20261106/CORE_FINAL_CUBIC_SORT_JUMP_1117.json",
+        "sha256": "fd4630740d4d44adcbd7b265166f7729978db7a1f98513ed2d1782c8954356f0"
+      },
+      "result": {
+        "assignment": [],
+        "nodes": 151,
+        "seconds": 0.1487577500520274,
+        "status": "UNSAT"
+      }
+    }
+  ]
+}
