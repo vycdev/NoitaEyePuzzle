@@ -1,0 +1,169 @@
+{
+  "Eye_imports": 1,
+  "readable_outputs": 0,
+  "rows": [
+    {
+      "Eye_death_inside_conditioned_empirical_band": true,
+      "horizon": 1027,
+      "id": "AFFINE17",
+      "nulls": [
+        {
+          "complete": true,
+          "empty_phase": 1,
+          "first_death": 134,
+          "seconds": 0.01739550003549084,
+          "status": "UNSAT"
+        },
+        {
+          "complete": true,
+          "empty_phase": 8,
+          "first_death": 124,
+          "seconds": 0.01829370897030458,
+          "status": "UNSAT"
+        },
+        {
+          "complete": true,
+          "empty_phase": 1,
+          "first_death": 134,
+          "seconds": 0.018421041022520512,
+          "status": "UNSAT"
+        },
+        {
+          "complete": false,
+          "status": "CAPPED"
+        }
+      ],
+      "parent": {
+        "complete": true,
+        "empty_phase": 1,
+        "first_death": 134,
+        "seconds": 0.017431124986615032,
+        "status": "UNSAT"
+      },
+      "random": {
+        "iid": {
+          "SAT_truth_bounds": [
+            0.0,
+            0.0
+          ],
+          "band95": [
+            94,
+            111
+          ],
+          "counts": {
+            "CAPPED": 0,
+            "SAT": 0,
+            "UNSAT": 64
+          },
+          "maximum": 119,
+          "minimum": 91,
+          "settled_deaths": 64,
+          "total": 64
+        },
+        "opening_conditioned": {
+          "SAT_truth_bounds": [
+            0.0,
+            0.0
+          ],
+          "band95": [
+            123,
+            162
+          ],
+          "counts": {
+            "CAPPED": 0,
+            "SAT": 0,
+            "UNSAT": 64
+          },
+          "maximum": 168,
+          "minimum": 96,
+          "settled_deaths": 64,
+          "total": 64
+        }
+      },
+      "route": "GATED_FULL_DECODE"
+    },
+    {
+      "Eye_death_inside_conditioned_empirical_band": true,
+      "horizon": 1027,
+      "id": "PROJECTIVE13",
+      "nulls": [
+        {
+          "complete": true,
+          "empty_phase": 8,
+          "first_death": 164,
+          "seconds": 7.756751542037819,
+          "status": "UNSAT"
+        },
+        {
+          "complete": true,
+          "empty_phase": 7,
+          "first_death": 163,
+          "seconds": 7.492431458027568,
+          "status": "UNSAT"
+        },
+        {
+          "complete": true,
+          "empty_phase": 8,
+          "first_death": 164,
+          "seconds": 7.638996292022057,
+          "status": "UNSAT"
+        },
+        {
+          "complete": true,
+          "empty_phase": 6,
+          "first_death": 149,
+          "seconds": 7.660328249970917,
+          "status": "UNSAT"
+        }
+      ],
+      "parent": {
+        "complete": true,
+        "empty_phase": 8,
+        "first_death": 164,
+        "seconds": 7.693777250009589,
+        "status": "UNSAT"
+      },
+      "random": {
+        "iid": {
+          "SAT_truth_bounds": [
+            0.0,
+            0.0
+          ],
+          "band95": [
+            112,
+            129
+          ],
+          "counts": {
+            "CAPPED": 0,
+            "SAT": 0,
+            "UNSAT": 64
+          },
+          "maximum": 133,
+          "minimum": 108,
+          "settled_deaths": 64,
+          "total": 64
+        },
+        "opening_conditioned": {
+          "SAT_truth_bounds": [
+            0.0,
+            0.0
+          ],
+          "band95": [
+            151,
+            170
+          ],
+          "counts": {
+            "CAPPED": 0,
+            "SAT": 0,
+            "UNSAT": 64
+          },
+          "maximum": 175,
+          "minimum": 125,
+          "settled_deaths": 64,
+          "total": 64
+        }
+      },
+      "route": "GATED_FULL_DECODE"
+    }
+  ]
+}
