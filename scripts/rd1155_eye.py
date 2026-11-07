@@ -56,6 +56,21 @@ def relaxation_control(case):
  write(G/f'outputs/relax_control_{case}.json',dict(status='PASS',case=case,lengths=ls,selected_cells=sorted(observed),equalities=eq,ciphertexts=3**H,rows=rows))
 def precheck():
  before('stage3_legality_precheck')
+ # Check fetched-byte freshness against metadata only; no scientific output
+ # or ignored inventory from another lane is opened.
+ metadata=[ROOT/p['path'] for p in read(R/'RESERVATIONS1155.json')['reservation_metadata']]
+ prior=set()
+ def collect(x):
+  if isinstance(x,dict):
+   for k,v in x.items():
+    if isinstance(v,str) and 'sha256' in k and re.fullmatch('[0-9a-f]{64}',v):prior.add(v)
+    else:collect(v)
+  elif isinstance(x,list):
+   for v in x:collect(v)
+ for p in metadata:collect(read(p))
+ books=read(R/'SOURCES1155.json')['books'];hashes=[b[k]['sha256'] for b in books for k in ['raw','normalized']]
+ assert len(set(hashes))==12 and not(set(hashes)&prior)
+ write(R/'FRESH_HASH_AUDIT1155.json',dict(status='PASS',prior_metadata_hashes=len(prior),fresh_raw_normalized_hashes=hashes,disjoint=True,qualification='Post-fetch metadata audit before Eye freeze; book IDs were prospectively disjoint/reserved before generation. No other-lane ignored inventories are opened.'))
  cs=[]
  for case in range(6):
   c=bounded('rd1155_eye.py',['relaxation_control',str(case)]);assert c['status']=='DONE',c;cs.append(pin(G/f'outputs/relax_control_{case}.json'))
