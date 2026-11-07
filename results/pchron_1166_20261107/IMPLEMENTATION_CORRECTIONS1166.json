@@ -1,4 +1,23 @@
 {
+  "closeout_replay_representation": {
+    "diagnosis": {
+      "bytes": 179,
+      "path": "results/pchron_1166_20261107/REPLAY_REPRESENTATION1166.json",
+      "sha256": "13ccd28efbd950f99853cb23b87136c5531a4526e3281212e8eef1418dcd1eec"
+    },
+    "explanation": "The generator returns tuple-valued run coordinates; JSON reloads them as lists. Seeded ciphertext was identical. The companion replay helper compares the certificate in its serialized JSON representation; all8host-case records pass. No null-generation algorithm, seed, ciphertext, solver or Eye setting was changed.",
+    "failed_log": {
+      "bytes": 1135,
+      "path": "generated/pc1166/outputs/replay_initial_tuple_list_mismatch.log",
+      "sha256": "01599fca9ca50156bffb10cea5b6ebdb10b277e87217b3395f08fa70f3b31d4e"
+    },
+    "status": "COMPARISON_FIXED_WITHOUT_FROZEN_SOURCE_CHANGE",
+    "successful_replay": {
+      "bytes": 602,
+      "path": "results/pchron_1166_20261107/REPLAY_CANONICAL_CALL1166.json",
+      "sha256": "5197ce6d815171c679cd347e506b44b702770e3f1c66d43aa184e6276afce42c"
+    }
+  },
   "development_failed_controls": 2,
   "exploratory_compile_wrapper_exception": {
     "command": "clang++ -std=c++17 -O2 scripts/pc1166_matching_control.cpp -o generated/pc1166/matching_control",

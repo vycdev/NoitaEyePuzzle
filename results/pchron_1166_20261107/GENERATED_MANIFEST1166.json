@@ -1,5 +1,23 @@
 {
   "Eye_hashes_reused_from_frozen_stage": true,
+  "canonical_replay": {
+    "cap_seconds": 120,
+    "command": [
+      "/Users/vycdev/eyeloop/venv/bin/python",
+      "-B",
+      "scripts/pc1166_closeout_replay.py"
+    ],
+    "correction": {
+      "bytes": 179,
+      "path": "results/pchron_1166_20261107/REPLAY_REPRESENTATION1166.json",
+      "sha256": "13ccd28efbd950f99853cb23b87136c5531a4526e3281212e8eef1418dcd1eec"
+    },
+    "source": {
+      "bytes": 1552,
+      "path": "scripts/pc1166_closeout_replay.py",
+      "sha256": "2d4738f444167791a7f0145df23d4e6a36a4e6a95930a0574d0e940bcaff3c2d"
+    }
+  },
   "dependencies": {
     "compiler": "Apple clang version 21.0.0 (clang-2100.3.34.2)",
     "numpy": "2.5.4",
@@ -14,9 +32,9 @@
       "sha256": "cdbcae15105d6b781e620813c79c7e868740d4e9cc53ce6f5fcbbc12387adf4b"
     },
     {
-      "bytes": 1824,
+      "bytes": 1830,
       "path": "generated/pc1166/EXECUTION_STATE1166.json",
-      "sha256": "0d73a7b10e77a52d1d4f7a7cdfbda73b92538a3894b45eaf7ded129ad2420214"
+      "sha256": "6a3a640feadd1afffeab733db899e665cbcf7a3ef127e3217c1a198008f055d3"
     },
     {
       "bytes": 18835,
@@ -4990,7 +5008,7 @@
     "python -B scripts/pc1166_admin.py compile; python -B scripts/pc1166_admin.py controls",
     "python -B scripts/pc1166_campaign.py generate pilot / run pilot / grade pilot, preserving the committed input/output seals and budget settings.",
     "Gate and Eye require original prospective freeze boundaries; no second original Eye import is authorized by regeneration.",
-    "python -B scripts/pc1166_finish.py replay (synthetic only, timed foreground child), then close."
+    "Use timed pc1166_common.child([python,-B,scripts/pc1166_closeout_replay.py],120,generated/pc1166/outputs/replay_canonical.log), then pc1166_finish.close(); retain the JSON representation correction recorded in REPLAY_REPRESENTATION1166. Original frozen pc1166_finish.py is preserved unchanged."
   ],
   "seeds": {
     "Eye_parent_null_seeds": [
@@ -5156,5 +5174,5 @@
       64712
     ]
   },
-  "total_bytes": 18828247
+  "total_bytes": 18828253
 }
