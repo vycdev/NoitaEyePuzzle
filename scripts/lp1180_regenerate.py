@@ -74,8 +74,9 @@ def synthetic():
     for isnull in (False,True):emit((f'ladder_{rung}_{i}' if stage=='LADDER' else f'gate_{i}')+('_null' if isnull else ''),cfg,read(ROOT/p['null']['path'])['ciphertext'] if isnull else a['ciphertext'],crib_for(rung,a))
  ext=R/'EXTENDED1180.json'
  if ext.exists():
+  index=collections.Counter()
   for row in read(ext)['rows']:
-   tag=Path(row['result']['output']['path']).stem;cfg=read(R/f"{row['family']}_MODEL1180.json");emit(tag,cfg,random_packet(row['seed'],row['kind']=='opening_conditioned'),first_death=True)
+   j=index[row['family']];index[row['family']]+=1;tag=f"extra_{row['family']}_{j:03d}_{row['kind']}";cfg=read(R/f"{row['family']}_MODEL1180.json");emit(tag,cfg,random_packet(row['seed'],row['kind']=='opening_conditioned'),first_death=True)
  print('Frozen public books, source answers, probes, pilots, ladder/gate and extension synthetic inputs regenerated/verified. No Eye input or call.')
 if __name__=='__main__':
  assert len(sys.argv)==2 and sys.argv[1] in ('books','synthetic')
