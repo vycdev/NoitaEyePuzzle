@@ -4,7 +4,11 @@ from concurrent.futures import ThreadPoolExecutor
 
 def main():
  clock('stage0_start')
- source=ROOT/'generated/m102_1181/pinned/finite_tables.json';expected=read(ROOT/'results/marathon102_1181_20261107/TRANSITION_TABLES1181.json')['pin'];assert pin(source)==expected
+ source=ROOT/'generated/m102_1181/pinned/finite_tables.json';expected=read(ROOT/'results/marathon102_1181_20261107/TRANSITION_TABLES1181.json')['pin']
+ if not source.exists():
+  from fs1182_regenerate import regenerate
+  source=regenerate()
+ actual=pin(source);assert (actual['sha256'],actual['bytes'])==(expected['sha256'],expected['bytes'])
  (G/'pinned/finite_tables.json').write_bytes(source.read_bytes())
  pins=['results/marathon102_1181_20261107/'+p+'.json' for p in ('PROPOSALS_FINAL1181','DECODER_FREEZE1181','CONTROLS1181','TRANSITION_TABLES1181')]+['scripts/m102_1181_models.py','scripts/m102_1181_decode.py','scripts/np1174_native.cpp','scripts/m101_1175_decoder.py','scripts/m102_1181_limit.py','scripts/sd1151_common.py']
  write(R/'PINS1182.json',dict(start=START.isoformat(),deadline=DEADLINE.isoformat(),files=[pin(p) for p in pins],tables=pin(G/'pinned/finite_tables.json'),packet_sha256_metadata_only=PACKET_SHA,Eye_imports=0,owned=['scripts/fs1182_*','generated/fs1182/','results/flexsolve_1182_20261107/','notes/FLEXSOLVE_20261107.md','notes/pending/step1182_IDEAS_ROWS.md']))

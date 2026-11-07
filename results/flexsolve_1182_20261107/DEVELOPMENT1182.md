@@ -1,0 +1,13 @@
+# Development scope and disclosures
+
+Before resource preflight or scientific solver calls, one AST import failed because its default geometry constants had not yet been installed in the owned namespace. An attempted patch also used an unavailable `python` alias. Both were corrected using the explicit venv Python; neither opened puzzle input or produced a scientific verdict.
+
+The initial native-only pilot completed six 255-cell capped calls, then explicitly withdrew future calls. The hand-CNF companion passed its independent reduced controls, but hard pilot calls capped; its future pilot calls were also explicitly withdrawn. Those caps and skips remain in the original receipts. The complete final speed pilot uses the native Hall/MRV engine with the CP-SAT automaton companion. No correctness verdict failed, and no capped verdict is converted to UNSAT.
+
+Development hand-CNF calls used a nominal 60-second solver limit and a 64-second outer watchdog; conflict-budget rounds could overrun the inner limit before the next clock check. The final pilot and census instead use strict nominal 60/180-second owned-child watchdogs with 0.5 seconds of inner grace. Small watchdog sampling/reaping delays are visible in actual elapsed times. Each production solver is in the directly monitored PID; the compiler runs as a supervised compiler command.
+
+Random counters are distinct within each design and census mode. The compact counter spacing does cause cross-design reuse between development pilots, and four Stage 2 iid prefixes coincide with final-pilot inputs previously screened under another design. No within-design census case repeats, no per-design model or solver setting was chosen from that overlap, and no recovery-gate plant reuses a seed. These are common random inputs across models, not independent cross-design replication; the metadata audit lists them explicitly. The new suffix beyond each earlier 255-cell pilot prefix was not a prior solver input.
+
+The pre-census power checks use a reduced two-emission puzzle and unknown naming, with exact deaths at 100/103/400/403. The separate late production-framing diagnostics use four actual tables, unknown naming and the complete source supplied, with an independently forced naming contradiction at the same cells. The latter are replay diagnostics, not a retrospective change to pre-census power or recovery credit.
+
+Worker and compiler temporary/cache locations are explicitly set to owned generated storage. Direct tool-shell heredoc file creation inherited the shell's temporary settings; transient shell implementation paths were not audited. Explicit task artifacts and bulk files remain in the clone; this disclosure limits the claim about every transient shell file.
