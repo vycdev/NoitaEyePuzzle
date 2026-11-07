@@ -1,7 +1,6 @@
-"""Four finite puzzle alphabets with complete exact key-class intersection.
+"""Inherited exact phase mechanics; unknown shared S83 naming is in solver.
 
-Numeric glyph coordinates and A27 naming are fixed parts of these models.
-There is no fitted arbitrary S83 naming; that enlarged family is not claimed.
+Only POLEFIX17 and TRIADIC17 are executed by NAMEPROP.
 """
 from np1174_common import *
 import numpy as np

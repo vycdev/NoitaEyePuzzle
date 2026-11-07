@@ -4,33 +4,33 @@ def native_case(n,phases,tag,mode='all',domains=None,cap=15):
  b=G/f'inputs/control_{tag}.bin';o=G/f'outputs/control_{tag}.json';write_binary(b,n,phases,domains);subprocess.run([str(G/'np1174_native'),str(b),str(o),str(cap),mode],check=True);return read(o)
 
 def reduced(name,seed):
- # Complete reduced key set: 2 phases, three distinct actual design maps each,
- # projected injectively to a 5-label toy alphabet, all 5! naming permutations.
- rng=random.Random(seed);n=5;maps=[];params=list(itertools.islice(options(name),300));chosen=rng.sample(params,6)
- for p in range(2):
-  rows=[]
-  for k in chosen[p*3:p*3+3]:
-   vals=[value(name,k,B[a]) for a in range(3)];order={v:i for i,v in enumerate(sorted(vals))};rows.append([order[v] for v in vals])
-  maps.append(rows)
- true=[rng.randrange(3),rng.randrange(3)];sig=list(range(n));rng.shuffle(sig);obs=[]
- for p in range(2):
-  for a in range(3):obs.append((p,a,sig[maps[p][true[p]][a]]))
- phases=[]
- for p in range(2):
+ rng=random.Random(seed);n=83;P=2;chosen=[key_draw(name,seed+i)[0] for i in range(6)];maps=[]
+ for p in range(P):maps.append([[value(name,k,B[a]) for a in range(3)] for k in chosen[p*3:p*3+3]])
+ true=[rng.randrange(3),rng.randrange(3)];active=sorted(set(maps[0][true[0]]+maps[1][true[1]]))[:5]
+ while len(active)<5:
+  x=rng.randrange(n)
+  if x not in active:active.append(x)
+ active.sort();sig=list(range(n));sh=active.copy();rng.shuffle(sh)
+ for x,y in zip(active,sh):sig[x]=y
+ obs=[(p,a,sig[maps[p][true[p]][a]]) for p in range(P) for a in range(3)]
+ domains=[sum(1<<v for v in active) if g in active else 1<<g for g in range(n)];phases=[]
+ for p in range(P):
   glyphs=sorted({g for pp,a,g in obs if pp==p});s=np.zeros((3,len(glyphs),2),dtype=np.uint64)
   for k in range(3):
    for j,g in enumerate(glyphs):
     d=(1<<n)-1
     for pp,a,gg in obs:
      if pp==p and gg==g:d &= 1<<maps[p][k][a]
-    s[k,j,0]=d
+    s[k,j,0]=d&((1<<64)-1);s[k,j,1]=d>>64
   phases.append((glyphs,list(range(3)),s))
  brute=set()
- for ids in itertools.product(range(3),repeat=2):
-  for q in itertools.permutations(range(n)):
-   if all(q[g]==maps[p][ids[p]][a] for p,a,g in obs):brute.add((ids,q))
- got=native_case(n,phases,f'{name}_{seed}');actual={(tuple(s['ids']),tuple(s['q'])) for s in got['solutions']};assert actual==brute
- return dict(seed=seed,complete_keys=len(brute),tuples_tested=9*math.factorial(n),pass_exact_set=True,scope='Actual design induced rank-order 3-letter maps on 5-label toy; all reduced phase keys and naming completions enumerated')
+ for ids in itertools.product(range(3),repeat=P):
+  for perm in itertools.permutations(active):
+   q=list(range(n))
+   for g,x in zip(active,perm):q[g]=x
+   if all(q[g]==maps[p][ids[p]][a] for p,a,g in obs):brute.add((ids,tuple(q)))
+ got=native_case(n,phases,f'{name}_{seed}',domains=domains);actual={(tuple(s['ids']),tuple(s['q'])) for s in got['solutions']};assert actual==brute
+ return dict(seed=seed,complete_keys=len(brute),tuples_tested=9*math.factorial(5),pass_exact_set=True,scope='Actual 83-coordinate design, 3-letter bank, 2 phases each restricted to 3 actual keys; complete 5! unknown naming permutations with 78 spectator names fixed')
 
 def main():
  clock('controls_before');rows={}
@@ -50,11 +50,22 @@ def main():
   if ok:gauges.append(c)
  assert gauges==[0]
  # Reduced full-coordinate common permutations: translation and all S5 maps.
+ central=[]
+ for y in range(83):
+  h={0:y};queue=collections.deque([0]);valid=True
+  while queue and valid:
+   x=queue.popleft()
+   for b in range(1,9):
+    u=chart(b)[x];v=chart(b)[h[x]]
+    if u in h and h[u]!=v:valid=False;break
+    if u not in h:h[u]=v;queue.append(u)
+  if valid and len(h)==83 and len(set(h.values()))==83:central.append([h[x] for x in range(83)])
+ assert central==[list(range(83))]
  small=[]
  C=[0,2,4,1,3]
  for perm in itertools.permutations(range(5)):
   if all(perm[C[x]]==C[perm[x]] for x in range(5)):small.append(perm)
- write(R/'GAUGE1174.json',dict(allowed_common_output_shifts=gauges,naive_shift_gauge=False,proof='With identity prechart/body0, w->w+c forces naming conjugacy T_c on full coordinates. Every postchart requires C_b T_c = T_c C_b. Exhaustive 83*9*83 check admits c=0 only. No offset is fixed. A claim restricted to the 27-point bank could have accidental key-specific aliases; none are removed.',reduced_common_centralizer=dict(n=5,chart=C,count=len(small),permutations=small),scope='Complete translation-gauge census on actual charts; complete common-permutation centralizer on reduced instance; not a full S83 gauge classification'))
+ write(R/'GAUGE1174.json',dict(full_chart_centralizer=central,centralizer_proof='Chart-generated orbit from 0 is all 83 sites. Each commuting bijection is fixed by its image of 0; all 83 possibilities checked.',allowed_common_output_shifts=gauges,naive_shift_gauge=False,proof='With identity prechart/body0, w->w+c forces naming conjugacy T_c on full coordinates. Every postchart requires C_b T_c = T_c C_b. Exhaustive 83*9*83 check admits c=0 only. No offset is fixed. A claim restricted to the 27-point bank could have accidental key-specific aliases; none are removed.',reduced_common_centralizer=dict(n=5,chart=C,count=len(small),permutations=small),scope='Complete translation-gauge census on actual charts; complete common-permutation centralizer on reduced instance; not a full S83 gauge classification'))
  write(R/'CONTROLS1174.json',dict(reduced=rows,faults=faults,mutant='accepts a wrong key when sigma coupling disabled',status='PASS',full_size='pending separate supplied-key calls'))
  clock('controls_complete')
 if __name__=='__main__':main()

@@ -51,10 +51,33 @@ def prepare(spec,binary):
  if spec.get('supplied_sigma') is not None:domains=[1<<spec['supplied_sigma'].index(g) for g in range(83)]
  write_binary(binary,83,phases,domains);return sizes
 
+def native_run(binary,raw,cap,mode='solve'):
+ """Sample and reap only this process's direct native child, 6 GiB RSS cap."""
+ import ctypes
+ lib=ctypes.CDLL('/usr/lib/libproc.dylib',use_errno=True);lib.proc_pidinfo.argtypes=[ctypes.c_int,ctypes.c_int,ctypes.c_uint64,ctypes.c_void_p,ctypes.c_int];lib.proc_pidinfo.restype=ctypes.c_int
+ buf=ctypes.create_string_buffer(96);p=subprocess.Popen([str(G/'np1174_native'),str(binary),str(raw),str(cap),mode]);start=time.monotonic();peak=0;status=None;reason='EXIT';samples=0;faults=0
+ try:
+  while True:
+   pid,st,ru=os.wait4(p.pid,os.WNOHANG)
+   if pid:status=st;break
+   got=lib.proc_pidinfo(p.pid,4,0,buf,96)
+   if got==96:peak=max(peak,(ctypes.c_uint64*2).from_buffer(buf)[1]);samples+=1;faults=0
+   else:faults+=1
+   if peak>6*1024**3 or faults>=3 or time.monotonic()-start>cap+2:
+    reason='MEMORY' if peak>6*1024**3 else 'MONITOR_FAULT' if faults>=3 else 'TIME';p.kill();_,status,ru=os.wait4(p.pid,0);break
+   time.sleep(.25)
+ finally:
+  if status is None:p.kill();_,status,ru=os.wait4(p.pid,0)
+  p.returncode=os.waitstatus_to_exitcode(status)
+ peak=max(peak,int(ru.ru_maxrss));receipt=dict(reason=reason,returncode=p.returncode,peak_rss_bytes=peak,samples=samples,reaped=True,seconds=time.monotonic()-start)
+ write(Path(raw).with_suffix('.resource.json'),receipt)
+ if reason!='EXIT' or p.returncode:write(raw,dict(status='CAPPED',solutions=[],native_resource=receipt))
+ return receipt
+
 def solve(spec,output):
  tick=time.monotonic();stem=Path(output).with_suffix('');binary=stem.with_suffix('.bin');raw=stem.with_suffix('.native.json');sizes=prepare(spec,binary);prep=time.monotonic()-tick;seconds=spec.get('seconds',600);remaining=max(.01,seconds-prep-1)
- subprocess.run([str(G/'np1174_native'),str(binary),str(raw),str(remaining),spec.get('mode','solve')],check=True)
- out=read(raw);out.update(preparation_seconds=prep,total_seconds=time.monotonic()-tick,phase_candidates_initial=sizes,cells=sum(map(len,spec['ct'])),binary=pin(binary))
+ resources=native_run(binary,raw,remaining,spec.get('mode','solve'))
+ out=read(raw);out.update(native_resource=resources,preparation_seconds=prep,total_seconds=time.monotonic()-tick,phase_candidates_initial=sizes,cells=sum(map(len,spec['ct'])),binary=pin(binary))
  if out['status']=='SAT':
   sol=out['solutions'][0];kk,iv,_=catalog(spec['name']);key=[list(map(int,kk[i])) for i in sol['ids']];q=sol['q'];sigma=[q.index(x) for x in range(83)];plain=[]
   for b,row in enumerate(spec['ct']):

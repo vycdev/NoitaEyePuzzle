@@ -1,6 +1,7 @@
 """NAMEPROP puzzle research utilities. Import never reads the Eye packet."""
 import os,sys
 sys.dont_write_bytecode=True
+sys.set_int_max_str_digits(500000)
 from pathlib import Path
 ROOT=Path(__file__).resolve().parents[1];G=ROOT/'generated/np1174';R=ROOT/'results/nameprop_1174_20261107'
 for p in (G,R,*[G/s for s in ('tmp','cache','books','inputs','answers','outputs','logs','pinned')]):p.mkdir(parents=True,exist_ok=True)

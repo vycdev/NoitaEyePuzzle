@@ -1,4 +1,5 @@
 from np1174_solver import *
+from np1174_independent import replay
 
 def crib_for(a,rung):
  if rung=='AN':return a['plaintext']
@@ -16,7 +17,7 @@ def crib_for(a,rung):
 
 def grade(out,a):
  if out['status']!='SAT':return dict(correct=None,total=1027,success=False)
- got=sum(out['plaintext'],[]);truth=sum(a['plaintext'],[]);correct=sum(x==y for x,y in zip(got,truth));assert physical(a['name'],out['key'],out['sigma'],out['plaintext'])==a['ciphertext'];return dict(correct=correct,total=1027,success=correct>=1007,exact_reencryption=True,residual_equivalence='Joint legal-key witness for every cell' if correct<1027 else 'trivial')
+ got=sum(out['plaintext'],[]);truth=sum(a['plaintext'],[]);correct=sum(x==y for x,y in zip(got,truth));assert physical(a['name'],out['key'],out['sigma'],out['plaintext'])==a['ciphertext'];assert replay(a['name'],out['key'],out['sigma'],out['plaintext'])==a['ciphertext'];return dict(correct=correct,total=1027,success=correct>=1007,exact_reencryption=True,residual_equivalence='Joint legal-key witness for every cell' if correct<1027 else 'trivial')
 
 def call(spec,tag,cap):
  ip=G/f'inputs/{tag}.json';op=G/f'outputs/{tag}.json';write(ip,spec|dict(seconds=cap-4));clock('call_before',tag=tag,cap=cap);mon=child('scripts/np1174_solver.py',[ip,op],cap,tag)
