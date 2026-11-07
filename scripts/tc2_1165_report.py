@@ -34,6 +34,11 @@ def render():
         if r['status'].startswith('NOT_RUN'):lines.append('No fresh gate plant or null was attempted: 0/4 attempted in each cohort, not a measured 0/4 recovery result.')
         else:lines.append('Per-plant correct counts: '+', '.join(str(g.get('correct')) for g in r.get('grades',[]))+'. '+('A 3/4 pass is marginal.' if r.get('marginal') else ''))
         lines.append('')
+    if (R/'LINKS_K_CONTROL1165.json').exists():
+        k=read(R/'LINKS_K_CONTROL1165.json');last=next((r for r in reversed(k['rows']) if 'receipt' in r),None)
+        if last:
+            peak=max(last['receipt']['peak_rss_bytes'],last['receipt']['wait4_ru_maxrss_bytes'])/2**20
+            lines.append(f'Conditional-link full-size known-key control: **{last["status"]}, {last["seconds"]:.3f}s, {peak:.3f}MiB, {last.get("correct")} /1027correct**.\n')
     if (R/'LINKS1165.json').exists():
         r=read(R/'LINKS1165.json');lines+=['### Conditional-link fallback','', '|Rung|Plant 0|Plant 1|Correct counts|','|---|---|---|---|']
         for row in r['rows']:
@@ -53,5 +58,5 @@ def render():
         lines+=['',r.get('request_draft','No request draft.')+'. No long job was submitted by this lane. Partial prefix witnesses are independently re-encrypted and are not projected into full plaintext recovery.','']
     if (R/'REPLAY1165.json').exists():
         r=read(R/'REPLAY1165.json');lines+=['### Replay and delivery','',f'Seed replay: **{r["plants_regenerated"]}plants / {r["source_characters"]}characters**. Independent physical and rotating-coordinate replay checks **{r["returned_keys_independently_reencrypted"]}returned keys / {r["returned_key_characters"]}characters**, including{r["partial_prefix_witnesses_checked"]}partial witness files. {r["nulls_regenerated"]}strict nulls and{r["random_horizon_packets_replayed"]}random-horizon packets replay exactly. All{r["children_reaped"]}children are reaped, monitor faults={r["monitor_faults"]}, maximum child RSS={r["peak_child_rss_bytes"]/2**20:.3f}MiB, within6GiB.','',f'Numerical calls: **{r["solver_calls"]}**, verdicts **{r["solver_statuses"]}**. The allocator-cap corrections preserve raw status receipts and seals; they do not alter any key, model, source, budget or solver setting.','', 'Exact synthetic-input regeneration (new destination required):','', '```sh','/Users/vycdev/eyeloop/venv/bin/python scripts/tc2_1165_reproduce.py --destination generated/tc2_1165/reproduction_new','```','','The committed GENERATED_MANIFEST1165 gives SHA256 and size for retained owned bulk. Public source bytes are pinned; drift is rejected. This command never opens original Eye data or claims new recovery credit. The replay command is `.../venv/bin/python scripts/tc2_1165_replay.py` on the retained owned outputs. No package was installed. Shared ledgers/map/AGENTS/README and every other pending file remain untouched. No private fixture, scratch search, protected other-task payload, game/save/login, external research post/contact, unrelated-process intervention, system/power setting or event-log access occurred.','']
-    p.write_text(base+'\n'+'\n'.join(lines)+'\n')
+    p.write_text((base+'\n'+'\n'.join(lines)).rstrip()+'\n')
 if __name__=='__main__':render()

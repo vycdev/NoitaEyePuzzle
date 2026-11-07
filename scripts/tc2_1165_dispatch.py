@@ -24,6 +24,9 @@ def normalize(tag,got,rec):
     return got,rec
 
 def child(engine,packet,tag,cap=None):
+    if engine=='E1':
+        library=read(R/'BUILD_E1_1165.json')['z3_library']
+        assert hashlib.sha256(Path(library['path']).read_bytes()).hexdigest()==library['sha256'],'FROZEN_Z3_LIBRARY_CHANGED'
     got,rec=raw_child(engine,packet,tag,cap);return normalize(tag,got,rec)
 
 def recover_row(tag):

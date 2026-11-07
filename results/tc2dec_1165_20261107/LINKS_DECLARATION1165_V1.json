@@ -1,0 +1,49 @@
+{
+  "batch": 256,
+  "before_Eye_import": true,
+  "cap_seconds": 600,
+  "controls": "Same6complete exhaustive radius2keysets,2provedfaultsandno-doublemutant; mustPASSbefore full-sizecalls. Then a full-size known-key/naming/plaintext witness control at120seconds, with one600secondretry on a cap if stage time allows.",
+  "derivation": "Each binary selector has exactly one domain equality true. A read word is linked directly to each selected input under that equality. Each site has one next-state word: unchanged if no endpoint touches it; otherwise linked to the latest swap touching it. Inactive equal endpoints read identical values, so overlapping inactive guards agree. Retain every site/clock link; no full-bitblast tactic.",
+  "implementation": [
+    {
+      "bytes": 13581,
+      "path": "scripts/tc2_1165_links.py",
+      "sha256": "d8699593d8c8083fbf55b29eab014cd16725653bee7c4862351a7b8369322d5e"
+    },
+    {
+      "bytes": 248,
+      "path": "scripts/tc2_1165_links_worker.py",
+      "sha256": "91121ff49f31ae5298dc3c96b485d1a83940ee73435c47cd8a596f70f0bdc23b"
+    },
+    {
+      "bytes": 2043,
+      "path": "scripts/tc2_1165_links_runner.py",
+      "sha256": "e5043bd89da5b9672aa780a0e2c28bd61c821a90f85bca6a51d1d1209882260a"
+    },
+    {
+      "bytes": 264,
+      "path": "scripts/tc2_1165_links_checks.py",
+      "sha256": "a5f79a367c51f457e13ee6e64e1b6ddda36986a3bf40c74332515c9d0587bcf1"
+    },
+    {
+      "bytes": 5124,
+      "path": "scripts/tc2_1165_links_campaign.py",
+      "sha256": "c8ca600516fe8524d471b94164b44992e67d24b816edb198b011b126b9df6c47"
+    }
+  ],
+  "memory_GiB": 6,
+  "model": "SameTC2model, keys and packets; only clause representation differs.",
+  "motivation": "OriginalCNFAreachesSAT8/16but spendsminuteson underconstrained prefixes and over1GiB. Compact guarded links remove nested mux intermediates and share endpoint/source selectors. This choice uses synthetic data only.",
+  "plants": [
+    0,
+    1
+  ],
+  "rungs": [
+    "OPEN_L24",
+    "A"
+  ],
+  "schedule": "After regular frozen ladder, before Eye if stage2time allows, otherwise remaining predeclared synthetic fallback time. Stop a pair unless600seconds plus closeout reserve remain. No new actual Eye fit with this variant absent a separate fresh owner gate.",
+  "selection": "First complete SAT key, physically verified. These reused exposed cases have zero fresh recovery/gate credit.",
+  "utc": "2026-11-07T05:31:45.108563+00:00",
+  "workers": 2
+}

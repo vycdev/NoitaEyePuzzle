@@ -6,9 +6,9 @@
   "derivation": "Each binary selector has exactly one domain equality true. A read word is linked directly to each selected input under that equality. Each site has one next-state word: unchanged if no endpoint touches it; otherwise linked to the latest swap touching it. Inactive equal endpoints read identical values, so overlapping inactive guards agree. Retain every site/clock link; no full-bitblast tactic.",
   "implementation": [
     {
-      "bytes": 13308,
+      "bytes": 13581,
       "path": "scripts/tc2_1165_links.py",
-      "sha256": "5fc7e1dd99ceb7ea5212f07f52b7bbef31201b056ded0a8e7514b62bb7cb521a"
+      "sha256": "d8699593d8c8083fbf55b29eab014cd16725653bee7c4862351a7b8369322d5e"
     },
     {
       "bytes": 248,
@@ -26,9 +26,9 @@
       "sha256": "a5f79a367c51f457e13ee6e64e1b6ddda36986a3bf40c74332515c9d0587bcf1"
     },
     {
-      "bytes": 5124,
+      "bytes": 5311,
       "path": "scripts/tc2_1165_links_campaign.py",
-      "sha256": "c8ca600516fe8524d471b94164b44992e67d24b816edb198b011b126b9df6c47"
+      "sha256": "48a4897b8a3d87be381176a133e3d87c9d24b8f9c7b736991dc8d5155be0ba4a"
     }
   ],
   "memory_GiB": 6,
@@ -42,8 +42,8 @@
     "OPEN_L24",
     "A"
   ],
-  "schedule": "After regular frozen ladder, before Eye if stage2time allows, otherwise remaining predeclared synthetic fallback time. Stop a pair unless600seconds plus closeout reserve remain. No new actual Eye fit with this variant absent a separate fresh owner gate.",
+  "schedule": "After regular frozen ladder; pre-Eye pairs must finish before130minutes awake; post-Eye predeclared synthetic fallback pairs must finish before200minutes awake. Stop a pair unless600seconds plus closeout reserve remain. No new actual Eye fit with this variant absent a separate fresh owner gate.",
   "selection": "First complete SAT key, physically verified. These reused exposed cases have zero fresh recovery/gate credit.",
-  "utc": "2026-11-07T05:09:31.946352+00:00",
+  "utc": "2026-11-07T06:06:09.074882+00:00",
   "workers": 2
 }

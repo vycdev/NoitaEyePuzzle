@@ -197,6 +197,10 @@ def run(packet,output):
                         states[p]=after
                     else:states[p]=before
                     progress['distinct_emission_constraints']+=1
+                    if progress['distinct_emission_constraints']%16==0:
+                        progress['phase']='building'
+                        snapshot=list(done);snapshot[b]=t+1;progress['built_prefix_horizon_per_body']=snapshot
+                        checkpoint()
                 done[b]=t+1
                 if time.monotonic()-start>=cap:finish('CAPPED','BUILD_CAP');return
             progress['built_prefix_horizon_per_body']=list(done)

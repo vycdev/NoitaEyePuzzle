@@ -1,0 +1,101 @@
+{
+  "engine": "CNF",
+  "input": {
+    "bytes": 11308,
+    "path": "generated/tc2_1165/inputs/CNF_OPEN_L12_pilot1.json",
+    "sha256": "c57377fca9a3c62ec99a42db2cf4ea4f0cd945b3e76229269976362d89e80982"
+  },
+  "kind": "pilot1",
+  "output": {
+    "bytes": 838,
+    "path": "generated/tc2_1165/outputs/CNF_OPEN_L12_pilot1.json",
+    "sha256": "247ea7ce0ebcd2f4fe2522eed8b0567cce17f613692e878e14a8f141c806b88a"
+  },
+  "peak_rss_bytes": 1108738048,
+  "progress": {
+    "built_prefix_horizon_per_body": [
+      16,
+      16,
+      16,
+      16,
+      16,
+      16,
+      16,
+      16,
+      16
+    ],
+    "checks": 93,
+    "clauses": 1679151,
+    "distinct_emission_constraints": 59,
+    "encoding": "incremental retained-site binary CNF",
+    "last_prefix_result": "SAT",
+    "peak_rss_bytes": 1108738048,
+    "phase": "checking_prefix",
+    "seconds": 594.8989050000091,
+    "solved_prefix_horizon_per_body": [
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8
+    ],
+    "solver": "cadical195",
+    "statistics": {
+      "conflicts": 927370,
+      "decisions": 11475644,
+      "propagations": 858591455,
+      "restarts": 47616
+    },
+    "variables": 392699
+  },
+  "reason": "TIME",
+  "receipt": {
+    "attempt": 0,
+    "cap_seconds": 600.0,
+    "engine": "CNF",
+    "input": {
+      "bytes": 11308,
+      "path": "generated/tc2_1165/inputs/CNF_OPEN_L12_pilot1.json",
+      "sha256": "c57377fca9a3c62ec99a42db2cf4ea4f0cd945b3e76229269976362d89e80982"
+    },
+    "log": {
+      "bytes": 0,
+      "path": "generated/tc2_1165/tmp/CNF_OPEN_L12_pilot1_0.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "memory_cap_bytes": 5905580032,
+    "monitor": "libproc",
+    "output": {
+      "bytes": 838,
+      "path": "generated/tc2_1165/outputs/CNF_OPEN_L12_pilot1.json",
+      "sha256": "247ea7ce0ebcd2f4fe2522eed8b0567cce17f613692e878e14a8f141c806b88a"
+    },
+    "peak_rss_bytes": 1108738048,
+    "reaped": true,
+    "reason": "TIME",
+    "returncode": -9,
+    "samples": 1550,
+    "seconds": 600.2268413749989,
+    "self_report_peak_bytes": 0,
+    "short_reads": 0,
+    "status": "CAPPED",
+    "tag": "CNF_OPEN_L12_pilot1",
+    "wait4_ru_maxrss_bytes": 1108738048,
+    "wall_seconds": 600.2252827500342
+  },
+  "rung": "OPEN_L12",
+  "seal": {
+    "bytes": 259,
+    "path": "generated/tc2_1165/outputs/CNF_OPEN_L12_pilot1_seal.json",
+    "sha256": "0e13d1f533138b626a302f19c44049946d5396298879a362f2d07402108e4962"
+  },
+  "seconds": 600.2268413749989,
+  "solver_seconds": 600.2268413749989,
+  "status": "CAPPED",
+  "tag": "CNF_OPEN_L12_pilot1",
+  "witnesses": 0
+}

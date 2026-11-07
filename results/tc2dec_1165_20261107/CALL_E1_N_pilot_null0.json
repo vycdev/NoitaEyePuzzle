@@ -1,0 +1,80 @@
+{
+  "engine": "E1",
+  "input": {
+    "bytes": 10993,
+    "path": "generated/tc2_1165/inputs/E1_N_pilot_null0.json",
+    "sha256": "1c0ecb739fd8f23c97296b429473975b3295c6868181e08cbd95c0d176a697c6"
+  },
+  "kind": "pilot_null0",
+  "output": {
+    "bytes": 913,
+    "path": "generated/tc2_1165/outputs/E1_N_pilot_null0.json",
+    "sha256": "70138d84cf6f6ab580c734dfd04e587d7fdd81d2718a160ead51806adcbf2912"
+  },
+  "peak_rss_bytes": 3790077952,
+  "progress": {
+    "actions_fixed_certified": 1,
+    "allocation_cap_MiB": 5000,
+    "assertions": 86109,
+    "distinct_emission_constraints": 918,
+    "elapsed_seconds": 3.529717292,
+    "endpoint_entries_fixed_certified": 83,
+    "fixing_scope": "Explicit reset facts plus whole-value inferred SAT units; certified lower bounds, not all bit-level or entailed fixed values.",
+    "local_swap_links": 1836,
+    "memory_cap_MiB": 6144,
+    "names_fixed_certified": 83,
+    "nodes": null,
+    "nodes_available": false,
+    "os_address_limit_set": false,
+    "os_data_limit_set": false,
+    "path_updates": 0,
+    "peak_rss_bytes": 662568960,
+    "phase": "checking"
+  },
+  "reason": "NATIVE_ALLOCATOR_OUT_OF_MEMORY",
+  "receipt": {
+    "attempt": 0,
+    "cap_seconds": 600.0,
+    "engine": "E1",
+    "input": {
+      "bytes": 10993,
+      "path": "generated/tc2_1165/inputs/E1_N_pilot_null0.json",
+      "sha256": "1c0ecb739fd8f23c97296b429473975b3295c6868181e08cbd95c0d176a697c6"
+    },
+    "log": {
+      "bytes": 92,
+      "path": "generated/tc2_1165/tmp/E1_N_pilot_null0_0.log",
+      "sha256": "9d25798c036f30a36426753298d3ebb86bcc565cf89da0f237081893dab1b495"
+    },
+    "memory_cap_bytes": 5905580032,
+    "monitor": "libproc",
+    "output": {
+      "bytes": 913,
+      "path": "generated/tc2_1165/outputs/E1_N_pilot_null0.json",
+      "sha256": "70138d84cf6f6ab580c734dfd04e587d7fdd81d2718a160ead51806adcbf2912"
+    },
+    "peak_rss_bytes": 3773005824,
+    "reaped": true,
+    "reason": null,
+    "returncode": -6,
+    "samples": 678,
+    "seconds": 261.3188009170117,
+    "self_report_peak_bytes": 0,
+    "short_reads": 0,
+    "status": "CAPPED",
+    "tag": "E1_N_pilot_null0",
+    "wait4_ru_maxrss_bytes": 3790077952,
+    "wall_seconds": 261.31569387501804
+  },
+  "rung": "N",
+  "seal": {
+    "bytes": 473,
+    "path": "generated/tc2_1165/outputs/E1_N_pilot_null0_seal.json",
+    "sha256": "e340659f50007f803a98841f0ec14414f8b75b2b5564c4dcc83c057e8ecfd042"
+  },
+  "seconds": 261.3188009170117,
+  "solver_seconds": 261.3188009170117,
+  "status": "CAPPED",
+  "tag": "E1_N_pilot_null0",
+  "witnesses": 0
+}
