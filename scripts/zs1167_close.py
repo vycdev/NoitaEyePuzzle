@@ -1,7 +1,7 @@
 """Synthetic replay, compact provenance, lane-one ledger and final delivery."""
 from zs1167_inputs import *
 from zs1167_run import decode,compact
-NEXT='Test conflict learning and modular linear propagation for unknown glyph coordinates on fresh C24 practice puzzles.'
+NEXT='Build a lazy SAT decoder over successor entries with replay-certified path nogoods, starting on fresh naming-supplied practice puzzles.'
 
 def recover_key(raw,n,A,model):
  reset=[0]*n
@@ -16,7 +16,15 @@ def plaintext_from_key(key,ct):
   ans.append(out)
  return ans
 
+def folds():
+ ledger=ROOT/'notes/IDEAS.md';body=ledger.read_bytes();receipt=read(R/'LEDGER_FOLD1167.json')
+ for p in sorted((ROOT/'notes/pending').glob('*_IDEAS_ROWS.md')):
+  if re.search(r'step(?:1165|1166)_',p.name):continue
+  raw=p.read_bytes();row=pin(p);row['source_commit']=subprocess.check_output(['git','rev-parse','HEAD'],text=True).strip();body+=f'\n\n<!-- FOLDED1167 {p.name} {row["sha256"]} -->\n'.encode()+raw+b'\n<!-- End exact handoff -->\n';receipt['files'].append(row);p.unlink()
+ ledger.write_bytes(body);write(R/'LEDGER_FOLD1167.json',receipt)
+
 def replay():
+ folds()
  clock('stage5_replay_before');pins=read(R/'PINS1167.json');assert all(pin(ROOT/p['path'])==p for p in pins['files']);books=read(R/'SOURCES1167.json')['books'];byid={b['book']:b for b in books};rows=[];characters=0;keys=0
  for stage in ('ladder','gate'):
   seal=R/f'{stage.upper()}_INPUT_SEAL1167.json'
@@ -48,7 +56,7 @@ def replay():
   raw=read(path);k=recover_key(raw,spec.get('n',83),spec.get('A',27),spec.get('model','M1'));cy=prefix(spec['ciphertext'],raw['prefix']);verify(k,raw['plaintext'],cy,spec.get('crib'));characters+=raw['prefix'];keys+=1;prefixes.append(dict(tag=tag,prefix=raw['prefix'],independent_reencryption=True))
  fold=read(R/'LEDGER_FOLD1167.json');ledger=(ROOT/'notes/IDEAS.md').read_bytes();foldproof=[]
  for f in fold['files']:
-  raw=subprocess.check_output(['git','show',pins['start_commit']+':'+f['path']]);assert hashlib.sha256(raw).hexdigest()==f['sha256'] and raw in ledger;foldproof.append(dict(path=f['path'],exact_payload_preserved=True))
+  raw=subprocess.check_output(['git','show',f.get('source_commit',pins['start_commit'])+':'+f['path']]);assert hashlib.sha256(raw).hexdigest()==f['sha256'] and raw in ledger;foldproof.append(dict(path=f['path'],exact_payload_preserved=True))
  write(R/'REPLAY1167.json',dict(status='PASS',fresh_cases=rows,recovered_synthetic_outputs=outputs,prefixes=prefixes,keys_independently_reencrypted=keys,physical_characters=characters,historical_pins_preserved=len(pins['files']),ledger_folds=foldproof,Eye_content_reads=0,Eye_seed_replays='Completed and authenticated inside authorizedStage4 only; closeout uses its retained compact pins.'))
  clock('stage5_replay_complete',physical_characters=characters,keys=keys)
 

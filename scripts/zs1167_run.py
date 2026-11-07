@@ -1,6 +1,7 @@
 """Timed calls, output sealing and independent key verification."""
 from zs1167_solver import *
 def call(spec,cap,tag):
+ if spec is None:return dict(status='CAPPED',complete=False,reason='Frozenparentnullconstructioncap'),None,{}
  tag=os.environ.get('ZS1167_CALL_PREFIX','')+tag
  spec=spec|dict(seconds=max(.01,cap-2));ip=G/f'inputs/{tag}.json';write(ip,spec)
  op=G/f'outputs/{tag}.raw.json';script='scripts/zs1167_sat.py' if spec.get('backend')=='successor_sat' else 'scripts/zs1167_solver.py'

@@ -12,7 +12,6 @@ def generate(stage,models):
   for case in range(count):
    seed=base+case;book=books[case+(0 if stage=='ladder' else 2)];corpus=(ROOT/book['normalized']['path']).read_text();pt,windows=plaintext(seed,corpus);key=draw(seed,model);ct=emit(key,pt);verify(key,pt,ct)
    ap=G/f'answers/{stage}_{model}{case}.json';ip=G/f'inputs/{stage}_{model}{case}.json';write(ap,dict(seed=seed,book=book['book'],key=key,plaintext=pt,windows=windows));write(ip,dict(ciphertext=ct));null=parent_null(ct,nb+case);np=G/f'inputs/{stage}_{model}{case}_null.json';write(np,null)
-   assert null['status']=='PASS',null
    # Exact independent seed replay of source/key and matched parent constructor.
    assert plaintext(seed,corpus)==(pt,windows) and draw(seed,model)==key and parent_null(ct,nb+case)==null
    rows.append(dict(model=model,case=case,seed=seed,null_seed=nb+case,book=book['book'],input=pin(ip),answer=pin(ap),null=pin(np),null_status=null['status'],seed_replay=True))

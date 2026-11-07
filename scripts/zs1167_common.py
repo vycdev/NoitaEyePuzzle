@@ -35,6 +35,8 @@ def mapchecks():
  subprocess.run([PY,'scripts/build_research_map.py'],check=True);subprocess.run(['node','tests/test_research_map.cjs'],check=True)
 def checkpoint(label):
  paths=[str(p.relative_to(ROOT)) for p in (ROOT/'scripts').glob('zs1167_*')]+[str(R.relative_to(ROOT)),'notes/ZSUCC_20261107.md','notes/IDEAS.md','README.md','data/research-map.json','research-map.html','.gitignore','notes/pending/step1160_IDEAS_ROWS.md','notes/pending/step1162_IDEAS_ROWS.md']
+ pending=subprocess.check_output(['git','ls-files','notes/pending/*_IDEAS_ROWS.md'],text=True).splitlines()
+ paths += [p for p in pending if not re.search(r'step(?:1165|1166)_',p)]
  tracked=set(subprocess.check_output(['git','ls-files','--',*paths],text=True).splitlines());paths=[p for p in paths if (ROOT/p).exists() or p in tracked]
  subprocess.run(['git','add','-A','--',*paths],check=True);subprocess.run([PY,'scripts/check_artifact_budget.py'],check=True);subprocess.run(['git','diff','--cached','--check'],check=True)
  if subprocess.run(['git','diff','--cached','--quiet']).returncode==0:return
