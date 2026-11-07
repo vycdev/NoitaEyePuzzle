@@ -1,0 +1,50 @@
+{
+  "admission_cap_seconds": 60,
+  "control_cap_seconds": 120,
+  "control_rerun_seconds": 600,
+  "detectors": [
+    "rt1065_native.cpp independent detect1065",
+    "m61_core751.cpp frozen discover; exact hit-list agreement required"
+  ],
+  "eye_imports": 0,
+  "features": [
+    "passage count",
+    "noncommuting defined comparisons",
+    "unique nonzero offsets and offset span",
+    "all detected long passages confined to i,j<3or i,j>=3"
+  ],
+  "frozen_before_design_runs": true,
+  "known_eye_reference": {
+    "noncommuting": 119,
+    "passages": 18,
+    "source": "Published scalar summary INVARIANTS1058.raw; no packet or maps read"
+  },
+  "n": 8,
+  "null": "Same key and exactly the same plaintext, including all openings and repeats. Keep identity chart before49, replace every C_b afterwards with commuting translation x->x+7*b mod83. Null doubles/histogram reported, not repaired or source-reselected.",
+  "pilot": {
+    "design": "COSET17 positive reference",
+    "fresh_admission_seeds_disjoint": true,
+    "rule": "At least6/8positive sources pass copy thresholds and paired score exceeds null; otherwise stop COPYSTRUCT and do not admit designs.",
+    "seeds": [
+      1163190000,
+      1163190001,
+      1163190002,
+      1163190003,
+      1163190004,
+      1163190005,
+      1163190006,
+      1163190007
+    ]
+  },
+  "plant_prior": "Uniform legal full phase tuple held fixed throughout source construction. Source traversal may restart, never key redraw.",
+  "score": "min(passages/18,noncommuting/119,nonzero_offset_count/2,1if confined else0); paired margin=positive_score-null_score; positive must strictly exceed null",
+  "source_failure": "CAPPED or finite-grammar EXACT_UNSAT is not a cipher-design rejection. A traversal failure is CAPPED; never a family UNSAT.",
+  "source_grammar": "Unchanged SOURCESAT1151G_NAT:4character windows of first16000normalizedbookcharacters; final tile4..7; exact copy/opening/mask union; disclose seams. Not whole-message continuous prose.",
+  "thresholds": {
+    "noncommuting_at_least": 60,
+    "nonzero_offsets_at_least": 2,
+    "opening_subtree_confinement": true,
+    "passages_at_least": 9,
+    "positive_and_paired_wins_at_least": 6
+  }
+}

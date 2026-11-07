@@ -54,6 +54,8 @@ def child(script,args,cap,tag,memory=6*1024**3):
 def checkpoint(label):
     paths=[str(p.relative_to(ROOT)) for p in (ROOT/'scripts').glob('m99_1163_*')]+[str(R.relative_to(ROOT)),'notes/MARATHON99_20261107.md','notes/IDEAS.md','README.md','data/research-map.json','research-map.html']
     paths += ['notes/pending/step'+str(s)+'_IDEAS_ROWS.md' for s in (1156,1158,1161)]
+    tracked=set(subprocess.check_output(['git','ls-files','--',*paths],text=True).splitlines())
+    paths=[p for p in paths if (ROOT/p).exists() or p in tracked]
     subprocess.run(['git','add','-A','--',*paths],check=True)
     subprocess.run([PY,'scripts/check_artifact_budget.py'],check=True)
     subprocess.run(['git','diff','--cached','--check'],check=True)
