@@ -1,0 +1,964 @@
+{
+  "rows": [
+    {
+      "call": {
+        "call": {
+          "command": [
+            "/Users/vycdev/eyeloop/venv/bin/python",
+            "-B",
+            "scripts/pc1166_solver.py",
+            "/Users/vycdev/code/NoitaEyePuzzle-lane3/generated/pc1166/inputs/pilot_P_ECHO_D_plant0_call.json",
+            "/Users/vycdev/code/NoitaEyePuzzle-lane3/generated/pc1166/outputs/pilot_P_ECHO_D_plant0.json"
+          ],
+          "libproc_samples": 2518,
+          "libproc_short_reads": 0,
+          "log": {
+            "bytes": 0,
+            "path": "generated/pc1166/outputs/pilot_P_ECHO_D_plant0_controller.log",
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          },
+          "memory_cap_bytes": 6442450944,
+          "monitor": "libproc own child with child self RSS guard and wait4 fallback",
+          "outer_capped": false,
+          "peak_rss_bytes": 404471808,
+          "reaped": true,
+          "reason": null,
+          "returncode": 0,
+          "seconds": 590.7520943749696
+        },
+        "input": {
+          "bytes": 10892,
+          "path": "generated/pc1166/inputs/pilot_P_ECHO_D_plant0_call.json",
+          "sha256": "fc03010b8ed75160f9a7236ef957b76a14f05855fd682dc59c0e63839135ac2e"
+        },
+        "nominal_cap_seconds": 600,
+        "output": {
+          "bytes": 2954,
+          "path": "generated/pc1166/outputs/pilot_P_ECHO_D_plant0.json",
+          "sha256": "910008061ed0ad979acd171acfc5010449697f3482ca74419b7f5156b6e6d9f4"
+        },
+        "requested_cap_seconds": 600,
+        "seconds": 590.7520943749696,
+        "stage_truncated": false,
+        "status": "CAPPED"
+      },
+      "case": 0,
+      "host": "P_ECHO",
+      "kind": "plant",
+      "rung": "D"
+    },
+    {
+      "call": {
+        "call": {
+          "command": [
+            "/Users/vycdev/eyeloop/venv/bin/python",
+            "-B",
+            "scripts/pc1166_solver.py",
+            "/Users/vycdev/code/NoitaEyePuzzle-lane3/generated/pc1166/inputs/pilot_P_PAIR_D_plant0_call.json",
+            "/Users/vycdev/code/NoitaEyePuzzle-lane3/generated/pc1166/outputs/pilot_P_PAIR_D_plant0.json"
+          ],
+          "libproc_samples": 2532,
+          "libproc_short_reads": 0,
+          "log": {
+            "bytes": 0,
+            "path": "generated/pc1166/outputs/pilot_P_PAIR_D_plant0_controller.log",
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          },
+          "memory_cap_bytes": 6442450944,
+          "monitor": "libproc own child with child self RSS guard and wait4 fallback",
+          "outer_capped": false,
+          "peak_rss_bytes": 980975616,
+          "reaped": true,
+          "reason": null,
+          "returncode": 0,
+          "seconds": 590.7138170829858
+        },
+        "input": {
+          "bytes": 10889,
+          "path": "generated/pc1166/inputs/pilot_P_PAIR_D_plant0_call.json",
+          "sha256": "6b5f5592972f50290bf0ab8a0bcd1d07d67cd0324ac8bf02dbe0a74d7320dd84"
+        },
+        "nominal_cap_seconds": 600,
+        "output": {
+          "bytes": 2952,
+          "path": "generated/pc1166/outputs/pilot_P_PAIR_D_plant0.json",
+          "sha256": "0155cdb0da055746f628516359643a9cb04e45992093951e4562e89039c01b9d"
+        },
+        "requested_cap_seconds": 600,
+        "seconds": 590.7138170829858,
+        "stage_truncated": false,
+        "status": "CAPPED"
+      },
+      "case": 0,
+      "host": "P_PAIR",
+      "kind": "plant",
+      "rung": "D"
+    },
+    {
+      "call": {
+        "blocker": "Frozen7200secondstage deadline and reserved later-rung plant0 coverage",
+        "nominal_cap_seconds": 600,
+        "status": "UNRUN_TIME_LIMIT"
+      },
+      "case": 1,
+      "host": "P_ECHO",
+      "kind": "plant",
+      "rung": "D"
+    },
+    {
+      "call": {
+        "blocker": "Frozen7200secondstage deadline and reserved later-rung plant0 coverage",
+        "nominal_cap_seconds": 600,
+        "status": "UNRUN_TIME_LIMIT"
+      },
+      "case": 1,
+      "host": "P_PAIR",
+      "kind": "plant",
+      "rung": "D"
+    },
+    {
+      "call": {
+        "blocker": "Frozen7200secondstage deadline and reserved later-rung plant0 coverage",
+        "nominal_cap_seconds": 600,
+        "status": "UNRUN_TIME_LIMIT"
+      },
+      "case": 0,
+      "host": "P_ECHO",
+      "kind": "null",
+      "rung": "D"
+    },
+    {
+      "call": {
+        "blocker": "Frozen7200secondstage deadline and reserved later-rung plant0 coverage",
+        "nominal_cap_seconds": 600,
+        "status": "UNRUN_TIME_LIMIT"
+      },
+      "case": 0,
+      "host": "P_PAIR",
+      "kind": "null",
+      "rung": "D"
+    },
+    {
+      "call": {
+        "blocker": "Frozen7200secondstage deadline and reserved later-rung plant0 coverage",
+        "nominal_cap_seconds": 600,
+        "status": "UNRUN_TIME_LIMIT"
+      },
+      "case": 1,
+      "host": "P_ECHO",
+      "kind": "null",
+      "rung": "D"
+    },
+    {
+      "call": {
+        "blocker": "Frozen7200secondstage deadline and reserved later-rung plant0 coverage",
+        "nominal_cap_seconds": 600,
+        "status": "UNRUN_TIME_LIMIT"
+      },
+      "case": 1,
+      "host": "P_PAIR",
+      "kind": "null",
+      "rung": "D"
+    },
+    {
+      "call": {
+        "call": {
+          "command": [
+            "/Users/vycdev/eyeloop/venv/bin/python",
+            "-B",
+            "scripts/pc1166_solver.py",
+            "/Users/vycdev/code/NoitaEyePuzzle-lane3/generated/pc1166/inputs/pilot_P_ECHO_C24_plant0_call.json",
+            "/Users/vycdev/code/NoitaEyePuzzle-lane3/generated/pc1166/outputs/pilot_P_ECHO_C24_plant0.json"
+          ],
+          "libproc_samples": 2511,
+          "libproc_short_reads": 0,
+          "log": {
+            "bytes": 0,
+            "path": "generated/pc1166/outputs/pilot_P_ECHO_C24_plant0_controller.log",
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          },
+          "memory_cap_bytes": 6442450944,
+          "monitor": "libproc own child with child self RSS guard and wait4 fallback",
+          "outer_capped": false,
+          "peak_rss_bytes": 388562944,
+          "reaped": true,
+          "reason": null,
+          "returncode": 0,
+          "seconds": 590.6593651250005
+        },
+        "input": {
+          "bytes": 12692,
+          "path": "generated/pc1166/inputs/pilot_P_ECHO_C24_plant0_call.json",
+          "sha256": "54d2a7112922e5f7e10f1cd8324deaa848ba3b0f5ca96e8ca106d0cc58524430"
+        },
+        "nominal_cap_seconds": 600,
+        "output": {
+          "bytes": 2967,
+          "path": "generated/pc1166/outputs/pilot_P_ECHO_C24_plant0.json",
+          "sha256": "1e7cc374109a0e5b2c624cffcdb6929186e9d272d50928b626f71edea8bfd708"
+        },
+        "requested_cap_seconds": 600,
+        "seconds": 590.6593651250005,
+        "stage_truncated": false,
+        "status": "CAPPED"
+      },
+      "case": 0,
+      "host": "P_ECHO",
+      "kind": "plant",
+      "rung": "C24"
+    },
+    {
+      "call": {
+        "call": {
+          "command": [
+            "/Users/vycdev/eyeloop/venv/bin/python",
+            "-B",
+            "scripts/pc1166_solver.py",
+            "/Users/vycdev/code/NoitaEyePuzzle-lane3/generated/pc1166/inputs/pilot_P_PAIR_C24_plant0_call.json",
+            "/Users/vycdev/code/NoitaEyePuzzle-lane3/generated/pc1166/outputs/pilot_P_PAIR_C24_plant0.json"
+          ],
+          "libproc_samples": 2506,
+          "libproc_short_reads": 0,
+          "log": {
+            "bytes": 0,
+            "path": "generated/pc1166/outputs/pilot_P_PAIR_C24_plant0_controller.log",
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          },
+          "memory_cap_bytes": 6442450944,
+          "monitor": "libproc own child with child self RSS guard and wait4 fallback",
+          "outer_capped": false,
+          "peak_rss_bytes": 890699776,
+          "reaped": true,
+          "reason": null,
+          "returncode": 0,
+          "seconds": 590.6337172919884
+        },
+        "input": {
+          "bytes": 12689,
+          "path": "generated/pc1166/inputs/pilot_P_PAIR_C24_plant0_call.json",
+          "sha256": "04bee93527440e7770ea0c4daf30628dcefbff50c0c1b72a44286a5c72cccf45"
+        },
+        "nominal_cap_seconds": 600,
+        "output": {
+          "bytes": 2967,
+          "path": "generated/pc1166/outputs/pilot_P_PAIR_C24_plant0.json",
+          "sha256": "afdac5363d232c323610043b5ab25a515d8147d5b17887bb8227880518779367"
+        },
+        "requested_cap_seconds": 600,
+        "seconds": 590.6337172919884,
+        "stage_truncated": false,
+        "status": "CAPPED"
+      },
+      "case": 0,
+      "host": "P_PAIR",
+      "kind": "plant",
+      "rung": "C24"
+    },
+    {
+      "call": {
+        "blocker": "Frozen7200secondstage deadline and reserved later-rung plant0 coverage",
+        "nominal_cap_seconds": 600,
+        "status": "UNRUN_TIME_LIMIT"
+      },
+      "case": 1,
+      "host": "P_ECHO",
+      "kind": "plant",
+      "rung": "C24"
+    },
+    {
+      "call": {
+        "blocker": "Frozen7200secondstage deadline and reserved later-rung plant0 coverage",
+        "nominal_cap_seconds": 600,
+        "status": "UNRUN_TIME_LIMIT"
+      },
+      "case": 1,
+      "host": "P_PAIR",
+      "kind": "plant",
+      "rung": "C24"
+    },
+    {
+      "call": {
+        "blocker": "Frozen7200secondstage deadline and reserved later-rung plant0 coverage",
+        "nominal_cap_seconds": 600,
+        "status": "UNRUN_TIME_LIMIT"
+      },
+      "case": 0,
+      "host": "P_ECHO",
+      "kind": "null",
+      "rung": "C24"
+    },
+    {
+      "call": {
+        "blocker": "Frozen7200secondstage deadline and reserved later-rung plant0 coverage",
+        "nominal_cap_seconds": 600,
+        "status": "UNRUN_TIME_LIMIT"
+      },
+      "case": 0,
+      "host": "P_PAIR",
+      "kind": "null",
+      "rung": "C24"
+    },
+    {
+      "call": {
+        "blocker": "Frozen7200secondstage deadline and reserved later-rung plant0 coverage",
+        "nominal_cap_seconds": 600,
+        "status": "UNRUN_TIME_LIMIT"
+      },
+      "case": 1,
+      "host": "P_ECHO",
+      "kind": "null",
+      "rung": "C24"
+    },
+    {
+      "call": {
+        "blocker": "Frozen7200secondstage deadline and reserved later-rung plant0 coverage",
+        "nominal_cap_seconds": 600,
+        "status": "UNRUN_TIME_LIMIT"
+      },
+      "case": 1,
+      "host": "P_PAIR",
+      "kind": "null",
+      "rung": "C24"
+    },
+    {
+      "call": {
+        "call": {
+          "command": [
+            "/Users/vycdev/eyeloop/venv/bin/python",
+            "-B",
+            "scripts/pc1166_solver.py",
+            "/Users/vycdev/code/NoitaEyePuzzle-lane3/generated/pc1166/inputs/pilot_P_ECHO_C12_plant0_call.json",
+            "/Users/vycdev/code/NoitaEyePuzzle-lane3/generated/pc1166/outputs/pilot_P_ECHO_C12_plant0.json"
+          ],
+          "libproc_samples": 2575,
+          "libproc_short_reads": 0,
+          "log": {
+            "bytes": 0,
+            "path": "generated/pc1166/outputs/pilot_P_ECHO_C12_plant0_controller.log",
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          },
+          "memory_cap_bytes": 6442450944,
+          "monitor": "libproc own child with child self RSS guard and wait4 fallback",
+          "outer_capped": false,
+          "peak_rss_bytes": 389562368,
+          "reaped": true,
+          "reason": null,
+          "returncode": 0,
+          "seconds": 590.5110595829901
+        },
+        "input": {
+          "bytes": 11653,
+          "path": "generated/pc1166/inputs/pilot_P_ECHO_C12_plant0_call.json",
+          "sha256": "ce2faaad27623cbe698ef3164540f525a141b0e665f60560e9dbe60dc78dfaff"
+        },
+        "nominal_cap_seconds": 600,
+        "output": {
+          "bytes": 2968,
+          "path": "generated/pc1166/outputs/pilot_P_ECHO_C12_plant0.json",
+          "sha256": "fc2fee4b3de8a9bf4f586aaf37dcbc9d53ded6fcbe7f0a956b55e2e1529dae8a"
+        },
+        "requested_cap_seconds": 600,
+        "seconds": 590.5110595829901,
+        "stage_truncated": false,
+        "status": "CAPPED"
+      },
+      "case": 0,
+      "host": "P_ECHO",
+      "kind": "plant",
+      "rung": "C12"
+    },
+    {
+      "call": {
+        "call": {
+          "command": [
+            "/Users/vycdev/eyeloop/venv/bin/python",
+            "-B",
+            "scripts/pc1166_solver.py",
+            "/Users/vycdev/code/NoitaEyePuzzle-lane3/generated/pc1166/inputs/pilot_P_PAIR_C12_plant0_call.json",
+            "/Users/vycdev/code/NoitaEyePuzzle-lane3/generated/pc1166/outputs/pilot_P_PAIR_C12_plant0.json"
+          ],
+          "libproc_samples": 2537,
+          "libproc_short_reads": 0,
+          "log": {
+            "bytes": 0,
+            "path": "generated/pc1166/outputs/pilot_P_PAIR_C12_plant0_controller.log",
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          },
+          "memory_cap_bytes": 6442450944,
+          "monitor": "libproc own child with child self RSS guard and wait4 fallback",
+          "outer_capped": false,
+          "peak_rss_bytes": 967999488,
+          "reaped": true,
+          "reason": null,
+          "returncode": 0,
+          "seconds": 590.5695609999821
+        },
+        "input": {
+          "bytes": 11650,
+          "path": "generated/pc1166/inputs/pilot_P_PAIR_C12_plant0_call.json",
+          "sha256": "616c0a542d413e45ef2ea53c240e27d152881ac86e1bf41fc0f3cc9b046ef450"
+        },
+        "nominal_cap_seconds": 600,
+        "output": {
+          "bytes": 2969,
+          "path": "generated/pc1166/outputs/pilot_P_PAIR_C12_plant0.json",
+          "sha256": "d8a7843cdc3b6e57e891aeba31495e0b2967b85906ccca39cbb14cc8f341e147"
+        },
+        "requested_cap_seconds": 600,
+        "seconds": 590.5695609999821,
+        "stage_truncated": false,
+        "status": "CAPPED"
+      },
+      "case": 0,
+      "host": "P_PAIR",
+      "kind": "plant",
+      "rung": "C12"
+    },
+    {
+      "call": {
+        "blocker": "Frozen7200secondstage deadline and reserved later-rung plant0 coverage",
+        "nominal_cap_seconds": 600,
+        "status": "UNRUN_TIME_LIMIT"
+      },
+      "case": 1,
+      "host": "P_ECHO",
+      "kind": "plant",
+      "rung": "C12"
+    },
+    {
+      "call": {
+        "blocker": "Frozen7200secondstage deadline and reserved later-rung plant0 coverage",
+        "nominal_cap_seconds": 600,
+        "status": "UNRUN_TIME_LIMIT"
+      },
+      "case": 1,
+      "host": "P_PAIR",
+      "kind": "plant",
+      "rung": "C12"
+    },
+    {
+      "call": {
+        "blocker": "Frozen7200secondstage deadline and reserved later-rung plant0 coverage",
+        "nominal_cap_seconds": 600,
+        "status": "UNRUN_TIME_LIMIT"
+      },
+      "case": 0,
+      "host": "P_ECHO",
+      "kind": "null",
+      "rung": "C12"
+    },
+    {
+      "call": {
+        "blocker": "Frozen7200secondstage deadline and reserved later-rung plant0 coverage",
+        "nominal_cap_seconds": 600,
+        "status": "UNRUN_TIME_LIMIT"
+      },
+      "case": 0,
+      "host": "P_PAIR",
+      "kind": "null",
+      "rung": "C12"
+    },
+    {
+      "call": {
+        "blocker": "Frozen7200secondstage deadline and reserved later-rung plant0 coverage",
+        "nominal_cap_seconds": 600,
+        "status": "UNRUN_TIME_LIMIT"
+      },
+      "case": 1,
+      "host": "P_ECHO",
+      "kind": "null",
+      "rung": "C12"
+    },
+    {
+      "call": {
+        "blocker": "Frozen7200secondstage deadline and reserved later-rung plant0 coverage",
+        "nominal_cap_seconds": 600,
+        "status": "UNRUN_TIME_LIMIT"
+      },
+      "case": 1,
+      "host": "P_PAIR",
+      "kind": "null",
+      "rung": "C12"
+    },
+    {
+      "call": {
+        "call": {
+          "command": [
+            "/Users/vycdev/eyeloop/venv/bin/python",
+            "-B",
+            "scripts/pc1166_solver.py",
+            "/Users/vycdev/code/NoitaEyePuzzle-lane3/generated/pc1166/inputs/pilot_P_ECHO_M24_plant0_call.json",
+            "/Users/vycdev/code/NoitaEyePuzzle-lane3/generated/pc1166/outputs/pilot_P_ECHO_M24_plant0.json"
+          ],
+          "libproc_samples": 2555,
+          "libproc_short_reads": 0,
+          "log": {
+            "bytes": 0,
+            "path": "generated/pc1166/outputs/pilot_P_ECHO_M24_plant0_controller.log",
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          },
+          "memory_cap_bytes": 6442450944,
+          "monitor": "libproc own child with child self RSS guard and wait4 fallback",
+          "outer_capped": false,
+          "peak_rss_bytes": 371687424,
+          "reaped": true,
+          "reason": null,
+          "returncode": 0,
+          "seconds": 590.5461202909937
+        },
+        "input": {
+          "bytes": 15018,
+          "path": "generated/pc1166/inputs/pilot_P_ECHO_M24_plant0_call.json",
+          "sha256": "c8bd4ac872fe1b2b6c20185bd48225de95a6423be6e0f94da9bb6bee35679d31"
+        },
+        "nominal_cap_seconds": 600,
+        "output": {
+          "bytes": 2969,
+          "path": "generated/pc1166/outputs/pilot_P_ECHO_M24_plant0.json",
+          "sha256": "9bf5156f33f02e1d662a454f714f62ce81d40fc473c719431c8fea76f34539ef"
+        },
+        "requested_cap_seconds": 600,
+        "seconds": 590.5461202909937,
+        "stage_truncated": false,
+        "status": "CAPPED"
+      },
+      "case": 0,
+      "host": "P_ECHO",
+      "kind": "plant",
+      "rung": "M24"
+    },
+    {
+      "call": {
+        "call": {
+          "command": [
+            "/Users/vycdev/eyeloop/venv/bin/python",
+            "-B",
+            "scripts/pc1166_solver.py",
+            "/Users/vycdev/code/NoitaEyePuzzle-lane3/generated/pc1166/inputs/pilot_P_PAIR_M24_plant0_call.json",
+            "/Users/vycdev/code/NoitaEyePuzzle-lane3/generated/pc1166/outputs/pilot_P_PAIR_M24_plant0.json"
+          ],
+          "libproc_samples": 2518,
+          "libproc_short_reads": 0,
+          "log": {
+            "bytes": 0,
+            "path": "generated/pc1166/outputs/pilot_P_PAIR_M24_plant0_controller.log",
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          },
+          "memory_cap_bytes": 6442450944,
+          "monitor": "libproc own child with child self RSS guard and wait4 fallback",
+          "outer_capped": false,
+          "peak_rss_bytes": 980697088,
+          "reaped": true,
+          "reason": null,
+          "returncode": 0,
+          "seconds": 590.6344576250413
+        },
+        "input": {
+          "bytes": 15015,
+          "path": "generated/pc1166/inputs/pilot_P_PAIR_M24_plant0_call.json",
+          "sha256": "c7393482a85263ef31f9fcd336dfabe2e705732d10b5162498e1e09d04b56764"
+        },
+        "nominal_cap_seconds": 600,
+        "output": {
+          "bytes": 2967,
+          "path": "generated/pc1166/outputs/pilot_P_PAIR_M24_plant0.json",
+          "sha256": "e9e248fd577e96aa5f521ed0e3ea5456dec799d49803976ff441aca3d40f2f85"
+        },
+        "requested_cap_seconds": 600,
+        "seconds": 590.6344576250413,
+        "stage_truncated": false,
+        "status": "CAPPED"
+      },
+      "case": 0,
+      "host": "P_PAIR",
+      "kind": "plant",
+      "rung": "M24"
+    },
+    {
+      "call": {
+        "blocker": "Frozen7200secondstage deadline and reserved later-rung plant0 coverage",
+        "nominal_cap_seconds": 600,
+        "status": "UNRUN_TIME_LIMIT"
+      },
+      "case": 1,
+      "host": "P_ECHO",
+      "kind": "plant",
+      "rung": "M24"
+    },
+    {
+      "call": {
+        "blocker": "Frozen7200secondstage deadline and reserved later-rung plant0 coverage",
+        "nominal_cap_seconds": 600,
+        "status": "UNRUN_TIME_LIMIT"
+      },
+      "case": 1,
+      "host": "P_PAIR",
+      "kind": "plant",
+      "rung": "M24"
+    },
+    {
+      "call": {
+        "blocker": "Frozen7200secondstage deadline and reserved later-rung plant0 coverage",
+        "nominal_cap_seconds": 600,
+        "status": "UNRUN_TIME_LIMIT"
+      },
+      "case": 0,
+      "host": "P_ECHO",
+      "kind": "null",
+      "rung": "M24"
+    },
+    {
+      "call": {
+        "blocker": "Frozen7200secondstage deadline and reserved later-rung plant0 coverage",
+        "nominal_cap_seconds": 600,
+        "status": "UNRUN_TIME_LIMIT"
+      },
+      "case": 0,
+      "host": "P_PAIR",
+      "kind": "null",
+      "rung": "M24"
+    },
+    {
+      "call": {
+        "blocker": "Frozen7200secondstage deadline and reserved later-rung plant0 coverage",
+        "nominal_cap_seconds": 600,
+        "status": "UNRUN_TIME_LIMIT"
+      },
+      "case": 1,
+      "host": "P_ECHO",
+      "kind": "null",
+      "rung": "M24"
+    },
+    {
+      "call": {
+        "blocker": "Frozen7200secondstage deadline and reserved later-rung plant0 coverage",
+        "nominal_cap_seconds": 600,
+        "status": "UNRUN_TIME_LIMIT"
+      },
+      "case": 1,
+      "host": "P_PAIR",
+      "kind": "null",
+      "rung": "M24"
+    },
+    {
+      "call": {
+        "call": {
+          "command": [
+            "/Users/vycdev/eyeloop/venv/bin/python",
+            "-B",
+            "scripts/pc1166_solver.py",
+            "/Users/vycdev/code/NoitaEyePuzzle-lane3/generated/pc1166/inputs/pilot_P_ECHO_M12_plant0_call.json",
+            "/Users/vycdev/code/NoitaEyePuzzle-lane3/generated/pc1166/outputs/pilot_P_ECHO_M12_plant0.json"
+          ],
+          "libproc_samples": 2519,
+          "libproc_short_reads": 0,
+          "log": {
+            "bytes": 0,
+            "path": "generated/pc1166/outputs/pilot_P_ECHO_M12_plant0_controller.log",
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          },
+          "memory_cap_bytes": 6442450944,
+          "monitor": "libproc own child with child self RSS guard and wait4 fallback",
+          "outer_capped": false,
+          "peak_rss_bytes": 372162560,
+          "reaped": true,
+          "reason": null,
+          "returncode": 0,
+          "seconds": 590.7042796250316
+        },
+        "input": {
+          "bytes": 15018,
+          "path": "generated/pc1166/inputs/pilot_P_ECHO_M12_plant0_call.json",
+          "sha256": "8ffc8a5c9002010ae33b029992b2eef0560463de765f3419f6ada347b5ef7cd9"
+        },
+        "nominal_cap_seconds": 600,
+        "output": {
+          "bytes": 2967,
+          "path": "generated/pc1166/outputs/pilot_P_ECHO_M12_plant0.json",
+          "sha256": "e3737fb77901762dc3353c6db1688d0f2d39bd0ab3a02a66d088ee36b6359dfc"
+        },
+        "requested_cap_seconds": 600,
+        "seconds": 590.7042796250316,
+        "stage_truncated": false,
+        "status": "CAPPED"
+      },
+      "case": 0,
+      "host": "P_ECHO",
+      "kind": "plant",
+      "rung": "M12"
+    },
+    {
+      "call": {
+        "call": {
+          "command": [
+            "/Users/vycdev/eyeloop/venv/bin/python",
+            "-B",
+            "scripts/pc1166_solver.py",
+            "/Users/vycdev/code/NoitaEyePuzzle-lane3/generated/pc1166/inputs/pilot_P_PAIR_M12_plant0_call.json",
+            "/Users/vycdev/code/NoitaEyePuzzle-lane3/generated/pc1166/outputs/pilot_P_PAIR_M12_plant0.json"
+          ],
+          "libproc_samples": 2519,
+          "libproc_short_reads": 0,
+          "log": {
+            "bytes": 0,
+            "path": "generated/pc1166/outputs/pilot_P_PAIR_M12_plant0_controller.log",
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          },
+          "memory_cap_bytes": 6442450944,
+          "monitor": "libproc own child with child self RSS guard and wait4 fallback",
+          "outer_capped": false,
+          "peak_rss_bytes": 982466560,
+          "reaped": true,
+          "reason": null,
+          "returncode": 0,
+          "seconds": 590.7940992080257
+        },
+        "input": {
+          "bytes": 15015,
+          "path": "generated/pc1166/inputs/pilot_P_PAIR_M12_plant0_call.json",
+          "sha256": "0bda5d2aa1935aafdeeeda75d6a713eb72e84a2056b2446b6c6378281cbc29ce"
+        },
+        "nominal_cap_seconds": 600,
+        "output": {
+          "bytes": 2965,
+          "path": "generated/pc1166/outputs/pilot_P_PAIR_M12_plant0.json",
+          "sha256": "838ac04612b34b9355aa1f1294d2b36d9c9469392a620ede740956fcb0010ed8"
+        },
+        "requested_cap_seconds": 600,
+        "seconds": 590.7940992080257,
+        "stage_truncated": false,
+        "status": "CAPPED"
+      },
+      "case": 0,
+      "host": "P_PAIR",
+      "kind": "plant",
+      "rung": "M12"
+    },
+    {
+      "call": {
+        "blocker": "Frozen7200secondstage deadline and reserved later-rung plant0 coverage",
+        "nominal_cap_seconds": 600,
+        "status": "UNRUN_TIME_LIMIT"
+      },
+      "case": 1,
+      "host": "P_ECHO",
+      "kind": "plant",
+      "rung": "M12"
+    },
+    {
+      "call": {
+        "blocker": "Frozen7200secondstage deadline and reserved later-rung plant0 coverage",
+        "nominal_cap_seconds": 600,
+        "status": "UNRUN_TIME_LIMIT"
+      },
+      "case": 1,
+      "host": "P_PAIR",
+      "kind": "plant",
+      "rung": "M12"
+    },
+    {
+      "call": {
+        "blocker": "Frozen7200secondstage deadline and reserved later-rung plant0 coverage",
+        "nominal_cap_seconds": 600,
+        "status": "UNRUN_TIME_LIMIT"
+      },
+      "case": 0,
+      "host": "P_ECHO",
+      "kind": "null",
+      "rung": "M12"
+    },
+    {
+      "call": {
+        "blocker": "Frozen7200secondstage deadline and reserved later-rung plant0 coverage",
+        "nominal_cap_seconds": 600,
+        "status": "UNRUN_TIME_LIMIT"
+      },
+      "case": 0,
+      "host": "P_PAIR",
+      "kind": "null",
+      "rung": "M12"
+    },
+    {
+      "call": {
+        "blocker": "Frozen7200secondstage deadline and reserved later-rung plant0 coverage",
+        "nominal_cap_seconds": 600,
+        "status": "UNRUN_TIME_LIMIT"
+      },
+      "case": 1,
+      "host": "P_ECHO",
+      "kind": "null",
+      "rung": "M12"
+    },
+    {
+      "call": {
+        "blocker": "Frozen7200secondstage deadline and reserved later-rung plant0 coverage",
+        "nominal_cap_seconds": 600,
+        "status": "UNRUN_TIME_LIMIT"
+      },
+      "case": 1,
+      "host": "P_PAIR",
+      "kind": "null",
+      "rung": "M12"
+    },
+    {
+      "call": {
+        "call": {
+          "command": [
+            "/Users/vycdev/eyeloop/venv/bin/python",
+            "-B",
+            "scripts/pc1166_solver.py",
+            "/Users/vycdev/code/NoitaEyePuzzle-lane3/generated/pc1166/inputs/pilot_P_ECHO_CO_plant0_call.json",
+            "/Users/vycdev/code/NoitaEyePuzzle-lane3/generated/pc1166/outputs/pilot_P_ECHO_CO_plant0.json"
+          ],
+          "libproc_samples": 1694,
+          "libproc_short_reads": 0,
+          "log": {
+            "bytes": 0,
+            "path": "generated/pc1166/outputs/pilot_P_ECHO_CO_plant0_controller.log",
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          },
+          "memory_cap_bytes": 6442450944,
+          "monitor": "libproc own child with child self RSS guard and wait4 fallback",
+          "outer_capped": false,
+          "peak_rss_bytes": 359727104,
+          "reaped": true,
+          "reason": null,
+          "returncode": 0,
+          "seconds": 399.24962991598295
+        },
+        "input": {
+          "bytes": 10522,
+          "path": "generated/pc1166/inputs/pilot_P_ECHO_CO_plant0_call.json",
+          "sha256": "c0ce5757f38c27d7f7997060cf755ad60c7c0bd4a22d72e591a51279b8b3c876"
+        },
+        "nominal_cap_seconds": 900,
+        "output": {
+          "bytes": 2961,
+          "path": "generated/pc1166/outputs/pilot_P_ECHO_CO_plant0.json",
+          "sha256": "56ff4cb20411d68f63c0d99e3e54b4b61e71044fd81aac49284a8987483dd4ea"
+        },
+        "requested_cap_seconds": 408.55575899999985,
+        "seconds": 399.24962991598295,
+        "stage_truncated": true,
+        "status": "CAPPED"
+      },
+      "case": 0,
+      "host": "P_ECHO",
+      "kind": "plant",
+      "rung": "CO"
+    },
+    {
+      "call": {
+        "call": {
+          "command": [
+            "/Users/vycdev/eyeloop/venv/bin/python",
+            "-B",
+            "scripts/pc1166_solver.py",
+            "/Users/vycdev/code/NoitaEyePuzzle-lane3/generated/pc1166/inputs/pilot_P_PAIR_CO_plant0_call.json",
+            "/Users/vycdev/code/NoitaEyePuzzle-lane3/generated/pc1166/outputs/pilot_P_PAIR_CO_plant0.json"
+          ],
+          "libproc_samples": 251,
+          "libproc_short_reads": 0,
+          "log": {
+            "bytes": 0,
+            "path": "generated/pc1166/outputs/pilot_P_PAIR_CO_plant0_controller.log",
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          },
+          "memory_cap_bytes": 6442450944,
+          "monitor": "libproc own child with child self RSS guard and wait4 fallback",
+          "outer_capped": false,
+          "peak_rss_bytes": 509575168,
+          "reaped": true,
+          "reason": null,
+          "returncode": 0,
+          "seconds": 59.91195437498391
+        },
+        "input": {
+          "bytes": 10518,
+          "path": "generated/pc1166/inputs/pilot_P_PAIR_CO_plant0_call.json",
+          "sha256": "edd9f4cecf4458182ee156d505f05e15bf82de0fa5bcf7518c04ba3a79922309"
+        },
+        "nominal_cap_seconds": 900,
+        "output": {
+          "bytes": 2955,
+          "path": "generated/pc1166/outputs/pilot_P_PAIR_CO_plant0.json",
+          "sha256": "8cd828191f4bdcbebd849a081160b5e1c09dcd5ddc60817962feb3d933fd99b7"
+        },
+        "requested_cap_seconds": 69.29533300000003,
+        "seconds": 59.91195437498391,
+        "stage_truncated": true,
+        "status": "CAPPED"
+      },
+      "case": 0,
+      "host": "P_PAIR",
+      "kind": "plant",
+      "rung": "CO"
+    },
+    {
+      "call": {
+        "blocker": "Frozen7200secondstage deadline and reserved later-rung plant0 coverage",
+        "nominal_cap_seconds": 600,
+        "status": "UNRUN_TIME_LIMIT"
+      },
+      "case": 1,
+      "host": "P_ECHO",
+      "kind": "plant",
+      "rung": "CO"
+    },
+    {
+      "call": {
+        "blocker": "Frozen7200secondstage deadline and reserved later-rung plant0 coverage",
+        "nominal_cap_seconds": 600,
+        "status": "UNRUN_TIME_LIMIT"
+      },
+      "case": 1,
+      "host": "P_PAIR",
+      "kind": "plant",
+      "rung": "CO"
+    },
+    {
+      "call": {
+        "blocker": "Frozen7200secondstage deadline and reserved later-rung plant0 coverage",
+        "nominal_cap_seconds": 600,
+        "status": "UNRUN_TIME_LIMIT"
+      },
+      "case": 0,
+      "host": "P_ECHO",
+      "kind": "null",
+      "rung": "CO"
+    },
+    {
+      "call": {
+        "blocker": "Frozen7200secondstage deadline and reserved later-rung plant0 coverage",
+        "nominal_cap_seconds": 600,
+        "status": "UNRUN_TIME_LIMIT"
+      },
+      "case": 0,
+      "host": "P_PAIR",
+      "kind": "null",
+      "rung": "CO"
+    },
+    {
+      "call": {
+        "blocker": "Frozen7200secondstage deadline and reserved later-rung plant0 coverage",
+        "nominal_cap_seconds": 600,
+        "status": "UNRUN_TIME_LIMIT"
+      },
+      "case": 1,
+      "host": "P_ECHO",
+      "kind": "null",
+      "rung": "CO"
+    },
+    {
+      "call": {
+        "blocker": "Frozen7200secondstage deadline and reserved later-rung plant0 coverage",
+        "nominal_cap_seconds": 600,
+        "status": "UNRUN_TIME_LIMIT"
+      },
+      "case": 1,
+      "host": "P_PAIR",
+      "kind": "null",
+      "rung": "CO"
+    }
+  ]
+}

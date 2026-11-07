@@ -1,4 +1,19 @@
 {
+  "development_failed_controls": 2,
+  "exploratory_compile_wrapper_exception": {
+    "command": "clang++ -std=c++17 -O2 scripts/pc1166_matching_control.cpp -o generated/pc1166/matching_control",
+    "correction": "Final kernel was rebuilt and run through the timed libproc/common-child wrapper with repository-local TMPDIR. All frozen scientific solver calls use that wrapper.",
+    "limitation": "Issued directly through the foreground tool, not the task child wrapper. The compiler temporary path was therefore not explicitly redirected for this one exploratory invocation; whether temporary bytes were written outside generated is unverified. No global temporary directory was inspected.",
+    "purpose": "Isolate the zero-length reachability FAILED_CONTROL",
+    "result": "Executable returned1withdomaincounterexample0->{0},1->{1,2};usedsolelyfordiagnosis",
+    "stage": "PRE_FRESH_PLANTS"
+  },
+  "initial_filename_discovery_overbreadth": {
+    "correction": "Subsequent scientific reads use named reference paths. Reservation content audit uses committed exact administrative basenames, with protected1082paths skipped. No private fixture, historical Eye-answer payload or long-job content was opened.",
+    "issue": "Filename inventory was broader than the repository exact-path rule for results. No payload content was opened or hashed by that discovery; no scratch path was enumerated or searched.",
+    "scope": "rg --files over notes,scripts,andresults,thenfilenamefilterforPBANK1160/1147,reservations,monitorand933names",
+    "stage": "INITIAL_REFERENCE_DISCOVERY_BEFORE_PLANTS"
+  },
   "initial_mutant_diagnostic": {
     "issue": "New frequency bound initially also applied to the deliberately noninjective mutant; not a production verdict error. Guarded by injective and full controls rerun.",
     "log": {
@@ -6,7 +21,7 @@
       "path": "generated/pc1166/outputs/controls_initial_mutant_fault.log",
       "sha256": "1f17a4724db3c9abf461a469dda86e52a7464338a2bffd77bf4f9b925f3863f2"
     },
-    "status": "CORRECTED_BEFORE_FRESH_PLANTS"
+    "status": "FAILED_CONTROL_REPAIRED_BEFORE_FRESH_PLANTS"
   },
   "matching": "Alternating reachability filters unsupported bank edges after Hall. Reduced exhaustive and fullkey controls rerun on final native binary.",
   "matching_filter_failed_control": {
