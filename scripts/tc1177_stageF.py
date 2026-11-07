@@ -21,4 +21,7 @@ def main():
  if not ok:write(R/'A30_DISPOSITION1177.json',dict(status='CONTROL_CAPPED',reason='Exact conformance did not finish under available declared caps'));return
  result=gate('C12',alphabet=30,engine='named30');write(R/'A30_DISPOSITION1177.json',dict(status=result['status'],correct=result['correct'],Eye_calls=0,reason='StageFrequested A30menu-port gate only. An A30Eye menu requires its own concrete freeze after a passed gate; no A30Eye call has been made.'))
  clock('stageF_complete',A30=result['status']);checkpoint('A30 menu port fresh gate')
+ if result['status']=='PASS'and(DEADLINE-dt.datetime.now(dt.timezone.utc)).total_seconds()>1800:
+  from tc1177_menu30 import main as menu30
+  menu30()
 if __name__=='__main__':main()

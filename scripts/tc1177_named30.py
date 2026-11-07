@@ -89,6 +89,10 @@ def solve_once(name,ct,crib,seconds,supplied_sigma=None,supplied_key=None,restri
         out.update(key=key,sigma=sigma,plaintext=plain,exact_reencryption=True,solved_horizon=sum(map(len,ct)),key_class_count=None)
     return out
 
+def known(name,ct,sigma,crib=None,supplied=None,all_domains=False,seconds=590):
+    # A30 has its own bank; never route through the inherited A27 catalog.
+    return solve_once(name,ct,crib,seconds,supplied_sigma=sigma,supplied_key=supplied)
+
 def prefix(ct,h):
     out=[];left=h
     for row in ct:

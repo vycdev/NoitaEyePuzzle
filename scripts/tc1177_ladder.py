@@ -48,6 +48,13 @@ def gate(rung,alphabet=27,engine='decoder'):
   for i,p in enumerate(packets):
    rows.append(invoke(p,rung,i,null,True,engine));write(R/f'GATE_PROGRESS{alphabet}_1177.json',dict(rows=rows))
  write(R/f'GATE_OUTPUT_SEAL{alphabet}_1177.json',dict(outputs=[r.get('output')for r in rows],utc=dt.datetime.now(dt.timezone.utc).isoformat()))
+ views=[];abc=ABC if alphabet==27 else'abcdefghijklmnopqrstuvwxyzåäö '
+ for index,row in enumerate(rows):
+  if row.get('output'):
+   returned=read(ROOT/row['output']['path'])
+   if returned['status']=='SAT':
+    view=dict(index=index,kind='plant'if index<4 else'null',text=[''.join(abc[a]for a in body)for body in returned['plaintext']],output=row['output']);views.append(view);print('SEALED_GATE_SAT_TEXT',canon(view),flush=True)
+ write(R/f'GATE_SAT_REVIEWS{alphabet}_1177.json',dict(rows=views,all_outputs_sealed_before_review=True))
  for i,row in enumerate(rows[:4]):
   if row.get('output'):row['grade']=grade(read(ROOT/row['output']['path']),read(ROOT/packets[i]['answer']['path']),alphabet)
  good=sum(r.get('grade',{}).get('success',False)for r in rows[:4]);passed=good>=3 and all(r.get('unreadable_certified',False)for r in rows[4:]);obj=dict(status='PASS'if passed else'FAIL',rung=rung,alphabet=alphabet,correct=[r.get('grade',{}).get('correct')for r in rows[:4]],successes=good,rows=rows,packets=packets);write(R/f'OWNER_GATE{alphabet}_1177.json',obj);checkpoint(f'A{alphabet} {rung} owner gate disposition');return obj

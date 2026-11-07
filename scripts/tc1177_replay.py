@@ -37,8 +37,12 @@ def main():
  for p in read(R/'PINS1177.json')['files']:assert pin(ROOT/p['path'])==p
  for p in read(R/'FREEZE1177M.json')['code']:assert pin(ROOT/p['path'])==p
  write(R/'PRESERVATION1177.json',dict(status='PASS',historical_pins_unchanged=True,initial_menu_code_unchanged=True))
+ metadata()
+ print(canon(dict(replay='PASS',keys=len(rows),characters=chars)),flush=True)
+
+def metadata():
  monitors=[read(p)for p in(G/'logs').glob('*.monitor.json')];assert all(m['reaped']for m in monitors)
  write(R/'RESOURCE_AUDIT1177.json',dict(children=len(monitors),all_reaped=True,peak_rss_bytes=max([m['peak_rss_bytes']for m in monitors]or[0]),reasons=dict(collections.Counter(m['reason']for m in monitors)),workers=1,threads=1,memory_cap_bytes=6*1024**3,scope='Direct owned children only; resource preflights separately have intentional1GiB limits. Long job observed read-only, never altered.'))
- files=[pin(p)for p in sorted(G.rglob('*'))if p.is_file()and p.name!='.gitignore'];write(R/'GENERATED_MANIFEST1177.json',dict(files=files,total_bytes=sum(p['bytes']for p in files),bulk_ignored=True,dependencies='Python3.12,numpy,OR-Tools,clang++17,libproc; existing venv only, no installation.',replay_command=PY+' -B scripts/tc1177_replay.py',regeneration='Public books: exact URLs/hashes in SOURCES1177. Menu: exact1172pinned FULL_MENU4096/FULL_DECOYS4096. New engine: clang++ -O3 -std=c++17 -dynamiclib scripts/tc1177_engine.cpp -o generated/tc1177/engine.dylib. Each numerical output: original JSON in generated/tc1177/inputs passed to its matching tc1177 script under600/120caps. Source plants: tc1177_build[30].py with recorded book/seed before decoding; all public source normalization/source/null seeds preserved. Eye packet imported once from public derived messages; subsequent access only owned cache under frozen permission.'))
- print(canon(dict(replay='PASS',keys=len(rows),characters=chars)),flush=True)
+ files=[pin(p)for p in sorted(G.rglob('*'))if p.is_file()and p.name!='.gitignore'and not p.name.startswith('checkpoint_')];write(R/'GENERATED_MANIFEST1177.json',dict(files=files,total_bytes=sum(p['bytes']for p in files),bulk_ignored=True,dependencies='Python3.12,numpy,OR-Tools,clang++17,libproc; existing venv only, no installation.',replay_command=PY+' -B scripts/tc1177_replay.py',regeneration='Public books: exact URLs/hashes in SOURCES1177. Menu: exact1172pinned FULL_MENU4096/FULL_DECOYS4096. New engine: clang++ -O3 -std=c++17 -dynamiclib scripts/tc1177_engine.cpp -o generated/tc1177/engine.dylib. Each numerical output: original JSON in generated/tc1177/inputs passed to its matching tc1177 script under600/120caps. Source plants: tc1177_build[30].py with recorded book/seed before decoding; all public source normalization/source/null seeds preserved. Eye packet imported once from public derived messages; subsequent access only owned cache under frozen permission.'))
+
 if __name__=='__main__':main()
