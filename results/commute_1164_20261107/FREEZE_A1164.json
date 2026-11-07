@@ -1,0 +1,56 @@
+{
+  "before_cohort": true,
+  "before_eye_import": true,
+  "cohort": "8each,seed1164200000+8*family_index+index,keyseed+100000",
+  "diagnostics": [
+    "passages",
+    "merged_windows",
+    "closures",
+    "offsets",
+    "passage-count14to24subset"
+  ],
+  "eye_prior": "119C5,128/182squares,18passages,4trimmedcoresalreadyknown;no novel discovery claim",
+  "families": {
+    "C1": "Z83 letter-dependent translations; fixed3a readers; each shift uniformly from56values proving no-double;seeded arbitrary common reset",
+    "C2": "1163COSET17:17phasekeys;rawphase t before49,t-ALIGN after;bodychart x+7b after49",
+    "N1": "1071leadingA4/A27:two recipefields,arbitrarycommonreset",
+    "N2": "1071RAIL3 on even case,SD_SWAP on odd;frozen1061actions,arbitrarycommonreset"
+  },
+  "files": [
+    {
+      "bytes": 3048,
+      "path": "scripts/cm1164_measure.py",
+      "sha256": "164cdeb565f030836b48a7ea4637a6eb7bc2a5895b6e62fbf5f247b146020145"
+    },
+    {
+      "bytes": 4747,
+      "path": "scripts/cm1164_cohort.py",
+      "sha256": "6815ca9dec6b356460401c3dd8b3d491bdab3f80c1224a5e20e35a3fdcc79e7b"
+    },
+    {
+      "bytes": 5569,
+      "path": "scripts/cm1164_stage1.py",
+      "sha256": "6ca73a5a9d48dfe957b1ca79d9259cfbe2d0d07bd3890a60d6aad30cd59df28f"
+    },
+    {
+      "bytes": 5581,
+      "path": "results/commute_1164_20261107/SOURCES1164.json",
+      "sha256": "133bfacecdec37eba96b7bea7f956973f25b1f0dfb75490ecf23629d625173e5"
+    },
+    {
+      "bytes": 5212,
+      "path": "results/copy_cores_1071_20261105/CERTRULE1071.json",
+      "sha256": "76a0913448571932d091af0584b4eff42b841525ca26709c3d34db2904008ee8"
+    }
+  ],
+  "pilot": "First2perfamily. PASS iff some raw failure-count statistic has min(N1+N2)>max(C1+C2). Pilot uses same first2 as final8.",
+  "source": "Unchanged1065plaintext(seed,corpus):lengths,36forks,18joined34-character copyspans;8freshbooks indexed0..7in each family. No detector/source or key redraw;C2doubles reported, not filtered.",
+  "statistics": {
+    "S_core": "Same square count on unchanged CERTRULE1071trimmedcores;rawfailures plus defined;fewerthan10Eye squares=>UNCLEAR",
+    "S_full": "rt1065commutation legacy=True:C5extra-map definition,119Eye reference;rawfailures",
+    "S_sq": "tp1057_commute.count total failures,defined denominator reported;128/182Eye reference"
+  },
+  "status": "FROZEN",
+  "utc": "2026-11-07T03:27:02.211500+00:00",
+  "verdict": "PerstatHOLDS iff Eye>max16C;REOPENED iff Eye<=linear75thpercentile16C;elseUNCLEAR;S_core<10defined=>UNCLEAR. OverallHOLDS iff(S_coreorS_sqHOLDS)andnoneREOPENED;REOPENED iffS_fullandS_sqREOPENED;elseUNCLEAR. FailedpilotforcesUNCLEAR/branchA."
+}
