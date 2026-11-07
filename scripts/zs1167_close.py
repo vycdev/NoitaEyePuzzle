@@ -148,7 +148,7 @@ Budgets are per packet/model:600sEye and300scomparison, shared across49/98/255/f
 |---|---:|---|---|---|---|
 '''+ '\n'.join(erows)+f'''
 
-**{title}** Full texts alone receive frozen A27 v3 scores, and every recovered key physically re-encrypts before reporting. Both reflection scores are report-only on the eyes. No new cipher SIGNAL or Tier2promotion follows from an unfinished legality search.
+**{title}** The table retains each frozen consumer’s own result. M2 contains M1 because its injective bank may equal 3a, so every M1 SAT prefix also proves M2 feasibility, even when the separate M2 search caps. Full texts alone receive frozen A27 v3 scores, and every recovered key physically re-encrypts before reporting. Both reflection scores are report-only on the eyes. No new cipher SIGNAL or Tier2promotion follows from an unfinished legality search.
 
 ## Replay and delivery
 
