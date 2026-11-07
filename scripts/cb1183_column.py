@@ -63,6 +63,7 @@ def evaluate(ct):
  verdict='COLUMN_UNPOWERED'if not c['powered']else'COLUMN_LOW'if x['K']<min(en['q005'],fi['q005'])else'COLUMN_HIGH'if x['K']>max(en['q995'],fi['q995'])else'COMPATIBLE'
  rng=np.random.default_rng(1183605000);ix=rng.integers(0,49,(20000,49));num=np.array(x['per_cell_K'])[ix].sum(1);den=np.array(x['per_cell_n'])[ix].sum(1);lo,hi=map(float,np.quantile(num/den,[.025,.975]));factor=(x['pair_cells']-x['forced_different_pair_cells'])/x['pair_cells'];qmin=math.ceil(factor/hi)if hi else None;qmax=math.floor(factor/lo)if lo else None
  maxclasses=max(len(set(row[t]for row in ct))for t in range(49));qmin=max(qmin or 0,maxclasses)
+ if x['K']==0:qmin=read(R/'UNIFORM_ZERO_AUX1183.json')['minimum_uniform_alphabet95'];qmax=None
  x.update(pair_cells_including_forced_forks=x['pair_cells']+len(TREE),rate_including_forced_forks=x['K']/(x['pair_cells']+len(TREE)),fork_convention='Primary t>fork. Including t=f adds36 forced-zero pair-cells, changes no K or frozen K band.',verdict=verdict,cluster_bootstrap95=[lo,hi],effective_uniform_alphabet_min=qmin,effective_uniform_alphabet_max=qmax,max_observed_column_classes=maxclasses,bands=c['bands'],geometry_factor=factor,scope=read(R/'COLUMN_PROTOCOL1183.json')['scope'],not_logical_language_exclusion=True)
  write(R/'COLUMN_EYE1183.json',x);return x
 if __name__=='__main__':main()
