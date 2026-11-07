@@ -1,8 +1,8 @@
-"""Exact puzzle decoder with paid unknown glyph naming.
+"""Exact TOFFOLI19 puzzle decoder for A30: abcdefghijklmnopqrstuvwxyzåäö(space).
 
-Known-naming probes use complete phase-map intersections. Hidden naming uses
-an exact finite CP-SAT model with one worker, no language objective or source
-assumptions. A timeout is UNKNOWN, never a cipher-family rejection.
+Known and hidden naming both use one-worker CP-SAT with the explicit30point
+bank and independent complete physical replay. A cap remains UNKNOWN. This
+port claims no decoder support for the other historical design families.
 """
 from tc1177_models import *
 from ortools.sat.python import cp_model
@@ -24,6 +24,7 @@ def known(name,ct,sigma,crib=None,supplied=None,all_domains=False):
     return out
 
 def build(name,ct,crib=None,supplied_sigma=None,supplied_key=None,restricted=None,naming_options=None):
+    assert name=='TOFFOLI19'
     model=cp_model.CpModel();P=DESIGNS[name]
     Q=[model.new_int_var(0,82,'q'+str(g)) for g in range(83)];model.add_all_different(Q)
     if naming_options is not None:model.add_allowed_assignments(Q,[[sigma.index(g) for g in range(83)] for sigma in naming_options])

@@ -32,7 +32,12 @@ def main():
   assert ip.exists(),('Returned key missing original input',p)
   spec=read(ip);ct=spec.get('ct');assert ct is not None,ip;alphabet=z.get('alphabet',30 if 'gate_30_'in p.name or p.name=='K30.json'else 27);got=physical(z['plaintext'],z['key'],z['sigma'],alphabet);assert got==ct,('REENCRYPTION_FAILURE',p)
   n=sum(map(len,ct));chars+=n;rows.append(dict(output=pin(p),input=pin(ip),alphabet=alphabet,cells=n,exact_reencryption=True))
- write(R/'REPLAY1177.json',dict(status='PASS',returned_keys=len(rows),characters=chars,rows=rows,method='Independent explicit input-bit polynomial, bank exponent, body chart and naming; every complete returned key checked against its archived original input packet.'))
+ planted=[]
+ for p in sorted((G/'answers').glob('plant_*.json')):
+  ans=read(p);seed=int(p.stem.split('_')[-1]);alphabet=30 if 1177420000<=seed<1177420004 else 27
+  assert physical(ans['plaintext'],ans['key'],ans['sigma'],alphabet)==ans['ciphertext'],('PLANT_REPLAY_FAILURE',p)
+  planted.append(dict(answer=pin(p),alphabet=alphabet,cells=sum(map(len,ans['ciphertext'])),exact_reencryption=True))
+ write(R/'REPLAY1177.json',dict(status='PASS',returned_keys=len(rows),characters=chars,rows=rows,generated_plant_keys=len(planted),generated_plant_characters=sum(r['cells']for r in planted),generated_plants=planted,method='Independent explicit input-bit polynomial, bank exponent, body chart and naming; every complete returned key checked against its archived original input packet.'))
  # Preserve every original pin and frozen setting. No protected source is read.
  for p in read(R/'PINS1177.json')['files']:assert pin(ROOT/p['path'])==p
  for p in read(R/'FREEZE1177M.json')['code']:assert pin(ROOT/p['path'])==p
