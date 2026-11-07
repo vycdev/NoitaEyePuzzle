@@ -26,10 +26,12 @@ def main():
         o=read(ROOT/r['output']['path']) if r.get('output') and r['monitor']['reason']=='EXIT' else dict(status='CAPPED')
         r['grade']=grade(o,read(ROOT/cohorts[r['case']]['answer']['path']))
     for r in outputs[4:]:
-        if r['status']=='SAT':
-            o=read(ROOT/r['output']['path']);print('GATE_NULL_RETURNED_TEXT',json.dumps([''.join(ABC[a] for a in row) for row in o['plaintext']]),flush=True)
+        o=read(ROOT/r['output']['path']) if r.get('output') else {}
+        r['null_output_absent']=not(o.get('plaintext') or o.get('key') or o.get('solutions'))
+        if o.get('plaintext'):
+            print('GATE_NULL_RETURNED_TEXT',json.dumps([''.join(ABC[a] for a in row) for row in o['plaintext']]),flush=True)
     good=sum(x['grade']['success'] for x in outputs[:4]);ns=[r['status'] for r in outputs[4:]]
-    ok=good>=3 and all(s in ('UNSAT','CAPPED') for s in ns)
+    ok=good>=3 and all(r['status'] in ('UNSAT','CAPPED') and r['null_output_absent'] for r in outputs[4:])
     result=dict(rung=rung,status=('PASS_MARGINAL' if good==3 else 'PASS') if ok else 'FAIL',successes=good,correct=[r['grade']['correct'] for r in outputs[:4]],null_status=ns,null_UNSAT=ns.count('UNSAT'),null_CAPPED=ns.count('CAPPED'),outputs=outputs,cohorts=cohorts,freeze_commit=freeze_commit,seal_commit=seal_commit)
     write(R/'OWNER_GATE1178.json',result);clock('stage2_gate_graded',status=result['status'],correct=result['correct'],null_status=ns);checkpoint('stage2 equal budget gate '+result['status'])
     capped=next((r for r in outputs[4:] if r['status']=='CAPPED'),None)
