@@ -19,6 +19,7 @@ def main():
     write(R/'REPLAY1178.json',dict(returned_keys=len(verified),characters=chars,keys=verified,seals_verified=len(seals),independent_encrypter=pin(ROOT/'scripts/np1174_independent.py')))
     children=[json.loads(line) for line in (R/'CHILDREN1178.jsonl').read_text().splitlines()]
     native=[read(p) for p in (G/'outputs').glob('*.resource.json')]
+    native += [read(p) for p in (G/'pinned/baseline_controls').glob('*.resource.json')]
     filters=[read(p) for p in (G/'logs').glob('*.prefilter.monitor.json')]
     allrows=children+native+filters;research=[x for x in allrows if not x.get('tag','').startswith('preflight_')]
     resources=dict(peak_recorded_rss_bytes=max([x['peak_rss_bytes'] for x in allrows]+[0]),research_peak_recorded_rss_bytes=max([x['peak_rss_bytes'] for x in research]+[0]),outer_reasons=dict(collections.Counter(x['reason'] for x in children)),native_reasons=dict(collections.Counter(x['reason'] for x in native)),prefilter_reasons=dict(collections.Counter(x['reason'] for x in filters)),all_recorded_children_reaped=all(x['reaped'] for x in allrows),max_numerical_workers=2,library_threads_per_worker=1,cap_per_child_gib=6,elapsed_seconds=(dt.datetime.now(dt.timezone.utc)-START).total_seconds(),start=START.isoformat(),deadline=DEADLINE.isoformat())
@@ -32,12 +33,13 @@ def main():
         assert b['book'] not in inventory['ids']
         for k in ('raw','normalized'):assert pin(ROOT/b[k]['path'])==b[k]
     write(R/'SOURCE_AUDIT1178.json',dict(books=[b['book'] for b in books],all_unreserved_at_snapshot=True,all_raw_and_normalized_pins_verified=True,continuous_source_tree='Exact36pair tree independently asserted by inherited source generator on every plant',inventory=pin(G/'reservation_inventory.json'),scope='Committed administrative reservation metadata at stage0; explicitly forbidden1176/1177 content and uncommitted metadata excluded'))
+    regeneration=read(R/'REGENERATION_AUDIT1178.json');assert regeneration['status']=='PASS' and regeneration['gate_run_specs_verified']==8
     review=read(R/'TEXT_REVIEW1178.json');assert review['executor_reviewed'] is True
     texts=G/'outputs/RETURNED_TEXT1178.jsonl'
     if texts.exists():assert pin(texts)==review['artifact']
     else:assert review['returned']==0
     manifest=[pin(p) for p in sorted(G.rglob('*')) if p.is_file() and not any(x in p.relative_to(G).parts for x in ('tmp','cache'))]
-    write(R/'GENERATED_MANIFEST1178.json',dict(files=manifest,total_bytes=sum(x['bytes'] for x in manifest),regeneration='Restore frozen books/catalogue/native artifacts with /Users/vycdev/eyeloop/venv/bin/python scripts/pg1178_regenerate.py. Then fresh-owned replay area only: pg1178_ladder.py; pg1178_gate.py; if passed pg1178_pilot.py then pg1178_pilot_v2.py and pg1178_stage4.py; optional pg1178_stagef.py; independent review then pg1178_close_v2.py. Original frozen artifacts must not be overwritten. Eye importer is guarded to one original source read; regeneration does not import the Eye packet.',dependencies=dict(python=sys.version,numpy=np.__version__,platform=sys.platform,compiler='Apple clang++ -O3 -std=c++17',solver='Unmodified1174 exact native puzzle phase-image propagator; libproc own-child supervision'),input_pins=pin(R/'PINS1178.json')))
+    write(R/'GENERATED_MANIFEST1178.json',dict(files=manifest,total_bytes=sum(x['bytes'] for x in manifest),regeneration='Restore frozen books/catalogue/native artifacts with /Users/vycdev/eyeloop/venv/bin/python scripts/pg1178_regenerate_v2.py. Then fresh-owned replay area only: pg1178_ladder.py; pg1178_gate.py; if passed pg1178_pilot.py then pg1178_pilot_v2.py and pg1178_stage4.py; optional pg1178_stagef.py; independent review then pg1178_close_v2.py. Original frozen artifacts must not be overwritten. Eye importer is guarded to one original source read; regeneration does not import the Eye packet.',dependencies=dict(python=sys.version,numpy=np.__version__,platform=sys.platform,compiler='Apple clang++ -O3 -std=c++17',solver='Unmodified1174 exact native puzzle phase-image propagator; libproc own-child supervision'),input_pins=pin(R/'PINS1178.json')))
     ladder=read(R/'LADDER1178.json');gate=read(R/'OWNER_GATE1178.json');pilot=read(R/'MENU_PILOT1178.json') if (R/'MENU_PILOT1178.json').exists() else None
     menu=read(R/'EYE_MENU1178.json') if (R/'EYE_MENU1178.json').exists() else None
     rdecode=read(R/'EYE_R1178.json') if (R/'EYE_R1178.json').exists() else None
@@ -81,6 +83,7 @@ def main():
             lines.append('|'+str(h)+'|'+'|'.join(ss)+'|')
         ranks=read(R/'FIRST_DEATH_RANKS1178.json');lines+=['','First-death intervals and rank ranges: '+str([(x['kind'],x['first_death_lower'],x['first_death_upper'],[x['rank_lower'],x['rank_upper']]) for x in ranks['rows']])+'. A missing upper bound is right-censoring; a capped horizon is never called death. Overlapping rank intervals do not identify an Eye-specific effect.']
     else:lines+=['','StageF not run: '+review.get('stageF_omission','time limit or readable-output stop, as recorded in stage clocks')+'.']
+    lines+=['', 'Regeneration audit: four initial gate base-packet paths were reused for run specs containing the same ciphertext plus the frozen crib and600s budget. The original base bytes are reconstructed separately and match every original source hash exactly; all8actual sealed gate specs match the frozen ciphertext/crib/budget, with no supplied key or naming. No sealed run file or original receipt was replaced. The initial restore assertion exposed this filename alias; pg1178_regenerate_v2.py now handles both representations explicitly and passes8book/6base/8run-spec checks.']
     scope=read(R/'INPUT_SCOPE_DISCLOSURE1178.json')
     lines+=['', f'Input-scope disclosure: the stage0 filename substring included preservation-named and other reserve-labelled research receipts as well as reservation metadata: {scope["classification"]}. This was broader than reservation metadata. No referenced payload was followed; the conservative excluded-book set cannot make a reserved book fresh. The original inventory is preserved and no source/solver was tuned from receipt contents beyond excluded book IDs. Future inventories should use explicit reservation/reserve basenames.']
     lines+=['', 'Per-process nice -n10 requests for the gate and initial pilot were denied by the sandbox (Operation not permitted); execution retained inherited priority. No system/other-process priority or power setting was changed.']
@@ -94,6 +97,6 @@ def main():
     if menu:pending.append(f'|Frozen1172opening menu under gated POLEFIX17|Equal decoys and2freshparentmenus|{"SIGNAL readable output" if readable else "UNCLEAR; no readable text"}|{str(menu["arms"])}|')
     if legality:pending.append('|Exact full free-naming POLEFIX17 Eye legality|900s Eye plus2parent/2opening/2iid; censored first-death ranks|UNCLEAR at capped horizons; exact UNSAT scoped only to stated model|'+str([(r['kind'],r['status']) for r in legality['rows'] if r['horizon']==1027])+'|')
     pending+=['','[Full report](../POLEGATE_20261107.md)']
-    (ROOT/'notes/pending/step1178_IDEAS_ROWS.md').write_text('\n'.join(pending)+'\n')
+    pending_path=ROOT/'notes/pending/step1178_IDEAS_ROWS.md';pending_path.parent.mkdir(parents=True,exist_ok=True);pending_path.write_text('\n'.join(pending)+'\n')
     clock('stage5_complete',returned_keys=len(verified),characters=chars);checkpoint('stage5 replay resources manifest report pending rows')
 if __name__=='__main__':main()
