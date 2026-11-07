@@ -10,6 +10,20 @@
       }
     }
   ],
+  "closeout_certificate_comparison": {
+    "fix": "JSON-normalize the freshly regenerated certificate before object equality. No source,solver,ciphertext,key,output,grade or gate setting changes.",
+    "initial_call": {
+      "bytes": 408,
+      "path": "results/pbank2_1160_20261107/REPLAY_CALL1160.json",
+      "sha256": "3e3ecf4911bee4e2f88e448ebde2642b0e1ae76f68c99904603eff63c5b563c6"
+    },
+    "initial_log": {
+      "bytes": 1354,
+      "path": "generated/pb1160/outputs/finish_replay.log",
+      "sha256": "9ec4bdc1f54d61d478dc9903d0f3675f66967c8b9fcb7e1bcc493fd8b815a211"
+    },
+    "reason": "Python certificate run intervals are tuples; JSON reloads them as lists. Initial direct object equality failed although independent canonical serialized reproduction had already matched all32frozen records byte-for-byte."
+  },
   "correction": "Early helper import without-B wrote this task-only cache under scripts/__pycache__. Retained under ignored generated/pb1160/cache and removed only that task-owned cache. All subsequent helper entries use-B. No historical cache or other lane file touched.",
   "initial_python_alias": "python absent in login shell; explicit /Users/vycdev/eyeloop/venv/bin/python used.",
   "ps_and_setrlimit": "Sandbox denies both; no process was enumerated/signalled by these probes. Serial owned-child tracking and self-RSS guards replace those checks.",
