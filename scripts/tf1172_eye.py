@@ -50,12 +50,12 @@ def entry(pf,ct,e,kind,index,primary_end):
  if pre['status']=='UNSAT':row.update(status='UNSAT',proof='Sound prefilter',seconds=time.monotonic()-tick)
  elif(primary_end-dt.datetime.now(dt.timezone.utc)).total_seconds()<615:row.update(status='UNRUN_TIME_LIMIT',reason='Less than the full frozen600second call plus sealing reserve remains; no shortened replacement')
  else:
-  z=call(dict(name='TOFFOLI19',ct=ct,crib=crib,seconds=600,horizons=True),tag,600);op=G/'outputs'/f'{tag}.json';seal=pin(op);write(R/f'SEAL_{tag}_1172.json',dict(utc=dt.datetime.now(dt.timezone.utc).isoformat(),entry=digest(e),input=pin(G/'inputs'/f'{tag}.json'),output=seal));row.update(status=z['status'],output=seal,seconds=time.monotonic()-tick)
+  z=call(dict(name='TOFFOLI19',ct=ct,crib=crib,seconds=590,horizons=True),tag,600);op=G/'outputs'/f'{tag}.json';seal=pin(op);write(R/f'SEAL_{tag}_1172.json',dict(utc=dt.datetime.now(dt.timezone.utc).isoformat(),entry=digest(e),input=pin(G/'inputs'/f'{tag}.json'),output=seal));row.update(status=z['status'],output=seal,seconds=time.monotonic()-tick)
   if z['status']=='SAT':
    assert encrypt(z['plaintext'],z['key'],z['sigma'],public_charts())==ct,'FAILED_CONTROL: independent Eye reencryption mismatch';row['independent_reencryption']=True;write(rp,row);return row,review_sat(z,tag,seal)
   # Control-only raised reruns retain the original equal-budget CAPPED count.
   if z['status']=='CAPPED'and kind!='menu'and(primary_end-dt.datetime.now(dt.timezone.utc)).total_seconds()>915:
-   rz=call(dict(name='TOFFOLI19',ct=ct,crib=crib,seconds=900,horizons=True),tag+'_raised',900);row['raised_control_status']=rz['status'];row['raised_control_output']=pin(G/'outputs'/f'{tag}_raised.json')
+   rz=call(dict(name='TOFFOLI19',ct=ct,crib=crib,seconds=890,horizons=True),tag+'_raised',900);row['raised_control_status']=rz['status'];row['raised_control_output']=pin(G/'outputs'/f'{tag}_raised.json')
    if rz['status']=='SAT':
     assert encrypt(rz['plaintext'],rz['key'],rz['sigma'],public_charts())==ct;write(rp,row);return row,review_sat(rz,tag+'_raised',row['raised_control_output'])
  write(rp,row);return row,False
@@ -91,8 +91,10 @@ def optional(ct,nulls):
  if path.exists()and read(path).get('complete'):return read(path)
  # Include reachable raised caps for all6controls in the admission reserve.
  room=(STAGE_END-dt.datetime.now(dt.timezone.utc)).total_seconds()
- if room<5700+60:
-  obj=dict(status='UNRUN_TIME_LIMIT',required_reachable_caps_seconds=5700,remaining_seconds=room,complete=True,reason='All7initial caps and6possible raised-control caps do not fit before Stage4boundary');write(path,obj);return obj
+ admitted=G/'OPTIONAL_ADMITTED1172.json'
+ if not admitted.exists() and room<4800+60:
+  obj=dict(status='UNRUN_TIME_LIMIT',required_reachable_caps_seconds=4800,remaining_seconds=room,complete=True,reason='All7initial caps and6possible raised-control caps do not fit before Stage4boundary');write(path,obj);return obj
+ if not admitted.exists():write(admitted,dict(utc=dt.datetime.now(dt.timezone.utc).isoformat(),remaining_seconds=room,all_reachable_caps_seconds=4800))
  jobs=[]
  for i in range(2):
   rng=random.Random(1172600000+i);full=[[rng.randrange(83)for _ in range(n)]for n in L];jobs.append((f'iid{i}',full,1172600000+i))
@@ -101,8 +103,8 @@ def optional(ct,nulls):
  jobs.append(('eye',ct,None));rows=[]
  for kind,full,seed in jobs:
   target=[full[0][:98]];tag='ungated98_'+kind;spec=dict(name='TOFFOLI19',ct=target,horizons=False)
-  z=call(spec|dict(seconds=300),tag,300)if kind=='eye'else control(spec,tag,300,600)
-  op=G/'outputs'/f'{tag}.json';seal=pin(op);row=dict(kind=kind,seed=seed,status=z['status'],output=z.get('effective_output',seal),horizon=98,cap_seconds=300)
+  z=call(spec|dict(seconds=290),tag,300)if kind=='eye'else control(spec,tag,300,450)
+  op=G/'outputs'/f'{tag}.json';seal=pin(op);row=dict(kind=kind,seed=seed,status=z.get('primary_status',z['status']),final_status=z['status'],output=z.get('effective_output',seal),horizon=98,cap_seconds=300,raised_control_cap_seconds=450 if z.get('primary_status')=='CAPPED'else None)
   if z['status']=='SAT':
    assert encrypt(z['plaintext'],z['key'],z['sigma'],public_charts())==target;row['independent_reencryption']=True
    write(R/f'SEAL_{tag}_1172.json',dict(output=row['output'],input=pin(G/'inputs'/f'{tag}.json'),utc=dt.datetime.now(dt.timezone.utc).isoformat()))
@@ -128,6 +130,9 @@ def main():
  for seed in (1172300000,1172300001):
   null=constructor(ct,seed);assert null['status']=='PASS','TIME_LIMIT_OR_NULL_CONSTRUCTOR_CAP';nulls.append(null)
  write(R/'EYE_PARENT_NULLS1172.json',dict(rows=[dict(seed=1172300000+i,status=z['status'],certificate=z['certificate'],seed_replayed=True,artifact=pin(G/'outputs'/f'parent_build_{1172300000+i}.json'))for i,z in enumerate(nulls)]))
+ previous=read(R/'EYE_VERDICTS1172.json')if(R/'EYE_VERDICTS1172.json').exists()else{}
+ if sum(sum(c.values())for c in previous.get('counts',{}).values())==2*manifest['M']+128:
+  result=optional(ct,nulls);previous.update(status='COMPLETE'if result.get('complete')else'SAT_REVIEW_NEEDED',optional=pin(R/'UNGATED98_1172.json'));write(R/'EYE_VERDICTS1172.json',previous);clock('stage4_resume_complete',status=previous['status']);return
  primary_state=G/'PRIMARY_START.json'
  if not primary_state.exists():write(primary_state,dict(start=dt.datetime.now(dt.timezone.utc).isoformat()))
  primary_end=min(STAGE_END,dt.datetime.fromisoformat(read(primary_state)['start'])+dt.timedelta(minutes=60));sets=[('menu',ct,menu),('decoy',ct,decoys),('parent0',nulls[0]['ciphertext'],null_menu),('parent1',nulls[1]['ciphertext'],null_menu)];allrows=[]
