@@ -5,15 +5,15 @@
   "proposals": [
     {
       "axis": "A81 digit-product automorphism completed by two fixed points; differs from coordinate transposition and quinary digit addition, and from the pair-wreath action1061.",
-      "bits_to_deduce": 284.15312038193633,
+      "bits_to_deduce": 698.0524210523452,
       "copy_prediction": "Aligned copied source ranks use identical phase maps. C_j o C_i^-1 is one exact relabelling on each entire34-cell copied span, for every legal key.",
-      "decoder": "Branch on one finite phase-map catalogue: each observation intersects legal 27-point image bitsets. At most107568 maps per phase;1027 intersections; no plaintext search.",
-      "encrypter": "Four independently keyed S3 permutations act on the four base3 digits of x<81;81,82 stay fixed. Add an independently keyed w mod83. Seventeen independent phase tuples. Common B[a]=(a+1)^5 mod83. Phase=t modP before49, (t-ALIGN[b]) modP afterwards; apply fixed public C_b after49. Reset each body.",
+      "decoder": "Branch on one finite phase-map catalogue: each observation intersects legal 27-point image bitsets. At most107568 maps per phase;1027 intersections; no plaintext search. When naming is hidden, branch on the83 inverse glyph coordinates plus shared phase parameters using exact finite CP-SAT constraints; its full-size cost is experimentally unknown, not inferred from the supplied-naming path.",
+      "encrypter": "Four independently keyed S3 permutations act on the four base3 digits of x<81;81,82 stay fixed. Add an independently keyed w mod83. Seventeen independent phase tuples. Common B[a]=(a+1)^5 mod83. Phase=t modP before49, (t-ALIGN[b]) modP afterwards; apply fixed public C_b after49. Reset each body. Finally apply one arbitrary shared glyph permutation sigma in S83, after all body charts.",
       "id": "TRIADIC17",
-      "key_space": "(1296*83)^17",
+      "key_space": "(1296*83)^17 *83!",
       "mechanical_bits": 284.15312038193633,
-      "naming_bits": 0,
-      "naming_scope": "Fixed public A27 order, numeric glyph coordinates and body charts. No unknown global glyph permutation; no83! gauge waiver.",
+      "naming_bits": 413.8993006704089,
+      "naming_scope": "Arbitrary common83-label permutation is paid and hidden in C24/C12/M24/R. A/N supply it. Fixed numeric/source bank is still declared, not learned.",
       "nearest_prior_review": [
         {
           "examples": [],
@@ -84,15 +84,15 @@
     },
     {
       "axis": "Nested Boolean monomial gates inside a64-point block with19 sentinels; no Feistel cycle-walk or additive state update.",
-      "bits_to_deduce": 235.1257491955916,
+      "bits_to_deduce": 649.0250498660005,
       "copy_prediction": "Aligned copied source ranks use identical phase maps. C_j o C_i^-1 is one exact relabelling on each entire34-cell copied span, for every legal key.",
-      "decoder": "Enumerate5312 phase maps and intersect exact image bitsets. Triangular equations invert from low bits upward. Full-size cost linear in1027 after catalogue.",
-      "encrypter": "For x<64, output bit j is x_j XOR (k_j AND product(x_i,i<j)), j=0..5, with empty product1. For64..82 use x. Add w mod83. Nineteen independent k in0..63,w in0..82. Common B[a]=(a+1)^5 mod83. Phase=t modP before49, (t-ALIGN[b]) modP afterwards; apply fixed public C_b after49. Reset each body.",
+      "decoder": "Enumerate5312 phase maps and intersect exact image bitsets. Triangular equations invert from low bits upward. Full-size cost linear in1027 after catalogue. When naming is hidden, branch on the83 inverse glyph coordinates plus shared phase parameters using exact finite CP-SAT constraints; its full-size cost is experimentally unknown, not inferred from the supplied-naming path.",
+      "encrypter": "For x<64, output bit j is x_j XOR (k_j AND product(x_i,i<j)), j=0..5, with empty product1. For64..82 use x. Add w mod83. Nineteen independent k in0..63,w in0..82. Common B[a]=(a+1)^5 mod83. Phase=t modP before49, (t-ALIGN[b]) modP afterwards; apply fixed public C_b after49. Reset each body. Finally apply one arbitrary shared glyph permutation sigma in S83, after all body charts.",
       "id": "TOFFOLI19",
-      "key_space": "(64*83)^19",
+      "key_space": "(64*83)^19 *83!",
       "mechanical_bits": 235.1257491955916,
-      "naming_bits": 0,
-      "naming_scope": "Fixed public A27 order, numeric glyph coordinates and body charts. No unknown global glyph permutation; no83! gauge waiver.",
+      "naming_bits": 413.8993006704089,
+      "naming_scope": "Arbitrary common83-label permutation is paid and hidden in C24/C12/M24/R. A/N supply it. Fixed numeric/source bank is still declared, not learned.",
       "nearest_prior_review": [
         {
           "examples": [],
@@ -125,15 +125,15 @@
     },
     {
       "axis": "Discrete three-interval exchange keyed per phase, distinct from per-letter prefix reversal and a single full rotation.",
-      "bits_to_deduce": 234.94173870504522,
+      "bits_to_deduce": 648.8410393754541,
       "copy_prediction": "Aligned copied source ranks use identical phase maps. C_j o C_i^-1 is one exact relabelling on each entire34-cell copied span, for every legal key.",
-      "decoder": "Enumerate275643 phase maps; quotient equal 27-point maps, then exact image intersection. The two-cut branch never grows with source length.",
-      "encrypter": "Choose1<=i<j<=82. Move interval[i,j) before[0,i), retain[j,83): output x+j-i if x<i, x-i if i<=x<j, else x. Add w mod83. Thirteen independent cut/shift triples. Common B[a]=(a+1)^5 mod83. Phase=t modP before49, (t-ALIGN[b]) modP afterwards; apply fixed public C_b after49. Reset each body.",
+      "decoder": "Enumerate275643 phase maps; quotient equal 27-point maps, then exact image intersection. The two-cut branch never grows with source length. When naming is hidden, branch on the83 inverse glyph coordinates plus shared phase parameters using exact finite CP-SAT constraints; its full-size cost is experimentally unknown, not inferred from the supplied-naming path.",
+      "encrypter": "Choose1<=i<j<=82. Move interval[i,j) before[0,i), retain[j,83): output x+j-i if x<i, x-i if i<=x<j, else x. Add w mod83. Thirteen independent cut/shift triples. Common B[a]=(a+1)^5 mod83. Phase=t modP before49, (t-ALIGN[b]) modP afterwards; apply fixed public C_b after49. Reset each body. Finally apply one arbitrary shared glyph permutation sigma in S83, after all body charts.",
       "id": "CUTEX13",
-      "key_space": "(3321*83)^13",
+      "key_space": "(3321*83)^13 *83!",
       "mechanical_bits": 234.94173870504522,
-      "naming_bits": 0,
-      "naming_scope": "Fixed public A27 order, numeric glyph coordinates and body charts. No unknown global glyph permutation; no83! gauge waiver.",
+      "naming_bits": 413.8993006704089,
+      "naming_scope": "Arbitrary common83-label permutation is paid and hidden in C24/C12/M24/R. A/N supply it. Fixed numeric/source bank is still declared, not learned.",
       "nearest_prior_review": [
         {
           "examples": [],
@@ -187,15 +187,15 @@
     },
     {
       "axis": "Extension of1158 projective phases: zero-completed inverse has a finite exceptional value at a bank pole, whereas1158 forbids bank poles; slope fixed1. No general new rational-map axis.",
-      "bits_to_deduce": 216.75134066579542,
+      "bits_to_deduce": 630.6506413362043,
       "copy_prediction": "Aligned copied source ranks use identical phase maps. C_j o C_i^-1 is one exact relabelling on each entire34-cell copied span, for every legal key.",
-      "decoder": "Enumerate6889 phase maps; exact intersections. The exceptional pole is a genuine83rd permutation point, not an omitted undefined value.",
-      "encrypter": "Choose p,w inF83. Output inv0(x-p)+w, inv0(0)=0, inv0(z)=z^-1 otherwise. Seventeen independent pairs. Poles inside the A27 bank are explicitly legal. Common B[a]=(a+1)^5 mod83. Phase=t modP before49, (t-ALIGN[b]) modP afterwards; apply fixed public C_b after49. Reset each body.",
+      "decoder": "Enumerate6889 phase maps; exact intersections. The exceptional pole is a genuine83rd permutation point, not an omitted undefined value. When naming is hidden, branch on the83 inverse glyph coordinates plus shared phase parameters using exact finite CP-SAT constraints; its full-size cost is experimentally unknown, not inferred from the supplied-naming path.",
+      "encrypter": "Choose p,w inF83. Output inv0(x-p)+w, inv0(0)=0, inv0(z)=z^-1 otherwise. Seventeen independent pairs. Poles inside the A27 bank are explicitly legal. Common B[a]=(a+1)^5 mod83. Phase=t modP before49, (t-ALIGN[b]) modP afterwards; apply fixed public C_b after49. Reset each body. Finally apply one arbitrary shared glyph permutation sigma in S83, after all body charts.",
       "id": "POLEFIX17",
-      "key_space": "(83*83)^17",
+      "key_space": "(83*83)^17 *83!",
       "mechanical_bits": 216.75134066579542,
-      "naming_bits": 0,
-      "naming_scope": "Fixed public A27 order, numeric glyph coordinates and body charts. No unknown global glyph permutation; no83! gauge waiver.",
+      "naming_bits": 413.8993006704089,
+      "naming_scope": "Arbitrary common83-label permutation is paid and hidden in C24/C12/M24/R. A/N supply it. Fixed numeric/source bank is still declared, not learned.",
       "nearest_prior_review": [
         {
           "examples": [],
