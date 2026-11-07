@@ -14,6 +14,9 @@ def hybrid(sp,seconds,tag):
 base.native=hybrid
 if __name__=='__main__':
  spec=read(sys.argv[1]);out=sys.argv[2]
+ if (G/'withdraw_hybrid_v1_pilot').exists() and spec.get('tag','').startswith('hpilot_'):
+  write(out,dict(status='SKIPPED_BACKEND_REVISION',seconds=0.0,trace=[dict(reason='Hand CNF pilot retained; native automaton backend fresh pilot follows.')]))
+  sys.exit(0)
  if 'native_spec' in spec:r=hybrid(spec['native_spec'],spec['seconds'],spec['tag'])
  else:r=base.solve(**spec)
  write(out,r)
