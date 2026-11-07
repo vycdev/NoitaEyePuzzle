@@ -33,6 +33,7 @@ def call(name,ct,crib,tag,cap=600,inner=None,horizons=None):
 
 def checkpoint(label):
     paths=[str(p.relative_to(ROOT))for p in (ROOT/'scripts').glob('fg1179_*')]+[str(R.relative_to(ROOT)),'notes/FORMGATE_20261107.md','notes/pending/step1179_IDEAS_ROWS.md']
+    paths += ['generated/fg1179/.gitignore']
     paths=[p for p in paths if (ROOT/p).exists()]
     subprocess.run(['git','add','--',*paths],check=True);subprocess.run([PY,'scripts/check_artifact_budget.py'],check=True);subprocess.run(['git','diff','--cached','--check'],check=True)
     if subprocess.run(['git','diff','--cached','--quiet']).returncode:subprocess.run(['git','-c','pack.threads=1','commit','-m','FORMGATE step1179: '+label],check=True)
