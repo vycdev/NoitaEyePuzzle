@@ -26288,12 +26288,12 @@ NEXT: Build and validate stronger free-naming propagation on fresh AFFINE17 synt
 
 |Tier|Hypothesis and test|Result and scope|
 |---|---|---|
-|1|Replace additiveZ83CP with exact chronological successor reuse; pay unknown bank inM2.|Six1164complete key sets plus twoM2sets,two proved faults,mechanism-off and4full-key controls pass; M1/M2COUNTGATE iidfull=-329.0854/-283.1741,conditioned=-262.7887/-216.8774.|
-|1|FreshK/C24/C12/Rladder and conditional owner gate.|L*={'M1': None, 'M2': None};gate=NOT_POWERED;Konlyisdiagnostic. Historical1164K: SAT successor companion CAPPED at600.3393229580252s versus600sCPcap. AllunfinishedsearchesUNKNOWN.|
-|1|Onepushedfreeze then exactEyelegality at49/98/255/full with4parentnull,8iid,8conditioned permodel.|Route=UNGATED_EXACT_LEGALITY;readable=False;perhorizoncountsandSATintervals:[EYE_VERDICTS1167](../results/zsucc_1167_20261107/EYE_VERDICTS1167.json). Unrun/cappeddenominatorsretained;nomodelrejectionorSIGNALfromcaps.|
-|1|Replay keys,seeds,pins and shared ledger folds.|1712keys/40452characters independently reencrypted;19pins preserved;1160/1162payloads exact,1165/1166untouched.|
+|1|Replace additive Z83 CP with exact chronological successor reuse; pay for the unknown bank in M2.|Sixteen complete key sets, two proved faults, a mechanism-off pair and four full-key controls pass. M1/M2 COUNTGATE: iid full = −329.0854/−283.1741; conditioned = −262.7887/−216.8774.|
+|1|Fresh K/C24/C12/R ladder and conditional owner gate.|L*={'M1': None, 'M2': None}; gate=NOT_POWERED; K is diagnostic. Historical 1164 K: chronological successor solver CAPPED at 598.01 s versus the 600 s CP cap. All unfinished searches remain UNKNOWN.|
+|1|One pushed freeze, then exact Eye legality at 49/98/255/full with 4 parent nulls, 8 iid and 8 conditioned strings per model.|Route=UNGATED_EXACT_LEGALITY; readable=False; per-horizon counts and SAT intervals: [EYE_VERDICTS1167](../results/zsucc_1167_20261107/EYE_VERDICTS1167.json). Unrun and capped cases remain in the denominators; caps supply no model rejection or SIGNAL.|
+|1|Replay keys, seeds, pins and shared ledger folds.|1712 keys / 40452 characters independently re-encrypted; 19 pins preserved; 1160/1162 payloads exact, 1165/1166 untouched.|
 
-Full report:[ZSUCC](ZSUCC_20261107.md). Owner98%plusprovenequivalencegateunchanged;noTier2promotion.
+Full report: [ZSUCC](ZSUCC_20261107.md). The owner's 98% plus proven-equivalence gate is unchanged; no Tier 2 promotion.
 
 NEXT: Test the successor equation after scaling coordinates by 28, using r in 1–56, on fresh plants with glyph names supplied.
 <!-- END_STEP1167 -->
