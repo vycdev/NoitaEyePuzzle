@@ -23,6 +23,10 @@
     {
       "event": "The two initial direct clang++ tool invocations inherited the shell temporary-directory environment. Compiler-created temporary paths were not audited, so their repository-local placement is not certified. Python research workers and the regeneration/build helper explicitly set repository-local TMPDIR/cache paths. All deliberate task outputs remain inside the owned repository.",
       "stage": 1
+    },
+    {
+      "event": "The completed pilot checkpoint first failed git diff --cached --check on two trailing-whitespace lines in Stage4orchestration. Whitespace was stripped; scientific outputs were retained and not rerun; artifact check/commit/push then repeated.",
+      "stage": 1
     }
   ]
 }
