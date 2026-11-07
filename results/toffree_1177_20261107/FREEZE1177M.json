@@ -1,0 +1,112 @@
+{
+  "admission": "Each full600second cap must fit in remaining total full-call budget and Stage1boundary; uncalled survivors remain UNRUN. Every entry receives prefilter regardless.",
+  "authorization": "Owner-directed full1172 C12 opening-menu route, previously gated1169; no ciphertext-only recovery permission.",
+  "child_seconds": 600,
+  "code": [
+    {
+      "bytes": 1869,
+      "path": "scripts/tc1177_common.py",
+      "sha256": "e58b6195f7f003bcd652ba40353673e38f01ef11b6ea742b8991fe8f0b035d85"
+    },
+    {
+      "bytes": 296,
+      "path": "scripts/tc1177_dummy.py",
+      "sha256": "4a427bcb9e08a9730598ee2216f966ce66704f5b2b1de1e2b6d5e659b23c2016"
+    },
+    {
+      "bytes": 4302,
+      "path": "scripts/tc1177_limit.py",
+      "sha256": "f4b17b19b4073300cb75d21a66a63d565e5f30b88a7c093a6b8e9a13d16f7d12"
+    },
+    {
+      "bytes": 7406,
+      "path": "scripts/tc1177_menu.py",
+      "sha256": "b5c7f12f5a502738dd1593af3841841508f145638334c46a5aaea8073f391917"
+    },
+    {
+      "bytes": 8327,
+      "path": "scripts/tc1177_models.py",
+      "sha256": "d56f7e607f75ea6beb1c748bd9bfd24af46cdc80083e6ed7be1e779d65dd0279"
+    },
+    {
+      "bytes": 7698,
+      "path": "scripts/tc1177_named.py",
+      "sha256": "115c4f878c44f333c97b22b8d8cadabd660bd621aeacb952183f4a7d7ac25d62"
+    },
+    {
+      "bytes": 2047,
+      "path": "scripts/tc1177_nulls.py",
+      "sha256": "690eb3056204c2eb4108aacbc5fffd168b971d905189e7c491892cfd79253894"
+    },
+    {
+      "bytes": 4273,
+      "path": "scripts/tc1177_prefilter.py",
+      "sha256": "94adca69052213f86f1c03e6ada194211836ee485a520cada92ef40e9fa79191"
+    },
+    {
+      "bytes": 2723,
+      "path": "scripts/tc1177_readability.py",
+      "sha256": "4768d568cb5d32a08e66ff3e0f7af7c7bd1c8cecb8402b4a64007ac1507a6958"
+    },
+    {
+      "bytes": 2487,
+      "path": "scripts/tc1177_reference.py",
+      "sha256": "0298ba6f54a42d3d9d5d767fb4cc0ef56e4b356a76bcae7ebb3376d03ad76214"
+    },
+    {
+      "bytes": 1202,
+      "path": "scripts/tc1177_run.py",
+      "sha256": "3d7b271de95c28c443d3b0a3c2b438bf3930eb43091cee3a8624056363710e16"
+    },
+    {
+      "bytes": 10026,
+      "path": "scripts/tc1177_sources.py",
+      "sha256": "da07a4eb84e5cb3b90b31e0df30aca3669261c4485f08dc7068daeb0e5dc6bda"
+    },
+    {
+      "bytes": 5802,
+      "path": "scripts/tc1177_stage0.py",
+      "sha256": "45b120754bde8b9a2ef0a0bcb814062b1b3270eed8585575b060d1c9fe08c6c2"
+    }
+  ],
+  "decoy": {
+    "bytes": 1698733,
+    "path": "generated/tc1177/menu/DECOYS4096.json",
+    "sha256": "e57a5cd65c70262a5dfe2f9079dc5cd6a286080fc0b61b56f6ef4f6b88c5b1b2"
+  },
+  "draft_null64": {
+    "bytes": 142224,
+    "path": "generated/tf1172/menu/NULL_MENU64.json",
+    "sha256": "3b232dd62c8d5de65961badc97c4754ee2762207df5e867cdf4f3de9af8e9381"
+  },
+  "internal_seconds": 590,
+  "menu": {
+    "bytes": 9065137,
+    "path": "generated/tc1177/menu/MENU4096.json",
+    "sha256": "90e1c9e55f785e5acab12a569c0c30a896fbc0ee6441b1b5390b6de5fd248617"
+  },
+  "null512": {
+    "bytes": 1132384,
+    "path": "generated/tc1177/menu/NULL_MENU512.json",
+    "sha256": "3a29ac9f6892e6dd9c01461972028c16daaf79a1ea94934361db152ba3567326"
+  },
+  "null_selection_seed": 1177300100,
+  "order": {
+    "bytes": 247639,
+    "path": "generated/tc1177/menu/INTERLEAVE.json",
+    "sha256": "d570fc84c949b4d6cc01f47c1a618d1ab660bed7a064a1a7844fd08ebc63f71d"
+  },
+  "order_description": "One frozen random interleave of4096real+4096decoy, then512same frozen entries on each of two fresh strict parent nulls.",
+  "order_seed": 1177500002,
+  "packet_sha256": "92163ee334b3dc0d2becc9c2cf2c6b6261235b475ce31744ffa7c3132d64d94f",
+  "parent_seeds": [
+    1177300000,
+    1177300001
+  ],
+  "readability": "Read every sealed SAT in full; A27v3 report-only. Equal real/decoy rates supply no Eye-specific claim.",
+  "requires_push_before_eye": true,
+  "solver": "Pinned1172 CP-SAT and phase-image prefilter, owned copies, one numerical worker",
+  "stage1_boundary": "2026-11-07T15:18:23+00:00",
+  "total_full_call_seconds": 1500,
+  "utc": "2026-11-07T14:41:13.534296+00:00"
+}
