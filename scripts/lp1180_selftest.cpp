@@ -1,5 +1,5 @@
 #include <set>
-#define main lp_main
+#define LP1180_LIBRARY
 #include "lp1180_solver.cpp"
 #undef main
 int main(int argc,char** argv){

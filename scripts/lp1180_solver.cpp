@@ -50,6 +50,7 @@ struct LP:Engine {
 void lpw(ostream& o,const Answer& a,const array<int,27>& s){
  o<<"\"key\":{\"period\":"<<a.key.P<<",\"rank\":"<<a.key.k<<",\"multiplier\":"<<a.key.u<<",\"power\":"<<a.key.e<<",\"offsets\":";arrayjson(o,a.key.o);o<<",\"steps\":";arrayjson(o,s);o<<"},\"sigma\":";array<int,83> sig;for(int g=0;g<83;g++)sig[a.q[g]]=g;arrayjson(o,sig);o<<",\"plaintext\":[";bool f=true;for(auto& r:a.pt){if(!f)o<<',';f=false;arrayjson(o,r);}o<<']';
 }
+#ifndef LP1180_LIBRARY
 int main(int argc,char** argv){
  if(argc!=3)return 2;ifstream in(argv[1]);LP en;double seconds;int fd;in>>seconds>>fd>>en.held.P>>en.held.k>>en.held.u>>en.held.e;for(int& v:en.held.o)in>>v;en.stepset=readvec(in);auto data=readrows(in),crib=readrows(in);en.sigma=readvec(in);in>>en.supplied;if(en.supplied)for(int& v:en.heldsteps)in>>v;if(!in)return 3;
  auto start=chrono::steady_clock::now();en.deadline=start+chrono::milliseconds((long)(seconds*1000));en.init();Answer a=en.run(data,crib),last;auto ss=en.outsteps,laststeps=ss;int n=0;for(auto& r:data)n+=r.size();int lo=0,hi=n;vector<tuple<int,int>> trace;long pnodes=0;
@@ -59,3 +60,5 @@ int main(int argc,char** argv){
  if(a.status==0&&fd){out<<",\"first_death_cell\":";if(hi-lo==1)out<<hi;else out<<"null";out<<",\"first_death_bracket\":["<<lo+1<<','<<hi<<"],\"first_death_trace\":[";bool first=true;for(auto [h,s]:trace){if(!first)out<<',';first=false;out<<"{\"horizon\":"<<h<<",\"status\":\""<<(s==1?"SAT":s==0?"UNSAT":"CAPPED")<<"\"}";}out<<']';if(last.status==1){out<<",\"prefix_witness\":{";lpw(out,last,laststeps);out<<'}';}}
  out<<"}\n";return 0;
 }
+
+#endif
