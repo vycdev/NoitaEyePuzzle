@@ -8,10 +8,10 @@ def plant(name,seed,book,tag,wide=False,seconds=110):
  k=key_draw(name,seed);sig=naming_draw(seed);base=G/f'answers/source_{tag}.json'
  if wide:
   import pw1176_wide as w
-  config=read(R/'W_MODEL1176.json');key=w.draw_key(seed,config);w.configure_source(src,config,key)
- else:key=k
- rr=src.construct(name,book,phase_key(name,k),seed,seconds,str(base));assert rr['verdict']=='WITNESS',rr
- x=read(base);replay=G/f'answers/source_replay_{tag}.json';rr2=src.construct(name,book,phase_key(name,k),seed,seconds,str(replay));assert rr2['verdict']=='WITNESS';y=read(replay);assert x['plaintext']==y['plaintext'] and x['windows']==y['windows']
+  config=read(R/'W_MODEL1176.json');key=w.draw_key(seed,config);skey=w.configure_source(src,config,key)
+ else:key=k;skey=phase_key(name,k)
+ rr=src.construct(name,book,skey,seed,seconds,str(base));assert rr['verdict']=='WITNESS',rr
+ x=read(base);replay=G/f'answers/source_replay_{tag}.json';rr2=src.construct(name,book,skey,seed,seconds,str(replay));assert rr2['verdict']=='WITNESS';y=read(replay);assert x['plaintext']==y['plaintext'] and x['windows']==y['windows']
  ct=w.physical_w(config,key,sig,x['plaintext']) if wide else physical(name,k,sig,x['plaintext'])
  x.update(name=name,key=key,sigma=sig,ciphertext=ct,seed=seed,book=book,wide=wide);ap=G/f'answers/{tag}.json';ip=G/f'inputs/packet_{tag}.json';write(ap,x);write(ip,dict(name=name,ct=ct))
  return dict(status='PASS',seed=seed,book=book,answer=pin(ap),input=pin(ip),source=rr,seed_replayed=True)
