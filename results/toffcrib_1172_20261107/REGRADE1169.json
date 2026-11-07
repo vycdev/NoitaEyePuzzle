@@ -1,0 +1,158 @@
+{
+  "conformance": [
+    {
+      "case": 0,
+      "cells": 1027,
+      "matches": 1027
+    },
+    {
+      "case": 1,
+      "cells": 1027,
+      "matches": 1027
+    },
+    {
+      "case": 2,
+      "cells": 1027,
+      "matches": 1027
+    },
+    {
+      "case": 3,
+      "cells": 1027,
+      "matches": 1027
+    }
+  ],
+  "independence": "Grading uses only tf1172_reference.encrypt, not decoder physical()/1169 grade(). Null UNSATs are rerun with unchanged1169 solver logic in owned storage.",
+  "prefix_claim": {
+    "argument": "Triangular low-input-bit inversion; disjoint sentinel extension; injective fifth-power bank (gcd(5,82)=1); common per-clock shift and permutation sigma, no history or body chart before49. Thus equality is equivalent cellwise, hence for every prefix.",
+    "quantifier": "Every legal key, every body pair, prefix length0..49",
+    "verdict": "PROVED"
+  },
+  "rows": [
+    {
+      "agrees": true,
+      "case": 0,
+      "certificate": {
+        "bytes": 1221,
+        "path": "generated/tf1172/answers/residual_certificate_0.json",
+        "sha256": "a4ebe6bf0b631ec92509e26da806a576d73e2305041933ffddb373577b55dc82"
+      },
+      "correct": 1020,
+      "exact_reencryption": true,
+      "kind": "plant",
+      "residuals": 7,
+      "total": 1027
+    },
+    {
+      "agrees": true,
+      "case": 1,
+      "certificate": {
+        "bytes": 582,
+        "path": "generated/tf1172/answers/residual_certificate_1.json",
+        "sha256": "f631e5604dd48c76a299e2dfe56eb88bca092b9a2157b2a015de96cb09fe2bbc"
+      },
+      "correct": 1027,
+      "exact_reencryption": true,
+      "kind": "plant",
+      "residuals": 0,
+      "total": 1027
+    },
+    {
+      "agrees": true,
+      "case": 2,
+      "certificate": {
+        "bytes": 858,
+        "path": "generated/tf1172/answers/residual_certificate_2.json",
+        "sha256": "0bbf7a8adc8997763fc0b23f2c88776470af8e1659aa09f3f1e81243a7a3a031"
+      },
+      "correct": 1024,
+      "exact_reencryption": true,
+      "kind": "plant",
+      "residuals": 3,
+      "total": 1027
+    },
+    {
+      "agrees": true,
+      "case": 3,
+      "certificate": {
+        "bytes": 948,
+        "path": "generated/tf1172/answers/residual_certificate_3.json",
+        "sha256": "7188d69355b8f0bbc20a46589944209f2270fdf0ba85b01c66e85bf61bfd5ceb"
+      },
+      "correct": 1023,
+      "exact_reencryption": true,
+      "kind": "plant",
+      "residuals": 4,
+      "total": 1027
+    },
+    {
+      "agrees": true,
+      "case": 0,
+      "kind": "null",
+      "previous": "UNSAT",
+      "replay": {
+        "bytes": 842,
+        "path": "generated/tf1172/outputs/regrade_null0.json",
+        "sha256": "1a5e342b514fda29c512d8538643fd86bd839cac51991f457e36906af0fe7bc7"
+      },
+      "replayed": "UNSAT",
+      "sealed_output": {
+        "bytes": 657,
+        "path": "generated/m100_1169/priority_gate/first_outputs/gate_TOFFOLI19_C12_0_null.json",
+        "sha256": "b63cbf21ea825cb937f66e5b61bd74b6b788d3a84eb6023638cb5b1a2f21ea8d"
+      }
+    },
+    {
+      "agrees": true,
+      "case": 1,
+      "kind": "null",
+      "previous": "UNSAT",
+      "replay": {
+        "bytes": 831,
+        "path": "generated/tf1172/outputs/regrade_null1.json",
+        "sha256": "36bc5985df3c1a4acd356ec86eafe90e1c108e0f66baa752645b9b75db63e441"
+      },
+      "replayed": "UNSAT",
+      "sealed_output": {
+        "bytes": 656,
+        "path": "generated/m100_1169/priority_gate/first_outputs/gate_TOFFOLI19_C12_1_null.json",
+        "sha256": "b2cf2ec69612f6f76f291c1718cd1e65c7900b93c612df8745a2ce4ded28b901"
+      }
+    },
+    {
+      "agrees": true,
+      "case": 2,
+      "kind": "null",
+      "previous": "UNSAT",
+      "replay": {
+        "bytes": 836,
+        "path": "generated/tf1172/outputs/regrade_null2.json",
+        "sha256": "08f433ec7757df943c58e466d38986333a9ecf1129b96cb2e103a82b3618ca87"
+      },
+      "replayed": "UNSAT",
+      "sealed_output": {
+        "bytes": 658,
+        "path": "generated/m100_1169/priority_gate/first_outputs/gate_TOFFOLI19_C12_2_null.json",
+        "sha256": "c4d708513b30c6d78f42899928f57c97a5fef7742b7fad7069e2a81d07629bf6"
+      }
+    },
+    {
+      "agrees": true,
+      "case": 3,
+      "kind": "null",
+      "previous": "UNSAT",
+      "replay": {
+        "bytes": 839,
+        "path": "generated/tf1172/outputs/regrade_null3.json",
+        "sha256": "97850bcdcd1aef24187e6ca29d243c7ae92ab35650869c8854af891631fd89df"
+      },
+      "replayed": "UNSAT",
+      "sealed_output": {
+        "bytes": 656,
+        "path": "generated/m100_1169/priority_gate/first_outputs/gate_TOFFOLI19_C12_3_null.json",
+        "sha256": "ee2ccea3917e9b3a62a9adffbf8ada4518ce4f32232a752981b1ba2922183374"
+      }
+    }
+  ],
+  "source": "Authoritative first-output and answer archives, matched committed hashes. Historical outputs are explicitly authorized for this regrade.",
+  "status": "AGREES"
+}

@@ -1,0 +1,58 @@
+{
+  "confirmed_utc": "2026-11-07T11:46:23.236259+00:00",
+  "copied_new_checkpoint_files": 10,
+  "current": {
+    "accepted": 1794051911,
+    "command": [
+      "/Users/vycdev/eyeloop/venv/bin/python",
+      "-B",
+      "scripts/tf1172_tail_future.py",
+      "--request",
+      "results/toffcrib_1172_20261107/REQUEST_DRAFT_1172_LONGJOB_READY.json",
+      "--run"
+    ],
+    "deadline": 1794210311,
+    "max_hours": 44.0,
+    "name": "english_kalevala_r0_a27_1172_part1",
+    "purpose": "Resume the frozen1059 English Kalevala R0 A27 tail, ranks1003\u2013439002, preserving completed1078 and1169 null calls; unchanged key laws, packets and two-worker44h cap.",
+    "source": "/Users/vycdev/code/NoitaEyePuzzle-lane3",
+    "step": 1172,
+    "workers": 2
+  },
+  "deadline_for_confirmation": "2026-11-07T11:59:27.825685+00:00",
+  "delivery_commit": "3e6f91c25b262e362b7105369d5f21193d0e64df",
+  "first_current": {
+    "accepted": 1794051911,
+    "clone": "/Users/vycdev/code/NoitaEyePuzzle-longjob-english_kalevala_r0_a27_1172_part1",
+    "command": [
+      "/Users/vycdev/eyeloop/venv/bin/python",
+      "-B",
+      "scripts/tf1172_tail_future.py",
+      "--request",
+      "results/toffcrib_1172_20261107/REQUEST_DRAFT_1172_LONGJOB_READY.json",
+      "--run"
+    ],
+    "deadline": 1794210311,
+    "max_hours": 44.0,
+    "name": "english_kalevala_r0_a27_1172_part1",
+    "purpose": "Resume the frozen1059 English Kalevala R0 A27 tail, ranks1003\u2013439002, preserving completed1078 and1169 null calls; unchanged key laws, packets and two-worker44h cap.",
+    "source": "/Users/vycdev/code/NoitaEyePuzzle-lane3",
+    "step": 1172,
+    "workers": 2
+  },
+  "first_runtime_error": "--- start 2026-11-07T11:48:29Z in /Users/vycdev/code/NoitaEyePuzzle-longjob-english_kalevala_r0_a27_1172_part1\nTraceback (most recent call last):\n  File \"/Users/vycdev/code/NoitaEyePuzzle-longjob-english_kalevala_r0_a27_1172_part1/scripts/tf1172_tail_future.py\", line 113, in <module>\n    if __name__=='__main__':main()\n                            ^^^^^^\n  File \"/Users/vycdev/code/NoitaEyePuzzle-longjob-english_kalevala_r0_a27_1172_part1/scripts/tf1172_tail_future.py\", line 112, in main\n    run(request)\n  File \"/Users/vycdev/code/NoitaEyePuzzle-longjob-english_kalevala_r0_a27_1172_part1/scripts/tf1172_tail_future.py\", line 65, in run\n    try:z=runner.run()\n          ^^^^^^^^^^^^\n  File \"tf1172_owned_tail_runner\", line 158, in run\n  File \"/Users/vycdev/code/NoitaEyePuzzle-longjob-english_kalevala_r0_a27_1172_part1/scripts/tf1172_tail_future.py\", line 86, in owned_rss\n    if faults[pid]>=3:raise RuntimeError('OWN_CHILD_MONITOR_FAULT')\n                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: OWN_CHILD_MONITOR_FAULT\n--- end 2026-11-07T11:49:30Z rc=1 state=failed\n",
+  "first_runtime_state": "failed",
+  "max_hours": 44,
+  "purpose_unchanged": true,
+  "read_only_confirmation": true,
+  "repair": "Check own child liveness before sampling RSS; avoid ESRCH after child exit while pipes drain.",
+  "request": {
+    "bytes": 506,
+    "path": "results/longjob/generated/REQUEST.json",
+    "sha256": "0d96f005cf49741fa9335e1f1f5a1ee134152b6ec1e092bd4b15b53df8a60c50"
+  },
+  "runner_state": "ACCEPTING_COPY_IN_PROGRESS",
+  "status": "ACCEPTED",
+  "submitted_utc": "2026-11-07T11:44:27.783199+00:00",
+  "workers": 2
+}

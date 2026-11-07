@@ -27,7 +27,7 @@ def main():
   inventory.append(dict(path=path,git_blob=blob,sha256=hashlib.sha256(raw).hexdigest()))
  write(G/'reservation_inventory.json',dict(rows=inventory,ids=sorted(prior_ids),hashes=sorted(prior_hashes)))
  books=[];attempts=[]
- for bid in range(65000,65500):
+ for bid in range(70000,75000):
   if bid in prior_ids:continue
   if len(books)==8:break
   assert (dt.datetime.now(dt.timezone.utc)-START).total_seconds()<1200
@@ -46,6 +46,7 @@ def main():
    rp=G/f'books/PG{bid}.raw.txt';np=G/f'books/PG{bid}.txt';bp=G/f'books/PG{bid}.body.txt';rp.write_bytes(raw);np.write_text(norm);bp.write_text(body)
    books.append(dict(book=bid,title=title,language=lang,url=url,raw=pin(rp),normalized=pin(np),body=pin(bp)));print('BOOK',bid,title,flush=True)
   except Exception as e:attempts.append(dict(book=bid,status='FETCH_ERROR',error=str(e)))
+ write(G/'source_attempts.json',dict(books=books,attempts=attempts))
  assert len(books)==8
  write(R/'SOURCES1172.json',dict(books=books,attempts=attempts,normalization='Gutenberg body; NFKD ASCII lowercase a-z, other runs to space; strip'))
  write(R/'RESERVATIONS1172.json',dict(books=[b['book']for b in books],book_hashes=[b['normalized']['sha256']for b in books],prior_metadata_blobs=len(inventory),inventory=pin(G/'reservation_inventory.json'),scope='All accessible committed reservation/source/fresh metadata revisions; protected1170/1171 paths excluded by explicit no-read rule. No assurance against protected or uncommitted reservations.',seeds=dict(plants=[1172100000,1172100001],nulls=[1172150000,1172150001],decoy=1172500000,eye_parent_null=list(range(1172300000,1172300004)))))

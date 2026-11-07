@@ -83,7 +83,7 @@ def install_owned_supervisor(m):
         got=lib.proc_pidinfo(pid,4,0,buf,96)
         if got!=96:
             faults[pid]=faults.get(pid,0)+1
-            if faults[pid]>=3:raise RuntimeError('OWN_CHILD_MONITOR_FAULT')
+            if faults[pid]>=3:raise RuntimeError('OWN_CHILD_MONITOR_FAULT errno='+str(ctypes.get_errno()))
             return 0
         faults[pid]=0;v=(ctypes.c_uint64*2).from_buffer(buf)[1];peaks[pid]=max(peaks.get(pid,0),v);return v
     def owned_wait(proc):
@@ -99,7 +99,7 @@ def install_owned_supervisor(m):
     source=source.replace("rc = a['proc'].wait()","rc = owned_wait(a['proc'])")
     old="if time.monotonic() - a['started'] > 75 and a['proc'].poll() is None:"
     assert old in source
-    source=source.replace(old,"if (owned_rss(a['proc'].pid) > 6 * 1024**3 or time.monotonic() - a['started'] > 75) and a['proc'].poll() is None:")
+    source=source.replace(old,"if a['proc'].poll() is None and (owned_rss(a['proc'].pid) > 6 * 1024**3 or time.monotonic() - a['started'] > 75):")
     exec(compile(source,'tf1172_owned_tail_runner','exec'),m.__dict__)
 
 def main():
