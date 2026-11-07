@@ -83,7 +83,7 @@ def independent_encode(name,key,pt):
 @lru_cache(None)
 def catalog(name):
     stem=G/f'catalog_{name}'
-    if not stem.with_suffix('.inverse.npy').exists():
+    if not all(stem.with_suffix(s).exists() for s in ('.inverse.npy','.forward.npy','.masks.json','.census.json')):
         opts=list(options(name));nominal=len(opts)
         # Build only 27-point all-text maps; equal maps are genuine complete source aliases.
         vals=np.empty((nominal,27),dtype=np.uint8)
@@ -94,7 +94,7 @@ def catalog(name):
         kk=np.array([opts[int(i)] for i in indices],dtype=np.int16);K=len(kk)
         iv=np.full((K,83),255,dtype=np.uint8)
         for a in range(27):iv[np.arange(K),unique[:,a]]=a
-        np.save(stem.with_suffix('.keys.npy'),kk);np.save(stem.with_suffix('.inverse.npy'),iv)
+        np.save(stem.with_suffix('.keys.npy'),kk);np.save(stem.with_suffix('.forward.npy'),unique);np.save(stem.with_suffix('.inverse.npy'),iv)
         write(stem.with_suffix('.masks.json'),[str(int.from_bytes(np.packbits(iv[:,g]!=255,bitorder='little').tobytes(),'little')) for g in range(83)])
         write(stem.with_suffix('.census.json'),dict(nominal_per_phase=nominal,all_text_classes_per_phase=K,alias_size_histogram=dict(collections.Counter(map(int,counts))),proof='Complete 27-letter image census; each phase occurs before clock49. Distinct 27-tuples are distinguished by one plaintext letter at that phase.'))
     return np.load(stem.with_suffix('.keys.npy'),mmap_mode='r'),np.load(stem.with_suffix('.inverse.npy'),mmap_mode='r'),[int(v) for v in read(stem.with_suffix('.masks.json'))]
@@ -103,11 +103,19 @@ def key_count(name):
 def paid_count(name):
     catalog(name);return read((G/f'catalog_{name}').with_suffix('.census.json'))['nominal_per_phase']**DESIGNS[name]
 
-def consume(name,ct,crib=None,supplied=None,all_domains=False):
+def class_id(name,k):
+    import bisect
+    kk,_,_=catalog(name);f=np.load((G/f'catalog_{name}').with_suffix('.forward.npy'),mmap_mode='r');target=bytes(value(name,k,x) for x in B)
+    i=bisect.bisect_left(range(len(kk)),target,key=lambda j:f[j].tobytes())
+    assert i<len(kk) and f[i].tobytes()==target
+    return i
+
+def consume(name,ct,crib=None,supplied=None,all_domains=False,restricted=None):
     tick=time.monotonic();kk,iv,masks=catalog(name);P=DESIGNS[name];dom=[(1<<len(kk))-1]*P;count=0;trace=[]
     if supplied is not None:
-        lookup={tuple(value(name,k,x) for x in B):i for i,k in enumerate(kk)}
-        dom=[1<<lookup[tuple(value(name,k,x) for x in B)] for k in supplied]
+        dom=[1<<class_id(name,k) for k in supplied]
+    if restricted is not None:
+        for j,keys in enumerate(restricted):dom[j]&=sum(1<<i for i in set(class_id(name,k) for k in keys))
     for b,row in enumerate(ct):
         inv={g:x for x,g in enumerate(chart(b))}
         for t,g in enumerate(row):
