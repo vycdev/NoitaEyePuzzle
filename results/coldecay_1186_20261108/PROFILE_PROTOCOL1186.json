@@ -4,6 +4,7 @@
   "M1": "AF phase=(base(i)+tau[previous plaintext letter])modP, BOS tau=0; tau entries iid uniform0..r-1, numeric phase values; no accumulation.",
   "RK": "Same emit rule, followed by reusable independent uniform S83 per-letter deck permutation.",
   "T0": "Common AF injective clock; K exactly plaintext K.",
+  "amendment": "Before generating any profile: specify form arm as common final9columns, avoiding fork/mask repairs; main family laws/classifier unchanged.",
   "bands": "Empirical .005/.995 inverted-CDF, each feature; descriptive finite-sample bands; family profile compatibility requires every nonempty bin/split within marginal bands, not a calibrated joint test.",
   "bins": [
     [
@@ -50,7 +51,7 @@
   "power": "Frozen nearest standardized centroid: separately T0 vs each M1 and RK; training 200, fresh20 each language; require >=.8 sensitivity and specificity pooled and per language. Features K, six distance-bin counts, side counts, subtree counts; training pooled standard deviations floor1.",
   "power_per_language_family": 20,
   "replicates_per_language_family": 200,
-  "robustness": "T0 form: reuse a common six-letter word plus space at cells12..18,32..38,44..48, then reimpose all public tree/mask constraints; A26 remove spaces before sampling; A30 FI keep \u00e5\u00e4\u00f6. 200each/language applicable. No K/LM conditioning.",
+  "robustness": "T0 form: common literal nine-cell phrase at40..48 (EN \" the same\", FI last9of\" sama sana\"), after all forks and inside E1/W1 equality block; no repair or conditioning. A26 remove spaces before word-boundary sampling; A30 FI retain \u00e5\u00e4\u00f6. 200each applicable language.",
   "selection": "If POWER_FAIL1186 use r=3. Otherwise after FREEZE1186 choose containing-K M1 minimizing squared standardized distance on six bins (pooled EN/FI means/SD), ties smaller r; no containing r ->3. Before freeze build all r; exposed Stage2 uses r=3 without Eye profile.",
   "source": "1183 segmented independent word-boundary suffix at forks; literal mask/shared blocks. Ciphertext mask/tree not conditioned for text-dependent families; mismatch rates reported.",
   "stage2": "Build full AF parameter decoder for r3; exposed NH24 and R on2plants each cap600s; H tau-supplied diagnostic if walls. NH24 supplies first24 letters, naming hidden. No gate unless >=1of2exact at NH24 or R. Fresh C24/C12/R equal600s plants/nulls then >=3/4gate; 98% plus exact legal equivalence and reencryption, allnulls complete not readable.",
