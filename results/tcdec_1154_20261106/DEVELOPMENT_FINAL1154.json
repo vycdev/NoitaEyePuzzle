@@ -1,0 +1,283 @@
+{
+  "implementation": {
+    "bytes": 11338,
+    "path": "scripts/tc1154_native.cpp",
+    "sha256": "94328b6c8eb4ddaf2bd65d71fda8dae144540dbd2f4b52d2ee940db52c13d1f4"
+  },
+  "rows": [
+    {
+      "component": "knownkey",
+      "input": {
+        "bytes": 48446,
+        "path": "generated/tc1154/inputs/development_final_knownkey.json",
+        "sha256": "c2a380204e69cbcac580cc0fe476a41f362878977cc60014f794044fe4e9cf45"
+      },
+      "nodes": null,
+      "output": {
+        "bytes": 47945,
+        "path": "generated/tc1154/outputs/development_final_knownkey.json",
+        "sha256": "e9c1f8e6226c73d0e2fe01f8cf7dc73c6243a5a4aaa96d9b3b43621b4daf487f"
+      },
+      "progress": {
+        "actions_fixed_certified": 27,
+        "assertions": 2274,
+        "checks": 1,
+        "distinct_emission_constraints": 918,
+        "elapsed_seconds": 54.637601708,
+        "endpoint_entries_fixed_certified": 2241,
+        "fixing_scope": "Explicit reset facts plus whole-value inferred SAT units; certified lower bounds, not all bit-level or entailed fixed values.",
+        "names_fixed_certified": 83,
+        "nodes": null,
+        "nodes_available": false,
+        "path_updates": 220295,
+        "phase": "check_returned",
+        "root_unit_audit": {
+          "available": true,
+          "fully_fixed_unknown_actions": 26,
+          "units": 2056,
+          "whole_naming_values": 83
+        },
+        "statistics": {
+          "max memory": 1972.0,
+          "memory": 1649.74,
+          "num allocs": 4502435753.0,
+          "rlimit count": 64965717,
+          "sat mk var": 1,
+          "solve-eqs-elim-vars": 326,
+          "solve-eqs-steps": 326,
+          "time": 53.556
+        },
+        "z3_result": "sat"
+      },
+      "receipt": {
+        "cap_seconds": 95,
+        "child_pid": 4037,
+        "command": [
+          "/Users/vycdev/code/NoitaEyePuzzle/generated/tc1154/native1154",
+          "/Users/vycdev/code/NoitaEyePuzzle/generated/tc1154/inputs/development_final_knownkey.json",
+          "/Users/vycdev/code/NoitaEyePuzzle/generated/tc1154/outputs/development_final_knownkey.json"
+        ],
+        "killed": false,
+        "log": {
+          "bytes": 64,
+          "path": "generated/tc1154/tmp/development_final_knownkey.log",
+          "sha256": "0809a8f90dec54da0ab01f994b8304b0b13841ae01ff85f7ad4ef0b88a346bad"
+        },
+        "reaped": true,
+        "returncode": 0,
+        "seconds": 55.38591191696469,
+        "status": "SAT",
+        "tag": "development_final_knownkey"
+      },
+      "seconds": 54.637945625,
+      "status": "SAT"
+    },
+    {
+      "component": "unknownkey",
+      "input": {
+        "bytes": 20250,
+        "path": "generated/tc1154/inputs/development_final_unknownkey.json",
+        "sha256": "53d520698ff87723a8026aeb9748cef9deecea5bf4517035c2d37a181c0a0066"
+      },
+      "nodes": null,
+      "output": {
+        "bytes": 1159,
+        "path": "generated/tc1154/outputs/development_final_unknownkey.json",
+        "sha256": "1ffa1c7073e84295af276535a44198e0eae070237f9c7db6902057b856221bbe"
+      },
+      "progress": {
+        "actions_fixed_certified": 1,
+        "assertions": 1948,
+        "checks": 1,
+        "distinct_emission_constraints": 918,
+        "elapsed_seconds": 41.173906666,
+        "endpoint_entries_fixed_certified": 83,
+        "fixing_scope": "Explicit reset facts plus whole-value inferred SAT units; certified lower bounds, not all bit-level or entailed fixed values.",
+        "names_fixed_certified": 1,
+        "nodes": null,
+        "nodes_available": false,
+        "path_updates": 220295,
+        "phase": "check_returned",
+        "root_unit_audit": {
+          "available": true,
+          "fully_fixed_unknown_actions": 0,
+          "units": 4940,
+          "whole_naming_values": 0
+        },
+        "statistics": {
+          "max memory": 2061.89,
+          "memory": 1679.82,
+          "num allocs": 22179642646.0,
+          "rlimit count": 24301562,
+          "sat mk clause 2ary": 325792,
+          "sat mk clause nary": 2102555,
+          "sat mk var": 490309,
+          "solve-eqs-elim-vars": 92,
+          "solve-eqs-steps": 111898,
+          "time": 40.01
+        },
+        "z3_result": "unknown"
+      },
+      "receipt": {
+        "cap_seconds": 125,
+        "child_pid": 4145,
+        "command": [
+          "/Users/vycdev/code/NoitaEyePuzzle/generated/tc1154/native1154",
+          "/Users/vycdev/code/NoitaEyePuzzle/generated/tc1154/inputs/development_final_unknownkey.json",
+          "/Users/vycdev/code/NoitaEyePuzzle/generated/tc1154/outputs/development_final_unknownkey.json"
+        ],
+        "killed": false,
+        "log": {
+          "bytes": 70,
+          "path": "generated/tc1154/tmp/development_final_unknownkey.log",
+          "sha256": "27f7bbc7ae7d0da2958b01ca2be283ea78eccde492c2aa03d554ad6f7d8e40ab"
+        },
+        "reaped": true,
+        "returncode": 0,
+        "seconds": 41.91616616700776,
+        "status": "CAPPED",
+        "tag": "development_final_unknownkey"
+      },
+      "seconds": 41.174107666,
+      "status": "CAPPED"
+    },
+    {
+      "component": "known_actions",
+      "input": {
+        "bytes": 42732,
+        "path": "generated/tc1154/inputs/development_final_known_actions.json",
+        "sha256": "117854ff60b2b2b633c3b989a6d9784fbb20634bea25d41357e02f6c41dd9fd6"
+      },
+      "nodes": null,
+      "output": {
+        "bytes": 47946,
+        "path": "generated/tc1154/outputs/development_final_known_actions.json",
+        "sha256": "d93bb826d568cfa3391b370e38805d01e9d5c5516060b0a5c3d98294e738e4f4"
+      },
+      "progress": {
+        "actions_fixed_certified": 27,
+        "assertions": 2191,
+        "checks": 1,
+        "distinct_emission_constraints": 918,
+        "elapsed_seconds": 55.543298375,
+        "endpoint_entries_fixed_certified": 2241,
+        "fixing_scope": "Explicit reset facts plus whole-value inferred SAT units; certified lower bounds, not all bit-level or entailed fixed values.",
+        "names_fixed_certified": 1,
+        "nodes": null,
+        "nodes_available": false,
+        "path_updates": 220295,
+        "phase": "check_returned",
+        "root_unit_audit": {
+          "available": true,
+          "fully_fixed_unknown_actions": 26,
+          "units": 1974,
+          "whole_naming_values": 1
+        },
+        "statistics": {
+          "max memory": 1972.72,
+          "memory": 1665.55,
+          "num allocs": 4839714064.0,
+          "rlimit count": 66624330,
+          "sat mk var": 1,
+          "solve-eqs-elim-vars": 326,
+          "solve-eqs-steps": 259920,
+          "time": 54.429
+        },
+        "z3_result": "sat"
+      },
+      "receipt": {
+        "cap_seconds": 95,
+        "child_pid": 4187,
+        "command": [
+          "/Users/vycdev/code/NoitaEyePuzzle/generated/tc1154/native1154",
+          "/Users/vycdev/code/NoitaEyePuzzle/generated/tc1154/inputs/development_final_known_actions.json",
+          "/Users/vycdev/code/NoitaEyePuzzle/generated/tc1154/outputs/development_final_known_actions.json"
+        ],
+        "killed": false,
+        "log": {
+          "bytes": 67,
+          "path": "generated/tc1154/tmp/development_final_known_actions.log",
+          "sha256": "5a48e8aaeb1411c988d8ae00d8b1b981ecf36fa118ac67f842fb2f7e3fa4172e"
+        },
+        "reaped": true,
+        "returncode": 0,
+        "seconds": 56.2421480420162,
+        "status": "SAT",
+        "tag": "development_final_known_actions"
+      },
+      "seconds": 55.54361175,
+      "status": "SAT"
+    },
+    {
+      "component": "known_naming",
+      "input": {
+        "bytes": 20923,
+        "path": "generated/tc1154/inputs/development_final_known_naming.json",
+        "sha256": "25591327d011bec944f7c567fefb384f019460dd08444a13a68c4f8411b5a0ee"
+      },
+      "nodes": null,
+      "output": {
+        "bytes": 1155,
+        "path": "generated/tc1154/outputs/development_final_known_naming.json",
+        "sha256": "a2a6585fe7cbd672541fde2722601df4a660c58dddcf857354f9c3501c5754d8"
+      },
+      "progress": {
+        "actions_fixed_certified": 1,
+        "assertions": 2031,
+        "checks": 1,
+        "distinct_emission_constraints": 918,
+        "elapsed_seconds": 40.884870042,
+        "endpoint_entries_fixed_certified": 83,
+        "fixing_scope": "Explicit reset facts plus whole-value inferred SAT units; certified lower bounds, not all bit-level or entailed fixed values.",
+        "names_fixed_certified": 83,
+        "nodes": null,
+        "nodes_available": false,
+        "path_updates": 220295,
+        "phase": "check_returned",
+        "root_unit_audit": {
+          "available": true,
+          "fully_fixed_unknown_actions": 0,
+          "units": 1608,
+          "whole_naming_values": 0
+        },
+        "statistics": {
+          "max memory": 2066.44,
+          "memory": 1675.24,
+          "num allocs": 20026196018.0,
+          "rlimit count": 24064372,
+          "sat mk clause 2ary": 345841,
+          "sat mk clause nary": 2244215,
+          "sat mk var": 522714,
+          "solve-eqs-elim-vars": 92,
+          "solve-eqs-steps": 92,
+          "time": 39.779
+        },
+        "z3_result": "unknown"
+      },
+      "receipt": {
+        "cap_seconds": 125,
+        "child_pid": 4205,
+        "command": [
+          "/Users/vycdev/code/NoitaEyePuzzle/generated/tc1154/native1154",
+          "/Users/vycdev/code/NoitaEyePuzzle/generated/tc1154/inputs/development_final_known_naming.json",
+          "/Users/vycdev/code/NoitaEyePuzzle/generated/tc1154/outputs/development_final_known_naming.json"
+        ],
+        "killed": false,
+        "log": {
+          "bytes": 67,
+          "path": "generated/tc1154/tmp/development_final_known_naming.log",
+          "sha256": "e1c49d9b5576053ddd4d71f2ebc9439596fd3b5fdb22d5c56f792a42eee7bf25"
+        },
+        "reaped": true,
+        "returncode": 0,
+        "seconds": 41.70605449995492,
+        "status": "CAPPED",
+        "tag": "development_final_known_naming"
+      },
+      "seconds": 40.8850775,
+      "status": "CAPPED"
+    }
+  ],
+  "source": "TRAINrolebookonly; one exposed development packet, reused components earn no fresh recovery credit.",
+  "status": "COMPLETE"
+}

@@ -9,9 +9,9 @@ def main():
     if not header.exists():header.write_bytes(urllib.request.urlopen(url,timeout=25).read())
     import importlib.util
     spec=importlib.util.find_spec('z3');base=Path(spec.origin).parent
-    command=['clang++','-O2','-std=c++17','-I'+str(inc),'-I'+str(base/'include'),str(ROOT/'scripts/tc1154_native.cpp'),'-L'+str(base/'lib'),'-lz3','-Wl,-rpath,'+str(base/'lib'),'-o',str(G/'native1154')]
+    command=['clang++','-O2','-std=c++17','-fintegrated-cc1','-I'+str(inc),'-I'+str(base/'include'),str(ROOT/'scripts/tc1154_native.cpp'),'-L'+str(base/'lib'),'-lz3','-Wl,-rpath,'+str(base/'lib'),'-o',str(G/'native1154')]
     start=time.monotonic();subprocess.run(command,check=True,timeout=120,cwd=ROOT,env=os.environ.copy())
-    write(R/'NATIVE_BUILD1154.json',dict(status='PASS',command=command,seconds=time.monotonic()-start,source=pin(ROOT/'scripts/tc1154_native.cpp'),header=dict(url=url,**pin(header)),z3_headers=pin(base/'include/z3++.h') if (base/'include/z3++.h').is_relative_to(ROOT) else dict(path=str(base/'include/z3++.h'),sha256=hashlib.sha256((base/'include/z3++.h').read_bytes()).hexdigest()),binary=pin(G/'native1154'),threads=1,compiler_parent_timeout_seconds=120))
+    write(R/'NATIVE_BUILD1154.json',dict(status='PASS',command=command,seconds=time.monotonic()-start,source=pin(ROOT/'scripts/tc1154_native.cpp'),header=dict(url=url,**pin(header)),z3_headers=pin(base/'include/z3++.h') if (base/'include/z3++.h').is_relative_to(ROOT) else dict(path=str(base/'include/z3++.h'),sha256=hashlib.sha256((base/'include/z3++.h').read_bytes()).hexdigest()),binary=pin(G/'native1154'),z3_library=dict(path=str(base/'lib/libz3.dylib'),bytes=(base/'lib/libz3.dylib').stat().st_size,sha256=hashlib.sha256((base/'lib/libz3.dylib').read_bytes()).hexdigest()),threads=1,compiler_parent_timeout_seconds=120))
     clock('stage1_native_build_checkpoint')
 
 if __name__=='__main__':main()

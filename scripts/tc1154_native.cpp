@@ -37,7 +37,7 @@ int main(int argc,char**argv){
     for(int y=0;y<n;y++){q.push_back(c.bv_const(("q"+std::to_string(y)).c_str(),bw));qq.push_back(q.back());if(n<(1<<bw))s.add(ult(q.back(),bv(n)));}s.add(distinct(qq));
     for(int x=0;x<a;x++){
       D.push_back(c.bv_const(("d"+std::to_string(x)).c_str(),cw));expr_vector legal_d(c);for(int d=0;d<=std::min(rad,n-1);d+=2)legal_d.push_back(D.back()==cv(d));s.add(mk_or(legal_d));
-      if(x==0)s.add(D.back()==cv(0));else Z3_solver_set_initial_value(c,s,D.back(),cv(std::min(rad,n-1)/2*2));
+      if(x==0)s.add(D.back()==cv(0));
       U.emplace_back();V.emplace_back();
       for(int k=0;k<rad;k++){
         U.back().push_back(c.bv_const(("u"+std::to_string(x)+"_"+std::to_string(k)).c_str(),bw));V.back().push_back(c.bv_const(("v"+std::to_string(x)+"_"+std::to_string(k)).c_str(),bw));

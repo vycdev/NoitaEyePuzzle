@@ -97,6 +97,6 @@ def controls(engine='tc1154_solver.py',tag='v4'):
 if __name__=='__main__':
     if sys.argv[1]=='count':recount()
     elif sys.argv[1]=='controls':
-        if len(sys.argv)>2 and sys.argv[2]=='native':controls('tc1154_native','native1')
+        if len(sys.argv)>2 and sys.argv[2]=='native':controls('tc1154_native','native2')
         elif len(sys.argv)>2 and sys.argv[2]=='pull':controls('tc1154_pull_sat.py','pull1')
         else:controls()
