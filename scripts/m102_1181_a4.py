@@ -12,7 +12,7 @@ def main():
  clock('stage2_A4_start');rows=[]
  for ad in read(R/'A3_1181.json'):
   if not ad['A3_admitted']:continue
-  name=ad['name'];answer=G/f'answers/a1v2_{name}.json';plant=read(answer);crib=[row[:24] for row in plant['plaintext']];spec=dict(name=name,ct=plant['ciphertext'],crib=crib,seconds=600);sp=G/f'inputs/a4_{name}.json';out=G/f'outputs/a4_{name}.json';write(sp,spec)
+  name=ad['name'];a1=next(x for x in read(R/'A1_FINAL1181.json') if x['name']==name);answer=ROOT/a1['artifact']['path'];plant=read(answer);crib=[row[:24] for row in plant['plaintext']];spec=dict(name=name,ct=plant['ciphertext'],crib=crib,seconds=600);sp=G/f'inputs/a4_{name}.json';out=G/f'outputs/a4_{name}.json';write(sp,spec)
   cr=child('scripts/m102_1181_decode.py',[sp,out],610,'a4_'+name);rr=grade(spec,out,answer) if out.exists() else dict(status='CAPPED',success=False,reason=cr['reason']);rows.append(dict(name=name,**rr));write(R/'A4_1181.json',rows)
  passed=[x for x in rows if x['success']];flex={x['name']:x for x in read(R/'A3_1181.json')};ranked=sorted(rows,key=lambda x:(not x['success'],-(flex[x['name']]['iid_median'] or 0),x.get('seconds') or 1e9))
  chosen=(passed if passed else ranked)[:3 if passed else 2];code=[pin(p) for p in sorted((ROOT/'scripts').glob('m102_1181_*.py'))]

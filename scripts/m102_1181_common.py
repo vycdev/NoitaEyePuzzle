@@ -32,7 +32,9 @@ def child(script,args,cap,tag,memory=6*1024**3):
  clock('before_child',tag=tag,cap=cap)
  assert (DEADLINE-dt.datetime.now(dt.timezone.utc)).total_seconds()>cap+20
  for i,mode in enumerate(('libproc','libproc','self')):
-  log=G/f'logs/{tag}_{i}.log';rp=G/f'logs/{tag}_{i}.monitor.json'
+  generation=0
+  while (G/f'logs/{tag}_{i}_{generation}.log').exists():generation+=1
+  log=G/f'logs/{tag}_{i}_{generation}.log';rp=G/f'logs/{tag}_{i}_{generation}.monitor.json'
   with log.open('w') as f:p=subprocess.run([PY,str(ROOT/'scripts/m102_1181_limit.py'),'--cap',str(cap),'--memory',str(memory),'--mode',mode,'--receipt',str(rp),'--',str(ROOT/script),*map(str,args)],stdout=f,stderr=subprocess.STDOUT)
   row=read(rp)|dict(tag=tag,attempt=i,mode=mode,log=pin(log),receipt=pin(rp),supervisor_returncode=p.returncode)
   with (R/'CHILDREN1181.jsonl').open('a') as f:f.write(json.dumps(row,sort_keys=True)+'\n')

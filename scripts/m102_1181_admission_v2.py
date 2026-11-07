@@ -37,7 +37,7 @@ def stage1():
  clock('stage1_A1_complete');checkpoint('stage1 fourteen exact admission witness attempts')
 
 def stage2():
- clock('stage2_A2_start');a1=read(R/'A1V2_1181.json');rows=[]
+ clock('stage2_A2_start');a1=read(R/'A1_FINAL1181.json');rows=[]
  for j,ad in enumerate(a1):
   if ad['verdict']!='WITNESS':continue
   name=ad['name'];out=G/f'outputs/a2_{name}.json';cr=child('scripts/m102_1181_admission_v2.py',['pairs',name,out],150,'a2_'+name)

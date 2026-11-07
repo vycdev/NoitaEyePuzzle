@@ -9,7 +9,7 @@ from m102_1181_ports import fixed_ports
 defs(ROOT/'scripts/m101_1175_decoder.py',{'matching'},globals())
 ALL=(1<<83)-1
 
-def port_decode(name,ct,crib=None,supplied=None,seconds=600):
+def port_trial(name,ct,crib=None,supplied=None,seconds=600,variant=0):
  tick=time.monotonic();order=PORT[name]
  if supplied is not None:
   # A complete seeded key is an explicit, stronger supplied-key control.
@@ -28,7 +28,8 @@ def port_decode(name,ct,crib=None,supplied=None,seconds=600):
  charts=[]
  for b,row in enumerate(ct):
   q=inv[row[ALIGN[b]]] if len(row)>ALIGN[b] else 0
-  C=list(range(83));C[0],C[q]=C[q],C[0];charts.append(C)
+  C=list(range(83)) if variant==0 else perm(1181210000+100*variant+b)
+  at=C.index(q);C[0],C[at]=C[at],C[0];charts.append(C)
  # Process all authorized cells first so unprovided cells never seize crib names.
  raw=[[inv[g] if t<49 else charts[b].index(inv[g]) for t,g in enumerate(row)] for b,row in enumerate(ct)]
  result=fixed_ports(raw,crib,order)
@@ -38,6 +39,15 @@ def port_decode(name,ct,crib=None,supplied=None,seconds=600):
  assert explicit_encode(name,key,pt)==ct
  if crib is not None:assert all(a is None or pt[b][t]==a for b,row in enumerate(crib) for t,a in enumerate(row))
  return dict(status='SAT',plaintext=pt,key=key,seconds=time.monotonic()-tick,exact_reencryption=True,scope='Literal full legal witness, not a selected plaintext or uniqueness claim',contexts=len(full))
+
+
+def port_decode(name,ct,crib=None,supplied=None,seconds=600):
+ tick=time.monotonic();last=None
+ for variant in range(32):
+  last=port_trial(name,ct,crib,supplied,seconds=seconds,variant=variant)
+  if last['status']=='SAT':return last|dict(construction_attempts=variant+1,total_seconds=time.monotonic()-tick)
+  if time.monotonic()-tick>=seconds:break
+ return last|dict(construction_attempts=variant+1,total_seconds=time.monotonic()-tick)
 
 def supplied_finite(name,ct,key):
  T,N=table(name);pt=[];inverse=[key['sigma'].index(g) for g in range(83)]
