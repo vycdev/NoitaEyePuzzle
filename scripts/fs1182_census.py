@@ -64,7 +64,7 @@ def main():
  clock('stage2_start');freeze()
  with ThreadPoolExecutor(max_workers=2) as pool:power=list(pool.map(power_one,range(4)))
  write(R/'POWER1182.json',dict(status='PASS',cases=power,reachable_cap=10))
- pilot=read(R/'ENGINE_PILOT1182.json');order=sorted(NAMES,key=lambda n: next(x['255']['median_seconds'] for x in pilot['summary'] if x['name']==n));fast={x['name'] for x in pilot['summary'] if x['255']['median_seconds']<1 and x['98']['median_seconds']<1};jobs=[(n,mode,i) for n in order for i in range(8) for mode in ('iid','opening')];rows=[]
+ pilot=read(R/'ENGINE_PILOT1182.json');order=sorted(NAMES,key=lambda n: next(x['255']['median_seconds'] for x in pilot['summary'] if x['name']==n));fast={x['name'] for x in pilot['summary'] if x['255']['median_seconds']<1 and x['98']['median_seconds']<1};jobs=[(n,mode,i) for n in order if n in fast for i in range(8) for mode in ('iid','opening')]+[(n,mode,i) for i in range(8) for n in order if n not in fast for mode in ('iid','opening')];rows=[]
  with ThreadPoolExecutor(max_workers=2) as pool:pre_mon=list(pool.map(lambda w:child('scripts/fs1182_prepass.py',[w],45,'census_prepass_'+str(w)),range(2)))
  pre=sum([read(G/f'outputs/census_prepass_{w}.json') for w in range(2)],[]);write(R/'CENSUS_PREPASS1182.json',dict(rows=pre,all192=True,scope='Native preprocessing only; a cap is not a final rejection or a completed60/180secondcall.'))
  def raised(n):
