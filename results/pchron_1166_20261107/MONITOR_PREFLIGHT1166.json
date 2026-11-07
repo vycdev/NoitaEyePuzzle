@@ -1,0 +1,52 @@
+{
+  "calls": [
+    {
+      "command": [
+        "/Users/vycdev/eyeloop/venv/bin/python",
+        "-B",
+        "/Users/vycdev/code/NoitaEyePuzzle-lane3/generated/pc1166/tmp/dummy.py",
+        "0.1"
+      ],
+      "libproc_samples": 2,
+      "libproc_short_reads": 0,
+      "log": {
+        "bytes": 9,
+        "path": "generated/pc1166/outputs/monitor_fast.log",
+        "sha256": "2c4ee7ba4f745c34d9a0a1b960706e6c28b158c230e84a9a167f4cb13058067f"
+      },
+      "memory_cap_bytes": 6442450944,
+      "monitor": "libproc own child with child self RSS guard and wait4 fallback",
+      "outer_capped": false,
+      "peak_rss_bytes": 29851648,
+      "reaped": true,
+      "reason": null,
+      "returncode": 0,
+      "seconds": 0.4725690420018509
+    },
+    {
+      "command": [
+        "/Users/vycdev/eyeloop/venv/bin/python",
+        "-B",
+        "/Users/vycdev/code/NoitaEyePuzzle-lane3/generated/pc1166/tmp/dummy.py",
+        "5"
+      ],
+      "libproc_samples": 3,
+      "libproc_short_reads": 0,
+      "log": {
+        "bytes": 9,
+        "path": "generated/pc1166/outputs/monitor_kill.log",
+        "sha256": "5f187ea552b7c7bc3732cd316f6a2533ce985efd1fd9e2ce2e0987cfd941d49c"
+      },
+      "memory_cap_bytes": 6442450944,
+      "monitor": "libproc own child with child self RSS guard and wait4 fallback",
+      "outer_capped": true,
+      "peak_rss_bytes": 29868032,
+      "reaped": true,
+      "reason": "TIME",
+      "returncode": -9,
+      "seconds": 0.43219666701043025
+    }
+  ],
+  "no_ps_top_setrlimit": true,
+  "status": "PASS"
+}
