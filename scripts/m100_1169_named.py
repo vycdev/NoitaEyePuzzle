@@ -20,9 +20,10 @@ def known(name,ct,sigma,crib=None,supplied=None,all_domains=False):
         out['sigma']=sigma;out['exact_reencryption']=True
     return out
 
-def build(name,ct,crib=None,supplied_sigma=None,supplied_key=None,restricted=None):
+def build(name,ct,crib=None,supplied_sigma=None,supplied_key=None,restricted=None,naming_options=None):
     model=cp_model.CpModel();P=DESIGNS[name]
     Q=[model.new_int_var(0,82,'q'+str(g)) for g in range(83)];model.add_all_different(Q)
+    if naming_options is not None:model.add_allowed_assignments(Q,[[sigma.index(g) for g in range(83)] for sigma in naming_options])
     if supplied_sigma is not None:
         for x,g in enumerate(supplied_sigma):model.add(Q[g]==x)
     keys=[]
@@ -72,7 +73,7 @@ def solve_once(name,ct,crib,seconds,supplied_sigma=None,supplied_key=None,restri
     tick=time.monotonic();model,Q,keys,pt=build(name,ct,crib,supplied_sigma,supplied_key,restricted)
     invalid=model.validate();assert not invalid,invalid
     solver=cp_model.CpSolver();solver.parameters.num_search_workers=1;solver.parameters.max_time_in_seconds=max(.01,seconds-(time.monotonic()-tick));solver.parameters.random_seed=1169
-    result=solver.solve(model);status=solver.status_name(result);out=dict(status='SAT' if result in (cp_model.OPTIMAL,cp_model.FEASIBLE) else 'UNSAT' if result==cp_model.INFEASIBLE else 'CAPPED',cp_status=status,seconds=time.monotonic()-tick,branches=solver.num_branches,conflicts=solver.num_conflicts,cells=sum(map(len,ct)),model_bytes=model.proto.ByteSize() if hasattr(model.proto,'ByteSize') else len(str(model.proto)))
+    result=solver.solve(model);status=solver.status_name(result);out=dict(status='SAT' if result in (cp_model.OPTIMAL,cp_model.FEASIBLE) else 'UNSAT' if result==cp_model.INFEASIBLE else 'CAPPED',cp_status=status,seconds=time.monotonic()-tick,branches=solver.num_branches,conflicts=solver.num_conflicts,cells=sum(map(len,ct)),model_variables=len(model.proto.variables),model_constraints=len(model.proto.constraints))
     if out['status']=='SAT':
         q=[solver.value(v) for v in Q];sigma=[q.index(x) for x in range(83)];key=[[solver.value(v) for v in k] for k in keys];plain=[[solver.value(a) for a in row] for row in pt]
         assert sorted(sigma)==list(range(83)) and physical(name,key,sigma,plain)==ct

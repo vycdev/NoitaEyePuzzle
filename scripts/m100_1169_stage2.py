@@ -1,6 +1,7 @@
 """K/A/N development probes precede every naming-hidden ladder."""
 from m100_1169_common import *
 from m100_1169_stage1 import run_control
+from m100_1169_named import naming_draw,physical
 
 def grade(out,answer):
     if out.get('status')!='SAT':return dict(correct=None,total=1027,success=False,exact_reencryption=False)
@@ -10,7 +11,7 @@ def grade(out,answer):
 def main():
     clock('stage2_start');table=read(R/'KILL_TABLE1169.json');admitted=table['admitted'];props={p['id']:p for p in read(R/'PROPOSALS1169.json')['proposals']}
     ranked=sorted(admitted,key=lambda n:props[n]['bits_to_deduce']);selected=ranked[:4]
-    write(R/'DECODE_PROTOCOL1169.json',dict(selected=selected,ranking='ascending bits-to-deduce times equal plausibility weight1; all share an exact copy transport and fixed public naming. No post-probe reranking.',per_probe_cap=300,control_cap=120,capped_control_rerun=600,K='Full mechanical key supplied',A='All plaintext and fixed naming supplied; unknown phase maps (the analogue of per-letter-key isolation; no per-letter split exists)',N='Fixed public numeric/source naming supplied, plaintext and phase keys hidden',survival='K exact; A exact; N>=98% with exact re-encryption and all residuals certified. A/N failure is DECODE_WALLED, never a model rejection.',exposed_development_only=True))
+    write(R/'DECODE_PROTOCOL1169.json',dict(selected=selected,ranking='ascending paid bits-to-deduce times equal plausibility weight1; arbitrary83-label naming is paid. No post-probe reranking.',per_probe_cap=300,control_cap=120,capped_control_rerun=600,K='Full mechanical key supplied',A='All plaintext and true83-label naming supplied; unknown phase maps (no per-letter split exists)',N='True83-label glyph naming supplied, plaintext and phase keys hidden',survival='K exact; A exact; N>=98% with exact re-encryption and all residuals certified. A/N failure is DECODE_WALLED, never a model rejection.',exposed_development_only=True))
     rows=[]
     for name in selected:
         clock('probe_design_before',design=name);cp=G/f'controls/{name}.json';m=run_control('scripts/m100_1169_controls.py',[name,cp],'controls_'+name)
@@ -18,13 +19,13 @@ def main():
             rows.append(dict(id=name,status='CONTROL_CAPPED',monitor=m));continue
         controls=read(cp);write(R/f'CONTROLS_{name}_1169.json',controls)
         if controls['status']!='PASS':rows.append(dict(id=name,status='FAILED_CONTROL',controls=controls));continue
-        answer=read(G/f'admission/{name}_NAT.json');probes={}
+        answer=read(G/f'admission/{name}_NAT.json');answer['sigma']=naming_draw(1169240000+selected.index(name));answer['ciphertext']=physical(name,answer['key'],answer['sigma'],answer['plaintext']);write(G/f'answers/probe_{name}.json',answer);probes={}
         for rung in ('K','A','N'):
-            spec=dict(name=name,ct=answer['ciphertext'])
+            spec=dict(name=name,ct=answer['ciphertext'],sigma=answer['sigma'])
             if rung=='K':spec['supplied']=answer['key']
             if rung=='A':spec['crib']=answer['plaintext']
             ip=G/f'inputs/probe_{name}_{rung}.json';op=G/f'outputs/probe_{name}_{rung}.json';write(ip,spec)
-            mon=child('scripts/m100_1169_models.py',[ip,op],300,'probe_'+name+'_'+rung)
+            mon=child('scripts/m100_1169_named.py',[ip,op],300,'probe_'+name+'_'+rung)
             # Seal bytes before reading/grade; no blind claim for the exposed plant.
             seal=pin(op) if op.exists() else None
             write(R/f'PROBE_SEAL_{name}_{rung}_1169.json',dict(input=pin(ip),output=seal,monitor=mon))
