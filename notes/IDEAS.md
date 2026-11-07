@@ -1,3 +1,13 @@
+<!-- BEGIN_DAILY_STEP1173 -->
+## Daily summary — November 7, 2026, step 1173
+
+We are testing direct guesses of legal puzzle rules instead of averaging several rules together.
+Known opening letters give exact equations for the starting guesses.
+Separate public books are reserved for fresh practice tests.
+Every proposed answer must reproduce all nine messages before it counts.
+The real Eye messages stay closed unless the required recovery test passes.
+<!-- END_DAILY_STEP1173 -->
+
 <!-- BEGIN_DAILY_STEP1170 -->
 ## Daily summary — November 7, 2026, step 1170
 
@@ -26389,3 +26399,17 @@ Report: [EMDEC_20261107.md](EMDEC_20261107.md). Compact receipts: `results/emdec
 <!-- FOLDED1170_RESOLVED_LINKS -->
 
 Folded handoff reports: [TC2DEC_20261107](TC2DEC_20261107.md), [PCHRON_20261107](PCHRON_20261107.md), [TCPATH_20261107](TCPATH_20261107.md), [MARATHON100_20261107](MARATHON100_20261107.md).
+
+
+<!-- FOLDED1173 step1171_IDEAS_ROWS.md ecd0e5a57440de9a11e9ecbe3035b544f77e1f9ef3c2f19177d6a0a8a9273346 -->
+Two independent clean-room TC2 searches and one scoring fix recovered no full unknown-action key on either exposed plant, while all model and certificate controls passed. The first-action census retained 95.24% of legal actions, but supplying the other actions made the space action unique and recoverable in under 0.05 seconds; the gate stayed unpowered and Eye input stayed closed.
+
+|ID|Tier|Hypothesis / expected observation|Test|Result|Numerical receipt|
+|---|---|---|---|---|---|
+|TCRED1171-X|1|Explicit complete joint decks plus letter-ordered action branching may remove the TC2 rung-A wall.|Clean-room exact chronological search, reduced-key/fault/full-key controls, two exposed 600-second calls.|UNCLEAR: 0/2 certified keys; caps are UNKNOWN for exclusion.|948,092,928 / 624,656,384 candidate iterations; maximum assigned depths 9/7. [Report](../TCRED_20261107.md)|
+|TCRED1171-Y|1|A full-packet exact-match score may guide action recovery without the earlier propagation design.|Legal local proposals, annealing/restarts and exact certification; one observation-corrected score fix and one re-pilot.|UNCLEAR: original 0/2 and fix 0/2; no new readable text.|Original best 475/517 of 1027; fix actual 411/454, versus corrected guidance 589/657. [Pilots](../../results/tcred_1171_20261107/PILOT1171.json)|
+|TCRED1171-CONDITIONING|1|Weak early constraints rather than a single-key needle may explain the new search wall.|128 perturbations per 1/2/4/8-action level; complete first-action and supplied-remainder censuses.|UNCLEAR: a global solver barrier is demonstrated; a single common cause across all historical engines is not proved.|Root 5,340,061/5,606,956 survive on both plants; supplied-remainder space action unique, Y recovers in 0.044799/0.0273825 seconds. [Diagnostics](../../results/tcred_1171_20261107/BRANCH_DIAGNOSTICS1171.json)|
+
+No fresh ladder or gate plants/nulls are generated; L* is not established and GATE_NOT_POWERED is unattempted, not 0/4 measured recovery. EYE_NOT_RUN_UNGATED records zero Eye payload reads/hashes/imports/fits/calls; no cipher SIGNAL, Tier2 promotion or family exclusion.
+
+NEXT: Build an exact joint two-letter TC2 completion solver on fresh synthetic plants with naming, plaintext and the other actions supplied.
