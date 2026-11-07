@@ -8,6 +8,8 @@ def null_grade(r,tag):
  op=G/f'outputs/read_{tag}.json';mon=child('scripts/bk1184_readability.py',[ROOT/r['output']['path'],op],60,'read_'+tag);assert mon['reason']=='EXIT';sc=read(op);return dict(complete=True,readable=sc['accepted_v3'],A27v3_report_only=sc)
 def main():
  clock('stage3_start');dev=read(R/'DEV_LADDER1184.json');powered=dev['powered_hosts'];look=read(R/'LOOKAHEAD_FREEZE1184.json')['L']
+ for p in read(G/'outputs/guard_oracles.json')['rows']:
+  if bank_certificate(p['spec']['model'],p['spec']['ct']):assert not p['expected']
  if not powered:
   write(R/'OWNER_GATE1184.json',dict(status='NOT_OPENED_WALL',per_plant_counts=[],reason='No NH24/R exposed plant reaches1007/1027.'));clock('stage3_conditional_skip');checkpoint('stage3 no powered host owner gate unopened');return
  op=G/'outputs/readability_prepare.json';m=child('scripts/bk1184_readability.py',['prepare',op],90,'readability_prepare');assert m['reason']=='EXIT';readability=read(op);write(R/'READABILITY1184.json',readability)

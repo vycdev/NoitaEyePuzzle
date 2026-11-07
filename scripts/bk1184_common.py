@@ -65,6 +65,19 @@ def fold():
  with (R/'FOLDS1184.jsonl').open('a') as f:f.write(json.dumps(dict(utc=dt.datetime.now(dt.timezone.utc).isoformat(),files=rows,requested={n:any(Path(p).name==n for p in paths) for n in ('step1182_IDEAS_ROWS.md','step1183_IDEAS_ROWS.md')}))+'\n')
 def mapchecks():
  subprocess.run([PY,'scripts/build_research_map.py'],check=True);subprocess.run(['node','tests/test_research_map.cjs'],check=True)
+def bank_certificate(m,ct):
+ if m['kind']!=1:return None
+ B=set(m['bank']);reach=B;forbidden=[]
+ for d in range(1,max(map(len,ct),default=0)):
+  reach={m['actions'][v][x] for x in reach for v in (0,1)}
+  if not B&reach:forbidden.append(d)
+ offset=0;best=None
+ for b,row in enumerate(ct):
+  for d in forbidden:
+   for t in range(d,len(row)):
+    if row[t]==row[t-d] and (best is None or offset+t+1<best['prefix_upper']):best=dict(body=b,earlier=t-d,later=t,lag=d,glyph=row[t],prefix_upper=offset+t+1,proof='Public binary-action readbank union at thislag is disjoint from the readbank; equality is impossible for every naming,h,text.')
+  offset+=len(row)
+ return best
 def call(spec,cap,tag):
  if (R/'ENGINE1184.json').exists() and not spec.get('legacy_lp'):spec=spec|dict(guard_engine=True)
  ip=G/f'inputs/{tag}.json';op=G/f'outputs/{tag}.json';assert not op.exists(),tag
@@ -80,6 +93,13 @@ def call(spec,cap,tag):
  if not spec.get('mutant') and o['status']=='SAT':assert replay(spec['model'],o['plaintext'],o['sigma'],o.get('h') or [s-1 for s in o['key']['steps']])==spec['ct'];o['independent_reencryption']=True
  if o.get('prefix_witness'):
   w=o['prefix_witness'];assert replay(spec['model'],w['plaintext'],w['sigma'],w['h'])==prefix(spec['ct'],o['solved_horizon']);o['prefix_independent_reencryption']=True
+ # A global bank certificate remains valid even if a shorter prefix probe
+ # capped before the compiled bisection reached that impossible cell.
+ cert=None if spec.get('mutant') else bank_certificate(spec['model'],spec['ct'])
+ if cert:
+  assert o['status']!='SAT';o['raw_solver_status']=o['status'];o['status']='UNSAT';o['bank_unsat_certificate']=cert
+  lo,hi=o.get('first_death_bracket',[1,None]);hi=min(hi,cert['prefix_upper']) if hi is not None else cert['prefix_upper'];assert lo<=hi;o['first_death_bracket']=[lo,hi]
+  if spec.get('first_death') and lo==hi:o['first_death_cell']=hi
  return {k:v for k,v in o.items() if k not in ('sigma','h','plaintext','prefix_witness','keysets')}|dict(output=seal['output'],monitor=mon)
 def active_binary():return ROOT/read(R/'ENGINE1184.json')['binary']['path'] if (R/'ENGINE1184.json').exists() else G/'bk1184_solver'
 def host(name):
