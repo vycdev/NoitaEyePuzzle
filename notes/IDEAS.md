@@ -1,11 +1,11 @@
 <!-- BEGIN_DAILY_STEP1167 -->
 ## Daily summary — November 7, 2026, step 1167
 
-We are testing a faster search for puzzle rules based on movement around a ring of 83 symbols.
-The new search reuses one successor choice whenever the same letter returns.
-We will check complete small puzzles and fresh practice messages before drawing conclusions.
-The real Eye messages will remain unopened until a separate written plan is saved and pushed.
-The earlier results from steps 1160 and 1162 have been added to the shared record.
+We built a puzzle search that reuses a successor choice every time the same letter returns.
+Complete small puzzles and four full-size tests confirmed that its answers obey the ring rules.
+Fresh practice messages tested recovery with supplied symbol names, opening letters, or ciphertext alone.
+The saved real-message experiment kept every finished and unfinished result separate from its random comparisons.
+No readable Eye text appeared, and the earlier results from steps 1160 and 1162 are now in the shared record.
 <!-- END_DAILY_STEP1167 -->
 
 <!-- BEGIN_DAILY_STEP1164 -->
@@ -26281,3 +26281,19 @@ No readable Eye plaintext appeared; every complete decoder return re-encrypted i
 Detailed report: notes/AFFNAME2_20261107.md. Receipts: results/affname2_1162_20261107/. No new cipher SIGNAL or shared-ledger edits.
 
 NEXT: Build and validate stronger free-naming propagation on fresh AFFINE17 synthetic plants, starting with the frozen C24 first-plant wall and independent matching constraints.
+
+
+<!-- BEGIN_STEP1167 -->
+## Step1167 — Successor-table ring decoder
+
+|Tier|Hypothesis and test|Result and scope|
+|---|---|---|
+|1|Replace additiveZ83CP with exact chronological successor reuse; pay unknown bank inM2.|Six1164complete key sets plus twoM2sets,two proved faults,mechanism-off and4full-key controls pass; M1/M2COUNTGATE iidfull=-329.0854/-283.1741,conditioned=-262.7887/-216.8774.|
+|1|FreshK/C24/C12/Rladder and conditional owner gate.|L*={'M1': None, 'M2': None};gate=NOT_POWERED;Konlyisdiagnostic. Historical1164K: SAT successor companion CAPPED at600.3393229580252s versus600sCPcap. AllunfinishedsearchesUNKNOWN.|
+|1|Onepushedfreeze then exactEyelegality at49/98/255/full with4parentnull,8iid,8conditioned permodel.|Route=UNGATED_EXACT_LEGALITY;readable=False;perhorizoncountsandSATintervals:[EYE_VERDICTS1167](../results/zsucc_1167_20261107/EYE_VERDICTS1167.json). Unrun/cappeddenominatorsretained;nomodelrejectionorSIGNALfromcaps.|
+|1|Replay keys,seeds,pins and shared ledger folds.|1712keys/40452characters independently reencrypted;19pins preserved;1160/1162payloads exact,1165/1166untouched.|
+
+Full report:[ZSUCC](ZSUCC_20261107.md). Owner98%plusprovenequivalencegateunchanged;noTier2promotion.
+
+NEXT: Test the successor equation after scaling coordinates by 28, using r in 1–56, on fresh plants with glyph names supplied.
+<!-- END_STEP1167 -->

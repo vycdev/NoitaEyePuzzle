@@ -1,0 +1,17 @@
+{
+  "Eye_content_reads": 0,
+  "byte_reproduction": {
+    "bytes": 264,
+    "path": "results/zsucc_1167_20261107/REPRODUCTION1167.json",
+    "sha256": "56cf9b87c552a89f3dd17b580394b1c570db8e2971326ea5924f2380ce1bfab4"
+  },
+  "decoder_or_inputs_or_grades_changed": false,
+  "initial_log": {
+    "bytes": 1777,
+    "path": "generated/zs1167/logs/replay_synthetic_keys_0.log",
+    "sha256": "e35f9a433931a93545e48a440566e8bdd49f798fed5b542850f48ced40c3a149"
+  },
+  "initial_status": "CHILD_ERROR_NOT_CAPPED",
+  "reason": "The constructor stores run coordinates as Python tuples, while JSON restores them as lists. Direct object equality fails even though serialized bytes are identical. Compare canonical JSON values instead.",
+  "status": "AUDIT_ONLY_REPAIR"
+}
