@@ -1,0 +1,22 @@
+{
+  "L": 1,
+  "before_plants": true,
+  "body_MRV": "Fewest locally supported action bits, then fewest supported coordinates, then bodyindex; chronological order within eachbody.",
+  "candidates": [
+    1,
+    2,
+    3
+  ],
+  "memo": "Only proven dead states cached; exact key contains allbodypositions, physicalstates, partialh, namingdomains and per-candidate repeated-letter requirements. A bare(state,h) cache is unsound. Bounded4096entries at multiples8 through depth192.",
+  "reduced_seconds": {
+    "1": 0.009926791,
+    "2": 0.011974542000000001,
+    "3": 0.014095459000000001
+  },
+  "reduced_work": {
+    "1": 1640,
+    "2": 2420,
+    "3": 2782
+  },
+  "rule": "Min total search+lookahead nodes across12 exhaustive reduced puzzles, then smallerL."
+}

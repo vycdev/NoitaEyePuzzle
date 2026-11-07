@@ -65,6 +65,15 @@ def fold():
  with (R/'FOLDS1184.jsonl').open('a') as f:f.write(json.dumps(dict(utc=dt.datetime.now(dt.timezone.utc).isoformat(),files=rows,requested={n:any(Path(p).name==n for p in paths) for n in ('step1182_IDEAS_ROWS.md','step1183_IDEAS_ROWS.md')}))+'\n')
 def mapchecks():
  subprocess.run([PY,'scripts/build_research_map.py'],check=True);subprocess.run(['node','tests/test_research_map.cjs'],check=True)
+def call(spec,cap,tag):
+ ip=G/f'inputs/{tag}.json';op=G/f'outputs/{tag}.json';assert not op.exists(),tag
+ write(ip,spec|dict(seconds=cap-1));mon=child('scripts/bk1184_driver.py',[ip,op],cap,tag)
+ seal=dict(input=pin(ip),output=pin(op) if op.exists() else None,monitor=mon,utc=dt.datetime.now(dt.timezone.utc).isoformat(),sealed_before_grading=True);write(R/f'SEAL_{tag}.json',seal)
+ o=read(op) if op.exists() and mon['reason']=='EXIT' else dict(status='CAPPED',external_cap=True)
+ if not spec.get('mutant') and o['status']=='SAT':assert replay(spec['model'],o['plaintext'],o['sigma'],o['h'])==spec['ct'];o['independent_reencryption']=True
+ if o.get('prefix_witness'):
+  w=o['prefix_witness'];assert replay(spec['model'],w['plaintext'],w['sigma'],w['h'])==prefix(spec['ct'],o['solved_horizon']);o['prefix_independent_reencryption']=True
+ return {k:v for k,v in o.items() if k not in ('sigma','h','plaintext','prefix_witness','keysets')}|dict(output=seal['output'],monitor=mon)
 def host(name):
  if name=='LP':
   maps=[[[[chart(b)[permutation('PROUHET13',j,0)[pow(a+1,5,83)]] if post else permutation('PROUHET13',j,0)[pow(a+1,5,83)] for a in range(27)] for j in range(13)] for post in range(2)] for b in range(9)]
