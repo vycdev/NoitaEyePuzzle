@@ -7,6 +7,8 @@ def reproduce():
         c=child(['clang++','-std=c++17','-O3','-dynamiclib',str(ROOT/'scripts/pb1160_detector.cpp'),'-o',str(G/'independent.dylib')],120,G/'outputs/reproduce_compile.log');assert c['returncode']==0,c
     books={b['book']:b for b in read(R/'SOURCES1160.json')['books']};dest=G/'reproduced';dest.mkdir(exist_ok=True);rows=[]
     def check_file(name,obj,expected):
+        original=ROOT/expected['path']
+        if original.exists():assert pin(original)==expected,expected
         p=dest/name;write(p,obj);got=pin(p);assert got['sha256']==expected['sha256'] and got['bytes']==expected['bytes'],(name,got,expected);return got
     for stage in ['pilot','gate']:
         seal=R/f'{stage.upper()}_INPUT_SEAL1160.json'

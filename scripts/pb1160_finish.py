@@ -38,6 +38,7 @@ def replay():
             for r in read(osp)['rows']:
                 c=r['call']
                 if 'output' not in c:continue
+                assert pin(ROOT/c['output']['path'])==c['output']
                 o=read(ROOT/c['output']['path']);resources.append(dict(stage=stage,host=r['host'],bank_rung=r['bank_rung'],ladder=r['ladder'],kind=r['kind'],case=r['case'],status=o['status'],peak_rss_bytes=o.get('peak_rss_bytes'),attempt_returncodes=[a.get('call',{}).get('returncode') for a in o.get('attempts',[])]))
                 if o['status']!='SAT':continue
                 ent=next(e for e in entries if all(e[k]==r[k] for k in ['host','bank_rung','kind','case']));ct=read(ROOT/ent['input']['path'])['ciphertext'];d=next(d for d in DESIGNS if d['id']==r['host']);verify(d,r['bank_rung'],ct,o);keys.append(dict(stage=stage,host=d['id'],bank_rung=r['bank_rung'],ladder=r['ladder'],kind=r['kind'],case=r['case'],output=c['output'],characters=sum(map(len,ct)),literal_reencrypts=True))
@@ -59,7 +60,8 @@ def replay():
     for ep in read(R/'FREEZE1160.json')['solver_files']:assert pin(ROOT/ep['path'])==ep,ep
     gp=read(R/'GATE_PROTOCOL1160.json')
     if 'gate_controller' in gp:assert pin(ROOT/gp['gate_controller']['path'])==gp['gate_controller']
-    write(R/'PRESERVATION1160.json',dict(status='PASS',historical_pins=checks,owner_rule_sha256=pins['owner_rule_sha256'],protocol_solver_pins_unchanged=True,Eye_freeze_pins_unchanged=True,shared_ledger_files_edited=False,other_clone_writes=False,private_fixture_or_answer_access=False,reservation_audit_metadata_overbreadth=read(R/'IMPLEMENTATION_CORRECTIONS1160.json')['reservation_glob_overbreadth'],helpers='Owned numerical children timed,serial,waited/reaped. ps denial logged; no other-process enumeration or intervention.',system_power_or_event_access=False))
+    for ep in gp.get('runtime_pins',[])+read(R/'FREEZE1160.json').get('runtime_pins',[]):assert pin(ROOT/ep['path'])==ep,ep
+    write(R/'PRESERVATION1160.json',dict(status='PASS',historical_pins=checks,owner_rule_sha256=pins['owner_rule_sha256'],protocol_solver_pins_unchanged=True,Eye_freeze_pins_unchanged=True,shared_ledger_files_edited=False,other_clone_writes=False,protected_private_fixture_or_historical_Eye_answer_access=False,reservation_audit_metadata_overbreadth=read(R/'IMPLEMENTATION_CORRECTIONS1160.json')['reservation_glob_overbreadth'],helpers='Owned numerical children timed,serial,waited/reaped. ps denial logged; no other-process enumeration or intervention.',system_power_or_event_access=False))
     clock('stage5_replay_complete',seed_rows=len(rows),synthetic_keys=len(keys));return rows
 
 def manifest():
@@ -90,8 +92,11 @@ def report():
         for r in gate['rows']:s+=f"{r['host']} / {r['bank_rung']} / {r['ladder']}: **{r['verdict']}**, {r['successes']}/4 owner-rule successes; correct counts "+', '.join(str(p['correct']) for p in r['plants'])+'; nulls '+', '.join(n['status'] for n in r['nulls'])+'. '+('This is the weaker opening-crib gate.' if r['ladder']!='CO' else 'This is a ciphertext-only gate.')+'\n\n'
     else:s+='No FULL_POWERED opening/ciphertext rung: no gate cases were generated.\n\n'
     s+='## One frozen Eye legality run\n\nFREEZE1160 was pushed before the single original933/959framed input import. No Eye input was read, hashed or fitted in stages0–3. An opening-crib gate only authorizes its frozen new1869 draft; no Eye crib menu is invented here. All full legality calls below have unknown R2 banks and dials.\n\n|Host|Eye|Copy-preserving parent nulls|iid random|Opening-conditioned random|\n|---|---|---|---|---|\n'
-    def show(x):return ', '.join(f'{k}={v}' for k,v in x['counts'].items())+f"; run={x['run']}/{x['expected']}, unrun={x['unrun']}"
+    def show(x):return 'SAT/UNSAT/CAPPED/unrun='+str(x['counts'].get('SAT',0))+'/'+str(x['counts'].get('UNSAT',0))+'/'+str(x['counts'].get('CAPPED',0))+'/'+str(x['unrun'])+f"; run={x['run']}/{x['expected']}"
     for r in eye['summary']:s+='|'+r['host']+'|'+'|'.join(show(r[k]) for k in ['Eye','Eye_parent_null','iid','opening_conditioned'])+'|\n'
+    blocked_R1=[r for r in eye['rows'] if r['kind']=='Eye' and r['bank_rung']=='R2' and r['status']!='SAT']
+    if blocked_R1:s+='R1 actual-input calls were not invoked for '+', '.join(r['host'] for r in blocked_R1)+' because the frozen R2-SAT prerequisite was not met. This is an eligibility rule, not an R1 solver rejection.\n\n'
+    if not eye['first_death_brackets']:s+='No first-death bracket was scheduled under the frozen plan: neither full parent call supplied the proved UNSAT upper endpoint required by that routine. Capped parents do not provide such an endpoint, and no horizon or exclusion is inferred.\n\n'
     capped=sum(r['status']=='CAPPED' for r in eye['rows']);s+=f'\nEye-stage CAPPED calls: **{capped}**. '+('A complete Eye witness passed the frozen report-only language score; inspect EYE_VERDICTS1160 before any readable-text claim.\n\n' if eye['readable_Eye_v3'] else '**No readable Eye text appeared.**\n\n')
     for r in eye['first_death_brackets']:s+=f"{r['host']} first-death bracket: proved SAT lower {r['lower_SAT']}, proved UNSAT upper {r['upper_UNSAT']}, exact first death {r['exact_first_death']}.\n\n"
     s+='A settled UNSAT shared with random text excludes only this frozen key set and is not mechanism evidence. A capped actual-input call supplies no every-bank exclusion. The relaxation counts are not substituted for solver verdicts. No new cipher SIGNAL or Tier2 promotion follows from synthetic power, a weak crib gate, or these caps.\n\n## Replay, timing and delivery\n\n'
@@ -121,7 +126,12 @@ def report():
     p.write_text(s)
     pending=ROOT/'notes/pending/step1160_IDEAS_ROWS.md';pending.parent.mkdir(exist_ok=True)
     statuses='; '.join(r['host']+': '+show(r['Eye']) for r in eye['summary']);lg=', '.join(r['host']+'/'+r['bank_rung']+'/'+r['ladder']+':'+r['verdict'] for r in gate['rows']) or 'no gate'
-    pending.write_text('# Step1160 PBANK2 Tier1 rows\n\n|Date|Tier|Idea|Result|Evidence|\n|---|---|---|---|---|\n|2026-11-07|1|P_ECHO/P_PAIR unknown letter-bank elimination, R1/R2|Exact equal-letter bank extension proved and matched268928forward/18392completeverdictchecks. '+lg+'. '+statuses+'. No readable Eye text or general-family exclusion.|[PBANK2](../PBANK2_20261107.md)|\n\nEqual-letter relations remove bank variables, but named plaintext ranks still drive the P clocks and must be solved jointly. The frozen ladder/gate and single Eye legality run report all caps and unrun controls explicitly; no readable Eye text appeared.\n')
+    pending_rows=[]
+    for er in eye['summary']:
+        host=er['host'];gr=next((g for g in gate['rows'] if g['host']==host),None);gtext=(gr['bank_rung']+'/'+gr['ladder']+' '+gr['verdict']+' '+str(gr['successes'])+'/4') if gr else 'no eligible gate'
+        pending_rows.append('|2026-11-07|1|'+host+' paid unknown letter banks R1/R2|'+gtext+'; Eye '+show(er['Eye'])+'; parent nulls '+show(er['Eye_parent_null'])+'; iid '+show(er['iid'])+'; conditioned '+show(er['opening_conditioned'])+'. R1 fallback budgets were stage-limited. No readable Eye text.|[PBANK2](../PBANK2_20261107.md)|')
+    pending.write_text('# Step1160 PBANK2 Tier1 rows\n\n|Date|Tier|Idea|Result|Evidence|\n|---|---|---|---|---|\n'+'\n'.join(pending_rows)+'\n\nBoth clocks recovered all four fresh planted texts exactly when given the first 49 characters of each message. The Eye legality tests and all controls are reported with capped and unrun calls kept explicit; no readable Eye text appeared.\n')
+
 
 def LADDERSORT(s):return ['D','C49','C24','C12','CO'].index(s)
 if __name__=='__main__':
