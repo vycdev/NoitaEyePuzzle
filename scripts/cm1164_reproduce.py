@@ -2,6 +2,7 @@
 from cm1164_common import *
 import argparse,urllib.request,unicodedata
 def main():
+    (G/'.gitignore').write_text('*\n')
     p=argparse.ArgumentParser();p.add_argument('--output',required=True);a=p.parse_args();out=(ROOT/a.output).resolve();assert out.is_relative_to(G) and out!=G
     for b in read(R/'SOURCES1164.json')['books']:
         rp=ROOT/b['raw']['path'];np=ROOT/b['normalized']['path']

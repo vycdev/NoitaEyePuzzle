@@ -2,6 +2,7 @@
 from cm1164_common import *
 def normalized(x):return json.loads(json.dumps(x,sort_keys=True))
 def main():
+    (G/'.gitignore').write_text('*\n')
     clock('stage4_replay_before')
     from cm1164_cohort import packet,emit as cohort_emit,independent_emit as cohort_independent
     from cm1164_measure import measure

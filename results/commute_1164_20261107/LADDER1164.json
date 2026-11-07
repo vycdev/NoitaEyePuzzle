@@ -2,6 +2,11 @@
   "K_oracle_separate": true,
   "Lstar": null,
   "design": "ADDITIVE_Z83",
+  "prefix_repair": {
+    "bytes": 1699,
+    "path": "results/commute_1164_20261107/PREFIX_REPAIR_FREEZE1164.json",
+    "sha256": "23fd61eb0bb3865fbd7c4011a211df56b4e56a201406468122587c32a09b821c"
+  },
   "rows": [
     {
       "known_letters": 0,
@@ -45,6 +50,8 @@
       "unrun_plants": 1
     },
     {
+      "consumer": "PREFIX_VERIFIER_V2",
+      "development_replay": true,
       "known_letters": 151,
       "naming_supplied": false,
       "nulls": [
@@ -53,7 +60,10 @@
           "solver": {
             "complete": false,
             "first_death": null,
-            "reason": "CHILD_ERROR",
+            "passed_255_bound": false,
+            "proven_sat_horizon": 49,
+            "scope": "Exact additive-puzzle feasibility unresolved; no rejection",
+            "seconds": 292.01602999999886,
             "status": "CAPPED"
           },
           "status": "CAPPED",
@@ -67,7 +77,10 @@
           "solver": {
             "complete": false,
             "first_death": null,
-            "reason": "CHILD_ERROR",
+            "passed_255_bound": false,
+            "proven_sat_horizon": 49,
+            "scope": "Exact additive-puzzle feasibility unresolved; no rejection",
+            "seconds": 592.0195926250308,
             "status": "CAPPED"
           },
           "status": "CAPPED",
@@ -80,6 +93,8 @@
       "unrun_plants": 1
     },
     {
+      "consumer": "PREFIX_VERIFIER_V2",
+      "development_replay": true,
       "known_letters": 91,
       "naming_supplied": false,
       "nulls": [
@@ -88,7 +103,10 @@
           "solver": {
             "complete": false,
             "first_death": null,
-            "reason": "CHILD_ERROR",
+            "passed_255_bound": false,
+            "proven_sat_horizon": 49,
+            "scope": "Exact additive-puzzle feasibility unresolved; no rejection",
+            "seconds": 292.0391402080422,
             "status": "CAPPED"
           },
           "status": "CAPPED",
@@ -102,7 +120,10 @@
           "solver": {
             "complete": false,
             "first_death": null,
-            "reason": "CHILD_ERROR",
+            "passed_255_bound": false,
+            "proven_sat_horizon": 49,
+            "scope": "Exact additive-puzzle feasibility unresolved; no rejection",
+            "seconds": 592.0132627919666,
             "status": "CAPPED"
           },
           "status": "CAPPED",
