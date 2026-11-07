@@ -1,0 +1,60 @@
+{
+  "requests": [
+    {
+      "estimated_additional_worker_minutes": 3,
+      "fixed_key_certificate": null,
+      "id": "T_POLY",
+      "measured_seconds": 60.001008499995805,
+      "proposed_next_budget": {
+        "additional_case_seconds": 180,
+        "numerical_workers": 1,
+        "solver_seconds_per_case": 60,
+        "source_seconds_per_case": 120
+      },
+      "qualification": "A priced local draft only. No request was sent, no gate credit and no model rejection.",
+      "reason": "Held-key natural-window constructor exhausted its frozen cap.",
+      "submitted": false,
+      "where": "SOURCE_CONSTRUCTION"
+    },
+    {
+      "estimated_additional_worker_minutes": 3,
+      "fixed_key_certificate": null,
+      "id": "CA_LINEAR",
+      "measured_seconds": 60.001280208001845,
+      "proposed_next_budget": {
+        "additional_case_seconds": 180,
+        "numerical_workers": 1,
+        "solver_seconds_per_case": 60,
+        "source_seconds_per_case": 120
+      },
+      "qualification": "A priced local draft only. No request was sent, no gate credit and no model rejection.",
+      "reason": "Held-key natural-window constructor exhausted its frozen cap.",
+      "submitted": false,
+      "where": "SOURCE_CONSTRUCTION"
+    },
+    {
+      "estimated_additional_worker_minutes": 0,
+      "fixed_key_certificate": {
+        "body": 0,
+        "dial": 43,
+        "key_conditioning_bits": 12.96121543346765,
+        "key_feasibility_probability": "(27/83)^8",
+        "reason": "Common source openings force every preceding final ciphertext0; this body-final dial has no A27preimage for0.",
+        "status": "EXACT_UNSAT_FIXED_KEY_G_FREE"
+      },
+      "id": "CK_CT_LAST",
+      "measured_seconds": 0.0012626249808818102,
+      "proposed_next_budget": {
+        "additional_case_seconds": 0,
+        "numerical_workers": 1,
+        "solver_seconds_per_case": 0,
+        "source_seconds_per_case": 0
+      },
+      "qualification": "A priced local draft only. No request was sent, no gate credit and no model rejection.",
+      "reason": "The held uniform key is certified incompatible with the source contract; more CPU cannot repair this draw.",
+      "submitted": false,
+      "where": "EXACT_UNSAT_HELD_KEY"
+    }
+  ],
+  "status": "UNSUBMITTED"
+}

@@ -125,6 +125,225 @@
       "source_cap": 60,
       "status": "FULL_POWERED",
       "threshold": 2
+    },
+    {
+      "cases": [
+        {
+          "answer_seal": {
+            "bytes": 1021,
+            "path": "generated/sd1151/answers/T_POLY_pilot_0.json",
+            "sha256": "91fb8bced4fdeac37d9e09346ca659239e68d9fb878a1b94ad8e61acb63c75d7"
+          },
+          "book": 72683,
+          "qualification": "The uniform key was drawn once and never replaced. The capped source query supplies no impossible-design claim.",
+          "seed": 1151100600,
+          "source_attempts": [
+            {
+              "book_ids": [
+                72683
+              ],
+              "fixed_key": true,
+              "grammar": "G_NAT",
+              "leaves": 0,
+              "nodes": 9974,
+              "prunes": {
+                "no_doubles": 4669,
+                "window_forward": 5189
+              },
+              "qualification": "Exhaustion here concerns one supplied key only; never a whole-design rejection.",
+              "seconds": 15.002120500023011,
+              "seed": 1251100600,
+              "status": "CAP"
+            },
+            {
+              "book_ids": [
+                72683
+              ],
+              "fixed_key": true,
+              "grammar": "G_NAT",
+              "leaves": 0,
+              "nodes": 10356,
+              "prunes": {
+                "no_doubles": 9925,
+                "window_forward": 367
+              },
+              "qualification": "Exhaustion here concerns one supplied key only; never a whole-design rejection.",
+              "seconds": 15.000868709001224,
+              "seed": 1251100601,
+              "status": "CAP"
+            },
+            {
+              "book_ids": [
+                72683
+              ],
+              "fixed_key": true,
+              "grammar": "G_NAT",
+              "leaves": 0,
+              "nodes": 5082,
+              "prunes": {
+                "no_doubles": 4714,
+                "source_neq": 3,
+                "window_forward": 250
+              },
+              "qualification": "Exhaustion here concerns one supplied key only; never a whole-design rejection.",
+              "seconds": 15.001733708020765,
+              "seed": 1251100602,
+              "status": "CAP"
+            },
+            {
+              "book_ids": [
+                72683
+              ],
+              "fixed_key": true,
+              "grammar": "G_NAT",
+              "leaves": 0,
+              "nodes": 14646,
+              "prunes": {
+                "no_doubles": 9675,
+                "source_neq": 1,
+                "window_forward": 170
+              },
+              "qualification": "Exhaustion here concerns one supplied key only; never a whole-design rejection.",
+              "seconds": 14.99468533298932,
+              "seed": 1251100603,
+              "status": "CAP"
+            }
+          ],
+          "source_seconds": 60.001008499995805,
+          "status": "WALL",
+          "where": "SOURCE_CONSTRUCTION"
+        }
+      ],
+      "correct_counts": [],
+      "id": "T_POLY",
+      "outputs_sealed": false,
+      "status": "WALL",
+      "where": "SOURCE_CONSTRUCTION"
+    },
+    {
+      "cases": [
+        {
+          "answer_seal": {
+            "bytes": 959,
+            "path": "generated/sd1151/answers/CA_LINEAR_pilot_0.json",
+            "sha256": "c6645efb24a6a05e85e2322066040f2004627bb61d0282d6fc582c4b103d7c90"
+          },
+          "book": 72683,
+          "qualification": "The uniform key was drawn once and never replaced. The capped source query supplies no impossible-design claim.",
+          "seed": 1151101000,
+          "source_attempts": [
+            {
+              "book_ids": [
+                72683
+              ],
+              "fixed_key": true,
+              "grammar": "G_NAT",
+              "leaves": 0,
+              "nodes": 8986,
+              "prunes": {
+                "no_doubles": 7861,
+                "source_neq": 3,
+                "window_forward": 192
+              },
+              "qualification": "Exhaustion here concerns one supplied key only; never a whole-design rejection.",
+              "seconds": 15.000610625022091,
+              "seed": 1251101000,
+              "status": "CAP"
+            },
+            {
+              "book_ids": [
+                72683
+              ],
+              "fixed_key": true,
+              "grammar": "G_NAT",
+              "leaves": 0,
+              "nodes": 31140,
+              "prunes": {
+                "no_doubles": 20731,
+                "window_forward": 108
+              },
+              "qualification": "Exhaustion here concerns one supplied key only; never a whole-design rejection.",
+              "seconds": 15.000414791982621,
+              "seed": 1251101001,
+              "status": "CAP"
+            },
+            {
+              "book_ids": [
+                72683
+              ],
+              "fixed_key": true,
+              "grammar": "G_NAT",
+              "leaves": 0,
+              "nodes": 31335,
+              "prunes": {
+                "no_doubles": 15912,
+                "source_neq": 1,
+                "window_forward": 190
+              },
+              "qualification": "Exhaustion here concerns one supplied key only; never a whole-design rejection.",
+              "seconds": 15.000357374956366,
+              "seed": 1251101002,
+              "status": "CAP"
+            },
+            {
+              "book_ids": [
+                72683
+              ],
+              "fixed_key": true,
+              "grammar": "G_NAT",
+              "leaves": 0,
+              "nodes": 7537,
+              "prunes": {
+                "no_doubles": 6985,
+                "window_forward": 371
+              },
+              "qualification": "Exhaustion here concerns one supplied key only; never a whole-design rejection.",
+              "seconds": 14.998150957981125,
+              "seed": 1251101003,
+              "status": "CAP"
+            }
+          ],
+          "source_seconds": 60.001280208001845,
+          "status": "WALL",
+          "where": "SOURCE_CONSTRUCTION"
+        }
+      ],
+      "correct_counts": [],
+      "id": "CA_LINEAR",
+      "outputs_sealed": false,
+      "status": "WALL",
+      "where": "SOURCE_CONSTRUCTION"
+    },
+    {
+      "cases": [
+        {
+          "answer_seal": {
+            "bytes": 510,
+            "path": "generated/sd1151/answers/CK_CT_LAST_pilot_0.json",
+            "sha256": "eb9a40ccc6578a8124afa0ac124ead601d11dff6e77d2b17be1768b07dcb814a"
+          },
+          "book": 72683,
+          "proof": {
+            "body": 0,
+            "dial": 43,
+            "key_conditioning_bits": 12.96121543346765,
+            "key_feasibility_probability": "(27/83)^8",
+            "reason": "Common source openings force every preceding final ciphertext0; this body-final dial has no A27preimage for0.",
+            "status": "EXACT_UNSAT_FIXED_KEY_G_FREE"
+          },
+          "qualification": "A certified impossible held-key source draw; no key redraw and no whole-design rejection.",
+          "seed": 1151101500,
+          "source_attempts": [],
+          "source_seconds": 0.0012626249808818102,
+          "status": "WALL",
+          "where": "EXACT_UNSAT_HELD_KEY"
+        }
+      ],
+      "correct_counts": [],
+      "id": "CK_CT_LAST",
+      "outputs_sealed": false,
+      "status": "WALL",
+      "where": "EXACT_UNSAT_HELD_KEY"
     }
   ]
 }
