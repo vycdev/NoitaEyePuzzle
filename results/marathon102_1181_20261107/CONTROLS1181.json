@@ -1,0 +1,548 @@
+{
+  "designs": {
+    "BELL24": {
+      "name": "BELL24",
+      "supplied_key": {
+        "correct": 1027,
+        "exact_reencryption": true,
+        "independent_literal_replay": true,
+        "seed": 1181200001
+      }
+    },
+    "BRAILLE64": {
+      "name": "BRAILLE64",
+      "supplied_key": {
+        "correct": 1027,
+        "exact_reencryption": true,
+        "independent_literal_replay": true,
+        "seed": 1181200008
+      }
+    },
+    "CUBE24": {
+      "name": "CUBE24",
+      "supplied_key": {
+        "correct": 1027,
+        "exact_reencryption": true,
+        "independent_literal_replay": true,
+        "seed": 1181200005
+      }
+    },
+    "JUGGLE20": {
+      "name": "JUGGLE20",
+      "supplied_key": {
+        "correct": 1027,
+        "exact_reencryption": true,
+        "independent_literal_replay": true,
+        "seed": 1181200009
+      }
+    },
+    "KNIGHT83": {
+      "name": "KNIGHT83",
+      "supplied_key": {
+        "correct": 1027,
+        "exact_reencryption": true,
+        "independent_literal_replay": true,
+        "seed": 1181200002
+      }
+    },
+    "LCGCARRY83": {
+      "name": "LCGCARRY83",
+      "supplied_key": {
+        "correct": 1027,
+        "exact_reencryption": true,
+        "independent_literal_replay": true,
+        "seed": 1181200004
+      }
+    },
+    "ROOKPORT1": {
+      "faults": [
+        {
+          "proof": "Identical output suffix/context and identical next output demand two different letter names; injectivity forbids this.",
+          "status": "EXACT_UNSAT"
+        },
+        {
+          "proof": "Identical output suffix/context and one source letter demand two different outputs; a deterministic bank forbids this.",
+          "status": "EXACT_UNSAT"
+        }
+      ],
+      "mutant_omit_injectivity": {
+        "caught": true,
+        "status": "SAT"
+      },
+      "name": "ROOKPORT1",
+      "reduced": [
+        {
+          "A": 2,
+          "case": 0,
+          "exact_lexical_witness_matched": false,
+          "legal_named_texts": 0,
+          "length": 6,
+          "n": 3
+        },
+        {
+          "A": 2,
+          "case": 1,
+          "exact_lexical_witness_matched": true,
+          "legal_named_texts": 4,
+          "length": 7,
+          "n": 3
+        },
+        {
+          "A": 2,
+          "case": 2,
+          "exact_lexical_witness_matched": false,
+          "legal_named_texts": 0,
+          "length": 8,
+          "n": 3
+        },
+        {
+          "A": 2,
+          "case": 3,
+          "exact_lexical_witness_matched": false,
+          "legal_named_texts": 0,
+          "length": 6,
+          "n": 3
+        },
+        {
+          "A": 2,
+          "case": 4,
+          "exact_lexical_witness_matched": true,
+          "legal_named_texts": 16,
+          "length": 7,
+          "n": 3
+        },
+        {
+          "A": 2,
+          "case": 5,
+          "exact_lexical_witness_matched": true,
+          "legal_named_texts": 8,
+          "length": 8,
+          "n": 3
+        },
+        {
+          "A": 2,
+          "case": 6,
+          "exact_lexical_witness_matched": true,
+          "legal_named_texts": 4,
+          "length": 6,
+          "n": 3
+        },
+        {
+          "A": 2,
+          "case": 7,
+          "exact_lexical_witness_matched": false,
+          "legal_named_texts": 0,
+          "length": 7,
+          "n": 3
+        },
+        {
+          "A": 2,
+          "case": 8,
+          "exact_lexical_witness_matched": true,
+          "legal_named_texts": 16,
+          "length": 8,
+          "n": 3
+        },
+        {
+          "A": 2,
+          "case": 9,
+          "exact_lexical_witness_matched": false,
+          "legal_named_texts": 0,
+          "length": 6,
+          "n": 3
+        },
+        {
+          "A": 2,
+          "case": 10,
+          "exact_lexical_witness_matched": true,
+          "legal_named_texts": 4,
+          "length": 7,
+          "n": 3
+        },
+        {
+          "A": 2,
+          "case": 11,
+          "exact_lexical_witness_matched": true,
+          "legal_named_texts": 2,
+          "length": 8,
+          "n": 3
+        },
+        {
+          "A": 2,
+          "case": 12,
+          "exact_lexical_witness_matched": true,
+          "legal_named_texts": 16,
+          "length": 6,
+          "n": 3
+        },
+        {
+          "A": 2,
+          "case": 13,
+          "exact_lexical_witness_matched": false,
+          "legal_named_texts": 0,
+          "length": 7,
+          "n": 3
+        },
+        {
+          "A": 2,
+          "case": 14,
+          "exact_lexical_witness_matched": false,
+          "legal_named_texts": 0,
+          "length": 8,
+          "n": 3
+        },
+        {
+          "A": 2,
+          "case": 15,
+          "exact_lexical_witness_matched": true,
+          "legal_named_texts": 2,
+          "length": 6,
+          "n": 3
+        },
+        {
+          "A": 2,
+          "case": 16,
+          "exact_lexical_witness_matched": true,
+          "legal_named_texts": 16,
+          "length": 7,
+          "n": 3
+        },
+        {
+          "A": 2,
+          "case": 17,
+          "exact_lexical_witness_matched": false,
+          "legal_named_texts": 0,
+          "length": 8,
+          "n": 3
+        },
+        {
+          "A": 2,
+          "case": 18,
+          "exact_lexical_witness_matched": true,
+          "legal_named_texts": 2,
+          "length": 6,
+          "n": 3
+        },
+        {
+          "A": 2,
+          "case": 19,
+          "exact_lexical_witness_matched": false,
+          "legal_named_texts": 0,
+          "length": 7,
+          "n": 3
+        },
+        {
+          "A": 2,
+          "case": 20,
+          "exact_lexical_witness_matched": false,
+          "legal_named_texts": 0,
+          "length": 8,
+          "n": 3
+        },
+        {
+          "A": 2,
+          "case": 21,
+          "exact_lexical_witness_matched": true,
+          "legal_named_texts": 8,
+          "length": 6,
+          "n": 3
+        },
+        {
+          "A": 2,
+          "case": 22,
+          "exact_lexical_witness_matched": true,
+          "legal_named_texts": 2,
+          "length": 7,
+          "n": 3
+        },
+        {
+          "A": 2,
+          "case": 23,
+          "exact_lexical_witness_matched": true,
+          "legal_named_texts": 2,
+          "length": 8,
+          "n": 3
+        }
+      ],
+      "supplied_key": {
+        "correct": 1027,
+        "exact_reencryption": true,
+        "independent_literal_replay": true,
+        "seed": 1181200012
+      }
+    },
+    "RUNOMETER4": {
+      "name": "RUNOMETER4",
+      "supplied_key": {
+        "correct": 1027,
+        "exact_reencryption": true,
+        "independent_literal_replay": true,
+        "seed": 1181200006
+      }
+    },
+    "RUNOPORT2": {
+      "faults": [
+        {
+          "proof": "Identical output suffix/context and identical next output demand two different letter names; injectivity forbids this.",
+          "status": "EXACT_UNSAT"
+        },
+        {
+          "proof": "Identical output suffix/context and one source letter demand two different outputs; a deterministic bank forbids this.",
+          "status": "EXACT_UNSAT"
+        }
+      ],
+      "mutant_omit_injectivity": {
+        "caught": true,
+        "status": "SAT"
+      },
+      "name": "RUNOPORT2",
+      "reduced": [
+        {
+          "A": 2,
+          "case": 0,
+          "exact_lexical_witness_matched": true,
+          "legal_named_texts": 32,
+          "length": 6,
+          "n": 3
+        },
+        {
+          "A": 2,
+          "case": 1,
+          "exact_lexical_witness_matched": true,
+          "legal_named_texts": 32,
+          "length": 7,
+          "n": 3
+        },
+        {
+          "A": 2,
+          "case": 2,
+          "exact_lexical_witness_matched": true,
+          "legal_named_texts": 16,
+          "length": 8,
+          "n": 3
+        },
+        {
+          "A": 2,
+          "case": 3,
+          "exact_lexical_witness_matched": true,
+          "legal_named_texts": 8,
+          "length": 6,
+          "n": 3
+        },
+        {
+          "A": 2,
+          "case": 4,
+          "exact_lexical_witness_matched": true,
+          "legal_named_texts": 32,
+          "length": 7,
+          "n": 3
+        },
+        {
+          "A": 2,
+          "case": 5,
+          "exact_lexical_witness_matched": true,
+          "legal_named_texts": 32,
+          "length": 8,
+          "n": 3
+        },
+        {
+          "A": 2,
+          "case": 6,
+          "exact_lexical_witness_matched": true,
+          "legal_named_texts": 16,
+          "length": 6,
+          "n": 3
+        },
+        {
+          "A": 2,
+          "case": 7,
+          "exact_lexical_witness_matched": true,
+          "legal_named_texts": 16,
+          "length": 7,
+          "n": 3
+        },
+        {
+          "A": 2,
+          "case": 8,
+          "exact_lexical_witness_matched": true,
+          "legal_named_texts": 64,
+          "length": 8,
+          "n": 3
+        },
+        {
+          "A": 2,
+          "case": 9,
+          "exact_lexical_witness_matched": true,
+          "legal_named_texts": 32,
+          "length": 6,
+          "n": 3
+        },
+        {
+          "A": 2,
+          "case": 10,
+          "exact_lexical_witness_matched": true,
+          "legal_named_texts": 32,
+          "length": 7,
+          "n": 3
+        },
+        {
+          "A": 2,
+          "case": 11,
+          "exact_lexical_witness_matched": true,
+          "legal_named_texts": 16,
+          "length": 8,
+          "n": 3
+        },
+        {
+          "A": 2,
+          "case": 12,
+          "exact_lexical_witness_matched": true,
+          "legal_named_texts": 64,
+          "length": 6,
+          "n": 3
+        },
+        {
+          "A": 2,
+          "case": 13,
+          "exact_lexical_witness_matched": true,
+          "legal_named_texts": 32,
+          "length": 7,
+          "n": 3
+        },
+        {
+          "A": 2,
+          "case": 14,
+          "exact_lexical_witness_matched": true,
+          "legal_named_texts": 32,
+          "length": 8,
+          "n": 3
+        },
+        {
+          "A": 2,
+          "case": 15,
+          "exact_lexical_witness_matched": true,
+          "legal_named_texts": 8,
+          "length": 6,
+          "n": 3
+        },
+        {
+          "A": 2,
+          "case": 16,
+          "exact_lexical_witness_matched": true,
+          "legal_named_texts": 64,
+          "length": 7,
+          "n": 3
+        },
+        {
+          "A": 2,
+          "case": 17,
+          "exact_lexical_witness_matched": false,
+          "legal_named_texts": 0,
+          "length": 8,
+          "n": 3
+        },
+        {
+          "A": 2,
+          "case": 18,
+          "exact_lexical_witness_matched": true,
+          "legal_named_texts": 8,
+          "length": 6,
+          "n": 3
+        },
+        {
+          "A": 2,
+          "case": 19,
+          "exact_lexical_witness_matched": true,
+          "legal_named_texts": 8,
+          "length": 7,
+          "n": 3
+        },
+        {
+          "A": 2,
+          "case": 20,
+          "exact_lexical_witness_matched": true,
+          "legal_named_texts": 128,
+          "length": 8,
+          "n": 3
+        },
+        {
+          "A": 2,
+          "case": 21,
+          "exact_lexical_witness_matched": true,
+          "legal_named_texts": 16,
+          "length": 6,
+          "n": 3
+        },
+        {
+          "A": 2,
+          "case": 22,
+          "exact_lexical_witness_matched": true,
+          "legal_named_texts": 32,
+          "length": 7,
+          "n": 3
+        },
+        {
+          "A": 2,
+          "case": 23,
+          "exact_lexical_witness_matched": true,
+          "legal_named_texts": 16,
+          "length": 8,
+          "n": 3
+        }
+      ],
+      "supplied_key": {
+        "correct": 1027,
+        "exact_reencryption": true,
+        "independent_literal_replay": true,
+        "seed": 1181200013
+      }
+    },
+    "TABLET16": {
+      "name": "TABLET16",
+      "supplied_key": {
+        "correct": 1027,
+        "exact_reencryption": true,
+        "independent_literal_replay": true,
+        "seed": 1181200000
+      }
+    },
+    "TETRIS81": {
+      "name": "TETRIS81",
+      "supplied_key": {
+        "correct": 1027,
+        "exact_reencryption": true,
+        "independent_literal_replay": true,
+        "seed": 1181200007
+      }
+    },
+    "TURTLE8": {
+      "name": "TURTLE8",
+      "supplied_key": {
+        "correct": 1027,
+        "exact_reencryption": true,
+        "independent_literal_replay": true,
+        "seed": 1181200010
+      }
+    },
+    "VORONOI27": {
+      "name": "VORONOI27",
+      "supplied_key": {
+        "correct": 1027,
+        "exact_reencryption": true,
+        "independent_literal_replay": true,
+        "seed": 1181200011
+      }
+    },
+    "XORSHIFT127": {
+      "name": "XORSHIFT127",
+      "supplied_key": {
+        "correct": 1027,
+        "exact_reencryption": true,
+        "independent_literal_replay": true,
+        "seed": 1181200003
+      }
+    }
+  },
+  "scope": "PORT reduced exhaustive named-text fibres, global naming absorbed only in the chart-free reduced model. Production successful witnesses are independently replayed; construction failures remain UNKNOWN. Finite A3 is an exact all-naming SMT feasibility query.",
+  "status": "PASS"
+}

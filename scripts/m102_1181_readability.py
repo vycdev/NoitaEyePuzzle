@@ -9,10 +9,10 @@ def prepare():
     old=read(ROOT/'results/free_select_1076_20261105/SCORER1076.json');rows=[]
     for bid in (11,84):
         dst=G/f'books/TRAIN{bid}.txt'
-        candidates=[ROOT/f'generated/sd1151/books/TRAIN{bid}.txt',ROOT/f'generated/m98_1158/books/TRAIN{bid}.txt']
+        candidates=[ROOT/f'generated/sd1151/books/TRAIN{bid}.txt',ROOT/f'generated/m98_1158/books/TRAIN{bid}.txt',Path(f'/Users/vycdev/code/NoitaEyePuzzle/generated/m101_1175/books/TRAIN{bid}.txt'),Path(f'/Users/vycdev/code/NoitaEyePuzzle-lane3/generated/m100_1169/books/TRAIN{bid}.txt')]
         src=next((p for p in candidates if p.is_file()),None)
         expected=next(x for x in read(ROOT/'results/marathon84_1073_20261105/SCORER1073.json')['training'] if x['book']==bid)['pin']['sha256']
-        if src and pin(src)['sha256']==expected:dst.write_bytes(src.read_bytes())
+        if src and hashlib.sha256(src.read_bytes()).hexdigest()==expected:dst.write_bytes(src.read_bytes())
         elif (G/f'books/TRAIN{bid}.exact.txt').exists():dst.write_bytes((G/f'books/TRAIN{bid}.exact.txt').read_bytes())
         else:
             # Exact1073 public cache URL and lowercase-only normalization.

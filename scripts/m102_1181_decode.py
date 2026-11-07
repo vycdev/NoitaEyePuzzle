@@ -98,14 +98,14 @@ def decode(name,ct,crib=None,seconds=10,supplied=None,first_death=False):
  H=sum(map(len,ct))
  if r['status']=='SAT':return r|dict(first_death_cell=None,first_death_lower_bound=H+1,exact_survival_through=H,first_death_bracket=[H+1,None])
  if r['status']!='UNSAT':return r|dict(first_death_cell=None,first_death_bracket=[1,None])
- lo=0;hi=H;trace=[]
+ lo=0;hi=H;trace=[];boundary=None
  while hi-lo>1:
   remaining=seconds-(time.monotonic()-tick)
   if remaining<=.2:break
   h=(hi+lo)//2;rr=fn(name,prefix(ct,h),seconds=remaining);trace.append(dict(horizon=h,status=rr['status']))
-  if rr['status']=='SAT':lo=h
+  if rr['status']=='SAT':lo=h;boundary=rr|dict(ct=prefix(ct,h))
   elif rr['status']=='UNSAT':hi=h
   else:break
- r.update(first_death_cell=hi if hi-lo==1 else None,first_death_bracket=[lo+1,hi],trace=trace,total_seconds=time.monotonic()-tick);return r
+ r.update(first_death_cell=hi if hi-lo==1 else None,first_death_bracket=[lo+1,hi],trace=trace,total_seconds=time.monotonic()-tick,boundary_witness=boundary);return r
 
 if __name__=='__main__':write(sys.argv[2],decode(**read(sys.argv[1])))
