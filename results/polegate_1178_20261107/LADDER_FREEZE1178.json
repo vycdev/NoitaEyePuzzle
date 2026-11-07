@@ -1,0 +1,47 @@
+{
+  "caps": {
+    "C6": 600,
+    "C8": 600,
+    "R": 900
+  },
+  "crib_rule": "As1174C12: min(Cn,OPEN[body]) letters, where OPEN=[24,24,24,5,9,5,20,20,20]; R supplies none",
+  "decoder": {
+    "bytes": 5414,
+    "path": "scripts/np1174_solver.py",
+    "sha256": "6aa2b40ac2764079f5a7f5b12337548d230c8ebe6a30a7a1e619c578d12ab116"
+  },
+  "design": "POLEFIX17",
+  "native": {
+    "bytes": 82400,
+    "path": "generated/pg1178/np1174_native",
+    "sha256": "c7d8477987f3d79a4600eb872e53ecefb9bb5e0ffe7a3b68130d8a4acf509f18"
+  },
+  "null_caps": "Identical to plants at each rung",
+  "powered": "Both plants >=1007/1027, every residual certified by a legal exact full-ciphertext witness",
+  "procedural_sealing": "Single executor; evaluator answers separate from solver input; no OS-enforced blinding claim",
+  "reservations": {
+    "bytes": 924,
+    "path": "results/polegate_1178_20261107/RESERVATIONS1178.json",
+    "sha256": "e98be77ee0f7fd51a799f4bcf17c5d281be114a3f2d8275e42b121424909fe30"
+  },
+  "rungs": [
+    "R",
+    "C8",
+    "C6"
+  ],
+  "source": {
+    "bytes": 13944,
+    "path": "results/polegate_1178_20261107/SOURCES1178.json",
+    "sha256": "d48ca9a72fae7a65a412bcc339d04198bd4fc1ab6a0a7ebe7f99401f05a09531"
+  },
+  "standing_C12": "1174 fresh pair, inherited without regrading",
+  "threads": 1,
+  "wall": "A capped plant is WALL at its fixed horizon; no family rejection",
+  "weakness_order": [
+    "R",
+    "C6",
+    "C8",
+    "C12"
+  ],
+  "workers": 2
+}
