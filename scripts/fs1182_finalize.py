@@ -41,7 +41,9 @@ def main():
   pending.append(f"|{n}|We tested whether this machine can represent random puzzle messages after 255 cells when all 83 output symbols have unknown names. Its median first failure was {median(x)} ({x['label']}); {plain_eye}, {paid_caps} paid searches timed out, and no readable text appeared ({result}; no recovery-gate credit).|")
  write(R/'CENSUS_WIDTHS1182.json',dict(rows=widths,scope='Derived widths and paid-cap accounting; prefix/bisection and separately logged raised full calls combined, native0.05secondprepass excluded.'))
  next_task='Derive a rigorous 254-cell iid legality-mass bound from unobserved-name multiplicity for the eleven unresolved transducers, with reduced exhaustive validation.'
- (ROOT/'notes/pending/step1182_IDEAS_ROWS.md').write_text('\n'.join(pending)+'\n\nNEXT: '+next_task+'\n')
+ pending_path=ROOT/'notes/pending/step1182_IDEAS_ROWS.md'
+ pending_path.parent.mkdir(parents=True,exist_ok=True)
+ pending_path.write_text('\n'.join(pending)+'\n\nNEXT: '+next_task+'\n')
  text=f'''# FLEXSOLVE — step 1182, lane 2
 
 **No readable Eye text appeared.** Correctness controls pass. The 255-cell speed target is **{pilot['designs_deciding255_within60']}/12** designs, against the required eight; slow calls remain UNKNOWN. Census categories: **{dict(labels)}**. Owner gates passed: **{len(gate['gated'])}**.
