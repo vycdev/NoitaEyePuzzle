@@ -1,0 +1,56 @@
+{
+  "call_resource_manifest": {
+    "bytes": 180809,
+    "path": "generated/m100_1169/tail_precheck_call_resources.json",
+    "sha256": "c7726d0cc6417e2e85055cd7345fd19a695b2dfd8e0decc978269e1dcb66fe4b"
+  },
+  "completed_calls": 1658,
+  "counts": {
+    "pending": {
+      "null0": 916040,
+      "null1": 916040,
+      "null2": 916040,
+      "null3": 916040,
+      "parent": 916040
+    },
+    "pending_calls": 4580200,
+    "pilot_completed_skips": {
+      "null0": 3760,
+      "null1": 3760,
+      "null2": 3760,
+      "null3": 3760,
+      "parent": 3760
+    },
+    "rank_range": [
+      1003,
+      439002
+    ]
+  },
+  "engine_numerically_unchanged": true,
+  "peak_native_rss_bytes": 5799936,
+  "runs": [
+    {
+      "all_active_reaped": true,
+      "caps": 0,
+      "done": 1404,
+      "failed_control": null,
+      "remaining": 3596,
+      "retained": 0,
+      "seconds": 126.71221695898566,
+      "status": "CHECKPOINTED_STOP"
+    },
+    {
+      "all_active_reaped": true,
+      "caps": 0,
+      "done": 1658,
+      "failed_control": null,
+      "remaining": 3342,
+      "retained": 1404,
+      "seconds": 72.88365329196677,
+      "status": "CHECKPOINTED_STOP"
+    }
+  ],
+  "scope": "Existing frozen tail null packets only. Interrupt/resume uses its unchanged durable call loader; no completed or capped call repeats. No fresh recovery credit.",
+  "status": "PASS",
+  "workers": 1
+}

@@ -1,0 +1,45 @@
+{
+  "added_hashes": {
+    "generated/m100_1169/tail_driver/COMPLETED1169.json": "07866a2af3abe09b07db83841810ede2f987e9756ecc7ab43a21c8f577b51b9f",
+    "scripts/m100_1169_common.py": "9f7ce9fb9ac39df0bc82b8dfb28a783e08662a65c27f49dad0339db79656cd59",
+    "scripts/m100_1169_limit.py": "aea8b30ae52778dd2ceb571a6d33e57c6abdbdff3a7b7b5a3ab02d4a338a1d70",
+    "scripts/m100_1169_tail_common.py": "685921c5c4e69e4da5769e0ce2ec1fdfeea3234c9331bfc54a9351dd8cefbdb4",
+    "scripts/m100_1169_tail_future.py": "e8f7ed936820a9e94e36847b60bb8d93054e175540905a27b21e5d37dcad62be"
+  },
+  "base_request": {
+    "bytes": 347143,
+    "path": "results/tail_pilot_1078_20261105/REQUEST_DRAFT_1078_READY.json",
+    "sha256": "93dc18141706181d4ba982748d3fdaab3fd8dc66f4d480dc624bfff475b4e223"
+  },
+  "duplicate_development_replays": 64,
+  "forecast_hours": 43.890925994,
+  "max_hours": 44,
+  "new_completed_calls": 1658,
+  "overrides": {
+    "command": "python -B scripts/m100_1169_tail_future.py --request results/marathon100_1169_20261107/REQUEST_DRAFT_1169_READY.json --run",
+    "completed_index": {
+      "bytes": 6044121,
+      "path": "generated/m100_1169/tail_driver/COMPLETED1169.json",
+      "sha256": "07866a2af3abe09b07db83841810ede2f987e9756ecc7ab43a21c8f577b51b9f"
+    },
+    "job_id": "english_kalevala_r0_a27_1169_part1",
+    "name": "english_kalevala_r0_a27_1169_part1",
+    "production_directory": "generated/m100_1169/tail_driver/production",
+    "purpose": "Resume the frozen1059 English Kalevala R0 A27 tail, ranks1003\u2013439002, preserving completed1078 and1169 null calls; unchanged key laws, packets and two-worker44h cap.",
+    "step": 1169
+  },
+  "precheck": {
+    "bytes": 1386,
+    "path": "results/marathon100_1169_20261107/TAIL_PRECHECK1169.json",
+    "sha256": "d06c78fcd44fd9a4e3dbefe6aa9a7a9e2a2b72112232323d37010e5b16e38b92"
+  },
+  "required_ignored_inputs": [
+    {
+      "bytes": 6044121,
+      "path": "generated/m100_1169/tail_driver/COMPLETED1169.json",
+      "sha256": "07866a2af3abe09b07db83841810ede2f987e9756ecc7ab43a21c8f577b51b9f"
+    }
+  ],
+  "status": "READY",
+  "workers": 2
+}
