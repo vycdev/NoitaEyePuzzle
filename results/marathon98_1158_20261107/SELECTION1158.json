@@ -1,0 +1,36 @@
+{
+  "before_plants": true,
+  "maximum": 3,
+  "order": [
+    "AFFINE17",
+    "PROJECTIVE13"
+  ],
+  "plant_prior": "Full uniform independent legal (pole,slope,shift) phase maps; one held key per seed, source joint construction with that key. No admission-key reuse.",
+  "ranking": "Exact factorized alphabet consumer:6806or387942members per phase, no search tree. Both CT-only conditional bounds clear. Affine cheaper and more plausible hand rule; projective extends its nonlinearity. SourceCAPmeans UNKNOWN, not rejection.",
+  "selected": [
+    "AFFINE17",
+    "PROJECTIVE13"
+  ],
+  "source_rows": [
+    {
+      "grammar": "G_FREE",
+      "id": "AFFINE17",
+      "verdict": "CAP"
+    },
+    {
+      "grammar": "G_NAT",
+      "id": "AFFINE17",
+      "verdict": "CAP"
+    },
+    {
+      "grammar": "G_FREE",
+      "id": "PROJECTIVE13",
+      "verdict": "WITNESS"
+    },
+    {
+      "grammar": "G_NAT",
+      "id": "PROJECTIVE13",
+      "verdict": "WITNESS"
+    }
+  ]
+}

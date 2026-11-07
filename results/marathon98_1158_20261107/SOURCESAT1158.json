@@ -1,0 +1,134 @@
+{
+  "rows": [
+    {
+      "failures": [
+        {
+          "failed": [
+            "all83",
+            "flat"
+          ],
+          "metrics": {
+            "closures": 0,
+            "copies_found": 0,
+            "defined_comparisons": 0,
+            "detected": 0,
+            "doubles": 0,
+            "forks": 36,
+            "labels": 28,
+            "lengths": true,
+            "mask49": true,
+            "max_count": 145,
+            "merged": 0,
+            "native_not_evaluated": true,
+            "non_identity": 0,
+            "noncommuting": 0,
+            "pearson": 5391.15481986368,
+            "raw_closures": 0
+          },
+          "trial": 1
+        }
+      ],
+      "grammar": "G_FREE",
+      "id": "AFFINE17",
+      "scope": "Timed exact finite source search; no exclusion.",
+      "seconds": 780.2066822500201,
+      "trials": 1,
+      "verdict": "CAP"
+    },
+    {
+      "failures": [
+        {
+          "failed": [
+            "flat"
+          ],
+          "metrics": {
+            "closures": 0,
+            "copies_found": 0,
+            "defined_comparisons": 0,
+            "detected": 0,
+            "doubles": 0,
+            "forks": 36,
+            "labels": 83,
+            "lengths": true,
+            "mask49": true,
+            "max_count": 34,
+            "merged": 0,
+            "native_not_evaluated": true,
+            "non_identity": 0,
+            "noncommuting": 0,
+            "pearson": 388.04089581304765,
+            "raw_closures": 0
+          },
+          "trial": 1
+        }
+      ],
+      "grammar": "G_NAT",
+      "id": "AFFINE17",
+      "scope": "Timed exact finite source search; no exclusion.",
+      "seconds": 781.0673331250437,
+      "trials": 1,
+      "verdict": "CAP"
+    },
+    {
+      "artifact": {
+        "bytes": 21605,
+        "path": "generated/m98_1158/answers/admission_PROJECTIVE13_G_FREE.json",
+        "sha256": "9dacaa595f90ccba7f7c40445af44bef938a34b0ea0dd49001d722c44c02217e"
+      },
+      "grammar": "G_FREE",
+      "id": "PROJECTIVE13",
+      "metrics": {
+        "closures": 198,
+        "copies_found": 18,
+        "defined_comparisons": 426,
+        "detected": 22,
+        "doubles": 0,
+        "forks": 36,
+        "labels": 83,
+        "lengths": true,
+        "mask49": true,
+        "max_count": 22,
+        "merged": 18,
+        "non_identity": 22,
+        "noncommuting": 373,
+        "pearson": 120.69522882181104,
+        "raw_closures": 428
+      },
+      "scope": "Exact legal joint key/source witness from a sufficient constructive stratum. No failure of this positive front end rejects a design.",
+      "seconds": 0.15387475001625717,
+      "trials": 1,
+      "verdict": "WITNESS"
+    },
+    {
+      "artifact": {
+        "bytes": 49586,
+        "path": "generated/m98_1158/answers/admission_PROJECTIVE13_G_NAT.json",
+        "sha256": "84212b5fd1c222e15633c773563bd576a5282b78fb8a4650598c007cb2255153"
+      },
+      "grammar": "G_NAT",
+      "id": "PROJECTIVE13",
+      "metrics": {
+        "closures": 198,
+        "copies_found": 18,
+        "defined_comparisons": 829,
+        "detected": 33,
+        "doubles": 0,
+        "forks": 36,
+        "labels": 83,
+        "lengths": true,
+        "mask49": true,
+        "max_count": 25,
+        "merged": 18,
+        "non_identity": 33,
+        "noncommuting": 696,
+        "pearson": 173.5501460564751,
+        "raw_closures": 5179
+      },
+      "nodes": 1124,
+      "scope": "Exact joint key/source witness from a positive traversal; no exhaustion-based rejection.",
+      "seconds": 1.5370630839606747,
+      "trials": 6,
+      "verdict": "WITNESS"
+    }
+  ]
+}

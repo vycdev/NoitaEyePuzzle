@@ -14,6 +14,8 @@ try:
         if got==96:
             rss=(ctypes.c_uint64*2).from_buffer(buf)[1];peak=max(peak,rss)
             if rss>limit:why='MEMORY6GIB';break
+        elif p.poll() is None:
+            why='MEMORY_MONITOR_UNAVAILABLE';break
         if time.monotonic()-start>cap:why='TIME';break
         time.sleep(.25)
     if why:p.kill()

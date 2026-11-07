@@ -11,8 +11,8 @@ def main():
             inp=G/f'inputs/admission_{name}_{grammar}.json';out=G/f'outputs/admission_{name}_{grammar}.json';w=G/f'answers/admission_{name}_{grammar}.json'
             write(inp,dict(name=name,grammar=grammar,book=res['roles']['train'][j],seconds=780,output=str(w),seed=1158001000+j))
             run=child('scripts/m98_1158_sourcesat.py',[inp,out],800,f'admission_{name}_{grammar}')
-            o=read(out) if out.exists() else dict(verdict='CAP',scope='Owned child6GiB/time cap',child=run)
-            rows.append(dict(id=name,grammar=grammar,**o));write(R/'SOURCESAT1158.json',dict(rows=rows))
+            o=read(out) if run['returncode']==0 and out.exists() else dict(verdict='CAP',grammar=grammar,scope='Owned child6GiB/time cap',child=run)
+            rows.append(dict(id=name,**o));write(R/'SOURCESAT1158.json',dict(rows=rows))
     # The opening graph's per-root output inequalities cost fewer than27choices.
     # Every legal phase map is injective, common to every body before49.
     write(R/'OPENING_KEY_MASS1158.json',dict(rows=[dict(id=n,uniform_key_fraction_compatible_with_source_copy_openings='1',proof='All bodies reset and use the same keyed map at each clock0..48. Thus all source prefix equalities and E1/W1mask equalities are preserved iff, and source forks remain forks. For adjacent inequalities, each already selected neighbour forbids at most one of27source values; the finite opening-union graph has fewer than27incident restrictions per root (verified at Stage3). No ciphertext carry primer is present. This is opening-compatibility mass, not probability of flatness or fullG_NATadmission.') for n in ['AFFINE17','PROJECTIVE13']],before_any_plant=True,CT_LAST_lesson='Uniform planted keys are held, never redrawn on source failure.'))

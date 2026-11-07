@@ -675,11 +675,11 @@
     },
     {
       "axis": "algebraic norm/trace/root serialization, not a base5coordinate regrouping",
-      "encoder": "Embed A27inF81=F9[z]/irreducible quadratic; emit norm, trace and canonical conjugate-root selector as unpacked F9ranks. Key: ordered F9basis and an affine bijection ofF81.",
+      "encoder": "UseF9=F3[i]/(i^2+1), F81by lexicographically first monic irreducible quadratic overF9. Embed A27as ranks0..26; apply x->u*x+v,u!=0, then emit norm, trace and lexicographic conjugate-root selector as unpacked F9ranks. Key: affine bijection and optional root-selector complement.",
       "id": "NORMTRACE9",
       "key_space": "81*80*2",
       "novelty": "NEW_AXIS",
-      "persona": "radiolarian lattice-topology cataloguer",
+      "persona": "brachiopod shell-microstructure conservator",
       "review": [
         {
           "examples": [],
@@ -1310,7 +1310,7 @@
       "id": "LEHMER27",
       "key_space": "27!",
       "novelty": "NEW_AXIS",
-      "persona": "medieval mensural-notation transcriber",
+      "persona": "mensural ligature paleographer",
       "review": [
         {
           "examples": [],
@@ -1603,11 +1603,11 @@
     },
     {
       "axis": "Fibonacci positional serialization, not Elias or Huffman parsing",
-      "encoder": "Map each source rank+1to its unique nonconsecutive Fibonacci representation; emit bits plus00separator with escaped00inside words. Key is one27!source renaming.",
+      "encoder": "For source rank+1, take its unique Zeckendorf digits in increasing Fibonacci weights1,2,3,5,...; append1to terminate. The unique11terminator cannot occur inside a word. Key:27!source renaming. Literal printed bits only.",
       "id": "ZECKENDORF2",
       "key_space": "27!",
       "novelty": "NEW_AXIS",
-      "persona": "medieval mensural-notation transcriber",
+      "persona": "mensural ligature paleographer",
       "review": [
         {
           "examples": [],
@@ -1890,11 +1890,11 @@
     },
     {
       "axis": "bounded normalized entropy-coder state serialization, distinct from arithmetic interval and Huffman trees",
-      "encoder": "Binary rANS with normalized state32..63, A27positive frequencies summing32; emit renormalization bits then terminal-state6bits. Key is a positive composition of32into27parts and source permutation.",
+      "encoder": "BinaryrANS: initial state32; encode source backwards with positive A27frequencies f summing32and cumulative starts c. While state>=2*f[a], emit its low bit and halve it; set state=32*(state//f[a])+state%f[a]+c[a]. Serialize final state in6bits and reversed renormalization tape. Key:frequency composition and27!source permutation. Printed bits only.",
       "id": "RANS64",
       "key_space": "C(31,26)*27!",
       "novelty": "NEW_AXIS",
-      "persona": "watch escapement beat-error adjuster",
+      "persona": "Josephson-junction array metrologist",
       "review": [
         {
           "examples": [
@@ -2336,11 +2336,11 @@
     },
     {
       "axis": "enumerative type-class compression, distinct from permutation-state deck representations",
-      "encoder": "Each27character block: emit27histogram counts as base81digits, then lexicographic rank within its exact multinomial type class in base81. Key is one27!source renaming.",
+      "encoder": "For each27character block(after key27!renaming), emit27histogram counts as one base81digit each. LetM=27!/product(count!), then emit its exact lexicographic multiset rank in ceil(log_81(M))base81digits(0digits ifM=1). Final block length is supplied by framing. Every printed rank is0..80.",
       "id": "TYPERANK81",
       "key_space": "27!",
       "novelty": "NEW_AXIS",
-      "persona": "radiolarian lattice-topology cataloguer",
+      "persona": "brachiopod shell-microstructure conservator",
       "review": [
         {
           "examples": [],
@@ -2962,7 +2962,7 @@
       "id": "TERNARY81",
       "key_space": "27!",
       "novelty": "EXTENSION",
-      "persona": "radiolarian lattice-topology cataloguer",
+      "persona": "brachiopod shell-microstructure conservator",
       "review": [
         {
           "examples": [
@@ -3299,7 +3299,7 @@
       "id": "SIXBIT64",
       "key_space": "27!",
       "novelty": "EXTENSION",
-      "persona": "watch escapement beat-error adjuster",
+      "persona": "Josephson-junction array metrologist",
       "review": [
         {
           "examples": [
@@ -3618,7 +3618,7 @@
       "id": "HOMOPHONE83",
       "key_space": "83!",
       "novelty": "EXTENSION",
-      "persona": "medieval mensural-notation transcriber",
+      "persona": "mensural ligature paleographer",
       "review": [
         {
           "examples": [],
@@ -3873,7 +3873,7 @@
       "id": "AFFINE_STATIC",
       "key_space": "6806",
       "novelty": "EXTENSION",
-      "persona": "watch escapement beat-error adjuster",
+      "persona": "Josephson-junction array metrologist",
       "review": [
         {
           "examples": [],
@@ -4503,7 +4503,7 @@
       "id": "BWT27",
       "key_space": "27!",
       "novelty": "EXTENSION",
-      "persona": "medieval mensural-notation transcriber",
+      "persona": "mensural ligature paleographer",
       "review": [
         {
           "examples": [],

@@ -1,7 +1,7 @@
 """Complete reduced puzzle key fibres, independent faults and physical replay."""
 from m98_1158_models import *
 def main():
-    clock('stage3_controls_start');rows=[]
+    clock('preplant_controls_start');rows=[]
     for index,(n,A) in enumerate([(5,2),(7,3),(5,3),(7,4),(11,3),(11,4)]):
         bank=tuple(range(A));r=random.Random(1158003000+index)
         for name in DESIGNS:
@@ -26,7 +26,10 @@ def main():
             y=3%n;prod=[k for k in keys if transform(list(map(int,k)),0,n)==y and transform(list(map(int,k)),1,n)==y]
             assert not prod
             mutant=[-1,0,y];assert transform(mutant,0,n)==transform(mutant,1,n)==y
-            rows.append(dict(packet=index,n=n,A=A,id=name,keys_per_phase=len(keys),exact_phase_key_counts=list(map(len,got)),complete_global_key_count=math.prod(map(len,got)),key_set_equal=True,fault='Different known source ranks at one phase forced to the same glyph: injectivity provesUNSAT.',mutant='Zero slope accepts the literal same-glyph pair; production excludesu=0.'))
+            fault_pt=[0,0,1];mutant_keys=[mutant,[-1,1,(y+1)%n]]
+            mutant_ct=[transform(mutant_keys[t%2],a,n) for t,a in enumerate(fault_pt)]
+            assert mutant_ct==[y,(y+1)%n,y] and all(a!=b for a,b in zip(mutant_ct,mutant_ct[1:]))
+            rows.append(dict(packet=index,n=n,A=A,id=name,keys_per_phase=len(keys),exact_phase_key_counts=list(map(len,got)),complete_global_key_count=math.prod(map(len,got)),key_set_equal=True,fault='Different known source ranks at one phase forced to the same glyph: injectivity provesUNSAT.',mutant='Zero slope accepts the literal same-glyph pair; production excludesu=0.',fault_plaintext=fault_pt,mutant_ciphertext=mutant_ct,no_adjacent_doubles=True))
     opening,neq=union_geometry(copies=[]);neighbors=collections.defaultdict(set)
     for a,b in neq:neighbors[a].add(b);neighbors[b].add(a)
     for row in opening:
@@ -53,6 +56,30 @@ def main():
         ub=(A/n)*(A/(n-1))**3*(A/(n-2));lb=(A/n)*((A-1)/n)**3*max(0,(A-2)/n)
         assert lb<=accepted/total<=ub+1e-14
         census.append(dict(seed=1158003200+seed,total=total,accepted=accepted,exact_probability=accepted/total,proved_upper=ub,proved_lower=lb))
-    write(R/'CONTROLS1158.json',dict(status='PASS',reduced_packets=rows,fault_and_mutant_per_design=True,physical=transports,opening_maximum_incident_restrictions=degree,opening_uniform_key_mass='1',conditional_law_census=census,independence='Same executor; algebraic literal forward enumeration compared with packed membership intersections. Procedural separation is not an external blind review.'))
-    clock('stage3_controls_complete',key_fibres=len(rows))
+    # Exact full support checks where finite enumeration is cheap.
+    assert len(set(itertools.product(range(3),repeat=4)))==81
+    assert len(set(itertools.product(range(2),repeat=6)))==64
+    assert len({(a-b)%83 for a,b in itertools.product(range(27),repeat=2)})==53
+    crt=0
+    for u,v,s,t in itertools.product(range(1,7),range(7),range(1,11),range(11)):
+        assert len({(u*a+v)%7+7*((s*a+t)%11) for a in range(27)})==27;crt+=1
+    def mul(a,b):
+        z=0
+        while b:
+            if b&1:z^=a
+            b>>=1;a<<=1
+            if a&128:a^=0x83
+        return z
+    field=0
+    for u in range(1,128):
+        permutation=[mul(u,x) for x in range(128)];assert len(set(permutation))==128
+        for v in range(128):
+            images=[]
+            for a in range(27):
+                y=permutation[a]^v;steps=1
+                while y>=83:y=permutation[y]^v;steps+=1;assert steps<=128
+                images.append(y)
+            assert len(set(images))==27;field+=1
+    write(R/'CONTROLS1158.json',dict(status='PASS',reduced_packets=rows,fault_and_mutant_per_design=True,physical=transports,opening_maximum_incident_restrictions=degree,opening_uniform_key_mass='1',conditional_law_census=census,support_censuses=dict(ternary81=81,sixbit64=64,difference_pairs=729,difference_labels=53,CRT_keys=crt,CRT_fixed_key_support=27,GF128_affine_cycle_walk_keys=field,GF128_fixed_key_support=27),code=pin(Path(__file__)),independence='Same executor; algebraic literal forward enumeration compared with packed membership intersections. Procedural separation is not an external blind review.'))
+    clock('preplant_controls_complete',key_fibres=len(rows))
 if __name__=='__main__':main()

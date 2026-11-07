@@ -15,9 +15,15 @@ def measures(ct):
         _METRICS=ctypes.CDLL(str(G/'metrics.dylib'));_METRICS.cy_metrics.argtypes=[ctypes.c_void_p]*3+[ctypes.c_int,ctypes.c_void_p]
     def arr(v):return (ctypes.c_int*len(v))(*v)
     counts=collections.Counter(sum(ct,[]));total=sum(map(len,ct));out=(ctypes.c_int*(8+len(COPIES)))()
+    m=dict(lengths=list(map(len,ct))==L,forks=sum(next((t for t,(x,y) in enumerate(zip(ct[i],ct[j])) if x!=y),min(len(ct[i]),len(ct[j])))==f for i,j,f in TREE),mask49=[a==b for a,b in zip(ct[0][:49],ct[1][:49])]==MASK,doubles=sum(a==b for row in ct for a,b in zip(row,row[1:])),labels=len(counts),pearson=83/total*sum(v*v for v in counts.values())-total,max_count=max(counts.values()))
+    metric_names=['detected','non_identity','merged','closures','raw_closures','noncommuting','defined_comparisons','copies_found']
+    if not (m['lengths'] and m['forks']==36 and m['mask49'] and m['doubles']==0 and m['labels']==83 and m['pearson']<=180 and m['max_count']<=35):
+        # These zeros are NOT measured metrics. The receipt explicitly flags
+        # skipped cells; only the proved cheap failure can block this candidate.
+        return m|dict.fromkeys(metric_names,0)|dict(native_not_evaluated=True)
     rc=_METRICS.cy_metrics(arr(sum(ct,[])),arr(L),arr(sum(map(list,COPIES),[])),len(COPIES),out)
     if rc<0:raise TimeoutError('Exact metric query capped; no rejection')
-    m=dict(lengths=list(map(len,ct))==L,forks=sum(next((t for t,(x,y) in enumerate(zip(ct[i],ct[j])) if x!=y),min(len(ct[i]),len(ct[j])))==f for i,j,f in TREE),mask49=[a==b for a,b in zip(ct[0][:49],ct[1][:49])]==MASK,doubles=sum(a==b for row in ct for a,b in zip(row,row[1:])),labels=len(counts),pearson=83/total*sum(v*v for v in counts.values())-total,max_count=max(counts.values()),**dict(zip(['detected','non_identity','merged','closures','raw_closures','noncommuting','defined_comparisons','copies_found'],map(int,out[:8]))))
+    m.update(dict(zip(metric_names,map(int,out[:8]))))
     return m
 ns={};defs(ROOT/'scripts/cy1135_measure.py',{'invariant_checks'},ns);checks=ns['invariant_checks']
 @lru_cache(None)
@@ -78,10 +84,60 @@ class Source:
         for b,t,n in self.seams:
             pos=windows(self.book,n)[1][tuple(pt[b][t:t+n])];provenance.append(dict(book=self.book,body=b,start=t,length=n,offset=pos))
         return dict(name=self.name,grammar=self.grammar,book=self.book,key=key,plaintext=pt,ciphertext=ct,windows=provenance)
+def free_witness(name,seconds,output,seed,key=None):
+    """Cheap positive stratum, never an exhaustion-based design rejection."""
+    tick=time.monotonic();cc,neq=union_geometry();roots=sorted(set(sum(cc,[])));positions=collections.defaultdict(list)
+    for b,row in enumerate(cc):
+        for t,r in enumerate(row):positions[r].append((b,t))
+    relations=collections.defaultdict(list)
+    for a,b in neq:relations[a].append((b,None));relations[b].append((a,None))
+    for b,row in enumerate(cc):
+        for t,(a,z) in enumerate(zip(row,row[1:])):
+            assert a!=z;relations[a].append((z,(b,t,t+1)));relations[z].append((a,(b,t+1,t)))
+    rng=random.Random(seed);trials=0;failed=collections.Counter()
+    while time.monotonic()-tick<seconds and trials<256:
+        k=key if key is not None else key_draw(name,seed+trials);trials+=1
+        emission={}
+        for b,row in enumerate(cc):
+            for t,r in enumerate(row):
+                vals=[transform(k[phase(name,b,t)],x) for x in B]
+                if t>=49:vals=[chart(b)[x] for x in vals]
+                emission[b,t]=vals
+        order=sorted(roots,key=lambda r:(-len(relations[r]),rng.random()));values={};empty=False
+        for root in order:
+            allowed=list(range(27))
+            for nb,edge in relations[root]:
+                if nb not in values:continue
+                if edge is None:allowed=[a for a in allowed if a!=values[nb]]
+                else:
+                    b,t,s=edge;g=emission[b,s][values[nb]];allowed=[a for a in allowed if emission[b,t][a]!=g]
+            if not allowed:empty=True;break
+            values[root]=rng.choice(allowed)
+        if empty:failed['finite_greedy_stratum_empty']+=1;continue
+        pt=[[values[r] for r in row] for row in cc];ct=encode(name,k,pt)
+        try:ms=measures(ct)
+        except TimeoutError:failed['metric_CAP']+=1;continue
+        good=checks(ms)
+        if all(good.values()):
+            write(output,dict(name=name,grammar='G_FREE',book=None,key=k,plaintext=pt,ciphertext=ct,windows=[],metrics=ms,checks=good,seed=seed,trials=trials))
+            return dict(verdict='WITNESS',grammar='G_FREE',seconds=time.monotonic()-tick,trials=trials,artifact=pin(output),metrics=ms,scope='Exact legal joint key/source witness from a sufficient constructive stratum. No failure of this positive front end rejects a design.')
+        failed.update(k for k,v in good.items() if not v)
+    return dict(verdict='CAP',grammar='G_FREE',seconds=time.monotonic()-tick,trials=trials,failed=dict(failed),scope='Positive witness stratum only; no exclusion.')
 def solve(name,grammar,book,seconds=600,key=None,output=None,seed=1158001000):
+    whole_start=time.monotonic()
+    if grammar=='G_FREE':
+        positive=free_witness(name,min(120,seconds/3),output,seed,key)
+        if positive['verdict']=='WITNESS':return positive
+        seconds=max(.001,seconds-(time.monotonic()-whole_start))
+    elif grammar=='G_NAT':
+        from m98_1158_nat import construct
+        positive=construct(name,book,key,seed,min(300,seconds*.7),output)
+        if positive['verdict']=='WITNESS':return positive
+        seconds=max(.001,seconds-(time.monotonic()-whole_start))
     tick=time.monotonic();builder=Source(name,grammar,book,key=key,guide=True);trials=0;failures=[]
     while time.monotonic()-tick<seconds:
         solver=cp.CpSolver();solver.parameters.num_search_workers=1;solver.parameters.random_seed=seed%2147483647;solver.parameters.max_time_in_seconds=max(.001,seconds-(time.monotonic()-tick))
+        solver.parameters.randomize_search=True
         status=solver.Solve(builder.m)
         if status==cp.INFEASIBLE:
             return dict(verdict='EXACT_UNSAT' if key is not None else 'CAP',grammar=grammar,scope='Held-key finite grammar exhausted.' if key is not None else 'Sufficient affine witness stratum exhausted; larger key grammar is not rejected.',seconds=time.monotonic()-tick,trials=trials,failures=failures)
@@ -92,7 +148,9 @@ def solve(name,grammar,book,seconds=600,key=None,output=None,seed=1158001000):
         w['metrics']=ms;w['checks']=checks(ms)
         if all(w['checks'].values()):
             write(output,w);return dict(verdict='WITNESS',grammar=grammar,seconds=time.monotonic()-tick,trials=trials,artifact=pin(output),metrics=ms,key_prior='Uniform full legal key held fixed' if key is not None else 'Joint affine sufficient witness stratum, not uniform-key mass evidence')
-        failures.append(dict(trial=trials,failed=[k for k,v in checks(ms).items() if not v],metrics=ms))
+        failed=[k for k,v in checks(ms).items() if not v]
+        if ms.get('native_not_evaluated'):failed=[k for k in failed if k in ('lengths','forks','mask49','all83','no_doubles','flat')]
+        failures.append(dict(trial=trials,failed=failed,metrics=ms))
         # Add exact colour coverage/flatness constraints after the first failure.
         if trials==1:
             squares=[]
