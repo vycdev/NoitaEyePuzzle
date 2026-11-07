@@ -26,12 +26,12 @@ def replay(name,key,sigma,pt,config=None):
   assert key['period'] in config['periods'] and key['rank'] in range(16) and key['multiplier'] in config['multipliers'] and key.get('power',5) in config.get('powers',[5]) and len(key['offsets'])==9 and all(x in config.get('body_offsets',[config['offsets']]*9)[b] for b,x in enumerate(key['offsets']))
   P=key['period'];K=key['rank'];u=key['multiplier'];oo=key['offsets']
  else:assert key in range(16);P=DESIGNS[name];K=key;u=1;oo=[0]*9
- out=[]
+ E=key.get('power',5) if config else 5;out=[]
  for b,row in enumerate(pt):
   rr=[]
   for t,a in enumerate(row):
    assert 0<=a<27
-   j=(t if t<49 else t-ALIGN[b]+oo[b])%P;p=rank_map(name,j+P*K);z=p[u*pow(a+1,key.get('power',5),83)%83]
+   j=(t if t<49 else t-ALIGN[b]+oo[b])%P;p=rank_map(name,j+P*K);z=p[u*pow(a+1,E,83)%83]
    if t>=49 and b:
     e=2*b+1
     while math.gcd(e,82)!=1:e+=1
@@ -65,8 +65,9 @@ def main():
   for w in a['windows']:
    assert ''.join(ABC[x] for x in a['plaintext'][w['body']][w['start']:w['start']+w['length']])==book[w['offset']:w['offset']+w['length']]
   plants.append(dict(answer=str(p.relative_to(ROOT)),seed=a['seed'],book=a['book'],correct_source_windows=True,independent_reencryption=True))
- children=[json.loads(s) for s in (R/'CHILDREN1176.jsonl').read_text().splitlines()];assert all(r['reaped'] for r in children);faults=[r for r in children if r['reason']=='MONITOR_FAULT'];caps=[r for r in children if r['reason'] in ('MEMORY','TIME') and not r['tag'].startswith('preflight')]
+ children=[json.loads(s) for p in R.glob('CHILDREN1176*.jsonl') for s in p.read_text().splitlines()];assert all(r['reaped'] for r in children);faults=[r for r in children if r['reason']=='MONITOR_FAULT'];caps=[r for r in children if r['reason'] in ('MEMORY','TIME') and not r['tag'].startswith('preflight')]
  old=read(ROOT/'results/marathon101_1175_20261107/DECODER_FREEZE1175.json');assert all(pin(p['path'])==p for p in old['code'])
+ frozen=read(R/'DECODER_FREEZE1176.json');assert all(pin(p['path'])==p for p in frozen['code']);assert frozen['binary'] is None or pin(frozen['binary']['path'])==frozen['binary']
  write(R/'REPLAY1176.json',dict(status='PASS',returned_keys=len(rows),cells=cells,prefix_boundary_keys=prefixes,rows=rows,plants=plants,children_before_replay=len(children),all_reaped=True,peak_rss_bytes=max(x['peak_rss_bytes'] for x in children if not x['tag'].startswith('preflight')),scientific_caps=len(caps),monitor_faults=len(faults),historical_frozen_pins_unchanged=True,implementation='Separate literal rank ordering, phase clocks and body chart arithmetic; no production forward routine used.'))
  clock('stage5_replay_complete',keys=len(rows),cells=cells)
 if __name__=='__main__':main()

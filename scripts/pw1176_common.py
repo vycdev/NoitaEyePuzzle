@@ -15,7 +15,9 @@ def child(script,args,cap,tag,memory=6*1024**3):
   lp=G/f'logs/{tag}_{i}.log';rp=G/f'logs/{tag}_{i}.monitor.json'
   with lp.open('w') as f:p=subprocess.run([PY,str(ROOT/'scripts/m101_1175_limit.py'),'--cap',str(cap),'--memory',str(memory),'--mode',mode,'--receipt',str(rp),'--',str(ROOT/script),*map(str,args)],stdout=f,stderr=subprocess.STDOUT)
   row=read(rp)|dict(tag=tag,attempt=i,log=pin(lp),supervisor_returncode=p.returncode)
-  with (R/'CHILDREN1176.jsonl').open('a') as f:f.write(json.dumps(row,sort_keys=True)+'\n')
+  rp0=R/'CHILDREN1176.jsonl';part=0
+  while rp0.exists() and rp0.stat().st_size>750000:part+=1;rp0=R/f'CHILDREN1176_part{part}.jsonl'
+  with rp0.open('a') as f:f.write(json.dumps(row,sort_keys=True)+'\n')
   if row['reason']!='MONITOR_FAULT':return row
  raise RuntimeError('All own-child memory monitors failed')
 def call(spec,cap,tag,wide=False):
@@ -49,7 +51,9 @@ def fold():
    (ROOT/p).parent.mkdir(exist_ok=True);(ROOT/p).write_bytes(subprocess.check_output(['git','show','origin/main:'+p]))
  ledger=ROOT/'notes/IDEAS.md';body=ledger.read_bytes();rows=[]
  for p in sorted((ROOT/'notes/pending').glob('*_IDEAS_ROWS.md')):
-  raw=p.read_bytes();info=pin(p);marker=f'\n\n<!-- FOLDED1176 {p.name} {info["sha256"]} -->\n'.encode();body+=marker+raw+b'\n';assert body[body.index(marker)+len(marker):][:len(raw)]==raw;rows.append(info);p.unlink()
+  raw=p.read_bytes();info=pin(p);marker=f'\n\n<!-- FOLDED1176 {p.name} {info["sha256"]} -->\n'.encode()
+  if marker not in body:body+=marker+raw+b'\n'
+  assert body[body.index(marker)+len(marker):][:len(raw)]==raw;rows.append(info);p.unlink()
  ledger.write_bytes(body)
  with (R/'FOLDS1176.jsonl').open('a') as f:f.write(json.dumps(dict(utc=dt.datetime.now(dt.timezone.utc).isoformat(),files=rows,requested={n:any(Path(p).name==n for p in paths) for n in ('step1172_IDEAS_ROWS.md','step1174_IDEAS_ROWS.md')}))+'\n')
 def mapchecks():

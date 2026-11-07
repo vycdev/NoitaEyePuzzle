@@ -1,0 +1,177 @@
+{
+  "history": [
+    {
+      "packet": {
+        "answer": {
+          "bytes": 52769,
+          "path": "generated/pw1176/answers/w_revised_dev_0.json",
+          "sha256": "831acd0d102420d9c2f6193103f25a068d0052293ea966a4c6b6b94317979f81"
+        },
+        "book": 75031,
+        "input": {
+          "bytes": 10293,
+          "path": "generated/pw1176/inputs/packet_w_revised_dev_0.json",
+          "sha256": "447b0ec8c063c6185d5c74ee05ccaf3b19505e05dabacfca1cc20ab3f113b18f"
+        },
+        "null": {
+          "bytes": 11564,
+          "path": "generated/pw1176/outputs/nullbuild_w_revised_dev_0.json",
+          "sha256": "572302cf49bae6bbfa1b0e16f45409d72b83447d3eb4760eed975cefd764dbfb"
+        },
+        "null_seed": 1176250001,
+        "seed": 1176200001,
+        "seed_replayed": true,
+        "source": {
+          "artifact": {
+            "bytes": 105521,
+            "path": "generated/pw1176/answers/source_w_revised_dev_0.json",
+            "sha256": "a7cce73c60194b168440d7391c0345e00aab836d13758f3acaa96029f0f24b86"
+          },
+          "grammar": "G_NAT",
+          "metrics": {
+            "S_core": 26,
+            "S_core_defined": 26,
+            "S_full": 207,
+            "certified_positions": 170,
+            "copies_found": 6,
+            "cores": 6,
+            "detected": 17,
+            "doubles": 0,
+            "forks": 36,
+            "labels": 83,
+            "lengths": true,
+            "mask49": true,
+            "max_count": 27,
+            "offsets": [
+              2,
+              4,
+              6
+            ],
+            "pearson": 174.51996105160651
+          },
+          "nodes": 368,
+          "scope": "Exact full grammar/key/source witness; held uniform key not redrawn.",
+          "seconds": 1.098115166008938,
+          "trials": 2,
+          "verdict": "WITNESS"
+        },
+        "status": "PASS"
+      },
+      "probes": [
+        {
+          "result": {
+            "exact_reencryption": true,
+            "first_death_bracket": null,
+            "first_death_cell": null,
+            "grade": {
+              "correct": 1027,
+              "exact_plaintext": true,
+              "exact_reencryption": true,
+              "proof": "Two legal complete puzzle keys emit exactly the same complete ciphertext.",
+              "residual_differences": 0,
+              "residual_equivalence_certified": true,
+              "success": true
+            },
+            "monitor": {
+              "attempt": 0,
+              "cap_seconds": 300.0,
+              "command": [
+                "/Users/vycdev/eyeloop/venv/bin/python",
+                "/Users/vycdev/code/NoitaEyePuzzle/scripts/pw1176_cpp.py",
+                "/Users/vycdev/code/NoitaEyePuzzle/generated/pw1176/inputs/w_revised_probe_0_NH24.json",
+                "/Users/vycdev/code/NoitaEyePuzzle/generated/pw1176/outputs/w_revised_probe_0_NH24.json"
+              ],
+              "last_errno": 0,
+              "log": {
+                "bytes": 655,
+                "path": "generated/pw1176/logs/w_revised_probe_0_NH24_0.log",
+                "sha256": "33188eac38a4e84d5a2682717df1b49146904bad2e4faf599030296879e89a9e"
+              },
+              "max_consecutive_faults": 0,
+              "memory_cap_bytes": 6442450944,
+              "peak_rss_bytes": 2031616,
+              "queue_wait_seconds": 0.0,
+              "reaped": true,
+              "reason": "EXIT",
+              "returncode": 0,
+              "seconds": 0.4345880409819074,
+              "self_report": null,
+              "successful_libproc_samples": 1,
+              "supervisor_returncode": 0,
+              "tag": "w_revised_probe_0_NH24",
+              "wait4_rss_bytes": 2031616,
+              "wait4_ru_maxrss": 2031616
+            },
+            "nodes": 10,
+            "output": {
+              "bytes": 3227,
+              "path": "generated/pw1176/outputs/w_revised_probe_0_NH24.json",
+              "sha256": "c19bee8a0baaff1686c06b8a5f7665e13cde0bde19f7bbe1eac459e2bbc339c4"
+            },
+            "seconds": 0.031308292,
+            "solved_horizon": 1027,
+            "status": "SAT"
+          },
+          "rung": "NH24"
+        },
+        {
+          "result": {
+            "exact_reencryption": true,
+            "first_death_bracket": null,
+            "first_death_cell": null,
+            "grade": {
+              "correct": 1027,
+              "exact_plaintext": true,
+              "exact_reencryption": true,
+              "proof": "Two legal complete puzzle keys emit exactly the same complete ciphertext.",
+              "residual_differences": 0,
+              "residual_equivalence_certified": true,
+              "success": true
+            },
+            "monitor": {
+              "attempt": 0,
+              "cap_seconds": 300.0,
+              "command": [
+                "/Users/vycdev/eyeloop/venv/bin/python",
+                "/Users/vycdev/code/NoitaEyePuzzle/scripts/pw1176_cpp.py",
+                "/Users/vycdev/code/NoitaEyePuzzle/generated/pw1176/inputs/w_revised_probe_0_R.json",
+                "/Users/vycdev/code/NoitaEyePuzzle/generated/pw1176/outputs/w_revised_probe_0_R.json"
+              ],
+              "last_errno": 0,
+              "log": {
+                "bytes": 649,
+                "path": "generated/pw1176/logs/w_revised_probe_0_R_0.log",
+                "sha256": "1ccc226a70f3fade21b31a8e7a452617b01d34db3667d16da516c3595853368d"
+              },
+              "max_consecutive_faults": 0,
+              "memory_cap_bytes": 6442450944,
+              "peak_rss_bytes": 1998848,
+              "queue_wait_seconds": 0.0,
+              "reaped": true,
+              "reason": "EXIT",
+              "returncode": 0,
+              "seconds": 0.3582635830389336,
+              "self_report": null,
+              "successful_libproc_samples": 1,
+              "supervisor_returncode": 0,
+              "tag": "w_revised_probe_0_R",
+              "wait4_rss_bytes": 1998848,
+              "wait4_ru_maxrss": 1998848
+            },
+            "nodes": 11,
+            "output": {
+              "bytes": 3227,
+              "path": "generated/pw1176/outputs/w_revised_probe_0_R.json",
+              "sha256": "5ab9eaa0762f03b9626bf304b2fd072ecaafd614a90fbd51eede2a66a2dd2add"
+            },
+            "seconds": 0.116076458,
+            "solved_horizon": 1027,
+            "status": "SAT"
+          },
+          "rung": "R"
+        }
+      ],
+      "shrink": 0
+    }
+  ]
+}
