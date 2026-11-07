@@ -1,0 +1,126 @@
+{
+  "cases": [
+    {
+      "book": 72683,
+      "seed": 1151100500,
+      "source_attempts": [
+        {
+          "book_ids": [
+            72683
+          ],
+          "fixed_key": true,
+          "grammar": "G_NAT",
+          "leaves": 1,
+          "nodes": 840,
+          "prunes": {
+            "no_doubles": 31,
+            "window_forward": 556
+          },
+          "qualification": "Exhaustion here concerns one supplied key only; never a whole-design rejection.",
+          "seconds": 11.152411042014137,
+          "seed": 1251100500,
+          "status": "WITNESS"
+        }
+      ],
+      "status": "BUILT"
+    },
+    {
+      "book": 72686,
+      "seed": 1151100501,
+      "source_attempts": [
+        {
+          "book_ids": [
+            72686
+          ],
+          "fixed_key": true,
+          "grammar": "G_NAT",
+          "leaves": 1,
+          "nodes": 545,
+          "prunes": {
+            "no_doubles": 21,
+            "window_forward": 271
+          },
+          "qualification": "Exhaustion here concerns one supplied key only; never a whole-design rejection.",
+          "seconds": 7.63671404204797,
+          "seed": 1251100501,
+          "status": "WITNESS"
+        }
+      ],
+      "status": "BUILT"
+    }
+  ],
+  "correct_counts": [
+    1027,
+    1027
+  ],
+  "grades": [
+    {
+      "A27_v3": {
+        "accepted_v3": false,
+        "ascending_pair_fraction": 0.5639097744360902,
+        "llr": -0.3442774982100714,
+        "oov_chars": 815,
+        "pair_count": 133,
+        "repeat_trigram_fraction": 0.0,
+        "score": -3838.9179642636905,
+        "unigram_cost": 1862.2268720487564
+      },
+      "certificate": "Both complete legal keys independently re-encrypt their complete plaintexts to this exact ciphertext. Therefore every residual belongs to the same ciphertext-equivalence class; any nontrivial residual itself proves the class is nontrivial.",
+      "ciphertext_equivalence_certified": true,
+      "correct": 1027,
+      "pass_owner": true,
+      "residual_count": 0,
+      "residuals": [],
+      "status": "SAT",
+      "total": 1027
+    },
+    {
+      "A27_v3": {
+        "accepted_v3": false,
+        "ascending_pair_fraction": 0.475177304964539,
+        "llr": -0.6823891599053711,
+        "oov_chars": 790,
+        "pair_count": 141,
+        "repeat_trigram_fraction": 0.0,
+        "score": -4107.189784478914,
+        "unigram_cost": 1935.4213213704506
+      },
+      "certificate": "Both complete legal keys independently re-encrypt their complete plaintexts to this exact ciphertext. Therefore every residual belongs to the same ciphertext-equivalence class; any nontrivial residual itself proves the class is nontrivial.",
+      "ciphertext_equivalence_certified": true,
+      "correct": 1027,
+      "pass_owner": true,
+      "residual_count": 0,
+      "residuals": [],
+      "status": "SAT",
+      "total": 1027
+    }
+  ],
+  "id": "T_LINEAR",
+  "marginal": false,
+  "null_receipts": [],
+  "nulls": [
+    {
+      "readable": false,
+      "status": "UNSAT"
+    },
+    {
+      "readable": false,
+      "status": "UNSAT"
+    },
+    {
+      "readable": false,
+      "status": "UNSAT"
+    },
+    {
+      "readable": false,
+      "status": "UNSAT"
+    }
+  ],
+  "outputs_sealed": true,
+  "owner_passes": 2,
+  "resumed_from_pushed_input_seal": true,
+  "solver_cap": 15,
+  "source_cap": 60,
+  "status": "FULL_POWERED",
+  "threshold": 2
+}

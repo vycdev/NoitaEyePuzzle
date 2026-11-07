@@ -12,17 +12,24 @@ def resume_first():
  assert subprocess.check_output(['git','show','origin/main:'+str(sealpath.relative_to(ROOT))])==sealpath.read_bytes()
  inputs=[ROOT/z['path'] for z in doc['files']]; outputs=[];paths=[];first_wall=False
  (G/'outputs').mkdir(parents=True,exist_ok=True)
+ previous=R/f'{name}_PILOT_OUTPUT_SEAL1151.json'
+ sealed_outputs=read(previous)['files'] if previous.exists() else []
+ for item in sealed_outputs:assert pin(ROOT/item['path'])==item
  for j,p in enumerate(inputs):
-  out=G/'outputs'/p.name; assert not out.exists(),'Existing output must not be overwritten'
+  out=G/'outputs'/p.name
   paths.append(out)
+  if sealed_outputs:
+   assert str(out.relative_to(ROOT))==sealed_outputs[j]['path']
+   outputs.append(read(out));continue
   if first_wall:write(out,dict(status='NOT_RUN_FIRST_PLANT_WALL',complete=False));outputs.append(read(out));continue
   z=standalone(p,out);outputs.append(z)
   if j==0 and z['status']=='WALL':
    first_wall=True;draft(name,'First standalone plant consumer hit its frozen cap.','CONSUMER',z.get('seconds',SOLVER_CAP))
- seal(paths,R/f'{name}_PILOT_OUTPUT_SEAL1151.json',role=role,id=name,before_grading=True)
- checkpoint('stage4 resume sealed T_LINEAR pilot outputs before answer grading')
+ if not sealed_outputs:
+  seal(paths,previous,role=role,id=name,before_grading=True)
+  checkpoint('stage4 resume sealed T_LINEAR pilot outputs before answer grading')
  if first_wall:return dict(id=name,status='WALL',where='CONSUMER',correct_counts=[],outputs_sealed=True)
- truths=[read(ROOT[z['path']]) for z in doc['truth_files_sealed']]
+ truths=[read(ROOT/z['path']) for z in doc['truth_files_sealed']]
  grades=[grade(name,t,z,read(p)['ciphertext']) for t,z,p in zip(truths,outputs[:2],inputs[:2])]
  nulls=[]
  for p,z in zip(inputs[2:],outputs[2:]):
