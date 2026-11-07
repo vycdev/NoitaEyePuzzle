@@ -1,0 +1,127 @@
+{
+  "banks": {
+    "decoy": {
+      "bytes": 254979,
+      "path": "generated/fg1179/menu/decoy.json",
+      "sha256": "0e2d04dae90aa79b6397047655452a7b8836da47673a6416cf89dfc0f19e830d"
+    },
+    "interleave": {
+      "bytes": 60247,
+      "path": "generated/fg1179/menu/interleave.json",
+      "sha256": "106fc6a0ec059b898ef44d4a13e2fc8e36895ef33a7c3864684495b2d29113cd"
+    },
+    "legacy": {
+      "bytes": 345389,
+      "path": "generated/fg1179/menu/legacy.json",
+      "sha256": "7ac931463230f7b856b7f8efa74e5290bdaea90da48cc0b20be985c432741ca9"
+    },
+    "parent_order": {
+      "bytes": 7085,
+      "path": "generated/fg1179/menu/parent_order.json",
+      "sha256": "fd700d96ac22ed6ca88cc60ed44d5ded2c871e082cc8f5f4b0aa74e6e37b1739"
+    },
+    "real": {
+      "bytes": 876723,
+      "path": "generated/fg1179/menu/real.json",
+      "sha256": "4c5f507c75c89bc01720f3566a2f58b9792d12f55b4dab64f9d66665697db6a2"
+    }
+  },
+  "crib_lengths": {
+    "12": [
+      12,
+      12,
+      12,
+      5,
+      9,
+      5,
+      12,
+      12,
+      12
+    ],
+    "8": [
+      8,
+      8,
+      8,
+      5,
+      8,
+      5,
+      8,
+      8,
+      8
+    ]
+  },
+  "decoy": 1024,
+  "decoy_seed": 1179500000,
+  "dedup": "Remove any equal1172 projection at either gated length; new bank unique at bothC12andC8. Legacy uniqueC12, dedup1172atboth.",
+  "legacy": 1240,
+  "legacy_counts": {
+    "duplicate": 4600
+  },
+  "legacy_sources": [
+    {
+      "raw": 3840,
+      "regenerated_from": {
+        "bytes": 10491,
+        "path": "scripts/cf1132_menu.py",
+        "sha256": "691de03c0bd2d0ad1bdda13b50268ed35ec19c18569ac8fbfed9c76c9617fa95"
+      },
+      "source": "1132"
+    },
+    {
+      "menu": {
+        "bytes": 922302,
+        "path": "results/marathon68_980_20261103/MENUS980/A27_real_ac9eb856c10d3ccdfe0ff1df3708af592515133998b46e4693de3e2301d2d9eb.jsonl",
+        "sha256": "ac9eb856c10d3ccdfe0ff1df3708af592515133998b46e4693de3e2301d2d9eb"
+      },
+      "note": "982 frozen continuation uses the same980menus; source identity is retained, not counted twice",
+      "raw": 2000,
+      "source": "980/982"
+    }
+  ],
+  "new": 1024,
+  "persona_counts": {
+    "EPISTLE": 205,
+    "LEDGER": 205,
+    "LITANY": 205,
+    "LORE": 205,
+    "RECIPE": 204
+  },
+  "ranking": "Persona declaration order, then decreasing add-half smoothed held-out TRAIN84 bigram log likelihood over first12 all9 prefixes; lexical signature breaks ties. First205/205/205/205/204 after dedup at bothC12andC8.",
+  "rejected": {
+    "within_bank_duplicate": 80640
+  },
+  "scoring": {
+    "bytes": 407719,
+    "path": "generated/tf1172/books/TRAIN84.txt",
+    "sha256": "be90ec7c7437871c4440f4a40f56e89665876053089719d049c35dfa8637779f"
+  },
+  "unigram": [
+    0.065,
+    0.012,
+    0.022,
+    0.034,
+    0.102,
+    0.018,
+    0.016,
+    0.049,
+    0.056,
+    0.001,
+    0.006,
+    0.033,
+    0.02,
+    0.057,
+    0.061,
+    0.015,
+    0.001,
+    0.049,
+    0.053,
+    0.075,
+    0.023,
+    0.008,
+    0.017,
+    0.001,
+    0.014,
+    0.001,
+    0.181
+  ]
+}

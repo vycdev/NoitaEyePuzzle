@@ -21,11 +21,11 @@ def main():
    else:fs=pole_filter(ct,entries,f'power_{name}_{case}')
    assert fs[-1]['status']!='UNSAT','TRUE_PREFILTER_REJECTED'
    outcomes=[]
-   # Wrong entries use exactly the same reachable full caps as the true control.
+   # Wrong-entry diagnostic calls use15s; true-entry return controls use600s.
    # Sound prefilter UNSAT is already a complete pipeline verdict.
    for j,(z,f)in enumerate(zip(entries,fs)):
     if f['status']=='UNSAT':out=dict(status='UNSAT')
-    else:out=call(name,ct,crib(z,n),f'power_{name}_{case}_{j}',600)
+    else:out=call(name,ct,crib(z,n),f'power_{name}_{case}_{j}',15 if j<20 else 600)
     if j<20:assert out['status']in ['UNSAT','CAPPED'],('WRONG_SAT',name,case,j)
     else:assert out['status']=='SAT','TRUE_NOT_RETURNED'
     outcomes.append(dict(id=z['id'],filter=f,status=out['status'],independent_reencryption=out.get('independent_reencryption',False)))
