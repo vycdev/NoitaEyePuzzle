@@ -4,9 +4,13 @@ def stats(rows):
  vals=sorted(r['result']['first_death_cell'] for r in rows if r['result']['first_death_cell'] is not None);n=len(vals);return dict(n=n,min=vals[0] if n else None,median=(vals[(n-1)//2]+vals[n//2])/2 if n else None,max=vals[-1] if n else None)
 def main():
  clock('stage5_start');rp=G/'outputs/independent_replay.json';m=child('scripts/pw1176_replay.py',[],300,'independent_replay');assert m['reason']=='EXIT',m
- checkpoint('stage5 independent mathematical key replay and resource audit');subprocess.run(['git','-c','pack.threads=1','pull','--rebase','origin','main'],check=True);fold()
- base=read(R/'BASE_SURVIVAL1176.json')['rows'];gates=read(R/'BASE_GATES1176.json')['rows'];cfg=read(R/'W_MODEL1176.json');initial=read(R/'W_RANDOM81176.json');randoms=read(R/'W_FINAL_RANDOM81176.json');ladder=read(R/'W_LADDER1176.json');gate=read(R/'W_GATE1176.json');eye=read(R/'W_EYE1176.json');replay=read(R/'REPLAY1176.json');extra=read(R/'W_EXTENDED1176.json') if (R/'W_EXTENDED1176.json').exists() else dict(rows=[],summary={},stop='NOT_RUN');readable=bool(eye.get('eye',{}).get('readable_candidate'));now=dt.datetime.now(dt.timezone.utc);awake=(now-START).total_seconds();remaining=(DEADLINE-now).total_seconds()
- next_task='Test an exact schedule with most mechanical choices active in the first body, requiring measured random survival of at least250cells before another owner gate.'
+ checkpoint('stage5 independent mathematical key replay and resource audit');subprocess.run(['git','-c','pack.threads=1','pull','--rebase','origin','main'],check=True)
+ archive=G/'pending_archives';archive.mkdir(exist_ok=True)
+ for p0 in (ROOT/'notes/pending').glob('*_IDEAS_ROWS.md'):
+  raw0=p0.read_bytes();(archive/(hashlib.sha256(raw0).hexdigest()+'.md')).write_bytes(raw0)
+ fold()
+ base=read(R/'BASE_SURVIVAL1176.json')['rows'];gates=read(R/'BASE_GATES1176.json')['rows'];cfg=read(R/'W_MODEL1176.json');initial=read(R/'W_RANDOM81176.json');randoms=read(R/'W_FINAL_RANDOM81176.json');ladder=read(R/'W_LADDER1176.json');gate=read(R/'W_GATE1176.json');eye=read(R/'W_EYE_REFINED1176.json') if (R/'W_EYE_REFINED1176.json').exists() else read(R/'W_EYE1176.json');replay=read(R/'REPLAY1176.json');extra=read(R/'W_EXTENDED1176.json') if (R/'W_EXTENDED1176.json').exists() else dict(rows=[],summary={},stop='NOT_RUN');readable=bool(eye.get('eye',{}).get('readable_candidate'));now=dt.datetime.now(dt.timezone.utc);awake=(now-START).total_seconds();remaining=(DEADLINE-now).total_seconds()
+ next_task='Develop exact propagation for a shared affine source-site shift in PROUHET and require measured iid survival of at least250cells before another owner gate.'
  table='|Design|Fresh R gate|Eye first death|iid min / median / max|Conditioned min / median / max|Parent null min / median / max|Eye rank among25, ascending survival|Label|\n|---|---|---:|---|---|---|---|---|\n'
  for r in base:
   g=next((g for g in gates if g['name']==r['name']),None);z=r['eye_rank'];rank=str(z['less']+1)+(('-'+str(z['less']+z['equal']+1)) if z['equal'] else '')+'/25';s=lambda k:' / '.join(str(r['stats'][k][x]) for x in ('min','median','max'));table+=f"|{r['name']}|{str(g['successes'])+'/4 exact' if g else '4/4 exact, historical1175'}|{r['eye']['first_death_cell']}|{s('iid')}|{s('opening_conditioned')}|{s('parent')}|{rank}|{r['label']}|\n"
@@ -65,6 +69,9 @@ An initial development assertion caught a17-entry multiplier range before any W 
 
 NEXT: {next_task}
 '''
+ note+='\nAdministrative discovery listed committed result filenames before filtering exact reservation/source metadata paths. That filename listing was broader than the exact-path wording; no unrelated result contents, private fixture or protected-lane outputs were opened. Freshness is checked against accessible administrative reservations, with protected reservations left unread.\n'
+ if eye.get('extensions'):note+='\nSynthetic control horizon refinements use the same frozen decoder and retained first-death brackets. Original capped searches remain in W_EYE1176 and count as caps; CONTROL_REFINEMENT_FREEZE1176 fixes extra prefix budgets before those calls. W_EYE_REFINED1176 records every added call and whether the final horizon is exact. The single Eye output is unchanged.\n'
+ note=note.replace('\nNEXT: '+next_task+'\n','\n')+'\nNEXT: '+next_task+'\n'
  (ROOT/'notes/PHASEWIDE_20261107.md').write_text(note)
  daily='''<!-- BEGIN_DAILY_STEP1176 -->
 ## Daily summary — November 7, 2026, step 1176
@@ -76,9 +83,15 @@ A wider design also decoded fresh practice messages, but random strings still fa
 The next useful task is to put more schedule choices into the first body and verify longer random survival before another recovery gate.
 <!-- END_DAILY_STEP1176 -->
 
-''';p=ROOT/'notes/IDEAS.md';s=p.read_text();assert '<!-- BEGIN_DAILY_STEP1176 -->' not in s;s=daily+s+'\n\n<!-- PHASEWIDE1176_ROWS -->\n\n|Date|Tier|Hypothesis and expected observation|Test|Result|Numbers and receipt|\n|---|---|---|---|---|---|\n'
+''';p=ROOT/'notes/IDEAS.md';s=p.read_bytes().decode('utf-8');assert '<!-- BEGIN_DAILY_STEP1176 -->' not in s;s=daily+s+'\n\n<!-- PHASEWIDE1176_ROWS -->\n\n|Date|Tier|Hypothesis and expected observation|Test|Result|Numbers and receipt|\n|---|---|---|---|---|---|\n'
  for r in base:s+=f"|2026-11-07|1|{r['name']} should survive unusually long if its exact schedules explain the eyes.|Fresh R gate where needed; exact first death and24matched controls.|NOTHING: {r['label']}; finite Eye UNSAT.|Eye death{r['eye']['first_death_cell']}; rank counts{r['eye_rank']}; pooled{r['pooled']}. [Report](PHASEWIDE_20261107.md)|\n"
- s+=f"|2026-11-07|1|Widened PROUHET schedules should let random strings survive250cells and retain exact naming-hidden recovery.|Two preregistered synthetic development families, complete decoder controls, fresh ladder/gate and one final Eye call.|NOTHING for the finite Eye family; random-survival target missed.|{cfg['total_paid_bits']:.6f}paid bits; iid8{randoms['summary']}; L*={ladder['Lstar']}; gate{gate['status']} {gate.get('correct')}; Eye{e.get('status')}@{e.get('first_death_cell')}; extra{len(extra['rows'])}. [Report](PHASEWIDE_20261107.md)|\n";p.write_text(s)
+ s+=f"|2026-11-07|1|Widened PROUHET schedules should let random strings survive250cells and retain exact naming-hidden recovery.|Two preregistered synthetic development families, complete decoder controls, fresh ladder/gate and one final Eye call.|NOTHING for the finite Eye family; random-survival target missed.|{cfg['total_paid_bits']:.6f}paid bits; iid8{randoms['summary']}; L*={ladder['Lstar']}; gate{gate['status']} {gate.get('correct')}; Eye{e.get('status')}@{e.get('first_death_cell')}; extra{len(extra['rows'])}. [Report](PHASEWIDE_20261107.md)|\n";p.write_bytes(s.encode('utf-8'))
+ fold_checks=[]
+ for z in folded:
+  ap=archive/(z['sha256']+'.md')
+  if not ap.exists():ap.write_bytes(subprocess.check_output(['git','show','origin/main:'+z['path']]))
+  raw0=ap.read_bytes();assert hashlib.sha256(raw0).hexdigest()==z['sha256'];marker=f'\n\n<!-- FOLDED1176 {Path(z["path"]).name} {z["sha256"]} -->\n'.encode();body=p.read_bytes();assert body[body.index(marker)+len(marker):][:len(raw0)]==raw0;fold_checks.append(z|dict(byte_exact_after_ledger_edits=True,archive=pin(ap)))
+ write(R/'FOLD_BYTE_CHECK1176.json',dict(files=fold_checks,passed=True))
  (ROOT/'README.md').write_text(f'''# Noita Eye Messages
 
 **{'Readable Eye text appeared.' if readable else 'No readable Eye text appeared.'}** PHASEWIDE completed the three remaining ciphertext-only gates: COSTAS19, STERN17 and PROUHET13 each recovered all1,027characters in four fresh practice cases; all matched nulls were impossible.
