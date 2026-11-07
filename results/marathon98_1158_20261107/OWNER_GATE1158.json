@@ -1,0 +1,518 @@
+{
+  "passed": [
+    "AFFINE17",
+    "PROJECTIVE13"
+  ],
+  "rows": [
+    {
+      "crib_letters": 0,
+      "id": "AFFINE17",
+      "marginal": false,
+      "nulls": [
+        {
+          "case": 0,
+          "complete_witness": false,
+          "status": "UNSAT"
+        },
+        {
+          "case": 1,
+          "complete_witness": false,
+          "status": "UNSAT"
+        },
+        {
+          "case": 2,
+          "complete_witness": false,
+          "status": "UNSAT"
+        },
+        {
+          "case": 3,
+          "complete_witness": false,
+          "status": "UNSAT"
+        }
+      ],
+      "plants": [
+        {
+          "A27_v3": {
+            "accepted_v3": false,
+            "ascending_pair_fraction": 0.515527950310559,
+            "llr": -1.3809588673934496,
+            "oov_chars": 651,
+            "pair_count": 161,
+            "repeat_trigram_fraction": 0.0,
+            "score": -3608.518239075351,
+            "unigram_cost": 1976.8701956228915
+          },
+          "case": 0,
+          "correct": 1027,
+          "exact_reencryption": true,
+          "key_count": 1,
+          "percentage": 1.0,
+          "plaintext_unique": true,
+          "residual_equivalence_certified": true,
+          "status": "SAT",
+          "success": true,
+          "total": 1027
+        },
+        {
+          "A27_v3": {
+            "accepted_v3": false,
+            "ascending_pair_fraction": 0.5568862275449101,
+            "llr": -1.23923577776397,
+            "oov_chars": 678,
+            "pair_count": 167,
+            "repeat_trigram_fraction": 0.0,
+            "score": -3463.311185910485,
+            "unigram_cost": 2088.625837434983
+          },
+          "case": 1,
+          "correct": 1027,
+          "exact_reencryption": true,
+          "key_count": 1,
+          "percentage": 1.0,
+          "plaintext_unique": true,
+          "residual_equivalence_certified": true,
+          "status": "SAT",
+          "success": true,
+          "total": 1027
+        },
+        {
+          "A27_v3": {
+            "accepted_v3": false,
+            "ascending_pair_fraction": 0.5259259259259259,
+            "llr": -1.626166969775921,
+            "oov_chars": 612,
+            "pair_count": 135,
+            "repeat_trigram_fraction": 0.0,
+            "score": -3678.1066659282224,
+            "unigram_cost": 1652.744203580432
+          },
+          "case": 2,
+          "correct": 1027,
+          "exact_reencryption": true,
+          "key_count": 1,
+          "percentage": 1.0,
+          "plaintext_unique": true,
+          "residual_equivalence_certified": true,
+          "status": "SAT",
+          "success": true,
+          "total": 1027
+        },
+        {
+          "A27_v3": {
+            "accepted_v3": false,
+            "ascending_pair_fraction": 0.5086206896551724,
+            "llr": -0.49325912004838873,
+            "oov_chars": 780,
+            "pair_count": 116,
+            "repeat_trigram_fraction": 0.0,
+            "score": -3799.434211486054,
+            "unigram_cost": 1613.758237845632
+          },
+          "case": 3,
+          "correct": 1027,
+          "exact_reencryption": true,
+          "key_count": 1,
+          "percentage": 1.0,
+          "plaintext_unique": true,
+          "residual_equivalence_certified": true,
+          "status": "SAT",
+          "success": true,
+          "total": 1027
+        }
+      ],
+      "required": 3,
+      "source_outcomes": [
+        {
+          "source": {
+            "artifact": {
+              "bytes": 49697,
+              "path": "generated/m98_1158/answers/AFFINE17_gate0.json",
+              "sha256": "d0b10613bc0dbf6071fe6850d0977f879b5cc8fe33e9d78c531076cba376a1dd"
+            },
+            "grammar": "G_NAT",
+            "metrics": {
+              "closures": 198,
+              "copies_found": 18,
+              "defined_comparisons": 935,
+              "detected": 34,
+              "doubles": 0,
+              "forks": 36,
+              "labels": 83,
+              "lengths": true,
+              "mask49": true,
+              "max_count": 26,
+              "merged": 18,
+              "non_identity": 34,
+              "noncommuting": 802,
+              "pearson": 161.91236611489762,
+              "raw_closures": 6623
+            },
+            "nodes": 191,
+            "scope": "Exact full grammar/key/source witness; held uniform key not redrawn.",
+            "seconds": 0.7326730830245651,
+            "trials": 1,
+            "verdict": "WITNESS"
+          },
+          "status": "READY"
+        },
+        {
+          "source": {
+            "artifact": {
+              "bytes": 49709,
+              "path": "generated/m98_1158/answers/AFFINE17_gate1.json",
+              "sha256": "b7ffb514ee4d2dff4e468ebabd3955ef292fbc251103c7748751ed0e125da01c"
+            },
+            "grammar": "G_NAT",
+            "metrics": {
+              "closures": 198,
+              "copies_found": 18,
+              "defined_comparisons": 528,
+              "detected": 21,
+              "doubles": 0,
+              "forks": 36,
+              "labels": 83,
+              "lengths": true,
+              "mask49": true,
+              "max_count": 34,
+              "merged": 18,
+              "non_identity": 21,
+              "noncommuting": 502,
+              "pearson": 150.43622200584218,
+              "raw_closures": 268
+            },
+            "nodes": 189,
+            "scope": "Exact full grammar/key/source witness; held uniform key not redrawn.",
+            "seconds": 0.5681142500252463,
+            "trials": 1,
+            "verdict": "WITNESS"
+          },
+          "status": "READY"
+        },
+        {
+          "source": {
+            "artifact": {
+              "bytes": 49703,
+              "path": "generated/m98_1158/answers/AFFINE17_gate2.json",
+              "sha256": "df3f29d5fcdf61b6f3071a16eebd5f7dfb12d82abe3372ef10d87ccb0fbf2cb4"
+            },
+            "grammar": "G_NAT",
+            "metrics": {
+              "closures": 198,
+              "copies_found": 18,
+              "defined_comparisons": 686,
+              "detected": 28,
+              "doubles": 0,
+              "forks": 36,
+              "labels": 83,
+              "lengths": true,
+              "mask49": true,
+              "max_count": 27,
+              "merged": 18,
+              "non_identity": 28,
+              "noncommuting": 597,
+              "pearson": 142.67770204479052,
+              "raw_closures": 2415
+            },
+            "nodes": 185,
+            "scope": "Exact full grammar/key/source witness; held uniform key not redrawn.",
+            "seconds": 0.6256193749723025,
+            "trials": 1,
+            "verdict": "WITNESS"
+          },
+          "status": "READY"
+        },
+        {
+          "source": {
+            "artifact": {
+              "bytes": 49723,
+              "path": "generated/m98_1158/answers/AFFINE17_gate3.json",
+              "sha256": "4f38b68c8796defc251b6a54d6d921a019963d811a4f3a97edbf55bf6374f835"
+            },
+            "grammar": "G_NAT",
+            "metrics": {
+              "closures": 198,
+              "copies_found": 18,
+              "defined_comparisons": 655,
+              "detected": 25,
+              "doubles": 0,
+              "forks": 36,
+              "labels": 83,
+              "lengths": true,
+              "mask49": true,
+              "max_count": 28,
+              "merged": 18,
+              "non_identity": 25,
+              "noncommuting": 585,
+              "pearson": 151.56767283349564,
+              "raw_closures": 1191
+            },
+            "nodes": 189,
+            "scope": "Exact full grammar/key/source witness; held uniform key not redrawn.",
+            "seconds": 0.6032965839840472,
+            "trials": 1,
+            "verdict": "WITNESS"
+          },
+          "status": "READY"
+        }
+      ],
+      "stage": "gate",
+      "status": "GATE_PASS",
+      "successes": 4
+    },
+    {
+      "crib_letters": 0,
+      "id": "PROJECTIVE13",
+      "marginal": false,
+      "nulls": [
+        {
+          "case": 0,
+          "complete_witness": false,
+          "status": "UNSAT"
+        },
+        {
+          "case": 1,
+          "complete_witness": false,
+          "status": "UNSAT"
+        },
+        {
+          "case": 2,
+          "complete_witness": false,
+          "status": "UNSAT"
+        },
+        {
+          "case": 3,
+          "complete_witness": false,
+          "status": "UNSAT"
+        }
+      ],
+      "plants": [
+        {
+          "A27_v3": {
+            "accepted_v3": false,
+            "ascending_pair_fraction": 0.4846153846153846,
+            "llr": -0.8300812068362152,
+            "oov_chars": 700,
+            "pair_count": 130,
+            "repeat_trigram_fraction": 0.0,
+            "score": -3686.102212069513,
+            "unigram_cost": 1752.600958135631
+          },
+          "case": 0,
+          "correct": 1027,
+          "exact_reencryption": true,
+          "key_count": 1,
+          "percentage": 1.0,
+          "plaintext_unique": true,
+          "residual_equivalence_certified": true,
+          "status": "SAT",
+          "success": true,
+          "total": 1027
+        },
+        {
+          "A27_v3": {
+            "accepted_v3": false,
+            "ascending_pair_fraction": 0.47101449275362317,
+            "llr": -1.1223975312356103,
+            "oov_chars": 707,
+            "pair_count": 138,
+            "repeat_trigram_fraction": 0.0,
+            "score": -3551.7334445910947,
+            "unigram_cost": 1742.0733664780696
+          },
+          "case": 1,
+          "correct": 1027,
+          "exact_reencryption": true,
+          "key_count": 1,
+          "percentage": 1.0,
+          "plaintext_unique": true,
+          "residual_equivalence_certified": true,
+          "status": "SAT",
+          "success": true,
+          "total": 1027
+        },
+        {
+          "A27_v3": {
+            "accepted_v3": false,
+            "ascending_pair_fraction": 0.4520547945205479,
+            "llr": -1.2458767746092894,
+            "oov_chars": 685,
+            "pair_count": 146,
+            "repeat_trigram_fraction": 0.0,
+            "score": -3698.0285830592065,
+            "unigram_cost": 1823.959547198759
+          },
+          "case": 2,
+          "correct": 1027,
+          "exact_reencryption": true,
+          "key_count": 1,
+          "percentage": 1.0,
+          "plaintext_unique": true,
+          "residual_equivalence_certified": true,
+          "status": "SAT",
+          "success": true,
+          "total": 1027
+        },
+        {
+          "A27_v3": {
+            "accepted_v3": false,
+            "ascending_pair_fraction": 0.4752475247524752,
+            "llr": -0.5520706925112971,
+            "oov_chars": 791,
+            "pair_count": 101,
+            "repeat_trigram_fraction": 0.0,
+            "score": -3797.305486099859,
+            "unigram_cost": 1426.2326243901493
+          },
+          "case": 3,
+          "correct": 1027,
+          "exact_reencryption": true,
+          "key_count": 1,
+          "percentage": 1.0,
+          "plaintext_unique": true,
+          "residual_equivalence_certified": true,
+          "status": "SAT",
+          "success": true,
+          "total": 1027
+        }
+      ],
+      "required": 3,
+      "source_outcomes": [
+        {
+          "source": {
+            "artifact": {
+              "bytes": 49482,
+              "path": "generated/m98_1158/answers/PROJECTIVE13_gate0.json",
+              "sha256": "addbdafa59611426f521f25a689cc0d678425e212fc9c2e490a2dc55388631ad"
+            },
+            "grammar": "G_NAT",
+            "metrics": {
+              "closures": 198,
+              "copies_found": 18,
+              "defined_comparisons": 870,
+              "detected": 32,
+              "doubles": 0,
+              "forks": 36,
+              "labels": 83,
+              "lengths": true,
+              "mask49": true,
+              "max_count": 30,
+              "merged": 18,
+              "non_identity": 32,
+              "noncommuting": 751,
+              "pearson": 160.94255111976622,
+              "raw_closures": 1725
+            },
+            "nodes": 378,
+            "scope": "Exact full grammar/key/source witness; held uniform key not redrawn.",
+            "seconds": 0.8398342090076767,
+            "trials": 2,
+            "verdict": "WITNESS"
+          },
+          "status": "READY"
+        },
+        {
+          "source": {
+            "artifact": {
+              "bytes": 49562,
+              "path": "generated/m98_1158/answers/PROJECTIVE13_gate1.json",
+              "sha256": "a1b9041d9deeb6bdf3086189fdc2555b90c18d2ad84fefdb89fdbf755e8bf1d2"
+            },
+            "grammar": "G_NAT",
+            "metrics": {
+              "closures": 198,
+              "copies_found": 18,
+              "defined_comparisons": 440,
+              "detected": 24,
+              "doubles": 0,
+              "forks": 36,
+              "labels": 83,
+              "lengths": true,
+              "mask49": true,
+              "max_count": 27,
+              "merged": 18,
+              "non_identity": 24,
+              "noncommuting": 392,
+              "pearson": 176.94449853943524,
+              "raw_closures": 469
+            },
+            "nodes": 3172,
+            "scope": "Exact full grammar/key/source witness; held uniform key not redrawn.",
+            "seconds": 3.433456374972593,
+            "trials": 17,
+            "verdict": "WITNESS"
+          },
+          "status": "READY"
+        },
+        {
+          "source": {
+            "artifact": {
+              "bytes": 49593,
+              "path": "generated/m98_1158/answers/PROJECTIVE13_gate2.json",
+              "sha256": "5ae0e954b7e5492ae7f817923d15cc310848f8688f3446f2a6099ade312e0381"
+            },
+            "grammar": "G_NAT",
+            "metrics": {
+              "closures": 198,
+              "copies_found": 18,
+              "defined_comparisons": 864,
+              "detected": 32,
+              "doubles": 0,
+              "forks": 36,
+              "labels": 83,
+              "lengths": true,
+              "mask49": true,
+              "max_count": 29,
+              "merged": 18,
+              "non_identity": 32,
+              "noncommuting": 752,
+              "pearson": 178.23758519961052,
+              "raw_closures": 5775
+            },
+            "nodes": 185,
+            "scope": "Exact full grammar/key/source witness; held uniform key not redrawn.",
+            "seconds": 0.7133509999839589,
+            "trials": 1,
+            "verdict": "WITNESS"
+          },
+          "status": "READY"
+        },
+        {
+          "source": {
+            "artifact": {
+              "bytes": 49484,
+              "path": "generated/m98_1158/answers/PROJECTIVE13_gate3.json",
+              "sha256": "a87038aed38214d6eab1ae2c17ac6860645f4cc1807feb71a656a9c5b15eee38"
+            },
+            "grammar": "G_NAT",
+            "metrics": {
+              "closures": 198,
+              "copies_found": 18,
+              "defined_comparisons": 317,
+              "detected": 23,
+              "doubles": 0,
+              "forks": 36,
+              "labels": 83,
+              "lengths": true,
+              "mask49": true,
+              "max_count": 26,
+              "merged": 18,
+              "non_identity": 23,
+              "noncommuting": 294,
+              "pearson": 165.4683544303798,
+              "raw_closures": 770
+            },
+            "nodes": 1682,
+            "scope": "Exact full grammar/key/source witness; held uniform key not redrawn.",
+            "seconds": 1.9525592089630663,
+            "trials": 9,
+            "verdict": "WITNESS"
+          },
+          "status": "READY"
+        }
+      ],
+      "stage": "gate",
+      "status": "GATE_PASS",
+      "successes": 4
+    }
+  ]
+}
