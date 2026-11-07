@@ -1,0 +1,31 @@
+{
+  "faults": {
+    "faults": [
+      {
+        "name": "same_glyph_distinct_letters_same_phase",
+        "proof": "Bijective phase map cannot emit one glyph for two different source letters at the same phase.",
+        "status": "UNSAT"
+      },
+      {
+        "name": "distinct_glyphs_same_letter_same_phase",
+        "proof": "Shared bijective naming cannot give two glyphs to one source site.",
+        "status": "UNSAT"
+      }
+    ],
+    "mutant": {
+      "caught": true,
+      "fault2_status": "SAT",
+      "name": "omit_all_different"
+    }
+  },
+  "full": {
+    "correct": 1027,
+    "exact_reencryption": true,
+    "horizon": 1027,
+    "independent_forward_agreement": true,
+    "literal_mutant_caught": true,
+    "seed": 1175002000
+  },
+  "name": "BEATTY17",
+  "status": "PASS"
+}
