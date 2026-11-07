@@ -31,6 +31,10 @@ def keys():
   rows.append(dict(seal=pin(sp),status=o['status'],enum_keys=len(o.get('keysets',[])),prefix_key=bool(o.get('prefix_witness'))))
  monitors=[json.loads(v) for v in (R/'CHILDREN1184.jsonl').read_text().splitlines()];assert all(v['reaped'] for v in monitors);peak=max(v['peak_rss_bytes'] for v in monitors if not v['tag'].startswith('preflight'))
  for p in read(R/'PINS1184.json')['files']+read(R/'PINS1184.json')['historical_checks']:assert pin(p['path'])==p
+ assert pin(read(R/'CONTROLS1184.json')['binary']['path'])==read(R/'CONTROLS1184.json')['binary']
+ if (R/'GUARD_BUILD1184.json').exists():
+  b=read(R/'GUARD_BUILD1184.json')
+  for k in ('base_source','base_binary','generated_source','builder'):assert pin(b[k]['path'])==b[k]
  for name in ('DECODER_FREEZE1184','GATE_FREEZE1184','FREEZE1184'):
   f=R/(name+'.json')
   if not f.exists():continue
@@ -52,12 +56,16 @@ def sources():
   x=read(p);ee=[p for v in x['hosts'].values() for p in v['rows']] if 'hosts' in x else x['rows'];entries.extend(ee)
  result=[]
  for p in entries:
-  old=ROOT/p['packet']['answer']['path'];a=read(old);tag=old.stem;new=src.plant(p['host'],a['seed'],a['book'],tag);rebuilt=target/'answers'/old.name;assert rebuilt.read_bytes()==old.read_bytes();result.append(dict(original=pin(old),rebuilt=pin(rebuilt),byte_identical=True))
+  old=ROOT/p['packet']['answer']['path'];assert pin(old)==p['packet']['answer'];a=read(old);tag=old.stem;new=src.plant(p['host'],a['seed'],a['book'],tag);rebuilt=target/'answers'/old.name;assert rebuilt.read_bytes()==old.read_bytes();result.append(dict(original=pin(old),rebuilt=pin(rebuilt),byte_identical=True))
  nulls=[]
  for ip in sorted((G/'inputs').glob('nullbuild_*.json')):
   x=read(ip);nu=parent_null(x['parent'],x['seed']);nu['seed_replayed']=True;old=G/'outputs'/ip.name;assert nu==read(old);np=target/'outputs'/old.name;write(np,nu);assert np.read_bytes()==old.read_bytes();nulls.append(dict(original=pin(old),rebuilt=pin(np),byte_identical=True))
  for p in entries:
   if not p.get('null_seed'):continue
-  a=read(ROOT/p['packet']['answer']['path']);nu=parent_null(a['ciphertext'],p['null_seed']);old=ROOT/p['null']['path'];assert nu==read(old);np=target/'outputs'/old.name;write(np,nu);assert np.read_bytes()==old.read_bytes();nulls.append(dict(original=pin(old),rebuilt=pin(np),byte_identical=True))
+  a=read(ROOT/p['packet']['answer']['path']);nu=parent_null(a['ciphertext'],p['null_seed']);old=ROOT/p['null']['path'];assert pin(old)==p['null'];assert nu==read(old);np=target/'outputs'/old.name;write(np,nu);assert np.read_bytes()==old.read_bytes();nulls.append(dict(original=pin(old),rebuilt=pin(np),byte_identical=True))
+ for p in packets:assert pin(p['null']['path'])==p['null']
+ ep=R/'EYE_CONTROL_INPUT_SEAL1184.json'
+ if ep.exists():
+  for p in read(ep)['controls']:assert pin(p['packet']['path'])==p['packet']
  write(R/'REGENERATION1184.json',dict(status='PASS',plants=result,nulls=nulls,source_replays=len(result),null_replays=len(nulls),no_solver_calls=True,scope='Frozen normalized publicbooks and seeds regenerate full synthetic answers byte-exactly. Recorded monitor/timing measurements are historical, not byte-reproducible.'))
 if __name__=='__main__':sources() if sys.argv[1]=='sources' else keys()

@@ -1,4 +1,14 @@
 {
+  "incomplete_rows": 5,
+  "old_LP_120s": {
+    "NH24_nodes": 691744768,
+    "R_nodes": 762245120,
+    "scope": "Historical1180 caps were120s, not matched600s; no normalized speed or power claim.",
+    "status": "CAPPED"
+  },
+  "powered_hosts": [
+    "LP"
+  ],
   "rows": [
     {
       "case": 0,
@@ -607,6 +617,271 @@
         "trace": []
       },
       "rung": "NH24"
+    },
+    {
+      "case": 0,
+      "host": "LP",
+      "result": {
+        "deepest_body_positions": [
+          77,
+          50,
+          30,
+          16,
+          14,
+          16,
+          22,
+          20,
+          21
+        ],
+        "first_death_bracket": [
+          1,
+          1028
+        ],
+        "first_death_cell": null,
+        "grade": {
+          "correct": null,
+          "status": "CAPPED",
+          "success": false
+        },
+        "hall_calls": 5686867,
+        "invalid_leaf_namings": 0,
+        "lookahead_nodes": 3268642,
+        "max_depth": 266,
+        "max_h_fixed": 27,
+        "memo_hits": 0,
+        "monitor": {
+          "cap_seconds": 600.0,
+          "command": [
+            "/Users/vycdev/eyeloop/venv/bin/python",
+            "/Users/vycdev/code/NoitaEyePuzzle/scripts/bk1184_driver.py",
+            "/Users/vycdev/code/NoitaEyePuzzle/generated/bk1184/inputs/dev_LP_0_R.json",
+            "/Users/vycdev/code/NoitaEyePuzzle/generated/bk1184/outputs/dev_LP_0_R.json"
+          ],
+          "last_errno": 0,
+          "log": {
+            "bytes": 642,
+            "path": "generated/bk1184/logs/dev_LP_0_R_0.log",
+            "sha256": "a7bb3052d94d0d59eef1db91d19934d77576fd0ecd0e95d394b5949159131f82"
+          },
+          "max_consecutive_faults": 0,
+          "memory_cap_bytes": 6442450944,
+          "peak_rss_bytes": 103514112,
+          "queue_wait_seconds": 0.0,
+          "reaped": true,
+          "reason": "EXIT",
+          "returncode": 0,
+          "seconds": 599.3559813339962,
+          "self_report": null,
+          "successful_libproc_samples": 1581,
+          "supervisor_returncode": 0,
+          "tag": "dev_LP_0_R",
+          "wait4_rss_bytes": 103514112,
+          "wait4_ru_maxrss": 103514112
+        },
+        "nodes": 2404352,
+        "output": {
+          "bytes": 318,
+          "path": "generated/bk1184/outputs/dev_LP_0_R.json",
+          "sha256": "b107c542b794fb7638022888f6d44bf97af6a5e06a6ee726e916f201d1b50f64"
+        },
+        "seconds": 599.005151584,
+        "solved_horizon": 0,
+        "status": "CAPPED",
+        "trace": []
+      },
+      "rung": "R"
+    },
+    {
+      "case": 1,
+      "host": "LP",
+      "result": {
+        "deepest_body_positions": [
+          66,
+          34,
+          37,
+          31,
+          16,
+          5,
+          20,
+          26,
+          28
+        ],
+        "first_death_bracket": [
+          1,
+          1028
+        ],
+        "first_death_cell": null,
+        "grade": {
+          "correct": null,
+          "status": "CAPPED",
+          "success": false
+        },
+        "hall_calls": 4189166,
+        "invalid_leaf_namings": 0,
+        "lookahead_nodes": 2402304,
+        "max_depth": 263,
+        "max_h_fixed": 27,
+        "memo_hits": 0,
+        "monitor": {
+          "cap_seconds": 600.0,
+          "command": [
+            "/Users/vycdev/eyeloop/venv/bin/python",
+            "/Users/vycdev/code/NoitaEyePuzzle/scripts/bk1184_driver.py",
+            "/Users/vycdev/code/NoitaEyePuzzle/generated/bk1184/inputs/dev_LP_1_R.json",
+            "/Users/vycdev/code/NoitaEyePuzzle/generated/bk1184/outputs/dev_LP_1_R.json"
+          ],
+          "last_errno": 0,
+          "log": {
+            "bytes": 636,
+            "path": "generated/bk1184/logs/dev_LP_1_R_0.log",
+            "sha256": "aedb34f09c6350c0dda37e8dc8261fcaada2617909c340fb283e0944a607ca8e"
+          },
+          "max_consecutive_faults": 0,
+          "memory_cap_bytes": 6442450944,
+          "peak_rss_bytes": 3899392,
+          "queue_wait_seconds": 0.0,
+          "reaped": true,
+          "reason": "EXIT",
+          "returncode": 0,
+          "seconds": 599.7109550000168,
+          "self_report": null,
+          "successful_libproc_samples": 1581,
+          "supervisor_returncode": 0,
+          "tag": "dev_LP_1_R",
+          "wait4_rss_bytes": 3899392,
+          "wait4_ru_maxrss": 3899392
+        },
+        "nodes": 1784700,
+        "output": {
+          "bytes": 317,
+          "path": "generated/bk1184/outputs/dev_LP_1_R.json",
+          "sha256": "a518d5fd58fefdbd61744f5b2014ad2438c56c902ecb94e01bbe39030dffb11b"
+        },
+        "seconds": 599.164972791,
+        "solved_horizon": 0,
+        "status": "CAPPED",
+        "trace": []
+      },
+      "rung": "R"
+    },
+    {
+      "case": 0,
+      "host": "TOPDECK",
+      "result": {
+        "deepest_body_positions": [
+          98,
+          49,
+          26,
+          25,
+          6,
+          5,
+          6,
+          6,
+          6
+        ],
+        "first_death_bracket": [
+          1,
+          1028
+        ],
+        "first_death_cell": null,
+        "grade": {
+          "correct": null,
+          "status": "CAPPED",
+          "success": false
+        },
+        "hall_calls": 5596486,
+        "invalid_leaf_namings": 0,
+        "lookahead_nodes": 3728710,
+        "max_depth": 227,
+        "max_h_fixed": 7,
+        "memo_hits": 0,
+        "monitor": {
+          "cap_seconds": 600.0,
+          "command": [
+            "/Users/vycdev/eyeloop/venv/bin/python",
+            "/Users/vycdev/code/NoitaEyePuzzle/scripts/bk1184_driver.py",
+            "/Users/vycdev/code/NoitaEyePuzzle/generated/bk1184/inputs/dev_TOPDECK_0_R.json",
+            "/Users/vycdev/code/NoitaEyePuzzle/generated/bk1184/outputs/dev_TOPDECK_0_R.json"
+          ],
+          "last_errno": 0,
+          "log": {
+            "bytes": 646,
+            "path": "generated/bk1184/logs/dev_TOPDECK_0_R_0.log",
+            "sha256": "21a93865db4b9816f6b3a962cf537e94b25db8d88f7d603cb10ad8e80e8ff0f0"
+          },
+          "max_consecutive_faults": 0,
+          "memory_cap_bytes": 6442450944,
+          "peak_rss_bytes": 3211264,
+          "queue_wait_seconds": 0.0,
+          "reaped": true,
+          "reason": "EXIT",
+          "returncode": 0,
+          "seconds": 599.6126015419723,
+          "self_report": null,
+          "successful_libproc_samples": 1561,
+          "supervisor_returncode": 0,
+          "tag": "dev_TOPDECK_0_R",
+          "wait4_rss_bytes": 3211264,
+          "wait4_ru_maxrss": 3211264
+        },
+        "nodes": 1867776,
+        "output": {
+          "bytes": 312,
+          "path": "generated/bk1184/outputs/dev_TOPDECK_0_R.json",
+          "sha256": "26df9078f154a1af7379e3c4e34bc6b9e7cea43a14682c550d6eb81f1bb3d4ad"
+        },
+        "seconds": 599.077659542,
+        "solved_horizon": 0,
+        "status": "CAPPED",
+        "trace": []
+      },
+      "rung": "R"
+    },
+    {
+      "case": 1,
+      "host": "TOPDECK",
+      "result": {
+        "reason": "Cannot admit a600s call before the Stage1 70min checkpoint.",
+        "status": "NOT_RUN_TIME_LIMIT"
+      },
+      "rung": "R"
+    },
+    {
+      "case": 0,
+      "host": "LP",
+      "result": {
+        "reason": "Cannot admit a600s call before the Stage1 70min checkpoint.",
+        "status": "NOT_RUN_TIME_LIMIT"
+      },
+      "rung": "H"
+    },
+    {
+      "case": 1,
+      "host": "LP",
+      "result": {
+        "reason": "Cannot admit a600s call before the Stage1 70min checkpoint.",
+        "status": "NOT_RUN_TIME_LIMIT"
+      },
+      "rung": "H"
+    },
+    {
+      "case": 0,
+      "host": "TOPDECK",
+      "result": {
+        "reason": "Cannot admit a600s call before the Stage1 70min checkpoint.",
+        "status": "NOT_RUN_TIME_LIMIT"
+      },
+      "rung": "H"
+    },
+    {
+      "case": 1,
+      "host": "TOPDECK",
+      "result": {
+        "reason": "Cannot admit a600s call before the Stage1 70min checkpoint.",
+        "status": "NOT_RUN_TIME_LIMIT"
+      },
+      "rung": "H"
     }
-  ]
+  ],
+  "verdict": "POWERED"
 }

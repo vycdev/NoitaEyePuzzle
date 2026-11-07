@@ -11,7 +11,7 @@ def main():
  if not powered:
   write(R/'OWNER_GATE1184.json',dict(status='NOT_OPENED_WALL',per_plant_counts=[],reason='No NH24/R exposed plant reaches1007/1027.'));clock('stage3_conditional_skip');checkpoint('stage3 no powered host owner gate unopened');return
  op=G/'outputs/readability_prepare.json';m=child('scripts/bk1184_readability.py',['prepare',op],90,'readability_prepare');assert m['reason']=='EXIT';readability=read(op);write(R/'READABILITY1184.json',readability)
- code=[pin(p) for p in sorted((ROOT/'scripts').glob('bk1184_*'))];write(R/'DECODER_FREEZE1184.json',dict(before_fresh_ladder=True,hosts=powered,code=code,binary=pin(G/'bk1184_solver'),null_detector=pin(G/'independent.dylib'),readability=readability,L=look,caps=dict(crib=600,R=900,equal_plants_nulls=True),rungs=['C24','C12','R'],Lstar_order=['R','C12','C24'],rule='Bothplants>=1007/1027, every residual certified by legal recovered/planted exact reencryption witnesses; bothnulls complete and not readable. No firstplant stop. Caps UNKNOWN. Gate >=3/4 and all4nulls complete unreadable;3/4 called marginal.',no_language_score=True));checkpoint('DECODER_FREEZE1184 before fresh ladder')
+ code=[pin(p) for p in sorted((ROOT/'scripts').glob('bk1184_*'))];write(R/'DECODER_FREEZE1184.json',dict(before_fresh_ladder=True,hosts=powered,code=code,binary=pin(active_binary()),bank_guard=pin(R/'BANK_GUARD_THEORY1184.json'),null_detector=pin(G/'independent.dylib'),readability=readability,L=look,caps=dict(crib=600,R=900,equal_plants_nulls=True),rungs=['C24','C12','R'],Lstar_order=['R','C12','C24'],rule='Bothplants>=1007/1027, every residual certified by legal recovered/planted exact reencryption witnesses; bothnulls complete and not readable. No firstplant stop. Caps UNKNOWN. Gate >=3/4 and all4nulls complete unreadable;3/4 called marginal.',no_language_score=True));checkpoint('DECODER_FREEZE1184 before fresh ladder')
  sources={name:build('ladder',name) for name in powered};write(R/'LADDER_INPUT_SEAL1184.json',dict(hosts=sources,before_solving=True));rows=[];qualified={};stage_deadline=START+dt.timedelta(seconds=9000)
  for rung in ('C24','C12','R'):
   stage_rows=[]
@@ -19,7 +19,8 @@ def main():
    for p in sources[name]['rows']:
     for kind in ('plant','null'):
      cap=900 if rung=='R' else 600
-     if (stage_deadline-dt.datetime.now(dt.timezone.utc)).total_seconds()<cap+180:
+     reserve=750 if rung=='R' and qualified else 180
+     if (stage_deadline-dt.datetime.now(dt.timezone.utc)).total_seconds()<cap+reserve:
       r=dict(status='NOT_RUN_TIME_LIMIT',reason='No complete equal-cap call fits before Stage3deadline with gate closeout reserve.')
      else:r=call(read(ROOT/p['specs'][rung][kind]['path']),cap,f'ladder_{name}_{rung}_{p["case"]}_{kind}')
      v=dict(host=name,case=p['case'],rung=rung,kind=kind,result=r);rows.append(v);stage_rows.append(v);write(R/'LADDER1184.json',dict(rows=rows,qualified=qualified))
@@ -33,7 +34,7 @@ def main():
  if not qualified:
   write(R/'OWNER_GATE1184.json',dict(status='NOT_OPENED_LADDER_FAILED',per_plant_counts=[],qualified=qualified));clock('stage3_complete',gate='UNOPENED');checkpoint('stage3 fresh ladder no qualified recovery rung');return
  selected=max(qualified,key=lambda n:({'R':3,'C12':2,'C24':1}[qualified[n]],n=='LP'));rung=qualified[selected]
- write(R/'GATE_FREEZE1184.json',dict(before_cases_generated=True,host=selected,rung=rung,code=code,binary=pin(G/'bk1184_solver'),decoder=pin(R/'DECODER_FREEZE1184.json'),plant_seeds=list(range(1184400000,1184400004)),null_seeds=list(range(1184450000,1184450004)),books=[v['book'] for v in read(R/'SOURCES1184.json')['books'][4:8]],cap=900 if rung=='R' else 600,pass_rule='>=3/4 at1007/1027; allresiduals certified equivalent; every recoveredkey exactly reencrypts; all4matchednulls complete with no accepted readabletext. A3/4pass is marginal.',success_freeze='Model/framing/solver/source/books/budget/nulls/readability/successrule frozen before freshcases. Seal all8outputs before opening answers.'));checkpoint('GATE_FREEZE1184 before fresh owner gate')
+ write(R/'GATE_FREEZE1184.json',dict(before_cases_generated=True,host=selected,rung=rung,code=code,binary=pin(active_binary()),decoder=pin(R/'DECODER_FREEZE1184.json'),plant_seeds=list(range(1184400000,1184400004)),null_seeds=list(range(1184450000,1184450004)),books=[v['book'] for v in read(R/'SOURCES1184.json')['books'][4:8]],cap=900 if rung=='R' else 600,pass_rule='>=3/4 at1007/1027; allresiduals certified equivalent; every recoveredkey exactly reencrypts; all4matchednulls complete with no accepted readabletext. A3/4pass is marginal.',success_freeze='Model/framing/solver/source/books/budget/nulls/readability/successrule frozen before freshcases. Seal all8outputs before opening answers.'));checkpoint('GATE_FREEZE1184 before fresh owner gate')
  pp=build('gate',selected,rung);write(R/'GATE_INPUT_SEAL1184.json',pp);gate_rows=[]
  for p in pp['rows']:
   for kind in ('plant','null'):
