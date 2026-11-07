@@ -1,0 +1,30 @@
+{
+  "FAILED_CONTROL": 0,
+  "algorithmic_timeouts": 0,
+  "all_CAPPED": true,
+  "memory_exhaustions": 0,
+  "queries": "Initial own-process inventory query and direct retry denied. Every later foreground supervisor repeats its own preflight once, twice denied, before spawning a solver.",
+  "reason": "macOS workspace sandbox denies execution of ps with PermissionError(1,Operation not permitted)",
+  "required_command": "ps -o rss= -p <own child PID>",
+  "scope": "CAPPED is execution unavailable, never UNSAT or evidence of mechanism. UNRUN means no required input was generated. No request for approval or unmonitored/API workaround was made.",
+  "solver_attempts": 47,
+  "solver_children_started": 0,
+  "stage_breakdown": {
+    "Eye_coordinate": 1,
+    "Eye_designs": 2,
+    "Eye_null_builders": 4,
+    "Eye_random": 32,
+    "coordinate_controls": 2,
+    "encoding_controls": 4,
+    "source_builders": 2
+  },
+  "unrun": {
+    "Eye_coordinate_null_tests": 4,
+    "Eye_parent_null_design_tests": 8,
+    "coordinate_plants": 4,
+    "gate_nulls": 8,
+    "gate_plants": 8,
+    "ladder_decoder_plants": 16,
+    "ladder_nulls": 16
+  }
+}
