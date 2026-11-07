@@ -1,4 +1,4 @@
-The new puzzle designs reproduced the known copy pattern, but none recovered enough hidden letter names to earn a real-puzzle trial. Flexible routing designs admitted long random strings while leaving many different plaintexts legal, and the other designs remained unresolved within their fixed search budgets.
+All fourteen designs reproduced the required copy pattern, but none recovered enough hidden letters to earn an Eye trial. Both flexible routing designs admitted all random test strings through 1,027 cells while leaving the letter names ambiguous, and the other twelve designs hit their search caps.
 
 | Date / Tier / Proposal | Hypothesis and concrete test | Verdict and numbers |
 |---|---|---|
