@@ -11,7 +11,7 @@ def query(d,rung,ct,n=83,A=27,seconds=600,crib=None,dials=None,fixed_bank=None,i
         for a,x in enumerate(fixed_bank):tokens += [a,x]
     # Public calibration only: rank frequencies are a branching prior, not truth.
     order=' etaoinshrdlucmfwypvbgkjqxz'
-    lm=read(R/'LANGUAGE1160.json') if A==27 and (R/'LANGUAGE1160.json').exists() else {}
+    lm=read(R/'LANGUAGE1166.json') if A==27 and (R/'LANGUAGE1166.json').exists() else {}
     tokens += lm.get('frequencies',[float(27-order.index(ABC[a])) if A==27 else 1. for a in range(A)])
     for b,row in enumerate(ct):
         tokens += [len(row)]

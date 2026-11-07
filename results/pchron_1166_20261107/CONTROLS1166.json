@@ -1,0 +1,351 @@
+{
+  "Hall_disabled_mutant": {
+    "production": "UNSAT",
+    "proper_Hall_deficit_mutant": true,
+    "proper_Hall_deficit_production": false,
+    "relaxation": "Disables bank injectivity, including Hall/singleton/equal-site naming constraints; diagnostic only",
+    "status": "SAT"
+  },
+  "complete_batch_call": {
+    "command": [
+      "/Users/vycdev/code/NoitaEyePuzzle-lane3/generated/pc1166/solver"
+    ],
+    "libproc_samples": 5,
+    "libproc_short_reads": 0,
+    "log": {
+      "bytes": 1444927,
+      "path": "generated/pc1166/outputs/controls_complete.native.log",
+      "sha256": "7f3a48c174b6e46fbee7534d880974d702eb62e4bcb338510a9489b6198066b3"
+    },
+    "memory_cap_bytes": 6442450944,
+    "monitor": "libproc own child with child self RSS guard and wait4 fallback",
+    "outer_capped": false,
+    "peak_rss_bytes": 2179072,
+    "reaped": true,
+    "reason": null,
+    "returncode": 0,
+    "seconds": 1.204184832982719
+  },
+  "complete_verdict_queries": 9196,
+  "details": [
+    {
+      "agrees1160": true,
+      "host": "P_ECHO",
+      "legal_ciphertexts": 295,
+      "n": 5,
+      "rung": "R1",
+      "verdicts": 625
+    },
+    {
+      "agrees1160": true,
+      "host": "P_ECHO",
+      "legal_ciphertexts": 485,
+      "n": 5,
+      "rung": "R2",
+      "verdicts": 625
+    },
+    {
+      "agrees1160": true,
+      "host": "P_PAIR",
+      "legal_ciphertexts": 225,
+      "n": 5,
+      "rung": "R1",
+      "verdicts": 625
+    },
+    {
+      "agrees1160": true,
+      "host": "P_PAIR",
+      "legal_ciphertexts": 445,
+      "n": 5,
+      "rung": "R2",
+      "verdicts": 625
+    },
+    {
+      "agrees1160": true,
+      "host": "P_ECHO",
+      "legal_ciphertexts": 147,
+      "n": 7,
+      "rung": "R1",
+      "verdicts": 343
+    },
+    {
+      "agrees1160": true,
+      "host": "P_ECHO",
+      "legal_ciphertexts": 343,
+      "n": 7,
+      "rung": "R2",
+      "verdicts": 343
+    },
+    {
+      "agrees1160": true,
+      "host": "P_PAIR",
+      "legal_ciphertexts": 119,
+      "n": 7,
+      "rung": "R1",
+      "verdicts": 343
+    },
+    {
+      "agrees1160": true,
+      "host": "P_PAIR",
+      "legal_ciphertexts": 343,
+      "n": 7,
+      "rung": "R2",
+      "verdicts": 343
+    },
+    {
+      "agrees1160": true,
+      "host": "P_ECHO",
+      "legal_ciphertexts": 363,
+      "n": 11,
+      "rung": "R1",
+      "verdicts": 1331
+    },
+    {
+      "agrees1160": true,
+      "host": "P_ECHO",
+      "legal_ciphertexts": 1331,
+      "n": 11,
+      "rung": "R2",
+      "verdicts": 1331
+    },
+    {
+      "agrees1160": true,
+      "host": "P_PAIR",
+      "legal_ciphertexts": 275,
+      "n": 11,
+      "rung": "R1",
+      "verdicts": 1331
+    },
+    {
+      "agrees1160": true,
+      "host": "P_PAIR",
+      "legal_ciphertexts": 1331,
+      "n": 11,
+      "rung": "R2",
+      "verdicts": 1331
+    }
+  ],
+  "faults": [
+    {
+      "name": "equal_rank_two_sites",
+      "status": "UNSAT"
+    },
+    {
+      "name": "injectivity",
+      "status": "UNSAT"
+    }
+  ],
+  "forward_cases": 268928,
+  "full_size_characters": 4108,
+  "full_size_supplied_key_controls": [
+    {
+      "case": 0,
+      "correct": 1027,
+      "host": "P_ECHO",
+      "peak_rss_bytes": 2031616,
+      "seconds": 0.0087125,
+      "status": "SAT"
+    },
+    {
+      "case": 1,
+      "correct": 1027,
+      "host": "P_ECHO",
+      "peak_rss_bytes": 2064384,
+      "seconds": 0.0085185,
+      "status": "SAT"
+    },
+    {
+      "case": 0,
+      "correct": 1027,
+      "host": "P_PAIR",
+      "peak_rss_bytes": 2031616,
+      "seconds": 0.00714325,
+      "status": "SAT"
+    },
+    {
+      "case": 1,
+      "correct": 1027,
+      "host": "P_PAIR",
+      "peak_rss_bytes": 2031616,
+      "seconds": 0.00755771,
+      "status": "SAT"
+    }
+  ],
+  "keyset_call": {
+    "command": [
+      "/Users/vycdev/code/NoitaEyePuzzle-lane3/generated/pc1166/solver"
+    ],
+    "libproc_samples": 1,
+    "libproc_short_reads": 0,
+    "log": {
+      "bytes": 124940,
+      "path": "generated/pc1166/outputs/controls_keysets.native.log",
+      "sha256": "48162dd55c5d7a2d03af8ad1de0362a9db326b98ccd0ecf44e48d6ae7bca59a3"
+    },
+    "memory_cap_bytes": 6442450944,
+    "monitor": "libproc own child with child self RSS guard and wait4 fallback",
+    "outer_capped": false,
+    "peak_rss_bytes": 1900544,
+    "reaped": true,
+    "reason": null,
+    "returncode": 0,
+    "seconds": 0.16726337501313537
+  },
+  "masked_multimessage_controls": [
+    {
+      "case": 0,
+      "status": "SAT"
+    },
+    {
+      "case": 1,
+      "status": "SAT"
+    },
+    {
+      "case": 2,
+      "status": "SAT"
+    },
+    {
+      "case": 3,
+      "status": "SAT"
+    },
+    {
+      "case": 4,
+      "status": "SAT"
+    },
+    {
+      "case": 5,
+      "status": "SAT"
+    },
+    {
+      "case": 6,
+      "status": "SAT"
+    },
+    {
+      "case": 7,
+      "status": "SAT"
+    },
+    {
+      "case": 8,
+      "status": "SAT"
+    },
+    {
+      "case": 9,
+      "status": "SAT"
+    },
+    {
+      "case": 10,
+      "status": "SAT"
+    },
+    {
+      "case": 11,
+      "status": "SAT"
+    },
+    {
+      "case": 12,
+      "status": "SAT"
+    },
+    {
+      "case": 13,
+      "status": "SAT"
+    },
+    {
+      "case": 14,
+      "status": "SAT"
+    },
+    {
+      "case": 15,
+      "status": "SAT"
+    },
+    {
+      "case": 16,
+      "status": "SAT"
+    },
+    {
+      "case": 17,
+      "status": "SAT"
+    },
+    {
+      "case": 18,
+      "status": "SAT"
+    },
+    {
+      "case": 19,
+      "status": "SAT"
+    },
+    {
+      "case": 20,
+      "status": "SAT"
+    },
+    {
+      "case": 21,
+      "status": "SAT"
+    },
+    {
+      "case": 22,
+      "status": "SAT"
+    },
+    {
+      "case": 23,
+      "status": "SAT"
+    },
+    {
+      "case": 24,
+      "status": "SAT"
+    },
+    {
+      "case": 25,
+      "status": "SAT"
+    },
+    {
+      "case": 26,
+      "status": "SAT"
+    },
+    {
+      "case": 27,
+      "status": "SAT"
+    },
+    {
+      "case": 28,
+      "status": "SAT"
+    },
+    {
+      "case": 29,
+      "status": "SAT"
+    },
+    {
+      "case": 30,
+      "status": "SAT"
+    },
+    {
+      "case": 31,
+      "status": "SAT"
+    }
+  ],
+  "pair_support_counterexample": {
+    "ciphertext": [
+      0,
+      0,
+      1,
+      0
+    ],
+    "dials": [
+      0,
+      1
+    ],
+    "status": "UNSAT"
+  },
+  "raw_key_membership_checks": 1000,
+  "raw_key_sets": [
+    {
+      "accepted_raw_keys": 35,
+      "host": "P_ECHO",
+      "raw_keys": 500
+    },
+    {
+      "accepted_raw_keys": 20,
+      "host": "P_PAIR",
+      "raw_keys": 500
+    }
+  ],
+  "status": "PASS"
+}

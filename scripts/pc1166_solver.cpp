@@ -4,6 +4,7 @@
 #include <chrono>
 #include <cstdint>
 #include <fstream>
+#include <functional>
 #include <iostream>
 #include <numeric>
 #include <queue>
@@ -22,7 +23,25 @@ U refl(U x,int z){return rot(neg(x),z);}int one(U x){return x && !(x&(x-1));}
 bool stop(){if(timed)return true;if(chrono::duration<double>(chrono::steady_clock::now()-start).count()>=cap){timed=true;return true;}struct rusage r;getrusage(RUSAGE_SELF,&r);if(r.ru_maxrss>6LL*1024*1024*1024){timed=true;return true;}return false;}
 int phase(int x,int y){return (mode==1?x+2*y:x^y)%P;}
 struct State{vector<U>B,K;vector<W>a,p;};State answer;
-bool matching(const vector<U>&d){vector<int> owner(n,-1);function<bool(int,vector<int>&)>visit=[&](int a,vector<int>&seen){U m=d[a];while(m){int x=first(m);m&=m-1;if(seen[x])continue;seen[x]=1;if(owner[x]<0||visit(owner[x],seen)){owner[x]=a;return true;}}return false;};for(int a=0;a<(int)d.size();a++){vector<int>v(n);if(!visit(a,v))return false;}return true;}
+// Regin-style alternating reachability. Keep an edge iff it is matched,
+// belongs to an alternating cycle, or can reach an unmatched site.
+bool matching(State&s,bool&changed){
+ vector<int> owner(n,-1),mate(A,-1);
+ function<bool(int,vector<int>&)>visit=[&](int a,vector<int>&seen){
+   U m=s.B[a];while(m){int x=first(m);m&=m-1;if(seen[x])continue;seen[x]=1;
+     if(owner[x]<0||visit(owner[x],seen)){owner[x]=a;mate[a]=x;return true;}}
+   return false;};
+ for(int a=0;a<A;a++){vector<int>v(n);if(!visit(a,v))return false;}
+ int V=A+n;vector<U>reach(V);U free=0;
+ for(int a=0;a<A;a++){U m=s.B[a];while(m){int x=first(m);m&=m-1;
+   if(mate[a]==x)reach[A+x]|=bit(a);else reach[a]|=bit(A+x);}}
+ for(int x=0;x<n;x++)if(owner[x]<0)free|=bit(A+x);
+ for(int k=0;k<V;k++)for(int i=0;i<V;i++)if(reach[i]&bit(k))reach[i]|=reach[k];
+ for(int a=0;a<A;a++){U allowed=0,m=s.B[a];while(m){int x=first(m);m&=m-1;
+   if(mate[a]==x||(reach[A+x]&bit(a))||(reach[A+x]&free))allowed|=bit(x);}
+   if(!allowed)return false;changed|=allowed!=s.B[a];s.B[a]=allowed;}
+ return true;
+}
 // Exact modular graph elimination for already named equal-letter cells.
 bool graph(State&s,bool&changed){int V=A+P;vector<vector<pair<int,int>>>adj(V);for(int i=0;i<N;i++)if(one(s.a[i])&&one(s.p[i])){int a=first(s.a[i]),p=first(s.p[i]);adj[a].push_back({A+p,-cells[i].z});adj[A+p].push_back({a,cells[i].z});}vector<int>seen(V),off(V);for(int root=0;root<V;root++){if(seen[root]||adj[root].empty())continue;vector<int>q{root};seen[root]=1;off[root]=0;U domain=full;for(size_t k=0;k<q.size();k++){int u=q[k];U dom=u<A?s.B[u]:neg(s.K[u-A]);domain &=rot(dom,mod(-off[u]));for(auto [v,d]:adj[u]){int want=mod(off[u]+d);if(seen[v]){if(off[v]!=want)return false;}else{seen[v]=1;off[v]=want;q.push_back(v);}}}if(!domain)return false;for(int u:q){U want=rot(domain,off[u]);if(u>=A)want=neg(want);U&v=u<A?s.B[u]:s.K[u-A];U old=v;v&=want;if(!v)return false;changed|=old!=v;}}return true;}
 bool propagate(State&s){bool changed=true;int it=0;while(changed){if((++rounds%32)==0&&stop())return false;changed=false;it++;
@@ -43,15 +62,53 @@ bool propagate(State&s){bool changed=true;int it=0;while(changed){if((++rounds%3
   if(one(s.a[i])){int a=first(s.a[i]);if(!cut(s.B[a],unionSites))return false;}
   if(one(s.p[i])){int p=first(s.p[i]);U allowed=0;W a=s.a[i];while(a){int j=__builtin_ctzll(a);a&=a-1;allowed|=s.B[j];}if(!cut(s.K[p],refl(allowed,z)))return false;if(one(s.K[p])){int x=mod(z-first(s.K[p]));if(injective&&!cut(s.a[i],siteRanks[x]))return false;}}
  }
- if(injective&&!matching(s.B))return false;
+ if(injective&&!matching(s,changed))return false;
+ // Frequency feasibility from exact domains, not a language threshold.
+ vector<int> lower(A),upper(A),sitecount(n);
+ for(int i=0;i<N;i++){
+   W aa=s.a[i];while(aa){int a=first(aa);aa&=aa-1;upper[a]++;}
+   if(one(s.a[i]))lower[first(s.a[i])]++;
+   if(one(s.p[i])&&one(s.K[first(s.p[i])]))
+     sitecount[mod(cells[i].z-first(s.K[first(s.p[i])]))]++;
+ }
+ for(int a=0;a<A;a++){U allow=0,dom=s.B[a];while(dom){int x=first(dom);dom&=dom-1;
+   if(!injective||sitecount[x]<=upper[a])allow|=bit(x);
+ }if(!cut(s.B[a],allow))return false;}
+ // Joint named-rank tuples retain the emission/phase relation. On assigned
+ // predecessor ranks, the chronological emission reduces immediately.
+ for(auto &row:body)for(int t=opening+2;t<(int)row.size();t++){
+   int i=row[t],i1=row[t-1],i2=row[t-2];
+   if(!one(s.a[i1])||!one(s.a[i2]))continue;
+   int p=phase(first(s.a[i1]),first(s.a[i2]));
+   if(!cut(s.p[i],wb(p)))return false;
+   U sites=refl(s.K[p],cells[i].z);W allowed=0,aa=s.a[i];
+   while(aa){int a=first(aa);aa&=aa-1;if(s.B[a]&sites)allowed|=wb(a);}
+   if(!cut(s.a[i],allowed))return false;
+ }
+
  // A known phase emits at most A raw glyphs, independent of the bank and naming.
  for(int p=0;p<P;p++){U glyphs=0;for(int i=0;i<N;i++)if(s.p[i]==wb(p))glyphs|=bit(cells[i].z);if(pop(glyphs)>A)return false;}
  }return true;}
-bool dfs(State s,int depth=0){nodes++;if((nodes%64)==0&&stop())return false;if(!propagate(s))return false;
+bool dfs(State s,int depth=0){nodes++;if(stop())return false;if(!propagate(s))return false;
  int typ=-1,idx=-1,best=10000;auto consider=[&](int t,int i,int size,int penalty){if(size>1&&size+penalty<best){best=size+penalty;typ=t;idx=i;}};
- for(int a:rankorder)consider(0,a,pop(s.B[a]),0);for(int p=0;p<P;p++)consider(1,p,pop(s.K[p]),1);
- // Branching named ranks is useful when all site variables are still free.
- for(int i=0;i<N;i++)consider(2,i,pop(s.a[i]),8);
+ // Earliest unresolved clock of every message (body first; opening
+ // equations are already globally propagated). Prefer a nearly resolved bank
+ // or dial, then the most constrained ready chronological clock.
+ for(int a:rankorder)consider(0,a,pop(s.B[a]),3);
+ for(int p=0;p<P;p++)consider(1,p,pop(s.K[p]),5);
+ for(auto &row:body){
+   int choose=-1;
+   for(int t=opening;t<(int)row.size();t++)if(!one(s.a[row[t]])){choose=t;break;}
+   if(choose<0)for(int t=0;t<min(opening,(int)row.size());t++)if(!one(s.a[row[t]])){choose=t;break;}
+   if(choose>=0){int i=row[choose];int ready=(cells[i].fixedp>=0||
+     (one(s.a[cells[i].prev1])&&one(s.a[cells[i].prev2])))?0:4;
+     // After one chosen body rank, finishing its pair reveals the next clock.
+     int tie=(choose>opening&&one(s.a[row[choose-1]]))?-1:0;
+     consider(2,i,pop(s.a[i]),ready+tie);
+   }
+ }
+ // Completeness fallback: no unresolved cell can disappear from search.
+ for(int i=0;i<N;i++)consider(2,i,pop(s.a[i]),12);
  if(typ<0){for(int i=0;i<N;i++)if(!one(s.a[i]))return false;answer=s;return true;}
  U domain=typ==0?s.B[idx]:typ==1?s.K[idx]:U(s.a[idx]);vector<int> vals;while(domain){int v=first(domain);domain&=domain-1;vals.push_back(v);}
  if(typ==2)stable_sort(vals.begin(),vals.end(),[](int a,int b){return freq[a]>freq[b];});

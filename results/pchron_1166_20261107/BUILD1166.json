@@ -1,0 +1,65 @@
+{
+  "binary": {
+    "bytes": 81160,
+    "path": "generated/pc1166/solver",
+    "sha256": "4fa90b86a22116cd67719c3eb3557482d4722f9ee1814ab4c7bbb3346f3af257"
+  },
+  "calls": [
+    {
+      "command": [
+        "clang++",
+        "-std=c++17",
+        "-O3",
+        "-dynamiclib",
+        "scripts/pc1166_detector.cpp",
+        "-o",
+        "/Users/vycdev/code/NoitaEyePuzzle-lane3/generated/pc1166/independent.dylib"
+      ],
+      "libproc_samples": 9,
+      "libproc_short_reads": 0,
+      "log": {
+        "bytes": 0,
+        "path": "generated/pc1166/outputs/compile_independent.dylib.log",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "memory_cap_bytes": 6442450944,
+      "monitor": "libproc own child with child self RSS guard and wait4 fallback",
+      "outer_capped": false,
+      "peak_rss_bytes": 93929472,
+      "reaped": true,
+      "reason": null,
+      "returncode": 0,
+      "seconds": 2.1062424589763395
+    },
+    {
+      "command": [
+        "clang++",
+        "-std=c++17",
+        "-O3",
+        "scripts/pc1166_solver.cpp",
+        "-o",
+        "/Users/vycdev/code/NoitaEyePuzzle-lane3/generated/pc1166/solver"
+      ],
+      "libproc_samples": 25,
+      "libproc_short_reads": 0,
+      "log": {
+        "bytes": 2241,
+        "path": "generated/pc1166/outputs/compile_solver.log",
+        "sha256": "f3979e0ab580df38c5acac117b3b893445ab76ebb7dfc4fa7f06aee5804b9973"
+      },
+      "memory_cap_bytes": 6442450944,
+      "monitor": "libproc own child with child self RSS guard and wait4 fallback",
+      "outer_capped": false,
+      "peak_rss_bytes": 149782528,
+      "reaped": true,
+      "reason": null,
+      "returncode": 0,
+      "seconds": 5.859376750013325
+    }
+  ],
+  "source": {
+    "bytes": 12754,
+    "path": "scripts/pc1166_solver.cpp",
+    "sha256": "3eddd7132abd551bb18aedcdc27d3a89a7234e0dc06aa6d3bd0b6a9ee1ba2efc"
+  }
+}

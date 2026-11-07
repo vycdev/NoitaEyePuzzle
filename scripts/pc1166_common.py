@@ -38,13 +38,13 @@ def clock(stage,**kw):
     with (R/'CLOCK1166.jsonl').open('a') as f:f.write(json.dumps(row,sort_keys=True)+'\n')
     print(json.dumps(row),flush=True);assert row['awake_seconds']<12600,'HARD_3.5_HOUR_CAP';return row['awake_seconds']
 _ACTIVE=[]
-def child(cmd,cap,log,input_path=None):
+def child(cmd,cap,log,input_path=None,memory_cap_bytes=6*1024**3):
     """Time and reap only our foreground child. Child self RSS guards apply too."""
     assert not _ACTIVE;tick=time.monotonic();log=Path(log);reason=None;peak=0;samples=0;short=0;usage=None
     lib=ctypes.CDLL('/usr/lib/libproc.dylib',use_errno=True);lib.proc_pidinfo.argtypes=[ctypes.c_int,ctypes.c_int,ctypes.c_uint64,ctypes.c_void_p,ctypes.c_int];lib.proc_pidinfo.restype=ctypes.c_int;buf=ctypes.create_string_buffer(96)
     with log.open('w') as f:
         inp=open(input_path,'rb') if input_path else None
-        p=subprocess.Popen(cmd,cwd=ROOT,stdin=inp,stdout=f,stderr=subprocess.STDOUT,env=os.environ.copy(),start_new_session=True);_ACTIVE.append(p.pid)
+        p=subprocess.Popen(cmd,cwd=ROOT,stdin=inp,stdout=f,stderr=subprocess.STDOUT,env=dict(os.environ,PC1166_CHILD='1'),start_new_session=True);_ACTIVE.append(p.pid)
         try:
             failures=0
             while True:
@@ -55,7 +55,7 @@ def child(cmd,cap,log,input_path=None):
                 else:failures+=1;short+=1
                 # libproc may be sandbox-denied: pinned child self RSS plus wait4
                 # is the authorized1160 fallback, never unrelated-process access.
-                if peak>6*1024**3:reason='MEMORY6GIB'
+                if peak>memory_cap_bytes:reason='MEMORY_LIMIT'
                 if time.monotonic()-tick>=cap:reason=reason or 'TIME'
                 if reason:
                     try:os.killpg(p.pid,signal.SIGKILL)
@@ -69,7 +69,7 @@ def child(cmd,cap,log,input_path=None):
                 _,status,usage=os.wait4(p.pid,0);p.returncode=os.waitstatus_to_exitcode(status)
             _ACTIVE.clear()
             if inp:inp.close()
-    return dict(returncode=p.returncode,outer_capped=reason is not None,reason=reason,seconds=time.monotonic()-tick,command=cmd,log=pin(log),memory_cap_bytes=6*1024**3,peak_rss_bytes=max(peak,int(usage.ru_maxrss) if usage else 0),libproc_samples=samples,libproc_short_reads=short,monitor='libproc own child with child self RSS guard and wait4 fallback',reaped=True)
+    return dict(returncode=p.returncode,outer_capped=reason is not None,reason=reason,seconds=time.monotonic()-tick,command=cmd,log=pin(log),memory_cap_bytes=memory_cap_bytes,peak_rss_bytes=max(peak,int(usage.ru_maxrss) if usage else 0),libproc_samples=samples,libproc_short_reads=short,monitor='libproc own child with child self RSS guard and wait4 fallback',reaped=True)
 def checkpoint(label):
     assert not _ACTIVE
     paths=[str(p.relative_to(ROOT)) for p in (ROOT/'scripts').glob('pc1166_*')]+[str(R.relative_to(ROOT)),'notes/PCHRON_20261107.md','notes/pending/step1166_IDEAS_ROWS.md'];paths=[p for p in paths if (ROOT/p).exists()]
@@ -82,3 +82,8 @@ def checkpoint(label):
     raise RuntimeError('Concurrent delivery failed')
 def frozen(p):
     rel=str(p.relative_to(ROOT));assert subprocess.check_output(['git','show','HEAD:'+rel],cwd=ROOT)==p.read_bytes()
+
+if os.environ.get('PC1166_CHILD')=='1':
+    def _rss_guard(*_):
+        if resource.getrusage(resource.RUSAGE_SELF).ru_maxrss>6*1024**3:os._exit(71)
+    signal.signal(signal.SIGALRM,_rss_guard);signal.setitimer(signal.ITIMER_REAL,1,1)
