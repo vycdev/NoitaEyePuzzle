@@ -1,0 +1,60 @@
+{
+  "cap_scope": "Solver preparation plus native search; equal outer15-second preparation/import grace for both arms",
+  "crib_rule": "As1174C12: min(Cn,OPEN[body]) letters, where OPEN=[24,24,24,5,9,5,20,20,20]; R supplies none",
+  "decoder_pins": {
+    "bytes": 5052,
+    "path": "results/polegate_1178_20261107/PINS1178.json",
+    "sha256": "1c627078344c08d20ddfe85f277576df08be988ac7160b3a4deafa975e2dcfb8"
+  },
+  "design": "POLEFIX17",
+  "ladder": {
+    "bytes": 23785,
+    "path": "results/polegate_1178_20261107/LADDER1178.json",
+    "sha256": "2e0e0d64cac63d0cc6a20c7b19f295540f32bf30b20c44d2d341d9dc6aed7261"
+  },
+  "null_cap_seconds": 600,
+  "null_law": "Unchanged1174 independent4-cell block permutations after49; same opening crib, per-body histogram and first49 fixed",
+  "null_seeds": [
+    1178450000,
+    1178450001,
+    1178450002,
+    1178450003
+  ],
+  "plant_cap_seconds": 600,
+  "plant_seeds": [
+    1178400000,
+    1178400001,
+    1178400002,
+    1178400003
+  ],
+  "rung": "C8",
+  "scripts": [
+    {
+      "bytes": 5435,
+      "path": "scripts/pg1178_common.py",
+      "sha256": "b8187accf310d7ab5a75c4c9045d198fc1e561b0dcfbce592896bf82cfb8438e"
+    },
+    {
+      "bytes": 178,
+      "path": "scripts/pg1178_worker.py",
+      "sha256": "0269f66336a2a97f016203262808cbdb23617ce35436211d3abe955dcb797c17"
+    },
+    {
+      "bytes": 5012,
+      "path": "scripts/pg1178_gate.py",
+      "sha256": "90dee8e2893028d0942efc53054fe34b245f2cef36ccdd12ca1c132270ffd690"
+    }
+  ],
+  "seal": "All8 output files and input hashes committed before grading; single-executor procedural separation, no OS-enforced blind claim",
+  "selection": "Unchanged1174 first complete witness; no language ranking",
+  "source_books": [
+    41019,
+    41024,
+    41031,
+    41032
+  ],
+  "source_rule": "Unchanged1174 continuous normalized prose windows and exact36-pair opening tree; no source joins",
+  "success": "At least3of4 >=1007/1027; every remaining difference certified by legal-key exact re-encryption of every body. Nulls all UNSAT or CAPPED with no returned output.3of4 is marginal. Report UNSAT count. First capped null rerun once at double cap as supplemental only, frozen verdict unchanged.",
+  "threads_per_worker": 1,
+  "workers": 2
+}
