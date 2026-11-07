@@ -28,7 +28,7 @@ def value(name,key,x):
         return (y+w)%83
     if name=='CUTEX13':
         i,j,w=key;return ((x+j-i if x<i else x-i if x<j else x)+w)%83
-    p,w=key;z=(x-p)%83;return ((pow(z,81,83) if z else 0)+w)%83
+    p,w=map(int,key);z=(x-p)%83;return ((pow(z,81,83) if z else 0)+w)%83
 
 def key_draw(name,seed):
     r=random.Random(seed);out=[]

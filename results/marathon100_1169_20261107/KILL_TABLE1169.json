@@ -1,0 +1,1441 @@
+{
+  "admitted": [
+    "TOFFOLI19",
+    "POLEFIX17"
+  ],
+  "deaths": {
+    "PRINTED_SUPPORT83": 10
+  },
+  "new_axes": 9,
+  "proposals": 14,
+  "rows": [
+    {
+      "first_death": null,
+      "id": "TRIADIC17",
+      "monitor": {
+        "attempts": [
+          {
+            "attempt": 0,
+            "cap_seconds": 120.0,
+            "command": [
+              "/Users/vycdev/eyeloop/venv/bin/python",
+              "/Users/vycdev/code/NoitaEyePuzzle-lane3/scripts/m100_1169_admission.py",
+              "TRIADIC17",
+              "/Users/vycdev/code/NoitaEyePuzzle-lane3/generated/m100_1169/admission/TRIADIC17_result.json"
+            ],
+            "last_errno": 0,
+            "log": {
+              "bytes": 1738,
+              "path": "generated/m100_1169/logs/admission_TRIADIC17_0.log",
+              "sha256": "302b86c7c8f2a7641d3f6fed8225a7dc7b2515b906959a452c00e8c956f2267c"
+            },
+            "max_consecutive_faults": 0,
+            "memory_cap_bytes": 6442450944,
+            "mode": "libproc",
+            "peak_rss_bytes": 79134720,
+            "reaped": true,
+            "reason": "CHILD_ERROR",
+            "receipt": {
+              "bytes": 617,
+              "path": "generated/m100_1169/logs/admission_TRIADIC17_0.monitor.json",
+              "sha256": "48e466e6cce458ee9836faa97176b8395473a74f572a2e8868a642cc85f9bd7d"
+            },
+            "returncode": 1,
+            "seconds": 11.012333791994024,
+            "self_report": null,
+            "successful_libproc_samples": 30,
+            "supervisor_returncode": 124,
+            "tag": "admission_TRIADIC17",
+            "wait4_rss_bytes": 79134720,
+            "wait4_ru_maxrss": 79134720
+          }
+        ],
+        "final": {
+          "attempt": 0,
+          "cap_seconds": 120.0,
+          "command": [
+            "/Users/vycdev/eyeloop/venv/bin/python",
+            "/Users/vycdev/code/NoitaEyePuzzle-lane3/scripts/m100_1169_admission.py",
+            "TRIADIC17",
+            "/Users/vycdev/code/NoitaEyePuzzle-lane3/generated/m100_1169/admission/TRIADIC17_result.json"
+          ],
+          "last_errno": 0,
+          "log": {
+            "bytes": 1738,
+            "path": "generated/m100_1169/logs/admission_TRIADIC17_0.log",
+            "sha256": "302b86c7c8f2a7641d3f6fed8225a7dc7b2515b906959a452c00e8c956f2267c"
+          },
+          "max_consecutive_faults": 0,
+          "memory_cap_bytes": 6442450944,
+          "mode": "libproc",
+          "peak_rss_bytes": 79134720,
+          "reaped": true,
+          "reason": "CHILD_ERROR",
+          "receipt": {
+            "bytes": 617,
+            "path": "generated/m100_1169/logs/admission_TRIADIC17_0.monitor.json",
+            "sha256": "48e466e6cce458ee9836faa97176b8395473a74f572a2e8868a642cc85f9bd7d"
+          },
+          "returncode": 1,
+          "seconds": 11.012333791994024,
+          "self_report": null,
+          "successful_libproc_samples": 30,
+          "supervisor_returncode": 124,
+          "tag": "admission_TRIADIC17",
+          "wait4_rss_bytes": 79134720,
+          "wait4_ru_maxrss": 79134720
+        }
+      },
+      "status": "CAP"
+    },
+    {
+      "COPYCORE1169": {
+        "binding": true,
+        "details": {
+          "bytes": 15965,
+          "path": "generated/m100_1169/admission/TOFFOLI19_core.json",
+          "sha256": "b257d15956d61236367f06f7da5bd58033432ce442863c5f7e82fa6132079adf"
+        },
+        "metrics": {
+          "S_core": 9,
+          "S_core_defined": 9,
+          "S_full": 39,
+          "certified_positions": 112,
+          "copies_found": 4,
+          "cores": 4,
+          "detected": 6,
+          "doubles": 0,
+          "forks": 36,
+          "labels": 83,
+          "lengths": true,
+          "mask49": true,
+          "max_count": 34,
+          "offsets": [
+            3,
+            6
+          ],
+          "pearson": 178.5608568646544
+        },
+        "passed": true,
+        "score": 9,
+        "source_selected_without_copy_score": true
+      },
+      "SOURCESAT1151": {
+        "artifact": {
+          "bytes": 49442,
+          "path": "generated/m100_1169/admission/TOFFOLI19_NAT.json",
+          "sha256": "4c27df7b4939d52fbe12d8d1b4bffa0b007a60481247ea2ecbb9a838006a9b1e"
+        },
+        "grammar": "G_NAT",
+        "metrics": {
+          "S_core": 9,
+          "S_core_defined": 9,
+          "S_full": 39,
+          "certified_positions": 112,
+          "copies_found": 4,
+          "cores": 4,
+          "detected": 6,
+          "doubles": 0,
+          "forks": 36,
+          "labels": 83,
+          "lengths": true,
+          "mask49": true,
+          "max_count": 34,
+          "offsets": [
+            3,
+            6
+          ],
+          "pearson": 178.5608568646544
+        },
+        "nodes": 186,
+        "scope": "Exact full grammar/key/source witness; held uniform key not redrawn.",
+        "seconds": 0.656538667040877,
+        "trials": 1,
+        "verdict": "WITNESS"
+      },
+      "count": {
+        "COUNTGATE1141": {
+          "N": 60242538078419972432018787165969016882983627040947402985661800694939648,
+          "admitted": true,
+          "alias_classes": 60242538078419972432018787165969016882983627040947402985661800694939648,
+          "aliases_per_class": 1,
+          "conditional_fixed_cells": {},
+          "conditioning": "No fixed numeric glyph cells if empty; same seed replay is then intentionally identical. Labelling-invariant admission does not fix numeric glyphs.",
+          "exact_reach": 27,
+          "expected_random_alias_classes1027": {
+            "expression": "60242538078419972432018787165969016882983627040947402985661800694939648*(27/83)^1027",
+            "log10": -430.1027118181087,
+            "value": null
+          },
+          "expected_random_survivors49": {
+            "expression": "60242538078419972432018787165969016882983627040947402985661800694939648*(27/83)^49",
+            "log10": 46.881901178202014,
+            "value": 7.619056220282487e+46
+          },
+          "horizons": [
+            {
+              "conditioned": 79,
+              "seed": 1169211000,
+              "unconditioned": 79
+            },
+            {
+              "conditioned": 94,
+              "seed": 1169211001,
+              "unconditioned": 94
+            },
+            {
+              "conditioned": 93,
+              "seed": 1169211002,
+              "unconditioned": 93
+            },
+            {
+              "conditioned": 79,
+              "seed": 1169211003,
+              "unconditioned": 79
+            },
+            {
+              "conditioned": 76,
+              "seed": 1169211004,
+              "unconditioned": 76
+            },
+            {
+              "conditioned": 73,
+              "seed": 1169211005,
+              "unconditioned": 73
+            },
+            {
+              "conditioned": 81,
+              "seed": 1169211006,
+              "unconditioned": 81
+            },
+            {
+              "conditioned": 83,
+              "seed": 1169211007,
+              "unconditioned": 83
+            },
+            {
+              "conditioned": 76,
+              "seed": 1169211008,
+              "unconditioned": 76
+            },
+            {
+              "conditioned": 93,
+              "seed": 1169211009,
+              "unconditioned": 93
+            },
+            {
+              "conditioned": 94,
+              "seed": 1169211010,
+              "unconditioned": 94
+            },
+            {
+              "conditioned": 56,
+              "seed": 1169211011,
+              "unconditioned": 56
+            },
+            {
+              "conditioned": 75,
+              "seed": 1169211012,
+              "unconditioned": 75
+            },
+            {
+              "conditioned": 84,
+              "seed": 1169211013,
+              "unconditioned": 84
+            },
+            {
+              "conditioned": 75,
+              "seed": 1169211014,
+              "unconditioned": 75
+            },
+            {
+              "conditioned": 74,
+              "seed": 1169211015,
+              "unconditioned": 74
+            },
+            {
+              "conditioned": 93,
+              "seed": 1169211016,
+              "unconditioned": 93
+            },
+            {
+              "conditioned": 79,
+              "seed": 1169211017,
+              "unconditioned": 79
+            },
+            {
+              "conditioned": 90,
+              "seed": 1169211018,
+              "unconditioned": 90
+            },
+            {
+              "conditioned": 75,
+              "seed": 1169211019,
+              "unconditioned": 75
+            },
+            {
+              "conditioned": 77,
+              "seed": 1169211020,
+              "unconditioned": 77
+            },
+            {
+              "conditioned": 79,
+              "seed": 1169211021,
+              "unconditioned": 79
+            },
+            {
+              "conditioned": 93,
+              "seed": 1169211022,
+              "unconditioned": 93
+            },
+            {
+              "conditioned": 84,
+              "seed": 1169211023,
+              "unconditioned": 84
+            },
+            {
+              "conditioned": 80,
+              "seed": 1169211024,
+              "unconditioned": 80
+            },
+            {
+              "conditioned": 79,
+              "seed": 1169211025,
+              "unconditioned": 79
+            },
+            {
+              "conditioned": 100,
+              "seed": 1169211026,
+              "unconditioned": 100
+            },
+            {
+              "conditioned": 89,
+              "seed": 1169211027,
+              "unconditioned": 89
+            },
+            {
+              "conditioned": 90,
+              "seed": 1169211028,
+              "unconditioned": 90
+            },
+            {
+              "conditioned": 83,
+              "seed": 1169211029,
+              "unconditioned": 83
+            },
+            {
+              "conditioned": 97,
+              "seed": 1169211030,
+              "unconditioned": 97
+            },
+            {
+              "conditioned": 82,
+              "seed": 1169211031,
+              "unconditioned": 82
+            },
+            {
+              "conditioned": 88,
+              "seed": 1169211032,
+              "unconditioned": 88
+            },
+            {
+              "conditioned": 81,
+              "seed": 1169211033,
+              "unconditioned": 81
+            },
+            {
+              "conditioned": 77,
+              "seed": 1169211034,
+              "unconditioned": 77
+            },
+            {
+              "conditioned": 80,
+              "seed": 1169211035,
+              "unconditioned": 80
+            },
+            {
+              "conditioned": 94,
+              "seed": 1169211036,
+              "unconditioned": 94
+            },
+            {
+              "conditioned": 94,
+              "seed": 1169211037,
+              "unconditioned": 94
+            },
+            {
+              "conditioned": 93,
+              "seed": 1169211038,
+              "unconditioned": 93
+            },
+            {
+              "conditioned": 96,
+              "seed": 1169211039,
+              "unconditioned": 96
+            },
+            {
+              "conditioned": 84,
+              "seed": 1169211040,
+              "unconditioned": 84
+            },
+            {
+              "conditioned": 78,
+              "seed": 1169211041,
+              "unconditioned": 78
+            },
+            {
+              "conditioned": 92,
+              "seed": 1169211042,
+              "unconditioned": 92
+            },
+            {
+              "conditioned": 95,
+              "seed": 1169211043,
+              "unconditioned": 95
+            },
+            {
+              "conditioned": 89,
+              "seed": 1169211044,
+              "unconditioned": 89
+            },
+            {
+              "conditioned": 98,
+              "seed": 1169211045,
+              "unconditioned": 98
+            },
+            {
+              "conditioned": 63,
+              "seed": 1169211046,
+              "unconditioned": 63
+            },
+            {
+              "conditioned": 75,
+              "seed": 1169211047,
+              "unconditioned": 75
+            },
+            {
+              "conditioned": 84,
+              "seed": 1169211048,
+              "unconditioned": 84
+            },
+            {
+              "conditioned": 79,
+              "seed": 1169211049,
+              "unconditioned": 79
+            },
+            {
+              "conditioned": 78,
+              "seed": 1169211050,
+              "unconditioned": 78
+            },
+            {
+              "conditioned": 74,
+              "seed": 1169211051,
+              "unconditioned": 74
+            },
+            {
+              "conditioned": 76,
+              "seed": 1169211052,
+              "unconditioned": 76
+            },
+            {
+              "conditioned": 65,
+              "seed": 1169211053,
+              "unconditioned": 65
+            },
+            {
+              "conditioned": 95,
+              "seed": 1169211054,
+              "unconditioned": 95
+            },
+            {
+              "conditioned": 74,
+              "seed": 1169211055,
+              "unconditioned": 74
+            },
+            {
+              "conditioned": 83,
+              "seed": 1169211056,
+              "unconditioned": 83
+            },
+            {
+              "conditioned": 90,
+              "seed": 1169211057,
+              "unconditioned": 90
+            },
+            {
+              "conditioned": 93,
+              "seed": 1169211058,
+              "unconditioned": 93
+            },
+            {
+              "conditioned": 91,
+              "seed": 1169211059,
+              "unconditioned": 91
+            },
+            {
+              "conditioned": 88,
+              "seed": 1169211060,
+              "unconditioned": 88
+            },
+            {
+              "conditioned": 76,
+              "seed": 1169211061,
+              "unconditioned": 76
+            },
+            {
+              "conditioned": 94,
+              "seed": 1169211062,
+              "unconditioned": 94
+            },
+            {
+              "conditioned": 74,
+              "seed": 1169211063,
+              "unconditioned": 74
+            }
+          ],
+          "label": "TOFFOLI19",
+          "maximum_horizon": 1027,
+          "mechanical_bits": 235.12574919559157,
+          "mechanical_count": 60242538078419972432018787165969016882983627040947402985661800694939648,
+          "naming_bits": 0.0,
+          "naming_count": 1,
+          "proof": {
+            "aliases": {
+              "alias_size_histogram": {
+                "1": 5312
+              },
+              "all_text_classes_per_phase": 5312,
+              "nominal_per_phase": 5312,
+              "proof": "Complete 27-letter image census; each phase occurs before clock49. Distinct 27-tuples are distinguished by one plaintext letter at that phase."
+            },
+            "opening": "Common bijection at every opening clock preserves the complete source tree and mask; at most four earlier root neighbours each forbid one of27 ranks. No prefix/carry primer. Naming is fixed explicitly; no gauge quotient pays for arbitrary unknown naming.",
+            "reach": "All four constructions are83-point permutations. Thus exactly27nextglyphs for every fixed key and prefix. This is not an averaged reachable count."
+          },
+          "random_conditioned": {
+            "band95": [
+              65,
+              97
+            ],
+            "histogram": {
+              "100": 1,
+              "56": 1,
+              "63": 1,
+              "65": 1,
+              "73": 1,
+              "74": 4,
+              "75": 4,
+              "76": 4,
+              "77": 2,
+              "78": 2,
+              "79": 6,
+              "80": 2,
+              "81": 2,
+              "82": 1,
+              "83": 3,
+              "84": 4,
+              "88": 2,
+              "89": 2,
+              "90": 3,
+              "91": 1,
+              "92": 1,
+              "93": 6,
+              "94": 5,
+              "95": 2,
+              "96": 1,
+              "97": 1,
+              "98": 1
+            },
+            "maximum": 100,
+            "mean": 83.53125,
+            "minimum": 56,
+            "n": 64,
+            "right_censored": 0,
+            "settled": 64
+          },
+          "random_unconditioned": {
+            "band95": [
+              65,
+              97
+            ],
+            "histogram": {
+              "100": 1,
+              "56": 1,
+              "63": 1,
+              "65": 1,
+              "73": 1,
+              "74": 4,
+              "75": 4,
+              "76": 4,
+              "77": 2,
+              "78": 2,
+              "79": 6,
+              "80": 2,
+              "81": 2,
+              "82": 1,
+              "83": 3,
+              "84": 4,
+              "88": 2,
+              "89": 2,
+              "90": 3,
+              "91": 1,
+              "92": 1,
+              "93": 6,
+              "94": 5,
+              "95": 2,
+              "96": 1,
+              "97": 1,
+              "98": 1
+            },
+            "maximum": 100,
+            "mean": 83.53125,
+            "minimum": 56,
+            "n": 64,
+            "right_censored": 0,
+            "settled": 64
+          },
+          "reach_audit": [
+            27
+          ],
+          "rule": "E[paid keys after49]>=1 AND E[alias classes after1027]<=1e-6; measured horizons remain mandatory diagnostics, not an independence approximation.",
+          "uniform_survive49": 64
+        },
+        "admitted": true,
+        "opening_conditioned": [
+          {
+            "distinct_tree_mask_cells": 901,
+            "distinct_trie_cells": 918,
+            "known_distinct_cells": 0,
+            "log10_expected_classes_lower": -383.7462249563905,
+            "log10_expected_classes_upper": -363.80598280762183,
+            "method": "Rigorous sequential-colouring bounds, not the inapplicable TC-specific27/82equality. With dprevious neighbours, at most27or1allowed targets among at least83-dchoices. Source-free lower bound uses at least27-daccepted targets among at most83choices. Crib lower bound is0. Linearity over singleton all-text keys requires no key-event independence.",
+            "opening_letters": 0,
+            "previous_neighbour_counts": {
+              "0": 1,
+              "1": 885,
+              "2": 10,
+              "3": 5
+            }
+          },
+          {
+            "distinct_tree_mask_cells": 901,
+            "distinct_trie_cells": 918,
+            "known_distinct_cells": 22,
+            "log10_expected_classes_lower": null,
+            "log10_expected_classes_upper": -395.29598561911837,
+            "method": "Rigorous sequential-colouring bounds, not the inapplicable TC-specific27/82equality. With dprevious neighbours, at most27or1allowed targets among at least83-dchoices. Source-free lower bound uses at least27-daccepted targets among at most83choices. Crib lower bound is0. Linearity over singleton all-text keys requires no key-event independence.",
+            "opening_letters": 12,
+            "previous_neighbour_counts": {
+              "0": 1,
+              "1": 885,
+              "2": 10,
+              "3": 5
+            }
+          },
+          {
+            "distinct_tree_mask_cells": 901,
+            "distinct_trie_cells": 918,
+            "known_distinct_cells": 42,
+            "log10_expected_classes_lower": null,
+            "log10_expected_classes_upper": -423.9232609022977,
+            "method": "Rigorous sequential-colouring bounds, not the inapplicable TC-specific27/82equality. With dprevious neighbours, at most27or1allowed targets among at least83-dchoices. Source-free lower bound uses at least27-daccepted targets among at most83choices. Crib lower bound is0. Linearity over singleton all-text keys requires no key-event independence.",
+            "opening_letters": 24,
+            "previous_neighbour_counts": {
+              "0": 1,
+              "1": 885,
+              "2": 10,
+              "3": 5
+            }
+          }
+        ]
+      },
+      "first_death": null,
+      "id": "TOFFOLI19",
+      "ordered_chain": [
+        "PRINTED_SUPPORT83_AND_NO_DOUBLES_UNDER_OPENING_TREE",
+        "COUNTGATE1141_OPENING_CONDITIONED",
+        "SOURCESAT1151",
+        "COPYCORE1169"
+      ],
+      "status": "ADMITTED",
+      "support": {
+        "artifact": {
+          "bytes": 21470,
+          "path": "generated/m100_1169/admission/TOFFOLI19_FREE.json",
+          "sha256": "1fffe7fe3319385eb22904d7d3c82f6a9cdb09a5a31182ac9b64e16a5bf6e374"
+        },
+        "grammar": "G_FREE",
+        "held_key": true,
+        "metrics": {
+          "S_core": 138,
+          "S_core_defined": 138,
+          "S_full": 331,
+          "certified_positions": 492,
+          "copies_found": 18,
+          "cores": 18,
+          "detected": 21,
+          "doubles": 0,
+          "forks": 36,
+          "labels": 83,
+          "lengths": true,
+          "mask49": true,
+          "max_count": 24,
+          "offsets": [
+            2,
+            3,
+            4,
+            6,
+            8,
+            10
+          ],
+          "pearson": 150.75949367088606
+        },
+        "seconds": 0.15171324997209013,
+        "trials": 1,
+        "verdict": "WITNESS"
+      }
+    },
+    {
+      "first_death": null,
+      "id": "CUTEX13",
+      "monitor": {
+        "attempts": [
+          {
+            "attempt": 0,
+            "cap_seconds": 120.0,
+            "command": [
+              "/Users/vycdev/eyeloop/venv/bin/python",
+              "/Users/vycdev/code/NoitaEyePuzzle-lane3/scripts/m100_1169_admission.py",
+              "CUTEX13",
+              "/Users/vycdev/code/NoitaEyePuzzle-lane3/generated/m100_1169/admission/CUTEX13_result.json"
+            ],
+            "last_errno": 0,
+            "log": {
+              "bytes": 1734,
+              "path": "generated/m100_1169/logs/admission_CUTEX13_0.log",
+              "sha256": "3a3322b31eda9eb6f2a4905154b6e41d6c55cc632bd18956f7f62d044e65fb4b"
+            },
+            "max_consecutive_faults": 0,
+            "memory_cap_bytes": 6442450944,
+            "mode": "libproc",
+            "peak_rss_bytes": 142409728,
+            "reaped": true,
+            "reason": "CHILD_ERROR",
+            "receipt": {
+              "bytes": 615,
+              "path": "generated/m100_1169/logs/admission_CUTEX13_0.monitor.json",
+              "sha256": "6e3a7517e6cb76378fe2fedb934250a2f2485264588044c282a1bf3201f72260"
+            },
+            "returncode": 1,
+            "seconds": 8.660347583005205,
+            "self_report": null,
+            "successful_libproc_samples": 22,
+            "supervisor_returncode": 124,
+            "tag": "admission_CUTEX13",
+            "wait4_rss_bytes": 142409728,
+            "wait4_ru_maxrss": 142409728
+          }
+        ],
+        "final": {
+          "attempt": 0,
+          "cap_seconds": 120.0,
+          "command": [
+            "/Users/vycdev/eyeloop/venv/bin/python",
+            "/Users/vycdev/code/NoitaEyePuzzle-lane3/scripts/m100_1169_admission.py",
+            "CUTEX13",
+            "/Users/vycdev/code/NoitaEyePuzzle-lane3/generated/m100_1169/admission/CUTEX13_result.json"
+          ],
+          "last_errno": 0,
+          "log": {
+            "bytes": 1734,
+            "path": "generated/m100_1169/logs/admission_CUTEX13_0.log",
+            "sha256": "3a3322b31eda9eb6f2a4905154b6e41d6c55cc632bd18956f7f62d044e65fb4b"
+          },
+          "max_consecutive_faults": 0,
+          "memory_cap_bytes": 6442450944,
+          "mode": "libproc",
+          "peak_rss_bytes": 142409728,
+          "reaped": true,
+          "reason": "CHILD_ERROR",
+          "receipt": {
+            "bytes": 615,
+            "path": "generated/m100_1169/logs/admission_CUTEX13_0.monitor.json",
+            "sha256": "6e3a7517e6cb76378fe2fedb934250a2f2485264588044c282a1bf3201f72260"
+          },
+          "returncode": 1,
+          "seconds": 8.660347583005205,
+          "self_report": null,
+          "successful_libproc_samples": 22,
+          "supervisor_returncode": 124,
+          "tag": "admission_CUTEX13",
+          "wait4_rss_bytes": 142409728,
+          "wait4_ru_maxrss": 142409728
+        }
+      },
+      "status": "CAP"
+    },
+    {
+      "COPYCORE1169": {
+        "binding": true,
+        "details": {
+          "bytes": 87310,
+          "path": "generated/m100_1169/admission/POLEFIX17_core.json",
+          "sha256": "8fb78c72de10ea6c75658ac6ee50fa0c5769a476e6ac2cb52062ff842fa2e4b3"
+        },
+        "metrics": {
+          "S_core": 332,
+          "S_core_defined": 395,
+          "S_full": 846,
+          "certified_positions": 510,
+          "copies_found": 18,
+          "cores": 27,
+          "detected": 27,
+          "doubles": 0,
+          "forks": 36,
+          "labels": 83,
+          "lengths": true,
+          "mask49": true,
+          "max_count": 29,
+          "offsets": [
+            2,
+            3,
+            4,
+            6,
+            8,
+            10
+          ],
+          "pearson": 173.5501460564751
+        },
+        "passed": true,
+        "score": 332,
+        "source_selected_without_copy_score": true
+      },
+      "SOURCESAT1151": {
+        "artifact": {
+          "bytes": 49471,
+          "path": "generated/m100_1169/admission/POLEFIX17_NAT.json",
+          "sha256": "58a06350f31d9a056b191bd295358206a5ca946bf81bbfe35529de17190d8a4f"
+        },
+        "grammar": "G_NAT",
+        "metrics": {
+          "S_core": 332,
+          "S_core_defined": 395,
+          "S_full": 846,
+          "certified_positions": 510,
+          "copies_found": 18,
+          "cores": 27,
+          "detected": 27,
+          "doubles": 0,
+          "forks": 36,
+          "labels": 83,
+          "lengths": true,
+          "mask49": true,
+          "max_count": 29,
+          "offsets": [
+            2,
+            3,
+            4,
+            6,
+            8,
+            10
+          ],
+          "pearson": 173.5501460564751
+        },
+        "nodes": 373,
+        "scope": "Exact full grammar/key/source witness; held uniform key not redrawn.",
+        "seconds": 2.3371176670189016,
+        "trials": 2,
+        "verdict": "WITNESS"
+      },
+      "count": {
+        "COUNTGATE1141": {
+          "N": 177278121356160474500473255263998346371626331523159666001836231529,
+          "admitted": true,
+          "alias_classes": 177278121356160474500473255263998346371626331523159666001836231529,
+          "aliases_per_class": 1,
+          "conditional_fixed_cells": {},
+          "conditioning": "No fixed numeric glyph cells if empty; same seed replay is then intentionally identical. Labelling-invariant admission does not fix numeric glyphs.",
+          "exact_reach": 27,
+          "expected_random_alias_classes1027": {
+            "expression": "177278121356160474500473255263998346371626331523159666001836231529*(27/83)^1027",
+            "log10": -435.6339599381614,
+            "value": null
+          },
+          "expected_random_survivors49": {
+            "expression": "177278121356160474500473255263998346371626331523159666001836231529*(27/83)^49",
+            "log10": 41.35065305814926,
+            "value": 2.2420900850498527e+41
+          },
+          "horizons": [
+            {
+              "conditioned": 100,
+              "seed": 1169213000,
+              "unconditioned": 100
+            },
+            {
+              "conditioned": 112,
+              "seed": 1169213001,
+              "unconditioned": 112
+            },
+            {
+              "conditioned": 100,
+              "seed": 1169213002,
+              "unconditioned": 100
+            },
+            {
+              "conditioned": 107,
+              "seed": 1169213003,
+              "unconditioned": 107
+            },
+            {
+              "conditioned": 112,
+              "seed": 1169213004,
+              "unconditioned": 112
+            },
+            {
+              "conditioned": 120,
+              "seed": 1169213005,
+              "unconditioned": 120
+            },
+            {
+              "conditioned": 101,
+              "seed": 1169213006,
+              "unconditioned": 101
+            },
+            {
+              "conditioned": 102,
+              "seed": 1169213007,
+              "unconditioned": 102
+            },
+            {
+              "conditioned": 107,
+              "seed": 1169213008,
+              "unconditioned": 107
+            },
+            {
+              "conditioned": 103,
+              "seed": 1169213009,
+              "unconditioned": 103
+            },
+            {
+              "conditioned": 99,
+              "seed": 1169213010,
+              "unconditioned": 99
+            },
+            {
+              "conditioned": 107,
+              "seed": 1169213011,
+              "unconditioned": 107
+            },
+            {
+              "conditioned": 104,
+              "seed": 1169213012,
+              "unconditioned": 104
+            },
+            {
+              "conditioned": 106,
+              "seed": 1169213013,
+              "unconditioned": 106
+            },
+            {
+              "conditioned": 99,
+              "seed": 1169213014,
+              "unconditioned": 99
+            },
+            {
+              "conditioned": 103,
+              "seed": 1169213015,
+              "unconditioned": 103
+            },
+            {
+              "conditioned": 117,
+              "seed": 1169213016,
+              "unconditioned": 117
+            },
+            {
+              "conditioned": 99,
+              "seed": 1169213017,
+              "unconditioned": 99
+            },
+            {
+              "conditioned": 101,
+              "seed": 1169213018,
+              "unconditioned": 101
+            },
+            {
+              "conditioned": 101,
+              "seed": 1169213019,
+              "unconditioned": 101
+            },
+            {
+              "conditioned": 102,
+              "seed": 1169213020,
+              "unconditioned": 102
+            },
+            {
+              "conditioned": 106,
+              "seed": 1169213021,
+              "unconditioned": 106
+            },
+            {
+              "conditioned": 99,
+              "seed": 1169213022,
+              "unconditioned": 99
+            },
+            {
+              "conditioned": 100,
+              "seed": 1169213023,
+              "unconditioned": 100
+            },
+            {
+              "conditioned": 99,
+              "seed": 1169213024,
+              "unconditioned": 99
+            },
+            {
+              "conditioned": 118,
+              "seed": 1169213025,
+              "unconditioned": 118
+            },
+            {
+              "conditioned": 108,
+              "seed": 1169213026,
+              "unconditioned": 108
+            },
+            {
+              "conditioned": 103,
+              "seed": 1169213027,
+              "unconditioned": 103
+            },
+            {
+              "conditioned": 99,
+              "seed": 1169213028,
+              "unconditioned": 99
+            },
+            {
+              "conditioned": 93,
+              "seed": 1169213029,
+              "unconditioned": 93
+            },
+            {
+              "conditioned": 111,
+              "seed": 1169213030,
+              "unconditioned": 111
+            },
+            {
+              "conditioned": 93,
+              "seed": 1169213031,
+              "unconditioned": 93
+            },
+            {
+              "conditioned": 99,
+              "seed": 1169213032,
+              "unconditioned": 99
+            },
+            {
+              "conditioned": 112,
+              "seed": 1169213033,
+              "unconditioned": 112
+            },
+            {
+              "conditioned": 107,
+              "seed": 1169213034,
+              "unconditioned": 107
+            },
+            {
+              "conditioned": 103,
+              "seed": 1169213035,
+              "unconditioned": 103
+            },
+            {
+              "conditioned": 100,
+              "seed": 1169213036,
+              "unconditioned": 100
+            },
+            {
+              "conditioned": 103,
+              "seed": 1169213037,
+              "unconditioned": 103
+            },
+            {
+              "conditioned": 108,
+              "seed": 1169213038,
+              "unconditioned": 108
+            },
+            {
+              "conditioned": 104,
+              "seed": 1169213039,
+              "unconditioned": 104
+            },
+            {
+              "conditioned": 85,
+              "seed": 1169213040,
+              "unconditioned": 85
+            },
+            {
+              "conditioned": 99,
+              "seed": 1169213041,
+              "unconditioned": 99
+            },
+            {
+              "conditioned": 101,
+              "seed": 1169213042,
+              "unconditioned": 101
+            },
+            {
+              "conditioned": 99,
+              "seed": 1169213043,
+              "unconditioned": 99
+            },
+            {
+              "conditioned": 102,
+              "seed": 1169213044,
+              "unconditioned": 102
+            },
+            {
+              "conditioned": 101,
+              "seed": 1169213045,
+              "unconditioned": 101
+            },
+            {
+              "conditioned": 104,
+              "seed": 1169213046,
+              "unconditioned": 104
+            },
+            {
+              "conditioned": 101,
+              "seed": 1169213047,
+              "unconditioned": 101
+            },
+            {
+              "conditioned": 102,
+              "seed": 1169213048,
+              "unconditioned": 102
+            },
+            {
+              "conditioned": 99,
+              "seed": 1169213049,
+              "unconditioned": 99
+            },
+            {
+              "conditioned": 103,
+              "seed": 1169213050,
+              "unconditioned": 103
+            },
+            {
+              "conditioned": 99,
+              "seed": 1169213051,
+              "unconditioned": 99
+            },
+            {
+              "conditioned": 104,
+              "seed": 1169213052,
+              "unconditioned": 104
+            },
+            {
+              "conditioned": 93,
+              "seed": 1169213053,
+              "unconditioned": 93
+            },
+            {
+              "conditioned": 104,
+              "seed": 1169213054,
+              "unconditioned": 104
+            },
+            {
+              "conditioned": 100,
+              "seed": 1169213055,
+              "unconditioned": 100
+            },
+            {
+              "conditioned": 108,
+              "seed": 1169213056,
+              "unconditioned": 108
+            },
+            {
+              "conditioned": 99,
+              "seed": 1169213057,
+              "unconditioned": 99
+            },
+            {
+              "conditioned": 99,
+              "seed": 1169213058,
+              "unconditioned": 99
+            },
+            {
+              "conditioned": 103,
+              "seed": 1169213059,
+              "unconditioned": 103
+            },
+            {
+              "conditioned": 106,
+              "seed": 1169213060,
+              "unconditioned": 106
+            },
+            {
+              "conditioned": 103,
+              "seed": 1169213061,
+              "unconditioned": 103
+            },
+            {
+              "conditioned": 102,
+              "seed": 1169213062,
+              "unconditioned": 102
+            },
+            {
+              "conditioned": 99,
+              "seed": 1169213063,
+              "unconditioned": 99
+            }
+          ],
+          "label": "POLEFIX17",
+          "maximum_horizon": 1027,
+          "mechanical_bits": 216.75134066579545,
+          "mechanical_count": 177278121356160474500473255263998346371626331523159666001836231529,
+          "naming_bits": 0.0,
+          "naming_count": 1,
+          "proof": {
+            "aliases": {
+              "alias_size_histogram": {
+                "1": 6889
+              },
+              "all_text_classes_per_phase": 6889,
+              "nominal_per_phase": 6889,
+              "proof": "Complete 27-letter image census; each phase occurs before clock49. Distinct 27-tuples are distinguished by one plaintext letter at that phase."
+            },
+            "opening": "Common bijection at every opening clock preserves the complete source tree and mask; at most four earlier root neighbours each forbid one of27 ranks. No prefix/carry primer. Naming is fixed explicitly; no gauge quotient pays for arbitrary unknown naming.",
+            "reach": "All four constructions are83-point permutations. Thus exactly27nextglyphs for every fixed key and prefix. This is not an averaged reachable count."
+          },
+          "random_conditioned": {
+            "band95": [
+              93,
+              117
+            ],
+            "histogram": {
+              "100": 5,
+              "101": 6,
+              "102": 5,
+              "103": 8,
+              "104": 5,
+              "106": 3,
+              "107": 4,
+              "108": 3,
+              "111": 1,
+              "112": 3,
+              "117": 1,
+              "118": 1,
+              "120": 1,
+              "85": 1,
+              "93": 3,
+              "99": 14
+            },
+            "maximum": 120,
+            "mean": 102.84375,
+            "minimum": 85,
+            "n": 64,
+            "right_censored": 0,
+            "settled": 64
+          },
+          "random_unconditioned": {
+            "band95": [
+              93,
+              117
+            ],
+            "histogram": {
+              "100": 5,
+              "101": 6,
+              "102": 5,
+              "103": 8,
+              "104": 5,
+              "106": 3,
+              "107": 4,
+              "108": 3,
+              "111": 1,
+              "112": 3,
+              "117": 1,
+              "118": 1,
+              "120": 1,
+              "85": 1,
+              "93": 3,
+              "99": 14
+            },
+            "maximum": 120,
+            "mean": 102.84375,
+            "minimum": 85,
+            "n": 64,
+            "right_censored": 0,
+            "settled": 64
+          },
+          "reach_audit": [
+            27
+          ],
+          "rule": "E[paid keys after49]>=1 AND E[alias classes after1027]<=1e-6; measured horizons remain mandatory diagnostics, not an independence approximation.",
+          "uniform_survive49": 64
+        },
+        "admitted": true,
+        "opening_conditioned": [
+          {
+            "distinct_tree_mask_cells": 901,
+            "distinct_trie_cells": 918,
+            "known_distinct_cells": 0,
+            "log10_expected_classes_lower": -389.27747307644324,
+            "log10_expected_classes_upper": -369.33723092767445,
+            "method": "Rigorous sequential-colouring bounds, not the inapplicable TC-specific27/82equality. With dprevious neighbours, at most27or1allowed targets among at least83-dchoices. Source-free lower bound uses at least27-daccepted targets among at most83choices. Crib lower bound is0. Linearity over singleton all-text keys requires no key-event independence.",
+            "opening_letters": 0,
+            "previous_neighbour_counts": {
+              "0": 1,
+              "1": 885,
+              "2": 10,
+              "3": 5
+            }
+          },
+          {
+            "distinct_tree_mask_cells": 901,
+            "distinct_trie_cells": 918,
+            "known_distinct_cells": 22,
+            "log10_expected_classes_lower": null,
+            "log10_expected_classes_upper": -400.8272337391708,
+            "method": "Rigorous sequential-colouring bounds, not the inapplicable TC-specific27/82equality. With dprevious neighbours, at most27or1allowed targets among at least83-dchoices. Source-free lower bound uses at least27-daccepted targets among at most83choices. Crib lower bound is0. Linearity over singleton all-text keys requires no key-event independence.",
+            "opening_letters": 12,
+            "previous_neighbour_counts": {
+              "0": 1,
+              "1": 885,
+              "2": 10,
+              "3": 5
+            }
+          },
+          {
+            "distinct_tree_mask_cells": 901,
+            "distinct_trie_cells": 918,
+            "known_distinct_cells": 42,
+            "log10_expected_classes_lower": null,
+            "log10_expected_classes_upper": -429.4545090223503,
+            "method": "Rigorous sequential-colouring bounds, not the inapplicable TC-specific27/82equality. With dprevious neighbours, at most27or1allowed targets among at least83-dchoices. Source-free lower bound uses at least27-daccepted targets among at most83choices. Crib lower bound is0. Linearity over singleton all-text keys requires no key-event independence.",
+            "opening_letters": 24,
+            "previous_neighbour_counts": {
+              "0": 1,
+              "1": 885,
+              "2": 10,
+              "3": 5
+            }
+          }
+        ]
+      },
+      "first_death": null,
+      "id": "POLEFIX17",
+      "ordered_chain": [
+        "PRINTED_SUPPORT83_AND_NO_DOUBLES_UNDER_OPENING_TREE",
+        "COUNTGATE1141_OPENING_CONDITIONED",
+        "SOURCESAT1151",
+        "COPYCORE1169"
+      ],
+      "status": "ADMITTED",
+      "support": {
+        "artifact": {
+          "bytes": 21415,
+          "path": "generated/m100_1169/admission/POLEFIX17_FREE.json",
+          "sha256": "dfb41e98f7c2e3abd81b0e9d5787c70be484afbb047cdb4523747ac55280f1ee"
+        },
+        "grammar": "G_FREE",
+        "held_key": true,
+        "metrics": {
+          "S_core": 209,
+          "S_core_defined": 225,
+          "S_full": 550,
+          "certified_positions": 525,
+          "copies_found": 18,
+          "cores": 21,
+          "detected": 24,
+          "doubles": 0,
+          "forks": 36,
+          "labels": 83,
+          "lengths": true,
+          "mask49": true,
+          "max_count": 27,
+          "offsets": [
+            2,
+            3,
+            4,
+            6,
+            8,
+            10
+          ],
+          "pearson": 139.92989289191814
+        },
+        "seconds": 0.7840723340050317,
+        "trials": 1,
+        "verdict": "WITNESS"
+      }
+    },
+    {
+      "first_death": "PRINTED_SUPPORT83",
+      "id": "NEGABASE32",
+      "maximum_labels": 32,
+      "proof": "Every printed rank stays in the declared fixed alphabet for every key, source and reset. One fixed injective embedding cannot enlarge it. Later screens not reached; no bound transferred to repacked or clock-changing variants.",
+      "status": "EXACT_SUPPORT_DEATH"
+    },
+    {
+      "first_death": "PRINTED_SUPPORT83",
+      "id": "PELL3",
+      "maximum_labels": 3,
+      "proof": "Every printed rank stays in the declared fixed alphabet for every key, source and reset. One fixed injective embedding cannot enlarge it. Later screens not reached; no bound transferred to repacked or clock-changing variants.",
+      "status": "EXACT_SUPPORT_DEATH"
+    },
+    {
+      "first_death": "PRINTED_SUPPORT83",
+      "id": "COXETER5",
+      "maximum_labels": 5,
+      "proof": "Every printed rank stays in the declared fixed alphabet for every key, source and reset. One fixed injective embedding cannot enlarge it. Later screens not reached; no bound transferred to repacked or clock-changing variants.",
+      "status": "EXACT_SUPPORT_DEATH"
+    },
+    {
+      "first_death": "PRINTED_SUPPORT83",
+      "id": "FUBINI5",
+      "maximum_labels": 5,
+      "proof": "Every printed rank stays in the declared fixed alphabet for every key, source and reset. One fixed injective embedding cannot enlarge it. Later screens not reached; no bound transferred to repacked or clock-changing variants.",
+      "status": "EXACT_SUPPORT_DEATH"
+    },
+    {
+      "first_death": "PRINTED_SUPPORT83",
+      "id": "NCROSS6",
+      "maximum_labels": 6,
+      "proof": "Every printed rank stays in the declared fixed alphabet for every key, source and reset. One fixed injective embedding cannot enlarge it. Later screens not reached; no bound transferred to repacked or clock-changing variants.",
+      "status": "EXACT_SUPPORT_DEATH"
+    },
+    {
+      "first_death": "PRINTED_SUPPORT83",
+      "id": "FUSS2",
+      "maximum_labels": 2,
+      "proof": "Every printed rank stays in the declared fixed alphabet for every key, source and reset. One fixed injective embedding cannot enlarge it. Later screens not reached; no bound transferred to repacked or clock-changing variants.",
+      "status": "EXACT_SUPPORT_DEATH"
+    },
+    {
+      "first_death": "PRINTED_SUPPORT83",
+      "id": "GOLAY81",
+      "maximum_labels": 81,
+      "proof": "Every printed rank stays in the declared fixed alphabet for every key, source and reset. One fixed injective embedding cannot enlarge it. Later screens not reached; no bound transferred to repacked or clock-changing variants.",
+      "status": "EXACT_SUPPORT_DEATH"
+    },
+    {
+      "first_death": "PRINTED_SUPPORT83",
+      "id": "HAMMING64",
+      "maximum_labels": 64,
+      "proof": "Every printed rank stays in the declared fixed alphabet for every key, source and reset. One fixed injective embedding cannot enlarge it. Later screens not reached; no bound transferred to repacked or clock-changing variants.",
+      "status": "EXACT_SUPPORT_DEATH"
+    },
+    {
+      "first_death": "PRINTED_SUPPORT83",
+      "id": "FANOEDGE7",
+      "maximum_labels": 7,
+      "proof": "Every printed rank stays in the declared fixed alphabet for every key, source and reset. One fixed injective embedding cannot enlarge it. Later screens not reached; no bound transferred to repacked or clock-changing variants.",
+      "status": "EXACT_SUPPORT_DEATH"
+    },
+    {
+      "first_death": "PRINTED_SUPPORT83",
+      "id": "INVERSEQUENCE5",
+      "maximum_labels": 5,
+      "proof": "Every printed rank stays in the declared fixed alphabet for every key, source and reset. One fixed injective embedding cannot enlarge it. Later screens not reached; no bound transferred to repacked or clock-changing variants.",
+      "status": "EXACT_SUPPORT_DEATH"
+    }
+  ]
+}
