@@ -1,0 +1,75 @@
+{
+  "all_owned_children_reaped": true,
+  "leaf_receipt": {
+    "command": [
+      "/Users/vycdev/eyeloop/venv/bin/python",
+      "-B",
+      "/Users/vycdev/code/NoitaEyePuzzle-lane3/generated/pc1166/tmp/review_dummy_leaf.py"
+    ],
+    "libproc_samples": 5,
+    "libproc_short_reads": 0,
+    "log": {
+      "bytes": 0,
+      "path": "generated/pc1166/outputs/review_dummy_leaf.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "memory_cap_bytes": 6442450944,
+    "monitor": "libproc own child with child self RSS guard and wait4 fallback",
+    "outer_capped": false,
+    "peak_rss_bytes": 12894208,
+    "reaped": true,
+    "reason": null,
+    "returncode": -9,
+    "seconds": 1.277070874988567
+  },
+  "no_Eye_import": true,
+  "normal": {
+    "command": [
+      "/Users/vycdev/eyeloop/venv/bin/python",
+      "-B",
+      "scripts/pc1166_review_worker.py",
+      "/Users/vycdev/code/NoitaEyePuzzle-lane3/generated/pc1166/inputs/review_control.json",
+      "/Users/vycdev/code/NoitaEyePuzzle-lane3/generated/pc1166/outputs/review_control.json"
+    ],
+    "libproc_samples": 4,
+    "libproc_short_reads": 0,
+    "log": {
+      "bytes": 0,
+      "path": "generated/pc1166/outputs/review_control.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "memory_cap_bytes": 6442450944,
+    "monitor": "libproc own child with child self RSS guard and wait4 fallback",
+    "outer_capped": false,
+    "peak_rss_bytes": 40075264,
+    "reaped": true,
+    "reason": null,
+    "returncode": 0,
+    "seconds": 0.9130238750367425
+  },
+  "normal_correct": 1027,
+  "owned_leaf_stop": {
+    "command": [
+      "/Users/vycdev/eyeloop/venv/bin/python",
+      "-B",
+      "/Users/vycdev/code/NoitaEyePuzzle-lane3/generated/pc1166/tmp/review_dummy_parent.py"
+    ],
+    "libproc_samples": 6,
+    "libproc_short_reads": 0,
+    "log": {
+      "bytes": 0,
+      "path": "generated/pc1166/outputs/review_dummy_parent.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "memory_cap_bytes": 6442450944,
+    "monitor": "libproc own child with child self RSS guard and wait4 fallback",
+    "outer_capped": false,
+    "peak_rss_bytes": 26116096,
+    "reaped": true,
+    "reason": null,
+    "returncode": 0,
+    "seconds": 1.5497693329816684
+  },
+  "search_core_unchanged": true,
+  "status": "PASS"
+}

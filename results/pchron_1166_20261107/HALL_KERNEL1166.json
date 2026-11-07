@@ -1,0 +1,71 @@
+{
+  "Hall_deficit_domains": [
+    [
+      0,
+      1
+    ],
+    [
+      0,
+      1
+    ],
+    [
+      0,
+      1
+    ]
+  ],
+  "build_call": {
+    "command": [
+      "clang++",
+      "-std=c++17",
+      "-O2",
+      "scripts/pc1166_hall_control.cpp",
+      "-o",
+      "/Users/vycdev/code/NoitaEyePuzzle-lane3/generated/pc1166/hall_control"
+    ],
+    "libproc_samples": 26,
+    "libproc_short_reads": 0,
+    "log": {
+      "bytes": 2422,
+      "path": "generated/pc1166/outputs/hall_control_build.log",
+      "sha256": "3bbb1bdc7e87066ebbbdc47242a05047c890f16c531c9645f1a07e9db398c5b6"
+    },
+    "memory_cap_bytes": 6442450944,
+    "monitor": "libproc own child with child self RSS guard and wait4 fallback",
+    "outer_capped": false,
+    "peak_rss_bytes": 151764992,
+    "reaped": true,
+    "reason": null,
+    "returncode": 0,
+    "seconds": 5.864458416996058
+  },
+  "domain_triples": 29791,
+  "full_decoder_mutant": "Noninjective SAT fault retained separately in CONTROLS1166",
+  "kernel_call": {
+    "command": [
+      "/Users/vycdev/code/NoitaEyePuzzle-lane3/generated/pc1166/hall_control"
+    ],
+    "libproc_samples": 2,
+    "libproc_short_reads": 0,
+    "log": {
+      "bytes": 268,
+      "path": "generated/pc1166/outputs/hall_control.log",
+      "sha256": "2ebb8fbabdef72eab5c7645a50d7fe4903d433b4600459ada63773698c23dc42"
+    },
+    "memory_cap_bytes": 6442450944,
+    "monitor": "libproc own child with child self RSS guard and wait4 fallback",
+    "outer_capped": false,
+    "peak_rss_bytes": 1884160,
+    "reaped": true,
+    "reason": null,
+    "returncode": 0,
+    "seconds": 0.5418457079795189
+  },
+  "matching_disabled_partial_domain_verdict": "ACCEPTED",
+  "production_partial_domain_verdict": "REJECTED",
+  "production_source": {
+    "bytes": 12792,
+    "path": "scripts/pc1166_solver.cpp",
+    "sha256": "532d32fa56169d32b150390a9f6dafbb9da439cddacbe0e48c7b40f0ed7c92e6"
+  },
+  "status": "PASS"
+}
