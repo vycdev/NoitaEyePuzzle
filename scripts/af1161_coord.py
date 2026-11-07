@@ -6,7 +6,12 @@ def verify(maps,coordinates,actions,n=83):
     return all(1<=a<n and 0<=b<n and all(coordinates[v]==(a*coordinates[u]+b)%n for u,v in edges) for edges,(a,b) in zip(maps,actions))
 def solve(spec):
     from ortools.sat.python import cp_model as cp
-    n=spec.get('n',83);maps=spec['maps'];m=cp.CpModel();X=[m.NewIntVar(0,n-1,f'X{g}') for g in range(n)];m.AddAllDifferent(X)
+    n=spec.get('n',83)
+    if 'maps' in spec:maps=spec['maps']
+    else:
+        from af1161_nulls import independent_detect
+        hits=independent_detect(spec['ciphertext']);maps=[h['arrows'] for h in hits]
+    m=cp.CpModel();X=[m.NewIntVar(0,n-1,f'X{g}') for g in range(n)];m.AddAllDifferent(X)
     moved=next(((u,v) for edges in maps for u,v in edges if u!=v),None)
     anchors=moved or (0,1);m.Add(X[anchors[0]]==0);m.Add(X[anchors[1]]==1)
     acts=[]

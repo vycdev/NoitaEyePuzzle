@@ -163,5 +163,20 @@ def bitset_decode(spec):
 
 def main():
     spec=read(sys.argv[1]);tick=time.monotonic();fn=cp_decode if spec.get('encoding','CP')=='CP' else bitset_decode
-    o=fn(spec);o['seconds']=time.monotonic()-tick;write(sys.argv[2],o)
+    o=fn(spec)
+    if o['status']=='UNSAT' and spec.get('first_death'):
+        # The same call budget covers full legality and exact prefix search.
+        total=sum(map(len,spec['ciphertext']));lo=0;hi=total;settled=True
+        while hi-lo>1:
+            remaining=spec.get('seconds',600)-(time.monotonic()-tick)
+            if remaining<=0:settled=False;break
+            mid=(lo+hi)//2;sub=dict(spec);sub['seconds']=remaining;sub['first_death']=False;sub['ciphertext']=[];left=mid
+            for row in spec['ciphertext']:
+                count=min(left,len(row));sub['ciphertext'].append(row[:count]);left-=count
+            z=fn(sub)
+            if z['status']=='UNSAT':hi=mid
+            elif z['status']=='SAT':lo=mid
+            else:settled=False;break
+        o['first_death']=hi if settled else None;o['first_death_certified']=settled
+    o['seconds']=time.monotonic()-tick;write(sys.argv[2],o)
 if __name__=='__main__':main()
