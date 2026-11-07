@@ -4,7 +4,9 @@ from fg1179_eye import *
 def pilot_rate():
  rows=[x for r in read(R/'POWER1179.json')['rows']if r['name']=='POLEFIX17'for x in r['rows']if x['id']!='TRUE']
  pf=sum(x['filter'].get('seconds',15)for x in rows)/max(1,len(rows));surv=sum(x['filter']['status']!='UNSAT'for x in rows)/max(1,len(rows))
- return dict(entries=len(rows),prefilter_seconds=pf,survivor_fraction=surv,full_survivor_charge_seconds=615,cost=pf+surv*615,interpretation='Conservative conditional forecast from exposed wrong-entry controls, not a population bound; every actual survivor gets unchanged600internal/615outer.')
+ prior=read(ROOT/'results/polegate_1178_20261107/PILOT_BUDGET_BOUND1178.json')
+ charged_pf=max(pf,prior['filter_seconds_per_entry']);charged_surv=max(surv,prior['fraction'])
+ return dict(entries=len(rows),own_prefilter_seconds=pf,own_survivor_fraction=surv,prefilter_seconds=charged_pf,survivor_fraction=charged_surv,prior=pin(ROOT/'results/polegate_1178_20261107/PILOT_BUDGET_BOUND1178.json'),full_survivor_charge_seconds=615,cost=charged_pf+charged_surv*615,interpretation='Conditional forecast takes the larger of own exposed wrong-form rates and pushed1178decoy rates, with615s charged per survivor. This is not a population bound; every actual survivor gets unchanged600internal/615outer.')
 
 def run_pole(boundary=11100,continuation=False):
  clock('stage4_before'if not continuation else'pole_continuation_before');ct=packet();real=read(G/'menu/real.json');decoy=read(G/'menu/decoy.json');ix=read(G/'menu/parent_order.json')[:48]
