@@ -8,8 +8,8 @@ def main():
   src=R/name;dst=R/('INITIAL_CLOSE_'+name);assert not dst.exists();dst.write_bytes(src.read_bytes());snapshots.append(pin(dst))
  note=ROOT/'notes/EMDEC_20261107.md';np=G/'tmp/EMDEC_initial_close.md';np.write_bytes(note.read_bytes());snapshots.append(pin(np))
  subprocess.run([PY,'scripts/em1170_full40.py'],check=True);control=read(R/'CONTROLS_FULL40_1170.json');assert control['status']=='PASS'
- m=child('scripts/em1170_replay.py',[],120,'full40_final_replay')
- if m['reason'] in ('TIME','MEMORY'):m=child('scripts/em1170_replay.py',[],600,'full40_final_replay_rerun')
+ m=child('scripts/em1170_replay_json.py',[],120,'full40_final_replay')
+ if m['reason'] in ('TIME','MEMORY'):m=child('scripts/em1170_replay_json.py',[],600,'full40_final_replay_rerun')
  assert m['reason']=='EXIT'
  m=child('scripts/em1170_resources.py',[],120,'resources_full40');assert m['reason']=='EXIT'
  rows=[json.loads(x) for x in (R/'CHILDREN1170.jsonl').read_text().splitlines()];resource=read(R/'RESOURCES1170.json');resource.update(children=len(rows),all_children_reaped=all(x['reaped'] for x in rows),monitor_faults=sum(x['reason']=='MONITOR_FAULT' for x in rows),monitor_reasons=dict(collections.Counter(x['reason'] for x in rows)),peak_all_bytes=max(x['peak_rss_bytes'] for x in rows),peak_production_bytes=max(x['peak_rss_bytes'] for x in rows if not x['tag'].startswith('preflight')),receipt_utc=dt.datetime.now(dt.timezone.utc).isoformat(),awake_seconds=(dt.datetime.now(dt.timezone.utc)-START).total_seconds());write(R/'RESOURCES1170.json',resource)

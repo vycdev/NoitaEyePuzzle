@@ -1,0 +1,21 @@
+{
+  "frozen_sources_unchanged": true,
+  "initial_log": {
+    "bytes": 1839,
+    "path": "generated/em1170/logs/final_replay_0.log",
+    "sha256": "c797aeb826f9c94385c31f568308ed66a8b131d50a48caa0d9448c1c41efc1d0"
+  },
+  "initial_monitor": {
+    "bytes": 488,
+    "path": "generated/em1170/logs/final_replay_0.monitor.json",
+    "sha256": "a4f82cb1bef1af135e6c356af8fbd872aaeedaf078d1c254a985a7619d4e963d"
+  },
+  "kind": "REPLAY_IMPLEMENTATION_CORRECTION",
+  "new_verifier": {
+    "bytes": 863,
+    "path": "scripts/em1170_replay_json.py",
+    "sha256": "032a3658935bb9d749bb42a75ecf65bf20f55727bee48c5178da6985303a05ae"
+  },
+  "reason": "The parent-null constructor returns tuple runs; stored JSON reloads them as lists. The frozen replay used Python object equality. The corrected verifier compares the full canonical JSON object, including exact ciphertext and every metadata check.",
+  "solver_or_generator_changed": false
+}
