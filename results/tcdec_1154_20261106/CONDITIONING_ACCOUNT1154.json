@@ -1,0 +1,236 @@
+{
+  "crib_price_scope": "Specified, compatible crib letters, not a fitted menu. Conditional on key acceptance the source trie is uniform: nonfork fixed letters cost1/27 and c specified distinct children at a fork cost1/(27)_c. Unknown opening guesses and menus still need their own fair price. These are counting diagnostics, not powered L* values.",
+  "crib_prices": [
+    {
+      "TC4_log10_expected_classes": 11.538041073079683,
+      "known_children_per_fork": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "known_nonfork_cells": 0,
+      "label": "R2",
+      "log10_crib_match_probability": 0.0,
+      "supplied_body_cells": 0,
+      "unique_trie_cells": 0
+    },
+    {
+      "TC4_log10_expected_classes": -44.202550725069365,
+      "known_children_per_fork": [
+        0,
+        0,
+        2,
+        3,
+        2
+      ],
+      "known_nonfork_cells": 32,
+      "label": "R1_L12",
+      "log10_crib_match_probability": -55.74059179814905,
+      "supplied_body_cells": 108,
+      "unique_trie_cells": 39
+    },
+    {
+      "TC4_log10_expected_classes": -141.48547251620536,
+      "known_children_per_fork": [
+        0,
+        3,
+        2,
+        3,
+        2
+      ],
+      "known_nonfork_cells": 97,
+      "label": "R1_L24",
+      "log10_crib_match_probability": -153.02351358928505,
+      "supplied_body_cells": 216,
+      "unique_trie_cells": 107
+    },
+    {
+      "TC4_log10_expected_classes": -463.4925052803024,
+      "known_children_per_fork": [
+        3,
+        3,
+        2,
+        3,
+        2
+      ],
+      "known_nonfork_cells": 319,
+      "label": "R1_L49",
+      "log10_crib_match_probability": -475.0305463533821,
+      "supplied_body_cells": 441,
+      "unique_trie_cells": 332
+    },
+    {
+      "TC4_log10_expected_classes": -19.93557132222987,
+      "known_children_per_fork": [
+        0,
+        0,
+        1,
+        1,
+        2
+      ],
+      "known_nonfork_cells": 18,
+      "label": "OPEN_L12",
+      "log10_crib_match_probability": -31.47361239530955,
+      "supplied_body_cells": 91,
+      "unique_trie_cells": 22
+    },
+    {
+      "TC4_log10_expected_classes": -48.56284660540962,
+      "known_children_per_fork": [
+        0,
+        0,
+        1,
+        1,
+        2
+      ],
+      "known_nonfork_cells": 38,
+      "label": "OPEN_L24",
+      "log10_crib_match_probability": -60.1008876784893,
+      "supplied_body_cells": 151,
+      "unique_trie_cells": 42
+    },
+    {
+      "TC4_log10_expected_classes": -1302.271671077469,
+      "known_children_per_fork": [
+        3,
+        3,
+        2,
+        3,
+        2
+      ],
+      "known_nonfork_cells": 905,
+      "label": "R0",
+      "log10_crib_match_probability": -1313.8097121505486,
+      "supplied_body_cells": 1027,
+      "unique_trie_cells": 918
+    }
+  ],
+  "duplicate_body_cells": 109,
+  "fixed_key_probability": "(27/83)*(27/82)^917*((26/81)/(27/82))^5*((25/80)/(27/82))^3",
+  "fork_sizes": [
+    2,
+    3,
+    3,
+    2,
+    3
+  ],
+  "full": [
+    {
+      "log10_iid_expected_classes1027": -200.81960454399342,
+      "log10_opening_conditioned_expected_global_map_classes": -142.9548422790404,
+      "log10_paid_keys": 300.0630105349545,
+      "radius": 2
+    },
+    {
+      "log10_iid_expected_classes1027": -46.32672119187333,
+      "log10_opening_conditioned_expected_global_map_classes": 11.538041073079683,
+      "log10_paid_keys": 454.5558938870746,
+      "radius": 4
+    },
+    {
+      "log10_iid_expected_classes1027": 97.0588106400192,
+      "log10_opening_conditioned_expected_global_map_classes": 154.92357290497222,
+      "log10_paid_keys": 597.9414257189671,
+      "radius": 6
+    }
+  ],
+  "log10_fixed_key_probability": -443.0178528139949,
+  "original_iid_recount_unchanged": true,
+  "posthoc_accounting_only": true,
+  "proof": "For a fixed legal key, each accepted prefix admits27nextglyphs and excludes the preceding glyph. Uniform no-double generation therefore accepts27/82, not27/83, at non-root draws. At a shared-state fork, k previously accepted distinct siblings remove k accepted glyphs and k generator choices, giving(27-k)/(82-k). Equal reset histories reuse the same constraint. Each named key is a singleton all-finite-source encryption-map class, so linearity givesK*p without assuming independent key events.",
+  "reduced_packet_checks": [
+    {
+      "accepted": 16,
+      "conditional_packets": 216,
+      "crib_counts": {
+        "0": 16,
+        "1": 8,
+        "2": 4,
+        "3": 1
+      },
+      "n": 4,
+      "probability": "2/27",
+      "seed": 1154009000,
+      "source_letters": 2
+    },
+    {
+      "accepted": 16,
+      "conditional_packets": 216,
+      "crib_counts": {
+        "0": 16,
+        "1": 8,
+        "2": 4,
+        "3": 1
+      },
+      "n": 4,
+      "probability": "2/27",
+      "seed": 1154009001,
+      "source_letters": 2
+    },
+    {
+      "accepted": 16,
+      "conditional_packets": 960,
+      "crib_counts": {
+        "0": 16,
+        "1": 8,
+        "2": 4,
+        "3": 1
+      },
+      "n": 5,
+      "probability": "1/60",
+      "seed": 1154009002,
+      "source_letters": 2
+    },
+    {
+      "accepted": 16,
+      "conditional_packets": 960,
+      "crib_counts": {
+        "0": 16,
+        "1": 8,
+        "2": 4,
+        "3": 1
+      },
+      "n": 5,
+      "probability": "1/60",
+      "seed": 1154009003,
+      "source_letters": 2
+    },
+    {
+      "accepted": 16,
+      "conditional_packets": 3000,
+      "crib_counts": {
+        "0": 16,
+        "1": 8,
+        "2": 4,
+        "3": 1
+      },
+      "n": 6,
+      "probability": "2/375",
+      "seed": 1154009004,
+      "source_letters": 2
+    },
+    {
+      "accepted": 16,
+      "conditional_packets": 3000,
+      "crib_counts": {
+        "0": 16,
+        "1": 8,
+        "2": 4,
+        "3": 1
+      },
+      "n": 6,
+      "probability": "2/375",
+      "seed": 1154009005,
+      "source_letters": 2
+    }
+  ],
+  "scope": "Expected global encryption-map classes under this exact random law, not the number of distinct plaintexts, a high acceptance-probability proof, actual Eye multiplicity, or an iid COUNTGATE1141 regrade. This reveals a source/null-conditioning accounting limit; it supplies no cipher SIGNAL or recovery-gate credit.",
+  "sibling_adjustment_counts": {
+    "1": 5,
+    "2": 3
+  },
+  "status": "PASS",
+  "trie_cells": 918
+}

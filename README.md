@@ -1,13 +1,15 @@
 # Noita Eye Messages
 
-**Step 1152: no readable Eye text. The frozen structured A4 model is exactly UNSAT.**
+**Step 1154: no readable Eye text. TC4 recovery reaches a supplied-plaintext wall; its Eye legality remains unknown.**
 
-Counting separates small keyword models from the larger swap models. Free-naming A4 and CL pass; in a declared fixed-frame endpoint menu, TC4 passes and TC6 fails. The A4/BLOCK3 decoder recovered 1,027/1,027 characters in all four pilot and all four fresh gate packets, with all eight matched nulls UNSAT. Its one authorized Eye run returned no witness in 0.400 seconds; four Eye-parent nulls were also UNSAT. Random controls returned iid 0 SAT / 63 UNSAT / 1 UNKNOWN and opening-conditioned 0 / 64 / 0.
+An independent recount agrees on all 12 reduced radius comparisons and 46,230 permutations. TC4 retains 1,510.002 paid bits and log10 expected full-packet classes of −46.327; TC6 fails the counting window. The exact decoder passes six complete exhaustive key-set checks, two proved faults and a disabled-rule mutant.
 
-This excludes only the frozen numeric BLOCK3 naming with A4, while broader A4, CL and TC families remain open. The report separates 20 exact submodel counts, four conservative bounds, and unfinished full-sampler/alias work under the 45-minute restart allowance. Steps 1147 and 1148 are folded into the ledger and map.
+The shared-opening law has 918 distinct trie cells. Its separate TC4 log10 expected global map-class count is +11.538, so the tiny iid expectation does not transfer to that conditional law; this does not prove actual plaintext ambiguity.
 
-[Report and full counting table](notes/K0COUNT_20261106.md) · [Eye verdict](results/k0count_1152_20261106/EYE_VERDICT1152.json) · [Ledger](notes/IDEAS.md) · [Research map](research-map.html)
+The fresh full-plaintext rung is WALL, so shorter cribs and ciphertext-only recovery are skipped and no owner gate runs. L* is not established. One separately frozen full TC4 Eye legality call is CAPPED; matched/random capped calls remain unresolved. This excludes no TC4 key or wider family. The brief setup resource overlap is disclosed, and all solver children are reaped.
 
-NEXT: Test supplied-plaintext TC4 action recovery with the fixed frame and readers supplied.
+Step 1150 is folded with its exact numeric Trifid scope and incomplete compression limits. The earlier structured A4 Eye exclusion remains historical and does not transfer to free naming or TC4.
 
-Step 1154 is building the TC4 decoder on synthetic packets. Step 1150 is folded: numeric reset Trifid periods 3–136 are exactly excluded; compression remains incomplete after its recorded execution-control incident. [TC4 work](notes/TCDEC_20261106.md) · [Step 1150](notes/FAMDIV3_20261106.md).
+[TC4 report](notes/TCDEC_20261106.md) · [Ladder](results/tcdec_1154_20261106/LADDER1154.json) · [Eye verdict](results/tcdec_1154_20261106/EYE_VERDICT1154.json) · [Ledger](notes/IDEAS.md) · [Research map](research-map.html)
+
+NEXT: Replace full path expansion with lazy TC4 action constraints, first on fresh full-plaintext plants with naming supplied.

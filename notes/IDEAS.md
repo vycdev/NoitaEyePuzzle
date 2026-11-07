@@ -1,3 +1,13 @@
+<!-- BEGIN_DAILY_STEP1154 -->
+## Daily summary — November 7, 2026, step 1154
+
+We built a search for a four-swap version of the leading card puzzle and folded an earlier survey into the shared record.
+Independent small examples reproduced the counts and confirmed the search's rules.
+The search reached its memory limit with a whole practice message supplied, so it did not establish a shorter useful opening.
+The real-message test also ran out of time, and the comparison searches keep all unfinished cases unresolved.
+No readable Eye text appeared, and the next task is to improve the search for card moves when all starting positions are supplied.
+<!-- END_DAILY_STEP1154 -->
+
 <!-- BEGIN_DAILY_STEP1152 -->
 ## Daily summary — November 6, 2026, step 1152
 
@@ -25975,3 +25985,20 @@ The canonical quinary Trifid family is exactly impossible for every period from 
 Report: [FAMDIV3_20261106.md](FAMDIV3_20261106.md). Shared ledger/maps untouched.
 
 NEXT: Confirm the recorded owned metric helper has stopped, then resume the frozen compression study with every native call inside a bounded owned child.
+
+
+<!-- BEGIN_STEP1154 -->
+## Step1154 — Exact TC4 decoder, crib ladder and one frozen legality call
+
+| Date / Tier1 / ID | Hypothesis, expected observation and test | Result and scope |
+|---|---|---|
+|2026-11-07 / Tier1 /1154-COUNT|Independently recount the TC4 endpoint language and TC4/TC6 boundary.|UNCLEAR for decoding; control PASS: 12/12 radius comparisons, 46,230 permutations; 1510.001995 paid bits, log10 Eclasses1027 -46.326721; TC6 PAD_LIKE. [Report](TCDEC_20261106.md).|
+|2026-11-07 / Tier1 /1154-CONTROL|Exact canonical-action SAT search matches exhaustive keys and independently proved faults.|UNCLEAR for full recovery; control PASS: six complete key sets / 354528 tuples, 2 faults UNSAT, disabled-rule mutant SAT. Provisional cap, repaired hint crash and setup overlap disclosed.|
+|2026-11-07 / Tier1 /1154-LADDER|Fresh unknown actions/naming recover full texts as cribs shrink.|UNCLEAR / WALL; first R0 plant unselected, second not run; shorter rungs skipped; L* not established. Caps UNKNOWN, no false zero-character grades.|
+|2026-11-07 / Tier1 /1154-GATE|Fresh owner 98% plus proven equivalence test after an eligible powered rung.|UNCLEAR / NOT_RUN; zero gate plants or gate nulls; no transferred gate credit; R2 unpriced and no request submitted.|
+|2026-11-07 / Tier1 /1154-EYE|One separately frozen exact full TC4 legality call and same-cap null/random controls.|UNCLEAR / Eye CAPPED, 19.575s, 0 witnesses; no readable Eye text; strict nulls {'CAPPED': 4}. Exact random rates in report; no family exclusion.|
+|2026-11-07 / Tier1 /1154-CONDITIONING|Count fixed-key acceptance under the frozen shared-opening/no-double null separately from raw iid.|UNCLEAR for plaintext; exact posthoc accounting PASS: 918 distinct cells, 109 repeats; TC4 conditional log10 expected global map classes +11.538041 versus iid −46.326721. Six tiny censuses / 8,352 strings agree; this is not an actual ambiguity or high-SAT-rate proof. Supplied OPEN_L12 has22 unique cells and counting-only log10 E −19.935571; no powered L*.|
+|2026-11-07 / Tier1 /1154-REPLAY|Source/key/null/random seed replay and independent physical cards.|NOTHING new; control PASS: 3081 source characters / 7904 witness characters, 128 random seeds, all children reaped, historical pins preserved.|
+
+NEXT: Replace full path expansion with lazy TC4 action constraints, first on fresh full-plaintext plants with naming supplied.
+<!-- END_STEP1154 -->
