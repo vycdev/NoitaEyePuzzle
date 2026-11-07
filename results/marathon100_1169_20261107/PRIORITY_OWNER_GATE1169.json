@@ -1,0 +1,1037 @@
+{
+  "authoritative_first_fresh_gate": true,
+  "correct": [
+    1020,
+    1027,
+    1024,
+    1023
+  ],
+  "id": "TOFFOLI19",
+  "outputs": [
+    {
+      "first_death_bracket": null,
+      "grade": {
+        "correct": 1020,
+        "correct_prefix": 255,
+        "exact": false,
+        "exact_reencryption": true,
+        "key_class_count": null,
+        "residual_equivalence": "Every residual jointly certified by legal recovered-key exact re-encryption of every observed message; planted full-key witness is separately exact.",
+        "solved_horizon": 1027,
+        "success": true,
+        "total": 1027
+      },
+      "grade_deferred_until_all8_sealed": true,
+      "monitor": {
+        "attempt": 0,
+        "cap_seconds": 600.0,
+        "command": [
+          "/Users/vycdev/eyeloop/venv/bin/python",
+          "/Users/vycdev/code/NoitaEyePuzzle-lane3/scripts/m100_1169_named.py",
+          "/Users/vycdev/code/NoitaEyePuzzle-lane3/generated/m100_1169/inputs/gate_TOFFOLI19_C12_0.json",
+          "/Users/vycdev/code/NoitaEyePuzzle-lane3/generated/m100_1169/outputs/gate_TOFFOLI19_C12_0.json"
+        ],
+        "last_errno": 0,
+        "log": {
+          "bytes": 709,
+          "path": "generated/m100_1169/logs/gate_TOFFOLI19_C12_0_0.log",
+          "sha256": "75bafe23655834591f9673d762c68c551d3d270cde531d8e0ddcbc52131fd6a3"
+        },
+        "max_consecutive_faults": 0,
+        "memory_cap_bytes": 6442450944,
+        "mode": "libproc",
+        "peak_rss_bytes": 1226457088,
+        "queue_wait_seconds": 6.924994522705674e-05,
+        "reaped": true,
+        "reason": "EXIT",
+        "receipt": {
+          "bytes": 745,
+          "path": "generated/m100_1169/logs/gate_TOFFOLI19_C12_0_0.monitor.json",
+          "sha256": "235e6150560c918e1812871779ff89ad804aa6d31b749d7e581098187e9e4dbe"
+        },
+        "returncode": 0,
+        "seconds": 169.69297066697618,
+        "self_report": null,
+        "successful_libproc_samples": 425,
+        "supervisor_returncode": 0,
+        "tag": "gate_TOFFOLI19_C12_0",
+        "wait4_rss_bytes": 1226457088,
+        "wait4_ru_maxrss": 1226457088
+      },
+      "original_output": {
+        "bytes": 11983,
+        "path": "generated/m100_1169/outputs/gate_TOFFOLI19_C12_0.json",
+        "sha256": "9c69175b24467d26e344d581f7e40848bf7175be738bc70940d8a150c250623f"
+      },
+      "output": {
+        "bytes": 11983,
+        "path": "generated/m100_1169/priority_gate/first_outputs/gate_TOFFOLI19_C12_0.json",
+        "sha256": "9c69175b24467d26e344d581f7e40848bf7175be738bc70940d8a150c250623f"
+      },
+      "prefix_trace": [
+        {
+          "branches": 235825,
+          "conflicts": 85,
+          "horizon": 49,
+          "seconds": 7.909099166980013,
+          "status": "SAT"
+        },
+        {
+          "branches": 105733,
+          "conflicts": 513,
+          "horizon": 98,
+          "seconds": 11.901177916035522,
+          "status": "SAT"
+        }
+      ],
+      "solved_horizon": 1027,
+      "status": "SAT"
+    },
+    {
+      "first_death_bracket": null,
+      "grade": {
+        "correct": 1027,
+        "correct_prefix": 1027,
+        "exact": true,
+        "exact_reencryption": true,
+        "key_class_count": null,
+        "residual_equivalence": "Trivial: no plaintext residuals",
+        "solved_horizon": 1027,
+        "success": true,
+        "total": 1027
+      },
+      "grade_deferred_until_all8_sealed": true,
+      "monitor": {
+        "attempt": 0,
+        "cap_seconds": 600.0,
+        "command": [
+          "/Users/vycdev/eyeloop/venv/bin/python",
+          "/Users/vycdev/code/NoitaEyePuzzle-lane3/scripts/m100_1169_named.py",
+          "/Users/vycdev/code/NoitaEyePuzzle-lane3/generated/m100_1169/inputs/gate_TOFFOLI19_C12_1.json",
+          "/Users/vycdev/code/NoitaEyePuzzle-lane3/generated/m100_1169/outputs/gate_TOFFOLI19_C12_1.json"
+        ],
+        "last_errno": 0,
+        "log": {
+          "bytes": 708,
+          "path": "generated/m100_1169/logs/gate_TOFFOLI19_C12_1_0.log",
+          "sha256": "ff7c9734343dd4f77f23abb8cadf16519140573097a226241dc41a2ed1326716"
+        },
+        "max_consecutive_faults": 0,
+        "memory_cap_bytes": 6442450944,
+        "mode": "libproc",
+        "peak_rss_bytes": 1217380352,
+        "queue_wait_seconds": 7.54169886931777e-05,
+        "reaped": true,
+        "reason": "EXIT",
+        "receipt": {
+          "bytes": 744,
+          "path": "generated/m100_1169/logs/gate_TOFFOLI19_C12_1_0.monitor.json",
+          "sha256": "c3e8adcc994542fe74bbbe04724a8f559d5c691f7d05fa82e8055b763aa94e8e"
+        },
+        "returncode": 0,
+        "seconds": 188.24302520800848,
+        "self_report": null,
+        "successful_libproc_samples": 475,
+        "supervisor_returncode": 0,
+        "tag": "gate_TOFFOLI19_C12_1",
+        "wait4_rss_bytes": 1217380352,
+        "wait4_ru_maxrss": 1217380352
+      },
+      "original_output": {
+        "bytes": 11963,
+        "path": "generated/m100_1169/outputs/gate_TOFFOLI19_C12_1.json",
+        "sha256": "43d1cab92b198ec61164b4d4b40af826fbf0a5dd81185c8a313992b11a161b3c"
+      },
+      "output": {
+        "bytes": 11963,
+        "path": "generated/m100_1169/priority_gate/first_outputs/gate_TOFFOLI19_C12_1.json",
+        "sha256": "43d1cab92b198ec61164b4d4b40af826fbf0a5dd81185c8a313992b11a161b3c"
+      },
+      "prefix_trace": [
+        {
+          "branches": 239498,
+          "conflicts": 80,
+          "horizon": 49,
+          "seconds": 8.08901108399732,
+          "status": "SAT"
+        },
+        {
+          "branches": 103451,
+          "conflicts": 383,
+          "horizon": 98,
+          "seconds": 11.959292832994834,
+          "status": "SAT"
+        }
+      ],
+      "solved_horizon": 1027,
+      "status": "SAT"
+    },
+    {
+      "first_death_bracket": null,
+      "grade": {
+        "correct": 1024,
+        "correct_prefix": 302,
+        "exact": false,
+        "exact_reencryption": true,
+        "key_class_count": null,
+        "residual_equivalence": "Every residual jointly certified by legal recovered-key exact re-encryption of every observed message; planted full-key witness is separately exact.",
+        "solved_horizon": 1027,
+        "success": true,
+        "total": 1027
+      },
+      "grade_deferred_until_all8_sealed": true,
+      "monitor": {
+        "attempt": 0,
+        "cap_seconds": 600.0,
+        "command": [
+          "/Users/vycdev/eyeloop/venv/bin/python",
+          "/Users/vycdev/code/NoitaEyePuzzle-lane3/scripts/m100_1169_named.py",
+          "/Users/vycdev/code/NoitaEyePuzzle-lane3/generated/m100_1169/inputs/gate_TOFFOLI19_C12_2.json",
+          "/Users/vycdev/code/NoitaEyePuzzle-lane3/generated/m100_1169/outputs/gate_TOFFOLI19_C12_2.json"
+        ],
+        "last_errno": 0,
+        "log": {
+          "bytes": 708,
+          "path": "generated/m100_1169/logs/gate_TOFFOLI19_C12_2_0.log",
+          "sha256": "327d1d9f1035d635b42d52280ac7b4502356d3d7d180cff9ae1c46581c40e00e"
+        },
+        "max_consecutive_faults": 0,
+        "memory_cap_bytes": 6442450944,
+        "mode": "libproc",
+        "peak_rss_bytes": 1196310528,
+        "queue_wait_seconds": 2.504198346287012e-05,
+        "reaped": true,
+        "reason": "EXIT",
+        "receipt": {
+          "bytes": 744,
+          "path": "generated/m100_1169/logs/gate_TOFFOLI19_C12_2_0.monitor.json",
+          "sha256": "b473d0090a3ad472041d8587d575daf643f7ae7259d956019f4f8b291e106916"
+        },
+        "returncode": 0,
+        "seconds": 70.51223204197595,
+        "self_report": null,
+        "successful_libproc_samples": 185,
+        "supervisor_returncode": 0,
+        "tag": "gate_TOFFOLI19_C12_2",
+        "wait4_rss_bytes": 1196310528,
+        "wait4_ru_maxrss": 1196310528
+      },
+      "original_output": {
+        "bytes": 11993,
+        "path": "generated/m100_1169/outputs/gate_TOFFOLI19_C12_2.json",
+        "sha256": "6a88cd6a56edb39694843951e963e105b8d24363574d75ea7a11a0d834651971"
+      },
+      "output": {
+        "bytes": 11993,
+        "path": "generated/m100_1169/priority_gate/first_outputs/gate_TOFFOLI19_C12_2.json",
+        "sha256": "6a88cd6a56edb39694843951e963e105b8d24363574d75ea7a11a0d834651971"
+      },
+      "prefix_trace": [
+        {
+          "branches": 233776,
+          "conflicts": 439,
+          "horizon": 49,
+          "seconds": 3.1818386670202017,
+          "status": "SAT"
+        },
+        {
+          "branches": 107955,
+          "conflicts": 1928,
+          "horizon": 98,
+          "seconds": 5.088356374995783,
+          "status": "SAT"
+        }
+      ],
+      "solved_horizon": 1027,
+      "status": "SAT"
+    },
+    {
+      "first_death_bracket": null,
+      "grade": {
+        "correct": 1023,
+        "correct_prefix": 587,
+        "exact": false,
+        "exact_reencryption": true,
+        "key_class_count": null,
+        "residual_equivalence": "Every residual jointly certified by legal recovered-key exact re-encryption of every observed message; planted full-key witness is separately exact.",
+        "solved_horizon": 1027,
+        "success": true,
+        "total": 1027
+      },
+      "grade_deferred_until_all8_sealed": true,
+      "monitor": {
+        "attempt": 0,
+        "cap_seconds": 600.0,
+        "command": [
+          "/Users/vycdev/eyeloop/venv/bin/python",
+          "/Users/vycdev/code/NoitaEyePuzzle-lane3/scripts/m100_1169_named.py",
+          "/Users/vycdev/code/NoitaEyePuzzle-lane3/generated/m100_1169/inputs/gate_TOFFOLI19_C12_3.json",
+          "/Users/vycdev/code/NoitaEyePuzzle-lane3/generated/m100_1169/outputs/gate_TOFFOLI19_C12_3.json"
+        ],
+        "last_errno": 0,
+        "log": {
+          "bytes": 709,
+          "path": "generated/m100_1169/logs/gate_TOFFOLI19_C12_3_0.log",
+          "sha256": "76f8d80e4a952a506643c712d3fa03ad352c2bb772e15361673dcf3bbde02ad9"
+        },
+        "max_consecutive_faults": 0,
+        "memory_cap_bytes": 6442450944,
+        "mode": "libproc",
+        "peak_rss_bytes": 1191477248,
+        "queue_wait_seconds": 2.4500011932104826e-05,
+        "reaped": true,
+        "reason": "EXIT",
+        "receipt": {
+          "bytes": 745,
+          "path": "generated/m100_1169/logs/gate_TOFFOLI19_C12_3_0.monitor.json",
+          "sha256": "9dcdbb6098f0f5e8b331c3659084e122dea9aab1d0cd960eb388344aed8d6616"
+        },
+        "returncode": 0,
+        "seconds": 64.31077770900447,
+        "self_report": null,
+        "successful_libproc_samples": 169,
+        "supervisor_returncode": 0,
+        "tag": "gate_TOFFOLI19_C12_3",
+        "wait4_rss_bytes": 1191477248,
+        "wait4_ru_maxrss": 1191477248
+      },
+      "original_output": {
+        "bytes": 11974,
+        "path": "generated/m100_1169/outputs/gate_TOFFOLI19_C12_3.json",
+        "sha256": "e94d4dfd909cde45fb0b28d29c67391a618abbdc29f73d219d28d1cc9b24ca96"
+      },
+      "output": {
+        "bytes": 11974,
+        "path": "generated/m100_1169/priority_gate/first_outputs/gate_TOFFOLI19_C12_3.json",
+        "sha256": "e94d4dfd909cde45fb0b28d29c67391a618abbdc29f73d219d28d1cc9b24ca96"
+      },
+      "prefix_trace": [
+        {
+          "branches": 228228,
+          "conflicts": 3,
+          "horizon": 49,
+          "seconds": 3.3305776250199415,
+          "status": "SAT"
+        },
+        {
+          "branches": 110149,
+          "conflicts": 1397,
+          "horizon": 98,
+          "seconds": 7.0464188330224715,
+          "status": "SAT"
+        }
+      ],
+      "solved_horizon": 1027,
+      "status": "SAT"
+    },
+    {
+      "first_death_bracket": [
+        99,
+        1027
+      ],
+      "monitor": {
+        "attempt": 0,
+        "cap_seconds": 600.0,
+        "command": [
+          "/Users/vycdev/eyeloop/venv/bin/python",
+          "/Users/vycdev/code/NoitaEyePuzzle-lane3/scripts/m100_1169_named.py",
+          "/Users/vycdev/code/NoitaEyePuzzle-lane3/generated/m100_1169/inputs/gate_TOFFOLI19_C12_0_null.json",
+          "/Users/vycdev/code/NoitaEyePuzzle-lane3/generated/m100_1169/outputs/gate_TOFFOLI19_C12_0_null.json"
+        ],
+        "last_errno": 0,
+        "log": {
+          "bytes": 718,
+          "path": "generated/m100_1169/logs/gate_TOFFOLI19_C12_0_null_0.log",
+          "sha256": "8bf2a6f2a4d91c3498667310454f0f85cc5591486d03ef9a2579c038bcce2ce2"
+        },
+        "max_consecutive_faults": 0,
+        "memory_cap_bytes": 6442450944,
+        "mode": "libproc",
+        "peak_rss_bytes": 1280327680,
+        "queue_wait_seconds": 7.458298932760954e-05,
+        "reaped": true,
+        "reason": "EXIT",
+        "receipt": {
+          "bytes": 754,
+          "path": "generated/m100_1169/logs/gate_TOFFOLI19_C12_0_null_0.monitor.json",
+          "sha256": "e58ce75386979bcddee7e9256b4bc7fe68b0b758a8f629b96b13c2435947d35a"
+        },
+        "returncode": 0,
+        "seconds": 53.75171429099282,
+        "self_report": null,
+        "successful_libproc_samples": 140,
+        "supervisor_returncode": 0,
+        "tag": "gate_TOFFOLI19_C12_0_null",
+        "wait4_rss_bytes": 1280327680,
+        "wait4_ru_maxrss": 1280327680
+      },
+      "original_output": {
+        "bytes": 657,
+        "path": "generated/m100_1169/outputs/gate_TOFFOLI19_C12_0_null.json",
+        "sha256": "b63cbf21ea825cb937f66e5b61bd74b6b788d3a84eb6023638cb5b1a2f21ea8d"
+      },
+      "output": {
+        "bytes": 657,
+        "path": "generated/m100_1169/priority_gate/first_outputs/gate_TOFFOLI19_C12_0_null.json",
+        "sha256": "b63cbf21ea825cb937f66e5b61bd74b6b788d3a84eb6023638cb5b1a2f21ea8d"
+      },
+      "prefix_trace": [
+        {
+          "branches": 235825,
+          "conflicts": 85,
+          "horizon": 49,
+          "seconds": 4.566487708012573,
+          "status": "SAT"
+        },
+        {
+          "branches": 105733,
+          "conflicts": 513,
+          "horizon": 98,
+          "seconds": 8.004068541980814,
+          "status": "SAT"
+        }
+      ],
+      "solved_horizon": 98,
+      "status": "UNSAT",
+      "unreadable_certified": true
+    },
+    {
+      "first_death_bracket": [
+        99,
+        1027
+      ],
+      "monitor": {
+        "attempt": 0,
+        "cap_seconds": 600.0,
+        "command": [
+          "/Users/vycdev/eyeloop/venv/bin/python",
+          "/Users/vycdev/code/NoitaEyePuzzle-lane3/scripts/m100_1169_named.py",
+          "/Users/vycdev/code/NoitaEyePuzzle-lane3/generated/m100_1169/inputs/gate_TOFFOLI19_C12_1_null.json",
+          "/Users/vycdev/code/NoitaEyePuzzle-lane3/generated/m100_1169/outputs/gate_TOFFOLI19_C12_1_null.json"
+        ],
+        "last_errno": 3,
+        "log": {
+          "bytes": 718,
+          "path": "generated/m100_1169/logs/gate_TOFFOLI19_C12_1_null_0.log",
+          "sha256": "f5fae937a96e416390c29aedc98e70030dc284c6d7e47db568952ed9cc327acf"
+        },
+        "max_consecutive_faults": 1,
+        "memory_cap_bytes": 6442450944,
+        "mode": "libproc",
+        "peak_rss_bytes": 1292238848,
+        "queue_wait_seconds": 6.370898336172104e-05,
+        "reaped": true,
+        "reason": "EXIT",
+        "receipt": {
+          "bytes": 754,
+          "path": "generated/m100_1169/logs/gate_TOFFOLI19_C12_1_null_0.monitor.json",
+          "sha256": "be8eabe545b568635afac296a1e8b2b4983935ff9a79861b9b6ff471e9a9660f"
+        },
+        "returncode": 0,
+        "seconds": 73.36523916700389,
+        "self_report": null,
+        "successful_libproc_samples": 185,
+        "supervisor_returncode": 0,
+        "tag": "gate_TOFFOLI19_C12_1_null",
+        "wait4_rss_bytes": 1292238848,
+        "wait4_ru_maxrss": 1292238848
+      },
+      "original_output": {
+        "bytes": 656,
+        "path": "generated/m100_1169/outputs/gate_TOFFOLI19_C12_1_null.json",
+        "sha256": "b2cf2ec69612f6f76f291c1718cd1e65c7900b93c612df8745a2ce4ded28b901"
+      },
+      "output": {
+        "bytes": 656,
+        "path": "generated/m100_1169/priority_gate/first_outputs/gate_TOFFOLI19_C12_1_null.json",
+        "sha256": "b2cf2ec69612f6f76f291c1718cd1e65c7900b93c612df8745a2ce4ded28b901"
+      },
+      "prefix_trace": [
+        {
+          "branches": 239498,
+          "conflicts": 80,
+          "horizon": 49,
+          "seconds": 7.651015582960099,
+          "status": "SAT"
+        },
+        {
+          "branches": 104524,
+          "conflicts": 198,
+          "horizon": 98,
+          "seconds": 11.093864833004773,
+          "status": "SAT"
+        }
+      ],
+      "solved_horizon": 98,
+      "status": "UNSAT",
+      "unreadable_certified": true
+    },
+    {
+      "first_death_bracket": [
+        99,
+        1027
+      ],
+      "monitor": {
+        "attempt": 0,
+        "cap_seconds": 600.0,
+        "command": [
+          "/Users/vycdev/eyeloop/venv/bin/python",
+          "/Users/vycdev/code/NoitaEyePuzzle-lane3/scripts/m100_1169_named.py",
+          "/Users/vycdev/code/NoitaEyePuzzle-lane3/generated/m100_1169/inputs/gate_TOFFOLI19_C12_2_null.json",
+          "/Users/vycdev/code/NoitaEyePuzzle-lane3/generated/m100_1169/outputs/gate_TOFFOLI19_C12_2_null.json"
+        ],
+        "last_errno": 0,
+        "log": {
+          "bytes": 719,
+          "path": "generated/m100_1169/logs/gate_TOFFOLI19_C12_2_null_0.log",
+          "sha256": "d39eff79183345c62ad33c2386b91e86f6c4314d58340e5cb5bf3ff9c26de57b"
+        },
+        "max_consecutive_faults": 0,
+        "memory_cap_bytes": 6442450944,
+        "mode": "libproc",
+        "peak_rss_bytes": 1299726336,
+        "queue_wait_seconds": 7.491704309359193e-05,
+        "reaped": true,
+        "reason": "EXIT",
+        "receipt": {
+          "bytes": 755,
+          "path": "generated/m100_1169/logs/gate_TOFFOLI19_C12_2_null_0.monitor.json",
+          "sha256": "48cd6c6db067a59b9f0a15905b39d72d9af3590d764c915e03030b511abfd61c"
+        },
+        "returncode": 0,
+        "seconds": 101.65031654102495,
+        "self_report": null,
+        "successful_libproc_samples": 254,
+        "supervisor_returncode": 0,
+        "tag": "gate_TOFFOLI19_C12_2_null",
+        "wait4_rss_bytes": 1299726336,
+        "wait4_ru_maxrss": 1299726336
+      },
+      "original_output": {
+        "bytes": 658,
+        "path": "generated/m100_1169/outputs/gate_TOFFOLI19_C12_2_null.json",
+        "sha256": "c4d708513b30c6d78f42899928f57c97a5fef7742b7fad7069e2a81d07629bf6"
+      },
+      "output": {
+        "bytes": 658,
+        "path": "generated/m100_1169/priority_gate/first_outputs/gate_TOFFOLI19_C12_2_null.json",
+        "sha256": "c4d708513b30c6d78f42899928f57c97a5fef7742b7fad7069e2a81d07629bf6"
+      },
+      "prefix_trace": [
+        {
+          "branches": 233776,
+          "conflicts": 439,
+          "horizon": 49,
+          "seconds": 7.812905833998229,
+          "status": "SAT"
+        },
+        {
+          "branches": 101852,
+          "conflicts": 633,
+          "horizon": 98,
+          "seconds": 12.24716454197187,
+          "status": "SAT"
+        }
+      ],
+      "solved_horizon": 98,
+      "status": "UNSAT",
+      "unreadable_certified": true
+    },
+    {
+      "first_death_bracket": [
+        99,
+        1027
+      ],
+      "monitor": {
+        "attempt": 0,
+        "cap_seconds": 600.0,
+        "command": [
+          "/Users/vycdev/eyeloop/venv/bin/python",
+          "/Users/vycdev/code/NoitaEyePuzzle-lane3/scripts/m100_1169_named.py",
+          "/Users/vycdev/code/NoitaEyePuzzle-lane3/generated/m100_1169/inputs/gate_TOFFOLI19_C12_3_null.json",
+          "/Users/vycdev/code/NoitaEyePuzzle-lane3/generated/m100_1169/outputs/gate_TOFFOLI19_C12_3_null.json"
+        ],
+        "last_errno": 3,
+        "log": {
+          "bytes": 718,
+          "path": "generated/m100_1169/logs/gate_TOFFOLI19_C12_3_null_0.log",
+          "sha256": "d2eb8173d26247bdf8a3128fc06e43869d7df3f021a150590246236fe59829d8"
+        },
+        "max_consecutive_faults": 1,
+        "memory_cap_bytes": 6442450944,
+        "mode": "libproc",
+        "peak_rss_bytes": 1317683200,
+        "queue_wait_seconds": 7.120799273252487e-05,
+        "reaped": true,
+        "reason": "EXIT",
+        "receipt": {
+          "bytes": 754,
+          "path": "generated/m100_1169/logs/gate_TOFFOLI19_C12_3_null_0.monitor.json",
+          "sha256": "f442b3a54fc5ffef5fcf45d882a9ca97269eaba53cf8bee3181b28d231c4b7d7"
+        },
+        "returncode": 0,
+        "seconds": 74.11374641599832,
+        "self_report": null,
+        "successful_libproc_samples": 193,
+        "supervisor_returncode": 0,
+        "tag": "gate_TOFFOLI19_C12_3_null",
+        "wait4_rss_bytes": 1317683200,
+        "wait4_ru_maxrss": 1317683200
+      },
+      "original_output": {
+        "bytes": 656,
+        "path": "generated/m100_1169/outputs/gate_TOFFOLI19_C12_3_null.json",
+        "sha256": "ee2ccea3917e9b3a62a9adffbf8ada4518ce4f32232a752981b1ba2922183374"
+      },
+      "output": {
+        "bytes": 656,
+        "path": "generated/m100_1169/priority_gate/first_outputs/gate_TOFFOLI19_C12_3_null.json",
+        "sha256": "ee2ccea3917e9b3a62a9adffbf8ada4518ce4f32232a752981b1ba2922183374"
+      },
+      "prefix_trace": [
+        {
+          "branches": 228228,
+          "conflicts": 3,
+          "horizon": 49,
+          "seconds": 7.073376749991439,
+          "status": "SAT"
+        },
+        {
+          "branches": 110149,
+          "conflicts": 1397,
+          "horizon": 98,
+          "seconds": 11.102014000003692,
+          "status": "SAT"
+        }
+      ],
+      "solved_horizon": 98,
+      "status": "UNSAT",
+      "unreadable_certified": true
+    }
+  ],
+  "packets": [
+    {
+      "answer": "/Users/vycdev/code/NoitaEyePuzzle-lane3/generated/m100_1169/priority_gate/first_answers/gate_TOFFOLI19_0.json",
+      "case": 0,
+      "input": "/Users/vycdev/code/NoitaEyePuzzle-lane3/generated/m100_1169/inputs/gate_TOFFOLI19_0.json",
+      "name": "TOFFOLI19",
+      "null": {
+        "bytes": 21760,
+        "path": "generated/m100_1169/outputs/null_build_gate_TOFFOLI19_0.json",
+        "sha256": "9397c797662dc7b6ab03460d56a640d4cc2d0dc689d6ca1d8d794ad1ef9e4ab0"
+      },
+      "null_monitor": {
+        "attempt": 0,
+        "cap_seconds": 120.0,
+        "command": [
+          "/Users/vycdev/eyeloop/venv/bin/python",
+          "/Users/vycdev/code/NoitaEyePuzzle-lane3/scripts/m100_1169_nulls.py",
+          "/Users/vycdev/code/NoitaEyePuzzle-lane3/generated/m100_1169/inputs/null_build_gate_TOFFOLI19_0.json",
+          "/Users/vycdev/code/NoitaEyePuzzle-lane3/generated/m100_1169/outputs/null_build_gate_TOFFOLI19_0.json"
+        ],
+        "last_errno": 0,
+        "log": {
+          "bytes": 714,
+          "path": "generated/m100_1169/logs/null_source_gate_TOFFOLI19_0_0.log",
+          "sha256": "9428ba0e75a2edd84a45afe236076ef670804fbd0a61758b169dd156ea5bbaf8"
+        },
+        "max_consecutive_faults": 0,
+        "memory_cap_bytes": 6442450944,
+        "mode": "libproc",
+        "peak_rss_bytes": 37650432,
+        "queue_wait_seconds": 7.02079851180315e-05,
+        "reaped": true,
+        "reason": "EXIT",
+        "receipt": {
+          "bytes": 750,
+          "path": "generated/m100_1169/logs/null_source_gate_TOFFOLI19_0_0.monitor.json",
+          "sha256": "e58bef9b2d0c445689d581f1368da1383c53a503f0fbd2bac1701ab90bd7f549"
+        },
+        "returncode": 0,
+        "seconds": 0.4456614590017125,
+        "self_report": null,
+        "successful_libproc_samples": 1,
+        "supervisor_returncode": 0,
+        "tag": "null_source_gate_TOFFOLI19_0",
+        "wait4_rss_bytes": 37650432,
+        "wait4_ru_maxrss": 37650432
+      },
+      "null_seed": 1169450000,
+      "null_status": "PASS",
+      "original_answer": "/Users/vycdev/code/NoitaEyePuzzle-lane3/generated/m100_1169/answers/gate_TOFFOLI19_0.json",
+      "seed": 1169400000,
+      "source": {
+        "answer": {
+          "bytes": 51073,
+          "path": "generated/m100_1169/answers/gate_TOFFOLI19_0.json",
+          "sha256": "4f835d6847be0a4d2c4d1b850f809267413be0f8ef13656c802331cdd0532209"
+        },
+        "book": 64814,
+        "input": {
+          "bytes": 10288,
+          "path": "generated/m100_1169/inputs/gate_TOFFOLI19_0.json",
+          "sha256": "09bd23d3ac590fc51089af15dc1a26c38e09354b896a16b852a542b65f3e4e63"
+        },
+        "seed": 1169400000,
+        "source": {
+          "artifact": {
+            "bytes": 49516,
+            "path": "generated/m100_1169/cohort/base_TOFFOLI19_1169400000.json",
+            "sha256": "906168af5b0dbe5011580041fd9acd61afff1e701ddb93208207c8c1496f2092"
+          },
+          "grammar": "G_NAT",
+          "metrics": {
+            "S_core": 86,
+            "S_core_defined": 91,
+            "S_full": 208,
+            "certified_positions": 503,
+            "copies_found": 18,
+            "cores": 19,
+            "detected": 21,
+            "doubles": 0,
+            "forks": 36,
+            "labels": 83,
+            "lengths": true,
+            "mask49": true,
+            "max_count": 27,
+            "offsets": [
+              2,
+              3,
+              4,
+              6,
+              8,
+              10
+            ],
+            "pearson": 126.51411879259967
+          },
+          "nodes": 186,
+          "scope": "Exact full grammar/key/source witness; held uniform key not redrawn.",
+          "seconds": 0.6639684579567984,
+          "trials": 1,
+          "verdict": "WITNESS"
+        },
+        "source_geometry_invariant_under_naming": true,
+        "status": "PASS"
+      },
+      "status": "PASS"
+    },
+    {
+      "answer": "/Users/vycdev/code/NoitaEyePuzzle-lane3/generated/m100_1169/priority_gate/first_answers/gate_TOFFOLI19_1.json",
+      "case": 1,
+      "input": "/Users/vycdev/code/NoitaEyePuzzle-lane3/generated/m100_1169/inputs/gate_TOFFOLI19_1.json",
+      "name": "TOFFOLI19",
+      "null": {
+        "bytes": 24603,
+        "path": "generated/m100_1169/outputs/null_build_gate_TOFFOLI19_1.json",
+        "sha256": "edb44eadfa64660e11d2cf5a6d049f5f9a2df6b18b1ba181e1da40f7c0d2715f"
+      },
+      "null_monitor": {
+        "attempt": 0,
+        "cap_seconds": 120.0,
+        "command": [
+          "/Users/vycdev/eyeloop/venv/bin/python",
+          "/Users/vycdev/code/NoitaEyePuzzle-lane3/scripts/m100_1169_nulls.py",
+          "/Users/vycdev/code/NoitaEyePuzzle-lane3/generated/m100_1169/inputs/null_build_gate_TOFFOLI19_1.json",
+          "/Users/vycdev/code/NoitaEyePuzzle-lane3/generated/m100_1169/outputs/null_build_gate_TOFFOLI19_1.json"
+        ],
+        "last_errno": 0,
+        "log": {
+          "bytes": 716,
+          "path": "generated/m100_1169/logs/null_source_gate_TOFFOLI19_1_0.log",
+          "sha256": "00b45edc3a548a5301d7fda114fdfadce6fe2bf12084af12ce4ec432234b4282"
+        },
+        "max_consecutive_faults": 0,
+        "memory_cap_bytes": 6442450944,
+        "mode": "libproc",
+        "peak_rss_bytes": 37765120,
+        "queue_wait_seconds": 7.058295886963606e-05,
+        "reaped": true,
+        "reason": "EXIT",
+        "receipt": {
+          "bytes": 752,
+          "path": "generated/m100_1169/logs/null_source_gate_TOFFOLI19_1_0.monitor.json",
+          "sha256": "02a0ced66cac36cbecd50726a0f34fa0e72fd5763bae83be50c18754c881d64e"
+        },
+        "returncode": 0,
+        "seconds": 0.41988491697702557,
+        "self_report": null,
+        "successful_libproc_samples": 1,
+        "supervisor_returncode": 0,
+        "tag": "null_source_gate_TOFFOLI19_1",
+        "wait4_rss_bytes": 37765120,
+        "wait4_ru_maxrss": 37765120
+      },
+      "null_seed": 1169450001,
+      "null_status": "PASS",
+      "original_answer": "/Users/vycdev/code/NoitaEyePuzzle-lane3/generated/m100_1169/answers/gate_TOFFOLI19_1.json",
+      "seed": 1169400001,
+      "source": {
+        "answer": {
+          "bytes": 51020,
+          "path": "generated/m100_1169/answers/gate_TOFFOLI19_1.json",
+          "sha256": "d2dd6da161bf5a455a9aad7711e558b6f42d305b33046198aac704593affb9e2"
+        },
+        "book": 64815,
+        "input": {
+          "bytes": 10282,
+          "path": "generated/m100_1169/inputs/gate_TOFFOLI19_1.json",
+          "sha256": "73f1963292c274bdc954e5e57d9e53bdce1bc0cb095554d5d9575ca03af96a59"
+        },
+        "seed": 1169400001,
+        "source": {
+          "artifact": {
+            "bytes": 49460,
+            "path": "generated/m100_1169/cohort/base_TOFFOLI19_1169400001.json",
+            "sha256": "b3c99d9ed24debcb364cf398c54afbc093e823d80912abd2d47df4254d4073f9"
+          },
+          "grammar": "G_NAT",
+          "metrics": {
+            "S_core": 331,
+            "S_core_defined": 383,
+            "S_full": 710,
+            "certified_positions": 526,
+            "copies_found": 18,
+            "cores": 24,
+            "detected": 26,
+            "doubles": 0,
+            "forks": 36,
+            "labels": 83,
+            "lengths": true,
+            "mask49": true,
+            "max_count": 28,
+            "offsets": [
+              2,
+              3,
+              4,
+              6,
+              8,
+              10
+            ],
+            "pearson": 169.02434274586176
+          },
+          "nodes": 191,
+          "scope": "Exact full grammar/key/source witness; held uniform key not redrawn.",
+          "seconds": 0.649500083993189,
+          "trials": 1,
+          "verdict": "WITNESS"
+        },
+        "source_geometry_invariant_under_naming": true,
+        "status": "PASS"
+      },
+      "status": "PASS"
+    },
+    {
+      "answer": "/Users/vycdev/code/NoitaEyePuzzle-lane3/generated/m100_1169/priority_gate/first_answers/gate_TOFFOLI19_2.json",
+      "case": 2,
+      "input": "/Users/vycdev/code/NoitaEyePuzzle-lane3/generated/m100_1169/inputs/gate_TOFFOLI19_2.json",
+      "name": "TOFFOLI19",
+      "null": {
+        "bytes": 21753,
+        "path": "generated/m100_1169/outputs/null_build_gate_TOFFOLI19_2.json",
+        "sha256": "f2cdb629dbac7957eef480010a21365810f9c27df2f86b268c09feb4c497d5bc"
+      },
+      "null_monitor": {
+        "attempt": 0,
+        "cap_seconds": 120.0,
+        "command": [
+          "/Users/vycdev/eyeloop/venv/bin/python",
+          "/Users/vycdev/code/NoitaEyePuzzle-lane3/scripts/m100_1169_nulls.py",
+          "/Users/vycdev/code/NoitaEyePuzzle-lane3/generated/m100_1169/inputs/null_build_gate_TOFFOLI19_2.json",
+          "/Users/vycdev/code/NoitaEyePuzzle-lane3/generated/m100_1169/outputs/null_build_gate_TOFFOLI19_2.json"
+        ],
+        "last_errno": 0,
+        "log": {
+          "bytes": 715,
+          "path": "generated/m100_1169/logs/null_source_gate_TOFFOLI19_2_0.log",
+          "sha256": "cf21a4cc0785c0a9029f2787a29a38d742f640c69019bc48f53b0a658a7dfd72"
+        },
+        "max_consecutive_faults": 0,
+        "memory_cap_bytes": 6442450944,
+        "mode": "libproc",
+        "peak_rss_bytes": 37584896,
+        "queue_wait_seconds": 6.120797479525208e-05,
+        "reaped": true,
+        "reason": "EXIT",
+        "receipt": {
+          "bytes": 751,
+          "path": "generated/m100_1169/logs/null_source_gate_TOFFOLI19_2_0.monitor.json",
+          "sha256": "144b4e6111185121f80d6b14fc5e6b5e6fecd45134965a29654e7574b2640769"
+        },
+        "returncode": 0,
+        "seconds": 0.4208252920070663,
+        "self_report": null,
+        "successful_libproc_samples": 1,
+        "supervisor_returncode": 0,
+        "tag": "null_source_gate_TOFFOLI19_2",
+        "wait4_rss_bytes": 37584896,
+        "wait4_ru_maxrss": 37584896
+      },
+      "null_seed": 1169450002,
+      "null_status": "PASS",
+      "original_answer": "/Users/vycdev/code/NoitaEyePuzzle-lane3/generated/m100_1169/answers/gate_TOFFOLI19_2.json",
+      "seed": 1169400002,
+      "source": {
+        "answer": {
+          "bytes": 51087,
+          "path": "generated/m100_1169/answers/gate_TOFFOLI19_2.json",
+          "sha256": "12606399b1b11274f8156d1f2274b6b51520810c990a97aae25841873965685e"
+        },
+        "book": 64817,
+        "input": {
+          "bytes": 10287,
+          "path": "generated/m100_1169/inputs/gate_TOFFOLI19_2.json",
+          "sha256": "6945bb93dd117a2ba57c9266c32c3ccd09d32e9a7259b3d2690ab131db936af1"
+        },
+        "seed": 1169400002,
+        "source": {
+          "artifact": {
+            "bytes": 49542,
+            "path": "generated/m100_1169/cohort/base_TOFFOLI19_1169400002.json",
+            "sha256": "639f134cc69294eebcf05fc6d210b003a3d04fc94971ee571f23ced1dc6da928"
+          },
+          "grammar": "G_NAT",
+          "metrics": {
+            "S_core": 229,
+            "S_core_defined": 235,
+            "S_full": 405,
+            "certified_positions": 525,
+            "copies_found": 18,
+            "cores": 19,
+            "detected": 20,
+            "doubles": 0,
+            "forks": 36,
+            "labels": 83,
+            "lengths": true,
+            "mask49": true,
+            "max_count": 25,
+            "offsets": [
+              2,
+              3,
+              4,
+              6,
+              8,
+              10
+            ],
+            "pearson": 162.7205452775072
+          },
+          "nodes": 1309,
+          "scope": "Exact full grammar/key/source witness; held uniform key not redrawn.",
+          "seconds": 2.0074144160025753,
+          "trials": 7,
+          "verdict": "WITNESS"
+        },
+        "source_geometry_invariant_under_naming": true,
+        "status": "PASS"
+      },
+      "status": "PASS"
+    },
+    {
+      "answer": "/Users/vycdev/code/NoitaEyePuzzle-lane3/generated/m100_1169/priority_gate/first_answers/gate_TOFFOLI19_3.json",
+      "case": 3,
+      "input": "/Users/vycdev/code/NoitaEyePuzzle-lane3/generated/m100_1169/inputs/gate_TOFFOLI19_3.json",
+      "name": "TOFFOLI19",
+      "null": {
+        "bytes": 23624,
+        "path": "generated/m100_1169/outputs/null_build_gate_TOFFOLI19_3.json",
+        "sha256": "96ec0ea879d46a871abd86a79618138f292437e7f67bee4f1b0b805140f7c5bc"
+      },
+      "null_monitor": {
+        "attempt": 0,
+        "cap_seconds": 120.0,
+        "command": [
+          "/Users/vycdev/eyeloop/venv/bin/python",
+          "/Users/vycdev/code/NoitaEyePuzzle-lane3/scripts/m100_1169_nulls.py",
+          "/Users/vycdev/code/NoitaEyePuzzle-lane3/generated/m100_1169/inputs/null_build_gate_TOFFOLI19_3.json",
+          "/Users/vycdev/code/NoitaEyePuzzle-lane3/generated/m100_1169/outputs/null_build_gate_TOFFOLI19_3.json"
+        ],
+        "last_errno": 0,
+        "log": {
+          "bytes": 716,
+          "path": "generated/m100_1169/logs/null_source_gate_TOFFOLI19_3_0.log",
+          "sha256": "112b881017046f6f5f9087928fc46e271ddd79c39fbac8728dd205d561b009ab"
+        },
+        "max_consecutive_faults": 0,
+        "memory_cap_bytes": 6442450944,
+        "mode": "libproc",
+        "peak_rss_bytes": 37797888,
+        "queue_wait_seconds": 6.583402864634991e-05,
+        "reaped": true,
+        "reason": "EXIT",
+        "receipt": {
+          "bytes": 752,
+          "path": "generated/m100_1169/logs/null_source_gate_TOFFOLI19_3_0.monitor.json",
+          "sha256": "d1d1e513a3089b9a1e9461351e978e28e911662b34d405a922a627d3424421a6"
+        },
+        "returncode": 0,
+        "seconds": 0.43220550002297387,
+        "self_report": null,
+        "successful_libproc_samples": 1,
+        "supervisor_returncode": 0,
+        "tag": "null_source_gate_TOFFOLI19_3",
+        "wait4_rss_bytes": 37797888,
+        "wait4_ru_maxrss": 37797888
+      },
+      "null_seed": 1169450003,
+      "null_status": "PASS",
+      "original_answer": "/Users/vycdev/code/NoitaEyePuzzle-lane3/generated/m100_1169/answers/gate_TOFFOLI19_3.json",
+      "seed": 1169400003,
+      "source": {
+        "answer": {
+          "bytes": 51063,
+          "path": "generated/m100_1169/answers/gate_TOFFOLI19_3.json",
+          "sha256": "2151acbb21e152388c666914ed1cf1bdcb676273a0323ccc4f194db205001d0e"
+        },
+        "book": 64818,
+        "input": {
+          "bytes": 10281,
+          "path": "generated/m100_1169/inputs/gate_TOFFOLI19_3.json",
+          "sha256": "a0a6abeb688ecb3a185554e7bdce488a238f3b149cbfc08cdb52005adbacfac2"
+        },
+        "seed": 1169400003,
+        "source": {
+          "artifact": {
+            "bytes": 49542,
+            "path": "generated/m100_1169/cohort/base_TOFFOLI19_1169400003.json",
+            "sha256": "cb1f3e5babdd0c72a5558b5a9205ca5a1e9b4a909ad52b0a3df7960262cd7cb4"
+          },
+          "grammar": "G_NAT",
+          "metrics": {
+            "S_core": 204,
+            "S_core_defined": 224,
+            "S_full": 634,
+            "certified_positions": 498,
+            "copies_found": 18,
+            "cores": 20,
+            "detected": 28,
+            "doubles": 0,
+            "forks": 36,
+            "labels": 83,
+            "lengths": true,
+            "mask49": true,
+            "max_count": 31,
+            "offsets": [
+              2,
+              3,
+              4,
+              6,
+              8,
+              10
+            ],
+            "pearson": 148.01168451801368
+          },
+          "nodes": 375,
+          "scope": "Exact full grammar/key/source witness; held uniform key not redrawn.",
+          "seconds": 0.9115195409976877,
+          "trials": 2,
+          "verdict": "WITNESS"
+        },
+        "source_geometry_invariant_under_naming": true,
+        "status": "PASS"
+      },
+      "status": "PASS"
+    }
+  ],
+  "rung": "C12",
+  "status": "PASS",
+  "successes": 4
+}
