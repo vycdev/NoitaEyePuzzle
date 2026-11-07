@@ -1,0 +1,620 @@
+{
+  "Eye_imports": 1,
+  "readable_scorer_leads": 0,
+  "rows": [
+    {
+      "horizon": 1027,
+      "id": "T_LINEAR",
+      "nulls": [
+        {
+          "complete": true,
+          "first_death": {
+            "death": 39,
+            "first_unsat": 39,
+            "last_sat": 38,
+            "status": "EXACT_DEATH"
+          },
+          "seconds": 0.001152374956291169,
+          "status": "UNSAT",
+          "tested": 1
+        },
+        {
+          "complete": true,
+          "first_death": {
+            "death": 39,
+            "first_unsat": 39,
+            "last_sat": 38,
+            "status": "EXACT_DEATH"
+          },
+          "seconds": 0.0008200829615816474,
+          "status": "UNSAT",
+          "tested": 1
+        },
+        {
+          "complete": true,
+          "first_death": {
+            "death": 39,
+            "first_unsat": 39,
+            "last_sat": 38,
+            "status": "EXACT_DEATH"
+          },
+          "seconds": 0.000867208989802748,
+          "status": "UNSAT",
+          "tested": 1
+        },
+        {
+          "complete": true,
+          "first_death": {
+            "death": 39,
+            "first_unsat": 39,
+            "last_sat": 38,
+            "status": "EXACT_DEATH"
+          },
+          "seconds": 0.0009644999518059194,
+          "status": "UNSAT",
+          "tested": 1
+        }
+      ],
+      "parent": {
+        "complete": true,
+        "first_death": {
+          "death": 39,
+          "first_unsat": 39,
+          "last_sat": 38,
+          "status": "EXACT_DEATH"
+        },
+        "seconds": 0.0009240410290658474,
+        "status": "UNSAT",
+        "tested": 1
+      },
+      "random_first_death_bands": {
+        "iid": {
+          "band95": [
+            31,
+            52
+          ],
+          "censored": 1,
+          "maximum": 52,
+          "minimum": 30,
+          "settled": 63
+        },
+        "opening_conditioned": {
+          "band95": [
+            30,
+            49
+          ],
+          "censored": 0,
+          "maximum": 62,
+          "minimum": 29,
+          "settled": 64
+        }
+      },
+      "random_rates": {
+        "iid": {
+          "SAT": 0,
+          "SAT_truth_bounds": [
+            0.0,
+            0.0
+          ],
+          "UNSAT": 64,
+          "WALL": 0
+        },
+        "opening_conditioned": {
+          "SAT": 0,
+          "SAT_truth_bounds": [
+            0.0,
+            0.0
+          ],
+          "UNSAT": 64,
+          "WALL": 0
+        }
+      },
+      "route": "GATED_FULL_DECODE"
+    },
+    {
+      "horizon": 1027,
+      "id": "T_POLY",
+      "nulls": [
+        {
+          "complete": true,
+          "first_death": {
+            "death": 74,
+            "first_unsat": 74,
+            "last_sat": 73,
+            "status": "EXACT_DEATH"
+          },
+          "seconds": 0.19309258396970108,
+          "status": "UNSAT",
+          "tested": 564898
+        },
+        {
+          "complete": true,
+          "first_death": {
+            "death": 74,
+            "first_unsat": 74,
+            "last_sat": 73,
+            "status": "EXACT_DEATH"
+          },
+          "seconds": 0.19241008296376094,
+          "status": "UNSAT",
+          "tested": 564898
+        },
+        {
+          "complete": true,
+          "first_death": {
+            "death": 74,
+            "first_unsat": 74,
+            "last_sat": 73,
+            "status": "EXACT_DEATH"
+          },
+          "seconds": 0.1944340419722721,
+          "status": "UNSAT",
+          "tested": 564898
+        },
+        {
+          "complete": true,
+          "first_death": {
+            "death": 74,
+            "first_unsat": 74,
+            "last_sat": 73,
+            "status": "EXACT_DEATH"
+          },
+          "seconds": 0.1917546249460429,
+          "status": "UNSAT",
+          "tested": 564898
+        }
+      ],
+      "parent": {
+        "complete": true,
+        "first_death": {
+          "death": 74,
+          "first_unsat": 74,
+          "last_sat": 73,
+          "status": "EXACT_DEATH"
+        },
+        "seconds": 0.19301587500376627,
+        "status": "UNSAT",
+        "tested": 564898
+      },
+      "random_first_death_bands": {
+        "iid": {
+          "band95": [
+            62,
+            86
+          ],
+          "censored": 0,
+          "maximum": 94,
+          "minimum": 58,
+          "settled": 64
+        },
+        "opening_conditioned": {
+          "band95": [
+            61,
+            87
+          ],
+          "censored": 0,
+          "maximum": 88,
+          "minimum": 57,
+          "settled": 64
+        }
+      },
+      "random_rates": {
+        "iid": {
+          "SAT": 0,
+          "SAT_truth_bounds": [
+            0.0,
+            0.0
+          ],
+          "UNSAT": 64,
+          "WALL": 0
+        },
+        "opening_conditioned": {
+          "SAT": 0,
+          "SAT_truth_bounds": [
+            0.0,
+            0.0
+          ],
+          "UNSAT": 64,
+          "WALL": 0
+        }
+      },
+      "route": "EXACT_FULL_HORIZON_LEGALITY"
+    },
+    {
+      "horizon": 1027,
+      "id": "CA_LINEAR",
+      "nulls": [
+        {
+          "complete": true,
+          "first_death": {
+            "death": 123,
+            "status": "EXACT_DEATH"
+          },
+          "proof": "Independent observable clock-coordinate domain is empty; exact83x83Krylov rank and J^83=6I certify completeness.",
+          "seconds": 0.0015475410036742687,
+          "status": "UNSAT"
+        },
+        {
+          "complete": true,
+          "first_death": {
+            "death": 123,
+            "status": "EXACT_DEATH"
+          },
+          "proof": "Independent observable clock-coordinate domain is empty; exact83x83Krylov rank and J^83=6I certify completeness.",
+          "seconds": 0.0012197089963592589,
+          "status": "UNSAT"
+        },
+        {
+          "complete": true,
+          "first_death": {
+            "death": 123,
+            "status": "EXACT_DEATH"
+          },
+          "proof": "Independent observable clock-coordinate domain is empty; exact83x83Krylov rank and J^83=6I certify completeness.",
+          "seconds": 0.001169790979474783,
+          "status": "UNSAT"
+        },
+        {
+          "complete": true,
+          "first_death": {
+            "death": 123,
+            "status": "EXACT_DEATH"
+          },
+          "proof": "Independent observable clock-coordinate domain is empty; exact83x83Krylov rank and J^83=6I certify completeness.",
+          "seconds": 0.0011671250103972852,
+          "status": "UNSAT"
+        }
+      ],
+      "parent": {
+        "complete": true,
+        "first_death": {
+          "death": 123,
+          "status": "EXACT_DEATH"
+        },
+        "proof": "Independent observable clock-coordinate domain is empty; exact83x83Krylov rank and J^83=6I certify completeness.",
+        "seconds": 0.0012025840114802122,
+        "status": "UNSAT"
+      },
+      "random_first_death_bands": {
+        "iid": {
+          "band95": [
+            99,
+            103
+          ],
+          "censored": 0,
+          "maximum": 106,
+          "minimum": 99,
+          "settled": 64
+        },
+        "opening_conditioned": {
+          "band95": [
+            123,
+            148
+          ],
+          "censored": 0,
+          "maximum": 149,
+          "minimum": 123,
+          "settled": 64
+        }
+      },
+      "random_rates": {
+        "iid": {
+          "SAT": 0,
+          "SAT_truth_bounds": [
+            0.0,
+            0.0
+          ],
+          "UNSAT": 64,
+          "WALL": 0
+        },
+        "opening_conditioned": {
+          "SAT": 0,
+          "SAT_truth_bounds": [
+            0.0,
+            0.0
+          ],
+          "UNSAT": 64,
+          "WALL": 0
+        }
+      },
+      "route": "EXACT_FULL_HORIZON_LEGALITY"
+    },
+    {
+      "horizon": 1027,
+      "id": "CK_CT_LAST",
+      "nulls": [
+        {
+          "complete": true,
+          "first_death": {
+            "death": 148,
+            "status": "EXACT_DEATH"
+          },
+          "key_count": 0,
+          "seconds": 0.0012859170092269778,
+          "status": "UNSAT"
+        },
+        {
+          "complete": true,
+          "first_death": {
+            "death": 148,
+            "status": "EXACT_DEATH"
+          },
+          "key_count": 0,
+          "seconds": 0.0012015840038657188,
+          "status": "UNSAT"
+        },
+        {
+          "complete": true,
+          "first_death": {
+            "death": 100,
+            "status": "EXACT_DEATH"
+          },
+          "key_count": 0,
+          "seconds": 0.0012763750273734331,
+          "status": "UNSAT"
+        },
+        {
+          "complete": true,
+          "first_death": {
+            "death": 127,
+            "status": "EXACT_DEATH"
+          },
+          "key_count": 0,
+          "seconds": 0.001214709016494453,
+          "status": "UNSAT"
+        }
+      ],
+      "parent": {
+        "complete": true,
+        "first_death": {
+          "death": 107,
+          "status": "EXACT_DEATH"
+        },
+        "key_count": 0,
+        "seconds": 0.0011789589771069586,
+        "status": "UNSAT"
+      },
+      "random_first_death_bands": {
+        "iid": {
+          "band95": [
+            99,
+            149
+          ],
+          "censored": 0,
+          "maximum": 150,
+          "minimum": 99,
+          "settled": 64
+        },
+        "opening_conditioned": {
+          "band95": [
+            100,
+            153
+          ],
+          "censored": 0,
+          "maximum": 163,
+          "minimum": 99,
+          "settled": 64
+        }
+      },
+      "random_rates": {
+        "iid": {
+          "SAT": 0,
+          "SAT_truth_bounds": [
+            0.0,
+            0.0
+          ],
+          "UNSAT": 64,
+          "WALL": 0
+        },
+        "opening_conditioned": {
+          "SAT": 0,
+          "SAT_truth_bounds": [
+            0.0,
+            0.0
+          ],
+          "UNSAT": 64,
+          "WALL": 0
+        }
+      },
+      "route": "EXACT_FULL_HORIZON_LEGALITY"
+    },
+    {
+      "horizon": 1027,
+      "id": "CK_CT_TAIL4",
+      "nulls": [
+        {
+          "complete": true,
+          "first_death": {
+            "death": 124,
+            "status": "EXACT_DEATH"
+          },
+          "key_count": 0,
+          "seconds": 0.001154333003796637,
+          "status": "UNSAT"
+        },
+        {
+          "complete": true,
+          "first_death": {
+            "death": 125,
+            "status": "EXACT_DEATH"
+          },
+          "key_count": 0,
+          "seconds": 0.0010538749629631639,
+          "status": "UNSAT"
+        },
+        {
+          "complete": true,
+          "first_death": {
+            "death": 154,
+            "status": "EXACT_DEATH"
+          },
+          "key_count": 0,
+          "seconds": 0.0012700420338660479,
+          "status": "UNSAT"
+        },
+        {
+          "complete": true,
+          "first_death": {
+            "death": 154,
+            "status": "EXACT_DEATH"
+          },
+          "key_count": 0,
+          "seconds": 0.0012715000193566084,
+          "status": "UNSAT"
+        }
+      ],
+      "parent": {
+        "complete": true,
+        "first_death": {
+          "death": 107,
+          "status": "EXACT_DEATH"
+        },
+        "key_count": 0,
+        "seconds": 0.0012361659901216626,
+        "status": "UNSAT"
+      },
+      "random_first_death_bands": {
+        "iid": {
+          "band95": [
+            100,
+            150
+          ],
+          "censored": 0,
+          "maximum": 160,
+          "minimum": 99,
+          "settled": 64
+        },
+        "opening_conditioned": {
+          "band95": [
+            99,
+            150
+          ],
+          "censored": 0,
+          "maximum": 155,
+          "minimum": 99,
+          "settled": 64
+        }
+      },
+      "random_rates": {
+        "iid": {
+          "SAT": 0,
+          "SAT_truth_bounds": [
+            0.0,
+            0.0
+          ],
+          "UNSAT": 64,
+          "WALL": 0
+        },
+        "opening_conditioned": {
+          "SAT": 0,
+          "SAT_truth_bounds": [
+            0.0,
+            0.0
+          ],
+          "UNSAT": 64,
+          "WALL": 0
+        }
+      },
+      "route": "GATED_FULL_DECODE"
+    },
+    {
+      "horizon": 1027,
+      "id": "CK_CT_SUM",
+      "nulls": [
+        {
+          "complete": true,
+          "first_death": {
+            "death": 124,
+            "status": "EXACT_DEATH"
+          },
+          "key_count": 0,
+          "seconds": 0.0011113749933429062,
+          "status": "UNSAT"
+        },
+        {
+          "complete": true,
+          "first_death": {
+            "death": 150,
+            "status": "EXACT_DEATH"
+          },
+          "key_count": 0,
+          "seconds": 0.0011829999857582152,
+          "status": "UNSAT"
+        },
+        {
+          "complete": true,
+          "first_death": {
+            "death": 124,
+            "status": "EXACT_DEATH"
+          },
+          "key_count": 0,
+          "seconds": 0.0014240829623304307,
+          "status": "UNSAT"
+        },
+        {
+          "complete": true,
+          "first_death": {
+            "death": 130,
+            "status": "EXACT_DEATH"
+          },
+          "key_count": 0,
+          "seconds": 0.0010354580008424819,
+          "status": "UNSAT"
+        }
+      ],
+      "parent": {
+        "complete": true,
+        "first_death": {
+          "death": 142,
+          "status": "EXACT_DEATH"
+        },
+        "key_count": 0,
+        "seconds": 0.0020105000003241003,
+        "status": "UNSAT"
+      },
+      "random_first_death_bands": {
+        "iid": {
+          "band95": [
+            99,
+            148
+          ],
+          "censored": 0,
+          "maximum": 151,
+          "minimum": 99,
+          "settled": 64
+        },
+        "opening_conditioned": {
+          "band95": [
+            99,
+            154
+          ],
+          "censored": 0,
+          "maximum": 156,
+          "minimum": 99,
+          "settled": 64
+        }
+      },
+      "random_rates": {
+        "iid": {
+          "SAT": 0,
+          "SAT_truth_bounds": [
+            0.0,
+            0.0
+          ],
+          "UNSAT": 64,
+          "WALL": 0
+        },
+        "opening_conditioned": {
+          "SAT": 0,
+          "SAT_truth_bounds": [
+            0.0,
+            0.0
+          ],
+          "UNSAT": 64,
+          "WALL": 0
+        }
+      },
+      "route": "GATED_FULL_DECODE"
+    }
+  ]
+}
