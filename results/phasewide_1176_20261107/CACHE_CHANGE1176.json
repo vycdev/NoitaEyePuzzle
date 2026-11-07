@@ -1,0 +1,135 @@
+{
+  "after": {
+    "bytes": 6027,
+    "path": "scripts/pw1176_wide.py",
+    "sha256": "05f594ce5b6237138377410c24c1dc18404de4b5b1234a10933b4fc274d4b92f"
+  },
+  "before": {
+    "bytes": 5757,
+    "path": "generated/pw1176/pw1176_wide_before_cache.py",
+    "sha256": "d3d66d4188c9853a17edbf7aad5d096950b0d9d2a083dc45a526f1ace8b16422"
+  },
+  "change": "Bounded deterministic public-table cache only, before final DECODER_FREEZE1176; model, key order, matching order and selected key/text unchanged.",
+  "controls": {
+    "bytes": 5473,
+    "path": "results/phasewide_1176_20261107/W_CONTROLS_CACHED1176.json",
+    "sha256": "5878133647b11d53cb9244fd931f2aa659ddd801bae0ba285f885f33298ae92b"
+  },
+  "initial_random_calls": "Initial development and first3 random calls loaded uncached code; later calls use exact cached public phase tables. Final cached decoder independently controlled and exposed probes repeated before final freeze.",
+  "probes": [
+    {
+      "identical_selected_key_and_text": true,
+      "result": {
+        "exact_reencryption": true,
+        "first_death_bracket": null,
+        "first_death_cell": null,
+        "grade": {
+          "correct": 1027,
+          "exact_plaintext": true,
+          "exact_reencryption": true,
+          "proof": "Two legal complete puzzle keys emit exactly the same complete ciphertext.",
+          "residual_differences": 0,
+          "residual_equivalence_certified": true,
+          "success": true
+        },
+        "monitor": {
+          "attempt": 0,
+          "cap_seconds": 300.0,
+          "command": [
+            "/Users/vycdev/eyeloop/venv/bin/python",
+            "/Users/vycdev/code/NoitaEyePuzzle/scripts/pw1176_wide.py",
+            "/Users/vycdev/code/NoitaEyePuzzle/generated/pw1176/inputs/w_cachecheck_NH24.json",
+            "/Users/vycdev/code/NoitaEyePuzzle/generated/pw1176/outputs/w_cachecheck_NH24.json"
+          ],
+          "last_errno": 0,
+          "log": {
+            "bytes": 649,
+            "path": "generated/pw1176/logs/w_cachecheck_NH24_0.log",
+            "sha256": "d4e8cba84ca37777addc30c11c53d06ee08011ed4178b816c8f151ac10df1a8e"
+          },
+          "max_consecutive_faults": 0,
+          "memory_cap_bytes": 6442450944,
+          "peak_rss_bytes": 32079872,
+          "queue_wait_seconds": 0.0,
+          "reaped": true,
+          "reason": "EXIT",
+          "returncode": 0,
+          "seconds": 3.1862775000045076,
+          "self_report": null,
+          "successful_libproc_samples": 8,
+          "supervisor_returncode": 0,
+          "tag": "w_cachecheck_NH24",
+          "wait4_rss_bytes": 32079872,
+          "wait4_ru_maxrss": 32079872
+        },
+        "nodes": 10,
+        "output": {
+          "bytes": 11051,
+          "path": "generated/pw1176/outputs/w_cachecheck_NH24.json",
+          "sha256": "c29a4bb11379a3c96b28a997c783bd5738a83317c2a95f372bc90b305a68e522"
+        },
+        "seconds": 2.6369249579729512,
+        "solved_horizon": 1027,
+        "status": "SAT"
+      },
+      "rung": "NH24"
+    },
+    {
+      "identical_selected_key_and_text": true,
+      "result": {
+        "exact_reencryption": true,
+        "first_death_bracket": null,
+        "first_death_cell": null,
+        "grade": {
+          "correct": 1027,
+          "exact_plaintext": true,
+          "exact_reencryption": true,
+          "proof": "Two legal complete puzzle keys emit exactly the same complete ciphertext.",
+          "residual_differences": 0,
+          "residual_equivalence_certified": true,
+          "success": true
+        },
+        "monitor": {
+          "attempt": 0,
+          "cap_seconds": 300.0,
+          "command": [
+            "/Users/vycdev/eyeloop/venv/bin/python",
+            "/Users/vycdev/code/NoitaEyePuzzle/scripts/pw1176_wide.py",
+            "/Users/vycdev/code/NoitaEyePuzzle/generated/pw1176/inputs/w_cachecheck_R.json",
+            "/Users/vycdev/code/NoitaEyePuzzle/generated/pw1176/outputs/w_cachecheck_R.json"
+          ],
+          "last_errno": 0,
+          "log": {
+            "bytes": 643,
+            "path": "generated/pw1176/logs/w_cachecheck_R_0.log",
+            "sha256": "b065e42c10c4fd82e93ff5f76603dcd1a6070691819706acd1029f9edf88d625"
+          },
+          "max_consecutive_faults": 0,
+          "memory_cap_bytes": 6442450944,
+          "peak_rss_bytes": 32063488,
+          "queue_wait_seconds": 0.0,
+          "reaped": true,
+          "reason": "EXIT",
+          "returncode": 0,
+          "seconds": 4.517863708024379,
+          "self_report": null,
+          "successful_libproc_samples": 12,
+          "supervisor_returncode": 0,
+          "tag": "w_cachecheck_R",
+          "wait4_rss_bytes": 32063488,
+          "wait4_ru_maxrss": 32063488
+        },
+        "nodes": 10,
+        "output": {
+          "bytes": 11051,
+          "path": "generated/pw1176/outputs/w_cachecheck_R.json",
+          "sha256": "2789a578d03756152647f8a9c1b3e58aff055cf66bacf40b20e2153902676d62"
+        },
+        "seconds": 3.9919266250217333,
+        "solved_horizon": 1027,
+        "status": "SAT"
+      },
+      "rung": "R"
+    }
+  ]
+}
