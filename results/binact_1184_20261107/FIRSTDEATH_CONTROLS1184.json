@@ -1,0 +1,1055 @@
+{
+  "cases": 12,
+  "independent_exhaustive_each_prefix": true,
+  "rows": [
+    {
+      "case": 0,
+      "exact_first_death": 9,
+      "full_SAT_rightcensored": false,
+      "kind": 0,
+      "result": {
+        "bank_guard_rejections": 0,
+        "deepest_body_positions": [
+          4,
+          3,
+          1
+        ],
+        "first_death_bracket": [
+          9,
+          9
+        ],
+        "first_death_cell": 9,
+        "forbidden_lags": [],
+        "hall_calls": 531,
+        "invalid_leaf_namings": 0,
+        "lookahead_nodes": 262,
+        "max_depth": 8,
+        "max_h_fixed": 3,
+        "memo_hits": 0,
+        "monitor": {
+          "cap_seconds": 30.0,
+          "command": [
+            "/Users/vycdev/eyeloop/venv/bin/python",
+            "/Users/vycdev/code/NoitaEyePuzzle/scripts/bk1184_driver.py",
+            "/Users/vycdev/code/NoitaEyePuzzle/generated/bk1184/inputs/boundary_0_0.json",
+            "/Users/vycdev/code/NoitaEyePuzzle/generated/bk1184/outputs/boundary_0_0.json"
+          ],
+          "last_errno": 0,
+          "log": {
+            "bytes": 637,
+            "path": "generated/bk1184/logs/boundary_0_0_0.log",
+            "sha256": "aac3943bad873edbcf32eef169212e4c150726efc50beb3cd0fa7ca9afede66d"
+          },
+          "max_consecutive_faults": 0,
+          "memory_cap_bytes": 6442450944,
+          "peak_rss_bytes": 1884160,
+          "queue_wait_seconds": 0.0,
+          "reaped": true,
+          "reason": "EXIT",
+          "returncode": 0,
+          "seconds": 0.4300787500105798,
+          "self_report": null,
+          "successful_libproc_samples": 1,
+          "supervisor_returncode": 0,
+          "tag": "boundary_0_0",
+          "wait4_rss_bytes": 1884160,
+          "wait4_ru_maxrss": 1884160
+        },
+        "nodes": 222,
+        "output": {
+          "bytes": 585,
+          "path": "generated/bk1184/outputs/boundary_0_0.json",
+          "sha256": "a99cd750f07341434f2a685a71dd4a42372540e500d5a3105c93f64da1f8cb49"
+        },
+        "prefix_independent_reencryption": true,
+        "seconds": 0.001353667,
+        "solved_horizon": 8,
+        "status": "UNSAT",
+        "trace": [
+          {
+            "horizon": 15,
+            "nodes": 68,
+            "status": 0
+          },
+          {
+            "horizon": 7,
+            "nodes": 12,
+            "status": 1
+          },
+          {
+            "horizon": 11,
+            "nodes": 68,
+            "status": 0
+          },
+          {
+            "horizon": 9,
+            "nodes": 60,
+            "status": 0
+          },
+          {
+            "horizon": 8,
+            "nodes": 14,
+            "status": 1
+          }
+        ]
+      }
+    },
+    {
+      "case": 1,
+      "exact_first_death": 14,
+      "full_SAT_rightcensored": false,
+      "kind": 0,
+      "result": {
+        "bank_guard_rejections": 0,
+        "deepest_body_positions": [
+          4,
+          5,
+          4
+        ],
+        "first_death_bracket": [
+          14,
+          14
+        ],
+        "first_death_cell": 14,
+        "forbidden_lags": [],
+        "hall_calls": 303,
+        "invalid_leaf_namings": 0,
+        "lookahead_nodes": 149,
+        "max_depth": 13,
+        "max_h_fixed": 3,
+        "memo_hits": 0,
+        "monitor": {
+          "cap_seconds": 30.0,
+          "command": [
+            "/Users/vycdev/eyeloop/venv/bin/python",
+            "/Users/vycdev/code/NoitaEyePuzzle/scripts/bk1184_driver.py",
+            "/Users/vycdev/code/NoitaEyePuzzle/generated/bk1184/inputs/boundary_0_1.json",
+            "/Users/vycdev/code/NoitaEyePuzzle/generated/bk1184/outputs/boundary_0_1.json"
+          ],
+          "last_errno": 0,
+          "log": {
+            "bytes": 638,
+            "path": "generated/bk1184/logs/boundary_0_1_0.log",
+            "sha256": "e864cc99aaf6b71ccb25a7cf09ba2c719fd03ea3153085f0c9009ed2aa0f2718"
+          },
+          "max_consecutive_faults": 0,
+          "memory_cap_bytes": 6442450944,
+          "peak_rss_bytes": 1884160,
+          "queue_wait_seconds": 0.0,
+          "reaped": true,
+          "reason": "EXIT",
+          "returncode": 0,
+          "seconds": 0.44212816696381196,
+          "self_report": null,
+          "successful_libproc_samples": 1,
+          "supervisor_returncode": 0,
+          "tag": "boundary_0_1",
+          "wait4_rss_bytes": 1884160,
+          "wait4_ru_maxrss": 1884160
+        },
+        "nodes": 157,
+        "output": {
+          "bytes": 604,
+          "path": "generated/bk1184/outputs/boundary_0_1.json",
+          "sha256": "04c885bf3647c39b8495a0f593d19366b86d5aa95dc8971e8257c47eb634f97a"
+        },
+        "prefix_independent_reencryption": true,
+        "seconds": 0.001433417,
+        "solved_horizon": 13,
+        "status": "UNSAT",
+        "trace": [
+          {
+            "horizon": 15,
+            "nodes": 53,
+            "status": 0
+          },
+          {
+            "horizon": 7,
+            "nodes": 10,
+            "status": 1
+          },
+          {
+            "horizon": 11,
+            "nodes": 14,
+            "status": 1
+          },
+          {
+            "horizon": 13,
+            "nodes": 28,
+            "status": 1
+          },
+          {
+            "horizon": 14,
+            "nodes": 52,
+            "status": 0
+          }
+        ]
+      }
+    },
+    {
+      "case": 2,
+      "exact_first_death": null,
+      "full_SAT_rightcensored": true,
+      "kind": 0,
+      "result": {
+        "bank_guard_rejections": 0,
+        "deepest_body_positions": [
+          4,
+          5,
+          6
+        ],
+        "exact_reencryption": true,
+        "first_death_bracket": [
+          16,
+          null
+        ],
+        "first_death_cell": null,
+        "forbidden_lags": [],
+        "hall_calls": 34,
+        "independent_reencryption": true,
+        "invalid_leaf_namings": 0,
+        "lookahead_nodes": 15,
+        "max_depth": 15,
+        "max_h_fixed": 3,
+        "memo_hits": 0,
+        "monitor": {
+          "cap_seconds": 30.0,
+          "command": [
+            "/Users/vycdev/eyeloop/venv/bin/python",
+            "/Users/vycdev/code/NoitaEyePuzzle/scripts/bk1184_driver.py",
+            "/Users/vycdev/code/NoitaEyePuzzle/generated/bk1184/inputs/boundary_0_2.json",
+            "/Users/vycdev/code/NoitaEyePuzzle/generated/bk1184/outputs/boundary_0_2.json"
+          ],
+          "last_errno": 0,
+          "log": {
+            "bytes": 637,
+            "path": "generated/bk1184/logs/boundary_0_2_0.log",
+            "sha256": "2a7d5e2a5d9afab244bef1a0a72116ce4fee2977978924f300a2379daf88f61b"
+          },
+          "max_consecutive_faults": 0,
+          "memory_cap_bytes": 6442450944,
+          "peak_rss_bytes": 1818624,
+          "queue_wait_seconds": 0.0,
+          "reaped": true,
+          "reason": "EXIT",
+          "returncode": 0,
+          "seconds": 0.2841888749971986,
+          "self_report": null,
+          "successful_libproc_samples": 1,
+          "supervisor_returncode": 0,
+          "tag": "boundary_0_2",
+          "wait4_rss_bytes": 1818624,
+          "wait4_ru_maxrss": 1818624
+        },
+        "nodes": 20,
+        "output": {
+          "bytes": 463,
+          "path": "generated/bk1184/outputs/boundary_0_2.json",
+          "sha256": "e69f5f28a50290239636c5171cf00c3d76c0b9f9114e618460d3ffdeac355c4e"
+        },
+        "right_censored_at": 15,
+        "seconds": 0.000400834,
+        "solved_horizon": 15,
+        "status": "SAT",
+        "trace": [
+          {
+            "horizon": 15,
+            "nodes": 20,
+            "status": 1
+          }
+        ]
+      }
+    },
+    {
+      "case": 3,
+      "exact_first_death": 12,
+      "full_SAT_rightcensored": false,
+      "kind": 0,
+      "result": {
+        "bank_guard_rejections": 0,
+        "deepest_body_positions": [
+          4,
+          5,
+          2
+        ],
+        "first_death_bracket": [
+          12,
+          12
+        ],
+        "first_death_cell": 12,
+        "forbidden_lags": [],
+        "hall_calls": 766,
+        "invalid_leaf_namings": 0,
+        "lookahead_nodes": 361,
+        "max_depth": 11,
+        "max_h_fixed": 3,
+        "memo_hits": 0,
+        "monitor": {
+          "cap_seconds": 30.0,
+          "command": [
+            "/Users/vycdev/eyeloop/venv/bin/python",
+            "/Users/vycdev/code/NoitaEyePuzzle/scripts/bk1184_driver.py",
+            "/Users/vycdev/code/NoitaEyePuzzle/generated/bk1184/inputs/boundary_0_3.json",
+            "/Users/vycdev/code/NoitaEyePuzzle/generated/bk1184/outputs/boundary_0_3.json"
+          ],
+          "last_errno": 0,
+          "log": {
+            "bytes": 638,
+            "path": "generated/bk1184/logs/boundary_0_3_0.log",
+            "sha256": "613b8a81ce4998da8df4f00c9c2fcd903ab3707026d557362a3b118b9b61c136"
+          },
+          "max_consecutive_faults": 0,
+          "memory_cap_bytes": 6442450944,
+          "peak_rss_bytes": 1966080,
+          "queue_wait_seconds": 0.0,
+          "reaped": true,
+          "reason": "EXIT",
+          "returncode": 0,
+          "seconds": 0.44077099999412894,
+          "self_report": null,
+          "successful_libproc_samples": 1,
+          "supervisor_returncode": 0,
+          "tag": "boundary_0_3",
+          "wait4_rss_bytes": 1966080,
+          "wait4_ru_maxrss": 1966080
+        },
+        "nodes": 340,
+        "output": {
+          "bytes": 603,
+          "path": "generated/bk1184/outputs/boundary_0_3.json",
+          "sha256": "34577d6d28482ec24d4ddc0c2ccc2eddd137cf079e659bcd20523d9547ac4d76"
+        },
+        "prefix_independent_reencryption": true,
+        "seconds": 0.002832875,
+        "solved_horizon": 11,
+        "status": "UNSAT",
+        "trace": [
+          {
+            "horizon": 15,
+            "nodes": 101,
+            "status": 0
+          },
+          {
+            "horizon": 7,
+            "nodes": 11,
+            "status": 1
+          },
+          {
+            "horizon": 11,
+            "nodes": 26,
+            "status": 1
+          },
+          {
+            "horizon": 13,
+            "nodes": 101,
+            "status": 0
+          },
+          {
+            "horizon": 12,
+            "nodes": 101,
+            "status": 0
+          }
+        ]
+      }
+    },
+    {
+      "case": 4,
+      "exact_first_death": 11,
+      "full_SAT_rightcensored": false,
+      "kind": 0,
+      "result": {
+        "bank_guard_rejections": 0,
+        "deepest_body_positions": [
+          4,
+          5,
+          1
+        ],
+        "first_death_bracket": [
+          11,
+          11
+        ],
+        "first_death_cell": 11,
+        "forbidden_lags": [],
+        "hall_calls": 295,
+        "invalid_leaf_namings": 0,
+        "lookahead_nodes": 135,
+        "max_depth": 10,
+        "max_h_fixed": 3,
+        "memo_hits": 0,
+        "monitor": {
+          "cap_seconds": 30.0,
+          "command": [
+            "/Users/vycdev/eyeloop/venv/bin/python",
+            "/Users/vycdev/code/NoitaEyePuzzle/scripts/bk1184_driver.py",
+            "/Users/vycdev/code/NoitaEyePuzzle/generated/bk1184/inputs/boundary_0_4.json",
+            "/Users/vycdev/code/NoitaEyePuzzle/generated/bk1184/outputs/boundary_0_4.json"
+          ],
+          "last_errno": 0,
+          "log": {
+            "bytes": 638,
+            "path": "generated/bk1184/logs/boundary_0_4_0.log",
+            "sha256": "e2fd76cb494f699eba7d760024d4035be699512e168c849619197a68e69d5b71"
+          },
+          "max_consecutive_faults": 0,
+          "memory_cap_bytes": 6442450944,
+          "peak_rss_bytes": 1916928,
+          "queue_wait_seconds": 0.0,
+          "reaped": true,
+          "reason": "EXIT",
+          "returncode": 0,
+          "seconds": 0.37164770800154656,
+          "self_report": null,
+          "successful_libproc_samples": 1,
+          "supervisor_returncode": 0,
+          "tag": "boundary_0_4",
+          "wait4_rss_bytes": 1916928,
+          "wait4_ru_maxrss": 1916928
+        },
+        "nodes": 153,
+        "output": {
+          "bytes": 597,
+          "path": "generated/bk1184/outputs/boundary_0_4.json",
+          "sha256": "b593156bc2f310959fff8ec7db518ed5da18ada2e7d6a8ffffeb40b2d2f877ee"
+        },
+        "prefix_independent_reencryption": true,
+        "seconds": 0.001073041,
+        "solved_horizon": 10,
+        "status": "UNSAT",
+        "trace": [
+          {
+            "horizon": 15,
+            "nodes": 57,
+            "status": 0
+          },
+          {
+            "horizon": 7,
+            "nodes": 12,
+            "status": 1
+          },
+          {
+            "horizon": 11,
+            "nodes": 56,
+            "status": 0
+          },
+          {
+            "horizon": 9,
+            "nodes": 14,
+            "status": 1
+          },
+          {
+            "horizon": 10,
+            "nodes": 14,
+            "status": 1
+          }
+        ]
+      }
+    },
+    {
+      "case": 5,
+      "exact_first_death": null,
+      "full_SAT_rightcensored": true,
+      "kind": 0,
+      "result": {
+        "bank_guard_rejections": 0,
+        "deepest_body_positions": [
+          4,
+          5,
+          6
+        ],
+        "exact_reencryption": true,
+        "first_death_bracket": [
+          16,
+          null
+        ],
+        "first_death_cell": null,
+        "forbidden_lags": [],
+        "hall_calls": 106,
+        "independent_reencryption": true,
+        "invalid_leaf_namings": 0,
+        "lookahead_nodes": 52,
+        "max_depth": 15,
+        "max_h_fixed": 3,
+        "memo_hits": 0,
+        "monitor": {
+          "cap_seconds": 30.0,
+          "command": [
+            "/Users/vycdev/eyeloop/venv/bin/python",
+            "/Users/vycdev/code/NoitaEyePuzzle/scripts/bk1184_driver.py",
+            "/Users/vycdev/code/NoitaEyePuzzle/generated/bk1184/inputs/boundary_0_5.json",
+            "/Users/vycdev/code/NoitaEyePuzzle/generated/bk1184/outputs/boundary_0_5.json"
+          ],
+          "last_errno": 0,
+          "log": {
+            "bytes": 638,
+            "path": "generated/bk1184/logs/boundary_0_5_0.log",
+            "sha256": "0542f44b0a559833b66c4b8e661b86a8d41f3dcb30b902b32e64fb905f8803f9"
+          },
+          "max_consecutive_faults": 0,
+          "memory_cap_bytes": 6442450944,
+          "peak_rss_bytes": 1867776,
+          "queue_wait_seconds": 0.0,
+          "reaped": true,
+          "reason": "EXIT",
+          "returncode": 0,
+          "seconds": 0.45860520901624113,
+          "self_report": null,
+          "successful_libproc_samples": 1,
+          "supervisor_returncode": 0,
+          "tag": "boundary_0_5",
+          "wait4_rss_bytes": 1867776,
+          "wait4_ru_maxrss": 1867776
+        },
+        "nodes": 54,
+        "output": {
+          "bytes": 464,
+          "path": "generated/bk1184/outputs/boundary_0_5.json",
+          "sha256": "4be3535afad566fc0600c0d5d8bbd2a1623716cc031451644572ea16ead3f911"
+        },
+        "right_censored_at": 15,
+        "seconds": 0.003342375,
+        "solved_horizon": 15,
+        "status": "SAT",
+        "trace": [
+          {
+            "horizon": 15,
+            "nodes": 54,
+            "status": 1
+          }
+        ]
+      }
+    },
+    {
+      "case": 0,
+      "exact_first_death": 6,
+      "full_SAT_rightcensored": false,
+      "kind": 1,
+      "result": {
+        "bank_guard_rejections": 0,
+        "deepest_body_positions": [
+          4,
+          1,
+          1
+        ],
+        "first_death_bracket": [
+          6,
+          6
+        ],
+        "first_death_cell": 6,
+        "forbidden_lags": [],
+        "hall_calls": 180,
+        "invalid_leaf_namings": 0,
+        "lookahead_nodes": 72,
+        "max_depth": 6,
+        "max_h_fixed": 3,
+        "memo_hits": 0,
+        "monitor": {
+          "cap_seconds": 30.0,
+          "command": [
+            "/Users/vycdev/eyeloop/venv/bin/python",
+            "/Users/vycdev/code/NoitaEyePuzzle/scripts/bk1184_driver.py",
+            "/Users/vycdev/code/NoitaEyePuzzle/generated/bk1184/inputs/boundary_1_0.json",
+            "/Users/vycdev/code/NoitaEyePuzzle/generated/bk1184/outputs/boundary_1_0.json"
+          ],
+          "last_errno": 0,
+          "log": {
+            "bytes": 638,
+            "path": "generated/bk1184/logs/boundary_1_0_0.log",
+            "sha256": "dfa186e022e1a9a9d9053d21f4ef0d03cd1dee728cae62f2033f2b8129eef27b"
+          },
+          "max_consecutive_faults": 0,
+          "memory_cap_bytes": 6442450944,
+          "peak_rss_bytes": 1851392,
+          "queue_wait_seconds": 0.0,
+          "reaped": true,
+          "reason": "EXIT",
+          "returncode": 0,
+          "seconds": 0.43648591596866027,
+          "self_report": null,
+          "successful_libproc_samples": 1,
+          "supervisor_returncode": 0,
+          "tag": "boundary_1_0",
+          "wait4_rss_bytes": 1851392,
+          "wait4_ru_maxrss": 1851392
+        },
+        "nodes": 110,
+        "output": {
+          "bytes": 576,
+          "path": "generated/bk1184/outputs/boundary_1_0.json",
+          "sha256": "ab0c09640de26be51b9f73738123cb8a9b74ddbd11b662987fa02c00ae00ade6"
+        },
+        "prefix_independent_reencryption": true,
+        "seconds": 0.001374833,
+        "solved_horizon": 5,
+        "status": "UNSAT",
+        "trace": [
+          {
+            "horizon": 15,
+            "nodes": 29,
+            "status": 0
+          },
+          {
+            "horizon": 7,
+            "nodes": 31,
+            "status": 0
+          },
+          {
+            "horizon": 3,
+            "nodes": 9,
+            "status": 1
+          },
+          {
+            "horizon": 5,
+            "nodes": 10,
+            "status": 1
+          },
+          {
+            "horizon": 6,
+            "nodes": 31,
+            "status": 0
+          }
+        ]
+      }
+    },
+    {
+      "case": 1,
+      "exact_first_death": 12,
+      "full_SAT_rightcensored": false,
+      "kind": 1,
+      "result": {
+        "bank_guard_rejections": 0,
+        "deepest_body_positions": [
+          4,
+          5,
+          2
+        ],
+        "first_death_bracket": [
+          12,
+          12
+        ],
+        "first_death_cell": 12,
+        "forbidden_lags": [],
+        "hall_calls": 543,
+        "invalid_leaf_namings": 0,
+        "lookahead_nodes": 256,
+        "max_depth": 11,
+        "max_h_fixed": 3,
+        "memo_hits": 0,
+        "monitor": {
+          "cap_seconds": 30.0,
+          "command": [
+            "/Users/vycdev/eyeloop/venv/bin/python",
+            "/Users/vycdev/code/NoitaEyePuzzle/scripts/bk1184_driver.py",
+            "/Users/vycdev/code/NoitaEyePuzzle/generated/bk1184/inputs/boundary_1_1.json",
+            "/Users/vycdev/code/NoitaEyePuzzle/generated/bk1184/outputs/boundary_1_1.json"
+          ],
+          "last_errno": 0,
+          "log": {
+            "bytes": 636,
+            "path": "generated/bk1184/logs/boundary_1_1_0.log",
+            "sha256": "1753dcd4fd604531bc6877f545bb60e3900a57030ab12fa62ddd266a0904acdc"
+          },
+          "max_consecutive_faults": 0,
+          "memory_cap_bytes": 6442450944,
+          "peak_rss_bytes": 1900544,
+          "queue_wait_seconds": 0.0,
+          "reaped": true,
+          "reason": "EXIT",
+          "returncode": 0,
+          "seconds": 0.363528708985541,
+          "self_report": null,
+          "successful_libproc_samples": 1,
+          "supervisor_returncode": 0,
+          "tag": "boundary_1_1",
+          "wait4_rss_bytes": 1900544,
+          "wait4_ru_maxrss": 1900544
+        },
+        "nodes": 289,
+        "output": {
+          "bytes": 600,
+          "path": "generated/bk1184/outputs/boundary_1_1.json",
+          "sha256": "3b612b7dc2df21b456a756460169bb1d50d56f99c590788bc065be91722da679"
+        },
+        "prefix_independent_reencryption": true,
+        "seconds": 0.002474458,
+        "solved_horizon": 11,
+        "status": "UNSAT",
+        "trace": [
+          {
+            "horizon": 15,
+            "nodes": 88,
+            "status": 0
+          },
+          {
+            "horizon": 7,
+            "nodes": 12,
+            "status": 1
+          },
+          {
+            "horizon": 11,
+            "nodes": 13,
+            "status": 1
+          },
+          {
+            "horizon": 13,
+            "nodes": 88,
+            "status": 0
+          },
+          {
+            "horizon": 12,
+            "nodes": 88,
+            "status": 0
+          }
+        ]
+      }
+    },
+    {
+      "case": 2,
+      "exact_first_death": 10,
+      "full_SAT_rightcensored": false,
+      "kind": 1,
+      "result": {
+        "bank_guard_rejections": 0,
+        "deepest_body_positions": [
+          4,
+          5
+        ],
+        "first_death_bracket": [
+          10,
+          10
+        ],
+        "first_death_cell": 10,
+        "forbidden_lags": [],
+        "hall_calls": 236,
+        "invalid_leaf_namings": 0,
+        "lookahead_nodes": 126,
+        "max_depth": 9,
+        "max_h_fixed": 3,
+        "memo_hits": 0,
+        "monitor": {
+          "cap_seconds": 30.0,
+          "command": [
+            "/Users/vycdev/eyeloop/venv/bin/python",
+            "/Users/vycdev/code/NoitaEyePuzzle/scripts/bk1184_driver.py",
+            "/Users/vycdev/code/NoitaEyePuzzle/generated/bk1184/inputs/boundary_1_2.json",
+            "/Users/vycdev/code/NoitaEyePuzzle/generated/bk1184/outputs/boundary_1_2.json"
+          ],
+          "last_errno": 0,
+          "log": {
+            "bytes": 638,
+            "path": "generated/bk1184/logs/boundary_1_2_0.log",
+            "sha256": "580244c2d9c3ce6306ea22c570880c3aa545b80a24758ba72ade24fa77707340"
+          },
+          "max_consecutive_faults": 0,
+          "memory_cap_bytes": 6442450944,
+          "peak_rss_bytes": 1851392,
+          "queue_wait_seconds": 0.0,
+          "reaped": true,
+          "reason": "EXIT",
+          "returncode": 0,
+          "seconds": 0.44991220795782283,
+          "self_report": null,
+          "successful_libproc_samples": 1,
+          "supervisor_returncode": 0,
+          "tag": "boundary_1_2",
+          "wait4_rss_bytes": 1851392,
+          "wait4_ru_maxrss": 1851392
+        },
+        "nodes": 112,
+        "output": {
+          "bytes": 589,
+          "path": "generated/bk1184/outputs/boundary_1_2.json",
+          "sha256": "b4a818203ffd15e09a4a0e0a7d0a55107fce8e76498b433abd796c16e50f3a99"
+        },
+        "prefix_independent_reencryption": true,
+        "seconds": 0.000928625,
+        "solved_horizon": 9,
+        "status": "UNSAT",
+        "trace": [
+          {
+            "horizon": 15,
+            "nodes": 17,
+            "status": 0
+          },
+          {
+            "horizon": 7,
+            "nodes": 10,
+            "status": 1
+          },
+          {
+            "horizon": 11,
+            "nodes": 17,
+            "status": 0
+          },
+          {
+            "horizon": 9,
+            "nodes": 14,
+            "status": 1
+          },
+          {
+            "horizon": 10,
+            "nodes": 54,
+            "status": 0
+          }
+        ]
+      }
+    },
+    {
+      "case": 3,
+      "exact_first_death": 11,
+      "full_SAT_rightcensored": false,
+      "kind": 1,
+      "result": {
+        "bank_guard_rejections": 0,
+        "deepest_body_positions": [
+          4,
+          5,
+          1
+        ],
+        "first_death_bracket": [
+          11,
+          11
+        ],
+        "first_death_cell": 11,
+        "forbidden_lags": [],
+        "hall_calls": 178,
+        "invalid_leaf_namings": 0,
+        "lookahead_nodes": 85,
+        "max_depth": 10,
+        "max_h_fixed": 3,
+        "memo_hits": 0,
+        "monitor": {
+          "cap_seconds": 30.0,
+          "command": [
+            "/Users/vycdev/eyeloop/venv/bin/python",
+            "/Users/vycdev/code/NoitaEyePuzzle/scripts/bk1184_driver.py",
+            "/Users/vycdev/code/NoitaEyePuzzle/generated/bk1184/inputs/boundary_1_3.json",
+            "/Users/vycdev/code/NoitaEyePuzzle/generated/bk1184/outputs/boundary_1_3.json"
+          ],
+          "last_errno": 0,
+          "log": {
+            "bytes": 638,
+            "path": "generated/bk1184/logs/boundary_1_3_0.log",
+            "sha256": "a881711b1498b73bd87fe3208ae5a47c72207ab1d18b218a6b9bb90f8e82abc5"
+          },
+          "max_consecutive_faults": 0,
+          "memory_cap_bytes": 6442450944,
+          "peak_rss_bytes": 1851392,
+          "queue_wait_seconds": 0.0,
+          "reaped": true,
+          "reason": "EXIT",
+          "returncode": 0,
+          "seconds": 0.42073054099455476,
+          "self_report": null,
+          "successful_libproc_samples": 1,
+          "supervisor_returncode": 0,
+          "tag": "boundary_1_3",
+          "wait4_rss_bytes": 1851392,
+          "wait4_ru_maxrss": 1851392
+        },
+        "nodes": 96,
+        "output": {
+          "bytes": 595,
+          "path": "generated/bk1184/outputs/boundary_1_3.json",
+          "sha256": "6b9ea0a9df6e8bc0bc2ebdf389d238b3e77343007873a73712d4c92a25f9946f"
+        },
+        "prefix_independent_reencryption": true,
+        "seconds": 0.000833959,
+        "solved_horizon": 10,
+        "status": "UNSAT",
+        "trace": [
+          {
+            "horizon": 15,
+            "nodes": 31,
+            "status": 0
+          },
+          {
+            "horizon": 7,
+            "nodes": 10,
+            "status": 1
+          },
+          {
+            "horizon": 11,
+            "nodes": 31,
+            "status": 0
+          },
+          {
+            "horizon": 9,
+            "nodes": 12,
+            "status": 1
+          },
+          {
+            "horizon": 10,
+            "nodes": 12,
+            "status": 1
+          }
+        ]
+      }
+    },
+    {
+      "case": 4,
+      "exact_first_death": null,
+      "full_SAT_rightcensored": true,
+      "kind": 1,
+      "result": {
+        "bank_guard_rejections": 0,
+        "deepest_body_positions": [
+          4,
+          5,
+          6
+        ],
+        "exact_reencryption": true,
+        "first_death_bracket": [
+          16,
+          null
+        ],
+        "first_death_cell": null,
+        "forbidden_lags": [],
+        "hall_calls": 127,
+        "independent_reencryption": true,
+        "invalid_leaf_namings": 0,
+        "lookahead_nodes": 60,
+        "max_depth": 15,
+        "max_h_fixed": 3,
+        "memo_hits": 0,
+        "monitor": {
+          "cap_seconds": 30.0,
+          "command": [
+            "/Users/vycdev/eyeloop/venv/bin/python",
+            "/Users/vycdev/code/NoitaEyePuzzle/scripts/bk1184_driver.py",
+            "/Users/vycdev/code/NoitaEyePuzzle/generated/bk1184/inputs/boundary_1_4.json",
+            "/Users/vycdev/code/NoitaEyePuzzle/generated/bk1184/outputs/boundary_1_4.json"
+          ],
+          "last_errno": 0,
+          "log": {
+            "bytes": 638,
+            "path": "generated/bk1184/logs/boundary_1_4_0.log",
+            "sha256": "01cd6772e8f73b4321dad1934cb35973ac86c3b7877a461dc5650856310df252"
+          },
+          "max_consecutive_faults": 0,
+          "memory_cap_bytes": 6442450944,
+          "peak_rss_bytes": 1851392,
+          "queue_wait_seconds": 0.0,
+          "reaped": true,
+          "reason": "EXIT",
+          "returncode": 0,
+          "seconds": 0.30093899997882545,
+          "self_report": null,
+          "successful_libproc_samples": 1,
+          "supervisor_returncode": 0,
+          "tag": "boundary_1_4",
+          "wait4_rss_bytes": 1851392,
+          "wait4_ru_maxrss": 1851392
+        },
+        "nodes": 68,
+        "output": {
+          "bytes": 464,
+          "path": "generated/bk1184/outputs/boundary_1_4.json",
+          "sha256": "4dbeeb5a9fbacac54b9b45c6d4acae4bf3b17175a504f1636efde50a79811d33"
+        },
+        "right_censored_at": 15,
+        "seconds": 0.001527291,
+        "solved_horizon": 15,
+        "status": "SAT",
+        "trace": [
+          {
+            "horizon": 15,
+            "nodes": 68,
+            "status": 1
+          }
+        ]
+      }
+    },
+    {
+      "case": 5,
+      "exact_first_death": 10,
+      "full_SAT_rightcensored": false,
+      "kind": 1,
+      "result": {
+        "bank_guard_rejections": 0,
+        "deepest_body_positions": [
+          4,
+          5
+        ],
+        "first_death_bracket": [
+          10,
+          10
+        ],
+        "first_death_cell": 10,
+        "forbidden_lags": [],
+        "hall_calls": 132,
+        "invalid_leaf_namings": 0,
+        "lookahead_nodes": 67,
+        "max_depth": 9,
+        "max_h_fixed": 3,
+        "memo_hits": 0,
+        "monitor": {
+          "cap_seconds": 30.0,
+          "command": [
+            "/Users/vycdev/eyeloop/venv/bin/python",
+            "/Users/vycdev/code/NoitaEyePuzzle/scripts/bk1184_driver.py",
+            "/Users/vycdev/code/NoitaEyePuzzle/generated/bk1184/inputs/boundary_1_5.json",
+            "/Users/vycdev/code/NoitaEyePuzzle/generated/bk1184/outputs/boundary_1_5.json"
+          ],
+          "last_errno": 0,
+          "log": {
+            "bytes": 638,
+            "path": "generated/bk1184/logs/boundary_1_5_0.log",
+            "sha256": "d6a453aba84655ad27cce293c1c80308b92cc77f868e3555eb338daa9e9a730e"
+          },
+          "max_consecutive_faults": 0,
+          "memory_cap_bytes": 6442450944,
+          "peak_rss_bytes": 1867776,
+          "queue_wait_seconds": 0.0,
+          "reaped": true,
+          "reason": "EXIT",
+          "returncode": 0,
+          "seconds": 0.46274279098724946,
+          "self_report": null,
+          "successful_libproc_samples": 1,
+          "supervisor_returncode": 0,
+          "tag": "boundary_1_5",
+          "wait4_rss_bytes": 1867776,
+          "wait4_ru_maxrss": 1867776
+        },
+        "nodes": 67,
+        "output": {
+          "bytes": 587,
+          "path": "generated/bk1184/outputs/boundary_1_5.json",
+          "sha256": "40f317326c6598f63945191a8d7040980e9338e02042b21a081a9f14ddc6e67d"
+        },
+        "prefix_independent_reencryption": true,
+        "seconds": 0.000704875,
+        "solved_horizon": 9,
+        "status": "UNSAT",
+        "trace": [
+          {
+            "horizon": 15,
+            "nodes": 13,
+            "status": 0
+          },
+          {
+            "horizon": 7,
+            "nodes": 11,
+            "status": 1
+          },
+          {
+            "horizon": 11,
+            "nodes": 13,
+            "status": 0
+          },
+          {
+            "horizon": 9,
+            "nodes": 17,
+            "status": 1
+          },
+          {
+            "horizon": 10,
+            "nodes": 13,
+            "status": 0
+          }
+        ]
+      }
+    }
+  ],
+  "status": "PASS"
+}

@@ -1,0 +1,25 @@
+{
+  "L": 2,
+  "before_calls": true,
+  "cap": 60,
+  "cases_per_host": {
+    "iid": 8,
+    "opening_conditioned": 8
+  },
+  "first_death": "Exact monotone row-major prefix search:64,128,... until first UNSAT, then bisect. Every SATprefix has replayedkey. Caps preserve rigorous bracket and are not survival or death certificates. A full-SAT n+1sentinel is normalized to rightcensoring, not an exact death.",
+  "hosts": [
+    "LP",
+    "TOPDECK"
+  ],
+  "labels": "iid median<200 RIGID; >=250 FLEXIBLE; otherwise BETWEEN. If censored interval does not decide, UNKNOWN_CAPPED.",
+  "seeds": {
+    "LP": {
+      "iid": 1184600000,
+      "opening_conditioned": 1184600100
+    },
+    "TOPDECK": {
+      "iid": 1184600200,
+      "opening_conditioned": 1184600300
+    }
+  }
+}
