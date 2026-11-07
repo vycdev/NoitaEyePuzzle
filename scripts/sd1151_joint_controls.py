@@ -17,7 +17,11 @@ def main():
    for k in keys:
     if isinstance(k,dict) and 'sigma' in k:k['sigma']=list(range(83))
    b=Builder(name,lengths=[2,4],reduced=True,source_A=2);sel=b.var(0,1,'selector');flat=flatten(b.key)
-   for x,a,c in zip(flat,flatten(keys[0]),flatten(keys[1])):
+   mapped=keys
+   if name=='CA_LINEAR':
+    from sd1151_linear import basis_from_state
+    mapped=[dict(stream_basis=basis_from_state(k['state'])) for k in keys]
+   for x,a,c in zip(flat,flatten(mapped[0]),flatten(mapped[1])):
     if isinstance(x,int):assert x==a==c
     else:
      if a==c:b.m.Add(x==a)

@@ -26,11 +26,11 @@ def windows(name,ids,length):
   for t in range(len(v)-length+1):vals.setdefault(tuple(v[t:t+length]),(bid,t))
  return tuple(vals),vals
 class Builder:
- def __init__(self,name,grammar='G_FREE',fixed_key=None,observed=None,book_ids=None,guide=False,lengths=None,reduced=False,source_A=None,contract=True,encode_flat=False):
+ def __init__(self,name,grammar='G_FREE',fixed_key=None,observed=None,book_ids=None,guide=False,lengths=None,reduced=False,source_A=None,contract=True,encode_flat=False,enforce_union=True):
   self.name=name;self.grammar=grammar;self.fixed=fixed_key;self.m=cp.CpModel();self.guide=guide;self.reduced=reduced
   self.lengths=L if lengths is None else lengths;self.h=max(self.lengths);self.n=83;self.serial=0;self.key={};self.keyvars=[];self.seams=[];self.book_ids=tuple(book_pool(book_ids)) if grammar=='G_NAT' else ()
   A=source_A or (83 if name.startswith('N_') else 27);self.A=A
-  if reduced:
+  if reduced or not enforce_union:
    self.classes=[list(range(sum(self.lengths[:b]),sum(self.lengths[:b+1]))) for b in range(len(self.lengths))];self.neq=[]
   else:self.classes,self.neq=union_geometry()
   roots=sorted(set(sum(self.classes,[])));self.av={r:self.var(0,A-1,'a') for r in roots};self.aa=[[self.av[r] for r in row] for row in self.classes]
@@ -209,7 +209,15 @@ class Builder:
   if isinstance(x,int):return x
   v=self.var(lo,hi,'idx');self.m.Add(v==x);return v
  def ca(self):
-  name=self.name;size=82 if name=='CA_REV' else 83
+  name=self.name
+  if name=='CA_LINEAR':
+   from sd1151_linear import basis_from_state
+   if self.fixed is None:
+    basis=self.field('stream_basis',0,82,83);self.key['stream_basis']=basis
+   else:
+    self.key['state']=self.fixed['state'];basis=basis_from_state(self.fixed['state'])
+   return [self.mod(pow(6,t//83,83)*basis[t%83],83) for t in range(self.h)]
+  size=82 if name=='CA_REV' else 83
   state=self.field('state',0,1 if name=='CA_RULE30' else 82,size);self.key['state']=state
   old,z=(state[:41],state[41:]) if name=='CA_REV' else (None,state);out=[]
   for t in range(self.h):
@@ -237,7 +245,11 @@ class Builder:
    if isinstance(x,dict):return {k:cv(v) for k,v in x.items()}
    if isinstance(x,list):return [cv(v) for v in x]
    return x if isinstance(x,int) else solver.Value(x)
-  return cv(self.key)
+  key=cv(self.key)
+  if self.name=='CA_LINEAR' and 'stream_basis' in key:
+   from sd1151_linear import state_from_basis
+   return dict(state=state_from_basis(key['stream_basis']))
+  return key
  def values(self,s):return [[s.Value(a) for a in row] for row in self.aa],[[a if isinstance(a,int) else s.Value(a) for a in row] for row in self.gg]
  def nogood(self,ct):
   self.m.AddForbiddenAssignments(sum(self.gg,[]),[sum(ct,[])])
@@ -255,7 +267,7 @@ def validate_source(name,pt,grammar,ids):
     t+=n
  return True
 
-def solve(name,grammar='G_FREE',seconds=30,fixed_key=None,observed=None,book_ids=None,guide=True,full_contract=True,outfile=None):
+def solve(name,grammar='G_FREE',seconds=30,fixed_key=None,observed=None,book_ids=None,guide=True,full_contract=True,outfile=None,encode_flat=False,source_union=True):
  tick=time.monotonic();book_ids=book_pool(book_ids) if grammar=='G_NAT' else [];failures=[];attempts=0;branch_keys=[fixed_key]
  if name=='D_DIFFERENCE' and full_contract:return dict(verdict='EXACT_UNSAT',grammar=grammar,proof='53reachable<83required',seconds=time.monotonic()-tick)
  if name=='B_ADDRESS' and fixed_key is None:
@@ -265,12 +277,12 @@ def solve(name,grammar='G_FREE',seconds=30,fixed_key=None,observed=None,book_ids
  for branch,fk in enumerate(branch_keys):
   remain=seconds-(time.monotonic()-tick)
   if remain<=0:break
-  b=Builder(name,grammar,fixed_key=fk,book_ids=book_ids,guide=guide,contract=full_contract)
+  b=Builder(name,grammar,fixed_key=fk,book_ids=book_ids,guide=guide,contract=full_contract,encode_flat=encode_flat,enforce_union=source_union)
   # Only a global output relabelling is fixed in source construction. Decoder keeps the full permutation.
   if observed is not None:
    if isinstance(b.key,dict) and 'sigma' in b.key:
     # Rebuild with observed flag rather than replace an already used fixed permutation.
-    b=build_observed(name,grammar,fk,observed,book_ids,guide,full_contract)
+    b=build_observed(name,grammar,fk,observed,book_ids,guide,full_contract,source_union)
    else:
     for rr,cy in zip(b.gg,observed):
      for a,g in zip(rr,cy):b.m.Add(a==g)
@@ -284,7 +296,9 @@ def solve(name,grammar='G_FREE',seconds=30,fixed_key=None,observed=None,book_ids
    if status not in (cp.OPTIMAL,cp.FEASIBLE):unstrengthened_exhausted=False;break
    attempts+=1;pt,ct=b.values(s);key=b.keyvalue(s);inverse_check(name,key,pt,ct)
    source_ok=validate_source(name,pt,grammar,book_ids)
-   ms=measures(ct) if full_contract else None;ok=source_ok and (all(checks(ms).values()) if full_contract else True)
+   try:ms=contract_measures(ct) if full_contract else None
+   except MetricCap:return dict(verdict='CAP',grammar=grammar,seconds=time.monotonic()-tick,candidates=attempts,scope='Exact detector query exceeded its guard; candidate unresolved, not rejected.')
+   ok=source_ok and (all(checks(ms).values()) if full_contract else True)
    if ok:
     provenance=[]
     if grammar=='G_NAT':
@@ -304,7 +318,7 @@ def solve(name,grammar='G_FREE',seconds=30,fixed_key=None,observed=None,book_ids
   if unstrengthened_exhausted and not guide:return dict(verdict='EXACT_UNSAT',grammar=grammar,seconds=time.monotonic()-tick,candidates=attempts,proof='Every public book offset and every CP key/source branch exhausted.')
  return dict(verdict='CAP',grammar=grammar,seconds=time.monotonic()-tick,candidates=attempts,failed_candidates=failures,guide=guide,solver_status=str(status) if 'status' in locals() else 'BUILD_CAP',scope='No rejection; guided UNSAT is only exhaustion of a sufficient witness stratum.' if guide else 'No rejection; exact search did not exhaust its finite domain.')
 
-def build_observed(name,grammar,fk,observed,book_ids,guide,contract):
+def build_observed(name,grammar,fk,observed,book_ids,guide,contract,source_union=True):
  class ObservedBuilder(Builder):
   has_observed=True
- return ObservedBuilder(name,grammar,fixed_key=fk,observed=observed,book_ids=book_ids,guide=guide,contract=contract)
+ return ObservedBuilder(name,grammar,fixed_key=fk,observed=observed,book_ids=book_ids,guide=guide,contract=contract,enforce_union=source_union)

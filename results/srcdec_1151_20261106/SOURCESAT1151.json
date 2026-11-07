@@ -1,0 +1,3297 @@
+{
+  "Eye_imports": 0,
+  "cap_rule": "Every cap is UNKNOWN, never rejection. Exact UNSAT is grammar-specific. Prototype and sufficient-subkey failures earn zero exclusion credit.",
+  "consolidation": {
+    "earlier_queries": {
+      "bytes": 97885,
+      "path": "generated/sd1151/source_runs/before_final_consolidation.json",
+      "sha256": "c8ce823897e567aa0a1d3cf1bfd1b69c7b064024f0a31486d5f71e16addcffbb"
+    },
+    "new_certified_witnesses": [
+      {
+        "grammar": "G_FREE",
+        "id": "N_WORD",
+        "new": "WITNESS"
+      },
+      {
+        "grammar": "G_FREE",
+        "id": "N_BIGRAM",
+        "new": "WITNESS"
+      },
+      {
+        "grammar": "G_NAT",
+        "id": "CA_LINEAR",
+        "new": "WITNESS"
+      },
+      {
+        "grammar": "G_FREE",
+        "id": "CA_LINEAR",
+        "new": "WITNESS"
+      }
+    ]
+  },
+  "rows": [
+    {
+      "G_FREE": {
+        "artifact": {
+          "bytes": 21857,
+          "path": "generated/sd1151/witnesses/H_CYCLE_G_FREE.json",
+          "sha256": "929d530878a9a3b16e5c3a4f4908fa54bb7546ed588362cf82f178674dbb6886"
+        },
+        "grammar": "G_FREE",
+        "seconds": 0.3171922500478104,
+        "trials": 7,
+        "verdict": "WITNESS"
+      },
+      "G_NAT": {
+        "candidates": 0,
+        "failed_candidates": [],
+        "front_attempts": [
+          {
+            "book_ids": [
+              72682
+            ],
+            "fixed_key": true,
+            "grammar": "G_NAT",
+            "leaves": 5,
+            "nodes": 6882,
+            "prunes": {
+              "flat": 4,
+              "mask": 4631,
+              "max_count": 18,
+              "source_neq": 1356,
+              "window_forward": 618
+            },
+            "qualification": "Exhaustion here concerns one supplied key only; never a whole-design rejection.",
+            "seconds": 14.017382125020958,
+            "seed": 1151070000,
+            "status": "CAP"
+          },
+          {
+            "book_ids": [
+              72682
+            ],
+            "fixed_key": true,
+            "grammar": "G_NAT",
+            "leaves": 3,
+            "nodes": 19378,
+            "prunes": {
+              "flat": 3,
+              "mask": 15819,
+              "source_neq": 3134,
+              "window_forward": 164
+            },
+            "qualification": "Exhaustion here concerns one supplied key only; never a whole-design rejection.",
+            "seconds": 15.063546792021953,
+            "seed": 1151070001,
+            "status": "CAP"
+          },
+          {
+            "book_ids": [
+              72682
+            ],
+            "fixed_key": true,
+            "grammar": "G_NAT",
+            "leaves": 0,
+            "nodes": 6527,
+            "prunes": {
+              "mask": 4743,
+              "source_neq": 895,
+              "window_forward": 708
+            },
+            "qualification": "Exhaustion here concerns one supplied key only; never a whole-design rejection.",
+            "seconds": 10.92507045896491,
+            "seed": 1151070002,
+            "status": "CAP"
+          }
+        ],
+        "grammar": "G_NAT",
+        "guide": false,
+        "scope": "No rejection; exact search did not exhaust its finite domain.",
+        "seconds": 27.477248792012688,
+        "solver_status": "CpSolverStatus.UNKNOWN",
+        "verdict": "CAP"
+      },
+      "id": "H_CYCLE"
+    },
+    {
+      "G_FREE": {
+        "artifact": {
+          "bytes": 31118,
+          "path": "generated/sd1151/witnesses/H_IID_G_FREE.json",
+          "sha256": "d99c1a4e40eccf0cdc0e12a07c9535e4fb4535cd21ccde7c9b0c20d37592ead6"
+        },
+        "grammar": "G_FREE",
+        "seconds": 0.26900145900435746,
+        "trials": 7,
+        "verdict": "WITNESS"
+      },
+      "G_NAT": {
+        "candidates": 0,
+        "failed_candidates": [],
+        "front_attempts": [
+          {
+            "book_ids": [
+              72682
+            ],
+            "fixed_key": true,
+            "grammar": "G_NAT",
+            "leaves": 0,
+            "nodes": 5805,
+            "prunes": {
+              "no_doubles": 385,
+              "opening_equal": 5420
+            },
+            "qualification": "Exhaustion here concerns one supplied key only; never a whole-design rejection.",
+            "seconds": 2.165950042020995,
+            "seed": 1151070100,
+            "status": "EXHAUSTED_FIXED_KEY_GRAMMAR"
+          },
+          {
+            "book_ids": [
+              72682
+            ],
+            "fixed_key": true,
+            "grammar": "G_NAT",
+            "leaves": 0,
+            "nodes": 5805,
+            "prunes": {
+              "no_doubles": 147,
+              "opening_equal": 5658
+            },
+            "qualification": "Exhaustion here concerns one supplied key only; never a whole-design rejection.",
+            "seconds": 2.0957963339751586,
+            "seed": 1151070101,
+            "status": "EXHAUSTED_FIXED_KEY_GRAMMAR"
+          },
+          {
+            "book_ids": [
+              72682
+            ],
+            "fixed_key": true,
+            "grammar": "G_NAT",
+            "leaves": 0,
+            "nodes": 5805,
+            "prunes": {
+              "no_doubles": 270,
+              "opening_equal": 5535
+            },
+            "qualification": "Exhaustion here concerns one supplied key only; never a whole-design rejection.",
+            "seconds": 2.1688996250159107,
+            "seed": 1151070102,
+            "status": "EXHAUSTED_FIXED_KEY_GRAMMAR"
+          },
+          {
+            "book_ids": [
+              72682
+            ],
+            "fixed_key": true,
+            "grammar": "G_NAT",
+            "leaves": 0,
+            "nodes": 5805,
+            "prunes": {
+              "no_doubles": 266,
+              "opening_equal": 5539
+            },
+            "qualification": "Exhaustion here concerns one supplied key only; never a whole-design rejection.",
+            "seconds": 2.096295333991293,
+            "seed": 1151070103,
+            "status": "EXHAUSTED_FIXED_KEY_GRAMMAR"
+          },
+          {
+            "book_ids": [
+              72682
+            ],
+            "fixed_key": true,
+            "grammar": "G_NAT",
+            "leaves": 0,
+            "nodes": 5805,
+            "prunes": {
+              "no_doubles": 386,
+              "opening_equal": 5419
+            },
+            "qualification": "Exhaustion here concerns one supplied key only; never a whole-design rejection.",
+            "seconds": 2.091733083012514,
+            "seed": 1151070104,
+            "status": "EXHAUSTED_FIXED_KEY_GRAMMAR"
+          },
+          {
+            "book_ids": [
+              72682
+            ],
+            "fixed_key": true,
+            "grammar": "G_NAT",
+            "leaves": 0,
+            "nodes": 5805,
+            "prunes": {
+              "no_doubles": 149,
+              "opening_equal": 5656
+            },
+            "qualification": "Exhaustion here concerns one supplied key only; never a whole-design rejection.",
+            "seconds": 2.078450334025547,
+            "seed": 1151070105,
+            "status": "EXHAUSTED_FIXED_KEY_GRAMMAR"
+          },
+          {
+            "book_ids": [
+              72682
+            ],
+            "fixed_key": true,
+            "grammar": "G_NAT",
+            "leaves": 0,
+            "nodes": 5805,
+            "prunes": {
+              "no_doubles": 151,
+              "opening_equal": 5654
+            },
+            "qualification": "Exhaustion here concerns one supplied key only; never a whole-design rejection.",
+            "seconds": 2.0945452909800224,
+            "seed": 1151070106,
+            "status": "EXHAUSTED_FIXED_KEY_GRAMMAR"
+          },
+          {
+            "book_ids": [
+              72682
+            ],
+            "fixed_key": true,
+            "grammar": "G_NAT",
+            "leaves": 0,
+            "nodes": 5805,
+            "prunes": {
+              "no_doubles": 272,
+              "opening_equal": 5533
+            },
+            "qualification": "Exhaustion here concerns one supplied key only; never a whole-design rejection.",
+            "seconds": 3.0546184169943444,
+            "seed": 1151070107,
+            "status": "EXHAUSTED_FIXED_KEY_GRAMMAR"
+          }
+        ],
+        "grammar": "G_NAT",
+        "guide": false,
+        "scope": "No rejection; exact search did not exhaust its finite domain.",
+        "seconds": 21.040249624988064,
+        "solver_status": "CpSolverStatus.UNKNOWN",
+        "verdict": "CAP"
+      },
+      "id": "H_IID"
+    },
+    {
+      "G_FREE": {
+        "candidates": 0,
+        "failed_candidates": [],
+        "grammar": "G_FREE",
+        "guide": false,
+        "scope": "No rejection; exact search did not exhaust its finite domain.",
+        "seconds": 32.64346308296081,
+        "solver_status": "CpSolverStatus.UNKNOWN",
+        "verdict": "CAP"
+      },
+      "G_NAT": {
+        "candidates": 0,
+        "failed_candidates": [],
+        "front_attempts": [
+          {
+            "book_ids": [
+              72682
+            ],
+            "fixed_key": true,
+            "grammar": "G_NAT",
+            "leaves": 5,
+            "nodes": 6504,
+            "prunes": {
+              "flat": 4,
+              "mask": 4084,
+              "max_count": 4,
+              "no_doubles": 180,
+              "source_neq": 1136,
+              "window_forward": 843
+            },
+            "qualification": "Exhaustion here concerns one supplied key only; never a whole-design rejection.",
+            "seconds": 10.328431458037812,
+            "seed": 1151070200,
+            "status": "CAP"
+          },
+          {
+            "book_ids": [
+              72682
+            ],
+            "fixed_key": true,
+            "grammar": "G_NAT",
+            "leaves": 0,
+            "nodes": 54135,
+            "prunes": {
+              "mask": 31671,
+              "no_doubles": 3947,
+              "source_neq": 18153,
+              "window_forward": 314
+            },
+            "qualification": "Exhaustion here concerns one supplied key only; never a whole-design rejection.",
+            "seconds": 15.000224665971473,
+            "seed": 1151070201,
+            "status": "CAP"
+          },
+          {
+            "book_ids": [
+              72682
+            ],
+            "fixed_key": true,
+            "grammar": "G_NAT",
+            "leaves": 0,
+            "nodes": 39223,
+            "prunes": {
+              "mask": 7728,
+              "no_doubles": 1136,
+              "source_neq": 17292,
+              "window_forward": 68
+            },
+            "qualification": "Exhaustion here concerns one supplied key only; never a whole-design rejection.",
+            "seconds": 14.671597167034633,
+            "seed": 1151070202,
+            "status": "CAP"
+          }
+        ],
+        "grammar": "G_NAT",
+        "guide": false,
+        "scope": "No rejection; exact search did not exhaust its finite domain.",
+        "seconds": 23.971441708039492,
+        "solver_status": "CpSolverStatus.UNKNOWN",
+        "verdict": "CAP"
+      },
+      "id": "H_CONTEXT"
+    },
+    {
+      "G_FREE": {
+        "artifact": {
+          "bytes": 22256,
+          "path": "generated/sd1151/witnesses/replayable/N_WORD_G_FREE.json",
+          "sha256": "11c0105aed0a47853f6a4faef3016426553ab2555c732ac6a7ef1538ccfee82c"
+        },
+        "checked": 1,
+        "earlier_witness": {
+          "artifact": {
+            "bytes": 22253,
+            "path": "generated/sd1151/witnesses/N_WORD_G_FREE.json",
+            "sha256": "d595990b37493f0113d2bc8c7438676dee12d717b8c6db48734ed670a17715a4"
+          },
+          "earlier_verdict": "CAP",
+          "grammar": "G_FREE",
+          "metrics": {
+            "closures": 198,
+            "copies_found": 18,
+            "defined_comparisons": 317,
+            "detected": 21,
+            "doubles": 0,
+            "forks": 36,
+            "labels": 83,
+            "lengths": true,
+            "mask49": true,
+            "max_count": 17,
+            "merged": 18,
+            "non_identity": 21,
+            "noncommuting": 298,
+            "pearson": 50.38364167478092,
+            "raw_closures": 207
+          },
+          "proof": "Literal encoder, exact full1149contract and grammar validated; NAT witness also certifies FREE existence.",
+          "verdict": "WITNESS"
+        },
+        "grammar": "G_FREE",
+        "nodes": 1500,
+        "seconds": 0.4490703330375254,
+        "seed": 1151060000,
+        "subkey": "Legal explicit local-coordinate subspace; witness only.",
+        "temperature": "max(.5,8*(1-min(1,node/10000)))",
+        "verdict": "WITNESS"
+      },
+      "G_NAT": {
+        "candidates": 0,
+        "failed_candidates": [],
+        "front_attempts": [
+          {
+            "book_ids": [
+              72682
+            ],
+            "fixed_key": true,
+            "grammar": "G_NAT",
+            "leaves": 0,
+            "nodes": 4975,
+            "prunes": {
+              "max_count": 3130,
+              "no_doubles": 585,
+              "source_neq": 1,
+              "window_forward": 1079
+            },
+            "qualification": "Exhaustion here concerns one supplied key only; never a whole-design rejection.",
+            "seconds": 15.001494791998994,
+            "seed": 1151070300,
+            "status": "CAP"
+          },
+          {
+            "book_ids": [
+              72682
+            ],
+            "fixed_key": true,
+            "grammar": "G_NAT",
+            "leaves": 0,
+            "nodes": 13165,
+            "prunes": {
+              "max_count": 2614,
+              "no_doubles": 736,
+              "source_neq": 6,
+              "window_forward": 9628
+            },
+            "qualification": "Exhaustion here concerns one supplied key only; never a whole-design rejection.",
+            "seconds": 15.002610667026602,
+            "seed": 1151070301,
+            "status": "CAP"
+          },
+          {
+            "book_ids": [
+              72682
+            ],
+            "fixed_key": true,
+            "grammar": "G_NAT",
+            "leaves": 0,
+            "nodes": 1947,
+            "prunes": {
+              "max_count": 19,
+              "no_doubles": 15,
+              "source_neq": 2,
+              "window_forward": 1738
+            },
+            "qualification": "Exhaustion here concerns one supplied key only; never a whole-design rejection.",
+            "seconds": 10.003539249999449,
+            "seed": 1151070302,
+            "status": "CAP"
+          }
+        ],
+        "grammar": "G_NAT",
+        "guide": false,
+        "scope": "No rejection; exact search did not exhaust its finite domain.",
+        "seconds": 29.80932312499499,
+        "solver_status": "CpSolverStatus.UNKNOWN",
+        "verdict": "CAP"
+      },
+      "id": "N_WORD"
+    },
+    {
+      "G_FREE": {
+        "artifact": {
+          "bytes": 22258,
+          "path": "generated/sd1151/witnesses/replayable/N_BIGRAM_G_FREE.json",
+          "sha256": "780dd43566e069e6cb0516fd6ff2de679089b8baf6eca59bfa71369fb961b1d9"
+        },
+        "checked": 1,
+        "earlier_witness": {
+          "artifact": {
+            "bytes": 22255,
+            "path": "generated/sd1151/witnesses/N_BIGRAM_G_FREE.json",
+            "sha256": "4ead8251c046970e7cda596c862ce21b99fa5c08f8f61e41cc352fd44126479f"
+          },
+          "earlier_verdict": "CAP",
+          "grammar": "G_FREE",
+          "metrics": {
+            "closures": 198,
+            "copies_found": 18,
+            "defined_comparisons": 317,
+            "detected": 21,
+            "doubles": 0,
+            "forks": 36,
+            "labels": 83,
+            "lengths": true,
+            "mask49": true,
+            "max_count": 17,
+            "merged": 18,
+            "non_identity": 21,
+            "noncommuting": 298,
+            "pearson": 50.38364167478092,
+            "raw_closures": 207
+          },
+          "proof": "Literal encoder, exact full1149contract and grammar validated; NAT witness also certifies FREE existence.",
+          "verdict": "WITNESS"
+        },
+        "grammar": "G_FREE",
+        "nodes": 1500,
+        "seconds": 0.5049796250532381,
+        "seed": 1151060000,
+        "subkey": "Legal explicit local-coordinate subspace; witness only.",
+        "temperature": "max(.5,8*(1-min(1,node/10000)))",
+        "verdict": "WITNESS"
+      },
+      "G_NAT": {
+        "candidates": 0,
+        "failed_candidates": [],
+        "front_attempts": [
+          {
+            "book_ids": [
+              72682
+            ],
+            "fixed_key": true,
+            "grammar": "G_NAT",
+            "leaves": 5,
+            "nodes": 7103,
+            "prunes": {
+              "canonicality": 4,
+              "no_doubles": 11,
+              "window_forward": 6835
+            },
+            "qualification": "Exhaustion here concerns one supplied key only; never a whole-design rejection.",
+            "seconds": 7.346738292020746,
+            "seed": 1151070400,
+            "status": "CAP"
+          },
+          {
+            "book_ids": [
+              72682
+            ],
+            "fixed_key": true,
+            "grammar": "G_NAT",
+            "leaves": 5,
+            "nodes": 9017,
+            "prunes": {
+              "canonicality": 4,
+              "no_doubles": 8,
+              "window_forward": 8752
+            },
+            "qualification": "Exhaustion here concerns one supplied key only; never a whole-design rejection.",
+            "seconds": 11.71275904099457,
+            "seed": 1151070401,
+            "status": "CAP"
+          },
+          {
+            "book_ids": [
+              72682
+            ],
+            "fixed_key": true,
+            "grammar": "G_NAT",
+            "leaves": 5,
+            "nodes": 9814,
+            "prunes": {
+              "canonicality": 4,
+              "no_doubles": 8,
+              "source_neq": 1,
+              "window_forward": 9548
+            },
+            "qualification": "Exhaustion here concerns one supplied key only; never a whole-design rejection.",
+            "seconds": 12.84993841702817,
+            "seed": 1151070402,
+            "status": "CAP"
+          },
+          {
+            "book_ids": [
+              72682
+            ],
+            "fixed_key": true,
+            "grammar": "G_NAT",
+            "leaves": 0,
+            "nodes": 7193,
+            "prunes": {
+              "no_doubles": 5,
+              "source_neq": 1,
+              "window_forward": 7091
+            },
+            "qualification": "Exhaustion here concerns one supplied key only; never a whole-design rejection.",
+            "seconds": 8.104492917016614,
+            "seed": 1151070403,
+            "status": "CAP"
+          }
+        ],
+        "grammar": "G_NAT",
+        "guide": false,
+        "scope": "No rejection; exact search did not exhaust its finite domain.",
+        "seconds": 25.7304873749963,
+        "solver_status": "CpSolverStatus.UNKNOWN",
+        "verdict": "CAP"
+      },
+      "id": "N_BIGRAM"
+    },
+    {
+      "G_FREE": {
+        "artifact": {
+          "bytes": 49664,
+          "path": "generated/sd1151/witnesses/T_LINEAR_G_NAT.json",
+          "sha256": "683bbb70ff8d346a88cb310ad7884589fb62109f0c45a4fe3a8f5b819017ebd9"
+        },
+        "grammar": "G_FREE",
+        "metrics": {
+          "closures": 198,
+          "copies_found": 18,
+          "defined_comparisons": 239,
+          "detected": 20,
+          "doubles": 0,
+          "forks": 36,
+          "labels": 83,
+          "lengths": true,
+          "mask49": true,
+          "max_count": 33,
+          "merged": 18,
+          "non_identity": 20,
+          "noncommuting": 222,
+          "pearson": 173.38851022395326,
+          "raw_closures": 344
+        },
+        "proof": "G_NAT is a subset of G_FREE; the exact same physical witness certifies existence.",
+        "verdict": "WITNESS"
+      },
+      "G_NAT": {
+        "artifact": {
+          "bytes": 49664,
+          "path": "generated/sd1151/witnesses/T_LINEAR_G_NAT.json",
+          "sha256": "683bbb70ff8d346a88cb310ad7884589fb62109f0c45a4fe3a8f5b819017ebd9"
+        },
+        "grammar": "G_NAT",
+        "metrics": {
+          "closures": 198,
+          "copies_found": 18,
+          "defined_comparisons": 239,
+          "detected": 20,
+          "doubles": 0,
+          "forks": 36,
+          "labels": 83,
+          "lengths": true,
+          "mask49": true,
+          "max_count": 33,
+          "merged": 18,
+          "non_identity": 20,
+          "noncommuting": 222,
+          "pearson": 173.38851022395326,
+          "raw_closures": 344
+        },
+        "proof": "Literal encoder, exact full1149contract and grammar validated; NAT witness also certifies FREE existence.",
+        "verdict": "WITNESS"
+      },
+      "id": "T_LINEAR"
+    },
+    {
+      "G_FREE": {
+        "artifact": {
+          "bytes": 49717,
+          "path": "generated/sd1151/witnesses/T_POLY_G_NAT.json",
+          "sha256": "eddc4bebab9461b63a44a9cdbc3a5199e92d71a74c5d3bd7074c67bd2c4ccc4c"
+        },
+        "grammar": "G_FREE",
+        "metrics": {
+          "closures": 198,
+          "copies_found": 18,
+          "defined_comparisons": 239,
+          "detected": 20,
+          "doubles": 0,
+          "forks": 36,
+          "labels": 83,
+          "lengths": true,
+          "mask49": true,
+          "max_count": 33,
+          "merged": 18,
+          "non_identity": 20,
+          "noncommuting": 222,
+          "pearson": 173.38851022395326,
+          "raw_closures": 344
+        },
+        "proof": "G_NAT is a subset of G_FREE; the exact same physical witness certifies existence.",
+        "verdict": "WITNESS"
+      },
+      "G_NAT": {
+        "artifact": {
+          "bytes": 49717,
+          "path": "generated/sd1151/witnesses/T_POLY_G_NAT.json",
+          "sha256": "eddc4bebab9461b63a44a9cdbc3a5199e92d71a74c5d3bd7074c67bd2c4ccc4c"
+        },
+        "grammar": "G_NAT",
+        "metrics": {
+          "closures": 198,
+          "copies_found": 18,
+          "defined_comparisons": 239,
+          "detected": 20,
+          "doubles": 0,
+          "forks": 36,
+          "labels": 83,
+          "lengths": true,
+          "mask49": true,
+          "max_count": 33,
+          "merged": 18,
+          "non_identity": 20,
+          "noncommuting": 222,
+          "pearson": 173.38851022395326,
+          "raw_closures": 344
+        },
+        "proof": "Literal encoder, exact full1149contract and grammar validated; NAT witness also certifies FREE existence.",
+        "verdict": "WITNESS"
+      },
+      "id": "T_POLY"
+    },
+    {
+      "G_FREE": {
+        "artifact": {
+          "bytes": 22952,
+          "path": "generated/sd1151/witnesses/replayable/F2_G_FREE.json",
+          "sha256": "d7008aa330cd219fac006df73f540e7730240431b311040551e37c15dfc937b8"
+        },
+        "checked": 1,
+        "earlier_witness": {
+          "artifact": {
+            "bytes": 22952,
+            "path": "generated/sd1151/witnesses/F2_G_FREE.json",
+            "sha256": "d7008aa330cd219fac006df73f540e7730240431b311040551e37c15dfc937b8"
+          },
+          "checked": 1,
+          "grammar": "G_FREE",
+          "nodes": 200,
+          "seconds": 0.12497237499337643,
+          "subkey": "Legal explicit local-coordinate subspace; witness only.",
+          "verdict": "WITNESS"
+        },
+        "grammar": "G_FREE",
+        "nodes": 200,
+        "seconds": 4.965715709025972,
+        "seed": 1151060000,
+        "subkey": "Legal explicit local-coordinate subspace; witness only.",
+        "temperature": "max(.5,8*(1-min(1,node/10000)))",
+        "verdict": "WITNESS"
+      },
+      "G_NAT": {
+        "candidates": 0,
+        "failed_candidates": [],
+        "front_attempts": [
+          {
+            "book_ids": [
+              72682
+            ],
+            "fixed_key": true,
+            "grammar": "G_NAT",
+            "leaves": 0,
+            "nodes": 7618,
+            "prunes": {
+              "max_count": 6858,
+              "source_neq": 4,
+              "window_forward": 575
+            },
+            "qualification": "Exhaustion here concerns one supplied key only; never a whole-design rejection.",
+            "seconds": 15.001164667017292,
+            "seed": 1151070700,
+            "status": "CAP"
+          },
+          {
+            "book_ids": [
+              72682
+            ],
+            "fixed_key": true,
+            "grammar": "G_NAT",
+            "leaves": 0,
+            "nodes": 11958,
+            "prunes": {
+              "mask": 7,
+              "no_doubles": 111,
+              "opening_equal": 10581,
+              "source_neq": 568,
+              "window_forward": 485
+            },
+            "qualification": "Exhaustion here concerns one supplied key only; never a whole-design rejection.",
+            "seconds": 15.000407207990065,
+            "seed": 1151070701,
+            "status": "CAP"
+          },
+          {
+            "book_ids": [
+              72682
+            ],
+            "fixed_key": true,
+            "grammar": "G_NAT",
+            "leaves": 0,
+            "nodes": 7658,
+            "prunes": {
+              "mask": 11,
+              "no_doubles": 239,
+              "opening_equal": 6881,
+              "source_neq": 157,
+              "window_forward": 228
+            },
+            "qualification": "Exhaustion here concerns one supplied key only; never a whole-design rejection.",
+            "seconds": 9.998074624978472,
+            "seed": 1151070702,
+            "status": "CAP"
+          }
+        ],
+        "grammar": "G_NAT",
+        "guide": false,
+        "scope": "No rejection; exact search did not exhaust its finite domain.",
+        "seconds": 25.56118683301611,
+        "solver_status": "CpSolverStatus.UNKNOWN",
+        "verdict": "CAP"
+      },
+      "id": "F2"
+    },
+    {
+      "G_FREE": {
+        "artifact": {
+          "bytes": 23993,
+          "path": "generated/sd1151/witnesses/replayable/F3_G_FREE.json",
+          "sha256": "aa059836276e9921e2581a4af2d6b3d81652927934008b96009059e12e3b859f"
+        },
+        "checked": 1,
+        "earlier_witness": {
+          "artifact": {
+            "bytes": 23999,
+            "path": "generated/sd1151/witnesses/F3_G_FREE.json",
+            "sha256": "6dae7d263ece36cd469c5e4c297d6ed56e557f991f421205fe2e393e9fab8c0a"
+          },
+          "grammar": "G_FREE",
+          "metrics": {
+            "closures": 198,
+            "copies_found": 18,
+            "defined_comparisons": 339,
+            "detected": 26,
+            "doubles": 0,
+            "forks": 36,
+            "labels": 83,
+            "lengths": true,
+            "mask49": true,
+            "max_count": 19,
+            "merged": 18,
+            "non_identity": 26,
+            "noncommuting": 297,
+            "pearson": 98.87439143135346,
+            "raw_closures": 1113
+          },
+          "proof": "Literal encoder, exact full1149contract and grammar validated; NAT witness also certifies FREE existence.",
+          "verdict": "WITNESS"
+        },
+        "grammar": "G_FREE",
+        "nodes": 600,
+        "seconds": 0.23042941698804498,
+        "seed": 1151060000,
+        "subkey": "Legal explicit local-coordinate subspace; witness only.",
+        "temperature": "max(.5,8*(1-min(1,node/10000)))",
+        "verdict": "WITNESS"
+      },
+      "G_NAT": {
+        "candidates": 0,
+        "failed_candidates": [],
+        "front_attempts": [
+          {
+            "book_ids": [
+              72682
+            ],
+            "fixed_key": true,
+            "grammar": "G_NAT",
+            "leaves": 0,
+            "nodes": 6848,
+            "prunes": {
+              "max_count": 6351,
+              "no_doubles": 3,
+              "source_neq": 3,
+              "window_forward": 310
+            },
+            "qualification": "Exhaustion here concerns one supplied key only; never a whole-design rejection.",
+            "seconds": 15.001659874978941,
+            "seed": 1151070800,
+            "status": "CAP"
+          },
+          {
+            "book_ids": [
+              72682
+            ],
+            "fixed_key": true,
+            "grammar": "G_NAT",
+            "leaves": 0,
+            "nodes": 37334,
+            "prunes": {
+              "mask": 19,
+              "no_doubles": 18551,
+              "source_neq": 1,
+              "window_forward": 934
+            },
+            "qualification": "Exhaustion here concerns one supplied key only; never a whole-design rejection.",
+            "seconds": 15.000634750002064,
+            "seed": 1151070801,
+            "status": "CAP"
+          },
+          {
+            "book_ids": [
+              72682
+            ],
+            "fixed_key": true,
+            "grammar": "G_NAT",
+            "leaves": 0,
+            "nodes": 18866,
+            "prunes": {
+              "mask": 6,
+              "no_doubles": 9443,
+              "source_neq": 1,
+              "window_forward": 336
+            },
+            "qualification": "Exhaustion here concerns one supplied key only; never a whole-design rejection.",
+            "seconds": 10.000243124959525,
+            "seed": 1151070802,
+            "status": "CAP"
+          }
+        ],
+        "grammar": "G_NAT",
+        "guide": false,
+        "scope": "No rejection; exact search did not exhaust its finite domain.",
+        "seconds": 26.37230654200539,
+        "solver_status": "CpSolverStatus.UNKNOWN",
+        "verdict": "CAP"
+      },
+      "id": "F3"
+    },
+    {
+      "G_FREE": {
+        "artifact": {
+          "bytes": 186378,
+          "path": "generated/sd1151/witnesses/replayable/F_WIDE_G_FREE.json",
+          "sha256": "c301969f1ec5cc24e178b825607c84c58be9fc05e3ddceee4c899c2891700070"
+        },
+        "checked": 1,
+        "earlier_witness": {
+          "artifact": {
+            "bytes": 186379,
+            "path": "generated/sd1151/witnesses/F_WIDE_G_FREE.json",
+            "sha256": "1537a7c0158d209990da2afdc9c235954fd62677f6b0cd87b20222f745da5dfa"
+          },
+          "checked": 1,
+          "grammar": "G_FREE",
+          "nodes": 200,
+          "seconds": 0.3021566669922322,
+          "subkey": "Legal explicit local-coordinate subspace; witness only.",
+          "verdict": "WITNESS"
+        },
+        "grammar": "G_FREE",
+        "nodes": 200,
+        "seconds": 0.15621704200748354,
+        "seed": 1151060000,
+        "subkey": "Legal explicit local-coordinate subspace; witness only.",
+        "temperature": "max(.5,8*(1-min(1,node/10000)))",
+        "verdict": "WITNESS"
+      },
+      "G_NAT": {
+        "candidates": 0,
+        "failed_candidates": [],
+        "front_attempts": [
+          {
+            "book_ids": [
+              72682
+            ],
+            "fixed_key": true,
+            "grammar": "G_NAT",
+            "leaves": 0,
+            "nodes": 5790,
+            "prunes": {
+              "max_count": 5157,
+              "source_neq": 4,
+              "window_forward": 390
+            },
+            "qualification": "Exhaustion here concerns one supplied key only; never a whole-design rejection.",
+            "seconds": 15.001791541988496,
+            "seed": 1151070900,
+            "status": "CAP"
+          },
+          {
+            "book_ids": [
+              72682
+            ],
+            "fixed_key": true,
+            "grammar": "G_NAT",
+            "leaves": 0,
+            "nodes": 36866,
+            "prunes": {
+              "mask": 28,
+              "no_doubles": 341,
+              "opening_equal": 18158,
+              "source_neq": 12106,
+              "window_forward": 103
+            },
+            "qualification": "Exhaustion here concerns one supplied key only; never a whole-design rejection.",
+            "seconds": 15.000387874955777,
+            "seed": 1151070901,
+            "status": "CAP"
+          },
+          {
+            "book_ids": [
+              72682
+            ],
+            "fixed_key": true,
+            "grammar": "G_NAT",
+            "leaves": 0,
+            "nodes": 15328,
+            "prunes": {
+              "no_doubles": 396,
+              "opening_equal": 13567,
+              "source_neq": 1015,
+              "window_forward": 146
+            },
+            "qualification": "Exhaustion here concerns one supplied key only; never a whole-design rejection.",
+            "seconds": 9.985603209002875,
+            "seed": 1151070902,
+            "status": "CAP"
+          }
+        ],
+        "grammar": "G_NAT",
+        "guide": false,
+        "scope": "No rejection; exact search did not exhaust its finite domain.",
+        "seconds": 42.53008616698207,
+        "solver_status": "CpSolverStatus.UNKNOWN",
+        "verdict": "CAP"
+      },
+      "id": "F_WIDE"
+    },
+    {
+      "G_FREE": {
+        "artifact": {
+          "bytes": 49703,
+          "path": "generated/sd1151/witnesses/CA_LINEAR_G_NAT.json",
+          "sha256": "9a16cc255b8c2b13b1001ad715301ec44e6c8eeffb72d713633055718a2777b0"
+        },
+        "earlier_verdict": "CAP",
+        "grammar": "G_FREE",
+        "metrics": {
+          "closures": 198,
+          "copies_found": 18,
+          "defined_comparisons": 317,
+          "detected": 21,
+          "doubles": 0,
+          "forks": 36,
+          "labels": 83,
+          "lengths": true,
+          "mask49": true,
+          "max_count": 24,
+          "merged": 18,
+          "non_identity": 21,
+          "noncommuting": 292,
+          "pearson": 143.80915287244403,
+          "raw_closures": 441
+        },
+        "proof": "Exact validated natural witness also belongs to the free grammar.",
+        "verdict": "WITNESS"
+      },
+      "G_NAT": {
+        "artifact": {
+          "bytes": 49703,
+          "path": "generated/sd1151/witnesses/CA_LINEAR_G_NAT.json",
+          "sha256": "9a16cc255b8c2b13b1001ad715301ec44e6c8eeffb72d713633055718a2777b0"
+        },
+        "earlier_verdict": "CAP",
+        "grammar": "G_NAT",
+        "metrics": {
+          "closures": 198,
+          "copies_found": 18,
+          "defined_comparisons": 317,
+          "detected": 21,
+          "doubles": 0,
+          "forks": 36,
+          "labels": 83,
+          "lengths": true,
+          "mask49": true,
+          "max_count": 24,
+          "merged": 18,
+          "non_identity": 21,
+          "noncommuting": 292,
+          "pearson": 143.80915287244403,
+          "raw_closures": 441
+        },
+        "proof": "Literal encoder, exact full1149contract and grammar validated; NAT witness also certifies FREE existence.",
+        "verdict": "WITNESS"
+      },
+      "id": "CA_LINEAR"
+    },
+    {
+      "G_FREE": {
+        "candidates": 0,
+        "failed_candidates": [],
+        "front": {
+          "checked": 0,
+          "final_doubles": 0,
+          "final_missing": 1,
+          "final_pearson": 155.6085686465433,
+          "grammar": "G_FREE",
+          "nodes": 94139,
+          "scope": "Heuristic witness stratum only; no exclusion.",
+          "seconds": 10.000005459005479,
+          "verdict": "CAP"
+        },
+        "grammar": "G_FREE",
+        "guide": false,
+        "scope": "No rejection; exact search did not exhaust its finite domain.",
+        "seconds": 23.703447708045132,
+        "solver_status": "CpSolverStatus.UNKNOWN",
+        "verdict": "CAP"
+      },
+      "G_NAT": {
+        "candidates": 0,
+        "failed_candidates": [],
+        "front_attempts": [
+          {
+            "book_ids": [
+              72682
+            ],
+            "fixed_key": true,
+            "grammar": "G_NAT",
+            "leaves": 0,
+            "nodes": 39330,
+            "prunes": {
+              "max_count": 26658,
+              "no_doubles": 4802,
+              "source_neq": 7565,
+              "window_forward": 233
+            },
+            "qualification": "Exhaustion here concerns one supplied key only; never a whole-design rejection.",
+            "seconds": 15.000128332991153,
+            "seed": 1151071100,
+            "status": "CAP"
+          },
+          {
+            "book_ids": [
+              72682
+            ],
+            "fixed_key": true,
+            "grammar": "G_NAT",
+            "leaves": 0,
+            "nodes": 22940,
+            "prunes": {
+              "no_doubles": 22489,
+              "source_neq": 1,
+              "window_forward": 384
+            },
+            "qualification": "Exhaustion here concerns one supplied key only; never a whole-design rejection.",
+            "seconds": 15.00045804103138,
+            "seed": 1151071101,
+            "status": "CAP"
+          },
+          {
+            "book_ids": [
+              72682
+            ],
+            "fixed_key": true,
+            "grammar": "G_NAT",
+            "leaves": 0,
+            "nodes": 17876,
+            "prunes": {
+              "no_doubles": 16509,
+              "window_forward": 158
+            },
+            "qualification": "Exhaustion here concerns one supplied key only; never a whole-design rejection.",
+            "seconds": 9.998694083013106,
+            "seed": 1151071102,
+            "status": "CAP"
+          }
+        ],
+        "grammar": "G_NAT",
+        "guide": false,
+        "scope": "No rejection; exact search did not exhaust its finite domain.",
+        "seconds": 25.995092541968916,
+        "solver_status": "CpSolverStatus.UNKNOWN",
+        "verdict": "CAP"
+      },
+      "id": "CA_REV"
+    },
+    {
+      "G_FREE": {
+        "candidates": 0,
+        "failed_candidates": [],
+        "front": {
+          "checked": 0,
+          "final_doubles": 0,
+          "final_missing": 2,
+          "final_pearson": 144.77896786757537,
+          "grammar": "G_FREE",
+          "nodes": 94758,
+          "scope": "Heuristic witness stratum only; no exclusion.",
+          "seconds": 10.000027666974347,
+          "verdict": "CAP"
+        },
+        "grammar": "G_FREE",
+        "guide": false,
+        "scope": "No rejection; exact search did not exhaust its finite domain.",
+        "seconds": 20.895751582982484,
+        "solver_status": "CpSolverStatus.UNKNOWN",
+        "verdict": "CAP"
+      },
+      "G_NAT": {
+        "candidates": 0,
+        "failed_candidates": [],
+        "front_attempts": [
+          {
+            "book_ids": [
+              72682
+            ],
+            "fixed_key": true,
+            "grammar": "G_NAT",
+            "leaves": 0,
+            "nodes": 19506,
+            "prunes": {
+              "max_count": 15488,
+              "no_doubles": 3575,
+              "source_neq": 1,
+              "window_forward": 376
+            },
+            "qualification": "Exhaustion here concerns one supplied key only; never a whole-design rejection.",
+            "seconds": 15.000412166991737,
+            "seed": 1151071200,
+            "status": "CAP"
+          },
+          {
+            "book_ids": [
+              72682
+            ],
+            "fixed_key": true,
+            "grammar": "G_NAT",
+            "leaves": 0,
+            "nodes": 30770,
+            "prunes": {
+              "no_doubles": 28858,
+              "window_forward": 179
+            },
+            "qualification": "Exhaustion here concerns one supplied key only; never a whole-design rejection.",
+            "seconds": 15.000386084022466,
+            "seed": 1151071201,
+            "status": "CAP"
+          },
+          {
+            "book_ids": [
+              72682
+            ],
+            "fixed_key": true,
+            "grammar": "G_NAT",
+            "leaves": 0,
+            "nodes": 1680,
+            "prunes": {
+              "no_doubles": 1147,
+              "source_neq": 4,
+              "window_forward": 206
+            },
+            "qualification": "Exhaustion here concerns one supplied key only; never a whole-design rejection.",
+            "seconds": 9.999697917024605,
+            "seed": 1151071202,
+            "status": "CAP"
+          }
+        ],
+        "grammar": "G_NAT",
+        "guide": false,
+        "scope": "No rejection; exact search did not exhaust its finite domain.",
+        "seconds": 25.726475582981948,
+        "solver_status": "CpSolverStatus.UNKNOWN",
+        "verdict": "CAP"
+      },
+      "id": "CA_RULE30"
+    },
+    {
+      "G_FREE": {
+        "candidates": 0,
+        "failed_candidates": [],
+        "grammar": "G_FREE",
+        "guide": false,
+        "scope": "No rejection; exact search did not exhaust its finite domain.",
+        "seconds": 42.965377582993824,
+        "solver_status": "CpSolverStatus.UNKNOWN",
+        "verdict": "CAP"
+      },
+      "G_NAT": {
+        "candidates": 0,
+        "failed_candidates": [],
+        "front_attempts": [
+          {
+            "book_ids": [
+              72682
+            ],
+            "fixed_key": true,
+            "grammar": "G_NAT",
+            "leaves": 0,
+            "nodes": 25143,
+            "prunes": {
+              "no_doubles": 13036,
+              "window_forward": 223
+            },
+            "qualification": "Exhaustion here concerns one supplied key only; never a whole-design rejection.",
+            "seconds": 15.000720374984667,
+            "seed": 1151071300,
+            "status": "CAP"
+          },
+          {
+            "book_ids": [
+              72682
+            ],
+            "fixed_key": true,
+            "grammar": "G_NAT",
+            "leaves": 0,
+            "nodes": 19508,
+            "prunes": {
+              "no_doubles": 19367,
+              "window_forward": 75
+            },
+            "qualification": "Exhaustion here concerns one supplied key only; never a whole-design rejection.",
+            "seconds": 15.035869624989573,
+            "seed": 1151071301,
+            "status": "CAP"
+          },
+          {
+            "book_ids": [
+              72682
+            ],
+            "fixed_key": true,
+            "grammar": "G_NAT",
+            "leaves": 5,
+            "nodes": 1076,
+            "prunes": {
+              "closures": 4,
+              "copies": 4,
+              "detected": 4,
+              "merged": 4,
+              "no_doubles": 6,
+              "non_identity": 4,
+              "noncommuting": 4,
+              "source_neq": 2,
+              "window_forward": 811
+            },
+            "qualification": "Exhaustion here concerns one supplied key only; never a whole-design rejection.",
+            "seconds": 9.136797457991634,
+            "seed": 1151071302,
+            "status": "CAP"
+          },
+          {
+            "book_ids": [
+              72682
+            ],
+            "fixed_key": true,
+            "grammar": "G_NAT",
+            "leaves": 0,
+            "nodes": 0,
+            "prunes": {},
+            "qualification": "Exhaustion here concerns one supplied key only; never a whole-design rejection.",
+            "seconds": 1.2335041250335053,
+            "seed": 1151071303,
+            "status": "CAP"
+          }
+        ],
+        "grammar": "G_NAT",
+        "guide": false,
+        "scope": "No rejection; exact search did not exhaust its finite domain.",
+        "seconds": 51.96214266697643,
+        "solver_status": "CpSolverStatus.UNKNOWN",
+        "verdict": "CAP"
+      },
+      "id": "B_RUNNING"
+    },
+    {
+      "G_FREE": {
+        "artifact": {
+          "bytes": 21062,
+          "path": "generated/sd1151/witnesses/B_ADDRESS_G_FREE.json",
+          "sha256": "35088f6821eda63d574b2aaa1c8da590bfd7d1c1da8c7b0425935078cac17dd2"
+        },
+        "grammar": "G_FREE",
+        "seconds": 5.345739875047002,
+        "trials": 7,
+        "verdict": "WITNESS"
+      },
+      "G_NAT": {
+        "candidates": 0,
+        "failed_candidates": [],
+        "front_attempts": [
+          {
+            "book_ids": [
+              72682
+            ],
+            "fixed_key": true,
+            "grammar": "G_NAT",
+            "leaves": 0,
+            "nodes": 28158,
+            "prunes": {
+              "mask": 21874,
+              "no_doubles": 1,
+              "source_neq": 5916,
+              "window_forward": 269
+            },
+            "qualification": "Exhaustion here concerns one supplied key only; never a whole-design rejection.",
+            "seconds": 15.057118083001114,
+            "seed": 1151071400,
+            "status": "CAP"
+          },
+          {
+            "book_ids": [
+              72682
+            ],
+            "fixed_key": true,
+            "grammar": "G_NAT",
+            "leaves": 0,
+            "nodes": 19741,
+            "prunes": {
+              "mask": 11958,
+              "max_count": 495,
+              "source_neq": 6527,
+              "window_forward": 539
+            },
+            "qualification": "Exhaustion here concerns one supplied key only; never a whole-design rejection.",
+            "seconds": 15.00124362501083,
+            "seed": 1151071401,
+            "status": "CAP"
+          },
+          {
+            "book_ids": [
+              72682
+            ],
+            "fixed_key": true,
+            "grammar": "G_NAT",
+            "leaves": 5,
+            "nodes": 518,
+            "prunes": {
+              "flat": 4,
+              "mask": 27,
+              "source_neq": 13,
+              "window_forward": 221
+            },
+            "qualification": "Exhaustion here concerns one supplied key only; never a whole-design rejection.",
+            "seconds": 9.214690333988983,
+            "seed": 1151071402,
+            "status": "CAP"
+          },
+          {
+            "book_ids": [
+              72682
+            ],
+            "fixed_key": true,
+            "grammar": "G_NAT",
+            "leaves": 0,
+            "nodes": 0,
+            "prunes": {},
+            "qualification": "Exhaustion here concerns one supplied key only; never a whole-design rejection.",
+            "seconds": 1.158575292036403,
+            "seed": 1151071403,
+            "status": "CAP"
+          }
+        ],
+        "grammar": "G_NAT",
+        "guide": false,
+        "scope": "No rejection; exact search did not exhaust its finite domain.",
+        "seconds": 24.54699304199312,
+        "solver_status": "CpSolverStatus.UNKNOWN",
+        "verdict": "CAP"
+      },
+      "id": "B_ADDRESS"
+    },
+    {
+      "G_FREE": {
+        "artifact": {
+          "bytes": 49250,
+          "path": "generated/sd1151/witnesses/CK_CT_LAST_G_NAT.json",
+          "sha256": "74e124b8eea236986144d1ebf895363f0337653fbbda1e56e1f0719a4c99a12f"
+        },
+        "front_attempts": [
+          {
+            "book_ids": [
+              72682
+            ],
+            "fixed_key": true,
+            "grammar": "G_NAT",
+            "leaves": 1,
+            "nodes": 682,
+            "prunes": {
+              "forced_zero_primer": 62,
+              "no_doubles": 11,
+              "source_neq": 3,
+              "window_forward": 353
+            },
+            "qualification": "Exhaustion here concerns one supplied key only; never a whole-design rejection.",
+            "seconds": 13.575661165989004,
+            "seed": 1151071500,
+            "status": "WITNESS"
+          }
+        ],
+        "grammar": "G_FREE",
+        "metrics": {
+          "closures": 198,
+          "copies_found": 18,
+          "defined_comparisons": 883,
+          "detected": 26,
+          "doubles": 0,
+          "forks": 36,
+          "labels": 83,
+          "lengths": true,
+          "mask49": true,
+          "max_count": 22,
+          "merged": 18,
+          "non_identity": 26,
+          "noncommuting": 799,
+          "pearson": 93.7020447906524,
+          "raw_closures": 1097
+        },
+        "proof": "G_NAT is a subset of G_FREE; the exact same physical witness certifies existence.",
+        "verdict": "WITNESS"
+      },
+      "G_NAT": {
+        "artifact": {
+          "bytes": 49250,
+          "path": "generated/sd1151/witnesses/CK_CT_LAST_G_NAT.json",
+          "sha256": "74e124b8eea236986144d1ebf895363f0337653fbbda1e56e1f0719a4c99a12f"
+        },
+        "front_attempts": [
+          {
+            "book_ids": [
+              72682
+            ],
+            "fixed_key": true,
+            "grammar": "G_NAT",
+            "leaves": 1,
+            "nodes": 682,
+            "prunes": {
+              "forced_zero_primer": 62,
+              "no_doubles": 11,
+              "source_neq": 3,
+              "window_forward": 353
+            },
+            "qualification": "Exhaustion here concerns one supplied key only; never a whole-design rejection.",
+            "seconds": 13.575661165989004,
+            "seed": 1151071500,
+            "status": "WITNESS"
+          }
+        ],
+        "grammar": "G_NAT",
+        "metrics": {
+          "closures": 198,
+          "copies_found": 18,
+          "defined_comparisons": 883,
+          "detected": 26,
+          "doubles": 0,
+          "forks": 36,
+          "labels": 83,
+          "lengths": true,
+          "mask49": true,
+          "max_count": 22,
+          "merged": 18,
+          "non_identity": 26,
+          "noncommuting": 799,
+          "pearson": 93.7020447906524,
+          "raw_closures": 1097
+        },
+        "proof": "Literal encoder, exact full1149contract and grammar validated; NAT witness also certifies FREE existence.",
+        "verdict": "WITNESS"
+      },
+      "id": "CK_CT_LAST"
+    },
+    {
+      "G_FREE": {
+        "artifact": {
+          "bytes": 49329,
+          "path": "generated/sd1151/witnesses/CK_CT_TAIL4_G_NAT.json",
+          "sha256": "060198414f5a64087b6d8f285b55c6621c39378e023694628b7023093054fcc4"
+        },
+        "front_attempts": [
+          {
+            "book_ids": [
+              72682
+            ],
+            "fixed_key": true,
+            "grammar": "G_NAT",
+            "leaves": 1,
+            "nodes": 2146,
+            "prunes": {
+              "forced_zero_primer": 1002,
+              "no_doubles": 10,
+              "source_neq": 1,
+              "window_forward": 880
+            },
+            "qualification": "Exhaustion here concerns one supplied key only; never a whole-design rejection.",
+            "seconds": 10.319183374987915,
+            "seed": 1151071600,
+            "status": "WITNESS"
+          }
+        ],
+        "grammar": "G_FREE",
+        "metrics": {
+          "closures": 198,
+          "copies_found": 18,
+          "defined_comparisons": 881,
+          "detected": 33,
+          "doubles": 0,
+          "forks": 36,
+          "labels": 83,
+          "lengths": true,
+          "mask49": true,
+          "max_count": 25,
+          "merged": 18,
+          "non_identity": 33,
+          "noncommuting": 733,
+          "pearson": 116.49269717624149,
+          "raw_closures": 5094
+        },
+        "proof": "G_NAT is a subset of G_FREE; the exact same physical witness certifies existence.",
+        "verdict": "WITNESS"
+      },
+      "G_NAT": {
+        "artifact": {
+          "bytes": 49329,
+          "path": "generated/sd1151/witnesses/CK_CT_TAIL4_G_NAT.json",
+          "sha256": "060198414f5a64087b6d8f285b55c6621c39378e023694628b7023093054fcc4"
+        },
+        "front_attempts": [
+          {
+            "book_ids": [
+              72682
+            ],
+            "fixed_key": true,
+            "grammar": "G_NAT",
+            "leaves": 1,
+            "nodes": 2146,
+            "prunes": {
+              "forced_zero_primer": 1002,
+              "no_doubles": 10,
+              "source_neq": 1,
+              "window_forward": 880
+            },
+            "qualification": "Exhaustion here concerns one supplied key only; never a whole-design rejection.",
+            "seconds": 10.319183374987915,
+            "seed": 1151071600,
+            "status": "WITNESS"
+          }
+        ],
+        "grammar": "G_NAT",
+        "metrics": {
+          "closures": 198,
+          "copies_found": 18,
+          "defined_comparisons": 881,
+          "detected": 33,
+          "doubles": 0,
+          "forks": 36,
+          "labels": 83,
+          "lengths": true,
+          "mask49": true,
+          "max_count": 25,
+          "merged": 18,
+          "non_identity": 33,
+          "noncommuting": 733,
+          "pearson": 116.49269717624149,
+          "raw_closures": 5094
+        },
+        "proof": "Literal encoder, exact full1149contract and grammar validated; NAT witness also certifies FREE existence.",
+        "verdict": "WITNESS"
+      },
+      "id": "CK_CT_TAIL4"
+    },
+    {
+      "G_FREE": {
+        "artifact": {
+          "bytes": 49276,
+          "path": "generated/sd1151/witnesses/CK_CT_SUM_G_NAT.json",
+          "sha256": "0f926f4c2a483a09574363c6435db206b6d9879c2af3b6be17edd5f28362a574"
+        },
+        "front_attempts": [
+          {
+            "book_ids": [
+              72682
+            ],
+            "fixed_key": true,
+            "grammar": "G_NAT",
+            "leaves": 1,
+            "nodes": 1470,
+            "prunes": {
+              "forced_zero_primer": 746,
+              "no_doubles": 4,
+              "source_neq": 4,
+              "window_forward": 463
+            },
+            "qualification": "Exhaustion here concerns one supplied key only; never a whole-design rejection.",
+            "seconds": 9.238550375041086,
+            "seed": 1151071700,
+            "status": "WITNESS"
+          }
+        ],
+        "grammar": "G_FREE",
+        "metrics": {
+          "closures": 198,
+          "copies_found": 18,
+          "defined_comparisons": 1268,
+          "detected": 35,
+          "doubles": 0,
+          "forks": 36,
+          "labels": 83,
+          "lengths": true,
+          "mask49": true,
+          "max_count": 28,
+          "merged": 18,
+          "non_identity": 35,
+          "noncommuting": 1064,
+          "pearson": 147.365141187926,
+          "raw_closures": 6078
+        },
+        "proof": "G_NAT is a subset of G_FREE; the exact same physical witness certifies existence.",
+        "verdict": "WITNESS"
+      },
+      "G_NAT": {
+        "artifact": {
+          "bytes": 49276,
+          "path": "generated/sd1151/witnesses/CK_CT_SUM_G_NAT.json",
+          "sha256": "0f926f4c2a483a09574363c6435db206b6d9879c2af3b6be17edd5f28362a574"
+        },
+        "front_attempts": [
+          {
+            "book_ids": [
+              72682
+            ],
+            "fixed_key": true,
+            "grammar": "G_NAT",
+            "leaves": 1,
+            "nodes": 1470,
+            "prunes": {
+              "forced_zero_primer": 746,
+              "no_doubles": 4,
+              "source_neq": 4,
+              "window_forward": 463
+            },
+            "qualification": "Exhaustion here concerns one supplied key only; never a whole-design rejection.",
+            "seconds": 9.238550375041086,
+            "seed": 1151071700,
+            "status": "WITNESS"
+          }
+        ],
+        "grammar": "G_NAT",
+        "metrics": {
+          "closures": 198,
+          "copies_found": 18,
+          "defined_comparisons": 1268,
+          "detected": 35,
+          "doubles": 0,
+          "forks": 36,
+          "labels": 83,
+          "lengths": true,
+          "mask49": true,
+          "max_count": 28,
+          "merged": 18,
+          "non_identity": 35,
+          "noncommuting": 1064,
+          "pearson": 147.365141187926,
+          "raw_closures": 6078
+        },
+        "proof": "Literal encoder, exact full1149contract and grammar validated; NAT witness also certifies FREE existence.",
+        "verdict": "WITNESS"
+      },
+      "id": "CK_CT_SUM"
+    },
+    {
+      "G_FREE": {
+        "artifact": {
+          "bytes": 49227,
+          "path": "generated/sd1151/witnesses/CK_CT_FIRST_G_NAT.json",
+          "sha256": "de2e483d3f5e644a7af863f59022e28d7bd75fd922ca255fe771aababaf7c37c"
+        },
+        "front_attempts": [
+          {
+            "book_ids": [
+              72682
+            ],
+            "fixed_key": true,
+            "grammar": "G_NAT",
+            "leaves": 1,
+            "nodes": 492,
+            "prunes": {
+              "forced_zero_primer": 6,
+              "no_doubles": 7,
+              "source_neq": 2,
+              "window_forward": 224
+            },
+            "qualification": "Exhaustion here concerns one supplied key only; never a whole-design rejection.",
+            "seconds": 16.85964141698787,
+            "seed": 1151071800,
+            "status": "WITNESS"
+          }
+        ],
+        "grammar": "G_FREE",
+        "metrics": {
+          "closures": 198,
+          "copies_found": 18,
+          "defined_comparisons": 384,
+          "detected": 21,
+          "doubles": 0,
+          "forks": 36,
+          "labels": 83,
+          "lengths": true,
+          "mask49": true,
+          "max_count": 23,
+          "merged": 18,
+          "non_identity": 21,
+          "noncommuting": 367,
+          "pearson": 126.99902629016553,
+          "raw_closures": 346
+        },
+        "proof": "G_NAT is a subset of G_FREE; the exact same physical witness certifies existence.",
+        "verdict": "WITNESS"
+      },
+      "G_NAT": {
+        "artifact": {
+          "bytes": 49227,
+          "path": "generated/sd1151/witnesses/CK_CT_FIRST_G_NAT.json",
+          "sha256": "de2e483d3f5e644a7af863f59022e28d7bd75fd922ca255fe771aababaf7c37c"
+        },
+        "front_attempts": [
+          {
+            "book_ids": [
+              72682
+            ],
+            "fixed_key": true,
+            "grammar": "G_NAT",
+            "leaves": 1,
+            "nodes": 492,
+            "prunes": {
+              "forced_zero_primer": 6,
+              "no_doubles": 7,
+              "source_neq": 2,
+              "window_forward": 224
+            },
+            "qualification": "Exhaustion here concerns one supplied key only; never a whole-design rejection.",
+            "seconds": 16.85964141698787,
+            "seed": 1151071800,
+            "status": "WITNESS"
+          }
+        ],
+        "grammar": "G_NAT",
+        "metrics": {
+          "closures": 198,
+          "copies_found": 18,
+          "defined_comparisons": 384,
+          "detected": 21,
+          "doubles": 0,
+          "forks": 36,
+          "labels": 83,
+          "lengths": true,
+          "mask49": true,
+          "max_count": 23,
+          "merged": 18,
+          "non_identity": 21,
+          "noncommuting": 367,
+          "pearson": 126.99902629016553,
+          "raw_closures": 346
+        },
+        "proof": "Literal encoder, exact full1149contract and grammar validated; NAT witness also certifies FREE existence.",
+        "verdict": "WITNESS"
+      },
+      "id": "CK_CT_FIRST"
+    },
+    {
+      "G_FREE": {
+        "artifact": {
+          "bytes": 49329,
+          "path": "generated/sd1151/witnesses/CK_PT_LAST_G_NAT.json",
+          "sha256": "f1a68ac176e114dc7c042fe60115ca86821ffe517afa3ef8744504d014765c5c"
+        },
+        "front_attempts": [
+          {
+            "book_ids": [
+              72682
+            ],
+            "fixed_key": true,
+            "grammar": "G_NAT",
+            "leaves": 1,
+            "nodes": 712,
+            "prunes": {
+              "forced_zero_primer": 64,
+              "no_doubles": 8,
+              "source_neq": 4,
+              "window_forward": 383
+            },
+            "qualification": "Exhaustion here concerns one supplied key only; never a whole-design rejection.",
+            "seconds": 9.01151637500152,
+            "seed": 1151071900,
+            "status": "WITNESS"
+          }
+        ],
+        "grammar": "G_FREE",
+        "metrics": {
+          "closures": 198,
+          "copies_found": 18,
+          "defined_comparisons": 1143,
+          "detected": 33,
+          "doubles": 0,
+          "forks": 36,
+          "labels": 83,
+          "lengths": true,
+          "mask49": true,
+          "max_count": 24,
+          "merged": 18,
+          "non_identity": 33,
+          "noncommuting": 1012,
+          "pearson": 119.07887049659202,
+          "raw_closures": 4276
+        },
+        "proof": "G_NAT is a subset of G_FREE; the exact same physical witness certifies existence.",
+        "verdict": "WITNESS"
+      },
+      "G_NAT": {
+        "artifact": {
+          "bytes": 49329,
+          "path": "generated/sd1151/witnesses/CK_PT_LAST_G_NAT.json",
+          "sha256": "f1a68ac176e114dc7c042fe60115ca86821ffe517afa3ef8744504d014765c5c"
+        },
+        "front_attempts": [
+          {
+            "book_ids": [
+              72682
+            ],
+            "fixed_key": true,
+            "grammar": "G_NAT",
+            "leaves": 1,
+            "nodes": 712,
+            "prunes": {
+              "forced_zero_primer": 64,
+              "no_doubles": 8,
+              "source_neq": 4,
+              "window_forward": 383
+            },
+            "qualification": "Exhaustion here concerns one supplied key only; never a whole-design rejection.",
+            "seconds": 9.01151637500152,
+            "seed": 1151071900,
+            "status": "WITNESS"
+          }
+        ],
+        "grammar": "G_NAT",
+        "metrics": {
+          "closures": 198,
+          "copies_found": 18,
+          "defined_comparisons": 1143,
+          "detected": 33,
+          "doubles": 0,
+          "forks": 36,
+          "labels": 83,
+          "lengths": true,
+          "mask49": true,
+          "max_count": 24,
+          "merged": 18,
+          "non_identity": 33,
+          "noncommuting": 1012,
+          "pearson": 119.07887049659202,
+          "raw_closures": 4276
+        },
+        "proof": "Literal encoder, exact full1149contract and grammar validated; NAT witness also certifies FREE existence.",
+        "verdict": "WITNESS"
+      },
+      "id": "CK_PT_LAST"
+    },
+    {
+      "G_FREE": {
+        "artifact": {
+          "bytes": 49310,
+          "path": "generated/sd1151/witnesses/CK_PT_TAIL4_G_NAT.json",
+          "sha256": "05879ae296946f4ba79b2866eb67021b3f252946284294e2b7db42838740935a"
+        },
+        "front_attempts": [
+          {
+            "book_ids": [
+              72682
+            ],
+            "fixed_key": true,
+            "grammar": "G_NAT",
+            "leaves": 1,
+            "nodes": 1532,
+            "prunes": {
+              "forced_zero_primer": 1033,
+              "no_doubles": 6,
+              "source_neq": 4,
+              "window_forward": 236
+            },
+            "qualification": "Exhaustion here concerns one supplied key only; never a whole-design rejection.",
+            "seconds": 9.690654292004183,
+            "seed": 1151072000,
+            "status": "WITNESS"
+          }
+        ],
+        "grammar": "G_FREE",
+        "metrics": {
+          "closures": 198,
+          "copies_found": 18,
+          "defined_comparisons": 537,
+          "detected": 22,
+          "doubles": 0,
+          "forks": 36,
+          "labels": 83,
+          "lengths": true,
+          "mask49": true,
+          "max_count": 26,
+          "merged": 18,
+          "non_identity": 22,
+          "noncommuting": 497,
+          "pearson": 148.33495618305744,
+          "raw_closures": 349
+        },
+        "proof": "G_NAT is a subset of G_FREE; the exact same physical witness certifies existence.",
+        "verdict": "WITNESS"
+      },
+      "G_NAT": {
+        "artifact": {
+          "bytes": 49310,
+          "path": "generated/sd1151/witnesses/CK_PT_TAIL4_G_NAT.json",
+          "sha256": "05879ae296946f4ba79b2866eb67021b3f252946284294e2b7db42838740935a"
+        },
+        "front_attempts": [
+          {
+            "book_ids": [
+              72682
+            ],
+            "fixed_key": true,
+            "grammar": "G_NAT",
+            "leaves": 1,
+            "nodes": 1532,
+            "prunes": {
+              "forced_zero_primer": 1033,
+              "no_doubles": 6,
+              "source_neq": 4,
+              "window_forward": 236
+            },
+            "qualification": "Exhaustion here concerns one supplied key only; never a whole-design rejection.",
+            "seconds": 9.690654292004183,
+            "seed": 1151072000,
+            "status": "WITNESS"
+          }
+        ],
+        "grammar": "G_NAT",
+        "metrics": {
+          "closures": 198,
+          "copies_found": 18,
+          "defined_comparisons": 537,
+          "detected": 22,
+          "doubles": 0,
+          "forks": 36,
+          "labels": 83,
+          "lengths": true,
+          "mask49": true,
+          "max_count": 26,
+          "merged": 18,
+          "non_identity": 22,
+          "noncommuting": 497,
+          "pearson": 148.33495618305744,
+          "raw_closures": 349
+        },
+        "proof": "Literal encoder, exact full1149contract and grammar validated; NAT witness also certifies FREE existence.",
+        "verdict": "WITNESS"
+      },
+      "id": "CK_PT_TAIL4"
+    },
+    {
+      "G_FREE": {
+        "artifact": {
+          "bytes": 49231,
+          "path": "generated/sd1151/witnesses/CK_PT_SUM_G_NAT.json",
+          "sha256": "8c3de724cb2a008667471b5a8defd04f5ee71977690bc2d9494aa2aeccd44433"
+        },
+        "front_attempts": [
+          {
+            "book_ids": [
+              72682
+            ],
+            "fixed_key": true,
+            "grammar": "G_NAT",
+            "leaves": 1,
+            "nodes": 2450,
+            "prunes": {
+              "forced_zero_primer": 1808,
+              "no_doubles": 6,
+              "source_neq": 7,
+              "window_forward": 376
+            },
+            "qualification": "Exhaustion here concerns one supplied key only; never a whole-design rejection.",
+            "seconds": 9.4071542089805,
+            "seed": 1151072100,
+            "status": "WITNESS"
+          }
+        ],
+        "grammar": "G_FREE",
+        "metrics": {
+          "closures": 198,
+          "copies_found": 18,
+          "defined_comparisons": 512,
+          "detected": 26,
+          "doubles": 0,
+          "forks": 36,
+          "labels": 83,
+          "lengths": true,
+          "mask49": true,
+          "max_count": 26,
+          "merged": 18,
+          "non_identity": 26,
+          "noncommuting": 469,
+          "pearson": 98.71275559883155,
+          "raw_closures": 1152
+        },
+        "proof": "G_NAT is a subset of G_FREE; the exact same physical witness certifies existence.",
+        "verdict": "WITNESS"
+      },
+      "G_NAT": {
+        "artifact": {
+          "bytes": 49231,
+          "path": "generated/sd1151/witnesses/CK_PT_SUM_G_NAT.json",
+          "sha256": "8c3de724cb2a008667471b5a8defd04f5ee71977690bc2d9494aa2aeccd44433"
+        },
+        "front_attempts": [
+          {
+            "book_ids": [
+              72682
+            ],
+            "fixed_key": true,
+            "grammar": "G_NAT",
+            "leaves": 1,
+            "nodes": 2450,
+            "prunes": {
+              "forced_zero_primer": 1808,
+              "no_doubles": 6,
+              "source_neq": 7,
+              "window_forward": 376
+            },
+            "qualification": "Exhaustion here concerns one supplied key only; never a whole-design rejection.",
+            "seconds": 9.4071542089805,
+            "seed": 1151072100,
+            "status": "WITNESS"
+          }
+        ],
+        "grammar": "G_NAT",
+        "metrics": {
+          "closures": 198,
+          "copies_found": 18,
+          "defined_comparisons": 512,
+          "detected": 26,
+          "doubles": 0,
+          "forks": 36,
+          "labels": 83,
+          "lengths": true,
+          "mask49": true,
+          "max_count": 26,
+          "merged": 18,
+          "non_identity": 26,
+          "noncommuting": 469,
+          "pearson": 98.71275559883155,
+          "raw_closures": 1152
+        },
+        "proof": "Literal encoder, exact full1149contract and grammar validated; NAT witness also certifies FREE existence.",
+        "verdict": "WITNESS"
+      },
+      "id": "CK_PT_SUM"
+    },
+    {
+      "G_FREE": {
+        "candidates": 0,
+        "failed_candidates": [],
+        "front": {
+          "checked": 0,
+          "final_doubles": 0,
+          "final_missing": 2,
+          "final_pearson": 144.29406037000967,
+          "grammar": "G_FREE",
+          "nodes": 85437,
+          "scope": "Heuristic witness stratum only; no exclusion.",
+          "seconds": 10.000113375019282,
+          "verdict": "CAP"
+        },
+        "grammar": "G_FREE",
+        "guide": false,
+        "scope": "No rejection; exact search did not exhaust its finite domain.",
+        "seconds": 18.668905832979362,
+        "solver_status": "CpSolverStatus.UNKNOWN",
+        "verdict": "CAP"
+      },
+      "G_NAT": {
+        "candidates": 0,
+        "failed_candidates": [],
+        "front_attempts": [
+          {
+            "book_ids": [
+              72682
+            ],
+            "fixed_key": true,
+            "grammar": "G_NAT",
+            "leaves": 0,
+            "nodes": 20787,
+            "prunes": {
+              "max_count": 12433,
+              "no_doubles": 2015,
+              "source_neq": 1,
+              "window_forward": 6234
+            },
+            "qualification": "Exhaustion here concerns one supplied key only; never a whole-design rejection.",
+            "seconds": 15.001753541990183,
+            "seed": 1151072200,
+            "status": "CAP"
+          },
+          {
+            "book_ids": [
+              72682
+            ],
+            "fixed_key": true,
+            "grammar": "G_NAT",
+            "leaves": 0,
+            "nodes": 48772,
+            "prunes": {
+              "no_doubles": 2779,
+              "opening_equal": 45741,
+              "source_neq": 3,
+              "window_forward": 197
+            },
+            "qualification": "Exhaustion here concerns one supplied key only; never a whole-design rejection.",
+            "seconds": 15.002829125034623,
+            "seed": 1151072201,
+            "status": "CAP"
+          },
+          {
+            "book_ids": [
+              72682
+            ],
+            "fixed_key": true,
+            "grammar": "G_NAT",
+            "leaves": 0,
+            "nodes": 26210,
+            "prunes": {
+              "no_doubles": 2785,
+              "opening_equal": 19609,
+              "window_forward": 3767
+            },
+            "qualification": "Exhaustion here concerns one supplied key only; never a whole-design rejection.",
+            "seconds": 9.991604708018713,
+            "seed": 1151072202,
+            "status": "CAP"
+          }
+        ],
+        "grammar": "G_NAT",
+        "guide": false,
+        "scope": "No rejection; exact search did not exhaust its finite domain.",
+        "seconds": 21.791098874993622,
+        "solver_status": "CpSolverStatus.UNKNOWN",
+        "verdict": "CAP"
+      },
+      "id": "CK_ROTATE_LENGTH"
+    },
+    {
+      "G_FREE": {
+        "candidates": 0,
+        "failed_candidates": [],
+        "front": {
+          "checked": 0,
+          "final_doubles": 0,
+          "final_missing": 2,
+          "final_pearson": 142.83933787731257,
+          "grammar": "G_FREE",
+          "nodes": 97710,
+          "scope": "Heuristic witness stratum only; no exclusion.",
+          "seconds": 10.000015959027223,
+          "verdict": "CAP"
+        },
+        "grammar": "G_FREE",
+        "guide": false,
+        "scope": "No rejection; exact search did not exhaust its finite domain.",
+        "seconds": 20.041828874964267,
+        "solver_status": "CpSolverStatus.UNKNOWN",
+        "verdict": "CAP"
+      },
+      "G_NAT": {
+        "candidates": 0,
+        "failed_candidates": [],
+        "front_attempts": [
+          {
+            "book_ids": [
+              72682
+            ],
+            "fixed_key": true,
+            "grammar": "G_NAT",
+            "leaves": 0,
+            "nodes": 27377,
+            "prunes": {
+              "max_count": 23330,
+              "no_doubles": 3860,
+              "source_neq": 1,
+              "window_forward": 119
+            },
+            "qualification": "Exhaustion here concerns one supplied key only; never a whole-design rejection.",
+            "seconds": 15.003056832996663,
+            "seed": 1151072300,
+            "status": "CAP"
+          },
+          {
+            "book_ids": [
+              72682
+            ],
+            "fixed_key": true,
+            "grammar": "G_NAT",
+            "leaves": 0,
+            "nodes": 44891,
+            "prunes": {
+              "no_doubles": 3241,
+              "opening_equal": 41389,
+              "window_forward": 210
+            },
+            "qualification": "Exhaustion here concerns one supplied key only; never a whole-design rejection.",
+            "seconds": 15.003502042032778,
+            "seed": 1151072301,
+            "status": "CAP"
+          },
+          {
+            "book_ids": [
+              72682
+            ],
+            "fixed_key": true,
+            "grammar": "G_NAT",
+            "leaves": 0,
+            "nodes": 24454,
+            "prunes": {
+              "no_doubles": 919,
+              "opening_equal": 22768,
+              "window_forward": 717
+            },
+            "qualification": "Exhaustion here concerns one supplied key only; never a whole-design rejection.",
+            "seconds": 9.990698583016638,
+            "seed": 1151072302,
+            "status": "CAP"
+          }
+        ],
+        "grammar": "G_NAT",
+        "guide": false,
+        "scope": "No rejection; exact search did not exhaust its finite domain.",
+        "seconds": 27.14829320902936,
+        "solver_status": "CpSolverStatus.UNKNOWN",
+        "verdict": "CAP"
+      },
+      "id": "CK_PT_REPLAY"
+    },
+    {
+      "G_FREE": {
+        "candidates": 0,
+        "failed_candidates": [],
+        "front": {
+          "checked": 0,
+          "final_doubles": 0,
+          "final_missing": 2,
+          "final_pearson": 144.45569620253173,
+          "grammar": "G_FREE",
+          "nodes": 94168,
+          "scope": "Heuristic witness stratum only; no exclusion.",
+          "seconds": 10.000001041044015,
+          "verdict": "CAP"
+        },
+        "grammar": "G_FREE",
+        "guide": false,
+        "scope": "No rejection; exact search did not exhaust its finite domain.",
+        "seconds": 20.299024708976503,
+        "solver_status": "CpSolverStatus.UNKNOWN",
+        "verdict": "CAP"
+      },
+      "G_NAT": {
+        "candidates": 0,
+        "failed_candidates": [],
+        "front_attempts": [
+          {
+            "book_ids": [
+              72682
+            ],
+            "fixed_key": true,
+            "grammar": "G_NAT",
+            "leaves": 0,
+            "nodes": 13664,
+            "prunes": {
+              "max_count": 10720,
+              "no_doubles": 1664,
+              "source_neq": 10,
+              "window_forward": 1153
+            },
+            "qualification": "Exhaustion here concerns one supplied key only; never a whole-design rejection.",
+            "seconds": 15.002363542036619,
+            "seed": 1151072400,
+            "status": "CAP"
+          },
+          {
+            "book_ids": [
+              72682
+            ],
+            "fixed_key": true,
+            "grammar": "G_NAT",
+            "leaves": 0,
+            "nodes": 72115,
+            "prunes": {
+              "no_doubles": 5523,
+              "opening_equal": 65552,
+              "window_forward": 1011
+            },
+            "qualification": "Exhaustion here concerns one supplied key only; never a whole-design rejection.",
+            "seconds": 15.001099875022192,
+            "seed": 1151072401,
+            "status": "CAP"
+          },
+          {
+            "book_ids": [
+              72682
+            ],
+            "fixed_key": true,
+            "grammar": "G_NAT",
+            "leaves": 0,
+            "nodes": 46334,
+            "prunes": {
+              "no_doubles": 46105,
+              "window_forward": 202
+            },
+            "qualification": "Exhaustion here concerns one supplied key only; never a whole-design rejection.",
+            "seconds": 9.990800999978092,
+            "seed": 1151072402,
+            "status": "CAP"
+          }
+        ],
+        "grammar": "G_NAT",
+        "guide": false,
+        "scope": "No rejection; exact search did not exhaust its finite domain.",
+        "seconds": 26.38541545800399,
+        "solver_status": "CpSolverStatus.UNKNOWN",
+        "verdict": "CAP"
+      },
+      "id": "CK_CT_REPLAY_ONE"
+    },
+    {
+      "G_FREE": {
+        "candidates": 0,
+        "failed_candidates": [],
+        "grammar": "G_FREE",
+        "guide": false,
+        "scope": "No rejection; exact search did not exhaust its finite domain.",
+        "seconds": 30.133487125043757,
+        "solver_status": "CpSolverStatus.UNKNOWN",
+        "verdict": "CAP"
+      },
+      "G_NAT": {
+        "candidates": 0,
+        "failed_candidates": [],
+        "front_attempts": [
+          {
+            "book_ids": [
+              72682
+            ],
+            "fixed_key": true,
+            "grammar": "G_NAT",
+            "leaves": 5,
+            "nodes": 474,
+            "prunes": {
+              "flat": 4,
+              "no_doubles": 10,
+              "source_neq": 1,
+              "window_forward": 206
+            },
+            "qualification": "Exhaustion here concerns one supplied key only; never a whole-design rejection.",
+            "seconds": 9.472873583028559,
+            "seed": 1151072500,
+            "status": "CAP"
+          },
+          {
+            "book_ids": [
+              72682
+            ],
+            "fixed_key": true,
+            "grammar": "G_NAT",
+            "leaves": 5,
+            "nodes": 1083,
+            "prunes": {
+              "flat": 4,
+              "no_doubles": 13,
+              "source_neq": 7,
+              "window_forward": 806
+            },
+            "qualification": "Exhaustion here concerns one supplied key only; never a whole-design rejection.",
+            "seconds": 9.549219249980524,
+            "seed": 1151072501,
+            "status": "CAP"
+          },
+          {
+            "book_ids": [
+              72682
+            ],
+            "fixed_key": true,
+            "grammar": "G_NAT",
+            "leaves": 5,
+            "nodes": 351,
+            "prunes": {
+              "flat": 4,
+              "max_count": 6,
+              "no_doubles": 19,
+              "source_neq": 5,
+              "window_forward": 64
+            },
+            "qualification": "Exhaustion here concerns one supplied key only; never a whole-design rejection.",
+            "seconds": 9.985755415982567,
+            "seed": 1151072502,
+            "status": "CAP"
+          },
+          {
+            "book_ids": [
+              72682
+            ],
+            "fixed_key": true,
+            "grammar": "G_NAT",
+            "leaves": 5,
+            "nodes": 629,
+            "prunes": {
+              "all83": 4,
+              "flat": 4,
+              "no_doubles": 25,
+              "source_neq": 5,
+              "window_forward": 342
+            },
+            "qualification": "Exhaustion here concerns one supplied key only; never a whole-design rejection.",
+            "seconds": 9.240979625028558,
+            "seed": 1151072503,
+            "status": "CAP"
+          },
+          {
+            "book_ids": [
+              72682
+            ],
+            "fixed_key": true,
+            "grammar": "G_NAT",
+            "leaves": 0,
+            "nodes": 3,
+            "prunes": {
+              "no_doubles": 1
+            },
+            "qualification": "Exhaustion here concerns one supplied key only; never a whole-design rejection.",
+            "seconds": 2.2609873749897815,
+            "seed": 1151072504,
+            "status": "CAP"
+          }
+        ],
+        "grammar": "G_NAT",
+        "guide": false,
+        "scope": "No rejection; exact search did not exhaust its finite domain.",
+        "seconds": 26.972329750016797,
+        "solver_status": "CpSolverStatus.UNKNOWN",
+        "verdict": "CAP"
+      },
+      "id": "C_ADJ"
+    },
+    {
+      "G_FREE": {
+        "candidates": 0,
+        "failed_candidates": [],
+        "grammar": "G_FREE",
+        "guide": false,
+        "scope": "No rejection; exact search did not exhaust its finite domain.",
+        "seconds": 30.140133416978642,
+        "solver_status": "CpSolverStatus.UNKNOWN",
+        "verdict": "CAP"
+      },
+      "G_NAT": {
+        "candidates": 0,
+        "failed_candidates": [],
+        "front_attempts": [
+          {
+            "book_ids": [
+              72682
+            ],
+            "fixed_key": true,
+            "grammar": "G_NAT",
+            "leaves": 5,
+            "nodes": 563,
+            "prunes": {
+              "all83": 4,
+              "flat": 4,
+              "no_doubles": 20,
+              "source_neq": 2,
+              "window_forward": 284
+            },
+            "qualification": "Exhaustion here concerns one supplied key only; never a whole-design rejection.",
+            "seconds": 12.86216608301038,
+            "seed": 1151072600,
+            "status": "CAP"
+          },
+          {
+            "book_ids": [
+              72682
+            ],
+            "fixed_key": true,
+            "grammar": "G_NAT",
+            "leaves": 0,
+            "nodes": 6350,
+            "prunes": {
+              "no_doubles": 24,
+              "source_neq": 1,
+              "window_forward": 6071
+            },
+            "qualification": "Exhaustion here concerns one supplied key only; never a whole-design rejection.",
+            "seconds": 15.080742832971737,
+            "seed": 1151072601,
+            "status": "CAP"
+          },
+          {
+            "book_ids": [
+              72682
+            ],
+            "fixed_key": true,
+            "grammar": "G_NAT",
+            "leaves": 0,
+            "nodes": 2234,
+            "prunes": {
+              "no_doubles": 16,
+              "window_forward": 1977
+            },
+            "qualification": "Exhaustion here concerns one supplied key only; never a whole-design rejection.",
+            "seconds": 12.075639790971763,
+            "seed": 1151072602,
+            "status": "CAP"
+          }
+        ],
+        "grammar": "G_NAT",
+        "guide": false,
+        "scope": "No rejection; exact search did not exhaust its finite domain.",
+        "seconds": 26.520849624997936,
+        "solver_status": "CpSolverStatus.UNKNOWN",
+        "verdict": "CAP"
+      },
+      "id": "E_ADJ"
+    },
+    {
+      "G_FREE": {
+        "candidates": 1,
+        "failed_candidates": [
+          {
+            "failed": [
+              "all83",
+              "flat"
+            ],
+            "source_ok": true
+          }
+        ],
+        "grammar": "G_FREE",
+        "guide": false,
+        "scope": "No rejection; exact search did not exhaust its finite domain.",
+        "seconds": 30.61412795895012,
+        "solver_status": "CpSolverStatus.UNKNOWN",
+        "verdict": "CAP"
+      },
+      "G_NAT": {
+        "candidates": 0,
+        "failed_candidates": [],
+        "front_attempts": [
+          {
+            "book_ids": [
+              72682
+            ],
+            "fixed_key": true,
+            "grammar": "G_NAT",
+            "leaves": 5,
+            "nodes": 811,
+            "prunes": {
+              "flat": 4,
+              "no_doubles": 17,
+              "source_neq": 6,
+              "window_forward": 531
+            },
+            "qualification": "Exhaustion here concerns one supplied key only; never a whole-design rejection.",
+            "seconds": 8.295530250004958,
+            "seed": 1151072700,
+            "status": "CAP"
+          },
+          {
+            "book_ids": [
+              72682
+            ],
+            "fixed_key": true,
+            "grammar": "G_NAT",
+            "leaves": 5,
+            "nodes": 583,
+            "prunes": {
+              "all83": 4,
+              "flat": 4,
+              "no_doubles": 16,
+              "source_neq": 4,
+              "window_forward": 306
+            },
+            "qualification": "Exhaustion here concerns one supplied key only; never a whole-design rejection.",
+            "seconds": 9.576887708972208,
+            "seed": 1151072701,
+            "status": "CAP"
+          },
+          {
+            "book_ids": [
+              72682
+            ],
+            "fixed_key": true,
+            "grammar": "G_NAT",
+            "leaves": 5,
+            "nodes": 586,
+            "prunes": {
+              "flat": 4,
+              "no_doubles": 17,
+              "window_forward": 312
+            },
+            "qualification": "Exhaustion here concerns one supplied key only; never a whole-design rejection.",
+            "seconds": 7.735368541034404,
+            "seed": 1151072702,
+            "status": "CAP"
+          },
+          {
+            "book_ids": [
+              72682
+            ],
+            "fixed_key": true,
+            "grammar": "G_NAT",
+            "leaves": 5,
+            "nodes": 494,
+            "prunes": {
+              "flat": 4,
+              "no_doubles": 11,
+              "source_neq": 9,
+              "window_forward": 217
+            },
+            "qualification": "Exhaustion here concerns one supplied key only; never a whole-design rejection.",
+            "seconds": 7.434878333006054,
+            "seed": 1151072703,
+            "status": "CAP"
+          },
+          {
+            "book_ids": [
+              72682
+            ],
+            "fixed_key": true,
+            "grammar": "G_NAT",
+            "leaves": 0,
+            "nodes": 451,
+            "prunes": {
+              "no_doubles": 9,
+              "source_neq": 5,
+              "window_forward": 286
+            },
+            "qualification": "Exhaustion here concerns one supplied key only; never a whole-design rejection.",
+            "seconds": 6.991600250010379,
+            "seed": 1151072704,
+            "status": "CAP"
+          }
+        ],
+        "grammar": "G_NAT",
+        "guide": false,
+        "scope": "No rejection; exact search did not exhaust its finite domain.",
+        "seconds": 24.218234625004698,
+        "solver_status": "CpSolverStatus.UNKNOWN",
+        "verdict": "CAP"
+      },
+      "id": "C_ECHO"
+    },
+    {
+      "G_FREE": {
+        "candidates": 0,
+        "failed_candidates": [],
+        "grammar": "G_FREE",
+        "guide": false,
+        "scope": "No rejection; exact search did not exhaust its finite domain.",
+        "seconds": 30.055516416963656,
+        "solver_status": "CpSolverStatus.UNKNOWN",
+        "verdict": "CAP"
+      },
+      "G_NAT": {
+        "candidates": 0,
+        "failed_candidates": [],
+        "front_attempts": [
+          {
+            "book_ids": [
+              72682
+            ],
+            "fixed_key": true,
+            "grammar": "G_NAT",
+            "leaves": 5,
+            "nodes": 357,
+            "prunes": {
+              "flat": 4,
+              "no_doubles": 16,
+              "source_neq": 5,
+              "window_forward": 79
+            },
+            "qualification": "Exhaustion here concerns one supplied key only; never a whole-design rejection.",
+            "seconds": 10.89572174998466,
+            "seed": 1151072800,
+            "status": "CAP"
+          },
+          {
+            "book_ids": [
+              72682
+            ],
+            "fixed_key": true,
+            "grammar": "G_NAT",
+            "leaves": 5,
+            "nodes": 817,
+            "prunes": {
+              "flat": 4,
+              "no_doubles": 13,
+              "source_neq": 3,
+              "window_forward": 544
+            },
+            "qualification": "Exhaustion here concerns one supplied key only; never a whole-design rejection.",
+            "seconds": 11.330196333001368,
+            "seed": 1151072801,
+            "status": "CAP"
+          },
+          {
+            "book_ids": [
+              72682
+            ],
+            "fixed_key": true,
+            "grammar": "G_NAT",
+            "leaves": 5,
+            "nodes": 762,
+            "prunes": {
+              "flat": 4,
+              "no_doubles": 11,
+              "source_neq": 1,
+              "window_forward": 493
+            },
+            "qualification": "Exhaustion here concerns one supplied key only; never a whole-design rejection.",
+            "seconds": 10.54071254102746,
+            "seed": 1151072802,
+            "status": "CAP"
+          },
+          {
+            "book_ids": [
+              72682
+            ],
+            "fixed_key": true,
+            "grammar": "G_NAT",
+            "leaves": 0,
+            "nodes": 1157,
+            "prunes": {
+              "no_doubles": 8,
+              "source_neq": 2,
+              "window_forward": 1007
+            },
+            "qualification": "Exhaustion here concerns one supplied key only; never a whole-design rejection.",
+            "seconds": 7.2437858750345185,
+            "seed": 1151072803,
+            "status": "CAP"
+          }
+        ],
+        "grammar": "G_NAT",
+        "guide": false,
+        "scope": "No rejection; exact search did not exhaust its finite domain.",
+        "seconds": 23.97111845802283,
+        "solver_status": "CpSolverStatus.UNKNOWN",
+        "verdict": "CAP"
+      },
+      "id": "E_ECHO"
+    },
+    {
+      "G_FREE": {
+        "candidates": 0,
+        "failed_candidates": [],
+        "grammar": "G_FREE",
+        "guide": false,
+        "scope": "No rejection; exact search did not exhaust its finite domain.",
+        "seconds": 30.051862041989807,
+        "solver_status": "CpSolverStatus.UNKNOWN",
+        "verdict": "CAP"
+      },
+      "G_NAT": {
+        "candidates": 0,
+        "failed_candidates": [],
+        "front_attempts": [
+          {
+            "book_ids": [
+              72682
+            ],
+            "fixed_key": true,
+            "grammar": "G_NAT",
+            "leaves": 5,
+            "nodes": 1078,
+            "prunes": {
+              "flat": 4,
+              "no_doubles": 16,
+              "window_forward": 805
+            },
+            "qualification": "Exhaustion here concerns one supplied key only; never a whole-design rejection.",
+            "seconds": 8.587558041966986,
+            "seed": 1151072900,
+            "status": "CAP"
+          },
+          {
+            "book_ids": [
+              72682
+            ],
+            "fixed_key": true,
+            "grammar": "G_NAT",
+            "leaves": 5,
+            "nodes": 550,
+            "prunes": {
+              "flat": 4,
+              "no_doubles": 13,
+              "source_neq": 2,
+              "window_forward": 278
+            },
+            "qualification": "Exhaustion here concerns one supplied key only; never a whole-design rejection.",
+            "seconds": 8.111130999983288,
+            "seed": 1151072901,
+            "status": "CAP"
+          },
+          {
+            "book_ids": [
+              72682
+            ],
+            "fixed_key": true,
+            "grammar": "G_NAT",
+            "leaves": 0,
+            "nodes": 2818,
+            "prunes": {
+              "max_count": 1866,
+              "no_doubles": 587,
+              "source_neq": 2,
+              "window_forward": 124
+            },
+            "qualification": "Exhaustion here concerns one supplied key only; never a whole-design rejection.",
+            "seconds": 15.000771833001636,
+            "seed": 1151072902,
+            "status": "CAP"
+          },
+          {
+            "book_ids": [
+              72682
+            ],
+            "fixed_key": true,
+            "grammar": "G_NAT",
+            "leaves": 0,
+            "nodes": 619,
+            "prunes": {
+              "no_doubles": 17,
+              "window_forward": 353
+            },
+            "qualification": "Exhaustion here concerns one supplied key only; never a whole-design rejection.",
+            "seconds": 8.309514541993849,
+            "seed": 1151072903,
+            "status": "CAP"
+          }
+        ],
+        "grammar": "G_NAT",
+        "guide": false,
+        "scope": "No rejection; exact search did not exhaust its finite domain.",
+        "seconds": 24.324651167029515,
+        "solver_status": "CpSolverStatus.UNKNOWN",
+        "verdict": "CAP"
+      },
+      "id": "C_RUN"
+    },
+    {
+      "G_FREE": {
+        "candidates": 0,
+        "failed_candidates": [],
+        "grammar": "G_FREE",
+        "guide": false,
+        "scope": "No rejection; exact search did not exhaust its finite domain.",
+        "seconds": 30.43088237498887,
+        "solver_status": "CpSolverStatus.UNKNOWN",
+        "verdict": "CAP"
+      },
+      "G_NAT": {
+        "candidates": 0,
+        "failed_candidates": [],
+        "front_attempts": [
+          {
+            "book_ids": [
+              72682
+            ],
+            "fixed_key": true,
+            "grammar": "G_NAT",
+            "leaves": 5,
+            "nodes": 820,
+            "prunes": {
+              "flat": 4,
+              "max_count": 1,
+              "no_doubles": 16,
+              "window_forward": 546
+            },
+            "qualification": "Exhaustion here concerns one supplied key only; never a whole-design rejection.",
+            "seconds": 11.2273891249788,
+            "seed": 1151073000,
+            "status": "CAP"
+          },
+          {
+            "book_ids": [
+              72682
+            ],
+            "fixed_key": true,
+            "grammar": "G_NAT",
+            "leaves": 5,
+            "nodes": 1014,
+            "prunes": {
+              "flat": 4,
+              "max_count": 8,
+              "no_doubles": 13,
+              "source_neq": 1,
+              "window_forward": 735
+            },
+            "qualification": "Exhaustion here concerns one supplied key only; never a whole-design rejection.",
+            "seconds": 11.331877249991521,
+            "seed": 1151073001,
+            "status": "CAP"
+          },
+          {
+            "book_ids": [
+              72682
+            ],
+            "fixed_key": true,
+            "grammar": "G_NAT",
+            "leaves": 5,
+            "nodes": 547,
+            "prunes": {
+              "flat": 4,
+              "no_doubles": 11,
+              "source_neq": 1,
+              "window_forward": 278
+            },
+            "qualification": "Exhaustion here concerns one supplied key only; never a whole-design rejection.",
+            "seconds": 9.96259700000519,
+            "seed": 1151073002,
+            "status": "CAP"
+          },
+          {
+            "book_ids": [
+              72682
+            ],
+            "fixed_key": true,
+            "grammar": "G_NAT",
+            "leaves": 0,
+            "nodes": 818,
+            "prunes": {
+              "no_doubles": 7,
+              "window_forward": 661
+            },
+            "qualification": "Exhaustion here concerns one supplied key only; never a whole-design rejection.",
+            "seconds": 7.487220000009984,
+            "seed": 1151073003,
+            "status": "CAP"
+          }
+        ],
+        "grammar": "G_NAT",
+        "guide": false,
+        "scope": "No rejection; exact search did not exhaust its finite domain.",
+        "seconds": 24.311258957954124,
+        "solver_status": "CpSolverStatus.UNKNOWN",
+        "verdict": "CAP"
+      },
+      "id": "E_RUN"
+    },
+    {
+      "G_FREE": {
+        "candidates": 0,
+        "failed_candidates": [],
+        "grammar": "G_FREE",
+        "guide": false,
+        "scope": "No rejection; exact search did not exhaust its finite domain.",
+        "seconds": 30.05298816697905,
+        "solver_status": "CpSolverStatus.UNKNOWN",
+        "verdict": "CAP"
+      },
+      "G_NAT": {
+        "candidates": 0,
+        "failed_candidates": [],
+        "front_attempts": [
+          {
+            "book_ids": [
+              72682
+            ],
+            "fixed_key": true,
+            "grammar": "G_NAT",
+            "leaves": 5,
+            "nodes": 530,
+            "prunes": {
+              "flat": 4,
+              "max_count": 4,
+              "no_doubles": 17,
+              "source_neq": 2,
+              "window_forward": 250
+            },
+            "qualification": "Exhaustion here concerns one supplied key only; never a whole-design rejection.",
+            "seconds": 8.85744320799131,
+            "seed": 1151073100,
+            "status": "CAP"
+          },
+          {
+            "book_ids": [
+              72682
+            ],
+            "fixed_key": true,
+            "grammar": "G_NAT",
+            "leaves": 0,
+            "nodes": 3702,
+            "prunes": {
+              "max_count": 2738,
+              "no_doubles": 452,
+              "source_neq": 2,
+              "window_forward": 330
+            },
+            "qualification": "Exhaustion here concerns one supplied key only; never a whole-design rejection.",
+            "seconds": 15.002479833026882,
+            "seed": 1151073101,
+            "status": "CAP"
+          },
+          {
+            "book_ids": [
+              72682
+            ],
+            "fixed_key": true,
+            "grammar": "G_NAT",
+            "leaves": 5,
+            "nodes": 1281,
+            "prunes": {
+              "all83": 4,
+              "flat": 4,
+              "no_doubles": 14,
+              "window_forward": 1010
+            },
+            "qualification": "Exhaustion here concerns one supplied key only; never a whole-design rejection.",
+            "seconds": 8.617380832962226,
+            "seed": 1151073102,
+            "status": "CAP"
+          },
+          {
+            "book_ids": [
+              72682
+            ],
+            "fixed_key": true,
+            "grammar": "G_NAT",
+            "leaves": 0,
+            "nodes": 323,
+            "prunes": {
+              "no_doubles": 10,
+              "source_neq": 1,
+              "window_forward": 141
+            },
+            "qualification": "Exhaustion here concerns one supplied key only; never a whole-design rejection.",
+            "seconds": 7.5350735419779085,
+            "seed": 1151073103,
+            "status": "CAP"
+          }
+        ],
+        "grammar": "G_NAT",
+        "guide": false,
+        "scope": "No rejection; exact search did not exhaust its finite domain.",
+        "seconds": 24.047446791024413,
+        "solver_status": "CpSolverStatus.UNKNOWN",
+        "verdict": "CAP"
+      },
+      "id": "C_PAIR"
+    },
+    {
+      "G_FREE": {
+        "candidates": 0,
+        "failed_candidates": [],
+        "grammar": "G_FREE",
+        "guide": false,
+        "scope": "No rejection; exact search did not exhaust its finite domain.",
+        "seconds": 30.4111993330298,
+        "solver_status": "CpSolverStatus.UNKNOWN",
+        "verdict": "CAP"
+      },
+      "G_NAT": {
+        "candidates": 0,
+        "failed_candidates": [],
+        "front_attempts": [
+          {
+            "book_ids": [
+              72682
+            ],
+            "fixed_key": true,
+            "grammar": "G_NAT",
+            "leaves": 5,
+            "nodes": 565,
+            "prunes": {
+              "flat": 4,
+              "max_count": 3,
+              "no_doubles": 17,
+              "source_neq": 1,
+              "window_forward": 287
+            },
+            "qualification": "Exhaustion here concerns one supplied key only; never a whole-design rejection.",
+            "seconds": 12.87801262497669,
+            "seed": 1151073200,
+            "status": "CAP"
+          },
+          {
+            "book_ids": [
+              72682
+            ],
+            "fixed_key": true,
+            "grammar": "G_NAT",
+            "leaves": 5,
+            "nodes": 1031,
+            "prunes": {
+              "all83": 4,
+              "flat": 4,
+              "no_doubles": 16,
+              "source_neq": 4,
+              "window_forward": 754
+            },
+            "qualification": "Exhaustion here concerns one supplied key only; never a whole-design rejection.",
+            "seconds": 13.095535915985238,
+            "seed": 1151073201,
+            "status": "CAP"
+          },
+          {
+            "book_ids": [
+              72682
+            ],
+            "fixed_key": true,
+            "grammar": "G_NAT",
+            "leaves": 5,
+            "nodes": 506,
+            "prunes": {
+              "flat": 4,
+              "no_doubles": 13,
+              "source_neq": 3,
+              "window_forward": 233
+            },
+            "qualification": "Exhaustion here concerns one supplied key only; never a whole-design rejection.",
+            "seconds": 12.553719000017736,
+            "seed": 1151073202,
+            "status": "CAP"
+          },
+          {
+            "book_ids": [
+              72682
+            ],
+            "fixed_key": true,
+            "grammar": "G_NAT",
+            "leaves": 0,
+            "nodes": 9,
+            "prunes": {},
+            "qualification": "Exhaustion here concerns one supplied key only; never a whole-design rejection.",
+            "seconds": 1.4805327920475975,
+            "seed": 1151073203,
+            "status": "CAP"
+          }
+        ],
+        "grammar": "G_NAT",
+        "guide": false,
+        "scope": "No rejection; exact search did not exhaust its finite domain.",
+        "seconds": 24.509475041995756,
+        "solver_status": "CpSolverStatus.UNKNOWN",
+        "verdict": "CAP"
+      },
+      "id": "E_PAIR"
+    }
+  ],
+  "scope_order": [
+    "H_CYCLE",
+    "H_IID",
+    "H_CONTEXT",
+    "N_WORD",
+    "N_BIGRAM",
+    "T_LINEAR",
+    "T_POLY",
+    "F2",
+    "F3",
+    "F_WIDE",
+    "CA_LINEAR",
+    "CA_REV",
+    "CA_RULE30",
+    "B_RUNNING",
+    "B_ADDRESS",
+    "CK_CT_LAST",
+    "CK_CT_TAIL4",
+    "CK_CT_SUM",
+    "CK_CT_FIRST",
+    "CK_PT_LAST",
+    "CK_PT_TAIL4",
+    "CK_PT_SUM",
+    "CK_ROTATE_LENGTH",
+    "CK_PT_REPLAY",
+    "CK_CT_REPLAY_ONE",
+    "C_ADJ",
+    "E_ADJ",
+    "C_ECHO",
+    "E_ECHO",
+    "C_RUN",
+    "E_RUN",
+    "C_PAIR",
+    "E_PAIR"
+  ],
+  "status": "COMPLETE"
+}

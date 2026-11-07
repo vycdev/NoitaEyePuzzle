@@ -1,0 +1,25 @@
+{
+  "change": "Exact early propagation of forced-zero primers and legal witness-key profiles for source existence. No model/keyspace, grammar, contract threshold, source budget, owner rule or recovery seed changes. An unfinished owned query was interrupted and restarts; all elapsed time is charged.",
+  "completed_before_amendment": [
+    "H_CYCLE",
+    "H_IID",
+    "H_CONTEXT",
+    "N_WORD",
+    "N_BIGRAM",
+    "T_LINEAR",
+    "T_POLY",
+    "F2",
+    "F3",
+    "F_WIDE",
+    "CA_LINEAR",
+    "CA_REV",
+    "CA_RULE30",
+    "B_RUNNING",
+    "B_ADDRESS",
+    "CK_CT_LAST"
+  ],
+  "controller_restart_qualification": "The first interrupt was handled inside the active solver rather than immediately ending its controller. A second owned controller briefly overlapped the same unfinished CK_CT_SUM query (within the two-worker limit); both were then stopped and confirmed exited. No overlapping query published a row. Completed17design rows are retained; one serial source controller resumes.",
+  "preserved_completed_rows": true,
+  "primary_complete": true,
+  "utc": "2026-11-06T23:45:53.587513+00:00"
+}

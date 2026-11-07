@@ -1,0 +1,109 @@
+{
+  "exhaustive_keys": 18750,
+  "full_key": [
+    {
+      "characters": 1027,
+      "correct": 665,
+      "key_basis_bijection": true,
+      "seed": 1151098000
+    },
+    {
+      "characters": 1027,
+      "correct": 693,
+      "key_basis_bijection": true,
+      "seed": 1151098001
+    },
+    {
+      "characters": 1027,
+      "correct": 660,
+      "key_basis_bijection": true,
+      "seed": 1151098002
+    },
+    {
+      "characters": 1027,
+      "correct": 631,
+      "key_basis_bijection": true,
+      "seed": 1151098003
+    },
+    {
+      "characters": 1027,
+      "correct": 693,
+      "key_basis_bijection": true,
+      "seed": 1151098004
+    },
+    {
+      "characters": 1027,
+      "correct": 690,
+      "key_basis_bijection": true,
+      "seed": 1151098005
+    }
+  ],
+  "proved_faults": [
+    {
+      "proof": "At a common reset clock, two emissions differ by at most26source ranks modulo83. Difference27is impossible for a shared seed.",
+      "result": {
+        "complete": true,
+        "first_death": {
+          "death": 2,
+          "status": "EXACT_DEATH"
+        },
+        "proof": "Independent observable clock-coordinate domain is empty; exact83x83Krylov rank and J^83=6I certify completeness.",
+        "seconds": 0.0003506669891066849,
+        "status": "UNSAT"
+      }
+    },
+    {
+      "proof": "With one source symbol0, s0=0forces s83=6*s0=0, contradicting the final1. An independent-clock mutant wrongly accepts.",
+      "result": {
+        "complete": true,
+        "first_death": {
+          "death": 84,
+          "status": "EXACT_DEATH"
+        },
+        "proof": "Independent observable clock-coordinate domain is empty; exact83x83Krylov rank and J^83=6I certify completeness.",
+        "seconds": 0.00044029095442965627,
+        "status": "UNSAT"
+      }
+    }
+  ],
+  "reduced": [
+    {
+      "case": 0,
+      "complete_key_source_membership": true,
+      "key_count": 3125,
+      "legal_keys": 8
+    },
+    {
+      "case": 1,
+      "complete_key_source_membership": true,
+      "key_count": 3125,
+      "legal_keys": 0
+    },
+    {
+      "case": 2,
+      "complete_key_source_membership": true,
+      "key_count": 3125,
+      "legal_keys": 32
+    },
+    {
+      "case": 3,
+      "complete_key_source_membership": true,
+      "key_count": 3125,
+      "legal_keys": 0
+    },
+    {
+      "case": 4,
+      "complete_key_source_membership": true,
+      "key_count": 3125,
+      "legal_keys": 4
+    },
+    {
+      "case": 5,
+      "complete_key_source_membership": true,
+      "key_count": 3125,
+      "legal_keys": 2
+    }
+  ],
+  "status": "PASS",
+  "theorem": "J^83=6I by Frobenius in characteristic83 and S^83=I; exact83x83Krylov matrix inversion certifies a bijection of physical states and observable coordinates. This changes no encoder, alphabet, key count, source grammar or thresholds."
+}

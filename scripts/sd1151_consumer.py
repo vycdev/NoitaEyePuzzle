@@ -25,9 +25,15 @@ def solve_matching(name,ct,seconds=15,A=27):
  return dict(status='SAT',complete=True,key=key,plaintext=out,seconds=time.monotonic()-tick,tested=tested.value,selection='First coefficient tuple in(u,v,w)lexicographic order, then deterministic83-site Kuhn matching: glyphs sorted by domain size then ID; sites ascending. No score or answer input.',unique=False)
 def solve_dial(name,ct):
  tick=time.monotonic()
- if name[:2] in ('C_','E_'):return DRIVE['solve'](descriptor(name),ct)|dict(seconds=time.monotonic()-tick)
+ if name[:2] in ('C_','E_'):
+  dom=[set(range(83)) for _ in range(49)]
+  for i,(phase,allowed,cell) in enumerate(DRIVE['constraints'](descriptor(name),ct)):
+   dom[phase]&=allowed
+   if not dom[phase]:return dict(status='UNSAT',complete=True,seconds=time.monotonic()-tick,first_death=dict(status='EXACT_DEATH',death=i+1))
+  return DRIVE['solve'](descriptor(name),ct)|dict(seconds=time.monotonic()-tick)
  assert name.startswith('CK_');v=name[3:];B=PD['bank'](0);D=[set(range(83)) for _ in range(49)];sources=[]
  if v.startswith('PT_') and v!='PT_REPLAY':return None
+ position=0
  for b,row in enumerate(ct):
   cut=0
   if b:
@@ -39,9 +45,10 @@ def solve_dial(name,ct):
   shift=(sum(map(len,ct[:b]))%49 if v=='ROTATE_LENGTH' else len(ct[b-1])%49 if v=='PT_REPLAY' and b else 1 if v=='CT_REPLAY_ONE' and b else 0)
   inv={y:x for x,y in enumerate(PD['chart'](b))}
   for t,g in enumerate(row):
+   position+=1
    z=(g-(cut if v!='DELAY49_CT_LAST' or t>=49 else 0))%83;z=z if t<49 else inv[z]
    phase=((t if t<49 else t-[54,57,60,50,52,54,56,58,60][b])+shift)%49;D[phase]&={(z-a)%83 for a in B}
-   if not D[phase]:return dict(status='UNSAT',complete=True,seconds=time.monotonic()-tick,key_count=0)
+   if not D[phase]:return dict(status='UNSAT',complete=True,seconds=time.monotonic()-tick,key_count=0,first_death=dict(status='EXACT_DEATH',death=position))
  key=[min(d) for d in D];pt=[];lookup={x:i for i,x in enumerate(B)}
  # Invert by the same observed carry constraints, then independently re-encrypt.
  for b,row in enumerate(ct):
@@ -55,11 +62,26 @@ def solve_dial(name,ct):
  assert encode(name,key,pt)==ct
  return dict(status='SAT',complete=True,key=key,plaintext=pt,seconds=time.monotonic()-tick,key_count=math.prod(map(len,D)),unique=all(len(d)==1 for d in D))
 def consumer(name,ct,seconds=15,grammar='G_FREE',book_ids=None):
- if name in ('T_LINEAR','T_POLY'):return solve_matching(name,ct,seconds)
+ if name=='CA_LINEAR':
+  from sd1151_linear import solve_linear
+  return solve_linear(ct)
+ if name in ('T_LINEAR','T_POLY'):
+  tick=time.monotonic();z=solve_matching(name,ct,seconds)
+  if z['status']=='UNSAT':
+   lo=0;hi=sum(map(len,ct))
+   while hi-lo>1:
+    left=seconds-(time.monotonic()-tick)
+    if left<=0:break
+    mid=(lo+hi)//2;q=solve_matching(name,prefix(ct,mid),left)
+    if q['status']=='WALL':break
+    if q['status']=='SAT':lo=mid
+    else:hi=mid
+   z['first_death']=dict(status='EXACT_DEATH' if hi-lo==1 else 'WALL',death=hi if hi-lo==1 else None,last_sat=lo,first_unsat=hi)
+  return z
  if name[:2] in ('C_','E_') or name.startswith('CK_'):
   z=solve_dial(name,ct)
   if z is not None:return z
- out=solve(name,grammar,seconds=seconds,observed=ct,book_ids=book_ids,guide=False,full_contract=False,outfile=G/'last_consumer_candidate.json')
+ out=solve(name,grammar,seconds=seconds,observed=ct,book_ids=book_ids,guide=False,full_contract=False,outfile=G/('eye/last_consumer_candidate.json' if os.environ.get('SD1151_EYE_STAGE') else 'last_consumer_candidate.json'),source_union=False)
  if out['verdict']=='EXACT_UNSAT':return dict(status='UNSAT',complete=True,search=out)
  if out['verdict']=='CAP':return dict(status='WALL',complete=False,search=out)
  z=read(ROOT/out['artifact']['path']);return dict(status='SAT',complete=True,key=z['key'],plaintext=z['plaintext'],search=out,unique=False)
@@ -72,6 +94,7 @@ def prefix(ct,H):
 def first_death(name,ct,seconds=15):
  tick=time.monotonic();o=consumer(name,ct,seconds);total=sum(map(len,ct))
  if o['status']!='UNSAT':return dict(status='SURVIVES' if o['status']=='SAT' else 'WALL',death=None)
+ if 'first_death' in o:return o['first_death']
  lo=0;hi=total
  while hi-lo>1:
   remain=seconds-(time.monotonic()-tick)

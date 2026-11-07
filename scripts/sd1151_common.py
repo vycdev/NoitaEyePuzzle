@@ -8,6 +8,7 @@ for p in (G,R,G/'tmp',G/'cache',G/'pinned',G/'books',G/'witnesses'):p.mkdir(pare
 (G/'.gitignore').write_text('*\n')
 for k in ('OMP_NUM_THREADS','OPENBLAS_NUM_THREADS','MKL_NUM_THREADS','VECLIB_MAXIMUM_THREADS','NUMEXPR_NUM_THREADS','BLIS_NUM_THREADS','RAYON_NUM_THREADS','UV_THREADPOOL_SIZE'):os.environ[k]='1'
 os.environ.update(TMPDIR=str(G/'tmp'),TMP=str(G/'tmp'),TEMP=str(G/'tmp'),XDG_CACHE_HOME=str(G/'cache'),CLANG_MODULE_CACHE_PATH=str(G/'cache/clang'),PYTHONDONTWRITEBYTECODE='1')
+(G/('owned_pid_'+str(os.getpid())+'.txt')).write_text(str(os.getpid()))
 import ast,collections,copy,datetime as dt,hashlib,itertools,json,math,random,re,subprocess,time
 START=dt.datetime.fromisoformat('2026-11-06T22:38:33+00:00'); PIN='732551bf4'
 PY='/Users/vycdev/eyeloop/venv/bin/python'

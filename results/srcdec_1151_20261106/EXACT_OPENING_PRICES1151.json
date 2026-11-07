@@ -1,0 +1,744 @@
+{
+  "qualification": "These are exact prices or lower bounds for necessary opening events, not refutations and not complete1054probabilities. They are not added to the sampled full-contract cost (which already includes them).",
+  "rows": [
+    {
+      "components": 1,
+      "id": "CK_ROTATE_LENGTH",
+      "necessary_key_equalities_rank": 48,
+      "necessary_price_bits": 306.0018927046524,
+      "opening_key_probability_exact": "83^-48",
+      "proof": "Shared plaintext at each opening/fork/mask-equal cell cancels the same public bank value; the corresponding paid dials must agree. Union-find gives exactly rank independent equalities among49uniformF83dials. If all dials connect, source inequalities also guarantee every required unequal opening cell.",
+      "whole_opening_event_exact": true
+    },
+    {
+      "components": 5,
+      "id": "CK_PT_REPLAY",
+      "necessary_key_equalities_rank": 44,
+      "necessary_price_bits": 280.50173497926465,
+      "opening_key_probability_exact": "83^-44",
+      "proof": "Shared plaintext at each opening/fork/mask-equal cell cancels the same public bank value; the corresponding paid dials must agree. Union-find gives exactly rank independent equalities among49uniformF83dials. If all dials connect, source inequalities also guarantee every required unequal opening cell.",
+      "whole_opening_event_exact": false
+    },
+    {
+      "components": 8,
+      "id": "CK_CT_REPLAY_ONE",
+      "necessary_key_equalities_rank": 41,
+      "necessary_price_bits": 261.3766166852239,
+      "opening_key_probability_exact": "83^-41",
+      "proof": "Shared plaintext at each opening/fork/mask-equal cell cancels the same public bank value; the corresponding paid dials must agree. Union-find gives exactly rank independent equalities among49uniformF83dials. If all dials connect, source inequalities also guarantee every required unequal opening cell.",
+      "whole_opening_event_exact": false
+    },
+    {
+      "id": "CK_CT_FIRST",
+      "necessary_price_bits": 6.3750394313469245,
+      "opening_probability_exact": "1/83",
+      "proof": "All bodies share first source rank and opening dial0. Equality of the first two body openings forces the first ciphertext glyph0; this fixes exactly one uniform dial. All later first-glyph carries then vanish."
+    },
+    {
+      "id": "CK_CT_LAST",
+      "necessary_price_bits": 51.000315450775396,
+      "opening_probability_exact": "83^-8",
+      "proof": "Common source/opening dials force every incoming ciphertext-last cut to0. The eight preceding body-final cells use distinct dials43,44,7,1,34,19,12,11. For any fixed source each chart is bijective and fixes exactly one value of that dial. These eight equalities are necessary and sufficient for the opening tree/mask."
+    },
+    {
+      "id": "CK_CT_TAIL4",
+      "necessary_price_bits": 6.3750394313469245,
+      "proof": "The first body has identity chart and four distinct final dials. Its zero tail4sum fixes one uniform dial; all further primer conditions can only cost more."
+    },
+    {
+      "id": "CK_CT_SUM",
+      "necessary_price_bits": 6.3750394313469245,
+      "proof": "The first body has identity chart. Its total is a nonconstant linear form in49uniform dials; at least one dial has nonzero multiplicity mod83. The required zero whole-body primer costs exactly1/83for this first condition."
+    },
+    {
+      "book_terms": [
+        {
+          "book": 72697,
+          "probability_denominator": "2879895687166431261740950475231209427825",
+          "probability_numerator": "1472868734951112384007356365313",
+          "terms": [
+            {
+              "body": 0,
+              "denominator": 444518,
+              "numerator": 30654,
+              "suffix_window": 10
+            },
+            {
+              "body": 1,
+              "denominator": 444517,
+              "numerator": 30654,
+              "suffix_window": 11
+            },
+            {
+              "body": 2,
+              "denominator": 444505,
+              "numerator": 30653,
+              "suffix_window": 23
+            },
+            {
+              "body": 3,
+              "denominator": 444511,
+              "numerator": 30654,
+              "suffix_window": 17
+            },
+            {
+              "body": 4,
+              "denominator": 444478,
+              "numerator": 30650,
+              "suffix_window": 50
+            },
+            {
+              "body": 5,
+              "denominator": 444493,
+              "numerator": 30653,
+              "suffix_window": 35
+            },
+            {
+              "body": 6,
+              "denominator": 444500,
+              "numerator": 30653,
+              "suffix_window": 28
+            },
+            {
+              "body": 7,
+              "denominator": 444501,
+              "numerator": 30653,
+              "suffix_window": 27
+            }
+          ]
+        },
+        {
+          "book": 72699,
+          "probability_denominator": "397047822817607202519660649046211365567296",
+          "probability_numerator": "382562820538371952428355827666861",
+          "terms": [
+            {
+              "body": 0,
+              "denominator": 405704,
+              "numerator": 30283,
+              "suffix_window": 10
+            },
+            {
+              "body": 1,
+              "denominator": 405703,
+              "numerator": 30283,
+              "suffix_window": 11
+            },
+            {
+              "body": 2,
+              "denominator": 405691,
+              "numerator": 30282,
+              "suffix_window": 23
+            },
+            {
+              "body": 3,
+              "denominator": 405697,
+              "numerator": 30282,
+              "suffix_window": 17
+            },
+            {
+              "body": 4,
+              "denominator": 405664,
+              "numerator": 30278,
+              "suffix_window": 50
+            },
+            {
+              "body": 5,
+              "denominator": 405679,
+              "numerator": 30281,
+              "suffix_window": 35
+            },
+            {
+              "body": 6,
+              "denominator": 405686,
+              "numerator": 30281,
+              "suffix_window": 28
+            },
+            {
+              "body": 7,
+              "denominator": 405687,
+              "numerator": 30281,
+              "suffix_window": 27
+            }
+          ]
+        },
+        {
+          "book": 72700,
+          "probability_denominator": "346548235536082722204277928602456459673",
+          "probability_numerator": "155882061199825838120484444420",
+          "terms": [
+            {
+              "body": 0,
+              "denominator": 316982,
+              "numerator": 21511,
+              "suffix_window": 10
+            },
+            {
+              "body": 1,
+              "denominator": 316981,
+              "numerator": 21511,
+              "suffix_window": 11
+            },
+            {
+              "body": 2,
+              "denominator": 316969,
+              "numerator": 21510,
+              "suffix_window": 23
+            },
+            {
+              "body": 3,
+              "denominator": 316975,
+              "numerator": 21511,
+              "suffix_window": 17
+            },
+            {
+              "body": 4,
+              "denominator": 316942,
+              "numerator": 21508,
+              "suffix_window": 50
+            },
+            {
+              "body": 5,
+              "denominator": 316957,
+              "numerator": 21510,
+              "suffix_window": 35
+            },
+            {
+              "body": 6,
+              "denominator": 316964,
+              "numerator": 21510,
+              "suffix_window": 28
+            },
+            {
+              "body": 7,
+              "denominator": 316965,
+              "numerator": 21510,
+              "suffix_window": 27
+            }
+          ]
+        },
+        {
+          "book": 72701,
+          "probability_denominator": "25311143116285448065846855374456513100",
+          "probability_numerator": "7629933541848654317606509599",
+          "terms": [
+            {
+              "body": 0,
+              "denominator": 230090,
+              "numerator": 14853,
+              "suffix_window": 10
+            },
+            {
+              "body": 1,
+              "denominator": 230089,
+              "numerator": 14853,
+              "suffix_window": 11
+            },
+            {
+              "body": 2,
+              "denominator": 230077,
+              "numerator": 14851,
+              "suffix_window": 23
+            },
+            {
+              "body": 3,
+              "denominator": 230083,
+              "numerator": 14852,
+              "suffix_window": 17
+            },
+            {
+              "body": 4,
+              "denominator": 230050,
+              "numerator": 14850,
+              "suffix_window": 50
+            },
+            {
+              "body": 5,
+              "denominator": 230065,
+              "numerator": 14851,
+              "suffix_window": 35
+            },
+            {
+              "body": 6,
+              "denominator": 230072,
+              "numerator": 14851,
+              "suffix_window": 28
+            },
+            {
+              "body": 7,
+              "denominator": 230073,
+              "numerator": 14851,
+              "suffix_window": 27
+            }
+          ]
+        }
+      ],
+      "id": "CK_PT_LAST",
+      "necessary_price_bits": 30.74276406189201,
+      "opening_probability_exact_denominator": "104716871575770277541993917589890728915462433487350608851131211014153302151069611020194540011007464876047586805812627679954157300361489214382636800",
+      "opening_probability_exact_numerator": "58280400412588213269050703312753383177470641483339455721134196464616719168922433631820467139543213205411708630248519233095558039263172911",
+      "proof": "In the declared original-window prose prior, all eight body suffix runs are separate unshared windows and contain no fork/mask inequality. Their independent uniform offsets give the exact finite-book probability that each plaintext primer is0. Average the products over the four uniformly chosen books. This is an exact opening-only price, a lower bound on the full-contract price."
+    },
+    {
+      "book_terms": [
+        {
+          "book": 72697,
+          "probability_denominator": "56445955468462052730122629314531704785370000",
+          "probability_numerator": "6263772182139423073965363",
+          "terms": [
+            {
+              "body": 0,
+              "denominator": 444518,
+              "numerator": 1899,
+              "suffix_window": 10
+            },
+            {
+              "body": 1,
+              "denominator": 444517,
+              "numerator": 1899,
+              "suffix_window": 11
+            },
+            {
+              "body": 2,
+              "denominator": 444505,
+              "numerator": 1899,
+              "suffix_window": 23
+            },
+            {
+              "body": 3,
+              "denominator": 444511,
+              "numerator": 1899,
+              "suffix_window": 17
+            },
+            {
+              "body": 4,
+              "denominator": 444478,
+              "numerator": 1899,
+              "suffix_window": 50
+            },
+            {
+              "body": 5,
+              "denominator": 444493,
+              "numerator": 1899,
+              "suffix_window": 35
+            },
+            {
+              "body": 6,
+              "denominator": 444500,
+              "numerator": 1899,
+              "suffix_window": 28
+            },
+            {
+              "body": 7,
+              "denominator": 444501,
+              "numerator": 1899,
+              "suffix_window": 27
+            }
+          ]
+        },
+        {
+          "book": 72699,
+          "probability_denominator": "1433094485482300996594400155151169147594459",
+          "probability_numerator": "14073748835532800000000",
+          "terms": [
+            {
+              "body": 0,
+              "denominator": 405704,
+              "numerator": 1280,
+              "suffix_window": 10
+            },
+            {
+              "body": 1,
+              "denominator": 405703,
+              "numerator": 1280,
+              "suffix_window": 11
+            },
+            {
+              "body": 2,
+              "denominator": 405691,
+              "numerator": 1280,
+              "suffix_window": 23
+            },
+            {
+              "body": 3,
+              "denominator": 405697,
+              "numerator": 1280,
+              "suffix_window": 17
+            },
+            {
+              "body": 4,
+              "denominator": 405664,
+              "numerator": 1280,
+              "suffix_window": 50
+            },
+            {
+              "body": 5,
+              "denominator": 405679,
+              "numerator": 1280,
+              "suffix_window": 35
+            },
+            {
+              "body": 6,
+              "denominator": 405686,
+              "numerator": 1280,
+              "suffix_window": 28
+            },
+            {
+              "body": 7,
+              "denominator": 405687,
+              "numerator": 1280,
+              "suffix_window": 27
+            }
+          ]
+        },
+        {
+          "book": 72700,
+          "probability_denominator": "33961727082536106776019237003040733047954000",
+          "probability_numerator": "315117653044031863140267",
+          "terms": [
+            {
+              "body": 0,
+              "denominator": 316982,
+              "numerator": 993,
+              "suffix_window": 10
+            },
+            {
+              "body": 1,
+              "denominator": 316981,
+              "numerator": 993,
+              "suffix_window": 11
+            },
+            {
+              "body": 2,
+              "denominator": 316969,
+              "numerator": 993,
+              "suffix_window": 23
+            },
+            {
+              "body": 3,
+              "denominator": 316975,
+              "numerator": 993,
+              "suffix_window": 17
+            },
+            {
+              "body": 4,
+              "denominator": 316942,
+              "numerator": 993,
+              "suffix_window": 50
+            },
+            {
+              "body": 5,
+              "denominator": 316957,
+              "numerator": 993,
+              "suffix_window": 35
+            },
+            {
+              "body": 6,
+              "denominator": 316964,
+              "numerator": 993,
+              "suffix_window": 28
+            },
+            {
+              "body": 7,
+              "denominator": 316965,
+              "numerator": 993,
+              "suffix_window": 27
+            }
+          ]
+        },
+        {
+          "book": 72701,
+          "probability_denominator": "8352677228374197861729462273570649323",
+          "probability_numerator": "178257920000000000",
+          "terms": [
+            {
+              "body": 0,
+              "denominator": 230090,
+              "numerator": 800,
+              "suffix_window": 10
+            },
+            {
+              "body": 1,
+              "denominator": 230089,
+              "numerator": 800,
+              "suffix_window": 11
+            },
+            {
+              "body": 2,
+              "denominator": 230077,
+              "numerator": 800,
+              "suffix_window": 23
+            },
+            {
+              "body": 3,
+              "denominator": 230083,
+              "numerator": 800,
+              "suffix_window": 17
+            },
+            {
+              "body": 4,
+              "denominator": 230050,
+              "numerator": 799,
+              "suffix_window": 50
+            },
+            {
+              "body": 5,
+              "denominator": 230065,
+              "numerator": 800,
+              "suffix_window": 35
+            },
+            {
+              "body": 6,
+              "denominator": 230072,
+              "numerator": 800,
+              "suffix_window": 28
+            },
+            {
+              "body": 7,
+              "denominator": 230073,
+              "numerator": 800,
+              "suffix_window": 27
+            }
+          ]
+        }
+      ],
+      "id": "CK_PT_TAIL4",
+      "necessary_price_bits": 64.5181740308058,
+      "opening_probability_exact_denominator": "981720671022846351956192977405225583582460313943911957979355103257687207666277603314323812603194983212946126304493384499570224690888961384837220000",
+      "opening_probability_exact_numerator": "37160563143598634131220097117898264239404471147642693649231687660800223483253913425107174700807037504410323155059732062583724497",
+      "proof": "In the declared original-window prose prior, all eight body suffix runs are separate unshared windows and contain no fork/mask inequality. Their independent uniform offsets give the exact finite-book probability that each plaintext primer is0. Average the products over the four uniformly chosen books. This is an exact opening-only price, a lower bound on the full-contract price."
+    },
+    {
+      "book_terms": [
+        {
+          "book": 72697,
+          "terms": [
+            {
+              "body": 0,
+              "maximum_residue_count": 8754,
+              "offsets": 444518,
+              "suffix": 10
+            },
+            {
+              "body": 1,
+              "maximum_residue_count": 8170,
+              "offsets": 444517,
+              "suffix": 11
+            },
+            {
+              "body": 2,
+              "maximum_residue_count": 6041,
+              "offsets": 444505,
+              "suffix": 23
+            },
+            {
+              "body": 3,
+              "maximum_residue_count": 6644,
+              "offsets": 444511,
+              "suffix": 17
+            },
+            {
+              "body": 4,
+              "maximum_residue_count": 5586,
+              "offsets": 444478,
+              "suffix": 50
+            },
+            {
+              "body": 5,
+              "maximum_residue_count": 5629,
+              "offsets": 444493,
+              "suffix": 35
+            },
+            {
+              "body": 6,
+              "maximum_residue_count": 5830,
+              "offsets": 444500,
+              "suffix": 28
+            },
+            {
+              "body": 7,
+              "maximum_residue_count": 5837,
+              "offsets": 444501,
+              "suffix": 27
+            }
+          ]
+        },
+        {
+          "book": 72699,
+          "terms": [
+            {
+              "body": 0,
+              "maximum_residue_count": 8392,
+              "offsets": 405704,
+              "suffix": 10
+            },
+            {
+              "body": 1,
+              "maximum_residue_count": 8086,
+              "offsets": 405703,
+              "suffix": 11
+            },
+            {
+              "body": 2,
+              "maximum_residue_count": 5875,
+              "offsets": 405691,
+              "suffix": 23
+            },
+            {
+              "body": 3,
+              "maximum_residue_count": 6536,
+              "offsets": 405697,
+              "suffix": 17
+            },
+            {
+              "body": 4,
+              "maximum_residue_count": 5106,
+              "offsets": 405664,
+              "suffix": 50
+            },
+            {
+              "body": 5,
+              "maximum_residue_count": 5309,
+              "offsets": 405679,
+              "suffix": 35
+            },
+            {
+              "body": 6,
+              "maximum_residue_count": 5551,
+              "offsets": 405686,
+              "suffix": 28
+            },
+            {
+              "body": 7,
+              "maximum_residue_count": 5630,
+              "offsets": 405687,
+              "suffix": 27
+            }
+          ]
+        },
+        {
+          "book": 72700,
+          "terms": [
+            {
+              "body": 0,
+              "maximum_residue_count": 6225,
+              "offsets": 316982,
+              "suffix": 10
+            },
+            {
+              "body": 1,
+              "maximum_residue_count": 5946,
+              "offsets": 316981,
+              "suffix": 11
+            },
+            {
+              "body": 2,
+              "maximum_residue_count": 4501,
+              "offsets": 316969,
+              "suffix": 23
+            },
+            {
+              "body": 3,
+              "maximum_residue_count": 5027,
+              "offsets": 316975,
+              "suffix": 17
+            },
+            {
+              "body": 4,
+              "maximum_residue_count": 4026,
+              "offsets": 316942,
+              "suffix": 50
+            },
+            {
+              "body": 5,
+              "maximum_residue_count": 4139,
+              "offsets": 316957,
+              "suffix": 35
+            },
+            {
+              "body": 6,
+              "maximum_residue_count": 4286,
+              "offsets": 316964,
+              "suffix": 28
+            },
+            {
+              "body": 7,
+              "maximum_residue_count": 4326,
+              "offsets": 316965,
+              "suffix": 27
+            }
+          ]
+        },
+        {
+          "book": 72701,
+          "terms": [
+            {
+              "body": 0,
+              "maximum_residue_count": 4617,
+              "offsets": 230090,
+              "suffix": 10
+            },
+            {
+              "body": 1,
+              "maximum_residue_count": 4409,
+              "offsets": 230089,
+              "suffix": 11
+            },
+            {
+              "body": 2,
+              "maximum_residue_count": 3221,
+              "offsets": 230077,
+              "suffix": 23
+            },
+            {
+              "body": 3,
+              "maximum_residue_count": 3622,
+              "offsets": 230083,
+              "suffix": 17
+            },
+            {
+              "body": 4,
+              "maximum_residue_count": 2945,
+              "offsets": 230050,
+              "suffix": 50
+            },
+            {
+              "body": 5,
+              "maximum_residue_count": 2938,
+              "offsets": 230065,
+              "suffix": 35
+            },
+            {
+              "body": 6,
+              "maximum_residue_count": 3084,
+              "offsets": 230072,
+              "suffix": 28
+            },
+            {
+              "body": 7,
+              "maximum_residue_count": 3078,
+              "offsets": 230073,
+              "suffix": 27
+            }
+          ]
+        }
+      ],
+      "id": "CK_PT_SUM",
+      "necessary_price_bits": 48.50010358246148,
+      "opening_probability_upper_denominator": "332322543100092870958591044847611330474882643204714757010329676268292150510567479761933778114360616093099172106919618871125825860455554068500",
+      "opening_probability_upper_numerator": "834783452192216846440103776526324855504591287237779208488294640761869334806703688403965475033030116322739247235869909838328949",
+      "proof": "Condition on all non-suffix source windows. Each of eight unshared suffixes must hit one specified total-rank residue. Its probability is at most its exact maximum residue frequency under uniform offsets. Independent suffixes multiply; average over the four fixed prose books. Thus this is a rigorous necessary opening cost, independent of any unknown key."
+    }
+  ],
+  "source_suffix_lengths": {
+    "0": 10,
+    "1": 11,
+    "2": 23,
+    "3": 17,
+    "4": 50,
+    "5": 35,
+    "6": 28,
+    "7": 27,
+    "8": 19
+  }
+}

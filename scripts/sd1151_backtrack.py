@@ -5,6 +5,17 @@ all affected window tables, and checks physical prefixes. It can supply a
 certified witness/hint to the joint CP model; it never claims all-key UNSAT.
 """
 from sd1151_sourcesat import *
+def partial_encode(name,key,pp,lengths=L):
+ if name.startswith('CK_'):
+  causal=[]
+  for b,row in enumerate(pp):
+   if not row:break
+   causal.append(row)
+   if len(row)<lengths[b]:break
+  return encode(name,key,causal)+[[] for _ in range(len(pp)-len(causal))]
+ if not(name[:2] in ('C_','E_','P_') or name in ('QROW','TRIROW')):return M97['encode'](name,key,pp,partial=True)
+ return encode(name,key,pp)
+
 def construct(name,key,ids,seconds=20,seed=1151030000,require_full=True,leaf_limit=None):
  tick=time.monotonic();classes,neq=union_geometry();values={};domains=[];chunks=[];byroot=collections.defaultdict(set);rng=random.Random(seed);nodes=0;leaves=0;dead=collections.Counter()
  for b,row in enumerate(classes):
@@ -31,11 +42,16 @@ def construct(name,key,ids,seconds=20,seed=1151030000,require_full=True,leaf_lim
     if r not in values:break
     pr.append(values[r])
    pp.append(pr)
-  if not(name.startswith('CK_') or name[:2] in ('C_','E_','P_') or name in ('QROW','TRIROW')):ct=M97['encode'](name,key,pp,partial=True)
-  else:
-   if name.startswith('CK_'):
-    nn=next((i for i,r in enumerate(pp) if not r),len(pp));ct=encode(name,key,pp[:nn])+[[] for _ in range(len(pp)-nn)]
-   else:ct=encode(name,key,pp)
+  ct=partial_encode(name,key,pp)
+  if name.startswith('CK_'):
+   variant=name[3:]
+   for bb,rr in enumerate(ct[:-1]):
+    if not rr:continue
+    # Common first source letters and a common unrotated opening dial force every primer cut to zero.
+    if variant=='CT_FIRST' and rr[0]!=0:dead['forced_zero_primer']+=1;return False
+    if len(rr)==L[bb]:
+     required=rr[-1] if variant=='CT_LAST' else sum(rr[-4:])%83 if variant=='CT_TAIL4' else sum(rr)%83 if variant=='CT_SUM' else pp[bb][-1] if variant=='PT_LAST' else sum(pp[bb][-4:])%83 if variant=='PT_TAIL4' else sum(pp[bb])%83 if variant=='PT_SUM' else 0
+     if required!=0:dead['forced_zero_primer']+=1;return False
   for row in ct:
    if any(a==b for a,b in zip(row,row[1:])):dead['no_doubles']+=1;return False
   for i,j,f in TREE:
@@ -56,7 +72,9 @@ def construct(name,key,ids,seconds=20,seed=1151030000,require_full=True,leaf_lim
    if leaf_limit is not None and leaves>leaf_limit:raise TimeoutError
    pt=[[values[r] for r in row] for row in classes];ct=encode(name,key,pt)
    if not validate_source(name,pt,'G_NAT',ids):dead['canonicality']+=1;return None
-   ms=measures(ct)
+   ms=contract_measures(ct)
+   if leaves==1:
+    write(G/f'candidates/{name}_{seed}.json',dict(name=name,key=key,plaintext=pt,ciphertext=ct,metrics=ms,grammar='G_NAT',book_ids=ids))
    if not all(checks(ms).values()):
     dead.update(k for k,v in checks(ms).items() if not v);return None
    prov=[]

@@ -64,16 +64,27 @@ def encode(name,key,pt):
 def inverse_check(name,key,pt,ct):
  assert encode(name,key,pt)==ct
  if not (name.startswith('CK_') or name[:2] in ('C_','E_','P_') or name in ('QROW','TRIROW')):assert M97['inverse'](name,key,ct)==pt
+class MetricCap(TimeoutError):pass
 _METRICS=None
+def basic_measures(ct):
+ c=collections.Counter(sum(ct,[]));N=sum(map(len,ct))
+ return dict(lengths=list(map(len,ct))==L,forks=sum(next((t for t,(x,y) in enumerate(zip(ct[i],ct[j])) if x!=y),min(len(ct[i]),len(ct[j])))==f for i,j,f in TREE),mask49=[a==b for a,b in zip(ct[0][:49],ct[1][:49])]==MASK,doubles=sum(a==b for row in ct for a,b in zip(row,row[1:])),labels=len(c),pearson=sum((c[g]-N/83)**2/(N/83) for g in range(83)),max_count=max(c.values()))
+def basic_checks(m):return dict(lengths=m['lengths'],forks=m['forks']==36,mask49=m['mask49'],all83=m['labels']==83,no_doubles=m['doubles']==0,flat=m['pearson']<=180 and m['max_count']<=35)
+def contract_measures(ct):
+ ms=basic_measures(ct)
+ if not all(basic_checks(ms).values()):return ms|dict(native_not_evaluated=True)
+ return measures(ct)
 def measures(ct):
  global _METRICS
  if _METRICS is None:
-  subprocess.run(['clang++','-O3','-std=c++17','-dynamiclib',str(P/'scripts/cy1135_metrics.cpp'),'-o',str(G/'metrics.dylib')],check=True)
+  subprocess.run(['clang++','-O3','-std=c++17','-dynamiclib',str(ROOT/'scripts/sd1151_metrics.cpp'),'-o',str(G/'metrics.dylib')],check=True)
   _METRICS=ctypes.CDLL(str(G/'metrics.dylib'));_METRICS.cy_metrics.argtypes=[ctypes.c_void_p]*3+[ctypes.c_int,ctypes.c_void_p]
  def arr(v):return (ctypes.c_int*len(v))(*v)
  c=collections.Counter(sum(ct,[]));N=sum(map(len,ct));out=(ctypes.c_int*(8+len(COPIES)))()
- assert _METRICS.cy_metrics(arr(sum(ct,[])),arr(list(map(len,ct))),arr(sum(map(list,COPIES),[])),len(COPIES),out)==0
+ rc=_METRICS.cy_metrics(arr(sum(ct,[])),arr(list(map(len,ct))),arr(sum(map(list,COPIES),[])),len(COPIES),out)
+ if rc<0:raise MetricCap('Exact metric query capped; no rejection credit')
  m=dict(lengths=list(map(len,ct))==L,forks=sum(next((t for t,(x,y) in enumerate(zip(ct[i],ct[j])) if x!=y),min(len(ct[i]),len(ct[j])))==f for i,j,f in TREE),mask49=[a==b for a,b in zip(ct[0][:49],ct[1][:49])]==MASK,doubles=sum(a==b for row in ct for a,b in zip(row,row[1:])),labels=len(c),pearson=sum((c[g]-N/83)**2/(N/83) for g in range(83)),max_count=max(c.values()),**dict(zip(['detected','non_identity','merged','closures','raw_closures','noncommuting','defined_comparisons','copies_found'],map(int,out[:8]))))
  return m
 def checks(m):
+ if m.get('native_not_evaluated'):return basic_checks(m)
  ns={};defs(P/'scripts/cy1135_measure.py',{'invariant_checks'},ns);return ns['invariant_checks'](m)
