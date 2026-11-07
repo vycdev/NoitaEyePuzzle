@@ -1,0 +1,206 @@
+{
+  "added_implementation": "Exact82multiplier algebra copied by AST from pinned affine_algebra_probe.py; all contradiction traces independently verified. Original CP is retained as fallback. This extra encoding addresses the requested settled AFFCOORD verdict without changing its condition.",
+  "false_proof": "An affine map fixing two distinct coordinates has a=1,b=0 and cannot swap0and1.",
+  "rows": [
+    {
+      "attempts": [
+        {
+          "child": {
+            "attempt": 0,
+            "attempts": 1,
+            "cap_seconds": 120,
+            "command": [
+              "/Users/vycdev/eyeloop/venv/bin/python",
+              "/Users/vycdev/code/NoitaEyePuzzle-lane2/scripts/af1162_limit.py",
+              "120",
+              "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/af1162/outputs/coord_control_hidden_coordinate_120_0_monitor.json",
+              "/Users/vycdev/code/NoitaEyePuzzle-lane2/scripts/af1162_coord.py",
+              "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/af1162/inputs/coord_control_hidden_coordinate.json",
+              "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/af1162/outputs/coord_control_hidden_coordinate_120.json"
+            ],
+            "log": {
+              "bytes": 312,
+              "path": "generated/af1162/outputs/coord_control_hidden_coordinate_120_0.log",
+              "sha256": "6e7b378558ef5e86a41e57229b4b4ec356bfc84826ce6eb1cf498acbd93c25a3"
+            },
+            "monitor_receipt": {
+              "cap_seconds": 120.0,
+              "memory_cap_bytes": 6442450944,
+              "monitor": "libproc",
+              "peak_rss_bytes": 115081216,
+              "reaped": true,
+              "reason": null,
+              "returncode": 0,
+              "samples": 8,
+              "self_report_peak_bytes": 117604352,
+              "short_reads": 1,
+              "wait4_ru_maxrss_bytes": 117768192,
+              "wall_seconds": 3.4461726250010543
+            },
+            "returncode": 0,
+            "tag": "coord_control_hidden_coordinate_120",
+            "wall_seconds": 3.585058874974493
+          },
+          "result": {
+            "actions": [
+              [
+                2,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                3,
+                9
+              ]
+            ],
+            "complete": true,
+            "coordinates": [
+              19,
+              9,
+              36,
+              8,
+              64,
+              50,
+              45,
+              72,
+              81,
+              75,
+              46,
+              51,
+              37,
+              17,
+              18,
+              38,
+              12,
+              73,
+              66,
+              60,
+              16,
+              5,
+              43,
+              63,
+              68,
+              82,
+              53,
+              80,
+              71,
+              79,
+              32,
+              2,
+              70,
+              6,
+              74,
+              34,
+              77,
+              47,
+              59,
+              49,
+              22,
+              31,
+              55,
+              78,
+              4,
+              48,
+              11,
+              13,
+              23,
+              20,
+              25,
+              27,
+              0,
+              76,
+              62,
+              42,
+              21,
+              33,
+              52,
+              57,
+              26,
+              69,
+              29,
+              40,
+              39,
+              1,
+              67,
+              14,
+              35,
+              61,
+              28,
+              30,
+              44,
+              3,
+              54,
+              7,
+              56,
+              24,
+              15,
+              41,
+              10,
+              58,
+              65
+            ],
+            "exact_replay": true,
+            "plaintext": null,
+            "status": "SAT"
+          }
+        }
+      ],
+      "expected": "SAT",
+      "kind": "hidden_coordinate",
+      "status": "SAT"
+    },
+    {
+      "attempts": [
+        {
+          "child": {
+            "attempt": 0,
+            "attempts": 1,
+            "cap_seconds": 120,
+            "command": [
+              "/Users/vycdev/eyeloop/venv/bin/python",
+              "/Users/vycdev/code/NoitaEyePuzzle-lane2/scripts/af1162_limit.py",
+              "120",
+              "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/af1162/outputs/coord_control_provably_false_120_0_monitor.json",
+              "/Users/vycdev/code/NoitaEyePuzzle-lane2/scripts/af1162_coord.py",
+              "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/af1162/inputs/coord_control_provably_false.json",
+              "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/af1162/outputs/coord_control_provably_false_120.json"
+            ],
+            "log": {
+              "bytes": 312,
+              "path": "generated/af1162/outputs/coord_control_provably_false_120_0.log",
+              "sha256": "1ecc88b61a2c2c47c95376080551d34e3f08d4800f3958e365029af478bd78ab"
+            },
+            "monitor_receipt": {
+              "cap_seconds": 120.0,
+              "memory_cap_bytes": 6442450944,
+              "monitor": "libproc",
+              "peak_rss_bytes": 111312896,
+              "reaped": true,
+              "reason": null,
+              "returncode": 0,
+              "samples": 5,
+              "self_report_peak_bytes": 111312896,
+              "short_reads": 0,
+              "wait4_ru_maxrss_bytes": 111476736,
+              "wall_seconds": 2.1333771669887938
+            },
+            "returncode": 0,
+            "tag": "coord_control_provably_false_120",
+            "wall_seconds": 2.259703083022032
+          },
+          "result": {
+            "complete": true,
+            "status": "UNSAT"
+          }
+        }
+      ],
+      "expected": "UNSAT",
+      "kind": "provably_false",
+      "status": "UNSAT"
+    }
+  ],
+  "status": "PASS"
+}

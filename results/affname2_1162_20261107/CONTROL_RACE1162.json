@@ -1,0 +1,1107 @@
+{
+  "race": "Both started concurrently; first full suite PASS wins; each suite includes reduced exhaustive oracle, two proved faults and injectivity mutant.",
+  "rows": [
+    {
+      "attempts": [
+        {
+          "cap": 120,
+          "child": {
+            "attempt": 0,
+            "attempts": 1,
+            "cap_seconds": 120,
+            "command": [
+              "/Users/vycdev/eyeloop/venv/bin/python",
+              "/Users/vycdev/code/NoitaEyePuzzle-lane2/scripts/af1162_limit.py",
+              "120",
+              "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/af1162/outputs/control_BITSET_120_0_monitor.json",
+              "/Users/vycdev/code/NoitaEyePuzzle-lane2/scripts/af1162_controls.py",
+              "BITSET",
+              "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/af1162/outputs/control_BITSET_120.json"
+            ],
+            "log": {
+              "bytes": 309,
+              "path": "generated/af1162/outputs/control_BITSET_120_0.log",
+              "sha256": "530b1d30c76ff1e1161d5f6f0bc0d5a4c177c3f5de1b23d1e72878ae2e0ca02b"
+            },
+            "monitor_receipt": {
+              "cap_seconds": 120.0,
+              "memory_cap_bytes": 6442450944,
+              "monitor": "libproc",
+              "peak_rss_bytes": 36913152,
+              "reaped": true,
+              "reason": null,
+              "returncode": 0,
+              "samples": 99,
+              "self_report_peak_bytes": 36913152,
+              "short_reads": 0,
+              "wait4_ru_maxrss_bytes": 36945920,
+              "wall_seconds": 38.22164500004146
+            },
+            "returncode": 0,
+            "tag": "control_BITSET_120",
+            "wall_seconds": 38.380679209018126
+          },
+          "result": {
+            "encoding": "BITSET",
+            "faults": [
+              {
+                "kind": "bank_capacity",
+                "name": "AFFINE17",
+                "production": "UNSAT",
+                "status": "PROVED_AND_REPLAYED"
+              },
+              {
+                "kind": "same_label_conflicting_crib",
+                "name": "AFFINE17",
+                "production": "UNSAT",
+                "status": "PROVED_AND_REPLAYED"
+              },
+              {
+                "kind": "bank_capacity",
+                "name": "PROJECTIVE13",
+                "production": "UNSAT",
+                "status": "PROVED_AND_REPLAYED"
+              },
+              {
+                "kind": "same_label_conflicting_crib",
+                "name": "PROJECTIVE13",
+                "production": "UNSAT",
+                "status": "PROVED_AND_REPLAYED"
+              }
+            ],
+            "full_power": false,
+            "injectivity_mutants": 2,
+            "rows": [
+              {
+                "ciphertext": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "literal_keys": 1440,
+                "n": 5,
+                "name": "AFFINE17",
+                "status": "SAT"
+              },
+              {
+                "ciphertext": [
+                  0,
+                  0,
+                  0,
+                  1
+                ],
+                "literal_keys": 720,
+                "n": 5,
+                "name": "AFFINE17",
+                "status": "SAT"
+              },
+              {
+                "ciphertext": [
+                  0,
+                  0,
+                  1,
+                  0
+                ],
+                "literal_keys": 720,
+                "n": 5,
+                "name": "AFFINE17",
+                "status": "SAT"
+              },
+              {
+                "ciphertext": [
+                  0,
+                  0,
+                  1,
+                  1
+                ],
+                "literal_keys": 720,
+                "n": 5,
+                "name": "AFFINE17",
+                "status": "SAT"
+              },
+              {
+                "ciphertext": [
+                  0,
+                  0,
+                  1,
+                  2
+                ],
+                "literal_keys": 240,
+                "n": 5,
+                "name": "AFFINE17",
+                "status": "SAT"
+              },
+              {
+                "ciphertext": [
+                  0,
+                  1,
+                  0,
+                  0
+                ],
+                "literal_keys": 720,
+                "n": 5,
+                "name": "AFFINE17",
+                "status": "SAT"
+              },
+              {
+                "ciphertext": [
+                  0,
+                  1,
+                  0,
+                  1
+                ],
+                "literal_keys": 720,
+                "n": 5,
+                "name": "AFFINE17",
+                "status": "SAT"
+              },
+              {
+                "ciphertext": [
+                  0,
+                  1,
+                  0,
+                  2
+                ],
+                "literal_keys": 240,
+                "n": 5,
+                "name": "AFFINE17",
+                "status": "SAT"
+              },
+              {
+                "ciphertext": [
+                  0,
+                  1,
+                  1,
+                  0
+                ],
+                "literal_keys": 720,
+                "n": 5,
+                "name": "AFFINE17",
+                "status": "SAT"
+              },
+              {
+                "ciphertext": [
+                  0,
+                  1,
+                  1,
+                  1
+                ],
+                "literal_keys": 720,
+                "n": 5,
+                "name": "AFFINE17",
+                "status": "SAT"
+              },
+              {
+                "ciphertext": [
+                  0,
+                  1,
+                  1,
+                  2
+                ],
+                "literal_keys": 240,
+                "n": 5,
+                "name": "AFFINE17",
+                "status": "SAT"
+              },
+              {
+                "ciphertext": [
+                  0,
+                  1,
+                  2,
+                  0
+                ],
+                "literal_keys": 240,
+                "n": 5,
+                "name": "AFFINE17",
+                "status": "SAT"
+              },
+              {
+                "ciphertext": [
+                  0,
+                  1,
+                  2,
+                  1
+                ],
+                "literal_keys": 240,
+                "n": 5,
+                "name": "AFFINE17",
+                "status": "SAT"
+              },
+              {
+                "ciphertext": [
+                  0,
+                  1,
+                  2,
+                  2
+                ],
+                "literal_keys": 240,
+                "n": 5,
+                "name": "AFFINE17",
+                "status": "SAT"
+              },
+              {
+                "ciphertext": [
+                  0,
+                  1,
+                  2,
+                  3
+                ],
+                "literal_keys": 0,
+                "n": 5,
+                "name": "AFFINE17",
+                "status": "UNSAT"
+              },
+              {
+                "ciphertext": [
+                  0,
+                  0,
+                  0
+                ],
+                "literal_keys": 90720,
+                "n": 7,
+                "name": "AFFINE17",
+                "status": "SAT"
+              },
+              {
+                "ciphertext": [
+                  0,
+                  0,
+                  1
+                ],
+                "literal_keys": 30240,
+                "n": 7,
+                "name": "AFFINE17",
+                "status": "SAT"
+              },
+              {
+                "ciphertext": [
+                  0,
+                  1,
+                  0
+                ],
+                "literal_keys": 30240,
+                "n": 7,
+                "name": "AFFINE17",
+                "status": "SAT"
+              },
+              {
+                "ciphertext": [
+                  0,
+                  1,
+                  1
+                ],
+                "literal_keys": 30240,
+                "n": 7,
+                "name": "AFFINE17",
+                "status": "SAT"
+              },
+              {
+                "ciphertext": [
+                  0,
+                  1,
+                  2
+                ],
+                "literal_keys": 6048,
+                "n": 7,
+                "name": "AFFINE17",
+                "status": "SAT"
+              },
+              {
+                "ciphertext": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "literal_keys": 4320,
+                "n": 5,
+                "name": "PROJECTIVE13",
+                "status": "SAT"
+              },
+              {
+                "ciphertext": [
+                  0,
+                  0,
+                  0,
+                  1
+                ],
+                "literal_keys": 2160,
+                "n": 5,
+                "name": "PROJECTIVE13",
+                "status": "SAT"
+              },
+              {
+                "ciphertext": [
+                  0,
+                  0,
+                  1,
+                  0
+                ],
+                "literal_keys": 2160,
+                "n": 5,
+                "name": "PROJECTIVE13",
+                "status": "SAT"
+              },
+              {
+                "ciphertext": [
+                  0,
+                  0,
+                  1,
+                  1
+                ],
+                "literal_keys": 2160,
+                "n": 5,
+                "name": "PROJECTIVE13",
+                "status": "SAT"
+              },
+              {
+                "ciphertext": [
+                  0,
+                  0,
+                  1,
+                  2
+                ],
+                "literal_keys": 720,
+                "n": 5,
+                "name": "PROJECTIVE13",
+                "status": "SAT"
+              },
+              {
+                "ciphertext": [
+                  0,
+                  1,
+                  0,
+                  0
+                ],
+                "literal_keys": 2160,
+                "n": 5,
+                "name": "PROJECTIVE13",
+                "status": "SAT"
+              },
+              {
+                "ciphertext": [
+                  0,
+                  1,
+                  0,
+                  1
+                ],
+                "literal_keys": 2160,
+                "n": 5,
+                "name": "PROJECTIVE13",
+                "status": "SAT"
+              },
+              {
+                "ciphertext": [
+                  0,
+                  1,
+                  0,
+                  2
+                ],
+                "literal_keys": 720,
+                "n": 5,
+                "name": "PROJECTIVE13",
+                "status": "SAT"
+              },
+              {
+                "ciphertext": [
+                  0,
+                  1,
+                  1,
+                  0
+                ],
+                "literal_keys": 2160,
+                "n": 5,
+                "name": "PROJECTIVE13",
+                "status": "SAT"
+              },
+              {
+                "ciphertext": [
+                  0,
+                  1,
+                  1,
+                  1
+                ],
+                "literal_keys": 2160,
+                "n": 5,
+                "name": "PROJECTIVE13",
+                "status": "SAT"
+              },
+              {
+                "ciphertext": [
+                  0,
+                  1,
+                  1,
+                  2
+                ],
+                "literal_keys": 720,
+                "n": 5,
+                "name": "PROJECTIVE13",
+                "status": "SAT"
+              },
+              {
+                "ciphertext": [
+                  0,
+                  1,
+                  2,
+                  0
+                ],
+                "literal_keys": 720,
+                "n": 5,
+                "name": "PROJECTIVE13",
+                "status": "SAT"
+              },
+              {
+                "ciphertext": [
+                  0,
+                  1,
+                  2,
+                  1
+                ],
+                "literal_keys": 720,
+                "n": 5,
+                "name": "PROJECTIVE13",
+                "status": "SAT"
+              },
+              {
+                "ciphertext": [
+                  0,
+                  1,
+                  2,
+                  2
+                ],
+                "literal_keys": 720,
+                "n": 5,
+                "name": "PROJECTIVE13",
+                "status": "SAT"
+              },
+              {
+                "ciphertext": [
+                  0,
+                  1,
+                  2,
+                  3
+                ],
+                "literal_keys": 0,
+                "n": 5,
+                "name": "PROJECTIVE13",
+                "status": "UNSAT"
+              },
+              {
+                "ciphertext": [
+                  0,
+                  0,
+                  0
+                ],
+                "literal_keys": 453600,
+                "n": 7,
+                "name": "PROJECTIVE13",
+                "status": "SAT"
+              },
+              {
+                "ciphertext": [
+                  0,
+                  0,
+                  1
+                ],
+                "literal_keys": 151200,
+                "n": 7,
+                "name": "PROJECTIVE13",
+                "status": "SAT"
+              },
+              {
+                "ciphertext": [
+                  0,
+                  1,
+                  0
+                ],
+                "literal_keys": 151200,
+                "n": 7,
+                "name": "PROJECTIVE13",
+                "status": "SAT"
+              },
+              {
+                "ciphertext": [
+                  0,
+                  1,
+                  1
+                ],
+                "literal_keys": 151200,
+                "n": 7,
+                "name": "PROJECTIVE13",
+                "status": "SAT"
+              },
+              {
+                "ciphertext": [
+                  0,
+                  1,
+                  2
+                ],
+                "literal_keys": 30240,
+                "n": 7,
+                "name": "PROJECTIVE13",
+                "status": "SAT"
+              }
+            ],
+            "scope": "Every equality pattern through four cells at prime5 and three at prime7; literal enumeration of every N and legal phase map. Numeric label symmetry covers all strings of those lengths.",
+            "status": "PASS"
+          }
+        }
+      ],
+      "encoding": "BITSET",
+      "status": "PASS"
+    },
+    {
+      "attempts": [
+        {
+          "cap": 120,
+          "child": {
+            "attempt": 0,
+            "attempts": 1,
+            "cap_seconds": 120,
+            "command": [
+              "/Users/vycdev/eyeloop/venv/bin/python",
+              "/Users/vycdev/code/NoitaEyePuzzle-lane2/scripts/af1162_limit.py",
+              "120",
+              "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/af1162/outputs/control_CP_120_0_monitor.json",
+              "/Users/vycdev/code/NoitaEyePuzzle-lane2/scripts/af1162_controls.py",
+              "CP",
+              "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/af1162/outputs/control_CP_120.json"
+            ],
+            "log": {
+              "bytes": 313,
+              "path": "generated/af1162/outputs/control_CP_120_0.log",
+              "sha256": "d5fc97cba80791c8f92449a6ed1a036cbf909f614472a1aa2eaef2d42cc392b2"
+            },
+            "monitor_receipt": {
+              "cap_seconds": 120.0,
+              "memory_cap_bytes": 6442450944,
+              "monitor": "libproc",
+              "peak_rss_bytes": 101285888,
+              "reaped": true,
+              "reason": null,
+              "returncode": 0,
+              "samples": 103,
+              "self_report_peak_bytes": 101236736,
+              "short_reads": 0,
+              "wait4_ru_maxrss_bytes": 101400576,
+              "wall_seconds": 40.24960858398117
+            },
+            "returncode": 0,
+            "tag": "control_CP_120",
+            "wall_seconds": 40.40602991700871
+          },
+          "result": {
+            "encoding": "CP",
+            "faults": [
+              {
+                "kind": "bank_capacity",
+                "name": "AFFINE17",
+                "production": "UNSAT",
+                "status": "PROVED_AND_REPLAYED"
+              },
+              {
+                "kind": "same_label_conflicting_crib",
+                "name": "AFFINE17",
+                "production": "UNSAT",
+                "status": "PROVED_AND_REPLAYED"
+              },
+              {
+                "kind": "bank_capacity",
+                "name": "PROJECTIVE13",
+                "production": "UNSAT",
+                "status": "PROVED_AND_REPLAYED"
+              },
+              {
+                "kind": "same_label_conflicting_crib",
+                "name": "PROJECTIVE13",
+                "production": "UNSAT",
+                "status": "PROVED_AND_REPLAYED"
+              }
+            ],
+            "full_power": false,
+            "injectivity_mutants": 2,
+            "rows": [
+              {
+                "ciphertext": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "literal_keys": 1440,
+                "n": 5,
+                "name": "AFFINE17",
+                "status": "SAT"
+              },
+              {
+                "ciphertext": [
+                  0,
+                  0,
+                  0,
+                  1
+                ],
+                "literal_keys": 720,
+                "n": 5,
+                "name": "AFFINE17",
+                "status": "SAT"
+              },
+              {
+                "ciphertext": [
+                  0,
+                  0,
+                  1,
+                  0
+                ],
+                "literal_keys": 720,
+                "n": 5,
+                "name": "AFFINE17",
+                "status": "SAT"
+              },
+              {
+                "ciphertext": [
+                  0,
+                  0,
+                  1,
+                  1
+                ],
+                "literal_keys": 720,
+                "n": 5,
+                "name": "AFFINE17",
+                "status": "SAT"
+              },
+              {
+                "ciphertext": [
+                  0,
+                  0,
+                  1,
+                  2
+                ],
+                "literal_keys": 240,
+                "n": 5,
+                "name": "AFFINE17",
+                "status": "SAT"
+              },
+              {
+                "ciphertext": [
+                  0,
+                  1,
+                  0,
+                  0
+                ],
+                "literal_keys": 720,
+                "n": 5,
+                "name": "AFFINE17",
+                "status": "SAT"
+              },
+              {
+                "ciphertext": [
+                  0,
+                  1,
+                  0,
+                  1
+                ],
+                "literal_keys": 720,
+                "n": 5,
+                "name": "AFFINE17",
+                "status": "SAT"
+              },
+              {
+                "ciphertext": [
+                  0,
+                  1,
+                  0,
+                  2
+                ],
+                "literal_keys": 240,
+                "n": 5,
+                "name": "AFFINE17",
+                "status": "SAT"
+              },
+              {
+                "ciphertext": [
+                  0,
+                  1,
+                  1,
+                  0
+                ],
+                "literal_keys": 720,
+                "n": 5,
+                "name": "AFFINE17",
+                "status": "SAT"
+              },
+              {
+                "ciphertext": [
+                  0,
+                  1,
+                  1,
+                  1
+                ],
+                "literal_keys": 720,
+                "n": 5,
+                "name": "AFFINE17",
+                "status": "SAT"
+              },
+              {
+                "ciphertext": [
+                  0,
+                  1,
+                  1,
+                  2
+                ],
+                "literal_keys": 240,
+                "n": 5,
+                "name": "AFFINE17",
+                "status": "SAT"
+              },
+              {
+                "ciphertext": [
+                  0,
+                  1,
+                  2,
+                  0
+                ],
+                "literal_keys": 240,
+                "n": 5,
+                "name": "AFFINE17",
+                "status": "SAT"
+              },
+              {
+                "ciphertext": [
+                  0,
+                  1,
+                  2,
+                  1
+                ],
+                "literal_keys": 240,
+                "n": 5,
+                "name": "AFFINE17",
+                "status": "SAT"
+              },
+              {
+                "ciphertext": [
+                  0,
+                  1,
+                  2,
+                  2
+                ],
+                "literal_keys": 240,
+                "n": 5,
+                "name": "AFFINE17",
+                "status": "SAT"
+              },
+              {
+                "ciphertext": [
+                  0,
+                  1,
+                  2,
+                  3
+                ],
+                "literal_keys": 0,
+                "n": 5,
+                "name": "AFFINE17",
+                "status": "UNSAT"
+              },
+              {
+                "ciphertext": [
+                  0,
+                  0,
+                  0
+                ],
+                "literal_keys": 90720,
+                "n": 7,
+                "name": "AFFINE17",
+                "status": "SAT"
+              },
+              {
+                "ciphertext": [
+                  0,
+                  0,
+                  1
+                ],
+                "literal_keys": 30240,
+                "n": 7,
+                "name": "AFFINE17",
+                "status": "SAT"
+              },
+              {
+                "ciphertext": [
+                  0,
+                  1,
+                  0
+                ],
+                "literal_keys": 30240,
+                "n": 7,
+                "name": "AFFINE17",
+                "status": "SAT"
+              },
+              {
+                "ciphertext": [
+                  0,
+                  1,
+                  1
+                ],
+                "literal_keys": 30240,
+                "n": 7,
+                "name": "AFFINE17",
+                "status": "SAT"
+              },
+              {
+                "ciphertext": [
+                  0,
+                  1,
+                  2
+                ],
+                "literal_keys": 6048,
+                "n": 7,
+                "name": "AFFINE17",
+                "status": "SAT"
+              },
+              {
+                "ciphertext": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "literal_keys": 4320,
+                "n": 5,
+                "name": "PROJECTIVE13",
+                "status": "SAT"
+              },
+              {
+                "ciphertext": [
+                  0,
+                  0,
+                  0,
+                  1
+                ],
+                "literal_keys": 2160,
+                "n": 5,
+                "name": "PROJECTIVE13",
+                "status": "SAT"
+              },
+              {
+                "ciphertext": [
+                  0,
+                  0,
+                  1,
+                  0
+                ],
+                "literal_keys": 2160,
+                "n": 5,
+                "name": "PROJECTIVE13",
+                "status": "SAT"
+              },
+              {
+                "ciphertext": [
+                  0,
+                  0,
+                  1,
+                  1
+                ],
+                "literal_keys": 2160,
+                "n": 5,
+                "name": "PROJECTIVE13",
+                "status": "SAT"
+              },
+              {
+                "ciphertext": [
+                  0,
+                  0,
+                  1,
+                  2
+                ],
+                "literal_keys": 720,
+                "n": 5,
+                "name": "PROJECTIVE13",
+                "status": "SAT"
+              },
+              {
+                "ciphertext": [
+                  0,
+                  1,
+                  0,
+                  0
+                ],
+                "literal_keys": 2160,
+                "n": 5,
+                "name": "PROJECTIVE13",
+                "status": "SAT"
+              },
+              {
+                "ciphertext": [
+                  0,
+                  1,
+                  0,
+                  1
+                ],
+                "literal_keys": 2160,
+                "n": 5,
+                "name": "PROJECTIVE13",
+                "status": "SAT"
+              },
+              {
+                "ciphertext": [
+                  0,
+                  1,
+                  0,
+                  2
+                ],
+                "literal_keys": 720,
+                "n": 5,
+                "name": "PROJECTIVE13",
+                "status": "SAT"
+              },
+              {
+                "ciphertext": [
+                  0,
+                  1,
+                  1,
+                  0
+                ],
+                "literal_keys": 2160,
+                "n": 5,
+                "name": "PROJECTIVE13",
+                "status": "SAT"
+              },
+              {
+                "ciphertext": [
+                  0,
+                  1,
+                  1,
+                  1
+                ],
+                "literal_keys": 2160,
+                "n": 5,
+                "name": "PROJECTIVE13",
+                "status": "SAT"
+              },
+              {
+                "ciphertext": [
+                  0,
+                  1,
+                  1,
+                  2
+                ],
+                "literal_keys": 720,
+                "n": 5,
+                "name": "PROJECTIVE13",
+                "status": "SAT"
+              },
+              {
+                "ciphertext": [
+                  0,
+                  1,
+                  2,
+                  0
+                ],
+                "literal_keys": 720,
+                "n": 5,
+                "name": "PROJECTIVE13",
+                "status": "SAT"
+              },
+              {
+                "ciphertext": [
+                  0,
+                  1,
+                  2,
+                  1
+                ],
+                "literal_keys": 720,
+                "n": 5,
+                "name": "PROJECTIVE13",
+                "status": "SAT"
+              },
+              {
+                "ciphertext": [
+                  0,
+                  1,
+                  2,
+                  2
+                ],
+                "literal_keys": 720,
+                "n": 5,
+                "name": "PROJECTIVE13",
+                "status": "SAT"
+              },
+              {
+                "ciphertext": [
+                  0,
+                  1,
+                  2,
+                  3
+                ],
+                "literal_keys": 0,
+                "n": 5,
+                "name": "PROJECTIVE13",
+                "status": "UNSAT"
+              },
+              {
+                "ciphertext": [
+                  0,
+                  0,
+                  0
+                ],
+                "literal_keys": 453600,
+                "n": 7,
+                "name": "PROJECTIVE13",
+                "status": "SAT"
+              },
+              {
+                "ciphertext": [
+                  0,
+                  0,
+                  1
+                ],
+                "literal_keys": 151200,
+                "n": 7,
+                "name": "PROJECTIVE13",
+                "status": "SAT"
+              },
+              {
+                "ciphertext": [
+                  0,
+                  1,
+                  0
+                ],
+                "literal_keys": 151200,
+                "n": 7,
+                "name": "PROJECTIVE13",
+                "status": "SAT"
+              },
+              {
+                "ciphertext": [
+                  0,
+                  1,
+                  1
+                ],
+                "literal_keys": 151200,
+                "n": 7,
+                "name": "PROJECTIVE13",
+                "status": "SAT"
+              },
+              {
+                "ciphertext": [
+                  0,
+                  1,
+                  2
+                ],
+                "literal_keys": 30240,
+                "n": 7,
+                "name": "PROJECTIVE13",
+                "status": "SAT"
+              }
+            ],
+            "scope": "Every equality pattern through four cells at prime5 and three at prime7; literal enumeration of every N and legal phase map. Numeric label symmetry covers all strings of those lengths.",
+            "status": "PASS"
+          }
+        }
+      ],
+      "encoding": "CP",
+      "status": "PASS"
+    }
+  ],
+  "status": "PASS",
+  "winner": "BITSET"
+}
