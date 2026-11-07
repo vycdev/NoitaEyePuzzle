@@ -30,5 +30,6 @@ def main():
  rows.append(('1185g','Pinned K3 hosts can emit the observed header','A legal hidden map/naming exists at every horizon','Exact primary bisection and independent unmerged physical-deck replay','NOTHING for hosts with proved UNSAT; no broader family claim',';'.join(e['host']+':SATto'+str(e['last_SAT_depth'])+',UNSATat'+str(e['first_proven_UNSAT_depth']) for e in eye)))
  lines=['# Step1185 lane2 Tier1 handoff','',summary,'','| ID | Hypothesis | Expected observation | Test | Verdict | Numerical evidence |','|---|---|---|---|---|---|']
  lines+=['| '+' | '.join(r)+' |' for r in rows];lines+=['','Report: `notes/KBEAM_20261107.md`. Compact receipts: `results/kbeam_1185_20261107/`. No shared ledger or map edits by lane2.','']
- (ROOT/'notes/pending/step1185_IDEAS_ROWS.md').write_text('\n'.join(lines));clock('stage4_complete',awake_seconds_at_resource_receipt=resource['awake_seconds']);checkpoint('stage4 independent replay manifest resource audit and lane2 handoff')
+ (ROOT/'notes/pending/step1185_IDEAS_ROWS.md').write_text('\n'.join(lines));clock('stage4_complete',awake_seconds_at_resource_receipt=resource['awake_seconds'])
+ if '--no-commit' not in sys.argv:checkpoint('stage4 independent replay manifest resource audit and lane2 handoff')
 if __name__=='__main__':main()

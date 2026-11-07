@@ -1,0 +1,54 @@
+{
+  "before_reruns": true,
+  "caller": {
+    "bytes": 1937,
+    "path": "scripts/kb1185_budget60.py",
+    "sha256": "279311bd42d26784c8895454cde5bf02bb0f7adc6c5b81cb580c96e3cc5e7599"
+  },
+  "correction": "Rerun every capped exposed fallback case at61seconds nominal, yielding60seconds native search. No code, source, LM, width, discrepancy rule or evaluator changes. Original outputs remain preserved. No Eye LM call or fresh-gate credit.",
+  "jobs": [
+    {
+      "host": "TOPDECK",
+      "rung": "C12",
+      "seed": 1185100000
+    },
+    {
+      "host": "TOPDECK",
+      "rung": "R",
+      "seed": 1185100000
+    },
+    {
+      "host": "TOPDECK",
+      "rung": "C12",
+      "seed": 1185100001
+    },
+    {
+      "host": "TOPDECK",
+      "rung": "R",
+      "seed": 1185100001
+    },
+    {
+      "host": "BANK1",
+      "rung": "C12",
+      "seed": 1185100002
+    },
+    {
+      "host": "BANK1",
+      "rung": "R",
+      "seed": 1185100002
+    },
+    {
+      "host": "BANK1",
+      "rung": "C12",
+      "seed": 1185100003
+    },
+    {
+      "host": "BANK1",
+      "rung": "R",
+      "seed": 1185100003
+    }
+  ],
+  "nominal_original_call_seconds": 60,
+  "original_native_search_seconds": 59,
+  "reason": "Adapter reserves1second for IO. All48beam and all16beam-bisection cases finish before this cap; only8fallbackcalls were capped."
+}
