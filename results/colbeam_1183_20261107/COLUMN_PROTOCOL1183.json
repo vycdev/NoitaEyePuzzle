@@ -1,0 +1,38 @@
+{
+  "Eye_evaluation": "Only after FREEZE1183 pushed; compute once from cached packet SHA. Public skeleton exposure only before freeze.",
+  "classification": "If powered: COLUMN_LOW below both empirical .005 quantiles; COLUMN_HIGH above both .995 quantiles; otherwise COMPATIBLE. Ties compatible. Freeze bands before Eye packet access.",
+  "eligible_digest": "a9d91bd835e8454d6d817c985e617eda78bb5f7ebdb55df13f7dd3b4812f7ab2",
+  "forced_different_pair_cells": 7,
+  "interval": "95% percentile cluster bootstrap over clock cells with their full pair multiplicity; descriptive conditional sampling interval, not binomial independent-pair confidence. 20000 replicates. Effective uniform alphabet interval computed from rate CI with geometry forced-zero correction; report minimum integer q, also respecting maximum column class count. Does not assert independent letters.",
+  "pair_cells": 1471,
+  "pilot_failure": "COLUMN_UNPOWERED; retain descriptive bands, no LOW/HIGH exclusion label.",
+  "pilot_replicates_per_arm": 100,
+  "pilot_rule": "Empirical exact-K histogram overlap EN vs uniform83 <.05, and encrypted EN K identical to letter K. Separate seeds for pilot and main.",
+  "replicates_per_arm": 200,
+  "scope": "Statistical incompatibility with declared EN/FI A27 source priors for common text-blind injective per-cell maps. Not a logical exclusion of all language or plaintext-dependent clocks.",
+  "seeds": {
+    "bootstrap": 1183605000,
+    "mainEN": [
+      1183602000,
+      1183602199
+    ],
+    "mainFI": [
+      1183603000,
+      1183603199
+    ],
+    "mainRandom": [
+      1183604000,
+      1183604199
+    ],
+    "pilotEN": [
+      1183600000,
+      1183600099
+    ],
+    "pilotRandom": [
+      1183601000,
+      1183601099
+    ]
+  },
+  "source_law": "cb1183_sources.source_packet: independent word-boundary corpus suffix at each fork, literal imposed shared prefix and E1/W1 mask; no K conditioning. Segmented sources, no continuous-natural-message claim.",
+  "statistic": "K counts equal glyphs over body pairs i<j and cells t=0..48 with t>first_fork(i,j), excluding pairs joined by transitive public equality blocks at that cell. Fork cells themselves are excluded; forced-different E1/W1 mask positions remain in denominator."
+}

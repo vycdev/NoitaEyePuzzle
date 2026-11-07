@@ -58,5 +58,10 @@ def source_packet(lang,seed):
   rows[1]=rows[1][:start]+s+rows[1][end:];prov[1].append(dict(start=start,end=end,**p))
  assert all(next((t for t,(a,b)in enumerate(zip(rows[i],rows[j]))if a!=b),min(len(rows[i]),len(rows[j])))==f for i,j,f in TREE)
  assert [a==b for a,b in zip(rows[0][:49],rows[1][:49])]==MASK
+ # Public aligned copied spans start after49 and do not affect COLUMNCARD.
+ for group,starts in [([0,1,2],[54,57,60]),([3,4,5,6,7,8],[50,52,54,56,58,60])]:
+  core=rows[group[0]][starts[0]:starts[0]+34]
+  for b,st in zip(group[1:],starts[1:]):
+   rows[b]=rows[b][:st]+core+rows[b][st+34:];prov[b].append(dict(start=st,length=34,inherited_body=group[0],inherited_start=starts[0]))
  return [[ABC.index(x)for x in s]for s in rows],prov
 if __name__=='__main__':fetch()
