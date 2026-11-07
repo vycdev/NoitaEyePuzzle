@@ -46,5 +46,6 @@ def main():
     if sys.argv[1]=='single':campaign.call(sys.argv[2],sys.argv[3],sys.argv[4],int(sys.argv[5]),sys.argv[6])
     elif sys.argv[1]=='train_correction':
         r=read(R/'TC4_COMPARISON1165.json');got=read(G/'outputs/TC4_TRAIN_naming.json');got,rec=normalize('TC4_TRAIN_naming',got,r['receipt']);write(R/'TC4_COMPARISON1165_RAW_STATUS.json',r);r.update(status=got['status'],receipt=rec,classification_correction=pin(R/'RESOURCE_CORRECTION_TC4_TRAIN_naming.json'));write(R/'TC4_COMPARISON1165.json',r)
+    elif sys.argv[1]=='gate':campaign.gate()
     else:campaign.ladder()
 if __name__=='__main__':main()

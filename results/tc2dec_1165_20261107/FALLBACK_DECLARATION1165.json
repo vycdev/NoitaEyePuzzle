@@ -1,0 +1,53 @@
+{
+  "batches": [
+    1,
+    256,
+    16,
+    32
+  ],
+  "before_Eye_import": true,
+  "cap_seconds": 600,
+  "condition": "Every naming-unknown rung walls; first walled rung inOPEN_L24,OPEN_L12,R.",
+  "extra_component_probe": {
+    "batch": 256,
+    "cap": 600,
+    "condition": "After first-walled-rung schedules, if enough time remains before200minutes awake; exposed diagnostic only.",
+    "plants": [
+      0,
+      1
+    ],
+    "rung": "A"
+  },
+  "forecast": "A READYdraft requires supported completion forecast<=6000seconds. Linear progress alone is not sufficient for combinatorial search. No long job is submitted by this lane.",
+  "implementation": [
+    {
+      "bytes": 5368,
+      "path": "scripts/tc2_1165_fallback.py",
+      "sha256": "008b579d177916e73215b1cf1760c653fca1ce3810a066c0f952edb13ce45646"
+    },
+    {
+      "bytes": 12289,
+      "path": "scripts/tc2_1165_cnf_horizon.py",
+      "sha256": "6f82e39e5a7a04aa9bda76efeddc04e58a7d5f46d795f65f49cc09a8c0f855fe"
+    },
+    {
+      "bytes": 2045,
+      "path": "scripts/tc2_1165_horizon_runner.py",
+      "sha256": "40fd27f5612000be0333f0adf9f990624ca93e99bbf5555bf66c98c360e8e961"
+    },
+    {
+      "bytes": 254,
+      "path": "scripts/tc2_1165_horizon_worker.py",
+      "sha256": "05859884702f980f7ee0efb7369ff151e829c9265c6346d2583f17caf3c253ce"
+    }
+  ],
+  "interpretation": "Same incrementalCNFformula, alternate prefix-check frequencies plus observer-only physical re-encryption of each SAT prefix. All reused synthetic packets are exposed diagnostics, no recovery/gate credit and no actual-input retuning.",
+  "plant_indices": [
+    0,
+    1
+  ],
+  "rung": "First such walled rung, selected from frozen ladder only.",
+  "schedule": "Use synthetic fallback before Eye if stage2deadline allows, or after frozen Eye stage while never touching original Eye input again. Stop each pair if a full600second allowance would exceed200minutes awake; reserve10minutes closeout. At most two numerical children.",
+  "scheduling_supplement": "Before Eye access, A/CNF hasSAT8andissearching16; batch256retainsallsite links but postpones firstSATcheckuntilthefullpacket, testingwhetherlateconstraintsresolveunderconstrainedprefixsearch. Previous declarationV1retained.",
+  "utc": "2026-11-07T04:59:07.412440+00:00"
+}
