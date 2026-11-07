@@ -1,0 +1,150 @@
+{
+  "before_Eye_import": true,
+  "code": [
+    {
+      "bytes": 3452,
+      "path": "scripts/m98_1158_stage2.py",
+      "sha256": "4dcd5ebf5a21df13a73d2ff4ce57e590e293be5c95b5ca30d82899ea8f61afb9"
+    },
+    {
+      "bytes": 1224,
+      "path": "scripts/m98_1158_limit.py",
+      "sha256": "9e0805997fa09384a3137c97d8db21396b7fbbcea6c259372d6733622b8f680f"
+    },
+    {
+      "bytes": 9294,
+      "path": "scripts/m98_1158_stage3.py",
+      "sha256": "3f99ab6f369508894dfaf44b46393d90015283de8a58bdb40364d91e82359b40"
+    },
+    {
+      "bytes": 4678,
+      "path": "scripts/m98_1158_common.py",
+      "sha256": "77cb4202e2b2ccdcfa0287f5856617300c4182b278d8c528e56d52aba1a0be8a"
+    },
+    {
+      "bytes": 1355,
+      "path": "scripts/m98_1158_reproduce.py",
+      "sha256": "d0150d72e832e643705b5f4e8ff250e999f31a1a6d641a389a1cb64ac758edce"
+    },
+    {
+      "bytes": 15929,
+      "path": "scripts/m98_1158_close.py",
+      "sha256": "175586d2e4ecf36301d068e23c482ea4b9ac6dd0d71bc54ea5676c96ded39b57"
+    },
+    {
+      "bytes": 7473,
+      "path": "scripts/m98_1158_nat.py",
+      "sha256": "1b69d92b00a7ab9b59c43b769be9c6b372db95f744b623d091ace8c14ecf6ef8"
+    },
+    {
+      "bytes": 1164,
+      "path": "scripts/m98_1158_readability.py",
+      "sha256": "3c58e09054f23ee3142980b4324f2ae7fda0cc4c4648d22e5a304b7d565a0342"
+    },
+    {
+      "bytes": 1321,
+      "path": "scripts/m98_1158_nulls.py",
+      "sha256": "53435110c158ce579b2a018e322616d81ae8769141042f3eb4f5430466fb7f80"
+    },
+    {
+      "bytes": 5887,
+      "path": "scripts/m98_1158_controls.py",
+      "sha256": "45ed39b1a8e710b24bdbbcb6ed6eb236378d12531bd2421993bb192a6314623c"
+    },
+    {
+      "bytes": 2481,
+      "path": "scripts/m98_1158_admission_finish.py",
+      "sha256": "9b67cce4fa2db9cecba898a7f712f55063627f8a794fa5242e31f434ffa62950"
+    },
+    {
+      "bytes": 8822,
+      "path": "scripts/m98_1158_stage4.py",
+      "sha256": "c7a87ff54d5aac018de6a00db9a367a3be0d8a8517dccc9e59705df58c7a1ad5"
+    },
+    {
+      "bytes": 3154,
+      "path": "scripts/m98_1158_metrics.cpp",
+      "sha256": "d7fdad3e46d0cf1e280538ea3e21670da3a3ad07d30d3c9b5c154cd0bd28f7a1"
+    },
+    {
+      "bytes": 9686,
+      "path": "scripts/m98_1158_stage0.py",
+      "sha256": "0bffe4249a79b5dd1881e0f652e3849d41036b51e5f65017633fd69017231962"
+    },
+    {
+      "bytes": 5089,
+      "path": "scripts/m98_1158_models.py",
+      "sha256": "5e839e2fab3927505042b76e426380527bc21fa0d9e4f152ae017d83a00b27d6"
+    },
+    {
+      "bytes": 14686,
+      "path": "scripts/m98_1158_stage1.py",
+      "sha256": "d00a7c754e0fd6c1f1d15a692d975e5b56a899f846ec034e474d4876c8001062"
+    },
+    {
+      "bytes": 11978,
+      "path": "scripts/m98_1158_sourcesat.py",
+      "sha256": "88f639bdd19a55baf03561477fc795f3934d9d5ab9c60f305bdb45edf850587a"
+    }
+  ],
+  "controls": {
+    "bytes": 9718,
+    "path": "results/marathon98_1158_20261107/CONTROLS1158.json",
+    "sha256": "9a362c1411c40d4ab9f11f748d6929a04deed27cf5dd70de2bf1bf3cb80baf94"
+  },
+  "crib_letters": 0,
+  "decode_cap_seconds": 300,
+  "first_plant_WALL": "Any first source/consumer/null-construction wall stops further plants for that design. No projection or fallback source.",
+  "gate_null_seeds": [
+    1158450000,
+    1158450001,
+    1158450002,
+    1158450003
+  ],
+  "gate_seeds": [
+    1158400000,
+    1158400001,
+    1158400002,
+    1158400003
+  ],
+  "memory_enforcement": "DarwinRLIMIT_AS/DATAunavailable in sandbox; own-child proc_pidinfoRSSwatchdog sampled0.25s, hard kill/reap at6GiB. Full virtual mapping is not limited.",
+  "models": [
+    "AFFINE17",
+    "PROJECTIVE13"
+  ],
+  "null_build_cap_seconds": 180,
+  "owner_rule": "At least3/4>=98%with every residual certified by exact reencryption under a legal key; every message reencrypts; matched nulls have no readable text. Unique plaintext requires exact recovery;3/4is marginal.",
+  "pilot_null_seeds": [
+    1158150000,
+    1158150001
+  ],
+  "pilot_rule": "2/2at least98%and legal exact reencryption; unique plaintext requires exact recovery. NullsUNSATorCAPPEDwithout complete witness. Full-power authorizes fresh owner gate.",
+  "pilot_seeds": [
+    1158100000,
+    1158100001
+  ],
+  "selection": "First canonical key tuple per phase, no language score.",
+  "solver_memory_cap_bytes": 6442450944,
+  "solver_threads": 1,
+  "source_caps_seconds": 420,
+  "source_grammar": "SOURCESAT1151G_NAT4verbatim windows, first16000normalized book characters, original copy/fork/mask geometry, no-double plus unchanged1054metric contract.",
+  "source_roles": {
+    "gate": [
+      76502,
+      76503,
+      76504,
+      76505
+    ],
+    "pilot": [
+      76498,
+      76499
+    ],
+    "train": [
+      76494,
+      76495
+    ]
+  },
+  "status": "FROZEN_BEFORE_PILOT_AND_GATE_PLANTS",
+  "uniform_key_prior": "Independent uniform pole from infinityplus56nonbank finite poles(projectiveonly), slope1..82, shift0..82at every phase. Affine pole fixed infinity. Held once at seed; no redraw on sourceWALL.",
+  "worker_max": 2
+}
