@@ -1,0 +1,49 @@
+{
+  "bad_packet": [
+    [
+      0,
+      0,
+      1
+    ]
+  ],
+  "bad_status": "UNSAT",
+  "disabled_stepping_mutant": {
+    "complete_wiring_images": [
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        2,
+        2,
+        2
+      ]
+    ],
+    "status": "REJECTS_VALID_PACKET",
+    "valid_ciphertext": [
+      [
+        0,
+        1,
+        2
+      ]
+    ]
+  },
+  "fault1": "Omitting physical exit shift differs from the independent contact-list circuit on this supplied key.",
+  "fault2": "Corrupting the final output to1 requires W[0]=0 and W[2]=0, violating wiring bijectivity under supplied B/O.",
+  "good_packet": [
+    [
+      0,
+      1,
+      2
+    ]
+  ],
+  "good_status": "SAT",
+  "qualification": "Tiny exact faults validate the implementation, not an Eye exclusion.",
+  "status": "PASS"
+}
