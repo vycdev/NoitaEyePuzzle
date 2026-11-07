@@ -3,8 +3,9 @@ import os, sys
 sys.dont_write_bytecode = True
 from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
-G = ROOT/'generated/m99_1163'
-R = ROOT/'results/marathon99_1163_20261107'
+G = Path(os.environ.get('M99_GENERATED_ROOT',str(ROOT/'generated/m99_1163'))).resolve()
+R = Path(os.environ.get('M99_RESULTS_ROOT',str(ROOT/'results/marathon99_1163_20261107'))).resolve()
+assert G.is_relative_to(ROOT/'generated') and R.is_relative_to(ROOT)
 for p in (G, R, G/'tmp', G/'cache', G/'books', G/'logs', G/'pinned'):
     p.mkdir(parents=True, exist_ok=True)
 (G/'.gitignore').write_text('*\n')

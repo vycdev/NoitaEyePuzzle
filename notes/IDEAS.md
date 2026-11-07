@@ -1,11 +1,11 @@
 <!-- BEGIN_DAILY_STEP1163 -->
 ## Daily summary — November 7, 2026, step 1163
 
-We brought the three completed surveys into the shared record and retained every unfinished search as unresolved.
-The earlier card search passed its small checks but did not finish the full message recovery trials.
-Two numerical designs recovered their practice messages and then rejected the real messages in the same range as random text.
-No readable Eye text appeared in those runs, and a separate naming search was stopped by its unavailable memory monitor.
-The new survey first tests whether each proposed cipher can reproduce the repeated and relabelled passages seen in the puzzle.
+We folded three completed surveys into the shared record and recorded the earlier card search without changing its unresolved results.
+Five new working perspectives produced fourteen proposals, and twelve could not print enough different symbols for this puzzle.
+The new copy test reproduced repeated passages in all eight practice packets but beat its comparison score in only three.
+We kept that failed test unchanged, so no decoder, recovery test or real Eye message run was released and no readable Eye text appeared.
+The next task is to freeze a comparison score that keeps differences visible and test it on fresh practice messages.
 <!-- END_DAILY_STEP1163 -->
 
 <!-- BEGIN_DAILY_STEP1159 -->
@@ -26192,3 +26192,25 @@ NEXT: Run the two reduced exact-consumer control suites with the mandated psRSSm
 |1|Explicit finite deck states and a structured three-block arm; exact small-puzzle key sets and fresh opening ladder.|A useful full-size recovery rung or exact legality verdict.|UNCLEAR: all six first-plant rungs WALL; no gate; one frozen Eye call CAPPED; no readable text.|Six exact complete-key controls, two faults and one mutant pass; L* not established. [Report](TCDEC3_20261107.md), [ladder](../results/tcdec3_1159_20261107/LADDER1159.json).|
 
 The TC decoder line rests under the present owner direction; its earlier proposed continuation is historical.
+
+<!-- MARATHON99_STEP1163_ROWS -->
+## MARATHON99 — positive copy admission, step 1163
+
+| Tier / idea | Hypothesis and expected observation | Test | Result | Numerical receipt |
+|---|---|---|---|---|
+|1 / 1163-COSET17 / NEW_AXIS|quadratic-character coset switching; expected copied source blocks to induce shifted noncommuting relabellings.|Ordered support and frozen positive-copy admission as reached.|UNCLEAR / UNRUN after binding positive-pilot stop; no design exclusion.|Candidate margin unmeasured; no admitted design, consumer power or recovery-gate credit. [Report](MARATHON99_20261107.md)|
+|1 / 1163-DICKSON19 / NEW_AXIS|Dickson recurrence permutation; expected copied source blocks to induce shifted noncommuting relabellings.|Ordered support and frozen positive-copy admission as reached.|UNCLEAR / UNRUN after binding positive-pilot stop; no design exclusion.|Candidate margin unmeasured; no admitted design, consumer power or recovery-gate credit. [Report](MARATHON99_20261107.md)|
+|1 / 1163-LYNDON27 / NEW_AXIS|Chen-Fox-Lyndon factor serialization; expected copied source blocks to induce shifted noncommuting relabellings.|Ordered support and frozen positive-copy admission as reached.|NOTHING / exact printed-support death; later screens NOT_REACHED.|At most 27 printed labels < 83; no physical decoder or Eye test. [Report](MARATHON99_20261107.md)|
+|1 / 1163-CATALAN32 / NEW_AXIS|Catalan Dyck-path source coding; expected copied source blocks to induce shifted noncommuting relabellings.|Ordered support and frozen positive-copy admission as reached.|NOTHING / exact printed-support death; later screens NOT_REACHED.|At most 32 printed labels < 83; no physical decoder or Eye test. [Report](MARATHON99_20261107.md)|
+|1 / 1163-MOTZKIN27 / NEW_AXIS|Motzkin-path serialization; expected copied source blocks to induce shifted noncommuting relabellings.|Ordered support and frozen positive-copy admission as reached.|NOTHING / exact printed-support death; later screens NOT_REACHED.|At most 27 printed labels < 83; no physical decoder or Eye test. [Report](MARATHON99_20261107.md)|
+|1 / 1163-STERN32 / NEW_AXIS|Stern-Brocot address serialization; expected copied source blocks to induce shifted noncommuting relabellings.|Ordered support and frozen positive-copy admission as reached.|NOTHING / exact printed-support death; later screens NOT_REACHED.|At most 32 printed labels < 83; no physical decoder or Eye test. [Report](MARATHON99_20261107.md)|
+|1 / 1163-WAVELET32 / NEW_AXIS|wavelet-matrix bitplane serialization; expected copied source blocks to induce shifted noncommuting relabellings.|Ordered support and frozen positive-copy admission as reached.|NOTHING / exact printed-support death; later screens NOT_REACHED.|At most 32 printed labels < 83; no physical decoder or Eye test. [Report](MARATHON99_20261107.md)|
+|1 / 1163-RICE32 / NEW_AXIS|Golomb-Rice quotient/remainder coding; expected copied source blocks to induce shifted noncommuting relabellings.|Ordered support and frozen positive-copy admission as reached.|NOTHING / exact printed-support death; later screens NOT_REACHED.|At most 32 printed labels < 83; no physical decoder or Eye test. [Report](MARATHON99_20261107.md)|
+|1 / 1163-SCHRODER27 / NEW_AXIS|Schroeder path coding; expected copied source blocks to induce shifted noncommuting relabellings.|Ordered support and frozen positive-copy admission as reached.|NOTHING / exact printed-support death; later screens NOT_REACHED.|At most 27 printed labels < 83; no physical decoder or Eye test. [Report](MARATHON99_20261107.md)|
+|1 / 1163-CANTOR81 / NEW_AXIS|Cantor diagonal pair serialization; expected copied source blocks to induce shifted noncommuting relabellings.|Ordered support and frozen positive-copy admission as reached.|NOTHING / exact printed-support death; later screens NOT_REACHED.|At most 81 printed labels < 83; no physical decoder or Eye test. [Report](MARATHON99_20261107.md)|
+|1 / 1163-COMBINADIC70 / EXTENSION|bounded subset-rank recoding; expected copied source blocks to induce shifted noncommuting relabellings.|Ordered support and frozen positive-copy admission as reached.|NOTHING / exact printed-support death; later screens NOT_REACHED.|At most 70 printed labels < 83; no physical decoder or Eye test. [Report](MARATHON99_20261107.md)|
+|1 / 1163-UTFBASE32 / EXTENSION|escaped base32 recoding; expected copied source blocks to induce shifted noncommuting relabellings.|Ordered support and frozen positive-copy admission as reached.|NOTHING / exact printed-support death; later screens NOT_REACHED.|At most 32 printed labels < 83; no physical decoder or Eye test. [Report](MARATHON99_20261107.md)|
+|1 / 1163-ZIGZAG53 / EXTENSION|signed-difference zigzag ranks; expected copied source blocks to induce shifted noncommuting relabellings.|Ordered support and frozen positive-copy admission as reached.|NOTHING / exact printed-support death; later screens NOT_REACHED.|At most 53 printed labels < 83; no physical decoder or Eye test. [Report](MARATHON99_20261107.md)|
+|1 / 1163-MTFRANK27 / EXTENSION|move-to-front rank stream; expected copied source blocks to induce shifted noncommuting relabellings.|Ordered support and frozen positive-copy admission as reached.|NOTHING / exact printed-support death; later screens NOT_REACHED.|At most 27 printed labels < 83; no physical decoder or Eye test. [Report](MARATHON99_20261107.md)|
+|1 / 1163-COPYSTRUCT-PILOT|A known copy-making synthetic design should separate from the same-source commuting-chart null.|Eight frozen held-key G_NAT pairs; independent and frozen detectors; seed/physical replay.|UNCLEAR / pilot FAILED; no regrade or admission.|Thresholds8/8; paired wins3/8<6/8; score margins[0,0,0,0,0.092437,0.571429,0,0.764706]; raw-count advantage8/8is posthoc only. [Receipt](../results/marathon99_1163_20261107/COPYSTRUCT_PILOT1163.json)|
+|1 / 1163-ROWCODE83-BRIEF|Reachable independently named graph exits might avoid prior sparse-state obstructions.|Count all distinguishable tables before a fit.|NOTHING / DROP pad-like count; transport remains unproved.|Exact count(81!/55!)^83; log10expected full-packet classes remains positive. This briefing row is outside the14proposals. [Count](../results/marathon99_1163_20261107/ROWCODE83_BRIEF1163.json)|
