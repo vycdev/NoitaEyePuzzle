@@ -13,9 +13,14 @@ def draw_key(seed,config):
 def phase_w(key,b,t):return (t if t<49 else t-ALIGN[b]+key['offsets'][b])%key['period']
 def rawperm(name,h,independent=False):
  P=DESIGNS[name];f=independent_permutation if independent else permutation;return f(name,h%P,h//P)
+_TABLE_CACHE={}
 def table_w(config,key,b,t,independent=False):
- j=phase_w(key,b,t);p=rawperm(config['base'],j+key['period']*key['rank'],independent);C=chart(b)
- return tuple((lambda z:z if t<49 else C[z])(p[(key['multiplier']*pow(a+1,5,83))%83]) for a in range(27))
+ j=phase_w(key,b,t);cachekey=(config['base'],key['period'],key['rank'],key['multiplier'],j,b if t>=49 else 0,t>=49,independent)
+ if cachekey in _TABLE_CACHE:return _TABLE_CACHE[cachekey]
+ p=rawperm(config['base'],j+key['period']*key['rank'],independent);C=chart(b)
+ out=tuple((lambda z:z if t<49 else C[z])(p[(key['multiplier']*pow(a+1,5,83))%83]) for a in range(27))
+ if len(_TABLE_CACHE)>=16384:_TABLE_CACHE.clear()
+ _TABLE_CACHE[cachekey]=out;return out
 def physical_w(config,key,sigma,pt):
  assert legal(config,key) and sorted(sigma)==list(range(83))
  # Separately implemented phase clock, rank evaluator and physical body chart.

@@ -20,5 +20,12 @@ def main():
  for i in range(8):
   seed=1176600200+i;r=call(dict(name=base,config=cfg,ct=random_packet(seed),first_death=True),600,f'w_random8_{i}',wide=True);rows.append(dict(seed=seed,result=r));write(R/'W_RANDOM81176.json',dict(rows=rows,config=cfg))
  vals=sorted(r['result']['first_death_cell'] for r in rows if r['result']['first_death_cell'] is not None);summary=dict(exact=len(vals),min=min(vals) if vals else None,median=(vals[3]+vals[4])/2 if len(vals)==8 else None,max=max(vals) if vals else None,target=cfg['target'],target_met=len(vals)==8 and (vals[3]+vals[4])/2>=cfg['target'],at_maximum_schedule_budget=cfg['mechanical_paid_bits']==28)
- write(R/'W_RANDOM81176.json',dict(rows=rows,config=cfg,summary=summary));clock('stage2_complete',summary=summary);checkpoint('stage2 exact widened controls probes and measured random horizons')
+ write(R/'W_RANDOM81176.json',dict(rows=rows,config=cfg,summary=summary))
+ old=G/'pw1176_wide_before_cache.py'
+ if old.exists():
+  cp=G/'outputs/w_controls_cached.json';m=child('scripts/pw1176_controls.py',['full',cp],300,'w_controls_cached');assert m['reason']=='EXIT';write(R/'W_CONTROLS_CACHED1176.json',read(cp));a=read(ROOT/history[-1]['packet']['answer']['path']);probes=[]
+  for rung in ('NH24','R'):
+   rr=call(dict(name=base,config=cfg,ct=a['ciphertext'],crib=crib_for(rung,a)),300,f'w_cached_probe_{rung}',True);rr['grade']=grade_row(rr,history[-1]['packet'],True);previous=next(x['result'] for x in history[-1]['probes'] if x['rung']==rung);oo=read(ROOT/previous['output']['path']);nn=read(ROOT/rr['output']['path']);assert all(oo[k]==nn[k] for k in ('status','key','sigma','plaintext'));probes.append(dict(rung=rung,result=rr,identical_selected_key_and_text=True))
+  write(R/'CACHE_CHANGE1176.json',dict(before=pin(old),after=pin(ROOT/'scripts/pw1176_wide.py'),change='Bounded deterministic phase table cache only; before DECODER_FREEZE1176. No model, key order, matching order, output or success-rule change.',controls=pin(R/'W_CONTROLS_CACHED1176.json'),probes=probes,random_calls='First development calls use uncached implementation; subsequent calls cache exact public tables. Frozen final decoder is cached; semantic controls rerun before final freeze.'))
+ clock('stage2_complete',summary=summary);checkpoint('stage2 exact widened controls probes and measured random horizons')
 if __name__=='__main__':main()
