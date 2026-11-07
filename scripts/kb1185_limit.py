@@ -25,7 +25,7 @@ def main():
     queue_wait=0.0
     cmd=a.command[1:] if a.command[0]=='--' else a.command
     selfreport=a.receipt+'.self.json';Path(selfreport).unlink(missing_ok=True)
-    command=[sys.executable,*cmd] if a.mode=='libproc' else [sys.executable,__file__,'--self-child',str(a.cap),str(a.memory),selfreport,*cmd]
+    command=cmd if a.mode=='libproc' else [sys.executable,__file__,'--self-child',str(a.cap),str(a.memory),selfreport,*cmd]
     lib=ctypes.CDLL('/usr/lib/libproc.dylib',use_errno=True) if a.mode=='libproc' else None
     if lib:lib.proc_pidinfo.argtypes=[ctypes.c_int,ctypes.c_int,ctypes.c_uint64,ctypes.c_void_p,ctypes.c_int];lib.proc_pidinfo.restype=ctypes.c_int
     buf=ctypes.create_string_buffer(96);tick=time.monotonic();child=subprocess.Popen(command);peak=0;faults=0;reason=None;status=None;usage=None;max_faults=0;last_errno=0;samples=0

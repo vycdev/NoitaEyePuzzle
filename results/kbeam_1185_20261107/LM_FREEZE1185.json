@@ -1,0 +1,56 @@
+{
+  "alphabet": "abcdefghijklmnopqrstuvwxyz ",
+  "before_plants": true,
+  "model_source": {
+    "bytes": 1438,
+    "path": "scripts/kb1185_lm.py",
+    "sha256": "feec356876092ead24905bde92fc2ba2274921074d42f54be08592d8618439d6"
+  },
+  "order": 5,
+  "rank": "Sum one conditional log probability per merged trie node, not multiplied by number of bodies. Descending score, ascending serial tie; no length penalty within one frontier.",
+  "smoothing": "Hierarchical Dirichlet backoff with concentration5; unigram uniform base. Every conditional probability positive; all partial-prefix scores finite. No BOS; first four cells use the appropriate shorter context.",
+  "table": {
+    "bytes": 59603148,
+    "path": "generated/kb1185/lm.bin",
+    "sha256": "a4b3ac6093b28c4d46233351eab4fda08c86d161fa7a8d93a5d1d7a8a6f77a13"
+  },
+  "training": [
+    {
+      "book": 76200,
+      "characters": 346052,
+      "normalized": {
+        "bytes": 346052,
+        "path": "generated/kb1185/books/PG76200.txt",
+        "sha256": "34f3449b55a37c4b030f8a27ec42b9bf608475bf79a46b1632ebbd83094d93e0"
+      },
+      "raw": {
+        "bytes": 391548,
+        "path": "generated/kb1185/books/PG76200.raw.txt",
+        "sha256": "aa27c5e4902d5ea0aeeb03d9b3d024937c22273266bd25188b59d358fb050cff"
+      },
+      "role": "LM",
+      "url": "https://www.gutenberg.org/cache/epub/76200/pg76200.txt"
+    },
+    {
+      "book": 76201,
+      "characters": 89830,
+      "normalized": {
+        "bytes": 89830,
+        "path": "generated/kb1185/books/PG76201.txt",
+        "sha256": "a855acb079b35fb035e83f981b9675f7d8c59d3480436eb385c32423beeb719d"
+      },
+      "raw": {
+        "bytes": 123996,
+        "path": "generated/kb1185/books/PG76201.raw.txt",
+        "sha256": "acf7adf984868ab9f326a9be12e57f609e3058e533c712013fed165f95613666"
+      },
+      "role": "LM",
+      "url": "https://www.gutenberg.org/cache/epub/76201/pg76201.txt"
+    }
+  ],
+  "widths": [
+    1000,
+    10000,
+    100000
+  ]
+}

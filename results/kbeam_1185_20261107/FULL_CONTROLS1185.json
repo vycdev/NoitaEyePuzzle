@@ -1,0 +1,91 @@
+{
+  "h_fixed_mutant": {
+    "cap": 60,
+    "correct": null,
+    "events": 918,
+    "events_reached": 54,
+    "exact_reencryption": true,
+    "horizon": null,
+    "input": {
+      "bytes": 14402,
+      "path": "generated/kb1185/inputs/h_fixed_mutant.txt",
+      "sha256": "6958abc4a52cdcfcbecd314b1b81a05b166011a966a714b24697ef140103913a"
+    },
+    "monitor_reason": "EXIT",
+    "nodes": 54,
+    "output": {
+      "bytes": 916,
+      "path": "generated/kb1185/outputs/h_fixed_mutant.json",
+      "sha256": "6da8a3531f47ff38233393f6cc21344df2fee5ed7b3c328d208b790c5a35bbe6"
+    },
+    "ranks": {
+      "24": "NOT_REACHED",
+      "49": "NOT_REACHED",
+      "98": "NOT_REACHED"
+    },
+    "seconds": 0.000484709,
+    "status": "BEAM_EXHAUSTED",
+    "truncated": false,
+    "width": 1000
+  },
+  "mutation": "Change action class of first used letter while supplying original naming; illegal full output must never certify.",
+  "source": "Exposed dev0; no owner-gate credit",
+  "supplied_key": {
+    "cap": 60,
+    "correct": 1027,
+    "events": 918,
+    "events_reached": 918,
+    "exact_reencryption": true,
+    "horizon": null,
+    "input": {
+      "bytes": 14402,
+      "path": "generated/kb1185/inputs/supplied_key.txt",
+      "sha256": "0419fd3c863ee29b07d798c8b1f4ae0da3d64728baef017f9b09e2217923eb79"
+    },
+    "monitor_reason": "EXIT",
+    "nodes": 918,
+    "output": {
+      "bytes": 9987,
+      "path": "generated/kb1185/outputs/supplied_key.json",
+      "sha256": "087b17f0c5ecad7c3f5a2deb92038a437061b02fad752a0377aab3ab60a89edc"
+    },
+    "ranks": {
+      "24": 1,
+      "49": 1,
+      "98": 1
+    },
+    "seconds": 0.000930583,
+    "status": "SAT",
+    "truncated": false,
+    "width": 1000
+  },
+  "uniform_mutant": {
+    "cap": 60,
+    "correct": null,
+    "events": 918,
+    "events_reached": 37,
+    "exact_reencryption": true,
+    "horizon": null,
+    "input": {
+      "bytes": 14439,
+      "path": "generated/kb1185/inputs/uniform_mutant.txt",
+      "sha256": "ae4c189d3febc2d0877b69b5ed10ffa15a6d02db33b1fd48cc63b8dd4c889986"
+    },
+    "monitor_reason": "EXIT",
+    "nodes": 35082,
+    "output": {
+      "bytes": 742,
+      "path": "generated/kb1185/outputs/uniform_mutant.json",
+      "sha256": "c6c83a8a196025b6ea9c29b70121ba2e9dc7f06c8c18757a7fa669a752706fdd"
+    },
+    "ranks": {
+      "24": "NOT_REACHED",
+      "49": "NOT_REACHED",
+      "98": "NOT_REACHED"
+    },
+    "seconds": 0.0553599,
+    "status": "BEAM_EXHAUSTED",
+    "truncated": true,
+    "width": 1000
+  }
+}
