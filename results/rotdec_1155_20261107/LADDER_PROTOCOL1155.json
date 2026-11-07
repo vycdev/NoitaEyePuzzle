@@ -1,0 +1,47 @@
+{
+  "R2_selection": "First exact legal CP witness, fixed seed1155, no language-guided fitting. This must itself demonstrate plaintext power before a gate. A27v3 report-only.",
+  "classes": [
+    "FORWARD_R1_NONE_ODOMETER",
+    "FORWARD_R1_NONE_CAM",
+    "FORWARD_R1_NONE_CIPHERTEXT",
+    "FORWARD_R2_NONE_ODOMETER"
+  ],
+  "first_plant_wall": "On first UNKNOWN/cap or incorrect recovery at a rung, do not run plant1 at that rung. A K2 wall stops R1/R2 for that class.",
+  "key_prior": "Independent uniform arbitrary permutations/injections and relative body dials; firstbody origin0. Each cam entry uniform over masks. No planted key hints.",
+  "null_law": {
+    "bytes": 4814,
+    "path": "scripts/fd3b_1153_nulls.py",
+    "sha256": "2dff3458d1a6946a5d5f6813266a7f7b25f0def1d3ccee156b9ad9a9443c75e9"
+  },
+  "null_seeds": [
+    1155150000,
+    1155150001
+  ],
+  "outer_seconds": 60,
+  "per_call_seconds": 45,
+  "plant_seeds": [
+    1155100000,
+    1155100001
+  ],
+  "rungs": [
+    "K0",
+    "K1",
+    "K2",
+    "R1_49",
+    "R1_24",
+    "R1_12",
+    "R2"
+  ],
+  "solver": {
+    "bytes": 11547,
+    "path": "scripts/rd1155_solver.py",
+    "sha256": "73905cebbb1786784bf715bc3bea72c09cdcf2f50fb6f6c8796e3114ed9a410a"
+  },
+  "source": {
+    "bytes": 3273,
+    "path": "scripts/rd1155_sources.py",
+    "sha256": "6376e3b5df5528fb628c413b823e0b0ecbfccafc0b19b4f42953da2569ae4323"
+  },
+  "status": "FROZEN_BEFORE_PLANTS",
+  "success": "Exact1027plaintext and complete legal reencryption for pilot; for owner gate >=98% plus certified residual equivalence in>=3/4 and unreadable nulls."
+}
