@@ -1,0 +1,124 @@
+{
+  "baseline_controls_repeated": {
+    "faults": [
+      {
+        "first_glyphs": [
+          37,
+          36
+        ],
+        "independently_proved": true,
+        "premise": "Same known first letter under common reset has one first glyph",
+        "status": "UNSAT"
+      },
+      {
+        "independently_proved": true,
+        "outside": 0,
+        "premise": "First glyph outside supplied reset reader bank",
+        "status": "UNSAT"
+      }
+    ],
+    "full_key": [
+      {
+        "case": 0,
+        "correct": 1027,
+        "seconds": 1.3669614170212299
+      },
+      {
+        "case": 1,
+        "correct": 1027,
+        "seconds": 1.1163483749842271
+      }
+    ],
+    "mechanism_off": {
+      "labels": 83,
+      "proof": "Zero shifts make a fixed27-glyph alphabet for every naming; this packet has more than27distinct glyphs.",
+      "status": "UNSAT"
+    },
+    "reduced": [
+      {
+        "A": 2,
+        "case": 0,
+        "complete_key_set_equal": true,
+        "key_count": 4,
+        "n": 5,
+        "seconds": 0.04948304098797962
+      },
+      {
+        "A": 2,
+        "case": 1,
+        "complete_key_set_equal": true,
+        "key_count": 2,
+        "n": 5,
+        "seconds": 0.06737258296925575
+      },
+      {
+        "A": 2,
+        "case": 2,
+        "complete_key_set_equal": true,
+        "key_count": 4,
+        "n": 5,
+        "seconds": 0.023111707996577024
+      },
+      {
+        "A": 2,
+        "case": 3,
+        "complete_key_set_equal": true,
+        "key_count": 2,
+        "n": 5,
+        "seconds": 0.020788917026948184
+      },
+      {
+        "A": 2,
+        "case": 4,
+        "complete_key_set_equal": true,
+        "key_count": 8,
+        "n": 5,
+        "seconds": 0.08931487496010959
+      },
+      {
+        "A": 2,
+        "case": 5,
+        "complete_key_set_equal": true,
+        "key_count": 2,
+        "n": 5,
+        "seconds": 0.07210379099706188
+      }
+    ],
+    "solver": {
+      "bytes": 7093,
+      "path": "scripts/cm1164_z83.py",
+      "sha256": "f4c2c1be48ea272a78f3021ef8036147132e16286c70a828a5c7414ef9e60d34"
+    },
+    "status": "PASS"
+  },
+  "original_consumer": {
+    "bytes": 7093,
+    "path": "scripts/cm1164_z83.py",
+    "sha256": "f4c2c1be48ea272a78f3021ef8036147132e16286c70a828a5c7414ef9e60d34"
+  },
+  "prefix_crib_controls": [
+    {
+      "A": 2,
+      "exact_prefix": true,
+      "full_crib_beyond_prefix": true,
+      "horizon": 4,
+      "n": 5,
+      "status": "SAT"
+    },
+    {
+      "A": 27,
+      "exact_prefix": true,
+      "full_crib_beyond_prefix": true,
+      "horizon": 128,
+      "n": 83,
+      "status": "SAT"
+    }
+  ],
+  "repair_wrapper": {
+    "bytes": 521,
+    "path": "scripts/cm1164_z83_v2.py",
+    "sha256": "9767192d902b386ce8359390202275b5c6cd6e2fc8ae72ff67f7313ce9262314"
+  },
+  "scope": "Only truncate verifier cribs to observed prefix length. Model, legal key set, branch/search seed, budget and selection unchanged.",
+  "status": "PASS"
+}
