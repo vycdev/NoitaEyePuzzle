@@ -6,4 +6,4 @@ The Eye first deaths are 174, 159 and 172; historical BEATTY17 remains 167. None
 
 [Report](notes/PHASEWIDE_20261107.md) · [Gates](results/phasewide_1176_20261107/BASE_GATES1176.json) · [Widened family](results/phasewide_1176_20261107/W_MODEL1176.json) · [Ledger](notes/IDEAS.md) · [Research map](research-map.html)
 
-NEXT: Test shared affine source-site shifts in PROUHET with exact alias accounting and Hall propagation, requiring250-cell iid survival before another gate.
+NEXT: Test shared affine source-site shifts in PROUHET with exact alias accounting and Hall propagation, requiring 250-cell iid survival before another gate.
