@@ -17,8 +17,11 @@ def main():
  for p in decoder['code']:
   if Path(p['path']).name in ('np1174_native.cpp','np1174_models.py','np1174_solver.py','np1174_common.py','np1174_independent.py'):assert pin(ROOT/p['path'])==p
  assert not (R/'EYE_IMPORT1174.json').exists();gates=read(R/'OWNER_GATE1174.json')['rows'];designs=['POLEFIX17','TRIADIC17'];passed=[g for g in gates if g['status'].startswith('PASS')];rpassed=[g for g in passed if g['rung']=='R']
- legality_cap=max(15,min(120,int(((END-dt.datetime.now(dt.timezone.utc)).total_seconds()-180)/42)))
- freeze=dict(designs=designs,horizons=[98,255,1027],legality_cap=legality_cap,cap_sizing='One identical cap for all42calls, computed before Eye import from remaining Stage4budget minus180s constructor/delivery reserve, divided by42; ceiling120s. The pushed value is immutable.',plant_decoder_freeze=pin(R/'DECODER_FREEZE1174.json'),route='SINGLE_GATED_R_DECODE' if rpassed else 'CRIB_DRAFT_AND_UNGATED_LEGALITY' if passed else 'UNGATED_LEGALITY_ONLY',gate=pin(R/'OWNER_GATE1174.json'),R_selection=rpassed[0]['design'] if rpassed else None,framing='933/959, c0 dropped, nine body resets',packet_sha256=PACKET_SHA,previously_exposed='All9lengths, openings, no adjacent doubles, mask and copied patterns already known; no held-out message claim',unexamined_prediction='Exact naming-free phase-image legality at98/255/1027 compared to identical matched/random calls; no statistical SAT anomaly claim from2controls',null_seeds=[1174300000,1174300001],random_iid=[1174600000,1174600001],random_conditioned=[1174600004,1174600005],parent_null='Unchanged1084 strict copy-preserving block shuffle, no truth/key conditioning',rule='SAT only with independently replayed legal key. CAPPED is UNKNOWN. Full UNSAT excludes only the stated design; Eye-specific contrast requires random/null verdicts. First witness only, no language optimization. Read every returned plaintext.',code=[pin(p) for p in sorted((ROOT/'scripts').glob('np1174_*')) if p.suffix in ('.py','.cpp')])
+ available=(END-dt.datetime.now(dt.timezone.utc)).total_seconds()-180
+ prefix98,prefix255=(30,90) if available>=14*135 else (15,20)
+ fullcap=max(15,min(300,int(available/14)-prefix98-prefix255))
+ legality_caps={98:prefix98,255:prefix255,1027:fullcap}
+ freeze=dict(designs=designs,horizons=[98,255,1027],legality_caps=legality_caps,cap_sizing='Before Eye import allocate30s at98and90s at255; all remaining Stage4budget minus180s reserve goes equally to14full-horizon calls, ceiling300s. Late fallback uses15s/20s prefix caps. All seven packets and both designs get identical caps at a horizon; pushed values immutable.',plant_decoder_freeze=pin(R/'DECODER_FREEZE1174.json'),route='SINGLE_GATED_R_DECODE' if rpassed else 'CRIB_DRAFT_AND_UNGATED_LEGALITY' if passed else 'UNGATED_LEGALITY_ONLY',gate=pin(R/'OWNER_GATE1174.json'),R_selection=rpassed[0]['design'] if rpassed else None,framing='933/959, c0 dropped, nine body resets',packet_sha256=PACKET_SHA,previously_exposed='All9lengths, openings, no adjacent doubles, mask and copied patterns already known; no held-out message claim',unexamined_prediction='Exact naming-free phase-image legality at98/255/1027 compared to identical matched/random calls; no statistical SAT anomaly claim from2controls',null_seeds=[1174300000,1174300001],random_iid=[1174600000,1174600001],random_conditioned=[1174600004,1174600005],parent_null='Unchanged1084 strict copy-preserving block shuffle, no truth/key conditioning',rule='SAT only with independently replayed legal key. CAPPED is UNKNOWN. Full UNSAT excludes only the stated design; Eye-specific contrast requires random/null verdicts. First witness only, no language optimization. Read every returned plaintext.',code=[pin(p) for p in sorted((ROOT/'scripts').glob('np1174_*')) if p.suffix in ('.py','.cpp')])
  write(R/'FREEZE1174.json',freeze)
  cribpassed=[g for g in passed if g['rung']!='R']
  if cribpassed:write(R/'CRIB_MENU_DRAFT_1174_READY.json',dict(submitted=False,menu=None,designs=[dict(design=g['design'],rung=g['rung']) for g in cribpassed],rule='No crib menu or guessed Eye opening is run in this step; a separately frozen menu and planted gate would be required',gate=pin(R/'OWNER_GATE1174.json')))
@@ -43,14 +46,15 @@ def main():
  write(R/'EYE_PARENT_NULLS1174.json',nullreceipts);rows=[];text=gatedtexts.copy()
  # Prefix-major schedule gives every design and comparison the same horizons.
  for h in freeze['horizons']:
+  cap=legality_caps[h]
   for name in designs:
    for kind,a,seed in packets:
-    if (END-dt.datetime.now(dt.timezone.utc)).total_seconds()<freeze['legality_cap']+5:
+    if (END-dt.datetime.now(dt.timezone.utc)).total_seconds()<cap+5:
      rows.append(dict(design=name,horizon=h,kind=kind,seed=seed,status='UNRUN_TIME_LIMIT'));continue
 
     if a is None:
      rows.append(dict(design=name,horizon=h,kind=kind,seed=seed,status='UNRUN_NULL_CONSTRUCTOR_CAP'));continue
-    p=prefix(a,h);o,r=call(dict(name=name,ct=p),f'legality_{name}_{kind}_{h}',freeze['legality_cap']);r.update(design=name,horizon=h,kind=kind,seed=seed)
+    p=prefix(a,h);o,r=call(dict(name=name,ct=p),f'legality_{name}_{kind}_{h}',cap);r.update(design=name,horizon=h,kind=kind,seed=seed)
     if o['status']=='SAT':
      assert replay(name,o['key'],o['sigma'],o['plaintext'])==p;r['independent_reencryption']=True;strings=[''.join(ABC[v] for v in row) for row in o['plaintext']];text.append(dict(design=name,kind=kind,horizon=h,text=strings));print('RETURNED_TEXT',json.dumps(text[-1]),flush=True)
     rows.append(r);write(R/'EYE_LEGALITY1174.json',dict(rows=rows));write(G/'outputs/all_returned_eye_text.json',text)
