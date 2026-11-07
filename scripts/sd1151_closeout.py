@@ -7,7 +7,7 @@ def main():
  rows=[]
  for s in src:
   n=s['id'];p=pilots.get(n);g=gates.get(n);e=eyes.get(n)
-  final=('EYE_'+e['parent']['status']) if e else 'ADMITTED_NOT_SELECTED' if n in ad['admitted'] else 'COUNT_REJECT' if counts[n]['status']=='REJECT' else 'SOURCE_CAP'
+  final=('EYE_'+e['parent']['status']) if e else 'ADMITTED_NOT_SELECTED' if n in ad['admitted'] else 'SOURCE_CAP; COUNT_DIAGNOSTIC_REJECT' if counts[n]['status']=='REJECT_COUNTGATE' else 'SOURCE_CAP'
   rows.append(dict(id=n,G_FREE=s['G_FREE']['verdict'],G_NAT=s['G_NAT']['verdict'],conditioning_price_bits_interval95=prices[n]['conditioning_price_bits_interval95'],count_status=counts[n]['status'],pilot=p['status'] if p else 'NOT_SELECTED',pilot_correct=p.get('correct_counts',[]) if p else [],gate=g['status'] if g else 'NOT_RELEASED',gate_correct=g.get('correct_counts',[]) if g else [],Eye=e['parent']['status'] if e else 'NOT_SELECTED',final=final))
  write(R/'FINAL_SUMMARY1151.json',dict(rows=rows,taxonomy=dict(primary=15,intrinsic_proven=0,source_conditioned=15,secondary=18),source_counts={g:dict(collections.Counter(s[g]['verdict'] for s in src)) for g in ('G_FREE','G_NAT')},admitted=ad['admitted'],selected=ad['selected'],Eye_imports=1,readable_outputs=read(R/'EYE_VERDICTS1151.json')['readable_scorer_leads'],owner_gate_passes=[x['id'] for x in gates.values() if x['status']=='GATE_PASS'],greedy='Ten scoped designs have fresh natural-window witnesses in the disclosed four-character-piece grammar. This overturns design-level source rejection, not a proved rejection of the original finite book/key/maximal-window domain. Keep greedy as a witness finder, replace any rejection inference with exact-grammar UNSAT or CAP.'))
  lines=['# SRCDEC — exact source-contract decision, step 1151','',
