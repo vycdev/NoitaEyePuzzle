@@ -1,0 +1,117 @@
+{
+  "child_budget_MiB": 6144,
+  "comparison_timing": [
+    {
+      "actual_seconds": 65.06368058297085,
+      "name": "conditioned_random0",
+      "nominal_solver_seconds": 60,
+      "parent_hard_stop_seconds": 65,
+      "reason": "OWN_CHILD_TIME_CAP",
+      "seconds_beyond_nominal": 5.0636805829708464,
+      "status": "CAPPED"
+    },
+    {
+      "actual_seconds": 65.07309604098555,
+      "name": "conditioned_random1",
+      "nominal_solver_seconds": 60,
+      "parent_hard_stop_seconds": 65,
+      "reason": "OWN_CHILD_TIME_CAP",
+      "seconds_beyond_nominal": 5.073096040985547,
+      "status": "CAPPED"
+    },
+    {
+      "actual_seconds": 65.06967787502799,
+      "name": "conditioned_random2",
+      "nominal_solver_seconds": 60,
+      "parent_hard_stop_seconds": 65,
+      "reason": "OWN_CHILD_TIME_CAP",
+      "seconds_beyond_nominal": 5.069677875027992,
+      "status": "CAPPED"
+    },
+    {
+      "actual_seconds": 65.07356849999633,
+      "name": "conditioned_random3",
+      "nominal_solver_seconds": 60,
+      "parent_hard_stop_seconds": 65,
+      "reason": "OWN_CHILD_TIME_CAP",
+      "seconds_beyond_nominal": 5.073568499996327,
+      "status": "CAPPED"
+    },
+    {
+      "actual_seconds": 65.06894579197979,
+      "name": "conditioned_random4",
+      "nominal_solver_seconds": 60,
+      "parent_hard_stop_seconds": 65,
+      "reason": "OWN_CHILD_TIME_CAP",
+      "seconds_beyond_nominal": 5.068945791979786,
+      "status": "CAPPED"
+    },
+    {
+      "actual_seconds": 65.07345116703073,
+      "name": "conditioned_random5",
+      "nominal_solver_seconds": 60,
+      "parent_hard_stop_seconds": 65,
+      "reason": "OWN_CHILD_TIME_CAP",
+      "seconds_beyond_nominal": 5.073451167030726,
+      "status": "CAPPED"
+    },
+    {
+      "actual_seconds": 65.0729222499649,
+      "name": "conditioned_random6",
+      "nominal_solver_seconds": 60,
+      "parent_hard_stop_seconds": 65,
+      "reason": "OWN_CHILD_TIME_CAP",
+      "seconds_beyond_nominal": 5.072922249964904,
+      "status": "CAPPED"
+    },
+    {
+      "actual_seconds": 65.07522262498969,
+      "name": "conditioned_random7",
+      "nominal_solver_seconds": 60,
+      "parent_hard_stop_seconds": 65,
+      "reason": "OWN_CHILD_TIME_CAP",
+      "seconds_beyond_nominal": 5.075222624989692,
+      "status": "CAPPED"
+    },
+    {
+      "actual_seconds": 65.07761400000891,
+      "name": "Eye_null0",
+      "nominal_solver_seconds": 60,
+      "parent_hard_stop_seconds": 65,
+      "reason": "OWN_CHILD_TIME_CAP",
+      "seconds_beyond_nominal": 5.077614000008907,
+      "status": "CAPPED"
+    },
+    {
+      "actual_seconds": 65.07005708303768,
+      "name": "Eye_null1",
+      "nominal_solver_seconds": 60,
+      "parent_hard_stop_seconds": 65,
+      "reason": "OWN_CHILD_TIME_CAP",
+      "seconds_beyond_nominal": 5.070057083037682,
+      "status": "CAPPED"
+    },
+    {
+      "actual_seconds": 65.0759752500453,
+      "name": "Eye_null2",
+      "nominal_solver_seconds": 60,
+      "parent_hard_stop_seconds": 65,
+      "reason": "OWN_CHILD_TIME_CAP",
+      "seconds_beyond_nominal": 5.075975250045303,
+      "status": "CAPPED"
+    },
+    {
+      "actual_seconds": 65.07387983298395,
+      "name": "Eye_null3",
+      "nominal_solver_seconds": 60,
+      "parent_hard_stop_seconds": 65,
+      "reason": "OWN_CHILD_TIME_CAP",
+      "seconds_beyond_nominal": 5.073879832983948,
+      "status": "CAPPED"
+    }
+  ],
+  "corrected_RSS_guard_MiB": 5632,
+  "corrected_managed_limit_MiB": 5000,
+  "initial_memory_overrun_MiB": 6857.296875,
+  "interpretation": "The frozen runner allowed5seconds solely for output/reaping after the60second internal budget. Noncooperative preprocessing used that grace as numerical time until the65second parent kill. This is a recorded nominal-budget overshoot, not a successful solve, gate credit, or UNSAT. No settings were changed after Eye access."
+}

@@ -1,11 +1,11 @@
 <!-- BEGIN_DAILY_STEP1159 -->
 ## Daily summary — November 7, 2026, step 1159
 
-We are testing a card puzzle search that compares three exact ways to track card positions.
-The new search will first be checked against complete small examples and a practice message.
-Fresh artificial messages will measure how many supplied opening letters are needed if that practice search succeeds.
-No readable Eye text has appeared in this run, and the real messages remain unopened until the final freeze.
-The next step is to check the search and measure its memory use before releasing any recovery test.
+We built a card puzzle search that records every card position at every clock and checked it against complete small examples.
+The new representation passed every small check, while the full message trials measured the remaining memory and search limits.
+Fresh artificial messages tested how much supplied opening text would make recovery practical, with unfinished searches kept unresolved.
+The single frozen real message search produced no readable Eye text, and the comparison searches retain their exact finished and unfinished counts.
+The next task is to build a search that adds small parts of the puzzle as it goes to keep memory use down.
 <!-- END_DAILY_STEP1159 -->
 
 <!-- BEGIN_DAILY_STEP1157 -->
@@ -26112,12 +26112,8 @@ NEXT: Replace array-theory swap links with finite-site bit-vector state constrai
 
 | Date / Tier1 / ID | Hypothesis, expected observation and test | Result and scope |
 |---|---|---|
-|2026-11-07 / Tier1 /1159-CONTROL|Finite-site card states remove array propagation overhead while preserving every legal key; compare all six frozen exhaustive key sets, two impossible faults and a disabled-rule mutant.|E1 PASS:6/6 complete key sets and3/3 fault/mutant verdicts; maximum control0.314s/52.141MiB. E2/E3 stop at first passing encoding. [Report](TCDEC3_20261107.md).|
-|2026-11-07 / Tier1 /1159-RESOURCE|Measure full-size known-key and unknown-action TRAIN calls before fresh plants.|Full-key physical replay passes1027cells; initial managed-memory limit exceeded6GiB RSS in a capped pilot. Corrected own-child RSS guard and final reruns pending; no Eye access.|
+|2026-11-07 / Tier1 /1159-CONTROL|Finite-site states remove array overhead while preserving all keys; compare6exhaustive key sets,2faults and1mutant.|E1 PASS,0.747s/50.766MiB peak;6BLOCK3 relabelled sets also agree. E2/E3 not run under first-pass stop. [Report](TCDEC3_20261107.md).|
+|2026-11-07 / Tier1 /1159-TRAIN|Full-size supplied-key and hidden-component practice calls measure memory and time before fresh plants.|UNCLEAR: known_key SAT 38.197s/3614.594MiB; naming_supplied CAPPED 161.352s/4421.781MiB; fully_hidden CAPPED 165.523s/4638.703MiB. All plaintext supplied; no recovery credit. Initial resource overrun corrected and disclosed.|
+|2026-11-07 / Tier1 /1159-LADDER|Fresh shared-opening cribs identify the shortest usable length for free-naming TC4.|UNCLEAR: R0a:WALL; R0:WALL; OPEN_L24:WALL; OPEN_L12:WALL; R1_L12:WALL; BLOCK3:WALL; L*=None; gate=NOT_RUN. CAP UNKNOWN, unselected counts absent.|
+|2026-11-07 / Tier1 /1159-EYE|One explicitly authorized ungated exact TC4 legality call after pushed freeze, plus8conditioned randoms/4strict nulls.|UNCLEAR: Eye CAPPED in398.614s; readable=False; randoms{'CAPPED': 8}; nulls{'CAPPED': 4}. No gate credit or family exclusion from caps.|
 <!-- END_STEP1159 -->
-
-
-<!-- STEP1159_STAGE2_CHECKPOINT -->
-| Date / Tier1 / ID | Hypothesis, expected observation and test | Result and scope |
-|---|---|---|
-|2026-11-07 / Tier1 /1159-LADDER-CHECKPOINT|Fresh fixed crib information makes exact TC4 recovery practical.|R0a WALL; R0 WALL; OPEN_L24 WALL; OPEN_L12 WALL; R1_L12 WALL; BLOCK3_R0 WALL; L*=None. No selected text means no correct-character score. No Eye access. [Report](TCDEC3_20261107.md).|
