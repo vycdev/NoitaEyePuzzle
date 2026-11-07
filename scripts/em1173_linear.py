@@ -25,22 +25,3 @@ def rref(rows,nv=110):
   if rank==len(m):break
  assert not any(not any(row[:-1]) and row[-1] for row in m)
  return m[:rank].tolist(),piv
-
-def initialize(spec,tag,seconds=12,samples=3):
- from ortools.sat.python import cp_model as cp
- rows=equations(spec);red,piv=rref(rows);free=[i for i in range(110) if i not in piv];forced={p:red[k][-1] for k,p in enumerate(piv) if sum(v!=0 for v in red[k][:-1])==1}
- model=cp.CpModel();v=[model.NewIntVar(1,56,f'r{i}') for i in range(27)]+[model.NewIntVar(0,82,f'y{i}') for i in range(83)];model.AddAllDifferent(v[27:])
- for row in rows:
-  q=model.NewIntVar(-200,200,'q');model.Add(sum(c*v[i] for i,c in enumerate(row[:-1]) if c)==row[-1]+83*q)
- rng=random.Random(spec.get('search_seed',1173000000));out=[];start=time.monotonic();statuses=[]
- for sample in range(samples):
-  left=seconds-(time.monotonic()-start)
-  if left<.1:break
-  weights={i:rng.randrange(-100,101) for i in free};model.Maximize(sum(w*v[i] for i,w in weights.items()))
-  solver=cp.CpSolver();solver.parameters.num_search_workers=1;solver.parameters.max_time_in_seconds=left/(samples-sample);solver.parameters.random_seed=1173000+sample
-  status=solver.Solve(model);statuses.append(solver.StatusName(status))
-  if status not in (cp.FEASIBLE,cp.OPTIMAL):continue
-  vec=[solver.Value(x) for x in v];assert all((sum(a*b for a,b in zip(row[:-1],vec))-row[-1])%83==0 for row in rows);out.append(vec)
- result=dict(equations=len(rows),rank=len(piv),dimension=len(free),forced={str(k):x for k,x in forced.items()},rref=red,pivots=piv,free=free,solutions=out,statuses=statuses,seconds=time.monotonic()-start,sampling='Exact modular equations and AllDifferent; randomized free-variable objective, single CP worker, samples neither uniform nor exhaustive.')
- write(G/f'outputs/{tag}.linear.json',result);return result
-if __name__=='__main__':initialize(read(sys.argv[1]),sys.argv[2],float(sys.argv[3]),int(sys.argv[4]))

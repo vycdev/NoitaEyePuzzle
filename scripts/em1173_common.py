@@ -31,9 +31,11 @@ def child(script,args,cap,tag,memory=6*1024**3):
  return row
 
 def mapchecks():
- subprocess.run([PY,'scripts/build_research_map.py'],check=True);subprocess.run(['node','tests/test_research_map.cjs'],check=True)
+ for mode in ('map','node'):
+  mon=child('scripts/em1173_checks.py',[mode],120,'checks_'+mode)
+  assert mon['reason']=='EXIT',mon
 def checkpoint(label):
- paths=[str(p.relative_to(ROOT)) for p in (ROOT/'scripts').glob('em1173_*')]+[str(R.relative_to(ROOT)),'notes/EMSA_20261107.md','notes/IDEAS.md','README.md','data/research-map.json','research-map.html']
+ paths=[str(p.relative_to(ROOT)) for p in (ROOT/'scripts').glob('em1173_*')]+[str(R.relative_to(ROOT)),'notes/EMSA_20261107.md','notes/IDEAS.md','README.md','data/research-map.json','research-map.html','.gitignore']
  paths += [p for p in subprocess.check_output(['git','ls-files','notes/pending/*_IDEAS_ROWS.md'],text=True).splitlines() if not (ROOT/p).exists()]
  paths=[p for p in paths if (ROOT/p).exists() or subprocess.check_output(['git','ls-files','--',p],text=True).strip()]
  subprocess.run(['git','add','-A','--',*paths],check=True);subprocess.run([PY,'scripts/check_artifact_budget.py'],check=True);subprocess.run(['git','diff','--cached','--check'],check=True)

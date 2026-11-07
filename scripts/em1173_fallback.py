@@ -1,0 +1,11 @@
+"""Exposed search-gap receipt; no unfounded long-job power forecast."""
+from em1173_common import *
+def main():
+ clock('stage3F_before');pilot=read(R/'PILOT1173.json');rows=[]
+ for row in pilot['rows']:
+  for p in row['proposals']:rows.append(dict(seed=row['seed'],rung=row['rung'],engine=p['engine'],true_log_likelihood=row['true_log_likelihood'],found_log_likelihood=p['log_likelihood'],found_likelihood_display='negative infinity (zero probability)' if p['zero_mass'] else p['log_likelihood'],proposal_correct=p['correct'],certified_correct=row['certified_correct'],certifier_status=row['status'],r_fraction=p['r_correct']/27,naming_fraction=p['naming_correct']/83,**{k:p[k] for k in ('moves','moves_per_second','zero_mass_evaluations','positive_mass_evaluations','max_prefix_diagnostic')}))
+ successes=sum(x['success'] for x in pilot['rows']);valid=sum(x['positive_mass_evaluations'] for x in rows);evaluations=sum(x['zero_mass_evaluations']+x['positive_mass_evaluations'] for x in rows)
+ write(R/'FALLBACK1173.json',dict(rows=rows,exposed_only=True,certified_successes=successes,pilot_calls=len(pilot['rows']),positive_mass_evaluations=valid,evaluations=evaluations,probability_zero_diagnostic='With injective naming and hard r, y0 fixes a0; each transition fixes the next letter. A failed letter/crib gives exact zero whole-packet likelihood, not a large finite penalty. Prefix diagnostic never selects keys. Equal-score invalid keys use the earliest-proposal tie rule.',forecast='No finite supported calls-to-recovery estimate from zero successes; adaptive moves and correlated repetitions prevent treating evaluations as independent Bernoulli trials.',forecast_calls=None,forecast_48h_two_workers_supported=False,REQUEST_DRAFT_1173_READY=False,request_reason='48h power forecast unsupported; no requestdraftprepared or submitted. Lane3 longjobslot left untouched.'))
+ write(R/'REQUEST_FORECAST1173.json',dict(status='NO_READY_REQUEST_UNSUPPORTED_POWER',calls_to_recovery=None,within_48h_two_workers=None,slot_owner='lane3',busy_until_owner_estimate='2026-11-09T08:00:00Z',submitted=False,reason='No finite forecast follows from exposed zero-success hard-key search; no unsupported extrapolation.'))
+ clock('stage3F_complete');checkpoint('stage3F exposed search gap and unsupported long-job forecast')
+if __name__=='__main__':main()

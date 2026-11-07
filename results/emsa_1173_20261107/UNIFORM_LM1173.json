@@ -1,0 +1,125 @@
+{
+  "criterion": "Same-start uniform search loses at least50correctletters. A tied zero-mass plateau fails to establish language-search power.",
+  "production": {
+    "certified_correct": null,
+    "proposals": [
+      {
+        "blocks": 289,
+        "correct": 24,
+        "crib_conditional_blocks": 289,
+        "engine": "S1",
+        "log_likelihood": null,
+        "max_prefix_diagnostic": 25,
+        "moves": 14572,
+        "moves_per_second": 726.1347076060077,
+        "naming_correct": 1,
+        "naming_total": 83,
+        "positive_mass_evaluations": 0,
+        "r_correct": 0,
+        "r_total": 27,
+        "zero_mass": true,
+        "zero_mass_evaluations": 14572
+      },
+      {
+        "blocks": 364,
+        "correct": 1,
+        "crib_conditional_blocks": 364,
+        "engine": "S2",
+        "log_likelihood": null,
+        "max_prefix_diagnostic": 1,
+        "moves": 19546,
+        "moves_per_second": 973.7890037469903,
+        "naming_correct": 4,
+        "naming_total": 83,
+        "positive_mass_evaluations": 0,
+        "r_correct": 0,
+        "r_total": 27,
+        "zero_mass": true,
+        "zero_mass_evaluations": 19546
+      }
+    ],
+    "rung": "C24",
+    "seal": {
+      "input": {
+        "bytes": 11903,
+        "path": "generated/em1173/inputs/power_C24_1170100000.json",
+        "sha256": "0d05c30921675ea8b6205054aa5e00c473623b750da7fc0285e8001fcc086678"
+      },
+      "output": {
+        "bytes": 43043,
+        "path": "generated/em1173/outputs/power_C24_1170100000.output.json",
+        "sha256": "edb6bef98dafb3b66316cd94fd564b0072d19ef02288cd32d31fd3badea3594b"
+      },
+      "sealed_before_grading": true,
+      "utc": "2026-11-07T12:40:53.846257+00:00"
+    },
+    "seconds": 196.46442854200723,
+    "seed": 1170100000,
+    "status": "CAPPED",
+    "success": false,
+    "true_log_likelihood": -2506.772233276303
+  },
+  "production_proposal_correct": 24,
+  "production_true_above_uniform": true,
+  "production_true_likelihood": -2518.47149631231,
+  "required_search_mutant": "Same starts and budgets on first exposed C24 pilot; comparison recorded there.",
+  "seal": {
+    "input": {
+      "bytes": 11925,
+      "path": "generated/em1173/inputs/uniform_C24.json",
+      "sha256": "9e78f2b05e4ae0bd08768cfeb0ff3b141cf74c81bcbf6a0766932410660b5070"
+    },
+    "output": {
+      "bytes": 42860,
+      "path": "generated/em1173/outputs/uniform_C24.output.json",
+      "sha256": "14e165d38db9ac4c994bd5b64c396313d57ef3da0bd63cfc376d3adc8adcb059"
+    },
+    "sealed_before_grading": true,
+    "utc": "2026-11-07T13:20:22.827637+00:00"
+  },
+  "status": "UNINFORMATIVE_ZERO_MASS",
+  "uniform": {
+    "certified_correct": null,
+    "proposals": [
+      {
+        "blocks": 340,
+        "correct": 24,
+        "crib_conditional_blocks": 340,
+        "engine": "S1",
+        "log_likelihood": null,
+        "max_prefix_diagnostic": 25,
+        "moves": 17549,
+        "moves_per_second": 876.4702942577215,
+        "naming_correct": 1,
+        "naming_total": 83,
+        "positive_mass_evaluations": 0,
+        "r_correct": 0,
+        "r_total": 27,
+        "zero_mass": true,
+        "zero_mass_evaluations": 17549
+      },
+      {
+        "blocks": 312,
+        "correct": 1,
+        "crib_conditional_blocks": 312,
+        "engine": "S2",
+        "log_likelihood": null,
+        "max_prefix_diagnostic": 1,
+        "moves": 16515,
+        "moves_per_second": 824.2648739220125,
+        "naming_correct": 4,
+        "naming_total": 83,
+        "positive_mass_evaluations": 0,
+        "r_correct": 0,
+        "r_total": 27,
+        "zero_mass": true,
+        "zero_mass_evaluations": 16515
+      }
+    ],
+    "status": "CAPPED",
+    "success": false,
+    "true_log_likelihood": -2506.772233276303
+  },
+  "uniform_log_likelihood_all_legal_full_texts": -3384.824461386446,
+  "uniform_proposal_correct": 24
+}

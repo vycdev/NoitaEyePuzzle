@@ -1,0 +1,14 @@
+# Step1173 regeneration
+
+Use Python3.12 with numpy, scipy and OR-Tools; Apple clang++ and the existing own-child libproc supervisor. One numerical worker and one library thread. All paths below are repository-local. No command opens Eye input unless the explicitly conditional Stage4 program verifies the owner gate and pushed freeze.
+
+Historical dependencies are pinned in PINS1173.json. Restore the unchanged1170 LM table from its pinned public training books using scripts/em1170_lm.py --table-only only if needed. The current clone already has the exact table, certifier executable, null detector, and four exposed synthetic packets. Compile the unchanged scripts/em1170_cert.cpp and scripts/rt1065_native.cpp under the same supervisor if missing. Do not regenerate or modify historical committed results.
+
+1. Run scripts/em1173_stage0.py to reserve disjoint public Gutenberg plant books, test the supervisor, pin dependencies and checkpoint. Its source sampler lists exact public URLs and hashes in SOURCES1173.json.
+2. Compile scripts/em1173_search.cpp through scripts/em1173_native.py compile as a supervised child. Run scripts/em1173_controls.py for the six independent complete key sets, deterministic versus original forward checks and true-key controls.
+3. Run scripts/em1173_pilot.py for the exposed four-plant C24/C12/R pilot and uniform-LM mutant. It records twelve200-second calls plus one200-second mutant. Every call runs S1/S2 serially for20seconds each and shares its remaining exact-certifier budget. Initial development runs are explicitly separate and preserved in INITIALIZER_DEVELOPMENT1173.json.
+4. Run scripts/em1173_ladder.py freeze, which commits and pushes before any fresh plants; then scripts/em1173_ladder.py run. No fresh draws occur without a powered naming-hidden rung and a passed language-mutant control. Selected rungs always run both plants and their matched nulls, sealing all four outputs before grading.
+5. Run scripts/em1173_gate.py, scripts/em1173_fallback.py and scripts/em1173_eye.py in that order. Gate generation and Eye access are conditional; do not bypass those checks. The fallback prepares no long-job request without a supported48-hour power forecast.
+6. Run independent scripts/em1173_replay.py as a supervised child, fold any newly completed lane handoffs, update the report/ledger/README/map, run map and artifact checks, and checkpoint/push. scripts/em1173_resources.py records every reaped child and the ignored bulk manifest.
+
+START/DEADLINE in em1173_common.py refer to this historical run. A reproduction needs a newly authorized task budget and new output paths; do not overwrite historical receipts or use new outcomes to regrade this experiment. Output/answer separation is procedural inside one executor, without a claim of independent evaluation or technical blindness.

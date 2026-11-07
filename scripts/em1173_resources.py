@@ -1,0 +1,6 @@
+from em1173_common import *
+def main():
+ rows=[json.loads(x) for x in (R/'CHILDREN1173.jsonl').read_text().splitlines()];assert all(x['reaped'] for x in rows);prod=[x for x in rows if not x['tag'].startswith('preflight')];elapsed=clock('resources_before_close')
+ write(R/'RESOURCES1173.json',dict(awake_seconds=elapsed,start=START.isoformat(),deadline=DEADLINE.isoformat(),children=len(rows),all_reaped=True,reasons=dict(collections.Counter(x['reason'] for x in rows)),peak_production_RSS_bytes=max(x['peak_rss_bytes'] for x in prod),worker_limit=1,library_threads=1,memory_limit_bytes=6*1024**3,supervisor='cm1164_limit.py libproc own directchild only, wait4reap, 0.25second polling, no otherprocess reads/intervention. Every slow compile/search/sourcefetch/replay timed under foreground supervisor.',development_stop='One deliberate owned initializer exit to stop the initial devpilot after its previous call was fully reaped; recorded CHILD_ERROR is implementation control, no scientific verdict.'))
+ files=[pin(p) for p in sorted(G.rglob('*')) if p.is_file()];write(R/'GENERATED_MANIFEST1173.json',dict(files=files,total_bytes=sum(x['bytes'] for x in files),ignored=True,regeneration='See README_REPRODUCE1173.md; no binary/bulk committed.'))
+if __name__=='__main__':main()
