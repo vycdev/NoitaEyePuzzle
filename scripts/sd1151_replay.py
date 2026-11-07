@@ -5,6 +5,10 @@ from sd1151_nulls import strict_null
 from sd1151_free import free_local
 
 def same(a,b):return json.dumps(a,sort_keys=True)==json.dumps(b,sort_keys=True)
+@lru_cache(None)
+def source_book(name,bid):
+ text=(G/f'books/PG{bid}.txt').read_text()[:BOOK_CHARS]
+ return M97['tokenize'](name,text) if name.startswith('N_') else [ABC.index(c) for c in text]
 def physical(z):
  assert encode(z['name'],z['key'],z['plaintext'])==z['ciphertext']
  assert reference(z['name'],z['key'],z['plaintext'])==z['ciphertext']
@@ -21,8 +25,7 @@ def source(z):
  if z['grammar']=='G_NAT':
   rebuilt=[[None]*n for n in L]
   for w in z['windows']:
-   text=(G/f"books/PG{w['book']}.txt").read_text()[:BOOK_CHARS]
-   word=M97['tokenize'](name,text) if name.startswith('N_') else [ABC.index(c) for c in text]
+   word=source_book(name,w['book'])
    word=word[w['offset']:w['offset']+w['length']]
    rebuilt[w['body']][w['start']:w['start']+w['length']]=word
   assert rebuilt==pt
@@ -33,7 +36,7 @@ def main():
  for p in sorted((G/'witnesses').rglob('*.json')):
   z=read(p)
   if not all(k in z for k in ('name','key','plaintext','ciphertext')):continue
-  physical(z)
+  verify(z)
   if z.get('grammar') in ('G_FREE','G_NAT'):
    source(z);windows_count+=len(z.get('windows',[]))
   rows.append(dict(artifact=pin(p),kind='SOURCE_WITNESS',physical=True))
