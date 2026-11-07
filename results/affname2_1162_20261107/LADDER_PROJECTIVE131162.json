@@ -1,0 +1,1732 @@
+{
+  "AFFCOORD": [
+    {
+      "child": {
+        "attempt": 0,
+        "attempts": 1,
+        "cap_seconds": 600,
+        "command": [
+          "/Users/vycdev/eyeloop/venv/bin/python",
+          "/Users/vycdev/code/NoitaEyePuzzle-lane2/scripts/af1162_limit.py",
+          "600",
+          "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/af1162/outputs/PROJECTIVE13_AFFCOORD_plant0_0_monitor.json",
+          "/Users/vycdev/code/NoitaEyePuzzle-lane2/scripts/af1162_coord_exact.py",
+          "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/af1162/inputs/PROJECTIVE13_AFFCOORD_plant0.json",
+          "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/af1162/outputs/PROJECTIVE13_AFFCOORD_plant0.json"
+        ],
+        "log": {
+          "bytes": 315,
+          "path": "generated/af1162/outputs/PROJECTIVE13_AFFCOORD_plant0_0.log",
+          "sha256": "1fab4dbf49193dd1185b6e748f1a8e8989f35288fb7041d40b328b21e33b7eef"
+        },
+        "monitor_receipt": {
+          "cap_seconds": 600.0,
+          "memory_cap_bytes": 6442450944,
+          "monitor": "libproc",
+          "peak_rss_bytes": 203915264,
+          "reaped": true,
+          "reason": null,
+          "returncode": -14,
+          "samples": 852,
+          "self_report_peak_bytes": 203915264,
+          "short_reads": 1,
+          "wait4_ru_maxrss_bytes": 203915264,
+          "wall_seconds": 324.5983754580375
+        },
+        "returncode": 242,
+        "tag": "PROJECTIVE13_AFFCOORD_plant0",
+        "wall_seconds": 324.75586795900017
+      },
+      "exact_independent_reencryption": false,
+      "input": {
+        "bytes": 10299,
+        "path": "generated/af1162/inputs/PROJECTIVE13_AFFCOORD_plant0.json",
+        "sha256": "0825aa887e0d51d7518e252edc462dac9e9dfc7eaef334f3f938bc9025bb3181"
+      },
+      "output": {
+        "bytes": 2430,
+        "path": "generated/af1162/outputs/PROJECTIVE13_AFFCOORD_plant0.json",
+        "sha256": "121f9bf46c37caa71b955b06d49bae221bf4777942b47a22f631edb3e793692e"
+      },
+      "result": {
+        "reason": "CHILD_ERROR",
+        "status": "CAPPED"
+      }
+    },
+    {
+      "result": {
+        "reason": "No source packet",
+        "status": "UNRUN"
+      }
+    }
+  ],
+  "design": "PROJECTIVE13",
+  "null_builds": [
+    {
+      "child": {
+        "attempt": 0,
+        "attempts": 1,
+        "cap_seconds": 60,
+        "command": [
+          "/Users/vycdev/eyeloop/venv/bin/python",
+          "/Users/vycdev/code/NoitaEyePuzzle-lane2/scripts/af1162_limit.py",
+          "60",
+          "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/af1162/outputs/PROJECTIVE13_plant0_nullbuild_0_monitor.json",
+          "/Users/vycdev/code/NoitaEyePuzzle-lane2/scripts/af1162_nulls.py",
+          "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/af1162/inputs/PROJECTIVE13_plant0_nullbuild.json",
+          "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/af1162/outputs/PROJECTIVE13_plant0_nullbuild.json"
+        ],
+        "log": {
+          "bytes": 308,
+          "path": "generated/af1162/outputs/PROJECTIVE13_plant0_nullbuild_0.log",
+          "sha256": "31c31de8576e0fa88b4a7fc679441a772e44ce3b1cc267a6e28a326c1abf3b85"
+        },
+        "monitor_receipt": {
+          "cap_seconds": 60.0,
+          "memory_cap_bytes": 6442450944,
+          "monitor": "libproc",
+          "peak_rss_bytes": 93028352,
+          "reaped": true,
+          "reason": null,
+          "returncode": 0,
+          "samples": 6,
+          "self_report_peak_bytes": 31178752,
+          "short_reads": 0,
+          "wait4_ru_maxrss_bytes": 97271808,
+          "wall_seconds": 2.0872934999642894
+        },
+        "returncode": 0,
+        "tag": "PROJECTIVE13_plant0_nullbuild",
+        "wall_seconds": 2.239186249964405
+      },
+      "exact_independent_reencryption": false,
+      "input": {
+        "bytes": 10299,
+        "path": "generated/af1162/inputs/PROJECTIVE13_plant0_nullbuild.json",
+        "sha256": "a62ea8eac25b511a7e3a55091c21d3e099e84e596274b130a99e58c5578a281d"
+      },
+      "output": {
+        "bytes": 22090,
+        "path": "generated/af1162/outputs/PROJECTIVE13_plant0_nullbuild.json",
+        "sha256": "43f1790a76bed5ee9f297bd1dc57178e46f85d23024e62e135ed6c2ce16f5ae7"
+      },
+      "result": {
+        "certificate": {
+          "all83parent_resets_excluded": false,
+          "attempt": 2,
+          "changes": 433,
+          "checks": {
+            "fixed": true,
+            "forks": true,
+            "histograms": true,
+            "isomorphs": true,
+            "lengths": true,
+            "mask49": true,
+            "no_doubles": true,
+            "not_common_renaming": true
+          },
+          "detected_blocks": [
+            {
+              "i": 0,
+              "j": 1,
+              "n": 36,
+              "s": 54,
+              "t": 90,
+              "u": 57,
+              "v": 93
+            },
+            {
+              "i": 0,
+              "j": 2,
+              "n": 34,
+              "s": 54,
+              "t": 88,
+              "u": 60,
+              "v": 94
+            },
+            {
+              "i": 1,
+              "j": 2,
+              "n": 34,
+              "s": 57,
+              "t": 91,
+              "u": 60,
+              "v": 94
+            },
+            {
+              "i": 3,
+              "j": 4,
+              "n": 34,
+              "s": 50,
+              "t": 84,
+              "u": 52,
+              "v": 86
+            },
+            {
+              "i": 3,
+              "j": 5,
+              "n": 35,
+              "s": 49,
+              "t": 84,
+              "u": 53,
+              "v": 88
+            },
+            {
+              "i": 3,
+              "j": 6,
+              "n": 36,
+              "s": 48,
+              "t": 84,
+              "u": 54,
+              "v": 90
+            },
+            {
+              "i": 3,
+              "j": 7,
+              "n": 37,
+              "s": 45,
+              "t": 82,
+              "u": 53,
+              "v": 90
+            },
+            {
+              "i": 3,
+              "j": 7,
+              "n": 37,
+              "s": 47,
+              "t": 84,
+              "u": 55,
+              "v": 92
+            },
+            {
+              "i": 3,
+              "j": 8,
+              "n": 36,
+              "s": 48,
+              "t": 84,
+              "u": 58,
+              "v": 94
+            },
+            {
+              "i": 4,
+              "j": 5,
+              "n": 34,
+              "s": 52,
+              "t": 86,
+              "u": 54,
+              "v": 88
+            },
+            {
+              "i": 4,
+              "j": 5,
+              "n": 29,
+              "s": 59,
+              "t": 88,
+              "u": 61,
+              "v": 90
+            },
+            {
+              "i": 4,
+              "j": 6,
+              "n": 34,
+              "s": 52,
+              "t": 86,
+              "u": 56,
+              "v": 90
+            },
+            {
+              "i": 4,
+              "j": 7,
+              "n": 34,
+              "s": 52,
+              "t": 86,
+              "u": 58,
+              "v": 92
+            },
+            {
+              "i": 4,
+              "j": 7,
+              "n": 28,
+              "s": 59,
+              "t": 87,
+              "u": 65,
+              "v": 93
+            },
+            {
+              "i": 4,
+              "j": 7,
+              "n": 26,
+              "s": 62,
+              "t": 88,
+              "u": 68,
+              "v": 94
+            },
+            {
+              "i": 4,
+              "j": 8,
+              "n": 34,
+              "s": 52,
+              "t": 86,
+              "u": 60,
+              "v": 94
+            },
+            {
+              "i": 4,
+              "j": 8,
+              "n": 28,
+              "s": 59,
+              "t": 87,
+              "u": 67,
+              "v": 95
+            },
+            {
+              "i": 5,
+              "j": 6,
+              "n": 35,
+              "s": 53,
+              "t": 88,
+              "u": 55,
+              "v": 90
+            },
+            {
+              "i": 5,
+              "j": 7,
+              "n": 36,
+              "s": 53,
+              "t": 89,
+              "u": 57,
+              "v": 93
+            },
+            {
+              "i": 5,
+              "j": 7,
+              "n": 26,
+              "s": 64,
+              "t": 90,
+              "u": 68,
+              "v": 94
+            },
+            {
+              "i": 5,
+              "j": 8,
+              "n": 36,
+              "s": 53,
+              "t": 89,
+              "u": 59,
+              "v": 95
+            },
+            {
+              "i": 6,
+              "j": 7,
+              "n": 36,
+              "s": 54,
+              "t": 90,
+              "u": 56,
+              "v": 92
+            },
+            {
+              "i": 6,
+              "j": 8,
+              "n": 36,
+              "s": 54,
+              "t": 90,
+              "u": 58,
+              "v": 94
+            },
+            {
+              "i": 7,
+              "j": 8,
+              "n": 37,
+              "s": 56,
+              "t": 93,
+              "u": 58,
+              "v": 95
+            }
+          ],
+          "fixed_positions": [
+            [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20,
+              21,
+              22,
+              23,
+              24,
+              25,
+              26,
+              27,
+              28,
+              29,
+              30,
+              31,
+              32,
+              33,
+              34,
+              35,
+              36,
+              37,
+              38,
+              39,
+              40,
+              41,
+              42,
+              43,
+              44,
+              45,
+              46,
+              47,
+              48,
+              53,
+              54,
+              55,
+              56,
+              57,
+              58,
+              59,
+              60,
+              61,
+              62,
+              63,
+              64,
+              65,
+              66,
+              67,
+              68,
+              69,
+              70,
+              71,
+              72,
+              73,
+              74,
+              75,
+              76,
+              77,
+              78,
+              79,
+              80,
+              81,
+              82,
+              83,
+              84,
+              85,
+              86,
+              87,
+              88,
+              89,
+              90
+            ],
+            [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20,
+              21,
+              22,
+              23,
+              24,
+              25,
+              26,
+              27,
+              28,
+              29,
+              30,
+              31,
+              32,
+              33,
+              34,
+              35,
+              36,
+              37,
+              38,
+              39,
+              40,
+              41,
+              42,
+              43,
+              44,
+              45,
+              46,
+              47,
+              48,
+              56,
+              57,
+              58,
+              59,
+              60,
+              61,
+              62,
+              63,
+              64,
+              65,
+              66,
+              67,
+              68,
+              69,
+              70,
+              71,
+              72,
+              73,
+              74,
+              75,
+              76,
+              77,
+              78,
+              79,
+              80,
+              81,
+              82,
+              83,
+              84,
+              85,
+              86,
+              87,
+              88,
+              89,
+              90,
+              91,
+              92,
+              93
+            ],
+            [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20,
+              21,
+              22,
+              23,
+              24,
+              59,
+              60,
+              61,
+              62,
+              63,
+              64,
+              65,
+              66,
+              67,
+              68,
+              69,
+              70,
+              71,
+              72,
+              73,
+              74,
+              75,
+              76,
+              77,
+              78,
+              79,
+              80,
+              81,
+              82,
+              83,
+              84,
+              85,
+              86,
+              87,
+              88,
+              89,
+              90,
+              91,
+              92,
+              93,
+              94
+            ],
+            [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              44,
+              45,
+              46,
+              47,
+              48,
+              49,
+              50,
+              51,
+              52,
+              53,
+              54,
+              55,
+              56,
+              57,
+              58,
+              59,
+              60,
+              61,
+              62,
+              63,
+              64,
+              65,
+              66,
+              67,
+              68,
+              69,
+              70,
+              71,
+              72,
+              73,
+              74,
+              75,
+              76,
+              77,
+              78,
+              79,
+              80,
+              81,
+              82,
+              83,
+              84
+            ],
+            [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              51,
+              52,
+              53,
+              54,
+              55,
+              56,
+              57,
+              58,
+              59,
+              60,
+              61,
+              62,
+              63,
+              64,
+              65,
+              66,
+              67,
+              68,
+              69,
+              70,
+              71,
+              72,
+              73,
+              74,
+              75,
+              76,
+              77,
+              78,
+              79,
+              80,
+              81,
+              82,
+              83,
+              84,
+              85,
+              86,
+              87,
+              88
+            ],
+            [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              52,
+              53,
+              54,
+              55,
+              56,
+              57,
+              58,
+              59,
+              60,
+              61,
+              62,
+              63,
+              64,
+              65,
+              66,
+              67,
+              68,
+              69,
+              70,
+              71,
+              72,
+              73,
+              74,
+              75,
+              76,
+              77,
+              78,
+              79,
+              80,
+              81,
+              82,
+              83,
+              84,
+              85,
+              86,
+              87,
+              88,
+              89,
+              90
+            ],
+            [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20,
+              53,
+              54,
+              55,
+              56,
+              57,
+              58,
+              59,
+              60,
+              61,
+              62,
+              63,
+              64,
+              65,
+              66,
+              67,
+              68,
+              69,
+              70,
+              71,
+              72,
+              73,
+              74,
+              75,
+              76,
+              77,
+              78,
+              79,
+              80,
+              81,
+              82,
+              83,
+              84,
+              85,
+              86,
+              87,
+              88,
+              89,
+              90
+            ],
+            [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20,
+              52,
+              53,
+              54,
+              55,
+              56,
+              57,
+              58,
+              59,
+              60,
+              61,
+              62,
+              63,
+              64,
+              65,
+              66,
+              67,
+              68,
+              69,
+              70,
+              71,
+              72,
+              73,
+              74,
+              75,
+              76,
+              77,
+              78,
+              79,
+              80,
+              81,
+              82,
+              83,
+              84,
+              85,
+              86,
+              87,
+              88,
+              89,
+              90,
+              91,
+              92,
+              93,
+              94
+            ],
+            [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20,
+              57,
+              58,
+              59,
+              60,
+              61,
+              62,
+              63,
+              64,
+              65,
+              66,
+              67,
+              68,
+              69,
+              70,
+              71,
+              72,
+              73,
+              74,
+              75,
+              76,
+              77,
+              78,
+              79,
+              80,
+              81,
+              82,
+              83,
+              84,
+              85,
+              86,
+              87,
+              88,
+              89,
+              90,
+              91,
+              92,
+              93,
+              94,
+              95
+            ]
+          ],
+          "law": "1079block shuffle restricted to unlocked intervals,4character blocks plus final remainder; all original detected spans and borders locked literally, exact first49/forks/no-double/histograms; global equality must change and >=30cells change. Max10000deterministic attempts; no recovery-output conditioning.",
+          "parent_plaintext_exclusion": null,
+          "rejections": [
+            {
+              "attempt": 0,
+              "reason": "boundary_double"
+            },
+            {
+              "attempt": 1,
+              "reason": "boundary_double"
+            }
+          ],
+          "runs": [
+            [
+              0,
+              91,
+              98
+            ],
+            [
+              1,
+              49,
+              56
+            ],
+            [
+              1,
+              94,
+              102
+            ],
+            [
+              2,
+              25,
+              59
+            ],
+            [
+              2,
+              95,
+              117
+            ],
+            [
+              3,
+              6,
+              44
+            ],
+            [
+              3,
+              85,
+              101
+            ],
+            [
+              4,
+              10,
+              51
+            ],
+            [
+              4,
+              89,
+              136
+            ],
+            [
+              5,
+              6,
+              52
+            ],
+            [
+              5,
+              91,
+              123
+            ],
+            [
+              6,
+              21,
+              53
+            ],
+            [
+              6,
+              91,
+              118
+            ],
+            [
+              7,
+              21,
+              52
+            ],
+            [
+              7,
+              95,
+              119
+            ],
+            [
+              8,
+              21,
+              57
+            ],
+            [
+              8,
+              96,
+              113
+            ]
+          ],
+          "seed": 1162150000
+        },
+        "status": "PASS"
+      }
+    }
+  ],
+  "rungs": [
+    {
+      "FULL_POWERED": false,
+      "grades": [
+        {
+          "certificate": "Returned alternative plaintext and legal key re-encrypt all1027symbols exactly; source witness also independently replays.",
+          "correct": 1027,
+          "exact1158factorized_selection_match": true,
+          "exact_reencryption": true,
+          "key_count1158": 1,
+          "percentage": 1.0,
+          "plaintext_unique": true,
+          "residual_equivalence_certified": true,
+          "status": "SAT",
+          "success": true,
+          "total": 1027
+        },
+        {
+          "correct": null,
+          "status": "UNRUN",
+          "success": false,
+          "total": 1027
+        }
+      ],
+      "null_summary": {
+        "CAPPED": 0,
+        "SAT": 0,
+        "UNRUN": 1,
+        "UNSAT": 1
+      },
+      "nulls": [
+        {
+          "child": {
+            "attempt": 0,
+            "attempts": 1,
+            "cap_seconds": 600,
+            "command": [
+              "/Users/vycdev/eyeloop/venv/bin/python",
+              "/Users/vycdev/code/NoitaEyePuzzle-lane2/scripts/af1162_limit.py",
+              "600",
+              "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/af1162/outputs/PROJECTIVE13_N0_null0_0_monitor.json",
+              "/Users/vycdev/code/NoitaEyePuzzle-lane2/scripts/af1162_decode.py",
+              "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/af1162/inputs/PROJECTIVE13_N0_null0.json",
+              "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/af1162/outputs/PROJECTIVE13_N0_null0.json"
+            ],
+            "log": {
+              "bytes": 309,
+              "path": "generated/af1162/outputs/PROJECTIVE13_N0_null0_0.log",
+              "sha256": "356b5bab1e327a3439c50c8309cd2e8e5fcee6d566d3a73965f6cb25008e689e"
+            },
+            "monitor_receipt": {
+              "cap_seconds": 600.0,
+              "memory_cap_bytes": 6442450944,
+              "monitor": "libproc",
+              "peak_rss_bytes": 84492288,
+              "reaped": true,
+              "reason": null,
+              "returncode": 0,
+              "samples": 5,
+              "self_report_peak_bytes": 84492288,
+              "short_reads": 0,
+              "wait4_ru_maxrss_bytes": 84492288,
+              "wall_seconds": 1.6404660409898497
+            },
+            "returncode": 0,
+            "tag": "PROJECTIVE13_N0_null0",
+            "wall_seconds": 1.795834083983209
+          },
+          "exact_independent_reencryption": false,
+          "input": {
+            "bytes": 11021,
+            "path": "generated/af1162/inputs/PROJECTIVE13_N0_null0.json",
+            "sha256": "ef4d5230f3127f6be5ae70e645037960b8788b4f779bfc7f39c96daec040f970"
+          },
+          "output": {
+            "bytes": 115,
+            "path": "generated/af1162/outputs/PROJECTIVE13_N0_null0.json",
+            "sha256": "7b07631c7527e6b165ab1f63b23a5f28d3d4637f4fb9503c5814c9553642c3b4"
+          },
+          "result": {
+            "complete": true,
+            "encoding": "BITSET",
+            "nodes": 1,
+            "seconds": 0.9836670419899747,
+            "status": "UNSAT"
+          }
+        },
+        {
+          "result": {
+            "reason": "Source construction WALL; no common packet",
+            "status": "UNRUN"
+          }
+        }
+      ],
+      "nulls_unreadable": false,
+      "plant_summary": {
+        "CAPPED": 0,
+        "SAT": 1,
+        "UNRUN": 1,
+        "UNSAT": 0
+      },
+      "plants": [
+        {
+          "child": {
+            "attempt": 0,
+            "attempts": 1,
+            "cap_seconds": 600,
+            "command": [
+              "/Users/vycdev/eyeloop/venv/bin/python",
+              "/Users/vycdev/code/NoitaEyePuzzle-lane2/scripts/af1162_limit.py",
+              "600",
+              "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/af1162/outputs/PROJECTIVE13_N0_plant0_0_monitor.json",
+              "/Users/vycdev/code/NoitaEyePuzzle-lane2/scripts/af1162_decode.py",
+              "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/af1162/inputs/PROJECTIVE13_N0_plant0.json",
+              "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/af1162/outputs/PROJECTIVE13_N0_plant0.json"
+            ],
+            "log": {
+              "bytes": 309,
+              "path": "generated/af1162/outputs/PROJECTIVE13_N0_plant0_0.log",
+              "sha256": "205e247a960eaf8776b2f8870f3a5e1a50b044b8b91546e73a5c148d4033f7ae"
+            },
+            "monitor_receipt": {
+              "cap_seconds": 600.0,
+              "memory_cap_bytes": 6442450944,
+              "monitor": "libproc",
+              "peak_rss_bytes": 81854464,
+              "reaped": true,
+              "reason": null,
+              "returncode": 0,
+              "samples": 4,
+              "self_report_peak_bytes": 67796992,
+              "short_reads": 0,
+              "wait4_ru_maxrss_bytes": 84885504,
+              "wall_seconds": 1.4975547500071116
+            },
+            "returncode": 0,
+            "tag": "PROJECTIVE13_N0_plant0",
+            "wall_seconds": 1.6487148749874905
+          },
+          "exact_independent_reencryption": true,
+          "input": {
+            "bytes": 11021,
+            "path": "generated/af1162/inputs/PROJECTIVE13_N0_plant0.json",
+            "sha256": "3418661699c74a5fba3967d36194b205f3b71bd64659aca00fa346601614ec05"
+          },
+          "output": {
+            "bytes": 11338,
+            "path": "generated/af1162/outputs/PROJECTIVE13_N0_plant0.json",
+            "sha256": "24a6b66564c36d096bec59ca349566de5109a8ff9046e6a677b07735353d9498"
+          },
+          "result": {
+            "A27_v3": {
+              "accepted_v3": false,
+              "ascending_pair_fraction": 0.4180327868852459,
+              "llr": -0.5202227087239638,
+              "oov_chars": 787,
+              "pair_count": 122,
+              "repeat_trigram_fraction": 0.0,
+              "score": -3777.6501774170983,
+              "unigram_cost": 1687.1076733638795
+            },
+            "complete": true,
+            "encoding": "BITSET",
+            "exact_reencryption": true,
+            "nodes": 1,
+            "seconds": 1.096684375021141,
+            "status": "SAT"
+          }
+        },
+        {
+          "result": {
+            "reason": "Source construction WALL; no common packet",
+            "status": "UNRUN"
+          }
+        }
+      ],
+      "rung": "N0",
+      "status": "WALL"
+    },
+    {
+      "FULL_POWERED": false,
+      "grades": [
+        {
+          "correct": null,
+          "status": "CAPPED",
+          "success": false,
+          "total": 1027
+        },
+        {
+          "correct": null,
+          "status": "UNRUN",
+          "success": false,
+          "total": 1027
+        }
+      ],
+      "null_summary": {
+        "CAPPED": 0,
+        "SAT": 0,
+        "UNRUN": 2,
+        "UNSAT": 0
+      },
+      "nulls": [
+        {
+          "result": {
+            "reason": "First-plant WALL atC24; next rung remains declared",
+            "status": "UNRUN"
+          }
+        },
+        {
+          "result": {
+            "reason": "First-plant WALL atC24; next rung remains declared",
+            "status": "UNRUN"
+          }
+        }
+      ],
+      "nulls_unreadable": false,
+      "plant_summary": {
+        "CAPPED": 1,
+        "SAT": 0,
+        "UNRUN": 1,
+        "UNSAT": 0
+      },
+      "plants": [
+        {
+          "child": {
+            "attempt": 0,
+            "attempts": 1,
+            "cap_seconds": 600,
+            "command": [
+              "/Users/vycdev/eyeloop/venv/bin/python",
+              "/Users/vycdev/code/NoitaEyePuzzle-lane2/scripts/af1162_limit.py",
+              "600",
+              "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/af1162/outputs/PROJECTIVE13_C24_plant0_0_monitor.json",
+              "/Users/vycdev/code/NoitaEyePuzzle-lane2/scripts/af1162_decode.py",
+              "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/af1162/inputs/PROJECTIVE13_C24_plant0.json",
+              "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/af1162/outputs/PROJECTIVE13_C24_plant0.json"
+            ],
+            "log": {
+              "bytes": 313,
+              "path": "generated/af1162/outputs/PROJECTIVE13_C24_plant0_0.log",
+              "sha256": "450c1b37f4ae84c8d0270a6a26618a7bf488f80ad753b210f0e695fb97078fc1"
+            },
+            "monitor_receipt": {
+              "cap_seconds": 600.0,
+              "memory_cap_bytes": 6442450944,
+              "monitor": "libproc",
+              "peak_rss_bytes": 213712896,
+              "reaped": true,
+              "reason": null,
+              "returncode": 0,
+              "samples": 1553,
+              "self_report_peak_bytes": 213712896,
+              "short_reads": 0,
+              "wait4_ru_maxrss_bytes": 213712896,
+              "wall_seconds": 599.314779917011
+            },
+            "returncode": 0,
+            "tag": "PROJECTIVE13_C24_plant0",
+            "wall_seconds": 599.4598847079906
+          },
+          "exact_independent_reencryption": false,
+          "input": {
+            "bytes": 22274,
+            "path": "generated/af1162/inputs/PROJECTIVE13_C24_plant0.json",
+            "sha256": "ac63cfa0a104ba0999ba24b280c7c6cbc9278beafaeb475866a0d752297bde2b"
+          },
+          "output": {
+            "bytes": 118,
+            "path": "generated/af1162/outputs/PROJECTIVE13_C24_plant0.json",
+            "sha256": "a5a368037b69973be1cec4a3e632f661bccfef02a336ffe910b9783699275b8b"
+          },
+          "result": {
+            "complete": false,
+            "encoding": "BITSET",
+            "nodes": 486,
+            "seconds": 598.6641693339916,
+            "status": "CAPPED"
+          }
+        },
+        {
+          "result": {
+            "reason": "First-plant WALL atC24; next rung remains declared",
+            "status": "UNRUN"
+          }
+        }
+      ],
+      "rung": "C24",
+      "status": "WALL"
+    },
+    {
+      "FULL_POWERED": false,
+      "grades": [
+        {
+          "correct": null,
+          "status": "CAPPED",
+          "success": false,
+          "total": 1027
+        },
+        {
+          "correct": null,
+          "status": "UNRUN",
+          "success": false,
+          "total": 1027
+        }
+      ],
+      "null_summary": {
+        "CAPPED": 0,
+        "SAT": 0,
+        "UNRUN": 2,
+        "UNSAT": 0
+      },
+      "nulls": [
+        {
+          "result": {
+            "reason": "First-plant WALL atC12; next rung remains declared",
+            "status": "UNRUN"
+          }
+        },
+        {
+          "result": {
+            "reason": "First-plant WALL atC12; next rung remains declared",
+            "status": "UNRUN"
+          }
+        }
+      ],
+      "nulls_unreadable": false,
+      "plant_summary": {
+        "CAPPED": 1,
+        "SAT": 0,
+        "UNRUN": 1,
+        "UNSAT": 0
+      },
+      "plants": [
+        {
+          "child": {
+            "attempt": 0,
+            "attempts": 1,
+            "cap_seconds": 600,
+            "command": [
+              "/Users/vycdev/eyeloop/venv/bin/python",
+              "/Users/vycdev/code/NoitaEyePuzzle-lane2/scripts/af1162_limit.py",
+              "600",
+              "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/af1162/outputs/PROJECTIVE13_C12_plant0_0_monitor.json",
+              "/Users/vycdev/code/NoitaEyePuzzle-lane2/scripts/af1162_decode.py",
+              "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/af1162/inputs/PROJECTIVE13_C12_plant0.json",
+              "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/af1162/outputs/PROJECTIVE13_C12_plant0.json"
+            ],
+            "log": {
+              "bytes": 314,
+              "path": "generated/af1162/outputs/PROJECTIVE13_C12_plant0_0.log",
+              "sha256": "bd1748b6bcd6435619d930ae922dac055ea23bda20a61bc99fce5e1df89b19ba"
+            },
+            "monitor_receipt": {
+              "cap_seconds": 600.0,
+              "memory_cap_bytes": 6442450944,
+              "monitor": "libproc",
+              "peak_rss_bytes": 168984576,
+              "reaped": true,
+              "reason": null,
+              "returncode": 0,
+              "samples": 1541,
+              "self_report_peak_bytes": 168984576,
+              "short_reads": 0,
+              "wait4_ru_maxrss_bytes": 168984576,
+              "wall_seconds": 599.0508855420048
+            },
+            "returncode": 0,
+            "tag": "PROJECTIVE13_C12_plant0",
+            "wall_seconds": 599.1829685830162
+          },
+          "exact_independent_reencryption": false,
+          "input": {
+            "bytes": 22541,
+            "path": "generated/af1162/inputs/PROJECTIVE13_C12_plant0.json",
+            "sha256": "d6ba2068007ad6e2da2049110029e664d4f6237e15b36025c010fe4b831089eb"
+          },
+          "output": {
+            "bytes": 118,
+            "path": "generated/af1162/outputs/PROJECTIVE13_C12_plant0.json",
+            "sha256": "9dc2d963655461484aebfe41f69fccc62ca5b483545506dac926f715f9e748a0"
+          },
+          "result": {
+            "complete": false,
+            "encoding": "BITSET",
+            "nodes": 419,
+            "seconds": 598.3581546249916,
+            "status": "CAPPED"
+          }
+        },
+        {
+          "result": {
+            "reason": "First-plant WALL atC12; next rung remains declared",
+            "status": "UNRUN"
+          }
+        }
+      ],
+      "rung": "C12",
+      "status": "WALL"
+    },
+    {
+      "FULL_POWERED": false,
+      "grades": [
+        {
+          "correct": null,
+          "status": "CAPPED",
+          "success": false,
+          "total": 1027
+        },
+        {
+          "correct": null,
+          "status": "UNRUN",
+          "success": false,
+          "total": 1027
+        }
+      ],
+      "null_summary": {
+        "CAPPED": 0,
+        "SAT": 0,
+        "UNRUN": 2,
+        "UNSAT": 0
+      },
+      "nulls": [
+        {
+          "result": {
+            "reason": "First-plant WALL atR; next rung remains declared",
+            "status": "UNRUN"
+          }
+        },
+        {
+          "result": {
+            "reason": "First-plant WALL atR; next rung remains declared",
+            "status": "UNRUN"
+          }
+        }
+      ],
+      "nulls_unreadable": false,
+      "plant_summary": {
+        "CAPPED": 1,
+        "SAT": 0,
+        "UNRUN": 1,
+        "UNSAT": 0
+      },
+      "plants": [
+        {
+          "child": {
+            "attempt": 0,
+            "attempts": 1,
+            "cap_seconds": 900,
+            "command": [
+              "/Users/vycdev/eyeloop/venv/bin/python",
+              "/Users/vycdev/code/NoitaEyePuzzle-lane2/scripts/af1162_limit.py",
+              "900",
+              "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/af1162/outputs/PROJECTIVE13_R_plant0_0_monitor.json",
+              "/Users/vycdev/code/NoitaEyePuzzle-lane2/scripts/af1162_decode.py",
+              "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/af1162/inputs/PROJECTIVE13_R_plant0.json",
+              "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/af1162/outputs/PROJECTIVE13_R_plant0.json"
+            ],
+            "log": {
+              "bytes": 309,
+              "path": "generated/af1162/outputs/PROJECTIVE13_R_plant0_0.log",
+              "sha256": "5b1391722ec065e397dc3aa76ae1add1d36f96fd83b9de389d5673550e567c9c"
+            },
+            "monitor_receipt": {
+              "cap_seconds": 900.0,
+              "memory_cap_bytes": 6442450944,
+              "monitor": "libproc",
+              "peak_rss_bytes": 92422144,
+              "reaped": true,
+              "reason": null,
+              "returncode": 0,
+              "samples": 2333,
+              "self_report_peak_bytes": 92422144,
+              "short_reads": 0,
+              "wait4_ru_maxrss_bytes": 92422144,
+              "wall_seconds": 898.80687845801
+            },
+            "returncode": 0,
+            "tag": "PROJECTIVE13_R_plant0",
+            "wall_seconds": 898.9435659580049
+          },
+          "exact_independent_reencryption": false,
+          "input": {
+            "bytes": 10349,
+            "path": "generated/af1162/inputs/PROJECTIVE13_R_plant0.json",
+            "sha256": "ac19184a6d2991e5254cbffac842412c0f2c1f820181a1ab40b330555dc3a4a7"
+          },
+          "output": {
+            "bytes": 119,
+            "path": "generated/af1162/outputs/PROJECTIVE13_R_plant0.json",
+            "sha256": "ed9444851871b6a5df059cdd245c1cc380795ec8b81ebbc468c687d1dde38b54"
+          },
+          "result": {
+            "complete": false,
+            "encoding": "BITSET",
+            "nodes": 1255,
+            "seconds": 898.1435238330159,
+            "status": "CAPPED"
+          }
+        },
+        {
+          "result": {
+            "reason": "First-plant WALL atR; next rung remains declared",
+            "status": "UNRUN"
+          }
+        }
+      ],
+      "rung": "R",
+      "status": "WALL"
+    }
+  ],
+  "sources": [
+    {
+      "answer": {
+        "bytes": 50157,
+        "path": "generated/af1162/answers/PROJECTIVE13_plant0.json",
+        "sha256": "4b51b55f70dd034a4a20ef5cc5943b411e9a7c5f729e4a3ecd1e73550198f631"
+      },
+      "book": 75500,
+      "held": {
+        "bytes": 1298,
+        "path": "generated/af1162/answers/PROJECTIVE13_plant0_held.json",
+        "sha256": "7b85290a7a25d23bf4444694d5de25870b4c7af1d100b835fd75839793feb324"
+      },
+      "seed": 1162100000,
+      "source": {
+        "child": {
+          "attempt": 0,
+          "attempts": 1,
+          "cap_seconds": 420,
+          "command": [
+            "/Users/vycdev/eyeloop/venv/bin/python",
+            "/Users/vycdev/code/NoitaEyePuzzle-lane2/scripts/af1162_limit.py",
+            "420",
+            "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/af1162/outputs/PROJECTIVE13_plant0_source_0_monitor.json",
+            "/Users/vycdev/code/NoitaEyePuzzle-lane2/scripts/af1162_sourcesat.py",
+            "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/af1162/inputs/PROJECTIVE13_plant0_source.json",
+            "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/af1162/outputs/PROJECTIVE13_plant0_source.json"
+          ],
+          "log": {
+            "bytes": 312,
+            "path": "generated/af1162/outputs/PROJECTIVE13_plant0_source_0.log",
+            "sha256": "bec5470cdbfa59e2740d374c45c733a0b82a057c0c4052d13dde13ad6f823085"
+          },
+          "monitor_receipt": {
+            "cap_seconds": 420.0,
+            "memory_cap_bytes": 6442450944,
+            "monitor": "libproc",
+            "peak_rss_bytes": 108855296,
+            "reaped": true,
+            "reason": null,
+            "returncode": 0,
+            "samples": 9,
+            "self_report_peak_bytes": 108855296,
+            "short_reads": 0,
+            "wait4_ru_maxrss_bytes": 108855296,
+            "wall_seconds": 3.5837762919836678
+          },
+          "returncode": 0,
+          "tag": "PROJECTIVE13_plant0_source",
+          "wall_seconds": 3.766412374970969
+        },
+        "exact_independent_reencryption": false,
+        "input": {
+          "bytes": 771,
+          "path": "generated/af1162/inputs/PROJECTIVE13_plant0_source.json",
+          "sha256": "f0d24f56d0505e2a5514480e4de6e268ee064f483f7fd5de4972f59cd4f87dbb"
+        },
+        "named_packet": {
+          "bytes": 50157,
+          "path": "generated/af1162/answers/PROJECTIVE13_plant0.json",
+          "sha256": "4b51b55f70dd034a4a20ef5cc5943b411e9a7c5f729e4a3ecd1e73550198f631"
+        },
+        "output": {
+          "bytes": 741,
+          "path": "generated/af1162/outputs/PROJECTIVE13_plant0_source.json",
+          "sha256": "282878033093c34ba836e1316c3aa58e21327a7f815289ab69b17e39059cca97"
+        },
+        "result": {
+          "artifact": {
+            "bytes": 49483,
+            "path": "generated/af1162/answers/PROJECTIVE13_plant0.json",
+            "sha256": "42f721ee376ba02d250ac895df4b86dc6b6accfe45f4dc8e3e2c059c4b915d49"
+          },
+          "grammar": "G_NAT",
+          "metrics": {
+            "closures": 198,
+            "copies_found": 18,
+            "defined_comparisons": 348,
+            "detected": 24,
+            "doubles": 0,
+            "forks": 36,
+            "labels": 83,
+            "lengths": true,
+            "mask49": true,
+            "max_count": 28,
+            "merged": 18,
+            "non_identity": 24,
+            "noncommuting": 313,
+            "pearson": 172.25705939629984,
+            "raw_closures": 887
+          },
+          "nodes": 371,
+          "scope": "Exact full grammar/key/source witness; held uniform key not redrawn.",
+          "seconds": 1.1314322499674745,
+          "trials": 2,
+          "verdict": "WITNESS"
+        }
+      },
+      "status": "READY"
+    },
+    {
+      "book": 75503,
+      "held": {
+        "bytes": 1298,
+        "path": "generated/af1162/answers/PROJECTIVE13_plant1_held.json",
+        "sha256": "d2bdb25529b29761e45c92c358911678566077c59b9eaa7f700286f964de2595"
+      },
+      "seed": 1162100001,
+      "source": {
+        "child": {
+          "attempt": 0,
+          "attempts": 1,
+          "cap_seconds": 420,
+          "command": [
+            "/Users/vycdev/eyeloop/venv/bin/python",
+            "/Users/vycdev/code/NoitaEyePuzzle-lane2/scripts/af1162_limit.py",
+            "420",
+            "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/af1162/outputs/PROJECTIVE13_plant1_source_0_monitor.json",
+            "/Users/vycdev/code/NoitaEyePuzzle-lane2/scripts/af1162_sourcesat.py",
+            "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/af1162/inputs/PROJECTIVE13_plant1_source.json",
+            "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/af1162/outputs/PROJECTIVE13_plant1_source.json"
+          ],
+          "log": {
+            "bytes": 317,
+            "path": "generated/af1162/outputs/PROJECTIVE13_plant1_source_0.log",
+            "sha256": "8a29512c9781f0662f9faa8bf35735fd5c428c410ba26ccb5938e059baa3d4a3"
+          },
+          "monitor_receipt": {
+            "cap_seconds": 420.0,
+            "memory_cap_bytes": 6442450944,
+            "monitor": "libproc",
+            "peak_rss_bytes": 2591227904,
+            "reaped": true,
+            "reason": null,
+            "returncode": 0,
+            "samples": 1078,
+            "self_report_peak_bytes": 2210496512,
+            "short_reads": 0,
+            "wait4_ru_maxrss_bytes": 2591227904,
+            "wall_seconds": 417.1544855419779
+          },
+          "returncode": 0,
+          "tag": "PROJECTIVE13_plant1_source",
+          "wall_seconds": 417.30541924998397
+        },
+        "exact_independent_reencryption": false,
+        "input": {
+          "bytes": 771,
+          "path": "generated/af1162/inputs/PROJECTIVE13_plant1_source.json",
+          "sha256": "0c9949e7625667d6fec0d931f998959abcf089660dcd3c43926bdf80188956c3"
+        },
+        "output": {
+          "bytes": 697,
+          "path": "generated/af1162/outputs/PROJECTIVE13_plant1_source.json",
+          "sha256": "3aa66fabac11612b41baef27ec9a3f1ee4bac864d8ac118d21d80b7410f63e26"
+        },
+        "result": {
+          "failures": [
+            {
+              "failed": [
+                "flat"
+              ],
+              "metrics": {
+                "closures": 0,
+                "copies_found": 0,
+                "defined_comparisons": 0,
+                "detected": 0,
+                "doubles": 0,
+                "forks": 36,
+                "labels": 83,
+                "lengths": true,
+                "mask49": true,
+                "max_count": 44,
+                "merged": 0,
+                "native_not_evaluated": true,
+                "non_identity": 0,
+                "noncommuting": 0,
+                "pearson": 460.9386562804284,
+                "raw_closures": 0
+              },
+              "trial": 1
+            }
+          ],
+          "grammar": "G_NAT",
+          "scope": "Timed exact finite source search; no exclusion.",
+          "seconds": 371.2232270829845,
+          "trials": 1,
+          "verdict": "CAP"
+        }
+      },
+      "status": "SOURCE_WALL"
+    }
+  ]
+}

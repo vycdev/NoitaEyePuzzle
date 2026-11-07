@@ -1,0 +1,129 @@
+{
+  "change": "Popen.kill can internally poll/reap. SendSIGKILLdirectly to tracked ownchildPID and let wait4 be the sole reaper; thresholds, cadence, fallback and solver budgets unchanged.",
+  "code": {
+    "bytes": 4486,
+    "path": "scripts/af1162_limit.py",
+    "sha256": "ac53db06973d97639eda09d5bd916275a05e3d75eba3768d0ab2e36248e6af95"
+  },
+  "earlier_calls": "All completed earlier calls already have wait4ru_maxrss; no receipt lost and no scientific result changed. Active earlier supervisor retains its original loaded code until normal exit.",
+  "rows": [
+    {
+      "child": {
+        "attempt": 0,
+        "attempts": 1,
+        "cap_seconds": 10,
+        "command": [
+          "/Users/vycdev/eyeloop/venv/bin/python",
+          "/Users/vycdev/code/NoitaEyePuzzle-lane2/scripts/af1162_limit.py",
+          "10",
+          "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/af1162/outputs/preflight_wait4_small_0_monitor.json",
+          "/Users/vycdev/code/NoitaEyePuzzle-lane2/scripts/af1162_dummy.py",
+          "small"
+        ],
+        "log": {
+          "bytes": 311,
+          "path": "generated/af1162/outputs/preflight_wait4_small_0.log",
+          "sha256": "377776af61330b81323e564b211511d1de21322473cfbf5bb96a6bd20b3fa764"
+        },
+        "monitor_receipt": {
+          "cap_seconds": 10.0,
+          "memory_cap_bytes": 1073741824,
+          "monitor": "libproc",
+          "peak_rss_bytes": 230440960,
+          "reaped": true,
+          "reason": null,
+          "returncode": 0,
+          "samples": 4,
+          "self_report_peak_bytes": 230424576,
+          "short_reads": 0,
+          "wait4_ru_maxrss_bytes": 230440960,
+          "wall_seconds": 1.4082048330456018
+        },
+        "returncode": 0,
+        "tag": "preflight_wait4_small",
+        "wall_seconds": 1.5593560000415891
+      },
+      "kind": "small",
+      "status": "PASS"
+    },
+    {
+      "child": {
+        "attempt": 0,
+        "attempts": 1,
+        "cap_seconds": 12,
+        "command": [
+          "/Users/vycdev/eyeloop/venv/bin/python",
+          "/Users/vycdev/code/NoitaEyePuzzle-lane2/scripts/af1162_limit.py",
+          "12",
+          "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/af1162/outputs/preflight_wait4_large_0_monitor.json",
+          "/Users/vycdev/code/NoitaEyePuzzle-lane2/scripts/af1162_dummy.py",
+          "large"
+        ],
+        "log": {
+          "bytes": 319,
+          "path": "generated/af1162/outputs/preflight_wait4_large_0.log",
+          "sha256": "f9dac16f00dd8ecea5b207166b7c0ae4c7f0e673b56d62baeb0f7881d86dfe6c"
+        },
+        "monitor_receipt": {
+          "cap_seconds": 12.0,
+          "memory_cap_bytes": 1073741824,
+          "monitor": "libproc",
+          "peak_rss_bytes": 1174765568,
+          "reaped": true,
+          "reason": "MEMORY",
+          "returncode": -9,
+          "samples": 13,
+          "self_report_peak_bytes": 1017380864,
+          "short_reads": 0,
+          "wait4_ru_maxrss_bytes": 1174765568,
+          "wall_seconds": 4.746894209005404
+        },
+        "returncode": 124,
+        "tag": "preflight_wait4_large",
+        "wall_seconds": 4.890080958022736
+      },
+      "kind": "large",
+      "status": "PASS"
+    },
+    {
+      "child": {
+        "attempt": 0,
+        "attempts": 1,
+        "cap_seconds": 3,
+        "command": [
+          "/Users/vycdev/eyeloop/venv/bin/python",
+          "/Users/vycdev/code/NoitaEyePuzzle-lane2/scripts/af1162_limit.py",
+          "3",
+          "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/af1162/outputs/preflight_wait4_sleep_0_monitor.json",
+          "/Users/vycdev/code/NoitaEyePuzzle-lane2/scripts/af1162_dummy.py",
+          "sleep"
+        ],
+        "log": {
+          "bytes": 310,
+          "path": "generated/af1162/outputs/preflight_wait4_sleep_0.log",
+          "sha256": "a7b83100aeec9d5c9093c7020166a2e1d0556c9d475fe05bce7d484eaae537e8"
+        },
+        "monitor_receipt": {
+          "cap_seconds": 3.0,
+          "memory_cap_bytes": 1073741824,
+          "monitor": "libproc",
+          "peak_rss_bytes": 20643840,
+          "reaped": true,
+          "reason": "TIME",
+          "returncode": -9,
+          "samples": 10,
+          "self_report_peak_bytes": 20643840,
+          "short_reads": 0,
+          "wait4_ru_maxrss_bytes": 20643840,
+          "wall_seconds": 3.270424250047654
+        },
+        "returncode": 124,
+        "tag": "preflight_wait4_sleep",
+        "wall_seconds": 3.4216990420245565
+      },
+      "kind": "sleep",
+      "status": "PASS"
+    }
+  ],
+  "status": "PASS"
+}

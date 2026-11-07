@@ -1,0 +1,172 @@
+{
+  "rows": [
+    {
+      "child": {
+        "attempt": 0,
+        "cap_seconds": 120,
+        "command": [
+          "/Users/vycdev/eyeloop/venv/bin/python",
+          "/Users/vycdev/code/NoitaEyePuzzle-lane2/scripts/af1162_limit.py",
+          "120",
+          "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/af1162/outputs/coord_exact_control_hidden_coordinate_0_monitor.json",
+          "/Users/vycdev/code/NoitaEyePuzzle-lane2/scripts/af1162_coord_exact.py",
+          "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/af1162/inputs/coord_exact_control_hidden_coordinate.json",
+          "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/af1162/outputs/coord_exact_control_hidden_coordinate.json"
+        ],
+        "log": {
+          "bytes": 301,
+          "path": "generated/af1162/outputs/coord_exact_control_hidden_coordinate_0.log",
+          "sha256": "c4ddb059f19ebb7878a518175004b20811027efe16043c8e2f787e1230dc0635"
+        },
+        "monitor_receipt": {
+          "cap_seconds": 120.0,
+          "memory_cap_bytes": 6442450944,
+          "monitor": "libproc",
+          "peak_rss_bytes": 622592,
+          "reaped": true,
+          "reason": null,
+          "returncode": 0,
+          "samples": 1,
+          "self_report_peak_bytes": 0,
+          "short_reads": 0,
+          "wait4_ru_maxrss_bytes": 28540928,
+          "wall_seconds": 0.26314495800761506
+        },
+        "returncode": 0,
+        "tag": "coord_exact_control_hidden_coordinate",
+        "wall_seconds": 0.3916585000115447
+      },
+      "input": {
+        "bytes": 9984,
+        "path": "generated/af1162/inputs/coord_exact_control_hidden_coordinate.json",
+        "sha256": "0b70bc31784e31ed69f411864bbd72a4f19f1702adb7d1fb3a29a66a31b1cf45"
+      },
+      "kind": "hidden_coordinate",
+      "output": {
+        "bytes": 1535,
+        "path": "generated/af1162/outputs/coord_exact_control_hidden_coordinate.json",
+        "sha256": "e9b86dba31798374da5c4a14b9851799acceae2d0c9da9ea3643417690e31569"
+      },
+      "result": {
+        "algebra": {
+          "branch_status_counts": {
+            "recovered": 1,
+            "rejected": 81
+          },
+          "complete_nonzero_multiplier_enumeration": true,
+          "conditional_exclusion": false,
+          "every_trace_independently_replayed": true,
+          "gauge_labels": [
+            52,
+            65
+          ],
+          "modulus": 83,
+          "original_map_subset": [
+            0,
+            1,
+            2
+          ],
+          "planted_forced_values_match_true_map": null,
+          "planted_true_multiplier": null,
+          "reference_map": 0,
+          "surviving_multipliers": [
+            2
+          ],
+          "survivor_coordinate_counts": [
+            83
+          ]
+        },
+        "complete": true,
+        "detected_passages": null,
+        "encoding": "EXACT82",
+        "exact_replay": true,
+        "plaintext": null,
+        "seconds": 0.04208379203919321,
+        "status": "SAT"
+      }
+    },
+    {
+      "child": {
+        "attempt": 0,
+        "cap_seconds": 120,
+        "command": [
+          "/Users/vycdev/eyeloop/venv/bin/python",
+          "/Users/vycdev/code/NoitaEyePuzzle-lane2/scripts/af1162_limit.py",
+          "120",
+          "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/af1162/outputs/coord_exact_control_provably_false_0_monitor.json",
+          "/Users/vycdev/code/NoitaEyePuzzle-lane2/scripts/af1162_coord_exact.py",
+          "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/af1162/inputs/coord_exact_control_provably_false.json",
+          "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/af1162/outputs/coord_exact_control_provably_false.json"
+        ],
+        "log": {
+          "bytes": 310,
+          "path": "generated/af1162/outputs/coord_exact_control_provably_false_0.log",
+          "sha256": "eb938175d3b5b64a3e04db4ca79ff4045b0a8c02fef4efb1c0c87b6e4989f081"
+        },
+        "monitor_receipt": {
+          "cap_seconds": 120.0,
+          "memory_cap_bytes": 6442450944,
+          "monitor": "libproc",
+          "peak_rss_bytes": 94191616,
+          "reaped": true,
+          "reason": null,
+          "returncode": 0,
+          "samples": 5,
+          "self_report_peak_bytes": 35586048,
+          "short_reads": 0,
+          "wait4_ru_maxrss_bytes": 113033216,
+          "wall_seconds": 1.8026087920297869
+        },
+        "returncode": 0,
+        "tag": "coord_exact_control_provably_false",
+        "wall_seconds": 1.932377582998015
+      },
+      "input": {
+        "bytes": 212,
+        "path": "generated/af1162/inputs/coord_exact_control_provably_false.json",
+        "sha256": "a9907ee1d3af1f5450cc39a9c426049ff6f1f546119538e464940ec60e03909e"
+      },
+      "kind": "provably_false",
+      "output": {
+        "bytes": 699,
+        "path": "generated/af1162/outputs/coord_exact_control_provably_false.json",
+        "sha256": "23fc635b49485faa446f59462d247bd9214e952c2e70e3ac5db15e7aef2a703b"
+      },
+      "result": {
+        "algebra": {
+          "branch_status_counts": {
+            "rejected": 81,
+            "underdetermined": 1
+          },
+          "complete_nonzero_multiplier_enumeration": true,
+          "conditional_exclusion": false,
+          "every_trace_independently_replayed": true,
+          "gauge_labels": [
+            0,
+            1
+          ],
+          "modulus": 83,
+          "original_map_subset": [
+            0
+          ],
+          "planted_forced_values_match_true_map": null,
+          "planted_true_multiplier": null,
+          "reference_map": 0,
+          "surviving_multipliers": [
+            82
+          ],
+          "survivor_coordinate_counts": [
+            2
+          ]
+        },
+        "complete": true,
+        "detected_passages": null,
+        "encoding": "EXACT82_THEN_CP",
+        "seconds": 1.3675357909523882,
+        "status": "UNSAT"
+      }
+    }
+  ],
+  "scope": "Original single-reference exact controls retained from their unchanged input/output and child receipts; final all-reference controls are separate.",
+  "status": "PASS"
+}

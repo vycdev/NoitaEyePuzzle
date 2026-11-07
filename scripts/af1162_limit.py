@@ -73,12 +73,16 @@ def supervise(cap, script, args, limit, monitor):
             if peak>limit: reason='MEMORY'
             if time.monotonic()-start>=cap and reason is None: reason='TIME'
             if reason:
-                p.kill(); _,status,usage=os.wait4(p.pid,0)
+                try:os.kill(p.pid,signal.SIGKILL)
+                except ProcessLookupError:pass
+                _,status,usage=os.wait4(p.pid,0)
                 p.returncode=os.waitstatus_to_exitcode(status); break
             time.sleep(.25)
     finally:
         if p.returncode is None:
-            p.kill(); _,status,usage=os.wait4(p.pid,0)
+            try:os.kill(p.pid,signal.SIGKILL)
+            except ProcessLookupError:pass
+            _,status,usage=os.wait4(p.pid,0)
             p.returncode=os.waitstatus_to_exitcode(status)
         os.close(rd)
     exit_peak=int(usage.ru_maxrss) if usage else None
