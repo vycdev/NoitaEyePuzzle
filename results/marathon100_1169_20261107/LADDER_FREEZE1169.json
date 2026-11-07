@@ -1,0 +1,93 @@
+{
+  "Lstar_order": [
+    "R",
+    "M24",
+    "C12",
+    "C24"
+  ],
+  "M24": "Plaintext only at t<24 where all nine ciphertext bodies agree at that clock; all other cells blank",
+  "books_gate_indices": [
+    4,
+    5,
+    6,
+    7
+  ],
+  "calls": {
+    "R_plant0": 900,
+    "null": 600,
+    "plant": 600,
+    "source": 120
+  },
+  "code": [
+    {
+      "bytes": 7701,
+      "path": "scripts/m100_1169_named.py",
+      "sha256": "892b4d3c9dc4a519f4b9aa7d6ce1122f6090c8843efc81cdba0dae102f768817"
+    },
+    {
+      "bytes": 8268,
+      "path": "scripts/m100_1169_models.py",
+      "sha256": "6d3bd55d7c858ae2cbd942c9ed439e8d1a917c056ad3482a7d23ce7aa8267de2"
+    },
+    {
+      "bytes": 831,
+      "path": "scripts/m100_1169_cohort.py",
+      "sha256": "f9837441e88c9a6d092b2e323387a3960a0df32831e0e19b5f095ec242756028"
+    },
+    {
+      "bytes": 9183,
+      "path": "scripts/m100_1169_source.py",
+      "sha256": "fbc2984eb3db9be540b026ad1a4ad6cfad0020cb075e7abfdf2bc9207129a7a3"
+    },
+    {
+      "bytes": 850,
+      "path": "scripts/m100_1169_nulls.py",
+      "sha256": "00314a92494f41c7f9bc74f061e88cffc1419076a4f7471dc903fc88b76343f5"
+    },
+    {
+      "bytes": 9268,
+      "path": "scripts/m100_1169_stage3.py",
+      "sha256": "46d81e783c33d970f320e5bf66ba7cee1c01b8d33bb6aaa83c58fdf6bf833ccd"
+    }
+  ],
+  "first_plant_wall": "A failed first plant makes FULL_POWERED on both impossible; its second plant and nulls are UNRUN_FIRST_PLANT_WALL, not rejected or unreadable. Continue every other rung and design. Remaining time is used for matched-null diagnostics.",
+  "gate": "At most ciphertext-only powered rung, fresh4plants/4nulls, >=3/4 owner successes, all nulls UNSAT. All eight outputs sealed before reveal.",
+  "model": "Four exact phase families plus arbitrary shared83-label naming; only probe survivors enter ladder",
+  "powered": "Both fresh plants >=1007/1027 with joint legal-key residual equivalence and exact physical re-encryption; both strict matched nulls proved UNSAT (a conservative unreadable certificate)",
+  "rungs": [
+    "C24",
+    "C12",
+    "M24",
+    "R"
+  ],
+  "schedule": "Each design in paid-bits rank order, all four first-plant rungs; complete second plant and both nulls immediately only when the first plant passes. Then next design. Stage3boundary is absolute9900awake seconds; no short-cap substitute.",
+  "sealing": "Single-executor procedural sealing, no independent or OS-enforced blindness",
+  "seeds": {
+    "gate": [
+      1169400000,
+      1169400001,
+      1169400002,
+      1169400003
+    ],
+    "gate_nulls": [
+      1169450000,
+      1169450001,
+      1169450002,
+      1169450003
+    ],
+    "nulls": [
+      1169150000,
+      1169150001
+    ],
+    "plants": [
+      1169100000,
+      1169100001
+    ]
+  },
+  "selection": "First exact CP-SAT witness; no language score, book windows or copy equalities in solver",
+  "survivors": [
+    "POLEFIX17",
+    "TOFFOLI19",
+    "TRIADIC17"
+  ]
+}
