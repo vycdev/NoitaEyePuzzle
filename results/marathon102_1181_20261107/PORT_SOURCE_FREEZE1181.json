@@ -1,0 +1,56 @@
+{
+  "before_generation": true,
+  "cap_seconds": 15,
+  "code": {
+    "bytes": 4617,
+    "path": "scripts/m102_1181_port_source.py",
+    "sha256": "66be66088d3a1109294224537a0355e53511d6afa1e6980401248b3ca36495c7"
+  },
+  "copy_score_never_selects_source": true,
+  "nulls": {
+    "ROOKPORT1": [
+      1181158000,
+      1181158001,
+      1181158002,
+      1181158003,
+      1181158004,
+      1181158005,
+      1181158006,
+      1181158007
+    ],
+    "RUNOPORT2": [
+      1181158100,
+      1181158101,
+      1181158102,
+      1181158103,
+      1181158104,
+      1181158105,
+      1181158106,
+      1181158107
+    ]
+  },
+  "plants": {
+    "ROOKPORT1": [
+      1181118000,
+      1181118001,
+      1181118002,
+      1181118003,
+      1181118004,
+      1181118005,
+      1181118006,
+      1181118007
+    ],
+    "RUNOPORT2": [
+      1181118100,
+      1181118101,
+      1181118102,
+      1181118103,
+      1181118104,
+      1181118105,
+      1181118106,
+      1181118107
+    ]
+  },
+  "reason": "Initial arbitrary-bank copy pilots had source-construction caps, not negative copy scores. A chronological physical constraint builder is implemented before complete fresh8pair repeats.",
+  "same_score_rule": "At least6/8 positive S_core>0 and strictly above same-key/source commuting-chart matched null"
+}
