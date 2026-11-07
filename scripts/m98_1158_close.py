@@ -2,7 +2,7 @@
 from m98_1158_models import *
 def main():
     clock('stage5_start');import m98_1158_readability as lm
-    lm.prepare();source_count=chars=held_keys=returned=0;scored=[]
+    lm.prepare();source_count=chars=held_keys=returned=0;scored=[];source_key_seeds=0
     res=read(R/'RESERVATIONS1158.json');bookpins={r['book']:r['normalized'] for r in read(R/'SOURCES1158.json')['books']}
     for bid,p in bookpins.items():assert pin(ROOT/p['path'])==p
     for p in sorted((G/'answers').glob('*.json')):
@@ -22,6 +22,12 @@ def main():
             assert rebuilt==pt
         if p.name.startswith('positive_'):
             assert z['key']==key_draw(n,z['seed']+z['trials']-1)
+        input_path=G/'inputs'/p.name
+        if not input_path.exists():input_path=G/'inputs'/(p.stem+'_source.json')
+        if input_path.exists():
+            spec=read(input_path)
+            if spec.get('key') is not None:assert z['key']==spec['key'];source_key_seeds+=1
+            elif 'seed' in z and 'trials' in z:assert z['key']==key_draw(n,z['seed']+z['trials']-1);source_key_seeds+=1
         source_count+=1;chars+=sum(map(len,pt));scored.append(dict(artifact=str(p.relative_to(ROOT)),A27_v3=lm.score(pt)))
     calls=[json.loads(s) for s in (R/'CHILDREN1158.jsonl').read_text().splitlines()];assert all(r['reaped'] and r['memory_cap_bytes']==6*1024**3 for r in calls)
     # Non-Eye returned selections are independently replayed again. Eye/random
@@ -50,7 +56,7 @@ def main():
             for i in range(64):
                 spec=dict(mode='decode',name=n,ciphertext=random_packet(1158250000+i,kind!='iid'));raw=(json.dumps(spec,indent=2,sort_keys=True)+'\n').encode()
                 p=G/f'inputs/eye_{kind}{i}_{n}.json';assert hashlib.sha256(raw).hexdigest()==emap[str(p.relative_to(ROOT))]['sha256'];random_replays+=1
-    write(R/'REPLAY1158.json',dict(status='PASS',source_packets=source_count,physical_source_characters=chars,uniform_held_key_seed_replays=held_keys,returned_non_Eye_key_replays=returned,random_seed_replays=random_replays,strict_synthetic_null_replays=nullreplays,Eye_parent_null_replays='Four inside Stage4; their receipt reused without reopening Eye files.',source_provenance='EveryG_NATpacket reconstructed exactly from its frozen book/windows. G_FREEpositive keys replay from seed and trial; all source packets independently reencrypt.',returned_Eye_keys='Every complete Stage4return was independently reencrypted before sealing; no originalEyeorEye-derivedfile is reopened here.',blindness='Single executor procedural input/output seals; no independent or OS-enforced evaluator blindness claimed.'))
+    write(R/'REPLAY1158.json',dict(status='PASS',source_packets=source_count,physical_source_characters=chars,uniform_held_key_seed_replays=held_keys,source_key_seed_or_held_key_checks=source_key_seeds,returned_non_Eye_key_replays=returned,random_seed_replays=random_replays,unique_random_strings=128,strict_synthetic_null_replays=nullreplays,Eye_parent_null_replays='Four inside Stage4; their receipt reused without reopening Eye files.',source_provenance='EveryG_NATpacket reconstructed exactly from its frozen book/windows. G_FREEpositive keys replay from seed and trial; all source packets independently reencrypt.',returned_Eye_keys='Every complete Stage4return was independently reencrypted before sealing; no originalEyeorEye-derivedfile is reopened here.',blindness='Single executor procedural input/output seals; no independent or OS-enforced evaluator blindness claimed.'))
     write(R/'RETURNED_TEXT_A27_REPORT1158.json',dict(rows=scored,report_only=True))
     # A clean-directory reproduction is intentionally synthetic only.
     manifest=[]
@@ -90,13 +96,13 @@ def main():
     note.append(f'Replay passes {source_count}source packets/{chars}characters, {held_keys}uniform-key seed replays, {returned}returned non-Eye key replays, {random_replays}random seed replays, and {len(nullreplays)}strict synthetic null replays. Four Eye-parent nulls were replayed inside Stage4. Eye-stage returned keys were independently reencrypted before sealing, and closeout reuses their hashes without reopening the original or cached Eye bytes. The generated manifest records sizes, hashes, seeds, dependencies and reconstruction instructions.\n')
     note.append('No private fixture, scratch search, historical puzzle answer, protected long-job data, other-clone write, game/Steam/save/login, package installation, external research post/contact, unrelated-process intervention, persistent system/power change or power/event-log access occurred. Only fresh public books and authorized Gitdelivery used the network. Shared IDEAS, README, AGENTS, research-map and other pending files were not edited; lane1owns their updates. Owner98%plus proven-equivalence rule is unchanged.\n')
     note.append('Reproduce synthetic packets without an Eye import: `python scripts/m98_1158_reproduce.py --destination generated/m98_1158/reproduction_NEW`. The source inputs and stored window provenance are pinned. Source solver timing/search trajectories are not claimed bitwise stable.\n')
-    nexttask='Test whether one globally keyed projective alphabet composed with a source-driven phase schedule can preserve copied passages without fixed copy coordinates, starting with exact source admission and conditional counting.'
+    nexttask='Build an exact unknown-global-naming consumer for AFFINE17 on synthetic packets, pricing83!aliases and opening-conditioned counts before a fresh pilot.'
     note.append('NEXT: '+nexttask+'\n');(ROOT/'notes/MARATHON98_20261107.md').write_text('\n'.join(note))
     pending=['Marathon98used five unused professional perspectives to screen16proposals, including8new scoped axes; two phase-alphabet models survived exact support and counting. Their sealed source, pilot/gate and single-import Eye outcomes are documented with matched random/null bands; '+('a complete returned Eye text passed the report-only A27v3screen.' if eye['readable_outputs'] else 'no readable Eye text appeared.'),'', '| Tier | Proposal | Hypothesis and test | Result |','|---|---|---|---|']
     for p in read(R/'PROPOSALS1158.json')['proposals']:
         k=next(x for x in kill['rows'] if x['id']==p['id']);er=next((e for e in eye['rows'] if e['id']==p['id']),None)
         status=k['status'] if er is None else f"{er['parent']['status']}; first death{er['parent'].get('first_death')}; conditionalband{er['random']['opening_conditioned']['band95']}"
         pending.append(f"|1|1158-{p['id']} /{p['novelty']}|{p['axis']}; exact support/count/source/consumer as reached.|{status}. [Report](../MARATHON98_20261107.md)|")
-    (ROOT/'notes/pending/step1158_IDEAS_ROWS.md').write_text('\n'.join(pending)+'\n')
+    pending_path=ROOT/'notes/pending/step1158_IDEAS_ROWS.md';pending_path.parent.mkdir(parents=True,exist_ok=True);pending_path.write_text('\n'.join(pending)+'\n')
     clock('stage5_complete',source_replays=source_count,random_replays=random_replays,readable=eye['readable_outputs']);checkpoint('stage5 replay manifests report and sixteen pending Tier1 rows')
 if __name__=='__main__':main()
