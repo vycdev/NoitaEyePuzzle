@@ -1,3 +1,13 @@
+<!-- BEGIN_DAILY_STEP1164 -->
+## Daily summary — November 7, 2026, step 1164
+
+We tested whether accidental extra letters make simple puzzle rules look more complicated than they are.
+Two Eye counts fell inside the simple-rule range, but the first trial and the very small shortened sample left the result unresolved.
+We built and checked a precise search for one rule based on addition and tried it with decreasing amounts of supplied information.
+The recovery attempts finished with 0 successful levels, so the separate test on four fresh practice puzzles was not run.
+The frozen Eye search ran out of time and no readable Eye text appeared, so the next task is a fresh comparison of failed and closing squares.
+<!-- END_DAILY_STEP1164 -->
+
 <!-- BEGIN_DAILY_STEP1163 -->
 ## Daily summary — November 7, 2026, step 1163
 
@@ -26214,3 +26224,25 @@ The TC decoder line rests under the present owner direction; its earlier propose
 |1 / 1163-MTFRANK27 / EXTENSION|move-to-front rank stream; expected copied source blocks to induce shifted noncommuting relabellings.|Ordered support and frozen positive-copy admission as reached.|NOTHING / exact printed-support death; later screens NOT_REACHED.|At most 27 printed labels < 83; no physical decoder or Eye test. [Report](MARATHON99_20261107.md)|
 |1 / 1163-COPYSTRUCT-PILOT|A known copy-making synthetic design should separate from the same-source commuting-chart null.|Eight frozen held-key G_NAT pairs; independent and frozen detectors; seed/physical replay.|UNCLEAR / pilot FAILED; no regrade or admission.|Thresholds8/8; paired wins3/8<6/8; score margins[0,0,0,0,0.092437,0.571429,0,0.764706]; raw-count advantage8/8is posthoc only. [Receipt](../results/marathon99_1163_20261107/COPYSTRUCT_PILOT1163.json)|
 |1 / 1163-ROWCODE83-BRIEF|Reachable independently named graph exits might avoid prior sparse-state obstructions.|Count all distinguishable tables before a fit.|NOTHING / DROP pad-like count; transport remains unproved.|Exact count(81!/55!)^83; log10expected full-packet classes remains positive. This briefing row is outside the14proposals. [Count](../results/marathon99_1163_20261107/ROWCODE83_BRIEF1163.json)|
+
+
+<!-- FOLDED1164 step1166_IDEAS_ROWS.md 55bae1778cef891e757115115abcd087c2ab2537dfa76aeaa818b0120e591a3a -->
+# Step1166
+
+Chronological bank controls are in progress. Eye input remains sealed.
+
+
+<!-- BEGIN_STEP1164 -->
+## Step 1164 — Commuting-chart artefacts and reopened additive puzzle
+
+|Tier|Hypothesis and test|Result and numerical scope|
+|---|---|---|
+|1|Raw noncommutation can be manufactured by maximal detector extensions; freeze C1/C2/N1/N2, eight packets each, two-packet pilot and one detector-only Eye read.|UNCLEAR overall, pilot fails; S_full/S_sq REOPENED. Eye119/128versus C8–273,N15–1063; trimmed2/2versus C0–24,N5–348has insufficient defined squares. True commuting copy-core failures0across16packets/288maps. Matched14–24passageshas only3C/3N; no regrading.|
+|1|Unknown naming plus27letter-dependent Z83translations can be consumed exactly, with paid naming and no-double shifts.|Exact key count56^27×83!,156.7986mechanical+413.8993namingbits; iidlog10E49=147.8992,E1027=-329.0854; opening-conditionedupper=-262.7887. Six complete small key sets,two proved faults,one mutant,two full-key controls pass.|
+|1|Frozen K/C24/C12/Rladder can power the owner gate and one Eye run; compare8iid,8openingrandom and4parentnulls.|[('K', 'WALL'), ('C24', 'WALL'), ('C12', 'WALL'), ('R', 'WALL')];L*=None;gate=NOT_POWERED,counts=[];Eye=CAPPED,certifiedprefix=49;readable=False. CappedsearchesUNKNOWN;no false zero-of-four gate claim.|
+|1|Posthoc failed-minus-closed square count may remove raw-count dependence on many defined comparisons.|UNCLEAR / training diagnostic only:C-1159..-124,N-18..920,gap106on32exposedpackets;Eye reference counts already known. No new Eye run or current verdict change; fresh frozen qualification required.|
+
+[Report](COMMUTE_20261107.md) · [Raw cohort](../results/commute_1164_20261107/COMMUTENULL1164.json) · [Ladder](../results/commute_1164_20261107/LADDER1164.json) · [Eye comparison](../results/commute_1164_20261107/EYE_VERDICTS1164.json).
+
+NEXT: Freeze and validate failed-minus-closed commutation-square counts on a fresh passage-count-matched synthetic cohort before rebuilding COPYSTRUCT2.
+<!-- END_STEP1164 -->

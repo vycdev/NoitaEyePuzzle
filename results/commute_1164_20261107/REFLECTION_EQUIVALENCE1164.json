@@ -1,0 +1,25 @@
+{
+  "Eye_not_read": true,
+  "law": "a maps to26-a; sigma_prime[x]=sigma[(78-x)mod83]; d_prime[a]=-d[26-a]mod83; accumulatedstate maps tos_prime=-s. Every output remains identical and all legal no-double shift domains are preserved.",
+  "proof": "B[26-a]=78-B[a]. Thus sigma_prime[B[26-a]-s]=sigma[B[a]+s]. Negating and renaming every shift preserves this relation by induction. Reflection of the whole bank proves the inverse-image avoidance rule invariant.",
+  "rows": [
+    {
+      "all_shift_domains_legal": true,
+      "case": 0,
+      "characters": 1027,
+      "correct_under_reflected_names": 89,
+      "exact_reencryption": true,
+      "stage": "ladder"
+    },
+    {
+      "all_shift_domains_legal": true,
+      "case": 1,
+      "characters": 1027,
+      "correct_under_reflected_names": 63,
+      "exact_reencryption": true,
+      "stage": "ladder"
+    }
+  ],
+  "scope": "Named-plaintext symmetry of ciphertext feasibility, not an all-text key alias under a fixed named source. COUNTGATEkeycountunchanged. The original frozen first-witness selector is retained; frozenA27v3isreportonly, so no posthoc orientation choice or gate regrading is performed.",
+  "status": "PROVED_AND_REPLAYED"
+}
