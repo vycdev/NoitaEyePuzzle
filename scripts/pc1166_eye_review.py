@@ -35,14 +35,15 @@ def review_call(d,ct,tag,seconds,crib=None,dials=None,support=False):
     if o['status']=='SAT':
         begin=time.monotonic();full=physical_completion(d,o['key'],fullct)
         if full is not None:
-            fp=op if sum(map(len,ct))==1027 else G/f'outputs/{tag}_complete.json'
+            fp=G/f'outputs/{tag}_complete.json'
             full.update(full_input=entry['input'],source_horizon={441:49,882:98,1027:1027}[sum(map(len,ct))],source_prefix_output=result['output']);
-            if fp!=op:write(fp,full)
+            write(fp,full)
             if not cache.exists():write(cache,dict(witness=pin(fp)))
             if kind=='Eye':
                 text='\n'.join(''.join(ABC[a] for a in row) for row in full['plaintext']);p=R/'FULL_WITNESS_REVIEW1166.json';q=read(p) if p.exists() else dict(candidates=[])
-                if not any(v['output']['sha256']==pin(fp)['sha256'] for v in q['candidates']):
-                    q['candidates'].append(dict(host=d['id'],tag=tag,output=pin(fp),call=result,source_horizon=full['source_horizon'],completion_seconds=time.monotonic()-begin,criterion='Coherent connected English/Finnish passage, not isolated words or score alone. Root agent only; no user input.'));write(p,q)
+                digest=hashlib.sha256(text.encode()).hexdigest()
+                if not any(v.get('text_sha256')==digest for v in q['candidates']):
+                    q['candidates'].append(dict(host=d['id'],tag=tag,text_sha256=digest,output=pin(fp),call=result,source_horizon=full['source_horizon'],completion_seconds=time.monotonic()-begin,criterion='Coherent connected English/Finnish passage, not isolated words or score alone. Root agent only; no user input.'));write(p,q)
                     print('FULL_LEGAL_WITNESS_FOR_AGENT_REVIEW',tag,'\n'+text+'\nEND_FULL_LEGAL_WITNESS',flush=True)
     return result
 
