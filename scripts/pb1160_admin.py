@@ -2,6 +2,10 @@ from pb1160_common import *
 if __name__=='__main__':
     if sys.argv[1]=='fetch':
         clock('stage1_sources_before');processes('stage1');o=child([sys.executable,'-B','scripts/pb1160_sources.py'],480,G/'outputs/sources.log');write(R/'SOURCE_CALL1160.json',o);assert o['returncode']==0,o
+    elif sys.argv[1]=='reproduce':
+        o=child([sys.executable,'-B','scripts/pb1160_reproduce.py'],120,G/'outputs/reproduce.log')
+        if o['outer_capped']:o=child([sys.executable,'-B','scripts/pb1160_reproduce.py'],600,G/'outputs/reproduce_rerun.log')
+        assert o['returncode']==0,o
     elif sys.argv[1]=='readability':
         o=child([sys.executable,'-B','scripts/pb1160_readability.py'],120,G/'outputs/readability.log');assert o['returncode']==0,o
     elif sys.argv[1]=='controls':

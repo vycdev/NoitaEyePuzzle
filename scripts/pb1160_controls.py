@@ -69,7 +69,7 @@ def full():
             o=native(d,rung,ct,f'full_{d["id"]}_{rung}',seconds=115,dials=key['dials'],fixed_bank=key['bank'],gauge=False)
             if o['status']=='CAPPED':o=native(d,rung,ct,f'full_{d["id"]}_{rung}_rerun',seconds=595,dials=key['dials'],fixed_bank=key['bank'],gauge=False)
             assert o['status']=='SAT' and o['plaintext']==pt
-            rows.append(dict(host=d['id'],rung=rung,correct=1027,result=o))
+            op=G/f'outputs/full_key_control{len(rows)}.json';write(op,o);rows.append(dict(host=d['id'],rung=rung,correct=1027,output=pin(op),result={k:o[k] for k in ['status','seconds','nodes','rounds','peak_rss_bytes','literal_reencrypts','legal_bank']}))
     write(R/'FULLKEY_CONTROLS1160.json',dict(status='PASS',rows=rows,characters=4108))
 if __name__=='__main__' and sys.argv[1] in ['algebra','full']:globals()[sys.argv[1]]()
 

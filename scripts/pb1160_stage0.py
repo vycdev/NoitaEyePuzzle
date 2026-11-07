@@ -20,6 +20,7 @@ def main():
         head=subprocess.check_output(['git','rev-parse','HEAD'],cwd=root,text=True).strip()
         paths=subprocess.check_output(['git','ls-files','--','results/*/*RESERV*.json','results/*/*SOURCES*.json'],cwd=root,text=True).splitlines()
         for p in paths:
+            if not (re.search(r'(^|_)RESERVATION',Path(p).name) or Path(p).name.startswith('SOURCES')):continue
             if len(Path(p).parts)!=3 or not any(re.search(r'(?<!\d)'+str(n)+r'(?!\d)',p) for n in wanted):continue
             if any(v in p for v in ['tc1159','tcdec3_1159','m69_queue_1082']):continue
             raw=subprocess.check_output(['git','show',head+':'+p],cwd=root);dig=hashlib.sha256(raw).hexdigest();rows.append(dict(lane=lane,path=p,sha256=dig,head=head));coverage.update(n for n in wanted if str(n) in p)
