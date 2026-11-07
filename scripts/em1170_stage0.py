@@ -2,7 +2,8 @@
 from em1170_common import *
 import urllib.request,unicodedata
 def sources():
- paths=subprocess.check_output(['git','ls-tree','-r','--name-only','origin/main','--','results'],text=True).splitlines()
+ paths=subprocess.check_output(['git','ls-files','--','results/*/RESERVATIONS*.json'],text=True).splitlines()
+ paths+=subprocess.check_output(['git','diff','--name-only','HEAD','origin/main','--','results/*/RESERVATIONS*.json'],text=True).splitlines();paths=sorted(set(paths))
  paths=[p for p in paths if re.search(r'/RESERVATIONS\w*\.json$',p) and re.search(r'116[0-9](?:_|/)',p)]
  ids=set();files=[]
  def collect(x,k=''):
@@ -38,7 +39,8 @@ def fold(names):
   p=ROOT/'notes/pending'/name
   if not p.exists():continue
   raw=p.read_bytes();row=pin(p);marker=f'\n\n<!-- FOLDED1170 {name} {row["sha256"]} -->\n'.encode();body+=marker+raw+b'\n';assert body[body.index(marker)+len(marker):][:len(raw)]==raw;rows.append(row);p.unlink()
- ledger.write_bytes(body);write(R/'LEDGER_FOLD1170.json',dict(files=rows,byte_verified=True))
+ if rows:body+=b'<!-- END_FOLDS1170 -->\n'
+ ledger.write_bytes(body);old=read(R/'LEDGER_FOLD1170.json')['files'] if (R/'LEDGER_FOLD1170.json').exists() else [];write(R/'LEDGER_FOLD1170.json',dict(files=old+rows,byte_verified=True))
 def main():
  clock('stage0_start');subprocess.run(['git','fetch','origin','main'],check=True)
  pre=[]

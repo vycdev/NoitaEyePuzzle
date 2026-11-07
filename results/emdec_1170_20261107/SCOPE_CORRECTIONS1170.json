@@ -1,0 +1,10 @@
+{
+  "compile_monitor": "Initial compiler setup used a supervised Python build wrapper; final build wrapper replaces itself with clang so libproc measures the compiler itself. Final compilation and numerical controls will be repeated before fresh plants.",
+  "correction": "The retained stage0 script now uses only results/*/RESERVATIONS*.json pathspecs, including origin additions. No broad scratch/raw/truth search was used.",
+  "numerical_amendment": {
+    "bytes": 1035,
+    "path": "results/emdec_1170_20261107/LM_NUMERICAL_AMENDMENT1170.json",
+    "sha256": "2693dd71bf54342a77c2f675e8d025e6331f878b4ca3185eeb89d37715b61a21"
+  },
+  "stage0_filename_discovery": "The initial stage0 git ls-tree enumerated committed results filenames before filtering reservation metadata. This was broader than the exact-path discovery rule. No historical Eye-answer or Eyeinput contents were opened or hashed; metadata content reads were restricted to1160-1169RESERVATIONS files."
+}

@@ -1,0 +1,18 @@
+{
+  "before_any_1170_plant": true,
+  "before_any_unknown_naming_pilot": true,
+  "code": {
+    "bytes": 7960,
+    "path": "scripts/em1170_hmm.py",
+    "sha256": "732a58cbc6c3e5781caa68f1058a17b2ff7bde9dfdfdad1a955ffa94c37a280e"
+  },
+  "original_freeze_preserved": {
+    "bytes": 4587,
+    "path": "results/emdec_1170_20261107/LM_FREEZE1170.json",
+    "sha256": "8552da348d6f430b6dfdbb7b2011f795b3ae319cef4661ddb9954a8158044707"
+  },
+  "reason": "Probability bookkeeping review: finish Sinkhorn cycles with row normalization so E is an emission distribution; represent exact zero Viterbi probabilities by minus infinity sentinel rather than log1e-300.",
+  "unchanged": "LM, sources, q updates, restarts, iteration counts, annealing, hard decisions, hint order and budgets. Supplied-naming pilot E matrices are fixed permutations and unaffected by final row normalization.",
+  "utc": "2026-11-07T09:44:29.367077+00:00",
+  "validation": "Dense/FFT and true-start controls will be rerun on this final implementation before fresh plants."
+}

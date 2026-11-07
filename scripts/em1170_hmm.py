@@ -9,6 +9,7 @@ from scipy.optimize import linear_sum_assignment
 N=83;A=27;RR=np.arange(1,57);AA=np.arange(A);XX=np.arange(N)
 MINUS=(XX[None,:]-AA[:,None])%N;PLUS=(XX[None,:]+AA[:,None])%N
 def normalize(a):return a/np.maximum(a.sum(axis=-1,keepdims=True),1e-300)
+def safe_log(a):return np.where(a>0,np.log(np.maximum(a,1e-300)),-1e100)
 def naming(key):
  E=np.zeros((N,N));E[(28*np.arange(N))%N,np.array(key['reset'])]=1;return E
 def rtable(key):return (28*np.array(key['shifts'])-AA)%N
@@ -66,7 +67,7 @@ def viterbi_known(ct,q,E,lm,pi,crib):
   if y[0]<A:v[y[0]]=math.log(pi[y[0]])
   if crib[j] and crib[j][0] is not None:v[AA!=crib[j][0]]=-1e100
   for t in range(1,len(row)):
-   tr=transition(q,int((y[t]-y[t-1])%N),lm);z=v[:,None]+np.log(np.maximum(tr,1e-300));p=z.argmax(axis=0);v=z[p,AA];v[tr.sum(axis=0)==0]=-1e100
+   tr=transition(q,int((y[t]-y[t-1])%N),lm);z=v[:,None]+safe_log(tr);p=z.argmax(axis=0);v=z[p,AA];v[tr.sum(axis=0)==0]=-1e100
    if t<len(crib[j]) and crib[j][t] is not None:v[AA!=crib[j][t]]=-1e100
    bp.append(p)
   a=int(v.argmax());text=[a]
@@ -82,7 +83,7 @@ def viterbi_full(ct,q,E,lm,pi,crib):
   cr=np.full(len(row),-1,dtype=np.int32)
   for t,a in enumerate(crib[j]):
    if a is not None:cr[t]=a
-  result=np.zeros(len(row),np.int32);fn(len(row),np.array(row,np.int32),np.ascontiguousarray(np.log(np.maximum(q,1e-300))),np.ascontiguousarray(np.log(np.maximum(E,1e-300))),np.ascontiguousarray(np.log(lm)),np.ascontiguousarray(np.log(pi)),cr,result);out.append(result.tolist())
+  result=np.zeros(len(row),np.int32);fn(len(row),np.array(row,np.int32),np.ascontiguousarray(safe_log(q)),np.ascontiguousarray(safe_log(E)),np.ascontiguousarray(np.log(lm)),np.ascontiguousarray(np.log(pi)),cr,result);out.append(result.tolist())
  return out
 def fit(spec,tag):
  lmfile=np.load(G/'lm.npz');lm=lmfile['lm'];pi=lmfile['pi']
@@ -102,7 +103,7 @@ def fit(spec,tag):
   for iteration in range(iterations):
    ll,qc,ec,posts=(forward_known if known else forward_full)(ct,q,E,lm,pi,crib)
    text=(viterbi_known if known else viterbi_full)(ct,q,E,lm,pi,crib)
-   rec=dict(restart=restart,iteration=iteration,log_likelihood=ll,seconds=time.monotonic()-start,q_mean_entropy=float(-np.sum(q*np.log(np.maximum(q,1e-300)),axis=1).mean()),q_mean_max=float(q.max(axis=1).mean()),naming_mean_max=float(E.max(axis=1).mean()))
+   rec=dict(restart=restart,iteration=iteration,log_likelihood=ll,seconds=time.monotonic()-start,q_mean_entropy=float(-np.sum(q*np.log(np.maximum(q,1e-300)),axis=1).mean()),q_mean_max=float(q.max(axis=1).mean()),naming_mean_max=float(E.max(axis=1).mean()),emission_row_sum_error=float(np.max(abs(E.sum(axis=1)-1))))
    if true:rec.update(correct=sum(a==b for a,b in zip(sum(text,[]),sum(true['plaintext'],[]))),r_correct=int(np.sum(q.argmax(axis=1)+1==tr)),naming_correct=int(np.sum(np.argmax(E,axis=1)==np.argmax(trueE,axis=1))),true_log_likelihood=true_ll)
    records.append(rec)
    with (G/f'outputs/{tag}.iterations.jsonl').open('a') as f:f.write(json.dumps(rec)+'\n')
@@ -116,6 +117,7 @@ def fit(spec,tag):
    if not known:
     ec=np.maximum(ec,0)+(0 if spec.get('true_start') else .01);E=ec**power
     for _ in range(20):E=normalize(E);E=normalize(E.T).T
+    E=normalize(E)
   print('restart',restart,'ll',ll,'elapsed',time.monotonic()-start,flush=True)
  selected=max(candidates,key=lambda x:(x['log_likelihood'],-x['restart']))
  out=dict(status='PROPOSAL',known_naming=known,seconds=time.monotonic()-start,selected=selected,candidates=candidates,trace=records,true_log_likelihood=true_ll,certified=False)
