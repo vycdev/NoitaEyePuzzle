@@ -26115,3 +26115,9 @@ NEXT: Replace array-theory swap links with finite-site bit-vector state constrai
 |2026-11-07 / Tier1 /1159-CONTROL|Finite-site card states remove array propagation overhead while preserving every legal key; compare all six frozen exhaustive key sets, two impossible faults and a disabled-rule mutant.|E1 PASS:6/6 complete key sets and3/3 fault/mutant verdicts; maximum control0.314s/52.141MiB. E2/E3 stop at first passing encoding. [Report](TCDEC3_20261107.md).|
 |2026-11-07 / Tier1 /1159-RESOURCE|Measure full-size known-key and unknown-action TRAIN calls before fresh plants.|Full-key physical replay passes1027cells; initial managed-memory limit exceeded6GiB RSS in a capped pilot. Corrected own-child RSS guard and final reruns pending; no Eye access.|
 <!-- END_STEP1159 -->
+
+
+<!-- STEP1159_STAGE2_CHECKPOINT -->
+| Date / Tier1 / ID | Hypothesis, expected observation and test | Result and scope |
+|---|---|---|
+|2026-11-07 / Tier1 /1159-LADDER-CHECKPOINT|Fresh fixed crib information makes exact TC4 recovery practical.|R0a WALL; R0 WALL; OPEN_L24 WALL; OPEN_L12 WALL; R1_L12 WALL; BLOCK3_R0 WALL; L*=None. No selected text means no correct-character score. No Eye access. [Report](TCDEC3_20261107.md).|
