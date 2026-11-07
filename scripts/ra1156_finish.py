@@ -85,7 +85,51 @@ def report():
   st=rate['stage'];er=[r for r in eye['rows'] if r['stage']==st and r['kind']=='Eye'];nr=[r for r in eye['rows'] if r['stage']==st and r['kind']=='Eye_parent_null'];vals=['/'.join(str(rate[k][v]) for v in ['SAT','UNSAT','CAPPED','UNRUN']) for k in ['iid','opening_conditioned']];lines.append('|'+st+'|'+','.join(f'{r["status"]}/{r["seconds"]:.3f}' for r in er)+'|'+','.join(r['status'] for r in nr)+'|'+'|'.join(vals)+'|')
  lines += ['',f'Readable complete Eye witnesses={sum(r["kind"]=="Eye" for r in eye["readable"])}. **{caps}solver CAPPED calls**, **{outer}outer watchdog caps**; every cap isUNKNOWN, never a rejection. Random unrun is never0/64. A settled UNSAT shared by random text excludes only that frozen key set and supplies no mechanism evidence. COPYexclusion remains conditional on its source premise.','', '## Replay, preservation and delivery','',f'Fresh pilot source/key/ciphertext/null packets, all four Eye-parent nulls and all128random packets replay. Every retained full-size SAT key re-encrypts: **{rp["returned_fullsize_keys"]}keys / {rp["characters"]:,}characters**, with reduced controls checked inline. GENERATED_MANIFEST1156pins retained bulk, dependencies, seed namespaces and regeneration commands. Frozen historical model/encrypter/null/scorer pins and owner recovery gate remain unchanged. No other-clone writes, protected data, game/login access, external research posting, process intervention or system/power setting change. Public Gutenberg fetching and authorized Git delivery only.','', 'One administrative closeout write failed after a Git rebase removed the empty pending directory. The writer now creates that directory; all already-passed scientific replays and outputs are retained without rerunning experiments. Only new ra1156scripts, this report, task results and notes/pending/step1156_IDEAS_ROWS.md are staged. Lane1owns sharedIDEAS/README/AGENTS/maps; no map build runs here. Every stage is checkpointed and pushed after the staged artifact-budget check. No new cipher SIGNAL or Tier2promotion.','', 'NEXT: Derive stronger propagation for latent contact support on a fresh supplied-dial one-rotor plant, using the powered full-plaintext reduction as a control.']
  books=read(R/'SOURCES1156.json')['books'];lines[4:4]=['Fresh public books: calibration '+', '.join(str(b['book']) for b in books[:2])+'; pilot '+', '.join(str(b['book']) for b in books[2:4])+'; gate reserves '+', '.join(str(b['book']) for b in books[4:])+'. All eight IDs are disjoint from the accessible1151/1153/1154/1155reservation census, including unused1155reserves. Gate books are never used for a plant unless the gate is authorized. Titles, primary download URLs and source hashes are in SOURCES1156.json.','']
- (ROOT/'notes/ROTALG_20261107.md').write_text('\n'.join(lines)+'\n')
+ replacements={
+ '# ROTALG — step1156, lane3':'# ROTALG — step 1156, lane 3',
+ 'the10,800second cap':'the 10,800 second cap',
+ 'accessible1151/1153/1154/1155reservation':'accessible 1151/1153/1154/1155 reservation',
+ 'unused1155reserves':'unused 1155 reserves',
+ 'mod83':'mod 83','at most27 (or30)':'at most 27 (or 30)',
+ 'each of5,7,11contacts':'each of 5, 7 and 11 contacts','of11!wirings':'of all 11! wirings',
+ 'and48positive/negative':'and 48 positive/negative','full-size30-contact':'full-size 30-contact',
+ 'one83-cycle':'one cycle of length 83','unchanged1155physical':'unchanged 1155 physical',
+ '866.048838bits':'866.048838 bits','A27COUNTGATE1153price1031.295613bits and1141rules':'A27 COUNTGATE1153 price of 1031.295613 bits and COUNTGATE1141 rules',
+ 'COPYequalities have rankH-C; combine occupancy over Ccomponents with83^-(H-C)':'COPY equalities have rank H-C; combine occupancy over C components with 83^-(H-C)',
+ 'At49cells COPYhas':'At 49 cells COPY has','E1prefix, so rank0':'E1 prefix, so rank 0',
+ 'At1027cells the pinned18passage relations have rank340 and687components':'At 1027 cells the pinned 18 passage relations have rank 340 and 687 components',
+ 'adding72.109934bits for27or74.881310bits for30':'adding 72.109934 bits for 27 or 74.881310 bits for 30',
+ 'smaller thanA':'smaller than A','at49cells':'at 49 cells',
+ 'threshold6statistic':'threshold 6 statistic','correct34/36and35/36':'correct 34/36 and 35/36',
+ '6.994296and9.652826':'6.994296 and 9.652826','exceed6':'exceed 6',
+ 'maxima15.086407and30.402796are':'maxima 15.086407 and 30.402796 are',
+ 'plants,18/18and17/18windows':'plants, 18/18 and 17/18 windows',
+ 'yield0/18and1/18relabelled':'yield 0/18 and 1/18 relabelled',
+ 'only1/112and5/112within-window':'only 1/112 and 5/112 within-window',
+ 'are0/35isomorphs and2/220transported':'are 0/35 isomorphs and 2/220 transported',
+ 'plant1/null1are skipped when plant0caps':'plant 1/null 1 are skipped when plant 0 caps',
+ 'caps are300seconds,600for R2plant0, with10seconds':'caps are 300 seconds, 600 for R2 plant 0, with 10 seconds',
+ 'K2correct':'K2 correct','R2isFULL_POWERED':'R2 is FULL_POWERED',
+ 'RETURNstretch':'The RETURN stretch','at5,7,11,83contacts':'at 5, 7, 11 and 83 contacts',
+ 'simple83cycle relation':'simple 83-cycle relation','RETURNfull-plaintext':'RETURN full-plaintext',
+ 'correct=None':'correct count unavailable','FREEZE1156was':'FREEZE1156 was',
+ 'the933/959framed':'the 933/959 framed','SHA25692163ee334b3dc0d2becc9c2cf2c6b6261235b475ce31744ffa7c3132d64d94f':'SHA-256 `92163ee334b3dc0d2becc9c2cf2c6b6261235b475ce31744ffa7c3132d64d94f`',
+ 'SUPPORT27andSUPPORT30test all1027cells':'SUPPORT27 and SUPPORT30 test all 1027 cells',
+ 'COPYadds':'COPY adds','edges9':'edges 9','isUNKNOWN':'is UNKNOWN',
+ 'never0/64':'never reported as 0/64','COPYexclusion':'COPY exclusion',
+ 'all128random':'all 128 random','GENERATED_MANIFEST1156pins':'GENERATED_MANIFEST1156 pins',
+ 'process intervention':'unrelated process intervention','ra1156scripts':'ra1156 scripts',
+ 'Lane1owns sharedIDEAS':'Lane 1 owns shared IDEAS','Tier2promotion':'Tier 2 promotion',
+ }
+ text='\n'.join(lines)+'\n'
+ for a,b in replacements.items():text=text.replace(a,b)
+ text=re.sub(r'(\d+)(solver|outer|keys|characters)\b',r'\1 \2',text)
+ text=re.sub(r'(above threshold|connected consistent|max>=Eye)(\d+/\d+)',r'\1 \2',text)
+ text=text.replace('R2FULL_POWERED=False','R2 FULL_POWERED=False')
+ text=text.replace('## Synthetic recovery ladder','## Synthetic recovery ladder\n\nThe standing owner rule requires at least 3 of 4 fresh cases with at least 98% correct characters, legal-key certification for every residual difference, exact re-encryption of every message, and unreadable matched nulls. No gate cases were generated because the ciphertext-only pilot was not powered.')
+ receipts='Receipts: [algebra](../results/rotalg_1156_20261107/ALGEBRA1156.json), [ladder](../results/rotalg_1156_20261107/LADDER1156.json), [freeze](../results/rotalg_1156_20261107/FREEZE1156.json), [Eye verdicts](../results/rotalg_1156_20261107/EYE_VERDICTS1156.json), [replay](../results/rotalg_1156_20261107/SEED_REPLAY1156.json), [key verification](../results/rotalg_1156_20261107/REENCRYPTION1156.json), [manifest](../results/rotalg_1156_20261107/GENERATED_MANIFEST1156.json).'
+ text=text.replace('NEXT:',receipts+'\n\nNEXT:')
+ (ROOT/'notes/ROTALG_20261107.md').write_text(text)
  pending=['# Step1156 Tier1 handoff','', 'The bank-eliminated forward-rotor solver recovers both supplied-plaintext plants exactly, while the frozen phase pilot fails its matched-null threshold. The crib/ciphertext-only ladder, one frozen Eye test, exact verdicts and explicitly capped or unrun calibration counts are recorded below; no readable Eye text appeared.','', '| Tier / ID | Hypothesis and test | Result | Numerical receipt |','|---|---|---|---|']
  for r in lad['rungs']:pending.append(f'|Tier1 /1156-{r["rung"]}|Bank-eliminated one-forward-rotor odometer; fresh prose/copy plants and matched nulls.|{r["status"]}; {r["solved"]}/{r["attempted"]}powered plants.|'+','.join(str(p.get('correct','CAPPED')) for p in r['plants'])+' correct/1027; [report](../ROTALG_20261107.md).|')
  pending += [f'|Tier1 /1156-PHASE|Frozen equal-phase coincidence threshold6;2plants/2nulls, then Eye+4parent+128random.|PHASE_WEAK; no inferred dial use.|2/2true vectors,2/2null threshold crossings; Eye max{ep["Eye"]["max_z"]:.6f}; [phase](../../results/rotalg_1156_20261107/EYE_PHASE1156.json).|',f'|Tier1 /1156-EYE|Exact whole-packet SUPPORT27/30and conditional literalCOPY, after pushedFREEZE.|UNCLEAR unless exact verdict stated; no readable Eye output.|{caps}solver caps; [verdicts](../../results/rotalg_1156_20261107/EYE_VERDICTS1156.json).|']
