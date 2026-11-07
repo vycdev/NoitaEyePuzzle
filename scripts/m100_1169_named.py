@@ -37,13 +37,18 @@ def build(name,ct,crib=None,supplied_sigma=None,supplied_key=None,restricted=Non
             for v,z in zip(k,supplied_key[j]):model.add(v==z)
         if restricted is not None:model.add_allowed_assignments(k,restricted[j])
         keys.append(k)
-    pt=[];iv0=[0]+[pow(x,81,83) for x in range(1,83)]
+    pt=[];source_cache={};distinct_groups=collections.defaultdict(list);iv0=[0]+[pow(x,81,83) for x in range(1,83)]
     toffoli=[[k,a,value('TOFFOLI19',[k,0],B[a])] for k in range(64) for a in range(27)]
     digit_tables=[[[k,a,PERMS[k][B[a]//3**d%3]] for k in range(6) for a in range(27)] for d in range(4)]
     for b,row in enumerate(ct):
         chars=[];C=list(chart(b));inverse=[C.index(g) for g in range(83)]
         for t,g in enumerate(row):
-            j=phase(name,b,t);k=keys[j];a=model.new_int_var(0,26,f'a{b}_{t}');chars.append(a)
+            j=phase(name,b,t);k=keys[j];context=(j,-1 if t<49 else b,g)
+            if context in source_cache:
+                a=source_cache[context];chars.append(a)
+                if crib is not None and t<len(crib[b]) and crib[b][t] is not None:model.add(a==crib[b][t])
+                continue
+            a=model.new_int_var(0,26,f'a{b}_{t}');source_cache[context]=a;distinct_groups[context[:2]].append(a);chars.append(a)
             if crib is not None and t<len(crib[b]) and crib[b][t] is not None:model.add(a==crib[b][t])
             x=model.new_int_var(0,82,f'x{b}_{t}');model.add_element(a,list(B),x)
             r=Q[g]
@@ -67,6 +72,7 @@ def build(name,ct,crib=None,supplied_sigma=None,supplied_key=None,restricted=Non
                 d=model.new_int_var(0,82,f'pole{b}_{t}');model.add_modulo_equality(d,x-k[0]+83,83);model.add_element(d,iv0,z)
             model.add_modulo_equality(r,z+k[-1],83)
         pt.append(chars)
+    for group in distinct_groups.values():model.add_all_different(group)
     return model,Q,keys,pt
 
 def solve_once(name,ct,crib,seconds,supplied_sigma=None,supplied_key=None,restricted=None):

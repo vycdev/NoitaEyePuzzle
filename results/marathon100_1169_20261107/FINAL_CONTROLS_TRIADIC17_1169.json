@@ -1,0 +1,270 @@
+{
+  "complete_reduced_key_sets": [
+    {
+      "actual_keys": 1,
+      "case": 0,
+      "enumerated_complete_keys": 9,
+      "expected_keys": 1,
+      "passed": true
+    },
+    {
+      "actual_keys": 0,
+      "case": 1,
+      "enumerated_complete_keys": 9,
+      "expected_keys": 0,
+      "passed": true
+    },
+    {
+      "actual_keys": 1,
+      "case": 2,
+      "enumerated_complete_keys": 9,
+      "expected_keys": 1,
+      "passed": true
+    },
+    {
+      "actual_keys": 0,
+      "case": 3,
+      "enumerated_complete_keys": 9,
+      "expected_keys": 0,
+      "passed": true
+    },
+    {
+      "actual_keys": 1,
+      "case": 4,
+      "enumerated_complete_keys": 9,
+      "expected_keys": 1,
+      "passed": true
+    },
+    {
+      "actual_keys": 0,
+      "case": 5,
+      "enumerated_complete_keys": 9,
+      "expected_keys": 0,
+      "passed": true
+    }
+  ],
+  "id": "TRIADIC17",
+  "mutant": {
+    "output": {
+      "complete": true,
+      "empty_phase": 0,
+      "first_death": 1,
+      "seconds": 0.014954207988921553,
+      "solved_horizon": 0,
+      "status": "UNSAT"
+    },
+    "rule": "Disabled phase0 output emits a site outside its supplied legal bank"
+  },
+  "proved_faults": [
+    {
+      "output": {
+        "complete": true,
+        "empty_phase": 0,
+        "first_death": 2,
+        "seconds": 0.0011537919635884464,
+        "solved_horizon": 1,
+        "status": "UNSAT"
+      },
+      "rule": "Same named letter and reset phase cannot emit two distinct glyphs"
+    },
+    {
+      "output": {
+        "complete": true,
+        "empty_phase": 0,
+        "first_death": 2,
+        "seconds": 0.0012500830343924463,
+        "solved_horizon": 1,
+        "status": "UNSAT"
+      },
+      "rule": "Two distinct named letters cannot share one output under a permutation"
+    }
+  ],
+  "seconds": 3.261506790993735,
+  "source": {
+    "bytes": 49851,
+    "path": "generated/m100_1169/admission/TRIADIC17_NAT.json",
+    "sha256": "2aab22ce201c7f8f442952b70d203ecfb7832d42185a0d8aaedc04ccd0d42598"
+  },
+  "status": "PASS",
+  "supplied_key": {
+    "correct": 1027,
+    "exact_reencryption": true,
+    "key": [
+      [
+        1,
+        3,
+        2,
+        1,
+        65
+      ],
+      [
+        1,
+        1,
+        0,
+        0,
+        76
+      ],
+      [
+        0,
+        2,
+        2,
+        2,
+        69
+      ],
+      [
+        4,
+        1,
+        5,
+        3,
+        42
+      ],
+      [
+        3,
+        3,
+        0,
+        5,
+        41
+      ],
+      [
+        0,
+        2,
+        2,
+        1,
+        55
+      ],
+      [
+        4,
+        4,
+        1,
+        4,
+        5
+      ],
+      [
+        0,
+        1,
+        3,
+        4,
+        39
+      ],
+      [
+        2,
+        5,
+        2,
+        3,
+        25
+      ],
+      [
+        2,
+        5,
+        5,
+        5,
+        49
+      ],
+      [
+        2,
+        3,
+        5,
+        4,
+        76
+      ],
+      [
+        5,
+        2,
+        5,
+        0,
+        0
+      ],
+      [
+        1,
+        2,
+        0,
+        4,
+        9
+      ],
+      [
+        4,
+        1,
+        1,
+        1,
+        71
+      ],
+      [
+        4,
+        2,
+        1,
+        1,
+        75
+      ],
+      [
+        2,
+        1,
+        4,
+        1,
+        37
+      ],
+      [
+        5,
+        0,
+        4,
+        0,
+        68
+      ]
+    ],
+    "solved_horizon": 1027,
+    "total": 1027
+  },
+  "unknown_naming_cp": {
+    "complete_reduced_oracles": [
+      {
+        "case": 0,
+        "complete_paid_keys": 18,
+        "cp_keys": 2,
+        "oracle_keys": 2,
+        "passed": true
+      },
+      {
+        "case": 1,
+        "complete_paid_keys": 18,
+        "cp_keys": 2,
+        "oracle_keys": 2,
+        "passed": true
+      },
+      {
+        "case": 2,
+        "complete_paid_keys": 18,
+        "cp_keys": 1,
+        "oracle_keys": 1,
+        "passed": true
+      }
+    ],
+    "full_supplied_key": {
+      "branches": 0,
+      "correct": 1027,
+      "exact_reencryption": true,
+      "seconds": 0.7519909999682568,
+      "status": "SAT"
+    },
+    "proved_faults": [
+      {
+        "branches": 0,
+        "cells": 2,
+        "conflicts": 0,
+        "cp_status": "INFEASIBLE",
+        "model_constraints": 24,
+        "model_variables": 184,
+        "seconds": 0.009243874985259026,
+        "status": "UNSAT"
+      },
+      {
+        "branches": 0,
+        "cells": 2,
+        "conflicts": 0,
+        "cp_status": "INFEASIBLE",
+        "model_constraints": 14,
+        "model_variables": 176,
+        "seconds": 0.009255999990273267,
+        "status": "UNSAT"
+      }
+    ]
+  }
+}

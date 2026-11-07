@@ -1,0 +1,219 @@
+{
+  "complete_reduced_key_sets": [
+    {
+      "actual_keys": 1,
+      "case": 0,
+      "enumerated_complete_keys": 9,
+      "expected_keys": 1,
+      "passed": true
+    },
+    {
+      "actual_keys": 0,
+      "case": 1,
+      "enumerated_complete_keys": 9,
+      "expected_keys": 0,
+      "passed": true
+    },
+    {
+      "actual_keys": 1,
+      "case": 2,
+      "enumerated_complete_keys": 9,
+      "expected_keys": 1,
+      "passed": true
+    },
+    {
+      "actual_keys": 0,
+      "case": 3,
+      "enumerated_complete_keys": 9,
+      "expected_keys": 0,
+      "passed": true
+    },
+    {
+      "actual_keys": 1,
+      "case": 4,
+      "enumerated_complete_keys": 9,
+      "expected_keys": 1,
+      "passed": true
+    },
+    {
+      "actual_keys": 0,
+      "case": 5,
+      "enumerated_complete_keys": 9,
+      "expected_keys": 0,
+      "passed": true
+    }
+  ],
+  "id": "POLEFIX17",
+  "mutant": {
+    "output": {
+      "complete": true,
+      "empty_phase": 0,
+      "first_death": 1,
+      "seconds": 0.019320832972880453,
+      "solved_horizon": 0,
+      "status": "UNSAT"
+    },
+    "rule": "Disabled phase0 output emits a site outside its supplied legal bank"
+  },
+  "proved_faults": [
+    {
+      "output": {
+        "complete": true,
+        "empty_phase": 0,
+        "first_death": 2,
+        "seconds": 0.00013154203770682216,
+        "solved_horizon": 1,
+        "status": "UNSAT"
+      },
+      "rule": "Same named letter and reset phase cannot emit two distinct glyphs"
+    },
+    {
+      "output": {
+        "complete": true,
+        "empty_phase": 0,
+        "first_death": 2,
+        "seconds": 0.00012095901183784008,
+        "solved_horizon": 1,
+        "status": "UNSAT"
+      },
+      "rule": "Two distinct named letters cannot share one output under a permutation"
+    }
+  ],
+  "seconds": 3.6488417080254294,
+  "source": {
+    "bytes": 49471,
+    "path": "generated/m100_1169/admission/POLEFIX17_NAT.json",
+    "sha256": "58a06350f31d9a056b191bd295358206a5ca946bf81bbfe35529de17190d8a4f"
+  },
+  "status": "PASS",
+  "supplied_key": {
+    "correct": 1027,
+    "exact_reencryption": true,
+    "key": [
+      [
+        66,
+        15
+      ],
+      [
+        30,
+        27
+      ],
+      [
+        75,
+        49
+      ],
+      [
+        2,
+        63
+      ],
+      [
+        36,
+        72
+      ],
+      [
+        2,
+        32
+      ],
+      [
+        67,
+        59
+      ],
+      [
+        16,
+        33
+      ],
+      [
+        62,
+        48
+      ],
+      [
+        76,
+        20
+      ],
+      [
+        8,
+        36
+      ],
+      [
+        1,
+        71
+      ],
+      [
+        76,
+        48
+      ],
+      [
+        36,
+        13
+      ],
+      [
+        0,
+        66
+      ],
+      [
+        16,
+        81
+      ],
+      [
+        57,
+        79
+      ]
+    ],
+    "solved_horizon": 1027,
+    "total": 1027
+  },
+  "unknown_naming_cp": {
+    "complete_reduced_oracles": [
+      {
+        "case": 0,
+        "complete_paid_keys": 18,
+        "cp_keys": 4,
+        "oracle_keys": 4,
+        "passed": true
+      },
+      {
+        "case": 1,
+        "complete_paid_keys": 18,
+        "cp_keys": 0,
+        "oracle_keys": 0,
+        "passed": true
+      },
+      {
+        "case": 2,
+        "complete_paid_keys": 18,
+        "cp_keys": 2,
+        "oracle_keys": 2,
+        "passed": true
+      }
+    ],
+    "full_supplied_key": {
+      "branches": 0,
+      "correct": 1027,
+      "exact_reencryption": true,
+      "seconds": 0.3495460000121966,
+      "status": "SAT"
+    },
+    "proved_faults": [
+      {
+        "branches": 0,
+        "cells": 2,
+        "conflicts": 0,
+        "cp_status": "INFEASIBLE",
+        "model_constraints": 12,
+        "model_variables": 125,
+        "seconds": 0.008552834042347968,
+        "status": "UNSAT"
+      },
+      {
+        "branches": 0,
+        "cells": 2,
+        "conflicts": 0,
+        "cp_status": "INFEASIBLE",
+        "model_constraints": 8,
+        "model_variables": 121,
+        "seconds": 0.010906458017416298,
+        "status": "UNSAT"
+      }
+    ]
+  }
+}
