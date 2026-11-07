@@ -1,0 +1,471 @@
+{
+  "FULL_POWERED": "Both freshplants >=1007/1027, every residual has two legal full exact reencryption witnesses; both matchednulls complete and not readable under frozenA27v3.",
+  "Lstar_order": [
+    "R",
+    "M24",
+    "C12",
+    "C24"
+  ],
+  "binaries": [
+    {
+      "bytes": 117520,
+      "path": "generated/lp1180/lp1180_solver",
+      "sha256": "73394afa0871e01a36189cfdc89b6c60629af90f4c0c927dbbaf52fd460a01c8"
+    },
+    {
+      "bytes": 97568,
+      "path": "generated/lp1180/lp1180_affine",
+      "sha256": "28888e8cf5364f669c01b8020accda10cca99641281430425be546223f083a66"
+    }
+  ],
+  "cap_each": 900,
+  "caps": {
+    "R": 900,
+    "crib": 600,
+    "plants_equal_nulls": true
+  },
+  "code": [
+    {
+      "bytes": 6805,
+      "path": "scripts/lp1180_common.py",
+      "sha256": "00f658c34597a9da4e8c9bb1bfe297d2d97186a5276ab485bf9bf40fe35d71b4"
+    },
+    {
+      "bytes": 4149,
+      "path": "scripts/lp1180_model.py",
+      "sha256": "a706e315aba26f5436005c70f1f25d0dd11d559423335e65ec4cfdec57a0a39a"
+    },
+    {
+      "bytes": 2010,
+      "path": "scripts/lp1180_static.py",
+      "sha256": "85f55d8201c682c75bdf8543249cb87ca20cb5643608dc0aa7051e375e457b76"
+    },
+    {
+      "bytes": 2627,
+      "path": "scripts/lp1180_driver.py",
+      "sha256": "2df5a30e289039c7d8f09d09a2ccd9dbf6664926752c283d96379803a9e5f4a9"
+    },
+    {
+      "bytes": 4947,
+      "path": "scripts/lp1180_solver.cpp",
+      "sha256": "3d76282926434dcd0ae3cad21793adf8a58651a5ae5e73c59af716072889f467"
+    },
+    {
+      "bytes": 12623,
+      "path": "scripts/lp1180_affine.cpp",
+      "sha256": "9ae7942977ccaea0075e0a5cd26f098a42eb4805f74d6412b8cac7a869bafccf"
+    },
+    {
+      "bytes": 6160,
+      "path": "scripts/lp1180_afbuild.py",
+      "sha256": "fea95fcce7e115d8c2b2bc3f0f04cd9b6cba4549498ee037648cf6f93443fa2e"
+    },
+    {
+      "bytes": 2813,
+      "path": "scripts/lp1180_source_gac.py",
+      "sha256": "6561733738674d5dc27f0cf45f4b373bec6f8e9164934412405812a0a6483450"
+    },
+    {
+      "bytes": 1186,
+      "path": "scripts/lp1180_afsource.py",
+      "sha256": "50dadeca55f3704dcd4eb79b0c22eecab963e2d38aca083c3f6a276bb474c4b5"
+    },
+    {
+      "bytes": 424,
+      "path": "scripts/lp1180_packetize.py",
+      "sha256": "1dcf20c488d474a594899bb561de586be6077c9c182cf496e21c5266ca281caa"
+    },
+    {
+      "bytes": 698,
+      "path": "scripts/lp1180_null.py",
+      "sha256": "f4792677af4953cf1ee258f8f3f2bcb525364e54fd8f7a2452a8c31203ac2cd2"
+    },
+    {
+      "bytes": 1106,
+      "path": "scripts/lp1180_readability.py",
+      "sha256": "7270a0ed4f09ec60669d88354cf82fae117ea99f2e8f3c9d36a35c4ffe9a1301"
+    },
+    {
+      "bytes": 6654,
+      "path": "scripts/lp1180_stage3.py",
+      "sha256": "29cc3fee29dc37c1415f269b1507cd663066981a1bb8da8f9044fc75192c33c5"
+    },
+    {
+      "bytes": 4329,
+      "path": "scripts/lp1180_stage4.py",
+      "sha256": "718f11a830b14edd8ff333471771c5bf56976b763f0cad1957753b5493b0c04a"
+    },
+    {
+      "bytes": 1807,
+      "path": "scripts/lp1180_extend.py",
+      "sha256": "2db9d5455b7fc65cdc00db3b8f7b222129ae9a0c4242bd4002fefcf12959fb53"
+    }
+  ],
+  "crib": "C24/C12 first24/12letters perbody, M24 only first24cells with all9glyphs equal; R no plaintext or naming.",
+  "equal_caps_new1968": true,
+  "exact_alias_proof": {
+    "bytes": 1700,
+    "path": "results/letterphase_1180_20261107/AF_ALIAS_COMPLETE1180.json",
+    "sha256": "ec64d198bd0636d1f6b11e1f6f6c7c7c2fd637d8699835bf1637e86dd8ec74f9"
+  },
+  "gate_rule": ">=3of4 with>=1007/1027 correct, all residuals certified by two legal complete reencryption witnesses; all4 matched nulls complete and not readable. A differing witness proves nontrivial plaintext equivalence; unique plaintext needs exact recovery.",
+  "inherited_code": [
+    {
+      "bytes": 10295,
+      "path": "scripts/pw1176_solver.cpp",
+      "sha256": "34e182902c9de9bce9a97fd4e6ae1c02b13a75ed7a8b452dd3470318eeb5115d"
+    },
+    {
+      "bytes": 9183,
+      "path": "scripts/m101_1175_source.py",
+      "sha256": "5cea46a56f1d131235a8195420d023a0d2f5c01ab56e85dd916f72ebcb0b63a6"
+    },
+    {
+      "bytes": 2708,
+      "path": "scripts/rt1065_native.cpp",
+      "sha256": "29e8274e024695fb864fe263bcb939b6fc5ea1a7d2c768db2b397c97a25b7681"
+    }
+  ],
+  "model": {
+    "alias_semantics": "Identical named-plaintext encoders modulo one arbitrary commonS83 naming, over every legal9-body source text and all legal body offsets. Plaintext-renaming aliases in ciphertext-only observations are equivalence ambiguities, not identical named encoders.",
+    "base": "PROUHET13",
+    "body_offsets": [
+      [
+        0,
+        1,
+        2,
+        3
+      ],
+      [
+        0,
+        1,
+        2,
+        3
+      ],
+      [
+        0,
+        1,
+        2,
+        3
+      ],
+      [
+        0,
+        1,
+        2,
+        3
+      ],
+      [
+        0,
+        1,
+        2,
+        3
+      ],
+      [
+        0
+      ],
+      [
+        0
+      ],
+      [
+        0
+      ],
+      [
+        0
+      ]
+    ],
+    "counting_caveat": "First-moment paid-key union-count crossover, not a prediction theorem for median first death. Aliases and repeated-symbol conflicts can make the actual horizon much earlier.",
+    "counting_first_death_estimate": 275.6153757302468,
+    "development_rationale": "Initial2^28tuple family median170<250. Reallocate late-body offset bits to all nonzero multipliers and all bijective source powers; base family remains included. Selection uses synthetic controls only, before final decoder freeze.",
+    "engine": "CPP",
+    "family": "AF",
+    "first_moment_crossover": 275.6153757302468,
+    "mechanical_paid_bits": 32.63948203157353,
+    "mechanical_schedules": 6690570240,
+    "multipliers": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70,
+      71,
+      72,
+      73,
+      74,
+      75,
+      76,
+      77,
+      78,
+      79,
+      80,
+      81,
+      82
+    ],
+    "naming": "One arbitrary common S83 glyph permutation",
+    "naming_paid_bits": 413.8993006704089,
+    "offsets": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "periods": [
+      13,
+      17,
+      19,
+      23
+    ],
+    "post49": "phase=(t-ALIGN[b]+offset[b])modP; inherited public body chart",
+    "powers": [
+      1,
+      3,
+      5,
+      7,
+      9,
+      11,
+      13,
+      15,
+      17,
+      19,
+      21,
+      23,
+      25,
+      27,
+      29,
+      31,
+      33,
+      35,
+      37,
+      39,
+      43,
+      45,
+      47,
+      49,
+      51,
+      53,
+      55,
+      57,
+      59,
+      61,
+      63,
+      65,
+      67,
+      69,
+      71,
+      73,
+      75,
+      77,
+      79,
+      81
+    ],
+    "pre49": "phase=t modP, identical for all bodies",
+    "rank": "Raw k0..15; exact canonical rank/shift quotient k0..5",
+    "ranks": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "revision": 2,
+    "shift_mode": "shared",
+    "shifts": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70,
+      71,
+      72,
+      73,
+      74,
+      75,
+      76,
+      77,
+      78,
+      79,
+      80,
+      81,
+      82
+    ],
+    "shrink": 0,
+    "source_order": "abcdefghijklmnopqrstuvwxyz ",
+    "source_sites": "u*(a+1)^e+c mod83; one sharedc",
+    "steps": [
+      1
+    ],
+    "target": 250,
+    "total_paid_bits": 446.5387827019824
+  },
+  "readability": {
+    "code": [
+      {
+        "bytes": 2150,
+        "path": "scripts/fs1076_readability.py",
+        "sha256": "00d66307eba842b27849dad85e87804375ab30a263c45361f31f7f29c3dabaec"
+      },
+      {
+        "bytes": 4550,
+        "path": "scripts/m74g_1014_v3.py",
+        "sha256": "04cc3e5a984e9a794178cfe67ced0d935f789912bf209a266d413e88de7b9696"
+      }
+    ],
+    "model": {
+      "bytes": 4251656,
+      "path": "generated/lp1180/lm27.npy",
+      "sha256": "80e170ca40f8420c3098cf767158461e2ac0fc6bc856ca96decd92b19a95f1db"
+    },
+    "rule": {
+      "bytes": 1802,
+      "path": "results/marathon101_1175_20261107/READABILITY1175.json",
+      "sha256": "952044041bc739452ffc98348f2d33d7140798ab8283e728a7405984a32437e3"
+    }
+  },
+  "rung": "R",
+  "rungs": [
+    "C24",
+    "C12",
+    "M24",
+    "R"
+  ],
+  "sealing": "Separate answer/crib/input/output files; all8gateoutputs sealed before any grading. Single executor procedural separation only, no OS enforced or independent evaluator blindness.",
+  "search": "Exact finite deterministic order, no language score guided solver.",
+  "seeds": {
+    "bytes": 54549,
+    "path": "results/letterphase_1180_20261107/RESERVATIONS1180.json",
+    "sha256": "9429b6d580f44e36cdae4a7a2dd8e853bdda390b26760694b106269efccbe547"
+  },
+  "selected": "AF",
+  "source": "Held uniform selected-family key, independentS83 naming; fresh public natural4..7windows under frozen opening/copy plaintext geometry, no-double/all83/flat conditioning. No decoder/source survival selection."
+}
