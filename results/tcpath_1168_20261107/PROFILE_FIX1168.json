@@ -1,0 +1,177 @@
+{
+  "after_binary": {
+    "bytes": 323064,
+    "path": "generated/tp1168/native",
+    "sha256": "faa959c81e3ded1bb130abacf64c50ea277d5b5afae78db8a2319698a645704d"
+  },
+  "after_source": {
+    "bytes": 17939,
+    "path": "scripts/tp1168_native.cpp",
+    "sha256": "d065849513fefb26cd81190f25d068e2887037a3ab6a0139384122376ebbb02b"
+  },
+  "before_binary": {
+    "bytes": 301336,
+    "path": "generated/tp1168/native_v0",
+    "sha256": "9b09bed007f13f00282b8d3a700ca58d80ae23c07b8c51e762232a23208c8507"
+  },
+  "before_source": {
+    "bytes": 13888,
+    "path": "generated/tp1168/native_v0.cpp",
+    "sha256": "dd065f94cd7f2cb2c900ce31191736143c284fcbffd7e5e5a3524d9f1b37cf94"
+  },
+  "build_seconds": 11.865635207970627,
+  "development": {
+    "bytes": 8336,
+    "path": "results/tcpath_1168_20261107/DEVELOPMENT1168.json",
+    "sha256": "c0e980d142101bd681e754861e5d33c11e422ed8f128e6614c53ee3bc80fbbf7"
+  },
+  "diagnosis": "Whole endpoint enumeration after sparse card-path information: about0.08\u20130.12nodes/s and5\u20137cell first-group replay horizons after300seconds.",
+  "rerun": [
+    {
+      "input": {
+        "bytes": 20945,
+        "path": "generated/tp1168/inputs/A_profiled_dev0.json",
+        "sha256": "2482ce9e55f1adfdd8eb663f73f79412681433eb13d8d63076aac5851e0077d6"
+      },
+      "output": {
+        "bytes": 1100,
+        "path": "generated/tp1168/outputs/A_profiled_dev0.json",
+        "sha256": "1582ac432c6993456be2668cf8faa3c6fc6e192e68372985be8b411ec5adcc31"
+      },
+      "peak_rss_bytes": 688717824,
+      "progress": {
+        "Knuth_samples": [],
+        "action_domain_sizes": [
+          1,
+          5580533,
+          3283,
+          5392449,
+          5426658,
+          5541023,
+          5356428,
+          4867475,
+          1,
+          5606956,
+          5600366,
+          5039642,
+          5540992,
+          1,
+          1,
+          5573878,
+          5587145,
+          2954,
+          9429,
+          1,
+          1,
+          5597071,
+          5593701,
+          5596993,
+          1,
+          5606956,
+          688
+        ],
+        "candidate_filters": 320119780,
+        "elapsed_seconds": 597.141736208,
+        "failures": 42,
+        "horizon_scope": "Maximum physically replayed prefix under a search branch; not a certified full-packet solution or entailed root prefix.",
+        "instantiated_prefix_horizon_per_body": [
+          5,
+          5,
+          5,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        "maximum_search_depth": 73,
+        "nodes": 117,
+        "nodes_per_second": 0.19593338394395912,
+        "nogoods": 43,
+        "peak_rss_bytes": 688717824,
+        "phase": "native_search",
+        "propagation_checks": 553
+      },
+      "reason": "TIME",
+      "seconds": 600.2553531670128,
+      "status": "CAPPED",
+      "tag": "A_profiled_dev0",
+      "witnesses": 0
+    },
+    {
+      "input": {
+        "bytes": 20935,
+        "path": "generated/tp1168/inputs/A_profiled_dev1.json",
+        "sha256": "01a599c43db8b32848cc07260e891e49ee88d350aec72b6c7561afe0418eec67"
+      },
+      "output": {
+        "bytes": 1074,
+        "path": "generated/tp1168/outputs/A_profiled_dev1.json",
+        "sha256": "a40640b980b35427691ffcf851ea3f254b0b027081aa7b6fd27fb730b56af3ce"
+      },
+      "peak_rss_bytes": 738623488,
+      "progress": {
+        "Knuth_samples": [],
+        "action_domain_sizes": [
+          1,
+          5426695,
+          5374721,
+          7130,
+          1,
+          5046822,
+          1,
+          66,
+          1,
+          5606956,
+          249888,
+          3069,
+          1,
+          1,
+          220051,
+          5237445,
+          5606956,
+          2052,
+          1,
+          1,
+          169410,
+          3088,
+          1,
+          5593728,
+          5417026,
+          5606956,
+          1
+        ],
+        "candidate_filters": 679721556,
+        "elapsed_seconds": 598.47039325,
+        "failures": 33,
+        "horizon_scope": "Maximum physically replayed prefix under a search branch; not a certified full-packet solution or entailed root prefix.",
+        "instantiated_prefix_horizon_per_body": [
+          7,
+          7,
+          7,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3
+        ],
+        "maximum_search_depth": 74,
+        "nodes": 130,
+        "nodes_per_second": 0.21722043839064908,
+        "nogoods": 55,
+        "peak_rss_bytes": 738623488,
+        "phase": "native_search",
+        "propagation_checks": 911
+      },
+      "reason": "TIME",
+      "seconds": 600.3024264999549,
+      "status": "CAPPED",
+      "tag": "A_profiled_dev1",
+      "witnesses": 0
+    }
+  ],
+  "single_fix": "Split a large action domain into two exhaustive disjoint subsets, propagate both; resume exact endpoints at<=32.",
+  "status": "CONTROLS_PASS"
+}

@@ -1,0 +1,456 @@
+{
+  "fault_premises": [
+    "At reset identical source letter must emit identical glyph.",
+    "Exact no-double rule forbids adjacent equal glyphs for every next source letter."
+  ],
+  "faults": [
+    {
+      "case": 0,
+      "expected": "UNSAT",
+      "receipts": [
+        {
+          "attempt": 0,
+          "cap_seconds": 120.0,
+          "engine": "TCPATH",
+          "input": {
+            "bytes": 174,
+            "path": "generated/tp1168/inputs/TCPATH_fault0_120.json",
+            "sha256": "fadd0cd0f3d5d22e5e40f614c1aa32c9c74a9fa69cac401ef7e0c2516d2c93e4"
+          },
+          "log": {
+            "bytes": 32,
+            "path": "generated/tp1168/tmp/TCPATH_fault0_120_0.log",
+            "sha256": "3841ddcb3c89212e39eec1b29ae1bcfaa5d8a17daa0e775b96780270c5b08ecb"
+          },
+          "memory_cap_bytes": 5905580032,
+          "monitor": "libproc",
+          "output": {
+            "bytes": 680,
+            "path": "generated/tp1168/outputs/TCPATH_fault0_120.json",
+            "sha256": "93b2ffea65ff2a32de9e94cf14ffe2ea640b939f9ba70afa73bd6a92b7893cbe"
+          },
+          "peak_rss_bytes": 442368,
+          "reaped": true,
+          "reason": null,
+          "returncode": 0,
+          "samples": 1,
+          "seconds": 0.4554493749747053,
+          "self_report_peak_bytes": 0,
+          "short_reads": 0,
+          "status": "UNSAT",
+          "tag": "TCPATH_fault0_120",
+          "wait4_ru_maxrss_bytes": 1900544,
+          "wall_seconds": 0.4536959169781767
+        }
+      ],
+      "status": "UNSAT"
+    },
+    {
+      "case": 1,
+      "expected": "UNSAT",
+      "receipts": [
+        {
+          "attempt": 0,
+          "cap_seconds": 120.0,
+          "engine": "TCPATH",
+          "input": {
+            "bytes": 150,
+            "path": "generated/tp1168/inputs/TCPATH_fault1_120.json",
+            "sha256": "d8166fee80904de46b1b22e9ae102d35bce617cecabf8b0b65f0fd42fcd3315a"
+          },
+          "log": {
+            "bytes": 32,
+            "path": "generated/tp1168/tmp/TCPATH_fault1_120_0.log",
+            "sha256": "ae89d0cb593b863dac828f360d15bf80371d2065dc77153c9ab0121c212d963a"
+          },
+          "memory_cap_bytes": 5905580032,
+          "monitor": "libproc",
+          "output": {
+            "bytes": 626,
+            "path": "generated/tp1168/outputs/TCPATH_fault1_120.json",
+            "sha256": "c36c299642eae68dfd3d6db6735a060a05ee9099ae08ee868de6ebaa8ac49cd8"
+          },
+          "peak_rss_bytes": 442368,
+          "reaped": true,
+          "reason": null,
+          "returncode": 0,
+          "samples": 1,
+          "seconds": 0.3657080000266433,
+          "self_report_peak_bytes": 0,
+          "short_reads": 0,
+          "status": "UNSAT",
+          "tag": "TCPATH_fault1_120",
+          "wait4_ru_maxrss_bytes": 1884160,
+          "wall_seconds": 0.36425804102327675
+        }
+      ],
+      "status": "UNSAT"
+    },
+    {
+      "case": 2,
+      "expected": "SAT",
+      "receipts": [
+        {
+          "attempt": 0,
+          "cap_seconds": 120.0,
+          "engine": "TCPATH",
+          "input": {
+            "bytes": 179,
+            "path": "generated/tp1168/inputs/TCPATH_fault2_120.json",
+            "sha256": "8fc85cbfe23686ff3f494aefd6f4c02a09f9687f19041876c538f5af103669a8"
+          },
+          "log": {
+            "bytes": 30,
+            "path": "generated/tp1168/tmp/TCPATH_fault2_120_0.log",
+            "sha256": "2316893f03f8d0f070a1929b53e0475d01d3c85dea706d50f256b3ad592142dc"
+          },
+          "memory_cap_bytes": 5905580032,
+          "monitor": "libproc",
+          "output": {
+            "bytes": 1023,
+            "path": "generated/tp1168/outputs/TCPATH_fault2_120.json",
+            "sha256": "89dd0495d47330fb5ea40836548bdc9a3ba3abbfd104f2987cdedb20cc85821d"
+          },
+          "peak_rss_bytes": 442368,
+          "reaped": true,
+          "reason": null,
+          "returncode": 0,
+          "samples": 1,
+          "seconds": 0.4528413329971954,
+          "self_report_peak_bytes": 0,
+          "short_reads": 0,
+          "status": "SAT",
+          "tag": "TCPATH_fault2_120",
+          "wait4_ru_maxrss_bytes": 1916928,
+          "wall_seconds": 0.45134020800469443
+        }
+      ],
+      "status": "SAT"
+    }
+  ],
+  "literal_mutant_witness": {
+    "T": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      [
+        2,
+        0,
+        1,
+        3,
+        4
+      ]
+    ],
+    "plaintext": [
+      [
+        1,
+        1
+      ]
+    ],
+    "q": [
+      2,
+      1,
+      0,
+      3,
+      4
+    ]
+  },
+  "peak_rss_bytes": 2015232,
+  "rows": [
+    {
+      "attempts": [
+        {
+          "expected_keys": 1,
+          "passed": true,
+          "receipt": {
+            "attempt": 0,
+            "cap_seconds": 120.0,
+            "engine": "TCPATH",
+            "input": {
+              "bytes": 579,
+              "path": "generated/tp1168/inputs/TCPATH_control0_120.json",
+              "sha256": "42ac9d208e21fbbe74fdb27c89e81a16cb32c47341aa0dd135fbe7381bf0b44a"
+            },
+            "log": {
+              "bytes": 31,
+              "path": "generated/tp1168/tmp/TCPATH_control0_120_0.log",
+              "sha256": "00450a9247364fcbcdca1c587c1ca2a5fc44122cc2ec6240b18e78b706aba251"
+            },
+            "memory_cap_bytes": 5905580032,
+            "monitor": "libproc",
+            "output": {
+              "bytes": 1290,
+              "path": "generated/tp1168/outputs/TCPATH_control0_120.json",
+              "sha256": "5d41e172a94a860742b7c25bc781b5c3a297cf796b2447f93b6024a067d8eb6e"
+            },
+            "peak_rss_bytes": 442368,
+            "reaped": true,
+            "reason": null,
+            "returncode": 0,
+            "samples": 2,
+            "seconds": 0.5566279999911785,
+            "self_report_peak_bytes": 0,
+            "short_reads": 0,
+            "status": "SAT",
+            "tag": "TCPATH_control0_120",
+            "wait4_ru_maxrss_bytes": 1933312,
+            "wall_seconds": 0.5550742080085911
+          },
+          "returned_keys": 1
+        }
+      ],
+      "case": 0,
+      "mode": "full",
+      "n": 4,
+      "passed": true,
+      "tuples": 144
+    },
+    {
+      "attempts": [
+        {
+          "expected_keys": 1,
+          "passed": true,
+          "receipt": {
+            "attempt": 0,
+            "cap_seconds": 120.0,
+            "engine": "TCPATH",
+            "input": {
+              "bytes": 378,
+              "path": "generated/tp1168/inputs/TCPATH_control1_120.json",
+              "sha256": "ba5a081a4d42f039b7b617a4d8817d35479e5879003efdfea8ebdafc8e6051f2"
+            },
+            "log": {
+              "bytes": 31,
+              "path": "generated/tp1168/tmp/TCPATH_control1_120_0.log",
+              "sha256": "ba4a23593d0c6a788755960d35609347bb6ffd40aafa32ae88936bd20d765051"
+            },
+            "memory_cap_bytes": 5905580032,
+            "monitor": "libproc",
+            "output": {
+              "bytes": 1306,
+              "path": "generated/tp1168/outputs/TCPATH_control1_120.json",
+              "sha256": "61064ff904a4936df2fff0f7e2c454d56b5dad41b87bf3b4b74c12ca59dfc0df"
+            },
+            "peak_rss_bytes": 442368,
+            "reaped": true,
+            "reason": null,
+            "returncode": 0,
+            "samples": 1,
+            "seconds": 0.39161837502615526,
+            "self_report_peak_bytes": 0,
+            "short_reads": 0,
+            "status": "SAT",
+            "tag": "TCPATH_control1_120",
+            "wait4_ru_maxrss_bytes": 1966080,
+            "wall_seconds": 0.3900074160192162
+          },
+          "returned_keys": 1
+        }
+      ],
+      "case": 1,
+      "mode": "none",
+      "n": 4,
+      "passed": true,
+      "tuples": 144
+    },
+    {
+      "attempts": [
+        {
+          "expected_keys": 1,
+          "passed": true,
+          "receipt": {
+            "attempt": 0,
+            "cap_seconds": 120.0,
+            "engine": "TCPATH",
+            "input": {
+              "bytes": 615,
+              "path": "generated/tp1168/inputs/TCPATH_control2_120.json",
+              "sha256": "6e8204382af385e4213a9583821072f684a06b303b1142f5619c7910fd010ab8"
+            },
+            "log": {
+              "bytes": 30,
+              "path": "generated/tp1168/tmp/TCPATH_control2_120_0.log",
+              "sha256": "d36177a04b4dfe752fdf9c666858266a13878408ebcd1764e1d955c9415f3d85"
+            },
+            "memory_cap_bytes": 5905580032,
+            "monitor": "libproc",
+            "output": {
+              "bytes": 1364,
+              "path": "generated/tp1168/outputs/TCPATH_control2_120.json",
+              "sha256": "ffbf505040a123d52faba2668233fa76f4b85881a4d75e91a4037af81cf9c0c7"
+            },
+            "peak_rss_bytes": 573440,
+            "reaped": true,
+            "reason": null,
+            "returncode": 0,
+            "samples": 1,
+            "seconds": 0.4149731670040637,
+            "self_report_peak_bytes": 0,
+            "short_reads": 0,
+            "status": "SAT",
+            "tag": "TCPATH_control2_120",
+            "wait4_ru_maxrss_bytes": 1933312,
+            "wall_seconds": 0.41338887496385723
+          },
+          "returned_keys": 1
+        }
+      ],
+      "case": 2,
+      "mode": "full",
+      "n": 5,
+      "passed": true,
+      "tuples": 2880
+    },
+    {
+      "attempts": [
+        {
+          "expected_keys": 1,
+          "passed": true,
+          "receipt": {
+            "attempt": 0,
+            "cap_seconds": 120.0,
+            "engine": "TCPATH",
+            "input": {
+              "bytes": 462,
+              "path": "generated/tp1168/inputs/TCPATH_control3_120.json",
+              "sha256": "c5fa8bc8522f44ea47174392ff593c41492dd2926f057aedbfe18903ada5e0d4"
+            },
+            "log": {
+              "bytes": 30,
+              "path": "generated/tp1168/tmp/TCPATH_control3_120_0.log",
+              "sha256": "622cf54c9a7964e8f764945913d97ee800f279a4b425fd8ab639dd8cbc84fccc"
+            },
+            "memory_cap_bytes": 5905580032,
+            "monitor": "libproc",
+            "output": {
+              "bytes": 1355,
+              "path": "generated/tp1168/outputs/TCPATH_control3_120.json",
+              "sha256": "29c3fe99c2c39232c7a19a5acbc5311c14437a4ab77e7190799311996c5560f7"
+            },
+            "peak_rss_bytes": 442368,
+            "reaped": true,
+            "reason": null,
+            "returncode": 0,
+            "samples": 1,
+            "seconds": 0.43828324996866286,
+            "self_report_peak_bytes": 0,
+            "short_reads": 0,
+            "status": "SAT",
+            "tag": "TCPATH_control3_120",
+            "wait4_ru_maxrss_bytes": 2015232,
+            "wall_seconds": 0.4365070419735275
+          },
+          "returned_keys": 1
+        }
+      ],
+      "case": 3,
+      "mode": "two",
+      "n": 5,
+      "passed": true,
+      "tuples": 2880
+    },
+    {
+      "attempts": [
+        {
+          "expected_keys": 1,
+          "passed": true,
+          "receipt": {
+            "attempt": 0,
+            "cap_seconds": 120.0,
+            "engine": "TCPATH",
+            "input": {
+              "bytes": 651,
+              "path": "generated/tp1168/inputs/TCPATH_control4_120.json",
+              "sha256": "d2cf96bff8febf3a67959e4a6cd3a7bcbd6742e584eba18f88bcdf9563a355bb"
+            },
+            "log": {
+              "bytes": 30,
+              "path": "generated/tp1168/tmp/TCPATH_control4_120_0.log",
+              "sha256": "1ea6ec1d432175e65ea3de3ecb6b427e453a50a613042ffaaf8886223f3d774e"
+            },
+            "memory_cap_bytes": 5905580032,
+            "monitor": "libproc",
+            "output": {
+              "bytes": 1415,
+              "path": "generated/tp1168/outputs/TCPATH_control4_120.json",
+              "sha256": "72ff10041cb10caa3f08b88ea94283cdff1d0dc31d0451383545a3ca9723bd8f"
+            },
+            "peak_rss_bytes": 442368,
+            "reaped": true,
+            "reason": null,
+            "returncode": 0,
+            "samples": 1,
+            "seconds": 0.38243454101029783,
+            "self_report_peak_bytes": 0,
+            "short_reads": 0,
+            "status": "SAT",
+            "tag": "TCPATH_control4_120",
+            "wait4_ru_maxrss_bytes": 1966080,
+            "wall_seconds": 0.3808402079739608
+          },
+          "returned_keys": 1
+        }
+      ],
+      "case": 4,
+      "mode": "full",
+      "n": 6,
+      "passed": true,
+      "tuples": 47520
+    },
+    {
+      "attempts": [
+        {
+          "expected_keys": 1,
+          "passed": true,
+          "receipt": {
+            "attempt": 0,
+            "cap_seconds": 120.0,
+            "engine": "TCPATH",
+            "input": {
+              "bytes": 651,
+              "path": "generated/tp1168/inputs/TCPATH_control5_120.json",
+              "sha256": "482c5cb4b1a9ad88fcba70dcf30595f0a5b277f67f5f96e3fba6d5067c1936c4"
+            },
+            "log": {
+              "bytes": 30,
+              "path": "generated/tp1168/tmp/TCPATH_control5_120_0.log",
+              "sha256": "caaffc4ea5214cc222d42c8e6055f5af2dbf40dbccca8567fcc78accd0b26c2f"
+            },
+            "memory_cap_bytes": 5905580032,
+            "monitor": "libproc",
+            "output": {
+              "bytes": 1417,
+              "path": "generated/tp1168/outputs/TCPATH_control5_120.json",
+              "sha256": "ce6e3b584e3f1acc3c4e6eb3cada569ef83d0244198d1f3d4313501a3a18bf84"
+            },
+            "peak_rss_bytes": 442368,
+            "reaped": true,
+            "reason": null,
+            "returncode": 0,
+            "samples": 1,
+            "seconds": 0.33080291701480746,
+            "self_report_peak_bytes": 0,
+            "short_reads": 0,
+            "status": "SAT",
+            "tag": "TCPATH_control5_120",
+            "wait4_ru_maxrss_bytes": 1982464,
+            "wall_seconds": 0.3291878330055624
+          },
+          "returned_keys": 1
+        }
+      ],
+      "case": 5,
+      "mode": "full",
+      "n": 6,
+      "passed": true,
+      "tuples": 47520
+    }
+  ],
+  "seconds": 4.252299499989022,
+  "solver_seconds": 3.7887389580137096,
+  "status": "PASS"
+}
