@@ -1,17 +1,29 @@
 {
+  "M2_partial_crib_oracles": [
+    {
+      "case": 0,
+      "complete_key_set_equal": true,
+      "keys": 80
+    },
+    {
+      "case": 1,
+      "complete_key_set_equal": true,
+      "keys": 20
+    }
+  ],
   "M2_reduced": [
     {
       "case": 0,
       "complete_key_set_equal": true,
       "key_count": 320,
-      "seconds": 0.0154059,
+      "seconds": 0.0131352,
       "status": "PASS"
     },
     {
       "case": 1,
       "complete_key_set_equal": true,
       "key_count": 160,
-      "seconds": 0.00969496,
+      "seconds": 0.0119915,
       "status": "PASS"
     }
   ],
@@ -31,7 +43,7 @@
       "correct": 1027,
       "independent_reencryption": true,
       "model": "M1",
-      "seconds": 0.003638,
+      "seconds": 0.00299125,
       "status": "PASS"
     },
     {
@@ -39,7 +51,7 @@
       "correct": 1027,
       "independent_reencryption": true,
       "model": "M1",
-      "seconds": 0.00514913,
+      "seconds": 0.00365321,
       "status": "PASS"
     },
     {
@@ -47,7 +59,7 @@
       "correct": 1027,
       "independent_reencryption": true,
       "model": "M2",
-      "seconds": 0.00312212,
+      "seconds": 0.00459492,
       "status": "PASS"
     },
     {
@@ -55,7 +67,7 @@
       "correct": 1027,
       "independent_reencryption": true,
       "model": "M2",
-      "seconds": 0.0104501,
+      "seconds": 0.00224158,
       "status": "PASS"
     }
   ],
@@ -64,13 +76,45 @@
     "production": "UNSAT",
     "proof": "Remove no-double translation avoidance by imposing d=0. The mutant emits a fixed reader glyph twice, which the production law forbids."
   },
+  "partial_crib_oracles": [
+    {
+      "case": 0,
+      "complete_key_set_equal": true,
+      "keys": 2
+    },
+    {
+      "case": 1,
+      "complete_key_set_equal": true,
+      "keys": 1
+    },
+    {
+      "case": 2,
+      "complete_key_set_equal": true,
+      "keys": 2
+    },
+    {
+      "case": 3,
+      "complete_key_set_equal": true,
+      "keys": 1
+    },
+    {
+      "case": 4,
+      "complete_key_set_equal": true,
+      "keys": 2
+    },
+    {
+      "case": 5,
+      "complete_key_set_equal": true,
+      "keys": 1
+    }
+  ],
   "reduced1164": [
     {
       "case": 0,
       "complete_key_set_equal": true,
       "key_count": 4,
       "nodes": 29,
-      "seconds": 0.00130912,
+      "seconds": 0.0012855,
       "status": "PASS"
     },
     {
@@ -78,7 +122,7 @@
       "complete_key_set_equal": true,
       "key_count": 2,
       "nodes": 31,
-      "seconds": 0.00148554,
+      "seconds": 0.00203821,
       "status": "PASS"
     },
     {
@@ -86,7 +130,7 @@
       "complete_key_set_equal": true,
       "key_count": 4,
       "nodes": 21,
-      "seconds": 0.00766713,
+      "seconds": 0.00208379,
       "status": "PASS"
     },
     {
@@ -94,7 +138,7 @@
       "complete_key_set_equal": true,
       "key_count": 2,
       "nodes": 7,
-      "seconds": 0.00107542,
+      "seconds": 0.00280742,
       "status": "PASS"
     },
     {
@@ -102,7 +146,7 @@
       "complete_key_set_equal": true,
       "key_count": 8,
       "nodes": 47,
-      "seconds": 0.00141288,
+      "seconds": 0.00346287,
       "status": "PASS"
     },
     {
@@ -110,9 +154,29 @@
       "complete_key_set_equal": true,
       "key_count": 2,
       "nodes": 25,
-      "seconds": 0.002456,
+      "seconds": 0.00546954,
       "status": "PASS"
     }
   ],
-  "status": "PASS"
+  "status": "PASS",
+  "symmetry_controls": [
+    {
+      "bank": [
+        0,
+        3
+      ],
+      "case": 0,
+      "exact_reencryption": true,
+      "status": "SAT"
+    },
+    {
+      "bank": [
+        0,
+        3
+      ],
+      "case": 1,
+      "exact_reencryption": true,
+      "status": "SAT"
+    }
+  ]
 }
