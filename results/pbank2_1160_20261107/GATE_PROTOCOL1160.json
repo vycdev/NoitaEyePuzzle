@@ -1,0 +1,120 @@
+{
+  "Lstar_by_host": {
+    "P_ECHO": "C49",
+    "P_PAIR": "C49"
+  },
+  "budget_seconds": 600,
+  "deadline_awake_seconds": 8700,
+  "gate_controller": {
+    "bytes": 4312,
+    "path": "scripts/pb1160_gate.py",
+    "sha256": "14406d5e87399924dca0b637e030571650c764564308bc95788f8c03a99bd6ae"
+  },
+  "order": "All4plants,case-majorinterleavedhosts;thenall4nulls,case-majorinterleavedhosts. ContinueaftereachCAPPEDplant because>=3/4success permits one failed plant. Only the declared stage deadline can leave later gate cases unrun.",
+  "pilot": {
+    "bytes": 37816,
+    "path": "results/pbank2_1160_20261107/LADDER1160.json",
+    "sha256": "7f961c70ea51e5c9e1120a70c280e7f9802bdff27dbbe3eaae56ce898ee0d357"
+  },
+  "prospective_scheduler_correction": "BeforeANYgatecasegeneration: the pilot first-plant-WALL stopping policy must not be applied to a3-of4gate. Separatecontrollerfixesonlygate scheduling. Pilot code, frozen solver/model/source/nulls/600secondbudget/successrule remainunchanged. No gate answers or inputs exist when frozen.",
+  "routes": [
+    {
+      "bank_rung": "R2",
+      "gate_kind": "WEAKER_OPENING_CRIB",
+      "host": "P_ECHO",
+      "ladder": "C49"
+    },
+    {
+      "bank_rung": "R2",
+      "gate_kind": "WEAKER_OPENING_CRIB",
+      "host": "P_PAIR",
+      "ladder": "C49"
+    }
+  ],
+  "runtime_pins": [
+    {
+      "bytes": 81384,
+      "path": "generated/pb1160/solver",
+      "sha256": "6bb37ee736d0371e40181e1df93a7e95d61a2ee70626f9512d6c2624392240fa"
+    },
+    {
+      "bytes": 33504,
+      "path": "generated/pb1160/independent.dylib",
+      "sha256": "26783a32fd1cbd71640ef71c6116b03ef59c08dac490dc3c7baec2c1ec7bab84"
+    },
+    {
+      "bytes": 4251656,
+      "path": "generated/pb1160/calibration_lm.npy",
+      "sha256": "4ad5155d397645c663797e0027869847a34e671274b552ad7dd0cae4ca4db9d3"
+    },
+    {
+      "bytes": 4251656,
+      "path": "generated/pb1160/lm27.npy",
+      "sha256": "80e170ca40f8420c3098cf767158461e2ac0fc6bc856ca96decd92b19a95f1db"
+    }
+  ],
+  "solver_pins": [
+    {
+      "bytes": 5905,
+      "path": "scripts/pb1160_common.py",
+      "sha256": "b5e18640be5e86603ece45d97816d4e49839f35ad39b5052a73d7dff2fc27bdd"
+    },
+    {
+      "bytes": 7882,
+      "path": "scripts/pb1160_model.py",
+      "sha256": "5acad99b4902171a230bdfffae3df7eedcfd5e49dbddb18b51191932235f9d01"
+    },
+    {
+      "bytes": 9106,
+      "path": "scripts/pb1160_legacy.py",
+      "sha256": "42d0e342f34cfe7c4e45189a5173e0a509b1ec71fabcceb2ba5ecefddfcf6f67"
+    },
+    {
+      "bytes": 2583,
+      "path": "scripts/pb1160_native.py",
+      "sha256": "50ccd010729ad94e4fdc41ea1f23ac224d152d446e1e034fc4db5461b9d3e246"
+    },
+    {
+      "bytes": 10201,
+      "path": "scripts/pb1160_solver.cpp",
+      "sha256": "0764ffeecaea587c112eea4da409439eeb7cc659569f3ef6bb4d8cbffccac377"
+    },
+    {
+      "bytes": 1313,
+      "path": "scripts/pb1160_cp.py",
+      "sha256": "cf09aca1068755547364f11f4edafe0b9915690be5f4b6fc86f5bfe6301f946e"
+    },
+    {
+      "bytes": 4069,
+      "path": "scripts/pb1160_solver.py",
+      "sha256": "0aee20002f3491bf4211cb01c6824808c8a6506e30e65dcdc46c80d069a19caa"
+    },
+    {
+      "bytes": 5338,
+      "path": "scripts/pb1160_source.py",
+      "sha256": "72ea38bfb26140200490e777f832cfbdefe2e3ae29874d606a816bf133900934"
+    },
+    {
+      "bytes": 2410,
+      "path": "scripts/pb1160_nulls.py",
+      "sha256": "05dabd83262b1ae984c0da9c585a69fddfe0a7717a1c4469ebd8c1d2e2ef3b42"
+    },
+    {
+      "bytes": 1537,
+      "path": "scripts/pb1160_detector.cpp",
+      "sha256": "ac0a8761056c0123c42ea2e489d60061d13ea8fe45040cb2d6c34e417aa76937"
+    },
+    {
+      "bytes": 1621,
+      "path": "scripts/pb1160_readability.py",
+      "sha256": "9aa6fedf9fee08ea7ddeb9ae8b20b3d8aaa057cd779b0f551fb94acd38e092b3"
+    },
+    {
+      "bytes": 13949,
+      "path": "scripts/pb1160_campaign.py",
+      "sha256": "fcb97bdeebc84458580eb4782a9a03b76248960aba5e77dc16a0a0c7c0f654ca"
+    }
+  ],
+  "status": "FROZEN_BEFORE_GATE_CASE_GENERATION",
+  "success_rule": "For each host choose most ciphertext-only FULL_POWERED rung: CO,C12,C24,C49,D. D alone is supplied-component power, not a ciphertext/opening-crib gate. Fresh4plants/4nulls under same frozen settings;>=3of4>=1007/1027withresiduallegalkeycertificates,allnullscompleteunreadable. Opening crib gate is explicitly weaker."
+}
