@@ -1,0 +1,118 @@
+{
+  "M2_reduced": [
+    {
+      "case": 0,
+      "complete_key_set_equal": true,
+      "key_count": 320,
+      "seconds": 0.00447837,
+      "status": "PASS"
+    },
+    {
+      "case": 1,
+      "complete_key_set_equal": true,
+      "key_count": 160,
+      "seconds": 0.00470775,
+      "status": "PASS"
+    }
+  ],
+  "faults": [
+    {
+      "proof": "Same first named letter and reset must emit the same glyph; distinct glyphs0and1 contradict this.",
+      "status": "UNSAT"
+    },
+    {
+      "proof": "Known naming first emission lies in the27reader sites; selected glyph is outside their image.",
+      "status": "UNSAT"
+    }
+  ],
+  "full_key": [
+    {
+      "case": 0,
+      "correct": 1027,
+      "independent_reencryption": true,
+      "model": "M1",
+      "seconds": 0.00262321,
+      "status": "PASS"
+    },
+    {
+      "case": 1,
+      "correct": 1027,
+      "independent_reencryption": true,
+      "model": "M1",
+      "seconds": 0.00144312,
+      "status": "PASS"
+    },
+    {
+      "case": 0,
+      "correct": 1027,
+      "independent_reencryption": true,
+      "model": "M2",
+      "seconds": 0.00136333,
+      "status": "PASS"
+    },
+    {
+      "case": 1,
+      "correct": 1027,
+      "independent_reencryption": true,
+      "model": "M2",
+      "seconds": 0.00443617,
+      "status": "PASS"
+    }
+  ],
+  "mechanism_off": {
+    "mutant": "SAT",
+    "production": "UNSAT",
+    "proof": "Remove no-double translation avoidance by imposing d=0. The mutant emits a fixed reader glyph twice, which the production law forbids."
+  },
+  "reduced1164": [
+    {
+      "case": 0,
+      "complete_key_set_equal": true,
+      "key_count": 4,
+      "nodes": 29,
+      "seconds": 0.00085625,
+      "status": "PASS"
+    },
+    {
+      "case": 1,
+      "complete_key_set_equal": true,
+      "key_count": 2,
+      "nodes": 35,
+      "seconds": 0.00117183,
+      "status": "PASS"
+    },
+    {
+      "case": 2,
+      "complete_key_set_equal": true,
+      "key_count": 4,
+      "nodes": 21,
+      "seconds": 0.000912125,
+      "status": "PASS"
+    },
+    {
+      "case": 3,
+      "complete_key_set_equal": true,
+      "key_count": 2,
+      "nodes": 7,
+      "seconds": 0.00074225,
+      "status": "PASS"
+    },
+    {
+      "case": 4,
+      "complete_key_set_equal": true,
+      "key_count": 8,
+      "nodes": 47,
+      "seconds": 0.00228683,
+      "status": "PASS"
+    },
+    {
+      "case": 5,
+      "complete_key_set_equal": true,
+      "key_count": 2,
+      "nodes": 25,
+      "seconds": 0.000894375,
+      "status": "PASS"
+    }
+  ],
+  "status": "PASS"
+}

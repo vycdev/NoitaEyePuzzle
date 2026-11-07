@@ -34,6 +34,7 @@ def serialize(spec,path):
  if spec.get('supplied_naming') is not None:
   for x,g in enumerate(spec['supplied_naming']):coords[g]=x
  B=spec.get('supplied_bank',bank(n,A) if model=='M1' else [-1]*A)
+ if model=='M2' and not spec.get('enumerate_keys') and spec.get('supplied_naming') is None and spec.get('supplied_bank') is None:B[0]=0;B[1]=3%n
  shifts=spec.get('supplied_shifts');e=[-1]*A if shifts is None else [(shifts[a]-B[a])%n for a in range(A)]
  rows=[f'{n} {A} {len(ct)} {1 if model=="M1" else 2} {int(spec.get("enumerate_keys",False))} {int(spec.get("mutant",False))} {spec["seconds"]}']
  for b,row in enumerate(ct):rows += [str(len(row)), ' '.join(map(str,row)),' '.join(str(crib[b][t]) if t<len(crib[b]) and crib[b][t] is not None else '-1' for t in range(len(row)))]
@@ -49,6 +50,10 @@ def decode(raw,spec):
   reset=[0]*n
   for g,x in enumerate(raw['coord']):reset[x]=g
   key=dict(n=n,A=A,reset=reset,bank=raw['bank'],shifts=[(raw['bank'][a]+raw['e'][a])%n for a in range(A)],model=spec.get('model','M1'))
+  if spec.get('model','M1')=='M1':assert key['bank']==bank(n,A)
+  if spec.get('supplied_bank') is not None:assert key['bank']==spec['supplied_bank']
+  if spec.get('supplied_naming') is not None:assert key['reset']==spec['supplied_naming']
+  if spec.get('supplied_shifts') is not None:assert key['shifts']==spec['supplied_shifts']
   if not spec.get('mutant'):verify(key,raw['plaintext'],spec['ciphertext'],spec.get('crib'))
   out.update(key=key,exact_reencryption=not spec.get('mutant'),complete=raw['status'] in ('SAT','UNSAT','COMPLETE'))
  return out

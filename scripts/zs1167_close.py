@@ -1,0 +1,180 @@
+"""Synthetic replay, compact provenance, lane-one ledger and final delivery."""
+from zs1167_inputs import *
+from zs1167_run import decode,compact
+NEXT='Test conflict learning and modular linear propagation for unknown glyph coordinates on fresh C24 practice puzzles.'
+
+def recover_key(raw,n,A,model):
+ reset=[0]*n
+ for g,x in enumerate(raw['coord']):reset[x]=g
+ return dict(n=n,A=A,reset=reset,bank=raw['bank'],shifts=[(raw['bank'][a]+raw['e'][a])%n for a in range(A)],model=model)
+def plaintext_from_key(key,ct):
+ n=key['n'];inv={g:s for s,g in enumerate(key['reset'])};B=key['bank'];ans=[]
+ for row in ct:
+  s=0;out=[]
+  for g in row:
+   site=(inv[g]-s)%n;assert site in B;a=B.index(site);out.append(a);s=(s+key['shifts'][a])%n
+  ans.append(out)
+ return ans
+
+def replay():
+ clock('stage5_replay_before');pins=read(R/'PINS1167.json');assert all(pin(ROOT/p['path'])==p for p in pins['files']);books=read(R/'SOURCES1167.json')['books'];byid={b['book']:b for b in books};rows=[];characters=0;keys=0
+ for stage in ('ladder','gate'):
+  seal=R/f'{stage.upper()}_INPUT_SEAL1167.json'
+  if not seal.exists():continue
+  for row in read(seal)['rows']:
+   truth=read(ROOT/row['answer']['path']);ct=read(ROOT/row['input']['path'])['ciphertext'];book=byid[row['book']];corpus=(ROOT/book['normalized']['path']).read_text();pt,windows=plaintext(row['seed'],corpus);k=draw(row['seed'],row['model']);assert pt==truth['plaintext'] and windows==truth['windows'] and k==truth['key'];verify(k,pt,ct);assert parent_null(ct,row['null_seed'])==read(ROOT/row['null']['path']);characters+=sum(map(len,pt));keys+=1;rows.append(dict(stage=stage,model=row['model'],case=row['case'],seed_replay=True,independent_reencryption=True))
+ for path in sorted((G/'answers').glob('control_*.json')):
+  x=read(path);verify(x['key'],x['plaintext'],x['ciphertext']);characters+=sum(map(len,x['plaintext']));keys+=1
+ outputs=[];prefixes=[]
+ for path in sorted((G/'outputs').glob('*.raw.json')):
+  if 'eye' in path.name.lower():continue
+  tag=path.name[:-len('.raw.json')];sp=G/f'inputs/{tag}.json'
+  if not sp.exists():continue
+  spec=read(sp);raw=read(path)
+  if spec.get('mutant'):continue
+  n=spec.get('n',83);A=spec.get('A',27);model=spec.get('model','M1')
+  if raw.get('coord'):
+   k=recover_key(raw,n,A,model);pt=raw['plaintext'];verify(k,pt,spec['ciphertext'],spec.get('crib'));characters+=sum(map(len,pt));keys+=1;outputs.append(dict(tag=tag,status=raw['status'],independent_reencryption=True))
+  for keyrow in raw.get('key_rows',[]):
+   coord=keyrow[:n];reset=[0]*n
+   for g,x in enumerate(coord):reset[x]=g
+   k=dict(n=n,A=A,reset=reset,bank=keyrow[n+A:],shifts=keyrow[n:n+A]);pt=plaintext_from_key(k,spec['ciphertext']);verify(k,pt,spec['ciphertext']);characters+=sum(map(len,pt));keys+=1
+ for path in sorted((G/'outputs').glob('*.witness.json')):
+  if 'eye' in path.name.lower():continue
+  tag=path.name.split('.trace.jsonl.witness.json')[0];sp=G/f'inputs/{tag}.json'
+  if not sp.exists():continue
+  spec=read(sp)
+  if spec.get('mutant'):continue
+  raw=read(path);k=recover_key(raw,spec.get('n',83),spec.get('A',27),spec.get('model','M1'));cy=prefix(spec['ciphertext'],raw['prefix']);verify(k,raw['plaintext'],cy,spec.get('crib'));characters+=raw['prefix'];keys+=1;prefixes.append(dict(tag=tag,prefix=raw['prefix'],independent_reencryption=True))
+ fold=read(R/'LEDGER_FOLD1167.json');ledger=(ROOT/'notes/IDEAS.md').read_bytes();foldproof=[]
+ for f in fold['files']:
+  raw=subprocess.check_output(['git','show',pins['start_commit']+':'+f['path']]);assert hashlib.sha256(raw).hexdigest()==f['sha256'] and raw in ledger;foldproof.append(dict(path=f['path'],exact_payload_preserved=True))
+ write(R/'REPLAY1167.json',dict(status='PASS',fresh_cases=rows,recovered_synthetic_outputs=outputs,prefixes=prefixes,keys_independently_reencrypted=keys,physical_characters=characters,historical_pins_preserved=len(pins['files']),ledger_folds=foldproof,Eye_content_reads=0,Eye_seed_replays='Completed and authenticated inside authorizedStage4 only; closeout uses its retained compact pins.'))
+ clock('stage5_replay_complete',physical_characters=characters,keys=keys)
+
+def document():
+ clock('stage5_document_before');controls=read(R/'CONTROLS1167.json');count=read(R/'COUNTGATE1167.json');lad=read(R/'LADDER1167.json');gate=read(R/'OWNER_GATE1167.json');kb=read(R/'K1164_COMPARISON1167.json');rep=read(R/'REPLAY1167.json');ep=R/'EYE_VERDICTS1167.json';eye=read(ep) if ep.exists() else dict(rows=[],summaries={},readable_eye_text=False,route='CRIB_MENU_DRAFT_ONLY');children=[json.loads(s) for s in (R/'CHILDREN1167.jsonl').read_text().splitlines()];assert all(c['reaped'] for c in children);elapsed=(dt.datetime.now(dt.timezone.utc)-START).total_seconds();readable=eye['readable_eye_text'];title='A readable Eye candidate appeared.' if readable else 'No readable Eye text appeared.'
+ ladderrows=['|'+r['model']+'|'+r['rung']+'|'+r['status']+'|'+str([p['correct'] for p in r['plants']])+'|'+str([p['status'] for p in r['nulls']])+'|' for r in lad['rows']]
+ erows=[]
+ for model,byh in eye['summaries'].items():
+  for h,d in byh.items():
+   def desc(k):
+    z=d[k];c={k:v for k,v in z['counts'].items() if v};return str(c)+'; SAT '+str(z['SAT_rate_bounds'])
+   erows.append('|'+model+'|'+h+'|'+'|'.join(desc(k) for k in ('Eye','iid','opening_conditioned','parent_null'))+'|')
+ finalK=kb.get('SAT_companion',kb['ZSUCC']);btext='SAT successor companion' if 'SAT_companion' in kb else 'chronological successor solver';sat=read(R/'SAT_CONTROLS1167.json') if (R/'SAT_CONTROLS1167.json').exists() else None
+ benchmark=f"Chronological final encoding: {kb['ZSUCC']['status']} in {kb['ZSUCC'].get('seconds')} s. "
+ if 'SAT_companion' in kb:benchmark+=f"Fixed-naming successor-SAT companion: {kb['SAT_companion']['status']} in {kb['SAT_companion'].get('seconds')} s, {kb.get('SAT_correct')} correct characters. "
+ solverpeak=max((c['peak_rss_bytes'] for c in children if not c['tag'].startswith('preflight')),default=0)
+ report=f'''# ZSUCC — step 1167, lane 1
+
+**{title}** The exact chronological successor solver implements both **M1 ADDITIVE_Z83** and **M2 CYC83_BANK**. Recovery ladder L*: **{lad['Lstar']}**. Owner gate: **{gate['status']}**. All caps remain UNKNOWN, never cipher-family rejection.
+
+Start **2026-11-07T06:03:47Z**; hard deadline **09:33:47Z**. All elapsed seconds are charged as measured awake time on the owner-declared nonsleeping Mac. This closeout observation is **{elapsed/60:.3f} minutes**. Slow searches run under the pinned libproc own-child supervisor, capped at 6 GiB and reaped with wait4. All **{len(children)}** recorded children are reaped; non-preflight peak RSS **{solverpeak/1024**2:.2f} MiB**. Normal-exit, memory-kill and time-kill dummy controls pass. One numerical search worker and one library thread are used. The initial public-source fetches used foreground eight-second socket caps, and the first compile preceded the wrapper; later compilation and all slow searches are supervised. Finite scorer setup overlapped the first benchmark for about two seconds; subsequent numerical work is strictly sequential. These setup deviations provide no recovery-gate credit. One intermediate compile name collision is CHILD_ERROR, preserved and corrected before final controls; it is not a cap or scientific verdict.
+
+## Model and exact search
+
+Each body starts at s=0, emits sigma[B[a]+s modulo83], then advances s by d[a]. With x=sigma-inverse(c) and e[a]=d[a]−B[a], **x0=B[a0]** and **x_next=x+e[a]+B[a_next]**. The no-double condition is exactly **−e[a] outside B**. This gives 56 legal values per successor for any injective 27-site bank. M1 fixes B[a]=3a. M2 pays for an arbitrary injection of 27 named readers into 83 sites.
+
+The native consumer branches on a newly used successor entry or glyph/reader assignment in packet first-occurrence order. It propagates deterministic walks across all nine bodies, the 0–26 source range, global no-double successor domains, known-coordinate successor arcs, fixed-crib modular linear unit equations, shared reset/openings and injective glyph coordinates. A branch order is not a language preference. Partial walk counters are diagnostic until a completed legal key physically re-encrypts that exact prefix. No detector copy window or presumed source word enters the decoder.
+
+M2 has an exact affine coordinate gauge of 83×82=6,806: B'=uB+v, d'=u d, sigma'[x]=sigma[(x−v)/u]. With unknown naming, ordinary witness searches normalize B0=0 and B1=3. With no crib, unintroduced source names are tried canonically; arbitrary source renaming is a ciphertext-equivalence symmetry. Both reductions are disabled for complete key-set enumeration, and coordinate normalization is disabled when naming is supplied. This is not 98% source recovery. No arbitrary M2 letter-permutation language fit is claimed.
+
+The initial frontier-only implementation and final propagation implementation remain separately receipted. Six reduced1164puzzles have complete key counts **{[r.get('key_count') for r in controls['reduced1164']]}**, all equal to the independent brute-force oracle. Two additional unknown-bank complete sets have **{[r['key_count'] for r in controls['M2_reduced']]}** keys. Both proved faults return UNSAT: contradictory known reset emissions and a first glyph outside the supplied reader bank. Removing the no-double mechanism lets a zero-shift mutant accept a repeated glyph which production rejects. Two full-size supplied-key cases per model recover **4×1,027/1,027** and independently re-encrypt.
+
+{('The fixed-naming companion expresses precisely the same successor relation with one-hot letter and successor variables and a single-thread learned-clause SAT completion. It does not consume an answer or language score. Its six complete reduced key sets, two full-size supplied-key controls and mechanism-off pair also pass. It is used only when M1 naming is supplied; unknown-naming Eye legality always uses the chronological consumer.' if sat else '')}
+
+## Paid counts, orientation and historical benchmark
+
+M1 paid/all-text count is 56^27×83!, with no all-text coordinate alias. M2 pays 83P27×56^27×83!, then divides its all-text function classes by the proved affine gauge 6,806. A repeated nonzero named action traverses the prime ring; agreement on every named source forces an affine naming conjugacy. Two distinct named readers fix its parameters. Source-name permutations are different all-text functions and remain paid.
+
+|Model|iid log10 E paid49|iid log10 E classes1027|Opening-conditioned log10 E49|Opening-conditioned full upper bound|COUNTGATE|
+|---|---:|---:|---:|---:|---|
+'''+ '\n'.join('|'+r['model']+'|'+str(round(r['iid']['49']['log10_expected'],6))+'|'+str(round(r['iid']['1027']['log10_expected'],6))+'|'+str(round(r['opening_conditioned']['log10_E49_paid'],6))+'|'+str(round(r['opening_conditioned']['log10_E1027_classes_upper'],6))+'|'+str(r['passes'])+'|' for r in count['rows'])+f'''
+
+The conditioning is the same sequential allowed-colour 901-node opening/mask/fork/no-double law as1164, with no copy premises. These are expectations by linearity, not independent-key survival assumptions. Empirical horizon samples are separately reported below.
+
+The scorer exactly authenticates A27 v3 rule **cc6867808a675554dfbcc516044727363b94fe4041ea63567a3fab7da863dd69**, its historical table and both public training hashes. Before fresh plants or grades, ORIENTATION_SELECTOR1167 freezes the M1 reflection a→26−a, sigma'[x]=sigma[78−x], d'[a]=−d[26−a]. Synthetic selection takes the larger frozen score among orientations respecting supplied naming/crib. On the eyes both scores are report-only. Every orientation is physically re-encrypted before use. There is no post-grade tuning.
+
+Historical naming-only plant seed **1164100000**: {benchmark} The1164CP-SAT result is **CAPPED at600s**. The initial frontier encoding also capped at598.016s. This exposed synthetic benchmark earns no fresh owner-gate credit.
+
+## Fresh crib ladder and gate
+
+[DECODER_FREEZE1167](../results/zsucc_1167_20261107/DECODER_FREEZE1167.json) is pushed before fresh plants1167100000–1 and matched nulls1167150000–1. The unchanged1065generator supplies nine lengths,36opening forks and18joined-prose34-charactercopyspans from eight reserved public books disjoint from committed1160–1166metadata. Keys and sources are not redrawn on search results. K supplies only glyph naming; C24 supplies151opening letters; C12 supplies91; R supplies ciphertext only. Plant calls are600s except Rplant0 at900s; null calls300s. Both plants are attempted at each rung when the stage deadline permits. Procedural input/answer separation is not independent-evaluator or OS-enforced blindness.
+
+|Model|Rung|Result|Correct characters per plant|Matched-null statuses|
+|---|---|---|---|---|
+'''+ '\n'.join(ladderrows)+f'''
+
+L*={lad['Lstar']}. A recovery requires at least1,007of1,027letters plus legal exact re-encryption of every message under both recovered and planted keys, certifying every residual as ciphertext-equivalent. A K result is a naming-oracle diagnostic and cannot release an unknown-key owner gate. Gate disposition: **{gate['status']}**; per-case counts are **{gate.get('correct_counts',[r.get('correct_counts') for r in gate.get('rows',[])])}**. Empty means not generated under the unpowered rule, not a measured zero-of-four failure. A single3/4is marginal. The wall/request-draft and fallback dispositions are retained separately; no unsupported48hour forecast or job submission is made.
+
+## One frozen Eye import and horizon comparisons
+
+[FREEZE1167](../results/zsucc_1167_20261107/FREEZE1167.json) is pushed before the sole public packet import. Route **{eye['route']}**. Prior all-nine framing,83labels,no doubles,opening mask/copy diagnostics and1164counts are already exposed; no held-out message claim is made. The new prediction is exact legality and readable output under this frozen decoder. A capped full call is not a rejection, and a submitted255-cell prefix is not a SAT certificate.
+
+Budgets are per packet/model:600sEye and300scomparison, shared across49/98/255/full as2%/3%/10%/85%. This allocation is frozen before access. Increasing horizons are processed round-robin so comparisons at a common horizon remain visible before expensive full queries. Exact earlier UNSAT carries to extensions without another query. Caps and time-limited unrun comparisons remain in every denominator; intervals below bound the SAT rate, rather than treating unfinished cases as zero. Four parent nulls use seeds1167300000–3; eight iid and eight opening-conditioned strings use1167600000–7and1167600100–7. The parent constructor preserves the original detected spans/borders,first49,openingforks,bodyhistograms,no doubles,atleast30changedcells,andnotacommonrename. All seed replays occur inside authorizedStage4.
+
+|Model|Horizon|Eye|8 iid|8 opening-conditioned|4 parent nulls|
+|---|---:|---|---|---|---|
+'''+ '\n'.join(erows)+f'''
+
+**{title}** Full texts alone receive frozen A27 v3 scores, and every recovered key physically re-encrypts before reporting. Both reflection scores are report-only on the eyes. No new cipher SIGNAL or Tier2promotion follows from an unfinished legality search.
+
+## Replay and delivery
+
+[REPLAY1167](../results/zsucc_1167_20261107/REPLAY1167.json) replays every generated source/key/null seed and independently re-encrypts **{rep['keys_independently_reencrypted']}** synthetic recovered/completed keys over **{rep['physical_characters']:,}** characters. All **{rep['historical_pins_preserved']}** original pins are unchanged. Eye-derived artifacts are authenticated only in Stage4; closeout does not reopen the public source or its packet cache. Every recorded helper is reaped. Sources, generated bulk and executables stay ignored under generated/zs1167; compact hashes and regeneration commands are committed.
+
+The exact step1160and1162handoff payloads are folded into IDEAS and verified byte-for-byte. Running1165/1166rows are left untouched. README,the existing copy-structure map node,Tier1ledger rows and five plain-English daily sentences are updated; required map build,11Nodechecks,staged whitespace and artifact-budget checks are run before final delivery. AGENTS does not grow. No private fixture,scratch search,historicalEyeanswer,game/save/Steam/login,external contact/post,global installation,unrelated-process intervention,system/power setting or event-log access occurs.
+
+NEXT: {NEXT}
+'''
+ (ROOT/'notes/ZSUCC_20261107.md').write_text(report)
+ daily=f'''<!-- BEGIN_DAILY_STEP1167 -->
+## Daily summary — November 7, 2026, step 1167
+
+We built a puzzle search that reuses a successor choice every time the same letter returns.
+Complete small puzzles and four full-size tests confirmed that its answers obey the ring rules.
+Fresh practice messages tested recovery with supplied symbol names, opening letters, or ciphertext alone.
+The saved real-message experiment kept every finished and unfinished result separate from its random comparisons.
+{('A readable Eye candidate appeared and was independently checked.' if readable else 'No readable Eye text appeared, and the earlier results from steps 1160 and 1162 are now in the shared record.')}
+<!-- END_DAILY_STEP1167 -->'''
+ ledger=ROOT/'notes/IDEAS.md';text=ledger.read_text();text=re.sub(r'<!-- BEGIN_DAILY_STEP1167 -->.*?<!-- END_DAILY_STEP1167 -->',lambda _:daily,text,flags=re.S)
+ marker='<!-- BEGIN_STEP1167 -->';entries=f'''\n\n{marker}
+## Step1167 — Successor-table ring decoder
+
+|Tier|Hypothesis and test|Result and scope|
+|---|---|---|
+|1|Replace additiveZ83CP with exact chronological successor reuse; pay unknown bank inM2.|Six1164complete key sets plus twoM2sets,two proved faults,mechanism-off and4full-key controls pass; M1/M2COUNTGATE iidfull=-329.0854/-283.1741,conditioned=-262.7887/-216.8774.|
+|1|FreshK/C24/C12/Rladder and conditional owner gate.|L*={lad['Lstar']};gate={gate['status']};Konlyisdiagnostic. Historical1164K: {btext} {finalK['status']} at{finalK.get('seconds')}s versus600sCPcap. AllunfinishedsearchesUNKNOWN.|
+|1|Onepushedfreeze then exactEyelegality at49/98/255/full with4parentnull,8iid,8conditioned permodel.|Route={eye['route']};readable={readable};perhorizoncountsandSATintervals:[EYE_VERDICTS1167](../results/zsucc_1167_20261107/EYE_VERDICTS1167.json). Unrun/cappeddenominatorsretained;nomodelrejectionorSIGNALfromcaps.|
+|1|Replay keys,seeds,pins and shared ledger folds.|{rep['keys_independently_reencrypted']}keys/{rep['physical_characters']}characters independently reencrypted;{rep['historical_pins_preserved']}pins preserved;1160/1162payloads exact,1165/1166untouched.|
+
+Full report:[ZSUCC](ZSUCC_20261107.md). Owner98%plusprovenequivalencegateunchanged;noTier2promotion.
+
+NEXT: {NEXT}
+<!-- END_STEP1167 -->\n'''
+ if marker in text:text=re.sub(r'\n\n<!-- BEGIN_STEP1167 -->.*?<!-- END_STEP1167 -->\n?',lambda _:entries,text,flags=re.S)
+ else:text+=entries
+ ledger.write_text(text.rstrip()+'\n')
+ summary=f"Step1167ZSUCC:8completeoracles,2faults,mutant,4full-keycontrolsPASS;K1164={finalK['status']}@{finalK.get('seconds')}s;L*={lad['Lstar']};gate={gate['status']};Eye={eye['route']};readable={readable}."
+ mp=ROOT/'data/research-map.json';data=read(mp);node=next(n for n in data['nodes'] if n['id']=='copy-structure-admission-1163');node['observed']+=' '+summary;node['limits']+=' Successor exactness is validated on finite controls; naming-only recovery is not an unknown-key gate. Prefix caps and time-limited comparisons remainUNKNOWN. Unknown-reader source-name permutations are not98%source recovery.';node['next']=NEXT;node['revisitWhen']='A fresh C24 unknown-coordinate method passes the same exact controls and recovery gate before another fitted Eye decode.';node['evidence'].extend([dict(label='ZSUCC successor decoder and recovery ladder',path='notes/ZSUCC_20261107.md'),dict(label='ZSUCC frozen Eye horizon comparisons',path='results/zsucc_1167_20261107/EYE_VERDICTS1167.json')]);
+ if isinstance(data.get('latest'),dict):data['latest']['summary']=summary
+ write(mp,data)
+ (ROOT/'README.md').write_text(f'''# Noita Eye Messages
+
+**{title}** ZSUCC replaces the additive ring search with an exact successor-table consumer and checks an unknown-reader-bank variant. Eight complete small-puzzle key sets, two proved faults, a mechanism-off pair and four full-size key controls pass.
+
+The historical naming-only benchmark is {finalK['status']} at {finalK.get('seconds')} seconds, versus the earlier 600-second cap. Fresh ladder L*={lad['Lstar']}; owner gate={gate['status']}. The single frozen Eye campaign reports49/98/255/full horizons against identical random and parent-null comparisons; caps remain unresolved.
+
+[ZSUCC report](notes/ZSUCC_20261107.md) · [Eye comparisons](results/zsucc_1167_20261107/EYE_VERDICTS1167.json) · [Ledger](notes/IDEAS.md) · [Research map](research-map.html)
+
+NEXT: {NEXT}
+''')
+ manifest=[]
+ for p in sorted(G.rglob('*')):
+  if p.is_file() and 'eye' not in p.name.lower():manifest.append(pin(p))
+ if (R/'EYE_STAGE_ARTIFACTS1167.json').exists():manifest+=read(R/'EYE_STAGE_ARTIFACTS1167.json')['files']
+ write(R/'GENERATED_MANIFEST1167.json',dict(files=manifest,Eye_hashes_reused_from_stage4=True,regeneration=['/Users/vycdev/eyeloop/venv/bin/python scripts/zs1167_compile.py','/Users/vycdev/eyeloop/venv/bin/python scripts/zs1167_inputs.py build','/Users/vycdev/eyeloop/venv/bin/python scripts/zs1167_inputs.py generate ladder M1 M2','/Users/vycdev/eyeloop/venv/bin/python scripts/zs1167_close.py replay'],dependencies='Python3.12,numpy,python-sat,Appleclang++17,libproc,Git,Node;oneworker',source_reservations=pin(R/'RESERVATIONS1167.json'),recovery_freeze=pin(R/'DECODER_FREEZE1167.json'),Eye_freeze=pin(R/'FREEZE1167.json'),do_not_reimport_Eye='Historical frozenEyeoutputs only; no automaticnewEyeinvocation.'))
+ mapchecks();clock('stage5_document_complete');checkpoint('stage5 replay report ledger map checks artifact budget and final delivery')
+if __name__=='__main__':
+ if sys.argv[1]=='replay':replay()
+ else:document()
