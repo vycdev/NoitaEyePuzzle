@@ -1,0 +1,131 @@
+{
+  "caps": {
+    "full": 180,
+    "gated_R": 900,
+    "prefix": 60
+  },
+  "census": {
+    "bytes": 36408,
+    "path": "results/flexsolve_1182_20261107/CENSUS1182.json",
+    "sha256": "fbfbbea1d9674c817e7ff41c6a3cf823a6a0dd174c80de3352eb4cab00d4a7aa"
+  },
+  "chart_control": {
+    "bytes": 1046,
+    "path": "results/flexsolve_1182_20261107/CHART_CONTROL1182.json",
+    "sha256": "5e3dab0cbe837386a841c29fd3c80296bb7fc3f10c8a10e57d317f102eea5702"
+  },
+  "closeout_reserve_seconds": 90,
+  "compiled_engine": {
+    "bytes": 62784,
+    "path": "generated/fs1182/fs1182.dylib",
+    "sha256": "f88e45eea91d7cd1414793bf3ed85e39374644ee51ede396117f3689fa6994f5"
+  },
+  "dependencies": {
+    "bytes": 796,
+    "path": "results/flexsolve_1182_20261107/DEPENDENCIES1182.json",
+    "sha256": "e6fec9651b101462ac200814bb367908b9190371019b34bfaf219e75dba5a2d6"
+  },
+  "designs": [
+    "RUNOMETER4"
+  ],
+  "eligibility": "Stage2iidmedian position relative to255 is certified (RIGID/FLEXIBLE); point median may remain bracketed. No unresolved threshold median gets an Eye verdict.",
+  "files": [
+    {
+      "bytes": 4943,
+      "path": "scripts/fs1182_native.cpp",
+      "sha256": "d448854dcb8f522a3c423a3018fd6037effc6edc14ae75d58b504a86e868d1c1"
+    },
+    {
+      "bytes": 852,
+      "path": "scripts/fs1182_engine.py",
+      "sha256": "725ce994b01797afdc29f3cf2f76e3579556f9155a0241e3c5ecf0bbb32ea57f"
+    },
+    {
+      "bytes": 3639,
+      "path": "scripts/fs1182_cp.py",
+      "sha256": "64b146b1c0526afaddeccd1016e015e8bfd2d84d9e63670a9e46abcb3c22932e"
+    },
+    {
+      "bytes": 3709,
+      "path": "scripts/fs1182_solver.py",
+      "sha256": "9c878f14802fedc8249d60b5d2f30906f2d944c7497dd2fd18262ce65f6b739b"
+    },
+    {
+      "bytes": 4968,
+      "path": "scripts/fs1182_common.py",
+      "sha256": "61e390c891e0d1c7b2d91d2bffa705dfd6615391b8e4ec894ce1f30e53ee6bb7"
+    },
+    {
+      "bytes": 10420,
+      "path": "scripts/fs1182_census.py",
+      "sha256": "df61ac80416ba74fe2e514e59a4dbef85d18f35d2698f64ffca7de4d545b72a3"
+    },
+    {
+      "bytes": 9436,
+      "path": "scripts/fs1182_stage4.py",
+      "sha256": "b15d46fdac525ac4537d223216c691f8e2fd85c643e84579facdb679f1198856"
+    },
+    {
+      "bytes": 2627,
+      "path": "scripts/fs1182_ranker.py",
+      "sha256": "4658d3efcf4b61471c13e0360ad0afa304d39706ff09624a2218382998419cd2"
+    },
+    {
+      "bytes": 1965,
+      "path": "scripts/fs1182_readability.py",
+      "sha256": "95c7e13c7e49e71634f99c524c7facac205e99f8e88a04baa3af23507e57d2a5"
+    },
+    {
+      "bytes": 4084,
+      "path": "scripts/fs1182_replay.py",
+      "sha256": "a019a21b04d363379e1bec80dd36541dfef07282d635933dd6e8c245f44bbe94"
+    }
+  ],
+  "framing": "Canonical933/959 nine reset bodies, c0dropped,1027cells; row-major prefix first death, declared1181reset/chart conventions unchanged.",
+  "gated": [],
+  "gated_R_designs": [],
+  "gated_R_route": "NOT_APPLICABLE_NO_R_GATE",
+  "iid_seeds": {
+    "RUNOMETER4": [
+      1182686000,
+      1182686001,
+      1182686002,
+      1182686003,
+      1182686004,
+      1182686005
+    ]
+  },
+  "input_allowlist": [
+    "results/c1k1_eye_run_20261102/generated/EYE_INPUT.json",
+    "results/redteam_invariant_1065_20261105/generated/packet1065.json",
+    "data/derived/messages.json"
+  ],
+  "legality_schedule": "If no Rgate, fair rounds give every Eye/control packet one prefix query before deeper refinement; exact binary/dyadic selection skips previously capped points, no repeated prefix call, Stage4deadline closes remaining brackets.",
+  "opening_seeds": {
+    "RUNOMETER4": [
+      1182686100,
+      1182686101,
+      1182686102,
+      1182686103,
+      1182686104,
+      1182686105
+    ]
+  },
+  "packet_sha256_metadata": "92163ee334b3dc0d2becc9c2cf2c6b6261235b475ce31744ffa7c3132d64d94f",
+  "permission": "Owner/orchestrator step1182 new1687 explicitly authorizes this freeze-then-access legality branch without a recovery gate. A legal SAT witness is not recovered plaintext.",
+  "prefix_queries_end": "2026-11-07T22:23:33+00:00",
+  "prior_knowledge": "All9lengths,openingtree,49cellmask,83labels,noadjacentrepeats and copied-core facts are known. No message9holdout or independent structure is claimed.",
+  "rank_labels": "Strict Eyeoutlives all12 =>SURVIVAL_EXCESS; strictly earlier than all12=>EARLY_DEATH_EXCESS; otherwiseNO_EXCESS when ranks resolvable, elseUNKNOWN_CAPPED. RIGIDresults are uninformative unless Eyeoutlives everycontrol. Minimum one-sided rank probability1/13, exploratory acrossdesigns, no new SIGNAL.",
+  "readability": {
+    "bytes": 1444,
+    "path": "results/flexsolve_1182_20261107/READABILITY1182.json",
+    "sha256": "47d9c391010c2e92f0e4dd007ffd6efa161820c1c30c20fb03e1281113f26245"
+  },
+  "route": "One ciphertext-only Eye decode only for an R-gated design; crib-only gate lacks an actual known Eye plaintext crib, so its authorized action is free-naming legality and ranks. No crib is invented.",
+  "stage_end": "2026-11-07T22:25:03+00:00",
+  "tables": {
+    "bytes": 376934,
+    "path": "generated/fs1182/pinned/finite_tables.json",
+    "sha256": "0c096b0f2d675b71389df71ec1d3597f737871e5764e9ec1e8e1074693c2931a"
+  }
+}
