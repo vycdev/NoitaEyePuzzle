@@ -10,21 +10,21 @@
     "command": [
       "/Users/vycdev/code/NoitaEyePuzzle-lane3/generated/pc1166/solver"
     ],
-    "libproc_samples": 5,
+    "libproc_samples": 6,
     "libproc_short_reads": 0,
     "log": {
-      "bytes": 1444927,
+      "bytes": 1444923,
       "path": "generated/pc1166/outputs/controls_complete.native.log",
-      "sha256": "7f3a48c174b6e46fbee7534d880974d702eb62e4bcb338510a9489b6198066b3"
+      "sha256": "684cf6608263ead2c761e7745e74a7d271d329f63c92e8b4d3155dbef6dad720"
     },
     "memory_cap_bytes": 6442450944,
     "monitor": "libproc own child with child self RSS guard and wait4 fallback",
     "outer_capped": false,
-    "peak_rss_bytes": 2179072,
+    "peak_rss_bytes": 2277376,
     "reaped": true,
     "reason": null,
     "returncode": 0,
-    "seconds": 1.204184832982719
+    "seconds": 1.3327485420159064
   },
   "complete_verdict_queries": 9196,
   "details": [
@@ -142,16 +142,16 @@
       "case": 0,
       "correct": 1027,
       "host": "P_ECHO",
-      "peak_rss_bytes": 2031616,
-      "seconds": 0.0087125,
+      "peak_rss_bytes": 2064384,
+      "seconds": 0.00867971,
       "status": "SAT"
     },
     {
       "case": 1,
       "correct": 1027,
       "host": "P_ECHO",
-      "peak_rss_bytes": 2064384,
-      "seconds": 0.0085185,
+      "peak_rss_bytes": 2015232,
+      "seconds": 0.00846112,
       "status": "SAT"
     },
     {
@@ -159,15 +159,15 @@
       "correct": 1027,
       "host": "P_PAIR",
       "peak_rss_bytes": 2031616,
-      "seconds": 0.00714325,
+      "seconds": 0.00825079,
       "status": "SAT"
     },
     {
       "case": 1,
       "correct": 1027,
       "host": "P_PAIR",
-      "peak_rss_bytes": 2031616,
-      "seconds": 0.00755771,
+      "peak_rss_bytes": 2064384,
+      "seconds": 0.0069115,
       "status": "SAT"
     }
   ],
@@ -178,18 +178,18 @@
     "libproc_samples": 1,
     "libproc_short_reads": 0,
     "log": {
-      "bytes": 124940,
+      "bytes": 124824,
       "path": "generated/pc1166/outputs/controls_keysets.native.log",
-      "sha256": "48162dd55c5d7a2d03af8ad1de0362a9db326b98ccd0ecf44e48d6ae7bca59a3"
+      "sha256": "6f62d4198ae9810e6b249baeb078ef940fcafa438c2787dd4658bcf6adaeaaa8"
     },
     "memory_cap_bytes": 6442450944,
     "monitor": "libproc own child with child self RSS guard and wait4 fallback",
     "outer_capped": false,
-    "peak_rss_bytes": 1900544,
+    "peak_rss_bytes": 1933312,
     "reaped": true,
     "reason": null,
     "returncode": 0,
-    "seconds": 0.16726337501313537
+    "seconds": 0.22701870801392943
   },
   "masked_multimessage_controls": [
     {
@@ -321,6 +321,16 @@
       "status": "SAT"
     }
   ],
+  "native_binary": {
+    "bytes": 81160,
+    "path": "generated/pc1166/solver",
+    "sha256": "1734894d3add5a126fc51c965dfa93959a68115ba0c312eef3eab13321269c39"
+  },
+  "native_source": {
+    "bytes": 12792,
+    "path": "scripts/pc1166_solver.cpp",
+    "sha256": "532d32fa56169d32b150390a9f6dafbb9da439cddacbe0e48c7b40f0ed7c92e6"
+  },
   "pair_support_counterexample": {
     "ciphertext": [
       0,

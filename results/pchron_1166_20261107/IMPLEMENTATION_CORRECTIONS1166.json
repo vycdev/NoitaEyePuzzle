@@ -9,5 +9,19 @@
     "status": "CORRECTED_BEFORE_FRESH_PLANTS"
   },
   "matching": "Alternating reachability filters unsupported bank edges after Hall. Reduced exhaustive and fullkey controls rerun on final native binary.",
+  "matching_filter_failed_control": {
+    "counterexample": "Domains[{0},{1,2}] wrongly pruned unusedsite2 because alternating reachability omitted zero-length paths. Added diagonal reachability;961exactdomainpaircheck and9196fullverdicts pass afterward.",
+    "final_controls": {
+      "bytes": 6848,
+      "path": "results/pchron_1166_20261107/CONTROLS1166.json",
+      "sha256": "f1cbd5018bb308b2c48569cd8b8dc0b1113c73bc23f435fba19d582252e0b65f"
+    },
+    "log": {
+      "bytes": 934,
+      "path": "generated/pc1166/outputs/controls_matching_failed.log",
+      "sha256": "e22995ce9c9a083f987603dd313c83af5d0734fe4284a714b78986d7aed37623"
+    },
+    "status": "FAILED_CONTROL_REPAIRED_BEFORE_FRESH_PLANTS"
+  },
   "python_path": "python was absent from shell PATH; all actual Python commands use /Users/vycdev/eyeloop/venv/bin/python."
 }

@@ -1,0 +1,337 @@
+{
+  "CO_plant0_cap": 900,
+  "Eye_imports": 0,
+  "Lstar_rule": "Least informative powered opening rung by supplied named cell count, then CO,M12,M24,C12,C24. C49 remains historical powered fallback, not regraded or a new1166gate.",
+  "bank": "R2",
+  "files": [
+    {
+      "bytes": 1062,
+      "path": "scripts/pc1166_admin.py",
+      "sha256": "fd589ef6c77c80a508527e53bd25af7d4c7988f244ac1a72b7a0ad9794d047a9"
+    },
+    {
+      "bytes": 13001,
+      "path": "scripts/pc1166_campaign.py",
+      "sha256": "5edd7fd24175c88917041695c5d8f4277c0a916268ee8eaf1992955c402fc285"
+    },
+    {
+      "bytes": 6661,
+      "path": "scripts/pc1166_common.py",
+      "sha256": "11a5b6a43281e7ea864280777079a0019837d7b86eacfec2a064a3a4e0982b35"
+    },
+    {
+      "bytes": 5570,
+      "path": "scripts/pc1166_controls.py",
+      "sha256": "e1a46ec3affeb72646bc13c8697b23204a5d6ada11732c9626f69328b86a03bb"
+    },
+    {
+      "bytes": 1338,
+      "path": "scripts/pc1166_cp.py",
+      "sha256": "bd21276ed8d6a0ae98f1fe7cc4f0a7393eb90f065d83ed6782285559325cb5cd"
+    },
+    {
+      "bytes": 1537,
+      "path": "scripts/pc1166_detector.cpp",
+      "sha256": "ac0a8761056c0123c42ea2e489d60061d13ea8fe45040cb2d6c34e417aa76937"
+    },
+    {
+      "bytes": 1152,
+      "path": "scripts/pc1166_dev.py",
+      "sha256": "6cd6546e65b91dabdbfc4d0eb0f38777797de6a9827ec3dd95f85ea1e27c81c8"
+    },
+    {
+      "bytes": 3681,
+      "path": "scripts/pc1166_enhance.py",
+      "sha256": "a6bdd5e7e45854977f718403c7a98194a19f681a987a2ccf2237b99f09b4b894"
+    },
+    {
+      "bytes": 8417,
+      "path": "scripts/pc1166_eye.py",
+      "sha256": "8a6890337ed21401ecc7ff215940fef1bebddaab21a6322c98ceeaaef0e88889"
+    },
+    {
+      "bytes": 9106,
+      "path": "scripts/pc1166_legacy.py",
+      "sha256": "17e343437d5beb5fb1d359767e938200be01b0504cc2b609f56f9662fcfc45ae"
+    },
+    {
+      "bytes": 1406,
+      "path": "scripts/pc1166_matching.py",
+      "sha256": "610d4827c0df3cfdece87b2651ef9b2f1275f3f914ec87eac3b497fad4512e80"
+    },
+    {
+      "bytes": 523,
+      "path": "scripts/pc1166_matching_control.cpp",
+      "sha256": "f195291fde76f0e77cf1de76c128c7e859fe7db1f0f28d4ef3bd097997f14a1d"
+    },
+    {
+      "bytes": 7882,
+      "path": "scripts/pc1166_model.py",
+      "sha256": "d5164fb258a09b840827234b4e0144758f8a153e113f834a7c7628dcb76107ac"
+    },
+    {
+      "bytes": 2583,
+      "path": "scripts/pc1166_native.py",
+      "sha256": "3bdca936f0f68970ce4aa68f3370b09940d7a9ef1d4aed4568e2a17e40b14cee"
+    },
+    {
+      "bytes": 2410,
+      "path": "scripts/pc1166_nulls.py",
+      "sha256": "a0dec667d6a0f40f3266242c9157f713c83630bd6dedc30d9c6a1243710dd1d0"
+    },
+    {
+      "bytes": 1621,
+      "path": "scripts/pc1166_readability.py",
+      "sha256": "aa7c85bd142d61aca167614d5ed539b973a521a2fddb0ec369f2ef2fb71c5af2"
+    },
+    {
+      "bytes": 1128,
+      "path": "scripts/pc1166_setup.py",
+      "sha256": "d5a83362fea3c7768323ce4c16008c7d213f6a1be299f0cd14e6de201bf5da71"
+    },
+    {
+      "bytes": 12792,
+      "path": "scripts/pc1166_solver.cpp",
+      "sha256": "532d32fa56169d32b150390a9f6dafbb9da439cddacbe0e48c7b40f0ed7c92e6"
+    },
+    {
+      "bytes": 3402,
+      "path": "scripts/pc1166_solver.py",
+      "sha256": "80eabce6ae7758c9aab0f80617e66b164efe733401e6e2492972dd1d0ee1eba0"
+    },
+    {
+      "bytes": 5338,
+      "path": "scripts/pc1166_source.py",
+      "sha256": "9887684b18c90ed37d32b1012b7ffeeea564904474dc1f3311e9cadbd0374c98"
+    },
+    {
+      "bytes": 3351,
+      "path": "scripts/pc1166_sources.py",
+      "sha256": "f87abbf8b1204e33ffb29302434b65ef57c2fb22f2656b0f1d46990cc49888e5"
+    },
+    {
+      "bytes": 4521,
+      "path": "scripts/pc1166_stage0.py",
+      "sha256": "1ecb844c0e6e2a91fe0e286d4fdb74adfe8295f166f7b396ab41a2bf22b18025"
+    }
+  ],
+  "gate_rule": "Freeze selected rung/settings before4freshplant/nullgeneration.>=3/4owner-rule successes and all4nulls UNSATorcompleteA27v3unreadable, exactphysicalreencryption. Unique plaintext still requires exact; ambiguity credit is actual same-ciphertext legal pair.",
+  "hard_cap_seconds": 12600,
+  "hosts": [
+    {
+      "bank_recipe": 20,
+      "id": "P_ECHO",
+      "index": 24,
+      "mode": 1,
+      "period": 49,
+      "source": "P"
+    },
+    {
+      "bank_recipe": 26,
+      "id": "P_PAIR",
+      "index": 30,
+      "mode": 3,
+      "period": 49,
+      "source": "P"
+    }
+  ],
+  "language": {
+    "bytes": 1079,
+    "path": "results/pchron_1166_20261107/LANGUAGE1166.json",
+    "sha256": "be43c9722fd2135d0aa469e39dee7532d3bd9f69113aa0fd2b9a3246f9ad315e"
+  },
+  "mask_rule": "M24: 49bit mask true iff all9ciphertexts agree at that opening position; supply parent true named ranks at true bits, -1 at blanks. M12: keep zero-based even indexed members of M24 named-position list (first,third,...). Same parent mask/crib supplied to matched null.",
+  "nominal_cap_seconds": 600,
+  "null_rule": "Unchanged strict1084copy-preservingblocknull>=30changes;truth supplied only to generation for parent-source modular contradiction, not solver.",
+  "pilot_success": "Both plants>=1007/1027; each residual certified by two legal full keys yielding identical ciphertext; exact re-encryption; both matched nulls UNSAT. No gate credit for D alone.",
+  "readability": {
+    "bytes": 655,
+    "path": "results/pchron_1166_20261107/READABILITY1166.json",
+    "sha256": "6f7e9cdf77ebf222fa0421640d5745e9c7631375875a9b5ed921907b28f9f5cb"
+  },
+  "rungs": [
+    "D",
+    "C24",
+    "C12",
+    "M24",
+    "M12",
+    "CO"
+  ],
+  "scheduler": "Rungs in declared order; both host plant0 calls first, then plant1/nulls if nominal cap fits after reserving all later plant0 nominal caps; primary calls reserve60seconds for each later host/rung plant0. All unspent time passes to later calls. No first-WALL stop. Calls get nominal cap or explicit stage-deadline truncation preserving60seconds per remaining primary; no truncated call is described as a full-budget benchmark. At6300 assess wall fallback only if every new rung has been called; otherwise continue the required ladder to7200, then record unresolved horizons and use authorized C49/ungated legality fallback if no power. Unrun calls stay UNRUN_TIME_LIMIT.",
+  "seal": "Inputs and outputs committed/pushed before solve and before grading. Procedural one-executor separation, no OS secrecy claim.",
+  "seeds": {
+    "Eye_parent_null_seeds": [
+      1166300000,
+      1166300001,
+      1166300002,
+      1166300003
+    ],
+    "gate_null_seeds": [
+      1166450000,
+      1166450001,
+      1166450002,
+      1166450003
+    ],
+    "gate_seeds": [
+      1166400000,
+      1166400001,
+      1166400002,
+      1166400003
+    ],
+    "inventory": {
+      "bytes": 113191,
+      "path": "generated/pc1166/reservation_inventory.json",
+      "sha256": "9707505138040d3dbb8f77755c975d3750090c27b3b1f967e5713c7dce079f5a"
+    },
+    "null_seeds": [
+      1166150000,
+      1166150001
+    ],
+    "plant_seeds": [
+      1166100000,
+      1166100001
+    ],
+    "prior_id_count": 28065,
+    "reserved_ids": [
+      64699,
+      64700,
+      64701,
+      64702,
+      64703,
+      64704,
+      64705,
+      64706,
+      64707,
+      64708,
+      64709,
+      64710,
+      64711,
+      64712,
+      64714,
+      64715,
+      64716,
+      64717,
+      64718,
+      64719,
+      64720,
+      64721,
+      64722,
+      64723,
+      64724,
+      64725,
+      64726,
+      64727,
+      64728,
+      64729,
+      64730,
+      64731,
+      64732,
+      64733,
+      64734,
+      64735,
+      64736,
+      64737,
+      64738,
+      64739,
+      64741,
+      64742,
+      64743,
+      64744,
+      64745,
+      64746,
+      64747,
+      64748,
+      64750,
+      64751,
+      64752,
+      64753,
+      64754,
+      64755,
+      64756,
+      64757,
+      64758,
+      64759,
+      64760,
+      64761,
+      64762,
+      64763,
+      64764,
+      64765,
+      64766,
+      64767,
+      64768,
+      64769,
+      64770,
+      64772,
+      64773,
+      64774,
+      64775,
+      64776,
+      64778,
+      64779,
+      64780,
+      64781,
+      64782,
+      64783,
+      64785,
+      64786,
+      64787,
+      64789,
+      64790,
+      64791,
+      64792,
+      64793,
+      64794,
+      64795,
+      64796,
+      64797,
+      64798,
+      64799,
+      64800,
+      64801,
+      64802,
+      64804,
+      64805,
+      64807
+    ],
+    "roles": {
+      "calibration": [
+        64699,
+        64700
+      ],
+      "gate": [
+        64707,
+        64710,
+        64711,
+        64712
+      ],
+      "pilot": [
+        64704,
+        64705
+      ]
+    },
+    "scope": "All committed exact reservation/source administrative basenames in HEAD and fetched origin/main. Protected1082 long-job metadata skipped; no other clone read. Existing1160 reservations included.",
+    "status": "EIGHT_DISJOINT_PUBLIC_BOOKS",
+    "used_ids": [
+      64699,
+      64700,
+      64704,
+      64705,
+      64707,
+      64710,
+      64711,
+      64712
+    ]
+  },
+  "solver": "PCHRON body-first chronological frontiers across all9messages; global modular graph, rank/phase propagation, Hall matching after every assignment, sound observed-site/rank count bounds. Calibration unigram order only; native90%of(seconds-10),CP-SATcompletion remaining(seconds-10),2legal pair-swap naming passes<=8seconds. One numerical worker/thread;6GiB child guards/watchdogs. Timeout CAPPED never rejection.",
+  "source_rule": "Unchanged1147verbatimbookwindow/source forks/copies/no adjacent emitted equality; no solver-conditioned redraw. Pilot uses next2books; gate uses last4; one key/book draw. Canonical R2B0=0 before generation. Same seeds across hosts, related rather than independent cohorts.",
+  "sources": {
+    "bytes": 5951,
+    "path": "results/pchron_1166_20261107/SOURCES1166.json",
+    "sha256": "b3e7dc0f986cac7252755cf411777eeab85507d9b357b5c049eda7bee03bbd17"
+  },
+  "stage2_deadline_seconds": 7200,
+  "stage3_deadline_seconds": 9000,
+  "status": "FROZEN_BEFORE_FRESH_PILOT_GENERATION",
+  "wall_fallback_at_seconds": 6300
+}

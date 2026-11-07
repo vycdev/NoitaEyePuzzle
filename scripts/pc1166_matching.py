@@ -11,6 +11,7 @@ bool matching(State&s,bool&changed){
    return false;};
  for(int a=0;a<A;a++){vector<int>v(n);if(!visit(a,v))return false;}
  int V=A+n;vector<U>reach(V);U free=0;
+ for(int i=0;i<V;i++)reach[i]=bit(i);
  for(int a=0;a<A;a++){U m=s.B[a];while(m){int x=first(m);m&=m-1;
    if(mate[a]==x)reach[A+x]|=bit(a);else reach[a]|=bit(A+x);}}
  for(int x=0;x<n;x++)if(owner[x]<0)free|=bit(A+x);
