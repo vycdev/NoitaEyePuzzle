@@ -1,3 +1,13 @@
+<!-- BEGIN_DAILY_STEP1170 -->
+## Daily summary — November 7, 2026, step 1170
+
+We are testing whether ordinary letter patterns help solve a puzzle based on movement around 83 positions.
+The program proposes likely letters and then checks them against every rule of the puzzle.
+Fresh public books provide practice messages and separate books teach the letter patterns.
+The real Eye messages stay closed unless the frozen recovery test succeeds.
+The completed results from steps 1165 and 1166 are now preserved in the shared record.
+<!-- END_DAILY_STEP1170 -->
+
 <!-- BEGIN_DAILY_STEP1167 -->
 ## Daily summary — November 7, 2026, step 1167
 
@@ -26297,3 +26307,35 @@ Full report: [ZSUCC](ZSUCC_20261107.md). The owner's 98% plus proven-equivalence
 
 NEXT: Test the successor equation after scaling coordinates by 28, using r in 1–56, on fresh plants with glyph names supplied.
 <!-- END_STEP1167 -->
+
+
+<!-- FOLDED1170 step1165_IDEAS_ROWS.md 7ebeba6a10493d3ac428406d37a054fef35f540e34d4f9297e1932b7c8ea1a5e -->
+# Step 1165 — lane 2 handoff
+
+We tested three exact ways to follow the cards on full-size artificial messages, but only the supplied-key controls returned complete texts. The frozen Eye test returned no text, so the proposed card system remains unresolved.
+
+| Hypothesis | Expected observation | Test | Result | Numerical line |
+|---|---|---|---|---|
+| TC2 remains inside the counting window after the actual opening conditioning. | Expected global map classes stay below the admission threshold. | Exact COUNT1152 endpoint adapter, 46,230 reduced permutations, 918-cell opening-trie accounting and paid OPEN_L12/L24 cribs. | UNCLEAR for recovery; exact count PASS. | Conditioned log10 expected classes: R −142.954842; OPEN_L12 −174.428455; OPEN_L24 −203.055730. Iid counterparts: −200.819605/−331.073707/−416.955533. |
+| Retained site links can make a full-size TC2 decoder practical. | Both fresh plants recover at least 1007/1027 characters with legal residual equivalence and clean null outputs. | E1 finite-site BV, incremental CNF and compact conditional-link CNF; each passes six complete reduced key sets, two proved faults and a no-double mutant. Full-size two-plant ladder, both plants retained at every wall. | UNCLEAR; no powered naming-unknown rung, L* unknown, fresh owner gate NOT_RUN. | E1 supplied-key controls 1027/1027 twice at 18.354/17.390s. Compact supplied-key control 1027/1027 at 78.061s, 581.469MiB. All unknown-key complete selections absent; correct-character counts NA. |
+| A frozen exact TC2 legality call settles an Eye horizon. | SAT supplies a complete legal witness at that horizon; UNSAT excludes that exact key set. | One pushed freeze, one original Eye import, total row-major cell horizons49/98/full1027; each with 8 iid, 8 conditioned and 4 copy-preserving parent nulls. | UNCLEAR; no readable Eye text, key-set exclusion or exact first-death position. | Eye CAPPED at600.291/600.151/222.442s. All 63 calls ran; 0 SAT. Iid U/C=4/4,5/3,8/0; conditioned 0U/8C and parent nulls 0U/4C at every horizon. No unrun calls. |
+
+Detailed report: [TC2DEC_20261107.md](../TC2DEC_20261107.md). Compact receipts: `results/tc2dec_1165_20261107/`. Original and corrected native allocator-cap receipts are preserved. Additional predeclared synthetic prefix schedules are exposed diagnostics, not fresh recovery or gate credit; final receipts include every call and peak RSS. No long job was submitted.
+
+NEXT: Build a native TC2 card-path propagator with exact radius-2 completion, starting with naming and full plaintext supplied.
+
+Final validation: 145 solver calls ({'CAPPED': 87, 'SAT': 31, 'UNSAT': 27}); all 151 children reaped, zero monitor faults, peak 4985.516MiB. Both plant seeds, six strict nulls and 48 nested random-horizon packets replay exactly; 41 key/witness records re-encrypt at their recorded horizons.
+
+
+
+<!-- FOLDED1170 step1166_IDEAS_ROWS.md 7c348c61845481ea350c53544a530a17f8593daaf45e9f09c594fe0f8830f257 -->
+# Step1166 PCHRON Tier1 rows
+
+|Date|Tier|Idea|Result|Evidence|
+|---|---|---|---|---|
+|2026-11-07|1|P_ECHO chronological R2 matching bank, partial opening cribs|D:WALL,C24:WALL,C12:WALL,M24:WALL,M12:WALL,CO:WALL; full Eye 0/0/1/0 (109.6s); nulls 0/0/4/0 (202.5s); iid 0/8/0/0 (6.4s); conditioned 0/0/8/0 (148.6s). No readable Eye text.|[PCHRON](../PCHRON_20261107.md)|
+|2026-11-07|1|P_PAIR chronological R2 matching bank, partial opening cribs|D:WALL,C24:WALL,C12:WALL,M24:WALL,M12:WALL,CO:WALL; full Eye 0/0/1/0 (110.6s); nulls 0/0/4/0 (202.2s); iid 0/8/0/0 (6.1s); conditioned 0/0/8/0 (148.2s). No readable Eye text.|[PCHRON](../PCHRON_20261107.md)|
+
+The chronological solver passed complete small-puzzle and supplied-key controls, then tested fresh shorter and partial opening cribs under frozen budgets. One frozen Eye run was compared with matched nulls and random strings, with capped and unrun cases kept explicit; no readable Eye text appeared.
+
+<!-- END_FOLDS1170 -->
