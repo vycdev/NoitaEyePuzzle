@@ -2,6 +2,7 @@
   "all_recorded_children_reaped": true,
   "cap_per_child_gib": 6,
   "elapsed_seconds": 9972.606842,
+  "final_check_elapsed_seconds": 10193.05919,
   "library_threads_per_worker": 1,
   "max_numerical_workers": 2,
   "native_reasons": {
@@ -13,5 +14,46 @@
     "TIME": 6
   },
   "peak_rss_bytes": 2325561344,
-  "peak_rss_mib": 2217.828125
+  "peak_rss_mib": 2217.828125,
+  "preflight_reasons": {
+    "EXIT": 3,
+    "MEMORY": 3,
+    "TIME": 3
+  },
+  "research_outer_time_events": [
+    {
+      "native_reaped_before_outer_timeout": true,
+      "native_receipt": {
+        "bytes": 142,
+        "path": "generated/np1174/outputs/ladder_TRIADIC17_C12_0.native.resource.json",
+        "sha256": "62c123671c524522c3ba49ca025adb612b0d6592f631e8db9f6212b8ce7f375b"
+      },
+      "outer_reason": "TIME",
+      "tag": "ladder_TRIADIC17_C12_0"
+    },
+    {
+      "native_reaped_before_outer_timeout": true,
+      "native_receipt": {
+        "bytes": 142,
+        "path": "generated/np1174/outputs/ladder_TRIADIC17_C12_1.native.resource.json",
+        "sha256": "f267ecff3fe72029791bab37fac00e102cb94997abdf385cc460cc40b6d7bc8a"
+      },
+      "outer_reason": "TIME",
+      "tag": "ladder_TRIADIC17_C12_1"
+    },
+    {
+      "native_reaped_before_outer_timeout": true,
+      "native_receipt": {
+        "bytes": 141,
+        "path": "generated/np1174/outputs/gate_POLEFIX17_C12_1_null.native.resource.json",
+        "sha256": "acf2c3864a7dcf207225f1ce27eebe30f24099417b0c70dd2ba2a04c89c608cb"
+      },
+      "outer_reason": "TIME",
+      "tag": "gate_POLEFIX17_C12_1_null"
+    }
+  ],
+  "research_reasons": {
+    "EXIT": 91,
+    "TIME": 3
+  }
 }
