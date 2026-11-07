@@ -1,0 +1,130 @@
+{
+  "external_process_commands_used": false,
+  "rows": [
+    {
+      "child": {
+        "attempt": 0,
+        "attempts": 1,
+        "cap_seconds": 10,
+        "command": [
+          "/Users/vycdev/eyeloop/venv/bin/python",
+          "/Users/vycdev/code/NoitaEyePuzzle-lane2/scripts/af1162_limit.py",
+          "10",
+          "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/af1162/outputs/preflight_small_0_monitor.json",
+          "/Users/vycdev/code/NoitaEyePuzzle-lane2/scripts/af1162_dummy.py",
+          "small"
+        ],
+        "log": {
+          "bytes": 311,
+          "path": "generated/af1162/outputs/preflight_small_0.log",
+          "sha256": "17dc918406d1ec72cc1fbedbb5b84ff5905aaad34bd73d3bf42ca7d8ea344787"
+        },
+        "monitor_receipt": {
+          "cap_seconds": 10.0,
+          "memory_cap_bytes": 1073741824,
+          "monitor": "libproc",
+          "peak_rss_bytes": 230424576,
+          "reaped": true,
+          "reason": null,
+          "returncode": 0,
+          "samples": 4,
+          "self_report_peak_bytes": 230408192,
+          "short_reads": 0,
+          "wait4_ru_maxrss_bytes": 230424576,
+          "wall_seconds": 1.5643264999962412
+        },
+        "returncode": 0,
+        "tag": "preflight_small",
+        "wall_seconds": 1.7101461659767665
+      },
+      "expected": null,
+      "kind": "small",
+      "status": "PASS"
+    },
+    {
+      "child": {
+        "attempt": 0,
+        "attempts": 1,
+        "cap_seconds": 12,
+        "command": [
+          "/Users/vycdev/eyeloop/venv/bin/python",
+          "/Users/vycdev/code/NoitaEyePuzzle-lane2/scripts/af1162_limit.py",
+          "12",
+          "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/af1162/outputs/preflight_large_0_monitor.json",
+          "/Users/vycdev/code/NoitaEyePuzzle-lane2/scripts/af1162_dummy.py",
+          "large"
+        ],
+        "log": {
+          "bytes": 318,
+          "path": "generated/af1162/outputs/preflight_large_0.log",
+          "sha256": "f01ca44e691e746df405a02573b9c9b4b7c9a87038bab5ae0169b1e208d3a48e"
+        },
+        "monitor_receipt": {
+          "cap_seconds": 12.0,
+          "memory_cap_bytes": 1073741824,
+          "monitor": "libproc",
+          "peak_rss_bytes": 1174847488,
+          "reaped": true,
+          "reason": "MEMORY",
+          "returncode": -9,
+          "samples": 14,
+          "self_report_peak_bytes": 965001216,
+          "short_reads": 0,
+          "wait4_ru_maxrss_bytes": 1174847488,
+          "wall_seconds": 5.054304291028529
+        },
+        "returncode": 124,
+        "tag": "preflight_large",
+        "wall_seconds": 5.19080058299005
+      },
+      "expected": "MEMORY",
+      "kind": "large",
+      "status": "PASS"
+    },
+    {
+      "child": {
+        "attempt": 0,
+        "attempts": 1,
+        "cap_seconds": 3,
+        "command": [
+          "/Users/vycdev/eyeloop/venv/bin/python",
+          "/Users/vycdev/code/NoitaEyePuzzle-lane2/scripts/af1162_limit.py",
+          "3",
+          "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/af1162/outputs/preflight_sleep_0_monitor.json",
+          "/Users/vycdev/code/NoitaEyePuzzle-lane2/scripts/af1162_dummy.py",
+          "sleep"
+        ],
+        "log": {
+          "bytes": 310,
+          "path": "generated/af1162/outputs/preflight_sleep_0.log",
+          "sha256": "f9778235bd92e361499d320dab49946da7ed4ebd829e546d08f6e2322f5b48c3"
+        },
+        "monitor_receipt": {
+          "cap_seconds": 3.0,
+          "memory_cap_bytes": 1073741824,
+          "monitor": "libproc",
+          "peak_rss_bytes": 20643840,
+          "reaped": true,
+          "reason": "TIME",
+          "returncode": -9,
+          "samples": 9,
+          "self_report_peak_bytes": 20643840,
+          "short_reads": 0,
+          "wait4_ru_maxrss_bytes": 20643840,
+          "wall_seconds": 3.0983694590395316
+        },
+        "returncode": 124,
+        "tag": "preflight_sleep",
+        "wall_seconds": 3.2330330839613453
+      },
+      "expected": "TIME",
+      "kind": "sleep",
+      "status": "PASS"
+    }
+  ],
+  "selected": "libproc",
+  "self_report": "SIGALRM getrusage every2s over inherited pipe; no helper thread",
+  "short_read_policy": "Three consecutive short reads while child alive; one retry then self-report fallback",
+  "status": "PASS",
+  "wait4": "Sole child reaper; Darwin ru_maxrss recorded in bytes"
+}
