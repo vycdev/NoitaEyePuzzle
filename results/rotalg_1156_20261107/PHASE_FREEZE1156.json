@@ -1,0 +1,20 @@
+{
+  "implementation": {
+    "bytes": 1982,
+    "path": "scripts/ra1156_phase.py",
+    "sha256": "37b4996aa2b1a315661045322ef748b02c4cfcf4b879d1328dd020046f03bfcf"
+  },
+  "null_seeds": [
+    1156150000,
+    1156150001
+  ],
+  "plant_seeds": [
+    1156100000,
+    1156100001
+  ],
+  "power_rule": "Both plant dials exactly recovered and both matched null packet maxima below6. Otherwise PHASE_WEAK and never use estimated dials in exact solving.",
+  "statistic": "For each body pair and each delta=dj-di, compare all cells t-u==delta mod83. Pick maximum glyph-coincidence rate, tie smallest delta. Contrast selected rate with pooled other82rates using fixed iid83Bernoulli variance. Threshold z>=6, strict unique maximum. Infer dials on graph of above-threshold pairs, require connected and all edges consistent.",
+  "status": "FROZEN_BEFORE_PILOT",
+  "threshold": 6.0,
+  "threshold_is_not_a_calibrated_pvalue": true
+}

@@ -1,0 +1,66 @@
+{
+  "bad_bijection": "UNSAT",
+  "disabled": [
+    [
+      0,
+      0,
+      0
+    ]
+  ],
+  "fault1": "Omitted physical exit shift disagrees with independent encrypter on fixed key.",
+  "fault2": "Duplicate inverse-wiring contacts make permutation completion UNSAT.",
+  "fixed_key": {
+    "bank": [
+      0,
+      1
+    ],
+    "cam": [],
+    "end": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "initials": [
+      [
+        0
+      ]
+    ],
+    "output": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "rotors": [
+      [
+        0,
+        2,
+        1,
+        4,
+        3
+      ]
+    ]
+  },
+  "mutant_accepts_disabled": true,
+  "plaintext": [
+    [
+      0,
+      0,
+      0
+    ]
+  ],
+  "production": [
+    [
+      0,
+      1,
+      4
+    ]
+  ],
+  "production_accepts": "SAT",
+  "production_rejects_disabled": "UNSAT",
+  "qualification": "Disabled stepping is tested under the same supplied key. With arbitrary keys its simple-substitution images are contained in production (identity wiring), so an unknown-key mutant-only witness cannot exist.",
+  "status": "PASS"
+}
