@@ -1,0 +1,96 @@
+{
+  "batch": 16,
+  "input": {
+    "bytes": 11914,
+    "path": "generated/tc2_1165/inputs/fallback_b16_OPEN_L24_pilot0.json",
+    "sha256": "f90bc3ca6fffc558c368af7eb7e46ba732813a3114c22935238fca4f27c8d154"
+  },
+  "output": {
+    "bytes": 807,
+    "path": "generated/tc2_1165/outputs/fallback_b16_OPEN_L24_pilot0.json",
+    "sha256": "b673735ad63454e692d21aac56a1fc12a5339f2f9db40795d1b8228552377e0a"
+  },
+  "peak_rss_bytes": 1122369536,
+  "plant": 0,
+  "prefix_witness": null,
+  "progress": {
+    "built_prefix_horizon_per_body": [
+      16,
+      16,
+      16,
+      16,
+      16,
+      16,
+      16,
+      16,
+      16
+    ],
+    "checks": 114,
+    "clauses": 1650571,
+    "distinct_emission_constraints": 59,
+    "encoding": "incremental retained-site binary CNF",
+    "peak_rss_bytes": 1122369536,
+    "phase": "checking_prefix",
+    "seconds": 598.792930333002,
+    "solved_prefix_horizon_per_body": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "solver": "cadical195",
+    "statistics": {
+      "conflicts": 1140087,
+      "decisions": 15233579,
+      "propagations": 1049339565,
+      "restarts": 57481
+    },
+    "variables": 386343
+  },
+  "reason": "TIME",
+  "receipt": {
+    "attempt": 0,
+    "cap_seconds": 600.0,
+    "engine": "CNF",
+    "input": {
+      "bytes": 11914,
+      "path": "generated/tc2_1165/inputs/fallback_b16_OPEN_L24_pilot0.json",
+      "sha256": "f90bc3ca6fffc558c368af7eb7e46ba732813a3114c22935238fca4f27c8d154"
+    },
+    "log": {
+      "bytes": 0,
+      "path": "generated/tc2_1165/tmp/fallback_b16_OPEN_L24_pilot0_0.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "memory_cap_bytes": 5905580032,
+    "monitor": "libproc",
+    "output": {
+      "bytes": 807,
+      "path": "generated/tc2_1165/outputs/fallback_b16_OPEN_L24_pilot0.json",
+      "sha256": "b673735ad63454e692d21aac56a1fc12a5339f2f9db40795d1b8228552377e0a"
+    },
+    "peak_rss_bytes": 1122353152,
+    "reaped": true,
+    "reason": "TIME",
+    "returncode": -9,
+    "samples": 1556,
+    "seconds": 600.2412059589988,
+    "self_report_peak_bytes": 0,
+    "short_reads": 0,
+    "status": "CAPPED",
+    "tag": "fallback_b16_OPEN_L24_pilot0",
+    "wait4_ru_maxrss_bytes": 1122369536,
+    "wall_seconds": 600.2395706659881
+  },
+  "recovery_credit": 0,
+  "reused_exposed_synthetic_case": true,
+  "rung": "OPEN_L24",
+  "seconds": 600.2412059589988,
+  "status": "CAPPED",
+  "tag": "fallback_b16_OPEN_L24_pilot0"
+}

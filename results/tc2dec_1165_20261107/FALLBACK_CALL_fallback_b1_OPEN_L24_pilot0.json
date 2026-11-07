@@ -1,0 +1,102 @@
+{
+  "batch": 1,
+  "input": {
+    "bytes": 11913,
+    "path": "generated/tc2_1165/inputs/fallback_b1_OPEN_L24_pilot0.json",
+    "sha256": "99478f84092040285beb133aaeb0c409d6b56ef69a890e2ce01214e9b1657400"
+  },
+  "output": {
+    "bytes": 894,
+    "path": "generated/tc2_1165/outputs/fallback_b1_OPEN_L24_pilot0.json",
+    "sha256": "bf80392a8f381c95d73a4e885675182cfa4e56b20f3f3d51b2077babecc1cb00"
+  },
+  "peak_rss_bytes": 832602112,
+  "plant": 0,
+  "prefix_witness": {
+    "bytes": 36051,
+    "path": "generated/tc2_1165/outputs/fallback_b1_OPEN_L24_pilot0.json.prefix.json",
+    "sha256": "dcd49c2b7514a6b582230247ecc2c7ebf7b65927c4b9266ae21f7190a032e33f"
+  },
+  "progress": {
+    "built_prefix_horizon_per_body": [
+      14,
+      14,
+      14,
+      14,
+      14,
+      14,
+      14,
+      14,
+      14
+    ],
+    "checks": 96,
+    "clauses": 1428253,
+    "distinct_emission_constraints": 49,
+    "encoding": "incremental retained-site binary CNF",
+    "last_prefix_result": "SAT",
+    "peak_rss_bytes": 832602112,
+    "phase": "checking_prefix",
+    "prefix_witness_physically_verified": true,
+    "seconds": 596.5446833340102,
+    "solved_prefix_horizon_per_body": [
+      13,
+      13,
+      13,
+      13,
+      13,
+      13,
+      13,
+      13,
+      13
+    ],
+    "solver": "cadical195",
+    "statistics": {
+      "conflicts": 903186,
+      "decisions": 12251167,
+      "propagations": 902202991,
+      "restarts": 41998
+    },
+    "variables": 334255
+  },
+  "reason": "TIME",
+  "receipt": {
+    "attempt": 0,
+    "cap_seconds": 600.0,
+    "engine": "CNF",
+    "input": {
+      "bytes": 11913,
+      "path": "generated/tc2_1165/inputs/fallback_b1_OPEN_L24_pilot0.json",
+      "sha256": "99478f84092040285beb133aaeb0c409d6b56ef69a890e2ce01214e9b1657400"
+    },
+    "log": {
+      "bytes": 0,
+      "path": "generated/tc2_1165/tmp/fallback_b1_OPEN_L24_pilot0_0.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "memory_cap_bytes": 5905580032,
+    "monitor": "libproc",
+    "output": {
+      "bytes": 894,
+      "path": "generated/tc2_1165/outputs/fallback_b1_OPEN_L24_pilot0.json",
+      "sha256": "bf80392a8f381c95d73a4e885675182cfa4e56b20f3f3d51b2077babecc1cb00"
+    },
+    "peak_rss_bytes": 832602112,
+    "reaped": true,
+    "reason": "TIME",
+    "returncode": -9,
+    "samples": 1562,
+    "seconds": 600.0855627090205,
+    "self_report_peak_bytes": 0,
+    "short_reads": 0,
+    "status": "CAPPED",
+    "tag": "fallback_b1_OPEN_L24_pilot0",
+    "wait4_ru_maxrss_bytes": 832602112,
+    "wall_seconds": 600.0841430420405
+  },
+  "recovery_credit": 0,
+  "reused_exposed_synthetic_case": true,
+  "rung": "OPEN_L24",
+  "seconds": 600.0855627090205,
+  "status": "CAPPED",
+  "tag": "fallback_b1_OPEN_L24_pilot0"
+}
