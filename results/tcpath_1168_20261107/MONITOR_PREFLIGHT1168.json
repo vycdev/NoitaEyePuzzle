@@ -1,0 +1,52 @@
+{
+  "SIGALRM": "disabled in libproc mode; only authorized self-report fallback uses timer",
+  "no_process_inventory": true,
+  "rows": [
+    {
+      "cap_seconds": 10,
+      "memory_cap_bytes": 1073741824,
+      "mode": "normal",
+      "monitor": "libproc",
+      "peak_rss_bytes": 230473728,
+      "reaped": true,
+      "reason": null,
+      "returncode": 0,
+      "samples": 4,
+      "self_report_peak_bytes": 0,
+      "short_reads": 0,
+      "wait4_ru_maxrss_bytes": 230473728,
+      "wall_seconds": 1.4327322500175796
+    },
+    {
+      "cap_seconds": 12,
+      "memory_cap_bytes": 1073741824,
+      "mode": "memory",
+      "monitor": "libproc",
+      "peak_rss_bytes": 1279410176,
+      "reaped": true,
+      "reason": "MEMORY",
+      "returncode": -9,
+      "samples": 8,
+      "self_report_peak_bytes": 0,
+      "short_reads": 0,
+      "wait4_ru_maxrss_bytes": 1279410176,
+      "wall_seconds": 2.760454125003889
+    },
+    {
+      "cap_seconds": 3,
+      "memory_cap_bytes": 1073741824,
+      "mode": "sleep",
+      "monitor": "libproc",
+      "peak_rss_bytes": 20742144,
+      "reaped": true,
+      "reason": "TIME",
+      "returncode": -9,
+      "samples": 9,
+      "self_report_peak_bytes": 0,
+      "short_reads": 0,
+      "wait4_ru_maxrss_bytes": 20742144,
+      "wall_seconds": 3.148465624952223
+    }
+  ],
+  "status": "PASS"
+}
