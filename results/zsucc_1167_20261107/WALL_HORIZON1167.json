@@ -1,0 +1,86 @@
+{
+  "all_M1_rungs_wall": true,
+  "rows": [
+    {
+      "model": "M1",
+      "plants": [
+        {
+          "case": 0,
+          "certified_prefix": 23,
+          "nodes": 1089280,
+          "seconds": 598.03,
+          "status": "CAPPED"
+        },
+        {
+          "case": 1,
+          "certified_prefix": 23,
+          "nodes": 835136,
+          "seconds": 598.032,
+          "status": "CAPPED"
+        }
+      ],
+      "rung": "K"
+    },
+    {
+      "model": "M1",
+      "plants": [
+        {
+          "case": 0,
+          "certified_prefix": 64,
+          "nodes": 6158208,
+          "seconds": 598.001,
+          "status": "CAPPED"
+        },
+        {
+          "case": 1,
+          "certified_prefix": 46,
+          "nodes": 2330368,
+          "seconds": 598.014,
+          "status": "CAPPED"
+        }
+      ],
+      "rung": "C24"
+    },
+    {
+      "model": "M1",
+      "plants": [
+        {
+          "case": 0,
+          "certified_prefix": 68,
+          "nodes": 6537344,
+          "seconds": 598.003,
+          "status": "CAPPED"
+        },
+        {
+          "case": 1,
+          "certified_prefix": 0,
+          "nodes": null,
+          "seconds": null,
+          "status": "UNRUN_TIME_LIMIT"
+        }
+      ],
+      "rung": "C12"
+    },
+    {
+      "model": "M1",
+      "plants": [
+        {
+          "case": 0,
+          "certified_prefix": 0,
+          "nodes": null,
+          "seconds": null,
+          "status": "UNRUN_TIME_LIMIT"
+        },
+        {
+          "case": 1,
+          "certified_prefix": 0,
+          "nodes": null,
+          "seconds": null,
+          "status": "UNRUN_TIME_LIMIT"
+        }
+      ],
+      "rung": "R"
+    }
+  ],
+  "rule": "Only independent legal-key prefix reencryption counts; assigned walk cells without a completed witness do not."
+}

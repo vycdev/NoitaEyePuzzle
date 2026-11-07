@@ -1,7 +1,7 @@
 """Synthetic replay, compact provenance, lane-one ledger and final delivery."""
 from zs1167_inputs import *
 from zs1167_run import decode,compact
-NEXT='Build a lazy SAT decoder over successor entries with replay-certified path nogoods, starting on fresh naming-supplied practice puzzles.'
+NEXT='Build a lazy SAT solver over successor entries and verify its path conflicts on fresh plants with the glyph names supplied.'
 
 def recover_key(raw,n,A,model):
  reset=[0]*n
@@ -61,7 +61,7 @@ def replay():
  clock('stage5_replay_complete',physical_characters=characters,keys=keys)
 
 def document():
- clock('stage5_document_before');controls=read(R/'CONTROLS1167.json');count=read(R/'COUNTGATE1167.json');lad=read(R/'LADDER1167.json');gate=read(R/'OWNER_GATE1167.json');kb=read(R/'K1164_COMPARISON1167.json');rep=read(R/'REPLAY1167.json');completion=read(R/'SYNTHETIC_COMPLETION1167.json') if (R/'SYNTHETIC_COMPLETION1167.json').exists() else dict(status='NOT_USED',calls=[]);ep=R/'EYE_VERDICTS1167.json';eye=read(ep) if ep.exists() else dict(rows=[],summaries={},readable_eye_text=False,route='CRIB_MENU_DRAFT_ONLY');children=[json.loads(s) for s in (R/'CHILDREN1167.jsonl').read_text().splitlines()];assert all(c['reaped'] for c in children);elapsed=(dt.datetime.now(dt.timezone.utc)-START).total_seconds();readable=eye['readable_eye_text'];title='A readable Eye candidate appeared.' if readable else 'No readable Eye text appeared.'
+ clock('stage5_document_before');controls=read(R/'CONTROLS1167.json');count=read(R/'COUNTGATE1167.json');lad=read(R/'LADDER1167.json');gate=read(R/'OWNER_GATE1167.json');kb=read(R/'K1164_COMPARISON1167.json');rep=read(R/'REPLAY1167.json');fallback=read(R/'FALLBACK_DISPOSITION1167.json') if (R/'FALLBACK_DISPOSITION1167.json').exists() else dict(status='NOT_APPLICABLE',stage2_seconds_remaining=0);completion=read(R/'SYNTHETIC_COMPLETION1167.json') if (R/'SYNTHETIC_COMPLETION1167.json').exists() else dict(status='NOT_USED',calls=[]);ep=R/'EYE_VERDICTS1167.json';eye=read(ep) if ep.exists() else dict(rows=[],summaries={},readable_eye_text=False,route='CRIB_MENU_DRAFT_ONLY');children=[json.loads(s) for s in (R/'CHILDREN1167.jsonl').read_text().splitlines()];assert all(c['reaped'] for c in children);elapsed=(dt.datetime.now(dt.timezone.utc)-START).total_seconds();readable=eye['readable_eye_text'];title='A readable Eye candidate appeared.' if readable else 'No readable Eye text appeared.'
  ladderrows=['|'+r['model']+'|'+r['rung']+'|'+r['status']+'|'+str([p['correct'] for p in r['plants']])+'|'+str([p['status'] for p in r['nulls']])+'|' for r in lad['rows']]
  erows=[]
  for model,byh in eye['summaries'].items():
@@ -72,6 +72,7 @@ def document():
  finalK=kb.get('SAT_companion',kb['ZSUCC']);btext='SAT successor companion' if 'SAT_companion' in kb else 'chronological successor solver';sat=read(R/'SAT_CONTROLS1167.json') if (R/'SAT_CONTROLS1167.json').exists() else None
  benchmark=f"Chronological final encoding: {kb['ZSUCC']['status']} in {kb['ZSUCC'].get('seconds')} s. "
  if 'SAT_companion' in kb:benchmark+=f"Fixed-naming successor-SAT companion: {kb['SAT_companion']['status']} in {kb['SAT_companion'].get('seconds')} s, {kb.get('SAT_correct')} correct characters. "
+ unrun_cases=[dict(model=r['model'],rung=r['rung'],case=p['case']) for r in lad['rows'] for p in r['plants'] if p['status']=='UNRUN_TIME_LIMIT']
  solverpeak=max((c['peak_rss_bytes'] for c in children if not c['tag'].startswith('preflight')),default=0)
  report=f'''# ZSUCC — step 1167, lane 1
 
@@ -113,7 +114,7 @@ Historical naming-only plant seed **1164100000**: {benchmark} The1164CP-SAT resu
 |---|---|---|---|---|
 '''+ '\n'.join(ladderrows)+f'''
 
-L*={lad['Lstar']}. A recovery requires at least1,007of1,027letters plus legal exact re-encryption of every message under both recovered and planted keys, certifying every residual as ciphertext-equivalent. A K result is a naming-oracle diagnostic and cannot release an unknown-key owner gate. Gate disposition: **{gate['status']}**; per-case counts are **{gate.get('correct_counts',[r.get('correct_counts') for r in gate.get('rows',[])])}**. Empty means not generated under the unpowered rule, not a measured zero-of-four failure. A single3/4is marginal. The wall/request-draft and fallback dispositions are retained separately; no unsupported48hour forecast or job submission is made.
+L*={lad['Lstar']}. A recovery requires at least 1,007 of 1,027 letters plus legal exact re-encryption of every message under both recovered and planted keys, certifying every residual as ciphertext-equivalent. A K result is a naming-oracle diagnostic and cannot release an unknown-key owner gate. Gate disposition: **{gate['status']}**; per-case counts are **{gate.get('correct_counts',[r.get('correct_counts') for r in gate.get('rows',[])])}**. Empty means not generated under the unpowered rule, not a measured zero-of-four failure. A single3/4is marginal. Remaining unrun cases are **{unrun_cases}**, bounded by the fixed synthetic stop before Eye access. The fallback disposition is **{fallback['status']}**; **{fallback.get('stage2_seconds_remaining',0):.1f} seconds** remained in its allocated stage, below the 1,320 seconds needed for its controls and two full diagnostic caps when time-limited. No fallback family exclusion is claimed. No measured completion supports an unknown-coordinate forecast within 480 hours, so no REQUEST_DRAFT_1167_READY file or job submission is made.
 
 ## One frozen Eye import and horizon comparisons
 
@@ -129,7 +130,7 @@ Budgets are per packet/model:600sEye and300scomparison, shared across49/98/255/f
 
 ## Replay and delivery
 
-[REPLAY1167](../results/zsucc_1167_20261107/REPLAY1167.json) replays every generated source/key/null seed and independently re-encrypts **{rep['keys_independently_reencrypted']}** synthetic recovered/completed keys over **{rep['physical_characters']:,}** characters. All **{rep['historical_pins_preserved']}** original pins are unchanged. Eye-derived artifacts are authenticated only in Stage4; closeout does not reopen the public source or its packet cache. Every recorded helper is reaped. Sources, generated bulk and executables stay ignored under generated/zs1167; compact hashes and regeneration commands are committed.
+[REPLAY1167](../results/zsucc_1167_20261107/REPLAY1167.json) replays every generated source/key/null seed and independently re-encrypts **{rep['keys_independently_reencrypted']}** synthetic recovered/completed key records over **{rep['physical_characters']:,}** characters. All **{rep['historical_pins_preserved']}** original pins are unchanged. Eye-derived artifacts are authenticated only in Stage4; closeout does not reopen the public source or its packet cache. Every recorded helper is reaped. Sources, generated bulk and executables stay ignored under generated/zs1167; compact hashes and regeneration commands are committed.
 
 The exact step1160and1162handoff payloads are folded into IDEAS and verified byte-for-byte. Running1165/1166rows are left untouched. README,the existing copy-structure map node,Tier1ledger rows and five plain-English daily sentences are updated; required map build,11Nodechecks,staged whitespace and artifact-budget checks are run before final delivery. AGENTS does not grow. No private fixture,scratch search,historicalEyeanswer,game/save/Steam/login,external contact/post,global installation,unrelated-process intervention,system/power setting or event-log access occurs.
 
@@ -164,7 +165,7 @@ NEXT: {NEXT}
  else:text+=entries
  ledger.write_text(text.rstrip()+'\n')
  summary=f"Step1167ZSUCC:8completeoracles,2faults,mutant,4full-keycontrolsPASS;K1164={finalK['status']}@{finalK.get('seconds')}s;L*={lad['Lstar']};gate={gate['status']};Eye={eye['route']};readable={readable}."
- mp=ROOT/'data/research-map.json';data=read(mp);node=next(n for n in data['nodes'] if n['id']=='copy-structure-admission-1163');node['observed']+=' '+summary;node['limits']+=' Successor exactness is validated on finite controls; naming-only recovery is not an unknown-key gate. Prefix caps and time-limited comparisons remainUNKNOWN. Unknown-reader source-name permutations are not98%source recovery.';node['next']=NEXT;node['revisitWhen']='A fresh naming-supplied successor method recovers full practice texts before moving to unknown coordinates and a recovery gate.';node['evidence'].extend([dict(label='ZSUCC successor decoder and recovery ladder',path='notes/ZSUCC_20261107.md'),dict(label='ZSUCC frozen Eye horizon comparisons',path='results/zsucc_1167_20261107/EYE_VERDICTS1167.json')]);
+ mp=ROOT/'data/research-map.json';data=read(mp);node=next(n for n in data['nodes'] if n['id']=='copy-structure-admission-1163');node['observed']+=' '+summary;node['limits']+=' Successor exactness is validated on finite controls; naming-only recovery is not an unknown-key gate. Prefix caps and time-limited comparisons remain UNKNOWN. Unknown-reader source-name permutations are not98%source recovery.';node['next']=NEXT;node['revisitWhen']='A fresh naming-supplied successor method recovers full practice texts before moving to unknown coordinates and a recovery gate.';node['evidence'].extend([dict(label='ZSUCC successor decoder and recovery ladder',path='notes/ZSUCC_20261107.md'),dict(label='ZSUCC frozen Eye horizon comparisons',path='results/zsucc_1167_20261107/EYE_VERDICTS1167.json')]);
  if isinstance(data.get('latest'),dict):data['latest']['summary']=summary
  write(mp,data)
  (ROOT/'README.md').write_text(f'''# Noita Eye Messages
@@ -181,7 +182,7 @@ NEXT: {NEXT}
  for p in sorted(G.rglob('*')):
   if p.is_file() and 'eye' not in p.name.lower():manifest.append(pin(p))
  if (R/'EYE_STAGE_ARTIFACTS1167.json').exists():manifest+=read(R/'EYE_STAGE_ARTIFACTS1167.json')['files']
- write(R/'GENERATED_MANIFEST1167.json',dict(files=manifest,Eye_hashes_reused_from_stage4=True,regeneration=['/Users/vycdev/eyeloop/venv/bin/python scripts/zs1167_compile.py','/Users/vycdev/eyeloop/venv/bin/python scripts/zs1167_inputs.py build','/Users/vycdev/eyeloop/venv/bin/python scripts/zs1167_inputs.py generate ladder M1 M2','/Users/vycdev/eyeloop/venv/bin/python scripts/zs1167_close.py replay'],dependencies='Python3.12,numpy,python-sat,Appleclang++17,libproc,Git,Node;oneworker',source_reservations=pin(R/'RESERVATIONS1167.json'),recovery_freeze=pin(R/'DECODER_FREEZE1167.json'),Eye_freeze=pin(R/'FREEZE1167.json'),do_not_reimport_Eye='Historical frozenEyeoutputs only; no automaticnewEyeinvocation.'))
+ write(R/'GENERATED_MANIFEST1167.json',dict(files=manifest,Eye_hashes_reused_from_stage4=True,regeneration=['/Users/vycdev/eyeloop/venv/bin/python scripts/zs1167_compile.py','/Users/vycdev/eyeloop/venv/bin/python scripts/zs1167_inputs.py build','/Users/vycdev/eyeloop/venv/bin/python scripts/zs1167_reproduce.py --output generated/zs1167/reproduced_new','/Users/vycdev/eyeloop/venv/bin/python scripts/zs1167_close.py replay'],dependencies='Python3.12,numpy,python-sat,ortools(controloracleimport),Appleclang++17,libproc,Git,Node;oneworker',source_reservations=pin(R/'RESERVATIONS1167.json'),recovery_freeze=pin(R/'DECODER_FREEZE1167.json'),Eye_freeze=pin(R/'FREEZE1167.json'),do_not_reimport_Eye='Historical frozenEyeoutputs only; no automaticnewEyeinvocation.'))
  mapchecks();clock('stage5_document_complete');checkpoint('stage5 replay report ledger map checks artifact budget and final delivery')
 if __name__=='__main__':
  if sys.argv[1]=='replay':replay()
