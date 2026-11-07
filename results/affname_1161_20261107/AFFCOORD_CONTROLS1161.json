@@ -1,0 +1,57 @@
+{
+  "attempts": [
+    {
+      "cap": 120,
+      "child": {
+        "cap_seconds": 120,
+        "command": [
+          "/Users/vycdev/eyeloop/venv/bin/python",
+          "/Users/vycdev/code/NoitaEyePuzzle-lane2/scripts/af1161_limit.py",
+          "120",
+          "/Users/vycdev/code/NoitaEyePuzzle-lane2/scripts/af1161_coord.py",
+          "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/af1161/inputs/coordinate_control.json",
+          "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/af1161/outputs/coordinate_control_120.json"
+        ],
+        "log": {
+          "bytes": 263,
+          "path": "generated/af1161/outputs/coordinate_control_120.log",
+          "sha256": "567d2a6ea45058f53a348d5eb33e7c83ae0dd9c3f6357b557e600f524b16ca6b"
+        },
+        "memory_cap_bytes": 6442450944,
+        "reaped": true,
+        "returncode": 125,
+        "tag": "coordinate_control_120",
+        "wall_seconds": 0.23360591696109623
+      },
+      "status": "CAPPED"
+    },
+    {
+      "cap": 600,
+      "child": {
+        "cap_seconds": 600,
+        "command": [
+          "/Users/vycdev/eyeloop/venv/bin/python",
+          "/Users/vycdev/code/NoitaEyePuzzle-lane2/scripts/af1161_limit.py",
+          "600",
+          "/Users/vycdev/code/NoitaEyePuzzle-lane2/scripts/af1161_coord.py",
+          "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/af1161/inputs/coordinate_control.json",
+          "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/af1161/outputs/coordinate_control_600.json"
+        ],
+        "log": {
+          "bytes": 263,
+          "path": "generated/af1161/outputs/coordinate_control_600.log",
+          "sha256": "3e2df7e01f709c84b84f6d8af2ed1d3f0c5c405d9fe065c96541ce3229e0712a"
+        },
+        "memory_cap_bytes": 6442450944,
+        "reaped": true,
+        "returncode": 125,
+        "tag": "coordinate_control_600",
+        "wall_seconds": 0.23837783298222348
+      },
+      "status": "CAPPED"
+    }
+  ],
+  "hidden_coordinate_seed": 1161000000,
+  "old_algebra_disclosure": "AFFINE_ALGEBRA already excludes three old conditional registered windows. The requested detector18set is not assumed equal to that old14set, so no verdict is transferred.",
+  "status": "CAPPED"
+}
