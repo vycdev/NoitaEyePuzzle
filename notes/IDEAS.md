@@ -1,3 +1,13 @@
+<!-- BEGIN_DAILY_STEP1184 -->
+## Daily summary — November 7, 2026, step 1184
+
+We built one exact puzzle decoder for two rules where each letter chooses between two public deck actions.
+It passed complete small-puzzle checks and recovered practice text when enough information was supplied.
+The fresh recovery gate finished with status PASS and character counts [1027, 1027, 1027, 1027].
+The real-message comparisons gave INDETERMINATE for the phase rule and NO_EXCESS for the deck rule, with time-limited cases kept unresolved.
+No readable Eye text appeared, and the next task is to derive stronger constraints across several action choices.
+<!-- END_DAILY_STEP1184 -->
+
 <!-- BEGIN_DAILY_STEP1180 -->
 ## Daily summary — November 7, 2026, step 1180
 
@@ -26590,3 +26600,47 @@ All fourteen designs reproduced the required copy pattern, but none recovered en
 |---|---|---|---|---|---|
 |2026-11-07|1|Reusable letter-dependent phase steps make PROUHET less rigid while retaining exact hidden-name recovery.|Finite exact controls; exposed NH24/R and8iid+8conditioned horizons; one shrinkdiagnostic.|UNCLEAR: bounded LP power/pilot results, no LP Eye call.|440.899301bits; {"exact": 0, "median": null, "power_probe": false, "proceeds": false, "target": 250, "target_met": false}. [Report](LETTERPHASE_20261107.md)|
 |2026-11-07|1|Shared affine source shifts widen the early puzzle clock without losing Hall decoding.|Exact alias quotient, controls, fresh ladder/gate and one selected-family Eye call.|NOTHING: NO_EXCESS; only finite-model legality credit.|446.538783bits; AF pilot{"exact": 8, "median": 189.5, "power_probe": true, "proceeds": false, "target": 250, "target_met": false}; gatePASS [1027, 1027, 1027, 1027]; EyeUNSAT@271. [Report](LETTERPHASE_20261107.md)|
+
+
+<!-- FOLDED1184 step1182_IDEAS_ROWS.md bb0e437afacc31cabaaa237131238c864672b31cb0c311f0fe19831a2f5fc26f -->
+# Step 1182 — FLEXSOLVE Tier 1 handoff
+
+We built an exact checker for twelve small puzzle machines while hiding their symbol names. The run found no readable Eye text; unresolved searches remain open, and random-matched failures of rigid machines do not solve or broadly exclude the puzzle.
+
+|Design|Tier 1 hypothesis, test and result|
+|---|---|
+|BELL24|We tested whether this machine can represent random puzzle messages after 255 cells when all 83 output symbols have unknown names. Its median first failure was [1, 1027] (UNRESOLVED); the Eye comparison was not eligible because the random-text median remained unresolved, 3 paid searches timed out, and no readable text appeared (UNCLEAR; no recovery-gate credit).|
+|BRAILLE64|We tested whether this machine can represent random puzzle messages after 255 cells when all 83 output symbols have unknown names. Its median first failure was [1, open] (UNRESOLVED); the Eye comparison was not eligible because the random-text median remained unresolved, 5 paid searches timed out, and no readable text appeared (UNCLEAR; no recovery-gate credit).|
+|CUBE24|We tested whether this machine can represent random puzzle messages after 255 cells when all 83 output symbols have unknown names. Its median first failure was [1, open] (UNRESOLVED); the Eye comparison was not eligible because the random-text median remained unresolved, 6 paid searches timed out, and no readable text appeared (UNCLEAR; no recovery-gate credit).|
+|JUGGLE20|We tested whether this machine can represent random puzzle messages after 255 cells when all 83 output symbols have unknown names. Its median first failure was [1, 1027] (UNRESOLVED); the Eye comparison was not eligible because the random-text median remained unresolved, 6 paid searches timed out, and no readable text appeared (UNCLEAR; no recovery-gate credit).|
+|KNIGHT83|We tested whether this machine can represent random puzzle messages after 255 cells when all 83 output symbols have unknown names. Its median first failure was [1, 1027] (UNRESOLVED); the Eye comparison was not eligible because the random-text median remained unresolved, 4 paid searches timed out, and no readable text appeared (UNCLEAR; no recovery-gate credit).|
+|LCGCARRY83|We tested whether this machine can represent random puzzle messages after 255 cells when all 83 output symbols have unknown names. Its median first failure was [1, open] (UNRESOLVED); the Eye comparison was not eligible because the random-text median remained unresolved, 5 paid searches timed out, and no readable text appeared (UNCLEAR; no recovery-gate credit).|
+|RUNOMETER4|We tested whether this machine can represent random puzzle messages after 255 cells when all 83 output symbols have unknown names. Its median first failure was 139 (RIGID); the Eye first-failure bracket was [257, 368] and its comparison was UNKNOWN_CAPPED, 53 paid searches timed out, and no readable text appeared (UNCLEAR; no recovery-gate credit).|
+|TABLET16|We tested whether this machine can represent random puzzle messages after 255 cells when all 83 output symbols have unknown names. Its median first failure was [1, open] (UNRESOLVED); the Eye comparison was not eligible because the random-text median remained unresolved, 5 paid searches timed out, and no readable text appeared (UNCLEAR; no recovery-gate credit).|
+|TETRIS81|We tested whether this machine can represent random puzzle messages after 255 cells when all 83 output symbols have unknown names. Its median first failure was [1, open] (UNRESOLVED); the Eye comparison was not eligible because the random-text median remained unresolved, 5 paid searches timed out, and no readable text appeared (UNCLEAR; no recovery-gate credit).|
+|TURTLE8|We tested whether this machine can represent random puzzle messages after 255 cells when all 83 output symbols have unknown names. Its median first failure was [1, 1027] (UNRESOLVED); the Eye comparison was not eligible because the random-text median remained unresolved, 3 paid searches timed out, and no readable text appeared (UNCLEAR; no recovery-gate credit).|
+|VORONOI27|We tested whether this machine can represent random puzzle messages after 255 cells when all 83 output symbols have unknown names. Its median first failure was [1, open] (UNRESOLVED); the Eye comparison was not eligible because the random-text median remained unresolved, 5 paid searches timed out, and no readable text appeared (UNCLEAR; no recovery-gate credit).|
+|XORSHIFT127|We tested whether this machine can represent random puzzle messages after 255 cells when all 83 output symbols have unknown names. Its median first failure was [1, open] (UNRESOLVED); the Eye comparison was not eligible because the random-text median remained unresolved, 5 paid searches timed out, and no readable text appeared (UNCLEAR; no recovery-gate credit).|
+
+NEXT: Derive a rigorous 254-cell iid legality-mass bound from unobserved-name multiplicity for the eleven unresolved transducers, with reduced exhaustive validation.
+
+
+
+<!-- FOLDED1184 step1183_IDEAS_ROWS.md 0fe65108d732177b336d11e864ea53c6c10c2381782908e7a7a1807e50e77940 -->
+No readable Eye text appeared, and the column test found 50 coincidences among 1,471 eligible pair-cells, below the frozen English band of 59–169 and Finnish band of 75–174. The opening beam failed synthetic power on both plants, its ciphertext-only gate was skipped, and the bounded crib menus returned no SAT result.
+
+| ID | Hypothesis | Expected observation | Test and numerical result | Tier 1 result |
+|---|---|---|---|---|
+| COLBEAM1183-COLUMN | A common text-blind injective pre-49 clock preserves English/Finnish column coincidences. | Eye K falls within held-out source bands. | K=50/1471; English 59–169, Finnish 75–174, uniform-83 6–39; COLUMN_LOW under the declared segmented corpus priors. No logical exclusion of every possible language text. | UNCLEAR |
+| COLBEAM1183-BEAM | A trigram column-exact beam powers gated C12 recovery. | At least one of two fresh plants reaches 98% with legal re-encryption and nulls UNSAT. | Both true openings absent from the final 4,096; top-1 accuracy 12/108 and 2/108; 0/2 qualifying decodes. Frozen crib ceilings are 92.405% and 91.431%, so unrun entries cannot repair power. Gate NOT_RUN_BEAM_UNPOWERED. | NOTHING |
+| COLBEAM1183-MENU | Column-exact openings improve the two gated finite menus. | Real SAT exceeds equal decoys by four, with complete banks. | TOFFOLI19 Eye 955 UNSAT/69 UNRUN, each parent 995/29, decoys 25/999; only 38 distinct full calls, all UNSAT. POLEFIX17 has 82 SURVIVE prefilters per bank and no full calls; each bank has 1,024 full-decoder slots UNRUN. SAT and CAPPED are zero; MENU_EXCESS unresolved. | UNCLEAR |
+
+
+
+<!-- BINACT1184_ROWS -->
+
+|Date|Tier|Hypothesis|Test|Verdict|Numbers and evidence|
+|---|---|---|---|---|---|
+|2026-11-07|1|Action-bit branching and naming-domain propagation recover binary text-dependent puzzle decks.|12exhaustive puzzles/36keysets;2faults;2mutants; supplied-keycontrols; exposed H/N/NH24/R.|UNCLEAR: POWERED; bounded caps remain UNKNOWN.|Powered['LP']; gatePASS[1027, 1027, 1027, 1027]. [BINACT](BINACT_20261107.md)|
+|2026-11-07|1|LP remains legal longer on the Eye messages than matched controls.|8iid/8conditioned flexibility, hidden-h/naming Eye vs12controls,60s then180s capped retries.|UNCLEAR: INDETERMINATE; no universal family exclusion.|FlexUNKNOWN_CAPPED; EyeCAPPED, interval[129, None], rank{"equal": 0, "greater": 0, "less": 0, "total": 12, "unresolved": 12}. [BINACT](BINACT_20261107.md)|
+|2026-11-07|1|TOPDECK remains legal longer on the Eye messages than matched controls.|8iid/8conditioned flexibility, hidden-h/naming Eye vs12controls,60s then180s capped retries.|UNCLEAR: NO_EXCESS; no universal family exclusion.|FlexRIGID; EyeUNSAT, interval[29, 29], rank{"equal": 4, "greater": 1, "less": 7, "total": 12, "unresolved": 0}. [BINACT](BINACT_20261107.md)|

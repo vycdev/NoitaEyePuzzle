@@ -1,0 +1,85 @@
+{
+  "no_gate_or_Eye_regrading": true,
+  "rows": [
+    {
+      "case": 0,
+      "host": "LP",
+      "result": {
+        "bank_guard_rejections": 0,
+        "deepest_body_positions": [
+          49,
+          29,
+          40,
+          49,
+          7,
+          14,
+          7,
+          7,
+          7
+        ],
+        "first_death_bracket": [
+          1,
+          1028
+        ],
+        "first_death_cell": null,
+        "forbidden_lags": [],
+        "grade": {
+          "correct": null,
+          "status": "CAPPED",
+          "success": false
+        },
+        "hall_calls": 8239716,
+        "initial_stage1_status": {
+          "reason": "Cannot admit a600s call before the Stage1 70min checkpoint.",
+          "status": "NOT_RUN_TIME_LIMIT"
+        },
+        "invalid_leaf_namings": 0,
+        "late_exposed_completion_after_eye": true,
+        "lookahead_nodes": 4806179,
+        "max_depth": 209,
+        "max_h_fixed": 27,
+        "memo_hits": 0,
+        "monitor": {
+          "cap_seconds": 600.0,
+          "command": [
+            "/Users/vycdev/eyeloop/venv/bin/python",
+            "/Users/vycdev/code/NoitaEyePuzzle/scripts/bk1184_driver.py",
+            "/Users/vycdev/code/NoitaEyePuzzle/generated/bk1184/inputs/late_H_LP_0.json",
+            "/Users/vycdev/code/NoitaEyePuzzle/generated/bk1184/outputs/late_H_LP_0.json"
+          ],
+          "last_errno": 0,
+          "log": {
+            "bytes": 641,
+            "path": "generated/bk1184/logs/late_H_LP_0_0.log",
+            "sha256": "36c50c83d2524f7ad162a01237fdac81cbcbb1acb52580464a3660547b2749ee"
+          },
+          "max_consecutive_faults": 0,
+          "memory_cap_bytes": 6442450944,
+          "peak_rss_bytes": 40239104,
+          "queue_wait_seconds": 0.0,
+          "reaped": true,
+          "reason": "EXIT",
+          "returncode": 0,
+          "seconds": 599.4347781249671,
+          "self_report": null,
+          "successful_libproc_samples": 1543,
+          "supervisor_returncode": 0,
+          "tag": "late_H_LP_0",
+          "wait4_rss_bytes": 40239104,
+          "wait4_ru_maxrss": 40239104
+        },
+        "nodes": 3388416,
+        "output": {
+          "bytes": 360,
+          "path": "generated/bk1184/outputs/late_H_LP_0.json",
+          "sha256": "39279bd14db8d292ce9211721f044f853c4efd9162fa8ffc9b6445f6619abce5"
+        },
+        "seconds": 599.107247666,
+        "solved_horizon": 0,
+        "status": "CAPPED",
+        "trace": []
+      },
+      "rung": "H"
+    }
+  ]
+}
