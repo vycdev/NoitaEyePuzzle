@@ -4,6 +4,7 @@ import urllib.request,unicodedata
 
 def main():
  rows=read(R/'SOURCES1172.json')['books']
+ if(R/'MENU_SOURCE_SUPPLEMENT1172.json').exists():rows+=read(R/'MENU_SOURCE_SUPPLEMENT1172.json')['books']
  for row in rows:
   paths=[ROOT/row[k]['path']for k in ('raw','normalized','body')]
   if all(p.exists()and pin(p)==row[k]for k,p in zip(('raw','normalized','body'),paths)):continue
