@@ -36,17 +36,40 @@ def phase_all():
   rr=[r for r in rows if r['kind']==kind];rates.append(dict(kind=kind,trials=len(rr),above_frozen_threshold=sum(r['max_z']>=6 for r in rr),connected_consistent=sum(r['dial_inference_accepted'] for r in rr),at_least_Eye_max_z=sum(r['max_z']>=eye['max_z'] for r in rr),max_z_min=min(r['max_z'] for r in rr),max_z_max=max(r['max_z'] for r in rr)))
  write(R/'EYE_PHASE1156.json',dict(status='REPORT_ONLY_PHASE_WEAK_PILOT',Eye=eye,rows=rows,rates=rates,dials_used_for_fitting=False,qualification='Frozen max statistic, no independent pvalue. All9Eyes and their opening/copy facts were previously exposed. Opening-conditioned and parent nulls preserve known structure. No statistical dials are supplied to a solver.'))
 
+def name30(o):
+ """Frozen report-only A30 naming using calibration A27fourgrams plus floor."""
+ import numpy as np
+ support=sorted(set(sum(o['coordinates'],[])));ix={v:i for i,v in enumerate(support)};xs=[np.array([ix[v] for v in r],np.int64) for r in o['coordinates']]
+ lp=np.load(G/'naming4.npy');floor=float(lp.min());uni=np.r_[np.load(G/'naming1.npy'),[0.,0.,0.]];freq=collections.Counter(sum(([int(v) for v in r] for r in xs),[]));order=sorted(range(30),key=lambda i:(-freq[i],i));letters=sorted(range(30),key=lambda a:(-uni[a],a));base=np.zeros(30,np.int64)
+ for i,a in zip(order,letters):base[i]=a
+ def score(z):
+  total=0.
+  for row in xs:
+   q=z[row];valid=(q[:-3]<27)&(q[1:-2]<27)&(q[2:-1]<27)&(q[3:]<27);a=q[:-3][valid];b=q[1:-2][valid];c=q[2:-1][valid];d=q[3:][valid];total+=float(lp[((a*27+b)*27+c)*27+d].sum())+floor*int((~valid).sum())
+  return total
+ best=base.copy();bs=score(best);rng=random.Random(1156)
+ for run in range(8):
+  z=base.copy() if run==0 else np.array(rng.sample(range(30),30),np.int64);sc=score(z)
+  for step in range(2000):
+   i,j=rng.sample(range(30),2);z[i],z[j]=z[j],z[i];ns=score(z);temp=8*(.1/8)**(step/1999)
+   if ns>=sc or rng.random()<math.exp(min(0,(ns-sc)/temp)):sc=ns
+   else:z[i],z[j]=z[j],z[i]
+   if sc>bs:bs=sc;best=z.copy()
+ mapping={v:int(best[ix[v]]) for v in support};bank=[-1]*30
+ for v,a in mapping.items():bank[a]=v
+ unused=iter(v for v in range(83) if v not in bank);bank=[next(unused) if v<0 else v for v in bank];plain=[[mapping[v] for v in r] for r in o['coordinates']];abc=ABC+'åäö'
+ return o|dict(key=o['key']|dict(bank=bank),plaintext=plain,naming_status='FROZEN_A30_CALIBRATION_NGRAM_WITH_UNKNOWN_FLOOR',naming_score=bs,inspection_text=[''.join(abc[a] for a in r) for r in plain])
+
 def worker(stage,kind,case,cap):
  case=int(case);cap=float(cap);ct=read(G/f'inputs/{kind}_{case}.json')['ciphertext'];A=30 if stage=='SUPPORT30' else 27
  eq=COPY_EQ if stage=='COPY' else [(i,0,j,0,f) for i,j,f in TREE] if stage=='GATED_R2' else []
  o=solve(ct,equalities=eq,A=A,cap=max(.005,cap-1))
  if o['status']=='SAT':
-  o=name(o);assert independent(CL,o['key'],o['plaintext'])==ct==literal(CL,o['key'],o['plaintext'])
+  o=name30(o) if o['support']>27 else name(o);assert independent(CL,o['key'],o['plaintext'])==ct==literal(CL,o['key'],o['plaintext'])
   for b,s,c,t,k in eq:assert o['plaintext'][b][s:s+k]==o['plaintext'][c][t:t+k]
   if o['support']<=27:
    from ra1156_readability import assess
-   o['A27_v3']=assess(o['plaintext'])
-   if o['A27_v3']['accepted_v3']:o['inspection_text']=[''.join(ABC[a] for a in row) for row in o['plaintext']]
+   o['A27_v3']=assess(o['plaintext']);o['inspection_text']=[''.join(ABC[a] for a in row) for row in o['plaintext']]
   else:o['A27_v3']=dict(accepted_v3=False,status='A30_CONTACT_SUPPORT_EXCEEDS_A27')
  write(G/f'outputs/legal_{stage}_{kind}_{case}.json',o)
 
@@ -55,7 +78,7 @@ def invoke(stage,kind,case,cap):
  if c['status']=='CAPPED':write(p,dict(status='UNKNOWN',execution_status='CAPPED',reason='FOREGROUND_OUTER_CAP',seconds=c['seconds']))
  else:assert c['status']=='DONE',c
  o=read(p)
- if kind=='Eye' and o.get('A27_v3',{}).get('accepted_v3'):print('READABLE EYE CANDIDATE: '+json.dumps(o['inspection_text']),flush=True)
+ if kind=='Eye' and o['status']=='SAT':print('SAT EYE WITNESS FOR READABILITY INSPECTION: '+json.dumps(o.get('inspection_text')),flush=True)
  return dict(stage=stage,kind=kind,case=case,status=o['status'],seconds=o['seconds'],outer_seconds=c['seconds'],output=pin(p),A27_v3=o.get('A27_v3'),exact_reencrypts=o.get('exact_reencrypts',False))
 
 def random_batch(stage,kind,start,cap):
@@ -64,7 +87,7 @@ def random_batch(stage,kind,start,cap):
 def freeze():
  before('stage4_FREEZE1156')
  gate=read(R/'OWNER_GATE1156.json');gated=gate['Eye_decodes_authorized']==1
- write(R/'FREEZE1156.json',dict(status='FROZEN_BEFORE_ONE_EYE_IMPORT',route='GATED_R2' if gated else 'UNGATED_EXACT_KEY_SET_LEGALITY',owner_gate=pin(R/'OWNER_GATE1156.json'),model=CL,definition_pins=read(R/'PINS1156.json')['pins'],solver=pin(ROOT/'scripts/ra1156_solver.py'),eye_worker=pin(Path(__file__)),phase=pin(R/'PHASE_FREEZE1156.json'),phase_pilot=pin(R/'PHASE_PILOT1156.json'),naming=pin(R/'NAMING_MODEL1156.json'),A27v3=pin(R/'READABILITY1156.json'),packet_sha256=PACKET_SHA,packet_path='generated/fd3_1150/inputs/EYE1150.json',framing='933/959; c0excluded;9resets; lengths98,102,117,101,136,123,118,119,113.',Eye_imports=1,phase_order='Eye,4parentnulls,64iid,64openingconditioned before legality',phase_use='Report-only because fixed pilot null criterion failed.',legality_order=['GATED_R2'] if gated else STAGES,SUPPORT27='Exact whole1027cell forward1rotor mechanical legality, <=27 decoded bank contacts, no plaintext openings or copied-source premises.',SUPPORT30='Same exact mechanical test with<=30contacts.',COPY=dict(equalities=COPY_EQ,premise='All18pinned rd1155map-passage windows are literal equal plaintext, despite being observed relabelled isomorphs in ciphertext. This source premise is assumed, not inferred. Full1027emissions plusSUPPORT27, no additional opening equalities.',pin=pin(ROOT/'scripts/rd1155_eye.py')),budgets=dict(total_stage_seconds=1500,Eye_call=300,parent_null_call=15,random_call=1,random_batch_outer=25,stage_closeout_reserve=20),random_rates='For each settled Eye verdict, same exact model on64iid+64opening-conditioned strings. Unrun and CAPPED are explicit. Generate and replay all128inputs regardless of settlement.',expected_interpretation='UNSAT excludes the exact named key set only. An UNSAT shared by random strings is not mechanism evidence. COPYUNSAT excludes only its explicit copy-source premise within this model. CAPPED never means rejection.',no_fit_after_freeze=True,known_prior_all_nine_facts='83glyphrange, lengths, openings, map isomorphs,933/959framing; this is not fresh heldout validation.'))
+ write(R/'FREEZE1156.json',dict(status='FROZEN_BEFORE_ONE_EYE_IMPORT',route='GATED_R2' if gated else 'UNGATED_EXACT_KEY_SET_LEGALITY',owner_gate=pin(R/'OWNER_GATE1156.json'),model=CL,definition_pins=read(R/'PINS1156.json')['pins'],solver=pin(ROOT/'scripts/ra1156_solver.py'),eye_worker=pin(Path(__file__)),phase=pin(R/'PHASE_FREEZE1156.json'),phase_pilot=pin(R/'PHASE_PILOT1156.json'),naming=pin(R/'NAMING_MODEL1156.json'),A30_naming='Frozen alphabet a-z,space,åäö; same8x2000swap search; any4gram containing an extra letter receives the fixed minimum calibration4gram score. A27v3is alphabet-ineligible if more than27contacts occur.',A27v3=pin(R/'READABILITY1156.json'),packet_sha256=PACKET_SHA,packet_path='generated/fd3_1150/inputs/EYE1150.json',framing='933/959; c0excluded;9resets; lengths98,102,117,101,136,123,118,119,113.',Eye_imports=1,phase_order='Eye,4parentnulls,64iid,64openingconditioned before legality',phase_use='Report-only because fixed pilot null criterion failed.',legality_order=['GATED_R2'] if gated else STAGES,SUPPORT27='Exact whole1027cell forward1rotor mechanical legality, <=27 decoded bank contacts, no plaintext openings or copied-source premises.',SUPPORT30='Same exact mechanical test with<=30contacts.',COPY=dict(equalities=COPY_EQ,premise='All18pinned rd1155map-passage windows are literal equal plaintext, despite being observed relabelled isomorphs in ciphertext. This source premise is assumed, not inferred. Full1027emissions plusSUPPORT27, no additional opening equalities.',pin=pin(ROOT/'scripts/rd1155_eye.py')),budgets=dict(total_stage_seconds=1500,Eye_call=300,parent_null_call=15,random_call=1,random_batch_outer=25,stage_closeout_reserve=20),random_rates='For each settled Eye verdict, same exact model on64iid+64opening-conditioned strings. Unrun and CAPPED are explicit. Generate and replay all128inputs regardless of settlement.',expected_interpretation='UNSAT excludes the exact named key set only. An UNSAT shared by random strings is not mechanism evidence. COPYUNSAT excludes only its explicit copy-source premise within this model. CAPPED never means rejection.',no_fit_after_freeze=True,known_prior_all_nine_facts='83glyphrange, lengths, openings, map isomorphs,933/959framing; this is not fresh heldout validation.'))
  checkpoint('stage4 FREEZE1156 before one framed Eye import')
  assert subprocess.check_output(['git','show','HEAD:results/rotalg_1156_20261107/FREEZE1156.json'],timeout=60)==(R/'FREEZE1156.json').read_bytes()
  # Checkpoint returns only after the freeze was pushed successfully.
