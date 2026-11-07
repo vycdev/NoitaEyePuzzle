@@ -1,0 +1,255 @@
+{
+  "Eye_imports": 0,
+  "binaries": [
+    {
+      "bytes": 61704,
+      "path": "generated/rt1171/rt1171_x",
+      "sha256": "63f0f2ed61146e713286cb56d7fa36c246b1e3f3fbe22d39e0752e3aea11784f"
+    },
+    {
+      "bytes": 61560,
+      "path": "generated/rt1171/rt1171_y",
+      "sha256": "283e6fea3f5001e681c6540b25623864c2efcf39ac3ba33305885b845b2a7227"
+    },
+    {
+      "bytes": 78232,
+      "path": "generated/rt1171/rt1171_yfix",
+      "sha256": "f7f6c29e4500b16aa7847c10b1f5b3f2e766b3cca298b1924faa596e2965349c"
+    },
+    {
+      "bytes": 61824,
+      "path": "generated/rt1171/rt1171_census",
+      "sha256": "07176983c313fe1624a5ad0d1c27ba67998844d7763bbf71dd00c4b29bfa48a9"
+    }
+  ],
+  "budget": {
+    "call_seconds": 600,
+    "internal_seconds": 597,
+    "maximum_allowed_child_bytes": 6442450944,
+    "solver_guard_bytes": 5905580032,
+    "worker_limit": 2
+  },
+  "build": {
+    "bytes": 3338,
+    "path": "results/tcred_1171_20261107/BUILD1171.json",
+    "sha256": "f1d5bc1df15002b5e02038faf0879d3527d23337efa1310f795a35955bb33562"
+  },
+  "code": [
+    {
+      "bytes": 1947,
+      "path": "scripts/rt1171_common.py",
+      "sha256": "bd927d5a8086858e5143c87012b0b0dec8c3ae7378c7b246e1be946228e0b369"
+    },
+    {
+      "bytes": 2268,
+      "path": "scripts/rt1171_model.py",
+      "sha256": "f4fdc6073ca636f085eb7dd24ebcaa73cfa786e4800c51ca978b1333e8b14f9f"
+    },
+    {
+      "bytes": 3611,
+      "path": "scripts/rt1171_native.hpp",
+      "sha256": "0e5dca369172952f2cbc13bec109c6f4b6ca7c3228642ee99c3195df47072aee"
+    },
+    {
+      "bytes": 4406,
+      "path": "scripts/rt1171_x.cpp",
+      "sha256": "1ed513636e013b3f92004d075da0f6205f4d7e41d0dd9db6c096d92e9e93a3dc"
+    },
+    {
+      "bytes": 4830,
+      "path": "scripts/rt1171_y.cpp",
+      "sha256": "5b16a899f28b976fc7aa9fc86e0c595836bc6718874102c43569280d99d4d90c"
+    },
+    {
+      "bytes": 5507,
+      "path": "scripts/rt1171_yfix.cpp",
+      "sha256": "ef5199844662c15644c3dcd8bde6db7db2abd8b1f288d3d5931a51e317699316"
+    },
+    {
+      "bytes": 4858,
+      "path": "scripts/rt1171_limit.py",
+      "sha256": "b63d5ecb7d3a160dc2682affd5b8ded5010a7a5ac9e85d34cb02f0002887d45a"
+    },
+    {
+      "bytes": 2273,
+      "path": "scripts/rt1171_run.py",
+      "sha256": "aa407db603b1012db7929fb4409aff541c6a4444ed26123bbb0eeceba3709079"
+    },
+    {
+      "bytes": 263,
+      "path": "scripts/rt1171_exec.py",
+      "sha256": "218ecadf4dbf143a7cc89a74215a6b4596e25f68c61693f53f37371f248dea29"
+    },
+    {
+      "bytes": 4487,
+      "path": "scripts/rt1171_controls.py",
+      "sha256": "20411ef9b86716b93864bf59075003fe4890f9fc450352b212997556897ed70c"
+    },
+    {
+      "bytes": 2542,
+      "path": "scripts/rt1171_fix_checks.py",
+      "sha256": "c0ba5e633359c736c6ac593caa2d230b4aded1ef8f54fe7cb2771249f2bb286f"
+    },
+    {
+      "bytes": 1492,
+      "path": "scripts/rt1171_landscape.py",
+      "sha256": "cff326781667a48c32ac33338ebba038ee61d50d68bdf3b83e3979db00e003cf"
+    },
+    {
+      "bytes": 1321,
+      "path": "scripts/rt1171_census.cpp",
+      "sha256": "45451dd5f931fa7ac8afeafdfbe814e90281e7004f73e9c56ae81cf7dcaa3ad0"
+    },
+    {
+      "bytes": 1525,
+      "path": "scripts/rt1171_diagnostics.py",
+      "sha256": "f369ba48b5b1e550831c53c024dd67118cc3e55c3eed88bf2fbea9c2a6bb06b1"
+    },
+    {
+      "bytes": 769,
+      "path": "scripts/rt1171_khidden.py",
+      "sha256": "d8486dadc39b952a187b38d4584c5ef377e2b8f6ad76f271ab1d5fa1e08dbf79"
+    }
+  ],
+  "count_supplement": {
+    "allowed_endpoints_per_letter": 5606956,
+    "bytes": 147907,
+    "counting_is_not_recovery": true,
+    "label": "TC_m2_FIXEDFRAME_T0ID_FREE",
+    "mechanical_bits": 582.8884442621392,
+    "naming_bits": 413.8993006704089,
+    "path": "results/k0count_1152_20261106/COUNT_SUPPLEMENT1152.json",
+    "sha256": "e4adb19029868eca9928d7b4c7b2b2d6ca4980f41431ce6b40f5a20ba5049be7"
+  },
+  "fresh_cases_generated": 0,
+  "fresh_ladder_seeds": [
+    1171100000,
+    1171100001
+  ],
+  "fresh_null_seeds": [
+    1171150000,
+    1171150001
+  ],
+  "gate_null_seeds": [
+    1171450000,
+    1171450001,
+    1171450002,
+    1171450003
+  ],
+  "gate_rule": "At least3/4 fresh plants >=98% plus legal equivalence certificates, exact re-encryption and unreadable matched nulls, after complete freeze and output sealing; N-only success gives no Eye run.",
+  "gate_seeds": [
+    1171400000,
+    1171400001,
+    1171400002,
+    1171400003
+  ],
+  "initial_wall_rule": "Neither original method recovers A on either plant: skip fresh Stages2-3, one fix/re-pilot, then fallback. The fix does not reopen the fresh ladder in this task.",
+  "model": {
+    "model": "COUNT1152 TC2, identity T0/reset,3a,emit then rotate then canonical zero/two swaps,exact no-double,free naming",
+    "pins": [
+      {
+        "bytes": 12432,
+        "path": "notes/TC2DEC_20261107.md",
+        "sha256": "4251dee57933c72e60415c31d245571ca4d4514c5512f13eb4fe0ccaf9fba245"
+      },
+      {
+        "bytes": 9946,
+        "path": "notes/TCPATH_20261107.md",
+        "sha256": "b4ac76608459a6e71e673e112348adc9cd383a7856e08ad7b6c9a7e2a516432a"
+      },
+      {
+        "bytes": 722577,
+        "path": "results/k0count_1152_20261106/COUNT1152.json",
+        "sha256": "368483541a102d9f9fe6e155c22be57679e7bb1fbfdb623ca542b52e157e3ebd"
+      },
+      {
+        "bytes": 3062,
+        "path": "scripts/tc2_1165_models.py",
+        "sha256": "fb28f4bf20a3b5346cc59236c07854990e0ad7c9f5dd35641678e2319c1b49ff"
+      },
+      {
+        "bytes": 2838,
+        "path": "scripts/tc2_1165_common.py",
+        "sha256": "263498766bf39efa845729288a667bb38af277e2c4813b855da5f1e3a2580756"
+      },
+      {
+        "bytes": 4310,
+        "path": "scripts/kc1152_models.py",
+        "sha256": "fa281fb0547798e0610fc82bd515fbc3b35889fe4359673739dd6f090fe3ca7b"
+      },
+      {
+        "bytes": 4858,
+        "path": "scripts/tp1168_limit.py",
+        "sha256": "b63d5ecb7d3a160dc2682affd5b8ded5010a7a5ac9e85d34cb02f0002887d45a"
+      },
+      {
+        "bytes": 4858,
+        "path": "scripts/rt1171_limit.py",
+        "sha256": "b63d5ecb7d3a160dc2682affd5b8ded5010a7a5ac9e85d34cb02f0002887d45a"
+      },
+      {
+        "bytes": 4550,
+        "path": "scripts/m74g_1014_v3.py",
+        "sha256": "04cc3e5a984e9a794178cfe67ced0d935f789912bf209a266d413e88de7b9696"
+      },
+      {
+        "bytes": 4027,
+        "path": "results/small_key_longjob_20261102/READABILITY_V3.md",
+        "sha256": "cc6867808a675554dfbcc516044727363b94fe4041ea63567a3fab7da863dd69"
+      }
+    ],
+    "safety": "No Eye payload imported"
+  },
+  "not_reached": "C24/R implementations are outside the conditional wall closeout; no missing implementation is being used as a blocker.",
+  "pilot": {
+    "bytes": 6777,
+    "path": "results/tcred_1171_20261107/PILOT1171.json",
+    "sha256": "5f2100cf9bfb432c0ca27a369e9f615c9cd135748d556e1a94fa3143f2f440cd"
+  },
+  "readability_sha256": "cc6867808a675554dfbcc516044727363b94fe4041ea63567a3fab7da863dd69",
+  "requires_push_before_prior_solver_source": true,
+  "schedule": {
+    "Y_schedule": "30-second restarts, temperature 8*(.025**phase)+.15; every third restart random; otherwise 2-8 action perturbations from best; local single-coordinate proposal 80%, random legal action 20%",
+    "calls": [
+      {
+        "cap": 600,
+        "internal_cap": 597,
+        "method": "X",
+        "plant": 1168100000
+      },
+      {
+        "cap": 600,
+        "internal_cap": 597,
+        "method": "Y",
+        "plant": 1168100000
+      },
+      {
+        "cap": 600,
+        "internal_cap": 597,
+        "method": "X",
+        "plant": 1168100001
+      },
+      {
+        "cap": 600,
+        "internal_cap": 597,
+        "method": "Y",
+        "plant": 1168100001
+      }
+    ],
+    "concurrency": 2,
+    "initial_score": "matching ciphertext cells for A; exact maximum-weight card/glyph bijection for known text with hidden naming",
+    "not_gate_credit": true,
+    "status": "FROZEN_EXPOSED_PILOT_BEFORE_RESULTS",
+    "wall_rule": "Neither method returns certified A key on either exposed plant => REPLICATED_WALL; one stated fix, one re-pilot, fallback"
+  },
+  "single_fix": "Only A proposal score applies an explicit card repair after each mismatch; score1027 entails zero repairs. Final exact checker always uses uncorrected encryption. Proposal law, temperature and restart settings unchanged.",
+  "source_recipe": {
+    "bytes": 41626,
+    "path": "results/tcred_1171_20261107/EXPOSED_REPLAY_RECIPE1171.json",
+    "sha256": "447eec0e242c9cd5a07dd6064d3be7f5fd50b1402c3e0f8c4ef6ff86f2c07281"
+  },
+  "status": "FROZEN_FOR_WALL_CLOSEOUT",
+  "success": "Only a complete legal key with independently verified exact encryption of all bodies counts; raw proposal scores never count.",
+  "supported_and_exercised": "Full-size A; N implementation is known text with hidden naming and is not powered or attempted here. Reduced unknown-text/naming uses finite exhaustive certification adapters.",
+  "utc": "2026-11-07T12:07:24.312855+00:00"
+}
