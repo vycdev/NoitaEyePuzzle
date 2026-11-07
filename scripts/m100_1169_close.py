@@ -16,7 +16,7 @@ def main():
     for b in read(R/'SOURCES1169.json')['books']:
         for field in ('raw','normalized'):assert pin(ROOT/b[field]['path'])==b[field]
     # Only owned synthetic answers and source witnesses. Eye paths are excluded.
-    paths=list((G/'admission').glob('*_NAT.json'))+list((G/'admission').glob('*_FREE.json'))+list((G/'answers').glob('*.json'))+list((G/'cohort').glob('base_*.json'))
+    paths=list((G/'admission').glob('*_NAT.json'))+list((G/'admission').glob('*_FREE.json'))+list((G/'answers').glob('*.json'))+list((G/'cohort').glob('base_*.json'))+list((G/'priority_gate/first_answers').glob('*.json'))
     seen=set();book_cache={}
     probe_order=read(R/'DECODE_PROBES1169.json')['selected']
     for p in paths:
@@ -35,11 +35,15 @@ def main():
                 book=book_cache[bid];seq=[ABC.index(c) for c in book[w['offset']:w['offset']+w['length']]];reconstructed[w['body']][w['start']:w['start']+w['length']]=seq
             assert reconstructed==x['plaintext']
         characters+=sum(map(len,x['plaintext']));replay.append(pin(p))
-    for p in (G/'outputs').glob('*.json'):
+    returned_seen=set()
+    for p in list((G/'outputs').glob('*.json'))+list((G/'priority_gate/first_outputs').glob('*.json')):
         if p.name.startswith('eye'):continue
-        x=read(p)
+        raw=p.read_bytes();signature=(p.name,hashlib.sha256(raw).hexdigest())
+        if signature in returned_seen:continue
+        returned_seen.add(signature);x=json.loads(raw)
         if x.get('status')!='SAT' or 'key' not in x or 'plaintext' not in x:continue
         ip=G/'inputs'/p.name
+        if 'priority_gate' in p.parts:ip=G/'priority_gate/sealed_tree/inputs'/p.name
         if not ip.exists():continue
         spec=read(ip);name=spec['name'];sigma=x.get('sigma',list(range(83)));valid_key(name,x['key'],sigma);assert physical(name,x['key'],sigma,x['plaintext'])==spec['ct'];returned+=1;characters+=sum(map(len,x['plaintext']))
     write(R/'REPLAY1169.json',dict(status='PASS',synthetic_source_artifacts=len(replay),synthetic_reencrypted_characters=characters,returned_synthetic_keys_checked=returned,source_and_seed_replays=replay,Eye_replay='All Eye key/parent-null checks and pins were completed inside Stage5; closeout never reopens original or cached Eye input/output bytes.'))
