@@ -12,6 +12,7 @@ for k in ('OMP_NUM_THREADS','OPENBLAS_NUM_THREADS','MKL_NUM_THREADS','VECLIB_MAX
     os.environ[k]='1'
 os.environ.update(TMPDIR=str(G/'tmp'),TMP=str(G/'tmp'),TEMP=str(G/'tmp'),XDG_CACHE_HOME=str(G/'cache'),CLANG_MODULE_CACHE_PATH=str(G/'cache/clang'),PYTHONDONTWRITEBYTECODE='1')
 import ast, collections, copy, datetime as dt, functools, hashlib, itertools, json, math, random, re, subprocess, time
+sys.set_int_max_str_digits(500000)
 START=dt.datetime.fromisoformat('2026-11-07T01:16:50+00:00')
 DEADLINE=START+dt.timedelta(seconds=12600)
 PY='/Users/vycdev/eyeloop/venv/bin/python'

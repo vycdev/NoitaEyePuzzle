@@ -24,7 +24,9 @@ def main():
         root=ROOT.with_name('NoitaEyePuzzle'+('' if lane==1 else '-lane'+str(lane)))
         if not (root/'.git').exists():continue
         h=subprocess.check_output(['git','rev-parse','HEAD'],cwd=root,text=True).strip();clones.append(dict(lane=lane,head=h))
-        out=subprocess.check_output(['git','rev-list','--objects','--all','--','results/*/RESERV*.json','results/*/SOURCES*.json','results/*/FRESHNESS*.json'],cwd=root,text=True)
+        exact=subprocess.check_output(['git','ls-files','--','results/*/RESERV*.json','results/*/SOURCES*.json','results/*/FRESHNESS*.json'],cwd=root,text=True).splitlines()
+        exact=[p for p in exact if p!=str((R/'RESERVATIONS1158.json').relative_to(ROOT)) and p!=str((R/'SOURCES1158.json').relative_to(ROOT))]
+        out=subprocess.check_output(['git','rev-list','--objects','--all','--',*exact],cwd=root,text=True)
         safe=[]
         for line in out.splitlines():
             if ' ' not in line:continue
