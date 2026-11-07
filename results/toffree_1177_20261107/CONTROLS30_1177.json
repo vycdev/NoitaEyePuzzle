@@ -1,0 +1,32 @@
+{
+  "ABC": "abcdefghijklmnopqrstuvwxyz\u00e5\u00e4\u00f6 ",
+  "gate_source": "Fresh English public-book four-character joins in A30; this supplies no Finnish source-prior power claim.",
+  "rows": [
+    {
+      "status": "PASS",
+      "test": "A30_complete_independent_phase_census",
+      "values": 159360
+    },
+    {
+      "status": "PASS",
+      "test": "A30prefilter_true_full_witness"
+    },
+    {
+      "correct": 1027,
+      "exact_reencryption": true,
+      "status": "SAT",
+      "test": "K30"
+    },
+    {
+      "independent_premise": "enumerated all30source letters at fixed key and naming",
+      "status": "UNSAT",
+      "test": "outside_full_A30_image_0"
+    },
+    {
+      "independent_premise": "enumerated all30source letters at fixed key and naming",
+      "status": "UNSAT",
+      "test": "outside_full_A30_image_1"
+    }
+  ],
+  "status": "PASS"
+}
