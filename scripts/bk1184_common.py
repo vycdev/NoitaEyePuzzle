@@ -45,7 +45,7 @@ def checkpoint(label):
  paths=[p for p in paths if (ROOT/p).exists() or subprocess.check_output(['git','ls-files','--',p],text=True).strip()]
  subprocess.run(['git','add','-A','--',*paths],check=True);subprocess.run([PY,'scripts/check_artifact_budget.py'],check=True);subprocess.run(['git','diff','--cached','--check'],check=True)
  if subprocess.run(['git','diff','--cached','--quiet']).returncode==0:return
- subprocess.run(['git','-c','pack.threads=1','commit','-m','BINACT1184: '+label],check=True)
+ subprocess.run(['git','-c','pack.threads=1','commit','--quiet','-m','BINACT1184: '+label],check=True)
  for _ in range(20):
   if subprocess.run(['git','-c','pack.threads=1','push','origin','main']).returncode==0:return
   subprocess.run(['git','-c','pack.threads=1','pull','--rebase','origin','main'],check=True)
@@ -70,7 +70,10 @@ def call(spec,cap,tag):
  write(ip,spec|dict(seconds=cap-1));mon=child('scripts/bk1184_driver.py',[ip,op],cap,tag)
  seal=dict(input=pin(ip),output=pin(op) if op.exists() else None,monitor=mon,utc=dt.datetime.now(dt.timezone.utc).isoformat(),sealed_before_grading=True);write(R/f'SEAL_{tag}.json',seal)
  o=read(op) if op.exists() and mon['reason']=='EXIT' else dict(status='CAPPED',external_cap=True)
- if not spec.get('mutant') and o['status']=='SAT':assert replay(spec['model'],o['plaintext'],o['sigma'],o['h'])==spec['ct'];o['independent_reencryption']=True
+ # The compiled prefix interface uses n+1 as its full-SAT horizon sentinel.
+ # It is right censoring, not a proof that the next unobserved cell is dead.
+ if spec.get('first_death') and o['status']=='SAT':o['first_death_cell']=None;o['right_censored_at']=sum(map(len,spec['ct']))
+ if not spec.get('mutant') and o['status']=='SAT':assert replay(spec['model'],o['plaintext'],o['sigma'],o.get('h') or [s-1 for s in o['key']['steps']])==spec['ct'];o['independent_reencryption']=True
  if o.get('prefix_witness'):
   w=o['prefix_witness'];assert replay(spec['model'],w['plaintext'],w['sigma'],w['h'])==prefix(spec['ct'],o['solved_horizon']);o['prefix_independent_reencryption']=True
  return {k:v for k,v in o.items() if k not in ('sigma','h','plaintext','prefix_witness','keysets')}|dict(output=seal['output'],monitor=mon)
