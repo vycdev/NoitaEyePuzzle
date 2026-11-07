@@ -1,0 +1,103 @@
+{
+  "Eye_cap_seconds": 600,
+  "Eye_source_reads_planned": 1,
+  "closeout_reserve_seconds": 900,
+  "code": [
+    {
+      "bytes": 8952,
+      "path": "scripts/cm1164_eye.py",
+      "sha256": "685adbe232b1fde72ed3d57008b473c76e85855005657058ecbd0761011add77"
+    },
+    {
+      "bytes": 3048,
+      "path": "scripts/cm1164_measure.py",
+      "sha256": "164cdeb565f030836b48a7ea4637a6eb7bc2a5895b6e62fbf5f247b146020145"
+    },
+    {
+      "bytes": 4944,
+      "path": "scripts/cm1164_inputs.py",
+      "sha256": "ebe76d53f46437a95deb0a784ed35388c05ffb44e7d174a853e44efc4d6f5e71"
+    },
+    {
+      "bytes": 2399,
+      "path": "scripts/cm1164_readability.py",
+      "sha256": "b3141ebe7cd7a51dbad84ed676e91de09d0630618a145f0c397b39478dad56ef"
+    },
+    {
+      "bytes": 382,
+      "path": "scripts/cm1164_null_replay.py",
+      "sha256": "414cb380974ce198fe312171660cdd484a46606716e25e2d5bdc359114615436"
+    }
+  ],
+  "decoder_freeze": {
+    "bytes": 5209,
+    "path": "results/commute_1164_20261107/DECODER_FREEZE1164.json",
+    "sha256": "83798ed5282b6d343a5af7fb7773ba268e7b6bbd761cc8f9740640df6f8f1046"
+  },
+  "design": "ADDITIVE_Z83",
+  "eye_parent_null_seeds": [
+    1164300000,
+    1164300001,
+    1164300002,
+    1164300003
+  ],
+  "first_death": "ExactCPprefixUNSATandbisectionwhencompleted;anyunfinishedfirst-deathsearchisreportedasaninterval,neverexact. FullCAPPEDisUNKNOWN.",
+  "free_naming_bound": "Report whether an actualSATprefixwitness exceeds255cells; searchhorizonwithoutaSATwitnessdoesnotcount.",
+  "hard_stop_utc": "2026-11-07T06:52:20+00:00",
+  "known_letters": 0,
+  "language": "FrozenA27v3reportonly;no selection or fitting;onlycompletephysicallyreencryptingcandidateisscored",
+  "memory_cap_bytes": 6442450944,
+  "model": {
+    "bytes": 7093,
+    "path": "scripts/cm1164_z83.py",
+    "sha256": "f4c2c1be48ea272a78f3021ef8036147132e16286c70a828a5c7414ef9e60d34"
+  },
+  "naming_supplied": false,
+  "numerical_workers": 1,
+  "owner_gate": {
+    "bytes": 414,
+    "path": "results/commute_1164_20261107/OWNER_GATE1164.json",
+    "sha256": "d67b2d67fa8a039c53b2a1de3b619c55c32b8e65c099e85b05c40753e3717281"
+  },
+  "parent_null_cap_seconds": 300,
+  "parent_null_law": "Samefrozenstrict1084blocknullasladder;all detectedspansandborders,first49,openingforks,bodyhistograms,nodoubles,>=30changes,not globalrename;10000constructiveattempts;two exact seed replays insideeachconstructorchild.",
+  "prior_detector_imports": 1,
+  "public_packet_sha256": "92163ee334b3dc0d2becc9c2cf2c6b6261235b475ce31744ffa7c3132d64d94f",
+  "random_cap_seconds": 300,
+  "random_conditioned_seeds": [
+    1164260000,
+    1164260001,
+    1164260002,
+    1164260003,
+    1164260004,
+    1164260005,
+    1164260006,
+    1164260007
+  ],
+  "random_iid_seeds": [
+    1164250000,
+    1164250001,
+    1164250002,
+    1164250003,
+    1164250004,
+    1164250005,
+    1164250006,
+    1164250007
+  ],
+  "random_law": "Iiduniform83;openingconditioned1151sequentialallowedcolourwithfull49-cellmask,forks,adjacency,withoutcopiesorhistograms.8ofeach;no redraw.",
+  "route": "UNGATED_EXACT_LEGALITY",
+  "scorer": {
+    "bytes": 1793,
+    "path": "results/commute_1164_20261107/READABILITY1164.json",
+    "sha256": "bf27b8e1f0510ca59d892e156bd44853a5817d3afdb92744907dfb668335e74c"
+  },
+  "scorer_correction": {
+    "bytes": 1661,
+    "path": "results/commute_1164_20261107/SCORER_DELTA1164.json",
+    "sha256": "e567bd977e21d10662c704e3cb4bfb37fb8e4fdf1c9bcf12983cf97abecca85d"
+  },
+  "status": "FROZEN_BEFORE_STAGE3_EYE_IMPORT",
+  "threads": 1,
+  "unexamined_prediction": "Full physical additive-puzzle legality and readable text under the frozen decoder. All-nine framing, opening masks, copy detector counts and full passage data are previously published; no new held-out message9claim.",
+  "utc": "2026-11-07T04:42:37.537388+00:00"
+}
