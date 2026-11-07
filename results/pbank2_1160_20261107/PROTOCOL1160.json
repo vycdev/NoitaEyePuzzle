@@ -1,0 +1,342 @@
+{
+  "Eye_imports": 0,
+  "R2_CO_plant0_seconds": 900,
+  "bank_order": "R2first;R1onlywhereR2first-plantWALL. Stop remaining calls in a host/bank/rung on first CAPPED; always try next declared rung.",
+  "books": {
+    "bytes": 5516,
+    "path": "results/pbank2_1160_20261107/SOURCES1160.json",
+    "sha256": "25f3df1c46177083090a81ee2bfa9c06eb9a1277dba3786ae4e4bf2493c38399"
+  },
+  "control_cap_policy": "One600secondrerunornextencoding;wrongverdictFAILED_CONTROL. A control cap is not a scientific rejection.",
+  "controls_seconds": 120,
+  "files": [
+    {
+      "bytes": 5905,
+      "path": "scripts/pb1160_common.py",
+      "sha256": "b5e18640be5e86603ece45d97816d4e49839f35ad39b5052a73d7dff2fc27bdd"
+    },
+    {
+      "bytes": 7882,
+      "path": "scripts/pb1160_model.py",
+      "sha256": "5acad99b4902171a230bdfffae3df7eedcfd5e49dbddb18b51191932235f9d01"
+    },
+    {
+      "bytes": 9106,
+      "path": "scripts/pb1160_legacy.py",
+      "sha256": "42d0e342f34cfe7c4e45189a5173e0a509b1ec71fabcceb2ba5ecefddfcf6f67"
+    },
+    {
+      "bytes": 2583,
+      "path": "scripts/pb1160_native.py",
+      "sha256": "50ccd010729ad94e4fdc41ea1f23ac224d152d446e1e034fc4db5461b9d3e246"
+    },
+    {
+      "bytes": 10201,
+      "path": "scripts/pb1160_solver.cpp",
+      "sha256": "0764ffeecaea587c112eea4da409439eeb7cc659569f3ef6bb4d8cbffccac377"
+    },
+    {
+      "bytes": 1313,
+      "path": "scripts/pb1160_cp.py",
+      "sha256": "cf09aca1068755547364f11f4edafe0b9915690be5f4b6fc86f5bfe6301f946e"
+    },
+    {
+      "bytes": 4069,
+      "path": "scripts/pb1160_solver.py",
+      "sha256": "0aee20002f3491bf4211cb01c6824808c8a6506e30e65dcdc46c80d069a19caa"
+    },
+    {
+      "bytes": 5338,
+      "path": "scripts/pb1160_source.py",
+      "sha256": "72ea38bfb26140200490e777f832cfbdefe2e3ae29874d606a816bf133900934"
+    },
+    {
+      "bytes": 2410,
+      "path": "scripts/pb1160_nulls.py",
+      "sha256": "05dabd83262b1ae984c0da9c585a69fddfe0a7717a1c4469ebd8c1d2e2ef3b42"
+    },
+    {
+      "bytes": 1537,
+      "path": "scripts/pb1160_detector.cpp",
+      "sha256": "ac0a8761056c0123c42ea2e489d60061d13ea8fe45040cb2d6c34e417aa76937"
+    },
+    {
+      "bytes": 1621,
+      "path": "scripts/pb1160_readability.py",
+      "sha256": "9aa6fedf9fee08ea7ddeb9ae8b20b3d8aaa057cd779b0f551fb94acd38e092b3"
+    },
+    {
+      "bytes": 13949,
+      "path": "scripts/pb1160_campaign.py",
+      "sha256": "fcb97bdeebc84458580eb4782a9a03b76248960aba5e77dc16a0a0c7c0f654ca"
+    }
+  ],
+  "first_death": "Onlyifstage4timeremains;fullfirstthenprovedendpointbinarysearch;CAPPEDdoesnotupdateendpoint. ExactdeathrequiresSAT(d-1)andUNSAT(d).",
+  "full_powered": "Both2plants>=1007/1027andboth2matchednullsUNSATorcompleteunreadablev3;allreturnslegalandliteralreencrypted. Residuals certified by actual planted/selected legal keys on identical ciphertext. Named-letter accuracy. Unique text still requires exact.",
+  "gate": "For each host choose most ciphertext-only FULL_POWERED rung: CO,C12,C24,C49,D. D alone is supplied-component power, not a ciphertext/opening-crib gate. Fresh4plants/4nulls under same frozen settings;>=3of4>=1007/1027withresiduallegalkeycertificates,allnullscompleteunreadable. Opening crib gate is explicitly weaker.",
+  "hosts": [
+    {
+      "bank_recipe": 20,
+      "id": "P_ECHO",
+      "index": 24,
+      "mode": 1,
+      "period": 49,
+      "source": "P"
+    },
+    {
+      "bank_recipe": 26,
+      "id": "P_PAIR",
+      "index": 30,
+      "mode": 3,
+      "period": 49,
+      "source": "P"
+    }
+  ],
+  "ladders": [
+    "D",
+    "C49",
+    "C24",
+    "C12",
+    "CO"
+  ],
+  "language": {
+    "bytes": 1142,
+    "path": "results/pbank2_1160_20261107/LANGUAGE1160.json",
+    "sha256": "2d1a53388486bff96caf53e8e0da3a944318eba6447590246e695e0baa36751e"
+  },
+  "null_rule": "Unchangedstrict1084copy-preservingbuilder;>=30changedcells,histograms/forks/E1W1mask/nodoubles anddetectedspans/borderspreserved;fullparent-source modular contradiction evenwithoutbankinjectivity. Nulls are correlated controls.",
+  "plant_rule": "Same unchanged1147verbatimwindow source and no-double contract. One key/book draw. Pilotbooks2/3;gatebooks4..7. Same case seeds across hosts and bank models; not independent between related routes. R2keys canonicalizedB0=0beforeciphertext generation;Dsupplies exactly those canonical dials. No pilot answer passed to CO solver. Cribs are firstC named letters per body, even when bodies differ; matched null gets parent crib and parent canonical D only for D.",
+  "readability": {
+    "bytes": 1651,
+    "path": "results/pbank2_1160_20261107/READABILITY1160.json",
+    "sha256": "e4c622544f66f6abee9d55160b63fb39aff60b36e95cd02d341956a58e22d83d"
+  },
+  "rung_seconds": 600,
+  "seal": "Allprospectiveprotocol/inputs/outputs pushed at boundaries;gradeonlyafteroutputsealpush. Procedural separation in one executor; no OS secrecy or independent-human blinding.",
+  "seeds": {
+    "Eye_parent_null_seeds": [
+      1160300000,
+      1160300001,
+      1160300002,
+      1160300003
+    ],
+    "covered_steps": [
+      1147,
+      1151,
+      1153,
+      1154,
+      1155,
+      1156,
+      1157,
+      1158
+    ],
+    "gate_null_seeds": [
+      1160450000,
+      1160450001,
+      1160450002,
+      1160450003
+    ],
+    "gate_seeds": [
+      1160400000,
+      1160400001,
+      1160400002,
+      1160400003
+    ],
+    "inventory": {
+      "bytes": 19863,
+      "path": "generated/pb1160/reservation_inventory.json",
+      "sha256": "2152cf6f1b279d022f47268d0b55dc202652fa374f5fe54a2825c94908a3098d"
+    },
+    "missing_steps": [],
+    "null_seeds": [
+      1160150000,
+      1160150001,
+      1160150002,
+      1160150003
+    ],
+    "plant_seeds": [
+      1160100000,
+      1160100001,
+      1160100002,
+      1160100003
+    ],
+    "prior_hashes": 231,
+    "prior_used_or_reserved_count": 27822,
+    "qualification": "Read-only committed reservations including UNUSED reserves across available clones; no protected scientific paths or bulk accessed. First two eligible books calibration, next two pilot, last four gate. No outcome redraw.",
+    "required_steps": [
+      1147,
+      1151,
+      1153,
+      1154,
+      1155,
+      1156,
+      1157,
+      1158
+    ],
+    "reserved_ids": [
+      58333,
+      58334,
+      58335,
+      58336,
+      58337,
+      58338,
+      58339,
+      58340,
+      58341,
+      58342,
+      58343,
+      58344,
+      58345,
+      58346,
+      58347,
+      58348,
+      58349,
+      58350,
+      58351,
+      58352,
+      58353,
+      58355,
+      58356,
+      58357,
+      58358,
+      58359,
+      58360,
+      58361,
+      58362,
+      58363,
+      58364,
+      58365,
+      58366,
+      58367,
+      58368,
+      58369,
+      58370,
+      58371,
+      58372,
+      58373,
+      58375,
+      58377,
+      58378,
+      58379,
+      58380,
+      58381,
+      58382,
+      58383,
+      58384,
+      58385,
+      58386,
+      58387,
+      58388,
+      58390,
+      58391,
+      58392,
+      58393,
+      58394,
+      58395,
+      58396,
+      58397,
+      58398,
+      58399,
+      58400,
+      58402,
+      58403,
+      58404,
+      58405,
+      58406,
+      58407,
+      58408,
+      58409,
+      58410,
+      58411,
+      58412,
+      58414,
+      58415,
+      58416,
+      58417,
+      58418,
+      58419,
+      58420,
+      58421,
+      58422,
+      58423,
+      58424,
+      58425,
+      58426,
+      58427,
+      58430,
+      58431,
+      58432,
+      58433,
+      58434,
+      58435,
+      58436,
+      58437,
+      58439,
+      58440,
+      58441,
+      58442,
+      58443,
+      58444,
+      58445,
+      58446,
+      58447,
+      58448,
+      58449,
+      58450,
+      58451,
+      58452,
+      58453,
+      58454,
+      58455,
+      58456,
+      58457,
+      58458,
+      58459,
+      58460,
+      58461
+    ],
+    "roles": {
+      "calibration": [
+        58333,
+        58334
+      ],
+      "gate": [
+        58337,
+        58338,
+        58340,
+        58343
+      ],
+      "pilot": [
+        58335,
+        58336
+      ]
+    },
+    "used_ids": [
+      58333,
+      58334,
+      58335,
+      58336,
+      58337,
+      58338,
+      58340,
+      58343
+    ]
+  },
+  "solver": "Exact native modular graph, bank-site GAC, named-rank phase GAC and injective Hall test; CO uses opening support-union search with common translation quotient, then exact named completion. Native uses80%of(seconds-10);CP-SAT is completion/fallback in remaining(seconds-10),oneworker,seed1160,max_memory5500MiB;remaining<=8secondsfor2legalpair-swap calibration4gram naming passes. Whole call parent watch cap at requestedseconds. Timeout=CAPPED,neverUNSAT.",
+  "source": {
+    "bytes": 5338,
+    "path": "scripts/pb1160_source.py",
+    "sha256": "72ea38bfb26140200490e777f832cfbdefe2e3ae29874d606a816bf133900934"
+  },
+  "stage2_deadline_awake_seconds": 7500,
+  "stage3_deadline_awake_seconds": 8700,
+  "stage4_Eye_seconds": 600,
+  "stage4_null_seconds": 60,
+  "stage4_random_counts": {
+    "iid": 8,
+    "opening_conditioned": 8
+  },
+  "stage4_random_seconds": 30,
+  "stage4_seconds": 2700,
+  "status": "FROZEN_BEFORE_PILOT_GENERATION"
+}

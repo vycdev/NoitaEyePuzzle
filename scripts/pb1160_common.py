@@ -46,18 +46,22 @@ def processes(stage):
     assert not _ACTIVE
 
 def limits():
-    resource.setrlimit(resource.RLIMIT_AS,(6*1024**3,6*1024**3))
+    # macOS sandbox rejects setrlimit. Solver has a measured self-RSS guard.
+    pass
 
-def child(cmd,cap,log):
+def child(cmd,cap,log,input_path=None):
     assert not _ACTIVE
     tick=time.monotonic();log=Path(log)
     with log.open('w') as f:
-        p=subprocess.Popen(cmd,cwd=ROOT,stdout=f,stderr=subprocess.STDOUT,preexec_fn=limits)
+        inp=open(input_path,'rb') if input_path else None
+        p=subprocess.Popen(cmd,cwd=ROOT,stdin=inp,stdout=f,stderr=subprocess.STDOUT,env=dict(os.environ,PB1160_CHILD='1' if any(str(a).endswith(('pb1160_cp.py','pb1160_sources.py','pb1160_readability.py')) for a in cmd) else '0'),start_new_session=True)
         _ACTIVE.append(p.pid);capped=False
         try:rc=p.wait(timeout=cap)
         except subprocess.TimeoutExpired:
-            capped=True;p.kill();rc=p.wait()
-        finally:_ACTIVE.clear()
+            capped=True;os.killpg(p.pid,signal.SIGKILL);rc=p.wait()
+        finally:
+            _ACTIVE.clear()
+            if inp:inp.close()
     return dict(returncode=rc,outer_capped=capped,seconds=time.monotonic()-tick,command=cmd,log=pin(log),memory_cap_bytes=6*1024**3)
 
 def checkpoint(label):
@@ -74,3 +78,11 @@ def checkpoint(label):
     raise RuntimeError('Concurrent Git delivery failed')
 def frozen(p):
     rel=str(p.relative_to(ROOT));assert subprocess.check_output(['git','show','HEAD:'+rel],cwd=ROOT)==p.read_bytes()
+
+if os.environ.get('PB1160_CHILD')=='1':
+    import threading
+    def _memory_guard():
+        while True:
+            if resource.getrusage(resource.RUSAGE_SELF).ru_maxrss>6*1024**3:os._exit(71)
+            time.sleep(1)
+    threading.Thread(target=_memory_guard,daemon=True).start()

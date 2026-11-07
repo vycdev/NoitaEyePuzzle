@@ -1,0 +1,311 @@
+{
+  "characters": 824384,
+  "complete_verdict_queries": 9196,
+  "exhaustive": [
+    {
+      "A": 2,
+      "ciphertext_space": 625,
+      "forward_cases": 800,
+      "host": "P_ECHO",
+      "legal_ciphertexts": 295,
+      "length": 4,
+      "n": 5,
+      "opening": 0,
+      "period": 2,
+      "raw_keys": 50,
+      "rung": "R1",
+      "source_words": 16
+    },
+    {
+      "A": 2,
+      "ciphertext_space": 625,
+      "forward_cases": 8000,
+      "host": "P_ECHO",
+      "legal_ciphertexts": 485,
+      "length": 4,
+      "n": 5,
+      "opening": 0,
+      "period": 2,
+      "raw_keys": 500,
+      "rung": "R2",
+      "source_words": 16
+    },
+    {
+      "A": 2,
+      "ciphertext_space": 625,
+      "forward_cases": 800,
+      "host": "P_PAIR",
+      "legal_ciphertexts": 225,
+      "length": 4,
+      "n": 5,
+      "opening": 0,
+      "period": 2,
+      "raw_keys": 50,
+      "rung": "R1",
+      "source_words": 16
+    },
+    {
+      "A": 2,
+      "ciphertext_space": 625,
+      "forward_cases": 8000,
+      "host": "P_PAIR",
+      "legal_ciphertexts": 445,
+      "length": 4,
+      "n": 5,
+      "opening": 0,
+      "period": 2,
+      "raw_keys": 500,
+      "rung": "R2",
+      "source_words": 16
+    },
+    {
+      "A": 2,
+      "ciphertext_space": 343,
+      "forward_cases": 784,
+      "host": "P_ECHO",
+      "legal_ciphertexts": 147,
+      "length": 3,
+      "n": 7,
+      "opening": 0,
+      "period": 2,
+      "raw_keys": 98,
+      "rung": "R1",
+      "source_words": 8
+    },
+    {
+      "A": 2,
+      "ciphertext_space": 343,
+      "forward_cases": 16464,
+      "host": "P_ECHO",
+      "legal_ciphertexts": 343,
+      "length": 3,
+      "n": 7,
+      "opening": 0,
+      "period": 2,
+      "raw_keys": 2058,
+      "rung": "R2",
+      "source_words": 8
+    },
+    {
+      "A": 2,
+      "ciphertext_space": 343,
+      "forward_cases": 784,
+      "host": "P_PAIR",
+      "legal_ciphertexts": 119,
+      "length": 3,
+      "n": 7,
+      "opening": 0,
+      "period": 2,
+      "raw_keys": 98,
+      "rung": "R1",
+      "source_words": 8
+    },
+    {
+      "A": 2,
+      "ciphertext_space": 343,
+      "forward_cases": 16464,
+      "host": "P_PAIR",
+      "legal_ciphertexts": 343,
+      "length": 3,
+      "n": 7,
+      "opening": 0,
+      "period": 2,
+      "raw_keys": 2058,
+      "rung": "R2",
+      "source_words": 8
+    },
+    {
+      "A": 2,
+      "ciphertext_space": 1331,
+      "forward_cases": 1936,
+      "host": "P_ECHO",
+      "legal_ciphertexts": 363,
+      "length": 3,
+      "n": 11,
+      "opening": 0,
+      "period": 2,
+      "raw_keys": 242,
+      "rung": "R1",
+      "source_words": 8
+    },
+    {
+      "A": 2,
+      "ciphertext_space": 1331,
+      "forward_cases": 106480,
+      "host": "P_ECHO",
+      "legal_ciphertexts": 1331,
+      "length": 3,
+      "n": 11,
+      "opening": 0,
+      "period": 2,
+      "raw_keys": 13310,
+      "rung": "R2",
+      "source_words": 8
+    },
+    {
+      "A": 2,
+      "ciphertext_space": 1331,
+      "forward_cases": 1936,
+      "host": "P_PAIR",
+      "legal_ciphertexts": 275,
+      "length": 3,
+      "n": 11,
+      "opening": 0,
+      "period": 2,
+      "raw_keys": 242,
+      "rung": "R1",
+      "source_words": 8
+    },
+    {
+      "A": 2,
+      "ciphertext_space": 1331,
+      "forward_cases": 106480,
+      "host": "P_PAIR",
+      "legal_ciphertexts": 1331,
+      "length": 3,
+      "n": 11,
+      "opening": 0,
+      "period": 2,
+      "raw_keys": 13310,
+      "rung": "R2",
+      "source_words": 8
+    }
+  ],
+  "faults": [
+    {
+      "name": "equal_rank_two_sites",
+      "result": {
+        "call": {
+          "command": [
+            "/Users/vycdev/code/NoitaEyePuzzle-lane3/generated/pb1160/solver"
+          ],
+          "log": {
+            "bytes": 122,
+            "path": "generated/pb1160/outputs/fault_equal_rank_two_sites.native.log",
+            "sha256": "6cfa97748167e08b126381c7c59d5fb966416347b7a8bf3208e2f1e378c59101"
+          },
+          "memory_cap_bytes": 6442450944,
+          "outer_capped": false,
+          "returncode": 0,
+          "seconds": 0.03557558299507946
+        },
+        "nodes": 1,
+        "peak_rss_bytes": 1736704,
+        "rounds": 1,
+        "seconds": 5.083e-06,
+        "status": "UNSAT",
+        "support_leaves": 0,
+        "support_nodes": 0
+      }
+    },
+    {
+      "name": "injectivity",
+      "result": {
+        "call": {
+          "command": [
+            "/Users/vycdev/code/NoitaEyePuzzle-lane3/generated/pb1160/solver"
+          ],
+          "log": {
+            "bytes": 121,
+            "path": "generated/pb1160/outputs/fault_injectivity.native.log",
+            "sha256": "c83b3e4c3104a9a0dbf64af2866e84d14d6ca647cf442bb1691d0ee8b0469b12"
+          },
+          "memory_cap_bytes": 6442450944,
+          "outer_capped": false,
+          "returncode": 0,
+          "seconds": 0.07088225003099069
+        },
+        "nodes": 6,
+        "peak_rss_bytes": 1736704,
+        "rounds": 6,
+        "seconds": 2.35e-05,
+        "status": "UNSAT",
+        "support_leaves": 0,
+        "support_nodes": 0
+      }
+    }
+  ],
+  "forward_cases": 268928,
+  "injectivity_mutant": {
+    "call": {
+      "command": [
+        "/Users/vycdev/code/NoitaEyePuzzle-lane3/generated/pb1160/solver"
+      ],
+      "log": {
+        "bytes": 174,
+        "path": "generated/pb1160/outputs/mutant.native.log",
+        "sha256": "31993ea498ddb905d1ac2c6f5187dd303dc475e2a49d9b8ee6ac160f730fb1fe"
+      },
+      "memory_cap_bytes": 6442450944,
+      "outer_capped": false,
+      "returncode": 0,
+      "seconds": 0.022910875035449862
+    },
+    "key": {
+      "bank": [
+        0,
+        0
+      ],
+      "dials": [
+        0
+      ]
+    },
+    "legal_bank": true,
+    "literal_reencrypts": true,
+    "nodes": 2,
+    "peak_rss_bytes": 1736704,
+    "plaintext": [
+      [
+        0,
+        1
+      ]
+    ],
+    "rounds": 3,
+    "seconds": 1.6958e-05,
+    "status": "SAT",
+    "support_leaves": 0,
+    "support_nodes": 0
+  },
+  "native_batch_call": {
+    "command": [
+      "/Users/vycdev/code/NoitaEyePuzzle-lane3/generated/pb1160/solver"
+    ],
+    "log": {
+      "bytes": 1443604,
+      "path": "generated/pb1160/outputs/control_complete.native.log",
+      "sha256": "f1f3447e4c802d3602f3d7b1b103965fa89a80a60646a1c60ba201c84f877458"
+    },
+    "memory_cap_bytes": 6442450944,
+    "outer_capped": false,
+    "returncode": 0,
+    "seconds": 0.8133647089707665
+  },
+  "seconds": 10.126680084038526,
+  "site_word_equivalence_checks": 282672,
+  "status": "PASS",
+  "support_alone_counterexample": {
+    "ciphertext": [
+      0,
+      0,
+      1,
+      0
+    ],
+    "dials": [
+      0,
+      1
+    ],
+    "no_legal_named_plaintext": true,
+    "sites": [
+      0,
+      0,
+      1,
+      0
+    ],
+    "unconstrained_phases": [
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}
