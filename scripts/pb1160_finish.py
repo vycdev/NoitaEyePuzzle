@@ -15,7 +15,7 @@ def verify_null_certificate(cert):
             if v:matrix[i]=[(x-v*y)%83 for x,y in zip(matrix[i],matrix[rank])]
         rank+=1
     assert any(not any(row[:-1]) and row[-1] for row in matrix)
-    return dict(atoms=len(atoms),rank=rank,independent_mod 83_Gaussian_inconsistent=True)
+    return dict(atoms=len(atoms),rank=rank,independent_mod83_Gaussian_inconsistent=True)
 
 def replay():
     from pb1160_source import source
