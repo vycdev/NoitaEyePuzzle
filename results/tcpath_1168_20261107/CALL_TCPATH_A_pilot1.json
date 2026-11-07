@@ -1,0 +1,115 @@
+{
+  "engine": "TCPATH",
+  "input": {
+    "bytes": 21017,
+    "path": "generated/tp1168/inputs/TCPATH_A_pilot1.json",
+    "sha256": "86603a029fda4953c9da13d2fd24f8dde2910a354135528759de982a44c9865b"
+  },
+  "kind": "pilot1",
+  "output": {
+    "bytes": 1107,
+    "path": "generated/tp1168/outputs/TCPATH_A_pilot1.json",
+    "sha256": "67b7eeef134734c89c9029f602222a256da2e7e8b16477bec8b170b109021ef8"
+  },
+  "peak_rss_bytes": 785285120,
+  "progress": {
+    "Knuth_samples": [],
+    "action_domain_sizes": [
+      1,
+      5590459,
+      250815,
+      25625,
+      108956,
+      1,
+      5032573,
+      5380541,
+      4218214,
+      5606956,
+      5567335,
+      136027,
+      5381193,
+      1,
+      1,
+      5505082,
+      5603661,
+      1,
+      1191,
+      5091380,
+      5498250,
+      5560869,
+      4892880,
+      5606956,
+      1,
+      5603661,
+      1
+    ],
+    "candidate_filters": 658737202,
+    "elapsed_seconds": 599.719405792,
+    "failures": 68,
+    "horizon_scope": "Maximum physically replayed prefix under a search branch; not a certified full-packet solution or entailed root prefix.",
+    "instantiated_prefix_horizon_per_body": [
+      5,
+      5,
+      5,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3
+    ],
+    "maximum_search_depth": 104,
+    "nodes": 228,
+    "nodes_per_second": 0.3801777973804612,
+    "nogoods": 126,
+    "peak_rss_bytes": 785285120,
+    "phase": "native_search",
+    "propagation_checks": 1003
+  },
+  "reason": "TIME",
+  "receipt": {
+    "attempt": 0,
+    "cap_seconds": 600.0,
+    "engine": "TCPATH",
+    "input": {
+      "bytes": 21017,
+      "path": "generated/tp1168/inputs/TCPATH_A_pilot1.json",
+      "sha256": "86603a029fda4953c9da13d2fd24f8dde2910a354135528759de982a44c9865b"
+    },
+    "log": {
+      "bytes": 0,
+      "path": "generated/tp1168/tmp/TCPATH_A_pilot1_0.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "memory_cap_bytes": 5905580032,
+    "monitor": "libproc",
+    "output": {
+      "bytes": 1107,
+      "path": "generated/tp1168/outputs/TCPATH_A_pilot1.json",
+      "sha256": "67b7eeef134734c89c9029f602222a256da2e7e8b16477bec8b170b109021ef8"
+    },
+    "peak_rss_bytes": 785285120,
+    "reaped": true,
+    "reason": "TIME",
+    "returncode": -9,
+    "samples": 1554,
+    "seconds": 600.1643064580276,
+    "self_report_peak_bytes": 0,
+    "short_reads": 0,
+    "status": "CAPPED",
+    "tag": "TCPATH_A_pilot1",
+    "wait4_ru_maxrss_bytes": 785285120,
+    "wall_seconds": 600.1623896660167
+  },
+  "rung": "A",
+  "seal": {
+    "bytes": 254,
+    "path": "generated/tp1168/outputs/TCPATH_A_pilot1_seal.json",
+    "sha256": "da3cd5eb95ec6265444acb954c6af5c0880225650f38c62eb319ec4730a9cc6a"
+  },
+  "seconds": 600.1643064580276,
+  "solver_seconds": 600.1643064580276,
+  "status": "CAPPED",
+  "tag": "TCPATH_A_pilot1",
+  "witnesses": 0
+}
