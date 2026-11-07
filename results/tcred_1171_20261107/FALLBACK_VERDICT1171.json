@@ -1,0 +1,106 @@
+{
+  "demonstrated": [
+    "Complete joint-state X still walls: marginal joint-card loss is not a necessary cause.",
+    "The first chronological action retains95.23993% of its legal domain after all newly exposed reset-body constraints.",
+    "True-key neighbourhood means remain high after1/2/4/8 action changes; the tested score is not a single-key needle.",
+    "With the remainder supplied, the space action is unique in a complete5,606,956-action census and local search recovers it in<.05s.",
+    "Local maxima plus weak early conditioning explain the observed new methods, but do not prove intrinsic TC2 hardness."
+  ],
+  "design_limited": "NOT_ESTABLISHED",
+  "gate_credit": 0,
+  "model_exclusion": false,
+  "new_cipher_SIGNAL": false,
+  "overdetermination": "1027*log2(83) is not1027 independent information increments: shared reset observations repeat, and sparse actions make some observed constraints highly predictable. Even genuinely overdetermined nonlinear constraints do not guarantee practical recovery.",
+  "prior_cohort_caveat": "1165 uses its own plants;1171 reuses the1168 fresh ladder plants as exposed pilots. This is a clean-room algorithm replication, not a fresh validation cohort.",
+  "prior_source_pins": [
+    {
+      "bytes": 14111,
+      "path": "scripts/tc2_1165_e1.cpp",
+      "sha256": "d2f6e99a0a576ec816d02a4a87bf401019e100026dde4090c26a48389150ab39"
+    },
+    {
+      "bytes": 11217,
+      "path": "scripts/tc2_1165_cnf.py",
+      "sha256": "568adf2d64d04a4494f449e39fa9984a4508015ab3f2eec37551f7b96fec4696"
+    },
+    {
+      "bytes": 13581,
+      "path": "scripts/tc2_1165_links.py",
+      "sha256": "d8699593d8c8083fbf55b29eab014cd16725653bee7c4862351a7b8369322d5e"
+    },
+    {
+      "bytes": 17939,
+      "path": "scripts/tp1168_native.cpp",
+      "sha256": "d065849513fefb26cd81190f25d068e2887037a3ab6a0139384122376ebbb02b"
+    }
+  ],
+  "rows": [
+    {
+      "A": "0/2; CAPPED resource",
+      "design": "Whole finite-site bit-vector deck words, sparse local read/swap constraints, Z3.",
+      "engine": "1165 E1",
+      "seconds": [
+        87.642,
+        85.895
+      ]
+    },
+    {
+      "A": "0/2; CAPPED time",
+      "design": "Bit-level mux circuit, retained deck sites, breadth-by-clock prefix batches, CaDiCaL.",
+      "engine": "1165 incremental CNF",
+      "seconds": [
+        600.204,
+        600.199
+      ]
+    },
+    {
+      "A": "0/2; CAPPED time",
+      "design": "One retained word per site with guarded frame/read equalities, incremental CaDiCaL.",
+      "engine": "1165 conditional-link CNF",
+      "seconds": [
+        600.442,
+        600.437
+      ]
+    },
+    {
+      "A": "0/2; CAPPED time",
+      "design": "Marginal card domains, union action relations, endpoint-domain filtering, Hall/matching and MRV action splitting.",
+      "engine": "1168 native fresh ladder",
+      "seconds": [
+        600.406,
+        600.164
+      ]
+    },
+    {
+      "A": "0/2; CAPPED time",
+      "design": "Complete joint decks, chronological known-letter exposure order, exhaustive action branching; no card-domain abstraction.",
+      "engine": "1171 X",
+      "seconds": [
+        597.015,
+        597.002
+      ]
+    },
+    {
+      "A": "0/2; CAPPED time",
+      "design": "Legal action local proposals, annealing/restarts, exact match score and exact final certificate.",
+      "engine": "1171 Y",
+      "seconds": [
+        597.001,
+        597.0
+      ]
+    },
+    {
+      "A": "0/2; CAPPED time",
+      "design": "Observation-corrected proposal score, otherwise unchanged; exact uncorrected certificate required.",
+      "engine": "1171 Y single fix",
+      "seconds": [
+        597.001,
+        597.001
+      ]
+    }
+  ],
+  "single_common_cause": "UNKNOWN; no claim that one mechanism explains all earlier encodings",
+  "source_use": "Read only after pushed DECODER_FREEZE1171 commit0e8962a3f, solely to explain differences; no import, execution or incorporation.",
+  "status": "REPLICATED_WALL",
+  "verdict": "SOLVER_LIMITED_UNDER_TESTED_SETTINGS"
+}
