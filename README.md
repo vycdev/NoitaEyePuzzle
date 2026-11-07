@@ -1,9 +1,9 @@
 # Noita Eye Messages
 
-**No readable Eye text appeared.** ZSUCC replaces the additive ring search with an exact successor-table consumer and checks an unknown-reader-bank variant. Sixteen complete small-puzzle key sets, two proved faults, a mechanism-off pair and four full-size key controls pass.
+**No readable Eye text appeared.** EMDEC uses ordinary letter patterns to propose solutions to the additive83-position puzzle, then an exact consumer certifies every answer. The exposed naming-supplied pilot recovered1027,1026and1027letters, with exact full reencryption.
 
-The historical naming-only benchmark is CAPPED at 598.01 seconds, versus the earlier 600-second cap. Fresh ladder L*={'M1': None, 'M2': None}; owner gate=NOT_POWERED. The single frozen Eye campaign reports 49/98/255/full horizons against identical random and parent-null comparisons; caps remain unresolved.
+Fresh ladder L*=K; gate=GATE_NOT_POWERED. Eye disposition: **EYE_NOT_RUN_UNGATED**. Capped calls remain unresolved. Unknown-key recovery has no new gate credit.
 
-[ZSUCC report](notes/ZSUCC_20261107.md) · [Eye comparisons](results/zsucc_1167_20261107/EYE_VERDICTS1167.json) · [Ledger](notes/IDEAS.md) · [Research map](research-map.html)
+[EMDEC report](notes/EMDEC_20261107.md) · [Ladder](results/emdec_1170_20261107/LADDER1170.json) · [Ledger](notes/IDEAS.md) · [Research map](research-map.html)
 
-NEXT: Test the successor equation after scaling coordinates by 28, using r in 1–56, on fresh plants with glyph names supplied.
+NEXT: Build a crib-derived linear-constraint initializer for the unknown glyph naming, then test the unchanged EM/certifier on fresh synthetic C24 puzzles.

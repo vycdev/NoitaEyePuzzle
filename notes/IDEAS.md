@@ -1,11 +1,11 @@
 <!-- BEGIN_DAILY_STEP1170 -->
 ## Daily summary — November 7, 2026, step 1170
 
-We are testing whether ordinary letter patterns help solve a puzzle based on movement around 83 positions.
-The program proposes likely letters and then checks them against every rule of the puzzle.
-Fresh public books provide practice messages and separate books teach the letter patterns.
-The real Eye messages stay closed unless the frozen recovery test succeeds.
-The completed results from steps 1165 and 1166 are now preserved in the shared record.
+We built a program that uses ordinary letter patterns to suggest solutions to the puzzle.
+When symbol names were supplied, it recovered almost every letter of the exposed practice messages and checked every message exactly.
+The fresh tests and their unfinished searches are recorded separately from those early successes.
+The real Eye messages stayed closed because the required recovery gate did not release a run.
+The earlier handoff notes are preserved in the shared record, and the next task is to build a better starting guess for the unknown symbol names.
 <!-- END_DAILY_STEP1170 -->
 
 <!-- BEGIN_DAILY_STEP1167 -->
@@ -26375,3 +26375,13 @@ Five new perspectives produced fourteen puzzle designs, and ten could not print 
 NEXT: Build a phase-image propagator coupling unknown glyph naming on fresh POLEFIX17 full-plaintext plants.
 
 <!-- END_FOLDS1170 -->
+
+
+<!-- EMDEC1170_ROWS -->
+
+| Date | Tier | Hypothesis and expected observation | Test | Result | Numerical line |
+|---|---|---|---|---|---|
+|2026-11-07|1|Language-guided proposals make the scaled additive puzzle recoverable when names are supplied.|Frozen bigram EM plus soft-hint exact1167consumer; six complete oracles and two true-key controls.|UNCLEAR for unknown-key recovery; positive K calibration.|Exposed K1027/1026/1027; uniform raw109 versus production1019; no cipher SIGNAL.|
+|2026-11-07|1|The same method can recover unknown naming from supplied openings or ciphertext alone.|Fresh both-plant/null ladder; output seals before grading; exposed convergence fallback.|UNCLEAR; L*=K, gate=GATE_NOT_POWERED.|[('K', [1027, 1027]), ('C24', [None, None])]; Eye=EYE_NOT_RUN_UNGATED; no readable Eye text.|
+
+Report: [EMDEC_20261107.md](EMDEC_20261107.md). Compact receipts: `results/emdec_1170_20261107/`. Caps are UNKNOWN for exclusion; absent gate cases are unrun, not failures.
