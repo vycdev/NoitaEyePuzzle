@@ -6,6 +6,7 @@ def config_lp(steps=(1,2)):
 def config_af():
  cfg=read(ROOT/'results/phasewide_1176_20261107/W_MODEL1176.json');cfg=cfg|dict(family='AF',ranks=list(range(16)),shifts=list(range(83)),shift_mode='shared',steps=[1]);cfg['mechanical_schedules']*=83
  cfg['mechanical_paid_bits']=math.log2(cfg['mechanical_schedules']);cfg['total_paid_bits']=cfg['mechanical_paid_bits']+cfg['naming_paid_bits'];cfg['first_moment_crossover']=cfg['total_paid_bits']/math.log2(83/27)
+ cfg.update(source_sites='u*(a+1)^e+c mod83; one sharedc',rank='Raw k0..15; sharedc gives exact rank/shift quotient k0..5',counting_first_death_estimate=cfg['first_moment_crossover'])
  return cfg
 
 def legal(cfg,key):

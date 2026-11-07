@@ -3,7 +3,7 @@ import urllib.request,unicodedata
 
 def sources():
  # Only administrative reservation/source files; forbidden lane output paths excluded before content reads.
- paths=subprocess.check_output(['git','ls-tree','-r','--name-only','origin/main','results'],text=True).splitlines()
+ paths=subprocess.check_output(['git','ls-files','--','results/*/RESERVATIONS*.json','results/*/RESERVATION*.json','results/*/SOURCES*.json'],text=True).splitlines()
  paths=[p for p in paths if len(Path(p).parts)==3 and re.match(r'(RESERVATION|SOURCES).*\.json$',Path(p).name) and not any(t in p for t in ('polegate_1178','pg1178','formgate_1179','fg1179'))]
  ids=set();audit=[]
  def collect(x,k=''):

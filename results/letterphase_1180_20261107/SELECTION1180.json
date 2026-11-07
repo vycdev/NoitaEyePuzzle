@@ -1,0 +1,21 @@
+{
+  "AF": {
+    "exact": 8,
+    "median": 189.5,
+    "power_probe": true,
+    "proceeds": false,
+    "target": 250,
+    "target_met": false
+  },
+  "LP": {
+    "exact": 0,
+    "median": null,
+    "power_probe": false,
+    "proceeds": false,
+    "target": 250,
+    "target_met": false
+  },
+  "rule": "LP if passes; else AF if passes; if bothmiss later exactiidmedian, exact median beats UNKNOWN, ties AF. Singleton LP diagnostic excluded.",
+  "selected": "AF",
+  "target_missed": true
+}
