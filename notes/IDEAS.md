@@ -1,3 +1,13 @@
+<!-- BEGIN_DAILY_STEP1163 -->
+## Daily summary — November 7, 2026, step 1163
+
+We brought the three completed surveys into the shared record and retained every unfinished search as unresolved.
+The earlier card search passed its small checks but did not finish the full message recovery trials.
+Two numerical designs recovered their practice messages and then rejected the real messages in the same range as random text.
+No readable Eye text appeared in those runs, and a separate naming search was stopped by its unavailable memory monitor.
+The new survey first tests whether each proposed cipher can reproduce the repeated and relabelled passages seen in the puzzle.
+<!-- END_DAILY_STEP1163 -->
+
 <!-- BEGIN_DAILY_STEP1159 -->
 ## Daily summary — November 7, 2026, step 1159
 
@@ -26117,3 +26127,68 @@ NEXT: Replace array-theory swap links with finite-site bit-vector state constrai
 |2026-11-07 / Tier1 /1159-LADDER|Fresh shared-opening cribs identify the shortest usable length for free-naming TC4.|UNCLEAR: R0a:WALL; R0:WALL; OPEN_L24:WALL; OPEN_L12:WALL; R1_L12:WALL; BLOCK3:WALL; L*=None; gate=NOT_RUN. CAP UNKNOWN, unselected counts absent.|
 |2026-11-07 / Tier1 /1159-EYE|One explicitly authorized ungated exact TC4 legality call after pushed freeze, plus8conditioned randoms/4strict nulls.|UNCLEAR: Eye CAPPED in398.614s; readable=False; randoms{'CAPPED': 8}; nulls{'CAPPED': 4}. No gate credit or family exclusion from caps.|
 <!-- END_STEP1159 -->
+
+<!-- FOLDED_STEP1156 -->
+# Step1156 Tier1 handoff
+
+The bank-eliminated forward-rotor solver recovers both supplied-plaintext plants exactly, while the frozen phase pilot fails its matched-null threshold. The crib/ciphertext-only ladder, one frozen Eye test, exact verdicts and explicitly capped or unrun calibration counts are recorded below; no readable Eye text appeared.
+
+| Tier / ID | Hypothesis and test | Result | Numerical receipt |
+|---|---|---|---|
+|Tier1 /1156-K2|Bank-eliminated one-forward-rotor odometer; fresh prose/copy plants and matched nulls.|FULL_POWERED; 2/2powered plants.|1027,1027 correct/1027; [report](ROTALG_20261107.md).|
+|Tier1 /1156-R1_49|Bank-eliminated one-forward-rotor odometer; fresh prose/copy plants and matched nulls.|WALL; 0/1powered plants.|CAPPED correct/1027; [report](ROTALG_20261107.md).|
+|Tier1 /1156-R1_24|Bank-eliminated one-forward-rotor odometer; fresh prose/copy plants and matched nulls.|WALL; 0/1powered plants.|CAPPED correct/1027; [report](ROTALG_20261107.md).|
+|Tier1 /1156-R1_12|Bank-eliminated one-forward-rotor odometer; fresh prose/copy plants and matched nulls.|WALL; 0/1powered plants.|CAPPED correct/1027; [report](ROTALG_20261107.md).|
+|Tier1 /1156-R2|Bank-eliminated one-forward-rotor odometer; fresh prose/copy plants and matched nulls.|WALL; 0/1powered plants.|CAPPED correct/1027; [report](ROTALG_20261107.md).|
+|Tier1 /1156-PHASE|Frozen equal-phase coincidence threshold6;2plants/2nulls, then Eye+4parent+128random.|PHASE_WEAK; no inferred dial use.|2/2true vectors,2/2null threshold crossings; Eye max33.576033; [phase](../results/rotalg_1156_20261107/EYE_PHASE1156.json).|
+|Tier1 /1156-EYE|Exact whole-packet SUPPORT27/30and conditional literalCOPY, after pushedFREEZE.|UNCLEAR unless exact verdict stated; no readable Eye output.|24solver caps; [verdicts](../results/rotalg_1156_20261107/EYE_VERDICTS1156.json).|
+|Tier1 /1156-SUPPORT27|Expected exact full-packet class membership or exclusion; pinned COPYrelations are an explicit plaintext-source premise.|UNCLEAR / UNKNOWN; readableEye=0.|iid:SAT=0,UNSAT=0,CAPPED=0,UNRUN=64; opening_conditioned:SAT=0,UNSAT=0,CAPPED=0,UNRUN=64; [receipts](../results/rotalg_1156_20261107/EYE_VERDICTS1156.json).|
+|Tier1 /1156-SUPPORT30|Expected exact full-packet class membership or exclusion; pinned COPYrelations are an explicit plaintext-source premise.|UNCLEAR / UNKNOWN; readableEye=0.|iid:SAT=0,UNSAT=0,CAPPED=0,UNRUN=64; opening_conditioned:SAT=0,UNSAT=0,CAPPED=0,UNRUN=64; [receipts](../results/rotalg_1156_20261107/EYE_VERDICTS1156.json).|
+|Tier1 /1156-COPY|Expected exact full-packet class membership or exclusion; pinned COPYrelations are an explicit plaintext-source premise.|UNCLEAR / UNKNOWN; readableEye=0.|iid:SAT=0,UNSAT=0,CAPPED=0,UNRUN=64; opening_conditioned:SAT=0,UNSAT=0,CAPPED=0,UNRUN=64; [receipts](../results/rotalg_1156_20261107/EYE_VERDICTS1156.json).|
+
+
+<!-- FOLDED_STEP1158 -->
+Five new professional perspectives produced 16 proposals, including 8 new axes; exact source admission and counting retained AFFINE17 and PROJECTIVE13. Both passed 4/4 exact recovery gates, then died on the Eyes at cells 134 and 164 inside matched opening-conditioned bands; no readable Eye text appeared.
+
+| Tier | Proposal | Hypothesis/test | Result |
+|---|---|---|---|
+|1|1158-AFFINE17 / NEW_AXIS|phase-specific slopes change pairwise letter differences; translation-only COUNT1141/1151 does not supply these slopes; ordered structural/count/source/consumer checks as reached.|NOTHING: 4/4 exact gate; frozen Eye UNSAT at 134, inside conditioned band [123, 162]; parent nulls UNSAT=3, CAPPED/UNKNOWN=1. [Report](MARATHON98_20261107.md)|
+|1|1158-PROJECTIVE13 / NEW_AXIS|independent phase poles/slopes, distinct from IM7-G02state walks and996single punctured wheel; ordered structural/count/source/consumer checks as reached.|NOTHING: 4/4 exact gate; frozen Eye UNSAT at 164, inside conditioned band [151, 170]; four parent nulls UNSAT. [Report](MARATHON98_20261107.md)|
+|1|1158-NORMTRACE9 / NEW_AXIS|algebraic norm/trace/root serialization, not a base5coordinate regrouping; ordered structural/count/source/consumer checks as reached.|NOTHING: fixed printed support at most 9 <83, every key. Later screens not reached. [Report](MARATHON98_20261107.md)|
+|1|1158-CRT77 / NEW_AXIS|coprime unequal-radix residue channel, not quinary digit transposition; ordered structural/count/source/consumer checks as reached.|NOTHING: fixed printed support at most 77 <83, every key. Later screens not reached. [Report](MARATHON98_20261107.md)|
+|1|1158-LEHMER27 / NEW_AXIS|permutation-index compression of blocks, distinct from bounded factoradic deck updates1061; ordered structural/count/source/consumer checks as reached.|NOTHING: fixed printed support at most 27 <83, every key. Later screens not reached. [Report](MARATHON98_20261107.md)|
+|1|1158-ZECKENDORF2 / NEW_AXIS|Fibonacci positional serialization, not Elias or Huffman parsing; ordered structural/count/source/consumer checks as reached.|NOTHING: fixed printed support at most 2 <83, every key. Later screens not reached. [Report](MARATHON98_20261107.md)|
+|1|1158-RANS64 / NEW_AXIS|bounded normalized entropy-coder state serialization, distinct from arithmetic interval and Huffman trees; ordered structural/count/source/consumer checks as reached.|NOTHING: fixed printed support at most 2 <83, every key. Later screens not reached. [Report](MARATHON98_20261107.md)|
+|1|1158-TYPERANK81 / NEW_AXIS|enumerative type-class compression, distinct from permutation-state deck representations; ordered structural/count/source/consumer checks as reached.|NOTHING: fixed printed support at most 81 <83, every key. Later screens not reached. [Report](MARATHON98_20261107.md)|
+|1|1158-FIELD128 / EXTENSION|cycle walking is prior820; finite-field presentation earns no new-family credit; ordered structural/count/source/consumer checks as reached.|NOTHING: fixed printed support at most 27 <83, every key. Later screens not reached. [Report](MARATHON98_20261107.md)|
+|1|1158-TERNARY81 / EXTENSION|radix packing extension of1153support theorem; ordered structural/count/source/consumer checks as reached.|NOTHING: fixed printed support at most 81 <83, every key. Later screens not reached. [Report](MARATHON98_20261107.md)|
+|1|1158-SIXBIT64 / EXTENSION|exact1153bound reused; not new coverage; ordered structural/count/source/consumer checks as reached.|NOTHING: fixed printed support at most 64 <83, every key. Later screens not reached. [Report](MARATHON98_20261107.md)|
+|1|1158-HOMOPHONE83 / EXTENSION|exact duplicate retained as a briefing row only; no rerun; ordered structural/count/source/consumer checks as reached.|NOTHING new: exact old H_CYCLE duplicate, not rerun. [Report](MARATHON98_20261107.md)|
+|1|1158-AFFINE_STATIC / EXTENSION|small fixed source image theorem1145; internal83states do not give83printed letters; ordered structural/count/source/consumer checks as reached.|NOTHING: fixed printed support at most 27 <83, every key. Later screens not reached. [Report](MARATHON98_20261107.md)|
+|1|1158-ROWCODE83 / EXTENSION|free-row widening of1131MATCH_TC; not a new transducer family; ordered structural/count/source/consumer checks as reached.|UNCLEAR: transport/source contract unproved; additional exact all-text count is pad-like. No source admission or Eye run. [Report](MARATHON98_20261107.md)|
+|1|1158-BWT27 / EXTENSION|sorting/compression primitive extension; no enlarged printed alphabet; ordered structural/count/source/consumer checks as reached.|NOTHING: fixed printed support at most 27 <83, every key. Later screens not reached. [Report](MARATHON98_20261107.md)|
+|1|1158-DIFF53 / EXTENSION|exact1149/1151support proof reused, not new exclusion coverage; ordered structural/count/source/consumer checks as reached.|NOTHING: fixed printed support at most 53 <83, every key. Later screens not reached. [Report](MARATHON98_20261107.md)|
+
+
+<!-- FOLDED_STEP1161 -->
+No readable text appeared; the free glyph naming and affine-coordinate solvers could not run because the sandbox denied the required process-memory monitor. The exact universal chart gauge is trivial and conservative counts remain identifiable, but all 47timed attempts were capped before solver startup, no ladder or gate was powered, and both Eye model verdicts plus AFFCOORD remain unknown.
+
+| Tier | Hypothesis | Expected observation | Test | Result | Numerical line |
+|---|---|---|---|---|---|
+|1|AFFINE17/PROJECTIVE13with one unknown83glyph naming may survive the fixed naming exclusions.|A controlled physical decoder or exact every-naming rejection.|Two exact encodings; held-key SOURCESATladder; frozen ungated Eye legality.|UNCLEAR|Universal gauge1;83!paid naming; iid log10expected-class upper−311.127/−303.633; controlrace4CAPPED; source2CAPPED; N0/C24/C12/RallUNRUN; L*=none; gateUNRUN.|
+|1|The18detected copy relabellings admit one shared affine coordinate chart.|An injectiveF83coordinate witness or exact contradiction.|Hidden-coordinate positive control and600sEye CP-SATcondition with matched nulls.|UNCLEAR|Control120/600sCAPPED; plantsUNRUN; Eye1CAPPED;4nulltestsUNRUN. Older14window conditional algebra exclusion is not transferred.|
+|1|The public body charts leave an unpriced global naming gauge.|A nontrivial permutation commuting with every public chart.|Exhaustive83anchor propagation across charts and inverses, replayed.|NOTHING|Exactly1universal gauge; tuple-specific alias census unresolved; unused names have(83−|U|)!aliases for a fixed phase tuple.|
+
+Compact report: notes/AFFNAME_20261107.md. Receipts: results/affname_1161_20261107/. All47CAPPEDattempts are monitor denials, with zero numerical children started. Per design: fullEyeCAPPED; iid0SAT/0UNSAT/8CAPPED; opening-conditioned0/0/8; parent nulls4UNRUNbecause4strict constructorsCAPPED. No shared files or other pending handoffs edited. Freshness against explicitly protected1159/1160reservations cannot be certified.
+
+NEXT: Run the two reduced exact-consumer control suites with the mandated psRSSmonitor available before fresh ladder inputs or any new Eye test.
+
+
+<!-- RECORDED_STEP1159 -->
+## Step 1159 — TCDEC3 exact card-search follow-up
+
+| Tier | Hypothesis and test | Expected observation | Result | Numerical receipt |
+|---|---|---|---|---|
+|1|Explicit finite deck states and a structured three-block arm; exact small-puzzle key sets and fresh opening ladder.|A useful full-size recovery rung or exact legality verdict.|UNCLEAR: all six first-plant rungs WALL; no gate; one frozen Eye call CAPPED; no readable text.|Six exact complete-key controls, two faults and one mutant pass; L* not established. [Report](TCDEC3_20261107.md), [ladder](../results/tcdec3_1159_20261107/LADDER1159.json).|
+
+The TC decoder line rests under the present owner direction; its earlier proposed continuation is historical.
