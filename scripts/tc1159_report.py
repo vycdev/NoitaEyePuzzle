@@ -28,7 +28,7 @@ We built a card puzzle search that records every card position at every clock an
 The new representation passed every small check, while the full message trials measured the remaining memory and search limits.
 Fresh artificial messages tested how much supplied opening text would make recovery practical, with unfinished searches kept unresolved.
 The single frozen real message search produced no readable Eye text, and the comparison searches retain their exact finished and unfinished counts.
-The next task is to build an incremental search that keeps the clock connections without constructing the whole Boolean puzzle at once.
+The next task is to build a search that adds small parts of the puzzle as it goes to keep memory use down.
 <!-- END_DAILY_STEP1159 -->'''
     s=s[:a]+summary+s[b:]
     a=s.index('<!-- BEGIN_STEP1159 -->');b=s.index('<!-- END_STEP1159 -->',a)+len('<!-- END_STEP1159 -->')
@@ -39,9 +39,9 @@ The next task is to build an incremental search that keeps the clock connections
 |---|---|---|
 '''
     rows+=f'|2026-11-07 / Tier1 /1159-CONTROL|Finite-site states remove array overhead while preserving all keys; compare6exhaustive key sets,2faults and1mutant.|E1 PASS,{total:.3f}s/{peak:.3f}MiB peak;6BLOCK3 relabelled sets also agree. E2/E3 not run under first-pass stop. [Report](TCDEC3_20261107.md).|\n'
-    rows+='|2026-11-07 / Tier1 /1159-TRAIN|Full-size supplied-key and hidden-component practice calls measure memory and time before fresh plants.|'+ '; '.join(f'{r["component"]} {r["status"]} {r["seconds"]:.3f}s/{r["peak_rss_bytes"]/2**20:.3f}MiB' for r in dev['rows'])+'. All plaintext supplied; no recovery credit. Initial resource overrun corrected and disclosed.|\n'
-    rows+='|2026-11-07 / Tier1 /1159-LADDER|Fresh shared-opening cribs identify the shortest usable length for free-naming TC4.|'+ '; '.join(r['rung']['id']+':'+r['status'] for r in lad['rows'])+f'; BLOCK3:{lad["structured"]["status"] if lad.get("structured") else "not run"}; L*={lad["Lstar"]}; gate={gate["status"]}. CAP UNKNOWN, unselected counts absent.|\n'
-    rows+=f'|2026-11-07 / Tier1 /1159-EYE|One explicitly authorized ungated exact TC4 legality call after pushed freeze, plus8conditioned randoms/4strict nulls.|Eye {eye["eye"]["status"]} in{eye["eye"]["seconds"]:.3f}s; readable={eye["readable"]}; randoms{dict(collections.Counter(r["status"] for r in eye["random"]))}; nulls{dict(collections.Counter(r["status"] for r in eye["nulls"]))}. No gate credit or family exclusion from caps.|\n'
+    rows+='|2026-11-07 / Tier1 /1159-TRAIN|Full-size supplied-key and hidden-component practice calls measure memory and time before fresh plants.|UNCLEAR: '+ '; '.join(f'{r["component"]} {r["status"]} {r["seconds"]:.3f}s/{r["peak_rss_bytes"]/2**20:.3f}MiB' for r in dev['rows'])+'. All plaintext supplied; no recovery credit. Initial resource overrun corrected and disclosed.|\n'
+    rows+='|2026-11-07 / Tier1 /1159-LADDER|Fresh shared-opening cribs identify the shortest usable length for free-naming TC4.|UNCLEAR: '+ '; '.join(r['rung']['id']+':'+r['status'] for r in lad['rows'])+f'; BLOCK3:{lad["structured"]["status"] if lad.get("structured") else "not run"}; L*={lad["Lstar"]}; gate={gate["status"]}. CAP UNKNOWN, unselected counts absent.|\n'
+    rows+=f'|2026-11-07 / Tier1 /1159-EYE|One explicitly authorized ungated exact TC4 legality call after pushed freeze, plus8conditioned randoms/4strict nulls.|UNCLEAR: Eye {eye["eye"]["status"]} in{eye["eye"]["seconds"]:.3f}s; readable={eye["readable"]}; randoms{dict(collections.Counter(r["status"] for r in eye["random"]))}; nulls{dict(collections.Counter(r["status"] for r in eye["nulls"]))}. No gate credit or family exclusion from caps.|\n'
     rows+='<!-- END_STEP1159 -->';s=s[:a]+rows+s[b:]
     s=re.sub(r'\n\n<!-- STEP1159_STAGE2_CHECKPOINT -->\n.*?(?=\n\n|\Z)','',s,flags=re.S)
     p.write_text(s)
