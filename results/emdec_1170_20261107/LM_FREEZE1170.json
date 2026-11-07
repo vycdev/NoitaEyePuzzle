@@ -1,0 +1,132 @@
+{
+  "LM": "Bigram add0.25 each cell; unigram add0.25; no test-text update",
+  "caps": {
+    "R": 900,
+    "control": 120,
+    "control_rerun": 600,
+    "ladder": 600,
+    "memory_bytes": 6442450944,
+    "null": 300,
+    "pilot": 600
+  },
+  "certifier": "1167 exact chronological consumer unchanged propagation; soft preferred letter, coordinate and successor branch order only; full legal key and nine-body physical reencryption required. No proposal clamping.",
+  "code": [
+    {
+      "bytes": 7860,
+      "path": "scripts/em1170_hmm.py",
+      "sha256": "d50d45284b0a45a285218aa3798f4ac9ef670a46ae439b1f6638e9a3b5f89fd5"
+    },
+    {
+      "bytes": 1106,
+      "path": "scripts/em1170_viterbi.cpp",
+      "sha256": "5ece7bd5634b4960239116df6b33a21048022b23afca286959f737862eddbf82"
+    },
+    {
+      "bytes": 14755,
+      "path": "scripts/em1170_cert.cpp",
+      "sha256": "e1a6dc82cf704855b7116bc961a010349c3b27c0b5a8befe85564a2ba162fa7a"
+    },
+    {
+      "bytes": 1317,
+      "path": "scripts/em1170_cert.py",
+      "sha256": "95255958b058f6f27aa963a6c891b2837d2f3a7b79a41d7551e4ad74cf1d6cb9"
+    }
+  ],
+  "em_seed": 1170000000,
+  "hard_decision": "Exact bigram Viterbi using relaxed q/E; argmax r; maximum-weight one-to-one naming by Hungarian(-log E). Highest final observed-data likelihood restart; ties earliest. All restart candidates are sent in that order as soft exact-consumer hints, within one shared cap.",
+  "initial_E": "row-normalized Gamma(5,1), independently per restart",
+  "initial_q": "0.85 Dirichlet(1) +0.15 random point per letter",
+  "iterations": 40,
+  "language": "English A27",
+  "plant_books": [
+    74804,
+    74805,
+    74806,
+    74807,
+    74809,
+    74812,
+    74813,
+    74814
+  ],
+  "restarts": {
+    "C12": 3,
+    "C24": 3,
+    "K": 4,
+    "R": 3
+  },
+  "schedule": "counts power1 for updates0..9,1.15 for10..24,1.4 after25; q pseudocount1e-7; naming pseudocount.01 and20Sinkhorn row/column cycles",
+  "status": "FROZEN_BEFORE_ANY_1170_PLANT_OR_EXPOSED_PILOT",
+  "table": {
+    "bytes": 12618,
+    "path": "generated/em1170/lm.npz",
+    "sha256": "f692c238153a0886d2e1817b5d219f658b6509a9497ae703cce46dd3d5d407f3"
+  },
+  "training_books": [
+    {
+      "book": 74815,
+      "normalized": {
+        "bytes": 528920,
+        "path": "generated/em1170/books/PG74815.txt",
+        "sha256": "75a44b59664627a168c3a63060e05ccf942290fcd5d68cc4cb305c8de90b1258"
+      },
+      "raw": {
+        "bytes": 590847,
+        "path": "generated/em1170/books/PG74815.raw.txt",
+        "sha256": "42571645ec6ff6fe3542b605220cda28bd8dae5da08900ba032a4c4e8e2136f1"
+      },
+      "role": "LM_training",
+      "title": "Richard Lepsius, a biography",
+      "url": "https://www.gutenberg.org/ebooks/74815.txt.utf-8"
+    },
+    {
+      "book": 74818,
+      "normalized": {
+        "bytes": 26049,
+        "path": "generated/em1170/books/PG74818.txt",
+        "sha256": "d0fa6507308863babaaad961dc79a21a99988a48c724de4d37ebe9288cc83cda"
+      },
+      "raw": {
+        "bytes": 48226,
+        "path": "generated/em1170/books/PG74818.raw.txt",
+        "sha256": "488ac387ce1dc9c9b7bf26bc61e92ec3c2dc661b319eb842f91c91bac4100ec9"
+      },
+      "role": "LM_training",
+      "title": "Anonymity",
+      "url": "https://www.gutenberg.org/ebooks/74818.txt.utf-8"
+    },
+    {
+      "book": 74822,
+      "normalized": {
+        "bytes": 185140,
+        "path": "generated/em1170/books/PG74822.txt",
+        "sha256": "1233b9505a7c3eb1c4a34e0de8a401248391a8538fac44431d723a60126cac2c"
+      },
+      "raw": {
+        "bytes": 232565,
+        "path": "generated/em1170/books/PG74822.raw.txt",
+        "sha256": "fa438a886c6ade83d87a2ddbda31e84411f1153947ae3848e0cd52c0a9d88ddc"
+      },
+      "role": "LM_training",
+      "title": "Our trip to Blunderland",
+      "url": "https://www.gutenberg.org/ebooks/74822.txt.utf-8"
+    },
+    {
+      "book": 74826,
+      "normalized": {
+        "bytes": 104379,
+        "path": "generated/em1170/books/PG74826.txt",
+        "sha256": "b5f1ecd38d8acb0750ed189ff8e1b010ca4f0e5a054960396f341dd015076948"
+      },
+      "raw": {
+        "bytes": 129376,
+        "path": "generated/em1170/books/PG74826.raw.txt",
+        "sha256": "ea804a8ba94835c04d02ef278559fafa49d2f1cf59ad6f46f3f7e8f401c2c1ef"
+      },
+      "role": "LM_training",
+      "title": "The sea-charm of Venice",
+      "url": "https://www.gutenberg.org/ebooks/74826.txt.utf-8"
+    }
+  ],
+  "trigram": "NOT_SELECTED: first evaluate the required bigram arm",
+  "true_start": "Separate controls only; exact true q/E zeros retained and no pseudocount; never part of recovery"
+}
