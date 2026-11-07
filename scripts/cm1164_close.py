@@ -1,9 +1,12 @@
 """Lane-1 scientific record, replay, manifest, map checks and delivery."""
 from cm1164_common import *
-NEXT='Build stronger exact modular propagation for the additive Z83 puzzle, starting with the supplied-naming rung on fresh synthetic messages.'
+NEXT='Freeze and validate failed-minus-closed commutation-square counts on a fresh passage-count-matched synthetic cohort before rebuilding COPYSTRUCT2.'
 def document():
     v=read(R/'STAGE1_VERDICT1164.json');co=read(R/'COMMUTENULL1164.json');es=read(R/'EYE_STATS1164.json')['metrics'];lad=read(R/'LADDER1164.json');gate=read(R/'OWNER_GATE1164.json');eye=read(R/'EYE_VERDICTS1164.json');count=read(R/'COUNTGATE1164.json')['rows'][0];rep=read(R/'REPLAY1164.json');sc=read(R/'READABILITY1164.json')
     children=[json.loads(s) for s in (R/'CHILDREN1164.jsonl').read_text().splitlines()];assert all(x['reaped'] for x in children);elapsed=(dt.datetime.now(dt.timezone.utc)-START).total_seconds();readable=eye['readable_eye_text']
+    margin_rows=[dict(family=r['family'],index=r['index'],passages=r['metrics']['passages'],failed_minus_closed=2*r['metrics']['S_sq']-r['metrics']['S_sq_defined']) for r in co['rows']]
+    cv=[r['failed_minus_closed'] for r in margin_rows if r['family'].startswith('C')];nv=[r['failed_minus_closed'] for r in margin_rows if r['family'].startswith('N')]
+    write(R/'SIGNED_MARGIN_DIAGNOSIS1164.json',dict(status='POSTHOC_SYNTHETIC_DIAGNOSTIC',formula='failed minus closed = 2*S_sq-S_sq_defined',rows=margin_rows,commuting_range=[min(cv),max(cv)],noncommuting_range=[min(nv),max(nv)],training_gap=min(nv)-max(cv),all_N_above_all_C=min(nv)>max(cv),known_Eye_reference_counts_already_exposed=True,new_Eye_source_reads=0,used_for_frozen_decision=False,scope='A retrospective diagnostic with synthetic scores reported. The Eye reference counts were already known, so this is not a held-out Eye prediction. No change to frozen Stage1 verdict, branch, decoder, gate or Eye run; no power/admission/exclusion credit. Fresh source/key qualification under a new freeze is required.'))
     title='Readable Eye candidate appeared.' if readable else 'No readable Eye text appeared.'
     distributions=[]
     for fam,d in co['distributions'].items():
@@ -32,9 +35,9 @@ Core751 and the independent 1065 detector agree on all packets. S_full uses the 
 |---|---|---|---|---|---|---|
 '''+ '\n'.join(distributions)+f'''
 
-Every one of the sixteen commuting packets has false noncommutation on full detected windows, while all **288 known true copy-core maps have zero failed commuting squares**. This proves the detector-extension artefact exists for these designs and source draws. It does not prove a particular Eye window false or identify its cipher. Trimmed C packets can also retain false arrows. The final pooled commuting 75th percentile is 150.75 for both full statistics, above the Eye values. For trimmed failures it is 2, but the Eye denominator is only 2, so the frozen minimum-power rule controls.
+Every one of the sixteen commuting packets has false noncommutation on full detected windows, while its eighteen known true copy-core maps have zero failed commuting squares: **288 maps across sixteen separate packets**. This proves the detector-extension artefact exists for these designs and source draws. It does not prove a particular Eye window false or identify its cipher. Trimmed C packets can also retain false arrows. The final pooled commuting 75th percentile is 150.75 for both full statistics, above the Eye values. For trimmed failures it is 2, but the Eye denominator is only 2, so the frozen minimum-power rule controls.
 
-The pilot is the first two packets of each family, not another selected cohort. No statistic has every N packet above every C packet. The low-count N2 packets are retained. The independent fresh-cohort success criterion therefore fails; neither a quantitative commuting-family exclusion nor a qualified COPYSTRUCT2 threshold is established. The comparison remains conditional on eight English books and the manufactured copy geometry. Branch B, COSET17 and DICKSON19 decoding are not selected. The earlier twelve relabelling refutations keep their conditional scopes.
+The pilot is the first two packets of each family, not another selected cohort. No statistic has every N packet above every C packet. The low-count N2 packets are retained. The frozen pilot criterion therefore fails; neither a quantitative commuting-family exclusion nor a qualified COPYSTRUCT2 threshold is established. The comparison remains conditional on eight English books and the manufactured copy geometry. Branch B, COSET17 and DICKSON19 decoding are not selected. The earlier twelve relabelling refutations keep their conditional scopes.
 
 The requested passage-count-matched subset has 14–24 detected passages:
 
@@ -43,6 +46,8 @@ The requested passage-count-matched subset has 14–24 detected passages:
 '''+ '\n'.join(matched)+f'''
 
 Only three commuting and three noncommuting packets qualify. The commuting full-count maximum is 95, below the Eye values, whereas the matched noncommuting minimum is 434. This is a small descriptive subset, not a replacement freeze, additional pilot pass, or sufficient evidence to regrade the overall verdict. All distributions, merged-window counts, closure counts and offsets are in [COMMUTENULL1164](../results/commute_1164_20261107/COMMUTENULL1164.json). The sole Stage 1 public import recomputes the historical 18 passages and 4 trim survivors, with no key, decoder, language score or fit.
+
+A retrospective diagnostic suggests a better next score: failed minus closed squares, equivalently 2×failures−defined. Across these already exposed synthetic packets, its commuting range is **{min(cv)} to {max(cv)}**, while its noncommuting range is **{min(nv)} to {max(nv)}**, a training separation of **{min(nv)-max(cv)}** count units. It accounts for the many closing squares that accompany false boundary extensions without using a capped ratio. Only synthetic scores are reported here; no new Eye run or replacement verdict is made, and branch A remains unchanged. The Eye reference counts were already exposed when this candidate was noticed, so it is not a held-out Eye prediction. This separation is not fresh power or admission evidence; SIGNED_MARGIN_DIAGNOSIS1164 explicitly requires a new freeze and independent source/key cohort with enough packets near the Eye passage count.
 
 ## Exact additive decoder and count gate
 
@@ -80,7 +85,7 @@ Eye verdict: **{p['status']}**, exact first death **{p.get('first_death')}**, br
 |---|---|---|---|---:|
 '''+ '\n'.join(bands)+f'''
 
-All first-death intervals and individual horizons are retained in EYE_VERDICTS1164. A CAPPED full search is UNKNOWN, never a rejection. A full UNSAT result does not turn an unfinished bisection into an exact first death. Frozen A27 v3 scores are report-only and are applied only to complete, independently re-encrypting text. **{title}** No new cipher SIGNAL or Tier 2 promotion is claimed in the absence of readable text.
+All first-death intervals and individual horizons are retained in EYE_VERDICTS1164. A CAPPED full search is UNKNOWN, never a rejection. A full UNSAT result does not turn an unfinished bisection into an exact first death. The frozen consumer's bisection has a 20-second subquery cap inside the total budget; an unfinished subquery leaves an interval, not an invented exact endpoint. RANDOM_INVARIANT_REPLAY1164 separately rebuilds all sixteen synthetic comparison seeds and lists any adjacent-equality certificates: an equal adjacent glyph requires B[a]−B[c]=d[a], excluded by every legal shift domain. Such a certificate proves full impossibility independently of search, but does not by itself prove the earliest death; the frozen consumer statuses are retained unchanged. No public Eye input is reopened for that synthetic audit. Frozen A27 v3 scores are report-only and are applied only to complete, independently re-encrypting text. **{title}** No new cipher SIGNAL or Tier 2 promotion is claimed in the absence of readable text.
 
 ## Replay, provenance and delivery
 
@@ -97,11 +102,11 @@ NEXT: {NEXT}
     daily=f'''<!-- BEGIN_DAILY_STEP1164 -->
 ## Daily summary — November 7, 2026, step 1164
 
-We tested whether false extensions of repeated-looking passages can make a commuting puzzle cipher look noncommuting.
-Two Eye counts fell inside the commuting range, but the failed pilot and tiny trimmed sample left the overall result unresolved.
-We built and checked an exact search for one reopened additive cipher and tried it with decreasing amounts of supplied information.
-The recovery ladder finished with {sum(r['status']=='FULL_POWERED' for r in lad['rows'])} successful levels, and the separate recovery test is recorded as {gate['status'].lower().replace('_',' ')}.
-The frozen Eye search {'ran out of time' if p['status']=='CAPPED' else 'returned '+p['status'].lower()} and {'a readable candidate appeared' if readable else 'no readable Eye text appeared'}, so the next task is stronger arithmetic reasoning on fresh practice messages.
+We tested whether accidental extra letters make simple puzzle rules look more complicated than they are.
+Two Eye counts fell inside the simple-rule range, but the first trial and the very small shortened sample left the result unresolved.
+We built and checked a precise search for one rule based on addition and tried it with decreasing amounts of supplied information.
+The recovery attempts finished with {sum(r['status']=='FULL_POWERED' for r in lad['rows'])} successful levels, so the separate test on four fresh practice puzzles was {'run' if gate['status'] in ('GATE_PASS','GATE_FAIL') else 'not run'}.
+The frozen Eye search {'ran out of time' if p['status']=='CAPPED' else 'returned '+p['status'].lower()} and {'a readable candidate appeared' if readable else 'no readable Eye text appeared'}, so the next task is a fresh comparison of failed and closing squares.
 <!-- END_DAILY_STEP1164 -->
 
 '''
@@ -113,6 +118,7 @@ The frozen Eye search {'ran out of time' if p['status']=='CAPPED' else 'returned
 |1|Raw noncommutation can be manufactured by maximal detector extensions; freeze C1/C2/N1/N2, eight packets each, two-packet pilot and one detector-only Eye read.|UNCLEAR overall, pilot fails; S_full/S_sq REOPENED. Eye119/128versus C8–273,N15–1063; trimmed2/2versus C0–24,N5–348has insufficient defined squares. True commuting copy-core failures0across16packets/288maps. Matched14–24passageshas only3C/3N; no regrading.|
 |1|Unknown naming plus27letter-dependent Z83translations can be consumed exactly, with paid naming and no-double shifts.|Exact key count56^27×83!,156.7986mechanical+413.8993namingbits; iidlog10E49=147.8992,E1027=-329.0854; opening-conditionedupper=-262.7887. Six complete small key sets,two proved faults,one mutant,two full-key controls pass.|
 |1|Frozen K/C24/C12/Rladder can power the owner gate and one Eye run; compare8iid,8openingrandom and4parentnulls.|{[(r['rung'],r['status']) for r in lad['rows']]};L*={lad['Lstar']};gate={gate['status']},counts={gate.get('correct_counts',[])};Eye={p['status']},certifiedprefix={p.get('proven_sat_horizon',0)};readable={readable}. CappedsearchesUNKNOWN;no false zero-of-four gate claim.|
+|1|Posthoc failed-minus-closed square count may remove raw-count dependence on many defined comparisons.|UNCLEAR / training diagnostic only:C{min(cv)}..{max(cv)},N{min(nv)}..{max(nv)},gap{min(nv)-max(cv)}on32exposedpackets;Eye reference counts already known. No new Eye run or current verdict change; fresh frozen qualification required.|
 
 [Report](COMMUTE_20261107.md) · [Raw cohort](../results/commute_1164_20261107/COMMUTENULL1164.json) · [Ladder](../results/commute_1164_20261107/LADDER1164.json) · [Eye comparison](../results/commute_1164_20261107/EYE_VERDICTS1164.json).
 
@@ -124,7 +130,7 @@ NEXT: {NEXT}
 
 **{title} COMMUTE is {v['overall']}; the reopened additive Z83 model received one {eye['route'].lower().replace('_',' ')} run.**
 
-The Eye counts 119 and 128 fall inside the commuting full-window range 8–273; trimmed cores have only 2 defined squares. The pilot fails, and the subset with similar passage counts has just 3 commuting and 3 noncommuting packets, so no quantitative family exclusion is earned. All 16 commuting packets have false noncommutation on maximal windows while their 288 known core maps commute.
+The Eye counts 119 and 128 fall inside the commuting full-window range 8–273; trimmed cores have only 2 defined squares. The pilot fails, and the subset with similar passage counts has just 3 commuting and 3 noncommuting packets, so no quantitative family exclusion is earned. All 16 commuting packets have false noncommutation on maximal windows while the true core maps commute within each packet.
 
 The exact additive consumer passes six complete small-puzzle key sets, two proved faults, a mechanism-off test and two full-key controls. Its paid count 56^27 × 83! clears COUNTGATE1141. Ladder: {', '.join(r['rung']+' '+r['status'] for r in lad['rows'])}; L*={lad['Lstar']}; owner gate={gate['status']}. Eye={p['status']}, certified legal prefix={p.get('proven_sat_horizon',0)} cells; capped searches stay unresolved. All 32 cohort files replay byte-for-byte.
 
@@ -133,13 +139,16 @@ The exact additive consumer passes six complete small-puzzle key sets, two prove
 NEXT: {NEXT}
 ''')
     mp=ROOT/'data/research-map.json';m=read(mp);msg=f'Step1164COMMUTE:UNCLEARpilot;Eye119/128/2versuscommuting8–273/8–273/0–24,trimmed2defined;branchAadditiveZ83,56^27×83!,sixcompleteoraclespass;ladder'+str([(r['rung'],r['status']) for r in lad['rows']])+f';L*={lad["Lstar"]};gate={gate["status"]};Eye={p["status"]};readable={readable}.'
-    m['updated']='2026-11-07';m['history'].insert(0,dict(date='2026-11-07',summary=msg));node=next(n for n in m['nodes'] if n['id']=='copy-structure-admission-1163');node['observed']+=' '+msg;node['limits']+=' Step1164rawcountsremove saturation but the pilot remains unpowered. Conditional relabelling refutations are not universal Eye exclusions. All but three commuting packets fall outside the matched passage bracket; trimmedEyehas2squares. Exact count admission is not recovery power; capped consumers remainUNKNOWN.';node['next']=NEXT;node['revisitWhen']='An exact additive decoder first recovers fresh full-size synthetic texts under a useful unknown-key rung, with the owner recovery gate and matched nulls.';node['status']='inconclusive';node['evidence'] += [dict(label='COMMUTE raw counts and additive decoder',path='notes/COMMUTE_20261107.md'),dict(label='COMMUTE exact Eye legality and comparison horizons',path='results/commute_1164_20261107/EYE_VERDICTS1164.json')];write(mp,m)
+    m['updated']='2026-11-07';m['history'].insert(0,dict(date='2026-11-07',summary=msg));node=next(n for n in m['nodes'] if n['id']=='copy-structure-admission-1163');node['observed']+=' '+msg;node['limits']+=' Step1164rawcountsremove saturation but the pilot remains unpowered. Conditional relabelling refutations are not universal Eye exclusions. All but three commuting packets fall outside the matched passage bracket; trimmedEyehas2squares. Exact count admission is not recovery power; capped consumers remainUNKNOWN. A posthoc synthetic failed-minus-closed count separates these32trainingpackets only; it earns no fresh qualification or Eye-score credit.';node['next']=NEXT;node['revisitWhen']='A newly frozen failed-minus-closed square score separates fresh commuting and noncommuting controls with adequate passage-count matching before COPYSTRUCT2 admission is rebuilt.';node['status']='inconclusive';node['evidence'] += [dict(label='COMMUTE raw counts and additive decoder',path='notes/COMMUTE_20261107.md'),dict(label='COMMUTE exact Eye legality and comparison horizons',path='results/commute_1164_20261107/EYE_VERDICTS1164.json')];write(mp,m)
     write(R/'ACCOUNTING1164.json',dict(awake_minutes_at_document=elapsed/60,children=len(children),all_reaped=True,solver_peak_rss_bytes=solver_peak,physical_replay_characters=rep['physical_characters'],Eye_source_imports=dict(stage1_detector=1,stage3_legality=1),gate_correct_counts=gate.get('correct_counts',[]),readable_eye=readable,limits=dict(seconds=12600,solver_child_bytes=6*1024**3,numerical_workers=1)))
 def manifest():
+    state=G/'STATE1164.json'
+    if state.exists():
+        x=read(state);x.update(current='Research and replay complete; final delivery checks',active_exec_session=None,all_solver_children_reaped=True);write(state,x)
     reused={p['path']:p for p in read(R/'EYE_STAGE_ARTIFACTS1164.json')['files']};files=[]
     for p in sorted(G.rglob('*')):
         if p.is_file():files.append(reused.get(str(p.relative_to(ROOT))) or pin(p))
-    write(R/'GENERATED_MANIFEST1164.json',dict(files=files,file_count=len(files),bytes=sum(p['bytes'] for p in files),ignored_root='generated/cm1164',sources=pin(R/'SOURCES1164.json'),seeds=read(R/'RESERVATIONS1164.json')['seeds'],random_seeds=read(R/'FREEZE1164.json')['random_iid_seeds']+read(R/'FREEZE1164.json')['random_conditioned_seeds'],replay_command=PY+' scripts/cm1164_replay.py',fresh_destination_command=PY+' scripts/cm1164_limit.py --cap 120 --memory 6442450944 --mode libproc --receipt generated/cm1164/reproduction.monitor.json -- scripts/cm1164_reproduce.py --output generated/cm1164/reproduction',dependencies='Python3.12,numpy,ortools,Appleclang++C++17,Git,Node;alllibrarythreads1;noinstallation',Eye_hashes_reused_from_authorized_stage=True))
+    write(R/'GENERATED_MANIFEST1164.json',dict(files=files,file_count=len(files),bytes=sum(p['bytes'] for p in files),ignored_root='generated/cm1164',sources=pin(R/'SOURCES1164.json'),seeds=read(R/'RESERVATIONS1164.json')['seeds'],random_seeds=read(R/'FREEZE1164.json')['random_iid_seeds']+read(R/'FREEZE1164.json')['random_conditioned_seeds'],replay_command=PY+' scripts/cm1164_replay.py',fresh_destination_command=PY+' scripts/cm1164_limit.py --cap 120 --memory 6442450944 --mode libproc --receipt generated/cm1164/reproduction.monitor.json -- scripts/cm1164_reproduce.py --output generated/cm1164/reproduction',dependencies='Python3.12,numpy,ortools,Appleclang++C++17,Git,Node;alllibrarythreads1;noinstallation',versions=pin(R/'VERSIONS1164.json'),Eye_hashes_reused_from_authorized_stage=True,scope='Hashes authenticate the observed run. Synthetic input packets replay byte-for-byte; hardware timing, resource receipts, compiler binaries and runtime logs are not asserted to be byte-identical on another run.'))
 def main():
     clock('stage4_before');o=child('scripts/cm1164_replay.py',[],120,'final_replay');assert o['reason']=='EXIT',o
     # An independent destination authenticates exact detector/packet bytes too.
