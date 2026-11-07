@@ -1,9 +1,15 @@
 {
   "actual_memory_limit": 6442450944,
   "actual_reasons": {
-    "EXIT": 1144
+    "EXIT": 1145
   },
   "all_reaped": true,
+  "closeout_child_reaped": true,
+  "closeout_supervisor": {
+    "bytes": 480,
+    "path": "results/formgate_1179_20261107/CLOSE_MONITOR1179.json",
+    "sha256": "6c9d773af62ab3615aeae01dffbfc6255b00f1d0d0dd6b00878bb89ea1351b2f"
+  },
   "intentional_preflight_terminations": [
     "preflight_sleep",
     "preflight_mem"
@@ -11,7 +17,8 @@
   "library_threads": 1,
   "monitor": "Own direct-child libproc only; wait4 ru_maxrss included. No process inventory, ps or top.",
   "native_subchildren": 271,
-  "owned_direct_children": 1146,
+  "numerical_and_support_children_before_close": 1146,
+  "owned_direct_children": 1147,
   "peak_rss_bytes": 1323532288,
   "workers": 1
 }

@@ -1,16 +1,60 @@
 {
   "dependencies": "Python3.12,numpy,ortools,clang++; inherited public pinned files and exposed gate plants; no privatefixture",
   "files": 11626,
+  "historical_commands": [
+    [
+      "/Users/vycdev/eyeloop/venv/bin/python",
+      "-B",
+      "scripts/fg1179_stage0.py"
+    ],
+    [
+      "/Users/vycdev/eyeloop/venv/bin/python",
+      "-B",
+      "-c",
+      "import sys; sys.path.insert(0,'scripts'); from fg1179_harness import *; write(G/'inputs/menu_build.json',{}); child(['scripts/fg1179_worker.py','menu',G/'inputs/menu_build.json',G/'outputs/menu_build.json'],600,'menu_build')"
+    ],
+    [
+      "/Users/vycdev/eyeloop/venv/bin/python",
+      "-B",
+      "scripts/fg1179_stage2.py"
+    ],
+    [
+      "/Users/vycdev/eyeloop/venv/bin/python",
+      "-B",
+      "scripts/fg1179_freeze.py"
+    ],
+    [
+      "/Users/vycdev/eyeloop/venv/bin/python",
+      "-B",
+      "scripts/fg1179_eye.py"
+    ],
+    [
+      "/Users/vycdev/eyeloop/venv/bin/python",
+      "-B",
+      "scripts/fg1179_pole.py"
+    ]
+  ],
   "manifest": {
     "bytes": 1819694,
     "path": "generated/fg1179/MANIFEST1179.jsonl",
     "sha256": "bb51ad159e23d4d3cd5522037196efad646694b366df14cf617cd362ddbed052"
   },
-  "regenerate": "python -B scripts/fg1179_stage0.py; python -B -c \"import sys;sys.path.insert(0,\"scripts\");from fg1179_menu import main;main()\"; python -B scripts/fg1179_stage2.py; python -B scripts/fg1179_freeze.py; python -B scripts/fg1179_eye.py; python -B scripts/fg1179_pole.py; python -B scripts/fg1179_close.py. Numerical build/menu/replay actions must use fg1179_harness.child as in archived log. Existing outputs are durable; use a new authorized output namespace for a fresh replication.",
+  "raw_resource_journal": {
+    "bytes": 792,
+    "path": "results/formgate_1179_20261107/RESOURCE_JOURNAL1179.json",
+    "sha256": "07e1c75cbd420742745d9446d862b256be8fbb63a189f2f6cc47764cd9c6cd4b"
+  },
+  "regenerate": "Use the structured historical command arrays and REPRODUCE1179.md. Fresh replication requires a new authorized namespace/start/deadline; cached replay never reimports the original packet.",
+  "reproduction_protocol": {
+    "bytes": 2542,
+    "path": "results/formgate_1179_20261107/REPRODUCE1179.md",
+    "sha256": "b1dd8b026334a5df5040363bab3dcf490b2eb6e2c9fd1a6fef346807f27f2011"
+  },
   "seeds": {
     "bytes": 448,
     "path": "results/formgate_1179_20261107/RESERVATIONS1179.json",
     "sha256": "de1cf78cbbf157e35c242ed9b6f79936cc8f466c1be24f85efa85ee0bf0e492e"
   },
-  "total_bytes": 15465110799
+  "total_bytes": 15465110799,
+  "unchanged_after_manifest": "Only report/resource metadata under results and notes was finalized afterward; the generated-data manifest remains byte-identical."
 }
