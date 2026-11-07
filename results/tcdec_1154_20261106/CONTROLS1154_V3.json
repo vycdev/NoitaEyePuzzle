@@ -1,0 +1,188 @@
+{
+  "development_cap_preserved": {
+    "cap": 90,
+    "crib": "none",
+    "n": 6,
+    "not_a_disagreement": true,
+    "path": "generated/tc1154/outputs/control5.json",
+    "status": "CAPPED"
+  },
+  "exhaustive_key_tuples": 354528,
+  "faults": [
+    {
+      "name": "reset_same_letter_two_glyphs",
+      "premise": "At reset, both source0 emissions read the same initial card at reader0. Different observed glyphs are impossible.",
+      "seconds": 0.030358374991919845,
+      "status": "UNSAT"
+    },
+    {
+      "name": "adjacent_equal_glyphs",
+      "premise": "After letter a, every next reader r emits initial-card site S(Ta(r)); the exact no-double constraint excludes equality to reader[a].",
+      "seconds": 0.0069774159928783774,
+      "status": "UNSAT"
+    }
+  ],
+  "mechanism_disabled_mutant": {
+    "literal_witness": {
+      "T": [
+        [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        [
+          2,
+          0,
+          1,
+          3,
+          4
+        ]
+      ],
+      "plaintext": [
+        [
+          1,
+          1
+        ]
+      ],
+      "q": [
+        2,
+        1,
+        0,
+        3,
+        4
+      ]
+    },
+    "status": "SAT"
+  },
+  "packets": [
+    {
+      "case": 0,
+      "crib": "full",
+      "exhaustive_key_tuples": 144,
+      "input": {
+        "bytes": 549,
+        "path": "generated/tc1154/inputs/control_v3_0.json",
+        "sha256": "d57519b72a01283e39a81aad336dd073dc08a008b88535d11d6766c3452c4345"
+      },
+      "legal_solutions": 1,
+      "n": 4,
+      "nodes": 58,
+      "output": {
+        "bytes": 2127,
+        "path": "generated/tc1154/outputs/control_v3_0.json",
+        "sha256": "f62121eae5eca6d728309b7113dfad8d533c8a66e59c9f56c8c07dae7b6cdf1f"
+      },
+      "seconds": 0.16967066697543487
+    },
+    {
+      "case": 1,
+      "crib": "none",
+      "exhaustive_key_tuples": 144,
+      "input": {
+        "bytes": 348,
+        "path": "generated/tc1154/inputs/control_v3_1.json",
+        "sha256": "ab25c90d685cdee13b1489abc4a1199021934bcd096404e75b419d889ed37f2d"
+      },
+      "legal_solutions": 1,
+      "n": 4,
+      "nodes": 1508,
+      "output": {
+        "bytes": 2175,
+        "path": "generated/tc1154/outputs/control_v3_1.json",
+        "sha256": "b18aa1ded58bc6b063870151adb6d33fb4ff12f839f48dc7bf40b36f90d93af3"
+      },
+      "seconds": 3.8647622910211794
+    },
+    {
+      "case": 2,
+      "crib": "full",
+      "exhaustive_key_tuples": 4320,
+      "input": {
+        "bytes": 585,
+        "path": "generated/tc1154/inputs/control_v3_2.json",
+        "sha256": "a1eac55d05261a899e7ef4164c3d23a3313c14a7254d2febaefe4ed790e1f389"
+      },
+      "legal_solutions": 1,
+      "n": 5,
+      "nodes": 100,
+      "output": {
+        "bytes": 2196,
+        "path": "generated/tc1154/outputs/control_v3_2.json",
+        "sha256": "7ef52a4e253b0f8a75435acabe0825203c2d2503fdc72e1981a6c5d63437a121"
+      },
+      "seconds": 0.27185662498231977
+    },
+    {
+      "case": 3,
+      "crib": "two",
+      "exhaustive_key_tuples": 4320,
+      "input": {
+        "bytes": 432,
+        "path": "generated/tc1154/inputs/control_v3_3.json",
+        "sha256": "4c20345ab542a687767d8fc1b9a02f6f02760b2d2a5e6ae7cc68fad856a36e4f"
+      },
+      "legal_solutions": 1,
+      "n": 5,
+      "nodes": 870,
+      "output": {
+        "bytes": 2226,
+        "path": "generated/tc1154/outputs/control_v3_3.json",
+        "sha256": "6571b3a3302c92dc1bb4a168d7707b39cf1e89ce8dcba49e24de838129db8a83"
+      },
+      "seconds": 1.2381866669747978
+    },
+    {
+      "case": 4,
+      "crib": "full",
+      "exhaustive_key_tuples": 172800,
+      "input": {
+        "bytes": 621,
+        "path": "generated/tc1154/inputs/control_v3_4.json",
+        "sha256": "fa532370548979979757d14dddb617614f0fc017352d8db568a93ba2bc59c927"
+      },
+      "legal_solutions": 1,
+      "n": 6,
+      "nodes": 226,
+      "output": {
+        "bytes": 2286,
+        "path": "generated/tc1154/outputs/control_v3_4.json",
+        "sha256": "0f35b4e0674392422424eaae8fd95f06256e95eb1118e189e167b108d8c6f820"
+      },
+      "seconds": 0.35794566600816324
+    },
+    {
+      "case": 5,
+      "crib": "full",
+      "exhaustive_key_tuples": 172800,
+      "input": {
+        "bytes": 621,
+        "path": "generated/tc1154/inputs/control_v3_5.json",
+        "sha256": "6484873e3516ef1cd61a3d06cbfe221b7e7970f805757fa860453cb0e034c0cc"
+      },
+      "legal_solutions": 1,
+      "n": 6,
+      "nodes": 223,
+      "output": {
+        "bytes": 2286,
+        "path": "generated/tc1154/outputs/control_v3_5.json",
+        "sha256": "392ecc3413cf9acc899c31d80bd3c4936add8a9fbc1c8aed79877eff907a1b62"
+      },
+      "seconds": 0.3584973330143839
+    }
+  ],
+  "pins": [
+    {
+      "bytes": 9196,
+      "path": "scripts/tc1154_solver.py",
+      "sha256": "989e4dd74fc38e77d198c8342c0e48bfa9eaba8d1547f1ca3841ff3cbd4bfd95"
+    },
+    {
+      "bytes": 3060,
+      "path": "scripts/tc1154_models.py",
+      "sha256": "7b0015c2ebe53a9fd7702a91b2ba8248136dca68fd41cb97ee672edda66a987b"
+    }
+  ],
+  "status": "PASS"
+}

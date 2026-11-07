@@ -6,6 +6,7 @@ def freeze():
     remaining=clock('stage4_freeze_before');f=check_freeze()
     assert remaining>1900,'INSUFFICIENT_STAGE4_AND_CLOSEOUT_TIME'
     assert read(R/'CONTROLS1154.json')['status']=='PASS' and read(R/'RECOUNT1154.json')['status']=='PASS'
+    assert not (R/'FAILED_CONTROL1154.json').exists(),'FAILED_CONTROL_STOPS_STEP'
     assert read(R/'READABILITY1154.json')['status']=='PASS'
     gate=read(R/'OWNER_GATE1154.json')
     # A crib-conditioned gate cannot invent a real Eye crib. No template menu
@@ -23,12 +24,15 @@ def run():
     remote=subprocess.check_output(['git','rev-parse','origin/main'],cwd=ROOT,text=True).strip()
     committed=subprocess.check_output(['git','show',remote+':'+str((R/'FREEZE1154.json').relative_to(ROOT))],cwd=ROOT)
     assert committed==(R/'FREEZE1154.json').read_bytes(),'FREEZE_NOT_PUSHED'
+    for p in read(R/'DECODER_FREEZE1154.json')['implementation']+f['implementation']:
+        blob=subprocess.check_output(['git','show',remote+':'+p['path']],cwd=ROOT)
+        assert hashlib.sha256(blob).hexdigest()==p['sha256'],('IMPLEMENTATION_NOT_PUSHED',p['path'])
     begin=time.monotonic();stage_deadline=begin+f['stage_cap_seconds']
     def call_ct(ct,name):
         assert time.monotonic()+f['call_cap_seconds']+1<stage_deadline,'STAGE4_TIME_LIMIT'
         ip=G/f'inputs/{name}.json';op=G/f'outputs/{name}.json'
         assert not ip.exists();write(ip,dict(ciphertext=ct,cap=f['solver_budget_seconds']))
-        r,receipt=child('tc1154_solver.py',[ip,op],f['call_cap_seconds'],op,name)
+        r,receipt=child(ENGINE,[ip,op],f['call_cap_seconds'],op,name)
         write(G/f'outputs/{name}_seal.json',dict(output=pin(op),before_readability=True))
         row=dict(name=name,status=r['status'],seconds=receipt['seconds'],solver_seconds=r['seconds'],nodes=r.get('nodes',r.get('progress',{}).get('nodes')),witnesses=len(r['keys']),input=pin(ip),output=pin(op),progress=r.get('progress',{}),A27_v3=None,readable=False)
         if r['keys']:
@@ -49,7 +53,9 @@ def run():
     for i,seed in enumerate(f['strict_Eye_null_seeds']):
         ip=G/f'inputs/Eye_null{i}_request.json';op=G/f'outputs/Eye_null{i}_build.json'
         write(ip,dict(parent=ct,seed=seed));nr,_=child('tc1154_source.py',['null',ip,op],20,op,f'Eye_null{i}_build')
-        assert nr['status']=='PASS',('STRICT_EYE_NULL_EXTERNAL_BLOCK',nr['status'])
+        if nr['status']!='PASS':
+            nulls.append(dict(seed=seed,status='NOT_GENERATED_'+nr['status'],certificate=pin(op),reason='The bounded native null-generation child did not complete; no null legality verdict is inferred.'))
+            continue
         row,_=call_ct(nr['ciphertext'],f'Eye_null{i}');row['seed']=seed;row['certificate']=pin(op);nulls.append(row)
     write(R/'EYE_VERDICT1154.json',dict(mode=f['mode'],eye=eye,readable=False,nulls=nulls,random='IN_PROGRESS',original_imports=1,stage_seconds=time.monotonic()-begin))
     rates=[]

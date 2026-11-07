@@ -1,0 +1,253 @@
+{
+  "implementation": {
+    "bytes": 9336,
+    "path": "scripts/tc1154_solver.py",
+    "sha256": "c9287729326569b9688a86a9c4a3ba088a951d9219a09ff2145e316c3a755411"
+  },
+  "rows": [
+    {
+      "component": "knownkey",
+      "input": {
+        "bytes": 48446,
+        "path": "generated/tc1154/inputs/development_v4_knownkey.json",
+        "sha256": "ddb0dc123d8101dae64cd3b047e42e5a4c3897a7f637d0539da412acd43cd45e"
+      },
+      "nodes": 0,
+      "output": {
+        "bytes": 48121,
+        "path": "generated/tc1154/outputs/development_v4_knownkey.json",
+        "sha256": "38d77a6057a56beb02cc00042668be573baba69faa6f016b64e48f62d9572898"
+      },
+      "progress": {
+        "actions_fixed_certified": 27,
+        "assertions": 2274,
+        "checks": 1,
+        "conflicts": 0,
+        "distinct_emission_constraints": 918,
+        "elapsed_seconds": 4.195970834000036,
+        "endpoint_entries_fixed_certified": 2241,
+        "fixing_scope": "Explicit reset-crib equalities and structurally fixed T0 only; lower bounds, not total solver-implied singleton counts.",
+        "names_fixed_certified": 83,
+        "nodes": 0,
+        "phase": "check_returned",
+        "root_unit_audit": {
+          "available": true,
+          "fully_fixed_unknown_actions": 26,
+          "inferred_units": 2790,
+          "scope": "Certified whole-value root-unit equalities plus explicit reset facts; bit-level-only implications and all other entailed values are not counted.",
+          "whole_card_equalities": 83
+        },
+        "statistics": {
+          "added eqs": 652,
+          "arith-make-feasible": 1,
+          "arith-max-columns": 4,
+          "bv bit2core": 2174,
+          "final checks": 1,
+          "max memory": 38.69,
+          "memory": 33.73,
+          "mk bool var": 2790,
+          "num allocs": 7349333,
+          "num checks": 1,
+          "rlimit count": 397626,
+          "time": 0.146
+        },
+        "z3_result": "sat"
+      },
+      "receipt": {
+        "cap_seconds": 65,
+        "child_pid": 1442,
+        "command": [
+          "/Users/vycdev/eyeloop/venv/bin/python",
+          "/Users/vycdev/code/NoitaEyePuzzle/scripts/tc1154_solver.py",
+          "/Users/vycdev/code/NoitaEyePuzzle/generated/tc1154/inputs/development_v4_knownkey.json",
+          "/Users/vycdev/code/NoitaEyePuzzle/generated/tc1154/outputs/development_v4_knownkey.json"
+        ],
+        "killed": false,
+        "log": {
+          "bytes": 1065,
+          "path": "generated/tc1154/tmp/development_v4_knownkey.log",
+          "sha256": "dedf8f1f9bb3a09c82c4f055969d6a4ced16f8ee824dd11fbb91fbee17f2fbfe"
+        },
+        "reaped": true,
+        "returncode": 0,
+        "seconds": 4.809829167032149,
+        "status": "SAT",
+        "tag": "development_v4_knownkey"
+      },
+      "seconds": 4.260800333984662,
+      "status": "SAT"
+    },
+    {
+      "component": "unknownkey",
+      "input": {
+        "bytes": 20250,
+        "path": "generated/tc1154/inputs/development_v4_unknownkey.json",
+        "sha256": "ccc742491c5d7451a9df60f3762c95c35799505ddf68a40755c547844641e44e"
+      },
+      "nodes": 0,
+      "output": {
+        "bytes": 556,
+        "path": "generated/tc1154/outputs/development_v4_unknownkey.json",
+        "sha256": "47cd9c405f43960ddc4af53479c965961ed38e7c9c77ff8d1ef03c3eb2e31a18"
+      },
+      "progress": {
+        "actions_fixed_certified": 1,
+        "assertions": 1948,
+        "conflicts": 0,
+        "distinct_emission_constraints": 918,
+        "elapsed_seconds": 3.7650092499679886,
+        "endpoint_entries_fixed_certified": 83,
+        "fixing_scope": "Explicit reset-crib equalities and structurally fixed T0 only; lower bounds, not total solver-implied singleton counts.",
+        "names_fixed_certified": 1,
+        "nodes": 0,
+        "phase": "checking"
+      },
+      "receipt": {
+        "cap_seconds": 305,
+        "child_pid": 1445,
+        "command": [
+          "/Users/vycdev/eyeloop/venv/bin/python",
+          "/Users/vycdev/code/NoitaEyePuzzle/scripts/tc1154_solver.py",
+          "/Users/vycdev/code/NoitaEyePuzzle/generated/tc1154/inputs/development_v4_unknownkey.json",
+          "/Users/vycdev/code/NoitaEyePuzzle/generated/tc1154/outputs/development_v4_unknownkey.json"
+        ],
+        "killed": true,
+        "log": {
+          "bytes": 0,
+          "path": "generated/tc1154/tmp/development_v4_unknownkey.log",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "reaped": true,
+        "returncode": -9,
+        "seconds": 305.7485977499746,
+        "status": "CAPPED",
+        "tag": "development_v4_unknownkey"
+      },
+      "seconds": 305.74681108398363,
+      "status": "CAPPED"
+    },
+    {
+      "component": "known_actions",
+      "input": {
+        "bytes": 42732,
+        "path": "generated/tc1154/inputs/development_v4_known_actions.json",
+        "sha256": "e572da3d794448316cba26ff7d59d8ad9244089b9cc35ef2a3c98d02b42b612c"
+      },
+      "nodes": 0,
+      "output": {
+        "bytes": 48120,
+        "path": "generated/tc1154/outputs/development_v4_known_actions.json",
+        "sha256": "9539221d0440ab6395b06c1ea239f866a3b511979c0a67a375e174b4d790d998"
+      },
+      "progress": {
+        "actions_fixed_certified": 27,
+        "assertions": 2191,
+        "checks": 1,
+        "conflicts": 0,
+        "distinct_emission_constraints": 918,
+        "elapsed_seconds": 4.270212625036947,
+        "endpoint_entries_fixed_certified": 2241,
+        "fixing_scope": "Explicit reset-crib equalities and structurally fixed T0 only; lower bounds, not total solver-implied singleton counts.",
+        "names_fixed_certified": 83,
+        "nodes": 0,
+        "phase": "check_returned",
+        "root_unit_audit": {
+          "available": true,
+          "fully_fixed_unknown_actions": 26,
+          "inferred_units": 2790,
+          "scope": "Certified whole-value root-unit equalities plus explicit reset facts; bit-level-only implications and all other entailed values are not counted.",
+          "whole_card_equalities": 83
+        },
+        "statistics": {
+          "added eqs": 652,
+          "arith-make-feasible": 1,
+          "arith-max-columns": 4,
+          "bv bit2core": 2174,
+          "final checks": 1,
+          "max memory": 38.69,
+          "memory": 34.13,
+          "mk bool var": 2790,
+          "num allocs": 7623178,
+          "num checks": 1,
+          "rlimit count": 396846,
+          "time": 0.156
+        },
+        "z3_result": "sat"
+      },
+      "receipt": {
+        "cap_seconds": 65,
+        "child_pid": 1751,
+        "command": [
+          "/Users/vycdev/eyeloop/venv/bin/python",
+          "/Users/vycdev/code/NoitaEyePuzzle/scripts/tc1154_solver.py",
+          "/Users/vycdev/code/NoitaEyePuzzle/generated/tc1154/inputs/development_v4_known_actions.json",
+          "/Users/vycdev/code/NoitaEyePuzzle/generated/tc1154/outputs/development_v4_known_actions.json"
+        ],
+        "killed": false,
+        "log": {
+          "bytes": 1064,
+          "path": "generated/tc1154/tmp/development_v4_known_actions.log",
+          "sha256": "010114eff3f39f6813fbf83e8b0ca4af31957d5d94413048714531e2989b906f"
+        },
+        "reaped": true,
+        "returncode": 0,
+        "seconds": 4.918785709014628,
+        "status": "SAT",
+        "tag": "development_v4_known_actions"
+      },
+      "seconds": 4.33766016602749,
+      "status": "SAT"
+    },
+    {
+      "component": "known_naming",
+      "input": {
+        "bytes": 20923,
+        "path": "generated/tc1154/inputs/development_v4_known_naming.json",
+        "sha256": "27f703190eac2eefb9dc5c32b6820cb589b5cc3229cdc9c7424e575acd5260af"
+      },
+      "nodes": 0,
+      "output": {
+        "bytes": 556,
+        "path": "generated/tc1154/outputs/development_v4_known_naming.json",
+        "sha256": "c4285339966b6a926bf411f6aa219b88e6102831dc7631bac29fdd54a9bd6c22"
+      },
+      "progress": {
+        "actions_fixed_certified": 1,
+        "assertions": 2031,
+        "conflicts": 0,
+        "distinct_emission_constraints": 918,
+        "elapsed_seconds": 3.8249268750078045,
+        "endpoint_entries_fixed_certified": 83,
+        "fixing_scope": "Explicit reset-crib equalities and structurally fixed T0 only; lower bounds, not total solver-implied singleton counts.",
+        "names_fixed_certified": 83,
+        "nodes": 0,
+        "phase": "checking"
+      },
+      "receipt": {
+        "cap_seconds": 305,
+        "child_pid": 1756,
+        "command": [
+          "/Users/vycdev/eyeloop/venv/bin/python",
+          "/Users/vycdev/code/NoitaEyePuzzle/scripts/tc1154_solver.py",
+          "/Users/vycdev/code/NoitaEyePuzzle/generated/tc1154/inputs/development_v4_known_naming.json",
+          "/Users/vycdev/code/NoitaEyePuzzle/generated/tc1154/outputs/development_v4_known_naming.json"
+        ],
+        "killed": true,
+        "log": {
+          "bytes": 0,
+          "path": "generated/tc1154/tmp/development_v4_known_naming.log",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "reaped": true,
+        "returncode": -9,
+        "seconds": 305.70370750001166,
+        "status": "CAPPED",
+        "tag": "development_v4_known_naming"
+      },
+      "seconds": 305.7024176249979,
+      "status": "CAPPED"
+    }
+  ],
+  "source": "TRAINrolebookonly; one exposed development packet, reused components earn no fresh recovery credit.",
+  "status": "COMPLETE"
+}

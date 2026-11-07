@@ -1,15 +1,16 @@
 """Frozen TC4 crib ladder and conditional fresh owner gate; serial children."""
 from tc1154_source import *
-from tc1154_runner import child
+from tc1154_runner import child,engine_source
 
-CODE=['tc1154_common.py','tc1154_models.py','tc1154_solver.py','tc1154_source.py','tc1154_runner.py','tc1154_campaign.py','n1x995_source.py','n1x995_nulls.py','kc1152_models.py','lfn981_null_kernel.cpp','lfn981_null_detect.cpp']
+ENGINE='tc1154_native'
+CODE=['tc1154_native.cpp','tc1154_build.py','tc1154_pull_sat.py','tc1154_common.py','tc1154_models.py','tc1154_solver.py','tc1154_source.py','tc1154_runner.py','tc1154_campaign.py','n1x995_source.py','n1x995_nulls.py','kc1152_models.py','lfn981_null_kernel.cpp','lfn981_null_detect.cpp']
 RUNGS=[dict(id='R0',length='full',cap=300),dict(id='R1_L49',length=49,cap=90),dict(id='R1_L24',length=24,cap=90),dict(id='R1_L12',length=12,cap=90),dict(id='R2',length=0,cap=90)]
 
 def freeze():
     clock('stage1_decoder_freeze_before')
     assert read(R/'RECOUNT1154.json')['status']=='PASS'
     controls=read(R/'CONTROLS1154.json');assert controls['status']=='PASS'
-    assert pin(ROOT/'scripts/tc1154_solver.py')==controls['pins'][0]
+    assert pin(engine_source(ENGINE))==controls['pins'][0]
     assert pin(ROOT/'scripts/tc1154_models.py')==controls['pins'][1]
     assert read(R/'DEVELOPMENT_KNOWNKEY1154.json')['status']=='SAT'
     write(R/'DECODER_FREEZE1154.json',dict(utc=dt.datetime.now(dt.timezone.utc).isoformat(),model='TC4_FIXED83CYCLE_READER3a_T0ID_FREE83NAMING',mechanics='A27 lowercasea..z,space;83sites; each body resets; emit deck[3*a], then pull by S composed T_a;S(p)=p+1mod83. T0=id. Each other T ranges over all even permutations of transposition distance<=4 with Ta^-1(3a-1mod83) outside{0,3,..78}. q[glyph] is a completely free83site bijection.',endpoint_representation='Unique insertion factorization, ascending distinct larger endpoints, even active count0/2/4; its exact permutation census and independent count must agree before release.',key_prior='Independent uniform legal endpoints, sampled by the exact insertion-polynomial coefficients and rejection of the no-double violation; uniform free naming. This is not a finite-PRNG sampler image count.',source='Unmodified pure n1x995_source.packet/provenance; nine copied-window natural-prose bodies, disclosed joins, shared-opening trie, exact lengths98,102,117,101,136,123,118,119,113. Development uses TRAIN role only; no language-model guidance.',implementation=[pin(ROOT/'scripts'/p) for p in CODE],controls=pin(R/'CONTROLS1154.json'),recount=pin(R/'RECOUNT1154.json'),reservations=pin(R/'RESERVATIONS1154.json'),rungs=RUNGS,pilot_seeds=[1154100000,1154100001],pilot_null_seeds=[1154150000,1154150001],gate_seeds=list(range(1154400000,1154400004)),gate_null_seeds=list(range(1154450000,1154450004)),selection='First complete SAT witness; no ngram, source-window, planted-action or naming hint. Exact dual re-encryption required before emission.',owner_rule='>=98% of1027characters (>=1007); every residual certified by the planted and returned legal keys reproducing the same ciphertext. Unique plaintext requires exact. Fresh gate>=3/4; matched nulls must produce no readable legal text.',full_powered='Both pilot plants owner-pass; both strict nulls UNSAT. Any CAPPED first plant makes that rung WALL; every harder rung is skipped. A settled first witness below98% makes the rung NOT_POWERED, not a cap or an exclusion.',ladder_information='R0fullplaintext; R1 firstLcells of each body only; R2none. Full-prefix R1 cribs may include cells beyond the shared opening. Such a rung alone never grants an opening-only gate.',opening_only_companion='If R1L<=24 is fully powered and time permits, a predeclared companion clips firstL to OPEN[b]. Both pilot plants and nulls must independently pass under this weaker information before gate eligibility. No source/action/model tuning.',gate='R2FULL_POWERED, or a FULL_POWERED opening-only companion atL<=24. Freeze gate settings before new four plants, seal all8outputs before grading. Same solver/selection/information; gate cap equals selected pilot rung.',timing='Caps are solver child budgets including model construction. Parent allows5s solely for final output/reaping; no replacement before reap. Stage2ends by01:23:08Z (110minutes after start).',blinding='Single-executor procedural sealing, not independent-human or OS-isolated blinding. The source generator holds planted answers; solver process receives only ciphertext, allowed cribs and public domains. No private fixture or historical Eye answer is opened.'))
@@ -38,7 +39,7 @@ def call(kind,rung,truth_kind=None,opening=False):
     if rung['length']:
         truth=read(G/f'answers/{truth_kind or kind}.json');base['crib']=crib_for(truth['source']['plaintext'],rung['length'],opening)
     base['cap']=rung['cap'];ip=G/f'inputs/{name}.json';op=G/f'outputs/{name}.json';assert not ip.exists()
-    write(ip,base);r,receipt=child('tc1154_solver.py',[ip,op],rung['cap']+5,op,name)
+    write(ip,base);r,receipt=child(ENGINE,[ip,op],rung['cap']+5,op,name)
     seal=G/f'outputs/{name}_seal.json';write(seal,dict(output=pin(op),utc=dt.datetime.now(dt.timezone.utc).isoformat(),sealed_before_grading=True))
     return dict(name=name,status=r['status'],seconds=r['seconds'],nodes=r.get('nodes',r.get('progress',{}).get('nodes')),progress=r.get('progress',{}),witnesses=len(r['keys']),input=pin(ip),output=pin(op),seal=pin(seal),child=receipt)
 
@@ -56,6 +57,9 @@ def trial(rung,opening=False):
     plants=[];grades=[];nulls=[]
     for i in range(2):
         r=call('pilot'+str(i),rung,opening=opening);plants.append(r);grades.append(grade(r,'pilot'+str(i)))
+        if r['status'] in ('UNSAT','ERROR'):
+            write(R/'FAILED_CONTROL1154.json',dict(status='FAILED_CONTROL',reason='An exact positive plant was rejected or the decoder errored.',case=r))
+            raise RuntimeError('FAILED_CONTROL_POSITIVE_PLANT')
         print('LADDER',rung['id'],opening,i,r['status'],grades[-1]['correct'],r['seconds'],flush=True)
         if i==0 and r['status']=='CAPPED':
             # A matched null is still measured for the walled first plant.

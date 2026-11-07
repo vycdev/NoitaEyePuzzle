@@ -13,14 +13,21 @@ def solve(packet,out):
     ct=packet['ciphertext'];crib=packet.get('crib',[[] for _ in ct]);all_keys=packet.get('enumerate_all',False)
     mutant=packet.get('disable_no_double',False);bits=max(1,(n-1).bit_length());abits=max(1,(a-1).bit_length())
     BV=z.BitVecSort(bits);AX=z.BitVecSort(abits);bv=lambda x:z.BitVecVal(x,bits)
-    av=lambda x:z.BitVecVal(x,abits);s=z.SolverFor('QF_AUFBV');s.set(random_seed=0,threads=1,max_memory=2048)
-    rs=banks(n,a);qfixed={}
+    av=lambda x:z.BitVecVal(x,abits);s=z.SimpleSolver();s.set(random_seed=0,threads=1,max_memory=2048)
+    rs=banks(n,a);qfixed={};known={};contradictory_crib=False
     for b,row in enumerate(ct):
         if not row:continue
         if crib[b] and crib[b][0] is not None:qfixed[row[0]]=rs[crib[b][0]]
+        for t,value in enumerate(crib[b]):
+            if value is None:continue
+            edge=tuple(row[:t+1])
+            if edge in known and known[edge]!=value:contradictory_crib=True
+            known[edge]=value
     progress=dict(phase='precheck',nodes=0,conflicts=0,names_fixed_certified=len(qfixed),actions_fixed_certified=1,endpoint_entries_fixed_certified=n,fixing_scope='Explicit reset-crib equalities and structurally fixed T0 only; lower bounds, not total solver-implied singleton counts.',distinct_emission_constraints=0)
     def checkpoint(**kw):
         progress.update(kw,elapsed_seconds=time.monotonic()-start);write(str(out)+'.progress.json',progress)
+    if contradictory_crib:
+        return dict(status='UNSAT',reason='RESET_IDENTICAL_HISTORY_DIFFERENT_SOURCE_CRIB',keys=[],seconds=time.monotonic()-start,progress=progress,nodes=0)
     # This rejection follows from the model's independently tested no-double law.
     if not mutant and any(x==y for row in ct for x,y in zip(row,row[1:])):
         return dict(status='UNSAT',reason='PROVED_ADJACENT_DOUBLE',keys=[],seconds=time.monotonic()-start,progress=progress,nodes=0)
@@ -34,6 +41,7 @@ def solve(packet,out):
         d=z.BitVec('count'+str(x),cbits);counts.append(d)
         s.add(z.Or([d==j for j in range(0,min(radius,n-1)+1,2)]))
         if x==0:s.add(d==0)
+        else:s.set_initial_value(d,min(radius,n-1)//2*2)
         for k in range(radius):
             u,v=U[k](av(x)),V[k](av(x))
             s.add(z.If(z.ULT(cv(k),d),z.And(z.ULT(u,v),z.ULT(v,bv(n)) if n<(1<<bits) else z.BoolVal(True)),z.And(u==0,v==0)))
@@ -44,10 +52,16 @@ def solve(packet,out):
                 for k in reversed(range(radius)):
                     u,v=U[k](av(x)),V[k](av(x));p=z.If(p==u,v,z.If(p==v,u,p))
                 s.add(p!=bv((rs[x]-1)%n))
-    if packet.get('fixed_key'):
-        key=packet['fixed_key'];initial=[key['q'].index(j) for j in range(n)]
+    fixed_q=packet.get('fixed_key',{}).get('q',packet.get('fixed_q'))
+    fixed_T=packet.get('fixed_key',{}).get('T',packet.get('fixed_T'))
+    if fixed_q is not None:
+        progress['names_fixed_certified']=n
+        initial=[fixed_q.index(j) for j in range(n)]
         for p,v in enumerate(initial):s.add(deck[p]==bv(v))
-        for x,T in enumerate(key['T']):
+    if fixed_T is not None:
+        progress['actions_fixed_certified']=a
+        progress['endpoint_entries_fixed_certified']=n*a
+        for x,T in enumerate(fixed_T):
             tape=canonical_tape(T);s.add(counts[x]==len(tape))
             for k in range(radius):
                 u,v=tape[k] if k<len(tape) else (0,0)
@@ -66,11 +80,11 @@ def solve(packet,out):
         for t,y in enumerate(row):
             edge=prefix+(y,)
             if edge not in letters:
-                x=z.BitVec('letter'+str(index),abits);index+=1
-                if a<(1<<abits):s.add(z.ULT(x,av(a)))
+                x=av(known[edge]) if edge in known else z.BitVec('letter'+str(index),abits);index+=1
+                if edge not in known and a<(1<<abits):s.add(z.ULT(x,av(a)))
                 E=states[prefix]
                 s.add(z.Select(E,addshift(reader(x),t))==bv(y))
-                for k in range(radius):
+                for k in range(0 if known.get(edge)==0 else radius):
                     u=addshift(U[k](x),t+1);v=addshift(V[k](x),t+1)
                     eu=z.Select(E,u);ev=z.Select(E,v)
                     E=z.Store(z.Store(E,u,ev),v,eu)
@@ -86,7 +100,25 @@ def solve(packet,out):
         if remaining<=0:return dict(status='CAPPED',reason='BUILD_OR_ENUMERATION_DEADLINE',keys=keys,seconds=time.monotonic()-start,progress=progress,nodes=progress['nodes'])
         s.set(timeout=max(1,int(remaining*1000)));checks+=1;r=s.check()
         stats={str(k):v for k,v in s.statistics()};nodes=int(stats.get('decisions',stats.get('sat decisions',0)))
-        checkpoint(phase='check_returned',nodes=nodes,conflicts=int(stats.get('conflicts',stats.get('sat conflicts',0))),statistics=stats,checks=checks,z3_result=str(r))
+        unit_audit={}
+        try:
+            units=s.units();targets={v.get_id():('name',p) for p,v in enumerate(deck)}
+            for x in range(a):
+                for k in range(radius):
+                    for j,f in enumerate((U[k],V[k])):targets[f(av(x)).get_id()]=('endpoint',x,k,j)
+            values={}
+            for eq in units:
+                if not z.is_eq(eq):continue
+                for l,h in [(eq.arg(0),eq.arg(1)),(eq.arg(1),eq.arg(0))]:
+                    if l.get_id() in targets and z.is_bv_value(h):values[targets[l.get_id()]]=h.as_long()
+            names_count=sum(k[0]=='name' for k in values)
+            full_actions=sum(all(('endpoint',x,k,j) in values for k in range(radius) for j in (0,1)) for x in range(1,a))
+            progress['names_fixed_certified']=max(progress['names_fixed_certified'],names_count)
+            progress['actions_fixed_certified']=max(progress['actions_fixed_certified'],1+full_actions)
+            progress['endpoint_entries_fixed_certified']=n*progress['actions_fixed_certified']
+            unit_audit=dict(available=True,inferred_units=len(units),whole_card_equalities=names_count,fully_fixed_unknown_actions=full_actions,scope='Certified whole-value root-unit equalities plus explicit reset facts; bit-level-only implications and all other entailed values are not counted.')
+        except z.Z3Exception as exc:unit_audit=dict(available=False,reason=str(exc))
+        checkpoint(phase='check_returned',nodes=nodes,conflicts=int(stats.get('conflicts',stats.get('sat conflicts',0))),statistics=stats,checks=checks,z3_result=str(r),root_unit_audit=unit_audit)
         if r==z.unknown:return dict(status='CAPPED',reason=s.reason_unknown(),keys=keys,seconds=time.monotonic()-start,progress=progress,nodes=nodes)
         if r==z.unsat:return dict(status='SAT' if keys else 'UNSAT',complete=True,keys=keys,seconds=time.monotonic()-start,progress=progress,nodes=nodes)
         m=s.model();initial=[m.eval(v,model_completion=True).as_long() for v in deck];q=[initial.index(y) for y in range(n)];T=[]

@@ -1,0 +1,48 @@
+{
+  "implementation": [
+    {
+      "bytes": 7020,
+      "path": "scripts/tc1154_solver.py",
+      "sha256": "77b508d11c823d19328332fbd7e720d3e3a415d169ba58fcdce43a3760323515"
+    },
+    {
+      "bytes": 3060,
+      "path": "scripts/tc1154_models.py",
+      "sha256": "7b0015c2ebe53a9fd7702a91b2ba8248136dca68fd41cb97ee672edda66a987b"
+    }
+  ],
+  "input": {
+    "bytes": 20250,
+    "path": "generated/tc1154/inputs/development_unknownkey.json",
+    "sha256": "2b56843aa01cc7a440baf282d941d3353881ec107a6ed827354c2458d77c9093"
+  },
+  "nodes": null,
+  "output": {
+    "bytes": 555,
+    "path": "generated/tc1154/outputs/development_unknownkey.json",
+    "sha256": "2f2008cc11a7aeeb465489f842aa366c6366c83e0d7a4155d3650d4e0f72ebc1"
+  },
+  "receipt": {
+    "cap_seconds": 605,
+    "child_pid": 99257,
+    "command": [
+      "/Users/vycdev/eyeloop/venv/bin/python",
+      "/Users/vycdev/code/NoitaEyePuzzle/scripts/tc1154_solver.py",
+      "/Users/vycdev/code/NoitaEyePuzzle/generated/tc1154/inputs/development_unknownkey.json",
+      "/Users/vycdev/code/NoitaEyePuzzle/generated/tc1154/outputs/development_unknownkey.json"
+    ],
+    "killed": true,
+    "log": {
+      "bytes": 0,
+      "path": "generated/tc1154/tmp/development_unknownkey.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "reaped": true,
+    "returncode": -9,
+    "seconds": 605.7694475830067,
+    "status": "CAPPED",
+    "tag": "development_unknownkey"
+  },
+  "seconds": 605.7668825000292,
+  "status": "CAPPED"
+}
