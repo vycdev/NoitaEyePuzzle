@@ -7,6 +7,10 @@ def interim():
  for r in base:s+=f"- {r['name']}: Eye first death{r['eye']['first_death_cell']}, control rank counts{r['eye_rank']}, {r['label']}.\n"
  s+=f"\nCOSTAS19/STERN17/PROUHET13 fresh R gates each4/4exact1027/1027; all12nullsUNSAT. BEATTY17Eye verdict167 is reused, never rerun.\n\nFinal widened PROUHET: {cfg['mechanical_schedules']:,} schedules, {cfg['total_paid_bits']:.6f} paid bits. The8iid first deaths are{ran['summary']}; the250-cell target is missed. Every C24/C12/M24/R ladder plant is exact and nullUNSAT; R owner gate{gate['status']} with{gate['correct']}. One Eye call returnsUNSAT at255, rank{eye['rank']}, label{eye['label']}. Its controls are{[(z['kind'],z['result']['first_death_cell']) for z in eye['controls']]}.\n\nSee compact receipts in results/phasewide_1176_20261107. No new Eye calls or model adjustment occur during the extension. Historical1175sources/receipts are preserved.\n"
  (ROOT/'notes/PHASEWIDE_20261107.md').write_text(s);checkpoint('stage4 complete scientific results interim report before extended controls')
+def refresh_manifest():
+ path=R/'GENERATED_MANIFEST1176.json';x=read(path);x['files']=[pin(p) for p in sorted(G.rglob('*')) if p.is_file()];x['finalized_after_controller_logs_closed']=True;write(path,x)
+ for p in x['files']:assert pin(ROOT/p['path'])==p
+ final=read(R/'FINAL1176.json');final['generated_manifest']=pin(path);final['manifest_verified_files']=len(x['files']);write(R/'FINAL1176.json',final);clock('stage5_final_manifest_verified',files=len(x['files']));checkpoint('stage5 final stable generated-file manifest verified')
 def main():
  clock('stage5_start');rp=G/'outputs/independent_replay.json';m=child('scripts/pw1176_replay.py',[],300,'independent_replay');assert m['reason']=='EXIT',m
  checkpoint('stage5 independent mathematical key replay and resource audit');subprocess.run(['git','-c','pack.threads=1','pull','--rebase','origin','main'],check=True)
@@ -15,7 +19,7 @@ def main():
   raw0=p0.read_bytes();(archive/(hashlib.sha256(raw0).hexdigest()+'.md')).write_bytes(raw0)
  fold()
  base=read(R/'BASE_SURVIVAL1176.json')['rows'];gates=read(R/'BASE_GATES1176.json')['rows'];cfg=read(R/'W_MODEL1176.json');initial=read(R/'W_RANDOM81176.json');randoms=read(R/'W_FINAL_RANDOM81176.json');ladder=read(R/'W_LADDER1176.json');gate=read(R/'W_GATE1176.json');eye=read(R/'W_EYE_REFINED1176.json') if (R/'W_EYE_REFINED1176.json').exists() else read(R/'W_EYE1176.json');replay=read(R/'REPLAY1176.json');extra=read(R/'W_EXTENDED1176.json') if (R/'W_EXTENDED1176.json').exists() else dict(rows=[],summary={},stop='NOT_RUN');readable=bool(eye.get('eye',{}).get('readable_candidate'));now=dt.datetime.now(dt.timezone.utc);awake=(now-START).total_seconds();remaining=(DEADLINE-now).total_seconds()
- next_task='Develop exact propagation for a shared affine source-site shift in PROUHET and require measured iid survival of at least250cells before another owner gate.'
+ next_task='Test shared affine source-site shifts in PROUHET with exact alias accounting and Hall propagation, requiring250-cell iid survival before another gate.'
  table='|Design|Fresh R gate|Eye first death|iid min / median / max|Conditioned min / median / max|Parent null min / median / max|Eye rank among25, ascending survival|Label|\n|---|---|---:|---|---|---|---|---|\n'
  for r in base:
   g=next((g for g in gates if g['name']==r['name']),None);z=r['eye_rank'];rank=str(z['less']+1)+(('-'+str(z['less']+z['equal']+1)) if z['equal'] else '')+'/25';s=lambda k:' / '.join(str(r['stats'][k][x]) for x in ('min','median','max'));table+=f"|{r['name']}|{str(g['successes'])+'/4 exact' if g else '4/4 exact, historical1175'}|{r['eye']['first_death_cell']}|{s('iid')}|{s('opening_conditioned')}|{s('parent')}|{rank}|{r['label']}|\n"
@@ -75,6 +79,8 @@ An initial development assertion caught a17-entry multiplier range before any W 
 NEXT: {next_task}
 '''
  note+='\nAdministrative discovery listed committed result filenames before filtering exact reservation/source metadata paths. That filename listing was broader than the exact-path wording; no unrelated result contents, private fixture or protected-lane outputs were opened. Freshness is checked against accessible administrative reservations, with protected reservations left unread.\n'
+ extra_caps=sum('/w_extra_' in z['output'] for z in replay.get('solver_caps',[]))+sum(z['tag'].startswith('w_extra_') for z in replay.get('monitor_caps',[]))
+ note+=f'\nCap accounting: {extra_caps} optional-extension horizon caps; {replay["scientific_caps"]-extra_caps} caps elsewhere. A capped first-death localization retains its exact full-packet legality verdict and proven prefix bracket; it is not an exact horizon. Required gate and Eye outcomes are reported separately above. Final pending-request availability: {folds[-1]["requested"]}.\n'
  if eye.get('extensions'):note+='\nSynthetic control horizon refinements use the same frozen decoder and retained first-death brackets. Original capped searches remain in W_EYE1176 and count as caps; CONTROL_REFINEMENT_FREEZE1176 fixes extra prefix budgets before those calls. W_EYE_REFINED1176 records every added call and whether the final horizon is exact. The single Eye output is unchanged.\n'
  note=note.replace('\nNEXT: '+next_task+'\n','\n')+'\nNEXT: '+next_task+'\n'
  (ROOT/'notes/PHASEWIDE_20261107.md').write_text(note)
@@ -84,12 +90,14 @@ NEXT: {next_task}
 Three more puzzle designs decoded all four fresh practice messages exactly.
 Each design failed on the real messages before the end of the second body.
 The real messages did not consistently survive longer than matched random look-alikes.
-A wider design also decoded fresh practice messages, but random strings still failed earlier than the planned benchmark.
+A wider design decoded fresh practice messages, but its eight random samples failed before the planned benchmark.
 The next useful task is to put more schedule choices into the first body and verify longer random survival before another recovery gate.
 <!-- END_DAILY_STEP1176 -->
 
 ''';p=ROOT/'notes/IDEAS.md';s=p.read_bytes().decode('utf-8');assert '<!-- BEGIN_DAILY_STEP1176 -->' not in s;s=daily+s+'\n\n<!-- PHASEWIDE1176_ROWS -->\n\n|Date|Tier|Hypothesis and expected observation|Test|Result|Numbers and receipt|\n|---|---|---|---|---|---|\n'
- for r in base:s+=f"|2026-11-07|1|{r['name']} should survive unusually long if its exact schedules explain the eyes.|Fresh R gate where needed; exact first death and24matched controls.|NOTHING: {r['label']}; finite Eye UNSAT.|Eye death{r['eye']['first_death_cell']}; rank counts{r['eye_rank']}; pooled{r['pooled']}. [Report](PHASEWIDE_20261107.md)|\n"
+ for r in base:
+  gg=next((g for g in gates if g['name']==r['name']),None);gs=f"Fresh R gate {gg['status']}, {gg['successes']}/4 exact, all4nullsUNSAT" if gg else 'Historical1175 R gate4/4exact; Eye result reused'
+  s+=f"|2026-11-07|1|{r['name']} should survive unusually long if its exact schedules explain the eyes.|Fresh R gate where needed; exact first death and24matched controls.|NOTHING: {r['label']}; finite Eye UNSAT.|{gs}; Eye death{r['eye']['first_death_cell']}; rank counts{r['eye_rank']}; pooled{r['pooled']}. [Report](PHASEWIDE_20261107.md)|\n"
  s+=f"|2026-11-07|1|Widened PROUHET schedules should let random strings survive250cells and retain exact naming-hidden recovery.|Two preregistered synthetic development families, complete decoder controls, fresh ladder/gate and one final Eye call.|NOTHING for the finite Eye family; random-survival target missed.|{cfg['total_paid_bits']:.6f}paid bits; iid8{randoms['summary']}; L*={ladder['Lstar']}; gate{gate['status']} {gate.get('correct')}; Eye{e.get('status')}@{e.get('first_death_cell')}; extra{len(extra['rows'])}. [Report](PHASEWIDE_20261107.md)|\n";p.write_bytes(s.encode('utf-8'))
  fold_checks=[]
  for z in folded:
@@ -99,9 +107,9 @@ The next useful task is to put more schedule choices into the first body and ver
  write(R/'FOLD_BYTE_CHECK1176.json',dict(files=fold_checks,passed=True))
  (ROOT/'README.md').write_text(f'''# Noita Eye Messages
 
-**{'Readable Eye text appeared.' if readable else 'No readable Eye text appeared.'}** PHASEWIDE completed the three remaining ciphertext-only gates: COSTAS19, STERN17 and PROUHET13 each recovered all1,027characters in four fresh practice cases; all matched nulls were impossible.
+**{'Readable Eye text appeared.' if readable else 'No readable Eye text appeared.'}** PHASEWIDE completed the three remaining ciphertext-only gates: COSTAS19, STERN17 and PROUHET13 each recovered all 1,027 characters in four fresh practice cases; all matched nulls were impossible.
 
-The Eye first deaths are174,159,172; historical BEATTY17 remains167. None outlived every matched control by20cells. A widened PROUHET family with{cfg['total_paid_bits']:.3f}paid bits still missed the250-cell random-survival target: median{randoms['summary']['median']}. Its fresh ladder reaches{ladder['Lstar']}, gate{gate['status']} with{gate.get('correct')}, and its one Eye call is{e.get('status')} at cell{e.get('first_death_cell')}. These are exact exclusions of the stated finite models; broader puzzle families remain open.
+The Eye first deaths are 174, 159 and 172; historical BEATTY17 remains 167. None outlived every matched control by 20 cells. A widened PROUHET family with {cfg['total_paid_bits']:.3f} paid bits still missed the 250-cell random-survival target: median {randoms['summary']['median']}. Its fresh ladder reaches {ladder['Lstar']}, its gate is {gate['status']} with {gate.get('correct')}, and its one Eye call is {e.get('status')} at cell {e.get('first_death_cell')}. These are exact exclusions of the stated finite models; broader puzzle families remain open.
 
 [Report](notes/PHASEWIDE_20261107.md) · [Gates](results/phasewide_1176_20261107/BASE_GATES1176.json) · [Widened family](results/phasewide_1176_20261107/W_MODEL1176.json) · [Ledger](notes/IDEAS.md) · [Research map](research-map.html)
 
@@ -110,4 +118,7 @@ NEXT: {next_task}
  mp=ROOT/'data/research-map.json';data=read(mp);node=next(n for n in data['nodes'] if any(x['path']=='notes/MARATHON101_20261107.md' for x in n.get('evidence',[])));node['observed']+=f" Step1176 PHASEWIDE: remaining COSTAS/STERN/PROUHET R gates each4/4exact; Eye firstdeaths174/159/172, historicalBEATTY167 reused; allNO_EXCESS versus24controls each. RevisedW {cfg['total_paid_bits']:.6f}paid bits, random8median{randoms['summary']['median']} misses250; L*={ladder['Lstar']}; gate={gate['status']}; Eye={e.get('status')}@{e.get('first_death_cell')}; no readable text. Independent replay {replay['returned_keys']}keys/{replay['cells']}characters; extra synthetic controls{len(extra['rows'])}.";node['limits']+=' Step1176 supersedes the earlier unrun status for the three remaining1175designs. Paid-key counting crossover overpredicts typical random survival. These exact finite-family UNSAT results and frozen NO_EXCESS labels do not exclude broad mathematical families or supply cipher SIGNAL.';node['next']=next_task;node['evidence'] += [dict(label='PHASEWIDE gates survival widening and exact Eye verdict',path='notes/PHASEWIDE_20261107.md'),dict(label='PHASEWIDE final widened owner gate',path='results/phasewide_1176_20261107/W_GATE1176.json'),dict(label='PHASEWIDE exact base survival ranks',path='results/phasewide_1176_20261107/BASE_SURVIVAL1176.json')];write(mp,data);mapchecks()
  manifest=[pin(p) for p in sorted(G.rglob('*')) if p.is_file()];write(R/'GENERATED_MANIFEST1176.json',dict(files=manifest,regeneration=['python scripts/pw1176_stage0.py','python scripts/pw1176_stage1.py','python scripts/pw1176_stage2.py','python scripts/pw1176_cachecheck.py','python scripts/pw1176_widen2.py','python scripts/pw1176_stage3.py','python scripts/pw1176_stage4.py','python scripts/pw1176_extend.py','python scripts/pw1176_close.py'],requirements='Python3.12,numpy,scipy, existing repository helper sources; Appleclang++; one worker/librarythread. Run from a fresh1176output directory; never overwrite historical outputs. Development cachecheck regeneration may omit before-cache comparison if regenerating with cached code from outset.'))
  clock('stage5_closeout_complete',awake_seconds_at_report=awake,returned_keys=replay['returned_keys']);write(R/'FINAL1176.json',dict(utc=dt.datetime.now(dt.timezone.utc).isoformat(),replay=pin(R/'REPLAY1176.json'),all_children_reaped=True,children=len(children),readable=readable,stage5_pending_folds=folded,scientific_caps=replay['scientific_caps'],next=next_task));checkpoint('stage5 complete replay shared ledger research map and final report')
-if __name__=='__main__':interim() if len(sys.argv)>1 and sys.argv[1]=='interim' else main()
+if __name__=='__main__':
+ if len(sys.argv)>1 and sys.argv[1]=='interim':interim()
+ elif len(sys.argv)>1 and sys.argv[1]=='manifest':refresh_manifest()
+ else:main()
