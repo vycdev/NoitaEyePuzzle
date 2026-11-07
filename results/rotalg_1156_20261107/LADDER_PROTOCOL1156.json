@@ -1,0 +1,53 @@
+{
+  "R1": "49/24/12 known plaintext characters per body, all remaining cells latent. R2 has only plaintext opening equalities and SUPPORT27. No supplied bank, naming, wiring or dials.",
+  "budgets": {
+    "R2_plant0": 600,
+    "internal_watchdog_reserve": 10,
+    "per_ladder_call": 300
+  },
+  "first_plant_wall": "For each rung, solve plant0 and null0; if plant0 caps or misses owner98% rule, skip plant1/null1 for that rung. Continue to next declared rung. Null must settle unreadable for FULL_POWERED. No planted key hints.",
+  "naming": {
+    "bytes": 949,
+    "path": "results/rotalg_1156_20261107/NAMING_MODEL1156.json",
+    "sha256": "6b949cffe7345ec180315089fbe7ce571cbfa0d578cc9e06e7a57bfb4843cada"
+  },
+  "nulls": [
+    1156150000,
+    1156150001
+  ],
+  "phase": {
+    "bytes": 15935,
+    "path": "results/rotalg_1156_20261107/PHASE_PILOT1156.json",
+    "sha256": "5f56186ccf63cf018b242c4dd3e2096ff0dba081bece2e340c0825da6825b190"
+  },
+  "phase_note": "Exact necessary equal-phase domains remain legal deductions even when the statistical phase pilot is weak.",
+  "plants": [
+    1156100000,
+    1156100001
+  ],
+  "rungs": [
+    "K2",
+    "R1_49",
+    "R1_24",
+    "R1_12",
+    "R2"
+  ],
+  "solver": {
+    "bytes": 10006,
+    "path": "scripts/ra1156_solver.py",
+    "sha256": "aebc90781078ef48e12da8942bfcbb9912db3c6074dc194bc1edf50b39d7591c"
+  },
+  "source": {
+    "bytes": 3317,
+    "path": "scripts/ra1156_sources.py",
+    "sha256": "01ce598b80102dfc4a631be94f8d000b131719c82b976a62874e0465ca8a724d"
+  },
+  "statistical_dials_used": false,
+  "status": "FROZEN_BEFORE_SOLVING",
+  "success": ">=1007/1027correct plus legal complete-key reencryption certifies every residual; two pilot plants and both settled unreadable nulls needed for FULL_POWERED. K2 is supplied-plaintext feasibility, not blind recovery.",
+  "worker": {
+    "bytes": 8837,
+    "path": "scripts/ra1156_ladder.py",
+    "sha256": "34e14926bea2018868e0e4187eb12933c3a2ec81624c92756406adc28f01a3b6"
+  }
+}
