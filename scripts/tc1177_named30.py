@@ -82,7 +82,7 @@ def solve_once(name,ct,crib,seconds,supplied_sigma=None,supplied_key=None,restri
     tick=time.monotonic();model,Q,keys,pt=build(name,ct,crib,supplied_sigma,supplied_key,restricted)
     invalid=model.validate();assert not invalid,invalid
     solver=cp_model.CpSolver();solver.parameters.num_search_workers=1;solver.parameters.max_time_in_seconds=max(.01,seconds-(time.monotonic()-tick));solver.parameters.random_seed=1169
-    result=solver.solve(model);status=solver.status_name(result);out=dict(status='SAT' if result in (cp_model.OPTIMAL,cp_model.FEASIBLE) else 'UNSAT' if result==cp_model.INFEASIBLE else 'CAPPED',cp_status=status,seconds=time.monotonic()-tick,branches=solver.num_branches,conflicts=solver.num_conflicts,cells=sum(map(len,ct)),model_variables=len(model.proto.variables),model_constraints=len(model.proto.constraints))
+    result=solver.solve(model);status=solver.status_name(result);out=dict(status='SAT' if result in (cp_model.OPTIMAL,cp_model.FEASIBLE) else 'UNSAT' if result==cp_model.INFEASIBLE else 'CAPPED',cp_status=status,seconds=time.monotonic()-tick,branches=solver.num_branches,conflicts=solver.num_conflicts,alphabet=30,cells=sum(map(len,ct)),model_variables=len(model.proto.variables),model_constraints=len(model.proto.constraints))
     if out['status']=='SAT':
         q=[solver.value(v) for v in Q];sigma=[q.index(x) for x in range(83)];key=[[solver.value(v) for v in k] for k in keys];plain=[[solver.value(a) for a in row] for row in pt]
         assert sorted(sigma)==list(range(83)) and physical(name,key,sigma,plain)==ct

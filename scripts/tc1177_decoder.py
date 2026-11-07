@@ -32,7 +32,7 @@ def solve(ct,crib=None,seconds=590,supplied_key=None,supplied_sigma=None,restric
  stem=G/'tmp'/f'engine_{os.getpid()}';ip=stem.with_suffix('.txt');op=stem.with_suffix('.json');ip.write_text('\n'.join(lines)+'\n');op.unlink(missing_ok=True)
  lib=ctypes.CDLL(str(G/'engine.dylib'));lib.tc1177_solve.argtypes=[ctypes.c_char_p,ctypes.c_char_p];lib.tc1177_solve.restype=ctypes.c_int
  rc=lib.tc1177_solve(str(ip).encode(),str(op).encode());assert rc==0,'native_exact_engine_error'
- out=read(op);out.update(cells=sum(map(len,ct)),total_seconds=time.monotonic()-tick,complete=out['status']in('SAT','UNSAT'),selection='First exact finite CSP witness; deterministic binary phase partitions; no language score')
+ out=read(op);out.update(alphabet=alphabet,cells=sum(map(len,ct)),total_seconds=time.monotonic()-tick,complete=out['status']in('SAT','UNSAT'),selection='First exact finite CSP witness; deterministic binary phase partitions; no language score')
  if out['status']=='SAT':
   q=out['q'];assert sorted(q)==list(range(83));sigma=[q.index(i)for i in range(83)];plain=[]
   for b,row in enumerate(ct):

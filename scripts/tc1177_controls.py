@@ -45,6 +45,7 @@ def controls():
    kk=[v[:]for v in k];kk[0]=restricted[0][x];kk[1]=restricted[1][y]
    if admitted(target,kk,ss[si]):witnesses.append([x,y,si])
   z=solve(target,restricted=restricted,naming_options=ss,seconds=290);expected='SAT'if witnesses else'UNSAT';assert z['status']==expected,(i,z,expected)
+  write(G/f'inputs/control_reduced_{i}.json',dict(ct=target));write(G/f'outputs/control_reduced_{i}.json',z)
   rows.append(dict(case=i,tuples=12,brute_witnesses=witnesses,expected=expected,actual=z['status'],output=z))
  # Two independently proved impossible premises with fixed key and naming.
  k=key(1177201000);s=naming(1177201001);pt=[[0]*40];ct=encrypt(pt,k,s,public_charts());bad=[r[:]for r in ct];image={s[phase_value(a,*k[0])]for a in range(27)};bad[0][0]=next(g for g in range(83)if g not in image)
@@ -53,6 +54,6 @@ def controls():
  # The same source letter at one phase cannot emit two distinct printed glyphs.
  k=[[0,0]for _ in range(19)];ct=[[0]*20];ct[0][19]=1;crib=[[None]*20];crib[0][0]=crib[0][19]=0
  p=solve(ct,crib=crib,supplied_key=k,seconds=290);m=solve(ct,crib=crib,supplied_key=k,matching=False,seconds=290);assert p['status']=='UNSAT'and m['status']=='RELAXED_ACCEPT';rows.append(dict(test='matching_disabled_mutant',production=p['status'],mutant=m['status'],independent_UNSAT='two distinct glyphs forced to same inverse-naming coordinate'))
- ans=read(ROOT/'generated/m100_1169/answers/ladder_TOFFOLI19_0.json');assert encrypt(ans['plaintext'],ans['key'],ans['sigma'],public_charts())==ans['ciphertext'];z=solve(ans['ciphertext'],supplied_key=ans['key'],supplied_sigma=ans['sigma'],seconds=290);correct=sum(a==b for x,y in zip(z.get('plaintext',[]),ans['plaintext'])for a,b in zip(x,y));assert correct==1027 and z['exact_reencryption'];write(G/'outputs/control_K.json',z);rows.append(dict(test='exposed1169_K',correct=correct,total=1027,output=pin(G/'outputs/control_K.json')))
+ ans=read(ROOT/'generated/m100_1169/answers/ladder_TOFFOLI19_0.json');assert encrypt(ans['plaintext'],ans['key'],ans['sigma'],public_charts())==ans['ciphertext'];z=solve(ans['ciphertext'],supplied_key=ans['key'],supplied_sigma=ans['sigma'],seconds=290);correct=sum(a==b for x,y in zip(z.get('plaintext',[]),ans['plaintext'])for a,b in zip(x,y));assert correct==1027 and z['exact_reencryption'];write(G/'outputs/control_K.json',z);write(G/'inputs/control_K.json',dict(ct=ans['ciphertext']));rows.append(dict(test='exposed1169_K',correct=correct,total=1027,output=pin(G/'outputs/control_K.json')))
  write(R/'CONTROLS1177.json',dict(status='PASS',reduced_sets=4,exhaustive_tuples=48,proved_faults=2,matching_disabled_mutant=True,K_correct=correct,rows=rows));print('CONTROLS_PASS',flush=True)
 if __name__=='__main__':controls()

@@ -89,7 +89,7 @@ struct Engine{
   for(int k=0;k<5312;k++)for(int a=0;a<alphabet;a++)forward[k][a]=(gate(bank(a),k/83)+k%83)%83;
   array<array<Mask,5312>,10> images;for(int c=0;c<10;c++)for(int k=0;k<5312;k++){Mask mask=0;for(int a=0;a<alphabet;a++)mask|=bit(chart[c][forward[k][a]]);images[c][k]=mask;}
   int n;f>>n;for(int i=0;i<n;i++){int p,g,m;f>>p>>g>>m;Edge e;e.g=g;e.support.assign(5312,bit(83)-1);for(int j=0;j<m;j++){int c,a;f>>c>>a;for(int k=0;k<5312;k++)e.support[k]&=a<0?images[c][k]:bit(chart[c][forward[k][a]]);}edges[p].push_back(move(e));}
-  if(!f)throw runtime_error("bad_engine_input");bool ok=search(move(s));ofstream out(op);out<<"{\"status\":\""<<(ok?(matching?"SAT":"RELAXED_ACCEPT"):timeout?"CAPPED":"UNSAT")<<"\",\"seconds\":"<<seconds()<<",\"nodes\":"<<nodes<<",\"prunes\":"<<prunes<<",\"matching_calls\":"<<halls<<",\"rounds\":"<<rounds<<",\"leaves\":"<<leaves;
+  if(!f)throw runtime_error("bad_engine_input");for(int p=0;p<19;p++)if(edges[p].empty()&&s.kd[p].size()>1)s.kd[p].resize(1);bool ok=search(move(s));ofstream out(op);out<<"{\"status\":\""<<(ok?(matching?"SAT":"RELAXED_ACCEPT"):timeout?"CAPPED":"UNSAT")<<"\",\"seconds\":"<<seconds()<<",\"nodes\":"<<nodes<<",\"prunes\":"<<prunes<<",\"matching_calls\":"<<halls<<",\"rounds\":"<<rounds<<",\"leaves\":"<<leaves;
   if(ok){out<<",\"key\":[";for(int p=0;p<19;p++){if(p)out<<',';out<<'['<<answer_key[p]/83<<','<<answer_key[p]%83<<']';}out<<"],\"q\":[";for(int g=0;g<83;g++){if(g)out<<',';out<<answer_q[g];}out<<']';}out<<"}\n";
  }
 };
