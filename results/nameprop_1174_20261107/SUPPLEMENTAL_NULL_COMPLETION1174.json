@@ -1,0 +1,150 @@
+{
+  "gate_credit": false,
+  "original_gate": {
+    "bytes": 26891,
+    "path": "results/nameprop_1174_20261107/OWNER_GATE1174.json",
+    "sha256": "84ab87afe702cd402a0801691acc0a599db729adec354b0842c55cfdb13385dd"
+  },
+  "posthoc": true,
+  "rows": [
+    {
+      "case": 1,
+      "design": "POLEFIX17",
+      "gate_credit": false,
+      "initial": [
+        2213,
+        6686,
+        2224,
+        2256,
+        6137,
+        6889,
+        6662,
+        2203,
+        2283,
+        6596,
+        6418,
+        2126,
+        6666,
+        6889,
+        6588,
+        6291,
+        6342
+      ],
+      "monitor": {
+        "cap_seconds": 600.0,
+        "command": [
+          "/Users/vycdev/eyeloop/venv/bin/python",
+          "/Users/vycdev/code/NoitaEyePuzzle-lane2/scripts/np1174_solver.py",
+          "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/np1174/inputs/supplemental_600s_gate_POLEFIX17_C12_1_null.json",
+          "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/np1174/outputs/supplemental_600s_gate_POLEFIX17_C12_1_null.json"
+        ],
+        "last_errno": 0,
+        "log": {
+          "bytes": 724,
+          "path": "generated/np1174/logs/supplemental_600s_gate_POLEFIX17_C12_1_null.log",
+          "sha256": "7fae36d1018b89f9bfce0620e1f49977e44687da90daeeba918211bbb8fe82dd"
+        },
+        "max_consecutive_faults": 0,
+        "memory_cap_bytes": 6442450944,
+        "peak_rss_bytes": 123273216,
+        "queue_wait_seconds": 0,
+        "reaped": true,
+        "reason": "EXIT",
+        "receipt": {
+          "bytes": 760,
+          "path": "generated/np1174/logs/supplemental_600s_gate_POLEFIX17_C12_1_null.monitor.json",
+          "sha256": "c2cddffd4917815266830281fb2712ebd17136ac43a14c6a084832f0ae13e93a"
+        },
+        "returncode": 0,
+        "seconds": 146.12193545798073,
+        "self_report": null,
+        "successful_libproc_samples": 341,
+        "supervisor_returncode": 0,
+        "tag": "supplemental_600s_gate_POLEFIX17_C12_1_null",
+        "wait4_rss_bytes": 123273216,
+        "wait4_ru_maxrss": 123273216
+      },
+      "new_cap": 600,
+      "nodes": 47008,
+      "original_cap": 120,
+      "original_status": "CAPPED",
+      "output": {
+        "bytes": 962,
+        "path": "generated/np1174/outputs/supplemental_600s_gate_POLEFIX17_C12_1_null.json",
+        "sha256": "37759863b9a25c72c0f25e52dd7bfdb7aec0dd27facb9a27dbf2a777b52afedc"
+      },
+      "rung": "C12",
+      "status": "UNSAT"
+    },
+    {
+      "case": 3,
+      "design": "POLEFIX17",
+      "gate_credit": false,
+      "initial": [
+        6889,
+        6332,
+        2243,
+        6889,
+        716,
+        213,
+        6620,
+        6889,
+        6688,
+        6686,
+        6208,
+        6889,
+        6609,
+        6889,
+        4289,
+        4245,
+        6370
+      ],
+      "monitor": {
+        "cap_seconds": 600.0,
+        "command": [
+          "/Users/vycdev/eyeloop/venv/bin/python",
+          "/Users/vycdev/code/NoitaEyePuzzle-lane2/scripts/np1174_solver.py",
+          "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/np1174/inputs/supplemental_600s_gate_POLEFIX17_C12_3_null.json",
+          "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/np1174/outputs/supplemental_600s_gate_POLEFIX17_C12_3_null.json"
+        ],
+        "last_errno": 0,
+        "log": {
+          "bytes": 723,
+          "path": "generated/np1174/logs/supplemental_600s_gate_POLEFIX17_C12_3_null.log",
+          "sha256": "a26e0b62395611b489ab6fd320045c4fea6adefe75357afdfe76956d1e3af550"
+        },
+        "max_consecutive_faults": 0,
+        "memory_cap_bytes": 6442450944,
+        "peak_rss_bytes": 144687104,
+        "queue_wait_seconds": 0,
+        "reaped": true,
+        "reason": "EXIT",
+        "receipt": {
+          "bytes": 759,
+          "path": "generated/np1174/logs/supplemental_600s_gate_POLEFIX17_C12_3_null.monitor.json",
+          "sha256": "9407b4673451ea4c5a744ef550a77e20dd4267ce9f9e98af7ec181ffd52a09c0"
+        },
+        "returncode": 0,
+        "seconds": 69.69770558300661,
+        "self_report": null,
+        "successful_libproc_samples": 182,
+        "supervisor_returncode": 0,
+        "tag": "supplemental_600s_gate_POLEFIX17_C12_3_null",
+        "wait4_rss_bytes": 144687104,
+        "wait4_ru_maxrss": 144687104
+      },
+      "new_cap": 600,
+      "nodes": 35678,
+      "original_cap": 120,
+      "original_status": "CAPPED",
+      "output": {
+        "bytes": 959,
+        "path": "generated/np1174/outputs/supplemental_600s_gate_POLEFIX17_C12_3_null.json",
+        "sha256": "09a4e900c81feb8fe461456b7fe65d04372011bde2efe2fca386fb0ef7ebd50e"
+      },
+      "rung": "C12",
+      "status": "UNSAT"
+    }
+  ],
+  "selection": "Exactly the original capped matched nulls; same puzzle solver/input/crib,600s instead of120s. Original output seals and verdict preserved. This does not replace a fresh equal-budget gate."
+}
