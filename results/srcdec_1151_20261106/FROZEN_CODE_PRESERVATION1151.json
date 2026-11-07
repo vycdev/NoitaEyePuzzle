@@ -1,0 +1,18 @@
+{
+  "audits": [
+    {
+      "changed": [],
+      "files_checked": 38,
+      "freeze": "POWER_FREEZE1151.json"
+    },
+    {
+      "changed": [
+        "scripts/sd1151_closeout.py"
+      ],
+      "files_checked": 41,
+      "freeze": "FREEZE1151.json"
+    }
+  ],
+  "qualification": "Every frozen model, grammar, source engine, consumer, caps, null and success-rule implementation remains byte-identical. Only the report/manifest writer changed after the Eye freeze, to add descriptive band comparisons and final receipts. The new reconstruction helper only rebuilds already-exposed synthetic source witnesses and never accesses Eye data.",
+  "status": "PASS"
+}
