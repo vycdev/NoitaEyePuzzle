@@ -1,0 +1,72 @@
+{
+  "control": {
+    "child": {
+      "attempt": 0,
+      "attempts": 1,
+      "cap_seconds": 120,
+      "command": [
+        "/Users/vycdev/eyeloop/venv/bin/python",
+        "/Users/vycdev/code/NoitaEyePuzzle-lane2/scripts/af1162_limit.py",
+        "120",
+        "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/af1162/outputs/coord_commutator_false_0_monitor.json",
+        "/Users/vycdev/code/NoitaEyePuzzle-lane2/scripts/af1162_coord_linear.py",
+        "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/af1162/inputs/coord_commutator_false.json",
+        "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/af1162/outputs/coord_commutator_false.json"
+      ],
+      "log": {
+        "bytes": 301,
+        "path": "generated/af1162/outputs/coord_commutator_false_0.log",
+        "sha256": "3d0115084c0ee5d1a5657bba18498b003d16ae106bc19b4440d0c703d169c717"
+      },
+      "monitor_receipt": {
+        "cap_seconds": 120.0,
+        "memory_cap_bytes": 6442450944,
+        "monitor": "libproc",
+        "peak_rss_bytes": 606208,
+        "reaped": true,
+        "reason": null,
+        "returncode": 0,
+        "samples": 1,
+        "self_report_peak_bytes": 0,
+        "short_reads": 0,
+        "wait4_ru_maxrss_bytes": 28246016,
+        "wall_seconds": 0.39791491703363135
+      },
+      "returncode": 0,
+      "tag": "coord_commutator_false",
+      "wall_seconds": 0.5802242920035496
+    },
+    "exact_independent_reencryption": false,
+    "input": {
+      "bytes": 365,
+      "path": "generated/af1162/inputs/coord_commutator_false.json",
+      "sha256": "cae604f2231268767197a7d141ad3d5e6796fb1f830f6c067ee50501eee00e7b"
+    },
+    "output": {
+      "bytes": 4357,
+      "path": "generated/af1162/outputs/coord_commutator_false.json",
+      "sha256": "820f49e52c205d0b0c01a444fac8702dbf057a27258c821df06a9adae72c325a"
+    },
+    "result": {
+      "complete": true,
+      "detected_passages": null,
+      "encoding": "COMMUTATOR_ROW_CERTIFICATE",
+      "linear": {
+        "conditional_exclusion": true,
+        "coordinate_nullity": 81,
+        "distinct_nonzero_translation_rows": 5,
+        "forced_equal_label_pair_count": 3,
+        "modulus": 83,
+        "nonempty_words": 8,
+        "planted_coordinates_satisfy_all_rows": false,
+        "signed_commutator_words": 8,
+        "translation_matrix_rank": 2,
+        "words_with_two_known_paths": 8
+      },
+      "seconds": 0.0031341249705292284,
+      "status": "UNSAT"
+    }
+  },
+  "proof": "Two swaps each fixing two labels cannot both be affine; their commutator rows force distinct coordinates equal. Every signed path and the final row combination are independently replayed.",
+  "status": "PASS"
+}

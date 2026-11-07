@@ -21,13 +21,18 @@ def wrapped(fd, script, args):
             os.write(fd, (str(resource.getrusage(resource.RUSAGE_SELF).ru_maxrss)+'\n').encode())
         except OSError:
             pass
-    signal.signal(signal.SIGALRM, report)
-    signal.setitimer(signal.ITIMER_REAL, .05, 2)
+    heartbeat=os.environ.get('AF1162_CHILD_SELF_REPORT')=='1'
+    if heartbeat:
+        signal.signal(signal.SIGALRM, report)
+        signal.setitimer(signal.ITIMER_REAL, .05, 2)
     sys.argv=[script,*args]
     try:
         runpy.run_path(script, run_name='__main__')
     finally:
-        report()
+        if heartbeat:
+            signal.setitimer(signal.ITIMER_REAL,0)
+            signal.signal(signal.SIGALRM,signal.SIG_IGN)
+            report()
 
 
 def supervise(cap, script, args, limit, monitor):
@@ -41,7 +46,8 @@ def supervise(cap, script, args, limit, monitor):
         except OSError:
             monitor='self_report'
     rd,wr=os.pipe(); os.set_blocking(rd,False)
-    p=subprocess.Popen([sys.executable,__file__,'--wrapped',str(wr),script,*args],pass_fds=(wr,))
+    env=dict(os.environ,AF1162_CHILD_SELF_REPORT='1' if monitor=='self_report' else '0')
+    p=subprocess.Popen([sys.executable,__file__,'--wrapped',str(wr),script,*args],pass_fds=(wr,),env=env)
     os.close(wr); pending=b''; self_peak=0; self_samples=0; usage=None
     try:
         while True:

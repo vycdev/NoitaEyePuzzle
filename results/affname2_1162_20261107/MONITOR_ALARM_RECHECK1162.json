@@ -1,0 +1,129 @@
+{
+  "change": "TrackedownPID directSIGKILL/wait4sole reaper; self-reportalarm only in fallbackmode and disarmed on shutdown. Thresholds,cadenceandbudgets unchanged.",
+  "code": {
+    "bytes": 4805,
+    "path": "scripts/af1162_limit.py",
+    "sha256": "9f025fb1c20b9e7a339d153d8c9638cdb6deb7f71c00ea9dda1cc4b09e16985d"
+  },
+  "earlier_calls": "Earliercalls retained. Any SIGALRMexecutionfault is CAPPEDandreplayed,notwrongverdict.",
+  "rows": [
+    {
+      "child": {
+        "attempt": 0,
+        "attempts": 1,
+        "cap_seconds": 10,
+        "command": [
+          "/Users/vycdev/eyeloop/venv/bin/python",
+          "/Users/vycdev/code/NoitaEyePuzzle-lane2/scripts/af1162_limit.py",
+          "10",
+          "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/af1162/outputs/preflight_alarm_small_0_monitor.json",
+          "/Users/vycdev/code/NoitaEyePuzzle-lane2/scripts/af1162_dummy.py",
+          "small"
+        ],
+        "log": {
+          "bytes": 303,
+          "path": "generated/af1162/outputs/preflight_alarm_small_0.log",
+          "sha256": "41d882022cbec465bb29e45bde3c9bd9ce95e14277fc0dd082b9d61859bf1521"
+        },
+        "monitor_receipt": {
+          "cap_seconds": 10.0,
+          "memory_cap_bytes": 1073741824,
+          "monitor": "libproc",
+          "peak_rss_bytes": 230457344,
+          "reaped": true,
+          "reason": null,
+          "returncode": 0,
+          "samples": 4,
+          "self_report_peak_bytes": 0,
+          "short_reads": 0,
+          "wait4_ru_maxrss_bytes": 230457344,
+          "wall_seconds": 1.4331483750138432
+        },
+        "returncode": 0,
+        "tag": "preflight_alarm_small",
+        "wall_seconds": 1.5688200000440702
+      },
+      "kind": "small",
+      "status": "PASS"
+    },
+    {
+      "child": {
+        "attempt": 0,
+        "attempts": 1,
+        "cap_seconds": 12,
+        "command": [
+          "/Users/vycdev/eyeloop/venv/bin/python",
+          "/Users/vycdev/code/NoitaEyePuzzle-lane2/scripts/af1162_limit.py",
+          "12",
+          "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/af1162/outputs/preflight_alarm_large_0_monitor.json",
+          "/Users/vycdev/code/NoitaEyePuzzle-lane2/scripts/af1162_dummy.py",
+          "large"
+        ],
+        "log": {
+          "bytes": 310,
+          "path": "generated/af1162/outputs/preflight_alarm_large_0.log",
+          "sha256": "73d031ed60979149c9f9764ac3a0793aa16ef128e2a99efa4fb0318e22064eb3"
+        },
+        "monitor_receipt": {
+          "cap_seconds": 12.0,
+          "memory_cap_bytes": 1073741824,
+          "monitor": "libproc",
+          "peak_rss_bytes": 1174847488,
+          "reaped": true,
+          "reason": "MEMORY",
+          "returncode": -9,
+          "samples": 14,
+          "self_report_peak_bytes": 0,
+          "short_reads": 0,
+          "wait4_ru_maxrss_bytes": 1174847488,
+          "wall_seconds": 5.004929542017635
+        },
+        "returncode": 124,
+        "tag": "preflight_alarm_large",
+        "wall_seconds": 5.155747250013519
+      },
+      "kind": "large",
+      "status": "PASS"
+    },
+    {
+      "child": {
+        "attempt": 0,
+        "attempts": 1,
+        "cap_seconds": 3,
+        "command": [
+          "/Users/vycdev/eyeloop/venv/bin/python",
+          "/Users/vycdev/code/NoitaEyePuzzle-lane2/scripts/af1162_limit.py",
+          "3",
+          "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/af1162/outputs/preflight_alarm_sleep_0_monitor.json",
+          "/Users/vycdev/code/NoitaEyePuzzle-lane2/scripts/af1162_dummy.py",
+          "sleep"
+        ],
+        "log": {
+          "bytes": 303,
+          "path": "generated/af1162/outputs/preflight_alarm_sleep_0.log",
+          "sha256": "14b73fadb1838bdca0154914e9e37c77ef0ed8991d5bef46ce6704d9b0dfe0e7"
+        },
+        "monitor_receipt": {
+          "cap_seconds": 3.0,
+          "memory_cap_bytes": 1073741824,
+          "monitor": "libproc",
+          "peak_rss_bytes": 20692992,
+          "reaped": true,
+          "reason": "TIME",
+          "returncode": -9,
+          "samples": 9,
+          "self_report_peak_bytes": 0,
+          "short_reads": 0,
+          "wait4_ru_maxrss_bytes": 20692992,
+          "wall_seconds": 3.2401015000068583
+        },
+        "returncode": 124,
+        "tag": "preflight_alarm_sleep",
+        "wall_seconds": 3.3945684999926016
+      },
+      "kind": "sleep",
+      "status": "PASS"
+    }
+  ],
+  "status": "PASS"
+}

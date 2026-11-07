@@ -3,20 +3,21 @@ from af1162_experiment import *
 from concurrent.futures import ThreadPoolExecutor
 clock('stage3_start')
 control=R/'AFFCOORD_EXACT_CONTROLS1162.json'
-if not control.exists() or read(control).get('code')!=pin(ROOT/'scripts/af1162_coord_exact.py'):
+if not control.exists() or read(control).get('code')!=pin(ROOT/'scripts/af1162_coord_linear.py'):
     subprocess.run([PY,str(ROOT/'scripts/af1162_coord_controls.py')],check=True)
 import af1162_readability as lm
 lm.model()
 ladder=read(R/'LADDER1162.json');res=read(R/'RESERVATIONS1162.json')
-companion=R/'AFFCOORD_COMPANION1162.json'
-if companion.exists():
-    extra=read(companion)
-    for d in ladder['rows']:
-        if d['design']==extra['design']:
-            d['AFFCOORD_initial']=d['AFFCOORD'].copy()
-            d['AFFCOORD_companion']=extra['plant']
-            if extra['plant']['result']['status'] in ('SAT','UNSAT'):d['AFFCOORD'][extra['case']]=extra['plant']
-    write(R/'LADDER1162.json',ladder)
+for filename in ['AFFCOORD_COMPANION1162.json','AFFCOORD_LINEAR_COMPANION1162.json']:
+    companion=R/filename
+    if companion.exists():
+        extra=read(companion)
+        for d in ladder['rows']:
+            if d['design']==extra['design']:
+                d.setdefault('AFFCOORD_initial',d['AFFCOORD'].copy())
+                d.setdefault('AFFCOORD_companions',[]).append(extra['plant'])
+                if extra['plant']['result']['status'] in ('SAT','UNSAT'):d['AFFCOORD'][extra['case']]=extra['plant']
+write(R/'LADDER1162.json',ladder)
 chosen=ladder['L_star_by_design'];encoding=ladder['encoding']
 freeze=dict(status='FROZEN_BEFORE_GATE_CASES',chosen_rungs=chosen,seeds=res['seeds']['gate'],null_seeds=res['seeds']['gate_nulls'],books=res['roles']['gate'],caps=dict(source=420,decode=600,null_build=60),selection='Unchanged ladder consumer selection; no score optimization',owner_rule='>=3/4correct>=1007of1027, every residual certified equivalent by exact legal reencryption, all returned messages reencrypt, matched nulls unreadable; unique plaintext exact.',authority='Only an Rgate can authorize an unknown-naming ciphertext-only Eye decode. C24/C12are weaker opening-crib gates. N0is a supplied-naming component gate and cannot authorize free-naming recovery.',code=[pin(p) for p in sorted((ROOT/'scripts').glob('af1162_*.py'))],gate_stage_deadline_utc=(START+dt.timedelta(seconds=8700)).isoformat())
 write(R/'GATE_FREEZE1162.json',freeze)

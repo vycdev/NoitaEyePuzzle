@@ -1,0 +1,73 @@
+{
+  "case": 0,
+  "design": "PROJECTIVE13",
+  "plant": {
+    "child": {
+      "attempt": 0,
+      "attempts": 1,
+      "cap_seconds": 600,
+      "command": [
+        "/Users/vycdev/eyeloop/venv/bin/python",
+        "/Users/vycdev/code/NoitaEyePuzzle-lane2/scripts/af1162_limit.py",
+        "600",
+        "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/af1162/outputs/PROJECTIVE13_AFFCOORD_plant0_commutator_0_monitor.json",
+        "/Users/vycdev/code/NoitaEyePuzzle-lane2/scripts/af1162_coord_linear.py",
+        "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/af1162/inputs/PROJECTIVE13_AFFCOORD_plant0_commutator.json",
+        "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/af1162/outputs/PROJECTIVE13_AFFCOORD_plant0_commutator.json"
+      ],
+      "log": {
+        "bytes": 309,
+        "path": "generated/af1162/outputs/PROJECTIVE13_AFFCOORD_plant0_commutator_0.log",
+        "sha256": "8fe5d18ac36457f435941ff57b1c722f6b04aae68d216751a076dfab4cae8395"
+      },
+      "monitor_receipt": {
+        "cap_seconds": 600.0,
+        "memory_cap_bytes": 6442450944,
+        "monitor": "libproc",
+        "peak_rss_bytes": 99205120,
+        "reaped": true,
+        "reason": null,
+        "returncode": 0,
+        "samples": 10,
+        "self_report_peak_bytes": 99155968,
+        "short_reads": 0,
+        "wait4_ru_maxrss_bytes": 99319808,
+        "wall_seconds": 4.076963250001427
+      },
+      "returncode": 0,
+      "tag": "PROJECTIVE13_AFFCOORD_plant0_commutator",
+      "wall_seconds": 4.243242750002537
+    },
+    "exact_independent_reencryption": false,
+    "input": {
+      "bytes": 10299,
+      "path": "generated/af1162/inputs/PROJECTIVE13_AFFCOORD_plant0_commutator.json",
+      "sha256": "0825aa887e0d51d7518e252edc462dac9e9dfc7eaef334f3f938bc9025bb3181"
+    },
+    "output": {
+      "bytes": 80781,
+      "path": "generated/af1162/outputs/PROJECTIVE13_AFFCOORD_plant0_commutator.json",
+      "sha256": "a9c28b3beea6857872adefefc8a7b19ca5573738437f23565874506d18baa204"
+    },
+    "result": {
+      "complete": true,
+      "detected_passages": 24,
+      "encoding": "COMMUTATOR_ROW_CERTIFICATE",
+      "linear": {
+        "conditional_exclusion": true,
+        "coordinate_nullity": 4,
+        "distinct_nonzero_translation_rows": 472,
+        "forced_equal_label_pair_count": 3160,
+        "modulus": 83,
+        "nonempty_words": 1500,
+        "planted_coordinates_satisfy_all_rows": false,
+        "signed_commutator_words": 2208,
+        "translation_matrix_rank": 79,
+        "words_with_two_known_paths": 788
+      },
+      "seconds": 3.1881311659817584,
+      "status": "UNSAT"
+    }
+  },
+  "scope": "Synthetic method development; originalandallreferencecalls retained. Exact same coordinate condition; noplaintextrecovery/gatecredit."
+}

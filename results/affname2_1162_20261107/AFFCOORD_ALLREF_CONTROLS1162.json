@@ -1,0 +1,240 @@
+{
+  "code": {
+    "bytes": 2760,
+    "path": "scripts/af1162_coord_exact.py",
+    "sha256": "af2787d2a8e2fcf7587fe8fa322d97649f794d10c4e97947bd8c6f52a5f4ece9"
+  },
+  "rows": [
+    {
+      "child": {
+        "attempt": 0,
+        "attempts": 1,
+        "cap_seconds": 120,
+        "command": [
+          "/Users/vycdev/eyeloop/venv/bin/python",
+          "/Users/vycdev/code/NoitaEyePuzzle-lane2/scripts/af1162_limit.py",
+          "120",
+          "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/af1162/outputs/coord_allref_control_hidden_coordinate_0_monitor.json",
+          "/Users/vycdev/code/NoitaEyePuzzle-lane2/scripts/af1162_coord_exact.py",
+          "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/af1162/inputs/coord_allref_control_hidden_coordinate.json",
+          "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/af1162/outputs/coord_allref_control_hidden_coordinate.json"
+        ],
+        "log": {
+          "bytes": 302,
+          "path": "generated/af1162/outputs/coord_allref_control_hidden_coordinate_0.log",
+          "sha256": "5180a77c986fbec278a5cecbf4c16c3102645063b93570d0674332eba6be4061"
+        },
+        "monitor_receipt": {
+          "cap_seconds": 120.0,
+          "memory_cap_bytes": 6442450944,
+          "monitor": "libproc",
+          "peak_rss_bytes": 22282240,
+          "reaped": true,
+          "reason": null,
+          "returncode": 0,
+          "samples": 2,
+          "self_report_peak_bytes": 0,
+          "short_reads": 0,
+          "wait4_ru_maxrss_bytes": 28540928,
+          "wall_seconds": 0.7421010830439627
+        },
+        "returncode": 0,
+        "tag": "coord_allref_control_hidden_coordinate",
+        "wall_seconds": 1.0456097080023028
+      },
+      "exact_independent_reencryption": false,
+      "expected": "SAT",
+      "input": {
+        "bytes": 10010,
+        "path": "generated/af1162/inputs/coord_allref_control_hidden_coordinate.json",
+        "sha256": "9891619339a83fd2c35197fa652733299dd880645b19bb8653796171c83e5b7f"
+      },
+      "kind": "hidden_coordinate",
+      "output": {
+        "bytes": 2190,
+        "path": "generated/af1162/outputs/coord_allref_control_hidden_coordinate.json",
+        "sha256": "70ef31aae76bacc95c2a3f1cf30905be4d84c5e538248b509c656a41cd9fd82d"
+      },
+      "result": {
+        "algebra": {
+          "branch_status_counts": {
+            "recovered": 1,
+            "rejected": 81
+          },
+          "complete_nonzero_multiplier_enumeration": true,
+          "conditional_exclusion": false,
+          "every_trace_independently_replayed": true,
+          "gauge_labels": [
+            52,
+            65
+          ],
+          "modulus": 83,
+          "original_map_subset": [
+            0,
+            1,
+            2
+          ],
+          "planted_forced_values_match_true_map": null,
+          "planted_true_multiplier": null,
+          "reference_map": 0,
+          "surviving_multipliers": [
+            2
+          ],
+          "survivor_coordinate_counts": [
+            83
+          ]
+        },
+        "complete": true,
+        "detected_passages": null,
+        "encoding": "EXACT82_ALLREFS",
+        "exact_replay": true,
+        "reference_trials": [
+          {
+            "branch_status_counts": {
+              "recovered": 1,
+              "rejected": 81
+            },
+            "complete_nonzero_multiplier_enumeration": true,
+            "conditional_exclusion": false,
+            "every_trace_independently_replayed": true,
+            "gauge_labels": [
+              52,
+              65
+            ],
+            "modulus": 83,
+            "original_map_subset": [
+              0,
+              1,
+              2
+            ],
+            "planted_forced_values_match_true_map": null,
+            "planted_true_multiplier": null,
+            "reference_map": 0,
+            "surviving_multipliers": [
+              2
+            ],
+            "survivor_coordinate_counts": [
+              83
+            ]
+          }
+        ],
+        "seconds": 0.06424029101617634,
+        "status": "SAT"
+      }
+    },
+    {
+      "child": {
+        "attempt": 0,
+        "attempts": 1,
+        "cap_seconds": 120,
+        "command": [
+          "/Users/vycdev/eyeloop/venv/bin/python",
+          "/Users/vycdev/code/NoitaEyePuzzle-lane2/scripts/af1162_limit.py",
+          "120",
+          "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/af1162/outputs/coord_allref_control_provably_false_0_monitor.json",
+          "/Users/vycdev/code/NoitaEyePuzzle-lane2/scripts/af1162_coord_exact.py",
+          "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/af1162/inputs/coord_allref_control_provably_false.json",
+          "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/af1162/outputs/coord_allref_control_provably_false.json"
+        ],
+        "log": {
+          "bytes": 312,
+          "path": "generated/af1162/outputs/coord_allref_control_provably_false_0.log",
+          "sha256": "9f56d9ef9f38de8fc955eeb7808847f001bea62079e4125df575d0c6ccb059af"
+        },
+        "monitor_receipt": {
+          "cap_seconds": 120.0,
+          "memory_cap_bytes": 6442450944,
+          "monitor": "libproc",
+          "peak_rss_bytes": 112934912,
+          "reaped": true,
+          "reason": null,
+          "returncode": 0,
+          "samples": 9,
+          "self_report_peak_bytes": 112885760,
+          "short_reads": 0,
+          "wait4_ru_maxrss_bytes": 113049600,
+          "wall_seconds": 3.3179323750082403
+        },
+        "returncode": 0,
+        "tag": "coord_allref_control_provably_false",
+        "wall_seconds": 3.558045207988471
+      },
+      "exact_independent_reencryption": false,
+      "expected": "UNSAT",
+      "input": {
+        "bytes": 238,
+        "path": "generated/af1162/inputs/coord_allref_control_provably_false.json",
+        "sha256": "a9f41a5c218870326c36f0d9837bf05877bf469f29375ccf6b4a5145544fed8b"
+      },
+      "kind": "provably_false",
+      "output": {
+        "bytes": 1336,
+        "path": "generated/af1162/outputs/coord_allref_control_provably_false.json",
+        "sha256": "a899e284c6fbc0ac46543b09de224cc88815621ed67dd4b59b74fc0cf843433b"
+      },
+      "result": {
+        "algebra": {
+          "branch_status_counts": {
+            "rejected": 81,
+            "underdetermined": 1
+          },
+          "complete_nonzero_multiplier_enumeration": true,
+          "conditional_exclusion": false,
+          "every_trace_independently_replayed": true,
+          "gauge_labels": [
+            0,
+            1
+          ],
+          "modulus": 83,
+          "original_map_subset": [
+            0
+          ],
+          "planted_forced_values_match_true_map": null,
+          "planted_true_multiplier": null,
+          "reference_map": 0,
+          "surviving_multipliers": [
+            82
+          ],
+          "survivor_coordinate_counts": [
+            2
+          ]
+        },
+        "complete": true,
+        "detected_passages": null,
+        "encoding": "EXACT82_ALLREFS_THEN_CP",
+        "reference_trials": [
+          {
+            "branch_status_counts": {
+              "rejected": 81,
+              "underdetermined": 1
+            },
+            "complete_nonzero_multiplier_enumeration": true,
+            "conditional_exclusion": false,
+            "every_trace_independently_replayed": true,
+            "gauge_labels": [
+              0,
+              1
+            ],
+            "modulus": 83,
+            "original_map_subset": [
+              0
+            ],
+            "planted_forced_values_match_true_map": null,
+            "planted_true_multiplier": null,
+            "reference_map": 0,
+            "surviving_multipliers": [
+              82
+            ],
+            "survivor_coordinate_counts": [
+              2
+            ]
+          }
+        ],
+        "seconds": 2.5174307079869322,
+        "status": "UNSAT"
+      }
+    }
+  ],
+  "scope": "Same hidden83coordinate positive and provablyfalse control as originalCP; all82branchtracesreplayed. No target data loaded.",
+  "status": "PASS"
+}

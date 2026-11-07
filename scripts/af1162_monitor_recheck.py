@@ -2,11 +2,12 @@
 from af1162_common import *
 clock('stage2_monitor_wait4_recheck_start')
 rows=[]
+label=os.environ.get('AF1162_RECHECK_LABEL','wait4')
 for kind,cap,want in [('small',10,None),('large',12,'MEMORY'),('sleep',3,'TIME')]:
-    run=child('scripts/af1162_dummy.py',[kind],cap,'preflight_wait4_'+kind,memory=1024**3)
+    run=child('scripts/af1162_dummy.py',[kind],cap,'preflight_'+label+'_'+kind,memory=1024**3)
     rr=run['monitor_receipt'];assert rr['reason']==want and rr['reaped']
     assert rr['wait4_ru_maxrss_bytes'] is not None
     if kind=='small':assert rr['returncode']==0 and rr['wait4_ru_maxrss_bytes']>=200*1024**2
     rows.append(dict(kind=kind,status='PASS',child=run))
-write(R/'MONITOR_WAIT4_RECHECK1162.json',dict(status='PASS',rows=rows,code=pin(ROOT/'scripts/af1162_limit.py'),change='Popen.kill can internally poll/reap. SendSIGKILLdirectly to tracked ownchildPID and let wait4 be the sole reaper; thresholds, cadence, fallback and solver budgets unchanged.',earlier_calls='All completed earlier calls already have wait4ru_maxrss; no receipt lost and no scientific result changed. Active earlier supervisor retains its original loaded code until normal exit.'))
+write(R/('MONITOR_'+label.upper()+'_RECHECK1162.json'),dict(status='PASS',rows=rows,code=pin(ROOT/'scripts/af1162_limit.py'),change='TrackedownPID directSIGKILL/wait4sole reaper; self-reportalarm only in fallbackmode and disarmed on shutdown. Thresholds,cadenceandbudgets unchanged.',earlier_calls='Earliercalls retained. Any SIGALRMexecutionfault is CAPPEDandreplayed,notwrongverdict.'))
 clock('stage2_monitor_wait4_recheck_complete')

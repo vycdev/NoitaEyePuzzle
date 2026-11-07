@@ -1,0 +1,148 @@
+{
+  "execution_faults": 2,
+  "reason": "Fallback self-report timer was armed unnecessarily in libproc mode and remained active through interpreter finalization. Valid UNSAT files preceded SIGALRM(-14)exits; these calls remainCAPPED,andcontrolsare replayedafteralarmdisarmfix. No actualEye input accessed.",
+  "rows": [
+    {
+      "child": {
+        "attempt": 0,
+        "cap_seconds": 120,
+        "command": [
+          "/Users/vycdev/eyeloop/venv/bin/python",
+          "/Users/vycdev/code/NoitaEyePuzzle-lane2/scripts/af1162_limit.py",
+          "120",
+          "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/af1162/outputs/coord_linear_control_hidden_coordinate_0_monitor.json",
+          "/Users/vycdev/code/NoitaEyePuzzle-lane2/scripts/af1162_coord_linear.py",
+          "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/af1162/inputs/coord_linear_control_hidden_coordinate.json",
+          "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/af1162/outputs/coord_linear_control_hidden_coordinate.json"
+        ],
+        "log": {
+          "bytes": 309,
+          "path": "generated/af1162/outputs/coord_linear_control_hidden_coordinate_0.log",
+          "sha256": "2021287dbaedc6c973fe7f50e1686cadb501de9cd958d89d8c2ff3ad3b998438"
+        },
+        "monitor_receipt": {
+          "cap_seconds": 120.0,
+          "memory_cap_bytes": 6442450944,
+          "monitor": "libproc",
+          "peak_rss_bytes": 31522816,
+          "reaped": true,
+          "reason": null,
+          "returncode": 0,
+          "samples": 5,
+          "self_report_peak_bytes": 30326784,
+          "short_reads": 0,
+          "wait4_ru_maxrss_bytes": 31555584,
+          "wall_seconds": 2.0055334999924526
+        },
+        "returncode": 0,
+        "tag": "coord_linear_control_hidden_coordinate",
+        "wall_seconds": 2.2196098340209574
+      },
+      "output": {
+        "bytes": 1352,
+        "path": "generated/af1162/outputs/coord_linear_control_hidden_coordinate.json",
+        "sha256": "1d8c24e39a71881470407d6b3d652fbc022f6b7ca78421578f1c75f6a57e8561"
+      },
+      "result": {
+        "raw_written_status": "SAT",
+        "reason": null,
+        "status": "SAT"
+      }
+    },
+    {
+      "child": {
+        "attempt": 0,
+        "cap_seconds": 120,
+        "command": [
+          "/Users/vycdev/eyeloop/venv/bin/python",
+          "/Users/vycdev/code/NoitaEyePuzzle-lane2/scripts/af1162_limit.py",
+          "120",
+          "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/af1162/outputs/coord_linear_control_provably_false_0_monitor.json",
+          "/Users/vycdev/code/NoitaEyePuzzle-lane2/scripts/af1162_coord_linear.py",
+          "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/af1162/inputs/coord_linear_control_provably_false.json",
+          "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/af1162/outputs/coord_linear_control_provably_false.json"
+        ],
+        "log": {
+          "bytes": 312,
+          "path": "generated/af1162/outputs/coord_linear_control_provably_false_0.log",
+          "sha256": "0ca216595a03c202604e138c5699260a9880982a2c9921bc35a023caaadcbfe7"
+        },
+        "monitor_receipt": {
+          "cap_seconds": 120.0,
+          "memory_cap_bytes": 6442450944,
+          "monitor": "libproc",
+          "peak_rss_bytes": 90898432,
+          "reaped": true,
+          "reason": null,
+          "returncode": -14,
+          "samples": 6,
+          "self_report_peak_bytes": 32473088,
+          "short_reads": 0,
+          "wait4_ru_maxrss_bytes": 112918528,
+          "wall_seconds": 2.3705646250164136
+        },
+        "returncode": 242,
+        "tag": "coord_linear_control_provably_false",
+        "wall_seconds": 2.5626519999932498
+      },
+      "output": {
+        "bytes": 1704,
+        "path": "generated/af1162/outputs/coord_linear_control_provably_false.json",
+        "sha256": "fba20dbefb5a9311f7ceb8e0bcabe4366c8580c971e6c5f431ed4fe22f9debbd"
+      },
+      "result": {
+        "raw_written_status": "UNSAT",
+        "reason": "SIGALRM_EXECUTION_FAULT",
+        "status": "CAPPED"
+      }
+    },
+    {
+      "child": {
+        "attempt": 0,
+        "cap_seconds": 600,
+        "command": [
+          "/Users/vycdev/eyeloop/venv/bin/python",
+          "/Users/vycdev/code/NoitaEyePuzzle-lane2/scripts/af1162_limit.py",
+          "600",
+          "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/af1162/outputs/coord_exact_control_provably_false_rerun_0_monitor.json",
+          "/Users/vycdev/code/NoitaEyePuzzle-lane2/scripts/af1162_coord_linear.py",
+          "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/af1162/inputs/coord_exact_control_provably_false_rerun.json",
+          "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/af1162/outputs/coord_exact_control_provably_false_rerun.json"
+        ],
+        "log": {
+          "bytes": 311,
+          "path": "generated/af1162/outputs/coord_exact_control_provably_false_rerun_0.log",
+          "sha256": "f8b4dd4b29600013bf74ed304559792a975d6779ef5e8cf64bfbd85800abeb3d"
+        },
+        "monitor_receipt": {
+          "cap_seconds": 600.0,
+          "memory_cap_bytes": 6442450944,
+          "monitor": "libproc",
+          "peak_rss_bytes": 95141888,
+          "reaped": true,
+          "reason": null,
+          "returncode": -14,
+          "samples": 6,
+          "self_report_peak_bytes": 32751616,
+          "short_reads": 0,
+          "wait4_ru_maxrss_bytes": 112803840,
+          "wall_seconds": 2.321763749991078
+        },
+        "returncode": 242,
+        "tag": "coord_exact_control_provably_false_rerun",
+        "wall_seconds": 2.4968935000360943
+      },
+      "output": {
+        "bytes": 1704,
+        "path": "generated/af1162/outputs/coord_exact_control_provably_false_rerun.json",
+        "sha256": "52a468f9d59de01f492b4869ecf4918053b96892141ab8cee23296b30b95b828"
+      },
+      "result": {
+        "raw_written_status": "UNSAT",
+        "reason": "SIGALRM_EXECUTION_FAULT",
+        "status": "CAPPED"
+      }
+    }
+  ],
+  "wrong_verdicts": 0
+}
