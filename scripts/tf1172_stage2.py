@@ -30,7 +30,7 @@ def main():
    forced=index<32
    if forced or pre['status']=='PASS':
     if pre['status']=='PASS':
-     z=control(spec,f'cost_{case}_{index}',600,900);pipeline_seconds+=z.get('total_seconds',z.get('seconds',0));full=z
+     z=control(spec,f'cost_{case}_{index}',600,900);pipeline_seconds=time.monotonic()-tick;full=z
     else:full=control(spec,f'validate_{case}_{index}',30,120)
    if full is not None:
     if pre['status']=='UNSAT'and full['status']=='SAT':raise RuntimeError('FAILED_CONTROL: prefilter false rejection')

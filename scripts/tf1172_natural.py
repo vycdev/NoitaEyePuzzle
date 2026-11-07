@@ -37,7 +37,7 @@ def main():
  for p in packets:
   for kind in ['plant','null']:
    tag=f'natural{p["case"]}_{kind}';result=control(p[kind],tag,600,900);path=G/'outputs'/f'{tag}.json'
-   outputs.append(dict(case=p['case'],kind=kind,status=result['status'],output=pin(path),effective_output=result['effective_output']))
+   outputs.append(dict(case=p['case'],kind=kind,status=result['status'],primary_status=result.get('primary_status',result['status']),output=pin(path),effective_output=result['effective_output']))
    write(R/'NATURAL_OUTPUT_PROGRESS1172.json',dict(rows=outputs))
  write(R/'NATURAL_OUTPUT_SEAL1172.json',dict(rows=outputs,utc=dt.datetime.now(dt.timezone.utc).isoformat(),all_outputs_sealed_before_grade=True))
  graded=[]
@@ -46,7 +46,7 @@ def main():
   if out['status']=='SAT':
    ans=read(ROOT/p['answer']['path']);target=p[row['kind']]['ct'];assert encrypt(out['plaintext'],out['key'],out['sigma'],public_charts())==target,'FAILED_CONTROL_REENCRYPTION'
    if row['kind']=='plant':
-    residual=[(b,t,a,c)for b,(x,y)in enumerate(zip(ans['plaintext'],out['plaintext']))for t,(a,c)in enumerate(zip(x,y))if a!=c];g.update(correct=1027-len(residual),total=1027,success=1027-len(residual)>=1007,residuals=len(residual),joint_equivalence_certificate=True,exact_reencryption=True)
+    residual=[(b,t,a,c)for b,(x,y)in enumerate(zip(ans['plaintext'],out['plaintext']))for t,(a,c)in enumerate(zip(x,y))if a!=c];g.update(correct=1027-len(residual),total=1027,success=1027-len(residual)>=1007 and row.get('primary_status',row['status'])=='SAT',residuals=len(residual),joint_equivalence_certificate=True,exact_reencryption=True)
    else:g.update(exact_reencryption=True,text=[''.join(ABC[a]for a in body)for body in out['plaintext']])
   elif row['kind']=='plant':g.update(correct=0,success=False)
   graded.append(g)

@@ -21,11 +21,11 @@ def selfrun(cap,memory,report,script,args):
 def main():
     if len(sys.argv)>1 and sys.argv[1]=='--self-child':
         selfrun(float(sys.argv[2]),int(sys.argv[3]),sys.argv[4],sys.argv[5],sys.argv[6:]);return
-    p=argparse.ArgumentParser();p.add_argument('--cap',type=float,required=True);p.add_argument('--memory',type=int,required=True);p.add_argument('--mode',choices=['libproc','self'],required=True);p.add_argument('--receipt',required=True);p.add_argument('command',nargs=argparse.REMAINDER);a=p.parse_args()
+    p=argparse.ArgumentParser();p.add_argument('--cap',type=float,required=True);p.add_argument('--memory',type=int,required=True);p.add_argument('--mode',choices=['libproc','self'],required=True);p.add_argument('--native',action='store_true');p.add_argument('--receipt',required=True);p.add_argument('command',nargs=argparse.REMAINDER);a=p.parse_args()
     queue_wait=0.0
     cmd=a.command[1:] if a.command[0]=='--' else a.command
     selfreport=a.receipt+'.self.json';Path(selfreport).unlink(missing_ok=True)
-    command=[sys.executable,*cmd] if a.mode=='libproc' else [sys.executable,__file__,'--self-child',str(a.cap),str(a.memory),selfreport,*cmd]
+    command=(cmd if a.native else [sys.executable,*cmd]) if a.mode=='libproc' else [sys.executable,__file__,'--self-child',str(a.cap),str(a.memory),selfreport,*cmd]
     lib=ctypes.CDLL('/usr/lib/libproc.dylib',use_errno=True) if a.mode=='libproc' else None
     if lib:lib.proc_pidinfo.argtypes=[ctypes.c_int,ctypes.c_int,ctypes.c_uint64,ctypes.c_void_p,ctypes.c_int];lib.proc_pidinfo.restype=ctypes.c_int
     buf=ctypes.create_string_buffer(96);tick=time.monotonic();child=subprocess.Popen(command);peak=0;faults=0;reason=None;status=None;usage=None;max_faults=0;last_errno=0;samples=0

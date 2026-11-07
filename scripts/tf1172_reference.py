@@ -19,7 +19,7 @@ def phase_value(a,k,w):
 def encrypt(plaintext,key,sigma,charts):
  assert len(key)==19 and len(sigma)==83 and sorted(sigma)==list(range(83))
  for k,w in key:assert 0<=k<64 and 0<=w<83
- assert len(charts)==len(plaintext)
+ assert len(charts)>=len(plaintext)
  out=[]
  for b,body in enumerate(plaintext):
   assert sorted(charts[b])==list(range(83))

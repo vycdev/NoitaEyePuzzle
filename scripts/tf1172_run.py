@@ -17,7 +17,7 @@ def call(spec,tag,cap=None):
 
 def control(spec,tag,cap=600,raised=900):
  out=call(spec|dict(seconds=cap),tag,cap)
- effective=G/'outputs'/f'{tag}.json'
+ primary_status=out['status'];effective=G/'outputs'/f'{tag}.json'
  if out['status']=='CAPPED':
   out=call(spec|dict(seconds=raised),tag+'_raised',raised);effective=G/'outputs'/f'{tag}_raised.json'
- return out|dict(effective_output=pin(effective))
+ return out|dict(effective_output=pin(effective),primary_status=primary_status,primary_output=pin(G/'outputs'/f'{tag}.json'))
