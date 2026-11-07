@@ -1,3 +1,13 @@
+<!-- BEGIN_DAILY_STEP1175 -->
+## Daily summary — November 7, 2026, step 1175
+
+We are comparing new puzzle designs with the names of all symbols hidden.
+Each design must pass the same structural and source tests before a decode attempt.
+Eight separate public books are reserved for new practice messages.
+Every returned answer must reproduce the observed symbols exactly.
+The real puzzle input will stay closed until the planned access rules have been frozen and pushed.
+<!-- END_DAILY_STEP1175 -->
+
 <!-- BEGIN_DAILY_STEP1173 -->
 ## Daily summary — November 7, 2026, step 1173
 
