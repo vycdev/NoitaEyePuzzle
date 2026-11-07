@@ -1,0 +1,68 @@
+{
+  "initial": [
+    6889,
+    6717,
+    2307,
+    6645,
+    6402,
+    0,
+    2286,
+    6631,
+    6414,
+    6717,
+    6417,
+    6488,
+    6889,
+    6889,
+    6764,
+    6721,
+    6648
+  ],
+  "input": {
+    "bytes": 11053,
+    "path": "generated/pg1178/inputs/pilot_v2_fault_full_37.json",
+    "sha256": "e2b559f442809d3474508aa190223976f4d650150120886a29d699e2d6195ef6"
+  },
+  "monitor": {
+    "cap_seconds": 30.0,
+    "command": [
+      "/Users/vycdev/eyeloop/venv/bin/python",
+      "/Users/vycdev/code/NoitaEyePuzzle-lane2/scripts/pg1178_worker.py",
+      "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/pg1178/inputs/pilot_v2_fault_full_37.json",
+      "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/pg1178/outputs/pilot_v2_fault_full_37.json"
+    ],
+    "last_errno": 0,
+    "log": {
+      "bytes": 679,
+      "path": "generated/pg1178/logs/pilot_v2_fault_full_37.log",
+      "sha256": "c400e272b82dae58be3a48b18aa6e3f5fcf2d18b1241755f9f26bfc072839e54"
+    },
+    "max_consecutive_faults": 0,
+    "memory_cap_bytes": 6442450944,
+    "peak_rss_bytes": 168230912,
+    "queue_wait_seconds": 0,
+    "reaped": true,
+    "reason": "EXIT",
+    "receipt": {
+      "bytes": 715,
+      "path": "generated/pg1178/logs/pilot_v2_fault_full_37.monitor.json",
+      "sha256": "d862851350fa49955a038b545a9dcaf44bb0357cf0916f60759b16e827b2f286"
+    },
+    "returncode": 0,
+    "seconds": 1.4388856659643352,
+    "self_report": null,
+    "successful_libproc_samples": 4,
+    "supervisor_returncode": 0,
+    "tag": "pilot_v2_fault_full_37",
+    "wait4_rss_bytes": 168230912,
+    "wait4_ru_maxrss": 168230912
+  },
+  "nodes": 1,
+  "output": {
+    "bytes": 902,
+    "path": "generated/pg1178/outputs/pilot_v2_fault_full_37.json",
+    "sha256": "f0dc669df07ed7a3c7967fd5ecf322045447bf6d9850ef705385564f27ed1c64"
+  },
+  "seconds": 0.923154957999941,
+  "status": "UNSAT"
+}

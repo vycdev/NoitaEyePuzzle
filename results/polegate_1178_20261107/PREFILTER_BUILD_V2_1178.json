@@ -1,0 +1,23 @@
+{
+  "binary": {
+    "bytes": 103648,
+    "path": "generated/pg1178/pg1178_prefilter_v2",
+    "sha256": "5d4d173456721e302a6e2680cbd111719dd0bd81486fd7b5d986b3742165404e"
+  },
+  "forward": {
+    "bytes": 1860034,
+    "path": "generated/pg1178/menu/forward.bin",
+    "sha256": "ffb2cdacc9925ab50e81a6c4b07e65f55170969ad6f147755bf1d8f02bc08e06"
+  },
+  "inherited_source": {
+    "bytes": 5535,
+    "path": "scripts/np1174_native.cpp",
+    "sha256": "732b33efd4115d7ed42e5895ccdafd312317c87833d9f245e1cba1253bf42516"
+  },
+  "soundness": "Initial supports equal1174prepare without crib. Each supplied letter intersects the same per-phase/per-glyph support with exactly its chart-transformed forward singleton. The inherited propagate is iterated with per-candidate phase-domain injective matching; a candidate with no phase-local matching cannot extend to a global legal naming. This repeats to a fixed point. The inherited global83-coordinate perfect matching also runs. No branching/search is invoked. Every full witness survives every restriction; CAPPED is retained as a survivor. SURVIVE is not SAT.",
+  "source": {
+    "bytes": 3837,
+    "path": "scripts/pg1178_prefilter_v2.cpp",
+    "sha256": "99e2e53a7712d14970b470d8c1f0672f81a761911c60a32d0cc0f451ac70ccc9"
+  }
+}

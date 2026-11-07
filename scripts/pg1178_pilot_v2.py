@@ -1,6 +1,7 @@
 """Conditional-Hall filter validation and fresh measured menu forecast."""
 from pg1178_filter_v2 import *
 from pg1178_controls import main as rerun_controls
+import shutil
 
 def oracle_case(seed):
     rng=random.Random(seed);n=5;ph=[];ds=[rng.randrange(1,32) for _ in range(n)]
@@ -24,6 +25,9 @@ def oracle_case(seed):
 def main():
     clock('stage3_v2_start');gate=read(R/'OWNER_GATE1178.json');assert gate['status'].startswith('PASS')
     old=read(R/'MENU_PILOT1178.json');write(R/'MENU_PILOT_BASELINE1178.json',old)
+    snapshot=G/'pinned/baseline_controls';snapshot.mkdir(parents=True,exist_ok=True)
+    for p in (G/'outputs').glob('control_*'):shutil.copy2(p,snapshot/p.name)
+    write(R/'CONTROLS_BASELINE1178.json',read(R/'CONTROLS1178.json'))
     rerun_controls();build()
     with ThreadPoolExecutor(max_workers=2) as pool:oracles=list(pool.map(oracle_case,range(1178210000,1178210120)))
     write(R/'PREFILTER_ORACLES_V2_1178.json',dict(cases=120,rows=oracles,pass_sound=True,exact_SAT=sum(r['exact_solutions']>0 for r in oracles)))

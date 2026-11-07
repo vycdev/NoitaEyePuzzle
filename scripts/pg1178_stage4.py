@@ -29,6 +29,19 @@ def main():
     if pilot.get('version')==2:
         import pg1178_filter_v2 as active_filter
         filter_batch=active_filter.filter_batch;setup_filter=active_filter.setup_filter
+    if gate['rung']!='R' and pilot['menu_size']==0:
+        # The required512parent entries alone exceed45minutes at the measured
+        # survivor rate. Zero is not a feasible prefix; do not quietly shrink
+        # the required parent arm or run a differently budgeted Eye menu.
+        arms,stats=menu_entries(gate['rung']);m=min(len(arms['real']),len(arms['decoy']))
+        draft=dict(real=arms['real'][:m],decoy=arms['decoy'][:m],null64=arms['null64'])
+        write(G/'menu/REQUEST_SELECTION1178.json',draft)
+        freeze=dict(route='NO_FEASIBLE_45MIN_MENU',gate=pin(R/'OWNER_GATE1178.json'),pilot=pin(R/'MENU_PILOT1178.json'),menu_size=0,positive_prefix_feasible=False,required_parent_entries=512,forecast_parent_only_seconds=pilot['forecast_wall_seconds'],per_survivor_full_cap=600,prefilter=pilot.get('prefilter_build'),permission='No Eye import or crib call in this route. StageF requires its separate pushed freeze.',packet_sha256=PACKET_SHA)
+        write(R/'FREEZE1178.json',freeze)
+        result=dict(status='UNRUN_TIME_LIMIT_NO_FEASIBLE_PREFIX',arms={a:dict(total=(m if a in ('real','decoy') else 256),verdicts=dict(UNRUN=m if a in ('real','decoy') else 256),prefilter_UNSAT=0,full_calls=0) for a in ('real','decoy','parent0','parent1')},executed_menu_size=0,draft_only=True,MENU_EXCESS=None,read_every_returned_decryption=True,Eye_imports=0,blocker='The measured prefilter survivor rate makes the mandatory512parent-null menu entries alone exceed the fixed45minute menu budget; no positive ordered prefix can satisfy the sizing rule.')
+        write(R/'EYE_MENU1178.json',result)
+        write(R/'REQUEST_DRAFT_1178_READY.json',dict(status='UNSUBMITTED_BUDGET_INFEASIBLE',submitted=False,owner='Lane3 owns submission',rung=gate['rung'],menu_size=m,decoys=m,parent_entries_each=256,selection=pin(G/'menu/REQUEST_SELECTION1178.json'),pilot=pin(R/'MENU_PILOT1178.json'),forecast_seconds=(2*m+512)*(pilot['per_entry_seconds']+pilot['survivor_rate']*pilot['measured_full_survivor_seconds'])/2+15,full_cap=600,prefilter_cap=15,rule='Draft only. Mandatory512parent entries make45minute execution infeasible. Do not submit without an independently authorized sufficient long-job budget or a freshly calibrated stronger sound filter.'))
+        clock('stage4_budget_infeasible',forecast_parent_only_seconds=pilot['forecast_wall_seconds']);checkpoint('FREEZE1178 no feasible45minute prefix unsubmitted draft no Eye access');return
     fp=R/'FREEZE1178.json';resume='--resume' in sys.argv
     if not resume:
         assert not fp.exists()
