@@ -1,7 +1,0 @@
-The repaired long job is accepted and running; the independent regrade agrees, and the exact C12 prose check recovers both planted texts under the owner accuracy/equivalence rule. The frozen A27 menu has 39 real entries and equal decoys, all UNSAT, with both 64-entry parent-null banks also UNSAT and no readable Eye text.
-
-|Tier 1 ID|Scope|Result|Receipt|
-|---|---|---|---|
-|1172-LONGJOB_REPAIR|Rejected 1169 tail request, exact accept assertions and durable resume; unchanged 1059 law/purpose.|ACCEPTED, running; 1,040 then 1,342 retained calls, zero finished-call repeats; initial monitor fault and one repair disclosed.|[Long job](../../results/toffcrib_1172_20261107/LONGJOB1172.json)|
-|1172-TOFFCRIB_REGRADE|Independent physical grade, universal pre-49 prefix proof, exact 91-cell continuous-prose C12.|REGRADE1169 AGREES; 4,108/4,108 conformance; old correct 1020/1027/1024/1023; four old nulls UNSAT. NATURAL_C12 2/2: 1027/1025, both nulls UNSAT after one raised rerun; no new four-case gate credit.|[Report](../TOFFCRIB_20261107.md)|
-|1172-TOFFCRIB_MENU|Sound phase-image/naming prefilter; one frozen A27 literal menu and equal decoys, plus two parent-null banks.|64 full comparisons agree; M=39; real/decoy each 0 SAT, 39 UNSAT, 0 CAPPED; each parent 0/64/0. No readable text or new cipher SIGNAL. A30 UNRUN; finite-menu scope only.|[Verdicts](../../results/toffcrib_1172_20261107/EYE_VERDICTS1172.json)|

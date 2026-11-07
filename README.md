@@ -1,11 +1,9 @@
 # Noita Eye Messages
 
-**No readable Eye text appeared.** MARATHON101 tested 14 proposals from five new perspectives. Ten stopped at the fixed output-alphabet bound; four passed every admission screen and decoded full practice messages with all glyph names hidden.
+**No readable Eye text appeared.** PHASEWIDE completed the three remaining ciphertext-only gates: COSTAS19, STERN17 and PROUHET13 each recovered all 1,027 characters in four fresh practice cases; all matched nulls were impossible.
 
-All four powered the ciphertext-only rung. The selected BEATTY17 gate recovered 1,027/1,027 letters in four fresh cases, with all four matched nulls impossible. Its single frozen Eye run became impossible at cell 167: prefix 98 was legal, while 255 and the full packet were illegal. All three comparison groups showed the same horizon verdicts, so this provides no new puzzle signal. The finite BEATTY17 model is rejected; broader families remain open.
+The Eye first deaths are 174, 159 and 172; historical BEATTY17 remains 167. None outlived every matched control by 20 cells. A widened PROUHET family with 441.579 paid bits still missed the 250-cell random-survival target: median 184.0. Its fresh ladder reaches R, its gate is PASS with [1027, 1027, 1027, 1027], and its one Eye call is UNSAT at cell 255. These are exact exclusions of the stated finite models; broader puzzle families remain open.
 
-[Report](notes/MARATHON101_20261107.md) · [Gate](results/marathon101_1175_20261107/OWNER_GATE1175.json) · [Ledger](notes/IDEAS.md) · [Research map](research-map.html)
+[Report](notes/PHASEWIDE_20261107.md) · [Gates](results/phasewide_1176_20261107/BASE_GATES1176.json) · [Widened family](results/phasewide_1176_20261107/W_MODEL1176.json) · [Ledger](notes/IDEAS.md) · [Research map](research-map.html)
 
-No pending payloads were available to fold. The requested step1172 and step1174 handoffs were not yet pushed at closeout; step1173 is already recorded.
-
-NEXT: Gate COSTAS19 on four fresh naming-hidden plants and matched nulls, then test its frozen Eye prediction if it passes.
+NEXT: Test shared affine source-site shifts in PROUHET with exact alias accounting and Hall propagation, requiring250-cell iid survival before another gate.

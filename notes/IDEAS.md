@@ -1,3 +1,13 @@
+<!-- BEGIN_DAILY_STEP1176 -->
+## Daily summary — November 7, 2026, step 1176
+
+Three more puzzle designs decoded all four fresh practice messages exactly.
+Each design failed on the real messages before the end of the second body.
+The real messages did not consistently survive longer than matched random look-alikes.
+A wider design decoded fresh practice messages, but its eight random samples failed before the planned benchmark.
+The next useful task is to put more schedule choices into the first body and verify longer random survival before another recovery gate.
+<!-- END_DAILY_STEP1176 -->
+
 <!-- BEGIN_DAILY_STEP1175 -->
 ## Daily summary — November 7, 2026, step 1175
 
@@ -26456,3 +26466,55 @@ NEXT: Build an exact joint two-letter TC2 completion solver on fresh synthetic p
 |2026-11-07|1|A gated BEATTY17 unknown key Eye decode should have a complete legal naming and plaintext.|Onepushed FREEZE1175 thenonefull Eyecall; 4 iid/4 conditioned/4 parentnulls at 98/255/1027.|NOTHING for frozen 16 schedule BEATTY17; no readabletext or new SIGNAL.|Eye SAT98, UNSAT255/full, first death 167; eachcomparisongroup 4 SAT98 and 4 UNSAT255/full; 0 sciencecaps. [Verdicts](../results/marathon101_1175_20261107/EYE_VERDICTS1175.json)|
 
 <!-- END_MARATHON101_1175_ROWS -->
+
+
+<!-- FOLDED1176 step1172_IDEAS_ROWS.md e1d15294bc859bf8e4e956b63dd9d4d0c2483422bcb3b1892f32022a3465ed3e -->
+The repaired long job is accepted and running; the independent regrade agrees, and the exact C12 prose check recovers both planted texts under the owner accuracy/equivalence rule. The frozen A27 menu has 39 real entries and equal decoys, all UNSAT, with both 64-entry parent-null banks also UNSAT and no readable Eye text.
+
+|Tier 1 ID|Scope|Result|Receipt|
+|---|---|---|---|
+|1172-LONGJOB_REPAIR|Rejected 1169 tail request, exact accept assertions and durable resume; unchanged 1059 law/purpose.|ACCEPTED, running; 1,040 then 1,342 retained calls, zero finished-call repeats; initial monitor fault and one repair disclosed.|[Long job](../../results/toffcrib_1172_20261107/LONGJOB1172.json)|
+|1172-TOFFCRIB_REGRADE|Independent physical grade, universal pre-49 prefix proof, exact 91-cell continuous-prose C12.|REGRADE1169 AGREES; 4,108/4,108 conformance; old correct 1020/1027/1024/1023; four old nulls UNSAT. NATURAL_C12 2/2: 1027/1025, both nulls UNSAT after one raised rerun; no new four-case gate credit.|[Report](../TOFFCRIB_20261107.md)|
+|1172-TOFFCRIB_MENU|Sound phase-image/naming prefilter; one frozen A27 literal menu and equal decoys, plus two parent-null banks.|64 full comparisons agree; M=39; real/decoy each 0 SAT, 39 UNSAT, 0 CAPPED; each parent 0/64/0. No readable text or new cipher SIGNAL. A30 UNRUN; finite-menu scope only.|[Verdicts](../../results/toffcrib_1172_20261107/EYE_VERDICTS1172.json)|
+
+
+
+<!-- FOLDED1176 step1174_IDEAS_ROWS.md ebac7002ed4c34e4fbb4a5a395362218be2c0b4126ca573d9328aef1e332d9da -->
+# Step1174 — owned pending Tier1 rows
+
+NAMEPROP couples hidden glyph names to exact phase images and recovers the strongest synthetic rungs recorded below. Eye legality is compared with matched and random controls; no readable Eye text appeared.
+
+|Hypothesis|Expected observation / test|Result|Numerical evidence|
+|---|---|---|---|
+|Exact phase images couple hidden glyph naming|Complete reduced key sets and naming-hidden pilot AN/C24|UNCLEAR for puzzle solution; solver prerequisite passes|12/12 reduced complete sets;2/2 UNSAT faults;4/4 full-size supplied controls|
+|Unknown-naming natural-prose recovery|Frozen both-plant ladder and sealed four-plant owner gate|See exact gate receipts|Lstar {'POLEFIX17': 'C12', 'TRIADIC17': None}; gate [('POLEFIX17', 'FAIL', [1027, 1027, 1027, 1027]), ('TRIADIC17', 'NOT_POWERED', None)]|
+|Common phase-offset gauge after public charts|Census common translations and commuting relabelings|NOTHING: proposed nontrivial gauge absent|1/83 translation candidates, identity centralizer only|
+|Free-naming Eye legality|98/255/1027 cells, both designs, two parent + two conditioned + two iid each|UNCLEAR unless exact exclusion documented by matched table|42 declared calls; no readable text|
+|Budget-matched null completion|Replay the two capped gate nulls with 600 seconds, unchanged solver/input|UNCLEAR; post-hoc, no gate credit|2/2 UNSAT in 146.12 / 69.70 seconds; original gate FAIL preserved|
+
+[Full report](../NAMEPROP_20261107.md)
+
+
+
+<!-- FOLDED1176 step1177_IDEAS_ROWS.md 440773ab4cf6546ec0844e5ea370449cba99b348623dd137388cbc945451eb58 -->
+# Step 1177 pending Tier 1 rows
+
+The complete TOFFOLI19 A27 opening menu finished at 4,096/4,096 UNSAT for both real and decoy banks, with 512/512 UNSAT in each parent bank and no readable Eye text. The exact crib-free engine passed its controls but failed the power pilot; the separate A30 C12 gate recovered [960, 927, 954, 943] of 1,027 characters, giving 0/4 successes, so neither further Eye route was permitted.
+
+|ID|Idea / fixed scope|Result and numbers|Receipt|
+|---|---|---|---|
+|1177_TOFFREE_MENU|Full 1172 A27 C12 literal bank: 4,096 real, 4,096 decoy, two 512-entry strict-parent banks; frozen interleave and 590/600 second caps.|NOTHING: all 9,216 UNSAT, zero SAT/CAPPED/UNRUN; 9,180 prefilter proofs and 36 full solver proofs; no readable text or family exclusion.|[final menu](../../results/toffree_1177_20261107/MENU_FINAL1177.json)|
+|1177_CRIBFREE_CSP|Complete phase-image/Hall naming-hidden decoder with independent physical replay; 120 second synthetic pilot.|UNCLEAR / CRIBFREE_WEAK1177: controls pass 4 reduced sets/48 tuples, 143,424 phase values, 24 Hall sets, two faults, mutant and K 1,027/1,027; plants 2 CAPPED, iid 6 UNSAT/2 CAPPED, opening 8 CAPPED; no exact first death, L-star or Eye rank.|[pilot](../../results/toffree_1177_20261107/PILOT1177.json)|
+|1177_A30_PORT|Separate A30 C12 port, conformance and fresh four-plant/four-null gate; English public-book source prior.|FAIL: 960/927/954/943 correct of 1,027, 0/4 at 98%; all four returned keys exactly re-encrypt and all four nulls are UNSAT; A30 Eye run forbidden by failed gate.|[gate](../../results/toffree_1177_20261107/OWNER_GATE30_1177.json)|
+
+
+
+<!-- PHASEWIDE1176_ROWS -->
+
+|Date|Tier|Hypothesis and expected observation|Test|Result|Numbers and receipt|
+|---|---|---|---|---|---|
+|2026-11-07|1|BEATTY17 should survive unusually long if its exact schedules explain the eyes.|Fresh R gate where needed; exact first death and24matched controls.|NOTHING: NO_EXCESS; finite Eye UNSAT.|Historical1175 R gate4/4exact; Eye result reused; Eye death167; rank counts{'equal': 1, 'greater': 11, 'less': 12, 'total': 24}; pooled{'max': 229, 'median': 162.0, 'min': 87}. [Report](PHASEWIDE_20261107.md)|
+|2026-11-07|1|COSTAS19 should survive unusually long if its exact schedules explain the eyes.|Fresh R gate where needed; exact first death and24matched controls.|NOTHING: NO_EXCESS; finite Eye UNSAT.|Fresh R gate PASS, 4/4 exact, all4nullsUNSAT; Eye death174; rank counts{'equal': 1, 'greater': 6, 'less': 17, 'total': 24}; pooled{'max': 188, 'median': 154.5, 'min': 95}. [Report](PHASEWIDE_20261107.md)|
+|2026-11-07|1|STERN17 should survive unusually long if its exact schedules explain the eyes.|Fresh R gate where needed; exact first death and24matched controls.|NOTHING: NO_EXCESS; finite Eye UNSAT.|Fresh R gate PASS, 4/4 exact, all4nullsUNSAT; Eye death159; rank counts{'equal': 0, 'greater': 12, 'less': 12, 'total': 24}; pooled{'max': 234, 'median': 160.0, 'min': 93}. [Report](PHASEWIDE_20261107.md)|
+|2026-11-07|1|PROUHET13 should survive unusually long if its exact schedules explain the eyes.|Fresh R gate where needed; exact first death and24matched controls.|NOTHING: NO_EXCESS; finite Eye UNSAT.|Fresh R gate PASS, 4/4 exact, all4nullsUNSAT; Eye death172; rank counts{'equal': 2, 'greater': 8, 'less': 14, 'total': 24}; pooled{'max': 231, 'median': 166.0, 'min': 97}. [Report](PHASEWIDE_20261107.md)|
+|2026-11-07|1|Widened PROUHET schedules should let random strings survive250cells and retain exact naming-hidden recovery.|Two preregistered synthetic development families, complete decoder controls, fresh ladder/gate and one final Eye call.|NOTHING for the finite Eye family; random-survival target missed.|441.578781paid bits; iid8{'exact': 8, 'max': 199, 'median': 184.0, 'min': 166, 'target': 250, 'target_met': False}; L*=R; gatePASS [1027, 1027, 1027, 1027]; EyeUNSAT@255; extra81. [Report](PHASEWIDE_20261107.md)|
