@@ -6,7 +6,11 @@ from zs1167_score import reflected
 defs(ROOT/'scripts/cm1164_measure.py',{'eye_import'},globals())
 HORIZONS=[49,98,255,1027]
 def main():
- clock('stage4_before');gate=read(R/'OWNER_GATE1167.json');gr=gate.get('rows',[]);rpass=next((g for g in gr if g.get('authorizes_ciphertext_only_Eye')),None);cpass=next((g for g in gr if g['status']=='GATE_PASS' and g['rung']!='R'),None)
+ clock('stage4_before');df=read(R/'DECODER_FREEZE1167.json')
+ for rel in ('scripts/zs1167_native.cpp','scripts/zs1167_solver.py','scripts/zs1167_inputs.py','scripts/zs1167_score.py','scripts/zs1167_run.py','scripts/zs1167_common.py'):
+  assert pin(ROOT/rel)==next(v for v in df['code'] if v['path']==rel),'Frozen numerical code changed'
+ assert pin(G/'zsucc')==read(R/'PREPLANT_VALIDATION1167.json')['executable']
+ gate=read(R/'OWNER_GATE1167.json');gr=gate.get('rows',[]);rpass=next((g for g in gr if g.get('authorizes_ciphertext_only_Eye')),None);cpass=next((g for g in gr if g['status']=='GATE_PASS' and g['rung']!='R'),None)
  if cpass and not rpass:
   write(R/'CRIB_MENU_DRAFT_1167_READY.json',dict(status='READY',model=cpass['model'],rung=cpass['rung'],submitted=False,reason='Only crib rung gated; no inventedEyecriborcandidate menu.'));write(R/'EYE_VERDICTS1167.json',dict(route='CRIB_MENU_DRAFT_ONLY',rows=[],summaries={},readable_eye_text=False,Eye_content_reads=0));write(R/'FREEZE1167.json',dict(route='CRIB_MENU_DRAFT_ONLY',Eye_content_reads=0,gate=pin(R/'OWNER_GATE1167.json')));checkpoint('FREEZE1167 crib-only gate no Eye menu invented');return
  route='GATED_R_DECODE' if rpass else 'UNGATED_EXACT_LEGALITY';horizons=[1027] if rpass else HORIZONS
