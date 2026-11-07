@@ -2,7 +2,7 @@ Five new professional perspectives produced 16 proposals, including 8 new axes; 
 
 | Tier | Proposal | Hypothesis/test | Result |
 |---|---|---|---|
-|1|1158-AFFINE17 / NEW_AXIS|phase-specific slopes change pairwise letter differences; translation-only COUNT1141/1151 does not supply these slopes; ordered structural/count/source/consumer checks as reached.|NOTHING: 4/4 exact gate; frozen Eye UNSAT at 134, inside conditioned band [123, 162]; four parent nulls UNSAT. [Report](../MARATHON98_20261107.md)|
+|1|1158-AFFINE17 / NEW_AXIS|phase-specific slopes change pairwise letter differences; translation-only COUNT1141/1151 does not supply these slopes; ordered structural/count/source/consumer checks as reached.|NOTHING: 4/4 exact gate; frozen Eye UNSAT at 134, inside conditioned band [123, 162]; parent nulls UNSAT=3, CAPPED/UNKNOWN=1. [Report](../MARATHON98_20261107.md)|
 |1|1158-PROJECTIVE13 / NEW_AXIS|independent phase poles/slopes, distinct from IM7-G02state walks and996single punctured wheel; ordered structural/count/source/consumer checks as reached.|NOTHING: 4/4 exact gate; frozen Eye UNSAT at 164, inside conditioned band [151, 170]; four parent nulls UNSAT. [Report](../MARATHON98_20261107.md)|
 |1|1158-NORMTRACE9 / NEW_AXIS|algebraic norm/trace/root serialization, not a base5coordinate regrouping; ordered structural/count/source/consumer checks as reached.|NOTHING: fixed printed support at most 9 <83, every key. Later screens not reached. [Report](../MARATHON98_20261107.md)|
 |1|1158-CRT77 / NEW_AXIS|coprime unequal-radix residue channel, not quinary digit transposition; ordered structural/count/source/consumer checks as reached.|NOTHING: fixed printed support at most 77 <83, every key. Later screens not reached. [Report](../MARATHON98_20261107.md)|

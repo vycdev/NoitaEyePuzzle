@@ -94,7 +94,7 @@ def main():
     pending=['Five new professional perspectives produced 16 proposals, including 8 new axes; exact source admission and counting retained AFFINE17 and PROJECTIVE13. Both passed 4/4 exact recovery gates, then died on the Eyes at cells 134 and 164 inside matched opening-conditioned bands; no readable Eye text appeared.','', '| Tier | Proposal | Hypothesis/test | Result |','|---|---|---|---|']
     for p in proposals:
         k=next(r for r in kills if r['id']==p['id']);e=next((r for r in eyes['rows'] if r['id']==p['id']),None)
-        if e:out=f"NOTHING: 4/4 exact gate; frozen Eye UNSAT at {e['parent']['first_death']}, inside conditioned band {e['random']['opening_conditioned']['band95']}; four parent nulls UNSAT."
+        if e:out=f"NOTHING: 4/4 exact gate; frozen Eye UNSAT at {e['parent']['first_death']}, inside conditioned band {e['random']['opening_conditioned']['band95']}; parent nulls {dict(collections.Counter(n['status'] for n in e['nulls']))}."
         elif k['status']=='EXACT_SUPPORT_DEATH':out=f"NOTHING: fixed printed support at most {k['upper_support']} <83, every key. Later screens not reached."
         elif k['id']=='HOMOPHONE83':out='NOTHING new: exact old H_CYCLE duplicate, not rerun.'
         else:out='UNCLEAR: transport/source contract unproved; additional exact all-text count is pad-like. No source admission or Eye run.'
