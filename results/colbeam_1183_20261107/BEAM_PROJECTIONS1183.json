@@ -1,0 +1,109 @@
+{
+  "rows": [
+    {
+      "beam": "generated/cb1183/outputs/dev_1183100000.beam.json",
+      "projections": [
+        {
+          "top": 256,
+          "actual": 256,
+          "unique_full12": 256,
+          "unique_C12": 22,
+          "unique_C8": 5
+        },
+        {
+          "top": 1024,
+          "actual": 1024,
+          "unique_full12": 1024,
+          "unique_C12": 71,
+          "unique_C8": 5
+        },
+        {
+          "top": 4096,
+          "actual": 4096,
+          "unique_full12": 4096,
+          "unique_C12": 202,
+          "unique_C8": 5
+        }
+      ]
+    },
+    {
+      "beam": "generated/cb1183/outputs/dev_1183100001.beam.json",
+      "projections": [
+        {
+          "top": 256,
+          "actual": 256,
+          "unique_full12": 256,
+          "unique_C12": 5,
+          "unique_C8": 1
+        },
+        {
+          "top": 1024,
+          "actual": 1024,
+          "unique_full12": 1024,
+          "unique_C12": 9,
+          "unique_C8": 1
+        },
+        {
+          "top": 4096,
+          "actual": 4096,
+          "unique_full12": 4096,
+          "unique_C12": 20,
+          "unique_C8": 1
+        }
+      ]
+    },
+    {
+      "beam": "generated/cb1183/outputs/devnull_1183150000.beam.json",
+      "projections": [
+        {
+          "top": 256,
+          "actual": 256,
+          "unique_full12": 256,
+          "unique_C12": 22,
+          "unique_C8": 5
+        },
+        {
+          "top": 1024,
+          "actual": 1024,
+          "unique_full12": 1024,
+          "unique_C12": 71,
+          "unique_C8": 5
+        },
+        {
+          "top": 4096,
+          "actual": 4096,
+          "unique_full12": 4096,
+          "unique_C12": 202,
+          "unique_C8": 5
+        }
+      ]
+    },
+    {
+      "beam": "generated/cb1183/outputs/devnull_1183150001.beam.json",
+      "projections": [
+        {
+          "top": 256,
+          "actual": 256,
+          "unique_full12": 256,
+          "unique_C12": 5,
+          "unique_C8": 1
+        },
+        {
+          "top": 1024,
+          "actual": 1024,
+          "unique_full12": 1024,
+          "unique_C12": 9,
+          "unique_C8": 1
+        },
+        {
+          "top": 4096,
+          "actual": 4096,
+          "unique_full12": 4096,
+          "unique_C12": 20,
+          "unique_C8": 1
+        }
+      ]
+    }
+  ],
+  "interpretation": "Full12 columns remain exact, but C12/C8 consumers receive only min(n,OPEN[b]) letters. Aliases carry no independent evidence and reuse their exact sealed numerical verdict."
+}

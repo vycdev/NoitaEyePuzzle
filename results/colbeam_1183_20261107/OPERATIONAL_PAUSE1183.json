@@ -1,0 +1,15 @@
+{
+  "reason": "Balance development inputs without interrupting a full-cap search",
+  "temporary_helper_source": {
+    "path": "generated/cb1183/pinned/pause_after_reap_limit.py",
+    "sha256": "3346119f7031eaa611f47e454ff77064139d510725ad7a8760f45669be18af18"
+  },
+  "action": "The next owned limit supervisor sent SIGINT only to its own controller after writing EXIT and reaped=True for its complete numerical child. The executor reaped the controller via owned exec session91044 returning130. The helper was restored byte-identical to the pinned namespace-relocated supervisor before the balanced controller launched.",
+  "completed_child_receipt": "generated/cb1183/logs/dev_1183100000_0003.monitor.json",
+  "child_seconds": 100.78736895899056,
+  "child_exit": "EXIT",
+  "reaped": true,
+  "no_search_cap_shortened": true,
+  "scientific_settings_changed": false,
+  "other_processes_touched": false
+}

@@ -36,6 +36,8 @@ def make_menu(ct,tag,seed):
  from cb1183_geometry import tree_check
  op=G/f'menu/{tag}.json'
  if op.exists():return read(op)
+ if remaining(BOUNDARY)<1210:
+  write(op,[]);write(G/f'menu/{tag}.receipt.json',dict(entries=0,missing=1024,status='UNRUN_TIME_BEFORE_WHOLE_BEAM_CAP',menu=pin(op)));return []
  b=run_beam(dict(ct=ct,seed=seed),'eye_'+tag)
  raw=list(b['raw_beam']);auth=read(G/'menu/authored.json');accepted=[]
  for e in auth:
@@ -77,7 +79,7 @@ def order(banks):
  return jobs
 
 def toff(banks,jobs):
- rows=[];fs={};totals={b:len(e)for b,(_,e)in banks.items()};cache={b:{}for b in banks}
+ rows=[];fs={};totals={b:1024 for b in banks};cache={b:{}for b in banks}
  for bank,(ct,entries)in banks.items():
   fs[bank]=[]
   for st in range(0,len(entries),64):
@@ -92,7 +94,7 @@ def toff(banks,jobs):
    f=fs[bank][i];row['filter']=f
    if f['status']=='UNSAT':row.update(status='UNSAT',source='PREFILTER1172')
    elif sig in cache[bank]:row.update(cache[bank][sig]);row['source']='IDENTICAL_C12_REPLAY'
-   elif remaining(BOUNDARY)<610:row.update(status='UNRUN',source='TIME_BEFORE_FULL600')
+   elif remaining(BOUNDARY)<730:row.update(status='UNRUN',source='TIME_BEFORE_FULL600')
    else:
     tag=f'eye_TOFFOLI19_{bank}_{i:04d}';z=call('TOFFOLI19',ct,crib(e,12),tag,600);row.update(status=z['status'],source='C12',output=pin(G/f'outputs/{tag}.json'))
     if z['status']=='SAT':row['review']=review(tag,z,ct)
@@ -102,7 +104,7 @@ def toff(banks,jobs):
  summarize('TOFFOLI19',rows,totals);return rows
 
 def pole(banks,jobs):
- rows=[];totals={b:len(e)for b,(_,e)in banks.items()};bases={};cache={b:{}for b in banks}
+ rows=[];totals={b:1024 for b in banks};bases={};cache={b:{}for b in banks};pf_cache={b:{}for b in banks}
  # Same prefix order for both arms and both parent controls. Batches contain
  # up to8 entries, with the full15s filter cap reserved per entry.
  for st in range(0,len(jobs),8):
@@ -114,15 +116,24 @@ def pole(banks,jobs):
    if bank not in bases:
     if remaining(BOUNDARY)<160:break
     bases[bank]=pole_prepare(ct,'eye_pole_'+bank)
-   indices=[i for b,i in batch if b==bank];es=[entries[i]for i in indices]
-   pf=pole_filter(ct,es,f'eye_pole_{bank}_{st:04d}',bases[bank])
-   for i,f in zip(indices,pf):filters[bank,i]=f
+   indices=[i for b,i in batch if b==bank];need=[];seen=set()
+   for i in indices:
+    sig=canon(crib(entries[i],8))
+    if sig not in pf_cache[bank]and sig not in seen:need.append(i);seen.add(sig)
+   if need:
+    es=[entries[i]for i in need]
+    if remaining(BOUNDARY)>=15*len(es)+30:
+     pf=pole_filter(ct,es,f'eye_pole_{bank}_{st:04d}',bases[bank])
+     for i,f in zip(need,pf):pf_cache[bank][canon(crib(entries[i],8))]=dict(f,first_menu_index=i)
+   for i in indices:
+    sig=canon(crib(entries[i],8))
+    if sig in pf_cache[bank]:filters[bank,i]=pf_cache[bank][sig]
   for bank,i in batch:
    ct,entries=banks[bank];e=entries[i];row=dict(bank=bank,index=i,id=e['id']);sig=canon(crib(e,12));key=canon(crib(e,8));f=filters.get((bank,i))
    if f is None:row.update(status='UNRUN',source='TIME_BEFORE_PREFILTER')
    elif f['status']=='UNSAT':row.update(status='UNSAT',source='POLE_PREFILTER',filter=f)
    elif key in cache[bank]:row.update(cache[bank][key]);row['source']='IDENTICAL_C8_REPLAY';row['filter']=f
-   elif remaining(BOUNDARY)<625:row.update(status='UNRUN',source='TIME_BEFORE_FULL615',filter=f)
+   elif remaining(BOUNDARY)<745:row.update(status='UNRUN',source='TIME_BEFORE_FULL615',filter=f)
    else:
     tag=f'eye_POLEFIX17_{bank}_{i:04d}';z=call('POLEFIX17',ct,crib(e,8),tag,600);row.update(status=z['status'],source='C8',filter=f,output=pin(G/f'outputs/{tag}.json'))
     if z['status']=='SAT':row['review']=review(tag,z,ct)
