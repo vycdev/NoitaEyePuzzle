@@ -1,3 +1,13 @@
+<!-- BEGIN_DAILY_STEP1167 -->
+## Daily summary — November 7, 2026, step 1167
+
+We are testing a faster search for puzzle rules based on movement around a ring of 83 symbols.
+The new search reuses one successor choice whenever the same letter returns.
+We will check complete small puzzles and fresh practice messages before drawing conclusions.
+The real Eye messages will remain unopened until a separate written plan is saved and pushed.
+The earlier results from steps 1160 and 1162 have been added to the shared record.
+<!-- END_DAILY_STEP1167 -->
+
 <!-- BEGIN_DAILY_STEP1164 -->
 ## Daily summary — November 7, 2026, step 1164
 
@@ -26246,3 +26256,28 @@ Chronological bank controls are in progress. Eye input remains sealed.
 
 NEXT: Freeze and validate failed-minus-closed commutation-square counts on a fresh passage-count-matched synthetic cohort before rebuilding COPYSTRUCT2.
 <!-- END_STEP1164 -->
+
+
+<!-- FOLDED1167 step1160_IDEAS_ROWS.md 4903955d17eae40661701dfc8aabf2b3da753a3dc14d0e21953072f991aae9ca -->
+# Step1160 PBANK2 Tier1 rows
+
+|Date|Tier|Idea|Result|Evidence|
+|---|---|---|---|---|
+|2026-11-07|1|P_ECHO paid unknown letter banks R1/R2|R2/C49 GATE_PASS 4/4; Eye SAT/UNSAT/CAPPED/unrun=0/0/1/0; run=1/1; parent nulls SAT/UNSAT/CAPPED/unrun=0/0/4/0; run=4/4; iid SAT/UNSAT/CAPPED/unrun=0/8/0/0; run=8/8; conditioned SAT/UNSAT/CAPPED/unrun=0/0/8/0; run=8/8. R1 fallback budgets were stage-limited. No readable Eye text.|[PBANK2](../PBANK2_20261107.md)|
+|2026-11-07|1|P_PAIR paid unknown letter banks R1/R2|R2/C49 GATE_PASS 4/4; Eye SAT/UNSAT/CAPPED/unrun=0/0/1/0; run=1/1; parent nulls SAT/UNSAT/CAPPED/unrun=0/0/4/0; run=4/4; iid SAT/UNSAT/CAPPED/unrun=0/8/0/0; run=8/8; conditioned SAT/UNSAT/CAPPED/unrun=0/0/8/0; run=8/8. R1 fallback budgets were stage-limited. No readable Eye text.|[PBANK2](../PBANK2_20261107.md)|
+
+Both clocks recovered all four fresh planted texts exactly when given the first 49 characters of each message. The Eye legality tests and all controls are reported with capped and unrun calls kept explicit; no readable Eye text appeared.
+
+
+
+<!-- FOLDED1167 step1162_IDEAS_ROWS.md 5100bb41f6bb8da6e2d9ce15e041ab8079b6f933cf4234c6cd4dcac20e71820d -->
+No readable Eye plaintext appeared; every complete decoder return re-encrypted its full packet exactly. The corrected own-child monitor enabled the synthetic ladder and one frozen Eye legality run; the results below distinguish settled conditions from caps.
+
+| Tier | Hypothesis | Expected observation | Test | Result | Numerical line |
+|---|---|---|---|---|---|
+| 1 | A shared free glyph naming can rescue AFFINE17 or PROJECTIVE13. | A validated physical decoder or exact every-naming rejection. | Two reduced oracle suites, frozen N0/C24/C12/R ladder, fresh component or recovery gate and Eye legality. | UNCLEAR | Control suites 40/40 each; winner BITSET; L* None; Eye AFFINE17 CAPPED, PROJECTIVE13 CAPPED. |
+| 1 | The 18 detected copy relations admit one common affine coordinate chart. | An injective F83 witness or finite contradiction. | True/false controls, exact 82 multiplier traces plus CP fallback, planted and frozen Eye passages. | NOTHING | Eye UNSAT; detected 18; parent-null counts {'CAPPED': 0, 'SAT': 0, 'UNRUN': 0, 'UNSAT': 4}; random UNSAT 0/16. Conditional equal-word model only. |
+
+Detailed report: notes/AFFNAME2_20261107.md. Receipts: results/affname2_1162_20261107/. No new cipher SIGNAL or shared-ledger edits.
+
+NEXT: Build and validate stronger free-naming propagation on fresh AFFINE17 synthetic plants, starting with the frozen C24 first-plant wall and independent matching constraints.
