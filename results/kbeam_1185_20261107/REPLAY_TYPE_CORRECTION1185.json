@@ -1,0 +1,11 @@
+{
+  "initial_check": "Stage4 null-seed replay compared the constructor's in-memory tuple-valued run records with their JSON list representation and failed an equality assertion.",
+  "affected_function": "scripts/kb1185_replay.py: parent_null seed verification",
+  "correction": "Serialize the complete regenerated null object with the original sorted, indented JSON writer and compare its bytes with the sealed input file, including the trailing newline.",
+  "original_sealed_inputs_changed": false,
+  "generator_changed": false,
+  "solver_changed": false,
+  "selected_outputs_changed": false,
+  "primary_verdicts_changed": false,
+  "scope": "Representation-only verifier correction; canonical byte regeneration must pass before final PASS is recorded. The original failed attempt remains in CLOCK1185 and the execution transcript."
+}

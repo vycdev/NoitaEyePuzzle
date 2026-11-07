@@ -48,6 +48,8 @@ def main():
   else:
    ip=G/f'inputs/{op.stem}.json';x=read(ip);m=x['model'];ct=x['ciphertext']
    for w in o['witnesses']:
+    assert x.get('supplied') is None or w['naming']==x['supplied']
+    assert x.get('fixed_h') is None or w['h']==x['fixed_h']
     assert physical(m,w['plaintext'],w['naming'],w['h'])==ct;returned+=1;characters+=sum(map(len,ct))
   files.append(dict(output=pin(op),input=pin(ip),witnesses=len(o['witnesses'])))
  # Public source/key replay from committed task code and explicit seeds.
@@ -87,6 +89,9 @@ def main():
   actual=pin(p['path']);ok=actual==p
   if not ok:assert p['path']=='scripts/kb1185_limit.py' and actual in amend['code']
   pins.append(dict(path=p['path'],original_preserved=ok,documented_prepilot_amendment=not ok))
+ for p in read(R/'FREEZE1185.json')['code']:assert pin(p['path'])==p
+ assert pin(read(R/'REPLAY_FREEZE1185.json')['code']['path'])==read(R/'REPLAY_FREEZE1185.json')['code']
+ assert pin(read(R/'LM_FREEZE1185.json')['table']['path'])==read(R/'LM_FREEZE1185.json')['table']
  # All local generated inputs remain byte-identical to committed input seals.
  for doc in ('DEV_INPUT_SEAL1185.json','LEGALITY_INPUT_SEAL1185.json'):
   for r in read(R/doc)['rows']:assert pin(r['input']['path'])==r['input']
@@ -96,7 +101,7 @@ def main():
  for r in read(R/'LEGALITY_INPUT_SEAL1185.json')['rows']:
   if r['kind']=='Eye':continue
   old=read(ROOT/r['input']['path'])
-  if r['kind']=='parent':assert parent_null(eye,r['seed'])==old
+  if r['kind']=='parent':assert (json.dumps(parent_null(eye,r['seed']),sort_keys=True,indent=2,allow_nan=False)+'\n').encode()==(ROOT/r['input']['path']).read_bytes()
   else:assert random_packet(r['seed'],r['kind']=='opening')==old['ciphertext']
   null_replay.append(dict(kind=r['kind'],case=r['case'],seed=r['seed']))
  write(R/'REPLAY1185.json',dict(status='PASS',returned_keys=returned,emitted_characters=characters,key_files=files,dev_seed_replay=replayed,null_seed_replay=null_replay,historical_pins=pins,method='Independent inverse-action card movement; no call into beam or CP encrypter.',public_model_checks=model_checks,no_new_Eye_decode=True));clock('stage4_replay_complete',returned_keys=returned,emitted_characters=characters)
