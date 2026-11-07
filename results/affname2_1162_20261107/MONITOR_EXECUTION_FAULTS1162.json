@@ -1,6 +1,6 @@
 {
-  "execution_faults": 2,
-  "reason": "Fallback self-report timer was armed unnecessarily in libproc mode and remained active through interpreter finalization. Valid UNSAT files preceded SIGALRM(-14)exits; these calls remainCAPPED,andcontrolsare replayedafteralarmdisarmfix. No actualEye input accessed.",
+  "execution_faults": 3,
+  "reason": "Unnecessary fallback SIGALRMtimer inlibprocmode: two control exits after validUNSAT files and originalPROJECTIVE13coordinate call withoutoutput. All3CAPPED; zero wrongverdicts. Disabledtimerinlibproc/disarmedonshutdown; finalpreflights/controls passed; coordinatecondition settledbybothcompanions. Earliermemorycapcommentary was incorrect: originalexit=-14,peak203915264bytes.",
   "rows": [
     {
       "child": {
@@ -139,6 +139,49 @@
       },
       "result": {
         "raw_written_status": "UNSAT",
+        "reason": "SIGALRM_EXECUTION_FAULT",
+        "status": "CAPPED"
+      }
+    },
+    {
+      "child": {
+        "attempt": 0,
+        "cap_seconds": 600,
+        "command": [
+          "/Users/vycdev/eyeloop/venv/bin/python",
+          "/Users/vycdev/code/NoitaEyePuzzle-lane2/scripts/af1162_limit.py",
+          "600",
+          "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/af1162/outputs/PROJECTIVE13_AFFCOORD_plant0_0_monitor.json",
+          "/Users/vycdev/code/NoitaEyePuzzle-lane2/scripts/af1162_coord_exact.py",
+          "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/af1162/inputs/PROJECTIVE13_AFFCOORD_plant0.json",
+          "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/af1162/outputs/PROJECTIVE13_AFFCOORD_plant0.json"
+        ],
+        "log": {
+          "bytes": 315,
+          "path": "generated/af1162/outputs/PROJECTIVE13_AFFCOORD_plant0_0.log",
+          "sha256": "1fab4dbf49193dd1185b6e748f1a8e8989f35288fb7041d40b328b21e33b7eef"
+        },
+        "monitor_receipt": {
+          "cap_seconds": 600.0,
+          "memory_cap_bytes": 6442450944,
+          "monitor": "libproc",
+          "peak_rss_bytes": 203915264,
+          "reaped": true,
+          "reason": null,
+          "returncode": -14,
+          "samples": 852,
+          "self_report_peak_bytes": 203915264,
+          "short_reads": 1,
+          "wait4_ru_maxrss_bytes": 203915264,
+          "wall_seconds": 324.5983754580375
+        },
+        "returncode": 242,
+        "tag": "PROJECTIVE13_AFFCOORD_plant0",
+        "wall_seconds": 324.75586795900017
+      },
+      "output": null,
+      "result": {
+        "raw_written_status": null,
         "reason": "SIGALRM_EXECUTION_FAULT",
         "status": "CAPPED"
       }
