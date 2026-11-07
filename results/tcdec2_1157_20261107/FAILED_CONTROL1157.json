@@ -1,0 +1,50 @@
+{
+  "actual": "CAPPED",
+  "case": 3,
+  "case_receipt": {
+    "case": 3,
+    "crib": "two",
+    "exact_key_set_agreement": false,
+    "expected_solutions": 1,
+    "input": {
+      "bytes": 432,
+      "path": "generated/tc1157/inputs/control3.json",
+      "sha256": "4c20345ab542a687767d8fc1b9a02f6f02760b2d2a5e6ae7cc68fad856a36e4f"
+    },
+    "n": 5,
+    "output": {
+      "bytes": 1755,
+      "path": "generated/tc1157/outputs/control3.json",
+      "sha256": "4c9471dd80cd8a90570146ec8561096a52f09b7d190dc0fdc5bbc792e7def682"
+    },
+    "receipt": {
+      "cap_seconds": 95,
+      "child_pid": 12537,
+      "command": [
+        "/Users/vycdev/code/NoitaEyePuzzle/generated/tc1157/native1157",
+        "/Users/vycdev/code/NoitaEyePuzzle/generated/tc1157/inputs/control3.json",
+        "/Users/vycdev/code/NoitaEyePuzzle/generated/tc1157/outputs/control3.json"
+      ],
+      "killed": false,
+      "log": {
+        "bytes": 72,
+        "path": "generated/tc1157/tmp/control3.log",
+        "sha256": "d041eb9525cc06af2498528fc77a2fd54214a382310489b4c3c2514c3792156d"
+      },
+      "peak_rss_bytes": 143785984,
+      "reaped": true,
+      "returncode": 0,
+      "seconds": 90.20651649998035,
+      "solver_memory_cap_MiB": 6144,
+      "status": "CAPPED",
+      "tag": "control3"
+    },
+    "returned_solutions": 0,
+    "seconds": 90.171453958,
+    "status": "CAPPED"
+  },
+  "expected": "SAT with complete identical key set of one key",
+  "mathematical_counterexample": false,
+  "reason": "Five-site two-cell-prefix control timed out at its unchanged 90-second input cap. The required exact verdict/key-set agreement was not achieved. Owner task failure rule stops further decoder calls before full-size development, plants, gate or Eye input.",
+  "status": "FAILED_CONTROL"
+}

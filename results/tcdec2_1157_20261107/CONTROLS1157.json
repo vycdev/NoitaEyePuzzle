@@ -1,0 +1,186 @@
+{
+  "disabled_mutant": "NOT_RUN_STOP_RULE",
+  "faults": "NOT_RUN_STOP_RULE",
+  "historical": {
+    "bytes": 5042,
+    "path": "results/tcdec_1154_20261106/CONTROLS1154.json",
+    "sha256": "5edc85fd4c741b52748cf800d70d776da675591411c238ddc3ae4d5b7f185f40"
+  },
+  "implementation": {
+    "bytes": 12018,
+    "path": "scripts/tc1157_native.cpp",
+    "sha256": "860d8ab3ece618bf9d6c88e885891e7c3c2aa9bf4184c9e3e952b99da505d40b"
+  },
+  "packets": [
+    {
+      "case": 0,
+      "crib": "full",
+      "exact_key_set_agreement": true,
+      "expected_solutions": 1,
+      "input": {
+        "bytes": 549,
+        "path": "generated/tc1157/inputs/control0.json",
+        "sha256": "d57519b72a01283e39a81aad336dd073dc08a008b88535d11d6766c3452c4345"
+      },
+      "n": 4,
+      "output": {
+        "bytes": 2153,
+        "path": "generated/tc1157/outputs/control0.json",
+        "sha256": "5c948b2d23499f9cacbaad7454e9605ed43f3189949b0cbbfe5dfd07fc80c089"
+      },
+      "receipt": {
+        "cap_seconds": 95,
+        "child_pid": 12455,
+        "command": [
+          "/Users/vycdev/code/NoitaEyePuzzle/generated/tc1157/native1157",
+          "/Users/vycdev/code/NoitaEyePuzzle/generated/tc1157/inputs/control0.json",
+          "/Users/vycdev/code/NoitaEyePuzzle/generated/tc1157/outputs/control0.json"
+        ],
+        "killed": false,
+        "log": {
+          "bytes": 65,
+          "path": "generated/tc1157/tmp/control0.log",
+          "sha256": "c8ab5f8fab347916de61521af08925afa6373dd2c78a9649839b51e6747a1f0b"
+        },
+        "peak_rss_bytes": 48496640,
+        "reaped": true,
+        "returncode": 0,
+        "seconds": 0.6715111669618636,
+        "solver_memory_cap_MiB": 6144,
+        "status": "SAT",
+        "tag": "control0"
+      },
+      "returned_solutions": 1,
+      "seconds": 0.3451265,
+      "status": "SAT"
+    },
+    {
+      "case": 1,
+      "crib": "none",
+      "exact_key_set_agreement": true,
+      "expected_solutions": 1,
+      "input": {
+        "bytes": 348,
+        "path": "generated/tc1157/inputs/control1.json",
+        "sha256": "ab25c90d685cdee13b1489abc4a1199021934bcd096404e75b419d889ed37f2d"
+      },
+      "n": 4,
+      "output": {
+        "bytes": 2205,
+        "path": "generated/tc1157/outputs/control1.json",
+        "sha256": "05d7b72f3a1cfd3aed45c345b67ff995d80ea7e70c97a6070f30d121c2a47a50"
+      },
+      "receipt": {
+        "cap_seconds": 95,
+        "child_pid": 12456,
+        "command": [
+          "/Users/vycdev/code/NoitaEyePuzzle/generated/tc1157/native1157",
+          "/Users/vycdev/code/NoitaEyePuzzle/generated/tc1157/inputs/control1.json",
+          "/Users/vycdev/code/NoitaEyePuzzle/generated/tc1157/outputs/control1.json"
+        ],
+        "killed": false,
+        "log": {
+          "bytes": 66,
+          "path": "generated/tc1157/tmp/control1.log",
+          "sha256": "13d43df9a38292dc66504d1dfc6f48578bce4e45806b0dc96faf665139d4d1c8"
+        },
+        "peak_rss_bytes": 210124800,
+        "reaped": true,
+        "returncode": 0,
+        "seconds": 81.70906737499172,
+        "solver_memory_cap_MiB": 6144,
+        "status": "SAT",
+        "tag": "control1"
+      },
+      "returned_solutions": 1,
+      "seconds": 81.678498584,
+      "status": "SAT"
+    },
+    {
+      "case": 2,
+      "crib": "full",
+      "exact_key_set_agreement": true,
+      "expected_solutions": 1,
+      "input": {
+        "bytes": 585,
+        "path": "generated/tc1157/inputs/control2.json",
+        "sha256": "a1eac55d05261a899e7ef4164c3d23a3313c14a7254d2febaefe4ed790e1f389"
+      },
+      "n": 5,
+      "output": {
+        "bytes": 2224,
+        "path": "generated/tc1157/outputs/control2.json",
+        "sha256": "4198f6735cdbac71486e6cfa53020e7f5ad0dc77705904a1a98fe8718e9174e7"
+      },
+      "receipt": {
+        "cap_seconds": 95,
+        "child_pid": 12534,
+        "command": [
+          "/Users/vycdev/code/NoitaEyePuzzle/generated/tc1157/native1157",
+          "/Users/vycdev/code/NoitaEyePuzzle/generated/tc1157/inputs/control2.json",
+          "/Users/vycdev/code/NoitaEyePuzzle/generated/tc1157/outputs/control2.json"
+        ],
+        "killed": false,
+        "log": {
+          "bytes": 65,
+          "path": "generated/tc1157/tmp/control2.log",
+          "sha256": "95a141e77a922406f14cbbc7b6d343e451c2d6f6763eb3594a4e9b03874c1c5f"
+        },
+        "peak_rss_bytes": 59604992,
+        "reaped": true,
+        "returncode": 0,
+        "seconds": 1.439110959006939,
+        "solver_memory_cap_MiB": 6144,
+        "status": "SAT",
+        "tag": "control2"
+      },
+      "returned_solutions": 1,
+      "seconds": 1.412564958,
+      "status": "SAT"
+    },
+    {
+      "case": 3,
+      "crib": "two",
+      "exact_key_set_agreement": false,
+      "expected_solutions": 1,
+      "input": {
+        "bytes": 432,
+        "path": "generated/tc1157/inputs/control3.json",
+        "sha256": "4c20345ab542a687767d8fc1b9a02f6f02760b2d2a5e6ae7cc68fad856a36e4f"
+      },
+      "n": 5,
+      "output": {
+        "bytes": 1755,
+        "path": "generated/tc1157/outputs/control3.json",
+        "sha256": "4c9471dd80cd8a90570146ec8561096a52f09b7d190dc0fdc5bbc792e7def682"
+      },
+      "receipt": {
+        "cap_seconds": 95,
+        "child_pid": 12537,
+        "command": [
+          "/Users/vycdev/code/NoitaEyePuzzle/generated/tc1157/native1157",
+          "/Users/vycdev/code/NoitaEyePuzzle/generated/tc1157/inputs/control3.json",
+          "/Users/vycdev/code/NoitaEyePuzzle/generated/tc1157/outputs/control3.json"
+        ],
+        "killed": false,
+        "log": {
+          "bytes": 72,
+          "path": "generated/tc1157/tmp/control3.log",
+          "sha256": "d041eb9525cc06af2498528fc77a2fd54214a382310489b4c3c2514c3792156d"
+        },
+        "peak_rss_bytes": 143785984,
+        "reaped": true,
+        "returncode": 0,
+        "seconds": 90.20651649998035,
+        "solver_memory_cap_MiB": 6144,
+        "status": "CAPPED",
+        "tag": "control3"
+      },
+      "returned_solutions": 0,
+      "seconds": 90.171453958,
+      "status": "CAPPED"
+    }
+  ],
+  "remaining_packets": "NOT_RUN_STOP_RULE",
+  "status": "FAILED_CONTROL"
+}

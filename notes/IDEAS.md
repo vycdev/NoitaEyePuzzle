@@ -1,11 +1,11 @@
 <!-- BEGIN_DAILY_STEP1157 -->
 ## Daily summary — November 7, 2026, step 1157
 
-We are testing a card puzzle search that stores each clock state separately.
-The new search will first be checked against complete small examples and a practice message.
-Fresh artificial messages will measure how many supplied opening letters are needed if that practice search succeeds.
-No readable Eye text has appeared in this run, and the real messages remain unopened until the final freeze.
-The next step is to check the search and measure its memory use before releasing any recovery test.
+We built a card puzzle search that stores the card state separately at every clock.
+It reproduced the complete answers to three small practice puzzles, but the fourth search ran out of its allowed time.
+The required stop rule kept the full message trials, recovery test, and real message search unrun.
+No readable Eye text appeared, and the real message input stayed unopened.
+The next task is to replace the slow state connections and pass the small puzzle checks before testing full messages.
 <!-- END_DAILY_STEP1157 -->
 
 <!-- BEGIN_DAILY_STEP1154 -->
@@ -26083,3 +26083,15 @@ The one-rotor odometer recovered legal wirings with the full plaintext and input
 |Tier1 /1155-FORWARD_R1_NONE_CIPHERTEXT|Unknown-key rotor decoder ladder on fresh paired plaintext-tree prose plants,45s/call.|UNCLEAR / K2WALL; no R2/gate; L*unestablished.|K0:2/2; K1:0/1; K2:0/1; R1_49:unrun; R1_24:unrun; R1_12:unrun; R2:unrun; [report](ROTDEC_20261107.md).|
 |Tier1 /1155-FORWARD_R2_NONE_ODOMETER|Unknown-key rotor decoder ladder on fresh paired plaintext-tree prose plants,45s/call.|UNCLEAR / K2WALL; no R2/gate; L*unestablished.|K0:0/1; K1:0/1; K2:0/1; R1_49:unrun; R1_24:unrun; R1_12:unrun; R2:unrun; [report](ROTDEC_20261107.md).|
 |Tier1 /1155-UNGATED|Exact copied-source/prefix/full mechanical legality for7COUNT-cleared rotor classes; one pushed freeze and framed cache import.|UNCLEAR / 105Eye/parent CAPPED; no readable text, gate or class exclusion.|21Eye +84parent calls; random rates explicitly unsettled/unrun; [receipts](../results/rotdec_1155_20261107/EYE_VERDICTS1155.json).|
+
+
+<!-- BEGIN_STEP1157 -->
+## Step1157 — Lazy TC4 clock states
+
+| Tier / ID | Hypothesis and test | Result and numbers | Scope / receipt |
+|---|---|---|---|
+| Tier1 /1157-TCDEC2-LOCAL-STATES | Remove fixed rotation and connect explicit clock card arrays by four local canonical swap constraints; require all six frozen reduced key sets, both proved faults and the disabled-rule mutant before full-size recovery. | UNCLEAR / FAILED_CONTROL: first3 complete singleton key sets agree; fourth five-site two-cell-prefix call CAPPED at90.171s /147,614decisions; final2packets,2faults,1mutant unrun. Maximum RSS200.391MiB under6144MiB child budget. | [Report](TCDEC2_20261107.md); [controls](../results/tcdec2_1157_20261107/CONTROLS1157.json). No semantic counterexample, cipher exclusion, new SIGNAL, or gate credit. |
+| Tier1 /1157-TCDEC2-RELEASE | Full-size TRAIN pilots, fresh opening-crib ladder, conditional gate and one frozen Eye legality run, contingent on the required exact controls. | NOT_RELEASED by explicit FAILED_CONTROL stop: development0/2; all rungs unrun; L*unestablished; gate0/4; Eye0calls; random0/8; parentnull0/4. | All input/output seals remain synthetic-only; no Eye read/hash, planted1157case, production freeze, template sweep or request draft. |
+
+NEXT: Replace array-theory swap links with finite-site bit-vector state constraints and validate the five-site two-cell-prefix control before any full-size recovery.
+<!-- END_STEP1157 -->
