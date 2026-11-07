@@ -23,7 +23,7 @@ def rank_map(name,h):
 def replay(name,key,sigma,pt,config=None):
  assert sorted(sigma)==list(range(83))
  if config:
-  assert key['period'] in config['periods'] and key['rank'] in range(16) and key['multiplier'] in config['multipliers'] and len(key['offsets'])==9 and all(x in config['offsets'] for x in key['offsets'])
+  assert key['period'] in config['periods'] and key['rank'] in range(16) and key['multiplier'] in config['multipliers'] and key.get('power',5) in config.get('powers',[5]) and len(key['offsets'])==9 and all(x in config.get('body_offsets',[config['offsets']]*9)[b] for b,x in enumerate(key['offsets']))
   P=key['period'];K=key['rank'];u=key['multiplier'];oo=key['offsets']
  else:assert key in range(16);P=DESIGNS[name];K=key;u=1;oo=[0]*9
  out=[]
@@ -31,7 +31,7 @@ def replay(name,key,sigma,pt,config=None):
   rr=[]
   for t,a in enumerate(row):
    assert 0<=a<27
-   j=(t if t<49 else t-ALIGN[b]+oo[b])%P;p=rank_map(name,j+P*K);z=p[u*pow(a+1,5,83)%83]
+   j=(t if t<49 else t-ALIGN[b]+oo[b])%P;p=rank_map(name,j+P*K);z=p[u*pow(a+1,key.get('power',5),83)%83]
    if t>=49 and b:
     e=2*b+1
     while math.gcd(e,82)!=1:e+=1
@@ -54,7 +54,7 @@ def main():
  for p in sorted((G/'answers').glob('*.json')):
   a=read(p)
   if 'wide' not in a:continue
-  cfg=read(R/'W_MODEL1176.json') if a['wide'] else None
+  cfg=a.get('config',read(R/'W_INITIAL_MODEL1176.json') if (R/'W_INITIAL_MODEL1176.json').exists() else read(R/'W_MODEL1176.json')) if a['wide'] else None
   assert replay(a['name'],a['key'],a['sigma'],a['plaintext'],cfg)==a['ciphertext']
   assert a['sigma']==naming_draw(a['seed'])
   if a['wide']:

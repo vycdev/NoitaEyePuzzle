@@ -7,18 +7,20 @@ No language score, plaintext source or copy equality enters this decoder.
 from pw1176_common import *
 class Cap(Exception):pass
 def legal(config,key):
- return key['period'] in config['periods'] and key['rank'] in range(16) and key['multiplier'] in config['multipliers'] and len(key['offsets'])==9 and all(o in config['offsets'] for o in key['offsets'])
+ return key['period'] in config['periods'] and key['rank'] in range(16) and key['multiplier'] in config['multipliers'] and key.get('power',5) in config.get('powers',[5]) and len(key['offsets'])==9 and all(o in config.get('body_offsets',[config['offsets']]*9)[b] for b,o in enumerate(key['offsets']))
 def draw_key(seed,config):
- r=random.Random(seed);return dict(period=r.choice(config['periods']),rank=r.randrange(16),multiplier=r.choice(config['multipliers']),offsets=[r.choice(config['offsets']) for _ in range(9)])
+ r=random.Random(seed);out=dict(period=r.choice(config['periods']),rank=r.randrange(16),multiplier=r.choice(config['multipliers']))
+ if 'powers' in config:out['power']=r.choice(config['powers'])
+ out['offsets']=[r.choice(config.get('body_offsets',[config['offsets']]*9)[b]) for b in range(9)];return out
 def phase_w(key,b,t):return (t if t<49 else t-ALIGN[b]+key['offsets'][b])%key['period']
 def rawperm(name,h,independent=False):
  P=DESIGNS[name];f=independent_permutation if independent else permutation;return f(name,h%P,h//P)
 _TABLE_CACHE={}
 def table_w(config,key,b,t,independent=False):
- j=phase_w(key,b,t);cachekey=(config['base'],key['period'],key['rank'],key['multiplier'],j,b if t>=49 else 0,t>=49,independent)
+ j=phase_w(key,b,t);cachekey=(config['base'],key['period'],key['rank'],key['multiplier'],key.get('power',5),j,b if t>=49 else 0,t>=49,independent)
  if cachekey in _TABLE_CACHE:return _TABLE_CACHE[cachekey]
  p=rawperm(config['base'],j+key['period']*key['rank'],independent);C=chart(b)
- out=tuple((lambda z:z if t<49 else C[z])(p[(key['multiplier']*pow(a+1,5,83))%83]) for a in range(27))
+ out=tuple((lambda z:z if t<49 else C[z])(p[(key['multiplier']*pow(a+1,key.get('power',5),83))%83]) for a in range(27))
  if len(_TABLE_CACHE)>=16384:_TABLE_CACHE.clear()
  _TABLE_CACHE[cachekey]=out;return out
 def physical_w(config,key,sigma,pt):
@@ -28,7 +30,7 @@ def physical_w(config,key,sigma,pt):
  for b,row in enumerate(pt):
   rr=[]
   for t,a in enumerate(row):
-   j=(t if t<49 else t-ALIGN[b]+key['offsets'][b])%key['period'];p=rawperm(config['base'],j+key['period']*key['rank'],True);z=p[key['multiplier']*pow(a+1,5,83)%83]
+   j=(t if t<49 else t-ALIGN[b]+key['offsets'][b])%key['period'];p=rawperm(config['base'],j+key['period']*key['rank'],True);z=p[key['multiplier']*pow(a+1,key.get('power',5),83)%83]
    if t>=49 and b:
     e=next(v for v in range(2*b+1,332) if math.gcd(v,82)==1);z=(pow((z+3*b)%83,e,83)+b*b)%83
    rr.append(sigma[z])
@@ -38,7 +40,7 @@ def configure_source(src,config,key):
  # The unchanged finite-window constructor needs an indexable public map table.
  src.phase=lambda name,b,t:b*200+t
  def value0(name,site,x):
-  b,t=site;j=phase_w(key,b,t);return rawperm(config['base'],j+key['period']*key['rank'])[key['multiplier']*x%83]
+  b,t=site;j=phase_w(key,b,t);a=B.index(x);return rawperm(config['base'],j+key['period']*key['rank'])[key['multiplier']*pow(a+1,key.get('power',5),83)%83]
  src.value=value0
  src.encode=lambda name,sk,pt:[[table_w(config,key,b,t)[a] for t,a in enumerate(row)] for b,row in enumerate(pt)]
  src.independent_encode=lambda name,sk,pt:physical_w(config,key,list(range(83)),pt)
@@ -66,16 +68,17 @@ def decode_w(config,ct,crib=None,sigma=None,supplied=None,seconds=895,first_deat
   check();nodes+=1
   if b==len(ct):return k.copy()|dict(offsets=k['offsets'].copy()),matching(dom)
   if len(ct[b])<=49:return visit(k,b+1,dom)
-  for o in ([supplied['offsets'][b]] if supplied is not None else config['offsets']):
+  for o in ([supplied['offsets'][b]] if supplied is not None else config.get('body_offsets',[config['offsets']]*9)[b]):
    k['offsets'][b]=o;dd=propagate(dom,obs(k,b,49,len(ct[b])))
    if dd is not None:
     found=visit(k,b+1,dd)
     if found is not None:return found
   return None
  try:
-  gs=[(supplied['period'],supplied['rank'],supplied['multiplier'])] if supplied is not None else itertools.product(config['periods'],range(16),config['multipliers'])
-  for P,k,u in gs:
+  gs=[(supplied['period'],supplied['rank'],supplied['multiplier'],supplied.get('power',5))] if supplied is not None else itertools.product(config['periods'],range(16),config['multipliers'],config.get('powers',[5]))
+  for P,k,u,e in gs:
    check();mechanical+=1;kk=dict(period=P,rank=k,multiplier=u,offsets=[0]*9)
+   if 'powers' in config:kk['power']=e
    # These cells do not depend on any local offset. Propagate them once.
    observations=[]
    for b,row in enumerate(ct):observations.extend(obs(kk,b,0,min(49,len(row))))

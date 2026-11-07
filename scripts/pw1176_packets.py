@@ -13,7 +13,9 @@ def plant(name,seed,book,tag,wide=False,seconds=110):
  rr=src.construct(name,book,skey,seed,seconds,str(base));assert rr['verdict']=='WITNESS',rr
  x=read(base);replay=G/f'answers/source_replay_{tag}.json';rr2=src.construct(name,book,skey,seed,seconds,str(replay));assert rr2['verdict']=='WITNESS';y=read(replay);assert x['plaintext']==y['plaintext'] and x['windows']==y['windows']
  ct=w.physical_w(config,key,sig,x['plaintext']) if wide else physical(name,k,sig,x['plaintext'])
- x.update(name=name,key=key,sigma=sig,ciphertext=ct,seed=seed,book=book,wide=wide);ap=G/f'answers/{tag}.json';ip=G/f'inputs/packet_{tag}.json';write(ap,x);write(ip,dict(name=name,ct=ct))
+ x.update(name=name,key=key,sigma=sig,ciphertext=ct,seed=seed,book=book,wide=wide)
+ if wide:x['config']=config
+ ap=G/f'answers/{tag}.json';ip=G/f'inputs/packet_{tag}.json';write(ap,x);write(ip,dict(name=name,ct=ct))
  return dict(status='PASS',seed=seed,book=book,answer=pin(ap),input=pin(ip),source=rr,seed_replayed=True)
 def null(parent,seed):
  a=parent_null(parent,seed);b=parent_null(parent,seed);assert a==b and a['status']=='PASS';return a|dict(seed_replayed=True)
@@ -30,7 +32,7 @@ def grade_row(row,packet,wide=False):
  a=read(ROOT/packet['answer']['path']);o=read(ROOT/row['output']['path'])
  if not wide:return grade(o,a)
  import pw1176_wide as w
- cfg=read(R/'W_MODEL1176.json');assert w.physical_w(cfg,o['key'],o['sigma'],o['plaintext'])==a['ciphertext'];assert w.physical_w(cfg,a['key'],a['sigma'],a['plaintext'])==a['ciphertext']
+ cfg=a.get('config',read(R/'W_INITIAL_MODEL1176.json') if (R/'W_INITIAL_MODEL1176.json').exists() else read(R/'W_MODEL1176.json'));assert w.physical_w(cfg,o['key'],o['sigma'],o['plaintext'])==a['ciphertext'];assert w.physical_w(cfg,a['key'],a['sigma'],a['plaintext'])==a['ciphertext']
  correct=sum(x==y for x,y in zip(sum(o['plaintext'],[]),sum(a['plaintext'],[])))
  return dict(success=correct>=1007,correct=correct,exact_plaintext=correct==1027,residual_differences=1027-correct,residual_equivalence_certified=True,exact_reencryption=True,proof='Two legal complete puzzle keys emit exactly the same complete ciphertext.')
 if __name__=='__main__':

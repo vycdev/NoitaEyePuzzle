@@ -20,9 +20,15 @@ def child(script,args,cap,tag,memory=6*1024**3):
  raise RuntimeError('All own-child memory monitors failed')
 def call(spec,cap,tag,wide=False):
  ip=G/f'inputs/{tag}.json';op=G/f'outputs/{tag}.json';assert not op.exists(),tag
- write(ip,spec|dict(seconds=cap-5));m=child('scripts/pw1176_wide.py' if wide else 'scripts/m101_1175_decoder.py',[ip,op],cap,tag)
+ script='scripts/pw1176_cpp.py' if wide and spec.get('config',{}).get('engine')=='CPP' else 'scripts/pw1176_wide.py' if wide else 'scripts/m101_1175_decoder.py'
+ write(ip,spec|dict(seconds=cap-5));m=child(script,[ip,op],cap,tag)
  seal=dict(input=pin(ip),output=pin(op) if op.exists() else None,monitor=m,utc=dt.datetime.now(dt.timezone.utc).isoformat(),sealed_before_grading=True);write(R/f'SEAL_{tag}.json',seal)
  o=read(op) if op.exists() and m['reason']=='EXIT' else dict(status='CAPPED')
+ if wide:
+  from pw1176_wide import physical_w
+  if o['status']=='SAT':assert physical_w(spec['config'],o['key'],o['sigma'],o['plaintext'])==spec['ct']
+  if o.get('prefix_witness'):
+   w=o['prefix_witness'];assert physical_w(spec['config'],w['key'],w['sigma'],w['plaintext'])==prefix(spec['ct'],o['solved_horizon'])
  return {k:o.get(k) for k in ('status','seconds','solved_horizon','first_death_cell','first_death_bracket','exact_reencryption','nodes')}|dict(output=seal['output'],monitor=m)
 def checkpoint(label):
  paths=[str(p.relative_to(ROOT)) for p in (ROOT/'scripts').glob('pw1176_*')]+[str(R.relative_to(ROOT)),'notes/PHASEWIDE_20261107.md','notes/IDEAS.md','README.md','data/research-map.json','research-map.html']
