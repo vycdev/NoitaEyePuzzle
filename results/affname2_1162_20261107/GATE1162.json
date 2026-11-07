@@ -1,0 +1,975 @@
+{
+  "free_naming_authorized": [],
+  "rows": [
+    {
+      "authorizes_free_naming_Eye": false,
+      "design": "AFFINE17",
+      "gate_kind": "supplied_naming_component",
+      "grades": [
+        {
+          "certificate": "Returned alternative plaintext and legal key re-encrypt all1027symbols exactly; source witness also independently replays.",
+          "correct": 1027,
+          "exact_reencryption": true,
+          "percentage": 1.0,
+          "plaintext_unique": true,
+          "residual_equivalence_certified": true,
+          "status": "SAT",
+          "success": true,
+          "total": 1027
+        },
+        {
+          "certificate": "Returned alternative plaintext and legal key re-encrypt all1027symbols exactly; source witness also independently replays.",
+          "correct": 1027,
+          "exact_reencryption": true,
+          "percentage": 1.0,
+          "plaintext_unique": true,
+          "residual_equivalence_certified": true,
+          "status": "SAT",
+          "success": true,
+          "total": 1027
+        },
+        {
+          "certificate": "Returned alternative plaintext and legal key re-encrypt all1027symbols exactly; source witness also independently replays.",
+          "correct": 1027,
+          "exact_reencryption": true,
+          "percentage": 1.0,
+          "plaintext_unique": true,
+          "residual_equivalence_certified": true,
+          "status": "SAT",
+          "success": true,
+          "total": 1027
+        },
+        {
+          "certificate": "Returned alternative plaintext and legal key re-encrypt all1027symbols exactly; source witness also independently replays.",
+          "correct": 1027,
+          "exact_reencryption": true,
+          "percentage": 1.0,
+          "plaintext_unique": true,
+          "residual_equivalence_certified": true,
+          "status": "SAT",
+          "success": true,
+          "total": 1027
+        }
+      ],
+      "null_summary": {
+        "CAPPED": 0,
+        "SAT": 0,
+        "UNRUN": 0,
+        "UNSAT": 4
+      },
+      "nulls": [
+        {
+          "child": {
+            "attempt": 0,
+            "attempts": 1,
+            "cap_seconds": 600,
+            "command": [
+              "/Users/vycdev/eyeloop/venv/bin/python",
+              "/Users/vycdev/code/NoitaEyePuzzle-lane2/scripts/af1162_limit.py",
+              "600",
+              "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/af1162/outputs/AFFINE17_gate0_null_0_monitor.json",
+              "/Users/vycdev/code/NoitaEyePuzzle-lane2/scripts/af1162_decode.py",
+              "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/af1162/inputs/AFFINE17_gate0_null.json",
+              "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/af1162/outputs/AFFINE17_gate0_null.json"
+            ],
+            "log": {
+              "bytes": 302,
+              "path": "generated/af1162/outputs/AFFINE17_gate0_null_0.log",
+              "sha256": "e46eed3fd3490780d31d0e7018e432e7bb7d71c5e9e1cc843ab20ad44094d567"
+            },
+            "monitor_receipt": {
+              "cap_seconds": 600.0,
+              "memory_cap_bytes": 6442450944,
+              "monitor": "libproc",
+              "peak_rss_bytes": 37257216,
+              "reaped": true,
+              "reason": null,
+              "returncode": 0,
+              "samples": 2,
+              "self_report_peak_bytes": 0,
+              "short_reads": 0,
+              "wait4_ru_maxrss_bytes": 37289984,
+              "wall_seconds": 0.7918857499607839
+            },
+            "returncode": 0,
+            "tag": "AFFINE17_gate0_null",
+            "wall_seconds": 0.9374205420026556
+          },
+          "exact_independent_reencryption": false,
+          "input": {
+            "bytes": 11016,
+            "path": "generated/af1162/inputs/AFFINE17_gate0_null.json",
+            "sha256": "81f746776990d4fbd7aaf1715bbf59bddbad85dcc56646bac0eb93c6eda41e90"
+          },
+          "output": {
+            "bytes": 117,
+            "path": "generated/af1162/outputs/AFFINE17_gate0_null.json",
+            "sha256": "f05d842e5aa4e127c0ec3c66f90802aa3fb73ee0892eee290053084feb70e8ac"
+          },
+          "result": {
+            "complete": true,
+            "encoding": "BITSET",
+            "nodes": 1,
+            "seconds": 0.019880332984030247,
+            "status": "UNSAT"
+          }
+        },
+        {
+          "child": {
+            "attempt": 0,
+            "attempts": 1,
+            "cap_seconds": 600,
+            "command": [
+              "/Users/vycdev/eyeloop/venv/bin/python",
+              "/Users/vycdev/code/NoitaEyePuzzle-lane2/scripts/af1162_limit.py",
+              "600",
+              "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/af1162/outputs/AFFINE17_gate1_null_0_monitor.json",
+              "/Users/vycdev/code/NoitaEyePuzzle-lane2/scripts/af1162_decode.py",
+              "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/af1162/inputs/AFFINE17_gate1_null.json",
+              "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/af1162/outputs/AFFINE17_gate1_null.json"
+            ],
+            "log": {
+              "bytes": 300,
+              "path": "generated/af1162/outputs/AFFINE17_gate1_null_0.log",
+              "sha256": "cefafb557708d1567a6b60c5bac7f8b4e59587367a748cd87f690ace3c66f343"
+            },
+            "monitor_receipt": {
+              "cap_seconds": 600.0,
+              "memory_cap_bytes": 6442450944,
+              "monitor": "libproc",
+              "peak_rss_bytes": 442368,
+              "reaped": true,
+              "reason": null,
+              "returncode": 0,
+              "samples": 1,
+              "self_report_peak_bytes": 0,
+              "short_reads": 0,
+              "wait4_ru_maxrss_bytes": 37552128,
+              "wall_seconds": 0.4407929580193013
+            },
+            "returncode": 0,
+            "tag": "AFFINE17_gate1_null",
+            "wall_seconds": 0.5793960419832729
+          },
+          "exact_independent_reencryption": false,
+          "input": {
+            "bytes": 11015,
+            "path": "generated/af1162/inputs/AFFINE17_gate1_null.json",
+            "sha256": "cc2c043b59e11f3b3ca1002e5de3d7cf282723d017f3c03ddf9d982869dfb7b6"
+          },
+          "output": {
+            "bytes": 117,
+            "path": "generated/af1162/outputs/AFFINE17_gate1_null.json",
+            "sha256": "ec09ddb7a8f33c853a49e54249c18f66d196cc555c411eb125ad7e9905c4a7b0"
+          },
+          "result": {
+            "complete": true,
+            "encoding": "BITSET",
+            "nodes": 1,
+            "seconds": 0.018321415991522372,
+            "status": "UNSAT"
+          }
+        },
+        {
+          "child": {
+            "attempt": 0,
+            "attempts": 1,
+            "cap_seconds": 600,
+            "command": [
+              "/Users/vycdev/eyeloop/venv/bin/python",
+              "/Users/vycdev/code/NoitaEyePuzzle-lane2/scripts/af1162_limit.py",
+              "600",
+              "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/af1162/outputs/AFFINE17_gate2_null_0_monitor.json",
+              "/Users/vycdev/code/NoitaEyePuzzle-lane2/scripts/af1162_decode.py",
+              "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/af1162/inputs/AFFINE17_gate2_null.json",
+              "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/af1162/outputs/AFFINE17_gate2_null.json"
+            ],
+            "log": {
+              "bytes": 302,
+              "path": "generated/af1162/outputs/AFFINE17_gate2_null_0.log",
+              "sha256": "0d7170aef84364acc8720b382ceef11d9ed93a58827a299e6960c16be8e4c21c"
+            },
+            "monitor_receipt": {
+              "cap_seconds": 600.0,
+              "memory_cap_bytes": 6442450944,
+              "monitor": "libproc",
+              "peak_rss_bytes": 36700160,
+              "reaped": true,
+              "reason": null,
+              "returncode": 0,
+              "samples": 2,
+              "self_report_peak_bytes": 0,
+              "short_reads": 0,
+              "wait4_ru_maxrss_bytes": 37421056,
+              "wall_seconds": 0.7641561250202358
+            },
+            "returncode": 0,
+            "tag": "AFFINE17_gate2_null",
+            "wall_seconds": 0.9133754170034081
+          },
+          "exact_independent_reencryption": false,
+          "input": {
+            "bytes": 11009,
+            "path": "generated/af1162/inputs/AFFINE17_gate2_null.json",
+            "sha256": "336da9f414c029cf15e6e28f17831020e4a44344949a94d4752dabacddb2a2f1"
+          },
+          "output": {
+            "bytes": 116,
+            "path": "generated/af1162/outputs/AFFINE17_gate2_null.json",
+            "sha256": "6cf75da1daf951e4c67ac166c5e9a44af901b7e7c5aa5b6c773a7544ea1376c6"
+          },
+          "result": {
+            "complete": true,
+            "encoding": "BITSET",
+            "nodes": 1,
+            "seconds": 0.01928533404134214,
+            "status": "UNSAT"
+          }
+        },
+        {
+          "child": {
+            "attempt": 0,
+            "attempts": 1,
+            "cap_seconds": 600,
+            "command": [
+              "/Users/vycdev/eyeloop/venv/bin/python",
+              "/Users/vycdev/code/NoitaEyePuzzle-lane2/scripts/af1162_limit.py",
+              "600",
+              "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/af1162/outputs/AFFINE17_gate3_null_0_monitor.json",
+              "/Users/vycdev/code/NoitaEyePuzzle-lane2/scripts/af1162_decode.py",
+              "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/af1162/inputs/AFFINE17_gate3_null.json",
+              "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/af1162/outputs/AFFINE17_gate3_null.json"
+            ],
+            "log": {
+              "bytes": 302,
+              "path": "generated/af1162/outputs/AFFINE17_gate3_null_0.log",
+              "sha256": "c6333f706cf912cab2b24a3edba56ae681395c210901414ca4d2d0d941f45dee"
+            },
+            "monitor_receipt": {
+              "cap_seconds": 600.0,
+              "memory_cap_bytes": 6442450944,
+              "monitor": "libproc",
+              "peak_rss_bytes": 37519360,
+              "reaped": true,
+              "reason": null,
+              "returncode": 0,
+              "samples": 2,
+              "self_report_peak_bytes": 0,
+              "short_reads": 0,
+              "wait4_ru_maxrss_bytes": 37552128,
+              "wall_seconds": 0.8414155410137028
+            },
+            "returncode": 0,
+            "tag": "AFFINE17_gate3_null",
+            "wall_seconds": 0.9864278340246528
+          },
+          "exact_independent_reencryption": false,
+          "input": {
+            "bytes": 11017,
+            "path": "generated/af1162/inputs/AFFINE17_gate3_null.json",
+            "sha256": "162a00abe7273fa9f73cce448295a9603c73617c92d6f63ee083f828cd2ad475"
+          },
+          "output": {
+            "bytes": 117,
+            "path": "generated/af1162/outputs/AFFINE17_gate3_null.json",
+            "sha256": "5631605b15460091ad07dc34a9108064701ee6851763696161a4b8cc720556c8"
+          },
+          "result": {
+            "complete": true,
+            "encoding": "BITSET",
+            "nodes": 1,
+            "seconds": 0.021556459018029273,
+            "status": "UNSAT"
+          }
+        }
+      ],
+      "nulls_unreadable": true,
+      "plant_summary": {
+        "CAPPED": 0,
+        "SAT": 4,
+        "UNRUN": 0,
+        "UNSAT": 0
+      },
+      "plants": [
+        {
+          "child": {
+            "attempt": 0,
+            "attempts": 1,
+            "cap_seconds": 600,
+            "command": [
+              "/Users/vycdev/eyeloop/venv/bin/python",
+              "/Users/vycdev/code/NoitaEyePuzzle-lane2/scripts/af1162_limit.py",
+              "600",
+              "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/af1162/outputs/AFFINE17_gate0_0_monitor.json",
+              "/Users/vycdev/code/NoitaEyePuzzle-lane2/scripts/af1162_decode.py",
+              "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/af1162/inputs/AFFINE17_gate0.json",
+              "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/af1162/outputs/AFFINE17_gate0.json"
+            ],
+            "log": {
+              "bytes": 302,
+              "path": "generated/af1162/outputs/AFFINE17_gate0_0.log",
+              "sha256": "d09b283e513db395832f6ec0951a447259f795b7ab43b0ead3a60b57da86755b"
+            },
+            "monitor_receipt": {
+              "cap_seconds": 600.0,
+              "memory_cap_bytes": 6442450944,
+              "monitor": "libproc",
+              "peak_rss_bytes": 36798464,
+              "reaped": true,
+              "reason": null,
+              "returncode": 0,
+              "samples": 2,
+              "self_report_peak_bytes": 0,
+              "short_reads": 0,
+              "wait4_ru_maxrss_bytes": 37584896,
+              "wall_seconds": 0.7962938750279136
+            },
+            "returncode": 0,
+            "tag": "AFFINE17_gate0",
+            "wall_seconds": 0.9644182499614544
+          },
+          "exact_independent_reencryption": true,
+          "input": {
+            "bytes": 11016,
+            "path": "generated/af1162/inputs/AFFINE17_gate0.json",
+            "sha256": "4f408b09dd8cf261c10ce3e32d0f3fefcaceb9cd0b8b1f7c1103b8c4429b0c86"
+          },
+          "output": {
+            "bytes": 11501,
+            "path": "generated/af1162/outputs/AFFINE17_gate0.json",
+            "sha256": "42b0f89aabb0c759aa04b105830ade0cea23ca0adda85290ba1b214b5cd1c301"
+          },
+          "result": {
+            "A27_v3": {
+              "accepted_v3": false,
+              "ascending_pair_fraction": 0.5089285714285714,
+              "llr": -1.1861978483203788,
+              "oov_chars": 787,
+              "pair_count": 112,
+              "repeat_trigram_fraction": 0.0,
+              "score": -3606.938332421648,
+              "unigram_cost": 1491.0693566759496
+            },
+            "complete": true,
+            "encoding": "BITSET",
+            "exact_reencryption": true,
+            "nodes": 1,
+            "seconds": 0.026948457991238683,
+            "status": "SAT"
+          }
+        },
+        {
+          "child": {
+            "attempt": 0,
+            "attempts": 1,
+            "cap_seconds": 600,
+            "command": [
+              "/Users/vycdev/eyeloop/venv/bin/python",
+              "/Users/vycdev/code/NoitaEyePuzzle-lane2/scripts/af1162_limit.py",
+              "600",
+              "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/af1162/outputs/AFFINE17_gate1_0_monitor.json",
+              "/Users/vycdev/code/NoitaEyePuzzle-lane2/scripts/af1162_decode.py",
+              "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/af1162/inputs/AFFINE17_gate1.json",
+              "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/af1162/outputs/AFFINE17_gate1.json"
+            ],
+            "log": {
+              "bytes": 302,
+              "path": "generated/af1162/outputs/AFFINE17_gate1_0.log",
+              "sha256": "f712584cc2f9a020b30bde87d3fab80b614435d0cf5bd99453b2984c7af71f96"
+            },
+            "monitor_receipt": {
+              "cap_seconds": 600.0,
+              "memory_cap_bytes": 6442450944,
+              "monitor": "libproc",
+              "peak_rss_bytes": 30769152,
+              "reaped": true,
+              "reason": null,
+              "returncode": 0,
+              "samples": 2,
+              "self_report_peak_bytes": 0,
+              "short_reads": 0,
+              "wait4_ru_maxrss_bytes": 37208064,
+              "wall_seconds": 0.5715376670123078
+            },
+            "returncode": 0,
+            "tag": "AFFINE17_gate1",
+            "wall_seconds": 0.6858617910183966
+          },
+          "exact_independent_reencryption": true,
+          "input": {
+            "bytes": 11015,
+            "path": "generated/af1162/inputs/AFFINE17_gate1.json",
+            "sha256": "fae5791f2206514ee0137d9130df73dd4af520b3c5a17bb34e14dee2ec895050"
+          },
+          "output": {
+            "bytes": 11544,
+            "path": "generated/af1162/outputs/AFFINE17_gate1.json",
+            "sha256": "3433cf1262c3113d09a3eccf5a7bde97d89c10a9d467ddc3d9743ea96edfee9a"
+          },
+          "result": {
+            "A27_v3": {
+              "accepted_v3": false,
+              "ascending_pair_fraction": 0.4122137404580153,
+              "llr": -1.0220020506374725,
+              "oov_chars": 763,
+              "pair_count": 131,
+              "repeat_trigram_fraction": 0.0,
+              "score": -3734.184634301299,
+              "unigram_cost": 1741.1771473315541
+            },
+            "complete": true,
+            "encoding": "BITSET",
+            "exact_reencryption": true,
+            "nodes": 1,
+            "seconds": 0.024304417020175606,
+            "status": "SAT"
+          }
+        },
+        {
+          "child": {
+            "attempt": 0,
+            "attempts": 1,
+            "cap_seconds": 600,
+            "command": [
+              "/Users/vycdev/eyeloop/venv/bin/python",
+              "/Users/vycdev/code/NoitaEyePuzzle-lane2/scripts/af1162_limit.py",
+              "600",
+              "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/af1162/outputs/AFFINE17_gate2_0_monitor.json",
+              "/Users/vycdev/code/NoitaEyePuzzle-lane2/scripts/af1162_decode.py",
+              "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/af1162/inputs/AFFINE17_gate2.json",
+              "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/af1162/outputs/AFFINE17_gate2.json"
+            ],
+            "log": {
+              "bytes": 300,
+              "path": "generated/af1162/outputs/AFFINE17_gate2_0.log",
+              "sha256": "f52a781772b25e213675537831b3de8161ca01c699bc7a0473282ac0533b1d23"
+            },
+            "monitor_receipt": {
+              "cap_seconds": 600.0,
+              "memory_cap_bytes": 6442450944,
+              "monitor": "libproc",
+              "peak_rss_bytes": 442368,
+              "reaped": true,
+              "reason": null,
+              "returncode": 0,
+              "samples": 1,
+              "self_report_peak_bytes": 0,
+              "short_reads": 0,
+              "wait4_ru_maxrss_bytes": 37421056,
+              "wall_seconds": 0.4143462089705281
+            },
+            "returncode": 0,
+            "tag": "AFFINE17_gate2",
+            "wall_seconds": 0.5577570830355398
+          },
+          "exact_independent_reencryption": true,
+          "input": {
+            "bytes": 11009,
+            "path": "generated/af1162/inputs/AFFINE17_gate2.json",
+            "sha256": "3f232e68dce61864930c054a02829de973b81f69da448d4f3f1fc6cb4403f4dd"
+          },
+          "output": {
+            "bytes": 11539,
+            "path": "generated/af1162/outputs/AFFINE17_gate2.json",
+            "sha256": "4c445a3f54052d682ae0c92dc626202245a98e8cd48d37bc1931deb70e5eebb7"
+          },
+          "result": {
+            "A27_v3": {
+              "accepted_v3": false,
+              "ascending_pair_fraction": 0.5040650406504065,
+              "llr": -0.6417047232103346,
+              "oov_chars": 724,
+              "pair_count": 123,
+              "repeat_trigram_fraction": 0.0,
+              "score": -3948.800915093291,
+              "unigram_cost": 1681.772935258227
+            },
+            "complete": true,
+            "encoding": "BITSET",
+            "exact_reencryption": true,
+            "nodes": 1,
+            "seconds": 0.02275445801205933,
+            "status": "SAT"
+          }
+        },
+        {
+          "child": {
+            "attempt": 0,
+            "attempts": 1,
+            "cap_seconds": 600,
+            "command": [
+              "/Users/vycdev/eyeloop/venv/bin/python",
+              "/Users/vycdev/code/NoitaEyePuzzle-lane2/scripts/af1162_limit.py",
+              "600",
+              "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/af1162/outputs/AFFINE17_gate3_0_monitor.json",
+              "/Users/vycdev/code/NoitaEyePuzzle-lane2/scripts/af1162_decode.py",
+              "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/af1162/inputs/AFFINE17_gate3.json",
+              "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/af1162/outputs/AFFINE17_gate3.json"
+            ],
+            "log": {
+              "bytes": 302,
+              "path": "generated/af1162/outputs/AFFINE17_gate3_0.log",
+              "sha256": "322086f449d4d8713ccd2bccb0c871d89586000a932b201ae43dc4f42ab4230a"
+            },
+            "monitor_receipt": {
+              "cap_seconds": 600.0,
+              "memory_cap_bytes": 6442450944,
+              "monitor": "libproc",
+              "peak_rss_bytes": 37552128,
+              "reaped": true,
+              "reason": null,
+              "returncode": 0,
+              "samples": 2,
+              "self_report_peak_bytes": 0,
+              "short_reads": 0,
+              "wait4_ru_maxrss_bytes": 37584896,
+              "wall_seconds": 0.8477498749853112
+            },
+            "returncode": 0,
+            "tag": "AFFINE17_gate3",
+            "wall_seconds": 0.9901127500343136
+          },
+          "exact_independent_reencryption": true,
+          "input": {
+            "bytes": 11017,
+            "path": "generated/af1162/inputs/AFFINE17_gate3.json",
+            "sha256": "6171bfa0fe3b855a0f23321befc3be5438a0d48c522e3c824471888e1aa92ae4"
+          },
+          "output": {
+            "bytes": 11538,
+            "path": "generated/af1162/outputs/AFFINE17_gate3.json",
+            "sha256": "676bc3cfb8c8114b19ae84071a274743d91b9323c40d812de7df8c2e6c23de60"
+          },
+          "result": {
+            "A27_v3": {
+              "accepted_v3": false,
+              "ascending_pair_fraction": 0.5,
+              "llr": -1.112374268060357,
+              "oov_chars": 671,
+              "pair_count": 128,
+              "repeat_trigram_fraction": 0.0,
+              "score": -3669.858258589492,
+              "unigram_cost": 1658.185403621174
+            },
+            "complete": true,
+            "encoding": "BITSET",
+            "exact_reencryption": true,
+            "nodes": 1,
+            "seconds": 0.028504749992862344,
+            "status": "SAT"
+          }
+        }
+      ],
+      "rung": "N0",
+      "sources": [
+        {
+          "answer": {
+            "bytes": 50303,
+            "path": "generated/af1162/answers/AFFINE17_gate0.json",
+            "sha256": "5fc4cd56a892eee2205e5903b6d941fda2e63db651d93ba35f2e6b1ca59d80f8"
+          },
+          "book": 75505,
+          "held": {
+            "bytes": 1463,
+            "path": "generated/af1162/answers/AFFINE17_gate0_held.json",
+            "sha256": "8cf2f42c0ebe6a1934576cab4f58bdc2a34283143562014f8e590e2f98eabdd1"
+          },
+          "seed": 1162400000,
+          "source": {
+            "child": {
+              "attempt": 0,
+              "attempts": 1,
+              "cap_seconds": 420,
+              "command": [
+                "/Users/vycdev/eyeloop/venv/bin/python",
+                "/Users/vycdev/code/NoitaEyePuzzle-lane2/scripts/af1162_limit.py",
+                "420",
+                "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/af1162/outputs/AFFINE17_gate0_source_0_monitor.json",
+                "/Users/vycdev/code/NoitaEyePuzzle-lane2/scripts/af1162_sourcesat.py",
+                "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/af1162/inputs/AFFINE17_gate0_source.json",
+                "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/af1162/outputs/AFFINE17_gate0_source.json"
+              ],
+              "log": {
+                "bytes": 303,
+                "path": "generated/af1162/outputs/AFFINE17_gate0_source_0.log",
+                "sha256": "a5b54a82d57cdb097373395d17797792550e95fc525fa186eca610fcdde75d93"
+              },
+              "monitor_receipt": {
+                "cap_seconds": 420.0,
+                "memory_cap_bytes": 6442450944,
+                "monitor": "libproc",
+                "peak_rss_bytes": 103710720,
+                "reaped": true,
+                "reason": null,
+                "returncode": 0,
+                "samples": 6,
+                "self_report_peak_bytes": 0,
+                "short_reads": 0,
+                "wait4_ru_maxrss_bytes": 108560384,
+                "wall_seconds": 2.297462666989304
+              },
+              "returncode": 0,
+              "tag": "AFFINE17_gate0_source",
+              "wall_seconds": 2.4372334590298124
+            },
+            "exact_independent_reencryption": false,
+            "input": {
+              "bytes": 931,
+              "path": "generated/af1162/inputs/AFFINE17_gate0_source.json",
+              "sha256": "9b420084588ecd8eb697bfe4d66ab3f8eb97d07e5b9f57280e77c43d11b543a2"
+            },
+            "named_packet": {
+              "bytes": 50303,
+              "path": "generated/af1162/answers/AFFINE17_gate0.json",
+              "sha256": "5fc4cd56a892eee2205e5903b6d941fda2e63db651d93ba35f2e6b1ca59d80f8"
+            },
+            "output": {
+              "bytes": 736,
+              "path": "generated/af1162/outputs/AFFINE17_gate0_source.json",
+              "sha256": "8049e5decfc1b53e64d12937be4761a60336c104ea4e92e516f3984e70b381b7"
+            },
+            "result": {
+              "artifact": {
+                "bytes": 49609,
+                "path": "generated/af1162/answers/AFFINE17_gate0.json",
+                "sha256": "f955b2ac644f1ab954f705a6bab15a90836ae078a87fab619a059a23fb6e30db"
+              },
+              "grammar": "G_NAT",
+              "metrics": {
+                "closures": 198,
+                "copies_found": 18,
+                "defined_comparisons": 475,
+                "detected": 22,
+                "doubles": 0,
+                "forks": 36,
+                "labels": 83,
+                "lengths": true,
+                "mask49": true,
+                "max_count": 32,
+                "merged": 18,
+                "non_identity": 22,
+                "noncommuting": 431,
+                "pearson": 149.78967867575466,
+                "raw_closures": 587
+              },
+              "nodes": 190,
+              "scope": "Exact full grammar/key/source witness; held uniform key not redrawn.",
+              "seconds": 0.5612158750300296,
+              "trials": 1,
+              "verdict": "WITNESS"
+            }
+          },
+          "status": "READY"
+        },
+        {
+          "answer": {
+            "bytes": 50393,
+            "path": "generated/af1162/answers/AFFINE17_gate1.json",
+            "sha256": "cacfe75e5a23a34dce24106f5b95e07603531a0fa228fc65347f39e9789c3bfb"
+          },
+          "book": 75506,
+          "held": {
+            "bytes": 1463,
+            "path": "generated/af1162/answers/AFFINE17_gate1_held.json",
+            "sha256": "964b53d61870af3bccbdb21e056564bb0d9cdae0f21e2911c793136c2eae8858"
+          },
+          "seed": 1162400001,
+          "source": {
+            "child": {
+              "attempt": 0,
+              "attempts": 1,
+              "cap_seconds": 420,
+              "command": [
+                "/Users/vycdev/eyeloop/venv/bin/python",
+                "/Users/vycdev/code/NoitaEyePuzzle-lane2/scripts/af1162_limit.py",
+                "420",
+                "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/af1162/outputs/AFFINE17_gate1_source_0_monitor.json",
+                "/Users/vycdev/code/NoitaEyePuzzle-lane2/scripts/af1162_sourcesat.py",
+                "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/af1162/inputs/AFFINE17_gate1_source.json",
+                "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/af1162/outputs/AFFINE17_gate1_source.json"
+              ],
+              "log": {
+                "bytes": 304,
+                "path": "generated/af1162/outputs/AFFINE17_gate1_source_0.log",
+                "sha256": "6f7368dc290d16b32bf6a441ba6ebc7ba7526dec41316f4104bd17d481acb6fd"
+              },
+              "monitor_receipt": {
+                "cap_seconds": 420.0,
+                "memory_cap_bytes": 6442450944,
+                "monitor": "libproc",
+                "peak_rss_bytes": 112328704,
+                "reaped": true,
+                "reason": null,
+                "returncode": 0,
+                "samples": 8,
+                "self_report_peak_bytes": 0,
+                "short_reads": 0,
+                "wait4_ru_maxrss_bytes": 112328704,
+                "wall_seconds": 2.9673148749861866
+              },
+              "returncode": 0,
+              "tag": "AFFINE17_gate1_source",
+              "wall_seconds": 3.113088042009622
+            },
+            "exact_independent_reencryption": false,
+            "input": {
+              "bytes": 931,
+              "path": "generated/af1162/inputs/AFFINE17_gate1_source.json",
+              "sha256": "d43083d5729b91f158d9f9fa83c0314ef148b6d34d6496af355786395eeeb3ea"
+            },
+            "named_packet": {
+              "bytes": 50393,
+              "path": "generated/af1162/answers/AFFINE17_gate1.json",
+              "sha256": "cacfe75e5a23a34dce24106f5b95e07603531a0fa228fc65347f39e9789c3bfb"
+            },
+            "output": {
+              "bytes": 740,
+              "path": "generated/af1162/outputs/AFFINE17_gate1_source.json",
+              "sha256": "e1c3a645b8131c9e43813bc578284320438a5ae605bae3b7c17d12e77c779ea7"
+            },
+            "result": {
+              "artifact": {
+                "bytes": 49737,
+                "path": "generated/af1162/answers/AFFINE17_gate1.json",
+                "sha256": "c5a58ab8232d48231f03e6de20b29422f32552b9bc712b1ccc3959839c5b0a05"
+              },
+              "grammar": "G_NAT",
+              "metrics": {
+                "closures": 198,
+                "copies_found": 18,
+                "defined_comparisons": 1554,
+                "detected": 40,
+                "doubles": 0,
+                "forks": 36,
+                "labels": 83,
+                "lengths": true,
+                "mask49": true,
+                "max_count": 28,
+                "merged": 18,
+                "non_identity": 40,
+                "noncommuting": 1324,
+                "pearson": 165.14508276533593,
+                "raw_closures": 17992
+              },
+              "nodes": 189,
+              "scope": "Exact full grammar/key/source witness; held uniform key not redrawn.",
+              "seconds": 0.9667968340218067,
+              "trials": 1,
+              "verdict": "WITNESS"
+            }
+          },
+          "status": "READY"
+        },
+        {
+          "answer": {
+            "bytes": 50354,
+            "path": "generated/af1162/answers/AFFINE17_gate2.json",
+            "sha256": "a96dfabe7344ceec0e2b89f8977eea70b1d1c7d87f84f6c2f8add1ce739d0e15"
+          },
+          "book": 75507,
+          "held": {
+            "bytes": 1462,
+            "path": "generated/af1162/answers/AFFINE17_gate2_held.json",
+            "sha256": "ab36291a94880c0e75894da191b6199ad99a7c868fda2c62b0d0ab4f32edd04a"
+          },
+          "seed": 1162400002,
+          "source": {
+            "child": {
+              "attempt": 0,
+              "attempts": 1,
+              "cap_seconds": 420,
+              "command": [
+                "/Users/vycdev/eyeloop/venv/bin/python",
+                "/Users/vycdev/code/NoitaEyePuzzle-lane2/scripts/af1162_limit.py",
+                "420",
+                "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/af1162/outputs/AFFINE17_gate2_source_0_monitor.json",
+                "/Users/vycdev/code/NoitaEyePuzzle-lane2/scripts/af1162_sourcesat.py",
+                "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/af1162/inputs/AFFINE17_gate2_source.json",
+                "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/af1162/outputs/AFFINE17_gate2_source.json"
+              ],
+              "log": {
+                "bytes": 305,
+                "path": "generated/af1162/outputs/AFFINE17_gate2_source_0.log",
+                "sha256": "a802b7e066e1eeee19f38de14db404b2416cfb3302a55f5cd1d9ecc27f10e186"
+              },
+              "monitor_receipt": {
+                "cap_seconds": 420.0,
+                "memory_cap_bytes": 6442450944,
+                "monitor": "libproc",
+                "peak_rss_bytes": 107347968,
+                "reaped": true,
+                "reason": null,
+                "returncode": 0,
+                "samples": 10,
+                "self_report_peak_bytes": 0,
+                "short_reads": 0,
+                "wait4_ru_maxrss_bytes": 110690304,
+                "wall_seconds": 3.5164902500109747
+              },
+              "returncode": 0,
+              "tag": "AFFINE17_gate2_source",
+              "wall_seconds": 3.651748333009891
+            },
+            "exact_independent_reencryption": false,
+            "input": {
+              "bytes": 930,
+              "path": "generated/af1162/inputs/AFFINE17_gate2_source.json",
+              "sha256": "3e9857218fb453a709c84a37dfd7a4b877d4fa2e1cad1ef592f678b796f73887"
+            },
+            "named_packet": {
+              "bytes": 50354,
+              "path": "generated/af1162/answers/AFFINE17_gate2.json",
+              "sha256": "a96dfabe7344ceec0e2b89f8977eea70b1d1c7d87f84f6c2f8add1ce739d0e15"
+            },
+            "output": {
+              "bytes": 737,
+              "path": "generated/af1162/outputs/AFFINE17_gate2_source.json",
+              "sha256": "42738ab66c3e593378fc67fed2b8c5479c610595d055ac793dabef79c58676d8"
+            },
+            "result": {
+              "artifact": {
+                "bytes": 49688,
+                "path": "generated/af1162/answers/AFFINE17_gate2.json",
+                "sha256": "7fdcef505089b2a08f038e72f1c18c0c39167c641c0febdc287345cb0ad3ac32"
+              },
+              "grammar": "G_NAT",
+              "metrics": {
+                "closures": 198,
+                "copies_found": 18,
+                "defined_comparisons": 268,
+                "detected": 21,
+                "doubles": 0,
+                "forks": 36,
+                "labels": 83,
+                "lengths": true,
+                "mask49": true,
+                "max_count": 26,
+                "merged": 18,
+                "non_identity": 21,
+                "noncommuting": 244,
+                "pearson": 168.70107108081788,
+                "raw_closures": 346
+              },
+              "nodes": 1314,
+              "scope": "Exact full grammar/key/source witness; held uniform key not redrawn.",
+              "seconds": 1.6619162919814698,
+              "trials": 7,
+              "verdict": "WITNESS"
+            }
+          },
+          "status": "READY"
+        },
+        {
+          "answer": {
+            "bytes": 50341,
+            "path": "generated/af1162/answers/AFFINE17_gate3.json",
+            "sha256": "89f58e0d1ac444d5185a7052fa75f0b9626eea4262bd3b465383de4e233055a4"
+          },
+          "book": 75508,
+          "held": {
+            "bytes": 1458,
+            "path": "generated/af1162/answers/AFFINE17_gate3_held.json",
+            "sha256": "2bd538698ced0b89a95515c13f8d15279b05f69c22e20ed7ba4ae58a3f6a78b4"
+          },
+          "seed": 1162400003,
+          "source": {
+            "child": {
+              "attempt": 0,
+              "attempts": 1,
+              "cap_seconds": 420,
+              "command": [
+                "/Users/vycdev/eyeloop/venv/bin/python",
+                "/Users/vycdev/code/NoitaEyePuzzle-lane2/scripts/af1162_limit.py",
+                "420",
+                "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/af1162/outputs/AFFINE17_gate3_source_0_monitor.json",
+                "/Users/vycdev/code/NoitaEyePuzzle-lane2/scripts/af1162_sourcesat.py",
+                "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/af1162/inputs/AFFINE17_gate3_source.json",
+                "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/af1162/outputs/AFFINE17_gate3_source.json"
+              ],
+              "log": {
+                "bytes": 304,
+                "path": "generated/af1162/outputs/AFFINE17_gate3_source_0.log",
+                "sha256": "16268cc9ff086d1f071c9a6a3abbe3953c8335ec31ad046b1a3994b9f22b37a1"
+              },
+              "monitor_receipt": {
+                "cap_seconds": 420.0,
+                "memory_cap_bytes": 6442450944,
+                "monitor": "libproc",
+                "peak_rss_bytes": 109445120,
+                "reaped": true,
+                "reason": null,
+                "returncode": 0,
+                "samples": 8,
+                "self_report_peak_bytes": 0,
+                "short_reads": 0,
+                "wait4_ru_maxrss_bytes": 109543424,
+                "wall_seconds": 3.1298160000005737
+              },
+              "returncode": 0,
+              "tag": "AFFINE17_gate3_source",
+              "wall_seconds": 3.272174042009283
+            },
+            "exact_independent_reencryption": false,
+            "input": {
+              "bytes": 926,
+              "path": "generated/af1162/inputs/AFFINE17_gate3_source.json",
+              "sha256": "c42bfd1ce394942cb2fb50a0e197450242deb0fa72418ec622b599c617b0d5cb"
+            },
+            "named_packet": {
+              "bytes": 50341,
+              "path": "generated/af1162/answers/AFFINE17_gate3.json",
+              "sha256": "89f58e0d1ac444d5185a7052fa75f0b9626eea4262bd3b465383de4e233055a4"
+            },
+            "output": {
+              "bytes": 738,
+              "path": "generated/af1162/outputs/AFFINE17_gate3_source.json",
+              "sha256": "20f21e7131639352546a48032b7f033bfe299c689456a5a9e9c4c8a0e0f5b6b8"
+            },
+            "result": {
+              "artifact": {
+                "bytes": 49686,
+                "path": "generated/af1162/answers/AFFINE17_gate3.json",
+                "sha256": "8316eb101f76d71f543d9aeef541259d920e9e4cf3eb9654b57a3823671a6932"
+              },
+              "grammar": "G_NAT",
+              "metrics": {
+                "closures": 198,
+                "copies_found": 18,
+                "defined_comparisons": 892,
+                "detected": 37,
+                "doubles": 0,
+                "forks": 36,
+                "labels": 83,
+                "lengths": true,
+                "mask49": true,
+                "max_count": 24,
+                "merged": 18,
+                "non_identity": 37,
+                "noncommuting": 720,
+                "pearson": 162.55890944498537,
+                "raw_closures": 11236
+              },
+              "nodes": 565,
+              "scope": "Exact full grammar/key/source witness; held uniform key not redrawn.",
+              "seconds": 1.2138196250307374,
+              "trials": 3,
+              "verdict": "WITNESS"
+            }
+          },
+          "status": "READY"
+        }
+      ],
+      "status": "GATE_PASS",
+      "successes": 4
+    },
+    {
+      "design": "PROJECTIVE13",
+      "nulls": [],
+      "plants": [],
+      "plants_generated": 0,
+      "reason": "No FULL_POWEREDrung",
+      "rung": null,
+      "status": "UNRUN"
+    }
+  ]
+}
