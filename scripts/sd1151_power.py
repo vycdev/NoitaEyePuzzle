@@ -53,7 +53,7 @@ def prepare_workspace():
   dst=wg/f'books/TRAIN{bid}.txt';dst.parent.mkdir(parents=True,exist_ok=True);shutil.copy2(G/f'books/TRAIN{bid}.txt',dst);files.append(pin(dst))
  for lib in ('matching.dylib','metrics.dylib'):
   if (G/lib).exists():shutil.copy2(G/lib,wg/lib);files.append(pin(wg/lib))
- return dict(path=str(work.relative_to(ROOT)),files=files,qualification='Only frozen code, public training/scorer references and the current ciphertext input are exported. Evaluator answers remain outside this solver workspace. Frozen standalone code receives no seed/book/key/answer file. This is a data-flow boundary, without OS-enforced secrecy or independent-human blinding.')
+ return dict(path=str(work.relative_to(ROOT)),files=files,qualification='Only frozen code, public training/scorer references and the current ciphertext input are exported. Evaluator answers remain outside this solver workspace. Frozen standalone code receives no case seed, case book, key or answer packet. This is a data-flow boundary, without OS-enforced secrecy or independent-human blinding.')
 
 def standalone(inp,out):
  import shutil

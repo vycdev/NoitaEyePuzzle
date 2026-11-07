@@ -1,0 +1,41 @@
+{
+  "Eye_imports": 0,
+  "benchmarks": [
+    {
+      "case": 0,
+      "elapsed": 1.8787290829932317,
+      "first_death": {
+        "death": 75,
+        "first_unsat": 75,
+        "last_sat": 74,
+        "status": "EXACT_DEATH"
+      },
+      "status": "UNSAT"
+    },
+    {
+      "case": 1,
+      "elapsed": 1.9628192500094883,
+      "first_death": {
+        "death": 83,
+        "first_unsat": 83,
+        "last_sat": 82,
+        "status": "EXACT_DEATH"
+      },
+      "status": "UNSAT"
+    },
+    {
+      "case": 2,
+      "elapsed": 1.764904041949194,
+      "first_death": {
+        "death": 67,
+        "first_unsat": 67,
+        "last_sat": 66,
+        "status": "EXACT_DEATH"
+      },
+      "status": "UNSAT"
+    }
+  ],
+  "change": "Compute polynomial clock residues lazily and cache them by t mod83. Same coefficient order, legal masks, matching and key selection; all fixed-key/full and reduced consumer controls rerun.",
+  "original_COUNT_walls_preserved": true,
+  "status": "PASS"
+}
