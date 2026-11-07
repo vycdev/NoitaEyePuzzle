@@ -1,0 +1,3034 @@
+{
+  "counts": [
+    {
+      "Eye": {
+        "N": 1,
+        "counts": {
+          "CAPPED": 1,
+          "UNRUN": 0
+        }
+      },
+      "conditioned": {
+        "N": 8,
+        "counts": {
+          "CAPPED": 8,
+          "UNRUN": 0
+        }
+      },
+      "horizon": 49,
+      "iid": {
+        "N": 8,
+        "counts": {
+          "CAPPED": 4,
+          "UNRUN": 0,
+          "UNSAT": 4
+        }
+      },
+      "parent_null": {
+        "N": 4,
+        "counts": {
+          "CAPPED": 4,
+          "UNRUN": 0
+        }
+      }
+    },
+    {
+      "Eye": {
+        "N": 1,
+        "counts": {
+          "CAPPED": 1,
+          "UNRUN": 0
+        }
+      },
+      "conditioned": {
+        "N": 8,
+        "counts": {
+          "CAPPED": 8,
+          "UNRUN": 0
+        }
+      },
+      "horizon": 98,
+      "iid": {
+        "N": 8,
+        "counts": {
+          "CAPPED": 3,
+          "UNRUN": 0,
+          "UNSAT": 5
+        }
+      },
+      "parent_null": {
+        "N": 4,
+        "counts": {
+          "CAPPED": 4,
+          "UNRUN": 0
+        }
+      }
+    },
+    {
+      "Eye": {
+        "N": 1,
+        "counts": {
+          "CAPPED": 1,
+          "UNRUN": 0
+        }
+      },
+      "conditioned": {
+        "N": 8,
+        "counts": {
+          "CAPPED": 8,
+          "UNRUN": 0
+        }
+      },
+      "horizon": "full",
+      "iid": {
+        "N": 8,
+        "counts": {
+          "UNRUN": 0,
+          "UNSAT": 8
+        }
+      },
+      "parent_null": {
+        "N": 4,
+        "counts": {
+          "CAPPED": 4,
+          "UNRUN": 0
+        }
+      }
+    }
+  ],
+  "mode": "UNGATED_EXACT_TC2_FREE_NAMING_LEGALITY",
+  "original_imports": 1,
+  "readable": false,
+  "rows": [
+    {
+      "A27_v3": null,
+      "changed_cells_vs_Eye": null,
+      "horizon": 49,
+      "input": {
+        "bytes": 614,
+        "path": "generated/tc2_1165/inputs/iid0_h49.json",
+        "sha256": "ed6f2c21c1fbe276eaba3fb2bfca952e4a1a7eebffc0f5d09ddee7932ca65db6"
+      },
+      "kind": "iid",
+      "output": {
+        "bytes": 755,
+        "path": "generated/tc2_1165/outputs/iid0_h49.json",
+        "sha256": "44bcbd55f8fd09bf2de7418c4dd2a611ae73967cc8b308515edbb2269f1ca16e"
+      },
+      "peak_rss_bytes": 1011580928,
+      "progress": {
+        "actions_fixed_certified": 1,
+        "allocation_cap_MiB": 5000,
+        "assertions": 8685,
+        "distinct_emission_constraints": 49,
+        "elapsed_seconds": 0.134635875,
+        "endpoint_entries_fixed_certified": 83,
+        "fixing_scope": "Explicit reset facts plus whole-value inferred SAT units; certified lower bounds, not all bit-level or entailed fixed values.",
+        "local_swap_links": 98,
+        "memory_cap_MiB": 6144,
+        "names_fixed_certified": 0,
+        "nodes": null,
+        "nodes_available": false,
+        "os_address_limit_set": false,
+        "os_data_limit_set": false,
+        "path_updates": 0,
+        "peak_rss_bytes": 54755328,
+        "phase": "checking"
+      },
+      "readable": false,
+      "reason": "TIME",
+      "seal": {
+        "bytes": 248,
+        "path": "generated/tc2_1165/outputs/iid0_h49_seal.json",
+        "sha256": "275bf1f0a0beaeb6cdf327dae9db57c467d677a90e976180d9c5193ce89133e0"
+      },
+      "seconds": 60.29169704200467,
+      "status": "CAPPED",
+      "tag": "iid0_h49",
+      "witnesses": 0
+    },
+    {
+      "A27_v3": null,
+      "changed_cells_vs_Eye": null,
+      "horizon": 49,
+      "input": {
+        "bytes": 617,
+        "path": "generated/tc2_1165/inputs/iid1_h49.json",
+        "sha256": "7290531bf0bf35f0472642ef29b88b918a6e0a689a5e4daa83fe6bd03c1a1f7f"
+      },
+      "kind": "iid",
+      "output": {
+        "bytes": 753,
+        "path": "generated/tc2_1165/outputs/iid1_h49.json",
+        "sha256": "6d929cd31cea07bccc8f00ed2110fb538497a902c56e9de2d032177e7c8af8d9"
+      },
+      "peak_rss_bytes": 1006878720,
+      "progress": {
+        "actions_fixed_certified": 1,
+        "allocation_cap_MiB": 5000,
+        "assertions": 8685,
+        "distinct_emission_constraints": 49,
+        "elapsed_seconds": 0.1424165,
+        "endpoint_entries_fixed_certified": 83,
+        "fixing_scope": "Explicit reset facts plus whole-value inferred SAT units; certified lower bounds, not all bit-level or entailed fixed values.",
+        "local_swap_links": 98,
+        "memory_cap_MiB": 6144,
+        "names_fixed_certified": 0,
+        "nodes": null,
+        "nodes_available": false,
+        "os_address_limit_set": false,
+        "os_data_limit_set": false,
+        "path_updates": 0,
+        "peak_rss_bytes": 54722560,
+        "phase": "checking"
+      },
+      "readable": false,
+      "reason": "TIME",
+      "seal": {
+        "bytes": 248,
+        "path": "generated/tc2_1165/outputs/iid1_h49_seal.json",
+        "sha256": "33a5a7fbdd2e7c363307556f1f48bca057091fd86f0de913ba304b50d9d8c8d2"
+      },
+      "seconds": 60.10985183401499,
+      "status": "CAPPED",
+      "tag": "iid1_h49",
+      "witnesses": 0
+    },
+    {
+      "A27_v3": null,
+      "changed_cells_vs_Eye": null,
+      "horizon": 49,
+      "input": {
+        "bytes": 615,
+        "path": "generated/tc2_1165/inputs/iid2_h49.json",
+        "sha256": "3f5e33affb84ea0cc782f182ea413bafb87f2a1a6e3d8cd7748e07ef4054f12e"
+      },
+      "kind": "iid",
+      "output": {
+        "bytes": 750,
+        "path": "generated/tc2_1165/outputs/iid2_h49.json",
+        "sha256": "cb6ce1378a52daa1b4d3b19ef60c42c74a81fa8cb2ee03bbd5f426d092e32cf2"
+      },
+      "peak_rss_bytes": 12451840,
+      "progress": {
+        "actions_fixed_certified": 1,
+        "allocation_cap_MiB": 5000,
+        "distinct_emission_constraints": 0,
+        "elapsed_seconds": 0.000252542,
+        "endpoint_entries_fixed_certified": 83,
+        "fixing_scope": "Explicit reset facts plus whole-value inferred SAT units; certified lower bounds, not all bit-level or entailed fixed values.",
+        "memory_cap_MiB": 6144,
+        "names_fixed_certified": 0,
+        "nodes": null,
+        "nodes_available": false,
+        "os_address_limit_set": false,
+        "os_data_limit_set": false,
+        "path_updates": 0,
+        "peak_rss_bytes": 12173312,
+        "phase": "precheck"
+      },
+      "readable": false,
+      "reason": "PROVED_ADJACENT_DOUBLE",
+      "seal": {
+        "bytes": 248,
+        "path": "generated/tc2_1165/outputs/iid2_h49_seal.json",
+        "sha256": "9bc0da735010946ddf74949d4ce93b0a611749d681a18b8e0cdae16bea077e87"
+      },
+      "seconds": 0.4710077499621548,
+      "status": "UNSAT",
+      "tag": "iid2_h49",
+      "witnesses": 0
+    },
+    {
+      "A27_v3": null,
+      "changed_cells_vs_Eye": null,
+      "horizon": 49,
+      "input": {
+        "bytes": 613,
+        "path": "generated/tc2_1165/inputs/iid3_h49.json",
+        "sha256": "c5736361115707f2475ed83dc1fd4cdea7ef1ddb3c9e2326d880bdeb4b0eeca2"
+      },
+      "kind": "iid",
+      "output": {
+        "bytes": 750,
+        "path": "generated/tc2_1165/outputs/iid3_h49.json",
+        "sha256": "3df2c6d2a783dc20eba3ecdd9cbd197e3296959d45c0d69a89ca87ce86be7569"
+      },
+      "peak_rss_bytes": 12451840,
+      "progress": {
+        "actions_fixed_certified": 1,
+        "allocation_cap_MiB": 5000,
+        "distinct_emission_constraints": 0,
+        "elapsed_seconds": 0.001128666,
+        "endpoint_entries_fixed_certified": 83,
+        "fixing_scope": "Explicit reset facts plus whole-value inferred SAT units; certified lower bounds, not all bit-level or entailed fixed values.",
+        "memory_cap_MiB": 6144,
+        "names_fixed_certified": 0,
+        "nodes": null,
+        "nodes_available": false,
+        "os_address_limit_set": false,
+        "os_data_limit_set": false,
+        "path_updates": 0,
+        "peak_rss_bytes": 12173312,
+        "phase": "precheck"
+      },
+      "readable": false,
+      "reason": "PROVED_ADJACENT_DOUBLE",
+      "seal": {
+        "bytes": 248,
+        "path": "generated/tc2_1165/outputs/iid3_h49_seal.json",
+        "sha256": "1e178448c2dd3a5304b0a1d55661ea2f50e4ceb0c7061a1ed867d363c6b9c104"
+      },
+      "seconds": 0.38662162504624575,
+      "status": "UNSAT",
+      "tag": "iid3_h49",
+      "witnesses": 0
+    },
+    {
+      "A27_v3": null,
+      "changed_cells_vs_Eye": null,
+      "horizon": 49,
+      "input": {
+        "bytes": 614,
+        "path": "generated/tc2_1165/inputs/iid4_h49.json",
+        "sha256": "5081d6e41d5ec72e1ed1c2ec92e6e1661842b666e4879904a0a892b23c532fb6"
+      },
+      "kind": "iid",
+      "output": {
+        "bytes": 750,
+        "path": "generated/tc2_1165/outputs/iid4_h49.json",
+        "sha256": "1d36217c8985abb63031ef13ced960e7fa50fcbd676465f49eb491d15a8138c0"
+      },
+      "peak_rss_bytes": 12468224,
+      "progress": {
+        "actions_fixed_certified": 1,
+        "allocation_cap_MiB": 5000,
+        "distinct_emission_constraints": 0,
+        "elapsed_seconds": 0.000263834,
+        "endpoint_entries_fixed_certified": 83,
+        "fixing_scope": "Explicit reset facts plus whole-value inferred SAT units; certified lower bounds, not all bit-level or entailed fixed values.",
+        "memory_cap_MiB": 6144,
+        "names_fixed_certified": 0,
+        "nodes": null,
+        "nodes_available": false,
+        "os_address_limit_set": false,
+        "os_data_limit_set": false,
+        "path_updates": 0,
+        "peak_rss_bytes": 12173312,
+        "phase": "precheck"
+      },
+      "readable": false,
+      "reason": "PROVED_ADJACENT_DOUBLE",
+      "seal": {
+        "bytes": 248,
+        "path": "generated/tc2_1165/outputs/iid4_h49_seal.json",
+        "sha256": "b301044aebcb0d0a7a5fb226104c7d1d020ce01220795d8f28556b71a8e4a338"
+      },
+      "seconds": 0.4520246669999324,
+      "status": "UNSAT",
+      "tag": "iid4_h49",
+      "witnesses": 0
+    },
+    {
+      "A27_v3": null,
+      "changed_cells_vs_Eye": null,
+      "horizon": 49,
+      "input": {
+        "bytes": 614,
+        "path": "generated/tc2_1165/inputs/iid5_h49.json",
+        "sha256": "956bb1e345d2212c1c18c8a23146f7017a78568bf972f6711822fb039fe6dedd"
+      },
+      "kind": "iid",
+      "output": {
+        "bytes": 749,
+        "path": "generated/tc2_1165/outputs/iid5_h49.json",
+        "sha256": "5daef0095d891c8a0a3c06647ea5c2e3fd26fe29fb90341ae37bf5e1ff018d47"
+      },
+      "peak_rss_bytes": 12451840,
+      "progress": {
+        "actions_fixed_certified": 1,
+        "allocation_cap_MiB": 5000,
+        "distinct_emission_constraints": 0,
+        "elapsed_seconds": 0.00025175,
+        "endpoint_entries_fixed_certified": 83,
+        "fixing_scope": "Explicit reset facts plus whole-value inferred SAT units; certified lower bounds, not all bit-level or entailed fixed values.",
+        "memory_cap_MiB": 6144,
+        "names_fixed_certified": 0,
+        "nodes": null,
+        "nodes_available": false,
+        "os_address_limit_set": false,
+        "os_data_limit_set": false,
+        "path_updates": 0,
+        "peak_rss_bytes": 12173312,
+        "phase": "precheck"
+      },
+      "readable": false,
+      "reason": "PROVED_ADJACENT_DOUBLE",
+      "seal": {
+        "bytes": 248,
+        "path": "generated/tc2_1165/outputs/iid5_h49_seal.json",
+        "sha256": "04116681b782e7cbb75950a4bb8dda37fe7e14ef1823957d4ef645aa0d76f00c"
+      },
+      "seconds": 0.4624916249886155,
+      "status": "UNSAT",
+      "tag": "iid5_h49",
+      "witnesses": 0
+    },
+    {
+      "A27_v3": null,
+      "changed_cells_vs_Eye": null,
+      "horizon": 49,
+      "input": {
+        "bytes": 614,
+        "path": "generated/tc2_1165/inputs/iid6_h49.json",
+        "sha256": "869f92d1bdb8c510d33161b6e9f408c24a1b6bcbb5b873ab1cbad80610253a59"
+      },
+      "kind": "iid",
+      "output": {
+        "bytes": 755,
+        "path": "generated/tc2_1165/outputs/iid6_h49.json",
+        "sha256": "d7ad4d2c97302060549e071676920ba63015efc4f3df170f9a643d867a265b06"
+      },
+      "peak_rss_bytes": 968245248,
+      "progress": {
+        "actions_fixed_certified": 1,
+        "allocation_cap_MiB": 5000,
+        "assertions": 8685,
+        "distinct_emission_constraints": 49,
+        "elapsed_seconds": 0.183859792,
+        "endpoint_entries_fixed_certified": 83,
+        "fixing_scope": "Explicit reset facts plus whole-value inferred SAT units; certified lower bounds, not all bit-level or entailed fixed values.",
+        "local_swap_links": 98,
+        "memory_cap_MiB": 6144,
+        "names_fixed_certified": 0,
+        "nodes": null,
+        "nodes_available": false,
+        "os_address_limit_set": false,
+        "os_data_limit_set": false,
+        "path_updates": 0,
+        "peak_rss_bytes": 54706176,
+        "phase": "checking"
+      },
+      "readable": false,
+      "reason": "TIME",
+      "seal": {
+        "bytes": 248,
+        "path": "generated/tc2_1165/outputs/iid6_h49_seal.json",
+        "sha256": "2bc26dd316487091420b4acf43212bd81928d4729919ec5f5ff5337c603b3649"
+      },
+      "seconds": 60.17035237501841,
+      "status": "CAPPED",
+      "tag": "iid6_h49",
+      "witnesses": 0
+    },
+    {
+      "A27_v3": null,
+      "changed_cells_vs_Eye": null,
+      "horizon": 49,
+      "input": {
+        "bytes": 609,
+        "path": "generated/tc2_1165/inputs/iid7_h49.json",
+        "sha256": "7be59527be72930c967402c2a2a01effde37e9561c6ac65acb1ad670b5363eed"
+      },
+      "kind": "iid",
+      "output": {
+        "bytes": 755,
+        "path": "generated/tc2_1165/outputs/iid7_h49.json",
+        "sha256": "b4be358a1133ed3a43d8049c8f18ce7db07129fbfa2760afc2eae8a9e8aad8fb"
+      },
+      "peak_rss_bytes": 968146944,
+      "progress": {
+        "actions_fixed_certified": 1,
+        "allocation_cap_MiB": 5000,
+        "assertions": 8685,
+        "distinct_emission_constraints": 49,
+        "elapsed_seconds": 0.17578275,
+        "endpoint_entries_fixed_certified": 83,
+        "fixing_scope": "Explicit reset facts plus whole-value inferred SAT units; certified lower bounds, not all bit-level or entailed fixed values.",
+        "local_swap_links": 98,
+        "memory_cap_MiB": 6144,
+        "names_fixed_certified": 0,
+        "nodes": null,
+        "nodes_available": false,
+        "os_address_limit_set": false,
+        "os_data_limit_set": false,
+        "path_updates": 0,
+        "peak_rss_bytes": 54755328,
+        "phase": "checking"
+      },
+      "readable": false,
+      "reason": "TIME",
+      "seal": {
+        "bytes": 248,
+        "path": "generated/tc2_1165/outputs/iid7_h49_seal.json",
+        "sha256": "95e4730fa488930f841b7da6e6a5e16a6c6c5e9f052f66d4b45954ea0b76566a"
+      },
+      "seconds": 60.431902792013716,
+      "status": "CAPPED",
+      "tag": "iid7_h49",
+      "witnesses": 0
+    },
+    {
+      "A27_v3": null,
+      "changed_cells_vs_Eye": null,
+      "horizon": 49,
+      "input": {
+        "bytes": 610,
+        "path": "generated/tc2_1165/inputs/conditioned0_h49.json",
+        "sha256": "18343e75e5b74c3350a85c74dedbeaf450dc718b3a27a50993e0e5599b8c25af"
+      },
+      "kind": "conditioned",
+      "output": {
+        "bytes": 754,
+        "path": "generated/tc2_1165/outputs/conditioned0_h49.json",
+        "sha256": "1bf84bf3a4aeea820c5286ee43f4f0329a3a2bfc4b1f51de399a417530fd6078"
+      },
+      "peak_rss_bytes": 965394432,
+      "progress": {
+        "actions_fixed_certified": 1,
+        "allocation_cap_MiB": 5000,
+        "assertions": 8685,
+        "distinct_emission_constraints": 49,
+        "elapsed_seconds": 0.17609825,
+        "endpoint_entries_fixed_certified": 83,
+        "fixing_scope": "Explicit reset facts plus whole-value inferred SAT units; certified lower bounds, not all bit-level or entailed fixed values.",
+        "local_swap_links": 98,
+        "memory_cap_MiB": 6144,
+        "names_fixed_certified": 0,
+        "nodes": null,
+        "nodes_available": false,
+        "os_address_limit_set": false,
+        "os_data_limit_set": false,
+        "path_updates": 0,
+        "peak_rss_bytes": 54575104,
+        "phase": "checking"
+      },
+      "readable": false,
+      "reason": "TIME",
+      "seal": {
+        "bytes": 256,
+        "path": "generated/tc2_1165/outputs/conditioned0_h49_seal.json",
+        "sha256": "21058d129039981af0acee222482ddd054cc11da96ae63763a611b61abceb2ad"
+      },
+      "seconds": 60.12255150004057,
+      "status": "CAPPED",
+      "tag": "conditioned0_h49",
+      "witnesses": 0
+    },
+    {
+      "A27_v3": null,
+      "changed_cells_vs_Eye": null,
+      "horizon": 49,
+      "input": {
+        "bytes": 612,
+        "path": "generated/tc2_1165/inputs/conditioned1_h49.json",
+        "sha256": "785d662ad2684081f9143bbe9d47a423f784cbe0b0e007e6db70602afa18314d"
+      },
+      "kind": "conditioned",
+      "output": {
+        "bytes": 755,
+        "path": "generated/tc2_1165/outputs/conditioned1_h49.json",
+        "sha256": "2de6ce6813dc29d3dd86106b3d33045da34918629ed5305126a059f8bae718ee"
+      },
+      "peak_rss_bytes": 965885952,
+      "progress": {
+        "actions_fixed_certified": 1,
+        "allocation_cap_MiB": 5000,
+        "assertions": 8685,
+        "distinct_emission_constraints": 49,
+        "elapsed_seconds": 0.170969291,
+        "endpoint_entries_fixed_certified": 83,
+        "fixing_scope": "Explicit reset facts plus whole-value inferred SAT units; certified lower bounds, not all bit-level or entailed fixed values.",
+        "local_swap_links": 98,
+        "memory_cap_MiB": 6144,
+        "names_fixed_certified": 0,
+        "nodes": null,
+        "nodes_available": false,
+        "os_address_limit_set": false,
+        "os_data_limit_set": false,
+        "path_updates": 0,
+        "peak_rss_bytes": 54689792,
+        "phase": "checking"
+      },
+      "readable": false,
+      "reason": "TIME",
+      "seal": {
+        "bytes": 256,
+        "path": "generated/tc2_1165/outputs/conditioned1_h49_seal.json",
+        "sha256": "aafbf56676d7d699119b5aa659ab66199afefce1361e97a245f54878c98ef637"
+      },
+      "seconds": 60.37264104100177,
+      "status": "CAPPED",
+      "tag": "conditioned1_h49",
+      "witnesses": 0
+    },
+    {
+      "A27_v3": null,
+      "changed_cells_vs_Eye": null,
+      "horizon": 49,
+      "input": {
+        "bytes": 613,
+        "path": "generated/tc2_1165/inputs/conditioned2_h49.json",
+        "sha256": "c8cbb2faa060ee1ff9a80ffbc9e7f331e4952bd4a0832d3e1a9df31f2069d933"
+      },
+      "kind": "conditioned",
+      "output": {
+        "bytes": 755,
+        "path": "generated/tc2_1165/outputs/conditioned2_h49.json",
+        "sha256": "adb2daad89454c7d2f55a792a4c15d2ce9346181e5651f3d2a6663c2bf3218d7"
+      },
+      "peak_rss_bytes": 968441856,
+      "progress": {
+        "actions_fixed_certified": 1,
+        "allocation_cap_MiB": 5000,
+        "assertions": 8685,
+        "distinct_emission_constraints": 49,
+        "elapsed_seconds": 0.183908666,
+        "endpoint_entries_fixed_certified": 83,
+        "fixing_scope": "Explicit reset facts plus whole-value inferred SAT units; certified lower bounds, not all bit-level or entailed fixed values.",
+        "local_swap_links": 98,
+        "memory_cap_MiB": 6144,
+        "names_fixed_certified": 0,
+        "nodes": null,
+        "nodes_available": false,
+        "os_address_limit_set": false,
+        "os_data_limit_set": false,
+        "path_updates": 0,
+        "peak_rss_bytes": 54706176,
+        "phase": "checking"
+      },
+      "readable": false,
+      "reason": "TIME",
+      "seal": {
+        "bytes": 256,
+        "path": "generated/tc2_1165/outputs/conditioned2_h49_seal.json",
+        "sha256": "f0f2e293f4da4ae5def73770d312eae636c17ccd2f699c104eb773f214469dbe"
+      },
+      "seconds": 60.35480600001756,
+      "status": "CAPPED",
+      "tag": "conditioned2_h49",
+      "witnesses": 0
+    },
+    {
+      "A27_v3": null,
+      "changed_cells_vs_Eye": null,
+      "horizon": 49,
+      "input": {
+        "bytes": 614,
+        "path": "generated/tc2_1165/inputs/conditioned3_h49.json",
+        "sha256": "0dcded88eb7cac96548586b9a69e2770feba8bf4ac5e0815d8237fa640268d5c"
+      },
+      "kind": "conditioned",
+      "output": {
+        "bytes": 755,
+        "path": "generated/tc2_1165/outputs/conditioned3_h49.json",
+        "sha256": "d18e32b91f1abfd68d9b90b5af05e56a9d00b537b2ea2807bb6353e3114583ca"
+      },
+      "peak_rss_bytes": 997851136,
+      "progress": {
+        "actions_fixed_certified": 1,
+        "allocation_cap_MiB": 5000,
+        "assertions": 8685,
+        "distinct_emission_constraints": 49,
+        "elapsed_seconds": 0.183594208,
+        "endpoint_entries_fixed_certified": 83,
+        "fixing_scope": "Explicit reset facts plus whole-value inferred SAT units; certified lower bounds, not all bit-level or entailed fixed values.",
+        "local_swap_links": 98,
+        "memory_cap_MiB": 6144,
+        "names_fixed_certified": 0,
+        "nodes": null,
+        "nodes_available": false,
+        "os_address_limit_set": false,
+        "os_data_limit_set": false,
+        "path_updates": 0,
+        "peak_rss_bytes": 54706176,
+        "phase": "checking"
+      },
+      "readable": false,
+      "reason": "TIME",
+      "seal": {
+        "bytes": 256,
+        "path": "generated/tc2_1165/outputs/conditioned3_h49_seal.json",
+        "sha256": "943ff16575ac62858cd39d5600c59c3973f3c82567a006db9f0e38f95cee1a8d"
+      },
+      "seconds": 60.08338708401425,
+      "status": "CAPPED",
+      "tag": "conditioned3_h49",
+      "witnesses": 0
+    },
+    {
+      "A27_v3": null,
+      "changed_cells_vs_Eye": null,
+      "horizon": 49,
+      "input": {
+        "bytes": 615,
+        "path": "generated/tc2_1165/inputs/conditioned4_h49.json",
+        "sha256": "521ee7e5ff0765b75dd73b7b14db38a742cef1ae8a3d7e2461ddde1094d2428f"
+      },
+      "kind": "conditioned",
+      "output": {
+        "bytes": 755,
+        "path": "generated/tc2_1165/outputs/conditioned4_h49.json",
+        "sha256": "d05819b3948bc2b62963cd32fbe03d31dff6cc065cbd10a25172cd9886f2e478"
+      },
+      "peak_rss_bytes": 1004060672,
+      "progress": {
+        "actions_fixed_certified": 1,
+        "allocation_cap_MiB": 5000,
+        "assertions": 8685,
+        "distinct_emission_constraints": 49,
+        "elapsed_seconds": 0.145022375,
+        "endpoint_entries_fixed_certified": 83,
+        "fixing_scope": "Explicit reset facts plus whole-value inferred SAT units; certified lower bounds, not all bit-level or entailed fixed values.",
+        "local_swap_links": 98,
+        "memory_cap_MiB": 6144,
+        "names_fixed_certified": 0,
+        "nodes": null,
+        "nodes_available": false,
+        "os_address_limit_set": false,
+        "os_data_limit_set": false,
+        "path_updates": 0,
+        "peak_rss_bytes": 54706176,
+        "phase": "checking"
+      },
+      "readable": false,
+      "reason": "TIME",
+      "seal": {
+        "bytes": 256,
+        "path": "generated/tc2_1165/outputs/conditioned4_h49_seal.json",
+        "sha256": "4601128a3d14c9a43594e8b022f29046c8c70350f7f7f624185820ea76384b4c"
+      },
+      "seconds": 60.21414683299372,
+      "status": "CAPPED",
+      "tag": "conditioned4_h49",
+      "witnesses": 0
+    },
+    {
+      "A27_v3": null,
+      "changed_cells_vs_Eye": null,
+      "horizon": 49,
+      "input": {
+        "bytes": 615,
+        "path": "generated/tc2_1165/inputs/Eye_h49.json",
+        "sha256": "91ef7bfa411629366c72cc0df1c6ac561a9f73463bb40a3b6f818097deee7dfc"
+      },
+      "kind": "Eye",
+      "output": {
+        "bytes": 755,
+        "path": "generated/tc2_1165/outputs/Eye_h49.json",
+        "sha256": "a45af28889dbab8913df2b978816ae1d0986d3008cfe61afc2d49a1612865f0b"
+      },
+      "peak_rss_bytes": 1104461824,
+      "progress": {
+        "actions_fixed_certified": 1,
+        "allocation_cap_MiB": 5000,
+        "assertions": 8685,
+        "distinct_emission_constraints": 49,
+        "elapsed_seconds": 0.137331667,
+        "endpoint_entries_fixed_certified": 83,
+        "fixing_scope": "Explicit reset facts plus whole-value inferred SAT units; certified lower bounds, not all bit-level or entailed fixed values.",
+        "local_swap_links": 98,
+        "memory_cap_MiB": 6144,
+        "names_fixed_certified": 0,
+        "nodes": null,
+        "nodes_available": false,
+        "os_address_limit_set": false,
+        "os_data_limit_set": false,
+        "path_updates": 0,
+        "peak_rss_bytes": 54558720,
+        "phase": "checking"
+      },
+      "readable": false,
+      "reason": "TIME",
+      "seal": {
+        "bytes": 247,
+        "path": "generated/tc2_1165/outputs/Eye_h49_seal.json",
+        "sha256": "6a77d224fec1bc573a0ebcc59fab5e424b0cf1c71dec3f48f390f824b9939c01"
+      },
+      "seconds": 600.2911738749826,
+      "status": "CAPPED",
+      "tag": "Eye_h49",
+      "witnesses": 0
+    },
+    {
+      "A27_v3": null,
+      "changed_cells_vs_Eye": null,
+      "horizon": 49,
+      "input": {
+        "bytes": 617,
+        "path": "generated/tc2_1165/inputs/conditioned5_h49.json",
+        "sha256": "94b5f37f75d6f043e9f3d9a0918db85432b32cdfa33255d472db19995c534872"
+      },
+      "kind": "conditioned",
+      "output": {
+        "bytes": 755,
+        "path": "generated/tc2_1165/outputs/conditioned5_h49.json",
+        "sha256": "051ab87261c068fefab986334ed32a4a1a42d12e9b58d6f3ace06f8d0cdf02f2"
+      },
+      "peak_rss_bytes": 1002995712,
+      "progress": {
+        "actions_fixed_certified": 1,
+        "allocation_cap_MiB": 5000,
+        "assertions": 8685,
+        "distinct_emission_constraints": 49,
+        "elapsed_seconds": 0.270408625,
+        "endpoint_entries_fixed_certified": 83,
+        "fixing_scope": "Explicit reset facts plus whole-value inferred SAT units; certified lower bounds, not all bit-level or entailed fixed values.",
+        "local_swap_links": 98,
+        "memory_cap_MiB": 6144,
+        "names_fixed_certified": 0,
+        "nodes": null,
+        "nodes_available": false,
+        "os_address_limit_set": false,
+        "os_data_limit_set": false,
+        "path_updates": 0,
+        "peak_rss_bytes": 54738944,
+        "phase": "checking"
+      },
+      "readable": false,
+      "reason": "TIME",
+      "seal": {
+        "bytes": 256,
+        "path": "generated/tc2_1165/outputs/conditioned5_h49_seal.json",
+        "sha256": "22dda0f072a97832ec552a816c988dbc358d9860fd4b59c7c87a65edb79a5073"
+      },
+      "seconds": 60.08870412502438,
+      "status": "CAPPED",
+      "tag": "conditioned5_h49",
+      "witnesses": 0
+    },
+    {
+      "A27_v3": null,
+      "changed_cells_vs_Eye": null,
+      "horizon": 49,
+      "input": {
+        "bytes": 610,
+        "path": "generated/tc2_1165/inputs/conditioned6_h49.json",
+        "sha256": "40ea1e5eaa5c4f2bb4ad157dcd7e4435d11aa3c5e4e89ed2b9175fcb4f4c6d13"
+      },
+      "kind": "conditioned",
+      "output": {
+        "bytes": 756,
+        "path": "generated/tc2_1165/outputs/conditioned6_h49.json",
+        "sha256": "57b26ef807ae72a93a072d0249a07c3c50531db98eb609d2c6f8afef059258fd"
+      },
+      "peak_rss_bytes": 1000259584,
+      "progress": {
+        "actions_fixed_certified": 1,
+        "allocation_cap_MiB": 5000,
+        "assertions": 8685,
+        "distinct_emission_constraints": 49,
+        "elapsed_seconds": 0.164128792,
+        "endpoint_entries_fixed_certified": 83,
+        "fixing_scope": "Explicit reset facts plus whole-value inferred SAT units; certified lower bounds, not all bit-level or entailed fixed values.",
+        "local_swap_links": 98,
+        "memory_cap_MiB": 6144,
+        "names_fixed_certified": 0,
+        "nodes": null,
+        "nodes_available": false,
+        "os_address_limit_set": false,
+        "os_data_limit_set": false,
+        "path_updates": 0,
+        "peak_rss_bytes": 54706176,
+        "phase": "checking"
+      },
+      "readable": false,
+      "reason": "TIME",
+      "seal": {
+        "bytes": 256,
+        "path": "generated/tc2_1165/outputs/conditioned6_h49_seal.json",
+        "sha256": "00c1e5cda077204f4a73d3c283c290dfc996af18c4e7a2233966d3a3cccbba38"
+      },
+      "seconds": 60.228696209029295,
+      "status": "CAPPED",
+      "tag": "conditioned6_h49",
+      "witnesses": 0
+    },
+    {
+      "A27_v3": null,
+      "changed_cells_vs_Eye": null,
+      "horizon": 49,
+      "input": {
+        "bytes": 615,
+        "path": "generated/tc2_1165/inputs/conditioned7_h49.json",
+        "sha256": "6e4f8b030b6b9bd68468c620b97c35e8ccb4217d0883ed6f738229993340e2ee"
+      },
+      "kind": "conditioned",
+      "output": {
+        "bytes": 756,
+        "path": "generated/tc2_1165/outputs/conditioned7_h49.json",
+        "sha256": "64bb8de3f6e1470ac0893cbfa315af8a42ed8e2bc679b3420d515c320bbf26f7"
+      },
+      "peak_rss_bytes": 970129408,
+      "progress": {
+        "actions_fixed_certified": 1,
+        "allocation_cap_MiB": 5000,
+        "assertions": 8685,
+        "distinct_emission_constraints": 49,
+        "elapsed_seconds": 0.146714833,
+        "endpoint_entries_fixed_certified": 83,
+        "fixing_scope": "Explicit reset facts plus whole-value inferred SAT units; certified lower bounds, not all bit-level or entailed fixed values.",
+        "local_swap_links": 98,
+        "memory_cap_MiB": 6144,
+        "names_fixed_certified": 0,
+        "nodes": null,
+        "nodes_available": false,
+        "os_address_limit_set": false,
+        "os_data_limit_set": false,
+        "path_updates": 0,
+        "peak_rss_bytes": 54706176,
+        "phase": "checking"
+      },
+      "readable": false,
+      "reason": "TIME",
+      "seal": {
+        "bytes": 256,
+        "path": "generated/tc2_1165/outputs/conditioned7_h49_seal.json",
+        "sha256": "22de414b3ce32f7807d7feef1f780cce0f607442e17a145c14e306fd64d0dbd3"
+      },
+      "seconds": 60.115360792027786,
+      "status": "CAPPED",
+      "tag": "conditioned7_h49",
+      "witnesses": 0
+    },
+    {
+      "A27_v3": null,
+      "changed_cells_vs_Eye": 23,
+      "horizon": 49,
+      "input": {
+        "bytes": 615,
+        "path": "generated/tc2_1165/inputs/parent_null0_h49.json",
+        "sha256": "55a19306f9558351165ffbb0d85fe3c7595dcf8a6a23f0b64c7e216fda7f5b9c"
+      },
+      "kind": "parent_null",
+      "output": {
+        "bytes": 754,
+        "path": "generated/tc2_1165/outputs/parent_null0_h49.json",
+        "sha256": "314e4c2f003648787911f2a805d138ce6d919948ab8a5851c0c8cac87cf96bdb"
+      },
+      "peak_rss_bytes": 980025344,
+      "progress": {
+        "actions_fixed_certified": 1,
+        "allocation_cap_MiB": 5000,
+        "assertions": 8685,
+        "distinct_emission_constraints": 49,
+        "elapsed_seconds": 0.171492792,
+        "endpoint_entries_fixed_certified": 83,
+        "fixing_scope": "Explicit reset facts plus whole-value inferred SAT units; certified lower bounds, not all bit-level or entailed fixed values.",
+        "local_swap_links": 98,
+        "memory_cap_MiB": 6144,
+        "names_fixed_certified": 0,
+        "nodes": null,
+        "nodes_available": false,
+        "os_address_limit_set": false,
+        "os_data_limit_set": false,
+        "path_updates": 0,
+        "peak_rss_bytes": 54738944,
+        "phase": "checking"
+      },
+      "readable": false,
+      "reason": "TIME",
+      "seal": {
+        "bytes": 256,
+        "path": "generated/tc2_1165/outputs/parent_null0_h49_seal.json",
+        "sha256": "3394875c9935e61943a11ded71a2c75018f4212407e5481499683a80da8712a8"
+      },
+      "seconds": 60.2135690409923,
+      "status": "CAPPED",
+      "tag": "parent_null0_h49",
+      "witnesses": 0
+    },
+    {
+      "A27_v3": null,
+      "changed_cells_vs_Eye": 23,
+      "horizon": 49,
+      "input": {
+        "bytes": 615,
+        "path": "generated/tc2_1165/inputs/parent_null1_h49.json",
+        "sha256": "a5f57457c72259eedf9b157472ffad3a7114b24a1d07515072ead813f4bfa25e"
+      },
+      "kind": "parent_null",
+      "output": {
+        "bytes": 756,
+        "path": "generated/tc2_1165/outputs/parent_null1_h49.json",
+        "sha256": "56abefe4c29ad4325fb16e57fedf195af7e916a3ea6fd80e7b50d7deea60bf4d"
+      },
+      "peak_rss_bytes": 985186304,
+      "progress": {
+        "actions_fixed_certified": 1,
+        "allocation_cap_MiB": 5000,
+        "assertions": 8685,
+        "distinct_emission_constraints": 49,
+        "elapsed_seconds": 0.200117292,
+        "endpoint_entries_fixed_certified": 83,
+        "fixing_scope": "Explicit reset facts plus whole-value inferred SAT units; certified lower bounds, not all bit-level or entailed fixed values.",
+        "local_swap_links": 98,
+        "memory_cap_MiB": 6144,
+        "names_fixed_certified": 0,
+        "nodes": null,
+        "nodes_available": false,
+        "os_address_limit_set": false,
+        "os_data_limit_set": false,
+        "path_updates": 0,
+        "peak_rss_bytes": 54706176,
+        "phase": "checking"
+      },
+      "readable": false,
+      "reason": "TIME",
+      "seal": {
+        "bytes": 256,
+        "path": "generated/tc2_1165/outputs/parent_null1_h49_seal.json",
+        "sha256": "6d5c64b6277848b0ec53f0f407117bea9bac205053fdf40106fcbb405de16060"
+      },
+      "seconds": 60.340983457979746,
+      "status": "CAPPED",
+      "tag": "parent_null1_h49",
+      "witnesses": 0
+    },
+    {
+      "A27_v3": null,
+      "changed_cells_vs_Eye": 23,
+      "horizon": 49,
+      "input": {
+        "bytes": 615,
+        "path": "generated/tc2_1165/inputs/parent_null2_h49.json",
+        "sha256": "70c33e01e25905c8d7baeadd4ee5f4ea4015255ab0c01e3ce694467a69a6aed5"
+      },
+      "kind": "parent_null",
+      "output": {
+        "bytes": 755,
+        "path": "generated/tc2_1165/outputs/parent_null2_h49.json",
+        "sha256": "ee028c4f8df97aaa482aa0e2aae0f4b71fffc1aa8756dea311aad853fa0196e7"
+      },
+      "peak_rss_bytes": 984825856,
+      "progress": {
+        "actions_fixed_certified": 1,
+        "allocation_cap_MiB": 5000,
+        "assertions": 8685,
+        "distinct_emission_constraints": 49,
+        "elapsed_seconds": 0.175316334,
+        "endpoint_entries_fixed_certified": 83,
+        "fixing_scope": "Explicit reset facts plus whole-value inferred SAT units; certified lower bounds, not all bit-level or entailed fixed values.",
+        "local_swap_links": 98,
+        "memory_cap_MiB": 6144,
+        "names_fixed_certified": 0,
+        "nodes": null,
+        "nodes_available": false,
+        "os_address_limit_set": false,
+        "os_data_limit_set": false,
+        "path_updates": 0,
+        "peak_rss_bytes": 54673408,
+        "phase": "checking"
+      },
+      "readable": false,
+      "reason": "TIME",
+      "seal": {
+        "bytes": 256,
+        "path": "generated/tc2_1165/outputs/parent_null2_h49_seal.json",
+        "sha256": "6e13a04a451919385a9b99200113a05530b6de7adda90a454715a55c75dada9d"
+      },
+      "seconds": 60.12449812499108,
+      "status": "CAPPED",
+      "tag": "parent_null2_h49",
+      "witnesses": 0
+    },
+    {
+      "A27_v3": null,
+      "changed_cells_vs_Eye": 23,
+      "horizon": 49,
+      "input": {
+        "bytes": 615,
+        "path": "generated/tc2_1165/inputs/parent_null3_h49.json",
+        "sha256": "e46d187217366e76a3d4ec731021196565629d59c8f0e739f0f7f478326f3354"
+      },
+      "kind": "parent_null",
+      "output": {
+        "bytes": 755,
+        "path": "generated/tc2_1165/outputs/parent_null3_h49.json",
+        "sha256": "b9c9a51e7f80b012461ed3ddb4208d0707467c8bb7c8a2b15295100d4459f943"
+      },
+      "peak_rss_bytes": 968097792,
+      "progress": {
+        "actions_fixed_certified": 1,
+        "allocation_cap_MiB": 5000,
+        "assertions": 8685,
+        "distinct_emission_constraints": 49,
+        "elapsed_seconds": 0.166861875,
+        "endpoint_entries_fixed_certified": 83,
+        "fixing_scope": "Explicit reset facts plus whole-value inferred SAT units; certified lower bounds, not all bit-level or entailed fixed values.",
+        "local_swap_links": 98,
+        "memory_cap_MiB": 6144,
+        "names_fixed_certified": 0,
+        "nodes": null,
+        "nodes_available": false,
+        "os_address_limit_set": false,
+        "os_data_limit_set": false,
+        "path_updates": 0,
+        "peak_rss_bytes": 54706176,
+        "phase": "checking"
+      },
+      "readable": false,
+      "reason": "TIME",
+      "seal": {
+        "bytes": 256,
+        "path": "generated/tc2_1165/outputs/parent_null3_h49_seal.json",
+        "sha256": "55f88bef60ad6ffb6fef6c9f157e271ce2a0c23540e3db41aeeb37f3b7845416"
+      },
+      "seconds": 60.21628958301153,
+      "status": "CAPPED",
+      "tag": "parent_null3_h49",
+      "witnesses": 0
+    },
+    {
+      "A27_v3": null,
+      "changed_cells_vs_Eye": null,
+      "horizon": 98,
+      "input": {
+        "bytes": 1098,
+        "path": "generated/tc2_1165/inputs/iid0_h98.json",
+        "sha256": "029bc73303551d74f71bc0651cae91fec19cb5aae04d795f7159f6ae53106382"
+      },
+      "kind": "iid",
+      "output": {
+        "bytes": 757,
+        "path": "generated/tc2_1165/outputs/iid0_h98.json",
+        "sha256": "3223771802d80ec6508b7df31b4d27a8577e92b03164db3348481f3885593ae7"
+      },
+      "peak_rss_bytes": 1773256704,
+      "progress": {
+        "actions_fixed_certified": 1,
+        "allocation_cap_MiB": 5000,
+        "assertions": 13046,
+        "distinct_emission_constraints": 98,
+        "elapsed_seconds": 0.388262541,
+        "endpoint_entries_fixed_certified": 83,
+        "fixing_scope": "Explicit reset facts plus whole-value inferred SAT units; certified lower bounds, not all bit-level or entailed fixed values.",
+        "local_swap_links": 196,
+        "memory_cap_MiB": 6144,
+        "names_fixed_certified": 0,
+        "nodes": null,
+        "nodes_available": false,
+        "os_address_limit_set": false,
+        "os_data_limit_set": false,
+        "path_updates": 0,
+        "peak_rss_bytes": 94273536,
+        "phase": "checking"
+      },
+      "readable": false,
+      "reason": "TIME",
+      "seal": {
+        "bytes": 248,
+        "path": "generated/tc2_1165/outputs/iid0_h98_seal.json",
+        "sha256": "3dd0b99226992561160325a8af4b0f92bbf43602883bc21d4fff96bf877d7820"
+      },
+      "seconds": 60.23728920798749,
+      "status": "CAPPED",
+      "tag": "iid0_h98",
+      "witnesses": 0
+    },
+    {
+      "A27_v3": null,
+      "changed_cells_vs_Eye": null,
+      "horizon": 98,
+      "input": {
+        "bytes": 1099,
+        "path": "generated/tc2_1165/inputs/iid1_h98.json",
+        "sha256": "fca6dff67d8e7ad476250be0fe1f99ca701e70163f981fe301933d53c78d9a3e"
+      },
+      "kind": "iid",
+      "output": {
+        "bytes": 747,
+        "path": "generated/tc2_1165/outputs/iid1_h98.json",
+        "sha256": "1c1096f11b5316e3b07a16922281c8a4796ff7d93840af7255ddfe9a77e2c924"
+      },
+      "peak_rss_bytes": 12451840,
+      "progress": {
+        "actions_fixed_certified": 1,
+        "allocation_cap_MiB": 5000,
+        "distinct_emission_constraints": 0,
+        "elapsed_seconds": 0.000332,
+        "endpoint_entries_fixed_certified": 83,
+        "fixing_scope": "Explicit reset facts plus whole-value inferred SAT units; certified lower bounds, not all bit-level or entailed fixed values.",
+        "memory_cap_MiB": 6144,
+        "names_fixed_certified": 0,
+        "nodes": null,
+        "nodes_available": false,
+        "os_address_limit_set": false,
+        "os_data_limit_set": false,
+        "path_updates": 0,
+        "peak_rss_bytes": 12173312,
+        "phase": "precheck"
+      },
+      "readable": false,
+      "reason": "PROVED_ADJACENT_DOUBLE",
+      "seal": {
+        "bytes": 248,
+        "path": "generated/tc2_1165/outputs/iid1_h98_seal.json",
+        "sha256": "34c422199c2c5a0a2e2deed22c0ab2ae15d0a40f5f422a5bf800381029617ac0"
+      },
+      "seconds": 0.47643400001106784,
+      "status": "UNSAT",
+      "tag": "iid1_h98",
+      "witnesses": 0
+    },
+    {
+      "A27_v3": null,
+      "changed_cells_vs_Eye": null,
+      "horizon": 98,
+      "input": {
+        "bytes": 1098,
+        "path": "generated/tc2_1165/inputs/iid2_h98.json",
+        "sha256": "5bc4b57f0fb8df56597672a027c573def0031a98455b3f87bb231ae7dc4622d3"
+      },
+      "kind": "iid",
+      "output": {
+        "bytes": 748,
+        "path": "generated/tc2_1165/outputs/iid2_h98.json",
+        "sha256": "8f5ecafb09ae4be23cf612a090ebd4862752b72a7073fce8a12a85f238ed951b"
+      },
+      "peak_rss_bytes": 12451840,
+      "progress": {
+        "actions_fixed_certified": 1,
+        "allocation_cap_MiB": 5000,
+        "distinct_emission_constraints": 0,
+        "elapsed_seconds": 0.000286458,
+        "endpoint_entries_fixed_certified": 83,
+        "fixing_scope": "Explicit reset facts plus whole-value inferred SAT units; certified lower bounds, not all bit-level or entailed fixed values.",
+        "memory_cap_MiB": 6144,
+        "names_fixed_certified": 0,
+        "nodes": null,
+        "nodes_available": false,
+        "os_address_limit_set": false,
+        "os_data_limit_set": false,
+        "path_updates": 0,
+        "peak_rss_bytes": 12173312,
+        "phase": "precheck"
+      },
+      "readable": false,
+      "reason": "PROVED_ADJACENT_DOUBLE",
+      "seal": {
+        "bytes": 248,
+        "path": "generated/tc2_1165/outputs/iid2_h98_seal.json",
+        "sha256": "1174ab9f1816273da98c3db403eb5f168b32f58ee81bbf12e97026f7d54952eb"
+      },
+      "seconds": 0.4038376669632271,
+      "status": "UNSAT",
+      "tag": "iid2_h98",
+      "witnesses": 0
+    },
+    {
+      "A27_v3": null,
+      "changed_cells_vs_Eye": null,
+      "horizon": 98,
+      "input": {
+        "bytes": 1099,
+        "path": "generated/tc2_1165/inputs/iid3_h98.json",
+        "sha256": "adbd2800b9db5fc8fd1fe6636ae73e4cb76f7c1fa03b5ffc5f5162658e94fdd4"
+      },
+      "kind": "iid",
+      "output": {
+        "bytes": 750,
+        "path": "generated/tc2_1165/outputs/iid3_h98.json",
+        "sha256": "84e6416ecb265bb2e1996040cc951d0e8aa8042d0d2890066be646bb2d50bca7"
+      },
+      "peak_rss_bytes": 12468224,
+      "progress": {
+        "actions_fixed_certified": 1,
+        "allocation_cap_MiB": 5000,
+        "distinct_emission_constraints": 0,
+        "elapsed_seconds": 0.000260292,
+        "endpoint_entries_fixed_certified": 83,
+        "fixing_scope": "Explicit reset facts plus whole-value inferred SAT units; certified lower bounds, not all bit-level or entailed fixed values.",
+        "memory_cap_MiB": 6144,
+        "names_fixed_certified": 0,
+        "nodes": null,
+        "nodes_available": false,
+        "os_address_limit_set": false,
+        "os_data_limit_set": false,
+        "path_updates": 0,
+        "peak_rss_bytes": 12173312,
+        "phase": "precheck"
+      },
+      "readable": false,
+      "reason": "PROVED_ADJACENT_DOUBLE",
+      "seal": {
+        "bytes": 248,
+        "path": "generated/tc2_1165/outputs/iid3_h98_seal.json",
+        "sha256": "510aafc126cfaf6acc097832c9e53e2090a98e7003a3f1f0ffb9571f356af5f9"
+      },
+      "seconds": 0.34344558301381767,
+      "status": "UNSAT",
+      "tag": "iid3_h98",
+      "witnesses": 0
+    },
+    {
+      "A27_v3": null,
+      "changed_cells_vs_Eye": null,
+      "horizon": 98,
+      "input": {
+        "bytes": 1097,
+        "path": "generated/tc2_1165/inputs/iid4_h98.json",
+        "sha256": "c9bb1f7d768349c95c7bac36ef4601c54fd4f0cf23188d0b03b3f5525164bc23"
+      },
+      "kind": "iid",
+      "output": {
+        "bytes": 750,
+        "path": "generated/tc2_1165/outputs/iid4_h98.json",
+        "sha256": "72913900e9fa428e6c293f269c520cbfc2307e33d6f079dcedf019d36895005c"
+      },
+      "peak_rss_bytes": 12468224,
+      "progress": {
+        "actions_fixed_certified": 1,
+        "allocation_cap_MiB": 5000,
+        "distinct_emission_constraints": 0,
+        "elapsed_seconds": 0.000278917,
+        "endpoint_entries_fixed_certified": 83,
+        "fixing_scope": "Explicit reset facts plus whole-value inferred SAT units; certified lower bounds, not all bit-level or entailed fixed values.",
+        "memory_cap_MiB": 6144,
+        "names_fixed_certified": 0,
+        "nodes": null,
+        "nodes_available": false,
+        "os_address_limit_set": false,
+        "os_data_limit_set": false,
+        "path_updates": 0,
+        "peak_rss_bytes": 12173312,
+        "phase": "precheck"
+      },
+      "readable": false,
+      "reason": "PROVED_ADJACENT_DOUBLE",
+      "seal": {
+        "bytes": 248,
+        "path": "generated/tc2_1165/outputs/iid4_h98_seal.json",
+        "sha256": "af88a0a30f435d8e43659ce4bfbc0f95b05b265802f5f94b39ca2b3f8a35a7b1"
+      },
+      "seconds": 0.4164501670165919,
+      "status": "UNSAT",
+      "tag": "iid4_h98",
+      "witnesses": 0
+    },
+    {
+      "A27_v3": null,
+      "changed_cells_vs_Eye": null,
+      "horizon": 98,
+      "input": {
+        "bytes": 1101,
+        "path": "generated/tc2_1165/inputs/iid5_h98.json",
+        "sha256": "8a402479c19c1dd20c148d6cbd8708f4e298dd652fcede39379c328c16da6958"
+      },
+      "kind": "iid",
+      "output": {
+        "bytes": 748,
+        "path": "generated/tc2_1165/outputs/iid5_h98.json",
+        "sha256": "98a375cb131704e63329e5fd9fdefc9d7f5a20b0ea58563c2388f96e1833bf6d"
+      },
+      "peak_rss_bytes": 12468224,
+      "progress": {
+        "actions_fixed_certified": 1,
+        "allocation_cap_MiB": 5000,
+        "distinct_emission_constraints": 0,
+        "elapsed_seconds": 0.0009855,
+        "endpoint_entries_fixed_certified": 83,
+        "fixing_scope": "Explicit reset facts plus whole-value inferred SAT units; certified lower bounds, not all bit-level or entailed fixed values.",
+        "memory_cap_MiB": 6144,
+        "names_fixed_certified": 0,
+        "nodes": null,
+        "nodes_available": false,
+        "os_address_limit_set": false,
+        "os_data_limit_set": false,
+        "path_updates": 0,
+        "peak_rss_bytes": 12173312,
+        "phase": "precheck"
+      },
+      "readable": false,
+      "reason": "PROVED_ADJACENT_DOUBLE",
+      "seal": {
+        "bytes": 248,
+        "path": "generated/tc2_1165/outputs/iid5_h98_seal.json",
+        "sha256": "2aafa993383046bb8e398fe40344cdbe5efcf7e21184be73c7e44a55dee08295"
+      },
+      "seconds": 0.46119674999499694,
+      "status": "UNSAT",
+      "tag": "iid5_h98",
+      "witnesses": 0
+    },
+    {
+      "A27_v3": null,
+      "changed_cells_vs_Eye": null,
+      "horizon": 98,
+      "input": {
+        "bytes": 1100,
+        "path": "generated/tc2_1165/inputs/iid6_h98.json",
+        "sha256": "4db667e1b849b4b47d2f7d70c9713427713683dc5d74bd1eaef0e0488b10a8a6"
+      },
+      "kind": "iid",
+      "output": {
+        "bytes": 757,
+        "path": "generated/tc2_1165/outputs/iid6_h98.json",
+        "sha256": "06ee245fb94a01d7da6d3c8d29b4dc67dbd229cbb34680dc4a4552b3c22fa30b"
+      },
+      "peak_rss_bytes": 1773027328,
+      "progress": {
+        "actions_fixed_certified": 1,
+        "allocation_cap_MiB": 5000,
+        "assertions": 13046,
+        "distinct_emission_constraints": 98,
+        "elapsed_seconds": 0.346667584,
+        "endpoint_entries_fixed_certified": 83,
+        "fixing_scope": "Explicit reset facts plus whole-value inferred SAT units; certified lower bounds, not all bit-level or entailed fixed values.",
+        "local_swap_links": 196,
+        "memory_cap_MiB": 6144,
+        "names_fixed_certified": 0,
+        "nodes": null,
+        "nodes_available": false,
+        "os_address_limit_set": false,
+        "os_data_limit_set": false,
+        "path_updates": 0,
+        "peak_rss_bytes": 94257152,
+        "phase": "checking"
+      },
+      "readable": false,
+      "reason": "TIME",
+      "seal": {
+        "bytes": 248,
+        "path": "generated/tc2_1165/outputs/iid6_h98_seal.json",
+        "sha256": "d2af3961fe72744ae74c1a13fb94c6f506f233497bfb06b9d18117048d3c406d"
+      },
+      "seconds": 60.38125604199013,
+      "status": "CAPPED",
+      "tag": "iid6_h98",
+      "witnesses": 0
+    },
+    {
+      "A27_v3": null,
+      "changed_cells_vs_Eye": null,
+      "horizon": 98,
+      "input": {
+        "bytes": 1096,
+        "path": "generated/tc2_1165/inputs/iid7_h98.json",
+        "sha256": "4dfc1c6a2f6670c64e29e06555c3aaabe734df9a88b0ca4fca1a161817a0acbc"
+      },
+      "kind": "iid",
+      "output": {
+        "bytes": 757,
+        "path": "generated/tc2_1165/outputs/iid7_h98.json",
+        "sha256": "e8fa18832bf1f62aa2282e6899e81ce89ba0a3d6179149605451f3897f6c31a3"
+      },
+      "peak_rss_bytes": 1774108672,
+      "progress": {
+        "actions_fixed_certified": 1,
+        "allocation_cap_MiB": 5000,
+        "assertions": 13046,
+        "distinct_emission_constraints": 98,
+        "elapsed_seconds": 0.339156292,
+        "endpoint_entries_fixed_certified": 83,
+        "fixing_scope": "Explicit reset facts plus whole-value inferred SAT units; certified lower bounds, not all bit-level or entailed fixed values.",
+        "local_swap_links": 196,
+        "memory_cap_MiB": 6144,
+        "names_fixed_certified": 0,
+        "nodes": null,
+        "nodes_available": false,
+        "os_address_limit_set": false,
+        "os_data_limit_set": false,
+        "path_updates": 0,
+        "peak_rss_bytes": 94224384,
+        "phase": "checking"
+      },
+      "readable": false,
+      "reason": "TIME",
+      "seal": {
+        "bytes": 248,
+        "path": "generated/tc2_1165/outputs/iid7_h98_seal.json",
+        "sha256": "3052e9ec00028eba2f2f67b9ffe4b3f4c4cf280f98ba8ec668cee5c985a42903"
+      },
+      "seconds": 60.41927770798793,
+      "status": "CAPPED",
+      "tag": "iid7_h98",
+      "witnesses": 0
+    },
+    {
+      "A27_v3": null,
+      "changed_cells_vs_Eye": null,
+      "horizon": 98,
+      "input": {
+        "bytes": 1095,
+        "path": "generated/tc2_1165/inputs/conditioned0_h98.json",
+        "sha256": "861e1cf8520ce0ae5e764f624ce1fe9cd5351f0f189ed6f8c5f6baf01c7b4173"
+      },
+      "kind": "conditioned",
+      "output": {
+        "bytes": 758,
+        "path": "generated/tc2_1165/outputs/conditioned0_h98.json",
+        "sha256": "4ca75f684b1fcd4bf53823ecc067205b66ba266620eec2f984d153c3f2b8a997"
+      },
+      "peak_rss_bytes": 1775075328,
+      "progress": {
+        "actions_fixed_certified": 1,
+        "allocation_cap_MiB": 5000,
+        "assertions": 13046,
+        "distinct_emission_constraints": 98,
+        "elapsed_seconds": 0.350701542,
+        "endpoint_entries_fixed_certified": 83,
+        "fixing_scope": "Explicit reset facts plus whole-value inferred SAT units; certified lower bounds, not all bit-level or entailed fixed values.",
+        "local_swap_links": 196,
+        "memory_cap_MiB": 6144,
+        "names_fixed_certified": 0,
+        "nodes": null,
+        "nodes_available": false,
+        "os_address_limit_set": false,
+        "os_data_limit_set": false,
+        "path_updates": 0,
+        "peak_rss_bytes": 94208000,
+        "phase": "checking"
+      },
+      "readable": false,
+      "reason": "TIME",
+      "seal": {
+        "bytes": 256,
+        "path": "generated/tc2_1165/outputs/conditioned0_h98_seal.json",
+        "sha256": "d7a65b6a8fe3396636a1139264687e9528dba34e51f250bc544b2d274efe0aa3"
+      },
+      "seconds": 60.356013583019376,
+      "status": "CAPPED",
+      "tag": "conditioned0_h98",
+      "witnesses": 0
+    },
+    {
+      "A27_v3": null,
+      "changed_cells_vs_Eye": null,
+      "horizon": 98,
+      "input": {
+        "bytes": 1096,
+        "path": "generated/tc2_1165/inputs/conditioned1_h98.json",
+        "sha256": "5994b871df7545ce6c684e5ca4156e9c78105559b04bb694058c98d7e469b646"
+      },
+      "kind": "conditioned",
+      "output": {
+        "bytes": 757,
+        "path": "generated/tc2_1165/outputs/conditioned1_h98.json",
+        "sha256": "600f4cbb5868cdb36b26772a4f0c063643a43cf7264019fcd6e7ab980ee74011"
+      },
+      "peak_rss_bytes": 1775796224,
+      "progress": {
+        "actions_fixed_certified": 1,
+        "allocation_cap_MiB": 5000,
+        "assertions": 13046,
+        "distinct_emission_constraints": 98,
+        "elapsed_seconds": 0.335629292,
+        "endpoint_entries_fixed_certified": 83,
+        "fixing_scope": "Explicit reset facts plus whole-value inferred SAT units; certified lower bounds, not all bit-level or entailed fixed values.",
+        "local_swap_links": 196,
+        "memory_cap_MiB": 6144,
+        "names_fixed_certified": 0,
+        "nodes": null,
+        "nodes_available": false,
+        "os_address_limit_set": false,
+        "os_data_limit_set": false,
+        "path_updates": 0,
+        "peak_rss_bytes": 94273536,
+        "phase": "checking"
+      },
+      "readable": false,
+      "reason": "TIME",
+      "seal": {
+        "bytes": 256,
+        "path": "generated/tc2_1165/outputs/conditioned1_h98_seal.json",
+        "sha256": "5e8efc53ce99992f66898e10c51594b74ccd52e189555347fea921aec02f90e1"
+      },
+      "seconds": 60.13126287498744,
+      "status": "CAPPED",
+      "tag": "conditioned1_h98",
+      "witnesses": 0
+    },
+    {
+      "A27_v3": null,
+      "changed_cells_vs_Eye": null,
+      "horizon": 98,
+      "input": {
+        "bytes": 1100,
+        "path": "generated/tc2_1165/inputs/conditioned2_h98.json",
+        "sha256": "05496fa8100cbb6e8d9f5052253c6e1b2436fc85cccc401d3898a451d3f121fd"
+      },
+      "kind": "conditioned",
+      "output": {
+        "bytes": 757,
+        "path": "generated/tc2_1165/outputs/conditioned2_h98.json",
+        "sha256": "08d8f5c2f3ec5bc476757d1fd7e7734bc62886cca7691fff9e4e933a62b82150"
+      },
+      "peak_rss_bytes": 1777614848,
+      "progress": {
+        "actions_fixed_certified": 1,
+        "allocation_cap_MiB": 5000,
+        "assertions": 13046,
+        "distinct_emission_constraints": 98,
+        "elapsed_seconds": 0.345585709,
+        "endpoint_entries_fixed_certified": 83,
+        "fixing_scope": "Explicit reset facts plus whole-value inferred SAT units; certified lower bounds, not all bit-level or entailed fixed values.",
+        "local_swap_links": 196,
+        "memory_cap_MiB": 6144,
+        "names_fixed_certified": 0,
+        "nodes": null,
+        "nodes_available": false,
+        "os_address_limit_set": false,
+        "os_data_limit_set": false,
+        "path_updates": 0,
+        "peak_rss_bytes": 94322688,
+        "phase": "checking"
+      },
+      "readable": false,
+      "reason": "TIME",
+      "seal": {
+        "bytes": 256,
+        "path": "generated/tc2_1165/outputs/conditioned2_h98_seal.json",
+        "sha256": "47584f7a77c80991a23a5118f869f2bbe4d8ddca6629210ed7fce4949e6d7a46"
+      },
+      "seconds": 60.14715683402028,
+      "status": "CAPPED",
+      "tag": "conditioned2_h98",
+      "witnesses": 0
+    },
+    {
+      "A27_v3": null,
+      "changed_cells_vs_Eye": null,
+      "horizon": 98,
+      "input": {
+        "bytes": 1101,
+        "path": "generated/tc2_1165/inputs/conditioned3_h98.json",
+        "sha256": "f35066de6cc45ccfc8793472d5cfb3b3c7fb7aefc3519d283e1bdf76727abfe6"
+      },
+      "kind": "conditioned",
+      "output": {
+        "bytes": 757,
+        "path": "generated/tc2_1165/outputs/conditioned3_h98.json",
+        "sha256": "1480c8af59eadc4096cb0a55da1a0d9a3e611e7b4cbbf98a4d76678662d3d3b1"
+      },
+      "peak_rss_bytes": 1775501312,
+      "progress": {
+        "actions_fixed_certified": 1,
+        "allocation_cap_MiB": 5000,
+        "assertions": 13046,
+        "distinct_emission_constraints": 98,
+        "elapsed_seconds": 0.337338125,
+        "endpoint_entries_fixed_certified": 83,
+        "fixing_scope": "Explicit reset facts plus whole-value inferred SAT units; certified lower bounds, not all bit-level or entailed fixed values.",
+        "local_swap_links": 196,
+        "memory_cap_MiB": 6144,
+        "names_fixed_certified": 0,
+        "nodes": null,
+        "nodes_available": false,
+        "os_address_limit_set": false,
+        "os_data_limit_set": false,
+        "path_updates": 0,
+        "peak_rss_bytes": 94306304,
+        "phase": "checking"
+      },
+      "readable": false,
+      "reason": "TIME",
+      "seal": {
+        "bytes": 256,
+        "path": "generated/tc2_1165/outputs/conditioned3_h98_seal.json",
+        "sha256": "be734484fe4830b5904acba82d609355fbf9a4bfa531d4ad21d5a26621b12c6c"
+      },
+      "seconds": 60.27298783301376,
+      "status": "CAPPED",
+      "tag": "conditioned3_h98",
+      "witnesses": 0
+    },
+    {
+      "A27_v3": null,
+      "changed_cells_vs_Eye": null,
+      "horizon": 98,
+      "input": {
+        "bytes": 1102,
+        "path": "generated/tc2_1165/inputs/conditioned4_h98.json",
+        "sha256": "eaf44f00414b843bf842ea17c4b23fdba633737928098ad369910d4267977d79"
+      },
+      "kind": "conditioned",
+      "output": {
+        "bytes": 756,
+        "path": "generated/tc2_1165/outputs/conditioned4_h98.json",
+        "sha256": "6a2bd79823aa636bf202845c1d2c5225b1e9dca77a93a4fb60b760ab789cfdf9"
+      },
+      "peak_rss_bytes": 1774223360,
+      "progress": {
+        "actions_fixed_certified": 1,
+        "allocation_cap_MiB": 5000,
+        "assertions": 13046,
+        "distinct_emission_constraints": 98,
+        "elapsed_seconds": 0.33331275,
+        "endpoint_entries_fixed_certified": 83,
+        "fixing_scope": "Explicit reset facts plus whole-value inferred SAT units; certified lower bounds, not all bit-level or entailed fixed values.",
+        "local_swap_links": 196,
+        "memory_cap_MiB": 6144,
+        "names_fixed_certified": 0,
+        "nodes": null,
+        "nodes_available": false,
+        "os_address_limit_set": false,
+        "os_data_limit_set": false,
+        "path_updates": 0,
+        "peak_rss_bytes": 94306304,
+        "phase": "checking"
+      },
+      "readable": false,
+      "reason": "TIME",
+      "seal": {
+        "bytes": 256,
+        "path": "generated/tc2_1165/outputs/conditioned4_h98_seal.json",
+        "sha256": "4bab34dcc7443bc596a84f86a8b251c27c6e2d4f3a769c9f00fba5b2e192fe87"
+      },
+      "seconds": 60.16839829098899,
+      "status": "CAPPED",
+      "tag": "conditioned4_h98",
+      "witnesses": 0
+    },
+    {
+      "A27_v3": null,
+      "changed_cells_vs_Eye": null,
+      "horizon": 98,
+      "input": {
+        "bytes": 1101,
+        "path": "generated/tc2_1165/inputs/conditioned5_h98.json",
+        "sha256": "aa5972b66bb0300d8ad3a680c78fd2f8af7c5d47975fe69f00ba3299ab5e36b6"
+      },
+      "kind": "conditioned",
+      "output": {
+        "bytes": 757,
+        "path": "generated/tc2_1165/outputs/conditioned5_h98.json",
+        "sha256": "c040094400f1f6f03c26e5e93ec97bbdd9d872d7b5fde554ab7aad848f7c48b9"
+      },
+      "peak_rss_bytes": 1775747072,
+      "progress": {
+        "actions_fixed_certified": 1,
+        "allocation_cap_MiB": 5000,
+        "assertions": 13046,
+        "distinct_emission_constraints": 98,
+        "elapsed_seconds": 0.395425083,
+        "endpoint_entries_fixed_certified": 83,
+        "fixing_scope": "Explicit reset facts plus whole-value inferred SAT units; certified lower bounds, not all bit-level or entailed fixed values.",
+        "local_swap_links": 196,
+        "memory_cap_MiB": 6144,
+        "names_fixed_certified": 0,
+        "nodes": null,
+        "nodes_available": false,
+        "os_address_limit_set": false,
+        "os_data_limit_set": false,
+        "path_updates": 0,
+        "peak_rss_bytes": 94322688,
+        "phase": "checking"
+      },
+      "readable": false,
+      "reason": "TIME",
+      "seal": {
+        "bytes": 256,
+        "path": "generated/tc2_1165/outputs/conditioned5_h98_seal.json",
+        "sha256": "3833d8d752111be77056cfaac4036152003c60c6283b9de78c70713c7b7001e8"
+      },
+      "seconds": 60.31865133298561,
+      "status": "CAPPED",
+      "tag": "conditioned5_h98",
+      "witnesses": 0
+    },
+    {
+      "A27_v3": null,
+      "changed_cells_vs_Eye": null,
+      "horizon": 98,
+      "input": {
+        "bytes": 1100,
+        "path": "generated/tc2_1165/inputs/Eye_h98.json",
+        "sha256": "03eab249b81f606bc03ef3d49c5d8ee57c06a59ff25638354c390b448d158c0f"
+      },
+      "kind": "Eye",
+      "output": {
+        "bytes": 755,
+        "path": "generated/tc2_1165/outputs/Eye_h98.json",
+        "sha256": "9737f913a26a4199dbd0f8aaca9d12f65546f9fc3e9295878ae5197c5eb1fc81"
+      },
+      "peak_rss_bytes": 2100314112,
+      "progress": {
+        "actions_fixed_certified": 1,
+        "allocation_cap_MiB": 5000,
+        "assertions": 13046,
+        "distinct_emission_constraints": 98,
+        "elapsed_seconds": 0.35568975,
+        "endpoint_entries_fixed_certified": 83,
+        "fixing_scope": "Explicit reset facts plus whole-value inferred SAT units; certified lower bounds, not all bit-level or entailed fixed values.",
+        "local_swap_links": 196,
+        "memory_cap_MiB": 6144,
+        "names_fixed_certified": 0,
+        "nodes": null,
+        "nodes_available": false,
+        "os_address_limit_set": false,
+        "os_data_limit_set": false,
+        "path_updates": 0,
+        "peak_rss_bytes": 94306304,
+        "phase": "checking"
+      },
+      "readable": false,
+      "reason": "TIME",
+      "seal": {
+        "bytes": 247,
+        "path": "generated/tc2_1165/outputs/Eye_h98_seal.json",
+        "sha256": "6db21518d170c3d25d8b3a6bc72cc27eddb26605f553eab8d8513b2cced525cb"
+      },
+      "seconds": 600.151209166972,
+      "status": "CAPPED",
+      "tag": "Eye_h98",
+      "witnesses": 0
+    },
+    {
+      "A27_v3": null,
+      "changed_cells_vs_Eye": null,
+      "horizon": 98,
+      "input": {
+        "bytes": 1097,
+        "path": "generated/tc2_1165/inputs/conditioned6_h98.json",
+        "sha256": "903a203656fea282be3c40a88e7cfb531967801a46e79a724212d522ad51f363"
+      },
+      "kind": "conditioned",
+      "output": {
+        "bytes": 758,
+        "path": "generated/tc2_1165/outputs/conditioned6_h98.json",
+        "sha256": "b5e417de3d5f7de748335e290562db587cf13462bb55cb9e07d6c3f34c85b596"
+      },
+      "peak_rss_bytes": 1774075904,
+      "progress": {
+        "actions_fixed_certified": 1,
+        "allocation_cap_MiB": 5000,
+        "assertions": 13046,
+        "distinct_emission_constraints": 98,
+        "elapsed_seconds": 0.343072375,
+        "endpoint_entries_fixed_certified": 83,
+        "fixing_scope": "Explicit reset facts plus whole-value inferred SAT units; certified lower bounds, not all bit-level or entailed fixed values.",
+        "local_swap_links": 196,
+        "memory_cap_MiB": 6144,
+        "names_fixed_certified": 0,
+        "nodes": null,
+        "nodes_available": false,
+        "os_address_limit_set": false,
+        "os_data_limit_set": false,
+        "path_updates": 0,
+        "peak_rss_bytes": 94273536,
+        "phase": "checking"
+      },
+      "readable": false,
+      "reason": "TIME",
+      "seal": {
+        "bytes": 256,
+        "path": "generated/tc2_1165/outputs/conditioned6_h98_seal.json",
+        "sha256": "d5a9a907828996267e2105ceaaff40a0ea03a04f36b9db3547358cf0b5bc9574"
+      },
+      "seconds": 60.272698167013004,
+      "status": "CAPPED",
+      "tag": "conditioned6_h98",
+      "witnesses": 0
+    },
+    {
+      "A27_v3": null,
+      "changed_cells_vs_Eye": null,
+      "horizon": 98,
+      "input": {
+        "bytes": 1098,
+        "path": "generated/tc2_1165/inputs/conditioned7_h98.json",
+        "sha256": "09221c7478f18f01dc6a2fb732606f497f4109b78983f3e6071e25daa7b44c87"
+      },
+      "kind": "conditioned",
+      "output": {
+        "bytes": 757,
+        "path": "generated/tc2_1165/outputs/conditioned7_h98.json",
+        "sha256": "256e12b91d5eaecb1295c9e8ae8b0048610dd7c1923d567eb9d714bbbf7924c8"
+      },
+      "peak_rss_bytes": 1770881024,
+      "progress": {
+        "actions_fixed_certified": 1,
+        "allocation_cap_MiB": 5000,
+        "assertions": 13046,
+        "distinct_emission_constraints": 98,
+        "elapsed_seconds": 0.347094958,
+        "endpoint_entries_fixed_certified": 83,
+        "fixing_scope": "Explicit reset facts plus whole-value inferred SAT units; certified lower bounds, not all bit-level or entailed fixed values.",
+        "local_swap_links": 196,
+        "memory_cap_MiB": 6144,
+        "names_fixed_certified": 0,
+        "nodes": null,
+        "nodes_available": false,
+        "os_address_limit_set": false,
+        "os_data_limit_set": false,
+        "path_updates": 0,
+        "peak_rss_bytes": 94093312,
+        "phase": "checking"
+      },
+      "readable": false,
+      "reason": "TIME",
+      "seal": {
+        "bytes": 256,
+        "path": "generated/tc2_1165/outputs/conditioned7_h98_seal.json",
+        "sha256": "1d9efd5fa1de6f95bcc24993664834d31ae4500404070989eacc1f8a579260ab"
+      },
+      "seconds": 60.23966591700446,
+      "status": "CAPPED",
+      "tag": "conditioned7_h98",
+      "witnesses": 0
+    },
+    {
+      "A27_v3": null,
+      "changed_cells_vs_Eye": 45,
+      "horizon": 98,
+      "input": {
+        "bytes": 1099,
+        "path": "generated/tc2_1165/inputs/parent_null0_h98.json",
+        "sha256": "78ad36766d9d666105d36f4aee4bf9f644a64a5f7c32617046c3f871bc361717"
+      },
+      "kind": "parent_null",
+      "output": {
+        "bytes": 758,
+        "path": "generated/tc2_1165/outputs/parent_null0_h98.json",
+        "sha256": "4512ed6aafec200f16f25dfc3b5f010f1268a430b6f45f92d9a750bc7dcb166f"
+      },
+      "peak_rss_bytes": 1777532928,
+      "progress": {
+        "actions_fixed_certified": 1,
+        "allocation_cap_MiB": 5000,
+        "assertions": 13046,
+        "distinct_emission_constraints": 98,
+        "elapsed_seconds": 0.330811375,
+        "endpoint_entries_fixed_certified": 83,
+        "fixing_scope": "Explicit reset facts plus whole-value inferred SAT units; certified lower bounds, not all bit-level or entailed fixed values.",
+        "local_swap_links": 196,
+        "memory_cap_MiB": 6144,
+        "names_fixed_certified": 0,
+        "nodes": null,
+        "nodes_available": false,
+        "os_address_limit_set": false,
+        "os_data_limit_set": false,
+        "path_updates": 0,
+        "peak_rss_bytes": 94289920,
+        "phase": "checking"
+      },
+      "readable": false,
+      "reason": "TIME",
+      "seal": {
+        "bytes": 256,
+        "path": "generated/tc2_1165/outputs/parent_null0_h98_seal.json",
+        "sha256": "3d8f33ccc28857d9221f31fb9211167782562dd217a360746e7a74e8aa1930bd"
+      },
+      "seconds": 60.334770624991506,
+      "status": "CAPPED",
+      "tag": "parent_null0_h98",
+      "witnesses": 0
+    },
+    {
+      "A27_v3": null,
+      "changed_cells_vs_Eye": 44,
+      "horizon": 98,
+      "input": {
+        "bytes": 1099,
+        "path": "generated/tc2_1165/inputs/parent_null1_h98.json",
+        "sha256": "eb80880ac23905d1d81437f8fc360a216c700286f013b7946d06f423b1083517"
+      },
+      "kind": "parent_null",
+      "output": {
+        "bytes": 757,
+        "path": "generated/tc2_1165/outputs/parent_null1_h98.json",
+        "sha256": "880334a5b48277af1196044d1c4ea259f6ce67e2c826cf53b957219b8a70f665"
+      },
+      "peak_rss_bytes": 1794965504,
+      "progress": {
+        "actions_fixed_certified": 1,
+        "allocation_cap_MiB": 5000,
+        "assertions": 13046,
+        "distinct_emission_constraints": 98,
+        "elapsed_seconds": 0.337746208,
+        "endpoint_entries_fixed_certified": 83,
+        "fixing_scope": "Explicit reset facts plus whole-value inferred SAT units; certified lower bounds, not all bit-level or entailed fixed values.",
+        "local_swap_links": 196,
+        "memory_cap_MiB": 6144,
+        "names_fixed_certified": 0,
+        "nodes": null,
+        "nodes_available": false,
+        "os_address_limit_set": false,
+        "os_data_limit_set": false,
+        "path_updates": 0,
+        "peak_rss_bytes": 94257152,
+        "phase": "checking"
+      },
+      "readable": false,
+      "reason": "TIME",
+      "seal": {
+        "bytes": 256,
+        "path": "generated/tc2_1165/outputs/parent_null1_h98_seal.json",
+        "sha256": "ebf51d99767449fe979e833a69593dc08f632640c09d3b75f4c59337653fec5b"
+      },
+      "seconds": 60.23018374998355,
+      "status": "CAPPED",
+      "tag": "parent_null1_h98",
+      "witnesses": 0
+    },
+    {
+      "A27_v3": null,
+      "changed_cells_vs_Eye": 48,
+      "horizon": 98,
+      "input": {
+        "bytes": 1099,
+        "path": "generated/tc2_1165/inputs/parent_null2_h98.json",
+        "sha256": "f6e37ee1e455ae4c864659f4dd896e21e63a575e0a058e7ca90320162843a078"
+      },
+      "kind": "parent_null",
+      "output": {
+        "bytes": 758,
+        "path": "generated/tc2_1165/outputs/parent_null2_h98.json",
+        "sha256": "3285bf7e24a14f10dbf24d5c29177658946fe06311d64a5c1cd346ab44bd9748"
+      },
+      "peak_rss_bytes": 1778040832,
+      "progress": {
+        "actions_fixed_certified": 1,
+        "allocation_cap_MiB": 5000,
+        "assertions": 13046,
+        "distinct_emission_constraints": 98,
+        "elapsed_seconds": 0.349590416,
+        "endpoint_entries_fixed_certified": 83,
+        "fixing_scope": "Explicit reset facts plus whole-value inferred SAT units; certified lower bounds, not all bit-level or entailed fixed values.",
+        "local_swap_links": 196,
+        "memory_cap_MiB": 6144,
+        "names_fixed_certified": 0,
+        "nodes": null,
+        "nodes_available": false,
+        "os_address_limit_set": false,
+        "os_data_limit_set": false,
+        "path_updates": 0,
+        "peak_rss_bytes": 94273536,
+        "phase": "checking"
+      },
+      "readable": false,
+      "reason": "TIME",
+      "seal": {
+        "bytes": 256,
+        "path": "generated/tc2_1165/outputs/parent_null2_h98_seal.json",
+        "sha256": "b806a8e821af3da3992a156decc3497d3b9cf8fa1243e404937299dd5f50b301"
+      },
+      "seconds": 60.209218250005506,
+      "status": "CAPPED",
+      "tag": "parent_null2_h98",
+      "witnesses": 0
+    },
+    {
+      "A27_v3": null,
+      "changed_cells_vs_Eye": 44,
+      "horizon": 98,
+      "input": {
+        "bytes": 1099,
+        "path": "generated/tc2_1165/inputs/parent_null3_h98.json",
+        "sha256": "70a42b100e5e1c9a8f7cab5aea3551be3bbe7aa6d0005e968e9067bb94ec4a0b"
+      },
+      "kind": "parent_null",
+      "output": {
+        "bytes": 756,
+        "path": "generated/tc2_1165/outputs/parent_null3_h98.json",
+        "sha256": "61ed33db5822b3cacb708f908f274877db350fae19c773a2c03020325fb43bf0"
+      },
+      "peak_rss_bytes": 1773486080,
+      "progress": {
+        "actions_fixed_certified": 1,
+        "allocation_cap_MiB": 5000,
+        "assertions": 13046,
+        "distinct_emission_constraints": 98,
+        "elapsed_seconds": 0.334240333,
+        "endpoint_entries_fixed_certified": 83,
+        "fixing_scope": "Explicit reset facts plus whole-value inferred SAT units; certified lower bounds, not all bit-level or entailed fixed values.",
+        "local_swap_links": 196,
+        "memory_cap_MiB": 6144,
+        "names_fixed_certified": 0,
+        "nodes": null,
+        "nodes_available": false,
+        "os_address_limit_set": false,
+        "os_data_limit_set": false,
+        "path_updates": 0,
+        "peak_rss_bytes": 94306304,
+        "phase": "checking"
+      },
+      "readable": false,
+      "reason": "TIME",
+      "seal": {
+        "bytes": 256,
+        "path": "generated/tc2_1165/outputs/parent_null3_h98_seal.json",
+        "sha256": "0f1a55cad4d05d7c318e87a5fb4874c316c0741cee3297ee6ec89bd8f30fc1cd"
+      },
+      "seconds": 60.0857858749805,
+      "status": "CAPPED",
+      "tag": "parent_null3_h98",
+      "witnesses": 0
+    },
+    {
+      "A27_v3": null,
+      "changed_cells_vs_Eye": null,
+      "horizon": "full",
+      "input": {
+        "bytes": 10302,
+        "path": "generated/tc2_1165/inputs/iid0_hfull.json",
+        "sha256": "d9b7987b8cc71484f1b88405a36f8b69bf20574f1398e5b2962739d65b07ce49"
+      },
+      "kind": "iid",
+      "output": {
+        "bytes": 750,
+        "path": "generated/tc2_1165/outputs/iid0_hfull.json",
+        "sha256": "853107c5632e3d52a6f404ceba36ea1064d01bb6de3885cbe7ff52fcbb0f22bb"
+      },
+      "peak_rss_bytes": 12533760,
+      "progress": {
+        "actions_fixed_certified": 1,
+        "allocation_cap_MiB": 5000,
+        "distinct_emission_constraints": 0,
+        "elapsed_seconds": 0.000544167,
+        "endpoint_entries_fixed_certified": 83,
+        "fixing_scope": "Explicit reset facts plus whole-value inferred SAT units; certified lower bounds, not all bit-level or entailed fixed values.",
+        "memory_cap_MiB": 6144,
+        "names_fixed_certified": 0,
+        "nodes": null,
+        "nodes_available": false,
+        "os_address_limit_set": false,
+        "os_data_limit_set": false,
+        "path_updates": 0,
+        "peak_rss_bytes": 12238848,
+        "phase": "precheck"
+      },
+      "readable": false,
+      "reason": "PROVED_ADJACENT_DOUBLE",
+      "seal": {
+        "bytes": 250,
+        "path": "generated/tc2_1165/outputs/iid0_hfull_seal.json",
+        "sha256": "28f4f587799f3de544fca6fd6072af92b4c463894d5bed51934c1155c2e31626"
+      },
+      "seconds": 0.3874017910566181,
+      "status": "UNSAT",
+      "tag": "iid0_hfull",
+      "witnesses": 0
+    },
+    {
+      "A27_v3": null,
+      "changed_cells_vs_Eye": null,
+      "horizon": "full",
+      "input": {
+        "bytes": 10291,
+        "path": "generated/tc2_1165/inputs/iid1_hfull.json",
+        "sha256": "3f102ab6194f228fae2816d08a45e9b106b80c685c69170684e10d7e6b724525"
+      },
+      "kind": "iid",
+      "output": {
+        "bytes": 748,
+        "path": "generated/tc2_1165/outputs/iid1_hfull.json",
+        "sha256": "79ff7cd50bc7ad0e97aa42c3f6906f87220c3356cf54ba56691f5d6afd7fe86d"
+      },
+      "peak_rss_bytes": 12550144,
+      "progress": {
+        "actions_fixed_certified": 1,
+        "allocation_cap_MiB": 5000,
+        "distinct_emission_constraints": 0,
+        "elapsed_seconds": 0.0006175,
+        "endpoint_entries_fixed_certified": 83,
+        "fixing_scope": "Explicit reset facts plus whole-value inferred SAT units; certified lower bounds, not all bit-level or entailed fixed values.",
+        "memory_cap_MiB": 6144,
+        "names_fixed_certified": 0,
+        "nodes": null,
+        "nodes_available": false,
+        "os_address_limit_set": false,
+        "os_data_limit_set": false,
+        "path_updates": 0,
+        "peak_rss_bytes": 12255232,
+        "phase": "precheck"
+      },
+      "readable": false,
+      "reason": "PROVED_ADJACENT_DOUBLE",
+      "seal": {
+        "bytes": 250,
+        "path": "generated/tc2_1165/outputs/iid1_hfull_seal.json",
+        "sha256": "9d7823131cb40b5edc7ad0dddc0dcdbd22c2319277368afc6b0f293c2fdc231f"
+      },
+      "seconds": 0.48427108401665464,
+      "status": "UNSAT",
+      "tag": "iid1_hfull",
+      "witnesses": 0
+    },
+    {
+      "A27_v3": null,
+      "changed_cells_vs_Eye": null,
+      "horizon": "full",
+      "input": {
+        "bytes": 10305,
+        "path": "generated/tc2_1165/inputs/iid2_hfull.json",
+        "sha256": "58a4d14ab40587cf4509d3f356e8ab83d781fef0ee0552df2b560557f8ec8351"
+      },
+      "kind": "iid",
+      "output": {
+        "bytes": 750,
+        "path": "generated/tc2_1165/outputs/iid2_hfull.json",
+        "sha256": "f5168c5e7c05d73d347c17bcfcf0cb721f2b4320129fc17be605f3df50730f6d"
+      },
+      "peak_rss_bytes": 12533760,
+      "progress": {
+        "actions_fixed_certified": 1,
+        "allocation_cap_MiB": 5000,
+        "distinct_emission_constraints": 0,
+        "elapsed_seconds": 0.000543708,
+        "endpoint_entries_fixed_certified": 83,
+        "fixing_scope": "Explicit reset facts plus whole-value inferred SAT units; certified lower bounds, not all bit-level or entailed fixed values.",
+        "memory_cap_MiB": 6144,
+        "names_fixed_certified": 0,
+        "nodes": null,
+        "nodes_available": false,
+        "os_address_limit_set": false,
+        "os_data_limit_set": false,
+        "path_updates": 0,
+        "peak_rss_bytes": 12255232,
+        "phase": "precheck"
+      },
+      "readable": false,
+      "reason": "PROVED_ADJACENT_DOUBLE",
+      "seal": {
+        "bytes": 250,
+        "path": "generated/tc2_1165/outputs/iid2_hfull_seal.json",
+        "sha256": "f0f4902386935b1d41728307dd65c1a1c1a9d7d2a5524539436acd01b88739f8"
+      },
+      "seconds": 0.4510860000154935,
+      "status": "UNSAT",
+      "tag": "iid2_hfull",
+      "witnesses": 0
+    },
+    {
+      "A27_v3": null,
+      "changed_cells_vs_Eye": null,
+      "horizon": "full",
+      "input": {
+        "bytes": 10305,
+        "path": "generated/tc2_1165/inputs/iid3_hfull.json",
+        "sha256": "2564f8a3ab9b09cd620eefe060090cb01d901989b9b2adb280da6e47d06ebe6c"
+      },
+      "kind": "iid",
+      "output": {
+        "bytes": 750,
+        "path": "generated/tc2_1165/outputs/iid3_hfull.json",
+        "sha256": "9f8ba56a2a1df02b530b5db9acd40abba411c89dde178c931257e4549b6aad0c"
+      },
+      "peak_rss_bytes": 12533760,
+      "progress": {
+        "actions_fixed_certified": 1,
+        "allocation_cap_MiB": 5000,
+        "distinct_emission_constraints": 0,
+        "elapsed_seconds": 0.000581416,
+        "endpoint_entries_fixed_certified": 83,
+        "fixing_scope": "Explicit reset facts plus whole-value inferred SAT units; certified lower bounds, not all bit-level or entailed fixed values.",
+        "memory_cap_MiB": 6144,
+        "names_fixed_certified": 0,
+        "nodes": null,
+        "nodes_available": false,
+        "os_address_limit_set": false,
+        "os_data_limit_set": false,
+        "path_updates": 0,
+        "peak_rss_bytes": 12255232,
+        "phase": "precheck"
+      },
+      "readable": false,
+      "reason": "PROVED_ADJACENT_DOUBLE",
+      "seal": {
+        "bytes": 250,
+        "path": "generated/tc2_1165/outputs/iid3_hfull_seal.json",
+        "sha256": "962a731662bd04ee5abab48a800845260dd3e8e0bc61cca67bf6a6aad91edad8"
+      },
+      "seconds": 0.42457949998788536,
+      "status": "UNSAT",
+      "tag": "iid3_hfull",
+      "witnesses": 0
+    },
+    {
+      "A27_v3": null,
+      "changed_cells_vs_Eye": null,
+      "horizon": "full",
+      "input": {
+        "bytes": 10299,
+        "path": "generated/tc2_1165/inputs/iid4_hfull.json",
+        "sha256": "38caffbe70a78c203ce6f422c849e3efa21312ed17b51c61341aa7ea4215e11e"
+      },
+      "kind": "iid",
+      "output": {
+        "bytes": 748,
+        "path": "generated/tc2_1165/outputs/iid4_hfull.json",
+        "sha256": "82073b67304de4748a304b36fbdc7153b84054af9a13e0faddf5d38aa78d4c85"
+      },
+      "peak_rss_bytes": 12550144,
+      "progress": {
+        "actions_fixed_certified": 1,
+        "allocation_cap_MiB": 5000,
+        "distinct_emission_constraints": 0,
+        "elapsed_seconds": 0.0006445,
+        "endpoint_entries_fixed_certified": 83,
+        "fixing_scope": "Explicit reset facts plus whole-value inferred SAT units; certified lower bounds, not all bit-level or entailed fixed values.",
+        "memory_cap_MiB": 6144,
+        "names_fixed_certified": 0,
+        "nodes": null,
+        "nodes_available": false,
+        "os_address_limit_set": false,
+        "os_data_limit_set": false,
+        "path_updates": 0,
+        "peak_rss_bytes": 12255232,
+        "phase": "precheck"
+      },
+      "readable": false,
+      "reason": "PROVED_ADJACENT_DOUBLE",
+      "seal": {
+        "bytes": 250,
+        "path": "generated/tc2_1165/outputs/iid4_hfull_seal.json",
+        "sha256": "37944eb09f3c03b79a2bd0b1ca382f32342171817c2e24ff27675ed876a5f622"
+      },
+      "seconds": 0.4117947499617003,
+      "status": "UNSAT",
+      "tag": "iid4_hfull",
+      "witnesses": 0
+    },
+    {
+      "A27_v3": null,
+      "changed_cells_vs_Eye": null,
+      "horizon": "full",
+      "input": {
+        "bytes": 10299,
+        "path": "generated/tc2_1165/inputs/iid5_hfull.json",
+        "sha256": "2879b144c366b187537bb6c72318b2791fdbf00eca98a2d953ff3dc631845284"
+      },
+      "kind": "iid",
+      "output": {
+        "bytes": 750,
+        "path": "generated/tc2_1165/outputs/iid5_hfull.json",
+        "sha256": "4a1f4f9b244b937bb9e76c1a5f52f01779bd62ad9e841765f7018f4d44d0b22e"
+      },
+      "peak_rss_bytes": 12533760,
+      "progress": {
+        "actions_fixed_certified": 1,
+        "allocation_cap_MiB": 5000,
+        "distinct_emission_constraints": 0,
+        "elapsed_seconds": 0.000660708,
+        "endpoint_entries_fixed_certified": 83,
+        "fixing_scope": "Explicit reset facts plus whole-value inferred SAT units; certified lower bounds, not all bit-level or entailed fixed values.",
+        "memory_cap_MiB": 6144,
+        "names_fixed_certified": 0,
+        "nodes": null,
+        "nodes_available": false,
+        "os_address_limit_set": false,
+        "os_data_limit_set": false,
+        "path_updates": 0,
+        "peak_rss_bytes": 12255232,
+        "phase": "precheck"
+      },
+      "readable": false,
+      "reason": "PROVED_ADJACENT_DOUBLE",
+      "seal": {
+        "bytes": 250,
+        "path": "generated/tc2_1165/outputs/iid5_hfull_seal.json",
+        "sha256": "f376dd8b9745e32af475d335e960d7e7ab63110427fac8a4f0906b75813c6f28"
+      },
+      "seconds": 0.4670006249798462,
+      "status": "UNSAT",
+      "tag": "iid5_hfull",
+      "witnesses": 0
+    },
+    {
+      "A27_v3": null,
+      "changed_cells_vs_Eye": null,
+      "horizon": "full",
+      "input": {
+        "bytes": 10305,
+        "path": "generated/tc2_1165/inputs/iid6_hfull.json",
+        "sha256": "4ca7acdf0cc2e59450a1fb5a0e01d2dd29808c7ce234900c1c20dd973d5194fd"
+      },
+      "kind": "iid",
+      "output": {
+        "bytes": 750,
+        "path": "generated/tc2_1165/outputs/iid6_hfull.json",
+        "sha256": "f747a5d320a0091006e8ed4708d8c352b952dcc5c81ec53cb5259ab6ab312d2a"
+      },
+      "peak_rss_bytes": 12533760,
+      "progress": {
+        "actions_fixed_certified": 1,
+        "allocation_cap_MiB": 5000,
+        "distinct_emission_constraints": 0,
+        "elapsed_seconds": 0.000744625,
+        "endpoint_entries_fixed_certified": 83,
+        "fixing_scope": "Explicit reset facts plus whole-value inferred SAT units; certified lower bounds, not all bit-level or entailed fixed values.",
+        "memory_cap_MiB": 6144,
+        "names_fixed_certified": 0,
+        "nodes": null,
+        "nodes_available": false,
+        "os_address_limit_set": false,
+        "os_data_limit_set": false,
+        "path_updates": 0,
+        "peak_rss_bytes": 12271616,
+        "phase": "precheck"
+      },
+      "readable": false,
+      "reason": "PROVED_ADJACENT_DOUBLE",
+      "seal": {
+        "bytes": 250,
+        "path": "generated/tc2_1165/outputs/iid6_hfull_seal.json",
+        "sha256": "0d0c739aef7254316cd2575bd67489fb599d22f4e1b99cf3af01822421e0ca95"
+      },
+      "seconds": 0.46382937498856336,
+      "status": "UNSAT",
+      "tag": "iid6_hfull",
+      "witnesses": 0
+    },
+    {
+      "A27_v3": null,
+      "changed_cells_vs_Eye": null,
+      "horizon": "full",
+      "input": {
+        "bytes": 10306,
+        "path": "generated/tc2_1165/inputs/iid7_hfull.json",
+        "sha256": "81fe4dde5f230ffb6cf9d2a44b15d1168a15f8a9580f0fc5536847d3cf293574"
+      },
+      "kind": "iid",
+      "output": {
+        "bytes": 750,
+        "path": "generated/tc2_1165/outputs/iid7_hfull.json",
+        "sha256": "b1d4827d8c276a89720eeffe4b8ba0cb59c955768492564ee5f68e5322c54fff"
+      },
+      "peak_rss_bytes": 12533760,
+      "progress": {
+        "actions_fixed_certified": 1,
+        "allocation_cap_MiB": 5000,
+        "distinct_emission_constraints": 0,
+        "elapsed_seconds": 0.000576125,
+        "endpoint_entries_fixed_certified": 83,
+        "fixing_scope": "Explicit reset facts plus whole-value inferred SAT units; certified lower bounds, not all bit-level or entailed fixed values.",
+        "memory_cap_MiB": 6144,
+        "names_fixed_certified": 0,
+        "nodes": null,
+        "nodes_available": false,
+        "os_address_limit_set": false,
+        "os_data_limit_set": false,
+        "path_updates": 0,
+        "peak_rss_bytes": 12271616,
+        "phase": "precheck"
+      },
+      "readable": false,
+      "reason": "PROVED_ADJACENT_DOUBLE",
+      "seal": {
+        "bytes": 250,
+        "path": "generated/tc2_1165/outputs/iid7_hfull_seal.json",
+        "sha256": "9180b1511fc4f5ecebcb563cd84fc98b3a8231a866df8866105a5b58c18c5bef"
+      },
+      "seconds": 0.476504416030366,
+      "status": "UNSAT",
+      "tag": "iid7_hfull",
+      "witnesses": 0
+    },
+    {
+      "A27_v3": null,
+      "changed_cells_vs_Eye": null,
+      "horizon": "full",
+      "input": {
+        "bytes": 10283,
+        "path": "generated/tc2_1165/inputs/conditioned0_hfull.json",
+        "sha256": "73478772dd48cf8854c1c9fee9f6910330632c2d45c144de4c97d91a8f49092b"
+      },
+      "kind": "conditioned",
+      "output": {
+        "bytes": 761,
+        "path": "generated/tc2_1165/outputs/conditioned0_hfull.json",
+        "sha256": "906d6ba20700b0f8a8d7a3f8d0626b807881e872f2133488319dbc66ab46d2cd"
+      },
+      "peak_rss_bytes": 1326465024,
+      "progress": {
+        "actions_fixed_certified": 1,
+        "allocation_cap_MiB": 5000,
+        "assertions": 86026,
+        "distinct_emission_constraints": 918,
+        "elapsed_seconds": 3.265721875,
+        "endpoint_entries_fixed_certified": 83,
+        "fixing_scope": "Explicit reset facts plus whole-value inferred SAT units; certified lower bounds, not all bit-level or entailed fixed values.",
+        "local_swap_links": 1836,
+        "memory_cap_MiB": 6144,
+        "names_fixed_certified": 0,
+        "nodes": null,
+        "nodes_available": false,
+        "os_address_limit_set": false,
+        "os_data_limit_set": false,
+        "path_updates": 0,
+        "peak_rss_bytes": 662700032,
+        "phase": "checking"
+      },
+      "readable": false,
+      "reason": "TIME",
+      "seal": {
+        "bytes": 258,
+        "path": "generated/tc2_1165/outputs/conditioned0_hfull_seal.json",
+        "sha256": "45426a2be7d11ceb4e80322aaeafdc24904c27c2ef0e39d296d00739a4471c56"
+      },
+      "seconds": 60.186498041963205,
+      "status": "CAPPED",
+      "tag": "conditioned0_hfull",
+      "witnesses": 0
+    },
+    {
+      "A27_v3": null,
+      "changed_cells_vs_Eye": null,
+      "horizon": "full",
+      "input": {
+        "bytes": 10299,
+        "path": "generated/tc2_1165/inputs/conditioned1_hfull.json",
+        "sha256": "641bbda6bed9a7bca1162eb09001f8ca5a8287277a30026677dac0e8287729cd"
+      },
+      "kind": "conditioned",
+      "output": {
+        "bytes": 760,
+        "path": "generated/tc2_1165/outputs/conditioned1_hfull.json",
+        "sha256": "8ab761716ecc39c96998821ff3171e62e96cb176c4bfb75dbd0c8d2b13c09295"
+      },
+      "peak_rss_bytes": 1326120960,
+      "progress": {
+        "actions_fixed_certified": 1,
+        "allocation_cap_MiB": 5000,
+        "assertions": 86026,
+        "distinct_emission_constraints": 918,
+        "elapsed_seconds": 3.434796042,
+        "endpoint_entries_fixed_certified": 83,
+        "fixing_scope": "Explicit reset facts plus whole-value inferred SAT units; certified lower bounds, not all bit-level or entailed fixed values.",
+        "local_swap_links": 1836,
+        "memory_cap_MiB": 6144,
+        "names_fixed_certified": 0,
+        "nodes": null,
+        "nodes_available": false,
+        "os_address_limit_set": false,
+        "os_data_limit_set": false,
+        "path_updates": 0,
+        "peak_rss_bytes": 662568960,
+        "phase": "checking"
+      },
+      "readable": false,
+      "reason": "TIME",
+      "seal": {
+        "bytes": 258,
+        "path": "generated/tc2_1165/outputs/conditioned1_hfull_seal.json",
+        "sha256": "72c5f0aeb745a6462af6ab64204fb4649034801db5bbf7a4058a4f7a48a41af3"
+      },
+      "seconds": 60.42615975002991,
+      "status": "CAPPED",
+      "tag": "conditioned1_hfull",
+      "witnesses": 0
+    },
+    {
+      "A27_v3": null,
+      "changed_cells_vs_Eye": null,
+      "horizon": "full",
+      "input": {
+        "bytes": 10306,
+        "path": "generated/tc2_1165/inputs/Eye_hfull.json",
+        "sha256": "aa576be6c515f9c176bb2cdf476a59056a6d442fcfc436bf996715b656e27914"
+      },
+      "kind": "Eye",
+      "output": {
+        "bytes": 913,
+        "path": "generated/tc2_1165/outputs/Eye_hfull.json",
+        "sha256": "49a063c550ea6bc08689ae6f579f57b2c938c797a4b88832bd88b4a48a3d3be9"
+      },
+      "peak_rss_bytes": 5067145216,
+      "progress": {
+        "actions_fixed_certified": 1,
+        "allocation_cap_MiB": 5000,
+        "assertions": 86026,
+        "distinct_emission_constraints": 918,
+        "elapsed_seconds": 3.386416666,
+        "endpoint_entries_fixed_certified": 83,
+        "fixing_scope": "Explicit reset facts plus whole-value inferred SAT units; certified lower bounds, not all bit-level or entailed fixed values.",
+        "local_swap_links": 1836,
+        "memory_cap_MiB": 6144,
+        "names_fixed_certified": 0,
+        "nodes": null,
+        "nodes_available": false,
+        "os_address_limit_set": false,
+        "os_data_limit_set": false,
+        "path_updates": 0,
+        "peak_rss_bytes": 662716416,
+        "phase": "checking"
+      },
+      "readable": false,
+      "reason": "NATIVE_ALLOCATOR_OUT_OF_MEMORY",
+      "seal": {
+        "bytes": 459,
+        "path": "generated/tc2_1165/outputs/Eye_hfull_seal.json",
+        "sha256": "5cd4c83f2339a31abf8b8fca7a36fc145140ccd4b857d281568f4c29e61f7884"
+      },
+      "seconds": 222.44177112501347,
+      "status": "CAPPED",
+      "tag": "Eye_hfull",
+      "witnesses": 0
+    },
+    {
+      "A27_v3": null,
+      "changed_cells_vs_Eye": null,
+      "horizon": "full",
+      "input": {
+        "bytes": 10304,
+        "path": "generated/tc2_1165/inputs/conditioned2_hfull.json",
+        "sha256": "77b2e8afc7597ad7cd527b9e6669cbf56596d681f4c2db2654d1d84012daafd1"
+      },
+      "kind": "conditioned",
+      "output": {
+        "bytes": 760,
+        "path": "generated/tc2_1165/outputs/conditioned2_hfull.json",
+        "sha256": "0f6d7be78a78c50925d4d8afccef6060fcfeb698a9030f9b4e1ac285ebb4f0f2"
+      },
+      "peak_rss_bytes": 1328644096,
+      "progress": {
+        "actions_fixed_certified": 1,
+        "allocation_cap_MiB": 5000,
+        "assertions": 86026,
+        "distinct_emission_constraints": 918,
+        "elapsed_seconds": 3.449030084,
+        "endpoint_entries_fixed_certified": 83,
+        "fixing_scope": "Explicit reset facts plus whole-value inferred SAT units; certified lower bounds, not all bit-level or entailed fixed values.",
+        "local_swap_links": 1836,
+        "memory_cap_MiB": 6144,
+        "names_fixed_certified": 0,
+        "nodes": null,
+        "nodes_available": false,
+        "os_address_limit_set": false,
+        "os_data_limit_set": false,
+        "path_updates": 0,
+        "peak_rss_bytes": 662552576,
+        "phase": "checking"
+      },
+      "readable": false,
+      "reason": "TIME",
+      "seal": {
+        "bytes": 258,
+        "path": "generated/tc2_1165/outputs/conditioned2_hfull_seal.json",
+        "sha256": "64bbeb32d225620d94d9b6cd94ca5063d3d63caaf37d1d3bc80b8e6125e7f1a8"
+      },
+      "seconds": 60.12229024997214,
+      "status": "CAPPED",
+      "tag": "conditioned2_hfull",
+      "witnesses": 0
+    },
+    {
+      "A27_v3": null,
+      "changed_cells_vs_Eye": null,
+      "horizon": "full",
+      "input": {
+        "bytes": 10321,
+        "path": "generated/tc2_1165/inputs/conditioned3_hfull.json",
+        "sha256": "a127ab747bd1c8abbeeb9d88521116a6de2d8205316f38ddd2cea937ef27d5be"
+      },
+      "kind": "conditioned",
+      "output": {
+        "bytes": 760,
+        "path": "generated/tc2_1165/outputs/conditioned3_hfull.json",
+        "sha256": "1b1a1ded3d5aadf3aeee2213b7007e34b51426f44a05bf74244516d7787c8683"
+      },
+      "peak_rss_bytes": 1317879808,
+      "progress": {
+        "actions_fixed_certified": 1,
+        "allocation_cap_MiB": 5000,
+        "assertions": 86026,
+        "distinct_emission_constraints": 918,
+        "elapsed_seconds": 3.371875916,
+        "endpoint_entries_fixed_certified": 83,
+        "fixing_scope": "Explicit reset facts plus whole-value inferred SAT units; certified lower bounds, not all bit-level or entailed fixed values.",
+        "local_swap_links": 1836,
+        "memory_cap_MiB": 6144,
+        "names_fixed_certified": 0,
+        "nodes": null,
+        "nodes_available": false,
+        "os_address_limit_set": false,
+        "os_data_limit_set": false,
+        "path_updates": 0,
+        "peak_rss_bytes": 662683648,
+        "phase": "checking"
+      },
+      "readable": false,
+      "reason": "TIME",
+      "seal": {
+        "bytes": 258,
+        "path": "generated/tc2_1165/outputs/conditioned3_hfull_seal.json",
+        "sha256": "7f3089c1fa75bdd1ed86e4815ca9e027c29b82897ccefa85e6bc2721d0f1da23"
+      },
+      "seconds": 60.04851729195798,
+      "status": "CAPPED",
+      "tag": "conditioned3_hfull",
+      "witnesses": 0
+    },
+    {
+      "A27_v3": null,
+      "changed_cells_vs_Eye": null,
+      "horizon": "full",
+      "input": {
+        "bytes": 10300,
+        "path": "generated/tc2_1165/inputs/conditioned4_hfull.json",
+        "sha256": "4089b82a81b16dc33ee15b49e75595cdb6cf1bebb4c3f8dbccbc9b3e30a9d257"
+      },
+      "kind": "conditioned",
+      "output": {
+        "bytes": 760,
+        "path": "generated/tc2_1165/outputs/conditioned4_hfull.json",
+        "sha256": "80e03762b7ccd75e786f350bf4b53bbf776bdfece5632fdb1e3e80fa3fdd6cd7"
+      },
+      "peak_rss_bytes": 1317847040,
+      "progress": {
+        "actions_fixed_certified": 1,
+        "allocation_cap_MiB": 5000,
+        "assertions": 86026,
+        "distinct_emission_constraints": 918,
+        "elapsed_seconds": 3.254401792,
+        "endpoint_entries_fixed_certified": 83,
+        "fixing_scope": "Explicit reset facts plus whole-value inferred SAT units; certified lower bounds, not all bit-level or entailed fixed values.",
+        "local_swap_links": 1836,
+        "memory_cap_MiB": 6144,
+        "names_fixed_certified": 0,
+        "nodes": null,
+        "nodes_available": false,
+        "os_address_limit_set": false,
+        "os_data_limit_set": false,
+        "path_updates": 0,
+        "peak_rss_bytes": 662683648,
+        "phase": "checking"
+      },
+      "readable": false,
+      "reason": "TIME",
+      "seal": {
+        "bytes": 258,
+        "path": "generated/tc2_1165/outputs/conditioned4_hfull_seal.json",
+        "sha256": "75ef24e51925661fc462be627d5fd6be1535653eb31567f7767f77e456df127d"
+      },
+      "seconds": 60.18598883395316,
+      "status": "CAPPED",
+      "tag": "conditioned4_hfull",
+      "witnesses": 0
+    },
+    {
+      "A27_v3": null,
+      "changed_cells_vs_Eye": null,
+      "horizon": "full",
+      "input": {
+        "bytes": 10304,
+        "path": "generated/tc2_1165/inputs/conditioned5_hfull.json",
+        "sha256": "9adeae2eca6303889fa1b64aa23cbbbdfa4f824b51181b1714ffd5fce71e0b9b"
+      },
+      "kind": "conditioned",
+      "output": {
+        "bytes": 760,
+        "path": "generated/tc2_1165/outputs/conditioned5_hfull.json",
+        "sha256": "58aae3f719c6aa77b70414c2e7b6b33b24ac6a08aef0b3c092e6de499d20173c"
+      },
+      "peak_rss_bytes": 1318010880,
+      "progress": {
+        "actions_fixed_certified": 1,
+        "allocation_cap_MiB": 5000,
+        "assertions": 86026,
+        "distinct_emission_constraints": 918,
+        "elapsed_seconds": 3.290975834,
+        "endpoint_entries_fixed_certified": 83,
+        "fixing_scope": "Explicit reset facts plus whole-value inferred SAT units; certified lower bounds, not all bit-level or entailed fixed values.",
+        "local_swap_links": 1836,
+        "memory_cap_MiB": 6144,
+        "names_fixed_certified": 0,
+        "nodes": null,
+        "nodes_available": false,
+        "os_address_limit_set": false,
+        "os_data_limit_set": false,
+        "path_updates": 0,
+        "peak_rss_bytes": 662749184,
+        "phase": "checking"
+      },
+      "readable": false,
+      "reason": "TIME",
+      "seal": {
+        "bytes": 258,
+        "path": "generated/tc2_1165/outputs/conditioned5_hfull_seal.json",
+        "sha256": "d1e2417d465899c0c725b4e79649042290f11d7a2c8276b1032380923c9790f0"
+      },
+      "seconds": 60.27119616698474,
+      "status": "CAPPED",
+      "tag": "conditioned5_hfull",
+      "witnesses": 0
+    },
+    {
+      "A27_v3": null,
+      "changed_cells_vs_Eye": null,
+      "horizon": "full",
+      "input": {
+        "bytes": 10310,
+        "path": "generated/tc2_1165/inputs/conditioned6_hfull.json",
+        "sha256": "8f0485a245624124f0e23347bb610ae681c602b23459388230ab09652f5626a4"
+      },
+      "kind": "conditioned",
+      "output": {
+        "bytes": 760,
+        "path": "generated/tc2_1165/outputs/conditioned6_hfull.json",
+        "sha256": "a98b1ad7dd9eebb651422db6738276002b168580972d6f1d530e4c3f4166bf10"
+      },
+      "peak_rss_bytes": 1317961728,
+      "progress": {
+        "actions_fixed_certified": 1,
+        "allocation_cap_MiB": 5000,
+        "assertions": 86026,
+        "distinct_emission_constraints": 918,
+        "elapsed_seconds": 3.251699375,
+        "endpoint_entries_fixed_certified": 83,
+        "fixing_scope": "Explicit reset facts plus whole-value inferred SAT units; certified lower bounds, not all bit-level or entailed fixed values.",
+        "local_swap_links": 1836,
+        "memory_cap_MiB": 6144,
+        "names_fixed_certified": 0,
+        "nodes": null,
+        "nodes_available": false,
+        "os_address_limit_set": false,
+        "os_data_limit_set": false,
+        "path_updates": 0,
+        "peak_rss_bytes": 662700032,
+        "phase": "checking"
+      },
+      "readable": false,
+      "reason": "TIME",
+      "seal": {
+        "bytes": 258,
+        "path": "generated/tc2_1165/outputs/conditioned6_hfull_seal.json",
+        "sha256": "2e1d35000baacb04d3e1baa72ceacb91b3075d44ca412533519b3478b8fd03e3"
+      },
+      "seconds": 60.20781049999641,
+      "status": "CAPPED",
+      "tag": "conditioned6_hfull",
+      "witnesses": 0
+    },
+    {
+      "A27_v3": null,
+      "changed_cells_vs_Eye": null,
+      "horizon": "full",
+      "input": {
+        "bytes": 10299,
+        "path": "generated/tc2_1165/inputs/conditioned7_hfull.json",
+        "sha256": "a281ceea85968b96a159d9802670aec6e26a69df6f9b8051f0d6bef129a79169"
+      },
+      "kind": "conditioned",
+      "output": {
+        "bytes": 760,
+        "path": "generated/tc2_1165/outputs/conditioned7_hfull.json",
+        "sha256": "11185f72d85cc8fe806dc70cc7c6c3e196357014a24ff833c2aede100280ceed"
+      },
+      "peak_rss_bytes": 1318060032,
+      "progress": {
+        "actions_fixed_certified": 1,
+        "allocation_cap_MiB": 5000,
+        "assertions": 86026,
+        "distinct_emission_constraints": 918,
+        "elapsed_seconds": 3.297761875,
+        "endpoint_entries_fixed_certified": 83,
+        "fixing_scope": "Explicit reset facts plus whole-value inferred SAT units; certified lower bounds, not all bit-level or entailed fixed values.",
+        "local_swap_links": 1836,
+        "memory_cap_MiB": 6144,
+        "names_fixed_certified": 0,
+        "nodes": null,
+        "nodes_available": false,
+        "os_address_limit_set": false,
+        "os_data_limit_set": false,
+        "path_updates": 0,
+        "peak_rss_bytes": 662781952,
+        "phase": "checking"
+      },
+      "readable": false,
+      "reason": "TIME",
+      "seal": {
+        "bytes": 258,
+        "path": "generated/tc2_1165/outputs/conditioned7_hfull_seal.json",
+        "sha256": "ff4223d3870f1246d429b7afb895d47231366bf2637e9f37c54c742a2c5def87"
+      },
+      "seconds": 60.26428283302812,
+      "status": "CAPPED",
+      "tag": "conditioned7_hfull",
+      "witnesses": 0
+    },
+    {
+      "A27_v3": null,
+      "changed_cells_vs_Eye": 476,
+      "horizon": "full",
+      "input": {
+        "bytes": 10305,
+        "path": "generated/tc2_1165/inputs/parent_null0_hfull.json",
+        "sha256": "5be9902899e2e72a4273249882c9521b0a8e6ba0c8a7a7fc43565ce9ac5298b0"
+      },
+      "kind": "parent_null",
+      "output": {
+        "bytes": 760,
+        "path": "generated/tc2_1165/outputs/parent_null0_hfull.json",
+        "sha256": "326809c382be1ec35d5d95715260271b7fa10974d428f6e2a0da1c53ede2d2a8"
+      },
+      "peak_rss_bytes": 1326333952,
+      "progress": {
+        "actions_fixed_certified": 1,
+        "allocation_cap_MiB": 5000,
+        "assertions": 86026,
+        "distinct_emission_constraints": 918,
+        "elapsed_seconds": 3.487351166,
+        "endpoint_entries_fixed_certified": 83,
+        "fixing_scope": "Explicit reset facts plus whole-value inferred SAT units; certified lower bounds, not all bit-level or entailed fixed values.",
+        "local_swap_links": 1836,
+        "memory_cap_MiB": 6144,
+        "names_fixed_certified": 0,
+        "nodes": null,
+        "nodes_available": false,
+        "os_address_limit_set": false,
+        "os_data_limit_set": false,
+        "path_updates": 0,
+        "peak_rss_bytes": 662700032,
+        "phase": "checking"
+      },
+      "readable": false,
+      "reason": "TIME",
+      "seal": {
+        "bytes": 258,
+        "path": "generated/tc2_1165/outputs/parent_null0_hfull_seal.json",
+        "sha256": "e340afb7b4bbe0bac9843cfb2b5dbeb525a0adf93caad5b2c6abb24dc6bbf903"
+      },
+      "seconds": 60.09612662496511,
+      "status": "CAPPED",
+      "tag": "parent_null0_hfull",
+      "witnesses": 0
+    },
+    {
+      "A27_v3": null,
+      "changed_cells_vs_Eye": 477,
+      "horizon": "full",
+      "input": {
+        "bytes": 10305,
+        "path": "generated/tc2_1165/inputs/parent_null1_hfull.json",
+        "sha256": "442cc5a5784e743fda9c2cdc4bea1b1eecfd8de1adab549fd3b756050a62af44"
+      },
+      "kind": "parent_null",
+      "output": {
+        "bytes": 760,
+        "path": "generated/tc2_1165/outputs/parent_null1_hfull.json",
+        "sha256": "dfa14ac41a2622f62526086084cfc19831b30b3e3db58501f9ed4e567d2523b7"
+      },
+      "peak_rss_bytes": 1317912576,
+      "progress": {
+        "actions_fixed_certified": 1,
+        "allocation_cap_MiB": 5000,
+        "assertions": 86026,
+        "distinct_emission_constraints": 918,
+        "elapsed_seconds": 3.373207542,
+        "endpoint_entries_fixed_certified": 83,
+        "fixing_scope": "Explicit reset facts plus whole-value inferred SAT units; certified lower bounds, not all bit-level or entailed fixed values.",
+        "local_swap_links": 1836,
+        "memory_cap_MiB": 6144,
+        "names_fixed_certified": 0,
+        "nodes": null,
+        "nodes_available": false,
+        "os_address_limit_set": false,
+        "os_data_limit_set": false,
+        "path_updates": 0,
+        "peak_rss_bytes": 662683648,
+        "phase": "checking"
+      },
+      "readable": false,
+      "reason": "TIME",
+      "seal": {
+        "bytes": 258,
+        "path": "generated/tc2_1165/outputs/parent_null1_hfull_seal.json",
+        "sha256": "ddb08aed2efe98323ddfecd0a04b2c888c6dc0732481e74371b88922f6551c0e"
+      },
+      "seconds": 60.25374070799444,
+      "status": "CAPPED",
+      "tag": "parent_null1_hfull",
+      "witnesses": 0
+    },
+    {
+      "A27_v3": null,
+      "changed_cells_vs_Eye": 482,
+      "horizon": "full",
+      "input": {
+        "bytes": 10305,
+        "path": "generated/tc2_1165/inputs/parent_null2_hfull.json",
+        "sha256": "731881fb7c93ff33a2707132412c0866ef939b8805d87b204dd33d916b3fce1c"
+      },
+      "kind": "parent_null",
+      "output": {
+        "bytes": 761,
+        "path": "generated/tc2_1165/outputs/parent_null2_hfull.json",
+        "sha256": "3a9a3f4d1ba9c49f86e6908ac61677fd3547cddfe25ed23e9e189cc444d6845c"
+      },
+      "peak_rss_bytes": 1317945344,
+      "progress": {
+        "actions_fixed_certified": 1,
+        "allocation_cap_MiB": 5000,
+        "assertions": 86026,
+        "distinct_emission_constraints": 918,
+        "elapsed_seconds": 3.339102208,
+        "endpoint_entries_fixed_certified": 83,
+        "fixing_scope": "Explicit reset facts plus whole-value inferred SAT units; certified lower bounds, not all bit-level or entailed fixed values.",
+        "local_swap_links": 1836,
+        "memory_cap_MiB": 6144,
+        "names_fixed_certified": 0,
+        "nodes": null,
+        "nodes_available": false,
+        "os_address_limit_set": false,
+        "os_data_limit_set": false,
+        "path_updates": 0,
+        "peak_rss_bytes": 662716416,
+        "phase": "checking"
+      },
+      "readable": false,
+      "reason": "TIME",
+      "seal": {
+        "bytes": 258,
+        "path": "generated/tc2_1165/outputs/parent_null2_hfull_seal.json",
+        "sha256": "e64362c491fb54d2952fe001995a33e0912987b27027da99e48c4dfc22928465"
+      },
+      "seconds": 60.148320999986026,
+      "status": "CAPPED",
+      "tag": "parent_null2_hfull",
+      "witnesses": 0
+    },
+    {
+      "A27_v3": null,
+      "changed_cells_vs_Eye": 489,
+      "horizon": "full",
+      "input": {
+        "bytes": 10305,
+        "path": "generated/tc2_1165/inputs/parent_null3_hfull.json",
+        "sha256": "a68f033cf34bbc4d1488d81ee4dae8b9ec4d36d37316cec0ee8cdabb88a295a0"
+      },
+      "kind": "parent_null",
+      "output": {
+        "bytes": 761,
+        "path": "generated/tc2_1165/outputs/parent_null3_hfull.json",
+        "sha256": "f29ed8c9134f6ceaaa3d5d513052336dcd4baf38655e4b6f699a9cb37bd42ae1"
+      },
+      "peak_rss_bytes": 2105409536,
+      "progress": {
+        "actions_fixed_certified": 1,
+        "allocation_cap_MiB": 5000,
+        "assertions": 86026,
+        "distinct_emission_constraints": 918,
+        "elapsed_seconds": 3.268273916,
+        "endpoint_entries_fixed_certified": 83,
+        "fixing_scope": "Explicit reset facts plus whole-value inferred SAT units; certified lower bounds, not all bit-level or entailed fixed values.",
+        "local_swap_links": 1836,
+        "memory_cap_MiB": 6144,
+        "names_fixed_certified": 0,
+        "nodes": null,
+        "nodes_available": false,
+        "os_address_limit_set": false,
+        "os_data_limit_set": false,
+        "path_updates": 0,
+        "peak_rss_bytes": 662519808,
+        "phase": "checking"
+      },
+      "readable": false,
+      "reason": "TIME",
+      "seal": {
+        "bytes": 258,
+        "path": "generated/tc2_1165/outputs/parent_null3_hfull_seal.json",
+        "sha256": "b471207578ac03ec6743a6b9749df596069d7b01e6e87f831b2e9bb3f4535811"
+      },
+      "seconds": 60.321035958011635,
+      "status": "CAPPED",
+      "tag": "parent_null3_hfull",
+      "witnesses": 0
+    }
+  ],
+  "scope": "UNSATexcludesonlythisTC2keysetatthishorizon; capped/unrun calls areUNKNOWN. Random/null comparison is descriptive, with no Eye-specific statistic selected. ExactfirstdeathunsettledunlesscertifiedSATpredecessorandnextUNSAT.",
+  "semantic_review": "All complete Eye witnesses require direct text inspection; A27v3reportonly.",
+  "stage_seconds": 2059.9505705410265
+}
