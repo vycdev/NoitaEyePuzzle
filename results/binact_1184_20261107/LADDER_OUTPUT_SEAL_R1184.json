@@ -1,0 +1,168 @@
+{
+  "rows": [
+    {
+      "case": 0,
+      "host": "LP",
+      "kind": "plant",
+      "result": {
+        "bank_guard_rejections": 0,
+        "deepest_body_positions": [
+          83,
+          25,
+          34,
+          19,
+          18,
+          18,
+          21,
+          21,
+          21
+        ],
+        "first_death_bracket": [
+          1,
+          1028
+        ],
+        "first_death_cell": null,
+        "forbidden_lags": [],
+        "hall_calls": 6762900,
+        "invalid_leaf_namings": 0,
+        "lookahead_nodes": 3883008,
+        "max_depth": 260,
+        "max_h_fixed": 27,
+        "memo_hits": 0,
+        "monitor": {
+          "cap_seconds": 900.0,
+          "command": [
+            "/Users/vycdev/eyeloop/venv/bin/python",
+            "/Users/vycdev/code/NoitaEyePuzzle/scripts/bk1184_driver.py",
+            "/Users/vycdev/code/NoitaEyePuzzle/generated/bk1184/inputs/ladder_LP_R_0_plant.json",
+            "/Users/vycdev/code/NoitaEyePuzzle/generated/bk1184/outputs/ladder_LP_R_0_plant.json"
+          ],
+          "last_errno": 0,
+          "log": {
+            "bytes": 657,
+            "path": "generated/bk1184/logs/ladder_LP_R_0_plant_0.log",
+            "sha256": "3f2c5cbf37e9cf22419d9d82401134a1b2092396c876fd5f0388ecff231aa289"
+          },
+          "max_consecutive_faults": 0,
+          "memory_cap_bytes": 6442450944,
+          "peak_rss_bytes": 42385408,
+          "queue_wait_seconds": 0.0,
+          "reaped": true,
+          "reason": "EXIT",
+          "returncode": 0,
+          "seconds": 899.6924400830176,
+          "self_report": null,
+          "successful_libproc_samples": 2348,
+          "supervisor_returncode": 0,
+          "tag": "ladder_LP_R_0_plant",
+          "wait4_rss_bytes": 42385408,
+          "wait4_ru_maxrss": 42385408
+        },
+        "nodes": 2801063,
+        "output": {
+          "bytes": 364,
+          "path": "generated/bk1184/outputs/ladder_LP_R_0_plant.json",
+          "sha256": "4fa2c427b82a4dd32714fb7dc88bde60ece0dadd8cdc1caf83122dd7d3c0253c"
+        },
+        "seconds": 899.119803125,
+        "solved_horizon": 0,
+        "status": "CAPPED",
+        "trace": []
+      },
+      "rung": "R"
+    },
+    {
+      "case": 0,
+      "host": "LP",
+      "kind": "null",
+      "result": {
+        "bank_guard_rejections": 0,
+        "deepest_body_positions": [
+          70,
+          24,
+          38,
+          10,
+          10,
+          17,
+          27,
+          21,
+          49
+        ],
+        "first_death_bracket": [
+          1,
+          1028
+        ],
+        "first_death_cell": null,
+        "forbidden_lags": [],
+        "hall_calls": 6530635,
+        "invalid_leaf_namings": 0,
+        "lookahead_nodes": 4020756,
+        "max_depth": 266,
+        "max_h_fixed": 18,
+        "memo_hits": 0,
+        "monitor": {
+          "cap_seconds": 900.0,
+          "command": [
+            "/Users/vycdev/eyeloop/venv/bin/python",
+            "/Users/vycdev/code/NoitaEyePuzzle/scripts/bk1184_driver.py",
+            "/Users/vycdev/code/NoitaEyePuzzle/generated/bk1184/inputs/ladder_LP_R_0_null.json",
+            "/Users/vycdev/code/NoitaEyePuzzle/generated/bk1184/outputs/ladder_LP_R_0_null.json"
+          ],
+          "last_errno": 0,
+          "log": {
+            "bytes": 652,
+            "path": "generated/bk1184/logs/ladder_LP_R_0_null_0.log",
+            "sha256": "e730fefe46f205f229502579e3946c8ee21b7065d3ae956b49358d6ea5936666"
+          },
+          "max_consecutive_faults": 0,
+          "memory_cap_bytes": 6442450944,
+          "peak_rss_bytes": 2899968,
+          "queue_wait_seconds": 0.0,
+          "reaped": true,
+          "reason": "EXIT",
+          "returncode": 0,
+          "seconds": 899.5130730830133,
+          "self_report": null,
+          "successful_libproc_samples": 2347,
+          "supervisor_returncode": 0,
+          "tag": "ladder_LP_R_0_null",
+          "wait4_rss_bytes": 2899968,
+          "wait4_ru_maxrss": 2899968
+        },
+        "nodes": 2378752,
+        "output": {
+          "bytes": 364,
+          "path": "generated/bk1184/outputs/ladder_LP_R_0_null.json",
+          "sha256": "69fa1b7964c5e1ffbf7e0c32a458ba95a28ab175ded46fb124e19f0d6dcb3c17"
+        },
+        "seconds": 899.047217792,
+        "solved_horizon": 0,
+        "status": "CAPPED",
+        "trace": []
+      },
+      "rung": "R"
+    },
+    {
+      "case": 1,
+      "host": "LP",
+      "kind": "plant",
+      "result": {
+        "reason": "No complete equal-cap call fits before Stage3deadline with gate closeout reserve.",
+        "status": "NOT_RUN_TIME_LIMIT"
+      },
+      "rung": "R"
+    },
+    {
+      "case": 1,
+      "host": "LP",
+      "kind": "null",
+      "result": {
+        "reason": "No complete equal-cap call fits before Stage3deadline with gate closeout reserve.",
+        "status": "NOT_RUN_TIME_LIMIT"
+      },
+      "rung": "R"
+    }
+  ],
+  "sealed_before_grading": true,
+  "utc": "2026-11-07T22:45:17.476693+00:00"
+}

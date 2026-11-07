@@ -617,6 +617,11 @@
     },
     {
       "case": 0,
+      "grade": {
+        "correct": null,
+        "status": "CAPPED",
+        "success": false
+      },
       "host": "LP",
       "kind": "plant",
       "result": {
@@ -683,6 +688,110 @@
         "solved_horizon": 0,
         "status": "CAPPED",
         "trace": []
+      },
+      "rung": "R"
+    },
+    {
+      "case": 0,
+      "grade": {
+        "complete": false,
+        "readable": null
+      },
+      "host": "LP",
+      "kind": "null",
+      "result": {
+        "bank_guard_rejections": 0,
+        "deepest_body_positions": [
+          70,
+          24,
+          38,
+          10,
+          10,
+          17,
+          27,
+          21,
+          49
+        ],
+        "first_death_bracket": [
+          1,
+          1028
+        ],
+        "first_death_cell": null,
+        "forbidden_lags": [],
+        "hall_calls": 6530635,
+        "invalid_leaf_namings": 0,
+        "lookahead_nodes": 4020756,
+        "max_depth": 266,
+        "max_h_fixed": 18,
+        "memo_hits": 0,
+        "monitor": {
+          "cap_seconds": 900.0,
+          "command": [
+            "/Users/vycdev/eyeloop/venv/bin/python",
+            "/Users/vycdev/code/NoitaEyePuzzle/scripts/bk1184_driver.py",
+            "/Users/vycdev/code/NoitaEyePuzzle/generated/bk1184/inputs/ladder_LP_R_0_null.json",
+            "/Users/vycdev/code/NoitaEyePuzzle/generated/bk1184/outputs/ladder_LP_R_0_null.json"
+          ],
+          "last_errno": 0,
+          "log": {
+            "bytes": 652,
+            "path": "generated/bk1184/logs/ladder_LP_R_0_null_0.log",
+            "sha256": "e730fefe46f205f229502579e3946c8ee21b7065d3ae956b49358d6ea5936666"
+          },
+          "max_consecutive_faults": 0,
+          "memory_cap_bytes": 6442450944,
+          "peak_rss_bytes": 2899968,
+          "queue_wait_seconds": 0.0,
+          "reaped": true,
+          "reason": "EXIT",
+          "returncode": 0,
+          "seconds": 899.5130730830133,
+          "self_report": null,
+          "successful_libproc_samples": 2347,
+          "supervisor_returncode": 0,
+          "tag": "ladder_LP_R_0_null",
+          "wait4_rss_bytes": 2899968,
+          "wait4_ru_maxrss": 2899968
+        },
+        "nodes": 2378752,
+        "output": {
+          "bytes": 364,
+          "path": "generated/bk1184/outputs/ladder_LP_R_0_null.json",
+          "sha256": "69fa1b7964c5e1ffbf7e0c32a458ba95a28ab175ded46fb124e19f0d6dcb3c17"
+        },
+        "seconds": 899.047217792,
+        "solved_horizon": 0,
+        "status": "CAPPED",
+        "trace": []
+      },
+      "rung": "R"
+    },
+    {
+      "case": 1,
+      "grade": {
+        "correct": null,
+        "status": "NOT_RUN_TIME_LIMIT",
+        "success": false
+      },
+      "host": "LP",
+      "kind": "plant",
+      "result": {
+        "reason": "No complete equal-cap call fits before Stage3deadline with gate closeout reserve.",
+        "status": "NOT_RUN_TIME_LIMIT"
+      },
+      "rung": "R"
+    },
+    {
+      "case": 1,
+      "grade": {
+        "complete": false,
+        "readable": null
+      },
+      "host": "LP",
+      "kind": "null",
+      "result": {
+        "reason": "No complete equal-cap call fits before Stage3deadline with gate closeout reserve.",
+        "status": "NOT_RUN_TIME_LIMIT"
       },
       "rung": "R"
     }

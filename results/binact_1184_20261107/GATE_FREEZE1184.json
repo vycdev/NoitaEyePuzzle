@@ -1,0 +1,133 @@
+{
+  "before_cases_generated": true,
+  "binary": {
+    "bytes": 98976,
+    "path": "generated/bk1184/bk1184_solver_guard",
+    "sha256": "81399b6cdf5ee1c7ff653cfd4391a0d2fb1792f585ecf66a64126dbdacf8c316"
+  },
+  "books": [
+    75606,
+    75607,
+    75608,
+    75609
+  ],
+  "cap": 600,
+  "code": [
+    {
+      "bytes": 5431,
+      "path": "scripts/bk1184_audit.py",
+      "sha256": "7631993d992c29c5e3d5c4ad89620b82cee93c5ca40b01a10e884ec0544ca576"
+    },
+    {
+      "bytes": 896,
+      "path": "scripts/bk1184_benchmark.py",
+      "sha256": "666dd0d44834732dcb9bf00b07ff62c586e1cadef5c21bb7fc34bdd84d389f96"
+    },
+    {
+      "bytes": 600,
+      "path": "scripts/bk1184_boundary_controls.py",
+      "sha256": "5addd1ab9e946af69e1ab77c8115aaa4bd3462479da80aefaede92bbe2c03b0f"
+    },
+    {
+      "bytes": 23761,
+      "path": "scripts/bk1184_close.py",
+      "sha256": "56cb2b3d751444fdaeb9f51e4c271557e87f712b8f3f0c63612f37a06ade950e"
+    },
+    {
+      "bytes": 10422,
+      "path": "scripts/bk1184_common.py",
+      "sha256": "8a6d9a3b5b3bf88c9a3f6b033ef77cd2d34cd28b838af0a4399a099a5e11cca4"
+    },
+    {
+      "bytes": 4992,
+      "path": "scripts/bk1184_controls.py",
+      "sha256": "c21f6ee75179ac1f42d5fc63be6b3438cccb7e27790b161d1c91aafc7dda645a"
+    },
+    {
+      "bytes": 1445,
+      "path": "scripts/bk1184_driver.py",
+      "sha256": "c59a75b7b2092431b0a6c27b0ac6bb6ad140731f90222871d304aadef2c758ca"
+    },
+    {
+      "bytes": 1602,
+      "path": "scripts/bk1184_gatebuild.py",
+      "sha256": "2fd1d3cc970195baa9233c9c6aa35c29aba34d9bd8b02f2278dcb63f45e7fd4c"
+    },
+    {
+      "bytes": 2652,
+      "path": "scripts/bk1184_guard_controls.py",
+      "sha256": "003d8f6b53fb8598df0d560007493e7029e2e70907387cad2c238076aac304f5"
+    },
+    {
+      "bytes": 2050,
+      "path": "scripts/bk1184_guardbuild.py",
+      "sha256": "521a81455bdd558ffe2d1c87c7994347f9ff12389ea7ec1de56f625944fe8e43"
+    },
+    {
+      "bytes": 3097,
+      "path": "scripts/bk1184_null.py",
+      "sha256": "42a4dfde3552986f2eed812799535646839f6f6b6f720f0df4a747312c9017f6"
+    },
+    {
+      "bytes": 1099,
+      "path": "scripts/bk1184_readability.py",
+      "sha256": "bd66a65ab4fbab895c5d79f55f3e95290b72652414d377817c1b7c0256bd78f2"
+    },
+    {
+      "bytes": 10992,
+      "path": "scripts/bk1184_solver.cpp",
+      "sha256": "7a1c16de49e86cf381ad3cad9383bb0765a00718f7074cb42f790635b6a490eb"
+    },
+    {
+      "bytes": 1892,
+      "path": "scripts/bk1184_source.py",
+      "sha256": "e3bac680225cfe24c25a3f97602232f6416a447aef0fda84131c8ba6152b6ef1"
+    },
+    {
+      "bytes": 4954,
+      "path": "scripts/bk1184_stage0.py",
+      "sha256": "80af545cf1a33ac1c9270cdd06c2b1f0c9d3b0061ecc8b04ab98bc4ab360d00a"
+    },
+    {
+      "bytes": 4487,
+      "path": "scripts/bk1184_stage1.py",
+      "sha256": "9512416361608de963f48ca94f2958aef0fed332cc6eabbc04cc5ed77be3d67e"
+    },
+    {
+      "bytes": 4482,
+      "path": "scripts/bk1184_stage2.py",
+      "sha256": "b7b3631452fe34b16023bba37fcd5e7debff0b1a6f67f06629ab1fafe077afc7"
+    },
+    {
+      "bytes": 6581,
+      "path": "scripts/bk1184_stage3.py",
+      "sha256": "6bd2b77bd22794be3774e7fc974d986e7b524060675bd4c714a03b34239169a1"
+    },
+    {
+      "bytes": 7617,
+      "path": "scripts/bk1184_stage4.py",
+      "sha256": "d7b9a19c09479269f5824fe2d1206042907502cae2155fcb17f3bac676ecec54"
+    }
+  ],
+  "decoder": {
+    "bytes": 4905,
+    "path": "results/binact_1184_20261107/DECODER_FREEZE1184.json",
+    "sha256": "6e0161bb90348500565ec60a8b82083a482d73188444472124b798c2a4d5b695"
+  },
+  "host": "LP",
+  "null_seeds": [
+    1184450000,
+    1184450001,
+    1184450002,
+    1184450003
+  ],
+  "pass_rule": ">=3/4 at1007/1027; allresiduals certified equivalent; every recoveredkey exactly reencrypts; all4matchednulls complete with no accepted readabletext. A3/4pass is marginal.",
+  "plant_seeds": [
+    1184400000,
+    1184400001,
+    1184400002,
+    1184400003
+  ],
+  "rung": "C24",
+  "success_freeze": "Model/framing/solver/source/books/budget/nulls/readability/successrule frozen before freshcases. Seal all8outputs before opening answers."
+}
