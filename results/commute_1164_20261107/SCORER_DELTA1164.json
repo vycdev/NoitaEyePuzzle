@@ -1,0 +1,41 @@
+{
+  "corrected_code": {
+    "bytes": 2399,
+    "path": "scripts/cm1164_readability.py",
+    "sha256": "b3141ebe7cd7a51dbad84ed676e91de09d0630618a145f0c397b39478dad56ef"
+  },
+  "expected_table_sha256": "80e170ca40f8420c3098cf767158461e2ac0fc6bc856ca96decd92b19a95f1db",
+  "original_code": {
+    "bytes": 2083,
+    "path": "scripts/cm1164_readability.py",
+    "sha256": "854994d62d8e03ee753d0934c8e35d1848d37ea27090a8bbe59c61e88f503bcd"
+  },
+  "reason": "Initial NFKD and ebook endpoint differed from frozen A27v3 training. Exact public cache URL and lowercase-only1073normalization reproduce both historical source hashes. No solver, source plant, key, budget, threshold, or output selection changed. Initial record preserved; exact table validated before Eye freeze.",
+  "recovery_solver_unchanged": true,
+  "source_audit": [
+    {
+      "book": 11,
+      "bytes": 135508,
+      "exact": true,
+      "expected": {
+        "bytes": 135508,
+        "path": "generated/m84_1073/books/TRAIN11.txt",
+        "sha256": "c7172a25460df6168670a3ac6c778482feb23546fabf24d05ba9d19dbb9256c8"
+      },
+      "sha256": "c7172a25460df6168670a3ac6c778482feb23546fabf24d05ba9d19dbb9256c8"
+    },
+    {
+      "book": 84,
+      "bytes": 407719,
+      "exact": true,
+      "expected": {
+        "bytes": 407719,
+        "path": "generated/m84_1073/books/TRAIN84.txt",
+        "sha256": "be90ec7c7437871c4440f4a40f56e89665876053089719d049c35dfa8637779f"
+      },
+      "sha256": "be90ec7c7437871c4440f4a40f56e89665876053089719d049c35dfa8637779f"
+    }
+  ],
+  "status": "FROZEN_SOURCE_REPAIR_BEFORE_ANY_LADDER_OUTPUT_OR_ACCURACY_GRADE",
+  "utc": "2026-11-07T03:41:31.674078+00:00"
+}
