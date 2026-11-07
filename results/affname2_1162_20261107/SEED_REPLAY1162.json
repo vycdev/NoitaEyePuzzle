@@ -1,0 +1,215 @@
+{
+  "rows": [
+    {
+      "design": "AFFINE17",
+      "entire_named_packet_and_source_provenance_replayed": true,
+      "seed": 1162100000,
+      "source": {
+        "answer": {
+          "bytes": 50290,
+          "path": "generated/af1162/answers/replay_AFFINE17.json",
+          "sha256": "346ec2f9e848df9411617cd31ce4584d68765bf848232f21f847a38def4d9861"
+        },
+        "book": 75500,
+        "held": {
+          "bytes": 1461,
+          "path": "generated/af1162/answers/replay_AFFINE17_held.json",
+          "sha256": "c9e8d60133d618bcc08e63381f3991d8e2c4d5c501b9c1e19b3c05715cca0de5"
+        },
+        "seed": 1162100000,
+        "source": {
+          "child": {
+            "attempt": 0,
+            "attempts": 1,
+            "cap_seconds": 420,
+            "command": [
+              "/Users/vycdev/eyeloop/venv/bin/python",
+              "/Users/vycdev/code/NoitaEyePuzzle-lane2/scripts/af1162_limit.py",
+              "420",
+              "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/af1162/outputs/replay_AFFINE17_source_0_monitor.json",
+              "/Users/vycdev/code/NoitaEyePuzzle-lane2/scripts/af1162_sourcesat.py",
+              "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/af1162/inputs/replay_AFFINE17_source.json",
+              "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/af1162/outputs/replay_AFFINE17_source.json"
+            ],
+            "log": {
+              "bytes": 305,
+              "path": "generated/af1162/outputs/replay_AFFINE17_source_0.log",
+              "sha256": "28cf97e7c69f9d72f82837aacc6c7564aa78e3d2d304e84f8ed8019d56fd01ed"
+            },
+            "monitor_receipt": {
+              "cap_seconds": 420.0,
+              "memory_cap_bytes": 6442450944,
+              "monitor": "libproc",
+              "peak_rss_bytes": 106807296,
+              "reaped": true,
+              "reason": null,
+              "returncode": 0,
+              "samples": 10,
+              "self_report_peak_bytes": 0,
+              "short_reads": 0,
+              "wait4_ru_maxrss_bytes": 108855296,
+              "wall_seconds": 3.7007386250188574
+            },
+            "returncode": 0,
+            "tag": "replay_AFFINE17_source",
+            "wall_seconds": 3.8801334589952603
+          },
+          "exact_independent_reencryption": false,
+          "input": {
+            "bytes": 930,
+            "path": "generated/af1162/inputs/replay_AFFINE17_source.json",
+            "sha256": "96b138bd5786eea53429cf99b09a6a47512c3f39ea9ee691adbe41000e13df8b"
+          },
+          "named_packet": {
+            "bytes": 50290,
+            "path": "generated/af1162/answers/replay_AFFINE17.json",
+            "sha256": "346ec2f9e848df9411617cd31ce4584d68765bf848232f21f847a38def4d9861"
+          },
+          "output": {
+            "bytes": 737,
+            "path": "generated/af1162/outputs/replay_AFFINE17_source.json",
+            "sha256": "c56892cd892f87217149aa6f9163701fee59558afb93ddd39f923414ae6d28f6"
+          },
+          "result": {
+            "artifact": {
+              "bytes": 49638,
+              "path": "generated/af1162/answers/replay_AFFINE17.json",
+              "sha256": "dc9c44d8cf462c21d72856311f0a5b394939c14995e959d6a343941eea4f2169"
+            },
+            "grammar": "G_NAT",
+            "metrics": {
+              "closures": 198,
+              "copies_found": 18,
+              "defined_comparisons": 638,
+              "detected": 24,
+              "doubles": 0,
+              "forks": 36,
+              "labels": 83,
+              "lengths": true,
+              "mask49": true,
+              "max_count": 26,
+              "merged": 18,
+              "non_identity": 24,
+              "noncommuting": 572,
+              "pearson": 174.19668938656287,
+              "raw_closures": 450
+            },
+            "nodes": 749,
+            "scope": "Exact full grammar/key/source witness; held uniform key not redrawn.",
+            "seconds": 1.2034694169997238,
+            "trials": 4,
+            "verdict": "WITNESS"
+          }
+        },
+        "status": "READY"
+      },
+      "status": "PASS"
+    },
+    {
+      "design": "PROJECTIVE13",
+      "entire_named_packet_and_source_provenance_replayed": true,
+      "seed": 1162100000,
+      "source": {
+        "answer": {
+          "bytes": 50157,
+          "path": "generated/af1162/answers/replay_PROJECTIVE13.json",
+          "sha256": "4b51b55f70dd034a4a20ef5cc5943b411e9a7c5f729e4a3ecd1e73550198f631"
+        },
+        "book": 75500,
+        "held": {
+          "bytes": 1298,
+          "path": "generated/af1162/answers/replay_PROJECTIVE13_held.json",
+          "sha256": "7b85290a7a25d23bf4444694d5de25870b4c7af1d100b835fd75839793feb324"
+        },
+        "seed": 1162100000,
+        "source": {
+          "child": {
+            "attempt": 0,
+            "attempts": 1,
+            "cap_seconds": 420,
+            "command": [
+              "/Users/vycdev/eyeloop/venv/bin/python",
+              "/Users/vycdev/code/NoitaEyePuzzle-lane2/scripts/af1162_limit.py",
+              "420",
+              "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/af1162/outputs/replay_PROJECTIVE13_source_0_monitor.json",
+              "/Users/vycdev/code/NoitaEyePuzzle-lane2/scripts/af1162_sourcesat.py",
+              "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/af1162/inputs/replay_PROJECTIVE13_source.json",
+              "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/af1162/outputs/replay_PROJECTIVE13_source.json"
+            ],
+            "log": {
+              "bytes": 303,
+              "path": "generated/af1162/outputs/replay_PROJECTIVE13_source_0.log",
+              "sha256": "559692d6938249a3bc45e6bdbc18a4915fab3341a880ed56e46d92b553bdffe4"
+            },
+            "monitor_receipt": {
+              "cap_seconds": 420.0,
+              "memory_cap_bytes": 6442450944,
+              "monitor": "libproc",
+              "peak_rss_bytes": 105611264,
+              "reaped": true,
+              "reason": null,
+              "returncode": 0,
+              "samples": 8,
+              "self_report_peak_bytes": 0,
+              "short_reads": 0,
+              "wait4_ru_maxrss_bytes": 108724224,
+              "wall_seconds": 3.160499375022482
+            },
+            "returncode": 0,
+            "tag": "replay_PROJECTIVE13_source",
+            "wall_seconds": 3.337476750020869
+          },
+          "exact_independent_reencryption": false,
+          "input": {
+            "bytes": 771,
+            "path": "generated/af1162/inputs/replay_PROJECTIVE13_source.json",
+            "sha256": "fae0e8d5c3fbc18416b2817209be9121f9174545fc9ed9ef14b86ff9d2d34257"
+          },
+          "named_packet": {
+            "bytes": 50157,
+            "path": "generated/af1162/answers/replay_PROJECTIVE13.json",
+            "sha256": "4b51b55f70dd034a4a20ef5cc5943b411e9a7c5f729e4a3ecd1e73550198f631"
+          },
+          "output": {
+            "bytes": 741,
+            "path": "generated/af1162/outputs/replay_PROJECTIVE13_source.json",
+            "sha256": "6b3219504e55c7cec5d9d9205100cbf14ec66d008f5bdaf63e9a783510d2da02"
+          },
+          "result": {
+            "artifact": {
+              "bytes": 49483,
+              "path": "generated/af1162/answers/replay_PROJECTIVE13.json",
+              "sha256": "42f721ee376ba02d250ac895df4b86dc6b6accfe45f4dc8e3e2c059c4b915d49"
+            },
+            "grammar": "G_NAT",
+            "metrics": {
+              "closures": 198,
+              "copies_found": 18,
+              "defined_comparisons": 348,
+              "detected": 24,
+              "doubles": 0,
+              "forks": 36,
+              "labels": 83,
+              "lengths": true,
+              "mask49": true,
+              "max_count": 28,
+              "merged": 18,
+              "non_identity": 24,
+              "noncommuting": 313,
+              "pearson": 172.25705939629984,
+              "raw_closures": 887
+            },
+            "nodes": 371,
+            "scope": "Exact full grammar/key/source witness; held uniform key not redrawn.",
+            "seconds": 0.9138970419880934,
+            "trials": 2,
+            "verdict": "WITNESS"
+          }
+        },
+        "status": "READY"
+      },
+      "status": "PASS"
+    }
+  ],
+  "scope": "First planted source per design regenerated from frozen book/key/naming seeds under the original420scap; no Eye or null packet reopened and no recovery credit."
+}

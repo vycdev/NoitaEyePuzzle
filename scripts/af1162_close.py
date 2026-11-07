@@ -4,6 +4,12 @@ import unicodedata
 
 def main():
     clock('stage5_start')
+    frozen=read(R/'FREEZE1162.json');science=[]
+    for old in frozen['code']:
+        if old['path']=='scripts/af1162_close.py':continue
+        assert pin(ROOT/old['path'])==old,('FROZEN_SCIENCE_CODE_CHANGED',old['path'])
+        science.append(old)
+    write(R/'FROZEN_CODE_AUDIT1162.json',dict(status='PASS',unchanged= science,exception='Onlyaf1162_close.py reporting/receipt-accounting/audittextwas refined after allEyeoutputssealed. No solver, supervisor, sourcebuilder, model, input, cap, scorer or selection setting changed afterFREEZE1162.'))
     from concurrent.futures import ThreadPoolExecutor
     ladder=read(R/'LADDER1162.json')
     def seed_replay(d):
@@ -49,7 +55,12 @@ def main():
     for p in sorted((ROOT/'scripts').glob('af1162_*.py')):ast.parse(p.read_text());syntax.append(str(p.relative_to(ROOT)))
     write(R/'REPLAY1162.json',dict(synthetic=replay,source_packets_independently_reencrypted=keys,books=books,syntax_parsed=syntax,returned_solver_keys='All complete decoderSATreturns were separately physically replayed and independently reencrypted at call return, before grading; see exact_independent_reencryption in each receipt. CoordinateSATreturns verify every edge, and exact82branches replay every proof trace.',Eye_original_and_cache_reopened_after_stage4=False))
     children=[json.loads(line) for line in (R/'CHILDREN1162.jsonl').read_text().splitlines()]
-    counts=collections.Counter(r['monitor_receipt'].get('reason') or 'NORMAL' for r in children)
+    def exit_reason(row):
+        m=row['monitor_receipt']
+        if m.get('reason'):return m['reason']
+        rc=m.get('returncode',0)
+        return 'CHILD_SIGNAL_'+str(-rc) if rc<0 else 'CHILD_EXIT_'+str(rc) if rc else 'NORMAL'
+    counts=collections.Counter(exit_reason(r) for r in children)
     monitor_counts=collections.Counter(r['monitor_receipt']['monitor'] for r in children)
     table=[]
     for row in children:
@@ -74,7 +85,7 @@ def main():
     for p in sorted(G.rglob('*')):
         if not p.is_file():continue
         rel=str(p.relative_to(ROOT));files.append(eye[rel] if rel in eye else pin(p))
-    write(R/'GENERATED_MANIFEST1162.json',dict(files=files,Eye_pins_reused_from_stage4=True,regeneration='From a clean authorized run: af1162_stage0.py, af1162_stage1.py, af1162_stage2.py, af1162_stage3.py, af1162_stage4.py, af1162_close.py in order. Source books and native metric are copied read-only from pinned1161/1158local artifacts; public Gutenberg URLs and hashes are inSOURCES1162. The one-import latch must never be deleted to rerun Eye work.',dependencies=['Python3.12','numpy','ortools','Darwinlibproc','git'],temporary_bulk_root='generated/af1162',seeds=read(R/'RESERVATIONS1162.json')['seeds']))
+    write(R/'GENERATED_MANIFEST1162.json',dict(files=files,Eye_pins_reused_from_stage4=True,regeneration='Clean authorized reconstruction: af1162_stage0.py; af1162_stage1.py; af1162_stage2.py; af1162_coord_companion.py; af1162_coord_linear_plant.py; af1162_coord_controls.py; af1162_stage3.py; af1162_stage4.py; af1162_close.py. Run each with/Users/vycdev/eyeloop/venv/bin/python and retain allcaps/seeds. Rechecks:AF1162_RECHECK_LABEL=wait4oralarm python scripts/af1162_monitor_recheck.py. Historical monitor fault calls require recorded earlierGitcode(ece00267a for alwaysarmedalarm); finalcode intentionally fixes those faults. Timing/CAPPEDoutcomes neednot reproduce bit-for-bit. Sources/native metric copied read-only from pinned1161/1158local artifacts; publicbookURLs/hashes inSOURCES1162. One-import latch must never be deleted; any newEyeimport requires newowner direction, not this regeneration recipe.',dependencies=['Python3.12','numpy','ortools','Darwinlibproc','git'],temporary_bulk_root='generated/af1162',seeds=read(R/'RESERVATIONS1162.json')['seeds']))
     write(R/'PRESERVATION1162.json',dict(pinned_originals_unchanged=preserved,shared_ledgers_edited=False,other_clone_writes=False,protected_namespace_contents_read_or_hashed=False,initial_discovery_exception='Initial rg--files filename-only discovery was broader than the exact-path rule and listed reservation filenames including protected namespaces. No protected file contents were opened, searched or hashed; subsequent reads used exact named paths or the owned1162namespace.',private_fixture_access=False,owner_gate_unchanged=True,Eye_imports=1,stage0to3_synthetic_only=True,other_process_intervention=False,global_installs_settings_power_changes=False,network='Authorized Git delivery only; reserved public books copied locally.'))
     report()
     clock('stage5_complete',calls=len(table),monitor_counts=dict(monitor_counts),reasons=dict(counts))
@@ -129,17 +140,20 @@ def report():
     tally('AFFCOORD full Eye',summarize([coord['parent']]))
     tally('AFFCOORD parent nulls',coord['null_summary'])
     for k,v in coord['random_summaries'].items():tally('AFFCOORD '+k,v)
-    lines += ['',f'AFFCOORD detector count: **{coord["actual_detected_passages"]}** (requested 18). Eye-parent null constructor summary: {read(R/"EYE_NULL_BUILD1162.json")["summary"]}. The nulls preserve every original detected passage literally; no exchangeability or randomization p-value is asserted.','']
+    lines += ['',f'AFFCOORD detector count: **{coord["actual_detected_passages"]}** (requested 18). Eye-parent null constructor summary: {read(R/"EYE_NULL_BUILD1162.json").get("status_counts")}. The nulls preserve every original detected passage literally; no exchangeability or randomization p-value is asserted.','']
     for d in eye['rows']:
         status=d['full']['result']['status'];random_unsat=sum(v['UNSAT'] for v in d['random_summaries'].values())
         lines.append(f'{d["design"]} full Eye: {status}; first death {d["full"]["result"].get("first_death")}, certified {d["full"]["result"].get("first_death_certified",False)}. Random-text UNSATs: {random_unsat}. '+('An Eye UNSAT is shared by random text and excludes this key set; it is not Eye-specific mechanism evidence.' if status=='UNSAT' and random_unsat else 'No Eye-specific rejection is established.' if status!='UNSAT' else 'The observed random sample does not share this UNSAT; this finite comparison alone is not mechanism evidence.'))
     cstat=coord['parent']['result']['status'];cunsat=sum(v['UNSAT'] for v in coord['random_summaries'].values())
     lines.append(f'AFFCOORD Eye is {cstat}; random-text UNSATs {cunsat}. '+('This is an exact conditional exclusion of one shared affine coordinate chart for the detected passages, not an exclusion of all small groups or a plaintext recovery.' if cstat=='UNSAT' else 'A cap remains UNKNOWN; a SAT is only a coordinate witness.'))
+    lin=coord['parent']['result'].get('linear',{})
+    if lin:lines.append(f'The Eye proof uses {lin.get("distinct_nonzero_translation_rows")} commutator rows of rank {lin.get("translation_matrix_rank")}, with {lin.get("forced_equal_label_pair_count")} forced-equal distinct-label pairs. A selected path/row-combination certificate is retained in the pinned full output and was independently replayed.')
+    lines.append(f'The same conditional UNSAT is shared by {coord["null_summary"]["UNSAT"]}/4 copy-preserving parent nulls, so it is not Eye-specific mechanism evidence. All16iid/openingrandomcoordinate SATcontrols have zero detected passages and are vacuous coordinate witnesses; they do not calibrate power on the18passage topology.')
     calls=read(R/'CALL_STATUS1162.json')
     lines += ['', '## Preservation and limits','',
               f'Numerical/source/null call verdict counts (excluding preflights): {calls["counts"]}. This includes internal solver CAPPED returns even when the supervisor exits normally; CALL_STATUS1162 deduplicates calls repeated in summary receipts.','',
               f'Own-child supervisor calls: **{audit["calls"]}**; monitors {audit["monitors"]}; reasons {audit["reasons"]}. Maximum sampled-or-wait4 peak RSS: {audit["maximum_peak_rss_bytes"]/1024**3:.3f} GiB. The intentional preflight MEMORY and TIME kills are separate from solver caps. MONITOR_AUDIT1162 records sampled peak, exit ru_maxrss, monitor and elapsed time per call. Every child was reaped. Time and memory caps are CAPPED, never a rejection.','',
-              'REPLAY1162 checks held key/naming seeds, source-window provenance, exact independent full-message encryption, all joint source metrics, public-book normalization and every owned Python syntax tree. All pinned originals are unchanged. GENERATED_MANIFEST1162 keeps bulk hashes and regeneration instructions; Eye-stage hashes are reused without reopening original or cached Eye bytes after Stage 4. No shared ledger, other pending file, protected task namespace, private fixture, other clone, game/save/Steam/login, external research post/contact, unrelated process, global software or system/power setting was changed. Artifact-budget and staged-whitespace checks run at every checkpoint.','']
+              'REPLAY1162 checks held key/naming seeds, source-window provenance, exact independent full-message encryption, all joint source metrics, public-book normalization and every owned Python syntax tree. SEED_REPLAY1162 regenerates the first full named packet of each design from its frozen source/book/key/naming seeds. All pinned originals and all frozen scientific scripts are unchanged; only closeout reporting/accounting was refined after Eye outputs were sealed. GENERATED_MANIFEST1162 keeps bulk hashes and regeneration instructions; Eye-stage hashes are reused without reopening original or cached Eye bytes after Stage 4. No shared ledger, other pending file, protected task namespace, private fixture, other clone, game/save/Steam/login, external research post/contact, unrelated process, global software or system/power setting was changed. Artifact-budget and staged-whitespace checks run at every checkpoint.','']
     lines += ['The initial filename-only rg discovery was broader than the exact-path rule and listed protected reservation paths. No protected contents were opened, searched or hashed; all subsequent reads used named allowlisted files or this task’s own namespace.','']
     next_task='Build and validate stronger free-naming propagation on fresh AFFINE17 synthetic plants, starting with the frozen C24 first-plant wall and independent matching constraints.'
     lines.append('NEXT: '+next_task)
