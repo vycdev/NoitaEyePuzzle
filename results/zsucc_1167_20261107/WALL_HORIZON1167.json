@@ -1,5 +1,4 @@
 {
-  "all_M1_rungs_wall": true,
   "rows": [
     {
       "model": "M1",
@@ -66,21 +65,22 @@
       "plants": [
         {
           "case": 0,
-          "certified_prefix": 0,
-          "nodes": null,
-          "seconds": null,
-          "status": "UNRUN_TIME_LIMIT"
+          "certified_prefix": 50,
+          "nodes": 12045504,
+          "seconds": 898.005,
+          "status": "CAPPED"
         },
         {
           "case": 1,
-          "certified_prefix": 0,
-          "nodes": null,
-          "seconds": null,
-          "status": "UNRUN_TIME_LIMIT"
+          "certified_prefix": 58,
+          "nodes": 5065280,
+          "seconds": 598.003,
+          "status": "CAPPED"
         }
       ],
       "rung": "R"
     }
   ],
-  "rule": "Only independent legal-key prefix reencryption counts; assigned walk cells without a completed witness do not."
+  "rule": "Only independent legal-key prefix reencryption counts.",
+  "stage3_completion": true
 }
