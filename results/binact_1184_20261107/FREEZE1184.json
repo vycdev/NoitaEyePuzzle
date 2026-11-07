@@ -1,0 +1,170 @@
+{
+  "L": 2,
+  "always_run": "Both hosts, h and naming hidden, no crib or score; all13initialcalls60s, capped/nonexactfirstdeath rerun180s from scratch. Exact row-major prefix bisection. All initial calls precede all retries so no host/control is omitted merely for an earlier cap.",
+  "binary": {
+    "bytes": 98976,
+    "path": "generated/bk1184/bk1184_solver_guard",
+    "sha256": "81399b6cdf5ee1c7ff653cfd4391a0d2fb1792f585ecf66a64126dbdacf8c316"
+  },
+  "code": [
+    {
+      "bytes": 5431,
+      "path": "scripts/bk1184_audit.py",
+      "sha256": "7631993d992c29c5e3d5c4ad89620b82cee93c5ca40b01a10e884ec0544ca576"
+    },
+    {
+      "bytes": 896,
+      "path": "scripts/bk1184_benchmark.py",
+      "sha256": "666dd0d44834732dcb9bf00b07ff62c586e1cadef5c21bb7fc34bdd84d389f96"
+    },
+    {
+      "bytes": 600,
+      "path": "scripts/bk1184_boundary_controls.py",
+      "sha256": "5addd1ab9e946af69e1ab77c8115aaa4bd3462479da80aefaede92bbe2c03b0f"
+    },
+    {
+      "bytes": 23761,
+      "path": "scripts/bk1184_close.py",
+      "sha256": "56cb2b3d751444fdaeb9f51e4c271557e87f712b8f3f0c63612f37a06ade950e"
+    },
+    {
+      "bytes": 10422,
+      "path": "scripts/bk1184_common.py",
+      "sha256": "8a6d9a3b5b3bf88c9a3f6b033ef77cd2d34cd28b838af0a4399a099a5e11cca4"
+    },
+    {
+      "bytes": 4992,
+      "path": "scripts/bk1184_controls.py",
+      "sha256": "c21f6ee75179ac1f42d5fc63be6b3438cccb7e27790b161d1c91aafc7dda645a"
+    },
+    {
+      "bytes": 1445,
+      "path": "scripts/bk1184_driver.py",
+      "sha256": "c59a75b7b2092431b0a6c27b0ac6bb6ad140731f90222871d304aadef2c758ca"
+    },
+    {
+      "bytes": 1602,
+      "path": "scripts/bk1184_gatebuild.py",
+      "sha256": "2fd1d3cc970195baa9233c9c6aa35c29aba34d9bd8b02f2278dcb63f45e7fd4c"
+    },
+    {
+      "bytes": 2652,
+      "path": "scripts/bk1184_guard_controls.py",
+      "sha256": "003d8f6b53fb8598df0d560007493e7029e2e70907387cad2c238076aac304f5"
+    },
+    {
+      "bytes": 2050,
+      "path": "scripts/bk1184_guardbuild.py",
+      "sha256": "521a81455bdd558ffe2d1c87c7994347f9ff12389ea7ec1de56f625944fe8e43"
+    },
+    {
+      "bytes": 3097,
+      "path": "scripts/bk1184_null.py",
+      "sha256": "42a4dfde3552986f2eed812799535646839f6f6b6f720f0df4a747312c9017f6"
+    },
+    {
+      "bytes": 1099,
+      "path": "scripts/bk1184_readability.py",
+      "sha256": "bd66a65ab4fbab895c5d79f55f3e95290b72652414d377817c1b7c0256bd78f2"
+    },
+    {
+      "bytes": 10992,
+      "path": "scripts/bk1184_solver.cpp",
+      "sha256": "7a1c16de49e86cf381ad3cad9383bb0765a00718f7074cb42f790635b6a490eb"
+    },
+    {
+      "bytes": 1892,
+      "path": "scripts/bk1184_source.py",
+      "sha256": "e3bac680225cfe24c25a3f97602232f6416a447aef0fda84131c8ba6152b6ef1"
+    },
+    {
+      "bytes": 4954,
+      "path": "scripts/bk1184_stage0.py",
+      "sha256": "80af545cf1a33ac1c9270cdd06c2b1f0c9d3b0061ecc8b04ab98bc4ab360d00a"
+    },
+    {
+      "bytes": 4487,
+      "path": "scripts/bk1184_stage1.py",
+      "sha256": "9512416361608de963f48ca94f2958aef0fed332cc6eabbc04cc5ed77be3d67e"
+    },
+    {
+      "bytes": 4482,
+      "path": "scripts/bk1184_stage2.py",
+      "sha256": "b7b3631452fe34b16023bba37fcd5e7debff0b1a6f67f06629ab1fafe077afc7"
+    },
+    {
+      "bytes": 6581,
+      "path": "scripts/bk1184_stage3.py",
+      "sha256": "6bd2b77bd22794be3774e7fc974d986e7b524060675bd4c714a03b34239169a1"
+    },
+    {
+      "bytes": 7617,
+      "path": "scripts/bk1184_stage4.py",
+      "sha256": "d7b9a19c09479269f5824fe2d1206042907502cae2155fcb17f3bac676ecec54"
+    }
+  ],
+  "controls": {
+    "iid": [
+      1184600400,
+      1184600401,
+      1184600402,
+      1184600403
+    ],
+    "opening_conditioned": [
+      1184600500,
+      1184600501,
+      1184600502,
+      1184600503
+    ],
+    "parent": [
+      1184300000,
+      1184300001,
+      1184300002,
+      1184300003
+    ]
+  },
+  "gate": {
+    "bytes": 18478,
+    "path": "results/binact_1184_20261107/OWNER_GATE1184.json",
+    "sha256": "9682a6f12f2aac5dc5e79213730f7e8ab16bae9832fc4c8a671d61e28f259ceb"
+  },
+  "gated_R": "If qualified, one selected full900s decode plus exact firstdeath, reused as thathost Eye comparison.",
+  "hosts": [
+    "LP",
+    "TOPDECK"
+  ],
+  "known": "Allnine lengths, opening/copy/mask/no-double/83glyph facts are public prior. No ninth-message holdout or broad cipher exclusion.",
+  "label": "SURVIVAL_EXCESS iff certified Eye firstdeath lowerbound>=all12control upperbounds+20. NO_EXCESS only if a certified bound rules this out; otherwise INDETERMINATE. Full-lengthSAT is reported as survival through1027 (death>=1028), not unboundedsurvival.",
+  "null_detector": {
+    "bytes": 37136,
+    "path": "generated/bk1184/independent.dylib",
+    "sha256": "84cc92e8ebdcf1734e01ae71a3399315b61ac8dbaaccce78a3549dd95d8ae7ee"
+  },
+  "packet_sha256": "92163ee334b3dc0d2becc9c2cf2c6b6261235b475ce31744ffa7c3132d64d94f",
+  "readability": {
+    "code": [
+      {
+        "bytes": 2150,
+        "path": "scripts/fs1076_readability.py",
+        "sha256": "00d66307eba842b27849dad85e87804375ab30a263c45361f31f7f29c3dabaec"
+      },
+      {
+        "bytes": 4550,
+        "path": "scripts/m74g_1014_v3.py",
+        "sha256": "04cc3e5a984e9a794178cfe67ced0d935f789912bf209a266d413e88de7b9696"
+      }
+    ],
+    "model": {
+      "bytes": 4251656,
+      "path": "generated/bk1184/lm27.npy",
+      "sha256": "80e170ca40f8420c3098cf767158461e2ac0fc6bc856ca96decd92b19a95f1db"
+    },
+    "rule": {
+      "bytes": 1802,
+      "path": "results/marathon101_1175_20261107/READABILITY1175.json",
+      "sha256": "952044041bc739452ffc98348f2d33d7140798ab8283e728a7405984a32437e3"
+    }
+  },
+  "route": "CRIB_MENU_DRAFT_PLUS_LEGALITY",
+  "stage_deadline": "2026-11-07T23:39:40+00:00"
+}
