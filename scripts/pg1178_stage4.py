@@ -17,7 +17,10 @@ def save(rows,schedule,status):
     stats=summary(rows,schedule)
     real=stats['real'];decoy=stats['decoy']
     real_sat=real['verdicts'].get('SAT',0);decoy_sat=decoy['verdicts'].get('SAT',0)
-    write(R/'EYE_MENU1178.json',dict(status=status,arms=stats,bulk=pin(p),MENU_EXCESS=real_sat>decoy_sat,excess_rule='Real-menu SAT count above equal decoy SAT count is MENU_EXCESS only, never plaintext evidence; incomplete arms disclosed',read_every_returned_decryption=True))
+    rn=real['total']-real['verdicts'].get('UNRUN',0);dn=decoy['total']-decoy['verdicts'].get('UNRUN',0)
+    rates=dict(real=real_sat/rn if rn else None,decoy=decoy_sat/dn if dn else None)
+    excess=rates['real']>rates['decoy'] if rn and dn else None
+    write(R/'EYE_MENU1178.json',dict(status=status,arms=stats,bulk=pin(p),completed_SAT_rates=rates,MENU_EXCESS=excess,excess_rule='Real-menu completed SAT rate above equal declared decoy-arm rate is MENU_EXCESS only, never plaintext evidence; incomplete arms and completed denominators disclosed',read_every_returned_decryption=True))
 
 def main():
     clock('stage4_start');check_pins();gate=read(R/'OWNER_GATE1178.json');assert gate['status'].startswith('PASS')
@@ -37,6 +40,8 @@ def main():
         write(R/'EYE_R1178.json',dict(result=r,returned_text=bool(text)))
         clock('stage4_complete',status=r['status']);checkpoint('stage4 single frozen R decode');return
     deadline=dt.datetime.fromisoformat(freeze['wall_deadline'])
+    runsfile=R/'MENU_RUNS1178.json';runs=read(runsfile) if runsfile.exists() else []
+    runid=len(runs);runs.append(dict(run=runid,resume=resume,utc=dt.datetime.now(dt.timezone.utc).isoformat()));write(runsfile,runs)
     selected=read(ROOT/freeze['selected']['path']);assert pin(ROOT/freeze['selected']['path'])==freeze['selected']
     if not resume:
         parents=strict_parents(ct,freeze['parent_seeds'],'menu')
@@ -67,7 +72,7 @@ def main():
             futures=[]
             for arm,es in groups:
                 key='eye' if arm in ('real','decoy') else arm
-                tag=f'menu_filter_{offset}_{arm}'
+                tag=f'menu_filter_run{runid}_{offset}_{arm}'
                 futures.append((arm,es,pool.submit(filter_batch,packets[arm],[e['entry'] for e in es],tag,15,bases[key])))
             for arm,es,f in futures:
                 fs,mon=f.result()
