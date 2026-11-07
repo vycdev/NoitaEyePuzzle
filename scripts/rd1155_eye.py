@@ -21,6 +21,7 @@ def worker(cid,stage,kind,case,cap):
  cl=next(c for c in classes() if c['id']==cid);p=G/f'inputs/{kind}_{case}.json';ct=read(p)['ciphertext'];view,obs,eq=selected(stage,ct,cl)
  o=exact(cl,view,cap=float(cap),observed=obs,equalities=eq)
  if o['status']=='SAT':
+  o['key']['initials'] += [[0]*cl['rotors'] for _ in range(9-len(o['key']['initials']))]
   replay=independent(cl,o['key'],o['plaintext']);assert all(replay[b][t]==c for b,row in enumerate(view) for t,c in enumerate(row) if obs is None or (b,t) in obs)
   if obs is None:assert replay==view
   for i,s,j,t,n in eq:assert o['plaintext'][i][s:s+n]==o['plaintext'][j][t:t+n]
