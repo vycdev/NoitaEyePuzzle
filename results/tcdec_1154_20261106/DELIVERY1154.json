@@ -1,8 +1,16 @@
 {
   "all_children_reaped": true,
-  "artifact_budget": "Run on final staged tree immediately before commit; publication conditional on PASS.",
+  "artifact_budget": {
+    "final_receipt_rechecked_before_commit": true,
+    "largest_bytes": 204437,
+    "new_bytes": 786586,
+    "new_results_files": 13,
+    "status": "PASS"
+  },
   "awake_seconds": 5311.58666,
   "child_calls": 210,
+  "completed_awake_seconds": 5643.203443,
+  "completed_utc": "2026-11-07T01:07:11.203161+00:00",
   "extra_Eye_solver_calls": 0,
   "fresh_reconstruction": {
     "bytes": 1767,
@@ -21,6 +29,7 @@
   "original_Eye_imports": 1,
   "original_owner_instructions_unchanged": true,
   "protected_pending_files": "step1151 and step1153 not folded or edited",
+  "publication": "Final commits are delivered together to origin/main; the Git history is the published commit receipt. Concurrent main updates require normal rebase/retry.",
   "python": "3.12.15 (main, Sep 30 2026, 22:04:19) [Clang 21.1.8 ]",
   "resource_exception": {
     "bytes": 852,
@@ -33,7 +42,7 @@
     "sha256": "f19876e77372130d82a4e37940a38cafcb9e0ef90b286a3c33d79ed36995f72e"
   },
   "static_parsers": "PASS",
-  "status": "CORE_CHECKS_PASS",
+  "status": "COMPLETE",
   "utc": "2026-11-07T01:01:39.586280+00:00",
   "z3": "5.3.2"
 }
