@@ -43,7 +43,7 @@ def main():
             assert spec['crib']==expected
             if out['status']=='SAT':assert out['independent_reencryption']
             output_count+=1
-        summaries[name]=dict(counts=summary['counts'],row_count=len(rows),rows_with_verified_output=output_count,distinct_full_outputs=len({x['output']['path'] for x in rows if 'output' in x}),status_sources=dict(collections.Counter(x['source'] for x in rows)))
+        summaries[name]=dict(counts=summary['counts'],row_count=len(rows),rows_with_verified_output=output_count,distinct_full_outputs=len({x['output']['path'] for x in rows if 'output' in x}),status_sources=dict(collections.Counter(x['source'] for x in rows)),per_bank={b:dict(distinct_full_outputs=len({x['output']['path'] for x in rows if x['bank']==b and 'output' in x}),prefilter_status_counts=dict(collections.Counter(x['filter']['status'] for x in rows if x['bank']==b and 'filter' in x)),UNRUN_reasons=dict(collections.Counter(x['source'] for x in rows if x['bank']==b and x['status']=='UNRUN'))) for b in banks})
     write(R/'FINAL_AUDIT1183.json',dict(status='PASS',frozen_code_files=len(frozen['code']),frozen_code_unchanged=True,source_model_protocol_pins_unchanged=True,bank_pins_unchanged=True,exact_caps_and_projected_cribs=True,per_consumer=summaries,post_run_administrative_only=True,no_new_Eye_statistic=True))
 
 if __name__=='__main__':main()
