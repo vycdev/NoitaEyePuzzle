@@ -46,7 +46,7 @@ def main():
             for i,seed in enumerate(res['Eye_parent_null_seeds']):
                 original=read(G/f'outputs/Eye_parent_null{i}_build.json')
                 if original['status']!='PASS':continue
-                ct,cert=na['null904'](parent,seed);assert ct==original['ciphertext']
+                ct,cert=na['null904'](parent,seed,[]);assert ct==original['ciphertext']
                 for h in f['horizons']:
                     packet=G/f'inputs/parent_null{i}_h{h}_request.json'
                     if packet.exists():assert read(packet)['ciphertext']==take(ct,h)
