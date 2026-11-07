@@ -1,0 +1,19 @@
+{
+  "actual_Eye": "Identical isolated300second child as in owner gate; no batching or cache policy change.",
+  "adapter": {
+    "bytes": 1150,
+    "path": "scripts/m98_1158_batch.py",
+    "sha256": "5acb0f959858e33523d8c00bc50256a608c531a2a7ac11df2fdf0786fbbe9450"
+  },
+  "batch_seconds": 900,
+  "before_single_Eye_import": true,
+  "memory_cap_bytes": 6442450944,
+  "per_call_seconds": 300,
+  "reason": "Cold decimal catalog deserialization dominates projective call time. Existing frozenconsume()hasanimmutable@lru_cacheandnoinput-dependentpersistentstate.",
+  "scope": "Synthetic random controls only",
+  "unchanged_consumer": {
+    "bytes": 5089,
+    "path": "scripts/m98_1158_models.py",
+    "sha256": "5e839e2fab3927505042b76e426380527bc21fa0d9e4f152ae017d83a00b27d6"
+  }
+}
