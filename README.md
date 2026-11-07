@@ -6,4 +6,4 @@ BINACT uses exact action-bit search for binary LP and TOPDECK/H27. Pilot POWERED
 
 [Report](notes/BINACT_20261107.md) · [Gate](results/binact_1184_20261107/OWNER_GATE1184.json) · [Prior LETTERPHASE](notes/LETTERPHASE_20261107.md) · [Ledger](notes/IDEAS.md) · [Research map](research-map.html)
 
-NEXT: Add failed-bit propagation over the shared letter-action map and Hall constraints, then test ciphertext-only binary LP on fresh synthetic plants.
+NEXT: Use the public LP cell-49 resets as independent search frontiers, then test hidden-naming recovery on fresh supplied-action and ciphertext-only synthetic plants.
