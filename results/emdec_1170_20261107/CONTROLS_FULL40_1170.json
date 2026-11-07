@@ -1,0 +1,63 @@
+{
+  "fixed_point_reason": "With exact zeros preserved, q support remains a single positive entry per letter and E support a single entry per row/column. Each normalization divides the sole positive entry by itself; sharpening preserves this support. All27letters and83glyphs are used in these controls.",
+  "rows": [
+    {
+      "correct": 1027,
+      "iterations": 40,
+      "naming_correct": 83,
+      "r_correct": 27,
+      "rung": "K",
+      "seal": {
+        "input": {
+          "bytes": 37335,
+          "path": "generated/em1170/inputs/full40_true_start_K.em.json",
+          "sha256": "38761add7d899a46088f874adbb69fb75e4a8ff0a1f08d3842a84650e9147c71"
+        },
+        "output": {
+          "bytes": 35739,
+          "path": "generated/em1170/outputs/full40_true_start_K.output.json",
+          "sha256": "a17a3c00cc423914316f48ad01b8a35a0c73e1fec6e876a4cc4d5ef774e62bcb"
+        },
+        "proposal": {
+          "bytes": 49085,
+          "path": "generated/em1170/outputs/full40_true_start_K.proposal.json",
+          "sha256": "e70bfc080efa644f9588cc0e2224bad6d25490fd0407f1ee3a1ac06705ea703e"
+        },
+        "sealed_before_grading": true,
+        "utc": "2026-11-07T12:14:26.391225+00:00"
+      },
+      "seconds": 18.671145417029038,
+      "status": "PASS"
+    },
+    {
+      "correct": 1027,
+      "iterations": 40,
+      "naming_correct": 83,
+      "r_correct": 27,
+      "rung": "R",
+      "seal": {
+        "input": {
+          "bytes": 36681,
+          "path": "generated/em1170/inputs/full40_true_start_R.em.json",
+          "sha256": "71cce035faf4ba953b4e2cbc6989cf8764385d7d582f60a63192e212f596f3ac"
+        },
+        "output": {
+          "bytes": 35757,
+          "path": "generated/em1170/outputs/full40_true_start_R.output.json",
+          "sha256": "a4e256c3d3f93cc4fedeaa04e370a9a1bfb0c33b7bb6ffa00665f0f04f185d6b"
+        },
+        "proposal": {
+          "bytes": 49099,
+          "path": "generated/em1170/outputs/full40_true_start_R.proposal.json",
+          "sha256": "6256d355b19fc1cb9842cc949e605e100cef2effb85dd4f3399e4425778805c7"
+        },
+        "sealed_before_grading": true,
+        "utc": "2026-11-07T12:15:56.975759+00:00"
+      },
+      "seconds": 90.57434891699813,
+      "status": "PASS"
+    }
+  ],
+  "scope": "Closeout replay of the same exposed controls; no change to solver, restart selection, caps or fresh outcomes. Initial preplant controls used3passes. All40passes are checked here.",
+  "status": "PASS"
+}

@@ -3,7 +3,7 @@
 
 We built a program that uses ordinary letter patterns to suggest solutions to the puzzle.
 When symbol names were supplied, it recovered almost every letter of the exposed practice messages and checked every message exactly.
-The fresh tests and their unfinished searches are recorded separately from those early successes.
+Fresh practice tests recovered every letter with symbol names supplied, while giving only opening text did not qualify the search for a recovery gate.
 The real Eye messages stayed closed because the required recovery gate did not release a run.
 The earlier handoff notes are preserved in the shared record, and the next task is to build a better starting guess for the unknown symbol names.
 <!-- END_DAILY_STEP1170 -->
@@ -26385,3 +26385,7 @@ NEXT: Build a phase-image propagator coupling unknown glyph naming on fresh POLE
 |2026-11-07|1|The same method can recover unknown naming from supplied openings or ciphertext alone.|Fresh both-plant/null ladder; output seals before grading; exposed convergence fallback.|UNCLEAR; L*=K, gate=GATE_NOT_POWERED.|[('K', [1027, 1027]), ('C24', [None, None])]; Eye=EYE_NOT_RUN_UNGATED; no readable Eye text.|
 
 Report: [EMDEC_20261107.md](EMDEC_20261107.md). Compact receipts: `results/emdec_1170_20261107/`. Caps are UNKNOWN for exclusion; absent gate cases are unrun, not failures.
+
+<!-- FOLDED1170_RESOLVED_LINKS -->
+
+Folded handoff reports: [TC2DEC_20261107](TC2DEC_20261107.md), [PCHRON_20261107](PCHRON_20261107.md), [TCPATH_20261107](TCPATH_20261107.md), [MARATHON100_20261107](MARATHON100_20261107.md).
