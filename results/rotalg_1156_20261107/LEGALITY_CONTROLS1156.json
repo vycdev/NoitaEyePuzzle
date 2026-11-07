@@ -1,0 +1,709 @@
+{
+  "A30_fullsize_control": {
+    "characters": 1027,
+    "named_reencrypts": true,
+    "output": {
+      "bytes": 89483,
+      "path": "generated/ra1156/outputs/fullkey_A30.json",
+      "sha256": "6ce2c83f1dcf2b4c971a2f6b5c0b7d9a696cb5e2aacc187dc28bf73913218caf"
+    },
+    "status": "PASS"
+  },
+  "complete_fixed_bank_key_images": 14400,
+  "different_phase_copy_counterexample": {
+    "ciphertext": [
+      [
+        0,
+        1,
+        4
+      ],
+      [
+        1,
+        4,
+        1
+      ]
+    ],
+    "key": {
+      "bank": [
+        0
+      ],
+      "cam": [],
+      "end": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "initials": [
+        [
+          0
+        ],
+        [
+          1
+        ]
+      ],
+      "output": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "rotors": [
+        [
+          0,
+          2,
+          1,
+          4,
+          3
+        ]
+      ]
+    },
+    "plaintext": [
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "relabelled_isomorph": false
+  },
+  "distinct_ciphertexts": 1325,
+  "prime": 5,
+  "proved_negative_packets": 24,
+  "qualification": "Complete independent physical image over all5!wirings and5!namings for a sixcell repeated-letter packet. Twenty-four positive and24periodicity-breaking negative packets test exact unknown-key search. Repeated-letter t0/t5 must emit identically for any legal production key.",
+  "rows": [
+    {
+      "ciphertext": [
+        4,
+        0,
+        4,
+        4,
+        3,
+        4
+      ],
+      "expected": "SAT",
+      "seconds": 1.555661832971964,
+      "status": "SAT"
+    },
+    {
+      "ciphertext": [
+        4,
+        0,
+        4,
+        0,
+        1,
+        4
+      ],
+      "expected": "SAT",
+      "seconds": 0.0036549170035868883,
+      "status": "SAT"
+    },
+    {
+      "ciphertext": [
+        2,
+        2,
+        4,
+        0,
+        0,
+        2
+      ],
+      "expected": "SAT",
+      "seconds": 0.0030554590048268437,
+      "status": "SAT"
+    },
+    {
+      "ciphertext": [
+        1,
+        0,
+        3,
+        3,
+        3,
+        1
+      ],
+      "expected": "SAT",
+      "seconds": 0.0031120420317165554,
+      "status": "SAT"
+    },
+    {
+      "ciphertext": [
+        1,
+        3,
+        0,
+        1,
+        0,
+        1
+      ],
+      "expected": "SAT",
+      "seconds": 0.0028946660459041595,
+      "status": "SAT"
+    },
+    {
+      "ciphertext": [
+        2,
+        2,
+        4,
+        3,
+        2,
+        2
+      ],
+      "expected": "SAT",
+      "seconds": 0.0030065830214880407,
+      "status": "SAT"
+    },
+    {
+      "ciphertext": [
+        2,
+        1,
+        0,
+        4,
+        3,
+        2
+      ],
+      "expected": "SAT",
+      "seconds": 0.00306041695876047,
+      "status": "SAT"
+    },
+    {
+      "ciphertext": [
+        3,
+        0,
+        4,
+        2,
+        1,
+        3
+      ],
+      "expected": "SAT",
+      "seconds": 0.006634292018134147,
+      "status": "SAT"
+    },
+    {
+      "ciphertext": [
+        1,
+        0,
+        0,
+        0,
+        2,
+        1
+      ],
+      "expected": "SAT",
+      "seconds": 0.0032282500178553164,
+      "status": "SAT"
+    },
+    {
+      "ciphertext": [
+        4,
+        2,
+        4,
+        3,
+        4,
+        4
+      ],
+      "expected": "SAT",
+      "seconds": 0.004372333991341293,
+      "status": "SAT"
+    },
+    {
+      "ciphertext": [
+        3,
+        1,
+        1,
+        2,
+        3,
+        3
+      ],
+      "expected": "SAT",
+      "seconds": 0.004685666994191706,
+      "status": "SAT"
+    },
+    {
+      "ciphertext": [
+        2,
+        2,
+        4,
+        3,
+        3,
+        2
+      ],
+      "expected": "SAT",
+      "seconds": 0.0047474579769186676,
+      "status": "SAT"
+    },
+    {
+      "ciphertext": [
+        0,
+        3,
+        4,
+        2,
+        1,
+        0
+      ],
+      "expected": "SAT",
+      "seconds": 0.005519416998140514,
+      "status": "SAT"
+    },
+    {
+      "ciphertext": [
+        0,
+        2,
+        2,
+        4,
+        2,
+        0
+      ],
+      "expected": "SAT",
+      "seconds": 0.004308834031689912,
+      "status": "SAT"
+    },
+    {
+      "ciphertext": [
+        4,
+        4,
+        0,
+        4,
+        3,
+        4
+      ],
+      "expected": "SAT",
+      "seconds": 0.0033078339765779674,
+      "status": "SAT"
+    },
+    {
+      "ciphertext": [
+        4,
+        2,
+        4,
+        0,
+        4,
+        4
+      ],
+      "expected": "SAT",
+      "seconds": 0.003137167019303888,
+      "status": "SAT"
+    },
+    {
+      "ciphertext": [
+        3,
+        2,
+        3,
+        3,
+        1,
+        3
+      ],
+      "expected": "SAT",
+      "seconds": 0.00352583295898512,
+      "status": "SAT"
+    },
+    {
+      "ciphertext": [
+        3,
+        3,
+        3,
+        0,
+        4,
+        3
+      ],
+      "expected": "SAT",
+      "seconds": 0.0029178750119172037,
+      "status": "SAT"
+    },
+    {
+      "ciphertext": [
+        3,
+        3,
+        4,
+        2,
+        2,
+        3
+      ],
+      "expected": "SAT",
+      "seconds": 0.003434582962654531,
+      "status": "SAT"
+    },
+    {
+      "ciphertext": [
+        2,
+        2,
+        1,
+        2,
+        3,
+        2
+      ],
+      "expected": "SAT",
+      "seconds": 0.0028976250323466957,
+      "status": "SAT"
+    },
+    {
+      "ciphertext": [
+        0,
+        1,
+        1,
+        1,
+        4,
+        0
+      ],
+      "expected": "SAT",
+      "seconds": 0.003402041969820857,
+      "status": "SAT"
+    },
+    {
+      "ciphertext": [
+        3,
+        2,
+        4,
+        3,
+        2,
+        3
+      ],
+      "expected": "SAT",
+      "seconds": 0.0030569160007871687,
+      "status": "SAT"
+    },
+    {
+      "ciphertext": [
+        2,
+        2,
+        3,
+        2,
+        4,
+        2
+      ],
+      "expected": "SAT",
+      "seconds": 0.003787583962548524,
+      "status": "SAT"
+    },
+    {
+      "ciphertext": [
+        1,
+        4,
+        3,
+        0,
+        2,
+        1
+      ],
+      "expected": "SAT",
+      "seconds": 0.0032122090342454612,
+      "status": "SAT"
+    },
+    {
+      "ciphertext": [
+        4,
+        0,
+        4,
+        4,
+        3,
+        0
+      ],
+      "expected": "UNSAT",
+      "seconds": 0.00010995904449373484,
+      "status": "UNSAT"
+    },
+    {
+      "ciphertext": [
+        4,
+        0,
+        4,
+        0,
+        1,
+        0
+      ],
+      "expected": "UNSAT",
+      "seconds": 0.00010770797962322831,
+      "status": "UNSAT"
+    },
+    {
+      "ciphertext": [
+        2,
+        2,
+        4,
+        0,
+        0,
+        3
+      ],
+      "expected": "UNSAT",
+      "seconds": 0.00014174997340887785,
+      "status": "UNSAT"
+    },
+    {
+      "ciphertext": [
+        1,
+        0,
+        3,
+        3,
+        3,
+        2
+      ],
+      "expected": "UNSAT",
+      "seconds": 0.00014879199443385005,
+      "status": "UNSAT"
+    },
+    {
+      "ciphertext": [
+        1,
+        3,
+        0,
+        1,
+        0,
+        2
+      ],
+      "expected": "UNSAT",
+      "seconds": 0.00012275000335648656,
+      "status": "UNSAT"
+    },
+    {
+      "ciphertext": [
+        2,
+        2,
+        4,
+        3,
+        2,
+        3
+      ],
+      "expected": "UNSAT",
+      "seconds": 0.0002919579856097698,
+      "status": "UNSAT"
+    },
+    {
+      "ciphertext": [
+        2,
+        1,
+        0,
+        4,
+        3,
+        3
+      ],
+      "expected": "UNSAT",
+      "seconds": 9.866600157693028e-05,
+      "status": "UNSAT"
+    },
+    {
+      "ciphertext": [
+        3,
+        0,
+        4,
+        2,
+        1,
+        4
+      ],
+      "expected": "UNSAT",
+      "seconds": 9.425001917406917e-05,
+      "status": "UNSAT"
+    },
+    {
+      "ciphertext": [
+        1,
+        0,
+        0,
+        0,
+        2,
+        2
+      ],
+      "expected": "UNSAT",
+      "seconds": 0.00011462497059255838,
+      "status": "UNSAT"
+    },
+    {
+      "ciphertext": [
+        4,
+        2,
+        4,
+        3,
+        4,
+        0
+      ],
+      "expected": "UNSAT",
+      "seconds": 8.479197276756167e-05,
+      "status": "UNSAT"
+    },
+    {
+      "ciphertext": [
+        3,
+        1,
+        1,
+        2,
+        3,
+        4
+      ],
+      "expected": "UNSAT",
+      "seconds": 0.00013350002700462937,
+      "status": "UNSAT"
+    },
+    {
+      "ciphertext": [
+        2,
+        2,
+        4,
+        3,
+        3,
+        3
+      ],
+      "expected": "UNSAT",
+      "seconds": 8.462497498840094e-05,
+      "status": "UNSAT"
+    },
+    {
+      "ciphertext": [
+        0,
+        3,
+        4,
+        2,
+        1,
+        1
+      ],
+      "expected": "UNSAT",
+      "seconds": 9.395898086950183e-05,
+      "status": "UNSAT"
+    },
+    {
+      "ciphertext": [
+        0,
+        2,
+        2,
+        4,
+        2,
+        1
+      ],
+      "expected": "UNSAT",
+      "seconds": 0.00011749996338039637,
+      "status": "UNSAT"
+    },
+    {
+      "ciphertext": [
+        4,
+        4,
+        0,
+        4,
+        3,
+        0
+      ],
+      "expected": "UNSAT",
+      "seconds": 7.945898687466979e-05,
+      "status": "UNSAT"
+    },
+    {
+      "ciphertext": [
+        4,
+        2,
+        4,
+        0,
+        4,
+        0
+      ],
+      "expected": "UNSAT",
+      "seconds": 7.808400550857186e-05,
+      "status": "UNSAT"
+    },
+    {
+      "ciphertext": [
+        3,
+        2,
+        3,
+        3,
+        1,
+        4
+      ],
+      "expected": "UNSAT",
+      "seconds": 0.00013245799345895648,
+      "status": "UNSAT"
+    },
+    {
+      "ciphertext": [
+        3,
+        3,
+        3,
+        0,
+        4,
+        4
+      ],
+      "expected": "UNSAT",
+      "seconds": 8.054199861362576e-05,
+      "status": "UNSAT"
+    },
+    {
+      "ciphertext": [
+        3,
+        3,
+        4,
+        2,
+        2,
+        4
+      ],
+      "expected": "UNSAT",
+      "seconds": 0.00012283300748094916,
+      "status": "UNSAT"
+    },
+    {
+      "ciphertext": [
+        2,
+        2,
+        1,
+        2,
+        3,
+        3
+      ],
+      "expected": "UNSAT",
+      "seconds": 8.337496547028422e-05,
+      "status": "UNSAT"
+    },
+    {
+      "ciphertext": [
+        0,
+        1,
+        1,
+        1,
+        4,
+        1
+      ],
+      "expected": "UNSAT",
+      "seconds": 8.712499402463436e-05,
+      "status": "UNSAT"
+    },
+    {
+      "ciphertext": [
+        3,
+        2,
+        4,
+        3,
+        2,
+        4
+      ],
+      "expected": "UNSAT",
+      "seconds": 0.00011045899009332061,
+      "status": "UNSAT"
+    },
+    {
+      "ciphertext": [
+        2,
+        2,
+        3,
+        2,
+        4,
+        3
+      ],
+      "expected": "UNSAT",
+      "seconds": 7.912499131634831e-05,
+      "status": "UNSAT"
+    },
+    {
+      "ciphertext": [
+        1,
+        4,
+        3,
+        0,
+        2,
+        2
+      ],
+      "expected": "UNSAT",
+      "seconds": 9.258300997316837e-05,
+      "status": "UNSAT"
+    }
+  ],
+  "selected_positive_packets": 24,
+  "status": "PASS"
+}
