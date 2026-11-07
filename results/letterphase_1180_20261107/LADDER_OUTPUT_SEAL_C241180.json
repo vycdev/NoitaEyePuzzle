@@ -1,0 +1,187 @@
+{
+  "before_grading": true,
+  "nulls": [
+    {
+      "exact_reencryption": null,
+      "first_death_bracket": null,
+      "first_death_cell": null,
+      "monitor": {
+        "attempt": 0,
+        "cap_seconds": 600.0,
+        "command": [
+          "/Users/vycdev/eyeloop/venv/bin/python",
+          "/Users/vycdev/code/NoitaEyePuzzle/scripts/lp1180_driver.py",
+          "/Users/vycdev/code/NoitaEyePuzzle/generated/lp1180/inputs/ladder_C24_0_null.json",
+          "/Users/vycdev/code/NoitaEyePuzzle/generated/lp1180/outputs/ladder_C24_0_null.json"
+        ],
+        "last_errno": 0,
+        "log": {
+          "bytes": 648,
+          "path": "generated/lp1180/logs/ladder_C24_0_null_0.log",
+          "sha256": "05fd040ff59f6b07776354b572e2d5390aa437f48f3057312213085b24e16042"
+        },
+        "max_consecutive_faults": 0,
+        "memory_cap_bytes": 6442450944,
+        "peak_rss_bytes": 2015232,
+        "queue_wait_seconds": 0.0,
+        "reaped": true,
+        "reason": "EXIT",
+        "returncode": 0,
+        "seconds": 7.905984750017524,
+        "self_report": null,
+        "successful_libproc_samples": 21,
+        "supervisor_returncode": 0,
+        "tag": "ladder_C24_0_null",
+        "wait4_rss_bytes": 2015232,
+        "wait4_ru_maxrss": 2015232
+      },
+      "nodes": 0,
+      "output": {
+        "bytes": 129,
+        "path": "generated/lp1180/outputs/ladder_C24_0_null.json",
+        "sha256": "ccc85c5f6812a79b71842d0cac309ce5516eb7011fce3ddc6880fe8b31196a16"
+      },
+      "prefix_nodes": 0,
+      "seconds": 7.589632541,
+      "solved_horizon": 0,
+      "status": "UNSAT"
+    },
+    {
+      "exact_reencryption": null,
+      "first_death_bracket": null,
+      "first_death_cell": null,
+      "monitor": {
+        "attempt": 0,
+        "cap_seconds": 600.0,
+        "command": [
+          "/Users/vycdev/eyeloop/venv/bin/python",
+          "/Users/vycdev/code/NoitaEyePuzzle/scripts/lp1180_driver.py",
+          "/Users/vycdev/code/NoitaEyePuzzle/generated/lp1180/inputs/ladder_C24_1_null.json",
+          "/Users/vycdev/code/NoitaEyePuzzle/generated/lp1180/outputs/ladder_C24_1_null.json"
+        ],
+        "last_errno": 0,
+        "log": {
+          "bytes": 647,
+          "path": "generated/lp1180/logs/ladder_C24_1_null_0.log",
+          "sha256": "9b4e546dc0f1be8386b7befd8926a5ea564ba1ad94248552c873a98442618a01"
+        },
+        "max_consecutive_faults": 0,
+        "memory_cap_bytes": 6442450944,
+        "peak_rss_bytes": 2015232,
+        "queue_wait_seconds": 0.0,
+        "reaped": true,
+        "reason": "EXIT",
+        "returncode": 0,
+        "seconds": 19.8176553749945,
+        "self_report": null,
+        "successful_libproc_samples": 53,
+        "supervisor_returncode": 0,
+        "tag": "ladder_C24_1_null",
+        "wait4_rss_bytes": 2015232,
+        "wait4_ru_maxrss": 2015232
+      },
+      "nodes": 0,
+      "output": {
+        "bytes": 130,
+        "path": "generated/lp1180/outputs/ladder_C24_1_null.json",
+        "sha256": "1aa87e00cd6671e02039cd457e4cfacc2022a1046873e049e9e6ecb8d2104a4a"
+      },
+      "prefix_nodes": 0,
+      "seconds": 19.245406708,
+      "solved_horizon": 0,
+      "status": "UNSAT"
+    }
+  ],
+  "plants": [
+    {
+      "exact_reencryption": true,
+      "first_death_bracket": null,
+      "first_death_cell": null,
+      "monitor": {
+        "attempt": 0,
+        "cap_seconds": 600.0,
+        "command": [
+          "/Users/vycdev/eyeloop/venv/bin/python",
+          "/Users/vycdev/code/NoitaEyePuzzle/scripts/lp1180_driver.py",
+          "/Users/vycdev/code/NoitaEyePuzzle/generated/lp1180/inputs/ladder_C24_0.json",
+          "/Users/vycdev/code/NoitaEyePuzzle/generated/lp1180/outputs/ladder_C24_0.json"
+        ],
+        "last_errno": 0,
+        "log": {
+          "bytes": 638,
+          "path": "generated/lp1180/logs/ladder_C24_0_0.log",
+          "sha256": "f23e44f821c5c1dae278b6ea557de2dbe9d07651d2c6db433f5e88fe19692c9c"
+        },
+        "max_consecutive_faults": 0,
+        "memory_cap_bytes": 6442450944,
+        "peak_rss_bytes": 2031616,
+        "queue_wait_seconds": 0.0,
+        "reaped": true,
+        "reason": "EXIT",
+        "returncode": 0,
+        "seconds": 2.0697368750115857,
+        "self_report": null,
+        "successful_libproc_samples": 5,
+        "supervisor_returncode": 0,
+        "tag": "ladder_C24_0",
+        "wait4_rss_bytes": 2031616,
+        "wait4_ru_maxrss": 2031616
+      },
+      "nodes": 10,
+      "output": {
+        "bytes": 3221,
+        "path": "generated/lp1180/outputs/ladder_C24_0.json",
+        "sha256": "0ec218fd973ffa7732afe0dcc5908bc9b5fd02403536b6ba620419e96fe34a74"
+      },
+      "prefix_nodes": 0,
+      "seconds": 1.744517959,
+      "solved_horizon": 1027,
+      "status": "SAT"
+    },
+    {
+      "exact_reencryption": true,
+      "first_death_bracket": null,
+      "first_death_cell": null,
+      "monitor": {
+        "attempt": 0,
+        "cap_seconds": 600.0,
+        "command": [
+          "/Users/vycdev/eyeloop/venv/bin/python",
+          "/Users/vycdev/code/NoitaEyePuzzle/scripts/lp1180_driver.py",
+          "/Users/vycdev/code/NoitaEyePuzzle/generated/lp1180/inputs/ladder_C24_1.json",
+          "/Users/vycdev/code/NoitaEyePuzzle/generated/lp1180/outputs/ladder_C24_1.json"
+        ],
+        "last_errno": 0,
+        "log": {
+          "bytes": 637,
+          "path": "generated/lp1180/logs/ladder_C24_1_0.log",
+          "sha256": "fbfbcdadf4ba16958414092e9b3324c4dda8eaf276168ec1db54378f09823cdf"
+        },
+        "max_consecutive_faults": 0,
+        "memory_cap_bytes": 6442450944,
+        "peak_rss_bytes": 2031616,
+        "queue_wait_seconds": 0.0,
+        "reaped": true,
+        "reason": "EXIT",
+        "returncode": 0,
+        "seconds": 3.418359041970689,
+        "self_report": null,
+        "successful_libproc_samples": 9,
+        "supervisor_returncode": 0,
+        "tag": "ladder_C24_1",
+        "wait4_rss_bytes": 2031616,
+        "wait4_ru_maxrss": 2031616
+      },
+      "nodes": 10,
+      "output": {
+        "bytes": 3243,
+        "path": "generated/lp1180/outputs/ladder_C24_1.json",
+        "sha256": "4f7962f5deec1040372d9258b6b5fc2c8a03194c6accf597c33b526517360d09"
+      },
+      "prefix_nodes": 0,
+      "seconds": 2.859370667,
+      "solved_horizon": 1027,
+      "status": "SAT"
+    }
+  ]
+}
