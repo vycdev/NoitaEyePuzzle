@@ -55,6 +55,33 @@ def main():
  replayed=[];books={b['book']:b for b in read(R/'SOURCES1185.json')['books']}
  for r in read(R/'DEV_INPUT_SEAL1185.json')['rows']:
   a=read(ROOT/r['answer']['path']);seed=a['seed'];rng=random.Random(seed);h=[rng.randrange(3) for _ in range(27)];sig=list(range(83));random.Random(seed+3000).shuffle(sig);pt,prov=plaintext(seed,(ROOT/books[a['book']]['normalized']['path']).read_text());assert h==a['h'] and sig==a['naming'] and pt==a['plaintext'] and prov==a['provenance'];assert physical(a['model'],pt,sig,h)==a['ciphertext']==read(ROOT/r['input']['path'])['ciphertext'];replayed.append(seed)
+ # Rebuild the public actions independently from their written coordinate rule.
+ model_checks=[]
+ for m in read(R/'FREEZE1185.json')['hosts']:
+  b=0 if m['name']=='TOPDECK' else 1;expected=[]
+  for k in range(3):
+   row=[]
+   for x in range(83):
+    y=(x+1)%83
+    if k==1:y=4 if y==1 else 1 if y==4 else y
+    if k==2:y=3 if y==2 else 2 if y==3 else y
+    row.append(y)
+   expected.append(row)
+  assert m['actions']==expected and m['bank']==[3*a+b for a in range(27)]
+  model_checks.append(dict(host=m['name'],actions=3,bank_sites=27,status='PASS'))
+ # Independent finite-score and context-index bookkeeping check.
+ import numpy as np
+ tables=[];offset=0;norm_error=0.;minimum=0.
+ for order in range(1,6):
+  z=np.memmap(G/'lm.bin',dtype='<f4',mode='r',offset=offset,shape=(27**order,));offset+=4*27**order;assert np.isfinite(z).all();minimum=min(minimum,float(z.min()));norm_error=max(norm_error,float(np.max(np.abs(np.exp(z.astype(np.float64)).reshape(-1,27).sum(axis=1)-1))));tables.append(z)
+ assert norm_error<1e-6
+ mm,cc,ee,nb,fh,sig=engine_input(G/'inputs/supplied_key.txt');w=read(G/'outputs/supplied_key.json')['witnesses'][0];ctx=[0]*nb;ln=[0]*nb;score=0.
+ for a,(mask,d,g,tr,forced) in zip(w['letters'],ee):
+  b=next(b for b in range(nb) if mask>>b&1);score+=float(tables[ln[b]][ctx[b]*27+a]);assert math.isfinite(score)
+  for b in range(nb):
+   if mask>>b&1:ctx[b]=(ctx[b]*27+a)%(27**4);ln[b]=min(4,ln[b]+1)
+ assert abs(score-w['score'])<.02
+ write(R/'LM_AUDIT1185.json',dict(status='PASS',all_tables_finite=True,max_conditional_normalization_error=norm_error,minimum_log_probability=minimum,independent_score=score,engine_printed_score=w['score'],printed_score_tolerance=.02,partial_sums_finite=True,events=len(ee)))
  pins=[];amend=read(R/'PREPILOT_AMENDMENT1185.json')
  for p in read(R/'PINS1185.json')['files']:
   actual=pin(p['path']);ok=actual==p
@@ -72,5 +99,5 @@ def main():
   if r['kind']=='parent':assert parent_null(eye,r['seed'])==old
   else:assert random_packet(r['seed'],r['kind']=='opening')==old['ciphertext']
   null_replay.append(dict(kind=r['kind'],case=r['case'],seed=r['seed']))
- write(R/'REPLAY1185.json',dict(status='PASS',returned_keys=returned,emitted_characters=characters,key_files=files,dev_seed_replay=replayed,null_seed_replay=null_replay,historical_pins=pins,method='Independent inverse-action card movement; no call into beam or CP encrypter.',no_new_Eye_decode=True));clock('stage4_replay_complete',returned_keys=returned,emitted_characters=characters)
+ write(R/'REPLAY1185.json',dict(status='PASS',returned_keys=returned,emitted_characters=characters,key_files=files,dev_seed_replay=replayed,null_seed_replay=null_replay,historical_pins=pins,method='Independent inverse-action card movement; no call into beam or CP encrypter.',public_model_checks=model_checks,no_new_Eye_decode=True));clock('stage4_replay_complete',returned_keys=returned,emitted_characters=characters)
 if __name__=='__main__':main()
