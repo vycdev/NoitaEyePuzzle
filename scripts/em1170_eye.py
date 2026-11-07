@@ -3,7 +3,7 @@ from em1170_pipeline import *
 def main():
  clock('stage5_before');fp=R/'FREEZE1170.json'
  if not fp.exists():
-  write(R/'STAGE5_NOT_RUN1170.json',dict(status='EYE_NOT_RUN_UNGATED',Eye_input_reads=0));clock('stage5_complete',Eye='NOT_RUN');checkpoint('stage5 Eye run not released by recovery gate');return
+  route='CRIB_ONLY_NO_EYE' if (R/'CRIB_MENU_DRAFT_1170_READY.json').exists() else 'EYE_NOT_RUN_UNGATED';write(R/'STAGE5_NOT_RUN1170.json',dict(status=route,Eye_input_reads=0));clock('stage5_complete',Eye='NOT_RUN');checkpoint('stage5 Eye run not released by ciphertext-only recovery gate');return
  fr=read(fp);gate=read(R/'GATE1170.json');assert gate['passed'] and gate['rung']=='R';assert subprocess.check_output(['git','show','origin/main:results/emdec_1170_20261107/FREEZE1170.json'])==fp.read_bytes();assert not (R/'EYE_IMPORT_STARTED1170.json').exists()
  for rel in ('scripts/em1170_hmm.py','scripts/em1170_cert.cpp','scripts/em1170_cert.py','scripts/em1170_pipeline.py'):
   assert pin(ROOT/rel)==next(x for x in read(R/'DECODER_FREEZE1170.json')['code'] if x['path']==rel)

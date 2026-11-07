@@ -34,6 +34,6 @@ def main():
   co=np.argmax(EE,axis=0);rr=rtable(key);y=[row[0]]
   for a,b in zip(row,row[1:]):y.append((y[-1]+int(rr[a])+b)%83)
   assert y==co[body].tolist()
- write(R/'NUMERICAL_CONTROLS1170.json',dict(status='PASS',dense_likelihood_error=abs(ll-np.log(sc).sum()),finite_difference_count_errors=errors,expected_transition_total=float(qc.sum()),expected_emission_total=float(ec.sum()),known_full_likelihood_error=abs(kl-fl),known_full_count_error=float(np.max(abs(kq-fq))),viterbi_known_full_equal=True,viterbi_dense_full_equal=True,scaled_physical_replay=True))
+ write(R/('NUMERICAL_CONTROLS_FINAL1170.json' if os.environ.get('EM1170_CONTROL_PREFIX') else 'NUMERICAL_CONTROLS1170.json'),dict(status='PASS',dense_likelihood_error=abs(ll-np.log(sc).sum()),finite_difference_count_errors=errors,expected_transition_total=float(qc.sum()),expected_emission_total=float(ec.sum()),known_full_likelihood_error=abs(kl-fl),known_full_count_error=float(np.max(abs(kq-fq))),viterbi_known_full_equal=True,viterbi_dense_full_equal=True,scaled_physical_replay=True))
  print('numerical PASS',flush=True)
 if __name__=='__main__':main()

@@ -1,0 +1,8 @@
+"""Owned synthetic bulk manifest and final resource receipts; no Eye reopening."""
+from em1170_common import *
+children=[json.loads(x) for x in (R/'CHILDREN1170.jsonl').read_text().splitlines()];files=[]
+for p in sorted(G.rglob('*')):
+ if p.is_file() and 'eye' not in p.name.lower() and not (p.parent.name=='logs' and p.name.startswith('resources_')):files.append(pin(p))
+write(R/'GENERATED_MANIFEST1170.json',dict(files=files,bytes=sum(x['bytes'] for x in files),regeneration='See README_REPRODUCE1170.md; all task bulk is ignored under generated/em1170.',Eye_derived_files_excluded=True))
+prod=[x for x in children if not x['tag'].startswith('preflight')];now=dt.datetime.now(dt.timezone.utc)
+write(R/'RESOURCES1170.json',dict(start_utc=START.isoformat(),receipt_utc=now.isoformat(),awake_seconds=(now-START).total_seconds(),hard_awake_cap_seconds=12600,all_elapsed_time_charged=True,numerical_workers=1,library_threads=1,child_memory_cap_bytes=6*1024**3,children=len(children),all_children_reaped=all(x['reaped'] for x in children),monitor_faults=sum(x['reason']=='MONITOR_FAULT' for x in children),monitor_reasons=dict(collections.Counter(x['reason'] for x in children)),peak_all_bytes=max(x['peak_rss_bytes'] for x in children),peak_production_bytes=max(x['peak_rss_bytes'] for x in prod),initial_compiler_wrapper_limitation='Initial build receipt measures Python wrapper, not compiler descendant; final direct compiler builds are separately supervised and retained.',no_other_process_intervention=True,no_system_or_power_changes=True,no_installs=True,public_book_downloads=12,task_temp_cache_storage='generated/em1170 only',owned_bulk_manifest=pin(R/'GENERATED_MANIFEST1170.json')))

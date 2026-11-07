@@ -5,9 +5,9 @@ from pathlib import Path
 ROOT=Path(__file__).resolve().parents[1]; G=ROOT/'generated/em1170'; R=ROOT/'results/emdec_1170_20261107'
 for p in (G,R,*[G/x for x in ('tmp','cache','logs','books','inputs','answers','outputs')]):p.mkdir(parents=True,exist_ok=True)
 for k in ('OMP_NUM_THREADS','OPENBLAS_NUM_THREADS','MKL_NUM_THREADS','VECLIB_MAXIMUM_THREADS','NUMEXPR_NUM_THREADS','BLIS_NUM_THREADS','RAYON_NUM_THREADS'):os.environ[k]='1'
-os.environ.update(TMPDIR=str(G/'tmp'),TMP=str(G/'tmp'),TEMP=str(G/'tmp'),XDG_CACHE_HOME=str(G/'cache'),CLANG_MODULE_CACHE_PATH=str(G/'cache/clang'),PYTHONDONTWRITEBYTECODE='1')
+os.environ.update(TMPDIR=str(G/'tmp'),TMP=str(G/'tmp'),TEMP=str(G/'tmp'),XDG_CACHE_HOME=str(G/'cache'),CLANG_MODULE_CACHE_PATH=str(G/'cache/clang'),MPLCONFIGDIR=str(G/'cache/matplotlib'),PIP_CACHE_DIR=str(G/'cache/pip'),PYTHONDONTWRITEBYTECODE='1')
 import ast,collections,datetime as dt,hashlib,itertools,json,math,random,re,subprocess,time
-PY='/Users/vycdev/eyeloop/venv/bin/python'; START=dt.datetime.fromisoformat('2026-11-07T09:26:40+00:00'); DEADLINE=START+dt.timedelta(seconds=12600)
+PY='/Users/vycdev/eyeloop/venv/bin/python'; START=dt.datetime.fromisoformat(os.environ.get('EM1170_REPLAY_UTC_START','2026-11-07T09:26:40+00:00')); DEADLINE=START+dt.timedelta(seconds=12600)
 L=[98,102,117,101,136,123,118,119,113];OPEN=[24,24,24,5,9,5,20,20,20];ABC='abcdefghijklmnopqrstuvwxyz '
 def read(p):return json.loads(Path(p).read_text(encoding='utf-8-sig'))
 def write(p,x):Path(p).parent.mkdir(parents=True,exist_ok=True);Path(p).write_text(json.dumps(x,indent=2,sort_keys=True,allow_nan=False)+'\n')

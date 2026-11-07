@@ -25,4 +25,4 @@ def correct(o,truth):
 def diagnostics(out,truth):
  if not out.get('proposal'):return dict(status='NO_COMPLETED_EM_PROPOSAL')
  p=read(ROOT/out['proposal']['path']);traces=p['trace'];final=[x for x in traces if x['iteration']==max(t['iteration'] for t in traces)];true=p['true_log_likelihood'];best=max(x['log_likelihood'] for x in final)
- return dict(true_log_likelihood=true,EM_optimum_log_likelihood=best,true_outscored_EM_optimum=true>best if true is not None else None,final_restarts=final,per_iteration_trace=p['trace'],raw_selected_correct=sum(a==b for a,b in zip(sum(p['selected']['plaintext'],[]),sum(truth['plaintext'],[]))),proposal_not_a_certified_decode=True)
+ return dict(true_log_likelihood=true,EM_optimum_log_likelihood=best,EM_optimum_definition='Best final restart at40iterations; not a certified local or global optimum.',true_outscored_EM_optimum=true>best if true is not None else None,final_restarts=final,per_iteration_trace=p['trace'],raw_selected_correct=sum(a==b for a,b in zip(sum(p['selected']['plaintext'],[]),sum(truth['plaintext'],[]))),proposal_not_a_certified_decode=True)
