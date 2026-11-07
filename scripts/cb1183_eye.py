@@ -47,10 +47,11 @@ def make_menu(ct,tag,seed):
  for e in raw+accepted:
   sig=tuple(e['prefixes'])
   if sig not in candidates:candidates[sig]=dict(e)
- entries=sorted(candidates.values(),key=lambda e:(-e['score'],e['prefixes']))[:1024]
+ authored_signatures={tuple(e['prefixes'])for e in accepted}
+ entries=sorted(candidates.values(),key=lambda e:(0 if tuple(e['prefixes'])in authored_signatures else 1,-e['score'],e['prefixes']))[:1024]
  for i,e in enumerate(entries):e.update(id=f'{tag}_{i:05d}',rank=i+1);assert full_relation(e['prefixes'],ct)
  write(op,entries)
- write(G/f'menu/{tag}.receipt.json',dict(entries=len(entries),missing=max(0,1024-len(entries)),authored_proposed=len(auth),authored_column_tree_accepted=len(accepted),authored_selected=sum(e.get('source','').startswith('authored')for e in entries),unique_C12=len({tuple(tuple(row)for row in crib(e,12))for e in entries}),unique_C8=len({tuple(tuple(row)for row in crib(e,8))for e in entries}),complete12_column_relation=True,beam=pin(G/f'outputs/eye_{tag}.beam.json'),menu=pin(op)))
+ write(G/f'menu/{tag}.receipt.json',dict(entries=len(entries),missing=max(0,1024-len(entries)),authored_proposed=len(auth),authored_column_tree_accepted=len(accepted),authored_selected=sum(tuple(e['prefixes'])in authored_signatures for e in entries),unique_C12=len({tuple(tuple(row)for row in crib(e,12))for e in entries}),unique_C8=len({tuple(tuple(row)for row in crib(e,8))for e in entries}),complete12_column_relation=True,beam=pin(G/f'outputs/eye_{tag}.beam.json'),menu=pin(op)))
  return entries
 
 def review(tag,out,ct):
@@ -67,7 +68,8 @@ def summarize(name,rows,totals):
   c=collections.Counter(r['status']for r in rows if r['bank']==b);c['UNRUN']+=n-sum(c.values());counts[b]={s:c[s]for s in ['SAT','UNSAT','CAPPED','UNRUN']}
  r=counts['real'];d=counts['decoy'];complete=not(r['CAPPED']+r['UNRUN']+d['CAPPED']+d['UNRUN'])
  verdict=('MENU_EXCESS'if r['SAT']>=d['SAT']+4 else'NO_MENU_EXCESS')if complete else'UNRESOLVED'
- write(G/f'{name}_ROWS.json',rows);write(R/f'{name}_1183.json',dict(counts=counts,MENU_EXCESS=verdict,rows=pin(G/f'{name}_ROWS.json'),finite_menu_only=True,ranked_same_prefix=True))
+ readability={b:dict(accepted=sum(bool(r.get('review',{}).get('features',{}).get('accepted_v3'))for r in rows if r['bank']==b),SAT_returned=c['SAT'],requested=totals[b],unresolved=c['CAPPED']+c['UNRUN'])for b,c in counts.items()}
+ write(G/f'{name}_ROWS.json',rows);write(R/f'{name}_1183.json',dict(readability=readability,counts=counts,MENU_EXCESS=verdict,rows=pin(G/f'{name}_ROWS.json'),finite_menu_only=True,ranked_same_prefix=True))
  return counts
 
 def order(banks):
@@ -139,7 +141,7 @@ def pole(banks,jobs):
     if z['status']=='SAT':row['review']=review(tag,z,ct)
     cache[bank][key]={k:row[k]for k in ['status','output','review']if k in row}
    rows.append(row)
-  print('POLE_PROGRESS',len(rows),summarize('POLEFIX17',rows,totals),flush=True)
+  if len(rows)%64==0:print('POLE_PROGRESS',len(rows),summarize('POLEFIX17',rows,totals),flush=True)
  summarize('POLEFIX17',rows,totals);return rows
 
 def main():

@@ -59,7 +59,7 @@ The complete frozen top256 prefixes for each development arm were retained. The 
   if not p.exists():continue
   s=read(p);text+=f"**{name}** — MENU_EXCESS: **{s['MENU_EXCESS']}**.\n\n|Bank|SAT|UNSAT|CAPPED|UNRUN|\n|---|---:|---:|---:|---:|\n"
   for b,c in s['counts'].items():text+=f"|{b}|{c['SAT']}|{c['UNSAT']}|{c['CAPPED']}|{c['UNRUN']}|\n"
-  text+='\n'
+  text+=f"\nA27v3 readable-output counts (report-only): {s.get('readability',{})}.\n\n"
  text+=f'''FREEZE1183 was pushed before the cached packet read. SHA `92163ee334b3dc0d2becc9c2cf2c6b6261235b475ce31744ffa7c3132d64d94f`;933/959 order, c0 dropped, all nine bodies reset. Only the1179 cache was copied, with no original-source reimport. Public opening, mask, length and copied-span facts were already exposed; there is no held-out-message claim. Each parent bank uses its own complete column relation, preserves the strict public blocks and histograms, changes at least30 cells and replays its seed twice. The menu merges frozen unpadded independently spaced forms with beam candidates; equal-count unigram decoys obey the same complete column relation. Ranked literal banks are sealed before full calls. Projection aliases are counted transparently; MENU_EXCESS is descriptive and requires equal complete arms, no CAPPED/UNRUN and a real-minus-decoy SAT margin of at least4. Neither a finite-menu miss nor a capped search excludes an entire puzzle cipher family.
 
 Every actual full call retains590/600 seconds for TOFFOLI19 or600/615 for POLEFIX17, with15 seconds per POLE prefilter entry. No full cap is shortened. All returned keys receive independent nine-body replay and any actual SAT receives the unchanged report-only A27v3 rule `cc6867808a675554dfbcc516044727363b94fe4041ea63567a3fab7da863dd69`, plus its decoy rate. No readable text appeared in the completed actual calls.
@@ -68,7 +68,7 @@ Replay: **{repl['returned_keys']} returned key artifacts / {repl['characters']} 
 
 [Column](../results/colbeam_1183_20261107/COLUMN_EYE1183.json) · [Power](../results/colbeam_1183_20261107/POWER1183.json) · [Freeze](../results/colbeam_1183_20261107/FREEZE1183.json) · [Replay](../results/colbeam_1183_20261107/REPLAY1183.json) · [Resources](../results/colbeam_1183_20261107/RESOURCE_AUDIT1183.json) · [Generated manifest](../results/colbeam_1183_20261107/GENERATED_MANIFEST1183.json).
 
-NEXT: Test plaintext-dependent clock families against the low-coincidence column statistic and the public copied-block geometry on fresh synthetic English/Finnish plants.
+NEXT: Power-test a one-letter-memory clock on fresh English/Finnish plants against the frozen column statistic.
 '''
  (ROOT/'notes/COLBEAM_20261107.md').write_text(text)
  pending=f'''No readable Eye text appeared. The column test found K={col['K'] if col else 'UNRUN'} out of1471 eligible pair-cells, with frozen English59–169 and Finnish75–174 bands; the beam was{power['status']} and its ciphertext-only gate was{gate['status']}.
