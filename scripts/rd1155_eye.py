@@ -100,7 +100,7 @@ def prepare_inputs():
  write(R/'EYE_INPUT_SEAL1155.json',dict(parent=pin(G/'inputs/Eye_0.json'),nulls=nulls,random_inputs=[pin(G/f'inputs/{kind}_{case}.json') for kind in ['iid','opening_conditioned'] for case in range(64)]))
 def run():
  before('stage4_before');freeze()
- assert subprocess.check_output(['git','show','HEAD:results/rotdec_1155_20261107/FREEZE1155.json'])==(R/'FREEZE1155.json').read_bytes()
+ assert subprocess.check_output(['git','show','HEAD:results/rotdec_1155_20261107/FREEZE1155.json'],timeout=60)==(R/'FREEZE1155.json').read_bytes()
  started=time.monotonic();c=bounded('rd1155_eye.py',['prepare_inputs']);assert c['status']=='DONE',c
  jobs=[];settled=[]
  for stage in ['COPY','FIRST49','WHOLE']:

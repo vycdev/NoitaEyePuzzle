@@ -35,11 +35,11 @@ def inverse(p):
  return q
 def checkpoint(label):
  paths=[str(p.relative_to(ROOT)) for p in (ROOT/'scripts').glob('rd1155_*')]+[str(R.relative_to(ROOT)),'notes/ROTDEC_20261107.md','notes/pending/step1155_IDEAS_ROWS.md'];paths=[p for p in paths if (ROOT/p).exists()]
- subprocess.run(['git','add','--',*paths],cwd=ROOT,check=True)
- subprocess.run([sys.executable,'scripts/check_artifact_budget.py'],cwd=ROOT,check=True)
- subprocess.run(['git','diff','--cached','--check'],cwd=ROOT,check=True)
- if subprocess.run(['git','diff','--cached','--quiet'],cwd=ROOT).returncode==0:return
- subprocess.run(['git','-c','pack.threads=1','commit','-m','ROTDEC1155: '+label],cwd=ROOT,check=True)
+ subprocess.run(['git','add','--',*paths],cwd=ROOT,check=True,timeout=60)
+ subprocess.run([sys.executable,'scripts/check_artifact_budget.py'],cwd=ROOT,check=True,timeout=60)
+ subprocess.run(['git','diff','--cached','--check'],cwd=ROOT,check=True,timeout=60)
+ if subprocess.run(['git','diff','--cached','--quiet'],cwd=ROOT,timeout=60).returncode==0:return
+ subprocess.run(['git','-c','pack.threads=1','commit','-m','ROTDEC1155: '+label],cwd=ROOT,check=True,timeout=60)
  for i in range(15):
   if subprocess.run(['git','-c','pack.threads=1','push','origin','main'],cwd=ROOT,timeout=50).returncode==0:return
   subprocess.run(['git','-c','pack.threads=1','pull','--rebase','origin','main'],cwd=ROOT,check=True,timeout=50)
