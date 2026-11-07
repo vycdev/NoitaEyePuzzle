@@ -1,0 +1,64 @@
+{
+  "actual_detected_count": null,
+  "null_summary": {
+    "CAPPED": 0,
+    "SAT": 0,
+    "UNRUN": 4,
+    "UNSAT": 0
+  },
+  "nulls": [
+    {
+      "result": {
+        "reason": "Parent null not generated",
+        "status": "UNRUN"
+      }
+    },
+    {
+      "result": {
+        "reason": "Parent null not generated",
+        "status": "UNRUN"
+      }
+    },
+    {
+      "result": {
+        "reason": "Parent null not generated",
+        "status": "UNRUN"
+      }
+    },
+    {
+      "result": {
+        "reason": "Parent null not generated",
+        "status": "UNRUN"
+      }
+    }
+  ],
+  "old_conditional_exclusion_not_transferred": true,
+  "parent": {
+    "child": {
+      "cap_seconds": 600,
+      "command": [
+        "/Users/vycdev/eyeloop/venv/bin/python",
+        "/Users/vycdev/code/NoitaEyePuzzle-lane2/scripts/af1161_limit.py",
+        "600",
+        "/Users/vycdev/code/NoitaEyePuzzle-lane2/scripts/af1161_coord.py",
+        "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/af1161/inputs/eye_AFFCOORD.json",
+        "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/af1161/outputs/eye_AFFCOORD.json"
+      ],
+      "log": {
+        "bytes": 263,
+        "path": "generated/af1161/outputs/eye_AFFCOORD.log",
+        "sha256": "3e2df7e01f709c84b84f6d8af2ed1d3f0c5c405d9fe065c96541ce3229e0712a"
+      },
+      "memory_cap_bytes": 6442450944,
+      "reaped": true,
+      "returncode": 125,
+      "tag": "eye_AFFCOORD",
+      "wall_seconds": 0.2840972500271164
+    },
+    "result": {
+      "reason": "Required ps RSS monitor denied before solver startup",
+      "status": "CAPPED"
+    }
+  },
+  "requested_detected_passages": 18
+}
