@@ -1,0 +1,144 @@
+{
+  "C12": "Firstmin(12,OPEN[b])namedplaintextcharacters;91totalcells",
+  "C24": "Firstmin(24,OPEN[b])namedplaintextcharacters;151totalcells",
+  "FULL_POWERED": "2/2plants at>=1007/1027 with legal exact reencryption certifying every residual as ciphertext-equivalent;0readable matched nulls. Kisanamingoracle and cannotauthorizeunknownkeygate.",
+  "K": "Only common83glyphnaming supplied;27translations unknown",
+  "R": "Ciphertextonly;allkeyfields unknown",
+  "branch": "A",
+  "caps": {
+    "R_plant0": 900,
+    "comparison": 300,
+    "control_rerun": 600,
+    "controls": 120,
+    "eye": 600,
+    "ladder": 600,
+    "matched_parent_null": 300,
+    "memory_bytes": 6442450944
+  },
+  "code": [
+    {
+      "bytes": 3048,
+      "path": "scripts/cm1164_measure.py",
+      "sha256": "164cdeb565f030836b48a7ea4637a6eb7bc2a5895b6e62fbf5f247b146020145"
+    },
+    {
+      "bytes": 9902,
+      "path": "scripts/cm1164_ladder.py",
+      "sha256": "d0523fc958640a8b7d7dc79b1c4d8763017690a56f346151ae88e61985c10e2b"
+    },
+    {
+      "bytes": 7093,
+      "path": "scripts/cm1164_z83.py",
+      "sha256": "f4c2c1be48ea272a78f3021ef8036147132e16286c70a828a5c7414ef9e60d34"
+    },
+    {
+      "bytes": 4183,
+      "path": "scripts/cm1164_limit.py",
+      "sha256": "d79a1705ca4df1ebfa6cf112c3236872e8a21f1162b3d8055d85539762706857"
+    },
+    {
+      "bytes": 2083,
+      "path": "scripts/cm1164_readability.py",
+      "sha256": "854994d62d8e03ee753d0934c8e35d1848d37ea27090a8bbe59c61e88f503bcd"
+    },
+    {
+      "bytes": 4944,
+      "path": "scripts/cm1164_inputs.py",
+      "sha256": "ebe76d53f46437a95deb0a784ed35388c05ffb44e7d174a853e44efc4d6f5e71"
+    },
+    {
+      "bytes": 5037,
+      "path": "scripts/cm1164_common.py",
+      "sha256": "e7deefa5907ab6166ae35470be6870bcf20c53ebcdc5946469f26502713c3395"
+    },
+    {
+      "bytes": 3579,
+      "path": "scripts/cm1164_count.py",
+      "sha256": "500b32eae56811f2007f8b0119798f378a388b4a77d848bb8da02413b392f119"
+    },
+    {
+      "bytes": 4747,
+      "path": "scripts/cm1164_cohort.py",
+      "sha256": "6815ca9dec6b356460401c3dd8b3d491bdab3f80c1224a5e20e35a3fdcc79e7b"
+    },
+    {
+      "bytes": 5569,
+      "path": "scripts/cm1164_stage1.py",
+      "sha256": "6ca73a5a9d48dfe957b1ca79d9259cfbe2d0d07bd3890a60d6aad30cd59df28f"
+    },
+    {
+      "bytes": 3190,
+      "path": "scripts/cm1164_controls.py",
+      "sha256": "43c21e48a22068e18c75ba432dbce97175c64ad306db39d044bc934d6ed2f085"
+    },
+    {
+      "bytes": 6269,
+      "path": "scripts/cm1164_stage0.py",
+      "sha256": "422829840e68b836f44b6402852e617693453284096f9dd7acee79aa5aec5311"
+    }
+  ],
+  "controls": {
+    "bytes": 1902,
+    "path": "results/commute_1164_20261107/CONTROLS1164.json",
+    "sha256": "6e1c48a596132a7d12c3db60cb03e765a442b309df87a11a4a2530d9b91a92db"
+  },
+  "count": {
+    "bytes": 3216,
+    "path": "results/commute_1164_20261107/COUNTGATE1164.json",
+    "sha256": "fe1034dd26a4b2e5ccc9434659a5f866b75ecdc0ce9d70b6f5ca8bfe0701292f"
+  },
+  "designs": [
+    "ADDITIVE_Z83"
+  ],
+  "equations": "B[a]=3a,a0..26;commonreset sigma inS83;s0=0perbody;emit sigma[(B[a]+s)%83];advance s+=d[a]. Each d[a] drawn uniformly among56translations making B[a]outside translatedB. Initialstate0fixed; no extra reset/gauge.",
+  "first_plant_WALL": "Each rung independently: after sealed plant0 and null0 outputs, any cap or accuracyfailure stops plant1for that rung;other rungs continue.",
+  "gate_null_seeds": [
+    1164450000,
+    1164450001,
+    1164450002,
+    1164450003
+  ],
+  "gate_seeds": [
+    1164400000,
+    1164400001,
+    1164400002,
+    1164400003
+  ],
+  "gate_selection": "RifFULL_POWEREDelseC12elseC24;noKgate;4plants4nulls. Same frozen solver budgets as rung (Rgate600).",
+  "null_law": "1084strictblockshuffle adaptedonlyto retainparentactual49mask;alloriginaldetectedslices/borderslocked,bodyhistograms,openingforks,no doubles,>=30changes,not commonrename;10000attemptcap;no solver or truth conditioning.",
+  "null_seeds": [
+    1164150000,
+    1164150001
+  ],
+  "owner_rule": "Fresh4+4,all8outputssealedbeforeaccuracyreveal;atleast3/4>=1007/1027,eachresidualcertifiedbyexactreencryptionunderlegalkey,everymessageexact;no readable nulls. Cappedplantfailsthegate;uniqueplaintextneeds exact recovery. Crib rung gate explicitlyweaker and not ciphertext-onlyEyeauthorization.",
+  "plant_seeds": [
+    1164100000,
+    1164100001
+  ],
+  "readability": {
+    "bytes": 1793,
+    "path": "results/commute_1164_20261107/READABILITY1164.json",
+    "sha256": "de3355c464333fb221f8bf2964491b2600f66e88ada00dc801eaf3844ea7719d"
+  },
+  "rungs": [
+    "K",
+    "C24",
+    "C12",
+    "R"
+  ],
+  "solver": "ExactCP-SAT,oneworker,seed1164000011;firstphysicalwitness;no language or copy constraints;carry equations eliminate accumulated state. PrefixSATladder49/128/256/512/1027then exact bisection onUNSATwithinsharedcap;allcapsUNKNOWN.",
+  "source": "Unchanged1065joinedverbatimprose on18copyspans/36forks;no source/keyoutcome redraw. Separate freshseedkeys. No49maskorflatnessconditioning onplants; disclosed syntheticprior.",
+  "source_book_index": {
+    "gate": [
+      2,
+      3,
+      4,
+      5
+    ],
+    "ladder": [
+      0,
+      1
+    ]
+  },
+  "status": "FROZEN_BEFORE_PLANTS"
+}

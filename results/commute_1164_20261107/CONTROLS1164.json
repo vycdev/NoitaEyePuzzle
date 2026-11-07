@@ -1,0 +1,92 @@
+{
+  "faults": [
+    {
+      "first_glyphs": [
+        37,
+        36
+      ],
+      "independently_proved": true,
+      "premise": "Same known first letter under common reset has one first glyph",
+      "status": "UNSAT"
+    },
+    {
+      "independently_proved": true,
+      "outside": 0,
+      "premise": "First glyph outside supplied reset reader bank",
+      "status": "UNSAT"
+    }
+  ],
+  "full_key": [
+    {
+      "case": 0,
+      "correct": 1027,
+      "seconds": 1.438922040979378
+    },
+    {
+      "case": 1,
+      "correct": 1027,
+      "seconds": 1.2189338749740273
+    }
+  ],
+  "mechanism_off": {
+    "labels": 83,
+    "proof": "Zero shifts make a fixed27-glyph alphabet for every naming; this packet has more than27distinct glyphs.",
+    "status": "UNSAT"
+  },
+  "reduced": [
+    {
+      "A": 2,
+      "case": 0,
+      "complete_key_set_equal": true,
+      "key_count": 4,
+      "n": 5,
+      "seconds": 0.06723549996968359
+    },
+    {
+      "A": 2,
+      "case": 1,
+      "complete_key_set_equal": true,
+      "key_count": 2,
+      "n": 5,
+      "seconds": 0.08067737496457994
+    },
+    {
+      "A": 2,
+      "case": 2,
+      "complete_key_set_equal": true,
+      "key_count": 4,
+      "n": 5,
+      "seconds": 0.030547917005605996
+    },
+    {
+      "A": 2,
+      "case": 3,
+      "complete_key_set_equal": true,
+      "key_count": 2,
+      "n": 5,
+      "seconds": 0.0627600000007078
+    },
+    {
+      "A": 2,
+      "case": 4,
+      "complete_key_set_equal": true,
+      "key_count": 8,
+      "n": 5,
+      "seconds": 0.10329679201822728
+    },
+    {
+      "A": 2,
+      "case": 5,
+      "complete_key_set_equal": true,
+      "key_count": 2,
+      "n": 5,
+      "seconds": 0.043263290950562805
+    }
+  ],
+  "solver": {
+    "bytes": 7093,
+    "path": "scripts/cm1164_z83.py",
+    "sha256": "f4c2c1be48ea272a78f3021ef8036147132e16286c70a828a5c7414ef9e60d34"
+  },
+  "status": "PASS"
+}

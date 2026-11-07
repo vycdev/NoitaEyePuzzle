@@ -1,0 +1,47 @@
+{
+  "empirical_horizons": "Measured independently on the frozen8iid+8openingcomparisonpackets in Stage3; no empirical result is substituted for exact counts.",
+  "rows": [
+    {
+      "N": "6268756711114848491081531871757650388797766238819235073501460017581241784431271024018923475399578840408852812664391834921460462435385197443943161848135680000000000000000000",
+      "all_text_alias_classes": "6268756711114848491081531871757650388797766238819235073501460017581241784431271024018923475399578840408852812664391834921460462435385197443943161848135680000000000000000000",
+      "id": "ADDITIVE_Z83",
+      "iid": {
+        "1027": {
+          "expression": "(56^27*83!)*(27/83)^1027",
+          "log10_expected": -329.0854336636425
+        },
+        "49": {
+          "expression": "(56^27*83!)*(27/83)^49",
+          "log10_expected": 147.89917933266818
+        }
+      },
+      "mechanical_bits": 156.7985828955553,
+      "mechanical_count": "158882743058298380799529422176000205278607835136",
+      "naming_bits": 413.8993006704089,
+      "naming_count": "39455239697206586511897471180120610571436503407643446275224357528369751562996629334879591940103770870906880000000000000000000",
+      "opening_conditioned": {
+        "distinct_tree_cells": 901,
+        "law": "1151 sequential uniform allowed-colour opening trie,49-cell equalitymask,fork and adjacency inequalities; no copies. Not a uniform conditional-string law.",
+        "log10_E1027_upper": -262.78870465316,
+        "log10_E49": 148.15186285230132,
+        "previous_neighbour_counts": {
+          "0": 1,
+          "1": 885,
+          "2": 10,
+          "3": 5
+        }
+      },
+      "owner_gate_credit": false,
+      "passes": true,
+      "proof": {
+        "aliases": "All legal shifts are nonzero. If two keys agree on every source, repeat any one letterj for r=0..82 then emit each lettera. The conjugacy of the two reset namings maps B[a]+r*d[j] to B[a]+r*e[j]. Since83is prime and d[j]!=0, a=0 makes this conjugacy a scalar. It fixes B[1]=3, forcing scalar1. Every naming and then every shift agrees. Thus all-text classes are singleton.",
+        "conditioning": "On a fresh trie node at most27accepted glyphs among at least83-davailable colours. Reused source prefixes add no factor; reused mask nodes may impose extra constraints which are dropped for an upper bound.49on first body has one83-choice and48steps with82choices; universal no-double gives exactly27accepted each.",
+        "paid": "Each of27named actions has exactly56legal translations; common83!reset names; initialstate0fixed. No PRNG entropy or free coordinate gauge.",
+        "reach": "Every fixed legal prefix gives exactly27distinct next glyphs and excludes the previous glyph. Iid expectation uses27/83bylinearity over keys, with no independent-key assumption."
+      },
+      "ranking": "One selected commuting family: linear modular exact decoder. Affine/projective relabelling lifts require nonlinear state products; intransitive RAILRING fixes a reader glyph and adds a separate source-frequency mismatch. At most2allows1; all remaining budget serves this decoder.",
+      "status": "ADMIT"
+    }
+  ],
+  "unchanged_rule": "E49paid>=1 AND Eclasses1027<=1e-6"
+}
