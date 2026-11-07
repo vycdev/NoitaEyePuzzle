@@ -14,7 +14,7 @@ def train():
  # Backoff for sparse contexts, fixed additive pseudocount .1 per trigram.
  tri=np.log(counts/counts.sum(axis=2,keepdims=True));ug=np.log(uni/uni.sum())
  np.savez(G/'trigram1183.npz',tri=tri,unigram=ug)
- write(R/'MODEL1183.json',dict(model=pin(G/'trigram1183.npz'),training=src,alphabet=ABC,width=WIDTH,output=MENU,scoring='Sum of log trigram conditional probabilities over all nine bodies, including repeated shared characters. Fixed .1 pseudocount; corpus stream context, two BOS sentinels at start.',partial_prefilter='At complete cells4 and8 run unchanged PREFILTER1172 on highest128 current partial cribs. Remove only UNSAT; retain all unresolved/untested. At12 run unchanged filter on all final candidates; expose full relation before projection.',beam_pruning='After each glyph class assignment within a column retain best4096 joint prefixes; all nine advance before next clock. Exact all-different across column glyph classes. Lexicographic tie break, no leading spaces.',train_plant_disjoint=True))
+ write(R/'MODEL1183.json',dict(model=pin(G/'trigram1183.npz'),training=src,alphabet=ABC,width=WIDTH,output=MENU,scoring='Sum of log trigram conditional probabilities over all nine bodies, including repeated shared characters. Fixed .1 pseudocount; corpus stream context, two BOS sentinels at start.',partial_prefilter='At complete cells4 and8 run unchanged PREFILTER1172 on highest128 current partial cribs. Remove only UNSAT; retain all unresolved/untested. After12 the menu consumer runs the unchanged sound prefilter before each full call; expose full relation before projection.',beam_pruning='After each glyph class assignment within a column retain best4096 joint prefixes; all nine advance before next clock. Exact all-different across column glyph classes. Lexicographic tie break, no leading spaces.',train_plant_disjoint=True))
  return tri,ug
 
 def column_signature(ct,t):
@@ -64,12 +64,10 @@ def generate(ct,seed,mode='trigram',maxout=MENU,partial=True):
   trace.append(dict(cell=t,width=len(arr),best_score=float(scores[0])if len(scores)else None,top1=[''.join(ABC[int(c)]for c in row[:t+1])for row in arr[0]]if len(arr)else None))
  # The complete candidate beam is sealed separately from later evaluation.
  raw=[dict(prefixes=[''.join(ABC[int(c)]for c in row)for row in a],score=float(s))for a,s in zip(arr,scores)]
- out=[];filters=[]
- for index,(a,s)in enumerate(zip(arr,scores)):
-  assert full_relation(a,ct)
-  z=pf.run([list(map(int,row))for row in a]);filters.append(dict(rank=index+1,**z))
-  if z['status']!='UNSAT':out.append(dict(id=f'{mode}_{index+1:05d}',prefixes=raw[index]['prefixes'],score=float(s),beam_rank=index+1,partial_filter=z['status']))
-  if len(out)>=maxout:break
+ out=[dict(id=f'{mode}_{i+1:05d}',prefixes=r['prefixes'],score=r['score'],beam_rank=i+1)for i,r in enumerate(raw[:maxout])]
+ filters=[]
+ for a in arr:assert full_relation(a,ct)
+
  return dict(entries=out,raw_beam=raw,filters=filters,trace=trace,partial_stats=partial_stats,width=WIDTH,mode=mode,seed=seed,complete_column_relation=True)
 
 def decoys(ct,count,seed):

@@ -1,0 +1,26 @@
+{
+  "alphabet": "abcdefghijklmnopqrstuvwxyz ",
+  "beam_pruning": "After each glyph class assignment within a column retain best4096 joint prefixes; all nine advance before next clock. Exact all-different across column glyph classes. Lexicographic tie break, no leading spaces.",
+  "model": {
+    "bytes": 170066,
+    "path": "generated/cb1183/trigram1183.npz",
+    "sha256": "1268988439d40381925aca45e93d1ed2f95f0809e4e5314c8f3847e831ba15a4"
+  },
+  "output": 1024,
+  "partial_prefilter": "At complete cells4 and8 run unchanged PREFILTER1172 on highest128 current partial cribs. Remove only UNSAT; retain all unresolved/untested. After12 the menu consumer runs the unchanged sound prefilter before each full call; expose full relation before projection.",
+  "scoring": "Sum of log trigram conditional probabilities over all nine bodies, including repeated shared characters. Fixed .1 pseudocount; corpus stream context, two BOS sentinels at start.",
+  "train_plant_disjoint": true,
+  "training": [
+    {
+      "bytes": 134715,
+      "path": "generated/cb1183/books/PG11.a27.txt",
+      "sha256": "cf464b70263d092b7ac7f27483f43ce076c1cac541e026e3f85f763efce102bb"
+    },
+    {
+      "bytes": 407508,
+      "path": "generated/cb1183/books/PG84.a27.txt",
+      "sha256": "882433fd3ac1a3dadbd6a35439ef1829402c32139948f890ebc90c9bdedba91e"
+    }
+  ],
+  "width": 4096
+}

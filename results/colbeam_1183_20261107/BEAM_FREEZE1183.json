@@ -1,0 +1,52 @@
+{
+  "K": 256,
+  "caps": {
+    "beam_child": 1200,
+    "toff_inner": 590,
+    "toff_outer": 600
+  },
+  "code": [
+    {
+      "bytes": 6286,
+      "path": "scripts/cb1183_beam.py",
+      "sha256": "5911ed6c6197d1a965ed67c2ad06b8118cab15880cb8816e8a8386455b08de32"
+    },
+    {
+      "bytes": 4534,
+      "path": "scripts/cb1183_sources.py",
+      "sha256": "6279d9e3d5a27ae69c836ecbea179963169008cf23776bfe4bfb05b26373a261"
+    },
+    {
+      "bytes": 1544,
+      "path": "scripts/cb1183_plants.py",
+      "sha256": "48e23574da090002c1fdf1a5606f8a5a5ab330427929864b911dfe3743a91dba"
+    },
+    {
+      "bytes": 5027,
+      "path": "scripts/cb1183_stage2.py",
+      "sha256": "ccdd3d0a5d36a77fb62a94bad4da0cab13b4860035861f09c12252739a3bdff7"
+    }
+  ],
+  "dev_seeds": [
+    1183100000,
+    1183100001
+  ],
+  "gate_rule": "Only POWERED allows stage3. No gate credit from dev plants.",
+  "model": {
+    "bytes": 1363,
+    "path": "results/colbeam_1183_20261107/MODEL1183.json",
+    "sha256": "c88e942b49a1296874a3891d7c753f33e74dd79001e8effd4482fd470efa28d7"
+  },
+  "null_seeds": [
+    1183150000,
+    1183150001
+  ],
+  "power_rule": "At least1of2 fresh dev plants >=98% correct, residual equivalent and exact re-encryption; both matched null pipelines UNSAT. No truth insertion. First ranked SAT is selected. Any CAPPED or UNRUN blocks required null UNSAT.",
+  "source_law": {
+    "bytes": 4534,
+    "path": "scripts/cb1183_sources.py",
+    "sha256": "6279d9e3d5a27ae69c836ecbea179963169008cf23776bfe4bfb05b26373a261"
+  },
+  "stage2_boundary_seconds": 6600,
+  "width": 4096
+}
