@@ -1,0 +1,45 @@
+{
+  "before_calls": true,
+  "cap_seconds": 60,
+  "code": {
+    "bytes": 2380,
+    "path": "scripts/kb1185_direct.py",
+    "sha256": "0f0a90b856fdb804f5d10788f67a9e6ad833298062dcc54f19b96b5daf7b3a13"
+  },
+  "jobs": [
+    {
+      "boundary": "last_SAT",
+      "expected": "SAT",
+      "horizon": 9,
+      "host": "TOPDECK"
+    },
+    {
+      "boundary": "first_UNSAT",
+      "expected": "UNSAT",
+      "horizon": 10,
+      "host": "TOPDECK"
+    },
+    {
+      "boundary": "last_SAT",
+      "expected": "SAT",
+      "horizon": 12,
+      "host": "BANK1"
+    },
+    {
+      "boundary": "first_UNSAT",
+      "expected": "UNSAT",
+      "horizon": 13,
+      "host": "BANK1"
+    }
+  ],
+  "method": "Independently unroll physical deck arrays per body. No clock rotation or trie sharing. Same public model; no LM, no crib and no selected plaintext.",
+  "no_new_decode": true,
+  "positive_controls": "Two dev full-size packets with key supplied, first20cells perbody. Same cap.",
+  "primary": {
+    "bytes": 497998,
+    "path": "results/kbeam_1185_20261107/LEGALITY1185.json",
+    "sha256": "a106ad4f5377471ea98a80f4fe4b62deb742cb809cec09f249f6f44d97f2a702"
+  },
+  "purpose": "Verify the fixed primary existence boundaries, without changing their ranks, model selection or decode disposition. Only existing task-local Eye packet; no raw reopen.",
+  "raised_cap_seconds": 120
+}
