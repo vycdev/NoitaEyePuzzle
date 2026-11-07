@@ -1,3 +1,13 @@
+<!-- BEGIN_DAILY_STEP1157 -->
+## Daily summary — November 7, 2026, step 1157
+
+We are testing a card puzzle search that stores each clock state separately.
+The new search will first be checked against complete small examples and a practice message.
+Fresh artificial messages will measure how many supplied opening letters are needed if that practice search succeeds.
+No readable Eye text has appeared in this run, and the real messages remain unopened until the final freeze.
+The next step is to check the search and measure its memory use before releasing any recovery test.
+<!-- END_DAILY_STEP1157 -->
+
 <!-- BEGIN_DAILY_STEP1154 -->
 ## Daily summary — November 7, 2026, step 1154
 
@@ -26002,3 +26012,74 @@ NEXT: Confirm the recorded owned metric helper has stopped, then resume the froz
 
 NEXT: Replace full path expansion with lazy TC4 action constraints, first on fresh full-plaintext plants with naming supplied.
 <!-- END_STEP1154 -->
+
+
+<!-- FOLDED_step1151_IDEAS_ROWS.md -->
+# Step1151 Tier1 rows for lane1
+
+All fifteen Marathon97 source failures remain source-conditioned; the exact constructor found ten natural-window witnesses across33designs and no scoped grammar-wide impossibility. The frozen recovery and Eye results are recorded below, with caps kept unknown and greedy failure retired as a design-level rejection.
+
+| Tier | Design | Source verdicts FREE/NAT | Cost bits | Final status | Receipt |
+|---|---|---|---|---|---|
+| Tier1 | SRCDEC1151 H_CYCLE | WITNESS/CAP | [5.13756, infinity] | SOURCE_CAP; pilot NOT_SELECTED; gate NOT_RELEASED | notes/SRCDEC_20261106.md; FINAL_SUMMARY1151 |
+| Tier1 | SRCDEC1151 H_IID | WITNESS/CAP | [5.13756, infinity] | SOURCE_CAP; COUNT_DIAGNOSTIC_REJECT; pilot NOT_SELECTED; gate NOT_RELEASED | notes/SRCDEC_20261106.md; FINAL_SUMMARY1151 |
+| Tier1 | SRCDEC1151 H_CONTEXT | CAP/CAP | [5.13756, infinity] | SOURCE_CAP; pilot NOT_SELECTED; gate NOT_RELEASED | notes/SRCDEC_20261106.md; FINAL_SUMMARY1151 |
+| Tier1 | SRCDEC1151 N_WORD | WITNESS/CAP | [5.13756, infinity] | SOURCE_CAP; COUNT_DIAGNOSTIC_REJECT; pilot NOT_SELECTED; gate NOT_RELEASED | notes/SRCDEC_20261106.md; FINAL_SUMMARY1151 |
+| Tier1 | SRCDEC1151 N_BIGRAM | WITNESS/CAP | [5.13756, infinity] | SOURCE_CAP; COUNT_DIAGNOSTIC_REJECT; pilot NOT_SELECTED; gate NOT_RELEASED | notes/SRCDEC_20261106.md; FINAL_SUMMARY1151 |
+| Tier1 | SRCDEC1151 T_LINEAR | WITNESS/WITNESS | [12.9668, infinity] | EYE_UNSAT; pilot FULL_POWERED; gate GATE_PASS | notes/SRCDEC_20261106.md; FINAL_SUMMARY1151 |
+| Tier1 | SRCDEC1151 T_POLY | WITNESS/WITNESS | [5.13756, infinity] | EYE_UNSAT; pilot WALL; gate NOT_RELEASED | notes/SRCDEC_20261106.md; FINAL_SUMMARY1151 |
+| Tier1 | SRCDEC1151 F2 | WITNESS/CAP | [5.13756, infinity] | SOURCE_CAP; pilot NOT_SELECTED; gate NOT_RELEASED | notes/SRCDEC_20261106.md; FINAL_SUMMARY1151 |
+| Tier1 | SRCDEC1151 F3 | WITNESS/CAP | [5.13756, infinity] | SOURCE_CAP; pilot NOT_SELECTED; gate NOT_RELEASED | notes/SRCDEC_20261106.md; FINAL_SUMMARY1151 |
+| Tier1 | SRCDEC1151 F_WIDE | WITNESS/CAP | [5.13756, infinity] | SOURCE_CAP; COUNT_DIAGNOSTIC_REJECT; pilot NOT_SELECTED; gate NOT_RELEASED | notes/SRCDEC_20261106.md; FINAL_SUMMARY1151 |
+| Tier1 | SRCDEC1151 CA_LINEAR | WITNESS/WITNESS | [5.13756, infinity] | EYE_UNSAT; pilot WALL; gate NOT_RELEASED | notes/SRCDEC_20261106.md; FINAL_SUMMARY1151 |
+| Tier1 | SRCDEC1151 CA_REV | CAP/CAP | [5.13756, infinity] | SOURCE_CAP; pilot NOT_SELECTED; gate NOT_RELEASED | notes/SRCDEC_20261106.md; FINAL_SUMMARY1151 |
+| Tier1 | SRCDEC1151 CA_RULE30 | CAP/CAP | [5.13756, infinity] | SOURCE_CAP; pilot NOT_SELECTED; gate NOT_RELEASED | notes/SRCDEC_20261106.md; FINAL_SUMMARY1151 |
+| Tier1 | SRCDEC1151 B_RUNNING | CAP/CAP | [5.13756, infinity] | SOURCE_CAP; pilot NOT_SELECTED; gate NOT_RELEASED | notes/SRCDEC_20261106.md; FINAL_SUMMARY1151 |
+| Tier1 | SRCDEC1151 B_ADDRESS | WITNESS/CAP | [5.13756, infinity] | SOURCE_CAP; COUNT_DIAGNOSTIC_REJECT; pilot NOT_SELECTED; gate NOT_RELEASED | notes/SRCDEC_20261106.md; FINAL_SUMMARY1151 |
+| Tier1 | SRCDEC1151 CK_CT_LAST | WITNESS/WITNESS | [51.0003, infinity] | EYE_UNSAT; pilot WALL; gate NOT_RELEASED | notes/SRCDEC_20261106.md; FINAL_SUMMARY1151 |
+| Tier1 | SRCDEC1151 CK_CT_TAIL4 | WITNESS/WITNESS | [6.37504, infinity] | EYE_UNSAT; pilot FULL_POWERED; gate GATE_PASS | notes/SRCDEC_20261106.md; FINAL_SUMMARY1151 |
+| Tier1 | SRCDEC1151 CK_CT_SUM | WITNESS/WITNESS | [6.37504, infinity] | EYE_UNSAT; pilot FULL_POWERED; gate GATE_PASS | notes/SRCDEC_20261106.md; FINAL_SUMMARY1151 |
+| Tier1 | SRCDEC1151 CK_CT_FIRST | WITNESS/WITNESS | [6.37504, infinity] | ADMITTED_NOT_SELECTED; pilot NOT_SELECTED; gate NOT_RELEASED | notes/SRCDEC_20261106.md; FINAL_SUMMARY1151 |
+| Tier1 | SRCDEC1151 CK_PT_LAST | WITNESS/WITNESS | [30.7428, infinity] | ADMITTED_NOT_SELECTED; pilot NOT_SELECTED; gate NOT_RELEASED | notes/SRCDEC_20261106.md; FINAL_SUMMARY1151 |
+| Tier1 | SRCDEC1151 CK_PT_TAIL4 | WITNESS/WITNESS | [64.5182, infinity] | ADMITTED_NOT_SELECTED; pilot NOT_SELECTED; gate NOT_RELEASED | notes/SRCDEC_20261106.md; FINAL_SUMMARY1151 |
+| Tier1 | SRCDEC1151 CK_PT_SUM | WITNESS/WITNESS | [48.5001, infinity] | ADMITTED_NOT_SELECTED; pilot NOT_SELECTED; gate NOT_RELEASED | notes/SRCDEC_20261106.md; FINAL_SUMMARY1151 |
+| Tier1 | SRCDEC1151 CK_ROTATE_LENGTH | CAP/CAP | [306.002, infinity] | SOURCE_CAP; pilot NOT_SELECTED; gate NOT_RELEASED | notes/SRCDEC_20261106.md; FINAL_SUMMARY1151 |
+| Tier1 | SRCDEC1151 CK_PT_REPLAY | CAP/CAP | [280.502, infinity] | SOURCE_CAP; pilot NOT_SELECTED; gate NOT_RELEASED | notes/SRCDEC_20261106.md; FINAL_SUMMARY1151 |
+| Tier1 | SRCDEC1151 CK_CT_REPLAY_ONE | CAP/CAP | [261.377, infinity] | SOURCE_CAP; pilot NOT_SELECTED; gate NOT_RELEASED | notes/SRCDEC_20261106.md; FINAL_SUMMARY1151 |
+| Tier1 | SRCDEC1151 C_ADJ | CAP/CAP | [7.7458, infinity] | SOURCE_CAP; pilot NOT_SELECTED; gate NOT_RELEASED | notes/SRCDEC_20261106.md; FINAL_SUMMARY1151 |
+| Tier1 | SRCDEC1151 E_ADJ | CAP/CAP | [7.7458, infinity] | SOURCE_CAP; pilot NOT_SELECTED; gate NOT_RELEASED | notes/SRCDEC_20261106.md; FINAL_SUMMARY1151 |
+| Tier1 | SRCDEC1151 C_ECHO | CAP/CAP | [5.13756, infinity] | SOURCE_CAP; pilot NOT_SELECTED; gate NOT_RELEASED | notes/SRCDEC_20261106.md; FINAL_SUMMARY1151 |
+| Tier1 | SRCDEC1151 E_ECHO | CAP/CAP | [5.13756, infinity] | SOURCE_CAP; pilot NOT_SELECTED; gate NOT_RELEASED | notes/SRCDEC_20261106.md; FINAL_SUMMARY1151 |
+| Tier1 | SRCDEC1151 C_RUN | CAP/CAP | [7.7458, infinity] | SOURCE_CAP; pilot NOT_SELECTED; gate NOT_RELEASED | notes/SRCDEC_20261106.md; FINAL_SUMMARY1151 |
+| Tier1 | SRCDEC1151 E_RUN | CAP/CAP | [7.7458, infinity] | SOURCE_CAP; pilot NOT_SELECTED; gate NOT_RELEASED | notes/SRCDEC_20261106.md; FINAL_SUMMARY1151 |
+| Tier1 | SRCDEC1151 C_PAIR | CAP/CAP | [7.7458, infinity] | SOURCE_CAP; pilot NOT_SELECTED; gate NOT_RELEASED | notes/SRCDEC_20261106.md; FINAL_SUMMARY1151 |
+| Tier1 | SRCDEC1151 E_PAIR | CAP/CAP | [7.7458, infinity] | SOURCE_CAP; pilot NOT_SELECTED; gate NOT_RELEASED | notes/SRCDEC_20261106.md; FINAL_SUMMARY1151 |
+| Tier1 | SRCDEC1151 greedy builder | 10 new G_NAT witnesses | Grammar-dependent | Keep positive front end; replace rejection inference by exact-grammar UNSAT or CAP. Old fixed-domain exhaustion not disproved. | notes/SRCDEC_20261106.md |
+
+
+<!-- FOLDED_step1153_IDEAS_ROWS.md -->
+The frozen compression study ruled out 38 of 40 precisely specified variants on the Eye packet without readable text; two substitution variants remain unresolved and fail the counting check. The rotor work ruled out nine degenerate return paths, left the forward machines open, and produced a priced decoder draft whose short probes remain capped.
+
+| Tier1 / ID | Hypothesis and test | Result and numbers | Scope / receipt |
+|---|---|---|---|
+|1153-COMP-SUPPORT|Finish byte-identical CLASSDEF1150 screen, retaining677receipts.|NOTHING:960/960cases;6exact support refutations;10quinary source-conditioned;34not exactly refuted.|613.974746/586.607371bits per1027printed cells under declared uniform finite-language law, not corpus-window probability. [Report](FAMDIV3B_20261106.md).|
+|1153-COMP-POWER|Exact parsing plus unchanged COUNTGATE1141, then frozen4+4pilot.|UNCLEAR for recovery:10literal/5MENUcount passes; binarycorrect1027,1027,1027,1027;4nullUNSAT;0/4sourcecontracts. Quinaryparentsundefined. GateNOT_RUN.|SourceWALL is not cipher refutation or owner-gate credit. [Power](../results/famdiv3b_1153_20261106/POWER1153.json).|
+|1153-COMP-LEGALITY|Freeze once, exact membership of all34admitted arms;64iid+64opening-conditioned and4parentnulls.|NOTHING for32arms:EyeUNSAT, iid0/64SAT, conditioned0/64SAT each.2quinarySUBarmsCAPPED onEye andallrates.6prior support rows give38/40literal exclusions.|UNGATED legality, no readable output, no new cipherSIGNAL; all133packets finish. [Verdicts](../results/famdiv3b_1153_20261106/EYE_VERDICTS1153.json).|
+|1153-ROTOR-SCREEN|1–3physical83contact rotors, clock/cam/ciphertext stepping, optional noninvolutive end; exact universal implications.|NOTHING for9degenerate return/no-end classes;0/18forwardrefuted;9noninvolutive return classesopen.216reducedimages,360/310accessible noncommuting comparisons,28closures.|State-map counterexamples are not printed-copy fits. NoEye read inB. [Screen](../results/famdiv3b_1153_20261106/ROTOR_SCREEN1153.json).|
+|1153-ROTOR-DRAFT|Price bank/output/wiring/dials/cams, quotient exact gauges, validate exact decoder draft.|UNCLEAR:7distinct inequality-cleared classes;11alias-interval stops;448prefixCAPPED.16CPclasschecks pass;2remaining reduced classes completed by exactS3certificate; original2sCPcap retained.|No plants/full1027power/owner gate/Eye fit.781total solvercaps;0unreaped children. [Draft](../results/famdiv3b_1153_20261106/ROTOR_DRAFT1153.json).|
+
+NEXT: Test full-size known-plaintext recovery for the one-rotor odometer model with the input bank and output naming supplied, before any new unknown-key pilot.
+
+
+<!-- FOLDED_step1155_IDEAS_ROWS.md -->
+# Step1155 Tier1 handoff
+
+The one-rotor odometer recovered legal wirings with the full plaintext and input bank supplied, even when output naming was unknown, but unknown input-bank recovery reached its cap. No readable Eye text appeared, no recovery gate ran, and the ungated exact rotor legality calls remain unresolved.
+
+| Tier / ID | Hypothesis and test | Result | Numerical receipt |
+|---|---|---|---|
+|Tier1 /1155-FORWARD_R1_NONE_ODOMETER|Unknown-key rotor decoder ladder on fresh paired plaintext-tree prose plants,45s/call.|UNCLEAR / K2WALL; no R2/gate; L*unestablished.|K0:2/2; K1:2/2; K2:0/1; R1_49:unrun; R1_24:unrun; R1_12:unrun; R2:unrun; [report](ROTDEC_20261107.md).|
+|Tier1 /1155-FORWARD_R1_NONE_CAM|Unknown-key rotor decoder ladder on fresh paired plaintext-tree prose plants,45s/call.|UNCLEAR / K2WALL; no R2/gate; L*unestablished.|K0:1/2; K1:0/1; K2:0/1; R1_49:unrun; R1_24:unrun; R1_12:unrun; R2:unrun; [report](ROTDEC_20261107.md).|
+|Tier1 /1155-FORWARD_R1_NONE_CIPHERTEXT|Unknown-key rotor decoder ladder on fresh paired plaintext-tree prose plants,45s/call.|UNCLEAR / K2WALL; no R2/gate; L*unestablished.|K0:2/2; K1:0/1; K2:0/1; R1_49:unrun; R1_24:unrun; R1_12:unrun; R2:unrun; [report](ROTDEC_20261107.md).|
+|Tier1 /1155-FORWARD_R2_NONE_ODOMETER|Unknown-key rotor decoder ladder on fresh paired plaintext-tree prose plants,45s/call.|UNCLEAR / K2WALL; no R2/gate; L*unestablished.|K0:0/1; K1:0/1; K2:0/1; R1_49:unrun; R1_24:unrun; R1_12:unrun; R2:unrun; [report](ROTDEC_20261107.md).|
+|Tier1 /1155-UNGATED|Exact copied-source/prefix/full mechanical legality for7COUNT-cleared rotor classes; one pushed freeze and framed cache import.|UNCLEAR / 105Eye/parent CAPPED; no readable text, gate or class exclusion.|21Eye +84parent calls; random rates explicitly unsettled/unrun; [receipts](../results/rotdec_1155_20261107/EYE_VERDICTS1155.json).|
