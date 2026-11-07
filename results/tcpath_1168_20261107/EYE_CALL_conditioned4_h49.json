@@ -1,0 +1,93 @@
+{
+  "A27_threshold_calibrated_for_horizon": false,
+  "A27_v3": {
+    "accepted_v3": true,
+    "ascending_pair_fraction": 0.0,
+    "llr": 0.0,
+    "oov_chars": 0,
+    "pair_count": 0,
+    "repeat_trigram_fraction": 0.0,
+    "score": -436.8821831472892,
+    "unigram_cost": 0.0
+  },
+  "changed_cells_vs_Eye": null,
+  "exact_reencryption": true,
+  "horizon": 49,
+  "input": {
+    "bytes": 612,
+    "path": "generated/tp1168/inputs/conditioned4_h49.json",
+    "sha256": "6c2099b7531839803e7c1fcda07453b90a0c713f434b35c42c18164274bbdc94"
+  },
+  "kind": "conditioned",
+  "output": {
+    "bytes": 34643,
+    "path": "generated/tp1168/outputs/conditioned4_h49.json",
+    "sha256": "8e1ae1d659c3f6fdba6d5d39cc8d98e282b3ad77802ecc710908da85a2eba97d"
+  },
+  "peak_rss_bytes": 1589116928,
+  "progress": {
+    "Knuth_samples": [],
+    "action_domain_sizes": [
+      1,
+      5606956,
+      5606956,
+      5606956,
+      5606956,
+      5606956,
+      5606956,
+      5606956,
+      5606956,
+      5606956,
+      5606956,
+      5606956,
+      5606956,
+      5606956,
+      5606956,
+      5606956,
+      5606956,
+      5606956,
+      5606956,
+      5606956,
+      5606956,
+      5606956,
+      5606956,
+      5606956,
+      5606956,
+      5606956,
+      5606956
+    ],
+    "candidate_filters": 22431059,
+    "elapsed_seconds": 19.416145958,
+    "failures": 8,
+    "horizon_scope": "Maximum physically replayed prefix under a search branch; not a certified full-packet solution or entailed root prefix.",
+    "instantiated_prefix_horizon_per_body": [
+      49,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "maximum_search_depth": 508,
+    "nodes": 517,
+    "nodes_per_second": 26.627331066045173,
+    "nogoods": 8,
+    "peak_rss_bytes": 1589116928,
+    "phase": "finished",
+    "propagation_checks": 707
+  },
+  "readable": false,
+  "reason": "COMPLETE_PHYSICAL_REPLAY",
+  "seal": {
+    "bytes": 256,
+    "path": "generated/tp1168/outputs/conditioned4_h49_seal.json",
+    "sha256": "3c6bde8162db5d92bd173028e8da8db0a3ca131805720fc5f71491f7c5087436"
+  },
+  "seconds": 19.785840166034177,
+  "status": "SAT",
+  "tag": "conditioned4_h49",
+  "witnesses": 1
+}
