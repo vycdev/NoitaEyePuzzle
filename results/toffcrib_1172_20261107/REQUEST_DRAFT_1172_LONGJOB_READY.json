@@ -1,0 +1,29 @@
+{
+  "added_hashes": {
+    "scripts/tf1172_common.py": "66e62b6d34b4b3f3bf12d3fb515f36e47bc9843c86e9eaaeb7a283ed000bd5c2",
+    "scripts/tf1172_tail_future.py": "cde6d72ac91ad8d6b6d06fa50fbbe6b0a3b3b0aa854aab78a1092e1d2d5b0fb2"
+  },
+  "base_request": {
+    "bytes": 2107,
+    "path": "results/marathon100_1169_20261107/REQUEST_DRAFT_1169_READY.json",
+    "sha256": "ba4af7b2329b9e5243c7c37ffc811c944b187b243e2be86fbd672a86599b58c1"
+  },
+  "max_hours": 44,
+  "overrides": {
+    "command": [
+      "/Users/vycdev/eyeloop/venv/bin/python",
+      "-B",
+      "scripts/tf1172_tail_future.py",
+      "--request",
+      "results/toffcrib_1172_20261107/REQUEST_DRAFT_1172_LONGJOB_READY.json",
+      "--run"
+    ],
+    "job_id": "english_kalevala_r0_a27_1172_part1",
+    "name": "english_kalevala_r0_a27_1172_part1",
+    "production_directory": "generated/tf1172/tail/production",
+    "step": 1172
+  },
+  "required_ignored_inputs": [],
+  "status": "READY",
+  "workers": 2
+}

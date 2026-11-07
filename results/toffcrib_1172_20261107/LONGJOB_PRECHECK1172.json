@@ -1,0 +1,43 @@
+{
+  "all_active_reaped": true,
+  "durations_seconds": [
+    70,
+    40
+  ],
+  "exact_command": [
+    "/Users/vycdev/eyeloop/venv/bin/python",
+    "-B",
+    "scripts/tf1172_tail_future.py",
+    "--request",
+    "results/toffcrib_1172_20261107/REQUEST_DRAFT_1172_LONGJOB_READY.json",
+    "--run"
+  ],
+  "finished_after_resume": 1040,
+  "finished_before_resume": 906,
+  "finished_calls_unchanged": true,
+  "new_attempts": 134,
+  "new_attempts_for_finished_calls": 0,
+  "resource": {
+    "children": 134,
+    "own_children_only": true,
+    "peak_native_rss_bytes": 5799936
+  },
+  "results": [
+    {
+      "caps": 0,
+      "done": 432,
+      "remaining": 0,
+      "seconds": 19.80957387498347,
+      "status": "EYE_EMPTY"
+    },
+    {
+      "caps": 0,
+      "done": 608,
+      "remaining": 436,
+      "seconds": 14.055805000010878,
+      "status": "CHECKPOINTED_STOP"
+    }
+  ],
+  "status": "PASS",
+  "workers": 1
+}
