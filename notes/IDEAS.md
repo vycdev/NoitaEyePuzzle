@@ -1,11 +1,11 @@
 <!-- BEGIN_DAILY_STEP1173 -->
 ## Daily summary — November 7, 2026, step 1173
 
-We are testing direct guesses of legal puzzle rules instead of averaging several rules together.
-Known opening letters give exact equations for the starting guesses.
-Separate public books are reserved for fresh practice tests.
-Every proposed answer must reproduce all nine messages before it counts.
-The real Eye messages stay closed unless the required recovery test passes.
+We tested direct guesses of legal puzzle rules instead of averaging several rules together.
+Known opening letters produced exact starting guesses, and small complete examples confirmed the checker.
+The exposed practice searches recovered no complete message because the score gave no guidance between impossible guesses.
+The fresh recovery test did not open, so the real Eye messages stayed closed and no readable Eye text appeared.
+Completed handoffs are preserved in the shared record, and the next task is to test shorter message prefixes before requiring a whole valid message.
 <!-- END_DAILY_STEP1173 -->
 
 <!-- BEGIN_DAILY_STEP1170 -->
@@ -26413,3 +26413,11 @@ Two independent clean-room TC2 searches and one scoring fix recovered no full un
 No fresh ladder or gate plants/nulls are generated; L* is not established and GATE_NOT_POWERED is unattempted, not 0/4 measured recovery. EYE_NOT_RUN_UNGATED records zero Eye payload reads/hashes/imports/fits/calls; no cipher SIGNAL, Tier2 promotion or family exclusion.
 
 NEXT: Build an exact joint two-letter TC2 completion solver on fresh synthetic plants with naming, plaintext and the other actions supplied.
+
+
+<!-- EMSA1173_ROWS -->
+
+|Date|Tier|Hypothesis / expected observation|Test|Result|Numerical receipt|
+|---|---|---|---|---|---|
+|2026-11-07|1|Hard legal keys remove the relaxed EM trap and make the scaled additiveZ83 puzzle searchable.|Exact crib equations, S1annealing/S2serialtempering, frozen1170LM, soft exact1167consumer.|UNCLEAR: 0/12exposed recoveries; exactzero-score barrier.|1,589,142moves/0positive-mass evaluations; sixcompletekeysets [4, 2, 4, 2, 8, 2]; twofulltrue-key controls1027each. [Report](EMSA_20261107.md)|
+|2026-11-07|1|A powered opening-only method can pass fresh naming-hidden recovery before any Eye fit.|Pushed decoderfreeze, both-plant/null ladder condition, owner98percent-equivalence gate.|UNCLEAR: L*=None; GATE_NOT_POWERED; freshcases unrun.|EYE_NOT_RUN_UNGATED; mutant UNINFORMATIVE_ZERO_MASS; no finite48hforecast, no requestsubmitted, no cipherSIGNAL. [Pilot](../results/emsa_1173_20261107/PILOT1173.json)|

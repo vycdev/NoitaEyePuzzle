@@ -1,0 +1,41 @@
+{
+  "Eye_read": false,
+  "corrected_pass_receipt": {
+    "bytes": 481,
+    "path": "generated/em1173/logs/independent_replay_corrected.monitor.json",
+    "sha256": "8c847254031969f4bc0599039435c65662b57267a93ff80bdf887c3e452145f6"
+  },
+  "files": [
+    {
+      "after": {
+        "bytes": 19373,
+        "path": "scripts/em1173_close.py",
+        "sha256": "dbb10c5d411cc79285e3ebd1a86ff26f38d3b7952d51e24cc336d659e72aa6be"
+      },
+      "before": {
+        "bytes": 19015,
+        "path": "scripts/em1173_close.py",
+        "sha256": "86310b751db2a55ee5523894e8bf14655b8d5e244df6865c086a1d293c83ffe8"
+      }
+    },
+    {
+      "after": {
+        "bytes": 4450,
+        "path": "scripts/em1173_replay.py",
+        "sha256": "18b3db0c15fb4ca328d76f8dcbb2b5f45ced86ebf92638ca7552f1c18662a9e5"
+      },
+      "before": {
+        "bytes": 4343,
+        "path": "scripts/em1173_replay.py",
+        "sha256": "1da1092de60fedc53a91b61b29f183d5f8709ec42843c41439cde0ce92481218"
+      }
+    }
+  ],
+  "initial_failed_receipt": {
+    "bytes": 488,
+    "path": "generated/em1173/logs/independent_replay.monitor.json",
+    "sha256": "329462baf10bd64e1e19dc96e632b485ac4181f026331bd56fcc7c4caf36191d"
+  },
+  "reason": "Confirmed CAPPED zero-byte raw output is skipped during independent replay. Closeout report documents correction. Proposal engines, LM, solver, budgets, inputs, seals and grades unchanged.",
+  "status": "AUDIT_ONLY_AFTER_UNGATED_DISPOSITION"
+}

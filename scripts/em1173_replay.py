@@ -4,7 +4,10 @@ defs(ROOT/'scripts/em1170_replay.py',{'literal_encode','literal_decode'},globals
 def main():
  clock('stage5_replay_before');certs=[];enum=0;chars=0
  for p in sorted((G/'outputs').glob('*.raw.json')):
-  tag=p.name[:-9];sp=read(G/f'inputs/{tag}.cert.json');raw=read(p)
+  tag=p.name[:-9];sp=read(G/f'inputs/{tag}.cert.json')
+  if p.stat().st_size==0:
+   assert read(G/f'outputs/{tag}.certified.json')['status']=='CAPPED';continue
+  raw=read(p)
   if 'coord' in raw:
    o=decode(raw,sp);k=o['key'];pt=literal_decode(k,sp['ciphertext']);assert pt==o['plaintext'];assert literal_encode(k,pt)==sp['ciphertext'];chars+=sum(map(len,pt));certs.append(dict(output=pin(p),status=o['status'],characters=sum(map(len,pt)),literal_decode_encode_pass=True))
   for v in raw.get('key_rows',[]):

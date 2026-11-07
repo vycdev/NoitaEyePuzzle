@@ -1,9 +1,11 @@
 # Noita Eye Messages
 
-**No readable Eye text appeared.** EMDEC uses ordinary letter patterns to propose solutions to the additive83-position puzzle, then an exact consumer certifies every answer. The exposed naming-supplied pilot recovered1027,1026and1027letters, with exact full reencryption.
+**No readable Eye text appeared.** EMSA tested hard legal puzzle keys from exact opening equations. All six small complete-key checks and two full-size true-key controls passed, but the exposed naming-hidden pilot certified 0/12 recoveries. Invalid full keys all had zero likelihood, leaving the annealer without a useful score difference.
 
-Fresh ladder L*=K; gate=GATE_NOT_POWERED. Eye disposition: **EYE_NOT_RUN_UNGATED**. Capped calls remain unresolved. Unknown-key recovery has no new gate credit.
+Fresh L*=None; **GATE_NOT_POWERED**; **EYE_NOT_RUN_UNGATED**. Capped calls remain unresolved, with no family exclusion or new gate credit. Completed handoffs are preserved in the ledger.
 
-[EMDEC report](notes/EMDEC_20261107.md) · [Ladder](results/emdec_1170_20261107/LADDER1170.json) · [Ledger](notes/IDEAS.md) · [Research map](research-map.html)
+Two independent clean-room TC2 searches and one scoring fix recovered no full unknown-action key on either exposed plant, while all model and certificate controls passed. The first-action census retained 95.24% of legal actions, but supplying the other actions made the space action unique and recoverable in under 0.05 seconds; the gate stayed unpowered and Eye input stayed closed. [Report](notes/TCRED_20261107.md).
 
-NEXT: Build a crib-derived linear-constraint initializer for the unknown glyph naming, then test the unchanged EM/certifier on fresh synthetic C24 puzzles.
+[EMSA report](notes/EMSA_20261107.md) · [Pilot](results/emsa_1173_20261107/PILOT1173.json) · [Ledger](notes/IDEAS.md) · [Research map](research-map.html)
+
+NEXT: Build a language-guided beam over partial legal r and naming assignments, extending exact crib-consistent prefixes on exposed synthetic puzzles.
