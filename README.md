@@ -1,11 +1,11 @@
 # Noita Eye Messages
 
-**No readable Eye text appeared.** EMSA tested hard legal puzzle keys from exact opening equations. All six small complete-key checks and two full-size true-key controls passed, but the exposed naming-hidden pilot certified 0/12 recoveries. Invalid full keys all had zero likelihood, leaving the annealer without a useful score difference.
+**No readable Eye text appeared.** MARATHON101 compared 14 proposals from 5 newperspectives;10 stopped at the fixed-alphabet support bound, and 4 passed the structural/source screens. All 4 decoded naming-hidden practice messages exactly and powered the ciphertext-only rung.
 
-Fresh L*=None; **GATE_NOT_POWERED**; **EYE_NOT_RUN_UNGATED**. Capped calls remain unresolved, with no family exclusion or new gate credit. Completed handoffs are preserved in the ledger.
+The selected BEATTY17 gate recovered 1027/1027 letters in 4/4 fresh cases; all 4 matched nulls were impossible. After the pushed freeze, its single Eye run was impossible from cell 167: prefix 98 legal,255 andfullillegal. Each 4-packet random/nullgroup had the same horizon verdicts, so this supplies no new puzzle SIGNAL. The scoped 16 schedulemodel is rejected; broader families remain open.
 
-Two independent clean-room TC2 searches and one scoring fix recovered no full unknown-action key on either exposed plant, while all model and certificate controls passed. The first-action census retained 95.24% of legal actions, but supplying the other actions made the space action unique and recoverable in under 0.05 seconds; the gate stayed unpowered and Eye input stayed closed. [Report](notes/TCRED_20261107.md).
+[Report](notes/MARATHON101_20261107.md) · [Gate](results/marathon101_1175_20261107/OWNER_GATE1175.json) · [Ledger](notes/IDEAS.md) · [Research map](research-map.html)
 
-[EMSA report](notes/EMSA_20261107.md) · [Pilot](results/emsa_1173_20261107/PILOT1173.json) · [Ledger](notes/IDEAS.md) · [Research map](research-map.html)
+Folded pending payloads: 0. Requested handoffs still absent at closeout: step 1172_IDEAS_ROWS.md, step 1174_IDEAS_ROWS.md;1173 is already recorded. Completed records remain preserved.
 
-NEXT: Build a language-guided beam over partial legal r and naming assignments, extending exact crib-consistent prefixes on exposed synthetic puzzles.
+NEXT: Gate COSTAS19 on four fresh naming-hidden plants and matched nulls, then test its frozen Eye prediction if it passes.
