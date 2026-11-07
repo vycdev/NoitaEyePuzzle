@@ -1,3 +1,13 @@
+<!-- BEGIN_DAILY_STEP1159 -->
+## Daily summary — November 7, 2026, step 1159
+
+We are testing a card puzzle search that compares three exact ways to track card positions.
+The new search will first be checked against complete small examples and a practice message.
+Fresh artificial messages will measure how many supplied opening letters are needed if that practice search succeeds.
+No readable Eye text has appeared in this run, and the real messages remain unopened until the final freeze.
+The next step is to check the search and measure its memory use before releasing any recovery test.
+<!-- END_DAILY_STEP1159 -->
+
 <!-- BEGIN_DAILY_STEP1157 -->
 ## Daily summary — November 7, 2026, step 1157
 
