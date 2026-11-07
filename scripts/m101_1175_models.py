@@ -50,6 +50,24 @@ def value(name,key,x):return permutation(name,*key)[x]
 def encode(name,key,pt):
  if isinstance(key,int):key=phase_key(name,key)
  return [[(lambda z:z if t<49 else chart(b)[z])(value(name,key[phase(name,b,t)],B[a])) for t,a in enumerate(row)] for b,row in enumerate(pt)]
+@functools.lru_cache(None)
+def independent_permutation(name,j,k):
+ h=j+DESIGNS[name]*k;keys=[]
+ for x in range(83):
+  if name=='BEATTY17':v=(((2*x+1)*(1+(13*h+29)%166))%167,x)
+  elif name=='COSTAS19':
+   d=(7*h+3)%88;v=(pow(3,(x+d)%88,89),x)
+  elif name=='STERN17':
+   u=v0=1
+   for c in format(x+1,'b')[1:]:
+    if c=='0':v0+=u
+    else:u+=v0
+   v=((u+(1+(11*h+7)%96)*v0)%97,v0,u,x)
+  else:
+   z=(x+(7*h+5)%83)%83;v=(sum(int(c) for c in format(z,'b'))%(1+h%6),z)
+  keys.append(v)
+ return tuple(sum(v<keys[x] for v in keys) for x in range(83))
+
 def independent_encode(name,key,pt):
  if isinstance(key,int):k=key
  else:
@@ -58,8 +76,9 @@ def independent_encode(name,key,pt):
  for b,row in enumerate(pt):
   out=[]
   for t,a in enumerate(row):
-   j=(t if t<49 else t-ALIGN[b])%DESIGNS[name];p=list(permutation(name,j,k));order=sorted(range(83),key=lambda x:p[x]);z=order.index(pow(a+1,5,83))
-   if t>=49:z=list(chart(b))[z]
+   j=(t if t<49 else t-ALIGN[b])%DESIGNS[name];z=independent_permutation(name,j,k)[pow(a+1,5,83)]
+   if t>=49 and b:
+    e=next(v for v in range(2*b+1,332) if math.gcd(v,82)==1);z=(pow((z+3*b)%83,e,83)+b*b)%83
    out.append(z)
   rows.append(out)
  return rows
