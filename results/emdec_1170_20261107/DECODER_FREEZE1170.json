@@ -1,0 +1,241 @@
+{
+  "EM_child_cap": {
+    "K": 240,
+    "unknown_naming": 400
+  },
+  "LM": {
+    "bytes": 4587,
+    "path": "results/emdec_1170_20261107/LM_FREEZE1170.json",
+    "sha256": "8552da348d6f430b6dfdbb7b2011f795b3ae319cef4661ddb9954a8158044707"
+  },
+  "M2": "Optional only at lowest M1successful rung; not selected in this strict time allocation. No M2result implied.",
+  "additional_null_rule": "Report-only frozenA27v3 on rawViterbi proposals as well as certifiedtexts. Any accepted rawnullproposal also prevents rung power or gate release.",
+  "all_requested_rungs": [
+    "K",
+    "C24",
+    "C12",
+    "R"
+  ],
+  "caps": {
+    "R": 900,
+    "memory_bytes": 6442450944,
+    "null": 300,
+    "plant": 600
+  },
+  "certification_budget": "Remaining shared call cap divided equally over remaining restart proposals, descending final likelihood; stop at first full SAT or proved UNSAT. No partial output counts.",
+  "code": [
+    {
+      "bytes": 451,
+      "path": "scripts/em1170_build.py",
+      "sha256": "40ceded1bbbdb709a74deee8cde9274fcd4d128e60fe1fd63fd4d2d679715d0c"
+    },
+    {
+      "bytes": 14755,
+      "path": "scripts/em1170_cert.cpp",
+      "sha256": "e1a6dc82cf704855b7116bc961a010349c3b27c0b5a8befe85564a2ba162fa7a"
+    },
+    {
+      "bytes": 1317,
+      "path": "scripts/em1170_cert.py",
+      "sha256": "95255958b058f6f27aa963a6c891b2837d2f3a7b79a41d7551e4ad74cf1d6cb9"
+    },
+    {
+      "bytes": 16238,
+      "path": "scripts/em1170_close.py",
+      "sha256": "9fcd2af94f4cb07ed7e9979ee925d7cd2bad9ba2bfe6b5e83578a80b9b022155"
+    },
+    {
+      "bytes": 4409,
+      "path": "scripts/em1170_common.py",
+      "sha256": "c66859b31f831ab663bc3ce01815edc23f21bd9fd284787257669fc94f20950c"
+    },
+    {
+      "bytes": 2460,
+      "path": "scripts/em1170_controls.py",
+      "sha256": "375185eae07112e190f9c632fecd019b2507794341339dbdfce69ab12fd47c9d"
+    },
+    {
+      "bytes": 3810,
+      "path": "scripts/em1170_eye.py",
+      "sha256": "621c9cd37751d2aeb2b3ef31d6b64bcbc955939aa13e133bab2f179464026909"
+    },
+    {
+      "bytes": 109,
+      "path": "scripts/em1170_eye_null.py",
+      "sha256": "8109dbae750088cee8e342a01bb0bfd53ab0649b03ccfdbb09a0aa3bd2ef5f7d"
+    },
+    {
+      "bytes": 4605,
+      "path": "scripts/em1170_fallback.py",
+      "sha256": "9e31ce318c5242fd1d4a5234f2166782413250e7d1280065a255688d2fa15559"
+    },
+    {
+      "bytes": 723,
+      "path": "scripts/em1170_flow.py",
+      "sha256": "d1526a6eeb69d4657546bc8a3971290abc65d9e1836fb1b8dc12943a83e00488"
+    },
+    {
+      "bytes": 3516,
+      "path": "scripts/em1170_gate.py",
+      "sha256": "bc40d7091c438b5b7415066910f30ab35732325bdcabebb30ca726f3bbee5f25"
+    },
+    {
+      "bytes": 7960,
+      "path": "scripts/em1170_hmm.py",
+      "sha256": "732a58cbc6c3e5781caa68f1058a17b2ff7bde9dfdfdad1a955ffa94c37a280e"
+    },
+    {
+      "bytes": 2216,
+      "path": "scripts/em1170_inputs.py",
+      "sha256": "518543381ca5a4891b37e039ebda9360d025ffaf5748f30376f52cadd37d5815"
+    },
+    {
+      "bytes": 7083,
+      "path": "scripts/em1170_ladder.py",
+      "sha256": "815efeb3f50a2bdb807c1ba79a831330877efcf8924417e179ee455cd34a0bd3"
+    },
+    {
+      "bytes": 2502,
+      "path": "scripts/em1170_lm.py",
+      "sha256": "8dea4470c49f5801d9bf77d78ee9a0bd5e7d2451e42683202466468ae8d68b20"
+    },
+    {
+      "bytes": 3786,
+      "path": "scripts/em1170_pilot.py",
+      "sha256": "2c6d8bc2a279987b1122ab8f8f4ea5b02bc1e9d9ecd098c489933dc792172b9c"
+    },
+    {
+      "bytes": 2502,
+      "path": "scripts/em1170_pipeline.py",
+      "sha256": "bb2f5abebd9d0b8f05ec2858a4cfb2bf5f7dca17ea941269165065a5829578ac"
+    },
+    {
+      "bytes": 1696,
+      "path": "scripts/em1170_plot.py",
+      "sha256": "b2d39bc746b80ff4330fc86cd38264d6103c01bf421c19e4165a242b9f8d4c30"
+    },
+    {
+      "bytes": 2153,
+      "path": "scripts/em1170_preplant.py",
+      "sha256": "0cffa8e36359f8cd9a03f97634fcb660ef1f67a440f35d0ed3eb82eb1d89c24c"
+    },
+    {
+      "bytes": 5150,
+      "path": "scripts/em1170_replay.py",
+      "sha256": "bb26f8f0ee74f3fafea79f7bec3313b1b9153fe58e3a41576abd47d12b397d42"
+    },
+    {
+      "bytes": 1689,
+      "path": "scripts/em1170_resources.py",
+      "sha256": "dc98b98077ed0718077ff3a23d604f297d3e13abeb0becf990655e7758f14b49"
+    },
+    {
+      "bytes": 1091,
+      "path": "scripts/em1170_restore.py",
+      "sha256": "39c964b4b8b11e83faa9bb8c06807063706027d8c916264d7c1dab64dee30b4a"
+    },
+    {
+      "bytes": 1081,
+      "path": "scripts/em1170_score.py",
+      "sha256": "71af4d1a4aecc89cae412f0e8ba6dc14086370a84b4f599ef98f5be9d568d0ba"
+    },
+    {
+      "bytes": 6957,
+      "path": "scripts/em1170_stage0.py",
+      "sha256": "982bd8ebed73015fddfde50a71d3077695c43720439d28ad8ca164924612ad5f"
+    },
+    {
+      "bytes": 1895,
+      "path": "scripts/em1170_stage4.py",
+      "sha256": "912e757148124af39ce186ba6815985266233db362f900c2b3ed07ebd4013343"
+    },
+    {
+      "bytes": 2638,
+      "path": "scripts/em1170_validate.py",
+      "sha256": "5b971c71b6668cb3441c3a5ad34c43cb5743bf50a28c6d3465d5472770700543"
+    },
+    {
+      "bytes": 1106,
+      "path": "scripts/em1170_viterbi.cpp",
+      "sha256": "5ece7bd5634b4960239116df6b33a21048022b23afca286959f737862eddbf82"
+    }
+  ],
+  "controls": {
+    "bytes": 3532,
+    "path": "results/emdec_1170_20261107/CONTROLS_FINAL1170.json",
+    "sha256": "47de171b185935c934f92768444ae6ace6de55ec6f5ad433da7271c6449e3689"
+  },
+  "executable": {
+    "bytes": 94600,
+    "path": "generated/em1170/certifier",
+    "sha256": "498772b3eb52fd82516cb3b6750659f8a8e6965d8e451de7aebe668176c267c8"
+  },
+  "fallback": "Convergence diagnostics periteration/restart, correct letters/r/naming, planted loglikelihood versus final relaxed optimum, on the three exposed plants; no Eyeinput.",
+  "fallback_additional_exposed_seeds": [
+    1170700000,
+    1170700001,
+    1170700002,
+    1170700003,
+    1170700004,
+    1170700005,
+    1170700006,
+    1170700007
+  ],
+  "final_validation": {
+    "bytes": 5157,
+    "path": "results/emdec_1170_20261107/FINAL_VALIDATION1170.json",
+    "sha256": "9bb5bbd2fb727901d44ad2c603ef563fd73596ca7cd65eb4ba99b7066ea89064"
+  },
+  "full_cap_forecast_seconds": 3780,
+  "gate": "Lowest C24/C12/R recovering both plants and both nulls clear; >=3/4 fresh gate successes with four clean nulls; one3/4 marginal. Kcannotreleasegate.",
+  "model": "M1ADDITIVE_Z83, scaled y0=a0;y_next=y+r[a]+b mod83,r in1..56",
+  "numerical_amendment": {
+    "bytes": 1035,
+    "path": "results/emdec_1170_20261107/LM_NUMERICAL_AMENDMENT1170.json",
+    "sha256": "2693dd71bf54342a77c2f675e8d025e6331f878b4ca3185eeb89d37715b61a21"
+  },
+  "numerics": {
+    "bytes": 465,
+    "path": "results/emdec_1170_20261107/NUMERICAL_CONTROLS_FINAL1170.json",
+    "sha256": "6cdb0729c4201a871e8fec3cf486af34c468ea4b384536ec5fd759c61ce9f4fe"
+  },
+  "omitted_rungs_reason": "Full calls on both plants/nulls must fit the125minute absolute stage2deadline; pilotweak routes directly to exposed diagnostics.",
+  "paid_count": {
+    "bytes": 5752,
+    "path": "results/zsucc_1167_20261107/COUNTGATE1167.json",
+    "sha256": "ae3b4c6f74ee79e5627f9ae576d1902b8c955bcad218c7529527915acbc4460f"
+  },
+  "rung_scope": {
+    "C12": "firstmin12,OPEN perbody,91letters",
+    "C24": "firstmin24,OPEN perbody,151letters",
+    "K": "glyph naming supplied",
+    "R": "ciphertextonly"
+  },
+  "rungs": [
+    "K",
+    "C24"
+  ],
+  "scorer": {
+    "bytes": 388,
+    "path": "results/emdec_1170_20261107/SCORER1170.json",
+    "sha256": "d42a946911ae122dc065916ed0f68d62f848ce617cef71d26f22c6a1c051c50a"
+  },
+  "seeds": {
+    "bytes": 924,
+    "path": "results/emdec_1170_20261107/RESERVATIONS1170.json",
+    "sha256": "d251edd8dbdd67273710ae1d5c3afbb1d8d5cc3c9cbf62a8ef6db269e6a45269"
+  },
+  "sources": {
+    "bytes": 10284,
+    "path": "results/emdec_1170_20261107/SOURCES1170.json",
+    "sha256": "76a53bf15969a97cd077812723f40e770bb8c482ee9168a0622204951ecf6d44"
+  },
+  "stage2_remaining_seconds": 4377.867181,
+  "status": "FROZEN_BEFORE_FRESH_PLANTS",
+  "success": ">=1007/1027 and exact nine-body physical reencryption; residual differences certified equivalent by two legal keys. Unique plaintext requires exact. Matched nulls must not certify or read.",
+  "viterbi_library": {
+    "bytes": 34464,
+    "path": "generated/em1170/viterbi.dylib",
+    "sha256": "a7c7f1c36119963ef6d2115b9be678e445ebcc38aeab6fc644a6d5b0dc77e7d9"
+  }
+}
