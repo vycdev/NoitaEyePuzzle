@@ -6,7 +6,9 @@ def main():
     clock('stage1_lazy_native_build_before');inc=G/'include';inc.mkdir(exist_ok=True)
     url='https://raw.githubusercontent.com/nlohmann/json/v3.11.3/single_include/nlohmann/json.hpp'
     header=inc/'json.hpp'
-    if not header.exists():header.write_bytes((ROOT/'generated/tc1154/include/json.hpp').read_bytes())
+    if not header.exists():
+        previous=ROOT/'generated/tc1154/include/json.hpp'
+        header.write_bytes(previous.read_bytes() if previous.exists() else urllib.request.urlopen(url,timeout=25).read())
     import importlib.util
     spec=importlib.util.find_spec('z3');base=Path(spec.origin).parent
     command=['clang++','-O2','-std=c++17','-fintegrated-cc1','-I'+str(inc),'-I'+str(base/'include'),str(ROOT/'scripts/tc1157_native.cpp'),'-L'+str(base/'lib'),'-lz3','-Wl,-rpath,'+str(base/'lib'),'-o',str(G/'native1157')]
