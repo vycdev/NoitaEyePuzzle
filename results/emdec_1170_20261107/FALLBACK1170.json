@@ -1,0 +1,626 @@
+{
+  "Eye_read": false,
+  "all_calls_have_frozen_iteration_schedule": true,
+  "claim": "Diagnostic exposures never release the Eyeinput or change the selected solver. Capped certifiers remain UNKNOWN.",
+  "rows": [
+    {
+      "correct": null,
+      "diagnostics": {
+        "EM_optimum_definition": "Best final restart at40iterations; not a certified local or global optimum.",
+        "EM_optimum_log_likelihood": -3670.958416733267,
+        "final_restarts": [
+          {
+            "correct": 250,
+            "emission_row_sum_error": 4.440892098500626e-16,
+            "iteration": 39,
+            "log_likelihood": -3685.490444332306,
+            "naming_correct": 1,
+            "naming_mean_max": 0.551836583999522,
+            "q_mean_entropy": 0.25427352412794263,
+            "q_mean_max": 0.896539006070557,
+            "r_correct": 0,
+            "restart": 0,
+            "seconds": 60.338365541014355,
+            "true_log_likelihood": -2506.7722332763033
+          },
+          {
+            "correct": 227,
+            "emission_row_sum_error": 4.440892098500626e-16,
+            "iteration": 39,
+            "log_likelihood": -3670.958416733267,
+            "naming_correct": 1,
+            "naming_mean_max": 0.531724417934038,
+            "q_mean_entropy": 0.16166180585708398,
+            "q_mean_max": 0.9367456668494369,
+            "r_correct": 0,
+            "restart": 1,
+            "seconds": 122.89301004097797,
+            "true_log_likelihood": -2506.7722332763033
+          },
+          {
+            "correct": 222,
+            "emission_row_sum_error": 4.440892098500626e-16,
+            "iteration": 39,
+            "log_likelihood": -3710.334751273117,
+            "naming_correct": 5,
+            "naming_mean_max": 0.5841383207029632,
+            "q_mean_entropy": 0.2677046569769424,
+            "q_mean_max": 0.8991349150727393,
+            "r_correct": 1,
+            "restart": 2,
+            "seconds": 185.72417462500744,
+            "true_log_likelihood": -2506.7722332763033
+          }
+        ],
+        "hard_argmax_key_log_likelihood": null,
+        "hard_argmax_key_valid": false,
+        "interpretation": "True key higher than relaxed optimum identifies a search/local-optimum gap under this LM. A relaxed optimum above the true key can exploit stochastic successors or naming and does not by itself prove that a legal wrong key beats the true key.",
+        "per_iteration_trace_receipt": {
+          "bytes": 52970,
+          "path": "results/emdec_1170_20261107/TRACE1170_fresh_exposed_C24_0.json",
+          "sha256": "e578637aeb146a4b4940b5de273896a4ce16bac6f70deb481c22bade686bbe3d"
+        },
+        "planted_deterministic_key_log_likelihood": -2506.7722332763033,
+        "proposal_not_a_certified_decode": true,
+        "raw_selected_correct": 227,
+        "same_selected_proposal_as_fresh": true,
+        "true_log_likelihood": -2506.7722332763033,
+        "true_outscored_EM_optimum": true
+      },
+      "gate_credit": false,
+      "not_fresh": true,
+      "seal": {
+        "input": {
+          "bytes": 28421,
+          "path": "generated/em1170/inputs/fresh_exposed_C24_0.em.json",
+          "sha256": "eddaa59b465184177974ad89fcfae89223e8dcebe2446de2d2a33a888c0e3256"
+        },
+        "output": {
+          "bytes": 6095,
+          "path": "generated/em1170/outputs/fresh_exposed_C24_0.output.json",
+          "sha256": "6367113f44969cee7090d9b812b3423bf87dd137ad75c3a80b7bc67160c07b37"
+        },
+        "proposal": {
+          "bytes": 129811,
+          "path": "generated/em1170/outputs/fresh_exposed_C24_0.proposal.json",
+          "sha256": "b3d21cef25cc1b305ae9a47a9b67bb90f67e7cb30ae6eedd123f7d6714cc132d"
+        },
+        "sealed_before_grading": true,
+        "utc": "2026-11-07T11:05:51.369653+00:00"
+      },
+      "seconds": 596.5040533330175,
+      "status": "CAPPED",
+      "tag": "fresh_exposed_C24_0"
+    },
+    {
+      "correct": null,
+      "diagnostics": {
+        "EM_optimum_definition": "Best final restart at40iterations; not a certified local or global optimum.",
+        "EM_optimum_log_likelihood": -3594.168971308228,
+        "final_restarts": [
+          {
+            "correct": 229,
+            "emission_row_sum_error": 4.440892098500626e-16,
+            "iteration": 39,
+            "log_likelihood": -3616.772006684573,
+            "naming_correct": 1,
+            "naming_mean_max": 0.58228641885764,
+            "q_mean_entropy": 0.21803095409957218,
+            "q_mean_max": 0.9154422875089918,
+            "r_correct": 1,
+            "restart": 0,
+            "seconds": 61.64784699998563,
+            "true_log_likelihood": -2518.4714963123115
+          },
+          {
+            "correct": 238,
+            "emission_row_sum_error": 4.440892098500626e-16,
+            "iteration": 39,
+            "log_likelihood": -3594.168971308228,
+            "naming_correct": 5,
+            "naming_mean_max": 0.5520644490728397,
+            "q_mean_entropy": 0.26153560321549,
+            "q_mean_max": 0.8875254007407103,
+            "r_correct": 1,
+            "restart": 1,
+            "seconds": 124.8055368749774,
+            "true_log_likelihood": -2518.4714963123115
+          },
+          {
+            "correct": 227,
+            "emission_row_sum_error": 4.440892098500626e-16,
+            "iteration": 39,
+            "log_likelihood": -3637.3850837587524,
+            "naming_correct": 1,
+            "naming_mean_max": 0.5678882224165803,
+            "q_mean_entropy": 0.1804284075861734,
+            "q_mean_max": 0.9324655529457128,
+            "r_correct": 0,
+            "restart": 2,
+            "seconds": 188.18087208399083,
+            "true_log_likelihood": -2518.4714963123115
+          }
+        ],
+        "hard_argmax_key_log_likelihood": null,
+        "hard_argmax_key_valid": false,
+        "interpretation": "True key higher than relaxed optimum identifies a search/local-optimum gap under this LM. A relaxed optimum above the true key can exploit stochastic successors or naming and does not by itself prove that a legal wrong key beats the true key.",
+        "per_iteration_trace_receipt": {
+          "bytes": 52976,
+          "path": "results/emdec_1170_20261107/TRACE1170_fresh_exposed_C24_1.json",
+          "sha256": "b4422ddefc6e17a008671c35d35a89fc6bec74046e49f9a0bcdb4c70a17f01ee"
+        },
+        "planted_deterministic_key_log_likelihood": -2518.4714963123115,
+        "proposal_not_a_certified_decode": true,
+        "raw_selected_correct": 238,
+        "same_selected_proposal_as_fresh": true,
+        "true_log_likelihood": -2518.4714963123115,
+        "true_outscored_EM_optimum": true
+      },
+      "gate_credit": false,
+      "not_fresh": true,
+      "seal": {
+        "input": {
+          "bytes": 28357,
+          "path": "generated/em1170/inputs/fresh_exposed_C24_1.em.json",
+          "sha256": "e9c53eb8596352d3e5c73b072f5feb09383eefc954a1de75069672d470431217"
+        },
+        "output": {
+          "bytes": 6098,
+          "path": "generated/em1170/outputs/fresh_exposed_C24_1.output.json",
+          "sha256": "58900017d224041d8dabd18aff7781485a1cf85921a04e8fec0d5db648ffa852"
+        },
+        "proposal": {
+          "bytes": 129748,
+          "path": "generated/em1170/outputs/fresh_exposed_C24_1.proposal.json",
+          "sha256": "70dabf4172733ea8bac47b0e39a684947d75eeae3949c7ace152963bb8fed2ed"
+        },
+        "sealed_before_grading": true,
+        "utc": "2026-11-07T11:15:48.159397+00:00"
+      },
+      "seconds": 596.5756976670236,
+      "status": "CAPPED",
+      "tag": "fresh_exposed_C24_1"
+    },
+    {
+      "correct": null,
+      "diagnostics": {
+        "EM_optimum_definition": "Best final restart at40iterations; not a certified local or global optimum.",
+        "EM_optimum_log_likelihood": -3622.6489652510404,
+        "final_restarts": [
+          {
+            "correct": 181,
+            "emission_row_sum_error": 4.440892098500626e-16,
+            "iteration": 39,
+            "log_likelihood": -3630.375611428598,
+            "naming_correct": 1,
+            "naming_mean_max": 0.5451741552735804,
+            "q_mean_entropy": 0.11487714215440549,
+            "q_mean_max": 0.9441073148085427,
+            "r_correct": 0,
+            "restart": 0,
+            "seconds": 66.48916366702178,
+            "true_log_likelihood": -2506.7722332763033
+          },
+          {
+            "correct": 178,
+            "emission_row_sum_error": 3.3306690738754696e-16,
+            "iteration": 39,
+            "log_likelihood": -3622.6489652510404,
+            "naming_correct": 2,
+            "naming_mean_max": 0.5277397931403781,
+            "q_mean_entropy": 0.09109574745869112,
+            "q_mean_max": 0.9721643526618229,
+            "r_correct": 0,
+            "restart": 1,
+            "seconds": 132.08963783300715,
+            "true_log_likelihood": -2506.7722332763033
+          },
+          {
+            "correct": 170,
+            "emission_row_sum_error": 4.440892098500626e-16,
+            "iteration": 39,
+            "log_likelihood": -3635.5198624244554,
+            "naming_correct": 4,
+            "naming_mean_max": 0.5787588719133153,
+            "q_mean_entropy": 0.14682536071223173,
+            "q_mean_max": 0.9446281217458583,
+            "r_correct": 1,
+            "restart": 2,
+            "seconds": 197.2917878330336,
+            "true_log_likelihood": -2506.7722332763033
+          }
+        ],
+        "hard_argmax_key_log_likelihood": null,
+        "hard_argmax_key_valid": false,
+        "interpretation": "True key higher than relaxed optimum identifies a search/local-optimum gap under this LM. A relaxed optimum above the true key can exploit stochastic successors or naming and does not by itself prove that a legal wrong key beats the true key.",
+        "per_iteration_trace_receipt": {
+          "bytes": 53002,
+          "path": "results/emdec_1170_20261107/TRACE1170_fresh_exposed_C12_0.json",
+          "sha256": "046c33baf345a1e5c3953d6a620e74106c808eca0fe21f305f8af746579c6c0d"
+        },
+        "planted_deterministic_key_log_likelihood": -2506.7722332763033,
+        "proposal_not_a_certified_decode": true,
+        "raw_selected_correct": 178,
+        "true_log_likelihood": -2506.7722332763033,
+        "true_outscored_EM_optimum": true
+      },
+      "gate_credit": false,
+      "not_fresh": true,
+      "seal": {
+        "input": {
+          "bytes": 27842,
+          "path": "generated/em1170/inputs/fresh_exposed_C12_0.em.json",
+          "sha256": "42f41f531e1ed7b77f1b58763bf8fe317663e45542bc33579836822616622fe1"
+        },
+        "output": {
+          "bytes": 6095,
+          "path": "generated/em1170/outputs/fresh_exposed_C12_0.output.json",
+          "sha256": "29756647f7ef74d674b061d2a1874fe656ac87acdef676653b94bcf8728ad44e"
+        },
+        "proposal": {
+          "bytes": 129888,
+          "path": "generated/em1170/outputs/fresh_exposed_C12_0.proposal.json",
+          "sha256": "3ba79d4b33d75541daf734540615151339b10d151f42fc1300a5f134d9482648"
+        },
+        "sealed_before_grading": true,
+        "utc": "2026-11-07T11:25:44.784924+00:00"
+      },
+      "seconds": 596.5899989159661,
+      "status": "CAPPED",
+      "tag": "fresh_exposed_C12_0"
+    },
+    {
+      "correct": null,
+      "diagnostics": {
+        "EM_optimum_definition": "Best final restart at40iterations; not a certified local or global optimum.",
+        "EM_optimum_log_likelihood": -3532.4237347173053,
+        "final_restarts": [
+          {
+            "correct": 161,
+            "emission_row_sum_error": 4.440892098500626e-16,
+            "iteration": 39,
+            "log_likelihood": -3571.9246969727524,
+            "naming_correct": 2,
+            "naming_mean_max": 0.5447287856817805,
+            "q_mean_entropy": 0.1809239641311343,
+            "q_mean_max": 0.9198205739865699,
+            "r_correct": 1,
+            "restart": 0,
+            "seconds": 48.31414583296282,
+            "true_log_likelihood": -2518.4714963123115
+          },
+          {
+            "correct": 165,
+            "emission_row_sum_error": 4.440892098500626e-16,
+            "iteration": 39,
+            "log_likelihood": -3557.1273712211805,
+            "naming_correct": 4,
+            "naming_mean_max": 0.538311524766711,
+            "q_mean_entropy": 0.1630107248107871,
+            "q_mean_max": 0.9262940806096709,
+            "r_correct": 1,
+            "restart": 1,
+            "seconds": 91.06699024996487,
+            "true_log_likelihood": -2518.4714963123115
+          },
+          {
+            "correct": 173,
+            "emission_row_sum_error": 4.440892098500626e-16,
+            "iteration": 39,
+            "log_likelihood": -3532.4237347173053,
+            "naming_correct": 1,
+            "naming_mean_max": 0.566883435787842,
+            "q_mean_entropy": 0.19461397825084467,
+            "q_mean_max": 0.9198645049171527,
+            "r_correct": 0,
+            "restart": 2,
+            "seconds": 128.762936916959,
+            "true_log_likelihood": -2518.4714963123115
+          }
+        ],
+        "hard_argmax_key_log_likelihood": null,
+        "hard_argmax_key_valid": false,
+        "interpretation": "True key higher than relaxed optimum identifies a search/local-optimum gap under this LM. A relaxed optimum above the true key can exploit stochastic successors or naming and does not by itself prove that a legal wrong key beats the true key.",
+        "per_iteration_trace_receipt": {
+          "bytes": 52961,
+          "path": "results/emdec_1170_20261107/TRACE1170_fresh_exposed_C12_1.json",
+          "sha256": "14881adabf3f945692bd7c64a49995481ef65b3c36bf196320f279ad77551b98"
+        },
+        "planted_deterministic_key_log_likelihood": -2518.4714963123115,
+        "proposal_not_a_certified_decode": true,
+        "raw_selected_correct": 173,
+        "true_log_likelihood": -2518.4714963123115,
+        "true_outscored_EM_optimum": true
+      },
+      "gate_credit": false,
+      "not_fresh": true,
+      "seal": {
+        "input": {
+          "bytes": 27781,
+          "path": "generated/em1170/inputs/fresh_exposed_C12_1.em.json",
+          "sha256": "54266b9f961c6703b080a46605c8cd77e821065810e3ceb3052f660bc20f44dc"
+        },
+        "output": {
+          "bytes": 6098,
+          "path": "generated/em1170/outputs/fresh_exposed_C12_1.output.json",
+          "sha256": "b4062ca47e91bbe29e2973b735ba80ac06092ac972214027decda815d700ac13"
+        },
+        "proposal": {
+          "bytes": 129775,
+          "path": "generated/em1170/outputs/fresh_exposed_C12_1.proposal.json",
+          "sha256": "64e2bfcaef9e45d62cd856e1177f424f5bf2b717af8b762d594614e807c8caf7"
+        },
+        "sealed_before_grading": true,
+        "utc": "2026-11-07T11:35:41.416970+00:00"
+      },
+      "seconds": 596.598390500003,
+      "status": "CAPPED",
+      "tag": "fresh_exposed_C12_1"
+    },
+    {
+      "correct": null,
+      "diagnostics": {
+        "EM_optimum_definition": "Best final restart at40iterations; not a certified local or global optimum.",
+        "EM_optimum_log_likelihood": -3555.1989831735277,
+        "final_restarts": [
+          {
+            "correct": 82,
+            "emission_row_sum_error": 6.661338147750939e-16,
+            "iteration": 39,
+            "log_likelihood": -3740.552580591414,
+            "naming_correct": 3,
+            "naming_mean_max": 0.5343547409975374,
+            "q_mean_entropy": 0.14701870077642765,
+            "q_mean_max": 0.924222319369957,
+            "r_correct": 0,
+            "restart": 0,
+            "seconds": 63.95415895798942,
+            "true_log_likelihood": -2506.772233276303
+          },
+          {
+            "correct": 98,
+            "emission_row_sum_error": 4.440892098500626e-16,
+            "iteration": 39,
+            "log_likelihood": -3624.374169709761,
+            "naming_correct": 1,
+            "naming_mean_max": 0.5654329882325624,
+            "q_mean_entropy": 0.14227745349916562,
+            "q_mean_max": 0.9327737781060613,
+            "r_correct": 0,
+            "restart": 1,
+            "seconds": 128.18665708298795,
+            "true_log_likelihood": -2506.772233276303
+          },
+          {
+            "correct": 108,
+            "emission_row_sum_error": 4.440892098500626e-16,
+            "iteration": 39,
+            "log_likelihood": -3555.1989831735277,
+            "naming_correct": 3,
+            "naming_mean_max": 0.5286522110548134,
+            "q_mean_entropy": 0.11439852389984505,
+            "q_mean_max": 0.9513526529157923,
+            "r_correct": 0,
+            "restart": 2,
+            "seconds": 177.591629499977,
+            "true_log_likelihood": -2506.772233276303
+          }
+        ],
+        "hard_argmax_key_log_likelihood": null,
+        "hard_argmax_key_valid": false,
+        "interpretation": "True key higher than relaxed optimum identifies a search/local-optimum gap under this LM. A relaxed optimum above the true key can exploit stochastic successors or naming and does not by itself prove that a legal wrong key beats the true key.",
+        "per_iteration_trace_receipt": {
+          "bytes": 52845,
+          "path": "results/emdec_1170_20261107/TRACE1170_fresh_exposed_R_0.json",
+          "sha256": "ff00408a5b0e2e696b21ac348fd6519549fff7e4b78483f11111f9343f77b73f"
+        },
+        "planted_deterministic_key_log_likelihood": -2506.7722332763033,
+        "proposal_not_a_certified_decode": true,
+        "raw_selected_correct": 108,
+        "true_log_likelihood": -2506.772233276303,
+        "true_outscored_EM_optimum": true
+      },
+      "gate_credit": false,
+      "not_fresh": true,
+      "seal": {
+        "input": {
+          "bytes": 26835,
+          "path": "generated/em1170/inputs/fresh_exposed_R_0.em.json",
+          "sha256": "8f1d054384c26d822855d1e9fe1c26ea7c5cc127508771beaca3e11f37b96def"
+        },
+        "output": {
+          "bytes": 6055,
+          "path": "generated/em1170/outputs/fresh_exposed_R_0.output.json",
+          "sha256": "96c725744d6be71ded111577a1e7066ff648dfec5f7908b00f6bb69c80208f44"
+        },
+        "proposal": {
+          "bytes": 129600,
+          "path": "generated/em1170/outputs/fresh_exposed_R_0.proposal.json",
+          "sha256": "0be5c558732ba5abcbb4598306dc1f2e70d1b79fbfacbfbc38acc0490ec89638"
+        },
+        "sealed_before_grading": true,
+        "utc": "2026-11-07T11:45:38.257690+00:00"
+      },
+      "seconds": 596.8082053330145,
+      "status": "CAPPED",
+      "tag": "fresh_exposed_R_0"
+    },
+    {
+      "correct": null,
+      "diagnostics": {
+        "EM_optimum_definition": "Best final restart at40iterations; not a certified local or global optimum.",
+        "EM_optimum_log_likelihood": -3546.811666489986,
+        "final_restarts": [
+          {
+            "correct": 93,
+            "emission_row_sum_error": 4.440892098500626e-16,
+            "iteration": 39,
+            "log_likelihood": -3621.344543189771,
+            "naming_correct": 0,
+            "naming_mean_max": 0.532706686429505,
+            "q_mean_entropy": 0.051022117746594285,
+            "q_mean_max": 0.9818634537923491,
+            "r_correct": 0,
+            "restart": 0,
+            "seconds": 94.383492791967,
+            "true_log_likelihood": -2518.4714963123115
+          },
+          {
+            "correct": 92,
+            "emission_row_sum_error": 4.440892098500626e-16,
+            "iteration": 39,
+            "log_likelihood": -3596.477819707556,
+            "naming_correct": 1,
+            "naming_mean_max": 0.5737895890026551,
+            "q_mean_entropy": 0.14024482801241153,
+            "q_mean_max": 0.9294821689392231,
+            "r_correct": 1,
+            "restart": 1,
+            "seconds": 173.34414649999235,
+            "true_log_likelihood": -2518.4714963123115
+          },
+          {
+            "correct": 82,
+            "emission_row_sum_error": 4.440892098500626e-16,
+            "iteration": 39,
+            "log_likelihood": -3546.811666489986,
+            "naming_correct": 1,
+            "naming_mean_max": 0.5303579957703173,
+            "q_mean_entropy": 0.07785875649990277,
+            "q_mean_max": 0.9767182396206985,
+            "r_correct": 0,
+            "restart": 2,
+            "seconds": 295.1054225419648,
+            "true_log_likelihood": -2518.4714963123115
+          }
+        ],
+        "hard_argmax_key_log_likelihood": null,
+        "hard_argmax_key_valid": false,
+        "interpretation": "True key higher than relaxed optimum identifies a search/local-optimum gap under this LM. A relaxed optimum above the true key can exploit stochastic successors or naming and does not by itself prove that a legal wrong key beats the true key.",
+        "per_iteration_trace_receipt": {
+          "bytes": 52935,
+          "path": "results/emdec_1170_20261107/TRACE1170_fresh_exposed_R_1.json",
+          "sha256": "9588cdd7aa31bb3d4b6714eba6b0719295b3d9e0dc8cbe8276c2b5e10face6a9"
+        },
+        "planted_deterministic_key_log_likelihood": -2518.4714963123115,
+        "proposal_not_a_certified_decode": true,
+        "raw_selected_correct": 82,
+        "true_log_likelihood": -2518.4714963123115,
+        "true_outscored_EM_optimum": true
+      },
+      "gate_credit": false,
+      "not_fresh": true,
+      "seal": {
+        "input": {
+          "bytes": 26775,
+          "path": "generated/em1170/inputs/fresh_exposed_R_1.em.json",
+          "sha256": "420e87c4f6ecf43aef2e5cdff1e2806bef4e5b10c57743faf7bd16c65884b893"
+        },
+        "output": {
+          "bytes": 6051,
+          "path": "generated/em1170/outputs/fresh_exposed_R_1.output.json",
+          "sha256": "29b170fa34bc6f49e1e788c18a936a7544fcc2ff730d418781bee1d717efc970"
+        },
+        "proposal": {
+          "bytes": 129714,
+          "path": "generated/em1170/outputs/fresh_exposed_R_1.proposal.json",
+          "sha256": "21856fe10a77116afe817597f4732a31cbf357cf88696dbec77b967b0d8a5776"
+        },
+        "sealed_before_grading": true,
+        "utc": "2026-11-07T11:55:34.807848+00:00"
+      },
+      "seconds": 596.4980158329709,
+      "status": "CAPPED",
+      "tag": "fresh_exposed_R_1"
+    },
+    {
+      "correct": null,
+      "diagnostics": {
+        "EM_optimum_definition": "Best final restart at40iterations; not a certified local or global optimum.",
+        "EM_optimum_log_likelihood": -3629.681675772304,
+        "final_restarts": [
+          {
+            "correct": 230,
+            "emission_row_sum_error": 4.440892098500626e-16,
+            "iteration": 39,
+            "log_likelihood": -3703.6383012777173,
+            "naming_correct": 1,
+            "naming_mean_max": 0.5811359093228615,
+            "q_mean_entropy": 0.13428910672979608,
+            "q_mean_max": 0.9463618755678638,
+            "r_correct": 0,
+            "restart": 0,
+            "seconds": 91.45028312498471,
+            "true_log_likelihood": -2408.654231419404
+          },
+          {
+            "correct": 220,
+            "emission_row_sum_error": 4.440892098500626e-16,
+            "iteration": 39,
+            "log_likelihood": -3629.681675772304,
+            "naming_correct": 2,
+            "naming_mean_max": 0.5642170987866721,
+            "q_mean_entropy": 0.244217701066483,
+            "q_mean_max": 0.8946865338908465,
+            "r_correct": 0,
+            "restart": 1,
+            "seconds": 181.9652317079599,
+            "true_log_likelihood": -2408.654231419404
+          },
+          {
+            "correct": 237,
+            "emission_row_sum_error": 4.440892098500626e-16,
+            "iteration": 39,
+            "log_likelihood": -3708.028625439502,
+            "naming_correct": 2,
+            "naming_mean_max": 0.5586528669299539,
+            "q_mean_entropy": 0.17811516407352843,
+            "q_mean_max": 0.9272637207510136,
+            "r_correct": 2,
+            "restart": 2,
+            "seconds": 258.5162954159896,
+            "true_log_likelihood": -2408.654231419404
+          }
+        ],
+        "hard_argmax_key_log_likelihood": null,
+        "hard_argmax_key_valid": false,
+        "interpretation": "True key higher than relaxed optimum identifies a search/local-optimum gap under this LM. A relaxed optimum above the true key can exploit stochastic successors or naming and does not by itself prove that a legal wrong key beats the true key.",
+        "per_iteration_trace_receipt": {
+          "bytes": 52881,
+          "path": "results/emdec_1170_20261107/TRACE1170_exposed_C24_1167100000.json",
+          "sha256": "efda29a84d23a43deaeb1cb2d1f65f304c8e9564ced21ec829d3f063928dee88"
+        },
+        "planted_deterministic_key_log_likelihood": -2408.654231419404,
+        "proposal_not_a_certified_decode": true,
+        "raw_selected_correct": 220,
+        "true_log_likelihood": -2408.654231419404,
+        "true_outscored_EM_optimum": true
+      },
+      "gate_credit": false,
+      "not_fresh": true,
+      "seal": {
+        "input": {
+          "bytes": 28413,
+          "path": "generated/em1170/inputs/exposed_C24_1167100000.em.json",
+          "sha256": "825030e99fe035df036be740a7fa962e5ffb8ae15d64043b0fe71a7491170408"
+        },
+        "output": {
+          "bytes": 6153,
+          "path": "generated/em1170/outputs/exposed_C24_1167100000.output.json",
+          "sha256": "24d2ab1a5796aeafd9d900ca72df0a611c4f7ececa7997771592cf8d463595a3"
+        },
+        "proposal": {
+          "bytes": 129619,
+          "path": "generated/em1170/outputs/exposed_C24_1167100000.proposal.json",
+          "sha256": "c2c6e1c1f280409a62da7c90c903d366c21099211d085d67bd6d5c3ecb46214f"
+        },
+        "sealed_before_grading": true,
+        "utc": "2026-11-07T12:05:32.517518+00:00"
+      },
+      "seconds": 597.6851344580064,
+      "status": "CAPPED",
+      "tag": "exposed_C24_1167100000"
+    }
+  ],
+  "status": "EXPOSED_DIAGNOSTICS"
+}

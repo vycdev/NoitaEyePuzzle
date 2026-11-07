@@ -3,7 +3,7 @@ from em1170_pipeline import *
 def main():
  clock('full40_controls_before');rows=[]
  for rung in ('K','R'):
-  truth=read(G/f'answers/control_{rung}.json');sp=dict(ciphertext=truth['ciphertext'],model='M1',iterations=40,restarts=1,true_start=True,diagnostic_truth=truth)
+  truth=read(G/f'answers/control_{rung}.json');assert set(sum(truth['plaintext'],[]))==set(range(27)) and set(sum(truth['ciphertext'],[]))==set(range(83));sp=dict(ciphertext=truth['ciphertext'],model='M1',iterations=40,restarts=1,true_start=True,diagnostic_truth=truth)
   if rung=='K':sp['supplied_naming']=truth['key']['reset']
   tag='full40_true_start_'+rung;out,se=run(sp,120,tag)
   if out['result']['status']=='CAPPED':tag+='_rerun';out,se=run(sp,600,tag)
