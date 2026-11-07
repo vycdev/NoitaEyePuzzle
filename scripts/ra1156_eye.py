@@ -79,10 +79,10 @@ def grade():
     p=G/f'outputs/legal_{stage}_{kind}_{i}.json';ss.append(read(p)['status'] if p.exists() else 'UNRUN')
    r[kind]=dict(SAT=ss.count('SAT'),UNSAT=ss.count('UNSAT'),CAPPED=ss.count('UNKNOWN'),UNRUN=ss.count('UNRUN'),trials=64)
   rates.append(r)
- write(R/'EYE_VERDICTS1156.json',dict(status='COMPLETE_WITH_EXPLICIT_CAPS_AND_UNRUN',rows=rows,random_rates=rates,readable=[r for r in rows if r.get('A27_v3',{}).get('accepted_v3')],qualification='Exact UNSAT is a key-set exclusion for this frozen mechanical/source model; rejection shared by random text is not evidence for the mechanism. CAPPED is UNKNOWN. All support calls use the complete1027cells. COPYassumes pinned literal plaintext passages.'))
+ write(R/'EYE_VERDICTS1156.json',dict(status='COMPLETE_WITH_EXPLICIT_CAPS_AND_UNRUN',rows=rows,random_rates=rates,readable=[r for r in rows if (r.get('A27_v3') or {}).get('accepted_v3')],qualification='Exact UNSAT is a key-set exclusion for this frozen mechanical/source model; rejection shared by random text is not evidence for the mechanism. CAPPED is UNKNOWN. All support calls use the complete1027cells. COPYassumes pinned literal plaintext passages.'))
 
 def run():
- before('stage4_before');freeze();start=time.monotonic();c=bounded('ra1156_eye.py',['prepare'],seconds=60);assert c['status']=='DONE',c
+ start=time.monotonic();before('stage4_before');freeze();c=bounded('ra1156_eye.py',['prepare'],seconds=60);assert c['status']=='DONE',c
  c=bounded('ra1156_eye.py',['phase_all'],seconds=60);assert c['status']=='DONE',c
  rows=[];settled=[];stages=['GATED_R2'] if read(R/'FREEZE1156.json')['route']=='GATED_R2' else STAGES
  for stage in stages:
