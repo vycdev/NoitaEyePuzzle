@@ -1,7 +1,7 @@
 """Synthetic replay, compact provenance, lane-one ledger and final delivery."""
 from zs1167_inputs import *
 from zs1167_run import decode,compact
-NEXT='Build a lazy SAT solver over successor entries and verify its path conflicts on fresh plants with the glyph names supplied.'
+NEXT='Test the successor equation after scaling coordinates by 28, using r in 1–56, on fresh plants with glyph names supplied.'
 
 def recover_key(raw,n,A,model):
  reset=[0]*n
@@ -23,16 +23,35 @@ def folds():
   raw=p.read_bytes();row=pin(p);row['source_commit']=subprocess.check_output(['git','rev-parse','HEAD'],text=True).strip();body+=f'\n\n<!-- FOLDED1167 {p.name} {row["sha256"]} -->\n'.encode()+raw+b'\n<!-- End exact handoff -->\n';receipt['files'].append(row);p.unlink()
  ledger.write_bytes(body);write(R/'LEDGER_FOLD1167.json',receipt)
 
+def scaling_check(key,pt,ct):
+ assert key['n']==83 and key['A']==27 and key['bank']==bank()
+ rr=[(28*d-a)%83 for a,d in enumerate(key['shifts'])];assert all(1<=r<=56 for r in rr)
+ assert {28*e%83 for e in range(83) if -e%83 not in bank()}==set(range(1,57))
+ sigma=[key['reset'][3*y%83] for y in range(83)];iv={g:x for x,g in enumerate(key['reset'])};rescaled=[];relations=0
+ for body,cy in zip(pt,ct):
+  state=0;row=[]
+  for a in body:row.append(sigma[(a+state)%83]);state=(state+a+rr[a])%83
+  rescaled.append(row)
+  for t,(g,h) in enumerate(zip(cy,cy[1:])):assert 28*(iv[h]-iv[g])%83==rr[body[t]]+body[t+1];relations+=1
+ assert rescaled==ct
+ return dict(characters=sum(map(len,pt)),relations=relations,ordinary_integer_successor=True,r_min=min(rr),r_max=max(rr),rescaled_reencryption=True)
+
 def replay():
  folds()
- clock('stage5_replay_before');pins=read(R/'PINS1167.json');assert all(pin(ROOT/p['path'])==p for p in pins['files']);books=read(R/'SOURCES1167.json')['books'];byid={b['book']:b for b in books};rows=[];characters=0;keys=0
+ clock('stage5_replay_before');pins=read(R/'PINS1167.json');assert all(pin(ROOT/p['path'])==p for p in pins['files']);books=read(R/'SOURCES1167.json')['books'];byid={b['book']:b for b in books};rows=[];characters=0;keys=0;scalings=[]
  for stage in ('ladder','gate'):
   seal=R/f'{stage.upper()}_INPUT_SEAL1167.json'
   if not seal.exists():continue
   for row in read(seal)['rows']:
-   truth=read(ROOT/row['answer']['path']);ct=read(ROOT/row['input']['path'])['ciphertext'];book=byid[row['book']];corpus=(ROOT/book['normalized']['path']).read_text();pt,windows=plaintext(row['seed'],corpus);k=draw(row['seed'],row['model']);assert pt==truth['plaintext'] and windows==truth['windows'] and k==truth['key'];verify(k,pt,ct);assert parent_null(ct,row['null_seed'])==read(ROOT/row['null']['path']);characters+=sum(map(len,pt));keys+=1;rows.append(dict(stage=stage,model=row['model'],case=row['case'],seed_replay=True,independent_reencryption=True))
+   truth=read(ROOT/row['answer']['path']);ct=read(ROOT/row['input']['path'])['ciphertext'];book=byid[row['book']];corpus=(ROOT/book['normalized']['path']).read_text();pt,windows=plaintext(row['seed'],corpus);k=draw(row['seed'],row['model']);assert pt==truth['plaintext'] and windows==truth['windows'] and k==truth['key'];verify(k,pt,ct);assert parent_null(ct,row['null_seed'])==read(ROOT/row['null']['path']);characters+=sum(map(len,pt));keys+=1
+   if row['model']=='M1':scalings.append(dict(kind=stage,case=row['case'],**scaling_check(k,pt,ct)))
+   rows.append(dict(stage=stage,model=row['model'],case=row['case'],seed_replay=True,independent_reencryption=True))
  for path in sorted((G/'answers').glob('control_*.json')):
   x=read(path);verify(x['key'],x['plaintext'],x['ciphertext']);characters+=sum(map(len,x['plaintext']));keys+=1
+  if x['key']['model']=='M1':scalings.append(dict(kind='full_key_control',file=path.name,**scaling_check(x['key'],x['plaintext'],x['ciphertext'])))
+ # The SAT companion's two supplied-key controls used separate fixed seeds.
+ for case in range(2):
+  seed=1167040000+case;k=draw(seed,'M1');rng=random.Random(seed);pt=[[rng.randrange(27) for _ in range(n)] for n in L];ct=emit(k,pt);verify(k,pt,ct);characters+=1027;keys+=1;scalings.append(dict(kind='SAT_full_key_control',seed=seed,**scaling_check(k,pt,ct)))
  outputs=[];prefixes=[]
  for path in sorted((G/'outputs').glob('*.raw.json')):
   if 'eye' in path.name.lower():continue
@@ -57,6 +76,7 @@ def replay():
  fold=read(R/'LEDGER_FOLD1167.json');ledger=(ROOT/'notes/IDEAS.md').read_bytes();foldproof=[]
  for f in fold['files']:
   raw=subprocess.check_output(['git','show',f.get('source_commit',pins['start_commit'])+':'+f['path']]);assert hashlib.sha256(raw).hexdigest()==f['sha256'] and raw in ledger;foldproof.append(dict(path=f['path'],exact_payload_preserved=True))
+ write(R/'COORDINATE_SCALING_AUDIT1167.json',dict(status='PASS',rows=scalings,relations=sum(x['relations'] for x in scalings),characters=sum(x['characters'] for x in scalings),Eye_content_reads=0,no_solver_changed=True))
  write(R/'REPLAY1167.json',dict(status='PASS',fresh_cases=rows,recovered_synthetic_outputs=outputs,prefixes=prefixes,keys_independently_reencrypted=keys,physical_characters=characters,historical_pins_preserved=len(pins['files']),ledger_folds=foldproof,Eye_content_reads=0,Eye_seed_replays='Completed and authenticated inside authorizedStage4 only; closeout uses its retained compact pins.'))
  clock('stage5_replay_complete',physical_characters=characters,keys=keys)
 
@@ -105,6 +125,8 @@ The conditioning is the same sequential allowed-colour 901-node opening/mask/for
 The scorer exactly authenticates A27 v3 rule **cc6867808a675554dfbcc516044727363b94fe4041ea63567a3fab7da863dd69**, its historical table and both public training hashes. Before fresh plants or grades, ORIENTATION_SELECTOR1167 freezes the M1 reflection a→26−a, sigma'[x]=sigma[78−x], d'[a]=−d[26−a]. Synthetic selection takes the larger frozen score among orientations respecting supplied naming/crib. On the eyes both scores are report-only. Every orientation is physically re-encrypted before use. There is no post-grade tuning.
 
 Historical naming-only plant seed **1164100000**: {benchmark} The1164CP-SAT result is **CAPPED at600s**. The initial frontier encoding also capped at598.016s. This exposed synthetic benchmark earns no fresh owner-gate credit.
+
+The same M1 law has a further exact coordinate identity recorded before any Eye access in COORDINATE_SCALING1167. Multiply glyph coordinates by 28, the inverse of 3 modulo 83, and put r[a]=(28*d[a]−a) modulo83. The legal successor domain becomes the consecutive integers 1–56. Every known-coordinate transition then satisfies the ordinary integer equation delta=r[previous letter]+next letter, whose right side is 1–82 and needs no modular carry. This offers a smaller future integer encoding. It changes no solver or result here and supplies no measured recovery or forecast.
 
 ## Fresh crib ladder and gate
 
@@ -165,7 +187,8 @@ NEXT: {NEXT}
  else:text+=entries
  ledger.write_text(text.rstrip()+'\n')
  summary=f"Step1167ZSUCC:8completeoracles,2faults,mutant,4full-keycontrolsPASS;K1164={finalK['status']}@{finalK.get('seconds')}s;L*={lad['Lstar']};gate={gate['status']};Eye={eye['route']};readable={readable}."
- mp=ROOT/'data/research-map.json';data=read(mp);node=next(n for n in data['nodes'] if n['id']=='copy-structure-admission-1163');node['observed']+=' '+summary;node['limits']+=' Successor exactness is validated on finite controls; naming-only recovery is not an unknown-key gate. Prefix caps and time-limited comparisons remain UNKNOWN. Unknown-reader source-name permutations are not98%source recovery.';node['next']=NEXT;node['revisitWhen']='A fresh naming-supplied successor method recovers full practice texts before moving to unknown coordinates and a recovery gate.';node['evidence'].extend([dict(label='ZSUCC successor decoder and recovery ladder',path='notes/ZSUCC_20261107.md'),dict(label='ZSUCC frozen Eye horizon comparisons',path='results/zsucc_1167_20261107/EYE_VERDICTS1167.json')]);
+ mp=ROOT/'data/research-map.json';data=read(mp);node=next(n for n in data['nodes'] if n['id']=='copy-structure-admission-1163');node['observed']=node['observed'].split(' Step1167ZSUCC:')[0]+' '+summary;node['limits']+=' Successor exactness is validated on finite controls; naming-only recovery is not an unknown-key gate. Prefix caps and time-limited comparisons remain UNKNOWN. Unknown-reader source-name permutations are not98%source recovery.';node['next']=NEXT;node['revisitWhen']='A fresh naming-supplied successor method recovers full practice texts before moving to unknown coordinates and a recovery gate.';node['evidence'].extend([dict(label='ZSUCC successor decoder and recovery ladder',path='notes/ZSUCC_20261107.md'),dict(label='ZSUCC frozen Eye horizon comparisons',path='results/zsucc_1167_20261107/EYE_VERDICTS1167.json')]);
+ data['history']=[dict(date='2026-11-07',summary=summary)]+[h for h in data.get('history',[]) if not h.get('summary','').startswith('Step1167ZSUCC:')]
  if isinstance(data.get('latest'),dict):data['latest']['summary']=summary
  write(mp,data)
  (ROOT/'README.md').write_text(f'''# Noita Eye Messages
