@@ -1,0 +1,277 @@
+{
+  "binary": {
+    "bytes": 346800,
+    "path": "generated/tc2_1165/e1",
+    "sha256": "13af1b5b83d4aac046cdd78277da5fd0391dc5773357deafb7c2ef6e2e06a153"
+  },
+  "blinding": "Separate input/answer files and procedural single-executor sealing; no OS-level or independent-human blindness claimed.",
+  "build": {
+    "bytes": 1272,
+    "path": "results/tc2dec_1165_20261107/BUILD_E1_1165.json",
+    "sha256": "49ba6cb40a1e272dc626e050348599b4322f9bf0b4719d888035874004324066"
+  },
+  "caps": {
+    "R_plant0": 900,
+    "TC4comparison": 900,
+    "control": 120,
+    "control_rerun": 600,
+    "ladder": 600
+  },
+  "counts": {
+    "bytes": 2759,
+    "path": "results/tc2dec_1165_20261107/COUNTS1165.json",
+    "sha256": "4e21cf571d1a71dfcc3977d00cf6666525dfdfd87fe05e78c4ee3f8a2f8af13e"
+  },
+  "implementation": [
+    {
+      "bytes": 14111,
+      "path": "scripts/tc2_1165_e1.cpp",
+      "sha256": "d2f6e99a0a576ec816d02a4a87bf401019e100026dde4090c26a48389150ab39"
+    },
+    {
+      "bytes": 11217,
+      "path": "scripts/tc2_1165_cnf.py",
+      "sha256": "568adf2d64d04a4494f449e39fa9984a4508015ab3f2eec37551f7b96fec4696"
+    },
+    {
+      "bytes": 2838,
+      "path": "scripts/tc2_1165_common.py",
+      "sha256": "263498766bf39efa845729288a667bb38af277e2c4813b855da5f1e3a2580756"
+    },
+    {
+      "bytes": 3062,
+      "path": "scripts/tc2_1165_models.py",
+      "sha256": "fb28f4bf20a3b5346cc59236c07854990e0ad7c9f5dd35641678e2319c1b49ff"
+    },
+    {
+      "bytes": 2926,
+      "path": "scripts/tc2_1165_source.py",
+      "sha256": "35680a142f6f90fb5a3fd9be7db8f53db2940aa0325657950edbca01dcdaf3ee"
+    },
+    {
+      "bytes": 2030,
+      "path": "scripts/tc2_1165_runner.py",
+      "sha256": "20c6c47d39d7bcd804858c9ce2fdedd1245a7080ddf0c3806691c9f9fc77e15e"
+    },
+    {
+      "bytes": 557,
+      "path": "scripts/tc2_1165_worker.py",
+      "sha256": "446d6dcbe768da077722623ae32ac6484d3e9476cd331d9ca47b6d27befb367f"
+    },
+    {
+      "bytes": 4858,
+      "path": "scripts/tc2_1165_limit.py",
+      "sha256": "b63d5ecb7d3a160dc2682affd5b8ded5010a7a5ac9e85d34cb02f0002887d45a"
+    },
+    {
+      "bytes": 15413,
+      "path": "scripts/tc2_1165_campaign.py",
+      "sha256": "11d3b383bf1affa4e97e2c032e74219a6ee41cde8f09d8989b1871a7ab3ea585"
+    },
+    {
+      "bytes": 1464,
+      "path": "scripts/tc2_1165_readability.py",
+      "sha256": "436b67436b1d02e0cccfa02b9a489760b8354ff39d28529559e18ae2ee3e3cd9"
+    },
+    {
+      "bytes": 3133,
+      "path": "scripts/n1x995_source.py",
+      "sha256": "285610e45b49d582dbfa1bce8f26d4f4c4602899a9caaf06f2cf6ca0aa308f82"
+    },
+    {
+      "bytes": 3981,
+      "path": "scripts/n1x995_nulls.py",
+      "sha256": "f1c7f173916181c5d9cb0047cdc59ca8e3ee73583f6db563a11ea947a90de694"
+    },
+    {
+      "bytes": 4310,
+      "path": "scripts/kc1152_models.py",
+      "sha256": "fa281fb0547798e0610fc82bd515fbc3b35889fe4359673739dd6f090fe3ca7b"
+    },
+    {
+      "bytes": 4847,
+      "path": "scripts/lfn981_null_kernel.cpp",
+      "sha256": "8c839fda1df45b95fcb9128424f4b3a4e7b047c21d52cbc9b016c4731776a356"
+    },
+    {
+      "bytes": 1631,
+      "path": "scripts/lfn981_null_detect.cpp",
+      "sha256": "3a7c2c62dc7c626ec26f8af905704779dce389f84d1723d6218f81800a4d2084"
+    }
+  ],
+  "key_prior": "Independent uniform legal even endpoints via insertion-polynomial sampling and no-double rejection; independent uniform83label naming.",
+  "memory": {
+    "child_hard_GiB": 6,
+    "monitor": "libproc own child only; retry once then self_report fallback; no setrlimit",
+    "own_child_guard_MiB": 5632,
+    "z3_managed_MiB": 5000
+  },
+  "model": "TC2 fixed83cycle, reader3a, T0identity, canonical0/2even insertion swaps per other letter, exactno-double, free83label naming, emissionbeforeupdate, resetperbody",
+  "null_binary": {
+    "bytes": 53728,
+    "path": "generated/tc2_1165/null995.dylib",
+    "sha256": "73407f9072ced06fe7eb6fa424f78a7cdc578f2e3f59a4a3e071b1e1e9eaeacb"
+  },
+  "null_law": "Unchanged904/759 strict parent null: histograms, openings/forks, no doubles, all detected parent isomorphs/borders and planted source-copy pairs preserved. No new seed substituted.",
+  "owner_rule": ">=1007/1027 correct and all residuals certified by selected/planted legal keys re-encrypting respective texts exactly to identical ciphertext. Exact required if plaintext uniqueness proved. Fresh gate>=3/4;3/4marginal; both matched nulls emit no readable text.",
+  "race": {
+    "bytes": 570,
+    "path": "results/tc2dec_1165_20261107/RACE1165.json",
+    "sha256": "c5269d6781c4f47669ee8cd9839c0fb402c4abcb37bcf74182ac6809441bfcad"
+  },
+  "radius": 2,
+  "readability": {
+    "bytes": 1735,
+    "path": "results/tc2dec_1165_20261107/READABILITY1165.json",
+    "sha256": "dd10a5b88cf8b4ff7f2084ee6ad475b27dbd85b54d7c8fad63faa88bb404d831"
+  },
+  "rung_order": [
+    "K",
+    "A",
+    "N",
+    "OPEN_L24",
+    "OPEN_L12",
+    "R"
+  ],
+  "rungs": {
+    "A": "Naming and complete plaintext supplied; actions unknown.",
+    "K": "Known key plus complete plaintext; exact physical control.",
+    "N": "Naming supplied; actions and all plaintext unknown.",
+    "OPEN_L12": "Only min(12,bodyopeninglength) shared-opening plaintext characters supplied; naming unknown.",
+    "OPEN_L24": "Only min(24,bodyopeninglength) shared-opening plaintext characters supplied; naming unknown.",
+    "R": "Ciphertext only; naming/actions/plaintext unknown."
+  },
+  "runner_up": "CNF",
+  "schedule": "Two numerical children at most. Both plants run even when one walls. Winner precedes runner-up; runner-up used only on capped rungs. Matched nulls run for candidate-powered rungs first; remaining nulls and capped-rung comparisons receive remaining stage2time. Every unrun call is enumerated. Leftover time after stage4 goes to synthetic fallback, never a second Eye fit.",
+  "seeds": {
+    "Eye_parent_null_seeds": [
+      1165300000,
+      1165300001,
+      1165300002,
+      1165300003
+    ],
+    "books": [
+      {
+        "book": 30300,
+        "characters": 177402,
+        "collapsed_sha256": "f17030f91ef336cb1b0208759fd3935f9c434a813b763df4523aab3e5f24f766",
+        "normalized_sha256": "693edf708bf6476f3705784373ec6b8541ec6ea340652af40baeffcd5d55b346",
+        "raw_sha256": "22af1d128db0010a814007e445691302b78dda4047689b0960c887c92b5fb82c",
+        "title": "Orphans of the Storm\r",
+        "url": "https://www.gutenberg.org/cache/epub/30300/pg30300.txt"
+      },
+      {
+        "book": 30301,
+        "characters": 637599,
+        "collapsed_sha256": "f327d0e3d7cc7906fb39ad4c46268f20fc4afd17a6adff7efabfd0b339172e8b",
+        "normalized_sha256": "db91846f8a9fef5796b8748dbb6b01a84dd162894553ef5862ed196008714c37",
+        "raw_sha256": "01413721277f86da8bd927ff299930edf98ccee288632fb156d18d4f8c197fb4",
+        "title": "The Side Of The Angels: A Novel\r",
+        "url": "https://www.gutenberg.org/cache/epub/30301/pg30301.txt"
+      },
+      {
+        "book": 30302,
+        "characters": 601639,
+        "collapsed_sha256": "0e02832e0929a25c9ebdd0b0d256355314a5c4410624ee07678936a4a9ffdb18",
+        "normalized_sha256": "7bf7d33a60132d841f276a3448469e1454b6cabb6ef0170b8640c09537c83f84",
+        "raw_sha256": "fda8315e97caed39779e5bb4421bacfe1adf2441af6509b0162198b8395e2053",
+        "title": "The Benefactress\r",
+        "url": "https://www.gutenberg.org/cache/epub/30302/pg30302.txt"
+      },
+      {
+        "book": 30303,
+        "characters": 178231,
+        "collapsed_sha256": "1dc596a2e47f9b8eb4b539b2706945d7c0008c0e15dc3f486b432e8c7e2e00b4",
+        "normalized_sha256": "e9304c6c1a66b3b5c79beb8bf0c6d5f64f0ae31c2b1a9710cd52993bc443c21f",
+        "raw_sha256": "05f89c85c44223d72617a69efbadebc04ead0a9f7a623ebd4695c1d4f59ad937",
+        "title": "The Passing of Ku Sui\r",
+        "url": "https://www.gutenberg.org/cache/epub/30303/pg30303.txt"
+      },
+      {
+        "book": 30304,
+        "characters": 50290,
+        "collapsed_sha256": "9807163d37b9f5e1cc425db78525c6dc29b6e296c7f0cb1acb40387266e9e0c4",
+        "normalized_sha256": "828ddba22a64764a75fbed767628bd8c86da2ca3f141fbe58fe66c1f12e96d25",
+        "raw_sha256": "0353a7bdd004e96b52385b51b6e6d9c407b95c254342cbc7f3b5d8814d708250",
+        "title": "Psichopath\r",
+        "url": "https://www.gutenberg.org/cache/epub/30304/pg30304.txt"
+      },
+      {
+        "book": 30306,
+        "characters": 473275,
+        "collapsed_sha256": "be8e57087baf9d63f35cb6dd7cbaf0f9366cb39e9f55ca27cc422d13eb22b5f1",
+        "normalized_sha256": "8a5fbe237cbad39df472470d3f85c8b05a6915bae1c012162bb6bd9d62008875",
+        "raw_sha256": "0fe34c0aa7c384573162f62a1e9b88824442192092abcbf2601e8e5ebeab1e9a",
+        "title": "Religion & Sex: Studies in the Pathology of Religious Development\r",
+        "url": "https://www.gutenberg.org/cache/epub/30306/pg30306.txt"
+      }
+    ],
+    "freshness_inventory": {
+      "bytes": 495602,
+      "path": "generated/tc2_1165/freshness.json",
+      "sha256": "f2c7e3eddc282fa42f2d9a0aca6ebc32c596bbe0bc6e9e0335f4f3a587160e2a"
+    },
+    "gate_null_seeds": [
+      1165450000,
+      1165450001,
+      1165450002,
+      1165450003
+    ],
+    "gate_seeds": [
+      1165400000,
+      1165400001,
+      1165400002,
+      1165400003
+    ],
+    "lane": 2,
+    "metadata_blobs": 292,
+    "origin_main": "9a90b3ed3917a71ef8b32515116c2c12631b335f",
+    "pilot_null_seeds": [
+      1165150000,
+      1165150001
+    ],
+    "pilot_seeds": [
+      1165100000,
+      1165100001
+    ],
+    "rejected": [
+      {
+        "book": 30305,
+        "reason": ""
+      }
+    ],
+    "reserved_ids": [
+      30300,
+      30301,
+      30302,
+      30303,
+      30304,
+      30306
+    ],
+    "roles": {
+      "gate": [
+        30302,
+        30303,
+        30304,
+        30306
+      ],
+      "pilot": [
+        30300,
+        30301
+      ]
+    },
+    "scope": "All reachable safe committed reservation versions, including available1151\u20131164. In-flight uncommitted reservations unavailable; forbidden other-task metadata excluded without opening.",
+    "start": "2026-11-07T04:23:10+00:00",
+    "status": "RESERVED_BEFORE_PLANTS",
+    "step": 1165
+  },
+  "selection": "First complete legal SAT key. No language guidance. Every key physically re-encrypts exactly. All plant/null outputs for a rung sealed before grading.",
+  "source": "Pure pinned n1x995 source: shared-opening natural corpus windows, nine lengths and18declared copied-window pairs; artificial seams disclosed; not unrestricted independent prose.",
+  "stage2_deadline_seconds": 7800,
+  "stage3_deadline_seconds": 9000,
+  "status": "FROZEN_BEFORE_SYNTHETIC_PLANTS",
+  "threads_per_solver": 1,
+  "utc": "2026-11-07T04:34:27.119891+00:00",
+  "winner": "E1",
+  "workers": 2
+}

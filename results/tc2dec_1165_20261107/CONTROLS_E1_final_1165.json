@@ -1,0 +1,456 @@
+{
+  "fault_premises": [
+    "At reset identical source letter must emit identical glyph.",
+    "Exact no-double rule forbids adjacent equal glyphs for every next source letter."
+  ],
+  "faults": [
+    {
+      "case": 0,
+      "expected": "UNSAT",
+      "receipts": [
+        {
+          "attempt": 0,
+          "cap_seconds": 120.0,
+          "engine": "E1",
+          "input": {
+            "bytes": 174,
+            "path": "generated/tc2_1165/inputs/E1_final_fault0_120.json",
+            "sha256": "fadd0cd0f3d5d22e5e40f614c1aa32c9c74a9fa69cac401ef7e0c2516d2c93e4"
+          },
+          "log": {
+            "bytes": 68,
+            "path": "generated/tc2_1165/tmp/E1_final_fault0_120_0.log",
+            "sha256": "924914929c19aa73a56027321b771a2173b498dde54ba30b96bc19202a4fd79c"
+          },
+          "memory_cap_bytes": 5905580032,
+          "monitor": "libproc",
+          "output": {
+            "bytes": 1110,
+            "path": "generated/tc2_1165/outputs/E1_final_fault0_120.json",
+            "sha256": "13baa5e46539a977ec2adbd66bd2d44d013c0bb24548853006e9089b9b1483a3"
+          },
+          "peak_rss_bytes": 442368,
+          "reaped": true,
+          "reason": null,
+          "returncode": 0,
+          "samples": 1,
+          "seconds": 0.41776099998969585,
+          "self_report_peak_bytes": 0,
+          "short_reads": 0,
+          "status": "UNSAT",
+          "tag": "E1_final_fault0_120",
+          "wait4_ru_maxrss_bytes": 31866880,
+          "wall_seconds": 0.4161936670425348
+        }
+      ],
+      "status": "UNSAT"
+    },
+    {
+      "case": 1,
+      "expected": "UNSAT",
+      "receipts": [
+        {
+          "attempt": 0,
+          "cap_seconds": 120.0,
+          "engine": "E1",
+          "input": {
+            "bytes": 150,
+            "path": "generated/tc2_1165/inputs/E1_final_fault1_120.json",
+            "sha256": "d8166fee80904de46b1b22e9ae102d35bce617cecabf8b0b65f0fd42fcd3315a"
+          },
+          "log": {
+            "bytes": 68,
+            "path": "generated/tc2_1165/tmp/E1_final_fault1_120_0.log",
+            "sha256": "2377849cf540882c2769f993b080010d2226572b9e02a4a04795bdd5102947a0"
+          },
+          "memory_cap_bytes": 5905580032,
+          "monitor": "libproc",
+          "output": {
+            "bytes": 749,
+            "path": "generated/tc2_1165/outputs/E1_final_fault1_120.json",
+            "sha256": "d53ed5d0024119c23add718856c9aaf3539743006bb6839f41e79243c4af3eb1"
+          },
+          "peak_rss_bytes": 442368,
+          "reaped": true,
+          "reason": null,
+          "returncode": 0,
+          "samples": 1,
+          "seconds": 0.45313495898153633,
+          "self_report_peak_bytes": 0,
+          "short_reads": 0,
+          "status": "UNSAT",
+          "tag": "E1_final_fault1_120",
+          "wait4_ru_maxrss_bytes": 12451840,
+          "wall_seconds": 0.45161616598488763
+        }
+      ],
+      "status": "UNSAT"
+    },
+    {
+      "case": 2,
+      "expected": "SAT",
+      "receipts": [
+        {
+          "attempt": 0,
+          "cap_seconds": 120.0,
+          "engine": "E1",
+          "input": {
+            "bytes": 179,
+            "path": "generated/tc2_1165/inputs/E1_final_fault2_120.json",
+            "sha256": "8fc85cbfe23686ff3f494aefd6f4c02a09f9687f19041876c538f5af103669a8"
+          },
+          "log": {
+            "bytes": 64,
+            "path": "generated/tc2_1165/tmp/E1_final_fault2_120_0.log",
+            "sha256": "e718c8ee8faeb51ea59d22223cea65a95127b8a00d211165e824e9e05f7722f6"
+          },
+          "memory_cap_bytes": 5905580032,
+          "monitor": "libproc",
+          "output": {
+            "bytes": 1925,
+            "path": "generated/tc2_1165/outputs/E1_final_fault2_120.json",
+            "sha256": "d682f6136df88c7d0eb88585ff4577fb9387d074860ad979023c5a713d0ac028"
+          },
+          "peak_rss_bytes": 442368,
+          "reaped": true,
+          "reason": null,
+          "returncode": 0,
+          "samples": 1,
+          "seconds": 0.4183356669964269,
+          "self_report_peak_bytes": 0,
+          "short_reads": 0,
+          "status": "SAT",
+          "tag": "E1_final_fault2_120",
+          "wait4_ru_maxrss_bytes": 41435136,
+          "wall_seconds": 0.4168543330160901
+        }
+      ],
+      "status": "SAT"
+    }
+  ],
+  "literal_mutant_witness": {
+    "T": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      [
+        2,
+        0,
+        1,
+        3,
+        4
+      ]
+    ],
+    "plaintext": [
+      [
+        1,
+        1
+      ]
+    ],
+    "q": [
+      2,
+      1,
+      0,
+      3,
+      4
+    ]
+  },
+  "peak_rss_bytes": 46989312,
+  "rows": [
+    {
+      "attempts": [
+        {
+          "expected_keys": 1,
+          "passed": true,
+          "receipt": {
+            "attempt": 0,
+            "cap_seconds": 120.0,
+            "engine": "E1",
+            "input": {
+              "bytes": 579,
+              "path": "generated/tc2_1165/inputs/E1_final_control0_120.json",
+              "sha256": "42ac9d208e21fbbe74fdb27c89e81a16cb32c47341aa0dd135fbe7381bf0b44a"
+            },
+            "log": {
+              "bytes": 64,
+              "path": "generated/tc2_1165/tmp/E1_final_control0_120_0.log",
+              "sha256": "ced112a0ffa29a408cc492eed70298dd70ef9fa24131a1bb26fd35b88b57ae75"
+            },
+            "memory_cap_bytes": 5905580032,
+            "monitor": "libproc",
+            "output": {
+              "bytes": 2125,
+              "path": "generated/tc2_1165/outputs/E1_final_control0_120.json",
+              "sha256": "0f5514ecefb55e874cef0ddbe2fdb87b1720269acb28241c054f89c41130a6ef"
+            },
+            "peak_rss_bytes": 32489472,
+            "reaped": true,
+            "reason": null,
+            "returncode": 0,
+            "samples": 2,
+            "seconds": 0.8224759169970639,
+            "self_report_peak_bytes": 0,
+            "short_reads": 0,
+            "status": "SAT",
+            "tag": "E1_final_control0_120",
+            "wait4_ru_maxrss_bytes": 41697280,
+            "wall_seconds": 0.8204454169608653
+          },
+          "returned_keys": 1
+        }
+      ],
+      "case": 0,
+      "mode": "full",
+      "n": 4,
+      "passed": true,
+      "tuples": 144
+    },
+    {
+      "attempts": [
+        {
+          "expected_keys": 1,
+          "passed": true,
+          "receipt": {
+            "attempt": 0,
+            "cap_seconds": 120.0,
+            "engine": "E1",
+            "input": {
+              "bytes": 378,
+              "path": "generated/tc2_1165/inputs/E1_final_control1_120.json",
+              "sha256": "ba5a081a4d42f039b7b617a4d8817d35479e5879003efdfea8ebdafc8e6051f2"
+            },
+            "log": {
+              "bytes": 62,
+              "path": "generated/tc2_1165/tmp/E1_final_control1_120_0.log",
+              "sha256": "c0c699a81122ef54e4480db58bdc3ac2f4550bf3c26c7a2791c8049ab55d3d46"
+            },
+            "memory_cap_bytes": 5905580032,
+            "monitor": "libproc",
+            "output": {
+              "bytes": 2169,
+              "path": "generated/tc2_1165/outputs/E1_final_control1_120.json",
+              "sha256": "17008dfb792eb3148b8d50992945f2f56728c7cb1dd05cfa390a11b681d67791"
+            },
+            "peak_rss_bytes": 442368,
+            "reaped": true,
+            "reason": null,
+            "returncode": 0,
+            "samples": 1,
+            "seconds": 0.36598358396440744,
+            "self_report_peak_bytes": 0,
+            "short_reads": 0,
+            "status": "SAT",
+            "tag": "E1_final_control1_120",
+            "wait4_ru_maxrss_bytes": 45088768,
+            "wall_seconds": 0.364336708036717
+          },
+          "returned_keys": 1
+        }
+      ],
+      "case": 1,
+      "mode": "none",
+      "n": 4,
+      "passed": true,
+      "tuples": 144
+    },
+    {
+      "attempts": [
+        {
+          "expected_keys": 1,
+          "passed": true,
+          "receipt": {
+            "attempt": 0,
+            "cap_seconds": 120.0,
+            "engine": "E1",
+            "input": {
+              "bytes": 615,
+              "path": "generated/tc2_1165/inputs/E1_final_control2_120.json",
+              "sha256": "6e8204382af385e4213a9583821072f684a06b303b1142f5619c7910fd010ab8"
+            },
+            "log": {
+              "bytes": 65,
+              "path": "generated/tc2_1165/tmp/E1_final_control2_120_0.log",
+              "sha256": "12f28463fcb8f8870afc402f3d7ed66554adfa40cc03a3441228bccf8683fd9c"
+            },
+            "memory_cap_bytes": 5905580032,
+            "monitor": "libproc",
+            "output": {
+              "bytes": 2233,
+              "path": "generated/tc2_1165/outputs/E1_final_control2_120.json",
+              "sha256": "e7a3cc796dd68e381806a02cd5938b7063bc1c799f4934c72f1ff1d53bbb8ef5"
+            },
+            "peak_rss_bytes": 442368,
+            "reaped": true,
+            "reason": null,
+            "returncode": 0,
+            "samples": 1,
+            "seconds": 0.4046167499618605,
+            "self_report_peak_bytes": 0,
+            "short_reads": 0,
+            "status": "SAT",
+            "tag": "E1_final_control2_120",
+            "wait4_ru_maxrss_bytes": 43974656,
+            "wall_seconds": 0.40309549996163696
+          },
+          "returned_keys": 1
+        }
+      ],
+      "case": 2,
+      "mode": "full",
+      "n": 5,
+      "passed": true,
+      "tuples": 2880
+    },
+    {
+      "attempts": [
+        {
+          "expected_keys": 1,
+          "passed": true,
+          "receipt": {
+            "attempt": 0,
+            "cap_seconds": 120.0,
+            "engine": "E1",
+            "input": {
+              "bytes": 462,
+              "path": "generated/tc2_1165/inputs/E1_final_control3_120.json",
+              "sha256": "c5fa8bc8522f44ea47174392ff593c41492dd2926f057aedbfe18903ada5e0d4"
+            },
+            "log": {
+              "bytes": 65,
+              "path": "generated/tc2_1165/tmp/E1_final_control3_120_0.log",
+              "sha256": "ec57aa2e5e432b8d8e136b0f5b91bfe9b1d7325b6a4be00e1bbecb77ba13b778"
+            },
+            "memory_cap_bytes": 5905580032,
+            "monitor": "libproc",
+            "output": {
+              "bytes": 2240,
+              "path": "generated/tc2_1165/outputs/E1_final_control3_120.json",
+              "sha256": "26ccacafd18af54ce62f691e439f85b4316c65d35544326ac2172f833b6cbb75"
+            },
+            "peak_rss_bytes": 442368,
+            "reaped": true,
+            "reason": null,
+            "returncode": 0,
+            "samples": 1,
+            "seconds": 0.3643379170098342,
+            "self_report_peak_bytes": 0,
+            "short_reads": 0,
+            "status": "SAT",
+            "tag": "E1_final_control3_120",
+            "wait4_ru_maxrss_bytes": 46989312,
+            "wall_seconds": 0.362793333013542
+          },
+          "returned_keys": 1
+        }
+      ],
+      "case": 3,
+      "mode": "two",
+      "n": 5,
+      "passed": true,
+      "tuples": 2880
+    },
+    {
+      "attempts": [
+        {
+          "expected_keys": 1,
+          "passed": true,
+          "receipt": {
+            "attempt": 0,
+            "cap_seconds": 120.0,
+            "engine": "E1",
+            "input": {
+              "bytes": 651,
+              "path": "generated/tc2_1165/inputs/E1_final_control4_120.json",
+              "sha256": "d2cf96bff8febf3a67959e4a6cd3a7bcbd6742e584eba18f88bcdf9563a355bb"
+            },
+            "log": {
+              "bytes": 64,
+              "path": "generated/tc2_1165/tmp/E1_final_control4_120_0.log",
+              "sha256": "e44ec2625721002445c134ed50b566d60da6f410cd7812d7dfb644a294c57d01"
+            },
+            "memory_cap_bytes": 5905580032,
+            "monitor": "libproc",
+            "output": {
+              "bytes": 2297,
+              "path": "generated/tc2_1165/outputs/E1_final_control4_120.json",
+              "sha256": "7d31ec229928243b2bba0b189e1b09f4fa2bad7a1e8087e5b252e7ded167bf5e"
+            },
+            "peak_rss_bytes": 442368,
+            "reaped": true,
+            "reason": null,
+            "returncode": 0,
+            "samples": 1,
+            "seconds": 0.42766075005056337,
+            "self_report_peak_bytes": 0,
+            "short_reads": 0,
+            "status": "SAT",
+            "tag": "E1_final_control4_120",
+            "wait4_ru_maxrss_bytes": 43352064,
+            "wall_seconds": 0.42613037495175377
+          },
+          "returned_keys": 1
+        }
+      ],
+      "case": 4,
+      "mode": "full",
+      "n": 6,
+      "passed": true,
+      "tuples": 47520
+    },
+    {
+      "attempts": [
+        {
+          "expected_keys": 1,
+          "passed": true,
+          "receipt": {
+            "attempt": 0,
+            "cap_seconds": 120.0,
+            "engine": "E1",
+            "input": {
+              "bytes": 651,
+              "path": "generated/tc2_1165/inputs/E1_final_control5_120.json",
+              "sha256": "482c5cb4b1a9ad88fcba70dcf30595f0a5b277f67f5f96e3fba6d5067c1936c4"
+            },
+            "log": {
+              "bytes": 64,
+              "path": "generated/tc2_1165/tmp/E1_final_control5_120_0.log",
+              "sha256": "376c5a6906b28568c1778c0e2cd9ea8f943c4f3c7414c894838144dfa3b589f9"
+            },
+            "memory_cap_bytes": 5905580032,
+            "monitor": "libproc",
+            "output": {
+              "bytes": 2293,
+              "path": "generated/tc2_1165/outputs/E1_final_control5_120.json",
+              "sha256": "9bef7530dd3357f58ad1d82758a287bd9be1d2030f2b9de33ebc7c4df161312f"
+            },
+            "peak_rss_bytes": 442368,
+            "reaped": true,
+            "reason": null,
+            "returncode": 0,
+            "samples": 1,
+            "seconds": 0.4498339159763418,
+            "self_report_peak_bytes": 0,
+            "short_reads": 0,
+            "status": "SAT",
+            "tag": "E1_final_control5_120",
+            "wait4_ru_maxrss_bytes": 42876928,
+            "wall_seconds": 0.4481036660145037
+          },
+          "returned_keys": 1
+        }
+      ],
+      "case": 5,
+      "mode": "full",
+      "n": 6,
+      "passed": true,
+      "tuples": 47520
+    }
+  ],
+  "seconds": 4.575647666992154,
+  "solver_seconds": 4.12414045992773,
+  "status": "PASS"
+}

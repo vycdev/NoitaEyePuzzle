@@ -16,6 +16,7 @@ import time
 
 
 def wrapped(fd, script, args):
+    os.environ['TC2_1165_REPORT_FD']=str(fd)
     def report(*_):
         try:
             os.write(fd, (str(resource.getrusage(resource.RUSAGE_SELF).ru_maxrss)+'\n').encode())

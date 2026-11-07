@@ -31,7 +31,7 @@ def defs(path, names, ns):
     exec(compile(ast.Module(body=nodes,type_ignores=[]),path,'exec'),ns)
 def clock(stage, **extra):
     now = dt.datetime.now(dt.timezone.utc)
-    row = dict(stage=stage, utc=now.isoformat(), awake_seconds=(now-START).total_seconds(), deadline=DEADLINE.isoformat(), numerical_workers=1, **extra)
+    row = dict(stage=stage, utc=now.isoformat(), awake_seconds=(now-START).total_seconds(), deadline=DEADLINE.isoformat(), numerical_workers_limit=2, **extra)
     with (R/'CLOCK1165.jsonl').open('a') as f: f.write(json.dumps(row,sort_keys=True)+'\n')
     print(json.dumps(row),flush=True)
     assert now < DEADLINE, 'HARD_3_5_HOUR_CAP'

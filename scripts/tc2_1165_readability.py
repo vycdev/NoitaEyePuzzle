@@ -9,7 +9,10 @@ defs('scripts/m74g_1014_v3.py',['features','independent_features'],globals())
 def prepare():
     old=read(ROOT/'results/marathon84_1073_20261105/SCORER1073.json')
     for row in old['training']:
-        src=ROOT/row['pin']['path'];assert pin(src)==row['pin'];shutil.copyfile(src,G/f'books/TRAIN{row["book"]}.txt')
+        src=ROOT/row['pin']['path']
+        if not src.exists():src=Path('/Users/vycdev/code/NoitaEyePuzzle')/row['pin']['path']
+        assert src.stat().st_size==row['pin']['bytes'] and hashlib.sha256(src.read_bytes()).hexdigest()==row['pin']['sha256']
+        shutil.copyfile(src,G/f'books/TRAIN{row["book"]}.txt')
     model();assert pin(G/'lm27.npy')['sha256']==old['table']['sha256']
     text=(G/'books/TRAIN11.txt').read_text();pt=[[ABC.index(c) for c in text[1000+sum(L[:b]):1000+sum(L[:b+1])]] for b in range(9)]
     x=features(pt);y=independent_features(pt)

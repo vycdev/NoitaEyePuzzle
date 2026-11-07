@@ -11,6 +11,10 @@
 #include <string>
 #include <vector>
 #include <sys/resource.h>
+#include <sys/time.h>
+#include <signal.h>
+#include <unistd.h>
+#include <cstdlib>
 using J=nlohmann::json;
 using namespace z3;
 using Clock=std::chrono::steady_clock;
@@ -19,7 +23,12 @@ using VV=std::vector<VI>;
 struct Node {expr x; std::vector<expr> after; int known; Node(expr x_,std::vector<expr> a_,int k):x(x_),after(a_),known(k){}};
 static int defect(const VI&p){std::vector<bool>seen(p.size());int c=0;for(unsigned i=0;i<p.size();i++)if(!seen[i]){c++;for(int j=i;!seen[j];j=p[j])seen[j]=true;}return int(p.size())-c;}
 static VV canonical(VI p){VV t;for(int j=int(p.size())-1;j>0;j--)if(p[j]!=j){int i=std::find(p.begin(),p.end(),j)-p.begin();if(i>=j)throw std::runtime_error("canonical endpoint");std::swap(p[i],p[j]);t.push_back({i,j});}std::reverse(t.begin(),t.end());return t;}
+static int report_fd=-1;
+static void self_report(int){struct rusage u{};getrusage(RUSAGE_SELF,&u);char b[40];unsigned long long z=u.ru_maxrss;int j=38;b[j]='\n';do{b[--j]='0'+z%10;z/=10;}while(z);write(report_fd,b+j,39-j);}
 int main(int argc,char**argv){
+  if(const char* hb=getenv("TC2_1165_CHILD_SELF_REPORT");hb&&std::string(hb)=="1"){
+    report_fd=atoi(getenv("TC2_1165_REPORT_FD"));signal(SIGALRM,self_report);struct itimerval t{};t.it_value.tv_usec=50000;t.it_interval.tv_sec=2;setitimer(ITIMER_REAL,&t,nullptr);
+  }
   if(argc!=3)return 2;
   bool as_limit=false, data_limit=false; // macOS: own-child libproc supervisor, no setrlimit.
   auto start=Clock::now();auto elapsed=[&](){return std::chrono::duration<double>(Clock::now()-start).count();};

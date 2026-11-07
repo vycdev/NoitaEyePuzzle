@@ -41,7 +41,7 @@ def count():
         counts=[len(known&set(group)) for group in fork_nodes];nonfork=len(known)-sum(counts)
         price=-nonfork*math.log10(27)-sum(sum(math.log10(27-j) for j in range(k)) for k in counts)
         value=math.log10(N)+lgp+price
-        rows.append(dict(rung=label,unique_crib_trie_cells=len(known),body_crib_cells=sum(min(length,v) for v in OPEN),log10_crib_match=price,log10_iid_expected_classes=math.log10(N)+1027*math.log10(27/83),log10_opening_conditioned_expected_classes=value,classification='IDENTIFIABLE_COUNTING_LABEL' if value<=-6 else 'LEGALITY_ONLY' if value>0 else 'BELOW_ONE_NOT_SIX_LOG_ADMITTED',graded_recovery=value<=0))
+        rows.append(dict(rung=label,unique_crib_trie_cells=len(known),body_crib_cells=sum(min(length,v) for v in OPEN),log10_crib_match=price,log10_iid_expected_classes=math.log10(N)+1027*math.log10(27/83)-sum(min(length,v) for v in OPEN)*math.log10(27),log10_iid_without_crib=math.log10(N)+1027*math.log10(27/83),log10_opening_conditioned_expected_classes=value,classification='IDENTIFIABLE_COUNTING_LABEL' if value<=-6 else 'LEGALITY_ONLY' if value>0 else 'BELOW_ONE_NOT_SIX_LOG_ADMITTED',graded_recovery=value<=0))
     write(R/'COUNTS1165.json',dict(status='PASS',radius=2,mechanical_bits=math.log2(M),naming_bits=math.log2(math.factorial(83)),allowed_endpoints_per_letter=per,trie_cells=cells,fork_sizes=forks,log10_fixed_key_conditioned_probability=lgp,rows=rows,reduced_census=census,permutations=perms,proof='Same1154conditional law: root27/83; each distinct non-root trie cell27/82, distinct sibling corrections(27-j)/(82-j). Specified crib letters cost1/27 per nonfork and1/(27)_k per known sibling group. All-finite-source named maps are singleton via0^t and a0^t probes. Linearity of expectation does not prove unique finite plaintext or solver power.',pins=[pin(ROOT/'scripts/tc1154_conditioning.py'),pin(ROOT/'scripts/kc1152_k0count.py')]))
     clock('stage1_count_checkpoint',rows=rows)
 
@@ -59,31 +59,32 @@ def expected(ct,crib,n):
     return out,tuples
 
 def controls(engine):
+    tagengine=os.environ.get('TC2_CONTROL_TAG',engine)
     clock('stage1_controls_before',engine=engine);rows=[];start=time.monotonic()
     for i,(n,mode) in enumerate([(4,'full'),(4,'none'),(5,'full'),(5,'two'),(6,'full'),(6,'full')]):
         key=uniform_key(1165000100+i,n,2,2);pt=[[0]*n,[1]+[0]*n,[0,1,1,0,1,0]*2];ct=physical(pt,key['T'],key['q'],n,2);crib=pt if mode=='full' else [r[:2] if mode=='two' else [] for r in pt]
         want,tuples=expected(ct,crib,n);attempts=[]
         for cap in (120,600):
-            got,rec=child(engine,dict(n=n,a=2,radius=2,ciphertext=ct,crib=crib,enumerate_all=True,cap=cap,batch=4),f'{engine}_control{i}_{cap}')
+            got,rec=child(engine,dict(n=n,a=2,radius=2,ciphertext=ct,crib=crib,enumerate_all=True,cap=cap,batch=4),f'{tagengine}_control{i}_{cap}')
             passed=got['status']=='SAT' and got.get('complete') and set(map(sig,got['keys']))==want
             for k in got['keys']:assert legal(k['T'],n,2,2) and physical(k['plaintext'],k['T'],k['q'],n,2)==ct
             attempts.append(dict(passed=passed,expected_keys=len(want),returned_keys=len(got['keys']),receipt=rec))
             if got['status']!='CAPPED':break
         rows.append(dict(case=i,n=n,mode=mode,tuples=tuples,passed=passed,attempts=attempts))
         if not passed:
-            write(R/f'CONTROLS_{engine}_1165.json',dict(status='CAPPED' if got['status']=='CAPPED' else 'FAILED_CONTROL',rows=rows));return
+            write(R/f'CONTROLS_{tagengine}_1165.json',dict(status='CAPPED' if got['status']=='CAPPED' else 'FAILED_CONTROL',rows=rows));return
     faults=[]
     for i,p in enumerate([dict(ciphertext=[[0],[1]],crib=[[0],[0]]),dict(ciphertext=[[0,0]],crib=[[1,1]]),dict(ciphertext=[[0,0]],crib=[[1,1]],disable_no_double=True)]):
         want='SAT' if i==2 else 'UNSAT';attempts=[]
         for cap in (120,600):
-            got,rec=child(engine,dict(n=5,a=2,radius=2,cap=cap,**p),f'{engine}_fault{i}_{cap}');attempts.append(rec)
+            got,rec=child(engine,dict(n=5,a=2,radius=2,cap=cap,**p),f'{tagengine}_fault{i}_{cap}');attempts.append(rec)
             if got['status']!='CAPPED':break
         assert got['status']==want,(engine,i,got)
         for k in got['keys']:assert legal(k['T'],5,2,2,disabled=i==2) and physical(k['plaintext'],k['T'],k['q'],5,2)==p['ciphertext']
         faults.append(dict(case=i,status=got['status'],expected=want,receipts=attempts))
     literal=dict(T=[list(range(5)),[2,0,1,3,4]],q=[2,1,0,3,4],plaintext=[[1,1]])
     assert physical(literal['plaintext'],literal['T'],literal['q'],5,2)==[[0,0]] and not legal(literal['T'],5,2,2) and legal(literal['T'],5,2,2,disabled=True)
-    write(R/f'CONTROLS_{engine}_1165.json',dict(status='PASS',rows=rows,faults=faults,seconds=time.monotonic()-start,solver_seconds=sum(x['receipt']['seconds'] for r in rows for x in r['attempts'])+sum(x['seconds'] for r in faults for x in r['receipts']),peak_rss_bytes=max(max(x['receipt']['peak_rss_bytes'],x['receipt']['wait4_ru_maxrss_bytes']) for r in rows for x in r['attempts']),fault_premises=['At reset identical source letter must emit identical glyph.','Exact no-double rule forbids adjacent equal glyphs for every next source letter.'],literal_mutant_witness=literal))
+    write(R/f'CONTROLS_{tagengine}_1165.json',dict(status='PASS',rows=rows,faults=faults,seconds=time.monotonic()-start,solver_seconds=sum(x['receipt']['seconds'] for r in rows for x in r['attempts'])+sum(x['seconds'] for r in faults for x in r['receipts']),peak_rss_bytes=max(max(x['receipt']['peak_rss_bytes'],x['receipt']['wait4_ru_maxrss_bytes']) for r in rows for x in r['attempts']),fault_premises=['At reset identical source letter must emit identical glyph.','Exact no-double rule forbids adjacent equal glyphs for every next source letter.'],literal_mutant_witness=literal))
     clock('stage1_controls_checkpoint',engine=engine,status='PASS')
 if __name__=='__main__':
     if sys.argv[1]=='count':count()

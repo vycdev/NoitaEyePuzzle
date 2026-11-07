@@ -1,0 +1,103 @@
+{
+  "allowed_endpoints_per_letter": 5606956,
+  "fork_sizes": [
+    2,
+    3,
+    3,
+    2,
+    3
+  ],
+  "log10_fixed_key_conditioned_probability": -443.0178528139949,
+  "mechanical_bits": 582.8884442621392,
+  "naming_bits": 413.8993006704089,
+  "permutations": 46230,
+  "pins": [
+    {
+      "bytes": 5738,
+      "path": "scripts/tc1154_conditioning.py",
+      "sha256": "266563fababe117af3801d511bd2ed6c0bc096782b508675b5dc38dda5362918"
+    },
+    {
+      "bytes": 4461,
+      "path": "scripts/kc1152_k0count.py",
+      "sha256": "91e8e91ef28967e13494bbac9fca72b7c7ac9acdbf5ccb00dd4d1d835ed6ade8"
+    }
+  ],
+  "proof": "Same1154conditional law: root27/83; each distinct non-root trie cell27/82, distinct sibling corrections(27-j)/(82-j). Specified crib letters cost1/27 per nonfork and1/(27)_k per known sibling group. All-finite-source named maps are singleton via0^t and a0^t probes. Linearity of expectation does not prove unique finite plaintext or solver power.",
+  "radius": 2,
+  "reduced_census": [
+    {
+      "a": 1,
+      "ball": 3,
+      "legal": 2,
+      "n": 3
+    },
+    {
+      "a": 1,
+      "ball": 12,
+      "legal": 9,
+      "n": 4
+    },
+    {
+      "a": 1,
+      "ball": 36,
+      "legal": 30,
+      "n": 5
+    },
+    {
+      "a": 2,
+      "ball": 86,
+      "legal": 66,
+      "n": 6
+    },
+    {
+      "a": 2,
+      "ball": 176,
+      "legal": 146,
+      "n": 7
+    },
+    {
+      "a": 2,
+      "ball": 323,
+      "legal": 281,
+      "n": 8
+    }
+  ],
+  "rows": [
+    {
+      "body_crib_cells": 0,
+      "classification": "IDENTIFIABLE_COUNTING_LABEL",
+      "graded_recovery": true,
+      "log10_crib_match": 0.0,
+      "log10_iid_expected_classes": -200.81960454399342,
+      "log10_iid_without_crib": -200.81960454399342,
+      "log10_opening_conditioned_expected_classes": -142.9548422790404,
+      "rung": "R",
+      "unique_crib_trie_cells": 0
+    },
+    {
+      "body_crib_cells": 91,
+      "classification": "IDENTIFIABLE_COUNTING_LABEL",
+      "graded_recovery": true,
+      "log10_crib_match": -31.47361239530955,
+      "log10_iid_expected_classes": -331.0737070824613,
+      "log10_iid_without_crib": -200.81960454399342,
+      "log10_opening_conditioned_expected_classes": -174.42845467434995,
+      "rung": "OPEN_L12",
+      "unique_crib_trie_cells": 22
+    },
+    {
+      "body_crib_cells": 151,
+      "classification": "IDENTIFIABLE_COUNTING_LABEL",
+      "graded_recovery": true,
+      "log10_crib_match": -60.1008876784893,
+      "log10_iid_expected_classes": -416.95553293200055,
+      "log10_iid_without_crib": -200.81960454399342,
+      "log10_opening_conditioned_expected_classes": -203.0557299575297,
+      "rung": "OPEN_L24",
+      "unique_crib_trie_cells": 42
+    }
+  ],
+  "status": "PASS",
+  "trie_cells": 918
+}
