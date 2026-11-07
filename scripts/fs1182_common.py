@@ -56,7 +56,10 @@ def child(script,args,cap,tag,memory=6*1024**3):
  with log.open('w') as f:p=subprocess.run([PY,str(ROOT/'scripts/fs1182_limit.py'),'--cap',str(cap),'--memory',str(memory),'--mode','libproc','--receipt',str(rp),'--',str(ROOT/script),*map(str,args)],stdout=f,stderr=subprocess.STDOUT)
  row=read(rp)|dict(tag=tag,log=pin(log),receipt=pin(rp),supervisor_returncode=p.returncode)
  with _lock:
-  with (R/'CHILDREN1182.jsonl').open('a') as f:f.write(json.dumps(row,sort_keys=True)+'\n')
+  journal=R/'CHILDREN1182.jsonl';part=1
+  while journal.exists() and journal.stat().st_size>800000:
+   part+=1;journal=R/f'CHILDREN1182_{part:03d}.jsonl'
+  with journal.open('a') as f:f.write(json.dumps(row,sort_keys=True)+'\n')
  return row
 
 def checkpoint(label):
