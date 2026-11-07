@@ -40,11 +40,12 @@ def replay(name,key,sigma,pt,config=None):
   out.append(rr)
  return out
 def main():
- clock('stage5_replay_start');rows=[];cells=0;prefixes=0
+ clock('stage5_replay_start');rows=[];cells=0;prefixes=0;solver_caps=[]
  for sp in sorted(R.glob('SEAL_*.json')):
   s=read(sp);assert pin(ROOT/s['input']['path'])==s['input'];op=s['output']
   if op is None:continue
   assert pin(ROOT/op['path'])==op;o=read(ROOT/op['path']);ip=read(ROOT/s['input']['path']);cfg=ip.get('config');ct=ip['ct']
+  if o['status']=='CAPPED' or ip.get('first_death') and o['status']=='UNSAT' and o.get('first_death_cell') is None:solver_caps.append(dict(output=op['path'],status=o['status'],bracket=o.get('first_death_bracket')))
   if o['status']=='SAT':
    rr=replay(ip['name'],o['key'],o['sigma'],o['plaintext'],cfg);assert rr==ct;count=sum(map(len,rr));cells+=count;rows.append(dict(output=op['path'],cells=count,status='PASS',kind='returnedSAT'))
   if o.get('prefix_witness'):
@@ -68,6 +69,6 @@ def main():
  children=[json.loads(s) for p in R.glob('CHILDREN1176*.jsonl') for s in p.read_text().splitlines()];assert all(r['reaped'] for r in children);faults=[r for r in children if r['reason']=='MONITOR_FAULT'];caps=[r for r in children if r['reason'] in ('MEMORY','TIME') and not r['tag'].startswith('preflight')]
  old=read(ROOT/'results/marathon101_1175_20261107/DECODER_FREEZE1175.json');assert all(pin(p['path'])==p for p in old['code'])
  frozen=read(R/'DECODER_FREEZE1176.json');assert all(pin(p['path'])==p for p in frozen['code']);assert frozen['binary'] is None or pin(frozen['binary']['path'])==frozen['binary']
- write(R/'REPLAY1176.json',dict(status='PASS',returned_keys=len(rows),cells=cells,prefix_boundary_keys=prefixes,rows=rows,plants=plants,children_before_replay=len(children),all_reaped=True,peak_rss_bytes=max(x['peak_rss_bytes'] for x in children if not x['tag'].startswith('preflight')),scientific_caps=len(caps),monitor_faults=len(faults),historical_frozen_pins_unchanged=True,implementation='Separate literal rank ordering, phase clocks and body chart arithmetic; no production forward routine used.'))
+ write(R/'REPLAY1176.json',dict(status='PASS',returned_keys=len(rows),cells=cells,prefix_boundary_keys=prefixes,rows=rows,plants=plants,children_before_replay=len(children),all_reaped=True,peak_rss_bytes=max(x['peak_rss_bytes'] for x in children if not x['tag'].startswith('preflight')),scientific_caps=len(caps)+len(solver_caps),monitor_caps=caps,solver_caps=solver_caps,monitor_faults=len(faults),historical_frozen_pins_unchanged=True,implementation='Separate literal rank ordering, phase clocks and body chart arithmetic; no production forward routine used.'))
  clock('stage5_replay_complete',keys=len(rows),cells=cells)
 if __name__=='__main__':main()
