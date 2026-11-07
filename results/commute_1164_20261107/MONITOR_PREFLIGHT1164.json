@@ -1,0 +1,109 @@
+{
+  "children": [
+    {
+      "attempt": 0,
+      "cap_seconds": 10.0,
+      "command": [
+        "/Users/vycdev/eyeloop/venv/bin/python",
+        "/Users/vycdev/code/NoitaEyePuzzle/scripts/m99_1163_dummy.py",
+        "small"
+      ],
+      "last_errno": 0,
+      "log": {
+        "bytes": 467,
+        "path": "generated/cm1164/logs/preflight_small_0.log",
+        "sha256": "ba81266aaab6924807e011112dd9a70f19c76b9201170b729d929409503acf85"
+      },
+      "max_consecutive_faults": 0,
+      "memory_cap_bytes": 6442450944,
+      "mode": "libproc",
+      "peak_rss_bytes": 231555072,
+      "reaped": true,
+      "reason": "EXIT",
+      "receipt": {
+        "bytes": 497,
+        "path": "generated/cm1164/logs/preflight_small_0.monitor.json",
+        "sha256": "8341f2f4ad766e8ad6c50cc449480ae30a09672a92908d4ce2fd845ca02eeeec"
+      },
+      "returncode": 0,
+      "seconds": 3.1320033330121078,
+      "self_report": null,
+      "successful_libproc_samples": 8,
+      "supervisor_returncode": 0,
+      "tag": "preflight_small",
+      "wait4_rss_bytes": 231555072,
+      "wait4_ru_maxrss": 231555072
+    },
+    {
+      "attempt": 0,
+      "cap_seconds": 15.0,
+      "command": [
+        "/Users/vycdev/eyeloop/venv/bin/python",
+        "/Users/vycdev/code/NoitaEyePuzzle/scripts/m99_1163_dummy.py",
+        "large"
+      ],
+      "last_errno": 0,
+      "log": {
+        "bytes": 473,
+        "path": "generated/cm1164/logs/preflight_large_0.log",
+        "sha256": "b6c2b14ed759b520887c27696d0977b9579714ae42548f8d13c3fa8cab427ff5"
+      },
+      "max_consecutive_faults": 0,
+      "memory_cap_bytes": 1073741824,
+      "mode": "libproc",
+      "peak_rss_bytes": 1122533376,
+      "reaped": true,
+      "reason": "MEMORY",
+      "receipt": {
+        "bytes": 503,
+        "path": "generated/cm1164/logs/preflight_large_0.monitor.json",
+        "sha256": "8bfb7c9773ab7bb6f2184314df9a1d7212b2dc7cfcfbf6c3e04f62843135d499"
+      },
+      "returncode": -9,
+      "seconds": 11.88135720801074,
+      "self_report": null,
+      "successful_libproc_samples": 31,
+      "supervisor_returncode": 124,
+      "tag": "preflight_large",
+      "wait4_rss_bytes": 1122533376,
+      "wait4_ru_maxrss": 1122533376
+    },
+    {
+      "attempt": 0,
+      "cap_seconds": 3.0,
+      "command": [
+        "/Users/vycdev/eyeloop/venv/bin/python",
+        "/Users/vycdev/code/NoitaEyePuzzle/scripts/m99_1163_dummy.py",
+        "sleep"
+      ],
+      "last_errno": 0,
+      "log": {
+        "bytes": 465,
+        "path": "generated/cm1164/logs/preflight_sleep_0.log",
+        "sha256": "bfd000bfb2becfd76f3d9a648777ed4a3dc94214548c542e02533c9e2174cf28"
+      },
+      "max_consecutive_faults": 0,
+      "memory_cap_bytes": 6442450944,
+      "mode": "libproc",
+      "peak_rss_bytes": 13090816,
+      "reaped": true,
+      "reason": "TIME",
+      "receipt": {
+        "bytes": 495,
+        "path": "generated/cm1164/logs/preflight_sleep_0.monitor.json",
+        "sha256": "75a1eb82013f500fae1c635e2f032b9177278fe4186cea76891b64c31ba5190d"
+      },
+      "returncode": -9,
+      "seconds": 3.3825706250499934,
+      "self_report": null,
+      "successful_libproc_samples": 10,
+      "supervisor_returncode": 124,
+      "tag": "preflight_sleep",
+      "wait4_rss_bytes": 13090816,
+      "wait4_ru_maxrss": 13090816
+    }
+  ],
+  "external_process_tools": false,
+  "rlimits": false,
+  "status": "PASS"
+}
