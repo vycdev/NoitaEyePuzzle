@@ -1,0 +1,48 @@
+{
+  "before_any_gate_case": true,
+  "books": "reserved indices4..7, unused in recovery development",
+  "code": [
+    {
+      "bytes": 7701,
+      "path": "scripts/m100_1169_named.py",
+      "sha256": "892b4d3c9dc4a519f4b9aa7d6ce1122f6090c8843efc81cdba0dae102f768817"
+    },
+    {
+      "bytes": 8268,
+      "path": "scripts/m100_1169_models.py",
+      "sha256": "6d3bd55d7c858ae2cbd942c9ed439e8d1a917c056ad3482a7d23ce7aa8267de2"
+    },
+    {
+      "bytes": 3942,
+      "path": "scripts/m100_1169_priority_gate.py",
+      "sha256": "111d70b13c673c0f57605d2274921715cd22810e99638500563f9a8a22f51587"
+    },
+    {
+      "bytes": 4688,
+      "path": "scripts/m100_1169_limit.py",
+      "sha256": "aea8b30ae52778dd2ceb571a6d33e57c6abdbdff3a7b7b5a3ab02d4a338a1d70"
+    }
+  ],
+  "design": "TOFFOLI19",
+  "gate_cap_seconds": 600,
+  "gate_stop": "2026-11-07T10:46:48+00:00",
+  "model_selection_caps_unchanged": true,
+  "null_seeds": [
+    1169450000,
+    1169450001,
+    1169450002,
+    1169450003
+  ],
+  "rung": "C12",
+  "sealing": "All8first-run outputs snapshotted and sealed before any accuracy grade. Single-executor procedural separation, not OS/human blindness.",
+  "seeds": [
+    1169400000,
+    1169400001,
+    1169400002,
+    1169400003
+  ],
+  "selected_from_completed_frozen_ladder": true,
+  "source_cap_seconds": 120,
+  "stage3_priority": true,
+  "success": ">=3/4at>=1007/1027, legal joint residual equivalence, exact re-encryption, all4strict nulls UNSAT as a conservative unreadable certificate"
+}

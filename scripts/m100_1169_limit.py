@@ -22,6 +22,13 @@ def main():
     if len(sys.argv)>1 and sys.argv[1]=='--self-child':
         selfrun(float(sys.argv[2]),int(sys.argv[3]),sys.argv[4],sys.argv[5],sys.argv[6:]);return
     p=argparse.ArgumentParser();p.add_argument('--cap',type=float,required=True);p.add_argument('--memory',type=int,required=True);p.add_argument('--mode',choices=['libproc','self'],required=True);p.add_argument('--receipt',required=True);p.add_argument('command',nargs=argparse.REMAINDER);a=p.parse_args()
+    # Execution queue only: wait before launching a numerical child. No sampler,
+    # solver, model or per-child search cap changes. The in-flight R rung completes.
+    pending=Path(__file__).resolve().parents[1]/'generated/m100_1169/priority_gate_pending.json'
+    queued=time.monotonic()
+    while pending.exists() and 'gate_' not in Path(a.receipt).name and 'ladder_TOFFOLI19_R_' not in Path(a.receipt).name:
+        time.sleep(.5)
+    queue_wait=time.monotonic()-queued
     cmd=a.command[1:] if a.command[0]=='--' else a.command
     selfreport=a.receipt+'.self.json';Path(selfreport).unlink(missing_ok=True)
     command=[sys.executable,*cmd] if a.mode=='libproc' else [sys.executable,__file__,'--self-child',str(a.cap),str(a.memory),selfreport,*cmd]
@@ -52,7 +59,7 @@ def main():
     if selfdata:peak=max(peak,selfdata['peak_rss_bytes']);reason=reason or selfdata['reason']
     waitrss=int(usage.ru_maxrss)*(1 if sys.platform=='darwin' else 1024);peak=max(peak,waitrss)
     if peak>a.memory and reason!='MONITOR_FAULT':reason='MEMORY'
-    receipt=dict(reason=reason or ('EXIT' if child.returncode==0 else 'CHILD_ERROR'),returncode=child.returncode,seconds=time.monotonic()-tick,cap_seconds=a.cap,memory_cap_bytes=a.memory,peak_rss_bytes=peak,wait4_ru_maxrss=usage.ru_maxrss,wait4_rss_bytes=waitrss,reaped=True,successful_libproc_samples=samples,max_consecutive_faults=max_faults,last_errno=last_errno,self_report=selfdata,command=command)
+    receipt=dict(queue_wait_seconds=queue_wait,reason=reason or ('EXIT' if child.returncode==0 else 'CHILD_ERROR'),returncode=child.returncode,seconds=time.monotonic()-tick,cap_seconds=a.cap,memory_cap_bytes=a.memory,peak_rss_bytes=peak,wait4_ru_maxrss=usage.ru_maxrss,wait4_rss_bytes=waitrss,reaped=True,successful_libproc_samples=samples,max_consecutive_faults=max_faults,last_errno=last_errno,self_report=selfdata,command=command)
     Path(a.receipt).write_text(json.dumps(receipt,indent=2)+'\n');print('OWN_CHILD_LIMIT',json.dumps(receipt),flush=True)
     sys.exit(0 if receipt['reason']=='EXIT' else 124)
 if __name__=='__main__':main()

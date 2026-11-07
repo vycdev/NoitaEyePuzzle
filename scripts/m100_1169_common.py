@@ -11,7 +11,7 @@ for p in (G, R, G/'tmp', G/'cache', G/'books', G/'logs', G/'pinned', G/'inputs',
 (G/'.gitignore').write_text('*\n')
 for k in ('OMP_NUM_THREADS','OPENBLAS_NUM_THREADS','MKL_NUM_THREADS','VECLIB_MAXIMUM_THREADS','NUMEXPR_NUM_THREADS','BLIS_NUM_THREADS','RAYON_NUM_THREADS'):
     os.environ[k] = '1'
-os.environ.update(TMPDIR=str(G/'tmp'),TMP=str(G/'tmp'),TEMP=str(G/'tmp'),XDG_CACHE_HOME=str(G/'cache'),PYTHONDONTWRITEBYTECODE='1')
+os.environ.update(TMPDIR=str(G/'tmp'),TMP=str(G/'tmp'),TEMP=str(G/'tmp'),XDG_CACHE_HOME=str(G/'cache'),CLANG_MODULE_CACHE_PATH=str(G/'cache/clang'),PYTHONDONTWRITEBYTECODE='1')
 sys.set_int_max_str_digits(500000)
 import ast, collections, datetime as dt, functools, hashlib, itertools, json, math, random, re, subprocess, time
 PY = '/Users/vycdev/eyeloop/venv/bin/python'
