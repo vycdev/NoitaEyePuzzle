@@ -1,3 +1,13 @@
+<!-- BEGIN_DAILY_STEP1180 -->
+## Daily summary — November 7, 2026, step 1180
+
+We tested a puzzle clock that takes a different reusable step after each letter.
+It passed the small checks, but its full practice searches ran out of time; fixing every step made it too rigid.
+A second design shifted the letter positions and recovered every character in all four fresh recovery tests.
+The real Eye messages were impossible under that fixed design, and the planned random survival target was missed.
+No readable Eye text appeared, and the next task is to build a program that looks ahead across several letter steps.
+<!-- END_DAILY_STEP1180 -->
+
 <!-- BEGIN_DAILY_STEP1176 -->
 ## Daily summary — November 7, 2026, step 1176
 
@@ -26518,3 +26528,65 @@ The complete TOFFOLI19 A27 opening menu finished at 4,096/4,096 UNSAT for both r
 |2026-11-07|1|STERN17 should survive unusually long if its exact schedules explain the eyes.|Fresh R gate where needed; exact first death and24matched controls.|NOTHING: NO_EXCESS; finite Eye UNSAT.|Fresh R gate PASS, 4/4 exact, all4nullsUNSAT; Eye death159; rank counts{'equal': 0, 'greater': 12, 'less': 12, 'total': 24}; pooled{'max': 234, 'median': 160.0, 'min': 93}. [Report](PHASEWIDE_20261107.md)|
 |2026-11-07|1|PROUHET13 should survive unusually long if its exact schedules explain the eyes.|Fresh R gate where needed; exact first death and24matched controls.|NOTHING: NO_EXCESS; finite Eye UNSAT.|Fresh R gate PASS, 4/4 exact, all4nullsUNSAT; Eye death172; rank counts{'equal': 2, 'greater': 8, 'less': 14, 'total': 24}; pooled{'max': 231, 'median': 166.0, 'min': 97}. [Report](PHASEWIDE_20261107.md)|
 |2026-11-07|1|Widened PROUHET schedules should let random strings survive250cells and retain exact naming-hidden recovery.|Two preregistered synthetic development families, complete decoder controls, fresh ladder/gate and one final Eye call.|NOTHING for the finite Eye family; random-survival target missed.|441.578781paid bits; iid8{'exact': 8, 'max': 199, 'median': 184.0, 'min': 166, 'target': 250, 'target_met': False}; L*=R; gatePASS [1027, 1027, 1027, 1027]; EyeUNSAT@255; extra81. [Report](PHASEWIDE_20261107.md)|
+
+
+<!-- FOLDED1180 step1178_IDEAS_ROWS.md 67e414800044b9c7704bb76f37566bc951826d1017d1cc685b29e4d0d6aa83a0 -->
+# Step1178 — owned pending Tier1 rows
+
+POLEGATE powered C8 and passed the equal-budget owner gate marginally with 3 of four exact texts and 4 UNSAT nulls. No readable Eye text appeared; the mandatory menu controls exceeded45minutes, and frozen legality results retain their stated finite-budget limits.
+
+|Hypothesis|Expected observation / test|Result|Numerical evidence|
+|---|---|---|---|
+|POLEFIX17 hidden naming at R|Two fresh continuous-prose plants plus equal-budget matched nulls if powered|UNCLEAR for puzzle solution; WALL|[None, None]; caps900s|
+|POLEFIX17 hidden naming at C8|Two fresh continuous-prose plants plus equal-budget matched nulls if powered|UNCLEAR for puzzle solution; POWERED|[1027, 1027]; caps600s|
+|POLEFIX17 hidden naming at C6|Two fresh continuous-prose plants plus equal-budget matched nulls if powered|UNCLEAR for puzzle solution; WALL|[None, None]; caps600s|
+|Equal-budget POLEFIX17 owner recovery gate|Freeze before generation; seal8outputs before grading|PASS_MARGINAL; synthetic calibration|3/4; [None, 1027, 1027, 1027]; nulls['UNSAT', 'UNSAT', 'UNSAT', 'UNSAT']|
+|Sound nonbranching POLEFIX17 menu filter|Inherited propagation and injection matching; true cribs plus64wrong cribs|Prerequisite passes; no cipher SIGNAL|4/4true; 42/64survivors; 2.818007s/entry|
+|Frozen1172opening menu under gated POLEFIX17|Equal decoys and2freshparentmenus|UNCLEAR; no readable text|{'decoy': {'full_calls': 0, 'prefilter_UNSAT': 0, 'total': 3362, 'verdicts': {'UNRUN': 3362}}, 'parent0': {'full_calls': 0, 'prefilter_UNSAT': 0, 'total': 256, 'verdicts': {'UNRUN': 256}}, 'parent1': {'full_calls': 0, 'prefilter_UNSAT': 0, 'total': 256, 'verdicts': {'UNRUN': 256}}, 'real': {'full_calls': 0, 'prefilter_UNSAT': 0, 'total': 3362, 'verdicts': {'UNRUN': 3362}}}|
+|Exact full free-naming POLEFIX17 Eye legality|900s Eye plus2parent/2opening/2iid; censored first-death ranks|UNCLEAR at capped horizons; exact UNSAT scoped only to stated model|[('eye', 'CAPPED'), ('parent0', 'CAPPED'), ('parent1', 'CAPPED'), ('conditioned0', 'CAPPED'), ('conditioned1', 'CAPPED'), ('iid0', 'CAPPED'), ('iid1', 'CAPPED')]|
+
+[Full report](../POLEGATE_20261107.md)
+
+
+
+<!-- FOLDED1180 step1179_IDEAS_ROWS.md 968d59916c9f0bf20eb441dd4769cacc53c5b0d17decb51820baf570cf0ef075 -->
+# Step 1179 pending Tier 1 rows
+
+Hypothesis | Expected observation | Test | Result | Numerical receipt
+---|---|---|---|---
+Form-with-blanks public opening skeleton under gated TOFFOLI19 C12 | A readable legal decode of all nine bodies, with real SAT excess over decoys | Frozen new form menu, equal-count unigram decoys and strict parent nulls | UNCLEAR | {"decoy":{"CAPPED":0,"SAT":0,"UNRUN":431,"UNSAT":593},"parent0":{"CAPPED":0,"SAT":0,"UNRUN":0,"UNSAT":1024},"parent1":{"CAPPED":0,"SAT":0,"UNRUN":0,"UNSAT":1024},"real":{"CAPPED":0,"SAT":0,"UNRUN":0,"UNSAT":1024}}; notes/FORMGATE_20261107.md
+Form-with-blanks public opening skeleton under gated POLEFIX17 C8 | A readable legal decode of all nine bodies, with real SAT excess over decoys | Frozen new form menu, equal-count unigram decoys and strict parent nulls | UNCLEAR | {"decoy":{"CAPPED":0,"SAT":0,"UNRUN":639,"UNSAT":385},"parent0":{"CAPPED":0,"SAT":0,"UNRUN":0,"UNSAT":48},"parent1":{"CAPPED":0,"SAT":0,"UNRUN":0,"UNSAT":48},"real":{"CAPPED":0,"SAT":0,"UNRUN":639,"UNSAT":385}}; notes/FORMGATE_20261107.md
+Fixed shared padding in this form bank under the two prefix models | Equal letters at a shared clock must encrypt equally | Compare the frozen space at cell3 in E1/W2 with cached glyphs62/75; no new fit | NOTHING | 1024/1024 new forms contradict a necessary injectivity condition; results/formgate_1179_20261107/PREFILTER_DIAGNOSTIC1179.json
+
+The run built 1,024 new exact-tree form openings from five authored personas and compared them with 1,024 unigram decoys and strict parent nulls under both gated decoders. No readable Eye text appeared; capped and unrun calls remain unknown, and the POLEFIX17 remainder has an unsubmitted future-job draft.
+
+
+
+<!-- FOLDED1180 step1181_IDEAS_ROWS.md 64a16d84ed541c916963e22620e331096a29d39231f45f029097bba00ab604fc -->
+All fourteen designs reproduced the required copy pattern, but none recovered enough hidden letters to earn an Eye trial. Both flexible routing designs admitted all random test strings through 1,027 cells while leaving the letter names ambiguous, and the other twelve designs hit their search caps.
+
+| Date / Tier / Proposal | Hypothesis and concrete test | Verdict and numbers |
+|---|---|---|
+|2026-11-07 / Tier1 /1181-TABLET16|Four remembered tablet orientations rotate and turn forward/back according to the previous pick; the new letter selects one of27 entries of the resulting83-coordinate order. Paid413.899modelbits; NEW_SCOPED_AXIS.|UNCLEAR: A1WITNESS; A28/8; A3UNKNOWN_CAPPED medianUNKNOWN;A4notreleased; noEyeimport/gatecredit. [Report](MARATHON102_20261107.md)|
+|2026-11-07 / Tier1 /1181-BELL24|A four-bell row is changed at the adjacent place selected by the source letter; its place-weight order selects27of83 outputs. Paid413.899modelbits; NEW_SCOPED_AXIS.|UNCLEAR: A1WITNESS; A28/8; A3UNKNOWN_CAPPED medianUNKNOWN;A4notreleased; noEyeimport/gatecredit. [Report](MARATHON102_20261107.md)|
+|2026-11-07 / Tier1 /1181-KNIGHT83|On an83-cell board, rank all landing squares by shortest knight distance from the current square; the letter selects one of27 ports and the destination is the new square. Paid413.899modelbits; NEW_SCOPED_AXIS.|UNCLEAR: A1WITNESS; A28/8; A3UNKNOWN_CAPPED medianUNKNOWN;A4notreleased; noEyeimport/gatecredit. [Report](MARATHON102_20261107.md)|
+|2026-11-07 / Tier1 /1181-XORSHIFT127|A7-bit xorshift state is changed by the plaintext; rank83 samples by its next xorshift word, and output the selected source coordinate. Paid413.899modelbits; EXTENSION.|UNCLEAR: A1WITNESS; A28/8; A3UNKNOWN_CAPPED medianUNKNOWN;A4notreleased; noEyeimport/gatecredit. [Report](MARATHON102_20261107.md)|
+|2026-11-07 / Tier1 /1181-LCGCARRY83|Emit17s+3a mod83; advance the internal carry by17s+a+1 mod83. Paid413.899modelbits; EXTENSION.|UNCLEAR: A1WITNESS; A28/8; A3UNKNOWN_CAPPED medianUNKNOWN;A4notreleased; noEyeimport/gatecredit. [Report](MARATHON102_20261107.md)|
+|2026-11-07 / Tier1 /1181-CUBE24|Use the24 proper cube orientations as remembered state; rank83 integer points by the transformed coordinate sum; source letters choose whole-cube rotations. Paid413.899modelbits; NEW_SCOPED_AXIS.|UNCLEAR: A1WITNESS; A28/8; A3UNKNOWN_CAPPED medianUNKNOWN;A4notreleased; noEyeimport/gatecredit. [Report](MARATHON102_20261107.md)|
+|2026-11-07 / Tier1 /1181-RUNOMETER4|The previous syllabic class selects one of four translated27-letter code sets; a fresh repeated line synchronizes after a reset. Paid413.899modelbits; EXTENSION.|UNCLEAR: A1WITNESS; A28/8; A3UNKNOWN_CAPPED medianUNKNOWN;A4notreleased; noEyeimport/gatecredit. [Report](MARATHON102_20261107.md)|
+|2026-11-07 / Tier1 /1181-TETRIS81|Four height-mod3 columns remember a drop skyline; each source letter chooses a column and drop height. The skyline induces a public83-coordinate order. Paid413.899modelbits; NEW_SCOPED_AXIS.|UNCLEAR: A1WITNESS; A28/8; A3UNKNOWN_CAPPED medianUNKNOWN;A4notreleased; noEyeimport/gatecredit. [Report](MARATHON102_20261107.md)|
+|2026-11-07 / Tier1 /1181-BRAILLE64|A six-dot remembered mask rotates and XORs the previous pick. Hamming-distance rank gives its83-coordinate output order. Paid413.899modelbits; NEW_SCOPED_AXIS.|UNCLEAR: A1WITNESS; A28/8; A3UNKNOWN_CAPPED medianUNKNOWN;A4notreleased; noEyeimport/gatecredit. [Report](MARATHON102_20261107.md)|
+|2026-11-07 / Tier1 /1181-JUGGLE20|One of20 legal three-ball occupancy states on six future beats advances by a letter-selected legal throw; its Hamming rank prints27of83 labels. Paid413.899modelbits; NEW_SCOPED_AXIS.|UNCLEAR: A1WITNESS; A28/8; A3UNKNOWN_CAPPED medianUNKNOWN;A4notreleased; noEyeimport/gatecredit. [Report](MARATHON102_20261107.md)|
+|2026-11-07 / Tier1 /1181-TURTLE8|Remember a signed-turn heading and use its odd modular multiplier and quadratic shift to print the source letter. Paid413.899modelbits; EXTENSION.|UNCLEAR: A1WITNESS; A28/8; A3UNKNOWN_CAPPED medianUNKNOWN;A4notreleased; noEyeimport/gatecredit. [Report](MARATHON102_20261107.md)|
+|2026-11-07 / Tier1 /1181-VORONOI27|The previous letter chooses one of27 board beacons; anisotropic squared-distance order chooses27of83 destination coordinates. Paid413.899modelbits; NEW_SCOPED_AXIS.|UNCLEAR: A1WITNESS; A28/8; A3UNKNOWN_CAPPED medianUNKNOWN;A4notreleased; noEyeimport/gatecredit. [Report](MARATHON102_20261107.md)|
+|2026-11-07 / Tier1 /1181-ROOKPORT1|An83-square rook router pays for27 distinct labelled destination ports at each preceding output square. Each route has a legal at-most-two-rook-step realization. Banks and body charts are arbitrary puzzle keys. Paid18019.722modelbits; EXTENSION.|UNCLEAR: A1WITNESS; A28/8; A3PASS median>1027; A4253/1027;LstarNone; noEyeimport/gatecredit. [Report](MARATHON102_20261107.md)|
+|2026-11-07 / Tier1 /1181-RUNOPORT2|A parallel-line variation router pays for27 distinct letter-labelled ports for every suffix of up to two preceding output coordinates, plus arbitrary body charts. Paid1156404.755modelbits; EXTENSION.|UNCLEAR: A1WITNESS; A28/8; A3PASS median>1027; A4257/1027;LstarNone; noEyeimport/gatecredit. [Report](MARATHON102_20261107.md)|
+
+
+
+<!-- LETTERPHASE1180_ROWS -->
+
+|Date|Tier|Hypothesis|Test|Verdict|Numbers and evidence|
+|---|---|---|---|---|---|
+|2026-11-07|1|Reusable letter-dependent phase steps make PROUHET less rigid while retaining exact hidden-name recovery.|Finite exact controls; exposed NH24/R and8iid+8conditioned horizons; one shrinkdiagnostic.|UNCLEAR: bounded LP power/pilot results, no LP Eye call.|440.899301bits; {"exact": 0, "median": null, "power_probe": false, "proceeds": false, "target": 250, "target_met": false}. [Report](LETTERPHASE_20261107.md)|
+|2026-11-07|1|Shared affine source shifts widen the early puzzle clock without losing Hall decoding.|Exact alias quotient, controls, fresh ladder/gate and one selected-family Eye call.|NOTHING: NO_EXCESS; only finite-model legality credit.|446.538783bits; AF pilot{"exact": 8, "median": 189.5, "power_probe": true, "proceeds": false, "target": 250, "target_met": false}; gatePASS [1027, 1027, 1027, 1027]; EyeUNSAT@271. [Report](LETTERPHASE_20261107.md)|
