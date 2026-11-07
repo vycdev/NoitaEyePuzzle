@@ -1,0 +1,65 @@
+{
+  "all_reaped": true,
+  "archived_draft_children": 32,
+  "compiler_temporary_caveat": "The initial native build commands inherited the shell TMPDIR rather than explicitly overriding it. Their transient compiler placement was not audited. Subsequent builds use this script with repository-local TMPDIR/TMP/TEMP/cache. All retained outputs are owned and local.",
+  "guard_bytes": 5905580032,
+  "hard_child_budget_bytes": 6442450944,
+  "maximum_child_rss_bytes": 227393536,
+  "maximum_numerical_workers": 2,
+  "monitor_faults": 0,
+  "preflight": {
+    "cases": [
+      {
+        "cap_seconds": 8.0,
+        "memory_cap_bytes": 1073741824,
+        "monitor": "libproc",
+        "peak_rss_bytes": 230473728,
+        "reaped": true,
+        "reason": null,
+        "returncode": 0,
+        "samples": 4,
+        "self_report_peak_bytes": 0,
+        "short_reads": 0,
+        "wait4_ru_maxrss_bytes": 230473728,
+        "wall_seconds": 1.7130034579895437
+      },
+      {
+        "cap_seconds": 10.0,
+        "memory_cap_bytes": 1073741824,
+        "monitor": "libproc",
+        "peak_rss_bytes": 1228521472,
+        "reaped": true,
+        "reason": "MEMORY",
+        "returncode": -9,
+        "samples": 2,
+        "self_report_peak_bytes": 0,
+        "short_reads": 0,
+        "wait4_ru_maxrss_bytes": 1228521472,
+        "wall_seconds": 0.4240414170199074
+      },
+      {
+        "cap_seconds": 3.0,
+        "memory_cap_bytes": 1073741824,
+        "monitor": "libproc",
+        "peak_rss_bytes": 20692992,
+        "reaped": true,
+        "reason": "TIME",
+        "returncode": -9,
+        "samples": 9,
+        "self_report_peak_bytes": 0,
+        "short_reads": 0,
+        "wait4_ru_maxrss_bytes": 20692992,
+        "wall_seconds": 3.4019651249982417
+      }
+    ],
+    "process_inventory": false,
+    "status": "PASS",
+    "uses_setrlimit": false
+  },
+  "process_inventory_or_other_process_intervention": false,
+  "remaining_helpers": 0,
+  "retained_call_children": 64,
+  "status": "PASS",
+  "total_solver_children": 96,
+  "uses_setrlimit": false
+}

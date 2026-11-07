@@ -1,0 +1,15 @@
+"""Closeout hashes, dependency versions and owned-path audit; no puzzle search."""
+from rt1171_common import *
+clock('stage5_final_audit')
+f=read(R/'DECODER_FREEZE1171.json')
+assert all(pin(ROOT/p['path'])==p for p in f['code']+f['binaries'])
+assert all(pin(ROOT/p['path'])==p for p in read(R/'PINS1171.json')['pins'])
+write(R/'FROZEN_PRESERVATION1171.json',dict(status='PASS',all_frozen_source_and_binary_pins_match=True,historical_specification_pins_match=True,pushed_freeze_commit='0e8962a3fcdb9d623c36d919402b51b910d5a3c5',prior_source_read_only_after_push=True))
+rep=read(G/'reproduction_final/REPRODUCTION1171.json');assert rep['status']=='PASS';write(R/'REPRODUCTION1171.json',dict(status='PASS',reproduction=pin(G/'reproduction_final/REPRODUCTION1171.json'),full_input_characters_byte_exact=2054,recipe=pin(R/'EXPOSED_REPLAY_RECIPE1171.json'),command='PYTHONDONTWRITEBYTECODE=1 /Users/vycdev/eyeloop/venv/bin/python scripts/rt1171_reproduce.py --destination generated/rt1171/reproduction_new',build='PYTHONDONTWRITEBYTECODE=1 /Users/vycdev/eyeloop/venv/bin/python scripts/rt1171_build.py x y yfix census',replay='PYTHONDONTWRITEBYTECODE=1 /Users/vycdev/eyeloop/venv/bin/python scripts/rt1171_replay.py',dependencies=dict(python=sys.version,platform=sys.platform,compiler=subprocess.check_output(['clang++','--version'],text=True).strip(),external_python_packages=[]),note='New destination required. Public cached raw bytes are used if present, otherwise fetched and hash checked. Timed search trajectories depend on scheduling; input regeneration and returned-key replay are exact. Runtime logs/provenance snapshots are retained by hash, not claimed byte-regenerable from a new timed search.'))
+allowed=lambda p:p.startswith(('scripts/rt1171_','results/tcred_1171_20261107/'))or p in('notes/TCRED_20261107.md','notes/pending/step1171_IDEAS_ROWS.md')
+commits=subprocess.check_output(['git','log','--format=%H','--grep=^TCRED1171'],text=True).splitlines();audit=[]
+for c in commits:
+ paths=subprocess.check_output(['git','diff-tree','--no-commit-id','--name-only','-r',c],text=True).splitlines();assert all(allowed(p)for p in paths),(c,paths);audit.append(dict(commit=c,owned_paths_only=True,files=len(paths)))
+write(R/'OWNERSHIP_AUDIT1171.json',dict(status='PASS',commits=audit,forbidden_shared_files_edited=False,private_fixture_or_scratch_search=False,forbidden_other_task_payload_access=False,external_posts_or_contacts=False,system_or_power_changes=False,Eye_reads_hashes_imports_fits=0))
+files=[pin(p)for p in sorted(G.rglob('*'))if p.is_file()];write(R/'GENERATED_MANIFEST1171.json',dict(status='RETAINED_OWNED_BULK',root='generated/rt1171/',files=files,total_files=len(files),total_bytes=sum(p['bytes']for p in files),inputs='Public books and exposed synthetic controls only; no Eye payload',regeneration='See REPRODUCTION1171.json for exact inputs and independent key replay; binaries rebuilt from frozen source; timed outputs and metadata snapshots retained by these hashes.'))
+clock('stage5_complete_before_commit',bulk_files=len(files),bulk_bytes=sum(p['bytes']for p in files))

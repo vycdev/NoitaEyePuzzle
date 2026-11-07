@@ -1,0 +1,24 @@
+{
+  "build": "PYTHONDONTWRITEBYTECODE=1 /Users/vycdev/eyeloop/venv/bin/python scripts/rt1171_build.py x y yfix census",
+  "command": "PYTHONDONTWRITEBYTECODE=1 /Users/vycdev/eyeloop/venv/bin/python scripts/rt1171_reproduce.py --destination generated/rt1171/reproduction_new",
+  "dependencies": {
+    "compiler": "Apple clang version 21.0.0 (clang-2100.3.34.2)\nTarget: arm64-apple-darwin27.0.0\nThread model: posix\nInstalledDir: /Library/Developer/CommandLineTools/usr/bin",
+    "external_python_packages": [],
+    "platform": "darwin",
+    "python": "3.12.15 (main, Sep 30 2026, 22:04:19) [Clang 21.1.8 ]"
+  },
+  "full_input_characters_byte_exact": 2054,
+  "note": "New destination required. Public cached raw bytes are used if present, otherwise fetched and hash checked. Timed search trajectories depend on scheduling; input regeneration and returned-key replay are exact. Runtime logs/provenance snapshots are retained by hash, not claimed byte-regenerable from a new timed search.",
+  "recipe": {
+    "bytes": 41626,
+    "path": "results/tcred_1171_20261107/EXPOSED_REPLAY_RECIPE1171.json",
+    "sha256": "447eec0e242c9cd5a07dd6064d3be7f5fd50b1402c3e0f8c4ef6ff86f2c07281"
+  },
+  "replay": "PYTHONDONTWRITEBYTECODE=1 /Users/vycdev/eyeloop/venv/bin/python scripts/rt1171_replay.py",
+  "reproduction": {
+    "bytes": 637,
+    "path": "generated/rt1171/reproduction_final/REPRODUCTION1171.json",
+    "sha256": "0dcbfa875920f0dbd5fb76fe135f05316eb54013dff55a96b9f8fb0e0f63591e"
+  },
+  "status": "PASS"
+}
