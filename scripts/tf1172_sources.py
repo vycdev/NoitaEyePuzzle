@@ -119,3 +119,28 @@ if __name__=='__main__':
  for i in range(2):
   bodies,provenance,stats=natural_tree(rows,1172100000+i);write(G/'answers'/f'natural_source{i}.json',dict(bodies=bodies,provenance=provenance,stats=stats))
  candidates,counts=boundary_candidates(books);menu,stats=menu_entries(candidates,4096,1172500001);write(G/'menu_development.json',dict(entries=menu,stats=stats,boundary_counts=counts));print('SOURCE_TREES_AND_MENU',len(menu),counts,flush=True)
+
+# Added before the Eye freeze: one verified historical letter opening, paired
+# with declared legal-record formulas so the entire twelve-cell tree is exact.
+LEGAL_HEADERS1172=['defence of the record','defendant is present','defense of the record','defendants are present']
+def augment_menu1172(entries):
+ book=read(R/'MENU_SOURCE_SUPPLEMENT1172.json')['books'][0];body=(ROOT/book['body']['path']).read_text();matches=list(re.finditer(r'(?m)^[ \t]*["“]*((?:DEAR|Dear)\s+[^\n]{0,65}[,:])',body));assert matches
+ m=matches[0];off=m.start(1);address=norm(body[off:off+400])[:12];assert address.startswith('dear ')
+ pr=dict(kind=['letter'],book=book['book'],body_offset=off,source=book['raw']['sha256'],verified='Actual dated letter TO A. PATCHETT MARTIN,1877; quoted salutation, not a wrapped prose line.',offset_units='Unicode characters after universal-newline read, before other normalization')
+ headers=[norm(s)[:12]for s in LEGAL_HEADERS1172];prefixes=[address,address,address,headers[0],headers[1],headers[2],headers[3],headers[3],headers[3]]
+ formula=[dict(kind=['formula'],formula_kind='legal record header',formula_id='LEGAL1172_'+str(i),literal=s)for i,s in enumerate(LEGAL_HEADERS1172)]
+ extra=dict(id='LETTER1172',prefixes=prefixes,provenance=[pr,pr,pr,formula[0],formula[1],formula[2],formula[3],formula[3],formula[3]],literal_source='Verified public letter and predeclared legal record headers')
+ assert tree_check(prefixes)
+ result=list(entries);existing=next((i for i,e in enumerate(result)if e['id']=='LETTER1172'),None);replace=existing if existing is not None else next(i for i in range(len(result)-1,-1,-1)if not any(k in ('chapter','formula','letter')for p in result[i]['provenance']for k in p['kind']));result[replace]=extra
+ return result,dict(replaced_slot=replace,entry='LETTER1172',source=book['book'],offset=off,letter_candidates=len(matches),headers=LEGAL_HEADERS1172,initial_letter_heuristic_correction='The original8books had10naive line-anchored candidates, all wrapped prose or dialogue rather than verified letters; none appeared in the original4096entry selection. The final letter entry is verified in a separate fresh public letters volume.')
+
+def select_menu1172(entries,M):
+ chosen=[];seen=set()
+ for kind in ('letter','formula','chapter','paragraph','sentence'):
+  if any(kind in p['kind']for e in chosen for p in e['provenance']):continue
+  e=next((e for e in entries if any(kind in p['kind']for p in e['provenance'])),None)
+  if e is not None and e['id']not in seen:chosen.append(e);seen.add(e['id'])
+ for e in entries:
+  if len(chosen)>=M:break
+  if e['id']not in seen:chosen.append(e);seen.add(e['id'])
+ return chosen[:M]

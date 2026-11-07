@@ -53,8 +53,8 @@ def entry(pf,ct,e,kind,index,primary_end):
   z=call(dict(name='TOFFOLI19',ct=ct,crib=crib,seconds=590,horizons=True),tag,600);op=G/'outputs'/f'{tag}.json';seal=pin(op);write(R/f'SEAL_{tag}_1172.json',dict(utc=dt.datetime.now(dt.timezone.utc).isoformat(),entry=digest(e),input=pin(G/'inputs'/f'{tag}.json'),output=seal));row.update(status=z['status'],output=seal,seconds=time.monotonic()-tick)
   if z['status']=='SAT':
    assert encrypt(z['plaintext'],z['key'],z['sigma'],public_charts())==ct,'FAILED_CONTROL: independent Eye reencryption mismatch';row['independent_reencryption']=True;write(rp,row);return row,review_sat(z,tag,seal)
-  # Control-only raised reruns retain the original equal-budget CAPPED count.
-  if z['status']=='CAPPED'and kind!='menu'and(primary_end-dt.datetime.now(dt.timezone.utc)).total_seconds()>915:
+  # Synthetic parent-control raised reruns retain the original equal-budget CAPPED count. Actual menu and decoy banks both keep600seconds.
+  if z['status']=='CAPPED'and kind.startswith('parent')and(primary_end-dt.datetime.now(dt.timezone.utc)).total_seconds()>915:
    rz=call(dict(name='TOFFOLI19',ct=ct,crib=crib,seconds=890,horizons=True),tag+'_raised',900);row['raised_control_status']=rz['status'];row['raised_control_output']=pin(G/'outputs'/f'{tag}_raised.json')
    if rz['status']=='SAT':
     assert encrypt(rz['plaintext'],rz['key'],rz['sigma'],public_charts())==ct;write(rp,row);return row,review_sat(rz,tag+'_raised',row['raised_control_output'])
@@ -121,6 +121,10 @@ def save_verdict(obj):
 def main():
  clock('stage4_before')
  assert (R/'FREEZE1172.json').exists()
+ freeze=read(R/'FREEZE1172.json')
+ for pinned in freeze['code']:assert pin(ROOT/pinned['path'])==pinned,('FROZEN_CODE_DRIFT',pinned['path'])
+ for field in ('menu','decoy','null_menu64'):
+  pinned=read(R/'MENU1172.json')[field];assert pin(ROOT/pinned['path'])==pinned
  if not(R/'EYE_IMPORT1172.json').exists():
   head=subprocess.check_output(['git','rev-parse','HEAD'],text=True).strip();subprocess.run(['git','fetch','origin','main'],check=True);assert subprocess.run(['git','merge-base','--is-ancestor',head,'origin/main']).returncode==0
   ct,receipt=import_once();assert list(map(len,ct))==L;cache=G/'inputs/eye_once.json';write(cache,dict(ciphertext=ct));write(R/'EYE_IMPORT1172.json',receipt|dict(freeze_commit=head,cache=pin(cache),utc=dt.datetime.now(dt.timezone.utc).isoformat()))

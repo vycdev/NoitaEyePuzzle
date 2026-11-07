@@ -1,0 +1,114 @@
+{
+  "chart_permutations": true,
+  "exact_child_cap": 600,
+  "exact_gate_solver_seconds": 590,
+  "note": "Only imports/storage and a public-chart lookup wrapper differ. Function bodies are AST-identical to1169; independent reference phase values and all chart cells agree.",
+  "phase_letter_checks": 143424,
+  "phase_maps": 5312,
+  "public_chart_cells": 747,
+  "rows": [
+    {
+      "identical_function_bodies": 7,
+      "original": {
+        "bytes": 7701,
+        "path": "scripts/m100_1169_named.py",
+        "sha256": "892b4d3c9dc4a519f4b9aa7d6ce1122f6090c8843efc81cdba0dae102f768817"
+      },
+      "owned": {
+        "bytes": 7698,
+        "path": "scripts/tf1172_named.py",
+        "sha256": "5023d83b97b39089837e654d310f4053456eec0e52b5b567719af0a525c9c947"
+      }
+    },
+    {
+      "identical_function_bodies": 12,
+      "original": {
+        "bytes": 8268,
+        "path": "scripts/m100_1169_models.py",
+        "sha256": "6d3bd55d7c858ae2cbd942c9ed439e8d1a917c056ad3482a7d23ce7aa8267de2"
+      },
+      "owned": {
+        "bytes": 8327,
+        "path": "scripts/tf1172_models.py",
+        "sha256": "b7affc8ecbfa754f735845beb12cca1502575272b61331f723bd25338d8c5a72"
+      }
+    }
+  ],
+  "short_and_None_padded_models": [
+    {
+      "byte_equal": true,
+      "case": 0,
+      "horizon": 49,
+      "model_sha256": "63c34f85033d35ab5412a75eab9dbe998c20340fe6c9a00004ae942fefa90ecb"
+    },
+    {
+      "byte_equal": true,
+      "case": 0,
+      "horizon": 98,
+      "model_sha256": "8fec2fcf068c27fab6fa44796348888621a208d6448cb4760b52807bdb432bdf"
+    },
+    {
+      "byte_equal": true,
+      "case": 0,
+      "horizon": 1027,
+      "model_sha256": "c51290752840fadd03d4e2ca32d83261a45ea9fe8a8c06b1a05784607942afbd"
+    },
+    {
+      "byte_equal": true,
+      "case": 1,
+      "horizon": 49,
+      "model_sha256": "7b41def65738a71e7d96e6be5e57daf2b935401303fef07c239331d782261bd6"
+    },
+    {
+      "byte_equal": true,
+      "case": 1,
+      "horizon": 98,
+      "model_sha256": "b6cdccef9967e5913641f48b94b9408ceaf9a640137c81822b70e7feb01383c9"
+    },
+    {
+      "byte_equal": true,
+      "case": 1,
+      "horizon": 1027,
+      "model_sha256": "780334353fe63973b841f0bcf02213a86ad1ad2be94de3d33bcaafe69ca1c1f1"
+    }
+  ],
+  "status": "PASS",
+  "true91": [
+    {
+      "case": 0,
+      "kind": "1169",
+      "prefilter": "PASS",
+      "supplied_cells": 91
+    },
+    {
+      "case": 1,
+      "kind": "1169",
+      "prefilter": "PASS",
+      "supplied_cells": 91
+    },
+    {
+      "case": 2,
+      "kind": "1169",
+      "prefilter": "PASS",
+      "supplied_cells": 91
+    },
+    {
+      "case": 3,
+      "kind": "1169",
+      "prefilter": "PASS",
+      "supplied_cells": 91
+    },
+    {
+      "case": 0,
+      "kind": "1172",
+      "prefilter": "PASS",
+      "supplied_cells": 91
+    },
+    {
+      "case": 1,
+      "kind": "1172",
+      "prefilter": "PASS",
+      "supplied_cells": 91
+    }
+  ]
+}

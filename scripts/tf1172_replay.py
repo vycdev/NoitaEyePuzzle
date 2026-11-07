@@ -1,7 +1,7 @@
 """Independent key reencryption, deterministic seed replay and compact audit."""
 from tf1172_common import *
 from tf1172_reference import encrypt,public_charts
-from tf1172_sources import continuous_candidates,natural_tree,boundary_candidates,menu_entries,decoy_entry
+from tf1172_sources import continuous_candidates,natural_tree,boundary_candidates,menu_entries,decoy_entry,augment_menu1172,select_menu1172
 from tf1172_natural import natural_null
 import ast
 
@@ -28,8 +28,8 @@ def main():
   if z['status']!='SAT':continue
   diffs=[dict(body=b,cell=t,planted=a,recovered=c)for b,(x,y)in enumerate(zip(ans['plaintext'],z['plaintext']))for t,(a,c)in enumerate(zip(x,y))if a!=c]
   assert encrypt(z['plaintext'],z['key'],z['sigma'],public_charts())==ans['ciphertext'];residuals.append(dict(case=i,residuals=diffs,joint_legal_equivalence=True,alternative=pin(op),planted=pin(G/'answers'/f'natural{i}.json')))
- candidates,counts=boundary_candidates(books);full_menu,stats=menu_entries(candidates,4096,1172500001);selection=read(G/'menu_selection.json');assert full_menu==selection['all_entries']
- manifest=read(R/'MENU1172.json');M=manifest['M'];order=list(range(M));random.Random(1172500002).shuffle(order);assert [full_menu[i]for i in order]==read(ROOT/manifest['menu']['path'])
+ candidates,counts=boundary_candidates(books);full_menu,stats=menu_entries(candidates,4096,1172500001);full_menu,augmentation=augment_menu1172(full_menu);selection=read(G/'menu_selection.json');assert full_menu==selection['all_entries']
+ manifest=read(R/'MENU1172.json');M=manifest['M'];order=list(range(M));random.Random(1172500002).shuffle(order);chosen=select_menu1172(full_menu,M);assert [chosen[i]for i in order]==read(ROOT/manifest['menu']['path'])
  rng=random.Random(1172500000);rawdec=[decoy_entry(rng)for _ in range(M)];actual=read(ROOT/manifest['decoy']['path']);assert [rawdec[i]for i in order]==[e['prefixes']for e in actual]
  for p in (ROOT/'scripts').glob('tf1172_*.py'):ast.parse(p.read_text(),filename=str(p))
  # Readability reviews are human/model full-text decisions, never v3 decisions.

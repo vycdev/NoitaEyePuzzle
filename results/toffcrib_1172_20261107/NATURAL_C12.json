@@ -1,85 +1,108 @@
 {
+  "crib_lengths": [
+    12,
+    12,
+    12,
+    5,
+    9,
+    5,
+    12,
+    12,
+    12
+  ],
+  "exact_gate_budget": true,
+  "initial_run_preserved": {
+    "bytes": 2567,
+    "path": "results/toffcrib_1172_20261107/NATURAL_C12_INITIAL1172.json",
+    "sha256": "2c49558c61d4c5fc036a5503edc4f4dca4ad895242513f4e75b3b3333b394533"
+  },
   "label": "NATURAL_SOURCE_CHECK",
   "new_owner_gate_credit": 0,
   "nulls": [
     "UNSAT",
     "UNSAT"
   ],
-  "reason": "Two-case realism diagnostic, not a fresh4case gate. Eye authorization rests on regraded1169C12gate plus a literal frozen menu.",
   "rows": [
     {
       "case": 0,
+      "child_cap": 600,
       "correct": 1027,
-      "effective_output": {
-        "bytes": 12150,
-        "path": "generated/tf1172/outputs/natural0_plant.json",
-        "sha256": "2c8924dc971568da1742ba682b5c7164352909400632dad3ac040f27560db52d"
-      },
+      "exact_internal_limit": 590,
       "exact_reencryption": true,
       "joint_equivalence_certificate": true,
       "kind": "plant",
       "output": {
-        "bytes": 12150,
-        "path": "generated/tf1172/outputs/natural0_plant.json",
-        "sha256": "2c8924dc971568da1742ba682b5c7164352909400632dad3ac040f27560db52d"
+        "bytes": 12154,
+        "path": "generated/tf1172/outputs/exact_natural0_plant.json",
+        "sha256": "e95630414fc8dce23ac48e99da458ccdadffe1ac93cfb04ec2b716b8ad62f73c"
       },
-      "residuals": 0,
+      "primary_status": "SAT",
+      "residuals": [],
       "status": "SAT",
       "success": true,
       "total": 1027
     },
     {
       "case": 0,
-      "effective_output": {
-        "bytes": 839,
-        "path": "generated/tf1172/outputs/natural0_null.json",
-        "sha256": "3fb6599403736d87b7e517d7a36579bb3ec8b5bac0f13cacb346978494110a85"
-      },
+      "child_cap": 600,
+      "exact_internal_limit": 590,
       "kind": "null",
       "output": {
-        "bytes": 839,
-        "path": "generated/tf1172/outputs/natural0_null.json",
-        "sha256": "3fb6599403736d87b7e517d7a36579bb3ec8b5bac0f13cacb346978494110a85"
+        "bytes": 858,
+        "path": "generated/tf1172/outputs/exact_natural0_null_raised.json",
+        "sha256": "94e6cb62cac0b9504aac778712fb98fc7b8a4d07df4b6e0edd161adea2fa1ea2"
       },
+      "primary_status": "CAPPED",
       "status": "UNSAT"
     },
     {
       "case": 1,
-      "correct": 1021,
-      "effective_output": {
-        "bytes": 12124,
-        "path": "generated/tf1172/outputs/natural1_plant.json",
-        "sha256": "51607cd5019804d709c7e7392087b0f2b40b6608a6421009232bd9eddf571ba2"
-      },
+      "child_cap": 600,
+      "correct": 1025,
+      "exact_internal_limit": 590,
       "exact_reencryption": true,
       "joint_equivalence_certificate": true,
       "kind": "plant",
       "output": {
-        "bytes": 12124,
-        "path": "generated/tf1172/outputs/natural1_plant.json",
-        "sha256": "51607cd5019804d709c7e7392087b0f2b40b6608a6421009232bd9eddf571ba2"
+        "bytes": 12133,
+        "path": "generated/tf1172/outputs/exact_natural1_plant.json",
+        "sha256": "8961ac8bd65d89f93e18a7d936202264dada0a4cf03e60f74d5a164881f84484"
       },
-      "residuals": 6,
+      "primary_status": "SAT",
+      "residuals": [
+        {
+          "body": 1,
+          "cell": 90,
+          "planted": 10,
+          "recovered": 24
+        },
+        {
+          "body": 5,
+          "cell": 87,
+          "planted": 24,
+          "recovered": 10
+        }
+      ],
       "status": "SAT",
       "success": true,
       "total": 1027
     },
     {
       "case": 1,
-      "effective_output": {
-        "bytes": 842,
-        "path": "generated/tf1172/outputs/natural1_null.json",
-        "sha256": "5e7603c79f7528703f9c04bb1da77f141535382a5b63d9eb1ea71da384341403"
-      },
+      "child_cap": 600,
+      "exact_internal_limit": 590,
       "kind": "null",
       "output": {
         "bytes": 842,
-        "path": "generated/tf1172/outputs/natural1_null.json",
-        "sha256": "5e7603c79f7528703f9c04bb1da77f141535382a5b63d9eb1ea71da384341403"
+        "path": "generated/tf1172/outputs/exact_natural1_null.json",
+        "sha256": "9647b2556baaf184bde1c8a7ef37b6597b0896c3d4e015bbc8921d14d0e98f74"
       },
+      "primary_status": "UNSAT",
       "status": "UNSAT"
     }
   ],
+  "scope": "Two new fixed-seed source cases; repeated at590internal/600outer after a pre-Eye harness correction. No new fresh4case gate claim.",
   "successes": 2,
+  "supplied_cells": 91,
   "total": 2
 }

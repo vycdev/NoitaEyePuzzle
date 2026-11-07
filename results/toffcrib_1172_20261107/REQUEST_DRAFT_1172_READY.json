@@ -1,0 +1,96 @@
+{
+  "command": [
+    "/Users/vycdev/eyeloop/venv/bin/python",
+    "-B",
+    "scripts/tf1172_full_menu.py",
+    "--request",
+    "results/toffcrib_1172_20261107/REQUEST_DRAFT_1172_READY.json",
+    "--run"
+  ],
+  "decoy": {
+    "bytes": 1698733,
+    "path": "generated/tf1172/menu/FULL_DECOYS4096.json",
+    "sha256": "e57a5cd65c70262a5dfe2f9079dc5cd6a286080fc0b61b56f6ef4f6b88c5b1b2"
+  },
+  "max_hours": 44,
+  "menu": {
+    "bytes": 9065137,
+    "path": "generated/tf1172/menu/FULL_MENU4096.json",
+    "sha256": "90e1c9e55f785e5acab12a569c0c30a896fbc0ee6441b1b5390b6de5fd248617"
+  },
+  "name": "toffcrib1172_full_menu",
+  "null_menu64": {
+    "bytes": 142224,
+    "path": "generated/tf1172/menu/NULL_MENU64.json",
+    "sha256": "3b232dd62c8d5de65961badc97c4754ee2762207df5e867cdf4f3de9af8e9381"
+  },
+  "pins": [
+    {
+      "bytes": 9065137,
+      "path": "generated/tf1172/menu/FULL_MENU4096.json",
+      "sha256": "90e1c9e55f785e5acab12a569c0c30a896fbc0ee6441b1b5390b6de5fd248617"
+    },
+    {
+      "bytes": 1698733,
+      "path": "generated/tf1172/menu/FULL_DECOYS4096.json",
+      "sha256": "e57a5cd65c70262a5dfe2f9079dc5cd6a286080fc0b61b56f6ef4f6b88c5b1b2"
+    },
+    {
+      "bytes": 142224,
+      "path": "generated/tf1172/menu/NULL_MENU64.json",
+      "sha256": "3b232dd62c8d5de65961badc97c4754ee2762207df5e867cdf4f3de9af8e9381"
+    },
+    {
+      "bytes": 4044,
+      "path": "scripts/tf1172_full_menu.py",
+      "sha256": "cf1e1a863a23a3f41d92528770b302df9cd1a82f277b5517f08af11c12c296b0"
+    },
+    {
+      "bytes": 7698,
+      "path": "scripts/tf1172_named.py",
+      "sha256": "5023d83b97b39089837e654d310f4053456eec0e52b5b567719af0a525c9c947"
+    },
+    {
+      "bytes": 8327,
+      "path": "scripts/tf1172_models.py",
+      "sha256": "b7affc8ecbfa754f735845beb12cca1502575272b61331f723bd25338d8c5a72"
+    },
+    {
+      "bytes": 2487,
+      "path": "scripts/tf1172_reference.py",
+      "sha256": "0298ba6f54a42d3d9d5d767fb4cc0ef56e4b356a76bcae7ebb3376d03ad76214"
+    },
+    {
+      "bytes": 4273,
+      "path": "scripts/tf1172_prefilter.py",
+      "sha256": "7c3699bbdb6f7cc7f2391a1c193d96739348b0f358c7d8a8a0f193382f2b9eb2"
+    },
+    {
+      "bytes": 1588,
+      "path": "scripts/tf1172_run.py",
+      "sha256": "6c56054a2ce55259b3a24850fbff5aa714b5a0ca63fa6d10ba3c5245ca5de899"
+    },
+    {
+      "bytes": 4302,
+      "path": "scripts/tf1172_limit.py",
+      "sha256": "f4b17b19b4073300cb75d21a66a63d565e5f30b88a7c093a6b8e9a13d16f7d12"
+    },
+    {
+      "bytes": 1870,
+      "path": "scripts/tf1172_common.py",
+      "sha256": "66e62b6d34b4b3f3bf12d3fb515f36e47bc9843c86e9eaaeb7a283ed000bd5c2"
+    },
+    {
+      "bytes": 10026,
+      "path": "scripts/tf1172_sources.py",
+      "sha256": "7daa04d297de7591ed39ba739365fba6b7b8b3681e1a885536a1beb20ea959ea"
+    }
+  ],
+  "purpose": "Continue the frozen4096entry TOFFOLI19A27literal12character opening menu plus4096decoys and128parent-null entries, preserving completed short-job calls. Later owner direction and a free long-job slot are required; do not submit in step1172.",
+  "requires_ignored_packet_after_short_job": "generated/tf1172/inputs/eye_once.json and two parent_build outputs",
+  "short_M": 39,
+  "status": "READY",
+  "step": 1172,
+  "unsubmitted": true,
+  "workers": 1
+}
