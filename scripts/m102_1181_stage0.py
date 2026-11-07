@@ -32,7 +32,7 @@ def sources():
    rp=G/f'books/PG{bid}.raw.txt';np=G/f'books/PG{bid}.txt';rp.write_bytes(raw);np.write_text(norm);books.append(dict(book=bid,title=title,language=lang,url=url,raw=pin(rp),normalized=pin(np)));print('BOOK',bid,title,flush=True)
   except Exception as e:attempts.append(dict(book=bid,error=str(e)))
  write(R/'SOURCES1181.json',dict(books=books,attempts=attempts,required=4,complete=len(books)==4))
- write(R/'RESERVATIONS1181.json',dict(books=[b['book'] for b in books],prior_metadata=audit,prior_ids=sorted(ids),selector='basename fullmatch (RESERVATIONS?|RESERVE)[_0-9A-Za-z-]*.json; never preservation or incidental substring',plants=[1181100000,1181199999],nulls=[1181150000,1181199999],gate_plants=[1181400000,1181449999],gate_nulls=[1181450000,1181499999],eye_parent_nulls=list(range(1181300000,1181300004)),random_start=1181600000,before_plants=True))
+ write(R/'RESERVATIONS1181.json',dict(books=[b['book'] for b in books],prior_metadata=audit,prior_ids=sorted(ids),selector='basename fullmatch (RESERVATIONS?|RESERVE)[_0-9A-Za-z-]*.json; never preservation or incidental substring',plants=[1181100000,1181149999],nulls=[1181150000,1181199999],gate_plants=[1181400000,1181449999],gate_nulls=[1181450000,1181499999],eye_parent_nulls=list(range(1181300000,1181300004)),random_start=1181600000,before_plants=True))
  assert len(books)==4
 
 def main():

@@ -105,7 +105,7 @@ def raw_encode(name,key,pt):
   for t,a in enumerate(row):
    if reset(b,t):s=0;ctx=()
    if name in PORT:
-    z=bank(key['bank_seed'],ctx)[a];ctx=() if a in (25,26) else (ctx+(z,))[-PORT[name]:]
+    z=bank(key['bank_seed'],ctx)[a];ctx=(ctx+(z,))[-PORT[name]:]
    else:z=T[s][a];s=N[s][a]
    out.append(z)
   rows.append(out)
@@ -128,7 +128,7 @@ def explicit_encode(name,key,pt):
    if reset(b,t):context=()
    k=','.join(map(str,context));z=key['banks'][k][a]
    out.append(sigma[z if t<49 else charts[b][z]])
-   context=() if a in (25,26) else (context+(z,))[-order:]
+   context=(context+(z,))[-order:]
   rows.append(out)
  return rows
 
