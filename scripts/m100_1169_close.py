@@ -12,6 +12,17 @@ def valid_key(name,key,sigma):
 
 def main():
     clock('stage6_start');assert (R/'EYE_VERDICTS1169.json').exists()
+    # Re-run the actual frozen RNG source choices, in addition to window/key replay.
+    source_paths=list((G/'priority_gate/first_answers').glob('*.json'))+list((G/'answers').glob('ladder_*.json'))+list((G/'admission').glob('*_NAT.json'));regen=[]
+    for i,source_path in enumerate(source_paths):
+        if (DEADLINE-dt.datetime.now(dt.timezone.utc)).total_seconds()<270:
+            regen.append(dict(status='UNRUN_TIME_LIMIT',source=str(source_path)));continue
+        op=G/f'replay_sources/result_{i}.json';m=child('scripts/m100_1169_source_replay.py',[source_path,op],120,'seed_source_replay_'+str(i))
+        if m['final']['reason'] in ('TIME','MEMORY') and (DEADLINE-dt.datetime.now(dt.timezone.utc)).total_seconds()>750:m=child('scripts/m100_1169_source_replay.py',[source_path,op],600,'seed_source_replay_rerun_'+str(i))
+        row=read(op) if op.exists() and m['final']['reason']=='EXIT' else dict(status='CAPPED',source=str(source_path),monitor=m['final'])
+        if row['status'] not in ('PASS','CAPPED'):raise AssertionError(row)
+        regen.append(row)
+    write(R/'SOURCE_GENERATOR_SEED_REPLAY1169.json',dict(rows=regen,counts=dict(collections.Counter(x['status'] for x in regen)),no_fresh_gate_credit=True))
     replay=[];characters=0;returned=0
     for b in read(R/'SOURCES1169.json')['books']:
         for field in ('raw','normalized'):assert pin(ROOT/b[field]['path'])==b[field]
@@ -46,15 +57,15 @@ def main():
         if 'priority_gate' in p.parts:ip=G/'priority_gate/sealed_tree/inputs'/p.name
         if not ip.exists():continue
         spec=read(ip);name=spec['name'];sigma=x.get('sigma',list(range(83)));valid_key(name,x['key'],sigma);assert physical(name,x['key'],sigma,x['plaintext'])==spec['ct'];returned+=1;characters+=sum(map(len,x['plaintext']))
-    write(R/'REPLAY1169.json',dict(status='PASS',synthetic_source_artifacts=len(replay),synthetic_reencrypted_characters=characters,returned_synthetic_keys_checked=returned,source_and_seed_replays=replay,Eye_replay='All Eye key/parent-null checks and pins were completed inside Stage5; closeout never reopens original or cached Eye input/output bytes.'))
+    write(R/'REPLAY1169.json',dict(status='PASS',synthetic_source_artifacts=len(replay),synthetic_reencrypted_characters=characters,returned_synthetic_keys_checked=returned,source_and_seed_replays=replay,full_rng_source_regeneration_counts=dict(collections.Counter(x['status'] for x in regen)),Eye_replay='All Eye key/parent-null checks and pins were completed inside Stage5; closeout never reopens original or cached Eye input/output bytes.'))
     children=[json.loads(l) for l in (R/'CHILDREN1169.jsonl').read_text().splitlines()];research=[x for x in children if not x['tag'].startswith('preflight')]
     payload_caps=0
     for p in (G/'outputs').glob('*.json'):
         if p.name.startswith('eye'):continue
         try:payload_caps+=read(p).get('status')=='CAPPED'
         except (ValueError,TypeError):pass
-    eye=read(R/'EYE_VERDICTS1169.json');eye_caps=sum(v['status']=='CAPPED' for row in eye['rows'] for k in ('eye','iid','opening_conditioned','parent_null') for v in row[k]);eye_unrun=sum(v['status'].startswith('UNRUN') for row in eye['rows'] for k in ('eye','iid','opening_conditioned','parent_null') for v in row[k])
-    audit=dict(children=len(children),research_calls=len(research),all_reaped=all(x['reaped'] for x in children),peak_solver_rss_bytes=max(x['peak_rss_bytes'] for x in research),monitor_faults=sum(x['reason']=='MONITOR_FAULT' for x in children),self_fallbacks=sum(x['mode']=='self' for x in children),research_monitor_reasons=dict(collections.Counter(x['reason'] for x in research)),synthetic_payload_capped_calls=payload_caps,Eye_capped_calls=eye_caps,Eye_unrun_slots=eye_unrun,preflight_terminations_excluded=2,one_numerical_worker=True,threads=1)
+    eye=read(R/'EYE_VERDICTS1169.json');eye_caps=sum(v['status']=='CAPPED' for row in eye['rows'] for k in ('eye','iid','opening_conditioned','parent_null') for v in row[k]);eye_subquery_caps=sum(t['status']=='CAPPED' for row in eye['rows'] for k in ('eye','iid','opening_conditioned','parent_null') for v in row[k] for t in v.get('first_death_trace',[]));eye_unrun=sum(v['status'].startswith('UNRUN') for row in eye['rows'] for k in ('eye','iid','opening_conditioned','parent_null') for v in row[k])
+    audit=dict(children=len(children),research_calls=len(research),all_reaped=all(x['reaped'] for x in children),peak_solver_rss_bytes=max(x['peak_rss_bytes'] for x in research),monitor_faults=sum(x['reason']=='MONITOR_FAULT' for x in children),self_fallbacks=sum(x['mode']=='self' for x in children),research_monitor_reasons=dict(collections.Counter(x['reason'] for x in research)),synthetic_payload_capped_calls=payload_caps,Eye_capped_calls=eye_caps,Eye_firstdeath_capped_subqueries=eye_subquery_caps,Eye_unrun_slots=eye_unrun,preflight_terminations_excluded=2,one_numerical_worker=True,threads=1)
     write(R/'MONITOR_AUDIT1169.json',audit)
     # Stage5 pins are reused for Eye payloads; no closeout hash/read of those files.
     epins={p['path']:p for p in read(R/'EYE_STAGE_PAYLOAD_PINS1169.json')['files']};manifest=[]
@@ -94,5 +105,7 @@ def main():
         pending.append('|1 /1169-'+p['id']+' /'+p['novelty']+'|'+p['axis']+' Expected full-size exact decodability after core-qualified admission.|'+status+'. '+detail+'|[Report](../MARATHON100_20261107.md), [receipts](../../results/marathon100_1169_20261107/SUMMARY1169.json)|')
     pending+=['','NEXT: Build a phase-image propagator coupling unknown glyph naming on fresh POLEFIX17 full-plaintext plants.']
     (ROOT/'notes/pending/step1169_IDEAS_ROWS.md').write_text('\n'.join(pending)+'\n')
+    from m100_1169_report import render
+    render()
     clock('stage6_complete',reencrypted_characters=characters);checkpoint('closeout synthetic replay monitor manifest report and pending Tier1 rows')
 if __name__=='__main__':main()

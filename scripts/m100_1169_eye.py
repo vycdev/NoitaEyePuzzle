@@ -26,10 +26,28 @@ def room(cap):return (STAGE_END-dt.datetime.now(dt.timezone.utc)).total_seconds(
 
 def run(name,ct,horizon,tag,cap):
     if not room(cap):return dict(status='UNRUN_TIME_LIMIT',cap_seconds=cap,reason='The fixed Stage5 awake boundary leaves less than this full frozen cap plus sealing reserve; no smaller replacement call.')
-    packet=prefix(ct,horizon);ip=G/f'inputs/eye_stage_{tag}_{name}_{horizon}.json';op=G/f'outputs/eye_stage_{tag}_{name}_{horizon}.json';write(ip,dict(name=name,ct=packet,seconds=cap-8,horizons=False))
+    call_tick=time.monotonic();packet=prefix(ct,horizon);ip=G/f'inputs/eye_stage_{tag}_{name}_{horizon}.json';op=G/f'outputs/eye_stage_{tag}_{name}_{horizon}.json';write(ip,dict(name=name,ct=packet,seconds=cap-8,horizons=False))
     clock('eye_call_before',design=name,kind=tag,horizon=horizon,cap=cap);mon=child('scripts/m100_1169_named.py',[ip,op],cap,'eye_'+tag+'_'+name+'_'+str(horizon))
     seal=pin(op) if op.exists() else None;out=read(op) if seal and mon['final']['reason']=='EXIT' else dict(status='CAPPED',solved_horizon=0)
     row=dict(status=out['status'],horizon=horizon,output=seal,monitor=mon['final'],solved_horizon=out.get('solved_horizon',0),first_death_cell=out.get('first_death'),first_death_bracket=out.get('first_death_bracket'))
+    if out['status']=='UNSAT':
+        lo=0;hi=horizon;trace=[]
+        # Deterministic first-death localization within the original call budget.
+        # A capped subquery stops localization; the full UNSAT verdict remains exact.
+        while hi-lo>1:
+            remaining=cap-(time.monotonic()-call_tick);subcap=min(45,int(remaining-5))
+            if subcap<10 or not room(subcap):break
+            mid=(lo+hi)//2;sip=G/f'inputs/eye_firstdeath_{tag}_{name}_{horizon}_{mid}.json';sop=G/f'outputs/eye_firstdeath_{tag}_{name}_{horizon}_{mid}.json'
+            write(sip,dict(name=name,ct=prefix(ct,mid),seconds=subcap-5,horizons=False))
+            sm=child('scripts/m100_1169_named.py',[sip,sop],subcap,'eye_firstdeath_'+tag+'_'+name+'_'+str(horizon)+'_'+str(mid))
+            so=read(sop) if sop.exists() and sm['final']['reason']=='EXIT' else dict(status='CAPPED')
+            item=dict(horizon=mid,status=so['status'],monitor=sm['final'],output=pin(sop) if sop.exists() else None)
+            if so['status']=='SAT':
+                assert physical(name,so['key'],so['sigma'],so['plaintext'])==prefix(ct,mid);lo=mid;item['exact_reencryption']=True
+            elif so['status']=='UNSAT':hi=mid
+            trace.append(item)
+            if so['status']=='CAPPED':break
+        row.update(first_death_cell=hi if hi==lo+1 else None,first_death_bracket=[lo+1,hi],first_death_trace=trace,largest_certified_sat_prefix=lo,total_call_seconds=time.monotonic()-call_tick)
     if out['status']=='SAT':
         assert physical(name,out['key'],out['sigma'],out['plaintext'])==packet;row['exact_reencryption']=True
         if horizon==1027:
@@ -43,9 +61,9 @@ def run(name,ct,horizon,tag,cap):
 def main():
     clock('stage5_freeze_before');assert (R/'LONGJOB1169.json').exists(),'Stage4 must be complete'
     probes=read(R/'DECODE_PROBES1169.json');gates=read(R/'OWNER_GATE1169.json');powered=[g for g in gates['rows'] if g['status']=='PASS'];order=probes['selected'];ls=read(R/'LADDER1169.json')['Lstar'];names=sorted(order,key=lambda n:(0 if any(g['id']==n and g.get('rung')=='R' for g in powered) else 1 if any(g['id']==n for g in powered) else 2 if ls.get(n) else 3 if n in probes['survivors'] else 4,order.index(n)));route='GATED_DECODE' if any(g.get('rung')=='R' for g in powered) else 'CRIB_MENU_DRAFT_READY_PLUS_LEGALITY' if powered else 'UNGATED_EXACT_LEGALITY'
-    protocol=dict(route=route,designs=names,primary=names[0],selection='R-gated first, then crib-gated, then ladder-powered, then remaining probe survivors and decode-walled models; paid-bits order breaks ties. Chosen from synthetic receipts before Eye access.',framing='933/959 canonical nine reset bodies, c0 dropped',packet_sha256=PACKET_SHA,known_all_nine_facts='Lengths,36opening forks,E1/W1mask,83labels,no adjacent doubles,18published copied patterns and core diagnostics already exposed; no fresh ninth-message claim.',caps=dict(eye_each=600,random_each=60,parent_null_each=60,constructor=120),horizons=[49,98,255,1027],schedule='Primary full Eye first, then49/98, paired8iid/8opening-conditioned and4parent-null calls, then255if room. Remaining designs use the same order. Full declared caps only; no shortened rescue. Unrun slots remain explicit at the Stage5boundary.',random_seeds_iid=list(range(1169600000,1169600008)),random_seeds_conditioned=list(range(1169600100,1169600108)),eye_parent_null_seeds=list(range(1169300000,1169300004)),success='SAT only after complete legal recovered key independently re-encrypts every observed cell. UNSAT is exact scoped model impossibility. CAPPED/UNRUN never count as rejection. A27v3 report-only; full SAT is read immediately.',stage5_end=STAGE_END.isoformat(),input_access='This pushed FREEZE1169 authorizes exactly one public original packet import; no raw/cached Eye bytes are imported by any other stage.',code=[pin(ROOT/p) for p in ['scripts/m100_1169_named.py','scripts/m100_1169_models.py','scripts/m100_1169_eye.py','scripts/m100_1169_nulls.py','scripts/m100_1169_readability.py']])
+    protocol=dict(route=route,designs=names,primary=names[0],selection='R-gated first, then crib-gated, then ladder-powered, then remaining probe survivors and decode-walled models; paid-bits order breaks ties. Chosen from synthetic receipts before Eye access.',framing='933/959 canonical nine reset bodies, c0 dropped',packet_sha256=PACKET_SHA,known_all_nine_facts='Lengths,36opening forks,E1/W1mask,83labels,no adjacent doubles,18published copied patterns and core diagnostics already exposed; no fresh ninth-message claim.',caps=dict(eye_each=600,random_each=60,parent_null_each=60,constructor=120),first_death='After UNSAT only, deterministic bisection using at most45second subqueries inside the original total call budget; stop at the first capped subquery and retain a bracket. No added search budget or SAT selection change.',horizons=[49,98,255,1027],schedule='Primary full Eye first, then49/98, paired8iid/8opening-conditioned and4parent-null calls, then255if room. Remaining designs use the same order. Full declared caps only; no shortened rescue. Unrun slots remain explicit at the Stage5boundary.',random_seeds_iid=list(range(1169600000,1169600008)),random_seeds_conditioned=list(range(1169600100,1169600108)),eye_parent_null_seeds=list(range(1169300000,1169300004)),success='SAT only after complete legal recovered key independently re-encrypts every observed cell. UNSAT is exact scoped model impossibility. CAPPED/UNRUN never count as rejection. A27v3 report-only; full SAT is read immediately.',stage5_end=STAGE_END.isoformat(),input_access='This pushed FREEZE1169 authorizes exactly one public original packet import; no raw/cached Eye bytes are imported by any other stage.',code=[pin(ROOT/p) for p in ['scripts/m100_1169_named.py','scripts/m100_1169_models.py','scripts/m100_1169_eye.py','scripts/m100_1169_nulls.py','scripts/m100_1169_null_replay.py','scripts/m100_1169_readability.py']])
     write(R/'FREEZE1169.json',protocol)
-    if any(g.get('rung')!='R' for g in powered):write(R/'CRIB_MENU_DRAFT_1169_READY.json',dict(powered=powered,menu=None,rule='No opening menu authorized; frozen rung/cap/grading only.'))
+    if any(g.get('rung')!='R' for g in powered):write(R/'CRIB_MENU_DRAFT_1169_READY.json',dict(models=[dict(id=g['id'],rung=g['rung']) for g in powered if g.get('rung')!='R'],cap_seconds=600,grading='At least3/4fresh plants at>=1007/1027, every residual jointly certified under a legal key, exact re-encryption of all messages, all4matched nulls unreadable. This pass used UNSAT null certificates.',kind='Weaker opening-crib gate; no ciphertext-only recovery credit.',menu=None,rule='No opening menu is generated or run; actual stage uses exact legality only.'))
     checkpoint('FREEZE1169 one Eye import exact legality and matched controls')
     commit=subprocess.check_output(['git','rev-parse','HEAD'],text=True).strip();remote=subprocess.check_output(['git','ls-remote','origin','refs/heads/main'],text=True).split()[0]
     if commit!=remote:
@@ -56,10 +74,13 @@ def main():
     nulls=[]
     for i,seed in enumerate(range(1169300000,1169300004)):
         if not room(120):nulls.append(dict(status='UNRUN_TIME_LIMIT',seed=seed));continue
-        try:
-            child_ct,cert=strict_null(ct,seed);replay,cert2=strict_null(ct,seed);assert child_ct==replay and cert==cert2
-            path=G/f'inputs/eye_parent_null_{i}.json';write(path,dict(ciphertext=child_ct,certificate=cert));nulls.append(dict(status='PASS',seed=seed,artifact=pin(path),seed_replayed=True,changes=cert['changes']))
-        except RuntimeError as e:nulls.append(dict(status='CAPPED',seed=seed,reason=str(e)))
+        ip=G/f'inputs/eye_null_build_{i}.json';op=G/f'outputs/eye_null_build_{i}.json';write(ip,dict(parent=ct,seed=seed))
+        mon=child('scripts/m100_1169_null_replay.py',[ip,op],120,'eye_null_build_'+str(i))
+        if mon['final']['reason'] in ('TIME','MEMORY') and room(600):mon=child('scripts/m100_1169_null_replay.py',[ip,op],600,'eye_null_build_rerun_'+str(i))
+        obj=read(op) if op.exists() and mon['final']['reason']=='EXIT' else dict(status='CAPPED')
+        if obj['status']=='PASS':
+            path=G/f'inputs/eye_parent_null_{i}.json';write(path,obj);nulls.append(dict(status='PASS',seed=seed,artifact=pin(path),seed_replayed=True,changes=obj['certificate']['changes'],monitor=mon['final']))
+        else:nulls.append(dict(status='CAPPED',seed=seed,reason=obj.get('reason',mon['final']['reason']),monitor=mon['final']))
     write(R/'EYE_PARENT_NULLS1169.json',dict(rows=nulls))
     results=[]
     for name in names:

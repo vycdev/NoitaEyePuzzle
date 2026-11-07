@@ -1706,6 +1706,350 @@
       ],
       "rung": "R",
       "status": "WALL"
+    },
+    {
+      "id": "TRIADIC17",
+      "nulls": [
+        {
+          "status": "UNRUN_FIRST_PLANT_WALL"
+        },
+        {
+          "status": "UNRUN_FIRST_PLANT_WALL"
+        }
+      ],
+      "plants": [
+        {
+          "first_death_bracket": null,
+          "grade": {
+            "correct": null,
+            "exact_reencryption": false,
+            "success": false,
+            "total": 1027
+          },
+          "monitor": {
+            "attempt": 0,
+            "cap_seconds": 600.0,
+            "command": [
+              "/Users/vycdev/eyeloop/venv/bin/python",
+              "/Users/vycdev/code/NoitaEyePuzzle-lane3/scripts/m100_1169_named.py",
+              "/Users/vycdev/code/NoitaEyePuzzle-lane3/generated/m100_1169/inputs/ladder_TRIADIC17_C24_0.json",
+              "/Users/vycdev/code/NoitaEyePuzzle-lane3/generated/m100_1169/outputs/ladder_TRIADIC17_C24_0.json"
+            ],
+            "last_errno": 0,
+            "log": {
+              "bytes": 709,
+              "path": "generated/m100_1169/logs/ladder_TRIADIC17_C24_0_0.log",
+              "sha256": "0ed8ee80cd409b624e4dffeafab74d5a239ba2657682e6f8244520c8a85ab456"
+            },
+            "max_consecutive_faults": 0,
+            "memory_cap_bytes": 6442450944,
+            "mode": "libproc",
+            "peak_rss_bytes": 1136050176,
+            "queue_wait_seconds": 832.8534494580235,
+            "reaped": true,
+            "reason": "EXIT",
+            "receipt": {
+              "bytes": 745,
+              "path": "generated/m100_1169/logs/ladder_TRIADIC17_C24_0_0.monitor.json",
+              "sha256": "c0bcab3295fef96ce734414b36f0c9d3acc6ddffc76c50f1434dffe300c41476"
+            },
+            "returncode": 0,
+            "seconds": 592.1147083329852,
+            "self_report": null,
+            "successful_libproc_samples": 1471,
+            "supervisor_returncode": 0,
+            "tag": "ladder_TRIADIC17_C24_0",
+            "wait4_rss_bytes": 1136050176,
+            "wait4_ru_maxrss": 1136050176
+          },
+          "output": {
+            "bytes": 643,
+            "path": "generated/m100_1169/outputs/ladder_TRIADIC17_C24_0.json",
+            "sha256": "d706353b9ed0e6ae015e995bf74e23bd9289198e57e57de510d756fd7d88d623"
+          },
+          "prefix_trace": [
+            {
+              "branches": 253296,
+              "conflicts": 368,
+              "horizon": 49,
+              "seconds": 7.569216957956087,
+              "status": "SAT"
+            },
+            {
+              "branches": 215829,
+              "conflicts": 3555,
+              "horizon": 98,
+              "seconds": 10.147101957991254,
+              "status": "SAT"
+            }
+          ],
+          "solved_horizon": 98,
+          "status": "CAPPED"
+        },
+        {
+          "status": "UNRUN_FIRST_PLANT_WALL"
+        }
+      ],
+      "rung": "C24",
+      "status": "WALL"
+    },
+    {
+      "id": "TRIADIC17",
+      "nulls": [
+        {
+          "status": "UNRUN_FIRST_PLANT_WALL"
+        },
+        {
+          "status": "UNRUN_FIRST_PLANT_WALL"
+        }
+      ],
+      "plants": [
+        {
+          "first_death_bracket": null,
+          "grade": {
+            "correct": null,
+            "exact_reencryption": false,
+            "success": false,
+            "total": 1027
+          },
+          "monitor": {
+            "attempt": 0,
+            "cap_seconds": 600.0,
+            "command": [
+              "/Users/vycdev/eyeloop/venv/bin/python",
+              "/Users/vycdev/code/NoitaEyePuzzle-lane3/scripts/m100_1169_named.py",
+              "/Users/vycdev/code/NoitaEyePuzzle-lane3/generated/m100_1169/inputs/ladder_TRIADIC17_C12_0.json",
+              "/Users/vycdev/code/NoitaEyePuzzle-lane3/generated/m100_1169/outputs/ladder_TRIADIC17_C12_0.json"
+            ],
+            "last_errno": 0,
+            "log": {
+              "bytes": 714,
+              "path": "generated/m100_1169/logs/ladder_TRIADIC17_C12_0_0.log",
+              "sha256": "bc6ab1729a5b70e7c8f2a9c20628fd8190daf7fae887d87b4a1fa771074acb5f"
+            },
+            "max_consecutive_faults": 0,
+            "memory_cap_bytes": 6442450944,
+            "mode": "libproc",
+            "peak_rss_bytes": 1158103040,
+            "queue_wait_seconds": 5.8125006034970284e-05,
+            "reaped": true,
+            "reason": "EXIT",
+            "receipt": {
+              "bytes": 750,
+              "path": "generated/m100_1169/logs/ladder_TRIADIC17_C12_0_0.monitor.json",
+              "sha256": "754da5a6d9f39064f1a195e18c9921e8195489117b79d1ae7a10bba9dbbfa7a7"
+            },
+            "returncode": 0,
+            "seconds": 591.8178615000215,
+            "self_report": null,
+            "successful_libproc_samples": 1481,
+            "supervisor_returncode": 0,
+            "tag": "ladder_TRIADIC17_C12_0",
+            "wait4_rss_bytes": 1158103040,
+            "wait4_ru_maxrss": 1158103040
+          },
+          "output": {
+            "bytes": 641,
+            "path": "generated/m100_1169/outputs/ladder_TRIADIC17_C12_0.json",
+            "sha256": "26d0e43fbff6bbff5bf4b8a918592417a178c94c7e755adeecdc0d7a7d980879"
+          },
+          "prefix_trace": [
+            {
+              "branches": 232035,
+              "conflicts": 307,
+              "horizon": 49,
+              "seconds": 8.058161458990071,
+              "status": "SAT"
+            },
+            {
+              "branches": 223142,
+              "conflicts": 615,
+              "horizon": 98,
+              "seconds": 10.02723516599508,
+              "status": "SAT"
+            }
+          ],
+          "solved_horizon": 98,
+          "status": "CAPPED"
+        },
+        {
+          "status": "UNRUN_FIRST_PLANT_WALL"
+        }
+      ],
+      "rung": "C12",
+      "status": "WALL"
+    },
+    {
+      "id": "TRIADIC17",
+      "nulls": [
+        {
+          "status": "UNRUN_FIRST_PLANT_WALL"
+        },
+        {
+          "status": "UNRUN_FIRST_PLANT_WALL"
+        }
+      ],
+      "plants": [
+        {
+          "first_death_bracket": null,
+          "grade": {
+            "correct": null,
+            "exact_reencryption": false,
+            "success": false,
+            "total": 1027
+          },
+          "monitor": {
+            "attempt": 0,
+            "cap_seconds": 600.0,
+            "command": [
+              "/Users/vycdev/eyeloop/venv/bin/python",
+              "/Users/vycdev/code/NoitaEyePuzzle-lane3/scripts/m100_1169_named.py",
+              "/Users/vycdev/code/NoitaEyePuzzle-lane3/generated/m100_1169/inputs/ladder_TRIADIC17_M24_0.json",
+              "/Users/vycdev/code/NoitaEyePuzzle-lane3/generated/m100_1169/outputs/ladder_TRIADIC17_M24_0.json"
+            ],
+            "last_errno": 0,
+            "log": {
+              "bytes": 713,
+              "path": "generated/m100_1169/logs/ladder_TRIADIC17_M24_0_0.log",
+              "sha256": "1be0e0cafceb0d8d56c479a78098ffc2ea039863919953650e29c29f0ccc3fb6"
+            },
+            "max_consecutive_faults": 0,
+            "memory_cap_bytes": 6442450944,
+            "mode": "libproc",
+            "peak_rss_bytes": 1199734784,
+            "queue_wait_seconds": 4.700000863522291e-05,
+            "reaped": true,
+            "reason": "EXIT",
+            "receipt": {
+              "bytes": 749,
+              "path": "generated/m100_1169/logs/ladder_TRIADIC17_M24_0_0.monitor.json",
+              "sha256": "68beb715ca6f26313486e1fc3a6aba175046aec0b86e5468e6d90ec5612f9bed"
+            },
+            "returncode": 0,
+            "seconds": 591.9127079999889,
+            "self_report": null,
+            "successful_libproc_samples": 1499,
+            "supervisor_returncode": 0,
+            "tag": "ladder_TRIADIC17_M24_0",
+            "wait4_rss_bytes": 1199734784,
+            "wait4_ru_maxrss": 1199734784
+          },
+          "output": {
+            "bytes": 640,
+            "path": "generated/m100_1169/outputs/ladder_TRIADIC17_M24_0.json",
+            "sha256": "38ddd15d099051141981e72ef0837c874801722e1762e3b032d79461ec600aec"
+          },
+          "prefix_trace": [
+            {
+              "branches": 231581,
+              "conflicts": 421,
+              "horizon": 49,
+              "seconds": 7.673736834025476,
+              "status": "SAT"
+            },
+            {
+              "branches": 209407,
+              "conflicts": 689,
+              "horizon": 98,
+              "seconds": 9.407144583994523,
+              "status": "SAT"
+            }
+          ],
+          "solved_horizon": 98,
+          "status": "CAPPED"
+        },
+        {
+          "status": "UNRUN_FIRST_PLANT_WALL"
+        }
+      ],
+      "rung": "M24",
+      "status": "WALL"
+    },
+    {
+      "id": "TRIADIC17",
+      "nulls": [
+        {
+          "status": "UNRUN_FIRST_PLANT_WALL"
+        },
+        {
+          "status": "UNRUN_FIRST_PLANT_WALL"
+        }
+      ],
+      "plants": [
+        {
+          "first_death_bracket": null,
+          "grade": {
+            "correct": null,
+            "exact_reencryption": false,
+            "success": false,
+            "total": 1027
+          },
+          "monitor": {
+            "attempt": 0,
+            "cap_seconds": 900.0,
+            "command": [
+              "/Users/vycdev/eyeloop/venv/bin/python",
+              "/Users/vycdev/code/NoitaEyePuzzle-lane3/scripts/m100_1169_named.py",
+              "/Users/vycdev/code/NoitaEyePuzzle-lane3/generated/m100_1169/inputs/ladder_TRIADIC17_R_0.json",
+              "/Users/vycdev/code/NoitaEyePuzzle-lane3/generated/m100_1169/outputs/ladder_TRIADIC17_R_0.json"
+            ],
+            "last_errno": 0,
+            "log": {
+              "bytes": 710,
+              "path": "generated/m100_1169/logs/ladder_TRIADIC17_R_0_0.log",
+              "sha256": "21c0f8300346d2293ebdacd4738835f8b2f8ed6830c3271133907b6ff50615a9"
+            },
+            "max_consecutive_faults": 0,
+            "memory_cap_bytes": 6442450944,
+            "mode": "libproc",
+            "peak_rss_bytes": 1192099840,
+            "queue_wait_seconds": 4.1499966755509377e-05,
+            "reaped": true,
+            "reason": "EXIT",
+            "receipt": {
+              "bytes": 746,
+              "path": "generated/m100_1169/logs/ladder_TRIADIC17_R_0_0.monitor.json",
+              "sha256": "f456a715367335a6abb93c7885e402be3195398b42bdc406d1b07194a513844e"
+            },
+            "returncode": 0,
+            "seconds": 891.9189861250343,
+            "self_report": null,
+            "successful_libproc_samples": 2287,
+            "supervisor_returncode": 0,
+            "tag": "ladder_TRIADIC17_R_0",
+            "wait4_rss_bytes": 1192099840,
+            "wait4_ru_maxrss": 1192099840
+          },
+          "output": {
+            "bytes": 643,
+            "path": "generated/m100_1169/outputs/ladder_TRIADIC17_R_0.json",
+            "sha256": "a40669547788337ecb840fb5eeba41225a716599f07f9399e630327a93bb2bba"
+          },
+          "prefix_trace": [
+            {
+              "branches": 232049,
+              "conflicts": 298,
+              "horizon": 49,
+              "seconds": 7.975105500023346,
+              "status": "SAT"
+            },
+            {
+              "branches": 223665,
+              "conflicts": 1298,
+              "horizon": 98,
+              "seconds": 9.934584041999187,
+              "status": "SAT"
+            }
+          ],
+          "solved_horizon": 98,
+          "status": "CAPPED"
+        },
+        {
+          "status": "UNRUN_FIRST_PLANT_WALL"
+        }
+      ],
+      "rung": "R",
+      "status": "WALL"
     }
   ]
 }
