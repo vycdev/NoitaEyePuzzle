@@ -34,7 +34,7 @@ def main():
         # survivor rate. Zero is not a feasible prefix; do not quietly shrink
         # the required parent arm or run a differently budgeted Eye menu.
         arms,stats=menu_entries(gate['rung']);m=min(len(arms['real']),len(arms['decoy']))
-        draft=dict(real=arms['real'][:m],decoy=arms['decoy'][:m],null64=arms['null64'])
+        draft=dict(real=arms['real'][:m],decoy=arms['decoy'][:m],parent=read(ROOT/pilot['selected']['path'])['parent'])
         write(G/'menu/REQUEST_SELECTION1178.json',draft)
         freeze=dict(route='NO_FEASIBLE_45MIN_MENU',gate=pin(R/'OWNER_GATE1178.json'),pilot=pin(R/'MENU_PILOT1178.json'),menu_size=0,positive_prefix_feasible=False,required_parent_entries=512,forecast_parent_only_seconds=pilot['forecast_wall_seconds'],per_survivor_full_cap=600,prefilter=pilot.get('prefilter_build'),permission='No Eye import or crib call in this route. StageF requires its separate pushed freeze.',packet_sha256=PACKET_SHA)
         write(R/'FREEZE1178.json',freeze)
