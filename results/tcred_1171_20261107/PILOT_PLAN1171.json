@@ -1,0 +1,34 @@
+{
+  "status": "FROZEN_EXPOSED_PILOT_BEFORE_RESULTS",
+  "calls": [
+    {
+      "method": "X",
+      "plant": 1168100000,
+      "cap": 600,
+      "internal_cap": 597
+    },
+    {
+      "method": "Y",
+      "plant": 1168100000,
+      "cap": 600,
+      "internal_cap": 597
+    },
+    {
+      "method": "X",
+      "plant": 1168100001,
+      "cap": 600,
+      "internal_cap": 597
+    },
+    {
+      "method": "Y",
+      "plant": 1168100001,
+      "cap": 600,
+      "internal_cap": 597
+    }
+  ],
+  "concurrency": 2,
+  "initial_score": "matching ciphertext cells for A; exact maximum-weight card/glyph bijection for known text with hidden naming",
+  "Y_schedule": "30-second restarts, temperature 8*(.025**phase)+.15; every third restart random; otherwise 2-8 action perturbations from best; local single-coordinate proposal 80%, random legal action 20%",
+  "wall_rule": "Neither method returns certified A key on either exposed plant => REPLICATED_WALL; one stated fix, one re-pilot, fallback",
+  "not_gate_credit": true
+}
