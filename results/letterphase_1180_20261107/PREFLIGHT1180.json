@@ -1,0 +1,91 @@
+{
+  "passed": true,
+  "rows": [
+    {
+      "attempt": 0,
+      "cap_seconds": 20.0,
+      "command": [
+        "/Users/vycdev/eyeloop/venv/bin/python",
+        "/Users/vycdev/code/NoitaEyePuzzle/scripts/m101_1175_dummy_exact.py"
+      ],
+      "last_errno": 0,
+      "log": {
+        "bytes": 491,
+        "path": "generated/lp1180/logs/preflight_EXIT_0.log",
+        "sha256": "546ae4c1f63b0a6ce92817b60c06751e3989ce093e7d0ba5de6201358da17d98"
+      },
+      "max_consecutive_faults": 0,
+      "memory_cap_bytes": 1073741824,
+      "peak_rss_bytes": 223182848,
+      "queue_wait_seconds": 0.0,
+      "reaped": true,
+      "reason": "EXIT",
+      "returncode": 0,
+      "seconds": 1.610754374996759,
+      "self_report": null,
+      "successful_libproc_samples": 4,
+      "supervisor_returncode": 0,
+      "tag": "preflight_EXIT",
+      "wait4_rss_bytes": 223182848,
+      "wait4_ru_maxrss": 223182848
+    },
+    {
+      "attempt": 0,
+      "cap_seconds": 20.0,
+      "command": [
+        "/Users/vycdev/eyeloop/venv/bin/python",
+        "/Users/vycdev/code/NoitaEyePuzzle/scripts/m101_1175_dummy.py",
+        "large"
+      ],
+      "last_errno": 0,
+      "log": {
+        "bytes": 502,
+        "path": "generated/lp1180/logs/preflight_MEMORY_0.log",
+        "sha256": "03f2f19ecb812d8283350dacd517932aca99fa52032b63916066c843b997b4f1"
+      },
+      "max_consecutive_faults": 0,
+      "memory_cap_bytes": 1073741824,
+      "peak_rss_bytes": 1088847872,
+      "queue_wait_seconds": 0.0,
+      "reaped": true,
+      "reason": "MEMORY",
+      "returncode": -9,
+      "seconds": 11.089864625013433,
+      "self_report": null,
+      "successful_libproc_samples": 30,
+      "supervisor_returncode": 124,
+      "tag": "preflight_MEMORY",
+      "wait4_rss_bytes": 1088847872,
+      "wait4_ru_maxrss": 1088847872
+    },
+    {
+      "attempt": 0,
+      "cap_seconds": 3.0,
+      "command": [
+        "/Users/vycdev/eyeloop/venv/bin/python",
+        "/Users/vycdev/code/NoitaEyePuzzle/scripts/m101_1175_dummy.py",
+        "sleep"
+      ],
+      "last_errno": 0,
+      "log": {
+        "bytes": 491,
+        "path": "generated/lp1180/logs/preflight_TIME_0.log",
+        "sha256": "7d980ef89182c2aa3a51a5159256cb3acbbaba4515f72478c89c9aa50c4e853a"
+      },
+      "max_consecutive_faults": 0,
+      "memory_cap_bytes": 1073741824,
+      "peak_rss_bytes": 13008896,
+      "queue_wait_seconds": 0.0,
+      "reaped": true,
+      "reason": "TIME",
+      "returncode": -9,
+      "seconds": 3.063388250011485,
+      "self_report": null,
+      "successful_libproc_samples": 9,
+      "supervisor_returncode": 124,
+      "tag": "preflight_TIME",
+      "wait4_rss_bytes": 13008896,
+      "wait4_ru_maxrss": 13008896
+    }
+  ]
+}
