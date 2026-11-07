@@ -26105,3 +26105,13 @@ The one-rotor odometer recovered legal wirings with the full plaintext and input
 
 NEXT: Replace array-theory swap links with finite-site bit-vector state constraints and validate the five-site two-cell-prefix control before any full-size recovery.
 <!-- END_STEP1157 -->
+
+
+<!-- BEGIN_STEP1159 -->
+## Step1159 — TC4 finite-site decoder encoding race
+
+| Date / Tier1 / ID | Hypothesis, expected observation and test | Result and scope |
+|---|---|---|
+|2026-11-07 / Tier1 /1159-CONTROL|Finite-site card states remove array propagation overhead while preserving every legal key; compare all six frozen exhaustive key sets, two impossible faults and a disabled-rule mutant.|E1 PASS:6/6 complete key sets and3/3 fault/mutant verdicts; maximum control0.314s/52.141MiB. E2/E3 stop at first passing encoding. [Report](TCDEC3_20261107.md).|
+|2026-11-07 / Tier1 /1159-RESOURCE|Measure full-size known-key and unknown-action TRAIN calls before fresh plants.|Full-key physical replay passes1027cells; initial managed-memory limit exceeded6GiB RSS in a capped pilot. Corrected own-child RSS guard and final reruns pending; no Eye access.|
+<!-- END_STEP1159 -->

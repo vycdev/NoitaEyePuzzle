@@ -1,0 +1,187 @@
+{
+  "blinding": "Procedural single-executor sealing, not OS isolation or independent human blinding. Solver child receives only ciphertext, permitted crib, optional naming information and public domains. Answers are separate and never supplied as actions.",
+  "block3_controls": {
+    "bytes": 9046,
+    "path": "results/tcdec3_1159_20261107/BLOCK3_CONTROLS1159.json",
+    "sha256": "0cee5c8dc703756da846a0188b5ce92d5f01c1089226d6cf4f3455ffd15d4748"
+  },
+  "caps": "Solver budget includes model build; parent5s grace only for final output/reaping. Stage2 ends140min after start. All numerical workers serial.",
+  "controls": {
+    "bytes": 17347,
+    "path": "results/tcdec3_1159_20261107/CONTROLS_E1_1159.json",
+    "sha256": "5427b748a017e8a544b73a6d7297ee7203df94c9c585827466e13dcc17e7a625"
+  },
+  "development": {
+    "bytes": 8786,
+    "path": "results/tcdec3_1159_20261107/DEVELOPMENT1159.json",
+    "sha256": "855d6e3a0ec384dca29dee506114fe5f7796062607d1a9530c2c210fbe9a98ae"
+  },
+  "gate_null_seeds": [
+    1159450000,
+    1159450001,
+    1159450002,
+    1159450003
+  ],
+  "gate_seeds": [
+    1159400000,
+    1159400001,
+    1159400002,
+    1159400003
+  ],
+  "implementation": [
+    {
+      "bytes": 13596,
+      "path": "scripts/tc1159_e1.cpp",
+      "sha256": "be5aa8d72548d4a47130c945f06dc11b69a30046c746e5e40b323cf4e480f2c8"
+    },
+    {
+      "bytes": 1676,
+      "path": "scripts/tc1159_build.py",
+      "sha256": "14a7b5e0f6e5e52802b5930baf87db5beb96fde1d86505084e051706dcff6dad"
+    },
+    {
+      "bytes": 2758,
+      "path": "scripts/tc1159_common.py",
+      "sha256": "3bef34a24961d716901ec080332017bbcdb296e89736aecdff9adc8114a98e78"
+    },
+    {
+      "bytes": 3060,
+      "path": "scripts/tc1159_models.py",
+      "sha256": "464f6c3a9db234400b03f61f0c653b8c09cb6bc8d57e33a74746916b324391de"
+    },
+    {
+      "bytes": 2924,
+      "path": "scripts/tc1159_source.py",
+      "sha256": "11184dce54f6d621bad6b7bd87ee86438a1f41d891425a1397d274f362fe1b36"
+    },
+    {
+      "bytes": 3742,
+      "path": "scripts/tc1159_runner.py",
+      "sha256": "b9f10a4f83accaecfeb458bfa864340f3991747ccd9260fce611358cfa2a2e17"
+    },
+    {
+      "bytes": 12866,
+      "path": "scripts/tc1159_campaign.py",
+      "sha256": "23d8eddd4c5ec9d1797bfe4c87868da01afb692943460124f9ed0f3c391a79f3"
+    },
+    {
+      "bytes": 3133,
+      "path": "scripts/n1x995_source.py",
+      "sha256": "285610e45b49d582dbfa1bce8f26d4f4c4602899a9caaf06f2cf6ca0aa308f82"
+    },
+    {
+      "bytes": 3981,
+      "path": "scripts/n1x995_nulls.py",
+      "sha256": "f1c7f173916181c5d9cb0047cdc59ca8e3ee73583f6db563a11ea947a90de694"
+    },
+    {
+      "bytes": 4310,
+      "path": "scripts/kc1152_models.py",
+      "sha256": "fa281fb0547798e0610fc82bd515fbc3b35889fe4359673739dd6f090fe3ca7b"
+    },
+    {
+      "bytes": 4847,
+      "path": "scripts/lfn981_null_kernel.cpp",
+      "sha256": "8c839fda1df45b95fcb9128424f4b3a4e7b047c21d52cbc9b016c4731776a356"
+    },
+    {
+      "bytes": 1631,
+      "path": "scripts/lfn981_null_detect.cpp",
+      "sha256": "3a7c2c62dc7c626ec26f8af905704779dce389f84d1723d6218f81800a4d2084"
+    }
+  ],
+  "key_prior": "Independent uniform legal even endpoints through insertion-polynomial coefficient sampling with exact no-double rejection; uniform83label naming.",
+  "mechanics": "A27=abcdefghijklmnopqrstuvwxyz followed by space; S(p)=p+1mod83; reader[a]=3a; T0=id; each other action any even permutation of transposition radius<=4; canonical unique insertion swaps with0/2/4 active pairs; exact Ta^-1(3a-1) outside reader bank; emit before update; per-body reset; all1027cells.",
+  "memory": {
+    "child_budget_MiB": 6144,
+    "macos_rlimit_as_supported": false,
+    "macos_rlimit_data_supported": false,
+    "rss": "Exact per-child blocking wait4 peak; memory limits are managed Z3 allocation and solver limits; parent watchdog also monitors only its own child RSS.",
+    "rss_guard_MiB": 5632,
+    "rss_poll_seconds": 0.5,
+    "solver_max_memory_MiB": 5000,
+    "threads": 1,
+    "z3_managed_allocation_limit_MiB": 5000
+  },
+  "model": "TC4_FIXED83CYCLE_READER3a_T0ID_FREE83NAMING",
+  "native_binary": {
+    "bytes": 330056,
+    "path": "generated/tc1159/e1_1159",
+    "sha256": "0c697068e3f2477a5a5ef9d6cdf2525c822faca657ce0c6997617cb8d922aaca"
+  },
+  "native_build": {
+    "bytes": 1650,
+    "path": "results/tcdec3_1159_20261107/BUILD_E1_1159.json",
+    "sha256": "259195d460820a965e1b291faddfc9c1a750724ba1829e7a925ca305c8f35553"
+  },
+  "null_binary": {
+    "bytes": 53728,
+    "path": "generated/tc1159/null995.dylib",
+    "sha256": "bec8f534bcf13a75c9fb6d37341de120d4c866efdcf4c905540e32c8bafb73eb"
+  },
+  "null_build": {
+    "bytes": 696,
+    "path": "results/tcdec3_1159_20261107/NULL_BUILD1159.json",
+    "sha256": "230b5af49f4a3743db41c9958aa7ea3a53453a0bfbf5beb4f12dfc178e34581f"
+  },
+  "owner_rule": "At least1007/1027 correct; any residual certified by legal selected and planted keys re-encrypting respective complete texts exactly to same ciphertext. Unique-plaintext models require exact. Fresh gate>=3of4 plus no readable matched-null outputs;3of4is marginal.",
+  "pilot_null_seeds": [
+    1159150000,
+    1159150001
+  ],
+  "pilot_seeds": [
+    1159100000,
+    1159100001
+  ],
+  "reservations": {
+    "bytes": 4906,
+    "path": "results/tcdec3_1159_20261107/RESERVATIONS1159.json",
+    "sha256": "8b62c9626a9df64695cc5e33783bb8f44ff30aeeb137ac1bf900c510b6a84ce6"
+  },
+  "rung_rule": "FULL_POWERED requires both plants owner-pass and both nulls UNSAT or CAPPED without any witness. A first-plant CAP makes only that rung WALL, skips its second plant/nulls, then proceeds to next rung. SAT below threshold is NOT_POWERED. R1L12 runs only if OPENL12walls. L* is shortest powered OPEN rung only.",
+  "rungs": [
+    {
+      "cap": 600,
+      "fixed_naming": true,
+      "id": "R0a",
+      "length": "full"
+    },
+    {
+      "cap": 900,
+      "id": "R0",
+      "length": "full"
+    },
+    {
+      "cap": 900,
+      "id": "OPEN_L24",
+      "length": 24,
+      "opening": true
+    },
+    {
+      "cap": 900,
+      "id": "OPEN_L12",
+      "length": 12,
+      "opening": true
+    },
+    {
+      "cap": 900,
+      "id": "R1_L12",
+      "length": 12
+    }
+  ],
+  "selection": "First complete legal SAT key; independent physical re-encryption before output; seal all outputs in each rung before grading.",
+  "solver": "E1 finite-site QF_BV, one7bit state per site/clock with sparse local swap equalities; no arrays, source windows or language score.",
+  "source": "Pinned pure n1x995 source: natural corpus windows, known shared-opening trie and copied-window segments with joins disclosed; exact9lengths and18copy pairs. Not unrestricted uninterrupted prose.",
+  "status": "FROZEN_BEFORE_GENERATION",
+  "structured_arm": {
+    "condition": "Both OPEN rungs wall or neither is powered within stage2 budget. Matched sources/actions reuse1159100000-1; only naming changes, uniformly within fixed numeric triples, seed+20000. No gate transfer to free naming.",
+    "naming": "BLOCK3",
+    "rung": {
+      "cap": 900,
+      "id": "BLOCK3_R0",
+      "length": "full",
+      "naming_model": "BLOCK3"
+    }
+  },
+  "utc": "2026-11-07T01:51:49.532791+00:00"
+}

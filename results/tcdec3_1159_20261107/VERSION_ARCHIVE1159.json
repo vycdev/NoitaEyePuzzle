@@ -1,0 +1,46 @@
+{
+  "archive": [
+    {
+      "receipt": {
+        "bytes": 15259,
+        "path": "results/tcdec3_1159_20261107/CONTROLS_E1_1159_V1.json",
+        "sha256": "98ab05c31043ae99ce112a8560a5be30f4f70a025f72c173edb4d8d63efb7098"
+      },
+      "source": {
+        "bytes": 13124,
+        "path": "scripts/tc1159_e1_v1.cpp",
+        "sha256": "58f727486ade8ca8fc5452f942084bc18daf7ff71091554be58ea61e9670d367"
+      },
+      "version": "v1"
+    },
+    {
+      "receipt": {
+        "bytes": 31920,
+        "path": "results/tcdec3_1159_20261107/CONTROLS_E1FINAL_1159.json",
+        "sha256": "d0599a6d823bd8a8bbbc9f7acfb91c00a9a56883b308f56a1fe6bc50d28c4701"
+      },
+      "source": {
+        "bytes": 13502,
+        "path": "scripts/tc1159_e1_v2.cpp",
+        "sha256": "979a2fc7815448861ac42b854672da77e5cb1ccda99c9fedbd21196c399f167f"
+      },
+      "version": "v2"
+    },
+    {
+      "receipt": {
+        "bytes": 17237,
+        "path": "results/tcdec3_1159_20261107/CONTROLS_E1PROD_1159.json",
+        "sha256": "d30f0f04846eb800e11985847fd8ba4102856a3ecdc3106e081db6a553ed845e"
+      },
+      "source": {
+        "bytes": 13565,
+        "path": "scripts/tc1159_e1_v3.cpp",
+        "sha256": "2db78b5740fc77fafa968d59824a5221ffc26ac49805fe063adab906f8390346"
+      },
+      "version": "v3"
+    }
+  ],
+  "correction": "Initial unsupported tactic unknowns and optional known-key cap were not wrong mathematical verdicts. The inherited FAILED_CONTROL label in FAILED_CONTROL1159_V3 is withdrawn; its original bytes remain preserved.",
+  "resource_overrun": "Initial preproduction naming-supplied TRAIN peak6857.297MiB exceeded the intended6144MiB RSS budget. Final managed5000MiB and own-child5632MiB RSS guard correct this; final exact controls and all pilots were rerun.",
+  "status": "PASS"
+}

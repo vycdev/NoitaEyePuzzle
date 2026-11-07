@@ -1,0 +1,24 @@
+"""Unchanged A27 v3, report only after complete legal puzzle witnesses."""
+from tc1159_common import *
+import numpy as np
+import shutil
+_MODEL=None
+defs('scripts/fs1076_readability.py',['model'],globals())
+defs('scripts/m74g_1014_v3.py',['features','independent_features'],globals())
+
+def prepare():
+    old=read(ROOT/'results/marathon84_1073_20261105/SCORER1073.json')
+    for row in old['training']:
+        src=ROOT/row['pin']['path'];assert pin(src)==row['pin'];shutil.copyfile(src,G/f'books/TRAIN{row["book"]}.txt')
+    model();assert pin(G/'lm27.npy')['sha256']==old['table']['sha256']
+    text=(G/'books/TRAIN11.txt').read_text();pt=[[ABC.index(c) for c in text[1000+sum(L[:b]):1000+sum(L[:b+1])]] for b in range(9)]
+    x=features(pt);y=independent_features(pt)
+    assert all(abs(x[k]-y[k])<1e-7 and abs(x[k]-old['control'][k])<1e-7 for k in x)
+    write(R/'READABILITY1159.json',dict(status='PASS',report_only=True,never_guides_search=True,training=old['training'],table=pin(G/'lm27.npy'),equations=pin(ROOT/'scripts/m74g_1014_v3.py'),implementation=pin(Path(__file__)),control=x,independent=y))
+
+def score(pt):
+    x=features(pt);y=independent_features(pt)
+    assert all(abs(x[k]-y[k])<1e-7 for k in x)
+    return x
+
+if __name__=='__main__':prepare()

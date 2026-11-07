@@ -1,0 +1,219 @@
+{
+  "both_development_calls_capped": true,
+  "information": "Full plaintext always supplied. TRAIN packet reused; no fresh recovery credit.",
+  "next_stage": "STAGE4_LEGALITY_ONLY",
+  "price": {
+    "interpretation": "A cap supplies no time-only completion forecast or exclusion. No positive completion rate is inferred.",
+    "memory_budget_MiB": 6144,
+    "peak_rss_bytes": 7190396928,
+    "seconds_budget_each": 300
+  },
+  "rows": [
+    {
+      "cap_seconds": 90,
+      "component": "known_key",
+      "input": {
+        "bytes": 48446,
+        "path": "generated/tc1159/inputs/development_known_key.json",
+        "sha256": "c2a380204e69cbcac580cc0fe476a41f362878977cc60014f794044fe4e9cf45"
+      },
+      "nodes": null,
+      "output": {
+        "bytes": 48136,
+        "path": "generated/tc1159/outputs/development_known_key.json",
+        "sha256": "11af55c883d69dc5b58d0dd6806f76a072a667b3fb8d825bb339daf3c0833bd6"
+      },
+      "peak_rss_bytes": 1434517504,
+      "progress": {
+        "actions_fixed_certified": 27,
+        "allocation_cap_MiB": 6144,
+        "assertions": 80352,
+        "checks": 1,
+        "distinct_emission_constraints": 918,
+        "elapsed_seconds": 15.441330167,
+        "endpoint_entries_fixed_certified": 2241,
+        "fixing_scope": "Explicit reset facts plus whole-value inferred SAT units; certified lower bounds, not all bit-level or entailed fixed values.",
+        "local_swap_links": 3432,
+        "memory_cap_MiB": 6144,
+        "names_fixed_certified": 83,
+        "nodes": null,
+        "nodes_available": false,
+        "os_address_limit_set": false,
+        "os_data_limit_set": false,
+        "path_updates": 0,
+        "peak_rss_bytes": 1434517504,
+        "phase": "check_returned",
+        "root_unit_audit": {
+          "available": true,
+          "fully_fixed_unknown_actions": 26,
+          "units": 80135,
+          "whole_naming_values": 83
+        },
+        "statistics": {
+          "max memory": 928.38,
+          "memory": 765.03,
+          "num allocs": 5177293324.0,
+          "rlimit count": 17627743,
+          "sat mk var": 1,
+          "solve-eqs-elim-vars": 78404,
+          "solve-eqs-steps": 78408,
+          "time": 11.427
+        },
+        "z3_result": "sat"
+      },
+      "reason": "COMPLETE_PHYSICALLY_VERIFIED_KEY",
+      "receipt": {
+        "cap_seconds": 95,
+        "child_pid": 15240,
+        "command": [
+          "/Users/vycdev/code/NoitaEyePuzzle/generated/tc1159/e1_1159",
+          "/Users/vycdev/code/NoitaEyePuzzle/generated/tc1159/inputs/development_known_key.json",
+          "/Users/vycdev/code/NoitaEyePuzzle/generated/tc1159/outputs/development_known_key.json"
+        ],
+        "killed": false,
+        "log": {
+          "bytes": 67,
+          "path": "generated/tc1159/tmp/development_known_key.log",
+          "sha256": "8f9f60a366124b903320ca6d85e61c5699a6f62aec127601f4c40c4586de854b"
+        },
+        "peak_rss_bytes": 1434517504,
+        "reaped": true,
+        "returncode": 0,
+        "seconds": 16.119251166994218,
+        "solver_memory_cap_MiB": 6144,
+        "status": "SAT",
+        "tag": "development_known_key"
+      },
+      "seconds": 15.442080542,
+      "status": "SAT"
+    },
+    {
+      "cap_seconds": 300,
+      "component": "naming_supplied",
+      "input": {
+        "bytes": 20923,
+        "path": "generated/tc1159/inputs/development_naming_supplied.json",
+        "sha256": "27f703190eac2eefb9dc5c32b6820cb589b5cc3229cdc9c7424e575acd5260af"
+      },
+      "nodes": null,
+      "output": {
+        "bytes": 828,
+        "path": "generated/tc1159/outputs/development_naming_supplied.json",
+        "sha256": "f30f8fca58b26e4fdf765fb85bf93e70588773c5df41bd30f181a7266e1f9a8d"
+      },
+      "peak_rss_bytes": 7190396928,
+      "progress": {
+        "actions_fixed_certified": 1,
+        "allocation_cap_MiB": 6144,
+        "assertions": 80109,
+        "distinct_emission_constraints": 918,
+        "elapsed_seconds": 3.497684792,
+        "endpoint_entries_fixed_certified": 83,
+        "fixing_scope": "Explicit reset facts plus whole-value inferred SAT units; certified lower bounds, not all bit-level or entailed fixed values.",
+        "local_swap_links": 3432,
+        "memory_cap_MiB": 6144,
+        "names_fixed_certified": 83,
+        "nodes": null,
+        "nodes_at_last_checkpoint": null,
+        "nodes_available": false,
+        "os_address_limit_set": false,
+        "os_data_limit_set": false,
+        "path_updates": 0,
+        "peak_rss_bytes": 696565760,
+        "phase": "checking"
+      },
+      "reason": "CHILD_PROCESS_EXIT_WITHOUT_OUTPUT",
+      "receipt": {
+        "cap_seconds": 305,
+        "child_pid": 15246,
+        "command": [
+          "/Users/vycdev/code/NoitaEyePuzzle/generated/tc1159/e1_1159",
+          "/Users/vycdev/code/NoitaEyePuzzle/generated/tc1159/inputs/development_naming_supplied.json",
+          "/Users/vycdev/code/NoitaEyePuzzle/generated/tc1159/outputs/development_naming_supplied.json"
+        ],
+        "killed": false,
+        "log": {
+          "bytes": 92,
+          "path": "generated/tc1159/tmp/development_naming_supplied.log",
+          "sha256": "9d25798c036f30a36426753298d3ebb86bcc565cf89da0f237081893dab1b495"
+        },
+        "peak_rss_bytes": 7190396928,
+        "reaped": true,
+        "returncode": -6,
+        "seconds": 91.4396475829999,
+        "solver_memory_cap_MiB": 6144,
+        "status": "CAPPED",
+        "tag": "development_naming_supplied"
+      },
+      "seconds": 91.43865208298666,
+      "status": "CAPPED"
+    },
+    {
+      "cap_seconds": 300,
+      "component": "fully_hidden",
+      "input": {
+        "bytes": 20250,
+        "path": "generated/tc1159/inputs/development_fully_hidden.json",
+        "sha256": "ccc742491c5d7451a9df60f3762c95c35799505ddf68a40755c547844641e44e"
+      },
+      "nodes": null,
+      "output": {
+        "bytes": 827,
+        "path": "generated/tc1159/outputs/development_fully_hidden.json",
+        "sha256": "dbdac798f26ee9cf9f6991c8c899ccf1b466304269276317830bc80f16dfc7ec"
+      },
+      "peak_rss_bytes": 6130188288,
+      "progress": {
+        "actions_fixed_certified": 1,
+        "allocation_cap_MiB": 6144,
+        "assertions": 80026,
+        "distinct_emission_constraints": 918,
+        "elapsed_seconds": 3.406702667,
+        "endpoint_entries_fixed_certified": 83,
+        "fixing_scope": "Explicit reset facts plus whole-value inferred SAT units; certified lower bounds, not all bit-level or entailed fixed values.",
+        "local_swap_links": 3432,
+        "memory_cap_MiB": 6144,
+        "names_fixed_certified": 1,
+        "nodes": null,
+        "nodes_at_last_checkpoint": null,
+        "nodes_available": false,
+        "os_address_limit_set": false,
+        "os_data_limit_set": false,
+        "path_updates": 0,
+        "peak_rss_bytes": 696483840,
+        "phase": "checking"
+      },
+      "reason": "CHILD_PROCESS_EXIT_WITHOUT_OUTPUT",
+      "receipt": {
+        "cap_seconds": 305,
+        "child_pid": 15274,
+        "command": [
+          "/Users/vycdev/code/NoitaEyePuzzle/generated/tc1159/e1_1159",
+          "/Users/vycdev/code/NoitaEyePuzzle/generated/tc1159/inputs/development_fully_hidden.json",
+          "/Users/vycdev/code/NoitaEyePuzzle/generated/tc1159/outputs/development_fully_hidden.json"
+        ],
+        "killed": false,
+        "log": {
+          "bytes": 92,
+          "path": "generated/tc1159/tmp/development_fully_hidden.log",
+          "sha256": "9d25798c036f30a36426753298d3ebb86bcc565cf89da0f237081893dab1b495"
+        },
+        "peak_rss_bytes": 6130188288,
+        "reaped": true,
+        "returncode": -6,
+        "seconds": 197.64722454198636,
+        "solver_memory_cap_MiB": 6144,
+        "status": "CAPPED",
+        "tag": "development_fully_hidden"
+      },
+      "seconds": 197.6454415830085,
+      "status": "CAPPED"
+    }
+  ],
+  "source": {
+    "bytes": 48446,
+    "path": "generated/tc1154/inputs/development_final_knownkey.json",
+    "sha256": "c2a380204e69cbcac580cc0fe476a41f362878977cc60014f794044fe4e9cf45"
+  },
+  "status": "COMPLETE"
+}

@@ -1,0 +1,91 @@
+{
+  "information": "Full plaintext always supplied. TRAIN packet reused, exposed development only.",
+  "rows": [
+    {
+      "cap_seconds": 90,
+      "component": "known_key",
+      "input": {
+        "bytes": 48446,
+        "path": "generated/tc1159/inputs/development_v2_known_key.json",
+        "sha256": "c2a380204e69cbcac580cc0fe476a41f362878977cc60014f794044fe4e9cf45"
+      },
+      "nodes": null,
+      "output": {
+        "bytes": 1170,
+        "path": "generated/tc1159/outputs/development_v2_known_key.json",
+        "sha256": "d2edd0ffdfe082565f6c816c34d145916cf1375a3d8d139356a96f7f88e26db8"
+      },
+      "peak_rss_bytes": 4172529664,
+      "progress": {
+        "actions_fixed_certified": 27,
+        "allocation_cap_MiB": 5000,
+        "assertions": 83754,
+        "checks": 1,
+        "distinct_emission_constraints": 918,
+        "elapsed_seconds": 90.610409875,
+        "endpoint_entries_fixed_certified": 2241,
+        "fixing_scope": "Explicit reset facts plus whole-value inferred SAT units; certified lower bounds, not all bit-level or entailed fixed values.",
+        "local_swap_links": 3432,
+        "memory_cap_MiB": 6144,
+        "names_fixed_certified": 83,
+        "nodes": null,
+        "nodes_available": false,
+        "os_address_limit_set": false,
+        "os_data_limit_set": false,
+        "path_updates": 0,
+        "peak_rss_bytes": 4141776896,
+        "phase": "check_returned",
+        "root_unit_audit": {
+          "available": true,
+          "fully_fixed_unknown_actions": 0,
+          "units": 23620,
+          "whole_naming_values": 0
+        },
+        "statistics": {
+          "max memory": 3693.4,
+          "memory": 2711.27,
+          "num allocs": 11324550587.0,
+          "rlimit count": 7640122,
+          "time": 86.785
+        },
+        "z3_result": "unknown"
+      },
+      "reason": "timeout",
+      "receipt": {
+        "cap_seconds": 95,
+        "child_memory_budget_MiB": 6144,
+        "child_pid": 15478,
+        "command": [
+          "/Users/vycdev/code/NoitaEyePuzzle/generated/tc1159/e1_1159",
+          "/Users/vycdev/code/NoitaEyePuzzle/generated/tc1159/inputs/development_v2_known_key.json",
+          "/Users/vycdev/code/NoitaEyePuzzle/generated/tc1159/outputs/development_v2_known_key.json"
+        ],
+        "killed": false,
+        "log": {
+          "bytes": 69,
+          "path": "generated/tc1159/tmp/development_v2_known_key.log",
+          "sha256": "31cb74642d91bb7babfee8efba6093f6fc5f78f931cfbae570b076c3b84bc0fb"
+        },
+        "peak_rss_bytes": 4172529664,
+        "reaped": true,
+        "returncode": 0,
+        "rss_guard_MiB": 5632,
+        "rss_samples": 189,
+        "sampled_peak_rss_bytes": 4169007104,
+        "seconds": 94.54789933300344,
+        "solver_managed_memory_MiB": 5000,
+        "status": "CAPPED",
+        "tag": "development_v2_known_key",
+        "within_child_budget": true
+      },
+      "seconds": 90.611007625,
+      "status": "CAPPED"
+    }
+  ],
+  "source": {
+    "bytes": 48446,
+    "path": "generated/tc1154/inputs/development_final_knownkey.json",
+    "sha256": "c2a380204e69cbcac580cc0fe476a41f362878977cc60014f794044fe4e9cf45"
+  },
+  "status": "IN_PROGRESS"
+}

@@ -1,0 +1,45 @@
+{
+  "binary": {
+    "bytes": 330056,
+    "path": "generated/tc1159/e1_1159",
+    "sha256": "a34dc21ab1dc308ffd42dbf12ee2f4586f59680585e3a936ae25277f69eafc4b"
+  },
+  "command": [
+    "clang++",
+    "-O2",
+    "-std=c++17",
+    "-fintegrated-cc1",
+    "-I/Users/vycdev/code/NoitaEyePuzzle/generated/tc1159/include",
+    "-I/Users/vycdev/eyeloop/venv/lib/python3.12/site-packages/z3/include",
+    "/Users/vycdev/code/NoitaEyePuzzle/scripts/tc1159_e1.cpp",
+    "-L/Users/vycdev/eyeloop/venv/lib/python3.12/site-packages/z3/lib",
+    "-lz3",
+    "-Wl,-rpath,/Users/vycdev/eyeloop/venv/lib/python3.12/site-packages/z3/lib",
+    "-o",
+    "/Users/vycdev/code/NoitaEyePuzzle/generated/tc1159/e1_1159"
+  ],
+  "compiler_parent_timeout_seconds": 120,
+  "header": {
+    "bytes": 919975,
+    "path": "generated/tc1159/include/json.hpp",
+    "sha256": "9bea4c8066ef4a1c206b2be5a36302f8926f7fdc6087af5d20b417d0cf103ea6",
+    "url": "https://raw.githubusercontent.com/nlohmann/json/v3.11.3/single_include/nlohmann/json.hpp"
+  },
+  "seconds": 10.911446999991313,
+  "source": {
+    "bytes": 13565,
+    "path": "scripts/tc1159_e1.cpp",
+    "sha256": "2db78b5740fc77fafa968d59824a5221ffc26ac49805fe063adab906f8390346"
+  },
+  "status": "PASS",
+  "threads": 1,
+  "z3_headers": {
+    "path": "/Users/vycdev/eyeloop/venv/lib/python3.12/site-packages/z3/include/z3++.h",
+    "sha256": "b1de893f2687526ca0869a377de93d9427988ca83a4305a2a8499d139f34f181"
+  },
+  "z3_library": {
+    "bytes": 32244248,
+    "path": "/Users/vycdev/eyeloop/venv/lib/python3.12/site-packages/z3/lib/libz3.dylib",
+    "sha256": "e912c610ffb91c76739b17086e70ed2ac203bd731a403b728004facef30e2a14"
+  }
+}
