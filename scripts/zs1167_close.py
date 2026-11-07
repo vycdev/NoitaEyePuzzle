@@ -85,7 +85,8 @@ def document():
  ladderrows=['|'+r['model']+'|'+r['rung']+'|'+r['status']+'|'+str([p['correct'] for p in r['plants']])+'|'+str([p['status'] for p in r['nulls']])+'|' for r in lad['rows']]
  erows=[]
  for model,byh in eye['summaries'].items():
-  for h,d in byh.items():
+  for h in sorted(byh,key=int):
+   d=byh[h]
    def desc(k):
     z=d[k];c={k:v for k,v in z['counts'].items() if v};return str(c)+'; SAT '+str(z['SAT_rate_bounds'])
    erows.append('|'+model+'|'+h+'|'+'|'.join(desc(k) for k in ('Eye','iid','opening_conditioned','parent_null'))+'|')
@@ -93,6 +94,7 @@ def document():
  benchmark=f"Chronological final encoding: {kb['ZSUCC']['status']} in {kb['ZSUCC'].get('seconds')} s. "
  if 'SAT_companion' in kb:benchmark+=f"Fixed-naming successor-SAT companion: {kb['SAT_companion']['status']} in {kb['SAT_companion'].get('seconds')} s, {kb.get('SAT_correct')} correct characters. "
  unrun_cases=[dict(model=r['model'],rung=r['rung'],case=p['case']) for r in lad['rows'] for p in r['plants'] if p['status']=='UNRUN_TIME_LIMIT']
+ maxprefix={m:max((r.get('certified_prefix',r['horizon'] if r['status']=='SAT' else 0) for r in eye['rows'] if r['model']==m and r['kind']=='Eye'),default=0) for m in ('M1','M2')}
  solverpeak=max((c['peak_rss_bytes'] for c in children if not c['tag'].startswith('preflight')),default=0)
  report=f'''# ZSUCC — step 1167, lane 1
 
@@ -110,7 +112,7 @@ M2 has an exact affine coordinate gauge of 83×82=6,806: B'=uB+v, d'=u d, sigma'
 
 The initial frontier-only implementation and final propagation implementation remain separately receipted. Six reduced 1164 puzzles have complete key counts **{[r.get('key_count') for r in controls['reduced1164']]}**, all equal to the independent brute-force oracle. Six additional partial-crib M1 sets and two partial-crib M2 sets also match their complete independent key sets; two canonical-coordinate witness checks pass. Two additional unknown-bank complete sets have **{[r['key_count'] for r in controls['M2_reduced']]}** keys. Both proved faults return UNSAT: contradictory known reset emissions and a first glyph outside the supplied reader bank. Removing the no-double mechanism lets a zero-shift mutant accept a repeated glyph which production rejects. Two full-size supplied-key cases per model recover **all 1,027 characters in each of four cases** and independently re-encrypt.
 
-{('The fixed-naming companion expresses precisely the same successor relation with one-hot letter and successor variables and a single-thread learned-clause SAT completion. It does not consume an answer or language score. Its six complete reduced key sets, two full-size supplied-key controls and mechanism-off pair also pass. It is used only when M1 naming is supplied; unknown-naming Eye legality always uses the chronological consumer.' if sat else '')}
+{('The fixed-naming companion expresses precisely the same successor relation with one-hot letter and successor variables and a single-thread learned-clause SAT completion. It does not consume an answer or language score. Its six complete reduced key sets, two full-size supplied-key controls and mechanism-off pair also pass. It was benchmarked with M1 naming supplied, remained capped, and was not selected for the fresh ladder. Unknown-naming Eye legality always uses the chronological consumer.' if sat else '')}
 
 ## Paid counts, orientation and historical benchmark
 
@@ -140,7 +142,7 @@ L*={lad['Lstar']}. A recovery requires at least 1,007 of 1,027 letters plus lega
 
 ## One frozen Eye import and horizon comparisons
 
-[FREEZE1167](../results/zsucc_1167_20261107/FREEZE1167.json) is pushed before the sole public packet import. Route **{eye['route']}**. Prior all-nine framing,83labels,no doubles,opening mask/copy diagnostics and1164counts are already exposed; no held-out message claim is made. The new prediction is exact legality and readable output under this frozen decoder. A capped full call is not a rejection, and a submitted255-cell prefix is not a SAT certificate.
+[FREEZE1167](../results/zsucc_1167_20261107/FREEZE1167.json) is pushed before the sole public packet import. Route **{eye['route']}**. Prior all-nine framing,83labels,no doubles,opening mask/copy diagnostics and1164counts are already exposed; no held-out message claim is made. The new prediction is exact legality and readable output under this frozen decoder. A capped full call is not a rejection, and a submitted 255-cell prefix is not a SAT certificate. Largest independently certified Eye prefixes are **M1 {maxprefix['M1']}** and **M2 {maxprefix['M2']}** characters; neither exceeds 255.
 
 Budgets are per packet/model:600sEye and300scomparison, shared across49/98/255/full as2%/3%/10%/85%. This allocation is frozen before access. Both Eye models receive their complete horizon campaign first; comparison packets then advance in common-horizon rounds. This prevents late comparison caps from leaving an Eye model unattempted. Exact earlier UNSAT carries to extensions without another query. Caps and time-limited unrun comparisons remain in every denominator; intervals below bound the SAT rate, rather than treating unfinished cases as zero. Four parent nulls use seeds1167300000–3; eight iid and eight opening-conditioned strings use1167600000–7and1167600100–7. The parent constructor preserves the original detected spans/borders,first49,openingforks,bodyhistograms,no doubles,atleast30changedcells,andnotacommonrename. All seed replays occur inside authorizedStage4.
 
@@ -187,7 +189,7 @@ NEXT: {NEXT}
  else:text+=entries
  ledger.write_text(text.rstrip()+'\n')
  summary=f"Step1167ZSUCC:8completeoracles,2faults,mutant,4full-keycontrolsPASS;K1164={finalK['status']}@{finalK.get('seconds')}s;L*={lad['Lstar']};gate={gate['status']};Eye={eye['route']};readable={readable}."
- mp=ROOT/'data/research-map.json';data=read(mp);node=next(n for n in data['nodes'] if n['id']=='copy-structure-admission-1163');node['observed']=node['observed'].split(' Step1167ZSUCC:')[0]+' '+summary;node['limits']+=' Successor exactness is validated on finite controls; naming-only recovery is not an unknown-key gate. Prefix caps and time-limited comparisons remain UNKNOWN. Unknown-reader source-name permutations are not98%source recovery.';node['next']=NEXT;node['revisitWhen']='A fresh naming-supplied successor method recovers full practice texts before moving to unknown coordinates and a recovery gate.';node['evidence'].extend([dict(label='ZSUCC successor decoder and recovery ladder',path='notes/ZSUCC_20261107.md'),dict(label='ZSUCC frozen Eye horizon comparisons',path='results/zsucc_1167_20261107/EYE_VERDICTS1167.json')]);
+ mp=ROOT/'data/research-map.json';data=read(mp);node=next(n for n in data['nodes'] if n['id']=='copy-structure-admission-1163');node['observed']=node['observed'].split(' Step1167ZSUCC:')[0]+' '+summary;node['limits']=node['limits'].split(' Successor exactness is validated')[0]+' Successor exactness is validated on finite controls; naming-only recovery is not an unknown-key gate. Prefix caps and time-limited comparisons remain UNKNOWN. Unknown-reader source-name permutations are not98%source recovery.';node['next']=NEXT;node['revisitWhen']='A fresh naming-supplied successor method recovers full practice texts before moving to unknown coordinates and a recovery gate.';node['evidence']=[e for e in node['evidence'] if e['path'] not in ('notes/ZSUCC_20261107.md','results/zsucc_1167_20261107/EYE_VERDICTS1167.json')];node['evidence'].extend([dict(label='ZSUCC successor decoder and recovery ladder',path='notes/ZSUCC_20261107.md'),dict(label='ZSUCC frozen Eye horizon comparisons',path='results/zsucc_1167_20261107/EYE_VERDICTS1167.json')]);
  data['history']=[dict(date='2026-11-07',summary=summary)]+[h for h in data.get('history',[]) if not h.get('summary','').startswith('Step1167ZSUCC:')]
  if isinstance(data.get('latest'),dict):data['latest']['summary']=summary
  write(mp,data)
