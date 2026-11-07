@@ -68,14 +68,23 @@ def main():
     audit=dict(children=len(children),research_calls=len(research),all_reaped=all(x['reaped'] for x in children),peak_solver_rss_bytes=max(x['peak_rss_bytes'] for x in research),monitor_faults=sum(x['reason']=='MONITOR_FAULT' for x in children),self_fallbacks=sum(x['mode']=='self' for x in children),research_monitor_reasons=dict(collections.Counter(x['reason'] for x in research)),synthetic_payload_capped_calls=payload_caps,Eye_capped_calls=eye_caps,Eye_firstdeath_capped_subqueries=eye_subquery_caps,Eye_unrun_slots=eye_unrun,preflight_terminations_excluded=2,one_numerical_worker=True,threads=1)
     write(R/'MONITOR_AUDIT1169.json',audit)
     # Stage5 pins are reused for Eye payloads; no closeout hash/read of those files.
-    epins={p['path']:p for p in read(R/'EYE_STAGE_PAYLOAD_PINS1169.json')['files']};manifest=[]
+    epins={p['path']:p for p in read(R/'EYE_STAGE_PAYLOAD_PINS1169.json')['files']}
+    for c in children:
+        if c['tag'].startswith('eye'):
+            for k in ('log','receipt'):
+                if isinstance(c.get(k),dict):epins[c[k]['path']]=c[k]
+    manifest=[]
     for p in sorted(G.rglob('*')):
         if not p.is_file():continue
         rel=str(p.relative_to(ROOT))
+        if p==G/'eye.log':
+            manifest.append(dict(path=rel,bytes=p.stat().st_size,content_not_read=True,reason='Stage5 controller transcript can contain a full SAT plaintext; excluded from closeout content access. Scientific outputs are sealed separately.'));continue
+        if p.name=='GENERATED_MANIFEST1169_FULL.json':continue
         if rel in epins:manifest.append(epins[rel]|dict(hash_reused_from_stage5=True));continue
         if p.name.startswith('eye') and any(z in p.parts for z in ('inputs','outputs')):raise AssertionError('Unpinned Eye-bearing generated path: '+rel)
         manifest.append(pin(p))
-    write(R/'GENERATED_MANIFEST1169.json',dict(files=manifest,count=len(manifest),bytes=sum(p['bytes'] for p in manifest),bulk_root=str(G.relative_to(ROOT)),Eye_payload_hashes_reused=True,reproduction='Public book recipes/hashes in SOURCES1169; key/source seeds and finite windows in the compact replay records. Source constructors use only public books and generated synthetic data. Fresh destination required for rerunning a complete experiment.'))
+    full_manifest=G/'GENERATED_MANIFEST1169_FULL.json';write(full_manifest,dict(files=manifest,count=len(manifest),bytes=sum(p['bytes'] for p in manifest)))
+    write(R/'GENERATED_MANIFEST1169.json',dict(full_manifest=pin(full_manifest),count=len(manifest),bytes=sum(p['bytes'] for p in manifest),bulk_root=str(G.relative_to(ROOT)),Eye_payload_hashes_reused=True,reproduction='Public book recipes/hashes in SOURCES1169; key/source seeds and finite windows in the compact replay records. Source constructors use only public books and generated synthetic data. Fresh destination required for rerunning a complete experiment. Full file-by-file manifest stays in ignored bulk storage.'))
     kills=read(R/'KILL_TABLE1169.json');proposals=read(R/'PROPOSALS1169.json');pilot=read(R/'COPYCORE_PILOT1169.json');probes=read(R/'DECODE_PROBES1169.json');ladder=read(R/'LADDER1169.json');gate=read(R/'OWNER_GATE1169.json');longjob=read(R/'LONGJOB1169.json')
     table=[]
     for row in eye['rows']:

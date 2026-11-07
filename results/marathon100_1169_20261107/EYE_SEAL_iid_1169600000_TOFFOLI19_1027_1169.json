@@ -1,0 +1,60 @@
+{
+  "input": {
+    "bytes": 10341,
+    "path": "generated/m100_1169/inputs/eye_stage_iid_1169600000_TOFFOLI19_1027.json",
+    "sha256": "ee73c1bd8dd962df7b1a3d57def4f3060d47970ccac9f10693d43e29d7908ad1"
+  },
+  "output": {
+    "bytes": 351,
+    "path": "generated/m100_1169/outputs/eye_stage_iid_1169600000_TOFFOLI19_1027.json",
+    "sha256": "6524a8aae7fd968f6eced4f95b2ab30ba0db1b4cd8931a1bbcad810c9ed250e5"
+  },
+  "row": {
+    "first_death_bracket": null,
+    "first_death_cell": null,
+    "horizon": 1027,
+    "monitor": {
+      "attempt": 0,
+      "cap_seconds": 60.0,
+      "command": [
+        "/Users/vycdev/eyeloop/venv/bin/python",
+        "/Users/vycdev/code/NoitaEyePuzzle-lane3/scripts/m100_1169_named.py",
+        "/Users/vycdev/code/NoitaEyePuzzle-lane3/generated/m100_1169/inputs/eye_stage_iid_1169600000_TOFFOLI19_1027.json",
+        "/Users/vycdev/code/NoitaEyePuzzle-lane3/generated/m100_1169/outputs/eye_stage_iid_1169600000_TOFFOLI19_1027.json"
+      ],
+      "last_errno": 0,
+      "log": {
+        "bytes": 747,
+        "path": "generated/m100_1169/logs/eye_iid_1169600000_TOFFOLI19_1027_0.log",
+        "sha256": "3cb85ffccf6d0a843f6234997894fd7d925558d244778c3911c9658b1415cb52"
+      },
+      "max_consecutive_faults": 0,
+      "memory_cap_bytes": 6442450944,
+      "mode": "libproc",
+      "peak_rss_bytes": 1477509120,
+      "queue_wait_seconds": 2.8458016458898783e-05,
+      "reaped": true,
+      "reason": "EXIT",
+      "receipt": {
+        "bytes": 783,
+        "path": "generated/m100_1169/logs/eye_iid_1169600000_TOFFOLI19_1027_0.monitor.json",
+        "sha256": "514699d55b0fcd299244fd90079b6443b85778f6badb2e0917b1ecdc528611f2"
+      },
+      "returncode": 0,
+      "seconds": 53.125733666995075,
+      "self_report": null,
+      "successful_libproc_samples": 140,
+      "supervisor_returncode": 0,
+      "tag": "eye_iid_1169600000_TOFFOLI19_1027",
+      "wait4_rss_bytes": 1477509120,
+      "wait4_ru_maxrss": 1477509120
+    },
+    "output": {
+      "bytes": 351,
+      "path": "generated/m100_1169/outputs/eye_stage_iid_1169600000_TOFFOLI19_1027.json",
+      "sha256": "6524a8aae7fd968f6eced4f95b2ab30ba0db1b4cd8931a1bbcad810c9ed250e5"
+    },
+    "solved_horizon": 0,
+    "status": "CAPPED"
+  }
+}

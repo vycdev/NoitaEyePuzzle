@@ -1,0 +1,60 @@
+{
+  "input": {
+    "bytes": 10311,
+    "path": "generated/m100_1169/inputs/eye_stage_opening_conditioned_1169600101_TOFFOLI19_1027.json",
+    "sha256": "ea72c4348028f9ebca4c1c6c456fdea135a642f4109a9694b4fc89baf0c2cbcb"
+  },
+  "output": {
+    "bytes": 352,
+    "path": "generated/m100_1169/outputs/eye_stage_opening_conditioned_1169600101_TOFFOLI19_1027.json",
+    "sha256": "efd8f767f824b73ea09cf7a1906f25d1f2363cc159c015633f3b381416063fb0"
+  },
+  "row": {
+    "first_death_bracket": null,
+    "first_death_cell": null,
+    "horizon": 1027,
+    "monitor": {
+      "attempt": 0,
+      "cap_seconds": 60.0,
+      "command": [
+        "/Users/vycdev/eyeloop/venv/bin/python",
+        "/Users/vycdev/code/NoitaEyePuzzle-lane3/scripts/m100_1169_named.py",
+        "/Users/vycdev/code/NoitaEyePuzzle-lane3/generated/m100_1169/inputs/eye_stage_opening_conditioned_1169600101_TOFFOLI19_1027.json",
+        "/Users/vycdev/code/NoitaEyePuzzle-lane3/generated/m100_1169/outputs/eye_stage_opening_conditioned_1169600101_TOFFOLI19_1027.json"
+      ],
+      "last_errno": 0,
+      "log": {
+        "bytes": 778,
+        "path": "generated/m100_1169/logs/eye_opening_conditioned_1169600101_TOFFOLI19_1027_0.log",
+        "sha256": "294aeb5789a8eec4c3792468da2de86dcc67490224c88513780f1ebe9b7b9725"
+      },
+      "max_consecutive_faults": 0,
+      "memory_cap_bytes": 6442450944,
+      "mode": "libproc",
+      "peak_rss_bytes": 1329053696,
+      "queue_wait_seconds": 2.0792009308934212e-05,
+      "reaped": true,
+      "reason": "EXIT",
+      "receipt": {
+        "bytes": 814,
+        "path": "generated/m100_1169/logs/eye_opening_conditioned_1169600101_TOFFOLI19_1027_0.monitor.json",
+        "sha256": "b074db7d8f70ae226ee922036a83426d3b0f83ad0cc0517b81741c92c48fe4cb"
+      },
+      "returncode": 0,
+      "seconds": 53.38430920802057,
+      "self_report": null,
+      "successful_libproc_samples": 133,
+      "supervisor_returncode": 0,
+      "tag": "eye_opening_conditioned_1169600101_TOFFOLI19_1027",
+      "wait4_rss_bytes": 1329053696,
+      "wait4_ru_maxrss": 1329053696
+    },
+    "output": {
+      "bytes": 352,
+      "path": "generated/m100_1169/outputs/eye_stage_opening_conditioned_1169600101_TOFFOLI19_1027.json",
+      "sha256": "efd8f767f824b73ea09cf7a1906f25d1f2363cc159c015633f3b381416063fb0"
+    },
+    "solved_horizon": 0,
+    "status": "CAPPED"
+  }
+}
