@@ -72,6 +72,10 @@ def finalize_stop():
     clock('stage4_stopped_for_Tier2');checkpoint('stage4 readable full witness; stopped for Tier2')
 
 def freeze():
+    assert read(R/'REVIEW_PREFLIGHT1166.json')['status']=='PASS'
+    assert read(R/'HALL_KERNEL1166.json')['status']=='PASS'
+    assert read(R/'KEY_BINDING_CONTROL1166.json')['status']=='PASS'
+    assert not STOP.exists()
     eye.freeze();x=read(R/'FREEZE1166.json');x.update(entrypoint='python -B scripts/pc1166_eye_review.py run',review_rule='Root agent inspects any full SAT output for coherent connected English/Finnish, regardless of English-trained A27v3. No user question, new source lookup, changed crib or new fit. A confirmed passage writes its tag/reason to generated/pc1166/eye/TIER2_STOP1166.json; the currently owned numerical leaf is killed/reaped by its parent within1second and no further call starts. Exact text/key/rule/freezecommit are retained for Tier2.',search_core_unchanged=True,complete_key_rule='Every SAT key at every horizon is deterministically decoded and checked on its full9message input, identically forEye,nulls,andrandoms. A full legal witness may supply later horizon SAT verdicts for the same host/input without another fitted search. Root reviews fullEyeplaintext regardless of A27v3.',review_worker=pin(ROOT/'scripts/pc1166_review_worker.py'));write(R/'FREEZE1166.json',x);checkpoint('stage4 prospective full-witness English/Finnish review rule before import')
 if __name__=='__main__':
     if sys.argv[1]=='freeze':freeze()
