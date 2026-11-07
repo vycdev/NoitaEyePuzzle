@@ -1,0 +1,133 @@
+{
+  "packet": {
+    "answer": {
+      "bytes": 50893,
+      "path": "generated/lp1180/answers/LP_dev.json",
+      "sha256": "8d7404f0f4066a5b48ef6cf20422b3475d34d79f4cee711ea651acb67b69f924"
+    },
+    "book": 75545,
+    "input": {
+      "bytes": 10287,
+      "path": "generated/lp1180/inputs/packet_LP_dev.json",
+      "sha256": "b95f1df463e3e4f06c5e7cf21de02f3fb50c7b9cb7337bc57c330ca0e4c84e2d"
+    },
+    "metrics": {
+      "doubles": 7,
+      "forks": 36,
+      "labels": 83,
+      "mask49": false,
+      "max_count": 22,
+      "pearson": 141.22297955209342
+    },
+    "seed": 1180200000,
+    "seed_replayed": true
+  },
+  "rows": [
+    {
+      "result": {
+        "exact_reencryption": null,
+        "first_death_bracket": null,
+        "first_death_cell": null,
+        "grade": {
+          "correct": null,
+          "status": "CAPPED",
+          "success": false
+        },
+        "monitor": {
+          "attempt": 0,
+          "cap_seconds": 120.0,
+          "command": [
+            "/Users/vycdev/eyeloop/venv/bin/python",
+            "/Users/vycdev/code/NoitaEyePuzzle/scripts/lp1180_driver.py",
+            "/Users/vycdev/code/NoitaEyePuzzle/generated/lp1180/inputs/LP_probe_NH24.json",
+            "/Users/vycdev/code/NoitaEyePuzzle/generated/lp1180/outputs/LP_probe_NH24.json"
+          ],
+          "last_errno": 0,
+          "log": {
+            "bytes": 642,
+            "path": "generated/lp1180/logs/LP_probe_NH24_0.log",
+            "sha256": "32f5baf1bd7f7a28ca451b50f5288437210f9c93e375d0283a17621e58de5ed2"
+          },
+          "max_consecutive_faults": 0,
+          "memory_cap_bytes": 6442450944,
+          "peak_rss_bytes": 2195456,
+          "queue_wait_seconds": 0.0,
+          "reaped": true,
+          "reason": "EXIT",
+          "returncode": 0,
+          "seconds": 118.23721212497912,
+          "self_report": null,
+          "successful_libproc_samples": 309,
+          "supervisor_returncode": 0,
+          "tag": "LP_probe_NH24",
+          "wait4_rss_bytes": 2195456,
+          "wait4_ru_maxrss": 2195456
+        },
+        "nodes": 691744768,
+        "output": {
+          "bytes": 114,
+          "path": "generated/lp1180/outputs/LP_probe_NH24.json",
+          "sha256": "08bae83aa120467b4c3cf8568dd7c82c38ce98314697cc6ca47b68e2acf200eb"
+        },
+        "prefix_nodes": 0,
+        "seconds": 118.00151875,
+        "solved_horizon": 0,
+        "status": "CAPPED"
+      },
+      "rung": "NH24"
+    },
+    {
+      "result": {
+        "exact_reencryption": null,
+        "first_death_bracket": null,
+        "first_death_cell": null,
+        "grade": {
+          "correct": null,
+          "status": "CAPPED",
+          "success": false
+        },
+        "monitor": {
+          "attempt": 0,
+          "cap_seconds": 120.0,
+          "command": [
+            "/Users/vycdev/eyeloop/venv/bin/python",
+            "/Users/vycdev/code/NoitaEyePuzzle/scripts/lp1180_driver.py",
+            "/Users/vycdev/code/NoitaEyePuzzle/generated/lp1180/inputs/LP_probe_R.json",
+            "/Users/vycdev/code/NoitaEyePuzzle/generated/lp1180/outputs/LP_probe_R.json"
+          ],
+          "last_errno": 0,
+          "log": {
+            "bytes": 636,
+            "path": "generated/lp1180/logs/LP_probe_R_0.log",
+            "sha256": "bc76122be52cb8789d2743dbdbb1f81fdbda7900a6e9535bbbeb0743bc343fcb"
+          },
+          "max_consecutive_faults": 0,
+          "memory_cap_bytes": 6442450944,
+          "peak_rss_bytes": 2162688,
+          "queue_wait_seconds": 0.0,
+          "reaped": true,
+          "reason": "EXIT",
+          "returncode": 0,
+          "seconds": 118.54785716702463,
+          "self_report": null,
+          "successful_libproc_samples": 311,
+          "supervisor_returncode": 0,
+          "tag": "LP_probe_R",
+          "wait4_rss_bytes": 2162688,
+          "wait4_ru_maxrss": 2162688
+        },
+        "nodes": 762245120,
+        "output": {
+          "bytes": 115,
+          "path": "generated/lp1180/outputs/LP_probe_R.json",
+          "sha256": "81b4a7e61aa2d0ea4d9fc7055e990f8c7c2f9b1a63392ab7bec1d497e9f711cc"
+        },
+        "prefix_nodes": 0,
+        "seconds": 118.001553959,
+        "solved_horizon": 0,
+        "status": "CAPPED"
+      },
+      "rung": "R"
+    }
+  ]
+}

@@ -36,7 +36,9 @@ def clock(stage,**kw):
 def child(script,args,cap,tag,memory=6*1024**3):
  clock('child_before',tag=tag,cap=cap);assert (DEADLINE-dt.datetime.now(dt.timezone.utc)).total_seconds()>cap+20
  for i in range(2):
-  lp=G/f'logs/{tag}_{i}.log';rp=G/f'logs/{tag}_{i}.monitor.json'
+  suffix=i
+  while (G/f'logs/{tag}_{suffix}.log').exists():suffix+=1
+  lp=G/f'logs/{tag}_{suffix}.log';rp=G/f'logs/{tag}_{suffix}.monitor.json'
   with lp.open('w') as f:p=subprocess.run([PY,str(ROOT/'scripts/m101_1175_limit.py'),'--cap',str(cap),'--memory',str(memory),'--mode','libproc','--receipt',str(rp),'--',str(ROOT/script),*map(str,args)],stdout=f,stderr=subprocess.STDOUT)
   row=read(rp)|dict(tag=tag,attempt=i,log=pin(lp),supervisor_returncode=p.returncode)
   with (R/'CHILDREN1180.jsonl').open('a') as f:f.write(json.dumps(row,sort_keys=True)+'\n')
