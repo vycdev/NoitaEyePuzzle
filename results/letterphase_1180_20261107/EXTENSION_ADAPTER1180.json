@@ -1,0 +1,42 @@
+{
+  "adapter": {
+    "bytes": 3268,
+    "path": "scripts/lp1180_extend_resume.py",
+    "sha256": "0865aa02f475dbd60dcd981725bcdb3dd2e2caf628b261f5ee0cf03773408314"
+  },
+  "completed_before_adapter": [
+    {
+      "family": "AF",
+      "kind": "iid",
+      "output": {
+        "bytes": 1127,
+        "path": "generated/lp1180/outputs/extra_AF_000_iid.json",
+        "sha256": "2325e66fdd625c0fd77647277d3948c0d4b9dbdf08fcf38aab7b5048bbaeda6c"
+      },
+      "seed": 1180601000
+    },
+    {
+      "family": "AF",
+      "kind": "iid",
+      "output": {
+        "bytes": 1095,
+        "path": "generated/lp1180/outputs/extra_AF_001_iid.json",
+        "sha256": "561aeea2a0fd3b137a35f01c1a8aa361d7e336d1a10b4460f5a3e870462010b0"
+      },
+      "seed": 1180601001
+    }
+  ],
+  "correction": "Use the already frozen opening_conditioned list; resume at the first uncompleted seed. Original frozen consumer preserved. No solver/parameter/input/order/cap/stop/label changes or output regrading.",
+  "frozen_protocol": {
+    "bytes": 6806,
+    "path": "results/letterphase_1180_20261107/EXTENSION_FREEZE1180.json",
+    "sha256": "bd4391763483b1014609e6c70a5a3f6037579b4fd9093c8eeb87e7865fb90c77"
+  },
+  "issue": "Original consumer looked up selected-family conditioned; protocol names that exact list opening_conditioned. KeyError after2completed iid controls, before any conditioned input was generated.",
+  "original_consumer": {
+    "bytes": 1807,
+    "path": "scripts/lp1180_extend.py",
+    "sha256": "2db9d5455b7fc65cdc00db3b8f7b222129ae9a0c4242bd4002fefcf12959fb53"
+  },
+  "resumed_utc": "2026-11-07T18:43:50.042336+00:00"
+}
