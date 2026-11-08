@@ -17,7 +17,7 @@ def main():
  used=[]
  for p in metadata:
   for x in read(p)['books']:used.append(x['book']if isinstance(x,dict)else x)
- books=[dict(book=2701,language='EN'),dict(book=1342,language='EN'),dict(book=5186,language='FI'),dict(book=14981,language='FI')]
+ books=[dict(book=2701,language='EN'),dict(book=1342,language='EN'),dict(book=45046,language='FI')]
  assert all(x['book']not in used for x in books)
  write(R/'PINS1196.json',dict(start_utc=START.isoformat(),deadline_utc=DEADLINE.isoformat(),pins=pins,binaries=binaries,metadata=[pin(p)for p in metadata],workers=2,library_threads=1,memory_bytes=6*1024**3,Eye_bytes_read=False,python_PATH_correction='python absent from shell PATH; absolute owner venv interpreter used.'))
  write(R/'RESERVATIONS1196.json',dict(books=books,held_out_from=[1186,1189,1191,1192],prior_books=sorted(set(used)),dev=[1196100000,1196109999],faults=[1196010000,1196019999],exposed=[1196200000,1196209999],fresh=[1196210000,1196299999],gate=[1196400000,1196400003],nulls=[1196450000,1196450003],Eye_parent_nulls=[1196300000,1196300003],iid=[1196600000,1196609999],tail=[1196700000,1196799999],separation='Procedural input/answer/output files, single executor; no independent or OS-enforced blinding.',Eye_bytes_read=False))

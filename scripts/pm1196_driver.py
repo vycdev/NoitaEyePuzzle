@@ -7,4 +7,4 @@ if __name__=='__main__':
  if key:txt+=' '.join(map(str,[key['period'],key['rank'],key['multiplier'],key['power'],key['shift'],*key['offsets']]))+'\n'
  txt+=str(int(tau is not None))+'\n'
  if tau is not None:txt+=' '.join(map(str,tau))+'\n'
- binary=G/('pm1196_solver'if x.get('engine','PM')=='PM'else'pm1196_baseline');p=G/'tmp'/('solver_'+Path(sys.argv[1]).stem+'.txt');p.write_text(txt);os.execv(str(binary),[str(binary),str(p),sys.argv[2]])
+ binary=G/({'PM':'pm1196_solver','OLD':'pm1196_baseline','FRONT':'pm1196_frontier'}[x.get('engine','PM')]);p=G/'tmp'/('solver_'+Path(sys.argv[1]).stem+'.txt');p.write_text(txt);os.execv(str(binary),[str(binary),str(p),sys.argv[2]])

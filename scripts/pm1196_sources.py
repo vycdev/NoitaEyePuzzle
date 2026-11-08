@@ -11,7 +11,7 @@ def fetch():
   header=raw[:a.start()];lang=re.search(r'^Language:\s*(.+)',header,re.M);assert lang and ('English'if x['language']=='EN'else'Finnish')in lang[1]
   body=raw[a.end():z.start()];bp=G/f'books/PG{bid}.body.txt';bp.write_text(body)
   out.append(x|dict(title=re.search(r'^Title:\s*(.+)',header,re.M)[1],raw=pin(p),body=pin(bp),url=url))
- write(R/'SOURCES1196.json',dict(books=out,source_law='1183 segmented suffixes; no K/LM selection',fresh_against='Committed administrative1169-1183metadata',historical_use='1400/11940 appeared in October25research; held-out here means disjoint1169-1183, not never seen in project.'))
+ write(R/'SOURCES1196.json',dict(books=out,source_law='1183 segmented suffixes; no K/LM selection',fresh_against='Committed1186/1189/1191/1192 reservation metadata.',historical_use='No globally unseen-book claim; fresh reserved1196 plants from held-out books.'))
  return out
 
 @lru_cache(None)

@@ -1,0 +1,169 @@
+{
+  "cap_each": 1200,
+  "rows": [
+    {
+      "answer": {
+        "bytes": 28395,
+        "path": "generated/pm1196/answers/exposed_r3_0.json",
+        "sha256": "47625ad4c54947a4ec02dd476dc0a2beda02a17cdbb7fa464e1c5e2f9022458c"
+      },
+      "engine": "OLD",
+      "input": {
+        "bytes": 14853,
+        "path": "generated/pm1196/inputs/export_exposed_R_r3_0.json",
+        "sha256": "73c17dd5ebccec33cc96360d710e28b89fd4ac312658cecf99810751826a48de"
+      },
+      "language": "EN",
+      "output": {
+        "bytes": 3267,
+        "path": "generated/pm1196/outputs/retry_R_r3_0.json",
+        "sha256": "0c3021c6d459d9e3d4df8acca78048b6e4787a6cbdce96c347808cb748539a99"
+      },
+      "plant": 0,
+      "r": 3,
+      "result": {
+        "correct": 46,
+        "equivalent": true,
+        "exact": false,
+        "exact_nine_body_reencryption": true,
+        "gate_success": false,
+        "residual_equivalence_certified": true,
+        "seconds": 488.035673167,
+        "status": "SAT"
+      },
+      "rung": "R"
+    },
+    {
+      "answer": {
+        "bytes": 28446,
+        "path": "generated/pm1196/answers/exposed_r3_2.json",
+        "sha256": "f805a9836115fdf8ca05bbe56911b33c2c21182b0ee9524620656370819f284c"
+      },
+      "engine": "OLD",
+      "input": {
+        "bytes": 14859,
+        "path": "generated/pm1196/inputs/export_exposed_R_r3_2.json",
+        "sha256": "048203594e141b321f38b17875328e9e542d9235787f5105364c94e37f075112"
+      },
+      "language": "FI",
+      "output": {
+        "bytes": 183,
+        "path": "generated/pm1196/outputs/retry_R_r3_2.json",
+        "sha256": "06cabfe6fbcad06f482b905459b14b4249a8eedccd16ae34cf93f65b78260606"
+      },
+      "plant": 2,
+      "r": 3,
+      "result": {
+        "correct": null,
+        "equivalent": false,
+        "exact": false,
+        "exact_nine_body_reencryption": false,
+        "gate_success": false,
+        "residual_equivalence_certified": false,
+        "seconds": 1199.349704,
+        "status": "CAPPED"
+      },
+      "rung": "R"
+    },
+    {
+      "answer": {
+        "bytes": 28418,
+        "path": "generated/pm1196/answers/exposed_r3_3.json",
+        "sha256": "1773e4b47b7b7daeb5a5d50bf3bdf75e40f55e407bd2f3d22de5cd3606d6bbbb"
+      },
+      "blocker": "Stage2 100-minute limit cannot admit a full1200s call.",
+      "input": {
+        "bytes": 14818,
+        "path": "generated/pm1196/inputs/export_exposed_R_r3_3.json",
+        "sha256": "59123eb6fb8adcb1bfa1b539341424f6579de91b223c2d2bcd31b8fd4c6775b9"
+      },
+      "language": "FI",
+      "plant": 3,
+      "r": 3,
+      "result": {
+        "status": "UNRUN_STAGE2_TIME_LIMIT"
+      },
+      "rung": "R"
+    },
+    {
+      "answer": {
+        "bytes": 28417,
+        "path": "generated/pm1196/answers/exposed_r6_0.json",
+        "sha256": "02ea100edb52616ddd895083b54acec51e4268b9008188534cffb0f3f8cca76e"
+      },
+      "blocker": "Stage2 100-minute limit cannot admit a full1200s call.",
+      "input": {
+        "bytes": 14895,
+        "path": "generated/pm1196/inputs/export_exposed_R_r6_0.json",
+        "sha256": "e288b987a8f90c11e8d8cf607a042ae3bffe80c573407ddc57d2b4e4ccf42af9"
+      },
+      "language": "EN",
+      "plant": 0,
+      "r": 6,
+      "result": {
+        "status": "UNRUN_STAGE2_TIME_LIMIT"
+      },
+      "rung": "R"
+    },
+    {
+      "answer": {
+        "bytes": 28434,
+        "path": "generated/pm1196/answers/exposed_r6_1.json",
+        "sha256": "ff3ec8af5a11de37486e521366f1ec6f45d39feac69c2c52b88730232d9fb6ad"
+      },
+      "blocker": "Stage2 100-minute limit cannot admit a full1200s call.",
+      "input": {
+        "bytes": 14882,
+        "path": "generated/pm1196/inputs/export_exposed_R_r6_1.json",
+        "sha256": "3d6e789249dc8ecde7326fc6d90bbf6607e5da81694594c88bac2aceb76198a3"
+      },
+      "language": "EN",
+      "plant": 1,
+      "r": 6,
+      "result": {
+        "status": "UNRUN_STAGE2_TIME_LIMIT"
+      },
+      "rung": "R"
+    },
+    {
+      "answer": {
+        "bytes": 28491,
+        "path": "generated/pm1196/answers/exposed_r6_2.json",
+        "sha256": "eee78047e2f6f70864e77eef997f2248e315df619b5049bfebabca927286bc2f"
+      },
+      "blocker": "Stage2 100-minute limit cannot admit a full1200s call.",
+      "input": {
+        "bytes": 14896,
+        "path": "generated/pm1196/inputs/export_exposed_R_r6_2.json",
+        "sha256": "52e6433c3de01bfda39148d09495a0d264ffbcfec9f71f672408826f315c6515"
+      },
+      "language": "FI",
+      "plant": 2,
+      "r": 6,
+      "result": {
+        "status": "UNRUN_STAGE2_TIME_LIMIT"
+      },
+      "rung": "R"
+    },
+    {
+      "answer": {
+        "bytes": 28428,
+        "path": "generated/pm1196/answers/exposed_r6_3.json",
+        "sha256": "e9f365b4e9697b1f0f6133db3ab229355a173b84a1e71a731eb2a0a709d93156"
+      },
+      "blocker": "Stage2 100-minute limit cannot admit a full1200s call.",
+      "input": {
+        "bytes": 14883,
+        "path": "generated/pm1196/inputs/export_exposed_R_r6_3.json",
+        "sha256": "ebe5a101e4174e76b70eff34e91374f2ddce089f589e1daf273a18997d79f9ac"
+      },
+      "language": "FI",
+      "plant": 3,
+      "r": 6,
+      "result": {
+        "status": "UNRUN_STAGE2_TIME_LIMIT"
+      },
+      "rung": "R"
+    }
+  ]
+}

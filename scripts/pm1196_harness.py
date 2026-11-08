@@ -17,7 +17,7 @@ def call(spec,cap,tag):
  seal=dict(input=pin(ip),output=pin(op)if op.exists()else None,monitor=m,outputs_sealed_before_grading=True)
  write(R/f'SEAL_{tag}.json',seal)
  o=read(op)if op.exists()and m['reason']=='EXIT'else dict(status='CAPPED',external_reason=m['reason'])
- return o|dict(output=seal['output'],monitor=pin(G/f'logs/{tag}.monitor.json'))
+ o.setdefault('seconds',m['seconds']);return o|dict(output=seal['output'],monitor=pin(G/f'logs/{tag}.monitor.json'))
 
 def batch(jobs):
  from concurrent.futures import ThreadPoolExecutor

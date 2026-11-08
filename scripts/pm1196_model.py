@@ -15,6 +15,7 @@ def encode(cfg,key,sigma,pt):
  for b,row in enumerate(pt):
   rr=[]
   for t,a in enumerate(row):
+   assert type(a)is int and 0<=a<27,'Plaintext token outside A27'
    base=t if t<49 else t-ALIGN[b]+key['offsets'][b];j=(base+(key['tau'][row[t-1]]if t else 0))%key['period'];rr.append(sigma[T(key['period'],key['rank'],key['multiplier'],key['power'],key['shift'],b,t>=49,j)[a]])
   rows.append(rr)
  return rows
@@ -24,6 +25,7 @@ def replay(cfg,key,sigma,pt):
  for b,row in enumerate(pt):
   rr=[]
   for t,a in enumerate(row):
+   assert type(a)is int and 0<=a<27,'Plaintext token outside A27'
    base=t if t<49 else t-ALIGN[b]+key['offsets'][b];h=(base+(key['tau'][row[t-1]]if t else 0))%key['period']+key['period']*key['rank'];x=(key['multiplier']*pow(a+1,key['power'],83)+key['shift'])%83;z=(x+7*h+5)%83;score=(z.bit_count()%(1+h%6),z);rank=sum((((y+7*h+5)%83).bit_count()%(1+h%6),(y+7*h+5)%83)<score for y in range(83))
    if t>=49 and b:
     e=2*b+1
