@@ -1,5 +1,5 @@
 {
-  "utc": "2026-11-08T12:02:44.153511+00:00",
+  "utc": "2026-11-08T12:17:00.405728+00:00",
   "rows": [
     {
       "tag": "FI1189_R3_1800",
@@ -435,6 +435,61 @@
       },
       "monitor_seconds": 152.2768879159703,
       "peak_rss_bytes": 12599296,
+      "no_gate_credit": true
+    },
+    {
+      "tag": "fresh_06_EN_R3_1770",
+      "language": "EN",
+      "cap": 1770,
+      "r": 3,
+      "input": "generated/cr1197/inputs/packet_fresh_06_EN_R3_1770.json",
+      "answer": "generated/cr1197/answers/fresh_06_EN_R3_1770.json",
+      "fresh": {
+        "answer": {
+          "path": "generated/cr1197/answers/fresh_06_EN_R3_1770.json",
+          "bytes": 28384,
+          "sha256": "0c724a10e99ec12fce9e37051e3db7db7462a48bfc091a78b3e347e7066518e6"
+        },
+        "packet": {
+          "path": "generated/cr1197/inputs/packet_fresh_06_EN_R3_1770.json",
+          "bytes": 10279,
+          "sha256": "c700f4887afbef908ae470dffdd8a0071855b1bfef6331959e9639cfc1ec6fd2"
+        },
+        "seed": 1197600006,
+        "language": "EN",
+        "r": 3
+      },
+      "result": {
+        "status": "SAT",
+        "seconds": 849.890379417,
+        "nodes": 13769440,
+        "branches": 4848,
+        "memo_hits": 0,
+        "global_settings": 4061841,
+        "relaxation_survivors": 1713548,
+        "solved_horizon": 1027,
+        "complete": true
+      },
+      "grade": {
+        "status": "SAT",
+        "correct": 1027,
+        "total": 1027,
+        "accuracy": 1.0,
+        "residuals": 0,
+        "reencryption": true,
+        "planted_reencryption": true,
+        "residual_equivalence": true,
+        "gate_success": true,
+        "unique_plaintext_claim": false,
+        "gate_credit": false
+      },
+      "resource": {
+        "path": "results/colred_1197_20261108/RESOURCE_fresh_06_EN_R3_1770.json",
+        "bytes": 695,
+        "sha256": "8febae9e91b54d4287968556bad9544986f0ef6fd49214a1a0b72fdc9ed2531b"
+      },
+      "monitor_seconds": 850.2910699580098,
+      "peak_rss_bytes": 12009472,
       "no_gate_credit": true
     }
   ],
