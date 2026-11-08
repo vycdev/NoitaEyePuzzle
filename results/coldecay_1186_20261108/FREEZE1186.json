@@ -13,9 +13,9 @@
   ],
   "before_Eye_bytes": true,
   "binary": {
-    "bytes": 137648,
+    "bytes": 137656,
     "path": "generated/cd1186/cd1186_solver",
-    "sha256": "6bfdc93d9b4cf7a43a280a99a5c5e86485fd9fedab6eb45f0229667572549e44"
+    "sha256": "e5a5e77fa018ecd3b59c9a99f62d7a978439fe0bef1e1d105743b329a4551364"
   },
   "caps": "All exposed pilots600s; selected ladder/gate120s unchanged if fullcallfits; firstdeath120s all13; hard3:10scientific cut thencloseout.",
   "code": [
@@ -40,9 +40,9 @@
       "sha256": "52b3e98c449914267acc3739b5a2bfbefd6e1ef8f8f7cf9a036d8bd6da35ade6"
     },
     {
-      "bytes": 971,
+      "bytes": 1022,
       "path": "scripts/cd1186_driver.py",
-      "sha256": "80ae3fbd27974ac672b26017157abd326f803dde86553c190bf68b733454b692"
+      "sha256": "9b574800e7db55156bef0ecb68411a22124d09b5d19242f3c4ecc44b50b2aff7"
     },
     {
       "bytes": 4037,
@@ -50,9 +50,14 @@
       "sha256": "9db592e74db9b831c48c211dc1c440a8e69c7357a2cd46e8136f268f3b96c8c5"
     },
     {
-      "bytes": 7862,
+      "bytes": 7979,
       "path": "scripts/cd1186_eye.py",
-      "sha256": "c1b9bfed11a369e95ae14eb1c9c3e56446068aa6e96c8409a77f6f22baf6c5fb"
+      "sha256": "03cbf2b569fa010a4cf155f5112072b44c15da5aa27763d8c069692c2c6476a2"
+    },
+    {
+      "bytes": 2343,
+      "path": "scripts/cd1186_finalize_frontier.py",
+      "sha256": "2ff29e86187a8c1a5a1212347eb922be7ccbd79a601a8855cfbab7569f469b54"
     },
     {
       "bytes": 7749,
@@ -100,9 +105,9 @@
       "sha256": "c05f82df5af3252dde155a664dc661cdd43e2b9e72fa4008136eb0ac43cbcf4a"
     },
     {
-      "bytes": 18477,
+      "bytes": 18676,
       "path": "scripts/cd1186_report.py",
-      "sha256": "1043ddec1fbb998700f512f4b2e55c2d2ffd3deba8ab940ba40d33d9c6cd2c4c"
+      "sha256": "fa285d1b563dae9d25f3e0e99d0c9bcdf40781d68bc18944d92fb32857d74070"
     },
     {
       "bytes": 3555,
@@ -110,8 +115,13 @@
       "sha256": "71a245bc9d2b1582afdd87d2abc38abee65a1dd1b2edd6beeabd5c617f7332ea"
     },
     {
-      "bytes": 10609,
+      "bytes": 10647,
       "path": "scripts/cd1186_solver.cpp",
+      "sha256": "f89d877f1ca6f86a5a04d568809021453645286dbe166addc712dbf0ea68e971"
+    },
+    {
+      "bytes": 10609,
+      "path": "scripts/cd1186_solver_fullfirst.cpp",
       "sha256": "9fc027ebbfeaab83c5f82a7e1e7152ec19829d004463e62d9968787445fa4088"
     },
     {
@@ -444,6 +454,11 @@
       "r": 6
     }
   ],
+  "direct_frontier_controls": {
+    "bytes": 1183,
+    "path": "results/coldecay_1186_20261108/DIRECT_FRONTIER_CONTROLS1186.json",
+    "sha256": "e93c325e9751252dc91dfae3e5ada4df06919276739171f6b356a79d35e25334"
+  },
   "first_death_cap": 120,
   "first_death_controls": {
     "iid": [
@@ -463,7 +478,7 @@
       1186991005
     ]
   },
-  "first_death_wrapper": "Full legality first; if UNSAT, remaining same120s cap localizes exact boundary. A capped boundary is UNKNOWN independently of a completed full UNSAT proof. Same wrapper in freshRladder/gate, Eye andall12controls.",
+  "first_death_wrapper": "If freshRgate passes: same full-first wrapper and120s as gate. Otherwise: exact frontier directly for Eye andall12controls at120s each. Complete frontier exhaustion proves exact firstdeath; caps remain UNKNOWN with any certified prefix lowerbound.",
   "framing": {
     "body_reset": true,
     "lengths": [

@@ -58,7 +58,7 @@ def main():
  H=diagnose_H(r)
  validation=selected_validation(r,powered);validation['H']=H
  write(R/'VALIDATION1186.json',validation)
- cap=f['first_death_cap'];rows=[];packets=[('iid'+str(i),random_packet(1186990000+i))for i in range(6)]+[('opening'+str(i),random_packet(1186991000+i,True))for i in range(6)]
+ cap=f['first_death_cap'];mode='FULL_FIRST'if validation.get('gate')=='PASS'and validation.get('Lstar')=='R'else'DIRECT';rows=[];packets=[('iid'+str(i),random_packet(1186990000+i))for i in range(6)]+[('opening'+str(i),random_packet(1186991000+i,True))for i in range(6)]
  # Controls first, Eye last; all same frozen solver, cap and finite key family.
  descriptors=[]
  for i,(label,data)in enumerate(packets):
@@ -67,7 +67,7 @@ def main():
  for tag,data in packets+[('Eye',ct)]:
   if(dt.datetime.now(dt.timezone.utc)-START).total_seconds()+cap+30>11400:
    rows.append(dict(label=tag,status='UNRUN_TIME_LIMIT'));continue
-  o=call(dict(config=config(r),ct=data,first_death=True),cap,'death_'+tag);check(o,config(r),data);rows.append(dict(label=tag,**{k:o.get(k)for k in('status','first_death_cell','solved_horizon','seconds','global_settings','branches','output')}));write(R/'FIRST_DEATH1186.json',dict(rows=rows))
+  o=call(dict(config=config(r),ct=data,first_death=True,first_death_mode=mode),cap,'death_'+tag);check(o,config(r),data);rows.append(dict(label=tag,**{k:o.get(k)for k in('status','first_death_cell','solved_horizon','seconds','global_settings','branches','output')}));write(R/'FIRST_DEATH1186.json',dict(rows=rows))
   if o['status']=='SAT':
    from cd1186_readability import score
    s=score(o['plaintext']);seed=1186992000+len(rows)-1;rg=random.Random(seed);decoy=[row.copy()for row in o['plaintext']]
