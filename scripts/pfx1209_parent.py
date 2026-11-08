@@ -16,18 +16,17 @@ src=ast.get_source_segment((ROOT/'scripts/rg1199_null.py').read_text(),next(n fo
 exec(src.replace('for i in (0,1):','for i in range(9):'),globals())
 
 def build():
- from pfx1209_supervisor import run
- worker_policy('null_detector_build')
- with (G/'logs/build_null.log').open('w')as f:m=run(['/usr/bin/clang++','-O2','-std=c++17','-dynamiclib',str(ROOT/'scripts/pfx1209_nullnative.cpp'),'-o',str(G/'independent.dylib')],120,R/'RESOURCE_build_null.json',stdout=f)
- assert m['reason']=='EXIT'
+ from pfx1209_engine import wave
+ m=wave([('build_parent',['/usr/bin/clang++','-O2','-std=c++17','-dynamiclib',str(ROOT/'scripts/pfx1209_nullnative.cpp'),'-o',str(G/'independent.dylib')],120)],'parent_build')
+ assert m['build_parent']['returncode']==0
 
 def selftest():
  # Use the retained full-size contract plant: it has exact public structure,
  # all83labels/no doubles and eighteen copied isomorphs. No Eye import.
- a=read(G/'answers/contract_PFXCOUNT7.json');ct=a['ciphertext'];rows=[]
+ a=read(ROOT/'generated/m106_1204/answers/contract_PFXCOUNT7.json');ct=a['ciphertext'];rows=[]
  for i in range(4):
-  x=parent_null(ct,1204047000+i);y=parent_null(ct,1204047000+i);assert x==y and x['status']=='PASS';assert all(p[:49]==q[:49]for p,q in zip(ct,x['ciphertext']));pp=G/f'outputs/parent_control_{i}.json';write(pp,x);rows.append(dict(seed=1204047000+i,certificate=x['certificate'],seed_replayed=True,artifact=pin(pp)))
- dump('PARENT_PREFLIGHT1204',dict(utc=utc(),status='PASS',rows=rows,inherited='1199structuralbuilder',strengthening='All9first49locked,plusopeningforks,detectedisomorphs/borders,perbodyhistogram;>=30changes; no new doubles if parent has none, otherwise parent+2. No output/language conditioning.'))
+  x=parent_null(ct,1209047000+i);y=parent_null(ct,1209047000+i);assert x==y and x['status']=='PASS';assert all(p[:49]==q[:49]for p,q in zip(ct,x['ciphertext']));pp=G/f'outputs/parent_control_{i}.json';write(pp,x);rows.append(dict(seed=1209047000+i,certificate=x['certificate'],seed_replayed=True,artifact=pin(pp)))
+ dump('PARENT_PREFLIGHT1209',dict(utc=utc(),status='PASS',rows=rows,inherited='1199structuralbuilder',strengthening='All9first49locked,plusopeningforks,detectedisomorphs/borders,perbodyhistogram;>=30changes; no new doubles if parent has none, otherwise parent+2. No output/language conditioning.'))
 if __name__=='__main__':
  if len(sys.argv)>1 and sys.argv[1]=='build':build();selftest()
  else:
