@@ -1,0 +1,144 @@
+{
+  "ESRCH_wait4_sole_reaper": true,
+  "rows": [
+    {
+      "cap_seconds": 3.0,
+      "command": [
+        "/Users/vycdev/eyeloop/venv/bin/python",
+        "scripts/m6e1202_supertest.py",
+        "exit"
+      ],
+      "injected_ESRCH_preflight": false,
+      "last_errno": 0,
+      "log": {
+        "bytes": 493,
+        "path": "generated/m6e1202/logs/supervisor_exit.log",
+        "sha256": "9b87bc546624d8c894f8e800cc7a1c4bbfca0c1e6ac717d7482544d44663dddf"
+      },
+      "max_consecutive_faults": 0,
+      "memory_cap_bytes": 6442450944,
+      "peak_rss_bytes": 13008896,
+      "queue_wait_seconds": 0.0,
+      "reaped": true,
+      "reason": "EXIT",
+      "returncode": 0,
+      "seconds": 0.3876412500394508,
+      "self_report": null,
+      "successful_libproc_samples": 1,
+      "supervisor_exit": 0,
+      "tag": "supervisor_exit",
+      "wait4_rss_bytes": 13008896,
+      "wait4_ru_maxrss": 13008896
+    },
+    {
+      "cap_seconds": 3.0,
+      "command": [
+        "/Users/vycdev/eyeloop/venv/bin/python",
+        "scripts/m6e1202_supertest.py",
+        "early"
+      ],
+      "injected_ESRCH_preflight": false,
+      "last_errno": 0,
+      "log": {
+        "bytes": 495,
+        "path": "generated/m6e1202/logs/supervisor_early.log",
+        "sha256": "806dd7370f533f6031e13d188482bf75a67497a361f7982a064631ab26f2163a"
+      },
+      "max_consecutive_faults": 0,
+      "memory_cap_bytes": 6442450944,
+      "peak_rss_bytes": 12959744,
+      "queue_wait_seconds": 0.0,
+      "reaped": true,
+      "reason": "EXIT",
+      "returncode": 0,
+      "seconds": 0.31567575002554804,
+      "self_report": null,
+      "successful_libproc_samples": 1,
+      "supervisor_exit": 0,
+      "tag": "supervisor_early",
+      "wait4_rss_bytes": 12959744,
+      "wait4_ru_maxrss": 12959744
+    },
+    {
+      "cap_seconds": 3.0,
+      "command": [
+        "/Users/vycdev/eyeloop/venv/bin/python",
+        "scripts/m6e1202_supertest.py",
+        "memory"
+      ],
+      "injected_ESRCH_preflight": false,
+      "last_errno": 0,
+      "log": {
+        "bytes": 495,
+        "path": "generated/m6e1202/logs/supervisor_memory.log",
+        "sha256": "744e6807b21bd6bb44cc6fc40c4f88c5fd92835a98dd2487c6f4b1c78c74df0f"
+      },
+      "max_consecutive_faults": 0,
+      "memory_cap_bytes": 33554432,
+      "peak_rss_bytes": 80101376,
+      "queue_wait_seconds": 0.0,
+      "reaped": true,
+      "reason": "MEMORY",
+      "returncode": -9,
+      "seconds": 0.316056708979886,
+      "self_report": null,
+      "successful_libproc_samples": 2,
+      "supervisor_exit": 124,
+      "tag": "supervisor_memory",
+      "wait4_rss_bytes": 80101376,
+      "wait4_ru_maxrss": 80101376
+    },
+    {
+      "cap_seconds": 0.5,
+      "command": [
+        "/Users/vycdev/eyeloop/venv/bin/python",
+        "scripts/m6e1202_supertest.py",
+        "time"
+      ],
+      "injected_ESRCH_preflight": false,
+      "last_errno": 0,
+      "log": {
+        "bytes": 494,
+        "path": "generated/m6e1202/logs/supervisor_time.log",
+        "sha256": "23fc475be07b4c0eab637c0f767dc50db41837b6db9d2df465f91e3bff1243f3"
+      },
+      "max_consecutive_faults": 0,
+      "memory_cap_bytes": 6442450944,
+      "peak_rss_bytes": 13008896,
+      "queue_wait_seconds": 0.0,
+      "reaped": true,
+      "reason": "TIME",
+      "returncode": -9,
+      "seconds": 0.8001550830085762,
+      "self_report": null,
+      "successful_libproc_samples": 3,
+      "supervisor_exit": 124,
+      "tag": "supervisor_time",
+      "wait4_rss_bytes": 13008896,
+      "wait4_ru_maxrss": 13008896
+    },
+    {
+      "cap_seconds": 3.0,
+      "command": [
+        "/Users/vycdev/eyeloop/venv/bin/python",
+        "scripts/m6e1202_supertest.py",
+        "early"
+      ],
+      "injected_ESRCH_preflight": true,
+      "last_errno": 0,
+      "max_consecutive_faults": 0,
+      "memory_cap_bytes": 6442450944,
+      "peak_rss_bytes": 13041664,
+      "queue_wait_seconds": 0.0,
+      "reaped": true,
+      "reason": "EXIT",
+      "returncode": 0,
+      "seconds": 0.24653812497854233,
+      "self_report": null,
+      "successful_libproc_samples": 0,
+      "wait4_rss_bytes": 13041664,
+      "wait4_ru_maxrss": 13041664
+    }
+  ],
+  "status": "PASS"
+}
