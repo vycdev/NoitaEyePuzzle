@@ -21,6 +21,7 @@ def resources():
 
 def manifest():
  p=G/'generated_manifest.json';rows=[];sealed={x['path']:x for x in read(R/'EYE_PAYLOAD_PINS1187.json')['files']} if (R/'EYE_PAYLOAD_PINS1187.json').exists() else {}
+ if (R/'EYE_LEFTOVER_A_PAYLOAD_PINS1187.json').exists():sealed.update({x['path']:x for x in read(R/'EYE_LEFTOVER_A_PAYLOAD_PINS1187.json')['files']})
  if (R/'EYE_ROUND2_PAYLOAD_PINS1187.json').exists():sealed.update({x['path']:x for x in read(R/'EYE_ROUND2_PAYLOAD_PINS1187.json')['files']})
  for f in sorted(G.rglob('*')):
   if f.is_file() and f!=p:
@@ -33,6 +34,8 @@ def pending():
  props=read(R/'PROPOSALS_FINAL1187.json');a1={r['name']:r for r in read(R/'A1_1187.json')};a2={r['name']:r for r in read(R/'A2_1187.json')};col={r['name']:r for r in read(R/'A2C1187.json')};a3={r['name']:r for r in read(R/'A3_1187.json')};eye=read(R/'EYE1187.json') if (R/'EYE1187.json').exists() else {};gates=read(R/'GATE1187.json') if (R/'GATE1187.json').exists() else dict(summary=[]);extra_eye=read(R/'EYE_ROUND2_1187.json') if (R/'EYE_ROUND2_1187.json').exists() else {};eye['comparisons']=eye.get('comparisons',[])+extra_eye.get('comparisons',[]);lines=['# Step1187 Tier1 rows for lane1','All eleven machines that matched the early symbol-count screen recovered their practice messages exactly when given a short opening. No readable Eye message appeared; random-message tests still could not decide whether these machines were flexible enough, and the report records every fresh gate and comparison.','|Date / tier / identifier|Mechanism and test|Result|Verdict / scope|\n|---|---|---|---|']
  if (R/'A3_FINAL1187.json').exists():
   for r in read(R/'A3_FINAL1187.json')['rows']:a3[r['name']]=a3.get(r['name'],{})|r
+ if (R/'LEFTOVER_A1187.json').exists():
+  updated={r['name']:r for r in read(R/'LEFTOVER_A1187.json').get('comparisons',[])};eye['comparisons']=[updated.get(r['name'],r) for r in eye['comparisons']]
  for p in props:
   n=p['name'];c=col[n];en=c['bands']['EN'];fi=c['bands']['FI'];d=read(R/f'A4_{n}1187.json') if (R/f'A4_{n}1187.json').exists() else {};r=a3.get(n,{});v=c['verdict'] if c['verdict']!='PASS' else r.get('verdict','UNRUN_TIME_LIMIT');lines.append(f"|2026-11-08 /Tier1 /M103-{n} /{p['classification']}|{p['mechanism']} Paidmechanical0+naming413.8993bits. A1jointwitness,COPYCORE1169,columnK,A3exactnaminghidden,NH24.|A1{a1[n]['verdict']};A2{a2[n]['passing']}/8;ENK{en['q025']}–{en['q975']};FIA30K{fi['q025']}–{fi['q975']};A4{d.get('correct','UNRUN')}/1027.|{v};capsUNKNOWN,notexclusion. [Report](../MARATHON103_20261108.md)|")
  if (R/'ROUND2_1187.json').exists():
@@ -54,6 +57,7 @@ def main():
  if summary['round2']:summary['round2']=[dict(name=r['name'],A3=r['A3']['verdict'],iid_median=r['A3']['iid_median']) for r in summary['round2']['rows']]
  if summary['gate']:summary['gate']=summary['gate']['summary']
  if summary['Eye']:summary['Eye']=summary['Eye'].get('comparisons',[])
+ if (R/'LEFTOVER_A1187.json').exists():summary['Eye_leftover_a']=read(R/'LEFTOVER_A1187.json')
  if (R/'EYE_ROUND2_1187.json').exists():summary['Eye_round2']=read(R/'EYE_ROUND2_1187.json')
  summary['Eye_raw_imports']=int((R/'EYE_IMPORT1187.json').exists())
  write(R/'SUMMARY1187.json',summary)

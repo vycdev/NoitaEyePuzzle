@@ -6,6 +6,9 @@ def main():
  clock('stage5_replay_before');rows=[];seen=set();keys=0;chars=0
  def check(name,key,pt,ct,origin):
   nonlocal keys,chars
+  if isinstance(key,dict) and 'sigma' in key:assert len(key['sigma'])==83 and all(type(v)==int for v in key['sigma']) and sorted(key['sigma'])==list(range(83)),(name,origin,'nonpermutationkey')
+  else:
+   affine=key['affine'] if isinstance(key,dict) else key;assert 1<=affine[0]<=82 and 0<=affine[1]<=82,(name,origin,'illegalaffinekey')
   assert independent_encrypt(name,key,pt)==ct,(name,origin);identity=hashlib.sha256(json.dumps(dict(name=name,key=key,pt=pt,ct=ct),sort_keys=True).encode()).hexdigest()
   rows.append(dict(origin=str(origin),name=name,characters=sum(map(len,pt)),identity=identity,pass_reencryption=True))
   if identity not in seen:keys+=1;chars+=sum(map(len,pt));seen.add(identity)

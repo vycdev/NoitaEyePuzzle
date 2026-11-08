@@ -34,6 +34,7 @@ def one(name,i,c):
 
 
 def main():
+ if not (R/'LEFTOVER_A1187.json').exists():subprocess.run([PY,'scripts/m103_1187_leftover_a.py'],check=True)
  clock('leftover_b_before');f=read(R/'DECODER_FREEZE1187.json');remaining=[r for r in f['ranking'] if r['name'] not in f['selected']]
  if not remaining:
   write(R/'NEXT_DESIGN1187.json',dict(status='EMPTY_FROZEN_RANKING'));return
