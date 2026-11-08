@@ -868,6 +868,10 @@
     "books": [
       25344,
       2097,
+      25344,
+      2097,
+      62953,
+      38979,
       62953,
       38979
     ],
@@ -875,6 +879,10 @@
     "languages": [
       "EN",
       "EN",
+      "EN",
+      "EN",
+      "FI",
+      "FI",
       "FI",
       "FI"
     ],
@@ -882,18 +890,26 @@
       1204450000,
       1204450001,
       1204450002,
-      1204450003
+      1204450003,
+      1204450004,
+      1204450005,
+      1204450006,
+      1204450007
     ],
-    "nulls": 4,
-    "plants": 4,
+    "nulls": 8,
+    "plants": 8,
     "rung": "R",
     "seeds": [
       1204400000,
       1204400001,
       1204400002,
-      1204400003
+      1204400003,
+      1204400004,
+      1204400005,
+      1204400006,
+      1204400007
     ],
-    "success": ">=3/4plants at>=98%(>=1007/1027), everyresidual certifiedby legalplanted/returnedkeysexactallbodyreencryption; modelswithtrivialplaintextclassneedexact. AnyfulllegalSATnullfails; cappedwithoutoutputreportedseparately,neverUNSAT. All8rawoutputssealedbeforeanyanswergrading."
+    "success": ">=3/4ENand>=3/4FI at>=98%(>=1007/1027), everyresidual certifiedby legalplanted/returnedkeysexactallbodyreencryption; modelswithtrivialplaintextclassneedexact. AnyfulllegalSATnullfails; cappedwithoutoutputreportedseparately,neverUNSAT. All16rawoutputssealedbeforeanyanswergrading."
   },
   "new_long_job": false,
   "not_authorized": [
@@ -903,6 +919,39 @@
     "No M1,DESIGNS1200,1201hostor1203baseschedulevariants"
   ],
   "pilot": {
+    "deferred_initial_pair": {
+      "all_outputs_sealed_before_answers": true,
+      "cap_seconds": 1800,
+      "grades": [
+        {
+          "correct": null,
+          "gate_success": false,
+          "language": "EN",
+          "seconds": 1800.380789709,
+          "selector": {
+            "members": [],
+            "selected": "none"
+          },
+          "status": "CAPPED"
+        },
+        {
+          "correct": null,
+          "gate_success": false,
+          "language": "FI",
+          "seconds": 1800.449878709,
+          "selector": {
+            "members": [],
+            "selected": "none"
+          },
+          "status": "CAPPED"
+        }
+      ],
+      "name": "PFXCOUNT7",
+      "phase": "complete_deferred_initial_R_pair",
+      "rung": "R",
+      "status": "NOT_POWERED",
+      "tag": "pilot_PFXCOUNT7_R"
+    },
     "powered": [],
     "rows": [
       {
@@ -926,7 +975,7 @@
     "Freeze decoder/model/framing/caps/selector/nulls and successrule,commitandpush before generating freshownerplants."
   ],
   "queue_owner": "lane3post-jobqueue",
-  "reason": "Prospective correction to4plants+4nulls; original Rpair remains unfinished. Draft only, unsubmitted.",
+  "reason": "Both original Rplants capped at1800s. C12diagnosis,ifcompleted,is not anRgate. Rrecoveryremainsunpowered; no longjobsubmitted.",
   "reservations": {
     "bytes": 10864,
     "path": "results/marathon106_1204_20261108/RESERVATIONS1204.json",
@@ -944,6 +993,112 @@
   },
   "status": "DRAFT_UNSUBMITTED",
   "submitted": false,
-  "utc": "2026-11-08T19:20:25.650357+00:00",
+  "tail": {
+    "no_extra_Eye_authorization": true,
+    "owner_gate_credit": false,
+    "rows": [
+      {
+        "all_outputs_sealed_before_answers": true,
+        "cap_seconds": 1800,
+        "grades": [
+          {
+            "correct": null,
+            "gate_success": false,
+            "language": "EN",
+            "seconds": 1800.380789709,
+            "selector": {
+              "members": [],
+              "selected": "none"
+            },
+            "status": "CAPPED"
+          },
+          {
+            "correct": null,
+            "gate_success": false,
+            "language": "FI",
+            "seconds": 1800.449878709,
+            "selector": {
+              "members": [],
+              "selected": "none"
+            },
+            "status": "CAPPED"
+          }
+        ],
+        "name": "PFXCOUNT7",
+        "phase": "complete_deferred_initial_R_pair",
+        "rung": "R",
+        "status": "NOT_POWERED",
+        "tag": "pilot_PFXCOUNT7_R"
+      },
+      {
+        "all_outputs_sealed_before_answers": true,
+        "cap_seconds": 1800,
+        "grades": [
+          {
+            "accuracy": 1.0,
+            "correct": 1027,
+            "equivalence_certified": true,
+            "exact_reencryption": true,
+            "gate_success": true,
+            "language": "EN",
+            "residuals": 0,
+            "seconds": 30.833422375,
+            "selector": {
+              "members": [
+                {
+                  "member": "identity",
+                  "physical_reencryption": true,
+                  "score": -9.353611045080514,
+                  "scores": {
+                    "EN": -9.353611045080514,
+                    "FI": -12.810042313274534
+                  }
+                }
+              ],
+              "selected": "identity"
+            },
+            "status": "SAT",
+            "total": 1027,
+            "within_cap": true
+          },
+          {
+            "accuracy": 1.0,
+            "correct": 1027,
+            "equivalence_certified": true,
+            "exact_reencryption": true,
+            "gate_success": true,
+            "language": "FI",
+            "residuals": 0,
+            "seconds": 152.488033583,
+            "selector": {
+              "members": [
+                {
+                  "member": "identity",
+                  "physical_reencryption": true,
+                  "score": -10.189086913897489,
+                  "scores": {
+                    "EN": -13.00757189262918,
+                    "FI": -10.189086913897489
+                  }
+                }
+              ],
+              "selected": "identity"
+            },
+            "status": "SAT",
+            "total": 1027,
+            "within_cap": true
+          }
+        ],
+        "name": "PFXCOUNT7",
+        "phase": "single_C12_pair_after_both_R_caps",
+        "rung": "C12",
+        "status": "POWERED1204",
+        "tag": "pilot_PFXCOUNT7_C12"
+      }
+    ],
+    "stop_before": "2026-11-08T21:52:46+00:00",
+    "utc": "2026-11-08T19:35:54.960159+00:00"
+  },
+  "utc": "2026-11-08T19:35:58.554426+00:00",
   "worker_policy": "One worker while any inherited long job is running, otherwise<=2; recheck longjob_runner.shstatus before eachwave, one librarythread."
 }
