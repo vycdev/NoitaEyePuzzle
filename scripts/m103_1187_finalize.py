@@ -1,6 +1,21 @@
 """Stage5 compact audits, task-only ledger handoff, artifact checks and delivery."""
 from m103_1187_common import *
 
+def frozen_code_audit():
+ rows=[]
+ def visit(x,origin):
+  if isinstance(x,dict):
+   if isinstance(x.get('path'),str) and x['path'].startswith('scripts/m103_1187_') and 'sha256' in x:
+    now=pin(x['path']);rows.append(dict(origin=origin,path=x['path'],expected=x['sha256'],actual=now['sha256'],unchanged=now['sha256']==x['sha256']))
+   for v in x.values():visit(v,origin)
+  elif isinstance(x,list):
+   for v in x:visit(v,origin)
+ for name in ('DECODER_FREEZE1187.json','GATE_FREEZE1187.json','FREEZE1187.json'):
+  p=R/name
+  if p.exists():visit(read(p),name)
+ assert all(r['unchanged'] for r in rows),rows
+ write(R/'FROZEN_CODE_AUDIT1187.json',dict(status='PASS',checks=rows,scope='Task-owned code pins in decoder, recovery-gate and actual-input freezes. Code only; no Eye payload reopened or hashed.'))
+
 def resources():
  rows=[]
  for p in sorted(R.glob('CHILDREN1187*.jsonl')):
@@ -31,7 +46,7 @@ def manifest():
  write(p,dict(files=rows));write(R/'GENERATED_MANIFEST1187.json',dict(files=len(rows),bytes=sum(x['bytes'] for x in rows),full_manifest=pin(p),regenerate='SeeREGENERATE1187.md; publicsourcesandseedsarefrozen,scientifictimecapsmaycausebackendvariationsonreplay.',bulk_ignored=True))
 
 def pending():
- props=read(R/'PROPOSALS_FINAL1187.json');a1={r['name']:r for r in read(R/'A1_1187.json')};a2={r['name']:r for r in read(R/'A2_1187.json')};col={r['name']:r for r in read(R/'A2C1187.json')};a3={r['name']:r for r in read(R/'A3_1187.json')};eye=read(R/'EYE1187.json') if (R/'EYE1187.json').exists() else {};gates=read(R/'GATE1187.json') if (R/'GATE1187.json').exists() else dict(summary=[]);extra_eye=read(R/'EYE_ROUND2_1187.json') if (R/'EYE_ROUND2_1187.json').exists() else {};eye['comparisons']=eye.get('comparisons',[])+extra_eye.get('comparisons',[]);lines=['# Step1187 Tier1 rows for lane1','All eleven machines that matched the early symbol-count screen recovered their practice messages exactly when given a short opening. No readable Eye message appeared; random-message tests still could not decide whether these machines were flexible enough, and the report records every fresh gate and comparison.','|Date / tier / identifier|Mechanism and test|Result|Verdict / scope|\n|---|---|---|---|']
+ props=read(R/'PROPOSALS_FINAL1187.json');a1={r['name']:r for r in read(R/'A1_1187.json')};a2={r['name']:r for r in read(R/'A2_1187.json')};col={r['name']:r for r in read(R/'A2C1187.json')};a3={r['name']:r for r in read(R/'A3_1187.json')};eye=read(R/'EYE1187.json') if (R/'EYE1187.json').exists() else {};gates=read(R/'GATE1187.json') if (R/'GATE1187.json').exists() else dict(summary=[]);extra_eye=read(R/'EYE_ROUND2_1187.json') if (R/'EYE_ROUND2_1187.json').exists() else {};eye['comparisons']=eye.get('comparisons',[])+extra_eye.get('comparisons',[]);lines=['# Step1187 Tier1 rows for lane1','All eleven designs that passed the early symbol-count screen recovered their development messages exactly when given a short opening. No readable Eye message appeared; one main design was proved too rigid, and most remaining full-naming flexibility tests hit their time limits.','|Date / tier / identifier|Mechanism and test|Result|Verdict / scope|\n|---|---|---|---|']
  if (R/'A3_FINAL1187.json').exists():
   for r in read(R/'A3_FINAL1187.json')['rows']:a3[r['name']]=a3.get(r['name'],{})|r
  if (R/'LEFTOVER_A1187.json').exists():
@@ -47,14 +62,19 @@ def pending():
  (ROOT/'notes/pending/step1187_IDEAS_ROWS.md').write_text(''.join(('\n' if i and line.startswith('|') and lines[i-1].startswith('|') else '\n\n' if i else '')+line.rstrip() for i,line in enumerate(lines))+'\n')
 
 def main():
+ if dt.datetime.now(dt.timezone.utc)<DEADLINE-dt.timedelta(seconds=480) and (R/'NEXT_DESIGN1187.json').exists() and not (R/'LATE_A3_1187.json').exists():
+  subprocess.run([PY,'scripts/m103_1187_late_refine.py'],check=True)
  clock('stage5_before');cr=child('scripts/m103_1187_replay.py',[],120,'final_synthetic_replay');assert cr['reason']=='EXIT'
  from m103_1187_report import main as report
- report();res=resources();manifest();pending();now=clock('stage5_science_complete');summary=dict(start=START.isoformat(),closeout=now,proposals=14,scoped_new_axes=7,A1_deaths=0,A2_deaths=0,A2c_deaths=3,A3=read(R/'A3_1187.json'),A4_correct=[read(p)['correct'] for p in sorted(R.glob('A4_*1187.json')) if not p.name.startswith('A4_SEAL')],resources=res,gate=read(R/'GATE1187.json') if (R/'GATE1187.json').exists() else None,Eye=read(R/'EYE1187.json') if (R/'EYE1187.json').exists() else None,round2=read(R/'ROUND2_1187.json') if (R/'ROUND2_1187.json').exists() else None)
+ frozen_code_audit();report();res=resources();manifest();pending();now=clock('stage5_science_complete');summary=dict(start=START.isoformat(),closeout=now,proposals=14,scoped_new_axes=7,A1_deaths=0,A2_deaths=0,A2c_deaths=3,A3=read(R/'A3_1187.json'),A4_correct=[read(p)['correct'] for p in sorted(R.glob('A4_*1187.json')) if not p.name.startswith('A4_SEAL')],resources=res,gate=read(R/'GATE1187.json') if (R/'GATE1187.json').exists() else None,Eye=read(R/'EYE1187.json') if (R/'EYE1187.json').exists() else None,round2=read(R/'ROUND2_1187.json') if (R/'ROUND2_1187.json').exists() else None)
  # Inline A3/round2 tables can grow; keep only the compact per-model summaries.
  summary['A3']=[{k:v for k,v in x.items() if k!='cases'} for x in summary['A3']]
  if (R/'A3_FINAL1187.json').exists():summary['A3_final']=read(R/'A3_FINAL1187.json')['rows']
  if (R/'A3_REFINE1187.json').exists():summary['A3_refinement']={k:v for k,v in read(R/'A3_REFINE1187.json').items() if k!='rows'}
  if summary['round2']:summary['round2']=[dict(name=r['name'],A3=r['A3']['verdict'],iid_median=r['A3']['iid_median']) for r in summary['round2']['rows']]
+ summary['total_proposals']=14+len(summary['round2'] or [])
+ if (R/'NEXT_DESIGN1187.json').exists():summary['next_design']={k:v for k,v in read(R/'NEXT_DESIGN1187.json').items() if k!='rows'}
+ if (R/'LATE_A3_1187.json').exists():summary['late_A3']={k:v for k,v in read(R/'LATE_A3_1187.json').items() if k!='rows'}
  if summary['gate']:summary['gate']=summary['gate']['summary']
  if summary['Eye']:summary['Eye']=summary['Eye'].get('comparisons',[])
  if (R/'LEFTOVER_A1187.json').exists():summary['Eye_leftover_a']=read(R/'LEFTOVER_A1187.json')
@@ -62,7 +82,7 @@ def main():
  summary['Eye_raw_imports']=int((R/'EYE_IMPORT1187.json').exists())
  write(R/'SUMMARY1187.json',summary)
  with (ROOT/'notes/MARATHON103_20261108.md').open('a') as f:
-  f.write('\n\nIndependent synthetic replay: '+json.dumps(read(R/'REPLAY1187.json'),sort_keys=True)+'\n\nResources: '+json.dumps(res,sort_keys=True)+'\n\nCharged awake research/replay time: '+str(round(now['awake_seconds'],3))+'seconds; allownednumericalchildrenreaped. [Compactsummary](../results/marathon103_1187_20261108/SUMMARY1187.json).\n\nNEXT: Implement a learned-clause naming-hidden solver for SOW15 and certify its255-cell random-string boundary on fresh controls.\n')
+  f.write('\n\nIndependent synthetic replay: '+json.dumps(read(R/'REPLAY1187.json'),sort_keys=True)+'\n\nResources: '+json.dumps(res,sort_keys=True)+'\n\nCharged awake research/replay time: '+str(round(now['awake_seconds'],3))+'seconds; allownednumericalchildrenreaped. [Compactsummary](../results/marathon103_1187_20261108/SUMMARY1187.json).\n\nNEXT: Build an incremental SAT legality engine for SOW15 that retains learned clauses across prefix bisection, then test its 255-cell boundary on fresh synthetic strings.\n')
  checkpoint('stage5 independent replay resources proposal handoff and final artifact checks')
  write(R/'FINISH1187.json',dict(utc=dt.datetime.now(dt.timezone.utc).isoformat(),awake_seconds=(dt.datetime.now(dt.timezone.utc)-START).total_seconds(),commit=subprocess.check_output(['git','rev-parse','HEAD'],text=True).strip(),pushed=True,all_task_workers_finished=True))
  checkpoint('stage5 final delivery receipt')
