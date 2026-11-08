@@ -1,0 +1,126 @@
+{
+  "before_Eye_bytes": true,
+  "binary": {
+    "bytes": 140912,
+    "path": "generated/sp1198/sp1198_solver",
+    "sha256": "291a87294bd210d0b78a8db568dc983b0dba5c3ce435015c41bdbf12fe039e22"
+  },
+  "census": {
+    "B": 0,
+    "F_MAX": 0,
+    "RESOLVED": "No open nodes and no unrun nodes; capped/open nodes never count as refutations.",
+    "beam": false,
+    "continuation": "Serialize committed child cursor, prior frontier, open child frontier and all learned nogoods. Resume after last emitted node. Extend one depth at a time, round-robin equal per-packet time quotas. No language ranking truncation.",
+    "engine": "S",
+    "exclusion": "Every Eye prefix dead at resolved depth while each of four nulls keeps an open prefix; scope only binary LP host and framing.",
+    "initial_cap_each": 300,
+    "initial_depth": 3,
+    "mode": 0,
+    "order": {
+      "bytes": 166002,
+      "path": "generated/sp1198/inputs/branch_order.json",
+      "sha256": "7006deadf33c276f6645b6479a2692ff6a8e4cbf3872976e3d61396a648bc40c"
+    }
+  },
+  "code": [
+    {
+      "bytes": 10862,
+      "path": "scripts/sp1198_solver.cpp",
+      "sha256": "f46bcc773107b188708467a6784815b70c50e06882b2c96b48d0c62b9ea3e9e8"
+    },
+    {
+      "bytes": 14752,
+      "path": "scripts/sp1198_base.hpp",
+      "sha256": "ddcd8e56fe9e28837b7a06d8580eebdd84be7818398fc3bc615e6e689f6a8fc6"
+    },
+    {
+      "bytes": 1407,
+      "path": "scripts/sp1198_chunk_methods.inc",
+      "sha256": "5aa52dbcb04729324caf306f88d6311a3b565860f996367bfc181f3a3414ee08"
+    },
+    {
+      "bytes": 1640,
+      "path": "scripts/sp1198_sdriver.py",
+      "sha256": "8ff776367d3cb0bfeb9b0770270a337da4f8491bc9b0bf4a3ac31420eec792bd"
+    },
+    {
+      "bytes": 1511,
+      "path": "scripts/sp1198_driver.py",
+      "sha256": "bd5c0e7e52a747bad5ae91276e2cd1d6f93a9c4a395750dff65e3307f12dc5b6"
+    },
+    {
+      "bytes": 10296,
+      "path": "scripts/sp1198_common.py",
+      "sha256": "7dc9acdd29da0b740fd0f0d7e6fb0a62984d8b6688e9e22c45330d955da8acc0"
+    },
+    {
+      "bytes": 2606,
+      "path": "scripts/sp1198_tree.py",
+      "sha256": "dd11bd1f2cbae9aa054bc73ae6b8822d3f95da71bab1df9791dbb4203344aa4c"
+    },
+    {
+      "bytes": 3097,
+      "path": "scripts/sp1198_null.py",
+      "sha256": "f52901e869f0b2019e446147f6c5b6ef856e0711334141a788af1a5611780b91"
+    },
+    {
+      "bytes": 1099,
+      "path": "scripts/sp1198_readability.py",
+      "sha256": "d0ffdeffad40c97520a1239e62aff2266f0570df479de8d39bd45893ed712406"
+    },
+    {
+      "bytes": 2094,
+      "path": "scripts/sp1198_anchors.py",
+      "sha256": "763ff706f39247ccb08d899ef59db3a15d06967294552d1df45da3ffb63d84f1"
+    },
+    {
+      "bytes": 6753,
+      "path": "scripts/sp1198_stage4.py",
+      "sha256": "0ef3fa902fad021bafc96b3bf714d592914b6078f03e740556063b1ff236d744"
+    },
+    {
+      "bytes": 3612,
+      "path": "scripts/sp1198_stage5.py",
+      "sha256": "65750b65c2dec0093ab8491bb721e83dff47903842f51ce3c26e5f313fe9a8c5"
+    }
+  ],
+  "gate": {
+    "bytes": 65,
+    "path": "results/sibprop_1198_20261108/OWNER_GATE1198.json",
+    "sha256": "fa1bb5c1236a352a0b10facc9e75d8910090e6794a4f1a06987147582636d6f0"
+  },
+  "known": "All-nine published framing/openings/copy geometry were already used. No new held-out-message claim.",
+  "packet_sha256_metadata_only": "92163ee334b3dc0d2becc9c2cf2c6b6261235b475ce31744ffa7c3132d64d94f",
+  "pilot": {
+    "bytes": 79642,
+    "path": "results/sibprop_1198_20261108/PILOT1198.json",
+    "sha256": "ebad1892bd572d743c0cdfca9ca86a030130ba123571ecbc82828f54bab7057e"
+  },
+  "readability": {
+    "code": [
+      {
+        "bytes": 2150,
+        "path": "scripts/fs1076_readability.py",
+        "sha256": "00d66307eba842b27849dad85e87804375ab30a263c45361f31f7f29c3dabaec"
+      },
+      {
+        "bytes": 4550,
+        "path": "scripts/m74g_1014_v3.py",
+        "sha256": "04cc3e5a984e9a794178cfe67ced0d935f789912bf209a266d413e88de7b9696"
+      }
+    ],
+    "model": {
+      "bytes": 4251656,
+      "path": "generated/sp1198/lm27.npy",
+      "sha256": "80e170ca40f8420c3098cf767158461e2ac0fc6bc856ca96decd92b19a95f1db"
+    },
+    "rule": {
+      "bytes": 1802,
+      "path": "results/marathon101_1175_20261107/READABILITY1175.json",
+      "sha256": "952044041bc739452ffc98348f2d33d7140798ab8283e728a7405984a32437e3"
+    }
+  },
+  "readonly_input": "generated/m101_1175/inputs/eye_once.json",
+  "route": "PREFIX_CENSUS",
+  "unexamined": "Whether exact propagation with shared conflicts can refute a complete opening layer beyond the old depth2 census."
+}
