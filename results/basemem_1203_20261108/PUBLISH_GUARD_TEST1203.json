@@ -2,9 +2,9 @@
   "Eye_imports": 0,
   "native_calls": 0,
   "publication_wrapper": {
-    "bytes": 2857,
+    "bytes": 3720,
     "path": "scripts/bm1203_checked_job.py",
-    "sha256": "f766bcb369ca0c4476903cefac8c5d5c401ce981f75bc9d359175e4399ff716e"
+    "sha256": "9d775b9f54b2736792235a98d054866d93dcd3f2a329b1bedccc15fabe09ed47"
   },
   "real_Eye_opens_forbidden": true,
   "rows": [
@@ -17,6 +17,41 @@
       "Eye_imports": 0,
       "case": "standin_unpublished",
       "unpublished_freeze_blocks_Eye_phase": true
+    },
+    {
+      "Eye_imports": 0,
+      "case": "resource_EXIT",
+      "gate_credit": 0,
+      "standin_only": true,
+      "status": "PASS"
+    },
+    {
+      "Eye_imports": 0,
+      "case": "resource_TIME",
+      "gate_credit": 0,
+      "standin_only": true,
+      "status": "PASS"
+    },
+    {
+      "Eye_imports": 0,
+      "case": "resource_CHILD_ERROR",
+      "gate_credit": 0,
+      "standin_only": true,
+      "status": "FAIL"
+    },
+    {
+      "Eye_imports": 0,
+      "case": "resource_MONITOR_FAULT",
+      "gate_credit": 0,
+      "standin_only": true,
+      "status": "FAIL"
+    },
+    {
+      "Eye_imports": 0,
+      "case": "resource_LOST_WATCHDOG",
+      "gate_credit": 0,
+      "standin_only": true,
+      "status": "FAIL"
     }
   ],
   "scientific_job_unchanged": {
