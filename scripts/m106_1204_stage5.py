@@ -41,7 +41,7 @@ def gate():
    tag=f'gate_{i}'+('_null'if isnull else'');ip=G/f'inputs/{tag}_export.json';write(ip,dict(config=c,ct=data));jobs.append((tag,ip,isnull,i))
  dump('GATE_INPUT_SEAL1204',dict(utc=utc(),answers=answers,inputs=[dict(tag=t,input=pin(p),null=n,plant=i)for t,p,n,i in jobs],all_before_decode=True,gate_freeze=pin(R/'GATE_FREEZE1204.json')))
  for t,p,isnull,i in jobs:
-  if remaining()<1980:
+  if remaining()<3030:
    dump('OWNER_GATE1204',dict(status='INCOMPLETE_TIME_LIMIT',reason='Another full frozen1800scall cannotfit remaininghardcappluscloseout. Outputssealed,answersunopened,noownercredit.',completed=sum((R/f'SEAL_{j[0]}.json').exists()for j in jobs),planned=16,Eye_bytes_read=False));draft('Fresh gate incomplete at hard task time limit; no R Eye recovery authorization.');checkpoint('fresh owner gate time-limit checkpoint without answer reveal');return False
   call(read(p),1800,t);checkpoint('fresh owner gate raw output sealed '+t+' answers unopened')
  dump('GATE_OUTPUT_SEAL1204',dict(utc=utc(),all16sealed_before_answers=True,outputs=[pin(R/f'SEAL_{t}.json')for t,p,n,i in jobs]))
@@ -57,7 +57,7 @@ def gate():
 
 def probe():
  clock('legality_probe_before');c=cfg();dump('PROBE_FREEZE1204',dict(utc=utc(),model=c,cap=FALLBACK_CAP,seed=1204049000,law='One single iid83string49cells inbody0; no resetor concatenatedpacket substitution.',new2034='Proceedonlyif49cellSATwitness independentlyphysicallyreencrypts; caps/UNSATareUNRESOLVED, no Eyeaccess.',solver=pin(G/'m106_1204_solver')))
- rng=random.Random(1204049000);ct=[[rng.randrange(83)for _ in range(49)]];o=call(dict(config=c,ct=ct),FALLBACK_CAP,'probe_iid49');ok=o['status']=='SAT'
+ rng=random.Random(1204049000);ct=[[rng.randrange(83)for _ in range(49)]];o=call(dict(config=c,ct=ct),FALLBACK_CAP,'probe_iid49');ok=o['status']=='SAT'and o['seconds']<=FALLBACK_CAP
  if ok:valid(o,c,ct)
  dump('PROBE1204',dict(utc=utc(),status=o['status'],seconds=o['seconds'],certified_cells=49 if ok else 0,new2034_pass=ok,independent_physical_replay=ok,seal=pin(R/'SEAL_probe_iid49.json')));checkpoint('single iid49 measurability probe '+o['status']);return ok
 

@@ -105,13 +105,20 @@ def replay(cfg,key,sigma,pt):
   s=initial(name);rr=[]
   for t,a in enumerate(row):
    if t in (28,36)or t==ALIGN[b]:s=reset(name,s)
-   off=0 if t==0 else cfg['steps'][key['tau'][context(name,s)]];base=t if t<49 else t-ALIGN[b]+key['offsets'][b];h=(base+off)%key['period']+key['period']*key['rank'];x=(key['multiplier']*pow(a+1,key['power'],83)+key['shift'])%83
+   if name=='PFXCOUNT7':
+    # Independent closed expression: no DFA table, context lookup or shared
+    # state-update helper participates in the admitted clock's certificate.
+    count=sum(x in (0,4,8,14,20,24)for x in row[:min(t,24)])%7
+    off=2*count
+   else:off=0 if t==0 else cfg['steps'][key['tau'][context(name,s)]]
+   base=t if t<49 else t-ALIGN[b]+key['offsets'][b];h=(base+off)%key['period']+key['period']*key['rank'];x=(key['multiplier']*pow(a+1,key['power'],83)+key['shift'])%83
    z=(x+7*h+5)%83;score=(z.bit_count()%(1+h%6),z);g=sum((((y+7*h+5)%83).bit_count()%(1+h%6),(y+7*h+5)%83)<score for y in range(83))
    if t>=49 and b:
     e=2*b+1
     while math.gcd(e,82)!=1:e+=1
     g=(pow((g+3*b)%83,e,83)+b*b)%83
-   rr.append(sigma[g]);s=transition(name,s,a,t)
+   rr.append(sigma[g])
+   if name!='PFXCOUNT7':s=transition(name,s,a,t)
   out.append(rr)
  return out
 
@@ -120,8 +127,9 @@ def valid(o,cfg,ct):
  assert list(map(len,o['plaintext']))==list(map(len,ct));assert replay(cfg,resultkey(o),o['sigma'],o['plaintext'])==ct
  return True
 
-def grade(o,cfg,answer):
+def grade(o,cfg,answer,cap=1800):
  if o['status']!='SAT':return dict(status=o['status'],correct=None,gate_success=False,seconds=o.get('seconds'))
  valid(o,cfg,answer['ciphertext']);assert replay(cfg,answer['key'],answer['sigma'],answer['plaintext'])==answer['ciphertext']
  correct=sum(x==y for a,b in zip(o['plaintext'],answer['plaintext'])for x,y in zip(a,b));n=sum(map(len,answer['plaintext']))
- return dict(status='SAT',correct=correct,total=n,accuracy=correct/n,residuals=n-correct,equivalence_certified=True,exact_reencryption=True,gate_success=correct/n>=.98,seconds=o.get('seconds'))
+ timely=o.get('seconds',float('inf'))<=cap
+ return dict(status='SAT',correct=correct,total=n,accuracy=correct/n,residuals=n-correct,equivalence_certified=True,exact_reencryption=True,within_cap=timely,gate_success=correct/n>=.98 and timely,seconds=o.get('seconds'))
