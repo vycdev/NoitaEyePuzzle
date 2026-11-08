@@ -1,0 +1,94 @@
+{
+  "Eye": "NOT_RUN_OWNER_GATE_FAILED",
+  "bilingual_joint_admitted": 0,
+  "census_designs": 16,
+  "exposed_rows": 8,
+  "exposed_solved": 0,
+  "flexibility": [
+    {
+      "census_n": 0,
+      "name": "B27K2C2F24",
+      "pilot": "UNSAT",
+      "status": "UNRESOLVED"
+    },
+    {
+      "census_n": 0,
+      "name": "B27K2C2MOVE",
+      "pilot": "UNSAT",
+      "status": "UNRESOLVED"
+    }
+  ],
+  "gate": "FAIL",
+  "gate_counts": [
+    null,
+    null,
+    null,
+    null
+  ],
+  "primary_packets": 6400,
+  "readable_Eye": false,
+  "replay": {
+    "bytes": 4972,
+    "path": "results/flexdeck_1194_20261108/REPLAY1194.json",
+    "sha256": "2a60c4191e22621ef63a449e0d7426146526a0532c72349f415a8fcd854e4924"
+  },
+  "resource": {
+    "bytes": 693,
+    "path": "results/flexdeck_1194_20261108/RESOURCES1194.json",
+    "sha256": "94ac0b456c18961198ad5c302ad6264c0b2c2b9b6e3bb6283bdba3d552322a15"
+  },
+  "selected": [
+    "B27K2C2F24",
+    "B27K2C2MOVE"
+  ],
+  "summary": "Tested sixteen widened deck designs on 6,400 synthetic message sets; none matched both languages under the frozen mask-and-profile rule. Both selected hosts failed the 49-cell random pilot, and the owner recovery gate failed, so the Eye input remained unread.",
+  "tail": [
+    {
+      "cap_each": 1800,
+      "grades": [
+        {
+          "correct": null,
+          "equivalent": false,
+          "exact": false,
+          "seconds": 1800.1162607080187,
+          "status": "CAPPED",
+          "success": false
+        },
+        {
+          "correct": null,
+          "equivalent": false,
+          "exact": false,
+          "seconds": 1800.1149139580084,
+          "status": "CAPPED",
+          "success": false
+        }
+      ],
+      "name": "B27K2C2F24",
+      "rung": "R",
+      "supervisor_receipt_gap": 1
+    },
+    {
+      "cap_each": 1800,
+      "grades": [
+        {
+          "correct": null,
+          "equivalent": false,
+          "exact": false,
+          "seconds": 1803.274298415985,
+          "status": "CAPPED",
+          "success": false
+        },
+        {
+          "correct": null,
+          "equivalent": false,
+          "exact": false,
+          "seconds": 1803.2708014160162,
+          "status": "CAPPED",
+          "success": false
+        }
+      ],
+      "name": "B27K2C2MOVE",
+      "rung": "R"
+    }
+  ]
+}
