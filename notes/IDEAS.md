@@ -1,3 +1,13 @@
+<!-- BEGIN_DAILY_STEP1191 -->
+## Daily summary — November 8, 2026, step 1191
+
+We built a puzzle solver that connects possible clock and letter choices across every message position.
+It decoded both practice packets exactly when the first twelve letters of each message were supplied, while the previous solver ran out of time.
+The fresh four-message recovery check passed with 1026, 1027, 1027, 1027 correct characters, and the single remaining difference was proved to give the same ciphertext under a legal key.
+The real-message comparison remained unresolved, and no readable Eye text appeared.
+Both practice searches still ran out of time when every letter step was supplied, so symbol-name recovery remains difficult within this budget.
+<!-- END_DAILY_STEP1191 -->
+
 <!-- BEGIN_DAILY_STEP1188 -->
 ## Daily summary — November 8, 2026, step 1188
 
@@ -26738,3 +26748,13 @@ All eleven designs that passed the early symbol-count screen recovered their dev
 |2026-11-08 /Tier1 /M103-SPELL_SUSTAIN-EYE|OnefrozenEyeimport,exactnaminghiddenlegalityand12matchedcontrols.|Deathinterval[8, 8];rank[3, 9]/13;readableEyeFalse.|NO_EXCESS;boundsnotpvalue,25cellseparationrequired.|
 
 <!-- END_FOLDED1188 -->
+
+
+<!-- PHASEPROP1191_ROWS -->
+
+|Date|Tier|Hypothesis|Test|Verdict|Numbers and evidence|
+|---|---|---|---|---|---|
+|2026-11-08|1|All-cell phase-domain propagation can overcome delayed information in binary LP.|12complete keysets vs brute/BINACT/LPFRONT/A/B/A0;24lost-support mutants;2faults;full-key1027;60s pilot then600s C12/R.|POWERED; nativePASS; CP-SAT DROPPED_FAILED_CONTROL.|C12/R [(0, 'C12', 'SAT', 1027), (1, 'C12', 'SAT', 1027), (0, 'R', 'CAPPED', None), (1, 'R', 'CAPPED', None)]; lineACTIVE. [PHASEPROP](PHASEPROP_20261108.md)|
+|2026-11-08|1|The powered LP rung transfers to fresh hidden-key puzzle plants with unreadable matched nulls.|Frozen4plants/4nulls;seal all8 beforegrading;98% plus certified equivalence.|PASS C12 [1026, 1027, 1027, 1027].|MarginalFalse;noC24-toRtransfer. [PHASEPROP](PHASEPROP_20261108.md)|
+|2026-11-08|1|Eye legality exceeds frozen controls under PHASEPROP.|Firstcontrol300s then frozen branch;12identical1184control packets;independent physical prefix replay.|UNCLEAR: INDETERMINATE.|Eye[255, None];partialrank{"equal":0,"greater":0,"less":0,"total":12,"unresolved":12};readableFalse. [PHASEPROP](PHASEPROP_20261108.md)|
+|2026-11-08|1|Supplied h or a third step separates LP scaling bottlenecks.|Both reused H600s;4new ternary keyset controls/fullkey1027;both1188ternaryR600s.|UNCLEAR: bounded scaling results.|[('H', 0, 'CAPPED'), ('H', 1, 'CAPPED'), ('TERNARY_R', 0, 'CAPPED'), ('TERNARY_R', 1, 'CAPPED')]. [PHASEPROP](PHASEPROP_20261108.md)|

@@ -2,8 +2,8 @@
 
 **No readable Eye text appeared.**
 
-LPFRONT adds public reset suffixes as shared-key search frontiers for binary LP. Controls passed; exposed pilot WALL; owner gate NOT_OPENED_WALL []. Binary flexibility is UNKNOWN_CAPPED; Eye legality is INDETERMINATE with interval [243, None]. Capped searches remain unresolved.
+PHASEPROP connects all binary LP cells through shared phase, naming and letter-step domains. Native controls pass; CP-SAT is dropped after a reduced prefix-control abort. Exposed result POWERED; owner gate PASS at C12 with counts [1026, 1027, 1027, 1027]. Eye legality is INDETERMINATE, interval [255, None]; unresolved controls stay censored. LP decoder line ACTIVE.
 
-[Report](notes/LPFRONT_20261108.md) · [Prior BINACT](notes/BINACT_20261107.md) · [Ledger](notes/IDEAS.md) · [Research map](research-map.html)
+[Report](notes/PHASEPROP_20261108.md) · [Prior LPFRONT](notes/LPFRONT_20261108.md) · [Ledger](notes/IDEAS.md) · [Research map](research-map.html)
 
-NEXT: Build a phase-domain constraint encoding that propagates every LP cell simultaneously, then compare exact reduced key sets and ciphertext-only recovery on fresh synthetic plants.
+NEXT: Test early MRV branching on shared naming domains in PHASEPROP, with fresh ciphertext-only synthetic plants and exact controls before any new Eye run.
