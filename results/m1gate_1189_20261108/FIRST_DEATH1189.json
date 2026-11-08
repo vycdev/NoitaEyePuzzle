@@ -1,0 +1,89 @@
+{
+  "censored_intervals": true,
+  "equal_cap": 600,
+  "one_based_body_major": true,
+  "rank": {
+    "Eye_ascending_rank_interval": [
+      1,
+      3
+    ],
+    "controls": 2,
+    "exact": false,
+    "less_interval": [
+      0,
+      2
+    ]
+  },
+  "rows": [
+    {
+      "cap": 600,
+      "first_death_cell": null,
+      "interval": [
+        2,
+        1028
+      ],
+      "label": "iid0",
+      "output": {
+        "bytes": 611,
+        "path": "generated/mg1189/outputs/death_iid0.json",
+        "sha256": "245dd48811dd26773b9dfea45688add913258085cdc736cb7cfd5e16fc1da681"
+      },
+      "seconds": 600.033643375,
+      "solved_horizon": 1,
+      "status": "CAPPED"
+    },
+    {
+      "cap": 600,
+      "first_death_cell": null,
+      "interval": [
+        258,
+        1028
+      ],
+      "label": "opening0",
+      "output": {
+        "bytes": 1270,
+        "path": "generated/mg1189/outputs/death_opening0.json",
+        "sha256": "1a7e83da5317fe0c8d3a53b744a49859a4c29890f32152f78c4b381fd12ff090"
+      },
+      "seconds": 600.115391792,
+      "solved_horizon": 257,
+      "status": "CAPPED"
+    },
+    {
+      "cap": 600,
+      "first_death_cell": null,
+      "interval": [
+        2,
+        1028
+      ],
+      "label": "Eye",
+      "output": {
+        "bytes": 611,
+        "path": "generated/mg1189/outputs/death_Eye.json",
+        "sha256": "22a0003ae80db9446cebdb6855e9c617c0d18ac02c05ab6a5b92216906fe6ade"
+      },
+      "seconds": 600.046668416,
+      "solved_horizon": 1,
+      "status": "CAPPED"
+    }
+  ],
+  "separate_240s_probe": {
+    "cap": 240,
+    "first_death_cell": null,
+    "interval": [
+      2,
+      1028
+    ],
+    "label": "iid0",
+    "output": {
+      "bytes": 609,
+      "path": "generated/mg1189/outputs/death_probe_iid0.json",
+      "sha256": "8d85eb15ad9ddfea27ecc29df74a689573b17fef7279b37222f9bb5d10074199"
+    },
+    "seconds": 240.01660975,
+    "solved_horizon": 1,
+    "status": "CAPPED"
+  },
+  "unknown_is_not_exclusion": true,
+  "verdict": "UNKNOWN"
+}
