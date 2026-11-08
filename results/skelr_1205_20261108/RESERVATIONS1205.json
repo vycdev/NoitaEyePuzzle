@@ -5,6 +5,27 @@
     1205500002,
     1205500003
   ],
+  "amendment": "Before any gate plant; original two unvalidated Finnish IDs failed raw language headers. Replacement: first two catalogue-order unreserved Finnish titles with >10000 body characters; source-only criterion, no solver/text score.",
+  "attempts": [
+    {
+      "book": 76972,
+      "raw": {
+        "bytes": 395266,
+        "path": "generated/sk1205/books/PG76972.gate.raw.txt",
+        "sha256": "bf45d689fbbaa7f5321b8c79d6d19178366467fdcb7930f03427b56641f54328"
+      },
+      "status": "PASS"
+    },
+    {
+      "book": 71435,
+      "raw": {
+        "bytes": 205287,
+        "path": "generated/sk1205/books/PG71435.gate.raw.txt",
+        "sha256": "40921fc003e675e4caa9801c3b0cd20f7cc3356314a0f6aa700edb0fb559746f"
+      },
+      "status": "PASS"
+    }
+  ],
   "books": [
     {
       "book": 203,
@@ -17,16 +38,24 @@
       "role": "gate"
     },
     {
-      "book": 10868,
+      "book": 76972,
       "language": "FI",
       "role": "gate"
     },
     {
-      "book": 13596,
+      "book": 71435,
       "language": "FI",
       "role": "gate"
     }
   ],
+  "catalogue": {
+    "pin": {
+      "bytes": 869746,
+      "path": "generated/sk1205/books/finnish_catalogue.html",
+      "sha256": "96618c6c6b640902b494b582e6568b0e3917d19e6683a9b6acb3f80b9cceac13"
+    },
+    "url": "https://www.gutenberg.org/browse/languages/fi"
+  },
   "excluded_books": [
     11,
     16,
@@ -422,6 +451,11 @@
     1205400002,
     1205400003
   ],
+  "initial_reservation": {
+    "bytes": 9865,
+    "path": "results/skelr_1205_20261108/RESERVATIONS1205.json",
+    "sha256": "f6f01d59aa7cf437d1e5874950ff4dc38fc8f83ebc260432bf50f7301ee075e5"
+  },
   "metadata": [
     {
       "bytes": 9949,
