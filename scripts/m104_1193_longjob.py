@@ -7,6 +7,7 @@ import os,sys,json,datetime as dt
 sys.dont_write_bytecode=True
 from pathlib import Path
 import m104_1193_common as c
+os.chdir(c.ROOT)
 request=c.read(c.R/'REQUEST_DRAFT_1193_READY.json')
 assert request['eligible']and c.read(c.R/'MENU_POWER1193.json')['status']=='PASS','MENU_UNPOWERED: new-bank Eye continuation prohibited'
 assert c.pin(Path(__file__))==request['runner']
