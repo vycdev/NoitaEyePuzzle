@@ -4,7 +4,7 @@ import urllib.request, unicodedata, html
 
 def sources():
  paths=subprocess.check_output(['git','ls-files','--','results/*/RESERVATIONS*.json','results/*/RESERVATION*.json','results/*/SOURCES*.json'],text=True).splitlines()
- paths=[p for p in paths if len(Path(p).parts)==3 and not any(s in p for s in ('mg1189','fd1194','m104_1193'))]
+ paths=[p for p in paths if len(Path(p).parts)==3 and not any(s in p for s in ('mg1189','fd1194','m104_1193')) and not (any(t in p for t in ('1196','1197')) and '/RESERVATIONS' not in p)]
  ids=set();audit=[]
  def collect(x,k=''):
   if isinstance(x,dict):
@@ -47,7 +47,7 @@ def sources():
   assert got==count,(language,got,attempts)
  fi=[b for b in books if b['language']=='Finnish'];en=[b for b in books if b['language']=='English'];order=[en[0],fi[0],en[1],fi[1],en[2],fi[2]]
  write(R/'SOURCES1198.json',dict(books=order,attempts=attempts))
- write(R/'RESERVATIONS1198.json',dict(before_plants=True,books=[b['book'] for b in order],roles=['gate_EN0','gate_FI0','gate_EN1','gate_FI1','order_training_EN','order_training_FI'],prior_metadata=audit,freshness='Not previously reserved in accessible administrative metadata; concurrent1193/1194 scientific outputs not consulted.',gate_seeds=list(range(1198400000,1198400004)),null_seeds=list(range(1198450000,1198450004)),power_seeds=list(range(1198500000,1198500002)),parent_seeds=list(range(1198300000,1198300004))))
+ write(R/'RESERVATIONS1198.json',dict(before_plants=True,books=[b['book'] for b in order],roles=['gate_EN0','gate_FI0','gate_EN1','gate_FI1','order_training_EN','order_training_FI'],prior_metadata=audit,freshness='Not previously reserved in accessible administrative metadata; Freshness is conditional on accessible metadata. The discovery correction receipt records the two source-catalog metadata reads outside the requested reservation-only scope.',gate_seeds=list(range(1198400000,1198400004)),null_seeds=list(range(1198450000,1198450004)),power_seeds=list(range(1198500000,1198500002)),parent_seeds=list(range(1198300000,1198300004))))
  train=' '.join((ROOT/b['normalized']['path']).read_text() for b in (en[2],fi[2]));uni=collections.Counter(train);bi=collections.Counter(zip(train,train[1:]));order=sorted(range(27),key=lambda a:(-uni[ABC[a]],a));conditional={str(a):sorted(range(27),key=lambda b:(-bi[ABC[a],ABC[b]],-uni[ABC[b]],b)) for a in range(27)}
  write(R/'LETTER_ORDER1198.json',dict(before_tree_calls=True,training=[en[2],fi[2]],unigram_order=order,unigram_counts=[uni[c] for c in ABC],bigram_counts=[[bi[a,b] for b in ABC] for a in ABC],conditional_order=conditional,smoothing=1,rule='Add-one unigram for first letter, add-one conditional bigram thereafter. Descending cumulative log probability best-first, lexicographic alphabet indices for ties. Order never proves a rejection.'))
 
