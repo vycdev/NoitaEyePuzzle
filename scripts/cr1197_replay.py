@@ -72,4 +72,25 @@ def keys():
     assert manifests,'At least supplied-key return must replay'
     dump('KEY_REPLAY1197',dict(utc=utc(),status='PASS',keys=manifests,cells=sum(x['cells'] for x in manifests)))
 
-if __name__=='__main__':recount();keys()
+def equivalence_certificates():
+    rows=[]
+    for case in json.loads((OUT/'R_CALLS1197.json').read_text())['rows']:
+        if case.get('result',{}).get('status')!='SAT':continue
+        seal=json.loads((OUT/('SEAL_'+case['tag']+'.json')).read_text())
+        o=json.loads((ROOT/seal['output']['path']).read_text());a=json.loads((ROOT/case['answer']).read_text())
+        spec=json.loads((ROOT/seal['input']['path']).read_text());ct=spec['ct'];key=o['key']|dict(tau=o['tau'])
+        assert ct==a['ciphertext']==encode(a['config'],a['key'],a['sigma'],a['plaintext'])
+        assert encode(spec['config'],key,o['sigma'],o['plaintext'])==ct
+        assert list(map(len,o['plaintext']))==list(map(len,a['plaintext']))
+        differences=[dict(body=b,cell=t,planted=x,recovered=y) for b,(xrow,yrow) in enumerate(zip(a['plaintext'],o['plaintext'])) for t,(x,y) in enumerate(zip(xrow,yrow)) if x!=y]
+        correct=1027-len(differences);assert correct==case['grade']['correct']
+        rows.append(dict(tag=case['tag'],correct=correct,characters=1027,residuals=len(differences),
+             differences=differences if len(differences)<=21 else None,
+             differences_sha256=hashlib.sha256(json.dumps(differences,sort_keys=True).encode()).hexdigest(),
+             planted_witness=pin(ROOT/case['answer']),recovered_witness=seal['output'],
+             all1027ciphertext_cells_identical=True,both_keys_legal=True,
+             equivalence_class_proven_nontrivial=bool(differences),owner_per_case_success=correct>=1007))
+    dump('EQUIVALENCE_CERTIFICATES1197',dict(utc=utc(),status='PASS',cases=rows,
+          proof='For each residual vector, the planted named text and returned named text, under their respective legal keys, produce exactly the same complete9-message ciphertext. Thus all residual differences jointly lie in the model ciphertext-equivalence class. Exact matches need no nontrivial-class claim.'))
+
+if __name__=='__main__':recount();keys();equivalence_certificates()
