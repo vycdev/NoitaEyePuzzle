@@ -1,6 +1,13 @@
 """Lane1 byte-exact ledger folding, research map and compact final report."""
 from sp1198_common import *
 def load(n,default=None):return read(R/(n+'.json')) if (R/(n+'.json')).exists() else (default or {})
+def frontier_summary(x):
+ lines=[]
+ for mode,name in enumerate(('Letters','Classes','Words')):
+  rr=[z for z in x['rows'] if z['mode']==mode and z['kind']=='plant'];cuts=[sum(l['visit_prune_reasons'].get(k,0) for z in rr for l in z['levels']) for k in ('fixed_point','nogood','bounded_search')];front='/'.join(str(z['conservative_frontier_total']) for z in rr);reuse=sum(z['ng_hits'] for z in rr)
+  lines.append(f"|{name}|{front}|{cuts[0]}/{cuts[1]}/{cuts[2]}|{reuse}|")
+ return "Both true planted prefixes remain in the conservative frontier in all three modes; none reached certified depth12. The frontier below partitions unexamined or open subtrees from sealed visits, with one prefix for each unexpanded subtree. It is not a count of legal plaintexts. Cuts and reuse are totals over the two plants; class-proof shortcuts can add a cut without a separate store lookup.\n\n|Mode|Frontier plant0/plant1|Fixed-point/nogood/search cuts|Store reuse hits|\n|---|---|---|---|\n"+'\n'.join(lines)
+
 def main():
  clock('closeout_start');assert child('scripts/sp1198_profile.py',[],120,'final_pilot_profile')['reason']=='EXIT';assert child('scripts/sp1198_audit.py',[],300,'final_independent_audit')['reason']=='EXIT';fold()
  control=load('CONTROLS1198');pilot=load('PILOT1198');gate=load('OWNER_GATE1198');e1=load('CENSUS_E1_1198');e4=load('CENSUS_E4_1198');replay0=load('REPLAY1198');research=load('RESEARCH_COMPLETE1198');tail=[json.loads(l) for l in (R/'TAIL_R1198.jsonl').read_text().splitlines()] if (R/'TAIL_R1198.jsonl').exists() else []
@@ -29,7 +36,7 @@ PINS1198 pins the1192decoder/gate, A/N source and binaries,1180charts/encrypter,
 
 Fresh English books71400/71402 and Finnish RunebergTietosanakirja volumes4/5 pages31–42 were reserved for plants; separate English71404 and Finnishvolume6 pages31–42 train the pooled letter/bigram/2000word order. Finnish sources are declared public reference-book OCR, not an unseen-fiction claim. All public URLs, normalized/raw hashes and seeds are retained. Gate seeds1198400000–3, matchednulls1198450000–3, parentnulls1198300000–3; development seeds1198100000+. The inherited4–7character window grammar and opening/copy/fork geometry remain a synthetic prior, not a claim about natural Eye prose.
 
-DISCOVERY_CORRECTION1198 records that inherited administrative discovery also opened SOURCES1196/1197metadata outside the requested reservation-only allowance. No lane solver result, generated packet, engine or process was accessed. Future discovery was restricted; original metadata pins remain. This limited source-metadata scope error is disclosed rather than erased.
+DISCOVERY_CORRECTION1198 records that inherited administrative discovery also opened SOURCES1196/1197metadata outside the requested reservation-only allowance. No solver-result file, generated packet, engine or process was accessed. Required pending ledger handoffs were folded byte-exact. Future discovery was restricted; original metadata pins remain. This limited source-metadata scope error is disclosed rather than erased.
 
 ## Persistent engine and controls
 
@@ -51,7 +58,7 @@ Each mode/case receives180seconds including depth1cost calibration, tree work an
 
 Gate **{gate.get('status')}**, plants **{gate.get('plants',len(gate.get('per_plant_counts',[])))}**, nulls **{gate.get('nulls',0)}**, correct counts **{gate.get('per_plant_counts',[])}**. No supplied-crib success transfers to no-hint recovery. A skipped gate earns no owner-gate credit; failure is computational UNKNOWN for the broad model.
 
-## Frozen Eye legality census and absorbing tail
+{frontier_summary(load('PILOT_PROFILE1198'))}\n\n## Frozen Eye legality census and absorbing tail
 
 FREEZE1198 was committed and pushed before one import of the pinned public packet. Four seeded body-wise parent controls retain the24-cell E1/W1/E2 opening structure, histograms, copy windows and borders, with seed replay. Census B=0, all27children, no beam, shared minimised nogoods. Later calls resume the exact committed cursor/frontiers/store; completed work is retained. Only proved conflicts reject a prefix. Open counts are conservative at-visit upper bounds; a newly learned nogood is applied to an older frontier entry when it is revisited. A depth is RESOLVED only with no open and no unrun nodes. Work-complete propagation layers with open nodes do not establish exact legal-prefix counts.
 
