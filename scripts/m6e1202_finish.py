@@ -68,6 +68,7 @@ NEXT: Develop exact shared-naming support between repeated glyph occurrences in 
 |1202 M16EYE controls|1|Retaining letter/tau chain state improves exact M1-6 propagation|Brute-force whole keysets, boundary cases, mutants, supplied-key replay|NOTHING for plaintext; control PASS|12puzzles,6cross49,24mutants,3x1027 supplied-key cells|notes/M16EYE_20261108.md;results/m16eye_1202_20261108/CONTROLS1202.json|
 |1202 M16EYE R power|1|OLD/PM/C can power M1-6 R or complete structural-null legality|600s matched engine pairs; fresh1800s EN/FI/null; conditional frozen Eye branch|{'UNCLEAR'if not readable else'SIGNAL'}|POWERED={pilot['POWERED1202']};NULL_RESOLVES={pilot['NULL_RESOLVES1202']};gate={gate['status']};Eye={eye.get('status',eye.get('verdict'))};tail={len(tailrows)}|notes/M16EYE_20261108.md;results/m16eye_1202_20261108/PILOT1202.json|
 '''
+ (ROOT/'notes/pending').mkdir(parents=True,exist_ok=True)
  (ROOT/'notes/pending/step1202_IDEAS_ROWS.md').write_text(pending)
  clock('closeout_complete',replay_records=len(replays),charged_awake_seconds=elapsed);checkpoint('final physical replay report pending rows and generated manifest')
 if __name__=='__main__':main()
