@@ -74,10 +74,10 @@ NEXT: {nexttask}
 ## Daily summary — November 8, 2026, step 1198
 
 We made the puzzle search reuse its work when it tries neighbouring opening guesses.
-Complete small-puzzle checks and two full practice-message checks passed, including deliberately broken versions that the checks caught.
-The equal-time no-hint practice search finished with status {pilot.get('status')}, so the fresh recovery gate was {gate.get('status')}.
-The Eye messages and four carefully shuffled controls received the same deeper opening checks, whose remaining possibilities are recorded as unresolved.
-No readable Eye text appeared, and the next useful task is to update only the cell supports affected by each new guess.
+The small tests passed, and giving the right opening letters let us recover all 1,027 characters of both practice packets.
+The search could not recover either practice message without opening letters, so we did not generate a fresh recovery test.
+More opening checks on the Eye messages and four carefully shuffled copies left the puzzle rule unresolved.
+No readable Eye text appeared, and the next useful task is to update only the calculations affected by each new guess.
 <!-- END_DAILY_STEP1198 -->
 
 '''

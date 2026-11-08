@@ -16,6 +16,10 @@ def main():
     pp=decode(x['model'],x['ct'],k);assert all(p[:len(row['prefix'])]==row['prefix'] for p in pp[:3]);counts['tree_enumerated_keys']+=1;cells+=sum(map(len,pp))
   for k in o.get('keysets',[]):
    pp=decode(x['model'],x['ct'],k);counts['A_enumerated_keys']+=1;cells+=sum(map(len,pp))
+ tail=R/'TAIL_R1198.jsonl'
+ if tail.exists():
+  for line in tail.read_text().splitlines():
+   row=read_row=json.loads(line);a=read(ROOT/row['plant']['answer']['path']);assert pin(row['plant']['answer']['path'])==row['plant']['answer'];pp=physical(a['model'],a['ciphertext'],a['sigma'],a['h'],a['plaintext']);counts['fresh_tail_planted_keys']+=1;cells+=sum(map(len,pp))
  for p in read(R/'PINS1198.json')['files']:assert pin(p['path'])==p,p['path']
  for b in read(R/'SOURCES1198.json')['books']:
   for k in ('raw','normalized'):assert pin(b[k]['path'])==b[k]
