@@ -1,0 +1,82 @@
+{
+  "administrative_script": {
+    "bytes": 6251,
+    "path": "scripts/jf1190_delivery_audit.py",
+    "sha256": "7d5de2a91fa865c12d33023d4be127395a0ae1e2d3e1d7d33287fa998007c477"
+  },
+  "baseline": {
+    "commit": "077033d3a",
+    "compile_argv": [
+      "/Users/vycdev/eyeloop/venv/bin/python",
+      "scripts/jf1190_limit.py",
+      "--mode",
+      "libproc",
+      "--cap",
+      "120",
+      "--memory",
+      "6442450944",
+      "--receipt",
+      "generated/jf1190/reproduction/compile.monitor.json",
+      "--native",
+      "--",
+      "clang++",
+      "-std=c++17",
+      "-O3",
+      "-DNDEBUG",
+      "-I",
+      "scripts",
+      "generated/jf1190/reproduction/jf1190_solver_v1.cpp",
+      "-o",
+      "generated/jf1190/reproduction/jf1190_solver_v1"
+    ],
+    "environment": {
+      "CLANG_MODULE_CACHE_PATH": "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/jf1190/cache/clang",
+      "TMPDIR": "/Users/vycdev/code/NoitaEyePuzzle-lane2/generated/jf1190/tmp"
+    },
+    "path": "scripts/jf1190_solver.cpp",
+    "regeneration_commands": [
+      "mkdir -p generated/jf1190/reproduction",
+      "git show 077033d3a:scripts/jf1190_solver.cpp > generated/jf1190/reproduction/jf1190_solver_v1.cpp"
+    ],
+    "scope": "Original V1 development needs its historical source revision; current source is the final cached/254-probe engine. Replay in a new bounded output directory. Historical timings are hardware/load dependent; no rerun is fresh gate evidence.",
+    "sha256": "1c4c10b1f7e99d9edce1eeee5d5d0e6c173a7ac769ada1c5695b75a23034682e"
+  },
+  "charged_seconds": 10646.142186,
+  "dependencies": {
+    "clang": "Apple clang version 21.0.0 (clang-2100.3.34.2)\nTarget: arm64-apple-darwin27.0.0\nThread model: posix\nInstalledDir: /Library/Developer/CommandLineTools/usr/bin",
+    "library_threads": 1,
+    "machine": "arm64",
+    "numpy": "2.5.4",
+    "python": "3.12.15 (main, Sep 30 2026, 22:04:19) [Clang 21.1.8 ]",
+    "python_executable": "/Users/vycdev/eyeloop/venv/bin/python",
+    "system": "Darwin"
+  },
+  "experimental_frozen_files_unchanged": true,
+  "frozen_commit": "65de15fbbfd70cdcec4b94ca2671b15b82a4c274",
+  "independent_replay": {
+    "bytes": 5582,
+    "path": "results/jointfit_1190_20261108/REPLAY1190.json",
+    "sha256": "b0eeed0df804a23dc5213b00881f7ae09762219f735c08a3e241d41047135f0d"
+  },
+  "one_original_Eye_import": true,
+  "resources": {
+    "all_reaped": true,
+    "children": 154,
+    "library_threads": 1,
+    "max_peak_rss_bytes": 163528704,
+    "memory_cap_bytes": 6442450944,
+    "monitor_faults": 0,
+    "reasons": {
+      "CHILD_ERROR": 1,
+      "EXIT": 153
+    },
+    "scope": "Only owned direct PIDs sampled by libproc and wait4; no ps/top or unrelated process inspection. Initial native-flag administrative invocation failed and was corrected before scientific builds.",
+    "workers_limit": 2
+  },
+  "stable_bulk_manifest": {
+    "bytes": 141818,
+    "path": "results/jointfit_1190_20261108/GENERATED_MANIFEST1190.json",
+    "sha256": "3c8edf9ba45acc784c029b205eae4bef11bd255b826b24c1c92e26240aea62ed"
+  },
+  "utc": "2026-11-08T06:24:36.142152+00:00"
+}
