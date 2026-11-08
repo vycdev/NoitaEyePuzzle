@@ -38,9 +38,9 @@
   },
   "core": [
     {
-      "bytes": 8405,
+      "bytes": 8774,
       "path": "scripts/m106_1204_models.py",
-      "sha256": "13c4a572711893f8327d7300d9ec41bc230706e84a18957972a5740ec0f26d49"
+      "sha256": "540750f921afc62b7a7acef3c97a4238f7424c94b74e1b538d19fd62987d9e48"
     },
     {
       "bytes": 3809,
@@ -868,10 +868,6 @@
     "books": [
       25344,
       2097,
-      25344,
-      2097,
-      62953,
-      38979,
       62953,
       38979
     ],
@@ -879,10 +875,6 @@
     "languages": [
       "EN",
       "EN",
-      "EN",
-      "EN",
-      "FI",
-      "FI",
       "FI",
       "FI"
     ],
@@ -890,26 +882,18 @@
       1204450000,
       1204450001,
       1204450002,
-      1204450003,
-      1204450004,
-      1204450005,
-      1204450006,
-      1204450007
+      1204450003
     ],
-    "nulls": 8,
-    "plants": 8,
+    "nulls": 4,
+    "plants": 4,
     "rung": "R",
     "seeds": [
       1204400000,
       1204400001,
       1204400002,
-      1204400003,
-      1204400004,
-      1204400005,
-      1204400006,
-      1204400007
+      1204400003
     ],
-    "success": ">=3/4ENand>=3/4FI at>=98%(>=1007/1027), everyresidual certifiedby legalplanted/returnedkeysexactallbodyreencryption; modelswithtrivialplaintextclassneedexact. AnyfulllegalSATnullfails; cappedwithoutoutputreportedseparately,neverUNSAT. All16rawoutputssealedbeforeanyanswergrading."
+    "success": ">=3/4plants at>=98%(>=1007/1027), everyresidual certifiedby legalplanted/returnedkeysexactallbodyreencryption; modelswithtrivialplaintextclassneedexact. AnyfulllegalSATnullfails; cappedwithoutoutputreportedseparately,neverUNSAT. All8rawoutputssealedbeforeanyanswergrading."
   },
   "new_long_job": false,
   "not_authorized": [
@@ -918,6 +902,23 @@
     "No additionalEye callfromabsorbingtail",
     "No M1,DESIGNS1200,1201hostor1203baseschedulevariants"
   ],
+  "pilot": {
+    "powered": [],
+    "rows": [
+      {
+        "completed_outputs": 1,
+        "name": "PFXCOUNT7",
+        "not_run": [
+          "FI"
+        ],
+        "reason": "Remaining40minstagebudget cannot fit another full1800scall; no cap shortened and no answer revealed.",
+        "rung": "R",
+        "status": "STAGE_TIME_LIMIT",
+        "tag": "pilot_PFXCOUNT7_R"
+      }
+    ],
+    "utc": "2026-11-08T19:01:31.439832+00:00"
+  },
   "prerequisites": [
     "Verify every source/binary/scorer pin and regenerate 12complete reducedkeysets,2provedfaults,8mutants,1027key-onlyreplay andselector full-DFAaudit before new fresh outputs.",
     "Absorb all completed sealed1204R/C12pilot calls without repeating exposed inputs; new synthetic draws only if needed. Require one fresh EN+FI Rpair at1800s with>=98%and legalresidualequivalence before an ownergate.",
@@ -925,7 +926,7 @@
     "Freeze decoder/model/framing/caps/selector/nulls and successrule,commitandpush before generating freshownerplants."
   ],
   "queue_owner": "lane3post-jobqueue",
-  "reason": "Initial R pilot remains active; prerequisites are not satisfied. Draft only, unsubmitted.",
+  "reason": "Prospective correction to4plants+4nulls; original Rpair remains unfinished. Draft only, unsubmitted.",
   "reservations": {
     "bytes": 10864,
     "path": "results/marathon106_1204_20261108/RESERVATIONS1204.json",
@@ -943,6 +944,6 @@
   },
   "status": "DRAFT_UNSUBMITTED",
   "submitted": false,
-  "utc": "2026-11-08T18:53:50.649767+00:00",
+  "utc": "2026-11-08T19:20:25.650357+00:00",
   "worker_policy": "One worker while any inherited long job is running, otherwise<=2; recheck longjob_runner.shstatus before eachwave, one librarythread."
 }

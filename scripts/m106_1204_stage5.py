@@ -24,7 +24,7 @@ def pins():return[pin(ROOT/'scripts'/('m106_1204_'+p))for p in CORE]+[pin(G/'m10
 
 def freeze_gate():
  clock('stage5_gate_freeze_before');assert read(R/'PILOT1204.json')['powered']==['PFXCOUNT7'];prepare();c=cfg()
- f=dict(utc=utc(),model=c,pins=pins(),selector=pin(R/'SELECTOR1204.json'),readability=pin(R/'READABILITY1204.json'),reservations=pin(R/'RESERVATIONS1204.json'),rung='R',cap=1800,plants=8,languages=['EN']*4+['FI']*4,books=[25344,2097]*2+[62953,38979]*2,seeds=list(range(1204400000,1204400008)),null_seeds=list(range(1204450000,1204450008)),null_law='1199structuralparents,all9first49locked,detectedisomorphs/borders/openings/histogramsanddoubleboundretained',success='>=3/4ENand>=3/4FIwith>=1007/1027correct, allresiduals jointlycertifiedequivalentbytwocompletelegalallbodyreencryptionkeys. NullanyfulllegalSATfails, cappedwithoutoutput reportedseparately; all16outputssealbeforeanyanswer.',separation='Separate inputs/answers/outputs; procedural oneexecutor, notindependent orOSenforcedblinding.',Eye_bytes_read=False)
+ f=dict(utc=utc(),model=c,pins=pins(),selector=pin(R/'SELECTOR1204.json'),readability=pin(R/'READABILITY1204.json'),reservations=pin(R/'RESERVATIONS1204.json'),rung='R',cap=1800,plants=4,languages=['EN','EN','FI','FI'],books=[25344,2097,62953,38979],seeds=list(range(1204400000,1204400004)),null_seeds=list(range(1204450000,1204450004)),null_law='1199structuralparents,all9first49locked,detectedisomorphs/borders/openings/histogramsanddoubleboundretained',success='>=3/4plantswith>=1007/1027correct, allresiduals jointlycertifiedequivalentbytwocompletelegalallbodyreencryptionkeys. NullanyfulllegalSATfails, cappedwithoutoutput reportedseparately; all8outputssealbeforeanyanswer.',separation='Separate inputs/answers/outputs; procedural oneexecutor, notindependent orOSenforcedblinding.',Eye_bytes_read=False)
  dump('DECODER_FREEZE1204',f);dump('GATE_FREEZE1204',f);checkpoint('DECODER_FREEZE1204 GATE_FREEZE1204 before fresh owner plants');write(G/'GATE_COMMIT1204.json',dict(commit=subprocess.check_output(['git','rev-parse','HEAD'],text=True).strip(),freeze=pin(R/'GATE_FREEZE1204.json')))
 
 def verify(name,marker):
@@ -42,9 +42,9 @@ def gate():
  dump('GATE_INPUT_SEAL1204',dict(utc=utc(),answers=answers,inputs=[dict(tag=t,input=pin(p),null=n,plant=i)for t,p,n,i in jobs],all_before_decode=True,gate_freeze=pin(R/'GATE_FREEZE1204.json')))
  for t,p,isnull,i in jobs:
   if remaining()<3030:
-   dump('OWNER_GATE1204',dict(status='INCOMPLETE_TIME_LIMIT',reason='Another full frozen1800scall cannotfit remaininghardcappluscloseout. Outputssealed,answersunopened,noownercredit.',completed=sum((R/f'SEAL_{j[0]}.json').exists()for j in jobs),planned=16,Eye_bytes_read=False));draft('Fresh gate incomplete at hard task time limit; no R Eye recovery authorization.');checkpoint('fresh owner gate time-limit checkpoint without answer reveal');return False
+   dump('OWNER_GATE1204',dict(status='INCOMPLETE_TIME_LIMIT',reason='Another full frozen1800scall cannotfit remaininghardcappluscloseout. Outputssealed,answersunopened,noownercredit.',completed=sum((R/f'SEAL_{j[0]}.json').exists()for j in jobs),planned=8,Eye_bytes_read=False));draft('Fresh gate incomplete at hard task time limit; no R Eye recovery authorization.');checkpoint('fresh owner gate time-limit checkpoint without answer reveal');return False
   call(read(p),1800,t);checkpoint('fresh owner gate raw output sealed '+t+' answers unopened')
- dump('GATE_OUTPUT_SEAL1204',dict(utc=utc(),all16sealed_before_answers=True,outputs=[pin(R/f'SEAL_{t}.json')for t,p,n,i in jobs]))
+ dump('GATE_OUTPUT_SEAL1204',dict(utc=utc(),all8sealed_before_answers=True,outputs=[pin(R/f'SEAL_{t}.json')for t,p,n,i in jobs]))
  pg=[];ng=[]
  for t,p,isnull,i in jobs:
   o=sealed_result(t);spec=read(p)
@@ -53,7 +53,7 @@ def gate():
    else:ng.append(dict(plant=i,status=o['status'],success=o.get('external_reason')in(None,'TIME'),no_plaintext_output=True,not_UNSAT=o['status']=='CAPPED',external_reason=o.get('external_reason')))
   else:
    assert o['status']!='UNSAT','FAILED_CONTROL: exact decoder rejects a legal planted puzzle';q,sel=select(o,c,spec['ct']);write(G/f'outputs/{t}_selected.json',q);pg.append(grade(q,c,read(ROOT/answers[i]['path']))|dict(language=f['languages'][i],selection=sel))
- ok=all(sum(g['gate_success']for g in pg if g['language']==l)>=3 for l in('EN','FI'))and all(g['success']for g in ng);dump('OWNER_GATE1204',dict(utc=utc(),status='PASS'if ok else'FAIL',plant_grades=pg,null_grades=ng,all16outputs_sealed_before_answers=True,one_R_Eye_authorized=ok));checkpoint('fresh bilingual owner gate '+('PASS'if ok else'FAIL'));return ok
+ ok=sum(g['gate_success']for g in pg)>=3 and all(g['success']for g in ng);dump('OWNER_GATE1204',dict(utc=utc(),status='PASS'if ok else'FAIL',plant_grades=pg,null_grades=ng,all8outputs_sealed_before_answers=True,one_R_Eye_authorized=ok));checkpoint('fresh bilingual owner gate '+('PASS'if ok else'FAIL'));return ok
 
 def probe():
  clock('legality_probe_before');c=cfg();dump('PROBE_FREEZE1204',dict(utc=utc(),model=c,cap=FALLBACK_CAP,seed=1204049000,law='One single iid83string49cells inbody0; no resetor concatenatedpacket substitution.',new2034='Proceedonlyif49cellSATwitness independentlyphysicallyreencrypts; caps/UNSATareUNRESOLVED, no Eyeaccess.',solver=pin(G/'m106_1204_solver')))

@@ -22,7 +22,7 @@ def main():
    if passed and freeze_eye('GATED_R'):
     outcome=eye()
     if outcome=='INSPECT_SAT':return
-  else:draft('POWERED bilingual Rpilot; fresh16-call owner gate cannot reasonablyfit remainingtasktime. No gatedEye decode attempted.')
+  else:draft('POWERED bilingual Rpilot; fresh8-call owner gate cannot reasonablyfit remainingtasktime. No gatedEye decode attempted.')
  elif r.get('grades')and all(g['status']=='CAPPED'for g in r['grades']):
   if remaining()>4830:
    q=runpair(c,'pilot_PFXCOUNT7_C12',1204310000,'C12');q['phase']='single_C12_pair_after_both_R_caps';rows.append(q);keep(rows);checkpoint('one fresh sealed C12 diagnostic pair no owner gate credit')
