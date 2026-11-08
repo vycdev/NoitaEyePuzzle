@@ -7,7 +7,11 @@ def freeze_eye(names,mode):
  if mode=='GATED_R':
   assert len(names)==1 and read(R/('GATE1209_'+names[0]+'.json'))['status']=='PASS'
  f=dict(target_controller=pin(Path(__file__)),boundary_method='No additional prefix fitting pass: bracket from a physical certified prefix and full-packet SAT/UNSAT/CAPPED status.',mode=mode,designs=names,models=[CFGS[n]for n in names],rung='R'if mode=='GATED_R'else'legality only',cap=3600 if mode=='GATED_R'else 1800,null_count=4 if mode=='GATED_R'else 2,null_cap_equal=True,parent_seeds={n:[1209600000+100*NAMES.index(n)+i for i in range(4 if mode=='GATED_R'else 2)]for n in names},Eye_call_count_per_design=1,packet_source_candidates=['generated/rg1199/inputs/Eye_cached.json','generated/m106_1204/inputs/Eye_cached.json'],expected_packet_sha256='92163ee334b3dc0d2becc9c2cf2c6b6261235b475ce31744ffa7c3132d64d94f',packet_lengths=L,packet_order=['E1','W1','E2','W2','E3','W3','E4','W4','E5'],framing='A27, free shared83glyph naming, independent body resets, AF/Prouhet host; pre49common charts, post49body charts and inherited alignments; emit using prior state, advance after emit; states from cells0..23 frozen afterward.',null_law='1204strengthened1199; first49allbodies/openings/detectedisomorphs/borders/histograms/doublebound locked, >=30changes, no outcome filtering',prior_exposure='Published all-nine openings/mask/copied spans/12features, replacement admissions, old1204legality cap; no held-out Eye claim.',unexamined='Full legal existence under each frozen design; exact full rejection if enumeration finishes, otherwise unresolved cap. No semantic claim from feature admission.',readability='Frozen A27v3 report-only plus literal inspection; stop immediately on readable Eye text and report exactly.',Eye_bytes_read=False)
- title='FREEZE1209_'+names[0]if mode=='GATED_R'else'FREEZE1209L';freeze(title,f);return title
+ title='FREEZE1209_'+names[0]if mode=='GATED_R'else'FREEZE1209L'
+ if mode=='GATED_R':
+  index=read(R/'FREEZE1209.json')if(R/'FREEZE1209.json').exists()else dict(utc=utc(),per_design={})
+  index['per_design'][names[0]]=dict(freeze_file=title+'.json',protocol=f);dump('FREEZE1209',index)
+ freeze(title,f);return title
 def eye(title,continue_after_inspection=False):
  clock('Eye_access_after_pushed_freeze');f=verify(title);assert pin(Path(__file__))==f['target_controller'];ep=G/'inputs/Eye_cached.json'
  if not ep.exists():
