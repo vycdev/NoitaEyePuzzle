@@ -24,6 +24,7 @@ PY='/Users/vycdev/eyeloop/venv/bin/python'
 ABC='abcdefghijklmnopqrstuvwxyz '
 L=[98,102,117,101,136,123,118,119,113]
 ALIGN=[54,57,60,50,52,54,56,58,60]
+MASK=[True]*24+[False]*4+[True]*4+[False]*4+[True]*13
 COPIES=[(i,54+3*i,j,54+3*j,34)for i,j in itertools.combinations(range(3),2)]+[(i,50+2*(i-3),j,50+2*(j-3),34)for i,j in itertools.combinations(range(3,9),2)]
 
 def read(p): return json.loads(Path(p).read_text())
@@ -47,11 +48,13 @@ def defs(path,names,ns=None):
     exec(compile(ast.Module(body=nodes,type_ignores=[]),str(path),'exec'),globals() if ns is None else ns)
 defs(ROOT/'scripts/sk1205_model.py',{'config','rankmap','site','legal','encode','draw','ties_hold','check'})
 defs(ROOT/'scripts/sk1205_common.py',{'compact'})
-defs(ROOT/'scripts/sk1205_stage1.py',{'fork','pattern','structural_null'} if False else {'pattern','structural_null'})
+defs(ROOT/'scripts/sk1205_stage1.py',{'pattern','structural_null'})
 def fork(i,j): return 24 if j<3 else 2 if i<3 else 20 if i>=6 else 9 if i in (4,6,7,8)and j in (4,6,7,8)else 5
+TREE=[(i,j,fork(i,j))for i,j in itertools.combinations(range(9),2)]
 
 def checkpoint(message):
-    paths=['scripts/sk1208_run.py','scripts/sk1208_disk.py',str(R.relative_to(ROOT))]
+    paths=[str(p.relative_to(ROOT))for p in(ROOT/'scripts').glob('sk1208_*.py')]+[str(R.relative_to(ROOT))]
+    if (ROOT/'notes/REQUEST_DRAFT_1208.md').exists():paths.append('notes/REQUEST_DRAFT_1208.md')
     subprocess.run(['git','add','--',*paths],check=True)
     subprocess.run([PY,'scripts/check_artifact_budget.py'],check=True)
     subprocess.run(['git','diff','--cached','--check'],check=True)
@@ -190,10 +193,166 @@ def matched():
         clock('stage1_level_complete',level=level,next_wave_workers=workers)
         checkpoint('seal matched '+level+' EN FI results before next arm')
     s2=[x for x in rows if x['level']=='S2'];s1=[x for x in rows if x['level']=='S1']
-    success=any(x['status']=='SAT' or x.get('max_depth',0)>=3*b['max_depth'] for x,b in zip(s2,baseline))
+    # Any SAT needs an exact planted-key certificate before counting this arm.
+    # The sealed inputs came from lane2's1199 tail, with exact answer tags from
+    # rg1199_run.py's plant() recipe. No answer is opened for a capped output.
+    satcert=[]
+    for i,x in enumerate(s2):
+        if x['status']!='SAT':continue
+        ap=ROOT.parent/f'NoitaEyePuzzle-lane2/generated/rg1199/answers/tail_0_{i}.json'
+        a=read(ap);o=read(ROOT/x['output']['path'])
+        satcert.append(dict(language=x['language'],planted_key=o['key']=={k:v for k,v in a['key'].items()if k!='tau'}and o['tau'][:27]==a['key']['tau']and o['sigma']==a['sigma'],exact_plaintext=o['plaintext']==a['plaintext']))
+    success=any(x['status']=='SAT'and any(q['language']==x['language']and q['planted_key']for q in satcert)or x.get('max_depth',0)>=3*b['max_depth'] for x,b in zip(s2,baseline))
     failure=all(x['status']=='CAPPED' and abs(x.get('max_depth',0)-b['max_depth'])<=3 for x,b in zip(s2,baseline))
-    d=read(R/'MATCHED1208.json');d.update(stage1_success=success,stage1_failure=failure,S1_noop_pass=all(abs(x.get('max_depth',0)-b['max_depth'])<=3 for x,b in zip(s1,baseline)),next_workers=workers)
+    d=read(R/'MATCHED1208.json');d.update(stage1_success=success,stage1_failure=failure,SAT_certificates=satcert,S1_noop_pass=all(abs(x.get('max_depth',0)-b['max_depth'])<=3 for x,b in zip(s1,baseline)),next_workers=workers)
     write(R/'MATCHED1208.json',d);clock('stage1_complete',success=success,failure=failure,S1_noop_pass=d['S1_noop_pass']);checkpoint('stage1 comparison decision checkpoint')
 
+def source_setup():
+    # Reuse public1201 bank, without changing the earlier namespace.
+    src=read(ROOT/'results/hostvar_1201_20261108/SOURCES1201.json')
+    books=[b for b in src['books']if b.get('role')=='plant']
+    for b in books:
+        for k in ('body','raw'):assert pin(ROOT/b[k]['path'])==b[k]
+    write(R/'SOURCES1208.json',dict(books=books,source_law='Frozen1183/1199 segmented source law, unchanged1201 public bank; fresh1208 seeds.'))
+    source=(ROOT/'scripts/rg1199_sources.py').read_text().replace("R/'SOURCES1199.json'","R/'SOURCES1208.json'")
+    nodes=[n for n in ast.parse(source).body if isinstance(n,(ast.FunctionDef,ast.ClassDef))and n.name in {'Corpus','source_packet'}]
+    exec(compile(ast.Module(body=nodes,type_ignores=[]),'owned_frozen1205_source_law','exec'),globals())
+
+def plant(host,seed,lang,tag):
+    c=config(host);pt,pr=source_packet(lang,seed,mode='A30'if host=='A30'else'A27')
+    k,s=draw(c,seed^0x12080000);ct=encode(c,k,s,pt)
+    assert ties_hold(pt,read(OLD/'SKELETON1205.json')['levels']['S2'])
+    ip=G/f'inputs/packet_{tag}.json';ap=G/f'answers/{tag}.json'
+    write(ip,dict(ct=ct));write(ap,dict(plaintext=pt,key=k,sigma=s,provenance=pr,seed=seed,language=lang,host=host))
+    return dict(packet=pin(ip),answer=pin(ap),language=lang,host=host,seed=seed)
+
+def fallback(host):
+    clock('stage4_before',host=host)
+    if not controls(host):return False
+    assert remaining()>2400+1200,'Insufficient time for four full matched calls'
+    sk=read(OLD/'SKELETON1205.json')['levels']
+    idx=('CARRY','A30').index(host)
+    plan=dict(host=host,seeds=[1208100000+100*idx+i for i in range(2)],languages=['EN','FI'],key_seed_xor=0x12080000,cap_seconds=600,arms=['R','S2'],source='1201 bank and unchanged1205 source law',success='S2 legalSAT with planted key or >=3x depth/speed on at least one input',sealing='Both arms sealed before answers; R not rerun after baseline',skeleton=pin(OLD/'SKELETON1205.json'))
+    write(R/f'FALLBACK_PLAN_{host}1208.json',plan);checkpoint(host+' fresh matched plan before plants')
+    source_setup();packets=[plant(host,seed,lang,f'matched_{host}_{i}')for i,(seed,lang)in enumerate(zip(plan['seeds'],plan['languages']))]
+    write(R/f'FALLBACK_INPUT_{host}1208.json',dict(packets=packets,before_decode=True));checkpoint(host+' fresh EN FI inputs sealed')
+    rows=[]
+    workers=read(R/'MATCHED1208.json').get('next_workers',2)
+    for lev in ('R','S2'):
+        oo=wave([(dict(config=config(host),ct=read(ROOT/p['packet']['path'])['ct'],ties=[]if lev=='R'else sk[lev]),600,f'matched_{host}_{lev}_{i}')for i,p in enumerate(packets)],workers=workers)
+        write(R/f'FALLBACK_SEAL_{host}_{lev}1208.json',dict(outputs=[compact(o)for o in oo],before_answers=True))
+        for i,o in enumerate(oo):
+            check(o,config(host),read(ROOT/packets[i]['packet']['path'])['ct'],[]if lev=='R'else sk[lev])
+            rows.append(dict(host=host,language=packets[i]['language'],level=lev,**compact(o)))
+        if any(o['status']=='UNSAT'for o in oo):
+            write(R/f'CONTROLS_{host}1208.json',dict(status='FAILED_CONTROL',reason='Known legal fresh plant returnedUNSAT',level=lev,outputs=[compact(o)for o in oo]))
+            checkpoint(host+' FAILED_CONTROL stops host');return False
+        write(R/f'MATCHED_{host}1208.json',dict(rows=rows,complete=lev=='S2',packets=packets))
+        clock('stage4_arm_complete',host=host,level=lev);checkpoint(host+' '+lev+' matched outputs sealed')
+    rr=[x for x in rows if x['level']=='R'];ss=[x for x in rows if x['level']=='S2']
+    satcert=[]
+    for p,x in zip(packets,ss):
+        if x['status']=='SAT':
+            a=read(ROOT/p['answer']['path']);o=read(ROOT/x['output']['path'])
+            satcert.append(dict(language=p['language'],planted_key=o['key']=={k:v for k,v in a['key'].items()if k!='tau'}and o['tau'][:config(host)['alphabet']]==a['key']['tau']and o['sigma']==a['sigma'],exact_plaintext=o['plaintext']==a['plaintext']))
+    success=any(x['status']=='SAT'and any(c['language']==x['language']and c['planted_key']for c in satcert) or x.get('max_depth',0)>=3*b.get('max_depth',1) or b['status']=='SAT'and x['status']=='SAT'and x['seconds']<=b['seconds']/3 for x,b in zip(ss,rr))
+    d=read(R/f'MATCHED_{host}1208.json');d.update(success=success,SAT_certificates=satcert,answers_opened_after_both_arms=True)
+    write(R/f'MATCHED_{host}1208.json',d);clock('stage4_host_complete',host=host,success=success);checkpoint(host+' matched comparison decision')
+    return success
+
+def load_selector():
+    global np,_TABLES
+    import numpy as np
+    _TABLES={lang:np.load(ROOT/f'generated/sk1205/selector_{lang}.npy')for lang in ('EN','FI')}
+    defs(ROOT/'scripts/sk1205_selector.py',{'scores','reflect','select','grade'})
+
+def readability(pt,A):
+    # Frozen model reads only preserved1205 training inputs; no prepare/write.
+    for b in (11,84):
+        src=ROOT/f'generated/sk1205/books/TRAIN{b}.txt';dst=G/f'books/TRAIN{b}.txt'
+        dst.parent.mkdir(parents=True,exist_ok=True)
+        if not dst.exists():shutil.copyfile(src,dst)
+        assert pin(src)['sha256']==pin(dst)['sha256']
+    ns=globals().copy();ns.update(G=G,_MODEL=None,np=__import__('numpy'))
+    defs(ROOT/'scripts/fs1076_readability.py',{'model'},ns)
+    defs(ROOT/'scripts/m74g_1014_v3.py',{'features','independent_features'},ns)
+    ns['model']()
+    assert pin(G/'lm27.npy')['sha256']==pin(ROOT/'generated/sk1205/lm27.npy')['sha256']
+    if A==30:
+        abc='abcdefghijklmnopqrstuvwxyzåäö '
+        pt=[[ABC.index(v)for v in unicodedata.normalize('NFKD',''.join(abc[a]for a in row)).encode('ascii','ignore').decode()]for row in pt]
+    a=ns['features'](pt);b=ns['independent_features'](pt)
+    assert all(abs(a[k]-b[k])<1e-7 for k in a)
+    return a
+
+def pilot(host):
+    clock('stage2_before',host=host)
+    if remaining()<3600+1200:
+        write(R/'PILOT1208.json',dict(host=host,status='NOT_RUN_TIME_LIMIT',POWERED=False,reason='Three full1800s calls require3600s at2workers plus1200s closeout.'))
+        return False
+    sk=read(OLD/'SKELETON1205.json')['levels']['S2'];idx=('M1-6','CARRY','A30').index(host)
+    write(R/f'PILOT_PLAN_{host}1208.json',dict(host=host,seeds=[1208200000+100*idx+i for i in range(2)],null_seed=1208250000+idx,cap_seconds=1800,success='Bothplants>=1007/1027 with exact physical reencryption and residual equivalence; structuralnull not readable under frozen A27v3',skeleton=pin(OLD/'SKELETON1205.json'),owner_gate_credit=False));checkpoint(host+' power pilot plan before plants')
+    source_setup();pp=[plant(host,1208200000+100*idx+i,lang,f'pilot_{host}_{i}')for i,lang in enumerate(('EN','FI'))]
+    ct=read(ROOT/pp[0]['packet']['path'])['ct'];nu,cert=structural_null(ct,1208250000+idx)
+    npth=G/f'inputs/pilot_{host}_null_packet.json';write(npth,dict(ct=nu,certificate=cert))
+    write(R/f'PILOT_INPUT_{host}1208.json',dict(packets=pp,null=pin(npth),certificate=cert,before_decode=True));checkpoint(host+' power pilot inputs sealed')
+    jobs=[(dict(config=config(host),ct=read(ROOT/p['packet']['path'])['ct'],ties=sk),1800,f'pilot_{host}_{i}')for i,p in enumerate(pp)]+[(dict(config=config(host),ct=nu,ties=sk),1800,f'pilot_{host}_null')]
+    oo=wave(jobs,workers=read(R/'MATCHED1208.json').get('next_workers',2))
+    write(R/f'PILOT_OUTPUT_SEAL_{host}1208.json',dict(outputs=[compact(o)for o in oo],all_sealed_before_answers=True));checkpoint(host+' all pilot outputs sealed before grading')
+    if any(o['status']=='UNSAT'for o in oo[:2]):
+        write(R/f'CONTROLS_{host}1208.json',dict(status='FAILED_CONTROL',reason='Known legal pilot plant returnedUNSAT'))
+        write(R/'PILOT1208.json',dict(status='FAILED_CONTROL',host=host,POWERED=False))
+        checkpoint(host+' FAILED_CONTROL stops pilot host');return False
+    load_selector();grades=[grade(o,read(ROOT/p['answer']['path']),config(host),read(ROOT/p['packet']['path'])['ct'],sk,f'pilot_{host}_{i}')for i,(p,o)in enumerate(zip(pp,oo))]
+    no=oo[-1];check(no,config(host),nu,sk);null=dict(status=no['status'],readable=False)
+    if no['status']=='SAT':
+        q,sel=select(no,config(host),nu,sk);ft=readability(q['plaintext'],config(host)['alphabet']);null.update(readable=bool(ft['accepted_v3']),features=ft,selector=sel)
+    powered=all(g['success']for g in grades)and not null['readable']
+    result=dict(host=host,status='POWERED'if powered else'UNPOWERED',POWERED=powered,grades=grades,null=null,outputs=[compact(o)for o in oo],owner_gate_credit=False)
+    write(R/f'PILOT_{host}1208.json',result);write(R/'PILOT1208.json',result);clock('stage2_complete',host=host,POWERED=powered);checkpoint(host+' power pilot decision')
+    return powered
+
+def tail():
+    clock('stage5_before')
+    jobs=[];meta=[]
+    sk=read(OLD/'SKELETON1205.json')['levels']['S2']
+    for host in ('M1-6','CARRY','A30'):
+        if not (R/f'CONTROLS_{host}1208.json').exists()or read(R/f'CONTROLS_{host}1208.json')['status']!='PASS':continue
+        pp=read(OLD/'MATCHED_INPUTS1205.json')['packets']if host=='M1-6'else read(R/f'FALLBACK_INPUT_{host}1208.json')['packets']
+        for i,p in enumerate(pp):
+            ip=p['owned']if host=='M1-6'else p['packet']
+            jobs.append((dict(config=config(host),ct=read(ROOT/ip['path'])['ct'],ties=sk),1800,f'tail_{host}_{i}'))
+            meta.append(dict(host=host,language=p['language'],packet=ip))
+    workers=read(R/'MATCHED1208.json').get('next_workers',2);rows=[]
+    for pos in range(0,len(jobs),workers):
+        if remaining()<1800+1200 or disk('tail_wave')<5*1024**3:break
+        oo=wave(jobs[pos:pos+workers],workers=workers)
+        write(R/f'TAIL_OUTPUT_SEAL_{pos}1208.json',dict(outputs=[compact(o)for o in oo],all_before_grading=True))
+        for j,o in enumerate(oo):
+            m=meta[pos+j];check(o,config(m['host']),read(ROOT/m['packet']['path'])['ct'],sk)
+            rows.append(m|compact(o))
+            if o['status']=='UNSAT':
+                write(R/f'CONTROLS_{m["host"]}1208.json',dict(status='FAILED_CONTROL',reason='Known legal tail plant returnedUNSAT'))
+        write(R/'TAIL1208.json',dict(status='COMPLETE'if len(rows)==len(jobs)else'IN_PROGRESS',rows=rows,planned=len(jobs),unrun=meta[len(rows):]))
+        clock('stage5_wave_complete',completed=len(rows),planned=len(jobs));checkpoint('absorbing tail outputs sealed '+str(len(rows))+'/'+str(len(jobs)))
+    write(R/'TAIL1208.json',dict(status='COMPLETE'if len(rows)==len(jobs)else'TIME_LIMIT_PARTIAL',rows=rows,planned=len(jobs),unrun=meta[len(rows):],reason='Full1800second calls only;1200second closeout reserve.'))
+    clock('stage5_complete',completed=len(rows),planned=len(jobs));checkpoint('stage5 tail complete or explicit time limit')
+
+def continuation():
+    d=read(R/'MATCHED1208.json');powered=False;host=None
+    if d['stage1_success']:
+        powered=pilot('M1-6');host='M1-6'if powered else None
+    if not powered and (d['stage1_failure']or d['stage1_success']):
+        for h in ('CARRY','A30'):
+            if remaining()<2400+1200:break
+            if fallback(h)and pilot(h):powered=True;host=h;break
+    if not (R/'PILOT1208.json').exists():write(R/'PILOT1208.json',dict(status='NOT_RUN_NO_MATCHED_GAIN',POWERED=False,gate='NOT_RUN',Eye='NOT_RUN'))
+    if powered:
+        from sk1208_gate import admit
+        admit(host)
+    else:write(R/'GATE1208.json',dict(status='NOT_RUN_UNPOWERED',POWERED=False,Eye='NOT_RUN',Eye_bytes_read_or_hashed=False))
+    clock('branch_complete',powered=powered,host=host);checkpoint('matched host branches complete; no unsupported gate admission')
+    tail()
+
 if __name__=='__main__':
-    {'matched':matched,'verify':verify}[sys.argv[1]]()
+    {'matched':matched,'verify':verify,'continue':continuation,'tail':tail}[sys.argv[1]]()
