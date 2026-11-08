@@ -1,0 +1,88 @@
+{
+  "passed": true,
+  "rows": [
+    {
+      "cap_seconds": 20.0,
+      "command": [
+        "/Users/vycdev/eyeloop/venv/bin/python",
+        "/Users/vycdev/code/NoitaEyePuzzle/scripts/m101_1175_dummy_exact.py"
+      ],
+      "last_errno": 0,
+      "log": {
+        "bytes": 492,
+        "path": "generated/pp1191/logs/preflight_EXIT_0.log",
+        "sha256": "519b5c1f222e525e3cacb5d427925c18e23a09de760f546e8a892e64cf746d23"
+      },
+      "max_consecutive_faults": 0,
+      "memory_cap_bytes": 1073741824,
+      "peak_rss_bytes": 223166464,
+      "queue_wait_seconds": 0.0,
+      "reaped": true,
+      "reason": "EXIT",
+      "returncode": 0,
+      "seconds": 1.3192286659614183,
+      "self_report": null,
+      "successful_libproc_samples": 3,
+      "supervisor_returncode": 0,
+      "tag": "preflight_EXIT",
+      "wait4_rss_bytes": 223166464,
+      "wait4_ru_maxrss": 223166464
+    },
+    {
+      "cap_seconds": 20.0,
+      "command": [
+        "/Users/vycdev/eyeloop/venv/bin/python",
+        "/Users/vycdev/code/NoitaEyePuzzle/scripts/m101_1175_dummy.py",
+        "large"
+      ],
+      "last_errno": 0,
+      "log": {
+        "bytes": 501,
+        "path": "generated/pp1191/logs/preflight_MEMORY_0.log",
+        "sha256": "1cb40dffba0f6f239f7a78a9d6fcea575355c0f7c0cab43bbc8eff762608e79c"
+      },
+      "max_consecutive_faults": 0,
+      "memory_cap_bytes": 1073741824,
+      "peak_rss_bytes": 1139277824,
+      "queue_wait_seconds": 0.0,
+      "reaped": true,
+      "reason": "MEMORY",
+      "returncode": -9,
+      "seconds": 11.46834762499202,
+      "self_report": null,
+      "successful_libproc_samples": 30,
+      "supervisor_returncode": 124,
+      "tag": "preflight_MEMORY",
+      "wait4_rss_bytes": 1139277824,
+      "wait4_ru_maxrss": 1139277824
+    },
+    {
+      "cap_seconds": 3.0,
+      "command": [
+        "/Users/vycdev/eyeloop/venv/bin/python",
+        "/Users/vycdev/code/NoitaEyePuzzle/scripts/m101_1175_dummy.py",
+        "sleep"
+      ],
+      "last_errno": 0,
+      "log": {
+        "bytes": 492,
+        "path": "generated/pp1191/logs/preflight_TIME_0.log",
+        "sha256": "213ccfc9eb2d525c6b21586d64718bf3ffa96a6d768f82eb2b2c1f6ae4a79f62"
+      },
+      "max_consecutive_faults": 0,
+      "memory_cap_bytes": 1073741824,
+      "peak_rss_bytes": 13025280,
+      "queue_wait_seconds": 0.0,
+      "reaped": true,
+      "reason": "TIME",
+      "returncode": -9,
+      "seconds": 3.2853159589576535,
+      "self_report": null,
+      "successful_libproc_samples": 9,
+      "supervisor_returncode": 124,
+      "tag": "preflight_TIME",
+      "wait4_rss_bytes": 13025280,
+      "wait4_ru_maxrss": 13025280
+    }
+  ]
+}
