@@ -92,6 +92,8 @@ Pilot status **{pilotdata.get('status','NOT_RUN')}**; **POWERED={pilotdata.get('
 
 Completed host pilots: **{pilotbrief}**. Every host-specific receipt remains available even if a later pilot cannot fit within the time limit. No absence of a timed-out output is described as a complete UNSAT proof.
 
+The complete owner gate needs `8 * 1800 / 2 + 1200 = 8400` seconds, including the closeout reserve; fewer than4,692seconds remained at decoder freeze. [REQUEST_DRAFT_1208](REQUEST_DRAFT_1208.md) is **tested PASS and not submitted**, with all decoder/gate hashes verified. No gate plants were generated, no owner gate was run, and no actual-input FREEZE1208 was issued. A later explicit task can use the frozen request's full budget; the current run earns no owner-gate credit.
+
 ## Absorbing tail and resources
 
 {chr(10).join(tailtable)}

@@ -1,3 +1,13 @@
+<!-- BEGIN_DAILY_STEP1208 -->
+## Daily summary — November 8, 2026, step 1208
+
+We recovered 12.51 GiB of disk space by checking and deleting individual old search-output files while keeping reusable inputs.
+The repeated-text clues recovered a complete English practice message, although they did not speed up every search.
+The fresh CARRY check recovered all English characters and all but one Finnish character, with exact re-encryption proving the remaining difference is an equivalent puzzle answer.
+The real-message recovery gate needs more time, so we saved a tested request and did not read the Eye messages.
+The next task is to run that frozen recovery gate before considering a real-message decode.
+<!-- END_DAILY_STEP1208 -->
+
 <!-- BEGIN_DAILY_STEP1207 -->
 ## Daily summary — November 8, 2026, step 1207
 
@@ -27062,3 +27072,63 @@ BASEPRE1206 is measuring an exact outer-tuple quotient and a necessary feasibili
 |1207 SKELR2 disk|1|Unreferenced ignored pre-1181 bulk can safely release enough space to resume the frozen skeleton comparison.|At least 15 GiB free; solver launch requires at least 8 GiB.|59 old directory candidates; exact recent tracked metadata and prompt directory-name scans; ignore and tracked-file checks; whole eligible directories only.|UNCLEAR — external disk blocker; all solver stages skipped by owner rule.|27 directories removed; 2,845,364,224 allocated bytes; cleanup leaves 6,676,480,000 bytes (6.22 GiB). [Report](SKELR2_20261108.md), [disk audit](../results/skelr2_1207_20261108/DISK1207.json).|
 |1207 SKELR2 resume|1|S2 form ties improve the unchanged M1-6 search, with redundant S1 as a no-op control.|SAT with planted key or at least threefold depth/speed gain; then powered pilot and fresh gate.|Read-only checkpoint verification; no solver launch while below disk minimum.|UNCLEAR — NOT_RUN_DISK; no new gate credit, family exclusion, readable output or Eye access.|13 pinned files verified; inherited R EN/FI depths 12/13 in 595.002/595.002 s; S2/S1 and CARRY/A30 not run. [Matched receipt](../results/skelr2_1207_20261108/MATCHED1207.json).|
 <!-- END_ROWS_STEP1207 -->
+
+
+Sixteen text-dependent clocks were tested, including six scoped new complete clock laws; after a reservation-parser correction, replacement books admitted a prefix vowel counter at 152/200 English and 153/200 Finnish, and a word-initial counter at 156/200 and 163/200. Both decoder control sets pass, the original descriptive trials recovered no text without hints, no owner recovery gate ran, the frozen Eye legality comparison ran, and no readable Eye text appeared; replacement-book R pilots remain unrun because the hard time budget cannot fit a full pair.
+
+|Step / Tier|Hypothesis|Expected observation and test|Result / numerical receipt|
+|---|---|---|---|
+|1204-DELAY2 / Tier1|two-back class delay; extension.|Both joint mask/profile admissions;200 EN+200 FI,1200 columnband,physical unary/core/mask witness.|NOTHING under frozen source/key priors; original joint0/0of200, column6/6, paid451.294 bits; original source freshness FAILED; replacement joint 0/0 of200, admitted=False. [Report](MARATHON106_20261108.md).|
+|1204-SATURATE3 / Tier1|clipped bidirectional class integrator; scoped new complete clock.|Both joint mask/profile admissions;200 EN+200 FI,1200 columnband,physical unary/core/mask witness.|NOTHING under frozen source/key priors; original joint0/0of200, column6/6, paid451.294 bits; original source freshness FAILED; replacement joint 0/0 of200, admitted=False. [Report](MARATHON106_20261108.md).|
+|1204-REFRACT3 / Tier1|trigger with refractory countdown; scoped new complete clock.|Both joint mask/profile admissions;200 EN+200 FI,1200 columnband,physical unary/core/mask witness.|NOTHING under frozen source/key priors; original joint0/0of200, column6/6, paid451.294 bits; original source freshness FAILED; replacement joint 0/0 of200, admitted=False. [Report](MARATHON106_20261108.md).|
+|1204-PATTERN4 / Tier1|overlapping VCV prefix automaton; scoped new complete clock.|Both joint mask/profile admissions;200 EN+200 FI,1200 columnband,physical unary/core/mask witness.|NOTHING under frozen source/key priors; original joint0/0of200, column6/6, paid452.879 bits; original source freshness FAILED; replacement joint 0/0 of200, admitted=False. [Report](MARATHON106_20261108.md).|
+|1204-RECENCY6 / Tier1|three-class move-to-front order; scoped new complete clock.|Both joint mask/profile admissions;200 EN+200 FI,1200 columnband,physical unary/core/mask witness.|NOTHING under frozen source/key priors; original joint0/0of200, column6/6, paid456.049 bits; original source freshness FAILED; replacement joint 0/0 of200, admitted=False. [Report](MARATHON106_20261108.md).|
+|1204-PARITY8 / Tier1|independent three-class parity register; scoped new complete clock.|Both joint mask/profile admissions;200 EN+200 FI,1200 columnband,physical unary/core/mask witness.|NOTHING under frozen source/key priors; original joint0/0of200, column6/6, paid459.218 bits; original source freshness FAILED; replacement joint 0/0 of200, admitted=False. [Report](MARATHON106_20261108.md).|
+|1204-PAIRXOR3 / Tier1|two-class-history modular checksum; extension.|Both joint mask/profile admissions;200 EN+200 FI,1200 columnband,physical unary/core/mask witness.|NOTHING under frozen source/key priors; original joint0/0of200, column6/6, paid451.294 bits; original source freshness FAILED; replacement joint 0/0 of200, admitted=False. [Report](MARATHON106_20261108.md).|
+|1204-COUNT5 / Tier1|vowel count modulo five; extension.|Both joint mask/profile admissions;200 EN+200 FI,1200 columnband,physical unary/core/mask witness.|NOTHING under frozen source/key priors; original joint0/0of200, column6/6, paid454.464 bits; original source freshness FAILED; replacement joint 0/0 of200, admitted=False. [Report](MARATHON106_20261108.md).|
+|1204-WORDPOS4 / Tier1|word-position residue; extension.|Both joint mask/profile admissions;200 EN+200 FI,1200 columnband,physical unary/core/mask witness.|NOTHING under frozen source/key priors; original joint0/0of200, column6/6, paid452.879 bits; original source freshness FAILED; replacement joint 0/0 of200, admitted=False. [Report](MARATHON106_20261108.md).|
+|1204-STEPFEED3 / Tier1|previous-step affine feedback; scoped new complete clock.|Both joint mask/profile admissions;200 EN+200 FI,1200 columnband,physical unary/core/mask witness.|NOTHING under frozen source/key priors; original joint0/0of200, column6/6, paid451.294 bits; original source freshness FAILED; replacement joint 0/0 of200, admitted=False. [Report](MARATHON106_20261108.md).|
+|1204-LATCHCOUNT9 / Tier1|prefix-frozen counter plus reset fast class; extension.|Both joint mask/profile admissions;200 EN+200 FI,1200 columnband,physical unary/core/mask witness.|NOTHING under frozen source/key priors; original joint0/0of200, column6/6, paid460.803 bits; original source freshness FAILED; replacement joint 0/0 of200, admitted=False. [Report](MARATHON106_20261108.md).|
+|1204-LATCHREF9 / Tier1|prefix-frozen counter plus refractory fast state; extension.|Both joint mask/profile admissions;200 EN+200 FI,1200 columnband,physical unary/core/mask witness.|NOTHING under frozen source/key priors; original joint0/0of200, column6/6, paid460.803 bits; original source freshness FAILED; replacement joint 149/0 of200, admitted=False. [Report](MARATHON106_20261108.md).|
+|1204-PFXCOUNT7 / Tier1|prefix-frozen vowel count modulo seven; extension.|Both joint mask/profile admissions;200 EN+200 FI,1200 columnband,physical unary/core/mask witness.|UNCLEAR, replacement admission; fresh R pilots pending; original joint158/151of200, column6/6, paid446.539 bits; original source freshness FAILED; replacement joint 152/153 of200, admitted=True. [Report](MARATHON106_20261108.md).|
+|1204-PFXHASH7 / Tier1|prefix-frozen affine class hash modulo seven; extension.|Both joint mask/profile admissions;200 EN+200 FI,1200 columnband,physical unary/core/mask witness.|NOTHING under frozen source/key priors; original joint0/0of200, column6/6, paid446.539 bits; original source freshness FAILED; replacement joint 0/0 of200, admitted=False. [Report](MARATHON106_20261108.md).|
+|1204-PFXORDER11 / Tier1|prefix-frozen affine ordered-letter hash modulo eleven; extension.|Both joint mask/profile admissions;200 EN+200 FI,1200 columnband,physical unary/core/mask witness.|NOTHING under frozen source/key priors; original joint0/0of200, column6/6, paid446.539 bits; original source freshness FAILED; replacement joint 0/0 of200, admitted=False. [Report](MARATHON106_20261108.md).|
+|1204-PFXWORD7 / Tier1|prefix-frozen word-initial sum modulo seven; extension.|Both joint mask/profile admissions;200 EN+200 FI,1200 columnband,physical unary/core/mask witness.|UNCLEAR, replacement admission; fresh R pilots pending; original joint0/0of200, column6/6, paid446.539 bits; original source freshness FAILED; replacement joint 156/163 of200, admitted=True. [Report](MARATHON106_20261108.md).|
+|1204-decoder / Tier1|Exact deterministic prefix-counter ciphertext-only puzzle decoder.|12 complete key sets, faults/mutants, physical replay, bilingual1800sR pilots.|Controls PASS;77 reduced keys,1027/1027 known-key; RNOT_POWERED; gateNOT_RUN_R_UNPOWERED.|
+|1204-Eye / Tier1|Frozen finite-clock legality comparison only if authorized by gate or iid49 probe.|One Eye call and equal-cap structural parents; exact replay and first-death bracket.|LEGALITY_ONLY; readableEye=False; no family exclusion from caps.|
+|1204-word-decoder / Tier1|Exact prefix word-initial counter puzzle decoder.|New12 complete reduced key sets, two proved faults, eight mutants, identity-only replacement selector and independent closed-form replay.|PASS:282 normalized reduced keys,1027/1027 known-key replay in 0.396 s; no fresh Rpilot, gate or Eye call.|
+|1204-source-audit / Tier1|Conservative prior reservation coverage.|Include inherited prior_ids, explicit books and spares; use non-Gutenberg Finnish works when the catalogue is exhausted.|Original 10/14 books overlap; original freshness credit withdrawn. Replacement 14 books reserved before new plants; two unchanged clocks admit in the new6400-plant census. No old output regraded as fresh.|
+
+
+BASEPRE1206 proves an exact outer quotient and a sound prefilter for all three unchanged M1-3 bases; STERN17 and BEATTY17 complete both development sweeps with projected speed ratios above three, while the paired original-engine crossover receipt supplies the direct speed bound. Fresh R pilots give M1_STERN17 UNPOWERED, M1_BEATTY17 POWERED, M1_COSTAS19 UNPOWERED; no owner gate or Eye import ran, and the tested post-job draft remains unsubmitted.
+
+|Tier|Hypothesis|Expected observation|Test|Result|Numbers / receipt|
+|---|---|---|---|---|---|
+|1|Exact aliases and sound necessary domains can accelerate M1_STERN17 R.|Same complete key sets and faster full sweeps.|Outer census, 36 joint reduced cases, 600 planted filter checks, 36 total mutants; paired development and fresh R.|UNCLEAR for puzzle truth; development speed PASS|17,205,568 representatives; 16,987,776 singletons + 217,792 pairs; UNPOWERED. [BASEPRE](../BASEPRE_20261108.md).|
+|1|Exact aliases and sound necessary domains can accelerate M1_BEATTY17 R.|Same complete key sets and faster full sweeps.|Outer census, 36 joint reduced cases, 600 planted filter checks, 36 total mutants; paired development and fresh R.|UNCLEAR for puzzle truth; development speed PASS|17,205,568 representatives; 16,987,776 singletons + 217,792 pairs; POWERED. [BASEPRE](../BASEPRE_20261108.md).|
+|1|Exact aliases and sound necessary domains can accelerate M1_COSTAS19 R.|Same complete key sets and faster full sweeps.|Outer census, 36 joint reduced cases, 600 planted filter checks, 36 total mutants; paired development and fresh R.|UNCLEAR for puzzle truth; full-sweep timing UNKNOWN|17,205,568 representatives; 16,987,776 singletons + 217,792 pairs; UNPOWERED. [BASEPRE](../BASEPRE_20261108.md).|
+
+
+The faster decoder recovered every fresh pilot message exactly and passed both fresh validation rounds; the Eye results are recorded in the linked report. No readable Eye text appeared, and the exclusions apply only to these two clock rules with their fixed alphabet and message format.
+
+|Task|Tier|Result|Scope|Evidence|
+|---|---|---|---|---|
+|1209 PFXWORD7|Tier1|Sound frozen-suffix exact puzzle decoder; fresh pilots 2/2 exact, gate 4/4; Eye UNSAT|No readable text; scoped to AF/Prouhet host/A27/reset framing|[report](../PFXSPLIT_20261108.md)|
+|1209 PFXCOUNT7|Tier1|Sound frozen-suffix exact puzzle decoder; fresh pilots 2/2 exact, gate 4/4; Eye UNSAT|No readable text; scoped to AF/Prouhet host/A27/reset framing|[report](../PFXSPLIT_20261108.md)|
+
+
+| Tier | Step | Direction | Result | Evidence |
+|---|---|---|---|---|
+| 1 | 1210 | Collect m1family1200 and independently replay SAT gate returns | 15/15 SAT gate keys re-encrypt; LETTER049/EDGE49_10/MIRROR9 4/4, KEYROW12 marginal3/4;16 nulls,4 Eye,16 parents UNSAT; no readable Eye text | notes/M1RED_20261108.md; results/m1red_1210_20261108/JOBCOLLECT1210.json |
+| 1 | 1210 | Scheduling-only BASEPRE refit and submit | basepre_job_1210 accepted,1 worker,46h; deadline2026-11-10T20:45:04Z;17-call kill/resume stand-in PASS,0 Eye imports | results/m1red_1210_20261108/FREEZE_JOB1210.json; REQUEST1210.json; JOB_START1210.json |
+| 1 | 1210 | Clean-room inverse-glyph M1-3 legality re-proof | Controls PASS12 reduced/6cross49,3 full keys/3081cells,3 UNSAT faults,12 mutants,reflection; full power pilot pending | results/m1red_1210_20261108/CONTROLS1210.json; PILOT_FREEZE1210.json |
+
+The finished job's gates independently regrade as reported, with KEYROW12 marginal, and its four Eye calls produced no plaintext. The unchanged BASEPRE decoder is running as a one-worker accepted job while a new global inverse-glyph engine undergoes full-size synthetic replay before any independent Eye legality call.
+
+
+<!-- BEGIN_ROWS_STEP1208 -->
+|Step|Tier|Hypothesis|Expected observation|Test|Result|Numbers / receipt|
+|---|---|---|---|---|---|---|
+|1208 SKELR3 disk|1|File-level dependency checks permit deleting obsolete per-call bulk while preserving reusable inputs.|At least8GiB free for the full frozen comparison.|Committed manifest before deletion, exact recent path references and used-script readers/globs, ignored pre1181 folders with no tracked files.|NOTHING — maintenance completed, no cipher claim.|461files;12.51GiB reclaimed;17.93GiB final free. [Report](SKELR3_20261108.md), [manifest](../results/skelr3_1208_20261108/DISK1208_MANIFEST.json).|
+|1208 SKELR3 matched|1|The frozen S2 letter-free equalities accelerate unknown-key practice recovery, with S1 a no-op on reset M1-6.|Legal planted-key SAT or at least3x depth/speed, then a powered fresh pilot before any owner gate.|Pinned600s S2/S1 vs sealed R on M1-6; fresh600s R/S2 CARRY and A30, plus1800s tail; supplied-key and wrong-skeleton controls.|UNCLEAR — capped recovery is UNKNOWN for model exclusion; no readable Eye output.|Stage1success=True;S1within3=True;POWERED=True;tail2/6. [Matched](../results/skelr3_1208_20261108/MATCHED1208.json), [tail](../results/skelr3_1208_20261108/TAIL1208.json).|
+<!-- END_ROWS_STEP1208 -->
