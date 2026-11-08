@@ -975,7 +975,7 @@
     "Freeze decoder/model/framing/caps/selector/nulls and successrule,commitandpush before generating freshownerplants."
   ],
   "queue_owner": "lane3post-jobqueue",
-  "reason": "Both original Rplants capped at1800s. C12diagnosis,ifcompleted,is not anRgate. Rrecoveryremainsunpowered; no longjobsubmitted.",
+  "reason": "OriginalRcap/accuracy evidence and allcompletedtailcalls attached. Noowner gatecreditfromtail,no newlongjob submitted.",
   "reservations": {
     "bytes": 10864,
     "path": "results/marathon106_1204_20261108/RESERVATIONS1204.json",
@@ -1094,11 +1094,65 @@
         "rung": "C12",
         "status": "POWERED1204",
         "tag": "pilot_PFXCOUNT7_C12"
+      },
+      {
+        "cap": 1800,
+        "gate_credit": false,
+        "grade": {
+          "correct": null,
+          "gate_success": false,
+          "seconds": 1800.399901,
+          "status": "CAPPED"
+        },
+        "language": "EN",
+        "phase": "fresh_single_R_tail",
+        "seed": 1204600000,
+        "selector": {
+          "members": [],
+          "selected": "none"
+        },
+        "wave": 0
+      },
+      {
+        "cap": 1800,
+        "gate_credit": false,
+        "grade": {
+          "correct": null,
+          "gate_success": false,
+          "seconds": 1800.43657575,
+          "status": "CAPPED"
+        },
+        "language": "FI",
+        "phase": "fresh_single_R_tail",
+        "seed": 1204600001,
+        "selector": {
+          "members": [],
+          "selected": "none"
+        },
+        "wave": 1
+      },
+      {
+        "cap": 1800,
+        "gate_credit": false,
+        "grade": {
+          "correct": null,
+          "gate_success": false,
+          "seconds": 1800.080697416,
+          "status": "CAPPED"
+        },
+        "language": "EN",
+        "phase": "fresh_single_R_tail",
+        "seed": 1204600002,
+        "selector": {
+          "members": [],
+          "selected": "none"
+        },
+        "wave": 2
       }
     ],
     "stop_before": "2026-11-08T21:52:46+00:00",
-    "utc": "2026-11-08T19:35:54.960159+00:00"
+    "utc": "2026-11-08T21:36:53.273168+00:00"
   },
-  "utc": "2026-11-08T19:35:58.554426+00:00",
+  "utc": "2026-11-08T21:36:57.382642+00:00",
   "worker_policy": "One worker while any inherited long job is running, otherwise<=2; recheck longjob_runner.shstatus before eachwave, one librarythread."
 }
