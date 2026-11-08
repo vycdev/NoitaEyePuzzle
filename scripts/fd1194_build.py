@@ -14,7 +14,7 @@ def null(ct,seed):
  return out
 
 def build(phase,names,rungs,cases,with_nulls):
- seedbase={'dev':1194100000,'fresh':1194200000,'gate':1194400000,'tail':1194100030}[phase];nullbase={'dev':1194150000,'fresh':1194250000,'gate':1194450000,'tail':1194150030}[phase]
+ seedbase={'dev':1194100000,'fresh':1194200000,'gate':1194400000,'tail':1194500000}[phase];nullbase={'dev':1194150000,'fresh':1194250000,'gate':1194450000,'tail':1194550000}[phase]
  catalog={m['name']:m for m in designs()};rows=[]
  for hi,name in enumerate(names):
   m=catalog[name]

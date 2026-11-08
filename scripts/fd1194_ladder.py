@@ -22,6 +22,7 @@ def batch(rows,cap,tag):
 def main():
  clock('stage3_start');assert read(R/'REDUCED_CONTROLS1194.json')['status']=='PASS';assert read(R/'FULL_CONTROLS1194.json')['status']=='PASS';names=read(R/'HOSTS1194.json')['selected'];cap=150;rungs=['NH24','C12','G12','R']
  write(R/'EXPOSED_BUDGET1194.json',dict(before_calls=True,hosts=names,rungs=rungs,plants_each=2,cap_seconds=cap,rows=len(names)*len(rungs)*2,worker_lanes=2,maximum_child_seconds=len(names)*len(rungs)*2*(cap+3),maximum_wall_seconds=len(names)*len(rungs)*(cap+3),stage_deadline=(START+dt.timedelta(seconds=7800)).isoformat(),solver=pin('scripts/fd1194_solver.py'),calls=pin('scripts/fd1194_calls.py'),no_language_objective=True,Lstar='Cheapest information rung solved at>=98% with exact legal re-encryption on BOTH exposed plants. Order R,G12,C12,NH24. Full legal SAT below98% does not power a rung.'))
+ checkpoint('stage3 freeze sixteen150s exposed calls before plants')
  buildspec=G/'inputs/build_dev.json';write(buildspec,dict(phase='dev',names=names,rungs=rungs,cases=2,with_nulls=False));assert child(['scripts/fd1194_build.py',buildspec],60,'build_dev')['reason']=='EXIT'
  packets=read(R/'DEV_INPUT_SEAL1194.json')['rows'];rows=[]
  for rung in rungs:
