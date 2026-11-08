@@ -15,7 +15,7 @@ def main():
    for y in x:gather(y)
  for p in paths:gather(read(ROOT/p))
  # Candidate books validated by the fetch stage before any plant draw.
- books=[dict(book=b,language=l,role=role)for b,l,role in [(768,'EN','plant'),(1260,'EN','plant'),(4300,'EN','plant'),(41,'EN','calibration'),(13975,'FI','plant'),(13974,'FI','plant'),(13973,'FI','plant'),(13866,'FI','calibration')]]
+ books=[dict(book=b,language=l,role=role)for b,l,role in [(768,'EN','plant'),(1260,'EN','plant'),(4300,'EN','plant'),(41,'EN','calibration'),(13164,'FI','plant'),(13165,'FI','plant'),(13174,'FI','plant'),(12612,'FI','calibration')]]
  assert not used&set(x['book']for x in books)
  write(R/'RESERVATIONS1201.json',dict(books=books,metadata=[pin(p)for p in paths],excluded_books=sorted(used),development=[1201100000,1201199999],gate_plants=[1201400000,1201449999],gate_nulls=[1201450000,1201499999],Eye_parents=[1201300000,1201300004],tail=[1201600000,1201699999],scope='Disjoint explicit book fields in committed1180-1200 reservations; no global unseen-source claim.',Eye_bytes_read=False))
  pins=['results/rgate_1199_20261108/'+s for s in ('DECODER_FREEZE1199.json','GATE_FREEZE1199.json','FREEZE1199.json','SELECTOR1199.json','READABILITY1199.json')]+['scripts/rg1199_null.py','scripts/rg1199_nullnative.cpp','scripts/pm1196_baseline.cpp','scripts/cd1186_cached.cpp']

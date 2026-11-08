@@ -22,11 +22,11 @@ def controls(variant='BASE',native=True):
    tt=[0]*A;tt[0]=a;tt[-1]=b;kk=k|dict(tau=tt);q=brute(cc,kk,s,ct,active)
    if q is not None:expected.append(dict(active_tau=[a,b],plaintext=q))
    if native:
-    out=call(dict(config=cc,ct=ct,supplied=kk,tau=tt,sigma=s),5,f'ctrl_{variant}_{z}_{a}_{b}','old'if variant=='BASE'else'driver');check(out,cc,ct)
+    out=call(dict(config=cc,ct=ct,supplied=kk,tau=tt,sigma=s),10,f'ctrl_r2_{variant}_{z}_{a}_{b}','old'if variant=='BASE'else'driver');check(out,cc,ct)
     assert out['status']in('SAT','UNSAT'),out
     if out['status']=='SAT'and all(v in active for row in out['plaintext']for v in row):nativekeys.append(dict(active_tau=[a,b],plaintext=out['plaintext']))
   inp=dict(config=cc,ct=ct,supplied=k,sigma=s,active_letters=active,tau_fixed={a:0 for a in range(A)if a not in active},enumerate=True)
-  out=call(inp,40,f'cpctrl_{variant}_{z}');assert out['enumeration_complete'],out
+  out=call(inp,40,f'cpctrl_r2_{variant}_{z}');assert out['enumeration_complete'],out
   canon=lambda x:sorted(json.dumps(v,sort_keys=True)for v in x)
   assert canon(expected)==canon(out['complete_keys']),(variant,z,expected,out)
   if native:assert canon(expected)==canon(nativekeys),(variant,z,expected,nativekeys)
@@ -35,7 +35,7 @@ def controls(variant='BASE',native=True):
  fg=encode(cc,k,s,[[0]])[0][0]
  fault=dict(config=cc,ct=[[fg^1]],supplied=k,tau=k['tau'],sigma=s,crib=[[0]])
  if variant=='BASE':fault=dict(config=cc,ct=[[ct[0][0]],[ct[0][0]^1]],supplied=k,tau=k['tau'],sigma=s,crib=[[pt[0][0]],[pt[0][0]]])
- o=call(fault,30,f'fault_{variant}');assert o['status']=='UNSAT',o
+ o=call(fault,30,f'fault_r2_{variant}');assert o['status']=='UNSAT',o
  write(R/f'CONTROLS_{variant}1201.json',dict(status='PASS',rows=summ,proved_UNSAT_fault=True,reduced_scope='Fixed naming and AF mechanics; all9 tau pairs on two active letters, other tau fixed. Complete finite key sets, not full-family uniqueness.'))
  return summ
 if __name__=='__main__':controls(sys.argv[1]if len(sys.argv)>1 else'BASE')

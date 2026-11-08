@@ -15,7 +15,7 @@ def main():
  if not(R/'INDEPENDENT_EYE1201.json').exists():run('hv1201_stage1.py','eye')
  for v in('RTL','CARRY','A30'):
   if remaining()<3000:break
-  run('hv1201_variants.py','controls',v)
+  if not(R/f'ADMIT_{v}1201.json').exists():run('hv1201_variants.py','controls',v)
  write(R/'STAGE2_COMPLETE1201.json',dict(admitted=[v for v in('RTL','CARRY','A30')if(R/f'ADMIT_{v}1201.json').exists()],variant_menu=pin(R/'VARIANTS1201.json')));checkpoint('stage2 host controls complete')
  powered=[]
  for v in('RTL','CARRY','A30'):

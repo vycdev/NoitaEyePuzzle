@@ -25,7 +25,7 @@ def pilot(variant,tail=False):
 def gate(variant):
  clock('stage4_gate',variant=variant);assert read(R/f'PILOT_{variant}1201.json')['status']=='POWERED';assert remaining()>3000
  c=config(variant);i=['RTL','CARRY','A30'].index(variant)
- freeze=dict(variant=variant,config=c,code=[pin(p)for p in sorted((ROOT/'scripts').glob('hv1201_*'))],binary=pin(G/'solver'),selector=pin('scripts/hv1201_selector.py'),selector_tables=read(R/'PINS1201.json')['S1199_tables'],readability=pin('scripts/hv1201_readability.py'),rule_sha256=RULE,reservations=pin(R/'RESERVATIONS1201.json'),cap_each=1800,plant_seeds=[1201400000+100*i+j for j in range(4)],null_seeds=[1201450000+100*i+j for j in range(4)],books=[1260,4300,13165,13174],languages=['EN','EN','FI','FI'],null_law='Keep first49 in traversal order, full histogram; shuffle remainder independently. RTL reverses natural row before shuffling traversal tail then reverses back.',success='At least3/4 plants>=1007/1027 correct after S1199, legal exact reencryption certifies residual equivalence; no A27v3 readable null output; capped null with no output allowed(new1968), capped plant unsuccessful.3/4 marginal.',separation='Procedural separate inputs/answers/outputs under one executor, no independent evaluator or OS isolation.',Eye_call='One per PASS after pushedFREEZE1201B; at least1800s equal cap with parentnull. No Eye fit before gate.')
+ freeze=dict(variant=variant,config=c,code=[pin(p)for p in sorted((ROOT/'scripts').glob('hv1201_*'))],binary=pin(G/'solver'),selector=pin('scripts/hv1201_selector.py'),selector_tables=read(R/'PINS1201.json')['S1199_tables'],readability=pin('scripts/hv1201_readability.py'),rule_sha256=RULE,reservations=pin(R/'RESERVATIONS1201.json'),sources=pin(R/'SOURCES1201.json'),cap_each=1800,plant_seeds=[1201400000+100*i+j for j in range(4)],null_seeds=[1201450000+100*i+j for j in range(4)],books=[1260,4300,13165,13174],languages=['EN','EN','FI','FI'],null_law='Keep first49 in traversal order, full histogram; shuffle remainder independently. RTL reverses natural row before shuffling traversal tail then reverses back.',success='At least3/4 plants>=1007/1027 correct after S1199, legal exact reencryption certifies residual equivalence; no A27v3 readable null output; capped null with no output allowed(new1968), capped plant unsuccessful.3/4 marginal.',separation='Procedural separate inputs/answers/outputs under one executor, no independent evaluator or OS isolation.',Eye_call='One per PASS after pushedFREEZE1201B; at least1800s equal cap with parentnull. No Eye fit before gate.')
  write(R/f'GATE_FREEZE_{variant}1201.json',freeze);checkpoint(f'stage4 {variant} fresh gate frozen before plants')
  pp=[plant(variant,s,f'gate_{variant}_{j}',freeze['languages'][j],freeze['books'][j])for j,s in enumerate(freeze['plant_seeds'])];jobs=[]
  for j,p in enumerate(pp):
@@ -46,6 +46,12 @@ def gate(variant):
  for z,(o,job)in enumerate(zip(oo,jobs)):
   if z%2==0:g=grade(o,c,job[0]['ct'],read(ROOT/pp[z//2]['answer']['path']))
   else:
+   if o['status']=='CAPPED'and o.get('output'):
+    raw=read(ROOT/o['output']['path'])
+    if raw.get('status')=='SAT':
+     raw['tau']=raw['tau'][:c['alphabet']]
+     if c['reverse']:raw['plaintext']=[r[::-1]for r in raw['plaintext']]
+     raw['seconds']=o['seconds'];raw['late_or_capped_process_output']=True;o=raw
    q,s=select(o,c,job[0]['ct']);sf=score(c,q['plaintext'])if q['status']=='SAT'else None;g=dict(status=q['status'],readable=bool(sf and sf['accepted_v3']),success=not bool(sf and sf['accepted_v3']),selection=s,score=sf,seconds=o['seconds'])
   gg.append(g)
  n=sum(x['success']for x in gg[::2]);passed=n>=3 and all(x['success']for x in gg[1::2]);write(R/f'OWNER_GATE_{variant}1201.json',dict(status='PASS'if passed else'FAIL',plant_successes=n,plant_grades=gg[::2],null_grades=gg[1::2],marginal=passed and n==3,all8sealed_before_answers=True));checkpoint(f'stage4 {variant} fresh owner gate '+('PASS'if passed else'FAIL'));return passed

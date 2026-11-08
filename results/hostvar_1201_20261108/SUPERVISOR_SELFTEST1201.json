@@ -1,0 +1,118 @@
+{
+  "ESRCH_is_exit_not_monitor_fault": true,
+  "rows": [
+    {
+      "cap_seconds": 3.0,
+      "command": [
+        "/Users/vycdev/eyeloop/venv/bin/python",
+        "scripts/hv1201_supertest.py",
+        "early"
+      ],
+      "injected_ESRCH_preflight": false,
+      "last_errno": 0,
+      "log": {
+        "bytes": 493,
+        "path": "generated/hv1201/logs/supervisor_early.log",
+        "sha256": "a363b3c3c5edeff47fa907e6eef3c896fc72459e7a17b8214c019dc297353cd8"
+      },
+      "max_consecutive_faults": 0,
+      "memory_cap_bytes": 6442450944,
+      "peak_rss_bytes": 13008896,
+      "queue_wait_seconds": 0.0,
+      "reaped": true,
+      "reason": "EXIT",
+      "returncode": 0,
+      "seconds": 0.9126862499979325,
+      "self_report": null,
+      "successful_libproc_samples": 2,
+      "tag": "supervisor_early",
+      "wait4_rss_bytes": 13008896,
+      "wait4_ru_maxrss": 13008896
+    },
+    {
+      "cap_seconds": 0.5,
+      "command": [
+        "/Users/vycdev/eyeloop/venv/bin/python",
+        "scripts/hv1201_supertest.py",
+        "time"
+      ],
+      "injected_ESRCH_preflight": false,
+      "last_errno": 0,
+      "log": {
+        "bytes": 493,
+        "path": "generated/hv1201/logs/supervisor_time.log",
+        "sha256": "74fce9aa31c831fd0be67a7f1d07ab3892dba189d5975ef6a9cc9fd283a50813"
+      },
+      "max_consecutive_faults": 0,
+      "memory_cap_bytes": 6442450944,
+      "peak_rss_bytes": 13025280,
+      "queue_wait_seconds": 0.0,
+      "reaped": true,
+      "reason": "TIME",
+      "returncode": -9,
+      "seconds": 0.7095804999698885,
+      "self_report": null,
+      "successful_libproc_samples": 3,
+      "tag": "supervisor_time",
+      "wait4_rss_bytes": 13025280,
+      "wait4_ru_maxrss": 13025280
+    },
+    {
+      "cap_seconds": 3.0,
+      "command": [
+        "/Users/vycdev/eyeloop/venv/bin/python",
+        "scripts/hv1201_supertest.py",
+        "memory"
+      ],
+      "injected_ESRCH_preflight": false,
+      "last_errno": 0,
+      "log": {
+        "bytes": 496,
+        "path": "generated/hv1201/logs/supervisor_memory.log",
+        "sha256": "d56d63a0758046c27c7b57ca3996b3cf554e66830394b16bbbf842dcc32ceb69"
+      },
+      "max_consecutive_faults": 0,
+      "memory_cap_bytes": 33554432,
+      "peak_rss_bytes": 96911360,
+      "queue_wait_seconds": 0.0,
+      "reaped": true,
+      "reason": "MEMORY",
+      "returncode": -9,
+      "seconds": 0.46361533395247534,
+      "self_report": null,
+      "successful_libproc_samples": 2,
+      "tag": "supervisor_memory",
+      "wait4_rss_bytes": 96911360,
+      "wait4_ru_maxrss": 96911360
+    },
+    {
+      "cap_seconds": 3.0,
+      "command": [
+        "/Users/vycdev/eyeloop/venv/bin/python",
+        "scripts/hv1201_supertest.py",
+        "early"
+      ],
+      "injected_ESRCH_preflight": true,
+      "last_errno": 0,
+      "log": {
+        "bytes": 493,
+        "path": "generated/hv1201/logs/esrch.log",
+        "sha256": "ce2a22d9620f0826bfe7917c03a98cac1264ea37770caf4a2f204d4edb28e5c9"
+      },
+      "max_consecutive_faults": 0,
+      "memory_cap_bytes": 6442450944,
+      "peak_rss_bytes": 12976128,
+      "queue_wait_seconds": 0.0,
+      "reaped": true,
+      "reason": "EXIT",
+      "returncode": 0,
+      "seconds": 0.22003933397354558,
+      "self_report": null,
+      "successful_libproc_samples": 0,
+      "tag": "esrch_standin",
+      "wait4_rss_bytes": 12976128,
+      "wait4_ru_maxrss": 12976128
+    }
+  ],
+  "status": "PASS"
+}
