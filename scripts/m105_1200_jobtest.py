@@ -16,7 +16,7 @@ def main():
    time.sleep(.1)
   raise RuntimeError('Stand-in test timeout')
  try:
-  withlogpath.open('w')as log:
+  with logpath.open('w')as log:
    p=start(log);x=waitfor(lambda x:bool(x['active']),p);p.send_signal(signal.SIGTERM);assert p.wait(timeout=30)==0
    stopped=read(state/'PROGRESS.json');assert stopped['completed']and not stopped['active'];before={k:v['seal']for k,v in stopped['completed'].items()}
    p=start(log);x=waitfor(lambda x:x['phase']=='conditional_standin'and len(x['active'])==2 and all((state/f'calls/{t}.ready.json').exists()for t in x['active']),p);active=list(x['active']);p.kill();assert p.wait(timeout=10)==-signal.SIGKILL
@@ -28,7 +28,7 @@ def main():
   assert len(end['completed'])==15 and len(launches)==15 and all(n==1 for n in counts.values())
   assert all(end['completed'][k]['seal']==v for k,v in seals.items())
   resources=[read(state/f'calls/{tag}.resource.json')for tag in end['completed']];assert all(m['reaped']for m in resources)and not any(m['monitor_faults']for m in resources)
-  dump('JOB_TEST1200',dict(status='PASS',seconds=time.monotonic()-started,completed_calls=15,launches=15,max_numerical_workers=2,start_checkpoint=True,SIGTERM_checkpoint_resume=True,SIGKILL_controller_resume=True,active_at_SIGKILL=active,all_completed_seals_preserved=True,finished_restart_zero_new_launches=True,all_direct_children_reaped=True,monitor_faults=0,Eye_imports=0,real_Eye_opens_forbidden_by_audit_hook=True,no_owner_gate_credit=True,progress=pin(state/'PROGRESS.json'),result=pin(state/'RESULT.json'),log=pinlogpath,resources_peak_bytes=max(m['peak_rss_bytes']for m in resources)))
+  dump('JOB_TEST1200',dict(status='PASS',seconds=time.monotonic()-started,completed_calls=15,launches=15,max_numerical_workers=2,start_checkpoint=True,SIGTERM_checkpoint_resume=True,SIGKILL_controller_resume=True,active_at_SIGKILL=active,all_completed_seals_preserved=True,finished_restart_zero_new_launches=True,all_direct_children_reaped=True,monitor_faults=0,Eye_imports=0,real_Eye_opens_forbidden_by_audit_hook=True,no_owner_gate_credit=True,progress=pin(state/'PROGRESS.json'),result=pin(state/'RESULT.json'),log=pin(logpath),resources_peak_bytes=max(m['peak_rss_bytes']for m in resources)))
   print('JOB_TEST1200 PASS 15calls/15launches/0Eyeimports',flush=True)
  finally:
   for p in owned:
