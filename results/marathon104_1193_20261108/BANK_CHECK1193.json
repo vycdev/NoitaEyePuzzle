@@ -1,10 +1,15 @@
 {
   "bank": {
-    "bytes": 656426,
+    "bytes": 669724,
     "path": "results/marathon104_1193_20261108/BANK1193.jsonl",
-    "sha256": "508ce91a25c0c40422d2ae004f21c9fcdc20772ba28db8250cf6de764e39194e"
+    "sha256": "109d49f468933eab307484cb760a4397a58756ba30ed350cd685c2b43b461fe9"
   },
   "builder_errors": [
+    {
+      "error": "Pre-freeze form audit: shared y field forced same-cell space-letter histories across unrelated branches; door/book also forced oo at cell7.",
+      "fix": "Give branch D an independent w field; change book to path, vial to cup, and page to row (the audit also caught l-space and e-space at cell9); reject unforced same-cell bigram collisions before emitting any bank entry.",
+      "scope": "Conservative source-form restriction: accidental numeric glyph equalities are unknown before Eye access; no numeric match is assumed."
+    },
     {
       "caught": [
         "double_space",
@@ -75,20 +80,21 @@
   "checks": "all36C12forks, framing, alphabets, no double spaces, every same-cell logical relation supplied by the public tree and1189cell4certificate; decoy exact per-body/segment histograms",
   "decoy": 1080,
   "decoys": {
-    "bytes": 500055,
+    "bytes": 500082,
     "path": "results/marathon104_1193_20261108/DECOYS1193.jsonl",
-    "sha256": "e3365a2ef75e44b81f02f0b3de475bc7aa76df30006ba77a5a737ab480483a76"
+    "sha256": "f88bcfaa4d442046767f99f55ae16b12158468cff81edd3339aadc7f9cfe63ba"
   },
   "generator_rejections": {
-    "duplicate": 9
+    "duplicate": 1,
+    "unforced_same_cell_bigram": 514
   },
   "inventory": {
-    "bytes": 87731,
+    "bytes": 88189,
     "path": "generated/m104_1193/bank_inventory.json",
-    "sha256": "8d0ea2fded5e38d32ed3ec3f62dbef13df3d6f540eca4a172b8c1d13c77d17b0"
+    "sha256": "50ac2013cacac5fedade71533b48e288e8649c2ff1f5dedd63b0320b587aeb1d"
   },
   "inventory_distinct_C12": 8648,
-  "inventory_files": 419,
+  "inventory_files": 454,
   "limitation": "No prefreeze numeric Eye same-cell relation table is among the allowed public inputs. Unknown equalities cannot be checked without Eye bytes; all1080entries must pass the full frozen sound1189prefilter after FREEZE1193. No complete numeric relation certification is claimed.",
   "new": 1080,
   "new_fraction": 1.0,
