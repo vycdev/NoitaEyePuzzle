@@ -14,7 +14,11 @@ def main():
    rows.append(pin(p))
  bp=G/'BULK_MANIFEST1195.json';write(bp,dict(files=rows,as_of=dt.datetime.now(dt.timezone.utc).isoformat(),excludes='This manifest itself and active closeout log; subsequent administrative closeout receipts are separately committed.'))
  write(R/'GENERATED_MANIFEST1195.json',dict(bulk=pin(bp),files=len(rows),bytes=sum(p['bytes'] for p in rows),owned_root=str(G.relative_to(ROOT)),inputs='Only named pins, reserved public books, exposed1188development and after FREEZE1195 the one pinned public Eye packet. nf1192/pp1191 generated data read-only.',regeneration='In a fresh writable checkout with the named historical inputs: ct1195_stage0.py; ct1195_controls.py; ct1195_run.py. The source-change receipt documents Runeberg reference books. Exact replay in this checkout: ct1195_audit.py. Historical outputs are never overwritten.'))
- monitors=[json.loads(l) for base in (G,R) if (base/'CHILDREN1195.jsonl').exists() for l in (base/'CHILDREN1195.jsonl').read_text().splitlines()];stats=dict(calls=len(monitors),reasons=dict(collections.Counter(m['reason'] for m in monitors)),all_reaped=all(m['reaped'] for m in monitors),peak_rss_MiB=max(m['peak_rss_bytes'] for m in monitors)/2**20,max_consecutive_monitor_faults=max(m['max_consecutive_faults'] for m in monitors))
+ monitors=[json.loads(l) for base in (G,R) if (base/'CHILDREN1195.jsonl').exists() for l in (base/'CHILDREN1195.jsonl').read_text().splitlines()]
+ if (R/'SUPERVISOR_REPAIR1195.json').exists():
+  affected=read(R/'SUPERVISOR_REPAIR1195.json')['affected_call']['monitor']
+  if not any(m.get('tag')==affected['tag'] for m in monitors):monitors.append(affected)
+ stats=dict(calls=len(monitors),reasons=dict(collections.Counter(m['reason'] for m in monitors)),all_reaped=all(m['reaped'] for m in monitors),peak_rss_MiB=max(m['peak_rss_bytes'] for m in monitors)/2**20,max_consecutive_monitor_faults=max(m['max_consecutive_faults'] for m in monitors))
  write(R/'SUPERVISOR1195.json',stats)
  readable=bool(menu.get('readable') or census.get('readable'));frontiers=[]
  for q in pilot.get('rows',[]):
@@ -79,7 +83,7 @@ No readable Eye text appeared, and the next task is to share proved constraints 
 <!-- END_DAILY_STEP1195 -->
 
 '''
- ledger=ROOT/'notes/IDEAS.md';body=ledger.read_text();marker='<!-- BEGIN_DAILY_STEP1195 -->'
+ ledger=ROOT/'notes/IDEAS.md';body=ledger.read_bytes().decode('utf8');marker='<!-- BEGIN_DAILY_STEP1195 -->'
  if marker in body:body=body[:body.index(marker)]+body[body.index('<!-- END_DAILY_STEP1195 -->')+len('<!-- END_DAILY_STEP1195 -->'):].lstrip('\n')
  table=f'''\n\n<!-- CRIBTREE1195_ROWS -->
 |Step|Hypothesis|Expected observation|Test|Result|Numerical receipt|
@@ -89,7 +93,12 @@ No readable Eye text appeared, and the next task is to share proved constraints 
 |1195 menu|Remaining authored G12 projections give legal Eye keys above unigram decoys.|Real SAT at least2 above decoy SAT.|Two fresh64-entry power checks;equal interleaved literal menu.|{'SIGNAL' if readable else 'NOTHING'}: {menu.get('status')};readable {readable}.|{menu.get('counts',{})};evaluated {menu.get('evaluated_each',0)} each;power {power.get('status')}.|
 Detailed evidence: [CRIBTREE](CRIBTREE_20261108.md).\n'''
  if '<!-- CRIBTREE1195_ROWS -->' not in body:body+=table
- ledger.write_text(daily+body)
+ ledger.write_bytes((daily+body).encode('utf8'))
+ folded=[];final_ledger=ledger.read_bytes()
+ for line in (R/'FOLDS1195.jsonl').read_text().splitlines():
+  for ent in json.loads(line)['files']:
+   marker=f'\n\n<!-- FOLDED1195 {Path(ent["path"]).name} {ent["sha256"]} -->\n'.encode();pos=final_ledger.index(marker)+len(marker);payload=final_ledger[pos:pos+ent['bytes']];assert hashlib.sha256(payload).hexdigest()==ent['sha256'];folded.append(ent)
+ write(R/'FOLD_BYTE_AUDIT1195.json',dict(status='PASS',files=folded,method='Final saved ledger byte slices equal each pending source byte count and SHA256, after daily summary insertion.'))
  (ROOT/'README.md').write_text(f'''# Noita Eye Messages
 
 **{'Readable Eye text appeared.' if readable else 'No readable Eye text appeared.'}**
