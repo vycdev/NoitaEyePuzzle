@@ -16,7 +16,7 @@ The prior committed receipt supplies K=50 and 49 per-clock counts; only those ex
 
 K counts equal same-cell glyph pairs at cells0–48, strictly after each pair's fork, excluding transitive public equality cells. All36 fork cells are excluded; seven later forced-different pair-cells remain in the denominator. The independent graph-based replay agrees with the direct union-geometry counter. Distance is t−fork and the six frozen bins are1–4,5–8,9–16,17–24,25–36,37–48.
 
-**Eye K={stat['K']}/{stat['n']}**. **K(d)={stat['bins_K']}**, denominators **{stat['bins_n']}**. Same side **{stat['side']['same_side'][0]}/{stat['side']['same_side'][1]}**, cross side **{stat['side']['cross_side'][0]}/{stat['side']['cross_side'][1]}**. Opening subtrees A={{E1,W1,E2}}, B={{W2,E3,W3,E4,W4,E5}}: {stat['subtree']}. Complete36body-pair counts appear below and in EYE_PROFILE1186.
+**Eye K={stat['K']}/{stat['n']}**. **K(d)={stat['bins_K']}**, denominators **{stat['bins_n']}**. Same side **{stat['side']['same_side'][0]}/{stat['side']['same_side'][1]}**, cross side **{stat['side']['cross_side'][0]}/{stat['side']['cross_side'][1]}**. Opening subtrees A={{E1,W1,E2}}, B={{W2,E3,W3,E4,W4,E5}}: {stat['subtree']}. Against the pooled T0 expectation, bin deficits (expected−observed) are {[round(z,3)for z in ep['T0_deficits'][1:7]]}, side deficits {[round(z,3)for z in ep['T0_deficits'][7:9]]}, and subtree deficits {[round(z,3)for z in ep['T0_deficits'][9:12]]}; these are descriptive allocations of the same total deficit, not independent effects. Complete36body-pair counts appear below and in EYE_PROFILE1186.
 
 PG1400, Great Expectations, and PG11940, Seitsemän veljestä, are disjoint from committed1169–1183source/reservation metadata. They appeared in older October research: “held-out” means disjoint from those specified recent steps. The source is1183's segmented independent word-boundary suffix at each fork with literal shared plaintext opening/mask/copied blocks. It is not nine unedited continuous natural texts. Ciphertext tree/mask agreement in text-dependent families is measured, never conditioned into existence. One book per language limits transfer claims.
 
@@ -64,7 +64,7 @@ The original exposed pilots retain600seconds per call. All outputs in each two-p
   text+=f"|{row['r']}|V1 {row['rung']}|{[g.get('correct')for g in row['grades']]}|{[g['status']for g in row['grades']]}|{[round(o.get('seconds')or 0,3)for o in row['outputs']]}|\n"
  for row in v2['rows']:
   text+=f"|{row['r']}|cached R, same exposed inputs|{[g.get('correct')for g in row['grades']]}|{[g['status']for g in row['grades']]}|{[round(o.get('seconds')or 0,3)for o in row['outputs']]}|\n"
- h=val.get('H',{});hsummary=h.get('status')or dict(H_grades=h.get('H_tau_supplied_naming_hidden'),AF_and_tau_supplied_grades=h.get('AF_and_tau_supplied_naming_hidden'),interpretation=h.get('interpretation'))
+ h=val.get('H',{});hsummary=h.get('status')or dict(H_grades=h.get('H_tau_supplied_naming_hidden'),AF_and_tau_supplied_grades=h.get('AF_and_tau_supplied_naming_hidden'),AF_and_naming_supplied_grades=h.get('AF_and_naming_supplied_tau_hidden'),interpretation=h.get('interpretation'))
  text+=f'''
 The final engine caches affine source coordinates and exact full-source unary masks by body/phase; its domains, paid-key menu and inner branch order are unchanged. In first-death mode it first attempts full legality, then spends the remaining same cap locating the exact boundary. A completed full UNSAT proof remains valid when boundary localization caps; its first-death cell and rank remain UNKNOWN. The original binary/source and every original result are preserved. Cached replay is exposed development, giving no fresh gate credit.
 
@@ -93,8 +93,9 @@ Synthetic matched nulls retain first49glyphs and eachbodyhistogram while indepen
 |---|---|---|---|---|
 '''
  for x in death['rows']:text+=f"|{x['label']}|{x.get('status')}|{x.get('first_death_cell')}|{x.get('solved_horizon')}|{x.get('seconds')}|\n"
- text+='\n## Complete body-pair accounting\n\n|Pair|K / eligible cells|\n|---|---|\n'
- for k,(v,n)in stat['body_pair'].items():text+=f'|{k}|{v}/{n}|\n'
+ pairs=read(R/'PAIR_BANDS1186.json')['bands']
+ text+='\n## Complete body-pair accounting\n\nSupplementary per-pair bands reuse exactly the original200main draws per family/language; all regenerated aggregate features agree. They do not alter the classifier, r-selection or primary12feature profile verdicts. Full bands for every family are in PAIR_BANDS1186.json.\n\n|Pair|K / eligible cells|T0 EN/FI band|Selected M1 EN/FI band|Pooled T0 deficit|\n|---|---|---|---|---|\n'
+ for k,(v,n)in stat['body_pair'].items():text+=f"|{k}|{v}/{n}|{interval(pairs['T0']['EN'][k])} / {interval(pairs['T0']['FI'][k])}|{interval(pairs['M1-'+str(r)]['EN'][k])} / {interval(pairs['M1-'+str(r)]['FI'][k])}|{ep['T0_pair_deficits'][k]:.3f}|\n"
  text+=f'''
 ## Replay, resources and preservation
 

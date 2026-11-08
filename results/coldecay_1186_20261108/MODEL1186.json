@@ -28,6 +28,7 @@
   "clock": "M1 literal encode/replay in owned code",
   "configurations": {
     "2": {
+      "AF_total_paid_bits": 446.5387827019824,
       "alias_semantics": "Identical named-plaintext encoders modulo one arbitrary commonS83 naming, over every legal9-body source text and all legal body offsets. Plaintext-renaming aliases in ciphertext-only observations are equivalence ambiguities, not identical named encoders.",
       "base": "PROUHET13",
       "body_offsets": [
@@ -76,13 +77,13 @@
       ],
       "clock": "phase=(AF base clock+tau[previous letter])modP; BOS0; reset previous letter at every body; no reset at49",
       "counting_caveat": "First-moment paid-key union-count crossover, not a prediction theorem for median first death. Aliases and repeated-symbol conflicts can make the actual horizon much earlier.",
-      "counting_first_death_estimate": 275.6153757302468,
+      "counting_first_death_estimate": 292.28047948604564,
       "development_rationale": "Initial2^28tuple family median170<250. Reallocate late-body offset bits to all nonzero multipliers and all bijective source powers; base family remains included. Selection uses synthetic controls only, before final decoder freeze.",
       "engine": "CPP",
       "family": "M1",
-      "first_moment_crossover": 275.6153757302468,
-      "mechanical_paid_bits": 32.63948203157353,
-      "mechanical_schedules": 6690570240,
+      "first_moment_crossover": 292.28047948604564,
+      "mechanical_paid_bits": 59.63948203157353,
+      "mechanical_schedules": 897993136637214720,
       "multipliers": [
         1,
         2,
@@ -333,9 +334,10 @@
         0,
         1
       ],
-      "total_paid_bits": 446.5387827019824
+      "total_paid_bits": 473.5387827019824
     },
     "3": {
+      "AF_total_paid_bits": 446.5387827019824,
       "alias_semantics": "Identical named-plaintext encoders modulo one arbitrary commonS83 naming, over every legal9-body source text and all legal body offsets. Plaintext-renaming aliases in ciphertext-only observations are equivalence ambiguities, not identical named encoders.",
       "base": "PROUHET13",
       "body_offsets": [
@@ -384,13 +386,13 @@
       ],
       "clock": "phase=(AF base clock+tau[previous letter])modP; BOS0; reset previous letter at every body; no reset at49",
       "counting_caveat": "First-moment paid-key union-count crossover, not a prediction theorem for median first death. Aliases and repeated-symbol conflicts can make the actual horizon much earlier.",
-      "counting_first_death_estimate": 275.6153757302468,
+      "counting_first_death_estimate": 302.0289402538153,
       "development_rationale": "Initial2^28tuple family median170<250. Reallocate late-body offset bits to all nonzero multipliers and all bijective source powers; base family remains included. Selection uses synthetic controls only, before final decoder freeze.",
       "engine": "CPP",
       "family": "M1",
-      "first_moment_crossover": 275.6153757302468,
-      "mechanical_paid_bits": 32.63948203157353,
-      "mechanical_schedules": 6690570240,
+      "first_moment_crossover": 302.0289402538153,
+      "mechanical_paid_bits": 75.43346955104474,
+      "mechanical_schedules": 51019595595272868986880,
       "multipliers": [
         1,
         2,
@@ -642,9 +644,10 @@
         1,
         2
       ],
-      "total_paid_bits": 446.5387827019824
+      "total_paid_bits": 489.33277022145364
     },
     "6": {
+      "AF_total_paid_bits": 446.5387827019824,
       "alias_semantics": "Identical named-plaintext encoders modulo one arbitrary commonS83 naming, over every legal9-body source text and all legal body offsets. Plaintext-renaming aliases in ciphertext-only observations are equivalence ambiguities, not identical named encoders.",
       "base": "PROUHET13",
       "body_offsets": [
@@ -693,13 +696,13 @@
       ],
       "clock": "phase=(AF base clock+tau[previous letter])modP; BOS0; reset previous letter at every body; no reset at49",
       "counting_caveat": "First-moment paid-key union-count crossover, not a prediction theorem for median first death. Aliases and repeated-symbol conflicts can make the actual horizon much earlier.",
-      "counting_first_death_estimate": 275.6153757302468,
+      "counting_first_death_estimate": 318.6940440096142,
       "development_rationale": "Initial2^28tuple family median170<250. Reallocate late-body offset bits to all nonzero multipliers and all bijective source powers; base family remains included. Selection uses synthetic controls only, before final decoder freeze.",
       "engine": "CPP",
       "family": "M1",
-      "first_moment_crossover": 275.6153757302468,
-      "mechanical_paid_bits": 32.63948203157353,
-      "mechanical_schedules": 6690570240,
+      "first_moment_crossover": 318.6940440096142,
+      "mechanical_paid_bits": 102.43346955104474,
+      "mechanical_schedules": 6847734204276332015460695408640,
       "multipliers": [
         1,
         2,
@@ -954,7 +957,8 @@
         4,
         5
       ],
-      "total_paid_bits": 446.5387827019824
+      "total_paid_bits": 516.3327702214536
     }
-  }
+  },
+  "metadata_correction": "Inherited config paid-count labels now include27log2(r); top-levelbits were already correct. No semantic parameter, search, input or completed grade changed."
 }

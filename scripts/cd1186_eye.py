@@ -17,11 +17,11 @@ def random_packet(seed,conditioned=False):
  return [[vals[x]for x in row]for row in cc]
 
 def evaluate_profile(ct):
- x=statistic(ct);assert x['K']==50 and x['n']==1471;card=read(R/'PROFILE_BANDS1186.json');v=features(x);comparison={}
+ x=statistic(ct);assert x['K']==50 and x['n']==1471;card=read(R/'PROFILE_BANDS1186.json');v=features(x);comparison={};pairs=read(R/'PAIR_BANDS1186.json')['bands']
  for f in FAMILIES:
   comparison[f]={}
   for lang,bs in card['bands'][f].items():
-   comparison[f][lang]=dict(K_band=[bs[0]['q005'],bs[0]['q995']],bins_bands=[[b['q005'],b['q995']]for b in bs[1:7]],side_bands=[[b['q005'],b['q995']]for b in bs[7:9]],subtree_bands=[[b['q005'],b['q995']]for b in bs[9:12]],features_outside=[card['feature_order'][j]for j,(z,b)in enumerate(zip(v,bs))if not b['q005']<=z<=b['q995']],K_contains=bs[0]['q005']<=x['K']<=bs[0]['q995'])
+   comparison[f][lang]=dict(K_band=[bs[0]['q005'],bs[0]['q995']],bins_bands=[[b['q005'],b['q995']]for b in bs[1:7]],side_bands=[[b['q005'],b['q995']]for b in bs[7:9]],subtree_bands=[[b['q005'],b['q995']]for b in bs[9:12]],features_outside=[card['feature_order'][j]for j,(z,b)in enumerate(zip(v,bs))if not b['q005']<=z<=b['q995']],K_contains=bs[0]['q005']<=x['K']<=bs[0]['q995'],pair_features_outside=[p for p,(k,n)in x['body_pair'].items()if not pairs[f][lang][p]['q005']<=k<=pairs[f][lang][p]['q995']])
  robust={}
  for arm,langs in card['robustness'].items():
   robust[arm]={lang:dict(K_band=[bs[0]['q005'],bs[0]['q995']],COLUMN_LOW=x['K']<bs[0]['q005'],features_outside=[card['feature_order'][j]for j,(z,b)in enumerate(zip(v,bs))if not b['q005']<=z<=b['q995']],bins_bands=[[b['q005'],b['q995']]for b in bs[1:7]],side_bands=[[b['q005'],b['q995']]for b in bs[7:9]])for lang,bs in langs.items()}
@@ -31,12 +31,18 @@ def evaluate_profile(ct):
   if lo<=x['K']<=hi:
    vals=np.array(sum([read(G/f'outputs/profile_{f}_{lang}.json')['features']for lang in('EN','FI')],[]));mu=vals[:,1:7].mean(0);sd=vals[:,1:7].std(0).clip(1);distance=float((((np.array(x['bins_K'])-mu)/sd)**2).sum());candidates.append((distance,r))
  powered=read(R/'POWER1186.json')['powered'];rstar=min(candidates)[1]if candidates and powered else 3
- o=dict(statistic=x,comparison=comparison,robustness=robust,rstar=rstar,r_candidates=[dict(distance=d,r=r)for d,r in sorted(candidates)],profile_power=powered,scope='Descriptive simultaneous marginal-band comparison; not a joint calibrated p-value or universal family exclusion.')
+ t0means=np.mean([[b['mean']for b in card['bands']['T0'][lg]]for lg in('EN','FI')],axis=0);deficits=(t0means-np.array(v)).tolist();pair_deficits={p:sum(pairs['T0'][lg][p]['mean']for lg in('EN','FI'))/2-k for p,(k,n)in x['body_pair'].items()}
+ o=dict(statistic=x,T0_expected_features=t0means.tolist(),T0_deficits=deficits,T0_pair_deficits=pair_deficits,comparison=comparison,robustness=robust,rstar=rstar,r_candidates=[dict(distance=d,r=r)for d,r in sorted(candidates)],profile_power=powered,scope='Descriptive simultaneous marginal-band comparison; not a joint calibrated p-value or universal family exclusion.')
  write(R/'EYE_PROFILE1186.json',o);return o
 
 def main():
  clock('stage3_before');f=read(R/'FREEZE1186.json');freeze_head=subprocess.check_output(['git','rev-parse','HEAD'],text=True).strip();assert subprocess.check_output(['git','status','--porcelain','--',str(R/'FREEZE1186.json')],text=True).strip()==''
  for p in f['code']:assert pin(ROOT/p['path'])==p,('FREEZE_DRIFT',p['path'])
+ assert pin(G/'cd1186_solver')==f['binary']
+ for name in('profile','power','model','aliases','pilots','pair_bands','sources','readability'):
+  x=f[name];assert pin(ROOT/x['path'])==x,('FROZEN_RECEIPT_DRIFT',name)
+ for x in f['inherited_pins']+f['source_files']+f['readability_files']+[z['input']for z in f['comparison_inputs']+f['diagnostic_inputs']]:assert pin(ROOT/x['path'])==x,('FROZEN_INPUT_DRIFT',x['path'])
+
  subprocess.run(['git','fetch','origin','main'],check=True)
  assert subprocess.run(['git','merge-base','--is-ancestor',freeze_head,'origin/main']).returncode==0
  # Only authorized cached1179packet, same as1183. Resolve exact path from

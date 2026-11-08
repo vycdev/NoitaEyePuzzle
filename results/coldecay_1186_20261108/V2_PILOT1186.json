@@ -1,0 +1,211 @@
+{
+  "V1_binary": {
+    "bytes": 137248,
+    "path": "generated/cd1186/pinned/cd1186_solver_v1",
+    "sha256": "112642e6d1f60e8cb86595239ae7fa3a778add287d21324415442326159f9332"
+  },
+  "V2_binary": {
+    "bytes": 137648,
+    "path": "generated/cd1186/cd1186_solver",
+    "sha256": "6bfdc93d9b4cf7a43a280a99a5c5e86485fd9fedab6eb45f0229667572549e44"
+  },
+  "change": "Cache affine source coordinates and exact full-source unary masks by body and phase; identical domains, inner order and model; first-death mode first proves full legality then uses remaining cap for exact boundary; a capped boundary retains a completed full UNSAT proof.",
+  "exposed_same_inputs": true,
+  "fresh_gate_credit": false,
+  "rows": [
+    {
+      "grades": [
+        {
+          "correct": 1027,
+          "equivalent": true,
+          "exact": true,
+          "gate_success": true,
+          "status": "SAT"
+        },
+        {
+          "correct": 1027,
+          "equivalent": true,
+          "exact": true,
+          "gate_success": true,
+          "status": "SAT"
+        }
+      ],
+      "outputs": [
+        {
+          "branches": 1028,
+          "complete": true,
+          "global_settings": 2122486,
+          "memo_hits": 0,
+          "monitor": {
+            "bytes": 662,
+            "path": "generated/cd1186/logs/v2_pilot_R_r2_0.monitor.json",
+            "sha256": "148591440cb4acbb0b39272ea199816c1557e060ce8695f7d1e989e999ad3259"
+          },
+          "nodes": 10,
+          "output": {
+            "bytes": 3263,
+            "path": "generated/cd1186/outputs/v2_pilot_R_r2_0.json",
+            "sha256": "d1b4a9f43694a4327762ce4ca20df58300f7e512dd624d3431a4e28061a73587"
+          },
+          "relaxation_survivors": 1,
+          "seconds": 31.68497825,
+          "solved_horizon": 1027,
+          "status": "SAT"
+        },
+        {
+          "branches": 1028,
+          "complete": true,
+          "global_settings": 2738108,
+          "memo_hits": 0,
+          "monitor": {
+            "bytes": 662,
+            "path": "generated/cd1186/logs/v2_pilot_R_r2_1.monitor.json",
+            "sha256": "d48ac9c4a1711948ce2d410ac75ee89d90eeaf79b8e96ecbe45d7196b37f7257"
+          },
+          "nodes": 10,
+          "output": {
+            "bytes": 3324,
+            "path": "generated/cd1186/outputs/v2_pilot_R_r2_1.json",
+            "sha256": "03be16eed13b1c878d48e18e4ca0da3186e6fd25477024a5c29b94aca12559ec"
+          },
+          "relaxation_survivors": 1,
+          "seconds": 51.703564625,
+          "solved_horizon": 1027,
+          "status": "SAT"
+        }
+      ],
+      "r": 2
+    },
+    {
+      "grades": [
+        {
+          "correct": 1027,
+          "equivalent": true,
+          "exact": true,
+          "gate_success": true,
+          "status": "SAT"
+        },
+        {
+          "correct": 1027,
+          "equivalent": true,
+          "exact": true,
+          "gate_success": true,
+          "status": "SAT"
+        }
+      ],
+      "outputs": [
+        {
+          "branches": 1176,
+          "complete": true,
+          "global_settings": 2122486,
+          "memo_hits": 0,
+          "monitor": {
+            "bytes": 663,
+            "path": "generated/cd1186/logs/v2_pilot_R_r3_0.monitor.json",
+            "sha256": "9116ddbc64fe170c8221aca014805bd9b22af41df72a23647ea7e4dfb017135e"
+          },
+          "nodes": 3442149,
+          "output": {
+            "bytes": 3275,
+            "path": "generated/cd1186/outputs/v2_pilot_R_r3_0.json",
+            "sha256": "676e8923bf5b3d0ac2c8b13686ee235b93ee9d54843dfdaa04803e71c428ee39"
+          },
+          "relaxation_survivors": 495822,
+          "seconds": 161.030742291,
+          "solved_horizon": 1027,
+          "status": "SAT"
+        },
+        {
+          "branches": 46196,
+          "complete": true,
+          "global_settings": 2738108,
+          "memo_hits": 0,
+          "monitor": {
+            "bytes": 663,
+            "path": "generated/cd1186/logs/v2_pilot_R_r3_1.monitor.json",
+            "sha256": "a0fcd2b42c261db3e93639cd4ce2e99d51ce633e7ebc04f6902bc89f6ecb4740"
+          },
+          "nodes": 13407142,
+          "output": {
+            "bytes": 3338,
+            "path": "generated/cd1186/outputs/v2_pilot_R_r3_1.json",
+            "sha256": "093a8ba5c9bac52c431160098b45838a4f3327fe893c29f595d45ca9ecd1ac3c"
+          },
+          "relaxation_survivors": 1460996,
+          "seconds": 450.329212875,
+          "solved_horizon": 1027,
+          "status": "SAT"
+        }
+      ],
+      "r": 3
+    },
+    {
+      "grades": [
+        {
+          "correct": null,
+          "equivalent": false,
+          "exact": false,
+          "gate_success": false,
+          "status": "CAPPED"
+        },
+        {
+          "correct": null,
+          "equivalent": false,
+          "exact": false,
+          "gate_success": false,
+          "status": "CAPPED"
+        }
+      ],
+      "outputs": [
+        {
+          "branches": 177408,
+          "complete": false,
+          "global_settings": 1,
+          "memo_hits": 0,
+          "monitor": {
+            "bytes": 663,
+            "path": "generated/cd1186/logs/v2_pilot_R_r6_0.monitor.json",
+            "sha256": "21bb8b95f85ee66705c58048598a536a202803af274c3e54ae8317ed65ee0325"
+          },
+          "nodes": 10,
+          "output": {
+            "bytes": 168,
+            "path": "generated/cd1186/outputs/v2_pilot_R_r6_0.json",
+            "sha256": "2b77d6ceb4b20eb279bac6882907a6d61d3b9750d137826437ea33fe5f805291"
+          },
+          "relaxation_survivors": 1,
+          "seconds": 600.079210125,
+          "solved_horizon": 0,
+          "status": "CAPPED"
+        },
+        {
+          "branches": 155904,
+          "complete": false,
+          "global_settings": 1,
+          "memo_hits": 0,
+          "monitor": {
+            "bytes": 663,
+            "path": "generated/cd1186/logs/v2_pilot_R_r6_1.monitor.json",
+            "sha256": "cddb753a0c4b2ceca30d4c22eafbe6bbed808a0f953a09f7ba73b8c9bf5606a8"
+          },
+          "nodes": 10,
+          "output": {
+            "bytes": 168,
+            "path": "generated/cd1186/outputs/v2_pilot_R_r6_1.json",
+            "sha256": "20ce4a9fedeff2cfdac0c235fda55b67305ff5942564c382b2b516d204b8a5d0"
+          },
+          "relaxation_survivors": 1,
+          "seconds": 600.013457167,
+          "solved_horizon": 0,
+          "status": "CAPPED"
+        }
+      ],
+      "r": 6
+    }
+  ],
+  "selftest": {
+    "bytes": 1105,
+    "path": "generated/cd1186/outputs/selftest_v2.json",
+    "sha256": "6e15f826be2b3243195b64c972df6325a261db1c2ea33967cd3ed4b09f3d13a9"
+  }
+}

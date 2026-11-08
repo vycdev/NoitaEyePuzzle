@@ -7,6 +7,11 @@ def null_grade(o,cfg,ct):
  from cd1186_readability import score
  s=score(o['plaintext']);return dict(success=not s['accepted_v3'],readable=s['accepted_v3'],score=s)
 
+def diagnostic_spec(kind,r,i,spec):
+ path=G/f'inputs/diagnostic_packet_{kind}_r{r}_{i}.json';assert read(path)==spec
+ frozen=next(x['input']for x in read(R/'FREEZE1186.json')['diagnostic_inputs']if x['kind']==kind and x['r']==r and x['plant']==i);assert pin(path)==frozen
+ return spec
+
 def diagnose_H(r):
  pilot=read(R/'PILOT1186.json');rr=next(x for x in pilot['rows']if x['r']==r and x['rung']=='R')
  if all(x.get('exact',False)for x in rr['grades']):return dict(status='NOT_NEEDED_R_EXACT')
@@ -14,13 +19,17 @@ def diagnose_H(r):
  for i,p in enumerate(pp):
   a=read(ROOT/p['answer']['path']);given.append(a)
   if(dt.datetime.now(dt.timezone.utc)-START).total_seconds()+610>8400:out.append(dict(status='UNRUN_TIME_LIMIT'));continue
-  out.append(call(dict(config=config(r),ct=a['ciphertext'],tau=a['key']['tau']),600,f'H_r{r}_{i}'))
+  out.append(call(diagnostic_spec('H',r,i,dict(config=config(r),ct=a['ciphertext'],tau=a['key']['tau'])),600,f'H_r{r}_{i}'))
  write(R/'H_OUTPUT_SEAL1186.json',dict(outputs=out,both_sealed_before_grading=True));gs=[grade(o,a)for o,a in zip(out,given)];diagnostics=[]
  for i,a in enumerate(given):
   if gs[i]['exact']:continue
-  if(dt.datetime.now(dt.timezone.utc)-START).total_seconds()+130>8400:diagnostics.append(dict(status='UNRUN_TIME_LIMIT'));continue
-  o=call(dict(config=config(r),ct=a['ciphertext'],supplied=a['key'],tau=a['key']['tau']),120,f'G_H_r{r}_{i}');diagnostics.append(grade(o,a)|dict(output=o.get('output')))
- result=dict(H_tau_supplied_naming_hidden=gs,outputs=out,AF_and_tau_supplied_naming_hidden=diagnostics,interpretation='H success with R failure isolates added reusable-tau search cost within this exposure. H capped remains UNKNOWN; exact G_H shows naming can be solved with AF coordinates andtau supplied, so joint mechanical enumeration/search is the remaining practical bottleneck, not a proof of complexity.')
+  if(dt.datetime.now(dt.timezone.utc)-START).total_seconds()+130>8400:diagnostics.append(dict(plant=i,status='UNRUN_TIME_LIMIT'));continue
+  o=call(diagnostic_spec('G_H',r,i,dict(config=config(r),ct=a['ciphertext'],supplied={k:v for k,v in a['key'].items()if k!='tau'},tau=a['key']['tau'])),120,f'G_H_r{r}_{i}');diagnostics.append(grade(o,a)|dict(plant=i,output=o.get('output')))
+ name_given=[]
+ for i,a in enumerate(given):
+  if(dt.datetime.now(dt.timezone.utc)-START).total_seconds()+130>8400:name_given.append(dict(plant=i,status='UNRUN_TIME_LIMIT'));continue
+  o=call(diagnostic_spec('G_N',r,i,dict(config=config(r),ct=a['ciphertext'],supplied={k:v for k,v in a['key'].items()if k!='tau'},sigma=a['sigma'])),120,f'G_N_r{r}_{i}');name_given.append(grade(o,a)|dict(plant=i,output=o.get('output')))
+ result=dict(AF_and_naming_supplied_tau_hidden=name_given,H_tau_supplied_naming_hidden=gs,outputs=out,AF_and_tau_supplied_naming_hidden=diagnostics,interpretation='H success with R failure isolates added reusable-tau search cost within this exposure. H capped remains UNKNOWN; exact G_H shows naming can be solved with AF coordinates andtau supplied, so joint mechanical enumeration/search is the remaining practical bottleneck, not a proof of complexity. G_N supplies AF plus naming and hides tau, with the same120s component cap as G_H; paired outcomes separate naming-only from tau-only difficulty conditional on true AF coordinates.')
  write(R/'H_DIAGNOSIS1186.json',result);return result
 
 def selected_validation(r,powered):
