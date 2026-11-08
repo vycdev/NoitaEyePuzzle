@@ -1,0 +1,26 @@
+{
+  "before_calls": true,
+  "code": {
+    "bytes": 4701,
+    "path": "scripts/m103_1187_round2_nullscreens.py",
+    "sha256": "1d44243e49d64aa1732e76d72a735399f6721e030f213cee43b0c3a26a838a83"
+  },
+  "column_seeds": "Original 100 EN/FI cohort, paired commuting charts; no fresh replication credit",
+  "names": [
+    "SOW_RETURN",
+    "ROUTE_RELEASE",
+    "CABLE_TUCK",
+    "GRAIN_RETURN",
+    "SPELL_SUSTAIN",
+    "DUPLEX_ECHO"
+  ],
+  "null_seeds": "1187690000+100*design_index+i, i=0..3",
+  "parent_law": {
+    "bytes": 2653,
+    "path": "scripts/m103_1187_null.py",
+    "sha256": "cdd25e23dd2feca0f62585700a8a1b6a20d429963773b0be5b298a82dd9659a3"
+  },
+  "point_cap": 60,
+  "rule": "Any structural/copy/column screen passed by its matched null is UNINFORMATIVE. Null construction caps stay CAP. Original results remain immutable.",
+  "workers": 2
+}
