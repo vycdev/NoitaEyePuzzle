@@ -1,0 +1,36 @@
+{
+  "utc": "2026-11-08T12:36:40.335800+00:00",
+  "status": "PASS",
+  "start_checkpoint_kill_resume": true,
+  "kill": "SIGTERM to the exact owned job PID; bounded native call completed before graceful checkpoint exit",
+  "abrupt_kill": "SIGKILL to the exact owned controller PID during eye_real stand-in; resume consumes its original watchdog receipt without another launch",
+  "abrupt_kill_resume": true,
+  "receipt_already_present_at_abrupt_kill": false,
+  "completed_before_abrupt_kill": 8,
+  "standin_case_launches": 1,
+  "completed_before_stop": 1,
+  "completed_after_resume": 13,
+  "completed_seals_unchanged": true,
+  "all_native_children_reaped": true,
+  "Eye_imports": 0,
+  "smoke_gate_result": "PASS",
+  "not_actual_owner_gate": true,
+  "seconds": 228.29117891698843,
+  "peak_controller_rss_bytes": 55099392,
+  "libproc_controller_samples": 578,
+  "protocol": {
+    "path": "results/colred_1197_20261108/REQUEST_DRAFT_1197.json",
+    "bytes": 14318,
+    "sha256": "f9a6dcd10ee314afc5e0f1b7d853158920887d37d97df35a2a4d4266e91b57fd"
+  },
+  "log": {
+    "path": "generated/cr1197/logs/longjob_smoke.log",
+    "bytes": 1834,
+    "sha256": "94f48894be5bf4e77ecac5f04c98af3d3efc55440dd49df89f1ca068a28d8a1f"
+  },
+  "state": {
+    "path": "generated/cr1197/longjob_smoke/state.json",
+    "bytes": 16893,
+    "sha256": "523cc32c1670c3d46fcbcb80261ebcc14330ba83671f097fba5c473c577be1cb"
+  }
+}
