@@ -1,5 +1,20 @@
 """Readable final note from compact receipts; no research computations."""
 from m104_1193_common import *
+def polish(text):
+ replacements={
+ 'checks2160 entries,19440 body strings,77760 tree pairs,9720 paired body histograms and8640 segment histograms':'checks 2,160 entries, 19,440 body strings, 77,760 tree pairs, 9,720 paired body histograms and 8,640 segment histograms',
+ ';514candidate':'; 514 candidate','follows1186':'follows 1186','accessible1180–1192reservations':'accessible 1180–1192 reservations','unread1190/1192metadata':'unread 1190/1192 metadata',
+ 'at30 seconds':'at 30 seconds',';0/4returned':'; 0/4 returned','among15matched':'among 15 matched','Decoys:0SAT,19sound-prefilter UNSAT,41CAPPED,0UNRUN':'Decoys: 0 SAT, 19 sound-prefilter UNSAT, 41 CAPPED, 0 UNRUN',
+ 'initial45full':'initial 45 full','at1575outer-cap':'at 1,575 outer-cap','plus30 seconds':'plus 30 seconds','the2100second':'the 2,100-second','was1412.142 seconds':'was 1,412.142 seconds','complete60second':'complete 60-second','required2925more':'required 2,925 more',
+ 'inherited1186M1-6C12owner':'inherited 1186 M1-6 C12 owner','PASS4/4at120':'PASS 4/4 at 120','next131 surviving':'next 131 surviving','inherited30second':'inherited 30-second',
+ 'Four959parent-null':'Four parent-null packets from the validated 959 builder','packets from the validated 959 builder packets':'packets from the validated 959 builder',
+ 'fixed1800second M1-3Rcall':'fixed 1,800-second M1-3 R call','the195 minute':'the 195-minute','the1810second':'the 1,810-second',
+ 'passes 1 returned keys/1027 cells and all5 planted witnesses':'passes one returned key / 1,027 cells and all five planted witnesses','All325 monitored':'All 325 monitored','recovery is1027/1027and':'recovery is 1,027/1,027 and','and6 GiB':'and 6 GiB','18.000calls×cap hours':'18.000 calls × cap hours','max21 hours':'max 21 hours',
+ 'step1193pending':'step1193 pending','generated/m104_1193storage':'generated/m104_1193/ storage','answer,1190/1192output':'answer, 1190/1192 output','at60 seconds':'at 60 seconds'
+ }
+ for a,b in replacements.items():text=text.replace(a,b)
+ return text
+
 def write_note():
  b=read(R/'BANK_CHECK1193.json');p=read(R/'MENU_POWER1193.json');n=read(R/'NEW1193.json');l=read(R/'LEGACY1193.json');r=read(R/'RESOURCES1193.json');replay=read(R/'REPLAY1193.json');draft=read(R/'REQUEST_DRAFT_1193_READY.json');access=read(R/'EYE_ACCESS1193.json');now=dt.datetime.now(dt.timezone.utc)
  alert=read(R/'ALERT1193.json')if(R/'ALERT1193.json').exists()else None
@@ -16,4 +31,4 @@ def write_note():
  for a,z in [('of210','of 210'),('Marathons68,97,102or103','Marathons 68, 97, 102 or 103'),('cached1172/1179/1189banks','cached 1172/1179/1189 banks'),('forbidden1190/1192outputs','forbidden 1190/1192 outputs'),('all36public C12forks','all 36 public C12 forks'),('published1189cell4inequality','published 1189 cell-4 inequality'),('all64menu entries','all 64 menu entries'),('all60decoys','all 60 decoys'),('131surviving LEGACY','131 surviving LEGACY'),('in1189order','in 1189 order'),('exposed1189Finnish','exposed 1189 Finnish'),('allLEGACYcalls','all LEGACY calls')]:text=text.replace(a,z)
  for unit in ('seconds','entries','body strings','tree pairs','paired body','segment histograms','cells','planted witnesses','monitored children','remaining full','hours','minute','MiB','GiB'):
   text=re.sub(r'([0-9])(?='+re.escape(unit)+r')',r'\1 ',text)
- (ROOT/'notes/MARATHON104_20261108.md').write_text(text)
+ (ROOT/'notes/MARATHON104_20261108.md').write_text(polish(text))
