@@ -6,12 +6,16 @@ Start 2026-11-08T23:10:02+00:00; deadline 2026-11-09T03:10:02+00:00. UTC elapsed
 
 The frozen 1208 source, model, skeleton, native binaries, serializer, search order, 1,800-second gate caps, selector, null law and owner decision rule are unchanged. This driver redirects only artifact locations, deadline/logging and checkpoints; it invokes the frozen generate/gate functions. The old GATE1208 NOT_RUN_TIME_LIMIT receipt is preserved. The copied freeze files retain their bytes. All eight raw gate outputs are sealed before opening answers; input/answer separation is procedural under one executor, not operating-system isolation. Language enters only the frozen selector after sealing.
 
-Gate: **NOT_RUN**.
+Gate: **PASS**.
 
 |Plant|Language|Correct / 1027|Native seconds|Status|
 |---|---|---:|---:|---|
+|0|EN|1027|124.547|SAT|
+|1|EN|1027|236.741|SAT|
+|2|FI|1027|603.653|SAT|
+|3|FI|1027|185.741|SAT|
 
-Gate nulls: [].
+Gate nulls: [{"readable": false, "status": "UNSAT"}, {"readable": false, "status": "UNSAT"}, {"readable": false, "status": "UNSAT"}, {"readable": false, "status": "UNSAT"}].
 
 Eye: **NOT_RUN**. No Eye bytes read before a passing gate and pushed FREEZE1212.
 
