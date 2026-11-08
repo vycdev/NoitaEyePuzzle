@@ -51,7 +51,7 @@ def checkpoint(label):
   subprocess.run(['git','-c','pack.threads=1','pull','--rebase','origin','main'],check=True)
  raise RuntimeError('Push retry limit')
 def fold():
- subprocess.run(['git','fetch','origin','main'],check=True)
+ subprocess.run(['git','-c','pack.threads=1','fetch','origin','main'],check=True)
  paths=subprocess.check_output(['git','ls-tree','-r','--name-only','origin/main','notes/pending'],text=True).splitlines()
  for p in paths:
   if p.endswith('_IDEAS_ROWS.md') and not (ROOT/p).exists():

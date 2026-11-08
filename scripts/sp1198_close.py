@@ -14,7 +14,7 @@ def main():
  timings=[]
  for p in (G/'outputs').glob('nogood_plant*.json.events.jsonl'):timings += [json.loads(l)['seconds'] for l in p.read_text().splitlines()]
  timings.sort();med=statistics.median(timings) if timings else None;p95=timings[min(len(timings)-1,int(.95*len(timings)))] if timings else None
- old=read(ROOT/'results/cribtree_1195_20261108/PILOT1195.json');baseline=[dict(tag=r['tag'],depth=l['depth'],median_seconds=l['median_seconds']) for r in old['rows'] for l in r['state']['levels'] if l['median_seconds'] is not None];write(R/'SPEED1198.json',dict(S_median=med,S_p95=p95,S_nodes=len(timings),baseline1195=baseline,comparison='Node wall time from native committed unit-prefix events, including fixed-point work and conflict minimisation.1195includes timed fresh solver calls and bounded search; these are end-to-end node costs, not identical search work.'))
+ old=read(ROOT/'results/cribtree_1195_20261108/PILOT1195.json');baseline=[dict(tag=r['tag'],depth=l['depth'],median_seconds=l['median_seconds']) for r in old['rows'] for l in r['state']['levels'] if l['median_seconds'] is not None];write(R/'SPEED1198.json',dict(S_median=med,S_p95=p95,S_nodes=len(timings),baseline1195=baseline,comparison='Native unit-prefix extension event time includes child fixed-point work and conflict minimisation, excludes parent traversal/restoration and process startup.1195includes the full fresh solver call and bounded search. Different work; no equal-effort speedup claim.'))
  nexttask='Develop incrementally maintained cell supports and indexed nogood lookup for the LP opening census, with exact split-run controls before fresh no-hint power testing.'
  now=dt.datetime.now(dt.timezone.utc);unused=(DEADLINE-now).total_seconds()/60
  text=f'''# SIBPROP — step1198, lane1
@@ -39,7 +39,7 @@ Twelve fresh reduced reset-spanning puzzles match independent brute-force full-p
 
 The first breadth-first collection reached only86distinct nogoods, so the required200-sample control was initially incomplete. CONTROL_REPAIR1198 preserves that receipt and the one bounded repair: fresh controls and random synthetic chunk traversal. The repaired collection supplies200sampled nogoods, each independently UNSAT under unchanged A; a cap receives the prescribed300s retry and never counts as proof. Re-proof receipts preserve all outputs.
 
-Breadth-first committed unit-node timing (same fixed-point core, before the insufficient-sample collection repair): median **{med:.6f}s**,95th percentile **{p95:.6f}s** over **{len(timings)}** unit nodes.1195plant medians ranged1.198–5.174s in its initial depth profiles and near5s at most later levels. SPEED1198 has every reference median. This is end-to-end node speed with different bounded work, not a claim of equal search effort.
+Breadth-first committed unit-node timing (same fixed-point core, before the insufficient-sample collection repair): median **{med:.6f}s**,95th percentile **{p95:.6f}s** over **{len(timings)}** unit nodes.1195plant medians ranged1.198–5.174s in its initial depth profiles and near5s at most later levels. SPEED1198 has every reference median. S extension events exclude parent traversal/restoration and process startup;1195medians include full fresh calls and search. This is a practical timing comparison with different work, not an equal-effort speedup claim.
 
 ## Equal-time synthetic pilot and gate
 
