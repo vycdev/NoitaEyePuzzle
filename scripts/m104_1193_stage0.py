@@ -20,7 +20,7 @@ def main():
  for p in meta:
   x=read(ROOT/p);bs=bookids(x);used.update(bs);rows.append(dict(pin=pin(p),books=sorted(bs)))
  print('USED_BOOKS',sorted(used),flush=True)
- books=[dict(book=145,language='EN'),dict(book=11170,language='FI'),dict(book=219,language='EN',role='ranking_training')]
+ books=[dict(book=145,language='EN'),dict(book=10481,language='FI'),dict(book=219,language='EN',role='ranking_training')]
  assert all(x['book']not in used for x in books),('choose fresh book',used)
  write(R/'RESERVATIONS1193.json',dict(books=books,power_plants=list(range(1193500000,1193500004)),decoys_start=1193550000,parent_nulls=list(range(1193300000,1193300004)),random_start=1193600000,metadata=rows,forbidden_metadata_not_read=[1190,1192],freshness_scope='All accessible committed1180-1192reservation metadata except expressly forbidden1190/1192outputs. Their disjointness cannot be certified under the no-read rule; selected IDs are prospectively reserved here.'))
  old=ROOT/'results/coldecay_1186_20261108';prior=ROOT/'results/m1gate_1189_20261108'

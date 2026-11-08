@@ -19,7 +19,7 @@ class Corpus:
  def __init__(self,lang,mode='A27'):
   self.rows=[];self.abc='abcdefghijklmnopqrstuvwxyzåäö 'if mode=='A30'else ABC if mode!='A26'else ABC[:26]
   for x in read(R/'SOURCES1193.json')['books']:
-   if x['language']!=lang:continue
+   if x['language']!=lang or x.get('role')=='ranking_training':continue
    body=(ROOT/x['body']['path']).read_text().lower()
    if mode=='A30':txt=re.sub('[^a-zåäö]+',' ',unicodedata.normalize('NFC',body)).strip()
    else:txt=re.sub('[^a-z]+',' ',unicodedata.normalize('NFKD',body).encode('ascii','ignore').decode()).strip()
