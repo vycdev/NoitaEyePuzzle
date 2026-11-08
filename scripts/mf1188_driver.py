@@ -10,6 +10,6 @@ if __name__=='__main__':
   binary=ROOT/'generated/bk1184/bk1184_solver'
  else:
   txt=f"{m['n']} {m['A']} {B} 0 {m['P']} {x['seconds']} {x.get('lookahead',2)} {int(x.get('first_death',False))} {int(x.get('enumerate',False))} {int(x.get('noninjective_mutant',False))} {int(x.get('hmutant',False))} {m.get('K',2)} {m.get('reset',49)} {int(x.get('mutant',False))} {x.get('resetfault',0)} {x.get('hybrid',0)}\n"+vec(x.get('prior',[]))
-  binary=G/'mf1188_solver'
+  binary=G/('mf1188_probe' if x.get('first_death') and (G/'mf1188_probe').exists() else 'mf1188_solver')
  txt+=rows(ct)+rows(cr)+vec(x.get('sigma',[]))+vec(x.get('h',[]))+vec(m['align'][:B])+''.join(vec(j) for b in m['maps'][:B] for p in b for j in p)
  p=G/'tmp'/(Path(sys.argv[1]).stem+'.txt');p.write_text(txt);os.execv(str(binary),[str(binary),str(p),sys.argv[2]])
