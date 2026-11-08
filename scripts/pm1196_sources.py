@@ -16,10 +16,10 @@ def fetch():
 
 @lru_cache(None)
 class Corpus:
- def __init__(self,lang,mode='A27'):
+ def __init__(self,lang,mode='A27',book=None):
   self.rows=[];self.abc='abcdefghijklmnopqrstuvwxyzåäö 'if mode=='A30'else ABC if mode!='A26'else ABC[:26]
   for x in read(R/'SOURCES1196.json')['books']:
-   if x['language']!=lang:continue
+   if x['language']!=lang or (book is not None and x['book']!=book):continue
    body=(ROOT/x['body']['path']).read_text().lower()
    if mode=='A30':txt=re.sub('[^a-zåäö]+',' ',unicodedata.normalize('NFC',body)).strip()
    else:txt=re.sub('[^a-z]+',' ',unicodedata.normalize('NFKD',body).encode('ascii','ignore').decode()).strip()
@@ -31,8 +31,8 @@ class Corpus:
  def draw(self,rng,n):
   bid,txt,ss=rng.choice(self.rows);off=rng.choice(ss);return txt[off:off+n],dict(book=bid,offset=off,length=n,word_boundary=True)
 
-def source_packet(lang,seed,mode='A27',form=False):
- rng=random.Random(seed);c=Corpus(lang,mode);rows=[];prov=[]
+def source_packet(lang,seed,mode='A27',form=False,book=None):
+ rng=random.Random(seed);c=Corpus(lang,mode,book);rows=[];prov=[]
  for n in L:
   s,p=c.draw(rng,n);rows.append(s);prov.append([dict(start=0,**p)])
  for b in range(1,9):
