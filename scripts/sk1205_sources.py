@@ -3,7 +3,7 @@ from sk1205_common import *
 import urllib.request
 
 def audit():
- paths=[p for p in subprocess.check_output(['git','ls-files','*RESERVATIONS*.json'],text=True).splitlines()if re.search(r'RESERVATIONS(?:_SUPPLEMENT)?(?:11(?:8\d|9\d)|120[0-4])\.json$',p)];used=set()
+ paths=[p for p in subprocess.check_output(['git','ls-files','*RESERVATION*.json'],text=True).splitlines()if re.search(r'RESERVATION[^/]*(?:11(?:8\d|9\d)|120[0-4])\.json$',p)];used=set()
  def gather(x):
   if isinstance(x,dict):
    for k,v in x.items():
