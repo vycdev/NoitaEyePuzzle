@@ -133,7 +133,9 @@ class Job:
    tag=f'{phase}_{name}_{i}';o=self.result(tag);a=read(ROOT/p['answer']['path']);assert o['status']!='UNSAT','FAILED_CONTROL: legal planted puzzle rejected'
    q,s=select(o,cfg,a['ciphertext']);g=grade(q,cfg,a);g['gate_success']=g['gate_success']and o.get('seconds',1801)<=1800;g.update(language=langs[i],book=books[i],selection=s,seconds=o.get('seconds'));grades.append(g)
    if not pilot:
-    spec=next(s for s,c,t in jobs if t==tag+'_null');nulls.append(self.nullgrade(self.result(tag+'_null'),cfg,spec['ct']))
+    spec=next(s for s,c,t in jobs if t==tag+'_null');nr=self.s['completed'][tag+'_null']
+    if nr['seal']['resource_reason']!='EXIT'and nr['seal']['output']is not None:nulls.append(dict(status='UNCERTIFIED_SUPERVISOR_OUTPUT',success=False,readable=None))
+    else:nulls.append(self.nullgrade(self.result(tag+'_null'),cfg,spec['ct']))
   n=sum(g['gate_success']for g in grades);passed=n==2 if pilot else n>=3 and all(g['success']for g in nulls)
   result=dict(status=('POWERED'if passed else'UNPOWERED')if pilot else('PASS'if passed else'FAIL'),plant_successes=n,plant_grades=grades,null_grades=nulls,all_outputs_sealed_before_answers=True,owner_gate_credit=passed and not pilot)
   write(self.p/f'{phase}_{name}_RESULT.json',result);return result
