@@ -10,6 +10,13 @@ def draft(reason):
  out['conditional_Eye']['seeds']=list(range(1204505000,1204505004))
  out['conditional_Eye']['fresh_control_note']='Separate unused seed block from the1204legality-only parents; no old control is regraded as fresh.'
  out['gate_plan_amendment']=pin(R/'GATE_PLAN_AMENDMENT1204.json')
+ if(R/'FRESHNESS_CORRECTION1204.json').exists():
+  out['source_qualification']=dict(original='FAILED: 10/14 books occur in inherited prior_ids unions. Original admission, R/C12 and tail outputs remain descriptive; no compliant fresh-book or owner-gate credit.',correction=pin(R/'FRESHNESS_CORRECTION1204.json'),not_a_scheduler_ready_request=True)
+  out['prerequisites'].insert(0,'Require source-replacement admission under the unchanged joint/column rules before any new R pilot. Rebuild and freeze S1199 calibration from the reserved replacement calibration books; never regrade old outputs as fresh. If the replacement admission fails, this draft authorizes no gate.')
+  if(R/'SOURCES1204_V2.json').exists():
+   src=read(R/'SOURCES1204_V2.json');out['sources']=pin(R/'SOURCES1204_V2.json');out['reservations']=pin(R/'RESERVATIONS1204_V2.json');out['gate']['books']=[x['book']for l in('EN','FI')for x in src['books']if x['language']==l and x['role']=='gate'];out['source_qualification']['replacement_books_reserved_before_replacement_plants']=True
+  if(R/'REPLACEMENT_ADMISSION1204.json').exists():
+   out['replacement_admission']=pin(R/'REPLACEMENT_ADMISSION1204.json');out['source_qualification']['PFXCOUNT7_replacement_admitted']='PFXCOUNT7'in read(R/'REPLACEMENT_ADMISSION1204.json')['admitted']
  if(R/'PILOT1204.json').exists():out['pilot']=read(R/'PILOT1204.json')
  if(R/'ABSORBING_TAIL1204.json').exists():out['tail']=read(R/'ABSORBING_TAIL1204.json')
  dump('REQUEST_DRAFT_1204',out)

@@ -5,6 +5,7 @@ from m106_1204_sources import source_packet
 from decimal import Decimal,localcontext
 
 def audit():
+ frozen=read(R/'FREEZE1204.json');assert all(pin(ROOT/z['path'])==z for z in frozen['pins']),'Actual-input core pin drift';marker=read(G/'FREEZE_COMMIT1204.json');assert pin(R/'FREEZE1204.json')==marker['freeze'];assert hashlib.sha256(subprocess.check_output(['git','show',marker['commit']+':'+str((R/'FREEZE1204.json').relative_to(ROOT))])).hexdigest()==marker['freeze']['sha256']
  rows=[];cells=0;status=collections.Counter();full=prefix=0
  for seal in sorted(R.glob('SEAL_*.json')):
   z=read(seal);spec=read(ROOT/z['input']['path']);assert pin(ROOT/z['input']['path'])==z['input'];assert z['input_digest']==hashlib.sha256(json.dumps(spec,sort_keys=True).encode()).hexdigest()
