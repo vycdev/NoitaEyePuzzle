@@ -1,3 +1,13 @@
+<!-- BEGIN_DAILY_STEP1188 -->
+## Daily summary — November 8, 2026, step 1188
+
+We built a puzzle solver that starts searching after each public clock reset as well as at the beginning of every message.
+Complete small-puzzle checks passed, and both practice message sets decoded fully when the first twenty-four letters of each message were supplied.
+The harder practice searches did not qualify for a fresh four-message recovery check.
+The real messages could not be distinguished from their comparison samples within the time limits.
+No readable Eye text appeared, and the next task is to connect all message positions through stronger clock constraints.
+<!-- END_DAILY_STEP1188 -->
+
 <!-- BEGIN_DAILY_STEP1184 -->
 ## Daily summary — November 7, 2026, step 1184
 
@@ -26664,3 +26674,12 @@ The exact naming-legal K3 beam and its language-ordered discrepancy fallback rec
 Report: `notes/KBEAM_20261107.md`. Compact receipts: `results/kbeam_1185_20261107/`. No shared ledger or map edits by lane2.
 
 <!-- End of reconciled lane-1 handoffs, step1184. -->
+
+
+<!-- LPFRONT1188_ROWS -->
+
+|Date|Tier|Hypothesis|Test|Verdict|Numbers and evidence|
+|---|---|---|---|---|---|
+|2026-11-08|1|Public clock resets expose useful extra shared-key search frontiers for binary LP.|12complete reduced puzzles/36keysets,2faults,join diagnostic,1027supplied-key characters; NH24/C12/R/H and matched120s BINACT.|UNCLEAR: WALL; gate NOT_OPENED_WALL [].|Hybrid ran=True; caps remain UNKNOWN. [LPFRONT](LPFRONT_20261108.md)|
+|2026-11-08|1|Binary LP survives longer on the Eye messages than on fixed controls.|8iid/8opening-conditioned flexibility; hidden-h/hidden-naming Eye vs unchanged12controls;60s/300s legality.|UNCLEAR: INDETERMINATE; no broad exclusion.|Flex UNKNOWN_CAPPED; Eye interval [243, None]; rank {"equal": 0, "greater": 0, "less": 0, "total": 12, "unresolved": 12}. [LPFRONT](LPFRONT_20261108.md)|
+|2026-11-08|1|A three-step letter clock increases LP flexibility while retaining recoverability.|Reduced complete keysets, full supplied-key replay; two fresh NH24/R exposed plants;8iidstrings.|UNCLEAR: UNKNOWN_CAPPED.|Same exact engine with steps1/2/3;60s calls. [LPFRONT](LPFRONT_20261108.md)|
