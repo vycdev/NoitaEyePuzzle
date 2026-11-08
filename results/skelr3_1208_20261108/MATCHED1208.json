@@ -51,6 +51,8 @@
   ],
   "R_rerun": false,
   "S1_noop_pass": true,
+  "depth_only_stage1_success": false,
+  "literal_within3_depth_failure": false,
   "next_workers": 2,
   "rows": [
     {
@@ -158,7 +160,16 @@
       "tag": "matched_S1_1"
     }
   ],
+  "speed_interpretation": {
+    "metric": "entered_outer_settings_per_second",
+    "qualification": "Interpretation of task speed trigger after S2 counters, before any fresh pilot. Not a measured full-key recovery speedup, no owner-gate credit.",
+    "ratios": [
+      108.99970033571977,
+      102.99989512492901
+    ],
+    "reference": "results/skelr_1205_20261108/MATCHED_PLAN1205.json: completed plants, then outer settings visited, then chronological depth"
+  },
   "stage1_complete": true,
   "stage1_failure": false,
-  "stage1_success": false
+  "stage1_success": true
 }
