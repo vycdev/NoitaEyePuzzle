@@ -1,6 +1,6 @@
 {
   "Eye_route": "Only if selected fresh R owner gate passes: exactlyone frozen M1 full Eye call with first-death and12matchedcomparisons; otherwise same one first-death legality call without recovery claim. SAT independently reencrypts, frozen readability+equal decoys; readableEyeSATstopsverification.",
-  "H": "If any selected R pilot lacks an exact output, supplied tau/naming hidden on both pilot plants, equal600s. Optional full-AF-global supplied diagnostic at120s distinguishes schedule enumeration from naming. No recovery credit.",
+  "H": "If any selected V1 R pilot lacks exact output, H supplies tau with naming/AF hidden on both exposedplants at600s. Capped H gets G_H with AF+tau supplied/naming hidden at120s; G_N supplies AF+naming/hides tau at120s. All are exposed diagnostics with no gate credit; reserve checks may leave UNRUN_TIME_LIMIT.",
   "aliases": {
     "bytes": 1934,
     "path": "results/coldecay_1186_20261108/ALIAS_REAL1186.json",
@@ -45,14 +45,14 @@
       "sha256": "80ae3fbd27974ac672b26017157abd326f803dde86553c190bf68b733454b692"
     },
     {
-      "bytes": 3306,
+      "bytes": 4037,
       "path": "scripts/cd1186_extend_freeze.py",
-      "sha256": "47e6d357b563d7d16ad6e103c4deeef61e2dfd40253de803ad143ca7190efae0"
+      "sha256": "9db592e74db9b831c48c211dc1c440a8e69c7357a2cd46e8136f268f3b96c8c5"
     },
     {
-      "bytes": 7850,
+      "bytes": 7862,
       "path": "scripts/cd1186_eye.py",
-      "sha256": "92b794018235877660fd2ed1fc31a0c814636c4dd6849727d75ac5f177948f90"
+      "sha256": "c1b9bfed11a369e95ae14eb1c9c3e56446068aa6e96c8409a77f6f22baf6c5fb"
     },
     {
       "bytes": 7749,
@@ -100,9 +100,9 @@
       "sha256": "c05f82df5af3252dde155a664dc661cdd43e2b9e72fa4008136eb0ac43cbcf4a"
     },
     {
-      "bytes": 18029,
+      "bytes": 18477,
       "path": "scripts/cd1186_report.py",
-      "sha256": "add4fa8b659c6c56f33344ca905cfef16ce0086d5923ecf3956bacca9b61ae79"
+      "sha256": "1043ddec1fbb998700f512f4b2e55c2d2ffd3deba8ab940ba40d33d9c6cd2c4c"
     },
     {
       "bytes": 3555,
@@ -262,6 +262,188 @@
       "seed_replayed": true
     }
   ],
+  "diagnostic_inputs": [
+    {
+      "input": {
+        "bytes": 15012,
+        "path": "generated/cd1186/inputs/diagnostic_packet_H_r2_0.json",
+        "sha256": "d21154a8b53e0284b09ee3e5e9e4f26ea641468bf5b00ad20606e315890468cb"
+      },
+      "kind": "H",
+      "plant": 0,
+      "r": 2
+    },
+    {
+      "input": {
+        "bytes": 15224,
+        "path": "generated/cd1186/inputs/diagnostic_packet_G_H_r2_0.json",
+        "sha256": "a58b39800a20fac5a11432428cf765f08a19f5ca9a54bb96d486c4efc625de65"
+      },
+      "kind": "G_H",
+      "plant": 0,
+      "r": 2
+    },
+    {
+      "input": {
+        "bytes": 15691,
+        "path": "generated/cd1186/inputs/diagnostic_packet_G_N_r2_0.json",
+        "sha256": "d104057a460339b41eb88d56e7f54c628c1d14f4ee1d9d18182b27d87877a96b"
+      },
+      "kind": "G_N",
+      "plant": 0,
+      "r": 2
+    },
+    {
+      "input": {
+        "bytes": 15023,
+        "path": "generated/cd1186/inputs/diagnostic_packet_H_r2_1.json",
+        "sha256": "6a2014eaf2a849937f2b722ebf3476d6827944f8e1e93d74c45a365492fc52a6"
+      },
+      "kind": "H",
+      "plant": 1,
+      "r": 2
+    },
+    {
+      "input": {
+        "bytes": 15235,
+        "path": "generated/cd1186/inputs/diagnostic_packet_G_H_r2_1.json",
+        "sha256": "e28fa99d505acbb8d0297f7d03d19114e154f68c2f31cbaa0c7c98f11c0a552a"
+      },
+      "kind": "G_H",
+      "plant": 1,
+      "r": 2
+    },
+    {
+      "input": {
+        "bytes": 15702,
+        "path": "generated/cd1186/inputs/diagnostic_packet_G_N_r2_1.json",
+        "sha256": "51855da7118a3ba45582434ac59eed9f469389da26e50033dae10636fa290a33"
+      },
+      "kind": "G_N",
+      "plant": 1,
+      "r": 2
+    },
+    {
+      "input": {
+        "bytes": 15056,
+        "path": "generated/cd1186/inputs/diagnostic_packet_H_r3_0.json",
+        "sha256": "25eac08b2c6257f007f189440229ac2b1a37e312c41ad577808e93fd7ad3b84f"
+      },
+      "kind": "H",
+      "plant": 0,
+      "r": 3
+    },
+    {
+      "input": {
+        "bytes": 15268,
+        "path": "generated/cd1186/inputs/diagnostic_packet_G_H_r3_0.json",
+        "sha256": "543a7b3a0495c3225df223247c3e4dd3c489c927aa6b272c04920682a184728b"
+      },
+      "kind": "G_H",
+      "plant": 0,
+      "r": 3
+    },
+    {
+      "input": {
+        "bytes": 15735,
+        "path": "generated/cd1186/inputs/diagnostic_packet_G_N_r3_0.json",
+        "sha256": "036fa5f625a67fcc05e0017f030eb631cc96501452fe2255e41ce0b28dcd3956"
+      },
+      "kind": "G_N",
+      "plant": 0,
+      "r": 3
+    },
+    {
+      "input": {
+        "bytes": 15012,
+        "path": "generated/cd1186/inputs/diagnostic_packet_H_r3_1.json",
+        "sha256": "ae7d5cffdf86a903c3413bd51dc8e3a07af7071535a9553852b0b9dd02c3de9f"
+      },
+      "kind": "H",
+      "plant": 1,
+      "r": 3
+    },
+    {
+      "input": {
+        "bytes": 15224,
+        "path": "generated/cd1186/inputs/diagnostic_packet_G_H_r3_1.json",
+        "sha256": "badc1e1d8cdc1d27294b9764f36e32a94209083de693fa8bd061d7f837467b99"
+      },
+      "kind": "G_H",
+      "plant": 1,
+      "r": 3
+    },
+    {
+      "input": {
+        "bytes": 15691,
+        "path": "generated/cd1186/inputs/diagnostic_packet_G_N_r3_1.json",
+        "sha256": "7894fc7016aa75a0b44fc17467e19a362804ac7a42152aaab84750e382650563"
+      },
+      "kind": "G_N",
+      "plant": 1,
+      "r": 3
+    },
+    {
+      "input": {
+        "bytes": 15080,
+        "path": "generated/cd1186/inputs/diagnostic_packet_H_r6_0.json",
+        "sha256": "ff656c02a62bc17c0dd657d5a2585942500b7b46f408c200c2a6435e55ef6f67"
+      },
+      "kind": "H",
+      "plant": 0,
+      "r": 6
+    },
+    {
+      "input": {
+        "bytes": 15292,
+        "path": "generated/cd1186/inputs/diagnostic_packet_G_H_r6_0.json",
+        "sha256": "738ea95ac596d4d5c6c7181e565e930981401a3e47457a373afd8bb71ca05768"
+      },
+      "kind": "G_H",
+      "plant": 0,
+      "r": 6
+    },
+    {
+      "input": {
+        "bytes": 15759,
+        "path": "generated/cd1186/inputs/diagnostic_packet_G_N_r6_0.json",
+        "sha256": "2e96ea565d9c8a4a10db8e4192c3ba042f3767be03105687c12aef555721923c"
+      },
+      "kind": "G_N",
+      "plant": 0,
+      "r": 6
+    },
+    {
+      "input": {
+        "bytes": 15056,
+        "path": "generated/cd1186/inputs/diagnostic_packet_H_r6_1.json",
+        "sha256": "6e8a2e09c613c17399277e8988ee218128cb4bc75c9ec09c3769454460d573eb"
+      },
+      "kind": "H",
+      "plant": 1,
+      "r": 6
+    },
+    {
+      "input": {
+        "bytes": 15268,
+        "path": "generated/cd1186/inputs/diagnostic_packet_G_H_r6_1.json",
+        "sha256": "1cea136426dba8b17c8461dfdfd6fa60ee87ddf86e5632a803f3087c6ed3e599"
+      },
+      "kind": "G_H",
+      "plant": 1,
+      "r": 6
+    },
+    {
+      "input": {
+        "bytes": 15735,
+        "path": "generated/cd1186/inputs/diagnostic_packet_G_N_r6_1.json",
+        "sha256": "824c037a7368836e4ef8bf322fc01e399472ad7682c8edb930a6dc625c98bd10"
+      },
+      "kind": "G_N",
+      "plant": 1,
+      "r": 6
+    }
+  ],
   "first_death_cap": 120,
   "first_death_controls": {
     "iid": [
@@ -282,6 +464,87 @@
     ]
   },
   "first_death_wrapper": "Full legality first; if UNSAT, remaining same120s cap localizes exact boundary. A capped boundary is UNKNOWN independently of a completed full UNSAT proof. Same wrapper in freshRladder/gate, Eye andall12controls.",
+  "framing": {
+    "body_reset": true,
+    "lengths": [
+      98,
+      102,
+      117,
+      101,
+      136,
+      123,
+      118,
+      119,
+      113
+    ],
+    "names": [
+      "E1",
+      "W1",
+      "E2",
+      "W2",
+      "E3",
+      "W3",
+      "E4",
+      "W4",
+      "E5"
+    ],
+    "order": "933/959,c0dropped",
+    "post49_public_body_charts": true,
+    "pre49_shared_clock": true,
+    "previous_letter_carries_at49": true
+  },
+  "inherited_pins": [
+    {
+      "bytes": 4383,
+      "path": "scripts/sd1151_common.py",
+      "sha256": "500674e3673995b6d49bd00e8c6da619f1286124ec93e4c2d986fa4ed513a2ca"
+    },
+    {
+      "bytes": 4283,
+      "path": "scripts/m101_1175_models.py",
+      "sha256": "063bb780c7a6213f2d910c668a7bcb256cb9997ef60b569b21fbef44ad7ae7a9"
+    },
+    {
+      "bytes": 7542,
+      "path": "scripts/m97_1149_models.py",
+      "sha256": "8cd5122adff3e5794161697a570e2fd3b5b6b9a17d7b685daad4beb9053b54c7"
+    },
+    {
+      "bytes": 3461,
+      "path": "scripts/m101_1175_decoder.py",
+      "sha256": "165100346ac1dcdb298b71d8efa94bc242dcae95e642af82dde8863e3baf764c"
+    },
+    {
+      "bytes": 2150,
+      "path": "scripts/fs1076_readability.py",
+      "sha256": "00d66307eba842b27849dad85e87804375ab30a263c45361f31f7f29c3dabaec"
+    },
+    {
+      "bytes": 4550,
+      "path": "scripts/m74g_1014_v3.py",
+      "sha256": "04cc3e5a984e9a794178cfe67ced0d935f789912bf209a266d413e88de7b9696"
+    },
+    {
+      "bytes": 10030,
+      "path": "results/letterphase_1180_20261107/DECODER_FREEZE1180.json",
+      "sha256": "cd0ec16ca3ef4f1648929da074268e724d99979f2bb32eed42e952dcfeee8a81"
+    },
+    {
+      "bytes": 1700,
+      "path": "results/letterphase_1180_20261107/AF_ALIAS_COMPLETE1180.json",
+      "sha256": "ec64d198bd0636d1f6b11e1f6f6c7c7c2fd637d8699835bf1637e86dd8ec74f9"
+    },
+    {
+      "bytes": 1210,
+      "path": "results/free_select_1076_20261105/SCORER1076.json",
+      "sha256": "6531fce12d1eb0ef323441152926eb4666627eef6041a27fb0027bacf34e0bbd"
+    },
+    {
+      "bytes": 2084,
+      "path": "results/marathon84_1073_20261105/SCORER1073.json",
+      "sha256": "39e56bd47c680996fb9352cf4959297f614413da60c1101b41be017e75cc8594"
+    }
+  ],
   "model": {
     "bytes": 17034,
     "path": "results/coldecay_1186_20261108/MODEL1186.json",
@@ -289,6 +552,12 @@
   },
   "packet_path": "generated/fg1179/inputs/eye_once.json",
   "packet_sha": "92163ee334b3dc0d2becc9c2cf2c6b6261235b475ce31744ffa7c3132d64d94f",
+  "pair_bands": {
+    "bytes": 93443,
+    "path": "results/coldecay_1186_20261108/PAIR_BANDS1186.json",
+    "sha256": "625a1785f3ffd011ed96b5701d3dd6e1ab2f2a18bfdee3386c6272f2c84c5ae0"
+  },
+  "pair_scope": "Supplementary marginal bands on the original200main draws per family/language, regenerated with exact aggregate equality. No classifier, r-selection, model, solver, budget, gate or null rule changes.",
   "pilots": {
     "bytes": 11900,
     "path": "results/coldecay_1186_20261108/PILOT1186.json",
@@ -305,10 +574,64 @@
     "sha256": "fd2f62197ba8e9a7123bba06c9b7844f285010dfac38d5a59f94819e7a451099"
   },
   "proof": "M1tau aliases proved with realizable previous-letter exposures and inherited AF chart/offset support proof.",
+  "readability": {
+    "bytes": 973,
+    "path": "results/coldecay_1186_20261108/READABILITY1186.json",
+    "sha256": "f17c7a38d923192ca8c7dc680be52585e76d6988e6ae473ca82b17833b6cab2e"
+  },
   "readability_decoys": "Every returned fullSAT gets one independently per-body shuffled equal-unigram decoy, seed1186992000+callindex. FrozenA27v3scores both; fullEyeSATaccepted stopsforverification.",
+  "readability_files": [
+    {
+      "bytes": 4251656,
+      "path": "generated/cd1186/lm27.npy",
+      "sha256": "80e170ca40f8420c3098cf767158461e2ac0fc6bc856ca96decd92b19a95f1db"
+    },
+    {
+      "bytes": 135508,
+      "path": "generated/cd1186/books/TRAIN11.txt",
+      "sha256": "c7172a25460df6168670a3ac6c778482feb23546fabf24d05ba9d19dbb9256c8"
+    },
+    {
+      "bytes": 407719,
+      "path": "generated/cd1186/books/TRAIN84.txt",
+      "sha256": "be90ec7c7437871c4440f4a40f56e89665876053089719d049c35dfa8637779f"
+    }
+  ],
   "readability_rule": "cc6867808a675554dfbcc516044727363b94fe4041ea63567a3fab7da863dd69",
   "selection": "Among containing-K language-envelope M1 bands, minimize pooled standardized squared distance on six bins, ties smaller r; else r3. POWER_FAIL forces r3. No search result enters selection.",
   "separation": "Procedural separate answer/input/output files, one executor, not independent or OS enforced.",
+  "source_files": [
+    {
+      "bytes": 1058204,
+      "path": "generated/cd1186/books/PG1400.raw.txt",
+      "sha256": "9a637118af8e953e9764ec603d9b0a032883384d465acac2e27966a80cf1c6f8"
+    },
+    {
+      "bytes": 1018015,
+      "path": "generated/cd1186/books/PG1400.body.txt",
+      "sha256": "6e471d6ac65b8490ebf4022db4e13bcb5253eac1655c58ca03982b3d86f4d8f8"
+    },
+    {
+      "bytes": 691477,
+      "path": "generated/cd1186/books/PG11940.raw.txt",
+      "sha256": "b87d2858e94d87c346b99efc3a8346c8344d2a0a99ed0ca2eb04cba82e313db7"
+    },
+    {
+      "bytes": 658370,
+      "path": "generated/cd1186/books/PG11940.body.txt",
+      "sha256": "4cf1c837ee49a7f5cdda1a2779d294cfaea2cbf056636705f012fa003189d041"
+    }
+  ],
+  "sources": {
+    "bytes": 1386,
+    "path": "results/coldecay_1186_20261108/SOURCES1186.json",
+    "sha256": "e73b0225b844cce8b4875bf807db4fbcc3b175c2c58f7b0c0a61c28c7920de03"
+  },
   "stage": "FREEZE1186",
+  "structure": {
+    "bytes": 3024,
+    "path": "results/coldecay_1186_20261108/STRUCTURE1186.json",
+    "sha256": "ab2b5aab843dacfa61b7bb75b242616611bf755f10efa6eaf75fe206b3edecf1"
+  },
   "unknown": "Capped exact searches remain UNKNOWN; no gate/family exclusion/first-death rank credit."
 }

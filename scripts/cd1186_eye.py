@@ -39,7 +39,7 @@ def main():
  clock('stage3_before');f=read(R/'FREEZE1186.json');freeze_head=subprocess.check_output(['git','rev-parse','HEAD'],text=True).strip();assert subprocess.check_output(['git','status','--porcelain','--',str(R/'FREEZE1186.json')],text=True).strip()==''
  for p in f['code']:assert pin(ROOT/p['path'])==p,('FREEZE_DRIFT',p['path'])
  assert pin(G/'cd1186_solver')==f['binary']
- for name in('profile','power','model','aliases','pilots','pair_bands','sources','readability'):
+ for name in('profile','power','model','aliases','pilots','pair_bands','sources','readability','structure'):
   x=f[name];assert pin(ROOT/x['path'])==x,('FROZEN_RECEIPT_DRIFT',name)
  for x in f['inherited_pins']+f['source_files']+f['readability_files']+[z['input']for z in f['comparison_inputs']+f['diagnostic_inputs']]:assert pin(ROOT/x['path'])==x,('FROZEN_INPUT_DRIFT',x['path'])
 

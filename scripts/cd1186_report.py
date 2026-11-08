@@ -27,6 +27,8 @@ Every family/language has200fresh main packets and20fresh power packets; the fiv
 '''
  for f,x in power['classifiers'].items():
   a=x['scores']['EN'];b=x['scores']['FI'];text+=f"|T0 vs {f}|{a['T0_correct']} / {a['other_correct']}|{b['T0_correct']} / {b['other_correct']}|\n"
+ structure=read(R/'STRUCTURE1186.json')['families']
+ text+='\nThe exact public ciphertext mask is not conditioned in the stateful ensembles. Its200-packet pass counts are: '+', '.join(f"{f}EN{structure[f]['EN']['main_mask_pass']}/FI{structure[f]['FI']['main_mask_pass']}"for f in structure)+'. Full opening forks agree in every main packet; these diagnostics prevent treating a marginal K/profile fit as a fit to all known ciphertext structure.\n'
  text+='''
 DK-s is explicitly s reusable random transpositions per letter, emit then update, moving at most2s cards. A nonidentity permutation cannot move exactly one card, so s counts swaps. RK composes reusable independent full S83 per-letter actions. No deck decoder is built. M1 adds numeric tau[previous letter] to the AF clock moduloP, BOS tau=0, without accumulation. Only cells0–48 enter these profiles; post49 plaintext copied blocks do not affect that marginal.
 
