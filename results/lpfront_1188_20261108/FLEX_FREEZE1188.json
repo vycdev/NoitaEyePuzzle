@@ -1,0 +1,1214 @@
+{
+  "L": 2,
+  "before_calls": true,
+  "binary": {
+    "bytes": 98928,
+    "path": "generated/mf1188/mf1188_solver",
+    "sha256": "47eb882f79ea7f74eb41dca4fe4d7ae2abca2f3cb9d635408dc136667b4c1188"
+  },
+  "budget": "16x60=960s first, then up to16x180=2880s retries. Maximum3840s exceeds35min Stage2 slice; admit each retry only if full cap fits before110min. Record omitted180s retries as time-limit incomplete. Hard total/stage cap takes precedence.",
+  "engine": "LPFRONT",
+  "first_death": "Budgeted row-major exponential probes plus exact monotone bisection; capped probes shrink only a computational ceiling, never a proved death upper bound. EverySATprefix is physically replayed. Caps keep brackets; no cap becomes death/survival.",
+  "initial_cap": 60,
+  "labels": "RIGID iff certified iid median<200; FLEXIBLE iff>=250; BETWEEN iff exactmedian200..249.5; otherwiseUNKNOWN_CAPPED.",
+  "probe": {
+    "before_flex_or_Eye": true,
+    "binary": {
+      "bytes": 98928,
+      "path": "generated/mf1188/mf1188_probe",
+      "sha256": "1e0bd15dfc556a806a5a1af2f0f2ff6969da848bc4e4b9260b3f72db645be3d5"
+    },
+    "cases": 12,
+    "code": {
+      "bytes": 13996,
+      "path": "scripts/mf1188_probe.cpp",
+      "sha256": "2c592e20a950d3aa74a139a5af8237d538bb1f9be3cf75ffd86152249e9dcf99"
+    },
+    "rows": [
+      {
+        "case": 0,
+        "exact": null,
+        "result": {
+          "deepest_body_positions": [
+            49,
+            49,
+            49,
+            2,
+            4,
+            6
+          ],
+          "exact_reencryption": true,
+          "first_death_bracket": [
+            160,
+            null
+          ],
+          "first_death_cell": null,
+          "hall_calls": 987,
+          "hybrid_buckets": 0,
+          "hybrid_capped_buckets": 0,
+          "independent_reencryption": true,
+          "invalid_leaf_namings": 0,
+          "join_checks": 12,
+          "join_rejections": 0,
+          "lookahead_nodes": 491,
+          "max_depth": 159,
+          "max_h_fixed": 3,
+          "memo_hits": 0,
+          "monitor": {
+            "cap_seconds": 30.0,
+            "command": [
+              "/Users/vycdev/eyeloop/venv/bin/python",
+              "/Users/vycdev/code/NoitaEyePuzzle/scripts/mf1188_driver.py",
+              "/Users/vycdev/code/NoitaEyePuzzle/generated/mf1188/inputs/probe_boundary_0.json",
+              "/Users/vycdev/code/NoitaEyePuzzle/generated/mf1188/outputs/probe_boundary_0.json"
+            ],
+            "last_errno": 0,
+            "log": {
+              "bytes": 645,
+              "path": "generated/mf1188/logs/probe_boundary_0_0.log",
+              "sha256": "d59552d68adc88213bb7545ac61013192785e8402ec86d06dff77cd1d3b06234"
+            },
+            "max_consecutive_faults": 0,
+            "memory_cap_bytes": 6442450944,
+            "peak_rss_bytes": 2080768,
+            "queue_wait_seconds": 0.0,
+            "reaped": true,
+            "reason": "EXIT",
+            "returncode": 0,
+            "seconds": 0.6905928750056773,
+            "self_report": null,
+            "successful_libproc_samples": 2,
+            "supervisor_returncode": 0,
+            "tag": "probe_boundary_0",
+            "wait4_rss_bytes": 2080768,
+            "wait4_ru_maxrss": 2080768
+          },
+          "nodes": 497,
+          "output": {
+            "bytes": 882,
+            "path": "generated/mf1188/outputs/probe_boundary_0.json",
+            "sha256": "7de51ee8c6ad0d5f3005a04ecfc021789893807ece210831ea4e3d47b3ca7fa2"
+          },
+          "right_censored_at": 159,
+          "seconds": 0.002833333,
+          "solved_horizon": 159,
+          "status": "SAT",
+          "trace": [
+            {
+              "horizon": 64,
+              "nodes": 94,
+              "status": 1
+            },
+            {
+              "horizon": 128,
+              "nodes": 186,
+              "status": 1
+            },
+            {
+              "horizon": 159,
+              "nodes": 217,
+              "status": 1
+            }
+          ]
+        }
+      },
+      {
+        "case": 1,
+        "exact": 104,
+        "result": {
+          "deepest_body_positions": [
+            49,
+            49,
+            24,
+            2,
+            2,
+            -25
+          ],
+          "first_death_bracket": [
+            104,
+            104
+          ],
+          "first_death_cell": 104,
+          "hall_calls": 1855,
+          "hybrid_buckets": 0,
+          "hybrid_capped_buckets": 0,
+          "invalid_leaf_namings": 0,
+          "join_checks": 28,
+          "join_rejections": 0,
+          "lookahead_nodes": 922,
+          "max_depth": 126,
+          "max_h_fixed": 3,
+          "memo_hits": 0,
+          "monitor": {
+            "cap_seconds": 30.0,
+            "command": [
+              "/Users/vycdev/eyeloop/venv/bin/python",
+              "/Users/vycdev/code/NoitaEyePuzzle/scripts/mf1188_driver.py",
+              "/Users/vycdev/code/NoitaEyePuzzle/generated/mf1188/inputs/probe_boundary_1.json",
+              "/Users/vycdev/code/NoitaEyePuzzle/generated/mf1188/outputs/probe_boundary_1.json"
+            ],
+            "last_errno": 0,
+            "log": {
+              "bytes": 645,
+              "path": "generated/mf1188/logs/probe_boundary_1_0.log",
+              "sha256": "bec934d7659631060a01b74c8c25920a995e2a17d6ad188f2cd79123a4fbd965"
+            },
+            "max_consecutive_faults": 0,
+            "memory_cap_bytes": 6442450944,
+            "peak_rss_bytes": 2113536,
+            "queue_wait_seconds": 0.0,
+            "reaped": true,
+            "reason": "EXIT",
+            "returncode": 0,
+            "seconds": 0.3900432499940507,
+            "self_report": null,
+            "successful_libproc_samples": 1,
+            "supervisor_returncode": 0,
+            "tag": "probe_boundary_1",
+            "wait4_rss_bytes": 2113536,
+            "wait4_ru_maxrss": 2113536
+          },
+          "nodes": 938,
+          "output": {
+            "bytes": 960,
+            "path": "generated/mf1188/outputs/probe_boundary_1.json",
+            "sha256": "2c7159e1ae4e869c36f9596b5f7629479ed30556060e00b502998d431c4f2ba7"
+          },
+          "prefix_independent_reencryption": true,
+          "seconds": 0.005223167,
+          "solved_horizon": 103,
+          "status": "UNSAT",
+          "trace": [
+            {
+              "horizon": 64,
+              "nodes": 79,
+              "status": 1
+            },
+            {
+              "horizon": 128,
+              "nodes": 146,
+              "status": 0
+            },
+            {
+              "horizon": 96,
+              "nodes": 111,
+              "status": 1
+            },
+            {
+              "horizon": 112,
+              "nodes": 130,
+              "status": 0
+            },
+            {
+              "horizon": 104,
+              "nodes": 132,
+              "status": 0
+            },
+            {
+              "horizon": 100,
+              "nodes": 115,
+              "status": 1
+            },
+            {
+              "horizon": 102,
+              "nodes": 112,
+              "status": 1
+            },
+            {
+              "horizon": 103,
+              "nodes": 113,
+              "status": 1
+            }
+          ]
+        }
+      },
+      {
+        "case": 2,
+        "exact": null,
+        "result": {
+          "deepest_body_positions": [
+            49,
+            49,
+            49,
+            2,
+            4,
+            6
+          ],
+          "exact_reencryption": true,
+          "first_death_bracket": [
+            160,
+            null
+          ],
+          "first_death_cell": null,
+          "hall_calls": 969,
+          "hybrid_buckets": 0,
+          "hybrid_capped_buckets": 0,
+          "independent_reencryption": true,
+          "invalid_leaf_namings": 0,
+          "join_checks": 12,
+          "join_rejections": 0,
+          "lookahead_nodes": 482,
+          "max_depth": 159,
+          "max_h_fixed": 3,
+          "memo_hits": 0,
+          "monitor": {
+            "cap_seconds": 30.0,
+            "command": [
+              "/Users/vycdev/eyeloop/venv/bin/python",
+              "/Users/vycdev/code/NoitaEyePuzzle/scripts/mf1188_driver.py",
+              "/Users/vycdev/code/NoitaEyePuzzle/generated/mf1188/inputs/probe_boundary_2.json",
+              "/Users/vycdev/code/NoitaEyePuzzle/generated/mf1188/outputs/probe_boundary_2.json"
+            ],
+            "last_errno": 0,
+            "log": {
+              "bytes": 645,
+              "path": "generated/mf1188/logs/probe_boundary_2_0.log",
+              "sha256": "8224b67fce05509377a39d77aea37021d986425ae75e77cf665202bb51a4f165"
+            },
+            "max_consecutive_faults": 0,
+            "memory_cap_bytes": 6442450944,
+            "peak_rss_bytes": 2080768,
+            "queue_wait_seconds": 0.0,
+            "reaped": true,
+            "reason": "EXIT",
+            "returncode": 0,
+            "seconds": 0.4049682089826092,
+            "self_report": null,
+            "successful_libproc_samples": 1,
+            "supervisor_returncode": 0,
+            "tag": "probe_boundary_2",
+            "wait4_rss_bytes": 2080768,
+            "wait4_ru_maxrss": 2080768
+          },
+          "nodes": 490,
+          "output": {
+            "bytes": 883,
+            "path": "generated/mf1188/outputs/probe_boundary_2.json",
+            "sha256": "a116a80581181dd1f6b8ef362de709bc3b7b4f40c6f4b615f0623feb7926b9a8"
+          },
+          "right_censored_at": 159,
+          "seconds": 0.003038625,
+          "solved_horizon": 159,
+          "status": "SAT",
+          "trace": [
+            {
+              "horizon": 64,
+              "nodes": 121,
+              "status": 1
+            },
+            {
+              "horizon": 128,
+              "nodes": 170,
+              "status": 1
+            },
+            {
+              "horizon": 159,
+              "nodes": 199,
+              "status": 1
+            }
+          ]
+        }
+      },
+      {
+        "case": 3,
+        "exact": null,
+        "result": {
+          "deepest_body_positions": [
+            49,
+            49,
+            49,
+            2,
+            4,
+            6
+          ],
+          "exact_reencryption": true,
+          "first_death_bracket": [
+            160,
+            null
+          ],
+          "first_death_cell": null,
+          "hall_calls": 726,
+          "hybrid_buckets": 0,
+          "hybrid_capped_buckets": 0,
+          "independent_reencryption": true,
+          "invalid_leaf_namings": 0,
+          "join_checks": 12,
+          "join_rejections": 0,
+          "lookahead_nodes": 356,
+          "max_depth": 159,
+          "max_h_fixed": 3,
+          "memo_hits": 0,
+          "monitor": {
+            "cap_seconds": 30.0,
+            "command": [
+              "/Users/vycdev/eyeloop/venv/bin/python",
+              "/Users/vycdev/code/NoitaEyePuzzle/scripts/mf1188_driver.py",
+              "/Users/vycdev/code/NoitaEyePuzzle/generated/mf1188/inputs/probe_boundary_3.json",
+              "/Users/vycdev/code/NoitaEyePuzzle/generated/mf1188/outputs/probe_boundary_3.json"
+            ],
+            "last_errno": 0,
+            "log": {
+              "bytes": 645,
+              "path": "generated/mf1188/logs/probe_boundary_3_0.log",
+              "sha256": "af96120099972993190c0984964f9c50516e83d9b3350785c7f0769f843d88fa"
+            },
+            "max_consecutive_faults": 0,
+            "memory_cap_bytes": 6442450944,
+            "peak_rss_bytes": 2080768,
+            "queue_wait_seconds": 0.0,
+            "reaped": true,
+            "reason": "EXIT",
+            "returncode": 0,
+            "seconds": 0.3883402919746004,
+            "self_report": null,
+            "successful_libproc_samples": 1,
+            "supervisor_returncode": 0,
+            "tag": "probe_boundary_3",
+            "wait4_rss_bytes": 2080768,
+            "wait4_ru_maxrss": 2080768
+          },
+          "nodes": 369,
+          "output": {
+            "bytes": 882,
+            "path": "generated/mf1188/outputs/probe_boundary_3.json",
+            "sha256": "86cd3cc1815919e321f8ac1ce09c9ff6f73563b45bd5bf696678d8656670ff45"
+          },
+          "right_censored_at": 159,
+          "seconds": 0.002225208,
+          "solved_horizon": 159,
+          "status": "SAT",
+          "trace": [
+            {
+              "horizon": 64,
+              "nodes": 72,
+              "status": 1
+            },
+            {
+              "horizon": 128,
+              "nodes": 133,
+              "status": 1
+            },
+            {
+              "horizon": 159,
+              "nodes": 164,
+              "status": 1
+            }
+          ]
+        }
+      },
+      {
+        "case": 4,
+        "exact": null,
+        "result": {
+          "deepest_body_positions": [
+            49,
+            49,
+            49,
+            2,
+            4,
+            6
+          ],
+          "exact_reencryption": true,
+          "first_death_bracket": [
+            160,
+            null
+          ],
+          "first_death_cell": null,
+          "hall_calls": 1178,
+          "hybrid_buckets": 0,
+          "hybrid_capped_buckets": 0,
+          "independent_reencryption": true,
+          "invalid_leaf_namings": 0,
+          "join_checks": 12,
+          "join_rejections": 0,
+          "lookahead_nodes": 595,
+          "max_depth": 159,
+          "max_h_fixed": 3,
+          "memo_hits": 0,
+          "monitor": {
+            "cap_seconds": 30.0,
+            "command": [
+              "/Users/vycdev/eyeloop/venv/bin/python",
+              "/Users/vycdev/code/NoitaEyePuzzle/scripts/mf1188_driver.py",
+              "/Users/vycdev/code/NoitaEyePuzzle/generated/mf1188/inputs/probe_boundary_4.json",
+              "/Users/vycdev/code/NoitaEyePuzzle/generated/mf1188/outputs/probe_boundary_4.json"
+            ],
+            "last_errno": 0,
+            "log": {
+              "bytes": 646,
+              "path": "generated/mf1188/logs/probe_boundary_4_0.log",
+              "sha256": "a4f6d9e02620c410444c9ba50dd4d7553fcb43e7bbf73c7ee4919e8390a00053"
+            },
+            "max_consecutive_faults": 0,
+            "memory_cap_bytes": 6442450944,
+            "peak_rss_bytes": 2080768,
+            "queue_wait_seconds": 0.0,
+            "reaped": true,
+            "reason": "EXIT",
+            "returncode": 0,
+            "seconds": 0.26956550002796575,
+            "self_report": null,
+            "successful_libproc_samples": 1,
+            "supervisor_returncode": 0,
+            "tag": "probe_boundary_4",
+            "wait4_rss_bytes": 2080768,
+            "wait4_ru_maxrss": 2080768
+          },
+          "nodes": 568,
+          "output": {
+            "bytes": 884,
+            "path": "generated/mf1188/outputs/probe_boundary_4.json",
+            "sha256": "eaa6a0c4c3b30525a9054684a44314e91296c891ef360204e6da69a718dd33b7"
+          },
+          "right_censored_at": 159,
+          "seconds": 0.003989459,
+          "solved_horizon": 159,
+          "status": "SAT",
+          "trace": [
+            {
+              "horizon": 64,
+              "nodes": 152,
+              "status": 1
+            },
+            {
+              "horizon": 128,
+              "nodes": 198,
+              "status": 1
+            },
+            {
+              "horizon": 159,
+              "nodes": 218,
+              "status": 1
+            }
+          ]
+        }
+      },
+      {
+        "case": 5,
+        "exact": 159,
+        "result": {
+          "deepest_body_positions": [
+            49,
+            49,
+            49,
+            2,
+            4,
+            5
+          ],
+          "first_death_bracket": [
+            159,
+            159
+          ],
+          "first_death_cell": 159,
+          "hall_calls": 2144,
+          "hybrid_buckets": 0,
+          "hybrid_capped_buckets": 0,
+          "invalid_leaf_namings": 0,
+          "join_checks": 32,
+          "join_rejections": 0,
+          "lookahead_nodes": 1060,
+          "max_depth": 158,
+          "max_h_fixed": 3,
+          "memo_hits": 0,
+          "monitor": {
+            "cap_seconds": 30.0,
+            "command": [
+              "/Users/vycdev/eyeloop/venv/bin/python",
+              "/Users/vycdev/code/NoitaEyePuzzle/scripts/mf1188_driver.py",
+              "/Users/vycdev/code/NoitaEyePuzzle/generated/mf1188/inputs/probe_boundary_5.json",
+              "/Users/vycdev/code/NoitaEyePuzzle/generated/mf1188/outputs/probe_boundary_5.json"
+            ],
+            "last_errno": 0,
+            "log": {
+              "bytes": 645,
+              "path": "generated/mf1188/logs/probe_boundary_5_0.log",
+              "sha256": "545260b6e5491eeefe3e473302c0f6adae8b5a8b719ce1215ca5fa90102eb5a1"
+            },
+            "max_consecutive_faults": 0,
+            "memory_cap_bytes": 6442450944,
+            "peak_rss_bytes": 2129920,
+            "queue_wait_seconds": 0.0,
+            "reaped": true,
+            "reason": "EXIT",
+            "returncode": 0,
+            "seconds": 0.4146790410159156,
+            "self_report": null,
+            "successful_libproc_samples": 1,
+            "supervisor_returncode": 0,
+            "tag": "probe_boundary_5",
+            "wait4_rss_bytes": 2129920,
+            "wait4_ru_maxrss": 2129920
+          },
+          "nodes": 1091,
+          "output": {
+            "bytes": 1072,
+            "path": "generated/mf1188/outputs/probe_boundary_5.json",
+            "sha256": "90095efe0bbf2108fc2c28bc879257da2b522b5c75a7c9f444842282dbd7053a"
+          },
+          "prefix_independent_reencryption": true,
+          "seconds": 0.004596791,
+          "solved_horizon": 158,
+          "status": "UNSAT",
+          "trace": [
+            {
+              "horizon": 64,
+              "nodes": 93,
+              "status": 1
+            },
+            {
+              "horizon": 128,
+              "nodes": 141,
+              "status": 1
+            },
+            {
+              "horizon": 159,
+              "nodes": 28,
+              "status": 0
+            },
+            {
+              "horizon": 143,
+              "nodes": 156,
+              "status": 1
+            },
+            {
+              "horizon": 151,
+              "nodes": 164,
+              "status": 1
+            },
+            {
+              "horizon": 155,
+              "nodes": 168,
+              "status": 1
+            },
+            {
+              "horizon": 157,
+              "nodes": 170,
+              "status": 1
+            },
+            {
+              "horizon": 158,
+              "nodes": 171,
+              "status": 1
+            }
+          ]
+        }
+      },
+      {
+        "case": 6,
+        "exact": null,
+        "result": {
+          "deepest_body_positions": [
+            49,
+            49,
+            49,
+            2,
+            4,
+            6
+          ],
+          "exact_reencryption": true,
+          "first_death_bracket": [
+            160,
+            null
+          ],
+          "first_death_cell": null,
+          "hall_calls": 859,
+          "hybrid_buckets": 0,
+          "hybrid_capped_buckets": 0,
+          "independent_reencryption": true,
+          "invalid_leaf_namings": 0,
+          "join_checks": 12,
+          "join_rejections": 0,
+          "lookahead_nodes": 425,
+          "max_depth": 159,
+          "max_h_fixed": 3,
+          "memo_hits": 0,
+          "monitor": {
+            "cap_seconds": 30.0,
+            "command": [
+              "/Users/vycdev/eyeloop/venv/bin/python",
+              "/Users/vycdev/code/NoitaEyePuzzle/scripts/mf1188_driver.py",
+              "/Users/vycdev/code/NoitaEyePuzzle/generated/mf1188/inputs/probe_boundary_6.json",
+              "/Users/vycdev/code/NoitaEyePuzzle/generated/mf1188/outputs/probe_boundary_6.json"
+            ],
+            "last_errno": 0,
+            "log": {
+              "bytes": 645,
+              "path": "generated/mf1188/logs/probe_boundary_6_0.log",
+              "sha256": "749ab2a4a41b0eebbbb6170ca000837e44efed718a37edd62c7bced87522c35c"
+            },
+            "max_consecutive_faults": 0,
+            "memory_cap_bytes": 6442450944,
+            "peak_rss_bytes": 2097152,
+            "queue_wait_seconds": 0.0,
+            "reaped": true,
+            "reason": "EXIT",
+            "returncode": 0,
+            "seconds": 0.3106536249979399,
+            "self_report": null,
+            "successful_libproc_samples": 1,
+            "supervisor_returncode": 0,
+            "tag": "probe_boundary_6",
+            "wait4_rss_bytes": 2097152,
+            "wait4_ru_maxrss": 2097152
+          },
+          "nodes": 437,
+          "output": {
+            "bytes": 882,
+            "path": "generated/mf1188/outputs/probe_boundary_6.json",
+            "sha256": "dbab2b401b1a7293f5a4d3d6eb6f48239172421efa2546098207ebafc148f90d"
+          },
+          "right_censored_at": 159,
+          "seconds": 0.002502292,
+          "solved_horizon": 159,
+          "status": "SAT",
+          "trace": [
+            {
+              "horizon": 64,
+              "nodes": 87,
+              "status": 1
+            },
+            {
+              "horizon": 128,
+              "nodes": 160,
+              "status": 1
+            },
+            {
+              "horizon": 159,
+              "nodes": 190,
+              "status": 1
+            }
+          ]
+        }
+      },
+      {
+        "case": 7,
+        "exact": 104,
+        "result": {
+          "deepest_body_positions": [
+            49,
+            49,
+            24,
+            2,
+            2,
+            -25
+          ],
+          "first_death_bracket": [
+            104,
+            104
+          ],
+          "first_death_cell": 104,
+          "hall_calls": 2475,
+          "hybrid_buckets": 0,
+          "hybrid_capped_buckets": 0,
+          "invalid_leaf_namings": 0,
+          "join_checks": 28,
+          "join_rejections": 0,
+          "lookahead_nodes": 1249,
+          "max_depth": 126,
+          "max_h_fixed": 3,
+          "memo_hits": 0,
+          "monitor": {
+            "cap_seconds": 30.0,
+            "command": [
+              "/Users/vycdev/eyeloop/venv/bin/python",
+              "/Users/vycdev/code/NoitaEyePuzzle/scripts/mf1188_driver.py",
+              "/Users/vycdev/code/NoitaEyePuzzle/generated/mf1188/inputs/probe_boundary_7.json",
+              "/Users/vycdev/code/NoitaEyePuzzle/generated/mf1188/outputs/probe_boundary_7.json"
+            ],
+            "last_errno": 0,
+            "log": {
+              "bytes": 644,
+              "path": "generated/mf1188/logs/probe_boundary_7_0.log",
+              "sha256": "9085c2b0e0c9b138bd2a08bc6ba788fa0afc288d55b638fdab3f8744e5dbd8f2"
+            },
+            "max_consecutive_faults": 0,
+            "memory_cap_bytes": 6442450944,
+            "peak_rss_bytes": 2097152,
+            "queue_wait_seconds": 0.0,
+            "reaped": true,
+            "reason": "EXIT",
+            "returncode": 0,
+            "seconds": 0.421387083013542,
+            "self_report": null,
+            "successful_libproc_samples": 1,
+            "supervisor_returncode": 0,
+            "tag": "probe_boundary_7",
+            "wait4_rss_bytes": 2097152,
+            "wait4_ru_maxrss": 2097152
+          },
+          "nodes": 1231,
+          "output": {
+            "bytes": 963,
+            "path": "generated/mf1188/outputs/probe_boundary_7.json",
+            "sha256": "329389f7c509616016a2cfe6c59230d90bb943f31277bf45bf94cc89ff70b734"
+          },
+          "prefix_independent_reencryption": true,
+          "seconds": 0.006369666,
+          "solved_horizon": 103,
+          "status": "UNSAT",
+          "trace": [
+            {
+              "horizon": 64,
+              "nodes": 125,
+              "status": 1
+            },
+            {
+              "horizon": 128,
+              "nodes": 161,
+              "status": 0
+            },
+            {
+              "horizon": 96,
+              "nodes": 157,
+              "status": 1
+            },
+            {
+              "horizon": 112,
+              "nodes": 145,
+              "status": 0
+            },
+            {
+              "horizon": 104,
+              "nodes": 163,
+              "status": 0
+            },
+            {
+              "horizon": 100,
+              "nodes": 161,
+              "status": 1
+            },
+            {
+              "horizon": 102,
+              "nodes": 159,
+              "status": 1
+            },
+            {
+              "horizon": 103,
+              "nodes": 160,
+              "status": 1
+            }
+          ]
+        }
+      },
+      {
+        "case": 8,
+        "exact": 159,
+        "result": {
+          "deepest_body_positions": [
+            49,
+            49,
+            49,
+            2,
+            4,
+            5
+          ],
+          "first_death_bracket": [
+            159,
+            159
+          ],
+          "first_death_cell": 159,
+          "hall_calls": 2792,
+          "hybrid_buckets": 0,
+          "hybrid_capped_buckets": 0,
+          "invalid_leaf_namings": 0,
+          "join_checks": 40,
+          "join_rejections": 0,
+          "lookahead_nodes": 1374,
+          "max_depth": 158,
+          "max_h_fixed": 3,
+          "memo_hits": 0,
+          "monitor": {
+            "cap_seconds": 30.0,
+            "command": [
+              "/Users/vycdev/eyeloop/venv/bin/python",
+              "/Users/vycdev/code/NoitaEyePuzzle/scripts/mf1188_driver.py",
+              "/Users/vycdev/code/NoitaEyePuzzle/generated/mf1188/inputs/probe_boundary_8.json",
+              "/Users/vycdev/code/NoitaEyePuzzle/generated/mf1188/outputs/probe_boundary_8.json"
+            ],
+            "last_errno": 0,
+            "log": {
+              "bytes": 645,
+              "path": "generated/mf1188/logs/probe_boundary_8_0.log",
+              "sha256": "3949de13f58c1990b00a58a267b31f8e8a0c1bdaad94903f18742582c1eeb4f2"
+            },
+            "max_consecutive_faults": 0,
+            "memory_cap_bytes": 6442450944,
+            "peak_rss_bytes": 2146304,
+            "queue_wait_seconds": 0.0,
+            "reaped": true,
+            "reason": "EXIT",
+            "returncode": 0,
+            "seconds": 0.2899237500387244,
+            "self_report": null,
+            "successful_libproc_samples": 1,
+            "supervisor_returncode": 0,
+            "tag": "probe_boundary_8",
+            "wait4_rss_bytes": 2146304,
+            "wait4_ru_maxrss": 2146304
+          },
+          "nodes": 1424,
+          "output": {
+            "bytes": 1073,
+            "path": "generated/mf1188/outputs/probe_boundary_8.json",
+            "sha256": "0fffc5c3e23d77e41a4175eaf3f2d99488827e3a2e7ce42944be4860418a360a"
+          },
+          "prefix_independent_reencryption": true,
+          "seconds": 0.007502125,
+          "solved_horizon": 158,
+          "status": "UNSAT",
+          "trace": [
+            {
+              "horizon": 64,
+              "nodes": 93,
+              "status": 1
+            },
+            {
+              "horizon": 128,
+              "nodes": 157,
+              "status": 1
+            },
+            {
+              "horizon": 159,
+              "nodes": 265,
+              "status": 0
+            },
+            {
+              "horizon": 143,
+              "nodes": 172,
+              "status": 1
+            },
+            {
+              "horizon": 151,
+              "nodes": 180,
+              "status": 1
+            },
+            {
+              "horizon": 155,
+              "nodes": 184,
+              "status": 1
+            },
+            {
+              "horizon": 157,
+              "nodes": 186,
+              "status": 1
+            },
+            {
+              "horizon": 158,
+              "nodes": 187,
+              "status": 1
+            }
+          ]
+        }
+      },
+      {
+        "case": 9,
+        "exact": null,
+        "result": {
+          "deepest_body_positions": [
+            49,
+            49,
+            49,
+            2,
+            4,
+            6
+          ],
+          "exact_reencryption": true,
+          "first_death_bracket": [
+            160,
+            null
+          ],
+          "first_death_cell": null,
+          "hall_calls": 901,
+          "hybrid_buckets": 0,
+          "hybrid_capped_buckets": 0,
+          "independent_reencryption": true,
+          "invalid_leaf_namings": 0,
+          "join_checks": 12,
+          "join_rejections": 0,
+          "lookahead_nodes": 448,
+          "max_depth": 159,
+          "max_h_fixed": 3,
+          "memo_hits": 0,
+          "monitor": {
+            "cap_seconds": 30.0,
+            "command": [
+              "/Users/vycdev/eyeloop/venv/bin/python",
+              "/Users/vycdev/code/NoitaEyePuzzle/scripts/mf1188_driver.py",
+              "/Users/vycdev/code/NoitaEyePuzzle/generated/mf1188/inputs/probe_boundary_9.json",
+              "/Users/vycdev/code/NoitaEyePuzzle/generated/mf1188/outputs/probe_boundary_9.json"
+            ],
+            "last_errno": 0,
+            "log": {
+              "bytes": 645,
+              "path": "generated/mf1188/logs/probe_boundary_9_0.log",
+              "sha256": "833451427ea2dcd1036c73c3b7e82310a4927170f34b4358e005de42d99cf9c7"
+            },
+            "max_consecutive_faults": 0,
+            "memory_cap_bytes": 6442450944,
+            "peak_rss_bytes": 2097152,
+            "queue_wait_seconds": 0.0,
+            "reaped": true,
+            "reason": "EXIT",
+            "returncode": 0,
+            "seconds": 0.2967509999871254,
+            "self_report": null,
+            "successful_libproc_samples": 1,
+            "supervisor_returncode": 0,
+            "tag": "probe_boundary_9",
+            "wait4_rss_bytes": 2097152,
+            "wait4_ru_maxrss": 2097152
+          },
+          "nodes": 456,
+          "output": {
+            "bytes": 881,
+            "path": "generated/mf1188/outputs/probe_boundary_9.json",
+            "sha256": "f58682aea9cec3de5fb7f235f748e6bc4c82c25c6ae7f5076a54534240e83b1d"
+          },
+          "right_censored_at": 159,
+          "seconds": 0.00326225,
+          "solved_horizon": 159,
+          "status": "SAT",
+          "trace": [
+            {
+              "horizon": 64,
+              "nodes": 98,
+              "status": 1
+            },
+            {
+              "horizon": 128,
+              "nodes": 162,
+              "status": 1
+            },
+            {
+              "horizon": 159,
+              "nodes": 196,
+              "status": 1
+            }
+          ]
+        }
+      },
+      {
+        "case": 10,
+        "exact": 104,
+        "result": {
+          "deepest_body_positions": [
+            49,
+            49,
+            24,
+            2,
+            2,
+            -25
+          ],
+          "first_death_bracket": [
+            104,
+            104
+          ],
+          "first_death_cell": 104,
+          "hall_calls": 1899,
+          "hybrid_buckets": 0,
+          "hybrid_capped_buckets": 0,
+          "invalid_leaf_namings": 0,
+          "join_checks": 28,
+          "join_rejections": 0,
+          "lookahead_nodes": 946,
+          "max_depth": 126,
+          "max_h_fixed": 3,
+          "memo_hits": 0,
+          "monitor": {
+            "cap_seconds": 30.0,
+            "command": [
+              "/Users/vycdev/eyeloop/venv/bin/python",
+              "/Users/vycdev/code/NoitaEyePuzzle/scripts/mf1188_driver.py",
+              "/Users/vycdev/code/NoitaEyePuzzle/generated/mf1188/inputs/probe_boundary_10.json",
+              "/Users/vycdev/code/NoitaEyePuzzle/generated/mf1188/outputs/probe_boundary_10.json"
+            ],
+            "last_errno": 0,
+            "log": {
+              "bytes": 648,
+              "path": "generated/mf1188/logs/probe_boundary_10_0.log",
+              "sha256": "598a42e7ac1d1564c762af52c3d2b03a24d2f0f369cc6ba513d99bcd89f8e063"
+            },
+            "max_consecutive_faults": 0,
+            "memory_cap_bytes": 6442450944,
+            "peak_rss_bytes": 2097152,
+            "queue_wait_seconds": 0.0,
+            "reaped": true,
+            "reason": "EXIT",
+            "returncode": 0,
+            "seconds": 0.43579116702312604,
+            "self_report": null,
+            "successful_libproc_samples": 1,
+            "supervisor_returncode": 0,
+            "tag": "probe_boundary_10",
+            "wait4_rss_bytes": 2097152,
+            "wait4_ru_maxrss": 2097152
+          },
+          "nodes": 958,
+          "output": {
+            "bytes": 958,
+            "path": "generated/mf1188/outputs/probe_boundary_10.json",
+            "sha256": "14af4f1f477ac9b60feb80ee8d35d169516c7b69cca42aa4c418fbe7eee4ff4f"
+          },
+          "prefix_independent_reencryption": true,
+          "seconds": 0.0042335,
+          "solved_horizon": 103,
+          "status": "UNSAT",
+          "trace": [
+            {
+              "horizon": 64,
+              "nodes": 70,
+              "status": 1
+            },
+            {
+              "horizon": 128,
+              "nodes": 157,
+              "status": 0
+            },
+            {
+              "horizon": 96,
+              "nodes": 102,
+              "status": 1
+            },
+            {
+              "horizon": 112,
+              "nodes": 141,
+              "status": 0
+            },
+            {
+              "horizon": 104,
+              "nodes": 165,
+              "status": 0
+            },
+            {
+              "horizon": 100,
+              "nodes": 106,
+              "status": 1
+            },
+            {
+              "horizon": 102,
+              "nodes": 108,
+              "status": 1
+            },
+            {
+              "horizon": 103,
+              "nodes": 109,
+              "status": 1
+            }
+          ]
+        }
+      },
+      {
+        "case": 11,
+        "exact": null,
+        "result": {
+          "deepest_body_positions": [
+            49,
+            49,
+            49,
+            2,
+            4,
+            6
+          ],
+          "exact_reencryption": true,
+          "first_death_bracket": [
+            160,
+            null
+          ],
+          "first_death_cell": null,
+          "hall_calls": 1011,
+          "hybrid_buckets": 0,
+          "hybrid_capped_buckets": 0,
+          "independent_reencryption": true,
+          "invalid_leaf_namings": 0,
+          "join_checks": 12,
+          "join_rejections": 0,
+          "lookahead_nodes": 502,
+          "max_depth": 159,
+          "max_h_fixed": 3,
+          "memo_hits": 0,
+          "monitor": {
+            "cap_seconds": 30.0,
+            "command": [
+              "/Users/vycdev/eyeloop/venv/bin/python",
+              "/Users/vycdev/code/NoitaEyePuzzle/scripts/mf1188_driver.py",
+              "/Users/vycdev/code/NoitaEyePuzzle/generated/mf1188/inputs/probe_boundary_11.json",
+              "/Users/vycdev/code/NoitaEyePuzzle/generated/mf1188/outputs/probe_boundary_11.json"
+            ],
+            "last_errno": 0,
+            "log": {
+              "bytes": 648,
+              "path": "generated/mf1188/logs/probe_boundary_11_0.log",
+              "sha256": "38dff22073d6f87b3a27aad2bf1e6da3f286d0a98861de5d3fb1cbcce9ec1fa0"
+            },
+            "max_consecutive_faults": 0,
+            "memory_cap_bytes": 6442450944,
+            "peak_rss_bytes": 2080768,
+            "queue_wait_seconds": 0.0,
+            "reaped": true,
+            "reason": "EXIT",
+            "returncode": 0,
+            "seconds": 0.44926487503107637,
+            "self_report": null,
+            "successful_libproc_samples": 1,
+            "supervisor_returncode": 0,
+            "tag": "probe_boundary_11",
+            "wait4_rss_bytes": 2080768,
+            "wait4_ru_maxrss": 2080768
+          },
+          "nodes": 512,
+          "output": {
+            "bytes": 884,
+            "path": "generated/mf1188/outputs/probe_boundary_11.json",
+            "sha256": "cd29d3f087eda309ab15325bfa0a4ce9d2a4462a90b114eb148e044007da5a68"
+          },
+          "right_censored_at": 159,
+          "seconds": 0.003116209,
+          "solved_horizon": 159,
+          "status": "SAT",
+          "trace": [
+            {
+              "horizon": 64,
+              "nodes": 108,
+              "status": 1
+            },
+            {
+              "horizon": 128,
+              "nodes": 182,
+              "status": 1
+            },
+            {
+              "horizon": 159,
+              "nodes": 222,
+              "status": 1
+            }
+          ]
+        }
+      }
+    ],
+    "schedule": "Exponential64,128,... with initial perprobe min(15s,total/6), spend remainingbudget at an unresolved singlecell boundary; onCAP lower only a computational ceiling and probe smaller midpoint; onlyUNSAT sets deathupperbound. Exact bisection once an UNSATupperbound exists. EverySATboundary is replayed. This changes scheduling only, not legal keys or complete leaf replay.",
+    "status": "PASS"
+  },
+  "retry_cap": 180,
+  "seeds": {
+    "iid": [
+      1188600000,
+      1188600001,
+      1188600002,
+      1188600003,
+      1188600004,
+      1188600005,
+      1188600006,
+      1188600007
+    ],
+    "opening_conditioned": [
+      1188600100,
+      1188600101,
+      1188600102,
+      1188600103,
+      1188600104,
+      1188600105,
+      1188600106,
+      1188600107
+    ]
+  }
+}

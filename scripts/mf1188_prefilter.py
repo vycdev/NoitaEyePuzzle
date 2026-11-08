@@ -16,4 +16,24 @@ if __name__=='__main__':
   for z in range(27):
    for same in (False,True):
     r=public_reset_prefilter([[a],[z]],[[0],[0 if same else 1]],m);assert r['pass_prefilter']==((a==z)==same);checked+=1
- write(sys.argv[1],dict(status='PASS',first_cell_cases=checked,rule='At apublic fixed clock state, coordinates and glyphs must have identical equality partitions under the shared naming. Reset is an overwrite, so cell49 is eligible when explicitly included. No static phase assumed elsewhere.'))
+ # Independently derive the post-reset coordinates, including body charts.
+ coords=[]
+ for b in range(9):
+  phase=(49-ALIGN[b])%13;row=[]
+  for a in range(27):
+   z=independent_permutation('PROUHET13',phase,0)[pow(a+1,5,83)]
+   if b:
+    e=2*b+1
+    while math.gcd(e,82)!=1:e+=1
+    z=(pow((z+3*b)%83,e,83)+b*b)%83
+   row.append(z)
+  coords.append(row)
+ post=0
+ for b,c in itertools.combinations(range(9),2):
+  candidate=[[-1]*50 for _ in range(9)];ct=[[] for _ in range(9)];ct[b]=[0]*50;ct[c]=[0]*50
+  for a in range(27):
+   for z in range(27):
+    candidate[b][49]=a;candidate[c][49]=z
+    for same in (False,True):
+     ct[c][49]=0 if same else 1;r=public_reset_prefilter(candidate,ct,m);assert r['pass_prefilter']==((coords[b][a]==coords[c][z])==same);post+=1
+ write(sys.argv[1],dict(status='PASS',first_cell_cases=checked,postreset_pair_cases=post,rule='At apublic fixed clock state, coordinates and glyphs must have identical equality partitions under the shared naming. Reset is an overwrite, so cell49 is eligible when explicitly included. No static phase assumed elsewhere.'))
