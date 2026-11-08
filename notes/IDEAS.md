@@ -1,10 +1,10 @@
 <!-- BEGIN_DAILY_STEP1201 -->
-## Daily summary — November8,2026,step1201
+## Daily summary — November 8, 2026, step1201
 
 We built a separate check of the puzzle rule that the previous search rejected.
 The separate checker matched all twelve small practice puzzles but did not finish the real-message check within thirty minutes.
 We also tested whether reading backwards, carrying memory between messages, or adding Finnish letters changes the result.
-The practice searches recovered enough letters in 3 of 6 cases, and 1 fresh recovery tests passed.
+Three of the six practice searches recovered enough letters, and the fresh four-case test passed for backward clock scanning.
 No readable Eye text appeared, and the next useful task is to make the separate checker faster on invented messages.
 <!-- END_DAILY_STEP1201 -->
 
