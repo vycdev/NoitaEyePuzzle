@@ -1,0 +1,72 @@
+{
+  "cap": 28,
+  "entries_each": 34,
+  "frozen": {
+    "bytes": 1002484,
+    "path": "generated/nf1192/inputs/frozen_menu.json",
+    "sha256": "408cbafc8e166a321bad97a331aae6470bc2465302a71429220b426b772153f5"
+  },
+  "per_bank_retained": {
+    "1172": 10,
+    "1179": 10,
+    "1179_LEGACY": 4,
+    "944": 1,
+    "980": 9
+  },
+  "pilot_max_seconds": 2.0836334580089897,
+  "raw_counts": {
+    "1172": 39,
+    "1179": 1024,
+    "1179_LEGACY": 3840,
+    "944": 8568,
+    "980": 2000
+  },
+  "rejected": {
+    "1172_duplicate": 1,
+    "1179_LEGACY_duplicate": 3572,
+    "1179_duplicate": 712,
+    "944_duplicate": 8564,
+    "980_duplicate": 1778
+  },
+  "rule": "Committed authored and public opening literals only. Fixed round-robin bank order then declaration order. No language scoring, generated continuations, target-dependent fitting or missing-cell padding. Projection must supply every cell required by the chosen rung; equality and supplied fork relations enforced.",
+  "rung": "G12",
+  "slowest_exposed_solve": 12.917519125,
+  "source_pins": [
+    {
+      "bytes": 12478,
+      "path": "results/toffcrib_1172_20261107/MENU_LITERALS1172.json",
+      "sha256": "8f7e2e4ed86c477e012437d2bc606d3183ae6088fdb1bcbae48999dfd6bf6809"
+    },
+    {
+      "bytes": 333948,
+      "path": "results/formgate_1179_20261107/MENU_LITERALS1179.json",
+      "sha256": "c159d94188495b166389e68e1e0d38243dd31280c7c6279e016e06148ddd4c3f"
+    },
+    {
+      "bytes": 11955,
+      "path": "results/formgate_1179_20261107/SKELETON1179.json",
+      "sha256": "4f3196dafe8ced6f9ec55d49b78808729b6be8949a7ac8bfe611d879af1d7916"
+    },
+    {
+      "bytes": 10491,
+      "path": "scripts/cf1132_menu.py",
+      "sha256": "691de03c0bd2d0ad1bdda13b50268ed35ec19c18569ac8fbfed9c76c9617fa95"
+    },
+    {
+      "bytes": 3027,
+      "path": "results/formgate_1179_20261107/MENU1179.json",
+      "sha256": "f5ca2667bf676a1c2a1cdd8f3df167cadf73f3adcee154b4f203a2129a5f6002"
+    },
+    {
+      "bytes": 3990,
+      "path": "results/form_templates_20261102/GRAMMARS.json",
+      "sha256": "9bf399d1a7499848218dffe08306c6313567995143537db9f73cc842029aeae7"
+    },
+    {
+      "bytes": 922302,
+      "path": "results/marathon68_980_20261103/MENUS980/A27_real_ac9eb856c10d3ccdfe0ff1df3708af592515133998b46e4693de3e2301d2d9eb.jsonl",
+      "sha256": "ac9eb856c10d3ccdfe0ff1df3708af592515133998b46e4693de3e2301d2d9eb"
+    }
+  ],
+  "unique": 844
+}
