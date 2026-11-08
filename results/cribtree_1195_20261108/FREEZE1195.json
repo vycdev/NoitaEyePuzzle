@@ -1,0 +1,70 @@
+{
+  "before_Eye_bytes": true,
+  "census": {
+    "beam": false,
+    "budget_each": 540,
+    "budget_total": 2700,
+    "cap": 5,
+    "engine": "A",
+    "max_depth": 24,
+    "order": {
+      "bytes": 16204,
+      "path": "results/cribtree_1195_20261108/LETTER_ORDER1195.json",
+      "sha256": "3b69eb6293273b32a6dd5cb633a9aa8e27703e5d555f477357491f351bf8c3c1"
+    },
+    "rule": "Expand all27children in frozen order. Only proved UNSAT prunes. Round-robin Eye and four nulls, equal monitored solver-time budgets. A depth with caps or unrun nodes is not RESOLVED. LP_OPENING_EXCLUDED1195 requires resolved Eye death and nonrefuted tested null prefixes, with no proved null death; capped null survivors remain explicitly unproved. Initial45minutes maximum; absorbing tail continues the next depth, preserving every row.",
+    "step": 1
+  },
+  "code": [
+    {
+      "bytes": 10277,
+      "path": "scripts/ct1195_common.py",
+      "sha256": "b12144249736594d287a1ac0a58112038d8b4fb6f090ef2d553d530ce4c11cc1"
+    },
+    {
+      "bytes": 1511,
+      "path": "scripts/ct1195_driver.py",
+      "sha256": "fecb015678cd63ea8291c0550aa074313877c73658ee8fbd1348dabad0a0a3cd"
+    },
+    {
+      "bytes": 3304,
+      "path": "scripts/ct1195_tree.py",
+      "sha256": "238cfd188653d5c8bf43dffd980354f9145861298fb3c3a8344c1c6613baed55"
+    },
+    {
+      "bytes": 7244,
+      "path": "scripts/ct1195_stage4.py",
+      "sha256": "9957f070d1e05e1ed5caf447891c041236925493f1c5a3a7dfddda1a05e0207f"
+    },
+    {
+      "bytes": 3097,
+      "path": "scripts/ct1195_null.py",
+      "sha256": "1511291f3fb29dee09756d71f21863c04bd214c415be55f0fa7023edfdaf8b06"
+    },
+    {
+      "bytes": 3218,
+      "path": "scripts/ct1195_controls.py",
+      "sha256": "100e59fc2c180c0fbd4291a6e5fc86350587f0f57836dc8d3f26146cffd3e15f"
+    },
+    {
+      "bytes": 4483,
+      "path": "scripts/ct1195_limit.py",
+      "sha256": "7a7b5ec03ed60c6814a9963c613fcbbe40b4f3206eaaa0cc703551a1fced3702"
+    }
+  ],
+  "gate": {
+    "bytes": 206,
+    "path": "results/cribtree_1195_20261108/OWNER_GATE1195.json",
+    "sha256": "4a7d4d0b2dc217c7a8edbfead18f05d8d9703f31c94a0d39c416b257502a49a4"
+  },
+  "packet_sha256_metadata_only": "92163ee334b3dc0d2becc9c2cf2c6b6261235b475ce31744ffa7c3132d64d94f",
+  "parent_null": "Inherited strict body-wise block shuffles preserve first49of E1/W1, shared24opening and detectedisomorph windows, perbodyhistograms and borders; seeded replay before solver. No solver-conditioned selection.",
+  "pilot": {
+    "bytes": 234810,
+    "path": "results/cribtree_1195_20261108/PILOT1195.json",
+    "sha256": "6c51b3486ea57bf1d52a41e1bcd5e8491f3c496f2cc2306c2ef702c7bd2c0027"
+  },
+  "readonly_input": "generated/m101_1175/inputs/eye_once.json",
+  "route": "PREFIX_CENSUS",
+  "tree": null
+}
