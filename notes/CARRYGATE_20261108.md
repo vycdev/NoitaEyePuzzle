@@ -17,9 +17,9 @@ Gate: **PASS**.
 
 Gate nulls: [{"readable": false, "status": "UNSAT"}, {"readable": false, "status": "UNSAT"}, {"readable": false, "status": "UNSAT"}, {"readable": false, "status": "UNSAT"}].
 
-Eye: **NOT_RUN**. No Eye bytes read before a passing gate and pushed FREEZE1212.
+Eye: **UNSAT**. Frozen full-packet call completed. Root/branch telemetry is compared with all parents; exact first-death cells were not requested by frozen fd=0.
 
-Parents: [].
+Parents: [{"branches": 0, "deepest_prefix": 0, "first_dead_cell": null, "global_settings": 6533760, "null_grade": {"readable": false, "status": "UNSAT"}, "rejection_location": "ROOT_BEFORE_CHRONOLOGICAL_SEARCH", "relaxation_survivors": 141737, "seconds": 208.23824125, "status": "UNSAT", "tag": "parent0"}, {"branches": 0, "deepest_prefix": 0, "first_dead_cell": null, "global_settings": 6533760, "null_grade": {"readable": false, "status": "UNSAT"}, "rejection_location": "ROOT_BEFORE_CHRONOLOGICAL_SEARCH", "relaxation_survivors": 193239, "seconds": 218.438879458, "status": "UNSAT", "tag": "parent1"}, {"branches": 0, "deepest_prefix": 0, "first_dead_cell": null, "global_settings": 6533760, "null_grade": {"readable": false, "status": "UNSAT"}, "rejection_location": "ROOT_BEFORE_CHRONOLOGICAL_SEARCH", "relaxation_survivors": 78800, "seconds": 195.620628833, "status": "UNSAT", "tag": "parent2"}, {"branches": 0, "deepest_prefix": 0, "first_dead_cell": null, "global_settings": 6533760, "null_grade": {"readable": false, "status": "UNSAT"}, "rejection_location": "ROOT_BEFORE_CHRONOLOGICAL_SEARCH", "relaxation_survivors": 156487, "seconds": 198.686656458, "status": "UNSAT", "tag": "parent3"}].
 
 Tail: {"status": "NOT_RUN"}.
 
@@ -29,4 +29,4 @@ Caps fail plant recovery and remain UNKNOWN for model exclusion. Successful plan
 
 Housekeeping: lane 1 folds available pending rows byte for byte, updates the five-sentence daily summary and Tier 1 rows, and rebuilds/tests the research map. Historical receipts and AGENTS.md are preserved. No private fixture, historical Eye answer, game/save/login/contact, external research post, installation, system/power settings or power/event logs. Git delivery is the only network write. Compact receipts are in results/carrygate_1212_20261108; bulk/cache/temp are in generated/cg1212. Reproduction uses this script with the pinned 1208 dependencies; existing-output guards prevent repeating sealed calls.
 
-NEXT: Complete the highest-priority full-cap synthetic diagnostic recorded in REQUEST_DRAFT_1212 or TAIL1212.
+NEXT: Investigate the independent host-core result before changing the frozen CARRY model.
