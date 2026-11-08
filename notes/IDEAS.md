@@ -1,3 +1,13 @@
+<!-- BEGIN_DAILY_STEP1198 -->
+## Daily summary — November 8, 2026, step 1198
+
+We made the puzzle search reuse its work when it tries neighbouring opening guesses.
+The small tests passed, and giving the right opening letters let us recover all 1,027 characters of both practice packets.
+The search could not recover either practice message without opening letters, so we did not generate a fresh recovery test.
+More opening checks on the Eye messages and four carefully shuffled copies left the puzzle rule unresolved.
+No readable Eye text appeared, and the next useful task is to update only the calculations affected by each new guess.
+<!-- END_DAILY_STEP1198 -->
+
 <!-- BEGIN_DAILY_STEP1195 -->
 ## Daily summary — November 8, 2026, step 1195
 
@@ -26870,3 +26880,60 @@ PHASEM1 1196 is in progress. The new M1 all-cell/naming-first decoder is being c
 |1195 census|Whole-packet consistency refutes opening prefixes cheaply.|Resolved Eye prefix death differs from parent nulls.|Frozen exhaustive legality census against4body-wise shuffles.|UNCLEAR: INDETERMINATE; no readable text.|[{"tag":"Eye","levels":[{"depth":1,"evaluated":27,"UNSAT":3,"SAT":0,"CAPPED":24,"unrun":0},{"depth":2,"evaluated":212,"UNSAT":13,"SAT":0,"CAPPED":199,"unrun":436}]},{"tag":"null0","levels":[{"depth":1,"evaluated":27,"UNSAT":3,"SAT":0,"CAPPED":24,"unrun":0},{"depth":2,"evaluated":212,"UNSAT":13,"SAT":0,"CAPPED":199,"unrun":436}]},{"tag":"null1","levels":[{"depth":1,"evaluated":27,"UNSAT":3,"SAT":0,"CAPPED":24,"unrun":0},{"depth":2,"evaluated":211,"UNSAT":12,"SAT":0,"CAPPED":199,"unrun":437}]},{"tag":"null2","levels":[{"depth":1,"evaluated":27,"UNSAT":3,"SAT":0,"CAPPED":24,"unrun":0},{"depth":2,"evaluated":211,"UNSAT":12,"SAT":0,"CAPPED":199,"unrun":437}]},{"tag":"null3","levels":[{"depth":1,"evaluated":27,"UNSAT":3,"SAT":0,"CAPPED":24,"unrun":0},{"depth":2,"evaluated":211,"UNSAT":13,"SAT":0,"CAPPED":198,"unrun":437}]}]|
 |1195 menu|Remaining authored G12 projections give legal Eye keys above unigram decoys.|Real SAT at least2 above decoy SAT.|Two fresh64-entry power checks;equal interleaved literal menu.|NOTHING: NO_MENU_EXCESS;readable False.|{'decoy': {'UNSAT': 946}, 'real': {'UNSAT': 946}};evaluated 946 each;power POWERED.|
 Detailed evidence: [CRIBTREE](CRIBTREE_20261108.md).
+
+
+<!-- FOLDED1198 step1196_IDEAS_ROWS.md 791a0783a01923114ff85355834ec43547787362bac695aa743a62762b7794fb -->
+PHASEM1 passed 24 exhaustive M1 control comparisons, and the original engine narrowly won the matched speed pilot. The fresh M1-3 G12 gate passed 4/4, the Eye census certified 192 cells with rank 1–9 unresolved, and the R tail returned 10 legal texts with 9 exact recoveries; no readable Eye text appeared.
+
+|ID|Tier|Idea|Verdict|Evidence|
+|---|---|---|---|---|
+|1196-PM|1|M1 all-cell support + naming-first|CONTROLS PASS; pilot picks OLD|24 three-way keyset controls,24 caught mutants,2 proved fault premises at both hosts; supplied 1027/1027; matched R pilot PM 282.669 s /baseline 280.656 s|
+|1196-GATE|1|Fresh M1 G12 owner gate|PASS|counts [1027, 1027, 1025, 1027]; nulls ['UNSAT', 'UNSAT', 'UNSAT', 'UNSAT'];98%+equivalence rule unchanged|
+|1196-EYE|1|Frozen M1 Eye route|EXACT_FIRST_DEATH_CENSUS|probe certified 49; Eye certified 192; rank [1, 9]; no readable Eye text; see notes/PHASEM1_20261108.md|
+|1196-RNAME|1|Power-1 global letter reflection|PROVED SYNTHETIC AMBIGUITY|R grades 46/1027 and 73/1027 remain failures; derived legal reflections recover 1027/1026 and independently re-encrypt 2054 cells; no gate credit|
+
+NEXT: Freeze a power-1 reflection-aware M1-3 R selector and run the drafted 1,800-second bilingual owner gate.
+
+<!-- END_FOLDED1198 -->
+
+
+<!-- FOLDED1198 step1197_IDEAS_ROWS.md c36bba08f0fefd2cbfdfaa1dc225a238cc0bd91e6d32c328c469d589b98ccc70 -->
+# Step1197 COLRED — lane3 pending Tier1 rows
+
+|Step|Tier|Direction|Result and scope|Receipt|
+|---|---|---|---|---|
+|1197|1|Clean-room same-cell replication|AGREES: K50/1471; K(d)3,8,12,16,9,2; every side/subtree/pair/column count matches. No new cipher SIGNAL.|notes/COLRED_20261108.md|
+|1197|1|Wider public-source bands|11,600 T0 +11,600 paired M1-6 draws;31/31 populated prose cells low,17/48 prose cells empty under exact continuous-tree source. Full prose robustness unestablished; PG174 A27 segmented word-list is not low (1.0%).|results/colred_1197_20261108/PANEL_INTERPRETATION1197.json|
+|1197|1|Long-cap M1 R puzzle controls|1189 FI: 1800s capped; 3600s call SAT at2275.332s,1026/1027 with certified equivalent residual. 1189 EN r6:1800s capped. Fresh per-case qualifying returns:7/8, including6exact texts; qualifying residuals are certified by legal full-ciphertext witnesses. No Eye decode or new gate credit.|results/colred_1197_20261108/R_CALLS1197.json|
+|1197|1|Frozen owner-gate long-job draft|READY_UNSUBMITTED:4fresh2EN/2FI+4nulls, equal9102s caps,1worker/34h;13stand-in start/stop/resume calls,0Eyeimports. Only actual fresh gatePASS authorizes1EyeR+4parents.|results/colred_1197_20261108/REQUEST_DRAFT_1197_READY.json|
+
+The independent rebuild exactly reproduces K=50/1471, while all 31 populated prose cells put the eyes below their 1% quantile; 17 empty continuous-source prose cells prevent a full robustness claim, and the PG174/A27 sorted word-list is the populated exception. The longer Finnish synthetic R call recovers 1,026 of 1,027 characters in 2,275.332 seconds with its residual certified equivalent, supporting an unsubmitted fresh-gate draft; no Eye decoding occurs in this step.
+
+<!-- END_FOLDED1198 -->
+
+
+<!-- FOLDED1198 step1200_IDEAS_ROWS.md 450ce422446608ebd72cb163c5a00e0cb0e698563d4061a896fb9e3c1ce023d4 -->
+# Step1200 lane3 Tier1 handoff
+
+MARATHON105 collected the failed Kalevala job (1,417,970 durable calls,0caps/keys,3,181,030 remaining) and fixed/tested the owned-child ESRCH race over200 exits. Twelve schedules (6new class-sharing axes) gave10screen passes,4retained/control passes and1POWERED exposed R pilots; the44h m1family_1200 request gates each eligible design before its single conditional Eye run, with0Eye byte access in-step.
+
+|Idea|Test|Outcome|
+|---|---|---|
+|MARATHON105 predecessor classes, nonuniform detents and public resets|12literal models,48encoder replays,7populated A27 cells*200paired draws, T0 control and concrete reduced key-set separations|10screen passes; frozen top4 LETTER049, EDGE49_10, MIRROR9, KEYROW12. Six scoped new class-sharing axes, six extensions; no independent cipher SIGNAL.|
+|Exact class-memory R controls and selector|48complete reduced key-set comparisons,24corruption mutants,4key-only1027/1027 controls; finite identity/reflection audits; held-out EN/FI4gram selector outside search|All4 controls PASS. Original supplied-plaintext positives strengthened before job freeze; caps are UNKNOWN, not model exclusions.|
+|MARATHON105 exposed R pilot and gated long job|Equal1800s EN/FI pilot calls; future fresh4plants+4null owner gate; only PASS permits one3600s Eye plus4structural parents|See PILOT1200 and FREEZE1200. No Eye read/hash/fit or fresh owner-gate credit in-step. Request m1family_1200,44h,2workers, submitted after tail receipts.|
+|Kalevala failure and own-child supervisor lifecycle|Collect1337 EYE_EMPTY shards;200 production-loop ESRCH races;15stand-in calls across SIGTERM/SIGKILL/resume|0caps/keys in completed legacy calls;0monitor faults in final race tests;1extra EMPTY attempt adoptable. Preserve original completed ranks and resume pins.|
+
+Report: [MARATHON105](../MARATHON105_20261108.md). Receipts: results/marathon105_1200_20261108/.
+
+<!-- END_FOLDED1198 -->
+
+
+<!-- SIBPROP1198_ROWS -->
+|Step|Hypothesis|Expected observation|Test|Result|Numerical receipt|
+|---|---|---|---|---|---|
+|1198 S|Propagation and proved conflicts can be reused between sibling opening guesses.|Exact small-puzzle keysets remain unchanged while node work becomes cheaper.|Independent brute force; sharing off; undo mutant; reversed order; split runs;200A re-proofs.|UNCLEAR for cipher recovery; implementation controls PASS.|12fresh reduced puzzles;36three-mode sharing pairs;4split runs;200/200UNSAT;2true paths/G12exact;median0.064048s,p950.337043s.|
+|1198 pilot|Three no-hint branching orders can reach the planted opening cheaply.|At least1/2full planted keys with true opening retained, and both iid packets dead.|Letters/classes/words,180seconds per case; frozenB8 and cost-basedF_MAX.|UNCLEAR: TREE_UNPOWERED; no fitted-recovery gate credit.|0/2full keys in every mode;F_MAX=[230, 295, 590];gateNOT_RUN_UNPOWERED;fresh cases0.|
+|1198 census|Shared proof propagation can refute a complete Eye opening layer beyond depth2.|Every Eye prefix dead at a resolved layer while all4parent controls keep open prefixes.|No-beam E1/W1/E2 then E4/W4/E5 census with equal per-case caps and serialized continuation.|UNCLEAR: E1INDETERMINATE;E4INDETERMINATE;no readable text.|[('Eye', [(1, 27, 24, 0), (2, 648, 566, 0), (3, 5421, 5385, 9861)]), ('null0', [(1, 27, 24, 0), (2, 648, 377, 0), (3, 6166, 4518, 4013)]), ('null1', [(1, 27, 24, 0), (2, 648, 379, 0), (3, 6364, 5345, 3869)]), ('null2', [(1, 27, 24, 0), (2, 648, 568, 0), (3, 5410, 4454, 9926)]), ('null3', [(1, 27, 24, 0), (2, 648, 566, 0), (3, 5552, 5507, 9730)])].|
+|1198 tail|The same no-crib whole-packet tree can solve fresh bilingual plants under a longer cap.|At least1007/1027correct with legal full re-encryption and certified residual equivalence.|Fresh alternating English/Finnish1800secondR calls; outputs sealed before answers.|UNCLEAR: capped search does not exclude the host.|2calls;0threshold successes;no readable Eye text.|
+Detailed evidence: [SIBPROP](SIBPROP_20261108.md).

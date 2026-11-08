@@ -1,0 +1,1585 @@
+{
+  "decision_unchanged": true,
+  "original_pilot": {
+    "bytes": 79642,
+    "path": "results/sibprop_1198_20261108/PILOT1198.json",
+    "sha256": "ebad1892bd572d743c0cdfca9ca86a030130ba123571ecbc82828f54bab7057e"
+  },
+  "report_only": true,
+  "rows": [
+    {
+      "conservative_frontier_by_depth": {
+        "2": 207,
+        "3": 27
+      },
+      "conservative_frontier_total": 234,
+      "full_key_win": false,
+      "iid_proved_dead": false,
+      "kind": "plant",
+      "levels": [
+        {
+          "depth": 1,
+          "distinct_last_open": 9,
+          "distinct_last_pruned": 18,
+          "distinct_prefixes": 27,
+          "last_prune_reasons": {
+            "fixed_point": 18
+          },
+          "median_extension_seconds": 0.0522729,
+          "ng_store_max": 18,
+          "ng_store_min": 0,
+          "p95_extension_seconds": 0.253215,
+          "visit_prune_reasons": {
+            "fixed_point": 18,
+            "open": 9
+          },
+          "visits": 27
+        },
+        {
+          "depth": 2,
+          "distinct_last_open": 208,
+          "distinct_last_pruned": 35,
+          "distinct_prefixes": 243,
+          "last_prune_reasons": {
+            "bounded_search": 1,
+            "fixed_point": 26,
+            "nogood": 8
+          },
+          "median_extension_seconds": 0.214788,
+          "ng_store_max": 45,
+          "ng_store_min": 18,
+          "p95_extension_seconds": 1.33906,
+          "visit_prune_reasons": {
+            "bounded_search": 1,
+            "fixed_point": 26,
+            "nogood": 8,
+            "open": 208
+          },
+          "visits": 243
+        },
+        {
+          "depth": 3,
+          "distinct_last_open": 25,
+          "distinct_last_pruned": 0,
+          "distinct_prefixes": 25,
+          "last_prune_reasons": {},
+          "median_extension_seconds": 0.504876,
+          "ng_store_max": 45,
+          "ng_store_min": 45,
+          "p95_extension_seconds": 1.46761,
+          "visit_prune_reasons": {
+            "open": 25
+          },
+          "visits": 25
+        }
+      ],
+      "mode": 0,
+      "ng_hits": 8,
+      "ng_reuse_rate": 0.02711864406779661,
+      "nogoods": 45,
+      "tag": "plant0",
+      "tree_seal": {
+        "bytes": 1623,
+        "path": "generated/sp1198/seals/pilot_m0_plant0_tree.json",
+        "sha256": "4a6fe9283664c56beda514f4b7ee3a69571dcad0c8b0e0844ee82eab7db9220a"
+      },
+      "true_prefix_in_conservative_frontier": true
+    },
+    {
+      "conservative_frontier_by_depth": {
+        "1": 12,
+        "2": 269
+      },
+      "conservative_frontier_total": 281,
+      "full_key_win": false,
+      "iid_proved_dead": false,
+      "kind": "null",
+      "levels": [
+        {
+          "depth": 1,
+          "distinct_last_open": 24,
+          "distinct_last_pruned": 3,
+          "distinct_prefixes": 27,
+          "last_prune_reasons": {
+            "fixed_point": 3
+          },
+          "median_extension_seconds": 0.199523,
+          "ng_store_max": 3,
+          "ng_store_min": 0,
+          "p95_extension_seconds": 0.30626,
+          "visit_prune_reasons": {
+            "fixed_point": 3,
+            "open": 24
+          },
+          "visits": 27
+        },
+        {
+          "depth": 2,
+          "distinct_last_open": 264,
+          "distinct_last_pruned": 55,
+          "distinct_prefixes": 319,
+          "last_prune_reasons": {
+            "bounded_search": 22,
+            "fixed_point": 22,
+            "nogood": 11
+          },
+          "median_extension_seconds": 0.208703,
+          "ng_store_max": 47,
+          "ng_store_min": 3,
+          "p95_extension_seconds": 1.46336,
+          "visit_prune_reasons": {
+            "bounded_search": 22,
+            "fixed_point": 22,
+            "nogood": 11,
+            "open": 264
+          },
+          "visits": 319
+        }
+      ],
+      "mode": 0,
+      "ng_hits": 11,
+      "ng_reuse_rate": 0.031791907514450865,
+      "nogoods": 47,
+      "tag": "null0",
+      "tree_seal": {
+        "bytes": 1617,
+        "path": "generated/sp1198/seals/pilot_m0_null0_tree.json",
+        "sha256": "c4f9fd770257f80a90120f4944d0b15d351f07289052163a3d372c6caf26ea3e"
+      },
+      "true_prefix_in_conservative_frontier": null
+    },
+    {
+      "conservative_frontier_by_depth": {},
+      "conservative_frontier_total": 0,
+      "full_key_win": false,
+      "iid_proved_dead": true,
+      "kind": "iid",
+      "levels": [
+        {
+          "depth": 1,
+          "distinct_last_open": 0,
+          "distinct_last_pruned": 27,
+          "distinct_prefixes": 27,
+          "last_prune_reasons": {
+            "fixed_point": 27
+          },
+          "median_extension_seconds": 0.0965605,
+          "ng_store_max": 27,
+          "ng_store_min": 1,
+          "p95_extension_seconds": 0.587534,
+          "visit_prune_reasons": {
+            "fixed_point": 27
+          },
+          "visits": 27
+        }
+      ],
+      "mode": 0,
+      "ng_hits": 0,
+      "ng_reuse_rate": 0.0,
+      "nogoods": 27,
+      "tag": "iid0",
+      "tree_seal": {
+        "bytes": 1605,
+        "path": "generated/sp1198/seals/pilot_m0_iid0_tree.json",
+        "sha256": "2d3a25b747d048e2494f7c4852e55ae33c8c12bbbf0992b7cc4f7189f8c43250"
+      },
+      "true_prefix_in_conservative_frontier": null
+    },
+    {
+      "conservative_frontier_by_depth": {
+        "1": 14,
+        "2": 231
+      },
+      "conservative_frontier_total": 245,
+      "full_key_win": false,
+      "iid_proved_dead": false,
+      "kind": "plant",
+      "levels": [
+        {
+          "depth": 1,
+          "distinct_last_open": 27,
+          "distinct_last_pruned": 0,
+          "distinct_prefixes": 27,
+          "last_prune_reasons": {},
+          "median_extension_seconds": 0.270665,
+          "ng_store_max": 0,
+          "ng_store_min": 0,
+          "p95_extension_seconds": 1.80544,
+          "visit_prune_reasons": {
+            "open": 27
+          },
+          "visits": 27
+        },
+        {
+          "depth": 2,
+          "distinct_last_open": 230,
+          "distinct_last_pruned": 120,
+          "distinct_prefixes": 350,
+          "last_prune_reasons": {
+            "fixed_point": 12,
+            "nogood": 108
+          },
+          "median_extension_seconds": 0.190298,
+          "ng_store_max": 12,
+          "ng_store_min": 1,
+          "p95_extension_seconds": 1.26168,
+          "visit_prune_reasons": {
+            "fixed_point": 12,
+            "nogood": 108,
+            "open": 230
+          },
+          "visits": 350
+        }
+      ],
+      "mode": 0,
+      "ng_hits": 108,
+      "ng_reuse_rate": 0.2864721485411141,
+      "nogoods": 12,
+      "tag": "plant1",
+      "tree_seal": {
+        "bytes": 1623,
+        "path": "generated/sp1198/seals/pilot_m0_plant1_tree.json",
+        "sha256": "9fc3c214d7aa652be61f5d22a939bff926164c2b7711842868a8477230b0125a"
+      },
+      "true_prefix_in_conservative_frontier": true
+    },
+    {
+      "conservative_frontier_by_depth": {
+        "1": 5,
+        "2": 298
+      },
+      "conservative_frontier_total": 303,
+      "full_key_win": false,
+      "iid_proved_dead": false,
+      "kind": "null",
+      "levels": [
+        {
+          "depth": 1,
+          "distinct_last_open": 18,
+          "distinct_last_pruned": 9,
+          "distinct_prefixes": 27,
+          "last_prune_reasons": {
+            "fixed_point": 9
+          },
+          "median_extension_seconds": 0.220205,
+          "ng_store_max": 9,
+          "ng_store_min": 0,
+          "p95_extension_seconds": 0.272421,
+          "visit_prune_reasons": {
+            "fixed_point": 9,
+            "open": 18
+          },
+          "visits": 27
+        },
+        {
+          "depth": 2,
+          "distinct_last_open": 292,
+          "distinct_last_pruned": 53,
+          "distinct_prefixes": 345,
+          "last_prune_reasons": {
+            "bounded_search": 1,
+            "fixed_point": 5,
+            "nogood": 47
+          },
+          "median_extension_seconds": 0.197598,
+          "ng_store_max": 15,
+          "ng_store_min": 9,
+          "p95_extension_seconds": 1.08706,
+          "visit_prune_reasons": {
+            "bounded_search": 1,
+            "fixed_point": 5,
+            "nogood": 47,
+            "open": 292
+          },
+          "visits": 345
+        }
+      ],
+      "mode": 0,
+      "ng_hits": 47,
+      "ng_reuse_rate": 0.12634408602150538,
+      "nogoods": 15,
+      "tag": "null1",
+      "tree_seal": {
+        "bytes": 1617,
+        "path": "generated/sp1198/seals/pilot_m0_null1_tree.json",
+        "sha256": "757e43c94e2fe952f3bafe7d578c4a68fd4882f4ccf855cecafad4423b5f7b1b"
+      },
+      "true_prefix_in_conservative_frontier": null
+    },
+    {
+      "conservative_frontier_by_depth": {},
+      "conservative_frontier_total": 0,
+      "full_key_win": false,
+      "iid_proved_dead": true,
+      "kind": "iid",
+      "levels": [
+        {
+          "depth": 1,
+          "distinct_last_open": 0,
+          "distinct_last_pruned": 27,
+          "distinct_prefixes": 27,
+          "last_prune_reasons": {
+            "fixed_point": 27
+          },
+          "median_extension_seconds": 0.0374211,
+          "ng_store_max": 27,
+          "ng_store_min": 1,
+          "p95_extension_seconds": 0.203165,
+          "visit_prune_reasons": {
+            "fixed_point": 27
+          },
+          "visits": 27
+        }
+      ],
+      "mode": 0,
+      "ng_hits": 0,
+      "ng_reuse_rate": 0.0,
+      "nogoods": 27,
+      "tag": "iid1",
+      "tree_seal": {
+        "bytes": 1607,
+        "path": "generated/sp1198/seals/pilot_m0_iid1_tree.json",
+        "sha256": "f1d30ba2f69adb8cd9034fb6a837b978bbb878be745341c9baf919d09ad6bcbe"
+      },
+      "true_prefix_in_conservative_frontier": null
+    },
+    {
+      "conservative_frontier_by_depth": {
+        "2": 204,
+        "3": 108
+      },
+      "conservative_frontier_total": 312,
+      "full_key_win": false,
+      "iid_proved_dead": false,
+      "kind": "plant",
+      "levels": [
+        {
+          "depth": 1,
+          "distinct_last_open": 9,
+          "distinct_last_pruned": 18,
+          "distinct_prefixes": 27,
+          "last_prune_reasons": {
+            "fixed_point": 18
+          },
+          "median_extension_seconds": 0.105906,
+          "ng_store_max": 18,
+          "ng_store_min": 0,
+          "p95_extension_seconds": 1.17098,
+          "visit_prune_reasons": {
+            "fixed_point": 18,
+            "open": 9
+          },
+          "visits": 27
+        },
+        {
+          "depth": 2,
+          "distinct_last_open": 208,
+          "distinct_last_pruned": 35,
+          "distinct_prefixes": 243,
+          "last_prune_reasons": {
+            "bounded_search": 1,
+            "fixed_point": 25,
+            "nogood": 9
+          },
+          "median_extension_seconds": 0.211846,
+          "ng_store_max": 45,
+          "ng_store_min": 18,
+          "p95_extension_seconds": 1.06905,
+          "visit_prune_reasons": {
+            "bounded_search": 1,
+            "fixed_point": 25,
+            "nogood": 9,
+            "open": 208
+          },
+          "visits": 243
+        },
+        {
+          "depth": 3,
+          "distinct_last_open": 84,
+          "distinct_last_pruned": 0,
+          "distinct_prefixes": 84,
+          "last_prune_reasons": {},
+          "median_extension_seconds": 0.20832450000000002,
+          "ng_store_max": 45,
+          "ng_store_min": 45,
+          "p95_extension_seconds": 1.30903,
+          "visit_prune_reasons": {
+            "open": 84
+          },
+          "visits": 84
+        }
+      ],
+      "mode": 1,
+      "ng_hits": 8,
+      "ng_reuse_rate": 0.022598870056497175,
+      "nogoods": 45,
+      "tag": "plant0",
+      "tree_seal": {
+        "bytes": 1624,
+        "path": "generated/sp1198/seals/pilot_m1_plant0_tree.json",
+        "sha256": "002a873600b4ef6d6f69c1339d448c11ce334d1ad4b49629dd47f88ee4a8e996"
+      },
+      "true_prefix_in_conservative_frontier": true
+    },
+    {
+      "conservative_frontier_by_depth": {
+        "1": 11,
+        "2": 292
+      },
+      "conservative_frontier_total": 303,
+      "full_key_win": false,
+      "iid_proved_dead": false,
+      "kind": "null",
+      "levels": [
+        {
+          "depth": 1,
+          "distinct_last_open": 24,
+          "distinct_last_pruned": 3,
+          "distinct_prefixes": 27,
+          "last_prune_reasons": {
+            "fixed_point": 3
+          },
+          "median_extension_seconds": 0.215484,
+          "ng_store_max": 3,
+          "ng_store_min": 0,
+          "p95_extension_seconds": 0.29906,
+          "visit_prune_reasons": {
+            "fixed_point": 3,
+            "open": 24
+          },
+          "visits": 27
+        },
+        {
+          "depth": 2,
+          "distinct_last_open": 292,
+          "distinct_last_pruned": 59,
+          "distinct_prefixes": 351,
+          "last_prune_reasons": {
+            "bounded_search": 25,
+            "fixed_point": 21,
+            "nogood": 13
+          },
+          "median_extension_seconds": 0.224188,
+          "ng_store_max": 50,
+          "ng_store_min": 4,
+          "p95_extension_seconds": 0.944597,
+          "visit_prune_reasons": {
+            "bounded_search": 25,
+            "fixed_point": 21,
+            "nogood": 13,
+            "open": 292
+          },
+          "visits": 351
+        }
+      ],
+      "mode": 1,
+      "ng_hits": 12,
+      "ng_reuse_rate": 0.031746031746031744,
+      "nogoods": 50,
+      "tag": "null0",
+      "tree_seal": {
+        "bytes": 1616,
+        "path": "generated/sp1198/seals/pilot_m1_null0_tree.json",
+        "sha256": "594d39b9c204ad6b2e633099a504def62f63b677bf77312474c34015958fbc1a"
+      },
+      "true_prefix_in_conservative_frontier": null
+    },
+    {
+      "conservative_frontier_by_depth": {},
+      "conservative_frontier_total": 0,
+      "full_key_win": false,
+      "iid_proved_dead": true,
+      "kind": "iid",
+      "levels": [
+        {
+          "depth": 1,
+          "distinct_last_open": 0,
+          "distinct_last_pruned": 27,
+          "distinct_prefixes": 27,
+          "last_prune_reasons": {
+            "fixed_point": 26,
+            "nogood": 1
+          },
+          "median_extension_seconds": 0.0340468,
+          "ng_store_max": 27,
+          "ng_store_min": 1,
+          "p95_extension_seconds": 0.243896,
+          "visit_prune_reasons": {
+            "fixed_point": 26,
+            "nogood": 1
+          },
+          "visits": 27
+        }
+      ],
+      "mode": 1,
+      "ng_hits": 0,
+      "ng_reuse_rate": 0.0,
+      "nogoods": 27,
+      "tag": "iid0",
+      "tree_seal": {
+        "bytes": 1605,
+        "path": "generated/sp1198/seals/pilot_m1_iid0_tree.json",
+        "sha256": "d8f3fd81abb4e440ed2f7bb572dfe82f28e29dcd32712407c9a0863e00c5c493"
+      },
+      "true_prefix_in_conservative_frontier": null
+    },
+    {
+      "conservative_frontier_by_depth": {
+        "1": 7,
+        "2": 366
+      },
+      "conservative_frontier_total": 373,
+      "full_key_win": false,
+      "iid_proved_dead": false,
+      "kind": "plant",
+      "levels": [
+        {
+          "depth": 1,
+          "distinct_last_open": 27,
+          "distinct_last_pruned": 0,
+          "distinct_prefixes": 27,
+          "last_prune_reasons": {},
+          "median_extension_seconds": 0.224464,
+          "ng_store_max": 0,
+          "ng_store_min": 0,
+          "p95_extension_seconds": 0.511601,
+          "visit_prune_reasons": {
+            "open": 27
+          },
+          "visits": 27
+        },
+        {
+          "depth": 2,
+          "distinct_last_open": 344,
+          "distinct_last_pruned": 174,
+          "distinct_prefixes": 518,
+          "last_prune_reasons": {
+            "fixed_point": 12,
+            "nogood": 162
+          },
+          "median_extension_seconds": 0.156811,
+          "ng_store_max": 12,
+          "ng_store_min": 1,
+          "p95_extension_seconds": 0.586109,
+          "visit_prune_reasons": {
+            "fixed_point": 12,
+            "nogood": 162,
+            "open": 344
+          },
+          "visits": 518
+        }
+      ],
+      "mode": 1,
+      "ng_hits": 162,
+      "ng_reuse_rate": 0.29724770642201837,
+      "nogoods": 12,
+      "tag": "plant1",
+      "tree_seal": {
+        "bytes": 1623,
+        "path": "generated/sp1198/seals/pilot_m1_plant1_tree.json",
+        "sha256": "c1c4c02c1c1a01edf662c1122dd2d4bca0f1d3f1990ba7567e1cb266ab70adf5"
+      },
+      "true_prefix_in_conservative_frontier": true
+    },
+    {
+      "conservative_frontier_by_depth": {
+        "1": 1,
+        "2": 393
+      },
+      "conservative_frontier_total": 394,
+      "full_key_win": false,
+      "iid_proved_dead": false,
+      "kind": "null",
+      "levels": [
+        {
+          "depth": 1,
+          "distinct_last_open": 18,
+          "distinct_last_pruned": 9,
+          "distinct_prefixes": 27,
+          "last_prune_reasons": {
+            "fixed_point": 9
+          },
+          "median_extension_seconds": 0.165839,
+          "ng_store_max": 9,
+          "ng_store_min": 0,
+          "p95_extension_seconds": 0.900875,
+          "visit_prune_reasons": {
+            "fixed_point": 9,
+            "open": 18
+          },
+          "visits": 27
+        },
+        {
+          "depth": 2,
+          "distinct_last_open": 368,
+          "distinct_last_pruned": 66,
+          "distinct_prefixes": 434,
+          "last_prune_reasons": {
+            "bounded_search": 1,
+            "fixed_point": 5,
+            "nogood": 60
+          },
+          "median_extension_seconds": 0.1607555,
+          "ng_store_max": 15,
+          "ng_store_min": 9,
+          "p95_extension_seconds": 0.804167,
+          "visit_prune_reasons": {
+            "bounded_search": 1,
+            "fixed_point": 5,
+            "nogood": 60,
+            "open": 368
+          },
+          "visits": 434
+        }
+      ],
+      "mode": 1,
+      "ng_hits": 60,
+      "ng_reuse_rate": 0.1301518438177874,
+      "nogoods": 15,
+      "tag": "null1",
+      "tree_seal": {
+        "bytes": 1617,
+        "path": "generated/sp1198/seals/pilot_m1_null1_tree.json",
+        "sha256": "9c42b2b9f72ea2bd9f1c99230db75abfc352531729b4f27f78e26de391e1871a"
+      },
+      "true_prefix_in_conservative_frontier": null
+    },
+    {
+      "conservative_frontier_by_depth": {},
+      "conservative_frontier_total": 0,
+      "full_key_win": false,
+      "iid_proved_dead": true,
+      "kind": "iid",
+      "levels": [
+        {
+          "depth": 1,
+          "distinct_last_open": 0,
+          "distinct_last_pruned": 27,
+          "distinct_prefixes": 27,
+          "last_prune_reasons": {
+            "fixed_point": 26,
+            "nogood": 1
+          },
+          "median_extension_seconds": 0.0330052,
+          "ng_store_max": 27,
+          "ng_store_min": 1,
+          "p95_extension_seconds": 0.345777,
+          "visit_prune_reasons": {
+            "fixed_point": 26,
+            "nogood": 1
+          },
+          "visits": 27
+        }
+      ],
+      "mode": 1,
+      "ng_hits": 0,
+      "ng_reuse_rate": 0.0,
+      "nogoods": 27,
+      "tag": "iid1",
+      "tree_seal": {
+        "bytes": 1606,
+        "path": "generated/sp1198/seals/pilot_m1_iid1_tree.json",
+        "sha256": "29942e7fa61cd51b88d760fa4aedd315a818c024ee32e52cc0eb187a40b1e80b"
+      },
+      "true_prefix_in_conservative_frontier": null
+    },
+    {
+      "conservative_frontier_by_depth": {
+        "1": 24,
+        "2": 51,
+        "3": 76,
+        "4": 129,
+        "5": 47,
+        "6": 174,
+        "7": 130,
+        "8": 3,
+        "9": 58
+      },
+      "conservative_frontier_total": 692,
+      "full_key_win": false,
+      "iid_proved_dead": false,
+      "kind": "plant",
+      "levels": [
+        {
+          "depth": 1,
+          "distinct_last_open": 2,
+          "distinct_last_pruned": 1,
+          "distinct_prefixes": 3,
+          "last_prune_reasons": {
+            "fixed_point": 1
+          },
+          "median_extension_seconds": 0.18356,
+          "ng_store_max": 3,
+          "ng_store_min": 0,
+          "p95_extension_seconds": 0.227566,
+          "visit_prune_reasons": {
+            "fixed_point": 1,
+            "open": 3
+          },
+          "visits": 4
+        },
+        {
+          "depth": 2,
+          "distinct_last_open": 3,
+          "distinct_last_pruned": 0,
+          "distinct_prefixes": 3,
+          "last_prune_reasons": {},
+          "median_extension_seconds": 0.176204,
+          "ng_store_max": 3,
+          "ng_store_min": 0,
+          "p95_extension_seconds": 0.198277,
+          "visit_prune_reasons": {
+            "open": 3
+          },
+          "visits": 3
+        },
+        {
+          "depth": 3,
+          "distinct_last_open": 5,
+          "distinct_last_pruned": 0,
+          "distinct_prefixes": 5,
+          "last_prune_reasons": {},
+          "median_extension_seconds": 0.152133,
+          "ng_store_max": 32,
+          "ng_store_min": 0,
+          "p95_extension_seconds": 0.952712,
+          "visit_prune_reasons": {
+            "open": 6
+          },
+          "visits": 6
+        },
+        {
+          "depth": 4,
+          "distinct_last_open": 2,
+          "distinct_last_pruned": 4,
+          "distinct_prefixes": 6,
+          "last_prune_reasons": {
+            "fixed_point": 4
+          },
+          "median_extension_seconds": 0.38880349999999997,
+          "ng_store_max": 32,
+          "ng_store_min": 1,
+          "p95_extension_seconds": 1.66532,
+          "visit_prune_reasons": {
+            "fixed_point": 4,
+            "open": 2
+          },
+          "visits": 6
+        },
+        {
+          "depth": 5,
+          "distinct_last_open": 7,
+          "distinct_last_pruned": 0,
+          "distinct_prefixes": 7,
+          "last_prune_reasons": {},
+          "median_extension_seconds": 0.1708305,
+          "ng_store_max": 44,
+          "ng_store_min": 3,
+          "p95_extension_seconds": 0.909832,
+          "visit_prune_reasons": {
+            "open": 16
+          },
+          "visits": 16
+        },
+        {
+          "depth": 6,
+          "distinct_last_open": 6,
+          "distinct_last_pruned": 9,
+          "distinct_prefixes": 15,
+          "last_prune_reasons": {
+            "bounded_search": 1,
+            "fixed_point": 6,
+            "nogood": 2
+          },
+          "median_extension_seconds": 0.259081,
+          "ng_store_max": 44,
+          "ng_store_min": 3,
+          "p95_extension_seconds": 1.5888,
+          "visit_prune_reasons": {
+            "bounded_search": 2,
+            "fixed_point": 6,
+            "nogood": 2,
+            "open": 6
+          },
+          "visits": 16
+        },
+        {
+          "depth": 7,
+          "distinct_last_open": 1,
+          "distinct_last_pruned": 31,
+          "distinct_prefixes": 32,
+          "last_prune_reasons": {
+            "bounded_search": 4,
+            "fixed_point": 3,
+            "nogood": 24
+          },
+          "median_extension_seconds": 7.92e-07,
+          "ng_store_max": 44,
+          "ng_store_min": 4,
+          "p95_extension_seconds": 1.667e-06,
+          "visit_prune_reasons": {
+            "bounded_search": 13,
+            "fixed_point": 18,
+            "nogood": 2000,
+            "open": 1
+          },
+          "visits": 2032
+        },
+        {
+          "depth": 8,
+          "distinct_last_open": 3,
+          "distinct_last_pruned": 21,
+          "distinct_prefixes": 24,
+          "last_prune_reasons": {
+            "nogood": 21
+          },
+          "median_extension_seconds": 2.0415e-06,
+          "ng_store_max": 77,
+          "ng_store_min": 45,
+          "p95_extension_seconds": 0.371733,
+          "visit_prune_reasons": {
+            "bounded_search": 2,
+            "fixed_point": 19,
+            "nogood": 825,
+            "open": 156
+          },
+          "visits": 1002
+        },
+        {
+          "depth": 9,
+          "distinct_last_open": 0,
+          "distinct_last_pruned": 23,
+          "distinct_prefixes": 23,
+          "last_prune_reasons": {
+            "fixed_point": 2,
+            "nogood": 21
+          },
+          "median_extension_seconds": 5.5e-06,
+          "ng_store_max": 77,
+          "ng_store_min": 53,
+          "p95_extension_seconds": 0.481352,
+          "visit_prune_reasons": {
+            "fixed_point": 12,
+            "nogood": 144
+          },
+          "visits": 156
+        }
+      ],
+      "mode": 2,
+      "ng_hits": 2971,
+      "ng_reuse_rate": 0.9166923788954027,
+      "nogoods": 77,
+      "tag": "plant0",
+      "tree_seal": {
+        "bytes": 1623,
+        "path": "generated/sp1198/seals/pilot_m2_plant0_tree.json",
+        "sha256": "1baed3c6f0e995ffc1a43f7a02ec4a65a04601d65ef72a4cbf1454167410e4d7"
+      },
+      "true_prefix_in_conservative_frontier": true
+    },
+    {
+      "conservative_frontier_by_depth": {
+        "1": 26,
+        "2": 26,
+        "3": 26,
+        "4": 26,
+        "5": 3,
+        "6": 42,
+        "7": 40,
+        "8": 135,
+        "9": 44
+      },
+      "conservative_frontier_total": 368,
+      "full_key_win": false,
+      "iid_proved_dead": false,
+      "kind": "null",
+      "levels": [
+        {
+          "depth": 1,
+          "distinct_last_open": 1,
+          "distinct_last_pruned": 0,
+          "distinct_prefixes": 1,
+          "last_prune_reasons": {},
+          "median_extension_seconds": 0.0923692,
+          "ng_store_max": 0,
+          "ng_store_min": 0,
+          "p95_extension_seconds": 0.0923692,
+          "visit_prune_reasons": {
+            "open": 1
+          },
+          "visits": 1
+        },
+        {
+          "depth": 2,
+          "distinct_last_open": 1,
+          "distinct_last_pruned": 0,
+          "distinct_prefixes": 1,
+          "last_prune_reasons": {},
+          "median_extension_seconds": 0.434694,
+          "ng_store_max": 0,
+          "ng_store_min": 0,
+          "p95_extension_seconds": 0.434694,
+          "visit_prune_reasons": {
+            "open": 1
+          },
+          "visits": 1
+        },
+        {
+          "depth": 3,
+          "distinct_last_open": 1,
+          "distinct_last_pruned": 0,
+          "distinct_prefixes": 1,
+          "last_prune_reasons": {},
+          "median_extension_seconds": 0.136909,
+          "ng_store_max": 0,
+          "ng_store_min": 0,
+          "p95_extension_seconds": 0.136909,
+          "visit_prune_reasons": {
+            "open": 1
+          },
+          "visits": 1
+        },
+        {
+          "depth": 4,
+          "distinct_last_open": 1,
+          "distinct_last_pruned": 0,
+          "distinct_prefixes": 1,
+          "last_prune_reasons": {},
+          "median_extension_seconds": 0.186145,
+          "ng_store_max": 0,
+          "ng_store_min": 0,
+          "p95_extension_seconds": 0.186145,
+          "visit_prune_reasons": {
+            "open": 1
+          },
+          "visits": 1
+        },
+        {
+          "depth": 5,
+          "distinct_last_open": 2,
+          "distinct_last_pruned": 22,
+          "distinct_prefixes": 24,
+          "last_prune_reasons": {
+            "nogood": 22
+          },
+          "median_extension_seconds": 5e-07,
+          "ng_store_max": 43,
+          "ng_store_min": 1,
+          "p95_extension_seconds": 0.11804,
+          "visit_prune_reasons": {
+            "bounded_search": 8,
+            "fixed_point": 14,
+            "nogood": 1068,
+            "open": 88
+          },
+          "visits": 1178
+        },
+        {
+          "depth": 6,
+          "distinct_last_open": 2,
+          "distinct_last_pruned": 10,
+          "distinct_prefixes": 12,
+          "last_prune_reasons": {
+            "bounded_search": 1,
+            "fixed_point": 1,
+            "nogood": 8
+          },
+          "median_extension_seconds": 3.8335e-06,
+          "ng_store_max": 43,
+          "ng_store_min": 16,
+          "p95_extension_seconds": 1.18496,
+          "visit_prune_reasons": {
+            "bounded_search": 3,
+            "fixed_point": 5,
+            "nogood": 59,
+            "open": 21
+          },
+          "visits": 88
+        },
+        {
+          "depth": 7,
+          "distinct_last_open": 6,
+          "distinct_last_pruned": 8,
+          "distinct_prefixes": 14,
+          "last_prune_reasons": {
+            "bounded_search": 6,
+            "nogood": 2
+          },
+          "median_extension_seconds": 0.21093,
+          "ng_store_max": 43,
+          "ng_store_min": 25,
+          "p95_extension_seconds": 1.88459,
+          "visit_prune_reasons": {
+            "bounded_search": 8,
+            "nogood": 5,
+            "open": 8
+          },
+          "visits": 21
+        },
+        {
+          "depth": 8,
+          "distinct_last_open": 2,
+          "distinct_last_pruned": 25,
+          "distinct_prefixes": 27,
+          "last_prune_reasons": {
+            "bounded_search": 2,
+            "fixed_point": 3,
+            "nogood": 20
+          },
+          "median_extension_seconds": 3.5e-06,
+          "ng_store_max": 72,
+          "ng_store_min": 26,
+          "p95_extension_seconds": 1.76216,
+          "visit_prune_reasons": {
+            "bounded_search": 11,
+            "fixed_point": 13,
+            "nogood": 118,
+            "open": 15
+          },
+          "visits": 157
+        },
+        {
+          "depth": 9,
+          "distinct_last_open": 0,
+          "distinct_last_pruned": 10,
+          "distinct_prefixes": 10,
+          "last_prune_reasons": {
+            "fixed_point": 6,
+            "nogood": 4
+          },
+          "median_extension_seconds": 1.08662,
+          "ng_store_max": 72,
+          "ng_store_min": 51,
+          "p95_extension_seconds": 2.61314,
+          "visit_prune_reasons": {
+            "fixed_point": 10,
+            "nogood": 5
+          },
+          "visits": 15
+        }
+      ],
+      "mode": 2,
+      "ng_hits": 1255,
+      "ng_reuse_rate": 0.85724043715847,
+      "nogoods": 72,
+      "tag": "null0",
+      "tree_seal": {
+        "bytes": 1616,
+        "path": "generated/sp1198/seals/pilot_m2_null0_tree.json",
+        "sha256": "f7373cd3767c517b035fd16ce926dbde14a53f591dce004bf90ea9009475816f"
+      },
+      "true_prefix_in_conservative_frontier": null
+    },
+    {
+      "conservative_frontier_by_depth": {},
+      "conservative_frontier_total": 0,
+      "full_key_win": false,
+      "iid_proved_dead": true,
+      "kind": "iid",
+      "levels": [
+        {
+          "depth": 1,
+          "distinct_last_open": 0,
+          "distinct_last_pruned": 27,
+          "distinct_prefixes": 27,
+          "last_prune_reasons": {
+            "fixed_point": 3,
+            "nogood": 24
+          },
+          "median_extension_seconds": 1.66e-07,
+          "ng_store_max": 27,
+          "ng_store_min": 1,
+          "p95_extension_seconds": 2.5e-07,
+          "visit_prune_reasons": {
+            "fixed_point": 27,
+            "nogood": 2000
+          },
+          "visits": 2027
+        }
+      ],
+      "mode": 2,
+      "ng_hits": 2000,
+      "ng_reuse_rate": 0.986679822397632,
+      "nogoods": 27,
+      "tag": "iid0",
+      "tree_seal": {
+        "bytes": 1607,
+        "path": "generated/sp1198/seals/pilot_m2_iid0_tree.json",
+        "sha256": "682ff7dbc53a8fcda2cef073742a5f87f018814ef25d670a48769029a3bf15c1"
+      },
+      "true_prefix_in_conservative_frontier": null
+    },
+    {
+      "conservative_frontier_by_depth": {
+        "1": 25,
+        "2": 52,
+        "3": 26,
+        "4": 24,
+        "5": 78,
+        "6": 26,
+        "7": 26,
+        "8": 3,
+        "9": 25,
+        "10": 17,
+        "11": 16
+      },
+      "conservative_frontier_total": 318,
+      "full_key_win": false,
+      "iid_proved_dead": false,
+      "kind": "plant",
+      "levels": [
+        {
+          "depth": 1,
+          "distinct_last_open": 2,
+          "distinct_last_pruned": 0,
+          "distinct_prefixes": 2,
+          "last_prune_reasons": {},
+          "median_extension_seconds": 0.13900400000000002,
+          "ng_store_max": 1,
+          "ng_store_min": 0,
+          "p95_extension_seconds": 0.169742,
+          "visit_prune_reasons": {
+            "open": 2
+          },
+          "visits": 2
+        },
+        {
+          "depth": 2,
+          "distinct_last_open": 1,
+          "distinct_last_pruned": 1,
+          "distinct_prefixes": 2,
+          "last_prune_reasons": {
+            "fixed_point": 1
+          },
+          "median_extension_seconds": 0.19718115,
+          "ng_store_max": 1,
+          "ng_store_min": 1,
+          "p95_extension_seconds": 0.312452,
+          "visit_prune_reasons": {
+            "fixed_point": 1,
+            "open": 1
+          },
+          "visits": 2
+        },
+        {
+          "depth": 3,
+          "distinct_last_open": 1,
+          "distinct_last_pruned": 0,
+          "distinct_prefixes": 1,
+          "last_prune_reasons": {},
+          "median_extension_seconds": 0.147599,
+          "ng_store_max": 1,
+          "ng_store_min": 1,
+          "p95_extension_seconds": 0.147599,
+          "visit_prune_reasons": {
+            "open": 1
+          },
+          "visits": 1
+        },
+        {
+          "depth": 4,
+          "distinct_last_open": 3,
+          "distinct_last_pruned": 0,
+          "distinct_prefixes": 3,
+          "last_prune_reasons": {},
+          "median_extension_seconds": 0.180168,
+          "ng_store_max": 3,
+          "ng_store_min": 1,
+          "p95_extension_seconds": 0.181646,
+          "visit_prune_reasons": {
+            "open": 3
+          },
+          "visits": 3
+        },
+        {
+          "depth": 5,
+          "distinct_last_open": 1,
+          "distinct_last_pruned": 2,
+          "distinct_prefixes": 3,
+          "last_prune_reasons": {
+            "fixed_point": 2
+          },
+          "median_extension_seconds": 0.936819,
+          "ng_store_max": 3,
+          "ng_store_min": 2,
+          "p95_extension_seconds": 1.62778,
+          "visit_prune_reasons": {
+            "fixed_point": 2,
+            "open": 1
+          },
+          "visits": 3
+        },
+        {
+          "depth": 6,
+          "distinct_last_open": 1,
+          "distinct_last_pruned": 0,
+          "distinct_prefixes": 1,
+          "last_prune_reasons": {},
+          "median_extension_seconds": 0.166874,
+          "ng_store_max": 3,
+          "ng_store_min": 3,
+          "p95_extension_seconds": 0.166874,
+          "visit_prune_reasons": {
+            "open": 1
+          },
+          "visits": 1
+        },
+        {
+          "depth": 7,
+          "distinct_last_open": 1,
+          "distinct_last_pruned": 0,
+          "distinct_prefixes": 1,
+          "last_prune_reasons": {},
+          "median_extension_seconds": 0.15531,
+          "ng_store_max": 3,
+          "ng_store_min": 3,
+          "p95_extension_seconds": 0.15531,
+          "visit_prune_reasons": {
+            "open": 1
+          },
+          "visits": 1
+        },
+        {
+          "depth": 8,
+          "distinct_last_open": 2,
+          "distinct_last_pruned": 22,
+          "distinct_prefixes": 24,
+          "last_prune_reasons": {
+            "nogood": 22
+          },
+          "median_extension_seconds": 5e-07,
+          "ng_store_max": 35,
+          "ng_store_min": 4,
+          "p95_extension_seconds": 1.542e-06,
+          "visit_prune_reasons": {
+            "bounded_search": 3,
+            "fixed_point": 19,
+            "nogood": 1965,
+            "open": 35
+          },
+          "visits": 2022
+        },
+        {
+          "depth": 9,
+          "distinct_last_open": 1,
+          "distinct_last_pruned": 28,
+          "distinct_prefixes": 29,
+          "last_prune_reasons": {
+            "fixed_point": 2,
+            "nogood": 26
+          },
+          "median_extension_seconds": 2.292e-06,
+          "ng_store_max": 67,
+          "ng_store_min": 18,
+          "p95_extension_seconds": 0.117126,
+          "visit_prune_reasons": {
+            "bounded_search": 1,
+            "fixed_point": 25,
+            "nogood": 1916,
+            "open": 112
+          },
+          "visits": 2054
+        },
+        {
+          "depth": 10,
+          "distinct_last_open": 1,
+          "distinct_last_pruned": 9,
+          "distinct_prefixes": 10,
+          "last_prune_reasons": {
+            "fixed_point": 2,
+            "nogood": 7
+          },
+          "median_extension_seconds": 7.104e-06,
+          "ng_store_max": 71,
+          "ng_store_min": 39,
+          "p95_extension_seconds": 0.731327,
+          "visit_prune_reasons": {
+            "fixed_point": 9,
+            "nogood": 82,
+            "open": 35
+          },
+          "visits": 126
+        },
+        {
+          "depth": 11,
+          "distinct_last_open": 0,
+          "distinct_last_pruned": 11,
+          "distinct_prefixes": 11,
+          "last_prune_reasons": {
+            "fixed_point": 4,
+            "nogood": 7
+          },
+          "median_extension_seconds": 7.833e-06,
+          "ng_store_max": 71,
+          "ng_store_min": 43,
+          "p95_extension_seconds": 2.33294,
+          "visit_prune_reasons": {
+            "fixed_point": 11,
+            "nogood": 24
+          },
+          "visits": 35
+        }
+      ],
+      "mode": 2,
+      "ng_hits": 3987,
+      "ng_reuse_rate": 0.9378969654199012,
+      "nogoods": 71,
+      "tag": "plant1",
+      "tree_seal": {
+        "bytes": 1623,
+        "path": "generated/sp1198/seals/pilot_m2_plant1_tree.json",
+        "sha256": "f0d7c5c06551dba65b84258d879b6317020ed12545edb5487ab2b99866eaab62"
+      },
+      "true_prefix_in_conservative_frontier": true
+    },
+    {
+      "conservative_frontier_by_depth": {
+        "1": 24,
+        "2": 77,
+        "3": 77,
+        "4": 52,
+        "5": 26,
+        "6": 24,
+        "7": 77,
+        "8": 31,
+        "9": 372,
+        "10": 816
+      },
+      "conservative_frontier_total": 1576,
+      "full_key_win": false,
+      "iid_proved_dead": false,
+      "kind": "null",
+      "levels": [
+        {
+          "depth": 1,
+          "distinct_last_open": 3,
+          "distinct_last_pruned": 0,
+          "distinct_prefixes": 3,
+          "last_prune_reasons": {},
+          "median_extension_seconds": 0.339779,
+          "ng_store_max": 3,
+          "ng_store_min": 0,
+          "p95_extension_seconds": 0.420327,
+          "visit_prune_reasons": {
+            "open": 4
+          },
+          "visits": 4
+        },
+        {
+          "depth": 2,
+          "distinct_last_open": 3,
+          "distinct_last_pruned": 1,
+          "distinct_prefixes": 4,
+          "last_prune_reasons": {
+            "fixed_point": 1
+          },
+          "median_extension_seconds": 0.158557,
+          "ng_store_max": 3,
+          "ng_store_min": 0,
+          "p95_extension_seconds": 1.08897,
+          "visit_prune_reasons": {
+            "fixed_point": 1,
+            "open": 3
+          },
+          "visits": 4
+        },
+        {
+          "depth": 3,
+          "distinct_last_open": 2,
+          "distinct_last_pruned": 2,
+          "distinct_prefixes": 4,
+          "last_prune_reasons": {
+            "fixed_point": 2
+          },
+          "median_extension_seconds": 0.150829,
+          "ng_store_max": 4,
+          "ng_store_min": 1,
+          "p95_extension_seconds": 0.79494,
+          "visit_prune_reasons": {
+            "fixed_point": 2,
+            "open": 2
+          },
+          "visits": 4
+        },
+        {
+          "depth": 4,
+          "distinct_last_open": 1,
+          "distinct_last_pruned": 1,
+          "distinct_prefixes": 2,
+          "last_prune_reasons": {
+            "fixed_point": 1
+          },
+          "median_extension_seconds": 0.26547485,
+          "ng_store_max": 4,
+          "ng_store_min": 4,
+          "p95_extension_seconds": 0.456287,
+          "visit_prune_reasons": {
+            "fixed_point": 1,
+            "open": 1
+          },
+          "visits": 2
+        },
+        {
+          "depth": 5,
+          "distinct_last_open": 1,
+          "distinct_last_pruned": 0,
+          "distinct_prefixes": 1,
+          "last_prune_reasons": {},
+          "median_extension_seconds": 0.552057,
+          "ng_store_max": 4,
+          "ng_store_min": 4,
+          "p95_extension_seconds": 0.552057,
+          "visit_prune_reasons": {
+            "open": 1
+          },
+          "visits": 1
+        },
+        {
+          "depth": 6,
+          "distinct_last_open": 3,
+          "distinct_last_pruned": 0,
+          "distinct_prefixes": 3,
+          "last_prune_reasons": {},
+          "median_extension_seconds": 0.49138550000000003,
+          "ng_store_max": 33,
+          "ng_store_min": 4,
+          "p95_extension_seconds": 0.857211,
+          "visit_prune_reasons": {
+            "open": 4
+          },
+          "visits": 4
+        },
+        {
+          "depth": 7,
+          "distinct_last_open": 2,
+          "distinct_last_pruned": 2,
+          "distinct_prefixes": 4,
+          "last_prune_reasons": {
+            "bounded_search": 2
+          },
+          "median_extension_seconds": 0.354196,
+          "ng_store_max": 33,
+          "ng_store_min": 4,
+          "p95_extension_seconds": 0.435036,
+          "visit_prune_reasons": {
+            "bounded_search": 2,
+            "open": 2
+          },
+          "visits": 4
+        },
+        {
+          "depth": 8,
+          "distinct_last_open": 16,
+          "distinct_last_pruned": 7,
+          "distinct_prefixes": 23,
+          "last_prune_reasons": {
+            "bounded_search": 3,
+            "nogood": 4
+          },
+          "median_extension_seconds": 0.219193,
+          "ng_store_max": 86,
+          "ng_store_min": 4,
+          "p95_extension_seconds": 0.872974,
+          "visit_prune_reasons": {
+            "bounded_search": 7,
+            "nogood": 15,
+            "open": 105
+          },
+          "visits": 127
+        },
+        {
+          "depth": 9,
+          "distinct_last_open": 34,
+          "distinct_last_pruned": 27,
+          "distinct_prefixes": 61,
+          "last_prune_reasons": {
+            "bounded_search": 18,
+            "nogood": 9
+          },
+          "median_extension_seconds": 0.169064,
+          "ng_store_max": 86,
+          "ng_store_min": 4,
+          "p95_extension_seconds": 1.40753,
+          "visit_prune_reasons": {
+            "bounded_search": 27,
+            "nogood": 25,
+            "open": 53
+          },
+          "visits": 105
+        },
+        {
+          "depth": 10,
+          "distinct_last_open": 0,
+          "distinct_last_pruned": 75,
+          "distinct_prefixes": 75,
+          "last_prune_reasons": {
+            "bounded_search": 11,
+            "fixed_point": 9,
+            "nogood": 55
+          },
+          "median_extension_seconds": 5.83e-07,
+          "ng_store_max": 85,
+          "ng_store_min": 5,
+          "p95_extension_seconds": 1.042e-06,
+          "visit_prune_reasons": {
+            "bounded_search": 11,
+            "fixed_point": 35,
+            "nogood": 2032
+          },
+          "visits": 2078
+        }
+      ],
+      "mode": 2,
+      "ng_hits": 2072,
+      "ng_reuse_rate": 0.8877463581833762,
+      "nogoods": 86,
+      "tag": "null1",
+      "tree_seal": {
+        "bytes": 1617,
+        "path": "generated/sp1198/seals/pilot_m2_null1_tree.json",
+        "sha256": "2809d61a401f1f972e5f98aa910bd1dc61d836ba1f3dcf5b6bb3c4484daac515"
+      },
+      "true_prefix_in_conservative_frontier": null
+    },
+    {
+      "conservative_frontier_by_depth": {},
+      "conservative_frontier_total": 0,
+      "full_key_win": false,
+      "iid_proved_dead": true,
+      "kind": "iid",
+      "levels": [
+        {
+          "depth": 1,
+          "distinct_last_open": 0,
+          "distinct_last_pruned": 27,
+          "distinct_prefixes": 27,
+          "last_prune_reasons": {
+            "fixed_point": 3,
+            "nogood": 24
+          },
+          "median_extension_seconds": 8.3e-08,
+          "ng_store_max": 27,
+          "ng_store_min": 1,
+          "p95_extension_seconds": 1.25e-07,
+          "visit_prune_reasons": {
+            "fixed_point": 27,
+            "nogood": 2000
+          },
+          "visits": 2027
+        }
+      ],
+      "mode": 2,
+      "ng_hits": 2000,
+      "ng_reuse_rate": 0.986679822397632,
+      "nogoods": 27,
+      "tag": "iid1",
+      "tree_seal": {
+        "bytes": 1606,
+        "path": "generated/sp1198/seals/pilot_m2_iid1_tree.json",
+        "sha256": "c37606251d6ad7b9b9cb3af300de475484aec5f8135e0f56ec9222edb227edbe"
+      },
+      "true_prefix_in_conservative_frontier": null
+    }
+  ],
+  "rule": "Counts are visits and distinct evaluated unit prefixes, not exact legal-prefix counts or a complete unexamined frontier. Last-open entries are conservative until revisited against newer nogoods. Word scheduling may revisit an intermediate prefix across many chunks. Both iid fallback trees die; zero plant wins makes all modes unpowered independently of scheduler-specific completed_depth."
+}
