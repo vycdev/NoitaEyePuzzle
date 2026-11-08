@@ -1,3 +1,13 @@
+<!-- BEGIN_DAILY_STEP1201 -->
+## Daily summary — November8,2026,step1201
+
+We built a separate check of the puzzle rule that the previous search rejected.
+The separate checker matched all twelve small practice puzzles but did not finish the real-message check within thirty minutes.
+We also tested whether reading backwards, carrying memory between messages, or adding Finnish letters changes the result.
+The practice searches recovered enough letters in 3 of 6 cases, and 1 fresh recovery tests passed.
+No readable Eye text appeared, and the next useful task is to make the separate checker faster on invented messages.
+<!-- END_DAILY_STEP1201 -->
+
 <!-- BEGIN_DAILY_STEP1198 -->
 ## Daily summary — November 8, 2026, step 1198
 
@@ -26937,3 +26947,50 @@ Report: [MARATHON105](../MARATHON105_20261108.md). Receipts: results/marathon105
 |1198 census|Shared proof propagation can refute a complete Eye opening layer beyond depth2.|Every Eye prefix dead at a resolved layer while all4parent controls keep open prefixes.|No-beam E1/W1/E2 then E4/W4/E5 census with equal per-case caps and serialized continuation.|UNCLEAR: E1INDETERMINATE;E4INDETERMINATE;no readable text.|[('Eye', [(1, 27, 24, 0), (2, 648, 566, 0), (3, 5421, 5385, 9861)]), ('null0', [(1, 27, 24, 0), (2, 648, 377, 0), (3, 6166, 4518, 4013)]), ('null1', [(1, 27, 24, 0), (2, 648, 379, 0), (3, 6364, 5345, 3869)]), ('null2', [(1, 27, 24, 0), (2, 648, 568, 0), (3, 5410, 4454, 9926)]), ('null3', [(1, 27, 24, 0), (2, 648, 566, 0), (3, 5552, 5507, 9730)])].|
 |1198 tail|The same no-crib whole-packet tree can solve fresh bilingual plants under a longer cap.|At least1007/1027correct with legal full re-encryption and certified residual equivalence.|Fresh alternating English/Finnish1800secondR calls; outputs sealed before answers.|UNCLEAR: capped search does not exclude the host.|2calls;0threshold successes;no readable Eye text.|
 Detailed evidence: [SIBPROP](SIBPROP_20261108.md).
+
+
+A fixed rule for choosing between two equivalent letter namings corrected both earlier mistakes and kept all nine correct test results unchanged. The new test recovered all four hidden English/Finnish messages exactly, while the Eye search and all scrambled controls produced no readable text.
+
+|ID|Tier|Idea|Verdict|Numerical evidence|
+|---|---|---|---|---|
+|1199-SYM|1|M1-3 reflection selector|CONTROLS PASS|12 reduced exhaustive puzzles,28 legal keys,6 cross cell 49; 11/11 development ≥1007; 9 exact unchanged; random 2/4 reflection|
+|1199-GATE|1|Fresh M1-3 R owner gate 1,800 s|PASS|before [1027, 1027, 1027, 1027]; after [1027, 1027, 1027, 1027];null UNSAT 4/4; no readable nulls=True|
+|1199-EYE|1|One gated frozen M1-3 Eye R with matched parents|[('Eye', 'UNSAT'), ('null0', 'UNSAT'), ('null1', 'UNSAT'), ('null2', 'UNSAT'), ('null3', 'UNSAT')]|489.332770221 paid bits/counting crossover 302.028940254; readable=False; see notes/RGATE_20261108.md|
+|1199-TAIL|1|Fresh long-cap ciphertext-only pairs|DIAGNOSTIC|8 calls; 0 SAT; 8 CAPPED; no gate credit|
+
+NEXT: Run a matched PM-versus-OLD M1-6 R pilot on fresh English/Finnish plants with caps of 1,800 seconds, with complete reduced controls.
+
+
+# Step1200 lane3 Tier1 handoff
+
+Four of twelve memory-clock designs passed the full checks and recovered both synthetic messages at the required accuracy; ten passed the initial screen. I collected the failed Kalevala job, fixed the child-exit race, and prepared a tested 44-hour request that gates every later Eye decode.
+
+
+|Idea|Test|Outcome|
+|---|---|---|
+|MARATHON105 predecessor classes, nonuniform detents and public resets|12literal models,48encoder replays,7populated A27 cells*200paired draws, T0 control and concrete reduced key-set separations|**UNCLEAR for eyes / SYNTHETIC POWERED:**10screen passes; frozen top4 LETTER049, EDGE49_10, MIRROR9, KEYROW12. Six scoped new class-sharing axes, six extensions; no independent cipher SIGNAL.|
+|Exact class-memory R controls and selector|48complete reduced key-set comparisons,24corruption mutants,4key-only1027/1027 controls; finite identity/reflection audits; held-out EN/FI4gram selector outside search|All4 controls PASS. Original supplied-plaintext positives strengthened before job freeze; caps are UNKNOWN, not model exclusions.|
+|MARATHON105 exposed R pilot and gated long job|Equal1800s EN/FI pilot calls; future fresh4plants+4null owner gate; only PASS permits one3600s Eye plus4structural parents|See PILOT1200 and FREEZE1200. No Eye read/hash/fit or fresh owner-gate credit in-step. Request m1family_1200,44h,2workers, submitted after tail receipts.|
+|Kalevala failure and own-child supervisor lifecycle|Collect1337 EYE_EMPTY shards;200 production-loop ESRCH races;15stand-in calls across SIGTERM/SIGKILL/resume|0caps/keys in completed legacy calls;0monitor faults in final race tests;1extra EMPTY attempt adoptable. Preserve original completed ranks and resume pins.|
+
+Report: [MARATHON105](../MARATHON105_20261108.md). Receipts: results/marathon105_1200_20261108/.
+
+Final update:4/4retained designs POWERED,8/8plants qualify,8213/8216characters correct and3residuals certified equivalent. Any SAT null fails the future owner gate; A27v3 is report-only. Full free-naming reduced audit covers14,717keys; all12function families are proved different from M1-3/M1-6 even allowing old AF-key gauges. No Eye input read/hash/fit or fresh owner-gate credit in-step.
+
+
+M1-6 chain-support controls passed, but all six matched OLD/PM/C R calls capped without completing the first outer setting. The fresh development pilot is running with one worker after the long-job status changed; no Eye bytes have been opened.
+
+|Step|Tier|Hypothesis|Test|Result|Numbers|Receipt|
+|---|---|---|---|---|---|---|
+|1202 M16EYE interim|1|Chain support powers exact M1-6 R|Finite controls and matched600s engine comparison; fresh1800s pilot pending|UNCLEAR|12keyset cases,6cross49,24mutants;0/6matched completions|notes/M16EYE_20261108.md;results/m16eye_1202_20261108/MATCHED1202.json|
+
+
+BASEMEM step 1203 is testing unchanged M1-3 predecessor memory over COSTAS19, STERN17 and BEATTY17 rank schedules. Synthetic admission, exact controls and exposed R pilots precede any fresh gate or Eye authorization.
+
+
+<!-- HOSTVAR1201_ROWS -->
+|Step|Hypothesis|Test|Outcome|
+|---|---|---|---|
+|1201 re-proof|A separately encoded M1-3 legality puzzle agrees with1199.|12complete reduced sets,6cross49,1UNSAT fault,2English1199packets, equal1800sEye/parent.|CAPPED; no readable Eye text. See[HOSTVAR](HOSTVAR_20261108.md).|
+|1201 hosts|One changed host assumption leaves a distinct viable M1-3 family.|RTL,CARRY,A30; A26dominated subset; counting,12reduced sets and full-key controls per admission.|Pilots [('RTL', 'POWERED'), ('CARRY', 'FAIL'), ('A30', 'FAIL')]; gates [('RTL', 'PASS')]; caps UNKNOWN.|
+|1201 tail|Original-host exact prefix bisection can rank the Eye among4parents.|49cell admission probe, original pinnedengine, common caps>=300s.|INCOMPLETE_TIME_LIMIT; exact ranks only when fully certified.|

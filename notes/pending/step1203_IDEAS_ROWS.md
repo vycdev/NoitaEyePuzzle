@@ -1,1 +1,0 @@
-BASEMEM step 1203 is testing unchanged M1-3 predecessor memory over COSTAS19, STERN17 and BEATTY17 rank schedules. Synthetic admission, exact controls and exposed R pilots precede any fresh gate or Eye authorization.

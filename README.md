@@ -1,7 +1,9 @@
 # Noita Eye Messages
 
-**No readable Eye text appeared.** SIBPROP reuses propagation and proved conflicts across opening prefixes. Exact controls passed; no-hint pilot TREE_UNPOWERED, fresh gate NOT_RUN_UNPOWERED. Deeper Eye and matched-null prefix censuses remain INDETERMINATE; open nodes are unresolved.
+**No readable Eye text appeared.** HOSTVAR independent M1-3 re-proof: CAPPED. RTL, CARRY and A30 passed complete small-puzzle controls and supplied-key checks. Exact pilot, fresh-gate and censored comparison outcomes remain separate in the report.
 
-[Report](notes/SIBPROP_20261108.md) · [Prior CRIBTREE](notes/CRIBTREE_20261108.md) · [Ledger](notes/IDEAS.md) · [Research map](research-map.html)
+[HOSTVAR](notes/HOSTVAR_20261108.md) · [Ledger](notes/IDEAS.md) · [Research map](research-map.html)
 
-NEXT: Develop incrementally maintained cell supports and indexed nogood lookup for the LP opening census, with exact split-run controls before fresh no-hint power testing.
+The 1199 Eye UNSAT excludes only its A27 AF/Prouhet host: phase zero and memory reset at each body start, left-to-right reading, and framed order E1,W1,E2,W2,E3,W3,E4,W4,E5.
+
+NEXT: Strengthen the independent M1-3 encoder on fresh synthetic full-size plants before another exclusion re-proof.
