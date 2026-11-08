@@ -1,0 +1,19 @@
+{
+  "bytes": 119125847,
+  "dependencies": "Python3.12,numpy,ortools,clang++; one library thread.",
+  "files": 2464,
+  "manifest": {
+    "bytes": 433517,
+    "path": "generated/nf1192/BULK_MANIFEST1192.json",
+    "sha256": "bda1850ce9cfa5592491c243aae164b2f37bd13896add947c82e185dadbc2a9f"
+  },
+  "preservation": "All historical sources, binaries, generated packets and receipts unchanged. Eye command only under FREEZE1192 and passed power.",
+  "regeneration": [
+    "scripts/nf1192_stage0.py (fresh books reservations pins preflight)",
+    "scripts/nf1192_controls.py (build and exact controls)",
+    "scripts/nf1192_stage2.py (unchanged development)",
+    "scripts/nf1192_stage3.py (freeze before fresh gate)",
+    "scripts/nf1192_stage4.py (freeze before power and Eye)",
+    "scripts/nf1192_audit.py (read-only physical replay)"
+  ]
+}

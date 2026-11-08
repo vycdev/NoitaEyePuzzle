@@ -1,3 +1,13 @@
+<!-- BEGIN_DAILY_STEP1192 -->
+## Daily summary — November 8, 2026, step1192
+
+We changed the puzzle search to decide what each symbol means before walking through the message.
+It passed complete checks on small puzzles and recovered both practice packets exactly when the letter steps were supplied.
+Giving twelve opening letters from one shared message group recovered all 1,027 characters in each of four fresh tests.
+All four hidden-opening menu checks passed, but the puzzle rule rejected all 34 real and 34 random opening guesses on the Eye messages.
+No readable Eye text appeared, and untried messages remain open possibilities.
+<!-- END_DAILY_STEP1192 -->
+
 <!-- BEGIN_DAILY_STEP1191 -->
 ## Daily summary — November 8, 2026, step 1191
 
@@ -26758,3 +26768,43 @@ All eleven designs that passed the early symbol-count screen recovered their dev
 |2026-11-08|1|The powered LP rung transfers to fresh hidden-key puzzle plants with unreadable matched nulls.|Frozen4plants/4nulls;seal all8 beforegrading;98% plus certified equivalence.|PASS C12 [1026, 1027, 1027, 1027].|MarginalFalse;noC24-toRtransfer. [PHASEPROP](PHASEPROP_20261108.md)|
 |2026-11-08|1|Eye legality exceeds frozen controls under PHASEPROP.|Firstcontrol300s then frozen branch;12identical1184control packets;independent physical prefix replay.|UNCLEAR: INDETERMINATE.|Eye[255, None];partialrank{"equal":0,"greater":0,"less":0,"total":12,"unresolved":12};readableFalse. [PHASEPROP](PHASEPROP_20261108.md)|
 |2026-11-08|1|Supplied h or a third step separates LP scaling bottlenecks.|Both reused H600s;4new ternary keyset controls/fullkey1027;both1188ternaryR600s.|UNCLEAR: bounded scaling results.|[('H', 0, 'CAPPED'), ('H', 1, 'CAPPED'), ('TERNARY_R', 0, 'CAPPED'), ('TERNARY_R', 1, 'CAPPED')]. [PHASEPROP](PHASEPROP_20261108.md)|
+
+
+|1192|NAMEFIRST naming-first and shorter-crib ladder|Tier1|H naming improvement; R unknown|N12exhaustive/12reverse/2fault/1027fullkeyPASS; powered=['C8', 'G12', 'G24', 'H']; L*=G12; gate=PASS[1027, 1027, 1027, 1027]; menu=34each; power=POWERED; Eye real={'UNSAT': 34} decoy={'UNSAT': 34}; readable=False|[Report](NAMEFIRST_20261108.md)|
+
+
+<!-- FOLDED1192 step1189_IDEAS_ROWS.md 47f27e6f06f70afd7976a3ce87985f1e91a60ee6b2e3fbbcda8d2f1263479003 -->
+# Step1189 Tier1 rows
+
+Fresh M1-3 ciphertext-only recovery passed one of two plants, so the R owner gate and Eye recovery decode were not run. The Eye prefix search and remaining menu fits stayed unresolved, while the sound prefilter rejected every authored form; no readable Eye text appeared.
+
+|ID|Hypothesis / expected observation|Test|Result|Numerical line|
+|---|---|---|---|---|
+|1189-R|M1-3 supports fresh ciphertext-only recovery|Two fresh plants and matched nulls, 600 seconds each; all outputs sealed before grading|UNCLEAR|EN 1021/1027 equivalent in 185.079 s; FI capped at 600.043 s; both nulls UNSAT; power FAIL 1/2|
+|1189-GATE|Powered R recovery authorizes one Eye decode|Fresh owner rule, >=3/4>=1007 plus equivalence and complete nonreadable nulls|UNCLEAR|Not run after power wall; EYE_NOT_RUN1189|
+|1189-DEATH|Eye has excess survival under M1-3|Equal 600 s exact frontier; separate 240 s probe|UNCLEAR|Eye [2,1028]; rank [1, 9] with 8 controls; UNKNOWN|
+|1189-FORMS|Previous-letter memory revives 1179 forms|Sound M1-6 phase prefilter, validated on 4 true cribs / 2 faults / 24 fresh supports|NOTHING|1024/1024 escape cell 3 but 0/1024 survive all necessary constraints; 131/1240 LEGACY survive|
+|1189-MENU|Surviving M1-6 C12 entries produce complete readable text|Inherited 4/4 C12 gate; paired 30 s fits and A27v3|UNCLEAR|{"decoy":{"CAPPED":80,"SAT":0,"UNRUN":1558,"UNSAT":626},"real":{"CAPPED":0,"SAT":0,"UNRUN":131,"UNSAT":2133}}; MENU_EXCESS UNRESOLVED|
+
+<!-- END_FOLDED1192 -->
+
+
+<!-- FOLDED1192 step1190_IDEAS_ROWS.md 5ade39c60040e8825cdd39a2f02cc66e4eb3b43373a5344fd9fa5efcb05329cb -->
+Step1190tested eight text-dependent clocks against the public mask and column profile; none achieved the frozen bilingual joint-fit threshold. Exact puzzle decoders, fresh recovery checks and a frozen Eye legality comparison were completed to the conditional scope below, with no readable Eye text.
+
+|Idea|Hypothesis / expected observation|Test|Tier1 result|Numerical receipt|
+|---|---|---|---|---|
+|1190 PAIR2|Context-dependent clock reproduces mask and low column profile jointly|200EN+200FI fixed source/key draws, frozen95%all-feature rule|NOTHING for bilingual fit; finite prior only|Joint0/200EN,0/200FI; mask8/20; [receipt](../../results/jointfit_1190_20261108/JOINTFIT1190.json)|
+|1190 PAIR3|Context-dependent clock reproduces mask and low column profile jointly|200EN+200FI fixed source/key draws, frozen95%all-feature rule|NOTHING for bilingual fit; finite prior only|Joint0/200EN,3/200FI; mask2/3; [receipt](../../results/jointfit_1190_20261108/JOINTFIT1190.json)|
+|1190 RESET2|Context-dependent clock reproduces mask and low column profile jointly|200EN+200FI fixed source/key draws, frozen95%all-feature rule|NOTHING for bilingual fit; finite prior only|Joint0/200EN,0/200FI; mask195/185; [receipt](../../results/jointfit_1190_20261108/JOINTFIT1190.json)|
+|1190 RESET3|Context-dependent clock reproduces mask and low column profile jointly|200EN+200FI fixed source/key draws, frozen95%all-feature rule|NOTHING for bilingual fit; finite prior only|Joint142/200EN,0/200FI; mask195/189; [receipt](../../results/jointfit_1190_20261108/JOINTFIT1190.json)|
+|1190 VOWEL3|Context-dependent clock reproduces mask and low column profile jointly|200EN+200FI fixed source/key draws, frozen95%all-feature rule|NOTHING for bilingual fit; finite prior only|Joint0/200EN,0/200FI; mask6/12; [receipt](../../results/jointfit_1190_20261108/JOINTFIT1190.json)|
+|1190 SPACE3|Context-dependent clock reproduces mask and low column profile jointly|200EN+200FI fixed source/key draws, frozen95%all-feature rule|NOTHING for bilingual fit; finite prior only|Joint0/200EN,0/200FI; mask2/5; [receipt](../../results/jointfit_1190_20261108/JOINTFIT1190.json)|
+|1190 COUNT3|Context-dependent clock reproduces mask and low column profile jointly|200EN+200FI fixed source/key draws, frozen95%all-feature rule|NOTHING for bilingual fit; finite prior only|Joint0/200EN,0/200FI; mask3/5; [receipt](../../results/jointfit_1190_20261108/JOINTFIT1190.json)|
+|1190 WORD3|Context-dependent clock reproduces mask and low column profile jointly|200EN+200FI fixed source/key draws, frozen95%all-feature rule|NOTHING for bilingual fit; finite prior only|Joint0/200EN,0/200FI; mask1/11; [receipt](../../results/jointfit_1190_20261108/JOINTFIT1190.json)|
+|1190 exact decoder/gate|Hidden naming and reusable context tables admit high-accuracy puzzle recovery|12initial+12selected exhaustive controls, supplied-key1027/1027, sealed ladder/gate|UNCLEAR (synthetic NH24 gate PASS)|[Report](../JOINTFIT_20261108.md); [gate](../../results/jointfit_1190_20261108/OWNER_GATE1190.json)|
+|1190 VOWEL3 Eye legality|Eye survives longer than matched random controls|Frozen one-import exact body-major first-death comparison|UNCLEAR (UNKNOWN_CAPPED; no readable Eye)|Death[2, 1028]; rank[1, 5]/5; [receipt](../../results/jointfit_1190_20261108/EYE_VERDICT1190.json)|
+|1190 PAIR2 Eye legality|Eye survives longer than matched random controls|Frozen one-import exact body-major first-death comparison|UNCLEAR (UNKNOWN_CAPPED; no readable Eye)|Death[2, 1028]; rank[1, 5]/5; [receipt](../../results/jointfit_1190_20261108/EYE_VERDICT1190.json)|
+|1190 RESET2 scaling|Third-ranked clock supports naming-hidden recovery|Supplied-key/memory controls, exposed NH24/R and8iid60s|UNCLEAR; synthetic diagnostics|NH24:1009,1014; R:capped,capped; flex[87.5, 1028.0]; [receipt](../../results/jointfit_1190_20261108/THIRD1190.json)|
+
+<!-- END_FOLDED1192 -->
