@@ -1,5 +1,5 @@
 {
-  "utc": "2026-11-08T10:07:22.554095+00:00",
+  "utc": "2026-11-08T10:45:34.055755+00:00",
   "rows": [
     {
       "tag": "FI1189_R3_1800",
@@ -33,9 +33,51 @@
       "monitor_seconds": 1800.7854762910283,
       "peak_rss_bytes": 4177920,
       "no_gate_credit": true
+    },
+    {
+      "tag": "FI1189_R3_3600",
+      "language": "FI",
+      "cap": 3600,
+      "r": 3,
+      "input": "generated/mg1189/inputs/packet_ladder_1.json",
+      "answer": "generated/mg1189/answers/ladder_1.json",
+      "result": {
+        "status": "SAT",
+        "seconds": 2275.332065292,
+        "nodes": 9177608,
+        "branches": 1064256,
+        "memo_hits": 0,
+        "global_settings": 258123,
+        "relaxation_survivors": 215482,
+        "solved_horizon": 1027,
+        "complete": true
+      },
+      "grade": {
+        "status": "SAT",
+        "correct": 1026,
+        "total": 1027,
+        "accuracy": 0.9990262901655307,
+        "residuals": 1,
+        "reencryption": true,
+        "planted_reencryption": true,
+        "residual_equivalence": true,
+        "gate_success": true,
+        "unique_plaintext_claim": false,
+        "gate_credit": false
+      },
+      "resource": {
+        "path": "results/colred_1197_20261108/RESOURCE_FI1189_R3_3600.json",
+        "bytes": 686,
+        "sha256": "b7b6545624037982e45d129e217f285500822abb28e88c7a72971e1295a4e7fe"
+      },
+      "monitor_seconds": 2275.5948037910275,
+      "peak_rss_bytes": 12042240,
+      "no_gate_credit": true
     }
   ],
-  "Finnish_qualifying": [],
+  "Finnish_qualifying": [
+    "FI1189_R3_3600"
+  ],
   "complete": false,
   "readable_Eye_text": false,
   "no_Eye_decode": true

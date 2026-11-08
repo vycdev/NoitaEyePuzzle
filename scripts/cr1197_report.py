@@ -33,9 +33,17 @@ def main():
     rows=r['rows'] if r else []
     qualifying=[x for x in rows if x.get('language')=='FI' and x.get('grade',{}).get('gate_success')]
     if r and r.get('complete') and not qualifying:
+        sweep=[]
+        for x in rows:
+            o=x.get('result',{});seconds=o.get('seconds');settings=o.get('global_settings')
+            if seconds and settings:
+                rate=settings/seconds
+                sweep.append(dict(tag=x['tag'],settings_per_second=rate,global_menu_tuples=6533760,
+                                  constant_rate_full_menu_hours=6533760/rate/3600))
         dump('WALL1197',dict(utc=utc(),Finnish_qualifying_returns=0,
              censoring_horizons=[dict(tag=x['tag'],cap=x['cap'],status=x.get('result',{}).get('status',x.get('status')),seconds=x.get('result',{}).get('seconds'),monitor_seconds=x.get('monitor_seconds')) for x in rows],
-             forecast='No finite solve-time estimate is identified by right-censored calls. The exposed Finnish instance remains unsolved at the largest completed cap. A>=4x-solve-time gate budget cannot be selected from an unobserved solve time; no frozen M1-3 R gate draft is ready. Capped heuristic enumeration gives UNKNOWN, no model exclusion or Eye recovery credit.',
+             conditional_throughput_forecasts=sweep,
+             forecast='No finite solve-time estimate is identified by right-censored calls. Constant-rate full-menu sweep estimates are diagnostic only: settings have very unequal tau/naming search costs and the solution position is unknown. The exposed Finnish instance remains unsolved at the largest completed cap. A>=4x-solve-time gate budget cannot be selected from an unobserved solve time; no frozen M1-3 R gate draft is ready. Capped enumeration gives UNKNOWN, no model exclusion or Eye recovery credit.',
              next='Develop exact component branching on fresh synthetic M1-3 plants with AF coordinates supplied to isolate tau/naming cost, with no Eye input.'))
     lines=['# COLRED — step 1197, lane 3','',
        f'Start **{START}**, hard stop **2026-11-08T12:48:05Z** (3.5 hours, UTC elapsed as the conservative awake bound on this never-sleeping Mac). Owner/orchestrator direction; one numerical worker, one library thread, 6 GiB per solver child. Stage0/1/2 finished at 205/375/1116 seconds, respectively. No Eye decode or Eye key fit is run in this step.','',
