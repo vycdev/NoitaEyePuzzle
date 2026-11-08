@@ -1,0 +1,242 @@
+{
+  "cause": "The initial parser omitted inherited prior_ids. Legacy collectors accumulate every integer under ids/book lists; inherited unions contain 0,1,2 and other non-book values. Conservatively honor the complete union rather than discard it.",
+  "consequence": "Original admission, R/C12 and tail results are descriptive only, not compliant fresh-book validation. No owner gate ran; no retroactive Eye permission or extra Eye call. Preserve all old freezes/results.",
+  "current_Finnish_catalog_ids": 3695,
+  "omitted_field": "prior_ids",
+  "original_selected": 14,
+  "overlap_books": 10,
+  "overlaps": [
+    {
+      "book": 163,
+      "language": "EN",
+      "locations": [
+        "results/marathon102_1181_20261107/RESERVATIONS1181.json/prior_ids/161",
+        "results/marathon103_1187_20261108/RESERVATIONS1187.json/prior_ids/161"
+      ],
+      "role": "panel"
+    },
+    {
+      "book": 141,
+      "language": "EN",
+      "locations": [
+        "results/marathon102_1181_20261107/RESERVATIONS1181.json/prior_ids/139",
+        "results/marathon103_1187_20261108/RESERVATIONS1187.json/prior_ids/139"
+      ],
+      "role": "panel"
+    },
+    {
+      "book": 2097,
+      "language": "EN",
+      "locations": [
+        "results/marathon102_1181_20261107/RESERVATIONS1181.json/prior_ids/915",
+        "results/marathon103_1187_20261108/RESERVATIONS1187.json/prior_ids/915"
+      ],
+      "role": "gate"
+    },
+    {
+      "book": 31812,
+      "language": "FI",
+      "locations": [
+        "results/marathon102_1181_20261107/RESERVATIONS1181.json/prior_ids/6135",
+        "results/marathon103_1187_20261108/RESERVATIONS1187.json/prior_ids/6135"
+      ],
+      "role": "panel"
+    },
+    {
+      "book": 49834,
+      "language": "FI",
+      "locations": [
+        "results/marathon102_1181_20261107/RESERVATIONS1181.json/prior_ids/8992",
+        "results/marathon103_1187_20261108/RESERVATIONS1187.json/prior_ids/8999"
+      ],
+      "role": "panel"
+    },
+    {
+      "book": 33100,
+      "language": "FI",
+      "locations": [
+        "results/marathon102_1181_20261107/RESERVATIONS1181.json/prior_ids/6162",
+        "results/marathon103_1187_20261108/RESERVATIONS1187.json/prior_ids/6162"
+      ],
+      "role": "pilot"
+    },
+    {
+      "book": 62953,
+      "language": "FI",
+      "locations": [
+        "results/marathon102_1181_20261107/RESERVATIONS1181.json/prior_ids/14662",
+        "results/marathon103_1187_20261108/RESERVATIONS1187.json/prior_ids/14669"
+      ],
+      "role": "gate"
+    },
+    {
+      "book": 38979,
+      "language": "FI",
+      "locations": [
+        "results/marathon102_1181_20261107/RESERVATIONS1181.json/prior_ids/6710",
+        "results/marathon103_1187_20261108/RESERVATIONS1187.json/prior_ids/6710"
+      ],
+      "role": "gate"
+    },
+    {
+      "book": 61343,
+      "language": "FI",
+      "locations": [
+        "results/marathon102_1181_20261107/RESERVATIONS1181.json/prior_ids/13052",
+        "results/marathon103_1187_20261108/RESERVATIONS1187.json/prior_ids/13059"
+      ],
+      "role": "calibration"
+    },
+    {
+      "book": 60161,
+      "language": "FI",
+      "locations": [
+        "results/marathon102_1181_20261107/RESERVATIONS1181.json/prior_ids/11870",
+        "results/marathon103_1187_20261108/RESERVATIONS1187.json/prior_ids/11877"
+      ],
+      "role": "spare"
+    }
+  ],
+  "replacement": "Reserve independent non-Gutenberg Finnish works and unused English books before any replacement plants; evaluate unchanged models separately. No source tuning using Eye outputs.",
+  "reservation_metadata": [
+    {
+      "bytes": 9949,
+      "path": "results/basemem_1203_20261108/RESERVATIONS1203.json",
+      "sha256": "5f28a1d6f53d98327dfb2d83d112504d4ea0d41b2add887f572f7cc4ffe1df07"
+    },
+    {
+      "bytes": 55628,
+      "path": "results/binact_1184_20261107/RESERVATIONS1184.json",
+      "sha256": "59577b4dc1ebb4135caeb9fd52e07aa872489fe22a122e7b114fe419544812ab"
+    },
+    {
+      "bytes": 820,
+      "path": "results/colbeam_1183_20261107/RESERVATIONS1183.json",
+      "sha256": "4b9df9d394e49ec9b08f574869572c7a3b245270e9ac10eaaa0487a3e90825f8"
+    },
+    {
+      "bytes": 10747,
+      "path": "results/colbeam_1183_20261107/RESERVATION_INVENTORY1183.json",
+      "sha256": "baa4bde48d97a988b1045af6b3ed54285cc9ad42ed2685b07470adb524e9dc57"
+    },
+    {
+      "bytes": 10354,
+      "path": "results/coldecay_1186_20261108/RESERVATIONS1186.json",
+      "sha256": "b01dbe6d6eb332740a3bfafd83dfda065ede4221af18dff31bbc7cf5d7f12d7d"
+    },
+    {
+      "bytes": 3343,
+      "path": "results/colred_1197_20261108/PRESERVATION1197.json",
+      "sha256": "aac299c8ded0652ac217b95bc33885ef39b6b4c46396938f6b9798394d2c32cb"
+    },
+    {
+      "bytes": 8189,
+      "path": "results/colred_1197_20261108/RESERVATIONS1197.json",
+      "sha256": "6bb39bdb6fe89d77200e16baf30567698ed80675a38e7e2205af44d0e2832ae6"
+    },
+    {
+      "bytes": 59629,
+      "path": "results/cribtree_1195_20261108/RESERVATIONS1195.json",
+      "sha256": "502873c9b6f041ee352b42b159b85382aea3d25b2f142587a444597289ae9543"
+    },
+    {
+      "bytes": 589,
+      "path": "results/flexdeck_1194_20261108/RESERVATIONS1194.json",
+      "sha256": "d59edd7343f9d562d18aa55b023635555dc7e51d530287ce3988cb59989187ac"
+    },
+    {
+      "bytes": 37588,
+      "path": "results/flexsolve_1182_20261107/RESERVATIONS1182.json",
+      "sha256": "b6968ea3866087f2689c9ec64e3af18095290bf816015e4315d77d2d4da6a05e"
+    },
+    {
+      "bytes": 9095,
+      "path": "results/hostvar_1201_20261108/RESERVATIONS1201.json",
+      "sha256": "4f6bce3e9ddb347fb5ad2b207662a7384ee003d67d73deca2ec36c7562f92798"
+    },
+    {
+      "bytes": 661,
+      "path": "results/jointfit_1190_20261108/RESERVATIONS1190.json",
+      "sha256": "40f23e4e293e537928428735a3d9f7b749fcb364a535f8facdf0027de5147e63"
+    },
+    {
+      "bytes": 2616,
+      "path": "results/kbeam_1185_20261107/RESERVATIONS1185.json",
+      "sha256": "81fcd87b3a9c363428ae575757abf5d5e767961de05018f7be410d493c1aaf55"
+    },
+    {
+      "bytes": 54549,
+      "path": "results/letterphase_1180_20261107/RESERVATIONS1180.json",
+      "sha256": "9429b6d580f44e36cdae4a7a2dd8e853bdda390b26760694b106269efccbe547"
+    },
+    {
+      "bytes": 57289,
+      "path": "results/lpfront_1188_20261108/RESERVATIONS1188.json",
+      "sha256": "10c86a6f51073bccb7147f7d0c83b837c310aa01182cd816b06324aa51f4b284"
+    },
+    {
+      "bytes": 9277,
+      "path": "results/m16eye_1202_20261108/RESERVATIONS1202.json",
+      "sha256": "0c25837eebb08f10d887f0f0c5054bbef36b119c98ff4b83381a690ee561d233"
+    },
+    {
+      "bytes": 951,
+      "path": "results/m1gate_1189_20261108/RESERVATIONS1189.json",
+      "sha256": "cdfe35f89bc5c817d8b6449a3059c1842de8e129eafa065c474b9a3f302735a9"
+    },
+    {
+      "bytes": 346240,
+      "path": "results/marathon102_1181_20261107/RESERVATIONS1181.json",
+      "sha256": "47b8f6fb751e87663c82dad6f47e7a038138de277f96162b14ea917b91725fd2"
+    },
+    {
+      "bytes": 352577,
+      "path": "results/marathon103_1187_20261108/RESERVATIONS1187.json",
+      "sha256": "f0d770c5788186d8dbae44ecf251271b369f0c2bb7c6a94601c5d3911183683c"
+    },
+    {
+      "bytes": 2788,
+      "path": "results/marathon103_1187_20261108/RESERVATIONS_SUPPLEMENT1187.json",
+      "sha256": "10961824f2894f2e591e583f15b2c4ab66c1c36166e618d55902d0381a64f19c"
+    },
+    {
+      "bytes": 10382,
+      "path": "results/marathon104_1193_20261108/RESERVATIONS1193.json",
+      "sha256": "618a1a17c471ce37d657508452de862066db538bc132fb5b03bccf3b849cd890"
+    },
+    {
+      "bytes": 2256,
+      "path": "results/marathon105_1200_20261108/RESERVATIONS1200.json",
+      "sha256": "e4e459ab34636b00dcdbec23799f9e0f1d040557898e33c3b87c9c9c28fb25ec"
+    },
+    {
+      "bytes": 58629,
+      "path": "results/namefirst_1192_20261108/RESERVATIONS1192.json",
+      "sha256": "4611b278eee0dc554e113af7844bd4f388c4f7a4a4d207939a28c64f92ddf418"
+    },
+    {
+      "bytes": 1499,
+      "path": "results/phasem1_1196_20261108/RESERVATIONS1196.json",
+      "sha256": "84ba41549f2226e004f601827aed1ca5b90934932226200173fb712fe459ea3e"
+    },
+    {
+      "bytes": 58213,
+      "path": "results/phaseprop_1191_20261108/RESERVATIONS1191.json",
+      "sha256": "a2dad61ecc199ef00ac51bef15f3c0b8cdc14162bf0c15c2745cdc9445090491"
+    },
+    {
+      "bytes": 8399,
+      "path": "results/rgate_1199_20261108/RESERVATIONS1199.json",
+      "sha256": "db69d4f7a26d4fa9d76c6b42c8646a89685b4d273e6a304ef879c62e2613f78c"
+    },
+    {
+      "bytes": 60586,
+      "path": "results/sibprop_1198_20261108/RESERVATIONS1198.json",
+      "sha256": "9914d59ff27581210fbb5cbe1b6a60905398ff26029280674c573cbf7da2748a"
+    }
+  ],
+  "status": "ORIGINAL_BOOK_FRESHNESS_FAILED",
+  "strict_union_count": 28192,
+  "unreserved_current_Finnish_catalog_ids": [],
+  "utc": "2026-11-08T20:48:31.758735+00:00"
+}
