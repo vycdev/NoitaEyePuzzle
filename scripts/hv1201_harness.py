@@ -11,7 +11,11 @@ def call(spec,cap,tag,engine='independent'):
  ip=G/f'inputs/{tag}.json';op=G/f'outputs/{tag}.json';assert not op.exists(),tag;write(ip,spec|dict(seconds=max(.01,cap-5)))
  m=child([f'scripts/hv1201_{engine}.py',ip,op],cap,tag)
  seal=dict(input=pin(ip),output=pin(op)if op.exists()else None,monitor=m,outputs_sealed_before_grading=True);write(R/f'SEAL_{tag}.json',seal)
- o=read(op)if op.exists()and m['reason']=='EXIT'else dict(status='CAPPED',external_reason=m['reason']);o.setdefault('seconds',m['seconds']);return o|dict(output=seal['output'],monitor=pin(G/f'logs/{tag}.monitor.json'))
+ o=read(op)if op.exists()and m['reason']=='EXIT'else dict(status='CAPPED',external_reason=m['reason']);
+ if engine=='driver'and o['status']=='SAT':
+  o['tau']=o['tau'][:spec['config']['alphabet']]
+  if spec['config']['reverse']:o['plaintext']=[r[::-1]for r in o['plaintext']]
+ o.setdefault('seconds',m['seconds']);return o|dict(output=seal['output'],monitor=pin(G/f'logs/{tag}.monitor.json'))
 def batch(jobs):
  from concurrent.futures import ThreadPoolExecutor
  with ThreadPoolExecutor(max_workers=2)as pool:return list(pool.map(lambda x:call(*x),jobs))

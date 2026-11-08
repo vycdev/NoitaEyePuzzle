@@ -22,6 +22,7 @@ def solve(x):
   for v,f in [(p,'period'),(k,'rank'),(u,'multiplier'),(shift,'shift')]:m.add(v==supplied[f])
   m.add(eidx==c['powers'].index(supplied['power']))
   for a,b in zip(off,supplied['offsets']):m.add(a==b)
+ for a,v in x.get('tau_fixed',{}).items():m.add(tau[int(a)]==v)
  if x.get('tau')is not None:
   for a,b in zip(tau,x['tau']):m.add(a==b)
  pk=var(0,138,'pk');m.add_multiplication_equality(pk,[p,k])
@@ -50,7 +51,14 @@ def solve(x):
   pt.append(letters[::-1]if c['reverse']else letters)
  solver=cp_model.CpSolver();solver.parameters.max_time_in_seconds=x['seconds'];solver.parameters.num_search_workers=1;solver.parameters.random_seed=1201
  solver.parameters.max_memory_in_mb=5600
- start=time.monotonic();status=solver.solve(m);out=dict(status='SAT'if status in(cp_model.OPTIMAL,cp_model.FEASIBLE)else'UNSAT'if status==cp_model.INFEASIBLE else'CAPPED',seconds=time.monotonic()-start,engine='independent_CP_SAT',solver_status=solver.status_name(status),branches=solver.num_branches,conflicts=solver.num_conflicts,model_variables=len(m.proto.variables),model_constraints=len(m.proto.constraints))
+ start=time.monotonic();allkeys=[]
+ class Keys(cp_model.CpSolverSolutionCallback):
+  def on_solution_callback(self):allkeys.append(dict(active_tau=[self.value(tau[a])for a in active],plaintext=[[self.value(a)for a in row]for row in pt]))
+ if x.get('enumerate'):
+  solver.parameters.enumerate_all_solutions=True;status=solver.solve(m,Keys())
+ else:status=solver.solve(m)
+ out=dict(status='SAT'if status in(cp_model.OPTIMAL,cp_model.FEASIBLE)else'UNSAT'if status==cp_model.INFEASIBLE else'CAPPED',seconds=time.monotonic()-start,engine='independent_CP_SAT',solver_status=solver.status_name(status),branches=solver.num_branches,conflicts=solver.num_conflicts,model_variables=len(m.proto.variables),model_constraints=len(m.proto.constraints))
+ if x.get('enumerate'):out['complete_keys']=allkeys;out['enumeration_complete']=status in(cp_model.OPTIMAL,cp_model.INFEASIBLE)
  if status==cp_model.MODEL_INVALID:out['validation']=m.validate();out['status']='ERROR'
  if out['status']=='SAT':out.update(key=dict(period=solver.value(p),rank=solver.value(k),multiplier=solver.value(u),power=c['powers'][solver.value(eidx)],shift=solver.value(shift),offsets=[solver.value(v)for v in off]),tau=[solver.value(v)for v in tau],sigma=[solver.value(v)for v in sigma],plaintext=[[solver.value(v)for v in row]for row in pt])
  return out
