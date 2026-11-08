@@ -2,6 +2,10 @@
 from rg1199_run import *
 def audit():
  clock('stage5_replay_start');rows=[];cells=0
+ f=read(R/'GATE_FREEZE1199.json');pins=f['code']+f['inherited_sources']+[f['binary']]+f['selector_tables']
+ for z in read(R/'SOURCES1199.json')['books']:pins.extend([z['raw'],z['body']])
+ for z in pins:assert pin(ROOT/z['path'])==z,('FROZEN_PIN_DRIFT',z['path'])
+ assert config(3)==f['model']
  # Exact owned input paths from completed solver seals, never other lanes.
  for sp in sorted(R.glob('SEAL_*.json')):
   s=read(sp)
@@ -35,7 +39,7 @@ def audit():
  children=[json.loads(x)for x in(R/'CHILDREN1199.jsonl').read_text().splitlines()];assert all(x['reaped']for x in children)
  resources=dict(children=len(children),all_reaped=True,workers_max=2,library_threads_each=1,memory_cap_bytes=6*1024**3,peak_rss_bytes=max(x['peak_rss_bytes']for x in children),monitor_faults=sum(x['reason']=='MONITOR_FAULT'for x in children),max_consecutive_monitor_faults=max(x['max_consecutive_faults']for x in children),reasons=dict(collections.Counter(x['reason']for x in children)),wait4_sole_reaper=True,no_ps_top=True)
  assert resources['monitor_faults']==0
- write(R/'REPLAY1199.json',dict(status='PASS',returned_raw_keys=len(rows),raw_and_selected_replayed_cells=cells,rows=rows,seed_replays=seeds,physical_implementation='Literal83-position popcount-rank and post49 chart calculation, independent of native search table lookup. Both legal planted and returned keys replay every body; paired witnesses certify residual class membership.'))
+ write(R/'REPLAY1199.json',dict(status='PASS',preserved_frozen_pins=len(pins),returned_raw_keys=len(rows),raw_and_selected_replayed_cells=cells,rows=rows,seed_replays=seeds,physical_implementation='Literal83-position popcount-rank and post49 chart calculation, independent of native search table lookup. Both legal planted and returned keys replay every body; paired witnesses certify residual class membership.'))
  write(R/'RESOURCES1199.json',resources);clock('stage5_replay_complete',keys=len(rows),cells=cells)
 def finish():
  clock('stage5_report_start');children=[json.loads(x)for x in(R/'CHILDREN1199.jsonl').read_text().splitlines()];assert all(x['reaped']for x in children)
