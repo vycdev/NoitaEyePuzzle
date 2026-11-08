@@ -13,8 +13,8 @@ def main():
   if eligible:good.append(r['name']);caps[r['name']]=min(3600,max(600,math.ceil(3*max(known))))
   measurements.append(dict(name=r['name'],two_full_sweeps=len(known)==2,full_sweep_seconds=known,eligible=eligible,reason='Two measured complete sound sweeps <=3600; no gate or Eye already run'if eligible else'Full-sweep qualification unfinished, over cap, or gate already served',rows=r['rows']))
  ds={d['name']:d for d in designs()};order=[n for n in ORDER if n in good];old=read(ROOT/'results/basemem_1203_20261108/DECODER_FREEZE1203.json');test=read(R/'JOB_TEST1206.json');assert test['status']=='PASS'and test['Eye_imports']==0
- sources=read(R/'SOURCES1206.json');stems=['common.py','job.py','supervisor.py','standin.py','engine3.py','solver3.cpp','fast3.h','afhost.cpp','models.py','selector.py','sources.py','stat.py','pilot.py','null.py','parent.py','readability.py','draft.py','prepare.py']
- pins=[pin(ROOT/'scripts'/('bp1206_'+n))for n in stems]+[pin(G/n)for n in ['selector_EN.npy','selector_FI.npy']]+[s['body']for s in sources['books']]+[pin(R/'SOURCES1206.json'),pin(R/'RESERVATIONS1206.json')]
+ sources=read(R/'SOURCES1206.json');stems=['common.py','job.py','supervisor.py','standin.py','engine3.py','solver3.cpp','fast3.h','afhost.cpp','models.py','selector.py','sources.py','stat.py','pilot.py','null.py','nullnative.cpp','parent.py','readability.py','draft.py','prepare.py']
+ pins=[pin(ROOT/'scripts'/('bp1206_'+n))for n in stems]+[pin(G/n)for n in ['selector_EN.npy','selector_FI.npy','independent.dylib']]+[s['body']for s in sources['books']]+[pin(R/'SOURCES1206.json'),pin(R/'RESERVATIONS1206.json')]
  assets=G/'assets'
  if assets.exists():pins.extend(pin(p)for p in sorted(assets.iterdir())if p.is_file())
  budget=sum(4*caps[n]+8*caps[n]+5*3600+300 for n in order);maxhours=max(1,math.ceil(budget/3600)+2)

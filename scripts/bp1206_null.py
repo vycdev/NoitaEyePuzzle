@@ -30,5 +30,5 @@ def parent_null(parent,seed):
   assert all(checks.values());return dict(status='PASS',ciphertext=ct,certificate=dict(seed=seed,trial=trial,checks=checks,changes=changes,detected_windows=len(hits),runs=runs,parent_doubles=doubles,null_doubles=nd,rejections=dict(rejections),law='Strict1084 fourcell block shuffle, detected spans/borders/openings/first49 locked. No outcome-conditioned filter. For synthetic parents already containing doubles, permit at most parent+2; Eye parents with no doubles retain strict nodoubles.'))
  return dict(status='CAPPED',reason='Frozen10000constructiveattempts exhausted',seed=seed,rejections=dict(rejections),runs=runs)
 if __name__=='__main__':
- if sys.argv[1]=='build':os.execv('/usr/bin/clang++',['clang++','-O2','-std=c++17','-dynamiclib',str(ROOT/'scripts/rg1206_nullnative.cpp'),'-o',str(G/'independent.dylib')])
+ if sys.argv[1]=='build':os.execv('/usr/bin/clang++',['clang++','-O2','-std=c++17','-dynamiclib',str(ROOT/'scripts/bp1206_nullnative.cpp'),'-o',str(G/'independent.dylib')])
  x=read(sys.argv[1]);a=parent_null(x['parent'],x['seed']);b=parent_null(x['parent'],x['seed']);assert a==b;write(sys.argv[2],a|dict(seed_replayed=True))

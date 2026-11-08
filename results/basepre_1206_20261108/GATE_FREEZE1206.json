@@ -1,0 +1,72 @@
+{
+  "books": [
+    160,
+    205,
+    41120,
+    51375
+  ],
+  "cap_by_design": {
+    "M1_BEATTY17": 931,
+    "M1_COSTAS19": null,
+    "M1_STERN17": 943
+  },
+  "decoder": {
+    "bytes": 25439,
+    "path": "results/basepre_1206_20261108/DECODER_FREEZE1206.json",
+    "sha256": "2fc6078e51e7adeca1f0807a1a9235b0f21b183991dd4e0397036a97cebba434"
+  },
+  "frozen_before_plants": true,
+  "gate_ready_designs": [
+    "M1_STERN17",
+    "M1_BEATTY17"
+  ],
+  "incomplete_sweep_rule": "Pilots may run after passing soundness and global3xspeed success; a design without two complete development sweeps cannot enter an in-step gate and needs post-job full-sweep qualification",
+  "languages": [
+    "EN",
+    "EN",
+    "FI",
+    "FI"
+  ],
+  "null": "Fixed first49 perbody, independently shuffled tails preserving perbody histograms; identical pipeline and cap",
+  "null_seeds": {
+    "M1_BEATTY17": [
+      1206450100,
+      1206450101,
+      1206450102,
+      1206450103
+    ],
+    "M1_COSTAS19": [
+      1206450200,
+      1206450201,
+      1206450202,
+      1206450203
+    ],
+    "M1_STERN17": [
+      1206450000,
+      1206450001,
+      1206450002,
+      1206450003
+    ]
+  },
+  "seeds": {
+    "M1_BEATTY17": [
+      1206400100,
+      1206400101,
+      1206400102,
+      1206400103
+    ],
+    "M1_COSTAS19": [
+      1206400200,
+      1206400201,
+      1206400202,
+      1206400203
+    ],
+    "M1_STERN17": [
+      1206400000,
+      1206400001,
+      1206400002,
+      1206400003
+    ]
+  },
+  "success": "At least3/4 at98%+certified ciphertext equivalence, legal key exactly reencrypts all9bodies; ANY full legal null output conservatively fails; all8 outputs sealed before any answer;3/4 marginal"
+}
