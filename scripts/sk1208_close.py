@@ -31,7 +31,7 @@ def main():
         percall.append(dict(tag=tag,retained_files=[dict(path=str(p.relative_to(ROOT)),bytes=p.stat().st_size,allocated_bytes=p.stat().st_blocks*512)for p in present],retained_logical_bytes=sum(p.stat().st_size for p in present),retained_allocated_bytes=sum(p.stat().st_blocks*512 for p in present),removed_native_scratch_logical_bytes=len(native_text(read(G/f'inputs/{tag}.json')).encode()),free_before_bytes=c['free_before_bytes'],free_after_bytes=c['free_after_bytes'],interval_bulk_growth_bytes=c['owned_bulk_growth_bytes'],interval_growth_qualification='Whole owned G during call; overlapping sibling may contribute. Per-call file totals above are exact retained allocation.'))
     write(R/'DISK_PER_CALL1208.json',dict(calls=percall,all_native_scratch_removed=True))
     pins=read(R/'CHECKPOINT1208.json')
-    folds=[];ledger=ROOT/'notes/IDEAS.md'
+    folds=list(maybe('LEDGER_FOLD1208.json').get('rows',[]));ledger=ROOT/'notes/IDEAS.md'
     for p in sorted((ROOT/'notes/pending').glob('*_IDEAS_ROWS.md')):
         raw=p.read_bytes();source=pin(p);present=raw in ledger.read_bytes()
         if not present:
