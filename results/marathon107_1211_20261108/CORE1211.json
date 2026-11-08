@@ -1,0 +1,989 @@
+{
+  "components_named": [
+    "post49 chart/phase constraints",
+    "per-body seven-detent suffix constancy",
+    "A27 restricted image; full83relaxation",
+    "AF site-menu image; cardinality-forgetting relaxation"
+  ],
+  "first49_only_surviving_AF": [
+    13,
+    0,
+    1,
+    3,
+    0
+  ],
+  "label": "HOST_CORE_FOUND",
+  "main_diagnostic": "Eye rejects allAFtuples even with every first49constraint omitted; its fixed post49cells suffice. Removing post49chart/phase constraints or replacing one frozen detent by independent cell detents makes the necessary filter pass.",
+  "minimum_scope": "Minimal cardinality among the seven declared component-group relaxations, not a unique irreducible cell core or proof that a relaxed complete cipher exists. SURVIVES means passes necessary filter only; no target plaintext/key is fitted.",
+  "necessity_tests": 2200,
+  "overrelaxation": "Dropping post49chart/phase constraints forgets all post49images. DroppingAFmenu takes a union over arbitrary site sets and forgets their shared cardinality coupling. These are necessary relaxations, not exact SAT solvers for changed complete models.",
+  "parents_pass": {
+    "DROP_A27": true,
+    "DROP_AF_SITE_MENU": true,
+    "DROP_POST49_CHART_PHASE": true,
+    "DROP_SEVEN_DETENT_CONSTANCY": true
+  },
+  "rows": [
+    {
+      "cache": 81672,
+      "mode": 0,
+      "reject": 6452088,
+      "seconds": 76.35484925,
+      "status": "REJECTS_ALL",
+      "tag": "Eye_PFXWORD7_FULL",
+      "trials": 6533760
+    },
+    {
+      "cache": 0,
+      "mode": 1,
+      "reject": 0,
+      "seconds": 0.000607709,
+      "status": "SURVIVES",
+      "tag": "Eye_PFXWORD7_DROP_A27",
+      "trials": 1,
+      "witness_AF": [
+        13,
+        0,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "cache": 81672,
+      "mode": 2,
+      "reject": 6452088,
+      "seconds": 79.147770542,
+      "status": "REJECTS_ALL",
+      "tag": "Eye_PFXWORD7_DROP_RESET_CONTEXT_EQUALITY",
+      "trials": 6533760
+    },
+    {
+      "cache": 81672,
+      "mode": 4,
+      "reject": 6452088,
+      "seconds": 94.162148875,
+      "status": "REJECTS_ALL",
+      "tag": "Eye_PFXWORD7_DROP_FIRST49",
+      "trials": 6533760
+    },
+    {
+      "cache": 81672,
+      "mode": 8,
+      "reject": 6452088,
+      "seconds": 176.4795025,
+      "status": "REJECTS_ALL",
+      "tag": "Eye_PFXWORD7_DROP_ISOMORPH_BORDER",
+      "trials": 6533760
+    },
+    {
+      "cache": 0,
+      "mode": 16,
+      "reject": 83,
+      "seconds": 0.024381042,
+      "status": "SURVIVES",
+      "tag": "Eye_PFXWORD7_DROP_POST49_CHART_PHASE",
+      "trials": 84,
+      "witness_AF": [
+        13,
+        0,
+        1,
+        3,
+        0
+      ]
+    },
+    {
+      "cache": 0,
+      "mode": 32,
+      "reject": 0,
+      "seconds": 0.002521833,
+      "status": "SURVIVES",
+      "tag": "Eye_PFXWORD7_DROP_SEVEN_DETENT_CONSTANCY",
+      "trials": 1,
+      "witness_AF": [
+        13,
+        0,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "cache": 0,
+      "mode": 64,
+      "reject": 0,
+      "seconds": 0.000869667,
+      "status": "SURVIVES",
+      "tag": "Eye_PFXWORD7_DROP_AF_SITE_MENU",
+      "trials": 1,
+      "witness_AF": [
+        13,
+        0,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "cache": 81672,
+      "mode": 0,
+      "reject": 6452088,
+      "seconds": 80.610359083,
+      "status": "REJECTS_ALL",
+      "tag": "Eye_PFXWORD7_parent0_FULL",
+      "trials": 6533760
+    },
+    {
+      "cache": 0,
+      "mode": 1,
+      "reject": 0,
+      "seconds": 0.000873875,
+      "status": "SURVIVES",
+      "tag": "Eye_PFXWORD7_parent0_DROP_A27",
+      "trials": 1,
+      "witness_AF": [
+        13,
+        0,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "cache": 81672,
+      "mode": 2,
+      "reject": 6452088,
+      "seconds": 80.990128833,
+      "status": "REJECTS_ALL",
+      "tag": "Eye_PFXWORD7_parent0_DROP_RESET_CONTEXT_EQUALITY",
+      "trials": 6533760
+    },
+    {
+      "cache": 81672,
+      "mode": 4,
+      "reject": 6452088,
+      "seconds": 105.78224125,
+      "status": "REJECTS_ALL",
+      "tag": "Eye_PFXWORD7_parent0_DROP_FIRST49",
+      "trials": 6533760
+    },
+    {
+      "cache": 13612,
+      "certified_rejected_prefix": 5392383,
+      "combined_sweep": true,
+      "initial_cap_seconds": 179.994000875,
+      "mode": 8,
+      "reject": 1127765,
+      "resume_skip": 5392383,
+      "seconds": 29.626225666,
+      "status": "REJECTS_ALL",
+      "tag": "Eye_PFXWORD7_parent0_DROP_ISOMORPH_BORDER",
+      "trials": 6533760
+    },
+    {
+      "cache": 0,
+      "mode": 16,
+      "reject": 83,
+      "seconds": 0.023277292,
+      "status": "SURVIVES",
+      "tag": "Eye_PFXWORD7_parent0_DROP_POST49_CHART_PHASE",
+      "trials": 84,
+      "witness_AF": [
+        13,
+        0,
+        1,
+        3,
+        0
+      ]
+    },
+    {
+      "cache": 0,
+      "mode": 32,
+      "reject": 0,
+      "seconds": 0.002633667,
+      "status": "SURVIVES",
+      "tag": "Eye_PFXWORD7_parent0_DROP_SEVEN_DETENT_CONSTANCY",
+      "trials": 1,
+      "witness_AF": [
+        13,
+        0,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "cache": 0,
+      "mode": 64,
+      "reject": 0,
+      "seconds": 0.000774292,
+      "status": "SURVIVES",
+      "tag": "Eye_PFXWORD7_parent0_DROP_AF_SITE_MENU",
+      "trials": 1,
+      "witness_AF": [
+        13,
+        0,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "cache": 81672,
+      "mode": 0,
+      "reject": 6452088,
+      "seconds": 79.844367625,
+      "status": "REJECTS_ALL",
+      "tag": "Eye_PFXWORD7_parent1_FULL",
+      "trials": 6533760
+    },
+    {
+      "cache": 0,
+      "mode": 1,
+      "reject": 0,
+      "seconds": 0.000868,
+      "status": "SURVIVES",
+      "tag": "Eye_PFXWORD7_parent1_DROP_A27",
+      "trials": 1,
+      "witness_AF": [
+        13,
+        0,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "cache": 81672,
+      "mode": 2,
+      "reject": 6452088,
+      "seconds": 79.602153375,
+      "status": "REJECTS_ALL",
+      "tag": "Eye_PFXWORD7_parent1_DROP_RESET_CONTEXT_EQUALITY",
+      "trials": 6533760
+    },
+    {
+      "cache": 81672,
+      "mode": 4,
+      "reject": 6452088,
+      "seconds": 100.08633875,
+      "status": "REJECTS_ALL",
+      "tag": "Eye_PFXWORD7_parent1_DROP_FIRST49",
+      "trials": 6533760
+    },
+    {
+      "cache": 6806,
+      "certified_rejected_prefix": 5982847,
+      "combined_sweep": true,
+      "initial_cap_seconds": 179.990595791,
+      "mode": 8,
+      "reject": 544107,
+      "resume_skip": 5982847,
+      "seconds": 13.870082041,
+      "status": "REJECTS_ALL",
+      "tag": "Eye_PFXWORD7_parent1_DROP_ISOMORPH_BORDER",
+      "trials": 6533760
+    },
+    {
+      "cache": 0,
+      "mode": 16,
+      "reject": 83,
+      "seconds": 0.023292959,
+      "status": "SURVIVES",
+      "tag": "Eye_PFXWORD7_parent1_DROP_POST49_CHART_PHASE",
+      "trials": 84,
+      "witness_AF": [
+        13,
+        0,
+        1,
+        3,
+        0
+      ]
+    },
+    {
+      "cache": 0,
+      "mode": 32,
+      "reject": 0,
+      "seconds": 0.002704458,
+      "status": "SURVIVES",
+      "tag": "Eye_PFXWORD7_parent1_DROP_SEVEN_DETENT_CONSTANCY",
+      "trials": 1,
+      "witness_AF": [
+        13,
+        0,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "cache": 0,
+      "mode": 64,
+      "reject": 0,
+      "seconds": 0.000882167,
+      "status": "SURVIVES",
+      "tag": "Eye_PFXWORD7_parent1_DROP_AF_SITE_MENU",
+      "trials": 1,
+      "witness_AF": [
+        13,
+        0,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "cache": 81672,
+      "mode": 0,
+      "reject": 6452088,
+      "seconds": 87.430983834,
+      "status": "REJECTS_ALL",
+      "tag": "Eye_PFXWORD7_parent2_FULL",
+      "trials": 6533760
+    },
+    {
+      "cache": 0,
+      "mode": 1,
+      "reject": 0,
+      "seconds": 0.000895833,
+      "status": "SURVIVES",
+      "tag": "Eye_PFXWORD7_parent2_DROP_A27",
+      "trials": 1,
+      "witness_AF": [
+        13,
+        0,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "cache": 81672,
+      "mode": 2,
+      "reject": 6452088,
+      "seconds": 85.743348333,
+      "status": "REJECTS_ALL",
+      "tag": "Eye_PFXWORD7_parent2_DROP_RESET_CONTEXT_EQUALITY",
+      "trials": 6533760
+    },
+    {
+      "cache": 81672,
+      "mode": 4,
+      "reject": 6452088,
+      "seconds": 112.161719458,
+      "status": "REJECTS_ALL",
+      "tag": "Eye_PFXWORD7_parent2_DROP_FIRST49",
+      "trials": 6533760
+    },
+    {
+      "cache": 44073,
+      "certified_rejected_prefix": 3000191,
+      "combined_sweep": true,
+      "initial_cap_seconds": 179.991633292,
+      "mode": 8,
+      "reject": 3489496,
+      "resume_skip": 3000191,
+      "seconds": 96.228986041,
+      "status": "REJECTS_ALL",
+      "tag": "Eye_PFXWORD7_parent2_DROP_ISOMORPH_BORDER",
+      "trials": 6533760
+    },
+    {
+      "cache": 0,
+      "mode": 16,
+      "reject": 83,
+      "seconds": 0.023021334,
+      "status": "SURVIVES",
+      "tag": "Eye_PFXWORD7_parent2_DROP_POST49_CHART_PHASE",
+      "trials": 84,
+      "witness_AF": [
+        13,
+        0,
+        1,
+        3,
+        0
+      ]
+    },
+    {
+      "cache": 0,
+      "mode": 32,
+      "reject": 0,
+      "seconds": 0.00253275,
+      "status": "SURVIVES",
+      "tag": "Eye_PFXWORD7_parent2_DROP_SEVEN_DETENT_CONSTANCY",
+      "trials": 1,
+      "witness_AF": [
+        13,
+        0,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "cache": 0,
+      "mode": 64,
+      "reject": 0,
+      "seconds": 0.000869583,
+      "status": "SURVIVES",
+      "tag": "Eye_PFXWORD7_parent2_DROP_AF_SITE_MENU",
+      "trials": 1,
+      "witness_AF": [
+        13,
+        0,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "cache": 81672,
+      "mode": 0,
+      "reject": 6452088,
+      "seconds": 72.730284875,
+      "status": "REJECTS_ALL",
+      "tag": "Eye_PFXWORD7_parent3_FULL",
+      "trials": 6533760
+    },
+    {
+      "cache": 0,
+      "mode": 1,
+      "reject": 0,
+      "seconds": 0.001188167,
+      "status": "SURVIVES",
+      "tag": "Eye_PFXWORD7_parent3_DROP_A27",
+      "trials": 1,
+      "witness_AF": [
+        13,
+        0,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "cache": 81672,
+      "mode": 2,
+      "reject": 6452088,
+      "seconds": 73.53684,
+      "status": "REJECTS_ALL",
+      "tag": "Eye_PFXWORD7_parent3_DROP_RESET_CONTEXT_EQUALITY",
+      "trials": 6533760
+    },
+    {
+      "cache": 81672,
+      "mode": 4,
+      "reject": 6452088,
+      "seconds": 92.6374395,
+      "status": "REJECTS_ALL",
+      "tag": "Eye_PFXWORD7_parent3_DROP_FIRST49",
+      "trials": 6533760
+    },
+    {
+      "cache": 81672,
+      "mode": 8,
+      "reject": 6452088,
+      "seconds": 173.31383825,
+      "status": "REJECTS_ALL",
+      "tag": "Eye_PFXWORD7_parent3_DROP_ISOMORPH_BORDER",
+      "trials": 6533760
+    },
+    {
+      "cache": 0,
+      "mode": 16,
+      "reject": 83,
+      "seconds": 0.023278375,
+      "status": "SURVIVES",
+      "tag": "Eye_PFXWORD7_parent3_DROP_POST49_CHART_PHASE",
+      "trials": 84,
+      "witness_AF": [
+        13,
+        0,
+        1,
+        3,
+        0
+      ]
+    },
+    {
+      "cache": 0,
+      "mode": 32,
+      "reject": 0,
+      "seconds": 0.002789708,
+      "status": "SURVIVES",
+      "tag": "Eye_PFXWORD7_parent3_DROP_SEVEN_DETENT_CONSTANCY",
+      "trials": 1,
+      "witness_AF": [
+        13,
+        0,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "cache": 0,
+      "mode": 64,
+      "reject": 0,
+      "seconds": 0.000871541,
+      "status": "SURVIVES",
+      "tag": "Eye_PFXWORD7_parent3_DROP_AF_SITE_MENU",
+      "trials": 1,
+      "witness_AF": [
+        13,
+        0,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "cache": 81672,
+      "mode": 0,
+      "reject": 6452088,
+      "seconds": 76.3960065,
+      "status": "REJECTS_ALL",
+      "tag": "Eye_PFXCOUNT7_parent0_FULL",
+      "trials": 6533760
+    },
+    {
+      "cache": 0,
+      "mode": 1,
+      "reject": 0,
+      "seconds": 0.000860167,
+      "status": "SURVIVES",
+      "tag": "Eye_PFXCOUNT7_parent0_DROP_A27",
+      "trials": 1,
+      "witness_AF": [
+        13,
+        0,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "cache": 81672,
+      "mode": 2,
+      "reject": 6452088,
+      "seconds": 77.010694166,
+      "status": "REJECTS_ALL",
+      "tag": "Eye_PFXCOUNT7_parent0_DROP_RESET_CONTEXT_EQUALITY",
+      "trials": 6533760
+    },
+    {
+      "cache": 81672,
+      "mode": 4,
+      "reject": 6452088,
+      "seconds": 94.372732958,
+      "status": "REJECTS_ALL",
+      "tag": "Eye_PFXCOUNT7_parent0_DROP_FIRST49",
+      "trials": 6533760
+    },
+    {
+      "cache": 10209,
+      "certified_rejected_prefix": 5716863,
+      "combined_sweep": true,
+      "initial_cap_seconds": 179.991253542,
+      "mode": 8,
+      "reject": 806688,
+      "resume_skip": 5716863,
+      "seconds": 21.214165292,
+      "status": "REJECTS_ALL",
+      "tag": "Eye_PFXCOUNT7_parent0_DROP_ISOMORPH_BORDER",
+      "trials": 6533760
+    },
+    {
+      "cache": 0,
+      "mode": 16,
+      "reject": 83,
+      "seconds": 0.023144166,
+      "status": "SURVIVES",
+      "tag": "Eye_PFXCOUNT7_parent0_DROP_POST49_CHART_PHASE",
+      "trials": 84,
+      "witness_AF": [
+        13,
+        0,
+        1,
+        3,
+        0
+      ]
+    },
+    {
+      "cache": 0,
+      "mode": 32,
+      "reject": 0,
+      "seconds": 0.002543417,
+      "status": "SURVIVES",
+      "tag": "Eye_PFXCOUNT7_parent0_DROP_SEVEN_DETENT_CONSTANCY",
+      "trials": 1,
+      "witness_AF": [
+        13,
+        0,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "cache": 0,
+      "mode": 64,
+      "reject": 0,
+      "seconds": 0.000882792,
+      "status": "SURVIVES",
+      "tag": "Eye_PFXCOUNT7_parent0_DROP_AF_SITE_MENU",
+      "trials": 1,
+      "witness_AF": [
+        13,
+        0,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "cache": 81672,
+      "mode": 0,
+      "reject": 6452088,
+      "seconds": 76.87234825,
+      "status": "REJECTS_ALL",
+      "tag": "Eye_PFXCOUNT7_parent1_FULL",
+      "trials": 6533760
+    },
+    {
+      "cache": 0,
+      "mode": 1,
+      "reject": 0,
+      "seconds": 0.0008695,
+      "status": "SURVIVES",
+      "tag": "Eye_PFXCOUNT7_parent1_DROP_A27",
+      "trials": 1,
+      "witness_AF": [
+        13,
+        0,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "cache": 81672,
+      "mode": 2,
+      "reject": 6452088,
+      "seconds": 77.4276745,
+      "status": "REJECTS_ALL",
+      "tag": "Eye_PFXCOUNT7_parent1_DROP_RESET_CONTEXT_EQUALITY",
+      "trials": 6533760
+    },
+    {
+      "cache": 81672,
+      "mode": 4,
+      "reject": 6452088,
+      "seconds": 100.215679208,
+      "status": "REJECTS_ALL",
+      "tag": "Eye_PFXCOUNT7_parent1_DROP_FIRST49",
+      "trials": 6533760
+    },
+    {
+      "cache": 8881,
+      "certified_rejected_prefix": 5767167,
+      "combined_sweep": true,
+      "initial_cap_seconds": 179.991663208,
+      "mode": 8,
+      "reject": 757712,
+      "resume_skip": 5767167,
+      "seconds": 21.34932525,
+      "status": "REJECTS_ALL",
+      "tag": "Eye_PFXCOUNT7_parent1_DROP_ISOMORPH_BORDER",
+      "trials": 6533760
+    },
+    {
+      "cache": 0,
+      "mode": 16,
+      "reject": 83,
+      "seconds": 0.023137,
+      "status": "SURVIVES",
+      "tag": "Eye_PFXCOUNT7_parent1_DROP_POST49_CHART_PHASE",
+      "trials": 84,
+      "witness_AF": [
+        13,
+        0,
+        1,
+        3,
+        0
+      ]
+    },
+    {
+      "cache": 0,
+      "mode": 32,
+      "reject": 0,
+      "seconds": 0.002517959,
+      "status": "SURVIVES",
+      "tag": "Eye_PFXCOUNT7_parent1_DROP_SEVEN_DETENT_CONSTANCY",
+      "trials": 1,
+      "witness_AF": [
+        13,
+        0,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "cache": 0,
+      "mode": 64,
+      "reject": 0,
+      "seconds": 0.000922375,
+      "status": "SURVIVES",
+      "tag": "Eye_PFXCOUNT7_parent1_DROP_AF_SITE_MENU",
+      "trials": 1,
+      "witness_AF": [
+        13,
+        0,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "cache": 81672,
+      "mode": 0,
+      "reject": 6452088,
+      "seconds": 76.580369208,
+      "status": "REJECTS_ALL",
+      "tag": "Eye_PFXCOUNT7_parent2_FULL",
+      "trials": 6533760
+    },
+    {
+      "cache": 0,
+      "mode": 1,
+      "reject": 0,
+      "seconds": 0.000886709,
+      "status": "SURVIVES",
+      "tag": "Eye_PFXCOUNT7_parent2_DROP_A27",
+      "trials": 1,
+      "witness_AF": [
+        13,
+        0,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "cache": 81672,
+      "mode": 2,
+      "reject": 6452088,
+      "seconds": 78.283381083,
+      "status": "REJECTS_ALL",
+      "tag": "Eye_PFXCOUNT7_parent2_DROP_RESET_CONTEXT_EQUALITY",
+      "trials": 6533760
+    },
+    {
+      "cache": 81672,
+      "mode": 4,
+      "reject": 6452088,
+      "seconds": 97.944641041,
+      "status": "REJECTS_ALL",
+      "tag": "Eye_PFXCOUNT7_parent2_DROP_FIRST49",
+      "trials": 6533760
+    },
+    {
+      "cache": 3320,
+      "certified_rejected_prefix": 6264703,
+      "combined_sweep": true,
+      "initial_cap_seconds": 179.991518208,
+      "mode": 8,
+      "reject": 265737,
+      "resume_skip": 6264703,
+      "seconds": 10.230267041,
+      "status": "REJECTS_ALL",
+      "tag": "Eye_PFXCOUNT7_parent2_DROP_ISOMORPH_BORDER",
+      "trials": 6533760
+    },
+    {
+      "cache": 0,
+      "mode": 16,
+      "reject": 83,
+      "seconds": 0.023511792,
+      "status": "SURVIVES",
+      "tag": "Eye_PFXCOUNT7_parent2_DROP_POST49_CHART_PHASE",
+      "trials": 84,
+      "witness_AF": [
+        13,
+        0,
+        1,
+        3,
+        0
+      ]
+    },
+    {
+      "cache": 0,
+      "mode": 32,
+      "reject": 0,
+      "seconds": 0.002757417,
+      "status": "SURVIVES",
+      "tag": "Eye_PFXCOUNT7_parent2_DROP_SEVEN_DETENT_CONSTANCY",
+      "trials": 1,
+      "witness_AF": [
+        13,
+        0,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "cache": 0,
+      "mode": 64,
+      "reject": 0,
+      "seconds": 0.000878375,
+      "status": "SURVIVES",
+      "tag": "Eye_PFXCOUNT7_parent2_DROP_AF_SITE_MENU",
+      "trials": 1,
+      "witness_AF": [
+        13,
+        0,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "cache": 81672,
+      "mode": 0,
+      "reject": 6452088,
+      "seconds": 86.140209167,
+      "status": "REJECTS_ALL",
+      "tag": "Eye_PFXCOUNT7_parent3_FULL",
+      "trials": 6533760
+    },
+    {
+      "cache": 0,
+      "mode": 1,
+      "reject": 0,
+      "seconds": 0.000865208,
+      "status": "SURVIVES",
+      "tag": "Eye_PFXCOUNT7_parent3_DROP_A27",
+      "trials": 1,
+      "witness_AF": [
+        13,
+        0,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "cache": 81672,
+      "mode": 2,
+      "reject": 6452088,
+      "seconds": 87.24280875,
+      "status": "REJECTS_ALL",
+      "tag": "Eye_PFXCOUNT7_parent3_DROP_RESET_CONTEXT_EQUALITY",
+      "trials": 6533760
+    },
+    {
+      "cache": 81672,
+      "mode": 4,
+      "reject": 6452088,
+      "seconds": 107.033600708,
+      "status": "REJECTS_ALL",
+      "tag": "Eye_PFXCOUNT7_parent3_DROP_FIRST49",
+      "trials": 6533760
+    },
+    {
+      "cache": 19754,
+      "certified_rejected_prefix": 4926847,
+      "combined_sweep": true,
+      "initial_cap_seconds": 179.99097675,
+      "mode": 8,
+      "reject": 1587159,
+      "resume_skip": 4926847,
+      "seconds": 69.621993625,
+      "status": "REJECTS_ALL",
+      "tag": "Eye_PFXCOUNT7_parent3_DROP_ISOMORPH_BORDER",
+      "trials": 6533760
+    },
+    {
+      "cache": 0,
+      "mode": 16,
+      "reject": 83,
+      "seconds": 0.030838625,
+      "status": "SURVIVES",
+      "tag": "Eye_PFXCOUNT7_parent3_DROP_POST49_CHART_PHASE",
+      "trials": 84,
+      "witness_AF": [
+        13,
+        0,
+        1,
+        3,
+        0
+      ]
+    },
+    {
+      "cache": 0,
+      "mode": 32,
+      "reject": 0,
+      "seconds": 0.0028505,
+      "status": "SURVIVES",
+      "tag": "Eye_PFXCOUNT7_parent3_DROP_SEVEN_DETENT_CONSTANCY",
+      "trials": 1,
+      "witness_AF": [
+        13,
+        0,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "cache": 0,
+      "mode": 64,
+      "reject": 0,
+      "seconds": 0.001002667,
+      "status": "SURVIVES",
+      "tag": "Eye_PFXCOUNT7_parent3_DROP_AF_SITE_MENU",
+      "trials": 1,
+      "witness_AF": [
+        13,
+        0,
+        1,
+        1,
+        0
+      ]
+    }
+  ],
+  "single_removal_passes": [
+    "DROP_A27",
+    "DROP_POST49_CHART_PHASE",
+    "DROP_SEVEN_DETENT_CONSTANCY",
+    "DROP_AF_SITE_MENU"
+  ],
+  "single_removal_rejects": [
+    "FULL",
+    "DROP_RESET_CONTEXT_EQUALITY",
+    "DROP_FIRST49",
+    "DROP_ISOMORPH_BORDER"
+  ],
+  "smallest_removed_component_count": 1,
+  "sound_variants": [
+    "FULL",
+    "DROP_A27",
+    "DROP_RESET_CONTEXT_EQUALITY",
+    "DROP_FIRST49",
+    "DROP_ISOMORPH_BORDER",
+    "DROP_POST49_CHART_PHASE",
+    "DROP_SEVEN_DETENT_CONSTANCY",
+    "DROP_AF_SITE_MENU"
+  ],
+  "suffix_only_full_sweep": {
+    "cache": 81672,
+    "mode": 4,
+    "reject": 6452088,
+    "seconds": 94.162148875,
+    "status": "REJECTS_ALL",
+    "tag": "Eye_PFXWORD7_DROP_FIRST49",
+    "trials": 6533760
+  },
+  "utc": "2026-11-08T23:27:29.021172+00:00"
+}

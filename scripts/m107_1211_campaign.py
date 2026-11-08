@@ -33,7 +33,7 @@ def pilot():
  powered=[n for n in names if all(r['gate_success']for r in rows if r['name']==n)];dump('PILOT1211',dict(utc=utc(),rows=rows,powered=powered));clock('stage4_pilot_complete');checkpoint('stage4 sealed fresh bilingual R pilots')
 
 def gate(name):
- clock('gate_'+name);p=read(R/'PILOT1211.json');assert name in p['powered'];slow=max(r['seconds']for r in p['rows']if r['name']==name);cap=60*math.ceil(8*slow/60);assert remaining()>4*cap+300,'TIME_LIMIT_FOR_FROZEN_GATE';c=cfgs()[name];idx=list(cfgs()).index(name)
+ clock('gate_'+name);p=read(R/'PILOT1211.json');assert name in p['powered'];slow=max(r['seconds']for r in p['rows']if r['name']==name);cap=60*math.ceil(8*slow/60);assert remaining()>8*cap/worker_policy('gate_budget_'+name)+300,'TIME_LIMIT_FOR_FROZEN_GATE';c=cfgs()[name];idx=list(cfgs()).index(name)
  committed_freeze('GATE_FREEZE1211_'+name,dict(name=name,model=c,code=codepins(),rung='R',cap=cap,slower_pilot=slow,cap_rule='8times slower pilot, rounded up to60seconds',plant_seeds=[1211500000+100*idx+i for i in range(4)],null_seeds=[1211510000+100*idx+i for i in range(4)],books=books('EN','gate')+books('FI','gate'),rule='At least3/4freshplants2EN2FI >=1007/1027 with every residual certified by two legal complete key reencryptions; exact for a trivial class. All4matchednulls complete UNSAT; any legalSATnull fails stricter1209rule. No tuning/reselection after answers.'))
  f=read(R/('GATE_FREEZE1211_'+name+'.json'));check_code(f);entries=[]
  for i,(l,b)in enumerate([('EN',x)for x in books('EN','gate')]+[('FI',x)for x in books('FI','gate')]):
