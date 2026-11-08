@@ -1,0 +1,188 @@
+{
+  "Eye_imports": 0,
+  "command": [
+    "/Users/vycdev/eyeloop/venv/bin/python",
+    "-B",
+    "scripts/bm1203_checked_job.py"
+  ],
+  "draft_only": true,
+  "eligibility": "Only POWERED designs may gate; if none, this draft has zero eligible gate/Eye work and must not be submitted.",
+  "freeze": {
+    "bytes": 28627,
+    "path": "results/basemem_1203_20261108/DECODER_FREEZE1203.json",
+    "sha256": "c1361286ea27bb7baf64b65e30031d7d689684102a92a2f8ed4c46140e0ea0a5"
+  },
+  "job_test": {
+    "bytes": 1093,
+    "path": "results/basemem_1203_20261108/JOB_TEST1203.json",
+    "sha256": "86eea2991679450c74106428f18970ca5a731438139889645e7c087351485b55"
+  },
+  "launch_guard": {
+    "bytes": 3720,
+    "path": "scripts/bm1203_checked_job.py",
+    "sha256": "9d775b9f54b2736792235a98d054866d93dcd3f2a329b1bedccc15fabe09ed47"
+  },
+  "launch_ready": false,
+  "max_hours": 44,
+  "name": "basemem_1203",
+  "pilot_records": {
+    "bytes": 3548,
+    "path": "results/basemem_1203_20261108/PILOT1203.json",
+    "sha256": "062c423c7c541b837a9957d8accd89721430b68543ed6361e6c6a5b4fc61950b"
+  },
+  "pilots": [
+    {
+      "complete": true,
+      "gate_credit": false,
+      "grades": [
+        {
+          "accuracy": 1.0,
+          "book": 140,
+          "correct": 1027,
+          "equivalence_certified": true,
+          "exact_reencryption": true,
+          "gate_success": true,
+          "language": "EN",
+          "residuals": 0,
+          "seconds": 997.880507459,
+          "seed": 1203108000,
+          "selection": {
+            "members": [
+              {
+                "exact_reencryption": true,
+                "member": "identity",
+                "score": -9.758888666528392,
+                "scores": {
+                  "EN": -9.758888666528392,
+                  "FI": -13.061252853757505
+                }
+              }
+            ],
+            "selected": "identity"
+          },
+          "status": "SAT",
+          "total": 1027
+        },
+        {
+          "book": 13768,
+          "correct": null,
+          "gate_success": false,
+          "language": "FI",
+          "seconds": 1800.044121375,
+          "seed": 1203108001,
+          "selection": {
+            "members": [],
+            "selected": "none"
+          },
+          "status": "CAPPED"
+        }
+      ],
+      "name": "M1_STERN17",
+      "status": "UNPOWERED",
+      "total_native_seconds": 2797.924628834
+    },
+    {
+      "complete": true,
+      "gate_credit": false,
+      "grades": [
+        {
+          "book": 140,
+          "correct": null,
+          "gate_success": false,
+          "language": "EN",
+          "seconds": 1800.017588416,
+          "seed": 1203108100,
+          "selection": {
+            "members": [],
+            "selected": "none"
+          },
+          "status": "CAPPED"
+        },
+        {
+          "accuracy": 1.0,
+          "book": 13768,
+          "correct": 1027,
+          "equivalence_certified": true,
+          "exact_reencryption": true,
+          "gate_success": true,
+          "language": "FI",
+          "residuals": 0,
+          "seconds": 1003.015623375,
+          "seed": 1203108101,
+          "selection": {
+            "members": [
+              {
+                "exact_reencryption": true,
+                "member": "identity",
+                "score": -9.470864073767546,
+                "scores": {
+                  "EN": -12.838160713931535,
+                  "FI": -9.470864073767546
+                }
+              }
+            ],
+            "selected": "identity"
+          },
+          "status": "SAT",
+          "total": 1027
+        }
+      ],
+      "name": "M1_BEATTY17",
+      "status": "UNPOWERED",
+      "total_native_seconds": 2803.033211791
+    },
+    {
+      "complete": true,
+      "gate_credit": false,
+      "grades": [
+        {
+          "book": 140,
+          "correct": null,
+          "gate_success": false,
+          "language": "EN",
+          "seconds": null,
+          "seed": 1203108200,
+          "selection": {
+            "members": [],
+            "selected": "none"
+          },
+          "status": "CAPPED"
+        },
+        {
+          "book": 13768,
+          "correct": null,
+          "gate_success": false,
+          "language": "FI",
+          "seconds": 1800.43803875,
+          "seed": 1203108201,
+          "selection": {
+            "members": [],
+            "selected": "none"
+          },
+          "status": "CAPPED"
+        }
+      ],
+      "name": "M1_COSTAS19",
+      "status": "UNPOWERED",
+      "total_native_seconds": 3600.43803875
+    }
+  ],
+  "powered": [],
+  "publication_guard_test": {
+    "bytes": 1457,
+    "path": "results/basemem_1203_20261108/PUBLISH_GUARD_TEST1203.json",
+    "sha256": "4eee2878139adf700ce502768d2b78c3db5403f71d7525512e6cf1d1990e7724"
+  },
+  "purpose": "Consume completed sealed exposed pilots. Complete unpiloted designs first. Fresh4plant/4nullownerRgate perPOWEREDdesign at1800s each; onlyPASSthenpushFREEZE1203 and one3600sEyeRcall+4equalcap1196structuralparents. Do not submit fromstep1203.",
+  "queue_after": "m1family_1200",
+  "required_ignored_tree": "generated/bm1203 (copy intact with original sealed pilots and frozen binaries/assets; validated by pinned hashes before search)",
+  "step": 1203,
+  "submitted": false,
+  "time_limit_blocker": {
+    "full_gate_worst_case_seconds": 14400,
+    "remaining_awake_seconds": 3538.693362,
+    "required_closeout_seconds": 1800,
+    "rule": "Do not start an8-outputblindgate whose equalcaps cannot all fit the4hawakebudget."
+  },
+  "workers": 1
+}
