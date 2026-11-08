@@ -58,6 +58,17 @@ def keys():
         ct=encode(spec['config'],key,o['sigma'],o['plaintext'])
         assert ct==spec['ct']
         manifests.append(dict(tag=p.stem,output=pin(ROOT/op['path']),cells=sum(map(len,ct)),physical_reencryption=True))
+    # Also replay the actual ciphertext-only English return that motivated these
+    # longer calls, rather than relying solely on a supplied-key serialization.
+    old_path=ROOT/'generated/mg1189/outputs/ladder_0.json'
+    old=json.loads(old_path.read_text())
+    if old['status']=='SAT':
+        plant=json.loads((ROOT/'generated/mg1189/answers/ladder_0.json').read_text())
+        key=old['key']|dict(tau=old['tau'])
+        assert encode(plant['config'],key,old['sigma'],old['plaintext'])==plant['ciphertext']
+        correct=sum(x==y for a,b in zip(old['plaintext'],plant['plaintext']) for x,y in zip(a,b))
+        manifests.append(dict(tag='1189_English_unknown_key_return',output=pin(old_path),cells=1027,
+                              correct=correct,physical_reencryption=True,not_new_gate_credit=True))
     assert manifests,'At least supplied-key return must replay'
     dump('KEY_REPLAY1197',dict(utc=utc(),status='PASS',keys=manifests,cells=sum(x['cells'] for x in manifests)))
 
