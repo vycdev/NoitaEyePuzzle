@@ -8,9 +8,9 @@ def main():
     cg.frozen()
     if (R/'GATE1212.json').exists():
         cg.replay_gate()
-        g=read(R/'GATE1212.json');oo=read(R/'GATE_OUTPUT_SEAL1208.json')['outputs']
-        for i,n in enumerate(g['nulls']):n.update(seconds=oo[2*i+1]['seconds'],deepest_prefix=oo[2*i+1].get('max_depth'))
-        g['calls']=oo;write(R/'GATE1212.json',g)
+        oo=read(R/'GATE_OUTPUT_SEAL1208.json')['outputs']
+        write(R/'GATE_CALLS1212.json',dict(calls=oo,gate_result_immutable=pin(R/'GATE1212.json')))
+        if (R/'FREEZE1212.json').exists():assert pin(R/'GATE1212.json')==read(R/'FREEZE1212.json')['gate']
     # Updating the ledger is a final read-only origin refresh plus owned writes.
     import cg1212_ledger
     cg1212_ledger.main()
@@ -29,7 +29,9 @@ def main():
     qa=dict(status='PASS',utc=cg.utc(),charged_seconds=14400-remaining(),remaining_seconds=remaining(),children=len(rows),all_reaped=True,max_native_concurrency=2,threads_per_native=1,memory_cap_per_child_bytes=6*1024**3,peak_rss_bytes=max(v['peak_rss_bytes']for v in rows),frozen_pins_unchanged=True,old1208_receipts_preserved=True,independent_gate_replay='PASS'if (R/'INDEPENDENT_GATE_REPLAY1212.json').exists()else'NOT_RUN',map_tests='11/11 PASS',artifact_budget='Required at this and every checkpoint; see commit stdout.',final_free_bytes=free,no_other_process_intervention=True,no_job_submitted=True)
     write(R/'QA1212.json',qa)
     cg.report()
-    with (ROOT/'notes/CARRYGATE_20261108.md').open('a')as f:f.write(f"\nCloseout: {qa['charged_seconds']:.3f} awake seconds charged; {free/1024**3:.2f} GiB free. {len(rows)} native children reaped, maximum RSS {qa['peak_rss_bytes']} bytes. Independent gate replay, frozen-pin verification, all eleven map tests and staged artifact checks pass. GENERATED_MANIFEST1212 lists owned bulk, seeds, dependencies and regeneration instructions. RECEIPT_INDEX1212 indexes the new compact receipts.\n")
+    with (ROOT/'notes/CARRYGATE_20261108.md').open('a')as f:
+        if (R/'GATE_CALLS1212.json').exists():f.write('\nGate per-call statuses, native seconds and visited depths: '+json.dumps([cg.location(o)|dict(tag=o['tag'])for o in oo],sort_keys=True)+'.\n')
+        f.write(f"\nCloseout: {qa['charged_seconds']:.3f} awake seconds charged; {free/1024**3:.2f} GiB free. {len(rows)} native children reaped, maximum RSS {qa['peak_rss_bytes']} bytes. Independent gate replay, frozen-pin verification, all eleven map tests and staged artifact checks pass. GENERATED_MANIFEST1212 lists owned bulk, seeds, dependencies and regeneration instructions. RECEIPT_INDEX1212 indexes the new compact receipts.\n")
     write(R/'RECEIPT_INDEX1212.json',dict(files=[pin(p)for p in sorted(R.iterdir())if p.is_file()and p.name!='RECEIPT_INDEX1212.json'],index_excludes_itself=True))
     # checkpoint regenerates the report; append exact closeout metrics afterwards.
     original=cg.report

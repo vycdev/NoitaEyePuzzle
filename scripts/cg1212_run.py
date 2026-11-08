@@ -103,8 +103,27 @@ def stage0():
 def stage1():
     clock('stage1_before'); f=frozen()
     assert read(R/'STAGE01212.json')['status']=='PASS'
-    assert remaining()>=4*1800+1200, 'Full frozen gate does not fit'
-    gate.generate(f)
+    missing=sum(not (R/f'SEAL_gate_{i}{suffix}.json').exists()for i in range(4)for suffix in ('','_null'))
+    assert remaining()>=((missing+1)//2)*1800+1200, 'Remaining full frozen gate calls do not fit'
+    if not (R/'GATE_INPUT1208.json').exists():gate.generate(f)
+    else:assert read(R/'GATE_INPUT1208.json')['freeze']==pin(R/'GATE_FREEZE1208.json')
+    # A checkpoint-only interruption can resume by replaying immutable seals.
+    # This adapter never reruns, changes or grades an already sealed search.
+    def resumed_wave(jobs,workers=2):
+        old=[(R/f'SEAL_{tag}.json').exists()for spec,cap,tag in jobs]
+        if not any(old):return run.wave(jobs,workers=workers)
+        assert all(old),'Partially sealed wave requires explicit individual resume'
+        oo=[]
+        for spec,cap,tag in jobs:
+            seal=read(R/f'SEAL_{tag}.json')
+            for name in ('input','output','monitor'):
+                if seal[name]:assert pin(ROOT/seal[name]['path'])==seal[name]
+            assert read(ROOT/seal['input']['path'])==spec|dict(seconds=max(.01,cap-5))
+            m=read(ROOT/seal['monitor']['path']);assert m['reaped'] and m['cap_seconds']==cap
+            o=read(ROOT/seal['output']['path'])if seal['output']and m['reason']=='EXIT'else dict(status='CAPPED',external_reason=m['reason'])
+            o.setdefault('seconds',m['seconds']);oo.append(o|dict(tag=tag,output=seal['output'],monitor=seal['monitor']))
+        clock('resume_sealed_wave_no_launch_no_answers',tags=[j[2]for j in jobs]);return oo
+    gate.wave=resumed_wave
     passed=gate.gate(f)
     result=read(R/'GATE1208.json')
     result.update(frozen_outputs=pin(R/'GATE_OUTPUT_SEAL1208.json'),owner_gate_credit=passed,Eye_bytes_read_or_hashed=False)
