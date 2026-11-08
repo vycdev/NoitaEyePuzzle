@@ -31,7 +31,7 @@ def call(spec,cap,tag):
   s=read(seal);assert s['input_digest']==digest and s['cap']==cap;assert s['output']is None or pin(ROOT/s['output']['path'])==s['output'];return read(op)if s['output']else dict(status='CAPPED',seconds=s['resource']['seconds'],external_reason=s['resource']['reason'])
  assert not op.exists(),'No unsealed output overwrite'
  write(ip,spec);np.write_text(serialize(spec,cap))
- def heartbeat():write(R/'PROGRESS1204.json',dict(utc=utc(),active=tag,cap=cap,input=pin(ip),Eye_bytes_read=tag.startswith('Eye_')))
+ def heartbeat():write(R/'PROGRESS1204.json',dict(utc=utc(),active=tag,cap=cap,input=pin(ip),Eye_bytes_read=(R/'EYE_ACCESS1204.json').exists()))
  with (G/f'logs/{tag}.log').open('w')as f:m=run([str(ENGINE),str(np),str(op)],cap+5,rp,stdout=f,heartbeat=heartbeat)
  assert m['reason']!='MONITOR_FAULT',m
  o=read(op)if op.exists()and m['reason']=='EXIT'else dict(status='CAPPED',seconds=m['seconds'],external_reason=m['reason'])
