@@ -14,7 +14,8 @@ def nonalias(cfg):
   for (s,a),h in pool.items():
    c=cfg['context'][before(cfg,s,0,t)]
    if a in bylast and bylast[a][0]!=c:
-    c0,h0=bylast[a];k,_=draw(1204000100,cfg);k.update(period=13,rank=0,multiplier=1,power=1,shift=0,offsets=[0]*9,tau=[0]*cfg['contexts']);k['tau'][c]=2
+    c0,h0=bylast[a];k,_=draw(1204000100,cfg);k.update(period=13,rank=0,multiplier=1,power=1,shift=0,offsets=[0]*9)
+    if 'tau_fixed'not in cfg:k['tau']=[0]*cfg['contexts'];k['tau'][c]=2
     for current in range(27):
      x=encode(cfg,k,list(range(83)),[list(h0)+( [current])])[0][-1];y=encode(cfg,k,list(range(83)),[list(h)+([current])])[0][-1]
      if x!=y:found=dict(cell=t,history_a=list(h0),history_b=list(h),last_letter=a,current_letter=current,context_a=c0,context_b=c,outputs=[x,y],key=k);break

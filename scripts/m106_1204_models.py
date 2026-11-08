@@ -6,17 +6,26 @@ def cls(a):return 2 if a==26 else 0 if ABC[a]in 'aeiouy'else 1
 def basecfg():return read(ROOT/'results/letterphase_1180_20261107/DECODER_FREEZE1180.json')['model']
 ROWS=[('DELAY2','two-back class delay',False),('SATURATE3','clipped bidirectional class integrator',True),('REFRACT3','trigger with refractory countdown',True),('PATTERN4','overlapping VCV prefix automaton',True),('RECENCY6','three-class move-to-front order',True),('PARITY8','independent three-class parity register',True),('PAIRXOR3','two-class-history modular checksum',False),('COUNT5','vowel count modulo five',False),('WORDPOS4','word-position residue',False),('STEPFEED3','previous-step affine feedback',True),('LATCHCOUNT9','prefix-frozen counter plus reset fast class',False),('LATCHREF9','prefix-frozen counter plus refractory fast state',False)]
 
-def initial(name):return (0,0)if name in ('DELAY2','PAIRXOR3','LATCHCOUNT9','LATCHREF9')else (0,1,2)if name=='RECENCY6'else 0
+def initial(name):return (0,1)if name=='PFXWORD7'else (0,0)if name in ('DELAY2','PAIRXOR3','LATCHCOUNT9','LATCHREF9')else (0,1,2)if name=='RECENCY6'else 0
 
 def states(name):
+ if name=='PFXWORD7':return list(itertools.product(range(7),range(2)))
+ if name.startswith('PFX'):return list(range(11 if name=='PFXORDER11'else 7))
  if name in ('DELAY2','PAIRXOR3','LATCHCOUNT9','LATCHREF9'):return list(itertools.product(range(3),repeat=2))
  if name=='RECENCY6':return list(itertools.permutations(range(3)))
  return list(range(dict(SATURATE3=3,REFRACT3=3,PATTERN4=4,PARITY8=8,COUNT5=5,WORDPOS4=4,STEPFEED3=3)[name]))
 
-def reset(name,s):return (s[0],0)if name.startswith('LATCH')else initial(name)
+def reset(name,s):return s if name.startswith('PFX')else (s[0],0)if name.startswith('LATCH')else initial(name)
 
 def transition(name,s,a,t):
  c=cls(a)
+ if name.startswith('PFX'):
+  if name=='PFXWORD7':return ((s[0]+(a+1 if s[1]and a!=26 else 0))%7 if t<24 else s[0],int(a==26))
+  if t>=24:return s
+  if name=='PFXCOUNT7':return (s+(c==0))%7
+  if name=='PFXHASH7':return (3*s+c+1)%7
+  if name=='PFXORDER11':return (3*s+a+1)%11
+  raise ValueError(name)
  if name in ('DELAY2','PAIRXOR3'):return (c,s[0])
  if name=='SATURATE3':return 1 if c==2 else min(2,s+1)if c==0 else max(0,s-1)
  if name=='REFRACT3':return s-1 if s else 2 if c==0 else 0
@@ -36,17 +45,20 @@ def transition(name,s,a,t):
  raise ValueError(name)
 
 def context(name,s):
+ if name=='PFXWORD7':return s[0]
  if name=='DELAY2':return s[1]
  if name=='PAIRXOR3':return (s[0]+s[1])%3
  return states(name).index(s)
 
 def designs(round_=1):
- rows=ROWS if round_==1 else [(n,'prefix-frozen class counter paired with '+d,False)for n,d,_ in [('LATCHSAT9','clipped integrator',0),('LATCHPAT12','VCV prefix automaton',0),('LATCHMTF18','class recency order',0),('LATCHPAR24','class parity register',0)]]
+ rows=ROWS if round_==1 else [('PFXCOUNT7','prefix-frozen vowel count modulo seven',False),('PFXHASH7','prefix-frozen affine class hash modulo seven',False),('PFXORDER11','prefix-frozen affine ordered-letter hash modulo eleven',False),('PFXWORD7','prefix-frozen word-initial sum modulo seven',False)]
  out=[]
  for i,(name,desc,new)in enumerate(rows):
   ss=states(name);ix={s:i for i,s in enumerate(ss)};con=[context(name,s)for s in ss];n=max(con)+1
-  cfg=basecfg();extra=n*math.log2(3)
-  cfg.update(name=name,description=desc,exact_new=new,persona=PERSONAS[i//2]if round_==1 else PERSONAS[i],r=3,steps=[0,4,9],S=len(ss),contexts=n,initial=ix[initial(name)],reset=[ix[reset(name,s)]for s in ss],context=con,trans_early=[[ix[transition(name,s,a,0)]for a in range(27)]for s in ss],trans_late=[[ix[transition(name,s,a,24)]for a in range(27)]for s in ss],resets=[28,36],copy_start_reset=True,clock_paid_bits=extra)
+  cfg=basecfg();extra=n*math.log2(3)if round_==1 else 0
+  r=3 if round_==1 else n;steps=[0,4,9]if round_==1 else list(range(n))if n==11 else [0,2,4,6,8,10,12]
+  cfg.update(name=name,description=desc,exact_new=new,persona=PERSONAS[i//2]if round_==1 else PERSONAS[i],r=r,steps=steps,S=len(ss),contexts=n,initial=ix[initial(name)],reset=[ix[reset(name,s)]for s in ss],context=con,trans_early=[[ix[transition(name,s,a,0)]for a in range(27)]for s in ss],trans_late=[[ix[transition(name,s,a,24)]for a in range(27)]for s in ss],resets=[28,36],copy_start_reset=True,clock_paid_bits=extra)
+  if round_==2:cfg['tau_fixed']=list(range(n))
   cfg['mechanical_paid_bits']+=extra;cfg['total_paid_bits']+=extra;cfg['counting_horizon']=cfg['total_paid_bits']/math.log2(83/27)
   cfg['log2_expected_tuples_255']=cfg['total_paid_bits']-255*math.log2(83/27);cfg['log2_expected_tuples_1027']=cfg['total_paid_bits']-1027*math.log2(83/27)
   cfg['expected_tuples_255']=2**cfg['log2_expected_tuples_255'];cfg['expected_tuples_1027']=2**cfg['log2_expected_tuples_1027']
@@ -67,12 +79,13 @@ def chart(b):
 def before(cfg,s,b,t):return cfg['reset'][s]if t in cfg['resets']or(cfg['copy_start_reset']and t==ALIGN[b])else s
 def advance(cfg,s,a,t):return cfg['trans_early'if t<24 else'trans_late'][s][a]
 def draw(seed,cfg):
- rng=random.Random(seed);key={a:rng.choice(cfg[b])for a,b in [('period','periods'),('rank','ranks'),('multiplier','multipliers'),('power','powers'),('shift','shifts')]};key['offsets']=[rng.choice(v)for v in cfg['body_offsets']];key['tau']=[rng.randrange(cfg['r'])for _ in range(cfg['contexts'])];return key,rng.sample(range(83),83)
+ rng=random.Random(seed);key={a:rng.choice(cfg[b])for a,b in [('period','periods'),('rank','ranks'),('multiplier','multipliers'),('power','powers'),('shift','shifts')]};key['offsets']=[rng.choice(v)for v in cfg['body_offsets']];key['tau']=cfg.get('tau_fixed')or[rng.randrange(cfg['r'])for _ in range(cfg['contexts'])];return key,rng.sample(range(83),83)
 def legal(cfg,key,sigma):
  assert sorted(sigma)==list(range(83))
  for a,b in [('period','periods'),('rank','ranks'),('multiplier','multipliers'),('power','powers'),('shift','shifts')]:assert key[a]in cfg[b]
  assert len(key['offsets'])==9 and all(x in vs for x,vs in zip(key['offsets'],cfg['body_offsets']))
  assert len(key['tau'])==cfg['contexts']and all(type(v)is int and 0<=v<cfg['r']for v in key['tau'])
+ if 'tau_fixed'in cfg:assert key['tau']==cfg['tau_fixed']
 def encode(cfg,key,sigma,pt):
  legal(cfg,key,sigma);out=[];sites=[(key['multiplier']*pow(a+1,key['power'],83)+key['shift'])%83 for a in range(27)]
  for b,row in enumerate(pt):

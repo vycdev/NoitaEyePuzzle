@@ -99,7 +99,13 @@ def proper_contract(d,seconds=12):
  for a,b in neq:
   neighbors[a].add(b);neighbors[b].add(a)
  rng=random.Random(1204050000+sum(map(ord,d['name'])));k,sig=draw(1204050100+sum(map(ord,d['name'])),d);k['offsets']=[0]*9
- restrict={cc[b][t]for b in range(9)for t in range(24)}if d['name'].startswith('LATCH')else set();allowed={x:[a for a in range(27)if x not in restrict or cls(a)==1]for x in roots};v={}
+ restrict={cc[b][t]for b in range(9)for t in range(24)}if d['name'].startswith(('LATCH','PFX'))else set()
+ def permitted(x,a):
+  if x not in restrict:return True
+  if d['name']=='PFXORDER11':return a%11==0
+  if d['name']=='PFXWORD7':return a!=26 and a%7==0
+  return cls(a)==1
+ allowed={x:[a for a in range(27)if permitted(x,a)]for x in roots};v={}
  for x in roots:v[x]=rng.choice([a for a in allowed[x]if all(v.get(y)!=a for y in neighbors[x])])
  tick=time.monotonic();evaluations=0
  def evaluate():
