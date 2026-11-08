@@ -8,6 +8,8 @@ def maybe(name,default=None):
 def main():
     clock('closeout_before')
     verify()
+    from sk1208_assess import assess
+    practice=assess()
     diskdata=read(R/'DISK1208.json')
     diskdata.update(final_df=subprocess.check_output(['df','-k','.'],text=True),final_free_bytes=shutil.disk_usage(ROOT).free,closeout_utc=utc())
     write(R/'DISK1208.json',diskdata)
@@ -52,7 +54,7 @@ def main():
                else 'Derive a sound copied-core filter that rejects whole outer-parameter blocks, with exhaustive tiny puzzle controls before full-size timing.')
     report=f'''# SKELR3 — step 1208, lane 1
 
-{'Readable Eye text appeared; see ALERT1208 for its gate and physical replay receipts.'if readable_eye else'No readable Eye text appeared.'} {'No Eye packet was read, hashed, fitted or decoded.'if noeye else'Actual input access is recorded in EYE_ACCESS1208.'}
+{'Readable Eye text appeared; see ALERT1208 for its gate and physical replay receipts.'if readable_eye else'Readable synthetic practice text appeared; no readable Eye text appeared.'if practice['frozen_readable']or practice['source_recovered']else'No readable Eye text appeared.'} {'No Eye packet was read, hashed, fitted or decoded.'if noeye else'Actual input access is recorded in EYE_ACCESS1208.'}
 
 Start **2026-11-08T20:16:48Z**; hard deadline **2026-11-08T23:46:48Z**. All elapsed time on the nonsleeping Mac is charged against the 3.5-hour cap. Closeout checkpoint **{utc()}**, charged **{12600-remaining():.3f} seconds**. The runner checks the clock before each stage and call, and reserves 1,200 seconds for closeout. There are no subagents. Native children use one thread each, at most two concurrent children, and a 6 GiB memory cap per child; only owned PIDs are monitored or stopped.
 
@@ -77,6 +79,8 @@ All timed calls use the inherited five-second flush reserve: 595seconds native i
 Stage1 success: **{d.get('stage1_success')}**; specified failure condition: **{d.get('stage1_failure')}**; S1 tracks R within3depth: **{d.get('S1_noop_pass')}**. Depth is the deepest chronological prefix visited, **not recovered plaintext**. Capped searches are unsuccessful recovery attempts and UNKNOWN for excluding the puzzle rule. No capped run supplies cipher SIGNAL or Tier2 credit.
 
 The depth-only success test was **{d.get('depth_only_stage1_success',d.get('stage1_success'))}**. The task's “faster” did not specify a work unit. Before generating fresh pilot plants, we explicitly interpreted it using the inherited1205 ranking's entered-outer-settings measure: **{speedtext}** EN/FI settings per second relative to R. This interpretation was made after seeing S2 counters and is recorded as such in MATCHED1208; it is not represented as a prospectively fixed metric or a full-key recovery-speed measurement. It triggers only a fresh synthetic power pilot. S2's shallower depth and increased setting count are both preserved; no counter is called readable recovery or owner-gate success.
+
+After every matched arm was sealed, [READABLE_PRACTICE1208](../results/skelr3_1208_20261108/READABLE_PRACTICE1208.json) applies the frozen identity/reflection selector and independent physical replay to complete synthetic outputs. Correct counts are **{[(x['host'],x['level'],x['language'],x['correct'])for x in practice['rows']]}**. There are **{practice['source_recovered']}** outputs meeting98% plus legal equivalence and **{practice['frozen_readable']}** passing frozen A27v3. These calibration assessments do not retroactively change matched decisions or supply owner-gate credit.
 
 ## Power, gate and actual input
 
