@@ -16,12 +16,12 @@ def main():
   write(R/'FIRST_DEATH1201.json',dict(status='UNRUN_TIME_LIMIT',blocker='Less than300seconds plus20minute closeout reserve.'));return
  while True:
   probe=call(dict(config=config(),ct=cut(ct,49)),cap,'death_probe49_'+str(cap),'old');check(probe,config(),cut(ct,49));probes.append(dict(status=probe['status'],solved_horizon=49 if probe['status']=='SAT'else probe.get('solved_horizon',0),seconds=probe['seconds'],cap_each=cap,output=probe['output']));write(R/'DEATH_PROBE1201.json',dict(rows=probes))
-  if probe['status']=='SAT':break
+  if probe['status']in('SAT','UNSAT'):break
   nextcap=min(2*cap,int(remaining()-1250))
   if nextcap<=cap:break
   cap=nextcap
  if probe['status']!='SAT':
-  write(R/'FIRST_DEATH1201.json',dict(status='NOT_ADMITTED_PROBE_CAPPED',reason='Required49cell certification did not finish; remaining cap cannot be increased before final20minutes.',probe=pin(R/'DEATH_PROBE1201.json'),remaining_seconds=remaining()));checkpoint('stage5 first-death admission probe censored');return
+  write(R/'FIRST_DEATH1201.json',dict(status='NOT_ADMITTED_PROBE_UNSAT'if probe['status']=='UNSAT'else'NOT_ADMITTED_PROBE_CAPPED',reason='Required49cell feasibility was not certified; UNSAT ends the probe, a cap remains unknown and cannot be increased within the remaining reserve.',probe=pin(R/'DEATH_PROBE1201.json'),remaining_seconds=remaining()));checkpoint('stage5 first-death admission probe censored');return
  packets=[ct];names=['Eye']
  for j in range(4):
   ip=G/f'inputs/death_parent{j}.json';op=G/f'outputs/death_parent{j}.json';write(ip,dict(parent=ct,seed=1201300000+j));child(['scripts/hv1201_null.py',ip,op],60,f'death_parent{j}');p=read(op);assert p['status']=='PASS';packets.append(p['ciphertext']);names.append('null'+str(j));write(R/f'DEATH_PARENT_{j}1201.json',{k:v for k,v in p.items()if k!='ciphertext'})
