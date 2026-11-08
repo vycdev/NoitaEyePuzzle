@@ -1,7 +1,8 @@
 """Workflow contract checks only: no gate plant, Eye read or solver call."""
 from sk1205_gate import *
-def main():
- clock('stage4_contract_test');positive=[dict(success=True,correct=1027)]*4;neg=[dict(success=False,correct=None)];nulls=[dict(status='UNSAT',readable=False)]*4
+def main(log=True):
+ if log:clock('stage4_contract_test')
+ positive=[dict(success=True,correct=1027)]*4;neg=[dict(success=False,correct=None)];nulls=[dict(status='UNSAT',readable=False)]*4
  assert decide(positive,nulls)['status']=='PASS'
  assert decide(positive[:3]+neg,nulls)['status']=='PASS'
  assert decide(positive[:2]+neg*2,nulls)['status']=='FAIL'

@@ -15,6 +15,7 @@ NAMES=['E1','W1','E2','W2','E3','W3','E4','W4','E5']
 def fork(i,j):return 24 if j<3 else 2 if i<3 else 20 if i>=6 else 9 if i in (4,6,7,8)and j in (4,6,7,8)else 5
 TREE=[(i,j,fork(i,j))for i,j in itertools.combinations(range(9),2)]
 COPIES=[(i,54+3*i,j,54+3*j,34)for i,j in itertools.combinations(range(3),2)]+[(i,50+2*(i-3),j,50+2*(j-3),34)for i,j in itertools.combinations(range(3,9),2)]
+CLOCK_PATH=R/'CLOCK1205.jsonl'
 RULE='cc6867808a675554dfbcc516044727363b94fe4041ea63567a3fab7da863dd69'
 def read(p):return json.loads(Path(p).read_text())
 def write(p,x):
@@ -32,7 +33,7 @@ def defs(path,names,ns=None):
 
 def clock(stage,**kw):
  now=dt.datetime.now(dt.timezone.utc);x=dict(stage=stage,utc=now.isoformat(),awake_seconds=(now-START).total_seconds(),**kw)
- with(R/'CLOCK1205.jsonl').open('a')as f:f.write(json.dumps(x)+'\n')
+ with CLOCK_PATH.open('a')as f:f.write(json.dumps(x)+'\n')
  print(json.dumps(x),flush=True);assert now<DEADLINE;return x
 
 def remaining():return(DEADLINE-dt.datetime.now(dt.timezone.utc)).total_seconds()

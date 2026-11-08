@@ -25,14 +25,25 @@ def pilot(host='M1-6'):
  pp=[plant(host,1205300000+idx*100+i,lang,f'pilot_{host}_{i}')for i,lang in enumerate(('EN','FI'))]
  ct=read(ROOT/pp[0]['packet']['path'])['ct'];nu,cert=structural_null(ct,1205350000+idx);np=G/f'inputs/pilot_null_{host}.json';write(np,dict(ct=nu,certificate=cert));jobs=[(dict(config=config(host),ct=read(ROOT/p['packet']['path'])['ct'],ties=sk),1800,f'pilot_{host}_{i}')for i,p in enumerate(pp)]+[(dict(config=config(host),ct=nu,ties=sk),1800,f'pilot_{host}_null')]
  write(R/f'PILOT_INPUT_SEAL_{host}1205.json',dict(plants=pp,null=pin(np),null_certificate=cert,level=level,cap_seconds=1800,all_before_decode=True,gate_credit=False));checkpoint('seal '+host+' fresh 1800s pilot inputs')
- oo=batch(jobs);write(R/f'PILOT_OUTPUT_SEAL_{host}1205.json',dict(outputs=[compact(o)for o in oo],all_sealed_before_answers=True));grades=[]
+ oo=[]
+ for spec,cap,tag in jobs:
+  # Every admitted case retains its full frozen cap. Preserve the final
+  # fifteen minutes for replay, ledger/map checks, commit and push.
+  if remaining()<cap+900:
+   oo.append(dict(status='UNRUN_TIME_LIMIT',seconds=0,reason='A full1800second case plus900second closeout reserve no longer fits.'))
+  else:oo.append(call(spec,cap,tag))
+ write(R/f'PILOT_OUTPUT_SEAL_{host}1205.json',dict(outputs=[compact(o)for o in oo],all_sealed_before_answers=True,unrun=sum(o['status']=='UNRUN_TIME_LIMIT'for o in oo)));grades=[]
  for p,o in zip(pp,oo):
   a=read(ROOT/p['answer']['path']);ct=read(ROOT/p['packet']['path'])['ct'];grades.append(grade(o,a,config(host),ct,sk,'pilot_'+host+'_'+p['language']))
  null=oo[-1];check(null,config(host),nu,sk)
  # Any complete null requires the pinned A27v3 readability computation before
  # a gate is admitted. No complete output is silently called unreadable.
- nullout=dict(status=null['status'],seconds=null['seconds'],readability='NO_OUTPUT'if null['status']!='SAT'else'REQUIRES_FROZEN_SCORER',output=null.get('output'))
- powered=all(g['success']for g in grades);write(R/f'POWERED_{host}1205.json',dict(host=host,level=level,POWERED1205=powered,NULL1205=nullout,grades=grades,outputs=[compact(o)for o in oo],gate_credit=False))
+ nullout=dict(status=null['status'],seconds=null['seconds'],readability='NO_OUTPUT'if null['status']!='SAT'else'FROZEN_A27v3',output=null.get('output'))
+ if null['status']=='SAT':
+  from sk1205_readability import score
+  q,sel=select(null,config(host),nu,sk);feat=score(q['plaintext'],config(host)['alphabet']);nullout.update(readable=bool(feat['accepted_v3']),features=feat,selector=sel)
+ else:nullout['readable']=False
+ powered=all(g['success']for g in grades);write(R/f'POWERED_{host}1205.json',dict(host=host,level=level,POWERED1205=powered,NULL1205=nullout,grades=grades,outputs=[compact(o)for o in oo],gate_credit=False,pilot_complete=all(o['status']!='UNRUN_TIME_LIMIT'for o in oo)))
  clock('stage3_pilot_complete',host=host,powered=powered);checkpoint(host+' power pilot sealed and graded')
  return powered
 
