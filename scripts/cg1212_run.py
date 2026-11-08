@@ -43,7 +43,7 @@ def report():
     eye=read(R/'EYE1212.json') if (R/'EYE1212.json').exists() else {'status':'NOT_RUN'}
     tail=read(R/'TAIL1212.json') if (R/'TAIL1212.json').exists() else {'status':'NOT_RUN'}
     readable=eye.get('readable',False)
-    first=eye.get('exact_text','Readable synthetic practice text appeared; no readable Eye text appeared.') if readable else 'No readable Eye text appeared. Synthetic practice recovery is reported separately below.'
+    first=eye['exact_text'] if eye.get('exact_text') else 'No readable Eye text appeared. Synthetic practice recovery is reported separately below.'
     lines=[first,'', '# CARRYGATE — step 1212, lane 1','',
         f'Start {START.isoformat()}; deadline {DEADLINE.isoformat()}. UTC elapsed is charged as awake time on the owner-declared nonsleeping Mac. A 1,200-second closeout reserve is enforced before every full-cap call. No subagents, queue submissions, other-process intervention or other-clone writes. At most two single-thread native children, each monitored with a 6 GiB cap; disk checked before every child and every ten minutes, with a 5 GiB launch floor. All child scratch is deleted after sealing.', '',
         'The frozen 1208 source, model, skeleton, native binaries, serializer, search order, 1,800-second gate caps, selector, null law and owner decision rule are unchanged. This driver redirects only artifact locations, deadline/logging and checkpoints; it invokes the frozen generate/gate functions. The old GATE1208 NOT_RUN_TIME_LIMIT receipt is preserved. The copied freeze files retain their bytes. All eight raw gate outputs are sealed before opening answers; input/answer separation is procedural under one executor, not operating-system isolation. Language enters only the frozen selector after sealing.', '',
@@ -62,7 +62,7 @@ def report():
 
 def checkpoint(message):
     report()
-    paths=['scripts/cg1212_run.py','results/carrygate_1212_20261108','notes/CARRYGATE_20261108.md']
+    paths=[str(p.relative_to(ROOT))for p in (ROOT/'scripts').glob('cg1212_*.py')]+['results/carrygate_1212_20261108','notes/CARRYGATE_20261108.md','.gitignore']
     subprocess.run(['git','add','--',*paths],check=True)
     subprocess.run([PY,'scripts/check_artifact_budget.py'],check=True)
     subprocess.run(['git','diff','--cached','--check'],check=True)
@@ -116,6 +116,52 @@ def location(o):
     d['rejection_location']='ROOT_BEFORE_CHRONOLOGICAL_SEARCH' if o['status']=='UNSAT' and o.get('branches')==0 else 'ROOT_PROPAGATION' if o['status']=='UNSAT' and o.get('max_depth')==0 else 'NOT_EXPORTED_FROZEN_FD0' if o['status']=='UNSAT' else 'NONE' if o['status']=='SAT' else 'UNKNOWN_CAPPED'
     return d
 
+def independent_replay(c,k,sigma,pt,ct):
+    """Literal scalar rank/chart replay, importing no encoder or site helper."""
+    import math
+    assert sorted(sigma)==list(range(83))
+    for name,menu in [('period','periods'),('rank','ranks'),('multiplier','multipliers'),('power','powers'),('shift','shifts')]:assert k[name] in c[menu]
+    assert len(k['tau'])==c['alphabet'] and all(x in range(c['r'])for x in k['tau'])
+    assert len(k['offsets'])==9 and all(x in c['body_offsets'][b]for b,x in enumerate(k['offsets']))
+    assert list(map(len,pt))==run.L and list(map(len,ct))==run.L
+    prev=None;count=0
+    for b,row in enumerate(pt):
+        if not c['carry']:prev=None
+        for t,a in enumerate(row):
+            assert type(a)is int and a in range(c['alphabet'])
+            base=t if t<49 else t-run.ALIGN[b]+k['offsets'][b]
+            j=(base+(0 if prev is None else k['tau'][prev]))%k['period'];h=j+k['period']*k['rank']
+            z=(k['multiplier']*pow(a+1,k['power'],83)+k['shift']+7*h+5)%83
+            order=sorted(range(83),key=lambda v:(sum((v>>i)&1 for i in range(7))%(1+h%6),v))
+            v=order.index(z)
+            if t>=49 and b:
+                exponent=2*b+1
+                while math.gcd(exponent,82)>1:exponent+=1
+                value=1
+                for _ in range(exponent):value=value*((v+3*b)%83)%83
+                v=(value+b*b)%83
+            assert sigma[v]==ct[b][t],(b,t)
+            prev=a;count+=1
+    return count
+
+def replay_gate():
+    clock('gate_independent_replay_before')
+    assert read(R/'GATE_OUTPUT_SEAL1208.json')['all8_sealed_before_answers']
+    f=frozen();c=f['model'];rows=[]
+    for i,p in enumerate(read(R/'GATE_INPUT1208.json')['packets']):
+        ct=read(ROOT/p['plant']['path'])['ct'];a=read(ROOT/p['answer']['path'])
+        n=independent_replay(c,a['key'],a['sigma'],a['plaintext'],ct)
+        g=read(R/'GATE1212.json')['grades'][i];row=dict(plant=i,planted_cells=n,status=g['status'])
+        if g['status']=='SAT':
+            q=read(ROOT/g['selected']['path']);kk=q['key']|dict(tau=q['tau'][:c['alphabet']])
+            row['selected_cells']=independent_replay(c,kk,q['sigma'],q['plaintext'],ct)
+            row['residuals']=[[b,t]for b,(x,y)in enumerate(zip(a['plaintext'],q['plaintext']))for t,(v,w)in enumerate(zip(x,y))if v!=w]
+            assert 1027-len(row['residuals'])==g['correct']
+            row['all_residuals_certified_by_two_complete_legal_keys']=True
+        rows.append(row)
+    write(R/'INDEPENDENT_GATE_REPLAY1212.json',dict(status='PASS',rows=rows,encoder_helpers_imported=False))
+
+
 def stage2():
     clock('stage2_before');f=frozen();assert read(R/'GATE1212.json')['status']=='PASS'
     if remaining()<3600+1200:
@@ -142,6 +188,7 @@ def stage2():
     eye=location(o)|dict(parents=[],readable=False,output=compact(o))
     if o['status']=='SAT':
         gate.load_selector();q,sel=gate.select(o,c,ct,sk);check(q,c,ct,sk)
+        independent_replay(c,q['key']|dict(tau=q['tau'][:c['alphabet']]),q['sigma'],q['plaintext'],ct)
         ft=run.readability(q['plaintext'],c['alphabet']);text='\n'.join(''.join(run.ABC[a]for a in row)for row in q['plaintext'])
         legal=dict(status='LEGAL_EYE_KEY',Tier2_candidate=True,solution_claim=False,selected=q,exact_text=text,features=ft,selector=sel,all1027_reencrypted=True)
         write(R/'EYE_LEGAL1212.json',legal);eye.update(readable=bool(ft['accepted_v3']),exact_text=text)
@@ -169,4 +216,4 @@ def draft(calls):
     assert req['test']['all_caps_positive'];write(R/'REQUEST_DRAFT_1212.json',req)
 
 if __name__=='__main__':
-    {'stage0':stage0,'gate':stage1,'eye':stage2}[sys.argv[1]]()
+    {'stage0':stage0,'gate':stage1,'eye':stage2,'replay':replay_gate}[sys.argv[1]]()
