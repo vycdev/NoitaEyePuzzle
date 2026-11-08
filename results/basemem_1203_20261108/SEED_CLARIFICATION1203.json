@@ -1,0 +1,14 @@
+{
+  "stage": "Development only, before any owner gate generation",
+  "reservation_prose_correction": "RESERVATIONS1203 development upper endpoint1203199999 was too narrow for the panel key-draw offset. BASEMEM1203 and the pushed stage1 script already fixed the exact panel seeds before plants; no seed or result is changed.",
+  "effective_development_interval": [1203100000, 1203299999],
+  "panel_source_formula": "1203110000+book_index*10000+(1000 if continuous else0)+draw_index",
+  "panel_key_formula": "panel_source_seed+100000+design_index*1000",
+  "pilot_formula": "1203108000+frozen_design_index*100+language_index",
+  "gate_plant_formula": "1203400000+frozen_design_index*100+case_index",
+  "gate_null_formula": "1203450000+frozen_design_index*100+case_index",
+  "Eye_parent_formula": "1203300000+frozen_design_index*100+case_index",
+  "tail_formula": "1203600000+frozen_design_index*10000+sample_index",
+  "no_overlap_with_gate_null_or_Eye_ranges": true,
+  "model_inputs_budgets_selection_and_results_unchanged": true
+}

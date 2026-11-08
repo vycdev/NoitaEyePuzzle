@@ -1,0 +1,80 @@
+"""Compact task-only report and handoff; no Eye bytes and no shared ledger edits."""
+from bm1203_common import *
+def main():
+ clock('closeout_report');ad=read(R/'ADMISSION1203.json');ctrl=read(R/'CONTROLS1203.json');p=read(R/'PILOT1203.json');rep=read(R/'REPLAY1203.json');resources=read(R/'RESOURCES1203.json');watch=read(R/'JOBWATCH1203.json')['observations'];last=watch[-1];powered=p['powered'];tail=read(R/'TAIL1203.json')if(R/'TAIL1203.json').exists()else dict(rows=[])
+ if not(R/'OWNER_GATE1203.json').exists():
+  dump('OWNER_GATE1203',dict(status='NOT_RUN',plants_generated=0,plants_run=0,nulls_run=0,successes=None,powered=powered,reason='No POWERED design; fresh gate forbidden by prerequisite.'if not powered else'Four-hour task time limit: a complete8*1800s sealed gate plus closeout cannot fit. Tested draft prepared for post-m1family1200 queue.',remaining_awake_seconds=remaining(),full_gate_cap_budget_seconds=14400,required_closeout_seconds=1800,owner_gate_credit=0,Eye_authorized=False))
+ gate=read(R/'OWNER_GATE1203.json')
+ if not(R/'EYE1203.json').exists():dump('EYE1203',dict(status='NOT_RUN',calls=0,Eye_bytes_read_or_hashed=False,reason='No fresh gate PASS; rule forbids Eye read/hash/fit.',counting_horizon=ad['verdicts'][0]['counting_horizon'],new_certified_Eye_horizon=None,readable_Eye_text=False))
+ eye=read(R/'EYE1203.json');draft=read(R/'REQUEST_DRAFT_1203.json')if(R/'REQUEST_DRAFT_1203.json').exists()else None
+ pilotlines=[]
+ for n in read(R/'PILOT_FREEZE1203.json')['order']:
+  r=next((r for r in p['rows']if r['name']==n),None)
+  if r and r.get('complete'):
+   cells=[]
+   for i,g in enumerate(r['grades']):
+    o=read(G/f'outputs/pilot_{n}_{i}.json')if(G/f'outputs/pilot_{n}_{i}.json').exists()else{}
+    cells.append(f"{g['status']}; {g.get('correct')}/1027; {g.get('seconds') if g.get('seconds') is not None else 1800:.3f}s")
+   pilotlines.append('|'+n+'|'+r['status']+'|'+'|'.join(cells)+'|')
+  else:pilotlines.append('|'+n+'|UNPILOTED|not run|not run|')
+ designlines=[]
+ for v in ad['verdicts']:designlines.append(f"|{v['name']}|{v['paid_bits']:.6f}|{v['counting_horizon']:.6f}|{v['containing50']}/{v['populated_cells']}|{'ADMITTED'if v['passes']else'REJECTED'}|")
+ now=utc();elapsed=(dt.datetime.now(dt.timezone.utc)-START).total_seconds();unused=14400-elapsed
+ preamble=f'''# BASEMEM — step1203, lane3
+
+No readable Eye text appeared. **{ad['proposed']} proposed, {len(ad['admitted'])} admitted, {len(ctrl['passing'])} passing controls, {len(powered)} POWERED.** Fresh owner gates: **{gate['status']}**, {gate.get('plants_run',0)} plants / {gate.get('nulls_run',0)} nulls; no gate credit. Eye calls: **{eye['calls']}**. An unsubmitted tested draft is **{'written; launch-ready'if draft and draft.get('launch_ready')else'written with zero eligible designs; not launch-ready'if draft else'not written'}**.
+
+Start **{START.isoformat()}**, report **{now}**, hard deadline **{DEADLINE.isoformat()}**. **{elapsed:.3f} charged awake seconds**, **{unused:.3f} seconds unused at this report**. UTC elapsed is charged on the owner-declared nonsleeping Mac; native calls use steady monotonic clocks. One numerical worker and one library thread; 6GiB per solver child, direct owned-child libproc monitoring and wait4 reaping, including the1200 confirmed-exit ESRCH correction. Each stage has a committed/pushed checkpoint; DECODER_FREEZE1203/GATE_FREEZE1203 were pushed before fresh R plants. No actual Eye packet was opened or hashed.
+
+The watched **m1family_1200** was running at first observation, with2absorbed pilot calls complete, its first gate plant/null pair active and0Eyeimports. Latest read-only observation **{last['utc']}**: **{last['completed_calls']} completed calls** (including absorbed in-step pilots), statuses **{last['completed_by_status']}**, phase **{last['phase']}**, Eyeimports **{last.get('Eye_imports')}**. Design verdicts: `{json.dumps(last['design_verdicts'],sort_keys=True)}`. Only requested status, bounded log tail and compact PROGRESS fields were copied. No running-job file was written and no job was submitted.
+
+The exact encoder keeps A27 order`abcdefghijklmnopqrstuvwxyz `, all9c0-stripped bodies and lengths98,102,117,101,136,123,118,119,113. BOS memory0; before49base=t; after49base=t-ALIGN[b]+offset[b]. The previous source letter carries across49, resets only at each body, and contributes unchanged M1-3 tau[a]in{{0,1,2}}. Phase=(base+tau[previous])modP; h=phase+P*k. Site=u*(a+1)^e+cmod83; the chosen public base rank table acts on that site, followed by the unchanged public body chart after49 and one arbitrary shared83-glyph naming. Only the base rank-score table changes. No DESIGNS1200 design, M1-6, A26/A30, body carry or reverse reading was used. No optional fourth design was proposed.
+
+All four AF periods13/17/19/23 remain. All16raw ranks are paid/enumerated: the Prouhet-only six-rank quotient is not assumed for these bases. The raw tuple upper bound includes83!,4periods,16ranks,82multipliers,40bijective exponents,83shifts,4^5bodyoffsets and3^27tau. B/1.62 and B−1.62*1027 are first-moment counting diagnostics, not measured first-death cells, uniqueness proofs or solve-time predictions.
+
+|Design|Paid bits B|B/1.62 cells|K50 cells|Admission|
+|---|---:|---:|---:|---|
+'''
+ text=preamble+'\n'.join(designlines)+f'''
+
+Every design has log2 expected random survivors at1,027cells **{ad['verdicts'][0]['log2_expected_random_survivors_1027']:.6f}<0**. The frozen cheapness-times-plausibility order is **{', '.join(ad['admitted'])}**. The copied1197 segmented/continuous panel generators supply **{ad['populated_cells']} populated cells x200paired draws** and **{ad['empty_cells']} empty continuous-support cells**. All design bands contain the already-published K=50 in every populated cell; every T0 band misses50. Bands are empirical1–99% inverted-CDF intervals under these source/key priors, descriptive admission only.
+
+Twelve full-size synthetic plants (four per design;12,324characters) independently reencrypt exactly, including a separate literal-rank-count encoder. UNARY_SCREEN1100 admits a physically verified cross-body neighbouring-clock equal-glyph witness in each model. Legal copied-body transfer maps C1,C2 have explicit noncommuting squares; a common glyph relabelling conjugates the maps and cannot force commutation. Every design has a complete reduced separating puzzle versus M1-3/PROUHET13, exhausting all active-letter source relabellings and arbitrary common glyph naming in the stated fixed-host reduction. This finite separation does not prove non-equivalence under every full AF coordinate gauge.
+
+Controls pass **36complete reduced key-set comparisons**, **18known-key/known-plaintext ciphertext corruption mutants**, **3proved-UNSAT BOS injectivity faults**, and **3key-only1027/1027decodes** with every plaintext character hidden. The native complete-keyset comparator uses an independent literal rank-count enumerator and quotients only unused glyph-naming completions. Thirty-six additional finite symmetry puzzles (18cross49) enumerate all declared reduced keys, finding identity/reflection only; no global full-model uniqueness claim. S1199-style selection considers identity and the exact power1reflection only, verifies legal full reencryption and chooses max English/Finnish add-one character4gram mean score, ties retaining raw output. One explicit selector record per design is frozen; language never enters R search.
+
+|Design|R pilot verdict|EN status; correct after selection; seconds|FI status; correct after selection; seconds|
+|---|---|---|---|
+'''+ '\n'.join(pilotlines)+f'''
+
+Each pilot cap is1,800seconds. Both raw outputs of a pair seal before either answer is opened; procedural single-executor separation, not an independent evaluator or OS-enforced blind. POWERED requires2/2at least1007/1027after the frozen selector plus legal original/selected full reencrypting witnesses certifying every residual. CAPPED is unsuccessful for power and UNKNOWN for exclusion. No failed planted UNSAT result is credited. R supplies only ciphertext; no crib, known tau, naming, book, source geometry or language objective enters the solver.
+
+The source law is the inherited segmented word-boundary suffix/copy/mask law, not continuous unedited nine-body prose. All12book IDs are disjoint from accessible1180–1202reservation book fields, including supplements and1201/1202. Panel, pilot, calibration and gate books are disjoint by role. All6Finnish sources are Aho; author independence is not claimed, and within-book windows can overlap. Exact public URLs, headers, source hashes and reservations are retained. A development-reservation prose endpoint was too narrow for the already-frozen panel key offset; SEED_CLARIFICATION1203 discloses the actual nonoverlapping1203100000–1203299999development interval without changing a seed or result.
+
+The new unary-witness helper initially indexed source sites0..26 instead of legal a+1=1..27. Independent physical replay caught it; its original CHILD_ERROR receipt is preserved. Only the witness adapter was corrected before admission; encoder, inputs, seeds, budgets and verdict rules were unchanged. No solver control failed. The immutable scientific job remains unchanged after freeze; a separate checked launch wrapper strengthens interrupted-push/resume publication verification before Eye reads and has zero-Eye stand-in controls.
+
+Fresh gate status: **{gate['status']}**. {gate['reason']} A complete single-worker four-plant/four-null gate at equal1,800scaps requires14,400s before closeout, exceeding the remaining four-hour task allowance. The draft retains frozen2EN+2FInewbooks, seeds1203400000+plants and1203450000+nulls, all8rawseals before any gate answer, >=3/4at98%plus proven equivalence and exact9bodyreencryption. Three successes are marginal. Its null bar conservatively rejects ANY full legal plaintext; capped nulls without output are reported separately and never calledUNSAT. No fresh gate plant or gate null was generated here.
+
+Eye status: **{eye['status']}**, **0calls**, no new certified Eye horizon. The only reported303-cell figure is the paid counting horizon. A future PASS requires a published FREEZE1203 before one frozen Eye R call and equal-cap1196structural parents. The parent builder preserves all9first49cells (stronger than1196E1/W1lock), exact per-body histograms, opening forks, detected isomorph blocks and borders, strict no adjacent doubles, at least30changes and noncommon-renaming; seed replay and10,000attempt limit. Four invented-packet parent controls pass. Report-only A27v3 is unchanged at SHA`{RULE}`, authenticated against the historical table and independently checked features.
+
+The unsubmitted draft uses44hours/oneworker after m1family_1200, consumes completed sealed pilots without refitting, completes unpiloted designs before conditional gates, and permits one Eye call per PASS only. The required actual start/checkpoint/SIGTERM/SIGKILL/resume/idempotent-restart stand-in completes15calls/15launches with0Eyeimports, preserved completed seals and all native children reaped. A separate publication guard test rejects unpublished resumed freezes before any Eye phase. Native DFS is not serialized; original watchdog results are adopted, and lost attempts are chargedCAPPED without retry.
+
+Absorbing-tail solve-time samples: **{len(tail['rows'])}**. These are fresh exposed1,800splant calls only for POWERED designs, after all pilots, with no gate credit; caps are right-censored. No shortened call or cap increase replaces a frozen call. Admission stops when another full1,800scap cannot finish before the25minute closeout reserve.
+
+Independent replay passes **{rep['raw_SAT_returns']}rawSATreturns**, **{rep['selected_returns']}selectedreturns**, **{rep['independent_return_cells']}returncharacters**, and **{len(rep['source_seed_replays'])}source/key seed replays**. Frozen scientific pins and historical pins pass. **{resources['children']}owned children reaped**, **{resources['monitor_faults']}monitorfaults**, peakRSS **{resources['peak_rss_bytes']/1024**2:.3f}MiB**, solver peakthreads **{resources['solver_peak_threads']}**. The200forcedESRCHexit controls all pass. Historical timing/resource receipts are preserved, not claimed byte-reproducible.
+
+Task files are limited to bm1203scripts, results/basemem_1203_20261108, generated/bm1203, this note and notes/pending/step1203_IDEAS_ROWS.md. No shared ledger/README/AGENTS/research-map edit, other pending-file edit, private fixture or scratch search, historical Eye answer, game/Steam/saves/login, contact/external research post, unrelated-process intervention, ps/top, global installation, settings or power/event logs. No new independent cipher SIGNAL, Tier2 promotion or owner-gate credit. Compact results carry hashes; books, binaries, caches and bulk stay ignored. Staged artifact-budget and whitespace checks precede every commit/push.
+
+Receipts: [pins](../results/basemem_1203_20261108/PINS1203.json), [menu](../results/basemem_1203_20261108/BASEMEM1203.json), [admission](../results/basemem_1203_20261108/ADMISSION1203.json), [controls](../results/basemem_1203_20261108/CONTROLS1203.json), [pilots](../results/basemem_1203_20261108/PILOT1203.json), [decoder freeze](../results/basemem_1203_20261108/DECODER_FREEZE1203.json), [gate](../results/basemem_1203_20261108/OWNER_GATE1203.json), [Eye status](../results/basemem_1203_20261108/EYE1203.json), [job watch](../results/basemem_1203_20261108/JOBWATCH1203.json), [draft](../results/basemem_1203_20261108/REQUEST_DRAFT_1203.json), [replay](../results/basemem_1203_20261108/REPLAY1203.json).
+'''
+ nexttask='Run the tested BASEMEM draft after m1family_1200: fresh frozen gates for POWERED alternative bases, then one Eye R call per PASS.'if powered else'Profile the capped alternative-base M1-3 R searches on these sealed synthetic packets, then build one exact pruning improvement with complete reduced controls.'
+ text+='\nNEXT: '+nexttask+'\n';(ROOT/'notes/BASEMEM_20261108.md').write_text(text)
+ summary=f"BASEMEM admitted all three alternative-base M1-3 puzzle clocks, and all three passed exact controls; {len(powered)} were POWERED in the frozen English/Finnish R pilots. No fresh owner gate or Eye call ran, no readable Eye text appeared, and the tested post-m1family1200 draft remains unsubmitted."
+ pending=summary+'\n\n|Date / Tier / ID|Question and method|Result and limits|\n|---|---|---|\n'
+ pending+='|2026-11-08 / Tier1 /1203-BASEMEM|Unchanged per-letter M1-3 memory on COSTAS19/STERN17/BEATTY17; paid counts,200paired draws per panel cell, independent encoders, unary/noncommuting-copy and reduced separation screens.|3/3admitted; B490.747808, counting302.930746cells;5/5K50cells each,T0fails5/5. Source-prior descriptive admission only. [Report](../BASEMEM_20261108.md).|\n'
+ pending+=f"|2026-11-08 / Tier1 /1203-R|Port base-table parameter into frozen1186Rengine, exact controls, S1199-style selector and1800sEN/FIpilots.|3/3controlsPASS:36keysets,18mutants,3UNSATfaults,3key-only1027/1027; POWERED{len(powered)}/3. CAPPEDUNKNOWN, no family exclusion. [Pilots](../../results/basemem_1203_20261108/PILOT1203.json).|\n"
+ pending+='|2026-11-08 / Tier1 /1203-DRAFT|Fresh owner gate then one Eye R call per PASS, all frozen/sealed; tested start/checkpoint/TERM/KILL/resume.|No gate/Eye calls;4hbudget or power prerequisite prevents gate.15standincalls,0Eyeimports; draftunsubmitted; no SIGNAL/Tier2/gatecredit. [Draft](../../results/basemem_1203_20261108/REQUEST_DRAFT_1203.json).|\n'
+ (ROOT/'notes/pending/step1203_IDEAS_ROWS.md').write_text(pending)
+ dump('FINAL1203',dict(utc=now,awake_seconds=elapsed,unused_seconds=unused,proposed=3,admitted=len(ad['admitted']),controls_passing=len(ctrl['passing']),powered=powered,pilots=p['rows'],gate=gate,Eye=eye,draft_written=bool(draft),draft_submitted=False,tail_calls=len(tail['rows']),jobwatch_latest=last,next=nexttask))
+ print(json.dumps(dict(awake_seconds=elapsed,unused_seconds=unused,powered=powered,Eye_calls=0,next=nexttask)),flush=True)
+if __name__=='__main__':main()
