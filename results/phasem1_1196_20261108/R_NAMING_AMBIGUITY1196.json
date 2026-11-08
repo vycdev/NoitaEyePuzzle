@@ -1,4 +1,64 @@
 {
+  "additional_cases": [
+    {
+      "AF_parameters_reflected": true,
+      "alphabet_reflection": false,
+      "case": "tail wave2 Finnish",
+      "correct": 73,
+      "correct_after_algebraic_reflection": 1026,
+      "gate_credit": false,
+      "interpretation": "Reflected AF naming with additional local equivalent changes; reversing the complete returned alphabet is an algebraic same-ciphertext transform, not a second decoder run. This posthoc diagnostic is not applied to any gate, Eye output or reported recovery grade.",
+      "mismatches_against_full_reflection": [
+        {
+          "planted": 8,
+          "position": 585,
+          "reflection": 18,
+          "returned": 9
+        }
+      ],
+      "planted_AF": {
+        "multiplier": 80,
+        "offsets": [
+          2,
+          1,
+          0,
+          2,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "period": 19,
+        "power": 1,
+        "rank": 4,
+        "shift": 82
+      },
+      "planted_power": 1,
+      "reflection_agreement": 1026,
+      "returned_AF": {
+        "multiplier": 3,
+        "offsets": [
+          2,
+          1,
+          0,
+          2,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "period": 19,
+        "power": 1,
+        "rank": 4,
+        "shift": 81
+      },
+      "returned_power": 1,
+      "sigma_identical": true,
+      "tau_reflected_on_used_predecessors": false
+    }
+  ],
   "algebra": "For e=1, a_prime=26-a, u_prime=-u mod83, c_prime=c+28u mod83 and tau_prime[26-a]=tau[a] keep u_prime*(a_prime+1)+c_prime=u*(a+1)+c and every previous-letter phase identical. The same naming/chart/offset key therefore emits exactly the same ciphertext for every text. Only token13(n) is fixed.",
   "alphabet_reflection": true,
   "consistent_letter_relabelling": true,
