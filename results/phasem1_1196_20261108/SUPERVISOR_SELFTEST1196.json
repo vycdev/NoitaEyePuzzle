@@ -1,0 +1,90 @@
+{
+  "rows": [
+    {
+      "cap_seconds": 3.0,
+      "command": [
+        "/Users/vycdev/eyeloop/venv/bin/python",
+        "scripts/pm1196_supertest.py",
+        "exit"
+      ],
+      "last_errno": 0,
+      "log": {
+        "bytes": 457,
+        "path": "generated/pm1196/logs/supervisor_exit.log",
+        "sha256": "cf0a5b75e743d1c6ddb20c0de7c7a76e0fc6ac7e0144a8ec71689c7ec44b8769"
+      },
+      "max_consecutive_faults": 0,
+      "memory_cap_bytes": 6442450944,
+      "peak_rss_bytes": 12926976,
+      "queue_wait_seconds": 0.0,
+      "reaped": true,
+      "reason": "EXIT",
+      "returncode": 0,
+      "seconds": 0.2714098329888657,
+      "self_report": null,
+      "successful_libproc_samples": 1,
+      "supervisor_exit": 0,
+      "tag": "supervisor_exit",
+      "wait4_rss_bytes": 12926976,
+      "wait4_ru_maxrss": 12926976
+    },
+    {
+      "cap_seconds": 3.0,
+      "command": [
+        "/Users/vycdev/eyeloop/venv/bin/python",
+        "scripts/pm1196_supertest.py",
+        "memory"
+      ],
+      "last_errno": 0,
+      "log": {
+        "bytes": 460,
+        "path": "generated/pm1196/logs/supervisor_memory.log",
+        "sha256": "632762a8a454385e5d36538ef0bb507b17a1ce7ef369f33f88e9f5f3166f9451"
+      },
+      "max_consecutive_faults": 0,
+      "memory_cap_bytes": 33554432,
+      "peak_rss_bytes": 68354048,
+      "queue_wait_seconds": 0.0,
+      "reaped": true,
+      "reason": "MEMORY",
+      "returncode": -9,
+      "seconds": 0.6292560830479488,
+      "self_report": null,
+      "successful_libproc_samples": 2,
+      "supervisor_exit": 124,
+      "tag": "supervisor_memory",
+      "wait4_rss_bytes": 68354048,
+      "wait4_ru_maxrss": 68354048
+    },
+    {
+      "cap_seconds": 0.5,
+      "command": [
+        "/Users/vycdev/eyeloop/venv/bin/python",
+        "scripts/pm1196_supertest.py",
+        "time"
+      ],
+      "last_errno": 0,
+      "log": {
+        "bytes": 458,
+        "path": "generated/pm1196/logs/supervisor_time.log",
+        "sha256": "ee18fa8ccabb3f5f2cdbc3b650dcf5fbad8cb2cf6a0ee00b2d5c49e02f6c66f4"
+      },
+      "max_consecutive_faults": 0,
+      "memory_cap_bytes": 6442450944,
+      "peak_rss_bytes": 12976128,
+      "queue_wait_seconds": 0.0,
+      "reaped": true,
+      "reason": "TIME",
+      "returncode": -9,
+      "seconds": 0.7038406250067055,
+      "self_report": null,
+      "successful_libproc_samples": 3,
+      "supervisor_exit": 124,
+      "tag": "supervisor_time",
+      "wait4_rss_bytes": 12976128,
+      "wait4_ru_maxrss": 12976128
+    }
+  ],
+  "status": "PASS",
+  "wait4_sole_reaper": true
+}
