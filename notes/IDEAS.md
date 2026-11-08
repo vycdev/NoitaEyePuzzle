@@ -26994,3 +26994,19 @@ BASEMEM step 1203 is testing unchanged M1-3 predecessor memory over COSTAS19, ST
 |1201 re-proof|A separately encoded M1-3 legality puzzle agrees with1199.|12complete reduced sets,6cross49,1UNSAT fault,2English1199packets, equal1800sEye/parent.|CAPPED; no readable Eye text. See[HOSTVAR](HOSTVAR_20261108.md).|
 |1201 hosts|One changed host assumption leaves a distinct viable M1-3 family.|RTL,CARRY,A30; A26dominated subset; counting,12reduced sets and full-key controls per admission.|Pilots [('RTL', 'POWERED'), ('CARRY', 'FAIL'), ('A30', 'FAIL')]; gates [('RTL', 'PASS')]; caps UNKNOWN.|
 |1201 tail|Original-host exact prefix bisection can rank the Eye among4parents.|49cell admission probe, original pinnedengine, common caps>=300s.|INCOMPLETE_TIME_LIMIT; exact ranks only when fully certified.|
+
+
+The M1-6 R result was NO_EYE; no readable Eye text appeared.  The new chain engine passed exact finite controls, and the matched pilot measured the search wall without granting recovery or exclusion credit.
+
+|Step|Tier|Hypothesis|Test|Result|Numbers|Receipt|
+|---|---|---|---|---|---|---|
+|1202 M16EYE controls|1|Retaining letter/tau chain state improves exact M1-6 propagation|Brute-force whole keysets, boundary cases, mutants, supplied-key replay|NOTHING for plaintext; control PASS|12puzzles,6cross49,24mutants,3x1027 supplied-key cells|notes/M16EYE_20261108.md;results/m16eye_1202_20261108/CONTROLS1202.json|
+|1202 M16EYE R power|1|OLD/PM/C can power M1-6 R or complete structural-null legality|600s matched engine pairs; fresh1800s EN/FI/null; conditional frozen Eye branch|UNCLEAR|POWERED=False;NULL_RESOLVES=False;gate=NOT_RUN;Eye=NO_EYE;tail=2|notes/M16EYE_20261108.md;results/m16eye_1202_20261108/PILOT1202.json|
+
+
+The M1-6 R result was NO_EYE; no readable Eye text appeared. The new chain engine passed exact finite controls, and the matched pilot measured the search wall without granting recovery or exclusion credit.
+
+|Step|Tier|Hypothesis|Test|Result|Numbers|Receipt|
+|---|---|---|---|---|---|---|
+|1202 M16EYE controls|1|Retaining letter/tau chain state improves exact M1-6 propagation|Complete reduced keysets, boundary cases, mutants, supplied-key replay|NOTHING for plaintext; control PASS|12puzzles,6cross49,24mutants,3x1027 supplied-key cells|notes/M16EYE_20261108.md;results/m16eye_1202_20261108/CONTROLS1202.json|
+|1202 M16EYE R power|1|OLD/PM/C can power M1-6 R or complete structural-null legality|600s matched engine pairs; fresh1800s EN/FI/null; conditional frozen Eye branch|UNCLEAR|POWERED=False;NULL_RESOLVES=False;gate=NOT_RUN;Eye=NO_EYE;tail=2|notes/M16EYE_20261108.md;results/m16eye_1202_20261108/PILOT1202.json|
