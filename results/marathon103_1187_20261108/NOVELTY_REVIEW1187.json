@@ -1,0 +1,45 @@
+{
+  "final_semantically_reviewed_scoped_axes": 7,
+  "initial_exact_and_broad_nohit_axes": 5,
+  "rows": [
+    {
+      "classification": "NEW_SCOPED_AXIS",
+      "command": [
+        "rg",
+        "-n",
+        "-i",
+        "--max-count",
+        "8",
+        "--max-columns",
+        "240",
+        "--max-columns-preview",
+        "guarded.interlock|railway.signal|track.switch",
+        "notes/IDEAS.md",
+        "data/research-map.json"
+      ],
+      "hits": "",
+      "name": "INTERLOCK16",
+      "reason": "The sole broad interlocking hit is fixed-action ordered triads. It has no guarded persistent railway-switch register."
+    },
+    {
+      "classification": "NEW_SCOPED_AXIS",
+      "command": [
+        "rg",
+        "-n",
+        "-i",
+        "--max-count",
+        "8",
+        "--max-columns",
+        "240",
+        "--max-columns-preview",
+        "mechanical.pawl|ratchet.escapement|tooth.*pawl|pawl.*tooth",
+        "notes/IDEAS.md",
+        "data/research-map.json"
+      ],
+      "hits": "",
+      "name": "PAWL21",
+      "reason": "Broad ratchet hits are growing checklist/stanza source laws, not a blocked mechanical wheel/pawl cipher register."
+    }
+  ],
+  "scope": "No model changes or regrading; distinguish unrelated lexical broad hits from complete mechanical axes; earlier records retained."
+}
