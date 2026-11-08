@@ -12,6 +12,7 @@ def summarize(case):
 def census(budget,extension=False):
  clock('census_extension_start' if extension else 'stage4_census_start',budget=budget)
  path=G/'outputs/census_state.json';cases=read(path)['cases'];settings=read(R/'FREEZE1195.json')['census'];tick=time.monotonic();initial=[c['seconds'] for c in cases];limit=budget/5
+ targets=[min(24,(c['levels'][-1]['depth']+(len(c['levels'][-1]['rows'])==len(c['levels'][-1]['prefixes']))) if c['levels'] else 1) for c in cases] if extension else [settings['max_depth']]*5
  while True:
   progress=False
   for i,c in enumerate(cases):
@@ -22,7 +23,7 @@ def census(budget,extension=False):
    if len(lev['rows'])==len(lev['prefixes']):
     surv=[v['prefix'] for v in lev['rows'] if v['status']!='UNSAT']
     if not surv:continue
-    if lev['depth']>=settings['max_depth']:continue
+    if lev['depth']>=targets[i]:continue
     lev=dict(depth=lev['depth']+1,prefixes=[list(p) for p in candidates([tuple(p) for p in surv])],rows=[]);c['levels'].append(lev)
    z=len(lev['rows']);p=lev['prefixes'][z];tag=f'census_{c["tag"]}_d{lev["depth"]}_{z}';r=call(dict(model=host('LP'),ct=c['ct'],crib=prefix_crib(c['ct'],p),engine='A',lookahead=2),settings['cap'],tag);c['seconds']+=r['monitor']['seconds'];lev['rows'].append(dict(prefix=p,status=r['status'],seconds=r['monitor']['seconds'],output=r['output'],seal=f'SEAL_{tag}.json'));progress=True
    if r['status']=='SAT':
@@ -39,7 +40,7 @@ def import_packets():
 
 def main():
  clock('stage4_start');gate=read(R/'OWNER_GATE1195.json');route='GATED_TREE' if gate['status']=='PASS' else 'PREFIX_CENSUS'
- write(R/'FREEZE1195.json',dict(before_Eye_bytes=True,route=route,gate=pin(R/'OWNER_GATE1195.json'),pilot=pin(R/'PILOT1195.json'),census=dict(cap=5,engine='A',step=1,max_depth=24,budget_total=2700,budget_each=540,beam=False,order=pin(R/'LETTER_ORDER1195.json'),rule='Expand all27children in frozen order. Only proved UNSAT prunes. Round-robin Eye and four nulls, equal monitored solver-time budgets. A depth with caps or unrun nodes is not RESOLVED. Initial45minutes maximum; absorbing tail continues the next depth, preserving every row.'),tree=pin(R/'TREE_FREEZE1195.json') if (R/'TREE_FREEZE1195.json').exists() else None,packet_sha256_metadata_only=SHA,readonly_input='generated/m101_1175/inputs/eye_once.json',parent_null='Inherited strict body-wise block shuffles preserve first49of E1/W1, shared24opening and detectedisomorph windows, perbodyhistograms and borders; seeded replay before solver. No solver-conditioned selection.',code=[pin(ROOT/f'scripts/ct1195_{n}.py') for n in ('common','driver','tree','stage4','null','controls')]))
+ write(R/'FREEZE1195.json',dict(before_Eye_bytes=True,route=route,gate=pin(R/'OWNER_GATE1195.json'),pilot=pin(R/'PILOT1195.json'),census=dict(cap=5,engine='A',step=1,max_depth=24,budget_total=2700,budget_each=540,beam=False,order=pin(R/'LETTER_ORDER1195.json'),rule='Expand all27children in frozen order. Only proved UNSAT prunes. Round-robin Eye and four nulls, equal monitored solver-time budgets. A depth with caps or unrun nodes is not RESOLVED. Initial45minutes maximum; absorbing tail continues the next depth, preserving every row.'),tree=pin(R/'TREE_FREEZE1195.json') if (R/'TREE_FREEZE1195.json').exists() else None,packet_sha256_metadata_only=SHA,readonly_input='generated/m101_1175/inputs/eye_once.json',parent_null='Inherited strict body-wise block shuffles preserve first49of E1/W1, shared24opening and detectedisomorph windows, perbodyhistograms and borders; seeded replay before solver. No solver-conditioned selection.',code=[pin(ROOT/f'scripts/ct1195_{n}.py') for n in ('common','driver','tree','stage4','null','controls','limit')]))
  checkpoint('FREEZE1195 before any Eye bytes exact legality fallback scope caps equal null budgets')
  import_packets()
  if route=='GATED_TREE':

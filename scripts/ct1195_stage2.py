@@ -12,7 +12,7 @@ def main():
   rng=random.Random(1195600000+i);cases.append(dict(tag=f'pilot_iid{i}',kind='iid',case=i,ct=[[rng.randrange(83) for _ in range(n)] for n in L],true=None,budget=180))
  rows=[]
  for c in cases:
-  tick=time.monotonic();s=run_tree(c['ct'],c['tag'],settings,c['budget'],c['true'],max_depth=1);rows.append(c|dict(state=s,spent=time.monotonic()-tick))
+  tick=time.monotonic();s=run_tree(c['ct'],c['tag'],settings,c['budget'],c['true'],max_depth=1);rows.append(c|dict(state=s,spent=max(time.monotonic()-tick,sum(l['max_seconds']*0+sum(v['seconds']+.1 for v in l['rows']) for l in s['levels']))))
  mean=max(statistics.mean([v['seconds'] for v in q['state']['levels'][0]['rows']]) for q in rows if q['kind']=='plant');perwidth=27*(5*mean+6*30);width=max(1,min(27,int((600-27*mean)/perwidth)))
  settings['F_MAX']=width;write(R/'BEAM_DECISION1195.json',dict(F_MAX=width,first_depth_mean_seconds=mean,pessimistic_additional_seconds_per_width=perwidth,minimum_width_forecast=27*mean+perwidth,minimum_forecast_exceeds_budget=27*mean+perwidth>600,budget=600,meaning='A labelled language-ordered beam, not an exhaustive decoder, once nonrefuted frontier exceeds F_MAX.'))
  for q in rows:

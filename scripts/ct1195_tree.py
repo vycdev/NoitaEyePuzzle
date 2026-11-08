@@ -16,12 +16,13 @@ def candidates(frontier,A=27):
 
 def run_tree(ct,tag,settings,budget,true=None,state=None,max_depth=12):
  start=time.monotonic();state=state or dict(frontier=[[]],depth=0,levels=[],full_SATs=[],beam=False,discarded=0)
- frontier=[tuple(p) for p in state['frontier']];m=host('LP')
+ frontier=[tuple(p) for p in state['frontier']];m=host('LP');charged=0.
  for k in range(state['depth']+1,max_depth+1):
   cap=settings['caps'][str(k)];ee=candidates(frontier);rows=[];survivors=[];interrupted=False
   for z,p in enumerate(ee):
-   if time.monotonic()-start+cap+.6>budget:interrupted=True;break
+   if max(time.monotonic()-start,charged)+cap+.6>budget:interrupted=True;break
    r=call(dict(model=m,ct=ct,crib=prefix_crib(ct,p),engine=settings['engine'],lookahead=2),cap,f'{tag}_d{k}_{z}')
+   charged+=r['monitor']['seconds']+.1
    rows.append(dict(prefix=list(p),status=r['status'],seconds=r['monitor']['seconds'],solver_seconds=r.get('seconds'),output=r['output'],seal=f'SEAL_{tag}_d{k}_{z}.json'))
    if r['status']!='UNSAT':survivors.append(p)
    if r['status']=='SAT' and k>=12:state['full_SATs'].append(rows[-1])

@@ -35,7 +35,7 @@ def child(script,args,cap,tag,memory=6*1024**3):
  suffix=0
  while (G/f'logs/{tag}_{suffix}.log').exists():suffix+=1
  lp=G/f'logs/{tag}_{suffix}.log';rp=G/f'logs/{tag}_{suffix}.monitor.json'
- with lp.open('w') as f:p=subprocess.run([PY,str(ROOT/'scripts/m101_1175_limit.py'),'--cap',str(cap),'--memory',str(memory),'--mode','libproc','--receipt',str(rp),'--',str(ROOT/script),*map(str,args)],stdout=f,stderr=subprocess.STDOUT)
+ with lp.open('w') as f:p=subprocess.run([PY,str(ROOT/'scripts/ct1195_limit.py'),'--cap',str(cap),'--memory',str(memory),'--mode','libproc','--receipt',str(rp),'--',str(ROOT/script),*map(str,args)],stdout=f,stderr=subprocess.STDOUT)
  row=read(rp)|dict(tag=tag,log=pin(lp),supervisor_returncode=p.returncode)
  with (G/'CHILDREN1195.jsonl').open('a') as f:f.write(json.dumps(row,sort_keys=True)+'\n')
  return row
@@ -79,11 +79,21 @@ def bank_certificate(m,ct):
   offset+=len(row)
  return best
 def call(spec,cap,tag):
- ip=G/f'inputs/{tag}.json';op=G/f'outputs/{tag}.json';assert not op.exists(),tag
- write(ip,spec|dict(seconds=max(.05,cap-.6)));mon=child('scripts/ct1195_driver.py',[ip,op],cap,tag)
- seal=dict(input=pin(ip),output=pin(op) if op.exists() else None,monitor=mon,utc=dt.datetime.now(dt.timezone.utc).isoformat(),sealed_before_grading=True);write(G/f'seals/SEAL_{tag}.json',seal)
+ ip=G/f'inputs/{tag}.json';op=G/f'outputs/{tag}.json';sp=G/f'seals/SEAL_{tag}.json'
+ cached=sp.exists()
+ if cached:
+  sealed=read(sp);assert read(ip)==(spec|dict(seconds=max(.05,cap-.6)));assert pin(ip)==sealed['input'];assert not sealed['output'] or pin(op)==sealed['output']
+  mon=sealed['monitor']
+ else:
+  assert not op.exists(),tag
+ if not cached:
+  write(ip,spec|dict(seconds=max(.05,cap-.6)));mon=child('scripts/ct1195_driver.py',[ip,op],cap,tag)
+ seal=dict(input=pin(ip),output=pin(op) if op.exists() else None,monitor=mon,utc=dt.datetime.now(dt.timezone.utc).isoformat(),sealed_before_grading=True)
+ if cached:seal=sealed
+ else:write(G/f'seals/SEAL_{tag}.json',seal)
  index=R/f'SEAL_INDEX1195_{len(list((G/"outputs").glob("*.json")))//500:03d}.jsonl'
- with index.open('a') as f:f.write(json.dumps(dict(tag=tag,input=seal['input'],output=seal['output'],status_monitor=mon['reason'],seconds=mon['seconds'],seal=pin(G/f'seals/SEAL_{tag}.json')),sort_keys=True)+'\n')
+ with index.open('a') as f:
+  if not cached:f.write(json.dumps(dict(tag=tag,input=seal['input'],output=seal['output'],status_monitor=mon['reason'],seconds=mon['seconds'],seal=pin(G/f'seals/SEAL_{tag}.json')),sort_keys=True)+'\n')
  o=read(op) if op.exists() and mon['reason']=='EXIT' else dict(status='CAPPED',external_cap=True)
  if spec.get('first_death'):
   n=sum(map(len,spec['ct']))
