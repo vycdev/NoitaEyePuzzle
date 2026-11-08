@@ -1,0 +1,78 @@
+{
+  "cap": 30,
+  "decoys": {
+    "CAPPED": 41,
+    "SAT": 0,
+    "UNRUN": 0,
+    "UNSAT": 19
+  },
+  "elapsed_seconds": 1412.1420126670273,
+  "escalation": {
+    "admitted": false,
+    "calls": 45,
+    "elapsed": 1412.1318257920211,
+    "trigger_true_caps": [
+      4,
+      19,
+      35,
+      61
+    ],
+    "worst_seconds": 2925
+  },
+  "source_freshness_limit": "All accessible committed1180-1192reservation metadata except expressly forbidden1190/1192outputs. Their disjointness cannot be certified under the no-read rule; selected IDs are prospectively reserved here.",
+  "status": "MENU_UNPOWERED",
+  "true": [
+    {
+      "correct": null,
+      "equivalent": false,
+      "output": {
+        "bytes": 175,
+        "path": "generated/m104_1193/outputs/power_04_30.json",
+        "sha256": "778f9019abfc807e46684c86f627e644146137241e85e112ceabff4f3a36eb6e"
+      },
+      "plant": 0,
+      "seconds": 30.002782583,
+      "status": "CAPPED",
+      "success": false
+    },
+    {
+      "correct": null,
+      "equivalent": false,
+      "output": {
+        "bytes": 175,
+        "path": "generated/m104_1193/outputs/power_19_30.json",
+        "sha256": "95b2f0cfa5b1602995145d0641a38d8c020ddc79e2772596dc4b9f98abbc38dc"
+      },
+      "plant": 1,
+      "seconds": 30.01433725,
+      "status": "CAPPED",
+      "success": false
+    },
+    {
+      "correct": null,
+      "equivalent": false,
+      "output": {
+        "bytes": 168,
+        "path": "generated/m104_1193/outputs/power_35_30.json",
+        "sha256": "edd8a80bd5bc7c53e76c114abd9da0968f637c725524c1e2283a1888e17a9c1e"
+      },
+      "plant": 2,
+      "seconds": 30.000556958,
+      "status": "CAPPED",
+      "success": false
+    },
+    {
+      "correct": null,
+      "equivalent": false,
+      "output": {
+        "bytes": 180,
+        "path": "generated/m104_1193/outputs/power_61_30.json",
+        "sha256": "b4f4f8965e1950e1429111c79ef653fd2c265a0bf34900cb5b70127a47bdac19"
+      },
+      "plant": 3,
+      "seconds": 30.018953833,
+      "status": "CAPPED",
+      "success": false
+    }
+  ]
+}
