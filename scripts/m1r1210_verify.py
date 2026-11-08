@@ -23,7 +23,8 @@ def encrypt(cfg,k,s,pt,rtl=False):
   for t,a in enumerate(row):
    assert type(a)is int and 0<=a<27
    active=t>0 and not(cfg.get('reset49',False)and t==49)and not(cfg.get('reset_interval',0)and t%cfg['reset_interval']==0)
-   v=cfg.get('steps',[0,1,2])[k['tau'][row[t-1]]]if active else 0
+   steps=cfg['steps']if 'groups'in cfg else list(range(cfg.get('r',3)))
+   v=steps[k['tau'][row[t-1]]]if active else 0
    h=((t if t<49 else t-ALIGN[b]+k['offsets'][b])+v)%k['period']+k['period']*k['rank']
    x=(k['multiplier']*pow(a+1,k['power'],83)+k['shift'])%83;sc=score(cfg.get('base_name','PROUHET13'),h,x)
    g=sum(score(cfg.get('base_name','PROUHET13'),h,y)<sc for y in range(83))

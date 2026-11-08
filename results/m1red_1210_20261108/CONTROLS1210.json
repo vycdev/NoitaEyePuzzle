@@ -1,0 +1,461 @@
+{
+  "Eye_bytes_opened": 0,
+  "crossing49": 6,
+  "engine": {
+    "bytes": 93432,
+    "path": "generated/m1r1210/m1r1210_x",
+    "sha256": "dbeaaae224b57fdfe49742feb6e9d6734dfd4af9f052b58c55f11b19aab4da9a"
+  },
+  "exact_power1_reflection": {
+    "all_cells_reencrypted": true,
+    "case": 11,
+    "key": {
+      "multiplier": 66,
+      "offsets": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "period": 13,
+      "power": 1,
+      "rank": 0,
+      "shift": 69
+    },
+    "source_reflected": true,
+    "tau": [
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "faults": [
+    {
+      "alphabet_size": 1,
+      "distinct_BOS": 2,
+      "premise": "Identical BOS clock and shared bijection admit at most alphabet_size distinct glyphs",
+      "seconds": 5.9541e-05,
+      "status": "UNSAT"
+    },
+    {
+      "alphabet_size": 2,
+      "distinct_BOS": 3,
+      "premise": "Identical BOS clock and shared bijection admit at most alphabet_size distinct glyphs",
+      "seconds": 6.4041e-05,
+      "status": "UNSAT"
+    },
+    {
+      "alphabet_size": 3,
+      "distinct_BOS": 4,
+      "premise": "Identical BOS clock and shared bijection admit at most alphabet_size distinct glyphs",
+      "seconds": 7.6292e-05,
+      "status": "UNSAT"
+    }
+  ],
+  "full": [
+    {
+      "case": 0,
+      "correct": 1027,
+      "reencrypted": true,
+      "seconds": 0.00131429,
+      "total": 1027
+    },
+    {
+      "case": 1,
+      "correct": 1027,
+      "reencrypted": true,
+      "seconds": 0.000986667,
+      "total": 1027
+    },
+    {
+      "case": 2,
+      "correct": 1027,
+      "reencrypted": true,
+      "seconds": 0.00126758,
+      "total": 1027
+    }
+  ],
+  "independent_enumerator": {
+    "bytes": 5114,
+    "path": "scripts/m1r1210_controls.py",
+    "sha256": "8a169ac286d5e96554ccda3775b59bac500efcd7349634bd8f2b2db0a6594c1c"
+  },
+  "mutants": [
+    {
+      "body": 0,
+      "excluded_glyph": 1,
+      "plant": 0,
+      "premise": "Supplied key fixes BOS map; mutant glyph outside its27-element image",
+      "seconds": 0.000321834,
+      "status": "UNSAT"
+    },
+    {
+      "body": 1,
+      "excluded_glyph": 1,
+      "plant": 0,
+      "premise": "Supplied key fixes BOS map; mutant glyph outside its27-element image",
+      "seconds": 0.00031075,
+      "status": "UNSAT"
+    },
+    {
+      "body": 2,
+      "excluded_glyph": 1,
+      "plant": 0,
+      "premise": "Supplied key fixes BOS map; mutant glyph outside its27-element image",
+      "seconds": 0.00032425,
+      "status": "UNSAT"
+    },
+    {
+      "body": 3,
+      "excluded_glyph": 1,
+      "plant": 0,
+      "premise": "Supplied key fixes BOS map; mutant glyph outside its27-element image",
+      "seconds": 0.000328792,
+      "status": "UNSAT"
+    },
+    {
+      "body": 0,
+      "excluded_glyph": 0,
+      "plant": 1,
+      "premise": "Supplied key fixes BOS map; mutant glyph outside its27-element image",
+      "seconds": 0.00022825,
+      "status": "UNSAT"
+    },
+    {
+      "body": 1,
+      "excluded_glyph": 0,
+      "plant": 1,
+      "premise": "Supplied key fixes BOS map; mutant glyph outside its27-element image",
+      "seconds": 0.000236875,
+      "status": "UNSAT"
+    },
+    {
+      "body": 2,
+      "excluded_glyph": 0,
+      "plant": 1,
+      "premise": "Supplied key fixes BOS map; mutant glyph outside its27-element image",
+      "seconds": 0.00022825,
+      "status": "UNSAT"
+    },
+    {
+      "body": 3,
+      "excluded_glyph": 0,
+      "plant": 1,
+      "premise": "Supplied key fixes BOS map; mutant glyph outside its27-element image",
+      "seconds": 0.000232458,
+      "status": "UNSAT"
+    },
+    {
+      "body": 0,
+      "excluded_glyph": 0,
+      "plant": 2,
+      "premise": "Supplied key fixes BOS map; mutant glyph outside its27-element image",
+      "seconds": 0.000282458,
+      "status": "UNSAT"
+    },
+    {
+      "body": 1,
+      "excluded_glyph": 0,
+      "plant": 2,
+      "premise": "Supplied key fixes BOS map; mutant glyph outside its27-element image",
+      "seconds": 0.000297583,
+      "status": "UNSAT"
+    },
+    {
+      "body": 2,
+      "excluded_glyph": 0,
+      "plant": 2,
+      "premise": "Supplied key fixes BOS map; mutant glyph outside its27-element image",
+      "seconds": 0.000289459,
+      "status": "UNSAT"
+    },
+    {
+      "body": 3,
+      "excluded_glyph": 0,
+      "plant": 2,
+      "premise": "Supplied key fixes BOS map; mutant glyph outside its27-element image",
+      "seconds": 0.000255292,
+      "status": "UNSAT"
+    }
+  ],
+  "mutants_rejected": 12,
+  "proved_UNSAT_faults": 3,
+  "reduced": [
+    {
+      "calls": [
+        {
+          "seconds": 5.7584e-05,
+          "solutions": 1,
+          "status": "SAT"
+        },
+        {
+          "seconds": 6.0667e-05,
+          "solutions": 1,
+          "status": "SAT"
+        }
+      ],
+      "case": 0,
+      "crosses49": false,
+      "equal": true,
+      "expected_keys": 2,
+      "keys": 2,
+      "seed": 1210200000
+    },
+    {
+      "calls": [
+        {
+          "seconds": 7.0458e-05,
+          "solutions": 1,
+          "status": "SAT"
+        },
+        {
+          "seconds": 6.1541e-05,
+          "solutions": 1,
+          "status": "SAT"
+        }
+      ],
+      "case": 1,
+      "crosses49": false,
+      "equal": true,
+      "expected_keys": 2,
+      "keys": 2,
+      "seed": 1210200000
+    },
+    {
+      "calls": [
+        {
+          "seconds": 6.6041e-05,
+          "solutions": 1,
+          "status": "SAT"
+        },
+        {
+          "seconds": 6.1875e-05,
+          "solutions": 1,
+          "status": "SAT"
+        }
+      ],
+      "case": 2,
+      "crosses49": false,
+      "equal": true,
+      "expected_keys": 2,
+      "keys": 2,
+      "seed": 1210200000
+    },
+    {
+      "calls": [
+        {
+          "seconds": 7.3042e-05,
+          "solutions": 1,
+          "status": "SAT"
+        },
+        {
+          "seconds": 6.8e-05,
+          "solutions": 1,
+          "status": "SAT"
+        }
+      ],
+      "case": 3,
+      "crosses49": false,
+      "equal": true,
+      "expected_keys": 2,
+      "keys": 2,
+      "seed": 1210200000
+    },
+    {
+      "calls": [
+        {
+          "seconds": 7.0208e-05,
+          "solutions": 1,
+          "status": "SAT"
+        },
+        {
+          "seconds": 6.975e-05,
+          "solutions": 1,
+          "status": "SAT"
+        }
+      ],
+      "case": 4,
+      "crosses49": false,
+      "equal": true,
+      "expected_keys": 2,
+      "keys": 2,
+      "seed": 1210200000
+    },
+    {
+      "calls": [
+        {
+          "seconds": 7.5042e-05,
+          "solutions": 1,
+          "status": "SAT"
+        },
+        {
+          "seconds": 6.6166e-05,
+          "solutions": 1,
+          "status": "SAT"
+        }
+      ],
+      "case": 5,
+      "crosses49": false,
+      "equal": true,
+      "expected_keys": 2,
+      "keys": 2,
+      "seed": 1210200000
+    },
+    {
+      "calls": [
+        {
+          "seconds": 0.000121333,
+          "solutions": 1,
+          "status": "SAT"
+        },
+        {
+          "seconds": 9.3458e-05,
+          "solutions": 1,
+          "status": "SAT"
+        }
+      ],
+      "case": 6,
+      "crosses49": true,
+      "equal": true,
+      "expected_keys": 2,
+      "keys": 2,
+      "seed": 1210200000
+    },
+    {
+      "calls": [
+        {
+          "seconds": 9.7e-05,
+          "solutions": 1,
+          "status": "SAT"
+        },
+        {
+          "seconds": 9.7916e-05,
+          "solutions": 1,
+          "status": "SAT"
+        }
+      ],
+      "case": 7,
+      "crosses49": true,
+      "equal": true,
+      "expected_keys": 2,
+      "keys": 2,
+      "seed": 1210200000
+    },
+    {
+      "calls": [
+        {
+          "seconds": 9.8042e-05,
+          "solutions": 1,
+          "status": "SAT"
+        },
+        {
+          "seconds": 9.6375e-05,
+          "solutions": 1,
+          "status": "SAT"
+        }
+      ],
+      "case": 8,
+      "crosses49": true,
+      "equal": true,
+      "expected_keys": 2,
+      "keys": 2,
+      "seed": 1210200000
+    },
+    {
+      "calls": [
+        {
+          "seconds": 9.8166e-05,
+          "solutions": 1,
+          "status": "SAT"
+        },
+        {
+          "seconds": 9.6333e-05,
+          "solutions": 1,
+          "status": "SAT"
+        }
+      ],
+      "case": 9,
+      "crosses49": true,
+      "equal": true,
+      "expected_keys": 2,
+      "keys": 2,
+      "seed": 1210200000
+    },
+    {
+      "calls": [
+        {
+          "seconds": 9.7292e-05,
+          "solutions": 1,
+          "status": "SAT"
+        },
+        {
+          "seconds": 9.6583e-05,
+          "solutions": 1,
+          "status": "SAT"
+        }
+      ],
+      "case": 10,
+      "crosses49": true,
+      "equal": true,
+      "expected_keys": 2,
+      "keys": 2,
+      "seed": 1210200000
+    },
+    {
+      "calls": [
+        {
+          "seconds": 9.875e-05,
+          "solutions": 1,
+          "status": "SAT"
+        },
+        {
+          "seconds": 9.5833e-05,
+          "solutions": 1,
+          "status": "SAT"
+        }
+      ],
+      "case": 11,
+      "crosses49": true,
+      "equal": true,
+      "expected_keys": 2,
+      "keys": 2,
+      "seed": 1210200000
+    }
+  ],
+  "reduced_comparisons": 12,
+  "scope": "Reduced complete named keys fix sigma, AF pair and inactive tau; they do not prove global uniqueness. Full-size controls supply full keys.",
+  "status": "PASS",
+  "supplied_full_cells": 3081,
+  "supplied_full_keys": 3,
+  "total_equal_keys": 24,
+  "utc": "2026-11-08T22:41:41.841839+00:00"
+}

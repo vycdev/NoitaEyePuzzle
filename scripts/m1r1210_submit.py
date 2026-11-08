@@ -5,7 +5,7 @@ def status():
  c=read(current)if current.exists()else None;s=state.read_text().strip()if state.exists()else None
  x=read(R/'REQUEST1210.json');x['checked_utc']=utc();x['current_read_only']=c;x['state_read_only']=s
  if c and c['name']=='basepre_job_1210':x.update(status='ACCEPTED',accepted_utc=dt.datetime.fromtimestamp(c['accepted'],dt.timezone.utc).isoformat(),deadline_utc=dt.datetime.fromtimestamp(c['deadline'],dt.timezone.utc).isoformat(),name=c['name'])
- elif p.with_suffix('.json.rejected').exists():x.update(status='REJECTED',reason='Runner moved this request to REQUEST.json.rejected')
+ elif p.with_suffix('.json.rejected').exists()and read(p.with_suffix('.json.rejected')).get('name')=='basepre_job_1210':x.update(status='REJECTED',reason='Runner moved this request to REQUEST.json.rejected')
  else:x.update(status='PENDING',reason='Runner has not yet accepted this request; external current state retained read-only')
  dump('REQUEST1210',x);print(x['status'],x.get('deadline_utc',x.get('reason')),flush=True);return x
 def main():
