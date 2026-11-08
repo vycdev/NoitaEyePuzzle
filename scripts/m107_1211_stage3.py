@@ -18,5 +18,7 @@ def main():
   if ok:retained.append(n)
   dump('CONTROLS1211',dict(utc=utc(),rows=rows,retained=retained,no_Eye_access=True))
  dump('ENGINE_SOUNDNESS1211',dict(utc=utc(),proof='Engine P is unchanged except substituting the public integer coordinate w(t-ALIGN[b]) for t-ALIGN[b] in every post49 rank phase. Both exact DFA emission and frozen requirement grouping use the same declared coordinate. The frozen suffix context is still invariant under all late transitions and resets. Every image-domain, union, alternative pruning, Hall matching and rejection-cache step has precisely the1209necessary-condition argument. Chronological DFS still checks every prefix transition and complete reused key. A public coordinate table contributes no unknown bits.',controls='12 complete reduced key sets per retained design,6 crossing49; independent literal rank enumerator, full1027cell supplied-key replay,2proved faults,6cipher and2state mutants, injectivity mutant.',source=[pin(ROOT/'scripts/m107_1211_solver.cpp'),pin(ROOT/'scripts/m107_1211_selftest.cpp'),pin(ROOT/'scripts/pfx1209_afhost.cpp')],fallback='Not needed for these public frozen-context coordinate clocks. Unsupported state tables retain the original DFA fallback.'))
+ from m107_1211_readability import prepare
+ prepare()
  clock('stage3_complete');checkpoint('stage3 extended engine P complete key-set and physical controls')
 if __name__=='__main__':main()

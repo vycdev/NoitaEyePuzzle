@@ -1,0 +1,8 @@
+{
+  "status": "BEFORE_ANY_ADMISSION_PLANT",
+  "failed_check": "QUADRATIC_PHASE, oldP13, interval0: no periodicity-separating witness",
+  "cause": "For integer polynomials w, w(n+P)=w(n)modP. The proposed periodicity witness cannot separate pure quadratic/cubic coordinates, so no admission or cipher claim is earned for them.",
+  "correction": "Replace them by n^2+floor(n/7) and n^3+floor(n/11), keeping their explicit extension classification; rerun independent coordinate and separation controls.",
+  "original_clock_source_sha256": "4962e0bf21f5148ef47cf241e56f8107255b8dfd482146518868ca22f630684d",
+  "natural_plants": 0
+}

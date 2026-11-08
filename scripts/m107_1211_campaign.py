@@ -11,7 +11,7 @@ def committed_freeze(title,obj):
 
 def codepins():
  names=['clock.py','models.py','solver.cpp','engine.py','serialize.py','sources.py','campaign.py','null.py','readability.py']
- return[pin(ROOT/'scripts'/('m107_1211_'+n))for n in names]+[pin(ROOT/'scripts'/n)for n in ['pfx1209_afhost.cpp','rt1065_controls.py','rt1065_screen.py','cm1164_inputs.py','rg1199_null.py','fs1076_readability.py','m74g_1014_v3.py']]+[pin(G/'solver'),pin(G/'independent.dylib'),pin(R/'SOURCES1211.json')]
+ return[pin(ROOT/'scripts'/('m107_1211_'+n))for n in names]+[pin(ROOT/'scripts'/n)for n in ['pfx1209_afhost.cpp','rt1065_controls.py','rt1065_screen.py','cm1164_inputs.py','rg1199_null.py','fs1076_readability.py','m74g_1014_v3.py']]+[pin(G/'solver'),pin(G/'independent.dylib'),pin(R/'SOURCES1211.json'),pin(G/'lm27.npy'),pin(R/'READABILITY1211.json')]
 def check_code(f):assert all(pin(ROOT/x['path'])==x for x in f['code'])
 def books(l,role):return[x['book']for x in read(R/'SOURCES1211.json')['books']if x['language']==l and x['role']==role]
 

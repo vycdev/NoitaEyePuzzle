@@ -32,8 +32,8 @@ def main():
    elif name=='STAIR7':v=n+math.floor(n/7)
    elif name=='STAIR11':v=n+math.floor(n/11)
    elif name=='TWO_RATE':v=n+math.floor(n/5)+math.floor(n/17)
-   elif name=='QUADRATIC_PHASE':v=pow(n,2)
-   elif name=='CUBIC_PHASE':v=pow(n,3)
+   elif name=='QUADRATIC_STAIR':v=pow(n,2)+math.floor(n/7)
+   elif name=='CUBIC_STAIR':v=pow(n,3)+math.floor(n/11)
    elif name=='TRIANGULAR_STAIR':q=math.floor(n/7);v=n+(sum(range(q+1))if q>=0 else sum(range(-q)))
    else:raise AssertionError(name)
    assert v==d['warp_table'][n+32],(name,n,v,d['warp_table'][n+32]);checks+=1
