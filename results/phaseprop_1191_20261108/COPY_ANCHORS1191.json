@@ -1,0 +1,222 @@
+{
+  "converse": "Ciphertext isomorphism does not imply equal plaintext or any particular phase offset. Use detector windows only to reorder choices; every original action branch remains.",
+  "detector": {
+    "bytes": 2708,
+    "path": "scripts/rt1065_native.cpp",
+    "sha256": "29e8274e024695fb864fe263bcb939b6fc5ea1a7d2c768db2b397c97a25b7681"
+  },
+  "glyphs": "Let T_c(j,a)=C_c(P_j((a+1)^5 mod83)). Equal windows emit sigma(T_c(j,a)) and sigma(T_e(j+d,a)). At d=0 and fixed chart contexts they are related by sigma*C_e*C_c^-1*sigma^-1 and hence have isomorphic equality patterns. At nonzero d no universal glyph map exists; the finite conflicts below witness this on all 27 letters and 13 phases. A particular window may still be isomorphic by chance.",
+  "offset_checks": [
+    {
+      "conflict": null,
+      "offset": 0,
+      "single_glyph_map_possible": true
+    },
+    {
+      "conflict": {
+        "first": [
+          5,
+          0,
+          11
+        ],
+        "second": [
+          3,
+          1,
+          2
+        ],
+        "x": 3
+      },
+      "offset": 1,
+      "single_glyph_map_possible": false
+    },
+    {
+      "conflict": {
+        "first": [
+          62,
+          0,
+          11
+        ],
+        "second": [
+          42,
+          1,
+          2
+        ],
+        "x": 3
+      },
+      "offset": 2,
+      "single_glyph_map_possible": false
+    },
+    {
+      "conflict": {
+        "first": [
+          43,
+          0,
+          11
+        ],
+        "second": [
+          66,
+          1,
+          2
+        ],
+        "x": 3
+      },
+      "offset": 3,
+      "single_glyph_map_possible": false
+    },
+    {
+      "conflict": {
+        "first": [
+          1,
+          0,
+          11
+        ],
+        "second": [
+          20,
+          1,
+          2
+        ],
+        "x": 3
+      },
+      "offset": 4,
+      "single_glyph_map_possible": false
+    },
+    {
+      "conflict": {
+        "first": [
+          26,
+          0,
+          3
+        ],
+        "second": [
+          18,
+          1,
+          4
+        ],
+        "x": 33
+      },
+      "offset": 5,
+      "single_glyph_map_possible": false
+    },
+    {
+      "conflict": {
+        "first": [
+          45,
+          0,
+          11
+        ],
+        "second": [
+          24,
+          1,
+          2
+        ],
+        "x": 3
+      },
+      "offset": 6,
+      "single_glyph_map_possible": false
+    },
+    {
+      "conflict": {
+        "first": [
+          67,
+          0,
+          11
+        ],
+        "second": [
+          73,
+          1,
+          2
+        ],
+        "x": 3
+      },
+      "offset": 7,
+      "single_glyph_map_possible": false
+    },
+    {
+      "conflict": {
+        "first": [
+          74,
+          0,
+          11
+        ],
+        "second": [
+          31,
+          1,
+          2
+        ],
+        "x": 3
+      },
+      "offset": 8,
+      "single_glyph_map_possible": false
+    },
+    {
+      "conflict": {
+        "first": [
+          51,
+          0,
+          11
+        ],
+        "second": [
+          57,
+          1,
+          2
+        ],
+        "x": 3
+      },
+      "offset": 9,
+      "single_glyph_map_possible": false
+    },
+    {
+      "conflict": {
+        "first": [
+          59,
+          0,
+          11
+        ],
+        "second": [
+          54,
+          1,
+          2
+        ],
+        "x": 3
+      },
+      "offset": 10,
+      "single_glyph_map_possible": false
+    },
+    {
+      "conflict": {
+        "first": [
+          28,
+          0,
+          11
+        ],
+        "second": [
+          0,
+          1,
+          2
+        ],
+        "x": 3
+      },
+      "offset": 11,
+      "single_glyph_map_possible": false
+    },
+    {
+      "conflict": {
+        "first": [
+          4,
+          0,
+          11
+        ],
+        "second": [
+          82,
+          1,
+          2
+        ],
+        "x": 3
+      },
+      "offset": 12,
+      "single_glyph_map_possible": false
+    }
+  ],
+  "same_text": "Between reset overwrites, equal letters give equal reusable steps; subtracting the two phase recurrences leaves one constant offset d mod13. Simultaneous resets replace d by the public reset-phase difference. Unsynchronized resets break this constant-offset premise.",
+  "status": "PROVED"
+}
