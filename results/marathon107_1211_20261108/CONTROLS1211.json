@@ -1,0 +1,442 @@
+{
+  "no_Eye_access": true,
+  "retained": [
+    "QUADRATIC_STAIR",
+    "GRAY_FOLD"
+  ],
+  "rows": [
+    {
+      "checks": [
+        {
+          "kind": "fullkey",
+          "seconds": 0.439965125,
+          "status": "SAT",
+          "tag": "control_QUADRATIC_STAIR"
+        },
+        {
+          "kind": "proved_fault",
+          "seconds": 0.010604542,
+          "status": "UNSAT",
+          "tag": "fault_QUADRATIC_STAIR_0"
+        },
+        {
+          "kind": "proved_fault",
+          "seconds": 0.010552459,
+          "status": "UNSAT",
+          "tag": "fault_QUADRATIC_STAIR_1"
+        },
+        {
+          "kind": "cipher_mutant",
+          "seconds": 0.011009958,
+          "status": "UNSAT",
+          "tag": "cipher_mutant_QUADRATIC_STAIR_0"
+        },
+        {
+          "kind": "cipher_mutant",
+          "seconds": 0.0110855,
+          "status": "UNSAT",
+          "tag": "cipher_mutant_QUADRATIC_STAIR_1"
+        },
+        {
+          "kind": "cipher_mutant",
+          "seconds": 0.010910917,
+          "status": "UNSAT",
+          "tag": "cipher_mutant_QUADRATIC_STAIR_2"
+        },
+        {
+          "kind": "cipher_mutant",
+          "seconds": 0.010946667,
+          "status": "UNSAT",
+          "tag": "cipher_mutant_QUADRATIC_STAIR_3"
+        },
+        {
+          "kind": "cipher_mutant",
+          "seconds": 0.0120175,
+          "status": "UNSAT",
+          "tag": "cipher_mutant_QUADRATIC_STAIR_4"
+        },
+        {
+          "kind": "cipher_mutant",
+          "seconds": 0.01077225,
+          "status": "UNSAT",
+          "tag": "cipher_mutant_QUADRATIC_STAIR_5"
+        },
+        {
+          "kind": "state_mutant",
+          "seconds": 0.00493475,
+          "status": "UNSAT",
+          "tag": "state_mutant_QUADRATIC_STAIR_remove_state"
+        },
+        {
+          "kind": "state_mutant",
+          "seconds": 0.004814125,
+          "status": "UNSAT",
+          "tag": "state_mutant_QUADRATIC_STAIR_continue_after23"
+        }
+      ],
+      "finite": {
+        "all_finite_keys_classified": true,
+        "cases": [
+          {
+            "case": 0,
+            "cells": 4,
+            "complete_keys": 12,
+            "cross49": false,
+            "enumerated_tuples": 32,
+            "equal": true,
+            "identity_text_keys": 2,
+            "other_finite_trace_keys": 10
+          },
+          {
+            "case": 1,
+            "cells": 4,
+            "complete_keys": 70,
+            "cross49": false,
+            "enumerated_tuples": 162,
+            "equal": true,
+            "identity_text_keys": 2,
+            "other_finite_trace_keys": 68
+          },
+          {
+            "case": 2,
+            "cells": 4,
+            "complete_keys": 2,
+            "cross49": false,
+            "enumerated_tuples": 32,
+            "equal": true,
+            "identity_text_keys": 1,
+            "other_finite_trace_keys": 1
+          },
+          {
+            "case": 3,
+            "cells": 4,
+            "complete_keys": 70,
+            "cross49": false,
+            "enumerated_tuples": 162,
+            "equal": true,
+            "identity_text_keys": 1,
+            "other_finite_trace_keys": 69
+          },
+          {
+            "case": 4,
+            "cells": 4,
+            "complete_keys": 12,
+            "cross49": false,
+            "enumerated_tuples": 32,
+            "equal": true,
+            "identity_text_keys": 2,
+            "other_finite_trace_keys": 10
+          },
+          {
+            "case": 5,
+            "cells": 4,
+            "complete_keys": 32,
+            "cross49": false,
+            "enumerated_tuples": 162,
+            "equal": true,
+            "identity_text_keys": 1,
+            "other_finite_trace_keys": 31
+          },
+          {
+            "case": 6,
+            "cells": 122,
+            "complete_keys": 1,
+            "cross49": true,
+            "enumerated_tuples": 32,
+            "equal": true,
+            "identity_text_keys": 1,
+            "other_finite_trace_keys": 0
+          },
+          {
+            "case": 7,
+            "cells": 122,
+            "complete_keys": 1,
+            "cross49": true,
+            "enumerated_tuples": 162,
+            "equal": true,
+            "identity_text_keys": 1,
+            "other_finite_trace_keys": 0
+          },
+          {
+            "case": 8,
+            "cells": 122,
+            "complete_keys": 1,
+            "cross49": true,
+            "enumerated_tuples": 32,
+            "equal": true,
+            "identity_text_keys": 1,
+            "other_finite_trace_keys": 0
+          },
+          {
+            "case": 9,
+            "cells": 122,
+            "complete_keys": 1,
+            "cross49": true,
+            "enumerated_tuples": 162,
+            "equal": true,
+            "identity_text_keys": 1,
+            "other_finite_trace_keys": 0
+          },
+          {
+            "case": 10,
+            "cells": 122,
+            "complete_keys": 1,
+            "cross49": true,
+            "enumerated_tuples": 32,
+            "equal": true,
+            "identity_text_keys": 1,
+            "other_finite_trace_keys": 0
+          },
+          {
+            "case": 11,
+            "cells": 122,
+            "complete_keys": 1,
+            "cross49": true,
+            "enumerated_tuples": 162,
+            "equal": true,
+            "identity_text_keys": 1,
+            "other_finite_trace_keys": 0
+          }
+        ],
+        "injectivity_mutant_caught": true,
+        "oracle_literal_rank": true,
+        "status": "PASS",
+        "unused_naming_completions_quotiented": true
+      },
+      "fullkey": {
+        "correct": 1027,
+        "equivalence_certified": true,
+        "exact_reencryption": true,
+        "gate_success": true,
+        "residuals": 0,
+        "seconds": 0.439965125,
+        "status": "SAT",
+        "total": 1027,
+        "within_cap": true
+      },
+      "name": "QUADRATIC_STAIR",
+      "proofs": [
+        "Equal reset letter must emit equal glyph under the same key.",
+        "Distinct reset letters have distinct AF sites and injective glyph names."
+      ],
+      "status": "PASS"
+    },
+    {
+      "checks": [
+        {
+          "kind": "fullkey",
+          "seconds": 0.43959075,
+          "status": "SAT",
+          "tag": "control_GRAY_FOLD"
+        },
+        {
+          "kind": "proved_fault",
+          "seconds": 0.010610333,
+          "status": "UNSAT",
+          "tag": "fault_GRAY_FOLD_0"
+        },
+        {
+          "kind": "proved_fault",
+          "seconds": 0.010697125,
+          "status": "UNSAT",
+          "tag": "fault_GRAY_FOLD_1"
+        },
+        {
+          "kind": "cipher_mutant",
+          "seconds": 0.010900708,
+          "status": "UNSAT",
+          "tag": "cipher_mutant_GRAY_FOLD_0"
+        },
+        {
+          "kind": "cipher_mutant",
+          "seconds": 0.010859708,
+          "status": "UNSAT",
+          "tag": "cipher_mutant_GRAY_FOLD_1"
+        },
+        {
+          "kind": "cipher_mutant",
+          "seconds": 0.010885334,
+          "status": "UNSAT",
+          "tag": "cipher_mutant_GRAY_FOLD_2"
+        },
+        {
+          "kind": "cipher_mutant",
+          "seconds": 0.01073775,
+          "status": "UNSAT",
+          "tag": "cipher_mutant_GRAY_FOLD_3"
+        },
+        {
+          "kind": "cipher_mutant",
+          "seconds": 0.0110235,
+          "status": "UNSAT",
+          "tag": "cipher_mutant_GRAY_FOLD_4"
+        },
+        {
+          "kind": "cipher_mutant",
+          "seconds": 0.010827958,
+          "status": "UNSAT",
+          "tag": "cipher_mutant_GRAY_FOLD_5"
+        },
+        {
+          "kind": "state_mutant",
+          "seconds": 0.004913375,
+          "status": "UNSAT",
+          "tag": "state_mutant_GRAY_FOLD_remove_state"
+        },
+        {
+          "kind": "state_mutant",
+          "seconds": 0.004966833,
+          "status": "UNSAT",
+          "tag": "state_mutant_GRAY_FOLD_continue_after23"
+        }
+      ],
+      "finite": {
+        "all_finite_keys_classified": true,
+        "cases": [
+          {
+            "case": 0,
+            "cells": 4,
+            "complete_keys": 12,
+            "cross49": false,
+            "enumerated_tuples": 32,
+            "equal": true,
+            "identity_text_keys": 2,
+            "other_finite_trace_keys": 10
+          },
+          {
+            "case": 1,
+            "cells": 4,
+            "complete_keys": 70,
+            "cross49": false,
+            "enumerated_tuples": 162,
+            "equal": true,
+            "identity_text_keys": 2,
+            "other_finite_trace_keys": 68
+          },
+          {
+            "case": 2,
+            "cells": 4,
+            "complete_keys": 2,
+            "cross49": false,
+            "enumerated_tuples": 32,
+            "equal": true,
+            "identity_text_keys": 1,
+            "other_finite_trace_keys": 1
+          },
+          {
+            "case": 3,
+            "cells": 4,
+            "complete_keys": 70,
+            "cross49": false,
+            "enumerated_tuples": 162,
+            "equal": true,
+            "identity_text_keys": 1,
+            "other_finite_trace_keys": 69
+          },
+          {
+            "case": 4,
+            "cells": 4,
+            "complete_keys": 12,
+            "cross49": false,
+            "enumerated_tuples": 32,
+            "equal": true,
+            "identity_text_keys": 2,
+            "other_finite_trace_keys": 10
+          },
+          {
+            "case": 5,
+            "cells": 4,
+            "complete_keys": 32,
+            "cross49": false,
+            "enumerated_tuples": 162,
+            "equal": true,
+            "identity_text_keys": 1,
+            "other_finite_trace_keys": 31
+          },
+          {
+            "case": 6,
+            "cells": 122,
+            "complete_keys": 1,
+            "cross49": true,
+            "enumerated_tuples": 32,
+            "equal": true,
+            "identity_text_keys": 1,
+            "other_finite_trace_keys": 0
+          },
+          {
+            "case": 7,
+            "cells": 122,
+            "complete_keys": 1,
+            "cross49": true,
+            "enumerated_tuples": 162,
+            "equal": true,
+            "identity_text_keys": 1,
+            "other_finite_trace_keys": 0
+          },
+          {
+            "case": 8,
+            "cells": 122,
+            "complete_keys": 1,
+            "cross49": true,
+            "enumerated_tuples": 32,
+            "equal": true,
+            "identity_text_keys": 1,
+            "other_finite_trace_keys": 0
+          },
+          {
+            "case": 9,
+            "cells": 122,
+            "complete_keys": 1,
+            "cross49": true,
+            "enumerated_tuples": 162,
+            "equal": true,
+            "identity_text_keys": 1,
+            "other_finite_trace_keys": 0
+          },
+          {
+            "case": 10,
+            "cells": 122,
+            "complete_keys": 1,
+            "cross49": true,
+            "enumerated_tuples": 32,
+            "equal": true,
+            "identity_text_keys": 1,
+            "other_finite_trace_keys": 0
+          },
+          {
+            "case": 11,
+            "cells": 122,
+            "complete_keys": 1,
+            "cross49": true,
+            "enumerated_tuples": 162,
+            "equal": true,
+            "identity_text_keys": 1,
+            "other_finite_trace_keys": 0
+          }
+        ],
+        "injectivity_mutant_caught": true,
+        "oracle_literal_rank": true,
+        "status": "PASS",
+        "unused_naming_completions_quotiented": true
+      },
+      "fullkey": {
+        "correct": 1027,
+        "equivalence_certified": true,
+        "exact_reencryption": true,
+        "gate_success": true,
+        "residuals": 0,
+        "seconds": 0.43959075,
+        "status": "SAT",
+        "total": 1027,
+        "within_cap": true
+      },
+      "name": "GRAY_FOLD",
+      "proofs": [
+        "Equal reset letter must emit equal glyph under the same key.",
+        "Distinct reset letters have distinct AF sites and injective glyph names."
+      ],
+      "status": "PASS"
+    }
+  ],
+  "utc": "2026-11-08T23:33:33.871401+00:00"
+}
