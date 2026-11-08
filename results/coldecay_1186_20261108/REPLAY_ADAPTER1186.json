@@ -1,0 +1,14 @@
+{
+  "adapter": {
+    "bytes": 1804,
+    "path": "scripts/cd1186_close_adapter.py",
+    "sha256": "cdf748e1b9f9386a6ac07e169dc6104745a1b93e81240ded3610d3c661b811ce"
+  },
+  "correction": "The profile simulator samples tau immediately after shift; the generic plant sampler samples body offsets first. The frozen extra crosscheck incorrectly reused plant draw for a profile seed. Reconstruct the declared profile draw order, then independently replay its first49cells. Restore the plant sampler before synthetic-input regeneration.",
+  "frozen_helper": {
+    "bytes": 3193,
+    "path": "scripts/cd1186_independent.py",
+    "sha256": "a3be9c9261d3337310cebe8d8c69b9645e042ce13db0dddec1c0c5475f43c3f1"
+  },
+  "scope": "Verification-only RNG reconstruction; no rerun or regrading of scientific solver outputs."
+}
