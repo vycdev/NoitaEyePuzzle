@@ -1,7 +1,10 @@
 """Literal HOSTVAR encoder written from published puzzle equations."""
 from hv1201_common import *
 def config(variant='BASE'):
- c=read(ROOT/'results/rgate_1199_20261108/DECODER_FREEZE1199.json')['model'].copy();c.update(variant=variant,alphabet=26 if variant=='A26'else 30 if variant=='A30'else 27,carry=variant=='CARRY',reverse=variant=='RTL');return c
+ c=read(ROOT/'results/rgate_1199_20261108/DECODER_FREEZE1199.json')['model'].copy();c.update(variant=variant,alphabet=26 if variant=='A26'else 30 if variant=='A30'else 27,carry=variant=='CARRY',reverse=variant=='RTL')
+ A=c['alphabet'];delta=(A-27)*math.log2(3);c['mechanical_schedules']=c['mechanical_schedules']//3**27*3**A;c['mechanical_paid_bits']+=delta;c['total_paid_bits']+=delta;c['first_moment_crossover']=c['total_paid_bits']/math.log2(83/A);c['counting_first_death_estimate']=c['first_moment_crossover'];c['source_order']='abcdefghijklmnopqrstuvwxyzåäö 'if A==30 else ABC[:A]
+ c['clock']='phase=(AF base clock+tau[previous letter])modP; BOS0; '+('previous letter carried across framed bodies'if c['carry']else'previous letter reset at every body')+'; no reset at49; '+('RTL traversal'if c['reverse']else'LTR traversal')
+ return c
 @lru_cache(None)
 def rankmap(r):
  order=sorted(range(83),key=lambda z:(z.bit_count()%r,z));return tuple(order.index(z)for z in range(83))

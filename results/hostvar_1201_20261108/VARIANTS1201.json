@@ -1,6 +1,7 @@
 {
   "excluded_clock_designs": "All DESIGNS1200; no M1-6 calls.",
   "frozen_before_any_variant_plant": true,
+  "metadata_amendment": "Before any variant plant: alphabet-dependent paid-key/source-order metadata and explicit carry/RTL clock descriptions now agree with the already frozen host semantics. Numeric counting rows and host menu/order unchanged.",
   "order": [
     "RTL",
     "CARRY",
@@ -61,7 +62,7 @@
           ]
         ],
         "carry": false,
-        "clock": "phase=(AF base clock+tau[previous letter])modP; BOS0; reset previous letter at every body; no reset at49",
+        "clock": "phase=(AF base clock+tau[previous letter])modP; BOS0; previous letter reset at every body; no reset at49; RTL traversal",
         "counting_caveat": "First-moment paid-key union-count crossover, not a prediction theorem for median first death. Aliases and repeated-symbol conflicts can make the actual horizon much earlier.",
         "counting_first_death_estimate": 302.0289402538153,
         "development_rationale": "Initial2^28tuple family median170<250. Reallocate late-body offset bits to all nonzero multipliers and all bijective source powers; base family remains included. Selection uses synthetic controls only, before final decoder freeze.",
@@ -406,7 +407,7 @@
           ]
         ],
         "carry": true,
-        "clock": "phase=(AF base clock+tau[previous letter])modP; BOS0; reset previous letter at every body; no reset at49",
+        "clock": "phase=(AF base clock+tau[previous letter])modP; BOS0; previous letter carried across framed bodies; no reset at49; LTR traversal",
         "counting_caveat": "First-moment paid-key union-count crossover, not a prediction theorem for median first death. Aliases and repeated-symbol conflicts can make the actual horizon much earlier.",
         "counting_first_death_estimate": 302.0289402538153,
         "development_rationale": "Initial2^28tuple family median170<250. Reallocate late-body offset bits to all nonzero multipliers and all bijective source powers; base family remains included. Selection uses synthetic controls only, before final decoder freeze.",
@@ -749,15 +750,15 @@
           ]
         ],
         "carry": false,
-        "clock": "phase=(AF base clock+tau[previous letter])modP; BOS0; reset previous letter at every body; no reset at49",
+        "clock": "phase=(AF base clock+tau[previous letter])modP; BOS0; previous letter reset at every body; no reset at49; LTR traversal",
         "counting_caveat": "First-moment paid-key union-count crossover, not a prediction theorem for median first death. Aliases and repeated-symbol conflicts can make the actual horizon much earlier.",
-        "counting_first_death_estimate": 302.0289402538153,
+        "counting_first_death_estimate": 336.53785344938507,
         "development_rationale": "Initial2^28tuple family median170<250. Reallocate late-body offset bits to all nonzero multipliers and all bijective source powers; base family remains included. Selection uses synthetic controls only, before final decoder freeze.",
         "engine": "CPP",
         "family": "M1",
-        "first_moment_crossover": 302.0289402538153,
-        "mechanical_paid_bits": 75.43346955104474,
-        "mechanical_schedules": 51019595595272868986880,
+        "first_moment_crossover": 336.53785344938507,
+        "mechanical_paid_bits": 80.18835705320821,
+        "mechanical_schedules": 1377529081072367462645760,
         "multipliers": [
           1,
           2,
@@ -999,7 +1000,7 @@
           82
         ],
         "shrink": 0,
-        "source_order": "abcdefghijklmnopqrstuvwxyz ",
+        "source_order": "abcdefghijklmnopqrstuvwxyz\u00e5\u00e4\u00f6 ",
         "source_sites": "u*(a+1)^e+c mod83; one sharedc",
         "steps": [
           1
@@ -1010,7 +1011,7 @@
           1,
           2
         ],
-        "total_paid_bits": 489.33277022145364,
+        "total_paid_bits": 494.0876577236171,
         "variant": "A30"
       },
       "counting_horizon": 336.53785344938507,
@@ -1092,15 +1093,15 @@
           ]
         ],
         "carry": false,
-        "clock": "phase=(AF base clock+tau[previous letter])modP; BOS0; reset previous letter at every body; no reset at49",
+        "clock": "phase=(AF base clock+tau[previous letter])modP; BOS0; previous letter reset at every body; no reset at49; LTR traversal",
         "counting_caveat": "First-moment paid-key union-count crossover, not a prediction theorem for median first death. Aliases and repeated-symbol conflicts can make the actual horizon much earlier.",
-        "counting_first_death_estimate": 302.0289402538153,
+        "counting_first_death_estimate": 291.2623260797019,
         "development_rationale": "Initial2^28tuple family median170<250. Reallocate late-body offset bits to all nonzero multipliers and all bijective source powers; base family remains included. Selection uses synthetic controls only, before final decoder freeze.",
         "engine": "CPP",
         "family": "M1",
-        "first_moment_crossover": 302.0289402538153,
-        "mechanical_paid_bits": 75.43346955104474,
-        "mechanical_schedules": 51019595595272868986880,
+        "first_moment_crossover": 291.2623260797019,
+        "mechanical_paid_bits": 73.84850705032358,
+        "mechanical_schedules": 17006531865090956328960,
         "multipliers": [
           1,
           2,
@@ -1342,7 +1343,7 @@
           82
         ],
         "shrink": 0,
-        "source_order": "abcdefghijklmnopqrstuvwxyz ",
+        "source_order": "abcdefghijklmnopqrstuvwxyz",
         "source_sites": "u*(a+1)^e+c mod83; one sharedc",
         "steps": [
           1
@@ -1353,7 +1354,7 @@
           1,
           2
         ],
-        "total_paid_bits": 489.33277022145364,
+        "total_paid_bits": 487.7478077207325,
         "variant": "A26"
       },
       "counting_horizon": 291.26232607970184,
