@@ -1311,7 +1311,7 @@
     ],
     "null_law": "Fix every body first49; independently shuffle each49+tail, preserving exact per-body histograms. All8 raw output seals durable before any gate answer is graded.",
     "null_seed_start": 1200500000,
-    "rule": ">=3/4 selected plants>=1007/1027 with both legal full reencrypting witnesses; all4matchednulls produce no readable selected text under frozenA27v3. Capped plant unsuccessful/UNKNOWN. Capped null without plaintext passes the observed-no-readable-output condition and is separately reported, never called UNSAT. A known legal plant reported UNSAT is a failed control, no Eye access.",
+    "rule": ">=3/4 selected plants>=1007/1027 with both legal full reencrypting witnesses; all4matchednulls must return NO full legal plaintext, a conservative strengthening of no readable text. Every SAT null fails regardless of A27v3/selector score; readability is report-only. Capped plant unsuccessful/UNKNOWN. Capped null without plaintext passes the observed-no-readable-output condition and is separately reported, never called UNSAT. An unparsed output under supervisor failure blocks PASS. A known legal plant reported UNSAT is a failed control, no Eye access.",
     "seed_start": 1200400000,
     "separation": "Single-executor procedural source/input/answer/output separation; not independently or OS-enforced blind."
   },
@@ -1360,24 +1360,24 @@
       "sha256": "1978a80ce105c4b8ae2e08b425e2b88380a623a53747448cb208912753c71d06"
     },
     {
-      "bytes": 14704,
+      "bytes": 14786,
       "path": "scripts/m105_1200_finish.py",
-      "sha256": "f7bcfc54a5d626b42aeb09534b23859faeb2acaae221ec3caf9653deb96c3a34"
+      "sha256": "24c88e0bb55ed8dc9c40e7b0110ee0ae0bdd3d0e2ef180ed6c012f20795fddb7"
     },
     {
-      "bytes": 4436,
+      "bytes": 4901,
       "path": "scripts/m105_1200_freeze.py",
-      "sha256": "65a5b1db06c36a1f011bdbd48244069a0c6687d859f819a76bf5b69d9c29e4a3"
+      "sha256": "cb4785db2cd26d4f1bb7e536fa5988a926dcc3a87ce3db5a284acf42c8a5e1ad"
     },
     {
-      "bytes": 15647,
+      "bytes": 15757,
       "path": "scripts/m105_1200_job.py",
-      "sha256": "9472fbdd140310f4068d03a269954cf2d1205b475d8e566c145cc6a3045bbfae"
+      "sha256": "160a962c03dc8bb19b91dc85dbfa036f653ef5d88b220deaf43ccda7759f6e1c"
     },
     {
-      "bytes": 3216,
+      "bytes": 3230,
       "path": "scripts/m105_1200_jobtest.py",
-      "sha256": "a3eb4f320cb78444d6ffde0f57e393917cce7ad4cc4d03ef65b015d563475bab"
+      "sha256": "292ece07de598e1bd1ac3e57d3e8e5cde57a77580b8d94925227efe59ea345ca"
     },
     {
       "bytes": 6217,
@@ -1650,6 +1650,7 @@
       "sha256": "4d29d8e56c1af8c404b167c62739629d35a00692eb7875907f99ac400f241a4c"
     }
   ],
+  "pre_gate_revision": "Before generating any fresh owner-gate case: strengthen null acceptance to no full legal plaintext, so A27v3 remains report-only for every language. Preserve revision1 as FREEZE_INITIAL1200. No model, engine, selector, source, seed, cap, order or pilot result changes.",
   "selector": {
     "calibration_disjoint_all_plants": true,
     "language_in_search": false,
@@ -1689,6 +1690,6 @@
     ],
     "tie": "identity"
   },
-  "version": 1,
+  "version": 2,
   "workers": "min(2,max(1,LONGJOB_WORKERS)); production request2;1 library thread per numerical child"
 }

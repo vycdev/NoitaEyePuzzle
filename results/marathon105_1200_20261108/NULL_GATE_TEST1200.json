@@ -1,0 +1,88 @@
+{
+  "A27v3_report_only": true,
+  "CAPPED_without_plaintext_passes": true,
+  "Eye_imports": 0,
+  "UNSAT_passes": true,
+  "no_new_R_calls": true,
+  "rows": [
+    {
+      "grade": {
+        "exact_reencryption": true,
+        "readable_A27v3_report_only": true,
+        "rule": "Conservative null bar: ANY full legal plaintext fails; no readability classifier can qualify a null.",
+        "score": {
+          "accepted_v3": true,
+          "ascending_pair_fraction": 0.4397905759162304,
+          "llr": -0.7238688728996997,
+          "oov_chars": 148,
+          "pair_count": 191,
+          "repeat_trigram_fraction": 0.0,
+          "score": -1726.6840527614463,
+          "unigram_cost": 1300.3136857181785
+        },
+        "selection": {
+          "members": [
+            {
+              "exact_reencryption": true,
+              "member": "identity",
+              "score": -13.148034475343026,
+              "scores": {
+                "EN": -13.48137834988712,
+                "FI": -13.148034475343026
+              }
+            },
+            {
+              "exact_reencryption": true,
+              "member": "reflection",
+              "score": -9.59273569059742,
+              "scores": {
+                "EN": -9.59273569059742,
+                "FI": -12.934860413963822
+              }
+            }
+          ],
+          "selected": "reflection"
+        },
+        "status": "SAT",
+        "success": false
+      },
+      "language": "EN"
+    },
+    {
+      "grade": {
+        "exact_reencryption": true,
+        "readable_A27v3_report_only": false,
+        "rule": "Conservative null bar: ANY full legal plaintext fails; no readability classifier can qualify a null.",
+        "score": {
+          "accepted_v3": false,
+          "ascending_pair_fraction": 0.47959183673469385,
+          "llr": -0.06615415664752244,
+          "oov_chars": 789,
+          "pair_count": 98,
+          "repeat_trigram_fraction": 0.0,
+          "score": -4943.297879532346,
+          "unigram_cost": 1473.2087720011987
+        },
+        "selection": {
+          "members": [
+            {
+              "exact_reencryption": true,
+              "member": "identity",
+              "score": -10.158083516064396,
+              "scores": {
+                "EN": -12.712036060203857,
+                "FI": -10.158083516064396
+              }
+            }
+          ],
+          "selected": "identity"
+        },
+        "status": "SAT",
+        "success": false
+      },
+      "language": "FI"
+    }
+  ],
+  "status": "PASS",
+  "synthetic_SAT_returns_rejected": 2
+}
