@@ -317,11 +317,63 @@
     "verdict": "UNRESOLVED"
   },
   {
-    "capped_cases": 0,
-    "cases": [],
+    "capped_cases": 1,
+    "cases": [
+      {
+        "bracket": [
+          1,
+          null
+        ],
+        "conditioned": false,
+        "first_death": null,
+        "first_unsat": null,
+        "last_sat": 0,
+        "name": "REACTION36",
+        "querycap": 60,
+        "seconds": 124.78203666699119,
+        "seed": 1187647000,
+        "source": "iid83",
+        "status": "CAPPED",
+        "trace": [
+          {
+            "horizon": 255,
+            "input": {
+              "bytes": 64856,
+              "path": "generated/m103_1187/inputs/a3_REACTION36_1187647000_255.json",
+              "sha256": "2191a1c1680d537c339a461789a03fb4eab5d43f672a900054ed94b033592526"
+            },
+            "monitor": "EXIT",
+            "output": {
+              "bytes": 650,
+              "path": "generated/m103_1187/outputs/a3_REACTION36_1187647000_255.json",
+              "sha256": "b17d0f00be8d2504c33d3cdf3793b51706be6f00de5fec318ee781c2d385cbce"
+            },
+            "seconds": 60.037502166000195,
+            "status": "CAPPED"
+          },
+          {
+            "horizon": 1027,
+            "input": {
+              "bytes": 149007,
+              "path": "generated/m103_1187/inputs/a3_REACTION36_1187647000_1027.json",
+              "sha256": "acf48d40a0abe948aceb2b6ce39fb759b09961bc874d7e9adf884c3e3d5145ce"
+            },
+            "monitor": "EXIT",
+            "output": {
+              "bytes": 637,
+              "path": "generated/m103_1187/outputs/a3_REACTION36_1187647000_1027.json",
+              "sha256": "af6050a515a7c1f2b0acb8c0071f6191173506abe8a895cdccae117ab20b73f7"
+            },
+            "seconds": 59.99712533398997,
+            "status": "CAPPED"
+          }
+        ],
+        "witnesses": []
+      }
+    ],
     "completed_exact": 0,
     "conditioned_cases": 0,
-    "iid_cases": 0,
+    "iid_cases": 1,
     "iid_median": null,
     "name": "REACTION36",
     "verdict": "UNRESOLVED"
