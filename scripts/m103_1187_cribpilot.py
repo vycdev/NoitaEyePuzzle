@@ -1,0 +1,4 @@
+from m103_1187_models import *
+def main(name,rung):
+ a=read(G/f'answers/dev_{name}.json');n=int(rung[1:]);tag='cribpilot_'+rung+'_'+name;ip=G/f'inputs/{tag}.json';op=G/f'outputs/{tag}.json';crib=[[v if t<n else None for t,v in enumerate(row)] for row in a['plaintext']];write(ip,dict(name=name,ct=a['ciphertext'],crib=crib,seconds=600,tag=tag));cr=child('scripts/m103_1187_engine.py',[ip,op],610,tag);rr=read(op) if op.exists() else dict(status='CAPPED');w=rr.get('witnesses',[]);correct=sum(x==y for x,y in zip(sum(w[-1]['plaintext'],[]),sum(a['plaintext'],[]))) if w else 0;write(R/f'CRIB_PILOT_{rung}_{name}1187.json',dict(name=name,rung=rung,status=rr['status'],correct=correct,output=pin(op) if op.exists() else None,exposed=True,not_fresh_ladder=True,cap=600))
+if __name__=='__main__':main(*sys.argv[1:])

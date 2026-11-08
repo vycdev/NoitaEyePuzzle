@@ -24,7 +24,7 @@ def defs(p,names,ns):
  nodes=[n for n in ast.parse(Path(p).read_text()).body if isinstance(n,(ast.FunctionDef,ast.ClassDef)) and n.name in names];assert {n.name for n in nodes}==set(names);exec(compile(ast.Module(body=nodes,type_ignores=[]),str(p),'exec'),ns)
 defs(ROOT/'scripts/sd1151_common.py',{'union_geometry'},globals())
 def clock(stage,**kw):
- now=dt.datetime.now(dt.timezone.utc);row=dict(stage=stage,utc=now.isoformat(),awake_seconds=(now-START).total_seconds(),method='All elapsed seconds charged on owner-declared nonsleeping Mac',numerical_workers=1,library_threads=1,**kw)
+ now=dt.datetime.now(dt.timezone.utc);row=dict(stage=stage,utc=now.isoformat(),awake_seconds=(now-START).total_seconds(),method='All elapsed seconds charged on owner-declared nonsleeping Mac',numerical_workers_capacity=2,library_threads=1,**kw)
  with (R/'CLOCK1187.jsonl').open('a') as f:f.write(json.dumps(row,sort_keys=True)+'\n')
  print(json.dumps(row),flush=True);assert now<DEADLINE;return row
 
@@ -37,7 +37,10 @@ def child(script,args,cap,tag,memory=6*1024**3):
   log=G/f'logs/{tag}_{i}_{generation}.log';rp=G/f'logs/{tag}_{i}_{generation}.monitor.json'
   with log.open('w') as f:p=subprocess.run([PY,str(ROOT/'scripts/m103_1187_limit.py'),'--cap',str(cap),'--memory',str(memory),'--mode',mode,'--receipt',str(rp),'--',str(ROOT/script),*map(str,args)],stdout=f,stderr=subprocess.STDOUT)
   row=read(rp)|dict(tag=tag,attempt=i,mode=mode,log=pin(log),receipt=pin(rp),supervisor_returncode=p.returncode)
-  with (R/'CHILDREN1187.jsonl').open('a') as f:f.write(json.dumps(row,sort_keys=True)+'\n')
+  journal=R/'CHILDREN1187.jsonl';part=1
+  while journal.exists() and journal.stat().st_size>750000:
+   part+=1;journal=R/f'CHILDREN1187_{part:03d}.jsonl'
+  with journal.open('a') as f:f.write(json.dumps(row,sort_keys=True)+'\n')
   if row['reason']!='MONITOR_FAULT':return row
  raise RuntimeError('Resource monitor unavailable')
 def checkpoint(label):

@@ -1,0 +1,3 @@
+from m103_1187_common import *
+files=['scripts/ud1100_screen.py','scripts/em1133_masksat.py','scripts/em1133_core.py','scripts/em1133_core_final.py','results/edgemask_1133_20261106/CORESCREEN_SOUNDNESS1133.md','scripts/m101_1175_decoder.py','scripts/m103_1187_solver.py','scripts/m103_1187_cp.py','scripts/m103_1187_engine.py']
+write(R/'SCREEN_PINS1187.json',dict(files=[pin(p) for p in files],scope='Model-specificadaptationsonly: known neighbour-clock motif withreachablehistories; jointtree49maskandcopiedblockliteralwitness. The1133affinenamingkeyinventorydoesnottransfer toarbitraryS83names. No241edgeEyeinventoryloadedorfitted inStages0to3. FullEyespecificfixedinventorylegalityreservedforStage4.',clock=clock('supplement_screen_pins')))
