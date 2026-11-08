@@ -1,0 +1,249 @@
+{
+  "C12": {
+    "all_outputs_sealed_before_answers": true,
+    "cap_seconds": 1800,
+    "grades": [
+      {
+        "accuracy": 1.0,
+        "correct": 1027,
+        "equivalence_certified": true,
+        "exact_reencryption": true,
+        "gate_success": true,
+        "language": "EN",
+        "residuals": 0,
+        "seconds": 30.833422375,
+        "selector": {
+          "members": [
+            {
+              "member": "identity",
+              "physical_reencryption": true,
+              "score": -9.353611045080514,
+              "scores": {
+                "EN": -9.353611045080514,
+                "FI": -12.810042313274534
+              }
+            }
+          ],
+          "selected": "identity"
+        },
+        "status": "SAT",
+        "total": 1027,
+        "within_cap": true
+      },
+      {
+        "accuracy": 1.0,
+        "correct": 1027,
+        "equivalence_certified": true,
+        "exact_reencryption": true,
+        "gate_success": true,
+        "language": "FI",
+        "residuals": 0,
+        "seconds": 152.488033583,
+        "selector": {
+          "members": [
+            {
+              "member": "identity",
+              "physical_reencryption": true,
+              "score": -10.189086913897489,
+              "scores": {
+                "EN": -13.00757189262918,
+                "FI": -10.189086913897489
+              }
+            }
+          ],
+          "selected": "identity"
+        },
+        "status": "SAT",
+        "total": 1027,
+        "within_cap": true
+      }
+    ],
+    "name": "PFXCOUNT7",
+    "phase": "single_C12_pair_after_both_R_caps",
+    "rung": "C12",
+    "status": "POWERED1204",
+    "tag": "pilot_PFXCOUNT7_C12"
+  },
+  "Eye": {
+    "Eye_call_count": 1,
+    "mode": "LEGALITY_ONLY",
+    "readable_Eye": false,
+    "rows": [
+      {
+        "counting_crossover": 275.6153757302468,
+        "first_death_bracket": [
+          2,
+          1028
+        ],
+        "label": "Eye",
+        "prefix_physical_replay": true,
+        "readable": false,
+        "seconds": 600.004018375,
+        "selection": {
+          "members": [],
+          "selected": "none"
+        },
+        "solved_horizon": 1,
+        "status": "CAPPED"
+      },
+      {
+        "counting_crossover": 275.6153757302468,
+        "first_death_bracket": [
+          2,
+          1028
+        ],
+        "label": "parent0",
+        "prefix_physical_replay": true,
+        "readable": false,
+        "seconds": 600.007266667,
+        "selection": {
+          "members": [],
+          "selected": "none"
+        },
+        "solved_horizon": 1,
+        "status": "CAPPED"
+      },
+      {
+        "counting_crossover": 275.6153757302468,
+        "first_death_bracket": [
+          2,
+          1028
+        ],
+        "label": "parent1",
+        "prefix_physical_replay": true,
+        "readable": false,
+        "seconds": 600.0110575,
+        "selection": {
+          "members": [],
+          "selected": "none"
+        },
+        "solved_horizon": 1,
+        "status": "CAPPED"
+      }
+    ],
+    "utc": "2026-11-08T20:06:29.799050+00:00"
+  },
+  "Eye_not_run": null,
+  "R": {
+    "all_outputs_sealed_before_answers": true,
+    "cap_seconds": 1800,
+    "grades": [
+      {
+        "correct": null,
+        "gate_success": false,
+        "language": "EN",
+        "seconds": 1800.380789709,
+        "selector": {
+          "members": [],
+          "selected": "none"
+        },
+        "status": "CAPPED"
+      },
+      {
+        "correct": null,
+        "gate_success": false,
+        "language": "FI",
+        "seconds": 1800.449878709,
+        "selector": {
+          "members": [],
+          "selected": "none"
+        },
+        "status": "CAPPED"
+      }
+    ],
+    "name": "PFXCOUNT7",
+    "phase": "complete_deferred_initial_R_pair",
+    "rung": "R",
+    "status": "NOT_POWERED",
+    "tag": "pilot_PFXCOUNT7_R"
+  },
+  "awake_seconds": 12727.644767,
+  "designs": 16,
+  "exact_new_scoped_clocks": 6,
+  "extensions": 10,
+  "original_book_freshness": "FAILED",
+  "original_descriptive_admitted": [
+    "PFXCOUNT7"
+  ],
+  "original_joint_EN": [
+    158,
+    200
+  ],
+  "original_joint_FI": [
+    151,
+    200
+  ],
+  "owner_gate": {
+    "status": "NOT_RUN_R_UNPOWERED"
+  },
+  "readable_Eye": false,
+  "readable_synthetic": true,
+  "replacement_admitted": [
+    "PFXWORD7",
+    "PFXCOUNT7"
+  ],
+  "replacement_receipt": {
+    "bytes": 64175,
+    "path": "results/marathon106_1204_20261108/REPLACEMENT_ADMISSION1204.json",
+    "sha256": "413a0a0e92cae33f9a930d4fe529bbe246ff73a55af10c6cf08562f2f5c8dc79"
+  },
+  "request_submitted": false,
+  "tail": [
+    {
+      "cap": 1800,
+      "gate_credit": false,
+      "grade": {
+        "correct": null,
+        "gate_success": false,
+        "seconds": 1800.399901,
+        "status": "CAPPED"
+      },
+      "language": "EN",
+      "phase": "fresh_single_R_tail",
+      "seed": 1204600000,
+      "selector": {
+        "members": [],
+        "selected": "none"
+      },
+      "wave": 0
+    },
+    {
+      "cap": 1800,
+      "gate_credit": false,
+      "grade": {
+        "correct": null,
+        "gate_success": false,
+        "seconds": 1800.43657575,
+        "status": "CAPPED"
+      },
+      "language": "FI",
+      "phase": "fresh_single_R_tail",
+      "seed": 1204600001,
+      "selector": {
+        "members": [],
+        "selected": "none"
+      },
+      "wave": 1
+    },
+    {
+      "cap": 1800,
+      "gate_credit": false,
+      "grade": {
+        "correct": null,
+        "gate_success": false,
+        "seconds": 1800.080697416,
+        "status": "CAPPED"
+      },
+      "language": "EN",
+      "phase": "fresh_single_R_tail",
+      "seed": 1204600002,
+      "selector": {
+        "members": [],
+        "selected": "none"
+      },
+      "wave": 2
+    }
+  ],
+  "time_unused_seconds": 1672.355233,
+  "utc": "2026-11-08T21:44:53.644767+00:00"
+}
