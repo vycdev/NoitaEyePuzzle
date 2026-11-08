@@ -16,8 +16,8 @@ def certify(ct,o,remaining,tag):
  return rows
 
 def main():
- clock('stage2_start');order=training();budget=100;B=8
- write(R/'PILOT_FREEZE1198.json',dict(before_pilot=True,B=B,per_case_budget=budget,per_mode_cases=6,depth=12,modes=['letters','classes','words'],F_MAX='floor(per_case_budget / worst measured mean depth1 node cost among plants); must be at least maximum measured plant depth1 open count. Explicit language beam only when frontier exceeds that value; beam discards are never proofs.',order=pin(G/'inputs/branch_order.json'),tree_share=True,leaf_certifier='Unchanged pinned engine A with G12, within the same case budget. Reserve20percent for certification when depth12 endpoints exist.'))
+ clock('stage2_start');order=training();budget=180;B=8
+ write(R/'PILOT_FREEZE1198.json',dict(before_pilot=True,B=B,per_case_budget=budget,per_mode_cases=6,depth=12,modes=['letters','classes','words'],F_MAX='floor(per_case_budget / worst measured mean depth1 node cost among plants); must be at least maximum measured plant depth1 open count. Explicit language beam only when frontier exceeds that value; beam discards are never proofs.',order=pin(G/'inputs/branch_order.json'),tree_share=True,leaf_certifier='Unchanged pinned engine A with G12, within the same case budget. Reserve25percent for certification when depth12 endpoints exist.'))
  pp=read(ROOT/'results/lpfront_1188_20261108/DEV_INPUT_SEAL1188.json')['packets'];cases=[]
  for i,p in enumerate(pp[:2]):
   a=read(ROOT/p['packet']['answer']['path']);cases.append(dict(tag=f'plant{i}',kind='plant',ct=a['ciphertext'],true=a['plaintext'][0][:12]))
@@ -28,12 +28,12 @@ def main():
   calibration=[]
   for c in cases:
    o=treecall(dict(model=host('LP'),ct=c['ct'],depth=1,B=B,mode=1 if mode==1 else 0,**order),15,f'pilot_m{mode}_{c["tag"]}_d1');calibration.append((c,o,profile(o,c['true'])))
-  plants=[p for c,o,p in calibration if c['kind']=='plant'];cost=max(sum(l['seconds'] for l in p['levels'])/max(1,sum(l['nodes'] for l in p['levels'])) for p in plants);opens=max((p['levels'][0]['open'] if p['levels'] else 0) for p in plants);width=int(budget/max(cost,1e-6));eligible=width>=opens
+  plants=[p for c,o,p in calibration if c['kind']=='plant'];cost=max(p['seconds']/max(1,sum(l['nodes'] for l in p['levels'])) for p in plants);opens=max((p['levels'][0]['open'] if p['levels'] else 0) for p in plants);width=int(budget/max(cost,1e-6));eligible=width>=opens
   decision=dict(mode=mode,cost=cost,F_MAX=width,depth1_open_count=opens,status='ELIGIBLE' if eligible else 'UNPOWERED_BY_COST');decisions.append(decision)
   for c,o,p in calibration:
    cert=[];rem=max(0,budget-p['seconds']);full=None
    if eligible and rem>5:
-    full=treecall(dict(model=host('LP'),ct=c['ct'],depth=12,B=B,mode=mode,F_MAX=width,**order),max(2,.8*rem),f'pilot_m{mode}_{c["tag"]}_tree');cert=certify(c['ct'],full,budget-p['seconds']-full['monitor']['seconds'],f'pilot_m{mode}_{c["tag"]}')
+    full=treecall(dict(model=host('LP'),ct=c['ct'],depth=12,B=B,mode=mode,F_MAX=width,**order),max(2,.75*rem),f'pilot_m{mode}_{c["tag"]}_tree');cert=certify(c['ct'],full,budget-p['seconds']-full['monitor']['seconds'],f'pilot_m{mode}_{c["tag"]}')
    prof=profile(full,c['true']) if full else p;true_kept=bool(c['true'] and any(v['prefix']==c['true'] for v in cert));win=c['kind']=='plant' and true_kept and any(v['result']['status']=='SAT' and v['prefix']==c['true'] for v in cert)
    rows.append(dict(mode=mode,tag=c['tag'],kind=c['kind'],calibration=p,profile=prof,certifications=cert,true_prefix_certified=true_kept,win=win));write(R/'PILOT_PROGRESS1198.json',dict(decisions=decisions,rows=rows))
  winners=[]
