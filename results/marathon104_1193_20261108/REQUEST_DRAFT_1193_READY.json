@@ -1,0 +1,35 @@
+{
+  "calls": 2160,
+  "calls_x_caps_hours": 18.0,
+  "calls_x_caps_seconds": 64800,
+  "command": [
+    "/Users/vycdev/eyeloop/venv/bin/python",
+    "/Users/vycdev/code/NoitaEyePuzzle-lane3/scripts/m104_1193_longjob.py",
+    "/Users/vycdev/code/NoitaEyePuzzle-lane3/generated/m104_1193/continuation_jobs.json"
+  ],
+  "command_format": "JSON list",
+  "current_long_job": "Kalevala job active; status command only; draft not submitted.",
+  "cwd": "/Users/vycdev/code/NoitaEyePuzzle-lane3",
+  "eligible": false,
+  "freeze": {
+    "bytes": 6529,
+    "path": "results/marathon104_1193_20261108/FREEZE1193.json",
+    "sha256": "adebb80046ca5e85d96dd90cda5d5f3c9dc7e7583b4a73dff73a44c7086936a4"
+  },
+  "interpreter": "/Users/vycdev/eyeloop/venv/bin/python",
+  "job_file": {
+    "bytes": 2132029,
+    "path": "generated/m104_1193/continuation_jobs.json",
+    "sha256": "bd7b287fccf14d6dda420ea2aea8371ef09a15eaa82364820b5c2575bba31ef5"
+  },
+  "max_hours": 21,
+  "prerequisite": "MENU_POWER1193 PASS is required before any new-bank Eye call; current unpowered bank is blocked by the explicit Stage2 rule. No longjob submission or active-job file access.",
+  "runner": {
+    "bytes": 2651,
+    "path": "scripts/m104_1193_longjob.py",
+    "sha256": "0153ff61154596ebf931cede29e53d09d74d6beca56a666b7b084904dee1de7e"
+  },
+  "status": "REQUEST_DRAFT_1193_READY",
+  "submitted": false,
+  "workers": 1
+}
