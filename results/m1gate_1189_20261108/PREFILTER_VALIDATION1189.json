@@ -1,0 +1,65 @@
+{
+  "framing": "Full first12 letters of every body, matching the1186 C12 gate. The1179 shorter consumer-specific OPEN projections are not used.",
+  "fresh_support_controls": 24,
+  "gate_true_cribs": [
+    {
+      "case": 0,
+      "result": {
+        "necessary_only": true,
+        "period_witness": 13,
+        "status": "SURVIVES"
+      },
+      "source": {
+        "bytes": 28445,
+        "path": "generated/cd1186/answers/gate_r6_0.json",
+        "sha256": "28d90cc2575ca4bdc83e30762d64ad2047a8c8d5d49ce35b0976925fa9983f34"
+      },
+      "true_C12_crib_kept": true
+    },
+    {
+      "case": 1,
+      "result": {
+        "necessary_only": true,
+        "period_witness": 13,
+        "status": "SURVIVES"
+      },
+      "source": {
+        "bytes": 28461,
+        "path": "generated/cd1186/answers/gate_r6_1.json",
+        "sha256": "dd3b9537ab9898690b938075310ba9eb7251dd3a6458f785191195683c0b84cd"
+      },
+      "true_C12_crib_kept": true
+    },
+    {
+      "case": 2,
+      "result": {
+        "necessary_only": true,
+        "period_witness": 13,
+        "status": "SURVIVES"
+      },
+      "source": {
+        "bytes": 28436,
+        "path": "generated/cd1186/answers/gate_r6_2.json",
+        "sha256": "354adc997f9ef827666aca504addcdb3c94ab3912889d6661a09643a926611e7"
+      },
+      "true_C12_crib_kept": true
+    },
+    {
+      "case": 3,
+      "result": {
+        "necessary_only": true,
+        "period_witness": 13,
+        "status": "SURVIVES"
+      },
+      "source": {
+        "bytes": 28440,
+        "path": "generated/cd1186/answers/gate_r6_3.json",
+        "sha256": "840f5cb5b3e96cbb7c32ab2c165f93a45627ed322ba6caa9a810415bf18cf8b1"
+      },
+      "true_C12_crib_kept": true
+    }
+  ],
+  "proof": "Sound necessary phase-coincidence constraints for M1 crib puzzles.\n\nFor any two pre49 observations with known current/previous letters, equal\neffective phase implies (same source letter iff same glyph), because the AF\nmap at one phase and the common glyph naming are injective. When that iff\nfails we forbid equal phase. Arc consistency only deletes unsupported tau\nvalues; taking the union over all four periods preserves every legal M1 key.\nWe relax the AF parameters and thus never claim that a survivor has a key.\n",
+  "proved_reset_faults_rejected": 2,
+  "status": "PASS"
+}
