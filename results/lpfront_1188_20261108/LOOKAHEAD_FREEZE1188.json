@@ -1,0 +1,22 @@
+{
+  "L": 2,
+  "before_plants": true,
+  "candidates": [
+    2,
+    3
+  ],
+  "frontiers": "Prefix[0,49), suffix[49,end), up to18. MRV action-count, coordinate-count, frontierindex.",
+  "hybrid_bits": 8,
+  "hybrid_order": "Descending pooled normalized public-book letter frequency, ties alphabet index. 256 disjoint assignments, equal per-bucket share of total cap; capped bucket prevents UNSAT.",
+  "join": "Reset projection overwrites prefix phase. Suffix origin must equal(49-ALIGN[b])mod13; allfrontiers share exact naming,h and occurrence requirements. No equality with discarded phase. Canonical suffix evolution preserved by forward steps.",
+  "memo": "All18 positions, phases, origins/ends, every naming domain, h and all candidate occurrence requirements; disabled during enumeration; cache only proved-dead subtrees.",
+  "reduced_seconds": {
+    "2": 0.014605044000000001,
+    "3": 0.018273832000000004
+  },
+  "reduced_work": {
+    "2": 5069,
+    "3": 7252
+  },
+  "rule": "Minimum total DFS+lookahead nodes over12 complete reset-spanning puzzles; ties smallerL."
+}

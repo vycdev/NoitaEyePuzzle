@@ -1,0 +1,91 @@
+{
+  "before_plants": true,
+  "binary": {
+    "bytes": 98928,
+    "path": "generated/mf1188/mf1188_solver",
+    "sha256": "47eb882f79ea7f74eb41dca4fe4d7ae2abca2f3cb9d635408dc136667b4c1188"
+  },
+  "budget": "Eight nominal600s rows need80min and cannot allcap inside75min including build/controls. Admit blocks against actual remaining time, preserve600s caps, drop H1 first, reserve480s for matched R/H and1200s for fallback if no C12/R is powered. Every omission is an explicit time-limit row.",
+  "caps": {
+    "dev": 600,
+    "hybrid": 600,
+    "matched": 120
+  },
+  "lookahead": {
+    "L": 2,
+    "before_plants": true,
+    "candidates": [
+      2,
+      3
+    ],
+    "frontiers": "Prefix[0,49), suffix[49,end), up to18. MRV action-count, coordinate-count, frontierindex.",
+    "hybrid_bits": 8,
+    "hybrid_order": "Descending pooled normalized public-book letter frequency, ties alphabet index. 256 disjoint assignments, equal per-bucket share of total cap; capped bucket prevents UNSAT.",
+    "join": "Reset projection overwrites prefix phase. Suffix origin must equal(49-ALIGN[b])mod13; allfrontiers share exact naming,h and occurrence requirements. No equality with discarded phase. Canonical suffix evolution preserved by forward steps.",
+    "memo": "All18 positions, phases, origins/ends, every naming domain, h and all candidate occurrence requirements; disabled during enumeration; cache only proved-dead subtrees.",
+    "reduced_seconds": {
+      "2": 0.014605044000000001,
+      "3": 0.018273832000000004
+    },
+    "reduced_work": {
+      "2": 5069,
+      "3": 7252
+    },
+    "rule": "Minimum total DFS+lookahead nodes over12 complete reset-spanning puzzles; ties smallerL."
+  },
+  "no_language_score": true,
+  "null": {
+    "bytes": 3097,
+    "path": "scripts/mf1188_null.py",
+    "sha256": "a45d8da125c1150f0c20a4fd5ca3638fea6558d7d31b5f8c23b891721e2a6302"
+  },
+  "order": [
+    "NH24",
+    "C12",
+    "R",
+    "matched_R_H",
+    "hybrid_if_wall",
+    "H"
+  ],
+  "powered": "C12 orR >=1007/1027 with exact replay on either exposed plant. NH24 alone does not power this task.",
+  "prior": [
+    26,
+    4,
+    19,
+    0,
+    14,
+    8,
+    13,
+    18,
+    17,
+    7,
+    11,
+    3,
+    2,
+    20,
+    12,
+    5,
+    6,
+    24,
+    22,
+    15,
+    1,
+    21,
+    10,
+    23,
+    9,
+    16,
+    25
+  ],
+  "prior_characters": " etaoinsrhldcumfgywpbvkxjqz",
+  "solver": {
+    "bytes": 13060,
+    "path": "scripts/mf1188_solver.cpp",
+    "sha256": "67ab55ea24e1495016904f87e46a536cb0b931d4a8eeed9e0b71b4b33363e2b9"
+  },
+  "source": {
+    "bytes": 1906,
+    "path": "scripts/mf1188_source.py",
+    "sha256": "75bffbc1376dc772e3b5f7bf65b88c207dcc606e93950808ce828832c1bdcd1c"
+  }
+}

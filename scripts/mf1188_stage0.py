@@ -30,7 +30,7 @@ def sources():
    rp=G/f'books/PG{bid}.raw.txt';np=G/f'books/PG{bid}.txt';rp.write_bytes(raw);np.write_text(norm);books.append(dict(book=bid,title=title,url=url,raw=pin(rp),normalized=pin(np)));print('BOOK',bid,title,flush=True)
   except Exception as e:attempts.append(dict(book=bid,error=str(e)))
  assert len(books)==8,(books,attempts)
- write(R/'SOURCES1188.json',dict(books=books,attempts=attempts));write(R/'RESERVATIONS1188.json',dict(before_plants=True,books=[b['book'] for b in books],hashes=[b['normalized']['sha256'] for b in books],prior_metadata=audit,dev_plants=list(range(1188100000,1188100004)),dev_nulls=list(range(1188150000,1188150004)),gate_plants=list(range(1188400000,1188400004)),gate_nulls=list(range(1188450000,1188450004)),parent_nulls=list(range(1188300000,1188300004)),random_start=1188600000,protected='No lane2/3 scientific output read. Freshness conditional on accessible nonprotected administrative reservations.'))
+ write(R/'SOURCES1188.json',dict(books=books,attempts=attempts));write(R/'RESERVATIONS1188.json',dict(before_plants=True,books=[b['book'] for b in books],hashes=[b['normalized']['sha256'] for b in books],prior_metadata=audit,dev_plants=list(range(1188100000,1188100004)),dev_nulls=list(range(1188150000,1188150004)),fresh_ladder_plants=list(range(1188200000,1188200004)),fresh_ladder_nulls=list(range(1188250000,1188250004)),gate_plants=list(range(1188400000,1188400004)),gate_nulls=list(range(1188450000,1188450004)),parent_nulls=list(range(1188300000,1188300004)),random_start=1188600000,protected='No lane2/3 scientific output read. Freshness conditional on accessible nonprotected administrative reservations.'))
 def main():
  clock('stage0_start');pins=[];checks=[]
  for name in ('DECODER_FREEZE1184','FREEZE1184'):
