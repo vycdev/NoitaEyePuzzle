@@ -5,7 +5,7 @@ rows=[]
 for n in ['M1_STERN17','M1_BEATTY17','M1_COSTAS19']:
  if not(R/f'PILOT_OUTPUT_SEAL_{n}.json').exists():continue
  for i in range(2):
-  tag=f'pilot_{n}_{i}';a=read(G/f'answers/{tag}.json');cfg=a['config'];k=a['key'];assert replay(cfg,k,a['sigma'],a['plaintext'])==a['ciphertext'];o=read(G/f'outputs/{tag}.json')
+  tag=f'pilot_{n}_{i}';a=read(G/f'answers/{tag}.json');cfg=a['config'];k=a['key'];assert replay(cfg,k,a['sigma'],a['plaintext'])==a['ciphertext'];op=G/f'outputs/{tag}.json';seal=read(G/f'outputs/{tag}.seal.json');o=read(op)if op.exists()else dict(status='CAPPED',seconds=seal['resource']['seconds'])
   def idx(key):
    v=0
    for field,values in [('period','periods'),('rank','ranks'),('multiplier','multipliers'),('power','powers'),('shift','shifts')]:v=v*len(cfg[values])+cfg[values].index(key[field])

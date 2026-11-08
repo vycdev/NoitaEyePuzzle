@@ -27,6 +27,7 @@ def main():
   source=donor/p.relative_to(G);assert source.exists(),'Pinned ignored asset unavailable from task donor: '+str(source)
   p.parent.mkdir(parents=True,exist_ok=True);shutil.copyfile(source,p);assert pin(p)==item
  binary=ROOT/frozen['engine']['path']
+ if not binary.exists()and(donor/binary.relative_to(G)).is_file():shutil.copyfile(donor/binary.relative_to(G),binary)
  if not binary.exists():
   with(G/'logs/prepare_build.log').open('w')as f:m=run(['/usr/bin/clang++','-O3','-std=c++17','scripts/bp1206_solver3.cpp','-o',str(binary)],120,G/'logs/prepare_build.resource.json',stdout=f)
   assert m['reason']=='EXIT'
