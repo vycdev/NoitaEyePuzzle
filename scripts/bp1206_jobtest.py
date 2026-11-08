@@ -6,7 +6,7 @@ def main():
  cmd=[PY,'-B','scripts/bp1206_job.py','--freeze',os.environ.get('BP1206_JOB_TEST_FREEZE',str(R/'DECODER_FREEZE1206.json')),'--state',str(state),'--smoke'];env=os.environ|dict(LONGJOB_WORKERS='1');owned=[];started=time.monotonic()
  def start(log):
   p=subprocess.Popen(cmd,stdout=log,stderr=subprocess.STDOUT,env=env,cwd=ROOT);owned.append(p);return p
- def waitfor(pred,p,seconds=40):
+ def waitfor(pred,p,seconds=60):
   deadline=time.monotonic()+seconds
   while time.monotonic()<deadline:
    assert p.poll()is None,'Stand-in controller failed: '+logpath.read_text()

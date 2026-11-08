@@ -87,7 +87,7 @@ class Job:
   assert not rp.exists()and not op.exists(),'Unregistered call output; refuse an extra fit'
   ip=self.p/f'inputs/{tag}.json';write(ip,spec)
   if self.smoke:
-   sp=self.p/f'inputs/standin_{tag}.json';write(sp,dict(tag=tag,sleep=3,launches=str(self.p/'launches.jsonl'),status='SAT'))
+   sp=self.p/f'inputs/standin_{tag}.json';write(sp,dict(tag=tag,sleep=1.5,launches=str(self.p/'launches.jsonl'),status='SAT'))
    command=[PY,'scripts/bp1206_standin.py',str(sp),str(op)]
   elif spec.get('aux')=='parent':command=[PY,'scripts/bp1206_parent.py',spec['input'],str(op)]
   else:

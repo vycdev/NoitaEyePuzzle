@@ -1,0 +1,28 @@
+{
+  "Eye_imports": 0,
+  "completed_calls_before_stop": 12,
+  "failure_log": {
+    "bytes": 1065,
+    "path": "generated/bp1206/logs/jobvalidate_first_timeout.log",
+    "sha256": "2a70cd2bbe554319e33743855e8c6858b7664d9527a7bfeae2f5dacbdaa1b7d5"
+  },
+  "fix": "Increase bounded phase polling from40 to60seconds; reduce stand-in-only sleep from3 to1.5seconds; preserve failed namespace and rerun in a fresh namespace",
+  "resource": {
+    "cap_seconds": 180,
+    "command": [
+      "/Users/vycdev/eyeloop/venv/bin/python",
+      "-B",
+      "scripts/bp1206_jobtest.py"
+    ],
+    "confirmed_ESRCH_exits": 0,
+    "monitor_faults": 0,
+    "peak_rss_bytes": 39993344,
+    "peak_threads": 1,
+    "reaped": true,
+    "reason": "CHILD_ERROR",
+    "returncode": 1,
+    "seconds": 44.83757441700436
+  },
+  "scientific_solver_unchanged": true,
+  "status": "HARNESS_TIMEOUT"
+}

@@ -1,0 +1,263 @@
+{
+  "Eye_imports": 0,
+  "command": [
+    "/Users/vycdev/eyeloop/venv/bin/python",
+    "-B",
+    "scripts/bp1206_job.py",
+    "--freeze",
+    "results/basepre_1206_20261108/LONG_DECODER_FREEZE1206.json",
+    "--state",
+    "generated/bp1206/job_production"
+  ],
+  "conditional_designs": [
+    "M1_COSTAS19"
+  ],
+  "eligible_designs": 2,
+  "equal_cap_by_design": {
+    "M1_BEATTY17": 3600,
+    "M1_COSTAS19": 3600,
+    "M1_STERN17": 3600
+  },
+  "freeze": {
+    "bytes": 23947,
+    "path": "results/basepre_1206_20261108/LONG_DECODER_FREEZE1206.json",
+    "sha256": "d68f611d682179921efb21d12643154572854ede50aa7367fea4406dd6cb375c"
+  },
+  "full_sweep_qualification_required_before_any_new_pilot": true,
+  "gate_and_pilots_cover_every_measured_full_sweep": true,
+  "launch_ready": true,
+  "max_call_seconds": 3600,
+  "max_hours": 54,
+  "measurement_estimate_scope": "Confirmed designs:17 nominal sweeps (2qualification+2pilots+8gate+1Eye+4parents). Unconfirmed designs:projected capped2qualification calls only; no pilot/gate/Eye unless BOTH actual full sweeps finish at the frozen cap. Projection from capped prefix rates is uncertain; actual source/key/ciphertext costs can differ.",
+  "measurement_estimate_seconds": 16180.387313260051,
+  "measurements": [
+    {
+      "conditional_candidate": true,
+      "eligible": true,
+      "full_sweep_seconds": [
+        314.216099834,
+        173.628030875
+      ],
+      "name": "M1_STERN17",
+      "projected_sweep_seconds": [
+        314.216099834,
+        173.628030875
+      ],
+      "reason": "Two measured complete sound sweeps <=3600; no gate or Eye already run",
+      "rows": [
+        {
+          "SAT_witness_reencrypted": true,
+          "aliases": 217792,
+          "book": 83,
+          "estimated_speedup": 3.9755124034503497,
+          "fast": {
+            "bytes": 3380,
+            "path": "generated/bp1206/outputs/dev3_M1_STERN17_0.json",
+            "sha256": "e773ac122aba4ba74146992506376493f15a83c5a54f24fbe741dafbff3fc399"
+          },
+          "fast_seconds": 314.216099834,
+          "fast_status": "SAT",
+          "full_sweep": true,
+          "language": "EN",
+          "old": {
+            "global_settings": 348735,
+            "relaxation_survivors": 149164,
+            "sat_tuples": 0,
+            "seconds": 25.0026,
+            "status": "CAPPED"
+          },
+          "old_full_sweep_estimate_seconds": 1249.1700022538603,
+          "outer_entered": 17423360,
+          "prefilter_rejection_rate": 0.9833314424725763,
+          "seed": 1206120000
+        },
+        {
+          "SAT_witness_reencrypted": true,
+          "aliases": 217792,
+          "book": 34722,
+          "estimated_speedup": 4.862471904593945,
+          "fast": {
+            "bytes": 3402,
+            "path": "generated/bp1206/outputs/dev3_M1_STERN17_1.json",
+            "sha256": "86381f6ad033d7c2bb90b12bf88c994fc8b2a3a00611ff84b159ca9f0dd517dd"
+          },
+          "fast_seconds": 173.628030875,
+          "fast_status": "SAT",
+          "full_sweep": true,
+          "language": "FI",
+          "old": {
+            "global_settings": 515968,
+            "relaxation_survivors": 116477,
+            "sat_tuples": 0,
+            "seconds": 25.0016,
+            "status": "CAPPED"
+          },
+          "old_full_sweep_estimate_seconds": 844.2614219796576,
+          "outer_entered": 17423360,
+          "prefilter_rejection_rate": 0.9895133366128919,
+          "seed": 1206120001
+        }
+      ],
+      "two_full_sweeps": true
+    },
+    {
+      "conditional_candidate": true,
+      "eligible": true,
+      "full_sweep_seconds": [
+        301.196200709,
+        310.117924208
+      ],
+      "name": "M1_BEATTY17",
+      "projected_sweep_seconds": [
+        301.196200709,
+        310.117924208
+      ],
+      "reason": "Two measured complete sound sweeps <=3600; no gate or Eye already run",
+      "rows": [
+        {
+          "SAT_witness_reencrypted": true,
+          "aliases": 217792,
+          "book": 83,
+          "estimated_speedup": 3.630214999572336,
+          "fast": {
+            "bytes": 3405,
+            "path": "generated/bp1206/outputs/dev3_M1_BEATTY17_0.json",
+            "sha256": "b2ee21c542bd449ad2e3b0afebfbf5273eb577d1ac25a7778121e48e01e79f6c"
+          },
+          "fast_seconds": 301.196200709,
+          "fast_status": "SAT",
+          "full_sweep": true,
+          "language": "EN",
+          "old": {
+            "global_settings": 398464,
+            "relaxation_survivors": 122441,
+            "sat_tuples": 0,
+            "seconds": 25.0057,
+            "status": "CAPPED"
+          },
+          "old_full_sweep_estimate_seconds": 1093.4069656280117,
+          "outer_entered": 17423360,
+          "prefilter_rejection_rate": 0.9852263523064162,
+          "seed": 1206120100
+        },
+        {
+          "SAT_witness_reencrypted": true,
+          "aliases": 217792,
+          "book": 34722,
+          "estimated_speedup": 5.554254199800185,
+          "fast": {
+            "bytes": 3413,
+            "path": "generated/bp1206/outputs/dev3_M1_BEATTY17_1.json",
+            "sha256": "22f61bc644bd4948bbd875bea1f38a5bb2581838bebdc304d2e5bebd29f4c0cf"
+          },
+          "fast_seconds": 310.117924208,
+          "fast_status": "SAT",
+          "full_sweep": true,
+          "language": "FI",
+          "old": {
+            "global_settings": 252900,
+            "relaxation_survivors": 170867,
+            "sat_tuples": 0,
+            "seconds": 25.0017,
+            "status": "CAPPED"
+          },
+          "old_full_sweep_estimate_seconds": 1722.4737829655992,
+          "outer_entered": 17423360,
+          "prefilter_rejection_rate": 0.9765791515862772,
+          "seed": 1206120101
+        }
+      ],
+      "two_full_sweeps": true
+    },
+    {
+      "conditional_candidate": true,
+      "eligible": false,
+      "full_sweep_seconds": [],
+      "name": "M1_COSTAS19",
+      "projected_sweep_seconds": [
+        4977.0815985165045,
+        1966.708904546052
+      ],
+      "reason": "Full-sweep qualification unfinished, over cap, or gate already served",
+      "rows": [
+        {
+          "SAT_witness_reencrypted": false,
+          "aliases": 17015,
+          "book": 83,
+          "estimated_speedup": null,
+          "fast": {
+            "bytes": 277,
+            "path": "generated/bp1206/outputs/dev3_M1_COSTAS19_0.json",
+            "sha256": "f9d0ae4807ef3cfd5882c09fd9c17e74dd860b240da41c83bca74ef46c4c832a"
+          },
+          "fast_seconds": 400.219306667,
+          "fast_status": "CAPPED",
+          "full_sweep": false,
+          "language": "EN",
+          "old": {
+            "global_settings": 66467,
+            "relaxation_survivors": 13707,
+            "sat_tuples": 0,
+            "seconds": 25.033,
+            "status": "CAPPED"
+          },
+          "old_full_sweep_estimate_seconds": 6562.037866610498,
+          "outer_entered": 1401055,
+          "prefilter_rejection_rate": 0.9766220629461576,
+          "seed": 1206120200
+        },
+        {
+          "SAT_witness_reencrypted": false,
+          "aliases": 44239,
+          "book": 34722,
+          "estimated_speedup": null,
+          "fast": {
+            "bytes": 277,
+            "path": "generated/bp1206/outputs/dev3_M1_COSTAS19_1.json",
+            "sha256": "43c8e297cc2f0417f67fca8c026ce45f52b1d62a9eece5054beea08e04078535"
+          },
+          "fast_seconds": 400.237479958,
+          "fast_status": "CAPPED",
+          "full_sweep": false,
+          "language": "FI",
+          "old": {
+            "global_settings": 234942,
+            "relaxation_survivors": 60316,
+            "sat_tuples": 0,
+            "seconds": 25.0041,
+            "status": "CAPPED"
+          },
+          "old_full_sweep_estimate_seconds": 1854.3105778277193,
+          "outer_entered": 3545762,
+          "prefilter_rejection_rate": 0.9911509934391406,
+          "seed": 1206120201
+        }
+      ],
+      "two_full_sweeps": false
+    }
+  ],
+  "name": "basepre_1206",
+  "order": [
+    "M1_STERN17",
+    "M1_BEATTY17",
+    "M1_COSTAS19"
+  ],
+  "post_job": "m1family_1200",
+  "prerequisites": [
+    "Orchestrator submits only after m1family_1200; this task never submits",
+    "Copy only pinned ignored synthetic/source/selector/readability artifacts from lane3 read-only; do not copy/open Eye packet before freshPASS",
+    "Verify every frozen pin, regenerate any missing public source/synthetic assets under the new job clone, compile the pinned native source with clang++ -O3 -std=c++17",
+    "Write generated/bp1206/DECODER_FREEZE_COMMIT1206.json with published freeze commit and exact LONG_DECODER_FREEZE1206 pin; production verifies local and origin/main ancestry",
+    "No unsupported source/model/selector/budget change; a missing or mismatched pin refuses before search"
+  ],
+  "standin_test": {
+    "bytes": 1111,
+    "path": "results/basepre_1206_20261108/JOB_TEST1206.json",
+    "sha256": "bb65f0f40b7e0f85b4a1c66b479614a0707979e20dd22712c249cd103ba569f8"
+  },
+  "submitted": false,
+  "test_summary": "17calls/17launches; start/checkpoint/SIGTERM/SIGKILL/resume/idempotent restart;0Eyeimports",
+  "threads": 1,
+  "workers": 1,
+  "worst_case_serial_seconds": 184500
+}
