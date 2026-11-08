@@ -1,0 +1,497 @@
+{
+  "cross49_per_host": 6,
+  "faults": [
+    {
+      "host": "M1-6",
+      "output": {
+        "bytes": 173,
+        "path": "generated/sk1205/outputs/fault_M1-6_WRONG_SHIFT_COPY.json",
+        "sha256": "c14ab55fb5e9cdbf6f7879e101684b1b4e2a1720bb0901b6a8280514441962ad"
+      },
+      "skeleton": "WRONG_SHIFT_COPY",
+      "status": "UNSAT",
+      "true_key_lost": true
+    },
+    {
+      "host": "M1-6",
+      "output": {
+        "bytes": 173,
+        "path": "generated/sk1205/outputs/fault_M1-6_WRONG_SHIFT_OPEN.json",
+        "sha256": "b92dd46bbb0719d94725df9fb01d78fa5d20c1a9880294aba3133120355a2dcf"
+      },
+      "skeleton": "WRONG_SHIFT_OPEN",
+      "status": "UNSAT",
+      "true_key_lost": true
+    },
+    {
+      "host": "CARRY",
+      "output": {
+        "bytes": 173,
+        "path": "generated/sk1205/outputs/fault_CARRY_WRONG_SHIFT_COPY.json",
+        "sha256": "a7d587949b294d0e016f7e8419551548e0f2ff8046be53e4d40694cb3b3e8bb0"
+      },
+      "skeleton": "WRONG_SHIFT_COPY",
+      "status": "UNSAT",
+      "true_key_lost": true
+    },
+    {
+      "host": "CARRY",
+      "output": {
+        "bytes": 172,
+        "path": "generated/sk1205/outputs/fault_CARRY_WRONG_SHIFT_OPEN.json",
+        "sha256": "ec9e076be043e6a54a4327b383f5af02f3081e901985ed80b442dc271d87a3ba"
+      },
+      "skeleton": "WRONG_SHIFT_OPEN",
+      "status": "UNSAT",
+      "true_key_lost": true
+    },
+    {
+      "host": "A30",
+      "output": {
+        "bytes": 173,
+        "path": "generated/sk1205/outputs/fault_A30_WRONG_SHIFT_COPY.json",
+        "sha256": "9ad49087e16481759158addf210533d5c62d9dfa40f5e15db28cd5503d761903"
+      },
+      "skeleton": "WRONG_SHIFT_COPY",
+      "status": "UNSAT",
+      "true_key_lost": true
+    },
+    {
+      "host": "A30",
+      "output": {
+        "bytes": 172,
+        "path": "generated/sk1205/outputs/fault_A30_WRONG_SHIFT_OPEN.json",
+        "sha256": "9284acec4c9aa039eafed35ba4b37118b881806c0e4da61ac6612a4e020c356b"
+      },
+      "skeleton": "WRONG_SHIFT_OPEN",
+      "status": "UNSAT",
+      "true_key_lost": true
+    }
+  ],
+  "hosts": [
+    {
+      "host": "M1-6",
+      "output": {
+        "bytes": 1447,
+        "path": "generated/sk1205/outputs/controls_M1-6.json",
+        "sha256": "3c7a33ce27f08e53ff2bf06d8162c202e4293b5453339527341bfb4e9c4c7590"
+      },
+      "summary": {
+        "cases": [
+          {
+            "R_equals_brute": true,
+            "SK_equals_filtered": true,
+            "candidates": 1152,
+            "case": 0,
+            "cross49": false,
+            "r_keys": 178,
+            "sk_keys": 89
+          },
+          {
+            "R_equals_brute": true,
+            "SK_equals_filtered": true,
+            "candidates": 34992,
+            "case": 1,
+            "cross49": false,
+            "r_keys": 13120,
+            "sk_keys": 4233
+          },
+          {
+            "R_equals_brute": true,
+            "SK_equals_filtered": true,
+            "candidates": 1152,
+            "case": 2,
+            "cross49": false,
+            "r_keys": 16,
+            "sk_keys": 16
+          },
+          {
+            "R_equals_brute": true,
+            "SK_equals_filtered": true,
+            "candidates": 34992,
+            "case": 3,
+            "cross49": false,
+            "r_keys": 3186,
+            "sk_keys": 1008
+          },
+          {
+            "R_equals_brute": true,
+            "SK_equals_filtered": true,
+            "candidates": 1152,
+            "case": 4,
+            "cross49": false,
+            "r_keys": 11,
+            "sk_keys": 6
+          },
+          {
+            "R_equals_brute": true,
+            "SK_equals_filtered": true,
+            "candidates": 34992,
+            "case": 5,
+            "cross49": false,
+            "r_keys": 3186,
+            "sk_keys": 1008
+          },
+          {
+            "R_equals_brute": true,
+            "SK_equals_filtered": true,
+            "candidates": 1152,
+            "case": 6,
+            "cross49": true,
+            "r_keys": 2,
+            "sk_keys": 1
+          },
+          {
+            "R_equals_brute": true,
+            "SK_equals_filtered": true,
+            "candidates": 34992,
+            "case": 7,
+            "cross49": true,
+            "r_keys": 1,
+            "sk_keys": 1
+          },
+          {
+            "R_equals_brute": true,
+            "SK_equals_filtered": true,
+            "candidates": 1152,
+            "case": 8,
+            "cross49": true,
+            "r_keys": 1,
+            "sk_keys": 1
+          },
+          {
+            "R_equals_brute": true,
+            "SK_equals_filtered": true,
+            "candidates": 34992,
+            "case": 9,
+            "cross49": true,
+            "r_keys": 1,
+            "sk_keys": 1
+          },
+          {
+            "R_equals_brute": true,
+            "SK_equals_filtered": true,
+            "candidates": 1152,
+            "case": 10,
+            "cross49": true,
+            "r_keys": 1,
+            "sk_keys": 1
+          },
+          {
+            "R_equals_brute": true,
+            "SK_equals_filtered": true,
+            "candidates": 34992,
+            "case": 11,
+            "cross49": true,
+            "r_keys": 1,
+            "sk_keys": 1
+          }
+        ],
+        "status": "PASS"
+      }
+    },
+    {
+      "host": "CARRY",
+      "output": {
+        "bytes": 1417,
+        "path": "generated/sk1205/outputs/controls_CARRY.json",
+        "sha256": "5781c2c417b08218f88ac27b3c753ac43f771464491e215f1f66d355e369251e"
+      },
+      "summary": {
+        "cases": [
+          {
+            "R_equals_brute": true,
+            "SK_equals_filtered": true,
+            "candidates": 288,
+            "case": 0,
+            "cross49": false,
+            "r_keys": 18,
+            "sk_keys": 6
+          },
+          {
+            "R_equals_brute": true,
+            "SK_equals_filtered": true,
+            "candidates": 4374,
+            "case": 1,
+            "cross49": false,
+            "r_keys": 262,
+            "sk_keys": 87
+          },
+          {
+            "R_equals_brute": true,
+            "SK_equals_filtered": true,
+            "candidates": 288,
+            "case": 2,
+            "cross49": false,
+            "r_keys": 3,
+            "sk_keys": 2
+          },
+          {
+            "R_equals_brute": true,
+            "SK_equals_filtered": true,
+            "candidates": 4374,
+            "case": 3,
+            "cross49": false,
+            "r_keys": 77,
+            "sk_keys": 26
+          },
+          {
+            "R_equals_brute": true,
+            "SK_equals_filtered": true,
+            "candidates": 288,
+            "case": 4,
+            "cross49": false,
+            "r_keys": 10,
+            "sk_keys": 4
+          },
+          {
+            "R_equals_brute": true,
+            "SK_equals_filtered": true,
+            "candidates": 4374,
+            "case": 5,
+            "cross49": false,
+            "r_keys": 2,
+            "sk_keys": 2
+          },
+          {
+            "R_equals_brute": true,
+            "SK_equals_filtered": true,
+            "candidates": 288,
+            "case": 6,
+            "cross49": true,
+            "r_keys": 1,
+            "sk_keys": 1
+          },
+          {
+            "R_equals_brute": true,
+            "SK_equals_filtered": true,
+            "candidates": 4374,
+            "case": 7,
+            "cross49": true,
+            "r_keys": 1,
+            "sk_keys": 1
+          },
+          {
+            "R_equals_brute": true,
+            "SK_equals_filtered": true,
+            "candidates": 288,
+            "case": 8,
+            "cross49": true,
+            "r_keys": 1,
+            "sk_keys": 1
+          },
+          {
+            "R_equals_brute": true,
+            "SK_equals_filtered": true,
+            "candidates": 4374,
+            "case": 9,
+            "cross49": true,
+            "r_keys": 3,
+            "sk_keys": 1
+          },
+          {
+            "R_equals_brute": true,
+            "SK_equals_filtered": true,
+            "candidates": 288,
+            "case": 10,
+            "cross49": true,
+            "r_keys": 1,
+            "sk_keys": 1
+          },
+          {
+            "R_equals_brute": true,
+            "SK_equals_filtered": true,
+            "candidates": 4374,
+            "case": 11,
+            "cross49": true,
+            "r_keys": 1,
+            "sk_keys": 1
+          }
+        ],
+        "status": "PASS"
+      }
+    },
+    {
+      "host": "A30",
+      "output": {
+        "bytes": 1420,
+        "path": "generated/sk1205/outputs/controls_A30.json",
+        "sha256": "b2831886ba2b72f082d7dec6be71ffb3a4ab6e5555bf0230cec2e705b8a576b6"
+      },
+      "summary": {
+        "cases": [
+          {
+            "R_equals_brute": true,
+            "SK_equals_filtered": true,
+            "candidates": 288,
+            "case": 0,
+            "cross49": false,
+            "r_keys": 26,
+            "sk_keys": 13
+          },
+          {
+            "R_equals_brute": true,
+            "SK_equals_filtered": true,
+            "candidates": 4374,
+            "case": 1,
+            "cross49": false,
+            "r_keys": 852,
+            "sk_keys": 266
+          },
+          {
+            "R_equals_brute": true,
+            "SK_equals_filtered": true,
+            "candidates": 288,
+            "case": 2,
+            "cross49": false,
+            "r_keys": 4,
+            "sk_keys": 3
+          },
+          {
+            "R_equals_brute": true,
+            "SK_equals_filtered": true,
+            "candidates": 4374,
+            "case": 3,
+            "cross49": false,
+            "r_keys": 264,
+            "sk_keys": 84
+          },
+          {
+            "R_equals_brute": true,
+            "SK_equals_filtered": true,
+            "candidates": 288,
+            "case": 4,
+            "cross49": false,
+            "r_keys": 12,
+            "sk_keys": 6
+          },
+          {
+            "R_equals_brute": true,
+            "SK_equals_filtered": true,
+            "candidates": 4374,
+            "case": 5,
+            "cross49": false,
+            "r_keys": 2,
+            "sk_keys": 2
+          },
+          {
+            "R_equals_brute": true,
+            "SK_equals_filtered": true,
+            "candidates": 288,
+            "case": 6,
+            "cross49": true,
+            "r_keys": 1,
+            "sk_keys": 1
+          },
+          {
+            "R_equals_brute": true,
+            "SK_equals_filtered": true,
+            "candidates": 4374,
+            "case": 7,
+            "cross49": true,
+            "r_keys": 1,
+            "sk_keys": 1
+          },
+          {
+            "R_equals_brute": true,
+            "SK_equals_filtered": true,
+            "candidates": 288,
+            "case": 8,
+            "cross49": true,
+            "r_keys": 1,
+            "sk_keys": 1
+          },
+          {
+            "R_equals_brute": true,
+            "SK_equals_filtered": true,
+            "candidates": 4374,
+            "case": 9,
+            "cross49": true,
+            "r_keys": 3,
+            "sk_keys": 1
+          },
+          {
+            "R_equals_brute": true,
+            "SK_equals_filtered": true,
+            "candidates": 288,
+            "case": 10,
+            "cross49": true,
+            "r_keys": 1,
+            "sk_keys": 1
+          },
+          {
+            "R_equals_brute": true,
+            "SK_equals_filtered": true,
+            "candidates": 4374,
+            "case": 11,
+            "cross49": true,
+            "r_keys": 1,
+            "sk_keys": 1
+          }
+        ],
+        "status": "PASS"
+      }
+    }
+  ],
+  "reduced_per_host": 12,
+  "scope": "2/3 active letters; two source shifts; unknown naming on observed glyphs, unused naming completions quotiented; all active tau values and all four free boundary cells exhausted. Finite controls, not full-family completeness proof.",
+  "status": "PASS",
+  "supplied": [
+    {
+      "cells": 1027,
+      "correct": 1027,
+      "host": "M1-6",
+      "output": {
+        "bytes": 3350,
+        "path": "generated/sk1205/outputs/supplied_M1-6.json",
+        "sha256": "6088bd49094257685150460e545dfd3efdf3611066be72065dd8f79f1da78747"
+      }
+    },
+    {
+      "cells": 1027,
+      "correct": 1027,
+      "host": "CARRY",
+      "output": {
+        "bytes": 3343,
+        "path": "generated/sk1205/outputs/supplied_CARRY.json",
+        "sha256": "be022c31f92126377bb9944707cde30d075bba7f1bd4c81640243768ad117569"
+      }
+    },
+    {
+      "cells": 1027,
+      "correct": 1027,
+      "host": "A30",
+      "output": {
+        "bytes": 3392,
+        "path": "generated/sk1205/outputs/supplied_A30.json",
+        "sha256": "5616d1d581910197fd9c9e16b25d861de402a2e456042877e7be4f35a98a7354"
+      }
+    }
+  ],
+  "symmetry": [
+    {
+      "cells": 1027,
+      "host": "M1-6",
+      "identity_reflection_legal": true,
+      "proof": "Any shared bijection of letter labels preserves equality. For e1 use a->A-1-a,u->-u,c->c+(A+1)u,tau reversed; all sites and glyphs fixed. No language enters search.",
+      "status": "PASS",
+      "ties_invariant": true
+    },
+    {
+      "cells": 1027,
+      "host": "CARRY",
+      "identity_reflection_legal": true,
+      "proof": "Any shared bijection of letter labels preserves equality. For e1 use a->A-1-a,u->-u,c->c+(A+1)u,tau reversed; all sites and glyphs fixed. No language enters search.",
+      "status": "PASS",
+      "ties_invariant": true
+    },
+    {
+      "cells": 1027,
+      "host": "A30",
+      "identity_reflection_legal": true,
+      "proof": "Any shared bijection of letter labels preserves equality. For e1 use a->A-1-a,u->-u,c->c+(A+1)u,tau reversed; all sites and glyphs fixed. No language enters search.",
+      "status": "PASS",
+      "ties_invariant": true
+    }
+  ]
+}

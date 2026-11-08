@@ -1,0 +1,43 @@
+{
+  "input": {
+    "bytes": 36300,
+    "path": "generated/sk1205/inputs/fault_CARRY_WRONG_SHIFT_COPY.json",
+    "sha256": "285db2bc428ec21db7aeb8b7d5bccd266310620e147638bc24c7698b266ce5b5"
+  },
+  "monitor": {
+    "cap_seconds": 30.0,
+    "command": [
+      "/Users/vycdev/eyeloop/venv/bin/python",
+      "scripts/sk1205_driver.py",
+      "/Users/vycdev/code/NoitaEyePuzzle/generated/sk1205/inputs/fault_CARRY_WRONG_SHIFT_COPY.json",
+      "/Users/vycdev/code/NoitaEyePuzzle/generated/sk1205/outputs/fault_CARRY_WRONG_SHIFT_COPY.json"
+    ],
+    "injected_ESRCH_preflight": false,
+    "last_errno": 0,
+    "log": {
+      "bytes": 671,
+      "path": "generated/sk1205/logs/fault_CARRY_WRONG_SHIFT_COPY.log",
+      "sha256": "785baa3b49fe5415e2bc0e11d4c0b948657e621702b1a1b729db9b88d8524835"
+    },
+    "max_consecutive_faults": 0,
+    "memory_cap_bytes": 6442450944,
+    "peak_rss_bytes": 18907136,
+    "queue_wait_seconds": 0.0,
+    "reaped": true,
+    "reason": "EXIT",
+    "returncode": 0,
+    "seconds": 0.7807488329708576,
+    "self_report": null,
+    "successful_libproc_samples": 2,
+    "supervisor_exit": 0,
+    "tag": "fault_CARRY_WRONG_SHIFT_COPY",
+    "wait4_rss_bytes": 2195456,
+    "wait4_ru_maxrss": 2195456
+  },
+  "output": {
+    "bytes": 173,
+    "path": "generated/sk1205/outputs/fault_CARRY_WRONG_SHIFT_COPY.json",
+    "sha256": "a7d587949b294d0e016f7e8419551548e0f2ff8046be53e4d40694cb3b3e8bb0"
+  },
+  "outputs_sealed_before_grading": true
+}
