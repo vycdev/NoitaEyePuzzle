@@ -1,0 +1,28 @@
+{
+  "admission_amendment": "Owner new2043 requires an absorbing tail until deadline minus20minutes. This replaces the extra self-imposed full-five-packet-wave reservation in FREEZE1201A; no model, solver, input, null seed, initial budget or verdict rule changes. Pushed before any tail Eye predicate.",
+  "cap_rule": "Common cap>=300 per round. Escalate after capped probe/predicates when the new cap fits before final20minutes; no identical predicate repeated at the same cap. Frozen Eye,null0,null1,null2,null3 order; finish any equal-cap partial wave that fits, report unrun packets and censoring.",
+  "code": {
+    "bytes": 5154,
+    "path": "scripts/hv1201_tail.py",
+    "sha256": "4b578cdf32de4d29cc45721a1b7efc6f26f54798a8447b819b5aa41c8b5edd21"
+  },
+  "engine": {
+    "bytes": 137648,
+    "path": "generated/hv1201/old",
+    "sha256": "5c91148c4b866d351cff976283b1cc0877061d60543dd7f057c5ef56decf68b2"
+  },
+  "initial_cap": 300,
+  "null_seeds": [
+    1201300000,
+    1201300001,
+    1201300002,
+    1201300003
+  ],
+  "parent_freeze": {
+    "bytes": 9192,
+    "path": "results/hostvar_1201_20261108/FREEZE1201A.json",
+    "sha256": "26eb80876e198059d51a4fbcfe462b05dc6af131f2fbd54aed6da368550d7fa7"
+  },
+  "probe_rule": "No full comparison until an unsupplied49cell probe returns SAT at that round cap.",
+  "rank": "Ascending first-death rank;1 means earliest contradiction; unresolved intervals retain a rank range."
+}
