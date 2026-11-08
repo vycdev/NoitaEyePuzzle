@@ -1,0 +1,1643 @@
+{
+  "complete_prefix_and_keysets_equal": true,
+  "illegal_prefix_pruned": {
+    "deepest_body_positions": [],
+    "first_death_bracket": [
+      1,
+      4
+    ],
+    "first_death_cell": null,
+    "hall_calls": 1,
+    "hybrid_buckets": 0,
+    "hybrid_capped_buckets": 0,
+    "invalid_leaf_namings": 0,
+    "join_checks": 0,
+    "join_rejections": 0,
+    "lookahead_nodes": 0,
+    "max_depth": 0,
+    "max_h_fixed": 0,
+    "max_singleton_cells": 0,
+    "memo_hits": 0,
+    "monitor": {
+      "cap_seconds": 10.0,
+      "command": [
+        "/Users/vycdev/eyeloop/venv/bin/python",
+        "/Users/vycdev/code/NoitaEyePuzzle/scripts/ct1195_driver.py",
+        "/Users/vycdev/code/NoitaEyePuzzle/generated/ct1195/inputs/illegal_true_prefix.json",
+        "/Users/vycdev/code/NoitaEyePuzzle/generated/ct1195/outputs/illegal_true_prefix.json"
+      ],
+      "last_errno": 0,
+      "log": {
+        "bytes": 651,
+        "path": "generated/ct1195/logs/illegal_true_prefix_0.log",
+        "sha256": "929462796f83a6718688f83850fdad79124b7a77f4d1c3c4a945a3a8e2e64419"
+      },
+      "max_consecutive_faults": 0,
+      "memory_cap_bytes": 6442450944,
+      "peak_rss_bytes": 32784384,
+      "queue_wait_seconds": 0.0,
+      "reaped": true,
+      "reason": "EXIT",
+      "returncode": 0,
+      "seconds": 0.850250750023406,
+      "self_report": null,
+      "successful_libproc_samples": 2,
+      "supervisor_returncode": 0,
+      "tag": "illegal_true_prefix",
+      "wait4_rss_bytes": 1818624,
+      "wait4_ru_maxrss": 1818624
+    },
+    "nodes": 0,
+    "output": {
+      "bytes": 482,
+      "path": "generated/ct1195/outputs/illegal_true_prefix.json",
+      "sha256": "430c54296482714fc86b9b33b87ffaf5e3f5fef39e78eed9df6fbec342e0c619"
+    },
+    "phase_calls": 1,
+    "phase_cells": 1,
+    "phase_rounds": 1,
+    "phase_seconds": 0,
+    "root_singleton_cells": 0,
+    "seconds": 0.000809958,
+    "singleton_cells": 0,
+    "solved_horizon": 0,
+    "status": "UNSAT",
+    "trace": []
+  },
+  "reduced": 12,
+  "reverse_controls": 2,
+  "rows": [
+    {
+      "calls": [
+        {
+          "key_count": 2,
+          "output": {
+            "bytes": 562,
+            "path": "generated/ct1195/outputs/control0_1_0.json",
+            "sha256": "2151d5d0cc88c3389ebc5f7b4e1b208024fa2956acbde080e7f842bf0cb161c0"
+          },
+          "prefix": [
+            0
+          ]
+        },
+        {
+          "key_count": 0,
+          "output": {
+            "bytes": 507,
+            "path": "generated/ct1195/outputs/control0_1_1.json",
+            "sha256": "4fbbf687eef12af89b29620446f24aa0f20ecfeb76454bc0b235b8aac2e25bf1"
+          },
+          "prefix": [
+            1
+          ]
+        },
+        {
+          "key_count": 0,
+          "output": {
+            "bytes": 506,
+            "path": "generated/ct1195/outputs/control0_1_2.json",
+            "sha256": "f8da5cb08ba0e3d6421cfd77fce3cb63eaf0c9eb855a51f6944379a4d54e0298"
+          },
+          "prefix": [
+            2
+          ]
+        },
+        {
+          "key_count": 2,
+          "output": {
+            "bytes": 562,
+            "path": "generated/ct1195/outputs/control0_2_00.json",
+            "sha256": "4b13a1b36b4297494a153c6fa0c9ac037c50d53cedcd0fb3ab92c282b2c8c816"
+          },
+          "prefix": [
+            0,
+            0
+          ]
+        },
+        {
+          "key_count": 0,
+          "output": {
+            "bytes": 503,
+            "path": "generated/ct1195/outputs/control0_2_01.json",
+            "sha256": "9c329c7da4ee401ecd1b8b3c9c814d4f364b722937203394998dbe1986a6e06d"
+          },
+          "prefix": [
+            0,
+            1
+          ]
+        },
+        {
+          "key_count": 0,
+          "output": {
+            "bytes": 496,
+            "path": "generated/ct1195/outputs/control0_2_02.json",
+            "sha256": "b729d8a1b2c6d5d8bfdce17d855b5908d20f44b2a76ffab902ec46af9c4ba5e4"
+          },
+          "prefix": [
+            0,
+            2
+          ]
+        },
+        {
+          "key_count": 2,
+          "output": {
+            "bytes": 562,
+            "path": "generated/ct1195/outputs/control0_3_000.json",
+            "sha256": "221e115b7ea600094810183cf0ad62a8d7464facc07b1eed2c9250df7d826199"
+          },
+          "prefix": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "key_count": 0,
+          "output": {
+            "bytes": 497,
+            "path": "generated/ct1195/outputs/control0_3_001.json",
+            "sha256": "ca7d8645804a148b160b2f67707e98733d19de66c9d9e2f1a8c5fba274bd09b5"
+          },
+          "prefix": [
+            0,
+            0,
+            1
+          ]
+        },
+        {
+          "key_count": 0,
+          "output": {
+            "bytes": 497,
+            "path": "generated/ct1195/outputs/control0_3_002.json",
+            "sha256": "235f0313d3a48223050935788c422a2d9bcb02bf4d15c2367b6d60cee8b7f8b9"
+          },
+          "prefix": [
+            0,
+            0,
+            2
+          ]
+        }
+      ],
+      "case": 0,
+      "independent_bruteforce_equal": true,
+      "key_count": 2,
+      "reversed_order_equal": true,
+      "surviving_prefixes": [
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "calls": [
+        {
+          "key_count": 0,
+          "output": {
+            "bytes": 506,
+            "path": "generated/ct1195/outputs/control1_1_0.json",
+            "sha256": "2bbf2256e90cc2ec7075c068390f873c8063b40497ebd13bc0da610b0d1c0564"
+          },
+          "prefix": [
+            0
+          ]
+        },
+        {
+          "key_count": 1,
+          "output": {
+            "bytes": 545,
+            "path": "generated/ct1195/outputs/control1_1_1.json",
+            "sha256": "78403427eebc0d7c1a2f9a751af81f942692b302b1675fbb7c9f8ae3fc4ac220"
+          },
+          "prefix": [
+            1
+          ]
+        },
+        {
+          "key_count": 0,
+          "output": {
+            "bytes": 506,
+            "path": "generated/ct1195/outputs/control1_1_2.json",
+            "sha256": "626fe0f1c210765ca0359336202a6d83fbf4e29c6263b02b0c6c29bd881229af"
+          },
+          "prefix": [
+            2
+          ]
+        },
+        {
+          "key_count": 0,
+          "output": {
+            "bytes": 496,
+            "path": "generated/ct1195/outputs/control1_2_10.json",
+            "sha256": "99b2fce6ab01176d09a5f751eb10fc3f425f5fc0d2a16ece117b8853a4484133"
+          },
+          "prefix": [
+            1,
+            0
+          ]
+        },
+        {
+          "key_count": 0,
+          "output": {
+            "bytes": 496,
+            "path": "generated/ct1195/outputs/control1_2_11.json",
+            "sha256": "686160e2b9fa7833c8f78112380fa1ba93ce9539fd0c50bbd43bf9393cd3af15"
+          },
+          "prefix": [
+            1,
+            1
+          ]
+        },
+        {
+          "key_count": 1,
+          "output": {
+            "bytes": 545,
+            "path": "generated/ct1195/outputs/control1_2_12.json",
+            "sha256": "ecacc5eddb48fd3d66303b90aa29008585c3f1a06ef1492887ce8603cbbd238c"
+          },
+          "prefix": [
+            1,
+            2
+          ]
+        },
+        {
+          "key_count": 1,
+          "output": {
+            "bytes": 545,
+            "path": "generated/ct1195/outputs/control1_3_120.json",
+            "sha256": "90be190bb021c9aab0718c22df6184925ac728e8591cbba332469aa794453bc6"
+          },
+          "prefix": [
+            1,
+            2,
+            0
+          ]
+        },
+        {
+          "key_count": 0,
+          "output": {
+            "bytes": 502,
+            "path": "generated/ct1195/outputs/control1_3_121.json",
+            "sha256": "a12854768ded932fb7b7ad09a8e3635749dffdc619e60d156a0af1f2c49b0445"
+          },
+          "prefix": [
+            1,
+            2,
+            1
+          ]
+        },
+        {
+          "key_count": 0,
+          "output": {
+            "bytes": 497,
+            "path": "generated/ct1195/outputs/control1_3_122.json",
+            "sha256": "2cc2e082665e3ce4e1e4f1d5816938788144c6949a9c79dba1c238c4da7b99bc"
+          },
+          "prefix": [
+            1,
+            2,
+            2
+          ]
+        }
+      ],
+      "case": 1,
+      "independent_bruteforce_equal": true,
+      "key_count": 1,
+      "reversed_order_equal": true,
+      "surviving_prefixes": [
+        [
+          1,
+          2,
+          0
+        ]
+      ]
+    },
+    {
+      "calls": [
+        {
+          "key_count": 0,
+          "output": {
+            "bytes": 506,
+            "path": "generated/ct1195/outputs/control2_1_0.json",
+            "sha256": "532b6dbc3eb40b59a190473e76390c5421199281daa29c2b0aabad95f55de85d"
+          },
+          "prefix": [
+            0
+          ]
+        },
+        {
+          "key_count": 1,
+          "output": {
+            "bytes": 545,
+            "path": "generated/ct1195/outputs/control2_1_1.json",
+            "sha256": "b87ad6d53ca9c40d1ae2c1c88527002b6a5068c44762aa6a55ec82b628b7f4cd"
+          },
+          "prefix": [
+            1
+          ]
+        },
+        {
+          "key_count": 0,
+          "output": {
+            "bytes": 497,
+            "path": "generated/ct1195/outputs/control2_1_2.json",
+            "sha256": "66f8e901e980899379b860197f414aed54547dbe566bd08f40894f16a8baffa7"
+          },
+          "prefix": [
+            2
+          ]
+        },
+        {
+          "key_count": 1,
+          "output": {
+            "bytes": 554,
+            "path": "generated/ct1195/outputs/control2_2_10.json",
+            "sha256": "c0dff0475615a010deee7880449a8618951f53b13936325f6ddc97cc922c1b45"
+          },
+          "prefix": [
+            1,
+            0
+          ]
+        },
+        {
+          "key_count": 0,
+          "output": {
+            "bytes": 496,
+            "path": "generated/ct1195/outputs/control2_2_11.json",
+            "sha256": "cea4a42f231a83fd8bc3fca94e7d8b5fb4c04ef99f5f99008d6bdbb86ddb0f00"
+          },
+          "prefix": [
+            1,
+            1
+          ]
+        },
+        {
+          "key_count": 0,
+          "output": {
+            "bytes": 496,
+            "path": "generated/ct1195/outputs/control2_2_12.json",
+            "sha256": "a4f5a59b358c528bef0dc2245f01ff7cbc2644eb8fe048d137aad0dbeb993254"
+          },
+          "prefix": [
+            1,
+            2
+          ]
+        },
+        {
+          "key_count": 0,
+          "output": {
+            "bytes": 496,
+            "path": "generated/ct1195/outputs/control2_3_100.json",
+            "sha256": "3aaf1dec2b1d55cb3a47da710386de990cf816f3b8268b62286eac700eecd9b9"
+          },
+          "prefix": [
+            1,
+            0,
+            0
+          ]
+        },
+        {
+          "key_count": 1,
+          "output": {
+            "bytes": 545,
+            "path": "generated/ct1195/outputs/control2_3_101.json",
+            "sha256": "5a2d489e9e2de9b8e830d831f8633dceeddac7408dbfad50b24a5e13ec5de9b7"
+          },
+          "prefix": [
+            1,
+            0,
+            1
+          ]
+        },
+        {
+          "key_count": 0,
+          "output": {
+            "bytes": 494,
+            "path": "generated/ct1195/outputs/control2_3_102.json",
+            "sha256": "f65bb9b62d39440796558f581c07511be61b9f11f46817245a906608b5accb0e"
+          },
+          "prefix": [
+            1,
+            0,
+            2
+          ]
+        }
+      ],
+      "case": 2,
+      "independent_bruteforce_equal": true,
+      "key_count": 1,
+      "reversed_order_equal": null,
+      "surviving_prefixes": [
+        [
+          1,
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "calls": [
+        {
+          "key_count": 0,
+          "output": {
+            "bytes": 506,
+            "path": "generated/ct1195/outputs/control3_1_0.json",
+            "sha256": "2e6f099a5cd34e5def1aeb96c9df24f67700eff2490048e2aa0a8cbe2a6327db"
+          },
+          "prefix": [
+            0
+          ]
+        },
+        {
+          "key_count": 0,
+          "output": {
+            "bytes": 506,
+            "path": "generated/ct1195/outputs/control3_1_1.json",
+            "sha256": "146b5c40b2512c0ac7c9e72081bfb47c4050bd38a9f77d0acc9693cdb31ab1e3"
+          },
+          "prefix": [
+            1
+          ]
+        },
+        {
+          "key_count": 1,
+          "output": {
+            "bytes": 542,
+            "path": "generated/ct1195/outputs/control3_1_2.json",
+            "sha256": "7136faef2764a350d887a614293ed9c38e0d8074de8e41334326ab658395ecb2"
+          },
+          "prefix": [
+            2
+          ]
+        },
+        {
+          "key_count": 0,
+          "output": {
+            "bytes": 494,
+            "path": "generated/ct1195/outputs/control3_2_20.json",
+            "sha256": "c1fcd85f619f4b65c31e365f0c1d32f45331b3d0bd692daec4ce47ac7f7c9efb"
+          },
+          "prefix": [
+            2,
+            0
+          ]
+        },
+        {
+          "key_count": 0,
+          "output": {
+            "bytes": 496,
+            "path": "generated/ct1195/outputs/control3_2_21.json",
+            "sha256": "0f491ac076ed433f29cec34664d314569492384c39555de38738467cdce47a35"
+          },
+          "prefix": [
+            2,
+            1
+          ]
+        },
+        {
+          "key_count": 1,
+          "output": {
+            "bytes": 542,
+            "path": "generated/ct1195/outputs/control3_2_22.json",
+            "sha256": "3c96262bb4a9bf11ca5aa846916814b35842509d9cff0fd4aa4f8ebef3cfe5c9"
+          },
+          "prefix": [
+            2,
+            2
+          ]
+        },
+        {
+          "key_count": 1,
+          "output": {
+            "bytes": 545,
+            "path": "generated/ct1195/outputs/control3_3_220.json",
+            "sha256": "375d9a798c3a61586c3b3b3bdab46f33eac5eb3a9a3dab1143cc6da40620fe67"
+          },
+          "prefix": [
+            2,
+            2,
+            0
+          ]
+        },
+        {
+          "key_count": 0,
+          "output": {
+            "bytes": 496,
+            "path": "generated/ct1195/outputs/control3_3_221.json",
+            "sha256": "918dff3314c26fe3e5bd86b0441ccbd5d2b90e5ba9b7392be4af130b443d1179"
+          },
+          "prefix": [
+            2,
+            2,
+            1
+          ]
+        },
+        {
+          "key_count": 0,
+          "output": {
+            "bytes": 497,
+            "path": "generated/ct1195/outputs/control3_3_222.json",
+            "sha256": "f2c2c287354fbb57102497000c5d28fe880d05f0752aab12cf1039e17b5d69bf"
+          },
+          "prefix": [
+            2,
+            2,
+            2
+          ]
+        }
+      ],
+      "case": 3,
+      "independent_bruteforce_equal": true,
+      "key_count": 1,
+      "reversed_order_equal": null,
+      "surviving_prefixes": [
+        [
+          2,
+          2,
+          0
+        ]
+      ]
+    },
+    {
+      "calls": [
+        {
+          "key_count": 0,
+          "output": {
+            "bytes": 497,
+            "path": "generated/ct1195/outputs/control4_1_0.json",
+            "sha256": "2b4963965f44b9c24688cbe490e443d705718589db9b56539bcbfe49ebc1f0f0"
+          },
+          "prefix": [
+            0
+          ]
+        },
+        {
+          "key_count": 0,
+          "output": {
+            "bytes": 497,
+            "path": "generated/ct1195/outputs/control4_1_1.json",
+            "sha256": "2e171b39678a34b59d5231d4f20d7226121f389b7f78b95741fe8bb582320150"
+          },
+          "prefix": [
+            1
+          ]
+        },
+        {
+          "key_count": 1,
+          "output": {
+            "bytes": 544,
+            "path": "generated/ct1195/outputs/control4_1_2.json",
+            "sha256": "7e210954376a44402dab745da6890fad9bf406e9f58892972c6793fdb73ada61"
+          },
+          "prefix": [
+            2
+          ]
+        },
+        {
+          "key_count": 0,
+          "output": {
+            "bytes": 496,
+            "path": "generated/ct1195/outputs/control4_2_20.json",
+            "sha256": "db8422669e6ae58d3350b40e1a198b7fcaa0269fdce878fe5394c0d6940c7f13"
+          },
+          "prefix": [
+            2,
+            0
+          ]
+        },
+        {
+          "key_count": 0,
+          "output": {
+            "bytes": 496,
+            "path": "generated/ct1195/outputs/control4_2_21.json",
+            "sha256": "90cad1bf8d594f1316646c6601d92adb6137d8988bc38f06586868788e5d43a5"
+          },
+          "prefix": [
+            2,
+            1
+          ]
+        },
+        {
+          "key_count": 1,
+          "output": {
+            "bytes": 545,
+            "path": "generated/ct1195/outputs/control4_2_22.json",
+            "sha256": "592b380e31ca93b6ce6c48e578ccb86dd1d3ff008b548354a8fc5bf643758dd6"
+          },
+          "prefix": [
+            2,
+            2
+          ]
+        },
+        {
+          "key_count": 0,
+          "output": {
+            "bytes": 506,
+            "path": "generated/ct1195/outputs/control4_3_220.json",
+            "sha256": "1f829f42b68f46794b735f5d1311cc396a1137f078650a35ca36240c8d43ce4a"
+          },
+          "prefix": [
+            2,
+            2,
+            0
+          ]
+        },
+        {
+          "key_count": 1,
+          "output": {
+            "bytes": 545,
+            "path": "generated/ct1195/outputs/control4_3_221.json",
+            "sha256": "604445284c604ad1d53e98095cfa0e8f8877d729de38fa5d90fddb40fcef3e28"
+          },
+          "prefix": [
+            2,
+            2,
+            1
+          ]
+        },
+        {
+          "key_count": 0,
+          "output": {
+            "bytes": 497,
+            "path": "generated/ct1195/outputs/control4_3_222.json",
+            "sha256": "d60b754a269b9d6316339a304f6bde772e720a74b89988e158614ffd3f335b21"
+          },
+          "prefix": [
+            2,
+            2,
+            2
+          ]
+        }
+      ],
+      "case": 4,
+      "independent_bruteforce_equal": true,
+      "key_count": 1,
+      "reversed_order_equal": null,
+      "surviving_prefixes": [
+        [
+          2,
+          2,
+          1
+        ]
+      ]
+    },
+    {
+      "calls": [
+        {
+          "key_count": 1,
+          "output": {
+            "bytes": 545,
+            "path": "generated/ct1195/outputs/control5_1_0.json",
+            "sha256": "089add3dd3c00f5ccaefea262a100008c5869c555dc7596d2f359a34540ac7c5"
+          },
+          "prefix": [
+            0
+          ]
+        },
+        {
+          "key_count": 0,
+          "output": {
+            "bytes": 494,
+            "path": "generated/ct1195/outputs/control5_1_1.json",
+            "sha256": "4eb363d7864287fca06b67506a59cd804f33a3352a9f27c39dff28bf770fea25"
+          },
+          "prefix": [
+            1
+          ]
+        },
+        {
+          "key_count": 0,
+          "output": {
+            "bytes": 497,
+            "path": "generated/ct1195/outputs/control5_1_2.json",
+            "sha256": "1bd23efcd7dbefc74c3505d8d96e06f4f235d7f681298f1c497a7e775977df37"
+          },
+          "prefix": [
+            2
+          ]
+        },
+        {
+          "key_count": 1,
+          "output": {
+            "bytes": 545,
+            "path": "generated/ct1195/outputs/control5_2_00.json",
+            "sha256": "a07777cbf31520eb063a239f780a371794bf65922ec3ced9be0c5c01bc593fe4"
+          },
+          "prefix": [
+            0,
+            0
+          ]
+        },
+        {
+          "key_count": 0,
+          "output": {
+            "bytes": 496,
+            "path": "generated/ct1195/outputs/control5_2_01.json",
+            "sha256": "26ca133b73f1aeba04f4449a34f88069584e23f114ec501fd4b57003fc1cd602"
+          },
+          "prefix": [
+            0,
+            1
+          ]
+        },
+        {
+          "key_count": 0,
+          "output": {
+            "bytes": 492,
+            "path": "generated/ct1195/outputs/control5_2_02.json",
+            "sha256": "0ec648f012559ccf9c8727ba5f6b3c81505bd37301192991ff5ce0f86253cfca"
+          },
+          "prefix": [
+            0,
+            2
+          ]
+        },
+        {
+          "key_count": 0,
+          "output": {
+            "bytes": 506,
+            "path": "generated/ct1195/outputs/control5_3_000.json",
+            "sha256": "31eb9f01a31d67f728941251ed96467fae15a05a89dc4c096236e11241ad9964"
+          },
+          "prefix": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "key_count": 0,
+          "output": {
+            "bytes": 496,
+            "path": "generated/ct1195/outputs/control5_3_001.json",
+            "sha256": "2f6d751af37ed80e5905189fe17eaf12697393136bc07ec73959ec67a8970b01"
+          },
+          "prefix": [
+            0,
+            0,
+            1
+          ]
+        },
+        {
+          "key_count": 1,
+          "output": {
+            "bytes": 545,
+            "path": "generated/ct1195/outputs/control5_3_002.json",
+            "sha256": "9cb9c2866d869d92b3b6af124702ddd8510f2136e11ccae393185eadbf66de02"
+          },
+          "prefix": [
+            0,
+            0,
+            2
+          ]
+        }
+      ],
+      "case": 5,
+      "independent_bruteforce_equal": true,
+      "key_count": 1,
+      "reversed_order_equal": null,
+      "surviving_prefixes": [
+        [
+          0,
+          0,
+          2
+        ]
+      ]
+    },
+    {
+      "calls": [
+        {
+          "key_count": 1,
+          "output": {
+            "bytes": 553,
+            "path": "generated/ct1195/outputs/control6_1_0.json",
+            "sha256": "682d92f92c188deddb66b84963a862130381399bc1d0b9f3264f9eb5c8ca3cae"
+          },
+          "prefix": [
+            0
+          ]
+        },
+        {
+          "key_count": 0,
+          "output": {
+            "bytes": 497,
+            "path": "generated/ct1195/outputs/control6_1_1.json",
+            "sha256": "cc1269783a57123088bc833694f63c89a44f8f48dbbd610698e3a1c0e8d5b699"
+          },
+          "prefix": [
+            1
+          ]
+        },
+        {
+          "key_count": 0,
+          "output": {
+            "bytes": 508,
+            "path": "generated/ct1195/outputs/control6_1_2.json",
+            "sha256": "3724111b2a03a66c5570e2ab6e592d0f9c756c89f29129414406a6d095c412a7"
+          },
+          "prefix": [
+            2
+          ]
+        },
+        {
+          "key_count": 0,
+          "output": {
+            "bytes": 497,
+            "path": "generated/ct1195/outputs/control6_2_00.json",
+            "sha256": "798031b9fdb43c5ea5128a6c670300165860f2b788aad7bebf27827f079550c3"
+          },
+          "prefix": [
+            0,
+            0
+          ]
+        },
+        {
+          "key_count": 1,
+          "output": {
+            "bytes": 545,
+            "path": "generated/ct1195/outputs/control6_2_01.json",
+            "sha256": "428be66e49e57935ecc7bc02a721d4a19128ef567c7c3b4d7996b624f45961d5"
+          },
+          "prefix": [
+            0,
+            1
+          ]
+        },
+        {
+          "key_count": 0,
+          "output": {
+            "bytes": 497,
+            "path": "generated/ct1195/outputs/control6_2_02.json",
+            "sha256": "84e7ea52d75e2e06c041657db404d57ade699a612ffc789dc4ceaf8d0fcc9a3e"
+          },
+          "prefix": [
+            0,
+            2
+          ]
+        },
+        {
+          "key_count": 0,
+          "output": {
+            "bytes": 497,
+            "path": "generated/ct1195/outputs/control6_3_010.json",
+            "sha256": "79c2c3c1438db759d0336b6b03755a079e64ca9609cf42335fb103b8f5de02c3"
+          },
+          "prefix": [
+            0,
+            1,
+            0
+          ]
+        },
+        {
+          "key_count": 0,
+          "output": {
+            "bytes": 497,
+            "path": "generated/ct1195/outputs/control6_3_011.json",
+            "sha256": "10e91cc57ff51b5e7f3f1012f431baab73df8726caed9b2162c97f4fedc21468"
+          },
+          "prefix": [
+            0,
+            1,
+            1
+          ]
+        },
+        {
+          "key_count": 1,
+          "output": {
+            "bytes": 545,
+            "path": "generated/ct1195/outputs/control6_3_012.json",
+            "sha256": "eb7e9bfa48b3703cb97cd632e44057ebdb50eb73b01b75c73bae9ac869b859c3"
+          },
+          "prefix": [
+            0,
+            1,
+            2
+          ]
+        }
+      ],
+      "case": 6,
+      "independent_bruteforce_equal": true,
+      "key_count": 1,
+      "reversed_order_equal": null,
+      "surviving_prefixes": [
+        [
+          0,
+          1,
+          2
+        ]
+      ]
+    },
+    {
+      "calls": [
+        {
+          "key_count": 1,
+          "output": {
+            "bytes": 545,
+            "path": "generated/ct1195/outputs/control7_1_0.json",
+            "sha256": "b787a8626b80167bd3817c8d9a3a8387a0f07c669c65138aeeaf3e810ccd1bc8"
+          },
+          "prefix": [
+            0
+          ]
+        },
+        {
+          "key_count": 0,
+          "output": {
+            "bytes": 495,
+            "path": "generated/ct1195/outputs/control7_1_1.json",
+            "sha256": "c0580ac1497ad4bb761189ef16e85a88b54e4d7eb12436651acc0cd4d0826749"
+          },
+          "prefix": [
+            1
+          ]
+        },
+        {
+          "key_count": 0,
+          "output": {
+            "bytes": 504,
+            "path": "generated/ct1195/outputs/control7_1_2.json",
+            "sha256": "93b45dccc390e0ad2dec3026101bc9df6eaea2f17e32ad648070c272a9e303a5"
+          },
+          "prefix": [
+            2
+          ]
+        },
+        {
+          "key_count": 0,
+          "output": {
+            "bytes": 496,
+            "path": "generated/ct1195/outputs/control7_2_00.json",
+            "sha256": "6b77018251a2db29cac74419290435e4f78944aea7391817b3cf449ab14086d4"
+          },
+          "prefix": [
+            0,
+            0
+          ]
+        },
+        {
+          "key_count": 1,
+          "output": {
+            "bytes": 545,
+            "path": "generated/ct1195/outputs/control7_2_01.json",
+            "sha256": "6405665f4149884db225de9b98b950db6eeacd46dd2e5f6dc7597a788daef348"
+          },
+          "prefix": [
+            0,
+            1
+          ]
+        },
+        {
+          "key_count": 0,
+          "output": {
+            "bytes": 495,
+            "path": "generated/ct1195/outputs/control7_2_02.json",
+            "sha256": "5dcf95a4ee0fbe2cb9757090cb7a72654e2d8fe0cd5ec58342fc79841a3d6f33"
+          },
+          "prefix": [
+            0,
+            2
+          ]
+        },
+        {
+          "key_count": 0,
+          "output": {
+            "bytes": 497,
+            "path": "generated/ct1195/outputs/control7_3_010.json",
+            "sha256": "b8be352f2839c6268d8980fe943097d7698907700030e0e37a519ee3b2cd66e2"
+          },
+          "prefix": [
+            0,
+            1,
+            0
+          ]
+        },
+        {
+          "key_count": 0,
+          "output": {
+            "bytes": 506,
+            "path": "generated/ct1195/outputs/control7_3_011.json",
+            "sha256": "e6b223b77e8b2a63ed8b7395fe4127536a0dbf56e7558784219891a5eceda05c"
+          },
+          "prefix": [
+            0,
+            1,
+            1
+          ]
+        },
+        {
+          "key_count": 1,
+          "output": {
+            "bytes": 545,
+            "path": "generated/ct1195/outputs/control7_3_012.json",
+            "sha256": "3d182d358c7dea0ea8d6c8fb346a8685851e50e469b02d71d43ae5311c30da2f"
+          },
+          "prefix": [
+            0,
+            1,
+            2
+          ]
+        }
+      ],
+      "case": 7,
+      "independent_bruteforce_equal": true,
+      "key_count": 1,
+      "reversed_order_equal": null,
+      "surviving_prefixes": [
+        [
+          0,
+          1,
+          2
+        ]
+      ]
+    },
+    {
+      "calls": [
+        {
+          "key_count": 1,
+          "output": {
+            "bytes": 545,
+            "path": "generated/ct1195/outputs/control8_1_0.json",
+            "sha256": "a0202ada1a67f4100f5cbc9529ed13b34ad178e629a61c8a8d88e82727d5620a"
+          },
+          "prefix": [
+            0
+          ]
+        },
+        {
+          "key_count": 0,
+          "output": {
+            "bytes": 506,
+            "path": "generated/ct1195/outputs/control8_1_1.json",
+            "sha256": "ac81ae1c8fa952449ca58573d73d7365abded591bbb0fb0ecbedd15e8ef40c6c"
+          },
+          "prefix": [
+            1
+          ]
+        },
+        {
+          "key_count": 0,
+          "output": {
+            "bytes": 505,
+            "path": "generated/ct1195/outputs/control8_1_2.json",
+            "sha256": "f23cb17914b6544045100ee2bed03d5746002cbd25ebe357f0923318ebf593c5"
+          },
+          "prefix": [
+            2
+          ]
+        },
+        {
+          "key_count": 0,
+          "output": {
+            "bytes": 506,
+            "path": "generated/ct1195/outputs/control8_2_00.json",
+            "sha256": "1d3fbf0b729b6126a3384d14b5b5a6437e8b9cf8f6cd28a601b73c8e9f8613a2"
+          },
+          "prefix": [
+            0,
+            0
+          ]
+        },
+        {
+          "key_count": 0,
+          "output": {
+            "bytes": 497,
+            "path": "generated/ct1195/outputs/control8_2_01.json",
+            "sha256": "22ab9a6aab3dd09e8c9e9d5a3c6d27338b8b78705532131bf78c82c560105f76"
+          },
+          "prefix": [
+            0,
+            1
+          ]
+        },
+        {
+          "key_count": 1,
+          "output": {
+            "bytes": 545,
+            "path": "generated/ct1195/outputs/control8_2_02.json",
+            "sha256": "2929afb12f95e6781665af9a5fb2e9723b06253ac21b3f3b44b99edf0f6c512d"
+          },
+          "prefix": [
+            0,
+            2
+          ]
+        },
+        {
+          "key_count": 0,
+          "output": {
+            "bytes": 506,
+            "path": "generated/ct1195/outputs/control8_3_020.json",
+            "sha256": "b34c5f3f6c577152a2262d4fa2df4af055dd177cb9dcb362e75d22d2bf723f2b"
+          },
+          "prefix": [
+            0,
+            2,
+            0
+          ]
+        },
+        {
+          "key_count": 0,
+          "output": {
+            "bytes": 496,
+            "path": "generated/ct1195/outputs/control8_3_021.json",
+            "sha256": "5e2a263c85834dc5577959b424d1b5597f18e81a81f06a44b02ee95c8f790432"
+          },
+          "prefix": [
+            0,
+            2,
+            1
+          ]
+        },
+        {
+          "key_count": 1,
+          "output": {
+            "bytes": 544,
+            "path": "generated/ct1195/outputs/control8_3_022.json",
+            "sha256": "0d876ebaefac6ed2fc12f76386bb3fd831433a76947d6dfc248a3b16744f2cb9"
+          },
+          "prefix": [
+            0,
+            2,
+            2
+          ]
+        }
+      ],
+      "case": 8,
+      "independent_bruteforce_equal": true,
+      "key_count": 1,
+      "reversed_order_equal": null,
+      "surviving_prefixes": [
+        [
+          0,
+          2,
+          2
+        ]
+      ]
+    },
+    {
+      "calls": [
+        {
+          "key_count": 0,
+          "output": {
+            "bytes": 497,
+            "path": "generated/ct1195/outputs/control9_1_0.json",
+            "sha256": "74ffd5580211631b8d0ec88d0c5493f9e2edf59538a0699ab6abb0f666e2ac87"
+          },
+          "prefix": [
+            0
+          ]
+        },
+        {
+          "key_count": 1,
+          "output": {
+            "bytes": 545,
+            "path": "generated/ct1195/outputs/control9_1_1.json",
+            "sha256": "dbc59a6a71a83d54ed11b7965f47aa605ebf4e87aab85570a734c189d9dafe25"
+          },
+          "prefix": [
+            1
+          ]
+        },
+        {
+          "key_count": 0,
+          "output": {
+            "bytes": 506,
+            "path": "generated/ct1195/outputs/control9_1_2.json",
+            "sha256": "5eec1a2d6a5a675bf8a2bc2c3e2ed85772aedd1183855f9da80046fb3dcb6050"
+          },
+          "prefix": [
+            2
+          ]
+        },
+        {
+          "key_count": 1,
+          "output": {
+            "bytes": 544,
+            "path": "generated/ct1195/outputs/control9_2_10.json",
+            "sha256": "fd6895b5307faa8228c2ea516cbb44381f6384226079c9dc04a4ff3572f21c6d"
+          },
+          "prefix": [
+            1,
+            0
+          ]
+        },
+        {
+          "key_count": 0,
+          "output": {
+            "bytes": 506,
+            "path": "generated/ct1195/outputs/control9_2_11.json",
+            "sha256": "12888531d24d54019f1cd1abeec7dbe80c22250acf9cc0e3ec919f036ce84c48"
+          },
+          "prefix": [
+            1,
+            1
+          ]
+        },
+        {
+          "key_count": 0,
+          "output": {
+            "bytes": 496,
+            "path": "generated/ct1195/outputs/control9_2_12.json",
+            "sha256": "948a479434997e1812b1ebd249f312ac2f68a99d348f8176d167821c0985e41e"
+          },
+          "prefix": [
+            1,
+            2
+          ]
+        },
+        {
+          "key_count": 0,
+          "output": {
+            "bytes": 496,
+            "path": "generated/ct1195/outputs/control9_3_100.json",
+            "sha256": "62c88cf6c5be68a4377724e0a413d3fb5d98a2eb90e3ae198783e7320bdbcf13"
+          },
+          "prefix": [
+            1,
+            0,
+            0
+          ]
+        },
+        {
+          "key_count": 0,
+          "output": {
+            "bytes": 497,
+            "path": "generated/ct1195/outputs/control9_3_101.json",
+            "sha256": "165746e64032952be9b15b02c3328ee25f2859d9d1d22ee5539f8cd34b2bc538"
+          },
+          "prefix": [
+            1,
+            0,
+            1
+          ]
+        },
+        {
+          "key_count": 1,
+          "output": {
+            "bytes": 545,
+            "path": "generated/ct1195/outputs/control9_3_102.json",
+            "sha256": "92c4af3ca10b7569456f77df4df3a681098ed9d375b3ff1f9d52992c24d7b848"
+          },
+          "prefix": [
+            1,
+            0,
+            2
+          ]
+        }
+      ],
+      "case": 9,
+      "independent_bruteforce_equal": true,
+      "key_count": 1,
+      "reversed_order_equal": null,
+      "surviving_prefixes": [
+        [
+          1,
+          0,
+          2
+        ]
+      ]
+    },
+    {
+      "calls": [
+        {
+          "key_count": 1,
+          "output": {
+            "bytes": 545,
+            "path": "generated/ct1195/outputs/control10_1_0.json",
+            "sha256": "87cac503a2ea718fb96ca675d186be7a956ab41a5be8f69fe16d6e5825706c81"
+          },
+          "prefix": [
+            0
+          ]
+        },
+        {
+          "key_count": 0,
+          "output": {
+            "bytes": 497,
+            "path": "generated/ct1195/outputs/control10_1_1.json",
+            "sha256": "9c89c2cfbdf6c22e7d40ca7e88727e383cd58219b4e9d1c12e8eebd568251126"
+          },
+          "prefix": [
+            1
+          ]
+        },
+        {
+          "key_count": 0,
+          "output": {
+            "bytes": 496,
+            "path": "generated/ct1195/outputs/control10_1_2.json",
+            "sha256": "584326a8c37caf5df5b1d9ab1033489b24ca697d8bf02d47d2ea55a87010c9ef"
+          },
+          "prefix": [
+            2
+          ]
+        },
+        {
+          "key_count": 1,
+          "output": {
+            "bytes": 545,
+            "path": "generated/ct1195/outputs/control10_2_00.json",
+            "sha256": "bfd4b05c4366c0cb79296f3feb6f205b2e05aa4be2b62275467f1d4b65a9601e"
+          },
+          "prefix": [
+            0,
+            0
+          ]
+        },
+        {
+          "key_count": 0,
+          "output": {
+            "bytes": 497,
+            "path": "generated/ct1195/outputs/control10_2_01.json",
+            "sha256": "cdf9075ada39a666a6891ecb2103dce66c98a1aeaef6bdd0d0a8d51c53983c03"
+          },
+          "prefix": [
+            0,
+            1
+          ]
+        },
+        {
+          "key_count": 0,
+          "output": {
+            "bytes": 497,
+            "path": "generated/ct1195/outputs/control10_2_02.json",
+            "sha256": "0efcd48b577ff4764bfee2a6541b3f4a61a00b489d7dfde73e78fda05560ad59"
+          },
+          "prefix": [
+            0,
+            2
+          ]
+        },
+        {
+          "key_count": 0,
+          "output": {
+            "bytes": 506,
+            "path": "generated/ct1195/outputs/control10_3_000.json",
+            "sha256": "65dae3abcaad5e6ce6184832ab799275ee18be601f143ab882785eca5381da11"
+          },
+          "prefix": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "key_count": 1,
+          "output": {
+            "bytes": 544,
+            "path": "generated/ct1195/outputs/control10_3_001.json",
+            "sha256": "6bc77200a6b60ca5e5125453bd860ce17ae7aaf8ddc5f1d8475f6d9f1ea54bc1"
+          },
+          "prefix": [
+            0,
+            0,
+            1
+          ]
+        },
+        {
+          "key_count": 0,
+          "output": {
+            "bytes": 497,
+            "path": "generated/ct1195/outputs/control10_3_002.json",
+            "sha256": "d3ca8bacba39c234584c3e0ba74c3164ee3801e4d8d90dd275d5d38221e71893"
+          },
+          "prefix": [
+            0,
+            0,
+            2
+          ]
+        }
+      ],
+      "case": 10,
+      "independent_bruteforce_equal": true,
+      "key_count": 1,
+      "reversed_order_equal": null,
+      "surviving_prefixes": [
+        [
+          0,
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "calls": [
+        {
+          "key_count": 0,
+          "output": {
+            "bytes": 497,
+            "path": "generated/ct1195/outputs/control11_1_0.json",
+            "sha256": "64eef8f6626578aa1343e2596412bbec3520cfdf87421bfad50187734a5be61f"
+          },
+          "prefix": [
+            0
+          ]
+        },
+        {
+          "key_count": 1,
+          "output": {
+            "bytes": 545,
+            "path": "generated/ct1195/outputs/control11_1_1.json",
+            "sha256": "76c2d35d365de7c75756bab5c51f372026bd57e5f14ac6f8d3983330010b246b"
+          },
+          "prefix": [
+            1
+          ]
+        },
+        {
+          "key_count": 0,
+          "output": {
+            "bytes": 504,
+            "path": "generated/ct1195/outputs/control11_1_2.json",
+            "sha256": "c50d979dbc8ac725d50578565c1d99bb82288a279cefe97cf1c40de85f539249"
+          },
+          "prefix": [
+            2
+          ]
+        },
+        {
+          "key_count": 0,
+          "output": {
+            "bytes": 496,
+            "path": "generated/ct1195/outputs/control11_2_10.json",
+            "sha256": "9ab90aa4b22c92e6631b3b12e15dea7765dd4efc74f9bb0101742f0cfcfc7f77"
+          },
+          "prefix": [
+            1,
+            0
+          ]
+        },
+        {
+          "key_count": 0,
+          "output": {
+            "bytes": 506,
+            "path": "generated/ct1195/outputs/control11_2_11.json",
+            "sha256": "5a2ff1cf6e9bcc312e92b8b4a030ab3ec0d06476de9f54d1462b705924799c1c"
+          },
+          "prefix": [
+            1,
+            1
+          ]
+        },
+        {
+          "key_count": 1,
+          "output": {
+            "bytes": 545,
+            "path": "generated/ct1195/outputs/control11_2_12.json",
+            "sha256": "45bcd1336cc5cca67be754bb8e9af93ad53fcc2564d04fa568a2894a88c4f838"
+          },
+          "prefix": [
+            1,
+            2
+          ]
+        },
+        {
+          "key_count": 0,
+          "output": {
+            "bytes": 497,
+            "path": "generated/ct1195/outputs/control11_3_120.json",
+            "sha256": "2b9dea6b07cc24710efa93640c394b05e17bd4d543b34700ff95b96bc46c97b1"
+          },
+          "prefix": [
+            1,
+            2,
+            0
+          ]
+        },
+        {
+          "key_count": 0,
+          "output": {
+            "bytes": 506,
+            "path": "generated/ct1195/outputs/control11_3_121.json",
+            "sha256": "cabd0d06ed10c16e14316b8ace79faf5ae54cf4b44816eaf2992aed6700898c5"
+          },
+          "prefix": [
+            1,
+            2,
+            1
+          ]
+        },
+        {
+          "key_count": 1,
+          "output": {
+            "bytes": 545,
+            "path": "generated/ct1195/outputs/control11_3_122.json",
+            "sha256": "5497e6d9cc6e88bb618a27992dc40fb51034db5b629806859122f769605411db"
+          },
+          "prefix": [
+            1,
+            2,
+            2
+          ]
+        }
+      ],
+      "case": 11,
+      "independent_bruteforce_equal": true,
+      "key_count": 1,
+      "reversed_order_equal": null,
+      "surviving_prefixes": [
+        [
+          1,
+          2,
+          2
+        ]
+      ]
+    }
+  ],
+  "status": "PASS",
+  "true_G12": {
+    "grade": {
+      "correct": 1027,
+      "exact": true,
+      "exact_reencryption": true,
+      "residual_equivalence_certified": true,
+      "success": true
+    },
+    "physical_replay": true,
+    "result": {
+      "deepest_body_positions": [
+        49,
+        49,
+        49,
+        49,
+        49,
+        49,
+        49,
+        49,
+        49,
+        49,
+        53,
+        68,
+        52,
+        87,
+        74,
+        69,
+        70,
+        64
+      ],
+      "exact_reencryption": true,
+      "first_death_bracket": [
+        1,
+        1028
+      ],
+      "first_death_cell": null,
+      "hall_calls": 4083,
+      "hybrid_buckets": 0,
+      "hybrid_capped_buckets": 0,
+      "independent_reencryption": true,
+      "invalid_leaf_namings": 0,
+      "join_checks": 18,
+      "join_rejections": 0,
+      "lookahead_nodes": 1009,
+      "max_depth": 1027,
+      "max_h_fixed": 25,
+      "max_singleton_cells": 1027,
+      "memo_hits": 0,
+      "monitor": {
+        "cap_seconds": 60.0,
+        "command": [
+          "/Users/vycdev/eyeloop/venv/bin/python",
+          "/Users/vycdev/code/NoitaEyePuzzle/scripts/ct1195_driver.py",
+          "/Users/vycdev/code/NoitaEyePuzzle/generated/ct1195/inputs/true_G12.json",
+          "/Users/vycdev/code/NoitaEyePuzzle/generated/ct1195/outputs/true_G12.json"
+        ],
+        "last_errno": 0,
+        "log": {
+          "bytes": 631,
+          "path": "generated/ct1195/logs/true_G12_0.log",
+          "sha256": "33d7bed12d8741cba37854b16ebc138cc6d5dff832e75a701f08f32c612170b9"
+        },
+        "max_consecutive_faults": 0,
+        "memory_cap_bytes": 6442450944,
+        "peak_rss_bytes": 33767424,
+        "queue_wait_seconds": 0.0,
+        "reaped": true,
+        "reason": "EXIT",
+        "returncode": 0,
+        "seconds": 14.510932124976534,
+        "self_report": null,
+        "successful_libproc_samples": 36,
+        "supervisor_returncode": 0,
+        "tag": "true_G12",
+        "wait4_rss_bytes": 3096576,
+        "wait4_ru_maxrss": 3096576
+      },
+      "nodes": 1029,
+      "output": {
+        "bytes": 3667,
+        "path": "generated/ct1195/outputs/true_G12.json",
+        "sha256": "86bc2d3012237f0377d055b62c855afa9b244ec1eed9ed5efcbd4f9610d8e075"
+      },
+      "phase_calls": 2046,
+      "phase_cells": 2101242,
+      "phase_rounds": 2046,
+      "phase_seconds": 12.247556188,
+      "root_singleton_cells": 3,
+      "seconds": 12.327001292,
+      "singleton_cells": 1027,
+      "solved_horizon": 1027,
+      "status": "SAT",
+      "trace": []
+    }
+  }
+}
