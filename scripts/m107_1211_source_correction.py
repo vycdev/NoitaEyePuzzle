@@ -1,0 +1,11 @@
+"""Cross-provider title correction before any natural-language plant."""
+from m107_1211_sources_prepare import *
+def main():
+ clock('source_crossprovider_correction');res=read(R/'RESERVATIONS1211.json');old=read(R/'SOURCES1211.json');meta=(G/'reservation_metadata.txt').read_text();books=[b for b in old['books']if b['book']not in('RB:taiteenhi','RB:kanootissa','RB:skpikakuvi')];replacements=[('aura/1880','pilot'),('aura-1905','calibration'),('radio/1924','panel')];attempts=[]
+ for w,role in replacements:
+  e=dict(book='RB:'+w,language='FI',role=role,url='https://runeberg.org/'+w+'/');assert w not in meta
+  res['selected'].append(e);res['updated_utc']=utc();dump('RESERVATIONS1211',res)
+  stem=w.replace('/','_');ip=G/f'books/{stem}.index.html';raw=G/f'books/{stem}.raw.txt';s=get(e['url'],ip);title=html.unescape(re.search('<title>(.*?)</title>',s,re.S)[1]);txt=get('https://runeberg.org/download.pl?mode=ocrtext&work='+w,raw);assert len(txt)>10000 and '<html'not in txt[:500].lower(),(w,len(txt));body=G/f'books/{stem}.body.txt';body.write_text(html.unescape(re.sub('<[^>]+>',' ',txt)));books.append(e|dict(title=title,index=pin(ip),raw=pin(raw),body=pin(body)));print(w,role,len(txt),flush=True)
+ dump('SOURCE_CORRECTION1211',dict(utc=utc(),reason='Provider title typo made literal title-only matching insufficient. Runeberg taiteenhi matches PG Suomalaisen taiteen historia; kanootissa matches PG Kesämatkoilla kanootissa. Conservative exclusion also removes skpikakuvi with PG title-prefix overlap.',removed=['RB:taiteenhi','RB:kanootissa','RB:skpikakuvi'],replacement_roles=replacements,natural_plants_before_correction=0,stage0_qualification='Role reservations were provisional and title validation incomplete before Stage1 iid host controls. Source-free finite necessity controls are unaffected; no natural admission/pilot/gate credit precedes correction.',original_sources=pin(R/'SOURCES1211.json')))
+ dump('SOURCES1211',dict(utc=utc(),status='VALIDATED',books=books,attempts=old['attempts'],source_law=old['source_law'],all_roles_fresh=True,crossprovider_correction=pin(R/'SOURCE_CORRECTION1211.json')));checkpoint('source provider-title correction before first natural plant')
+if __name__=='__main__':main()
