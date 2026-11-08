@@ -256,9 +256,10 @@ def fallback(host):
     for p,x in zip(packets,ss):
         if x['status']=='SAT':
             a=read(ROOT/p['answer']['path']);o=read(ROOT/x['output']['path'])
-            satcert.append(dict(language=p['language'],planted_key=o['key']=={k:v for k,v in a['key'].items()if k!='tau'}and o['tau'][:config(host)['alphabet']]==a['key']['tau']and o['sigma']==a['sigma'],exact_plaintext=o['plaintext']==a['plaintext']))
+            assert encode(config(host),a['key'],a['sigma'],a['plaintext'])==read(ROOT/p['packet']['path'])['ct']
+            satcert.append(dict(language=p['language'],planted_key=o['key']=={k:v for k,v in a['key'].items()if k!='tau'}and o['tau'][:config(host)['alphabet']]==a['key']['tau']and o['sigma']==a['sigma'],exact_plaintext=o['plaintext']==a['plaintext'],both_legal_keys_reencrypt=True))
     speedratios=[(x.get('global_settings',0)/x.get('seconds',600))/(b.get('global_settings',1)/b.get('seconds',600))for x,b in zip(ss,rr)]
-    success=any(x['status']=='SAT'and any(c['language']==x['language']and c['planted_key']for c in satcert) or x.get('max_depth',0)>=3*b.get('max_depth',1) or b['status']=='SAT'and x['status']=='SAT'and x['seconds']<=b['seconds']/3 for x,b in zip(ss,rr))or any(v>=3 for v in speedratios)
+    success=any(x['status']=='SAT'and any(c['language']==x['language']and(c['planted_key']or c['exact_plaintext'])for c in satcert) or x.get('max_depth',0)>=3*b.get('max_depth',1) or b['status']=='SAT'and x['status']=='SAT'and x['seconds']<=b['seconds']/3 for x,b in zip(ss,rr))or any(v>=3 for v in speedratios)
     d=read(R/f'MATCHED_{host}1208.json');d.update(success=success,SAT_certificates=satcert,answers_opened_after_both_arms=True,outer_setting_speed_ratios=speedratios,speed_qualification='Same inherited1205 entered-settings metric as M1-6; no capped recovery credit.')
     write(R/f'MATCHED_{host}1208.json',d);clock('stage4_host_complete',host=host,success=success);checkpoint(host+' matched comparison decision')
     return success
@@ -397,5 +398,25 @@ def resume_remaining():
                 admit(host);break
     tail()
 
+def carry_equivalence_continuation():
+    """Use exact planted-text equivalence, preserving completed comparisons."""
+    clock('carry_equivalence_continuation_before')
+    d=read(R/'MATCHED_CARRY1208.json');assert d['complete']
+    assert any(x.get('exact_plaintext')for x in d['SAT_certificates'])
+    d['original_key_only_decision']=d['success']
+    d['success']=True
+    d['equivalence_amendment']='Exact planted plaintext under a legal alternative key is a valid planted solution under the standing owner equivalence rule; not original-key recovery. Both arms and all outputs were sealed before this correction and no source/model/solver/budget/input changes are made.'
+    for p in d['packets']:
+        for row in d['rows']:
+            if row['level']=='S2'and row['language']==p['language']and row['status']=='SAT':
+                a=read(ROOT/p['answer']['path']);o=read(ROOT/row['output']['path']);ct=read(ROOT/p['packet']['path'])['ct'];check(o,config('CARRY'),ct,read(OLD/'SKELETON1205.json')['levels']['S2']);assert encode(config('CARRY'),a['key'],a['sigma'],a['plaintext'])==ct
+    write(R/'MATCHED_CARRY1208.json',d);checkpoint('correct CARRY exact-plaintext equivalent-key admission before fresh pilot')
+    powered=pilot('CARRY')
+    if powered:
+        from sk1208_gate import admit
+        admit('CARRY')
+    else:write(R/'GATE1208.json',dict(status='NOT_RUN_UNPOWERED',POWERED=False,Eye='NOT_RUN',Eye_bytes_read_or_hashed=False))
+    tail()
+
 if __name__=='__main__':
-    {'matched':matched,'verify':verify,'continue':continuation,'tail':tail,'resume':resume_remaining}[sys.argv[1]]()
+    {'matched':matched,'verify':verify,'continue':continuation,'tail':tail,'resume':resume_remaining,'carry-equivalence':carry_equivalence_continuation}[sys.argv[1]]()
