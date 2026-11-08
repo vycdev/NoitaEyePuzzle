@@ -1,0 +1,237 @@
+{
+  "Eye_bytes_read": false,
+  "passing": [
+    "PFXCOUNT7"
+  ],
+  "rows": [
+    {
+      "answer_pin": {
+        "bytes": 21249,
+        "path": "generated/m106_1204/answers/control_PFXCOUNT7.json",
+        "sha256": "13f32690a83b5663e05b254bc10ad1093ec292e69d7f53d30e96952d5563861b"
+      },
+      "faults": [
+        {
+          "independent_proof": "Both bodies reset atBOS, same source letter and same AF key force the same pre-naming site; two different glyphs cannot name one site under a bijection.",
+          "status": "UNSAT"
+        },
+        {
+          "independent_proof": "Both bodies reset atBOS. Distinct source letters map to distinct AFsites and bijective rank entries, so one glyph cannot have both sites as its inverse naming.",
+          "status": "UNSAT"
+        }
+      ],
+      "finite": {
+        "all_finite_keys_classified": true,
+        "cases": [
+          {
+            "case": 0,
+            "cells": 4,
+            "complete_keys": 8,
+            "cross49": false,
+            "enumerated_tuples": 32,
+            "equal": true,
+            "identity_text_keys": 2,
+            "other_finite_trace_keys": 6
+          },
+          {
+            "case": 1,
+            "cells": 4,
+            "complete_keys": 32,
+            "cross49": false,
+            "enumerated_tuples": 162,
+            "equal": true,
+            "identity_text_keys": 2,
+            "other_finite_trace_keys": 30
+          },
+          {
+            "case": 2,
+            "cells": 4,
+            "complete_keys": 8,
+            "cross49": false,
+            "enumerated_tuples": 32,
+            "equal": true,
+            "identity_text_keys": 2,
+            "other_finite_trace_keys": 6
+          },
+          {
+            "case": 3,
+            "cells": 4,
+            "complete_keys": 10,
+            "cross49": false,
+            "enumerated_tuples": 162,
+            "equal": true,
+            "identity_text_keys": 1,
+            "other_finite_trace_keys": 9
+          },
+          {
+            "case": 4,
+            "cells": 4,
+            "complete_keys": 8,
+            "cross49": false,
+            "enumerated_tuples": 32,
+            "equal": true,
+            "identity_text_keys": 2,
+            "other_finite_trace_keys": 6
+          },
+          {
+            "case": 5,
+            "cells": 4,
+            "complete_keys": 5,
+            "cross49": false,
+            "enumerated_tuples": 162,
+            "equal": true,
+            "identity_text_keys": 1,
+            "other_finite_trace_keys": 4
+          },
+          {
+            "case": 6,
+            "cells": 122,
+            "complete_keys": 1,
+            "cross49": true,
+            "enumerated_tuples": 32,
+            "equal": true,
+            "identity_text_keys": 1,
+            "other_finite_trace_keys": 0
+          },
+          {
+            "case": 7,
+            "cells": 122,
+            "complete_keys": 1,
+            "cross49": true,
+            "enumerated_tuples": 162,
+            "equal": true,
+            "identity_text_keys": 1,
+            "other_finite_trace_keys": 0
+          },
+          {
+            "case": 8,
+            "cells": 122,
+            "complete_keys": 1,
+            "cross49": true,
+            "enumerated_tuples": 32,
+            "equal": true,
+            "identity_text_keys": 1,
+            "other_finite_trace_keys": 0
+          },
+          {
+            "case": 9,
+            "cells": 122,
+            "complete_keys": 1,
+            "cross49": true,
+            "enumerated_tuples": 162,
+            "equal": true,
+            "identity_text_keys": 1,
+            "other_finite_trace_keys": 0
+          },
+          {
+            "case": 10,
+            "cells": 122,
+            "complete_keys": 1,
+            "cross49": true,
+            "enumerated_tuples": 32,
+            "equal": true,
+            "identity_text_keys": 1,
+            "other_finite_trace_keys": 0
+          },
+          {
+            "case": 11,
+            "cells": 122,
+            "complete_keys": 1,
+            "cross49": true,
+            "enumerated_tuples": 162,
+            "equal": true,
+            "identity_text_keys": 1,
+            "other_finite_trace_keys": 0
+          }
+        ],
+        "injectivity_mutant_caught": true,
+        "oracle_literal_rank": true,
+        "status": "PASS",
+        "unused_naming_completions_quotiented": true
+      },
+      "fullkey": {
+        "accuracy": 1.0,
+        "correct": 1027,
+        "equivalence_certified": true,
+        "exact_reencryption": true,
+        "gate_success": true,
+        "residuals": 0,
+        "seconds": 0.618335333,
+        "status": "SAT",
+        "total": 1027
+      },
+      "mutants": [
+        {
+          "body": 0,
+          "cell": 0,
+          "kind": "ciphertext_corruption",
+          "status": "UNSAT"
+        },
+        {
+          "body": 0,
+          "cell": 23,
+          "kind": "ciphertext_corruption",
+          "status": "UNSAT"
+        },
+        {
+          "body": 1,
+          "cell": 28,
+          "kind": "ciphertext_corruption",
+          "status": "UNSAT"
+        },
+        {
+          "body": 2,
+          "cell": 36,
+          "kind": "ciphertext_corruption",
+          "status": "UNSAT"
+        },
+        {
+          "body": 3,
+          "cell": 49,
+          "kind": "ciphertext_corruption",
+          "status": "UNSAT"
+        },
+        {
+          "body": 8,
+          "cell": 60,
+          "kind": "ciphertext_corruption",
+          "status": "UNSAT"
+        },
+        {
+          "fullkey_and_plaintext_sensitive": true,
+          "kind": "remove_state",
+          "status": "UNSAT"
+        },
+        {
+          "fullkey_and_plaintext_sensitive": true,
+          "kind": "continue_after23",
+          "status": "UNSAT"
+        }
+      ],
+      "name": "PFXCOUNT7",
+      "seconds": 10.470779249968473,
+      "status": "PASS",
+      "symmetry": {
+        "all_keys": 77,
+        "all_keys_classified_and_literal_reencrypted": true,
+        "complete_normalized_keysets": 12,
+        "cross49_cases": 6,
+        "global_reflection_audit": {
+          "body": 0,
+          "first_cell": 1,
+          "legal": false,
+          "reachable_pairs_checked": 1,
+          "reason": "Fixed numeric clock detents disagree under alphabet reflection"
+        },
+        "identity_text_keys": 16,
+        "other_finite_trace_keys": 61,
+        "scope": "All reduced paid AFshift0/1tuples, allowed tau values and all unknown active-letter strings; observed inverse naming maps complete, unused naming completions quotiented. Finite-trace alternatives are reported, never promoted to universal transforms or discarded. S1199scores only globally proved transforms. Full27-letter reflection check rules out the inherited unsupported reflection.",
+        "selector_members": [
+          "identity"
+        ],
+        "status": "PASS"
+      }
+    }
+  ],
+  "utc": "2026-11-08T18:30:32.020306+00:00"
+}
