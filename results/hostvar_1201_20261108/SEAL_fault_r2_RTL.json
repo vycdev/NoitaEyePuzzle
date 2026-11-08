@@ -1,0 +1,42 @@
+{
+  "input": {
+    "bytes": 3859,
+    "path": "generated/hv1201/inputs/fault_r2_RTL.json",
+    "sha256": "723a515f3a906928e23521c879d73194a4a259fb0ed4fc1f04b62599b341b7d3"
+  },
+  "monitor": {
+    "cap_seconds": 30.0,
+    "command": [
+      "/Users/vycdev/eyeloop/venv/bin/python",
+      "scripts/hv1201_independent.py",
+      "/Users/vycdev/code/NoitaEyePuzzle/generated/hv1201/inputs/fault_r2_RTL.json",
+      "/Users/vycdev/code/NoitaEyePuzzle/generated/hv1201/outputs/fault_r2_RTL.json"
+    ],
+    "injected_ESRCH_preflight": false,
+    "last_errno": 0,
+    "log": {
+      "bytes": 645,
+      "path": "generated/hv1201/logs/fault_r2_RTL.log",
+      "sha256": "462fe8aae67ed83d9447ce901a2f973a67b2b21581a9da7f6cb1e9ccaa9e91d4"
+    },
+    "max_consecutive_faults": 0,
+    "memory_cap_bytes": 6442450944,
+    "peak_rss_bytes": 96288768,
+    "queue_wait_seconds": 0.0,
+    "reaped": true,
+    "reason": "EXIT",
+    "returncode": 0,
+    "seconds": 1.662631833984051,
+    "self_report": null,
+    "successful_libproc_samples": 5,
+    "tag": "fault_r2_RTL",
+    "wait4_rss_bytes": 96288768,
+    "wait4_ru_maxrss": 96288768
+  },
+  "output": {
+    "bytes": 215,
+    "path": "generated/hv1201/outputs/fault_r2_RTL.json",
+    "sha256": "320fda508930d31e31e426216507c103ab6c38fc6df3dd0d4e9b6d466cd159bf"
+  },
+  "outputs_sealed_before_grading": true
+}
