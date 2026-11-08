@@ -8,12 +8,13 @@ def plants():
   # Packet ciphertext only; no historical answer/output is opened.
   ct=read(p)['ct'];jobs.append((dict(config=config(),ct=ct),1800,f'ind_gate_{i}'))
  oo=batch(jobs)
- for o,(spec,cap,tag)in zip(oo,jobs):check(o,config(),spec['ct'])
+ for o,(spec,cap,tag)in zip(oo,jobs):
+  assert o['status']in('SAT','CAPPED'),o;check(o,config(),spec['ct'])
  write(R/'INDEPENDENT_PLANTS1201.json',dict(rows=[{k:v for k,v in o.items()if k not in('key','sigma','tau','plaintext')}for o in oo],key_reencrypts=[o['status']=='SAT'for o in oo],scope='Two sealed1199 English gate ciphertext packets only; no1199 plaintext answer or output read. Caps are UNKNOWN, not failed controls.'))
  checkpoint('stage1 reduced checks and independent1199 plant controls')
 def freeze():
  clock('FREEZE1201A');assert read(R/'CONTROLS_BASE1201.json')['status']=='PASS';assert (R/'INDEPENDENT_PLANTS1201.json').exists()
- f=dict(model=config(),cap_each=1800,code=[pin(ROOT/'scripts'/s)for s in('hv1201_independent.py','hv1201_model.py','hv1201_harness.py','hv1201_limit.py')],packet_source=read(ROOT/'results/rgate_1199_20261108/FREEZE1199.json')['Eye_route']['packet_source'],expected_sha256=SHA,parents=[1201300000+i for i in range(5)],null_builder='Owned copy of1196/1199 structural parent builder with pure definitions and owned native library.',readability_sha256=RULE,unexamined='Independent finite-domain M1-3 Eye legality; agrees iff UNSAT, disagrees iff legal SAT, otherwise CAPPED. Tail original-engine first-death comparison against four parents.',prior='All9 public opening/copy/mask facts and published1199 UNSAT are known. No held-out claim.',Eye_bytes_read=False,synthetic_controls=pin(R/'CONTROLS_BASE1201.json'),plant_controls=pin(R/'INDEPENDENT_PLANTS1201.json'))
+ f=dict(model=config(),cap_each=1800,code=[pin(ROOT/'scripts'/s)for s in('hv1201_independent.py','hv1201_model.py','hv1201_harness.py','hv1201_limit.py','hv1201_null.py')],packet_source=read(ROOT/'results/rgate_1199_20261108/FREEZE1199.json')['Eye_route']['packet_source'],expected_sha256=SHA,parents=[1201300000+i for i in range(5)],null_builder='Owned copy of1196/1199 structural parent builder with pure definitions and owned native library.',readability_sha256=RULE,unexamined='Independent finite-domain M1-3 Eye legality; agrees iff UNSAT, disagrees iff legal SAT, otherwise CAPPED. Tail original-engine first-death comparison against four parents.',prior='All9 public opening/copy/mask facts and published1199 UNSAT are known. No held-out claim.',Eye_bytes_read=False,synthetic_controls=pin(R/'CONTROLS_BASE1201.json'),plant_controls=pin(R/'INDEPENDENT_PLANTS1201.json'))
  write(R/'FREEZE1201A.json',f);checkpoint('FREEZE1201A independent Eye legality and parent before Eye bytes')
  write(G/'pinned/FREEZE1201A_COMMIT.json',dict(commit=subprocess.check_output(['git','rev-parse','HEAD'],text=True).strip(),freeze=pin(R/'FREEZE1201A.json')))
 def eye():

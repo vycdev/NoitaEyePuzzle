@@ -32,7 +32,8 @@ def controls(variant='BASE',native=True):
   if native:assert canon(expected)==canon(nativekeys),(variant,z,expected,nativekeys)
   summ.append(dict(case=z,cells=2*n,cross49=n>49,complete_legal_keys=len(expected),brute_CP_equal=True,native_equal=native))
  # Same phase and letter cannot have two different fixed glyphs.
- fault=dict(config=cc,ct=[[ct[0][0]],[ct[0][0]^1]],supplied=k,tau=k['tau'],sigma=s,crib=[[pt[0][0]],[pt[0][0]]])
+ fg=encode(cc,k,s,[[0]])[0][0]
+ fault=dict(config=cc,ct=[[fg^1]],supplied=k,tau=k['tau'],sigma=s,crib=[[0]])
  o=call(fault,30,f'fault_{variant}');assert o['status']=='UNSAT',o
  write(R/f'CONTROLS_{variant}1201.json',dict(status='PASS',rows=summ,proved_UNSAT_fault=True,reduced_scope='Fixed naming and AF mechanics; all9 tau pairs on two active letters, other tau fixed. Complete finite key sets, not full-family uniqueness.'))
  return summ

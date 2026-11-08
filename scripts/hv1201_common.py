@@ -33,5 +33,5 @@ def checkpoint(label):
  subprocess.run(['git','-c','pack.threads=1','commit','-m','HOSTVAR1201: '+label],check=True)
  for _ in range(20):
   if subprocess.run(['git','-c','pack.threads=1','push','origin','main']).returncode==0:return
-  subprocess.run(['git','-c','pack.threads=1','pull','--rebase','origin','main'],check=True)
+  subprocess.run(['git','-c','pack.threads=1','pull','--rebase','--autostash','origin','main'],check=True)
  raise RuntimeError('Push retries exhausted')
