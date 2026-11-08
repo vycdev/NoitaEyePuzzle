@@ -20,3 +20,11 @@ def score(pt):
     a=features(pt);b=independent_features(pt)
     assert all(abs(a[k]-b[k])<1e-7 for k in a)
     return a
+
+def prepare():
+ (G/'assets').mkdir(exist_ok=True)
+ rows=[]
+ for n in ['TRAIN11.txt','TRAIN84.txt','lm27.npy']:
+  src=ROOT/'generated/m105_1200/assets'/n;dst=G/'assets'/n;shutil.copyfile(src,dst);assert pin(src)['sha256']==pin(dst)['sha256'];rows.append(dict(source=pin(src),copy=pin(dst)))
+ old=read(ROOT/'results/free_select_1076_20261105/SCORER1076.json');assert pin(G/'assets/lm27.npy')['sha256']==old['table']['sha256']
+ dump('READABILITY1203',dict(rule_sha256=RULE,table=pin(G/'assets/lm27.npy'),assets=rows,report_only=True,unchanged_implementation=pin(ROOT/'scripts/m74g_1014_v3.py')))

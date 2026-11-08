@@ -6,7 +6,7 @@ defs(ROOT/'scripts/rt1065_screen.py',{'independent_detect'},globals())
 defs(ROOT/'scripts/cm1164_inputs.py',{'pattern'},globals())
 def parent_null(parent,seed):
  hits=independent_detect(parent);fixed=[set(range(max(opening(min(i,j),max(i,j)) for j in range(9) if j!=i)+1)) for i in range(9)]
- for i in (0,1):fixed[i].update(range(49))
+ for i in range(9):fixed[i].update(range(49))
  for h in hits:
   for b,s in ((h['i'],h['s']),(h['j'],h['u'])):fixed[b].update(range(max(0,s-1),min(len(parent[b]),s+h['n']+1)))
  runs=[]

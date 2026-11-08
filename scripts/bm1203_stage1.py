@@ -40,7 +40,7 @@ def separation(cfg):
  pat=min(diff);return dict(status='PASS',candidate_patterns=len(sets[cfg['base_name']]),PROUHET_patterns=len(sets['PROUHET13']),candidate_only=len(diff),witness=witness[cfg['base_name'],pat],PROUHET_solutions=0,keys_per_model=len(keys)*len(texts),source_labels=[0,1],given='P13,rank0,u1,power1,c0,offset0; arbitrary common glyph naming; all2^8texts,3^2tau',not_mere_active_letter_renaming=True,scope='Complete reduced finite puzzle, including active-source swaps; not a theorem excluding every full AF global-coordinate gauge.')
 def structural(cfg):
  key,sig=draw(1203107000,cfg);key.update(period=13,rank=0,multiplier=1,power=1,shift=0,offsets=[0]*9,tau=[0]*27)
- banks=[rankperm(cfg['base_name'],t%13)[:27]for t in range(49)]
+ banks=[[rankperm(cfg['base_name'],t%13)[a+1]for a in range(27)]for t in range(49)]
  found=None
  for t in range(48):
   both=set(banks[t])&set(banks[t+1])

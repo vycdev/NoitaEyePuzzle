@@ -19,7 +19,7 @@ def plant(cfg,seed,lang,book,tag):
  m=dict(answer=pin(ap),packet=pin(ip),seed=seed,book=book,language=lang,config_sha256=cfgsha);write(mp,m);return m
 def frozen():
  passing=read(R/'CONTROLS1203.json')['passing'];ds={d['name']:d for d in designs()}
- dump('PILOT_FREEZE1203',dict(order=passing,designs=[ds[n]for n in passing],cap_seconds=1800,languages=['EN','FI'],books=[521,13919],seeds={n:[1203300000+100*i,1203300001+100*i]for i,n in enumerate(passing)},rule='2/2 after fixed S1203 at least1007/1027, every residual certified by both legal full reencrypting witnesses; no gate credit. SAT is selected only after raw output seal. Capped call UNKNOWN, unsuccessful for pilot. Known planted ciphertext UNSAT is a failed control.',engine=pin(ENGINE),selector=pin(R/'SELECTOR1203.json'),Eye_bytes_opened=False))
+ dump('PILOT_FREEZE1203',dict(order=passing,designs=[ds[n]for n in passing],cap_seconds=1800,languages=['EN','FI'],books=[140,13768],seeds={n:[1203300000+100*i,1203300001+100*i]for i,n in enumerate(passing)},rule='2/2 after fixed S1203 at least1007/1027, every residual certified by both legal full reencrypting witnesses; no gate credit. SAT is selected only after raw output seal. Capped call UNKNOWN, unsuccessful for pilot. Known planted ciphertext UNSAT is a failed control.',engine=pin(ENGINE),selector=pin(R/'SELECTOR1203.json'),Eye_bytes_opened=False))
 def pilot_one(name,pair_deadline=None):
  f=read(R/'PILOT_FREEZE1203.json');cfg=next(d for d in f['designs']if d['name']==name);rows=read(R/'PILOT1203.json').get('rows',[])if(R/'PILOT1203.json').exists()else[]
  if any(r['name']==name and r.get('complete')for r in rows):return

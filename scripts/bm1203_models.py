@@ -33,11 +33,6 @@ def rankperm(name,h):
  order=sorted(range(83),key=lambda x:score_tuple(name,h,x));out=[0]*83
  for r,x in enumerate(order):out[x]=r
  return tuple(out)
-@lru_cache(None)
-def chart(b):
- e=2*b+1
- while math.gcd(e,82)!=1:e+=1
- return [((pow((x+3*b)%83,e,83)+b*b)%83)if b else x for x in range(83)]
 def inactive(cfg,t):return t==0
 def designs():
  base=read(ROOT/'results/letterphase_1180_20261107/DECODER_FREEZE1180.json')['model'];out=[]
