@@ -91,7 +91,7 @@ def call(spec,cap,tag):
  seal=dict(input=pin(ip),output=pin(op) if op.exists() else None,monitor=mon,utc=dt.datetime.now(dt.timezone.utc).isoformat(),sealed_before_grading=True)
  if cached:seal=sealed
  else:write(G/f'seals/SEAL_{tag}.json',seal)
- index=R/f'SEAL_INDEX1195_{len(list((G/"outputs").glob("*.json")))//500:03d}.jsonl'
+ index=R/f'SEAL_INDEX1195_{len(list((G/"seals").glob("SEAL_*.json")))//500:03d}.jsonl'
  with index.open('a') as f:
   if not cached:f.write(json.dumps(dict(tag=tag,input=seal['input'],output=seal['output'],status_monitor=mon['reason'],seconds=mon['seconds'],seal=pin(G/f'seals/SEAL_{tag}.json')),sort_keys=True)+'\n')
  o=read(op) if op.exists() and mon['reason']=='EXIT' else dict(status='CAPPED',external_cap=True)

@@ -14,11 +14,11 @@ def main():
    rows.append(pin(p))
  bp=G/'BULK_MANIFEST1195.json';write(bp,dict(files=rows,as_of=dt.datetime.now(dt.timezone.utc).isoformat(),excludes='This manifest itself and active closeout log; subsequent administrative closeout receipts are separately committed.'))
  write(R/'GENERATED_MANIFEST1195.json',dict(bulk=pin(bp),files=len(rows),bytes=sum(p['bytes'] for p in rows),owned_root=str(G.relative_to(ROOT)),inputs='Only named pins, reserved public books, exposed1188development and after FREEZE1195 the one pinned public Eye packet. nf1192/pp1191 generated data read-only.',regeneration='In a fresh writable checkout with the named historical inputs: ct1195_stage0.py; ct1195_controls.py; ct1195_run.py. The source-change receipt documents Runeberg reference books. Exact replay in this checkout: ct1195_audit.py. Historical outputs are never overwritten.'))
- monitors=[json.loads(l) for l in (G/'CHILDREN1195.jsonl').read_text().splitlines()];stats=dict(calls=len(monitors),reasons=dict(collections.Counter(m['reason'] for m in monitors)),all_reaped=all(m['reaped'] for m in monitors),peak_rss_MiB=max(m['peak_rss_bytes'] for m in monitors)/2**20,max_consecutive_monitor_faults=max(m['max_consecutive_faults'] for m in monitors))
+ monitors=[json.loads(l) for base in (G,R) if (base/'CHILDREN1195.jsonl').exists() for l in (base/'CHILDREN1195.jsonl').read_text().splitlines()];stats=dict(calls=len(monitors),reasons=dict(collections.Counter(m['reason'] for m in monitors)),all_reaped=all(m['reaped'] for m in monitors),peak_rss_MiB=max(m['peak_rss_bytes'] for m in monitors)/2**20,max_consecutive_monitor_faults=max(m['max_consecutive_faults'] for m in monitors))
  write(R/'SUPERVISOR1195.json',stats)
  readable=bool(menu.get('readable') or census.get('readable'));frontiers=[]
  for q in pilot.get('rows',[]):
-  frontiers.append(f"{q['kind']}{q['case']}: "+', '.join(f"d{l['depth']}={l['nonrefuted_evaluated']} ({l['UNSAT']} UNSAT/{l['SAT']} SAT/{l['CAPPED']} caps; retained {l['retained_frontier']}; unrun {l['unrun']})" for l in q['state']['levels']))
+  frontiers.append(f"{q['kind']}{q['case']}: "+', '.join(f"d{l['depth']}={l['nonrefuted_evaluated']} ({l['UNSAT']} UNSAT/{l['SAT']} SAT/{l['CAPPED']} caps; retained {l['retained_frontier']}; unrun {l['unrun']}; median/max {l['median_seconds']}/{l['max_seconds']}s; true unrefuted/retained {l['true_not_proved_dead']}/{l['true_retained']})" for l in q['state']['levels']))
  ctables=[]
  for c in census.get('cases',[]):
   for l in c['levels']:ctables.append(f"|{c['tag']}|{l['depth']}|{l['evaluated']}/{l['expanded_prefixes']}|{l['UNSAT']}|{l['SAT']}|{l['CAPPED']}|{l['unrun']}|{l['legal_prefix_bounds']}|{l['RESOLVED']}|")
@@ -27,13 +27,13 @@ def main():
 
 **{'Readable Eye text appeared.' if readable else 'No readable Eye text appeared.'}** Controls **{control.get('status')}**. No-hint tree pilot **{pilot.get('status')}**, full SATs **{pilot.get('plant_full_SATs')}/2**. Fresh whole-tree gate **{gate.get('status')}**. Eye census **{census.get('label')}**; literal menu **{menu.get('status')}**.
 
-Start **{start}**, hard deadline **{DEADLINE.isoformat()}**; closeout **{now.isoformat()}**, **{unused:.2f} minutes** to hard limit at this checkpoint. Every elapsed second is charged awake time on the owner-declared nonsleeping Mac. Stage clocks and checkpoints are retained. One numerical worker, one library thread, 6 GiB per timed solver child. Existing1192 libproc supervisor samples only its direct child and reaps it with wait4; no ps/top or other-process inspection.
+Start **{start}**, hard deadline **{DEADLINE.isoformat()}**; closeout **{now.isoformat()}**, **{unused:.2f} minutes** to hard limit at this checkpoint. Every elapsed second is charged awake time on the owner-declared nonsleeping Mac. Stage clocks and checkpoints are retained. One numerical worker, one library thread, 6 GiB per timed solver child. Existing1192 libproc supervisor, with the documented local wait4 race repair, samples only its direct child and reaps it with wait4; no ps/top or other-process inspection.
 
 ## Frozen host and source reservations
 
 PINS1195 verifies DECODER_FREEZE1192/GATE_FREEZE1192, A and N engines, naming rule, 1180 chart/encryption definitions, A27 alphabet and framing. Packet SHA {SHA} remained metadata until pushed FREEZE1195. The tree and menu use the unchanged G12-gated engine A; N remains the pinned no-crib tail rule. No M1 or deck engine runs. All new writes are repository-local ct1195 paths; nf1192/pp1191/mf1188 inputs and BANK1193 remain read-only.
 
-The source reservation check found all3,695 Finnish Gutenberg catalogue IDs already present in accessible administrative reservations. Five unsuccessful administrative source-discovery children are preserved; no planted case existed then. Before generation, FINNISH_SOURCE_CHANGE1195 reserves separate Finnish Runeberg Tietosanakirja volumes1/2/3, pages11–22, with no matching source URLs in inspected metadata. These are reference-book OCR, a declared change from the prior English fiction/nonfiction source mix, not a universal unseen-content claim. Four English books are independently reserved; one is training only. All normalized/raw hashes and public URLs are in SOURCES1195. The inherited finite4–7-character window grammar and shared-opening/copy/fork geometry remain unchanged, with seed replay and no decoder-conditioned source selection. Training unigram then conditional bigram add-one probabilities order prefixes only.
+The source reservation check found all3,695 Finnish Gutenberg catalogue IDs already present in accessible administrative reservations. Five unsuccessful administrative source-discovery children are preserved; no planted case existed then. A subsequent supervisor double-wait race is recorded in SUPERVISOR_REPAIR1195:19mechanical resource checks passed, the interrupted call remains unresolved, sealed calls are reused byte-exact with their original monitored time charged plus0.1seconds per call, and no decoder setting changed. Before generation, FINNISH_SOURCE_CHANGE1195 reserves separate Finnish Runeberg Tietosanakirja volumes1/2/3, pages11–22, with no matching source URLs in inspected metadata. These are reference-book OCR, a declared change from the prior English fiction/nonfiction source mix, not a universal unseen-content claim. Four English books are independently reserved; one is training only. All normalized/raw hashes and public URLs are in SOURCES1195. The inherited finite4–7-character window grammar and shared-opening/copy/fork geometry remain unchanged, with seed replay and no decoder-conditioned source selection. Training unigram then conditional bigram add-one probabilities order prefixes only.
 
 ## Complete controls and exposed pilot
 
@@ -53,7 +53,7 @@ FREEZE1195 was committed and pushed before one import of the pinned packet. Four
 |---|---|---|---|---|---|---|---|---|
 '''+ '\n'.join(ctables)+f'''
 
-Label **{census.get('label')}**. LP_OPENING_EXCLUDED1195 requires every Eye prefix to be proved dead at a resolved depth while each null has proved survivors. A capped or unevaluated prefix cannot establish that result. Scope is only this frozen binary LP host and framing.
+Label **{census.get('label')}**. LP_OPENING_EXCLUDED1195 requires every Eye prefix to be proved dead at a resolved depth while each null retains tested nonrefuted prefixes and has no proved complete death. Capped null prefixes remain unproved; the exclusion itself is the complete Eye UNSAT disjunction, not a statistical claim about those nulls. A capped or unevaluated prefix cannot establish that result. Scope is only this frozen binary LP host and framing.
 
 ## Literal fallback and replay
 
@@ -102,6 +102,7 @@ NEXT: {nexttask}
 ''')
  mp=ROOT/'data/research-map.json';mm=read(mp);node=next(n for n in mm['nodes'] if n['id']=='copy-structure-admission-1163');addition=f" Step1195CRIBTREE:12completeprefix/keyset+2reverse+illegalprefix+G12controlsPASS;pilot{pilot.get('status')}fullSAT{pilot.get('plant_full_SATs')}/2;gate{gate.get('status')};Eyecensus{census.get('label')};menu{menu.get('status')}{menu.get('counts',{})};readable{readable}."
  if 'Step1195CRIBTREE:' not in node['observed']:node['observed']+=addition
+ node['next']=nexttask
  node['limits']+=' CRIBTREE caps and beam discards provide no host exclusion; resolved census counts require zero caps and no unrun nodes. Runeberg Finnish reference-book source prior is separately declared.'
  for label,path in [('CRIBTREE no-hint tree controls pilot census and menu','notes/CRIBTREE_20261108.md'),('CRIBTREE frozen Eye prefix census','results/cribtree_1195_20261108/CENSUS1195.json'),('CRIBTREE literal-opening comparison','results/cribtree_1195_20261108/MENU_EYE1195.json')]:
   if not any(e.get('path')==path for e in node['evidence']):node['evidence'].append(dict(label=label,path=path))

@@ -7,7 +7,11 @@ def main():
  for sp in sorted((G/'seals').glob('SEAL_*.json')):
   s=read(sp);assert pin(s['input']['path'])==s['input'];x=read(ROOT/s['input']['path']);o=None
   if s['output']:
-   assert pin(s['output']['path'])==s['output'];o=read(ROOT/s['output']['path']);statuses[o['status']]+=1
+   assert pin(s['output']['path'])==s['output']
+   try:o=read(ROOT/s['output']['path'])
+   except json.JSONDecodeError:
+    assert s['monitor']['reason']!='EXIT';statuses['INCOMPLETE_CAPPED_OUTPUT']+=1;rows.append(dict(seal=pin(sp),has_output=False,full=False,enumerated=0));continue
+   statuses[o['status']]+=1
    if o.get('sigma'):
     pt=physical(x['model'],x['ct'],o['sigma'],o['h'],o['plaintext']);full+=1;cells+=sum(map(len,pt))
     if x.get('crib'):assert all(c<0 or c==a for cr,pr in zip(x['crib'],pt) for c,a in zip(cr,pr))

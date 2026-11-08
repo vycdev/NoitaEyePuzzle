@@ -1,46 +1,27 @@
 {
-  "beam": false,
-  "depth": 1,
-  "discarded": 0,
-  "elapsed": 71.39215091697406,
+  "beam": true,
+  "depth": 6,
+  "discarded": 90,
+  "elapsed": 532.5297395000234,
   "frontier": [
     [
-      26
-    ],
-    [
-      19
-    ],
-    [
-      0
-    ],
-    [
-      18
-    ],
-    [
-      20
-    ],
-    [
-      2
-    ],
-    [
-      5
-    ],
-    [
-      10
-    ],
-    [
-      25
+      26,
+      19,
+      7,
+      4,
+      26,
+      22
     ]
   ],
   "full_SATs": [],
-  "incomplete_depth": null,
+  "incomplete_depth": 6,
   "levels": [
     {
       "CAPPED": 9,
       "RESOLVED": false,
       "SAT": 0,
       "UNSAT": 18,
-      "beam_dropped": 0,
+      "beam_dropped": 8,
       "candidate_prefixes": 27,
       "depth": 1,
       "evaluated": 27,
@@ -53,7 +34,7 @@
       "max_seconds": 5.368213207984809,
       "median_seconds": 1.197764709009789,
       "nonrefuted_evaluated": 9,
-      "retained_frontier": 9,
+      "retained_frontier": 1,
       "rows": [
         {
           "output": null,
@@ -429,6 +410,2216 @@
       "true_not_proved_dead": true,
       "true_retained": true,
       "unrun": 0
+    },
+    {
+      "CAPPED": 26,
+      "RESOLVED": false,
+      "SAT": 0,
+      "UNSAT": 1,
+      "beam_dropped": 25,
+      "candidate_prefixes": 27,
+      "depth": 2,
+      "evaluated": 27,
+      "exact_legal_prefix_count": null,
+      "input_frontier": 1,
+      "legal_prefix_bounds": [
+        0,
+        26
+      ],
+      "max_seconds": 5.5474951670039445,
+      "median_seconds": 5.12728287500795,
+      "nonrefuted_evaluated": 26,
+      "retained_frontier": 1,
+      "rows": [
+        {
+          "output": null,
+          "prefix": [
+            26,
+            19
+          ],
+          "seal": "SEAL_pilot_plant0_d2_0.json",
+          "seconds": 5.5474951670039445,
+          "solver_seconds": null,
+          "status": "CAPPED"
+        },
+        {
+          "output": null,
+          "prefix": [
+            26,
+            0
+          ],
+          "seal": "SEAL_pilot_plant0_d2_1.json",
+          "seconds": 5.12437008402776,
+          "solver_seconds": null,
+          "status": "CAPPED"
+        },
+        {
+          "output": {
+            "bytes": 548,
+            "path": "generated/ct1195/outputs/pilot_plant0_d2_2.json",
+            "sha256": "dba27a6107db1ac7d1000ade7195a3aceac26fffb95a2e0869e35183108bc8c5"
+          },
+          "prefix": [
+            26,
+            8
+          ],
+          "seal": "SEAL_pilot_plant0_d2_2.json",
+          "seconds": 5.306731750024483,
+          "solver_seconds": 4.498868917,
+          "status": "CAPPED"
+        },
+        {
+          "output": {
+            "bytes": 548,
+            "path": "generated/ct1195/outputs/pilot_plant0_d2_3.json",
+            "sha256": "da8203d763822be2c3a23d8c777ebe1c96da945746f32992506dc405969b7ef4"
+          },
+          "prefix": [
+            26,
+            7
+          ],
+          "seal": "SEAL_pilot_plant0_d2_3.json",
+          "seconds": 5.0026263750041835,
+          "solver_seconds": 4.404271458,
+          "status": "CAPPED"
+        },
+        {
+          "output": null,
+          "prefix": [
+            26,
+            18
+          ],
+          "seal": "SEAL_pilot_plant0_d2_4.json",
+          "seconds": 5.12728287500795,
+          "solver_seconds": null,
+          "status": "CAPPED"
+        },
+        {
+          "output": null,
+          "prefix": [
+            26,
+            22
+          ],
+          "seal": "SEAL_pilot_plant0_d2_5.json",
+          "seconds": 5.221181083004922,
+          "solver_seconds": null,
+          "status": "CAPPED"
+        },
+        {
+          "output": null,
+          "prefix": [
+            26,
+            1
+          ],
+          "seal": "SEAL_pilot_plant0_d2_6.json",
+          "seconds": 5.106764041003771,
+          "solver_seconds": null,
+          "status": "CAPPED"
+        },
+        {
+          "output": {
+            "bytes": 547,
+            "path": "generated/ct1195/outputs/pilot_plant0_d2_7.json",
+            "sha256": "b11ed104827e4397c032fef7bf41caa4f2ab193376372388407520083b268815"
+          },
+          "prefix": [
+            26,
+            12
+          ],
+          "seal": "SEAL_pilot_plant0_d2_7.json",
+          "seconds": 5.213302083022427,
+          "solver_seconds": 4.418017125,
+          "status": "CAPPED"
+        },
+        {
+          "output": {
+            "bytes": 547,
+            "path": "generated/ct1195/outputs/pilot_plant0_d2_8.json",
+            "sha256": "9e155a2690bae5b1a6d8418dbcf954237538953f0812253a855de316d0b248f5"
+          },
+          "prefix": [
+            26,
+            14
+          ],
+          "seal": "SEAL_pilot_plant0_d2_8.json",
+          "seconds": 5.169761375000235,
+          "solver_seconds": 4.405685709,
+          "status": "CAPPED"
+        },
+        {
+          "output": {
+            "bytes": 548,
+            "path": "generated/ct1195/outputs/pilot_plant0_d2_9.json",
+            "sha256": "836749e045d427cab5bf0b21b9b93949c134ee3ae5c5cc32e62812112cd39fdb"
+          },
+          "prefix": [
+            26,
+            5
+          ],
+          "seal": "SEAL_pilot_plant0_d2_9.json",
+          "seconds": 4.912407333031297,
+          "solver_seconds": 4.410645542,
+          "status": "CAPPED"
+        },
+        {
+          "output": null,
+          "prefix": [
+            26,
+            3
+          ],
+          "seal": "SEAL_pilot_plant0_d2_10.json",
+          "seconds": 5.0098328340100124,
+          "solver_seconds": null,
+          "status": "CAPPED"
+        },
+        {
+          "output": {
+            "bytes": 498,
+            "path": "generated/ct1195/outputs/pilot_plant0_d2_11.json",
+            "sha256": "79edfc7d7d92dadcad8d82bd265f7cabec45738062859a7bf573324a3f9b10dc"
+          },
+          "prefix": [
+            26,
+            2
+          ],
+          "seal": "SEAL_pilot_plant0_d2_11.json",
+          "seconds": 0.8721640839939937,
+          "solver_seconds": 0.017905667,
+          "status": "UNSAT"
+        },
+        {
+          "output": null,
+          "prefix": [
+            26,
+            11
+          ],
+          "seal": "SEAL_pilot_plant0_d2_12.json",
+          "seconds": 5.437349041982088,
+          "solver_seconds": null,
+          "status": "CAPPED"
+        },
+        {
+          "output": {
+            "bytes": 547,
+            "path": "generated/ct1195/outputs/pilot_plant0_d2_13.json",
+            "sha256": "2e81efa1a83a1de3c4fbbf226ed73221e62841f9ccc2323b9da771aaa98d581f"
+          },
+          "prefix": [
+            26,
+            6
+          ],
+          "seal": "SEAL_pilot_plant0_d2_13.json",
+          "seconds": 5.303810624987818,
+          "solver_seconds": 4.41067525,
+          "status": "CAPPED"
+        },
+        {
+          "output": null,
+          "prefix": [
+            26,
+            13
+          ],
+          "seal": "SEAL_pilot_plant0_d2_14.json",
+          "seconds": 5.248749999969732,
+          "solver_seconds": null,
+          "status": "CAPPED"
+        },
+        {
+          "output": {
+            "bytes": 548,
+            "path": "generated/ct1195/outputs/pilot_plant0_d2_15.json",
+            "sha256": "ac7c5645f8f8dd72e41c630556843354209dd00277ffb299f10e124977e98a3c"
+          },
+          "prefix": [
+            26,
+            17
+          ],
+          "seal": "SEAL_pilot_plant0_d2_15.json",
+          "seconds": 5.31270637497073,
+          "solver_seconds": 4.41347075,
+          "status": "CAPPED"
+        },
+        {
+          "output": {
+            "bytes": 546,
+            "path": "generated/ct1195/outputs/pilot_plant0_d2_16.json",
+            "sha256": "7c5ca8352ac43f163a528b56d8c1055d1f00a8e76921f6e78535aaf64114e086"
+          },
+          "prefix": [
+            26,
+            15
+          ],
+          "seal": "SEAL_pilot_plant0_d2_16.json",
+          "seconds": 4.907871250004973,
+          "solver_seconds": 4.4049305,
+          "status": "CAPPED"
+        },
+        {
+          "output": {
+            "bytes": 555,
+            "path": "generated/ct1195/outputs/pilot_plant0_d2_17.json",
+            "sha256": "9b0b94ad2ed71154d51ad6871e8f29bd7ad5f6b2839cc6d6f652394777e091f8"
+          },
+          "prefix": [
+            26,
+            24
+          ],
+          "seal": "SEAL_pilot_plant0_d2_17.json",
+          "seconds": 5.010432042006869,
+          "solver_seconds": 4.409509458,
+          "status": "CAPPED"
+        },
+        {
+          "output": {
+            "bytes": 548,
+            "path": "generated/ct1195/outputs/pilot_plant0_d2_18.json",
+            "sha256": "331b02822161ee7c0c765d2182e74f308f0ae883893f15dc056503c3a5d768b9"
+          },
+          "prefix": [
+            26,
+            4
+          ],
+          "seal": "SEAL_pilot_plant0_d2_18.json",
+          "seconds": 5.16610083298292,
+          "solver_seconds": 4.408410667,
+          "status": "CAPPED"
+        },
+        {
+          "output": {
+            "bytes": 549,
+            "path": "generated/ct1195/outputs/pilot_plant0_d2_19.json",
+            "sha256": "a411080b2379ca7c7fd080d920453041eba59c1da9faf1fba1161b19e03ce237"
+          },
+          "prefix": [
+            26,
+            20
+          ],
+          "seal": "SEAL_pilot_plant0_d2_19.json",
+          "seconds": 4.938928624964319,
+          "solver_seconds": 4.407497041,
+          "status": "CAPPED"
+        },
+        {
+          "output": {
+            "bytes": 548,
+            "path": "generated/ct1195/outputs/pilot_plant0_d2_20.json",
+            "sha256": "7be35a609c8785e2bf148286cb1610cdf250b31c90261e731ecaa348221c1957"
+          },
+          "prefix": [
+            26,
+            10
+          ],
+          "seal": "SEAL_pilot_plant0_d2_20.json",
+          "seconds": 4.955883167043794,
+          "solver_seconds": 4.408743209,
+          "status": "CAPPED"
+        },
+        {
+          "output": null,
+          "prefix": [
+            26,
+            21
+          ],
+          "seal": "SEAL_pilot_plant0_d2_21.json",
+          "seconds": 5.019682375015691,
+          "solver_seconds": null,
+          "status": "CAPPED"
+        },
+        {
+          "output": {
+            "bytes": 547,
+            "path": "generated/ct1195/outputs/pilot_plant0_d2_22.json",
+            "sha256": "a4738b522ae080f3b0b099d6a8abca46fdfe98cc1e138f1569e0fa5b5ccf84ac"
+          },
+          "prefix": [
+            26,
+            9
+          ],
+          "seal": "SEAL_pilot_plant0_d2_22.json",
+          "seconds": 5.323995916987769,
+          "solver_seconds": 4.514789333,
+          "status": "CAPPED"
+        },
+        {
+          "output": {
+            "bytes": 548,
+            "path": "generated/ct1195/outputs/pilot_plant0_d2_23.json",
+            "sha256": "50bb8ee3423d36e9e396383c88f13c27069d4c340392352442499e685beaf020"
+          },
+          "prefix": [
+            26,
+            16
+          ],
+          "seal": "SEAL_pilot_plant0_d2_23.json",
+          "seconds": 5.2469143330235966,
+          "solver_seconds": 4.402311542,
+          "status": "CAPPED"
+        },
+        {
+          "output": {
+            "bytes": 550,
+            "path": "generated/ct1195/outputs/pilot_plant0_d2_24.json",
+            "sha256": "9dce5cdc8d4ee48bca1c639f04cf50d02d2aa47487c2f8168110d137cb23d1ab"
+          },
+          "prefix": [
+            26,
+            23
+          ],
+          "seal": "SEAL_pilot_plant0_d2_24.json",
+          "seconds": 5.040736499999184,
+          "solver_seconds": 4.40868975,
+          "status": "CAPPED"
+        },
+        {
+          "output": {
+            "bytes": 549,
+            "path": "generated/ct1195/outputs/pilot_plant0_d2_25.json",
+            "sha256": "1c65b4437b3318a011faa77c5ad3482c41a18df725adf5d7d45d5a66ac249076"
+          },
+          "prefix": [
+            26,
+            25
+          ],
+          "seal": "SEAL_pilot_plant0_d2_25.json",
+          "seconds": 5.135855666012503,
+          "solver_seconds": 4.406419542,
+          "status": "CAPPED"
+        },
+        {
+          "output": {
+            "bytes": 548,
+            "path": "generated/ct1195/outputs/pilot_plant0_d2_26.json",
+            "sha256": "0e5d52c18e43d22f3ec2f549bcd20904f90882c10765b9c31c21a87060f3a062"
+          },
+          "prefix": [
+            26,
+            26
+          ],
+          "seal": "SEAL_pilot_plant0_d2_26.json",
+          "seconds": 4.920223041030113,
+          "solver_seconds": 4.401570583,
+          "status": "CAPPED"
+        }
+      ],
+      "true_not_proved_dead": true,
+      "true_retained": false,
+      "unrun": 0
+    },
+    {
+      "CAPPED": 27,
+      "RESOLVED": false,
+      "SAT": 0,
+      "UNSAT": 0,
+      "beam_dropped": 26,
+      "candidate_prefixes": 27,
+      "depth": 3,
+      "evaluated": 27,
+      "exact_legal_prefix_count": null,
+      "input_frontier": 1,
+      "legal_prefix_bounds": [
+        0,
+        27
+      ],
+      "max_seconds": 5.348637207993306,
+      "median_seconds": 5.134813334036153,
+      "nonrefuted_evaluated": 27,
+      "retained_frontier": 1,
+      "rows": [
+        {
+          "output": {
+            "bytes": 548,
+            "path": "generated/ct1195/outputs/pilot_plant0_d3_0.json",
+            "sha256": "bf9ef2392b86fc7c0f1c838dcb74ba0750ccb6bee7b503b6e8628865ede4b3bd"
+          },
+          "prefix": [
+            26,
+            19,
+            7
+          ],
+          "seal": "SEAL_pilot_plant0_d3_0.json",
+          "seconds": 5.057300999993458,
+          "solver_seconds": 4.413779834,
+          "status": "CAPPED"
+        },
+        {
+          "output": {
+            "bytes": 547,
+            "path": "generated/ct1195/outputs/pilot_plant0_d3_1.json",
+            "sha256": "cd7514ee156a1b0edde834f0199fb5209f9859c6e28b0dddd1817177b67f21db"
+          },
+          "prefix": [
+            26,
+            19,
+            26
+          ],
+          "seal": "SEAL_pilot_plant0_d3_1.json",
+          "seconds": 4.929025082965381,
+          "solver_seconds": 4.425629292,
+          "status": "CAPPED"
+        },
+        {
+          "output": null,
+          "prefix": [
+            26,
+            19,
+            14
+          ],
+          "seal": "SEAL_pilot_plant0_d3_2.json",
+          "seconds": 5.162524499988649,
+          "solver_seconds": null,
+          "status": "CAPPED"
+        },
+        {
+          "output": null,
+          "prefix": [
+            26,
+            19,
+            4
+          ],
+          "seal": "SEAL_pilot_plant0_d3_3.json",
+          "seconds": 5.348637207993306,
+          "solver_seconds": null,
+          "status": "CAPPED"
+        },
+        {
+          "output": null,
+          "prefix": [
+            26,
+            19,
+            8
+          ],
+          "seal": "SEAL_pilot_plant0_d3_4.json",
+          "seconds": 5.213537041039672,
+          "solver_seconds": null,
+          "status": "CAPPED"
+        },
+        {
+          "output": {
+            "bytes": 546,
+            "path": "generated/ct1195/outputs/pilot_plant0_d3_5.json",
+            "sha256": "627c423c141f33fcb98400ab551fdadf2e78ee1cefbaaea1573814faca7494cd"
+          },
+          "prefix": [
+            26,
+            19,
+            17
+          ],
+          "seal": "SEAL_pilot_plant0_d3_5.json",
+          "seconds": 5.175429457973223,
+          "solver_seconds": 4.41015025,
+          "status": "CAPPED"
+        },
+        {
+          "output": {
+            "bytes": 548,
+            "path": "generated/ct1195/outputs/pilot_plant0_d3_6.json",
+            "sha256": "f73cc9465610c64a16a84021186240bde5c314c1c862351faffb72fdf1dd1600"
+          },
+          "prefix": [
+            26,
+            19,
+            0
+          ],
+          "seal": "SEAL_pilot_plant0_d3_6.json",
+          "seconds": 5.1222590419929475,
+          "solver_seconds": 4.408509542,
+          "status": "CAPPED"
+        },
+        {
+          "output": {
+            "bytes": 548,
+            "path": "generated/ct1195/outputs/pilot_plant0_d3_7.json",
+            "sha256": "282d60db9a7eaf1fd43b6bfd2e3619fc29ade64e66f0ee5afcaeb3f0d19771f5"
+          },
+          "prefix": [
+            26,
+            19,
+            19
+          ],
+          "seal": "SEAL_pilot_plant0_d3_7.json",
+          "seconds": 5.1201286249561235,
+          "solver_seconds": 4.413186708,
+          "status": "CAPPED"
+        },
+        {
+          "output": {
+            "bytes": 547,
+            "path": "generated/ct1195/outputs/pilot_plant0_d3_8.json",
+            "sha256": "7da748119d92bb884a75b5c6bed13874805705f8e19150d21738e9f15ddab67b"
+          },
+          "prefix": [
+            26,
+            19,
+            18
+          ],
+          "seal": "SEAL_pilot_plant0_d3_8.json",
+          "seconds": 5.08922366600018,
+          "solver_seconds": 4.407856541,
+          "status": "CAPPED"
+        },
+        {
+          "output": {
+            "bytes": 547,
+            "path": "generated/ct1195/outputs/pilot_plant0_d3_9.json",
+            "sha256": "c12879df9a535fdb58ab83571cabffbf0b292c598bbbdad44342c477bf5fb696"
+          },
+          "prefix": [
+            26,
+            19,
+            20
+          ],
+          "seal": "SEAL_pilot_plant0_d3_9.json",
+          "seconds": 5.315713124989998,
+          "solver_seconds": 4.461111125,
+          "status": "CAPPED"
+        },
+        {
+          "output": {
+            "bytes": 547,
+            "path": "generated/ct1195/outputs/pilot_plant0_d3_10.json",
+            "sha256": "92a91279666ec80729a14e72b5da3a2e4acadf717c31ee2a5ae0912b4c758531"
+          },
+          "prefix": [
+            26,
+            19,
+            11
+          ],
+          "seal": "SEAL_pilot_plant0_d3_10.json",
+          "seconds": 5.116314999992028,
+          "solver_seconds": 4.407399625,
+          "status": "CAPPED"
+        },
+        {
+          "output": null,
+          "prefix": [
+            26,
+            19,
+            2
+          ],
+          "seal": "SEAL_pilot_plant0_d3_11.json",
+          "seconds": 5.1306572500034235,
+          "solver_seconds": null,
+          "status": "CAPPED"
+        },
+        {
+          "output": {
+            "bytes": 550,
+            "path": "generated/ct1195/outputs/pilot_plant0_d3_12.json",
+            "sha256": "9a6b70cc893f99a766416f8079ff715c7681cf64f783b1a7f023d82acfe2d48a"
+          },
+          "prefix": [
+            26,
+            19,
+            24
+          ],
+          "seal": "SEAL_pilot_plant0_d3_12.json",
+          "seconds": 4.8861877920571715,
+          "solver_seconds": 4.403848041,
+          "status": "CAPPED"
+        },
+        {
+          "output": {
+            "bytes": 550,
+            "path": "generated/ct1195/outputs/pilot_plant0_d3_13.json",
+            "sha256": "b3ff04be3df55715b327090f2ace201499f7b4ef0b52839109380d8f4349c359"
+          },
+          "prefix": [
+            26,
+            19,
+            22
+          ],
+          "seal": "SEAL_pilot_plant0_d3_13.json",
+          "seconds": 5.307424750004429,
+          "solver_seconds": 4.412502208,
+          "status": "CAPPED"
+        },
+        {
+          "output": {
+            "bytes": 548,
+            "path": "generated/ct1195/outputs/pilot_plant0_d3_14.json",
+            "sha256": "ca339c24ed1e764278d7340436f6c9ec6570a130c37853b5c835e6c69f5c1042"
+          },
+          "prefix": [
+            26,
+            19,
+            12
+          ],
+          "seal": "SEAL_pilot_plant0_d3_14.json",
+          "seconds": 5.134813334036153,
+          "solver_seconds": 4.405302916,
+          "status": "CAPPED"
+        },
+        {
+          "output": {
+            "bytes": 547,
+            "path": "generated/ct1195/outputs/pilot_plant0_d3_15.json",
+            "sha256": "c5474b0791b9dfeac728664225c35d438b23bec8f13e0f961de01a1db7daf021"
+          },
+          "prefix": [
+            26,
+            19,
+            5
+          ],
+          "seal": "SEAL_pilot_plant0_d3_15.json",
+          "seconds": 5.2332648749579675,
+          "solver_seconds": 4.416940583,
+          "status": "CAPPED"
+        },
+        {
+          "output": {
+            "bytes": 544,
+            "path": "generated/ct1195/outputs/pilot_plant0_d3_16.json",
+            "sha256": "4ba2a14a2cbfd0cc7c6f5a202f71b52c1d34d85f35026a7f917d5d10277e7300"
+          },
+          "prefix": [
+            26,
+            19,
+            6
+          ],
+          "seal": "SEAL_pilot_plant0_d3_16.json",
+          "seconds": 5.2889458339777775,
+          "solver_seconds": 4.412941167,
+          "status": "CAPPED"
+        },
+        {
+          "output": {
+            "bytes": 547,
+            "path": "generated/ct1195/outputs/pilot_plant0_d3_17.json",
+            "sha256": "c87a60ae1d7b6da6ed085cebd22aa150b8f893da5faaff30b87a58da3bd94044"
+          },
+          "prefix": [
+            26,
+            19,
+            13
+          ],
+          "seal": "SEAL_pilot_plant0_d3_17.json",
+          "seconds": 5.023602708999533,
+          "solver_seconds": 4.406962875,
+          "status": "CAPPED"
+        },
+        {
+          "output": {
+            "bytes": 547,
+            "path": "generated/ct1195/outputs/pilot_plant0_d3_18.json",
+            "sha256": "6d6c7ba2c018dfe90110a94a0ac02661d38a29e1277d539ecfdab70e537157fc"
+          },
+          "prefix": [
+            26,
+            19,
+            1
+          ],
+          "seal": "SEAL_pilot_plant0_d3_18.json",
+          "seconds": 5.131566833006218,
+          "solver_seconds": 4.406940084,
+          "status": "CAPPED"
+        },
+        {
+          "output": {
+            "bytes": 547,
+            "path": "generated/ct1195/outputs/pilot_plant0_d3_19.json",
+            "sha256": "00171e433544ab9104a9a1bc0297859de21842dd85ee735129d0cda3da698418"
+          },
+          "prefix": [
+            26,
+            19,
+            3
+          ],
+          "seal": "SEAL_pilot_plant0_d3_19.json",
+          "seconds": 5.134109542006627,
+          "solver_seconds": 4.674405625,
+          "status": "CAPPED"
+        },
+        {
+          "output": null,
+          "prefix": [
+            26,
+            19,
+            9
+          ],
+          "seal": "SEAL_pilot_plant0_d3_20.json",
+          "seconds": 5.1580051250057295,
+          "solver_seconds": null,
+          "status": "CAPPED"
+        },
+        {
+          "output": {
+            "bytes": 547,
+            "path": "generated/ct1195/outputs/pilot_plant0_d3_21.json",
+            "sha256": "5e4720e8d0483819ebc59faa60ff65c22c73fc4b8fd297d5a3dfb80745fd9045"
+          },
+          "prefix": [
+            26,
+            19,
+            10
+          ],
+          "seal": "SEAL_pilot_plant0_d3_21.json",
+          "seconds": 5.2214788750279695,
+          "solver_seconds": 4.411815458,
+          "status": "CAPPED"
+        },
+        {
+          "output": {
+            "bytes": 548,
+            "path": "generated/ct1195/outputs/pilot_plant0_d3_22.json",
+            "sha256": "8f46dba1eff0cf268da766debf2be742a4bb5b8711f032c30c014f745b9ac4e9"
+          },
+          "prefix": [
+            26,
+            19,
+            15
+          ],
+          "seal": "SEAL_pilot_plant0_d3_22.json",
+          "seconds": 5.191864499996882,
+          "solver_seconds": 4.412878208,
+          "status": "CAPPED"
+        },
+        {
+          "output": {
+            "bytes": 548,
+            "path": "generated/ct1195/outputs/pilot_plant0_d3_23.json",
+            "sha256": "fdfc2d1bb23a6f18073985a40aabb16c258dc9b9fe2590fe1eac3f379cc0d94d"
+          },
+          "prefix": [
+            26,
+            19,
+            16
+          ],
+          "seal": "SEAL_pilot_plant0_d3_23.json",
+          "seconds": 4.910261666984297,
+          "solver_seconds": 4.410213708,
+          "status": "CAPPED"
+        },
+        {
+          "output": {
+            "bytes": 548,
+            "path": "generated/ct1195/outputs/pilot_plant0_d3_24.json",
+            "sha256": "b343c7cd4b94ae3d85ddd4fdff6412f53cb0aa9e7553ced60ade9edbae73e924"
+          },
+          "prefix": [
+            26,
+            19,
+            21
+          ],
+          "seal": "SEAL_pilot_plant0_d3_24.json",
+          "seconds": 5.248484542011283,
+          "solver_seconds": 4.442050667,
+          "status": "CAPPED"
+        },
+        {
+          "output": {
+            "bytes": 545,
+            "path": "generated/ct1195/outputs/pilot_plant0_d3_25.json",
+            "sha256": "215e0143d3504838b2bcb20ca86844bd1129798088538948e5c3cbcec62ad844"
+          },
+          "prefix": [
+            26,
+            19,
+            23
+          ],
+          "seal": "SEAL_pilot_plant0_d3_25.json",
+          "seconds": 5.188650958996732,
+          "solver_seconds": 4.4922365,
+          "status": "CAPPED"
+        },
+        {
+          "output": null,
+          "prefix": [
+            26,
+            19,
+            25
+          ],
+          "seal": "SEAL_pilot_plant0_d3_26.json",
+          "seconds": 5.120859874994494,
+          "solver_seconds": null,
+          "status": "CAPPED"
+        }
+      ],
+      "true_not_proved_dead": true,
+      "true_retained": false,
+      "unrun": 0
+    },
+    {
+      "CAPPED": 14,
+      "RESOLVED": false,
+      "SAT": 0,
+      "UNSAT": 13,
+      "beam_dropped": 13,
+      "candidate_prefixes": 27,
+      "depth": 4,
+      "evaluated": 27,
+      "exact_legal_prefix_count": null,
+      "input_frontier": 1,
+      "legal_prefix_bounds": [
+        0,
+        14
+      ],
+      "max_seconds": 5.4004609159892425,
+      "median_seconds": 4.865961999981664,
+      "nonrefuted_evaluated": 14,
+      "retained_frontier": 1,
+      "rows": [
+        {
+          "output": {
+            "bytes": 549,
+            "path": "generated/ct1195/outputs/pilot_plant0_d4_0.json",
+            "sha256": "ce11e52cc504c24a36ef399661d58c775b87ccfb4d5531bdae55843ed46d662a"
+          },
+          "prefix": [
+            26,
+            19,
+            7,
+            4
+          ],
+          "seal": "SEAL_pilot_plant0_d4_0.json",
+          "seconds": 5.11380695796106,
+          "solver_seconds": 4.411978834,
+          "status": "CAPPED"
+        },
+        {
+          "output": {
+            "bytes": 549,
+            "path": "generated/ct1195/outputs/pilot_plant0_d4_1.json",
+            "sha256": "9c09980006379b1965e83f341a89e07c7b09e7bf7cce2f778a3c0472dc57da5a"
+          },
+          "prefix": [
+            26,
+            19,
+            7,
+            0
+          ],
+          "seal": "SEAL_pilot_plant0_d4_1.json",
+          "seconds": 5.041476416983642,
+          "solver_seconds": 4.40868625,
+          "status": "CAPPED"
+        },
+        {
+          "output": {
+            "bytes": 500,
+            "path": "generated/ct1195/outputs/pilot_plant0_d4_2.json",
+            "sha256": "cc1fe6a22a24f713b6447bd79aa8c1546b13869c7102623a36f27826c8fa9669"
+          },
+          "prefix": [
+            26,
+            19,
+            7,
+            8
+          ],
+          "seal": "SEAL_pilot_plant0_d4_2.json",
+          "seconds": 0.6851735000382178,
+          "solver_seconds": 0.040369542,
+          "status": "UNSAT"
+        },
+        {
+          "output": {
+            "bytes": 498,
+            "path": "generated/ct1195/outputs/pilot_plant0_d4_3.json",
+            "sha256": "f8bebf1e02094cf72cf3efbda58769089e5b3d3b1525cc049d5eca42ac463e4b"
+          },
+          "prefix": [
+            26,
+            19,
+            7,
+            26
+          ],
+          "seal": "SEAL_pilot_plant0_d4_3.json",
+          "seconds": 0.8026867500157095,
+          "solver_seconds": 0.033083875,
+          "status": "UNSAT"
+        },
+        {
+          "output": {
+            "bytes": 499,
+            "path": "generated/ct1195/outputs/pilot_plant0_d4_4.json",
+            "sha256": "8f1f676014c00598cd91fa277d8f480ded3422c2ac3070507ea50a6c943092ac"
+          },
+          "prefix": [
+            26,
+            19,
+            7,
+            14
+          ],
+          "seal": "SEAL_pilot_plant0_d4_4.json",
+          "seconds": 0.8571010840241797,
+          "solver_seconds": 0.038588834,
+          "status": "UNSAT"
+        },
+        {
+          "output": {
+            "bytes": 498,
+            "path": "generated/ct1195/outputs/pilot_plant0_d4_5.json",
+            "sha256": "21043a0ba156be231e4ae7d46668f971f2b505239058ff170d6f549520b383fd"
+          },
+          "prefix": [
+            26,
+            19,
+            7,
+            19
+          ],
+          "seal": "SEAL_pilot_plant0_d4_5.json",
+          "seconds": 0.6061723750317469,
+          "solver_seconds": 0.029006834,
+          "status": "UNSAT"
+        },
+        {
+          "output": {
+            "bytes": 495,
+            "path": "generated/ct1195/outputs/pilot_plant0_d4_6.json",
+            "sha256": "7a5cfec1a5697d65f5c39c0e218062c1a525e239c4f055de89d599566b835a8e"
+          },
+          "prefix": [
+            26,
+            19,
+            7,
+            20
+          ],
+          "seal": "SEAL_pilot_plant0_d4_6.json",
+          "seconds": 0.8270360000315122,
+          "solver_seconds": 0.029573375,
+          "status": "UNSAT"
+        },
+        {
+          "output": {
+            "bytes": 548,
+            "path": "generated/ct1195/outputs/pilot_plant0_d4_7.json",
+            "sha256": "0bf031e1f33732a8fd67c4cbc9cfc6ba5457a18a7827282f374b8424c20c1309"
+          },
+          "prefix": [
+            26,
+            19,
+            7,
+            17
+          ],
+          "seal": "SEAL_pilot_plant0_d4_7.json",
+          "seconds": 4.934875999984797,
+          "solver_seconds": 4.402032542,
+          "status": "CAPPED"
+        },
+        {
+          "output": {
+            "bytes": 544,
+            "path": "generated/ct1195/outputs/pilot_plant0_d4_8.json",
+            "sha256": "ec84212e513a6a342eb0d5cae2e2dd6a11980bf4c8f741fff2314b2df315aa70"
+          },
+          "prefix": [
+            26,
+            19,
+            7,
+            11
+          ],
+          "seal": "SEAL_pilot_plant0_d4_8.json",
+          "seconds": 5.334579334012233,
+          "solver_seconds": 4.5806215,
+          "status": "CAPPED"
+        },
+        {
+          "output": {
+            "bytes": 498,
+            "path": "generated/ct1195/outputs/pilot_plant0_d4_9.json",
+            "sha256": "f408e3bb0807667c707f80b88d74c8f06829334b94fbc24b4edb5ac66bad9dbc"
+          },
+          "prefix": [
+            26,
+            19,
+            7,
+            24
+          ],
+          "seal": "SEAL_pilot_plant0_d4_9.json",
+          "seconds": 1.168105499993544,
+          "solver_seconds": 0.040665792,
+          "status": "UNSAT"
+        },
+        {
+          "output": null,
+          "prefix": [
+            26,
+            19,
+            7,
+            18
+          ],
+          "seal": "SEAL_pilot_plant0_d4_10.json",
+          "seconds": 5.214568166993558,
+          "solver_seconds": null,
+          "status": "CAPPED"
+        },
+        {
+          "output": {
+            "bytes": 544,
+            "path": "generated/ct1195/outputs/pilot_plant0_d4_11.json",
+            "sha256": "ba5a1621c0560a983fae3a8fc612351031a1c0d1602978d8be0670bdbeb9b4a6"
+          },
+          "prefix": [
+            26,
+            19,
+            7,
+            7
+          ],
+          "seal": "SEAL_pilot_plant0_d4_11.json",
+          "seconds": 5.333553207980003,
+          "solver_seconds": 4.401691,
+          "status": "CAPPED"
+        },
+        {
+          "output": {
+            "bytes": 499,
+            "path": "generated/ct1195/outputs/pilot_plant0_d4_12.json",
+            "sha256": "b03c742632b106fa07a456b3790a6ad5697c3f909dcde9803331328c8f88ded6"
+          },
+          "prefix": [
+            26,
+            19,
+            7,
+            12
+          ],
+          "seal": "SEAL_pilot_plant0_d4_12.json",
+          "seconds": 0.8089369579683989,
+          "solver_seconds": 0.04086125,
+          "status": "UNSAT"
+        },
+        {
+          "output": {
+            "bytes": 546,
+            "path": "generated/ct1195/outputs/pilot_plant0_d4_13.json",
+            "sha256": "fbde7c6f2d6b72738af56056a60a1425de94b00227614793675531d0affaac3c"
+          },
+          "prefix": [
+            26,
+            19,
+            7,
+            22
+          ],
+          "seal": "SEAL_pilot_plant0_d4_13.json",
+          "seconds": 5.099620167049579,
+          "solver_seconds": 4.413524416,
+          "status": "CAPPED"
+        },
+        {
+          "output": {
+            "bytes": 547,
+            "path": "generated/ct1195/outputs/pilot_plant0_d4_14.json",
+            "sha256": "056671007f18712fb8b6d1a2f1c1fc0928a14f8d5ffa617c9c2cc52dd9d75094"
+          },
+          "prefix": [
+            26,
+            19,
+            7,
+            1
+          ],
+          "seal": "SEAL_pilot_plant0_d4_14.json",
+          "seconds": 4.865961999981664,
+          "solver_seconds": 4.411116208,
+          "status": "CAPPED"
+        },
+        {
+          "output": {
+            "bytes": 500,
+            "path": "generated/ct1195/outputs/pilot_plant0_d4_15.json",
+            "sha256": "7a58d1c59a91c80136e7226b26b91b7ea517e278f525840ca24a6263258faf3e"
+          },
+          "prefix": [
+            26,
+            19,
+            7,
+            2
+          ],
+          "seal": "SEAL_pilot_plant0_d4_15.json",
+          "seconds": 1.7455747499479912,
+          "solver_seconds": 0.068856042,
+          "status": "UNSAT"
+        },
+        {
+          "output": {
+            "bytes": 548,
+            "path": "generated/ct1195/outputs/pilot_plant0_d4_16.json",
+            "sha256": "3f833407303673c2ef8fac9d3c160c7071b14ef4eb44fc31e0d285afab3edce8"
+          },
+          "prefix": [
+            26,
+            19,
+            7,
+            3
+          ],
+          "seal": "SEAL_pilot_plant0_d4_16.json",
+          "seconds": 5.146027875016443,
+          "solver_seconds": 4.404805042,
+          "status": "CAPPED"
+        },
+        {
+          "output": {
+            "bytes": 494,
+            "path": "generated/ct1195/outputs/pilot_plant0_d4_17.json",
+            "sha256": "f735640a6bb09fe9004b5fcab16bcfe593ff1223095f9153f6d1471c73f24e7e"
+          },
+          "prefix": [
+            26,
+            19,
+            7,
+            5
+          ],
+          "seal": "SEAL_pilot_plant0_d4_17.json",
+          "seconds": 0.813375708006788,
+          "solver_seconds": 0.030077,
+          "status": "UNSAT"
+        },
+        {
+          "output": {
+            "bytes": 498,
+            "path": "generated/ct1195/outputs/pilot_plant0_d4_18.json",
+            "sha256": "c6995364353d95df50d88a1b5858aff65bb418007e4e1175924d18fb552efe44"
+          },
+          "prefix": [
+            26,
+            19,
+            7,
+            6
+          ],
+          "seal": "SEAL_pilot_plant0_d4_18.json",
+          "seconds": 0.857181541970931,
+          "solver_seconds": 0.033641375,
+          "status": "UNSAT"
+        },
+        {
+          "output": {
+            "bytes": 500,
+            "path": "generated/ct1195/outputs/pilot_plant0_d4_19.json",
+            "sha256": "44188b7a8ed7074f56a37dec50b6c899cb12a3d28e07bb67ed42fb6fb3a919b2"
+          },
+          "prefix": [
+            26,
+            19,
+            7,
+            9
+          ],
+          "seal": "SEAL_pilot_plant0_d4_19.json",
+          "seconds": 0.8102889590081759,
+          "solver_seconds": 0.035654125,
+          "status": "UNSAT"
+        },
+        {
+          "output": {
+            "bytes": 546,
+            "path": "generated/ct1195/outputs/pilot_plant0_d4_20.json",
+            "sha256": "f40d550674d48182e4ae2a20bc9fa831d991187a32ca700801bbabc88b84fc76"
+          },
+          "prefix": [
+            26,
+            19,
+            7,
+            10
+          ],
+          "seal": "SEAL_pilot_plant0_d4_20.json",
+          "seconds": 4.979155125038233,
+          "solver_seconds": 4.41495825,
+          "status": "CAPPED"
+        },
+        {
+          "output": null,
+          "prefix": [
+            26,
+            19,
+            7,
+            13
+          ],
+          "seal": "SEAL_pilot_plant0_d4_21.json",
+          "seconds": 5.111440624983516,
+          "solver_seconds": null,
+          "status": "CAPPED"
+        },
+        {
+          "output": {
+            "bytes": 549,
+            "path": "generated/ct1195/outputs/pilot_plant0_d4_22.json",
+            "sha256": "9b3cdb64a99134205867ce14684ee0b6ab1e42ecb244789682f8bd64183ef92d"
+          },
+          "prefix": [
+            26,
+            19,
+            7,
+            15
+          ],
+          "seal": "SEAL_pilot_plant0_d4_22.json",
+          "seconds": 4.9499750409740955,
+          "solver_seconds": 4.401940708,
+          "status": "CAPPED"
+        },
+        {
+          "output": {
+            "bytes": 503,
+            "path": "generated/ct1195/outputs/pilot_plant0_d4_23.json",
+            "sha256": "0ce39155a575d3eafc02b60d541d8c4a7d73408446511962f49f23bcd4e0b3ba"
+          },
+          "prefix": [
+            26,
+            19,
+            7,
+            16
+          ],
+          "seal": "SEAL_pilot_plant0_d4_23.json",
+          "seconds": 1.4796560839749873,
+          "solver_seconds": 0.220512167,
+          "status": "UNSAT"
+        },
+        {
+          "output": {
+            "bytes": 547,
+            "path": "generated/ct1195/outputs/pilot_plant0_d4_24.json",
+            "sha256": "797f004d9e8b2f21df06dfadfb7c1ce63b61ed95a2eb18c055a8ca071a07395b"
+          },
+          "prefix": [
+            26,
+            19,
+            7,
+            21
+          ],
+          "seal": "SEAL_pilot_plant0_d4_24.json",
+          "seconds": 5.4004609159892425,
+          "solver_seconds": 4.442793917,
+          "status": "CAPPED"
+        },
+        {
+          "output": {
+            "bytes": 487,
+            "path": "generated/ct1195/outputs/pilot_plant0_d4_25.json",
+            "sha256": "5d7085c690634885ffd470fa2206037f41db94efcd72542c5f2fd29eff0ad5b8"
+          },
+          "prefix": [
+            26,
+            19,
+            7,
+            23
+          ],
+          "seal": "SEAL_pilot_plant0_d4_25.json",
+          "seconds": 0.8225057079689577,
+          "solver_seconds": 0.016844958,
+          "status": "UNSAT"
+        },
+        {
+          "output": {
+            "bytes": 546,
+            "path": "generated/ct1195/outputs/pilot_plant0_d4_26.json",
+            "sha256": "c2dec6711a29b3c6a9f68340d9ba49bd2bdbd88f97695176176b77bec36c368d"
+          },
+          "prefix": [
+            26,
+            19,
+            7,
+            25
+          ],
+          "seal": "SEAL_pilot_plant0_d4_26.json",
+          "seconds": 5.217135249986313,
+          "solver_seconds": 4.4095595,
+          "status": "CAPPED"
+        }
+      ],
+      "true_not_proved_dead": true,
+      "true_retained": false,
+      "unrun": 0
+    },
+    {
+      "CAPPED": 15,
+      "RESOLVED": false,
+      "SAT": 0,
+      "UNSAT": 12,
+      "beam_dropped": 14,
+      "candidate_prefixes": 27,
+      "depth": 5,
+      "evaluated": 27,
+      "exact_legal_prefix_count": null,
+      "input_frontier": 1,
+      "legal_prefix_bounds": [
+        0,
+        15
+      ],
+      "max_seconds": 5.442396334023215,
+      "median_seconds": 5.058986958989408,
+      "nonrefuted_evaluated": 15,
+      "retained_frontier": 1,
+      "rows": [
+        {
+          "output": {
+            "bytes": 547,
+            "path": "generated/ct1195/outputs/pilot_plant0_d5_0.json",
+            "sha256": "8e5b9cb74f5618212ca5e884aa96023c8b03436d39a68d01042c4ec66a9abecf"
+          },
+          "prefix": [
+            26,
+            19,
+            7,
+            4,
+            26
+          ],
+          "seal": "SEAL_pilot_plant0_d5_0.json",
+          "seconds": 5.188623042020481,
+          "solver_seconds": 4.406089833,
+          "status": "CAPPED"
+        },
+        {
+          "output": {
+            "bytes": 547,
+            "path": "generated/ct1195/outputs/pilot_plant0_d5_1.json",
+            "sha256": "76a992abb0aa00bcb7a1075e7d06b6f537d91626f2480f54f051739b446c8cbe"
+          },
+          "prefix": [
+            26,
+            19,
+            7,
+            4,
+            3
+          ],
+          "seal": "SEAL_pilot_plant0_d5_1.json",
+          "seconds": 5.3087533750222065,
+          "solver_seconds": 4.541718666,
+          "status": "CAPPED"
+        },
+        {
+          "output": null,
+          "prefix": [
+            26,
+            19,
+            7,
+            4,
+            17
+          ],
+          "seal": "SEAL_pilot_plant0_d5_2.json",
+          "seconds": 5.442396334023215,
+          "solver_seconds": null,
+          "status": "CAPPED"
+        },
+        {
+          "output": {
+            "bytes": 548,
+            "path": "generated/ct1195/outputs/pilot_plant0_d5_3.json",
+            "sha256": "e3623ba12bc85b416e00943c7958d11f8f978be64e7b6567d0cb2ea8a52530ae"
+          },
+          "prefix": [
+            26,
+            19,
+            7,
+            4,
+            13
+          ],
+          "seal": "SEAL_pilot_plant0_d5_3.json",
+          "seconds": 5.099222542019561,
+          "solver_seconds": 4.413856334,
+          "status": "CAPPED"
+        },
+        {
+          "output": {
+            "bytes": 547,
+            "path": "generated/ct1195/outputs/pilot_plant0_d5_4.json",
+            "sha256": "8bdb0780e084ef0f72b6229f978f57b4f44c028d7b8effcdd68472c83a0d787d"
+          },
+          "prefix": [
+            26,
+            19,
+            7,
+            4,
+            0
+          ],
+          "seal": "SEAL_pilot_plant0_d5_4.json",
+          "seconds": 5.2851898750523105,
+          "solver_seconds": 4.547790541,
+          "status": "CAPPED"
+        },
+        {
+          "output": {
+            "bytes": 498,
+            "path": "generated/ct1195/outputs/pilot_plant0_d5_5.json",
+            "sha256": "f7f44028a6251389c264db642c58eaebacc68f027cd69b6603ee393fed3b5a5a"
+          },
+          "prefix": [
+            26,
+            19,
+            7,
+            4,
+            18
+          ],
+          "seal": "SEAL_pilot_plant0_d5_5.json",
+          "seconds": 1.4575728749623522,
+          "solver_seconds": 0.038222375,
+          "status": "UNSAT"
+        },
+        {
+          "output": null,
+          "prefix": [
+            26,
+            19,
+            7,
+            4,
+            11
+          ],
+          "seal": "SEAL_pilot_plant0_d5_6.json",
+          "seconds": 5.3021361250430346,
+          "solver_seconds": null,
+          "status": "CAPPED"
+        },
+        {
+          "output": null,
+          "prefix": [
+            26,
+            19,
+            7,
+            4,
+            4
+          ],
+          "seal": "SEAL_pilot_plant0_d5_7.json",
+          "seconds": 5.15288100001635,
+          "solver_seconds": null,
+          "status": "CAPPED"
+        },
+        {
+          "output": {
+            "bytes": 550,
+            "path": "generated/ct1195/outputs/pilot_plant0_d5_8.json",
+            "sha256": "04f220ba3fc38e6583b19c552220554444fff35215c36d479427c85f8dd6c702"
+          },
+          "prefix": [
+            26,
+            19,
+            7,
+            4,
+            19
+          ],
+          "seal": "SEAL_pilot_plant0_d5_8.json",
+          "seconds": 5.321617790963501,
+          "solver_seconds": 4.406101041,
+          "status": "CAPPED"
+        },
+        {
+          "output": {
+            "bytes": 547,
+            "path": "generated/ct1195/outputs/pilot_plant0_d5_9.json",
+            "sha256": "b94f63b25f988767f5f9e0b24dd16ef20a37052fd9492a51e3aa5ae941e3d96c"
+          },
+          "prefix": [
+            26,
+            19,
+            7,
+            4,
+            24
+          ],
+          "seal": "SEAL_pilot_plant0_d5_9.json",
+          "seconds": 5.105543499987107,
+          "solver_seconds": 4.422015958,
+          "status": "CAPPED"
+        },
+        {
+          "output": {
+            "bytes": 500,
+            "path": "generated/ct1195/outputs/pilot_plant0_d5_10.json",
+            "sha256": "b0788c5416e9289504795675d4681d6ea6d39cf012a3c4de9708369a1080a7ec"
+          },
+          "prefix": [
+            26,
+            19,
+            7,
+            4,
+            12
+          ],
+          "seal": "SEAL_pilot_plant0_d5_10.json",
+          "seconds": 2.2309319169726223,
+          "solver_seconds": 0.137533917,
+          "status": "UNSAT"
+        },
+        {
+          "output": {
+            "bytes": 500,
+            "path": "generated/ct1195/outputs/pilot_plant0_d5_11.json",
+            "sha256": "a7db2a6bb154fc084067d0d822d5f1fdc4c43046139263d1a359c623cb1cf521"
+          },
+          "prefix": [
+            26,
+            19,
+            7,
+            4,
+            2
+          ],
+          "seal": "SEAL_pilot_plant0_d5_11.json",
+          "seconds": 0.7448212910094298,
+          "solver_seconds": 0.053395333,
+          "status": "UNSAT"
+        },
+        {
+          "output": {
+            "bytes": 547,
+            "path": "generated/ct1195/outputs/pilot_plant0_d5_12.json",
+            "sha256": "6d04ac8a748b181e9e11b5a25769a8210ee52ffd4a1bb3808f8a96ce576ecedc"
+          },
+          "prefix": [
+            26,
+            19,
+            7,
+            4,
+            21
+          ],
+          "seal": "SEAL_pilot_plant0_d5_12.json",
+          "seconds": 4.942663333960809,
+          "solver_seconds": 4.420613542,
+          "status": "CAPPED"
+        },
+        {
+          "output": {
+            "bytes": 549,
+            "path": "generated/ct1195/outputs/pilot_plant0_d5_13.json",
+            "sha256": "0979573ab02c19b46eb103d8964604fe030c61ac0d8433f1d0b7247a8fc90bba"
+          },
+          "prefix": [
+            26,
+            19,
+            7,
+            4,
+            15
+          ],
+          "seal": "SEAL_pilot_plant0_d5_13.json",
+          "seconds": 5.070654332987033,
+          "solver_seconds": 4.408730458,
+          "status": "CAPPED"
+        },
+        {
+          "output": {
+            "bytes": 498,
+            "path": "generated/ct1195/outputs/pilot_plant0_d5_14.json",
+            "sha256": "2e4e621990f54508f63df5a806a865e54f6664a63f48c13da668bd7e7f32b828"
+          },
+          "prefix": [
+            26,
+            19,
+            7,
+            4,
+            5
+          ],
+          "seal": "SEAL_pilot_plant0_d5_14.json",
+          "seconds": 0.9343125839950517,
+          "solver_seconds": 0.0432595,
+          "status": "UNSAT"
+        },
+        {
+          "output": {
+            "bytes": 497,
+            "path": "generated/ct1195/outputs/pilot_plant0_d5_15.json",
+            "sha256": "896cd43de6505684e6896070222f95c39c6b00210ab77edb8c6abdc8b1f8c634"
+          },
+          "prefix": [
+            26,
+            19,
+            7,
+            4,
+            6
+          ],
+          "seal": "SEAL_pilot_plant0_d5_15.json",
+          "seconds": 1.16270300000906,
+          "solver_seconds": 0.041620458,
+          "status": "UNSAT"
+        },
+        {
+          "output": {
+            "bytes": 500,
+            "path": "generated/ct1195/outputs/pilot_plant0_d5_16.json",
+            "sha256": "cd01cc052edcea9553a0186fd1f3989e6fc1df33cda71a7f1e4ac8255be32bf2"
+          },
+          "prefix": [
+            26,
+            19,
+            7,
+            4,
+            22
+          ],
+          "seal": "SEAL_pilot_plant0_d5_16.json",
+          "seconds": 1.7383903749869205,
+          "solver_seconds": 0.073893375,
+          "status": "UNSAT"
+        },
+        {
+          "output": null,
+          "prefix": [
+            26,
+            19,
+            7,
+            4,
+            23
+          ],
+          "seal": "SEAL_pilot_plant0_d5_17.json",
+          "seconds": 5.262023208022583,
+          "solver_seconds": null,
+          "status": "CAPPED"
+        },
+        {
+          "output": {
+            "bytes": 500,
+            "path": "generated/ct1195/outputs/pilot_plant0_d5_18.json",
+            "sha256": "ec37fb77ddc183512e1ac42036dc0340065b6092ec1d804d20d12a6c67e43846"
+          },
+          "prefix": [
+            26,
+            19,
+            7,
+            4,
+            8
+          ],
+          "seal": "SEAL_pilot_plant0_d5_18.json",
+          "seconds": 0.4510011249803938,
+          "solver_seconds": 0.036637667,
+          "status": "UNSAT"
+        },
+        {
+          "output": {
+            "bytes": 500,
+            "path": "generated/ct1195/outputs/pilot_plant0_d5_19.json",
+            "sha256": "c045754f713b7763cb7e57d04a28ffe099aaa88bb47142bce2fddec64cfd6d6d"
+          },
+          "prefix": [
+            26,
+            19,
+            7,
+            4,
+            7
+          ],
+          "seal": "SEAL_pilot_plant0_d5_19.json",
+          "seconds": 0.8014785000123084,
+          "solver_seconds": 0.138768333,
+          "status": "UNSAT"
+        },
+        {
+          "output": {
+            "bytes": 500,
+            "path": "generated/ct1195/outputs/pilot_plant0_d5_20.json",
+            "sha256": "92a2b8270c94ea4f61b62e98b307941486dba79f8927ef42df867b150ce9a2ee"
+          },
+          "prefix": [
+            26,
+            19,
+            7,
+            4,
+            1
+          ],
+          "seal": "SEAL_pilot_plant0_d5_20.json",
+          "seconds": 0.7265481250360608,
+          "solver_seconds": 0.063911708,
+          "status": "UNSAT"
+        },
+        {
+          "output": null,
+          "prefix": [
+            26,
+            19,
+            7,
+            4,
+            10
+          ],
+          "seal": "SEAL_pilot_plant0_d5_21.json",
+          "seconds": 5.388658167037647,
+          "solver_seconds": null,
+          "status": "CAPPED"
+        },
+        {
+          "output": {
+            "bytes": 546,
+            "path": "generated/ct1195/outputs/pilot_plant0_d5_22.json",
+            "sha256": "d7f37c9a2952a691a68082ebd17d28ac87724b2feba65e9653480cd41501be32"
+          },
+          "prefix": [
+            26,
+            19,
+            7,
+            4,
+            14
+          ],
+          "seal": "SEAL_pilot_plant0_d5_22.json",
+          "seconds": 4.646337374986615,
+          "solver_seconds": 3.793049208,
+          "status": "UNSAT"
+        },
+        {
+          "output": {
+            "bytes": 545,
+            "path": "generated/ct1195/outputs/pilot_plant0_d5_23.json",
+            "sha256": "acaed8d979018df7babdce50892e2168e9fa27ad26b3f1630b562127870d25cc"
+          },
+          "prefix": [
+            26,
+            19,
+            7,
+            4,
+            16
+          ],
+          "seal": "SEAL_pilot_plant0_d5_23.json",
+          "seconds": 1.9896412089583464,
+          "solver_seconds": 1.06215925,
+          "status": "UNSAT"
+        },
+        {
+          "output": {
+            "bytes": 545,
+            "path": "generated/ct1195/outputs/pilot_plant0_d5_24.json",
+            "sha256": "c4a55b3f6f3802094bc7b90788bc9c8c9e8c91cf354301496416dddde4ffcffc"
+          },
+          "prefix": [
+            26,
+            19,
+            7,
+            4,
+            20
+          ],
+          "seal": "SEAL_pilot_plant0_d5_24.json",
+          "seconds": 1.834708416950889,
+          "solver_seconds": 1.127894042,
+          "status": "UNSAT"
+        },
+        {
+          "output": {
+            "bytes": 552,
+            "path": "generated/ct1195/outputs/pilot_plant0_d5_25.json",
+            "sha256": "a98a607904b041c6e30b49234668c82a42a2c3b6deef40b474b5d894a7660c32"
+          },
+          "prefix": [
+            26,
+            19,
+            7,
+            4,
+            9
+          ],
+          "seal": "SEAL_pilot_plant0_d5_25.json",
+          "seconds": 5.058986958989408,
+          "solver_seconds": 4.403272584,
+          "status": "CAPPED"
+        },
+        {
+          "output": null,
+          "prefix": [
+            26,
+            19,
+            7,
+            4,
+            25
+          ],
+          "seal": "SEAL_pilot_plant0_d5_26.json",
+          "seconds": 5.166546666994691,
+          "solver_seconds": null,
+          "status": "CAPPED"
+        }
+      ],
+      "true_not_proved_dead": true,
+      "true_retained": false,
+      "unrun": 0
+    },
+    {
+      "CAPPED": 5,
+      "RESOLVED": false,
+      "SAT": 0,
+      "UNSAT": 16,
+      "beam_dropped": 4,
+      "candidate_prefixes": 27,
+      "depth": 6,
+      "evaluated": 21,
+      "exact_legal_prefix_count": null,
+      "input_frontier": 1,
+      "legal_prefix_bounds": [
+        0,
+        11
+      ],
+      "max_seconds": 5.374036000052001,
+      "median_seconds": 1.2143078329972923,
+      "nonrefuted_evaluated": 5,
+      "retained_frontier": 1,
+      "rows": [
+        {
+          "output": {
+            "bytes": 498,
+            "path": "generated/ct1195/outputs/pilot_plant0_d6_0.json",
+            "sha256": "761afd0e05361401c2d595ba42105b94860c2319e85437edf7388bc5a2af9133"
+          },
+          "prefix": [
+            26,
+            19,
+            7,
+            4,
+            26,
+            19
+          ],
+          "seal": "SEAL_pilot_plant0_d6_0.json",
+          "seconds": 1.22214587504277,
+          "solver_seconds": 0.010988041,
+          "status": "UNSAT"
+        },
+        {
+          "output": {
+            "bytes": 500,
+            "path": "generated/ct1195/outputs/pilot_plant0_d6_1.json",
+            "sha256": "77ed362220efbac5fd4ee236ecad14e23f4f5a0dbbab380a9e91152cd730be6c"
+          },
+          "prefix": [
+            26,
+            19,
+            7,
+            4,
+            26,
+            0
+          ],
+          "seal": "SEAL_pilot_plant0_d6_1.json",
+          "seconds": 0.8140347080188803,
+          "solver_seconds": 0.020378542,
+          "status": "UNSAT"
+        },
+        {
+          "output": {
+            "bytes": 500,
+            "path": "generated/ct1195/outputs/pilot_plant0_d6_2.json",
+            "sha256": "d6600898f9cc0980214d5febbafa114ec16e625bcd8b7ba71aa9802a79697d7c"
+          },
+          "prefix": [
+            26,
+            19,
+            7,
+            4,
+            26,
+            8
+          ],
+          "seal": "SEAL_pilot_plant0_d6_2.json",
+          "seconds": 1.1644585409667343,
+          "solver_seconds": 0.016837375,
+          "status": "UNSAT"
+        },
+        {
+          "output": {
+            "bytes": 499,
+            "path": "generated/ct1195/outputs/pilot_plant0_d6_3.json",
+            "sha256": "59dec0b68bca1e28b122fa16caf872d6ac189d000ab3c3b5c1b839c21e9d3056"
+          },
+          "prefix": [
+            26,
+            19,
+            7,
+            4,
+            26,
+            7
+          ],
+          "seal": "SEAL_pilot_plant0_d6_3.json",
+          "seconds": 1.3015564589877613,
+          "solver_seconds": 0.02348925,
+          "status": "UNSAT"
+        },
+        {
+          "output": {
+            "bytes": 500,
+            "path": "generated/ct1195/outputs/pilot_plant0_d6_4.json",
+            "sha256": "47c8886903a780fdbf150bca6ec5f912cdedc24087808cc3e40aa6bb80a7851b"
+          },
+          "prefix": [
+            26,
+            19,
+            7,
+            4,
+            26,
+            18
+          ],
+          "seal": "SEAL_pilot_plant0_d6_4.json",
+          "seconds": 1.353737875004299,
+          "solver_seconds": 0.066372292,
+          "status": "UNSAT"
+        },
+        {
+          "output": {
+            "bytes": 548,
+            "path": "generated/ct1195/outputs/pilot_plant0_d6_5.json",
+            "sha256": "2668601edb3478cbb8304eaf01b85e75c8004ffd5e868cdf5a8f46024879e924"
+          },
+          "prefix": [
+            26,
+            19,
+            7,
+            4,
+            26,
+            22
+          ],
+          "seal": "SEAL_pilot_plant0_d6_5.json",
+          "seconds": 4.798207041982096,
+          "solver_seconds": 4.438539667,
+          "status": "CAPPED"
+        },
+        {
+          "output": {
+            "bytes": 494,
+            "path": "generated/ct1195/outputs/pilot_plant0_d6_6.json",
+            "sha256": "8e3cb2b115de53318899b575132388eba6df0f3601d4f4d88a829ab9e712efb4"
+          },
+          "prefix": [
+            26,
+            19,
+            7,
+            4,
+            26,
+            1
+          ],
+          "seal": "SEAL_pilot_plant0_d6_6.json",
+          "seconds": 0.431037166970782,
+          "solver_seconds": 0.0118245,
+          "status": "UNSAT"
+        },
+        {
+          "output": {
+            "bytes": 493,
+            "path": "generated/ct1195/outputs/pilot_plant0_d6_7.json",
+            "sha256": "0ac40d971eca729ff4d50359115b69eb1c2dee9b9f2431d3d09aa73c67bc0ec4"
+          },
+          "prefix": [
+            26,
+            19,
+            7,
+            4,
+            26,
+            12
+          ],
+          "seal": "SEAL_pilot_plant0_d6_7.json",
+          "seconds": 0.38858041597995907,
+          "solver_seconds": 0.0094405,
+          "status": "UNSAT"
+        },
+        {
+          "output": {
+            "bytes": 500,
+            "path": "generated/ct1195/outputs/pilot_plant0_d6_8.json",
+            "sha256": "ab207af4db272a537c7863354ec76d3804db34e0309ec2dd60e0d7db055059dd"
+          },
+          "prefix": [
+            26,
+            19,
+            7,
+            4,
+            26,
+            14
+          ],
+          "seal": "SEAL_pilot_plant0_d6_8.json",
+          "seconds": 1.2143078329972923,
+          "solver_seconds": 0.033220792,
+          "status": "UNSAT"
+        },
+        {
+          "output": {
+            "bytes": 500,
+            "path": "generated/ct1195/outputs/pilot_plant0_d6_9.json",
+            "sha256": "6f96feda9d888640f9d099d438f26a9e477eae7a31506cc50a9e18fd3eb42da6"
+          },
+          "prefix": [
+            26,
+            19,
+            7,
+            4,
+            26,
+            5
+          ],
+          "seal": "SEAL_pilot_plant0_d6_9.json",
+          "seconds": 0.33743420901009813,
+          "solver_seconds": 0.013744792,
+          "status": "UNSAT"
+        },
+        {
+          "output": {
+            "bytes": 500,
+            "path": "generated/ct1195/outputs/pilot_plant0_d6_10.json",
+            "sha256": "4fc600304b1fd021826c5a175a97c49a37934847a4df895a45e5105fc0b75dbb"
+          },
+          "prefix": [
+            26,
+            19,
+            7,
+            4,
+            26,
+            3
+          ],
+          "seal": "SEAL_pilot_plant0_d6_10.json",
+          "seconds": 0.7828969580004923,
+          "solver_seconds": 0.022605708,
+          "status": "UNSAT"
+        },
+        {
+          "output": {
+            "bytes": 500,
+            "path": "generated/ct1195/outputs/pilot_plant0_d6_11.json",
+            "sha256": "93a7ed4888808c8dd96b28226edf8ec0ff93840d13d3a6c18d8ea6f2ffcc4d8f"
+          },
+          "prefix": [
+            26,
+            19,
+            7,
+            4,
+            26,
+            2
+          ],
+          "seal": "SEAL_pilot_plant0_d6_11.json",
+          "seconds": 1.1831158340210095,
+          "solver_seconds": 0.033720958,
+          "status": "UNSAT"
+        },
+        {
+          "output": {
+            "bytes": 550,
+            "path": "generated/ct1195/outputs/pilot_plant0_d6_12.json",
+            "sha256": "fde70b4a997e9527a76a515e89c39cc7d1b0e0ace317e4b696d006538b7e5dec"
+          },
+          "prefix": [
+            26,
+            19,
+            7,
+            4,
+            26,
+            11
+          ],
+          "seal": "SEAL_pilot_plant0_d6_12.json",
+          "seconds": 4.943344875006005,
+          "solver_seconds": 4.405361042,
+          "status": "CAPPED"
+        },
+        {
+          "output": {
+            "bytes": 500,
+            "path": "generated/ct1195/outputs/pilot_plant0_d6_13.json",
+            "sha256": "3da445038abb020e115f4672b16824e6f905d3c02af1ec2078865ca6bf4683e7"
+          },
+          "prefix": [
+            26,
+            19,
+            7,
+            4,
+            26,
+            6
+          ],
+          "seal": "SEAL_pilot_plant0_d6_13.json",
+          "seconds": 2.0017954999930225,
+          "solver_seconds": 0.209153958,
+          "status": "UNSAT"
+        },
+        {
+          "output": {
+            "bytes": 549,
+            "path": "generated/ct1195/outputs/pilot_plant0_d6_14.json",
+            "sha256": "74f6ff7ab995692518a499bfbed2c296772bb91b76539afbc4f9b61da26e11c4"
+          },
+          "prefix": [
+            26,
+            19,
+            7,
+            4,
+            26,
+            13
+          ],
+          "seal": "SEAL_pilot_plant0_d6_14.json",
+          "seconds": 4.892671999987215,
+          "solver_seconds": 4.401585208,
+          "status": "CAPPED"
+        },
+        {
+          "output": {
+            "bytes": 500,
+            "path": "generated/ct1195/outputs/pilot_plant0_d6_15.json",
+            "sha256": "fbcc0a309dd0885e9c1143dd6edee4091e12df3afe4d89bb5c396de0c134ef29"
+          },
+          "prefix": [
+            26,
+            19,
+            7,
+            4,
+            26,
+            17
+          ],
+          "seal": "SEAL_pilot_plant0_d6_15.json",
+          "seconds": 0.7246352499932982,
+          "solver_seconds": 0.060348084,
+          "status": "UNSAT"
+        },
+        {
+          "output": {
+            "bytes": 500,
+            "path": "generated/ct1195/outputs/pilot_plant0_d6_16.json",
+            "sha256": "e9bf1d0556ef31126a6872307354bfa056d710a6e6a9d7b6c66cab61ca689367"
+          },
+          "prefix": [
+            26,
+            19,
+            7,
+            4,
+            26,
+            15
+          ],
+          "seal": "SEAL_pilot_plant0_d6_16.json",
+          "seconds": 0.7054185840534046,
+          "solver_seconds": 0.060493042,
+          "status": "UNSAT"
+        },
+        {
+          "output": {
+            "bytes": 550,
+            "path": "generated/ct1195/outputs/pilot_plant0_d6_17.json",
+            "sha256": "cdca78ccc58d94d2c3a5f7c41bbd5eedc4d6e1e14dd72bec45adecef09d89f6b"
+          },
+          "prefix": [
+            26,
+            19,
+            7,
+            4,
+            26,
+            24
+          ],
+          "seal": "SEAL_pilot_plant0_d6_17.json",
+          "seconds": 4.967184708977584,
+          "solver_seconds": 4.406409084,
+          "status": "CAPPED"
+        },
+        {
+          "output": {
+            "bytes": 499,
+            "path": "generated/ct1195/outputs/pilot_plant0_d6_18.json",
+            "sha256": "fd02e146033a7221f61c0619b30efafcb452c79fb76c4e649c3f2588b68cd8ea"
+          },
+          "prefix": [
+            26,
+            19,
+            7,
+            4,
+            26,
+            4
+          ],
+          "seal": "SEAL_pilot_plant0_d6_18.json",
+          "seconds": 1.3394234589650296,
+          "solver_seconds": 0.087651959,
+          "status": "UNSAT"
+        },
+        {
+          "output": {
+            "bytes": 500,
+            "path": "generated/ct1195/outputs/pilot_plant0_d6_19.json",
+            "sha256": "50a9f13bca9c44a719eff158f297e1b71a38051f4b21af54c9a558f44588a599"
+          },
+          "prefix": [
+            26,
+            19,
+            7,
+            4,
+            26,
+            20
+          ],
+          "seal": "SEAL_pilot_plant0_d6_19.json",
+          "seconds": 0.7238312920089811,
+          "solver_seconds": 0.070894792,
+          "status": "UNSAT"
+        },
+        {
+          "output": null,
+          "prefix": [
+            26,
+            19,
+            7,
+            4,
+            26,
+            10
+          ],
+          "seal": "SEAL_pilot_plant0_d6_20.json",
+          "seconds": 5.374036000052001,
+          "solver_seconds": null,
+          "status": "CAPPED"
+        }
+      ],
+      "true_not_proved_dead": true,
+      "true_retained": false,
+      "unrun": 6
     }
   ]
 }
