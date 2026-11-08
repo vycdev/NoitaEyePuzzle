@@ -56,7 +56,9 @@ The practice searches recovered enough letters in {wins} of {len(attempted)} cas
  q=subprocess.run(['git','cat-file','-e','origin/main:notes/RGATE_20261108.md'],stdout=subprocess.DEVNULL,stderr=subprocess.DEVNULL)
  final1199=False
  if q.returncode==0:
-  n=subprocess.check_output(['git','show','origin/main:notes/RGATE_20261108.md'],text=True);final1199='NEXT:'in n and 'UNSAT'in n
+  n=subprocess.check_output(['git','show','origin/main:notes/RGATE_20261108.md'],text=True);final1199='NEXT:'in n and 'UNSAT'in n and 'in progress'not in n.lower()
+  for finalfile in('RESOURCES1199.json','REPLAY1199.json','GENERATED_MANIFEST1199.json'):
+   final1199=final1199 and subprocess.run(['git','cat-file','-e','origin/main:results/rgate_1199_20261108/'+finalfile],stdout=subprocess.DEVNULL,stderr=subprocess.DEVNULL).returncode==0
   if final1199 and not(ROOT/'notes/RGATE_20261108.md').exists():(ROOT/'notes/RGATE_20261108.md').write_text(n)
  write(R/'MAP_PREREQUISITE1201.json',dict(RGATE_final_on_origin=final1199,checked_origin=subprocess.check_output(['git','rev-parse','origin/main'],text=True).strip()))
  if final1199 and ind['verdict']!='DISAGREES':

@@ -7,7 +7,7 @@ def cut(ct,n):
   out.append(row[:n]);n-=len(out[-1])
  return out
 def main():
- clock('stage5_first_death');assert(R/'FREEZE1201A.json').exists();ct=read(G/'inputs/Eye.json')['ct'];cap=300
+ clock('stage5_first_death');assert(R/'FREEZE1201A.json').exists();packet=read(G/'inputs/Eye.json');ct=packet.get('ct',packet.get('ciphertext'));cap=300
  if remaining()<cap+1250:
   write(R/'FIRST_DEATH1201.json',dict(status='UNRUN_TIME_LIMIT',blocker='Less than300seconds plus20minute closeout reserve.'));return
  probes=[]
@@ -22,6 +22,7 @@ def main():
   ip=G/f'inputs/death_parent{j}.json';op=G/f'outputs/death_parent{j}.json';write(ip,dict(parent=ct,seed=1201300000+j));child(['scripts/hv1201_null.py',ip,op],60,f'death_parent{j}');p=read(op);assert p['status']=='PASS';packets.append(p['ciphertext']);names.append('null'+str(j));write(R/f'DEATH_PARENT_{j}1201.json',{k:v for k,v in p.items()if k!='ciphertext'})
  # Bisection predicates are independent full legality calls under the original binary.
  bounds=[dict(label=n,lo=49 if j==0 else 0,hi=1028,trace=[])for j,n in enumerate(names)];round=0
+ write(R/'FIRST_DEATH1201.json',dict(status='UNRUN_FULL_BATCH_TIME_LIMIT',rows=bounds,cap_each=cap,Eye_rank_interval=[1,5],reason='49cell probe certified; full five-packet equal-cap wave must fit before final20minutes.'))
  while remaining()>3*cap+1250:
   jobs=[]
   for j,b in enumerate(bounds):

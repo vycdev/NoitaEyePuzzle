@@ -48,7 +48,7 @@ def gate(variant):
 def eye(variant):
  clock('stage4_eye_freeze',variant=variant);assert read(R/f'OWNER_GATE_{variant}1201.json')['status']=='PASS';cap=min(3600,int(remaining()-1800));assert cap>=1800
  f=dict(variant=variant,config=config(variant),cap_each=cap,gate=pin(R/f'OWNER_GATE_{variant}1201.json'),decoder=pin(R/f'GATE_FREEZE_{variant}1201.json'),binary=pin(G/'solver'),code=[pin(p)for p in sorted((ROOT/'scripts').glob('hv1201_*'))],packet_sha256=SHA,null_seeds=[1201300001,1201300002,1201300003,1201300004],counting=next(x for x in read(R/'VARIANTS1201.json')['rows']if x['variant']==variant),one_frozen_Eye_call=True)
- write(R/f'FREEZE1201B_{variant}.json',f);write(R/'FREEZE1201B.json',f);checkpoint(f'FREEZE1201B {variant} gate PASS before one Eye decode');ct=read(G/'inputs/Eye.json')['ct'];c=config(variant)
+ write(R/f'FREEZE1201B_{variant}.json',f);write(R/'FREEZE1201B.json',f);checkpoint(f'FREEZE1201B {variant} gate PASS before one Eye decode');packet=read(G/'inputs/Eye.json');ct=packet.get('ct',packet.get('ciphertext'));c=config(variant)
  ip=G/f'inputs/parent_{variant}.json';op=G/f'outputs/parent_{variant}.json';write(ip,dict(parent=ct,seed=f['null_seeds'][0]));child(['scripts/hv1201_null.py',ip,op],90,'parent_'+variant);p=read(op);assert p['status']=='PASS';write(R/f'PARENT_{variant}1201.json',{k:v for k,v in p.items()if k!='ciphertext'})
  data=[ct,p['ciphertext']];oo=batch([(dict(config=c,ct=d),cap,f'eye_{variant}_{j}','driver')for j,d in enumerate(data)]);rows=[]
  from hv1201_readability import score

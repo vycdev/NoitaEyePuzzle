@@ -22,9 +22,12 @@ def freeze():
  write(R/'FREEZE1201A.json',f);checkpoint('FREEZE1201A independent Eye legality and parent before Eye bytes')
  write(G/'pinned/FREEZE1201A_COMMIT.json',dict(commit=subprocess.check_output(['git','rev-parse','HEAD'],text=True).strip(),freeze=pin(R/'FREEZE1201A.json')))
 def eye():
- clock('stage1_eye');f=read(R/'FREEZE1201A.json');cp=read(G/'pinned/FREEZE1201A_COMMIT.json');subprocess.run(['git','fetch','origin','main'],check=True);assert subprocess.run(['git','merge-base','--is-ancestor',cp['commit'],'origin/main']).returncode==0
+ clock('stage1_eye');f=read(R/'FREEZE1201A.json');cp=read(G/'pinned/FREEZE1201A_COMMIT.json');
+ if (R/'FREEZE1201A_IO1.json').exists():
+  am=read(R/'FREEZE1201A_IO1.json');assert am['parent_freeze']==pin(R/'FREEZE1201A.json');f['code']=am['code'];cp=read(G/'pinned/FREEZE1201A_IO_COMMIT.json')
+ subprocess.run(['git','fetch','origin','main'],check=True);assert subprocess.run(['git','merge-base','--is-ancestor',cp['commit'],'origin/main']).returncode==0
  for p in f['code']+f['null_pins']+f['selector_tables']+[f['selector_code'],f['readability_code']]:assert pin(p['path'])==p
- raw=Path(f['packet_source']).read_bytes();assert hashlib.sha256(raw).hexdigest()==SHA;(G/'inputs/Eye.json').write_bytes(raw);ct=read(G/'inputs/Eye.json').get('ct');assert list(map(len,ct))==L
+ raw=Path(f['packet_source']).read_bytes();assert hashlib.sha256(raw).hexdigest()==SHA;(G/'inputs/Eye.json').write_bytes(raw);packet=read(G/'inputs/Eye.json');ct=packet.get('ct',packet.get('ciphertext'));assert list(map(len,ct))==L
  write(R/'EYE_ACCESS1201.json',dict(first_read_utc=dt.datetime.now(dt.timezone.utc).isoformat(),freeze_commit=cp['commit'],packet=pin(G/'inputs/Eye.json'),freeze_pushed_before_access=True))
  ip=G/'inputs/parent0.json';op=G/'outputs/parent0.json';write(ip,dict(parent=ct,seed=1201300000));m=child(['scripts/hv1201_null.py',ip,op],90,'parent0_build');assert m['reason']=='EXIT';q=read(op);assert q['status']=='PASS';write(R/'PARENT_CERT_01201.json',{k:v for k,v in q.items()if k!='ciphertext'})
  oo=batch([(dict(config=config(),ct=data),1800,'ind_eye_'+name)for name,data in [('Eye',ct),('null0',q['ciphertext'])]])
