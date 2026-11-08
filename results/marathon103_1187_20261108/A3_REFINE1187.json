@@ -1,0 +1,2036 @@
+{
+  "first_death_exact_cases": 0,
+  "iid_exact_median": null,
+  "iid_median_bound": [
+    145.0,
+    222.0
+  ],
+  "name": "FERMENT25",
+  "original_census_unchanged": true,
+  "point_caps": 46,
+  "point_queries": 101,
+  "rows": [
+    {
+      "additional_case_cap": 240,
+      "bracket": [
+        160,
+        238
+      ],
+      "case": 0,
+      "conditioned": false,
+      "exact": false,
+      "first_death": null,
+      "first_unsat": 238,
+      "last_sat": 159,
+      "name": "FERMENT25",
+      "prior_census": {
+        "bytes": 3720,
+        "path": "generated/m103_1187/outputs/a3case_FERMENT25_0_0.json",
+        "sha256": "65789016d9a05fc68d0c2535604dadbc39b7abe1516d401c852426c7afe2360a"
+      },
+      "querycap": 60,
+      "seconds": 192.55069958296372,
+      "seed": 1187653000,
+      "trace": [
+        {
+          "horizon": 255,
+          "input": {
+            "bytes": 57284,
+            "path": "generated/m103_1187/inputs/a3_FERMENT25_1187653000_255.json",
+            "sha256": "7d29d7acf53d8f4425935e5848cad52d744228cf49763dfc50358c48e535110d"
+          },
+          "monitor": "EXIT",
+          "output": {
+            "bytes": 179,
+            "path": "generated/m103_1187/outputs/a3_FERMENT25_1187653000_255.json",
+            "sha256": "ef028c33dcd3412fb3f38bd39b8ad4accb2839acc7f0e0ff6d3180acf4cccdb1"
+          },
+          "seconds": 0.00118996,
+          "status": "UNSAT"
+        },
+        {
+          "horizon": 127,
+          "input": {
+            "bytes": 43320,
+            "path": "generated/m103_1187/inputs/a3_FERMENT25_1187653000_127.json",
+            "sha256": "e350f74d49f1f9f628272f1f940b864a3f8dfbedbc8e1c193b8b09199fbbd34f"
+          },
+          "monitor": "EXIT",
+          "output": {
+            "bytes": 2708,
+            "path": "generated/m103_1187/outputs/a3_FERMENT25_1187653000_127.json",
+            "sha256": "ace80ebe4903c031d2f50d772ebe5583830fbd5fd4bef545f76c449b650528d5"
+          },
+          "seconds": 6.734248999971896,
+          "status": "SAT",
+          "witness": {
+            "bytes": 3451,
+            "path": "generated/m103_1187/outputs/a3_FERMENT25_1187653000_127_witness.json",
+            "sha256": "4e014c206153e93cfbf8eb29b4e87021e2a9f8e278286fc8365886f03e21936e"
+          }
+        },
+        {
+          "horizon": 191,
+          "input": {
+            "bytes": 50291,
+            "path": "generated/m103_1187/inputs/a3_FERMENT25_1187653000_191.json",
+            "sha256": "e1fd559af2e9fd7fba4ae87bebf6cf5c956249701f7bab1699ae0c7ca74bee19"
+          },
+          "monitor": "EXIT",
+          "output": {
+            "bytes": 655,
+            "path": "generated/m103_1187/outputs/a3_FERMENT25_1187653000_191.json",
+            "sha256": "0ca9fc782f524f64b51473bf1f6eab756400bf0373cf8399a8fba617a2672e8a"
+          },
+          "seconds": 60.01071200001752,
+          "status": "CAPPED"
+        },
+        {
+          "horizon": 159,
+          "input": {
+            "bytes": 46837,
+            "path": "generated/m103_1187/inputs/a3_FERMENT25_1187653000_159.json",
+            "sha256": "a865c5cd9d28c132dc75ead026cebf79cdb25ca216e17f57081a420c1b895899"
+          },
+          "monitor": "EXIT",
+          "output": {
+            "bytes": 3042,
+            "path": "generated/m103_1187/outputs/a3_FERMENT25_1187653000_159.json",
+            "sha256": "91533acd26b473673082454fd49ed1ee13db724da5e4474203dba3e2ae6bcff8"
+          },
+          "seconds": 44.248057916993275,
+          "status": "SAT",
+          "witness": {
+            "bytes": 4071,
+            "path": "generated/m103_1187/outputs/a3_FERMENT25_1187653000_159_witness.json",
+            "sha256": "34f901e5c88dd5dc608031c599d5cfe452edb79754d79ee945ecdba3f1bec815"
+          }
+        },
+        {
+          "horizon": 223,
+          "input": {
+            "bytes": 53770,
+            "path": "generated/m103_1187/inputs/a3_FERMENT25_1187653000_223.json",
+            "sha256": "4bbcf8c34b72f015b621fbe3c064157e279ec2d5b41ba9fe19b2d81f20c5a402"
+          },
+          "monitor": "EXIT",
+          "output": {
+            "bytes": 658,
+            "path": "generated/m103_1187/outputs/a3_FERMENT25_1187653000_223.json",
+            "sha256": "2efa7b38bf5f496029a4137639302e7b0c100c1d62839c11e402362290fe4db4"
+          },
+          "seconds": 60.015025083033834,
+          "status": "CAPPED"
+        },
+        {
+          "cap": 60,
+          "horizon": 254,
+          "input": {
+            "bytes": 57175,
+            "path": "generated/m103_1187/inputs/refineA3_FERMENT25_0_0_254.json",
+            "sha256": "d403f991f55d63870d79826d960ff72360a421044bcb5508fb5bfb11a289eb6a"
+          },
+          "output": {
+            "bytes": 179,
+            "path": "generated/m103_1187/outputs/refineA3_FERMENT25_0_0_254.json",
+            "sha256": "231b74917b08da6030cb0b94ca9f6f11862a3128496214e1aeb99b47a1c3d836"
+          },
+          "seconds": 0.00185213,
+          "status": "UNSAT"
+        },
+        {
+          "cap": 60,
+          "horizon": 206,
+          "input": {
+            "bytes": 51938,
+            "path": "generated/m103_1187/inputs/refineA3_FERMENT25_0_0_206.json",
+            "sha256": "ee184c86b57b2acaca4b7ea4a940c0c1c8a59f68e531171c0a1c939f9e40c79e"
+          },
+          "output": {
+            "bytes": 657,
+            "path": "generated/m103_1187/outputs/refineA3_FERMENT25_0_0_206.json",
+            "sha256": "3c7b121fe558443ebb7e056cd613e45d18aa2bc1f519e04d07e772c17bd5b983"
+          },
+          "seconds": 60.018965666997246,
+          "status": "CAPPED"
+        },
+        {
+          "cap": 60,
+          "horizon": 175,
+          "input": {
+            "bytes": 48563,
+            "path": "generated/m103_1187/inputs/refineA3_FERMENT25_0_0_175.json",
+            "sha256": "991e37c05cb2aa888879c1b12f5924f22f7a69879bd32111ff7f7b9e9b0988c7"
+          },
+          "output": {
+            "bytes": 656,
+            "path": "generated/m103_1187/outputs/refineA3_FERMENT25_0_0_175.json",
+            "sha256": "28b1f5bcf6482450a70926ffe1ad0ca25d2ccc013974431f490dcfe1fd91ae5f"
+          },
+          "seconds": 60.0169481660123,
+          "status": "CAPPED"
+        },
+        {
+          "cap": 60,
+          "horizon": 238,
+          "input": {
+            "bytes": 55450,
+            "path": "generated/m103_1187/inputs/refineA3_FERMENT25_0_0_238.json",
+            "sha256": "603ef6191b19dce29c1d898250f27c8597a83e9e8515e82362636929d050dd6e"
+          },
+          "output": {
+            "bytes": 179,
+            "path": "generated/m103_1187/outputs/refineA3_FERMENT25_0_0_238.json",
+            "sha256": "7c0db719b396a435d41b5ffbf93d7244615df4a2ee9c8928d65cbe919e3c4221"
+          },
+          "seconds": 0.00145688,
+          "status": "UNSAT"
+        },
+        {
+          "cap": 60,
+          "horizon": 198,
+          "input": {
+            "bytes": 51046,
+            "path": "generated/m103_1187/inputs/refineA3_FERMENT25_0_0_198.json",
+            "sha256": "1fc282922079d1fb303535c0cf120b0d5d16983167ae3d26bf5f53873bf2c226"
+          },
+          "output": {
+            "bytes": 653,
+            "path": "generated/m103_1187/outputs/refineA3_FERMENT25_0_0_198.json",
+            "sha256": "1b3582704403b7b5decce139949628055fd5e0af07e2c5c8ef66cd8a9da46df4"
+          },
+          "seconds": 60.01143499999307,
+          "status": "CAPPED"
+        }
+      ]
+    },
+    {
+      "additional_case_cap": 240,
+      "bracket": [
+        128,
+        222
+      ],
+      "case": 1,
+      "conditioned": false,
+      "exact": false,
+      "first_death": null,
+      "first_unsat": 222,
+      "last_sat": 127,
+      "name": "FERMENT25",
+      "prior_census": null,
+      "querycap": 60,
+      "seconds": 214.56774908304214,
+      "seed": 1187653001,
+      "trace": [
+        {
+          "cap": 60,
+          "horizon": 254,
+          "input": {
+            "bytes": 57169,
+            "path": "generated/m103_1187/inputs/refineA3_FERMENT25_0_1_254.json",
+            "sha256": "ba2636e1ffc93d8013a9d5b0d9edb5a9d6c2ad2e578f651786878a22ac3efe74"
+          },
+          "output": {
+            "bytes": 179,
+            "path": "generated/m103_1187/outputs/refineA3_FERMENT25_0_1_254.json",
+            "sha256": "7d7d31eda5eabaab362c8c9a6e0457419552965d817b9679df98955d0ed6cc3b"
+          },
+          "seconds": 0.00335358,
+          "status": "UNSAT"
+        },
+        {
+          "cap": 60,
+          "horizon": 127,
+          "input": {
+            "bytes": 43318,
+            "path": "generated/m103_1187/inputs/refineA3_FERMENT25_0_1_127.json",
+            "sha256": "205168b4c210e55d22f8131a4ed211d53de2490d7bb6a38f30ae18d7fe4afbea"
+          },
+          "output": {
+            "bytes": 2702,
+            "path": "generated/m103_1187/outputs/refineA3_FERMENT25_0_1_127.json",
+            "sha256": "6322fae42d4aa278dba0e8d20836f61a035afe83727f672383e09a58db66fed7"
+          },
+          "seconds": 19.150943958957214,
+          "status": "SAT",
+          "witness": {
+            "bytes": 3466,
+            "path": "generated/m103_1187/outputs/refineA3_FERMENT25_0_1_127_witness.json",
+            "sha256": "61ab2bbb2f33fbc4666db44015fd834484cd1ff1d7f8068338c56e876184c33a"
+          }
+        },
+        {
+          "cap": 60,
+          "horizon": 190,
+          "input": {
+            "bytes": 50181,
+            "path": "generated/m103_1187/inputs/refineA3_FERMENT25_0_1_190.json",
+            "sha256": "5a556416088c1af0b0c459724ff3febe9dcabd57a6a21414c10d097035626cde"
+          },
+          "output": {
+            "bytes": 659,
+            "path": "generated/m103_1187/outputs/refineA3_FERMENT25_0_1_190.json",
+            "sha256": "0c414a7332fc3d9d3fc044981849be58709cd0ec7b5c53062994f76f4e373cb7"
+          },
+          "seconds": 60.018619457958266,
+          "status": "CAPPED"
+        },
+        {
+          "cap": 60,
+          "horizon": 222,
+          "input": {
+            "bytes": 53655,
+            "path": "generated/m103_1187/inputs/refineA3_FERMENT25_0_1_222.json",
+            "sha256": "0ec904f0ac4964008f45d837d834d7478455faf5a715da39c3f621bfd74dd24d"
+          },
+          "output": {
+            "bytes": 179,
+            "path": "generated/m103_1187/outputs/refineA3_FERMENT25_0_1_222.json",
+            "sha256": "bb50512df7122936a6c1a1ec0d004c1ca5ade5bca3301f2c31b127c2078b670c"
+          },
+          "seconds": 0.00113604,
+          "status": "UNSAT"
+        },
+        {
+          "cap": 60,
+          "horizon": 174,
+          "input": {
+            "bytes": 48456,
+            "path": "generated/m103_1187/inputs/refineA3_FERMENT25_0_1_174.json",
+            "sha256": "545ea3e809d996eeddce1aac54484c84286d5c11a8bbc56771d52339438eea2e"
+          },
+          "output": {
+            "bytes": 658,
+            "path": "generated/m103_1187/outputs/refineA3_FERMENT25_0_1_174.json",
+            "sha256": "c5b48a08c3ae1d78d8be2b69ba2dc7e08ca9445bf9a5f03d3bf36f87dba6feb5"
+          },
+          "seconds": 60.01687975000823,
+          "status": "CAPPED"
+        },
+        {
+          "cap": 60,
+          "horizon": 150,
+          "input": {
+            "bytes": 45833,
+            "path": "generated/m103_1187/inputs/refineA3_FERMENT25_0_1_150.json",
+            "sha256": "d0470661081b15ca42dc27a8f47a2d402656b3710e3e9ecc0f0fcf33b104d648"
+          },
+          "output": {
+            "bytes": 656,
+            "path": "generated/m103_1187/outputs/refineA3_FERMENT25_0_1_150.json",
+            "sha256": "5f692b36524eb46a644674e84f2d422891ad99b17f92fd4ec70e246adb8f7430"
+          },
+          "seconds": 60.011847499990836,
+          "status": "CAPPED"
+        }
+      ]
+    },
+    {
+      "additional_case_cap": 240,
+      "bracket": [
+        128,
+        222
+      ],
+      "case": 2,
+      "conditioned": false,
+      "exact": false,
+      "first_death": null,
+      "first_unsat": 222,
+      "last_sat": 127,
+      "name": "FERMENT25",
+      "prior_census": null,
+      "querycap": 60,
+      "seconds": 203.8678216249682,
+      "seed": 1187653002,
+      "trace": [
+        {
+          "cap": 60,
+          "horizon": 254,
+          "input": {
+            "bytes": 57178,
+            "path": "generated/m103_1187/inputs/refineA3_FERMENT25_0_2_254.json",
+            "sha256": "d498419e9565652077ff287f93bad40889a40689e8093ea53101878a81b980b9"
+          },
+          "output": {
+            "bytes": 179,
+            "path": "generated/m103_1187/outputs/refineA3_FERMENT25_0_2_254.json",
+            "sha256": "6156fa7742a1a23877f39a18051bf90294690b7fb7066c91d186eba44af97689"
+          },
+          "seconds": 0.00160317,
+          "status": "UNSAT"
+        },
+        {
+          "cap": 60,
+          "horizon": 127,
+          "input": {
+            "bytes": 43323,
+            "path": "generated/m103_1187/inputs/refineA3_FERMENT25_0_2_127.json",
+            "sha256": "58b647b0751c5d8a97115605e05e12d8a79aa6f9e36ce85cd203ef347475c883"
+          },
+          "output": {
+            "bytes": 2702,
+            "path": "generated/m103_1187/outputs/refineA3_FERMENT25_0_2_127.json",
+            "sha256": "23566ac8bd91822cbe5b8203ac047a884458ed170a572de30e79d5a71130f869"
+          },
+          "seconds": 8.588922500028275,
+          "status": "SAT",
+          "witness": {
+            "bytes": 3471,
+            "path": "generated/m103_1187/outputs/refineA3_FERMENT25_0_2_127_witness.json",
+            "sha256": "ca8e2cad013837b18c1fdb1dcf8f9698816a59f0af3298a635c5350fdcf85ea4"
+          }
+        },
+        {
+          "cap": 60,
+          "horizon": 190,
+          "input": {
+            "bytes": 50186,
+            "path": "generated/m103_1187/inputs/refineA3_FERMENT25_0_2_190.json",
+            "sha256": "fd5681d9af67173ca3af678d5260c9b7d3bb8b2ff17949aaf26b421a0a58c37d"
+          },
+          "output": {
+            "bytes": 653,
+            "path": "generated/m103_1187/outputs/refineA3_FERMENT25_0_2_190.json",
+            "sha256": "83d4be062da585130a677ef2a97b115d943a7cc20ed2dec49d7409f0b90f0a09"
+          },
+          "seconds": 60.02340170799289,
+          "status": "CAPPED"
+        },
+        {
+          "cap": 60,
+          "horizon": 222,
+          "input": {
+            "bytes": 53660,
+            "path": "generated/m103_1187/inputs/refineA3_FERMENT25_0_2_222.json",
+            "sha256": "04c7c2d8ddbf761ce1c3224bc634151fce3dda310b6e645a9f433f4240facecb"
+          },
+          "output": {
+            "bytes": 179,
+            "path": "generated/m103_1187/outputs/refineA3_FERMENT25_0_2_222.json",
+            "sha256": "bff4ff3e1d9219ed5123836a943cc88432038283bcf450aa004cb6f33ca4256d"
+          },
+          "seconds": 0.00155083,
+          "status": "UNSAT"
+        },
+        {
+          "cap": 60,
+          "horizon": 174,
+          "input": {
+            "bytes": 48458,
+            "path": "generated/m103_1187/inputs/refineA3_FERMENT25_0_2_174.json",
+            "sha256": "4dee902b16a5b5bd4e2b4a9c25f7d9ba12258b9a0a8d32521edec3ea58da6546"
+          },
+          "output": {
+            "bytes": 656,
+            "path": "generated/m103_1187/outputs/refineA3_FERMENT25_0_2_174.json",
+            "sha256": "c210cc84ce69715a93cbb676f47f0f7dbfa4a9571b5e46f84bc9ad60676d4a99"
+          },
+          "seconds": 60.01305425004102,
+          "status": "CAPPED"
+        },
+        {
+          "cap": 60,
+          "horizon": 150,
+          "input": {
+            "bytes": 45839,
+            "path": "generated/m103_1187/inputs/refineA3_FERMENT25_0_2_150.json",
+            "sha256": "b0b54289f22c290a0a8099b092611943e1d8abb51fd9bef22f24f19c01cfc4b0"
+          },
+          "output": {
+            "bytes": 655,
+            "path": "generated/m103_1187/outputs/refineA3_FERMENT25_0_2_150.json",
+            "sha256": "e57c88716e1fe35b8dc1a6251aa8ee67e0d86c6359fd4495631818fa80247579"
+          },
+          "seconds": 60.021990000037476,
+          "status": "CAPPED"
+        }
+      ]
+    },
+    {
+      "additional_case_cap": 240,
+      "bracket": [
+        175,
+        222
+      ],
+      "case": 3,
+      "conditioned": false,
+      "exact": false,
+      "first_death": null,
+      "first_unsat": 222,
+      "last_sat": 174,
+      "name": "FERMENT25",
+      "prior_census": null,
+      "querycap": 60,
+      "seconds": 214.74633041600464,
+      "seed": 1187653003,
+      "trace": [
+        {
+          "cap": 60,
+          "horizon": 254,
+          "input": {
+            "bytes": 57172,
+            "path": "generated/m103_1187/inputs/refineA3_FERMENT25_0_3_254.json",
+            "sha256": "24f36a11b6c0a535ba7fc434d879bdf0f65489c64cb3f4a330e5e5c313abb671"
+          },
+          "output": {
+            "bytes": 179,
+            "path": "generated/m103_1187/outputs/refineA3_FERMENT25_0_3_254.json",
+            "sha256": "1a849ce532e3b2ad79a29e67ddef8f1581ba7fd076d4e6bf79affa8cce52071a"
+          },
+          "seconds": 0.00117975,
+          "status": "UNSAT"
+        },
+        {
+          "cap": 60,
+          "horizon": 127,
+          "input": {
+            "bytes": 43317,
+            "path": "generated/m103_1187/inputs/refineA3_FERMENT25_0_3_127.json",
+            "sha256": "582955eb5665126cdb00a8a04661a46e423f64a26ffb80d0d15cbcc729d4115b"
+          },
+          "output": {
+            "bytes": 2707,
+            "path": "generated/m103_1187/outputs/refineA3_FERMENT25_0_3_127.json",
+            "sha256": "e4c8d8238776b1297bfbd1fa69496685a921c17f1ad46db665926ff06afbfec6"
+          },
+          "seconds": 39.212549125018995,
+          "status": "SAT",
+          "witness": {
+            "bytes": 3468,
+            "path": "generated/m103_1187/outputs/refineA3_FERMENT25_0_3_127_witness.json",
+            "sha256": "6864e9ca4bcdc9970a24556f981b18df3a42bbb00ed1833d5ac9adb047072f53"
+          }
+        },
+        {
+          "cap": 60,
+          "horizon": 190,
+          "input": {
+            "bytes": 50179,
+            "path": "generated/m103_1187/inputs/refineA3_FERMENT25_0_3_190.json",
+            "sha256": "f9b1ea391b36f6537076a2e2036942fffcbb1cc8ff17011298201d24caa1fb26"
+          },
+          "output": {
+            "bytes": 656,
+            "path": "generated/m103_1187/outputs/refineA3_FERMENT25_0_3_190.json",
+            "sha256": "079193e83c746d993490970a874c22c08e6b32507d6d7ca2163d018ced41cbab"
+          },
+          "seconds": 60.0136512920144,
+          "status": "CAPPED"
+        },
+        {
+          "cap": 60,
+          "horizon": 222,
+          "input": {
+            "bytes": 53656,
+            "path": "generated/m103_1187/inputs/refineA3_FERMENT25_0_3_222.json",
+            "sha256": "f5c5ea29eab1d1e2d1d8d7cec17265cdd63f8b0753f985828f1bb18e2c2f5968"
+          },
+          "output": {
+            "bytes": 179,
+            "path": "generated/m103_1187/outputs/refineA3_FERMENT25_0_3_222.json",
+            "sha256": "2f1109a426327737ffc7c324c7843ae91bb162c7e57df01eb639adbf06f24110"
+          },
+          "seconds": 0.00133883,
+          "status": "UNSAT"
+        },
+        {
+          "cap": 60,
+          "horizon": 174,
+          "input": {
+            "bytes": 48451,
+            "path": "generated/m103_1187/inputs/refineA3_FERMENT25_0_3_174.json",
+            "sha256": "870d7744771e0c3d3f6f9945d49fc94bf36f98f1a770b7322beb0e95cdd8ea18"
+          },
+          "output": {
+            "bytes": 3178,
+            "path": "generated/m103_1187/outputs/refineA3_FERMENT25_0_3_174.json",
+            "sha256": "77204927408c0d5f0e54a4dbb8fb4bf4ee4638b53691f88dd3756fc44ba5c307"
+          },
+          "seconds": 39.4312807500246,
+          "status": "SAT",
+          "witness": {
+            "bytes": 4389,
+            "path": "generated/m103_1187/outputs/refineA3_FERMENT25_0_3_174_witness.json",
+            "sha256": "d591ee323dffd76a232eb2eb8a288a16b3854305fd95ac3bec5c0aa53b30ee7e"
+          }
+        },
+        {
+          "cap": 60,
+          "horizon": 198,
+          "input": {
+            "bytes": 51041,
+            "path": "generated/m103_1187/inputs/refineA3_FERMENT25_0_3_198.json",
+            "sha256": "916d155edab0b5a57002f2413ad356528b3ec992d72aefeed6567bd2bfc6a3bc"
+          },
+          "output": {
+            "bytes": 654,
+            "path": "generated/m103_1187/outputs/refineA3_FERMENT25_0_3_198.json",
+            "sha256": "cee2bd1459258cb342126a087b6c55bb924ab0a37332176c45070d4be3ea64db"
+          },
+          "seconds": 60.01809020800283,
+          "status": "CAPPED"
+        }
+      ]
+    },
+    {
+      "additional_case_cap": 240,
+      "bracket": [
+        139,
+        144
+      ],
+      "case": 4,
+      "conditioned": false,
+      "exact": false,
+      "first_death": null,
+      "first_unsat": 144,
+      "last_sat": 138,
+      "name": "FERMENT25",
+      "prior_census": null,
+      "querycap": 60,
+      "seconds": 213.7675624169642,
+      "seed": 1187653004,
+      "trace": [
+        {
+          "cap": 60,
+          "horizon": 254,
+          "input": {
+            "bytes": 57177,
+            "path": "generated/m103_1187/inputs/refineA3_FERMENT25_0_4_254.json",
+            "sha256": "f76e9bbbe7213173dc2447a48270a294e49876ac0e2b9e9f647cc342084ac23c"
+          },
+          "output": {
+            "bytes": 179,
+            "path": "generated/m103_1187/outputs/refineA3_FERMENT25_0_4_254.json",
+            "sha256": "984c09a3f64a0bb938dd7e42f0b045f16d520844b4d5c85a99433aebeea06427"
+          },
+          "seconds": 0.00162796,
+          "status": "UNSAT"
+        },
+        {
+          "cap": 60,
+          "horizon": 127,
+          "input": {
+            "bytes": 43321,
+            "path": "generated/m103_1187/inputs/refineA3_FERMENT25_0_4_127.json",
+            "sha256": "86dd7d421d6c4178935add39fec06a393989ec94703585d8570687679d60af1f"
+          },
+          "output": {
+            "bytes": 2700,
+            "path": "generated/m103_1187/outputs/refineA3_FERMENT25_0_4_127.json",
+            "sha256": "0033c34d8ed6525d8570b0ff7d13d79bf04963cf31e15fd62d04f0efb40f3e07"
+          },
+          "seconds": 10.403488792013377,
+          "status": "SAT",
+          "witness": {
+            "bytes": 3469,
+            "path": "generated/m103_1187/outputs/refineA3_FERMENT25_0_4_127_witness.json",
+            "sha256": "a8afc4bc79b581860fb65175b8ca1b3e37828d86b0376c52214036ddbdb9e06a"
+          }
+        },
+        {
+          "cap": 60,
+          "horizon": 190,
+          "input": {
+            "bytes": 50185,
+            "path": "generated/m103_1187/inputs/refineA3_FERMENT25_0_4_190.json",
+            "sha256": "91b54c6422423141938964dd2570255bb377b505922815be541780ea39d23ef4"
+          },
+          "output": {
+            "bytes": 179,
+            "path": "generated/m103_1187/outputs/refineA3_FERMENT25_0_4_190.json",
+            "sha256": "d4447e4dd3db98070a8e68856bfc3cfe4cb3c527b872989401f2b9fa72378945"
+          },
+          "seconds": 0.00125033,
+          "status": "UNSAT"
+        },
+        {
+          "cap": 60,
+          "horizon": 158,
+          "input": {
+            "bytes": 46731,
+            "path": "generated/m103_1187/inputs/refineA3_FERMENT25_0_4_158.json",
+            "sha256": "193cb38a97db27eceb123dd7927d88c8b73198aadcc28a3f2de4c88f3cacf97c"
+          },
+          "output": {
+            "bytes": 177,
+            "path": "generated/m103_1187/outputs/refineA3_FERMENT25_0_4_158.json",
+            "sha256": "b80bcd09569412ef30ab67526489e596fd75f4d6e5b27dd6d486c6e5b5856360"
+          },
+          "seconds": 0.001274,
+          "status": "UNSAT"
+        },
+        {
+          "cap": 60,
+          "horizon": 142,
+          "input": {
+            "bytes": 44971,
+            "path": "generated/m103_1187/inputs/refineA3_FERMENT25_0_4_142.json",
+            "sha256": "fbadc83c50631e0af73c5d6371181a05a11401af7835ed0b45dadcc35a654f94"
+          },
+          "output": {
+            "bytes": 651,
+            "path": "generated/m103_1187/outputs/refineA3_FERMENT25_0_4_142.json",
+            "sha256": "c093cff5b18c0a071c408743969bc56efc1e0460e8325874d76f665e852d0163"
+          },
+          "seconds": 60.01163374999305,
+          "status": "CAPPED"
+        },
+        {
+          "cap": 60,
+          "horizon": 150,
+          "input": {
+            "bytes": 45835,
+            "path": "generated/m103_1187/inputs/refineA3_FERMENT25_0_4_150.json",
+            "sha256": "2f7774e7eee358da2fe481433b32f34590f920468669a5886667c06dfc19cb39"
+          },
+          "output": {
+            "bytes": 179,
+            "path": "generated/m103_1187/outputs/refineA3_FERMENT25_0_4_150.json",
+            "sha256": "fa26c75f018c1b6db880b0f7f2e4e461f29722eafaa001c4c87e36f2b1f5f580"
+          },
+          "seconds": 0.00186771,
+          "status": "UNSAT"
+        },
+        {
+          "cap": 60,
+          "horizon": 138,
+          "input": {
+            "bytes": 44540,
+            "path": "generated/m103_1187/inputs/refineA3_FERMENT25_0_4_138.json",
+            "sha256": "f91082b0e5150bcf95eed29f5f047d6ac37b083d4a5e5c292049213d93d1c5e1"
+          },
+          "output": {
+            "bytes": 2814,
+            "path": "generated/m103_1187/outputs/refineA3_FERMENT25_0_4_138.json",
+            "sha256": "18aadf7738c69c1478ce80fbd81c7c8c99949003150d2c209d11f47559f8d7a3"
+          },
+          "seconds": 59.43633187498199,
+          "status": "SAT",
+          "witness": {
+            "bytes": 3680,
+            "path": "generated/m103_1187/outputs/refineA3_FERMENT25_0_4_138_witness.json",
+            "sha256": "18ab1953c30239b840fca7d1efaccae4c94a32c9d44d23dfc92a96e6c2a9eef8"
+          }
+        },
+        {
+          "cap": 60,
+          "horizon": 144,
+          "input": {
+            "bytes": 45187,
+            "path": "generated/m103_1187/inputs/refineA3_FERMENT25_0_4_144.json",
+            "sha256": "e7f6a84499c79e48eabd871945cc1d8f027b3851f323925129a944038f7656e8"
+          },
+          "output": {
+            "bytes": 179,
+            "path": "generated/m103_1187/outputs/refineA3_FERMENT25_0_4_144.json",
+            "sha256": "d8aca9d11c94a05d335f0bfaf2bc17f9709a990524a71cbe91cca34d4ccea714"
+          },
+          "seconds": 0.00104742,
+          "status": "UNSAT"
+        },
+        {
+          "cap": 60,
+          "horizon": 141,
+          "input": {
+            "bytes": 44864,
+            "path": "generated/m103_1187/inputs/refineA3_FERMENT25_0_4_141.json",
+            "sha256": "6d977422d0052623599c4eca81a7c9d2ef4ff955891208bf98ad8ff8cb640502"
+          },
+          "output": {
+            "bytes": 652,
+            "path": "generated/m103_1187/outputs/refineA3_FERMENT25_0_4_141.json",
+            "sha256": "e4b0081dc5e53e2685f782d233c13a676db266dd722f1e2b1a6b71b3093e8ef9"
+          },
+          "seconds": 60.018543375015724,
+          "status": "CAPPED"
+        }
+      ]
+    },
+    {
+      "additional_case_cap": 240,
+      "bracket": [
+        128,
+        222
+      ],
+      "case": 5,
+      "conditioned": false,
+      "exact": false,
+      "first_death": null,
+      "first_unsat": 222,
+      "last_sat": 127,
+      "name": "FERMENT25",
+      "prior_census": null,
+      "querycap": 60,
+      "seconds": 231.4112150000292,
+      "seed": 1187653005,
+      "trace": [
+        {
+          "cap": 60,
+          "horizon": 254,
+          "input": {
+            "bytes": 57177,
+            "path": "generated/m103_1187/inputs/refineA3_FERMENT25_0_5_254.json",
+            "sha256": "40e68bbfc4b381685f62295f90b786154a24494f4ffb81adfccbfc4ba0bbaae1"
+          },
+          "output": {
+            "bytes": 179,
+            "path": "generated/m103_1187/outputs/refineA3_FERMENT25_0_5_254.json",
+            "sha256": "4bc9b847d1ce3ec1df0956aeb34cdf44cc65073fca24ba90343ba81f250ca174"
+          },
+          "seconds": 0.00196517,
+          "status": "UNSAT"
+        },
+        {
+          "cap": 60,
+          "horizon": 127,
+          "input": {
+            "bytes": 43320,
+            "path": "generated/m103_1187/inputs/refineA3_FERMENT25_0_5_127.json",
+            "sha256": "9c9c4cb9b244768569bce5dce73f51719f85dd9f7f1665e2e488bca24f554941"
+          },
+          "output": {
+            "bytes": 2704,
+            "path": "generated/m103_1187/outputs/refineA3_FERMENT25_0_5_127.json",
+            "sha256": "1c2fbf8bf2c7693c96ffe3e164e495e150a2ce4bf8f5167447a17ea1c7406aee"
+          },
+          "seconds": 34.60399920801865,
+          "status": "SAT",
+          "witness": {
+            "bytes": 3466,
+            "path": "generated/m103_1187/outputs/refineA3_FERMENT25_0_5_127_witness.json",
+            "sha256": "85c1eeefcfe3114b8d5b448271673a05cebed75a495e8deccc0bdace6d0533c2"
+          }
+        },
+        {
+          "cap": 60,
+          "horizon": 190,
+          "input": {
+            "bytes": 50183,
+            "path": "generated/m103_1187/inputs/refineA3_FERMENT25_0_5_190.json",
+            "sha256": "a47d51fe8ed65d691ba0369ed2bd60763cac173d4bd58758e19f0bdc06c75212"
+          },
+          "output": {
+            "bytes": 657,
+            "path": "generated/m103_1187/outputs/refineA3_FERMENT25_0_5_190.json",
+            "sha256": "82f3cce3ead18f5114d923b6a266f0e7a1b569efe5f8bffb0659f8be0af07f57"
+          },
+          "seconds": 60.01763158297399,
+          "status": "CAPPED"
+        },
+        {
+          "cap": 60,
+          "horizon": 222,
+          "input": {
+            "bytes": 53660,
+            "path": "generated/m103_1187/inputs/refineA3_FERMENT25_0_5_222.json",
+            "sha256": "4656083b1735378568f7a9c8a930e07848d70bfcd70a4b9a0fc2e6f8c0464d68"
+          },
+          "output": {
+            "bytes": 179,
+            "path": "generated/m103_1187/outputs/refineA3_FERMENT25_0_5_222.json",
+            "sha256": "4b6d947a59dc96bfdcd0b4db297cebb4d0da8c7436d690d0485b709ddb64557e"
+          },
+          "seconds": 0.00217733,
+          "status": "UNSAT"
+        },
+        {
+          "cap": 60,
+          "horizon": 174,
+          "input": {
+            "bytes": 48459,
+            "path": "generated/m103_1187/inputs/refineA3_FERMENT25_0_5_174.json",
+            "sha256": "61b6cf4a4fa5b5b6ed58a58b84a51cd555812f565beb87f379c0d185550d09ba"
+          },
+          "output": {
+            "bytes": 655,
+            "path": "generated/m103_1187/outputs/refineA3_FERMENT25_0_5_174.json",
+            "sha256": "c4487c826625c5f536af48a363d47331e187a4eefaae98ecc7427612cd554d12"
+          },
+          "seconds": 60.024643415992614,
+          "status": "CAPPED"
+        },
+        {
+          "cap": 60,
+          "horizon": 150,
+          "input": {
+            "bytes": 45835,
+            "path": "generated/m103_1187/inputs/refineA3_FERMENT25_0_5_150.json",
+            "sha256": "c702198d4cd164635017885f163421b32823a33e1d6f1cb06367e81797df4858"
+          },
+          "output": {
+            "bytes": 651,
+            "path": "generated/m103_1187/outputs/refineA3_FERMENT25_0_5_150.json",
+            "sha256": "585d3cfc75bcb2ef64e6e4bd980ef764dfe2085788047c62140d6edd54c02788"
+          },
+          "seconds": 60.017291166994255,
+          "status": "CAPPED"
+        }
+      ]
+    },
+    {
+      "additional_case_cap": 240,
+      "bracket": [
+        151,
+        222
+      ],
+      "case": 6,
+      "conditioned": false,
+      "exact": false,
+      "first_death": null,
+      "first_unsat": 222,
+      "last_sat": 150,
+      "name": "FERMENT25",
+      "prior_census": null,
+      "querycap": 60,
+      "seconds": 206.23934037500294,
+      "seed": 1187653006,
+      "trace": [
+        {
+          "cap": 60,
+          "horizon": 254,
+          "input": {
+            "bytes": 57175,
+            "path": "generated/m103_1187/inputs/refineA3_FERMENT25_0_6_254.json",
+            "sha256": "0d93fd2bebbfed5c00f0797b709d5484fc252676077dd3d65b7c23523abf2c57"
+          },
+          "output": {
+            "bytes": 179,
+            "path": "generated/m103_1187/outputs/refineA3_FERMENT25_0_6_254.json",
+            "sha256": "5230a405ad6d86c6c0e7fda91010cc1228a5a8ac1d163adc9207bbfc4633d03c"
+          },
+          "seconds": 0.00169392,
+          "status": "UNSAT"
+        },
+        {
+          "cap": 60,
+          "horizon": 127,
+          "input": {
+            "bytes": 43319,
+            "path": "generated/m103_1187/inputs/refineA3_FERMENT25_0_6_127.json",
+            "sha256": "72fdbed2ab53473d7a8393cd1efd335c8060f303ff06fb2202fe8eec4cce242c"
+          },
+          "output": {
+            "bytes": 2703,
+            "path": "generated/m103_1187/outputs/refineA3_FERMENT25_0_6_127.json",
+            "sha256": "3b1246aca2ba367afac31ac3b5b2fbfef86b1c9145ec3a1454878e1fe2da2ce1"
+          },
+          "seconds": 12.542763208039105,
+          "status": "SAT",
+          "witness": {
+            "bytes": 3467,
+            "path": "generated/m103_1187/outputs/refineA3_FERMENT25_0_6_127_witness.json",
+            "sha256": "d5a0ec58810f1d7421b586ca048688cdf115d0033e4b24ef1a607834d959a69c"
+          }
+        },
+        {
+          "cap": 60,
+          "horizon": 190,
+          "input": {
+            "bytes": 50180,
+            "path": "generated/m103_1187/inputs/refineA3_FERMENT25_0_6_190.json",
+            "sha256": "867e99213f89ffc2608a5257b9035a9b15c4679b524ab27b5b46fedf20882739"
+          },
+          "output": {
+            "bytes": 656,
+            "path": "generated/m103_1187/outputs/refineA3_FERMENT25_0_6_190.json",
+            "sha256": "a5b7c05b80781a9bc1ce6b511c442b726da894a2f01ef0993d0a14a8251797a5"
+          },
+          "seconds": 60.01676437497372,
+          "status": "CAPPED"
+        },
+        {
+          "cap": 60,
+          "horizon": 222,
+          "input": {
+            "bytes": 53658,
+            "path": "generated/m103_1187/inputs/refineA3_FERMENT25_0_6_222.json",
+            "sha256": "3573a141eea033147fabf0baa835158650b66a7b2222d95a08e604507869bcbd"
+          },
+          "output": {
+            "bytes": 179,
+            "path": "generated/m103_1187/outputs/refineA3_FERMENT25_0_6_222.json",
+            "sha256": "229cad25a4ce117699808f8032ecd6872dde156424d7cfc967ef21ecb022ff47"
+          },
+          "seconds": 0.00232721,
+          "status": "UNSAT"
+        },
+        {
+          "cap": 60,
+          "horizon": 174,
+          "input": {
+            "bytes": 48454,
+            "path": "generated/m103_1187/inputs/refineA3_FERMENT25_0_6_174.json",
+            "sha256": "74070da3d0bc742377e1b0833f07d6dec6fd2e4f04b0e2b5827a6e1cb261df4c"
+          },
+          "output": {
+            "bytes": 658,
+            "path": "generated/m103_1187/outputs/refineA3_FERMENT25_0_6_174.json",
+            "sha256": "b54433ed038da4ed053cf161b852a8aff86dbb343f8fe27d97fa580eaaaee94c"
+          },
+          "seconds": 60.01658033399144,
+          "status": "CAPPED"
+        },
+        {
+          "cap": 60,
+          "horizon": 150,
+          "input": {
+            "bytes": 45832,
+            "path": "generated/m103_1187/inputs/refineA3_FERMENT25_0_6_150.json",
+            "sha256": "90fc0764474717aada579496438c327886a34036a9b373facdde58f6e3d2eb58"
+          },
+          "output": {
+            "bytes": 2944,
+            "path": "generated/m103_1187/outputs/refineA3_FERMENT25_0_6_150.json",
+            "sha256": "ff39b65bd8df8315ef61359d2506e7080731eb34379e6313ee7380047f8908ae"
+          },
+          "seconds": 58.58984287502244,
+          "status": "SAT",
+          "witness": {
+            "bytes": 3922,
+            "path": "generated/m103_1187/outputs/refineA3_FERMENT25_0_6_150_witness.json",
+            "sha256": "2dbd18f3baff0363b4b8fe9eb2cf7378a90df967da5c4451f045dda1ddd1a001"
+          }
+        }
+      ]
+    },
+    {
+      "additional_case_cap": 240,
+      "bracket": [
+        151,
+        222
+      ],
+      "case": 7,
+      "conditioned": false,
+      "exact": false,
+      "first_death": null,
+      "first_unsat": 222,
+      "last_sat": 150,
+      "name": "FERMENT25",
+      "prior_census": null,
+      "querycap": 60,
+      "seconds": 184.96569712500786,
+      "seed": 1187653007,
+      "trace": [
+        {
+          "cap": 60,
+          "horizon": 254,
+          "input": {
+            "bytes": 57163,
+            "path": "generated/m103_1187/inputs/refineA3_FERMENT25_0_7_254.json",
+            "sha256": "fda4bcd8de0c2188f0488f942bbd84920008a1fb5da46d1fbabf31d8d2d8766d"
+          },
+          "output": {
+            "bytes": 179,
+            "path": "generated/m103_1187/outputs/refineA3_FERMENT25_0_7_254.json",
+            "sha256": "bcfca4b554cfc04d024e8b8d0d2800fe45e3c299ac6c205dd55ba737e2fb07cd"
+          },
+          "seconds": 0.00124654,
+          "status": "UNSAT"
+        },
+        {
+          "cap": 60,
+          "horizon": 127,
+          "input": {
+            "bytes": 43315,
+            "path": "generated/m103_1187/inputs/refineA3_FERMENT25_0_7_127.json",
+            "sha256": "cc827d407a40ae3d64850b718295d7a345a3c6e4acfd69c3681734fbbfc7f8a0"
+          },
+          "output": {
+            "bytes": 2710,
+            "path": "generated/m103_1187/outputs/refineA3_FERMENT25_0_7_127.json",
+            "sha256": "3955504b14e873b7dbdb521aec1c72652f8d011b7c932cfcfdb10368c9d7227f"
+          },
+          "seconds": 10.516742999956477,
+          "status": "SAT",
+          "witness": {
+            "bytes": 3471,
+            "path": "generated/m103_1187/outputs/refineA3_FERMENT25_0_7_127_witness.json",
+            "sha256": "74692ddd22e4cc2e8e093249cb3bca49c2f7f03b8aad502bd568ccfe5881c34a"
+          }
+        },
+        {
+          "cap": 60,
+          "horizon": 190,
+          "input": {
+            "bytes": 50174,
+            "path": "generated/m103_1187/inputs/refineA3_FERMENT25_0_7_190.json",
+            "sha256": "e719bffa231fe88b99bcc3a19fc8c5acc8e1f31c152884f0598ca2bb6d874d21"
+          },
+          "output": {
+            "bytes": 656,
+            "path": "generated/m103_1187/outputs/refineA3_FERMENT25_0_7_190.json",
+            "sha256": "fc5694b8fb5b14ff1439a45d054f2c4370e9336ebe40afdfdf27d82708c1c68f"
+          },
+          "seconds": 60.01597004203359,
+          "status": "CAPPED"
+        },
+        {
+          "cap": 60,
+          "horizon": 222,
+          "input": {
+            "bytes": 53647,
+            "path": "generated/m103_1187/inputs/refineA3_FERMENT25_0_7_222.json",
+            "sha256": "bb19fdbee1ff04b01609c29f839e3268312b3cf19c1a000bc4e154169c9a038a"
+          },
+          "output": {
+            "bytes": 179,
+            "path": "generated/m103_1187/outputs/refineA3_FERMENT25_0_7_222.json",
+            "sha256": "5ee905d87613cc5a828a5c094f637eb257191c6cc68fe0d4f108954e17862920"
+          },
+          "seconds": 0.00183042,
+          "status": "UNSAT"
+        },
+        {
+          "cap": 60,
+          "horizon": 174,
+          "input": {
+            "bytes": 48450,
+            "path": "generated/m103_1187/inputs/refineA3_FERMENT25_0_7_174.json",
+            "sha256": "af83b2b4f46d40c5d37d86e760fd5e92171f6b7e8aa8e6077881493e122dc871"
+          },
+          "output": {
+            "bytes": 655,
+            "path": "generated/m103_1187/outputs/refineA3_FERMENT25_0_7_174.json",
+            "sha256": "d5806668114f0288cb116503bd5b0497676b3dcd30bc3891d8891d40ccd2b288"
+          },
+          "seconds": 60.0121537920204,
+          "status": "CAPPED"
+        },
+        {
+          "cap": 60,
+          "horizon": 150,
+          "input": {
+            "bytes": 45828,
+            "path": "generated/m103_1187/inputs/refineA3_FERMENT25_0_7_150.json",
+            "sha256": "12d121780ca1a245bc912b12cff9c2a4c4390c328e056a5137a99950f9f586f1"
+          },
+          "output": {
+            "bytes": 2934,
+            "path": "generated/m103_1187/outputs/refineA3_FERMENT25_0_7_150.json",
+            "sha256": "e1153d7798c8a35337e622d2c3ed8db87209bfd5ead9e311bab213ed177c539c"
+          },
+          "seconds": 38.610454457986634,
+          "status": "SAT",
+          "witness": {
+            "bytes": 3911,
+            "path": "generated/m103_1187/outputs/refineA3_FERMENT25_0_7_150_witness.json",
+            "sha256": "24e88cb2dc249abbd7a4d63819141ac89a921759cf722a3086f0509ccb918ebe"
+          }
+        }
+      ]
+    },
+    {
+      "additional_case_cap": 240,
+      "bracket": [
+        193,
+        384
+      ],
+      "case": 0,
+      "conditioned": true,
+      "exact": false,
+      "first_death": null,
+      "first_unsat": 384,
+      "last_sat": 192,
+      "name": "FERMENT25",
+      "prior_census": null,
+      "querycap": 60,
+      "seconds": 213.73750341701088,
+      "seed": 1187653100,
+      "trace": [
+        {
+          "cap": 60,
+          "horizon": 254,
+          "input": {
+            "bytes": 57191,
+            "path": "generated/m103_1187/inputs/refineA3_FERMENT25_1_0_254.json",
+            "sha256": "0f2e8c38836d5e8b6dd25671c299bf34d52a72716cc5e0f99ca960f31cf127d4"
+          },
+          "output": {
+            "bytes": 655,
+            "path": "generated/m103_1187/outputs/refineA3_FERMENT25_1_0_254.json",
+            "sha256": "f4fe2fbae1bad37496e92afa0f300f14cf44451e1430066ad7c07ee3628717c2"
+          },
+          "seconds": 60.94976133300224,
+          "status": "CAPPED"
+        },
+        {
+          "cap": 60,
+          "horizon": 1027,
+          "input": {
+            "bytes": 141458,
+            "path": "generated/m103_1187/inputs/refineA3_FERMENT25_1_0_1027.json",
+            "sha256": "f2fdc8074833f22cbdabf55169a2133790957aae9b1bd8e547286b89569216b3"
+          },
+          "output": {
+            "bytes": 180,
+            "path": "generated/m103_1187/outputs/refineA3_FERMENT25_1_0_1027.json",
+            "sha256": "f0a48246b38e97289c0c3ecbbbd0e9a3e9f7f018f58590d93a8edc9d38c609a3"
+          },
+          "seconds": 0.00439804,
+          "status": "UNSAT"
+        },
+        {
+          "cap": 60,
+          "horizon": 513,
+          "input": {
+            "bytes": 85421,
+            "path": "generated/m103_1187/inputs/refineA3_FERMENT25_1_0_513.json",
+            "sha256": "ab8137f778e7c89a6a8c91d369e50563535581a3fa69df1b8e885b2f2ae42d1b"
+          },
+          "output": {
+            "bytes": 179,
+            "path": "generated/m103_1187/outputs/refineA3_FERMENT25_1_0_513.json",
+            "sha256": "da9a5753063c1eb5cbc2e6401b6b165b868400f78f40d888b3f0ecb878c46bc6"
+          },
+          "seconds": 0.00221283,
+          "status": "UNSAT"
+        },
+        {
+          "cap": 60,
+          "horizon": 256,
+          "input": {
+            "bytes": 57407,
+            "path": "generated/m103_1187/inputs/refineA3_FERMENT25_1_0_256.json",
+            "sha256": "18bb77015a0a6eab8cbb5cf5cd0bb2ceb3ab2a0ee754afb6632ffb571a7b1ce8"
+          },
+          "output": {
+            "bytes": 654,
+            "path": "generated/m103_1187/outputs/refineA3_FERMENT25_1_0_256.json",
+            "sha256": "83a75d564a8407d1328d28b3bfe15c2fc873e67d300682e67d0cbebf50659b31"
+          },
+          "seconds": 60.0170780000044,
+          "status": "CAPPED"
+        },
+        {
+          "cap": 60,
+          "horizon": 384,
+          "input": {
+            "bytes": 71384,
+            "path": "generated/m103_1187/inputs/refineA3_FERMENT25_1_0_384.json",
+            "sha256": "8f39d946d8e684892fe8c6adeef4b4f08b199be00261a85735c5fc1997c1ea15"
+          },
+          "output": {
+            "bytes": 179,
+            "path": "generated/m103_1187/outputs/refineA3_FERMENT25_1_0_384.json",
+            "sha256": "b191b4219a03ec76192f551bfd68bdfeebff8da1800ebcec5046ebf572b23170"
+          },
+          "seconds": 0.00151421,
+          "status": "UNSAT"
+        },
+        {
+          "cap": 60,
+          "horizon": 192,
+          "input": {
+            "bytes": 50410,
+            "path": "generated/m103_1187/inputs/refineA3_FERMENT25_1_0_192.json",
+            "sha256": "5d8665a4f43bbce1a95a4cf7dc09a664d0271e9803018509a993e38f3a18760a"
+          },
+          "output": {
+            "bytes": 3361,
+            "path": "generated/m103_1187/outputs/refineA3_FERMENT25_1_0_192.json",
+            "sha256": "ed8a6403b2c32a6988384d9d302d58010bc13e1313e3c41bf685014b4e5f623c"
+          },
+          "seconds": 14.275728834036272,
+          "status": "SAT",
+          "witness": {
+            "bytes": 4757,
+            "path": "generated/m103_1187/outputs/refineA3_FERMENT25_1_0_192_witness.json",
+            "sha256": "fae81140f8f898510ed4578da2f50cfa4751736c9065791f8111ad01d72b2971"
+          }
+        },
+        {
+          "cap": 60,
+          "horizon": 288,
+          "input": {
+            "bytes": 60893,
+            "path": "generated/m103_1187/inputs/refineA3_FERMENT25_1_0_288.json",
+            "sha256": "fecc3ccbfee3e99808dd3666b1b889b1684c7ff29b85370129db1826d2202546"
+          },
+          "output": {
+            "bytes": 653,
+            "path": "generated/m103_1187/outputs/refineA3_FERMENT25_1_0_288.json",
+            "sha256": "d197d694084f2c934b0678f94c52bd9161c02ac94af9b5aa5272f10003c22f1f"
+          },
+          "seconds": 60.019324834051076,
+          "status": "CAPPED"
+        }
+      ]
+    },
+    {
+      "additional_case_cap": 240,
+      "bracket": [
+        1,
+        513
+      ],
+      "case": 1,
+      "conditioned": true,
+      "exact": false,
+      "first_death": null,
+      "first_unsat": 513,
+      "last_sat": 0,
+      "name": "FERMENT25",
+      "prior_census": null,
+      "querycap": 60,
+      "seconds": 195.0423157500336,
+      "seed": 1187653101,
+      "trace": [
+        {
+          "cap": 60,
+          "horizon": 254,
+          "input": {
+            "bytes": 57166,
+            "path": "generated/m103_1187/inputs/refineA3_FERMENT25_1_1_254.json",
+            "sha256": "810b8783cc05603682de3cf9d4099341b3fc12b6daafbc051e80f3e85d4431cb"
+          },
+          "output": {
+            "bytes": 655,
+            "path": "generated/m103_1187/outputs/refineA3_FERMENT25_1_1_254.json",
+            "sha256": "b9227a9c3b8bbcf6ed64a41e98f83a06a8fab953bd9fe092480a8fc2c61414c0"
+          },
+          "seconds": 60.92687162500806,
+          "status": "CAPPED"
+        },
+        {
+          "cap": 60,
+          "horizon": 1027,
+          "input": {
+            "bytes": 141405,
+            "path": "generated/m103_1187/inputs/refineA3_FERMENT25_1_1_1027.json",
+            "sha256": "9413758a3fbc6ec5baba7a436240d6fab17c464d8bfd0aa3fa7ec7c5c9329280"
+          },
+          "output": {
+            "bytes": 180,
+            "path": "generated/m103_1187/outputs/refineA3_FERMENT25_1_1_1027.json",
+            "sha256": "2b7a182ebb7e14f4b11d4d607e2d0e4a75510c99ee8537d9a21ef1d10f0c086b"
+          },
+          "seconds": 0.00360883,
+          "status": "UNSAT"
+        },
+        {
+          "cap": 60,
+          "horizon": 513,
+          "input": {
+            "bytes": 85386,
+            "path": "generated/m103_1187/inputs/refineA3_FERMENT25_1_1_513.json",
+            "sha256": "784e36886d41c5fa2195a0a0d09ec2d868332b27c334eaf92b94f87c90d4459b"
+          },
+          "output": {
+            "bytes": 179,
+            "path": "generated/m103_1187/outputs/refineA3_FERMENT25_1_1_513.json",
+            "sha256": "a6a86fa3b6b6db56e3f5aa84829ad2fedd022d85fcb06c316ed63abeb0c32cf7"
+          },
+          "seconds": 0.00214433,
+          "status": "UNSAT"
+        },
+        {
+          "cap": 60,
+          "horizon": 256,
+          "input": {
+            "bytes": 57382,
+            "path": "generated/m103_1187/inputs/refineA3_FERMENT25_1_1_256.json",
+            "sha256": "9712ddf52e8fa9fb5b5ed2dec0da0521873b1e771d64cd4194b3579b83bd67ba"
+          },
+          "output": {
+            "bytes": 653,
+            "path": "generated/m103_1187/outputs/refineA3_FERMENT25_1_1_256.json",
+            "sha256": "e13f0ca1de3a14beebc9f7f2add6a681548366f26bb668882499740836dba3ac"
+          },
+          "seconds": 60.01967066701036,
+          "status": "CAPPED"
+        },
+        {
+          "cap": 60,
+          "horizon": 384,
+          "input": {
+            "bytes": 71357,
+            "path": "generated/m103_1187/inputs/refineA3_FERMENT25_1_1_384.json",
+            "sha256": "006ed5bbedf21d87e5f3646e431e7b5e2b37d233412928d910d9a35b9444f671"
+          },
+          "output": {
+            "bytes": 648,
+            "path": "generated/m103_1187/outputs/refineA3_FERMENT25_1_1_384.json",
+            "sha256": "3750dd61eed629e6013badd8c6995871d046f42d8f1f79bdab6240ee8b029eb1"
+          },
+          "seconds": 61.33295041602105,
+          "status": "CAPPED"
+        }
+      ]
+    },
+    {
+      "additional_case_cap": 240,
+      "bracket": [
+        193,
+        384
+      ],
+      "case": 2,
+      "conditioned": true,
+      "exact": false,
+      "first_death": null,
+      "first_unsat": 384,
+      "last_sat": 192,
+      "name": "FERMENT25",
+      "prior_census": null,
+      "querycap": 60,
+      "seconds": 218.02979991602479,
+      "seed": 1187653102,
+      "trace": [
+        {
+          "cap": 60,
+          "horizon": 254,
+          "input": {
+            "bytes": 57173,
+            "path": "generated/m103_1187/inputs/refineA3_FERMENT25_1_2_254.json",
+            "sha256": "2e17900cfc61269bc185d8124b13a1c5ce81e60420814056beb39225efe16c5f"
+          },
+          "output": {
+            "bytes": 655,
+            "path": "generated/m103_1187/outputs/refineA3_FERMENT25_1_2_254.json",
+            "sha256": "70d673ae1c96d3a5ab7ec50fc6552c3a36089cbd3afbc04c31aaccb2aafdef57"
+          },
+          "seconds": 60.015270165982656,
+          "status": "CAPPED"
+        },
+        {
+          "cap": 60,
+          "horizon": 1027,
+          "input": {
+            "bytes": 141436,
+            "path": "generated/m103_1187/inputs/refineA3_FERMENT25_1_2_1027.json",
+            "sha256": "65ed530efd1b1072dd8ec225369139f94097bc54ca5fc83deabf0feac287e772"
+          },
+          "output": {
+            "bytes": 180,
+            "path": "generated/m103_1187/outputs/refineA3_FERMENT25_1_2_1027.json",
+            "sha256": "20005a1360a049ec58749e116e8e93e18c60f152b0d51538b7d338a5b4c29e32"
+          },
+          "seconds": 0.00389054,
+          "status": "UNSAT"
+        },
+        {
+          "cap": 60,
+          "horizon": 513,
+          "input": {
+            "bytes": 85403,
+            "path": "generated/m103_1187/inputs/refineA3_FERMENT25_1_2_513.json",
+            "sha256": "0cf44cb34c56dcc53d3f597dd4c02faecb5e8b66b090d817f0d8db7b8374ff00"
+          },
+          "output": {
+            "bytes": 179,
+            "path": "generated/m103_1187/outputs/refineA3_FERMENT25_1_2_513.json",
+            "sha256": "175e410a5424443924606ea3df1b213e93a5988fd96de2fd8881008e1f416ec1"
+          },
+          "seconds": 0.00397879,
+          "status": "UNSAT"
+        },
+        {
+          "cap": 60,
+          "horizon": 256,
+          "input": {
+            "bytes": 57389,
+            "path": "generated/m103_1187/inputs/refineA3_FERMENT25_1_2_256.json",
+            "sha256": "8f697b7ac568269e31b41b63cdb830f498fb4b38750ebf7c0e1225b3639da75b"
+          },
+          "output": {
+            "bytes": 653,
+            "path": "generated/m103_1187/outputs/refineA3_FERMENT25_1_2_256.json",
+            "sha256": "33286e4b187f816f4e707a7c0a0fa92fcf2a45d4a1d1806f82ccd5797c83c033"
+          },
+          "seconds": 60.0125298750354,
+          "status": "CAPPED"
+        },
+        {
+          "cap": 60,
+          "horizon": 384,
+          "input": {
+            "bytes": 71366,
+            "path": "generated/m103_1187/inputs/refineA3_FERMENT25_1_2_384.json",
+            "sha256": "756fa3f4af81f2943884f4ceda1111309b913b6ab168e0f6180b8b276eba9dbb"
+          },
+          "output": {
+            "bytes": 179,
+            "path": "generated/m103_1187/outputs/refineA3_FERMENT25_1_2_384.json",
+            "sha256": "0da342d6f60791d265df6bcde47348b91f9dcdfea373f6f881d77b2dddc0315d"
+          },
+          "seconds": 0.00159321,
+          "status": "UNSAT"
+        },
+        {
+          "cap": 60,
+          "horizon": 192,
+          "input": {
+            "bytes": 50397,
+            "path": "generated/m103_1187/inputs/refineA3_FERMENT25_1_2_192.json",
+            "sha256": "c9ae37f1faf9432fa400f4e76ebc729b17ea6424c7b22ed9d7836bc727b2e5df"
+          },
+          "output": {
+            "bytes": 3352,
+            "path": "generated/m103_1187/outputs/refineA3_FERMENT25_1_2_192.json",
+            "sha256": "98acf12c9ea7ff2e06022d37844d90baa3641e0edd8b416ee6d7e3e5bfc600c9"
+          },
+          "seconds": 19.74874595901929,
+          "status": "SAT",
+          "witness": {
+            "bytes": 4736,
+            "path": "generated/m103_1187/outputs/refineA3_FERMENT25_1_2_192_witness.json",
+            "sha256": "98fed589f1fc95f0d04c0469e33ceafd622dcdaecef169f45b321832518a6f2c"
+          }
+        },
+        {
+          "cap": 60,
+          "horizon": 288,
+          "input": {
+            "bytes": 60872,
+            "path": "generated/m103_1187/inputs/refineA3_FERMENT25_1_2_288.json",
+            "sha256": "336229fc87fe569ab74747207b213cbee2ed6b6b8ff9a6d0d770fc3e9386ab50"
+          },
+          "output": {
+            "bytes": 653,
+            "path": "generated/m103_1187/outputs/refineA3_FERMENT25_1_2_288.json",
+            "sha256": "83829c798904b7e6f066e353204da2c9e112e3ab0e62b4c6370eaae659d50434"
+          },
+          "seconds": 60.02116104197921,
+          "status": "CAPPED"
+        }
+      ]
+    },
+    {
+      "additional_case_cap": 240,
+      "bracket": [
+        1,
+        513
+      ],
+      "case": 3,
+      "conditioned": true,
+      "exact": false,
+      "first_death": null,
+      "first_unsat": 513,
+      "last_sat": 0,
+      "name": "FERMENT25",
+      "prior_census": null,
+      "querycap": 60,
+      "seconds": 193.91710712498752,
+      "seed": 1187653103,
+      "trace": [
+        {
+          "cap": 60,
+          "horizon": 254,
+          "input": {
+            "bytes": 57169,
+            "path": "generated/m103_1187/inputs/refineA3_FERMENT25_1_3_254.json",
+            "sha256": "45be9126e1d009de3f43baf20eed1f70ab7e938aad93d2a9518ef70d4d0732aa"
+          },
+          "output": {
+            "bytes": 655,
+            "path": "generated/m103_1187/outputs/refineA3_FERMENT25_1_3_254.json",
+            "sha256": "564cd85988f201bb7860b79ead5a3f92697b1d24a312343230bfe75980408a06"
+          },
+          "seconds": 60.012677416962106,
+          "status": "CAPPED"
+        },
+        {
+          "cap": 60,
+          "horizon": 1027,
+          "input": {
+            "bytes": 141414,
+            "path": "generated/m103_1187/inputs/refineA3_FERMENT25_1_3_1027.json",
+            "sha256": "5b8974ae4450337dd065e0bd954588e8aa175b7f97f352f24406096dccab4079"
+          },
+          "output": {
+            "bytes": 180,
+            "path": "generated/m103_1187/outputs/refineA3_FERMENT25_1_3_1027.json",
+            "sha256": "1435bdfe5c73aa2e66bd31265af10cabf1ee02ae23ce638f6952cd16f66cd459"
+          },
+          "seconds": 0.00495546,
+          "status": "UNSAT"
+        },
+        {
+          "cap": 60,
+          "horizon": 513,
+          "input": {
+            "bytes": 85393,
+            "path": "generated/m103_1187/inputs/refineA3_FERMENT25_1_3_513.json",
+            "sha256": "fe75ca9999f521832ba227395b5b5d72abd7797fcb5d71c7077cedd594f1fcad"
+          },
+          "output": {
+            "bytes": 179,
+            "path": "generated/m103_1187/outputs/refineA3_FERMENT25_1_3_513.json",
+            "sha256": "ae964546937a6fa52e6e602ed1cdaa495cf07db986c774b252b33cf3ea579cad"
+          },
+          "seconds": 0.00187246,
+          "status": "UNSAT"
+        },
+        {
+          "cap": 60,
+          "horizon": 256,
+          "input": {
+            "bytes": 57385,
+            "path": "generated/m103_1187/inputs/refineA3_FERMENT25_1_3_256.json",
+            "sha256": "606967cdff6b62ad83f4d155c5749a8ebe2fdcc431bc18d2dfb8c116ebb7c068"
+          },
+          "output": {
+            "bytes": 652,
+            "path": "generated/m103_1187/outputs/refineA3_FERMENT25_1_3_256.json",
+            "sha256": "9424ae2a60921c88eb7c60d8c8305bfa6e5bdb1122553a865cd1a864f431ae2c"
+          },
+          "seconds": 60.79187891702168,
+          "status": "CAPPED"
+        },
+        {
+          "cap": 60,
+          "horizon": 384,
+          "input": {
+            "bytes": 71363,
+            "path": "generated/m103_1187/inputs/refineA3_FERMENT25_1_3_384.json",
+            "sha256": "2d72985ace148dd3792b788f1c1dc167fc5da89e5b0164fd336e81499627040a"
+          },
+          "output": {
+            "bytes": 650,
+            "path": "generated/m103_1187/outputs/refineA3_FERMENT25_1_3_384.json",
+            "sha256": "a4789f9c12a4d4dee7c3abcb8a713702c07a4233b461f3ac0372c96fe4ca23fe"
+          },
+          "seconds": 60.01981941697886,
+          "status": "CAPPED"
+        }
+      ]
+    },
+    {
+      "additional_case_cap": 240,
+      "bracket": [
+        193,
+        384
+      ],
+      "case": 4,
+      "conditioned": true,
+      "exact": false,
+      "first_death": null,
+      "first_unsat": 384,
+      "last_sat": 192,
+      "name": "FERMENT25",
+      "prior_census": null,
+      "querycap": 60,
+      "seconds": 215.65521037502913,
+      "seed": 1187653104,
+      "trace": [
+        {
+          "cap": 60,
+          "horizon": 254,
+          "input": {
+            "bytes": 57183,
+            "path": "generated/m103_1187/inputs/refineA3_FERMENT25_1_4_254.json",
+            "sha256": "e78aa41b18815cfb266081ebe892b509e2d012c3216ea4d98febfac7c8c7c648"
+          },
+          "output": {
+            "bytes": 655,
+            "path": "generated/m103_1187/outputs/refineA3_FERMENT25_1_4_254.json",
+            "sha256": "4633de63ed5f74bd8b040c8a2caffdf09314cf758ec672e8b84f042375e8210d"
+          },
+          "seconds": 60.83868674997939,
+          "status": "CAPPED"
+        },
+        {
+          "cap": 60,
+          "horizon": 1027,
+          "input": {
+            "bytes": 141450,
+            "path": "generated/m103_1187/inputs/refineA3_FERMENT25_1_4_1027.json",
+            "sha256": "6fe83e1189b85500099b2008f4757d268045fef45e3d256ae7327a2a16a5bc4f"
+          },
+          "output": {
+            "bytes": 178,
+            "path": "generated/m103_1187/outputs/refineA3_FERMENT25_1_4_1027.json",
+            "sha256": "cf7fb12f91821f9a5d0e18c752150f39a04525e204ab7834c2f45633584b86fd"
+          },
+          "seconds": 0.006352,
+          "status": "UNSAT"
+        },
+        {
+          "cap": 60,
+          "horizon": 513,
+          "input": {
+            "bytes": 85407,
+            "path": "generated/m103_1187/inputs/refineA3_FERMENT25_1_4_513.json",
+            "sha256": "619fc96eab41972a7f3e5cafefbc60c2ba90153e3ab365b585e396b9429084bb"
+          },
+          "output": {
+            "bytes": 179,
+            "path": "generated/m103_1187/outputs/refineA3_FERMENT25_1_4_513.json",
+            "sha256": "464dc61913d5f7b145121b4e9a750ba15b133c6bc0268b0a36abdf6793cc8012"
+          },
+          "seconds": 0.00271796,
+          "status": "UNSAT"
+        },
+        {
+          "cap": 60,
+          "horizon": 256,
+          "input": {
+            "bytes": 57399,
+            "path": "generated/m103_1187/inputs/refineA3_FERMENT25_1_4_256.json",
+            "sha256": "04d92914dfe3d2704b9e75485de76d92b18ef4e3e153208a10c9232064c3e323"
+          },
+          "output": {
+            "bytes": 651,
+            "path": "generated/m103_1187/outputs/refineA3_FERMENT25_1_4_256.json",
+            "sha256": "38671f4487bb8913bc0b506e482d627cc76c353bf851deefedc988c27dddaaeb"
+          },
+          "seconds": 60.83598991698818,
+          "status": "CAPPED"
+        },
+        {
+          "cap": 60,
+          "horizon": 384,
+          "input": {
+            "bytes": 71369,
+            "path": "generated/m103_1187/inputs/refineA3_FERMENT25_1_4_384.json",
+            "sha256": "50175785b6ebea740e5b910e2b0268b5c6ee9cd00290c88a93393d37dee01950"
+          },
+          "output": {
+            "bytes": 179,
+            "path": "generated/m103_1187/outputs/refineA3_FERMENT25_1_4_384.json",
+            "sha256": "53553846222740eb2c904e75fe49830cdd58f337c8333b62d33f420af8802fe7"
+          },
+          "seconds": 0.00186183,
+          "status": "UNSAT"
+        },
+        {
+          "cap": 60,
+          "horizon": 192,
+          "input": {
+            "bytes": 50403,
+            "path": "generated/m103_1187/inputs/refineA3_FERMENT25_1_4_192.json",
+            "sha256": "0e5726134576c0f9bfb5df94859c573b21b037d6b3f2ff74b7a93ca7c1a0b612"
+          },
+          "output": {
+            "bytes": 3352,
+            "path": "generated/m103_1187/outputs/refineA3_FERMENT25_1_4_192.json",
+            "sha256": "793a601cdc71468e6b5bb6ef20168bff0803945b2ed19ce21a5907df7155e6dc"
+          },
+          "seconds": 16.084939791006036,
+          "status": "SAT",
+          "witness": {
+            "bytes": 4742,
+            "path": "generated/m103_1187/outputs/refineA3_FERMENT25_1_4_192_witness.json",
+            "sha256": "d7c32491feb6c0c918cbc786625990df4adde22262b3d454d530434ab8d98c09"
+          }
+        },
+        {
+          "cap": 60,
+          "horizon": 288,
+          "input": {
+            "bytes": 60883,
+            "path": "generated/m103_1187/inputs/refineA3_FERMENT25_1_4_288.json",
+            "sha256": "bbf15cd906420468c951fe4f731d474f4eb2a660fd69609c6768384c7021f303"
+          },
+          "output": {
+            "bytes": 650,
+            "path": "generated/m103_1187/outputs/refineA3_FERMENT25_1_4_288.json",
+            "sha256": "08c1f31bfcf9eaefacb36f9b1ee93a4ffd26d5549d933546c5f79f8d554eb4cb"
+          },
+          "seconds": 60.01852833398152,
+          "status": "CAPPED"
+        }
+      ]
+    },
+    {
+      "additional_case_cap": 240,
+      "bracket": [
+        1,
+        513
+      ],
+      "case": 5,
+      "conditioned": true,
+      "exact": false,
+      "first_death": null,
+      "first_unsat": 513,
+      "last_sat": 0,
+      "name": "FERMENT25",
+      "prior_census": null,
+      "querycap": 60,
+      "seconds": 193.28894729202148,
+      "seed": 1187653105,
+      "trace": [
+        {
+          "cap": 60,
+          "horizon": 254,
+          "input": {
+            "bytes": 57168,
+            "path": "generated/m103_1187/inputs/refineA3_FERMENT25_1_5_254.json",
+            "sha256": "6d6194a0367cba5e546f038afbcbf6776b398546b0c04e145e5271b36f958636"
+          },
+          "output": {
+            "bytes": 655,
+            "path": "generated/m103_1187/outputs/refineA3_FERMENT25_1_5_254.json",
+            "sha256": "fd8c66d1874f9bd0cd137cbd7467cd64552e0ed96a015046d04643fbb1065b9d"
+          },
+          "seconds": 60.54499158397084,
+          "status": "CAPPED"
+        },
+        {
+          "cap": 60,
+          "horizon": 1027,
+          "input": {
+            "bytes": 141426,
+            "path": "generated/m103_1187/inputs/refineA3_FERMENT25_1_5_1027.json",
+            "sha256": "21799eae4799a21bb100973f6fdb8fd2a8a2438c2f5305384cf6c2b1c6f4a869"
+          },
+          "output": {
+            "bytes": 180,
+            "path": "generated/m103_1187/outputs/refineA3_FERMENT25_1_5_1027.json",
+            "sha256": "0e4bab8c1f1a3d447a6cd2762d5f30be73e094cda2d1e0e44826e4052efa1e35"
+          },
+          "seconds": 0.00367067,
+          "status": "UNSAT"
+        },
+        {
+          "cap": 60,
+          "horizon": 513,
+          "input": {
+            "bytes": 85396,
+            "path": "generated/m103_1187/inputs/refineA3_FERMENT25_1_5_513.json",
+            "sha256": "569fa1bcf74a47ddb888c1e4e03a7ddfd28c1c707f2de3ac39689cfbda241380"
+          },
+          "output": {
+            "bytes": 179,
+            "path": "generated/m103_1187/outputs/refineA3_FERMENT25_1_5_513.json",
+            "sha256": "7497541fc901a6278643e8a356b6f51a72ae5548cdf03b5bfc9c9ac8f8f132c7"
+          },
+          "seconds": 0.00289187,
+          "status": "UNSAT"
+        },
+        {
+          "cap": 60,
+          "horizon": 256,
+          "input": {
+            "bytes": 57383,
+            "path": "generated/m103_1187/inputs/refineA3_FERMENT25_1_5_256.json",
+            "sha256": "aefd12d2170c1bbaca5711943c97df08142f93d393108791fa23d54865dabc1f"
+          },
+          "output": {
+            "bytes": 656,
+            "path": "generated/m103_1187/outputs/refineA3_FERMENT25_1_5_256.json",
+            "sha256": "0ad26483710252aecaf54b79da571e31ed054717bfba01138e82d185ff752097"
+          },
+          "seconds": 60.01586816605413,
+          "status": "CAPPED"
+        },
+        {
+          "cap": 60,
+          "horizon": 384,
+          "input": {
+            "bytes": 71361,
+            "path": "generated/m103_1187/inputs/refineA3_FERMENT25_1_5_384.json",
+            "sha256": "918ba062a12a4c6fd624c47d48790c05e229f95fa6165c71636d3d802f2c6f24"
+          },
+          "output": {
+            "bytes": 646,
+            "path": "generated/m103_1187/outputs/refineA3_FERMENT25_1_5_384.json",
+            "sha256": "0fcafc00bd5d8c2cc3f39bc57599949548d5d739c55a0a4bc90337b0b38cb929"
+          },
+          "seconds": 60.02231537498301,
+          "status": "CAPPED"
+        }
+      ]
+    },
+    {
+      "additional_case_cap": 240,
+      "bracket": [
+        1,
+        513
+      ],
+      "case": 6,
+      "conditioned": true,
+      "exact": false,
+      "first_death": null,
+      "first_unsat": 513,
+      "last_sat": 0,
+      "name": "FERMENT25",
+      "prior_census": null,
+      "querycap": 60,
+      "seconds": 192.564040999976,
+      "seed": 1187653106,
+      "trace": [
+        {
+          "cap": 60,
+          "horizon": 254,
+          "input": {
+            "bytes": 57167,
+            "path": "generated/m103_1187/inputs/refineA3_FERMENT25_1_6_254.json",
+            "sha256": "a25374a9ebc134dcfb1a6f9db3b5e561e25d43072f648e80a67bd8d522d3e8df"
+          },
+          "output": {
+            "bytes": 654,
+            "path": "generated/m103_1187/outputs/refineA3_FERMENT25_1_6_254.json",
+            "sha256": "7a489e44f2644156b8d07cc6a6c47aeadb7e387110138f7eef43dc7061edfcda"
+          },
+          "seconds": 60.01911700004712,
+          "status": "CAPPED"
+        },
+        {
+          "cap": 60,
+          "horizon": 1027,
+          "input": {
+            "bytes": 141426,
+            "path": "generated/m103_1187/inputs/refineA3_FERMENT25_1_6_1027.json",
+            "sha256": "e0ffe031b6cb9c950f2e9785b26594dae5413204f1fe70ea4a4038fa8ecbf875"
+          },
+          "output": {
+            "bytes": 180,
+            "path": "generated/m103_1187/outputs/refineA3_FERMENT25_1_6_1027.json",
+            "sha256": "c5552059c9b25255af05824f2fee3abaac2e494f555062197a9d7f129bad9092"
+          },
+          "seconds": 0.00358346,
+          "status": "UNSAT"
+        },
+        {
+          "cap": 60,
+          "horizon": 513,
+          "input": {
+            "bytes": 85397,
+            "path": "generated/m103_1187/inputs/refineA3_FERMENT25_1_6_513.json",
+            "sha256": "44e6616590592429fb6b9dd66eab22dfbb21f980192896dbeb757494a2b474e0"
+          },
+          "output": {
+            "bytes": 179,
+            "path": "generated/m103_1187/outputs/refineA3_FERMENT25_1_6_513.json",
+            "sha256": "4b39f449009fc2eb2b44a97a3ee3e2ee8371e2d102cd2ed832ae9563261d5970"
+          },
+          "seconds": 0.00188737,
+          "status": "UNSAT"
+        },
+        {
+          "cap": 60,
+          "horizon": 256,
+          "input": {
+            "bytes": 57382,
+            "path": "generated/m103_1187/inputs/refineA3_FERMENT25_1_6_256.json",
+            "sha256": "6d84580cb68cbdca7c5ae56bfd769426f376f7d23f8a8a425e314cde317b8ef2"
+          },
+          "output": {
+            "bytes": 653,
+            "path": "generated/m103_1187/outputs/refineA3_FERMENT25_1_6_256.json",
+            "sha256": "902d767158798fcb6ed86c65ff02cb9316179f166a496cef060a2a3e6c72a531"
+          },
+          "seconds": 60.11866437498247,
+          "status": "CAPPED"
+        },
+        {
+          "cap": 60,
+          "horizon": 384,
+          "input": {
+            "bytes": 71360,
+            "path": "generated/m103_1187/inputs/refineA3_FERMENT25_1_6_384.json",
+            "sha256": "f9ec76609f040ecb0bfc72cd45133ff855b7c79d7b4954ca1e64b00897eb5fe8"
+          },
+          "output": {
+            "bytes": 647,
+            "path": "generated/m103_1187/outputs/refineA3_FERMENT25_1_6_384.json",
+            "sha256": "7f4b117e74dc50177067a261efe9523dfbec178f9a426b83540d6e30ddad42d6"
+          },
+          "seconds": 60.019452167034615,
+          "status": "CAPPED"
+        }
+      ]
+    },
+    {
+      "additional_case_cap": 240,
+      "bracket": [
+        1,
+        513
+      ],
+      "case": 7,
+      "conditioned": true,
+      "exact": false,
+      "first_death": null,
+      "first_unsat": 513,
+      "last_sat": 0,
+      "name": "FERMENT25",
+      "prior_census": null,
+      "querycap": 60,
+      "seconds": 192.94596124999225,
+      "seed": 1187653107,
+      "trace": [
+        {
+          "cap": 60,
+          "horizon": 254,
+          "input": {
+            "bytes": 57175,
+            "path": "generated/m103_1187/inputs/refineA3_FERMENT25_1_7_254.json",
+            "sha256": "87de31e89c988e530c7ad2a8404552404255fa16e7874da1892f1d051d0169cc"
+          },
+          "output": {
+            "bytes": 657,
+            "path": "generated/m103_1187/outputs/refineA3_FERMENT25_1_7_254.json",
+            "sha256": "8484a3d17ece01f2ff44affbe143697d238612f0738ec599af247180253eacfb"
+          },
+          "seconds": 60.01981262495974,
+          "status": "CAPPED"
+        },
+        {
+          "cap": 60,
+          "horizon": 1027,
+          "input": {
+            "bytes": 141447,
+            "path": "generated/m103_1187/inputs/refineA3_FERMENT25_1_7_1027.json",
+            "sha256": "f33234f1aa1723ccdcdbd2b0915c9540bb27a8a9309d1918d73b6c0e456362de"
+          },
+          "output": {
+            "bytes": 180,
+            "path": "generated/m103_1187/outputs/refineA3_FERMENT25_1_7_1027.json",
+            "sha256": "4bf37fddf9c3df1e0c55a31e172d0a6254740c0bf2901fba1d8fb26c8f2904e2"
+          },
+          "seconds": 0.00416029,
+          "status": "UNSAT"
+        },
+        {
+          "cap": 60,
+          "horizon": 513,
+          "input": {
+            "bytes": 85407,
+            "path": "generated/m103_1187/inputs/refineA3_FERMENT25_1_7_513.json",
+            "sha256": "b798b88556bc3f6d97401dd913d8b1124c1494a8d6787462c074ac580a7ce83d"
+          },
+          "output": {
+            "bytes": 179,
+            "path": "generated/m103_1187/outputs/refineA3_FERMENT25_1_7_513.json",
+            "sha256": "d9b441cda0b0a21023ceb4d0ae5c2ffa3e60384ed712699e2ebf979e766a2a8d"
+          },
+          "seconds": 0.00206804,
+          "status": "UNSAT"
+        },
+        {
+          "cap": 60,
+          "horizon": 256,
+          "input": {
+            "bytes": 57391,
+            "path": "generated/m103_1187/inputs/refineA3_FERMENT25_1_7_256.json",
+            "sha256": "8503de787a5241105c5dc5a679f38efafae8a26b4ea333b3f7c3a9cea7ce4934"
+          },
+          "output": {
+            "bytes": 655,
+            "path": "generated/m103_1187/outputs/refineA3_FERMENT25_1_7_256.json",
+            "sha256": "9f7e42e4951701666d081cecfd0925add2c9d9ffc7cd0e29b87c9bade510a90f"
+          },
+          "seconds": 60.04018275003182,
+          "status": "CAPPED"
+        },
+        {
+          "cap": 60,
+          "horizon": 384,
+          "input": {
+            "bytes": 71370,
+            "path": "generated/m103_1187/inputs/refineA3_FERMENT25_1_7_384.json",
+            "sha256": "1c42b1635a6008d793f2a7e171356919d8d7d4e4e6436a4d6c446055e77330d8"
+          },
+          "output": {
+            "bytes": 645,
+            "path": "generated/m103_1187/outputs/refineA3_FERMENT25_1_7_384.json",
+            "sha256": "d422b40b36dbd451ca8ab37365e26c0dcea644aec37927ba2dfe4775c6de261b"
+          },
+          "seconds": 60.01891704200534,
+          "status": "CAPPED"
+        }
+      ]
+    }
+  ],
+  "threshold_verdict": "RIGID",
+  "unmeasurable": false
+}

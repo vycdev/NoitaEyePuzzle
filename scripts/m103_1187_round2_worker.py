@@ -63,7 +63,7 @@ def flexibility(name,seed,conditioned,out):
 def controls(out):
  rng=random.Random(1187698000);full=[]
  for name in ROUND:
-  pt=[[rng.randrange(27) for _ in range(n)] for n in L];key=[rng.randrange(1,83),rng.randrange(83)];ct=emit(name,key,pt);r=decode(name,ct,supplied=key);assert r['status']=='SAT' and r['witnesses'][-1]['plaintext']==pt;full.append(dict(name=name,correct=1027))
+  pt=[[rng.randrange(27) for _ in range(n)] for n in L];key=[rng.randrange(1,83),rng.randrange(83)];ct=emit(name,key,pt);assert independent_encrypt(name,key,pt)==ct;r=decode(name,ct,supplied=key);assert r['status']=='SAT' and r['witnesses'][-1]['plaintext']==pt;full.append(dict(name=name,correct=1027))
  write(out,dict(status='PASS',full=full,legality='Full6806tupleenumerationwithdeterministicinverseandliteralemitreplay. Thresholdfirstdeathreplayedexactlyatd-1SATanddUNSAT.',faults='Generic48miniatureexactlegality,twoindependentcontradictionsandnoinjectivitymutantalreadyinCONTROLS1187; affineadapterfullkeycontrolabove.'))
 if __name__=='__main__':
  if sys.argv[1]=='admission':admission(sys.argv[2],Path(sys.argv[3]))

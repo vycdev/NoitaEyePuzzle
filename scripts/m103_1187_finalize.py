@@ -31,6 +31,8 @@ def manifest():
 
 def pending():
  props=read(R/'PROPOSALS_FINAL1187.json');a1={r['name']:r for r in read(R/'A1_1187.json')};a2={r['name']:r for r in read(R/'A2_1187.json')};col={r['name']:r for r in read(R/'A2C1187.json')};a3={r['name']:r for r in read(R/'A3_1187.json')};eye=read(R/'EYE1187.json') if (R/'EYE1187.json').exists() else {};gates=read(R/'GATE1187.json') if (R/'GATE1187.json').exists() else dict(summary=[]);lines=['# Step1187 Tier1 rows for lane1','All eleven machines that matched the early symbol-count screen recovered their practice messages exactly when given a short opening. No readable Eye message appeared; random-message tests still could not decide whether these machines were flexible enough, and the report records every fresh gate and comparison.','|Date / tier / identifier|Mechanism and test|Result|Verdict / scope|\n|---|---|---|---|']
+ if (R/'A3_FINAL1187.json').exists():
+  for r in read(R/'A3_FINAL1187.json')['rows']:a3[r['name']]=a3.get(r['name'],{})|r
  for p in props:
   n=p['name'];c=col[n];en=c['bands']['EN'];fi=c['bands']['FI'];d=read(R/f'A4_{n}1187.json') if (R/f'A4_{n}1187.json').exists() else {};r=a3.get(n,{});v=c['verdict'] if c['verdict']!='PASS' else r.get('verdict','UNRUN_TIME_LIMIT');lines.append(f"|2026-11-08 /Tier1 /M103-{n} /{p['classification']}|{p['mechanism']} Paidmechanical0+naming413.8993bits. A1jointwitness,COPYCORE1169,columnK,A3exactnaminghidden,NH24.|A1{a1[n]['verdict']};A2{a2[n]['passing']}/8;ENK{en['q025']}–{en['q975']};FIA30K{fi['q025']}–{fi['q975']};A4{d.get('correct','UNRUN')}/1027.|{v};capsUNKNOWN,notexclusion. [Report](../MARATHON103_20261108.md)|")
  if (R/'ROUND2_1187.json').exists():
@@ -47,13 +49,15 @@ def main():
  report();res=resources();manifest();pending();now=clock('stage5_science_complete');summary=dict(start=START.isoformat(),closeout=now,proposals=14,scoped_new_axes=7,A1_deaths=0,A2_deaths=0,A2c_deaths=3,A3=read(R/'A3_1187.json'),A4_correct=[read(p)['correct'] for p in sorted(R.glob('A4_*1187.json')) if not p.name.startswith('A4_SEAL')],resources=res,gate=read(R/'GATE1187.json') if (R/'GATE1187.json').exists() else None,Eye=read(R/'EYE1187.json') if (R/'EYE1187.json').exists() else None,round2=read(R/'ROUND2_1187.json') if (R/'ROUND2_1187.json').exists() else None)
  # Inline A3/round2 tables can grow; keep only the compact per-model summaries.
  summary['A3']=[{k:v for k,v in x.items() if k!='cases'} for x in summary['A3']]
+ if (R/'A3_FINAL1187.json').exists():summary['A3_final']=read(R/'A3_FINAL1187.json')['rows']
+ if (R/'A3_REFINE1187.json').exists():summary['A3_refinement']={k:v for k,v in read(R/'A3_REFINE1187.json').items() if k!='rows'}
  if summary['round2']:summary['round2']=[dict(name=r['name'],A3=r['A3']['verdict'],iid_median=r['A3']['iid_median']) for r in summary['round2']['rows']]
  if summary['gate']:summary['gate']=summary['gate']['summary']
  if summary['Eye']:summary['Eye']=summary['Eye'].get('comparisons',[])
  write(R/'SUMMARY1187.json',summary)
  with (ROOT/'notes/MARATHON103_20261108.md').open('a') as f:
   f.write('\n\nIndependent synthetic replay: '+json.dumps(read(R/'REPLAY1187.json'),sort_keys=True)+'\n\nResources: '+json.dumps(res,sort_keys=True)+'\n\nCharged awake research/replay time: '+str(round(now['awake_seconds'],3))+'seconds; allownednumericalchildrenreaped. [Compactsummary](../results/marathon103_1187_20261108/SUMMARY1187.json).\n\nNEXT: Implement a learned-clause naming-hidden solver for SOW15 and certify its255-cell random-string boundary on fresh controls.\n')
- checkpoint('stage5 independent replay resources twenty-proposal handoff and final artifact checks')
+ checkpoint('stage5 independent replay resources proposal handoff and final artifact checks')
  write(R/'FINISH1187.json',dict(utc=dt.datetime.now(dt.timezone.utc).isoformat(),awake_seconds=(dt.datetime.now(dt.timezone.utc)-START).total_seconds(),commit=subprocess.check_output(['git','rev-parse','HEAD'],text=True).strip(),pushed=True,all_task_workers_finished=True))
  checkpoint('stage5 final delivery receipt')
 if __name__=='__main__':main()

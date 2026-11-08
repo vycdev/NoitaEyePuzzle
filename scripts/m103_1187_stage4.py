@@ -29,7 +29,9 @@ def query(case,h,cap):
   for w in r.get('witnesses',[]):assert independent_encrypt(name,w['key'],w['plaintext'])==prefix(ct,h)
   result['independent_scalar_replay']=True
   case['lo']=max(case['lo'],h)
-  if h==1027:result['certification']=certify(name,ct,r)
+  if h==1027:
+   result['certification']=certify(name,ct,r)
+   for w in r.get('witnesses',[]):print('FULL_SAT_PUZZLE_TEXT',name,case['kind'],case['case'],json.dumps([''.join(ABC[a] for a in row) for row in w['plaintext']]),flush=True)
  elif r['status']=='UNSAT':case['hi']=h if case['hi'] is None else min(case['hi'],h)
  case['trace'].append(result);savecase(case);return case
 
