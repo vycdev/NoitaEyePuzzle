@@ -14,6 +14,9 @@ def call(cfg,ct,cap,tag,**kw):
  with(G/f'logs/{tag}.log').open('w')as f:m=run([str(ENGINE),str(ip),str(op)],cap+2,rp,stdout=f)
  dump('SEAL_'+tag,dict(utc=utc(),input=pin(ip),output=pin(op)if op.exists()else None,resource=pin(rp),sealed_before_answers=True))
  o=read(op)if op.exists()and m['reason']=='EXIT'else dict(status='CAPPED',seconds=m['seconds'],external_reason=m['reason'])
+ if o['status']=='UNSAT':
+  expected=math.prod(len(cfg[n])for n in ['periods','ranks','multipliers','powers','shifts'])
+  assert o['complete']and o['outer_entered']==expected,('INCOMPLETE_NEGATIVE',o.get('outer_entered'),expected)
  if o['status']=='SAT':
   for s in o['solutions']:verify(s,cfg,ct,kw.get('rtl',False))
  return o|dict(resource=m,output_pin=pin(op)if op.exists()else None)

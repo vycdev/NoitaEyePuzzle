@@ -23,7 +23,8 @@ def pin(p):
  p=Path(p);return dict(path=str(p.relative_to(ROOT))if p.is_relative_to(ROOT)else str(p),bytes=p.stat().st_size,sha256=hashlib.sha256(p.read_bytes()).hexdigest())
 def disk(stage):
  x=dict(utc=utc(),stage=stage,free_bytes=shutil.disk_usage(ROOT).free,minimum_bytes=5*1024**3)
- p=R/'DISK1210.json';o=read(p)if p.exists()else dict(rows=[]);o['rows'].append(x);write(p,o)
+ filename='DISK_JOB1210.json'if os.environ.get('LONGJOB_NAME')=='basepre_job_1210'else'DISK_X1210.json'
+ p=R/filename;o=read(p)if p.exists()else dict(rows=[]);o['rows'].append(x);write(p,o)
  return x['free_bytes']>=x['minimum_bytes']
 def clock(stage):
  x=dict(utc=utc(),stage=stage,charged_awake_seconds=(dt.datetime.now(dt.timezone.utc)-START).total_seconds(),method='UTC elapsed on owner-declared nonsleeping Mac')
