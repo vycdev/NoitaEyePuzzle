@@ -7,6 +7,21 @@ prefilter rejections already recorded by the frozen pipeline.
 from mg1189_common import *
 
 def certificate():
+ alphabet_rows=[]
+ for ip in sorted((G/'inputs').glob('*.json')):
+  spec=read(ip)
+  if not isinstance(spec,dict)or'config'not in spec or'ct'not in spec:continue
+  assert all(isinstance(g,int)and 0<=g<83 for row in spec['ct']for g in row)
+  op=G/'outputs'/ip.name
+  if not op.exists():continue
+  o=read(op)
+  for kind,w in [('full',o if o.get('status')=='SAT'else None),('prefix',o.get('prefix_witness'))]:
+   if not w:continue
+   pt=w['plaintext'];assert len(pt)<=len(spec['ct'])
+   assert all(len(row)<=len(ctrow)for row,ctrow in zip(pt,spec['ct']))
+   assert all(isinstance(a,int)and 0<=a<27 for row in pt for a in row)
+   alphabet_rows.append(dict(output=pin(op),kind=kind,characters=sum(map(len,pt))))
+ write(R/'ALPHABET_REPLAY1189.json',dict(status='PASS',returned_keys=len(alphabet_rows),rows=alphabet_rows,source_order=ABC))
  z=read(G/'inputs/eye_once.json');ct=z.get('ct',z.get('ciphertext'));entries=read(G/'menu/real.json')[:1024]
  witnesses=[];unexplained=[]
  for e in entries:
@@ -29,6 +44,10 @@ def polish():
  path=ROOT/'notes/M1GATE_20261108.md';s=path.read_text()
  cert=read(R/'FORM_BIGRAM_CERTIFICATE1189.json')
  extra=(f"\nThe report-only literal replay finds direct same-bigram contradictions in {cert['literal_bigram_rejections']}/{cert['forms']} forms; earliest zero-based cells: {cert['earliest_cell_counts']}. Identical previous/current letters at the same pre49 clock force one glyph for every key. The representative and complete witness manifest are in FORM_BIGRAM_CERTIFICATE1189.\n")
+ frozen_controls=[x['label']for x in read(R/'FREEZE1189.json')['controls']]
+ ran=[x['label']for x in death['rows']if x['label']!='Eye'];unrun=[x for x in frozen_controls if x not in ran]
+ write(R/'CONTROL_COVERAGE1189.json',dict(equal_cap_controls_run=ran,unrun_under_frozen_fallback=unrun,measured_rank=death['rank'],all12_control_rank='UNKNOWN',all12_ascending_rank_interval=[1,13]))
+ extra+=f"\nThe measured rank uses {len(ran)} equal-cap controls. The frozen fallback left {unrun} unrun; no complete twelve-control rank is claimed. Across all twelve, the rank remains in [1,13]. Optional r=4/r=5 pilots reuse the exposed1186devtexts, not the fresh1189books, and earn no gate credit. The initial filename-only results lookup was broader than the exact-path rule; SCOPE1189 records it, with no private-fixture or other-lane output content access.\n"
  nextline='NEXT: Run the 131 surviving LEGACY cribs with paired decoys through the frozen M1-6 C12 solver.'
  s=s.split('\nNEXT:')[0]+extra+'\n'+nextline+'\n'
  s=s.replace('|None|','|not returned|')
@@ -41,6 +60,9 @@ def polish():
  f'|1189-MENU|Surviving M1-6 C12 entries produce complete readable text|Inherited4/4C12gate; paired30s fits and A27v3|UNCLEAR|{json.dumps(menu["counts"],separators=(",",":"))}; MENU_EXCESS {menu["MENU_EXCESS"]}|']
  (ROOT/'notes/pending/step1189_IDEAS_ROWS.md').write_text('\n'.join(rows)+'\n')
  scope=read(R/'SCOPE1189.json');scope['initial_discovery']=scope['initial_discovery'].replace('exact-path preference','exact-path rule');write(R/'SCOPE1189.json',scope)
+ import platform,numpy
+ write(R/'ENVIRONMENT1189.json',dict(python=sys.version,executable=sys.executable,numpy=numpy.__version__,platform=platform.platform(),machine=platform.machine(),compiler=subprocess.check_output(['clang++','--version'],text=True),packages_installed=False,numerical_workers=1,library_threads=1))
+ manifest=read(R/'GENERATED_MANIFEST1189.json');manifest.update(environment=pin(R/'ENVIRONMENT1189.json'),report_only_regeneration_command='PYTHONDONTWRITEBYTECODE=1 /Users/vycdev/eyeloop/venv/bin/python scripts/mg1189_report_details.py certificate');write(R/'GENERATED_MANIFEST1189.json',manifest)
  finish=read(R/'FINISH1189.json');finish.update(report=pin(path),handoff=pin(ROOT/'notes/pending/step1189_IDEAS_ROWS.md'),report_only_supplement=pin(R/'FORM_BIGRAM_CERTIFICATE1189.json'),final_utc=dt.datetime.now(dt.timezone.utc).isoformat(),final_awake_seconds=(dt.datetime.now(dt.timezone.utc)-START).total_seconds());write(R/'FINISH1189.json',finish)
  checkpoint('stage4 clarify literal form certificates and final Tier1 handoff')
 
